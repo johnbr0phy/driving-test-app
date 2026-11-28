@@ -4,27 +4,6 @@
     "section": "cpt",
     "test": 1,
     "module": 1,
-    "domain": "cptScience",
-    "skill": "Applied Science",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "Which combination constitutes a motor unit recruited to increase force during a resistance exercise?",
-    "options": [
-      "One motor neuron and the fibers it innervates",
-      "All motor neurons supplying a single muscle",
-      "One muscle fiber and its motor end plate",
-      "One sensory neuron and its muscle spindle"
-    ],
-    "correct": [
-      0
-    ],
-    "explanation": "A motor unit consists of a motor neuron and the skeletal muscle fibers it innervates. A muscle spindle is a sensory receptor, rather than the motor output unit."
-  },
-  {
-    "id": "NCCPT-T1-002",
-    "section": "cpt",
-    "test": 1,
-    "module": 1,
     "domain": "cptProgram",
     "skill": "Program Design and Implementation",
     "difficulty": 2,
@@ -40,6 +19,27 @@
       2
     ],
     "explanation": "HHS counts one vigorous minute as approximately two moderate minutes. The total is 90 + (2 x 30) = 150 moderate-equivalent minutes."
+  },
+  {
+    "id": "NCCPT-T1-002",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptScience",
+    "skill": "Applied Science",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which combination constitutes a motor unit recruited to increase force during a resistance exercise?",
+    "options": [
+      "One motor neuron and the fibers it innervates",
+      "All motor neurons supplying a single muscle",
+      "One muscle fiber and its motor end plate",
+      "One sensory neuron and its muscle spindle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A motor unit consists of a motor neuron and the skeletal muscle fibers it innervates. A muscle spindle is a sensory receptor, rather than the motor output unit."
   },
   {
     "id": "NCCPT-T1-003",
@@ -88,27 +88,6 @@
     "section": "cpt",
     "test": 1,
     "module": 1,
-    "domain": "cptScience",
-    "skill": "Applied Science",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "Heart rate is 120 beats/minute and stroke volume is 75 mL/beat. What is cardiac output?",
-    "options": [
-      "7.5 L/minute",
-      "9 L/minute",
-      "90 L/minute",
-      "0.9 L/minute"
-    ],
-    "correct": [
-      1
-    ],
-    "explanation": "Cardiac output equals heart rate multiplied by stroke volume: 120 x 75 = 9,000 mL/minute, or 9 L/minute. Stroke volume alone is not the minute output."
-  },
-  {
-    "id": "NCCPT-T1-006",
-    "section": "cpt",
-    "test": 1,
-    "module": 1,
     "domain": "cptProgram",
     "skill": "Program Design and Implementation",
     "difficulty": 2,
@@ -124,6 +103,27 @@
       3
     ],
     "explanation": "Relative intensity reflects how hard the activity feels compared with the individual's capacity. The same absolute workload can represent different relative efforts."
+  },
+  {
+    "id": "NCCPT-T1-006",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptScience",
+    "skill": "Applied Science",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Heart rate is 120 beats/minute and stroke volume is 75 mL/beat. What is cardiac output?",
+    "options": [
+      "7.5 L/minute",
+      "9 L/minute",
+      "90 L/minute",
+      "0.9 L/minute"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cardiac output equals heart rate multiplied by stroke volume: 120 x 75 = 9,000 mL/minute, or 9 L/minute. Stroke volume alone is not the minute output."
   },
   {
     "id": "NCCPT-T1-007",
@@ -214,27 +214,6 @@
     "section": "cpt",
     "test": 1,
     "module": 1,
-    "domain": "cptTechnique",
-    "skill": "Exercise Technique and Instruction",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "During a standard bench press, which contact should be maintained along with the head, shoulders and buttocks?",
-    "options": [
-      "Knees on the bench",
-      "Elbows on the bench",
-      "Both feet on the floor",
-      "Heels on bench legs"
-    ],
-    "correct": [
-      2
-    ],
-    "explanation": "NSCA describes five contact points: head, shoulders or upper back, buttocks and two feet. The knees are not the additional support points in this setup."
-  },
-  {
-    "id": "NCCPT-T1-012",
-    "section": "cpt",
-    "test": 1,
-    "module": 1,
     "domain": "cptProfessional",
     "skill": "Professional Practice and Responsibility",
     "difficulty": 2,
@@ -250,6 +229,27 @@
       2
     ],
     "explanation": "A financial reward for referrals can create a conflict between financial interests and client welfare. The arrangement requires ethical evaluation; it does not itself mean the trainer has diagnosed a condition."
+  },
+  {
+    "id": "NCCPT-T1-012",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptTechnique",
+    "skill": "Exercise Technique and Instruction",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which foot position completes the standard five-point contact setup for a bench press?",
+    "options": [
+      "Both feet flat on the bench",
+      "Toes grounded with heels raised",
+      "Both feet flat on the floor",
+      "Feet crossed above the floor"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "NSCA specifies both feet flat on the floor along with head, upper back and buttocks contact. Raising the heels leaves a different support position from the stated five-point setup."
   },
   {
     "id": "NCCPT-T1-013",
@@ -386,17 +386,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client rebounds the bar off the chest during bench presses. Which execution change addresses this error?",
+    "stem": "In a standard barbell bench press, what marks the end of controlled lowering?",
     "options": [
-      "Controlled lowering to the chest",
-      "A faster drop toward the chest",
-      "A narrower grip during the rebound",
-      "A pause only after elbow extension"
+      "Bar touches the chest",
+      "Bar pauses above the chest",
+      "Bar rests on the upper abdomen",
+      "Elbows reach a right angle"
     ],
     "correct": [
       0
     ],
-    "explanation": "The bench press calls for controlled lowering without bouncing the bar off the chest. Pausing at the top does not correct an uncontrolled descent or rebound."
+    "explanation": "NSCA describes slowly lowering the bar until it touches the chest, without bouncing. Stopping at a chosen elbow angle may leave the bar above the specified endpoint."
   },
   {
     "id": "NCCPT-T1-020",
@@ -428,17 +428,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "An intake form mentions fainting during exercise. What should happen before the planned fitness test?",
+    "stem": "Unexplained fainting during exercise appears on an intake form. When should medical clearance be sought?",
     "options": [
-      "Obtain medical evaluation first",
-      "Begin with the maximal test",
-      "Test first, then request clearance",
-      "Replace the history with a waiver"
+      "Before the planned fitness test",
+      "After a light-intensity trial",
+      "Before adding vigorous training",
+      "After another episode is observed"
     ],
     "correct": [
       0
     ],
-    "explanation": "Unexplained fainting is a symptom that warrants medical evaluation before exercise testing. A waiver or a completed test cannot replace evaluation of the symptom."
+    "explanation": "The screening questionnaire treats unexplained fainting as a symptom requiring medical clearance before exercise. Waiting until vigorous training applies a different screening pathway and does not resolve the reported symptom."
   },
   {
     "id": "NCCPT-T1-022",
@@ -634,27 +634,6 @@
     "section": "cpt",
     "test": 1,
     "module": 1,
-    "domain": "cptTechnique",
-    "skill": "Exercise Technique and Instruction",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "For the basic resistance-exercise breathing pattern, when should the client exhale during the lifting effort?",
-    "options": [
-      "After completing the set",
-      "During easy lowering",
-      "Before movement begins",
-      "Through the sticking point"
-    ],
-    "correct": [
-      3
-    ],
-    "explanation": "The NSCA manual's basic pattern calls for exhaling through the sticking point and inhaling during the less strenuous phase. This item concerns that general pattern, not a maximal-lift bracing protocol."
-  },
-  {
-    "id": "NCCPT-T1-032",
-    "section": "cpt",
-    "test": 1,
-    "module": 1,
     "domain": "cptProfessional",
     "skill": "Professional Practice and Responsibility",
     "difficulty": 2,
@@ -670,6 +649,27 @@
       3
     ],
     "explanation": "The NCCPT code prohibits a trainer from providing medical diagnoses. Adjusting a fitness program, recording performance and teaching exercises fall within training duties when appropriate to the client and trainer's competence."
+  },
+  {
+    "id": "NCCPT-T1-032",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptTechnique",
+    "skill": "Exercise Technique and Instruction",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "For the basic resistance-exercise breathing pattern, when should the client exhale during the lifting effort?",
+    "options": [
+      "After completing the set",
+      "During easy lowering",
+      "Before movement begins",
+      "Through the sticking point"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The NSCA manual's basic pattern calls for exhaling through the sticking point and inhaling during the less strenuous phase. This item concerns that general pattern, not a maximal-lift bracing protocol."
   },
   {
     "id": "NCCPT-T1-033",
@@ -764,17 +764,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A repeat upper-arm circumference is taken closer to the elbow. What weakens comparison with baseline?",
+    "stem": "Upper-arm girth falls when the tape is moved nearer the elbow. What first limits interpretation?",
     "options": [
-      "Same measuring instrument",
-      "Unchanged measurement units",
-      "Different anatomical landmark",
-      "Identical recording precision"
+      "Loss of local fat tissue",
+      "Decrease in upper-arm muscle",
+      "Change in anatomical site",
+      "Change in total body water"
     ],
     "correct": [
       2
     ],
-    "explanation": "A change in measurement location can alter circumference without a training-related change. Repeating the same recorded anatomical landmark supports a meaningful comparison."
+    "explanation": "Moving the tape changes the measurement site, so the difference cannot first be interpreted as a change in tissue. Repeating the recorded landmark is necessary before comparing girth results."
   },
   {
     "id": "NCCPT-T1-038",
@@ -958,7 +958,7 @@
       "Contact between back and seat",
       "Fixed position of the knee",
       "Use of an external resistance",
-      "Free movement of the foot"
+      "Distal segment free to move"
     ],
     "correct": [
       3
@@ -976,15 +976,15 @@
     "format": "single",
     "stem": "Before a demanding cycling session, what is the primary purpose of beginning with easier pedaling?",
     "options": [
-      "Immediate peak power production",
+      "Earlier depletion of stored glycogen",
       "Gradual rise in circulatory demand",
-      "Recovery from the final interval",
-      "Replacement of the main workout"
+      "Increased tolerance of lactate buildup",
+      "Lower oxygen use during hard efforts"
     ],
     "correct": [
       1
     ],
-    "explanation": "A lower-intensity warm-up allows heart rate and breathing to rise gradually. It prepares the client for the workout rather than serving as the recovery period afterward."
+    "explanation": "A lower-intensity warm-up lets heart rate and breathing rise gradually before more demanding work. It is preparation for that work, rather than a method intended to deplete glycogen."
   },
   {
     "id": "NCCPT-T1-048",
@@ -1054,42 +1054,42 @@
     "section": "cpt",
     "test": 1,
     "module": 1,
-    "domain": "cptTechnique",
-    "skill": "Exercise Technique and Instruction",
+    "domain": "cptProfessional",
+    "skill": "Professional Practice and Responsibility",
     "difficulty": 2,
     "format": "single",
-    "stem": "During a push-up, the hips sag while the chest descends. Which body-position cue addresses this error?",
+    "stem": "Which record is specifically included in NCCPT's requirement to document a client's fitness services?",
     "options": [
-      "Move the trunk as a rigid plank",
-      "Lower the pelvis before the chest",
-      "Raise the chest before the pelvis",
-      "Relax the trunk during each descent"
+      "Fitness evaluations and programs",
+      "Emergency contacts and history",
+      "Signed releases and consent forms",
+      "Booking and payment receipts"
     ],
     "correct": [
       0
     ],
-    "explanation": "The illustrated push-up maintains a rigid plank as the elbows bend and straighten. Moving the chest and pelvis separately loses that coordinated body position."
+    "explanation": "The code specifically names training sessions, evaluations, fitness programs and supplemental recommendations. Administrative, consent and contact records serve useful purposes but do not replace documentation of the fitness services delivered."
   },
   {
     "id": "NCCPT-T1-052",
     "section": "cpt",
     "test": 1,
     "module": 1,
-    "domain": "cptProfessional",
-    "skill": "Professional Practice and Responsibility",
+    "domain": "cptTechnique",
+    "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "Which material does the NCCPT code specifically include in a trainer's service documentation?",
+    "stem": "During a push-up, the hips sag while the chest descends. Which cue targets this error?",
     "options": [
-      "Fitness evaluations and programs",
-      "Personal income tax calculations",
-      "Supplier promotional agreements",
-      "Competitor membership price lists"
+      "Move the trunk as a rigid plank",
+      "Keep the forearms more vertical",
+      "Bring the hands closer together",
+      "Shift pressure toward the fingertips"
     ],
     "correct": [
       0
     ],
-    "explanation": "The code names training sessions, evaluations, programs and supplemental fitness or nutrition recommendations. Business records serve other purposes and do not replace documentation of the client's services."
+    "explanation": "The illustrated push-up maintains a plank-like trunk as the arms bend and straighten. Changing hand spacing addresses upper-limb positioning rather than the sagging trunk."
   },
   {
     "id": "NCCPT-T1-053",
@@ -1100,17 +1100,17 @@
     "skill": "Applied Science",
     "difficulty": 2,
     "format": "single",
-    "stem": "Which receptor detects a sudden increase in muscle length and initiates the stretch reflex?",
+    "stem": "During withdrawal, what permits the triceps to relax while the biceps contracts?",
     "options": [
-      "Golgi tendon organ",
-      "Muscle spindle",
-      "Motor end plate",
-      "Cutaneous pressure receptor"
+      "Excitation of triceps motor neurons",
+      "Inhibition of triceps motor neurons",
+      "Inhibition of biceps motor neurons",
+      "Excitation of both motor pools"
     ],
     "correct": [
       1
     ],
-    "explanation": "OpenStax identifies the muscle spindle as the receptor activated by muscle stretch. The motor end plate receives a motor signal rather than sensing the change in length."
+    "explanation": "A spinal interneuron inhibits the motor neurons supplying the antagonist, allowing the triceps to relax. Exciting its motor neurons would produce contraction and oppose withdrawal."
   },
   {
     "id": "NCCPT-T1-054",
@@ -1142,17 +1142,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "An overhead-press bar loops forward around the client's head. Which cue addresses the illustrated path error?",
+    "stem": "An overhead-press bar loops forward around the client's head. Which cue targets the illustrated error?",
     "options": [
-      "Guide the bar farther forward",
+      "Tighten the grip around the bar",
       "Move the head clear of the bar",
-      "Keep the chin projecting forward",
-      "Arc the bar around the forehead"
+      "Keep pressure through both heels",
+      "Move the hands slightly wider"
     ],
     "correct": [
       1
     ],
-    "explanation": "NSCA's example uses head or neck repositioning to permit a more vertical bar path. Deliberately curving the bar around the forehead preserves the error rather than resolving it."
+    "explanation": "NSCA's example links the forward loop to holding the head too far forward. Repositioning the head permits a vertical bar path; grip pressure does not create that clearance."
   },
   {
     "id": "NCCPT-T1-056",
@@ -1394,17 +1394,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A beginner loses track during a detailed exercise demonstration. How should the trainer simplify the initial instruction?",
+    "stem": "When introducing an unfamiliar lift, how many key performance elements should initial verbal instruction emphasize?",
     "options": [
-      "Emphasize one or two priorities",
-      "Describe every joint angle",
-      "Add cues throughout each phase",
-      "Use a detailed verbal description"
+      "One or two elements",
+      "Three or four elements",
+      "Five or six elements",
+      "Seven or eight elements"
     ],
     "correct": [
       0
     ],
-    "explanation": "A small number of priorities can limit information overload during early learning. Adding more simultaneous details can make it harder to identify the most useful correction."
+    "explanation": "NSCA recommends highlighting one or two key performance elements during initial instruction. Covering more details at once can exceed the learner's available attention."
   },
   {
     "id": "NCCPT-T1-068",
@@ -1520,17 +1520,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Which detail makes a client's aim to improve walking endurance objectively measurable?",
+    "stem": "A client aims to walk continuously for 30 minutes. Which addition makes this goal time-bound?",
     "options": [
-      "Enjoyment of outdoor walking",
-      "Preference for evening sessions",
-      "Distance covered in a fixed time",
-      "Encouragement from a partner"
+      "Complete the walk four days weekly",
+      "Walk at five kilometers per hour",
+      "Reach the target within eight weeks",
+      "Take two rest days between walks"
     ],
     "correct": [
       2
     ],
-    "explanation": "A defined distance-and-time measure allows progress to be observed and compared. Personal preference and support may help adherence but do not quantify the outcome."
+    "explanation": "A completion deadline makes the goal time-bound. Four walks per week describes frequency, and a walking speed describes performance, but neither sets the deadline for achieving the goal."
   },
   {
     "id": "NCCPT-T1-074",
@@ -1772,17 +1772,17 @@
     "skill": "Applied Science",
     "difficulty": 2,
     "format": "single",
-    "stem": "What limits predictions of rapid movement performance from a slow maximal-strength test alone?",
+    "stem": "During maximal sprint cycling, how does available force generally change as pedaling speed rises?",
     "options": [
-      "Force depends only on joint range",
-      "Force depends on movement velocity",
-      "Slow testing measures endurance only",
-      "Slow testing excludes neural effort"
+      "Force capacity stays constant",
+      "Force capacity decreases",
+      "Force rises in proportion",
+      "Force peaks at top speed"
     ],
     "correct": [
       1
     ],
-    "explanation": "The NSCA excerpt explains that force output depends on movement velocity. High force at a slow velocity does not ensure equivalent performance at high velocity."
+    "explanation": "NSCA describes declining force-producing capacity as velocity increases in complex tasks such as sprinting and cycling. A higher pedaling speed does not mean that maximal force rises proportionally."
   },
   {
     "id": "NCCPT-T1-086",
@@ -1793,17 +1793,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client performs compound lifts and asks about trunk training. Which statement best reflects their program relationship?",
+    "stem": "How should a trainer account for compound lifts when planning additional trunk exercises?",
     "options": [
-      "Compound lifts eliminate core needs",
-      "Core work must replace compound lifts",
-      "Trunk demands occur only in isolation",
-      "Core drills can complement lifting"
+      "Count them as trunk recovery",
+      "Treat them as mobility preparation",
+      "Use their rep totals as core dosage",
+      "Include their trunk-loading demands"
     ],
     "correct": [
       3
     ],
-    "explanation": "Compound lifts already challenge the trunk, and selected core drills can complement those demands. Their presence does not automatically eliminate every reason for additional core work."
+    "explanation": "Compound lifts can substantially activate trunk muscles, so their demands belong in the overall program. Counting repetitions alone does not capture which trunk functions additional drills should address."
   },
   {
     "id": "NCCPT-T1-087",
@@ -1877,17 +1877,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "An exercise is too technically demanding for a beginner. What defines a useful regression of that exercise?",
+    "stem": "Why might a chest-supported row be easier to learn than an unsupported row?",
     "options": [
-      "Simpler version of its movement pattern",
-      "Different pattern at the same difficulty",
-      "Same version with a faster tempo",
-      "Unrelated exercise with a heavier load"
+      "Lower postural stability demand",
+      "Greater overhead shoulder range",
+      "Shorter required elbow extension",
+      "Smaller need for pulling muscles"
     ],
     "correct": [
       0
     ],
-    "explanation": "A regression reduces technical demand while retaining the intended pattern when appropriate. Switching to an unrelated pattern may change the training task rather than simplify it."
+    "explanation": "External support reduces the postural control demands while preserving the horizontal pulling task. It does not remove the need for the muscles producing the pull."
   },
   {
     "id": "NCCPT-T1-091",
@@ -1919,17 +1919,17 @@
     "skill": "Professional Practice and Responsibility",
     "difficulty": 2,
     "format": "single",
-    "stem": "Before selling sessions, where should the trainer make cancellation terms clear to the client?",
+    "stem": "Which document should establish the agreed cancellation terms for a package of personal-training sessions?",
     "options": [
-      "Movement-screening checklist",
-      "Exercise performance log",
-      "Service agreement",
-      "Dietary intake record"
+      "Exercise consent form",
+      "Completed-session receipt",
+      "Training service agreement",
+      "Liability insurance certificate"
     ],
     "correct": [
       2
     ],
-    "explanation": "The NCCPT outline calls for clear contract terms and cancellation policies. A service agreement sets those terms; health and performance records have different purposes."
+    "explanation": "The service agreement sets the contractual terms of the purchased sessions, including cancellation arrangements. An exercise informed-consent form addresses participation rather than establishing those commercial terms."
   },
   {
     "id": "NCCPT-T1-093",
@@ -1982,17 +1982,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client needs more shoulder mobility for overhead tasks. Which flexibility plan most directly addresses that goal?",
+    "stem": "A client needs more shoulder mobility for overhead tasks. Which flexibility plan best addresses that goal?",
     "options": [
-      "Increase flexibility at the elbow",
-      "Practice the relevant shoulder ranges",
-      "Emphasize forearm rotation stretches",
-      "Add elbow-flexion strength sets"
+      "Emphasize rotation with arms low",
+      "Train the required overhead range",
+      "Increase pressing load within current range",
+      "Match a distance runner's routine"
     ],
     "correct": [
       1
     ],
-    "explanation": "Flexibility is specific to the joint and task. Improving elbow or forearm motion does not directly train the shoulder ranges required for overhead activity."
+    "explanation": "Flexibility requirements depend on the joint and task. Rotation with the arms held low can train a different shoulder demand without directly addressing the overhead range needed here."
   },
   {
     "id": "NCCPT-T1-096",
@@ -2024,17 +2024,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "At home, a client is alone for a strength task needing physical assistance. What should happen?",
+    "stem": "A remote strength test requires spotting. Which setup meets ISSA's condition for considering that assessment?",
     "options": [
-      "Use a longer video recording",
-      "Use a suitable unassisted alternative",
-      "Have the trainer watch on a larger screen",
-      "Increase the rest before that test"
+      "Trainer monitoring the live video",
+      "Trained spotter beside the client",
+      "Experienced client working alone",
+      "Household member without spotting skills"
     ],
     "correct": [
       1
     ],
-    "explanation": "A remote video connection cannot supply physical spotting. Select an appropriate assessment that does not need an absent spotter; changing video quality or rest does not provide that assistance."
+    "explanation": "ISSA advises avoiding a test requiring a spotter unless a suitable spotter is available. A trainer watching live can observe and coach, but cannot provide the physical assistance needed for spotting."
   },
   {
     "id": "NCCPT-T1-098",
@@ -2066,17 +2066,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client reaches a flexibility goal and stops stretching for months. What change is reasonably expected?",
+    "stem": "After flexibility improves, what trend is likely if stretching practice stops for several months?",
     "options": [
-      "Permanent retention of the new range",
-      "Continued gains without further practice",
-      "Some loss of the gained range",
-      "Equal loss of strength in every muscle"
+      "Range remains near its peak",
+      "Range continues to improve",
+      "Range gradually declines",
+      "Range fluctuates without a trend"
     ],
     "correct": [
       2
     ],
-    "explanation": "Flexibility gains can decline without continued practice. Achieving a target once does not make the adaptation permanent or imply an identical strength change in every muscle."
+    "explanation": "AOSSM states that flexibility gains reverse when stretching is not maintained. Reaching a target does not by itself preserve the gained range indefinitely."
   },
   {
     "id": "NCCPT-T1-100",
@@ -2104,27 +2104,6 @@
     "section": "cpt",
     "test": 2,
     "module": 1,
-    "domain": "cptScience",
-    "skill": "Applied Science",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "What movement occurs at individual cartilaginous joints between adjacent vertebral bodies in the spine?",
-    "options": [
-      "Free rotation around three axes",
-      "Small amounts of movement",
-      "No movement between the bones",
-      "Hinge motion like the elbow"
-    ],
-    "correct": [
-      1
-    ],
-    "explanation": "OpenStax classifies these intervertebral joints as slightly movable. The combined movement of many joints provides spinal flexibility; each joint does not have the freedom of a ball-and-socket joint."
-  },
-  {
-    "id": "NCCPT-T2-002",
-    "section": "cpt",
-    "test": 2,
-    "module": 1,
     "domain": "cptProgram",
     "skill": "Program Design and Implementation",
     "difficulty": 2,
@@ -2140,6 +2119,27 @@
       3
     ],
     "explanation": "Adaptation reflects the muscles and tasks trained. Recovery supports improvement but does not explain why the benefit differs between these two movements."
+  },
+  {
+    "id": "NCCPT-T2-002",
+    "section": "cpt",
+    "test": 2,
+    "module": 1,
+    "domain": "cptScience",
+    "skill": "Applied Science",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "What movement occurs at individual cartilaginous joints between adjacent vertebral bodies in the spine?",
+    "options": [
+      "Free rotation around three axes",
+      "Small amounts of movement",
+      "No movement between the bones",
+      "Hinge motion like the elbow"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "OpenStax classifies these intervertebral joints as slightly movable. The combined movement of many joints provides spinal flexibility; each joint does not have the freedom of a ball-and-socket joint."
   },
   {
     "id": "NCCPT-T2-003",
@@ -2188,27 +2188,6 @@
     "section": "cpt",
     "test": 2,
     "module": 1,
-    "domain": "cptScience",
-    "skill": "Applied Science",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "During a specified joint movement, what defines the role of an antagonist muscle?",
-    "options": [
-      "Assisting the main action",
-      "Fixing the origin in place",
-      "Opposing the prime mover",
-      "Transferring force to bone"
-    ],
-    "correct": [
-      2
-    ],
-    "explanation": "OpenStax defines an antagonist by its action opposite to the prime mover. Assisting the main movement is a synergist role, not an antagonist role."
-  },
-  {
-    "id": "NCCPT-T2-006",
-    "section": "cpt",
-    "test": 2,
-    "module": 1,
     "domain": "cptProgram",
     "skill": "Program Design and Implementation",
     "difficulty": 2,
@@ -2224,6 +2203,27 @@
       0
     ],
     "explanation": "HHS recommends beginning with small amounts and increasing activity gradually. Concentrating a large volume into occasional long sessions does not provide the same gradual starting exposure."
+  },
+  {
+    "id": "NCCPT-T2-006",
+    "section": "cpt",
+    "test": 2,
+    "module": 1,
+    "domain": "cptScience",
+    "skill": "Applied Science",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "During a specified joint movement, what defines the role of an antagonist muscle?",
+    "options": [
+      "Assisting the main action",
+      "Fixing the origin in place",
+      "Opposing the prime mover",
+      "Transferring force to bone"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "OpenStax defines an antagonist by its action opposite to the prime mover. Assisting the main movement is a synergist role, not an antagonist role."
   },
   {
     "id": "NCCPT-T2-007",
@@ -2272,27 +2272,6 @@
     "section": "cpt",
     "test": 2,
     "module": 1,
-    "domain": "cptScience",
-    "skill": "Applied Science",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "How does a synergist contribute when a prime mover produces a joint action?",
-    "options": [
-      "Opposing joint motion",
-      "Lengthening under tension",
-      "Holding a fixed length",
-      "Assisting the prime mover"
-    ],
-    "correct": [
-      3
-    ],
-    "explanation": "OpenStax describes a synergist as assisting the prime mover, including by adding force to its movement. Producing the opposite action describes an antagonist."
-  },
-  {
-    "id": "NCCPT-T2-010",
-    "section": "cpt",
-    "test": 2,
-    "module": 1,
     "domain": "cptProgram",
     "skill": "Program Design and Implementation",
     "difficulty": 2,
@@ -2310,7 +2289,49 @@
     "explanation": "A training log documents the work actually performed and supports progression decisions. Attendance records show that sessions occurred, but not the workload completed."
   },
   {
+    "id": "NCCPT-T2-010",
+    "section": "cpt",
+    "test": 2,
+    "module": 1,
+    "domain": "cptScience",
+    "skill": "Applied Science",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "How does a synergist contribute when a prime mover produces a joint action?",
+    "options": [
+      "Opposing joint motion",
+      "Lengthening under tension",
+      "Holding a fixed length",
+      "Assisting the prime mover"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "OpenStax describes a synergist as assisting the prime mover, including by adding force to its movement. Producing the opposite action describes an antagonist."
+  },
+  {
     "id": "NCCPT-T2-011",
+    "section": "cpt",
+    "test": 2,
+    "module": 1,
+    "domain": "cptProfessional",
+    "skill": "Professional Practice and Responsibility",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A trainer advertises an unearned specialty credential. Which ethical violation does this conduct represent?",
+    "options": [
+      "Breach of client confidentiality",
+      "Practice beyond professional scope",
+      "Falsification of client records",
+      "Misrepresentation of qualifications"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The code prohibits misrepresenting qualifications, skills or services. Advertising an unearned credential is a false qualification claim; it does not itself establish that an out-of-scope service was performed."
+  },
+  {
+    "id": "NCCPT-T2-012",
     "section": "cpt",
     "test": 2,
     "module": 1,
@@ -2331,27 +2352,6 @@
     "explanation": "The NSCA manual describes an inside alternated grip for liftoff and reracking. Grip instructions for monitoring the repetition should not be confused with the liftoff procedure."
   },
   {
-    "id": "NCCPT-T2-012",
-    "section": "cpt",
-    "test": 2,
-    "module": 1,
-    "domain": "cptProfessional",
-    "skill": "Professional Practice and Responsibility",
-    "difficulty": 2,
-    "format": "single",
-    "stem": "A trainer publicly claims a specialty credential they never earned. Which NCCPT duty is violated?",
-    "options": [
-      "Continuing documentation of programs",
-      "Safe storage of exercise equipment",
-      "Consistent timing of client assessments",
-      "Truthful representation of qualifications"
-    ],
-    "correct": [
-      3
-    ],
-    "explanation": "The code prohibits misrepresentation of qualifications, skills or services. The false credential claim directly concerns that duty rather than equipment storage or assessment timing."
-  },
-  {
     "id": "NCCPT-T2-013",
     "section": "cpt",
     "test": 2,
@@ -2362,15 +2362,15 @@
     "format": "single",
     "stem": "What additional information does waist circumference provide beyond a body-weight measurement?",
     "options": [
-      "Individual muscle-fiber type",
-      "Maximal oxygen consumption",
-      "Total skeletal mineral content",
+      "Total-body fat percentage",
+      "Ratio of fat mass to lean mass",
+      "Proportion of visceral to subcutaneous fat",
       "Abdominal fat distribution"
     ],
     "correct": [
       3
     ],
-    "explanation": "Waist size provides information related to abdominal fat distribution. It does not directly measure aerobic capacity, muscle-fiber type or bone mineral content."
+    "explanation": "Waist size gives information about where fat is carried, especially around the abdomen. A circumference measurement does not by itself determine total-body fat percentage or separate visceral from subcutaneous fat."
   },
   {
     "id": "NCCPT-T2-014",
@@ -2486,17 +2486,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "Two side spotters assist a back squat. What coordination is essential when the lifter requests help?",
+    "stem": "In a three-spotter back squat, where should side spotters hold their hands ready?",
     "options": [
-      "One side moving before the other",
-      "Even assistance from both sides",
-      "Alternating assistance each repetition",
-      "One side lifting while the other guides"
+      "Against the lifter's upper arms",
+      "Cupped near each barbell end",
+      "Resting on the safety rails",
+      "Above the lifter's hands"
     ],
     "correct": [
       1
     ],
-    "explanation": "Side spotters must coordinate their assistance so the bar is not raised unevenly. Taking turns can tilt the bar and does not provide the intended simultaneous support."
+    "explanation": "NSCA places side spotters at the bar ends with their hands cupped nearby. The main rear spotter, rather than the side spotters, positions the arms near the lifter's torso."
   },
   {
     "id": "NCCPT-T2-020",
@@ -2528,17 +2528,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Weights recorded before breakfast and after dinner differ. What improves the next comparison?",
+    "stem": "Daily weights alternate between morning and evening. Which plan improves comparison with the morning baseline?",
     "options": [
-      "Repeat at a consistent time of day",
-      "Round both readings to whole units",
-      "Replace kilograms with pounds",
-      "Use the larger reading as baseline"
+      "Measure at the same morning time",
+      "Take three consecutive readings",
+      "Check scale calibration weekly",
+      "Wear identical clothing each time"
     ],
     "correct": [
       0
     ],
-    "explanation": "Body weight can fluctuate across the day. Consistent timing improves comparability; changing units or rounding does not remove a difference in measurement conditions."
+    "explanation": "ISSA recommends consistent measurement timing because body weight can fluctuate during the day. Repeating readings or checking calibration may address other sources of variation but does not standardize morning versus evening conditions."
   },
   {
     "id": "NCCPT-T2-022",
@@ -2734,42 +2734,42 @@
     "section": "cpt",
     "test": 2,
     "module": 1,
-    "domain": "cptTechnique",
-    "skill": "Exercise Technique and Instruction",
+    "domain": "cptProfessional",
+    "skill": "Professional Practice and Responsibility",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client swings the trunk to raise dumbbells laterally. Which correction best restores the intended execution?",
+    "stem": "A trainer compares outreach channels for local older-adult coaching. Which evidence best indicates audience fit?",
     "options": [
-      "Use controlled shoulder movement",
-      "Add a stronger hip drive",
-      "Accelerate the initial trunk swing",
-      "Lean farther back at the start"
+      "Reach among likely local clients",
+      "Total views across all age groups",
+      "Lowest cost per ad placement",
+      "Most frequent fitness-brand posts"
     ],
     "correct": [
       0
     ],
-    "explanation": "The shoulder raise should be controlled rather than driven by trunk momentum. Increasing hip drive may move the dumbbells but further changes how the exercise is performed."
+    "explanation": "ISSA emphasizes reaching the people likely to hire the trainer. Broad impression totals or low placement costs do not establish that the intended prospective clients are being reached."
   },
   {
     "id": "NCCPT-T2-032",
     "section": "cpt",
     "test": 2,
     "module": 1,
-    "domain": "cptProfessional",
-    "skill": "Professional Practice and Responsibility",
+    "domain": "cptTechnique",
+    "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "How should a trainer choose marketing channels for a new service aimed at older adults?",
+    "stem": "At what height do the dumbbells finish the upward phase of a standard standing lateral raise?",
     "options": [
-      "Match channels to the intended audience",
-      "Use whichever channel is newest",
-      "Select channels by competitor logos",
-      "Spread effort equally across every platform"
+      "At shoulder level",
+      "At lower-chest level",
+      "At eye level",
+      "Above the head"
     ],
     "correct": [
       0
     ],
-    "explanation": "ISSA advises defining the target audience and selecting outreach suited to it. Novelty or uniform distribution of effort does not establish that the intended clients will be reached."
+    "explanation": "NSCA describes raising the dumbbells to the sides until shoulder level while maintaining body position. Raising them to eye level goes beyond the endpoint described for this exercise."
   },
   {
     "id": "NCCPT-T2-033",
@@ -2843,17 +2843,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client's front knee collapses inward during a lunge. Which alignment cue addresses this movement error?",
+    "stem": "During a forward lunge, how should the front knee align relative to the foot?",
     "options": [
-      "Shift onto the inner foot",
-      "Track the knee with the toes",
-      "Bring the knee inward",
-      "Turn the foot beneath it"
+      "Knee stays behind the heel",
+      "Knee follows the toe direction",
+      "Knee points toward the body midline",
+      "Knee tracks beyond the outer foot"
     ],
     "correct": [
       1
     ],
-    "explanation": "The lunge guidance aligns the knee and toes in the same direction. Turning the foot while leaving the knee collapsed does not restore that coordinated alignment."
+    "explanation": "NSCA advises keeping the knee and toes directed together. Holding the knee behind the heel is not the alignment rule and may alter the intended lunge."
   },
   {
     "id": "NCCPT-T2-037",
@@ -2927,17 +2927,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client maintains balance but loses control near the bottom of a lunge. Which change reduces range demands?",
+    "stem": "Where is the chair placed when using a chair lunge to limit the descent?",
     "options": [
-      "Use walking repetitions",
-      "Add repetitions",
-      "Use a shallower descent",
-      "Hold the load farther out"
+      "Under the rear knee",
+      "Behind the rear heel",
+      "Under the front hip",
+      "Beside the front ankle"
     ],
     "correct": [
       2
     ],
-    "explanation": "A shorter descent reduces the range through which the client must maintain control. A walking variation changes the task and can add movement demands without limiting the problematic depth."
+    "explanation": "NSCA places the chair under the front hip so the gluteal area meets the seat at the bottom. A chair under the rear knee would not provide the described sitting-and-standing regression."
   },
   {
     "id": "NCCPT-T2-041",
@@ -2971,15 +2971,15 @@
     "format": "single",
     "stem": "After sustained aerobic work, which transition provides the intended function of a cool-down period?",
     "options": [
-      "Immediate higher-speed intervals",
+      "Immediate seated rest",
       "Progressively easier movement",
-      "Another effort at peak intensity",
-      "A repetition of the hardest bout"
+      "Long static holds without transition",
+      "Same pace with shorter strides"
     ],
     "correct": [
       1
     ],
-    "explanation": "A cool-down gradually reduces exercise intensity as heart rate and breathing move toward resting levels. Repeating hard work adds another training bout instead of creating that transition."
+    "explanation": "A cool-down gradually reduces exercise intensity as heart rate and breathing move toward resting levels. Immediate seated rest skips that gradual transition."
   },
   {
     "id": "NCCPT-T2-043",
@@ -2990,17 +2990,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "During a lunge progression, the same weight moves farther from the loaded joint. What mechanical change occurs?",
+    "stem": "Holding a weight farther forward at shoulder height increases which measurement about the shoulder?",
     "options": [
-      "Shorter external moment arm",
-      "Lower external mass",
-      "Larger support surface",
-      "Longer external moment arm"
+      "Internal muscle moment arm",
+      "External mass",
+      "Support-surface area",
+      "External moment arm"
     ],
     "correct": [
       3
     ],
-    "explanation": "Moving a load farther from a joint lengthens its moment arm and can increase the torque demand. The mass has not changed, even though its mechanical effect can change."
+    "explanation": "Moving the weight horizontally away from the shoulder increases the perpendicular distance to gravity's downward line of force. This lengthens the external moment arm without increasing the mass."
   },
   {
     "id": "NCCPT-T2-044",
@@ -3158,17 +3158,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client controls a basic dead bug well. Which progression increases the time controlling the extended position?",
+    "stem": "In the stability-ball dead bug, which contact pair presses together to maintain tension?",
     "options": [
-      "Return from the reach quickly",
-      "Add a pause during each reach",
-      "Move faster on every repetition",
-      "Tap the heel nearer the hips"
+      "Both heels and the floor",
+      "Opposite hand and knee",
+      "Same-side elbow and thigh",
+      "Both palms and the floor"
     ],
     "correct": [
       1
     ],
-    "explanation": "Pauses and slower reaches increase the control required while extended. Bringing the heel closer is a regression in reach rather than an increase in time at the challenging position."
+    "explanation": "ISSA describes pressing the ball between an opposite hand and knee while controlling the dead bug. The ball provides a tension task rather than serving as a heel support."
   },
   {
     "id": "NCCPT-T2-052",
@@ -3221,17 +3221,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client with limited leg use can perform sustained arm movement. Which equipment offers an aerobic option?",
+    "stem": "A client with limited leg use needs sustained aerobic activity. Which equipment is designed for this purpose?",
     "options": [
       "Arm-crank ergometer",
-      "Seated knee-extension machine",
-      "Adjustable abdominal bench",
-      "Standing calf-raise machine"
+      "Seated cable-row station",
+      "Lat-pulldown machine",
+      "Seated chest-press machine"
     ],
     "correct": [
       0
     ],
-    "explanation": "An arm ergometer permits sustained upper-body aerobic activity when lower-limb modes are limited. A knee-extension machine still depends on the lower limbs and serves a different exercise purpose."
+    "explanation": "HHS identifies an arm ergometer as an aerobic option when leg function is limited. The other machines primarily provide repeated resistance exercises rather than continuous arm-cranking activity."
   },
   {
     "id": "NCCPT-T2-055",
@@ -3242,17 +3242,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client cannot complete a body-weight pull-up with controlled form. Which change directly reduces the load lifted?",
+    "stem": "A client needs less load during pull-up practice. Which modification directly provides upward assistance?",
     "options": [
-      "Add weight to a lifting belt",
-      "Use a thicker overhead grip",
-      "Use an assisted pull-up machine",
-      "Pause longer at the bottom"
+      "Lifting straps around the wrists",
+      "A closer underhand grip",
+      "Band supporting the lower body",
+      "A shorter range near the top"
     ],
     "correct": [
       2
     ],
-    "explanation": "An assistance machine reduces the effective load in the pull-up while retaining the movement pattern. A thicker grip changes the gripping demand rather than reducing body weight to be lifted."
+    "explanation": "NSCA lists band support as an assisted pull-up method. Wrist straps support the grip but do not supply upward assistance to the body."
   },
   {
     "id": "NCCPT-T2-056",
@@ -3370,7 +3370,7 @@
     "format": "single",
     "stem": "What immediately allows actin binding sites to become available when calcium binds to troponin?",
     "options": [
-      "Movement of tropomyosin",
+      "Tropomyosin shifts aside",
       "Actin breakdown",
       "ATP binding to myosin",
       "Oxygen release from myoglobin"
@@ -3578,17 +3578,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "When demonstrating an unfamiliar lift, which sequence gives the learner both the starting arrangement and movement?",
+    "stem": "Which details belong in the first demonstration of an unfamiliar resistance exercise?",
     "options": [
-      "Show execution alone",
-      "Show only the final posture",
-      "Show setup, then execution",
-      "Show a maximal-load repetition"
+      "Rep target, load target and rest",
+      "Target muscles, weekly sets and tempo",
+      "Grip, contact points and execution",
+      "Final posture, effort rating and frequency"
     ],
     "correct": [
       2
     ],
-    "explanation": "NSCA recommends modeling both setup and execution, including the grip, contact points and starting position. Showing only the final posture omits how the learner reaches and moves from the start."
+    "explanation": "NSCA calls for demonstrating the setup and execution, including grip and contact points. Repetition, load and rest targets describe the prescription but do not demonstrate how to perform the lift."
   },
   {
     "id": "NCCPT-T2-072",
@@ -3599,17 +3599,17 @@
     "skill": "Professional Practice and Responsibility",
     "difficulty": 2,
     "format": "single",
-    "stem": "What does NCCPT expect certificants to use to keep professional knowledge and practice current?",
+    "stem": "How does the NCCPT code characterize the relationship between a personal trainer and a client?",
     "options": [
-      "Seniority within one fitness facility",
-      "Past personal competition results",
-      "Continuing education and development",
-      "Unchanged reliance on initial coursework"
+      "Clinical and prescriptive",
+      "Supervisory and disciplinary",
+      "Professional and advisory",
+      "Personal and reciprocal"
     ],
     "correct": [
       2
     ],
-    "explanation": "The code calls for continuing professional development to stay current. Time employed or personal performance does not, by itself, demonstrate updated professional knowledge."
+    "explanation": "The code defines the trainer-client relationship as professional and advisory. It does not establish the clinical, prescriptive relationship implied by treating the trainer as a medical practitioner."
   },
   {
     "id": "NCCPT-T2-073",
@@ -3683,17 +3683,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A trainer shows a client a recording of their squat. What kind of information does this provide?",
+    "stem": "A trainer explains how head position caused an incorrect bar path. Which feedback is this?",
     "options": [
-      "Proprioceptive joint sensation",
-      "Unassisted kinesthetic awareness",
-      "Internal muscle tension sensation",
-      "Augmented performance feedback"
+      "Outcome-only feedback",
+      "Social-comparative feedback",
+      "Motivational encouragement",
+      "Technique-based performance feedback"
     ],
     "correct": [
       3
     ],
-    "explanation": "A video adds feedback from an external source, so it is augmented feedback. Intrinsic feedback comes from the performer's own sensory experience during the movement."
+    "explanation": "Performance feedback identifies a technique characteristic that produced the outcome. Merely saying that a repetition was unsuccessful provides outcome feedback without explaining why."
   },
   {
     "id": "NCCPT-T2-077",
@@ -3746,17 +3746,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "Compared with a fixed-path machine, what additional requirement commonly accompanies performing a similar movement with free weights?",
+    "stem": "Compared with a fixed-path machine, what commonly requires more attention during a similar free-weight exercise?",
     "options": [
       "Active control of the load path",
-      "Matching a preselected rail path",
-      "Maintaining a machine-set speed",
-      "Using a built-in resistance stack"
+      "Keeping contraction speed constant",
+      "Producing force without grip effort",
+      "Reducing available joint motion"
     ],
     "correct": [
       0
     ],
-    "explanation": "Free weights permit more movement freedom, requiring the lifter to control the path. Fixed rails constrain the movement instead of asking the lifter to create that path independently."
+    "explanation": "Free weights allow motion in multiple planes and require coordination and stability. Constant contraction speed is a property of isokinetic equipment, not a general requirement of free weights."
   },
   {
     "id": "NCCPT-T2-080",
@@ -3767,17 +3767,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client's health-form response is unclear. What is the appropriate role of the initial consultation?",
+    "stem": "A health-form entry is ambiguous. Which consultation approach best establishes what the client reported?",
     "options": [
-      "Replace the response with an average",
-      "Delete the response from the record",
-      "Treat the blank as medical clearance",
-      "Ask what the entry means"
+      "Compare with the previous health form",
+      "Choose a standard fitness category",
+      "Infer meaning from the workout log",
+      "Ask for examples and context"
     ],
     "correct": [
       3
     ],
-    "explanation": "The consultation gives the trainer an opportunity to clarify unclear information. Assuming a normal response or deleting it does not establish the client's actual history."
+    "explanation": "ISSA recommends using the consultation to ask questions and clarify unclear entries. A previous form may offer context, but it does not establish what the client means by the current response."
   },
   {
     "id": "NCCPT-T2-081",
@@ -3935,17 +3935,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Why should initial assessment results be recorded before a new training program starts?",
+    "stem": "A client completes an assessment before training begins. What does this initial score provide for later evaluation?",
     "options": [
-      "To establish a comparison baseline",
-      "To prove the program caused improvement",
-      "To replace later performance assessments",
-      "To determine every future exercise load"
+      "Individual reference for change",
+      "Age-group percentile",
+      "Next assessment target",
+      "Clinically normal minimum score"
     ],
     "correct": [
       0
     ],
-    "explanation": "A baseline records the starting point against which later assessments can be compared. By itself it neither proves causation nor replaces ongoing evaluation."
+    "explanation": "The initial score establishes the individual baseline for comparison with later results. It is not itself a population percentile, a future target or a clinical threshold."
   },
   {
     "id": "NCCPT-T2-089",
@@ -3977,17 +3977,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A core routine contains repeated trunk flexion alone. Which addition broadens the movement demands addressed?",
+    "stem": "Why can integrated core training be relevant to a client's overhand throwing goal?",
     "options": [
-      "Higher flexion repetitions",
-      "Rotation and antirotation work",
-      "More seated-crunch sets",
-      "Faster trunk-flexion repetitions"
+      "Preventing rotation during release",
+      "Linking lower- and upper-body force",
+      "Reducing lower-body contribution",
+      "Prioritizing spinal flexion power"
     ],
     "correct": [
       1
     ],
-    "explanation": "NSCA describes core programming across different planes and functions, including rotation and resisting rotation. Adding more of the same flexion movement changes dose without broadening that coverage."
+    "explanation": "NSCA describes the core as a link that transfers force from the legs through the upper body during a throw. The goal is coordinated force transfer, rather than removing the legs from the action."
   },
   {
     "id": "NCCPT-T2-091",
@@ -4019,17 +4019,17 @@
     "skill": "Professional Practice and Responsibility",
     "difficulty": 2,
     "format": "single",
-    "stem": "When a sale conflicts with a client's welfare, what priority does the NCCPT code establish?",
+    "stem": "A trainer shares a client's identifiable results without permission. Which professional obligation is breached?",
     "options": [
-      "Revenue from the longest package",
-      "Preference of the equipment supplier",
-      "The trainer's monthly commission target",
-      "Client welfare before financial gain"
+      "Accuracy of advertising",
+      "Clinical scope boundaries",
+      "Financial-interest disclosure",
+      "Protection of client privacy"
     ],
     "correct": [
       3
     ],
-    "explanation": "The NCCPT code explicitly places client welfare ahead of financial gain. Sales incentives and supplier preferences do not override that professional responsibility."
+    "explanation": "The NCCPT code requires privacy in client interactions. Sharing identifiable assessment results without permission concerns privacy, rather than accuracy of advertising or disclosure of financial interests."
   },
   {
     "id": "NCCPT-T2-093",
@@ -4040,17 +4040,17 @@
     "skill": "Nutrition",
     "difficulty": 2,
     "format": "single",
-    "stem": "What is the nutritional role of a multivitamin within an otherwise varied eating pattern?",
+    "stem": "Which benefit can a multivitamin reasonably provide when a varied diet leaves nutrient gaps?",
     "options": [
-      "Replacing fruit and vegetable choices",
-      "Supplementing nutrient intake",
-      "Providing most daily carbohydrate",
-      "Substituting for regular protein foods"
+      "Increase dietary fiber intake",
+      "Help meet micronutrient needs",
+      "Improve absorption of every vitamin",
+      "Supply energy for muscle work"
     ],
     "correct": [
       1
     ],
-    "explanation": "NIH states that supplements can help supply essential nutrients but cannot replace food variety. A multivitamin does not substitute for the different foods needed in a healthy eating routine."
+    "explanation": "NIH states that supplements can help provide adequate essential nutrients. A multivitamin supplies vitamins and minerals; it does not ensure improved absorption of every vitamin or replace a varied diet."
   },
   {
     "id": "NCCPT-T2-094",
@@ -4103,17 +4103,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "After hold-relax stretching, the client contracts the opposing muscle to move farther. Which PNF variation is described?",
+    "stem": "A hamstring stretch adds active knee extension after an isometric hold. Which PNF variant fits?",
     "options": [
-      "Hold-relax with antagonist contraction",
-      "Hold-relax without active movement",
-      "Passive static holding alone",
-      "Ballistic movement after relaxation"
+      "Hold-relax with antagonist action",
+      "Hold-relax without antagonist action",
+      "Agonist contraction technique",
+      "Ballistic stretching technique"
     ],
     "correct": [
       0
     ],
-    "explanation": "This variation adds contraction of the muscle opposing the stretched muscle after the hold-relax sequence. Basic hold-relax does not include that added active movement."
+    "explanation": "Active knee extension recruits muscles opposing the hamstrings, adding antagonist action after the hold. Hold-relax without that action lacks the added active phase."
   },
   {
     "id": "NCCPT-T2-097",
@@ -4124,17 +4124,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Repeated assessments show no progress toward the agreed goal. What should the trainer use these results for?",
+    "stem": "CDC's 30-second chair-stand timer expires with the client over halfway upright. How is that rise scored?",
     "options": [
-      "Diagnosing an endocrine disorder",
-      "Reviewing and adapting the program",
-      "Assuming the client skipped sessions",
-      "Certifying that further training cannot help"
+      "Exclude the incomplete stand",
+      "Count it as one stand",
+      "Count it as half a stand",
+      "Allow completion, then record time"
     ],
     "correct": [
       1
     ],
-    "explanation": "Ongoing assessments help identify when a program needs review and adjustment. Lack of observed progress alone does not diagnose illness, prove nonadherence or establish that improvement is impossible."
+    "explanation": "CDC counts the final rise when the client is over halfway to standing as the 30 seconds expire. It receives one stand rather than a half-point or exclusion for being incomplete."
   },
   {
     "id": "NCCPT-T2-098",
@@ -4166,17 +4166,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A new exercise variation adds coordination demands. Which load adjustment may help preserve quality during initial practice?",
+    "stem": "A new exercise variation adds coordination demands. Which load strategy can support initial familiarization?",
     "options": [
-      "Keep resistance at the prior maximum",
-      "Increase resistance before rehearsing",
-      "Match resistance to a training partner",
-      "Reduce resistance for familiarization"
+      "Retain load but cut rest",
+      "Retain load but add warm-up sets",
+      "Increase load but reduce total sets",
+      "Reduce the load initially"
     ],
     "correct": [
       3
     ],
-    "explanation": "Greater technical complexity can justify a temporary reduction in load or repetitions. Keeping the previous maximum assumes the new task requires no additional learning or control."
+    "explanation": "NSCA notes that greater technical complexity can require lower loads or fewer repetitions. Additional warm-up sets do not establish that the previous exercise's load is appropriate for the more complex task."
   },
   {
     "id": "NCCPT-T2-100",

@@ -1,0 +1,139 @@
+{
+ "runId": "2026-11-28-28cabf",
+ "at": "2026-11-28T13:41:11.113Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 20
+ },
+ "checked": 10,
+ "blindChecked": 10,
+ "disagreements": 1,
+ "adjudicated": 10,
+ "findings": [
+  {
+   "examId": "phlto",
+   "questionId": "PHLTO-SPD-003",
+   "file": "data/philippines-lto-questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 58 answers, 40% correct, 47% among strong students; option B (bank order) is the most picked wrong answer at 43%. Flags: splitAnswer, keySuspect. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "C"
+   ],
+   "blind": {
+    "answer": [
+     "C"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": ""
+   },
+   "disagreed": false,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [
+     "C"
+    ],
+    "reason": "RA 4136 § 35(b)(3) sets a 30 km/h maximum for passenger cars on city and municipal streets with light traffic when those streets are not designated as through streets. The explanation includes that condition, but the stem omits it. Section 35(b)(2) sets a separate 40 km/h maximum for designated through streets or boulevards that are clear of traffic and have no blind corners.",
+    "fix": "Replace the stem with: “Under RA 4136, what is the maximum speed for passenger cars on city and municipal streets with light traffic that are not designated as through streets?” Keep C (30 km/h) as the key."
+   },
+   "signalExamId": "phlto",
+   "n": 58
+  },
+  {
+   "examId": "jnvst",
+   "questionId": "JNVST-T2-004",
+   "file": "data/v2/jnvst/questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 34 answers, 21% correct, 21% among strong students; option A (bank order) is the most picked wrong answer at 56%. Flags: keySuspect. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "B"
+   ],
+   "blind": {
+    "answer": [
+     "B"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": "The question assumes a standard analog clock viewed in a mirror directly in front of it. A digital display would not follow the same rule."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [
+     "B"
+    ],
+    "reason": "On a standard clock with hands, a mirror directly in front reflects the hand positions left to right, so 12:00 − 4:30 = 7:30 and B is correct. The stem does not specify that the clock has hands; a digital clock would show mirrored digits, not 7:30.",
+    "fix": "Replace the stem with: “A clock with hour and minute hands shows 4:30. What time do the hands appear to show in a mirror held directly in front of the clock?”"
+   },
+   "signalExamId": "jnvst",
+   "n": 34
+  },
+  {
+   "examId": "huelsoseg",
+   "questionId": "HUELS-GYE-013",
+   "file": "data/hungary-first-aid-questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 27 answers, 41% correct, 23% among strong students; option D (bank order) is the most picked wrong answer at 19%. Flags: keySuspect. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "A"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": ""
+   },
+   "disagreed": false,
+   "verdict": {
+    "verdict": "unclear",
+    "confidence": "high",
+    "correctAnswer": [
+     "A"
+    ],
+    "reason": "Az ERC 2025 gyermek-alapszintű újraélesztési algoritmusa öt kezdeti befúvást ír elő a mellkasi kompressziók előtt, ezért az A kulcs helyes. A magyarázatban a „mindig” túl kategorikus: ha a segélynyújtó nem tud vagy nem hajlandó befúvást végezni, csak mellkasi kompressziókkal végezzen újraélesztést.",
+    "fix": "A kulcs marad A. Új kérdésszöveg: „Egy gyermek nem reagál és nem lélegzik normálisan. Ha tud befúvást végezni, mivel kezdi az újraélesztést az ERC 2025 gyermek-alapszintű algoritmusa szerint?” Új magyarázat: „Gyermekeknél a keringésmegállás gyakran légzési eredetű, ezért az ERC 2025 gyermek-alapszintű algoritmusa szerint öt kezdeti befúvást adunk a mellkasi kompressziók előtt. Ha a segélynyújtó nem tud vagy nem hajlandó befúvást végezni, csak mellkasi kompressziókkal végezzen újraélesztést.”"
+   },
+   "signalExamId": "huelsoseg",
+   "n": 27
+  },
+  {
+   "examId": "dmv",
+   "questionId": "CA-011",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "The student is right that the stem doesn't say whether the permit holder is a minor, and California sets a different age for each. A minor with an instruction permit must drive with a parent, guardian, spouse, or other adult aged 25 or older who holds a valid California license. A permit holder aged 18 or older needs only a supervising California-licensed driver aged 18 or older (Vehicle Code §12509 and the CA Driver Handbook). As worded, both A and C are defensible; C is right only for minors.",
+   "fix": "Rewrite the stem as: \"What is the minimum age for a licensed adult (other than a parent, guardian, or spouse) who supervises a permit holder under 18 in California?\" Keep the key as C. Replace the explanation with: \"A minor with an instruction permit must drive with a parent, guardian, spouse, or another adult aged 25 or older who holds a valid California driver's license. (Permit holders aged 18 or older only need a supervising California-licensed driver aged 18 or older.)\"",
+   "modelAnswer": "C",
+   "trigger": [
+    "report"
+   ],
+   "signalExamId": "dmv",
+   "runId": "2026-11-24-1921d4",
+   "status": "open",
+   "createdAt": "2026-11-24T15:19:55.313Z",
+   "attempts": 2,
+   "id": "dmv__CA-011",
+   "file": "data/questions.json",
+   "question": "Question: What is the minimum age requirement for the licensed driver who supervises a permit holder in California?\nA) 18 years old\nB) 21 years old\nC) 25 years old\nD) 23 years old\n\nAnswer key: C\nExplanation: The supervising driver must be at least 25 years old and hold a valid California driver's license.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 7
+}

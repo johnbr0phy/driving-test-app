@@ -107,7 +107,7 @@ export default function CabSeruLandingPage() {
           <ExamLandingHero
             dashboardHref="/london-taxi-seru/dashboard"
             shortName="London Black Cab SERU"
-            subtitle="120 original questions for licensed London black-cab drivers and applicants. Start free without an account."
+            subtitle="120 original questions for licensed London black-cab drivers and applicants. Free to start, no account needed."
             shots={{ mobile: "/landing/ukcabseru-mobile.png", desktop: "/landing/ukcabseru-desktop.png" }}
           />
         </div>

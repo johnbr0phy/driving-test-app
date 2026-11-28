@@ -31,7 +31,7 @@ function readable(value, key = '') {
 
 test('every UK shared basics drill uses British wording without changing answers or progress keys', () => {
   const uk = EXAMS_V2.filter((exam) => regionOfTest(exam.id) === 'UK');
-  assert.equal(uk.length, 9);
+  assert.equal(uk.length, 10);
   let localisedSkills = 0;
   for (const exam of uk) for (const drill of exam.drills) {
     const original = basicsFor({ ...drill, basicsLocale: undefined });
@@ -67,12 +67,12 @@ test('US lessons retain US terminology and unit conversions stay correct', () =>
   }
 });
 
-test('all 39 UK question banks are checked for American spelling regressions', () => {
+test('all 40 UK question banks are checked for American spelling regressions', () => {
   const fs = require('node:fs');
   const path = require('node:path');
   const { EXAMS } = require('../lib/exams.ts');
   const exams = [...EXAMS, ...EXAMS_V2].filter((exam) => regionOfTest(exam.id) === 'UK');
-  assert.equal(exams.length, 39);
+  assert.equal(exams.length, 40);
   const american = /\b(?:harmonized|colors?|colored|coloring|behaviors?|honors?|favorites?|centers?|centered|centering|analyz(?:e|es|ed|ing)|organ(?:ize|izes|ized|izing)|recogniz(?:e|es|ed|ing)|prioritiz(?:e|es|ed|ing)|customiz(?:e|es|ed|ing)|aluminum|sidewalks?|gasoline|windshields?|gray|canceled|canceling|traveled|traveling|labeled|labeling|practicing|practiced)\b/i;
   let questionCount = 0;
   for (const exam of exams) {

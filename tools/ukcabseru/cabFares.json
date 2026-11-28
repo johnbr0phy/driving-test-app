@@ -97,19 +97,19 @@
     "test": 1,
     "difficulty": 2,
     "format": "cloze",
-    "stem": "A shared taxi uses the conversion table for a destination outside the fixed-fare list. Use the number of passengers [[1]].",
+    "stem": "Five people plan to share a taxi, four board and one leaves at the first stop. For an unlisted destination, use the conversion table for [[1]].",
     "blanks": [
       [
-        "booked by the marshal",
-        "aboard when the trip begins",
-        "aboard at the first drop-off",
-        "remaining at the final stop"
+        "three people",
+        "four people",
+        "two people",
+        "five people"
       ]
     ],
     "correct": [
       1
     ],
-    "explanation": "The table for other destinations uses the number sharing at the start. Journeys to the scheme's listed destinations already have fixed fares.",
+    "explanation": "The conversion table uses the number actually sharing the cab when it departs. Four start the trip, although five planned to travel and only three remain after the first stop.",
     "sourceRef": "Handbook p. 9, Fixed-fare shared-taxi scheme"
   },
   {
@@ -153,18 +153,18 @@
     "test": 2,
     "difficulty": 2,
     "format": "single",
-    "stem": "A documented network-wide outage prevents card payments. When does TfL advise warning a prospective passenger?",
+    "stem": "At what time on 24 December does the Christmas extra begin for London taxi journeys?",
     "options": [
-      "While discussing whether to take the fare",
-      "Just after agreeing to take the fare",
-      "When setting the meter at the start",
-      "When stopping the meter at the end"
+      "20:00",
+      "18:00",
+      "21:00",
+      "19:00"
     ],
     "correct": [
       0
     ],
-    "explanation": "TfL advises telling passengers before agreeing to the hiring that the widespread outage prevents card payment. An individual reader fault has its own reporting procedure.",
-    "sourceRef": "Handbook p. 13, Network data outages"
+    "explanation": "The TfL fare card starts the Christmas extra at 20:00 on 24 December. It continues through Boxing Day until 06:00 the following morning.",
+    "sourceRef": "Handbook p. 8, Valid extras; TfL taxi fare card from 25 April 2026, Christmas/New Year"
   },
   {
     "domain": "cabFares",
@@ -248,18 +248,18 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "A passenger retries a declined card without success. Which alternatives should the driver ask about next?",
+    "stem": "Four passengers share one cab. Two leave at Terminal 3 and two at Terminal 5. How many Heathrow drop-off extras can apply?",
     "options": [
-      "Another payment card or cash",
-      "An app transfer or a cheque",
-      "Cash or an online bank transfer",
-      "Another payment card or a bank draft"
+      "Two",
+      "Three",
+      "One",
+      "Four"
     ],
     "correct": [
       0
     ],
-    "explanation": "After a retry fails, TfL advises asking whether another card or cash is available. The next option for a passenger with neither is to offer a trip to the nearest cashpoint.",
-    "sourceRef": "Handbook p. 12, Problems with card payments"
+    "explanation": "Heathrow charges per entry into a terminal drop-off zone. This taxi enters two different zones, regardless of the number of passengers.",
+    "sourceRef": "Handbook p. 10, Heathrow Airport"
   },
   {
     "domain": "cabFares",
@@ -284,17 +284,17 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "For a hiring ending outside Greater London, when should you agree a fixed price with the passenger?",
+    "stem": "For a trip ending outside Greater London, you agree £48 in advance. The meter reaches £54. What is the maximum payable?",
     "options": [
-      "As you first leave Greater London",
-      "Before setting off on the hiring",
-      "When you reach the agreed destination",
-      "As you switch to the return journey"
+      "£51",
+      "£48",
+      "£54",
+      "£45"
     ],
     "correct": [
       1
     ],
-    "explanation": "Agree the price before setting off and start the taximeter regardless. If no price was agreed, charge the metered fare.",
+    "explanation": "When a fixed fare has been agreed for a trip ending outside Greater London, the agreed price caps the charge. The driver must still start the meter.",
     "sourceRef": "Handbook p. 9, Journeys outside Greater London"
   },
   {
@@ -339,20 +339,20 @@
     "test": 0,
     "difficulty": 2,
     "format": "multi",
-    "stem": "A card terminal needs an engineer. Which two records from the provider should be available at a compliance check?",
+    "stem": "Which two police forces does TfL name for handing in a passenger's lost property at a station?",
     "options": [
-      "Acknowledgement of the fault report",
-      "Terminal's most recent service certificate",
-      "Details of the repair appointment",
-      "Log of the last completed transaction"
+      "City of London Police",
+      "British Transport Police",
+      "Metropolitan Police Service",
+      "Thames Valley Police"
     ],
     "select": 2,
     "correct": [
       0,
       2
     ],
-    "explanation": "Ask the provider to confirm the report and give the appointment details. TfL compliance officers may ask to see both while the repair is pending.",
-    "sourceRef": "Handbook p. 12, Problems with card payments"
+    "explanation": "The handbook accepts station hand-ins to the Metropolitan Police or the City of London Police. A driver can also take the property directly to TfL's Lost Property Office.",
+    "sourceRef": "Handbook p. 10, Lost property"
   },
   {
     "domain": "cabFares",

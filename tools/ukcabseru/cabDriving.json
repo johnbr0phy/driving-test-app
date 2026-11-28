@@ -4,17 +4,17 @@
     "test": 1,
     "difficulty": 2,
     "format": "single",
-    "stem": "A cab delivers a parcel, then takes a paying passenger home. Which leg qualifies for the driver's seat-belt exemption?",
+    "stem": "Below what age is the taxi driver responsible for checking that a child uses the required restraint?",
     "options": [
-      "The delivery leg only",
-      "The passenger leg only",
-      "Both legs",
-      "Neither leg"
+      "12 years",
+      "14 years",
+      "16 years",
+      "18 years"
     ],
     "correct": [
       1
     ],
-    "explanation": "Carrying a paying passenger qualifies for the exemption. A driver delivering a parcel must wear a seat belt, even when paid to make the delivery.",
+    "explanation": "The driver must make sure a child under 14 uses the restraint required for that journey. The age threshold for this responsibility is separate from the rules about which restraint a younger child needs.",
     "sourceRef": "Handbook p. 24, Seat belts"
   },
   {
@@ -40,18 +40,18 @@
     "test": 1,
     "difficulty": 2,
     "format": "single",
-    "stem": "Roadworks will delay a journey. Alongside the route and expected duration, what should you confirm before setting off?",
+    "stem": "A replacement tyre is the correct size. Which two ratings must also suit the make and model of taxi?",
     "options": [
-      "What the fare will be",
-      "Which payment method will be used",
-      "Who will sign the receipt",
-      "Whether a deposit will be paid"
+      "Speed and load",
+      "Wet grip and fuel efficiency",
+      "Load and wet grip",
+      "Fuel efficiency and speed"
     ],
     "correct": [
       0
     ],
-    "explanation": "TfL advises discussing the destination, route, delay and fare so the passenger knows what to expect. Confirming a payment method leaves the question of the fare unanswered.",
-    "sourceRef": "Handbook p. 21, Protecting yourself"
+    "explanation": "The speed and load ratings must suit the vehicle as well as the tyre size. A wet-grip or fuel-efficiency rating cannot establish how much weight the tyre is designed to carry.",
+    "sourceRef": "Handbook p. 28, Wheels and tyres"
   },
   {
     "domain": "cabDriving",
@@ -210,20 +210,20 @@
     "test": 2,
     "difficulty": 2,
     "format": "cloze",
-    "stem": "Someone smokes a cigarette during a hiring with the driver's permission. The people liable to a fine are [[1]].",
+    "stem": "When overtaking a cyclist, TfL advises leaving as much room as you would when passing [[1]].",
     "blanks": [
       [
-        "the proprietor and the passenger",
-        "the driver and the proprietor",
-        "the passenger and the driver",
-        "the booking agent and the passenger"
+        "a motorcycle",
+        "a delivery van",
+        "another car",
+        "a minibus"
       ]
     ],
     "correct": [
       2
     ],
-    "explanation": "Smoking tobacco in a taxi can lead to a fine for the passenger who smokes and for the driver who permits it. The rule covers the driver's own conduct as well as the passenger's.",
-    "sourceRef": "Handbook p. 29, Smoking in taxis"
+    "explanation": "TfL uses a car as the comparison for passing space. A cyclist needs room to change position even though the cycle itself is narrow.",
+    "sourceRef": "Handbook p. 27, Cycle safety"
   },
   {
     "domain": "cabDriving",

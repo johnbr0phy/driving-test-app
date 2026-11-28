@@ -210,20 +210,20 @@
     "test": 2,
     "difficulty": 2,
     "format": "cloze",
-    "stem": "London Tribunals may order one party to pay the other's costs if that party [[1]].",
+    "stem": "A driver accepts a Heathrow short-journey ticket at 14:10 and drops off at 14:30. Direct return to the terminal rank is allowed until [[1]].",
     "blanks": [
       [
-        "rejected the discounted penalty",
-        "withdrew before the hearing date",
-        "lost on each ground of appeal",
-        "conducted the case unreasonably"
+        "15:30",
+        "14:40",
+        "15:00",
+        "15:10"
       ]
     ],
     "correct": [
       3
     ],
-    "explanation": "The tribunal can award costs where one side acts unreasonably. Losing the appeal does not in itself establish that ground.",
-    "sourceRef": "Handbook p. 34, What do I do if I get a PCN which I believe is unjustified?"
+    "explanation": "Heathrow allows one hour from accepting the first fare. The drop-off time does not restart that period.",
+    "sourceRef": "Handbook p. 9, Heathrow Airport"
   },
   {
     "domain": "cabRanks",

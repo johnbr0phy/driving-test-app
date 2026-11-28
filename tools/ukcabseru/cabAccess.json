@@ -117,7 +117,7 @@
     "test": 2,
     "difficulty": 2,
     "format": "single",
-    "stem": "Three relatives have a folding wheelchair each. How many chairs does the general assistance duty require per journey?",
+    "stem": "When carriage is safe and reasonable, how many wheelchairs at most does the general duty require per journey?",
     "options": [
       "None",
       "One",
@@ -127,7 +127,7 @@
     "correct": [
       1
     ],
-    "explanation": "One wheelchair is the limit of the general duty on a journey, provided it can be carried safely and reasonably. This is a minimum duty, not a ban on taking another chair.",
+    "explanation": "The general duty can require a driver to carry one wheelchair if it is safe and reasonable to do so. A driver may agree to carry another when that is possible.",
     "sourceRef": "Handbook p. 15, Providing mobility assistance"
   },
   {
@@ -171,18 +171,18 @@
     "test": 2,
     "difficulty": 3,
     "format": "single",
-    "passage": "A disabled passenger takes a cab seat, fastens their belt and says they are ready. Their companion closes the passenger door. A folded walker beside the driver still needs to go into the luggage compartment.",
-    "stem": "When is the earliest the meter can start for this journey?",
+    "passage": "A cab arrives at 10:00. By 10:02 its passenger is on board in their wheelchair with their other mobility aid stowed. The passenger finishes fastening their restraints and seat belt at 10:04. The driver pulls away at 10:06.",
+    "stem": "At which time could the driver first start the taximeter?",
     "options": [
-      "Once the walker is stowed",
-      "Once the passenger is seated",
-      "Once the first door is closed",
-      "Once the taxi moves off"
+      "10:04",
+      "10:02",
+      "10:06",
+      "10:00"
     ],
     "correct": [
       0
     ],
-    "explanation": "The passenger must be ready to travel and their mobility aids safely stored. Here the walker still needs loading after the passenger has taken a seat.",
+    "explanation": "The meter stays off while the passenger secures their wheelchair, even when they do it themselves. At 10:04 they are ready to travel with their equipment stowed.",
     "sourceRef": "Handbook p. 18, Starting and stopping the taximeter"
   },
   {
@@ -232,9 +232,9 @@
     "format": "single",
     "stem": "How does TfL illustrate the harness typically worn by a guide dog?",
     "options": [
-      "Black with white reflective bands",
-      "Yellow with red reflective bands",
-      "Red with white reflective bands",
+      "Black with fluorescent yellow stripes",
+      "White with fluorescent orange stripes",
+      "Black with fluorescent orange stripes",
       "White with fluorescent yellow stripes"
     ],
     "correct": [
@@ -266,18 +266,18 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "Which two features of an unfamiliar powerchair does TfL say to consider before carrying it?",
+    "stem": "Whose guidance describes the wheelchairs London taxis are designed to carry?",
     "options": [
-      "Seat height and ground clearance",
-      "Overall size and weight",
-      "Ground clearance and turning circle",
-      "Turning circle and weight"
+      "British Standards Institution",
+      "Department for Transport",
+      "Transport for London",
+      "Driver and Vehicle Standards Agency"
     ],
     "correct": [
       1
     ],
-    "explanation": "Alongside the loading advice of the wheelchair user, consider the size and weight of the chair and whether it can be secured in the passenger compartment.",
-    "sourceRef": "Handbook p. 16, Wheelchair users"
+    "explanation": "The Department for Transport publishes the wheelchair description in its guidance on access to taxis and private hire vehicles. Mobility scooters are assessed separately.",
+    "sourceRef": "Handbook p. 16, Mobility scooters"
   },
   {
     "domain": "cabAccess",
@@ -302,18 +302,18 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "Which document must a driver with an assistance-dog exemption carry at all times?",
+    "stem": "Which body confirmed that Islamic law allows trained assistance dogs in taxis driven by Muslims?",
     "options": [
-      "TfL exemption certificate",
-      "Medical report supporting the application",
-      "Copy of the signed application",
-      "Letter acknowledging the application"
+      "Shariah Council",
+      "Muslim Council of Britain",
+      "British Board of Scholars and Imams",
+      "Muslim Association of Britain"
     ],
     "correct": [
       0
     ],
-    "explanation": "TfL issues the certificate when it grants the exemption. Carry the certificate and display the accompanying sign whenever plying for hire.",
-    "sourceRef": "Handbook p. 17, Assistance dogs"
+    "explanation": "The handbook credits the Shariah Council with clarifying this point in 2002. Its guidance confirms that trained assistance dogs may accompany disabled passengers.",
+    "sourceRef": "Handbook p. 18, Dogs and Islamic law"
   },
   {
     "domain": "cabAccess",
@@ -339,20 +339,20 @@
     "test": 0,
     "difficulty": 2,
     "format": "multi",
-    "stem": "Which two updates does TfL particularly recommend for a passenger with sight loss during a trip?",
+    "stem": "Which two assistance-dog organisations does TfL show using red jackets?",
     "options": [
-      "Changes to the planned route",
-      "Updates to the fare estimate",
-      "Names of major junctions passed",
-      "Delays along the way"
+      "Dog AID",
+      "Dogs for Good",
+      "Support Dogs",
+      "Medical Detection Dogs"
     ],
     "select": 2,
     "correct": [
       0,
       3
     ],
-    "explanation": "A passenger may recognise how their usual journey feels. Telling them about a diversion or a hold-up helps explain why this trip feels different.",
-    "sourceRef": "Handbook p. 14, Assisting passengers"
+    "explanation": "TfL illustrates red jackets for Dog AID and Medical Detection Dogs. It shows Dogs for Good in green and Support Dogs in blue. Some assistance dogs have no jacket.",
+    "sourceRef": "Handbook p. 17, Assistance dogs"
   },
   {
     "domain": "cabAccess",

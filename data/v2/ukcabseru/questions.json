@@ -87,17 +87,17 @@
     "domain": "cabDriving",
     "difficulty": 2,
     "format": "single",
-    "stem": "A cab delivers a parcel, then takes a paying passenger home. Which leg qualifies for the driver's seat-belt exemption?",
+    "stem": "Below what age is the taxi driver responsible for checking that a child uses the required restraint?",
     "options": [
-      "The delivery leg only",
-      "The passenger leg only",
-      "Both legs",
-      "Neither leg"
+      "12 years",
+      "14 years",
+      "16 years",
+      "18 years"
     ],
     "correct": [
       1
     ],
-    "explanation": "Carrying a paying passenger qualifies for the exemption. A driver delivering a parcel must wear a seat belt, even when paid to make the delivery."
+    "explanation": "The driver must make sure a child under 14 uses the restraint required for that journey. The age threshold for this responsibility is separate from the rules about which restraint a younger child needs."
   },
   {
     "id": "CABSERU-T1-006",
@@ -167,17 +167,17 @@
     "domain": "cabCare",
     "difficulty": 2,
     "format": "single",
-    "stem": "TfL finds a driver behaved sexually inappropriately towards a passenger. Which licensing outcome does the handbook specify?",
+    "stem": "Which licensing outcome does TfL specify after a driver behaves sexually inappropriately towards a passenger?",
     "options": [
-      "Temporary licence suspension",
-      "Loss of the driver's licence",
-      "Formal warning on the licence record",
-      "Restriction on pre-booked work"
+      "Temporary suspension from driving taxis",
+      "Loss of the taxi driver's licence",
+      "Formal warning on the driver's licensing record",
+      "Shorter term for the driver's taxi licence"
     ],
     "correct": [
       1
     ],
-    "explanation": "TfL says a driver will lose their licence if unsuitable behaviour of this kind towards a passenger is established."
+    "explanation": "If TfL finds that a driver has behaved in this way towards a passenger, the driver will lose their taxi driver's licence."
   },
   {
     "id": "CABSERU-T1-010",
@@ -327,17 +327,17 @@
     "domain": "cabDriving",
     "difficulty": 2,
     "format": "single",
-    "stem": "Roadworks will delay a journey. Alongside the route and expected duration, what should you confirm before setting off?",
+    "stem": "A replacement tyre is the correct size. Which two ratings must also suit the make and model of taxi?",
     "options": [
-      "What the fare will be",
-      "Which payment method will be used",
-      "Who will sign the receipt",
-      "Whether a deposit will be paid"
+      "Speed and load",
+      "Wet grip and fuel efficiency",
+      "Load and wet grip",
+      "Fuel efficiency and speed"
     ],
     "correct": [
       0
     ],
-    "explanation": "TfL advises discussing the destination, route, delay and fare so the passenger knows what to expect. Confirming a payment method leaves the question of the fare unanswered."
+    "explanation": "The speed and load ratings must suit the vehicle as well as the tyre size. A wet-grip or fuel-efficiency rating cannot establish how much weight the tyre is designed to carry."
   },
   {
     "id": "CABSERU-T1-018",
@@ -625,19 +625,19 @@
     "domain": "cabFares",
     "difficulty": 2,
     "format": "cloze",
-    "stem": "A shared taxi uses the conversion table for a destination outside the fixed-fare list. Use the number of passengers [[1]].",
+    "stem": "Five people plan to share a taxi, four board and one leaves at the first stop. For an unlisted destination, use the conversion table for [[1]].",
     "blanks": [
       [
-        "booked by the marshal",
-        "aboard when the trip begins",
-        "aboard at the first drop-off",
-        "remaining at the final stop"
+        "three people",
+        "four people",
+        "two people",
+        "five people"
       ]
     ],
     "correct": [
       1
     ],
-    "explanation": "The table for other destinations uses the number sharing at the start. Journeys to the scheme's listed destinations already have fixed fares."
+    "explanation": "The conversion table uses the number actually sharing the cab when it departs. Four start the trip, although five planned to travel and only three remain after the first stop."
   },
   {
     "id": "CABSERU-T1-032",
@@ -777,7 +777,7 @@
     "domain": "cabAccess",
     "difficulty": 2,
     "format": "single",
-    "stem": "Three relatives have a folding wheelchair each. How many chairs does the general assistance duty require per journey?",
+    "stem": "When carriage is safe and reasonable, how many wheelchairs at most does the general duty require per journey?",
     "options": [
       "None",
       "One",
@@ -787,7 +787,7 @@
     "correct": [
       1
     ],
-    "explanation": "One wheelchair is the limit of the general duty on a journey, provided it can be carried safely and reasonably. This is a minimum duty, not a ban on taking another chair."
+    "explanation": "The general duty can require a driver to carry one wheelchair if it is safe and reasonable to do so. A driver may agree to carry another when that is possible."
   },
   {
     "id": "CABSERU-T2-003",
@@ -997,17 +997,17 @@
     "domain": "cabFares",
     "difficulty": 2,
     "format": "single",
-    "stem": "A documented network-wide outage prevents card payments. When does TfL advise warning a prospective passenger?",
+    "stem": "At what time on 24 December does the Christmas extra begin for London taxi journeys?",
     "options": [
-      "While discussing whether to take the fare",
-      "Just after agreeing to take the fare",
-      "When setting the meter at the start",
-      "When stopping the meter at the end"
+      "20:00",
+      "18:00",
+      "21:00",
+      "19:00"
     ],
     "correct": [
       0
     ],
-    "explanation": "TfL advises telling passengers before agreeing to the hiring that the widespread outage prevents card payment. An individual reader fault has its own reporting procedure."
+    "explanation": "The TfL fare card starts the Christmas extra at 20:00 on 24 December. It continues through Boxing Day until 06:00 the following morning."
   },
   {
     "id": "CABSERU-T2-014",
@@ -1138,18 +1138,18 @@
     "domain": "cabAccess",
     "difficulty": 3,
     "format": "single",
-    "passage": "A disabled passenger takes a cab seat, fastens their belt and says they are ready. Their companion closes the passenger door. A folded walker beside the driver still needs to go into the luggage compartment.",
-    "stem": "When is the earliest the meter can start for this journey?",
+    "passage": "A cab arrives at 10:00. By 10:02 its passenger is on board in their wheelchair with their other mobility aid stowed. The passenger finishes fastening their restraints and seat belt at 10:04. The driver pulls away at 10:06.",
+    "stem": "At which time could the driver first start the taximeter?",
     "options": [
-      "Once the walker is stowed",
-      "Once the passenger is seated",
-      "Once the first door is closed",
-      "Once the taxi moves off"
+      "10:04",
+      "10:02",
+      "10:06",
+      "10:00"
     ],
     "correct": [
       0
     ],
-    "explanation": "The passenger must be ready to travel and their mobility aids safely stored. Here the walker still needs loading after the passenger has taken a seat."
+    "explanation": "The meter stays off while the passenger secures their wheelchair, even when they do it themselves. At 10:04 they are ready to travel with their equipment stowed."
   },
   {
     "id": "CABSERU-T2-021",
@@ -1159,18 +1159,18 @@
     "domain": "cabCare",
     "difficulty": 3,
     "format": "single",
-    "passage": "TfL has upheld several passenger complaints about one driver. It offered opportunities for the driver to improve. Further complaints show that the behaviour has continued despite those measures.",
-    "stem": "Which action does the handbook say TfL may consider in this case?",
+    "passage": "TfL finds that complaints about one driver show a pattern of poor behaviour. Every opportunity to improve the driver's conduct has been tried. Further complaints describe the same behaviour.",
+    "stem": "Which two outcomes does TfL name for the taxi driver's licence in this case?",
     "options": [
-      "Making the licence conditional on a retest",
-      "Suspending or revoking the driver's licence",
-      "Reducing the term of the current licence",
-      "Restricting the licence to pre-booked work"
+      "Adding conditions or suspending it",
+      "Suspending it or revoking it",
+      "Shortening its term or adding conditions",
+      "Revoking it or shortening its term"
     ],
     "correct": [
       1
     ],
-    "explanation": "TfL can consider suspension or revocation where complaints establish poor behaviour and opportunities to improve it have been tried."
+    "explanation": "After all other opportunities to improve the behaviour have been tried, TfL may consider suspending or revoking the taxi driver's licence."
   },
   {
     "id": "CABSERU-T2-022",
@@ -1441,19 +1441,19 @@
     "domain": "cabRanks",
     "difficulty": 2,
     "format": "cloze",
-    "stem": "London Tribunals may order one party to pay the other's costs if that party [[1]].",
+    "stem": "A driver accepts a Heathrow short-journey ticket at 14:10 and drops off at 14:30. Direct return to the terminal rank is allowed until [[1]].",
     "blanks": [
       [
-        "rejected the discounted penalty",
-        "withdrew before the hearing date",
-        "lost on each ground of appeal",
-        "conducted the case unreasonably"
+        "15:30",
+        "14:40",
+        "15:00",
+        "15:10"
       ]
     ],
     "correct": [
       3
     ],
-    "explanation": "The tribunal can award costs where one side acts unreasonably. Losing the appeal does not in itself establish that ground."
+    "explanation": "Heathrow allows one hour from accepting the first fare. The drop-off time does not restart that period."
   },
   {
     "id": "CABSERU-T2-035",
@@ -1463,19 +1463,19 @@
     "domain": "cabDriving",
     "difficulty": 2,
     "format": "cloze",
-    "stem": "Someone smokes a cigarette during a hiring with the driver's permission. The people liable to a fine are [[1]].",
+    "stem": "When overtaking a cyclist, TfL advises leaving as much room as you would when passing [[1]].",
     "blanks": [
       [
-        "the proprietor and the passenger",
-        "the driver and the proprietor",
-        "the passenger and the driver",
-        "the booking agent and the passenger"
+        "a motorcycle",
+        "a delivery van",
+        "another car",
+        "a minibus"
       ]
     ],
     "correct": [
       2
     ],
-    "explanation": "Smoking tobacco in a taxi can lead to a fine for the passenger who smokes and for the driver who permits it. The rule covers the driver's own conduct as well as the passenger's."
+    "explanation": "TfL uses a car as the comparison for passing space. A cyclist needs room to change position even though the cycle itself is narrow."
   },
   {
     "id": "CABSERU-T2-036",
@@ -1529,9 +1529,9 @@
     "format": "single",
     "stem": "How does TfL illustrate the harness typically worn by a guide dog?",
     "options": [
-      "Black with white reflective bands",
-      "Yellow with red reflective bands",
-      "Red with white reflective bands",
+      "Black with fluorescent yellow stripes",
+      "White with fluorescent orange stripes",
+      "Black with fluorescent orange stripes",
       "White with fluorescent yellow stripes"
     ],
     "correct": [
@@ -1627,17 +1627,17 @@
     "domain": "cabFares",
     "difficulty": 2,
     "format": "single",
-    "stem": "A passenger retries a declined card without success. Which alternatives should the driver ask about next?",
+    "stem": "Four passengers share one cab. Two leave at Terminal 3 and two at Terminal 5. How many Heathrow drop-off extras can apply?",
     "options": [
-      "Another payment card or cash",
-      "An app transfer or a cheque",
-      "Cash or an online bank transfer",
-      "Another payment card or a bank draft"
+      "Two",
+      "Three",
+      "One",
+      "Four"
     ],
     "correct": [
       0
     ],
-    "explanation": "After a retry fails, TfL advises asking whether another card or cash is available. The next option for a passenger with neither is to offer a trip to the nearest cashpoint."
+    "explanation": "Heathrow charges per entry into a terminal drop-off zone. This taxi enters two different zones, regardless of the number of passengers."
   },
   {
     "id": "CABSERU-D-008",
@@ -1767,17 +1767,17 @@
     "domain": "cabAccess",
     "difficulty": 2,
     "format": "single",
-    "stem": "Which two features of an unfamiliar powerchair does TfL say to consider before carrying it?",
+    "stem": "Whose guidance describes the wheelchairs London taxis are designed to carry?",
     "options": [
-      "Seat height and ground clearance",
-      "Overall size and weight",
-      "Ground clearance and turning circle",
-      "Turning circle and weight"
+      "British Standards Institution",
+      "Department for Transport",
+      "Transport for London",
+      "Driver and Vehicle Standards Agency"
     ],
     "correct": [
       1
     ],
-    "explanation": "Alongside the loading advice of the wheelchair user, consider the size and weight of the chair and whether it can be secured in the passenger compartment."
+    "explanation": "The Department for Transport publishes the wheelchair description in its guidance on access to taxis and private hire vehicles. Mobility scooters are assessed separately."
   },
   {
     "id": "CABSERU-D-015",
@@ -1790,9 +1790,9 @@
     "stem": "Which details about people involved does TfL suggest including in a note about a safeguarding concern?",
     "options": [
       "Names, addresses and physical descriptions",
-      "Names, contact numbers and dates of birth",
-      "Addresses, dates of birth and contact numbers",
-      "Names, contact numbers and journey histories"
+      "Names, phone numbers and dates of birth",
+      "Addresses, phone numbers and relationships",
+      "Physical descriptions, dates of birth and relationships"
     ],
     "correct": [
       0
@@ -1867,17 +1867,17 @@
     "domain": "cabFares",
     "difficulty": 2,
     "format": "single",
-    "stem": "For a hiring ending outside Greater London, when should you agree a fixed price with the passenger?",
+    "stem": "For a trip ending outside Greater London, you agree £48 in advance. The meter reaches £54. What is the maximum payable?",
     "options": [
-      "As you first leave Greater London",
-      "Before setting off on the hiring",
-      "When you reach the agreed destination",
-      "As you switch to the return journey"
+      "£51",
+      "£48",
+      "£54",
+      "£45"
     ],
     "correct": [
       1
     ],
-    "explanation": "Agree the price before setting off and start the taximeter regardless. If no price was agreed, charge the metered fare."
+    "explanation": "When a fixed fare has been agreed for a trip ending outside Greater London, the agreed price caps the charge. The driver must still start the meter."
   },
   {
     "id": "CABSERU-D-020",
@@ -2007,17 +2007,17 @@
     "domain": "cabAccess",
     "difficulty": 2,
     "format": "single",
-    "stem": "Which document must a driver with an assistance-dog exemption carry at all times?",
+    "stem": "Which body confirmed that Islamic law allows trained assistance dogs in taxis driven by Muslims?",
     "options": [
-      "TfL exemption certificate",
-      "Medical report supporting the application",
-      "Copy of the signed application",
-      "Letter acknowledging the application"
+      "Shariah Council",
+      "Muslim Council of Britain",
+      "British Board of Scholars and Imams",
+      "Muslim Association of Britain"
     ],
     "correct": [
       0
     ],
-    "explanation": "TfL issues the certificate when it grants the exemption. Carry the certificate and display the accompanying sign whenever plying for hire."
+    "explanation": "The handbook credits the Shariah Council with clarifying this point in 2002. Its guidance confirms that trained assistance dogs may accompany disabled passengers."
   },
   {
     "id": "CABSERU-D-027",
@@ -2212,18 +2212,18 @@
     "domain": "cabLicensing",
     "difficulty": 3,
     "format": "single",
-    "stem": "Besides the badge number, what detail belongs on the afternoon driver's identifiers?",
-    "passage": "Two drivers share a cab. An All London driver finishes the morning shift and removes her identifiers. The suburban driver taking over puts his own identifiers in the windows. Both drivers hire the cab from the same proprietor.",
+    "stem": "Around which date should she expect that reminder?",
+    "passage": "A London cab owner checks her paperwork in July. Her driver licence runs until the following spring, but the taxi vehicle licence expires on 9 November this year. She makes a diary entry for the vehicle renewal reminder.",
     "options": [
-      "Issuing inspection centre",
-      "Vehicle licence number",
-      "Licensed suburban area",
-      "Name of the taxi proprietor"
+      "20 July",
+      "28 September",
+      "31 August",
+      "12 October"
     ],
     "correct": [
       2
     ],
-    "explanation": "A suburban driver's identifiers show the area covered by that driver's licence. Hiring the same cab does not make the proprietor or the vehicle licence number the other identifying detail."
+    "explanation": "The vehicle inspection provider normally sends the reminder about ten weeks before the vehicle licence expires. Ten weeks before 9 November is 31 August. The driver licence has a separate renewal timetable."
   },
   {
     "id": "CABSERU-D-037",
@@ -2233,19 +2233,19 @@
     "domain": "cabFares",
     "difficulty": 2,
     "format": "multi",
-    "stem": "A card terminal needs an engineer. Which two records from the provider should be available at a compliance check?",
+    "stem": "Which two police forces does TfL name for handing in a passenger's lost property at a station?",
     "options": [
-      "Acknowledgement of the fault report",
-      "Terminal's most recent service certificate",
-      "Details of the repair appointment",
-      "Log of the last completed transaction"
+      "City of London Police",
+      "British Transport Police",
+      "Metropolitan Police Service",
+      "Thames Valley Police"
     ],
     "select": 2,
     "correct": [
       0,
       2
     ],
-    "explanation": "Ask the provider to confirm the report and give the appointment details. TfL compliance officers may ask to see both while the repair is pending."
+    "explanation": "The handbook accepts station hand-ins to the Metropolitan Police or the City of London Police. A driver can also take the property directly to TfL's Lost Property Office."
   },
   {
     "id": "CABSERU-D-038",
@@ -2255,19 +2255,19 @@
     "domain": "cabAccess",
     "difficulty": 2,
     "format": "multi",
-    "stem": "Which two updates does TfL particularly recommend for a passenger with sight loss during a trip?",
+    "stem": "Which two assistance-dog organisations does TfL show using red jackets?",
     "options": [
-      "Changes to the planned route",
-      "Updates to the fare estimate",
-      "Names of major junctions passed",
-      "Delays along the way"
+      "Dog AID",
+      "Dogs for Good",
+      "Support Dogs",
+      "Medical Detection Dogs"
     ],
     "select": 2,
     "correct": [
       0,
       3
     ],
-    "explanation": "A passenger may recognise how their usual journey feels. Telling them about a diversion or a hold-up helps explain why this trip feels different."
+    "explanation": "TfL illustrates red jackets for Dog AID and Medical Detection Dogs. It shows Dogs for Good in green and Support Dogs in blue. Some assistance dogs have no jacket."
   },
   {
     "id": "CABSERU-D-039",

@@ -17,7 +17,7 @@ const americanCopy = /\b(?:practicing|practiced|colors?|colored|colorful|centers
 const ukExams = [...EXAMS, ...EXAMS_V2].filter(exam => regionOfTest(exam.id) === 'UK');
 const knownUK = [
   'aatl2', 'cemap', 'ukcemap2', 'ukcar', 'ukmoto', 'uklgv', 'ukpcv', 'ukadi', 'uksia',
-  'uk18ed', 'cscs', 'ukseru', 'ukfood', 'ukaplh', 'ukfaw', 'ukcare', 'uklitu',
+  'uk18ed', 'cscs', 'ukseru', 'ukcabseru', 'ukfood', 'ukaplh', 'ukfaw', 'ukcare', 'uklitu',
   'uknmc', 'timestables', 'ks2', 'elevenplus', 'gcsemaths', 'gcsehigher',
   'gcsescience', 'gcsecs', 'fsmaths',
 ];

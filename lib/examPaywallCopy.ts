@@ -27,6 +27,20 @@ const COPY: Record<Language, ExamPaywallCopy> = {
       "One payment, yours forever",
     ],
   },
+  nb: {
+    premium: (name) => [
+      `Flere øvingssett og prøver for ${name}`,
+      `Full statistikk over spørsmål du svarer feil på i ${name}`,
+      "Premium på alle Tigertest-prøver",
+      "Engangsbetaling",
+    ],
+    stats: (count, name) => [
+      `Se resultatene dine på alle ${count} spørsmål for ${name}`,
+      "Se hvilke spørsmål du oftest får feil på",
+      "Full statistikk på alle Tigertest-prøver",
+      "Engangsbetaling",
+    ],
+  },
   es: {
     premium: (s) => [
       `Los últimos pasos de práctica y exámenes de ${s}`,

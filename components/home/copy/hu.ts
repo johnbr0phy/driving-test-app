@@ -130,6 +130,7 @@ export const hu: HomeCopy = {
 
 /** Every country's name in Hungarian, for the country pills and "Gyakorló tesztek: <ország>". */
 export const countryNames: Record<string, string> = {
+  NO: "Norvégia",
   US: "Egyesült Államok", CA: "Kanada", UK: "Egyesült Királyság", IE: "Írország", AU: "Ausztrália", NZ: "Új-Zéland", IN: "India",
   PH: "Fülöp-szigetek", MY: "Malajzia", SG: "Szingapúr", HK: "Hongkong", AE: "Egyesült Arab Emírségek", ZA: "Dél-afrikai Köztársaság",
   NG: "Nigéria", KE: "Kenya", PK: "Pakisztán", SA: "Szaúd-Arábia", ES: "Spanyolország", PT: "Portugália", RO: "Románia", SE: "Svédország", GR: "Görögország",

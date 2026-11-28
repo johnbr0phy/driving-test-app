@@ -81,6 +81,7 @@ const CARD_FOOTERS: Record<string, string> = {
   pt: "Treino gratuito. Cada resposta explicada.",
   sv: "Gratis övning. Varje svar förklaras.",
   da: "Gratis øvelse. Hvert svar forklaret.",
+  nb: "Start gratis. Alle svar har en forklaring.",
   fi: "Ilmaista harjoittelua. Jokainen vastaus selitetään.",
   hu: "Ingyenes gyakorlás. Minden válasz elmagyarázva.",
   ro: "Exersare gratuită. Fiecare răspuns explicat.",

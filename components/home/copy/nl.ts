@@ -128,6 +128,7 @@ export const nl: HomeCopy = {
 
 /** Every country's name in Dutch, for the country pills and "Practice tests for <country>". */
 export const countryNames: Record<string, string> = {
+  NO: "Noorwegen",
   US: "Verenigde Staten", CA: "Canada", UK: "Verenigd Koninkrijk", IE: "Ierland", AU: "Australië", NZ: "Nieuw-Zeeland", IN: "India",
   PH: "Filipijnen", MY: "Maleisië", SG: "Singapore", HK: "Hongkong", AE: "Verenigde Arabische Emiraten", ZA: "Zuid-Afrika",
   NG: "Nigeria", KE: "Kenia", PK: "Pakistan", SA: "Saoedi-Arabië", ES: "Spanje", PT: "Portugal", RO: "Roemenië", SE: "Zweden", GR: "Griekenland",

@@ -1278,6 +1278,19 @@
     --brand-gradient-to: 292 24% 95%;
   }
 
+  [data-theme="nocarb"] {
+    --brand: 205 7% 34%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 205 7% 96%;
+    --brand-hover: 205 7% 32%;
+    --brand-dark: 205 7% 30%;
+    --brand-darker: 205 7% 22%;
+    --brand-muted: 205 7% 72%;
+    --brand-border: 205 7% 78%;
+    --brand-border-light: 205 7% 88%;
+    --brand-gradient-to: 213 20% 96%;
+  }
+
   [data-theme="schoolbus"] {
     --brand: 12 14% 46%;
     --brand-foreground: 0 0% 100%;
@@ -9383,6 +9396,18 @@
     --brand-darker: 280 24% 78%;
   }
 
+  .dark [data-theme="nocarb"] {
+    --brand: 205 7% 45.9%;
+    --brand-hover: 205 7% 37.9%;
+    --brand-light: 205 7% 13%;
+    --brand-gradient-to: 213 20% 11%;
+    --brand-border-light: 205 7% 24%;
+    --brand-border: 205 7% 34%;
+    --brand-muted: 205 7% 45%;
+    --brand-dark: 205 7% 65%;
+    --brand-darker: 205 7% 78%;
+  }
+
   .dark [data-theme="schoolbus"] {
     --brand: 12 14% 47.5%;
     --brand-hover: 12 14% 42%;
@@ -15518,4 +15543,3 @@ html[data-ltq="b"] .try-card {
   0% { transform: scale(1.25); }
   100% { transform: scale(1); }
 }
-

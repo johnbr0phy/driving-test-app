@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nocarb: {
+    answer: "Statens vegvesen administers Norway's Category B theory test for passenger cars and vans. Candidates have 90 minutes to answer 45 questions and need 38 correct to pass.",
+    rows: [
+      { label: "Questions", value: "45" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Pass mark", value: "38 correct of 45" },
+      { label: "Tigertest practice", value: "Four 50-question practice tests in Bokmål. Start for free." },
+    ],
+    basedOn: "Statens vegvesen's current Category B topic list and Norwegian traffic rules, checked November 2026.",
+    source: { name: "Statens vegvesen: Theory test", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/" },
+  },
   esccse: {
     answer:
       "Spain's CCSE (conocimientos constitucionales y socioculturales de España) is the test of constitutional and sociocultural knowledge required for Spanish nationality by residence, designed and run by the Instituto Cervantes. It has 25 closed questions in five tasks: 15 on government, law, rights and geography and 10 on culture, history and society. Most questions have three options with one correct; task 2 is true or false. Candidates have 45 minutes and pass (APTO) with 15 correct; wrong answers cost nothing. Minors are exempt. The Instituto Cervantes publishes a free manual with every question that can appear.",

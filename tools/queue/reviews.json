@@ -1,6 +1,15 @@
 {
   "_": "Second-reviewer checks of whole banks: a reviewer that did not write the questions answered every one without the key and its findings were fixed. One entry per check. /build-tests adds an entry for each test it ships. Read by scripts/test-progress.ts. Tests built before 2026-11-14 are not listed: their reviews were not recorded per test.",
   "reviews": {
+    "nocarb": [
+      {
+        "date": "2026-11-28",
+        "kind": "blind review at build",
+        "pr": 1080,
+        "findings": 55,
+        "note": "All 200 final keys matched independent answers. The first two full options-only reviews scored 170/200 and 159/200. Confirmed surface cues were rewritten, with independent follow-up passes on 14 changed items and then the last two. Counting the latest blind pick for each final item gives 154/200 (77%) with zero confirmed giveaways."
+      }
+    ],
     "schoolbus": [
       {
         "date": "2026-11-27",

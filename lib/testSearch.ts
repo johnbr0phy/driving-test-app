@@ -65,6 +65,7 @@ const GENERIC = new Set([
   "oefenen", "oefentoets", "oefenexamen", "toets", "vragen", // nl
   "prov", "övningsprov", "ovningsprov", "frågor", // sv
   "prøve", "prøver", "øvelsesprøve", "spørgsmål", // da
+  "øvingsprøve", "øvingsprøver", "spørsmål", // nb
   "koe", "kokeet", "harjoituskoe", "harjoituskokeet", "ilmainen", "kysymykset", // fi
   "vizsga", "teszt", "tesztek", "gyakorló", "ingyenes", "kérdések", // hu
   "chestionare", "gratuite", "întrebări", // ro

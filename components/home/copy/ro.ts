@@ -139,6 +139,7 @@ export const ro: HomeCopy = {
 
 /** Every country's name in Romanian, for the country pills and "Practice tests for <country>". */
 export const countryNames: Record<string, string> = {
+  NO: "Norvegia",
   US: "Statele Unite", CA: "Canada", UK: "Regatul Unit", IE: "Irlanda", AU: "Australia", NZ: "Noua Zeelandă", IN: "India",
   PH: "Filipine", MY: "Malaysia", SG: "Singapore", HK: "Hong Kong", AE: "Emiratele Arabe Unite", ZA: "Africa de Sud",
   NG: "Nigeria", KE: "Kenya", PK: "Pakistan", SA: "Arabia Saudită", ES: "Spania", PT: "Portugalia", RO: "România", SE: "Suedia", GR: "Grecia",

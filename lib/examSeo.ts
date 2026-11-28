@@ -71,7 +71,7 @@ export function siteShareMetadata(title: string): Metadata {
  * country's tag rather than "-US".
  */
 const LANGUAGE_LOCALE: Partial<Record<Language, string>> = {
-  sv: "sv-SE", da: "da-DK", fi: "fi-FI", hu: "hu-HU", ro: "ro-RO", el: "el-GR",
+  sv: "sv-SE", da: "da-DK", nb: "nb-NO", fi: "fi-FI", hu: "hu-HU", ro: "ro-RO", el: "el-GR",
 };
 
 /**

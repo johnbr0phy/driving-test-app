@@ -9,7 +9,7 @@
 
 import type { Language } from "@/i18n";
 
-export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL";
+export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL";
 
 /**
  * Every country with its own homepage. `lang` is the language its homepage is
@@ -40,6 +40,7 @@ export const REGIONS: { code: Region; name: string; short: string; inName: strin
   { code: "RO", name: "Romania", short: "RO", inName: "Romania", lang: "ro", locale: "ro-RO" },
   { code: "SE", name: "Sweden", short: "SE", inName: "Sweden", lang: "sv", locale: "sv-SE" },
   { code: "GR", name: "Greece", short: "GR", inName: "Greece", lang: "el", locale: "el-GR" },
+  { code: "NO", name: "Norway", short: "NO", inName: "Norway", lang: "nb", locale: "nb-NO" },
   { code: "DK", name: "Denmark", short: "DK", inName: "Denmark", lang: "da", locale: "da-DK" },
   { code: "HU", name: "Hungary", short: "HU", inName: "Hungary", lang: "hu", locale: "hu-HU" },
   { code: "BE", name: "Belgium", short: "BE", inName: "Belgium", lang: "nl", locale: "nl-BE" },
@@ -88,6 +89,7 @@ export function regionFromCountry(cc: string | null | undefined): Region | null 
     case "RO": return "RO";
     case "SE": return "SE";
     case "GR": return "GR";
+    case "NO": return "NO";
     case "DK": return "DK";
     case "HU": return "HU";
     case "BE": return "BE";
@@ -127,6 +129,7 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  nocarb: "NO",
   realestatebroker: "US",
   zafirearm: "ZA",
   appraiser: "US",
@@ -492,6 +495,14 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     testsSub: "Τεστ ΚΟΚ για δίπλωμα κατηγορίας Β: 200 ερωτήσεις με βάση τον Κώδικα Οδικής Κυκλοφορίας, σε km/h, για κυκλοφορία στα δεξιά, έξι τεστ των 30 ερωτήσεων, επιτυχία με 29, στα ελληνικά ή στα αγγλικά. Επίσης, η θεωρητική εξέταση για δίπλωμα μηχανής (Α1, Α2 και Α), στα αγγλικά, και οι εξετάσεις ΠΕΓΠ για την πολιτογράφηση και η πιστοποίηση προσωπικού ιδιωτικής ασφάλειας, στα ελληνικά.",
   },
   // In Danish (REGIONS[].lang), machine-written, pending native review.
+  NO: {
+    title: "Teoriprøve klasse B | Tigertest",
+    description: "Øv på teoriprøven for personbil med 200 egne spørsmål på bokmål. Start gratis uten konto.",
+    lead: "Øv på vikeplikt, skilt og norske trafikkregler med spørsmål på bokmål. Alle svar har en forklaring.",
+    cta: { label: "Teoriprøve klasse B", href: "/no/teoriprove-klasse-b" },
+    testsTitle: "Øvingsprøver i Norge",
+    testsSub: "Fire øvingsprøver og fire temabaserte øvingssett for førerkort klasse B.",
+  },
   DK: {
     title: "Gratis teoriprøve og øvelsesprøver på dansk | Tigertest",
     description: "Gratis øvelse til danske prøver: teoriprøven til kørekort B, indfødsretsprøven, medborgerskabsprøven, jagtprøven og teoriprøven til motorcykel. Egne spørgsmål, hvert svar forklaret. Ingen konto.",

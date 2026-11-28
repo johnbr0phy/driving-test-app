@@ -85,6 +85,7 @@ const BORROWED_SETS: Record<string, string> = {
   carscook: "foodhandler",
   carsrefrig: "epa608",
   carstruck: "caauto",
+  nocarb: "driving",
   frvtc: "driving",
   zafirearm: "capal",
   realestatebroker: "realestate",

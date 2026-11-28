@@ -17,6 +17,7 @@ const SKIP: Record<Language, string> = {
   nl: "Naar de hoofdinhoud",
   pt: "Saltar para o conteúdo principal",
   sv: "Hoppa till huvudinnehållet",
+  nb: "Gå til hovedinnholdet",
   da: "Gå til hovedindholdet",
   fi: "Siirry pääsisältöön",
   hu: "Ugrás a fő tartalomra",

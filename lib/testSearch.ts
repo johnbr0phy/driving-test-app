@@ -169,6 +169,18 @@ function testHit(test: TestCatalogEntry): SearchHit {
   return { key: test.id, test, title: test.name, subtitle: test.org, href: test.dashboardHref, region: regionOfTest(test.id) };
 }
 
+/** Match state-specific titles too, including short searches such as "texas life". */
+function variantTitleHits(terms: string[]): SearchHit[] {
+  return EXAM_VARIANTS.flatMap((v) => {
+    if (!v.jurisdiction || !nameRun(terms, words(v.jurisdiction.name.toLowerCase()))) return [];
+    const title = v.name.toLowerCase();
+    const titleWords = words(title);
+    if (!terms.every((t) => termIn(t, title, titleWords))) return [];
+    const test = TEST_CATALOG.find((t) => t.id === v.variantOf);
+    return test ? [{ key: v.id, test, title: v.name, subtitle: test.org, href: `${v.slug}/dashboard`, region: regionOfTest(test.id) }] : [];
+  });
+}
+
 /** DMV states named in the query, e.g. "texas permit test" or "ny dmv". */
 const DRIVING = /^(dmv|dps|mvd|bmv|rmv|permit|driving|driver|drivers|license|licence|learners?|written|knowledge|test|practice|exam|free|online|car|road|signs?|state|city)$/;
 const DRIVING_WORD = /^(dmv|dps|mvd|bmv|rmv|permit|driving|driver|drivers|license|licence|learners?)$/;
@@ -381,6 +393,10 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
   if (nameHits >= 4 || (acronym && nameHits > 0)) exact = exact.filter((x) => x.score > 0);
 
   const stateMatches = stateHits(allTerms);
+  const stateKeys = new Set(stateMatches.map((m) => m.hit.key));
+  for (const hit of variantTitleHits(terms)) {
+    if (!stateKeys.has(hit.key)) stateMatches.push({ hit, bareCode: false });
+  }
   if (exact.length > 0 || stateMatches.length > 0) {
     const drop = (h: SearchHit) => !(stateMatches.length && h.key === "dmv");
     // A bare code goes first unless a test is literally named it ("az" is also AZ-900).

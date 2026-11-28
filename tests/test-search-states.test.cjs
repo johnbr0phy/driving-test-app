@@ -2,6 +2,7 @@ require("tsx/cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { searchAllTests } = require("../lib/testSearch.ts");
+const { EXAM_VARIANTS } = require("../lib/exams.ts");
 
 const hrefs = (q) => searchAllTests(q, "US").hits.map((h) => h.href);
 
@@ -26,4 +27,42 @@ test("Texas personal lines searches open the dedicated license exam", () => {
     assert.equal(hrefs(query)[0], "/txpersonal/dashboard");
   }
   assert.deepEqual(hrefs("Texas property and casualty"), ["/property-casualty-insurance/tx/dashboard"]);
+});
+
+test("texas life finds both life exams while the name is being typed", () => {
+  for (const query of ["texas lif", "texas life", "Texas Life practice test", "life texas"]) {
+    const result = searchAllTests(query, "US");
+    assert.equal(result.fuzzy, false, query);
+    assert.ok(!result.partial, query);
+    assert.deepEqual(new Set(result.hits.map((h) => h.title)), new Set([
+      "Texas Life & Health Insurance Practice Test",
+      "Texas Life Agent Practice Test",
+    ]), query);
+    assert.ok(result.hits.some((h) => h.href === "/life-health-insurance/tx/dashboard"), query);
+  }
+});
+
+test("a specific life agent search excludes the combined life and health exam", () => {
+  assert.deepEqual(searchAllTests("texas life agent", "US").hits.map((h) => h.title), [
+    "Texas Life Agent Practice Test",
+  ]);
+});
+
+test("state variants stay scoped to the named state and are not duplicated", () => {
+  assert.deepEqual(hrefs("california life"), ["/life-health-insurance/ca/dashboard"]);
+  const texas = hrefs("texas");
+  assert.equal(texas.length, new Set(texas).size);
+  assert.ok(!hrefs("life").includes("/life-health-insurance/tx/dashboard"));
+});
+
+test("every state variant is discoverable by its state and the start of its exam name", () => {
+  for (const variant of EXAM_VARIANTS) {
+    const state = variant.jurisdiction.name;
+    const subject = variant.name.slice(state.length).trim().split(" ")[0];
+    for (const query of [`${state} ${subject}`, `${state} ${subject.slice(0, 3)}`]) {
+      const result = searchAllTests(query, "US");
+      assert.ok(result.hits.some((hit) => hit.key === variant.id), `${query} must include ${variant.id}`);
+      assert.ok(!result.fuzzy && !result.partial, query);
+    }
+  }
 });

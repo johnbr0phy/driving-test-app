@@ -173,13 +173,13 @@
     "questionId": "MLP-VEH-013",
     "category": "mlpVehicle",
     "question": "A tyre bursts while the car is moving. How should the driver bring it to rest?",
-    "optionA": "Firm grip and a controlled roll",
-    "optionB": "Hard footbrake and a straight wheel",
-    "optionC": "Quick turn and a handbrake stop",
-    "optionD": "Clutch down and a sharp turn",
+    "optionA": "Grip the wheel and allow it to roll",
+    "optionB": "Grip the wheel and press the footbrake",
+    "optionC": "Grip the wheel and apply the handbrake",
+    "optionD": "Grip the wheel and accelerate briefly",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The Malta Road Code advises gripping the steering wheel firmly and allowing the vehicle to roll to a stop at the roadside. Maintaining control is the priority after a burst."
+    "explanation": "The Road Code advises gripping the steering wheel firmly and allowing the vehicle to roll to a stop at the side of the road after a tyre bursts. Avoid substituting a braking manoeuvre."
   },
   {
     "type": "MTLPTV",
@@ -256,14 +256,14 @@
     "state": "ALL",
     "questionId": "MLP-VEH-019",
     "category": "mlpVehicle",
-    "question": "Which fuel-cap defect should a driver look for when checking the car for leaks?",
-    "optionA": "Faded exterior paint",
-    "optionB": "Scratched outer finish",
-    "optionC": "Perished sealing ring",
-    "optionD": "Dust on the outer cover",
+    "question": "Fuel spills on a petrol-station forecourt during refuelling. Who should be informed immediately?",
+    "optionA": "Vehicle rental booking agent",
+    "optionB": "Local council parking office",
+    "optionC": "Petrol-station attendant",
+    "optionD": "Vehicle insurer claims handler",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The Malta Road Code says the fuel-cap seal must not be torn, perished or missing. A securely fitted cap still needs a sound seal."
+    "explanation": "The Road Code directs drivers to report spilled fuel immediately to the petrol-station attendant. The station can then deal with the surface hazard."
   },
   {
     "type": "MTLPTV",
@@ -340,14 +340,14 @@
     "state": "ALL",
     "questionId": "MLP-VEH-025",
     "category": "mlpVehicle",
-    "question": "After adjusting the driving seat, what should be checked before switching on the engine?",
-    "optionA": "Seat is locked in position",
-    "optionB": "Seat is at lowest setting",
-    "optionC": "Backrest is fully upright",
-    "optionD": "Seat is at maximum distance",
+    "question": "A rear-facing child seat will occupy the front passenger seat. Which safety feature must be deactivated?",
+    "optionA": "Frontal passenger airbag",
+    "optionB": "Door-mounted side airbag",
+    "optionC": "Seat-belt pretensioner",
+    "optionD": "Active head restraint",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The Malta Road Code requires the driver to be comfortably seated and the seat firmly locked before switching on the engine. No single height or distance setting suits every driver."
+    "explanation": "A rear-facing child seat must not be placed in front of an active frontal airbag. The Road Code identifies the danger from the airbag deploying against that seat."
   },
   {
     "type": "MTLPTV",
@@ -494,14 +494,14 @@
     "state": "ALL",
     "questionId": "MLP-VEH-036",
     "category": "mlpVehicle",
-    "question": "A load is securely fastened but stacked unusually high. Which risk still needs checking?",
-    "optionA": "Wheels locking during coasting",
-    "optionB": "Clutch slipping while in neutral",
-    "optionC": "Gearbox disengaging during braking",
-    "optionD": "Vehicle overturning on bends",
+    "question": "A trailer obscures the car driver's rearward view. Which equipment does the Road Code require?",
+    "optionA": "Interior panoramic mirror",
+    "optionB": "Rear parking sensors",
+    "optionC": "Rear-window wide-angle lens",
+    "optionD": "Towing mirrors",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The Road Code requires load height not to endanger vehicle stability. Secure fastening addresses movement of the load, but does not remove the stability concern."
+    "explanation": "The Road Code requires towing mirrors when the trailer or load obscures the rearward view or is wider than the vehicle. The other devices do not replace that stated requirement."
   },
   {
     "type": "MTLPTV",
@@ -958,12 +958,12 @@
     "category": "mlpSafety",
     "question": "An intoxicated passenger threatens immediate violence. Which number should the driver use for urgent assistance?",
     "optionA": "112",
-    "optionB": "119",
-    "optionC": "116006",
+    "optionB": "116006",
+    "optionC": "179",
     "optionD": "80002000",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Malta Police directs people facing immediate danger or a situation becoming violent to call 112. The police non-emergency line is 119; 80002000 is an outgoing caller ID, not an assistance number."
+    "explanation": "Current Malta Police guidance directs someone in immediate danger or facing violence to call 112. Victim-support and general support numbers do not replace emergency dispatch; 80002000 is an outgoing caller ID."
   },
   {
     "type": "MTLPTV",
@@ -1110,14 +1110,14 @@
     "state": "ALL",
     "questionId": "MLP-SAF-040",
     "category": "mlpSafety",
-    "question": "A collision caller has described the casualties. Which location detail is essential for directing emergency services?",
-    "optionA": "The journey destination in the booking",
-    "optionB": "The nearest vehicle-recovery depot",
-    "optionC": "The home address of the injured driver",
-    "optionD": "The exact scene of the collision",
+    "question": "After describing crash casualties, which information best identifies the scene for emergency services?",
+    "optionA": "Town name and total journey distance",
+    "optionB": "Travel direction and journey start point",
+    "optionC": "Pickup point and planned arrival time",
+    "optionD": "Road name and precise scene landmark",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Emergency services need the exact incident location to reach casualties. A journey destination or administrative address may be far from the collision."
+    "explanation": "The Road Code asks for the exact incident location. A road and precise scene landmark locate it more directly than a general town or details of the intended journey."
   },
   {
     "type": "MTLPTV",
@@ -1264,14 +1264,14 @@
     "state": "ALL",
     "questionId": "MLP-LAW-003",
     "category": "mlpLaw",
-    "question": "During an LPTV journey, how must the driver make the permit tag available to passengers?",
-    "optionA": "Wear it beneath the outer jacket",
-    "optionB": "Keep it with the vehicle logbook",
-    "optionC": "Fix it visibly inside the vehicle",
-    "optionD": "Display it at the operating centre",
+    "question": "While driving an LPTV, which position is prescribed for the driver permit tag?",
+    "optionA": "Worn on the left side of the chest",
+    "optionB": "Worn on the right side of the chest",
+    "optionC": "Fixed visibly inside the vehicle",
+    "optionD": "Fixed on the outside of the windscreen",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Regulation 44 requires the tag to be fixed inside the vehicle where passengers can see it. The on-duty chest position applies when the driver is not driving."
+    "explanation": "The tag must be fixed visibly inside the vehicle while driving. The left-chest position is the separate rule for being on duty without driving."
   },
   {
     "type": "MTLPTV",
@@ -1418,14 +1418,14 @@
     "state": "ALL",
     "questionId": "MLP-LAW-014",
     "category": "mlpLaw",
-    "question": "Which additional personal authorisation is needed to drive LPTVs beyond holding the appropriate ordinary driving licence?",
-    "optionA": "A passenger vehicle VRT certificate",
-    "optionB": "A valid LPTV driver permit",
-    "optionC": "An airport parking registration",
-    "optionD": "A vehicle hire operator licence",
+    "question": "Which authorisation must a driver hold to provide LPTV services beyond the ordinary driving licence?",
+    "optionA": "Taxi driver permit",
+    "optionB": "Light passenger transport driver permit",
+    "optionC": "Driver CPC qualification card",
+    "optionD": "International driving permit",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Regulation 38 requires a valid driver permit to act as an LPTV driver. Vehicle inspection and operator documents do not substitute for the driver's personal authorisation."
+    "explanation": "Regulation 38 requires the LPTV driver permit. An authorisation for taxi driving or heavier passenger transport is not the personal permit specified for this service."
   },
   {
     "type": "MTLPTV",
@@ -1502,14 +1502,14 @@
     "state": "ALL",
     "questionId": "MLP-LAW-020",
     "category": "mlpLaw",
-    "question": "What is the operating centre of an LPTV business under the regulations?",
-    "optionA": "Any authorised roadside waiting place",
-    "optionB": "Premises used solely for vehicle repairs",
-    "optionC": "Every location where a booking is made",
-    "optionD": "Offices coordinating services and records",
+    "question": "Which premises constitute the operating centre under the light passenger transport regulations?",
+    "optionA": "Garage and cleaning facility",
+    "optionB": "Workshop and inspection bay",
+    "optionC": "Break room and shift desk",
+    "optionD": "Dispatch and records office",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The operating centre is the administrative office from which services are coordinated and controlled and records are kept. It is not simply a place where a vehicle waits."
+    "explanation": "The operating centre is the administrative office from which services are coordinated and controlled and records are kept. Garaging and maintenance facilities have separate functions."
   },
   {
     "type": "MTLPTV",
@@ -1544,14 +1544,14 @@
     "state": "ALL",
     "questionId": "MLP-LAW-023",
     "category": "mlpLaw",
-    "question": "How must an LPTV operator publicise fees when advertising services on its website and other marketing media?",
-    "optionA": "Provide fees only after payment",
-    "optionB": "Publish fees at annual renewal",
-    "optionC": "Include fees in those advertising media",
-    "optionD": "Show fees only in the vehicle logbook",
+    "question": "Where must an LPTV operator publish its service fees under regulation 16?",
+    "optionA": "Booking confirmations and receipts",
+    "optionB": "Vehicle interior and driver permit tag",
+    "optionC": "Website and other advertising media",
+    "optionD": "Garage entrance and operating licence",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Regulation 16 requires fees to be publicised on the operator's website and other media used to advertise the services. A private operational record does not meet that advertising duty."
+    "explanation": "Regulation 16 requires fees on the operator's website and in the other media it uses to advertise the service. The listed operational and transaction records do not replace that publication duty."
   },
   {
     "type": "MTLPTV",
@@ -1600,14 +1600,14 @@
     "state": "ALL",
     "questionId": "MLP-LAW-027",
     "category": "mlpLaw",
-    "question": "An LPTV driver remains inside the parked vehicle. Which parking requirements continue despite the time-limit exception?",
-    "optionA": "The ordinary unattended time limit",
-    "optionB": "A compulsory new booking each hour",
-    "optionC": "Required distances from stands and stops",
-    "optionD": "A passenger present throughout the wait",
+    "question": "An LPTV driver remains inside while parked between trips. Which regulatory parking limits apply?",
+    "optionA": "Time cap applies; distance rules are lifted",
+    "optionB": "Both time and distance limits apply",
+    "optionC": "Distance rules apply; time cap is lifted",
+    "optionD": "Both time and distance limits are lifted",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Regulation 17 removes the time requirement while the driver remains in the vehicle, but expressly retains the distance requirements. Being attended does not allow waiting beside a protected taxi stand."
+    "explanation": "Regulation 17 exempts an attended vehicle from the time limit but expressly retains distance requirements. The driver staying inside does not permit waiting too close to a protected stand or stop."
   },
   {
     "type": "MTLPTV",
@@ -1712,14 +1712,14 @@
     "state": "ALL",
     "questionId": "MLP-LAW-035",
     "category": "mlpLaw",
-    "question": "Which journey times must appear in the operator's log for each hired LPTV?",
-    "optionA": "First enquiry and payment times",
-    "optionB": "Shift start and meal-break times",
-    "optionC": "Departure and arrival times",
-    "optionD": "Vehicle service and cleaning times",
+    "question": "Which pair of times must appear in the operator's log for each hired LPTV?",
+    "optionA": "Booking and departure",
+    "optionB": "Pickup and payment",
+    "optionC": "Departure and arrival",
+    "optionD": "Arrival and payment",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Regulation 18 requires the date and departure and arrival times of each hired vehicle. Shift records and maintenance records serve different purposes."
+    "explanation": "The log must contain departure and arrival times for each hired vehicle. Booking or payment times do not substitute for those prescribed journey records."
   },
   {
     "type": "MTLPTV",
@@ -1740,14 +1740,14 @@
     "state": "ALL",
     "questionId": "MLP-LAW-037",
     "category": "mlpLaw",
-    "question": "Besides the driver's name, which driver identifier must be included in the statutory LPTV journey log?",
+    "question": "Besides the driver's name, which driver identifier must appear in the statutory LPTV journey log?",
     "optionA": "Driver permit number",
-    "optionB": "Booking-platform screen name",
-    "optionC": "Driving instructor reference",
-    "optionD": "Medical certificate serial number",
+    "optionB": "Ordinary driving licence number",
+    "optionC": "Identity card number",
+    "optionD": "Tax identification number",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The log must identify the driver by name and driver permit number. A platform alias does not replace the permit identifier required by regulation 18."
+    "explanation": "Regulation 18 specifies the name and driver permit number. The other official identifiers are not the driver field required by this provision."
   },
   {
     "type": "MTLPTV",
@@ -1993,13 +1993,13 @@
     "questionId": "MLP-LAW-055",
     "category": "mlpLaw",
     "question": "Before activating an LPTV vehicle profile, which equipment certificate must the intermediary platform collect?",
-    "optionA": "Brake dynamometer calibration certificate",
-    "optionB": "Replacement tyre fitting certificate",
+    "optionA": "Tracking-device installation certificate",
+    "optionB": "Seat-belt anchorage inspection report",
     "optionC": "Complete safety-kit certification",
-    "optionD": "Wheel-alignment measurement certificate",
+    "optionD": "Child-restraint fitting certificate",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Regulation 66A lists complete safety-kit certification among the information required before a vehicle profile is activated. It does not substitute the workshop records named in the other options."
+    "explanation": "Regulation 66A specifies certification of a complete safety kit among the required vehicle documents. Other vehicle equipment records do not substitute for that certification."
   },
   {
     "type": "MTLPTV",
@@ -2538,14 +2538,14 @@
     "state": "ALL",
     "questionId": "MLP-SVC-006",
     "category": "mlpService",
-    "question": "Where must the required notice prohibiting smoking be affixed inside a light passenger transport vehicle?",
-    "optionA": "Beside the fuel-filler release",
-    "optionB": "Clearly visible to passengers",
-    "optionC": "Inside the registration folder",
-    "optionD": "Behind the driver's sun visor",
+    "question": "Who is prohibited from smoking while an LPTV is being used for hire?",
+    "optionA": "Driver and front-seat passenger",
+    "optionB": "Driver and every passenger",
+    "optionC": "Passengers other than the hirer",
+    "optionD": "Driver without any passenger aboard",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "S.L. 65.33 requires a no-smoking notice clearly visible to passengers. Keeping a notice among the documents does not satisfy its display requirement."
+    "explanation": "Regulation 27 prohibits smoking by any passenger or driver while the vehicle is used on hire. The rule is not limited to the front seat or to people other than the hirer."
   },
   {
     "type": "MTLPTV",
@@ -2678,14 +2678,14 @@
     "state": "ALL",
     "questionId": "MLP-SVC-016",
     "category": "mlpService",
-    "question": "Why does Heritage Malta advise checking individual sites before planning a visit requiring step-free access?",
-    "optionA": "Seasonal visitor quotas",
-    "optionB": "Different ticket payment methods",
-    "optionC": "Local parking tariff changes",
-    "optionD": "Historic building constraints",
+    "question": "Who has the statutory duty to keep an LPTV clean at all times?",
+    "optionA": "Booking intermediary",
+    "optionB": "Vehicle maintenance contractor",
+    "optionC": "Passenger making the booking",
+    "optionD": "Licensed operator",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Heritage Malta explains that some sites occupy historic buildings where wheelchair and step-free access may be limited. Its individual site information identifies the available facilities."
+    "explanation": "Regulation 33 places the continuing cleanliness duty on the operator. It also makes the operator responsible for keeping the vehicle and its equipment in good order and repair."
   },
   {
     "type": "MTLPTV",
@@ -2763,13 +2763,13 @@
     "questionId": "MLP-SVC-022",
     "category": "mlpService",
     "question": "A connection fails during Gozo Channel online payment. Which details does its FAQ request for tracing it?",
-    "optionA": "Name, postal address and vehicle model",
-    "optionB": "Name, email address and date",
-    "optionC": "Email address, sailing time and destination",
-    "optionD": "Telephone number, nationality and car colour",
+    "optionA": "Booking reference, card type and sailing time",
+    "optionB": "Name, purchase email and transaction date",
+    "optionC": "Payment amount, bank name and card last digits",
+    "optionD": "Passenger count, route and payment method",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "For an interrupted payment, Gozo Channel asks for the customer name, purchase email address and transaction date. These help it trace the attempted purchase."
+    "explanation": "For an interrupted payment, Gozo Channel asks for the customer name, the email used to purchase and the transaction date. Other transaction details do not replace this specified combination."
   },
   {
     "type": "MTLPTV",

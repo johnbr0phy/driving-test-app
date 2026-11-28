@@ -6,6 +6,7 @@ import { doc, getDoc, updateDoc, runTransaction } from 'firebase/firestore';
 import { compactCompletedTests, expandCompletedTests } from '@/lib/testHistoryCompact';
 import { isMcpProgressConflict } from '@/lib/mcpProgressGuard';
 import { createSaveQueue } from '@/lib/saveQueue';
+import { readAccount } from '@/lib/accountLoad';
 import { Region, isRegion } from "@/lib/region";
 import { db } from '@/lib/firebase';
 import { trackQuestionsAnswered } from '@/lib/analytics';
@@ -1045,7 +1046,7 @@ export const useStore = create<AppState>()(
       loadUserData: async (userId: string) => {
         let movedLegacyIds = false;
         try {
-          const userDoc = await getDoc(doc(db, 'users', userId));
+          const userDoc = await readAccount(userId);
           captureMcpProgressRevision(userId, 'catalog', userDoc.data());
           if (userDoc.exists()) {
             // Old ids of exams that moved (ASWB Clinical shared K53 Code 3's block).

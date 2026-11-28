@@ -912,6 +912,10 @@ const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
     "color": "hsl(222, 90%, 46%)",
     "tint": "hsl(222, 80%, 96%)"
   },
+  "ukcabseru": {
+    "color": "hsl(214, 13%, 25%)",
+    "tint": "hsl(214, 13%, 96%)"
+  },
   "ukseru": {
     "color": "hsl(232, 80%, 43%)",
     "tint": "hsl(232, 80%, 96%)"

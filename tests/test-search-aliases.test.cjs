@@ -9,6 +9,11 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 const CASES = [
   ["cmfas m8", "SG", "sgm8"],
   ["module 8 collective investment schemes", "SG", "sgm8"],
+  ["seru", "UK", "ukseru"],
+  ["tfl seru", "UK", "ukseru"],
+  ["private hire seru", "UK", "ukseru"],
+  ["black cab seru", "UK", "ukcabseru"],
+  ["london taxi seru", "UK", "ukcabseru"],
   ["red seal refrigeration", "CA", "carsrefrig"],
   ["red seal truck and transport", "CA", "carstruck"],
   ["310t", "CA", "carstruck"],

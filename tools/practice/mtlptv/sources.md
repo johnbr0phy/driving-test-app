@@ -53,3 +53,9 @@ Excluded: exam-administration trivia; fees and fines; dated departure times; out
 - https://www.vallettaferryservices.com/
 
 Current adult resuscitation questions use ERC 2025 basic life support guidance, pages 2-5. Dated Road Code pulse-check and compression-rate wording was excluded. Route and institution-specific access facts are scoped to the named primary service, not asserted as general law. No fares or timetables are tested.
+
+## Post-draft revision sources
+
+On 28 November 2026 the independent keyless full-bank pass answered 200/200 as keyed and identified one ambiguous numerical clearance and twelve weak distractor sets. The pedestrian-clearance figure was removed because Road Code pages 94 and 120 conflict; the replacement asks when to wait behind. Weak items were rewritten from source rows. Revised questions require fresh independent review before a completion claim.
+
+Passenger incident additions use Malta Police primary guidance: https://pulizija.gov.mt/en/crime/ (immediate danger and violence, 112); https://pulizija.gov.mt/en/caller-80002000/ (outgoing caller ID and non-emergency contact); https://pulizija.gov.mt/en/file-a-report/ (ended incidents without immediate threat and online callback); https://pulizija.gov.mt/wp-content/uploads/2024/12/Blue-Lives-July-2022.pdf page 38 (civil matters within reporting scope). Taking a report does not classify every unpaid fare as a crime. Road Code rules 158-159 support recovery from agitation and avoiding passenger arguments; rule 166 supplies the town/village speed limit. The current police guidance governs emergency contact selection where older Road Code text differs.

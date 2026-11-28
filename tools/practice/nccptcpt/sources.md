@@ -404,3 +404,151 @@ Usable concepts: single versus multiple sets, circuit versus opposing-muscle sup
 - Technique: six fundamental patterns and their variations; lunge regressions; selected squat/RDL/bench/row/pulldown execution; demonstration/cues/feedback; grips, bench contact, machine fit and axis alignment; spotting communication and assistance; core control; stretching-mode distinctions.
 
 Still exclude unsupported exact disease-specific dosage/medication rules, detailed proprietary assessments, and machine-specific settings beyond the general axis-alignment principle. Each numerical or technique item must remain tied to the source's context.
+
+## Intake and professional primary instruction
+
+# NCCPT-CPT intake/evaluation and professional source map
+
+Research date: 2026-11-28. Private research only; no questions authored or future authored items read. Target: 24 intake/evaluation and 10 professional items across two representative blocks. These are source-capacity estimates, not additional official subweights.
+
+## Coverage judgment
+
+Broad, substantive coverage is sufficient for a bounded general intake/professional bank using owner conduct rules, ISSA instruction, CDC/NIH original guidance, and directly published NSCA procedure. It is NOT sufficient for detailed current ACSM medical-clearance algorithms, skinfold caliper sites/equations, laboratory body-fat methods, maximal testing protocols, or specific cardiorespiratory test norms. Do not imply these were read in the owner-listed paid textbooks. No indispensable paid standard is needed for the narrower supported concepts below. Record the substitute-source limitation in sources.md.
+
+A possible distinct intake allocation: history/screening and referral 4; BMI/body composition/waist interpretation 4; measurement reproducibility 3; performance assessment selection and protocol 6; baseline/monitoring and SMART goals 4; observational assessment and understandable instructions 3. Professional coverage: scope/referral 2; records/privacy 2; client welfare and truthful qualifications 2; professional/general liability distinction 1; target audience/business goals 1; retention 1; ongoing competence 1. Do not fill the allocation with repeated referral/common-sense variants. Cardiorespiratory assessment protocol is still a gap.
+
+## Directly read sources and bounded facts
+
+### IP01 - ISSA assessment overview
+URL: https://www.issaonline.com/blogs/online-training/how-to-do-fitness-assessments-for-online-clients-that-work
+Title: Fitness Assessments for Online Personal Training Clients. February 5, 2024. Saved: issa-assess.txt. Read substantive body.
+Locators: importance of assessment; initial assessment; ongoing assessment; questionnaires/consultation; movement assessment; quantitative assessment.
+Facts: establish baseline before program, compare subsequent results, adapt programming; choose tests for individual goals and capabilities; consultation clarifies unclear health-form responses; tape measurements require instruction and repeatable technique. Changes need sufficient elapsed training time to be meaningful.
+Brief quotation: "Assessments are essential for many reasons:"
+Limits: Do not treat a PAR-Q as legally equivalent to informed consent. Do not adopt generic body-fat calculator suggestions or a universal retesting interval.
+
+### IP02 - ISSA repeatability and assessment implementation
+URL: https://www.issaonline.com/blogs/training-tips/how-to-perform-virtual-fitness-assessments
+Title: How to Perform Virtual Fitness Assessments. February 5, 2024. Saved: issa-repeat.txt. Read substantive body.
+Locators: Importance of Assessments; Keys to Success; Health History, Biometric, Postural, Movement, Strength and Performance Assessments.
+Facts: match assessment to client goals; document results, cues, difficulties, and method; biometric measures need the same anatomical landmarks on repeat trials; record the landmark distance if appropriate; weigh at a consistent time of day; front/back/side relaxed views inform posture observation; cues should be understandable; avoid remotely administering a test needing a spotter when none is available.
+Brief quotation: "clients need to know what to do and how to measure consistently to get accurate data."
+Limits: photos/video require privacy and appropriate consent. A posture observation is not a diagnosis. Body measurements do not establish whether a client complied with a program.
+
+### IP03 - CDC BMI FAQ
+URL: https://www.cdc.gov/bmi/faq/index.html
+Title: About Body Mass Index (BMI). June 28, 2024. Saved: cdc-bmi.txt. Read substantive page.
+Locators: What is BMI?; What are the limitations of BMI?; How is BMI calculated?; adult/child interpretation sections.
+Facts: BMI is weight in kilograms divided by height in metres squared; it is a screening measure, not a direct measurement of fat; it cannot identify fat distribution or distinguish muscle/bone from fat. Interpret with additional information. Adult interpretation differs from childhood age/sex percentiles.
+Quotation: "BMI cannot distinguish fat mass from lean body mass (muscle and bone)."
+Limits: no diagnosis from a BMI alone; do not classify a muscular client's adiposity from BMI alone.
+
+### IP04 - NIDDK BMI and waist
+URL: https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/am-i-healthy-weight
+Title: Am I at a Healthy Weight? Saved: nih-waist.txt. Read BMI and waist-size sections.
+Facts: waist size adds information about abdominal fat distribution; BMI can overstate adiposity in muscular people; age-related body-composition change may occur without a corresponding BMI change.
+Brief quotation: "A large waist size can increase the risk for health problems related to obesity."
+Limits: omit universal waist-risk cutoffs or individualized weight-loss prescriptions; do not diagnose disease.
+
+### IP05 - NHLBI waist measurement
+URL: https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-weight
+Title: Heart-Healthy Living: Aim for a Healthy Weight. Updated December 11, 2025. Read browser full body; original older /health/educational/lose_wt/risk.htm redirects here.
+Locator: Measuring waist circumference.
+Fact: in this protocol, measure standing, around the middle just above hipbones, after breathing out.
+Quotation: "Measure your waist just after you breathe out."
+Limits: name this protocol if testing location; other anthropometric protocols use other landmarks. Do not mix landmarks between repeat assessments.
+
+### IP06 - Original BIA experimental study, abstract only
+URL: https://pubmed.ncbi.nlm.nih.gov/37335581/
+Title: The effect of acute hydration on body composition assessed by multi-frequency and single-frequency bioelectrical impedance. 2023.
+Read actual PubMed abstract through web tool. Direct download produced a challenge page, NOT article text; bia-study.txt is not usable source content.
+Locator: Abstract, Methods/Results/Conclusions. Thirty-nine participants were tested before/after water ingestion; body-composition estimates changed. Authors support standardizing hydration conditions for multi-frequency BIA.
+Use only the concept that differences in hydration/measurement conditions can influence apparent body-fat results; do not interpret every short-term change as tissue gain/loss. No exact percentage, direction, device generalization, or hydration prescription. Full study not read; optional corroboration rather than indispensable source.
+
+### IP07 - Authorized ACSM questionnaire and algorithm reprint
+URL: https://contentcdn.eacefitness.com/assets/certification/ace-answers/forms/pt/21_Exercise_Preparticipation_Health-Screening_Questionnaire_For_Exercise_Pros.pdf
+Title: Exercise Preparticipation Health-Screening Questionnaire for Exercise Professionals. Saved: screen.pdf. Read three PDF pages. Reprinted with permission from ACSM Guidelines for Exercise Testing and Prescription, 10th edition (2018).
+Locators: p1 questionnaire; pp2-3 algorithm/definitions.
+Facts: screening considers symptoms, known cardiovascular/metabolic/renal disease, current physical activity, and intended exercise intensity. Symptoms such as exertional chest discomfort or unexplained dizziness/fainting warrant stopping and medical evaluation/clearance.
+Limits: owner bibliography lists 11th edition; this is 10th. Do not test edition-sensitive exact activity definitions, cutoffs, timelines, or clearance branches as current owner standard. This is a genuine clinical practice form, not exam/sample questions. No material from prep questions used.
+
+### IP08 - Authors' ACSM-journal manuscript
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6411298/
+Title: Preparticipation Screening Prior to Physical Activity in Community Lifestyle Interventions. Armstrong et al., 2018, Translational Journal ACSM 3(22), 176-180. DOI: 10.1249/TJX.0000000000000073. Saved: acsm-manuscript.txt. Read substantive manuscript.
+Locators: In With the New; Current Exercise Participation; Known Disease; Signs and Symptoms; Implications.
+Facts: screening dimensions as above; older risk-factor counting differs from updated approach; asymptomatic inactive adults without known disease can start at lower intensity and progress; emergency preparedness includes trained personnel and practical emergency arrangements.
+Limits: dated author commentary, NOT an official endorsed current ACSM standard; manuscript explicitly disclaims ACSM endorsement. Supports general principles only. Parent handles emergency content to avoid cross-domain duplicates.
+
+### IP09 - CDC 30-second Chair Stand
+URL: https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-30sec-508.pdf
+Title: 30-Second Chair Stand. 2017. Saved: chair.pdf. Read one-page original protocol.
+Locator: Purpose; Equipment; Directions; scoring.
+Facts: assesses leg strength/endurance; standardized chair and arm-crossed starting position; count full stands during 30 seconds. Needing arms changes the protocol; examiner remains nearby for safety.
+Quotation: "Purpose: To test leg strength and endurance"
+Limits: CDC STEADI older-adult population. Do not apply older-adult reference table to all adults or turn a score into diagnosis.
+
+### IP10 - CDC Timed Up & Go
+URL: https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-tug-508.pdf
+Title: Timed Up & Go (TUG). 2017. Saved: tug.pdf. Read one-page original protocol.
+Locator: Purpose and Directions.
+Facts: mobility assessment; start seated, stand, walk to a line 3 metres/10 feet away at normal pace, turn, return and sit. Start timing on Go, stop when seated again; normal footwear and a walking aid if needed; examiner stays nearby.
+Quotation: "Purpose: To assess mobility"
+Limits: avoid fall-risk cutoff or neurological interpretation outside appropriate clinical context. Do not substitute running for the standardized walking task.
+
+### IP11 - CDC Four-Stage Balance Test
+URL: https://www.cdc.gov/steadi/media/pdfs/steadi-assessment-4stage-508.pdf
+Title: The 4-Stage Balance Test. Read original two-page protocol via browser.
+Locators: Purpose; Directions; illustrated positions.
+Facts: static balance; progressively challenging foot positions; each held 10 seconds before advancing; stop progression when unable to hold the position. Eyes open and tester close for safety. Positions: feet together, semitandem, tandem, one leg.
+Quotation: "Purpose: To assess static balance"
+Limits: protocol-specific supervised testing; not generic advice to remove someone's walking aid, nor a universal diagnostic threshold.
+
+### IP12 - NSCA/Human Kinetics original published excerpt
+URL: https://www.nsca.com/certification/tsac-f/essentials-of-tactical-strength-training-and-conditioning-2nd-edition/excerpts/assesment-protocols-for-military-personnel-firefighters-and-police-officers/
+Title: Assessment Protocols for Military Personnel, Firefighters, and Police Officers. Lockie et al., January 2026. Authorized excerpt from NSCA Essentials of Tactical Strength and Conditioning, 2nd edition. Read website substantive section; direct download 403.
+Locator: SIT AND REACH, Procedure steps1-9.
+Facts: hamstring flexibility measure; stabilize box; shoes off, knees extended, overlapped hands/fingers aligned; slow controlled reach without bouncing; knees remain extended; record slider distance. The excerpt defines zero at feet.
+Quotation: "The knees must remain extended throughout the reach"
+Limits: cite this specific protocol. Do not assume every sit-and-reach box has identical zero. No tactical occupational norms or injury-reduction predictions. This is an original textbook excerpt but not the owner-listed textbook edition/title.
+
+### IP13 - ISSA SMART infographic
+URL: https://assets.ctfassets.net/qw8ps43tg2ux/7CPlSzEJqoSZ7kXGTIbSwJ/a73f6fe9eaa5bed3897f4e50a8d2a32a/issa-smart-fitness-goals-infographic.pdf
+Title: SMART Fitness Goals. Saved: smart.pdf. Read original one-page infographic.
+Locators: S/M/A/R/T panels.
+Facts: specific, measurable, attainable, relevant, time bound; client goals should be personally relevant, progress observable, and timeframe defined; trainer helps refine client goals.
+Limits: do not generalize illustrative weight-loss amounts as safe/attainable targets for all clients.
+
+### IP14 - NCCPT owner conduct
+URL: https://cdn.shopify.com/s/files/1/0948/2662/7368/files/NCCPT_Certification_Exam_Policies_and_Procedures_Manual_April_2026.pdf?v=1783377758
+Local source: ../manual.txt, printed pp23-24, section18.00/18.1 Code of Conduct. Read owner text. URL label and internal edition metadata differ; root resolves official manual version.
+Facts: prioritize client welfare over financial gain; professional advisory relationship; document sessions/evaluations/programs and recommendations; respect dignity, privacy, and nondiscrimination; do not knowingly endanger; no diagnosis or medication recommendations; refer outside-scope needs to appropriate qualified professionals; do not misrepresent qualifications or falsify records; maintain competence/continuing education.
+Limits: no licensing-law, liability-waiver enforceability, records-retention duration, certification trivia, or medical-treatment claims inferred.
+
+### IP15 - ISSA liability insurance instruction
+URL: https://www.issaonline.com/blogs/business/personal-trainer-liability-insurance-what-do-you-really-need
+Title: Personal Trainer Liability Insurance: What Do You Really Need? February5,2024. Saved: issa-insurance.txt. Read substantive body.
+Locators: General Liability Insurance; Professional Liability Insurance; coverage discussion.
+Fact: conceptually distinguish general/premises liability claims (e.g. premises fall) from professional services/advice liability claims. Coverage depends on policy terms.
+Limits: commercial article. Exclude costs/limits, universal employment mandates, product-exclusion claims, NPDB-reporting claims, and any promise a particular policy pays a claim. Source only supports the general distinction.
+
+### IP16 - ISSA business instruction
+URL: https://www.issaonline.com/blogs/business/grow-your-personal-training-business-like-a-pro
+Title: Grow Your Personal Training Business Like a Pro. February5,2024. Saved: issa-business.txt. Read substantive body.
+Locators: business goals; target audience; client retention; grow audience.
+Facts: make business goals measurable; match outreach to prospective client audience; track business-relevant metrics (clients/sessions/capacity); retention matters alongside acquisition; useful audience-relevant content and referrals can support business development.
+Limits: no revenue promises, sales guarantees, or dollar examples. Keep item tied to an actual planning decision rather than generic kindness.
+
+## Access and scope gaps
+
+- Original ePARmed-X endpoint returned403 per parent; no repeat attempt. Supplied ACSM FIT DOI redirected incorrectly; no exam-question/prep substitutes used.
+- Two ExerciseIsMedicine PDF URLs redirected to generic pages, not the stated original documents. They do not count as read standards.
+- NIH1994 BIA consensus endpoint returned challenge page. Not used.
+- ACSM11/12 full text, detailed skinfold technique/equations, DXA/hydrostatic protocols, maximal testing, and current cardio assessment norms remain unverified. Omit these rather than invent them.
+- Considered official ATS/ERS2014 field-walking technical standard (https://member.thoracic.org/statements/document-development/resources/tech_stds_ex.pdf). Read overview pp1428-1430. It explicitly excludes people without chronic respiratory disease; therefore do NOT use it to fill a general-population CPT cardio-testing gap. ATS summary https://site.thoracic.org/assemblies/pr/outcome-measures/field-walking-tests also concerns respiratory rehabilitation. Neither is an indispensable source for the proposed bank.
+
+## Four pilot concepts, not questions
+
+1. A repeat girth comparison requires the same recorded anatomical landmark; changing the site can mimic progress. IP02, biometric assessment.
+2. An elevated BMI alone cannot distinguish muscularity from high fat mass. IP03, limitations; IP04, BMI limitations.
+3. Bending the knees violates the specified sit-and-reach protocol and weakens comparison with the previous properly performed test. IP12, steps3/8.
+4. Professional liability concerns claims arising from professional services/advice; a premises hazard is a different general-liability category. IP15, insurance-type sections. This is a conceptual distinction, not a guarantee of policy coverage.

@@ -1,5 +1,6 @@
 """Build original NCCPT items and fact mapping from editable source rows."""
 import json,sys
+from fractions import Fraction
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
@@ -25,6 +26,20 @@ if __name__=='__main__':
  pilot='--pilot' in sys.argv
  paths=[HERE/'pilot-rows.json'] if pilot else sorted(p for p in HERE.glob('*-rows.json') if p.name!='pilot-rows.json')
  bank,facts=assemble(paths,pilot)
+ if not pilot:
+  # The v2 runner sorts IDs. Give each test numeric IDs in a proportional
+  # domain weave so full and half-length practice both cover all domains.
+  woven=[];mapped={};source_ids={}
+  for test in (1,2):
+   slots=[]
+   for rank,cat in enumerate(SPEC['categories']):
+    items=[q for q in bank if q['test']==test and q['domain']==cat['key']]
+    for n,q in enumerate(items):slots.append((Fraction(2*n+1,2*len(items)),rank,q))
+   for n,(_,_,q) in enumerate(sorted(slots,key=lambda x:(x[0],x[1])),1):
+    old=q['id'];new=f'NCCPT-T{test}-{n:03}';q['id']=new
+    mapped[new]=facts[old];source_ids[new]=old;woven.append(q)
+  bank,facts=woven,mapped
+  (HERE/'source-ids.json').write_text(json.dumps(source_ids,indent=2)+'\n')
  out=HERE/'pilot.json' if pilot else ROOT/'data/v2/nccptcpt/questions.json'
  out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(bank,indent=2)+'\n')
  (HERE/('pilot-fact-map.json' if pilot else 'fact-map.json')).write_text(json.dumps(facts,indent=2)+'\n')

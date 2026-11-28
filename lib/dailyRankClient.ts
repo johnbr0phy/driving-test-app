@@ -232,16 +232,23 @@ export async function flushRank() {
 /** Fetches the status when it is stale (a rank surface mounting). */
 export async function refreshRank(force = false) {
   if (typeof window === "undefined") return;
+  await auth.authStateReady();
   const s = load();
   if (s.pending.length) return void flushRank();
   if (!force && Date.now() - s.syncedAt < STALE_MS) return;
   if (localOnly()) return;
   const browserId = getBrowserId();
-  if (!auth.currentUser && !browserId) return;
+  const user = auth.currentUser;
+  if (!user && !browserId) return;
   try {
     const params = new URLSearchParams(browserId ? { b: browserId } : {});
     const res = await fetch(`/api/rank/today?${params}`, { headers: await headers() });
-    if (res.ok) applyStatus((await res.json()) as RankStatus, []);
+    if (!res.ok) return;
+    const status = (await res.json()) as RankStatus;
+    // Ignore a previous session or a read overtaken by a merge or answer sync.
+    if (auth.currentUser === user && load().syncedAt === s.syncedAt) {
+      applyStatus(status, []);
+    }
   } catch {
     // Keep the local count.
   }
@@ -254,11 +261,13 @@ export async function refreshRank(force = false) {
 export async function mergeRankOnSignIn() {
   const user = auth.currentUser;
   const browserId = getBrowserId();
-  if (!user || !browserId || localOnly()) return;
+  if (!user || localOnly()) return;
+  if (!browserId) return refreshRank(true);
   const mark = `${KEY}-merged`;
   const tag = `${user.uid}:${today()}`;
   try {
-    if (localStorage.getItem(mark) === tag) return;
+    // The marker skips merging only. Sign-out cleared the displayed rank.
+    if (localStorage.getItem(mark) === tag) return refreshRank(true);
   } catch {
     // Merge anyway; the server makes it safe to repeat.
   }
@@ -268,8 +277,11 @@ export async function mergeRankOnSignIn() {
       headers: await headers(),
       body: JSON.stringify({ browserId }),
     });
-    if (!res.ok) return;
-    applyStatus((await res.json()) as RankStatus, []);
+    if (auth.currentUser !== user) return;
+    if (!res.ok) return refreshRank(true);
+    const status = (await res.json()) as RankStatus;
+    if (auth.currentUser !== user) return;
+    applyStatus(status, []);
     localStorage.setItem(mark, tag);
     void flushRank();
   } catch {

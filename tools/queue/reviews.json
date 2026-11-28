@@ -1,6 +1,15 @@
 {
   "_": "Second-reviewer checks of whole banks: a reviewer that did not write the questions answered every one without the key and its findings were fixed. One entry per check. /build-tests adds an entry for each test it ships. Read by scripts/test-progress.ts. Tests built before 2026-11-14 are not listed: their reviews were not recorded per test.",
   "reviews": {
+    "sgm8": [
+      {
+        "date": "2026-11-28",
+        "kind": "blind review at build",
+        "pr": 1085,
+        "findings": 70,
+        "note": "Fresh reviewers answered all 200 questions. Seventy original items changed and all final versions were reviewed blind. Final agreement was 199/200. MAS Code section 6.3 confirms the trustee for the sole disagreement, UNT-029. A separate options-only review scored 151/200 initially and 121/200 across the final wordings, with no confirmed surface-cue hits."
+      }
+    ],
     "nocarb": [
       {
         "date": "2026-11-28",

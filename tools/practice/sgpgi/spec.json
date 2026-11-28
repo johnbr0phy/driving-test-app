@@ -1,0 +1,108 @@
+{
+  "examId": "sgpgi",
+  "engine": "v1",
+  "stateCode": "SGPGI",
+  "idBase": 55500,
+  "prefix": "SGPGI",
+  "slug": "singapore-pgi",
+  "landingPath": "/singapore-pgi-practice-test",
+  "name": "Singapore Personal General Insurance (PGI)",
+  "owner": "Singapore College of Insurance",
+  "outline": "Current SCI CGINM public contents, fetched 2026-11-28; seven listed subject areas, no published domain weights",
+  "edition": "Public study-text tab requires paid registration; exact current PGI eBook version not independently confirmed. No claim to reproduce the proprietary text. Current 30 June 2026 notice contains no PGI revision.",
+  "realQuestions": 50,
+  "realMinutes": 75,
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "bankSize": 200,
+  "allocation": "Editorial representative allocation across all seven public outline areas, not official weights",
+  "categories": [
+    {
+      "key": "pgiMotor",
+      "label": "Private Motor Insurance",
+      "segment": "MOT",
+      "perTest": 12,
+      "pool": 48
+    },
+    {
+      "key": "pgiProperty",
+      "label": "Personal Property Insurance",
+      "segment": "PRO",
+      "perTest": 12,
+      "pool": 48
+    },
+    {
+      "key": "pgiAccident",
+      "label": "Personal Accident Insurance",
+      "segment": "ACC",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "pgiTravel",
+      "label": "Travel Insurance",
+      "segment": "TRA",
+      "perTest": 8,
+      "pool": 32
+    },
+    {
+      "key": "pgiLiability",
+      "label": "Personal Liability Insurance",
+      "segment": "LIA",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "pgiHealth",
+      "label": "Critical Illness and Hospital Cash",
+      "segment": "HEA",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "pgiOther",
+      "label": "Domestic Worker and Golfer Insurance",
+      "segment": "OTH",
+      "perTest": 5,
+      "pool": 20
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Private Motor Insurance",
+      "categories": [
+        "pgiMotor"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Personal Property Insurance",
+      "categories": [
+        "pgiProperty"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Personal Accident and Travel",
+      "categories": [
+        "pgiAccident",
+        "pgiTravel"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Liability, Health and Other Cover",
+      "categories": [
+        "pgiLiability",
+        "pgiHealth",
+        "pgiOther"
+      ],
+      "size": 48
+    }
+  ],
+  "steps": 8,
+  "premium": true,
+  "tiger": "existing insurance tiger, visual verification pending",
+  "review": "10-item cross-domain pilot before full bank. Fresh blind and fresh options-only reviews; fix source rows and re-review changed items."
+}

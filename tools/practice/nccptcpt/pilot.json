@@ -1,0 +1,254 @@
+[
+  {
+    "id": "NCCPT-SCI-001",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptScience",
+    "skill": "Applied Science",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A client slowly lowers a dumbbell during a curl. How are the active elbow flexors contracting?",
+    "options": [
+      "Eccentrically under tension",
+      "Concentrically under tension",
+      "Isometrically without motion",
+      "Passively without activation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The elbow flexors lengthen while producing tension to control the lowering load. Concentric action would shorten them during the lifting phase."
+  },
+  {
+    "id": "NCCPT-SCI-002",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptScience",
+    "skill": "Applied Science",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Heart rate is 120 beats/minute and stroke volume is 75 mL/beat. What is cardiac output?",
+    "options": [
+      "7.5 L/minute",
+      "9 L/minute",
+      "90 L/minute",
+      "0.9 L/minute"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cardiac output equals heart rate multiplied by stroke volume: 120 x 75 = 9,000 mL/minute, or 9 L/minute. Stroke volume alone is not the minute output."
+  },
+  {
+    "id": "NCCPT-NUT-001",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptNutrition",
+    "skill": "Nutrition",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A food provides 160 calories per serving. How many calories are in 2.5 servings?",
+    "options": [
+      "320 calories",
+      "240 calories",
+      "400 calories",
+      "64 calories"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Multiply the stated energy per serving by the number eaten: 160 x 2.5 = 400 calories. Using two servings would omit half a serving."
+  },
+  {
+    "id": "NCCPT-NUT-002",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptNutrition",
+    "skill": "Nutrition",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which mineral forms part of hemoglobin and myoglobin, helping supply oxygen during exercise?",
+    "options": [
+      "Calcium in bone salts",
+      "Potassium inside cells",
+      "Zinc in enzyme systems",
+      "Iron in heme groups"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Iron is part of hemoglobin and myoglobin, which carry or bind oxygen. Calcium contributes to bone structure and muscle function but is not the heme mineral."
+  },
+  {
+    "id": "NCCPT-INT-001",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptIntake",
+    "skill": "Intake and Ongoing Evaluation",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A client chooses a hiking goal because outdoor vacations are a priority. Which SMART feature does this establish?",
+    "options": [
+      "Personal relevance",
+      "Objective measurability",
+      "Defined time frame",
+      "Practical attainability"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A relevant goal reflects the client's interests and priorities. Personal importance does not by itself establish a measurable target or deadline."
+  },
+  {
+    "id": "NCCPT-INT-002",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptIntake",
+    "skill": "Intake and Ongoing Evaluation",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An online client tracks changes in waist circumference. Which instrument directly records the result?",
+    "options": [
+      "Skinfold thickness caliper",
+      "Flexible measuring tape",
+      "Standing-height stadiometer",
+      "Bioimpedance body-fat scale"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A measuring tape records circumference. A skinfold caliper measures the thickness of a pinched skinfold, not the distance around the waist."
+  },
+  {
+    "id": "NCCPT-PRG-001",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptProgram",
+    "skill": "Program Design and Implementation",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A week includes 90 moderate and 30 vigorous aerobic minutes. What is the moderate-equivalent total?",
+    "options": [
+      "120 moderate-equivalent minutes",
+      "105 moderate-equivalent minutes",
+      "150 moderate-equivalent minutes",
+      "210 moderate-equivalent minutes"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "HHS counts one vigorous minute as approximately two moderate minutes. The total is 90 + (2 x 30) = 150 moderate-equivalent minutes."
+  },
+  {
+    "id": "NCCPT-PRG-002",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptProgram",
+    "skill": "Program Design and Implementation",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two older adults walk at the same speed but report different effort. Which intensity measure captures this difference?",
+    "options": [
+      "Absolute exercise intensity",
+      "External mechanical power",
+      "Step frequency per minute",
+      "Relative exercise intensity"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Relative intensity reflects how hard the activity feels compared with the individual's capacity. The same absolute workload can represent different relative efforts."
+  },
+  {
+    "id": "NCCPT-TEC-001",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptTechnique",
+    "skill": "Exercise Technique and Instruction",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "In a three-point dowel hip hinge, which contact pattern helps the trainer monitor spinal position?",
+    "options": [
+      "Head, upper back and sacrum",
+      "Head, shoulder and forearm",
+      "Upper back, knee and ankle",
+      "Shoulder, pelvis and heel"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The demonstrated dowel hinge maintains contact at the back of the head, upper back and sacrum while motion occurs primarily at the hips. Contact loss helps reveal movement away from that position."
+  },
+  {
+    "id": "NCCPT-TEC-002",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptTechnique",
+    "skill": "Exercise Technique and Instruction",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A client struggles with balance in a stationary lunge. Which change reduces the balance demand?",
+    "options": [
+      "Shorter rest between sets",
+      "Light support from a handrail",
+      "Faster lowering on each rep",
+      "Extra resistance in both hands"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Stable hand support reduces the balance demand while the client practices the lunge. Shorter rest or added load increases other demands instead of supplying stability."
+  },
+  {
+    "id": "NCCPT-PRO-001",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptProfessional",
+    "skill": "Professional Practice and Responsibility",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A client asks a trainer to change a prescribed medication dose. Who should handle that decision?",
+    "options": [
+      "Certified fitness trainer",
+      "Facility fitness director",
+      "Medication prescriber",
+      "Sports performance coach"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Medication recommendations fall outside the NCCPT trainer's scope. The client should consult the prescribing healthcare professional, rather than a different fitness role."
+  },
+  {
+    "id": "NCCPT-PRO-002",
+    "section": "cpt",
+    "test": 1,
+    "module": 1,
+    "domain": "cptProfessional",
+    "skill": "Professional Practice and Responsibility",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which record belongs in a trainer's documentation of services under the NCCPT code of conduct?",
+    "options": [
+      "Independent medical diagnoses",
+      "Recommended prescription changes",
+      "Other clients' health histories",
+      "Session evaluations and programs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The NCCPT code requires documentation of training sessions, evaluations, programs and supplemental fitness or nutrition recommendations. It does not authorize diagnosis, medication recommendations or disclosure of other clients' private information."
+  }
+]

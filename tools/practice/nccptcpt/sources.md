@@ -16,4 +16,391 @@ The manual cover says August2026 despite its April2026 filename. Appendix2 recor
 
 Two nonoverlapping100-item blocks preserve the six current domain weights exactly. Six drills draw only from Test1; Test2 is held out. Eight dashboard steps.86 minutes approximates the real120-minute/140-item pace. All practice items count. Percent-correct results and80% study goal are editorial, not an official pass prediction. Premium costs US$9.99 using the existing fitness tiger; the final three drills and Test2 are premium.
 
-Primary instruction sources and per-item mappings will be added before drafting. Paid bibliography books are not copied or treated as read. Edition-sensitive nutrition targets and disputed technique prescriptions will be omitted.
+Pilot facts are mapped individually in pilot-fact-map.json. Full-bank source research is in progress. Paid bibliography books are not copied or treated as read. Edition-sensitive nutrition targets and disputed technique prescriptions will be omitted.
+
+## Applied science and nutrition primary instruction
+
+# NCCPT-CPT applied science and nutrition source gate
+
+Research date: 2026-11-28. Research only; no questions drafted. All future questions must be original, based on expository source text. No sample examination or prep questions were consulted. Parent's local outline.txt and bibliography.txt were read. Applied Science is 25%; Nutrition is 8%. Planning target is 50 science and 16 nutrition items, per parent confirmation of two representative v2 blocks.
+
+## Coverage assessment
+
+Broad substantive coverage is available without purchases. The strongest accessible anatomy source is the original academic textbook OpenStax Anatomy and Physiology 2e, published by Rice University. It is NOT the Tortora/Neumann textbook named in NCCPT's bibliography, and must never be represented as NCCPT-endorsed. ISSA educational articles supply owner-associated movement context; the NSCA excerpt is an authorized extract supplied by its publisher, Human Kinetics. NIH/FDA/CDC/USDA supply official nutrition and physiology guidance.
+
+This supports basic anatomy, functional muscle actions, neural control, planes, contractions, energy systems, exercise responses, and general nutrition. It does not establish owner-specific diagnostic rules for identifying overactive/underactive muscles from a particular assessment. Do not use that gap to substitute clinical diagnosis questions. No indispensable paid standard was identified for these general domains, but if later specification requires exact ACSM testing tables or Neumann biomechanical thresholds, those require their actual text before writing.
+
+The bibliography's named paid books were not fetched or read. Do not cite their content as verified. The NSCA bibliography line combines Baechle/Earle (2008) with fourth edition; retain owner wording when recording the bibliography, but do not infer a corrected edition without publisher verification.
+
+## Science map: sources actually read
+
+All URLs below were fetched/read on 2026-11-28. Local TXT files retain direct-download text, with URL/date headers. Only the expository sections named here are source material; interactive questions, review questions, marketing copy, and image alt text are excluded.
+
+1. OpenStax, **6.1 The Functions of the Skeletal System**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system
+   Locator: opening functions list; Support, Movement, and Protection.
+   Concepts: skeleton supports/protects; bone supplies leverage; joints provide pivots; cartilage supplies flexible/smooth articulating surfaces. Brief text: "bones act as levers and joints serve as fulcrums".
+
+2. OpenStax, **9.1 Classification of Joints**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints
+   Locator: Structural Classification; Functional Classification; Amphiarthrosis.
+   Concepts: fibrous/cartilaginous/synovial structure; fluid-filled synovial cavity; synarthrosis, amphiarthrosis, diarthrosis; discs allow limited motion individually. Brief text: "All synovial joints are functionally classified as a diarthrosis joint."
+
+3. OpenStax, **9.5 Types of Body Movements**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements
+   Locator: anatomical-position paragraph; Flexion and Extension; Abduction and Adduction; figure captions 9.12/9.13.
+   Concepts: flexion decreases joint angle; extension increases it; abduction/adduction; lateral spinal flexion; circumduction combines movements; medial/lateral rotation; pronation/supination; dorsiflexion/plantarflexion; inversion/eversion. Brief text: "flexion decreases the angle between the bones". Avoid unusual thumb cases unless fully specified.
+
+4. OpenStax, **10.2 Skeletal Muscle**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle
+   Locator: opening skeletal-muscle functions; connective tissue organization; excitation-contraction coupling.
+   Concepts verified in opening text: skeletal muscle can maintain posture, stabilize joints, and resist gravity without visible movement. More detailed connective tissue facts require rereading the exact paragraph before drafting.
+
+5. OpenStax, **10.3 Muscle Fiber Contraction and Relaxation**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+   Locator: opening contraction sequence; Sliding Filament Model; ATP and Muscle Contraction; Sources of ATP.
+   Concepts: ACh signal; sarcoplasmic-reticulum calcium release; calcium binding troponin exposes actin sites; myosin cross-bridges; ATP supports cross-bridge cycling and calcium pumps; creatine phosphate rapidly regenerates ATP; glycolysis uses glucose/glycogen; aerobic metabolism occurs in mitochondria. Brief text: "creatine phosphate transfers its phosphate back to ADP".
+   Exclude exact pathway cutoffs, textbook ATP-yield totals, and any claim lactate alone causes fatigue. Do not imply energy pathways switch off sequentially.
+
+6. OpenStax, **10.4 Nervous System Control of Muscle Tension**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension
+   Locator: opening contractions; Motor Units; Length-Tension Range.
+   Concepts: concentric shortening; eccentric lengthening under tension; isometric joint position; motor neuron with supplied fibers; fine control from small units; recruitment increases force; lower-threshold units recruited first; overlap affects force. Brief text: "A concentric contraction involves the muscle shortening to move a load."
+   Avoid calling all real resistance movements strictly isotonic or using the source's 80%-120% resting-length rule as a universal training prescription.
+
+7. OpenStax, **10.5 Types of Muscle Fibers**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers
+   Locator: opening definitions and oxidative/glycolytic comparisons.
+   Concepts: slow oxidative fatigue resistance, mitochondria/capillaries/myoglobin, fast glycolytic brief forceful work, mixed fiber composition. Brief text: "Most muscles possess a mixture of each fiber type." Avoid converting its terminology into Type IIb human-fiber labels without a separate source.
+
+8. OpenStax, **10.6 Exercise and Muscle Performance**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/10-6-exercise-and-muscle-performance
+   Locator: opening definitions; Endurance Exercise; Resistance Exercise.
+   Concepts: hypertrophy increases fiber size; disuse atrophy; endurance-related mitochondrial/capillary changes; resistance-related myofibril increase. Brief text: "structural proteins are added to muscle fibers". Avoid absolute claims that resistance training never improves oxidative adaptations.
+
+9. OpenStax, **11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems**.
+   https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems
+   Locator: Interactions of Skeletal Muscles; Table 11.1; Lever System of Muscle and Bone Interactions.
+   Concepts: tendons connect muscle to bone; agonist/antagonist/synergist/fixator roles depend on action; knee extensor/flexor pairing; bone lever/joint fulcrum/muscle effort/external load. Brief text: "A muscle with the opposite action of the prime mover is called an antagonist."
+
+10. OpenStax, **11.5 Muscles of the Pectoral Girdle and Upper Limbs**.
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+    Locator: Table 11.8; body paragraphs after figure 11.24; Muscles That Move the Forearm.
+    Concepts: rhomboid scapular retraction; serratus scapular protraction; deltoid abduction; subscapularis internal rotation; infraspinatus external rotation; rotator cuff membership; elbow flexors/extensors; biceps also supinates.
+    Brief text: "forming the rotator cuff".
+    IMPORTANT: browser image alt text for figure 11.24 misdescribes supraspinatus action. Exclude alt text. The body text correctly distinguishes supraspinatus abduction and infraspinatus lateral rotation. Also do not repeat the body phrase saying supinator is the only supinator; later body text names biceps involvement.
+
+11. OpenStax, **11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs**.
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs
+    Locator: Gluteal Region body paragraphs; Thigh Muscles That Move Femur/Tibia/Fibula; Muscles That Move Feet and Toes.
+    Concepts: iliopsoas membership; quadriceps membership and knee extension; hamstring membership/knee flexion; anterior leg dorsiflexion; posterior leg plantarflexion; Achilles attachment; foot intrinsic support.
+    Brief text: "four muscles that extend and stabilize the knee".
+    IMPORTANT: image alt text says gluteus minimus adducts, and misdescribes pectineus. Exclude alt text and do not make those facts into questions from this source alone.
+
+12. OpenStax, **12.1 Basic Structure and Function of the Nervous System**.
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system
+    Locator: Central and Peripheral Nervous Systems; neuron structure paragraph.
+    Concepts: brain/spinal cord are CNS; peripheral nerves; neuron/glia distinction; dendrites receive input; axon communicates toward targets. Brief text: "The central nervous system (CNS) is the brain and spinal cord".
+
+13. OpenStax, **14.3 Motor Responses**.
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses
+    Locator: opening somatic-system paragraph; Reflexes, stretch-reflex paragraph.
+    Concepts: somatic control of skeletal muscle; spinal reflex arcs; antagonist inhibition; muscle spindles detect stretch and stimulate contraction. Brief text: "a muscle spindle receptor is activated". No clinical reflex testing or diagnosis items.
+
+14. OpenStax, **19.4 Cardiac Physiology**.
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
+    Locator: Resting Cardiac Output; Exercise and Maximum Cardiac Output.
+    Concepts: cardiac output = heart rate x stroke volume; stroke volume is blood per beat; exercise raises cardiac output; cardiac reserve is maximum minus resting output. Brief text: "CO = HR × SV". Use supplied hypothetical values, not diagnostic ranges or individual max-heart-rate guarantees.
+
+15. OpenStax, **24.6 Energy and Heat Balance**.
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
+    Locator: opening thermoregulation; Mechanisms of Heat Exchange; basal-rate definition only.
+    Concepts: hypothalamic regulation; sweating/evaporation; humidity affects evaporation; conduction vs convection vs radiation; basal needs at rest. Brief text: "more sweat evaporates in lower humidity environments". Do not use its apparent mistaken general definition of metabolic rate as intake minus expenditure.
+
+16. ISSA, **Multi-Planar Training: Frontal, Sagittal, Transverse Planes**, February 5, 2024.
+    https://www.issaonline.com/blogs/training-tips/multiplanar-training
+    Locator: three plane subsections; How to Use the Planes.
+    Concepts: sagittal flexion/extension; frontal abduction/adduction; transverse rotation; squat/curl, lateral raise, trunk rotation examples; lunge with twist combines planes.
+    Brief text: "An exercise that involves rotational movement occurs in the transverse plane."
+    Avoid treating a multi-joint exercise as exclusively one plane or copying its questionable wrist-pronation wording.
+
+17. ISSA, **Kinetic Chain Exercises: Open Versus Closed**, February 5, 2024.
+    https://www.issaonline.com/blogs/strength/kinetic-chain-exercises-open-versus-closed
+    Locator: What Exactly Is the Kinetic Chain; Open Kinetic Chain; Closed Kinetic Chain.
+    Concepts: linked segments affect one another; free distal segment in leg extension; fixed feet in squat; fixed hands/feet in push-up.
+    Brief text: "the feet plant firmly on the ground and do not move".
+    IMPORTANT: article puts seated leg press in the open list and leg press in closed list. Exclude leg-press classification and blanket open=single-joint assertions.
+
+18. ISSA, **Muscle Imbalances in the Head, Neck, and Shoulders**, February 5, 2024.
+    https://www.issaonline.com/blogs/performance/improve-muscle-balance-stability-for-increased-performance-part-2
+    Locator: Postural Imbalance and Upper Crossed Syndrome; Causes; Signs.
+    Limited use: recognize the described pattern of forward head/rounded shoulders and uneven push/pull programming. Brief text: "shoulders appear slumped or rounded forward".
+    Do not diagnose a client from posture or assert posture necessarily causes pain, migraines, or ischemia. Do not use the centimeter/inch thresholds or prescribed correction list as universal rules.
+
+19. NSCA/Human Kinetics, **Strength as a Velocity-Dependent Concept**, November 2021, authorized extract from NSCA's Essentials of Sport Science.
+    https://www.nsca.com/education/articles/kinetic-select/strength-as-a-velocity-dependent-concept/
+    Locator: paragraphs beginning First and foremost; In complex tasks; Consequently.
+    Concepts: force capacity depends on movement velocity; maximal strength at low velocity does not guarantee equivalent high-velocity performance. Brief text: "muscle force output depends on the movement velocity".
+    Read through web tool; direct download got HTTP 403. Different book from NCCPT's named NSCA bibliography; disclose that distinction.
+
+## Nutrition map: sources actually read
+
+20. USDA National Agricultural Library, **Food and Nutrition Information Center**.
+    https://www.nal.usda.gov/programs/fnic
+    Locator: FAQ on calories per gram; FAQ on Dietary Reference Intakes.
+    Concepts: conventional carbohydrate/protein 4 kcal/g, fat 9 kcal/g; food-energy calculations; DRIs are reference values for healthy populations, with individual needs varying. Brief text: "fat provides 9 calories per gram".
+
+21. FDA, **How to Understand and Use the Nutrition Facts Label**.
+    https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label
+    Locator: 1 Serving Information; 2 Calories.
+    Concepts: serving size describes usual consumption, not an individual recommendation; calories/nutrients are per serving; multiply for portion eaten; include beverages in energy intake; 2,000 calories is a reference, not everyone's requirement.
+    Brief text: "The serving size reflects the amount that people typically eat or drink."
+    Use original invented food labels and numbers, never copy the source's lasagna example as a question.
+
+22. NIH ODS, **Calcium: Health Professional Fact Sheet**.
+    https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/
+    Locator: Introduction; Recommended Intakes definitions.
+    Concepts: bone/teeth mineral structure; calcium in muscle/nerve function; vitamin D supports active gut calcium absorption; RDA vs AI vs EAR vs UL definitions. Brief text: "Vitamin D is required for calcium to be absorbed". No personal dosage prescriptions or interpretation of a client's laboratory tests.
+
+23. NIH ODS, **Iron: Health Professional Fact Sheet**.
+    https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
+    Locator: Introduction; Recommended Intakes opening paragraph.
+    Concepts: hemoglobin/myoglobin and oxygen; heme vs nonheme food sources; nonheme bioavailability; vegetarian nutritional considerations. Brief text: "Plants and iron-fortified foods contain nonheme iron only". Do not diagnose fatigue as anemia or recommend treatment doses.
+
+24. NIH ODS, **Dietary Supplements: What You Need to Know**.
+    https://ods.od.nih.gov/factsheets/WYNTK-Consumer/
+    Locator: Effectiveness; Safety and Risk; Quality.
+    Concepts: supplements do not replace food variety; drug interactions; excess intake harms; special caution in pregnancy/children; quality seals do not prove safety/effectiveness. Brief text: "These seals do not guarantee that a product is safe or effective."
+
+25. NIH ODS, **Dietary Supplements for Exercise and Athletic Performance**.
+    https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/
+    Locator: Introduction; Caffeine; Creatine.
+    Concepts: adequate diet/hydration precedes supplement use; ergogenic aid means performance aid; creatine supports phosphocreatine/ATP availability in brief intense efforts; caffeine acts on the CNS through adenosine-receptor blockade. Brief text: "Creatine is produced endogenously". Do not infer all products work or prescribe loading/doses. Needs further exact-section review before any efficacy-comparison item.
+    NIH pages were readable via web tool; direct urllib requests returned HTTP 403. The brief quotes and locators here preserve verified facts without pretending a local complete NIH download exists.
+
+26. CDC, **About Water and Healthier Drinks**, March 5, 2026.
+    https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/
+    Locator: Benefits; body needs more water; Meeting Your Water Intake.
+    Concepts: water helps temperature control/joints; requirements rise with heat/activity; fluids come from food and drinks; needs depend on age/sex/activity/life stage; replacing sugary drinks can reduce calories. Brief text: "Foods ... can also add to fluid intake" (ellipsis omits intervening examples). Do not use a single daily-water quota for every client.
+
+27. OpenStax, **24.7 Nutrition and Diet**, Vitamins and Minerals subsections ONLY.
+    https://openstax.org/books/anatomy-and-physiology-2e/pages/24-7-nutrition-and-diet
+    Concepts: A/D/E/K fat-soluble; B/C water-soluble; vitamins act in metabolism rather than supplying macronutrient energy; minerals are inorganic dietary nutrients. Brief text: "Vitamins are either fat-soluble or water-soluble."
+    Exclude obsolete MyPlate/SuperTracker discussion, numerical RDAs in this chapter, rigid 3,500-calorie weight-change rule, fixed daily calorie ranges, and absolute claim water-soluble vitamins are never stored (B12 is an exception).
+
+## DGA currency conflict and exclusions
+
+NCCPT bibliography.txt explicitly lists Dietary Guidelines for Americans 2020-2025. USDA's official previous-editions page now states 2025-2030 is current:
+https://www.dietaryguidelines.gov/about-dietary-guidelines/previous-editions
+Brief text: "2025-2030 is the current guidance".
+
+The current official document was opened and read in relevant sections:
+https://www.realfood.gov/documents/DGA.pdf
+Locators: printed p.2 protein/hydration/calorie factors; p.5 sodium/alcohol. The current text gives a protein goal of 1.2-1.6 g/kg/day and an alcohol direction to consume less. It is not appropriate to silently treat either these targets or old bibliography targets as the unqualified NCCPT answer.
+
+The older full PDF at https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf exceeded the web tool's size limit (32,157,287 bytes). The attempted 2021-03 executive-summary URL was inaccessible. Thus no substantive old-edition recommendations are claimed verified in this work. Parent may have separate access.
+
+Resolution: general physiological nutrition, food-label arithmetic, food variety, food/fluid tracking, supplement limits, and nutrient roles can be written. Leave out version-sensitive serving targets, exact protein targets, alcohol limits, low-fat/full-fat prescriptions, added-sugar ceilings, and image/pyramid identification. Do not substitute current-policy trivia for nutrition competency.
+
+Other unsuccessful source: https://www.nsca.com/contentassets/116c55d64e1343d2b264e05aaf158a91/basics_of_strength_and_conditioning_manual.pdf redirects to NSCA 404. Search excerpts from it were NOT accepted as substantive evidence.
+
+## Four pilot factual concepts, no questions
+
+1. A controlled lowering phase can involve eccentric contraction: active muscle lengthens. Source 6, opening contraction discussion. This permits a simple exercise application with credible concentric/isometric misconceptions.
+2. A free distal segment distinguishes an open-chain leg extension from a squat with planted feet. Source 17, Open/Closed subsections. Avoid leg press because the source contradicts itself.
+3. Cardiac output relates flow per minute to heart rate times stroke volume. Source 14, Resting Cardiac Output. A supplied-values unit calculation can test physiology without personal advice.
+4. Consumed food energy depends on the number of label servings actually eaten. Source 21, Serving Information/Calories. Invent original quantities; do not reuse the source's sample label.
+
+## Suggested nonbinding allocation within these domains
+
+For 50 science items, enough distinct concepts exist for approximately 6 skeletal/joint, 7 nervous/control, 12 functional anatomy, 9 movement/biomechanics, 8 muscle/energy, and 8 exercise-response concepts. Avoid exact counts until the whole bank's duplication review; a muscle action used in a technique question should not be retested as the same science fact.
+
+For 16 nutrition items, a balanced starting allocation is 3 macronutrient/energy, 3 vitamin/mineral, 3 dietary-label/intake review, 3 hydration, 3 supplement/ergogenic scope, and 1 special-population dietary consideration. This is an authoring plan, not an owner-published subweight. Safe scope items should not dominate or repeat professional-practice referral questions.
+
+## Program and technique primary instruction
+
+# NCCPT-CPT program and technique primary-source reconnaissance
+
+Read date: 2026-11-28. Research only. No questions drafted or application files changed.
+
+## Verdict
+
+Public original authorities support a substantial, varied pilot, including applied movement teaching rather than generic safety choices. The sources located do not yet establish a defensible complete 50-item Program + 50-item Technique allocation. Do not equate number of exercise captions with 50 distinct competencies. Technique coverage is promising; precise CPT prescription standards and disease-specific modifications remain incomplete. Authoritative public sources can replace inaccessible textbook passages only when they actually support the fact, without implying the replacement is the owner's listed edition.
+
+The owner's bibliography has an apparent edition/year mismatch: Baechle and Earle (2008) is labelled fourth edition; the NSCA manual's reference identifies their 2008 book as third edition. Do not silently repair the owner's bibliography or treat its wording as proof that a specific edition was read.
+
+## P1: NSCA movement teaching, strongest technique source
+
+Lincoln, Ill and Ibrahim, Progressive Strategies for Teaching Fundamental Resistance Training Movement Patterns, Personal Training Quarterly 10.2 (2023), printed pp. 6-17.
+
+URL: https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf
+
+Saved: `nsca-movement-patterns.pdf`, `nsca-movement-patterns.txt`. Read printed pp. 6-14 (PDF pages 1-9), including every movement caption; pp. 15-17 are references/author material.
+
+Locators: p.6 movement categories, specificity, individualization; p.7 complexity, supported exercises, part-task practice, cue modalities; p.8 intrinsic/augmented feedback and feedback timing; Figures 1-6, pp.9-14: squat, hinge, horizontal push, vertical pull, horizontal pull, vertical push.
+
+Notes: Supports six patterns and their variations, stability/complexity changes, exercise demonstration, internal/external attention, and descriptive technique feedback. No universally correct progression sequence is claimed. The three-contact dowel hinge constrains spinal movement while hips move. Elevated push-ups retain a rigid trunk. Prone bench pulls provide support; suspension rows add movement-control demands. Overhead press feedback can address a looping bar path. Keep exercise-specific statements tied to the demonstrated variation.
+
+## P2: HHS physical activity prescription and adaptations
+
+Physical Activity Guidelines for Americans, second edition (2018).
+
+URL: https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
+
+Saved: `hhs-guidelines.pdf`, `hhs-guidelines.txt`. Read p.34 and pp.56-63, 67-75, 79-82; PDF page numbers equal printed page numbers.
+
+Locators: p.34 overload/progression/specificity; pp.56-60 adult dose, absolute/relative intensity, talk test, intervals; pp.61-63 resistance, flexibility, warm-up, gradual progression; pp.68-74 older adults and balance; p.80 pregnancy; pp.81-82 chronic conditions/disability.
+
+Notes: Supports dose conversion between moderate and vigorous aerobic work, monitoring relative effort, progressive activity in inactive clients, multicomponent older-adult programs, balance tasks, and adapting exercise mode when leg function is limited. Stretching alone does not satisfy aerobic or strengthening targets. Older adults' relative effort can differ from absolute activity classification. Pregnancy guidance favors perceived exertion over heart rate. These are population health recommendations, not a substitute for individualized clinical prescriptions. The guide explicitly does not provide therapeutic exercise or rehabilitation protocols.
+
+## P3: NSCA foundational manual, use stable concepts cautiously
+
+The National Strength and Conditioning Association's Basics of Strength and Conditioning manual.
+
+URL: https://www.nsca.com/contentassets/116c55d64e1343d2b264e05aaf158a91/basics_of_strength_and_conditioning_manual.pdf
+
+Readable through web search's indexed PDF using query URL:
+https://www.nsca.com/contentassets/116c55d64e1343d2b264e05aaf158a91/basics_of_strength_and_conditioning_manual.pdf?srsltid=AfmBOopEPnPvm5hoxyKV4x4gfB89Px8qeMNtUebQR_9KVFFZJlpSG4cs
+
+Direct file retrieval returned 403; unqualified web open returned 404. No PDF saved. Notes are based on substantive indexed full text, not search snippets. Read locators: printed pp.13-16 (SAID, cycles, GAS, warm-up); pp.38-45 (lifting, raises, pulling); pp.48-53 (squat, RDL, lunges, bench); pp.60-61 (plyometric intensity, speed/agility).
+
+Notes: Provides GAS stages, cycle terminology, sport-specific warm-up, lift execution and intensity factors. Athlete-focused and older. Several instructions are overly categorical for general personal training: knee position relative to toes, torso angle, breath holding, and behind-neck pressing. Exclude those prescriptions from a general-client bank. Stable knowledge includes shoulder-raise targets, controlled pulling, RDL hip movement, and agility's response to external stimuli. Avoid converting sample weekly programs into universal loading rules.
+
+## P4: ACSM current resistance position stand, conflict detection
+
+Currier et al., American College of Sports Medicine Position Stand: Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. 2026;58(4):851-872.
+
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
+DOI: https://doi.org/10.1249/MSS.0000000000003897
+
+Saved: `acsm-2026-resistance.html`, `acsm-2026-resistance.txt`.
+
+Read: abstract/introduction and Table 6 plus Improving Hypertrophy, Power, Improving Power, Muscular Endurance sections (local text lines 1375-1560).
+
+Notes: Explicitly updates the 2009 stand. Strength, hypertrophy and power prescriptions differ by objective; insufficient comparative evidence for muscular-endurance variables is not proof of a unique optimum. Its numerical enhancement findings are evidence-synthesis results, not universal novice prescriptions. Since the exam bibliography specifies older ACSM books, exclude edition-sensitive quantitative claims from the pilot unless independently reconciled. This source is useful for identifying claims that should not be presented as settled textbook absolutes.
+
+## P5: AOSSM stretching
+
+Flexibility and Stretching, reviewed November 2025 by Mia Hagen, MD; expert consultant Alexander Golant, MD.
+
+URL: https://www.sportsmed.org/flexibility-and-stretching
+
+Read entire substantive article, sections How can flexibility be developed? and Flexibility and Aging (web lines 65-86).
+
+Notes: Distinguishes held static stretching from repeated dynamic movement; recommends an appropriate warm-up first and avoiding pain. Flexibility should be joint- and sport-specific. Aging guidance combines gentle mobility with core stability, strength and balance. Do not use its numerical stretching dose as though it were the owner's ACSM edition, or promise that stretching prevents injury. No local full-text copy, but exact section locators retained here.
+
+## P6: NSCA lunge modifications
+
+Boyd and Milton, The Undervalued Lunge, Personal Training Quarterly 4.4, printed pp.44-49.
+
+URL: https://www.nsca.com/contentassets/24dd7222ed1b4caeb8a0a46b81bd11f3/ptq-4.4.9-the-undervalued-lunge.pdf
+
+Read pp.44-46 (PDF pages 1-3), including Tables 1-3. Saved `nsca-lunge.pdf` and `nsca-lunge.txt`.
+
+Notes: Table 2 directly supports stable hand support, reduced range and stationary foot placement as easier variations. Table 3 adds movement, resistance, lever length, and explosive action as progression options. Not every progression fits every goal. Technique descriptions include categorical knee-behind-toe and torso claims; exclude those. Useful for knowledge-dependent regression and progression decisions without relying on generic safety wording.
+
+## Four factual pilot concepts, not questions
+
+1. A three-point dowel hinge uses sacrum, midback and head contact to distinguish hip movement from spinal movement. P1, Figure 2 p.10 and Exercise Selection p.7.
+2. Feedback describing the movement characteristic that caused an overhead press's looping path supplies technique information beyond a good/bad outcome judgment. P1, Feedback p.8.
+3. Absolute activity intensity can represent different relative efforts in older adults; relative intensity better reflects their fitness. P2, How Intense? pp.71-72.
+4. Stable hand support and reduced range are different ways to regress a lunge, while a stationary stance removes stepping demands. P6, Table 2 p.46.
+
+## Remaining gaps for a full 100-item allocation
+
+- Exact acute resistance variables across strength/endurance/hypertrophy/power, recovery intervals, and objective-based exercise order need owner-era or corroborated original sources. Current ACSM numerical evidence should not be substituted silently.
+- Detailed flexibility prescriptions, PNF technique, and stretching adaptations across populations are not fully sourced here.
+- Specific aerobic prescription calculations and formal interval/threshold design beyond general health intensity/dose are incomplete.
+- Technique still needs broad coverage of major free-weight/machine/core movements, spotting, breathing, and correction criteria from suitable general-client sources; older athletic manuals are insufficient alone.
+- Disease-specific modifications and medication effects require primary clinical/ACSM sources, not extrapolation from generic HHS advice.
+- P1 and P6 provide real regressions/progressions, but recycling these into many near-duplicate items would weaken coverage.
+
+## Access failures and excluded leads
+
+NSCA Foundations of Fitness Programming redirected to login; no restricted content was acquired. NSCA Basics direct file retrieval failed, but substantive full text was available in the web index. Exercise is Medicine's old YPH_All.pdf link redirected to the new ACSM landing page and could not be read. Several NSCA book-excerpt pages returned only initial paragraphs before subsequent timeouts; these are not treated as read chapters. No prep websites, sample questions, or question banks were used.
+
+# Additional program and technique sources
+
+Read 2026-11-28. Supplements READ-NOTES.md. Research only, no questions drafted.
+
+## Updated readiness assessment
+
+The additional reads close the principal representative-coverage gaps: basic PNF distinctions, equipment selection and machine setup, spotting, core correction/regression, FITT manipulation, heart-rate-reserve calculation, and resistance training organization. Together with the previous movement paper and HHS chapters, these sources now make a representative 50 Program / 50 Technique concept allocation plausible. This is a source-readiness judgment, not certification that 100 distinct items have been planned or reviewed. The next step should be a nonduplicative concept allocation with source locators; no inaccessible textbook is indispensable for the stable concepts identified here.
+
+Continue excluding edition-sensitive numerical prescriptions, clinical treatment protocols, and unsupported universal claims. The sources do not establish every proprietary NCCPT textbook detail. Generic support for a domain is never sufficient evidence for a specific key.
+
+## A1. ACSM original flexibility textbook excerpt
+
+URL: https://www.acsm.org/docs/default-source/publications-files/acsm-resources-exercise-physiologist-download.pdf
+
+Title: ACSM's Resources for the Certified Exercise Physiologist, Chapter 5, Flexibility Assessments and Exercise Programming for Apparently Healthy Participants.
+
+Access: original ACSM PDF was readable in web index via the search result; direct URL open returned 404 and download 403. No local PDF obtained. Read printed pp.124-127, section Modes of Flexibility Training, subsections Static Flexibility, Ballistic Flexibility, Proprioceptive Neuromuscular Facilitation, Dynamic Flexibility, and start of Muscle and Tendon Proprioceptors. Edition not established, so do not claim this is the owner's specified ACSM book.
+
+Usable concepts: PNF combines passive stretching with contractions; static stretching holds a position; ballistic stretching uses momentum/bouncing; dynamic flexibility uses controlled activity-specific movement. PNF variants include hold-relax and hold-relax with antagonist contraction. The text describes inconsistent comparative findings, so do not claim PNF is always superior. Exclude numerical timing and simplified mechanism claims from the initial allocation.
+
+## A2. NSCA machine and free-weight equipment
+
+URL: https://www.nsca.com/certification/nsca-cpt/essentials-of-personal-training--3rd-edition/excerpts/types-of-resistance-training-equipment/
+
+Snarr and Batrakoulis, Types of Resistance Training Equipment, December 2025. Official authorized excerpt from NSCA's Essentials of Personal Training, third edition.
+
+Read all substantive content, heading Common Types of Resistance Training Equipment through Kettlebells (web lines 198-244). Direct download 403; web text readable. No local full text saved.
+
+Usable concepts: selection considers movement skill, body dimensions, and preference; fixed machine dimensions may not fit everyone; selectorized stacks differ from plate loading; cams vary resistance through movement; linear guides constrain the path; pneumatic resistance uses compressed air; isokinetic equipment maintains contraction speed. Free weights permit more movement freedom and require adequate control. Kettlebells have an offset center of mass. Do not convert equipment advantages into guarantees that machines prevent injury or never need spotting.
+
+## A3. NSCA spotting and machine setup, expanded read of P3
+
+URL: https://www.nsca.com/contentassets/116c55d64e1343d2b264e05aaf158a91/basics_of_strength_and_conditioning_manual.pdf
+
+Read printed pp.27-32, Chapter 3 Technique Fundamentals and Spotting, including bench, dumbbell incline press, and squat spotting examples. Same indexed access described in READ-NOTES.md.
+
+Locators and additional concepts: p.27 five bench-contact points, closed/alternated grips, and alignment of the target joint with a machine's rotational axis; p.28 exhalation through the sticking point; pp.28-29 power-lift spotting exceptions and pre-set signals; pp.29-30 bench liftoff/racking and dumbbell assistance near wrists; pp.31-32 squat assistance. Avoid universal grip claims across all phases: the manual distinguishes alternated liftoff/racking grip from supinated bar monitoring.
+
+## A4. ISSA progressive overload and FITT
+
+URL: https://www.issaonline.com/blogs/training-tips/understanding-and-using-the-overload-principle
+
+Saved `issa-overload.html` and cleaned `issa-overload.txt`. Read entire substantive article.
+
+Exact sections: What Progressive Overload Is; Tips and Strategies for Overloading; Only Modify One Aspect of the Training at a Time; Rules for Safe and Gradual Overloading; Applying Periodization.
+
+Usable concepts: load, repetitions, sets, duration, and frequency are distinct manipulable variables; FITT means frequency, intensity, time, type; a training log documents changes; progression requires recovery; periodized programs vary challenge and recovery instead of making every session harder. Skill precedes heavier loading. Exclude the article's categorical hypertrophy/rest claims, fixed example increments, mandatory maximum testing, and universal cycle durations. Use HHS or NSCA to corroborate foundational principles.
+
+## A5. ISSA core instruction and regression
+
+URL: https://www.issaonline.com/blogs/training-tips/dead-bug
+
+Title: Dead Bug: Why PTs and Physios Both Love This Core Exercise.
+
+Saved `issa-dead-bug.html`, `issa-dead-bug.txt`. Read How to Do a Dead Bug, Coaching Cues, Common Mistakes and How to Fix Them, Dead Bug Progressions and Regressions (cleaned text lines 253-297).
+
+Usable concepts: opposing arm/leg movement challenges trunk control; lumbar arching calls for shorter reach or more knee flexion; breath holding can be corrected with exhalation during extension; legs-only and bent-knee heel taps simplify the task; slower reaches or pauses increase control demands. Use this exercise's stated setup, not a universal prescription for every spinal position. Exclude claims of negligible injury risk or universal suitability.
+
+## A6. ISSA target heart-rate formula
+
+URL: https://www.issaonline.com/blogs/training-tips/beginner-workout-mistakes-everyone-makes
+
+Saved `issa-target-heart-rate.html`, `issa-target-heart-rate.txt`. Read Follow the Principle of Progressive Overload and Make Cardio Count / Find Your Target Heart Rate, cleaned text lines 361-378.
+
+Usable concept: target HR = resting HR + intensity fraction x (maximum HR - resting HR). A numerical application should explicitly supply a chosen training fraction and measured/assumed maximum and resting values. Do not make 220 minus age an exact physiological fact. Exclude the surrounding claim that cardio is not useful for fat loss; it is neither needed nor defensible as a general key.
+
+## A7. NSCA Foundations of Fitness Programming
+
+URL: https://www.nsca.com/contentassets/8323553f698a466a98220b21d9eb9a65/foundationsoffitnessprogramming_201508.pdf
+
+Indexed access URL:
+https://www.nsca.com/contentassets/8323553f698a466a98220b21d9eb9a65/foundationsoffitnessprogramming_201508.pdf?srsltid=AfmBOoooIdFyeVZjj2t5NLeKKDVRjJtJQssf_lq-JZZAMIJJviEH1Env
+
+Read substantive indexed PDF: printed pp.13-15, 22-26, Appendix D p.31; targeted training-phase sections pp.16-19. Direct link previously redirected to login; no authenticated content or direct PDF obtained. This corrects the earlier statement that the document was wholly unavailable: public indexed original content is readable.
+
+Locators: p.14 load/1RM and client competence; p.15 program-method definitions; pp.22-23 aerobic specificity, recovery, HRR; pp.24-26 core integration and sample progressions; p.31 core categories.
+
+Usable concepts: single versus multiple sets, circuit versus opposing-muscle supersets, compound sets for similar muscles, and strength-plus-power complex sets; HRR subtracts resting from maximum HR; event specificity affects cardio mode; total training stress includes both cardio and resistance; core training includes stabilization, rotation, and force transfer. Sample core progressions reduce support or add complexity. Exclude rigid percentage increases, hypertrophy hormone explanations, and the table's questionable greater-than-100%-HRR prescription. Sample sequences are examples, not mandatory ladders.
+
+## Representative areas now covered
+
+- Program: specificity, overload, progression, GAS/cycles, FITT variables, training organization, load concepts, objective-based adaptation, aerobic dose/intensity and HRR, balance/core integration, individualized regression, general older-adult/pregnancy/disability adjustments.
+- Technique: six fundamental patterns and their variations; lunge regressions; selected squat/RDL/bench/row/pulldown execution; demonstration/cues/feedback; grips, bench contact, machine fit and axis alignment; spotting communication and assistance; core control; stretching-mode distinctions.
+
+Still exclude unsupported exact disease-specific dosage/medication rules, detailed proprietary assessments, and machine-specific settings beyond the general axis-alignment principle. Each numerical or technique item must remain tied to the source's context.

@@ -1427,6 +1427,9 @@ const SEARCH_ALIASES: Record<string, string> = {
  * exam; anything naming "pta" or "assistant" has its own key and keeps NPTE-PTA.
  */
 export const SEARCH_LEADS: Record<string, string> = {
+  // Preserve the established private hire result for searches that omit the vehicle type.
+  seru: "ukseru",
+  "seru tfl": "ukseru",
   npte: "nptept",
   nptept: "nptept",
   "npte pt": "nptept",

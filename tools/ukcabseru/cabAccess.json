@@ -22,17 +22,17 @@
     "test": 1,
     "difficulty": 2,
     "format": "single",
-    "stem": "A passenger transfers to a cab seat. What must happen to their wheelchair?",
+    "stem": "Which Equality Act section specifically covers changing from a wheelchair to a seat in a designated taxi?",
     "options": [
-      "Travels only if the fare was booked ahead",
-      "Travels if the passenger can load it",
-      "Travels in the same taxi",
-      "Travels only with a companion"
+      "Section 164A",
+      "Section 165A",
+      "Section 165",
+      "Section 168"
     ],
     "correct": [
       2
     ],
-    "explanation": "Choosing a passenger seat does not end the duty to carry the wheelchair. Give the passenger any reasonable help needed to load it.",
+    "explanation": "Section 165 covers designated wheelchair-accessible taxis. A passenger can choose a cab seat and still have their wheelchair carried.",
     "sourceRef": "Handbook p. 16, Wheelchair users"
   },
   {
@@ -117,17 +117,17 @@
     "test": 2,
     "difficulty": 2,
     "format": "single",
-    "stem": "One disabled passenger wishes to bring two wheelchairs. How many does the general duty require the driver to carry?",
+    "stem": "Three relatives have a folding wheelchair each. How many chairs does the general assistance duty require per journey?",
     "options": [
-      "Two if both are foldable",
-      "One wheelchair",
-      "Both on a pre-booked trip",
-      "Two if one is unoccupied"
+      "None",
+      "One",
+      "Two",
+      "Three"
     ],
     "correct": [
       1
     ],
-    "explanation": "The general mobility-assistance duty does not require a driver to carry more than one wheelchair on a journey.",
+    "explanation": "One wheelchair is the limit of the general duty on a journey, provided it can be carried safely and reasonably. This is a minimum duty, not a ban on taking another chair.",
     "sourceRef": "Handbook p. 15, Providing mobility assistance"
   },
   {
@@ -171,19 +171,19 @@
     "test": 2,
     "difficulty": 3,
     "format": "single",
-    "passage": "A cab's ramps have been removed for repair. Its other accessibility equipment works. A regular passenger who usually walks to the cab has booked it for this afternoon.",
-    "stem": "What does the missing equipment mean for this cab?",
+    "passage": "A disabled passenger takes a cab seat, fastens their belt and says they are ready. Their companion closes the passenger door. A folded walker beside the driver still needs to go into the luggage compartment.",
+    "stem": "When is the earliest the meter can start for this journey?",
     "options": [
-      "It is unfit for service",
-      "It can take pre-bookings only",
-      "It can serve street hails only",
-      "It can work until its next inspection"
+      "Once the walker is stowed",
+      "Once the passenger is seated",
+      "Once the first door is closed",
+      "Once the taxi moves off"
     ],
     "correct": [
       0
     ],
-    "explanation": "Wheelchair ramps must be available and in working order. A booking by someone who usually walks does not make the cab fit for service.",
-    "sourceRef": "Handbook p. 14, Assisting passengers"
+    "explanation": "The passenger must be ready to travel and their mobility aids safely stored. Here the walker still needs loading after the passenger has taken a seat.",
+    "sourceRef": "Handbook p. 18, Starting and stopping the taximeter"
   },
   {
     "domain": "cabAccess",
@@ -230,17 +230,17 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "A passenger says their dog is an assistance dog. Which evidence must they produce before boarding?",
+    "stem": "How does TfL illustrate the harness typically worn by a guide dog?",
     "options": [
-      "An exemption certificate",
-      "An identification jacket",
-      "A training-school letter",
-      "No supporting document"
+      "Black with white reflective bands",
+      "Yellow with red reflective bands",
+      "Red with white reflective bands",
+      "White with fluorescent yellow stripes"
     ],
     "correct": [
       3
     ],
-    "explanation": "Accept the passenger's statement. Their disability may be non-visible, and an assistance dog does not need to wear a particular jacket.",
+    "explanation": "The guide dog shown wears a white harness with fluorescent yellow stripes. Equipment can help you recognise a working dog, but it is not proof a passenger must produce.",
     "sourceRef": "Handbook p. 17, Assistance dogs"
   },
   {
@@ -266,17 +266,17 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "An unfamiliar powerchair arrives at the ramp. Who should you ask about loading this particular chair?",
+    "stem": "Which two features of an unfamiliar powerchair does TfL say to consider before carrying it?",
     "options": [
-      "Your radio controller",
-      "The passenger using it",
-      "The next driver on the rank",
-      "Your vehicle licence holder"
+      "Seat height and ground clearance",
+      "Overall size and weight",
+      "Ground clearance and turning circle",
+      "Turning circle and weight"
     ],
     "correct": [
       1
     ],
-    "explanation": "Start with the person familiar with the chair. You still need to assess size, weight and whether the cab can secure it safely.",
+    "explanation": "Alongside the loading advice of the wheelchair user, consider the size and weight of the chair and whether it can be secured in the passenger compartment.",
     "sourceRef": "Handbook p. 16, Wheelchair users"
   },
   {
@@ -302,17 +302,17 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "A driver holds an assistance-dog exemption. When must its sign be on display?",
+    "stem": "Which document must a driver with an assistance-dog exemption carry at all times?",
     "options": [
-      "Whenever plying for hire",
-      "After a dog owner hails",
-      "Only when a passenger books ahead",
-      "During the vehicle inspection only"
+      "TfL exemption certificate",
+      "Medical report supporting the application",
+      "Copy of the signed application",
+      "Letter acknowledging the application"
     ],
     "correct": [
       0
     ],
-    "explanation": "Display the sign whenever plying for hire. The exemption certificate must also be carried.",
+    "explanation": "TfL issues the certificate when it grants the exemption. Carry the certificate and display the accompanying sign whenever plying for hire.",
     "sourceRef": "Handbook p. 17, Assistance dogs"
   },
   {
@@ -339,19 +339,19 @@
     "test": 0,
     "difficulty": 2,
     "format": "multi",
-    "stem": "Which two journey updates does TfL particularly recommend giving passengers with sight loss?",
+    "stem": "Which two updates does TfL particularly recommend for a passenger with sight loss during a trip?",
     "options": [
-      "Changes of route",
-      "Radio-circuit messages",
-      "The next shift change",
-      "Delays on the way"
+      "Changes to the planned route",
+      "Updates to the fare estimate",
+      "Names of major junctions passed",
+      "Delays along the way"
     ],
     "select": 2,
     "correct": [
       0,
       3
     ],
-    "explanation": "Tell the passenger about a delay or a change from the expected route. An unexplained stop or turn may otherwise cause concern.",
+    "explanation": "A passenger may recognise how their usual journey feels. Telling them about a diversion or a hold-up helps explain why this trip feels different.",
     "sourceRef": "Handbook p. 14, Assisting passengers"
   },
   {

@@ -97,7 +97,7 @@
     "test": 1,
     "difficulty": 2,
     "format": "cloze",
-    "stem": "For a shared journey, use the conversion table for the number of passengers [[1]].",
+    "stem": "A shared taxi uses the conversion table for a destination outside the fixed-fare list. Use the number of passengers [[1]].",
     "blanks": [
       [
         "booked by the marshal",
@@ -109,7 +109,7 @@
     "correct": [
       1
     ],
-    "explanation": "The table uses the number sharing when the journey starts. Later drop-offs do not change this starting figure.",
+    "explanation": "The table for other destinations uses the number sharing at the start. Journeys to the scheme's listed destinations already have fixed fares.",
     "sourceRef": "Handbook p. 9, Fixed-fare shared-taxi scheme"
   },
   {
@@ -135,7 +135,7 @@
     "test": 2,
     "difficulty": 2,
     "format": "single",
-    "stem": "The cab needs cleaning after a passenger is sick. Where can you pursue an unpaid soiling charge?",
+    "stem": "Your cab is taken out of service for cleaning. Where can you recover an unpaid soiling charge?",
     "options": [
       "Magistrates' court",
       "Small claims court",
@@ -153,17 +153,17 @@
     "test": 2,
     "difficulty": 2,
     "format": "single",
-    "stem": "A documented network outage prevents card payments. When should you explain this to a passenger?",
+    "stem": "A documented network-wide outage prevents card payments. When does TfL advise warning a prospective passenger?",
     "options": [
-      "Before accepting the hiring",
-      "Before starting the taximeter",
-      "When approaching the destination",
-      "When presenting the fare"
+      "While discussing whether to take the fare",
+      "Just after agreeing to take the fare",
+      "When setting the meter at the start",
+      "When stopping the meter at the end"
     ],
     "correct": [
       0
     ],
-    "explanation": "Explain the network-wide problem before accepting the hiring so the passenger can decide how to pay.",
+    "explanation": "TfL advises telling passengers before agreeing to the hiring that the widespread outage prevents card payment. An individual reader fault has its own reporting procedure.",
     "sourceRef": "Handbook p. 13, Network data outages"
   },
   {
@@ -248,53 +248,53 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "A passenger chooses to pay through an app. Which device may they use to enter their card details?",
+    "stem": "A passenger retries a declined card without success. Which alternatives should the driver ask about next?",
     "options": [
-      "Their own phone",
-      "Driver's personal phone",
-      "Driver's spare tablet",
-      "Proprietor's office laptop"
+      "Another payment card or cash",
+      "An app transfer or a cheque",
+      "Cash or an online bank transfer",
+      "Another payment card or a bank draft"
     ],
     "correct": [
       0
     ],
-    "explanation": "An app payment is permitted through a service the passenger can access on their own device. The driver must not enter the details on a personal device.",
-    "sourceRef": "Handbook p. 12, Accepting payment via online services"
+    "explanation": "After a retry fails, TfL advises asking whether another card or cash is available. The next option for a passenger with neither is to offer a trip to the nearest cashpoint.",
+    "sourceRef": "Handbook p. 12, Problems with card payments"
   },
   {
     "domain": "cabFares",
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "Where should the current taxi fare chart be displayed?",
+    "stem": "What is the usual upper limit on journey duration before a driver may refuse on time alone?",
     "options": [
-      "Behind the driver's sun visor",
-      "Beside the front registration plate",
-      "Inside the passenger compartment",
-      "Under the dashboard by the meter"
+      "45 minutes",
+      "90 minutes",
+      "60 minutes",
+      "75 minutes"
     ],
     "correct": [
       2
     ],
-    "explanation": "The current fare chart should be clearly visible in the passenger compartment, where the person paying can read it.",
-    "sourceRef": "Handbook p. 7, Taxi fares and the taximeter"
+    "explanation": "A driver may refuse a hiring expected to take more than an hour. A journey expected to take exactly an hour does not exceed that limit.",
+    "sourceRef": "Handbook p. 8, Refusals"
   },
   {
     "domain": "cabFares",
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "You accept a trip ending outside Greater London. When should you agree an unmetered fare with the passenger?",
+    "stem": "For a hiring ending outside Greater London, when should you agree a fixed price with the passenger?",
     "options": [
-      "At the Greater London boundary",
-      "Before the journey starts",
-      "When the last London tariff ends",
-      "Before the passenger pays"
+      "As you first leave Greater London",
+      "Before setting off on the hiring",
+      "When you reach the agreed destination",
+      "As you switch to the return journey"
     ],
     "correct": [
       1
     ],
-    "explanation": "A fare for a destination outside Greater London can be agreed in advance. If none is agreed, charge according to the taximeter. Start the meter in either case.",
+    "explanation": "Agree the price before setting off and start the taximeter regardless. If no price was agreed, charge the metered fare.",
     "sourceRef": "Handbook p. 9, Journeys outside Greater London"
   },
   {
@@ -339,19 +339,19 @@
     "test": 0,
     "difficulty": 2,
     "format": "multi",
-    "stem": "Which two records should the device company provide when a repair visit is needed?",
+    "stem": "A card terminal needs an engineer. Which two records from the provider should be available at a compliance check?",
     "options": [
-      "Confirmation of the fault report",
-      "List of cards used that shift",
+      "Acknowledgement of the fault report",
+      "Terminal's most recent service certificate",
       "Details of the repair appointment",
-      "Total value of payments declined"
+      "Log of the last completed transaction"
     ],
     "select": 2,
     "correct": [
       0,
       2
     ],
-    "explanation": "Ask for confirmation that the fault was reported and details of the repair or replacement appointment. A TfL compliance officer can ask to see this information.",
+    "explanation": "Ask the provider to confirm the report and give the appointment details. TfL compliance officers may ask to see both while the repair is pending.",
     "sourceRef": "Handbook p. 12, Problems with card payments"
   },
   {

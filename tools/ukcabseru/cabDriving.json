@@ -4,17 +4,17 @@
     "test": 1,
     "difficulty": 2,
     "format": "single",
-    "stem": "Which job requires the cab driver to wear a seat belt?",
+    "stem": "A cab delivers a parcel, then takes a paying passenger home. Which leg qualifies for the driver's seat-belt exemption?",
     "options": [
-      "Taking a paying passenger to a station",
-      "Carrying a parcel without a passenger",
-      "Cruising for a street hail",
-      "Taking a paying passenger home"
+      "The delivery leg only",
+      "The passenger leg only",
+      "Both legs",
+      "Neither leg"
     ],
     "correct": [
       1
     ],
-    "explanation": "A parcel delivery is outside the taxi-driver exemption. The exemption applies when plying for hire or carrying a paying passenger.",
+    "explanation": "Carrying a paying passenger qualifies for the exemption. A driver delivering a parcel must wear a seat belt, even when paid to make the delivery.",
     "sourceRef": "Handbook p. 24, Seat belts"
   },
   {
@@ -40,18 +40,18 @@
     "test": 1,
     "difficulty": 2,
     "format": "single",
-    "stem": "A passenger disputes the route and starts to raise their voice. How should you handle their complaint?",
+    "stem": "Roadworks will delay a journey. Alongside the route and expected duration, what should you confirm before setting off?",
     "options": [
-      "Hear their concern before explaining the route",
-      "Explain each turn as they describe it",
-      "Ask them to save their account for the operator",
-      "Settle the fare before hearing their concern"
+      "What the fare will be",
+      "Which payment method will be used",
+      "Who will sign the receipt",
+      "Whether a deposit will be paid"
     ],
     "correct": [
       0
     ],
-    "explanation": "Letting the passenger finish helps you identify and respond to the actual concern. Correcting each point while they speak interrupts them and can make the disagreement worse.",
-    "sourceRef": "Handbook p. 22, Reducing the risk of violence in a difficult situation"
+    "explanation": "TfL advises discussing the destination, route, delay and fare so the passenger knows what to expect. Confirming a payment method leaves the question of the fare unanswered.",
+    "sourceRef": "Handbook p. 21, Protecting yourself"
   },
   {
     "domain": "cabDriving",
@@ -210,19 +210,19 @@
     "test": 2,
     "difficulty": 2,
     "format": "cloze",
-    "stem": "A passenger continues to vape after a reminder. If the driver allows it, [[1]] can be fined.",
+    "stem": "Someone smokes a cigarette during a hiring with the driver's permission. The people liable to a fine are [[1]].",
     "blanks": [
       [
-        "the driver alone",
-        "the passenger alone",
-        "the driver and the passenger",
-        "the supplier of the e-cigarette"
+        "the proprietor and the passenger",
+        "the driver and the proprietor",
+        "the passenger and the driver",
+        "the booking agent and the passenger"
       ]
     ],
     "correct": [
       2
     ],
-    "explanation": "The passenger breaks the rule by vaping. The driver also commits an offence by allowing it in the taxi.",
+    "explanation": "Smoking tobacco in a taxi can lead to a fine for the passenger who smokes and for the driver who permits it. The rule covers the driver's own conduct as well as the passenger's.",
     "sourceRef": "Handbook p. 29, Smoking in taxis"
   },
   {
@@ -248,17 +248,17 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "Fuel use has risen and the tyres are under-inflated. What effect can low tyre pressure have?",
+    "stem": "A taxi covers its usual route with under-inflated tyres. What effect can the low pressure have on fuel use?",
     "options": [
-      "Lower fuel use at road speed",
-      "Change fuel use only when idling",
-      "Leave fuel use unchanged",
-      "Increase fuel use on the road"
+      "Reduce consumption over the journey",
+      "Affect consumption only while stationary",
+      "Leave consumption unchanged at the same load",
+      "Increase consumption over the journey"
     ],
     "correct": [
       3
     ],
-    "explanation": "Under-inflated tyres can increase fuel consumption as well as creating a safety risk. Adequate tread depth does not compensate for low pressure.",
+    "explanation": "Under-inflated tyres can make the cab use more fuel. Following the usual route with the same load does not remove the effect of low pressure.",
     "sourceRef": "Handbook p. 29, Cleaner air for London"
   },
   {
@@ -302,17 +302,17 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "Away from a rank, how long a planned stationary wait calls for switching off the engine?",
+    "stem": "You park away from a rank. Beyond what length of planned wait does TfL advise switching off the engine?",
     "options": [
-      "More than one minute",
-      "More than three minutes",
-      "More than five minutes",
-      "More than ten minutes"
+      "One minute",
+      "Three minutes",
+      "Five minutes",
+      "Ten minutes"
     ],
     "correct": [
       0
     ],
-    "explanation": "The advice is to switch off when parked and expecting to remain stationary for more than a minute. Waiting at a rank has its own instruction to switch off.",
+    "explanation": "When you expect the parked cab to stand for more than one minute, switch off the engine. TfL gives separate advice to switch off when waiting at a rank.",
     "sourceRef": "Handbook p. 29, Cleaner air for London"
   },
   {

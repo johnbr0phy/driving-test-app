@@ -16,7 +16,7 @@ Transport for London, *OnRoute*, issue 40, spring 2026, fetched 2026-11-28. The 
 
 ## Current updates
 
-Transport for London, *Taxi fares from 25 April 2026*, fetched 2026-11-28. The 2026 fare card confirms the eligible booking and holiday extras and the treatment of luggage and card payments. The exercises cover these rules. They omit current tariffs, airport surcharges and assessment fees. Any example fare, booking quote or meter reading in a practice passage is hypothetical. [2026 taxi fare card](https://content.tfl.gov.uk/taxi-fare-card-2026.pdf)
+Transport for London, *Taxi fares from 25 April 2026*, fetched 2026-11-28. The 2026 fare card confirms the eligible booking and holiday extras and the treatment of luggage and card payments. The exercises cover these rules. The fare card also confirms that an ordinary taxi licence does not exempt a driver from Heathrow drop-off charges. The questions omit current tariff amounts, airport surcharge amounts and assessment fees. Any example fare, booking quote or meter reading in a practice passage is hypothetical. [2026 taxi fare card](https://content.tfl.gov.uk/taxi-fare-card-2026.pdf)
 
 Transport for London, *Taxi and Private Hire notices and consultations*, checked 2026-11-28 for changes affecting the handbook or assessment. The index lists the introduction of taxi SERU and the subsequent notices on licensing fees and taxi tariffs. [TfL notices and consultations](https://tfl.gov.uk/info-for/taxis-and-private-hire/notices-and-consultations)
 

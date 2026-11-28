@@ -40,18 +40,18 @@
     "test": 1,
     "difficulty": 2,
     "format": "single",
-    "stem": "Which notice carries a duty to tell TfL about the offence?",
+    "stem": "A newly licensed driver is arrested and released at noon on Monday. What is the deadline for telling TfL?",
     "options": [
-      "A parking ticket with no penalty points",
-      "An isolated parking PCN settled promptly",
-      "A fixed penalty adding driving licence points",
-      "A parking PCN cancelled on appeal"
+      "Noon on Tuesday",
+      "Noon on Friday",
+      "Noon on Wednesday",
+      "Noon on Thursday"
     ],
     "correct": [
       2
     ],
-    "explanation": "A fixed penalty resulting in points comes within the reporting rules. Frequent parking notices may prompt licensing action even where individual notices without points do not need reporting.",
-    "sourceRef": "Handbook p. 38, Fixed penalties, parking offences, and PCNs"
+    "explanation": "The driver has 48 hours to notify TfL of an arrest and release. Two full days from noon on Monday is noon on Wednesday, even if no charge has followed.",
+    "sourceRef": "Handbook p. 37, Arrest and release, charges, cautions and convictions"
   },
   {
     "domain": "cabLicensing",
@@ -302,17 +302,17 @@
     "test": 0,
     "difficulty": 2,
     "format": "single",
-    "stem": "A fault breaks the taximeter seal. Who should fit the new seal?",
+    "stem": "A fault breaks the meter seal at 9 am on Monday. An approved installer is available. By when should the taxi be resealed?",
     "options": [
-      "The booking service engineer",
-      "A TfL-approved installer",
-      "The taxi licensing examiner",
-      "The proprietor's vehicle insurer"
+      "9 pm on Monday",
+      "9 am on Tuesday",
+      "9 am on Wednesday",
+      "9 am on Thursday"
     ],
     "correct": [
       1
     ],
-    "explanation": "A TfL-approved installer must replace the seal within 24 hours of the fault, or as soon as possible. A vehicle inspection appointment is not a substitute for resealing.",
+    "explanation": "TfL calls for a replacement seal within 24 hours of the fault, or as soon as possible. With an installer available, the 24-hour period ends on Tuesday morning.",
     "sourceRef": "Handbook p. 40, Taximeters"
   },
   {
@@ -320,19 +320,19 @@
     "test": 0,
     "difficulty": 3,
     "format": "single",
-    "stem": "What can TfL decide about this taxi's vehicle licence?",
-    "passage": "A driver who owns the licensed cab has had their driver licence suspended. TfL also receives evidence that a person without a London taxi driver licence could use the vehicle as a taxi.",
+    "stem": "Besides the badge number, what detail belongs on the afternoon driver's identifiers?",
+    "passage": "Two drivers share a cab. An All London driver finishes the morning shift and removes her identifiers. The suburban driver taking over puts his own identifiers in the windows. Both drivers hire the cab from the same proprietor.",
     "options": [
-      "It must expire with the insurance policy",
-      "It transfers to the taxi proprietor's nominee",
-      "It may be revoked on public safety grounds",
-      "It is automatically suspended for the same period"
+      "Issuing inspection centre",
+      "Vehicle licence number",
+      "Licensed suburban area",
+      "Name of the taxi proprietor"
     ],
     "correct": [
       2
     ],
-    "explanation": "A driver suspension does not automatically determine what happens to a separate vehicle licence. TfL can revoke it if it considers there is a risk to public safety.",
-    "sourceRef": "Handbook p. 39, Suspending or revoking a taxi driver's licence"
+    "explanation": "A suburban driver's identifiers show the area covered by that driver's licence. Hiring the same cab does not make the proprietor or the vehicle licence number the other identifying detail.",
+    "sourceRef": "Handbook p. 6, Taxi driver's badge, licence and identifiers"
   },
   {
     "domain": "cabLicensing",

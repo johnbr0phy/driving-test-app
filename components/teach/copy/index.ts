@@ -15,9 +15,10 @@ import { nl } from "./nl";
 import { pt } from "./pt";
 import { sv } from "./sv";
 import { da } from "./da";
+import { nb } from "./nb";
 import { fi } from "./fi";
 import { hu } from "./hu";
 import { ro } from "./ro";
 import { el } from "./el";
 
-export const TRANSLATED_TEACH_COPY: Record<Exclude<Language, "en">, TeachCopy> = { es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, fi, hu, ro, el };
+export const TRANSLATED_TEACH_COPY: Record<Exclude<Language, "en">, TeachCopy> = { es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };

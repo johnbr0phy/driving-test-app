@@ -65,6 +65,7 @@ LANG_RULES = {
     "nl": (r"alle bovenstaande|geen van de bovenstaande|alle antwoorden", ["en", "of"], ["beide"]),
     "pt": (r"todas as anteriores|nenhuma das anteriores|todas as respostas", ["e", "ou"], ["ambas", "ambos"]),
     "sv": (r"alla ovanstående|inget av ovanstående|ingen av ovanstående|alla svaren|alla alternativen", ["och", "eller"], ["båda"]),
+    "nb": (r"alle alternativene|ingen av alternativene|alle svarene|ingen av svarene", ["og", "eller"], ["begge"]),
     "da": (r"alle ovenstående|ingen af ovenstående|alle svar(ene)? er rigtige|ingen af svarene", ["og", "eller"], ["begge"]),
     "fi": (r"kaikki edellä mainitut|kaikki yllä olevat|ei mikään edellä mainituista|ei mikään yllä olevista|kaikki vastaukset|kaikki vaihtoehdot", ["ja", "tai"], ["molemmat"]),
     "hu": (r"a fentiek mindegyike|a fentiek közül egyik sem|egyik fenti sem|egyik válasz sem|mindegyik válasz helyes|minden válasz helyes", ["és", "vagy"], ["mindkettő", "mindkét"]),

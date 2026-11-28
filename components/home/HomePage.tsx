@@ -95,6 +95,7 @@ const AUTHORITY: Record<Exclude<Region, "US">, string> = {
   RO: "the DGPCI (formerly DRPCIV), the ARR, the Ministry of Health or the universities of medicine",
   SE: "Trafikverket, Transportstyrelsen, Naturvårdsverket or UHR",
   GR: "the Ministry of Infrastructure and Transport, any Transport Directorate, the General Secretariat for Citizenship or ΕΟΠΠΕΠ",
+  NO: "Statens vegvesen",
   DK: "Færdselsstyrelsen, SIRI or Naturstyrelsen",
   HU: "the KAV, the Hungarian Red Cross, the MNB or any Hungarian authority",
   BE: "GOCA, any exam centre or the regional authorities",

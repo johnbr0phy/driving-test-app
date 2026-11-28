@@ -126,6 +126,14 @@ const COPY = {
     mobileAlt: (name: string) => `Tigertest ${name}: träningsläge i mobilen`,
     desktopAlt: (name: string) => `Tigertest ${name}: övningsprov på datorn`,
   },
+  nb: {
+    start: "Begynn å øve",
+    dashboard: "Gå til oversikten",
+    mobile: "Øv på mobilen",
+    desktop: "Ta prøven på datamaskinen",
+    mobileAlt: (name: string) => `Tigertest ${name}: øving på mobilen`,
+    desktopAlt: (name: string) => `Tigertest ${name}: øvingsprøve på datamaskinen`,
+  },
   da: {
     start: "Begynd at øve",
     dashboard: "Til din oversigt",

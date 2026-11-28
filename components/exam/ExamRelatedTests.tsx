@@ -64,6 +64,12 @@ const RELATED_COPY: Partial<Record<Language, { title: string; sub: string; count
     country: (name) => `Gratis övningsprov: ${name}`,
     all: (n) => `Se alla ${n} övningsprov`,
   },
+  nb: {
+    title: "Andre øvingsprøver",
+    sub: "Start gratis uten konto.",
+    country: (name) => `Øvingsprøver i ${name}`,
+    all: (n) => `Se alle ${n} øvingsprøver`,
+  },
   da: {
     title: "Andre øvelsesprøver",
     sub: "Alle prøver på Tigertest er gratis, og du skal ikke have en konto for at begynde.",

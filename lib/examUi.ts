@@ -1,7 +1,7 @@
 // Registry-exam page copy that is not in i18n/*.ts: the lines the shared
 // exam components (components/exam/*) build around an ExamConfig. Every
 // language an exam can run in (a translation or a native base language) needs
-// an entry; any other reads English. The de, fr, it, pl, nl, pt, sv, da, fi, hu, ro, el and zh entries
+// an entry; any other reads English. The de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el and zh entries
 // are machine-translated, pending native review.
 
 import type { Language } from "@/i18n";
@@ -501,6 +501,29 @@ const da: ExamUi = {
   dateLocale: "da-DK",
 };
 
+const nb: ExamUi = {
+  heroTitle: (done, total) => done === total ? "Alle trinn er fullført" : `${done} av ${total} trinn fullført`,
+  questionsCount: (n) => `${n} spørsmål`,
+  needToPass: (pct) => `Du trenger ${pct} % for å bestå`,
+  fullLengthExam: "🎯 Øvingsprøve",
+  testN: (n) => `🎯 Prøve ${n}`,
+  examTestN: (shortName, n) => `${shortName} · prøve ${n}`,
+  pctToPass: (pct) => `${pct} % for å bestå`,
+  yourStats: "Din statistikk",
+  yourStatsSub: "Se spørsmålene du har møtt, sortert etter hvor ofte du svarer feil.",
+  aboutThisTest: "Om øvingsprøven",
+  premiumStep: "Dette trinnet er en del av Tigertest Premium.",
+  unlockPremium: "Lås opp med Premium",
+  backToDashboard: "Tilbake til oversikten",
+  trainingBadge: (shortName) => `${shortName} ØVING`,
+  masteredMyTraining: (shortName) => `${shortName} ØVING FULLFØRT`,
+  mastered: "FULLFØRT",
+  nextPart: (name) => `Neste: ${name}`,
+  setN: (n) => `Sett ${n}`,
+  statsSeen: (seen, total, shortName) => `Du har sett ${seen} av ${total} spørsmål for ${shortName}. Trykk på en rad for å svare på nytt.`,
+  dateLocale: "nb-NO",
+};
+
 const fi: ExamUi = {
   heroTitle: (done, total) => {
     if (done === 0) return `Tee kaikki ${total} vaihetta`;
@@ -639,7 +662,7 @@ const el: ExamUi = {
   dateLocale: "el-GR",
 };
 
-const EXAM_UI: Partial<Record<Language, ExamUi>> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, fi, hu, ro, el };
+const EXAM_UI: Partial<Record<Language, ExamUi>> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
 const EXAM_UI_MOCK: Partial<Record<Language, ExamUiMock>> = { en: enMock, es: esMock };
 
 export function examUi(lang: Language, englishLocale: "en-US" | "en-GB" = "en-US"): ExamUiFull {

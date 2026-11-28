@@ -241,6 +241,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nocarbSpeed: "Speed and positioning",
+    nocarbRoadUsers: "Drivers and road users",
+    nocarbDuties: "Driver and owner duties",
+    nocarbVehicle: "The vehicle",
+    nocarbRules: "Road traffic rules",
+    nocarbSigns: "Signs and markings",
+    nocarbPriority: "Giving way",
     // DMV categories
     gdlLicensing: "驾照与许可证",
     stateUnique: "州法规",

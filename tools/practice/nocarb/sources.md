@@ -1,0 +1,80 @@
+# Norge, førerkort klasse B
+
+All practice questions are original. No official or commercial questions were used.
+
+## Scope
+
+Statens vegvesen, Temaliste til teoriprøve klasse B, Bokmål, August 2020. Fetched 2026-11-27 from the owner's current theory-test page. It lists seven topics and does not allocate weights.
+https://www.vegvesen.no/globalassets/forerkort/ta-forerkort/temaliste-til-teoriprove-klasse-b-bokmal.pdf?v=49e1e7
+
+## Format
+
+Statens vegvesen, Gjennomføring av teoriprøven, fetched 2026-11-27. The passenger car and van test contains 45 questions in 90 minutes and requires 38 correct answers. Its format facts are for the exam page.
+https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/
+
+## Question rules
+
+Forskrift om kjørende og gående trafikk (trafikkregler), current consolidated version, fetched 2026-11-27. The calibration source points to the provision used by each question.
+https://lovdata.no/dokument/SF/forskrift/1986-03-21-747
+
+## Limitations
+
+This text-based bank practises the seven published topic groups. It does not simulate photograph-based hazard recognition. The topic list does not publish exam weights. Reaction-distance examples use speed divided by 3.6 to convert km/h to m/s, and stopping distance is reaction distance plus braking distance.
+
+## Further sources for the draft
+
+Lov om vegtrafikk (vegtrafikkloven), consolidated text, fetched 2026-11-27. Sections 6, 12 and 22 cover speed, duties at crashes and alcohol.
+https://lovdata.no/dokument/NL/lov/1965-06-18-4
+
+Forskrift om bruk av kjøretøy, consolidated text, fetched 2026-11-27. Section 1-4 covers traction and requirements for tires on the same axle.
+https://lovdata.no/dokument/SF/forskrift/1990-01-25-92
+
+Skiltforskriften, consolidated text, fetched 2026-11-27. Section 24 covers vehicle and pedestrian signals. Signal 1080 is the main traffic signal.
+https://lovdata.no/dokument/SF/forskrift/2005-10-07-1219
+
+Statens vegvesen, Veien til førerkortet, personbil B, fetched 2026-11-27. The current route to the licence includes the basic course exemption and its exceptions.
+https://www.vegvesen.no/forerkort/ta-forerkort/veien-til-forerkortet/personbil-b/
+
+Forskrift om bruk av personlig verneutstyr under kjøring med motorvogn, consolidated text, fetched 2026-11-27. Section 1 covers restraints, child height thresholds and rear-facing seats.
+https://lovdata.no/dokument/SF/forskrift/1979-09-21-7
+
+Forskrift om forbud mot førers bruk av håndholdt mobiltelefon under kjøring med motorvogn, consolidated text, fetched 2026-11-27. Section 2 covers calls, holders and hands-free audio.
+https://lovdata.no/dokument/SF/forskrift/1999-12-17-1309
+
+Helsenorge, Hjerte- og lungeredning, fetched 2026-11-27. Adult CPR technique and breaths.
+https://www.helsenorge.no/forstehjelp/hjerte-og-lungeredning/
+
+Helsenorge, Førstehjelp ved bevisstløshet, fetched 2026-11-27. Check breathing, maintain the airway and place an unconscious person who breathes normally in the recovery position.
+https://www.helsenorge.no/forstehjelp/forstehjelp-ved-bevisstloshet/
+
+Statens vegvesen, Ledsager under øvelseskjøring, fetched 2026-11-27. Minimum age and continuous licence requirements for supervisors.
+https://www.vegvesen.no/forerkort/ta-forerkort/ledsager-under-ovelseskjoring/
+
+Statens vegvesen, Øvelseskjøring med personbil, fetched 2026-11-27. Minimum age, vehicle and L-sign requirements.
+https://www.vegvesen.no/forerkort/ta-forerkort/ovelseskjoring/ovelseskjoring-i-de-ulike-forerkortklassene/personbil/
+
+Statens vegvesen, Vinterkjøring, fetched 2026-11-27. Winter driving, braking distance, visibility, maintenance and convoy guidance.
+https://www.vegvesen.no/trafikkinformasjon/reiseinformasjon/kjor-trygt-i-norge/kjor-trygt-i-norge/vinterkjoring/
+
+Statens vegvesen, Tunnelsikkerhet and Brann i tunnel, fetched 2026-11-27. Warning, breakdown, road closure and evacuation guidance.
+https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/kampanjer/tunnelsikkerhet/
+https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-i-tunnel/brann-i-tunnel/
+
+Statens vegvesen, Kjøre i rundkjøringer, fetched 2026-11-27. Priority at signed roundabout entries.
+https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/trafikkregler/kjoring-i-rundkjoringer/
+
+## Revision checks
+
+Fetched 2026-11-28: the outline, format page and all primary pages above. Legal references in the authoring tables are to the consolidated texts.
+
+Official pages read on 2026-11-28 in addition to the original sources ledger:
+
+- Statens vegvesen, Pakk bilen riktig (Lastsikring i bilen). Placement of the heaviest luggage and directional load-securing requirements. https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-kjoring/pakk-bilen-riktig/
+- Statens vegvesen, Hva er et vognkort? Domestic use of an ordinary copy of a Norwegian trailer's registration document. https://www.vegvesen.no/kjoretoy/kjop-og-salg/vognkort/hva-er-vognkort/
+- Statens vegvesen, Bilens lys. Front fog lights with dipped beams, symmetric mounting of extra driving lamps, and vehicle rear lighting when entering a tunnel. https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-kjoring/bilens-lys/
+- Statens vegvesen, Krav til trekkbil og tilhenger for Tempo 100-godkjenning. The towing vehicle must be fitted with ABS. https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/tilhenger/tempo100/krav-til-trekkbil-og-tilhenger-for-tempo-100-godkjenning/
+
+Reviewed current consolidated regulations using the Lovdata source copies fetched on 2026-11-28. Particular provisions include forskrift om bruk av kjøretøy §§ 1-4, 3-3 nr. 3, 3-4 nr. 1 and nr. 7 bokstav b, 4-2 nr. 3 and skiltforskriften §§ 6, 8, 18, 22 and 24.
+
+Statens vegvesen, Trafikkregler for syklister, fetched 2026-11-28. Cycling across pedestrian crossings, lane use and passing on the right. The authoring rows also identify the controlling provision in the traffic regulations.
+https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/trafikkregler/trafikkregler-for-syklister/

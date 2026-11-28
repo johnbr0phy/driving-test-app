@@ -115,6 +115,12 @@ export const SAMPLE_COPY: Partial<Record<Language, { title: (name: string) => st
     answer: "Svar",
     quiz: (name) => `${name}: exempelfrågor`,
   },
+  nb: {
+    title: (name) => `${name}: eksempeloppgaver med svar`,
+    sub: (n, total) => `${n} av ${total} øvingsoppgaver med forklaring.`,
+    answer: "Svar",
+    quiz: (name) => `${name}: eksempeloppgaver`,
+  },
   da: {
     title: (name) => `${name}: eksempler på spørgsmål med svar`,
     sub: (n, total) => `${n} af de ${total} øvelsesspørgsmål, ét fra hvert emne, med svaret forklaret.`,

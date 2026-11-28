@@ -1,0 +1,4 @@
+# Norway Category B Bokmål
+Exam ID and slug nocarb. State code NOCARB. Prefix NOB-. Landing /no/teoriprove-klasse-b. Registry base 55000. Native Bokmål. V1 with single-answer questions. Official format 38/45 in 90 minutes. Use a separate 50-question practice format with an 86% threshold (43/50), labelled as practice.
+The current Statens vegvesen link serves an August 2020 outline without published weights. Practice allocations per 50, each with a pool four times that size: nocarbSpeed / Fart og plassering (FAR, 10), nocarbRoadUsers / Fører og andre trafikanter (TRA, 5), nocarbDuties / Førerens og eierens ansvar (ANS, 7), nocarbVehicle / Kjøretøyet (KJT, 7), nocarbRules / Lover og regler (REG, 6), nocarbSigns / Skilt og oppmerking (SKI, 6), nocarbPriority / Vikeplikt (VIK, 9).
+Training groups: Fart og samspill (60), Ansvar og kjøretøy (56), Regler og skilt (48), Vikeplikt (36).

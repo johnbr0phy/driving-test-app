@@ -518,6 +518,15 @@ const da: Pool = {
   ],
 };
 
+const nb: Pool = {
+  start: ["Begynn med det første trinnet.", "Velg et øvingssett og prøv den første oppgaven.", "Du kan ta ett trinn om gangen.", "Sett av et par minutter til å begynne."],
+  early: ["Du har kommet i gang.", "{done} trinn er fullført. Du har {left} igjen.", "Fortsett med neste trinn når det passer.", "Du kan alltid gå tilbake til forklaringene."],
+  mid: ["Du har fullført {done} av {total} trinn.", "Prøv et nytt tema i dag.", "Se på spørsmålene du svarte feil på sist.", "Gå videre fra der du slapp."],
+  late: ["Det gjenstår {left} trinn.", "Du nærmer deg slutten.", "Se hva som gjenstår i oversikten.", "Du har allerede fullført {done} trinn."],
+  last: ["Nå gjenstår ett trinn.", "Velg det siste trinnet når du har tid.", "Du har fullført alle trinn unntatt ett.", "Fullfør siste trinn for å fylle oversikten."],
+  done: ["Alle {total} trinn er fullført.", "Du kan fortsatt øve på spørsmålene du synes er vanskelige.", "Gå gjennom svarene fra den siste prøven.", "Prøv et øvingssett på nytt når du vil."],
+};
+
 const fi: Pool = {
   start: [
     "Jokainen vaihe vie sinua lähemmäs läpäisyä ensimmäisellä kerralla.",
@@ -674,7 +683,7 @@ const el: Pool = {
   ],
 };
 
-const POOLS: Record<Language, Pool> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, fi, hu, ro, el };
+const POOLS: Record<Language, Pool> = { en, es, vi, ko, zh, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
 
 /** How many lines a stage has to pick from: the exam's own plus four shared. */
 export const HERO_VARIANTS = 5;

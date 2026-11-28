@@ -30,6 +30,7 @@ export interface TranslatedLandingContent {
   faqs: { q: string; a: string }[];
   finalCta: { h2: string; p: string };
 }
+import nocarbNb from "@/lib/landings/nocarb.nb.json";
 import detheorieDe from "@/lib/landings/detheorie.de.json";
 import esdgtEs from "@/lib/landings/esdgt.es.json";
 import ptimtPt from "@/lib/landings/ptimt.pt.json";
@@ -94,6 +95,7 @@ import rorezidRo from "@/lib/landings/rorezid.ro.json";
 import sehpSv from "@/lib/landings/sehp.sv.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
+  "nocarb.nb": nocarbNb as TranslatedLandingContent,
   "detheorie.de": detheorieDe as TranslatedLandingContent,
   "esdgt.es": esdgtEs as TranslatedLandingContent,
   "ptimt.pt": ptimtPt as TranslatedLandingContent,

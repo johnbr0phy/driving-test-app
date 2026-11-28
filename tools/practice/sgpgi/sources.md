@@ -85,6 +85,8 @@ The source rows carry the specific clauses and pages tested by each item; `fact-
 - MSIG, protectionplus, https://www.msig.com.sg/personal/protectionplus, fetched 2026-11-28. Used for pgiAccident. Exact scope is recorded per question.
 - MSIG, MSIG MaidPlus Policy, https://www.msig.com.sg/sites/msig_sg/files/downloads/MSIG_MaidPlus_Policy.pdf, fetched 2026-11-28. Used for pgiOther. Exact scope is recorded per question.
 
+- MSIG, current MaidPlus product FAQ, https://www.msig.com.sg/personal/maidplus, fetched 2026-11-28. FAQ 12 supports home-leave scope with a continuing Work Permit; ordinary home leave is distinguished from compassionate home leave.
+
 ## Scope and currentness decisions
 
 The 200-item allocation is editorial: motor 44, property 40, personal accident 20, travel 32, liability 12, critical illness/hospital cash 20, and domestic worker/golfer 32. Four disjoint tests use 11/10/5/8/3/5/8 questions respectively. Training sets contain 44/52/52/52 questions. These are representative public-outline practice questions; neither exact official weighting nor complete correspondence to the inaccessible SCI eBook is claimed.

@@ -11,3 +11,20 @@ All questions will be original and written from primary material. No official, s
 ## Primary subject sources
 
 Research in progress. Every final item will have a source URL and precise locator in the editable fact map. Insurer-specific provisions will not be presented as universal Singapore cover.
+
+## Pilot source locators
+
+The ten-item pilot uses these primary sources, read 2026-11-28:
+
+- https://sso.agc.gov.sg/Act/MVTPRCA1960?TransactionDate=20251204235959&ViewType=Pdf | section 4(1)(b), read with section 4(4); printed pp.8-9.
+- https://gia.org.sg/motor-insurance/21-buying-a-motor/347-no-claims-discount.html | FAQ 3, Is my NCD transferable?.
+- https://gia.org.sg/property-insurance-faq/396-i-use-the-purchase-price-of-my-house-to-determine-the-insured-value.html | sole substantive paragraph.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/8c3fca11-8279-4c6c-ad67-336729763764/GHB%20Enhanced%20Home%20Insurance_Policy%20Conditions_202608A.pdf | Section 16, What we pay 1 and What we do not pay 10; printed pp.10-11 (PDF pp.12-13).
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/9c03e60a-e5aa-4d2d-a367-d131343d7bcb/GPF%20PA%20Assurance%20Policy%20Conditions_202602A.pdf | PL/PA Assurance/202602A, printed p.5, section 3: Scale of compensation.
+- https://gia.org.sg/images/resources/For-Consumers-PDF-file/GIA_TravelInsurance_Guide.pdf | PDF p.11, B2(B): baggage delay claim documents.
+- https://www.lia.org.sg/media/4549/lia-ci-framework-2024-part-1-of-4.pdf | MU58/25, p.4, Scope of Coverage: Common Definitions.
+- https://www.moneysense.gov.sg/understanding-hospital-cash-insurance/ | Waiting period; updated 4 November 2026.
+- https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/eligibility-and-requirements/insurance-requirements | Personal accident insurance, final paragraph.
+- https://www.msig.com.sg/personal/golfers | FAQ 8, hole-in-one claim.
+
+Current Income policy PDFs are original insurer contracts. The liability pilot explicitly identifies Enhanced Home; its jurisdiction is not treated as an industry-wide rule. The personal-accident scale question tests a payment mechanism, not a universal schedule percentage. GIA's older travel guide is used only for the Property Irregularity Report claim document. LIA's 13 May 2025 amendment is used for current severe-stage common definitions; older indexed versions are excluded.

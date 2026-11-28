@@ -1,18 +1,20 @@
 {
-  "commit": "2f8fdecedfef81f3f85f70bc0899055858d33071",
-  "tree": "b673a48dd243d8d296dce863697d48e19fda6811",
+  "commit": "fee95de6dba8c58f6694eeef5665c393d5b288a9",
+  "tree": "673a7d2b877d138c7957dbe966a8f6acc5955696",
   "exams": [
     {
-      "id": "schoolbus",
+      "id": "nocarb",
       "engine": "v1",
       "pools": {
-        "scbusMirrors": 32,
-        "scbusLoading": 48,
-        "scbusEmergency": 32,
-        "scbusRail": 32,
-        "scbusStudents": 24,
-        "scbusOperations": 32
-      }
+        "nocarbSpeed": 40,
+        "nocarbRoadUsers": 20,
+        "nocarbDuties": 28,
+        "nocarbVehicle": 28,
+        "nocarbRules": 24,
+        "nocarbSigns": 24,
+        "nocarbPriority": 36
+      },
+      "lang": "nb"
     }
   ]
 }

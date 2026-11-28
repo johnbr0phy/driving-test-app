@@ -22,15 +22,15 @@
       "key": "pgiMotor",
       "label": "Private Motor Insurance",
       "segment": "MOT",
-      "perTest": 12,
-      "pool": 48
+      "perTest": 11,
+      "pool": 44
     },
     {
       "key": "pgiProperty",
       "label": "Personal Property Insurance",
       "segment": "PRO",
-      "perTest": 12,
-      "pool": 48
+      "perTest": 10,
+      "pool": 40
     },
     {
       "key": "pgiAccident",
@@ -64,8 +64,8 @@
       "key": "pgiOther",
       "label": "Domestic Worker and Golfer Insurance",
       "segment": "OTH",
-      "perTest": 5,
-      "pool": 20
+      "perTest": 8,
+      "pool": 32
     }
   ],
   "trainingSets": [
@@ -74,14 +74,15 @@
       "categories": [
         "pgiMotor"
       ],
-      "size": 48
+      "size": 44
     },
     {
-      "name": "Personal Property Insurance",
+      "name": "Property and Liability",
       "categories": [
-        "pgiProperty"
+        "pgiProperty",
+        "pgiLiability"
       ],
-      "size": 48
+      "size": 52
     },
     {
       "name": "Personal Accident and Travel",
@@ -92,9 +93,8 @@
       "size": 52
     },
     {
-      "name": "Liability, Health and Other Cover",
+      "name": "Health and Specialist Cover",
       "categories": [
-        "pgiLiability",
         "pgiHealth",
         "pgiOther"
       ],

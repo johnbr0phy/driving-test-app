@@ -32,14 +32,14 @@
     "state": "ALL",
     "questionId": "SGPGI-MOT-003",
     "category": "pgiMotor",
-    "question": "Under Income Drivo, collision damages one matching rim and a door. Which repair scope applies?",
-    "optionA": "Both matching rims and door",
-    "optionB": "Door, but no rim damage",
-    "optionC": "Damaged rim and door",
-    "optionD": "Rim pair, but no door",
+    "question": "Income Drivo comprehensive: collision damages one rim and a door. Which repairs qualify before excess?",
+    "optionA": "Door and matching rim pair",
+    "optionB": "Door and complete rim set",
+    "optionC": "Door and single rim",
+    "optionD": "Door repair only",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Drivo excludes rim-only damage unless the vehicle suffers other damage at the same time. The damaged door meets that condition, but the pairs-and-sets clause pays for the damaged rim, not its undamaged match. Other policy conditions and limits still apply."
+    "explanation": "The door damage means this is not a rim-only loss, so the damaged rim can qualify with the door. Drivo pays for the damaged member of a pair or set, not undamaged matching rims. Paying for the matching pair would therefore exceed this repair scope."
   },
   {
     "type": "SGPGI",
@@ -88,14 +88,14 @@
     "state": "ALL",
     "questionId": "SGPGI-PRO-003",
     "category": "pgiProperty",
-    "question": "Under Income Enhanced Home, a burst pipe damages cabinets. Which expense qualifies for cover?",
-    "optionA": "Leak tracing",
-    "optionB": "Pipe replacement",
-    "optionC": "Cabinet repairs",
-    "optionD": "Replacement pipe fittings",
+    "question": "Income Enhanced Home: an occupied kitchen suffers burst-pipe damage to cabinets. Which repair expenses qualify?",
+    "optionA": "Cabinet and pipe replacement",
+    "optionB": "Cabinet repairs and leak tracing",
+    "optionC": "Cabinet repair expenses alone",
+    "optionD": "Cabinet, pipe and tracing costs",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "For otherwise covered damage in occupied premises, the policy covers the resulting damage to cabinets. It excludes repairing the pipe itself and tracing the leak, so these are not included as insured water damage."
+    "explanation": "The policy covers the resulting physical damage to insured cabinets but excludes repairing the burst pipe itself and tracing the leak. Including pipe replacement would confuse damage caused by escaping water with repair of its source. The applicable excess and policy limits still apply."
   },
   {
     "type": "SGPGI",
@@ -144,28 +144,28 @@
     "state": "ALL",
     "questionId": "SGPGI-TRA-001",
     "category": "pgiTravel",
-    "question": "Which document records missing checked baggage when a traveller reports the problem to the airline?",
-    "optionA": "Passenger boarding pass",
-    "optionB": "Baggage identification tag",
+    "question": "Which report supports a travel claim when checked baggage is missing from the arrival belt?",
+    "optionA": "Police loss report",
+    "optionB": "Airport security incident report",
     "optionC": "Property Irregularity Report",
-    "optionD": "Customs declaration form",
+    "optionD": "Customs detention report",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The airline issues a Property Irregularity Report to record missing baggage and begin tracing it. A baggage identification tag identifies the checked bag but does not document the missing-baggage report."
+    "explanation": "GIA directs travellers to obtain a Property Irregularity Report for baggage missing at the arrival belt. It records the missing bags for airline tracing. A police loss report concerns a different reporting process and does not replace this airline record."
   },
   {
     "type": "SGPGI",
     "state": "ALL",
     "questionId": "SGPGI-TRA-002",
     "category": "pgiTravel",
-    "question": "Income Travel: departure is nine hours late, final arrival seven hours late. Which connecting-flight delay counts?",
+    "question": "An overseas connecting itinerary departs nine hours late and reaches its final destination seven hours late. What delay does Income Travel's travel-delay benefit measure?",
     "optionA": "Nine hours",
     "optionB": "Sixteen hours",
     "optionC": "Two hours",
     "optionD": "Seven hours",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "For onward connections, the policy measures delay against the scheduled and actual arrival times at the final destination. The nine-hour departure delay is not the measure, and the delays are not added."
+    "explanation": "Section 5 measures connecting-transport delay against scheduled and actual arrival at the final destination. It does not use departure delay or add the two delays. The separate missed-connections benefit is outside this question's scope."
   },
   {
     "type": "SGPGI",
@@ -242,14 +242,14 @@
     "state": "ALL",
     "questionId": "SGPGI-OTH-002",
     "category": "pgiOther",
-    "question": "Under MSIG's Golfer's Insurance, how is the hole-in-one celebration benefit paid?",
-    "optionA": "Fixed cash on the score alone",
-    "optionB": "Reimbursement of actual expenses",
-    "optionC": "Credit against next year's premium",
-    "optionD": "Payment of the unused policy limit",
+    "question": "Which celebration expense does MSIG's Golfer's Insurance reimburse under its hole-in-one benefit?",
+    "optionA": "Trophies and engraving",
+    "optionB": "Food and drinks",
+    "optionC": "Photography and framing",
+    "optionD": "Venue hire and decorations",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "MSIG's Golfer's Insurance reimburses actual celebratory food and drink costs, subject to its stated conditions and limit. It does not permit cashing out the benefit or an unspent balance."
+    "explanation": "MSIG's Golfer's Insurance reimburses actual celebratory food and drink expenses, subject to the selected plan's conditions and limit. The benefit does not extend to other celebration costs merely because they commemorate the shot."
   },
   {
     "type": "SGPGI",
@@ -270,13 +270,13 @@
     "state": "ALL",
     "questionId": "SGPGI-OTH-004",
     "category": "pgiOther",
-    "question": "Golf clubs disappear from a hotel. How does MSIG's Golfer's Insurance treat that equipment loss?",
-    "optionA": "Payable under equipment cover",
-    "optionB": "Payable under personal effects",
-    "optionC": "Payable after a theft excess",
-    "optionD": "Outside insured locations",
+    "question": "At which location does MSIG's Golfer's Insurance cover loss of golfing equipment?",
+    "optionA": "Golf club hotel room",
+    "optionB": "Airport baggage hall",
+    "optionC": "Residential parking garage",
+    "optionD": "Golf driving range",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "MSIG's FAQ limits golfing-equipment loss or damage to a golf course or driving range and specifically excludes a hotel loss. This product's worldwide territory does not remove that location restriction."
+    "explanation": "MSIG's Golfer's Insurance covers golfing-equipment loss at golf courses and driving ranges. Its FAQ specifically excludes hotel losses, even though the policy's geographical territory is worldwide."
   }
 ]

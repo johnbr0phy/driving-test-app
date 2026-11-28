@@ -58,6 +58,21 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     source: { name: "City of Wolverhampton Council: driver training and assessment", url: "https://www.wolverhampton.gov.uk/licences/taxi-licences/taxi-knowledge-and-practical-test" },
     tigertest: "Tigertest offers 200 original questions in four topic sets and four 50-question study tests. This does not reproduce the real assessment, spoken English assessment/interview or in-person course.",
   },
+  nccptcpt: {
+    answer: "The NCCPT Certified Personal Trainer certification exam has 140 multiple-choice items in 120 minutes: 125 scored and 15 unscored pretest items. It is proctored and closed book, distinct from the ISSA course final. NCCPT reports scaled scores; its current manual does not publish a numeric passing cutoff or a raw-percent conversion. Tigertest provides two shorter 100-question practice blocks with percentage scores.",
+    rows: [
+      { label: "Real assessment", value: "140 items: 125 scored and 15 unscored" },
+      { label: "Real time", value: "120 minutes" },
+      { label: "Pass rule", value: "Scaled scoring; numeric cutoff not published in the current manual" },
+      { label: "Practice size", value: "200 original items in two nonoverlapping 100-question tests" },
+      { label: "Practice timing", value: "86 minutes per test, approximating the real item pace" },
+      { label: "Practice score", value: "Percent correct; 80% is an editorial study target" },
+      { label: "Access", value: "First three drills and Test 1 free; final three drills, Test 2 and full stats in Premium" },
+    ],
+    basedOn: "the current NCCPT outline and August 2026 Certification Exam Policies and Procedures Manual, checked November 28, 2026",
+    source: { name: "NCCPT exam documents", url: "https://nccpt.issaonline.com/pages/faq" },
+  },
+
   nocarb: {
     answer: "Statens vegvesen administers Norway's Category B theory test for passenger cars and vans. Candidates have 90 minutes to answer 45 questions and need 38 correct to pass.",
     rows: [
@@ -8941,6 +8956,20 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     ],
     basedOn: "Pearson Florida 121003 and candidate handbook, checked November 28, 2026",
     source: { name: "Pearson Florida insurance content outlines", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf" },
+  },
+  mtlptv: {
+    answer: "Malta LPTV driver knowledge covers the subjects in S.L. 65.33 Third Schedule, including vehicle operation, safety, legislation, destinations and passenger service. Regulation 40 and the Third Schedule require a written or oral examination. Current official sources do not establish a fixed question count, duration or numeric pass mark. Tigertest provides 200 original questions in four 50-question practice blocks and four topic sets. The 70% study target and topic weights are editorial, not official assessment rules.",
+    rows: [
+      { label: "Assessment", value: "Written or oral examination under S.L. 65.33" },
+      { label: "Official format", value: "Question count, duration and numeric pass mark unconfirmed" },
+      { label: "Practice", value: "200 original questions; four 50-question tests; four topic sets" },
+      { label: "Study target", value: "70% (35 of 50), an editorial practice target" },
+      { label: "Edition", value: "Current law including the amendments effective July 29, 2026" },
+      { label: "Language", value: "English practice; provider examination-language choices unconfirmed" },
+      { label: "Scope", value: "Knowledge practice; oral assessment, practical driving, live navigation, language fluency and hands-on CPR or wheelchair training are not modelled" },
+    ],
+    basedOn: "S.L. 65.33 regulation 40 and Third Schedule, checked November 28, 2026",
+    source: { name: "Current Light Passenger Transport Services Regulations", url: "https://legislation.mt/eli/sl/65.33/eng" },
   },
   txlifeonly: {
     answer: "The Texas Life Agent exam covers life policies, annuities, underwriting and Texas insurance law. The English exam allows 120 minutes for 80 scored questions and 10 unscored questions.",

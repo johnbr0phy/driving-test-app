@@ -56,6 +56,7 @@ const TEACHER_LED = new Set([
   "sc200",
   // Entry-level cybersecurity courses and bootcamps (ISC2 CC)
   "isc2cc",
+  "nccptcpt",
   "cehrs",
   "cpcta",
   "pance",
@@ -114,7 +115,7 @@ const TEACHER_LED = new Set([
   // Belgium: toelatingsexamen preparation courses, insurer and bank academies
   "betoelating", "befsmavz",
   // Malta: approved taxi training providers and private guard course providers
-  "mttaxi", "mtguard",
+  "mtlptv", "mttaxi", "mtguard",
   // Healthcare programs
   "cdm", "cst", "crcst", "htl", "cna", "ptcb", "phleb", "ccma", "cet", "danb", "danbrhs", "danbice", "cpr", "nclex", "nclexpn", "emr", "emt", "aemt", "paramedic", "teas", "hesi", "vtne",
   "ukfaw", "ukcare",

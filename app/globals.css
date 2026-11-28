@@ -2146,6 +2146,20 @@
     --brand-gradient-to: 325 60% 96%;
   }
 
+  /* NCCPT personal trainer theme, matched to the v2 shell. */
+  [data-theme="nccptcpt"] {
+    --brand: 71 10% 30%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 71 10% 96%;
+    --brand-hover: 71 10% 26%;
+    --brand-dark: 71 10% 23%;
+    --brand-darker: 71 10% 19%;
+    --brand-muted: 71 10% 70%;
+    --brand-border: 71 10% 80%;
+    --brand-border-light: 71 10% 89%;
+    --brand-gradient-to: 71 10% 95%;
+  }
+
   /* NASM CPT theme */
   [data-theme="nasm"] {
     --brand: 12 90% 45.5%;
@@ -10176,6 +10190,18 @@
     --brand-darker: 305 85% 78%;
   }
 
+  .dark [data-theme="nccptcpt"] {
+    --brand: 71 10% 42.5%;
+    --brand-hover: 71 10% 34.5%;
+    --brand-light: 71 10% 13%;
+    --brand-gradient-to: 71 10% 11%;
+    --brand-border-light: 71 10% 24%;
+    --brand-border: 71 10% 34%;
+    --brand-muted: 71 10% 45%;
+    --brand-dark: 71 10% 65%;
+    --brand-darker: 71 10% 78%;
+  }
+
   .dark [data-theme="nasm"] {
     --brand-light: 12 45% 13%;
     --brand-gradient-to: 40 40% 11%;
@@ -15613,4 +15639,29 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-muted: 3 45% 45%;
     --brand-dark: 3 87% 65%;
     --brand-darker: 3 87% 78%;
+  }
+
+/* Malta LPTV driver knowledge */
+[data-theme="mtlptv"] {
+  --brand: 359 10% 48%;
+  --brand-hover: 359 10% 40%;
+  --brand-dark: 359 15% 32%;
+  --brand-darker: 359 20% 24%;
+  --brand-light: 359 10% 95%;
+  --brand-light-hover: 359 10% 91%;
+  --brand-border: 359 10% 78%;
+  --brand-border-light: 359 10% 88%;
+  --brand-gradient-from: 359 10% 95%;
+  --brand-gradient-to: 359 10% 98%;
+}
+
+  .dark [data-theme="mtlptv"] {
+    --brand: 359 10% 48.4%;
+    --brand-hover: 359 10% 40.4%;
+    --brand-light: 359 10% 13%;
+    --brand-gradient-to: 359 10% 11%;
+    --brand-border-light: 359 10% 24%;
+    --brand-border: 359 10% 34%;
+    --brand-dark: 359 15% 65%;
+    --brand-darker: 359 20% 78%;
   }

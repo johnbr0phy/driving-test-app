@@ -71,6 +71,7 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  */
 const BORROWED_SETS: Record<string, string> = {
   ukwolvph: "driving",
+  nccptcpt: "nasm",
   aemt: "emt",
   emr: "emt",
   masterelec: "jelec",
@@ -218,7 +219,7 @@ const BORROWED_SETS: Record<string, string> = {
   // Portugal (Nov 2026): motorcycle the motorcycle tiger, CAM the CDL tiger, TVDE the car tiger, vigilante the security tiger.
   ptmoto: "moto", ptcam: "cdl", pttvde: "driving", ptvigil: "security",
   // Malta (Nov 2026): motorcycle the motorcycle tiger, CPC the CDL tiger, taxi the car tiger, guard the security tiger.
-  mtmoto: "moto", mtcpc: "cdl", mttaxi: "driving", mtguard: "security",
+  mtmoto: "moto", mtcpc: "cdl", mtlptv: "driving", mttaxi: "driving", mtguard: "security",
   // Sweden (Nov 2026): motorcycle the motorcycle tiger, jägarexamen the hunter tiger, högskoleprovet the SAT tiger.
   // Swedish citizenship has its own flag and civic-study set above.
   semoto: "moto", sejakt: "hunter", sehp: "sat", qudurat: "sat",

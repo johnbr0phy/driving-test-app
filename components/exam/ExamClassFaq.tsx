@@ -108,6 +108,7 @@ export const TEACHES: Record<string, string> = {
   grinsure: "an insurance agent preparation course",
   betoelating: "a toelatingsexamen preparation course or a final-year science class",
   befsmavz: "an insurer or bank academy, or an IDD course for new insurance staff",
+  mtlptv: "Malta LPTV driver knowledge and customer care",
   mttaxi: "the 46-hour taxi driver course",
   mtguard: "an Award in Private Security Guard Services course",
   // The DMV landing (/dmv-practice-test)
@@ -276,6 +277,7 @@ export const TEACHES: Record<string, string> = {
   ccst: "a Cisco Networking Academy or CCST Networking course",
   dp900: "a DP-900 or Azure data fundamentals course",
   az104: "an AZ-104 or Azure administrator course",
+  nccptcpt: "a personal trainer certification course",
   isc2cc: "an ISC2 CC or entry-level cybersecurity course",
   cissp: "a CISSP or information security course",
   gcdl: "a cloud fundamentals course",

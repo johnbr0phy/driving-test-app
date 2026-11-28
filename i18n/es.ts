@@ -3358,6 +3358,12 @@ export const es: TranslationKeys = {
     flhUnderwriting: "Field underwriting",
     flhGeneralLaw: "Florida general insurance law",
     flhHealthLaw: "Florida health insurance law",
+    // Malta LPTV driver knowledge
+    mlpVehicle: "Vehicle characteristics and economy",
+    mlpSafety: "Passenger and road safety",
+    mlpLaw: "LPTV legislation and driver duties",
+    mlpRoutes: "Routes and destinations",
+    mlpService: "Passenger service and digital skills",
     // sgm9a
     sgm9aIntro: "Introduction to Structured Products",
     sgm9aRisk: "Risk Considerations of Structured Products",

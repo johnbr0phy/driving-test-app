@@ -8915,6 +8915,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "Federal school bus endorsement, test methods and passing standards in 49 CFR 383.123, 383.133 and 383.135, checked November 2026",
     source: { name: "49 CFR 383.123, Requirements for a school bus endorsement", url: "https://www.ecfr.gov/current/title-49/section-383.123" },
   },
+  flhealth: {
+    answer: "Florida's standalone 2-40 Health Agent exam covers health policies, provisions, social insurance, underwriting and Florida law. Pearson's current outline specifies 85 scored questions plus 10 unscored pretest questions in two hours. The handbook sets a 70% pass mark. Tigertest provides four shorter, nonoverlapping 50-question practice tests and four topic sets, using the outline effective January 2026.",
+    rows: [
+      { label: "Real exam", value: "85 scored plus 10 unscored questions" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Practice", value: "200 original questions; four 50-question tests" },
+      { label: "Scope", value: "Standalone health-only 2-40, not combined 2-15" },
+      { label: "Edition", value: "January 2026 outline; new outline begins January 1, 2027" },
+    ],
+    basedOn: "Pearson Florida 121003 and candidate handbook, checked November 28, 2026",
+    source: { name: "Pearson Florida insurance content outlines", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf" },
+  },
   txlifeonly: {
     answer: "The Texas Life Agent exam covers life policies, annuities, underwriting and Texas insurance law. The English exam allows 120 minutes for 80 scored questions and 10 unscored questions.",
     rows: [

@@ -77,6 +77,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   const { isPremium: paid, ready: premiumReady } = useIsPremium();
   const inClass = inClassFor(useClassMemberships(), exam.id);
   const unlocked = !exam.premium || paid || inClass;
+  const statsAccessReady = !exam.premium || premiumReady;
   const upgrade = useUpgradeFlow(`${exam.id}_stats`, routes.stats);
   const openPaywall = (item: string, label: string) =>
     upgrade.openPaywall("full_stats", `${V2_PAYWALL_PREFIX}${exam.id}_${item}`, `${exam.shortName} ${label}`);
@@ -180,7 +181,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
       ) : showCommunity ? (
         <CommunityList
           exam={exam}
-          loading={communityLoading || !premiumReady}
+          loading={communityLoading || !statsAccessReady}
           rows={communityRows}
           totalUsers={communityRaw?.totalUsers ?? 0}
           unlocked={unlocked}
@@ -201,7 +202,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
             onSort={handleSort}
             count={<>{sorted.length} {tr("stats.questions")}</>}
           />
-          {premiumReady ? (
+          {statsAccessReady ? (
             <GatedStatsList
               items={sorted}
               isPremium={unlocked}

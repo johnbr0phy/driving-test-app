@@ -28,6 +28,8 @@ The chip links to `<base>/stats` (the DMV's `/stats`), opening at the very top w
 
 ## In the site header
 
+Sign-in restores today's account rank even when the browser already merged its guest count for that day.
+
 Only where the header has a stats link to give it (since Nov 25 2026 it is never a plain label: not on the homepages, `/tests`, `/teach` or any page with no test, nor for a visitor the page shows no Your Stats link), so on test dashboards, landings and results but never runners, once the person has 1 correct answer today the chip takes the place of the Your Stats icon and links to the same stats page, and is hidden where the header has no stats link. It is `compact`: on phones just the trophy and the count (`1.2K` past 999), and the TESTS / TEACH gap tightens, so a guest's home header fits at 320px.
 
 Colours (Nov 25 2026): the chip and the stats-page panel use the test's brand tokens (`bg-brand-light`, `text-brand-dark`, `border-brand-border-light`), not a fixed amber, so they match the test on screen in light and dark mode. v2 headers carry V2Shell's tokens (`v2-shell` class) so the header chip picks up the dark tints too.

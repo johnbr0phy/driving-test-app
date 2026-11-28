@@ -27,15 +27,15 @@
   },
   {
     "ref": "Trafikkreglene § 6 nr. 3",
-    "stem": "Du svinger inn på en tom vei med to felt i din retning. Hvilket felt kan du bruke?",
+    "stem": "Hva styrer feltvalget når du svinger inn på en vei med to ledige felt i din retning?",
     "options": [
-      "Det nærmeste feltet",
-      "Det ytterste feltet",
-      "Det som passer best",
-      "Det med samme feltnummer"
+      "Hvilket felt som ligger nærmest svingen",
+      "Hvilket feltnummer du hadde før krysset",
+      "Hvilket felt som passer best",
+      "Hvilket felt som ligger lengst til høyre"
     ],
     "key": 2,
-    "why": "Ved innkjøring etter en sving kan du velge feltet som passer best. Dette er en annen regel enn plasseringen før svingen.",
+    "why": "Når veien du svinger inn på har flere felt i din retning, kan du velge det som passer best. Du er ikke bundet til samme feltnummer som før svingen.",
     "category": "FAR"
   },
   {
@@ -78,16 +78,16 @@
     "category": "VIK"
   },
   {
-    "ref": "Trafikkreglene § 10 nr. 2",
-    "stem": "Du nærmer deg en sikret planovergang med åpen bom. Hva skal farten din gjøre mulig?",
+    "ref": "Statens vegvesen, Slik virker strekningsmåling av fart",
+    "stem": "Du bruker to minutter mellom to fotobokser som står tre kilometer fra hverandre. Hva er gjennomsnittsfarten?",
     "options": [
-      "Stans like etter den første skinnen",
-      "Stans mellom sporene ved dobbeltspor",
-      "Stans i trygg avstand fra overgangen",
-      "Stans før veien fortsetter etter sporet"
+      "60 km/t",
+      "100 km/t",
+      "90 km/t",
+      "75 km/t"
     ],
     "key": 2,
-    "why": "Farten skal være lav nok til at du kan stanse før overgangen med trygg avstand. Åpen bom fritar deg ikke fra å se etter tog.",
+    "why": "Tre kilometer på to minutter tilsvarer 1,5 kilometer per minutt. Ganget med 60 gir det en gjennomsnittsfart på 90 km/t.",
     "category": "FAR"
   },
   {

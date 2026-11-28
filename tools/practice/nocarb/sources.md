@@ -88,7 +88,7 @@ https://www.vegvesen.no/trafikkinformasjon/reiseinformasjon/kolonnetider/slik-kj
 Parkeringsforskriften, consolidated text, fetched 2026-11-28. Section 24 covers parking an electric vehicle across a marked bay on a public road. All wheels must be inside the bay and the overhang may extend up to 40 cm. Skiltforskriften § 22, marking 1028, gives the limit on each side.
 https://lovdata.no/dokument/SF/forskrift/2016-03-18-260
 
-Statens vegvesen, Synlighet i trafikken, veileder til presentasjon, fetched 2026-11-28. The notes for slide 15 (PDF page 21) give a typical reaction time and illustrative distances at which a pedestrian wearing a reflector becomes visible with dipped or full headlights. The reaction-distance question supplies its own hypothetical delay.
+Statens vegvesen, Synlighet i trafikken, veileder til presentasjon, fetched 2026-11-28. The notes for slide 15 (PDF page 21) give a typical reaction time and illustrative distances at which a pedestrian wearing a reflector becomes visible with dipped or full headlights. The reaction-distance question supplies its own hypothetical delay. Slide 16 explains the recommended placement of a hanging reflector.
 https://www.vegvesen.no/globalassets/fag/fokusomrader/trafikksikkerhet/kursmateriell-erfarne-fotgjengere/synlighet-i-trafikken-veileder.pdf
 
 Statens vegvesen, Tekniske krav til sykkel og elsykkel, fetched 2026-11-28. The lighting section identifies the permitted colours for a steady front bicycle lamp and the required colour at the rear.
@@ -99,3 +99,9 @@ https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/trafikkregler/vikepl
 
 Statens vegvesen, Vikeplikt for buss og trikk, fetched 2026-11-28. The guidance covers buses leaving stops with or without a pullout, the sweep of a turning tram and priority as a tram enters or leaves a roundabout's central island.
 https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/trafikkregler/vikeplikt/vikeplikt-og-trikk/
+
+Statens vegvesen, Slik virker strekningsmåling av fart, fetched 2026-11-28. Section speed measurement uses the distance between two cameras and the time between observations.
+https://www.vegvesen.no/fag/fokusomrader/trafikksikkerhet/automatisk-trafikkontroll/strekningsvis-atk/
+
+Statens vegvesen, Håndbok V120, Premisser for geometrisk utforming av veger, section 5.3.1, fetched 2026-11-28. The braking-distance formula gives the squared relationship with initial speed for the same deceleration and grade.
+https://www.vegvesen.no/globalassets/fag/handboker/hb-v120-mai-2019.pdf?v=48e8c5

@@ -16,7 +16,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
     await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
     await ctx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
     const page=await ctx.newPage();
-    for(const route of [`/${exam.slug}/dashboard`,device==='desktop'?`/${exam.slug}/test/1`:`/${exam.slug}/practice/1`]){
+    for(const route of [`${exam.slug}/dashboard`,device==='desktop'?`${exam.slug}/test/1`:`${exam.slug}/practice/1`]){
      const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
      report.push({exam:exam.id,theme,device,route,status:response.status()});
     }

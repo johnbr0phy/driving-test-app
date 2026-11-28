@@ -1,0 +1,1250 @@
+[
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLTAX-001",
+      "category": "rePropertyCharacteristics",
+      "question": "To qualify for Florida's homestead tax exemption, when must ownership and permanent residency exist?",
+      "optionA": "January 1",
+      "optionB": "March 1",
+      "optionC": "April 1",
+      "optionD": "November 1",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 196.031, Florida Statutes, ties the exemption to ownership and permanent residence on January 1. March 1 is the deadline to file the application with the county property appraiser under section 196.011, not the qualifying date.",
+      "sourceQuestionId": "REFL-FLTAX-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLTAX-002",
+      "category": "rePropertyCharacteristics",
+      "question": "Under Florida's Save Our Homes limit, annual growth in a homestead's assessed value cannot exceed:",
+      "optionA": "3% or the CPI change, if higher",
+      "optionB": "3% or the CPI change, if lower",
+      "optionC": "5% or the CPI change, if lower",
+      "optionD": "10% of the prior year's value",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Section 193.155 caps each annual reassessment of a homestead at 3% of the prior assessed value or the change in the Consumer Price Index, whichever is lower. After a sale, the home is reassessed at just value the next January 1.",
+      "sourceQuestionId": "REFL-FLTAX-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLTAX-003",
+      "category": "rePropertyCharacteristics",
+      "question": "Who designates a Florida county's or city's local planning agency?",
+      "optionA": "Florida Real Estate Commission",
+      "optionB": "County property appraiser",
+      "optionC": "Local governing body",
+      "optionD": "Florida Legislature",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 163.3174 requires each local governing body to designate and establish a local planning agency by ordinance. FREC regulates licensees and has no planning role.",
+      "sourceQuestionId": "REFL-FLTAX-003"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-001",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-001",
+      "sourceQuestionId": "RE-PROP-001"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-002",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-002",
+      "sourceQuestionId": "RE-PROP-002"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-011",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-011",
+      "sourceQuestionId": "RE-PROP-011"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-014",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-014",
+      "sourceQuestionId": "RE-PROP-014"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-017",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-017",
+      "sourceQuestionId": "RE-PROP-017"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-019",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-019",
+      "sourceQuestionId": "RE-PROP-019"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-022",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-022",
+      "sourceQuestionId": "RE-PROP-022"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-024",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PROP-024",
+      "question": "A Florida home's taxable value after exemptions is $240,000. At 22 mills, what is its annual property tax?",
+      "explanation": "One mill is $0.001 per dollar of taxable value, so 22 mills = 0.022, and $240,000 x 0.022 = $5,280. In Florida, millage applies to taxable value, meaning assessed value minus exemptions such as homestead. The $52,800 answer treats 22 mills as 22 percent.",
+      "sourceQuestionId": "RE-PROP-024"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLOWN-001",
+      "category": "reOwnershipTitle",
+      "question": "Inside a municipality, Florida's constitutional homestead protection from forced sale covers up to:",
+      "optionA": "One full acre",
+      "optionB": "160 acres",
+      "optionC": "Twenty acres",
+      "optionD": "One-half acre",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Article X, section 4 of the Florida Constitution protects up to one-half acre of contiguous land inside a municipality and up to 160 contiguous acres outside one. Taxes, purchase-money and improvement debts can still be enforced against it.",
+      "sourceQuestionId": "REFL-FLOWN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLOWN-002",
+      "category": "reOwnershipTitle",
+      "question": "A married Florida owner with a minor child wills the homestead to a friend. This devise is:",
+      "optionA": "Barred by homestead law",
+      "optionB": "Valid if properly witnessed",
+      "optionC": "Valid once probate is opened",
+      "optionD": "Valid if the friend lives there",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Article X, section 4(c) of the Florida Constitution says the homestead is not subject to devise if the owner is survived by a spouse or minor child. Proper witnessing makes a will valid, but it cannot override this restriction.",
+      "sourceQuestionId": "REFL-FLOWN-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLOWN-003",
+      "category": "reOwnershipTitle",
+      "question": "A Florida deed names two unmarried buyers without survivorship language. They hold title as:",
+      "optionA": "Joint tenants",
+      "optionB": "Tenants in common",
+      "optionC": "Tenants by the entireties",
+      "optionD": "Owners in severalty",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under section 689.15, Florida Statutes, a conveyance to two or more people creates a tenancy in common unless the deed expressly provides a right of survivorship. Tenancy by the entireties is available only to married couples.",
+      "sourceQuestionId": "REFL-FLOWN-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLOWN-004",
+      "category": "reOwnershipTitle",
+      "question": "After signing and receiving required documents, how long may a buyer cancel a developer's new residential condominium contract?",
+      "optionA": "3 days",
+      "optionB": "10 days",
+      "optionC": "15 days",
+      "optionD": "30 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 718.503 makes a developer's contract voidable by the buyer for 15 days after the buyer signs and receives all required documents, and the right cannot be waived. Ten days is the timeshare cancellation period.",
+      "sourceQuestionId": "REFL-FLOWN-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLOWN-005",
+      "category": "reOwnershipTitle",
+      "question": "A Florida timeshare buyer signs and receives all required documents that day. Cancellation ends at midnight on which following day?",
+      "optionA": "3rd business day",
+      "optionB": "15th calendar day",
+      "optionC": "30th calendar day",
+      "optionD": "10th calendar day",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 721.10 gives the purchaser until midnight of the 10th calendar day after the later of signing or receiving the last required document. The right cannot be waived, and closing may not occur before it expires.",
+      "sourceQuestionId": "REFL-FLOWN-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLOWN-006",
+      "category": "reOwnershipTitle",
+      "question": "A Florida tenant vacates when the lease ends. How many days does the landlord have to send deposit-damage claim notice?",
+      "optionA": "30 days",
+      "optionB": "15 days",
+      "optionC": "7 days",
+      "optionD": "45 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 83.49(3) requires notice of a claim, by certified mail or e-mail, within 30 days after the rental agreement ends. With no claim, the deposit must be returned within 15 days, and the tenant has 15 days to object to a claim.",
+      "sourceQuestionId": "REFL-FLOWN-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLOWN-007",
+      "category": "reOwnershipTitle",
+      "question": "Without color of title, how long must a Florida adverse possessor occupy land and pay taxes?",
+      "optionA": "5 years",
+      "optionB": "7 years",
+      "optionC": "10 years",
+      "optionD": "20 years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Section 95.18, Florida Statutes, requires 7 years of actual continued possession, with the taxes paid and a return filed with the property appraiser. Possession under color of title under section 95.16 also runs 7 years.",
+      "sourceQuestionId": "REFL-FLOWN-007"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-003",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-OWN-003",
+      "explanation": "Florida recognizes tenancy by the entireties for married couples: it carries survivorship and neither spouse can convey or encumber it alone. Under section 689.15, Florida Statutes, it becomes a tenancy in common on divorce, while a joint tenant can sever by conveying a share.",
+      "sourceQuestionId": "RE-OWN-003"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-007",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-OWN-007",
+      "explanation": "Words such as 'so long as' create a fee simple determinable, which ends automatically when the condition is broken, leaving the grantor a possibility of reverter. A fee simple subject to a condition subsequent ('but if') instead requires the grantor to exercise a right of reentry. In Florida, section 689.18 limits reverter provisions to 21 years, but that limit does not apply to conveyances to governmental or charitable grantees such as this town.",
+      "sourceQuestionId": "RE-OWN-007"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-OWN-008",
+      "sourceQuestionId": "RE-OWN-008"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-011",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-OWN-011",
+      "sourceQuestionId": "RE-OWN-011"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-015",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-OWN-015",
+      "question": "A roofer who was not paid for replacing a home's roof records a construction (mechanic's) lien against that home. The lien is:",
+      "explanation": "A construction lien attaches only to the property where the work was done, making it specific, and it arises by law without the owner's consent, making it involuntary. Florida's construction lien law is Chapter 713. A mortgage is a specific voluntary lien, while a judgment lien is general and involuntary.",
+      "sourceQuestionId": "RE-OWN-015"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-018",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-OWN-018",
+      "sourceQuestionId": "RE-OWN-018"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-020",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-OWN-020",
+      "sourceQuestionId": "RE-OWN-020"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLVAL-001",
+      "category": "reValuation",
+      "question": "A Florida sales associate prepares a seller's comparative market analysis. The associate may NOT:",
+      "optionA": "Accept a fee for preparing it",
+      "optionB": "Base it on nearby recent sales",
+      "optionC": "Refer to it as an appraisal",
+      "optionD": "Give an opinion of value in it",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 475.612 lets licensees perform a CMA or price opinion in the ordinary course of business, even for compensation, but it may never be referred to or construed as an appraisal. Only a state-certified or licensed appraiser issues an appraisal report.",
+      "sourceQuestionId": "REFL-FLVAL-001"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-001",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-001",
+      "sourceQuestionId": "RE-VAL-001"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-003",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-003",
+      "sourceQuestionId": "RE-VAL-003"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-005",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-005",
+      "sourceQuestionId": "RE-VAL-005"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-008",
+      "sourceQuestionId": "RE-VAL-008"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-011",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-011",
+      "sourceQuestionId": "RE-VAL-011"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-017",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-017",
+      "sourceQuestionId": "RE-VAL-017"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-020",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-020",
+      "sourceQuestionId": "RE-VAL-020"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-022",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-022",
+      "sourceQuestionId": "RE-VAL-022"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-023",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-VAL-023",
+      "sourceQuestionId": "RE-VAL-023"
+    }
+  },
+  {
+    "nationalId": "RE-CON-002",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-CON-002",
+      "sourceQuestionId": "RE-CON-002"
+    }
+  },
+  {
+    "nationalId": "RE-CON-004",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-CON-004",
+      "sourceQuestionId": "RE-CON-004"
+    }
+  },
+  {
+    "nationalId": "RE-CON-007",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-CON-007",
+      "sourceQuestionId": "RE-CON-007"
+    }
+  },
+  {
+    "nationalId": "RE-CON-018",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-CON-018",
+      "sourceQuestionId": "RE-CON-018"
+    }
+  },
+  {
+    "nationalId": "RE-CON-020",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-CON-020",
+      "sourceQuestionId": "RE-CON-020"
+    }
+  },
+  {
+    "nationalId": "RE-CON-038",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-CON-038",
+      "sourceQuestionId": "RE-CON-038"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLAGY-001",
+      "category": "reContractsAgency",
+      "question": "Without a written single-agent or no-brokerage relationship, Florida presumes a licensee acts as a:",
+      "optionA": "Single agent",
+      "optionB": "Disclosed dual agent",
+      "optionC": "Seller's subagent",
+      "optionD": "Transaction broker",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 475.278(1)(b) presumes every licensee is a transaction broker unless another relationship is set up in writing. A single agent relationship needs a written disclosure, and dual agency is not allowed at all.",
+      "sourceQuestionId": "REFL-FLAGY-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLAGY-002",
+      "category": "reContractsAgency",
+      "question": "Under Florida law, a real estate licensee may NOT operate as:",
+      "optionA": "A disclosed dual agent",
+      "optionB": "A transaction broker",
+      "optionC": "A single agent",
+      "optionD": "A designated sales associate",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 475.278(1)(a) bars licensees from operating as disclosed or nondisclosed dual agents, meaning a fiduciary for both buyer and seller. A licensee may help both sides only as a transaction broker, with limited representation.",
+      "sourceQuestionId": "REFL-FLAGY-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLAGY-003",
+      "category": "reContractsAgency",
+      "question": "A transaction broker knows the seller will accept less than asking price. Without written waiver, the broker:",
+      "optionA": "Must disclose it to the buyer",
+      "optionB": "Must keep it confidential",
+      "optionC": "May share it if it helps close",
+      "optionD": "May tell only the buyer's lender",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A transaction broker owes limited confidentiality under section 475.278(2), which expressly covers a seller's willingness to take less than the asking price, unless a party waives it in writing. The duty to disclose covers property facts, not bargaining positions.",
+      "sourceQuestionId": "REFL-FLAGY-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLAGY-004",
+      "category": "reContractsAgency",
+      "question": "Which duties does a Florida single agent owe that a transaction broker does not?",
+      "optionA": "Accounting for all funds",
+      "optionB": "Honest and fair dealing",
+      "optionC": "Loyalty and obedience",
+      "optionD": "Skill, care and diligence",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The nine single agent duties in section 475.278(3) add loyalty, confidentiality, obedience and full disclosure to the duties a transaction broker owes. Accounting, honest dealing and skill, care and diligence are owed in both relationships.",
+      "sourceQuestionId": "REFL-FLAGY-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLAGY-005",
+      "category": "reContractsAgency",
+      "question": "A seller's single agent wants to become a transaction broker to also help the buyer. Florida requires:",
+      "optionA": "The seller's oral approval at closing",
+      "optionB": "Written notice after the change",
+      "optionC": "Consent from the buyer only",
+      "optionD": "The seller's prior written consent",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 475.278(3)(b) allows the change only after the agent first gets the principal's written consent on the Consent to Transition to Transaction Broker notice. Telling the seller afterward is not enough.",
+      "sourceQuestionId": "REFL-FLAGY-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLAGY-006",
+      "category": "reContractsAgency",
+      "question": "A licensee who has no brokerage relationship with a buyer must give the No Brokerage Relationship Notice:",
+      "optionA": "Before showing property",
+      "optionB": "At the closing table",
+      "optionC": "When an offer is accepted",
+      "optionD": "Within 5 days of first contact",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 475.278(4)(b) requires the written disclosure before the showing of property. That licensee still owes honest dealing, accounting for funds and disclosure of known facts materially affecting the value of residential property.",
+      "sourceQuestionId": "REFL-FLAGY-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLAGY-007",
+      "category": "reContractsAgency",
+      "question": "Florida permits designated sales associates as single agents for buyer and seller in the same deal only in:",
+      "optionA": "Residential sales if both parties agree",
+      "optionB": "Nonresidential deals meeting asset test",
+      "optionC": "Any sale with a signed dual agency form",
+      "optionD": "Residential sales of one to four units",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Section 475.2755 limits designated sales associates to transactions other than residential sales where buyer and seller each have assets of $1 million or more and both request it in writing. Dual agency is never allowed in Florida.",
+      "sourceQuestionId": "REFL-FLAGY-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLCON-001",
+      "category": "reContractsAgency",
+      "question": "A Florida written listing agreement must include:",
+      "optionA": "An automatic renewal clause",
+      "optionB": "A 30-day notice to cancel",
+      "optionC": "A definite expiration date",
+      "optionD": "The buyer's financing terms",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 475.25(1)(r) requires a definite expiration date, a property description, price and terms, the fee and the principal's signature. It may not require the seller to give notice to cancel after the expiration date.",
+      "sourceQuestionId": "REFL-FLCON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLCON-002",
+      "category": "reContractsAgency",
+      "question": "After obtaining a signed listing, when must a Florida licensee give the seller a signed copy?",
+      "optionA": "48 hours",
+      "optionB": "3 business days",
+      "optionC": "10 days",
+      "optionD": "24 hours",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 475.25(1)(r) requires a legible, signed, true and correct copy of the listing within 24 hours of obtaining it. Failing to do so is grounds for discipline.",
+      "sourceQuestionId": "REFL-FLCON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLCON-003",
+      "category": "reContractsAgency",
+      "question": "In Florida, what is the general deadline to sue on a written contract?",
+      "optionA": "5 years",
+      "optionB": "4 years",
+      "optionC": "3 years",
+      "optionD": "7 years",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 95.11(2)(b), Florida Statutes, sets 5 years for a legal or equitable action on a contract founded on a written instrument. Shorter periods apply to other claims, which is why 4 years is a common mix-up.",
+      "sourceQuestionId": "REFL-FLCON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLBRK-001",
+      "category": "rePractice",
+      "question": "At minimum, which words must appear on a Florida broker's office entrance sign?",
+      "optionA": "Registered real estate firm",
+      "optionB": "Florida real estate office",
+      "optionC": "Licensed real estate broker",
+      "optionD": "Licensed sales associates",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 475.22 requires a sign at the principal and each branch office with the broker's name, any trade name, and at least the words licensed real estate broker or lic. real estate broker.",
+      "sourceQuestionId": "REFL-FLBRK-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLBRK-002",
+      "category": "rePractice",
+      "question": "Under FREC rules, every real estate advertisement placed by a licensee must include:",
+      "optionA": "Sales associate's license number",
+      "optionB": "Broker's personal phone number",
+      "optionC": "Property's assessed value",
+      "optionD": "Brokerage firm's licensed name",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 61J2-10.025 requires the licensed name of the brokerage firm in all real estate advertising so the public knows it is dealing with a licensee. Online, the firm name goes next to the point of contact information.",
+      "sourceQuestionId": "REFL-FLBRK-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLBRK-003",
+      "category": "rePractice",
+      "question": "A Florida sales associate may receive a commission for a closed sale only from:",
+      "optionA": "Employing broker",
+      "optionB": "Seller directly",
+      "optionC": "Title company",
+      "optionD": "Cooperating broker",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 475.42(1)(d) bars a sales associate from collecting any money except in the employer's name and with the employer's consent, and from suing anyone but the registered employer for a commission.",
+      "sourceQuestionId": "REFL-FLBRK-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLDSC-001",
+      "category": "rePractice",
+      "question": "Operating as a Florida sales associate without a valid, current active license is:",
+      "optionA": "A third-degree felony",
+      "optionB": "A second-degree misdemeanor",
+      "optionC": "A noncriminal civil infraction",
+      "optionD": "A first-degree misdemeanor",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 475.42(1)(a) makes unlicensed operation as a broker or sales associate a third-degree felony. Most other violations listed in section 475.42 are second-degree misdemeanors, the tempting wrong answer.",
+      "sourceQuestionId": "REFL-FLDSC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLDSC-002",
+      "category": "rePractice",
+      "question": "The Real Estate Recovery Fund pays a claim based on an associate's conduct. The associate's license is:",
+      "optionA": "Placed on probation",
+      "optionB": "Automatically suspended",
+      "optionC": "Automatically revoked",
+      "optionD": "Left active pending review",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under section 475.484(7) the license is automatically suspended on the date of payment and cannot be reinstated until the licensee repays the fund in full, plus interest. No further administrative action is needed.",
+      "sourceQuestionId": "REFL-FLDSC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLDSC-003",
+      "category": "rePractice",
+      "question": "DBPR will investigate a written, signed complaint against a real estate licensee when the complaint is:",
+      "optionA": "Filed within 30 days",
+      "optionB": "Approved by the broker",
+      "optionC": "Legally sufficient",
+      "optionD": "Notarized by the complainant",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 455.225 requires investigation of a written, signed complaint that is legally sufficient, meaning it states ultimate facts showing a violation. The department may proceed even if the complainant later withdraws it.",
+      "sourceQuestionId": "REFL-FLDSC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLESC-001",
+      "category": "rePractice",
+      "question": "A Florida broker receives earnest money. Escrow deposit is due by the end of the:",
+      "optionA": "Next business day after receipt",
+      "optionB": "Third business day after receipt",
+      "optionC": "Fifth business day after receipt",
+      "optionD": "Third calendar day after receipt",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 61J2-14.008 defines immediately as no later than the end of the third business day following receipt, not counting weekends and legal holidays. The next business day deadline applies to a sales associate handing the deposit to the broker.",
+      "sourceQuestionId": "REFL-FLESC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLESC-002",
+      "category": "rePractice",
+      "question": "A Florida sales associate receives a buyer's deposit. Delivery to the broker is due by the end of the:",
+      "optionA": "Same calendar day",
+      "optionB": "Third business day",
+      "optionC": "Next business day",
+      "optionD": "Fifth business day",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 61J2-14.009 requires delivery to the broker no later than the end of the next business day after receipt. Receipt by the sales associate counts as receipt by the broker for the broker's three-business-day deposit deadline.",
+      "sourceQuestionId": "REFL-FLESC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLESC-003",
+      "category": "rePractice",
+      "question": "After receiving conflicting demands for escrowed funds, a Florida broker must notify FREC in writing within:",
+      "optionA": "10 business days",
+      "optionB": "30 business days",
+      "optionC": "5 business days",
+      "optionD": "15 business days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 61J2-10.032 requires written notice to the commission within 15 business days of the last demand and one settlement procedure within 30 business days. The procedures are an escrow disbursement order, mediation, arbitration or litigation.",
+      "sourceQuestionId": "REFL-FLESC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-001",
+      "category": "rePractice",
+      "question": "How many of Florida's seven Real Estate Commission members must never have held broker or sales associate licenses?",
+      "optionA": "One",
+      "optionB": "Two",
+      "optionC": "Three",
+      "optionD": "Four",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Section 475.02 sets the commission at seven members appointed by the Governor: four brokers, one broker or sales associate, and two consumer members who have never been licensees. At least one member must be 60 or older, and terms are 4 years.",
+      "sourceQuestionId": "REFL-FLLIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-002",
+      "category": "rePractice",
+      "question": "Including the exam, Florida's sales associate prelicense course may not exceed how many classroom hours?",
+      "optionA": "45 hours",
+      "optionB": "72 hours",
+      "optionC": "63 hours",
+      "optionD": "14 hours",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 475.17(2)(a) caps the sales associate prelicense course at 63 classroom hours of 50 minutes. The broker course is 72 hours, and 45 hours is the sales associate post-licensing requirement.",
+      "sourceQuestionId": "REFL-FLLIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-003",
+      "category": "rePractice",
+      "question": "Before the first renewal, a new Florida sales associate must complete post-licensing education of:",
+      "optionA": "14 hours",
+      "optionB": "60 hours",
+      "optionC": "63 hours",
+      "optionD": "45 hours",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 475.17(3)(a) and Rule 61J2-3.020 set sales associate post-licensing at 45 hours before the first renewal. Brokers take 60 hours, and the 14-hour continuing education applies only to later renewals.",
+      "sourceQuestionId": "REFL-FLLIC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-004",
+      "category": "rePractice",
+      "question": "A new sales associate who does not complete post-licensing education before the first renewal:",
+      "optionA": "Has a null and void license",
+      "optionB": "Becomes involuntarily inactive",
+      "optionC": "Pays a late fee and renews",
+      "optionD": "Must retake only the 14-hour CE",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Under section 475.17(3)(c) the license is null and void, and the person must retake the prelicense course and pass the state exam to work again. Only a documented physical hardship can earn an additional 6 months.",
+      "sourceQuestionId": "REFL-FLLIC-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-005",
+      "category": "rePractice",
+      "question": "After the first renewal, how many continuing education hours do Florida licensees need per renewal period?",
+      "optionA": "28 hours",
+      "optionB": "14 hours",
+      "optionC": "45 hours",
+      "optionD": "8 hours",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 61J2-3.009 requires 14 hours each renewal period after the first: a 3-hour Core Law course, a 3-hour Business Ethics course and 8 hours of specialty education. Eight hours is only the specialty part.",
+      "sourceQuestionId": "REFL-FLLIC-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-006",
+      "category": "rePractice",
+      "question": "Which is a requirement for a Florida sales associate license?",
+      "optionA": "Age 21 and a college degree",
+      "optionB": "Florida residency for one year",
+      "optionC": "Age 18 and high school diploma",
+      "optionD": "Proof of U.S. citizenship",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 475.17(1)(a) requires an applicant to be at least 18, hold a high school diploma or its equivalent, and be honest, trustworthy and of good character. Florida residency and citizenship are not required.",
+      "sourceQuestionId": "REFL-FLLIC-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-007",
+      "category": "rePractice",
+      "question": "To qualify for a Florida broker license, how much active sales associate experience is generally required?",
+      "optionA": "12 months in the past 3 years",
+      "optionB": "36 months in the past 5 years",
+      "optionC": "24 months in the past 10 years",
+      "optionD": "24 months in the past 5 years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 475.17(2)(b) requires at least 24 months of active sales associate licensure during the preceding 5 years. The applicant must also have completed sales associate post-licensing education.",
+      "sourceQuestionId": "REFL-FLLIC-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-008",
+      "category": "rePractice",
+      "question": "A Florida license that has been involuntarily inactive for more than 2 years:",
+      "optionA": "Expires and becomes null and void",
+      "optionB": "Is reactivated with 14 hours of CE",
+      "optionC": "Is reactivated with 28 hours of CE",
+      "optionD": "Converts to voluntarily inactive",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 475.183(2) lets a licensee reactivate with 14 hours within 12 months or 28 hours between 12 and 24 months, but after 2 years the license automatically expires and is null and void.",
+      "sourceQuestionId": "REFL-FLLIC-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLLIC-009",
+      "category": "rePractice",
+      "question": "A sales associate who changes employing brokers must notify the commission of the change within:",
+      "optionA": "5 days",
+      "optionB": "10 days",
+      "optionC": "15 days",
+      "optionD": "30 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Section 475.23 says a sales associate's license ceases to be in force on a change of employer, and the licensee must notify the commission no later than 10 days after the change.",
+      "sourceQuestionId": "REFL-FLLIC-009"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-003",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PRAC-003",
+      "sourceQuestionId": "RE-PRAC-003"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-005",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PRAC-005",
+      "question": "A Florida sales associate is an independent contractor. Who supervises the associate's real estate activities?",
+      "optionA": "The Florida Real Estate Commission",
+      "optionD": "The sales associate alone, as a contractor",
+      "explanation": "A sales associate may act only for the registered employing broker, who must supervise that sales associate's real estate activities. Independent contractor status is a tax classification and does not remove the broker's supervisory duty.",
+      "sourceQuestionId": "RE-PRAC-005"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-015",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PRAC-015",
+      "sourceQuestionId": "RE-PRAC-015"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-023",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-PRAC-023",
+      "sourceQuestionId": "RE-PRAC-023"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-001",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-DISC-001",
+      "sourceQuestionId": "RE-DISC-001"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-016",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-DISC-016",
+      "question": "A single-family seller tells the agent to conceal roof leaks during heavy rain. The agent should:",
+      "explanation": "Under Johnson v. Davis (Fla. 1985) a seller must disclose known facts that materially affect value and are not readily observable, and every Florida brokerage relationship includes that duty for residential property (section 475.278). Obedience never covers concealing a defect, and confidentiality protects things like the seller's motivation, not physical defects.",
+      "sourceQuestionId": "RE-DISC-016"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLDIS-001",
+      "category": "reDisclosures",
+      "question": "Florida's radon gas notification must be given at or before the signing of:",
+      "optionA": "Sale contracts for new homes only",
+      "optionB": "Leases of commercial buildings only",
+      "optionC": "Mortgages on residential property",
+      "optionD": "Sale contracts and rental agreements",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 404.056(5) requires the radon statement on at least one document signed at or before the contract for sale or rental agreement for any building. Only transient stays of 45 days or less are excepted.",
+      "sourceQuestionId": "REFL-FLDIS-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLDIS-002",
+      "category": "reDisclosures",
+      "question": "When must a Florida buyer in a mandatory homeowners' association receive the HOA disclosure summary?",
+      "optionA": "Before signing the sale contract",
+      "optionB": "At or after the closing",
+      "optionC": "Within 30 days after closing",
+      "optionD": "Before the final walk-through",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Section 720.401 requires the disclosure summary to be presented before the prospective owner executes the contract for sale. It covers membership, recorded covenants and the duty to pay assessments.",
+      "sourceQuestionId": "REFL-FLDIS-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLDIS-003",
+      "category": "reDisclosures",
+      "question": "Florida's property tax disclosure summary warns a residential buyer that:",
+      "optionA": "Taxes are fixed for five years",
+      "optionB": "Taxes may rise after the sale",
+      "optionC": "The seller's taxes carry over",
+      "optionD": "Homestead passes to the buyer",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Section 689.261 tells buyers not to rely on the seller's current taxes, because a change of ownership or improvements triggers reassessment. The seller's homestead exemption and Save Our Homes cap do not transfer to the buyer.",
+      "sourceQuestionId": "REFL-FLDIS-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLDIS-004",
+      "category": "reDisclosures",
+      "question": "In Florida, a home's history as the site of homicide or suicide is:",
+      "optionA": "A latent defect to disclose",
+      "optionB": "Disclosable only if asked in writing",
+      "optionC": "Not a material fact to disclose",
+      "optionD": "Disclosable for three years",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Section 689.25 says a homicide, suicide or death on the property is not a material fact that must be disclosed, and no cause of action arises against an owner or licensee for not disclosing it. Physical defects are a different matter.",
+      "sourceQuestionId": "REFL-FLDIS-004"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-002",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-002",
+      "sourceQuestionId": "RE-FIN-002"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-003",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-003",
+      "question": "What happens to title when a borrower signs a mortgage for a Florida home purchase?",
+      "explanation": "Section 697.02, Florida Statutes, makes a mortgage a specific lien on the property, not a conveyance of legal title, so the borrower (mortgagor) keeps legal title. In title-theory states the lender holds legal title until payoff, the tempting but wrong answer here.",
+      "sourceQuestionId": "RE-FIN-003"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-004",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-004",
+      "sourceQuestionId": "RE-FIN-004"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-006",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-006",
+      "sourceQuestionId": "RE-FIN-006"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-007",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-007",
+      "sourceQuestionId": "RE-FIN-007"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-008",
+      "sourceQuestionId": "RE-FIN-008"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-009",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-009",
+      "sourceQuestionId": "RE-FIN-009"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-010",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-010",
+      "sourceQuestionId": "RE-FIN-010"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-012",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-012",
+      "sourceQuestionId": "RE-FIN-012"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-013",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-013",
+      "question": "A title company offers a sales associate $200 per referred buyer. Under RESPA, accepting it is:",
+      "optionA": "Legal if paid through the associate's broker",
+      "sourceQuestionId": "RE-FIN-013"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-014",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-FIN-014",
+      "sourceQuestionId": "RE-FIN-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLFIN-001",
+      "category": "reFinancing",
+      "question": "A Florida homeowner defaults on a mortgage. The lender must foreclose:",
+      "optionA": "By a trustee's power of sale",
+      "optionB": "By recording a default notice",
+      "optionC": "Through a county auction, no suit",
+      "optionD": "Through the courts, in equity",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Section 702.01 requires all Florida mortgages to be foreclosed in equity, so foreclosure is judicial. Florida is a lien-theory state under section 697.02, so the lender does not hold legal title to sell without a court.",
+      "sourceQuestionId": "REFL-FLFIN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLMTH-001",
+      "category": "reMath",
+      "question": "A Florida home sells for $350,000. At 70 cents per $100, what is the deed's documentary stamp tax?",
+      "optionA": "$2,450",
+      "optionB": "$1,225",
+      "optionC": "$700",
+      "optionD": "$24,500",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "$350,000 / $100 = 3,500 units, and 3,500 x $0.70 = $2,450 under section 201.02. The 35-cent note rate gives $1,225, and 2 mills (the intangible tax) gives $700.",
+      "sourceQuestionId": "REFL-FLMTH-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLMTH-002",
+      "category": "reMath",
+      "question": "A $280,000 note is secured by a Florida mortgage. At 35 cents per $100, what is its documentary stamp tax?",
+      "optionA": "$1,960",
+      "optionB": "$980",
+      "optionC": "$560",
+      "optionD": "$9,800",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "$280,000 / $100 = 2,800 units, and 2,800 x $0.35 = $980 under section 201.08. Using the 70-cent deed rate gives $1,960, and the 2-mill intangible tax gives $560.",
+      "sourceQuestionId": "REFL-FLMTH-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLMTH-003",
+      "category": "reMath",
+      "question": "A buyer's new $240,000 loan is secured by a Florida mortgage. At 2 mills, what is the nonrecurring intangible tax?",
+      "optionA": "$840",
+      "optionB": "$1,680",
+      "optionC": "$480",
+      "optionD": "$4,800",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Two mills is $0.002 per dollar, so $240,000 x 0.002 = $480 under section 199.133. The note's documentary stamps at 35 cents per $100 would be $840, a separate tax.",
+      "sourceQuestionId": "REFL-FLMTH-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "FL",
+      "questionId": "REFL-FLMTH-004",
+      "category": "reMath",
+      "question": "A Florida sale closes June 15, 2026. The buyer will pay the $3,650 2026 property taxes in November. Using a 365-day year with the buyer owning the closing day, the seller owes the buyer:",
+      "optionA": "$1,660",
+      "optionB": "$2,000",
+      "optionC": "$1,662.78",
+      "optionD": "$1,650",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Daily tax is $3,650 / 365 = $10, and the seller owns January 1 through June 14, or 31 + 28 + 31 + 30 + 31 + 14 = 165 days, so $1,650 is a debit to the seller and credit to the buyer. Giving the seller the closing day gives $1,660, and $2,000 is the buyer's own 200 days.",
+      "sourceQuestionId": "REFL-FLMTH-004"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-005",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-MATH-005",
+      "sourceQuestionId": "RE-MATH-005"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-008",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-MATH-008",
+      "sourceQuestionId": "RE-MATH-008"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-010",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-MATH-010",
+      "sourceQuestionId": "RE-MATH-010"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-012",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-MATH-012",
+      "sourceQuestionId": "RE-MATH-012"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-017",
+    "overrides": {
+      "state": "FL",
+      "questionId": "REFL-MATH-017",
+      "sourceQuestionId": "RE-MATH-017"
+    }
+  }
+]

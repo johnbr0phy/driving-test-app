@@ -1,0 +1,1342 @@
+[
+  {
+    "nationalId": "RE-PROP-001",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-001",
+      "sourceQuestionId": "RE-PROP-001"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-002",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-002",
+      "sourceQuestionId": "RE-PROP-002"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-003",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-003",
+      "sourceQuestionId": "RE-PROP-003"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-010",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-010",
+      "sourceQuestionId": "RE-PROP-010"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-011",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-011",
+      "sourceQuestionId": "RE-PROP-011"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-014",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-014",
+      "sourceQuestionId": "RE-PROP-014"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-015",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-015",
+      "sourceQuestionId": "RE-PROP-015"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-017",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-017",
+      "explanation": "A section has 640 acres, so 640 / 4 = 160 acres for the SW 1/4, and 160 / 4 = 40 acres for the NE 1/4 of it. The 160-acre answer stops at the quarter section and ignores the second division. The rectangular survey is tested on the national portion; Texas was never surveyed this way and uses metes and bounds and recorded plats.",
+      "sourceQuestionId": "RE-PROP-017"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-021",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-021",
+      "sourceQuestionId": "RE-PROP-021"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-022",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-022",
+      "sourceQuestionId": "RE-PROP-022"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-026",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PROP-026",
+      "sourceQuestionId": "RE-PROP-026"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-001",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-001",
+      "sourceQuestionId": "RE-OWN-001"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-004",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-004",
+      "explanation": "Texas is a community property state, and Family Code 3.001 makes property a spouse acquires during marriage by gift, devise or descent that spouse's separate property. Other property acquired during the marriage is presumed community property under Family Code 3.003.",
+      "sourceQuestionId": "RE-OWN-004"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-007",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-007",
+      "sourceQuestionId": "RE-OWN-007"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-011",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-011",
+      "sourceQuestionId": "RE-OWN-011"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-014",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-014",
+      "sourceQuestionId": "RE-OWN-014"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-017",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-017",
+      "explanation": "A valid deed needs a competent grantor, an identifiable grantee, a granting clause, a legal description, the grantor's signature, and delivery and acceptance. The grantee usually does not sign, a gift deed is valid without consideration, and recording is not required for validity between the parties.",
+      "sourceQuestionId": "RE-OWN-017"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-018",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-018",
+      "sourceQuestionId": "RE-OWN-018"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-020",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-020",
+      "sourceQuestionId": "RE-OWN-020"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-023",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-OWN-023",
+      "explanation": "Under Property Code 13.001 an unrecorded deed is void as to a later purchaser for value without notice, so Buyer 2, who paid value, had no notice and recorded, prevails. Buyer 1's deed still binds the seller, who signed it.",
+      "sourceQuestionId": "RE-OWN-023"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXSPC-002",
+      "category": "reOwnershipTitle",
+      "question": "Under Texas law, property either spouse possesses during marriage is presumed to be:",
+      "optionA": "Community property",
+      "optionB": "Separate property",
+      "optionC": "Held in joint tenancy",
+      "optionD": "Held as tenants in common",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Family Code 3.003 presumes property possessed by either spouse during or on dissolution of marriage is community property, and separate property must be proven by clear and convincing evidence. Gifts and inheritances are separate property under 3.001.",
+      "sourceQuestionId": "RETX-TXSPC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXSPC-003",
+      "category": "reOwnershipTitle",
+      "question": "How many acres may a Texas family's rural homestead include?",
+      "optionA": "100 acres",
+      "optionB": "200 acres",
+      "optionC": "10 acres",
+      "optionD": "160 acres",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Property Code 41.002 sets a rural homestead at up to 200 acres for a family and 100 acres for a single adult. An urban homestead is limited to 10 acres.",
+      "sourceQuestionId": "RETX-TXSPC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXSPC-004",
+      "category": "reOwnershipTitle",
+      "question": "A Texas tenant surrenders possession and gives a written forwarding address. Within how many days is the deposit refund due?",
+      "optionA": "14 days",
+      "optionB": "45 days",
+      "optionC": "30 days",
+      "optionD": "60 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Property Code 92.103 requires the refund on or before the 30th day after surrender, and 92.104 bars keeping any of the deposit for normal wear and tear. The landlord need not refund until the tenant gives a written forwarding address.",
+      "sourceQuestionId": "RETX-TXSPC-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXSPC-005",
+      "category": "reOwnershipTitle",
+      "question": "To fix a mechanic's lien on a married couple's Texas homestead, the contractor needs:",
+      "optionA": "An oral agreement with either spouse",
+      "optionB": "A lien notice filed after the work ends",
+      "optionC": "Only the title holder's signature on file",
+      "optionD": "A prior contract signed by both spouses",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Property Code 53.254 requires a written contract executed before the work or materials are furnished, signed by both spouses if the owner is married, and filed with the county clerk.",
+      "sourceQuestionId": "RETX-TXSPC-005"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-001",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-001",
+      "sourceQuestionId": "RE-VAL-001"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-002",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-002",
+      "sourceQuestionId": "RE-VAL-002"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-003",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-003",
+      "sourceQuestionId": "RE-VAL-003"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-005",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-005",
+      "sourceQuestionId": "RE-VAL-005"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-011",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-011",
+      "sourceQuestionId": "RE-VAL-011"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-014",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-014",
+      "sourceQuestionId": "RE-VAL-014"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-016",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-016",
+      "sourceQuestionId": "RE-VAL-016"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-018",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-018",
+      "sourceQuestionId": "RE-VAL-018"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-020",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-020",
+      "sourceQuestionId": "RE-VAL-020"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-022",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-022",
+      "sourceQuestionId": "RE-VAL-022"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-026",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-VAL-026",
+      "sourceQuestionId": "RE-VAL-026"
+    }
+  },
+  {
+    "nationalId": "RE-CON-002",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-002",
+      "explanation": "Only the owner makes a promise, and the broker earns the fee only by performing, so the contract is unilateral. A bilateral contract needs a promise from each side. In Texas the broker could not sue for this fee unless the promise is in writing and signed by the owner (Occupations Code 1101.806).",
+      "sourceQuestionId": "RE-CON-002"
+    }
+  },
+  {
+    "nationalId": "RE-CON-004",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-004",
+      "sourceQuestionId": "RE-CON-004"
+    }
+  },
+  {
+    "nationalId": "RE-CON-005",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-005",
+      "sourceQuestionId": "RE-CON-005"
+    }
+  },
+  {
+    "nationalId": "RE-CON-007",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-007",
+      "sourceQuestionId": "RE-CON-007"
+    }
+  },
+  {
+    "nationalId": "RE-CON-009",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-009",
+      "sourceQuestionId": "RE-CON-009"
+    }
+  },
+  {
+    "nationalId": "RE-CON-014",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-014",
+      "sourceQuestionId": "RE-CON-014"
+    }
+  },
+  {
+    "nationalId": "RE-CON-015",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-015",
+      "sourceQuestionId": "RE-CON-015"
+    }
+  },
+  {
+    "nationalId": "RE-CON-018",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-018",
+      "sourceQuestionId": "RE-CON-018"
+    }
+  },
+  {
+    "nationalId": "RE-CON-020",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-020",
+      "sourceQuestionId": "RE-CON-020"
+    }
+  },
+  {
+    "nationalId": "RE-CON-031",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-031",
+      "sourceQuestionId": "RE-CON-031"
+    }
+  },
+  {
+    "nationalId": "RE-CON-032",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-032",
+      "question": "Without authority, a sales agent negotiates an unlisted home's offer. The owner accepts and agrees to pay. Agency arose by:",
+      "sourceQuestionId": "RE-CON-032"
+    }
+  },
+  {
+    "nationalId": "RE-CON-033",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-033",
+      "sourceQuestionId": "RE-CON-033"
+    }
+  },
+  {
+    "nationalId": "RE-CON-035",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-035",
+      "sourceQuestionId": "RE-CON-035"
+    }
+  },
+  {
+    "nationalId": "RE-CON-037",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-037",
+      "explanation": "A Texas license holder who knows of a significant latent defect must disclose it to a potential buyer under Occupations Code 1101.652(b)(4), whatever the seller instructs. Waiting for a buyer to ask is not enough because inspection would not reveal it.",
+      "sourceQuestionId": "RE-CON-037"
+    }
+  },
+  {
+    "nationalId": "RE-CON-039",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-039",
+      "sourceQuestionId": "RE-CON-039"
+    }
+  },
+  {
+    "nationalId": "RE-CON-040",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-CON-040",
+      "explanation": "Occupations Code 1101.558(b) requires a Texas license holder to disclose whom she represents at her first contact with another party, so she says so before he shares his budget. The written IABS notice is not required for a conversation about the property at its open house.",
+      "sourceQuestionId": "RE-CON-040"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-001",
+      "category": "reContractsAgency",
+      "question": "When must a Texas license holder give a party the Information About Brokerage Services notice?",
+      "optionA": "When the purchase contract is signed",
+      "optionB": "At the first showing of any home",
+      "optionC": "Before the closing documents are signed",
+      "optionD": "At the first substantive communication",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Occupations Code 1101.558 and TREC Rule 531.20 require the IABS notice at the first substantive communication with a party about a proposed transaction regarding specific real property. Waiting for the contract or closing is too late.",
+      "sourceQuestionId": "RETX-TXAGY-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-002",
+      "category": "reContractsAgency",
+      "question": "In which situation is a Texas license holder NOT required to give the IABS notice?",
+      "optionA": "Talking about a home at its open house",
+      "optionB": "A listing appointment with a seller",
+      "optionC": "A buyer consultation on a specific home",
+      "optionD": "Negotiating a two-year residential lease",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Occupations Code 1101.558 exempts a communication at a property held open for any prospective buyer when it concerns that property. The lease exemption covers residential leases of not more than one year where no sale is considered, so a two-year lease does not qualify.",
+      "sourceQuestionId": "RETX-TXAGY-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-003",
+      "category": "reContractsAgency",
+      "question": "At minimum, a Texas broker representing a party must:",
+      "optionA": "Hold an open house each month",
+      "optionB": "Answer questions and present offers",
+      "optionC": "List the property in an MLS",
+      "optionD": "Arrange the buyer's mortgage financing",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Occupations Code 1101.557 requires the broker at a minimum to answer the party's questions and present any offer to or from the party, and to tell the party about material information such as an offer received. MLS listing and open houses are not legal minimums.",
+      "sourceQuestionId": "RETX-TXAGY-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-004",
+      "category": "reContractsAgency",
+      "question": "Before acting as an intermediary between buyer and seller, a Texas broker must obtain:",
+      "optionA": "Oral consent from the seller",
+      "optionB": "The Commission's prior approval",
+      "optionC": "Written consent from each party",
+      "optionD": "Written consent from the buyer only",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Occupations Code 1101.559 requires written consent from each party, stating the source of any expected compensation to the broker. A listing or buyer agreement can supply that consent if it states the intermediary's prohibited conduct in bold or underlined print.",
+      "sourceQuestionId": "RETX-TXAGY-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-005",
+      "category": "reContractsAgency",
+      "question": "An intermediary appoints separate agents for buyer and seller. The buyer's appointed agent may:",
+      "optionA": "Share only facts about the property",
+      "optionB": "Tell the buyer the seller's lowest price",
+      "optionC": "Advise the buyer only after closing",
+      "optionD": "Give the buyer opinions and advice",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Occupations Code 1101.560 allows an appointed license holder to provide opinions and advice during negotiations to the party to whom the license holder is appointed. Revealing the seller's lowest price is barred by 1101.651(d) without the seller's separate written instruction.",
+      "sourceQuestionId": "RETX-TXAGY-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-006",
+      "category": "reContractsAgency",
+      "question": "An intermediary may disclose that the seller will accept less than asking price only if:",
+      "optionA": "The seller agrees in a separate writing",
+      "optionB": "The buyer asks the broker directly",
+      "optionC": "Both appointed sales agents agree",
+      "optionD": "The listing has been on the market 90 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Occupations Code 1101.651(d) bars an intermediary from disclosing that the seller will take less than the asking price unless the seller instructs otherwise in a separate writing. A direct question from the buyer does not change that.",
+      "sourceQuestionId": "RETX-TXAGY-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-007",
+      "category": "reContractsAgency",
+      "question": "A Texas broker agrees to represent buyer and seller in one transaction. The broker must act as:",
+      "optionA": "A dual agent",
+      "optionB": "An intermediary",
+      "optionC": "A transaction broker",
+      "optionD": "A subagent",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Occupations Code 1101.561 requires a broker who agrees to represent both a buyer or tenant and a seller or landlord in a transaction to act as an intermediary. Texas law uses intermediary status in place of the dual agency and transaction broker models of other states.",
+      "sourceQuestionId": "RETX-TXAGY-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-008",
+      "category": "reContractsAgency",
+      "question": "Since January 1, 2026, a Texas single-family buyer's license holder must sign a written buyer agreement:",
+      "optionA": "Before the option period ends",
+      "optionB": "Within 14 days of the first contact",
+      "optionC": "Before showing the buyer any home",
+      "optionD": "Before the closing date is set",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Occupations Code 1101.563, added effective January 1, 2026, requires the written agreement before showing any residential property, or before presenting an offer if no property is shown. The agreement must state the services, the term and how compensation is set.",
+      "sourceQuestionId": "RETX-TXAGY-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-009",
+      "category": "reContractsAgency",
+      "question": "A broker signs a buyer agreement solely to show homes, without representation. The agreement may NOT:",
+      "optionA": "Be signed by the buyer",
+      "optionB": "State the broker's fee",
+      "optionC": "Name the license holder",
+      "optionD": "Run longer than 14 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Under Occupations Code 1101.563, effective January 1, 2026, a showing-only agreement may not be exclusive or state a termination date more than 14 days after it is signed. Any further brokerage services need a separate agreement.",
+      "sourceQuestionId": "RETX-TXAGY-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-010",
+      "category": "reContractsAgency",
+      "question": "For an agent's first three performances of a brokerage activity, TREC requires the broker to provide:",
+      "optionA": "Coaching from an experienced agent",
+      "optionB": "A new written sponsorship form",
+      "optionC": "Prior approval from the Commission",
+      "optionD": "Extra continuing education hours",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "TREC Rule 535.2 requires the broker's written policies to ensure coaching and assistance from an experienced, competent license holder the first three times a sales agent performs a type of activity. The broker remains responsible for the agent's authorized acts.",
+      "sourceQuestionId": "RETX-TXAGY-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXAGY-011",
+      "category": "reContractsAgency",
+      "question": "Which task may an unlicensed assistant in a Texas brokerage perform?",
+      "optionA": "Host an open house",
+      "optionB": "Schedule a showing appointment",
+      "optionC": "Unlock a home for a buyer",
+      "optionD": "Call owners to solicit their listings",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "TREC guidance under Rule 535.4 lets an unlicensed assistant arrange a showing for the license holder who will show the property. Showing includes unlocking a property and hosting an open house, and soliciting listings also requires a license.",
+      "sourceQuestionId": "RETX-TXAGY-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-001",
+      "category": "reContractsAgency",
+      "question": "When negotiating a sale, a Texas agent may use a non-TREC contract form if:",
+      "optionA": "The buyer prefers a shorter form",
+      "optionB": "The broker drafted it for the whole office",
+      "optionC": "The owner requires an attorney's form",
+      "optionD": "The form came from another state",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "TREC Rule 537.11 and Occupations Code 1101.654 allow a form prepared by the owner, or by an attorney and required by the owner. A form the broker drafted is not an exception, and drafting one is the unauthorized practice of law.",
+      "sourceQuestionId": "RETX-TXCON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-002",
+      "category": "reContractsAgency",
+      "question": "Which body drafts and revises the contract forms TREC adopts?",
+      "optionA": "State Bar of Texas",
+      "optionB": "Texas Legislature",
+      "optionC": "County appraisal district",
+      "optionD": "Broker-Lawyer Committee",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Occupations Code 1101.254 directs the Texas Real Estate Broker-Lawyer Committee to draft and revise standardized forms. Its 13 members include six commission appointees, six State Bar members and one public member, so the State Bar alone does not draft them.",
+      "sourceQuestionId": "RETX-TXCON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-003",
+      "category": "reContractsAgency",
+      "question": "A seller instructs her agent in writing to delete a sentence from a TREC form. The agent may:",
+      "optionA": "Strike it so the change is clear",
+      "optionB": "Never alter a promulgated form",
+      "optionC": "Retype the form without it",
+      "optionD": "Strike it only with TREC approval",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "TREC Rule 537.11 says it is not the practice of law to add or strike language when a principal specifically instructs it in writing, as long as the change is conspicuous, such as a strike-through. Retyping the form would hide the change.",
+      "sourceQuestionId": "RETX-TXCON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-004",
+      "category": "reContractsAgency",
+      "question": "To sue for a Texas sales commission, a broker needs a payment promise that is:",
+      "optionA": "Witnessed by two other people",
+      "optionB": "In writing and signed by the party",
+      "optionC": "Approved in advance by TREC",
+      "optionD": "Recorded in the county deed records",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Occupations Code 1101.806 bars a suit for a commission unless the agreement, or a memorandum of it, is in writing and signed by the party against whom it is brought. The plaintiff must also have been licensed when the act began.",
+      "sourceQuestionId": "RETX-TXCON-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-005",
+      "category": "reContractsAgency",
+      "question": "When a purchase offer is signed, a Texas license holder must advise the buyer in writing to:",
+      "optionA": "Order a new survey of the property lines",
+      "optionB": "Buy a residential service contract",
+      "optionC": "Get title insurance or an abstract check",
+      "optionD": "Hire a licensed home inspector",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Occupations Code 1101.555 requires written advice, when the offer is signed, to have the abstract examined by an attorney the buyer chooses or to obtain a title policy, and 1101.806 bars a commission if the license holder fails to give it. TREC contracts include this notice.",
+      "sourceQuestionId": "RETX-TXCON-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-006",
+      "category": "reContractsAgency",
+      "question": "Which addendum makes a TREC resale contract contingent on the buyer obtaining a new lender loan?",
+      "optionA": "Custom special-provisions clause",
+      "optionB": "Seller Financing Addendum",
+      "optionC": "Loan Assumption Addendum",
+      "optionD": "Third Party Financing Addendum",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "TREC Rule 537.47 requires the Third Party Financing Addendum whenever a promulgated contract is conditioned on third party financing, and Rule 537.11 bars drafting a clause for a purpose TREC has approved a form for. The Seller Financing and Loan Assumption addenda cover different kinds of financing.",
+      "sourceQuestionId": "RETX-TXCON-006"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-001",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-001",
+      "question": "A seller asks the listing agent to draft a custom life estate clause. The agent should:",
+      "explanation": "Drafting custom legal language is the unauthorized practice of law under Occupations Code 1101.654 and TREC Rule 537.11, so a Texas license holder fills in TREC forms and refers legal questions to an attorney. Having the broker draft it is still practicing law.",
+      "sourceQuestionId": "RE-PRAC-001"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-002",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-002",
+      "question": "A Texas sales agent receives earnest money with an offer Friday afternoon. The agent should:",
+      "optionC": "Deliver it to the broker at closing",
+      "optionD": "Deliver it promptly to the sponsoring broker",
+      "explanation": "TREC Rule 535.146 bars a sales agent from keeping a trust account and requires trust money to go to the sponsoring broker immediately; the broker deposits it, or delivers it to the escrow agent, by the close of the second working day unless the parties agree otherwise in writing. Holding it or handing it to the seller breaches the duty to account.",
+      "sourceQuestionId": "RE-PRAC-002"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-006",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-006",
+      "sourceQuestionId": "RE-PRAC-006"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-007",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-007",
+      "sourceQuestionId": "RE-PRAC-007"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-008",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-008",
+      "sourceQuestionId": "RE-PRAC-008"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-014",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-014",
+      "sourceQuestionId": "RE-PRAC-014"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-015",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-015",
+      "sourceQuestionId": "RE-PRAC-015"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-019",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-019",
+      "sourceQuestionId": "RE-PRAC-019"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-021",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-021",
+      "question": "A sales agent knowingly inflates MLS square footage. Which doctrine also makes the sponsoring broker liable?",
+      "explanation": "Vicarious liability makes a broker answerable for the acts of sponsored sales agents within the scope of their work, and TREC rules make the broker responsible for their authorized acts. Caveat emptor does not excuse a license holder's misrepresentation.",
+      "sourceQuestionId": "RE-PRAC-021"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-023",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-PRAC-023",
+      "sourceQuestionId": "RE-PRAC-023"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-001",
+      "category": "rePractice",
+      "question": "Without a different written agreement, how soon after receipt must a Texas broker deposit earnest money?",
+      "optionA": "Close of the fifth business day",
+      "optionB": "The tenth calendar day",
+      "optionC": "Close of the second working day",
+      "optionD": "The day the contract closes",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "TREC Rule 535.146 sets the reasonable time as the close of business of the second working day after the broker receives the money. A sales agent may not keep a trust account and must deliver trust money to the broker immediately.",
+      "sourceQuestionId": "RETX-TXCND-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-002",
+      "category": "rePractice",
+      "question": "How long must a Texas broker keep disclosures, contracts and commission agreements?",
+      "optionA": "Two years",
+      "optionB": "Seven years",
+      "optionC": "One year",
+      "optionD": "Four years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "TREC Rule 535.2 requires at least four years from closing, termination of the contract or the end of the transaction, and Rule 535.146 sets the same period for trust account records. Seven years is a common tax-record figure, not the TREC rule.",
+      "sourceQuestionId": "RETX-TXCND-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-003",
+      "category": "rePractice",
+      "question": "To rebate commission to her buyer client at closing, a Texas sales agent needs written consent from:",
+      "optionA": "Her sponsoring broker and her buyer client",
+      "optionB": "The listing broker and the seller",
+      "optionC": "TREC and her sponsoring broker",
+      "optionD": "The seller and the title company",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "TREC Rule 535.147 allows a rebate to a party when the sales agent has the written consent of her sponsoring broker and of the party she represents, here the buyer. The listing broker, the seller and TREC do not have to approve a rebate to the agent's own client.",
+      "sourceQuestionId": "RETX-TXCND-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-004",
+      "category": "rePractice",
+      "question": "A broker offers an unlicensed neighbor cash for referring a seller who lists. This payment is:",
+      "optionA": "Allowed if disclosed in writing",
+      "optionB": "Prohibited by the Act",
+      "optionC": "Allowed once per year",
+      "optionD": "Allowed through the title company",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Occupations Code 1101.651 lets a broker compensate only a license holder or a broker licensed in another state, and TREC Rule 535.20 makes a paid referral an act that requires a license. Disclosure does not cure the violation.",
+      "sourceQuestionId": "RETX-TXCND-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-005",
+      "category": "rePractice",
+      "question": "In Texas ads, how large must the broker's name be relative to the largest agent/team contact information?",
+      "optionA": "Same size",
+      "optionB": "One quarter that size",
+      "optionC": "Half that size",
+      "optionD": "Twice that size",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "TREC Rule 535.155 requires the broker's name in at least half the size of the largest contact information for any sales agent, associated broker or team in the ad. The same size is not required.",
+      "sourceQuestionId": "RETX-TXCND-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-006",
+      "category": "rePractice",
+      "question": "Which team name complies with TREC rules for sales agents sponsored by one broker?",
+      "optionA": "Ortiz Realty Company",
+      "optionB": "Ortiz and Associates",
+      "optionC": "Ortiz Brokerage Team",
+      "optionD": "Ortiz Home Group",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "TREC Rule 535.154 requires a team name to end with \"team\" or \"group\", and Rule 535.155 bars terms such as brokerage, company and associates that imply a firm independent of the sponsoring broker.",
+      "sourceQuestionId": "RETX-TXCND-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-007",
+      "category": "rePractice",
+      "question": "A buyer asks his agent to draft an escalation clause in a TREC contract. The agent should:",
+      "optionA": "Decline and suggest an attorney",
+      "optionB": "Write it in special provisions",
+      "optionC": "Copy a clause from another deal",
+      "optionD": "Have the broker write it",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "TREC Rule 537.11 bars a license holder from drafting or recommending language that affects the parties' rights, naming escalation clauses specifically. Having the broker draft it is still the unauthorized practice of law.",
+      "sourceQuestionId": "RETX-TXCND-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-008",
+      "category": "rePractice",
+      "question": "What must a Texas license holder's comparative market analysis include?",
+      "optionA": "A licensed appraiser's co-signature",
+      "optionB": "A statement it is not an appraisal",
+      "optionC": "A copy filed with the Commission",
+      "optionD": "The MLS board's written approval",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "TREC Rule 535.17 requires a verbatim statement, in at least 12-point font, that the estimate is not an appraisal by a licensed appraiser. A sales agent's CMA must also be given in the sponsoring broker's name.",
+      "sourceQuestionId": "RETX-TXCND-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCND-009",
+      "category": "rePractice",
+      "question": "A Texas sales agent buys a house from an unrepresented seller for herself. She must:",
+      "optionA": "Get the Commission's approval first",
+      "optionB": "Have her broker act as intermediary",
+      "optionC": "Disclose in writing she is licensed",
+      "optionD": "Pay the seller's closing costs",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "TREC Rule 535.144 requires a license holder acting for herself to disclose in writing, in the contract or before it, that she is a licensed broker or sales agent acting on her own behalf. She also may not use her expertise to the seller's disadvantage.",
+      "sourceQuestionId": "RETX-TXCND-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCOM-001",
+      "category": "rePractice",
+      "question": "Of TREC's nine governor-appointed members, how many must be licensed brokers?",
+      "optionA": "Six",
+      "optionB": "Three",
+      "optionC": "Five",
+      "optionD": "Nine",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Occupations Code 1101.051 requires six members who have been licensed brokers as their major occupation for the five years before appointment and three public members. Three is the number of public members, not brokers.",
+      "sourceQuestionId": "RETX-TXCOM-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCOM-002",
+      "category": "rePractice",
+      "question": "A lawsuit that may lead to payment from Texas's Real Estate Recovery Trust Account must begin within:",
+      "optionA": "One year after the act",
+      "optionB": "Two years after it accrues",
+      "optionC": "Four years after closing",
+      "optionD": "Six months after discovery",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Occupations Code 1101.605 bars an action brought after the second anniversary of the date the cause of action accrues. Four years is the limit on TREC investigating a complaint, a different rule.",
+      "sourceQuestionId": "RETX-TXCOM-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCOM-003",
+      "category": "rePractice",
+      "question": "TREC pays a claim for an agent who fails to repay the account within 30 days of notice. TREC must:",
+      "optionA": "Issue a reprimand only",
+      "optionB": "Suspend the license for 90 days",
+      "optionC": "Revoke the license",
+      "optionD": "Waive the repayment",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Occupations Code 1101.655 requires revocation when the license holder does not repay the account in full before the 31st day after notice, though TREC may probate the order. The person cannot be licensed again until the amount is repaid with interest.",
+      "sourceQuestionId": "RETX-TXCOM-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXLIC-001",
+      "category": "rePractice",
+      "question": "How many qualifying course hours must a Texas sales agent applicant complete?",
+      "optionA": "270 hours",
+      "optionB": "90 hours",
+      "optionC": "60 hours",
+      "optionD": "180 hours",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "TREC Rule 535.55 requires 180 hours: 60 of Principles, 30 each of Agency, Contracts, Promulgated Contract Forms and Finance. 270 is the total needed by the first renewal, after the extra 90 hours.",
+      "sourceQuestionId": "RETX-TXLIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXLIC-002",
+      "category": "rePractice",
+      "question": "How many additional qualifying course hours must a Texas sales agent complete before the first renewal?",
+      "optionA": "90 hours",
+      "optionB": "18 hours",
+      "optionC": "30 hours",
+      "optionD": "60 hours",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "TREC Rule 535.55 requires an additional 90 classroom hours, including the 30-hour brokerage course, by the end of the initial license period, bringing the total to 270. Legal Update I and II are also needed; 18 hours is the regular CE requirement for later renewals.",
+      "sourceQuestionId": "RETX-TXLIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXLIC-003",
+      "category": "rePractice",
+      "question": "A sales agent's sponsoring broker has his license revoked. What happens to the sales agent's license?",
+      "optionA": "It stays active 30 days",
+      "optionB": "It becomes inactive",
+      "optionC": "It is revoked as well",
+      "optionD": "It moves to a supervisor",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under TREC Rule 535.121 a sales agent license becomes inactive when the sponsoring broker's license expires or is suspended, revoked or inactivated. The agent may practice again only after a new broker sponsors the agent.",
+      "sourceQuestionId": "RETX-TXLIC-003"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-001",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-001",
+      "sourceQuestionId": "RE-DISC-001"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-002",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-002",
+      "sourceQuestionId": "RE-DISC-002"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-003",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-003",
+      "sourceQuestionId": "RE-DISC-003"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-004",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-004",
+      "sourceQuestionId": "RE-DISC-004"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-007",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-007",
+      "sourceQuestionId": "RE-DISC-007"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-009",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-009",
+      "sourceQuestionId": "RE-DISC-009"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-011",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-011",
+      "sourceQuestionId": "RE-DISC-011"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-014",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-014",
+      "sourceQuestionId": "RE-DISC-014"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-018",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-DISC-018",
+      "explanation": "A stigmatized property carries a psychological impact from an event such as a crime or death, not a physical flaw. In Texas, Occupations Code 1101.556 removes any duty to disclose a death by natural causes, suicide or accident unrelated to the property's condition; a latent defect is a hidden physical problem.",
+      "sourceQuestionId": "RE-DISC-018"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-007",
+      "category": "reDisclosures",
+      "question": "A Texas seller delivers the disclosure notice after contract signing. The buyer may terminate for any reason within:",
+      "optionA": "Seven days after receiving it",
+      "optionB": "Three days after receiving it",
+      "optionC": "Ten days after the effective date",
+      "optionD": "Thirty days after the closing",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Property Code 5.008(f) requires the notice on or before the effective date of the contract; if it comes later, the buyer may terminate for any reason within seven days after receiving it.",
+      "sourceQuestionId": "RETX-TXCON-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-008",
+      "category": "reDisclosures",
+      "question": "Which seller is generally required to give the buyer the Property Code Seller's Disclosure Notice?",
+      "optionA": "A builder selling an unoccupied new home",
+      "optionB": "An owner selling her own home",
+      "optionC": "A lender selling after foreclosure",
+      "optionD": "An executor selling an estate home",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Property Code 5.008 applies to a seller of a single-dwelling residential property but exempts, among others, a never-occupied new home, a lender who acquired the property by foreclosure, and a fiduciary administering an estate.",
+      "sourceQuestionId": "RETX-TXCON-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXCON-009",
+      "category": "reDisclosures",
+      "question": "A Texas seller's agent need not disclose that a previous occupant:",
+      "optionA": "Repaired the foundation",
+      "optionB": "Had the home treated for termites",
+      "optionC": "Died of natural causes there",
+      "optionD": "Filed a flood insurance claim",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Occupations Code 1101.556 and Property Code 5.008(c) remove any duty to disclose a death by natural causes, suicide or accident unrelated to the property's condition. Foundation repairs, termite treatment and flood insurance claims are all asked about on the Seller's Disclosure Notice.",
+      "sourceQuestionId": "RETX-TXCON-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "TX",
+      "questionId": "RETX-TXSPC-001",
+      "category": "reDisclosures",
+      "question": "What is the general filing deadline for a Texas Deceptive Trade Practices Act consumer suit?",
+      "optionA": "Four years",
+      "optionB": "One year",
+      "optionC": "Six months",
+      "optionD": "Two years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Business and Commerce Code 17.565 requires suit within two years after the deceptive act or after the consumer discovered it or should have. The period can be extended 180 days only if the defendant caused the delay.",
+      "sourceQuestionId": "RETX-TXSPC-001"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-001",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-FIN-001",
+      "sourceQuestionId": "RE-FIN-001"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-003",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-FIN-003",
+      "sourceQuestionId": "RE-FIN-003"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-004",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-FIN-004",
+      "sourceQuestionId": "RE-FIN-004"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-008",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-FIN-008",
+      "sourceQuestionId": "RE-FIN-008"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-012",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-FIN-012",
+      "sourceQuestionId": "RE-FIN-012"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-013",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-FIN-013",
+      "question": "A title company offers a sales agent $200 per referred buyer. Under RESPA, accepting it is:",
+      "optionA": "Legal if paid through the sales agent's broker",
+      "explanation": "RESPA Section 8 bans payments for referring settlement service business, and TREC Rule 535.148 separately bars a Texas license holder from taking a fee for referring a title company. Disclosure does not make a referral fee legal.",
+      "sourceQuestionId": "RE-FIN-013"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-014",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-FIN-014",
+      "sourceQuestionId": "RE-FIN-014"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-001",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-MATH-001",
+      "sourceQuestionId": "RE-MATH-001"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-004",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-MATH-004",
+      "sourceQuestionId": "RE-MATH-004"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-010",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-MATH-010",
+      "sourceQuestionId": "RE-MATH-010"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-011",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-MATH-011",
+      "sourceQuestionId": "RE-MATH-011"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-012",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-MATH-012",
+      "sourceQuestionId": "RE-MATH-012"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-019",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-MATH-019",
+      "sourceQuestionId": "RE-MATH-019"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-020",
+    "overrides": {
+      "state": "TX",
+      "questionId": "RETX-MATH-020",
+      "sourceQuestionId": "RE-MATH-020"
+    }
+  }
+]

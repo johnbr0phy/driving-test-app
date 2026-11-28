@@ -1,0 +1,1687 @@
+[
+  {
+    "nationalId": "RE-PROP-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-001",
+      "sourceQuestionId": "RE-PROP-001"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-002",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-002",
+      "sourceQuestionId": "RE-PROP-002"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-003",
+      "sourceQuestionId": "RE-PROP-003"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-014",
+      "sourceQuestionId": "RE-PROP-014"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-015",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-015",
+      "sourceQuestionId": "RE-PROP-015"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-017",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-017",
+      "explanation": "A section has 640 acres, so 640 / 4 = 160 acres for the SW 1/4, and 160 / 4 = 40 acres for the NE 1/4 of it. The 160-acre answer stops at the quarter section. The rectangular survey is tested on the National section; North Carolina was never surveyed this way and uses metes and bounds and recorded plats.",
+      "sourceQuestionId": "RE-PROP-017"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-021",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-021",
+      "sourceQuestionId": "RE-PROP-021"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-022",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-022",
+      "sourceQuestionId": "RE-PROP-022"
+    }
+  },
+  {
+    "nationalId": "RE-PROP-026",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PROP-026",
+      "sourceQuestionId": "RE-PROP-026"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCLT-001",
+      "category": "reOwnershipTitle",
+      "question": "What is the maximum security deposit for a North Carolina residential month-to-month tenancy?",
+      "optionA": "1.5 months' rent",
+      "optionB": "One month's rent",
+      "optionC": "Two months' rent",
+      "optionD": "Two weeks' rent",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 42-51(b) caps security deposits at two weeks' rent for a week-to-week tenancy, one and one-half months' rent for month-to-month, and two months' rent for terms longer than month-to-month.",
+      "sourceQuestionId": "RENC-NCLT-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCLT-002",
+      "category": "reOwnershipTitle",
+      "question": "A North Carolina tenancy ends and possession is returned. Damages are determinable. When are the itemized accounting and refund due?",
+      "optionA": "10 days",
+      "optionB": "30 days",
+      "optionC": "45 days",
+      "optionD": "60 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 42-52 requires the landlord to mail or deliver the itemized damages and the balance of the deposit within 30 days after the tenancy ends and possession is returned. Only if the claim cannot be determined in 30 days does an interim accounting allow a final one within 60 days.",
+      "sourceQuestionId": "RENC-NCLT-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCLT-003",
+      "category": "reOwnershipTitle",
+      "question": "A North Carolina landlord ignores written notice of a broken furnace. Without a court order, the tenant:",
+      "optionA": "May withhold rent until it is fixed",
+      "optionB": "May repair it and deduct the cost",
+      "optionC": "Must not withhold rent on her own",
+      "optionD": "Loses the right to sue for repairs",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "G.S. 42-42(a)(4) requires the landlord to repair heating facilities promptly after written notice, but G.S. 42-44(c) provides that the tenant may not unilaterally withhold rent before a judicial determination of a right to do so. The tenant's remedy is a civil action under G.S. 42-44(a).",
+      "sourceQuestionId": "RENC-NCLT-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-006",
+      "category": "reOwnershipTitle",
+      "question": "In North Carolina, A receives an unrecorded deed. B then pays value for a second deed, knows of A, and records first. Who owns the lot?",
+      "optionA": "A, because B had notice",
+      "optionB": "B, who recorded first",
+      "optionC": "Both, as tenants in common",
+      "optionD": "A, who received the first deed",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 47-18 (the Conner Act) makes an unrecorded conveyance invalid against a later purchaser for value until it is registered, and priority follows the order of registration. North Carolina is a pure race state, so B's actual notice of A's deed does not defeat B.",
+      "sourceQuestionId": "RENC-NCOTH-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-007",
+      "category": "reOwnershipTitle",
+      "question": "Spouses own a North Carolina home by the entirety. To mortgage it without his wife, the husband:",
+      "optionA": "May mortgage his half",
+      "optionB": "May if he paid for it",
+      "optionC": "Needs his wife's written joinder",
+      "optionD": "May after written notice to her",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "G.S. 41-58(b) bars either spouse from selling, leasing, mortgaging or otherwise encumbering entireties property without the written joinder of the other spouse. Neither spouse holds a separate half interest that could be mortgaged alone.",
+      "sourceQuestionId": "RENC-NCOTH-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-008",
+      "category": "reOwnershipTitle",
+      "question": "A North Carolina deed names two unmarried friends without survivorship language. They hold title as:",
+      "optionA": "Joint tenants with survivorship",
+      "optionB": "Tenants by the entirety",
+      "optionC": "Owners in severalty",
+      "optionD": "Tenants in common",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "G.S. 41-71(a) makes a conveyance to two or more persons a tenancy in common unless the instrument expresses an intent to create a joint tenancy with right of survivorship, or a tenancy by the entirety arises between spouses. Words such as \"joint tenants\" or \"with right of survivorship\" would be needed.",
+      "sourceQuestionId": "RENC-NCOTH-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-009",
+      "category": "reOwnershipTitle",
+      "question": "An unpaid contractor remodeled a North Carolina home. What is the deadline to file the real-property lien claim?",
+      "optionA": "120 days after last furnishing",
+      "optionB": "90 days after last furnishing",
+      "optionC": "180 days after last furnishing",
+      "optionD": "One year after the work began",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 44A-12(b) requires the claim of lien to be filed with the clerk of superior court no later than 120 days after the claimant last furnished labor or materials. The 180-day period in G.S. 44A-13(a) is the deadline to sue to enforce the lien.",
+      "sourceQuestionId": "RENC-NCOTH-009"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-001",
+      "sourceQuestionId": "RE-OWN-001"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-003",
+      "explanation": "Tenancy by the entirety, which North Carolina recognizes for spouses (G.S. 41-56), carries survivorship, and neither spouse may convey or encumber the property without the other's written joinder (G.S. 41-58). A joint tenant, by contrast, can end the survivorship by conveying a share.",
+      "sourceQuestionId": "RE-OWN-003"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-007",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-007",
+      "sourceQuestionId": "RE-OWN-007"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-011",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-011",
+      "sourceQuestionId": "RE-OWN-011"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-014",
+      "sourceQuestionId": "RE-OWN-014"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-017",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-017",
+      "explanation": "A valid deed needs a competent grantor, an identifiable grantee, words of conveyance, an adequate legal description, the grantor's signature, and delivery and acceptance. The grantee usually does not sign. Recording protects against later purchasers (G.S. 47-18), and in North Carolina a deed of gift is void unless recorded within two years (G.S. 47-26).",
+      "sourceQuestionId": "RE-OWN-017"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-018",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-018",
+      "sourceQuestionId": "RE-OWN-018"
+    }
+  },
+  {
+    "nationalId": "RE-OWN-023",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-OWN-023",
+      "explanation": "Under North Carolina's Conner Act (G.S. 47-18) an unrecorded deed is not valid against a later purchaser for value, and priority follows the order of recording, so Buyer 2 prevails. Buyer 1's deed still binds the seller who signed it.",
+      "sourceQuestionId": "RE-OWN-023"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-011",
+      "category": "reValuation",
+      "question": "May an active North Carolina provisional broker prepare a broker price opinion for a fee?",
+      "optionA": "Yes, with BIC approval",
+      "optionB": "Yes, if written",
+      "optionC": "No, not for a fee",
+      "optionD": "Yes, for a lender's loan decision",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "G.S. 93A-83(a) lets a licensee other than a provisional broker, with an active license in good standing, prepare a broker price opinion or comparative market analysis for a fee. No licensee may prepare one for a fee as the basis of value for a mortgage loan origination under G.S. 93A-83(b)(6).",
+      "sourceQuestionId": "RENC-NCOTH-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCTAX-002",
+      "category": "reValuation",
+      "question": "How often, at minimum, must North Carolina counties reappraise all real property for taxation?",
+      "optionA": "Four years",
+      "optionB": "Eight years",
+      "optionC": "Ten years",
+      "optionD": "Two years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 105-286(a) sets an octennial cycle: each county reappraises all real property as of January 1 at least every eighth year. A county may advance the date, and a large county whose sales assessment ratio falls outside 0.85 to 1.15 must.",
+      "sourceQuestionId": "RENC-NCTAX-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCTAX-003",
+      "category": "reValuation",
+      "question": "When are ownership and the real-property tax lien fixed for North Carolina property taxes?",
+      "optionA": "July 1, when the fiscal year begins",
+      "optionB": "September 1, the due date",
+      "optionC": "January 1, the listing date",
+      "optionD": "The day the tax bill is mailed",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "G.S. 105-285(d) fixes ownership of real property as of January 1, and G.S. 105-355(a) attaches the tax lien on the listing date, even though the taxes are not due until September 1 under G.S. 105-360.",
+      "sourceQuestionId": "RENC-NCTAX-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCTAX-004",
+      "category": "reValuation",
+      "question": "North Carolina property taxes are due September 1. What is the last interest-free payment date?",
+      "optionA": "September 30",
+      "optionB": "December 31",
+      "optionC": "October 1",
+      "optionD": "January 5",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "G.S. 105-360(a) makes taxes due September 1 and payable at face amount if paid before January 6. Interest of 2% accrues from January 6, then 3/4 of 1% a month from February 1.",
+      "sourceQuestionId": "RENC-NCTAX-004"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-001",
+      "sourceQuestionId": "RE-VAL-001"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-002",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-002",
+      "sourceQuestionId": "RE-VAL-002"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-003",
+      "sourceQuestionId": "RE-VAL-003"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-005",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-005",
+      "sourceQuestionId": "RE-VAL-005"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-011",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-011",
+      "sourceQuestionId": "RE-VAL-011"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-014",
+      "sourceQuestionId": "RE-VAL-014"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-016",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-016",
+      "sourceQuestionId": "RE-VAL-016"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-018",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-018",
+      "sourceQuestionId": "RE-VAL-018"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-020",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-020",
+      "sourceQuestionId": "RE-VAL-020"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-022",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-022",
+      "sourceQuestionId": "RE-VAL-022"
+    }
+  },
+  {
+    "nationalId": "RE-VAL-026",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-VAL-026",
+      "sourceQuestionId": "RE-VAL-026"
+    }
+  },
+  {
+    "nationalId": "RE-CON-002",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-002",
+      "explanation": "Only the owner makes a promise, and the broker earns the fee only by performing, so the contract is unilateral. A bilateral contract needs a promise from each side. In North Carolina the broker could not sue on this oral promise, because G.S. 93A-13 requires a signed writing.",
+      "sourceQuestionId": "RE-CON-002"
+    }
+  },
+  {
+    "nationalId": "RE-CON-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-003",
+      "sourceQuestionId": "RE-CON-003"
+    }
+  },
+  {
+    "nationalId": "RE-CON-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-004",
+      "sourceQuestionId": "RE-CON-004"
+    }
+  },
+  {
+    "nationalId": "RE-CON-005",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-005",
+      "sourceQuestionId": "RE-CON-005"
+    }
+  },
+  {
+    "nationalId": "RE-CON-009",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-009",
+      "sourceQuestionId": "RE-CON-009"
+    }
+  },
+  {
+    "nationalId": "RE-CON-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-014",
+      "sourceQuestionId": "RE-CON-014"
+    }
+  },
+  {
+    "nationalId": "RE-CON-015",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-015",
+      "sourceQuestionId": "RE-CON-015"
+    }
+  },
+  {
+    "nationalId": "RE-CON-018",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-018",
+      "sourceQuestionId": "RE-CON-018"
+    }
+  },
+  {
+    "nationalId": "RE-CON-020",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-020",
+      "sourceQuestionId": "RE-CON-020"
+    }
+  },
+  {
+    "nationalId": "RE-CON-026",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-026",
+      "explanation": "Dual agency is lawful only with each principal's informed written authority; in North Carolina Rule 58A .0104(d) requires it, and some states ban dual agency entirely. Telling only the seller leaves the buyer unaware of the divided loyalty.",
+      "sourceQuestionId": "RE-CON-026"
+    }
+  },
+  {
+    "nationalId": "RE-CON-027",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-027",
+      "question": "A North Carolina firm assigns separate brokers to represent buyer and seller in one sale. This is:",
+      "explanation": "In designated agency the firm, as a dual agent, assigns separate brokers to each client, which North Carolina allows with the clients' prior approval under Rule 58A .0104(j). Subagency involves a cooperating broker working for the seller through the listing firm.",
+      "sourceQuestionId": "RE-CON-027"
+    }
+  },
+  {
+    "nationalId": "RE-CON-031",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-031",
+      "sourceQuestionId": "RE-CON-031"
+    }
+  },
+  {
+    "nationalId": "RE-CON-035",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-035",
+      "sourceQuestionId": "RE-CON-035"
+    }
+  },
+  {
+    "nationalId": "RE-CON-037",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-037",
+      "explanation": "A known latent material defect must be disclosed, and the duty of obedience covers only lawful instructions. In North Carolina, G.S. 93A-6(a)(1) and Rule 58A .0114(c) make this the broker's own duty, whatever the seller instructs or marks on the disclosure statement.",
+      "sourceQuestionId": "RE-CON-037"
+    }
+  },
+  {
+    "nationalId": "RE-CON-039",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-039",
+      "sourceQuestionId": "RE-CON-039"
+    }
+  },
+  {
+    "nationalId": "RE-CON-040",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-CON-040",
+      "explanation": "Rule 58A .0104(e) requires a broker working with a buyer as a seller's agent to disclose the seller agency in writing at first substantial contact, before the buyer shares confidential information. Collecting his maximum price first would let him reveal information the seller's agent must share with her client.",
+      "sourceQuestionId": "RE-CON-040"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-001",
+      "category": "reContractsAgency",
+      "question": "At first substantial contact with a prospective buyer or seller, what must a North Carolina sales broker provide and review?",
+      "optionA": "Working with Real Estate Agents",
+      "optionB": "The property disclosure statement",
+      "optionC": "A written buyer agency agreement",
+      "optionD": "The firm's commission schedule",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Rule 58A .0104(c) requires the broker to give the consumer the Commission's Working with Real Estate Agents publication at first substantial contact, review it and determine whom the broker will represent. A written buyer agency agreement is required later, no later than the time an offer is made.",
+      "sourceQuestionId": "RENC-NCAGY-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-002",
+      "category": "reContractsAgency",
+      "question": "First substantial seller contact occurs by phone; immediate delivery is impractical. When must the broker send Working with Real Estate Agents?",
+      "optionA": "The day a listing is signed",
+      "optionB": "Three days after the call",
+      "optionC": "Five days after the call",
+      "optionD": "Before the first showing",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "When first substantial contact is by phone or other electronic means, Rule 58A .0104(c) requires the broker to send the publication at the earliest opportunity and in no event later than three days after that contact, then review it at the earliest practicable time.",
+      "sourceQuestionId": "RENC-NCAGY-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-003",
+      "category": "reContractsAgency",
+      "question": "A listing broker meets an unrepresented buyer who begins sharing confidential plans. When must the broker disclose seller agency?",
+      "optionA": "Orally, whenever the buyer asks",
+      "optionB": "In writing, at the buyer's offer",
+      "optionC": "In writing, at first substantial contact",
+      "optionD": "In writing, before closing",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0104(e) requires a seller's agent or subagent working directly with a buyer to disclose in writing, at first substantial contact, that the broker represents the seller; by phone, the broker discloses immediately and sends the writing within three days. Waiting for an offer is too late because the buyer may already have shared confidential information.",
+      "sourceQuestionId": "RENC-NCAGY-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-004",
+      "category": "reContractsAgency",
+      "question": "A buyer's agent first calls the listing agent to schedule a showing. When must she disclose buyer representation?",
+      "optionA": "When she delivers an offer",
+      "optionB": "In writing before the showing",
+      "optionC": "Once the offer is accepted",
+      "optionD": "At this initial contact",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0104(f) requires a buyer's agent to disclose the buyer agency at the initial contact with the seller or seller's agent. Written confirmation, which may be in the offer itself, is due no later than delivery of an offer.",
+      "sourceQuestionId": "RENC-NCAGY-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-005",
+      "category": "reContractsAgency",
+      "question": "North Carolina buyer agency is oral, nonexclusive, and has no set term. When must it be signed in writing?",
+      "optionA": "The time an offer is made",
+      "optionB": "The first showing of a home",
+      "optionC": "The day the loan is approved",
+      "optionD": "Three days after formation",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Rule 58A .0104(a) lets a buyer agency that does not bind the buyer for a period or limit the buyer's right to work with others start as an express oral agreement, but it must be written and signed no later than when either party makes an offer. The broker may not keep representing the buyer without it.",
+      "sourceQuestionId": "RENC-NCAGY-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-006",
+      "category": "reContractsAgency",
+      "question": "A North Carolina broker proposes exclusive buyer representation for 90 days. When must the agreement be written?",
+      "optionA": "Before the buyer makes an offer",
+      "optionB": "From its formation",
+      "optionC": "Within three days of formation",
+      "optionD": "Before the first showing",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under Rule 58A .0104(a), a buyer or tenant agreement that binds the buyer for a period of time or restricts the right to work with other agents must be written and signed from its formation. Only a nonexclusive agreement with no set term may wait until an offer is made.",
+      "sourceQuestionId": "RENC-NCAGY-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-007",
+      "category": "reContractsAgency",
+      "question": "Every written North Carolina brokerage agreement for a real estate sale must:",
+      "optionA": "Set the standard commission rate",
+      "optionB": "Renew automatically each month",
+      "optionC": "Have a definite expiration date",
+      "optionD": "Name the closing attorney",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0104(a) requires every written brokerage agreement to be for a definite period, include the broker's license number and end without prior notice when that period expires; only a landlord's rental agreement may renew automatically. G.S. 93A-3(c) bars the Commission from regulating commissions.",
+      "sourceQuestionId": "RENC-NCAGY-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-008",
+      "category": "reContractsAgency",
+      "question": "North Carolina listing and written buyer agreements must conspicuously state that the broker will:",
+      "optionA": "Present every offer within 24 hours",
+      "optionB": "Hold all deposits in a trust account",
+      "optionC": "Disclose all fees to every party",
+      "optionD": "Act without respect to protected classes",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0104(b) requires a clear and conspicuous statement that the broker will conduct all brokerage activities without respect to the race, color, religion, sex, national origin, handicap or familial status of any party or prospective party.",
+      "sourceQuestionId": "RENC-NCAGY-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-009",
+      "category": "reContractsAgency",
+      "question": "Different brokers in one North Carolina firm represent buyer and seller in a sale. The firm:",
+      "optionA": "Is a dual agent and must disclose it",
+      "optionB": "Is not a dual agent, since brokers differ",
+      "optionC": "Must refer the buyer to another firm",
+      "optionD": "May proceed with no added consent",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Rule 58A .0104(i) makes a firm that represents more than one party in the same transaction a dual agent, and the firm must disclose it; Rule 58A .0104(d) requires each party's written authority. Agency belongs to the firm, so using different brokers does not avoid dual agency.",
+      "sourceQuestionId": "RENC-NCAGY-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-010",
+      "category": "reContractsAgency",
+      "question": "An orally represented buyer wants the North Carolina firm's listing. Written dual-agency authority is due:",
+      "optionA": "At the first showing of the home",
+      "optionB": "No later than when an offer is made",
+      "optionC": "Within three days after closing",
+      "optionD": "Only from the seller, at listing",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 58A .0104(d) bars representing another party without each party's written authority. When the buyer is lawfully represented without a written agreement, the dual agency authority must be put in writing no later than the time either party makes an offer.",
+      "sourceQuestionId": "RENC-NCAGY-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-011",
+      "category": "reContractsAgency",
+      "question": "A North Carolina dual-agency firm cannot designate a broker solely for the buyer if she has received:",
+      "optionA": "Under two years of training",
+      "optionB": "Buyer referral from a client",
+      "optionC": "Seller's confidential information",
+      "optionD": "Provisional broker license",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0104(j) bars designating a broker who has actually received confidential information about the other party in the transaction. A provisional broker may be designated, but the provisional broker's own broker-in-charge then may not represent the competing party.",
+      "sourceQuestionId": "RENC-NCAGY-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-012",
+      "category": "reContractsAgency",
+      "question": "A provisional broker is the designated buyer's agent. Who cannot be the designated seller's agent in that North Carolina sale?",
+      "optionA": "Any full broker at the firm",
+      "optionB": "Broker in another firm office",
+      "optionC": "Broker who took the listing",
+      "optionD": "Provisional broker's BIC",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0104(j) provides that a broker-in-charge shall not act as a designated broker for one party when a provisional broker under his or her supervision is the designated broker for a party with a competing interest. Any other qualified broker in the firm may be designated.",
+      "sourceQuestionId": "RENC-NCAGY-012"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-013",
+      "category": "reContractsAgency",
+      "question": "When must a North Carolina firm disclose all designated brokers' identities to buyer and seller?",
+      "optionA": "Presentation of the first offer",
+      "optionB": "Signing the listing agreement",
+      "optionC": "Three days before closing",
+      "optionD": "Buyer's first showing",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Rule 58A .0104(m) requires each designated broker to disclose the identity of all brokers so designated to both parties no later than the presentation of the first offer to purchase or sell.",
+      "sourceQuestionId": "RENC-NCAGY-013"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-014",
+      "category": "reContractsAgency",
+      "question": "Without seller permission, what must a North Carolina designated seller's agent withhold from the designated buyer's agent?",
+      "optionA": "Known material defects",
+      "optionB": "Seller would accept less",
+      "optionC": "Listing price and terms",
+      "optionD": "Broker's license number",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 58A .0104(k) protects the seller's willingness to accept a different price or terms, the seller's motivation and other confidential information. Material defects are never confidential, because G.S. 93A-6(a)(1) and Rule 58A .0114(c) require their disclosure.",
+      "sourceQuestionId": "RENC-NCAGY-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-015",
+      "category": "reContractsAgency",
+      "question": "A North Carolina broker sells her own house. May she also represent its buyer?",
+      "optionA": "Yes, with written buyer consent",
+      "optionB": "Yes, as a consenting dual agent",
+      "optionC": "No, she cannot represent the buyer",
+      "optionD": "Yes, with an appraised price",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0104(o) bars a broker selling property in which she has an ownership interest from representing its buyer. The only exception is commercial property in which she owns less than 25 percent, with the buyer's consent after full written disclosure.",
+      "sourceQuestionId": "RENC-NCAGY-015"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCAGY-016",
+      "category": "reContractsAgency",
+      "question": "Before buying her own listing, a North Carolina broker must disclose the conflict in writing and:",
+      "optionA": "Get her BIC's written approval",
+      "optionB": "Reduce the listing commission",
+      "optionC": "Wait for the listing to expire",
+      "optionD": "Terminate or transfer the listing",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0104(p) requires the listing broker to disclose in writing the possible conflict of interest and that the seller may want independent advice, and then to terminate the listing or transfer it to another broker in the firm before contracting to buy.",
+      "sourceQuestionId": "RENC-NCAGY-016"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCCON-001",
+      "category": "reContractsAgency",
+      "question": "A North Carolina nonmineral land lease starts when signed. It must be written if its term exceeds:",
+      "optionA": "Three years",
+      "optionB": "One year",
+      "optionC": "Six months",
+      "optionD": "Five years",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 22-2 requires contracts to sell land, and leases exceeding three years from their making, to be in writing and signed by the party to be charged. The one-year rule used in many other states does not apply to North Carolina leases.",
+      "sourceQuestionId": "RENC-NCCON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCCON-002",
+      "category": "reContractsAgency",
+      "question": "A North Carolina seller orally promises a 5% brokerage fee, then refuses to pay after performance. The broker:",
+      "optionA": "May sue based on performance",
+      "optionB": "Cannot recover without signed writing",
+      "optionC": "May recover with witness confirmation",
+      "optionD": "May file a property lien",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 93A-13 makes no action between a broker and client under an agreement for broker services valid unless the contract is in writing and signed by the party to be charged. Rule 58A .0104(a) also requires a listing to be written and signed from its formation.",
+      "sourceQuestionId": "RENC-NCCON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCCON-005",
+      "category": "reContractsAgency",
+      "question": "A North Carolina timeshare buyer signs and receives the public offering statement that day. Cancellation ends at midnight on the:",
+      "optionA": "Fifth day after signing",
+      "optionB": "Third day after signing",
+      "optionC": "Tenth day after signing",
+      "optionD": "Day before the closing",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 93A-45(a) gives a timeshare purchaser the right to cancel until midnight of the fifth day after the later of signing the contract or receiving the public offering statement. The right cannot be waived, and no closing may occur until it expires.",
+      "sourceQuestionId": "RENC-NCCON-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCCON-006",
+      "category": "reContractsAgency",
+      "question": "A company pays $500 for 40-year exclusive listing rights binding future North Carolina owners. The agreement is:",
+      "optionA": "Valid if recorded with the deed",
+      "optionB": "Unfair, void and not recordable",
+      "optionC": "Valid for the first owner only",
+      "optionD": "Voidable only by the next buyer",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 93A-88.2(a) makes a residential real estate service agreement lasting more than one year that runs with the land or binds future owners unfair and void, and G.S. 93A-88.3 prohibits recording it. The service provider has no right to a refund of what it paid.",
+      "sourceQuestionId": "RENC-NCCON-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCCON-007",
+      "category": "reContractsAgency",
+      "question": "A builder offers a North Carolina buyer's agent a $2,000 purchase bonus. Before accepting, she must:",
+      "optionA": "Rebate half to the buyer",
+      "optionB": "Report it to the Commission",
+      "optionC": "Disclose it to her buyer in writing",
+      "optionD": "Receive it only after closing",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0109(c)(2) and (d) bar a broker from taking consideration of more than nominal value from anyone other than the principal without full and timely disclosure to the principal, including its value and who pays it; an oral disclosure must be confirmed in writing before the principal makes or accepts an offer.",
+      "sourceQuestionId": "RENC-NCCON-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCLIC-001",
+      "category": "rePractice",
+      "question": "When must a new North Carolina provisional broker finish the 90-hour Postlicensing program?",
+      "optionA": "18 months",
+      "optionB": "12 months",
+      "optionC": "24 months",
+      "optionD": "36 months",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 93A-4(a1) and Rule 58A .1902 require the three 30-hour Postlicensing courses (301, 302 and 303) within 18 months of initial licensure. A provisional broker who misses the deadline has the license placed on inactive status.",
+      "sourceQuestionId": "RENC-NCLIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCLIC-002",
+      "category": "rePractice",
+      "question": "A newly licensed North Carolina provisional broker must do what before performing brokerage?",
+      "optionA": "Complete the Postlicensing courses",
+      "optionB": "Have a BIC file an activation form",
+      "optionC": "Pay the next renewal fee early",
+      "optionD": "Pass the 12-hour BIC course",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 58A .0504(b) issues a provisional broker license on inactive status, and under Rule 58A .0506(b) and (c) she may work once the broker-in-charge files the License Activation and Broker Affiliation form. Postlicensing is due within 18 months, not before activation.",
+      "sourceQuestionId": "RENC-NCLIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCLIC-003",
+      "category": "rePractice",
+      "question": "From the second renewal onward, how many annual continuing education hours maintain active North Carolina broker status?",
+      "optionA": "4 hours",
+      "optionB": "6 hours",
+      "optionC": "8 hours",
+      "optionD": "12 hours",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .1702 requires eight credit hours: the four-hour General Update Course (or the BIC Update Course for a BIC Eligible broker) plus four hours of electives. No CE is required for the first renewal after initial licensure.",
+      "sourceQuestionId": "RENC-NCLIC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-010",
+      "category": "rePractice",
+      "question": "Which transaction is exempt from most North Carolina State Fair Housing Act provisions?",
+      "optionA": "Owner's single-family home sale",
+      "optionB": "Room rental in owner's home",
+      "optionC": "Broker's single-condo sale",
+      "optionD": "Any rental of four units or fewer",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 41A-6(a)(2) exempts renting rooms in a private house where the lessor or a family member lives, and 41A-6(a)(1) covers a building of up to four units only if the owner lives in one. The State Act has no exemption for an owner selling a single-family home, and discriminatory ads are never exempt.",
+      "sourceQuestionId": "RENC-NCOTH-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-001",
+      "category": "rePractice",
+      "question": "A North Carolina broker receives cash rent for managed property. What is the trust-account deposit deadline?",
+      "optionA": "Three banking days after receipt",
+      "optionB": "The end of the same business day",
+      "optionC": "Five banking days after receipt",
+      "optionD": "The next monthly reconciliation",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Rule 58A .0116(a) requires trust money to be deposited in a trust or escrow account no later than three banking days after the broker receives it. The separate three-days-after-acceptance rule applies only to earnest money or deposits paid by check with a pending offer.",
+      "sourceQuestionId": "RENC-NCPRC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-002",
+      "category": "rePractice",
+      "question": "A North Carolina broker receives an earnest money check before offer acceptance. If accepted, the deposit deadline is:",
+      "optionA": "Three banking days after receipt",
+      "optionB": "Three days after acceptance",
+      "optionC": "The end of the due diligence period",
+      "optionD": "The closing date",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 58A .0116(b)(3) allows earnest money paid by means other than currency with a pending offer to be deposited no later than three days after the offer is accepted, and the acceptance date must be in the contract. If the offer is rejected, the check is returned.",
+      "sourceQuestionId": "RENC-NCPRC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-003",
+      "category": "rePractice",
+      "question": "A buyer's broker holds a seller-payable due diligence check for delivery. North Carolina limits custody to:",
+      "optionA": "One business day after receipt",
+      "optionB": "Ten days before the closing",
+      "optionC": "Three business days after acceptance",
+      "optionD": "The end of the due diligence period",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0116(b)(4) lets a broker take custody of a check payable to the seller for a due diligence or option fee only to deliver it, and the broker may not keep it more than three business days after the contract is accepted. Because it is payable to the seller, it is not deposited in the trust account.",
+      "sourceQuestionId": "RENC-NCPRC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-004",
+      "category": "rePractice",
+      "question": "Both parties claim North Carolina earnest money and refuse release. Besides awaiting a court order, the firm may:",
+      "optionA": "Split the deposit between the parties",
+      "optionB": "Release it to the seller as damages",
+      "optionC": "Return it to the buyer who paid it",
+      "optionD": "Deposit it with the clerk of court",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0116(d) requires the broker to hold disputed funds until the parties sign a written release or a court orders disbursement, or to deposit them with the Clerk of Superior Court under G.S. 93A-12. Under G.S. 93A-12(d) the deposit may be made 90 days after notice to the claimants.",
+      "sourceQuestionId": "RENC-NCPRC-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-005",
+      "category": "rePractice",
+      "question": "Before putting earnest money in an interest-bearing trust account, a North Carolina broker must:",
+      "optionA": "Get written consent of all parties",
+      "optionB": "Get approval from the Commission",
+      "optionC": "Notify the closing attorney first",
+      "optionD": "Use a bank the seller has chosen",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 93A-6(a)(12) and Rule 58A .0116(c) allow an interest-bearing trust account only with written authorization from all parties with an interest in the money, stating conspicuously how and to whom the interest will be paid.",
+      "sourceQuestionId": "RENC-NCPRC-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-006",
+      "category": "rePractice",
+      "question": "For monthly service charges of $100 or less, North Carolina rules allow a firm to keep in trust:",
+      "optionA": "No firm money in the account",
+      "optionB": "Up to $100 for service charges",
+      "optionC": "Up to $500 for service charges",
+      "optionD": "Any amount, if it is ledgered",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 58A .0117(c)(4)(C) lets a broker keep a maximum of $100 of company funds in the trust account to pay its service charges (more only when monthly charges exceed $100), tracked on a separate company ledger. Any other firm money in the account is commingling under G.S. 93A-6(a)(12).",
+      "sourceQuestionId": "RENC-NCPRC-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-007",
+      "category": "rePractice",
+      "question": "How often must a North Carolina broker reconcile the firm's trust account?",
+      "optionA": "Weekly",
+      "optionB": "Quarterly",
+      "optionC": "Monthly",
+      "optionD": "Annually",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0117(e) requires a monthly reconciliation comparing the trial balance of ledgers, the reconciled bank statement balance and the journal balance as of a cutoff date, with a worksheet kept for each month.",
+      "sourceQuestionId": "RENC-NCPRC-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-008",
+      "category": "rePractice",
+      "question": "A North Carolina sale closes and all trust funds are disbursed. How long must transaction records remain?",
+      "optionA": "One year",
+      "optionB": "Two years",
+      "optionC": "Five years",
+      "optionD": "Three years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0108(a) requires brokers to keep transaction records for three years after all funds held in connection with the transaction are disbursed or the transaction concludes, whichever is later. The records must be available to the Commission without prior notice.",
+      "sourceQuestionId": "RENC-NCPRC-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-009",
+      "category": "rePractice",
+      "question": "A North Carolina broker receives a fully signed purchase contract. The client's copy is due within:",
+      "optionA": "Three days",
+      "optionB": "Five days",
+      "optionC": "Ten days",
+      "optionD": "24 hours",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Rule 58A .0106(a) requires a broker to deliver a copy of any agency agreement, contract, offer, lease or related document to the customer or client within three days of receiving the executed document. G.S. 93A-6(a)(13) also requires prompt delivery of completed offers to buyer and seller.",
+      "sourceQuestionId": "RENC-NCPRC-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-010",
+      "category": "rePractice",
+      "question": "An online North Carolina listing ad shows only a cell number and price, omitting the firm. It:",
+      "optionA": "Is legal if the owner approved it",
+      "optionB": "Violates the blind ad rule",
+      "optionC": "Is legal for a rental property",
+      "optionD": "Is legal if it is the firm's number",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rule 58A .0105(b) bars blind ads: an ad for others must show it is a broker's ad and may not be confined to contact information. Rule 58A .0105(a)(1) also requires the BIC's consent and the name of the firm with which the broker is affiliated.",
+      "sourceQuestionId": "RENC-NCPRC-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-011",
+      "category": "rePractice",
+      "question": "Without buyer authorization, what must a North Carolina listing broker withhold from a competing buyer?",
+      "optionA": "Existence of another offer",
+      "optionB": "Seller's decision date",
+      "optionC": "Competing offer's price",
+      "optionD": "Property's listing price",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0115 bars a broker from disclosing the price or other material terms of a party's offer to a competing party without the offering party's express authority. The rule protects the offer's terms, not the bare fact that another offer exists.",
+      "sourceQuestionId": "RENC-NCPRC-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCPRC-012",
+      "category": "rePractice",
+      "question": "A North Carolina landlord asks a broker to draft a custom lease from scratch. The broker:",
+      "optionA": "May draft it if the landlord agrees",
+      "optionB": "May draft it from a past lease",
+      "optionC": "May draft it if the BIC reviews it",
+      "optionD": "May only complete a preprinted form",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0111(a) bars a broker from drafting leases and other legal instruments, but allows completing preprinted offer, option, sales contract and lease forms when the parties direct it. Drafting is the practice of law, which G.S. 93A-6(a)(11) prohibits.",
+      "sourceQuestionId": "RENC-NCPRC-012"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCSUP-001",
+      "category": "rePractice",
+      "question": "A cooperating firm offers a North Carolina provisional broker direct commission payment. Who may pay him?",
+      "optionA": "His broker-in-charge",
+      "optionB": "Cooperating firm",
+      "optionC": "Any broker in the deal",
+      "optionD": "Seller, if disclosed",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 93A-6(a)(5) bars a provisional broker from accepting compensation from anyone except his broker-in-charge or the licensed broker who employs him, and Rule 58A .0120(b) limits payment to the current BIC or the BIC at the time of the transaction.",
+      "sourceQuestionId": "RENC-NCSUP-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCSUP-002",
+      "category": "rePractice",
+      "question": "Under the brokerage-experience route, what experience is required for North Carolina BIC Eligible status?",
+      "optionA": "One year full-time",
+      "optionB": "Two full-time years in the last five",
+      "optionC": "Five years full-time",
+      "optionD": "Three years and a college degree",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 93A-4.2 and Rule 58A .0110(e) require two years of full-time (or equivalent part-time) brokerage experience within the previous five years and the 12-hour Broker-in-Charge Course. A provisional broker may not be designated broker-in-charge.",
+      "sourceQuestionId": "RENC-NCSUP-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCSUP-003",
+      "category": "rePractice",
+      "question": "A North Carolina broker stops serving as broker-in-charge. Written notice to the Commission is due within:",
+      "optionA": "3 days",
+      "optionB": "5 days",
+      "optionC": "10 days",
+      "optionD": "30 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0110(g)(8) requires a BIC to notify the Commission in writing within 10 days after ceasing to serve as BIC of a particular office. The same 10-day period applies to a provisional broker's change of supervision under Rule 58A .0506(e).",
+      "sourceQuestionId": "RENC-NCSUP-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCSUP-004",
+      "category": "rePractice",
+      "question": "An inactive North Carolina broker refers a buyer to another firm. Regarding payment, the inactive broker:",
+      "optionA": "May take a referral fee if disclosed",
+      "optionB": "May take a fee paid through a BIC",
+      "optionC": "May take a fee paid after closing",
+      "optionD": "May not be paid for the referral",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0504(a) bars an inactive licensee from any activity requiring a license, expressly including referring a prospective seller, buyer, landlord or tenant to another broker for compensation. Disclosure or routing the fee through a BIC does not cure it.",
+      "sourceQuestionId": "RENC-NCSUP-004"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-001",
+      "question": "A seller asks a North Carolina broker to draft a sales-contract clause reserving a life estate. The broker should:",
+      "optionC": "Have the broker-in-charge write it",
+      "explanation": "Drafting legal language is the practice of law, which G.S. 93A-6(a)(11) and Rule 58A .0111 forbid; a broker may only complete preprinted forms and must refer legal questions to an attorney. Having the broker-in-charge draft it is still practicing law.",
+      "sourceQuestionId": "RE-PRAC-001"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-002",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-002",
+      "question": "A North Carolina provisional broker receives earnest money with an offer Friday afternoon. What should the broker do?",
+      "optionC": "Deliver it to the broker at closing",
+      "optionD": "Deliver it promptly to the BIC",
+      "explanation": "Rule 58A .0116(b)(1) requires a provisional broker to deliver all trust money upon receipt to the broker with whom he or she is affiliated, normally the broker-in-charge, who deposits it in the firm's trust account. Holding it or handing it to the seller breaches the duty to account.",
+      "sourceQuestionId": "RE-PRAC-002"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-003",
+      "sourceQuestionId": "RE-PRAC-003"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-004",
+      "sourceQuestionId": "RE-PRAC-004"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-006",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-006",
+      "sourceQuestionId": "RE-PRAC-006"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-007",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-007",
+      "sourceQuestionId": "RE-PRAC-007"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-008",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-008",
+      "sourceQuestionId": "RE-PRAC-008"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-014",
+      "sourceQuestionId": "RE-PRAC-014"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-015",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-015",
+      "sourceQuestionId": "RE-PRAC-015"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-016",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-016",
+      "question": "A broker mails flyers urging sales because a minority family's arrival will lower values. This is:",
+      "sourceQuestionId": "RE-PRAC-016"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-019",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-019",
+      "sourceQuestionId": "RE-PRAC-019"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-020",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-020",
+      "sourceQuestionId": "RE-PRAC-020"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-021",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-021",
+      "question": "A provisional broker knowingly inflates MLS square footage. Which doctrine also makes the North Carolina firm liable?",
+      "explanation": "Vicarious liability makes a firm answerable for the acts of its brokers within the scope of their work, and Rule 58A .0506(d) makes the broker-in-charge responsible for supervising provisional brokers. Caveat emptor does not excuse a broker's misrepresentation.",
+      "sourceQuestionId": "RE-PRAC-021"
+    }
+  },
+  {
+    "nationalId": "RE-PRAC-023",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-PRAC-023",
+      "sourceQuestionId": "RE-PRAC-023"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-001",
+      "sourceQuestionId": "RE-DISC-001"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-002",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-002",
+      "sourceQuestionId": "RE-DISC-002"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-003",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-003",
+      "sourceQuestionId": "RE-DISC-003"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-004",
+      "sourceQuestionId": "RE-DISC-004"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-007",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-007",
+      "sourceQuestionId": "RE-DISC-007"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-009",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-009",
+      "sourceQuestionId": "RE-DISC-009"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-011",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-011",
+      "sourceQuestionId": "RE-DISC-011"
+    }
+  },
+  {
+    "nationalId": "RE-DISC-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-DISC-014",
+      "sourceQuestionId": "RE-DISC-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-001",
+      "category": "reDisclosures",
+      "question": "A North Carolina seller accepts an offer without ever delivering the property disclosure. Unless settlement or occupancy occurs first, cancellation ends on the:",
+      "optionA": "Third calendar day after the contract",
+      "optionB": "Fifth calendar day after receipt",
+      "optionC": "Tenth calendar day after the contract",
+      "optionD": "Last day before closing",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 47E-5(b) lets the buyer cancel when the statement was not delivered by the time of the offer, but the right ends at the earliest of the third calendar day after receipt, the third calendar day after the contract was made, or settlement or occupancy. With no statement ever delivered, the third day after the contract is the limit; a late delivery cannot extend it.",
+      "sourceQuestionId": "RENC-NCOTH-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-002",
+      "category": "reDisclosures",
+      "question": "Which North Carolina transfer requires mineral-rights disclosure but is exempt from the Residential Property Disclosure Statement?",
+      "optionA": "Trustee's foreclosure sale",
+      "optionB": "First sale of never-occupied home",
+      "optionC": "Owner's sale without a broker",
+      "optionD": "Sale of tenant-occupied duplex",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "G.S. 47E-2(b)(1) exempts the first sale of a dwelling never inhabited from G.S. 47E-4 but not from the mineral and oil and gas disclosure in G.S. 47E-4.1. Foreclosure sales are exempt from the whole Chapter under G.S. 47E-2(a), and owner sales of one to four units are covered.",
+      "sourceQuestionId": "RENC-NCOTH-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-003",
+      "category": "reDisclosures",
+      "question": "A North Carolina seller marks No Representation throughout the disclosure. The broker's duty to disclose known material facts:",
+      "optionA": "Ends, since the seller made that choice",
+      "optionB": "Shifts entirely to the buyer's agent",
+      "optionC": "Is unaffected by the seller's choice",
+      "optionD": "Applies only to environmental items",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Rule 58A .0114(c) makes a broker's duty to disclose material facts the broker knows or reasonably should know separate from the owner's, and the owner's statement does not remove it. G.S. 93A-6(a)(1) also bars willful or negligent omission of a material fact.",
+      "sourceQuestionId": "RENC-NCOTH-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-004",
+      "category": "reDisclosures",
+      "question": "On North Carolina's mineral-rights disclosure, No Representation is allowed only for:",
+      "optionA": "Every question",
+      "optionB": "Seller's intent to sever rights",
+      "optionC": "Seller's prior severance of rights",
+      "optionD": "Prior owner's severance of rights",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "G.S. 47E-4.1(b) lets the owner make no representation only as to a previous owner's severance of mineral rights or of oil and gas rights. The seller must answer yes or no about her own past or intended severance.",
+      "sourceQuestionId": "RENC-NCOTH-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCOTH-005",
+      "category": "reDisclosures",
+      "question": "A North Carolina listing broker learns an occupant died there naturally. This fact:",
+      "optionA": "Is not deemed a material fact",
+      "optionB": "Must be disclosed in writing",
+      "optionC": "Must be on the disclosure form",
+      "optionD": "Must be disclosed to every buyer",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 39-50 provides that a prior occupant's death or serious illness while occupying the property is not a material fact, though no seller may knowingly make a false statement about it. A broker asked directly still may not misrepresent it.",
+      "sourceQuestionId": "RENC-NCOTH-005"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-FIN-001",
+      "question": "Under a deed of trust, who holds title for the lender and may conduct a power-of-sale foreclosure?",
+      "explanation": "The trustee holds title on behalf of the lender (beneficiary) and has the power of sale; the borrower is the trustor. In North Carolina a power of sale foreclosure first requires a hearing before the clerk of superior court under G.S. 45-21.16.",
+      "sourceQuestionId": "RE-FIN-001"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-FIN-004",
+      "sourceQuestionId": "RE-FIN-004"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-008",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-FIN-008",
+      "sourceQuestionId": "RE-FIN-008"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-010",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-FIN-010",
+      "sourceQuestionId": "RE-FIN-010"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-012",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-FIN-012",
+      "sourceQuestionId": "RE-FIN-012"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-013",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-FIN-013",
+      "question": "A title company offers a broker $200 per buyer referral. Under RESPA, accepting is:",
+      "optionA": "Legal if paid through the broker's firm",
+      "explanation": "RESPA Section 8 bans fees, kickbacks or anything of value for referring settlement service business, and Rule 58A .0109(i) bars North Carolina brokers from accepting any fee RESPA prohibits. Disclosure does not make a referral fee legal.",
+      "sourceQuestionId": "RE-FIN-013"
+    }
+  },
+  {
+    "nationalId": "RE-FIN-014",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-FIN-014",
+      "sourceQuestionId": "RE-FIN-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCCON-003",
+      "category": "reFinancing",
+      "question": "A North Carolina closing attorney prepares the settlement statement. The listing broker must:",
+      "optionA": "Disregard it as the attorney's duty",
+      "optionB": "Prepare a separate statement",
+      "optionC": "Review it and report errors",
+      "optionD": "Sign as settlement agent",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "G.S. 93A-6(a)(14) requires a broker to deliver a detailed and accurate closing statement to the client, but lets the broker rely on one prepared by an attorney or settlement agent if the broker reviews it for accuracy and notifies all parties of any errors.",
+      "sourceQuestionId": "RENC-NCCON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCCON-004",
+      "category": "reFinancing",
+      "question": "When may a North Carolina listing firm first transfer trust-held earnest money to the closing attorney?",
+      "optionA": "The day the contract is signed",
+      "optionB": "The end of due diligence",
+      "optionC": "30 days before settlement",
+      "optionD": "10 days before settlement",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Rule 58A .0116(e) allows a broker to transfer earnest money to the closing attorney or settlement agent no more than 10 days before the anticipated settlement date. Any other disbursement before settlement needs the written consent of the parties.",
+      "sourceQuestionId": "RENC-NCCON-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REALESTATE",
+      "state": "NC",
+      "questionId": "RENC-NCTAX-001",
+      "category": "reFinancing",
+      "question": "A North Carolina home sells for $312,000. Who pays the deed excise tax, and how much?",
+      "optionA": "Seller (grantor), $624",
+      "optionB": "Buyer (grantee), $624",
+      "optionC": "Seller (grantor), $312",
+      "optionD": "Buyer (grantee), $1,248",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "G.S. 105-228.30(a) levies $1 per $500 of consideration, paid by the transferor before the deed is recorded: $312,000 / 500 = 624 units x $1 = $624. The $312 answer wrongly uses $1 per $1,000.",
+      "sourceQuestionId": "RENC-NCTAX-001"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-001",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-MATH-001",
+      "sourceQuestionId": "RE-MATH-001"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-004",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-MATH-004",
+      "sourceQuestionId": "RE-MATH-004"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-009",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-MATH-009",
+      "sourceQuestionId": "RE-MATH-009"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-010",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-MATH-010",
+      "sourceQuestionId": "RE-MATH-010"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-011",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-MATH-011",
+      "sourceQuestionId": "RE-MATH-011"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-012",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-MATH-012",
+      "sourceQuestionId": "RE-MATH-012"
+    }
+  },
+  {
+    "nationalId": "RE-MATH-019",
+    "overrides": {
+      "state": "NC",
+      "questionId": "RENC-MATH-019",
+      "sourceQuestionId": "RE-MATH-019"
+    }
+  }
+]

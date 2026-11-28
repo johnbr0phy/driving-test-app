@@ -1,20 +1,22 @@
 {
-  "commit": "bd53c18069da215af861b3aba35a1722e59c1301",
-  "tree": "098342912083aa36ab7348f9b0fe18896478c709",
+  "commit": "29c3eb72eb22e9fe3a35d3e7da5d8a5e49c3b94e",
+  "tree": "6e6556128ac6431dd42deb6d606a2ada5f9862ae",
   "exams": [
     {
-      "id": "nocarb",
-      "engine": "v1",
-      "pools": {
-        "nocarbSpeed": 40,
-        "nocarbRoadUsers": 20,
-        "nocarbDuties": 28,
-        "nocarbVehicle": 28,
-        "nocarbRules": 24,
-        "nocarbSigns": 24,
-        "nocarbPriority": 36
-      },
-      "lang": "nb"
+      "id": "ukcabseru",
+      "engine": "v2",
+      "plan": {
+        "1": {
+          "cabSeru": {
+            "1": 36
+          }
+        },
+        "2": {
+          "cabSeru": {
+            "1": 36
+          }
+        }
+      }
     }
   ]
 }

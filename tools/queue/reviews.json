@@ -2044,6 +2044,14 @@
         "findings": 27,
         "note": "All 200 current stems, options and keys match their latest independent blind packets. Initial 200/200; revised subsets 15/15, 17/17, 1/1 and 3/3. Twenty-seven distinct items changed. Separate options-only reviews consolidated on latest wording scored 161/200 (80.5%); fresh contextual review rejected 33 remaining tags as knowledge-dependent, zero confirmed cues remain. Every confirmed fault was rewritten and independently rechecked. Bank SHA256 d492096f388ec25ed9071f3173e64cf505ed03386fe244a6ec908de8f56a26e3."
       }
+    ],
+    "sgpgi": [
+      {
+        "date": "2026-11-28",
+        "kind": "blind review at build",
+        "findings": 80,
+        "note": "All200 current questions match fresh keyless blind packets:200/200 agreement.80 distinct questions revised from first full draft; source changes rebuilt and re-reviewed. Separate options-only packets consolidated by exact current wording score162/200 (81%), K95/101 S5/9 G62/90. Fresh independent contextual reader rejected all five remaining S hits as subject knowledge; one additional distractor finding was revised and rechecked. Zero confirmed cues remain. This is content-bound consolidation, not a single final200-item session. See tools/practice/sgpgi/review.md. Bank SHA256 e60c10cc4eb032ef7c2644a00f667ecfeab7fc901292d01fd138955798986f25."
+      }
     ]
   },
   "pendingReviews": {

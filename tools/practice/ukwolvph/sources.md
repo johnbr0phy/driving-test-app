@@ -23,4 +23,4 @@ Exclude fees, fines, booking trivia, sample questions, hackney-only local naviga
 
 ## Pilot and review status
 
-`spec.json` records the editorial blueprint. `pilot-rows.json` contains a 12-item cross-domain pilot, with exact per-item references in `pilot-fact-map.json`. The pilot passes the schema and house-style validator. Independent keyless and options-only review are pending. No bank is claimed reviewed at this checkpoint.
+`spec.json` records the editorial blueprint. `pilot-rows.json` contains a 12-item cross-domain pilot, with exact per-item references in `pilot-fact-map.json`. The pilot passes the schema and house-style validator. Independent shuffled keyless review scored 12/12; revised items received fresh 3/3 and 1/1 verification. Fresh options-only review scored 8/12 (67%). One numeric-precision surface tag was rejected by an independent contextual review because all intervals were plausible and policy knowledge remained necessary. The pilot passes; the complete bank is not yet reviewed.

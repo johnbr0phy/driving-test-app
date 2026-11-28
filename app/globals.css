@@ -15586,3 +15586,31 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 161 12% 65%;
     --brand-darker: 161 14% 78%;
   }
+
+/* Wolverhampton private hire */
+[data-theme="ukwolvph"] {
+  --brand: 3 87% 48%;
+  --brand-foreground: 0 0% 100%;
+  --brand-hover: 3 87% 40%;
+  --brand-dark: 3 87% 32%;
+  --brand-darker: 3 87% 24%;
+  --brand-muted: 3 60% 65%;
+  --brand-light: 3 40% 96%;
+  --brand-light-hover: 3 40% 91%;
+  --brand-border: 3 40% 78%;
+  --brand-border-light: 3 40% 88%;
+  --brand-gradient-from: 3 40% 96%;
+  --brand-gradient-to: 3 40% 98%;
+}
+
+  .dark [data-theme="ukwolvph"] {
+    --brand: 3 87% 48.4%;
+    --brand-hover: 3 87% 40.4%;
+    --brand-light: 3 40% 13%;
+    --brand-gradient-to: 3 40% 11%;
+    --brand-border-light: 3 35% 24%;
+    --brand-border: 3 40% 34%;
+    --brand-muted: 3 45% 45%;
+    --brand-dark: 3 87% 65%;
+    --brand-darker: 3 87% 78%;
+  }

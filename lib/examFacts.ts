@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukwolvph: {
+    answer: "The City of Wolverhampton private hire driver assessment has 28 multiple-choice questions in English and a 75% overall threshold, equivalent to 21 correct. Eight are key questions: three safeguarding, two plying for hire, two disability awareness and one GDPR. A 2021 council newsletter also required all key answers to be correct; the current format page does not explicitly restate that requirement.",
+    rows: [
+      { label: "Real assessment", value: "28 multiple-choice questions" },
+      { label: "Overall threshold", value: "21 correct of 28 (75%)" },
+      { label: "Key questions", value: "8 across four specified topics" },
+      { label: "Language", value: "English; separate spoken assessment" },
+      { label: "Practice format", value: "4 tests of 50; 38 correct practice target" },
+      { label: "Practice coverage", value: "Editorial weights; no all-key automatic fail" },
+    ],
+    basedOn: "the council's training topics, its licensing policy dated 12 June 2026 and official law and road guidance; checked 28 November 2026",
+    source: { name: "City of Wolverhampton Council: driver training and assessment", url: "https://www.wolverhampton.gov.uk/licences/taxi-licences/taxi-knowledge-and-practical-test" },
+    tigertest: "Tigertest offers 200 original questions in four topic sets and four 50-question study tests. This does not reproduce the real assessment, spoken English assessment/interview or in-person course.",
+  },
   nocarb: {
     answer: "Statens vegvesen administers Norway's Category B theory test for passenger cars and vans. Candidates have 90 minutes to answer 45 questions and need 38 correct to pass.",
     rows: [

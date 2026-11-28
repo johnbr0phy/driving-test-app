@@ -1,6 +1,15 @@
 {
   "_": "Second-reviewer checks of whole banks: a reviewer that did not write the questions answered every one without the key and its findings were fixed. One entry per check. /build-tests adds an entry for each test it ships. Read by scripts/test-progress.ts. Tests built before 2026-11-14 are not listed: their reviews were not recorded per test.",
   "reviews": {
+    "ukcabseru": [
+      {
+        "date": "2026-11-28",
+        "kind": "blind review at build",
+        "pr": 1084,
+        "findings": 33,
+        "note": "Independent reviewers answered every final item correctly: 102 single-answer or gap-fill items and 18 choose-two items. An independent options-only read and a second assessment of possible giveaways led to revisions. In total, 33 distinct items changed, with fresh keyless and options-only reads of each revision (33, 19, 3 and 1). On the final wording, options-only selections were correct on 68 of 102 single-key items and 11 of 18 complete pairs. No confirmed wording cues remained."
+      }
+    ],
     "nocarb": [
       {
         "date": "2026-11-28",

@@ -625,7 +625,7 @@
     "domain": "cabFares",
     "difficulty": 2,
     "format": "cloze",
-    "stem": "Five people plan to share a taxi, four board and one leaves at the first stop. For an unlisted destination, use the conversion table for [[1]].",
+    "stem": "In a fixed-fare sharing scheme, five plan to travel, four board and one leaves at the first stop. For an unlisted destination, use the conversion table for [[1]].",
     "blanks": [
       [
         "three people",
@@ -1159,18 +1159,18 @@
     "domain": "cabCare",
     "difficulty": 3,
     "format": "single",
-    "passage": "TfL finds that complaints about one driver show a pattern of poor behaviour. Every opportunity to improve the driver's conduct has been tried. Further complaints describe the same behaviour.",
-    "stem": "Which two outcomes does TfL name for the taxi driver's licence in this case?",
+    "passage": "A visitor asks to go from the station to a hotel and gives no route preference. Mill Lane runs straight between the two, taking 15 minutes. Fern Road is a quieter detour. Grove Road loops west and saves two minutes. Bridge Lane goes round the park and has fewer junctions. Traffic is flowing normally.",
+    "stem": "Which route should the driver normally take under TfL's customer service guidance?",
     "options": [
-      "Adding conditions or suspending it",
-      "Suspending it or revoking it",
-      "Shortening its term or adding conditions",
-      "Revoking it or shortening its term"
+      "Fern Road",
+      "Mill Lane",
+      "Grove Road",
+      "Bridge Lane"
     ],
     "correct": [
       1
     ],
-    "explanation": "After all other opportunities to improve the behaviour have been tried, TfL may consider suspending or revoking the taxi driver's licence."
+    "explanation": "A passenger can expect the most direct route, which is Mill Lane. A quicker detour is a different choice to discuss with the passenger."
   },
   {
     "id": "CABSERU-T2-022",
@@ -1441,7 +1441,7 @@
     "domain": "cabRanks",
     "difficulty": 2,
     "format": "cloze",
-    "stem": "A driver accepts a Heathrow short-journey ticket at 14:10 and drops off at 14:30. Direct return to the terminal rank is allowed until [[1]].",
+    "stem": "A Heathrow driver gets a short-journey ticket, accepts the fare at 14:10 and drops off at 14:30. Direct return to the rank is allowed until [[1]].",
     "blanks": [
       [
         "15:30",

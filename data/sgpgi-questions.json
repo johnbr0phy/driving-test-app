@@ -116,14 +116,14 @@
     "state": "ALL",
     "questionId": "SGPGI-MOT-009",
     "category": "pgiMotor",
-    "question": "In GIA's explanation, repair-cost inflation can raise a claim-free motorist's premium through which mechanism?",
-    "optionA": "Higher costs in the insured pool",
-    "optionB": "Higher declared vehicle value",
-    "optionC": "Lower earned no-claim percentage",
-    "optionD": "Higher policy administration loading",
+    "question": "Which insurer cost directly reflects repair inflation in GIA's explanation of premium rises for claim-free motorists?",
+    "optionA": "Claim settlement costs",
+    "optionB": "Policy acquisition costs",
+    "optionC": "Claims administration costs",
+    "optionD": "Reinsurance purchase costs",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "GIA links repair-cost inflation to higher claims costs across the insurance pool. Administration expenses are a different pricing component, and repair inflation does not itself reduce the earned NCD."
+    "explanation": "GIA explains that repair labour and material inflation increases claims costs shared across the insurance pool. The direct expense is settling the damage claim, rather than administering it or obtaining reinsurance."
   },
   {
     "type": "SGPGI",
@@ -2258,14 +2258,14 @@
     "state": "ALL",
     "questionId": "SGPGI-HEA-014",
     "category": "pgiHealth",
-    "question": "A policyholder adds disclosed critical-illness cover under updated definitions. Which wording governs a later claim?",
-    "optionA": "Original: current; top-up: current",
-    "optionB": "Original: old; top-up: current",
-    "optionC": "Original: old; top-up: old",
-    "optionD": "Original: current; top-up: old",
+    "question": "Under LIA's CI top-up illustration, which wording governs the $100,000 and $50,000 portions?",
+    "optionA": "$100,000: updated; $50,000: updated",
+    "optionB": "$100,000: earlier; $50,000: updated",
+    "optionC": "$100,000: earlier; $50,000: earlier",
+    "optionD": "$100,000: updated; $50,000: earlier",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "LIA permits disclosed use of current definitions for the added sum while the existing sum retains its contractual definitions. The top-up does not automatically move the entire benefit to either the latest or the more favourable wording."
+    "explanation": "LIA's illustration keeps the original $100,000 under its earlier Version 2019 definitions and assesses the disclosed $50,000 top-up under Version 2024. The relevant versions are those applied to each portion, not whichever definitions are newest when a claim arrives."
   },
   {
     "type": "SGPGI",

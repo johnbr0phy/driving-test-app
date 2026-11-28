@@ -1,0 +1,7 @@
+# CMFAS Module 8, Collective Investment Schemes
+
+The Singapore College of Insurance standalone M8 assessment has 50 multiple-choice questions, lasts one hour and requires 70% (35 correct). SCI lists eight chapters, with no published chapter weights. Tigertest uses the v1 engine and four practice tests of 50 questions each. The 200 original items cover investment assets (32), financial markets (24), risk and return (24), time value (24), investment considerations (24), unit trusts (36) and fund products (36). Investment assets I and II share a category. Each practice form follows an 8/6/6/6/6/9/9 split.
+
+The four training sets cover investment assets and markets (56 items), risk, return and time value (48), investment planning and unit trusts (60), and fund products (36). Together with the four tests they provide eight dashboard steps. The exam id is `sgm8`, the state code is `SGM8`, the question prefix is `SGM8-` and the four test and training ids are 55101 to 55104. The Singapore licensing exams group links to `/cmfas-m8-practice-test` and the dashboard is `/cmfas-m8/dashboard`. The theme uses a teal palette and the Series 7 finance tiger shared with RES5 and M9A. Standard professional-exam Premium access applies.
+
+Rebuild `data/sgm8-questions.json` with `python3 -I tools/practice/build_bank.py sgm8`. The [source ledger](../../tools/practice/sgm8/sources.md) records the SCI outline, current rules and official sources for the questions.

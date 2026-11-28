@@ -4979,6 +4979,20 @@
     --brand-gradient-to: 173 55% 96%;
   }
 
+  /* Singapore CMFAS Module 8 */
+  [data-theme="sgm8"] {
+    --brand: 173 48% 30%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 173 48% 96%;
+    --brand-hover: 173 48% 25%;
+    --brand-dark: 173 48% 23%;
+    --brand-darker: 173 50% 17%;
+    --brand-muted: 173 25% 70%;
+    --brand-border: 173 25% 80%;
+    --brand-border-light: 173 22% 89%;
+    --brand-gradient-to: 178 48% 96%;
+  }
+
   /* Singapore taxi and private hire vocational licence (TDVL / PDVL) theme */
   [data-theme="sgvl"] {
     --brand: 290 55% 22%;
@@ -12488,6 +12502,19 @@
     --brand-muted: 168 25% 45%;
     --brand-dark: 168 55% 65%;
     --brand-darker: 168 50% 78%;
+  }
+
+  /* Singapore CMFAS Module 8 */
+  .dark [data-theme="sgm8"] {
+    --brand: 173 48% 33.1%;
+    --brand-hover: 173 48% 25.1%;
+    --brand-light: 173 45% 13%;
+    --brand-gradient-to: 178 40% 11%;
+    --brand-border-light: 173 22% 24%;
+    --brand-border: 173 25% 34%;
+    --brand-muted: 173 25% 45%;
+    --brand-dark: 173 48% 65%;
+    --brand-darker: 173 50% 78%;
   }
 
   .dark [data-theme="sgvl"] {

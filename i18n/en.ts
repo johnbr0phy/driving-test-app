@@ -3436,6 +3436,14 @@ export const en = {
     sgm9Service: "Underwriting, Policy Services & Claims",
     sgm9Law: "Insurance Contract & Law of Agency",
     sgm9TaxNom: "Income Tax & Nominations",
+    // Singapore CMFAS M8
+    sgm8Assets: "Investment assets",
+    sgm8Markets: "Financial markets",
+    sgm8Risk: "Risk and return",
+    sgm8Time: "Time value of money",
+    sgm8Planning: "Investment considerations",
+    sgm8Trusts: "Unit trusts",
+    sgm8Products: "Fund products",
     // sgm9a
     sgm9aIntro: "Introduction to Structured Products",
     sgm9aRisk: "Risk Considerations of Structured Products",

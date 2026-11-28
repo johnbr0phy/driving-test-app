@@ -15,7 +15,7 @@ export const NCCPTCPT: ExamV2Config = {
   fullName: "NCCPT Certified Personal Trainer certification exam",
   tagline: "Six domain drills and two representative 100-question practice tests.",
   icon: "activity",
-  theme: { brand: "308 45% 22%", brandDark: "308 45% 16%", brandLight: "308 45% 96%" },
+  theme: { brand: "71 10% 30%", brandDark: "71 10% 23%", brandLight: "71 10% 96%" },
   breakSeconds: 0,
   sections: [{
     key: "cpt", name: "Certified Personal Trainer", shortName: "CPT",

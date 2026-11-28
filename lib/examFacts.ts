@@ -8928,6 +8928,20 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "Pearson Florida 121003 and candidate handbook, checked November 28, 2026",
     source: { name: "Pearson Florida insurance content outlines", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf" },
   },
+  mtlptv: {
+    answer: "Malta LPTV driver knowledge covers the subjects in S.L. 65.33 Third Schedule, including vehicle operation, safety, legislation, destinations and passenger service. Regulation 40 and the Third Schedule require a written or oral examination. Current official sources do not establish a fixed question count, duration or numeric pass mark. Tigertest provides 200 original questions in four 50-question practice blocks and four topic sets. The 70% study target and topic weights are editorial, not official assessment rules.",
+    rows: [
+      { label: "Assessment", value: "Written or oral examination under S.L. 65.33" },
+      { label: "Official format", value: "Question count, duration and numeric pass mark unconfirmed" },
+      { label: "Practice", value: "200 original questions; four 50-question tests; four topic sets" },
+      { label: "Study target", value: "70% (35 of 50), an editorial practice target" },
+      { label: "Edition", value: "Current law including the amendments effective July 29, 2026" },
+      { label: "Language", value: "English practice; provider examination-language choices unconfirmed" },
+      { label: "Scope", value: "Knowledge practice; oral assessment, practical driving, live navigation, language fluency and hands-on CPR or wheelchair training are not modelled" },
+    ],
+    basedOn: "S.L. 65.33 regulation 40 and Third Schedule, checked November 28, 2026",
+    source: { name: "Current Light Passenger Transport Services Regulations", url: "https://legislation.mt/eli/sl/65.33/eng" },
+  },
   txlifeonly: {
     answer: "The Texas Life Agent exam covers life policies, annuities, underwriting and Texas insurance law. The English exam allows 120 minutes for 80 scored questions and 10 unscored questions.",
     rows: [

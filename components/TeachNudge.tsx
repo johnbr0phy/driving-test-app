@@ -113,7 +113,7 @@ const TEACHER_LED = new Set([
   // Belgium: toelatingsexamen preparation courses, insurer and bank academies
   "betoelating", "befsmavz",
   // Malta: approved taxi training providers and private guard course providers
-  "mttaxi", "mtguard",
+  "mtlptv", "mttaxi", "mtguard",
   // Healthcare programs
   "cdm", "cst", "crcst", "htl", "cna", "ptcb", "phleb", "ccma", "cet", "danb", "danbrhs", "danbice", "cpr", "nclex", "nclexpn", "emr", "emt", "aemt", "paramedic", "teas", "hesi", "vtne",
   "ukfaw", "ukcare",

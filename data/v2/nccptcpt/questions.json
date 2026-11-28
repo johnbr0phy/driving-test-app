@@ -533,17 +533,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Following an initial training stress, adaptation improves performance. Which general adaptation syndrome stage describes this improvement?",
+    "stem": "After initial fatigue, performance rises above its previous baseline. Which part of the general adaptation syndrome model applies?",
     "options": [
-      "Resistance or adaptation stage",
-      "Initial alarm reaction stage",
-      "Final exhaustion stage",
-      "Pretraining familiarization stage"
+      "Resistance phase",
+      "Alarm phase",
+      "Exhaustion phase",
+      "Resting homeostasis"
     ],
     "correct": [
       0
     ],
-    "explanation": "The resistance stage describes adaptation to the stress. The alarm stage is the initial response and can include fatigue rather than improved performance."
+    "explanation": "The resistance phase represents improved capacity above the previous baseline. Homeostasis is the baseline state, while alarm and exhaustion involve reduced performance."
   },
   {
     "id": "NCCPT-T1-027",
@@ -556,15 +556,15 @@
     "format": "single",
     "stem": "When spotting a dumbbell incline press, where should assistance be applied to follow the weights' path?",
     "options": [
-      "Under the elbows",
-      "Behind the shoulders",
+      "Under the elbow joints",
+      "At the dumbbell outer plates",
       "Near the lifter's wrists",
-      "Against the upper chest"
+      "Midway along the upper arms"
     ],
     "correct": [
       2
     ],
-    "explanation": "The illustrated dumbbell incline-press spot places assistance near the wrists. Supporting the elbows does not provide the same control of the dumbbells themselves."
+    "explanation": "NSCA places assistance near the wrists so the spotter can follow the dumbbells. Supporting the elbows does not give the same direct control near the weights."
   },
   {
     "id": "NCCPT-T1-028",
@@ -659,17 +659,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "For the basic resistance-exercise breathing pattern, when should the client exhale during the lifting effort?",
+    "stem": "For the basic resistance-exercise breathing pattern, when should the client exhale during a complete repetition?",
     "options": [
-      "After completing the set",
-      "During easy lowering",
-      "Before movement begins",
+      "During initial lowering",
+      "At the lowest reversal point",
+      "Before initiating the repetition",
       "Through the sticking point"
     ],
     "correct": [
       3
     ],
-    "explanation": "The NSCA manual's basic pattern calls for exhaling through the sticking point and inhaling during the less strenuous phase. This item concerns that general pattern, not a maximal-lift bracing protocol."
+    "explanation": "The basic NSCA pattern calls for exhaling through the sticking point and inhaling during the less strenuous phase. Exhaling during initial lowering reverses that pattern for a typical repetition."
   },
   {
     "id": "NCCPT-T1-033",
@@ -1042,12 +1042,12 @@
       "Add them as moderate minutes",
       "Convert them to vigorous minutes",
       "Track them separately from cardio",
-      "Subtract them from walking time"
+      "Count them if done after cardio"
     ],
     "correct": [
       2
     ],
-    "explanation": "Flexibility work can improve range of motion but does not itself satisfy aerobic activity guidance. Its duration should not be converted into moderate aerobic minutes."
+    "explanation": "Flexibility work can improve range of motion but does not itself satisfy aerobic activity guidance. Performing stretches immediately after walking does not make their duration aerobic activity."
   },
   {
     "id": "NCCPT-T1-051",
@@ -1291,15 +1291,15 @@
     "format": "single",
     "stem": "Which result qualifies as a measured one-repetition maximum for a particular resistance exercise?",
     "options": [
-      "Heaviest attempt with assistance",
+      "Heaviest spotter-assisted single",
       "Heaviest single with correct form",
-      "Average load across three sets",
-      "Last load before a warm-up set"
+      "Heaviest partial-range single",
+      "Load predicted from six repetitions"
     ],
     "correct": [
       1
     ],
-    "explanation": "A measured 1RM is the greatest load lifted once with correct technique. A spotter-assisted attempt does not show that the client independently lifted that load."
+    "explanation": "A measured 1RM is the greatest load lifted once with correct technique. A multiple-repetition result can estimate 1RM, but it does not directly measure that single-repetition maximum."
   },
   {
     "id": "NCCPT-T1-063",
@@ -1331,17 +1331,17 @@
     "skill": "Intake and Ongoing Evaluation",
     "difficulty": 2,
     "format": "single",
-    "stem": "During a repeated five-repetition bench-press assessment, which result most directly demonstrates increased lifting strength?",
+    "stem": "Which muscle group's flexibility does the NSCA sit-and-reach assessment specifically measure?",
     "options": [
-      "Shorter rest, same load",
-      "Higher load, same technique",
-      "Faster repetitions, same load",
-      "More sets, same load"
+      "Hip flexors",
+      "Hamstrings",
+      "Hip adductors",
+      "Quadriceps"
     ],
     "correct": [
       1
     ],
-    "explanation": "ISSA recommends assessing individual exercises for a strength goal and using consistent assessment methods. With repetition count and technique held constant, lifting a heavier load demonstrates increased strength; completing more sets at the old load instead shows greater repeated-work capacity."
+    "explanation": "NSCA identifies hamstring flexibility as the measured quality. Although the participant bends forward at the hips, the score is not a separate measure of hip-flexor flexibility."
   },
   {
     "id": "NCCPT-T1-065",
@@ -1478,17 +1478,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client struggles to maintain a prescribed movement tempo. Which coaching aid most directly supplies timing?",
+    "stem": "Which aid provides a recurring cadence for a client practicing a prescribed lifting tempo?",
     "options": [
-      "Full-length side mirror",
+      "Elapsed-time stopwatch display",
       "Audible timing metronome",
-      "Colored bar marker",
-      "Marked foot-position line"
+      "End-of-set interval alarm",
+      "Timestamped video replay"
     ],
     "correct": [
       1
     ],
-    "explanation": "A metronome provides recurring auditory timing cues. A mirror can help monitor movement visually but does not itself establish the intended rhythm."
+    "explanation": "A metronome supplies repeated cues that establish the intended cadence. An end-of-set alarm marks the end of a duration rather than the rhythm of successive repetitions."
   },
   {
     "id": "NCCPT-T1-072",
@@ -1586,14 +1586,14 @@
     "stem": "A resistance machine uses a shaped cam rather than a simple circular pulley. What is its purpose?",
     "options": [
       "Maintain a fixed movement speed",
-      "Align every user's joints",
+      "Remove the eccentric loading phase",
       "Vary resistance through the range",
       "Equalize resistance at every angle"
     ],
     "correct": [
       2
     ],
-    "explanation": "The cam changes the resistance characteristics as the machine moves through its range. Controlling speed is an isokinetic feature, not the defining purpose of a shaped cam."
+    "explanation": "A shaped cam changes resistance characteristics as the machine moves through its range. Constant movement speed is an isokinetic feature, not the defining purpose of a cam."
   },
   {
     "id": "NCCPT-T1-077",
@@ -1877,17 +1877,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Why might a chest-supported row be easier to learn than an unsupported row?",
+    "stem": "With load and arm path unchanged, chest support during rowing most directly reduces which demand?",
     "options": [
-      "Lower postural stability demand",
-      "Greater overhead shoulder range",
-      "Shorter required elbow extension",
-      "Smaller need for pulling muscles"
+      "Isometric work to hold the torso",
+      "Concentric work to flex the elbows",
+      "Eccentric work to control arm return",
+      "Grip force to hold the handles"
     ],
     "correct": [
       0
     ],
-    "explanation": "External support reduces the postural control demands while preserving the horizontal pulling task. It does not remove the need for the muscles producing the pull."
+    "explanation": "External support reduces the effort needed to maintain the torso position. The elbows still flex during the pull, so support does not remove that concentric task."
   },
   {
     "id": "NCCPT-T1-091",
@@ -1982,17 +1982,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Restricted shoulder motion makes high shelves difficult to reach. Which flexibility emphasis best matches this task?",
+    "stem": "Reaching forward to a high shelf is restricted. Which shoulder motion should flexibility work emphasize?",
     "options": [
-      "Internal rotation near the waist",
-      "Arm elevation through the needed range",
-      "Extension with hands behind the hips",
-      "Adduction across the front of the chest"
+      "Shoulder extension",
+      "Shoulder flexion",
+      "Medial shoulder rotation",
+      "Lateral shoulder rotation"
     ],
     "correct": [
       1
     ],
-    "explanation": "Flexibility requirements depend on the joint and task. Reaching a high shelf needs arm elevation; practicing rotation near the waist does not directly address that range."
+    "explanation": "Forward arm elevation uses shoulder flexion. Extension carries the arm posteriorly, so it does not directly address the forward reach described."
   },
   {
     "id": "NCCPT-T1-096",
@@ -2003,17 +2003,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "While holding a flexibility stretch, which sensation represents the intended general intensity rather than excessive discomfort?",
+    "stem": "What stretch intensity does AOSSM generally recommend when holding a flexibility exercise?",
     "options": [
-      "Sharp pain at the joint",
-      "Tingling along the limb",
-      "Increasing localized numbness",
-      "Mild tension or discomfort"
+      "No sensation of stretching",
+      "Strong muscular discomfort",
+      "Maximum tolerable stretch",
+      "Mild muscular discomfort"
     ],
     "correct": [
       3
     ],
-    "explanation": "The AOSSM guidance describes stretching to mild discomfort rather than pain. Sharp joint pain is not a target intensity or evidence that the stretch is more effective."
+    "explanation": "AOSSM recommends mild discomfort as the general stretching intensity. The recommendation does not require strong discomfort or the maximum stretch a client can tolerate."
   },
   {
     "id": "NCCPT-T1-097",
@@ -2486,17 +2486,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "In a three-spotter back squat, where should side spotters hold their hands ready?",
+    "stem": "Where are a back-squat side spotter's hands held before assistance is required?",
     "options": [
-      "Against the lifter's upper arms",
-      "Cupped near each barbell end",
-      "Resting on the safety rails",
-      "Above the lifter's hands"
+      "Closed around the bar sleeves",
+      "Cupped near the barbell ends",
+      "Pressed against outer plate faces",
+      "Hooked over the upper plate rims"
     ],
     "correct": [
       1
     ],
-    "explanation": "NSCA places side spotters at the bar ends with their hands cupped nearby. The main rear spotter, rather than the side spotters, positions the arms near the lifter's torso."
+    "explanation": "NSCA places the side spotters with hands cupped near the bar ends, ready to assist. They do not maintain a closed grip on the sleeves throughout an unassisted repetition."
   },
   {
     "id": "NCCPT-T2-020",
@@ -2845,7 +2845,7 @@
     "format": "single",
     "stem": "During a forward lunge, how should the front knee align relative to the foot?",
     "options": [
-      "Knee forward with toes turned out",
+      "Knee points inward of turned-out toes",
       "Knee follows the toe direction",
       "Knee points toward the body midline",
       "Knee tracks beyond the outer foot"
@@ -2853,7 +2853,7 @@
     "correct": [
       1
     ],
-    "explanation": "NSCA advises keeping the knee and toes directed together. Pointing the knee forward while turning the foot outward does not preserve that alignment."
+    "explanation": "NSCA advises keeping the knee and toes directed together. A knee pointing inward relative to turned-out toes is misaligned even if the foot position itself is comfortable."
   },
   {
     "id": "NCCPT-T2-037",
@@ -2906,17 +2906,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Which session structure most clearly represents interval training rather than continuous steady aerobic exercise?",
+    "stem": "Which aerobic session structure most clearly fits the standard pattern of interval training?",
     "options": [
-      "Harder bouts with easier recovery",
-      "One pace for the full session",
-      "One resistance set per muscle",
-      "Longer duration at a fixed pace"
+      "Repeated hard efforts with recovery",
+      "Gradual rise to sustained hard effort",
+      "Steady pace with one closing sprint",
+      "Continuous changes of exercise mode"
     ],
     "correct": [
       0
     ],
-    "explanation": "Interval training alternates work bouts with recovery periods. Extending a continuous fixed-pace effort changes duration without introducing intervals."
+    "explanation": "Interval training repeats work bouts separated by recovery. A gradual rise to sustained effort can describe a warm-up followed by continuous training without repeated recovery periods."
   },
   {
     "id": "NCCPT-T2-040",
@@ -3137,17 +3137,17 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client's weight stays stable after becoming regularly active. Which conclusion about health benefits is justified?",
+    "stem": "Which benefit can occur after a single bout of moderate-to-vigorous physical activity?",
     "options": [
-      "Benefits require a smaller waist",
-      "Benefits depend on gaining muscle",
-      "Benefits begin after weight drops",
-      "Benefits can occur without weight loss"
+      "Increased bone mineral density",
+      "Larger skeletal muscle fibers",
+      "More capillaries in trained muscle",
+      "Reduced short-term anxiety"
     ],
     "correct": [
       3
     ],
-    "explanation": "HHS describes health benefits of physical activity that do not depend on weight change. A stable scale reading does not demonstrate that the activity has been ineffective."
+    "explanation": "HHS lists reduced anxiety among benefits that can occur on the day of one activity session. Increased bone density is a structural training outcome rather than the listed same-day response."
   },
   {
     "id": "NCCPT-T2-051",
@@ -3158,17 +3158,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "In the stability-ball dead bug, which contact pair presses together to maintain tension?",
+    "stem": "In an alternating stability-ball dead bug, which pair maintains pressure against the ball?",
     "options": [
-      "Both heels and the floor",
+      "Same-side hand and knee",
       "Opposite hand and knee",
-      "Same-side elbow and thigh",
-      "Both palms and the floor"
+      "Opposite elbow and thigh",
+      "Same-side elbow and thigh"
     ],
     "correct": [
       1
     ],
-    "explanation": "ISSA describes pressing the ball between an opposite hand and knee while controlling the dead bug. The ball provides a tension task rather than serving as a heel support."
+    "explanation": "ISSA describes pressing the ball between an opposite hand and knee while the other limbs extend. A same-side hand and knee pairing does not match that alternating cross-body setup."
   },
   {
     "id": "NCCPT-T2-052",
@@ -3326,7 +3326,7 @@
     "skill": "Program Design and Implementation",
     "difficulty": 2,
     "format": "single",
-    "stem": "Resting heart rate is 60 and reserve is 120 beats/minute. What target represents 60% of reserve?",
+    "stem": "Resting heart rate is 60 beats/minute and reserve is 120. What exercise target uses 60% heart-rate reserve?",
     "options": [
       "72 beats/minute",
       "132 beats/minute",
@@ -3746,17 +3746,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "Compared with a fixed-path machine, what commonly requires more attention during a similar free-weight exercise?",
+    "stem": "What additional control demand arises when replacing a fixed-path chest press with dumbbells?",
     "options": [
-      "Active control of the load path",
-      "Keeping contraction speed constant",
-      "Producing force without grip effort",
-      "Reducing available joint motion"
+      "Stabilizing the load trajectory",
+      "Coordinating exhalation timing",
+      "Matching the intended rep cadence",
+      "Selecting the relative effort"
     ],
     "correct": [
       0
     ],
-    "explanation": "Free weights allow motion in multiple planes and require coordination and stability. Constant contraction speed is a property of isokinetic equipment, not a general requirement of free weights."
+    "explanation": "Dumbbells require the client to stabilize a load that can move in multiple planes. Breathing timing and repetition cadence still matter with fixed-path equipment, so neither is the added demand described."
   },
   {
     "id": "NCCPT-T2-080",
@@ -4103,17 +4103,17 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A hamstring stretch adds active knee extension after an isometric hold. Which PNF variant fits?",
+    "stem": "After a hamstring hold and relaxation, which action completes the antagonist-contraction PNF variation?",
     "options": [
-      "Hold-relax with antagonist action",
-      "Hold-relax without antagonist action",
-      "Agonist contraction technique",
-      "Ballistic stretching technique"
+      "Active knee extension",
+      "Active knee flexion",
+      "Passive knee extension",
+      "Isometric hamstring contraction"
     ],
     "correct": [
       0
     ],
-    "explanation": "Active knee extension recruits muscles opposing the hamstrings, adding antagonist action after the hold. Hold-relax without that action lacks the added active phase."
+    "explanation": "Active knee extension recruits the quadriceps, which oppose the hamstrings at the knee. Passive extension may increase the stretch but does not add the required antagonist contraction."
   },
   {
     "id": "NCCPT-T2-097",
@@ -4187,16 +4187,16 @@
     "skill": "Exercise Technique and Instruction",
     "difficulty": 2,
     "format": "single",
-    "stem": "A client changes direction when a trainer points unexpectedly. Which performance quality distinguishes this from a planned route?",
+    "stem": "A client selects a direction from a cue, brakes and cuts. What describes the complete task?",
     "options": [
-      "Preplanned change of direction",
+      "Choice reaction time",
       "Reactive agility",
-      "Maximum straight-line speed",
-      "Continuous aerobic endurance"
+      "Change-of-direction speed",
+      "Dynamic balance control"
     ],
     "correct": [
       1
     ],
-    "explanation": "Agility includes a response to an external stimulus. A preplanned direction-change drill can train movement skills but lacks the same unanticipated response demand."
+    "explanation": "The complete task combines a response to an external cue with whole-body direction change. Choice reaction time describes the response-timing component rather than the entire cutting task."
   }
 ]

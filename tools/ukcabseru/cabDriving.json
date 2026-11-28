@@ -1,0 +1,377 @@
+[
+  {
+    "domain": "cabDriving",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Below what age is the taxi driver responsible for checking that a child uses the required restraint?",
+    "options": [
+      "12 years",
+      "14 years",
+      "16 years",
+      "18 years"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The driver must make sure a child under 14 uses the restraint required for that journey. The age threshold for this responsibility is separate from the rules about which restraint a younger child needs.",
+    "sourceRef": "Handbook p. 24, Seat belts"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "The light turns red before your cab reaches an empty cycle box. Where should you stop?",
+    "options": [
+      "Level with the first cycle symbol",
+      "At the line nearest the crossing",
+      "Alongside the box at its right edge",
+      "Behind the line at the start of the box"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The advanced stop area is reserved for cyclists. Stop before the box even when no cyclists are waiting in it.",
+    "sourceRef": "Handbook p. 27, Cycle safety"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A replacement tyre is the correct size. Which two ratings must also suit the make and model of taxi?",
+    "options": [
+      "Speed and load",
+      "Wet grip and fuel efficiency",
+      "Load and wet grip",
+      "Fuel efficiency and speed"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The speed and load ratings must suit the vehicle as well as the tyre size. A wet-grip or fuel-efficiency rating cannot establish how much weight the tyre is designed to carry.",
+    "sourceRef": "Handbook p. 28, Wheels and tyres"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which days belong in the driver's incident reports?",
+    "passage": "On Monday a passenger threatens a driver and damages a door. On Thursday a separate confrontation nearly becomes an assault. Neither party is injured and the cab is undamaged on Thursday.",
+    "options": [
+      "Monday only",
+      "Thursday only",
+      "Monday and Thursday",
+      "Neither day"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The handbook includes incidents that nearly happened as well as completed incidents. A witness or damage to the cab is not a condition for reporting.",
+    "sourceRef": "Handbook p. 22, What to do if you are attacked or assaulted"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 1,
+    "difficulty": 3,
+    "format": "multi",
+    "stem": "Which two details should a TfL CCTV sign give passengers?",
+    "options": [
+      "Name of the data controller",
+      "Registration number of the cab",
+      "Contact details for recording enquiries",
+      "Date of the last camera inspection"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The sign should tell passengers who controls the recordings and how to contact them. An equipment number identifies the camera rather than the person or organisation responsible for the data.",
+    "sourceRef": "Handbook p. 23, CCTV cameras"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 1,
+    "difficulty": 1,
+    "format": "cloze",
+    "stem": "For each two hours of driving, plan a break of [[1]].",
+    "blanks": [
+      [
+        "5 minutes",
+        "10 minutes",
+        "20 minutes",
+        "15 minutes"
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "TfL recommends a 15-minute break for each two hours at the wheel. Its separate advice on taking a short nap does not change the planned break interval.",
+    "sourceRef": "Handbook p. 29, Working hours and fatigue"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A four-year-old has no suitable child seat in the taxi. Which arrangement is permitted?",
+    "options": [
+      "Rear seat with an adult seat belt",
+      "Front seat with an adult seat belt",
+      "Rear seat sharing an adult belt",
+      "Rear seat without a belt"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "If the correct child seat is unavailable, a child aged three or over can use the rear seat with an adult belt. The unbelted rear-seat exception is for children under three.",
+    "sourceRef": "Handbook p. 25, Seat belts"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A tyre has worn level with a tread wear bar. What action is needed?",
+    "options": [
+      "Move the tyre to the rear axle",
+      "Increase its inflation pressure",
+      "Replace the tyre",
+      "Rebalance the wheel"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Tread level with the wear indicators calls for replacement. Checking the pressure or balancing the wheel cannot restore worn tread.",
+    "sourceRef": "Handbook p. 28, Wheels and tyres"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 2,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "How should a driver seated on the right use the Dutch Reach to open the right-hand door?",
+    "options": [
+      "Use the right hand on the handle",
+      "Use the left hand on the handle",
+      "Push with the right forearm",
+      "Turn the handle with both hands"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Reaching across with the left hand turns the upper body towards the opening door. This makes it easier to look back for an approaching cyclist.",
+    "sourceRef": "Handbook p. 26, Cycle safety"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 2,
+    "difficulty": 3,
+    "format": "single",
+    "stem": "At which point can the driver read the new booking on the handheld phone?",
+    "passage": "A cab is stopped at a red light. A new booking appears on the driver's phone. The present passenger offers to keep an eye on the signal. There is a legal parking space beyond the junction.",
+    "options": [
+      "At a red light with the handbrake applied",
+      "In a stationary queue in stop-start mode",
+      "After clearing the last fare from the meter",
+      "When safely parked with the engine off"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A stop in traffic is part of driving. Reading an ordinary booking message on a handheld phone must wait until the cab is safely parked with the engine off.",
+    "sourceRef": "Handbook p. 26, Use of a mobile phone"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 2,
+    "difficulty": 3,
+    "format": "multi",
+    "stem": "Your new sat nav leaves the road visible. Which two issues could still rule out its mounting position?",
+    "options": [
+      "The mount sits above an airbag",
+      "The cradle touches the window trim",
+      "The mount restricts a driving control",
+      "The screen sits below the driver's eye level"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Clear sight ahead is one of several mounting checks. A device must also leave controls usable and stay clear of the area in front of or above an airbag.",
+    "sourceRef": "Handbook p. 26, Windscreen vision"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 2,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "When overtaking a cyclist, TfL advises leaving as much room as you would when passing [[1]].",
+    "blanks": [
+      [
+        "a motorcycle",
+        "a delivery van",
+        "another car",
+        "a minibus"
+      ]
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TfL uses a car as the comparison for passing space. A cyclist needs room to change position even though the cycle itself is narrow.",
+    "sourceRef": "Handbook p. 27, Cycle safety"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Before a pre-booked passenger gets in, which details should you check with them?",
+    "options": [
+      "Their name and destination",
+      "Their pickup time and fare",
+      "Their booking reference and phone number",
+      "Their name and payment method"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Checking the name and destination helps match the passenger to the booking. A matching name alone leaves the intended journey unconfirmed.",
+    "sourceRef": "Handbook p. 21, Protecting yourself"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A taxi covers its usual route with under-inflated tyres. What effect can the low pressure have on fuel use?",
+    "options": [
+      "Reduce consumption over the journey",
+      "Affect consumption only while stationary",
+      "Leave consumption unchanged at the same load",
+      "Increase consumption over the journey"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Under-inflated tyres can make the cab use more fuel. Following the usual route with the same load does not remove the effect of low pressure.",
+    "sourceRef": "Handbook p. 29, Cleaner air for London"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "A cab stops beside the kerb. Which exit should the driver recommend to reduce conflict with cyclists?",
+    "options": [
+      "Door nearest the next junction",
+      "Door on the nearside",
+      "Door on the offside",
+      "Door furthest from the luggage"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The nearside door opens towards the kerb. An offside exit can put an opening door into the path of a passing cyclist.",
+    "sourceRef": "Handbook p. 27, Cycle safety"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Who should you check with about fitness to drive when taking a prescribed medicine?",
+    "options": [
+      "Your taxi insurer",
+      "Your taxi proprietor",
+      "Your doctor",
+      "Your licensing examiner"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Discuss the medicine with your doctor to establish whether driving is safe. Licensing and insurance arrangements do not establish its effect on you.",
+    "sourceRef": "Handbook p. 24, Prescription medicine"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "You park away from a rank. Beyond what length of planned wait does TfL advise switching off the engine?",
+    "options": [
+      "One minute",
+      "Three minutes",
+      "Five minutes",
+      "Ten minutes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "When you expect the parked cab to stand for more than one minute, switch off the engine. TfL gives separate advice to switch off when waiting at a rank.",
+    "sourceRef": "Handbook p. 29, Cleaner air for London"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 3,
+    "format": "single",
+    "stem": "Who could the driver speak to by telephone to confirm the intended destination?",
+    "passage": "A passenger who has been drinking gives the driver two different addresses. They are alert and uninjured. A friend had arranged where they should stay but is not at the pickup point.",
+    "options": [
+      "A nearby rank marshal",
+      "A different driver waiting at the rank",
+      "The taxi proprietor",
+      "A friend of the passenger"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The handbook suggests asking to speak to a friend who can confirm the destination. Another cab driver may know the street but cannot establish where this passenger means to go.",
+    "sourceRef": "Handbook p. 22, Drugs and alcohol"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 1,
+    "format": "multi",
+    "stem": "Which two pedals does the handbook specify should have anti-slip covers?",
+    "options": [
+      "Accelerator pedal",
+      "Clutch pedal",
+      "Foot-operated parking brake",
+      "Brake pedal"
+    ],
+    "select": 2,
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "The driver compartment check names the clutch and brake pedals. The handbrake has a separate check for correct operation.",
+    "sourceRef": "Handbook p. 28, Driver's compartment"
+  },
+  {
+    "domain": "cabDriving",
+    "test": 0,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "A proprietor is choosing an in-vehicle CCTV system for a London taxi. Approval comes from [[1]].",
+    "blanks": [
+      [
+        "the Information Commissioner",
+        "Transport for London",
+        "the vehicle insurer",
+        "the camera manufacturer"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "TfL approves in-vehicle CCTV systems. The Information Commissioner provides guidance on matters such as telling passengers about recording.",
+    "sourceRef": "Handbook p. 23, CCTV cameras"
+  }
+]

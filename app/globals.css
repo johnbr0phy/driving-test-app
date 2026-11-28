@@ -2341,6 +2341,20 @@
     --brand-gradient-to: 48 80% 95%;
   }
 
+  /* London black-cab SERU */
+  [data-theme="ukcabseru"] {
+    --brand: 214 13% 25%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 214 13% 96%;
+    --brand-hover: 214 13% 21%;
+    --brand-dark: 214 13% 18%;
+    --brand-darker: 214 14% 13%;
+    --brand-muted: 214 13% 68%;
+    --brand-border: 214 13% 79%;
+    --brand-border-light: 214 13% 90%;
+    --brand-gradient-to: 212 22% 95%;
+  }
+
   /* SERU (London PHV) theme */
   [data-theme="ukseru"] {
     --brand: 232 80% 43%;
@@ -10314,6 +10328,17 @@
     --brand-darker: 222 80% 78%;
   }
 
+  .dark [data-theme="ukcabseru"] {
+    --brand: 214 13% 47.2%;
+    --brand-hover: 214 13% 39.2%;
+    --brand-light: 214 13% 13%;
+    --brand-gradient-to: 212 22% 11%;
+    --brand-border-light: 214 13% 24%;
+    --brand-border: 214 13% 34%;
+    --brand-muted: 214 13% 45%;
+    --brand-dark: 214 13% 65%;
+    --brand-darker: 214 14% 78%;
+  }
   .dark [data-theme="ukseru"] {
     --brand: 232 80% 50%;
     --brand-hover: 232 80% 42%;

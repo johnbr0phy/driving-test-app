@@ -1,0 +1,377 @@
+[
+  {
+    "domain": "cabFares",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Away from Heathrow, above what distance may a driver refuse a London journey on distance alone?",
+    "options": [
+      "10 miles",
+      "12 miles",
+      "15 miles",
+      "20 miles"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The ordinary compellable distance is 12 miles. A longer threshold applies when the hiring starts at Heathrow Airport.",
+    "sourceRef": "Handbook p. 8, Refusals"
+  },
+  {
+    "domain": "cabFares",
+    "test": 1,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "A card reader fails in a rented taxi. Who must the driver tell immediately?",
+    "options": [
+      "Taxi proprietor",
+      "Cardholder's bank",
+      "TfL licensing office",
+      "Booking operator"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The proprietor must be told immediately. They can arrange a repair through the device provider and a replacement taxi if necessary.",
+    "sourceRef": "Handbook p. 12, Problems with card payments"
+  },
+  {
+    "domain": "cabFares",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "You find a passenger's wallet in your taxi. What is the latest hand-in deadline?",
+    "options": [
+      "8 hours",
+      "12 hours",
+      "48 hours",
+      "24 hours"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Hand the wallet in as soon as possible and within 24 hours. The handbook lists the Metropolitan Police, City of London Police and TfL Lost Property Office as hand-in points.",
+    "sourceRef": "Handbook p. 10, Lost property"
+  },
+  {
+    "domain": "cabFares",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "What is the maximum fare the driver may collect for this booking?",
+    "passage": "A licensed private hire operator quotes £38 for a black cab from Camden to Islington. The driver starts the taximeter. It shows £34 at the destination, with no extras due.",
+    "options": [
+      "£34",
+      "£36",
+      "£38",
+      "£40"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For a London-to-London taxi trip booked through a licensed private hire operator, compare the quote with the meter and collect the lower amount. Here that is £34.",
+    "sourceRef": "Handbook p. 10, Private hire bookings"
+  },
+  {
+    "domain": "cabFares",
+    "test": 1,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two entries does TfL list for every taxi fare receipt?",
+    "options": [
+      "Time of issue",
+      "Taxi plate number",
+      "Metered extras",
+      "Driver badge number"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The handbook lists the issue date and time, metered fare, metered extras and total fare. A badge number can help identify a driver, but it is outside that list.",
+    "sourceRef": "Handbook p. 13, Receipts"
+  },
+  {
+    "domain": "cabFares",
+    "test": 1,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "In a fixed-fare sharing scheme, five plan to travel, four board and one leaves at the first stop. For an unlisted destination, use the conversion table for [[1]].",
+    "blanks": [
+      [
+        "three people",
+        "four people",
+        "two people",
+        "five people"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The conversion table uses the number actually sharing the cab when it departs. Four start the trip, although five planned to travel and only three remain after the first stop.",
+    "sourceRef": "Handbook p. 9, Fixed-fare shared-taxi scheme"
+  },
+  {
+    "domain": "cabFares",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Your cab is stationary only because the light is red. When must you accept a lawful hiring?",
+    "options": [
+      "When the passenger gives a destination",
+      "When the taxi light is switched on",
+      "When you indicate willingness to be hired",
+      "When the passenger stands beside the cab"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A driver who has stopped for traffic need not accept a hiring unless they have signalled willingness. Stopping in response to the hail is a different situation.",
+    "sourceRef": "Handbook p. 7, Plying for hire"
+  },
+  {
+    "domain": "cabFares",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Your cab is taken out of service for cleaning. Where can you recover an unpaid soiling charge?",
+    "options": [
+      "Magistrates' court",
+      "Small claims court",
+      "London Tribunals",
+      "TfL licensing panel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A soiling charge can apply when the taxi must leave service for cleaning. It is separate from the metered fare and may be pursued as a small claim.",
+    "sourceRef": "Handbook p. 8, Extras"
+  },
+  {
+    "domain": "cabFares",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "At what time on 24 December does the Christmas extra begin for London taxi journeys?",
+    "options": [
+      "20:00",
+      "18:00",
+      "21:00",
+      "19:00"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The TfL fare card starts the Christmas extra at 20:00 on 24 December. It continues through Boxing Day until 06:00 the following morning.",
+    "sourceRef": "Handbook p. 8, Valid extras; TfL taxi fare card from 25 April 2026, Christmas/New Year"
+  },
+  {
+    "domain": "cabFares",
+    "test": 2,
+    "difficulty": 3,
+    "format": "single",
+    "stem": "What is the most the driver may charge for this trip?",
+    "passage": "A cab starts and finishes a trip in Greater London. A diversion crosses the boundary twice. The meter shows £19 on leaving London, £25 on re-entry and £45 at the destination. No extras apply.",
+    "options": [
+      "£26",
+      "£39",
+      "£19",
+      "£45"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Both endpoints are in Greater London, so the metered-fare limit applies to the whole journey. The £6 that accumulated outside London is part of the £45 fare.",
+    "sourceRef": "Handbook p. 9, Journeys outside Greater London"
+  },
+  {
+    "domain": "cabFares",
+    "test": 2,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two circumstances can attract a TfL-authorised extra on an ordinary taxi journey?",
+    "options": [
+      "Carrying two large suitcases",
+      "Accepting payment by credit card",
+      "Taking a booking by phone",
+      "Travelling on Christmas Day"
+    ],
+    "select": 2,
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "TfL lists a booking extra and an extra on specified public holidays. The driver must check whether a booking company has already collected its extra. Luggage and card payments do not attract an extra.",
+    "sourceRef": "Handbook p. 7, Extras; 8, Extras"
+  },
+  {
+    "domain": "cabFares",
+    "test": 2,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "A passenger leaves a waiting deposit. At the end of the hiring, [[1]].",
+    "blanks": [
+      [
+        "add it to the final metered fare",
+        "deduct it from the final metered fare",
+        "use it solely to cover metered extras",
+        "record it as a separate booking fee"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The waiting deposit is part-payment towards the metered fare. Taking it into account prevents collecting the same money twice.",
+    "sourceRef": "Handbook p. 12, Deposit for waiting time"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A yellow-badge driver drops off outside their licensed area. Where may they next ply for hire?",
+    "options": [
+      "Any sector bordering the drop-off",
+      "Any sector on the return route",
+      "A sector listed on their licence",
+      "The sector where the trip ended"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A suburban driver can only ply for hire in their licensed sectors. Completing a journey elsewhere does not extend that area.",
+    "sourceRef": "Handbook p. 7, Plying for hire"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Four passengers share one cab. Two leave at Terminal 3 and two at Terminal 5. How many Heathrow drop-off extras can apply?",
+    "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Heathrow charges per entry into a terminal drop-off zone. This taxi enters two different zones, regardless of the number of passengers.",
+    "sourceRef": "Handbook p. 10, Heathrow Airport"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "What is the usual upper limit on journey duration before a driver may refuse on time alone?",
+    "options": [
+      "45 minutes",
+      "90 minutes",
+      "60 minutes",
+      "75 minutes"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A driver may refuse a hiring expected to take more than an hour. A journey expected to take exactly an hour does not exceed that limit.",
+    "sourceRef": "Handbook p. 8, Refusals"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "For a trip ending outside Greater London, you agree £48 in advance. The meter reaches £54. What is the maximum payable?",
+    "options": [
+      "£51",
+      "£48",
+      "£54",
+      "£45"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "When a fixed fare has been agreed for a trip ending outside Greater London, the agreed price caps the charge. The driver must still start the meter.",
+    "sourceRef": "Handbook p. 9, Journeys outside Greater London"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which card scheme must a licensed taxi accept alongside Visa and Mastercard?",
+    "options": [
+      "Diners Club",
+      "UnionPay",
+      "Discover",
+      "American Express"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The handbook lists American Express, Visa and Mastercard as the minimum card schemes to accept.",
+    "sourceRef": "Handbook p. 12, Accepting card payments"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 3,
+    "format": "single",
+    "stem": "How should the driver handle the request?",
+    "passage": "At a fixed-fare sharing scheme, a passenger wants to travel alone to a nearby station. The driver would prefer to wait for more people going the same way.",
+    "options": [
+      "Apply the ordinary hiring rules",
+      "Apply the shared fare for three seats",
+      "Wait for the marshal to fill the cab",
+      "Refer the passenger to a booking office"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A driver participating in a sharing scheme must apply the usual rules on distance and refusals if a passenger asks for an exclusive ride.",
+    "sourceRef": "Handbook p. 9, Fixed-fare shared-taxi scheme"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two police forces does TfL name for handing in a passenger's lost property at a station?",
+    "options": [
+      "City of London Police",
+      "British Transport Police",
+      "Metropolitan Police Service",
+      "Thames Valley Police"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The handbook accepts station hand-ins to the Metropolitan Police or the City of London Police. A driver can also take the property directly to TfL's Lost Property Office.",
+    "sourceRef": "Handbook p. 10, Lost property"
+  },
+  {
+    "domain": "cabFares",
+    "test": 0,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "An ordinary unclaimed scarf reaches TfL's Lost Property Office on 9 April. The three-month period for possible return to the driver runs from [[1]].",
+    "blanks": [
+      [
+        "30 April",
+        "9 April",
+        "1 April",
+        "10 April"
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The period runs from the last day of the month in which the office received the property. Return to the driver is possible rather than automatic.",
+    "sourceRef": "Handbook p. 10, Lost property"
+  }
+]

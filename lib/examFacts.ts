@@ -7480,6 +7480,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "SCI's M9 exam page, SCI's study text notice and MAS Notice FAA-N26, checked November 2026",
     source: { name: "Singapore College of Insurance: M9 exam details", url: "https://www.scicollege.org.sg/Exam/ExamDetails/M9" },
   },
+  sgm8: {
+    answer: "The Singapore College of Insurance sets CMFAS Module 8, Collective Investment Schemes. Its eight chapters cover investment assets, financial markets, risk and return, time value, investment considerations, unit trusts and fund products. The standalone English-language paper has 50 multiple-choice questions in one hour. The pass mark is 70%, or 35 correct answers.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour" },
+      { label: "Pass mark", value: "70% (35 of 50)" },
+      { label: "Marking", value: "1 mark per correct answer, no deduction for a wrong or blank response" },
+      { label: "Format", value: "Closed-book computer exam in English" },
+      { label: "Exam owner", value: "Singapore College of Insurance" },
+    ],
+    basedOn: "SCI standalone Module 8 syllabus and exam format, checked November 2026",
+    source: { name: "Singapore College of Insurance M8 exam details", url: "https://www.scicollege.org.sg/Exam/ExamDetails/M8" },
+  },
   sgm9a: {
     answer:
       "CMFAS Module 9A (M9A), Life Insurance and Investment-Linked Policies II, is a paper set by the Singapore College of Insurance (SCI). Under MAS Notice FAA-N26, representatives who advise on or arrange investment-linked policies and other life policies that are Specified Investment Products need M9A as well as Module 9 and RES5, unless exempt (for example with a degree in finance, actuarial science or insurance, or the CFA charter). It covers structured products, their risks, derivatives, Structured ILPs, portfolio investments with an insurance and case studies. The paper is 50 multiple-choice questions in 1 hour, and the passing grade is 70%. It is a closed-book computer screen examination in English, with no marks deducted for wrong answers.",

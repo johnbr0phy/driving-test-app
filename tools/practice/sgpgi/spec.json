@@ -36,8 +36,8 @@
       "key": "pgiAccident",
       "label": "Personal Accident Insurance",
       "segment": "ACC",
-      "perTest": 6,
-      "pool": 24
+      "perTest": 5,
+      "pool": 20
     },
     {
       "key": "pgiTravel",
@@ -57,8 +57,8 @@
       "key": "pgiHealth",
       "label": "Critical Illness and Hospital Cash",
       "segment": "HEA",
-      "perTest": 4,
-      "pool": 16
+      "perTest": 5,
+      "pool": 20
     },
     {
       "key": "pgiOther",
@@ -89,7 +89,7 @@
         "pgiAccident",
         "pgiTravel"
       ],
-      "size": 56
+      "size": 52
     },
     {
       "name": "Liability, Health and Other Cover",
@@ -98,11 +98,20 @@
         "pgiHealth",
         "pgiOther"
       ],
-      "size": 48
+      "size": 52
     }
   ],
   "steps": 8,
   "premium": true,
-  "tiger": "existing insurance tiger, visual verification pending",
-  "review": "10-item cross-domain pilot before full bank. Fresh blind and fresh options-only reviews; fix source rows and re-review changed items."
+  "tiger": "insurance; all eight existing images visually verified unchanged",
+  "review": "20-item cross-domain calibration, preserving initial10 review and source-basedrevisions; fullbank stillrequiresindependentblindandfreshoptions-only review.",
+  "price": {
+    "currency": "SGD",
+    "amount": 12.99
+  },
+  "theme": {
+    "hue": 248,
+    "saturation": 85,
+    "lightness": 40
+  }
 }

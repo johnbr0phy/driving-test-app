@@ -28,3 +28,18 @@ The ten-item pilot uses these primary sources, read 2026-11-28:
 - https://www.msig.com.sg/personal/golfers | FAQ 8, hole-in-one claim.
 
 Current Income policy PDFs are original insurer contracts. The liability pilot explicitly identifies Enhanced Home; its jurisdiction is not treated as an industry-wide rule. The personal-accident scale question tests a payment mechanism, not a universal schedule percentage. GIA's older travel guide is used only for the Property Irregularity Report claim document. LIA's 13 May 2025 amendment is used for current severe-stage common definitions; older indexed versions are excluded.
+
+## Expanded application pilot
+
+Ten further application items supplement the initial calibration. All sources were read 2026-11-28. Product-specific conditions are explicitly named, not presented as universal Singapore rules.
+
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/ad09ba9c-acc3-4c91-89af-406a36f7f717/GPC%20Policy%20092026%20V1.pdf | 202609, section 1(9), printed p2; E3 Pairs and sets, printed p5.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/ad09ba9c-acc3-4c91-89af-406a36f7f717/GPC%20Policy%20092026%20V1.pdf | 202609, section 1 closing paragraph, printed p2.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/8c3fca11-8279-4c6c-ad67-336729763764/GHB%20Enhanced%20Home%20Insurance_Policy%20Conditions_202608A.pdf | 202608A, general conditions 1-3, printed p14.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/8c3fca11-8279-4c6c-ad67-336729763764/GHB%20Enhanced%20Home%20Insurance_Policy%20Conditions_202608A.pdf | 202608A, Insured events (d), Renovations definition, printed p3; section 1 exclusions 3-5, printed p4.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/9c03e60a-e5aa-4d2d-a367-d131343d7bcb/GPF%20PA%20Assurance%20Policy%20Conditions_202602A.pdf | PL/PA Assurance/202602A, printed p18, general condition 17(b), Claims conditions.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/9c03e60a-e5aa-4d2d-a367-d131343d7bcb/GPF%20PA%20Assurance%20Policy%20Conditions_202602A.pdf | PL/PA Assurance/202602A, printed p4, Temporary disability definition; p7, section 9, Weekly cash.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/dc2c0807-bea8-407b-b86a-7cdec2e95e4f/GPZ%20GTX_Travel_Policy%20Conditions%20(w%20SDIC)_202607A.pdf | PL/Travel/202607A, printed p15, section 5, What we pay, paragraph 1, onward connecting public transport.
+- https://assets-au-01.kc-usercontent.com/8acbd32f-b7e0-0294-6b7d-a2bc72d6b30c/dc2c0807-bea8-407b-b86a-7cdec2e95e4f/GPZ%20GTX_Travel_Policy%20Conditions%20(w%20SDIC)_202607A.pdf | PL/Travel/202607A, printed pp11-12, section 3a, What we pay 1-2 and What we do not pay 10.
+- https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/eligibility-and-requirements/insurance-requirements | Enhanced MI, Stage 1 co-payment requirement.
+- https://www.msig.com.sg/personal/golfers | FAQs 4-5, worldwide territory and hotel loss.

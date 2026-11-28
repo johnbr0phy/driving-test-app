@@ -35,7 +35,20 @@ if __name__=='__main__':
    for rank,cat in enumerate(SPEC['categories']):
     items=[q for q in bank if q['test']==test and q['domain']==cat['key']]
     for n,q in enumerate(items):slots.append((Fraction(2*n+1,2*len(items)),rank,q))
-   for n,(_,_,q) in enumerate(sorted(slots,key=lambda x:(x[0],x[1])),1):
+   ordered=[q for _,_,q in sorted(slots,key=lambda x:(x[0],x[1]))]
+   # Half mode keeps alternate IDs. Balance each domain across both parities
+   # without changing the full test blueprint or reusing any question.
+   targets=[13,4,6,12,12,3]
+   if test==2: targets=[12,4,6,13,13,2]
+   for cat,target in zip(SPEC['categories'],targets):
+    while sum(q['domain']==cat['key'] for q in ordered[::2])<target:
+     need=next(i for i in range(1,len(ordered),2) if ordered[i]['domain']==cat['key'])
+     counts={c['key']:sum(q['domain']==c['key'] for q in ordered[::2]) for c in SPEC['categories']}
+     surplus={c['key'] for c,n in zip(SPEC['categories'],targets) if counts[c['key']]>n}
+     swap=min((i for i in range(0,len(ordered),2) if ordered[i]['domain'] in surplus),key=lambda i:abs(i-need))
+     ordered[need],ordered[swap]=ordered[swap],ordered[need]
+   assert [sum(q['domain']==c['key'] for q in ordered[::2]) for c in SPEC['categories']]==targets
+   for n,q in enumerate(ordered,1):
     old=q['id'];new=f'NCCPT-T{test}-{n:03}';q['id']=new
     mapped[new]=facts[old];source_ids[new]=old;woven.append(q)
   bank,facts=woven,mapped

@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nccptcpt: {
+    answer: "The NCCPT Certified Personal Trainer certification exam has 140 multiple-choice items in 120 minutes: 125 scored and 15 unscored pretest items. It is proctored and closed book, distinct from the ISSA course final. NCCPT reports scaled scores; its current manual does not publish a numeric passing cutoff or a raw-percent conversion. Tigertest provides two shorter 100-question practice blocks with percentage scores.",
+    rows: [
+      { label: "Real assessment", value: "140 items: 125 scored and 15 unscored" },
+      { label: "Real time", value: "120 minutes" },
+      { label: "Pass rule", value: "Scaled scoring; numeric cutoff not published in the current manual" },
+      { label: "Practice size", value: "200 original items in two nonoverlapping 100-question tests" },
+      { label: "Practice timing", value: "86 minutes per test, approximating the real item pace" },
+      { label: "Practice score", value: "Percent correct; 80% is an editorial study target" },
+      { label: "Access", value: "First three drills and Test 1 free; final three drills, Test 2 and full stats in Premium" },
+    ],
+    basedOn: "the current NCCPT outline and August 2026 Certification Exam Policies and Procedures Manual, checked November 28, 2026",
+    source: { name: "NCCPT exam documents", url: "https://nccpt.issaonline.com/pages/faq" },
+  },
+
   nocarb: {
     answer: "Statens vegvesen administers Norway's Category B theory test for passenger cars and vans. Candidates have 90 minutes to answer 45 questions and need 38 correct to pass.",
     rows: [

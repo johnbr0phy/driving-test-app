@@ -2146,6 +2146,20 @@
     --brand-gradient-to: 325 60% 96%;
   }
 
+  /* NCCPT personal trainer theme, matched to the v2 shell. */
+  [data-theme="nccptcpt"] {
+    --brand: 308 45% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 308 45% 96%;
+    --brand-hover: 308 45% 19%;
+    --brand-dark: 308 45% 16%;
+    --brand-darker: 308 45% 12%;
+    --brand-muted: 308 30% 70%;
+    --brand-border: 308 30% 80%;
+    --brand-border-light: 308 25% 89%;
+    --brand-gradient-to: 308 35% 95%;
+  }
+
   /* NASM CPT theme */
   [data-theme="nasm"] {
     --brand: 12 90% 45.5%;
@@ -10174,6 +10188,18 @@
     --brand-muted: 305 35% 45%;
     --brand-dark: 305 90% 65%;
     --brand-darker: 305 85% 78%;
+  }
+
+  .dark [data-theme="nccptcpt"] {
+    --brand: 308 45% 50%;
+    --brand-hover: 308 45% 42%;
+    --brand-light: 308 45% 13%;
+    --brand-gradient-to: 308 35% 11%;
+    --brand-border-light: 308 25% 24%;
+    --brand-border: 308 30% 34%;
+    --brand-muted: 308 30% 45%;
+    --brand-dark: 308 45% 65%;
+    --brand-darker: 308 45% 78%;
   }
 
   .dark [data-theme="nasm"] {

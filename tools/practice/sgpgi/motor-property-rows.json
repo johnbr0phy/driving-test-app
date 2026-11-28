@@ -85,8 +85,8 @@
     "Higher costs in the insured pool",
     "Higher declared vehicle value",
     "Lower earned no-claim percentage",
-    "Higher excess added to the premium",
-    "GIA links repair-cost inflation to higher claims costs across the insurance pool. This can change pricing without changing the driver's NCD; an excess is not an extra amount collected with the premium.",
+    "Higher policy administration loading",
+    "GIA links repair-cost inflation to higher claims costs across the insurance pool. Administration expenses are a different pricing component, and repair inflation does not itself reduce the earned NCD.",
     "https://gia.org.sg/motor-insurance/21-buying-a-motor/345-motor-insurance-consumer-guide.html | FAQ 7, premium increases despite no claims"
   ],
   [
@@ -211,12 +211,12 @@
   ],
   [
     "pgiMotor",
-    "A privately insured car is hired out for payment without extending cover. Which policy condition is implicated?",
-    "Permitted-use restrictions",
-    "Vehicle modifications",
-    "Repairer selection",
-    "Territorial restrictions",
-    "GIA identifies paid rental as a breach of the typical private-use restriction. It is the purpose of use, rather than the workshop or territory, that changes in this scenario.",
+    "An owner plans to hire out a privately insured car. Which policy change addresses the rental exposure?",
+    "Extension of permitted use",
+    "Named-driver endorsement",
+    "Personal accident extension",
+    "Collision-excess waiver",
+    "GIA advises requesting rental cover from the insurer, which may agree for an extra premium. Naming the hirer identifies a driver but does not itself extend the vehicle's permitted use to paid rental.",
     "https://gia.org.sg/motor-insurance/23-faq-on-motor-insurance-issues/215-leasing-renting-of-vehicles.html | leasing and renting privately insured vehicles"
   ],
   [
@@ -231,12 +231,12 @@
   ],
   [
     "pgiMotor",
-    "Under the Motor Vehicles (Third-Party Risks and Compensation) Act, who can reimburse an insurer paying solely under section 8?",
-    "Person whose liability was paid",
-    "Injured claimant",
-    "Public Trustee",
-    "Motor Insurers' Bureau of Singapore",
-    "Section 8(3) permits recovery from the person whose liability the insurer discharged solely because of that section. Statutory protection for the injured claimant does not necessarily leave the insured free of reimbursement obligations.",
+    "Under the Motor Vehicles (Third-Party Risks and Compensation) Act, an insurer pays solely under section 8 for a borrower's sole liability. Who faces statutory recovery?",
+    "Borrower alone",
+    "Vehicle owner alone",
+    "Borrower and owner jointly",
+    "Injured third party alone",
+    "Section 8(3) permits recovery from the person whose liability the insurer discharged solely under that section. Here that is the borrower; vehicle ownership alone does not make the owner jointly responsible under this recovery provision.",
     "https://sso.agc.gov.sg/Act/MVTPRCA1960?TransactionDate=20251204235959&ViewType=Pdf | section 8(3), printed p16"
   ],
   [
@@ -693,7 +693,7 @@
     "pgiProperty",
     "Under Allianz Home Protect's possession condition, which party may take and keep damaged insured property?",
     "Insurance company",
-    "Repair workshop",
+    "Salvage contractor",
     "Mortgage lender",
     "Loss assessor",
     "Condition 7 grants possession and reasonable salvage-handling rights to Allianz. It does not assign that contractual right to the insured's chosen repairer.",

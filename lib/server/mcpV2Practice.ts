@@ -101,6 +101,7 @@ import '@/lib/v2/banks/dataplus';
 import '@/lib/v2/banks/cloudplus';
 import '@/lib/v2/banks/ccst';
 import '@/lib/v2/banks/isc2cc';
+import '@/lib/v2/banks/nccptcpt';
 import '@/lib/v2/banks/sc900';
 import '@/lib/v2/banks/ai901';
 import '@/lib/v2/banks/awsaif';

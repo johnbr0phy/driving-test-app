@@ -55,6 +55,7 @@ const TEACHER_LED = new Set([
   "sc200",
   // Entry-level cybersecurity courses and bootcamps (ISC2 CC)
   "isc2cc",
+  "nccptcpt",
   "cehrs",
   "cpcta",
   "pance",

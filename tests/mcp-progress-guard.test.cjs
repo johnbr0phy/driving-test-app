@@ -202,8 +202,8 @@ test('shared notice is persistent, account-filtered and warns about unsynced wor
   const source = readFileSync('components/ProgressSyncConflictNotice.tsx', 'utf8');
   assert.match(source, /role="alert"/);
   assert.match(source, /item\.uid === user\?\.uid/);
-  assert.match(source, /Reloading may replace unsynced answers/);
-  assert.match(source, /resetting or deleting progress/);
+  assert.match(source, /Refresh to get your latest progress/);
+  assert.match(source, /Unsaved answers may be lost when you refresh/);
   assert.match(source, /onClick=\{\(\) => window\.location\.reload\(\)\}/);
   assert.doesNotMatch(source, /setTimeout|setInterval|useEffect/);
 });

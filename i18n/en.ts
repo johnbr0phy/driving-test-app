@@ -3444,6 +3444,14 @@ export const en = {
     sgm8Planning: "Investment considerations",
     sgm8Trusts: "Unit trusts",
     sgm8Products: "Fund products",
+    // Florida Health Agent
+    flhTypes: "Types of health policies",
+    flhProvisions: "Policy provisions and riders",
+    flhSocial: "Social insurance",
+    flhConcepts: "Other insurance concepts",
+    flhUnderwriting: "Field underwriting",
+    flhGeneralLaw: "Florida general insurance law",
+    flhHealthLaw: "Florida health insurance law",
     // sgm9a
     sgm9aIntro: "Introduction to Structured Products",
     sgm9aRisk: "Risk Considerations of Structured Products",

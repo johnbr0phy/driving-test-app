@@ -15557,3 +15557,32 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
   0% { transform: scale(1.25); }
   100% { transform: scale(1); }
 }
+
+/* Florida Health Agent */
+[data-theme="flhealth"] {
+  --brand: 161 10% 40%;
+  --brand-foreground: 0 0% 100%;
+  --brand-hover: 161 10% 35%;
+  --brand-dark: 161 12% 30%;
+  --brand-darker: 161 14% 24%;
+  --brand-muted: 161 10% 65%;
+  --brand-light: 161 10% 95%;
+  --brand-light-hover: 161 10% 91%;
+  --brand-border: 161 10% 78%;
+  --brand-border-light: 161 10% 88%;
+  --brand-gradient-from: 161 10% 95%;
+  --brand-gradient-to: 161 10% 98%;
+}
+
+
+.dark [data-theme="flhealth"] {
+    --brand: 161 10% 43.4%;
+    --brand-hover: 161 10% 35.4%;
+    --brand-light: 161 10% 13%;
+    --brand-gradient-to: 161 10% 11%;
+    --brand-border-light: 161 10% 24%;
+    --brand-border: 161 10% 34%;
+    --brand-muted: 161 10% 45%;
+    --brand-dark: 161 12% 65%;
+    --brand-darker: 161 14% 78%;
+  }

@@ -2020,6 +2020,14 @@
         "findings": 7,
         "note": "Two options-only passes at 63% and 64% with 5 and 2 confirmed cues (pass, limit 6); all 7 rewritten and rechecked blind 7/7. Blind disagreements on the redesigned bank were settled against SHC 602 sections."
       }
+    ],
+    "flhealth": [
+      {
+        "date": "2026-11-28",
+        "kind": "blind review at build",
+        "findings": 52,
+        "note": "All 200 current stems, options and keys match their latest independent blind packets. Initial 200/200; revised subsets 52/52, 12/12, 2/2 and 1/1. Separate options-only reviews, consolidated using the latest answer for each unchanged item fingerprint, scored 159/200 (79.5%); nine tagged hits were rejected as substantive knowledge by a separate contextual reviewer, zero confirmed cues remain. All 22 initial confirmed cues and later confirmed cues were rewritten and independently rechecked. Bank SHA256 467fc0f510ca9ed125774ba0388c80694f6c7b3985d427408252cab3a5cadd12."
+      }
     ]
   },
   "pendingReviews": {

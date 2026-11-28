@@ -21,7 +21,9 @@ jobs:
           ref: ${{ github.sha }}
           path: control
           persist-credentials: false
-          sparse-checkout: /.github/exam-preflight-request.json
+          sparse-checkout: |
+            /.github/exam-preflight-request.json
+            /.github/exam-ui-smoke.cjs
           sparse-checkout-cone-mode: false
       - name: Validate the target
         id: target
@@ -71,6 +73,19 @@ jobs:
       - name: Install dependencies
         working-directory: candidate
         run: npm ci --no-audit --no-fund
+      - name: Capture normal routes and light/dark views
+        working-directory: candidate
+        run: |
+          npx playwright install --with-deps chromium
+          cp ../control/.github/exam-ui-smoke.cjs ./exam-ui-smoke.cjs
+          node exam-ui-smoke.cjs
+          rm exam-ui-smoke.cjs
+      - name: Preserve browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exam-ui-evidence
+          path: candidate/ui-evidence/
       - name: bash scripts/automerge-checks.sh
         working-directory: candidate
         run: bash scripts/automerge-checks.sh

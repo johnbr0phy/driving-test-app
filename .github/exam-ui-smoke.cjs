@@ -1,0 +1,32 @@
+const {chromium}=require('playwright');
+const fs=require('fs'),cp=require('child_process'),path=require('path');
+const base='http://localhost:3123',out=path.resolve('ui-evidence');fs.mkdirSync(out,{recursive:true});
+const request=JSON.parse(fs.readFileSync('../control/.github/exam-preflight-request.json','utf8'));
+const registry=JSON.parse(cp.execFileSync('node_modules/.bin/tsx',['-e',`import {getExamById} from './lib/exams'; console.log(JSON.stringify(${JSON.stringify(request.exams.map(e=>e.id))}.map(id=>getExamById(id))))`],{encoding:'utf8'}));
+const log=fs.openSync(path.join(out,'next-dev.log'),'w');
+const server=cp.spawn('node_modules/.bin/next',['dev','--port','3123'],{stdio:['ignore',log,log],env:{...process.env,NEXT_TELEMETRY_DISABLED:'1',NODE_OPTIONS:'--max-old-space-size=4096'}});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{let browser;try{
+ for(let i=0;i<120;i++){try{const r=await fetch(base+'/robots.txt');if(r.status<500)break;}catch{} await sleep(1000);}
+ browser=await chromium.launch();const report=[];
+ for(const exam of registry){if(!exam)throw Error('Unknown exam');
+  for(const theme of ['light','dark']){
+   for(const device of ['desktop','mobile']){
+    const ctx=await browser.newContext({viewport:device==='desktop'?{width:1215,height:790}:{width:384,height:640},deviceScaleFactor:device==='mobile'?2:1,colorScheme:theme});
+    await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
+    await ctx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
+    const page=await ctx.newPage();
+    for(const route of [`/${exam.slug}/dashboard`,device==='desktop'?`/${exam.slug}/test/1`:`/${exam.slug}/practice/1`]){
+     const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
+     report.push({exam:exam.id,theme,device,route,status:response.status()});
+    }
+    await page.waitForSelector('text=A)',{timeout:180000});await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
+    await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});await ctx.close();
+   }
+  }
+  const ctx=await browser.newContext(),page=await ctx.newPage();
+  for(const route of [exam.landingPath,`/og/${exam.id}`,'/tests','/sitemaps/exams']){const r=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(r.status()!==200)throw Error(route+' returned '+r.status());report.push({exam:exam.id,route,status:r.status()});}
+  await ctx.close();
+ }
+ fs.writeFileSync(path.join(out,'routes.json'),JSON.stringify({candidate:request.commit,tree:request.tree,routes:report},null,2));
+}finally{if(browser)await browser.close();server.kill('SIGTERM');}})().catch(e=>{console.error(e);process.exitCode=1;server.kill('SIGTERM');});

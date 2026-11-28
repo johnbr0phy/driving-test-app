@@ -19,7 +19,7 @@ def assemble(paths):
    sources[qid]=source
  return bank,sources
 if __name__=='__main__':
- bank,sources=assemble(sorted(HERE.glob('*-rows.json')))
+ bank,sources=assemble(sorted(p for p in HERE.glob('*-rows.json') if p.name != 'pilot-rows.json'))
  for cat,(_,n) in SPEC['categories'].items():
   actual=sum(q['category']==cat for q in bank)
   if actual!=4*n:raise ValueError(f'{cat}: {actual}, expected {4*n}')

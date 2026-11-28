@@ -490,3 +490,10 @@ OpenStax Anatomy and Physiology 2e, 26.3 Electrolyte Balance.
 https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance
 
 Fetched/read 2026-11-28. Roles of Electrolytes: Sodium and Potassium identifies sodium as the major extracellular cation and potassium as the major intracellular cation. Supports NUT-015; no intake targets or clinical sodium-management claims are tested. This is original academic primary instruction, not a claim that NCCPT endorses this additional source.
+
+### Stability-ball dead bug setup
+
+USA Gymnastics, Back Strengthening Exercises.
+https://static.usagym.org/PDFs/Acro/medical/back_strengthening.pdf
+
+Fetched/read 2026-11-28. PDF page 1, Dead Bug - Swissball, How: the demonstrated alternating action extends one leg and the opposite arm while the other hand and knee maintain ball contact. Supports TEC-038 using the stated straight-arm setup. This original sports-governing-body exercise instruction is not a claim that NCCPT endorses the supplemental source.

@@ -107,6 +107,7 @@ export const TEACHES: Record<string, string> = {
   grinsure: "an insurance agent preparation course",
   betoelating: "a toelatingsexamen preparation course or a final-year science class",
   befsmavz: "an insurer or bank academy, or an IDD course for new insurance staff",
+  mtlptv: "Malta LPTV driver knowledge and customer care",
   mttaxi: "the 46-hour taxi driver course",
   mtguard: "an Award in Private Security Guard Services course",
   // The DMV landing (/dmv-practice-test)

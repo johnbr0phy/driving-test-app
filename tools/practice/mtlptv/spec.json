@@ -1,0 +1,48 @@
+{
+  "stateCode": "MTLPTV",
+  "prefix": "MLP",
+  "idBase": 55300,
+  "slug": "/malta-lptv",
+  "landingPath": "/malta-lptv-practice-test",
+  "practicePassPct": 70,
+  "officialPassPct": null,
+  "practiceTestSize": 50,
+  "categories": {
+    "mlpVehicle": [
+      "VEH",
+      10
+    ],
+    "mlpSafety": [
+      "SAF",
+      12
+    ],
+    "mlpLaw": [
+      "LAW",
+      14
+    ],
+    "mlpRoutes": [
+      "RTE",
+      8
+    ],
+    "mlpService": [
+      "SVC",
+      6
+    ]
+  },
+  "weightsNote": "Editorial representative coverage of current S.L. 65.33 Third Schedule. Owner publishes subjects, not percentage weights. Four 50-item practice blocks, not replicas of a fixed official paper.",
+  "sets": [
+    [
+      "mlpVehicle"
+    ],
+    [
+      "mlpSafety"
+    ],
+    [
+      "mlpLaw"
+    ],
+    [
+      "mlpRoutes",
+      "mlpService"
+    ]
+  ]
+}

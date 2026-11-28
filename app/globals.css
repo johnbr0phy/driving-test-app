@@ -15586,3 +15586,28 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 161 12% 65%;
     --brand-darker: 161 14% 78%;
   }
+
+/* Malta LPTV driver knowledge */
+[data-theme="mtlptv"] {
+  --brand: 359 10% 48%;
+  --brand-hover: 359 10% 40%;
+  --brand-dark: 359 15% 32%;
+  --brand-darker: 359 20% 24%;
+  --brand-light: 359 10% 95%;
+  --brand-light-hover: 359 10% 91%;
+  --brand-border: 359 10% 78%;
+  --brand-border-light: 359 10% 88%;
+  --brand-gradient-from: 359 10% 95%;
+  --brand-gradient-to: 359 10% 98%;
+}
+
+  .dark [data-theme="mtlptv"] {
+    --brand: 359 10% 48.4%;
+    --brand-hover: 359 10% 40.4%;
+    --brand-light: 359 10% 13%;
+    --brand-gradient-to: 359 10% 11%;
+    --brand-border-light: 359 10% 24%;
+    --brand-border: 359 10% 34%;
+    --brand-dark: 359 15% 65%;
+    --brand-darker: 359 20% 78%;
+  }

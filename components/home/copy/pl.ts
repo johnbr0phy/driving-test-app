@@ -139,6 +139,7 @@ export const pl: HomeCopy = {
 
 /** Every country's name in Polish, for the country pills and "Practice tests for <country>". */
 export const countryNames: Record<string, string> = {
+  NO: "Norwegia",
   US: "USA", CA: "Kanada", UK: "Wielka Brytania", IE: "Irlandia", AU: "Australia", NZ: "Nowa Zelandia", IN: "Indie",
   PH: "Filipiny", MY: "Malezja", SG: "Singapur", HK: "Hongkong", AE: "Zjednoczone Emiraty Arabskie", ZA: "RPA",
   NG: "Nigeria", KE: "Kenia", PK: "Pakistan", SA: "Arabia Saudyjska", ES: "Hiszpania", PT: "Portugalia", RO: "Rumunia", SE: "Szwecja", GR: "Grecja",

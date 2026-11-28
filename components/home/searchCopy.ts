@@ -316,6 +316,34 @@ const da: SearchCopy = {
   },
 };
 
+const nb: SearchCopy = {
+  tagline: "Øv til prøven din, uansett hvor du er. Start gratis.",
+  srExams: (n) => `: øv gratis til ${plural(n, "prøve", "prøver")}`,
+  notYet: (q) => `Vi har ingen prøve som heter «${q}» ennå. Her er de nærmeste treffene.`,
+  closest: "Nærmeste treff",
+  voice: "Søk med stemmen",
+  listening: "Lytter",
+  worldwide: "Internasjonalt",
+  pickUp: "Fortsett der du slapp",
+  trending: "Populære søk",
+  mastered: (n) => `${n} mestret`,
+  questionsMastered: (n) => `${n} spørsmål mestret`,
+  testsTaken: (n) => `${plural(n, "prøve", "prøver")} gjennomført`,
+  started: "Påbegynt",
+  missing: {
+    title: "Savner du en prøve?",
+    body: "Fortell oss hvilken prøve du vil øve til. Skriv inn e-postadressen din, så gir vi beskjed når den er klar.",
+    email: "E-postadresse",
+    send: "Gi meg beskjed",
+    sending: "Sender ...",
+    thanks: "Takk for forslaget!",
+    willEmail: (email, q) => `Vi sender en e-post til ${email} når «${q}» er klar.`,
+    error: "Kunne ikke sende forslaget. Prøv igjen.",
+    cantWait: "Vil du øve med en gang?",
+    makeQuiz: "Lag din egen quiz",
+  },
+};
+
 const fi: SearchCopy = {
   tagline: "Mikä tahansa koe, missä tahansa. Aloita ilmaiseksi.",
   srExams: (n) => `: ilmaiset harjoituskokeet ${n} kokeeseen`,
@@ -512,7 +540,7 @@ const zh: SearchCopy = {
   },
 };
 
-const SEARCH_COPY: Record<HomeLanguage, SearchCopy> = { en, de, es, pt, fr, it, nl, pl, vi, ko, zh, sv, da, fi, hu, ro, el };
+const SEARCH_COPY: Record<HomeLanguage, SearchCopy> = { en, de, es, pt, fr, it, nl, pl, vi, ko, zh, sv, da, nb, fi, hu, ro, el };
 
 export function searchCopy(lang: string): SearchCopy {
   return SEARCH_COPY[lang as HomeLanguage] ?? en;

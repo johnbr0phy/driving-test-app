@@ -44,7 +44,7 @@ export const nb: HomeCopy = {
   },
   listName: (name) => `Tigertests øvingsprøver for ${name}`,
   faqs: ({ local, others = 0, inName, authority }) => [
-    { q: "Hvilke prøver kan jeg øve til?", a: `Utvalget for ${inName} omfatter ${local + others} lokale prøver. Du finner også internasjonale sertifiseringer på Tigertest.` }, price, account, studying,
+    { q: "Hvilke prøver kan jeg øve til?", a: `Utvalget for ${inName} omfatter ${local + others === 1 ? "én lokal prøve" : `${local + others} lokale prøver`}. Du finner også internasjonale sertifiseringer på Tigertest.` }, price, account, studying,
     { q: "Hvem lager spørsmålene?", a: `Tigertest lager egne spørsmål fra offisielt materiale. Tjenesten er uavhengig av ${authority}.` },
   ],
   card: {

@@ -130,6 +130,7 @@ export const fi: HomeCopy = {
 
 /** Every country's name in Finnish, for the country pills and "Practice tests for <country>". */
 export const countryNames: Record<string, string> = {
+  NO: "Norja",
   US: "Yhdysvallat", CA: "Kanada", UK: "Yhdistynyt kuningaskunta", IE: "Irlanti", AU: "Australia", NZ: "Uusi-Seelanti", IN: "Intia",
   PH: "Filippiinit", MY: "Malesia", SG: "Singapore", HK: "Hongkong", AE: "Arabiemiirikunnat", ZA: "Etelä-Afrikka",
   NG: "Nigeria", KE: "Kenia", PK: "Pakistan", SA: "Saudi-Arabia", ES: "Espanja", PT: "Portugali", RO: "Romania", SE: "Ruotsi", GR: "Kreikka",

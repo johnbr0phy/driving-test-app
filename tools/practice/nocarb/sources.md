@@ -74,7 +74,28 @@ Official pages read on 2026-11-28 in addition to the original sources ledger:
 - Statens vegvesen, Bilens lys. Front fog lights with dipped beams, symmetric mounting of extra driving lamps, and vehicle rear lighting when entering a tunnel. https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-kjoring/bilens-lys/
 - Statens vegvesen, Krav til trekkbil og tilhenger for Tempo 100-godkjenning. The towing vehicle must be fitted with ABS. https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/tilhenger/tempo100/krav-til-trekkbil-og-tilhenger-for-tempo-100-godkjenning/
 
-Reviewed current consolidated regulations using the Lovdata source copies fetched on 2026-11-28. Particular provisions include forskrift om bruk av kjøretøy §§ 1-4, 3-3 nr. 3, 3-4 nr. 1 and nr. 7 bokstav b, 4-2 nr. 3 and skiltforskriften §§ 6, 8, 18, 22 and 24.
+Reviewed current consolidated regulations using the Lovdata source copies fetched on 2026-11-28. Particular provisions include forskrift om bruk av kjøretøy §§ 1-4, 3-3 nr. 3, 3-4 nr. 1 and nr. 7 bokstav b, 4-2 nr. 3 and nr. 7 bokstav a and skiltforskriften §§ 6, 8, 18, 22 and 24.
 
 Statens vegvesen, Trafikkregler for syklister, fetched 2026-11-28. Cycling across pedestrian crossings, lane use and passing on the right. The authoring rows also identify the controlling provision in the traffic regulations.
 https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/trafikkregler/trafikkregler-for-syklister/
+
+Statens vegvesen, Hva kan du kjøre med førerkort klasse B?, fetched 2026-11-28. The Personbil, Personbil med tilhenger and Bobil sections give passenger capacity, maximum authorised mass and the rules for towing with an ordinary Class B licence.
+https://www.vegvesen.no/forerkort/har-forerkort/forerkortklasser/personbil-klasse-b/
+
+Statens vegvesen, Slik kjører du i kolonne, fetched 2026-11-28. A plough or escort vehicle travels at each end of a winter convoy. The page also explains how drivers maintain spacing and what to do during a stop.
+https://www.vegvesen.no/trafikkinformasjon/reiseinformasjon/kolonnetider/slik-kjorer-du-i-kolonne/
+
+Parkeringsforskriften, consolidated text, fetched 2026-11-28. Section 24 covers parking an electric vehicle across a marked bay on a public road. All wheels must be inside the bay and the overhang may extend up to 40 cm. Skiltforskriften § 22, marking 1028, gives the limit on each side.
+https://lovdata.no/dokument/SF/forskrift/2016-03-18-260
+
+Statens vegvesen, Synlighet i trafikken, veileder til presentasjon, fetched 2026-11-28. The notes for slide 15 (PDF page 21) give a typical reaction time and illustrative distances at which a pedestrian wearing a reflector becomes visible with dipped or full headlights. The reaction-distance question supplies its own hypothetical delay.
+https://www.vegvesen.no/globalassets/fag/fokusomrader/trafikksikkerhet/kursmateriell-erfarne-fotgjengere/synlighet-i-trafikken-veileder.pdf
+
+Statens vegvesen, Tekniske krav til sykkel og elsykkel, fetched 2026-11-28. The lighting section identifies the permitted colours for a steady front bicycle lamp and the required colour at the rear.
+https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/sikker-pa-sykkel/tekniske-krav/
+
+Statens vegvesen, Vikeplikt i ulike trafikksituasjoner, fetched 2026-11-28. The right-hand rule applies at unmarked intersections within car parks. Separate rules govern drivers leaving a car park for the road.
+https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/trafikkregler/vikeplikt/vikeplikt-ulike-trafikksituasjoner/
+
+Statens vegvesen, Vikeplikt for buss og trikk, fetched 2026-11-28. The guidance covers buses leaving stops with or without a pullout, the sweep of a turning tram and priority as a tram enters or leaves a roundabout's central island.
+https://www.vegvesen.no/trafikkinformasjon/trafikksikkerhet/trafikkregler/vikeplikt/vikeplikt-og-trikk/

@@ -1,7 +1,7 @@
 # NCCPT pilot review
 
-2026-11-28: 12 original fact-mapped questions across six domains. Current items match independent shuffled keyless answer packets: 12/12 agreement. Separate fresh options-only review: 7/12 correct, 5/5 knowledge picks, 0 surface picks, 2/7 guesses. No confirmed surface hits.
+2026-11-28: the original 12-item pilot covered all six domains and passed independent shuffled keyless answer review with 12/12 agreement. Its initial separate options-only review scored 7/12, with no surface picks. That pilot evidence preceded the full-bank work.
 
-Blind feedback led to source-row revisions and rebuilds; every changed item received a fresh blind review, and changed options received a fresh options-only review. Current packet lineage and session logs are preserved in the private task folder. No reviewer was shown the author key or explanations.
+The full-bank quality review later found a location-label cue in NUT-002. Its source and pilot row were revised to bare mineral names, rebuilt, and independently re-reviewed blind and options-only. The other pilot wording remains unchanged. Current full-bank evidence, including that revision, is documented in `review.md`; the initial pilot score is not presented as a new review of the final wording.
 
-Pilot validator passes: mean option 25 characters, median stem 14 words, 0% leading articles, key uniquely longest 8%. This is pilot evidence, not a full-bank review.
+The final pilot adapter passes the house-style validator: 12 items, three keys per letter, mean option length 24 characters and key uniquely longest in 8%. Raw packets and source evidence are preserved privately. Reviewers were not shown author keys or explanations.

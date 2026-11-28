@@ -1,0 +1,66 @@
+{
+  "id": "ukwolvph",
+  "stateCode": "UKWOLVPH",
+  "idBase": 55400,
+  "prefix": "WPH",
+  "slug": "/wolverhampton-private-hire",
+  "landingPath": "/wolverhampton-private-hire-practice-test",
+  "engine": "v1",
+  "language": "en",
+  "locale": "en-GB",
+  "bankSize": 200,
+  "practiceSize": 50,
+  "testCount": 4,
+  "passPct": 75,
+  "realSize": 28,
+  "realCorrect": 21,
+  "criticalQuestions": {
+    "safeguarding": 3,
+    "plying": 2,
+    "disability": 2,
+    "gdpr": 1
+  },
+  "modelLimitations": "Representative 50-question practice, not a 28-question mock. No all-key automatic fail, spoken English assessment or in-person training. Current official timer unconfirmed; 2021 council newsletter says30minutes and all8keycorrect.",
+  "categories": {
+    "wphLaw": [
+      "LAW",
+      10
+    ],
+    "wphPlying": [
+      "PLY",
+      4
+    ],
+    "wphSafeguarding": [
+      "SAF",
+      11
+    ],
+    "wphAccess": [
+      "ACC",
+      9
+    ],
+    "wphPrivacy": [
+      "PRI",
+      4
+    ],
+    "wphRoad": [
+      "RDS",
+      12
+    ]
+  },
+  "trainingSets": [
+    [
+      "wphLaw",
+      "wphPlying"
+    ],
+    [
+      "wphSafeguarding"
+    ],
+    [
+      "wphAccess",
+      "wphPrivacy"
+    ],
+    [
+      "wphRoad"
+    ]
+  ]
+}

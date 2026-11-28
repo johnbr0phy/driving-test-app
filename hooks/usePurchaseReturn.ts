@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/contexts/AuthContext";
 import { auth } from "@/lib/firebase";
-import { noteLandingTryPurchase } from "@/lib/landingTryTest";
 import { useStore } from "@/store/useStore";
 
 /**
@@ -45,7 +44,6 @@ export function usePurchaseReturn(): { justPurchased: boolean; dismiss: () => vo
         });
         const data = await res.json();
         if (cancelled || !data?.isPremium) return;
-        noteLandingTryPurchase();
         setPremiumStatus({
           isPremium: true,
           purchasedAt: data.purchasedAt || new Date().toISOString(),

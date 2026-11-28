@@ -11,6 +11,7 @@ import "@/lib/v2/banks/awssaa";
 import "@/lib/v2/banks/az900";
 import "@/lib/v2/banks/ccna";
 import "@/lib/v2/banks/uknmc";
+import "@/lib/v2/banks/ukcabseru";
 import "@/lib/v2/banks/nziqn";
 import "@/lib/v2/banks/nzensf";
 import "@/lib/v2/banks/pmp";

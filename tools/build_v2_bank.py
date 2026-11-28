@@ -13,6 +13,7 @@ session builder orders a test by id): <PREFIX>-T1-001.., -T2-001.., -D-001...
 import json, os, sys
 
 PLANS = {
+    "ukcabseru": {"prefix": "CABSERU", "sections": {"cabSeru": ["cabFares", "cabAccess", "cabCare", "cabRanks", "cabDriving", "cabLicensing"]}},
     "nclex": {"prefix": "NCLEX", "sections": {"nclex": ["nclexCare", "nclexSafety", "nclexHealth", "nclexPsych", "nclexComfort", "nclexPharm", "nclexRisk", "nclexPhys"]}},
     "emt": {"prefix": "EMT", "sections": {"emt": ["sceneSizeUp", "primaryAssessment", "secondaryAssessment", "treatmentTransport", "emsOperations"]}},
     "secplus": {"prefix": "SECPLUS", "sections": {"secplus": ["secConcepts", "secThreats", "secArchitecture", "secOperations", "secGovernance"]}},
@@ -25,7 +26,7 @@ PLANS = {
     "timestables": {"prefix": "TT", "sections": {"tt": ["ttTwoFiveTen", "ttThreeFourEight", "ttSixSevenNine", "ttElevenTwelve", "ttDivide", "ttStories"]}},
     "ged": {"prefix": "GED", "sections": {"rla": ["gedReading", "gedLanguage"], "math": ["gedQuant", "gedAlgebra"], "science": ["gedScience"], "social": ["gedSocial"]}},
 }
-SOURCE_ONLY = {"domain", "test", "skill", "difficulty", "format"}
+SOURCE_ONLY = {"domain", "test", "skill", "difficulty", "format", "sourceRef"}
 
 def build(exam):
     plan = PLANS[exam]

@@ -1,0 +1,377 @@
+[
+  {
+    "domain": "cabLicensing",
+    "test": 1,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "You attend court in your role as a licensed taxi driver. What must you wear?",
+    "options": [
+      "Your personalised identifier",
+      "Your vehicle licence plate",
+      "Your taxi association pin",
+      "Your taxi driver's badge"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The badge must be worn when attending court in the licensed role. Taking the paper driver licence is also worth considering, but it serves a different purpose.",
+    "sourceRef": "Handbook p. 6, Taxi driver's badge, licence and identifiers"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Your replacement badge arrives. Later you find the original. Where should the original go?",
+    "options": [
+      "Back to TfL",
+      "Into the cab proprietor's records",
+      "To the DBS",
+      "To the vehicle inspection centre"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A recovered badge must go back to TfL. A badge remains TfL property even after a replacement is issued.",
+    "sourceRef": "Handbook p. 39, Lost badge, licence or identifiers"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which notice carries a duty to tell TfL about the offence?",
+    "options": [
+      "A parking ticket with no penalty points",
+      "An isolated parking PCN settled promptly",
+      "A fixed penalty adding driving licence points",
+      "A parking PCN cancelled on appeal"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A fixed penalty resulting in points comes within the reporting rules. Frequent parking notices may prompt licensing action even where individual notices without points do not need reporting.",
+    "sourceRef": "Handbook p. 38, Fixed penalties, parking offences, and PCNs"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 1,
+    "difficulty": 3,
+    "format": "single",
+    "stem": "Which stay triggers the need for a Certificate of Good Conduct at this renewal?",
+    "passage": "A 25-year-old lists four stays abroad. At 16 they spent six months in Canada. At 20 they worked in Spain for ten weeks. Last year they holidayed in France for four uninterrupted months and later visited Malta for five weeks.",
+    "options": [
+      "Ten weeks in Spain",
+      "Four months in France",
+      "Six months in Canada",
+      "Five weeks in Malta"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The French stay lasted at least three continuous months, within the last ten years and after age 18. The longer Canadian stay was before the driver turned 18.",
+    "sourceRef": "Handbook p. 38, Overseas criminal record checks"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 1,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two advertising proposals need TfL approval before they appear on the taxi?",
+    "options": [
+      "English advert shown on an electronic screen",
+      "English advert printed on a door panel",
+      "French advert printed inside the cab",
+      "English advert printed on the rear panel"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "An electronic display needs approval even when the advert is in English. Printed material in a language other than English also needs approval.",
+    "sourceRef": "Handbook p. 41, Advertisements"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 1,
+    "difficulty": 1,
+    "format": "cloze",
+    "stem": "TfL recommends submitting a driver licence renewal at least [[1]] before expiry.",
+    "blanks": [
+      [
+        "sixteen weeks",
+        "six weeks",
+        "ten weeks",
+        "four weeks"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The recommended submission point is at least six weeks before expiry. Around sixteen weeks is when TfL normally sends the driver renewal pack.",
+    "sourceRef": "Handbook p. 37, Renewing your taxi driver's licence"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "You hire a taxi from a proprietor. Who must hold your original taxi driver's licence?",
+    "options": [
+      "Proprietor who hires out the cab",
+      "Driver renting the cab",
+      "Controller who allocates bookings",
+      "Driver taking the following shift"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The proprietor must hold the hired taxi driver's original licence. The driver carries a copy when working.",
+    "sourceRef": "Handbook p. 6, Taxi driver's badge, licence and identifiers"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "How soon must you tell TfL after moving home?",
+    "options": [
+      "Within three days",
+      "Within fourteen days",
+      "Within seven days",
+      "Within twenty-eight days"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The change of home address must reach TfL within seven days. Updating the DVLA record is a separate responsibility.",
+    "sourceRef": "Handbook p. 39, Change of address"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A taxi vehicle licence expires. What is the latest time to return the licence and plates?",
+    "options": [
+      "One day after expiry",
+      "Seven days after expiry",
+      "Fourteen days after expiry",
+      "Three days after expiry"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The vehicle licensee must return them to TfL or a Marston inspection centre no later than three days after expiry. The seven-day return period for a revoked driver licence is a different rule.",
+    "sourceRef": "Handbook p. 40, Expired licence and plates"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 2,
+    "difficulty": 3,
+    "format": "single",
+    "stem": "Which date determines when the replacement vehicle licence starts?",
+    "passage": "A proprietor pays for the annual inspection several weeks in advance. The cab is inspected 18 days before its current vehicle licence expires. It passes on the first attempt.",
+    "options": [
+      "Date of the original booking",
+      "Expiry date of the existing licence",
+      "Date the cab passed inspection",
+      "Date the inspection fee was paid"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Passing at the first inspection within 30 days of expiry makes the renewal run from the old expiry date. Booking or paying for the inspection does not set that date.",
+    "sourceRef": "Handbook p. 41, Renewing your taxi vehicle licence"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 2,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "You change address and hire your taxi. Which two documents accompany the completed TfL change form?",
+    "options": [
+      "Driver licence original",
+      "Taxi insurance schedule",
+      "Driver licence copy",
+      "Taxi vehicle licence"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "TfL asks for both versions of the taxi driver licence so it can reissue them. Updating the vehicle licence is an additional step for owners.",
+    "sourceRef": "Handbook p. 39, Change of address"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 2,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "TfL checks a subscribed taxi driver's DBS record every [[1]].",
+    "blanks": [
+      [
+        "three months",
+        "twelve months",
+        "twenty-four months",
+        "six months"
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "TfL checks for changes every six months. An enhanced check is then needed if the check shows a change.",
+    "sourceRef": "Handbook p. 38, DBS Update Service"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "Your driver renewal pack has not arrived. When does TfL say to make urgent contact?",
+    "options": [
+      "Ten weeks before expiry",
+      "Twenty-eight days before expiry",
+      "Fourteen days before expiry",
+      "Three days after expiry"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The driver is responsible for renewing. With 28 days to expiry and no pack, contact TfL urgently rather than waiting for a vehicle renewal reminder.",
+    "sourceRef": "Handbook p. 37, Renewing your taxi driver's licence"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which route can a proprietor use to recover unpaid taxi hire charges?",
+    "options": [
+      "Licensing appeals panel",
+      "Magistrates enforcing penalties",
+      "Civil courts",
+      "Administrative tribunal for fines"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Missed rental payments are a matter under the hire contract. The proprietor can use the civil courts to recover the debt.",
+    "sourceRef": "Handbook p. 40, Renting a taxi"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A licensed taxi is sold. How soon must the reverse of its licence be completed?",
+    "options": [
+      "Within 14 days of transfer",
+      "Within 7 days of transfer",
+      "Within 3 days of transfer",
+      "Within 30 days of transfer"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The 14-day period runs from the transfer of ownership. The new owner who wants the licence transferred must also complete sections A, B and C.",
+    "sourceRef": "Handbook p. 40, Change of ownership"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A taxi driver has the scheduled medical examination at age 56. At what age is the next scheduled examination?",
+    "options": [
+      "Age 57",
+      "Age 60",
+      "Age 65",
+      "Age 62"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The scheduled examinations are at 50, 56, 62 and 65, and then annually. An individual change in health can require notification between examinations.",
+    "sourceRef": "Handbook p. 38, Medical conditions"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A fault breaks the taximeter seal. Who should fit the new seal?",
+    "options": [
+      "The booking service engineer",
+      "A TfL-approved installer",
+      "The taxi licensing examiner",
+      "The proprietor's vehicle insurer"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A TfL-approved installer must replace the seal within 24 hours of the fault, or as soon as possible. A vehicle inspection appointment is not a substitute for resealing.",
+    "sourceRef": "Handbook p. 40, Taximeters"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 3,
+    "format": "single",
+    "stem": "What can TfL decide about this taxi's vehicle licence?",
+    "passage": "A driver who owns the licensed cab has had their driver licence suspended. TfL also receives evidence that a person without a London taxi driver licence could use the vehicle as a taxi.",
+    "options": [
+      "It must expire with the insurance policy",
+      "It transfers to the taxi proprietor's nominee",
+      "It may be revoked on public safety grounds",
+      "It is automatically suspended for the same period"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A driver suspension does not automatically determine what happens to a separate vehicle licence. TfL can revoke it if it considers there is a risk to public safety.",
+    "sourceRef": "Handbook p. 39, Suspending or revoking a taxi driver's licence"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 3,
+    "format": "multi",
+    "stem": "Which two documents must show the new registration number at the vehicle inspection?",
+    "options": [
+      "Taxi driver's badge",
+      "Motor insurance certificate",
+      "Taxi driver's medical form",
+      "Taximeter installation certificate"
+    ],
+    "select": 2,
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "The insurance and taximeter installation certificates must reflect the new registration. A driver medical form identifies a licensing matter for the driver, not the vehicle number.",
+    "sourceRef": "Handbook p. 41, Change to the vehicle registration number"
+  },
+  {
+    "domain": "cabLicensing",
+    "test": 0,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "Display the personalised identifiers in the [[1]] of both the front and rear windows.",
+    "blanks": [
+      [
+        "upper corners on the kerbside",
+        "lower corners on the kerbside",
+        "upper corners on the offside",
+        "lower corners on the offside"
+      ]
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Both identifiers belong at the top on the nearside. They should be removed from the cab when it is no longer being used for work.",
+    "sourceRef": "Handbook p. 6, Taxi driver's badge, licence and identifiers"
+  }
+]

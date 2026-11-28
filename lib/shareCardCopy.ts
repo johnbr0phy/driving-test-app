@@ -216,6 +216,7 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   awssaa: { title: "AWS Solutions Architect Associate SAA-C03", description: "Practise secure, resilient, high-performing and cost-optimized architecture scenarios." },
   az900: { title: "Microsoft Azure Fundamentals AZ-900", description: "Review cloud concepts, Azure services, identity, governance and cost management." },
   ccna: { title: "Cisco CCNA 200-301", description: "Practise subnetting, VLANs, OSPF, IP services, security and automation with router output." },
+  ukcabseru: { title: "London Black Cab SERU", description: "Practise fares, ranks, passenger assistance and licensing for the TfL taxi driver assessment." },
   uknmc: { title: "NMC CBT: UK Nursing Registration", description: "Review numeracy, the NMC Code, NEWS2, consent, safeguarding and safe UK nursing care." },
   pmp: { title: "PMP Project Management Professional", description: "Practice situational questions on people, process and business environment, with case studies and earned value math." },  barber: { title: "NIC Barber Theory", description: "Review infection control, tools, haircutting, chemical services, shaving and facials." },
   faacax: { title: "FAA Commercial Pilot Written Test", description: "Practice commercial regulations, weather, aerodynamics, systems, performance, maneuvers and high-altitude flight." },

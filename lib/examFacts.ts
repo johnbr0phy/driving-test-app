@@ -3851,6 +3851,18 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the Cisco CCNA 200-301 exam topics v1.1",
     source: { name: "Cisco", url: "https://learningnetwork.cisco.com/s/ccna-exam-topics" },
   },
+  ukcabseru: {
+    answer: "Transport for London's taxi driver SERU assessment covers safety, equality and regulatory understanding for black-cab drivers. Drivers answer 36 questions in approximately an hour and can refer to the Taxi Driver Handbook. The pass mark is 60%. London private hire drivers have a separate SERU assessment.",
+    rows: [
+      { label: "Questions", value: "36" },
+      { label: "Time", value: "Approximately 1 hour" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Reference", value: "Taxi Driver Handbook available during the assessment" },
+      { label: "Practice", value: "Two full timed mocks and six topic drills" },
+    ],
+    basedOn: "Transport for London's Taxi Driver Handbook and TPH Notice 06/25",
+    source: { name: "Transport for London", url: "https://content.tfl.gov.uk/tph-notice-06-25-taxi-driver-seru.pdf" },
+  },
   uknmc: {
     answer:
       "The NMC computer-based test (CBT) is Part 1 of the Test of Competence that nurses educated outside the UK take to join the Nursing and Midwifery Council register; the practical OSCE is Part 2. It is one sitting of 115 questions in 3 hours at a Pearson VUE test centre: Part A, 15 numeracy questions with typed answers in 30 minutes, and Part B, 100 four-option clinical questions in 2 hours 30 minutes mapped to the seven platforms of the NMC Future Nurse standards. Each part is passed or failed on its own: Part A needs 13 of 15 (87%), and Part B pass marks are generally 60% to 70% depending on the field of nursing.",

@@ -1,0 +1,377 @@
+[
+  {
+    "domain": "cabAccess",
+    "test": 1,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "Which cab feature can send the driver's voice directly to a compatible hearing aid?",
+    "options": [
+      "Passenger intercom button",
+      "Hearing loop",
+      "Cab radio speaker",
+      "Emergency call button"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A hearing loop transmits sound to a compatible hearing aid. Let passengers know which accessibility features the cab provides.",
+    "sourceRef": "Handbook p. 14, Assisting passengers"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A passenger transfers to a cab seat. What must happen to their wheelchair?",
+    "options": [
+      "Travels only if the fare was booked ahead",
+      "Travels if the passenger can load it",
+      "Travels in the same taxi",
+      "Travels only with a companion"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Choosing a passenger seat does not end the duty to carry the wheelchair. Give the passenger any reasonable help needed to load it.",
+    "sourceRef": "Handbook p. 16, Wheelchair users"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Who grants a London cab driver a medical exemption from carrying assistance dogs?",
+    "options": [
+      "Transport for London",
+      "Driver and Vehicle Licensing Agency",
+      "Local authority licensing team",
+      "Driver and Vehicle Standards Agency"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The driver must apply to TfL. A medical condition or a letter from a doctor does not itself grant the exemption.",
+    "sourceRef": "Handbook p. 17, Assistance dogs"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 1,
+    "difficulty": 3,
+    "format": "single",
+    "passage": "A passenger with sight loss books a taxi from a station with several exits. Dispatch tells the driver that the passenger will need help finding the right vehicle.",
+    "stem": "Who is responsible for helping this passenger identify the cab?",
+    "options": [
+      "Station assistance staff",
+      "Booking-service controller",
+      "Passenger's nominated contact",
+      "Driver assigned to the booking"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "When told that a disabled passenger needs help finding a pre-booked taxi, its driver must assist. The location at a station does not transfer that duty.",
+    "sourceRef": "Handbook p. 15, Pre-booked taxis"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 1,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "A passenger stays in their wheelchair. Which two restraints must the driver use?",
+    "options": [
+      "Chair tie-downs",
+      "Parking brakes",
+      "Occupant seat belt",
+      "Luggage straps"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The wheelchair needs restraints in the approved position, and the occupant needs a seat belt. Applying the wheelchair brakes does not secure it to the cab.",
+    "sourceRef": "Handbook p. 16, Wheelchair users"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 1,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "At a disabled passenger's destination, stop the meter [[1]].",
+    "blanks": [
+      [
+        "when their wheelchair reaches the pavement",
+        "when the passenger asks for the total",
+        "once their last mobility aid is unloaded",
+        "as soon as the cab reaches the destination"
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Stop the meter on arrival. Time spent helping the passenger leave or unloading their equipment is outside the metered journey.",
+    "sourceRef": "Handbook p. 18, Starting and stopping the taximeter"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "One disabled passenger wishes to bring two wheelchairs. How many does the general duty require the driver to carry?",
+    "options": [
+      "Two if both are foldable",
+      "One wheelchair",
+      "Both on a pre-booked trip",
+      "Two if one is unoccupied"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The general mobility-assistance duty does not require a driver to carry more than one wheelchair on a journey.",
+    "sourceRef": "Handbook p. 15, Providing mobility assistance"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A blind passenger asks you to guide them. How should you make contact?",
+    "options": [
+      "Hold their forearm from behind",
+      "Take their hand from in front",
+      "Offer your elbow from beside them",
+      "Stand opposite and take both hands"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Stand at the passenger's side so they can take your arm or elbow and follow your lead.",
+    "sourceRef": "Handbook p. 14, Assisting passengers"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which London black cabs are designated wheelchair-accessible taxis under the Equality Act?",
+    "options": [
+      "Every green-badge cab",
+      "Every suburban yellow-badge cab",
+      "Every cab on a Taxicard account",
+      "Every licensed London taxi"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The designation applies throughout the licensed London taxi fleet. It does not depend on the driver's licensed area.",
+    "sourceRef": "Handbook p. 16, Wheelchair users"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 2,
+    "difficulty": 3,
+    "format": "single",
+    "passage": "A cab's ramps have been removed for repair. Its other accessibility equipment works. A regular passenger who usually walks to the cab has booked it for this afternoon.",
+    "stem": "What does the missing equipment mean for this cab?",
+    "options": [
+      "It is unfit for service",
+      "It can take pre-bookings only",
+      "It can serve street hails only",
+      "It can work until its next inspection"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Wheelchair ramps must be available and in working order. A booking by someone who usually walks does not make the cab fit for service.",
+    "sourceRef": "Handbook p. 14, Assisting passengers"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 2,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two are protected characteristics listed in the Equality Act?",
+    "options": [
+      "Employment status",
+      "Educational attainment",
+      "Marriage and civil partnership",
+      "Pregnancy and maternity"
+    ],
+    "select": 2,
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Both marriage and civil partnership, and pregnancy and maternity, appear on the statutory list of protected characteristics.",
+    "sourceRef": "Handbook p. 15, Equality Act"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 2,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "Hearing Dogs for Deaf People identifies its dogs with [[1]] jackets.",
+    "blanks": [
+      [
+        "purple",
+        "burgundy",
+        "green",
+        "blue"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The handbook lists burgundy for Hearing Dogs for Deaf People. A jacket may identify an organisation, but some assistance dogs wear none.",
+    "sourceRef": "Handbook p. 17, Assistance dogs"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A passenger says their dog is an assistance dog. Which evidence must they produce before boarding?",
+    "options": [
+      "An exemption certificate",
+      "An identification jacket",
+      "A training-school letter",
+      "No supporting document"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Accept the passenger's statement. Their disability may be non-visible, and an assistance dog does not need to wear a particular jacket.",
+    "sourceRef": "Handbook p. 17, Assistance dogs"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "How should you return cash change to a passenger with sight loss?",
+    "options": [
+      "Count it into their hand",
+      "Place it beside the card reader",
+      "Give it to a sighted companion",
+      "Put it loose inside their bag"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Say how much the fare is and count the notes and coins into the passenger's hand so they can check the change.",
+    "sourceRef": "Handbook p. 14, Assisting passengers"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An unfamiliar powerchair arrives at the ramp. Who should you ask about loading this particular chair?",
+    "options": [
+      "Your radio controller",
+      "The passenger using it",
+      "The next driver on the rank",
+      "Your vehicle licence holder"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Start with the person familiar with the chair. You still need to assess size, weight and whether the cab can secure it safely.",
+    "sourceRef": "Handbook p. 16, Wheelchair users"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "When picking up a wheelchair user, which aspect of the pavement particularly affects the choice of stopping place?",
+    "options": [
+      "Type of street lighting",
+      "Position of the nearest bus stop",
+      "Evenness of the surface",
+      "Direction faced by nearby taxis"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Choose a suitable, level area where the wheelchair can board safely. Uneven pavement can make using the ramp difficult.",
+    "sourceRef": "Handbook p. 14, Assisting passengers"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A driver holds an assistance-dog exemption. When must its sign be on display?",
+    "options": [
+      "Whenever plying for hire",
+      "After a dog owner hails",
+      "Only when a passenger books ahead",
+      "During the vehicle inspection only"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Display the sign whenever plying for hire. The exemption certificate must also be carried.",
+    "sourceRef": "Handbook p. 17, Assistance dogs"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 3,
+    "format": "single",
+    "passage": "The driver has checked that a mobility scooter will fit securely in the luggage compartment when folded. Its user wants to travel in the same cab and can transfer independently.",
+    "stem": "How should the driver arrange the journey?",
+    "options": [
+      "Use the scooter seat with its brakes on",
+      "Use the scooter seat with a cab seat belt",
+      "Use a cab seat and stow the scooter",
+      "Use a cab seat and leave the scooter unsecured"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A mobility scooter is not designed to carry its user as a seat in another vehicle. The user can transfer to a cab seat and the folded scooter can be safely stowed.",
+    "sourceRef": "Handbook p. 16, Mobility scooters"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two journey updates does TfL particularly recommend giving passengers with sight loss?",
+    "options": [
+      "Changes of route",
+      "Radio-circuit messages",
+      "The next shift change",
+      "Delays on the way"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Tell the passenger about a delay or a change from the expected route. An unexplained stop or turn may otherwise cause concern.",
+    "sourceRef": "Handbook p. 14, Assisting passengers"
+  },
+  {
+    "domain": "cabAccess",
+    "test": 0,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "The 2022 changes to taxi drivers' mobility-assistance duties amended the [[1]].",
+    "blanks": [
+      [
+        "Transport Act 2000",
+        "Equality Act 2010",
+        "Road Traffic Act 1988",
+        "Equality Act 2006"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Taxis and Private Hire Vehicles (Disabled Persons) Act 2022 amended the Equality Act 2010. The duties extend beyond drivers of designated wheelchair-accessible vehicles.",
+    "sourceRef": "Handbook p. 15, Equality Act"
+  }
+]

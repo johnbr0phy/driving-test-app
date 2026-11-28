@@ -483,3 +483,10 @@ Limits: no revenue promises, sales guarantees, or dollar examples. Keep item tie
 - NIH 1994 BIA consensus endpoint returned challenge page. Not used.
 - ACSM 11th/12th editions full text, detailed skinfold technique/equations, DXA/hydrostatic protocols, maximal testing, and current cardio assessment norms remain unverified. Omit these rather than invent them.
 - Considered official ATS/ERS 2014 field-walking technical standard (https://member.thoracic.org/statements/document-development/resources/tech_stds_ex.pdf). Read overview pp.1428-1430. It explicitly excludes people without chronic respiratory disease; therefore do NOT use it to fill a general-population CPT cardio-testing gap. ATS summary https://site.thoracic.org/assemblies/pr/outcome-measures/field-walking-tests also concerns respiratory rehabilitation. Both are background exclusions and neither is cited by a current item.
+
+### Electrolyte compartments
+
+OpenStax Anatomy and Physiology 2e, 26.3 Electrolyte Balance.
+https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance
+
+Fetched/read 2026-11-28. Roles of Electrolytes: Sodium and Potassium identifies sodium as the major extracellular cation and potassium as the major intracellular cation. Supports NUT-015; no intake targets or clinical sodium-management claims are tested. This is original academic primary instruction, not a claim that NCCPT endorses this additional source.

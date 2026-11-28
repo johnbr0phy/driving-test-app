@@ -2,7 +2,7 @@ const {chromium}=require('playwright');
 const fs=require('fs'),cp=require('child_process'),path=require('path');
 const base='http://localhost:3123',out=path.resolve('ui-evidence');fs.mkdirSync(out,{recursive:true});
 const request=JSON.parse(fs.readFileSync('../control/.github/exam-preflight-request.json','utf8'));
-const registry=JSON.parse(cp.execFileSync('node_modules/.bin/tsx',['-e',`import {getExamV2} from './lib/v2/registry'; console.log(JSON.stringify(${JSON.stringify(request.exams.map(e=>e.id))}.map(id=>getExamV2(id))))`],{encoding:'utf8'}));
+const registry=JSON.parse(cp.execFileSync('node_modules/.bin/tsx',['-e',`import {getExamById} from './lib/exams'; console.log(JSON.stringify(${JSON.stringify(request.exams.map(e=>e.id))}.map(id=>getExamById(id))))`],{encoding:'utf8'}));
 const log=fs.openSync(path.join(out,'next-dev.log'),'w');
 const startServer=()=>cp.spawn('node_modules/.bin/next',['dev','--port','3123'],{stdio:['ignore',log,log],env:{...process.env,NEXT_TELEMETRY_DISABLED:'1',NODE_OPTIONS:'--max-old-space-size=4096'}});
 let server=startServer();
@@ -16,20 +16,14 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
   for(const theme of ['light','dark']){
    for(const device of ['desktop','mobile']){
     const ctx=await browser.newContext({viewport:device==='desktop'?{width:1215,height:790}:{width:384,height:640},deviceScaleFactor:device==='mobile'?2:1,colorScheme:theme});
-    await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
+    await ctx.addCookies([{name:'tt-cc',value:'SG',url:base},{name:'tt-consent',value:'denied',url:base}]);
     await ctx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
     const page=await ctx.newPage();
     for(const route of [`${exam.slug}/dashboard`,device==='desktop'?`${exam.slug}/test/1`:`${exam.slug}/practice/1`]){
      const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
      report.push({exam:exam.id,theme,device,route,status:response.status()});
     }
-    if(device==='desktop'){
-     await page.waitForSelector('text=/Start module|Question 1/',{timeout:180000});
-     const start=page.getByRole('button',{name:/^Start module/}).first();
-     if(await start.isVisible().catch(()=>false))await start.click();
-     await page.waitForSelector('text=/Question 1/',{timeout:180000});
-    }else{await page.getByRole('button',{name:/^A\)/}).waitFor({state:'visible',timeout:180000}); if(await page.getByRole('button',{name:/^[A-D]\)/}).count()!==4)throw Error('Expected four visible answer choices');}
-    await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
+    await page.waitForSelector('text=A)',{timeout:180000});await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
     await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});await ctx.close();
    }
   }

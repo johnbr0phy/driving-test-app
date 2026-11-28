@@ -1,21 +1,18 @@
 {
-  "commit": "b5f0f8f580441f0c20e67034960a2c552f3be1cb",
-  "tree": "d30b66c140551d84e2108fc9b859e2f35abe0489",
+  "commit": "4237a70017298fca325b666f86730c4dcbb2d6d4",
+  "tree": "b49b4a3f13dfd386d1e57c28e91cf55e98d0f9ad",
   "exams": [
     {
-      "id": "nccptcpt",
-      "engine": "v2",
-      "plan": {
-        "1": {
-          "cpt": {
-            "1": 100
-          }
-        },
-        "2": {
-          "cpt": {
-            "1": 100
-          }
-        }
+      "id": "sgpgi",
+      "engine": "v1",
+      "pools": {
+        "pgiMotor": 44,
+        "pgiProperty": 40,
+        "pgiAccident": 20,
+        "pgiTravel": 32,
+        "pgiLiability": 12,
+        "pgiHealth": 20,
+        "pgiOther": 32
       }
     }
   ]

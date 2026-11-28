@@ -11,6 +11,7 @@ export const TIGER_EXAM_IDS = [
   // Reviewed plant operations and pesticide applicator sets.
   "waterop", "pesticide",
   "driving", // Car-test mascot; original site branding remains at the public root.
+  "nocarb",
   "cdl", "cdlx", "moto", "civics", "part107", "ham", "epa608",
   "cna", "ccht", "ptcb", "phleb", "cet", "htl", "cst", "crcst",
   "ccma", "danb", "emt", "foodmgr", "realestate", "insurance", "notary",
@@ -85,7 +86,6 @@ const BORROWED_SETS: Record<string, string> = {
   carscook: "foodhandler",
   carsrefrig: "epa608",
   carstruck: "caauto",
-  nocarb: "driving",
   frvtc: "driving",
   zafirearm: "capal",
   realestatebroker: "realestate",

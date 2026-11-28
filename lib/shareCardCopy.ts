@@ -327,6 +327,7 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   txpersonal: { title: "Texas Personal Lines Insurance Practice Test", description: "Texas personal lines agent exam practice on home and auto policies, insurance contracts and Texas insurance law." },
   ccht: { title: "CCHT Hemodialysis Technician Practice Test", description: "Study for the NNCC CCHT exam with questions on vascular access, dialysis equipment, infection control and patient safety." },
   schoolbus: { title: "CDL School Bus Endorsement Practice Test", description: "Study for the CDL school bus (S) endorsement with 200 questions on mirrors, loading students, evacuation, railroad crossings and bus operation." },
+  sgpgi: { title: "Singapore PGI Practice Test", description: "Study personal motor, property, accident, travel and other personal insurance with original questions and explanations." },
   sgm8: { title: "CMFAS M8 Practice Test", description: "Prepare for Singapore's Collective Investment Schemes module with original questions on fund pricing, investment risk and financial markets." },
   flhealth: { title: "Florida Health Agent Practice Test", description: "Study for the 2-40 health-only license with original questions on coverage, policy terms and Florida insurance law." },
   mtlptv: { title: "Malta LPTV Driver Practice Test", description: "Study light passenger transport vehicle operation, safety, current Malta law, routes and passenger service with original knowledge questions." },

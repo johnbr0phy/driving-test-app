@@ -3366,6 +3366,14 @@ export const ko: TranslationKeys = {
     mlpLaw: "LPTV legislation and driver duties",
     mlpRoutes: "Routes and destinations",
     mlpService: "Passenger service and digital skills",
+    // Singapore personal general insurance
+    pgiMotor: "Private Motor Insurance",
+    pgiProperty: "Personal Property Insurance",
+    pgiAccident: "Personal Accident Insurance",
+    pgiTravel: "Travel Insurance",
+    pgiLiability: "Personal Liability Insurance",
+    pgiHealth: "Critical Illness and Hospital Cash",
+    pgiOther: "Domestic Worker and Golfer Insurance",
     // sgm9a
     sgm9aIntro: "Introduction to Structured Products",
     sgm9aRisk: "Risk Considerations of Structured Products",

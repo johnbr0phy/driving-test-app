@@ -232,6 +232,7 @@ export const TEACHES: Record<string, string> = {
   txpersonal: "a Texas insurance licensing course",
   ccht: "a hemodialysis technician training program",
   schoolbus: "a CDL school bus driver training course",
+  sgpgi: "Singapore personal general insurance",
   flhealth: "Florida health insurance licensing",
   txlifeonly: "a Texas life insurance licensing course",
   cemap: "a CeMAP course",

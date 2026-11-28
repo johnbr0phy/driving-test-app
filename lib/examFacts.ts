@@ -7509,6 +7509,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "SCI's M9 exam page, SCI's study text notice and MAS Notice FAA-N26, checked November 2026",
     source: { name: "Singapore College of Insurance: M9 exam details", url: "https://www.scicollege.org.sg/Exam/ExamDetails/M9" },
   },
+  sgpgi: {
+    answer: "SCI's Personal General Insurance (PGI) module is an English, closed-book computer-screen exam with 50 multiple-choice questions in 75 minutes and a 70% passing grade. It covers personal motor, property, accident, travel, liability, critical illness, hospital cash, domestic worker and golfer insurance. Tigertest provides 200 original questions in four nonoverlapping 50-question tests and four topic sets. Topic weights are editorial and the paid SCI eBook is not reproduced.",
+    rows: [
+      { label: "Real exam", value: "50 multiple-choice questions; closed book" },
+      { label: "Time", value: "75 minutes" },
+      { label: "Pass mark", value: "70% (35 of 50); no negative marking" },
+      { label: "Practice", value: "200 questions; four 50-question tests and four topic sets" },
+      { label: "Coverage", value: "Seven public outline areas; editorial topic weights" },
+      { label: "Scope", value: "PGI module; BCP is a separate certification requirement" },
+    ],
+    basedOn: "SCI public CGINM outline and format, checked November 28, 2026",
+    source: { name: "Singapore College of Insurance CGI examinations", url: "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM" },
+  },
   sgm8: {
     answer: "The Singapore College of Insurance sets CMFAS Module 8, Collective Investment Schemes. Its eight chapters cover investment assets, financial markets, risk and return, time value, investment considerations, unit trusts and fund products. The standalone English-language paper has 50 multiple-choice questions in one hour. The pass mark is 70%, or 35 correct answers.",
     rows: [

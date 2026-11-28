@@ -28,7 +28,7 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
      const start=page.getByRole('button',{name:/^Start module/}).first();
      if(await start.isVisible().catch(()=>false))await start.click();
      await page.waitForSelector('text=/Question 1/',{timeout:180000});
-    }else{await page.waitForSelector('text=/Check|Tap an answer/',{timeout:180000});}
+    }else{await page.getByRole('button',{name:/^A\)/}).waitFor({state:'visible',timeout:180000}); if(await page.getByRole('button',{name:/^[A-D]\)/}).count()!==4)throw Error('Expected four visible answer choices');}
     await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
     await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});await ctx.close();
    }

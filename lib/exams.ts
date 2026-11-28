@@ -12408,7 +12408,6 @@ const ukwolvph: ExamConfig = {
     "wphPrivacy": "GDPR & Camera Privacy",
     "wphRoad": "Road & Passenger Safety"
 },
-  premiumBenefits: ["Remaining training questions", "Practice Tests 3 and 4", "Full progress statistics and Super Amazing Mode"],
   copy: {
     guestPrompt: "to save your Wolverhampton private hire practice and review your mistakes",
     trainingHeading: "Train by topic",

@@ -2,34 +2,24 @@ require("tsx/cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { LANDING_RESUME_KEY, LANDING_RESUME_SCRIPT, syncLandingResume } = require("../lib/landingResume.ts");
-const { LANDING_TRY_FIT_SCRIPT } = require("../lib/landingTryTest.ts");
 const { examTestIds, getExamById, getExamVariant } = require("../lib/exams.ts");
 
-function beforePaint(storage, exam, arm = "a") {
+function beforePaint(storage, exam) {
   const attributes = new Map();
   const marker = { dataset: { exam }, setAttribute: (key, value) => attributes.set(key, value) };
-  const document = {
-    __ltq: arm,
-    currentScript: marker,
-    documentElement: { setAttribute() {} },
-    querySelector: () => attributes.has("data-resume") ? marker : null,
-    querySelectorAll: () => [{ closest: () => ({ getBoundingClientRect: () => ({ bottom: 450 }) }) }],
-  };
+  const document = { currentScript: marker };
   new Function("localStorage", "document", LANDING_RESUME_SCRIPT)(storage, document);
-  new Function("document", "window", "location", LANDING_TRY_FIT_SCRIPT)(document, { innerHeight: 700 }, { pathname: "/exam" });
-  return { resume: attributes.has("data-resume"), fit: document.__ltqFit };
+  return { resume: attributes.has("data-resume") };
 }
 
-test("each landing reads only its small local hint and leaves both fresh layouts eligible", () => {
+test("each landing reads only its small local hint and leaves fresh visitors on the Start layout", () => {
   const saved = { getItem(key) { assert.equal(key, LANDING_RESUME_KEY); return '["phlto","crcst"]'; } };
-  for (const arm of ["a", "b"]) {
-    for (const id of ["phlto", "crcst"]) assert.deepEqual(beforePaint(saved, id, arm), { resume: true, fit: undefined });
-    assert.deepEqual(beforePaint(saved, "rbt", arm), { resume: false, fit: true });
-    for (const data of [null, "bad JSON", "{}", "[]"]) {
-      assert.deepEqual(beforePaint({ getItem: () => data }, "phlto", arm), { resume: false, fit: true });
-    }
-    assert.deepEqual(beforePaint({ getItem() { throw Error("blocked"); } }, "rbt", arm), { resume: false, fit: true });
+  for (const id of ["phlto", "crcst"]) assert.deepEqual(beforePaint(saved, id), { resume: true });
+  assert.deepEqual(beforePaint(saved, "rbt"), { resume: false });
+  for (const data of [null, "bad JSON", "{}", "[]"]) {
+    assert.deepEqual(beforePaint({ getItem: () => data }, "phlto"), { resume: false });
   }
+  assert.deepEqual(beforePaint({ getItem() { throw Error("blocked"); } }, "rbt"), { resume: false });
 });
 
 test("local progress updates, account changes and resets maintain the hint for the right exam family", (t) => {

@@ -14,7 +14,6 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { pageEnglishLocale } from "@/lib/pageLanguage";
 import type { Language } from "@/i18n";
 import { LandingTryQuestion, type TryRichNodes } from "@/components/exam/LandingTryQuestion";
-import { LANDING_TRY_FIT_SCRIPT, LANDING_TRY_INIT_SCRIPT, landingTryFits, noteLandingTryEnrolled, settleLandingTryLayout } from "@/lib/landingTryTest";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
 
 // The homepage hero (components/HomeHero.tsx) for a non-DMV test: short
@@ -241,9 +240,8 @@ export function ExamLandingHeroClient({
   // Someone who already started this exam (signed in or guest) gets only
   // "Go to Dashboard": the question is for new visitors.
   const returning = hasSession && !heldLabel;
-  // Before paint: the arm, or today's layout where b's answers would not all
-  // fit this visitor's screen (lib/landingTryTest.ts). Hydration can strip the
-  // attribute, and a client-side move runs no inline script.
+  // Restore the returning visitor's dashboard link before paint, including
+  // after hydration or a client-side move to another landing.
   const tryExam = tryQuestion?.examId;
   const marker = useRef<HTMLScriptElement>(null);
   useLayoutEffect(() => {
@@ -253,37 +251,21 @@ export function ExamLandingHeroClient({
       const session = user || saved.isGuest || (loading && saved.userId);
       const resume = !heldLabel && !!session && hasStartedExam(saved, tryExam);
       marker.current.toggleAttribute("data-resume", resume);
-      if (resume) return;
     }
-    settleLandingTryLayout();
   });
-  // New visitors join the layout test once auth has settled (a returning
-  // visitor is never counted), and only where the card fits their screen.
-  useEffect(() => {
-    if (tryExam && !loading && !hasSession && !marker.current?.hasAttribute("data-resume") && landingTryFits()) noteLandingTryEnrolled(tryExam);
-  }, [tryExam, loading, hasSession]);
-
-  // The layout test (landingTry2, lib/landingTryTest.ts): the inline script
-  // picks the arm before paint and marks <html data-ltq>. This markup is the
-  // shipped layout (LandingIntro plus the card), which arm a keeps; for arm b
-  // globals.css hides the Start button and the chip, tightens the subtitle
-  // and pulls the card up, so one card serves both arms without a flash.
   if (tryQuestion && !returning) {
     return (
       <>
-        <script dangerouslySetInnerHTML={{ __html: LANDING_TRY_INIT_SCRIPT }} />
-        {tryQuestion.v2 ? <span data-try-first hidden /> : <script
+        {!tryQuestion.v2 && <script
           ref={marker}
           suppressHydrationWarning
           data-try-first=""
           data-exam={tryExam}
           dangerouslySetInnerHTML={{ __html: LANDING_RESUME_SCRIPT }}
         />}
-        <p className="try-sub text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-10 max-w-2xl mx-auto">{subtitle}</p>
+        <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-10 max-w-2xl mx-auto">{subtitle}</p>
         <div className="landing-try-start flex flex-col items-center gap-3">{startPill(!tryQuestion.v2)}</div>
         <LandingTryQuestion q={tryQuestion} rich={tryRich} lang={lang} onAnswer={hold} />
-        {/* Measures b's layout on this screen before paint; too long falls back to today's layout. */}
-        <script dangerouslySetInnerHTML={{ __html: LANDING_TRY_FIT_SCRIPT }} />
       </>
     );
   }

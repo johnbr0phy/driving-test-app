@@ -12,7 +12,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { ChevronRight, CheckCircle, Lock } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
-import { noteLandingTryPurchase } from "@/lib/landingTryTest";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useAuth } from "@/contexts/AuthContext";
@@ -189,7 +188,6 @@ function DashboardContent() {
         .then((data) => {
           if (!data) return;
           if (data.isPremium) {
-            noteLandingTryPurchase();
             setPremiumStatus({
               isPremium: true,
               purchasedAt: data.purchasedAt || new Date().toISOString(),

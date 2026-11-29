@@ -34,5 +34,401 @@
       "fact": "Hair-restraint exemption for counterstaff, bartenders, baristas, hosts or waitstaff preparing/serving beverages or servingfood.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "NYCF-HYG-003",
+    "category": "nyfHygiene",
+    "question": "A food worker has acute infectious diarrhea. What work assignment is allowed at the establishment?",
+    "options": [
+      "No work at the establishment",
+      "Sealed-food handling",
+      "Dishwashing duties only",
+      "Counter work away from food"
+    ],
+    "explanation": "Article 81 prohibits a person with acute infectious diarrhea from working in the food service establishment. Moving the worker to a different task does not satisfy that restriction.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(a), PDF19",
+      "fact": "No person may work in a food service establishment with acute infectious diarrhea.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-004",
+    "category": "nyfHygiene",
+    "question": "A symptom-free worker carries hepatitis A in a communicable form. How does NYC treat this worker?",
+    "options": [
+      "Excluded while communicable",
+      "Cleared if symptom-free",
+      "Assigned to cooked foods",
+      "Cleared with gloves"
+    ],
+    "explanation": "Article 81 covers carriers of the listed disease organisms in a communicable form, not just people who feel ill. The applicable isolation or exclusion period must also have ended.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(a), PDF19",
+      "fact": "Restriction includes carriers of listed disease organisms in communicable form and applies until prescribed exclusion ends.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-005",
+    "category": "nyfHygiene",
+    "question": "How should a food worker protect a small, uninfected cut on a finger while working?",
+    "options": [
+      "Waterproof bandage under a glove",
+      "Dry gauze under a loose sleeve",
+      "Disposable glove without a bandage",
+      "Adhesive bandage without a glove"
+    ],
+    "explanation": "The manual requires waterproof coverage of uninfected cuts and a single-use glove or finger cot over a bandage on a hand or finger. An infected wound is subject to the work restriction.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF23, Cuts, Wounds, and Sores",
+      "fact": "Uninfected cuts require waterproof bandages; hand and finger bandages require single-use gloves or finger cots.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-006",
+    "category": "nyfHygiene",
+    "question": "Under what condition may a NYC worker wear nail polish while working with exposed food?",
+    "options": [
+      "Wearing intact gloves",
+      "Using clear polish",
+      "Keeping nails clean",
+      "Renewing polish daily"
+    ],
+    "explanation": "Article 81 permits nail polish or artificial nails during work with exposed food only when covered by intact gloves in good repair. Polish color is not the deciding factor.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(e), PDF19",
+      "fact": "Nail polish and artificial nails require intact gloves in good repair when working with exposed food.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-007",
+    "category": "nyfHygiene",
+    "question": "How should a food worker maintain fingernail edges so the hands can be properly cleaned?",
+    "options": [
+      "Trimmed and smoothly filed",
+      "Long with rounded tips",
+      "Short with ridged tips",
+      "Coated with clear polish"
+    ],
+    "explanation": "NYC requires nails to be trimmed, filed and maintained with cleanable surfaces and edges that are not rough. Short length alone does not address rough edges.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(e), PDF19",
+      "fact": "Fingernails must be trimmed, filed, cleanable and not rough.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-008",
+    "category": "nyfHygiene",
+    "question": "A cook soils an outer garment during preparation. What clothing action does NYC require?",
+    "options": [
+      "Replace it with clean clothing",
+      "Turn the garment inside out",
+      "Keep wearing it until closing",
+      "Cover the stain with a towel"
+    ],
+    "explanation": "Food workers must change soiled or contaminated outer garments as often as needed to prevent contamination. Starting the shift in clean clothes is only part of the requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(c), PDF19",
+      "fact": "Start in clean washable outer garments and replace as necessary to prevent contamination.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-009",
+    "category": "nyfHygiene",
+    "question": "What must a sandwich maker do immediately before putting on gloves to handle ready-to-eat food?",
+    "options": [
+      "Wash hands with soap and water",
+      "Rub hands on a dry towel",
+      "Rinse the outside of the gloves",
+      "Apply hand lotion to both hands"
+    ],
+    "explanation": "NYC requires handwashing before putting on gloves used as a barrier for ready-to-eat food. New gloves do not replace clean hands.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(d), PDF19",
+      "fact": "Hands must be washed before gloves are put on as a ready-to-eat food barrier.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-010",
+    "category": "nyfHygiene",
+    "question": "A worker returns from using the toilet. When must handwashing occur before resuming food duties?",
+    "options": [
+      "Before returning to work",
+      "After donning gloves",
+      "At the next break",
+      "After the next order"
+    ],
+    "explanation": "Article 81 requires thorough handwashing after toilet use before returning to work. A work schedule or glove change does not postpone that requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(d), PDF19",
+      "fact": "Hands must be washed thoroughly after toilet use before returning to work.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-011",
+    "category": "nyfHygiene",
+    "question": "Besides the hands, which body area must food workers wash before starting work under NYC rules?",
+    "options": [
+      "Exposed areas of arms",
+      "Covered areas of shoulders",
+      "Entire upper body",
+      "Covered areas of legs"
+    ],
+    "explanation": "Article 81 includes exposed areas of the arms in the washing requirement. Washing only the fingertips leaves relevant exposed areas unclean.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(d), PDF19",
+      "fact": "Wash hands and exposed areas of arms thoroughly with soap and water before work.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-012",
+    "category": "nyfHygiene",
+    "question": "Which method does the NYC manual identify for drying hands after proper handwashing at work?",
+    "options": [
+      "Disposable paper towels",
+      "Shared hand towel",
+      "Clean apron corner",
+      "Reusable pocket cloth"
+    ],
+    "explanation": "The manual calls for disposable paper towels or a hot air dryer. A shared towel or work garment can recontaminate washed hands.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF22, Steps of Proper Hand Washing",
+      "fact": "Dry hands on disposable paper towels or a hot air dryer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-013",
+    "category": "nyfHygiene",
+    "question": "How should a food worker use hand sanitizer in relation to proper handwashing during work?",
+    "options": [
+      "As an additional measure",
+      "As a replacement after toilet use",
+      "As a replacement before gloves",
+      "As a substitute when hands look clean"
+    ],
+    "explanation": "The manual allows hand sanitizer in addition to proper handwashing. It expressly says not to use sanitizer as a substitute.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF23, The Don't Habits, item 5",
+      "fact": "Hand sanitizer may supplement but not substitute for handwashing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-014",
+    "category": "nyfHygiene",
+    "question": "Which item provides a suitable barrier when a worker picks up a ready-to-eat pastry?",
+    "options": [
+      "Food-grade deli paper",
+      "Reusable wiping cloth",
+      "Paper towel from a pocket",
+      "Clean sleeve of a uniform"
+    ],
+    "explanation": "Article 81 permits suitable utensils, food-grade gloves, waxed paper or an equivalent barrier. Deli paper provides the barrier without hand contact with the pastry.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(j), PDF10; manual PDF23, Bare hand contact",
+      "fact": "Suitable food-grade barriers must prevent bare-hand contact; manual includes deli paper.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-015",
+    "category": "nyfHygiene",
+    "question": "For which task does NYC allow bare-hand contact when the stated cooking will follow?",
+    "options": [
+      "Shaping meat for required cooking",
+      "Garnishing a cooked steak",
+      "Slicing bread for immediate service",
+      "Portioning washed salad greens"
+    ],
+    "explanation": "The bare-hand-contact prohibition has an exception when the food will later receive the minimum required heat treatment. Foods being served ready to eat do not meet that exception.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(j), PDF10",
+      "fact": "Food may have bare-hand contact if it will be heated to the minimum temperature required by 81.09.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-016",
+    "category": "nyfHygiene",
+    "question": "A worker handles garbage while wearing disposable food gloves. What must happen before food preparation resumes?",
+    "options": [
+      "Wash hands and use fresh gloves",
+      "Wash gloves and reuse them",
+      "Cover used gloves with new ones",
+      "Wipe gloves with a fresh towel"
+    ],
+    "explanation": "Article 81 requires changing gloves after handling garbage and handwashing after soiling hands. Washing or covering used gloves does not meet those requirements.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(j), PDF10; 81.13(d), PDF19",
+      "fact": "Change gloves after garbage handling; wash hands when soiled before returning to work and before barrier gloves.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-017",
+    "category": "nyfHygiene",
+    "question": "A worker develops an illness that could spread through food. Who should the worker inform at work?",
+    "options": [
+      "Food-service supervisor",
+      "Food delivery driver",
+      "Equipment service contractor",
+      "Restaurant reservation customer"
+    ],
+    "explanation": "The manual makes the employee responsible for informing the supervisor of illness. That enables the supervisor to apply the appropriate work restriction.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF23, Exclusion of sick Employees",
+      "fact": "Employees must inform the supervisor in case of illness.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-018",
+    "category": "nyfHygiene",
+    "question": "A worker has not reported illness. What health responsibility still belongs to the supervisor?",
+    "options": [
+      "Watch for signs of illness",
+      "Rely on illness reports",
+      "Check cooks alone",
+      "Wait for a customer complaint"
+    ],
+    "explanation": "The manual requires supervisors to remain vigilant for signs of illness as well as training workers to report it. A lack of a report does not remove this responsibility.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF23, Exclusion of sick Employees",
+      "fact": "Supervisors should be vigilant and observe signs indicating employees may be sick.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-019",
+    "category": "nyfHygiene",
+    "question": "What type of beverage container may a NYC food worker use in a food preparation area?",
+    "options": [
+      "Closed container",
+      "Open coffee mug",
+      "Uncovered drinking glass",
+      "Wide uncovered bowl"
+    ],
+    "explanation": "Article 81 permits workers to drink from closed containers as an exception to the food-area eating and drinking restriction. An open mug or glass does not meet that exception.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(h), PDF19",
+      "fact": "Workers may drink beverages in closed containers in food preparation areas.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-020",
+    "category": "nyfHygiene",
+    "question": "Where does NYC prohibit food workers from using electronic cigarettes on a food establishment's premises?",
+    "options": [
+      "Indoor and outdoor areas",
+      "Kitchens only",
+      "Exposed-food areas only",
+      "Indoor customer areas only"
+    ],
+    "explanation": "Article 81 prohibits food workers from using electronic cigarettes in any indoor or outdoor area of the premises used by the establishment. The rule is broader than food preparation areas.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.13(g), PDF19",
+      "fact": "Food workers may not use electronic cigarettes in any indoor or outdoor establishment area.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-021",
+    "category": "nyfHygiene",
+    "question": "A cook is leaving the food area to use the bathroom. What should happen to the apron?",
+    "options": [
+      "Remove it and store it properly",
+      "Keep it on under a jacket",
+      "Reverse it before leaving",
+      "Fold its front into the waistband"
+    ],
+    "explanation": "The manual instructs food workers to remove and properly store aprons when leaving the food area, including bathroom trips. This helps prevent contamination of work clothing.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF22, Proper Work Attire",
+      "fact": "Remove and store apron properly when leaving food area, including for bathroom use.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-022",
+    "category": "nyfHygiene",
+    "question": "Where should employees keep their personal clothing and belongings during a food preparation shift?",
+    "options": [
+      "Designated storage away from food",
+      "Shelf beside unwrapped ingredients",
+      "Unused food preparation counter",
+      "Empty bin beneath the serving line"
+    ],
+    "explanation": "The manual directs workers to keep personal clothing and belongings away from food-handling and storage areas. Employers must provide adequate storage for those items.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF22, Proper Work Attire",
+      "fact": "Keep personal clothing and items away from food handling/storage; employers provide storage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-023",
+    "category": "nyfHygiene",
+    "question": "Which utensil should a cook use when tasting food during preparation to check the seasoning?",
+    "options": [
+      "Clean, sanitized tasting spoon",
+      "Serving spoon returned after tasting",
+      "Spoon wiped with a dry towel",
+      "Spoon rinsed briefly in cold water"
+    ],
+    "explanation": "The manual calls for a clean, sanitized utensil whenever food is tasted during processing. A spoon that has contacted the mouth cannot be returned to the food.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF33, Food preparation precautions, tasting foods",
+      "fact": "When tasting foods during processing, use a clean sanitized utensil.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HYG-024",
+    "category": "nyfHygiene",
+    "question": "A customer tells a server about a food intolerance. Who must receive that information for preparation?",
+    "options": [
+      "Kitchen staff preparing the meal",
+      "Cashier processing the payment",
+      "Host managing table assignments",
+      "Supplier delivering tomorrow's food"
+    ],
+    "explanation": "The current NYC poster directs servers to communicate a food allergy or intolerance to kitchen staff. Relaying it only to staff handling seating or payment does not inform those preparing the meal.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
+      "locator": "PDF1, If a Customer Says They Have a Food Allergy or Intolerance",
+      "fact": "Communicate the food allergy or intolerance to kitchen staff.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

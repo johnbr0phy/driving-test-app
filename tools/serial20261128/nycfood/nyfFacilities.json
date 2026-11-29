@@ -34,5 +34,473 @@
       "fact": "Exterminator must be licensed by NYSDEC.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "NYCF-FAC-003",
+    "category": "nyfFacilities",
+    "question": "How often must restaurant staff inspect premises and incoming supplies for evidence of pests?",
+    "options": [
+      "Daily",
+      "Weekly",
+      "Twice monthly",
+      "At each permit renewal"
+    ],
+    "explanation": "The permittee must inspect the premises and incoming food and supplies daily. Visits by the contracted pest professional do not replace these routine checks.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(b)(1), PDF24",
+      "fact": "Daily premises and incoming food/supply inspections for pests.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-004",
+    "category": "nyfFacilities",
+    "question": "What minimum preventive service frequency must the restaurant pest-management contract provide when requested by inspectors?",
+    "options": [
+      "Monthly",
+      "Quarterly",
+      "Every six months",
+      "Annually"
+    ],
+    "explanation": "The contract must provide at least monthly preventive inspections and services. Pest sightings also require services to eliminate the infestation.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(b)(2), PDF25",
+      "fact": "Contract provides at least monthly preventive inspections/services.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-005",
+    "category": "nyfFacilities",
+    "question": "Without another pest barrier, what is the largest permitted gap beneath an exterior restaurant door?",
+    "options": [
+      "1/8 inch",
+      "1/4 inch",
+      "1/2 inch",
+      "3/4 inch"
+    ],
+    "explanation": "An exterior door must have an effective barrier or a gap no larger than one-eighth inch. This requirement helps keep rodents from entering.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(b)(3), PDF25",
+      "fact": "Outside doors have barriers or space no larger than one eighth inch.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-006",
+    "category": "nyfFacilities",
+    "question": "A dated sticky monitoring station has caught one cockroach. When must it be removed?",
+    "options": [
+      "As soon as it contains the pest",
+      "At the next monthly service",
+      "When every adhesive area is covered",
+      "After three consecutive positive checks"
+    ],
+    "explanation": "Monitoring traps and stations must be removed as soon as they contain one or more pests. Their scheduled discard date does not permit leaving a captured pest in place.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(b)(4), PDF25",
+      "fact": "Pest monitoring stations removed as soon as containing one or more pests.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-007",
+    "category": "nyfFacilities",
+    "question": "Why do rodents repeatedly gnaw on wood, packaging and other materials around a storeroom?",
+    "options": [
+      "To wear down growing front teeth",
+      "To release moisture from materials",
+      "To sharpen the claws used for digging",
+      "To attract other rodents with noise"
+    ],
+    "explanation": "Rodents gnaw to grind down front teeth that keep growing. Gnaw marks therefore provide evidence of rodent activity rather than simple package wear.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Integrated Pest Management: Gnawing, PDF43",
+      "fact": "Rodent gnawing grinds down continuously growing front teeth.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-008",
+    "category": "nyfFacilities",
+    "question": "When is pesticide spraying prohibited even if a licensed professional is doing the work?",
+    "options": [
+      "While nearby food is being prepared",
+      "After the kitchen closes",
+      "Before supplies are unpacked",
+      "While the dining room is empty"
+    ],
+    "explanation": "Pesticides cannot be sprayed in preparation or service areas while food is being prepared or served. Licensed application still must follow restrictions that prevent food contamination.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(d)(2), PDF25",
+      "fact": "No spraying in preparation/service areas during food processing/preparation/service or with unprotected food/utensils.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-009",
+    "category": "nyfFacilities",
+    "question": "Which type of pest-control installation is prohibited in a NYC restaurant under the Health Code?",
+    "options": [
+      "Unlocked bait station",
+      "Dated sticky insect monitor",
+      "Rodent barrier on an outside door",
+      "Trap checked by a licensed professional"
+    ],
+    "explanation": "Unprotected or unlocked bait stations are prohibited. Monitoring devices and physical exclusion can be components of an integrated pest-management program.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(d)(4), PDF25",
+      "fact": "Unprotected or unlocked bait stations prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-010",
+    "category": "nyfFacilities",
+    "question": "How must garbage containers be closed while stored before street placement and collection?",
+    "options": [
+      "With tightly fitting lids secured",
+      "With loose lids resting on top",
+      "With cardboard over the rim",
+      "With open tops under a canopy"
+    ],
+    "explanation": "Waste awaiting removal must be in watertight, pest-resistant containers with tight lids securely fastened. Simply sheltering an open container does not exclude pests.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.24(a), PDF25",
+      "fact": "Before street placement garbage in watertight rodent/insect resistant containers with securely fastened tight lids.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-011",
+    "category": "nyfFacilities",
+    "question": "What minimum illumination is required where workers prepare food and use knives or slicers?",
+    "options": [
+      "50 foot-candles",
+      "10 foot-candles",
+      "20 foot-candles",
+      "30 foot-candles"
+    ],
+    "explanation": "Food preparation and processing surfaces need at least 50 foot-candles, or 540 lux. Lower levels apply to some other areas, such as storage and self-service displays.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.19(a)(1), PDF22",
+      "fact": "Food preparation/processing and knife/slicer work surfaces at least 540 lux/50 foot candles.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-012",
+    "category": "nyfFacilities",
+    "question": "How must a breakable light bulb over an exposed food preparation surface be protected?",
+    "options": [
+      "Shatterproof coating or enclosure",
+      "Higher wattage and a dimmer",
+      "Reflective shade open underneath",
+      "Colored glass and a ceramic socket"
+    ],
+    "explanation": "Breakable lighting near food must be rendered shatterproof or shielded and encased. The protection must keep fragments from falling into food or onto food-contact surfaces.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.19(b), PDF23",
+      "fact": "Lighting that may shatter and contaminate food must be shatterproof or shielded/encased.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-013",
+    "category": "nyfFacilities",
+    "question": "What must the design and installation of a kitchen ventilation hood prevent during cooking?",
+    "options": [
+      "Grease or condensate dripping onto food",
+      "Fresh air entering the preparation area",
+      "Steam being carried toward the exhaust",
+      "Warm air moving through the hood"
+    ],
+    "explanation": "Hoods must prevent accumulated grease or condensation from dripping onto food or food-contact surfaces. Removing heat, steam and fumes is part of proper ventilation.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.19(c)(2), PDF23",
+      "fact": "Hoods prevent grease/condensate collecting on walls/ceilings and dripping onto food/contact surfaces.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-014",
+    "category": "nyfFacilities",
+    "question": "Which plumbing protection prevents contaminated liquid from being drawn backward into the drinking-water supply?",
+    "options": [
+      "Backflow prevention device",
+      "Grease interceptor",
+      "Waste-line cleanout",
+      "Drain strainer"
+    ],
+    "explanation": "Fixtures connected to potable water need design features or devices that prevent backflow, siphonage and cross-connections. A grease interceptor treats waste and does not protect the incoming drinking-water line.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.20(a), PDF23",
+      "fact": "Potable fixtures designed/equipped to prevent backflow/siphonage/cross-connection.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-015",
+    "category": "nyfFacilities",
+    "question": "What kind of waste connection is required between an ice machine and the sewage system?",
+    "options": [
+      "Indirect drain",
+      "Direct sewer drain",
+      "Submerged drain hose",
+      "Pressurized return line"
+    ],
+    "explanation": "Food storage and processing equipment must not drain through a direct connection to the sewage system. An indirect drain interrupts the path by which sewage could back up into equipment.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.20(b)(1), PDF23; 81.03(z), PDF5",
+      "fact": "Hot/cold storage and food processing equipment requires indirect waste connection.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-016",
+    "category": "nyfFacilities",
+    "question": "Which route prevents a restaurant from using one toilet facility for both patrons and employees?",
+    "options": [
+      "Access through the food preparation area",
+      "Access through the customer dining area",
+      "Access through a public entrance corridor",
+      "Access through a lobby beside the dining room"
+    ],
+    "explanation": "Shared facilities are not allowed when patrons must pass through kitchens, preparation, storage or utensil-washing areas. A route through the dining area does not create that restriction.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.22(d), PDF24",
+      "fact": "Shared toilets prohibited if patrons must walk through kitchen/prep/storage/utensil washing areas.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-017",
+    "category": "nyfFacilities",
+    "question": "Who must have toilet facilities available at a restaurant, regardless of the patron seating threshold?",
+    "options": [
+      "Employees",
+      "Delivery drivers",
+      "Passersby",
+      "People waiting for takeaway orders"
+    ],
+    "explanation": "The Health Code requires toilet facilities for employees. The separate seating-capacity rules govern patron facilities and do not remove the employee requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.22(a), PDF24",
+      "fact": "Toilet facilities required for employees.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-018",
+    "category": "nyfFacilities",
+    "question": "How long must a metering hand-washing faucet run without requiring the user to reactivate it?",
+    "options": [
+      "At least 15 seconds",
+      "At least 5 seconds",
+      "At least 10 seconds",
+      "At least 30 seconds"
+    ],
+    "explanation": "A metering, self-closing or slow-closing faucet must provide at least 15 seconds of flow without reactivation. This is a faucet performance requirement, not the complete hand-washing procedure.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.21(a)(3), PDF24",
+      "fact": "Self-closing/slow-closing/metering faucet flow at least15seconds without reactivation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-019",
+    "category": "nyfFacilities",
+    "question": "Which use is permitted for a designated hand-washing sink in a NYC restaurant?",
+    "options": [
+      "Washing employees' hands",
+      "Thawing wrapped frozen fish",
+      "Rinsing knives between ingredients",
+      "Filling a floor-cleaning bucket"
+    ],
+    "explanation": "A hand-washing sink is reserved for hand washing. Food preparation, utensil washing and utility work require other appropriate facilities.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.21(a)(2), PDF24",
+      "fact": "Hand washing sinks not used for other purposes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-020",
+    "category": "nyfFacilities",
+    "question": "What language requirement applies to signs directing restaurant employees to wash hands after toilet use?",
+    "options": [
+      "English and other languages workers need",
+      "English regardless of staff comprehension",
+      "Only the language used by customers",
+      "Only the manager's preferred language"
+    ],
+    "explanation": "Signs must be in English and any other languages necessary for all food workers to understand them. They must be conspicuous near or above hand-washing sinks.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.21(c), PDF24",
+      "fact": "Wash hand signs English and all languages necessary understood by all foodworkers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-021",
+    "category": "nyfFacilities",
+    "question": "Where may a restaurant locate an area for employees to change clothes and use lockers?",
+    "options": [
+      "Apart from preparation, storage and washing",
+      "Within the dry food storeroom",
+      "Beside the dishwashing machine",
+      "Within the food preparation room"
+    ],
+    "explanation": "Dressing and locker areas cannot be in preparation, food storage or ware-washing areas. The separation protects operations from clothing and personal belongings.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(b)(3), PDF20",
+      "fact": "Dressing/locker areas not located in food preparation/storage/ware washing areas.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-022",
+    "category": "nyfFacilities",
+    "question": "When must a food protection certificate holder be present to supervise a restaurant's food preparation?",
+    "options": [
+      "Throughout all hours of operation",
+      "Only during the busiest meal service",
+      "Only when an inspection is expected",
+      "During the opening inspection each day"
+    ],
+    "explanation": "A certificate holder must be on the premises and supervise food preparation during all operating hours. Being available by phone would not satisfy the on-site requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.15(a), PDF19",
+      "fact": "Certificate holder on premises supervising all food preparation during all operating hours.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-023",
+    "category": "nyfFacilities",
+    "question": "Which proposed location cannot receive a NYC food service establishment permit under Article 81?",
+    "options": [
+      "Private residential apartment",
+      "Commercial shared kitchen",
+      "Commercial building storefront",
+      "Restaurant space inside an office building"
+    ],
+    "explanation": "NYC does not issue a food service establishment permit for a private home or apartment. Separate rules for certain home processors do not create a restaurant-permit exception.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(a)(1), PDF20",
+      "fact": "Food service establishment permit not issued for private home/apartment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-024",
+    "category": "nyfFacilities",
+    "question": "A caterer rents shared kitchen space without Agriculture and Markets licensing. What authorization is required?",
+    "options": [
+      "Its own food service permit",
+      "Only the kitchen operator's permit",
+      "Only the kitchen rental agreement",
+      "Its landlord's written permission"
+    ],
+    "explanation": "Each shared-kitchen user needs a food service establishment permit unless licensed or regulated by Agriculture and Markets. The kitchen operator's permit does not automatically cover its users.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.05(g)-(h), PDF8",
+      "fact": "Shared kitchen users need individual permits unless Agriculture and Markets regulated/licensed.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-025",
+    "category": "nyfFacilities",
+    "question": "A manager suspects a customer's illness came from restaurant food. When must the Health Department be notified?",
+    "options": [
+      "Immediately upon suspicion",
+      "After medical confirmation",
+      "After another similar complaint",
+      "At the next routine inspection"
+    ],
+    "explanation": "The owner or person in charge must notify the Department immediately when there is reason to suspect food-related illness. A confirmed diagnosis or multiple complaints is not required first.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.43(a), PDF29",
+      "fact": "Reason to suspect food-related illness requires immediate Department notification.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-026",
+    "category": "nyfFacilities",
+    "question": "A power failure may leave restaurant food outside safe limits. Whom must the manager immediately notify?",
+    "options": [
+      "NYC Health Department",
+      "NYS Agriculture and Markets",
+      "Restaurant food supplier",
+      "Building landlord only"
+    ],
+    "explanation": "The owner or person in charge must immediately notify the Health Department of an occurrence that could contaminate food or place it outside temperature limits. Power outages, fires and floods are examples.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.43(b), PDF29",
+      "fact": "Occurrence possibly causing contamination or out-of-temperature food including power outage requires immediate Department notification.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-027",
+    "category": "nyfFacilities",
+    "question": "Which animal may accompany its handler into a restaurant's indoor dining area under Article 81?",
+    "options": [
+      "Service dog trained to assist its handler",
+      "Pet cat carried in a closed carrier",
+      "Small pet dog held on a short leash",
+      "Pet rabbit carried by its owner"
+    ],
+    "explanation": "Trained service animals assisting a disabled person are excepted from the prohibition on live animals. A pet does not qualify merely because it is restrained or carried.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.25, PDF26",
+      "fact": "Live animal prohibition exception for service dogs or other trained animals accompanying disabled persons.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-028",
+    "category": "nyfFacilities",
+    "question": "Which detail must restaurant records identify for its contracted pest-management professional?",
+    "options": [
+      "State license number",
+      "Insurance policy number",
+      "Employee payroll number",
+      "Federal food-facility number"
+    ],
+    "explanation": "Records must identify the exterminator, including the state environmental conservation license number, services and contract dates. An insurance policy number does not replace the required licensing information.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(b)(2), PDF25",
+      "fact": "On-site records include exterminator name, address, DEC license number, services and contract effective dates.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

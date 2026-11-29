@@ -34,5 +34,473 @@
       "fact": "Aw measures free moisture using vapor pressure ratio.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "NYCF-HAZ-003",
+    "category": "nyfHazards",
+    "question": "A broken glass leaves fragments in a bowl of rice. Which hazard is present?",
+    "options": [
+      "Physical contamination",
+      "Chemical contamination",
+      "Bacterial infection",
+      "Parasitic infection"
+    ],
+    "explanation": "Glass fragments are foreign objects that can injure someone eating the food. The Food Protection Training Manual classifies them as physical hazards.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF11, Physical Hazards",
+      "fact": "Glass fragments in food are physical hazards.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-004",
+    "category": "nyfHazards",
+    "question": "A worker accidentally splashes detergent into soup. How is this food safety hazard classified?",
+    "options": [
+      "Chemical hazard",
+      "Physical hazard",
+      "Bacterial hazard",
+      "Viral hazard"
+    ],
+    "explanation": "A cleaning chemical introduced into food is a chemical hazard. It does not need to contain disease-causing organisms to make food unsafe.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF11, Chemical hazards",
+      "fact": "Cleaning chemicals accidentally introduced into food create chemical hazards.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-005",
+    "category": "nyfHazards",
+    "question": "What must a foodborne virus enter before it can reproduce and increase in number?",
+    "options": [
+      "Living host cells",
+      "Cooked rice",
+      "Dairy foods",
+      "Canned vegetables"
+    ],
+    "explanation": "Viruses use cells in a host to reproduce. Food can carry viruses, but they do not multiply in the food itself.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF16, Viruses",
+      "fact": "Viruses cannot reproduce in food and use host cells to duplicate themselves.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-006",
+    "category": "nyfHazards",
+    "question": "Which location can harbor Staphylococcus aureus in a food worker who appears healthy?",
+    "options": [
+      "Nose and throat",
+      "Lungs and heart",
+      "Teeth and gums",
+      "Liver and spleen"
+    ],
+    "explanation": "The manual identifies healthy human carriers, including the nose and throat, as sources of Staphylococcus aureus. Looking healthy does not mean a worker cannot contaminate food.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF18, Staphylococcal gastroenteritis, Source",
+      "fact": "Healthy humans may carry S. aureus in nose, throat, hair and infected skin lesions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-007",
+    "category": "nyfHazards",
+    "question": "Which organism is particularly associated with foodborne illness from contaminated poultry and eggs?",
+    "options": [
+      "Salmonella enteritidis",
+      "Vibrio parahaemolyticus",
+      "Anisakis simplex",
+      "Cyclospora cayetanensis"
+    ],
+    "explanation": "The manual associates Salmonella enteritidis with poultry and eggs. Vibrio parahaemolyticus is associated with shellfish.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF18, Salmonellosis, Foods involved",
+      "fact": "Chicken, other poultry and eggs are foods involved in Salmonella enteritidis illness.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-008",
+    "category": "nyfHazards",
+    "question": "Which food is especially associated with Bacillus cereus illness among these menu items?",
+    "options": [
+      "Cooked rice",
+      "Raw oysters",
+      "Fresh tuna",
+      "Smoked salmon"
+    ],
+    "explanation": "Bacillus cereus is associated with rice and other starchy foods in the manual. Raw shellfish is a more characteristic source of Vibrio illness.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF20, Bacillus cereus gastroenteritis, Foods involved",
+      "fact": "Rice, pasta, potatoes and other starchy foods are associated with B. cereus.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-009",
+    "category": "nyfHazards",
+    "question": "Which organism is a characteristic concern when customers eat raw or partially cooked shellfish?",
+    "options": [
+      "Vibrio parahaemolyticus",
+      "Trichinella spiralis",
+      "Bacillus cereus",
+      "Clostridium perfringens"
+    ],
+    "explanation": "The manual identifies raw or partially cooked shellfish as foods involved in Vibrio parahaemolyticus illness. Trichinella is associated with pork and certain wild game.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF20, Vibrio parahaemolyticus gastroenteritis",
+      "fact": "V. parahaemolyticus is associated with raw or partially cooked shellfish.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-010",
+    "category": "nyfHazards",
+    "question": "Which parasite is associated with raw marine fish used for sushi or ceviche?",
+    "options": [
+      "Anisakis simplex",
+      "Trichinella spiralis",
+      "Cyclospora cayetanensis",
+      "Giardia intestinalis"
+    ],
+    "explanation": "The manual associates Anisakis simplex with raw, undercooked or improperly frozen marine fish. Trichinella is associated with pork and wild game.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF21, Anisakiasis, Source and Foods involved",
+      "fact": "Anisakis simplex is associated with marine fish consumed raw or undercooked.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-011",
+    "category": "nyfHazards",
+    "question": "What substance produced through bacterial activity in tuna is responsible for scombroid poisoning?",
+    "options": [
+      "Histamine",
+      "Mercury",
+      "Sulfites",
+      "Botulinum toxin"
+    ],
+    "explanation": "Scombroid poisoning involves histamine formation in susceptible fish such as tuna. It is distinct from botulism and chemical contamination by cleaning products.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF19, Scombroid poisoning",
+      "fact": "Bacteria help produce histamine in fish associated with scombroid poisoning.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-012",
+    "category": "nyfHazards",
+    "question": "Which organ is specifically affected by hepatitis A, a virus that can spread through food?",
+    "options": [
+      "Liver",
+      "Lungs",
+      "Kidneys",
+      "Pancreas"
+    ],
+    "explanation": "The manual explains that hepatitis A affects the liver. Contamination from human feces can introduce the virus into food or water.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF16, Viruses; PDF20, Hepatitis A",
+      "fact": "Hepatitis A affects the liver and can be transmitted through fecally contaminated food or water.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-013",
+    "category": "nyfHazards",
+    "question": "Which ingredient appears among the nine common allergens on NYC's updated food allergy poster?",
+    "options": [
+      "Sesame",
+      "Mustard",
+      "Celery",
+      "Lupin"
+    ],
+    "explanation": "Sesame is included on the updated NYC food allergy poster. Allergy checks must cover sesame ingredients as well as foods such as milk, eggs and peanuts.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-safety-updates-presentation.pdf",
+      "locator": "PDF5, NYC Food allergies can be serious poster image",
+      "fact": "Nine listed allergens include sesame, peanuts, eggs, tree nuts, milk, fish, wheat, shellfish and soy.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-014",
+    "category": "nyfHazards",
+    "question": "Which cooking practice can transfer an allergen to food that does not contain that ingredient?",
+    "options": [
+      "Sharing fryer oil",
+      "Changing gloves",
+      "Separate utensils",
+      "Covering meals"
+    ],
+    "explanation": "NYC allergy guidance identifies shared fryer oil as a source of cross-contact. An ingredient can reach another dish even when that dish does not list it in its recipe.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
+      "locator": "PDF1, Prevent Cross-Contact",
+      "fact": "Sources of allergen cross-contact include shared surfaces, fryer oils and cooking splatter.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-015",
+    "category": "nyfHazards",
+    "question": "A nut garnish is removed from a finished salad for an allergic customer. What remains possible?",
+    "options": [
+      "Reaction to trace residue",
+      "Reaction only to whole nuts",
+      "Protection from salad dressing",
+      "Protection from refrigeration"
+    ],
+    "explanation": "Picking nuts out does not make a dish suitable for someone with that allergy. Even a tiny remaining amount can cause a severe reaction.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
+      "locator": "PDF1, Prevent Cross-Contact",
+      "fact": "Picking nuts out of salad is unsafe because even a tiny allergen amount can cause a severe reaction.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-016",
+    "category": "nyfHazards",
+    "question": "A server cannot confirm whether a sauce contains milk. What should the customer be told?",
+    "options": [
+      "Ingredient status is uncertain",
+      "Milk is probably absent",
+      "Cooking should remove the risk",
+      "A small serving should be safe"
+    ],
+    "explanation": "The NYC poster says to tell customers when staff are unsure whether a menu item contains the food. Customers must be able to make an informed decision.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
+      "locator": "PDF1, If a Customer Says They Have a Food Allergy or Intolerance",
+      "fact": "Tell customers when uncertain whether a menu item contains the food; let them make an informed decision.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-017",
+    "category": "nyfHazards",
+    "question": "A customer develops an allergic reaction after eating. Which response does NYC allergy guidance specify?",
+    "options": [
+      "Call 911 immediately",
+      "Call 311 for help",
+      "Call the supplier",
+      "Call the manager first"
+    ],
+    "explanation": "The NYC Food Allergies and Intolerances poster directs staff to call 911 if a customer has an allergic reaction. Administrative contacts do not replace emergency help.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
+      "locator": "PDF1, emergency instruction",
+      "fact": "If a customer has an allergic reaction, call 911.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-018",
+    "category": "nyfHazards",
+    "question": "Which menus must include the required allergy or intolerance information for a NYC restaurant?",
+    "options": [
+      "Printed and online menus",
+      "Printed menus on tables only",
+      "Menus for catered events only",
+      "Online delivery menus only"
+    ],
+    "explanation": "NYC requires the information on all menus, including online menus and third-party delivery platforms. The statement or information must be in the same language as the menu.",
+    "source": {
+      "url": "https://www.nyc.gov/site/doh/business/food-operators/required-signs.page",
+      "locator": "Food Allergies and Intolerances Sign and Menu Statement, Menu Statement",
+      "fact": "All menus, including online and third-party delivery menus, must include required allergy/intolerance information.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-019",
+    "category": "nyfHazards",
+    "question": "Which languages must a NYC restaurant use for its required food allergy and intolerance sign?",
+    "options": [
+      "Languages spoken by workers",
+      "English regardless of staff",
+      "Languages on the beverage list",
+      "English and Spanish exclusively"
+    ],
+    "explanation": "The sign must be visible to all food workers in preparation and service areas and provided in languages spoken by workers. A fixed language pair may not meet that need.",
+    "source": {
+      "url": "https://www.nyc.gov/site/doh/business/food-operators/required-signs.page",
+      "locator": "Food Allergies and Intolerances Sign",
+      "fact": "Sign must be posted in preparation and service areas visible to workers and in languages spoken by workers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-020",
+    "category": "nyfHazards",
+    "question": "When starting a HACCP plan, what should the team identify along the food preparation process?",
+    "options": [
+      "Hazards and risks",
+      "Critical limits",
+      "Monitoring procedures",
+      "Corrective action plans"
+    ],
+    "explanation": "Hazard analysis identifies what could make food unsafe at each stage and assesses the risks. The manual places this before identifying critical control points.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF35, Seven Steps of HACCP, step 1",
+      "fact": "Identify hazards and assess severity and risks using recipes and a preparation flow chart.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-021",
+    "category": "nyfHazards",
+    "question": "Which description identifies a critical control point within a food preparation process under HACCP?",
+    "options": [
+      "Step requiring a hazard control",
+      "Limit defining safe operation",
+      "Check that a plan is effective",
+      "Record demonstrating compliance"
+    ],
+    "explanation": "A critical control point is a step where action must prevent, reduce or eliminate a hazard. A critical limit is the criterion used at that point, rather than the step itself.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF35, Seven Steps of HACCP, step 2",
+      "fact": "CCPs are steps where action must be taken to prevent, reduce or eliminate a hazard.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-022",
+    "category": "nyfHazards",
+    "question": "A HACCP plan sets an acceptable measurable boundary at a control point. What is this called?",
+    "options": [
+      "Critical limit",
+      "Control point",
+      "Flow chart",
+      "Monitoring"
+    ],
+    "explanation": "Critical limits define the criteria that must be met to control a hazard. Monitoring checks whether the process meets those criteria.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF35, Seven Steps of HACCP, step 3",
+      "fact": "Set criteria to establish control, called critical limits.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-023",
+    "category": "nyfHazards",
+    "question": "A cook checks whether a process meets its established critical limit. Which HACCP activity is occurring?",
+    "options": [
+      "Monitoring a control point",
+      "Choosing a corrective action",
+      "Identifying a new hazard",
+      "Verifying the whole system"
+    ],
+    "explanation": "Monitoring checks conditions at a critical control point against established criteria. Verification examines whether the overall system works as planned.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF35, Seven Steps of HACCP, step 4; PDF36, step 6",
+      "fact": "Monitoring determines whether actions control hazards at each critical control point.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-024",
+    "category": "nyfHazards",
+    "question": "HACCP monitoring shows that a critical limit was missed. What must happen at that point?",
+    "options": [
+      "Immediate corrective action",
+      "Routine plan renewal",
+      "Annual system verification",
+      "Next scheduled hazard analysis"
+    ],
+    "explanation": "The manual calls for immediate corrective action when monitoring shows hazards are not controlled. Routine review cannot substitute for dealing with the failed control.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF36, Seven Steps of HACCP, step 5",
+      "fact": "Immediate corrective action is required when hazards are not controlled at critical control points.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-025",
+    "category": "nyfHazards",
+    "question": "Which HACCP activity assesses whether the overall system works and corrective actions are being taken?",
+    "options": [
+      "Verification",
+      "Monitoring",
+      "Analysis",
+      "Record keeping"
+    ],
+    "explanation": "Verification reviews whether the system operates as planned and produces safe food. Routine monitoring measures the conditions at individual control points.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF36, Seven Steps of HACCP, step 6",
+      "fact": "Verification reviews that the system works, hazards are identified and corrective actions are taken.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-026",
+    "category": "nyfHazards",
+    "question": "How long must NYC establishments retain HACCP records after the food has been consumed?",
+    "options": [
+      "At least 90 days",
+      "At least 30 days",
+      "At least 60 days",
+      "At least 120 days"
+    ],
+    "explanation": "Article 81 requires records and logs for at least 90 days after consumption. They demonstrate that the HACCP plan was properly implemented.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.06(b)(4), PDF9",
+      "fact": "HACCP records/logs must be maintained at least 90 days after consumption.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-027",
+    "category": "nyfHazards",
+    "question": "When must a required HACCP plan receive approval from the NYC Health Department before use?",
+    "options": [
+      "Before implementation",
+      "After a trial run",
+      "At the next inspection",
+      "After an annual review"
+    ],
+    "explanation": "A required HACCP plan must be submitted and approved before implementation. Starting a trial production run does not replace prior approval.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.06(b)(2), PDF8",
+      "fact": "A required HACCP plan must be submitted to and approved by the Department prior to implementation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-028",
+    "category": "nyfHazards",
+    "question": "Where must a NYC establishment keep its approved HACCP plan available for inspection on request?",
+    "options": [
+      "At the establishment",
+      "With the supplier",
+      "With the distributor",
+      "At a training office"
+    ],
+    "explanation": "Article 81 requires the approved plan to remain at the establishment and be available to Department inspectors on request. A copy held only by an outside organization does not meet this requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.06(b)(2), PDF8",
+      "fact": "HACCP plan must be maintained at the establishment and available to Department inspectors on request.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

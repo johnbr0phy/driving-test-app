@@ -252,6 +252,20 @@
   }
 
   /* Food manager theme: amber */
+  /* NYC Food Protection: warm gray, 8.48:1 white-text contrast. */
+  [data-theme="nycfood"] {
+    --brand: 27 5% 30%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 27 5% 95%;
+    --brand-hover: 27 5% 24%;
+    --brand-dark: 27 5% 25%;
+    --brand-darker: 27 5% 16%;
+    --brand-muted: 27 5% 72%;
+    --brand-border: 27 5% 78%;
+    --brand-border-light: 27 5% 88%;
+    --brand-gradient-to: 27 5% 95%;
+  }
+
   [data-theme="foodmgr"] {
     --brand: 42 90% 31.1%;
     --brand-foreground: 0 0% 100%;
@@ -8587,6 +8601,18 @@
     --brand-muted: 240 35% 45%;
     --brand-dark: 240 55% 66%;
     --brand-darker: 240 45% 78%;
+  }
+
+  .dark [data-theme="nycfood"] {
+    --brand: 27 5% 45.7%;
+    --brand-hover: 27 5% 37.7%;
+    --brand-light: 27 5% 13%;
+    --brand-gradient-to: 27 5% 11%;
+    --brand-border-light: 27 5% 24%;
+    --brand-border: 27 5% 34%;
+    --brand-muted: 27 5% 45%;
+    --brand-dark: 27 5% 65%;
+    --brand-darker: 27 5% 78%;
   }
 
   .dark [data-theme="foodmgr"] {

@@ -34,5 +34,545 @@
       "fact": "Exception to re-service prohibition for individually wrapped foods with unopened seal.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "NYCF-REC-003",
+    "category": "nyfReceiving",
+    "question": "After a batch of clams is used, how long must its identification tag remain on site?",
+    "options": [
+      "90 days",
+      "30 days",
+      "60 days",
+      "120 days"
+    ],
+    "explanation": "NYC requires shellfish identification tags to remain on the premises for 90 days from the date the shellfish was used. The retention period does not start at delivery.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.04(c), PDF6",
+      "fact": "Shellfish identification tags retained on premises for 90 days from use.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-004",
+    "category": "nyfReceiving",
+    "question": "Which mark on a delivered beef carton establishes that the meat passed a government safety inspection?",
+    "options": [
+      "USDA inspection stamp",
+      "USDA quality grade",
+      "Supplier inventory code",
+      "Distributor weight label"
+    ],
+    "explanation": "The inspection stamp identifies meat inspected for wholesomeness. A grade stamp describes quality and does not replace the inspection stamp.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Beef, PDF4",
+      "fact": "USDA inspection stamp indicates sanitary wholesome meat fit for consumption; grading concerns quality.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-005",
+    "category": "nyfReceiving",
+    "question": "What source is permitted for venison that a NYC restaurant intends to serve?",
+    "options": [
+      "Commercially regulated supplier",
+      "Licensed local hunter",
+      "Private game collector",
+      "Employee with a hunting permit"
+    ],
+    "explanation": "Game animals served by a restaurant must come from commercially regulated sources. A hunting license alone does not establish an approved commercial food source.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.04(d), PDF6",
+      "fact": "Game animals must be obtained from commercially regulated sources.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-006",
+    "category": "nyfReceiving",
+    "question": "Which warning must appear on unpasteurized juice bottled by a restaurant for direct sale?",
+    "options": [
+      "May contain harmful bacteria",
+      "Consume only after shaking",
+      "May contain added sweeteners",
+      "Consume only with a meal"
+    ],
+    "explanation": "The label must warn that the unpasteurized product may contain harmful bacteria that can cause serious illness. NYC also requires ingredients, the packager, a use-by date and refrigeration instructions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.04(e)(2), PDF7",
+      "fact": "Unpasteurized packaged juice for direct patrons must carry warning of harmful bacteria and serious illness.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-007",
+    "category": "nyfReceiving",
+    "question": "Which canned tomatoes may a restaurant accept for use in its prepared dishes?",
+    "options": [
+      "Commercially processed cans",
+      "Home-canned jars with new lids",
+      "Home-canned jars from a cook",
+      "Home-canned jars with date labels"
+    ],
+    "explanation": "The course manual requires commercially processed canned foods. Home canning does not establish the controlled processing needed for restaurant supplies.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Canned Goods, PDF6",
+      "fact": "Home canned foods must not be used; all canned foods must be commercially processed.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-008",
+    "category": "nyfReceiving",
+    "question": "Which observation supports accepting a whole fresh fish after checking its delivery temperature?",
+    "options": [
+      "Firm flesh that springs back",
+      "Cloudy eyes with red rims",
+      "Loose scales along the sides",
+      "Gills with a gray-green color"
+    ],
+    "explanation": "Fresh fish should have firm, elastic flesh, clear bulging eyes and bright red gills. Flesh that remains indented and loose scales indicate deterioration.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Fresh fish, PDF5",
+      "fact": "Fresh fish flesh firm and elastic; spoiled fish has loose scales, cloudy eyes and gray/green gills.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-009",
+    "category": "nyfReceiving",
+    "question": "An oyster arrives with an open shell. Which response to tapping indicates it is alive?",
+    "options": [
+      "Shell closes when tapped",
+      "Shell remains open after tapping",
+      "Meat releases liquid",
+      "Shell stays rigid"
+    ],
+    "explanation": "A live oyster closes its shell when gently tapped. An open shell that does not close indicates a dead shellfish and grounds for rejection.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Shellfish, PDF5",
+      "fact": "Tap open shell; closure indicates alive, no closure dead and discard.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-010",
+    "category": "nyfReceiving",
+    "question": "In what condition must fresh lobsters and crabs arrive when delivered to a restaurant?",
+    "options": [
+      "Alive when received",
+      "Freshly blanched",
+      "Shelled and washed",
+      "Dry-packed on ice"
+    ],
+    "explanation": "The manual requires fresh lobsters and crabs to be alive at delivery. Previously processed crustaceans are a different product category.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Other Shellfish, PDF5",
+      "fact": "Fresh lobsters and crabs must be alive at delivery.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-011",
+    "category": "nyfReceiving",
+    "question": "Which package condition suggests a frozen delivery has thawed and then been frozen again?",
+    "options": [
+      "Water stains and frozen liquid outside",
+      "Intact wrapping and firm product",
+      "Printed cold-storage directions",
+      "Dry carton and unbroken seal"
+    ],
+    "explanation": "Water stains, frozen liquid on packaging and ice crystals can indicate thawing and refreezing. The manual says to reject frozen packages showing these signs.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Refrigerated and Frozen Processed Foods, PDF7",
+      "fact": "Reject packages showing thaw/refreeze signs including ice crystals and water stains.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-012",
+    "category": "nyfReceiving",
+    "question": "How should leaking food cans awaiting return to their distributor be held in the kitchen?",
+    "options": [
+      "Apart, marked Do Not Use",
+      "With stock, marked Return Date",
+      "With stock, marked Use First",
+      "Apart, marked Delivery Date"
+    ],
+    "explanation": "Damaged packages awaiting return must be separated from intact packages and clearly labeled Do Not Use. A date alone does not identify the contents as unavailable for use.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(b), PDF9",
+      "fact": "Damaged packages returned to distributor segregated and clearly labeled Do Not Use.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-013",
+    "category": "nyfReceiving",
+    "question": "Which processing condition must liquid eggs meet before a NYC restaurant may keep and use them?",
+    "options": [
+      "Pasteurized",
+      "Freshly pooled",
+      "Locally packed",
+      "Shell-inspected"
+    ],
+    "explanation": "NYC permits pasteurized liquid, frozen and dry eggs. Unpasteurized liquid eggs cannot be kept or used merely because their source shell eggs were inspected.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(c), PDF9",
+      "fact": "No unpasteurized liquid, frozen or dry eggs may be kept or used.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-014",
+    "category": "nyfReceiving",
+    "question": "Which shell egg condition meets NYC requirements for eggs kept and used in a kitchen?",
+    "options": [
+      "Clean shell without cracks",
+      "Clean shell with a hairline crack",
+      "Split shell with intact membrane",
+      "Soiled shell with no break"
+    ],
+    "explanation": "Shell eggs must be clean and whole, with intact shells free of cracks or splits. An intact inner membrane does not make a cracked shell acceptable.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(c), PDF9",
+      "fact": "Only clean whole eggs with intact shells free of cracks or splits.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-015",
+    "category": "nyfReceiving",
+    "question": "When rotating dated deliveries of the same ingredient, where should the newest stock be placed?",
+    "options": [
+      "Behind stock received earlier",
+      "In front of earlier stock",
+      "Mixed into an unmarked bin",
+      "On top of opened stock"
+    ],
+    "explanation": "First in, first out rotation places newly received stock behind older deliveries. Dating products allows workers to identify which stock arrived first.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Storage of Food: FIFO, PDF8",
+      "fact": "Date products; older stock front, newly received stock behind.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-016",
+    "category": "nyfReceiving",
+    "question": "What minimum clearance must stored food containers have above the floor in a dry storeroom?",
+    "options": [
+      "6 inches",
+      "2 inches",
+      "4 inches",
+      "12 inches"
+    ],
+    "explanation": "NYC requires food containers to be at least six inches above the floor. More clearance is needed if six inches is insufficient to clean the storage area.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(d), PDF9",
+      "fact": "Food containers stored at least six inches above floor, higher if needed for cleaning.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-017",
+    "category": "nyfReceiving",
+    "question": "Where should an unsealed tray of raw chicken sit relative to covered cooked food?",
+    "options": [
+      "Below the cooked food",
+      "Above the cooked food",
+      "Beside it with touching trays",
+      "Above it on a drip tray"
+    ],
+    "explanation": "Raw food that may leak or drip must not be stored above other foods. Keeping raw poultry below cooked food prevents its juices from dripping onto that food.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(d), PDF9",
+      "fact": "Raw potentially hazardous food not properly packaged or sealed and liable to leak cannot be above other foods.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-018",
+    "category": "nyfReceiving",
+    "question": "How may a food package that admits water be stored in an ice display?",
+    "options": [
+      "Separated from ice and meltwater",
+      "Buried in crushed ice",
+      "Resting in shallow meltwater",
+      "Partly immersed with label exposed"
+    ],
+    "explanation": "Packaged food cannot directly contact ice or water when the packaging permits water to enter. Keeping the label above water does not protect permeable packaging.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(a)(3), PDF9",
+      "fact": "Packaged food not in direct ice/water contact if packaging allows water entry.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-019",
+    "category": "nyfReceiving",
+    "question": "Which unpackaged food may be immersed in clean ice water in a container without drainage?",
+    "options": [
+      "Tofu",
+      "Raw ground beef",
+      "Cooked pasta",
+      "Sliced roast turkey"
+    ],
+    "explanation": "NYC permits tofu, whole raw fruits, and whole or cut vegetables in clean, sanitary ice or water without drainage. This exception does not cover the other foods listed.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(a)(3), PDF9",
+      "fact": "Tofu, whole raw fruits, whole/cut vegetables may be in clean sanitary ice/water in nondraining container.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-020",
+    "category": "nyfReceiving",
+    "question": "When preparing an unwashed whole melon, what must happen before the knife cuts through its rind?",
+    "options": [
+      "Wash with potable water",
+      "Wipe with a dry napkin",
+      "Remove the stem end",
+      "Chill the outer surface"
+    ],
+    "explanation": "Raw fruits must be thoroughly washed with potable water before cutting or serving. A rind that will be discarded still needs washing before a knife passes through it.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(a)(4), PDF9; manual Receiving Foods: Fresh Fruits and Vegetables, PDF6",
+      "fact": "Raw fruits and vegetables washed with potable water before cutting or serving.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-021",
+    "category": "nyfReceiving",
+    "question": "Which task is a dedicated culinary sink intended to serve in a restaurant kitchen?",
+    "options": [
+      "Washing produce before preparation",
+      "Rinsing used mop heads",
+      "Washing hands before beginning food work",
+      "Emptying cleaning buckets"
+    ],
+    "explanation": "A dedicated culinary sink is used only for washing foods before further preparation. It cannot double as a utility, slop or hand-washing sink.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(a)(1), PDF9",
+      "fact": "Dedicated culinary sink for washing foods only, not slop utility or hand washing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-022",
+    "category": "nyfReceiving",
+    "question": "What must a self-service salad bar have to protect exposed food against customer contamination?",
+    "options": [
+      "Protective shield or guard",
+      "Separate overhead exhaust fan",
+      "Posted portion-size instructions",
+      "Dedicated dining-room thermostat"
+    ],
+    "explanation": "Self-service food equipment must have protective shields or guards. Instructions to diners do not replace the physical protection required for exposed food.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(e)(2), PDF10",
+      "fact": "Self-service equipment must have protective shields or guards.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-023",
+    "category": "nyfReceiving",
+    "question": "How much prepared food should be placed on display at one time under NYC rules?",
+    "options": [
+      "Enough to meet immediate needs",
+      "Enough for the full shift",
+      "Enough for two days",
+      "Enough to fill every pan"
+    ],
+    "explanation": "The quantity on display must be limited to what is needed immediately. The size of a display case does not determine how much food should be exposed.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(e)(3), PDF10",
+      "fact": "Minimize displayed quantity to immediate needs.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-024",
+    "category": "nyfReceiving",
+    "question": "Which arrangement is permitted for sugar offered to customers at a self-service coffee counter?",
+    "options": [
+      "Protected pour-type dispenser",
+      "Uncovered bowl with a spoon",
+      "Open saucer beside the cups",
+      "Loose heap on a serving tray"
+    ],
+    "explanation": "Sugar and other condiments must be offered in protected containers or dispensers, original containers, or individual packages. An exposed bowl does not provide the required protection.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(f), PDF10",
+      "fact": "Condiments/sugar in individual packages, protected containers, original containers or pour-type dispensers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-025",
+    "category": "nyfReceiving",
+    "question": "Between uses, how should a serving scoop be positioned when left in the food?",
+    "options": [
+      "Handle extending clear of food",
+      "Handle buried in food",
+      "Scoop covered by food",
+      "Handle touching food"
+    ],
+    "explanation": "A dispensing utensil may stay in food if its handle extends out and does not touch the food. This separates the hand-contact portion from the food being served.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(h), PDF10",
+      "fact": "In-food utensil storage requires handles extended without food contact.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-026",
+    "category": "nyfReceiving",
+    "question": "A manager permits a brief kitchen tour. What must be protected during the visit?",
+    "options": [
+      "Exposed food and clean supplies",
+      "Sealed invoices and delivery notes",
+      "Staff schedules and payroll files",
+      "Empty refuse bins and drain covers"
+    ],
+    "explanation": "Brief visits may be authorized only with steps to protect exposed food and clean equipment, utensils and supplies. Visitors otherwise have no general access to preparation, storage or ware-washing areas.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(q), PDF11",
+      "fact": "Non-essential persons restricted except brief authorized tours with contamination protection.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-027",
+    "category": "nyfReceiving",
+    "question": "A restaurant makes sausages on site. What restriction applies to selling them at wholesale?",
+    "options": [
+      "Requires USDA-regulated establishment",
+      "Allowed after a city inspection",
+      "Allowed if buyers refrigerate them",
+      "Requires an ingredient label"
+    ],
+    "explanation": "Sausages made at a food service establishment cannot be sold at wholesale except at an establishment regulated and inspected by USDA. A restaurant inspection alone does not meet that condition.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(n), PDF10",
+      "fact": "On-site sausages cannot be sold wholesale except at USDA-regulated and inspected establishment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-028",
+    "category": "nyfReceiving",
+    "question": "Which live animal may be slaughtered on the premises of a NYC food service establishment?",
+    "options": [
+      "Saltwater finfish",
+      "Farm-raised rabbit",
+      "Domesticated duck",
+      "Commercially raised quail"
+    ],
+    "explanation": "The permitted exceptions to the slaughter prohibition are fresh or saltwater finfish, crustaceans and mollusks. Commercial sourcing does not allow slaughter of birds or mammals at a restaurant.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(m), PDF10",
+      "fact": "No live animals slaughtered except fresh/saltwater finfish, crustaceans or mollusks.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-029",
+    "category": "nyfReceiving",
+    "question": "Which overhead feature makes a storage location unsuitable for restaurant supplies under NYC rules?",
+    "options": [
+      "Exposed sewer line",
+      "Shielded electric light",
+      "Clean ventilation grille",
+      "Enclosed electrical conduit"
+    ],
+    "explanation": "Supplies and equipment must not be stored under or near a contamination source such as an exposed sewer line. The issue is contamination risk, not simply having any overhead fixture.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(i), PDF10",
+      "fact": "Supplies/equipment not under/near contamination sources including exposed/unprotected sewer lines.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-030",
+    "category": "nyfReceiving",
+    "question": "What documentation accompanies a small shellfish purchase split from a larger lot by a retailer?",
+    "options": [
+      "Split-lot identification tag",
+      "Restaurant purchase order",
+      "Retail shelf-price label",
+      "Verbal harvest assurance"
+    ],
+    "explanation": "A retailer dividing a shellfish lot must supply a split-lot tag with the information from the original tag. The purchase order alone does not establish the shellfish source.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Shellfish, PDF5",
+      "fact": "Small retailer shellfish purchases need split-lot tag with all original tag information.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-031",
+    "category": "nyfReceiving",
+    "question": "Why is damp flour unacceptable when checking an incoming delivery of dry ingredients?",
+    "options": [
+      "Moisture encourages mold growth",
+      "Moisture destroys the flour protein",
+      "Moisture confirms insecticide use",
+      "Moisture eliminates the milling grade"
+    ],
+    "explanation": "Dry goods must be dry at receipt because moisture supports mold and deterioration. Dampness is a product-condition problem even when the package has no visible holes.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods: Dry Foods, PDF7",
+      "fact": "Dry foods dry at receipt; moisture causes mold growth and deterioration.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-032",
+    "category": "nyfReceiving",
+    "question": "When should a restaurant arrange food deliveries to support safe receiving and prompt storage?",
+    "options": [
+      "When staff can inspect arrivals",
+      "During the busiest service period",
+      "Before any employees arrive",
+      "After the receiving area closes"
+    ],
+    "explanation": "Deliveries should arrive when workers can inspect them and move them promptly to appropriate storage. An unattended arrival bypasses that first opportunity to check safety.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "Receiving Foods introduction, PDF4",
+      "fact": "Receive at convenient time to inspect and promptly store incoming supplies.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

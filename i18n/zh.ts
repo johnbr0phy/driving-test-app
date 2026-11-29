@@ -241,6 +241,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nyfHazards: "Foodborne hazards",
+    nyfHygiene: "Personal hygiene",
+    nyfReceiving: "Receiving and storage",
+    nyfTemperature: "Time and temperature",
+    nyfCleaning: "Cleaning and sanitizing",
+    nyfFacilities: "Facilities and pest control",
     nocarbSpeed: "Speed and positioning",
     nocarbRoadUsers: "Drivers and road users",
     nocarbDuties: "Driver and owner duties",

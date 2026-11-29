@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nycfood: {
+    answer: "The NYC Food Protection Certificate examination has 50 multiple-choice questions, a one-hour time limit and a 70% passing score. It covers the NYC Health food protection course, including foodborne hazards, hygiene, food handling, temperatures, sanitizing and pest control.",
+    rows: [
+      { label: "Questions", value: "50 multiple-choice questions" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Passing score", value: "70% (35 of 50)" },
+      { label: "Exam owner", value: "NYC Department of Health and Mental Hygiene" },
+      { label: "Practice format", value: "Four untimed 50-question tests and four topic sets" },
+      { label: "Access", value: "Free to start; Premium unlocks the remaining practice steps" },
+    ],
+    basedOn: "the NYC Food Protection Training Manual and current Health Code Article 81, checked November 29, 2026; topic weights are editorial",
+    source: { name: "NYC Health Food Protection Course Details", url: "https://a816-healthpsi.nyc.gov/prjfpc/F2964_CourseDetail.aspx" },
+    tigertest: "Tigertest offers 200 original practice questions with explanations. The tests match the real question count but do not reproduce its one-hour clock or issue a certificate. Free to start; Premium unlocks the remaining practice steps.",
+  },
+
   fmgadmin: {
     answer: "The Fortinet NSE 6 FortiManager 7.6 Administrator exam assesses centralized administration of FortiGate devices using FortiManager. It has 30 to 40 questions in 70 minutes and reports pass or fail; Fortinet does not publish a numeric passing cutoff. The current product versions are FortiManager 7.6.1 and FortiOS 7.6.",
     rows: [

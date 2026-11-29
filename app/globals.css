@@ -7329,6 +7329,19 @@
     --brand-gradient-to: 30 60% 95%;
   }
 
+  [data-theme="kcna"] {
+    --brand: 226 5% 42%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 226 5% 96%;
+    --brand-hover: 226 5% 34%;
+    --brand-dark: 226 7% 30%;
+    --brand-darker: 226 9% 24%;
+    --brand-muted: 226 5% 70%;
+    --brand-border: 226 5% 80%;
+    --brand-border-light: 226 5% 89%;
+    --brand-gradient-to: 226 5% 95%;
+  }
+
   [data-theme="sfadmin"] {
     --brand: 238 80% 28%;
     --brand-foreground: 0 0% 100%;
@@ -14132,6 +14145,18 @@
     --brand-muted: 12 35% 45%;
     --brand-dark: 12 60% 65%;
     --brand-darker: 12 55% 78%;
+  }
+
+  .dark [data-theme="kcna"] {
+    --brand: 226 5% 47.1%;
+    --brand-hover: 226 5% 39.1%;
+    --brand-light: 226 5% 13%;
+    --brand-gradient-to: 226 5% 11%;
+    --brand-border-light: 226 5% 24%;
+    --brand-border: 226 5% 34%;
+    --brand-muted: 226 5% 45%;
+    --brand-dark: 226 7% 65%;
+    --brand-darker: 226 9% 78%;
   }
 
   .dark [data-theme="sfadmin"] {

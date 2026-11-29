@@ -44,6 +44,40 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  kcna: {
+  "answer": "The Kubernetes and Cloud Native Associate (KCNA) is a CNCF and Linux Foundation certification covering Kubernetes fundamentals, container orchestration, cloud native application delivery and architecture. The real online proctored exam has 60 multiple-choice questions in 90 minutes, with a 75% passing score.",
+  "rows": [
+    {
+      "label": "Real exam",
+      "value": "60 multiple-choice questions; 90 minutes"
+    },
+    {
+      "label": "Official passing score",
+      "value": "75%"
+    },
+    {
+      "label": "Practice bank",
+      "value": "200 original questions; four nonoverlapping 50-question practice blocks"
+    },
+    {
+      "label": "Training",
+      "value": "Four independently startable topic parts; eight dashboard steps with tests"
+    },
+    {
+      "label": "Practice format",
+      "value": "Four-option single-answer concept practice; shorter than the real exam"
+    },
+    {
+      "label": "Access",
+      "value": "Free to start; Premium opens the remaining half of dashboard steps"
+    }
+  ],
+  "basedOn": "Current CNCF KCNA curriculum, checked November 29, 2026: 44%, 28%, 16% and 12%.",
+  "source": {
+    "name": "CNCF KCNA certification",
+    "url": "https://www.cncf.io/training/certification/kcna/"
+  }
+},
   cslblaw: {
   "answer": "The California CSLB Law and Business examination covers seven areas: organization and licensing, finances, employment, insurance and liens, contracts, public works and safety. It is a closed-book, four-choice examination lasting 3.5 hours. The checked owner guide does not state a question count or fixed passing percentage.",
   "rows": [

@@ -41,6 +41,7 @@ import "./appraiser";
 import "./zafirearm";
 import "./nccco";
 import "./vtne";
+import "./kcna";
 import "./epa609";
 import "./cdm";
 import "./caqc";

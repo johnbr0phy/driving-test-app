@@ -31,3 +31,15 @@ test("DMV stats headers show totals from recorded practice and omit personal sta
   assert.deepEqual(context.stat, { label: "DMV practice answers", correct: 3, total: 7 });
   assert.equal(context.examId, "dmv");
 });
+
+test("upgrade returns preserve exact exam branding and exempt fully free courses", () => {
+  const { upgradeCourse } = require("../lib/upgradeCourse.ts");
+  assert.equal(upgradeCourse("/create"), undefined);
+  assert.equal(upgradeCourse("/rbt/dashboard?tab=stats").id, "rbt");
+  const california = upgradeCourse("/real-estate/ca/dashboard?tab=stats");
+  assert.equal(california.id, "realestate-ca");
+  assert.equal(california.familyId, "realestate");
+  assert.equal(upgradeCourse("/ccat/dashboard").free, false);
+  assert.equal(upgradeCourse("/sat/dashboard").free, true);
+  assert.equal(upgradeCourse("/dmv/dashboard").id, "dmv");
+});

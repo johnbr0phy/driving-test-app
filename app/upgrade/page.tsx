@@ -17,11 +17,8 @@ import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 import { useCurrentTest } from "@/hooks/useHomePath";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { safeAuthDestination, signupForDestination } from "@/lib/authDestination";
-import { getExamByPath, getExamVariants } from "@/lib/exams";
+import { upgradeCourse } from "@/lib/upgradeCourse";
 import { paywallTheme } from "@/lib/paywallTheme";
-import { getExamV2ByPath } from "@/lib/v2/registry";
-import { isDmvPath } from "@/lib/pageLanguage";
-import { isChildPath } from "@/lib/privacyRegion";
 import { QUIZ_LIMITS } from "@/lib/quizzes";
 
 const QUIZ_BENEFITS = [
@@ -37,21 +34,12 @@ function UpgradeContent() {
   const { isPremium } = useIsPremium();
   const currentTest = useCurrentTest();
   const returnPath = safeAuthDestination(params.get("redirect"), "/create");
-  const targetPath = returnPath.split(/[?#]/, 1)[0];
-  const family = getExamByPath(targetPath);
-  const v2 = family ? undefined : getExamV2ByPath(targetPath);
-  const destinationExam = family
-    ? getExamVariants(family.id).find((exam) => targetPath === exam.slug || targetPath.startsWith(exam.slug + "/")) ?? family
-    : v2;
-  const dmvDestination = isDmvPath(targetPath);
-  const courseName = destinationExam?.shortName ?? (dmvDestination ? "DMV" : undefined);
-  const examId = destinationExam?.id ?? (dmvDestination ? "dmv" : currentTest?.id ?? "site");
+  const course = upgradeCourse(returnPath);
+  const examId = course?.id ?? currentTest?.id ?? "site";
   const memberships = useClassMemberships();
-  const courseIsOpen = isChildPath(targetPath) || (!!v2 && !v2.premium)
-    || (!!courseName && inClassFor(memberships, examId, family?.id ?? examId));
-  const skipOffer = isPremium || courseIsOpen;
+  const skipOffer = isPremium || !!course && (course.free || inClassFor(memberships, course.id, course.familyId));
   const theme = paywallTheme(examId);
-  const benefits = courseName
+  const benefits = course
     ? ["Review the questions you miss", "Access premium practice and stats across Tigertest", "One-time purchase, no subscription"]
     : QUIZ_BENEFITS;
   const replayQuery = new URLSearchParams({ redirect: returnPath }).toString();
@@ -72,8 +60,8 @@ function UpgradeContent() {
       <div className="max-w-md mx-auto text-center">
         <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-2">Tigertest Premium</h1>
         <p className="text-gray-600 dark:text-gray-300 mb-6">
-          {skipOffer ? "Taking you back to your practice." : courseName
-            ? `Explore Premium for your ${courseName} practice.`
+          {skipOffer ? "Taking you back to your practice." : course
+            ? `Explore Premium for your ${course.name} practice.`
             : "One purchase lets you create more quizzes with more questions."}
         </p>
         {ready && !skipOffer && (
@@ -91,10 +79,10 @@ function UpgradeContent() {
       </div>
       <PaywallModal
         examId={examId}
-        previewContext={courseName ? {
+        previewContext={course ? {
           examId,
           kind: "test",
-          title: `${courseName} practice`,
+          title: `${course.name} practice`,
           benefits,
         } : {
           examId,
@@ -111,7 +99,7 @@ function UpgradeContent() {
         feature="quizzes"
         onUpgrade={handleUpgrade}
         benefits={benefits}
-        hideSocialProof={!dmvDestination}
+        hideSocialProof={course?.id !== "dmv"}
         isGuest={!user}
         onSignUp={() => router.push(signupForDestination("/upgrade", replayQuery))}
       />

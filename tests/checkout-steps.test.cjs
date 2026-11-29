@@ -159,3 +159,12 @@ test('first eligible mobile English lock assigns once, survives another lock and
   assert.equal(preview.exposePaywallPreview('en'), null);
   assert.equal(preview.paywallPreviewIdForCheckout(), undefined);
 });
+
+test('shared paywall child-course exclusions match every current exam dashboard', () => {
+  const {TEST_CATALOG} = require('../lib/testCatalog.ts');
+  const {isChildPath} = require('../lib/privacyRegion.ts');
+  const {childPreviewContext} = require('../lib/paywallPreviewContext.ts');
+  for (const exam of TEST_CATALOG) {
+    assert.equal(childPreviewContext('/upgrade', '', exam.id), isChildPath(exam.dashboardHref), exam.id);
+  }
+});

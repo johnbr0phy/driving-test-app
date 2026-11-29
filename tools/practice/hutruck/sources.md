@@ -1,6 +1,6 @@
 # Hungary Category C sources
 
-All questions are original. No official sample questions, exam bank or commercial practice material is used. The ten-item pilot was independently answered, revised where needed, and re-reviewed. Full-bank review is pending.
+All questions are original. No official sample questions, exam bank or commercial practice material is used. The ten-item pilot was independently answered, revised where needed, and re-reviewed. Independent factual and contextual review covers all 200 current items. The overall options-only gate remains unresolved; this is not completed quality approval.
 
 ## Owner and current syllabus
 
@@ -15,7 +15,7 @@ All questions are original. No official sample questions, exam bank or commercia
 
 ## Practice model and exclusions
 
-200 drafted original Hungarian items, four mixed 50-question nonoverlapping blocks and four drills, eight dashboard steps. Each block allocates 17 traffic/driving, 17 mechanics/checks and 16 work/fire/cargo items; finer topic allocation is editorial. Practice is untimed and equally scored. The 86% study target is an editorial 43/50 goal, not an official pass conversion. Real separate component scoring and traffic point weights, driving/routine practical assessments and the vendor multimedia interface are not reproduced. No GKI or Category CE qualification is represented. Manufacturer sources will be used only for applicable principles, never to universalize model-specific operating values. Independent model Hungarian language/content review is underway, with exact-content evidence recorded in review.md; no human-native review is claimed.
+200 drafted original Hungarian items, four mixed 50-question nonoverlapping blocks and four drills, eight dashboard steps. Each block allocates 17 traffic/driving, 17 mechanics/checks and 16 work/fire/cargo items; finer topic allocation is editorial. Practice is untimed and equally scored. The 86% study target is an editorial 43/50 goal, not an official pass conversion. Real separate component scoring and traffic point weights, driving/routine practical assessments and the vendor multimedia interface are not reproduced. No GKI or Category CE qualification is represented. Manufacturer sources will be used only for applicable principles, never to universalize model-specific operating values. Independent model Hungarian language/content review has current-content evidence recorded in review.md; the overall options-only gate remains unresolved. No human-native review is claimed.
 
 ## Item-level primary source register
 

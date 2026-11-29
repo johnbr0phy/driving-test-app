@@ -1,0 +1,1202 @@
+{
+  "FMGA-T1-001": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/398671/adding-online-devices-using-discover-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode",
+    "locator": "Opening paragraph, Discover option",
+    "fact": "When the Discover wizard completes, the online device is added to FortiManager and authorized."
+  },
+  "FMGA-T1-002": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/804314/viewing-configuration-status",
+    "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration status",
+    "locator": "Config Status table, Unknown",
+    "fact": "Unknown may occur when no revision is generated, as with an added model device, or when the connection goes down."
+  },
+  "FMGA-T1-003": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/77952/adom-modes",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM modes",
+    "locator": "Backup mode ADOMs, paragraph beginning \"When you add a device\"",
+    "fact": "Firewall address and service objects imported into a backup-mode ADOM are stored in the Device Manager database, not the central database."
+  },
+  "FMGA-T1-004": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/648645/managing-policy-packages",
+    "title": "FortiManager 7.6.1 Administration Guide: Managing policy packages",
+    "locator": "Opening guidance, second paragraph",
+    "fact": "Not all policy and object options are enabled by default; configure them in Policy & Objects > Tools > Feature Visibility."
+  },
+  "FMGA-T1-005": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/267078/per-device-and-per-platform-dynamic-mapping",
+    "title": "FortiManager 7.6.1 Administration Guide: Per-device and per-platform dynamic mapping",
+    "locator": "Third paragraph",
+    "fact": "Devices or platforms which do not match dynamic mapping receive the default configuration set for the object."
+  },
+  "FMGA-T1-006": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/248695/synchronizing-the-fortimanager-configuration-and-ha-heartbeat",
+    "title": "FortiManager 7.6.1 Administration Guide: Synchronizing the FortiManager configuration and HA heartbeat",
+    "locator": "Paragraph beginning \"While the FortiManager cluster is operating\"",
+    "fact": "FortiManager HA heartbeat packets use TCP port 5199."
+  },
+  "FMGA-T1-007": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/398671/adding-online-devices-using-discover-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode",
+    "locator": "Paragraph beginning Adding an online device",
+    "fact": "Adding an online device does not immediately connect it; device connection occurs only after successful synchronization."
+  },
+  "FMGA-T1-008": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/470303/indirect-device-database-editing",
+    "title": "FortiManager 7.6.1 Administration Guide: Indirect device database editing",
+    "locator": "Paragraphs beginning Any configuration and After the device database",
+    "fact": "Central modules push generated settings to the device database on the next policy package install, overwriting existing configuration for those settings."
+  },
+  "FMGA-T1-009": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/718923/root-adom",
+    "title": "FortiManager 7.6.1 Administration Guide: Root ADOM",
+    "locator": "Opening paragraph",
+    "fact": "When ADOMs are disabled, only the root ADOM is visible."
+  },
+  "FMGA-T1-010": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Link Device By",
+    "fact": "Model devices can be linked by Serial Number or Pre-Shared Key; use a pre-shared key when the serial number is unknown."
+  },
+  "FMGA-T1-011": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/60090/direct-device-database-editing",
+    "title": "FortiManager 7.6.1 Administration Guide: Direct device database editing",
+    "locator": "Paragraph beginning After you change",
+    "fact": "After editing device-database settings, install the changes to the device; installation compares configurations and installs or removes differences."
+  },
+  "FMGA-T1-012": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/91209/create-new-policy-packages",
+    "title": "FortiManager 7.6.1 Administration Guide: Create new policy packages",
+    "locator": "Final paragraph",
+    "fact": "After creating a consolidated IPv4 and IPv6 policy, turning Consolidated Firewall Mode OFF makes it inaccessible; keep the setting ON to access it."
+  },
+  "FMGA-T1-013": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/164838/configuring-normalized-interface-per-platform-mapping-rules",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-platform mapping rules",
+    "locator": "To configure per-platform mapping rules, note on Mapped Interface Name",
+    "fact": "Mapped Interface Name supports metadata variables manually using $(variable_name); the selection window is not supported."
+  },
+  "FMGA-T1-014": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+    "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+    "locator": "Cluster prerequisites paragraph",
+    "fact": "FortiAnalyzer Features must be disabled on FortiManager before forming an HA cluster."
+  },
+  "FMGA-T1-015": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/264110/default-device-type-adoms",
+    "title": "FortiManager 7.6.1 Administration Guide: Default device type ADOMs",
+    "locator": "Opening paragraph",
+    "fact": "Devices are automatically added to their appropriate default ADOM; a default ADOM with no devices is not selectable."
+  },
+  "FMGA-T1-016": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Serial Number or Pre-Shared Key",
+    "fact": "If using a pre-shared key, each device must have a unique pre-shared key."
+  },
+  "FMGA-T1-017": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/644092/firmware-upgrades-prevented-for-fortigate-ha-clusters-in-mvc-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Firmware upgrades prevented for FortiGate HA clusters in MVC mode",
+    "locator": "Opening paragraph and example, local-only upgrade mode",
+    "fact": "FortiManager detects MVC-enabled HA clusters, warns and prevents firmware upgrades; the example uses upgrade-mode local-only."
+  },
+  "FMGA-T1-018": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/392019/permissions",
+    "title": "FortiManager 7.6.1 Administration Guide: Permissions",
+    "locator": "Default profile permissions table: System Settings, Retrieve Configuration from Devices, Manage Device Configurations, Assignment, Policy Check, Script Access and Device Manager",
+    "fact": "Row1 Standard_User: System Settings None, Retrieve Configuration Read-Write. Row2 Package_User: System Settings Read-Only, Manage Device Configurations Read-Write. Row3 Super_User: Assignment Read-Write, Policy Check Read-Write; other profiles have None or Read-Only Assignment. Row4 Restricted_User: Script Access None, Device Manager Read-Only. The specific permissions table overrides the administrator-profiles page's broad claim that Package_User has read-only other privileges."
+  },
+  "FMGA-T1-019": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/992405/system-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: System templates",
+    "locator": "Widget descriptions: Admin Settings, DNS, NTP Server",
+    "fact": "Enable SCP and Geographic Coordinate are in Admin Settings. Local Domain Name is in DNS. Source IP for time synchronization is in NTP Server."
+  },
+  "FMGA-T1-020": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/78362/edit-a-policy-package-or-folder",
+    "title": "FortiManager 7.6.1 Administration Guide: Edit a policy package or folder",
+    "locator": "To edit a policy package or folder, note after final step",
+    "fact": "Deselecting Central NAT does not delete Central SNAT or Central DNAT entries."
+  },
+  "FMGA-T1-021": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/233367/perform-a-policy-consistency-check",
+    "title": "FortiManager 7.6.1 Administration Guide: Perform a policy consistency check",
+    "locator": "To perform a policy check, export steps; row 1: ADOM-level metadata variables (478643), To export metadata variables; row 2: Export a policy package (597602), opening paragraph",
+    "fact": "Row 1: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/478643/adom-level-metadata-variables specifies Export as JSON or Export as CSV. Row 2: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/597602/export-a-policy-package specifies Microsoft Excel or CSV. Row 3: policy consistency check export is PDF. Row 4: Policy Hit Count Report exports CSV or PDF."
+  },
+  "FMGA-T1-022": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+    "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+    "locator": "Final licensing paragraph",
+    "fact": "When HA members have different licenses, the license allowing the smallest number of managed devices is used."
+  },
+  "FMGA-T1-023": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/804314/viewing-configuration-status",
+    "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration status",
+    "locator": "Config Status table: Modified, Auto-update, Out of Sync, Conflict",
+    "fact": "Modified: changes on FortiManager unsynchronized. Auto-update: device changes auto-synced. Out of Sync: device changes not synced. Conflict: changes on both sides not auto-synced (or install failed)."
+  },
+  "FMGA-T1-024": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Opening guidance on Add Model Device mode",
+    "fact": "Model mode is for new deployments with no pre-existing configuration to preserve; the model configuration overwrites the real FortiGate configuration during ZTP."
+  },
+  "FMGA-T1-025": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/453870/appendix-c-re-establishing-the-fgfm-tunnel-after-vm-license-migration",
+    "title": "FortiManager 7.6.1 Administration Guide: Appendix C - Re-establishing the FGFM tunnel after VM license migration",
+    "locator": "FGFM connection established through FortiGate",
+    "fact": "With FortiGate-initiated onboarding and FortiManager authorization, FortiManager may lack the device administrator username and password; update them before reclaiming the tunnel after license migration."
+  },
+  "FMGA-T1-026": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/993790/administrative-domains-adoms",
+    "title": "FortiManager 7.6.1 Administration Guide: Administrative Domains (ADOMs)",
+    "locator": "Maximum number of ADOMs paragraph",
+    "fact": "The maximum number of ADOMs depends on the FortiManager system model."
+  },
+  "FMGA-T1-027": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/275511/appending-a-policy-block-to-a-policy-package",
+    "title": "FortiManager 7.6.1 Administration Guide: Appending a Policy Block to a Policy Package",
+    "locator": "Opening two paragraphs",
+    "fact": "After a block is appended and the package installed, its policies are installed to the target; adding or removing policies does not require appending the block again."
+  },
+  "FMGA-T1-028": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/478643/adom-level-metadata-variables",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM-level metadata variables",
+    "locator": "Paragraph beginning You can configure",
+    "fact": "Metadata variables created in Policy & Objects > Advanced > Metadata Variables are only available in the ADOMs in which they were created."
+  },
+  "FMGA-T1-029": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+    "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+    "locator": "Administrator and managed device connection paragraph",
+    "fact": "Managed devices connect to the primary for normal management; for FortiGuard distribution they can connect to the primary or a secondary unit."
+  },
+  "FMGA-T1-030": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Paragraphs beginning A configuration file and Use the Import Revision",
+    "fact": "A configuration file must be associated with the model device for automatic install; use Import Revision to associate the file."
+  },
+  "FMGA-T1-031": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/861511/fgfm",
+    "title": "FortiManager 7.6.1 CLI Reference: Fgfm",
+    "locator": "fgfm resync-dev-status",
+    "fact": "execute fgfm resync-dev-status resynchronizes FGFM status to Device Manager; the device name is optional."
+  },
+  "FMGA-T1-032": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/208717/enabling-and-disabling-the-adom-feature",
+    "title": "FortiManager 7.6.1 Administration Guide: Enabling and disabling the ADOM feature",
+    "locator": "To enable the ADOM feature, final step",
+    "fact": "Toggling Administrative Domain ON automatically logs out the administrator and returns the login screen."
+  },
+  "FMGA-T1-033": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Opening command",
+    "fact": "diagnose dvm supported-platforms list confirms supported device models and firmware versions."
+  },
+  "FMGA-T1-034": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/123719/using-the-process-monitor",
+    "title": "FortiManager 7.6.1 Administration Guide: Using the process monitor",
+    "locator": "Opening paragraph",
+    "fact": "Process Monitor shows running processes with CPU and memory usage and disk I/O; administrators can sort, filter and terminate processes."
+  },
+  "FMGA-T1-035": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/275511/appending-a-policy-block-to-a-policy-package",
+    "title": "FortiManager 7.6.1 Administration Guide: Appending a Policy Block to a Policy Package",
+    "locator": "Final note",
+    "fact": "Deleting a Policy Block after it is appended automatically removes the Policy Block and included policies from the Policy Package."
+  },
+  "FMGA-T1-036": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/478643/adom-level-metadata-variables",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM-level metadata variables",
+    "locator": "Create variable settings table, Default Value",
+    "fact": "Default Value is used whenever a per-device mapping is unavailable."
+  },
+  "FMGA-T1-037": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+    "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+    "locator": "Manual failover paragraph",
+    "fact": "With manual failover, the new primary retains its IP address; the FortiManager address registered on FortiGate changes automatically."
+  },
+  "FMGA-T1-038": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/208717/enabling-and-disabling-the-adom-feature",
+    "title": "FortiManager 7.6.1 Administration Guide: Enabling and disabling the ADOM feature",
+    "locator": "To disable the ADOM feature, steps 1-2",
+    "fact": "Remove devices from all non-root ADOMs by adding them to root, then delete all non-root ADOMs before disabling ADOMs."
+  },
+  "FMGA-T1-039": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Enforce Firmware Version",
+    "fact": "The firmware version field shows the firmware that will be upgraded or downgraded on the device."
+  },
+  "FMGA-T1-040": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/625548/system-resources-widget",
+    "title": "FortiManager 7.6.1 Administration Guide: System resources widget",
+    "locator": "Paragraph beginning On VMs",
+    "fact": "VM warnings appear when allocated hard-drive space is less than the licensed amount, or assigned memory/CPUs are too low."
+  },
+  "FMGA-T2-001": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Port Provisioning: selectable port count and FortiGate-VM availability",
+    "fact": "Port Provisioning selects 1-10 ports to provision during FortiGate-VM initialization."
+  },
+  "FMGA-T2-002": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/625548/system-resources-widget",
+    "title": "FortiManager 7.6.1 Administration Guide: System resources widget",
+    "locator": "Final paragraph beginning To view individual CPU usage",
+    "fact": "In Real-Time display, clicking the CPU chart shows individual CPU usage; clicking again returns to the standard view."
+  },
+  "FMGA-T2-003": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/66530/adom-device-modes",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM device modes",
+    "locator": "Normal and Advanced definitions",
+    "fact": "Normal device mode cannot assign different VDOMs to different ADOMs; Advanced mode can."
+  },
+  "FMGA-T2-004": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/627020/policy-package-installation-targets",
+    "title": "FortiManager 7.6.1 Administration Guide: Policy package installation targets",
+    "locator": "Available options table, Add",
+    "fact": "Add selects installation targets (device/group) for the selected policy package."
+  },
+  "FMGA-T2-005": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+    "locator": "Specify mapping types for enabled FortiGate interfaces",
+    "fact": "All enabled interfaces require a mapping; Add mapping for all unused device interfaces creates mappings for unused interfaces."
+  },
+  "FMGA-T2-006": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/248695/synchronizing-the-fortimanager-configuration-and-ha-heartbeat",
+    "title": "FortiManager 7.6.1 Administration Guide: Synchronizing the FortiManager configuration and HA heartbeat",
+    "locator": "Configuration synchronization exceptions list",
+    "fact": "Primary configuration and all database changes synchronize except listed settings, including System time and NTP server."
+  },
+  "FMGA-T2-007": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/55038/using-device-blueprints-for-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Using device blueprints for model devices",
+    "locator": "To edit or delete a device blueprint, Edit",
+    "fact": "Changes to a blueprint affect only new devices added after the changes; previously configured devices are unaffected."
+  },
+  "FMGA-T2-008": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/621612/protocol-components",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol components",
+    "locator": "Opening paragraphs",
+    "fact": "IPv4 FGFM runs over SSL using TCP/541; FortiManager listens on TCP port 541 for incoming session requests."
+  },
+  "FMGA-T2-009": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/66530/adom-device-modes",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM device modes",
+    "locator": "Restriction following Advanced definition",
+    "fact": "FortiManager does not support splitting FortiGate VDOMs across ADOMs with different normal/backup modes."
+  },
+  "FMGA-T2-010": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Use Device Blueprint",
+    "fact": "With a selected blueprint, Enforce Firmware Version, Add to Device Group, Add to Folder, Pre-run CLI Templates, Assign Policy Package and Provisioning Template are imported and cannot be specified in the wizard."
+  },
+  "FMGA-T2-011": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/579138/keep-alive-messages",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Keep alive messages",
+    "locator": "Opening paragraph",
+    "fact": "FortiGate sends keep-alive messages every120seconds; after three consecutive misses (360seconds) FortiManager considers it unreachable or offline."
+  },
+  "FMGA-T2-012": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM revisions",
+    "locator": "Opening paragraph and Restore entry",
+    "fact": "ADOM revisions maintain policy packages, objects and VPN console settings; Restore reverts all three to the selected version."
+  },
+  "FMGA-T2-013": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+    "locator": "Object conflicts and object page dependency paragraphs",
+    "fact": "For detected object conflicts, choose whether to use the value from FortiGate or FortiManager."
+  },
+  "FMGA-T2-014": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/800686/configuring-ha-options",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring HA options",
+    "locator": "Peer IP setting",
+    "fact": "For a backup unit, only the IP address of the primary can be added as a peer."
+  },
+  "FMGA-T2-015": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/66530/adom-device-modes",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM device modes",
+    "locator": "Advanced to Normal prerequisite",
+    "fact": "To change Advanced device mode back to Normal, ensure no FortiGate VDOMs are assigned to an ADOM."
+  },
+  "FMGA-T2-016": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/55038/using-device-blueprints-for-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Using device blueprints for model devices",
+    "locator": "Opening paragraphs and concluding creation paragraph",
+    "fact": "A blueprint can be selected when importing multiple model devices from a CSV file."
+  },
+  "FMGA-T2-017": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/579138/keep-alive-messages",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Keep alive messages",
+    "locator": "Customizing the Keep-Alive settings",
+    "fact": "Shorter intervals detect failures faster but can generate substantial FortiManager processing overhead when managing many devices."
+  },
+  "FMGA-T2-018": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424836/adom-versions",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM versions",
+    "locator": "FortiOS version support by ADOM version table and following FortiOS 7.0 example",
+    "fact": "Row 1: FortiOS 7.6.x has install/import support only in ADOM 7.6. Row 2: FortiOS 7.4.x supports install/import in ADOM 7.4 and 7.2, not 7.6. Row 3: FortiOS 7.2.x supports install/import in ADOM 7.4 and 7.2, not 7.6. Row 4: FortiManager 7.6.1 is not compatible with FortiOS 7.0.x."
+  },
+  "FMGA-T2-019": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/360034/creating-firmware-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating firmware templates",
+    "locator": "Upgrade Options: Boot from Alternate Partition After Upgrade; Upgrade Path closed-network restriction; opening supported products list",
+    "fact": "Boot from Alternate Partition After Upgrade applies only to FortiGates. Follow The Recommended Upgrade Path is unsupported in a closed network. Firmware templates support FortiGate, FortiSwitch and FortiExtender; FortiExtender images must be imported before selection."
+  },
+  "FMGA-T2-020": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM revisions",
+    "locator": "View Revision Diff entry",
+    "fact": "Summary shows revision differences between the selected revision and the current database."
+  },
+  "FMGA-T2-021": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/646724/vip-mapping",
+    "title": "FortiManager 7.6.1 Administration Guide: VIP mapping",
+    "locator": "Paragraphs beginning When importing a policy package and In FortiOS",
+    "fact": "Row 1: importing a VIP whose interface belongs to a zone binds it to the zone. Row 2: enabled per-device mapping automatically maps that device to the specific original interface. Row 3: without a matching per-device mapping, installation converts the binding to ANY. Row 4: only an external interface belonging to the selected zone can be selected."
+  },
+  "FMGA-T2-022": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/800686/configuring-ha-options",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring HA options",
+    "locator": "Priority setting",
+    "fact": "In VRRP mode priority ranges from 1 lowest to 253 highest, and the higher-priority device operates as primary when possible."
+  },
+  "FMGA-T2-023": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+    "title": "FortiManager 7.6.1 CLI Reference: Debug",
+    "locator": "debug application table: ddmd, oftpd, sqlreportd, storaged",
+    "fact": "ddmd monitors dynamic data and accepts a device-name filter. oftpd accepts an IPv4 address, serial number or device name to filter output. sqlreportd without level and filter arguments shows its current debug level and filter. storaged debugs communication with Java clients."
+  },
+  "FMGA-T2-024": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/551924/adding-custom-device-groups",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding custom device groups",
+    "locator": "Creating a new device group, Name field note",
+    "fact": "Group names contain only numbers0-9, lettersa-z/A-Z, hyphens and underscores."
+  },
+  "FMGA-T2-025": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/328789/fortigate-to-fortimanager-authentication",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fortigate to fortimanager authentication",
+    "locator": "Communication sequence for authentication, opening paragraph beginning Each FortiGate unit",
+    "fact": "Each FortiGate maintains a local trusted list containing up to ten unique FortiManager serial-number entries."
+  },
+  "FMGA-T2-026": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/667061/creating-adoms",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating ADOMs",
+    "locator": "Create New ADOM settings, Type",
+    "fact": "The type of an ADOM cannot be edited."
+  },
+  "FMGA-T2-027": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM revisions",
+    "locator": "To configure automatic deletion, Keep last x revisions",
+    "fact": "Keep last x revisions retains the entered number, deleting the oldest revision when a new revision is created."
+  },
+  "FMGA-T2-028": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/261636/find-and-merge-duplicate-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Find and merge duplicate objects",
+    "locator": "Opening paragraph",
+    "fact": "Duplicate objects have the same definition but different names and can be merged into one object."
+  },
+  "FMGA-T2-029": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/601905/global-policy-packages",
+    "title": "FortiManager 7.6.1 Administration Guide: Global policy packages",
+    "locator": "Assignment limits paragraph",
+    "fact": "Each policy package can have only one global policy package assigned, while multiple global packages can be used in one ADOM."
+  },
+  "FMGA-T2-030": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/143484/managing-device-groups",
+    "title": "FortiManager 7.6.1 Administration Guide: Managing device groups",
+    "locator": "Delete Group",
+    "fact": "All devices must be deleted from a group before the group can be deleted."
+  },
+  "FMGA-T2-031": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/328789/fortigate-to-fortimanager-authentication",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fortigate to fortimanager authentication",
+    "locator": "Paragraph after authentication checklist",
+    "fact": "The authentication process occurs at the start of any new SSL session."
+  },
+  "FMGA-T2-032": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/667061/creating-adoms",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating ADOMs",
+    "locator": "Create New ADOM settings, Time Zone",
+    "fact": "All ADOM modules use its selected time zone except Event Log, which uses the system time zone."
+  },
+  "FMGA-T2-033": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/143484/managing-device-groups",
+    "title": "FortiManager 7.6.1 Administration Guide: Managing device groups",
+    "locator": "Edit Group",
+    "fact": "Default device groups cannot be edited."
+  },
+  "FMGA-T2-034": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/810568/protocol-operation-on-fortimanager",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol operation on fortimanager",
+    "locator": "Second paragraph",
+    "fact": "FortiManager compares the FortiGate declared IP address with the actual remote IP address to determine NAT presence."
+  },
+  "FMGA-T2-035": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM revisions",
+    "locator": "Delete entry",
+    "fact": "When Lock this revision from auto deletion is selected, you are not able to delete the ADOM revision."
+  },
+  "FMGA-T2-036": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/164838/configuring-normalized-interface-per-platform-mapping-rules",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-platform mapping rules",
+    "locator": "Opening two paragraphs",
+    "fact": "Changing mapping rules modifies the object and sets affected policy packages to Modified; reinstall affected packages to provide the changes to the device."
+  },
+  "FMGA-T2-037": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/601905/global-policy-packages",
+    "title": "FortiManager 7.6.1 Administration Guide: Global policy packages",
+    "locator": "Local Domain Policies paragraph",
+    "fact": "A reserved Local Domain Policies block contains the ADOM policies when a global package is assigned; global header/footer packages surround the customer policies."
+  },
+  "FMGA-T2-038": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/717578/assigning-administrators-to-an-adom",
+    "title": "FortiManager 7.6.1 Administration Guide: Assigning administrators to an ADOM",
+    "locator": "Default assignment paragraph",
+    "fact": "When ADOMs are enabled, existing administrator accounts other than admin are assigned to root."
+  },
+  "FMGA-T2-039": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/512274/device-groups",
+    "title": "FortiManager 7.6.1 Administration Guide: Device groups",
+    "locator": "Final paragraph",
+    "fact": "Maximum device groups equals maximum supported devices/VDOMs for the VM license or model."
+  },
+  "FMGA-T2-040": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/810568/protocol-operation-on-fortimanager",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol operation on fortimanager",
+    "locator": "Third and fourth paragraphs",
+    "fact": "FortiManager assigns unique internal-use IP addresses to FortiGates behind NAT to distinguish and route to each over SSL."
+  },
+  "FMGA-D-001": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/992405/system-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: System templates",
+    "locator": "Opening paragraph",
+    "fact": "When a device is linked to a system template, selected settings come from the template and not the Device Manager database."
+  },
+  "FMGA-D-002": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/810568/protocol-operation-on-fortimanager",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol operation on fortimanager",
+    "locator": "Paragraph beginning Regardless whether",
+    "fact": "FortiManager always sends management traffic through the secure tunnel regardless of whether the FortiGate is behind NAT."
+  },
+  "FMGA-D-003": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/717578/assigning-administrators-to-an-adom",
+    "title": "FortiManager 7.6.1 Administration Guide: Assigning administrators to an ADOM",
+    "locator": "Final note",
+    "fact": "The admin administrator account cannot be restricted to specific ADOMs."
+  },
+  "FMGA-D-004": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM revisions",
+    "locator": "To view ADOM revision diff, penultimate step",
+    "fact": "You can download ADOM revision diff information as a CSV file."
+  },
+  "FMGA-D-005": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/80387/configuring-normalized-interface-per-device-mapping-rules",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-device mapping rules",
+    "locator": "Opening paragraph and creation steps",
+    "fact": "After creating an interface on FortiManager, create a dynamic interface with per-device mapping so it can be used in policies."
+  },
+  "FMGA-D-006": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/53760/assign-a-global-policy-package",
+    "title": "FortiManager 7.6.1 Administration Guide: Assign a global policy package",
+    "locator": "Opening assignment version restriction",
+    "fact": "Only ADOMs with the same version as the global database or the next higher major release appear as assignment options."
+  },
+  "FMGA-D-007": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/992405/system-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: System templates",
+    "locator": "Paragraph beginning To import settings",
+    "fact": "More > Import allows settings to be imported from a specific device into a system template."
+  },
+  "FMGA-D-008": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/971952/scenario-5-both-devices-behind-nat",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Scenario 5 both devices behind nat",
+    "locator": "Entire scenario",
+    "fact": "With FortiManager and FortiGate on different private networks behind NAT, a Virtual IP must be set up on one side."
+  },
+  "FMGA-D-009": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/379799/deleting-adoms",
+    "title": "FortiManager 7.6.1 Administration Guide: Deleting ADOMs",
+    "locator": "ADOM References Detected paragraph",
+    "fact": "If users or policy packages reference an ADOM, Delete Anyway deletes the ADOM and its references."
+  },
+  "FMGA-D-010": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/680244/sequence-of-operations-for-installation-to-managed-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Sequence of operations for installation to managed devices",
+    "locator": "Execution sequence for model devices, first two paragraphs",
+    "fact": "Pre-run CLI/Jinja templates run once on a model device. They apply to its Device Database, not directly to the target FortiGate, and are automatically unassigned from the model after application."
+  },
+  "FMGA-D-011": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/673377/making-changes-to-the-fortigate-management-ip-address",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Making changes to the fortigate management ip address",
+    "locator": "Both paragraphs",
+    "fact": "If a management-IP change breaks connectivity, after15minutes FortiGate reverts to the last known good configuration; the timer is hardcoded and cannot be configured or disabled."
+  },
+  "FMGA-D-012": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/233813/workspace",
+    "title": "FortiManager 7.6.1 Administration Guide: Workspace",
+    "locator": "Second paragraph",
+    "fact": "Multiple administrators can lock devices and policy packages within a single unlocked ADOM at the same time."
+  },
+  "FMGA-D-013": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/153046/installing-policy-packages-and-device-settings",
+    "title": "FortiManager 7.6.1 Administration Guide: Installing policy packages and device settings",
+    "locator": "Device validation paragraph",
+    "fact": "Devices with validation errors are skipped for installation; validation includes policy and object, interface, and installation preparation."
+  },
+  "FMGA-D-014": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/238730/global-database-version",
+    "title": "FortiManager 7.6.1 Administration Guide: Global database version",
+    "locator": "Opening reset distinction",
+    "fact": "The global database resets when its version is edited; it does not reset when upgraded using Upgrade."
+  },
+  "FMGA-D-015": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/379799/deleting-adoms",
+    "title": "FortiManager 7.6.1 Administration Guide: Deleting ADOMs",
+    "locator": "Final note",
+    "fact": "Default ADOMs cannot be deleted."
+  },
+  "FMGA-D-016": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/982694/cli-template-groups",
+    "title": "FortiManager 7.6.1 Administration Guide: CLI template groups",
+    "locator": "Members",
+    "fact": "CLI template group members can be templates or other template groups."
+  },
+  "FMGA-D-017": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+    "locator": "Final paragraphs on system central-management",
+    "fact": "fmg and other listed central-management fields cannot be changed by database scripts or CLI templates; use a CLI script targeting Remote FortiGate Directly (via CLI)."
+  },
+  "FMGA-D-018": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/503484/upgrading-an-adom",
+    "title": "FortiManager 7.6.1 Administration Guide: Upgrading an ADOM",
+    "locator": "Upgrading multiple ADOMs",
+    "fact": "Multiple ADOMs of the same version can be upgraded simultaneously; different starting versions cannot."
+  },
+  "FMGA-D-019": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/896769/viewing-the-cli-preview-for-provisioning-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: Viewing the CLI preview for provisioning templates",
+    "locator": "Paragraph beginning If metadata variables",
+    "fact": "Provisioning template CLI preview displays metadata variable names, not their resolved values."
+  },
+  "FMGA-D-020": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/302496/workspace-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workspace mode",
+    "locator": "Third paragraph",
+    "fact": "Devices and policy packages can only be added if the entire ADOM is locked."
+  },
+  "FMGA-D-021": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+    "locator": "Object dependency and conflict paragraph",
+    "fact": "The object page searches for dependencies and reports conflicts; duplicates will not be imported."
+  },
+  "FMGA-D-022": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/238730/global-database-version",
+    "title": "FortiManager 7.6.1 Administration Guide: Global database version",
+    "locator": "Upgrade sequencing paragraph",
+    "fact": "Global Database should be upgraded only after all ADOMs using a global policy package have been upgraded to a supported version."
+  },
+  "FMGA-D-023": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+    "locator": "Paragraph beginning Before using scripts",
+    "fact": "Set console-output to standard or scripts and output longer than one screen will not execute or display correctly."
+  },
+  "FMGA-D-024": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/896769/viewing-the-cli-preview-for-provisioning-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: Viewing the CLI preview for provisioning templates",
+    "locator": "Paragraph beginning When a provisioning template",
+    "fact": "CLI configuration preview supports both real and model devices and allows selecting a device from the dropdown."
+  },
+  "FMGA-D-025": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/354799/import-a-script",
+    "title": "FortiManager 7.6.1 Administration Guide: Import a script",
+    "locator": "Importing Tcl scripts, command syntax beginning execute fmscript import",
+    "fact": "The execute fmscript import command imports Tcl scripts through FTP or SCP, with TCL specified as the script type."
+  },
+  "FMGA-D-026": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424836/adom-versions",
+    "title": "FortiManager 7.6.1 Administration Guide: ADOM versions",
+    "locator": "Configuration upgrade and Configuration downgrade bullet lists",
+    "fact": "Row 1: New CLI existing in higher FortiGate version but not ADOM is not used. Row 2: Modified CLI is upgraded to higher-version syntax and used. Row 3: New CLI absent from previous version is discarded during downgrade. Row 4: Deleted CLI is converted to previous-version syntax and uses that version's default values."
+  },
+  "FMGA-D-027": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/357486/locking-an-adom",
+    "title": "FortiManager 7.6.1 Administration Guide: Locking an ADOM",
+    "locator": "Paragraph beginning When an ADOM is locked",
+    "fact": "ADOM lock override allows an administrator to unlock another administrator's ADOM and discard all unsaved changes."
+  },
+  "FMGA-D-028": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/605904/creating-an-ipv6-address-template",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating an IPv6 address template",
+    "locator": "Subnet Segments settings and final two paragraphs",
+    "fact": "Row 1: six segments allowed, each maximum 16 bits, prefix greater than 1 bit; six 16-bit segments and a two-bit prefix meet all three limits. Row 2: 18-bit segments exceed the 16-bit maximum, while five segments and a 24-bit prefix satisfy their limits. Row 3: seven segments exceed the six-segment maximum, while 12-bit segments and an eight-bit prefix satisfy their limits. Row 4: 17-bit segments exceed the 16-bit maximum, while four segments and a 48-bit prefix satisfy their limits."
+  },
+  "FMGA-D-029": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/889421/fortiguard",
+    "title": "FortiManager 7.6.1 Administration Guide: FortiGuard",
+    "locator": "Trial-license note",
+    "fact": "FortiManager VM with a trial license does not support FortiGuard subscriptions and cannot operate as a local FDS."
+  },
+  "FMGA-D-030": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/277097/import-model-devices-from-a-csv-file",
+    "title": "FortiManager 7.6.1 Administration Guide: Import model devices from a CSV file",
+    "locator": "Supported fields table: Serial Number, Device Blueprint, Name, Cluster Name, Priority, HA Mode, Metadata_Variables",
+    "fact": "Serial Number, Device Blueprint and Name are required for every imported model. Cluster Id, Cluster Name, Priority and HA Mode are required for HA devices. Administrator-defined metadata columns are optional. Pair1: missing standalone Blueprint and HA Priority invalidates both. Pair2: standalone without Priority valid; HA without Name invalid. Pair3: standalone without Serial Number invalid; HA without branch_id valid. Pair4: standalone without Cluster Name valid; HA without region_code valid."
+  },
+  "FMGA-D-031": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+    "title": "FortiManager 7.6.1 CLI Reference: Dm",
+    "locator": "Variable descriptions for the four named timeout settings",
+    "fact": "Defaults: fgfm-auto-retrieve-timeout1800seconds; install-image-timeout3600seconds; install-fds-timeout10minutes; install-tunnel-retry-itvl60seconds."
+  },
+  "FMGA-D-032": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrator profiles",
+    "locator": "Type setting, ADOM Scoped Admin paragraph",
+    "fact": "For an ADOM Scoped Admin profile, set System Settings to None if administrators should not access global settings."
+  },
+  "FMGA-D-033": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+    "locator": "Paragraph beginning You can also add an operating",
+    "fact": "To add an operating FortiGate HA cluster, specify the primary device IP address."
+  },
+  "FMGA-D-034": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+    "locator": "Error Messages, unknown action",
+    "fact": "unknown action generally indicates the previous line was not executed, especially when that line accesses an object such as config router static."
+  },
+  "FMGA-D-035": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/357486/locking-an-adom",
+    "title": "FortiManager 7.6.1 Administration Guide: Locking an ADOM",
+    "locator": "After To lock an ADOM from System Settings",
+    "fact": "Locking an ADOM automatically removes locks on devices and policy packages that you have locked within that ADOM."
+  },
+  "FMGA-D-036": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/27611/using-the-object-selector",
+    "title": "FortiManager 7.6.1 Administration Guide: Using the object selector",
+    "locator": "Opening two paragraphs",
+    "fact": "Object Selector opens on selecting a policy-list cell and is available only when Display Policy & Objects in Dual Pane is disabled."
+  },
+  "FMGA-D-037": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/889421/fortiguard",
+    "title": "FortiManager 7.6.1 Administration Guide: FortiGuard",
+    "locator": "Before you can use your FortiManager system as a local FDS, Unregistered Device Options bullet",
+    "fact": "If Unregistered Device Options do not allow service to unauthorized devices, add devices to the device list or change the option to allow such service."
+  },
+  "FMGA-D-038": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrator profiles",
+    "locator": "Privacy Masking: Masked Data Fields",
+    "fact": "Selectable fields: Destination Name, Source IP, Destination IP, User, Source Name, Email, Message and Source MAC."
+  },
+  "FMGA-D-039": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+    "locator": "Paragraph beginning You can also add an operating",
+    "fact": "FortiManager handles a FortiGate HA cluster as a single managed device."
+  },
+  "FMGA-D-040": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+    "locator": "Error Messages, command parse error",
+    "fact": "command parse error means the line could not be parsed as a valid FortiGate CLI command, commonly because of misspelled keywords or incorrect format."
+  },
+  "FMGA-D-041": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+    "locator": "Model HA cluster step, Automatically Link to Real Device",
+    "fact": "When auto-link is enabled, auto-link starts after all cluster members are connected."
+  },
+  "FMGA-D-042": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+    "locator": "Error Messages, Device XXX failed-1",
+    "fact": "Device XXX failed-1 usually indicates a problem at the end of the script, such as a missing or erroneous end statement; it can also occur if the device is unsynchronized."
+  },
+  "FMGA-D-043": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrator profiles",
+    "locator": "Data Unmasked Time notes",
+    "fact": "Time-frame masking does not apply to real-time logs, but applies to custom view and drill-down data."
+  },
+  "FMGA-D-044": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/881037/locking-a-policy-package",
+    "title": "FortiManager 7.6.1 Administration Guide: Locking a policy package",
+    "locator": "Final paragraph",
+    "fact": "All policy packages are unlocked when you log out; unsaved changes prompt saving or discarding."
+  },
+  "FMGA-D-045": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/830340/find-and-replace-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Find and replace objects",
+    "locator": "Steps after right-click Find and Replace",
+    "fact": "All policies in all policy packages are searched and occurrences displayed; selected entries are replaced."
+  },
+  "FMGA-D-046": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/296482/configuring-devices-to-use-the-built-in-fds",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring devices to use the built-in FDS",
+    "locator": "Prerequisite configuration, first bullet",
+    "fact": "FortiGate Updates and/or Web Filtering must be enabled on the management interface used by devices connecting for FDS services."
+  },
+  "FMGA-D-047": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+    "locator": "Opening list of configurations applied to both",
+    "fact": "Pre-run CLI templates and provisioned instances set for a model HA cluster apply to both primary and secondary devices."
+  },
+  "FMGA-D-048": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/984179/assigning-cli-templates-to-managed-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Assigning CLI templates to managed devices",
+    "locator": "Assignment step 3, paragraph beginning When a device is missing meta variables",
+    "fact": "A device missing required script meta variables shows an X and cannot have the script installed; hovering reveals missing variables."
+  },
+  "FMGA-D-049": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/228363/override-administrator-attributes-from-profiles",
+    "title": "FortiManager 7.6.1 Administration Guide: Override administrator attributes from profiles",
+    "locator": "Opening paragraphs and final GUI verification",
+    "fact": "When configured from-profile, RPC Permit and Trusted Hosts cannot be edited on the administrator account and show the profile settings."
+  },
+  "FMGA-D-050": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/812355/configuring-model-ha-cluster-members",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring model HA cluster members",
+    "locator": "Priority (0-512)",
+    "fact": "The cluster member with the higher priority number is considered primary."
+  },
+  "FMGA-D-051": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/824556/adding-online-devices-using-discover-mode-and-legacy-login",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode and legacy login",
+    "locator": "Opening paragraphs",
+    "fact": "For FortiOS7.0.0andlater legacy login is useful where browser popup authorization cannot connect to online FortiGate devices."
+  },
+  "FMGA-D-052": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/707240/workspace-mode-for-restricted-administrators",
+    "title": "FortiManager 7.6.1 Administration Guide: Workspace mode for restricted administrators",
+    "locator": "Paragraph beginning Clicking the lock icon",
+    "fact": "Restricted administrator locking does not lock the whole ADOM; IPS, Web Filter and Application Control objects can still be edited by others."
+  },
+  "FMGA-D-053": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/267078/per-device-and-per-platform-dynamic-mapping",
+    "title": "FortiManager 7.6.1 Administration Guide: Per-device and per-platform dynamic mapping",
+    "locator": "Dynamic mapping examples: Example 1 Dynamic VIP and Example 3 Dynamic Interface; row 1 Installing objects (271400), To enable partial install; row 2 Remove an object (322714), Deleting used objects",
+    "fact": "Row 1: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/271400/installing-objects shows partial-install under config system global. Row 2: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/322714/remove-an-object shows objects-force-deletion under config system admin setting. Row 3: Example 3 sets default-mapping enable in config dynamic interface, before config dynamic_mapping. Row 4: Example 1 sets arp-reply disable in a per-device entry under config firewall vip > config dynamic_mapping."
+  },
+  "FMGA-D-054": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/296482/configuring-devices-to-use-the-built-in-fds",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring devices to use the built-in FDS",
+    "locator": "Final prerequisite paragraph",
+    "fact": "Some updates such as antivirus engine updates require SSH and HTTPS Administrative Access on the network interface receiving push updates."
+  },
+  "FMGA-D-055": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/186508/trusted-hosts",
+    "title": "FortiManager 7.6.1 Administration Guide: Trusted hosts",
+    "locator": "Trusted hosts scope paragraph",
+    "fact": "Trusted hosts apply to GUI and SSH CLI; CLI access through the console connector is unaffected."
+  },
+  "FMGA-D-056": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/549422/certificate-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: Certificate templates",
+    "locator": "Create template settings: Type, Optional Information, Key Type, Key Size and Online SCEP Enrollment",
+    "fact": "Row1: CA Server URL and Challenge Password under Online SCEP Enrollment are available only with External type. Row2: Key Size lists 512,1024,1536,2048 bits without a type restriction. Row3: Organization and email are optional information without a type restriction. Row4: Key Type is RSA and cannot be edited, for either type."
+  },
+  "FMGA-D-057": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/141304/fgfm-recovery-logic",
+    "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fgfm recovery logic",
+    "locator": "For each install and numbered FortiGate recovery logic",
+    "fact": "FortiManager sends set commands and reverse unset commands. FortiGate initially applies set commands in memory; on lost FGFM it applies unset; if still down and reboot allowed, reboot recovers the prior configuration file."
+  },
+  "FMGA-D-058": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+    "locator": "JSON API Access; Admin Profile; Advanced options default column",
+    "fact": "Row 1: JSON API Access default is None. Row 2: Admin Profile Single is default when Administrative Domain is Specify. Row 3: change-password default is disable. Row 4: restrict-access default is disable."
+  },
+  "FMGA-D-059": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+    "locator": "Paragraph beginning FortiGate devices in an HA cluster",
+    "fact": "HA members should not use ha-mgmt-interface or standalone-mgmt-vdom to establish FGFM."
+  },
+  "FMGA-D-060": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/387482/install-and-unlock-setting-for-workspace-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Install and unlock setting for Workspace mode",
+    "locator": "Final paragraph",
+    "fact": "When Install and Unlock is selected, the ADOM is automatically unlocked once the install is complete."
+  },
+  "FMGA-D-061": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+    "locator": "Final note",
+    "fact": "Importing the FortiClient EMS configuration from FortiGate is not supported."
+  },
+  "FMGA-D-062": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/978091/enabling-push-updates",
+    "title": "FortiManager 7.6.1 Administration Guide: Enabling push updates",
+    "locator": "Opening paragraph",
+    "fact": "An urgent or critical antivirus/IPS update causes FDN to push a notification; FortiManager then immediately downloads the update."
+  },
+  "FMGA-D-063": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/398671/adding-online-devices-using-discover-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode",
+    "locator": "Paragraph beginning FortiManager cannot communicate",
+    "fact": "Offline mode prevents FortiManager communicating with FortiGate and discovering devices."
+  },
+  "FMGA-D-064": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/812355/configuring-model-ha-cluster-members",
+    "title": "FortiManager 7.6.1 Administration Guide: Configuring model HA cluster members",
+    "locator": "Opening paragraphs",
+    "fact": "After a model HA device is created, its HA configuration can be modified using the HA Status widget."
+  },
+  "FMGA-D-065": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "Paragraphs beginning When adding a model device",
+    "fact": "For a model configured with an admin password, import existing configuration or set the password in FortiManager before first push; otherwise installation fails because it cannot unset the password without knowing it."
+  },
+  "FMGA-D-066": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+    "locator": "New Password setting",
+    "fact": "For RADIUS, LDAP or TACACS+ admin types, the entered password is used only when the remote server is unreachable."
+  },
+  "FMGA-D-067": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+    "locator": "Second paragraph",
+    "fact": "Workflow approvals must be configured for an ADOM before any sessions can be started in it."
+  },
+  "FMGA-D-068": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/233367/perform-a-policy-consistency-check",
+    "title": "FortiManager 7.6.1 Administration Guide: Perform a policy consistency check",
+    "locator": "Paragraph beginning A policy consistency check",
+    "fact": "When checking automatically during an install, only modified or added policies are checked."
+  },
+  "FMGA-D-069": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/978091/enabling-push-updates",
+    "title": "FortiManager 7.6.1 Administration Guide: Enabling push updates",
+    "locator": "Final NAT forwarding instructions",
+    "fact": "When forwarding push notifications, the destination port must be UDP 9443, FortiManager's update listening port."
+  },
+  "FMGA-D-070": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/418188/installing-vm-licenses-on-managed-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Installing VM licenses on managed devices",
+    "locator": "Opening paragraphs",
+    "fact": "FortiManager retrieves provided license-file or FortiFlex configuration information and provides it directly to the managed VM, permitting air-gapped installation."
+  },
+  "FMGA-D-071": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/760182/previewing-interface-actions",
+    "title": "FortiManager 7.6.1 Administration Guide: Previewing interface actions",
+    "locator": "Post Action Preview examples beginning In the following example",
+    "fact": "Previewing an interface action on a platform without the same port type displays an error; a matching type previews successfully."
+  },
+  "FMGA-D-072": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+    "locator": "Administrative Domain, Specify Device Group to Access",
+    "fact": "An administrator assigned a device group can access devices in that group and its subgroups."
+  },
+  "FMGA-D-073": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/418188/installing-vm-licenses-on-managed-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Installing VM licenses on managed devices",
+    "locator": "Installing licenses using the FortiFlex connector, opening paragraph",
+    "fact": "Before FortiFlex license installation, configure the connector and create a Configuration and Flex Entitlement for the device."
+  },
+  "FMGA-D-074": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+    "title": "FortiManager 7.6.1 CLI Reference: Dm",
+    "locator": "verify-install description",
+    "fact": "verify-install optimal verifies installation for command errors; enable always verifies and disable disables verification."
+  },
+  "FMGA-D-075": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+    "locator": "Third paragraph",
+    "fact": "No new sessions can be created until the saved session has been submitted or discarded."
+  },
+  "FMGA-D-076": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/203839/edit-an-object",
+    "title": "FortiManager 7.6.1 Administration Guide: Edit an object",
+    "locator": "To revert a change",
+    "fact": "Edit the object, select a revision in Revision History, click Revert and then OK."
+  },
+  "FMGA-D-077": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/978091/enabling-push-updates",
+    "title": "FortiManager 7.6.1 Administration Guide: Enabling push updates",
+    "locator": "Push through NAT explanation and IP Address setting",
+    "fact": "A push IP override replaces the private address with the NAT device external or virtual address; configure forwarding/static NAT to FortiManager."
+  },
+  "FMGA-D-078": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+    "locator": "Admin Profile, ADOM scoped availability note",
+    "fact": "ADOM scoped admin profiles are available only when Administrative Domain is Specify and Admin Profile is Single."
+  },
+  "FMGA-D-079": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/418188/installing-vm-licenses-on-managed-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Installing VM licenses on managed devices",
+    "locator": "After a license has been installed",
+    "fact": "After FortiManager installs the license, the device reboots to complete installation."
+  },
+  "FMGA-D-080": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+    "title": "FortiManager 7.6.1 CLI Reference: Dm",
+    "locator": "conf-merge-after-script",
+    "fact": "conf-merge-after-script enables merging configuration after a remote script instead of a full retrieve; default disable."
+  },
+  "FMGA-D-081": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+    "locator": "Scripts can be written in one of two formats",
+    "fact": "A CLI-script comment line starts with # and is not executed."
+  },
+  "FMGA-D-082": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+    "title": "FortiManager 7.6.1 CLI Reference: Dm",
+    "locator": "retry-intvl",
+    "fact": "retry-intvl is the interval before another configuration-installation attempt after a failure; nr-retry controls the number of attempts."
+  },
+  "FMGA-D-083": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/112240/backing-up-the-system",
+    "title": "FortiManager 7.6.1 Administration Guide: Backing up the system",
+    "locator": "Opening management extensions paragraph",
+    "fact": "If management extensions are enabled, the backup includes configuration for every enabled management extension."
+  },
+  "FMGA-D-084": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+    "locator": "Paragraph beginning If one approver",
+    "fact": "If one approver from each approval group approves, changes are implemented."
+  },
+  "FMGA-D-085": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/108680/adding-ssid-per-device-mapping",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding SSID per-device mapping",
+    "locator": "Settings table: Address Range, DHCP Server IP, Type and Mode",
+    "fact": "Row 1: Address Range only available when DHCP Server is ON and Mode is Server. Row 2: DHCP Server IP only available when DHCP Server is ON and Mode is Relay. Row 3: Type (Regular or IPsec) only available when DHCP Server is ON. Row 4: Mode (Server or Relay) only available when DHCP Server is ON."
+  },
+  "FMGA-D-086": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/865993/accessing-public-fortiguard-web-and-email-filter-servers",
+    "title": "FortiManager 7.6.1 Administration Guide: Accessing public FortiGuard web and email filter servers",
+    "locator": "Additional number of private FortiGuard servers, repeat-entry step",
+    "fact": "The Additional number of private FortiGuard servers setting excludes the local FortiManager, and allows up to ten additional servers."
+  },
+  "FMGA-D-087": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+    "locator": "Second paragraph",
+    "fact": "At least one FortiGate device must be configured before scripts can be used."
+  },
+  "FMGA-D-088": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+    "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+    "locator": "Troubleshooting Tips",
+    "fact": "FortiManager has a limit on the number of scripts; removing an old script may permit saving the current one."
+  },
+  "FMGA-D-089": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+    "locator": "Match all users on remote server; New Password; Advanced options fingerprint",
+    "fact": "Row 1: Without Match all users on remote server, User Name must exactly match LDAP user on LDAP server. Row 2: For SSO wildcard admin, FortiManager SP must have same profile and ADOM names as IdP; users receive those when logging in. Row 3: For PKI, New Password is available only if Require two-factor authentication selected. Row 4: fingerprint MD5/SHA-1/SHA-256 setting is available only for PKI."
+  },
+  "FMGA-D-090": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+    "locator": "When FortiManager performs database updates, three criteria",
+    "fact": "After auto-link each database is checked individually. No update if the database is unused by the policy or its used version is equal/older. A used database newer than the FortiGate version is updated. Row outcomes: IPS, Internet Service, Application Signature, none."
+  },
+  "FMGA-D-091": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+    "title": "FortiManager 7.6.1 CLI Reference: debug",
+    "locator": "debug application, Variable / Description entries for curl, fgdsvr, fgdupd and fdssvrd",
+    "fact": "Row 1: curl enables debug monitoring for a large database backup via FTP. Row 2: curl enables debug monitoring for a large database restore via FTP. Row 3: fgdsvr sets the debug level of the FortiGuard query daemon. Row 4: fgdupd sets the debug level of the FortiGuard update daemon. fdssvrd sets the debug level of the FDS server daemon."
+  },
+  "FMGA-D-092": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+    "locator": "Standalone Sessions must paragraph",
+    "fact": "Sessions must be approved in the order they were created."
+  },
+  "FMGA-D-093": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/203839/edit-an-object",
+    "title": "FortiManager 7.6.1 Administration Guide: Edit an object",
+    "locator": "Opening paragraph",
+    "fact": "After editing an object in the object database, changes are immediately reflected in the GUI policy table; no copying to the database is required."
+  },
+  "FMGA-D-094": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/265384/firmware-images",
+    "title": "FortiManager 7.6.1 Administration Guide: Firmware images",
+    "locator": "FMWR contract paragraph",
+    "fact": "FortiGate firmware updates through FortiManager require a valid FMWR contract for both FortiGuard images and manually uploaded images."
+  },
+  "FMGA-D-095": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/112240/backing-up-the-system",
+    "title": "FortiManager 7.6.1 Administration Guide: Backing up the system",
+    "locator": "MD5 checksum section",
+    "fact": "The backup MD5 checksum is recorded in System Settings > Event Log, Changes column."
+  },
+  "FMGA-D-096": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/691604/cli-script-group",
+    "title": "FortiManager 7.6.1 Administration Guide: CLI script group",
+    "locator": "Run Script",
+    "fact": "For a script group targeting Policy Package or ADOM Database, select the policy package from the dropdown and Run Now."
+  },
+  "FMGA-D-097": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+    "title": "FortiManager 7.6.1 CLI Reference: Debug",
+    "locator": "debug info",
+    "fact": "diagnose debug info shows active debug-level settings."
+  },
+  "FMGA-D-098": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/112240/backing-up-the-system",
+    "title": "FortiManager 7.6.1 Administration Guide: Backing up the system",
+    "locator": "Encryption paragraph",
+    "fact": "FortiManager uses AES-GCM encryption for backup configurations."
+  },
+  "FMGA-D-099": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/910004/schedule-a-script",
+    "title": "FortiManager 7.6.1 Administration Guide: Schedule a script",
+    "locator": "Enable Automatic execute after each device install",
+    "fact": "If automatic execution after each device install is selected, no schedule can be created."
+  },
+  "FMGA-D-100": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+    "locator": "Paragraph beginning If one approver",
+    "fact": "If an approver rejects changes, the session can be repaired and resubmitted as a new session or discarded."
+  },
+  "FMGA-D-101": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/180515/managing-objects-and-dynamic-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Managing objects and dynamic objects",
+    "locator": "Opening paragraph",
+    "fact": "All objects within an ADOM are managed by a single database unique to that ADOM."
+  },
+  "FMGA-D-102": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/265384/firmware-images",
+    "title": "FortiManager 7.6.1 Administration Guide: Firmware images",
+    "locator": "Grace period paragraph",
+    "fact": "Adding a FortiGate provides a 24-hour grace period for firmware updates without a license to allow FMWR contract information to synchronize."
+  },
+  "FMGA-D-103": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+    "title": "FortiManager 7.6.1 CLI Reference: Debug",
+    "locator": "debug application fgfmsd",
+    "fact": "fgfmsd supports a device-name filter; multiple device names are separated by commas and an empty string resets it."
+  },
+  "FMGA-D-104": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/683059/validate-script-syntax",
+    "title": "FortiManager 7.6.1 Administration Guide: Validate script syntax",
+    "locator": "Selecting the validation platform",
+    "fact": "Validation uses syntax from the selected device platform; choose the correct platform in the dropdown."
+  },
+  "FMGA-D-105": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+    "title": "FortiManager 7.6.1 CLI Reference: Debug",
+    "locator": "debug coredump, enable-once",
+    "fact": "enable-once enables a daemon core dump the next time it starts, one time only."
+  },
+  "FMGA-D-106": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/186508/trusted-hosts",
+    "title": "FortiManager 7.6.1 Administration Guide: Trusted hosts",
+    "locator": "Final paragraph",
+    "fact": "With trusted hosts configured, GUI Console Access also requires 127.0.0.1/255.255.255.255 as a trusted host."
+  },
+  "FMGA-D-107": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+    "locator": "Final paragraph",
+    "fact": "Session changes can be viewed at any time through View Diff; ADOM does not have to be locked."
+  },
+  "FMGA-D-108": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/36781/normalized-interfaces",
+    "title": "FortiManager 7.6.1 Administration Guide: Normalized interfaces",
+    "locator": "Opening paragraph",
+    "fact": "A normalized interface can contain per-device and per-platform mappings; per-device mappings have higher priority when used in a policy, and the first match is used."
+  },
+  "FMGA-D-109": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/685996/view-licensing-status",
+    "title": "FortiManager 7.6.1 Administration Guide: View licensing status",
+    "locator": "FortiGuard Subscription column",
+    "fact": "FortiGuard Subscription reflects the worst license status of the individual components."
+  },
+  "FMGA-D-110": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/219334/add-a-script",
+    "title": "FortiManager 7.6.1 Administration Guide: Add a script",
+    "locator": "Advanced Device Filters",
+    "fact": "Advanced device filters are unavailable if Run Script on is Policy Package or ADOM Database."
+  },
+  "FMGA-D-111": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+    "title": "FortiManager 7.6.1 CLI Reference: Debug",
+    "locator": "debug sysinfo-log",
+    "fact": "diagnose debug sysinfo-log generates one system-information log file every two minutes."
+  },
+  "FMGA-D-112": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/796308/restoring-the-configuration",
+    "title": "FortiManager 7.6.1 Administration Guide: Restoring the configuration",
+    "locator": "Opening prerequisite",
+    "fact": "If the FortiManager is in HA mode, switch it to Standalone mode before restoration."
+  },
+  "FMGA-D-113": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
+    "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration revision history",
+    "locator": "Information columns table, Installation",
+    "fact": "N/A in the Installation column means the revision was not sent to the device; changes from it may have been included in a later installed revision."
+  },
+  "FMGA-D-114": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/759109/cli-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: CLI templates",
+    "locator": "Paragraph beginning CLI templates do not support",
+    "fact": "CLI templates do not support execute and diagnose commands; they work with device and device VDOM meta fields."
+  },
+  "FMGA-D-115": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+    "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+    "locator": "Paragraph beginning \"If one approver from each approval group\"",
+    "fact": "When a workflow session is discarded, all later sessions are also discarded."
+  },
+  "FMGA-D-116": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+    "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+    "locator": "Opening guidance on direct FortiGate changes; Import Policy Package step; concluding paragraph on common database and selected package",
+    "fact": "Changes made directly on FortiGate require reimporting policies to resynchronize policies and objects. Import Policy Package is selected in the wizard; objects are imported into the common database and policies into the selected package."
+  },
+  "FMGA-D-117": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/685996/view-licensing-status",
+    "title": "FortiManager 7.6.1 Administration Guide: View licensing status",
+    "locator": "Service Status column",
+    "fact": "FortiManager calculates antivirus and IPS Service Status based on the FortiGate's last update request."
+  },
+  "FMGA-D-118": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/796308/restoring-the-configuration",
+    "title": "FortiManager 7.6.1 Administration Guide: Restoring the configuration",
+    "locator": "Communication-channel safety paragraph",
+    "fact": "Restoration temporarily disables communication to managed devices; disable Offline Mode in System Settings > Advanced > Advanced Settings to re-enable it."
+  },
+  "FMGA-D-119": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
+    "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration revision history",
+    "locator": "Toolbar buttons table, Retrieve Config",
+    "fact": "When Retrieve Config finds differences between the device configuration and the repository configuration, it creates a new revision and assigns a new ID."
+  },
+  "FMGA-D-120": {
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/154827/comparing-different-configuration-files",
+    "title": "FortiManager 7.6.1 Administration Guide: Comparing different configuration files",
+    "locator": "Example comparing version/ID 1 and version/ID 2",
+    "fact": "The initially retrieved configuration retains FortiGate ordering; after editing and committing in Device Manager, configuration items are sequenced differently, causing extra differences in the comparison."
+  }
+}

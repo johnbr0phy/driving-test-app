@@ -44,6 +44,22 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fmgadmin: {
+    answer: "The Fortinet NSE 6 FortiManager 7.6 Administrator exam assesses centralized administration of FortiGate devices using FortiManager. It has 30 to 40 questions in 70 minutes and reports pass or fail; Fortinet does not publish a numeric passing cutoff. The current product versions are FortiManager 7.6.1 and FortiOS 7.6.",
+    rows: [
+      { label: "Real assessment", value: "30 to 40 questions in 70 minutes" },
+      { label: "Real formats", value: "Multiple choice and drag-and-drop in the current NSE 6 track" },
+      { label: "Pass rule", value: "Pass or fail; numeric cutoff not published" },
+      { label: "Languages", value: "English and Japanese" },
+      { label: "Practice size", value: "200 original items: two 40-question tests and 120 additional drill-only items" },
+      { label: "Practice format", value: "70 minutes per test; 36 single-choice and 4 tap-based matching items" },
+      { label: "Practice score", value: "Percent correct; 70% is an editorial study target" },
+      { label: "Access", value: "First three drills and Test 1 free; final three drills, Test 2 and full stats in Premium" },
+    ],
+    basedOn: "the current Fortinet NSE 6 FortiManager Administrator outline and FortiManager 7.6.1 Administration Guide, checked November 28, 2026",
+    source: { name: "Fortinet Training Institute: FortiManager Administrator", url: "https://training.fortinet.com/local/staticpage/view.php?page=fortimanager_administrator_exam" },
+    tigertest: "Tigertest offers 200 original questions in six disjoint drills and two 40-question tests. Only Test 2 stays outside the drills. Matching items represent drag-and-drop concepts; the practice does not reproduce the vendor interface, actual format mix or hands-on labs. Free to start.",
+  },
   ukwolvph: {
     answer: "The City of Wolverhampton private hire driver assessment has 28 multiple-choice questions in English and a 75% overall threshold, equivalent to 21 correct. Eight are key questions: three safeguarding, two plying for hire, two disability awareness and one GDPR. A 2021 council newsletter also required all key answers to be correct; the current format page does not explicitly restate that requirement.",
     rows: [

@@ -1,0 +1,577 @@
+[
+  {
+    "sourceId": "FMGA-PILOT-006",
+    "domain": "fmgAdvanced",
+    "skill": "haHeartbeatTransport",
+    "format": "single",
+    "stem": "Which transport and port carry heartbeat packets between members of a FortiManager HA cluster?",
+    "options": [
+      "UDP 5199",
+      "TCP 5199",
+      "TCP 541",
+      "UDP 541"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "FortiManager HA heartbeat packets use TCP port 5199. The specified port must be paired with TCP, not UDP.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/248695/synchronizing-the-fortimanager-configuration-and-ha-heartbeat",
+      "title": "FortiManager 7.6.1 Administration Guide: Synchronizing the FortiManager configuration and HA heartbeat",
+      "locator": "Paragraph beginning \"While the FortiManager cluster is operating\"",
+      "fact": "FortiManager HA heartbeat packets use TCP port 5199."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-001",
+    "domain": "fmgAdvanced",
+    "skill": "haFortiAnalyzerRestriction",
+    "format": "single",
+    "stem": "Which feature must be disabled before multiple FortiManager appliances can form an HA cluster?",
+    "options": [
+      "FortiAnalyzer Features",
+      "Administrative Domains",
+      "FortiGuard update services",
+      "JSON API access"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "FortiAnalyzer Features must be disabled before forming a FortiManager HA cluster. The restriction does not require disabling ADOMs or FortiGuard service delivery.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+      "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+      "locator": "Cluster prerequisites paragraph",
+      "fact": "FortiAnalyzer Features must be disabled on FortiManager before forming an HA cluster."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-002",
+    "domain": "fmgAdvanced",
+    "skill": "haLicenseCapacity",
+    "format": "single",
+    "stem": "How is managed-device capacity determined when FortiManager HA members have different license limits?",
+    "options": [
+      "Combined member license limits",
+      "Smallest member license limit",
+      "Primary member license limit",
+      "Largest member license limit"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The cluster uses the license allowing the fewest managed devices. It does not add capacities or use the largest member entitlement.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+      "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+      "locator": "Final licensing paragraph",
+      "fact": "When HA members have different licenses, the license allowing the smallest number of managed devices is used."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-003",
+    "domain": "fmgAdvanced",
+    "skill": "secondaryFortiGuardService",
+    "format": "single",
+    "stem": "Which FortiManager HA member can supply FortiGuard updates to managed devices during normal operation?",
+    "options": [
+      "Only the current primary unit",
+      "Only the highest-priority secondary",
+      "Primary or secondary units",
+      "Only a unit in Standalone mode"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Managed devices can obtain FortiGuard updates from either the primary or secondary units. Normal device management operations connect to the primary.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+      "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+      "locator": "Administrator and managed device connection paragraph",
+      "fact": "Managed devices connect to the primary for normal management; for FortiGuard distribution they can connect to the primary or a secondary unit."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-004",
+    "domain": "fmgAdvanced",
+    "skill": "manualPromotionAddress",
+    "format": "single",
+    "stem": "During manual failover, what happens to a secondary FortiManager's address when it becomes primary?",
+    "options": [
+      "It adopts the failed primary's address",
+      "It requests a new address using DHCP",
+      "It switches to the lowest peer address",
+      "It retains its existing IP address"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The promoted unit keeps its own IP address. FortiGate's registered FortiManager IP is automatically changed when the new primary is selected.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/568591/high-availability",
+      "title": "FortiManager 7.6.1 Administration Guide: High Availability",
+      "locator": "Manual failover paragraph",
+      "fact": "With manual failover, the new primary retains its IP address; the FortiManager address registered on FortiGate changes automatically."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-005",
+    "domain": "fmgAdvanced",
+    "skill": "haUnsynchronizedConfiguration",
+    "format": "single",
+    "stem": "Which configuration must be maintained separately because FortiManager HA does not synchronize it?",
+    "options": [
+      "System time and NTP server",
+      "Managed-device policy packages",
+      "Managed-device firewall objects",
+      "FortiManager configuration database"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "System time and NTP settings are explicit exceptions to HA configuration synchronization. The FortiManager database is synchronized to the backup units.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/248695/synchronizing-the-fortimanager-configuration-and-ha-heartbeat",
+      "title": "FortiManager 7.6.1 Administration Guide: Synchronizing the FortiManager configuration and HA heartbeat",
+      "locator": "Configuration synchronization exceptions list",
+      "fact": "Primary configuration and all database changes synchronize except listed settings, including System time and NTP server."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-006",
+    "domain": "fmgAdvanced",
+    "skill": "secondaryPeerConfiguration",
+    "format": "single",
+    "stem": "Which peer address belongs in the HA configuration of a FortiManager secondary unit?",
+    "options": [
+      "Every other secondary address",
+      "Primary unit address only",
+      "Every primary and secondary address",
+      "Cluster VIP address only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A secondary lists only the primary unit as its peer. The primary can list up to four backup peers.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/800686/configuring-ha-options",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring HA options",
+      "locator": "Peer IP setting",
+      "fact": "For a backup unit, only the IP address of the primary can be added as a peer."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-007",
+    "domain": "fmgAdvanced",
+    "skill": "vrrpElectionPriority",
+    "format": "single",
+    "stem": "How does FortiManager use configured priority when selecting a primary unit in VRRP mode?",
+    "options": [
+      "Lower value is preferred",
+      "Value nearest 128 is preferred",
+      "Higher value is preferred",
+      "Equal values alternate the role"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The unit with a higher configured priority operates as primary when possible. The documented priority range is 1 through 253.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/800686/configuring-ha-options",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring HA options",
+      "locator": "Priority setting",
+      "fact": "In VRRP mode priority ranges from 1 lowest to 253 highest, and the higher-priority device operates as primary when possible."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-008",
+    "domain": "fmgAdvanced",
+    "skill": "globalPackagePerLocalLimit",
+    "format": "single",
+    "stem": "How many global policy packages can be assigned to one local policy package simultaneously?",
+    "options": [
+      "Two global packages",
+      "Four global packages",
+      "Any number in its ADOM",
+      "One global package"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Each local policy package can have only one global policy package assigned. An ADOM may still use multiple global packages across its different local packages.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/601905/global-policy-packages",
+      "title": "FortiManager 7.6.1 Administration Guide: Global policy packages",
+      "locator": "Assignment limits paragraph",
+      "fact": "Each policy package can have only one global policy package assigned, while multiple global packages can be used in one ADOM."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-009",
+    "domain": "fmgAdvanced",
+    "skill": "globalPolicyPlacement",
+    "format": "single",
+    "stem": "Where do ADOM policies appear after a global package with header and footer policies is assigned?",
+    "options": [
+      "Between the header and footer policies",
+      "Before both global policy sections",
+      "After both global policy sections",
+      "In a separate unordered policy list"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The global policy table reserves a Local Domain Policies block for the ADOM's policies. Header and footer policies surround that block.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/601905/global-policy-packages",
+      "title": "FortiManager 7.6.1 Administration Guide: Global policy packages",
+      "locator": "Local Domain Policies paragraph",
+      "fact": "A reserved Local Domain Policies block contains the ADOM policies when a global package is assigned; global header/footer packages surround the customer policies."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-010",
+    "domain": "fmgAdvanced",
+    "skill": "globalAssignmentVersionEligibility",
+    "format": "single",
+    "stem": "Which ADOM versions appear as assignment targets relative to the global database version?",
+    "options": [
+      "Same or previous lower major release",
+      "Same or next higher major release",
+      "Every release supported by FortiManager",
+      "Only the exact matching patch release"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The assignment list offers ADOMs on the same version or the next higher major release. It does not list every version the FortiManager itself supports.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/53760/assign-a-global-policy-package",
+      "title": "FortiManager 7.6.1 Administration Guide: Assign a global policy package",
+      "locator": "Opening assignment version restriction",
+      "fact": "Only ADOMs with the same version as the global database or the next higher major release appear as assignment options."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-011",
+    "domain": "fmgAdvanced",
+    "skill": "globalVersionEditReset",
+    "format": "single",
+    "stem": "What happens when the Global Database version is changed through Edit instead of Upgrade?",
+    "options": [
+      "Its packages are reassigned to root",
+      "Its version changes without a reset",
+      "Its database is reset",
+      "Its objects become read-only"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Editing the Global Database version resets the database. Using the Upgrade command changes its version without that reset.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/238730/global-database-version",
+      "title": "FortiManager 7.6.1 Administration Guide: Global database version",
+      "locator": "Opening reset distinction",
+      "fact": "The global database resets when its version is edited; it does not reset when upgraded using Upgrade."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-012",
+    "domain": "fmgAdvanced",
+    "skill": "globalUpgradeSequence",
+    "format": "single",
+    "stem": "When should the Global Database ADOM be upgraded relative to ADOMs using its policies?",
+    "options": [
+      "Before any dependent ADOM is upgraded",
+      "After one dependent ADOM is upgraded",
+      "At any point once a global package is assigned",
+      "After all dependent ADOMs reach supported versions"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Upgrade the global ADOM after all ADOMs using its global policy package have reached supported versions. Upgrading the global ADOM first reverses the documented order.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/238730/global-database-version",
+      "title": "FortiManager 7.6.1 Administration Guide: Global database version",
+      "locator": "Upgrade sequencing paragraph",
+      "fact": "Global Database should be upgraded only after all ADOMs using a global policy package have been upgraded to a supported version."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-013",
+    "domain": "fmgAdvanced",
+    "skill": "trialLicenseFdsRestriction",
+    "format": "single",
+    "stem": "Which license condition prevents a FortiManager VM from operating as a local FortiGuard server?",
+    "options": [
+      "Running on a trial license",
+      "Running with a perpetual VM license",
+      "Managing devices in separate ADOMs",
+      "Using a private management address"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A trial-licensed FortiManager VM cannot act as a local FDS and does not support FortiGuard subscriptions. The other listed conditions are not that documented restriction.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/889421/fortiguard",
+      "title": "FortiManager 7.6.1 Administration Guide: FortiGuard",
+      "locator": "Trial-license note",
+      "fact": "FortiManager VM with a trial license does not support FortiGuard subscriptions and cannot operate as a local FDS."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-014",
+    "domain": "fmgAdvanced",
+    "skill": "fdsUnregisteredDeviceService",
+    "format": "single",
+    "stem": "An unauthorized device needs local FDS services. Which setting can permit FortiManager to serve it?",
+    "options": [
+      "Device discovery settings",
+      "Unregistered Device Options",
+      "Default ADOM device mode",
+      "Trusted administrator hosts"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Unregistered Device Options can permit service to unauthorized devices. Authorization in Device Manager is not an absolute prerequisite for using the built-in FDS.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/889421/fortiguard",
+      "title": "FortiManager 7.6.1 Administration Guide: FortiGuard",
+      "locator": "Before you can use your FortiManager system as a local FDS, Unregistered Device Options bullet",
+      "fact": "If Unregistered Device Options do not allow service to unauthorized devices, add devices to the device list or change the option to allow such service."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-015",
+    "domain": "fmgAdvanced",
+    "skill": "fdsInterfaceServiceAccess",
+    "format": "single",
+    "stem": "Which service-access options must an interface provide for antivirus distribution and URL lookups?",
+    "options": [
+      "HTTPS and HTTP administration",
+      "SNMP and SSH administration",
+      "FortiGate Updates and Web Filtering",
+      "FortiAnalyzer and management extensions"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Enable FortiGate Updates and/or Web Filtering on the interface used by FDS clients, according to the services provided. Merely permitting GUI administration does not enable those service-access options.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/296482/configuring-devices-to-use-the-built-in-fds",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring devices to use the built-in FDS",
+      "locator": "Prerequisite configuration, first bullet",
+      "fact": "FortiGate Updates and/or Web Filtering must be enabled on the management interface used by devices connecting for FDS services."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-016",
+    "domain": "fmgAdvanced",
+    "skill": "fdsEngineUpdateAccess",
+    "format": "single",
+    "stem": "Which administrative-access services does the guide require for updates such as antivirus engines?",
+    "options": [
+      "HTTP and HTTPS",
+      "SSH and SNMP",
+      "PING and HTTP",
+      "SSH and HTTPS"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "For some updates, including antivirus engines, enable SSH and HTTPS administrative access on the interface receiving push updates. This is separate from selecting the FDS service-access options.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/296482/configuring-devices-to-use-the-built-in-fds",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring devices to use the built-in FDS",
+      "locator": "Final prerequisite paragraph",
+      "fact": "Some updates such as antivirus engine updates require SSH and HTTPS Administrative Access on the network interface receiving push updates."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-017",
+    "domain": "fmgAdvanced",
+    "skill": "pushNotificationBehavior",
+    "format": "single",
+    "stem": "What does FortiManager do when it receives an enabled urgent antivirus push notification?",
+    "options": [
+      "Immediately downloads the update",
+      "Waits for the next scheduled update",
+      "Installs the notification as a signature",
+      "Sends the notification to FortiCare"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The FDN pushes a notification, and FortiManager then immediately downloads the update. The notification itself is not the signature package.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/978091/enabling-push-updates",
+      "title": "FortiManager 7.6.1 Administration Guide: Enabling push updates",
+      "locator": "Opening paragraph",
+      "fact": "An urgent or critical antivirus/IPS update causes FDN to push a notification; FortiManager then immediately downloads the update."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-018",
+    "domain": "fmgAdvanced",
+    "skill": "pushListeningPort",
+    "format": "single",
+    "stem": "Which destination must NAT forwarding reach for FortiManager to receive FortiGuard push update notifications?",
+    "options": [
+      "TCP port 9443",
+      "UDP port 9443",
+      "TCP port 443",
+      "UDP port 541"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "FortiManager listens for push updates on UDP 9443. TCP 443 is associated with downloading updates, not this notification destination.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/978091/enabling-push-updates",
+      "title": "FortiManager 7.6.1 Administration Guide: Enabling push updates",
+      "locator": "Final NAT forwarding instructions",
+      "fact": "When forwarding push notifications, the destination port must be UDP 9443, FortiManager's update listening port."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-019",
+    "domain": "fmgAdvanced",
+    "skill": "pushNatOverrideAddress",
+    "format": "single",
+    "stem": "FortiManager uses a private address behind NAT. Which address should its push override advertise?",
+    "options": [
+      "FortiManager private interface address",
+      "Managed FortiGate internal address",
+      "NAT external or virtual address",
+      "Upstream FortiGuard server address"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Advertise the NAT device's external or virtual IP so the FDN can reach the forwarding rule. Advertising FortiManager's private address leaves the notification destination unroutable from the FDN.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/978091/enabling-push-updates",
+      "title": "FortiManager 7.6.1 Administration Guide: Enabling push updates",
+      "locator": "Push through NAT explanation and IP Address setting",
+      "fact": "A push IP override replaces the private address with the NAT device external or virtual address; configure forwarding/static NAT to FortiManager."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-020",
+    "domain": "fmgAdvanced",
+    "skill": "additionalPrivateFortiGuardServers",
+    "format": "single",
+    "stem": "How many additional private FortiGuard servers can be configured, excluding the local FortiManager?",
+    "options": [
+      "Four servers",
+      "Five servers",
+      "Eight servers",
+      "Ten servers"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "FortiManager allows up to ten additional private FortiGuard servers. The local FortiManager is excluded from that count.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/865993/accessing-public-fortiguard-web-and-email-filter-servers",
+      "title": "FortiManager 7.6.1 Administration Guide: Accessing public FortiGuard web and email filter servers",
+      "locator": "Additional number of private FortiGuard servers, repeat-entry step",
+      "fact": "The Additional number of private FortiGuard servers setting excludes the local FortiManager, and allows up to ten additional servers."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-021",
+    "domain": "fmgAdvanced",
+    "skill": "firmwareContractManualImages",
+    "format": "single",
+    "stem": "Outside the initial grace period, which firmware images require a valid FortiGate FMWR contract?",
+    "options": [
+      "FortiGuard and manually uploaded images",
+      "Only images downloaded from FortiGuard",
+      "Only manually uploaded firmware images",
+      "Only images from a higher major release"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Firmware & General Updates contract requirement applies to both FortiGuard images and manually uploaded images. Uploading an image manually does not bypass it.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/265384/firmware-images",
+      "title": "FortiManager 7.6.1 Administration Guide: Firmware images",
+      "locator": "FMWR contract paragraph",
+      "fact": "FortiGate firmware updates through FortiManager require a valid FMWR contract for both FortiGuard images and manually uploaded images."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-022",
+    "domain": "fmgAdvanced",
+    "skill": "firmwareContractGracePeriod",
+    "format": "single",
+    "stem": "How long can a newly added FortiGate receive firmware updates while FMWR details synchronize?",
+    "options": [
+      "1 hour",
+      "24 hours",
+      "12 hours",
+      "72 hours"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A newly added FortiGate receives a 24-hour grace period for firmware updates without a license while its FMWR contract information synchronizes from FortiCare.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/265384/firmware-images",
+      "title": "FortiManager 7.6.1 Administration Guide: Firmware images",
+      "locator": "Grace period paragraph",
+      "fact": "Adding a FortiGate provides a 24-hour grace period for firmware updates without a license to allow FMWR contract information to synchronize."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-023",
+    "domain": "fmgAdvanced",
+    "skill": "subscriptionAggregateStatus",
+    "format": "single",
+    "stem": "Which component determines the aggregate FortiGuard Subscription status shown for a managed device?",
+    "options": [
+      "Component with the newest update",
+      "Component with the largest package",
+      "Component with the worst license status",
+      "Component with the longest entitlement"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The displayed subscription status reflects the worst status among its individual license components. A healthy component does not override an expired one.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/685996/view-licensing-status",
+      "title": "FortiManager 7.6.1 Administration Guide: View licensing status",
+      "locator": "FortiGuard Subscription column",
+      "fact": "FortiGuard Subscription reflects the worst license status of the individual components."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADV-024",
+    "domain": "fmgAdvanced",
+    "skill": "serviceStatusDataBasis",
+    "format": "single",
+    "stem": "What does FortiManager use to calculate antivirus and IPS Service Status for a FortiGate?",
+    "options": [
+      "Its last administrator login",
+      "Its latest policy installation",
+      "Its latest configuration retrieval",
+      "Its last update request"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Service Status is calculated from the FortiGate's last update request. It is distinct from policy installation or configuration-retrieval status.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/685996/view-licensing-status",
+      "title": "FortiManager 7.6.1 Administration Guide: View licensing status",
+      "locator": "Service Status column",
+      "fact": "FortiManager calculates antivirus and IPS Service Status based on the FortiGate's last update request."
+    }
+  }
+]

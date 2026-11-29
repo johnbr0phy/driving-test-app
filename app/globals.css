@@ -2146,6 +2146,20 @@
     --brand-gradient-to: 325 60% 96%;
   }
 
+  /* FortiManager Administrator theme, matched to the v2 shell. */
+  [data-theme="fmgadmin"] {
+    --brand: 241 70% 46%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 241 65% 96%;
+    --brand-hover: 241 70% 40%;
+    --brand-dark: 241 70% 34%;
+    --brand-darker: 241 65% 24%;
+    --brand-muted: 241 35% 72%;
+    --brand-border: 241 35% 80%;
+    --brand-border-light: 241 32% 89%;
+    --brand-gradient-to: 241 60% 96%;
+  }
+
   /* NCCPT personal trainer theme, matched to the v2 shell. */
   [data-theme="nccptcpt"] {
     --brand: 71 10% 30%;
@@ -10203,6 +10217,18 @@
     --brand-muted: 305 35% 45%;
     --brand-dark: 305 90% 65%;
     --brand-darker: 305 85% 78%;
+  }
+
+  .dark [data-theme="fmgadmin"] {
+    --brand: 241 70% 50%;
+    --brand-hover: 241 70% 42%;
+    --brand-light: 241 45% 13%;
+    --brand-gradient-to: 241 40% 11%;
+    --brand-border-light: 241 32% 24%;
+    --brand-border: 241 35% 34%;
+    --brand-muted: 241 35% 45%;
+    --brand-dark: 241 70% 68%;
+    --brand-darker: 241 65% 78%;
   }
 
   .dark [data-theme="nccptcpt"] {

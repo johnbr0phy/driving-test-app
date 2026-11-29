@@ -1,0 +1,852 @@
+[
+  {
+    "sourceId": "FMGA-PILOT-001",
+    "domain": "fmgAdmin",
+    "skill": "backupAdomObjectStorage",
+    "format": "single",
+    "stem": "Where are firewall address objects stored after import into a backup-mode ADOM?",
+    "options": [
+      "Device Manager database",
+      "Central object database",
+      "Global Database ADOM",
+      "Configuration revision repository"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "FortiManager stores objects imported into backup-mode ADOMs in the Device Manager database. Their visibility in Policy & Objects does not mean they are in the central database.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/77952/adom-modes",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM modes",
+      "locator": "Backup mode ADOMs, paragraph beginning \"When you add a device\"",
+      "fact": "Firewall address and service objects imported into a backup-mode ADOM are stored in the Device Manager database, not the central database."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-009",
+    "domain": "fmgAdmin",
+    "skill": "predefinedProfilePrivileges",
+    "format": "matrix",
+    "stem": "Match each default permission pair to its built-in administrator profile. Profiles may be used more than once:",
+    "rows": [
+      "System Settings: None; Retrieve Configuration: Read-Write",
+      "System Settings: Read-Only; Manage Device Configurations: Read-Write",
+      "Global Package Assignment: Read-Write; Policy Check: Read-Write",
+      "Script Access: None; Device Manager: Read-Only"
+    ],
+    "columns": [
+      "Restricted_User",
+      "Standard_User",
+      "Super_User",
+      "Package_User"
+    ],
+    "correct": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "explanation": "The detailed permissions table distinguishes these profiles by specific settings. Package_User can modify device configurations even though its System Settings permission is read-only; its device privileges are not uniformly read-only.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/392019/permissions",
+      "title": "FortiManager 7.6.1 Administration Guide: Permissions",
+      "locator": "Default profile permissions table: System Settings, Retrieve Configuration from Devices, Manage Device Configurations, Assignment, Policy Check, Script Access and Device Manager",
+      "fact": "Row1 Standard_User: System Settings None, Retrieve Configuration Read-Write. Row2 Package_User: System Settings Read-Only, Manage Device Configurations Read-Write. Row3 Super_User: Assignment Read-Write, Policy Check Read-Write; other profiles have None or Read-Only Assignment. Row4 Restricted_User: Script Access None, Device Manager Read-Only. The specific permissions table overrides the administrator-profiles page's broad claim that Package_User has read-only other privileges."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-001",
+    "domain": "fmgAdmin",
+    "skill": "rootAdomVisibility",
+    "format": "single",
+    "stem": "With ADOMs disabled, which administrative domain remains visible in the FortiManager management interface?",
+    "options": [
+      "Root ADOM",
+      "Global Database ADOM",
+      "Default FortiClient ADOM",
+      "Most recently selected ADOM"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Only root is visible when ADOMs are disabled. Enabling the feature makes the other default ADOMs visible.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/718923/root-adom",
+      "title": "FortiManager 7.6.1 Administration Guide: Root ADOM",
+      "locator": "Opening paragraph",
+      "fact": "When ADOMs are disabled, only the root ADOM is visible."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-002",
+    "domain": "fmgAdmin",
+    "skill": "defaultAdomSelection",
+    "format": "single",
+    "stem": "What makes an empty predefined ADOM selectable from FortiManager's login or ADOM selection dropdown?",
+    "options": [
+      "Assigning a policy package",
+      "Adding a device of that type",
+      "Creating a local administrator",
+      "Enabling advanced device mode"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "An empty default device-type ADOM is not selectable. Adding a matching device makes that ADOM selectable.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/264110/default-device-type-adoms",
+      "title": "FortiManager 7.6.1 Administration Guide: Default device type ADOMs",
+      "locator": "Opening paragraph",
+      "fact": "Devices are automatically added to their appropriate default ADOM; a default ADOM with no devices is not selectable."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-003",
+    "domain": "fmgAdmin",
+    "skill": "adomCapacityBasis",
+    "format": "single",
+    "stem": "What determines the maximum number of administrative domains supported by a FortiManager system?",
+    "options": [
+      "Number of administrator accounts",
+      "Largest managed FortiGate model",
+      "FortiManager system model",
+      "Highest configured ADOM version"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The maximum ADOM count depends on the FortiManager model. The model data sheet gives its limit.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/993790/administrative-domains-adoms",
+      "title": "FortiManager 7.6.1 Administration Guide: Administrative Domains (ADOMs)",
+      "locator": "Maximum number of ADOMs paragraph",
+      "fact": "The maximum number of ADOMs depends on the FortiManager system model."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-004",
+    "domain": "fmgAdmin",
+    "skill": "enableAdomSessionEffect",
+    "format": "single",
+    "stem": "What happens to the current GUI session immediately after an administrator enables ADOMs?",
+    "options": [
+      "It opens the first default ADOM",
+      "It remains on the dashboard",
+      "It opens the device import wizard",
+      "It returns to the login screen"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Enabling ADOMs automatically logs the administrator out. The administrator must then log in again to work with the ADOMs.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/208717/enabling-and-disabling-the-adom-feature",
+      "title": "FortiManager 7.6.1 Administration Guide: Enabling and disabling the ADOM feature",
+      "locator": "To enable the ADOM feature, final step",
+      "fact": "Toggling Administrative Domain ON automatically logs out the administrator and returns the login screen."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-005",
+    "domain": "fmgAdmin",
+    "skill": "disableAdomPrerequisite",
+    "format": "single",
+    "stem": "Which preparation is required before disabling ADOMs on a FortiManager with several populated domains?",
+    "options": [
+      "Move devices to root; delete other ADOMs",
+      "Move devices to root; retain empty ADOMs",
+      "Delete policy packages; retain device assignments",
+      "Disable administrator accounts; retain all ADOMs"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "All non-root ADOMs must be removed before the feature can be disabled. Moving devices to root without deleting the other ADOMs is insufficient.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/208717/enabling-and-disabling-the-adom-feature",
+      "title": "FortiManager 7.6.1 Administration Guide: Enabling and disabling the ADOM feature",
+      "locator": "To disable the ADOM feature, steps 1-2",
+      "fact": "Remove devices from all non-root ADOMs by adding them to root, then delete all non-root ADOMs before disabling ADOMs."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-006",
+    "domain": "fmgAdmin",
+    "skill": "splitVdomDeviceMode",
+    "format": "single",
+    "stem": "Which ADOM device mode permits VDOMs from one FortiGate to belong to different ADOMs?",
+    "options": [
+      "Normal",
+      "Advanced",
+      "Backup",
+      "Standalone"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Advanced device mode permits splitting a FortiGate's VDOMs among ADOMs. Backup is an ADOM operation mode, not the device mode that enables this arrangement.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/66530/adom-device-modes",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM device modes",
+      "locator": "Normal and Advanced definitions",
+      "fact": "Normal device mode cannot assign different VDOMs to different ADOMs; Advanced mode can."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-007",
+    "domain": "fmgAdmin",
+    "skill": "splitVdomModeCompatibility",
+    "format": "single",
+    "stem": "In Advanced device mode, which ADOM arrangement is unsupported when splitting a FortiGate's VDOMs?",
+    "options": [
+      "Using separately assigned administrators",
+      "Using separate customer ADOM names",
+      "Mixing normal and backup ADOMs",
+      "Keeping each ADOM in normal ADOM mode"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "FortiManager does not support splitting one FortiGate's VDOMs between ADOMs in different normal/backup modes. Advanced device mode does not remove that restriction.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/66530/adom-device-modes",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM device modes",
+      "locator": "Restriction following Advanced definition",
+      "fact": "FortiManager does not support splitting FortiGate VDOMs across ADOMs with different normal/backup modes."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-008",
+    "domain": "fmgAdmin",
+    "skill": "returnNormalDeviceMode",
+    "format": "single",
+    "stem": "What must be cleared before changing the ADOM device mode from Advanced to Normal?",
+    "options": [
+      "Administrator trusted-host entries",
+      "Policy installation schedules",
+      "Stored device configuration revisions",
+      "FortiGate VDOM assignments"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "No FortiGate VDOMs can remain assigned to an ADOM when changing back to Normal device mode. Clearing unrelated account or revision settings does not meet that condition.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/66530/adom-device-modes",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM device modes",
+      "locator": "Advanced to Normal prerequisite",
+      "fact": "To change Advanced device mode back to Normal, ensure no FortiGate VDOMs are assigned to an ADOM."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-009",
+    "domain": "fmgAdmin",
+    "skill": "immutableAdomType",
+    "format": "single",
+    "stem": "Which setting cannot be edited after an administrator creates a FortiManager administrative domain?",
+    "options": [
+      "ADOM type",
+      "ADOM time zone",
+      "Assigned devices",
+      "Administrator access"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The ADOM type is fixed after creation. The creation form explicitly identifies Type as not editable.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/667061/creating-adoms",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating ADOMs",
+      "locator": "Create New ADOM settings, Type",
+      "fact": "The type of an ADOM cannot be edited."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-010",
+    "domain": "fmgAdmin",
+    "skill": "eventLogTimeZone",
+    "format": "single",
+    "stem": "An ADOM and FortiManager use different time zones. Which does Event Log display?",
+    "options": [
+      "Selected ADOM time zone",
+      "FortiManager system time zone",
+      "Administrator browser time zone",
+      "Managed device time zone"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Event Log uses the system time zone regardless of the selected ADOM. Other ADOM modules generally use the ADOM's configured zone.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/667061/creating-adoms",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating ADOMs",
+      "locator": "Create New ADOM settings, Time Zone",
+      "fact": "All ADOM modules use its selected time zone except Event Log, which uses the system time zone."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-011",
+    "domain": "fmgAdmin",
+    "skill": "existingAccountAdomAssignment",
+    "format": "single",
+    "stem": "Where are existing non-admin administrator accounts assigned when the ADOM feature is first enabled?",
+    "options": [
+      "Global Database domain",
+      "All newly visible domains",
+      "Root domain",
+      "No domain until reassigned"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Existing administrator accounts other than admin are assigned to root by default when ADOMs are enabled. They are not automatically assigned every ADOM.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/717578/assigning-administrators-to-an-adom",
+      "title": "FortiManager 7.6.1 Administration Guide: Assigning administrators to an ADOM",
+      "locator": "Default assignment paragraph",
+      "fact": "When ADOMs are enabled, existing administrator accounts other than admin are assigned to root."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-012",
+    "domain": "fmgAdmin",
+    "skill": "builtinAdminAdomScope",
+    "format": "single",
+    "stem": "Which access restriction cannot be applied to the built-in admin administrator account in FortiManager?",
+    "options": [
+      "Requiring a new login password",
+      "Defining trusted source hosts",
+      "Restricting its JSON API access",
+      "Limiting it to specified ADOMs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The admin account cannot be restricted to particular ADOMs. Its ADOM access is different from that of ordinary delegated administrator accounts.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/717578/assigning-administrators-to-an-adom",
+      "title": "FortiManager 7.6.1 Administration Guide: Assigning administrators to an ADOM",
+      "locator": "Final note",
+      "fact": "The admin administrator account cannot be restricted to specific ADOMs."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-013",
+    "domain": "fmgAdmin",
+    "skill": "deleteAdomReferences",
+    "format": "single",
+    "stem": "Delete Anyway removes an empty ADOM referenced by users and packages. What happens to those references?",
+    "options": [
+      "They are removed",
+      "They are reassigned to root",
+      "They remain as unresolved entries",
+      "They are reassigned to Global Database"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Delete Anyway removes the references as well as the ADOM. It does not remap them to root or the Global Database.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/379799/deleting-adoms",
+      "title": "FortiManager 7.6.1 Administration Guide: Deleting ADOMs",
+      "locator": "ADOM References Detected paragraph",
+      "fact": "If users or policy packages reference an ADOM, Delete Anyway deletes the ADOM and its references."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-014",
+    "domain": "fmgAdmin",
+    "skill": "defaultAdomDeletion",
+    "format": "single",
+    "stem": "A default device-type ADOM is empty. What happens when a super-user tries to delete it?",
+    "options": [
+      "It is removed until the next reboot",
+      "Deletion is unavailable for this ADOM",
+      "Its device-type mapping is reassigned",
+      "It is recreated with default settings"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Default ADOMs cannot be deleted. Removing devices satisfies a prerequisite for deleting a custom ADOM, but does not make a default ADOM deletable.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/379799/deleting-adoms",
+      "title": "FortiManager 7.6.1 Administration Guide: Deleting ADOMs",
+      "locator": "Final note",
+      "fact": "Default ADOMs cannot be deleted."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-015",
+    "domain": "fmgAdmin",
+    "skill": "batchAdomUpgrade",
+    "format": "single",
+    "stem": "Which condition allows several ADOMs to be selected for the same simultaneous upgrade operation?",
+    "options": [
+      "Matching target FortiOS patch releases",
+      "Matching managed FortiGate firmware versions",
+      "Matching current ADOM versions",
+      "Matching ADOM operating modes"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Simultaneous ADOM upgrades require matching starting ADOM versions. Matching device firmware or operating modes does not replace that condition.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/503484/upgrading-an-adom",
+      "title": "FortiManager 7.6.1 Administration Guide: Upgrading an ADOM",
+      "locator": "Upgrading multiple ADOMs",
+      "fact": "Multiple ADOMs of the same version can be upgraded simultaneously; different starting versions cannot."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-016",
+    "domain": "fmgAdmin",
+    "skill": "adomScopedGlobalSettings",
+    "format": "single",
+    "stem": "An ADOM Scoped Admin profile grants System Settings Read-Write. Which access remains possible?",
+    "options": [
+      "Every ADOM's policy packages",
+      "Every ADOM's administrator accounts",
+      "Assigned ADOM settings only",
+      "System-wide configuration"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "An ADOM Scoped Admin profile does not by itself remove global-settings access. The guide requires System Settings None when that access must be withheld.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrator profiles",
+      "locator": "Type setting, ADOM Scoped Admin paragraph",
+      "fact": "For an ADOM Scoped Admin profile, set System Settings to None if administrators should not access global settings."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-017",
+    "domain": "fmgAdmin",
+    "skill": "privacyMaskedFields",
+    "format": "single",
+    "stem": "Which field can FortiManager mask in an administrator profile when FortiAnalyzer features are enabled?",
+    "options": [
+      "Source MAC",
+      "Destination MAC",
+      "Source port",
+      "Destination port"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Masked Data Fields list includes Source MAC. Destination MAC and transport port numbers are not in the documented selectable list.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrator profiles",
+      "locator": "Privacy Masking: Masked Data Fields",
+      "fact": "Selectable fields: Destination Name, Source IP, Destination IP, User, Source Name, Email, Message and Source MAC."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-018",
+    "domain": "fmgAdmin",
+    "skill": "privacyTimeFrameException",
+    "format": "single",
+    "stem": "Which log view is excluded from time-frame masking configured in an administrator profile?",
+    "options": [
+      "Custom log views",
+      "Real-time logs",
+      "Drill-down log data",
+      "Historical Log View data"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Time-frame masking does not apply to real-time logs. It does apply to custom views and drill-down data.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrator profiles",
+      "locator": "Data Unmasked Time notes",
+      "fact": "Time-frame masking does not apply to real-time logs, but applies to custom view and drill-down data."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-019",
+    "domain": "fmgAdmin",
+    "skill": "inheritedAdminAttributes",
+    "format": "single",
+    "stem": "An account uses rpc-permit from-profile. Where must its JSON API permission be changed?",
+    "options": [
+      "Individual administrator account",
+      "Managed FortiGate administrator",
+      "Assigned administrator profile",
+      "Selected ADOM policy package"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "An inherited attribute cannot be edited on the account. The account displays and uses the setting defined in its administrator profile.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/228363/override-administrator-attributes-from-profiles",
+      "title": "FortiManager 7.6.1 Administration Guide: Override administrator attributes from profiles",
+      "locator": "Opening paragraphs and final GUI verification",
+      "fact": "When configured from-profile, RPC Permit and Trusted Hosts cannot be edited on the administrator account and show the profile settings."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-020",
+    "domain": "fmgAdmin",
+    "skill": "trustedHostsConsoleScope",
+    "format": "single",
+    "stem": "Which administrative connection remains unaffected by trusted-host restrictions configured on a FortiManager account?",
+    "options": [
+      "SSH connection from a laptop",
+      "GUI connection from a browser",
+      "GUI Console Access connection",
+      "Physical console connection"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Trusted-host restrictions apply to the GUI and SSH CLI. Access through the physical console connector is not affected.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/186508/trusted-hosts",
+      "title": "FortiManager 7.6.1 Administration Guide: Trusted hosts",
+      "locator": "Trusted hosts scope paragraph",
+      "fact": "Trusted hosts apply to GUI and SSH CLI; CLI access through the console connector is unaffected."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-021",
+    "domain": "fmgAdmin",
+    "skill": "remoteAccountFallbackPassword",
+    "format": "single",
+    "stem": "When is a RADIUS administrator's locally entered password used by FortiManager during authentication?",
+    "options": [
+      "When the remote server is unreachable",
+      "After every remote password rejection",
+      "Before contacting the remote server",
+      "Whenever the account selects an ADOM"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The locally entered password is used when the remote authentication server is unreachable. The documented condition is server reachability, not simply rejection of a password.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+      "locator": "New Password setting",
+      "fact": "For RADIUS, LDAP or TACACS+ admin types, the entered password is used only when the remote server is unreachable."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-022",
+    "domain": "fmgAdmin",
+    "skill": "administratorDeviceGroupScope",
+    "format": "single",
+    "stem": "An administrator is granted a device group. Which devices fall within that access assignment?",
+    "options": [
+      "Direct members of that group only",
+      "Members of that group and its subgroups",
+      "Members of its parent group only",
+      "Every device in the selected ADOM"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A device-group assignment includes the selected group and its subgroups. It does not automatically extend to every device in the ADOM.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+      "locator": "Administrative Domain, Specify Device Group to Access",
+      "fact": "An administrator assigned a device group can access devices in that group and its subgroups."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-023",
+    "domain": "fmgAdmin",
+    "skill": "adomScopedProfileAvailability",
+    "format": "single",
+    "stem": "Which account settings make ADOM scoped admin profiles available in the profile selection list?",
+    "options": [
+      "All ADOMs; Single profile",
+      "Specify ADOMs; Per-ADOM profiles",
+      "Specify ADOMs; Single profile",
+      "All ADOMs except specified; Per-ADOM profiles"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "ADOM scoped profiles appear only with Administrative Domain set to Specify and Admin Profile set to Single. Choosing Per-ADOM does not expose these profiles.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+      "locator": "Admin Profile, ADOM scoped availability note",
+      "fact": "ADOM scoped admin profiles are available only when Administrative Domain is Specify and Admin Profile is Single."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-024",
+    "domain": "fmgAdmin",
+    "skill": "backupManagementExtensions",
+    "format": "single",
+    "stem": "Which management-extension content is included in a FortiManager system backup?",
+    "options": [
+      "Container images and runtime caches",
+      "License records and log archives",
+      "Configuration and container images",
+      "Configuration of enabled extensions"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A system backup includes the configuration of every enabled management extension. The guide describes configuration inclusion, not backing up extension container images.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/112240/backing-up-the-system",
+      "title": "FortiManager 7.6.1 Administration Guide: Backing up the system",
+      "locator": "Opening management extensions paragraph",
+      "fact": "If management extensions are enabled, the backup includes configuration for every enabled management extension."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-025",
+    "domain": "fmgAdmin",
+    "skill": "backupChecksumRecord",
+    "format": "single",
+    "stem": "Where can an administrator find the checksum generated when FortiManager backs up its configuration?",
+    "options": [
+      "Event Log Changes column",
+      "Device Manager Config Status column",
+      "Policy Package Installation column",
+      "Administrator Session IP Address field"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The backup generates an MD5 checksum in the event log. The Changes column contains the value to compare with the backup file.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/112240/backing-up-the-system",
+      "title": "FortiManager 7.6.1 Administration Guide: Backing up the system",
+      "locator": "MD5 checksum section",
+      "fact": "The backup MD5 checksum is recorded in System Settings > Event Log, Changes column."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-026",
+    "domain": "fmgAdmin",
+    "skill": "backupEncryptionAlgorithm",
+    "format": "single",
+    "stem": "Which encryption method does FortiManager use to protect its backed-up system configuration files?",
+    "options": [
+      "AES-CBC",
+      "AES-GCM",
+      "ChaCha20-Poly1305",
+      "RSA-OAEP"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The administration guide specifies AES-GCM for configuration backups. The backup's MD5 checksum is separate from its encryption method.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/112240/backing-up-the-system",
+      "title": "FortiManager 7.6.1 Administration Guide: Backing up the system",
+      "locator": "Encryption paragraph",
+      "fact": "FortiManager uses AES-GCM encryption for backup configurations."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-027",
+    "domain": "fmgAdmin",
+    "skill": "guiConsoleTrustedHost",
+    "format": "single",
+    "stem": "Which trusted-host entry is required to use GUI Console Access with account restrictions enabled?",
+    "options": [
+      "0.0.0.0/255.255.255.255",
+      "255.255.255.255/255.255.255.255",
+      "127.0.0.1/255.255.255.255",
+      "127.0.0.2/255.255.255.255"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "GUI Console Access requires the documented loopback host entry, 127.0.0.1 with a host mask. The guide specifies this exact entry for that feature.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/186508/trusted-hosts",
+      "title": "FortiManager 7.6.1 Administration Guide: Trusted hosts",
+      "locator": "Final paragraph",
+      "fact": "With trusted hosts configured, GUI Console Access also requires 127.0.0.1/255.255.255.255 as a trusted host."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-028",
+    "domain": "fmgAdmin",
+    "skill": "restoreHaMode",
+    "format": "single",
+    "stem": "Which operating mode should a FortiManager HA member enter before restoring its configuration backup?",
+    "options": [
+      "Primary",
+      "Secondary",
+      "VRRP",
+      "Standalone"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The restore procedure directs an HA unit to switch to Standalone mode first. Selecting a different HA role does not satisfy that step.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/796308/restoring-the-configuration",
+      "title": "FortiManager 7.6.1 Administration Guide: Restoring the configuration",
+      "locator": "Opening prerequisite",
+      "fact": "If the FortiManager is in HA mode, switch it to Standalone mode before restoration."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-029",
+    "domain": "fmgAdmin",
+    "skill": "restoreDeviceCommunication",
+    "format": "single",
+    "stem": "After restoring a backup, which setting must be disabled to resume communication with managed devices?",
+    "options": [
+      "Offline Mode",
+      "Administrative Domains",
+      "FortiAnalyzer Features",
+      "Automatic device updates"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A restore temporarily disables communication with all managed devices. Disable Offline Mode under Advanced Settings to re-enable that communication.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/796308/restoring-the-configuration",
+      "title": "FortiManager 7.6.1 Administration Guide: Restoring the configuration",
+      "locator": "Communication-channel safety paragraph",
+      "fact": "Restoration temporarily disables communication to managed devices; disable Offline Mode in System Settings > Advanced > Advanced Settings to re-enable it."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-030",
+    "domain": "fmgAdmin",
+    "skill": "adomFirmwareCompatibility",
+    "format": "matrix",
+    "stem": "Select the ADOM versions that can import and install for each FortiOS version in FortiManager 7.6.1:",
+    "rows": [
+      "FortiOS 7.6.x",
+      "FortiOS 7.4.x",
+      "FortiOS 7.2.x",
+      "FortiOS 7.0.x"
+    ],
+    "columns": [
+      "7.6 only",
+      "7.4 and 7.2",
+      "7.6, 7.4 and 7.2",
+      "No supported ADOM version"
+    ],
+    "correct": [
+      0,
+      1,
+      1,
+      3
+    ],
+    "explanation": "In FortiManager 7.6.1, ADOM 7.6 supports FortiOS 7.6, while ADOMs 7.4 and 7.2 each support FortiOS 7.4 and 7.2. FortiOS 7.0 is outside this FortiManager release's supported device range.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424836/adom-versions",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM versions",
+      "locator": "FortiOS version support by ADOM version table and following FortiOS 7.0 example",
+      "fact": "Row 1: FortiOS 7.6.x has install/import support only in ADOM 7.6. Row 2: FortiOS 7.4.x supports install/import in ADOM 7.4 and 7.2, not 7.6. Row 3: FortiOS 7.2.x supports install/import in ADOM 7.4 and 7.2, not 7.6. Row 4: FortiManager 7.6.1 is not compatible with FortiOS 7.0.x."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-031",
+    "domain": "fmgAdmin",
+    "skill": "adomSyntaxTranslation",
+    "format": "matrix",
+    "stem": "Match each CLI syntax case to FortiManager's documented handling during supported cross-version policy installation:",
+    "rows": [
+      "Syntax added in the higher target version but absent from the ADOM",
+      "Syntax modified between the ADOM and a higher target version",
+      "Syntax absent from the lower target version during downgrade",
+      "Syntax deleted in the ADOM version but present in the lower target version"
+    ],
+    "columns": [
+      "Omit the syntax",
+      "Convert to target-version syntax",
+      "Use previous syntax with its default values",
+      "Reject the entire installation"
+    ],
+    "correct": [
+      0,
+      1,
+      0,
+      2
+    ],
+    "explanation": "New syntax unavailable in the relevant version is omitted, while modified syntax is translated. During downgrade, previously deleted syntax returns using the previous version's default values.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424836/adom-versions",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM versions",
+      "locator": "Configuration upgrade and Configuration downgrade bullet lists",
+      "fact": "Row 1: New CLI existing in higher FortiGate version but not ADOM is not used. Row 2: Modified CLI is upgraded to higher-version syntax and used. Row 3: New CLI absent from previous version is discarded during downgrade. Row 4: Deleted CLI is converted to previous-version syntax and uses that version's default values."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-032",
+    "domain": "fmgAdmin",
+    "skill": "administratorAccountDefaults",
+    "format": "matrix",
+    "stem": "Match these new administrator account settings to their documented default values. Values may be used more than once:",
+    "rows": [
+      "JSON API Access",
+      "Admin Profile selection with specified ADOMs",
+      "Advanced option change-password",
+      "Advanced option restrict-access"
+    ],
+    "columns": [
+      "None",
+      "Single",
+      "Disabled",
+      "Read-Write"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "explanation": "JSON API Access starts at None, and Single is the default profile-selection mode. Both change-password and restrict-access are disabled in the advanced options table.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+      "locator": "JSON API Access; Admin Profile; Advanced options default column",
+      "fact": "Row 1: JSON API Access default is None. Row 2: Admin Profile Single is default when Administrative Domain is Specify. Row 3: change-password default is disable. Row 4: restrict-access default is disable."
+    }
+  },
+  {
+    "sourceId": "FMGA-ADM-033",
+    "domain": "fmgAdmin",
+    "skill": "administratorAuthenticationFields",
+    "format": "matrix",
+    "stem": "Match each documented account configuration behavior to its authentication type. Types may be used more than once:",
+    "rows": [
+      "Without Match all users, User Name must exactly match the directory server user",
+      "Wildcard account uses matching profile and ADOM names from an identity provider",
+      "New Password is available only when Require two-factor authentication is selected",
+      "User certificate fingerprint can use MD5, SHA-1 or SHA-256"
+    ],
+    "columns": [
+      "LOCAL",
+      "LDAP",
+      "SSO",
+      "PKI"
+    ],
+    "correct": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "explanation": "LDAP named accounts require an exact username match when wildcard matching is off. SSO wildcard accounts use the identity provider's matching profile and ADOM names; PKI exposes the conditional password and certificate fingerprint settings.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/858351/creating-administrators",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating administrators",
+      "locator": "Match all users on remote server; New Password; Advanced options fingerprint",
+      "fact": "Row 1: Without Match all users on remote server, User Name must exactly match LDAP user on LDAP server. Row 2: For SSO wildcard admin, FortiManager SP must have same profile and ADOM names as IdP; users receive those when logging in. Row 3: For PKI, New Password is available only if Require two-factor authentication selected. Row 4: fingerprint MD5/SHA-1/SHA-256 setting is available only for PKI."
+    }
+  }
+]

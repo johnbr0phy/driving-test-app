@@ -182,4 +182,5 @@ export const BANK_SIZES: Record<string, number> = {
   qudurat: 271,
   ukcabseru: 120,
   nccptcpt: 200,
+  fmgadmin: 200,
 };

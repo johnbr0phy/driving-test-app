@@ -83,7 +83,7 @@ const respond = (db, id, raw) => {
   return answerV2Practice(uid, id, pending.questionId, raw ?? correctResponse(id, pending), db, pending.attemptId);
 };
 
-test('discovers all 15 registered exams and progress including Basics-only accounts', () => {
+test('discovers all registered exams and progress including Basics-only accounts', () => {
   assert.equal(discoverV2Practice({}).length, 0);
   assert.equal(discoverV2Practice({primaryExam:'sat'}).length, 0, 'last dashboard alone is not saved started progress');
   const all = discoverV2Practice({ startedExams: EXAMS_V2.map((e) => e.id) });

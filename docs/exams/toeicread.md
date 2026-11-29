@@ -12,6 +12,8 @@ held out. Six drills use all Test 1 questions: grammar 15, vocabulary 15,
 completion 16, short texts 14, longer texts 15, multiple texts 25. These six
 teaching groups are editorial subdivisions, not official TOEIC subweights.
 Six drills and two tests give eight completable dashboard steps without Basics.
+Dashboard copy uses only the exam-specific subtitles (`heroSubsOnly`) because
+the shared motivational pool includes pass/readiness language.
 
 Scoring uses the identity 0 to 100 table, band 0: practice percent correct,
 equal to raw correct out of 100 on a full form. The result card separately

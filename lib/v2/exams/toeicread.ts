@@ -61,6 +61,7 @@ export const TOEICREAD: ExamV2Config = {
   },
   testLength: "25 questions per sitting",
   copy: {
+    heroSubsOnly: true,
     completedTitle: "Practice goal reached",
     progressNote: "Your goal is a personal practice target, not a pass mark or an official score. Six drills reuse the 100 questions in Practice Test 1. Test 2 has 100 separate questions held out of drills.",
     scoreLabel: "Practice percent correct",

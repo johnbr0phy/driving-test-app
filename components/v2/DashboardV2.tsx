@@ -217,7 +217,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                 <Image src={tigerFace(doneSteps, totalSteps, exam.id)} alt={ui.tigerAlt} width={48} height={48} className="w-12 h-12 flex-shrink-0" />
                 <div className="flex-1 min-w-0">
                   <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{ui.heroTitle(doneSteps, totalSteps, exam.copy.completedTitle)}</h1>
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{heroLine(exam.copy.heroSubs, doneSteps, totalSteps, heroVariant, exam.language ?? "en")}</p>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{heroLine(exam.copy.heroSubs, doneSteps, totalSteps, exam.copy.heroSubsOnly ? 0 : heroVariant, exam.language ?? "en")}</p>
                 </div>
                 <div className="flex-shrink-0 text-right">
                   <div className={`text-2xl font-bold tabular-nums ${doneSteps === totalSteps ? "text-green-600 dark:text-green-400" : "text-gray-900 dark:text-gray-50"}`}>

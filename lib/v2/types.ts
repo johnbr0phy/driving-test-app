@@ -243,6 +243,8 @@ export interface ExamV2Config {
     progressNote?: string;
     /** Optional results label replacing the default composite estimate label. */
     scoreLabel?: string;
+    /** Use only exam-specific subtitles when generic pass/readiness copy is unsuitable. */
+    heroSubsOnly?: boolean;
     /** Five hero subtitles for 0%, <40%, <70%, <100%, 100% of steps complete. */
     heroSubs: [string, string, string, string, string];
     sourceLine: string;

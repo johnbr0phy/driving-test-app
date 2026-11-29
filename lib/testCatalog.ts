@@ -66,7 +66,7 @@ const EXAM_BLURBS: Record<string, string> = {
   nocarb: "Norway Category B driving theory practice in Bokmål, with original questions on road rules, giving way, signs, winter driving and the vehicle.",
   schoolbus: "Study for the CDL school bus (S) endorsement with 200 questions on mirrors, loading students, evacuation, railroad crossings and bus operation.",
   flhealth: "Prepare for Florida's standalone 2-40 Health Agent license with original questions on medical plans, disability, Medicare, policy provisions and state law.",
-  fdnys95: "Prepare for the FDNY S-95 Certificate of Fitness with 140 original questions on fire alarm supervision, devices, visual inspections, records and fire safety.",
+  fdnys95: "Prepare for the FDNY S-95 Certificate of Fitness with 100 original questions on fire alarm supervision, devices, visual inspections, records and fire safety. Four 25-question practices are shorter than the official exam.",
   txlifeonly: "Prepare for the Texas Life Agent license with questions on life insurance, annuities, underwriting and state law.",
   ccht: "Study for the NNCC CCHT exam with questions on vascular access, dialysis equipment, infection control and patient safety.",
   txpersonal: "Texas personal lines agent exam practice on home and auto policies, insurance contracts and Texas insurance law.",

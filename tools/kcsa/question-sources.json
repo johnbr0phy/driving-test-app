@@ -38,8 +38,8 @@
     "questionId": "KCSA-OV-006",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Roles and Responsibilities",
-    "proposition": "The CNCF whitepaper distinguishes implementing and executing security measures from setting organizational policy. Developer involvement in security does not eliminate separation of duties between those responsibilities.",
-    "sha256": "9dfa35ca0a2654a555dd02362a30440dfeab0836c8e0cf487a983d2b3040ace2"
+    "proposition": "The CNCF whitepaper says developers become more involved in implementing and executing security measures but do not set policy. Expanded DevOps participation retains this division of responsibility.",
+    "sha256": "ae6976140a0b25e7af8017b6c6daaa3ef2166f1c4ad660d5050734a2cff36a21"
   },
   {
     "questionId": "KCSA-OV-007",
@@ -99,10 +99,10 @@
   },
   {
     "questionId": "KCSA-OV-015",
-    "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
-    "section": "Least privilege",
-    "proposition": "Kubernetes RBAC guidance recommends RoleBindings rather than ClusterRoleBindings to grant rights within a particular namespace. The grant belongs in the namespace where the developer needs access; merely defining a ClusterRole does not bind it to the developer.",
-    "sha256": "a68631626abdfc116cf66c3a829d8bf8fa509c709f803116a057460681ddabd1"
+    "source": "https://kubernetes.io/docs/concepts/workloads/pods/user-namespaces/",
+    "section": "Introduction; Understanding user namespaces for pods",
+    "proposition": "Setting hostUsers to false enables a Pod user namespace. Kubernetes documents that CAP_SYS_ADMIN is limited to that user namespace and is invalid outside it; it does not confer authority across the node or Kubernetes namespace.",
+    "sha256": "ee3541e190d719fd733e6ba8fafd78840b18c785bebb73b86ede3dd4c2bd9939"
   },
   {
     "questionId": "KCSA-OV-016",
@@ -156,9 +156,9 @@
   {
     "questionId": "KCSA-OV-023",
     "source": "https://kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/",
-    "section": "Understanding ephemeral containers; Uses for ephemeral containers",
-    "proposition": "The Kubernetes checklist recommends ephemeral debugging to support minimal production images. An ephemeral container can be added to an existing Pod; adding an ordinary container requires replacement, and exec alone does not supply missing binaries.",
-    "sha256": "8a4ae535577136e6eca1271fa57b5c3923254a2f650eab4d39b36648fbdcb980"
+    "section": "What is an ephemeral container?",
+    "proposition": "Ephemeral containers are never automatically restarted. The Pod restart policy does not turn an ephemeral diagnostic container into a continuously managed application container.",
+    "sha256": "c67f9410fb14f612078439c11fd37e1f2fb422f7afbdcc4c30621b8197997765"
   },
   {
     "questionId": "KCSA-OV-024",
@@ -183,10 +183,10 @@
   },
   {
     "questionId": "KCSA-OV-027",
-    "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
-    "section": "Pod placement; Node Selectors",
-    "proposition": "The Kubernetes security checklist describes node selectors as key-value requirements in the Pod specification for choosing deployment nodes. This mechanism can help enforce placement according to workload sensitivity.",
-    "sha256": "ab2ceb012eb584f6c7e9ce7f413160b24c581637397bcbe29b434cdfecd8ecb6"
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/",
+    "section": "RuntimeClass",
+    "proposition": "RuntimeClass admission rejects Pod creation requests with overhead already set. For an accepted Pod selecting a RuntimeClass, admission supplies overhead from that class, preserving the runtime-defined accounting value.",
+    "sha256": "eb7fa52c075ae279f86a31383e2e4e69c685dd260b2252d3985f38177a3c09aa"
   },
   {
     "questionId": "KCSA-OV-028",
@@ -680,10 +680,10 @@
   },
   {
     "questionId": "KCSA-FU-026",
-    "source": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/",
-    "section": "Restrict Secret access to specific containers",
-    "proposition": "A container needs a volumeMount referencing the Secret volume to receive its files through that mount. Defining the volume at Pod level does not mount it into every container; container security and scheduling settings do not select its volumes.",
-    "sha256": "21bd5e6ee472b784d073729cf3ed3d3502483648583cb86e00ed697d0656871a"
+    "source": "https://kubernetes.io/docs/concepts/configuration/secret/",
+    "section": "TLS Secrets",
+    "proposition": "The API server checks that a kubernetes.io/tls Secret has the required tls.crt and tls.key keys, but it does not validate their values. Accepting the Secret therefore does not establish that the certificate and private key match or that the certificate is trusted.",
+    "sha256": "dc1d8a30ac4887f720ee8a92b85d26b63e847d6fa430e79c19c01829a1d81d06"
   },
   {
     "questionId": "KCSA-FU-027",
@@ -808,8 +808,8 @@
     "questionId": "KCSA-FU-044",
     "source": "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/",
     "section": "Log entry truncation",
-    "proposition": "Audit event and batch truncation is disabled by default. Configuring a maximum event size does not activate it; the corresponding audit-log-truncate-enabled or audit-webhook-truncate-enabled flag must also enable the feature.",
-    "sha256": "93699ceb89815301408ac01a7f17c656543c488ba93cf254dee3053c0b7dbda9"
+    "proposition": "With audit truncation enabled, audit-log-truncate-max-batch-size caps the byte size of a batch sent to the backend. The separate audit-log-batch-max-size setting limits the number of events in a batch, while audit-log-maxsize controls log-file rotation.",
+    "sha256": "ba4aba4ffeae16e702c7a87a87986b78a8776d1f3204cd4e99ed66f512a3eaaf"
   },
   {
     "questionId": "KCSA-TH-001",
@@ -1352,10 +1352,10 @@
   },
   {
     "questionId": "KCSA-CF-014",
-    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
-    "section": "Compliance",
-    "proposition": "CNCF recommends machine-readable hardening benchmarks while warning that they cannot consider custom data flows and platform usage. Passing the checked configuration baseline does not settle risks arising from an application-specific interaction.",
-    "sha256": "6b588927e18752dffe6918af82a0c962b7b0722e1fde0ba9eff2127223e1edd2"
+    "source": "https://pages.nist.gov/OSCAL/learn/concepts/layer/",
+    "section": "Implementation Layer Overview",
+    "proposition": "An OSCAL System Security Plan describes a particular system security implementation against a baseline. Component descriptions can populate that plan and be tailored to the actual implementation; a Profile instead selects and tailors the baseline controls.",
+    "sha256": "8a16f0b775729ed00949549a01f0e8665df289e385e473870e4afcc5f9be8e79"
   },
   {
     "questionId": "KCSA-CF-015",

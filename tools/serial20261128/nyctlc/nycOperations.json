@@ -50,17 +50,17 @@
   {
     "questionId": "NYCTLC-OPS-004",
     "category": "nycOperations",
-    "question": "Whose E-ZPass tag does Chapter 80 expressly permit a taxi driver to use?",
+    "question": "For an E-Payment taxi trip, which classification permits fare calculation without the taximeter?",
     "options": [
-      "Driver's personal tag",
-      "Passenger's personal tag",
-      "Relieving driver's tag",
-      "Another fleet vehicle's tag"
+      "Flex Fare trip",
+      "Airport flat-fare trip",
+      "Account-billed trip",
+      "Accessible taxi trip"
     ],
-    "explanation": "TLC Chapter 80 expressly permits drivers to use personal E-ZPass tags. The vehicle must still be equipped with the required tag.",
+    "explanation": "Chapter 80 requires taximeter fare calculation for E-Payment taxi trips unless the trip is a Flex Fare trip. Paying electronically does not itself remove the taximeter requirement.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-15(d)(1)-(3)"
+      "locator": "80-17(j)(3)-(4)"
     }
   },
   {
@@ -165,9 +165,9 @@
     "question": "Under Chapter 80, which app can process taxi card payments when approved by TLC?",
     "options": [
       "E-Hail payment app",
-      "Fleet-account billing app",
-      "Driver's mobile-wallet app",
-      "Garage payment app"
+      "Taxi fleet's payment app",
+      "Driver's merchant-payment app",
+      "Passenger's banking app"
     ],
     "explanation": "Chapter 80 permits the vehicle's Technology System or an approved E-Hail application to process card payments. A separate driver, base or garage terminal is not one of those channels.",
     "source": {

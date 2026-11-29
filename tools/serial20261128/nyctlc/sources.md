@@ -118,3 +118,12 @@ No variable fares, fines, application prices, construction closures or journey-t
   Items: NYCTLC-GEO-040. Exact locators in `fact-map.json`.
 
 - https://www.nyc.gov/assets/tlc/downloads/pdf/cyclist_awareness_decal_rule.pdf, fetched 2026-11-28. Current primary material; item and clause mapping in `fact-map.json`.
+
+## Revision source checks, 2026-11-28
+
+The independent reviews prompted renewed checks of Chapter 80 licensing deadlines, reciprocal recognition, document copies, device limits, roof-light repair, lost-property duties, passenger assistance and electronic-device exceptions. Revised rows retain exact clauses in `fact-map.json`. The current accessible-ride page and DOT Brooklyn Bridge page were fetched again for hotline selection and bridge endpoints.
+
+- New York Vehicle and Traffic Law section 600: https://www.nysenate.gov/legislation/laws/VAT/600, fetched 2026-11-28. Its insurance-card duty revealed why the crash-document item needed to specify the pair expressly listed in TLC Chapter 80; the explanation does not deny additional state-law duties.
+- The official WAV securement page 4 was visually inspected independently. The rear-strap diagram expressly labels 45 degrees; that evidence is graphical rather than present in extracted PDF text.
+
+Review process limitation: targeted searches in DMV instructional chapters sometimes returned adjacent end-of-chapter review-question text. Those question sections were excluded from authoring and factual justification. All items are original and traceable to instructional or regulatory passages; no official sample item is used as a source.

@@ -65,7 +65,7 @@
     "question": "Milyen nyelven kell megismerhetővé tenni a munkavédelmi szabályokat a külföldről érkezett tehergépkocsi-vezető számára?",
     "options": [
       "Vállalat székhelyének nyelvén",
-      "Munkavállaló által értett nyelven",
+      "Számára érthető nyelven",
       "Munkaszerződés eredeti nyelvén",
       "Vezetői engedély nyelvén"
     ],
@@ -82,7 +82,7 @@
   {
     "sourceId": "HUTR-SAF-005",
     "category": "hutSafety",
-    "question": "Azonos veszély elleni egyéni és kollektív védelem közül melyik élvez elsőbbséget a munkahelyen?",
+    "question": "Melyik megoldás elsőbbségét írja elő a munkavédelmi törvény az egyes dolgozók külön felszerelésével szemben?",
     "options": [
       "Egyéni védőfelszerelés",
       "Gyakoribb orvosi vizsgálat",
@@ -102,15 +102,15 @@
   {
     "sourceId": "HUTR-SAF-006",
     "category": "hutSafety",
-    "question": "Mit kell a dolgozónak tőle elvárható módon ellenőriznie a rendelkezésére bocsátott kéziszerszám használatakor?",
+    "question": "Kinek kell használat előtt a tőle elvárható módon meggyőződnie a kiadott munkaeszköz biztonságos állapotáról?",
     "options": [
-      "Beszerzési bizonylatát",
-      "Következő leltárának idejét",
-      "Kölcsönzési díjának összegét",
-      "Biztonságos állapotát"
+      "Csak a műszakvezetőnek",
+      "Csak a karbantartó műhelynek",
+      "Kizárólag a munkavédelmi szakembernek",
+      "Eszközt használó dolgozónak"
     ],
     "correct": 3,
-    "explanation": "A dolgozó köteles a munkaeszköz biztonságos állapotáról a tőle elvárható módon meggyőződni. A leltári vagy beszerzési adatok nem helyettesítik ezt.",
+    "explanation": "A dolgozó köteles a rendelkezésére bocsátott munkaeszköz biztonságos állapotáról a tőle elvárható módon meggyőződni. Ez nem csak a karbantartó vagy a munkavédelmi szakember feladata.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
       "title": "1993. évi XCIII. törvény a munkavédelemről",
@@ -124,10 +124,10 @@
     "category": "hutSafety",
     "question": "Ki végzi el a vezető számára kifejezetten meghatározott, betanított munkaeszköz-karbantartást, ha annak feltételei biztosítottak?",
     "options": [
-      "Feladattal megbízott vezető",
-      "Minden esetben külső szerelő",
-      "Kizárólag a műszakvezető",
-      "Csak a munkavédelmi képviselő"
+      "Érintett munkavállaló",
+      "Külső szerviz",
+      "Műszakvezető",
+      "Munkavédelmi képviselő"
     ],
     "correct": 0,
     "explanation": "A munkavállaló elvégzi a számára meghatározott karbantartási feladatokat. Ez nem ad jogosultságot olyan javításra, amelyet nem bíztak rá.",
@@ -142,20 +142,20 @@
   {
     "sourceId": "HUTR-SAF-008",
     "category": "hutSafety",
-    "question": "A gép védőburkolata akadályozza a hozzáférést. Mikor távolíthatja el a munkavállaló saját döntése alapján?",
+    "question": "Hogyan különbözik a munkamegtagadás szabálya saját, illetve mások közvetlen és súlyos veszélyeztetése esetén?",
     "options": [
-      "Rövid idejű beavatkozáskor",
-      "Önkényesen nem távolíthatja el",
-      "Ha munkatársa figyeli a gépet",
-      "Ha előtte jelenti a műszak végére"
+      "Saját: kötelező; mások: jogosult",
+      "Saját: jogosult; mások: kötelező",
+      "Saját: jogosult; mások: jogosult",
+      "Saját: kötelező; mások: kötelező"
     ],
     "correct": 1,
-    "explanation": "A munkavállaló önkényesen nem kapcsolhatja ki, távolíthatja el vagy alakíthatja át a biztonsági berendezést. A felügyelet vagy utólagos jelentés nem teszi ezt megengedetté.",
+    "explanation": "Saját életének, egészségének vagy testi épségének közvetlen és súlyos veszélyeztetése esetén a dolgozó jogosult megtagadni a munkát. Ha a munkáltatói utasítás teljesítése másokat veszélyeztetne közvetlenül és súlyosan, a megtagadás kötelező.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
       "title": "1993. évi XCIII. törvény a munkavédelemről",
-      "locator": "60. § (2)",
-      "fact": "A munkavállaló önkényesen nem kapcsolhatja ki, nem távolíthatja el és nem alakíthatja át a biztonsági berendezéseket.",
+      "locator": "63. § (1)",
+      "fact": "A munkavállaló saját közvetlen és súlyos veszélyeztetése esetén jogosult megtagadni a munkát; mások ilyen veszélyeztetése esetén a munkáltató utasításának teljesítését meg kell tagadnia.",
       "readDate": "2026-11-28"
     }
   },
@@ -166,7 +166,7 @@
     "options": [
       "A műszak átadásakor",
       "A napi fuvar befejezésekor",
-      "Azonnal az észleléskor",
+      "Haladéktalanul",
       "Az ismételt előforduláskor"
     ],
     "correct": 2,
@@ -242,12 +242,12 @@
   {
     "sourceId": "HUTR-SAF-013",
     "category": "hutSafety",
-    "question": "Az új dolgozó még nem sajátította el a munkavédelmi ismereteket. Milyen foglalkoztatás nem megengedett?",
+    "question": "Az új dolgozó még nem sajátította el az előírt biztonsági ismereteket. Milyen foglalkoztatás nem megengedett?",
     "options": [
-      "Oktató melletti betanulás",
-      "Elméleti oktatáson részvétel",
+      "Felügyelt betanulás",
+      "Elméleti képzés",
       "Önálló munkavégzés",
-      "Felügyelt gyakorlati tanulás"
+      "Felügyelt gyakorlás"
     ],
     "correct": 2,
     "explanation": "Az előírt munkavédelmi ismeretek megszerzéséig a dolgozó önállóan nem foglalkoztatható. Ez nem zárja ki a felügyelt betanulást.",
@@ -282,40 +282,40 @@
   {
     "sourceId": "HUTR-SAF-015",
     "category": "hutSafety",
-    "question": "Milyen formában határozza meg a munkáltató az egyéni védőeszközök kiadásának belső rendjét a telephelyen?",
+    "question": "Kézzel mozgatnak egy egyenlőtlenül terhelt ládát. A tömegen kívül miről kell előzetesen tájékoztatást adni?",
     "options": [
-      "Írásban rögzítve",
-      "Műszakonként szóban",
-      "Eszközönkénti szóbeli kéréssel",
-      "Dolgozónkénti önbevallással"
+      "Súlypontjáról vagy nehezebb oldaláról",
+      "Korábbi szállítási útvonaláról",
+      "Csomagolásának gyártási évéről",
+      "Tárolási idejének hosszáról"
     ],
     "correct": 0,
-    "explanation": "Az egyéni védőeszköz juttatásának belső rendjét a munkáltató írásban határozza meg. A kizárólag szóbeli közlés ezt nem helyettesíti.",
+    "explanation": "A munkáltató a lehető legpontosabb információt adja a teher tömegéről, és egyenlőtlen eloszlásnál a súlypontról vagy a legnehezebb oldalról. Ez a biztonságos megfogás és mozgatás előkészítését szolgálja.",
     "source": {
-      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
-      "title": "1993. évi XCIII. törvény a munkavédelemről",
-      "locator": "56. §",
-      "fact": "Az egyéni védőeszköz juttatásának belső rendjét a munkáltató írásban határozza meg.",
+      "url": "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B",
+      "title": "25/1998. (XII. 27.) EüM rendelet a kézi tehermozgatásról",
+      "locator": "4. § (1) a)-b)",
+      "fact": "Munkakezdés előtt lehetőség szerint pontos tájékoztatás szükséges a tömegről, egyenlőtlen tehereloszláskor a súlypontról vagy legnehezebb oldalról.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-SAF-016",
     "category": "hutSafety",
-    "question": "Megváltozik a rakodás technológiája és kockázata. Mi indokolja a meglévő kockázatértékelés soron kívüli elvégzését?",
+    "question": "Melyik művelet tartozhat a kézi tehermozgatás fogalmába akkor is, ha a dolgozó semmit nem emel?",
     "options": [
-      "Fuvarok sorszámának változása",
-      "Munkafolyamat megváltozása",
-      "Telephely nevének módosítása",
-      "Megrendelő számlaszámcseréje"
+      "Üres rakodótér átvizsgálása",
+      "Teher húzása vagy tolása",
+      "Fuvarokmány kézi kitöltése",
+      "Rögzítőpontok megszámlálása"
     ],
     "correct": 1,
-    "explanation": "A technológia vagy munkavégzés módjának megváltozása indokolt eset a kockázatértékelés újbóli elvégzésére. Nem kell megvárni a rendszeres időköz leteltét.",
+    "explanation": "A rendelet szerint a kézi tehermozgatás a tartást, tolást és húzást is magában foglalja, ha a teher vagy az ergonómiai feltételek sérülési kockázatot okozhatnak. A fogalom tehát nem csak az emelést jelenti.",
     "source": {
-      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
-      "title": "1993. évi XCIII. törvény a munkavédelemről",
-      "locator": "54. § (3) a)-b)",
-      "fact": "A tevékenység, technológia, munkaeszköz vagy munkavégzés módjának megváltozása indokolja a kockázatértékelést.",
+      "url": "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B",
+      "title": "25/1998. (XII. 27.) EüM rendelet a kézi tehermozgatásról",
+      "locator": "2. § a)",
+      "fact": "A kézi tehermozgatás fogalma a teher tartását, felemelését, levételét, letevését, tolását, húzását, továbbítását és mozgatását is felöleli.",
       "readDate": "2026-11-28"
     }
   },
@@ -324,10 +324,10 @@
     "category": "hutSafety",
     "question": "Üzemi folyadék került a kezére. Mivel tisztítsa meg bőrét a MAN biztonsági útmutatója szerint?",
     "options": [
-      "Oldószeres tisztítókendővel",
-      "Gázolajjal és száraz ronggyal",
+      "Oldószeres kendővel",
+      "Gázolajjal",
       "Vízzel és szappannal",
-      "Hideg vízzel, szappan nélkül"
+      "Szappan nélkül, hideg vízzel"
     ],
     "correct": 2,
     "explanation": "A MAN előírása az üzemi folyadékkal szennyezett bőr alapos, vizes-szappanos lemosása. A tisztítást követően zsíros bőrápoló krém használatát is javasolja.",
@@ -444,10 +444,10 @@
     "category": "hutSafety",
     "question": "Mi okozhat égési sérülést a forró motor hűtőfolyadék-betöltő sapkájának hirtelen levételekor a Scania útmutatója szerint?",
     "options": [
-      "Kicsapó forró folyadék és gőz",
+      "Kicsapó folyadék és gőz",
       "Beszívott külső levegő",
-      "Megugró üzemanyagnyomás",
-      "Megnövekvő olajszint"
+      "Forró olaj visszaáramlása",
+      "Megnövekvő üzemanyagnyomás"
     ],
     "correct": 0,
     "explanation": "A nyomás alatt álló forró hűtőrendszerből folyadék és gőz csaphat ki. A Scania ezért tiltja a sapka forró motornál történő felnyitását; elkerülhetetlen nyitásnál előbb lassan kell leengedni a nyomást.",
@@ -544,10 +544,10 @@
     "category": "hutSafety",
     "question": "A vállalat telephelyén alkalomszerű hegesztést terveznek. Hogyan kell főszabály szerint meghatározni a tűzvédelmi feltételeket?",
     "options": [
-      "Utólag, a munka befejezésekor",
+      "Utólag, írásban",
       "Előzetesen, írásban",
-      "Kizárólag szóbeli eligazításon",
-      "A dolgozó napi menetlevelén"
+      "Előzetesen, szóban",
+      "Utólag, szóban"
     ],
     "correct": 1,
     "explanation": "Az alkalomszerű tűzveszélyes tevékenység feltételeit előzetesen, írásban, a helyszín adottságainak ismeretében kell meghatározni. A saját létesítményében dolgozó magánszemély kivétele nem a vállalati esetre vonatkozik.",
@@ -636,6 +636,646 @@
       "title": "54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat",
       "locator": "220. § (1)",
       "fact": "Éghető folyadékot és gázt szállító gépjármű külön tárolóban, más járművektől elkülönítve helyezhető el, önálló kiállási lehetőséggel.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-009",
+    "category": "hutCargo",
+    "question": "Egy kéttengelyes tehergépkocsi tényleges tömege rakománnyal 16 tonna. Legalább mekkora terhelés jusson a kormányzott tengelyre?",
+    "options": [
+      "4 tonna",
+      "3,2 tonna",
+      "4,8 tonna",
+      "8 tonna"
+    ],
+    "correct": 0,
+    "explanation": "Kéttengelyes járműnél a kormányzott tengely terhelése legalább a tényleges tömeg 25%-a: 16 × 0,25 = 4 tonna. A 3,2 tonna a három vagy több tengelyes járművekre előírt 20%-ból adódna.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "33. § (2); 82/A. § (3)",
+      "fact": "A 33. § (2) szerint kéttengelyes gépjárműnél a kormányzott tengely tényleges terhelése nem lehet kisebb a tényleges járműtömeg 25%-ánál; három vagy több tengelynél 20% a minimum. A 82/A. § (3) alapján a rakomány elosztásakor a szükséges minimális tengelyterhelést is figyelembe kell venni. A 16 tonna saját helyzetadat, amelyből 4 tonna minimum adódik.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-010",
+    "category": "hutCargo",
+    "question": "A rakomány súlya 10 kN. Mekkora menetirányú erőnek kell ellenállnia a rögzítésnek az előírás szerint?",
+    "options": [
+      "5 kN",
+      "8 kN",
+      "10 kN",
+      "4 kN"
+    ],
+    "correct": 1,
+    "explanation": "Menetirányban a rakomány súlyának 0,8-szorosával kell számolni: 10 × 0,8 = 8 kN. Az 5 kN az oldalirányú és a menetiránnyal szembeni, 0,5-szörös követelménynek felelne meg.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "82/A. § (2) a)-c)",
+      "fact": "A rakományrögzítésnek menetirányban a rakomány súlyának 0,8-szorosával, oldalirányban és menetiránnyal szemben a súly 0,5-szörösével egyenlő erőnek kell ellenállnia. A 10 kN saját feladatadat.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-003",
+    "category": "hutCargo",
+    "question": "A tehergépkocsi megengedett össztömege 18 tonna, indulás előtt 12 tonna. Mennyi további áru fér bele a tömeghatárba?",
+    "options": [
+      "4 tonna",
+      "5 tonna",
+      "6 tonna",
+      "8 tonna"
+    ],
+    "correct": 2,
+    "explanation": "Az össztömeg legfeljebb 18 tonna lehet, így 18 - 12 = 6 tonna a tömeg alapján fennmaradó keret. A tengelyterhelési és egyéb rakodási korlátokat ettől külön is teljesíteni kell.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (1); KöHÉM 82/A. § (3)",
+      "fact": "A jármű össztömege terhelés után nem haladhatja meg a megengedett legnagyobb össztömeget. A 18 és 12 tonna saját számítási adat.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-004",
+    "category": "hutCargo",
+    "question": "Mennyi a szokásos, fúvott gumiabroncsos tehergépkocsi egyetlen hajtott tengelyének általános felső terhelési határa Magyarországon?",
+    "options": [
+      "8,0 tonna",
+      "10,0 tonna",
+      "12,0 tonna",
+      "11,5 tonna"
+    ],
+    "correct": 3,
+    "explanation": "A KöHÉM rendelet a hajtott tengely általános határát 11,5 tonnában adja meg. A 10 tonna a nem hajtott tengely általános határa; különleges többkerekes kivitelre eltérő szabály vonatkozhat.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "7. § (1) a)-b), (7)",
+      "fact": "Fúvott gumiabroncsú járműnél a hajtott tengely általános terhelési határa 11,5 tonna; a (7) különleges többkerekes elrendezést kivételként kezeli.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-005",
+    "category": "hutCargo",
+    "question": "A rakott jármű össztömege szabályos, de egyik tengelye túlterhelt. Mi teszi megfelelővé a terhelést?",
+    "options": [
+      "Tömeg újraelosztása az előírt határokhoz",
+      "Össztömeg igazolása a mérlegjeggyel",
+      "Tengelyhiba bejelentése indulás után",
+      "Alacsonyabb sebesség vállalása"
+    ],
+    "correct": 0,
+    "explanation": "Az össztömeghatáron belül is teljesíteni kell az egyes tengelyek megengedett legnagyobb és szükséges legkisebb terhelését. Ezért a rakomány elosztását is megfelelővé kell tenni.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "82/A. § (3)",
+      "fact": "A rakomány elosztásakor az össztömeghatáron belül figyelembe kell venni a maximális és szükséges minimális tengelyterhelést.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-006",
+    "category": "hutCargo",
+    "question": "A rakomány megtámasztására a homlokfalat használnák. Melyik tulajdonságát kell figyelembe venni a rögzítés megtervezésekor?",
+    "options": [
+      "Festékrétegének vastagságát",
+      "Igazolt szilárdságát",
+      "Fülkétől mért távolságát",
+      "Jármű korához viszonyított korát"
+    ],
+    "correct": 1,
+    "explanation": "A rögzítéshez használt homlokfal, oldalfal, rakonca és rögzítési pont szilárdsági követelményeit figyelembe kell venni. A fal puszta jelenléte nem igazolja, hogy a terhelést elviseli.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "82/A. § (4)",
+      "fact": "A rakományrögzítésre használt járműalkatrészek szilárdságára vonatkozó követelményeket figyelembe kell venni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-007",
+    "category": "hutCargo",
+    "question": "A rakományegységek között üres tér marad. Melyik eljárás alkalmazható az elmozdulásuk megakadályozására az előírás szerint?",
+    "options": [
+      "Raklapok közti távolság növelése",
+      "Rögzítés elhagyása zárt felépítménynél",
+      "Alkalmas térkitöltők behelyezése",
+      "Tengelyterhelés újramérése rögzítés helyett"
+    ],
+    "correct": 2,
+    "explanation": "A KöHÉM rendelet megengedi az üres terek erre alkalmas anyaggal történő kitöltését. A megfelelő kitámasztás akadályozza az elmozdulást, a mérlegelés önmagában nem.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "82/A. § (1) c)",
+      "fact": "A rakomány elmozdulása kitámasztással, állványzattal vagy az üres terek alkalmas anyaggal kitöltésével is megakadályozható.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-008",
+    "category": "hutCargo",
+    "question": "A rakomány súlya 18 kN. Mekkora erőt kell elviselnie a rögzítésnek a menetiránnyal szemben?",
+    "options": [
+      "7,2 kN",
+      "14,4 kN",
+      "18 kN",
+      "9 kN"
+    ],
+    "correct": 3,
+    "explanation": "Menetiránnyal szemben a rakomány súlyának 0,5-szörösével kell számolni: 18 × 0,5 = 9 kN. A 14,4 kN a menetirányú, 0,8-szoros követelményből adódna.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "82/A. § (2) c)",
+      "fact": "Menetiránnyal szemben a rakományrögzítésnek a rakomány súlya 0,5-szörösének megfelelő erőt kell elviselnie. A 18 kN saját feladatadat, így az eredmény 9 kN.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-009",
+    "category": "hutCargo",
+    "question": "A rögzítés megakadályozza a csúszást. Milyen további mozgást kell általában megakadályoznia a rakománynál?",
+    "options": [
+      "Megdőlést vagy megbillenést",
+      "Gumiabroncs oldalirányú deformációját",
+      "Rugózat függőleges összenyomódását",
+      "Felépítmény hőtágulását"
+    ],
+    "correct": 0,
+    "explanation": "A rögzítésnek a meghatározott irányú erők felvétele mellett a rakomány megdőlését és megbillenését is meg kell akadályoznia. A csúszás kizárása ezért nem az egyetlen feltétel.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "82/A. § (2) d)",
+      "fact": "A rögzítésnek általában meg kell akadályoznia a rakomány megdőlését vagy megbillenését.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-010",
+    "category": "hutCargo",
+    "question": "Torlaszolással és közvetlen kikötözéssel is rögzítenék ugyanazt a rakományt. Mit enged meg erről az előírás?",
+    "options": [
+      "Két módszer kizárja egymást",
+      "A módszerek kombinálhatók",
+      "Csak váltott útszakaszokon használhatók",
+      "Csak üres raklapoknál társíthatók"
+    ],
+    "correct": 1,
+    "explanation": "A KöHÉM rendelet egy vagy több felsorolt rögzítési módszer, illetve ezek kombinációjának alkalmazását is megengedi. A választott megoldásnak együtt kell teljesítenie a rögzítési követelményeket.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "82/A. § (5)",
+      "fact": "Megfogószerkezetes, torlaszolásos, közvetlen kikötözéses és leszorításos módszer egyenként vagy kombinálva is alkalmazható.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-011",
+    "category": "hutCargo",
+    "question": "A rögzítés eltér a felsorolt szabványoktól. Kit terhel a rendeleti biztonsági feltételek teljesülésének biztosítása és igazolása?",
+    "options": [
+      "Rakomány címzettjét",
+      "Út kezelőjét",
+      "Üzembentartót",
+      "Mérlegkezelőt"
+    ],
+    "correct": 2,
+    "explanation": "Ha a rögzítés nem felel meg a felsorolt szabványoknak, az üzembentartó felelőssége a rendeletben rögzített biztonsági feltételek teljesülésének biztosítása és igazolása. Az eltérés tehát nem jelent mentességet.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "82/A. § (7)",
+      "fact": "Nem szabvány szerinti rögzítésnél az üzembentartó biztosítja és igazolja a (2)-(5) szerinti biztonságos rögzítés feltételeit.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-012",
+    "category": "hutCargo",
+    "question": "Legfeljebb milyen magas lehet a rakomány a tehergépkocsival együtt a KRESZ általános rakodási szabálya szerint?",
+    "options": [
+      "3,5 méter",
+      "3,8 méter",
+      "4,5 méter",
+      "4 méter"
+    ],
+    "correct": 3,
+    "explanation": "A rakomány magassága a jármű magasságával együtt általában nem haladhatja meg a 4 métert. Az útvonalon ennél alacsonyabb magasságkorlátozás is lehet.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (2) f)",
+      "fact": "A rakomány magassága a jármű magasságával együtt négy métert nem haladhatja meg.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-013",
+    "category": "hutCargo",
+    "question": "Három méteres nyitott rakfelületű, pótkocsi nélküli járműről oszthatatlan rakomány nyúlik hátra. Mennyi a legnagyobb megengedett túlnyúlás?",
+    "options": [
+      "1,5 méter",
+      "2 méter",
+      "2,5 méter",
+      "3 méter"
+    ],
+    "correct": 0,
+    "explanation": "A hátranyúlás legfeljebb 2 méter, de a rakfelület hosszának felénél nem lehet nagyobb. Háromméteres rakfelületnél ezért 1,5 méter a határ, ha a rakomány méretei miatt szükséges a túlnyúlás.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (5)",
+      "fact": "Méret miatt szükséges hátsó túlnyúlás legfeljebb 2 méter és legfeljebb a rakfelület hosszának fele; a 3 méteres adat saját példa.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-014",
+    "category": "hutCargo",
+    "question": "Pótkocsit vontató tehergépkocsira hosszú árut raknak. Hol lehet a rakomány hátsó széle a KRESZ szerint?",
+    "options": [
+      "Rakfelületen túl legfeljebb fél méterre",
+      "Legfeljebb a rakfelület végénél",
+      "Pótkocsi elejéig nyúlva",
+      "Kapcsolószerkezet fölött egy méterre"
+    ],
+    "correct": 1,
+    "explanation": "Pótkocsit vontató jármű rakománya hátra nem nyúlhat túl a rakfelületen. Erre nem alkalmazható a pótkocsi nélküli nyitott jármű legfeljebb kétméteres lehetősége.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (5), utolsó mondat",
+      "fact": "A pótkocsit vontató jármű rakománya hátra nem nyúlhat túl a rakfelületen.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-015",
+    "category": "hutCargo",
+    "question": "Meddig nyúlhat előre a mérete miatt túlnyúló rakomány egy nyitott rakfelületű tehergépkocsin a KRESZ szerint?",
+    "options": [
+      "Fülke mögötti falig",
+      "Első tengely vonaláig",
+      "Legfeljebb a jármű elejéig",
+      "Jármű elején túl 40 centire"
+    ],
+    "correct": 2,
+    "explanation": "Nyitott rakfelületen a mérete miatt túlnyúló rakomány előre legfeljebb a jármű elejéig érhet. A személygépkocsi tetőcsomagtartójára vonatkozó 40 cm-es lehetőség nem erre az esetre szól.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (3), (5)",
+      "fact": "A nyitott rakfelületű jármű rakománya mérete miatt előre legfeljebb a jármű elejéig nyúlhat túl.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-016",
+    "category": "hutCargo",
+    "question": "Oldalra túlnyúló rakományt visznek nyitott rakfelületen. Mennyi lehet a jármű és rakomány együttes szélessége?",
+    "options": [
+      "2,4 méter",
+      "2,55 méter",
+      "2,6 méter",
+      "2,5 méter"
+    ],
+    "correct": 3,
+    "explanation": "A KRESZ oldalirányú túlnyúlást csak úgy enged meg, hogy a jármű és rakomány együttes szélessége legfeljebb 2,5 méter legyen. Ez a rakodási szabály saját határa.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (5)",
+      "fact": "Oldalra túlnyúló rakománynál a rakomány és jármű együttes szélessége nem haladhatja meg a 2,5 métert.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-017",
+    "category": "hutCargo",
+    "question": "Mekkora legyen legalább a járművön túlnyúló rakomány jelölésére szolgáló piros vagy piros-fehér zászló?",
+    "options": [
+      "40 × 40 centiméter",
+      "20 × 20 centiméter",
+      "30 × 30 centiméter",
+      "50 × 20 centiméter"
+    ],
+    "correct": 0,
+    "explanation": "A túlnyúló rakományt legalább 40 × 40 cm méretű zászlóval vagy táblával kell jelölni. Ez az álló járműre is vonatkozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (6)",
+      "fact": "A túlnyúló rakomány jelölése legalább 40 × 40 cm piros vagy piros-fehér csíkos zászló vagy tábla, álló járművön is.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-018",
+    "category": "hutCargo",
+    "question": "Éjszaka hátra túlnyúló rakományt szállítanak. Milyen kiegészítő jelölés szükséges a zászlón vagy táblán túl?",
+    "options": [
+      "Fehér lámpa és piros fényvisszaverő",
+      "Piros lámpa és piros fényvisszaverő",
+      "Piros lámpa és fehér fényvisszaverő",
+      "Sárga lámpa és sárga fényvisszaverő"
+    ],
+    "correct": 1,
+    "explanation": "Éjszaka és korlátozott látásnál a hátra kinyúló rakományhoz piros lámpa és piros fényvisszaverő is szükséges. A zászló vagy tábla ettől még szintén kötelező.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (6)",
+      "fact": "Éjszaka és korlátozott látásnál a hátra kinyúló rakományt piros fényű lámpával és piros fényvisszaverővel is jelölni kell.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-019",
+    "category": "hutCargo",
+    "question": "Mikor hagyható el az oldalra túlnyúló rakomány külön lámpája és fényvisszaverője a KRESZ szerint?",
+    "options": [
+      "Ha a rakomány fél méternél rövidebb",
+      "Ha az útvonal teljesen megvilágított",
+      "Ha széle a helyzetjelzőtől legfeljebb 40 cm",
+      "Ha a jármű lassabban halad 40 km/h-nál"
+    ],
+    "correct": 2,
+    "explanation": "A külön lámpa és fényvisszaverő mellőzhető, ha a rakomány legszélső pontja az azonos oldali helyzetjelzőtől vízszintesen legfeljebb 40 cm-re van. A zászló vagy tábla előírása ettől nem szűnik meg.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (6), utolsó mondat",
+      "fact": "Oldalra túlnyúló rakomány külön lámpája és fényvisszaverője mellőzhető, ha széle az azonos oldali helyzetjelzőtől vízszintesen legfeljebb 40 cm-re van.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-020",
+    "category": "hutCargo",
+    "question": "A rakomány tömege és magassága határértéken belüli. Melyik további szempont kötelező az elhelyezésénél a KRESZ szerint?",
+    "options": [
+      "Címkéi mind egy irányba nézzenek",
+      "Nehéz darabjai kerüljenek leghátra",
+      "Középen maradjon szabad folyosó",
+      "Stabilitást számottevően ne rontson"
+    ],
+    "correct": 3,
+    "explanation": "A rakományt egyenletesen és úgy kell elhelyezni, hogy a jármű stabilitását számottevően ne rontsa. A tömeg- és magassághatár betartása önmagában nem garantál megfelelő elosztást.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (2) c)",
+      "fact": "A rakomány egyenletesen és úgy legyen elhelyezve, hogy a jármű stabilitását számottevően ne rontsa.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-021",
+    "category": "hutCargo",
+    "question": "Ömlesztett áru apró darabjai az útra hullhatnak. Mit ír elő a KRESZ a lefedésére?",
+    "options": [
+      "Leszóródást megakadályozó takarást",
+      "Csak az első sor letakarását",
+      "Csak a hátsó rész befedését",
+      "Takarás helyett lassabb haladást"
+    ],
+    "correct": 0,
+    "explanation": "Az árut úgy kell lefedni, hogy ne szóródjon le. A részleges takarás csak akkor felelhetne meg, ha ténylegesen megakadályozná a leszóródást; az első vagy hátsó rész önkényes takarása nem ilyen szabály.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (2) d)",
+      "fact": "A rakományt olyan módon kell lefedni, hogy ne szóródjon le.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-022",
+    "category": "hutCargo",
+    "question": "Díj ellenében végzett árufuvarozás során hogyan köteles a vezető a fuvarlevelet vezetni és hitelesíteni?",
+    "options": [
+      "Hetente összesítve, bélyegzővel",
+      "Eseményszerűen, aláírásával",
+      "Nap végén becslésből, kézjeggyel",
+      "Havonta összesítve, ellenjegyzéssel"
+    ],
+    "correct": 1,
+    "explanation": "A jármű vezetője a szállítás során eseményszerűen vezeti a fuvarlevelet, és aláírásával hitelesíti. A heti vagy havi utólagos összesítés nem ezt jelenti.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-261-20-22",
+      "title": "261/2011. (XII. 7.) Korm. rendelet",
+      "locator": "22. § (5), (7)",
+      "fact": "A vezető a fuvarlevelet a szállítás során eseményszerűen vezeti és aláírásával hitelesíti.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-023",
+    "category": "hutCargo",
+    "question": "Mikor szabályos a rakomány helyzete a raktérajtók és a plató oldalfalai szempontjából a KRESZ szerint?",
+    "options": [
+      "Ha az ajtót kötéllel kitámasztják",
+      "Ha az oldalfalat zászló jelöli",
+      "Ha nem gátolja a lezárásukat",
+      "Ha a nyitott ajtó nem leng"
+    ],
+    "correct": 2,
+    "explanation": "A rakomány nem gátolhatja a jármű ajtóinak és a rakfelület oldalfalainak lezárását. A nyitott ajtó megtámasztása ezt nem teljesíti.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
+      "locator": "47. § (2) b)",
+      "fact": "A rakomány nem gátolhatja a jármű ajtajainak, illetve a rakfelület oldalfalainak lezárását.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-024",
+    "category": "hutCargo",
+    "question": "Saját számlás áruszállítást végeznek 12 tonna megengedett össztömegű tehergépkocsival. Melyik okmány kötelező ehhez a forgalomban?",
+    "options": [
+      "Díjas fuvarlevél",
+      "Áruátvételi elismervény",
+      "Megrendelői fuvarutasítás",
+      "Saját számlás menetlevél"
+    ],
+    "correct": 3,
+    "explanation": "A saját számlás áruszállítást végző, 7,5 tonnánál nagyobb megengedett össztömegű tehergépjármű saját számlás menetlevéllel vehet részt a közúti forgalomban. A 12 tonnás jármű ebbe a körbe tartozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-261-20-22",
+      "title": "261/2011. (XII. 7.) Korm. rendelet",
+      "locator": "33. § (1) a)",
+      "fact": "Saját számlás közúti áruszállítást végző, 7,5 tonnát meghaladó megengedett legnagyobb össztömegű tehergépjármű saját számlás menetlevéllel vesz részt a forgalomban.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-025",
+    "category": "hutCargo",
+    "question": "Az uniós vezetési idő szabályai alá tartozó árufuvarozásban hányszor növelhető hetente tíz órára a napi vezetés?",
+    "options": [
+      "Két alkalommal",
+      "Egy alkalommal",
+      "Három alkalommal",
+      "Négy alkalommal"
+    ],
+    "correct": 0,
+    "explanation": "A napi vezetési idő főszabály szerint legfeljebb 9 óra, amely hetente legfeljebb kétszer 10 órára növelhető. A heti és kétheti összesített korlát ettől továbbra is érvényes.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231",
+      "title": "561/2006/EK rendelet, egységes szerkezet 2024-12-31",
+      "locator": "6. cikk (1)",
+      "fact": "A napi vezetés legfeljebb 9 óra, hetente legfeljebb kétszer 10 órára hosszabbítható.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-026",
+    "category": "hutCargo",
+    "question": "Uniós szabály szerinti árufuvarozásban 4,5 óra vezetés után nem kezd pihenőidőt. Legalább mekkora egybefüggő szünet szükséges?",
+    "options": [
+      "30 perc",
+      "45 perc",
+      "60 perc",
+      "15 perc"
+    ],
+    "correct": 1,
+    "explanation": "Négy és fél óra vezetés után legalább 45 perc megszakítás nélküli szünet szükséges, ha nem kezdődik pihenőidő. A szünet alatt vezetést és egyéb munkát sem lehet végezni.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231",
+      "title": "561/2006/EK rendelet, egységes szerkezet 2024-12-31",
+      "locator": "7. cikk első bekezdés; 4. cikk d)",
+      "fact": "4,5 óra vezetés után legalább 45 perc megszakítás nélküli szünet kell, kivéve ha pihenőidőt tartanak.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-027",
+    "category": "hutCargo",
+    "question": "Az uniós szabályok szerinti árufuvarozásban milyen sorrendben osztható két részre a 45 perces vezetési szünet?",
+    "options": [
+      "Előbb 30, majd 15 perc",
+      "Előbb 20, majd 25 perc",
+      "Előbb 15, majd 30 perc",
+      "Előbb 10, majd 35 perc"
+    ],
+    "correct": 2,
+    "explanation": "Árufuvarozásnál a legalább 15 perces részt legalább 30 perces résznek kell követnie. A sorrend felcserélése nem teljesíti ezt a szabályt.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231",
+      "title": "561/2006/EK rendelet, egységes szerkezet 2024-12-31",
+      "locator": "7. cikk második bekezdés",
+      "fact": "A 45 perces szünet helyettesíthető legalább 15 perccel, majd legalább 30 perccel; az árufuvarozásra nem vonatkozik a különjárati személyszállítás eltérése.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-028",
+    "category": "hutCargo",
+    "question": "Uniós szabály szerinti árufuvarozásban az egyik héten 50 órát vezetett. Legfeljebb mennyit vezethet a következő héten?",
+    "options": [
+      "45 órát",
+      "50 órát",
+      "56 órát",
+      "40 órát"
+    ],
+    "correct": 3,
+    "explanation": "Bármely két egymást követő hét összesített vezetési ideje legfeljebb 90 óra. Az 50 órás hetet ezért legfeljebb 40 órás vezetési hét követheti.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231",
+      "title": "561/2006/EK rendelet, egységes szerkezet 2024-12-31",
+      "locator": "6. cikk (2)-(3)",
+      "fact": "A heti vezetés legfeljebb 56 óra, bármely egymást követő két hét összesen legfeljebb 90 óra; az 50 óra saját példa.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-029",
+    "category": "hutCargo",
+    "question": "Legalább mennyi az egybefüggő rendszeres napi pihenőidő az uniós vezetési szabályok alá tartozó tehergépkocsi-vezetőnél?",
+    "options": [
+      "11 óra",
+      "9 óra",
+      "10 óra",
+      "12 óra"
+    ],
+    "correct": 0,
+    "explanation": "Az egybefüggő rendszeres napi pihenő legalább 11 óra. A 9 és 11 óra közötti napi pihenő csökkentettnek számít; a megosztott rendszeres pihenő külön szabály szerint 3 és 9 órából áll.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231",
+      "title": "561/2006/EK rendelet, egységes szerkezet 2024-12-31",
+      "locator": "4. cikk g)",
+      "fact": "Rendszeres napi pihenő legalább 11 óra; megosztva legalább 3 és legalább 9 óra, csökkentett napi pihenő legalább 9 de 11-nél kevesebb óra.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-030",
+    "category": "hutCargo",
+    "question": "Hol tartható meg a rendszeres heti pihenő az uniós szabályok szerinti árufuvarozást végző vezető számára?",
+    "options": [
+      "Fekvőhelyes fülkében, álló járműben",
+      "Megfelelő külső szálláshelyen",
+      "Őrzött parkolóban, a vezetőülésen",
+      "Álló járműben, kikapcsolt menetíróval"
+    ],
+    "correct": 1,
+    "explanation": "A rendszeres heti pihenő nem tartható a járműben. Megfelelő alvási és tisztálkodási lehetőséget nyújtó szálláshely szükséges, amelynek költségét a munkáltató fedezi.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231",
+      "title": "561/2006/EK rendelet, egységes szerkezet 2024-12-31",
+      "locator": "8. cikk (8)",
+      "fact": "A rendszeres heti pihenő nem tartható járműben; megfelelő külső szálláshely szükséges, munkáltató által fedezett költséggel.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-031",
+    "category": "hutCargo",
+    "question": "Digitális menetíró ellenőrzésekor a mai nap mellett milyen időszak kézi bejegyzéseit és nyomatait kell bemutatni?",
+    "options": [
+      "Előző 7 napét",
+      "Előző 28 napét",
+      "Előző 56 napét",
+      "Előző 90 napét"
+    ],
+    "correct": 2,
+    "explanation": "Az ellenőrzéskor az adott nap és az azt megelőző 56 nap kézi bejegyzéseit és kinyomtatott lapjait kell tudni bemutatni. Emellett a saját vezetői kártya és az időszak esetleges analóg lapjai is szükségesek.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02014R0165-20241231",
+      "title": "165/2014/EU rendelet, egységes szerkezet 2024-12-31",
+      "locator": "36. cikk (2)",
+      "fact": "Digitális menetírónál saját kártya, az adott napon és előző 56 napban készített kézi bejegyzések és nyomatok, valamint az időszaki analóg lapok bemutatandók.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-CAR-032",
+    "category": "hutCargo",
+    "question": "Meghibásodott vezetői kártyával jogszerűen folytatott útnál mikor kell nyomatot készíteni a digitális menetíróról?",
+    "options": [
+      "Csak az első ellenőrzéskor",
+      "Csak a heti munkavégzés végén",
+      "Csak a kártya cseréjekor",
+      "Indulás előtt és az út végén"
+    ],
+    "correct": 3,
+    "explanation": "Kártyahiba esetén indulás előtt és az út végén is nyomat szükséges, az előírt azonosító adatokkal és aláírással. A nyomatokon a nem rögzített egyéb munkát, készenlétet és pihenőt is fel kell tüntetni.",
+    "source": {
+      "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02014R0165-20241231",
+      "title": "165/2014/EU rendelet, egységes szerkezet 2024-12-31",
+      "locator": "35. cikk (2) a)-b)",
+      "fact": "Meghibásodott kártyánál út előtt és végén nyomtatás, azonosító adatok és aláírás szükséges; a nem rögzített időszakokat be kell jegyezni.",
       "readDate": "2026-11-28"
     }
   }

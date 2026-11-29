@@ -24,7 +24,7 @@ def build(pilot=False):
             assert all(isinstance(v, str) and v.strip() for v in [row['question'], row['explanation'], *row['options']])
             assert all(row['source'].get(k) for k in ['url', 'title', 'locator', 'fact', 'readDate'])
             assert row['source']['url'].startswith('https://')
-            assert not any(c in json.dumps(row, ensure_ascii=False) for c in ['\u2014', '\u2013', '\u2019'])
+            assert not any(c in json.dumps(row, ensure_ascii=False) for c in ['\u2014', '\u2013', '\u2019']), (path.name, row['sourceId'], 'house punctuation')
             groups[row['category']].append(row)
     bank, facts, ids = [], {}, {}
     for cat in SPEC['categories']:

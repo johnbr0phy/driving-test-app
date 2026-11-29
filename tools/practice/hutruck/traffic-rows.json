@@ -46,7 +46,7 @@
     "options": [
       "A jelzőtábla mellett",
       "A keresztező út közepén",
-      "A megállásvonal előtt",
+      "A keresztvonal előtt",
       "A beláthatóság határán"
     ],
     "correct": 2,
@@ -162,12 +162,12 @@
   {
     "sourceId": "HUTR-TRA-009",
     "category": "hutTraffic",
-    "question": "Jelzőtábla nélküli kereszteződésben balra kanyarodna, a szemből érkező személygépkocsi jobbra. Kit kell elengednie?",
+    "question": "Tábla nélküli kereszteződésben két szemből érkező jármű közül az egyik balra, a másik jobbra kanyarodik. Kié az elsőbbség?",
     "options": [
-      "A szemből érkező személygépkocsit",
-      "A mögötte balra kanyarodó járművet",
-      "A balról érkező személygépkocsit",
-      "A mögötte egyenesen haladó járművet"
+      "A jobbra kanyarodóé",
+      "A nagyobb megengedett tömegűé",
+      "A balra kanyarodóé",
+      "A korábban irányjelzést adóé"
     ],
     "correct": 0,
     "explanation": "A balra bekanyarodó járművel elsőbbséget kell adni a szemből egyenesen haladónak és a szemből jobbra bekanyarodónak is.",
@@ -185,7 +185,7 @@
     "question": "Sávváltást jelez, de a célként választott sávban személygépkocsi halad. Melyik járműnek van elsőbbsége?",
     "options": [
       "Az előbb irányjelzést adónak",
-      "Az irányt nem változtatónak",
+      "A saját sávjában továbbhaladónak",
       "A nagyobb méretű járműnek",
       "A sávhatárhoz közelebb haladónak"
     ],
@@ -227,7 +227,7 @@
       "A nehezebb jármű vezetője",
       "A fényszóróval jelzést adó",
       "A szűkülethez előbb érkező",
-      "Az irányváltoztatás nélkül továbbhaladó"
+      "A nyomvonalán maradó"
     ],
     "correct": 3,
     "explanation": "Ha a belátható útszakasz egy sávra szűkül, az irányváltoztatás nélkül továbbhaladó járműnek van elsőbbsége. Az akadály melletti elhaladás előtt ezt biztosítani kell.",
@@ -262,7 +262,7 @@
   {
     "sourceId": "HUTR-TRA-014",
     "category": "hutTraffic",
-    "question": "Lakott területen kívül, irányonként egy sávban 12 tonnás tehergépkocsival halad. Előzni szabad. Milyen besorolási helyet hagyjon?",
+    "question": "Milyen jármű besorolását szolgálja a tehergépkocsik lakott területen kívül előírt különleges követési távolsága?",
     "options": [
       "Legalább egy kerékpárnak elegendőt",
       "Legalább egy személygépkocsinak elegendőt",
@@ -282,7 +282,7 @@
   {
     "sourceId": "HUTR-TRA-015",
     "category": "hutTraffic",
-    "question": "Nappali előzési tilalom alatt két 12 tonnás tehergépkocsi halad kétsávos autópályán. Melyik jármű besorolását kell lehetővé tenniük?",
+    "question": "Irányonként kétsávos autópályán 12 tonnás megengedett legnagyobb össztömegű tehergépkocsik haladnak 10 órakor. Melyik jármű besorolásához hagyjanak helyet?",
     "options": [
       "Egy kétkerekű motorkerékpárnak",
       "Egy rövid személygépkocsinak",
@@ -307,7 +307,7 @@
       "Bármelyik bal oldali sávban",
       "Kizárólag a legbelső sávban",
       "A második és harmadik sávban",
-      "A jobb szélső melletti sávban"
+      "A második sávban"
     ],
     "correct": 3,
     "explanation": "A tehergépkocsi előzéshez a második sávot használhatja. A harmadik és további belső sávokra a balra bekanyarodás esetét kivéve csak személygépkocsi és motorkerékpár hajthat rá.",
@@ -322,7 +322,7 @@
   {
     "sourceId": "HUTR-TRA-017",
     "category": "hutTraffic",
-    "question": "Irányonként kétsávos úton 12 tonnás tehergépkocsival befejezte az előzést. A külső sáv szabad. Hová soroljon?",
+    "question": "Irányonként kétsávos úton 12 tonnás tehergépkocsival előzött a belső sávban. A külső sáv szabad. Hová soroljon?",
     "options": [
       "A külső forgalmi sávba",
       "A belső sáv közepére",
@@ -446,7 +446,7 @@
     "options": [
       "A városi torlódást elkerülő út",
       "A szomszédos főútra vezető rövidítés",
-      "Az érintett utcában lévő cím felkeresése",
+      "Egy ottani cím felkeresése",
       "A tiltott úton át vezető hazautazás"
     ],
     "correct": 2,
@@ -467,7 +467,7 @@
       "Legfeljebb ekkora helyet hagyhatnak",
       "Ennyire kell a táblától megállniuk",
       "Ekkora út után kell sávot váltaniuk",
-      "Ennél közelebb nem követhetik egymást"
+      "Legalább ekkora rést kell hagyniuk"
     ],
     "correct": 3,
     "explanation": "A jelzett érték a megengedett legkisebb követési távolság. A körülmények miatt ennél nagyobb távolságra is szükség lehet.",
@@ -505,7 +505,7 @@
     "question": "Az Ön előtt haladó jármű már jelzi előzési szándékát. Mikor kezdheti meg a megelőzését?",
     "options": [
       "Ha azonnal hangjelzést ad",
-      "Ha ez az előzési szándék megszűnt",
+      "Ha erről a manőverről már lemondott",
       "Ha még nem lépte át a felezővonalat",
       "Ha nagyobb sebességkülönbséget tart"
     ],
@@ -522,11 +522,11 @@
   {
     "sourceId": "HUTR-TRA-027",
     "category": "hutTraffic",
-    "question": "Lakott területen kívül nagyméretű tehergépkocsiját előznék. Mivel köteles segíteni az előzés végrehajtását a KRESZ szerint?",
+    "question": "Lakott területen kívül nagyméretű tehergépkocsiját előznék. Milyen módon köteles segíteni a másik jármű elhaladását?",
     "options": [
       "Balra húzódással és gázelvétellel",
       "Sebességnöveléssel és jobbra jelzéssel",
-      "Jobbra húzódással, szükség szerint lassítva",
+      "Jobbra húzódva, ha kell, lassítva",
       "Megállással a forgalmi sáv közepén"
     ],
     "correct": 2,
@@ -704,7 +704,7 @@
     "category": "hutTraffic",
     "question": "Nappal, jó látási viszonyok között lakott területen kívül vezet tehergépkocsit. Melyik világítás használata megfelelő?",
     "options": [
-      "Helyzetjelző vagy hátsó ködlámpa",
+      "Nappali menetjelző vagy ködlámpa",
       "Távolsági vagy munkahelyi lámpa",
       "Helyzetjelző vagy ködfényszóró",
       "Nappali menetjelző vagy tompított"
@@ -804,7 +804,7 @@
     "category": "hutTraffic",
     "question": "A fénysorompó sötét, a pálya jól belátható. Mi előzze meg a vasúti átjáróra ráhajtást?",
     "options": [
-      "Megállás, majd a pálya ellenőrzése",
+      "Megállás, majd körültekintés",
       "Lassítás, majd hangjelzés adása",
       "Folyamatos áthaladás tompítottal",
       "Megállás, majd fehér jelzés kivárása"
@@ -825,7 +825,7 @@
     "question": "A fénysorompó fehéren villog, de az átjáró túloldalán áll a sor. Hol kell várakoznia?",
     "options": [
       "A vágányok között szabadon maradt részen",
-      "Az átjáró előtti megállásvonalnál",
+      "A vágányok előtti megállásvonalnál",
       "A nyitott sorompórúd alatt",
       "A sor végén, az utolsó vágányon"
     ],
@@ -867,7 +867,7 @@
       "Ha a belső hókotró kissé lemarad",
       "Ha elég széles az útpadka",
       "Ha a belső hókotró vezetője int",
-      "Amíg így haladnak, nem előzheti őket"
+      "Az ilyen haladás befejezése után"
     ],
     "correct": 3,
     "explanation": "Az összes azonos irányú sávban egymás mellett haladó, figyelmeztető jelzést használó hóeltakarító járművek megelőzése tilos.",
@@ -944,9 +944,9 @@
     "category": "hutTraffic",
     "question": "Tehergépkocsi vezetése előtt alkoholt fogyasztott, de vezetésre képesnek érzi magát. Melyik feltételnek kell még megfelelnie?",
     "options": [
-      "Legfeljebb 0,2 ezrelék véralkoholnak",
+      "Legfeljebb 0,2 ezrelék alkoholnak",
       "Legalább kétórás várakozási időnek",
-      "Legfeljebb 0,5 ezrelék véralkoholnak",
+      "Legfeljebb 0,5 ezrelék alkoholnak",
       "Szeszes italból származó alkohol hiányának"
     ],
     "correct": 3,
@@ -956,6 +956,406 @@
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
       "locator": "4. § (1) b)-c)",
       "fact": "A gépjárművezetőnek vezetésre képes állapotban kell lennie, és szervezetében nem lehet szeszesital-fogyasztásból származó alkohol.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-003",
+    "category": "hutDriving",
+    "question": "Ködben a sebesség megválasztásához melyik útszakaszt kell összevetni a belátható távolsággal?",
+    "options": [
+      "Fékpedál lenyomásától a megállásig",
+      "Veszély észlelésétől a fékezésig",
+      "Veszély észlelésétől a megállásig",
+      "Lassulás kezdetétől a megállásig"
+    ],
+    "correct": 2,
+    "explanation": "A KRESZ szerint a járműnek a belátott távolságon belül megállíthatónak kell lennie. Ezért a veszély észlelésétől a megállásig megtett utat kell számításba venni, beleértve a vezető reakcióideje alatt megtett utat is.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "26. § (4)",
+      "fact": "A 26. § (4) szerint a sebességet úgy kell megválasztani, hogy a jármű megállítható legyen a belátott távolságon belül és minden várható akadály előtt. Ennek alkalmazásakor az észleléstől a megállásig megtett távolság számít, nem csak annak fékezési szakasza.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-002",
+    "category": "hutDriving",
+    "question": "Éjszaka tehergépkocsit követ, szemből senki nem jön. Mi indokolhatja mégis a távolsági fényszóró lekapcsolását?",
+    "options": [
+      "A követett jármű dízelmotorja",
+      "A vezető elvakítása a tükrön át",
+      "A követett jármű nagyobb tömege",
+      "A két jármű azonos sebessége"
+    ],
+    "correct": 1,
+    "explanation": "A távolsági fényszóró a visszapillantó tükrön keresztül is elvakíthatja az elöl haladó vezetőt. Ilyen követési távolságból nem szabad használni.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "44. § (3) b)",
+      "fact": "A távolsági fényszóró tilos olyan követési távolságból, ahonnan a visszapillantó tükrön át elvakíthatja az elöl haladó vezetőt.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-003",
+    "category": "hutDriving",
+    "question": "A Scania kézikönyve téli útviszonyoknál tiltja a Hill Hold használatát. Melyik veszélyt nevezi meg indokként?",
+    "options": [
+      "A motor üresjárati túlpörgését",
+      "A sebességváltó visszakapcsolását",
+      "A blokkolt kerekekkel megcsúszást",
+      "A kormányrásegítés megszűnését"
+    ],
+    "correct": 2,
+    "explanation": "A gyártó a rögzített kerekekkel való megcsúszás veszélye miatt tiltja ennél a rendszernél a Hill Hold téli használatát. Az előírás a leírt Scania rendszerre vonatkozik.",
+    "source": {
+      "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
+      "title": "Scania driver manual extracts",
+      "locator": "Hill Hold: IMPORTANT",
+      "fact": "A Scania Hill Hold leírása téli útviszonyoknál a blokkolt kerekekkel történő megcsúszás veszélye miatt tiltja e rendszer használatát.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-004",
+    "category": "hutDriving",
+    "question": "Scania Hill Hold tartja a járművet, és minden pedált felenged. Mi történhet néhány másodperc után?",
+    "options": [
+      "A rögzítőfék önműködően behúz",
+      "A sebességváltó üresbe kapcsol",
+      "A motor automatikusan leáll",
+      "A fék old, a jármű elindulhat"
+    ],
+    "correct": 3,
+    "explanation": "A bemutatott Scania Hill Hold néhány másodperc után oldhat, ha a vezető teljesen felengedi a pedálokat. Ezért nem helyettesíti a rögzítőféket a vezetőhely elhagyásakor.",
+    "source": {
+      "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
+      "title": "Scania driver manual extracts",
+      "locator": "Hill Hold: WARNING",
+      "fact": "A leírt Scania Hill Hold minden pedál felengedésekor néhány másodperc után oldhat, és a jármű megindulhat; a vezetőhely elhagyása előtt rögzítőféket kell alkalmazni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-005",
+    "category": "hutDriving",
+    "question": "Scania AEB rendszerrel felszerelt tehergépkocsival kanyarba ér. Mi okozhat téves ütközési figyelmeztetést ebben a helyzetben?",
+    "options": [
+      "Az út menti jármű hibás besorolása",
+      "A kormányrásegítés megnövelt ereje",
+      "A sebességváltó magasabb fokozata",
+      "Az irányjelző gyorsabb villogása"
+    ],
+    "correct": 0,
+    "explanation": "A Scania leírása szerint kanyarban az AEB nehezen azonosíthatja az út vonalvezetését, és tévesen az út menti járműre figyelmeztethet. A rendszer a valódi veszélyt is késve észlelheti.",
+    "source": {
+      "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
+      "title": "Scania driver manual extracts",
+      "locator": "Automatic Emergency Braking: Different traffic conditions, Curves",
+      "fact": "A Scania AEB kanyarba be- és kihajtáskor nehezen azonosíthatja az út vonalát, ezért út menti járműre tévesen figyelmeztethet, és az úton lévőt elvétheti.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-006",
+    "category": "hutDriving",
+    "question": "Egy személygépkocsi közvetlenül a Scania elé vált sávot. Mikortól tudja az AEB azonosítani a járművet?",
+    "options": [
+      "Amint bekapcsolja az irányjelzőjét",
+      "Ha az érzékelési zónába kerül",
+      "Amint eléri a hátsó tengely vonalát",
+      "Ha már teljesen befejezte a gyorsítást"
+    ],
+    "correct": 1,
+    "explanation": "A sávot váltó járművet az AEB csak az azonosítási zónába érkezésétől ismerheti fel. A vezető nem számíthat arra, hogy a rendszer már az irányjelzésből felismeri a veszélyt.",
+    "source": {
+      "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
+      "title": "Scania driver manual extracts",
+      "locator": "Automatic Emergency Braking: Different traffic conditions, Lane change",
+      "fact": "A Scania AEB a közvetlenül elé sávot váltó járművet csak az azonosítási zónába érkezése után tudja felismerni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-007",
+    "category": "hutDriving",
+    "question": "A MAN útmutatója szerint laza talajhoz közeledik tehergépkocsival. Mikor kapcsolja be az előírt differenciálzárakat?",
+    "options": [
+      "Amikor a kerekek már kipörögnek",
+      "Miután a gépkocsi elakadt",
+      "Még a laza talajra hajtás előtt",
+      "A laza talajról kihajtás után"
+    ],
+    "correct": 2,
+    "explanation": "A MAN útmutatója a differenciálzárak bekapcsolását már a laza talaj elérése előtt írja elő. A megkezdett kipörgés kivárása elakadáshoz és hajtáskárosodáshoz vezethet.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Breakdown assistance, recovery, towing: TGL, TGM, TGS, TGX, 04/2026",
+      "locator": "62. oldal: differential locks on unsurfaced ground",
+      "fact": "A MAN a differenciálzárak és az osztómű bekapcsolását a laza talaj elérése előtt írja elő; a kipörgés és az elakadás hajtáskárosodással járhat.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-008",
+    "category": "hutDriving",
+    "question": "MAN tehergépkocsival szilárd útra ért, a keresztirányú differenciálzár bekapcsolva maradt. Miért válik nehezebbé a kormányzás?",
+    "options": [
+      "Mert nő a kormánymű áttétele",
+      "Mert csökken a fékrendszer nyomása",
+      "Mert kikapcsol a kormányrásegítés",
+      "Mert azonos a két kerék fordulata"
+    ],
+    "correct": 3,
+    "explanation": "A keresztirányú zár megszünteti a bal és jobb hátsó kerék közötti fordulatszám-kiegyenlítést. A MAN szerint szilárd talajra érve a zárakat ki kell kapcsolni.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Breakdown assistance, recovery, towing: TGL, TGM, TGS, TGX, 04/2026",
+      "locator": "62. oldal: activated differential locks on surfaced ground",
+      "fact": "A MAN szerint bekapcsolt keresztirányú differenciálzárnál nincs bal és jobb hátsó kerék közötti differenciálhatás; a kormányzás nehézzé válik. Szilárd talajon a zárakat ki kell kapcsolni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-009",
+    "category": "hutDriving",
+    "question": "MAN tehergépkocsin a retarder túlmelegedés miatt kikapcsolt. Milyen vezetési változtatást ír elő a gyártó?",
+    "options": [
+      "Lassítás és alacsonyabb fokozat",
+      "Lassítás és magasabb fokozat",
+      "Gyorsítás és alacsonyabb fokozat",
+      "Gyorsítás és magasabb fokozat"
+    ],
+    "correct": 0,
+    "explanation": "A MAN lassítást és visszakapcsolást ír elő. A további haladás csökkentett sebességgel, de magasabb motorfordulattal történjen; a túlmelegedett retarder automatikusan kikapcsol.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Breakdown assistance, recovery, towing: TGL, TGM, TGS, TGX, 04/2026",
+      "locator": "Retarder temperature too high üzenet: jelentés és teendő",
+      "fact": "A MAN retarderének túl magas olajhőmérséklete automatikus kikapcsolást okoz. Előírt teendő: sebességcsökkentés, visszakapcsolás, további haladás kisebb sebességgel, magasabb motorfordulaton.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-010",
+    "category": "hutDriving",
+    "question": "Sík úton indokolatlanul sokat használja a lassítóféket, majd visszagyorsít. Miért növelheti ez az üzemanyag-fogyasztást?",
+    "options": [
+      "Mert a motor több levegőt sűrít",
+      "Mert a mozgási energia hővé alakul",
+      "Mert a fék növeli az áttételt",
+      "Mert a gördülési sugár csökken"
+    ],
+    "correct": 1,
+    "explanation": "Fékezéskor a jármű mozgási energiája hővé alakul. Ha a vezető később újra gyorsít, a korábban elveszített mozgási energiát ismét pótolnia kell.",
+    "source": {
+      "url": "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2019/feb/how-to-exit-a-motorway-in-a-fuel-efficient-way.html",
+      "title": "Volvo Trucks: How to exit a motorway in a fuel-efficient way",
+      "locator": "Coasting is key előtti bekezdés",
+      "fact": "A Volvo vezetési útmutatója szerint a lassítófék a mozgási energiát hővé alakítja, így a felesleges fékezés elveszíti a jármű lendületét.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-011",
+    "category": "hutDriving",
+    "question": "Gazdaságosan választana fokozatot a tehergépkocsi sebességváltóján. Melyik motorüzemi szempontot kell a menetállapothoz igazítania?",
+    "options": [
+      "A lehető legmagasabb fordulatszámot",
+      "A fokozatváltások azonos időközét",
+      "A fordulatszámot és nyomatékot",
+      "A gázpedál állandó véghelyzetét"
+    ],
+    "correct": 2,
+    "explanation": "A gazdaságos fokozat az adott helyzethez megfelelő motorfordulatot és nyomatékot biztosítja. Nem a legnagyobb fordulatszám állandó fenntartása a cél.",
+    "source": {
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/insights/articles/2022/sep/how-data-and-wireless-technology-are-preventing-trucks-from-breaking-down/How%20technology%20contribute%20to%20efficient%20driving-White%20paper.pdf",
+      "title": "Volvo Trucks: How technology can contribute to efficient driving",
+      "locator": "4. oldal: Engine and gear utilisation",
+      "fact": "A Volvo szerint az adott menetállapothoz megfelelő fokozat, motorfordulat és nyomaték megválasztása csökkenti az üzemanyag-fogyasztást.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-012",
+    "category": "hutDriving",
+    "question": "Sík, szabad úton azonos átlagsebességet tartana. Melyik sebességprofil kedvezőbb az üzemanyag-fogyasztás szempontjából a Volvo útmutatója szerint?",
+    "options": [
+      "Rövid gyorsítások, gyakori fékezések",
+      "Váltakozó lassú és gyors szakaszok",
+      "Gyorsítás a határig, majd fékezés",
+      "Kis ingadozású egyenletes haladás"
+    ],
+    "correct": 3,
+    "explanation": "A Volvo útmutatója a sebességhatáron belüli, lehetőleg kis ingadozású sebességet ajánlja. A szükségtelen gyorsítások és fékezések több energiát igényelnek.",
+    "source": {
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/insights/articles/2022/sep/how-data-and-wireless-technology-are-preventing-trucks-from-breaking-down/How%20technology%20contribute%20to%20efficient%20driving-White%20paper.pdf",
+      "title": "Volvo Trucks: How technology can contribute to efficient driving",
+      "locator": "4. oldal: Speed adaptation",
+      "fact": "A Volvo a sebességhatárok betartása mellett a lehető legkisebb sebességingadozású haladást ajánlja.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-013",
+    "category": "hutDriving",
+    "question": "Esőben a gumiabroncs és az úttest közé folytonos vízréteg kerül. Milyen jelenség alakul ki ilyenkor?",
+    "options": [
+      "Vízenfutás, a tapadás elvesztésével",
+      "Gördülés, nagyobb tapadóerővel",
+      "Oldalkúszás, száraz érintkezéssel",
+      "Blokkolás, változatlan útkapcsolattal"
+    ],
+    "correct": 0,
+    "explanation": "Vízenfutáskor a vízréteg elválasztja az abroncsot az úttesttől. Ez más jelenség, mint amikor fékezés miatt áll meg a kerék forgása.",
+    "source": {
+      "url": "https://www.michelin.co.uk/auto/advice/driving-tips/aquaplaning",
+      "title": "MICHELIN: What is Aquaplaning and how to avoid it?",
+      "locator": "What is aquaplaning or hydroplaning?",
+      "fact": "A Michelin a vízenfutást az abroncs és az út vízréteg okozta elválásaként határozza meg. Kizárólag ezt az általános jelenséget használja a kérdés, személyautós manővert vagy határértéket nem.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-014",
+    "category": "hutDriving",
+    "question": "Az úton több állóvíz jelenik meg, a jármű sebessége változatlan. Hogyan változik a vízenfutás kockázata?",
+    "options": [
+      "Csökken a víz nagyobb tömege miatt",
+      "Nő a vastagabb vízréteg miatt",
+      "Csökken az abroncs hűlése miatt",
+      "Csak a levegő hőmérsékletétől függ"
+    ],
+    "correct": 1,
+    "explanation": "A vízenfutás esélyét a több víz önmagában is növeli; nem csak a sebesség növelése számít. A sebességet ezért a megváltozott útviszonyokhoz kell igazítani.",
+    "source": {
+      "url": "https://www.michelin.co.uk/auto/advice/driving-tips/aquaplaning",
+      "title": "MICHELIN: What is Aquaplaning and how to avoid it?",
+      "locator": "What is aquaplaning or hydroplaning?; Adapt your speed",
+      "fact": "A Michelin szerint a vízenfutás a sebesség vagy az úton lévő vízmennyiség növekedésével alakulhat ki. A kérdés általános fizikai összefüggést tesztel, nem személyautóra vonatkozó sebességhatárt.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-015",
+    "category": "hutDriving",
+    "question": "Jobbra kanyarodás előtt piros lámpánál vár. Miért kell induláskor újra ellenőriznie a tehergépkocsi jobb oldalát?",
+    "options": [
+      "Mert a tükrök várakozáskor elállítódnak",
+      "Mert álló helyzetben kisebb a holttér",
+      "Mert közben kerékpáros érhet mellé",
+      "Mert zöldnél megfordul az elsőbbség"
+    ],
+    "correct": 2,
+    "explanation": "A tehergépkocsi állása alatt is változik a környezete: kerékpáros érkezhet a nehezen belátható jobb oldalra. A korábbi megfigyelés ezért nem bizonyítja, hogy induláskor is szabad a terület.",
+    "source": {
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2011/may/news-101582.html",
+      "title": "Volvo Trucks tackles right-turn accident scenarios",
+      "locator": "Malte Ahrholdt: environment changes at a red light",
+      "fact": "A Volvo magyarázata szerint piros lámpánál állás közben is változik a környezet; a kerékpárosok gyorsan felzárkózhatnak a tehergépkocsi mellett.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-016",
+    "category": "hutDriving",
+    "question": "A tehergépkocsi menetstabilizáló rendszere menet közben rendszeresen beavatkozik. Mire utalhat ez a vezetés szempontjából?",
+    "options": [
+      "Az üzemi fék szokásos felmelegedésére",
+      "A kormányrásegítés jó hatásfokára",
+      "A sebességtartó kívánt működésére",
+      "Stabilitásvesztés kockázatára"
+    ],
+    "correct": 3,
+    "explanation": "A Volvo szerint a menetstabilizáló gyakori működése a stabilitás elvesztésének ismétlődő kockázatát jelezheti. A beavatkozást nem szabad a gazdaságos vagy kívánatos haladás jelének tekinteni.",
+    "source": {
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/insights/articles/2022/sep/how-data-and-wireless-technology-are-preventing-trucks-from-breaking-down/How%20technology%20contribute%20to%20efficient%20driving-White%20paper.pdf",
+      "title": "Volvo Trucks: How technology can contribute to efficient driving",
+      "locator": "3. oldal: Frequent use of ESC",
+      "fact": "A Volvo a menetstabilizáló ismétlődő beavatkozását a jármű feletti uralom elvesztésének visszatérő kockázatával kapcsolja össze; például síkos burkolat vagy egyenlőtlen terhelés lehet az ok.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-017",
+    "category": "hutDriving",
+    "question": "A kanyarban a táblázott sebességhatár alatt haladó tehergépkocsi felborul. Melyik sebességválasztási hiba magyarázhatja ezt?",
+    "options": [
+      "Az adott helyzethez túl gyors haladás",
+      "A névleges határnál lassabb haladás",
+      "A szabályos határhoz igazított mérőóra",
+      "A lakott területi határ előzetes ismerete"
+    ],
+    "correct": 0,
+    "explanation": "A megengedett legnagyobb sebesség alatti haladás is lehet túl gyors az adott helyzetben. A Volvo baleseti összefoglalója ezt a felborulások egyik gyakori okaként írja le.",
+    "source": {
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/news-stories/insights/articles/2023/aug/whitepaper-guide/how-to-reduce-the-risk-of-common-truck-accidents-wp-eng.pdf",
+      "title": "Volvo Trucks: How to reduce the risk of common truck accidents, 2023",
+      "locator": "5. oldal: Vehicle rollovers, Common causes",
+      "fact": "A Volvo szerint a felborulások gyakori oka az adott helyzethez túl nagy sebesség, ami a táblázott sebességhatár átlépése nélkül is előfordulhat.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-018",
+    "category": "hutDriving",
+    "question": "A Volvo Driver Alert Support a vezető figyelmét értékeli. Melyik viselkedésből következtethet álmosságra a leírás szerint?",
+    "options": [
+      "A rendszeres fokozatváltásokból",
+      "A sávjelzések gyakori keresztezéséből",
+      "A rögzítőfék ismételt oldásából",
+      "A kormánykerék változatlan állásából"
+    ],
+    "correct": 1,
+    "explanation": "A leírt rendszer a kormányzási viselkedést figyeli; a sávjelzések gyakori átlépése figyelmetlenségre vagy álmosságra utalhat. Ilyenkor figyelmeztetést ad és pihenést javasol.",
+    "source": {
+      "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/news-stories/insights/articles/2023/aug/whitepaper-guide/how-to-reduce-the-risk-of-common-truck-accidents-wp-eng.pdf",
+      "title": "Volvo Trucks: How to reduce the risk of common truck accidents, 2023",
+      "locator": "4. oldal: Driver Alert Support",
+      "fact": "A Volvo Driver Alert Support kormányzási viselkedést figyel. Az ismételt sávjelzés-átlépést az álmosság vagy figyelmetlenség jeleként értékelheti, figyelmeztetést és pihenési javaslatot adva.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-019",
+    "category": "hutDriving",
+    "question": "Az elöl haladó tehergépkocsi hirtelen fékezhet. Melyik helyzetre kell elegendőnek lennie a tartott követési távolságnak?",
+    "options": [
+      "A fékezés megkezdéséig való felzárkózásra",
+      "A bal oldali sávba való áthúzódásra",
+      "A jármű mögötti teljes megállásra",
+      "A vezető hangjelzéssel figyelmeztetésére"
+    ],
+    "correct": 2,
+    "explanation": "A követési távolságnak akkor is elegendőnek kell lennie a megálláshoz, ha az elöl haladó hirtelen fékez. Nem elég, ha csak a fékezés megkezdésére marad hely.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "27. § (1)",
+      "fact": "A követési távolságnak elegendőnek kell lennie az elöl haladó mögötti megállásra annak hirtelen fékezésekor is.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-DRV-020",
+    "category": "hutDriving",
+    "question": "Hátramenethez irányító személy segítségét veszi igénybe. Melyik elhelyezkedés felel meg a KRESZ követelményének a manőver alatt?",
+    "options": [
+      "A célhelyet látja, kapcsolat nincs",
+      "Elölre rálát, a vezetővel beszélhet",
+      "Hátrafelé rálát, kapcsolat nincs",
+      "Hátrafelé rálát, kapcsolatot tart"
+    ],
+    "correct": 3,
+    "explanation": "Az irányító személynek folyamatosan látnia kell a jármű mögötti területet, és kapcsolatban kell lennie a vezetővel. A célhely puszta megfigyelése vagy a tolatásjelző hangjára hagyatkozás ezt nem teljesíti.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "33. § (3)",
+      "fact": "A hátramenetet segítő irányítónak folyamatosan látnia kell a jármű mögötti területet és kapcsolatban kell lennie a vezetővel.",
       "readDate": "2026-11-28"
     }
   }

@@ -23,7 +23,7 @@ The source rows and generated `fact-map.json` record the exact locator, tested f
 
 - 1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól: https://njt.jog.gov.hu/jogszabaly/1975-1-20-24, read 2026-11-28. 63 draft items.
 - Scania driver manual extracts: https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html, read 2026-11-28. 8 draft items.
-- MAN Breakdown assistance, recovery, towing: TGL, TGM, TGS, TGX, 04/2026: https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3, read 2026-11-28. 33 draft items.
+- MAN Breakdown assistance, recovery, towing: TGL, TGM, TGS, TGX, 04/2026: https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3, read 2026-11-28. 34 draft items.
 - Volvo Trucks: How to exit a motorway in a fuel-efficient way: https://www.volvotrucks.com/en-en/news-stories/insights/articles/2019/feb/how-to-exit-a-motorway-in-a-fuel-efficient-way.html, read 2026-11-28. 1 draft items.
 - Volvo Trucks: How technology can contribute to efficient driving: https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/insights/articles/2022/sep/how-data-and-wireless-technology-are-preventing-trucks-from-breaking-down/How%20technology%20contribute%20to%20efficient%20driving-White%20paper.pdf, read 2026-11-28. 2 draft items.
 - MICHELIN: What is Aquaplaning and how to avoid it?: https://www.michelin.co.uk/auto/advice/driving-tips/aquaplaning, read 2026-11-28. 2 draft items.
@@ -32,7 +32,7 @@ The source rows and generated `fact-map.json` record the exact locator, tested f
 - 6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről: https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E, read 2026-11-28. 20 draft items.
 - Cummins: How do diesel engines work? Updated July 2026: https://www.cummins.com/en-na/news/how-do-diesel-engines-work, read 2026-11-28. 5 draft items.
 - Cummins: How a Turbocharger Works: https://www.cummins.com/en-na/components/turbochargers/how-a-turbocharger-works, read 2026-11-28. 2 draft items.
-- Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026: https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000, read 2026-11-28. 9 draft items.
+- Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026: https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000, read 2026-11-28. 8 draft items.
 - ZF Aftermarket: Clutch Systems for trucks, trailers and buses: https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/, read 2026-11-28. 5 draft items.
 - ZF: Electrically Powered Hydraulic Steering Pump: https://www.zf.com/products/en/cv/products_76436.html?pageLink=contact_divider658792, read 2026-11-28. 1 draft items.
 - ZF: Trailer Anti-Lock Braking System: https://www.zf.com/products/en/cv/products_64708.html?pageLink=details_divider658792, read 2026-11-28. 2 draft items.

@@ -45,7 +45,7 @@
     "question": "Az \"ÁLLJ! Elsőbbségadás kötelező\" táblánál megállásvonal is van. Hol kell először megállnia a tehergépkocsival?",
     "options": [
       "A jelzőtábla mellett",
-      "A keresztező út közepén",
+      "A keresztező úttest széle előtt",
       "A keresztvonal előtt",
       "A beláthatóság határán"
     ],
@@ -82,12 +82,12 @@
   {
     "sourceId": "HUTR-TRA-005",
     "category": "hutTraffic",
-    "question": "A forgalomirányító rendőr megállást jelez, miközben a lámpa zöld. Melyik jelzésnek kell engedelmeskednie?",
+    "question": "A rendőr megállást jelez, miközben a lámpa zöld. Melyik szabály szerint kell eljárnia?",
     "options": [
-      "A rendőr karjelzésének",
-      "A működő fényjelzőnek",
-      "A főútvonal jelzésének",
-      "A besorolást jelző táblának"
+      "A karjelzés irányadó a lámpától függetlenül",
+      "A fényjelzés irányadó, amíg a lámpa működik",
+      "Az utolsóként megváltozott jelzés irányadó",
+      "A karjelzés csak sípjelzéssel együtt irányadó"
     ],
     "correct": 0,
     "explanation": "A rendőri jelzés elsőbbséget élvez. A többi jelzés és forgalmi szabály annyiban irányadó, amennyiben nem ellentétes a rendőr jelzésével.",
@@ -107,7 +107,7 @@
       "A tehergépkocsi vezetője",
       "A villamos vezetője",
       "A kereszteződéshez közelebb érő",
-      "A nagyobb sebességgel érkező"
+      "A nagyobb forgalmú útról érkező"
     ],
     "correct": 1,
     "explanation": "Egyenrangú útkereszteződésben a balról érkező villamosnak is elsőbbséget kell adni. A jobbkézszabály önmagában itt nem ad elsőbbséget a tehergépkocsinak.",
@@ -165,7 +165,7 @@
     "question": "Egyenrangú burkolt utak kereszteződésében két szemből érkező személygépkocsi közül egyik balra, másik jobbra kanyarodik. Kié az elsőbbség?",
     "options": [
       "A jobbra kanyarodóé",
-      "A nagyobb megengedett tömegűé",
+      "A kereszteződéshez előbb érkezőé",
       "A balra kanyarodóé",
       "A korábban irányjelzést adóé"
     ],
@@ -182,11 +182,11 @@
   {
     "sourceId": "HUTR-TRA-010",
     "category": "hutTraffic",
-    "question": "Sávváltást jelez, de a célként választott sávban személygépkocsi halad. Melyik járműnek van elsőbbsége?",
+    "question": "Balra sávváltást jelez, de a bal oldali sávban személygépkocsi halad. Melyik járműnek van elsőbbsége?",
     "options": [
       "Az előbb irányjelzést adónak",
       "A saját sávjában továbbhaladónak",
-      "A nagyobb méretű járműnek",
+      "A jobbról érkező járműnek",
       "A sávhatárhoz közelebb haladónak"
     ],
     "correct": 1,
@@ -302,7 +302,7 @@
   {
     "sourceId": "HUTR-TRA-016",
     "category": "hutTraffic",
-    "question": "Irányonként négy felfestett sávos úton meddig sorolhat balra tehergépkocsival előzéskor, külön tilalom hiányában?",
+    "question": "Irányonként négy felfestett sávos úton melyik a tehergépkocsival használható legbelső sáv, a balra bekanyarodástól eltekintve?",
     "options": [
       "Jobbról az első sávig",
       "Jobbról a harmadik sávig",
@@ -310,7 +310,7 @@
       "Jobbról a második sávig"
     ],
     "correct": 3,
-    "explanation": "Előzés céljából tehergépkocsival a jobbról második sáv használható. A harmadik és további belső sávokra a balra bekanyarodás esetét kivéve csak személygépkocsi és motorkerékpár hajthat rá.",
+    "explanation": "A jobbról második sávot tehergépkocsi is használhatja a párhuzamos közlekedés szabályai szerint, például előzéskor. A harmadik és további belső sávokra a balra bekanyarodás esetét kivéve csak személygépkocsi és motorkerékpár hajthat rá.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
@@ -346,7 +346,7 @@
     "options": [
       "Az egyesüléshez előbb érkezőt",
       "A terelővonal átlépése nélkül haladót",
-      "A hosszabb karosszériájú járművet",
+      "A cipzárelv szerint sorra kerülőt",
       "A jobb irányjelzést előbb használót"
     ],
     "correct": 1,
@@ -402,15 +402,15 @@
   {
     "sourceId": "HUTR-TRA-021",
     "category": "hutTraffic",
-    "question": "A \"Magasságkorlátozás\" táblán 3,8 méter szerepel. A tehergépkocsi melyik magasságát kell figyelembe vennie?",
+    "question": "A \"Magasságkorlátozás\" táblán 3,8 méter szerepel. A légrugós tehergépkocsi melyik magasságát kell figyelembe vennie?",
     "options": [
-      "A rakománnyal együtt mért magasságát",
+      "Rakománnyal együtt, menethelyzetben mértet",
       "Az üres jármű engedélyezett magasságát",
       "A vezetőfülke tetejének magasságát",
-      "A rakfelület padlójának magasságát"
+      "Rakodáshoz leengedett alváznál mértet"
     ],
     "correct": 0,
-    "explanation": "A magasságkorlátozás a rakománnyal együtt értett járműmagasságra vonatkozik. A fülke magassága nem elegendő, ha a rakomány annál magasabbra ér.",
+    "explanation": "A korlátozás a rakománnyal együtt, közlekedési helyzetben értett járműmagasságra vonatkozik. A rakodáshoz leengedett alváz mellett mért kisebb magasság nem a menet közbeni méret.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
@@ -527,7 +527,7 @@
       "Balra húzódással és gázelvétellel",
       "Sebességnöveléssel és jobbra jelzéssel",
       "Jobbra húzódva, ha kell, lassítva",
-      "Megállással a forgalmi sáv közepén"
+      "Változatlan nyomvonalon, egyenletes tempóval"
     ],
     "correct": 2,
     "explanation": "A nagyméretű jármű vezetője lakott területen kívül az úttest szélére húzódással, szükség szerint lassítással segíti az előzést. Sebességnöveléssel akadályozni tilos.",
@@ -727,7 +727,7 @@
       "Ha a látási viszonyok indokolják",
       "Ha a közvilágítás nincs bekapcsolva",
       "Ha lakott területen kívül halad",
-      "Ha tehergépkocsik követik egymást"
+      "Ha az úttest nedves, bár a látás jó"
     ],
     "correct": 0,
     "explanation": "A ködlámpák használatát a látási viszonyoknak kell indokolniuk. A lakott területen kívüli haladás vagy a közvilágítás hiánya önmagában nem ez a feltétel.",
@@ -847,7 +847,7 @@
       "Sebességnöveléssel a következő lehajtóig",
       "Fékezéssel a forgalmi sáv közepén",
       "Félrehúzódással, szükség szerint megállva",
-      "A követési távolság változatlan tartásával"
+      "Vészvillogóval jelezve, azonos nyomvonalon"
     ],
     "correct": 2,
     "explanation": "A fény- és hangjelzést együttesen használó mentőnek minden helyzetben elsőbbséget kell adni. Az akadálytalan továbbhaladást félrehúzódással, szükség esetén megállással kell lehetővé tenni.",
@@ -982,11 +982,11 @@
   {
     "sourceId": "HUTR-DRV-002",
     "category": "hutDriving",
-    "question": "Éjszaka tehergépkocsit követ, szemből senki nem jön. Mi indokolhatja mégis a távolsági fényszóró lekapcsolását?",
+    "question": "Éjszaka tehergépkocsit követ. Melyik körülmény miatt tiltja a KRESZ a távolsági fényszóró használatát?",
     "options": [
       "Az elöl haladó hátsó lámpáinak láthatósága",
       "A vezető elvakítása a visszapillantó tükrén át",
-      "Az út szélén álló fényvisszaverő oszlopok",
+      "Az elöl haladó féklámpáinak felvillanása",
       "Az elöl haladó tompított fényszórójának használata"
     ],
     "correct": 1,
@@ -1004,10 +1004,10 @@
     "category": "hutDriving",
     "question": "A Scania kézikönyve téli útviszonyoknál tiltja a Hill Hold használatát. Melyik veszélyt nevezi meg indokként?",
     "options": [
-      "A motor üresjárati túlpörgését",
-      "A sebességváltó visszakapcsolását",
-      "A blokkolt kerekekkel megcsúszást",
-      "A kormányrásegítés megszűnését"
+      "Visszagurulást túl korai fékoldáskor",
+      "Kipörgést túl nagy indítónyomatéknál",
+      "Megcsúszást blokkolt kerekekkel",
+      "Oldalra rántást eltérő féknyomásoktól"
     ],
     "correct": 2,
     "explanation": "A gyártó a rögzített kerekekkel való megcsúszás veszélye miatt tiltja ennél a rendszernél a Hill Hold téli használatát. Az előírás a leírt Scania rendszerre vonatkozik.",
@@ -1087,7 +1087,7 @@
       "Amikor a kerekek már kipörögnek",
       "Miután a gépkocsi elakadt",
       "Még a laza talajra hajtás előtt",
-      "A laza talajról kihajtás után"
+      "A laza szakasz első emelkedőjén"
     ],
     "correct": 2,
     "explanation": "A MAN útmutatója a differenciálzárak bekapcsolását már a laza talaj elérése előtt írja elő. A megkezdett kipörgés kivárása elakadáshoz és hajtáskárosodáshoz vezethet.",
@@ -1105,7 +1105,7 @@
     "question": "MAN tehergépkocsival szilárd útra ért, a keresztirányú differenciálzár bekapcsolva maradt. Miért válik nehezebbé a kormányzás?",
     "options": [
       "Mert nő a kormánymű áttétele",
-      "Mert csökken a fékrendszer nyomása",
+      "Mert az első és hátsó tengely fordulata azonos",
       "Mert kikapcsol a kormányrásegítés",
       "Mert azonos a két kerék fordulata"
     ],
@@ -1142,12 +1142,12 @@
   {
     "sourceId": "HUTR-DRV-010",
     "category": "hutDriving",
-    "question": "Sík úton indokolatlanul sokat használja a lassítóféket, majd visszagyorsít. Miért növelheti ez az üzemanyag-fogyasztást?",
+    "question": "Mivé alakul a mozgási energia a Volvo útmutatójában leírt hagyományos lassítófék használatakor?",
     "options": [
-      "Mert a motor több levegőt sűrít",
-      "Mert a mozgási energia hővé alakul",
-      "Mert a fék növeli az áttételt",
-      "Mert a gördülési sugár csökken"
+      "Akkumulátorban villamos energiává",
+      "A fékező rendszerben hővé",
+      "Nyomástárolóban hidraulikus energiává",
+      "Lendkerékben forgási energiává"
     ],
     "correct": 1,
     "explanation": "Fékezéskor a jármű mozgási energiája hővé alakul. Ha a vezető később újra gyorsít, a korábban elveszített mozgási energiát ismét pótolnia kell.",
@@ -1182,15 +1182,15 @@
   {
     "sourceId": "HUTR-DRV-012",
     "category": "hutDriving",
-    "question": "Sík, szabad úton azonos átlagsebességet tartana. Melyik sebességprofil kedvezőbb az üzemanyag-fogyasztás szempontjából a Volvo útmutatója szerint?",
+    "question": "A Volvo gazdaságos vezetési útmutatója szerint melyik érték lehető legkisebb ingadozására kell törekedni haladás közben?",
     "options": [
-      "Rövid gyorsítások, gyakori fékezések",
-      "Váltakozó lassú és gyors szakaszok",
-      "Gyorsítás a határig, majd fékezés",
-      "Kis ingadozású egyenletes haladás"
+      "Gázpedál állása",
+      "Motor nyomatéka",
+      "Pillanatnyi tüzelőanyag-adag",
+      "Jármű sebessége"
     ],
     "correct": 3,
-    "explanation": "A Volvo útmutatója a sebességhatáron belüli, lehetőleg kis ingadozású sebességet ajánlja. A szükségtelen gyorsítások és fékezések több energiát igényelnek.",
+    "explanation": "A Volvo a sebességhatárok betartása mellett a lehető legkisebb menetsebesség-ingadozást ajánlja. Ez nem a gázpedál vagy a befecskendezési mennyiség állandó értéken tartását jelenti.",
     "source": {
       "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/insights/articles/2022/sep/how-data-and-wireless-technology-are-preventing-trucks-from-breaking-down/How%20technology%20contribute%20to%20efficient%20driving-White%20paper.pdf",
       "title": "Volvo Trucks: How technology can contribute to efficient driving",
@@ -1306,7 +1306,7 @@
     "options": [
       "A rendszeres fokozatváltásokból",
       "A sávjelzések gyakori keresztezéséből",
-      "A rögzítőfék ismételt oldásából",
+      "A gázpedál gyakori felengedéséből",
       "A kormánykerék változatlan állásából"
     ],
     "correct": 1,

@@ -29,3 +29,7 @@ practice product. Owner names identify the assessment; no owner logos are used.
 
 - IIBC, Test Results, https://www.iibc-global.org/english/toeic/test/lr/guide05.html, fetched 2026-11-29. No universal pass/fail standard; official section scores use equating rather than a raw percentage. Correct responses determine the result and wrong responses have no penalty. This practice bank reports raw counts and percent correct instead.
 - ETS, Score User Guide, https://www.ets.org/content/dam/ets-org/fr/pdfs/toeic/toeic-listening-reading-score-user-guide.pdf, fetched 2026-11-29, printed pages 8-9. Confirms the absence of a universal passing grade and the distinction between raw answers and the official equated scale. No score conversion is copied or invented.
+
+## Passage distribution
+
+- ETS, TOEIC Program Compendium of Studies, Volume III, https://www.in.ets.org/content/dam/ets-india/pdfs/toeic/research-compendium.pdf, fetched 2026-11-29, PDF page 35 (printed 3.6), Table 2 updated-version column. Confirms ten single passages with two to four questions each, two double-document sets and three triple-document sets with five questions per set. This design evidence is read alongside the current IIBC format page. Only research and blueprint sections were consulted; no sample questions were used.

@@ -1,18 +1,23 @@
 {
-  "commit": "bb63f7ef1ba711c84eb7d47b4e7970f39d0038a6",
-  "tree": "8c451a83bb3ca48792447abaf19f0f1b85c9e8d4",
+  "commit": "a5c535862e6267e8fc745c352ef84852f4b7048f",
+  "tree": "d0ebe4fb1673647c586abe78dd9a60b40bf7eabf",
   "exams": [
     {
-      "id": "fdnyf03",
-      "engine": "v1",
-      "lang": "en",
-      "pools": {
-        "f03Assembly": 56,
-        "f03Theatres": 40,
-        "f03Temporary": 44,
-        "f03Protection": 60
+      "id": "toeicread",
+      "engine": "v2",
+      "plan": {
+        "1": {
+          "read": {
+            "1": 100
+          }
+        },
+        "2": {
+          "read": {
+            "1": 100
+          }
+        }
       }
     }
   ],
-  "captureOnly": false
+  "captureOnly": true
 }

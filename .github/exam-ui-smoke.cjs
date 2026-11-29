@@ -102,14 +102,40 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
   await page.waitForFunction(selector=>{const image=document.querySelector(selector);return image&&image.complete&&image.naturalWidth>0},resultImageSelector,{timeout:60000});
   await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'raw-zero-results.png')});
   await page.goto(base+exam.slug+'/dashboard',{waitUntil:'load',timeout:180000});
-  await page.getByText('1/8',{exact:true}).waitFor({timeout:60000});
-  await page.reload({waitUntil:'load'});await page.getByText('1/8',{exact:true}).waitFor({timeout:60000});
-  await page.getByText('Completed',{exact:true}).first().waitFor();
+  const zeroProgress=exam.passPct===null?'1/8':'0/8';
+  await page.getByText(zeroProgress,{exact:true}).waitFor({timeout:60000});
+  await page.reload({waitUntil:'load'});await page.getByText(zeroProgress,{exact:true}).waitFor({timeout:60000});
+  await page.locator('#test-1').getByText(exam.passPct===null?'Completed':'Retake it',{exact:true}).waitFor();
+  const zeroAttempt=await page.evaluate(id=>JSON.parse(localStorage.getItem('driving-test-storage')).state.testAttempts.find(a=>a.testNumber===id),exam.idBase+1);
+  if(!zeroAttempt||zeroAttempt.attemptCount!==1||zeroAttempt.firstScore!==0||zeroAttempt.bestScore!==0)throw Error('Zero-score attempt not persisted '+JSON.stringify(zeroAttempt));
   await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'raw-zero-dashboard-reloaded.png')});
+  let passingAttempt=null;const passedAnswers=[];
+  if(exam.passPct!==null){
+   await page.goto(base+exam.slug+'/test/1',{waitUntil:'load',timeout:180000});
+   for(let n=1;n<=exam.questionsPerTest;n++){
+    await page.getByText(`Question ${n} of ${exam.questionsPerTest}`,{exact:true}).waitFor({timeout:60000});
+    const stem=await page.getByRole('heading',{level:2}).first().innerText();const q=bank.find(q=>q.question===stem);
+    if(!q)throw Error('Unrecognized retake stem '+stem);
+    const option=q['option'+q.correctAnswer];const choices=page.getByRole('group').getByRole('button');const labels=await choices.allTextContents();
+    const index=labels.findIndex(t=>t.replace(/^[A-D]\)\s*/,'').trim()===option);if(index<0)throw Error('Correct-option text absent '+q.questionId);
+    await choices.nth(index).click();passedAnswers.push(q.questionId);
+   }
+   await page.waitForURL('**/test/1/results',{timeout:180000});
+   await page.locator('[data-achievement]').waitFor({timeout:60000});
+   const passedText=await page.locator('body').innerText();if(!/50\s*(?:out of|\/|of)\s*50/.test(passedText))throw Error('Expected50of50 on retake');
+   await page.waitForFunction(()=>{const i=document.querySelector('[data-achievement] img');return i&&i.complete&&i.naturalWidth>0},null,{timeout:60000});
+   await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'passing-results.png')});
+   await page.goto(base+exam.slug+'/dashboard',{waitUntil:'load',timeout:180000});await page.getByText('1/8',{exact:true}).waitFor({timeout:60000});
+   await page.reload({waitUntil:'load'});await page.getByText('1/8',{exact:true}).waitFor({timeout:60000});
+   await page.locator('#test-1').getByText('Mastered!',{exact:true}).waitFor();
+   passingAttempt=await page.evaluate(id=>JSON.parse(localStorage.getItem('driving-test-storage')).state.testAttempts.find(a=>a.testNumber===id),exam.idBase+1);
+   if(!passingAttempt||passingAttempt.attemptCount!==2||passingAttempt.firstScore!==0||passingAttempt.bestScore!==50)throw Error('Retake history not persisted '+JSON.stringify(passingAttempt));
+   await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'passing-dashboard-reloaded.png')});
+  }
   const share=await fetch(base+`/api/og/score-card?score=0&total=50&state=${exam.stateCode}&testId=${exam.idBase+1}`);const image=Buffer.from(await share.arrayBuffer());
   if(share.status!==200||image.subarray(1,4).toString()!=='PNG')throw Error('Raw share card did not render');
   fs.writeFileSync(path.join(out,'raw-zero-share-card.png'),image);
-  fs.writeFileSync(path.join(out,'raw-score-flow.json'),JSON.stringify({candidate:request.commit,answered,score:0,total:50,progressAfterReload:'1/8',resultText,errors:rawErrors},null,2));
+  fs.writeFileSync(path.join(out,'raw-score-flow.json'),JSON.stringify({candidate:request.commit,answered,score:0,total:50,zeroProgressAfterReload:zeroProgress,zeroAttempt,passedAnswers,passingAttempt,finalProgressAfterReload:'1/8',resultText,errors:rawErrors},null,2));
   await ctx.close();
  }
  // Confirm the committed landing assets resolve as real PNG files.

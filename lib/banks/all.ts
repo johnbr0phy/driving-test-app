@@ -20,6 +20,7 @@ import "./foodmgr";
 import "./forklift";
 import "./ham";
 import "./hamextra";
+import "./fdnys12";
 import "./htl";
 import "./hunter";
 import "./insurance";

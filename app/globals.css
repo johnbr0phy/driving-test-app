@@ -15803,3 +15803,30 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 69 7% 65%;
     --brand-darker: 69 9% 78%;
   }
+
+/* FDNY S-12: slate indigo, distinct from nearby themes. */
+[data-theme="fdnys12"] {
+  --brand: 249 10% 40%;
+  --brand-hover: 249 10% 32%;
+  --brand-light: 249 10% 96%;
+  --brand-dark: 249 15% 28%;
+  --brand-darker: 249 20% 22%;
+  --brand-muted: 249 10% 70%;
+  --brand-border: 249 10% 78%;
+  --brand-border-light: 249 10% 88%;
+  --brand-gradient-from: 249 10% 95%;
+  --brand-gradient-to: 249 10% 98%;
+}
+
+
+  .dark [data-theme="fdnys12"] {
+    --brand: 249 10% 49.7%;
+    --brand-hover: 249 10% 41.7%;
+    --brand-light: 249 10% 13%;
+    --brand-gradient-to: 249 10% 11%;
+    --brand-border-light: 249 10% 24%;
+    --brand-border: 249 10% 34%;
+    --brand-muted: 249 10% 45%;
+    --brand-dark: 249 15% 65%;
+    --brand-darker: 249 20% 78%;
+  }

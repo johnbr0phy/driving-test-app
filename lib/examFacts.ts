@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnys12: {
+    answer: "The FDNY S-12 Certificate of Fitness covers supervision of citywide sprinkler systems. The official exam has 75 multiple-choice questions, allows approximately 135 minutes and requires at least 70% to pass.",
+    rows: [
+      { label: "Exam owner", value: "New York City Fire Department (FDNY)" },
+      { label: "Official exam", value: "75 multiple-choice questions in approximately 135 minutes on a touchscreen computer" },
+      { label: "Pass mark", value: "At least 70%" },
+      { label: "Certificate scope", value: "Citywide sprinkler systems; inspection, testing and maintenance work remains subject to trade licensing requirements" },
+      { label: "Study scope", value: "S-12 material in chapters 1-16; S-15-only foam material excluded" },
+      { label: "Practice format", value: "200 original questions, four shorter untimed 50-question practice blocks and four topic sets in English" },
+      { label: "Topic allocation", value: "Editorial coverage, not official exam weights" },
+      { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
+    ],
+    basedOn: "FDNY S-12/S-15 study material, March 2024 Apply/Pay revision, and current NYC Fire Code and rules; checked November 29, 2026",
+    source: { name: "FDNY S-12/S-15 Notice of Exam and Study Materials", url: "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf" },
+  },
   cslblaw: {
   "answer": "The California CSLB Law and Business examination covers seven areas: organization and licensing, finances, employment, insurance and liens, contracts, public works and safety. It is a closed-book, four-choice examination lasting 3.5 hours. The checked owner guide does not state a question count or fixed passing percentage.",
   "rows": [

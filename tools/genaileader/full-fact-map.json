@@ -36,9 +36,9 @@
     "itemSha256": "d8d06a56ae9d0f86b0940fc8ce0b152e4c35b94e9c72009278a024bf7b7c6daf"
   },
   "GAL-FUN-007": {
-    "source": "study",
-    "locator": "p3 AI and machine learning",
-    "itemSha256": "15097f6f00e785c74c150b31f518b4fab54d1e23f859d3760c2e28fadd1e1f77"
+    "source": "glossary",
+    "locator": "data augmentation; feature engineering",
+    "itemSha256": "4f3ded98dbdc9f74b12a47d23f0a6d4630bd16e7b8b60b15f12abbc13cb976b0"
   },
   "GAL-FUN-008": {
     "source": "study",
@@ -91,9 +91,9 @@
     "itemSha256": "eb375d099ed8ca36c3d3b0e8e8d8b2bacb81ca44a441b3166299dca5e964de46"
   },
   "GAL-FUN-018": {
-    "source": "study",
-    "locator": "p4 data types",
-    "itemSha256": "089e47160867c279cb158f24b4e0ccf1661fa0f8781860d19d02abe80a921dc5"
+    "source": "glossary",
+    "locator": "semi-supervised learning",
+    "itemSha256": "5e43625fb789a8fad02822af570e703af90c0e7ffc9ed9015a18bfb6ce838d91"
   },
   "GAL-FUN-019": {
     "source": "glossary",
@@ -112,8 +112,8 @@
   },
   "GAL-FUN-022": {
     "source": "study",
-    "locator": "p4 quality data",
-    "itemSha256": "8b90f2881d209c91e22233c5ccfa8ef83f4acca39b54026f1f35cc69aabda6ca"
+    "locator": "p4 Quality data: completeness; original arithmetic example",
+    "itemSha256": "e55f32dcc3797fd2dbe8a03c75fbec7c91c2c16711ff64311636c1788c14d5e8"
   },
   "GAL-FUN-023": {
     "source": "study",
@@ -182,13 +182,13 @@
   },
   "GAL-FUN-036": {
     "source": "glossary",
-    "locator": "overfitting",
-    "itemSha256": "30af6e092c1d5e833487c656858bf5aa72865018c387d2b51e8504994f5455fc"
+    "locator": "early stopping",
+    "itemSha256": "62ae9c6753bc6ecf74cc6788889ed4ec20737466d266a81adf409bc79a913024"
   },
   "GAL-FUN-037": {
-    "source": "study",
-    "locator": "p3 foundation models",
-    "itemSha256": "8c8fb5638dfe7579f6717dbf9d78036d6c4934f543f6740ddf12a47082c6675b"
+    "source": "glossary",
+    "locator": "distillation: benefits and student prediction quality",
+    "itemSha256": "bbf4c4ffbaf5de95b906544ac6e9d9c3ca792d5438aa2f2b919686f62945e19f"
   },
   "GAL-FUN-038": {
     "source": "study",
@@ -271,9 +271,9 @@
     "itemSha256": "458bf6923b0f4600eaa09d0b4c6d7ef2a4d62d6859d91c8b6bb627590b76e060"
   },
   "GAL-FUN-054": {
-    "source": "study",
-    "locator": "p3 create new content",
-    "itemSha256": "139b890686ccc1dcaf17b50935c7a90424da9b1de49b50bf10a43a61b92df404"
+    "source": "glossary",
+    "locator": "embedding vector",
+    "itemSha256": "548b35a139507138f94be31efcec26112ed768fea1d9da22a197096585cb1c40"
   },
   "GAL-FUN-055": {
     "source": "summarization",
@@ -431,9 +431,9 @@
     "itemSha256": "a703bd0969cc7680f7fa9f8c845beb3853dd9a467452bb229ebd663653f629f8"
   },
   "GAL-APP-024": {
-    "source": "speech",
-    "locator": "Speech-to-Text: audio transcription",
-    "itemSha256": "881bc9565fb672b3285e811fbcb2b5015e9319497ad2d67dd70e50fad56e4a45"
+    "source": "speech-adaptation",
+    "locator": "Overview; Improve recognition of words and phrases",
+    "itemSha256": "3b558d565062598661a02fd6aec3e5efd0ae9edc719504fb3609ccd016b7a743"
   },
   "GAL-APP-025": {
     "source": "diarization",
@@ -609,8 +609,8 @@
   },
   "GAL-PLT-025": {
     "source": "cloudrun",
-    "locator": "Asynchronous workloads",
-    "itemSha256": "533908efcde3a02563791f29a61250647d97d31b967ed25c2b8111bcbfac97fd"
+    "locator": "Cloud Run jobs; When to use Cloud Run jobs",
+    "itemSha256": "648ca2605f555b12a8707400c67c3df42b71550b4b46c9638e1e633c47d657df"
   },
   "GAL-PLT-026": {
     "source": "appscript",
@@ -654,13 +654,13 @@
   },
   "GAL-PLT-034": {
     "source": "hypercomputer",
-    "locator": "System architecture: performance-optimized infrastructure",
-    "itemSha256": "268f7fa1a255439f3d96aec712d95c62454a7f42ad467f7e8417def7ee107ac7"
+    "locator": "System architecture; Benefits: High performance and goodput",
+    "itemSha256": "927eca16555e9a19551c29f50a28e36d37490cd0434c895b237ce26f3f189a38"
   },
   "GAL-PLT-035": {
     "source": "hypercomputer",
-    "locator": "System architecture",
-    "itemSha256": "d2326e94cbeb9e9019530a73d0ab906c7af44540f135b0f4821e830cc15241b4"
+    "locator": "Consumption options: Dynamic Workload Scheduler",
+    "itemSha256": "a4774fcb4b4f081a4546f6f407c7c97f2679ce0ecf283dcdf9fbb1f0b66f6eaf"
   },
   "GAL-PLT-036": {
     "source": "cloud-benefits",
@@ -723,9 +723,9 @@
     "itemSha256": "15865ae44596cb0f3b492713adcb615ceb44bccba44448143519c6eb02b752fd"
   },
   "GAL-PRM-008": {
-    "source": "study",
-    "locator": "p8 one-shot prompting",
-    "itemSha256": "4e94683590361b509063e84697dadbd540774bd6a57e9c070f1cc217488b329b"
+    "source": "prompting",
+    "locator": "Components of a prompt: System instructions",
+    "itemSha256": "e3e40ac65b9565eb1092871475b62a264b80d8bb906681ff570d144d0956f184"
   },
   "GAL-PRM-009": {
     "source": "prompting",
@@ -833,9 +833,9 @@
     "itemSha256": "59304337d09971c753cdf54bea5fe1693f490f8d115bc0ffc4e8a697d2a5c540"
   },
   "GAL-QUA-010": {
-    "source": "study",
-    "locator": "p9 hallucinations",
-    "itemSha256": "239322d254ba96c4fb158c0ce5d21fb24d1a91f94a6aa32160f7f1796b3dcbf3"
+    "source": "eval-metrics",
+    "locator": "Agent evaluation: tool_use_quality",
+    "itemSha256": "eb821515ef259951f085c1652f884b29f7d101e3adc064c23358d3a2f87e6d9e"
   },
   "GAL-QUA-011": {
     "source": "study",

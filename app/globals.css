@@ -8433,6 +8433,18 @@
     --brand-darker: 276 75% 78%;
   }
 
+  .dark [data-theme="genaileader"] {
+    --brand: 193.5 68% 36.2%;
+    --brand-hover: 193.5 68% 28.2%;
+    --brand-light: 193.5 45% 13%;
+    --brand-gradient-to: 213.5 40% 11%;
+    --brand-border-light: 193.5 35% 24%;
+    --brand-border: 193.5 40% 34%;
+    --brand-muted: 193.5 40% 45%;
+    --brand-dark: 193.5 65% 65%;
+    --brand-darker: 193.5 55% 78%;
+  }
+
   /* Brand tints on a dark page. Generated from the light blocks above by
      tools/gen_dark_brand_css.py: surfaces (brand-light, gradient-to,
      border-light) become deep tints of the same hue, text shades (brand-dark,

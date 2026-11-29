@@ -51,3 +51,36 @@ test('raw attempt history has no pass line or pass/fail label, including a zero 
   assert.match(normalHtml, /stroke-dasharray/);
   } finally { globalThis.React = previousReact; }
 });
+
+test('raw-score download at zero and full marks never claims pass or fail', async () => {
+  const Module = require('node:module');
+  const original = Module._load;
+  let GET;
+  try {
+    Module._load = function(request, parent, main) {
+      if (request === 'next/og') return { ImageResponse: class { constructor(tree) { this.tree = tree; } } };
+      if (request === 'fs/promises') return { readFile: async () => Buffer.from('image') };
+      if (request === '@/lib/exams') return { getExamByStateCode: () => ({ passPct: null, id: 'raw', shortName: 'Raw Exam', examLabel: 'Raw Exam', idBase: 57800, trainingSets: [] }) };
+      if (request === '@/lib/resultsCopy') return { getTigerFace: () => '/tiger.png' };
+      if (request === '@/data/states') return { states: [] };
+      if (request === '@/i18n') return { createT: () => key => key };
+      return original.call(this, request, parent, main);
+    };
+    ({ GET } = require('../app/api/og/score-card/route.tsx'));
+  } finally { Module._load = original; }
+  const React = require('react');
+  const previousReact = globalThis.React, previousFetch = globalThis.fetch;
+  globalThis.React = React;
+  globalThis.fetch = async () => ({ ok: true, arrayBuffer: async () => Buffer.from('image') });
+  try {
+    const { renderToStaticMarkup } = require('react-dom/server');
+    for (const score of [0, 50]) {
+      const response = await GET({ nextUrl: new URL(`https://example.test/api/og/score-card?score=${score}&total=50&state=RAW&testId=57801`) });
+      const html = renderToStaticMarkup(response.tree);
+      assert.match(html, /PRACTICE COMPLETE/);
+      assert.match(html, /RAW SCORE/);
+      assert.match(html, new RegExp(`${score} out of 50 correct`));
+      assert.doesNotMatch(html, /PASSED|FAILED|READY FOR/);
+    }
+  } finally { globalThis.React = previousReact; globalThis.fetch = previousFetch; }
+});

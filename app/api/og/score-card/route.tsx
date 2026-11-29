@@ -120,7 +120,8 @@ export async function GET(request: NextRequest) {
   }
 
   const percentage = Math.round((score / total) * 100);
-  const passed = percentage >= 70;
+  const rawScore = exam?.passPct === null;
+  const passed = !rawScore && percentage >= 70;
 
   // Load tiger face image and fonts in parallel
   const tigerFile = getTigerFace(percentage, exam?.id);
@@ -133,7 +134,9 @@ export async function GET(request: NextRequest) {
   const brandBase64 = `data:image/png;base64,${brandData.toString("base64")}`;
   const good = passed || isTraining;
 
-  const tagline = isTraining && exam
+  const tagline = rawScore && !isTraining
+    ? (lang === "es" ? "PRÁCTICA COMPLETADA" : lang === "vi" ? "ĐÃ HOÀN THÀNH BÀI LUYỆN TẬP" : "PRACTICE COMPLETE")
+    : isTraining && exam
     ? `MASTERED MY ${exam.shortName} TRAINING`
     : isTraining
     ? (lang === "es"
@@ -164,7 +167,9 @@ export async function GET(request: NextRequest) {
     : lang === "vi"
       ? `Đúng ${score} trên ${total} câu`
       : `${score} out of ${total} correct`;
-  const passLabel = isTraining
+  const passLabel = rawScore && !isTraining
+    ? (lang === "es" ? "RESULTADO" : lang === "vi" ? "ĐIỂM SỐ" : "RAW SCORE")
+    : isTraining
     ? (lang === "es" ? "DOMINADO" : lang === "vi" ? "THÀNH THẠO" : "MASTERED")
     : (lang === "es"
       ? (passed ? "APROBADO" : "REPROBADO")
@@ -189,7 +194,9 @@ export async function GET(request: NextRequest) {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          background: good
+          background: rawScore && !isTraining
+            ? "linear-gradient(180deg, #ffffff 0%, #ffffff 22%, #e2e8f0 100%)"
+            : good
             ? "linear-gradient(180deg, #ffffff 0%, #ffffff 22%, #dcfce7 100%)"
             : "linear-gradient(180deg, #ffffff 0%, #ffffff 22%, #ffedd5 100%)",
           fontFamily: "Inter",
@@ -207,17 +214,17 @@ export async function GET(request: NextRequest) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={tigerBase64} width={380} height={380} alt="" style={{ marginBottom: 50 }} />
 
-        <div style={{ display: "flex", fontSize: 54, fontWeight: 700, textAlign: "center", marginBottom: 36, color: good ? "#15803d" : "#c2410c", letterSpacing: "2px" }}>
+        <div style={{ display: "flex", fontSize: 54, fontWeight: 700, textAlign: "center", marginBottom: 36, color: rawScore && !isTraining ? "#334155" : good ? "#15803d" : "#c2410c", letterSpacing: "2px" }}>
           {tagline}
         </div>
 
-        <div style={{ display: "flex", fontSize: 220, fontWeight: 700, lineHeight: 1, letterSpacing: "-6px", marginBottom: 20, color: good ? "#16a34a" : "#ea580c" }}>
+        <div style={{ display: "flex", fontSize: 220, fontWeight: 700, lineHeight: 1, letterSpacing: "-6px", marginBottom: 20, color: rawScore && !isTraining ? "#475569" : good ? "#16a34a" : "#ea580c" }}>
           {percentage}%
         </div>
 
         <div style={{ display: "flex", fontSize: 40, color: "#4b5563", marginBottom: 40 }}>{correctLabel}</div>
 
-        <div style={{ display: "flex", fontSize: 36, fontWeight: 700, padding: "16px 60px", borderRadius: 100, marginBottom: 50, background: good ? "#16a34a" : "#ea580c", color: "white", letterSpacing: "3px" }}>
+        <div style={{ display: "flex", fontSize: 36, fontWeight: 700, padding: "16px 60px", borderRadius: 100, marginBottom: 50, background: rawScore && !isTraining ? "#475569" : good ? "#16a34a" : "#ea580c", color: "white", letterSpacing: "3px" }}>
           {passLabel}
         </div>
 
@@ -225,7 +232,7 @@ export async function GET(request: NextRequest) {
           {stateName} · {modeLabel}
         </div>
 
-        <div style={{ display: "flex", fontSize: 40, fontWeight: 700, color: good ? "#15803d" : "#c2410c", letterSpacing: "1px" }}>tigertest.io</div>
+        <div style={{ display: "flex", fontSize: 40, fontWeight: 700, color: rawScore && !isTraining ? "#334155" : good ? "#15803d" : "#c2410c", letterSpacing: "1px" }}>tigertest.io</div>
       </div>
     ),
     {

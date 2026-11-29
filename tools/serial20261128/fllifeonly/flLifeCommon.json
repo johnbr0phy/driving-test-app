@@ -2,14 +2,14 @@
   {
     "questionId": "FLLIFE-COM-001",
     "category": "flLifeCommon",
-    "question": "An agency holds a customer's return premium pending payment. What is the money's legal status?",
+    "question": "Which carrier requires a separate fund account when the Florida agent has no appointment?",
     "options": [
-      "Trust funds held for the customer",
-      "Agency revenue until disbursement",
-      "Insurer surplus pending allocation",
-      "Commission reserve of the agent"
+      "Non-surplus-lines insurer",
+      "Surplus-lines insurer",
+      "Either type of insurer",
+      "Neither type of insurer"
     ],
-    "explanation": "Section 626.561 treats return premiums belonging to others as trust funds. Holding the money temporarily does not make it agency income or an earned commission.",
+    "explanation": "Section 626.561 requires a separate account for funds belonging to each insurer for which the agent is not appointed, except a surplus-lines insurer. This account rule is distinct from the general fiduciary duty for entrusted funds.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/Sections/0626.561.html",
       "locator": "626.561(1)",
@@ -87,17 +87,17 @@
   {
     "questionId": "FLLIFE-COM-006",
     "category": "flLifeCommon",
-    "question": "Which statutory term includes subsequent matters arising from an issued Florida insurance contract?",
+    "question": "Which Florida office has authority over insurer solvency and policy-form approval?",
     "options": [
-      "Transacting insurance business",
-      "Negotiating insurance coverage",
-      "Soliciting insurance applications",
-      "Appointing insurance producers"
+      "Office of Insurance Regulation",
+      "Division of Insurance Agent and Agency Services",
+      "Division of Rehabilitation and Liquidation",
+      "Office of Insurance Consumer Advocate"
     ],
-    "explanation": "Section 624.10 includes matters subsequent to effectuation and arising out of an insurance contract within transacting insurance. Solicitation, negotiation, and effectuation are also included stages, rather than the limit of the definition.",
+    "explanation": "Section 20.121 assigns insurer solvency, rates and policy forms to the Office of Insurance Regulation. Agent licensing, liquidation and consumer advocacy are separate functions.",
     "source": {
-      "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0624/Sections/0624.10.html",
-      "locator": "624.10(5)",
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0020/Sections/0020.121.html",
+      "locator": "20.121(3)(a)1",
       "accessed": "2026-11-28"
     }
   },
@@ -291,17 +291,17 @@
   {
     "questionId": "FLLIFE-COM-018",
     "category": "flLifeCommon",
-    "question": "An agent temporarily spends a client's return premium without permission. Which statutory misconduct category applies?",
+    "question": "A Florida agent diverts $500 of a customer's premium. What offense classification applies?",
     "options": [
-      "Misappropriation of entrusted funds",
-      "Unlawful division of commissions",
-      "Misrepresentation in applications",
-      "Discrimination in premium charges"
+      "Third-degree felony",
+      "First-degree misdemeanor",
+      "Second-degree felony",
+      "First-degree felony"
     ],
-    "explanation": "Section 626.561(3) covers unauthorized temporary as well as permanent diversion or misappropriation of funds belonging to others. Intending to replace the return premium does not remove the conduct from that provision.",
+    "explanation": "Under section 626.561(3), unauthorized diversion of more than $300 but less than $20,000 is a third-degree felony. The rule covers temporary as well as permanent diversion.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.561.html",
-      "locator": "626.561(3)",
+      "locator": "626.561(3)(b)",
       "accessed": "2026-11-28"
     }
   },
@@ -784,17 +784,17 @@
   {
     "questionId": "FLLIFE-COM-047",
     "category": "flLifeCommon",
-    "question": "An agent markets life coverage as ownership shares in the insurer. Which description accurately classifies this conduct?",
+    "question": "Which issuer is excluded from Florida's life and health insurance guaranty-association provisions?",
     "options": [
-      "Misrepresentation of policy nature",
-      "Unfair discrimination in benefits",
-      "False statements about competitors",
-      "Unlawful rebating of commissions"
+      "Fraternal benefit society",
+      "Domestic mutual life insurer",
+      "Foreign stock life insurer",
+      "Domestic stock life insurer"
     ],
-    "explanation": "Section 626.9541(1)(a)8 prohibits misrepresenting a policy as shares of stock or another interest in the insurer or another company. The conduct concerns the nature of the policy, rather than unequal benefits, competitor statements, or commission rebates.",
+    "explanation": "Section 631.713(3)(d) excludes fraternal benefit societies. The ordinary stock or mutual form and foreign domicile do not by themselves create that statutory exclusion.",
     "source": {
-      "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
-      "locator": "626.9541(1)(a)8",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/631.713",
+      "locator": "631.713(3)(d)",
       "accessed": "2026-11-28"
     }
   },

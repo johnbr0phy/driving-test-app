@@ -70,31 +70,31 @@
   {
     "questionId": "FLLIFE-PRO-005",
     "category": "flLifeProducts",
-    "question": "What can change premiums under interest-sensitive whole life despite its guaranteed minimum cash value?",
+    "question": "Current-assumption whole life earnings fall below earlier projections. Which statement about required premiums is correct?",
     "options": [
-      "Insurer investment experience",
-      "Beneficiary marital status",
-      "Frequency of beneficiary changes",
-      "Length of the free-look period"
+      "Insurer may revise them",
+      "They remain fixed for life",
+      "They change only with face amount",
+      "They follow annual term rates"
     ],
-    "explanation": "Interest-sensitive whole life can adjust premiums based on insurance costs and the insurer's investment returns. Its minimum cash value remains guaranteed.",
+    "explanation": "Current-assumption whole life permits the insurer to reevaluate assumptions and adjust premiums under the contract. This differs from ordinary whole life with fixed premiums and universal life with owner-selected funding.",
     "source": {
-      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
-      "locator": "Types of Policies: Interest Sensitive Whole Life",
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance",
+      "locator": "Interest Sensitive Whole Life: Current Assumption Whole Life",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-PRO-006",
     "category": "flLifeProducts",
-    "question": "Lower interest credits leave a universal life policy underfunded. What may keep the original coverage active?",
+    "question": "Under universal life, which monthly account charge normally increases as the insured grows older?",
     "options": [
-      "Additional premium payments",
-      "Borrowing more cash value",
-      "Reducing future deposits",
-      "Changing beneficiaries"
+      "Cost of insurance",
+      "Fixed administrative fee",
+      "Surrender percentage",
+      "Premium payment fee"
     ],
-    "explanation": "Universal life flexibility does not remove the need to fund insurance charges. Additional premiums may be necessary when interest credits and existing funding are insufficient.",
+    "explanation": "Universal life insurance costs generally increase as the insured ages. The monthly mortality charge funds death protection and is separate from administrative or surrender charges.",
     "source": {
       "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
       "locator": "Types of Policies: Universal Life",
@@ -172,14 +172,14 @@
   {
     "questionId": "FLLIFE-PRO-011",
     "category": "flLifeProducts",
-    "question": "An insured survives the full duration of return-of-premium term coverage. What benefit distinguishes this design?",
+    "question": "An insured dies halfway through a return-of-premium term. Which benefit normally becomes payable to the beneficiary?",
     "options": [
-      "Return of paid premiums",
-      "Paid-up life coverage",
-      "Accumulated dividends",
-      "Guaranteed renewal"
+      "Stated death benefit",
+      "Premiums paid to date",
+      "Cash surrender value",
+      "Remaining future premiums"
     ],
-    "explanation": "Return-of-premium term refunds premiums when the insured survives the covered term under the contract. It does not automatically turn into paid-up permanent insurance.",
+    "explanation": "Return-of-premium term pays its death benefit for a covered death during the term. The premium refund applies when the insured survives the full term under the contract.",
     "source": {
       "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
       "locator": "Types of Policies: Return of Premium Term",
@@ -189,17 +189,17 @@
   {
     "questionId": "FLLIFE-PRO-012",
     "category": "flLifeProducts",
-    "question": "Which term arrangement repeatedly provides one-year coverage periods rather than one continuous twenty-year period?",
+    "question": "Under annually renewable term, how do renewal premiums normally change while the face amount stays level?",
     "options": [
-      "Annually renewable term",
-      "Twenty-payment whole life",
-      "Single-premium term insurance",
-      "Joint survivorship life insurance"
+      "Increase with attained age",
+      "Remain based on issue age",
+      "Reset after new health exams",
+      "Decline as reserves accumulate"
     ],
-    "explanation": "Annually renewable term renews coverage one year at a time. A twenty-pay whole life policy describes the premium payment period for permanent coverage.",
+    "explanation": "Renewable term premiums generally rise with age on renewal. The renewal right does not require fresh evidence of insurability, but it does not preserve the original premium.",
     "source": {
       "url": "https://www.dfs.ny.gov/consumers/life_insurance",
-      "locator": "Term Insurance; Types of Term Insurance: Renewable Term",
+      "locator": "Types of Term Insurance: Renewable Term",
       "accessed": "2026-11-28"
     }
   },
@@ -240,17 +240,17 @@
   {
     "questionId": "FLLIFE-PRO-015",
     "category": "flLifeProducts",
-    "question": "Two partners share a first-to-die life policy. Which event triggers its contractual death benefit?",
+    "question": "A joint life policy covers two partners. One dies and the other survives. What becomes payable?",
     "options": [
-      "First insured death",
-      "Last insured death",
-      "Either partner's retirement",
-      "Partnership dissolution"
+      "Full policy death benefit",
+      "Half the policy death benefit",
+      "Cash value until the survivor dies",
+      "Nothing until the survivor dies"
     ],
-    "explanation": "First-to-die joint life pays when the first covered person dies. Survivorship life delays its death benefit until the last covered person dies.",
+    "explanation": "Traditional joint life pays the policy death benefit at the first covered death. Survivorship life instead pays at the last death; the number of insureds does not divide a joint life benefit in half.",
     "source": {
       "url": "https://www.dfs.ny.gov/consumers/life_insurance",
-      "locator": "Other Coverage: Joint Life Insurance",
+      "locator": "Other Coverage: Joint Life Insurance; Joint Life and Survivor Insurance",
       "accessed": "2026-11-28"
     }
   },
@@ -308,17 +308,17 @@
   {
     "questionId": "FLLIFE-PRO-019",
     "category": "flLifeProducts",
-    "question": "An annuity owner wants to vary deposit dates and amounts within limits. Which funding arrangement fits?",
+    "question": "How does a spread affect indexed-annuity interest after the index gain has been measured?",
     "options": [
-      "Flexible premiums",
-      "Scheduled premiums",
-      "Single premium deposit",
-      "Level premium payments"
+      "Subtracts a stated percentage",
+      "Multiplies by a stated percentage",
+      "Caps at a stated percentage",
+      "Adds a stated percentage"
     ],
-    "explanation": "Flexible-premium annuities allow varied amounts and timing within contract limits. Scheduled installment contracts specify the amounts and frequency of contributions.",
+    "explanation": "A spread, also called a margin, is subtracted from the measured index gain. A participation rate instead applies a proportion, while a cap sets a maximum credited rate.",
     "source": {
-      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
-      "locator": "Printed p5 (PDF p4): Single Premium or Installment Premium",
+      "url": "https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf",
+      "locator": "Printed p6 (PDF p11): How Insurers Determine Indexed Interest, Spread Rate",
       "accessed": "2026-11-28"
     }
   },
@@ -359,17 +359,17 @@
   {
     "questionId": "FLLIFE-PRO-022",
     "category": "flLifeProducts",
-    "question": "Who bears the investment risk supporting the guaranteed benefits of a traditional fixed annuity?",
+    "question": "Which risk can still affect an owner's promised payments from a traditional fixed annuity?",
     "options": [
-      "Insurer",
-      "Policyowner",
-      "Sales agent",
-      "Beneficiary"
+      "Insurer's inability to pay",
+      "Losses in owner-selected subaccounts",
+      "Insured's rising mortality charges",
+      "Annuitant outliving expected lifespan"
     ],
-    "explanation": "The insurer bears investment risk in a traditional fixed annuity and supports the contractual guarantees. This differs from variable subaccount investment risk borne by the owner.",
+    "explanation": "An annuity guarantee depends on the issuing insurer's financial strength and claims-paying ability. Fixed guarantees shift investment risk to the insurer but do not remove insurer credit risk.",
     "source": {
-      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
-      "locator": "Printed p5 (PDF p4): Fixed Annuities",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities",
+      "locator": "What are annuities?: insurer financial strength and claims-paying ability",
       "accessed": "2026-11-28"
     }
   },
@@ -410,17 +410,17 @@
   {
     "questionId": "FLLIFE-PRO-025",
     "category": "flLifeProducts",
-    "question": "Which indexed-annuity feature limits credited interest even when the reference index rises much more sharply?",
+    "question": "Which indexed-annuity feature sets an absolute maximum credited rate for a completed index term?",
     "options": [
       "Cap rate",
-      "Premium bonus",
       "Participation rate",
-      "Minimum value guarantee"
+      "Spread rate",
+      "Minimum interest floor"
     ],
-    "explanation": "A cap sets the maximum credited rate for the term. It differs from the proportion applied by a participation rate.",
+    "explanation": "The cap establishes the maximum credited interest rate for the index term. A participation rate applies a proportion of index growth, and a spread subtracts a stated percentage.",
     "source": {
       "url": "https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf",
-      "locator": "Printed p6 (PDF p11): How Insurers Determine Indexed Interest",
+      "locator": "Printed p6 (PDF p11): How Insurers Determine Indexed Interest, Cap Rate",
       "accessed": "2026-11-28"
     }
   },
@@ -495,34 +495,34 @@
   {
     "questionId": "FLLIFE-PRO-030",
     "category": "flLifeProducts",
-    "question": "An owner selects a fixed monthly annuity payment without a lifetime guarantee. When do payments end?",
+    "question": "Which factor determines how long payments last under an annuity's fixed-amount payout option?",
     "options": [
-      "When funds are exhausted",
-      "When the first year ends",
-      "When market prices decline",
-      "When the owner retires"
+      "Available principal and interest",
+      "Annuitant's lifetime alone",
+      "Selected number of years alone",
+      "Life expectancy at first payment"
     ],
-    "explanation": "Under a fixed-amount payout, payments continue until available funds run out. Choosing the dollar amount does not itself provide a lifetime guarantee.",
+    "explanation": "Under fixed-amount settlement, payments of the selected amount continue until available principal and interest are exhausted. A fixed-period option instead chooses the duration, and a life option depends on survival.",
     "source": {
       "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
-      "locator": "Printed p12 (PDF p11): Fixed Amount",
+      "locator": "Printed p12 (PDF p11): Fixed Amount; Fixed Period",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-PRO-031",
     "category": "flLifeProducts",
-    "question": "A joint and survivor annuitant dies. What determines the payment amount for the surviving annuitant?",
+    "question": "A couple chooses a 100% joint-and-survivor annuity. How does the first death affect monthly income?",
     "options": [
-      "Contract's survivor percentage",
-      "Survivor's age at death",
-      "Outstanding premium balance",
-      "Beneficiary's selection"
+      "Continues at the same amount",
+      "Falls to half the original amount",
+      "Stops and refunds remaining premiums",
+      "Recalculates using the survivor's age"
     ],
-    "explanation": "Joint and survivor payouts continue for the survivor under the selected terms. The survivor payment may remain level or decrease as the contract specifies.",
+    "explanation": "A 100% joint-and-survivor election preserves the full periodic payment for the surviving annuitant. Other elections can reduce the payment, but the selected 100% option does not.",
     "source": {
-      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
-      "locator": "Printed p12 (PDF p11): Joint and Last Survivor",
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance/annuity_products",
+      "locator": "Immediate Annuity Contracts: Joint & Survivor Annuity",
       "accessed": "2026-11-28"
     }
   },
@@ -546,14 +546,14 @@
   {
     "questionId": "FLLIFE-PRO-033",
     "category": "flLifeProducts",
-    "question": "What does a guaranteed minimum income benefit protect when variable annuity investments perform poorly?",
+    "question": "An owner elects a guaranteed minimum income benefit. How is its protection ordinarily accessed?",
     "options": [
-      "Value available for annuitization",
-      "Every subaccount's market price",
-      "Full withdrawal value on demand",
-      "Amount of future purchase payments"
+      "By annuitizing under rider terms",
+      "By surrendering at a protected value",
+      "By taking annual cash withdrawals",
+      "By switching to fixed investments"
     ],
-    "explanation": "This living benefit guarantees a minimum value that can be converted to income, subject to its conditions. That income base need not equal the cash value available for withdrawal.",
+    "explanation": "A guaranteed minimum income benefit provides a protected basis for converting the contract into income under its terms. It is distinct from a guaranteed withdrawal benefit or a cash surrender guarantee.",
     "source": {
       "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
       "locator": "What are some optional benefits?: Guaranteed minimum income benefits",
@@ -580,17 +580,17 @@
   {
     "questionId": "FLLIFE-PRO-035",
     "category": "flLifeProducts",
-    "question": "Why can an annuity offering a purchase-payment bonus produce less value than a comparable contract?",
+    "question": "Market interest rates rise after purchase. How may a market value adjustment affect early annuity surrender?",
     "options": [
-      "Higher ongoing expenses",
-      "Shorter funding period",
-      "Fewer premium notices",
-      "Earlier income dates"
+      "Reduce the payout",
+      "Increase the payout",
+      "Restore original premiums",
+      "Cancel surrender charges"
     ],
-    "explanation": "The SEC cautions that added fees and expenses can outweigh bonus credits. A bonus is not a substitute for comparing the contract's total costs and restrictions.",
+    "explanation": "An MVA may reduce surrender proceeds when market interest rates are higher than at purchase. The adjustment is contract-dependent and is separate from a surrender charge.",
     "source": {
-      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
-      "locator": "What are some optional benefits?: Bonus credits",
+      "url": "https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf",
+      "locator": "Printed p6 (PDF p11): Fees, Charges, and Adjustments, Market Value Adjustment",
       "accessed": "2026-11-28"
     }
   },

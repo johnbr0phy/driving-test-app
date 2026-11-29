@@ -104,34 +104,34 @@
   {
     "questionId": "FLLIFE-PRV-007",
     "category": "flLifeProvisions",
-    "question": "Which loss can trigger dismemberment benefits under a life policy rider without the insured dying?",
+    "question": "Which event most directly supports a dismemberment claim under an accidental death and dismemberment rider?",
     "options": [
-      "Loss of a limb",
-      "Loss of wages",
-      "Market loss",
-      "Chronic illness"
+      "Accidental loss of an eye",
+      "Temporary blindness after a crash",
+      "Arm fracture after a fall",
+      "Leg paralysis following an illness"
     ],
-    "explanation": "The DFS guide identifies loss of an eye or limb as examples of dismemberment benefits. These benefits address specified physical losses rather than all causes of disability.",
+    "explanation": "Dismemberment benefits address specified accidental losses, such as an eye or limb, under the rider's schedule. A temporary injury or an illness is not the same insured event.",
     "source": {
       "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/life-insurance-guide.pdf",
-      "locator": "p22: Accidental Death Benefit",
+      "locator": "p22: Accidental Death Benefit, dismemberment examples",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-PRV-008",
     "category": "flLifeProvisions",
-    "question": "Which addition supplies extra protection for ten years while leaving an existing permanent policy in place?",
+    "question": "An owner needs extra personal death coverage while repaying a ten-year loan. Which rider fits?",
     "options": [
-      "Term insurance rider",
-      "Cash dividend",
-      "Paid-up option",
-      "Interest election"
+      "Ten-year term on the insured",
+      "Ten-year term on the spouse",
+      "Accidental death on the insured",
+      "Guaranteed insurability on the insured"
     ],
-    "explanation": "A term rider supplements permanent coverage for a limited period. A nonforfeiture option changes how existing policy value supports coverage after premiums stop.",
+    "explanation": "A term rider on the insured adds death protection for the specified period. An accidental-death rider covers only qualifying accidents, while guaranteed insurability provides purchase opportunities rather than current added coverage.",
     "source": {
       "url": "https://www.dfs.ny.gov/consumers/life_insurance",
-      "locator": "Optional Riders: Term Riders",
+      "locator": "Optional Riders: Term Riders; Accidental Death Benefit; Guaranteed Insurability",
       "accessed": "2026-11-28"
     }
   },
@@ -155,16 +155,16 @@
   {
     "questionId": "FLLIFE-PRV-010",
     "category": "flLifeProvisions",
-    "question": "Which optional life insurance benefit covers qualifying nursing care costs rather than providing unrestricted disability income?",
+    "question": "Which expense is a long-term-care rider designed to cover when its conditions are satisfied?",
     "options": [
-      "Long-term care rider",
-      "Term rider",
-      "Disability income",
-      "Premium waiver"
+      "Ongoing nursing assistance at home",
+      "Emergency surgery after an accident",
+      "Lost wages during a brief absence",
+      "Funeral and final burial expenses"
     ],
-    "explanation": "Long-term care benefits cover qualifying care costs. A premium waiver maintains insurance by excusing premiums but does not itself reimburse nursing care.",
+    "explanation": "Long-term-care benefits cover qualifying home health or nursing care costs. They serve a different purpose from medical expense coverage, disability income, or a death benefit.",
     "source": {
-      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/variable-life",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
       "locator": "What are some optional benefits?: Long-term care insurance",
       "accessed": "2026-11-28"
     }
@@ -206,17 +206,17 @@
   {
     "questionId": "FLLIFE-PRV-013",
     "category": "flLifeProvisions",
-    "question": "Which disability provision addresses insurance charges deducted from a flexible-premium universal life account each month?",
+    "question": "A qualifying disability activates a universal life mortality-charge waiver. Which account deduction does the rider cover?",
     "options": [
-      "Waiver of mortality deductions",
-      "Automatic premium borrowing",
-      "Additional accidental benefits",
-      "Guaranteed insurability election"
+      "Cost of death protection",
+      "Interest on policy loans",
+      "Investment management fees",
+      "Partial-surrender charges"
     ],
-    "explanation": "The waiver of mortality deduction charges adapts disability protection to universal life's account deductions. Automatic borrowing would create debt rather than waive those charges.",
+    "explanation": "A mortality-charge waiver excuses the charge for insurance protection during a qualifying disability under its terms. It does not automatically waive loan interest or investment fund expenses.",
     "source": {
       "url": "https://www.dfs.ny.gov/consumers/life_insurance",
-      "locator": "Optional Riders: Waiver of Mortality Deduction Charges",
+      "locator": "Optional Riders: Waiver of Mortality Deduction Charges; Universal Life, mortality deduction charge",
       "accessed": "2026-11-28"
     }
   },
@@ -257,14 +257,14 @@
   {
     "questionId": "FLLIFE-PRV-016",
     "category": "flLifeProvisions",
-    "question": "An insured dies leaving a surviving primary beneficiary and contingent beneficiary. Who ordinarily receives the proceeds?",
+    "question": "Mara names Lee sole primary and Sam contingent beneficiary. Lee survives Mara. How are proceeds normally allocated?",
     "options": [
-      "Primary beneficiary",
-      "Contingent beneficiary",
-      "Sales agent",
-      "Estate administrator"
+      "Entire benefit to Lee",
+      "Equal shares to Lee and Sam",
+      "Entire benefit to Sam",
+      "Part to Lee, rest to Mara's estate"
     ],
-    "explanation": "The primary beneficiary has the initial claim to the designated proceeds. A contingent beneficiary receives them when the primary designation cannot take effect, such as prior death.",
+    "explanation": "The surviving sole primary beneficiary receives the designated benefit. Naming a contingent beneficiary creates a backup recipient, not an equal current share.",
     "source": {
       "url": "https://content.naic.org/article/consumer-insight-want-purchase-life-insurance-here-are-tips-help-you-through-process",
       "locator": "What should I know about beneficiaries?",
@@ -274,14 +274,14 @@
   {
     "questionId": "FLLIFE-PRV-017",
     "category": "flLifeProvisions",
-    "question": "A sole primary beneficiary dies before the insured. Who is next under a contingent beneficiary designation?",
+    "question": "Nora's sole primary beneficiary dies first; her contingent beneficiary survives. Where do proceeds normally go?",
     "options": [
-      "Named secondary recipient",
-      "Primary payee's estate",
-      "Current premium payor",
-      "Original sales agent"
+      "Contingent beneficiary",
+      "Primary beneficiary's estate",
+      "Insured's probate estate",
+      "Shared by both beneficiaries' estates"
     ],
-    "explanation": "A contingent beneficiary receives the proceeds when the primary beneficiary predeceases the insured. Merely paying premiums does not make someone the beneficiary.",
+    "explanation": "The contingent designation takes effect when the primary beneficiary predeceases the insured. The proceeds do not automatically go to either estate when a surviving contingent beneficiary is designated.",
     "source": {
       "url": "https://content.naic.org/article/consumer-insight-want-purchase-life-insurance-here-are-tips-help-you-through-process",
       "locator": "What should I know about beneficiaries?",
@@ -291,14 +291,14 @@
   {
     "questionId": "FLLIFE-PRV-018",
     "category": "flLifeProvisions",
-    "question": "How does an irrevocable designation affect an owner's ability to name a different death-benefit recipient?",
+    "question": "An owner wants to remove an irrevocable beneficiary. Whose consent generally must accompany the owner's request?",
     "options": [
-      "Beneficiary consent is needed",
-      "New medical evidence is needed",
-      "Premium refund is required",
-      "Cash value must be surrendered"
+      "Beneficiary being removed",
+      "Insured, if different from owner",
+      "Proposed new beneficiary",
+      "Every contingent beneficiary"
     ],
-    "explanation": "An irrevocable beneficiary cannot be replaced without that beneficiary's consent. New medical evidence addresses insurability, not the existing beneficiary's protected designation.",
+    "explanation": "An irrevocable beneficiary has a protected designation that cannot be changed without that beneficiary's consent. Consent from the proposed replacement does not satisfy that requirement.",
     "source": {
       "url": "https://www.dfs.ny.gov/system/files/documents/2024/07/indiv_term_life_prod_outline_20240708.pdf",
       "locator": "III.F.2(e), printed p28 (PDF p30): Owner and Beneficiary Provisions; general definition only",
@@ -325,17 +325,17 @@
   {
     "questionId": "FLLIFE-PRV-020",
     "category": "flLifeProvisions",
-    "question": "What must be available for an elected automatic premium loan to cover a missed payment?",
+    "question": "Existing borrowing nearly exhausts cash value. What controls availability of an elected automatic premium loan?",
     "options": [
-      "Sufficient policy cash value",
-      "Unpaid beneficiary proceeds",
-      "Unused accidental death benefits",
-      "Remaining term conversion rights"
+      "Remaining loan value",
+      "Original face amount",
+      "Total lifetime premiums",
+      "Current dividend projection"
     ],
-    "explanation": "An automatic premium loan borrows against the policy's cash value to pay overdue premiums. It cannot operate without adequate value to support the loan.",
+    "explanation": "Automatic premium loans require sufficient available policy value. Existing borrowing uses that borrowing capacity; face amount and total premiums paid are not substitutes for available loan value.",
     "source": {
       "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/life-insurance-guide.pdf",
-      "locator": "p22: Automatic Premium Loan",
+      "locator": "pp22-23: Automatic Premium Loan; Loan Value; Policy Loan",
       "accessed": "2026-11-28"
     }
   },
@@ -359,17 +359,17 @@
   {
     "questionId": "FLLIFE-PRV-022",
     "category": "flLifeProvisions",
-    "question": "Which nonforfeiture option uses accumulated value to preserve the original face amount for a limited time?",
+    "question": "Which protection results when cash value purchases extended term insurance after whole life premiums stop?",
     "options": [
-      "Extended term coverage",
-      "Paid-up additions",
-      "Premium waiver coverage",
-      "Participating whole life"
+      "Same benefit for a limited term",
+      "Smaller benefit for remaining life",
+      "Same benefit for remaining life",
+      "Smaller benefit for a limited term"
     ],
-    "explanation": "Extended term uses available cash value to buy temporary coverage equal to the original face amount. Paid-up additions are separate additional permanent insurance purchased, for example, with dividends.",
+    "explanation": "Extended term uses available value to continue the original face amount for a limited period. Reduced paid-up insurance instead provides a smaller permanent benefit.",
     "source": {
       "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/life-insurance-guide.pdf",
-      "locator": "p22: Extended Term Insurance",
+      "locator": "p22: Extended Term Insurance; p24: Reduced Paid-Up Insurance",
       "accessed": "2026-11-28"
     }
   },
@@ -444,17 +444,17 @@
   {
     "questionId": "FLLIFE-PRV-027",
     "category": "flLifeProvisions",
-    "question": "Which dividend election lowers the owner's next out-of-pocket premium instead of adding more death coverage?",
+    "question": "With a $900 premium and $160 dividend, what outlay follows a premium-reduction election?",
     "options": [
-      "Premium reduction option",
-      "Paid-up insurance additions",
-      "Interest accumulation option",
-      "Cash surrender election"
+      "$740",
+      "$900",
+      "$1,060",
+      "$160"
     ],
-    "explanation": "Using dividends to reduce premiums offsets part of the next premium. Paid-up additions use the dividend to purchase additional insurance instead.",
+    "explanation": "The premium-reduction dividend option applies the declared dividend toward the premium due. The owner pays $900 minus $160, or $740; the dividend is not an additional charge.",
     "source": {
       "url": "https://www.dfs.ny.gov/consumers/life_insurance",
-      "locator": "Traditional Whole Life: Participating Whole Life",
+      "locator": "Traditional Whole Life: Participating Whole Life, dividends used to reduce premiums",
       "accessed": "2026-11-28"
     }
   },
@@ -495,14 +495,14 @@
   {
     "questionId": "FLLIFE-PRV-030",
     "category": "flLifeProvisions",
-    "question": "Which arrangement can manage life insurance proceeds for a minor unable to receive funds directly?",
+    "question": "An owner names a minor directly. Which issue can prevent the insurer from immediately completing payment?",
     "options": [
-      "Trust for the child",
-      "Premium payor",
-      "Policy insured",
-      "Servicing agent"
+      "Child's lack of legal capacity",
+      "Child's lack of insurable interest",
+      "Absence of premiums paid by child",
+      "Absence of child's signature at issue"
     ],
-    "explanation": "NAIC notes that insurers generally do not pay proceeds directly to minors and suggests a trust or estate to manage benefits. A properly arranged trust can administer proceeds for the child.",
+    "explanation": "Insurers generally do not pay proceeds directly to minors. A suitable trust or other legally authorized arrangement can manage benefits until the child is of age; a beneficiary need not have paid the policy premiums.",
     "source": {
       "url": "https://content.naic.org/article/consumer-insight-what-know-about-life-insurance-beneficiaries",
       "locator": "What should I know as a life insurance policyholder?: minor beneficiaries",
@@ -529,51 +529,51 @@
   {
     "questionId": "FLLIFE-PRV-032",
     "category": "flLifeProvisions",
-    "question": "Which policy device removes specified private-flying deaths from coverage rather than charging extra for that risk?",
+    "question": "An in-force life policy covers death from pneumonia. With an accidental-death rider, which benefits are payable?",
     "options": [
-      "Exclusion rider",
-      "Premium rating",
-      "Loan endorsement",
-      "Dividend restriction"
+      "Base benefit only",
+      "Base benefit plus rider benefit",
+      "Rider benefit only",
+      "Neither benefit"
     ],
-    "explanation": "An exclusion restricts which losses the contract covers. A premium rating charges more for accepted risk; the precise aviation restriction depends on the policy wording.",
+    "explanation": "Pneumonia is death from illness, not a covered accident under an accidental-death rider. The valid base-policy claim remains payable, but the rider adds no accidental-death benefit.",
     "source": {
-      "url": "https://www.dfs.ny.gov/system/files/documents/2024/07/indiv_term_life_prod_outline_20240708.pdf",
-      "locator": "III.D.6(c), printed p19 (PDF p21): Aviation; general exclusion concept only",
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance",
+      "locator": "Optional Riders: Accidental Death Benefit, exclusion for death due to sickness",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-PRV-033",
     "category": "flLifeProvisions",
-    "question": "An owner leaves annual surplus distributions with the insurer to earn interest. What increases directly?",
+    "question": "What does selecting dividend accumulation create, compared with using dividends to purchase paid-up additions?",
     "options": [
-      "Dividend deposit balance",
-      "Original policy face amount",
-      "Required annual premium",
-      "Outstanding policy loan balance"
+      "Interest-bearing funds on deposit",
+      "Additional permanent death protection",
+      "Credits against next year's premium",
+      "Temporary coverage for another year"
     ],
-    "explanation": "Accumulating dividends at interest increases the dividend funds on deposit. It does not itself purchase paid-up additions or change the original face amount.",
+    "explanation": "Dividend accumulation leaves the dividends with the insurer to earn interest. Paid-up additions instead use dividends to buy additional permanent insurance.",
     "source": {
       "url": "https://www.dfs.ny.gov/consumers/life_insurance",
-      "locator": "Traditional Whole Life: Participating Whole Life",
+      "locator": "Traditional Whole Life: Participating Whole Life, dividend options",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-PRV-034",
     "category": "flLifeProvisions",
-    "question": "A policy pays face amount plus account value at death. Which amount is added to basic coverage?",
+    "question": "With a $100,000 level death benefit and $20,000 cash value, what is the net amount at risk?",
     "options": [
-      "Current cash value",
-      "Future scheduled premiums",
-      "Total prior death benefits",
-      "Unused conversion allowance"
+      "$80,000",
+      "$100,000",
+      "$120,000",
+      "$20,000"
     ],
-    "explanation": "Some variable life policies specify a death benefit equal to face amount plus the account's cash value. Other designs use different formulas, so the selected contract provision matters.",
+    "explanation": "For the stated level death benefit, the net amount at risk is the death benefit minus cash value: $100,000 minus $20,000 equals $80,000. Adding the two amounts would describe a different death-benefit design.",
     "source": {
       "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/variable-life",
-      "locator": "How does variable life insurance work?: Death benefit",
+      "locator": "What will I pay for variable life insurance?: net amount at risk",
       "accessed": "2026-11-28"
     }
   },

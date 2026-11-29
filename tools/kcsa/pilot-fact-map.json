@@ -32,7 +32,7 @@
     "source": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
     "section": "Delegating volume permission and ownership change to CSI driver",
     "proposition": "When a CSI driver supports VOLUME_MOUNT_GROUP, ownership handling is delegated to that driver. Kubernetes does not perform its usual ownership changes, so fsGroupChangePolicy does not take effect.",
-    "sha256": "c9bd2f7b672493d40af26a3d66143a1b93d38b2ae771128d294fd90ba947c5ac"
+    "sha256": "07c6dcde47d43c248a4b13b6e9aa93daaf955ce9897e380233205ecd4c3e0f2a"
   },
   {
     "questionId": "KCSA-CO-003",
@@ -88,7 +88,7 @@
     "source": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
     "section": "Resource quotas; Caution",
     "proposition": "Changing quota does not retroactively affect already-created resources. The quota can reject subsequent requests that would violate its limits, but it does not evict existing Pods to enforce the new total.",
-    "sha256": "bdd08f437afcd49bf561add790db3c1083df03e0bef994dcca9c5488a78ae9bc"
+    "sha256": "c68fb638d5186dc1df0094068c63536b9bf7341c6508519fb47e1800d6b2cf1c"
   },
   {
     "questionId": "KCSA-TH-002",
@@ -123,7 +123,7 @@
     "source": "https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/",
     "section": "What is Validating Admission Policy?",
     "proposition": "ValidatingAdmissionPolicy provides declarative in-process validation using CEL. Validating admission webhooks instead involve an external webhook service.",
-    "sha256": "fb0c90a5ce6f3d05a5c6ffb9a1e2f3b154aa7b7c69358b473cfa8b4749428f8b"
+    "sha256": "01caf2f84eb794a7166fe0843ef92b754e1682ea776d994c6bf3d1ea943610fb"
   },
   {
     "questionId": "KCSA-CF-001",

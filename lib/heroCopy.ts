@@ -568,9 +568,9 @@ const fi: Pool = {
 
 const hu: Pool = {
   start: [
-    "Minden lépéssel közelebb kerülsz ahhoz, hogy elsőre átmenj.",
+    "Minden lépéssel újabb kérdéseket gyakorolsz.",
     "Kezdd az 1. lépéssel. Mindegyik számít.",
-    "Menj végig a listán, és felkészülten érkezel.",
+    "Menj végig a listán, és nézd át a hibáidat.",
     "A lépések itt vannak. A vizsgád vár.",
   ],
   early: [
@@ -583,25 +583,25 @@ const hu: Pool = {
     "{total}-ból {done} kész. Már nagyon sokat tudsz.",
     "A második fele gyorsabban megy. Csak így tovább.",
     "Jól állsz. Ne hagyd abba.",
-    "Már többet tudsz, mint a legtöbben, akik erre a vizsgára mennek.",
+    "Már több lépést teljesítettél. Folytasd a gyakorlást.",
   ],
   late: [
-    "Még {left}, és teljesen felkészültél.",
+    "Még {left} lépés van hátra a gyakorlásból.",
     "Innen már látszik a cél.",
     "Nagyon jól csinálod. Mindjárt kész.",
     "{done} kész. Már nagyon közel vagy.",
   ],
   last: [
     "Még egy lépés, és kész vagy.",
-    "Fejezd be az utolsót, és menj átmenni a vizsgán.",
+    "Fejezd be az utolsó lépést, majd nézd át az eredményeidet.",
     "Túl messzire jutottál ahhoz, hogy most megállj.",
     "Az utolsó. Menni fog.",
   ],
   done: [
-    "Megtetted, amit kellett. Menj és vizsgázz le.",
-    "Mind a {total} kész. Ennél jobban nem lehet felkészülni.",
-    "Ennyi volt. Jöhet az igazi vizsga.",
-    "Itt már nincs több teendő. Menj és vizsgázz le.",
+    "Végigértél a lépéseken. Nézd át az eredményeidet.",
+    "Mind a {total} kész. A nehezebb témákat újra gyakorolhatod.",
+    "A gyakorlási lista kész. Nézd át a hivatalos követelményeket is.",
+    "A lépéseket teljesítetted. Bármikor visszatérhetsz gyakorolni.",
   ],
 };
 

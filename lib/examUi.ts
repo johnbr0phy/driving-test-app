@@ -560,7 +560,7 @@ const fi: ExamUi = {
 const hu: ExamUi = {
   heroTitle: (done, total) => {
     if (done === 0) return `Teljesítsd mind a(z) ${total} lépést`;
-    if (done === total) return "Készen állsz";
+    if (done === total) return "Minden lépés kész";
     if (done === total - 1) return "Már csak egy";
     if (done === 1) return `Jó kezdés. ${total} lépésből 1 kész`;
     const frac = done / total;

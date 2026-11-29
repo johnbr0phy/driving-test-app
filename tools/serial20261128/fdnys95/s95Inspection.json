@@ -74,14 +74,14 @@
   {
     "questionId": "S95-INS-005",
     "category": "s95Inspection",
-    "question": "An alarm system returns from a planned off-line period. What time must the log record?",
+    "question": "Which event's time must be included in an alarm system's off-line log entry?",
     "options": [
-      "Time service was restored",
-      "Time the next drill begins",
-      "Time the next shift begins",
-      "Time the invoice is issued"
+      "Restoration to service",
+      "Completion of on-site repairs",
+      "Start of contractor's repair work",
+      "Receipt of technician's job report"
     ],
-    "explanation": "The FDNY S-95 study material requires off-line entries to include the date and time the system was restored to service. A shift change or billing event does not document the end of the interruption.",
+    "explanation": "The FDNY S-95 study material requires the off-line log to record the date and time the system returns to service. Completion of repair work alone does not establish when the system was restored.",
     "source": {
       "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
       "locator": "October 2026 edition, physical page(s) 38, 43",

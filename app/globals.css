@@ -15718,3 +15718,32 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 248 85% 69%;
     --brand-darker: 248 85% 78%;
   }
+
+
+/* Florida Personal Lines Agent */
+[data-theme="flpersonal"] {
+  --brand: 78 10% 38%;
+  --brand-foreground: 0 0% 100%;
+  --brand-hover: 78 10% 33%;
+  --brand-dark: 78 12% 28%;
+  --brand-darker: 78 14% 22%;
+  --brand-muted: 78 10% 65%;
+  --brand-light: 78 10% 95%;
+  --brand-light-hover: 78 10% 91%;
+  --brand-border: 78 10% 78%;
+  --brand-border-light: 78 10% 88%;
+  --brand-gradient-from: 78 10% 95%;
+  --brand-gradient-to: 78 10% 98%;
+}
+
+  .dark [data-theme="flpersonal"] {
+    --brand: 78 10% 42.7%;
+    --brand-hover: 78 10% 34.7%;
+    --brand-light: 78 10% 13%;
+    --brand-gradient-to: 78 10% 11%;
+    --brand-border-light: 78 10% 24%;
+    --brand-border: 78 10% 34%;
+    --brand-muted: 78 10% 45%;
+    --brand-dark: 78 12% 65%;
+    --brand-darker: 78 14% 78%;
+  }

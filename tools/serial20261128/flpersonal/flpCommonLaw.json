@@ -34,5 +34,473 @@
       "fact": "Premiums and return premiums belonging to insurers or others held in fiduciary capacity as trust funds.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "FLPER-COM-003",
+    "category": "flpCommonLaw",
+    "question": "Which Florida office regulates insurer solvency and issues insurers certificates of authority?",
+    "options": [
+      "Office of Insurance Regulation",
+      "Office of Financial Regulation",
+      "Division of Consumer Services",
+      "Division of Agent and Agency Services"
+    ],
+    "explanation": "The Office of Insurance Regulation oversees insurers, including solvency and certificates of authority. Agent licensing and consumer services are separate DFS functions.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/20.121",
+      "locator": "Subsection (3)(a)1",
+      "fact": "OIR regulates insurance companies including solvency and certificates of authority.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-004",
+    "category": "flpCommonLaw",
+    "question": "Who serves as the head of Florida's Department of Financial Services under state law?",
+    "options": [
+      "Chief Financial Officer",
+      "Insurance Commissioner",
+      "Attorney General",
+      "Secretary of State"
+    ],
+    "explanation": "Section 20.121 makes the Chief Financial Officer the head of DFS. The insurance regulator has a separate role within the statutory structure.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/20.121",
+      "locator": "Opening paragraph",
+      "fact": "Head of DFS is the Chief Financial Officer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-005",
+    "category": "flpCommonLaw",
+    "question": "A Florida applicant wants to solicit personal insurance for an insurer. What credentials are required?",
+    "options": [
+      "Appropriate license and appointment",
+      "License and producer association membership",
+      "Appointment and securities registration",
+      "License and a surplus lines bond"
+    ],
+    "explanation": "Florida requires both the applicable license and appointment to act as an insurance agent. Association membership does not replace an appointment.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.112",
+      "locator": "Subsection (1)(a)",
+      "fact": "Agent must be licensed and appointed to transact or solicit insurance.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-006",
+    "category": "flpCommonLaw",
+    "question": "Which activity is insurance solicitation under Florida law, even before a policy is issued?",
+    "options": [
+      "Recommending specific coverage",
+      "Scheduling an office appointment",
+      "Scanning a signed policy",
+      "Updating an agency mailing list"
+    ],
+    "explanation": "Describing or recommending insurance coverage to induce its purchase falls within solicitation. Merely handling an administrative task does not describe the sales conduct tested here.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.112",
+      "locator": "Subsection (1)(b)",
+      "fact": "Solicitation includes describing benefits and recommending coverage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-007",
+    "category": "flpCommonLaw",
+    "question": "A Florida agent changes her business email address. When must she notify DFS in writing?",
+    "options": [
+      "Within 30 days",
+      "Within 10 days",
+      "Within 60 days",
+      "At the next license renewal"
+    ],
+    "explanation": "Section 626.551 requires written notice within 30 days of specified contact changes, including business email. Waiting for renewal does not satisfy that deadline.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.551",
+      "locator": "Notice of change",
+      "fact": "Written notice to DFS within 30 days of email/contact changes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-008",
+    "category": "flpCommonLaw",
+    "question": "How long must a Florida agent generally retain required policy records after policy expiration?",
+    "options": [
+      "Five years",
+      "Three years",
+      "One year",
+      "Seven years"
+    ],
+    "explanation": "Section 626.748 requires policy records for at least five years after expiration. Premium-payment accounting has a separate retention rule.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.748",
+      "locator": "Agent records",
+      "fact": "Policy records retained at least five years after expiration.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-009",
+    "category": "flpCommonLaw",
+    "question": "Where may a Florida agent keep policy records when they are stored electronically?",
+    "options": [
+      "Readily accessible to the department",
+      "Only on an office desktop computer",
+      "Only at the insurer headquarters",
+      "At a custodian inaccessible to DFS"
+    ],
+    "explanation": "The statute permits electronic or photographic storage when records are readily accessible to the department. It does not require a particular office computer.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.748",
+      "locator": "Agent records",
+      "fact": "Records may be electronic or photographic if readily accessible to department.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-010",
+    "category": "flpCommonLaw",
+    "question": "An agent receives client premiums for an insurer without an appointment. Where must those funds go?",
+    "options": [
+      "Separate trust account",
+      "Agency operating account",
+      "Personal savings account",
+      "Commission advance account"
+    ],
+    "explanation": "Section 626.561 requires a separate account for premiums received for an insurer with which the agent is not appointed, subject to the statutory surplus-lines exception.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.561",
+      "locator": "Subsection (2)",
+      "fact": "Separate account for premiums for insurer not appointed; surplus lines exception.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-011",
+    "category": "flpCommonLaw",
+    "question": "What period governs Florida agents' records of premium payments, measured from each payment?",
+    "options": [
+      "At least three years",
+      "At least one year",
+      "At least five years",
+      "At least seven years"
+    ],
+    "explanation": "Premium-payment records under section 626.561 must be kept for at least three years after payment. This differs from policy-record retention after expiration.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.561",
+      "locator": "Subsection (2)",
+      "fact": "Premium payment records retained three years after payment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-012",
+    "category": "flpCommonLaw",
+    "question": "Which circumstance requires Florida DFS disciplinary action against an insurance agent under section 626.611?",
+    "options": [
+      "Misappropriating client premium funds",
+      "Declining an insurer appointment offer",
+      "Charging an insurer-approved premium",
+      "Refusing a lawful commission rebate"
+    ],
+    "explanation": "Misappropriation or conversion of money belonging to others is a compulsory disciplinary ground. Choosing not to offer a permitted rebate is not that misconduct.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.611",
+      "locator": "Subsection (1), misappropriation ground",
+      "fact": "Misappropriation or conversion of funds is compulsory disciplinary ground.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-013",
+    "category": "flpCommonLaw",
+    "question": "A Florida agent offers a lawful commission rebate. What treatment must the schedule provide?",
+    "options": [
+      "Same terms within the actuarial class",
+      "Higher rebates for personal friends",
+      "Different terms based on occupation",
+      "Rebates only for long-standing clients"
+    ],
+    "explanation": "A permitted rebate must be available to all insureds in the same actuarial class under a uniform schedule. Favoring friends or occupations conflicts with those conditions.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.572",
+      "locator": "Subsection (1)(a)-(c),(f)",
+      "fact": "Rebate available to all same actuarial class; uniform schedule; no prohibited criteria.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-014",
+    "category": "flpCommonLaw",
+    "question": "Before rebating commissions under Florida law, where must the agent file the rebate schedule?",
+    "options": [
+      "With the insurer",
+      "With the county clerk",
+      "With the guaranty association",
+      "With the premium finance company"
+    ],
+    "explanation": "The rebate schedule must be filed with the insurer. The statute also permits the insurer to prohibit agents from rebating its commissions.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.572",
+      "locator": "Subsection (1)(b),(d)",
+      "fact": "Schedule filed with insurer; insurer may prohibit rebating.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-015",
+    "category": "flpCommonLaw",
+    "question": "A Florida agent offers a rebate only if the client buys unrelated office supplies. What is wrong?",
+    "options": [
+      "Collateral business conditions are prohibited",
+      "Every commission rebate is prohibited",
+      "Rebates require an unpaid claim first",
+      "Office supplies must be bought from the insurer"
+    ],
+    "explanation": "Florida prohibits making the rebate contingent on the purchase of collateral business. Rebates are not universally banned; they must meet the statutory conditions.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.572",
+      "locator": "Subsection (3)",
+      "fact": "No rebate contingent on purchase of collateral business.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-016",
+    "category": "flpCommonLaw",
+    "question": "An agent falsely describes a policy exclusion as covered to secure a sale. Which violation applies?",
+    "options": [
+      "Misrepresentation of policy benefits",
+      "Unlawful rebating of commissions",
+      "Sliding of ancillary coverage",
+      "Defamation of another insurer"
+    ],
+    "explanation": "Knowingly misrepresenting policy benefits or terms is an unfair insurance practice. No extra coverage charge or commission return is described here.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(a)",
+      "fact": "Misrepresentation of policy benefits, conditions or terms prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-017",
+    "category": "flpCommonLaw",
+    "question": "A Florida agent uses false comparisons to persuade a client to replace insurance. What is this practice?",
+    "options": [
+      "Twisting",
+      "Sliding",
+      "Rebating",
+      "Coercion"
+    ],
+    "explanation": "Twisting uses misleading representations or comparisons to induce a policy change. Sliding concerns unauthorized or falsely described ancillary coverage.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(l)",
+      "fact": "Misleading comparisons to induce lapse, surrender, exchange or conversion constitute twisting.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-018",
+    "category": "flpCommonLaw",
+    "question": "An agent says optional roadside coverage is legally required with an auto policy. Which practice is illustrated?",
+    "options": [
+      "Sliding",
+      "Churning",
+      "Defamation",
+      "Boycott"
+    ],
+    "explanation": "Representing ancillary coverage as required by law when it is not is sliding. The question concerns how the add-on is sold, not its usefulness.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(z)1",
+      "fact": "Sliding includes ancillary coverage falsely represented as required by law.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-019",
+    "category": "flpCommonLaw",
+    "question": "An agent adds an optional policy rider and charge without the buyer's informed consent. Which violation applies?",
+    "options": [
+      "Sliding",
+      "Twisting",
+      "Rebating",
+      "Defamation"
+    ],
+    "explanation": "Charging for ancillary coverage without informed consent is sliding. No replacement of an existing policy is needed for this violation.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(z)3",
+      "fact": "Sliding includes charging ancillary product without informed consent.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-020",
+    "category": "flpCommonLaw",
+    "question": "An insurer spreads malicious false statements about a rival's finances to hurt its business. Which practice applies?",
+    "options": [
+      "Defamation",
+      "Coercion",
+      "Twisting",
+      "Unlawful rebating"
+    ],
+    "explanation": "False, malicious criticism of an insurer's financial condition calculated to injure it is defamation under the insurance code.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(c)",
+      "fact": "False malicious critical statement about insurer financial condition calculated to injure is defamation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-021",
+    "category": "flpCommonLaw",
+    "question": "Several insurers agree to block a competitor's business to restrain insurance trade. Which prohibition is implicated?",
+    "options": [
+      "Boycott, coercion and intimidation",
+      "Misrepresentation of policy benefits",
+      "Unfair claim settlement practices",
+      "False professional designations"
+    ],
+    "explanation": "Concerted conduct resulting in an unreasonable restraint or monopoly in insurance trade falls under the boycott, coercion and intimidation prohibition.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(d)",
+      "fact": "Concerted boycott/coercion/intimidation causing unreasonable restraint or monopoly prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-022",
+    "category": "flpCommonLaw",
+    "question": "A Florida insurer routinely denies claims without reasonably investigating available information. Which duty does this violate?",
+    "options": [
+      "Fair claim settlement standards",
+      "Uniform commission rebate schedules",
+      "Agent appointment requirements",
+      "Insurer certificate renewal rules"
+    ],
+    "explanation": "Denying claims without reasonable investigation based on available information, as a general business practice, is an unfair claim settlement practice.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(i)3.d",
+      "fact": "General business practice of denying claims without reasonable investigation prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-023",
+    "category": "flpCommonLaw",
+    "question": "Which communication must an insurer treat as a complaint for Florida's complaint-record requirement?",
+    "options": [
+      "Written expression of a grievance",
+      "Routine request for a policy copy",
+      "Application for additional coverage",
+      "Notice of a changed mailing address"
+    ],
+    "explanation": "For this requirement, a complaint is a written communication primarily expressing a grievance. Administrative requests do not necessarily express dissatisfaction.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(j)",
+      "fact": "Complaint is written communication primarily expressing grievance.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-024",
+    "category": "flpCommonLaw",
+    "question": "An insurer refuses home coverage solely because the applicant lawfully owns a firearm. What does Florida law provide?",
+    "options": [
+      "That underwriting basis is prohibited",
+      "That decision requires a premium refund",
+      "That decision is mandatory for renters",
+      "That basis is allowed with advance notice"
+    ],
+    "explanation": "Florida prohibits denying or canceling coverage based on lawful firearm ownership. The statute separately allows voluntarily purchased supplemental coverage for firearm-related losses.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(g), firearm provisions",
+      "fact": "Denial/cancellation based on lawful firearm ownership prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-025",
+    "category": "flpCommonLaw",
+    "question": "A Florida insurer conditions coverage on a compulsory power of attorney to settle every claim. What is the rule?",
+    "options": [
+      "Such compulsory authority is prohibited",
+      "Such authority replaces a claims license",
+      "Such authority is required for financed policies",
+      "Such authority is valid if printed prominently"
+    ],
+    "explanation": "The statute prohibits compulsory powers of attorney in insurance. Separate informed authority meeting the statute is different from making it a condition of coverage.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(y)",
+      "fact": "Compulsory power of attorney prohibited; separate informed authority conditions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-026",
+    "category": "flpCommonLaw",
+    "question": "A Florida agent advertises a credential that falsely implies specialized insurance training. Which practice is implicated?",
+    "options": [
+      "Misleading professional designation",
+      "Unlawful sharing of commissions",
+      "Failure to maintain an appointment",
+      "Unauthorized premium financing"
+    ],
+    "explanation": "Using a designation that falsely implies special insurance expertise or training is an unfair practice. Merely displaying the label does not establish an appointment or finance arrangement.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(ff)",
+      "fact": "False or misleading designation suggesting specialized insurance expertise prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-027",
+    "category": "flpCommonLaw",
+    "question": "An agent submits a fictitious insurance application to collect a commission. Which Florida prohibition directly applies?",
+    "options": [
+      "False or fraudulent applications",
+      "Failure to acknowledge claim notices",
+      "Misuse of a compulsory power of attorney",
+      "Discrimination in commission rebates"
+    ],
+    "explanation": "Section 626.9541 prohibits knowingly submitting a false or fraudulent application to receive a fee or commission. It is not necessary for a loss claim to follow.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
+      "locator": "Subsection (1)(k)",
+      "fact": "Knowingly false application for fee or commission prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-028",
+    "category": "flpCommonLaw",
+    "question": "What makes an insurer authorized to transact insurance in Florida under section 624.09?",
+    "options": [
+      "Current certificate of authority from OIR",
+      "Agency license issued to a local agent",
+      "Membership in a producer trade association",
+      "Registration of its business name alone"
+    ],
+    "explanation": "An authorized insurer holds a subsisting certificate of authority from the Office of Insurance Regulation. An agent license or business registration is not that authority.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0624/Sections/0624.09.html",
+      "locator": "Subsections (1)-(2)",
+      "fact": "Authorized insurer holds subsisting certificate of authority issued by OIR.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

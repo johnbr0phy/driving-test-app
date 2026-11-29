@@ -126,6 +126,7 @@ export function getShareCard(id: string, language = "en"): ShareCard | undefined
 
 // Light-mode exam brand colours, matching globals.css.
 const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
+  flpersonal: { color: "hsl(78, 10%, 38%)", tint: "hsl(78, 10%, 96%)" },
   ukwolvph: { color: "hsl(3, 87%, 48%)", tint: "hsl(3, 40%, 96%)" },
   "schoolbus": { color: "hsl(12, 14%, 46%)", tint: "hsl(12, 14%, 95%)" },
   "sgpgi": { color: "hsl(248, 85%, 40%)", tint: "hsl(248, 40%, 96%)" },

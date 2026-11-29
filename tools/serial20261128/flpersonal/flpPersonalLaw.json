@@ -34,5 +34,329 @@
       "fact": "PIP motor-vehicle definition requires four or more wheels and highway-use criteria.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "FLPER-LAW-003",
+    "category": "flpPersonalLaw",
+    "question": "Ignoring deductibles and limits, what does Florida PIP pay toward $1,500 in qualifying medical expenses?",
+    "options": [
+      "$1,200",
+      "$900",
+      "$1,350",
+      "$1,500"
+    ],
+    "explanation": "Florida PIP generally pays 80% of qualifying reasonable medical expenses. With no deductible or limit affecting this example, $1,500 multiplied by 0.80 equals $1,200.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.736",
+      "locator": "Subsection (1)(a)",
+      "fact": "PIP medical benefit is 80 percent of reasonable medically necessary expenses.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-004",
+    "category": "flpPersonalLaw",
+    "question": "For Florida PIP medical benefits, when must initial qualifying care generally occur after the accident?",
+    "options": [
+      "Within 14 days",
+      "Within 30 days",
+      "Within 60 days",
+      "Within 90 days"
+    ],
+    "explanation": "The statute requires initial services and care within 14 days after the motor vehicle accident. Later qualifying follow-up care has additional conditions.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.736",
+      "locator": "Subsection (1)(a)1",
+      "fact": "Initial services and care must occur within 14 days.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-005",
+    "category": "flpPersonalLaw",
+    "question": "Which service is expressly excluded from Florida PIP medical benefits, regardless of who provides it?",
+    "options": [
+      "Massage therapy",
+      "Diagnostic imaging",
+      "Emergency transport",
+      "Dental treatment"
+    ],
+    "explanation": "Section 627.736 expressly excludes massage and acupuncture. Other listed services can qualify when their statutory medical-necessity and provider requirements are met.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.736",
+      "locator": "Subsection (1)(a)5",
+      "fact": "Medical benefits do not include massage or acupuncture regardless of provider.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-006",
+    "category": "flpPersonalLaw",
+    "question": "A Florida driver buys bodily injury liability but wants to reject UM coverage. What is required?",
+    "options": [
+      "Named insured's written rejection",
+      "Agent's oral confirmation alone",
+      "Lienholder's written rejection",
+      "Insurer's underwriting notation alone"
+    ],
+    "explanation": "Florida requires UM with the applicable bodily injury liability coverage unless a named insured rejects it in writing in the prescribed manner. An agent's oral statement does not replace that rejection.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.727",
+      "locator": "Subsection (1)",
+      "fact": "Named insured may reject UM in writing on approved form.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-007",
+    "category": "flpPersonalLaw",
+    "question": "An insurer cancels an ordinary Florida personal auto policy for unpaid premiums. What minimum notice generally applies?",
+    "options": [
+      "10 days",
+      "20 days",
+      "30 days",
+      "45 days"
+    ],
+    "explanation": "Section 627.728 requires at least 10 days' notice with the reason when cancellation is for nonpayment. Premium-finance cancellations following their separate statute have a distinct procedure.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.728",
+      "locator": "Subsection (3)(a),(c)",
+      "fact": "Nonpayment cancellation requires at least 10 days notice; finance exception separate.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-008",
+    "category": "flpPersonalLaw",
+    "question": "Florida catastrophic ground cover collapse requires structural damage and visible collapse. What governmental action is also required?",
+    "options": [
+      "Condemnation and an order to vacate",
+      "Approval of a repair permit",
+      "Declaration of a statewide emergency",
+      "Designation as a flood hazard area"
+    ],
+    "explanation": "The statutory definition requires all four conditions, including condemnation and an order to vacate from the authorized agency. A repair permit alone does not meet that condition.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/627.706.html",
+      "locator": "Subsection (2)(a)1-4",
+      "fact": "CGCC requires abrupt collapse, visible depression, structural damage, condemnation and vacate order.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-009",
+    "category": "flpPersonalLaw",
+    "question": "How must Florida property insurers treat sinkhole-loss coverage beyond catastrophic ground cover collapse coverage?",
+    "options": [
+      "Offer it for an additional premium",
+      "Include it without an additional premium",
+      "Offer it only after a collapse claim",
+      "Replace it with flood coverage"
+    ],
+    "explanation": "Authorized property insurers must make sinkhole-loss coverage available for an appropriate additional premium. This is different from required catastrophic ground cover collapse protection.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/627.706.html",
+      "locator": "Subsection (1)(a)-(b)",
+      "fact": "CGCC required; sinkhole coverage made available for appropriate additional premium.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-010",
+    "category": "flpPersonalLaw",
+    "question": "When does Florida's statutory hurricane period end after the last statewide hurricane watch or warning terminates?",
+    "options": [
+      "72 hours later",
+      "24 hours later",
+      "48 hours later",
+      "Immediately upon termination"
+    ],
+    "explanation": "For residential hurricane coverage, the period ends 72 hours after termination of the last hurricane watch or warning issued for any part of Florida.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.4025",
+      "locator": "Subsection (2)(c)2",
+      "fact": "Hurricane duration ends 72 hours after last watch or warning for any Florida area terminates.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-011",
+    "category": "flpPersonalLaw",
+    "question": "At issuance and renewal, what wind-related information must Florida residential insurers give applicants or policyholders?",
+    "options": [
+      "Available mitigation premium discounts",
+      "Guaranteed reimbursement for new shutters",
+      "Required choice of a roofing contractor",
+      "Expected dates of the next hurricanes"
+    ],
+    "explanation": "Insurers must notify applicants or policyholders of available mitigation discounts and related adjustments using the prescribed form. The notice describes ways to reduce windstorm premiums.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.711",
+      "locator": "Subsection (1)",
+      "fact": "Notice of availability/range of wind mitigation discounts at issuance and renewal.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-012",
+    "category": "flpPersonalLaw",
+    "question": "A Florida condo owner paid a property deductible for one loss. What deductible applies to its loss assessment?",
+    "options": [
+      "No additional deductible",
+      "Another full property deductible",
+      "Half the property deductible",
+      "A separate percentage deductible"
+    ],
+    "explanation": "If a deductible was or will be applied to other property loss from the same direct loss, section 627.714 bars an additional loss-assessment deductible.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.714",
+      "locator": "Subsection (1)",
+      "fact": "No loss-assessment deductible if deductible applied to other property loss from same direct loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-013",
+    "category": "flpPersonalLaw",
+    "question": "For Florida condo loss assessments, which coverage limit governs a storm loss assessed months afterward?",
+    "options": [
+      "Limit effective one day before the storm",
+      "Limit effective when the bill arrives",
+      "Highest limit purchased during the year",
+      "Limit requested after the damage inspection"
+    ],
+    "explanation": "The applicable limit is the loss-assessment limit in effect one day before the occurrence. Increasing coverage after the event does not increase protection for that loss.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.714",
+      "locator": "Subsection (2)",
+      "fact": "Loss assessment limit in effect one day before occurrence controls regardless of assessment date.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-014",
+    "category": "flpPersonalLaw",
+    "question": "Both parties attend an eligible Florida property-claim mediation under section 627.7015. Who generally pays conference costs?",
+    "options": [
+      "Insurer",
+      "Policyholder",
+      "Mediator's licensing board",
+      "County clerk"
+    ],
+    "explanation": "The insurer generally bears the cost of conducting the mediation conference. The statute has exceptions such as rescheduling after a policyholder fails to appear.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.7015",
+      "locator": "Subsection (3)",
+      "fact": "Insurer bears mediation conference cost subject to statutory exceptions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-015",
+    "category": "flpPersonalLaw",
+    "question": "A Florida premium-finance agreement grants cancellation authority. What must precede cancellation for a missed installment?",
+    "options": [
+      "At least 10 days' written intent notice",
+      "Immediate notice after cancellation takes effect",
+      "A signed release from every insured",
+      "At least 45 days' oral warning"
+    ],
+    "explanation": "The finance company must mail the insured at least 10 days' written notice of intent to cancel, allowing payment of the defaulted installment. It then follows the statutory cancellation procedure.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/627.848.html",
+      "locator": "Subsection (1)(a)1-2",
+      "fact": "At least10 days written intent notice before finance cancellation request.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-016",
+    "category": "flpPersonalLaw",
+    "question": "An admitted Florida property insurer is insolvent and ordered liquidated. Which organization processes eligible covered claims?",
+    "options": [
+      "Florida Insurance Guaranty Association",
+      "Citizens Property Insurance Corporation",
+      "Florida Automobile Joint Underwriting Association",
+      "Florida Life and Health Insurance Guaranty Association"
+    ],
+    "explanation": "FIGA processes covered claims of insolvent member property and casualty insurers. Coverage remains subject to the applicable policy and statutory limitations.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/receiver/guide-to-the-receivership-process/floridainsuranceguarantyassociations",
+      "locator": "DFS guaranty association overview, FIGA paragraph",
+      "fact": "FIGA processes covered claims of insolvent member property/casualty insurers ordered liquidated.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-017",
+    "category": "flpPersonalLaw",
+    "question": "A comparable private-market offer is 15% above Citizens' premium. Does that satisfy Citizens' new-applicant market-availability test?",
+    "options": [
+      "No, the offer is within its threshold",
+      "Yes, any higher premium qualifies",
+      "Yes, the applicant may elect either insurer",
+      "No, private offers must be cheaper"
+    ],
+    "explanation": "Citizens states that a comparable private-market offer within 20% of its premium makes a new applicant ineligible under this test. Underwriting and other eligibility rules also apply.",
+    "source": {
+      "url": "https://securesupport.citizensfla.com/app/answers/detail/a_id/2706/kw/residences",
+      "locator": "Citizens Answer2706 eligibility criteria, updated2026-08-26",
+      "fact": "Comparable private offer within20 percent defeats new applicant market availability criterion.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-018",
+    "category": "flpPersonalLaw",
+    "question": "A licensed Florida driver cannot buy auto insurance through ordinary companies. Which residual market may help?",
+    "options": [
+      "Florida Automobile Joint Underwriting Association",
+      "Florida Insurance Guaranty Association",
+      "Citizens Property Insurance Corporation",
+      "Florida Workers' Compensation Joint Underwriting Association"
+    ],
+    "explanation": "FAJUA serves licensed drivers and vehicle owners unable to buy automobile insurance from other companies. It is a residual market, not a guaranty fund for insolvent insurers.",
+    "source": {
+      "url": "https://fajua.org/",
+      "locator": "FAJUA opening description",
+      "fact": "FAJUA available to licensed drivers and owners unable to buy insurance elsewhere.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-019",
+    "category": "flpPersonalLaw",
+    "question": "Under Florida's hurricane definition, when is interior rain damage included in hurricane coverage?",
+    "options": [
+      "Wind first creates the entry opening",
+      "Water seeps through an intact foundation",
+      "Rain enters an intentionally open window",
+      "Groundwater rises through an intact floor"
+    ],
+    "explanation": "The statutory definition includes interior damage when the direct force of the windstorm first damages the building and creates the opening through which rain enters.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.4025",
+      "locator": "Subsection (2)(a)",
+      "fact": "Interior rain damage included if windstorm first damages building causing entry opening.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-020",
+    "category": "flpPersonalLaw",
+    "question": "Ignoring limits, what Florida PIP disability benefit applies to $1,000 of covered lost gross income?",
+    "options": [
+      "$600",
+      "$800",
+      "$750",
+      "$1,000"
+    ],
+    "explanation": "PIP disability benefits include 60% of covered lost gross income. Multiplying $1,000 by 0.60 gives $600, before any other applicable policy limitations.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.736",
+      "locator": "Subsection (1)(b)",
+      "fact": "Disability benefit60 percent covered lost gross income.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

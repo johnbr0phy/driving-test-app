@@ -44,6 +44,45 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  flpersonal: {
+  answer: "Florida's 20-44 Personal Lines Agent exam covers personal property and casualty policies, insurance concepts, policy provisions and Florida law. Pearson's current outline specifies 100 scored questions plus 8 unscored pretest questions in two hours, and the candidate handbook sets a 70% pass mark. Tigertest provides four shorter 50-question practice tests and four topic sets using the outline effective January 2026.",
+  rows: [
+    {
+      label: "Real exam",
+      value: "100 scored plus 8 unscored pretest questions"
+    },
+    {
+      label: "Time",
+      value: "2 hours"
+    },
+    {
+      label: "Pass mark",
+      value: "70%"
+    },
+    {
+      label: "Practice",
+      value: "200 original questions; four 50-question tests"
+    },
+    {
+      label: "Scope",
+      value: "20-44 personal noncommercial risks; separate from 2-20 general lines"
+    },
+    {
+      label: "Edition",
+      value: "January 2026 outline; new outline begins January 1, 2027"
+    },
+    {
+      label: "Access",
+      value: "Free to start; one-time US $9.99 Premium unlocks locked steps and full statistics"
+    }
+  ],
+  basedOn: "Pearson Florida 121003, PDF pages 17-19, and candidate handbook, checked November 29, 2026",
+  source: {
+    name: "Pearson Florida insurance content outlines",
+    url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf"
+  },
+  tigertest: "Tigertest has four topic training sets and four nonoverlapping 50-question practice blocks. These shorter blocks have no pretest questions or exam clock. Start free; Premium is a one-time US $9.99 purchase."
+},
   fmgadmin: {
     answer: "The Fortinet NSE 6 FortiManager 7.6 Administrator exam assesses centralized administration of FortiGate devices using FortiManager. It has 30 to 40 questions in 70 minutes and reports pass or fail; Fortinet does not publish a numeric passing cutoff. The current product versions are FortiManager 7.6.1 and FortiOS 7.6.",
     rows: [

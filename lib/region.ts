@@ -159,6 +159,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   txpersonal: "US",
   ccht: "US",
   schoolbus: "US",
+  flpersonal: "US",
   flhealth: "US",
   txlifeonly: "US",
   uklitu: "UK", uknmc: "UK", ukseru: "UK", ukcabseru: "UK", ukdrone: "UK", uksqe1: "UK", aatl2: "UK", cemap: "UK", ukcemap2: "UK",
@@ -204,7 +205,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
   "nccptcpt",
-  "flhealth", "txlifeonly",
+  "flpersonal", "flhealth", "txlifeonly",
   "ccht",
   "txpersonal",
   "faaama",

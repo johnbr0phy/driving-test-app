@@ -52,5 +52,959 @@
       "fact": "Peril is something causing or potentially causing injury, loss or destruction.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "FLPER-CON-004",
+    "category": "flpConcepts",
+    "question": "Which situation presents a pure risk for a homeowner, rather than a speculative risk?",
+    "options": [
+      "Storm damage to a garage",
+      "Property speculation",
+      "Gain from buying vacant land",
+      "Construction profits"
+    ],
+    "explanation": "Pure risk permits loss or no loss, without an opportunity for gain.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.6, Pure risk and speculative risk",
+      "fact": "Pure risk has no gain opportunity.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-005",
+    "category": "flpConcepts",
+    "question": "A buyer purchases land hoping its price rises. How is this financial exposure classified?",
+    "options": [
+      "Speculative risk",
+      "Pure property risk",
+      "Accidental bodily injury",
+      "Physical hazard"
+    ],
+    "explanation": "The investment can produce a profit or a loss, making the risk speculative.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.6, Pure risk and speculative risk",
+      "fact": "Speculative risk permits gain or loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-006",
+    "category": "flpConcepts",
+    "question": "Why can many households share the cost of losses through an insurance pool?",
+    "options": [
+      "Contributions fund members' losses",
+      "Equal payments to every insured",
+      "Identical damage across homes",
+      "Accident prevention by premiums"
+    ],
+    "explanation": "Pooling spreads losses across contributors, replacing uncertain individual losses with more predictable contributions.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.6, Pooling and Diversification",
+      "fact": "Pooling spreads losses across participating members.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-007",
+    "category": "flpConcepts",
+    "question": "What does the law of large numbers help insurers predict as independent exposures increase?",
+    "options": [
+      "Total losses across the group",
+      "Identity of the next claimant",
+      "Exact dates of future claims",
+      "Losses for each individual home"
+    ],
+    "explanation": "Larger pools make aggregate loss experience more predictable.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.7, law of large numbers",
+      "fact": "Larger pools improve aggregate predictability.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-008",
+    "category": "flpConcepts",
+    "question": "Why is insuring houses concentrated along one hurricane path harder to diversify?",
+    "options": [
+      "One event can damage many homes",
+      "One premium is due per house",
+      "Claims follow completed repairs",
+      "Each building was bought separately"
+    ],
+    "explanation": "Related catastrophe losses undermine the independence that makes pooling effective.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.9, Conditions for Insurability",
+      "fact": "Correlated losses reduce diversification.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-009",
+    "category": "flpConcepts",
+    "question": "An insurer counts twenty kitchen fires during a year. Which loss measure is being described?",
+    "options": [
+      "Frequency of loss",
+      "Severity of loss",
+      "Amount of indemnity",
+      "Replacement valuation"
+    ],
+    "explanation": "Frequency measures how often losses occur during a period.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.230, Loss Frequency",
+      "fact": "Frequency measures number of losses.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-010",
+    "category": "flpConcepts",
+    "question": "Two areas have equal claim counts, but one has larger claims. Which measure differs?",
+    "options": [
+      "Loss severity",
+      "Loss frequency",
+      "Number of exposures",
+      "Length of policy term"
+    ],
+    "explanation": "Severity measures the size of losses.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.230, Loss Severity",
+      "fact": "Severity measures loss size.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-011",
+    "category": "flpConcepts",
+    "question": "Higher-risk homeowners seek more coverage than lower-risk homeowners. Which insurance problem does this illustrate?",
+    "options": [
+      "Adverse selection",
+      "Depreciation",
+      "Risk pooling",
+      "Retrospective rating"
+    ],
+    "explanation": "Adverse selection describes greater demand for insurance among people with higher loss probabilities.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Adverse Selection",
+      "fact": "Higher-risk people seek greater coverage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-012",
+    "category": "flpConcepts",
+    "question": "Which prospective loss best meets the accidental-loss condition for an ordinarily insurable risk?",
+    "options": [
+      "Unexpected hail damage",
+      "Planned demolition damage",
+      "Routine battery deterioration",
+      "Expected tire wear"
+    ],
+    "explanation": "Unexpected hail is accidental; planned damage and predictable wear are not.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed pp.9-10, Conditions for Insurability",
+      "fact": "Insurable losses ordinarily must be accidental.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-013",
+    "category": "flpConcepts",
+    "question": "Why must an insurer be able to determine whether a claimed loss occurred?",
+    "options": [
+      "To establish a basis for payment",
+      "To guarantee a profit",
+      "To avoid collecting premium",
+      "To identify future claimants"
+    ],
+    "explanation": "Verifiable losses give the insurer an objective basis for deciding claims.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.10, final condition for insurability",
+      "fact": "Loss occurrence and severity must be determinable.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-014",
+    "category": "flpConcepts",
+    "question": "An owner deliberately damages insured furniture to collect payment. Which hazard does this illustrate?",
+    "options": [
+      "Moral hazard",
+      "Morale hazard",
+      "Physical hazard",
+      "Unavoidable natural hazard"
+    ],
+    "explanation": "Deliberate loss creation for financial gain illustrates moral hazard.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed pp.11-12, Moral Hazard",
+      "fact": "Moral hazard includes deliberate loss creation for gain.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-015",
+    "category": "flpConcepts",
+    "question": "Insurance makes an owner indifferent to securing a bicycle. Which hazard describes that attitude?",
+    "options": [
+      "Morale hazard",
+      "Moral hazard",
+      "Physical deterioration",
+      "Speculative investment risk"
+    ],
+    "explanation": "Morale hazard concerns reduced care because insurance is available.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
+      "locator": "Printed p.12, moral and morale distinction",
+      "fact": "Morale hazard is diminished loss-prevention incentive.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-016",
+    "category": "flpConcepts",
+    "question": "Which observation at a home inspection is an example of a physical hazard?",
+    "options": [
+      "Loose steps at an entrance",
+      "False claim history",
+      "Indifference to security",
+      "Expectation of payment after theft"
+    ],
+    "explanation": "Loose steps are a tangible condition increasing injury risk. Dishonesty and indifference concern different hazards.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Inspections, Underwriting Inspection",
+      "fact": "Unrepaired steps are property hazards considered during underwriting.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-017",
+    "category": "flpConcepts",
+    "question": "A covered fire ruins furniture and forces temporary relocation. Which expense represents the direct property loss?",
+    "options": [
+      "Replacing burned chairs",
+      "Extra hotel accommodation",
+      "Additional restaurant meals",
+      "Temporary apartment rent"
+    ],
+    "explanation": "Damage to the chairs is direct physical loss; displacement expenses arise from its consequences.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Direct Loss",
+      "fact": "Direct loss is damage to property caused by a covered peril.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-018",
+    "category": "flpConcepts",
+    "question": "A covered fire displaces a family. Which amount represents an additional financial consequence of that damage?",
+    "options": [
+      "Extra lodging costs",
+      "Burned cabinets",
+      "Scorched carpeting",
+      "Smoke-stained bedroom walls"
+    ],
+    "explanation": "Extra lodging is a consequential expense from loss of use, rather than damage to the building itself.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Coverage, Additional Living Expenses",
+      "fact": "ALE indemnifies reasonable excess expenses caused by covered displacement.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-019",
+    "category": "flpConcepts",
+    "question": "Which valuation basis replaces damaged property without subtracting an amount for its age or wear?",
+    "options": [
+      "Replacement cost",
+      "Actual cash value",
+      "Current resale value",
+      "Remaining salvage value"
+    ],
+    "explanation": "Replacement cost does not deduct depreciation, although applicable policy limits still control payment.",
+    "source": {
+      "url": "https://www.tdi.texas.gov/consumer/home-insurance-glossary.html",
+      "locator": "Replacement cost",
+      "fact": "Replacement cost excludes depreciation deductions and remains subject to limits.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-020",
+    "category": "flpConcepts",
+    "question": "Which valuation of a house includes the land when estimating its current sale value?",
+    "options": [
+      "Market value",
+      "Reconstruction cost",
+      "Depreciated building cost",
+      "Demolition salvage value"
+    ],
+    "explanation": "Market value includes land, which is separate from the expense of rebuilding the structure.",
+    "source": {
+      "url": "https://www.tdi.texas.gov/consumer/home-insurance-glossary.html",
+      "locator": "Market value",
+      "fact": "Market value includes the price of land.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-021",
+    "category": "flpConcepts",
+    "question": "A damaged boat still has parts that can be sold. What does their remaining value represent?",
+    "options": [
+      "Salvage",
+      "Depreciation",
+      "Coinsurance",
+      "Replacement cost"
+    ],
+    "explanation": "Salvage is value recoverable from property after a loss.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Salvage",
+      "fact": "Salvage is post-loss recoverable value.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-022",
+    "category": "flpConcepts",
+    "question": "What explains a sofa losing value through years of ordinary use, before any insured damage?",
+    "options": [
+      "Depreciation",
+      "Deductible",
+      "Cancellation",
+      "Coinsurance"
+    ],
+    "explanation": "Depreciation is loss of value through use and wear over time.",
+    "source": {
+      "url": "https://www.tdi.texas.gov/consumer/home-insurance-glossary.html",
+      "locator": "Depreciation",
+      "fact": "Use and wear reduce property value.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-023",
+    "category": "flpConcepts",
+    "question": "Which outcome best expresses the indemnity principle when an insurer settles a covered property loss?",
+    "options": [
+      "Restoring the prior financial position",
+      "Rewarding careful upkeep",
+      "Paying the full policy limit",
+      "Guaranteeing a future gain"
+    ],
+    "explanation": "Indemnity aims to restore the insured financially without creating a profit from the loss.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Indemnity, Principle of",
+      "fact": "Indemnity restores the approximate pre-loss financial position.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-024",
+    "category": "flpConcepts",
+    "question": "Who has an economic interest in preserving a house that can support Florida property insurance?",
+    "options": [
+      "Lender with an unpaid mortgage",
+      "Neighbor admiring its design",
+      "Agent seeking a commission",
+      "Tourist photographing it"
+    ],
+    "explanation": "A secured lender can suffer an actual financial loss if the property is destroyed. Mere admiration or an unrelated business hope is insufficient.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.405",
+      "locator": "Subsection (2)",
+      "fact": "Insurable interest requires an actual, lawful, substantial economic interest in preservation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-025",
+    "category": "flpConcepts",
+    "question": "What determines the size of a person's insurable interest in Florida property?",
+    "options": [
+      "Financial harm from its loss",
+      "Original price of the policy",
+      "Insurer's investment earnings",
+      "Total premiums paid to date"
+    ],
+    "explanation": "The measure is the extent of the insured's potential financial harm from loss or impairment of the property.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.405",
+      "locator": "Subsection (3)",
+      "fact": "Insurable interest is measured by potential damage to the insured from property loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-026",
+    "category": "flpConcepts",
+    "question": "A covered $4,600 loss has a $1,000 deductible and no other reductions. What does the insurer pay?",
+    "options": [
+      "$3,600",
+      "$4,600",
+      "$5,600",
+      "$1,000"
+    ],
+    "explanation": "The insured retains $1,000, leaving $3,600 payable by the insurer.",
+    "source": {
+      "url": "https://www.tdi.texas.gov/consumer/home-insurance-glossary.html",
+      "locator": "Deductible",
+      "fact": "The insured bears the deductible portion of a loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-027",
+    "category": "flpConcepts",
+    "question": "A homeowner chooses a larger deductible. What part of a future covered loss increases?",
+    "options": [
+      "Amount retained by the homeowner",
+      "Maximum promised by the insurer",
+      "Depreciation applied to the building",
+      "Replacement value of the contents"
+    ],
+    "explanation": "A larger deductible places more of the loss on the insured.",
+    "source": {
+      "url": "https://www.tdi.texas.gov/consumer/home-insurance-glossary.html",
+      "locator": "Deductible",
+      "fact": "The deductible is the insured's share before insurer payment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-028",
+    "category": "flpConcepts",
+    "question": "Covered damage is $18,000 with a $15,000 limit and no deductible. What is the maximum payment?",
+    "options": [
+      "$15,000",
+      "$18,000",
+      "$33,000",
+      "$3,000"
+    ],
+    "explanation": "The coverage limit caps this payment at $15,000, even though the covered damage is greater.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Coverage",
+      "fact": "Coverage is subject to the limits specified in the policy.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-029",
+    "category": "flpConcepts",
+    "question": "What does an annual aggregate limit restrict when several covered claims arise during one policy year?",
+    "options": [
+      "Combined payments for those claims",
+      "Deductible charged on each claim",
+      "Replacement price of every item",
+      "Time allowed to report each loss"
+    ],
+    "explanation": "An aggregate limit caps the combined covered amount payable for the relevant period.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Aggregate",
+      "fact": "Aggregate limits restrict total covered payments during a policy period.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-030",
+    "category": "flpConcepts",
+    "question": "Why does a property coinsurance clause require coverage tied to a percentage of the property's value?",
+    "options": [
+      "To encourage adequate insurance",
+      "To guarantee market value",
+      "To eliminate deductibles",
+      "To insure depreciation separately"
+    ],
+    "explanation": "Insurance-to-value requirements discourage underinsurance. Falling short can leave the insured responsible for part of a partial loss.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Replacement Cost vs Actual Cash Value",
+      "fact": "Insufficient insurance-to-value can reduce recovery for a partial loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-031",
+    "category": "flpConcepts",
+    "question": "A policy requires 80% of a $250,000 replacement value. What coverage amount satisfies that requirement?",
+    "options": [
+      "$200,000",
+      "$50,000",
+      "$250,000",
+      "$312,500"
+    ],
+    "explanation": "The stated requirement is $250,000 multiplied by 80%, or $200,000. The percentage is a term of this hypothetical policy.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Replacement Cost vs Actual Cash Value",
+      "fact": "A stated replacement-value percentage establishes required insurance.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-032",
+    "category": "flpConcepts",
+    "question": "What is the main purpose of an inflation guard provision in a homeowners policy?",
+    "options": [
+      "Raising insured values over time",
+      "Lowering each future deductible",
+      "Removing restrictions on valuables",
+      "Fixing future construction prices"
+    ],
+    "explanation": "Inflation guard increases insured values periodically; the increases may still lag construction costs.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Inflation Guard",
+      "fact": "Inflation guard increases values annually but does not guarantee adequate limits.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-033",
+    "category": "flpConcepts",
+    "question": "An occurrence definition includes injurious exposure to conditions. What does this show about the triggering event?",
+    "options": [
+      "It need not be a single impact",
+      "It needs a lawsuit",
+      "It must follow claim reporting",
+      "It requires intent to injure"
+    ],
+    "explanation": "Occurrence can encompass accidental injurious exposure, not just a single sudden collision.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Occurrence",
+      "fact": "An occurrence includes accidental injurious exposure to conditions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-034",
+    "category": "flpConcepts",
+    "question": "An insurer ends a policy before its scheduled renewal date. What is this action called?",
+    "options": [
+      "Cancellation",
+      "Nonrenewal",
+      "Reinstatement",
+      "Policy continuation"
+    ],
+    "explanation": "Cancellation terminates the current policy before renewal; nonrenewal concerns the next term.",
+    "source": {
+      "url": "https://www.tdi.texas.gov/consumer/home-insurance-glossary.html",
+      "locator": "Cancellation",
+      "fact": "Cancellation ends a policy before its renewal date.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-035",
+    "category": "flpConcepts",
+    "question": "An insurer lets the current term finish but declines another term. Which action has it taken?",
+    "options": [
+      "Nonrenewal",
+      "Midterm cancellation",
+      "Coverage endorsement",
+      "Retroactive rescission"
+    ],
+    "explanation": "Nonrenewal means declining to continue coverage for a subsequent policy term.",
+    "source": {
+      "url": "https://www.tdi.texas.gov/consumer/home-insurance-glossary.html",
+      "locator": "Non-renewal",
+      "fact": "Nonrenewal is a decision not to renew a policy.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-036",
+    "category": "flpConcepts",
+    "question": "Temporary insurance is arranged while the policy is prepared. Which document or agreement provides that coverage?",
+    "options": [
+      "Binder",
+      "Certificate of inspection",
+      "Premium audit worksheet",
+      "Proof of loss"
+    ],
+    "explanation": "A binder supplies temporary insurance. Florida permits binders to be oral or written.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.420",
+      "locator": "Subsection (1)",
+      "fact": "Binders are oral or written temporary insurance contracts.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-037",
+    "category": "flpConcepts",
+    "question": "An insured needs an agreed change to an existing policy's coverage. What records that amendment?",
+    "options": [
+      "Endorsement",
+      "Loss estimate",
+      "Receipt",
+      "Inspection certificate"
+    ],
+    "explanation": "An endorsement amends the policy by adding, changing or removing coverage terms.",
+    "source": {
+      "url": "https://content.naic.org/article/consumer-insight-what-insurance-endorsement-or-rider",
+      "locator": "What is an insurance endorsement or rider?",
+      "fact": "Endorsements amend an existing insurance contract.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-038",
+    "category": "flpConcepts",
+    "question": "A contractor asks for a certificate of insurance. What is its ordinary function?",
+    "options": [
+      "Evidence of existing coverage",
+      "Temporary insurance",
+      "Authority to settle claims",
+      "Amendment increasing policy limits"
+    ],
+    "explanation": "A certificate ordinarily evidences coverage; it does not independently amend the underlying contract.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/agents/compliance/general-lines-agents-customer-reps",
+      "locator": "Certificate of Insurance",
+      "fact": "Certificates provide evidence of insurance rather than independent changes to coverage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-039",
+    "category": "flpConcepts",
+    "question": "Which arrangement illustrates blanket property coverage rather than coverage confined to a single listed location?",
+    "options": [
+      "Coverage extending across several sites",
+      "Coverage issued for one named building",
+      "Coverage ending when a home is sold",
+      "Coverage limited to a scheduled painting"
+    ],
+    "explanation": "Blanket coverage extends across multiple locations or classes of property.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Blanket coverage",
+      "fact": "Blanket coverage can extend to more than one location or property class.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-040",
+    "category": "flpConcepts",
+    "question": "Under Homeowners Choice HC HO3 02 17, which condition makes a dwelling vacant?",
+    "options": [
+      "Missing necessities for residential use",
+      "Residents away on vacation",
+      "Ownership passing to a new buyer",
+      "Property being offered for sale"
+    ],
+    "explanation": "This specimen defines vacancy by missing amenities, adequate furnishings or utilities needed for residential occupancy. Lack of current habitation instead concerns its unoccupied definition.",
+    "source": {
+      "url": "https://hcpci.com/wp-content/uploads/2019/11/HO3_Special_Form_HC_HO3_02_17_STAMPED_16-21198.pdf",
+      "locator": "Definitions 17-18, PDF pp.2-3, HC HO3 02 17",
+      "fact": "Vacancy concerns missing residential necessities; unoccupancy concerns lack of habitation in this specimen.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-041",
+    "category": "flpConcepts",
+    "question": "A homeowner fails to take precautions a reasonably careful person would take. Which concept applies?",
+    "options": [
+      "Negligence by omission",
+      "Intentional damage",
+      "Strict liability",
+      "Speculative financial loss"
+    ],
+    "explanation": "Negligence can consist of failing to exercise reasonable care, including an omission.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/10/SJI-Civil-09-16-27-1.pdf",
+      "locator": "Instruction 401.4, PDF p.71",
+      "fact": "Negligence includes omission of reasonable care.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-042",
+    "category": "flpConcepts",
+    "question": "Two careless acts combine to cause injury. What is required for either to be a legal cause?",
+    "options": [
+      "Substantial contribution to the injury",
+      "Occurrence before any other careless act",
+      "Proof that it was the only cause",
+      "Proof of an intention to injure"
+    ],
+    "explanation": "Negligence may be a legal cause even when another cause operates with it, provided it contributes substantially.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/10/SJI-Civil-09-16-27-1.pdf",
+      "locator": "Instruction 401.12(b), PDF p.81",
+      "fact": "A substantial concurrent cause can be a legal cause.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-043",
+    "category": "flpConcepts",
+    "question": "Liability is imposed on an employer for an employee's negligence within assigned work. What is this called?",
+    "options": [
+      "Vicarious liability",
+      "First-party loss",
+      "Depreciation",
+      "Contributory fault"
+    ],
+    "explanation": "Vicarious liability makes one person responsible for another's conduct within a qualifying relationship.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/10/SJI-Civil-09-16-27-1.pdf",
+      "locator": "Instruction 401.14(b)(1), PDF pp.87-88",
+      "fact": "Employers bear liability for agents' negligence within employment scope.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-044",
+    "category": "flpConcepts",
+    "question": "Which award reimburses an injured person for reasonable treatment expenses caused by another's negligence?",
+    "options": [
+      "Compensatory damages",
+      "Punitive damages",
+      "Criminal restitution penalty",
+      "Return of insurance premium"
+    ],
+    "explanation": "Reasonable treatment expenses are an element of compensatory damages.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/10/SJI-Civil-09-16-27-1.pdf",
+      "locator": "Instruction 501.2(b), PDF p.528",
+      "fact": "Compensatory damages include reasonable medical treatment expenses.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-045",
+    "category": "flpConcepts",
+    "question": "Which injury consequence lacks the exact dollar measure normally available for a medical bill?",
+    "options": [
+      "Pain and suffering",
+      "Paid hospital charges",
+      "Documented repair costs",
+      "Lost weekly pay"
+    ],
+    "explanation": "Pain and suffering has no exact monetary standard and is assessed from the evidence.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/10/SJI-Civil-09-16-27-1.pdf",
+      "locator": "Instruction 501.2(a), PDF p.528",
+      "fact": "No exact standard measures pain and suffering.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-046",
+    "category": "flpConcepts",
+    "question": "What is the purpose of punitive damages when the required wrongful conduct has been proven?",
+    "options": [
+      "Punishment and deterrence",
+      "Property replacement",
+      "Medical reimbursement",
+      "Restoration of lost weekly earnings"
+    ],
+    "explanation": "Punitive damages punish the defendant and deter others.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/10/SJI-Civil-09-16-27-1.pdf",
+      "locator": "Instruction 503.1(a), PDF p.567",
+      "fact": "Punitive damages punish and deter.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-047",
+    "category": "flpConcepts",
+    "question": "A Florida dog owner denies knowing the dog was dangerous. Does that alone defeat statutory bite liability?",
+    "options": [
+      "No, prior knowledge is unnecessary",
+      "Yes, the first bite is exempt",
+      "Yes, unless the dog was insured",
+      "No, but only for bites indoors"
+    ],
+    "explanation": "Section 767.04 does not require previous viciousness or the owner's knowledge. Liability remains subject to the statute's other conditions and defenses.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/767.04",
+      "locator": "Opening sentence",
+      "fact": "Qualifying bite liability does not depend on prior viciousness or owner knowledge.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-048",
+    "category": "flpConcepts",
+    "question": "Under Florida law, which feature distinguishes robbery from an ordinary nonviolent taking of property?",
+    "options": [
+      "Force or fear during the taking",
+      "Entry through a locked doorway",
+      "Damage to the stolen property",
+      "Permanent loss of every stolen item"
+    ],
+    "explanation": "Robbery involves taking from another person or their custody using force, violence, assault or fear.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/812.13",
+      "locator": "Subsection (1)",
+      "fact": "Robbery requires force, violence, assault or fear in the taking.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-049",
+    "category": "flpConcepts",
+    "question": "An intruder enters a private home intending to steal. Which Florida offense describes the unauthorized entry?",
+    "options": [
+      "Burglary",
+      "Robbery",
+      "Negligent property damage",
+      "Insurance misrepresentation"
+    ],
+    "explanation": "Entering a dwelling without permission with intent to commit an offense is burglary. Completed theft is not necessary for that entry offense.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/810.02",
+      "locator": "Subsection (1)(b)1",
+      "fact": "Unauthorized entry with intent to commit an offense constitutes burglary.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-050",
+    "category": "flpConcepts",
+    "question": "Under Florida's theft statute, how long must the intended deprivation of another's property last?",
+    "options": [
+      "It may be temporary or permanent",
+      "It must extend beyond one year",
+      "It must outlast the insurance term",
+      "It must permanently destroy value"
+    ],
+    "explanation": "Theft can involve an intent to deprive the owner temporarily or permanently.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0812/Sections/0812.014.html",
+      "locator": "Subsection (1)",
+      "fact": "Theft includes intent to deprive temporarily or permanently.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-051",
+    "category": "flpConcepts",
+    "question": "How does Florida law generally classify an applicant's statements in an insurance application?",
+    "options": [
+      "Representations",
+      "Warranties",
+      "Endorsements",
+      "Settlement agreements"
+    ],
+    "explanation": "Section 627.409 treats application statements as representations rather than warranties.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.409",
+      "locator": "Subsection (1), opening sentence",
+      "fact": "Application statements are representations, not warranties.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-052",
+    "category": "flpConcepts",
+    "question": "An applicant knowingly withholds material loss history. Which term best describes withholding that information?",
+    "options": [
+      "Concealment",
+      "Depreciation",
+      "Nonrenewal",
+      "Indemnification"
+    ],
+    "explanation": "Concealment concerns undisclosed information. Florida law addresses concealment and omissions alongside misrepresentations.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.409",
+      "locator": "Subsection (1)",
+      "fact": "Concealment and omissions can affect recovery under statutory conditions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-053",
+    "category": "flpConcepts",
+    "question": "Why can a false application answer matter even when it did not cause the eventual loss?",
+    "options": [
+      "It may materially affect accepting the risk",
+      "Every error makes the entire policy void",
+      "Insurers may disregard immaterial answers",
+      "Only statements about the loss date matter"
+    ],
+    "explanation": "An error can affect recovery if it is material to acceptance of the risk or the hazard assumed. Florida law does not require every error to cause the loss.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.409",
+      "locator": "Subsection (1)(a)",
+      "fact": "Materiality to acceptance or assumed hazard can affect recovery.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-054",
+    "category": "flpConcepts",
+    "question": "Which insurance underwriting decision is an adverse action under the Fair Credit Reporting Act?",
+    "options": [
+      "Increasing the applicant's premium",
+      "Issuing the requested coverage unchanged",
+      "Correcting the applicant's mailing address",
+      "Sending a routine payment receipt"
+    ],
+    "explanation": "An underwriting decision increasing an insurance charge falls within the FCRA definition of adverse action.",
+    "source": {
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s1681a/",
+      "locator": "15 USC 1681a(k)(1)(B)(i)",
+      "fact": "Adverse insurance action includes an underwriting-related increase in charges.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-055",
+    "category": "flpConcepts",
+    "question": "Which insurance-related purpose can permit obtaining a consumer report under the Fair Credit Reporting Act?",
+    "options": [
+      "Underwriting the consumer's insurance",
+      "Valuing the consumer's damaged sofa",
+      "Auditing the selling agent's commission",
+      "Estimating a repair contractor's bill"
+    ],
+    "explanation": "The FCRA permits consumer reports for underwriting insurance involving that consumer.",
+    "source": {
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s1681b/",
+      "locator": "15 USC 1681b(a)(3)(C)",
+      "fact": "Insurance underwriting involving the consumer is a permissible purpose.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-056",
+    "category": "flpConcepts",
+    "question": "Which feature makes a falling tree an accident when it unexpectedly damages an insured fence?",
+    "options": [
+      "Absence of deliberate intent",
+      "Repair-cost documentation",
+      "Filing a liability claim",
+      "Payment exceeding the policy premium"
+    ],
+    "explanation": "An accident is an unexpected event without deliberate intent.",
+    "source": {
+      "url": "https://content.naic.org/glossary-insurance-terms",
+      "locator": "Accident",
+      "fact": "An accident is unexpected and not deliberate.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

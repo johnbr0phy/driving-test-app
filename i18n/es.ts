@@ -3351,6 +3351,12 @@ export const es: TranslationKeys = {
     sgm8Trusts: "Unit trusts",
     sgm8Products: "Fund products",
     // Florida Health Agent
+    flpProperty: "Types of Property Policies",
+    flpCasualty: "Types of Casualty Policies",
+    flpConcepts: "Insurance Terms and Concepts",
+    flpProvisions: "Policy Provisions and Contract Law",
+    flpCommonLaw: "Florida Rules Common to All Lines",
+    flpPersonalLaw: "Florida Personal Lines Rules",
     flhTypes: "Types of health policies",
     flhProvisions: "Policy provisions and riders",
     flhSocial: "Social insurance",

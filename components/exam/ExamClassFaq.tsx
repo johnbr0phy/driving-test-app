@@ -95,6 +95,7 @@ export const TEACHES: Record<string, string> = {
   dkmedborger: "a language school course for the medborgerskabsprøve",
   fihygiene: "Hygiene Passport courses",
   fihunt: "a metsästäjätutkinto preparation course",
+  hutruck: "Hungarian Category C truck driving theory",
   huelsoseg: "a first aid course for learner drivers",
   hubizt: "a hatósági képzés course for insurance intermediaries",
   roadmed: "a medical school admission prep course or biology and chemistry tutoring (meditații)",

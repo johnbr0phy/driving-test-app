@@ -1,0 +1,962 @@
+[
+  {
+    "sourceId": "HUTR-PILOT-001",
+    "category": "hutTraffic",
+    "question": "Mennyi a 12 tonna megengedett legnagyobb össztömegű tehergépkocsi általános sebességhatára lakott területen kívüli autóúton?",
+    "options": [
+      "70 km/h",
+      "80 km/h",
+      "90 km/h",
+      "110 km/h"
+    ],
+    "correct": 0,
+    "explanation": "A 3500 kg feletti tehergépkocsi autóúton legfeljebb 70 km/h-val haladhat. A 80 km/h-s általános határ az autópályára vonatkozik; a körülmények vagy más korlátozás alacsonyabb sebességet is szükségessé tehetnek.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "26. § (1) a)-b), (4)",
+      "fact": "A 3500 kg feletti tehergépkocsi az egyéb gépjárművekre vonatkozó kategóriába tartozik: autópályán 80, lakott területen kívül egyéb úton 70 km/h a főszabály szerinti felső határ.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-002",
+    "category": "hutTraffic",
+    "question": "Irányonként kétsávos autópályán hány órakor kezdődik a 7500 kg feletti megengedett legnagyobb össztömegű tehergépkocsik előzési tilalma?",
+    "options": [
+      "5 órakor",
+      "6 órakor",
+      "7 órakor",
+      "8 órakor"
+    ],
+    "correct": 1,
+    "explanation": "Az ilyen tehergépkocsikra 6 és 22 óra között vonatkozik az előzési tilalom az irányonként két forgalmi sávos autópályán és autóúton. A tömegküszöbnél a megengedett legnagyobb össztömeg számít.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "37. § (6)",
+      "fact": "Az azonos irányú forgalomnak két sávot biztosító autópályán és autóúton 6 és 22 óra között tilos előzni 7500 kg feletti megengedett legnagyobb össztömegű tehergépkocsival.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-003",
+    "category": "hutTraffic",
+    "question": "Az \"ÁLLJ! Elsőbbségadás kötelező\" táblánál megállásvonal is van. Hol kell először megállnia a tehergépkocsival?",
+    "options": [
+      "A jelzőtábla mellett",
+      "A keresztező út közepén",
+      "A megállásvonal előtt",
+      "A beláthatóság határán"
+    ],
+    "correct": 2,
+    "explanation": "A megállás helyét a felfestett vonal jelöli ki. A kereszteződés belátásához szükséges későbbi előregurulás nem váltja ki ezt a megállást.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "12. § (1) b)",
+      "fact": "Az ÁLLJ! Elsőbbségadás kötelező táblánál a megállásvonal előtt, ennek hiányában a kereszteződésbe behaladás előtt kell megállni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-004",
+    "category": "hutTraffic",
+    "question": "Zöld jelzést kap, de a torlódás miatt várhatóan bent rekedne a kereszteződésben. Mit kell tennie?",
+    "options": [
+      "Behajtani a kereszteződés közepéig",
+      "Behajtani a jobb oldalra húzódva",
+      "Behajtani a gyalogosok elengedése után",
+      "A kereszteződés előtt várni"
+    ],
+    "correct": 3,
+    "explanation": "Zöld jelzés mellett sem szabad behajtani, ha a torlódás miatt a kereszteződés várhatóan nem hagyható el a zöld időtartama alatt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "9. § (7)",
+      "fact": "Zöld fényjelzésnél sem szabad behajtani, ha a torlódás miatt a kereszteződést a zöld tartama alatt előreláthatólag nem lehet elhagyni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-005",
+    "category": "hutTraffic",
+    "question": "A forgalomirányító rendőr megállást jelez, miközben a lámpa zöld. Melyik jelzésnek kell engedelmeskednie?",
+    "options": [
+      "A rendőr karjelzésének",
+      "A működő fényjelzőnek",
+      "A főútvonal jelzésének",
+      "A besorolást jelző táblának"
+    ],
+    "correct": 0,
+    "explanation": "A rendőri jelzés elsőbbséget élvez. A többi jelzés és forgalmi szabály annyiban irányadó, amennyiben nem ellentétes a rendőr jelzésével.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "6. § (3)",
+      "fact": "A közúti jelzések és forgalmi szabályok csak annyiban irányadók, amennyiben nem ellentétesek a rendőr jelzésével.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-006",
+    "category": "hutTraffic",
+    "question": "Egyenrangú utak kereszteződésében balról villamos érkezik, mindketten egyenesen haladnak. Ki haladhat át először?",
+    "options": [
+      "A tehergépkocsi vezetője",
+      "A villamos vezetője",
+      "A kereszteződéshez közelebb érő",
+      "A nagyobb sebességgel érkező"
+    ],
+    "correct": 1,
+    "explanation": "Egyenrangú útkereszteződésben a balról érkező villamosnak is elsőbbséget kell adni. A jobbkézszabály önmagában itt nem ad elsőbbséget a tehergépkocsinak.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "28. § (1) b)",
+      "fact": "Az egyenrangú útkereszteződésben a balról érkező villamosnak elsőbbséget kell adni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-007",
+    "category": "hutTraffic",
+    "question": "Földútról hajtana burkolt útra; jobbról nincs jármű, balról személygépkocsi közeledik. Kié az elsőbbség?",
+    "options": [
+      "A jobbról érkező tehergépkocsié",
+      "Az előbb a kereszteződéshez érőé",
+      "A szilárd burkolatú úton érkezőé",
+      "A kereszteződésben egyenesen haladóé"
+    ],
+    "correct": 2,
+    "explanation": "A földútról érkezőnek elsőbbséget kell adnia a szilárd burkolatú útról érkező járműnek, annak érkezési irányától függetlenül.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "28. § (2) c)",
+      "fact": "Földútról érkező járművel elsőbbséget kell adni a szilárd burkolatú útról érkező járműnek, érkezési irányától függetlenül.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-008",
+    "category": "hutTraffic",
+    "question": "Jobbra kanyarodik, és kerékpáros érkezik az Ön jobbján húzódó kerékpársávban. Mikor kell elengednie?",
+    "options": [
+      "Csak lakott területen kívül",
+      "Csak ha a kerékpáros is kanyarodik",
+      "Csak kijelölt gyalogosátkelőhelynél",
+      "A bekanyarodás végrehajtása előtt"
+    ],
+    "correct": 3,
+    "explanation": "A jobbra bekanyarodó járműnek elsőbbséget kell adnia a kerékpársávban érkező kerékpárosnak. Ez nem csak gyalogosátkelőhelynél érvényes.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "31. § (5) b)",
+      "fact": "Jobbra bekanyarodó járművel elsőbbséget kell adni a kerékpársávon érkező járműnek.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-009",
+    "category": "hutTraffic",
+    "question": "Jelzőtábla nélküli kereszteződésben balra kanyarodna, a szemből érkező személygépkocsi jobbra. Kit kell elengednie?",
+    "options": [
+      "A szemből érkező személygépkocsit",
+      "A mögötte balra kanyarodó járművet",
+      "A balról érkező személygépkocsit",
+      "A mögötte egyenesen haladó járművet"
+    ],
+    "correct": 0,
+    "explanation": "A balra bekanyarodó járművel elsőbbséget kell adni a szemből egyenesen haladónak és a szemből jobbra bekanyarodónak is.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "31. § (5) c) ca)",
+      "fact": "A balra bekanyarodó a szemből érkező, egyenesen továbbhaladó vagy jobbra bekanyarodó járműnek elsőbbséget ad.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-010",
+    "category": "hutTraffic",
+    "question": "Sávváltást jelez, de a célként választott sávban személygépkocsi halad. Melyik járműnek van elsőbbsége?",
+    "options": [
+      "Az előbb irányjelzést adónak",
+      "Az irányt nem változtatónak",
+      "A nagyobb méretű járműnek",
+      "A sávhatárhoz közelebb haladónak"
+    ],
+    "correct": 1,
+    "explanation": "Az irányjelzés nem ad elsőbbséget. A sávváltó vezető köteles elsőbbséget adni az azonos irányban haladó, irányt nem változtató járműnek.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "29. § (1)-(2)",
+      "fact": "A forgalmi sávot változtató jármű elsőbbséget ad az azonos irányban haladó, irányt nem változtató járműveknek.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-011",
+    "category": "hutTraffic",
+    "question": "Szabályosan halad a körforgalomban, majd a következő kihajtónál távozna. Mikor kell irányjelzést adnia?",
+    "options": [
+      "Csak a behajtás előtt",
+      "Csak másik jármű követésekor",
+      "A kihajtás előtt és közben",
+      "Csak a körforgalom elhagyása után"
+    ],
+    "correct": 2,
+    "explanation": "A körforgalomból való letérést időben megkezdett, a művelet végéig folyamatos irányjelzéssel kell jelezni. Maga a körforgalomba behajtás kivétel az irányjelzési kötelezettség alól.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "29. § (2)",
+      "fact": "A körforgalom elhagyásakor a művelet előtt kellő időben megkezdett, befejezésig folyamatos irányjelzés kell.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-012",
+    "category": "hutTraffic",
+    "question": "Belátható útszűkületben az Ön sávját akadály zárja el; elsőbbségi tábla nincs. Ki haladhat előbb?",
+    "options": [
+      "A nehezebb jármű vezetője",
+      "A fényszóróval jelzést adó",
+      "A szűkülethez előbb érkező",
+      "Az irányváltoztatás nélkül továbbhaladó"
+    ],
+    "correct": 3,
+    "explanation": "Ha a belátható útszakasz egy sávra szűkül, az irányváltoztatás nélkül továbbhaladó járműnek van elsőbbsége. Az akadály melletti elhaladás előtt ezt biztosítani kell.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "32. § (3)",
+      "fact": "Belátható, egy sávra szűkülő úttesten eltérő jelzés hiányában annak van elsőbbsége, aki irányváltoztatás nélkül folytathatja útját.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-013",
+    "category": "hutTraffic",
+    "question": "Lakott területi megállóból menetrend szerinti busz indulna. Milyen fékezési feltétellel kell lehetővé tennie az elindulását?",
+    "options": [
+      "Ha hirtelen fékezés nélkül megtehető",
+      "Ha ehhez vészfékezés is szükséges",
+      "Ha kizárólag gázelvétel szükséges",
+      "Ha megállás nélkül biztosítható"
+    ],
+    "correct": 0,
+    "explanation": "Az indulási szándékot jelző busz elindulását lassítással, szükség esetén megállással is segíteni kell, ha ez hirtelen fékezés nélkül lehetséges. A busz vezetőjének is meg kell győződnie az indulás veszélytelenségéről.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "24. § (3)",
+      "fact": "Lakott területen a jelzett menetrend szerinti busz elindulását akkor kell lehetővé tenni, ha ez hirtelen fékezés nélkül megtehető.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-014",
+    "category": "hutTraffic",
+    "question": "Lakott területen kívül, irányonként egy sávban 12 tonnás tehergépkocsival halad. Előzni szabad. Milyen besorolási helyet hagyjon?",
+    "options": [
+      "Legalább egy kerékpárnak elegendőt",
+      "Legalább egy személygépkocsinak elegendőt",
+      "Legalább két tehergépkocsinak elegendőt",
+      "Legalább két személygépkocsinak elegendőt"
+    ],
+    "correct": 1,
+    "explanation": "A 3500 kg feletti járműnek ilyenkor legalább egy előző személygépkocsi biztonságos besorolását lehetővé tevő távolságot kell hagynia. A hirtelen fékezés esetére szükséges követési távolságot emellett is tartani kell.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "27. § (1)-(2)",
+      "fact": "3500 kg felett vagy 7 méternél hosszabb járművel lakott területen kívül legalább egy előző személygépkocsi besorolását lehetővé tevő távolság kell, a felsorolt kivételekkel. A feladat kétsávos útja irányonként egy sávot jelent, és előzési tilalom nincs feltételezve.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-015",
+    "category": "hutTraffic",
+    "question": "Nappali előzési tilalom alatt két 12 tonnás tehergépkocsi halad kétsávos autópályán. Melyik jármű besorolását kell lehetővé tenniük?",
+    "options": [
+      "Egy kétkerekű motorkerékpárnak",
+      "Egy rövid személygépkocsinak",
+      "Egy tilalom alá eső szerelvénynek",
+      "Egy pótkocsi nélküli autóbusznak"
+    ],
+    "correct": 2,
+    "explanation": "A nehéz tehergépkocsik nappali előzési tilalma idején a tilalom alá tartozók között legalább egy ugyancsak érintett járműszerelvény biztonságos besorolását kell lehetővé tenni.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "37. § (6)-(7)",
+      "fact": "A 37. § (6) szerinti előzési tilalom alatt az érintett járművek között legalább egy ilyen tilalom alá tartozó szerelvény besorolásához kell helyet tartani.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-016",
+    "category": "hutTraffic",
+    "question": "Irányonként három felfestett sávos úton hol előzhet tehergépkocsival, ha külön előzési tilalom nincs?",
+    "options": [
+      "Bármelyik bal oldali sávban",
+      "Kizárólag a legbelső sávban",
+      "A második és harmadik sávban",
+      "A jobb szélső melletti sávban"
+    ],
+    "correct": 3,
+    "explanation": "A tehergépkocsi előzéshez a második sávot használhatja. A harmadik és további belső sávokra a balra bekanyarodás esetét kivéve csak személygépkocsi és motorkerékpár hajthat rá.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "36. § (3)",
+      "fact": "Három vagy több felfestett sávnál a második sávban bármely gépjármű haladhat a szabályok szerint; a harmadik és belső sávok csak személygépkocsinak, motorkerékpárnak, illetve balra bekanyarodáshoz használhatók.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-017",
+    "category": "hutTraffic",
+    "question": "Irányonként kétsávos úton 12 tonnás tehergépkocsival befejezte az előzést. A külső sáv szabad. Hová soroljon?",
+    "options": [
+      "A külső forgalmi sávba",
+      "A belső sáv közepére",
+      "A leállósáv bal szélére",
+      "A két forgalmi sáv határára"
+    ],
+    "correct": 0,
+    "explanation": "Az előzés befejezése után vissza kell térni a külső sávba. A több jármű előzése érdekében megengedett belső sávban maradás kivétele nem vonatkozik a 12 tonnás tehergépkocsira.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "36. § (2)",
+      "fact": "Két azonos irányú sávnál az előzés után vissza kell térni a külső sávba; a felsorolt kivételi járművek között a 3500 kg feletti tehergépkocsi nincs.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-018",
+    "category": "hutTraffic",
+    "question": "Két felfestett sáv egyesül, az Ön sávja megszűnik. Melyik járművet illeti meg az elsőbbség?",
+    "options": [
+      "Az egyesüléshez előbb érkezőt",
+      "A terelővonal átlépése nélkül haladót",
+      "A hosszabb karosszériájú járművet",
+      "A jobb irányjelzést előbb használót"
+    ],
+    "correct": 1,
+    "explanation": "A megszűnő sávból érkezőnek elsőbbséget kell adnia annak, aki terelővonal átlépése nélkül továbbhaladhat.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "36. § (7)",
+      "fact": "Megszűnő sávnál az a jármű elsőbbséges, amely terelővonal átlépése nélkül haladhat tovább.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-019",
+    "category": "hutTraffic",
+    "question": "Lakott területen kívül kapaszkodósáv kezdődik; a tábla sebességet nem jelöl. Milyen tempó alatt kötelező használni?",
+    "options": [
+      "50 km/h alatt",
+      "60 km/h alatt",
+      "70 km/h alatt",
+      "80 km/h alatt"
+    ],
+    "correct": 2,
+    "explanation": "Jelzett sebesség hiányában lakott területen kívül a 70 km/h-nál lassabban haladóknak kell a kapaszkodósávot használniuk. Lakott területen a megfelelő alapérték 40 km/h.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "36. § (9)",
+      "fact": "A kapaszkodósávot jelzett sebesség hiányában lakott területen kívül 70 km/h alatt, lakott területen 40 km/h alatt kell használni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-020",
+    "category": "hutTraffic",
+    "question": "A \"Tehergépkocsival behajtani tilos\" tábla 7,5 tonnát jelöl. Melyik adatot kell összevetnie ezzel az értékkel?",
+    "options": [
+      "A rakomány tényleges tömegét",
+      "A gépkocsi üres saját tömegét",
+      "A pillanatnyi tényleges össztömeget",
+      "A megengedett legnagyobb össztömeget"
+    ],
+    "correct": 3,
+    "explanation": "Ennél a tehergépkocsi-behajtási táblánál a megengedett legnagyobb össztömeg számít. Az üresen közlekedés nem jelent automatikus mentességet.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "14. § (1) r)",
+      "fact": "Súlyhatárt is jelölő Tehergépkocsival behajtani tilos tábla az értéket meghaladó megengedett legnagyobb össztömegű járművek behajtását tiltja.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-021",
+    "category": "hutTraffic",
+    "question": "A \"Magasságkorlátozás\" táblán 3,8 méter szerepel. A tehergépkocsi melyik magasságát kell figyelembe vennie?",
+    "options": [
+      "A rakománnyal együtt mért magasságát",
+      "Az üres jármű engedélyezett magasságát",
+      "A vezetőfülke tetejének magasságát",
+      "A rakfelület padlójának magasságát"
+    ],
+    "correct": 0,
+    "explanation": "A magasságkorlátozás a rakománnyal együtt értett járműmagasságra vonatkozik. A fülke magassága nem elegendő, ha a rakomány annál magasabbra ér.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "14. § (1) j)",
+      "fact": "Magasságkorlátozás esetén a jelzett értéknél a rakományával együtt magasabb jármű közlekedése tilos.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-022",
+    "category": "hutTraffic",
+    "question": "A kereszteződés előtt \"Balra bekanyarodni tilos\" tábla áll. Melyik másik manővert tiltja ez ugyanott?",
+    "options": [
+      "A jobbra bekanyarodást",
+      "A megfordulást",
+      "Az egyenes továbbhaladást",
+      "A belső sávba besorolást"
+    ],
+    "correct": 1,
+    "explanation": "A tábla a balra bekanyarodáson túl a megfordulást is tiltja az adott kereszteződésben.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "14. § (1) b), (5)",
+      "fact": "Balra bekanyarodni tilos tábla az előtte levő útkereszteződésben a megfordulást is tiltja.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-023",
+    "category": "hutTraffic",
+    "question": "Behajtási tilalom alatt \"Kivéve célforgalom\" kiegészítés szerepel. Melyik út indokolja a tehergépkocsi behajtását?",
+    "options": [
+      "A városi torlódást elkerülő út",
+      "A szomszédos főútra vezető rövidítés",
+      "Az érintett utcában lévő cím felkeresése",
+      "A tiltott úton át vezető hazautazás"
+    ],
+    "correct": 2,
+    "explanation": "Célforgalom esetén az úti célnak a táblával megjelölt úton vagy övezetben kell lennie. A rövidebb átmenő útvonal nem célforgalom.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "14. § (3)",
+      "fact": "A Kivéve célforgalom kiegészítés azokat mentesíti, amelyek úti célja a jelzett úton vagy övezetben van.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-024",
+    "category": "hutTraffic",
+    "question": "A \"Legkisebb követési távolság\" tábla 70 métert ír elő. Mit jelent ez a közlekedő járműveknek?",
+    "options": [
+      "Legfeljebb ekkora helyet hagyhatnak",
+      "Ennyire kell a táblától megállniuk",
+      "Ekkora út után kell sávot váltaniuk",
+      "Ennél közelebb nem követhetik egymást"
+    ],
+    "correct": 3,
+    "explanation": "A jelzett érték a megengedett legkisebb követési távolság. A körülmények miatt ennél nagyobb távolságra is szükség lehet.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "14. § (1) e); 27. § (1)",
+      "fact": "A Legkisebb követési távolság tábla tiltja az előtte haladó jármű jelzett távolságnál közelebbi követését.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-025",
+    "category": "hutTraffic",
+    "question": "\"Tehergépkocsival előzni tilos\" tábla hatálya alatt halad 12 tonnás járművével. Melyik előzést nem tiltja a tábla?",
+    "options": [
+      "Egy kerékpár megelőzését",
+      "Egy lassú traktor megelőzését",
+      "Egy pótkocsis teherautó megelőzését",
+      "Egy araszoló személyautó megelőzését"
+    ],
+    "correct": 0,
+    "explanation": "A tábla tilalma nem vonatkozik a kerékpár előzésére. Az előzés többi feltételét, például a megfelelő oldaltávolságot, ilyenkor is teljesíteni kell.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "14. § (1) g); 34. § (1)",
+      "fact": "A Tehergépkocsival előzni tilos jelzőtábla tilalmának felsorolt kivételei között szerepel a kerékpár előzése.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-026",
+    "category": "hutTraffic",
+    "question": "Az Ön előtt haladó jármű már jelzi előzési szándékát. Mikor kezdheti meg a megelőzését?",
+    "options": [
+      "Ha azonnal hangjelzést ad",
+      "Ha ez az előzési szándék megszűnt",
+      "Ha még nem lépte át a felezővonalat",
+      "Ha nagyobb sebességkülönbséget tart"
+    ],
+    "correct": 1,
+    "explanation": "Az előzés egyik feltétele, hogy az ugyanabban a sávban elöl haladó jármű ne jelezzen előzési szándékot. A hangjelzés ezt a feltételt nem helyettesíti; az előzés többi feltételét is ellenőrizni kell.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "34. § (1) c)",
+      "fact": "Nem szabad előzni, ha az elöl ugyanabban a sávban haladó jármű előzési szándékot jelzett.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-027",
+    "category": "hutTraffic",
+    "question": "Lakott területen kívül nagyméretű tehergépkocsiját előznék. Mivel köteles segíteni az előzés végrehajtását a KRESZ szerint?",
+    "options": [
+      "Balra húzódással és gázelvétellel",
+      "Sebességnöveléssel és jobbra jelzéssel",
+      "Jobbra húzódással, szükség szerint lassítva",
+      "Megállással a forgalmi sáv közepén"
+    ],
+    "correct": 2,
+    "explanation": "A nagyméretű jármű vezetője lakott területen kívül az úttest szélére húzódással, szükség szerint lassítással segíti az előzést. Sebességnöveléssel akadályozni tilos.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "34. § (6)-(7)",
+      "fact": "Lakott területen kívül nagyméretű vagy lassú járművel jobbra húzódva és szükség szerint lassítva segíteni kell az előzést.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-028",
+    "category": "hutTraffic",
+    "question": "Zebra előtt a szomszédos sávban egy gépkocsi megállt, gyalogost nem lát. Hogyan haladhat tovább?",
+    "options": [
+      "Változatlan sebességgel a saját sávjában",
+      "Lassítva, a megállt járművet figyelve",
+      "Hangjelzés után a saját sávjában",
+      "Megállás és az áthaladás ellenőrzése után"
+    ],
+    "correct": 3,
+    "explanation": "A gyalogosátkelőhely előtt álló jármű mellett meg kell állni. Csak annak ellenőrzése után szabad továbbhaladni, hogy ez nem sérti a gyalogosok elsőbbségét.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "43. § (3)",
+      "fact": "A gyalogosátkelőhely előtt megálló vagy forgalmi okból álló jármű mellett meg kell állni, és ellenőrizni kell a gyalogosok elsőbbségét.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-029",
+    "category": "hutTraffic",
+    "question": "Villamos áll olyan megállóban, ahol az utasok az úttestre szállnak le. Mikor haladhat tovább mellette?",
+    "options": [
+      "A villamos elindulása után",
+      "Az ajtók becsukása után",
+      "Az utolsó utas lelépése után",
+      "Az utasok jelzésére azonnal"
+    ],
+    "correct": 0,
+    "explanation": "Az ilyen megállóhely előtt meg kell állni, és továbbhaladni csak a villamos elindulása után szabad. Az ajtócsukás önmagában még nem elegendő.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "35. § (2)",
+      "fact": "Ha a villamos megállójában az utasok az úttestről szállnak fel vagy oda le, az álló villamos megállóhelye előtt megállás kell; továbbhaladás a villamos indulása után lehetséges.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-030",
+    "category": "hutTraffic",
+    "question": "Nincs balesetveszély, de előzési szándékát hangjelzéssel közölné a tehergépkocsi vezetőjeként. Hol teheti ezt meg?",
+    "options": [
+      "Bármely lakott területi főúton",
+      "Lakott területen kívüli úton",
+      "Csak egyirányú forgalmú úton",
+      "Kizárólag autópályán és autóúton"
+    ],
+    "correct": 1,
+    "explanation": "Balesetveszély hiányában előzési szándék jelzésére csak lakott területen kívül szabad hangjelzést adni.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "30. §",
+      "fact": "Hangjelzés baleset megelőzésére, továbbá lakott területen kívül az előzési szándék jelzésére megengedett.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-031",
+    "category": "hutTraffic",
+    "question": "Tehergépkocsival megállna rakodás céljából egy zebra előtt. Mekkora távolságon belül tilos itt megállnia?",
+    "options": [
+      "5 méteren belül",
+      "10 méteren belül",
+      "15 méteren belül",
+      "20 méteren belül"
+    ],
+    "correct": 2,
+    "explanation": "Tehergépkocsival a kijelölt gyalogosátkelőhely előtt 15 méteren belül tilos megállni. Az 5 méteres szabály például a személygépkocsira vonatkozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "40. § (5) e)",
+      "fact": "Gyalogosátkelőhely előtt a felsorolt könnyű járműveken kívüli járművekkel 15 méteren belül tilos megállni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-032",
+    "category": "hutTraffic",
+    "question": "Vasúti átjáró közelében rakodáshoz állna félre a tehergépkocsival. Az átjárótól számítva mekkora körzetben tilos megállni?",
+    "options": [
+      "5 méteren belül",
+      "15 méteren belül",
+      "25 méteren belül",
+      "30 méteren belül"
+    ],
+    "correct": 3,
+    "explanation": "Vasúti átjáróban és attól számított 30 méteren belül tilos megállni. A forgalmi okból szükséges megállásra külön kivétel vonatkozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "40. § (5) g), (6)",
+      "fact": "Vasúti átjáróban és attól 30 méterre megállási tilalom van, a forgalmi okból szükséges megállást kivéve.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-033",
+    "category": "hutTraffic",
+    "question": "Egyirányú úton bal oldalon állna meg tehergépkocsival. Legalább mekkora szélesség maradjon az úttest jobb széléig?",
+    "options": [
+      "5,5 méter",
+      "3 méter",
+      "4 méter",
+      "4,5 méter"
+    ],
+    "correct": 0,
+    "explanation": "Eltérő közúti jelzés hiányában az egyirányú út bal szélén akkor szabad megállni, ha a jármű mellett az úttest jobb széléig legalább 5,5 méter marad.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "40. § (2)",
+      "fact": "Egyirányú úton bal oldali megállásnál legalább 5,5 méter helynek kell maradnia a jármű és az úttest jobb széle között.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-034",
+    "category": "hutTraffic",
+    "question": "Lakott területen kívüli főútvonalon várakozna tehergépkocsival. Az út melyik részére vonatkozik az általános várakozási tilalom?",
+    "options": [
+      "Az út teljes területére",
+      "A főútvonal úttestjére",
+      "Csak a burkolatlan padkára",
+      "Csak az úttest bal oldalára"
+    ],
+    "correct": 1,
+    "explanation": "Lakott területen kívül főútvonal úttestjén tilos várakozni. Ez a szabály nem azonos az egész útra kiterjedő várakozási tilalommal.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "41. § (2) b)",
+      "fact": "Lakott területen kívül főútvonal úttestjén tilos várakozni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-035",
+    "category": "hutTraffic",
+    "question": "A tehergépkocsi mellett marad, és nyolc percig folyamatosan rakodnak. Minek minősül az egy helyben tartózkodás?",
+    "options": [
+      "Várakozásnak, mert öt percnél hosszabb",
+      "Várakozásnak, mert a motor áll",
+      "Megállásnak a rakodás idejére",
+      "Forgalmi okból szükséges megállásnak"
+    ],
+    "correct": 2,
+    "explanation": "A folyamatos fel- és lerakáshoz szükséges ideig tartó egy helyben tartózkodás megállás. Az ötperces korlát az egyéb okból, a vezető jelenlétében történő megállásra vonatkozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "1. számú függelék III. d)",
+      "fact": "A megállás fogalmába a folyamatos fel- és lerakáshoz szükséges idő is beletartozik; az öt perc az egyéb okból, a vezető jelenlétében tartó megállás határa.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-036",
+    "category": "hutTraffic",
+    "question": "Nappal, jó látási viszonyok között lakott területen kívül vezet tehergépkocsit. Melyik világítás használata megfelelő?",
+    "options": [
+      "Helyzetjelző vagy hátsó ködlámpa",
+      "Távolsági vagy munkahelyi lámpa",
+      "Helyzetjelző vagy ködfényszóró",
+      "Nappali menetjelző vagy tompított"
+    ],
+    "correct": 3,
+    "explanation": "Lakott területen kívül a gépkocsit nappal, jó látási viszonyok között is nappali menetjelző lámpával vagy tompított fényszóróval kell kivilágítani.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "44. § (8)",
+      "fact": "Lakott területen kívül a gépkocsi nappali menetjelző vagy tompított fényszóró használatára köteles nappal, jó látási viszonyok között is.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-037",
+    "category": "hutTraffic",
+    "question": "Menet közben mikor használhatja jogszerűen a tehergépkocsi ködfényszóróját és hátsó helyzetjelző ködlámpáját a KRESZ szerint?",
+    "options": [
+      "Ha a látási viszonyok indokolják",
+      "Ha a közvilágítás nincs bekapcsolva",
+      "Ha lakott területen kívül halad",
+      "Ha tehergépkocsik követik egymást"
+    ],
+    "correct": 0,
+    "explanation": "A ködlámpák használatát a látási viszonyoknak kell indokolniuk. A lakott területen kívüli haladás vagy a közvilágítás hiánya önmagában nem ez a feltétel.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "44. § (4)",
+      "fact": "Ködfényszórót és hátsó helyzetjelző ködlámpát akkor szabad használni, ha a látási viszonyok indokolják.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-038",
+    "category": "hutTraffic",
+    "question": "A tehergépkocsin külön munkahely-megvilágító lámpa van. Melyik helyzetben tiltja annak használatát a KRESZ?",
+    "options": [
+      "Sötétben végzett állóhelyi munkánál",
+      "A jármű mozgása közben",
+      "Álló jármű rakodása közben",
+      "Nappali állóhelyi munkánál"
+    ],
+    "correct": 1,
+    "explanation": "Mozgó járművön munkahely-megvilágító lámpát használni tilos. Ez nem közúti menetvilágítás.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "44. § (5)",
+      "fact": "Mozgó járművön keresőlámpát és munkahely-megvilágító lámpát használni tilos.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-039",
+    "category": "hutTraffic",
+    "question": "Sötét, megvilágítatlan úttesten várakozik nyolc méteres tehergépkocsijával. Melyik lámpával kell a járművet kivilágítania?",
+    "options": [
+      "Távolsági fényszóróval",
+      "Nappali menetjelzővel",
+      "Helyzetjelző lámpákkal",
+      "Hátsó helyzetjelző ködlámpával"
+    ],
+    "correct": 2,
+    "explanation": "Az úttesten álló gépjárművet ilyen körülmények között helyzetjelző lámpákkal kell kivilágítani. A kisebb járművekre vonatkozó, egyoldali kivilágítási kivétel a nyolc méteres tehergépkocsira nem alkalmazható.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "45. § (1)",
+      "fact": "A megvilágítatlan úttesten éjszaka álló gépjárművet helyzetjelző lámpákkal kell kivilágítani; az egyoldali kivétel legfeljebb 6 méteres járművekre vonatkozhat.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-040",
+    "category": "hutTraffic",
+    "question": "Szabad a vasúti átjáró, és a folyamatos áthaladás biztosított. Mennyi az áthaladás előírt legkisebb átlagsebessége?",
+    "options": [
+      "15 km/h",
+      "10 km/h",
+      "8 km/h",
+      "5 km/h"
+    ],
+    "correct": 3,
+    "explanation": "Vasúti átjárón megállás nélkül, legalább 5 km/h átlagsebességgel szabad áthaladni. Ez az átjárón történő áthaladásra vonatkozó minimum.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "39. § (2)",
+      "fact": "A vasúti átjárón folyamatosan, megállás nélkül, legalább 5 km/h átlagsebességgel kell áthaladni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-041",
+    "category": "hutTraffic",
+    "question": "A fénysorompó sötét, a pálya jól belátható. Mi előzze meg a vasúti átjáróra ráhajtást?",
+    "options": [
+      "Megállás, majd a pálya ellenőrzése",
+      "Lassítás, majd hangjelzés adása",
+      "Folyamatos áthaladás tompítottal",
+      "Megállás, majd fehér jelzés kivárása"
+    ],
+    "correct": 0,
+    "explanation": "A sötét fénysorompónál meg kell állni. Üzemzavar esetén a jól belátható pályán azután szabad áthaladni, ha nem közeledik vonat és a folyamatos áthaladás lehetséges.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "39. § (3) e), (6) a)",
+      "fact": "Fehér jelzés hiányában megállás kell. Üzemzavarnál megállás után a kellően belátható, vonatmentes pályán folyamatosan áthaladható átjáróra rá lehet hajtani.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-042",
+    "category": "hutTraffic",
+    "question": "A fénysorompó fehéren villog, de az átjáró túloldalán áll a sor. Hol kell várakoznia?",
+    "options": [
+      "A vágányok között szabadon maradt részen",
+      "Az átjáró előtti megállásvonalnál",
+      "A nyitott sorompórúd alatt",
+      "A sor végén, az utolsó vágányon"
+    ],
+    "correct": 1,
+    "explanation": "A fehér villogás mellett is meg kell állni, ha a folyamatos áthaladás nem biztosított. A vasúti átjáróra nem szabad úgy ráhajtani, hogy azon meg kellene állni.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "39. § (2), (3) g), (5) d)",
+      "fact": "Folyamatos áthaladás lehetősége nélkül az átjáró előtt meg kell állni; a fehér jelzés ezt nem írja felül.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-043",
+    "category": "hutTraffic",
+    "question": "Kék villogót és szirénát használó mentő érkezik hátulról. Hogyan kell biztosítania az akadálytalan továbbhaladását?",
+    "options": [
+      "Sebességnöveléssel a következő lehajtóig",
+      "Fékezéssel a forgalmi sáv közepén",
+      "Félrehúzódással, szükség szerint megállva",
+      "A követési távolság változatlan tartásával"
+    ],
+    "correct": 2,
+    "explanation": "A fény- és hangjelzést együttesen használó mentőnek minden helyzetben elsőbbséget kell adni. Az akadálytalan továbbhaladást félrehúzódással, szükség esetén megállással kell lehetővé tenni.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "42. § (1)",
+      "fact": "Megkülönböztető fény- és hangjelzést használó járműnek minden helyzetben elsőbbség jár, félrehúzódással és szükség szerint megállással biztosítva továbbhaladását.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-044",
+    "category": "hutTraffic",
+    "question": "Egymás mellett, minden azonos irányú sávban sárgán villogó hókotrók dolgoznak. Mikor előzheti meg őket?",
+    "options": [
+      "Ha a belső hókotró kissé lemarad",
+      "Ha elég széles az útpadka",
+      "Ha a belső hókotró vezetője int",
+      "Amíg így haladnak, nem előzheti őket"
+    ],
+    "correct": 3,
+    "explanation": "Az összes azonos irányú sávban egymás mellett haladó, figyelmeztető jelzést használó hóeltakarító járművek megelőzése tilos.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "42. § (5)",
+      "fact": "Tilos megelőzni az összes azonos irányú kijelölt sávban egymás mellett haladó, figyelmeztető jelzést használó hóeltakarító járműveket.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-045",
+    "category": "hutTraffic",
+    "question": "Egy nyolctonnás megengedett legnagyobb össztömegű, elromlott tehergépkocsit kerekein vontatnak. Milyen összekötő eszköz használata kötelező?",
+    "options": [
+      "Húzó- és nyomóerőt felvevő merev rúd",
+      "Megfelelő teherbírású rugalmas kötél",
+      "Két párhuzamosan felszerelt lánc",
+      "Rövid acélsodrony merev végszemekkel"
+    ],
+    "correct": 0,
+    "explanation": "A 3500 kg feletti megengedett legnagyobb össztömegű elromlott jármű csak húzó- és nyomóerő felvételére alkalmas merev vontatórúddal vontatható. A működő üzemi fék nem oldja fel a tömeg miatti követelményt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "57. § (7)",
+      "fact": "3500 kg megengedett legnagyobb össztömeg felett csak húzó- és nyomóerő felvételére alkalmas merev vontatórúd használható.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-046",
+    "category": "hutTraffic",
+    "question": "A tehergépkocsi kormányszerkezete elromlott, ezért vontatni kell. Melyik vontatási módot engedi meg a KRESZ?",
+    "options": [
+      "Rövid kötéllel, kísérő járművel",
+      "Emelve, megfelelően rögzítve",
+      "Merev rúddal, két segítővel",
+      "Kettős lánccal, kis sebességgel"
+    ],
+    "correct": 1,
+    "explanation": "Hibás kormányszerkezetű járművet csak emelve szabad vontatni. A megemelt részt oldalirányú kilengés ellen rögzíteni kell.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "57. § (4)",
+      "fact": "Elromlott kormányszerkezet esetén csak emelve vontatás engedett, a megemelt rész oldalirányú kilengését megakadályozó rögzítéssel.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-047",
+    "category": "hutTraffic",
+    "question": "Autópályán elromlott járművet kezd vontatni tehergépkocsival. Hol kell elhagynia vele az autópályát a KRESZ szerint?",
+    "options": [
+      "A legközelebbi márkaszerviz kijáratánál",
+      "Az első üzemanyagtöltő állomásnál",
+      "A legközelebbi lehajtásra szolgáló úton",
+      "A vontatott jármű célállomásánál"
+    ],
+    "correct": 2,
+    "explanation": "Elromlott jármű vontatásakor az autópályáról a legközelebbi lehajtásnál le kell térni. Nem lehet a távolabbi, kényelmesebb célpont kijáratáig folytatni az utat.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "57. § (1)",
+      "fact": "Autópályán és autóúton elromlott jármű vontatásakor a legközelebbi lehajtásra szolgáló úton, illetve kereszteződésben le kell térni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-TRA-048",
+    "category": "hutTraffic",
+    "question": "Tehergépkocsi vezetése előtt alkoholt fogyasztott, de vezetésre képesnek érzi magát. Melyik feltételnek kell még megfelelnie?",
+    "options": [
+      "Legfeljebb 0,2 ezrelék véralkoholnak",
+      "Legalább kétórás várakozási időnek",
+      "Legfeljebb 0,5 ezrelék véralkoholnak",
+      "Szeszes italból származó alkohol hiányának"
+    ],
+    "correct": 3,
+    "explanation": "Gépjárművet csak az vezethet, akinek a szervezetében nincs szeszes ital fogyasztásából származó alkohol. A vezető saját közérzete vagy egy rögzített várakozási idő nem helyettesíti ezt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "4. § (1) b)-c)",
+      "fact": "A gépjárművezetőnek vezetésre képes állapotban kell lennie, és szervezetében nem lehet szeszesital-fogyasztásból származó alkohol.",
+      "readDate": "2026-11-28"
+    }
+  }
+]

@@ -1,0 +1,642 @@
+[
+  {
+    "sourceId": "HUTR-PILOT-007",
+    "category": "hutSafety",
+    "question": "A kiadott védőszemüvegnél kit terhel a napi áttörlés, és ki köteles gondoskodni a javíttatásról?",
+    "options": [
+      "Áttörlés: munkáltató; javíttatás: munkáltató",
+      "Áttörlés: munkáltató; javíttatás: viselő",
+      "Áttörlés: viselő; javíttatás: munkáltató",
+      "Áttörlés: viselő; javíttatás: viselő"
+    ],
+    "correct": 2,
+    "explanation": "A munkavédelmi törvény szerint a munkavállaló gondoskodik a tőle elvárható tisztításról, például a napi áttörlésről. A védőeszköz javítását a munkáltató köteles biztosítani; ezt a kötelezettségét nem váltja ki a viselő tisztítási feladata.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "54. § (7) g); 60. § (1) b)",
+      "fact": "A 60. § (1) b) a munkavállalót kötelezi az egyéni védőeszköz rendeltetésszerű használatára és a tőle elvárható tisztításra. Az 54. § (7) g) szerint a munkáltató biztosítja a védőeszköz használhatóságát, védőképességét, higiéniés állapotát, szükséges tisztítását, karbantartását, javítását és pótlását. A napi áttörlés a feladat saját példája a használótól elvárható tisztításra.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-008",
+    "category": "hutSafety",
+    "question": "A tehergépkocsi előírt porral oltóját más oltóanyagú készülékkel helyettesítené. Melyik jellemzőnek kell legalább azonosnak lennie?",
+    "options": [
+      "Oltóanyag tömegének",
+      "Tartály térfogatának",
+      "Üzemi nyomásnak",
+      "Oltási teljesítménynek"
+    ],
+    "correct": 3,
+    "explanation": "Más oltóanyagú hordozható készülék akkor helyettesítheti az előírt készüléket, ha legalább azonos az oltási teljesítménye. Az oltóanyag azonos tömege önmagában nem teljesíti ezt a követelményt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "107. § (1), (3)",
+      "fact": "Az előírt hordozható tűzoltó készülék más oltóanyagú hordozható készülékkel is kiváltható, ha az oltási teljesítmény legalább azonos.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-003",
+    "category": "hutSafety",
+    "question": "Ki viseli a munkáltató által előírt védőlábbeli biztosításának költségét a munkavédelmi törvény szerint?",
+    "options": [
+      "Munkáltató",
+      "Munkavállaló",
+      "Munkabaleseti biztosító",
+      "Munkáltató és viselő fele-fele"
+    ],
+    "correct": 0,
+    "explanation": "A munkáltató munkavédelmi feladatainak költségeit nem háríthatja a munkavállalóra. Ez a munkához előírt védőeszköz biztosítására is vonatkozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "2. § (2)",
+      "fact": "A munkáltatói munkavédelmi feladatok költségeit és terheit nem szabad a munkavállalóra hárítani.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-004",
+    "category": "hutSafety",
+    "question": "Milyen nyelven kell megismerhetővé tenni a munkavédelmi szabályokat a külföldről érkezett tehergépkocsi-vezető számára?",
+    "options": [
+      "Vállalat székhelyének nyelvén",
+      "Munkavállaló által értett nyelven",
+      "Munkaszerződés eredeti nyelvén",
+      "Vezetői engedély nyelvén"
+    ],
+    "correct": 1,
+    "explanation": "A munkáltató azért felel, hogy minden dolgozó az általa értett nyelven ismerhesse meg a rá vonatkozó munkavédelmi szabályokat. A külföldi okmány nyelve önmagában nem döntő.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "2. § (4)",
+      "fact": "A munkáltató minden munkavállalónak az általa értett nyelven biztosítja a munkavédelmi szabályok megismerését.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-005",
+    "category": "hutSafety",
+    "question": "Azonos veszély elleni egyéni és kollektív védelem közül melyik élvez elsőbbséget a munkahelyen?",
+    "options": [
+      "Egyéni védőfelszerelés",
+      "Gyakoribb orvosi vizsgálat",
+      "Kollektív műszaki védelem",
+      "Veszélyre figyelmeztető oktatás"
+    ],
+    "correct": 2,
+    "explanation": "A munkavédelmi törvény a kollektív műszaki védelem elsőbbségét írja elő az egyéni védelemmel szemben. Az egyéni védőeszköz nem helyettesít automatikusan egy közös műszaki védelmi megoldást.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "54. § (1) h)",
+      "fact": "A kollektív műszaki védelem elsőbbséget élvez az egyéni védelemhez képest.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-006",
+    "category": "hutSafety",
+    "question": "Mit kell a dolgozónak tőle elvárható módon ellenőriznie a rendelkezésére bocsátott kéziszerszám használatakor?",
+    "options": [
+      "Beszerzési bizonylatát",
+      "Következő leltárának idejét",
+      "Kölcsönzési díjának összegét",
+      "Biztonságos állapotát"
+    ],
+    "correct": 3,
+    "explanation": "A dolgozó köteles a munkaeszköz biztonságos állapotáról a tőle elvárható módon meggyőződni. A leltári vagy beszerzési adatok nem helyettesítik ezt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "60. § (1) a)",
+      "fact": "A munkavállaló köteles a rendelkezésére bocsátott munkaeszköz biztonságos állapotáról meggyőződni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-007",
+    "category": "hutSafety",
+    "question": "Ki végzi el a vezető számára kifejezetten meghatározott, betanított munkaeszköz-karbantartást, ha annak feltételei biztosítottak?",
+    "options": [
+      "Feladattal megbízott vezető",
+      "Minden esetben külső szerelő",
+      "Kizárólag a műszakvezető",
+      "Csak a munkavédelmi képviselő"
+    ],
+    "correct": 0,
+    "explanation": "A munkavállaló elvégzi a számára meghatározott karbantartási feladatokat. Ez nem ad jogosultságot olyan javításra, amelyet nem bíztak rá.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "60. § (1) a)",
+      "fact": "A munkavállaló köteles a számára meghatározott karbantartási feladatokat elvégezni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-008",
+    "category": "hutSafety",
+    "question": "A gép védőburkolata akadályozza a hozzáférést. Mikor távolíthatja el a munkavállaló saját döntése alapján?",
+    "options": [
+      "Rövid idejű beavatkozáskor",
+      "Önkényesen nem távolíthatja el",
+      "Ha munkatársa figyeli a gépet",
+      "Ha előtte jelenti a műszak végére"
+    ],
+    "correct": 1,
+    "explanation": "A munkavállaló önkényesen nem kapcsolhatja ki, távolíthatja el vagy alakíthatja át a biztonsági berendezést. A felügyelet vagy utólagos jelentés nem teszi ezt megengedetté.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "60. § (2)",
+      "fact": "A munkavállaló önkényesen nem kapcsolhatja ki, nem távolíthatja el és nem alakíthatja át a biztonsági berendezéseket.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-009",
+    "category": "hutSafety",
+    "question": "Veszélyes üzemzavart észlel rakodás közben. Mikor kell erről tájékoztatnia a munkáltatót a dolgozónak?",
+    "options": [
+      "A műszak átadásakor",
+      "A napi fuvar befejezésekor",
+      "Azonnal az észleléskor",
+      "Az ismételt előforduláskor"
+    ],
+    "correct": 2,
+    "explanation": "A veszélyt jelentő rendellenességről a munkáltatót azonnal tájékoztatni kell. A dolgozó a tőle elvárható módon megszünteti azt, vagy intézkedést kér felettesétől.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "60. § (1) g)",
+      "fact": "A veszélyt jelentő rendellenességről, üzemzavarról a munkáltatót azonnal tájékoztatni kell.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-010",
+    "category": "hutSafety",
+    "question": "Kinek kell haladéktalanul jelentenie az észlelt munkabalesetet a sérültnek vagy a baleset tanújának?",
+    "options": [
+      "Fuvar megrendelőjének",
+      "Telephely biztonsági őrének",
+      "Jármű üzembentartójának",
+      "Munkát közvetlenül irányítónak"
+    ],
+    "correct": 3,
+    "explanation": "A munkavédelmi törvény a munkát közvetlenül irányító személynek történő haladéktalan jelentést írja elő. Más személy értesítése önmagában nem helyettesíti ezt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "66. § (1)",
+      "fact": "A sérült vagy a balesetet észlelő személy a munkát közvetlenül irányító személynek haladéktalanul jelenti a balesetet.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-011",
+    "category": "hutSafety",
+    "question": "Két dolgozó közösen végez rakodási munkát. Hogyan kell a munka irányításáról gondoskodni a törvény szerint?",
+    "options": [
+      "Egyiküket kijelölik irányítónak",
+      "Mindketten külön utasítanak",
+      "Mindig az idősebb irányít",
+      "Mindig a járművezető irányít"
+    ],
+    "correct": 0,
+    "explanation": "Közös munkavégzésnél az egyik munkavállalót meg kell bízni az irányítással, és ezt a többiek tudomására kell hozni. Az életkor vagy a vezetői munkakör nem jelent automatikus kijelölést.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "51. § (4)",
+      "fact": "Két vagy több munkavállaló egyidejű munkájánál egyiküket meg kell bízni az irányítással és ezt közölni kell a többiekkel.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-012",
+    "category": "hutSafety",
+    "question": "Új rakodóeszközt helyeznek üzembe a telephelyen. Mikor kell a szükséges munkavédelmi oktatást megtartani?",
+    "options": [
+      "Dolgozó következő szabadságán",
+      "Rendes munkaidőben",
+      "Próbaidő lezárása után",
+      "Első éves felülvizsgálatkor"
+    ],
+    "correct": 1,
+    "explanation": "Új munkaeszköz üzembe helyezésekor a szükséges ismeretek elsajátítását oktatással kell biztosítani. A munkavédelmi törvény szerint az oktatást rendes munkaidőben kell megtartani.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "55. § (1) c)",
+      "fact": "Új munkaeszköz üzembe helyezésekor oktatás szükséges, amelyet rendes munkaidőben kell megtartani.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-013",
+    "category": "hutSafety",
+    "question": "Az új dolgozó még nem sajátította el a munkavédelmi ismereteket. Milyen foglalkoztatás nem megengedett?",
+    "options": [
+      "Oktató melletti betanulás",
+      "Elméleti oktatáson részvétel",
+      "Önálló munkavégzés",
+      "Felügyelt gyakorlati tanulás"
+    ],
+    "correct": 2,
+    "explanation": "Az előírt munkavédelmi ismeretek megszerzéséig a dolgozó önállóan nem foglalkoztatható. Ez nem zárja ki a felügyelt betanulást.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "55. § (2)",
+      "fact": "Az előírt ismeretek megszerzéséig a munkavállaló önállóan nem foglalkoztatható.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-014",
+    "category": "hutSafety",
+    "question": "Kivel kell ismertetni a telephely mentési tervének az adott munkahelyre vonatkozó részét?",
+    "options": [
+      "Csak a mentés irányítójával",
+      "Csak az elsősegélynyújtóval",
+      "Csak a telephelyvezetővel",
+      "Minden érintett dolgozóval"
+    ],
+    "correct": 3,
+    "explanation": "A munkahelyre vonatkozó tervrészt minden érintett munkavállalóval ismertetni kell. A mentéshez személyeket is ki kell jelölni, de az ismertetés nem korlátozódik rájuk.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "45. § (1)-(2)",
+      "fact": "A mentési terv munkahelyre vonatkozó részét minden érintett munkavállalóval ismertetni kell.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-015",
+    "category": "hutSafety",
+    "question": "Milyen formában határozza meg a munkáltató az egyéni védőeszközök kiadásának belső rendjét a telephelyen?",
+    "options": [
+      "Írásban rögzítve",
+      "Műszakonként szóban",
+      "Eszközönkénti szóbeli kéréssel",
+      "Dolgozónkénti önbevallással"
+    ],
+    "correct": 0,
+    "explanation": "Az egyéni védőeszköz juttatásának belső rendjét a munkáltató írásban határozza meg. A kizárólag szóbeli közlés ezt nem helyettesíti.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "56. §",
+      "fact": "Az egyéni védőeszköz juttatásának belső rendjét a munkáltató írásban határozza meg.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-016",
+    "category": "hutSafety",
+    "question": "Megváltozik a rakodás technológiája és kockázata. Mi indokolja a meglévő kockázatértékelés soron kívüli elvégzését?",
+    "options": [
+      "Fuvarok sorszámának változása",
+      "Munkafolyamat megváltozása",
+      "Telephely nevének módosítása",
+      "Megrendelő számlaszámcseréje"
+    ],
+    "correct": 1,
+    "explanation": "A technológia vagy munkavégzés módjának megváltozása indokolt eset a kockázatértékelés újbóli elvégzésére. Nem kell megvárni a rendszeres időköz leteltét.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "54. § (3) a)-b)",
+      "fact": "A tevékenység, technológia, munkaeszköz vagy munkavégzés módjának megváltozása indokolja a kockázatértékelést.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-017",
+    "category": "hutSafety",
+    "question": "Üzemi folyadék került a kezére. Mivel tisztítsa meg bőrét a MAN biztonsági útmutatója szerint?",
+    "options": [
+      "Oldószeres tisztítókendővel",
+      "Gázolajjal és száraz ronggyal",
+      "Vízzel és szappannal",
+      "Hideg vízzel, szappan nélkül"
+    ],
+    "correct": 2,
+    "explanation": "A MAN előírása az üzemi folyadékkal szennyezett bőr alapos, vizes-szappanos lemosása. A tisztítást követően zsíros bőrápoló krém használatát is javasolja.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
+      "locator": "11. oldal, Precautions for handling service products",
+      "fact": "Thoroughly wash skin which has been contaminated by service products with water and soap.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-018",
+    "category": "hutSafety",
+    "question": "A MAN útmutatója szerint miért hibás olajos törlőrongyot a munkaruha zsebében tartani munka közben?",
+    "options": [
+      "Csökkenti az olaj lobbanáspontját",
+      "Megváltoztatja a folyadék fajtáját",
+      "Gyorsítja a rongy kiszáradását",
+      "Testközelben tartja a szennyezőt"
+    ],
+    "correct": 3,
+    "explanation": "A MAN útmutatója tiltja az üzemi folyadékkal szennyezett rongyok testközelben tartását. A szennyezett ruhát és cipőt is le kell cserélni.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
+      "locator": "11. oldal, Service products",
+      "fact": "Do not keep cloths contaminated with service products close to your body; change contaminated clothing or shoes.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-019",
+    "category": "hutSafety",
+    "question": "Meddig kell előrebillenteni a MAN TG3 fülkéjét a motortérben végzendő munka előtt az útmutató szerint?",
+    "options": [
+      "Elülső véghelyzetéig",
+      "Első hozzáférhető helyzetig",
+      "Súlypont átbillenéséig",
+      "Szélvédő függőleges helyzetéig"
+    ],
+    "correct": 0,
+    "explanation": "A MAN TG3 útmutatója előírja a fülke teljes előrebillentését a véghelyzetig. A részleges hozzáférés nem helyettesíti ezt a biztonsági követelményt.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
+      "locator": "72. oldal, Electrically tilting the cab",
+      "fact": "Always tilt the cab forward to its final position.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-020",
+    "category": "hutSafety",
+    "question": "Mi a laza tárgyakkal kapcsolatos teendő a MAN TG3 vezetőfülkéjének előrebillentése előtt az útmutató szerint?",
+    "options": [
+      "Ülések mögé helyezés rögzítés nélkül",
+      "Biztonságos elhelyezés, rögzítés",
+      "Padlóra helyezés szabadon",
+      "Műszerfal mögé betolás"
+    ],
+    "correct": 1,
+    "explanation": "A laza tárgyak billentéskor leeshetnek és kárt okozhatnak. Ezért a MAN előírása szerint még a billentés előtt biztonságosan el kell helyezni őket.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
+      "locator": "73. oldal, Risk of material damage due to unsecured objects",
+      "fact": "Unsecured objects may fall during tilting; securely stow away loose objects before tilting the cab.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-021",
+    "category": "hutSafety",
+    "question": "Milyen veszély miatt nem elég a jármű alatt dolgozva pusztán a hidraulikus emelőre hagyatkozni?",
+    "options": [
+      "Megnő a gumiabroncs nyomása",
+      "Kiold a sebességváltó retesze",
+      "Az emelő lassan lesüllyedhet",
+      "Megfeszül a kormányösszekötő"
+    ],
+    "correct": 2,
+    "explanation": "A MAN szerint az emelő tartós terhelés vagy túlterhelés miatt lesüllyedhet. A megemelt járművet megfelelően biztosítani kell, és biztosítatlan jármű alá feküdni tilos.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
+      "locator": "94. oldal, Risk of injury due to the vehicle lowering",
+      "fact": "The jack may lower due to lifting for too long and overloading; never lie underneath an unsecured vehicle.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-022",
+    "category": "hutSafety",
+    "question": "A MAN TG3 kerékcseréjekor a jármű már emelőn áll. Melyik műveletet tiltja az útmutató?",
+    "options": [
+      "Emelési pont ellenőrzését",
+      "Alátámasztó bak használatát",
+      "Veszélyes terület elkerítését",
+      "Motor beindítását"
+    ],
+    "correct": 3,
+    "explanation": "A megemelt jármű motorját nem szabad beindítani, és a felépítményt sem szabad mozgatni. Az emelőn álló járműben személy sem tartózkodhat.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
+      "locator": "94. oldal, Wheel change safety",
+      "fact": "Never start the engine or move the vehicle body whilst the vehicle is raised; ensure no people are in the cab.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-023",
+    "category": "hutSafety",
+    "question": "Mi okozhat égési sérülést a forró motor hűtőfolyadék-betöltő sapkájának hirtelen levételekor a Scania útmutatója szerint?",
+    "options": [
+      "Kicsapó forró folyadék és gőz",
+      "Beszívott külső levegő",
+      "Megugró üzemanyagnyomás",
+      "Megnövekvő olajszint"
+    ],
+    "correct": 0,
+    "explanation": "A nyomás alatt álló forró hűtőrendszerből folyadék és gőz csaphat ki. A Scania ezért tiltja a sapka forró motornál történő felnyitását; elkerülhetetlen nyitásnál előbb lassan kell leengedni a nyomást.",
+    "source": {
+      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
+      "title": "Scania DC13 PDE kezelési kézikönyv, 15.0, 2026",
+      "locator": "11. oldal, Cooling system",
+      "fact": "Hot coolant and steam may spray out and cause burns; never open the coolant filler cap when the engine is hot.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-024",
+    "category": "hutSafety",
+    "question": "Miért különösen veszélyes a szikraképződés az ólomakkumulátor töltése közben a Scania biztonsági útmutatója szerint?",
+    "options": [
+      "Töltéskor oxigén helyett nitrogén képződik",
+      "Robbanékony durranógáz képződik",
+      "Töltéskor szén-dioxid fejlődik",
+      "Elpárolog a fémes ólom"
+    ],
+    "correct": 1,
+    "explanation": "Az akkumulátorban különösen töltés közben durranógáz képződik, amely erősen robbanásveszélyes. A szikra ezt meggyújthatja.",
+    "source": {
+      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
+      "title": "Scania DC13 PDE kezelési kézikönyv, 15.0, 2026",
+      "locator": "10. oldal, Batteries",
+      "fact": "The batteries contain and form oxyhydrogen gas, particularly during charging; it is flammable and highly explosive.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-025",
+    "category": "hutSafety",
+    "question": "Milyen tartályban kell tárolni az egészségre veszélyes vegyszereket a Scania biztonsági útmutatójának előírása szerint?",
+    "options": [
+      "Bármely tiszta italos palackban",
+      "Nyitott, jól szellőző edényben",
+      "Jóváhagyott, egyértelműen jelöltben",
+      "Jelöletlen, átlátszó palackban"
+    ],
+    "correct": 2,
+    "explanation": "A Scania jóváhagyott, egyértelműen jelölt tartályt ír elő, illetéktelenek számára nem hozzáférhető helyen. A tartály tisztasága vagy átlátszósága önmagában nem elegendő.",
+    "source": {
+      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
+      "title": "Scania DC13 PDE kezelési kézikönyv, 15.0, 2026",
+      "locator": "10. oldal, Chemicals",
+      "fact": "Store hazardous chemicals in approved and clearly marked containers, inaccessible to unauthorised persons.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-026",
+    "category": "hutSafety",
+    "question": "Egy 12 000 kg megengedett legnagyobb össztömegű tehergépkocsin mekkora porral oltó az előírt minimum?",
+    "options": [
+      "1 darab 2 kg-os",
+      "1 darab 3 kg-os",
+      "1 darab 4 kg-os",
+      "1 darab 6 kg-os"
+    ],
+    "correct": 3,
+    "explanation": "A 3500 kg feletti, de legfeljebb 12 000 kg-os kategóriában legalább egy 6 kg-os, A, B és C tűzosztályra alkalmas porral oltó szükséges. A 12 000 kg még ebbe a sávba tartozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "107. § (1) a)",
+      "fact": "3500 kg felett, legfeljebb 12 000 kg megengedett össztömegig 1 darab legalább 6 kg-os ABC porral oltó kell.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-027",
+    "category": "hutSafety",
+    "question": "Egy 18 tonnás tehergépkocsin két porral oltóval teljesítik a tömeg szerinti minimumot. Melyik összeállítás megfelelő?",
+    "options": [
+      "Két 6 kg-os készülék",
+      "Két 3 kg-os készülék",
+      "Egy 6 és egy 3 kg-os",
+      "Egy 4 és egy 6 kg-os"
+    ],
+    "correct": 0,
+    "explanation": "12 000 kg felett egy legalább 12 kg-os vagy két legalább 6 kg-os ABC porral oltó kell. Két készülék választásakor mindkettőnek el kell érnie a 6 kg-ot.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet",
+      "locator": "107. § (1) b)",
+      "fact": "12 000 kg felett 1 darab legalább 12 kg-os vagy 2 darab legalább 6 kg-os ABC porral oltó kell.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-028",
+    "category": "hutSafety",
+    "question": "A vállalat telephelyén alkalomszerű hegesztést terveznek. Hogyan kell főszabály szerint meghatározni a tűzvédelmi feltételeket?",
+    "options": [
+      "Utólag, a munka befejezésekor",
+      "Előzetesen, írásban",
+      "Kizárólag szóbeli eligazításon",
+      "A dolgozó napi menetlevelén"
+    ],
+    "correct": 1,
+    "explanation": "Az alkalomszerű tűzveszélyes tevékenység feltételeit előzetesen, írásban, a helyszín adottságainak ismeretében kell meghatározni. A saját létesítményében dolgozó magánszemély kivétele nem a vállalati esetre vonatkozik.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A",
+      "title": "54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat",
+      "locator": "184. § (3), (5)",
+      "fact": "Alkalomszerű tűzveszélyes tevékenység előzetesen írásban, a helyszín ismeretében meghatározott feltételekkel végezhető.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-029",
+    "category": "hutSafety",
+    "question": "Ki köteles a hegesztés befejezése után a helyszínt és környezetét tűzvédelmi szempontból átvizsgálni?",
+    "options": [
+      "Következő műszak vezetője",
+      "Telephelyre érkező fuvarozó",
+      "Munkát végző személyek",
+      "Ügyeletes tűzoltóság tagjai"
+    ],
+    "correct": 2,
+    "explanation": "A tűzveszélyes tevékenységet végzők vizsgálják át a helyszínt és környezetét, és megszüntetik a tüzet okozó körülményeket. Ez a munka befejezéséhez tartozik, nem a következő műszak feladata.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A",
+      "title": "54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat",
+      "locator": "185. § (4)",
+      "fact": "Tűzveszélyes tevékenység után a munkát végző személyek átvizsgálják a helyszínt és környezetét, megszüntetik a tüzet okozó körülményeket.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-030",
+    "category": "hutSafety",
+    "question": "Melyik állapot szükséges a tehergépkocsi motorjánál, mielőtt üzemanyagot töltenek a tartályába az OTSZ szerint?",
+    "options": [
+      "Alapjárati fordulatszám",
+      "Üzemi hőmérséklet",
+      "Kikapcsolt ventilátor",
+      "Leállított motor"
+    ],
+    "correct": 3,
+    "explanation": "Járó motorú jármű üzemanyagtartályába tilos üzemanyagot tölteni. Az alapjárat és a ventilátor kikapcsolása nem teljesíti ezt a feltételt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A",
+      "title": "54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat",
+      "locator": "219. § (4)",
+      "fact": "Járó motorú jármű üzemanyagtartályába üzemanyagot tölteni tilos.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-031",
+    "category": "hutSafety",
+    "question": "Melyik tevékenység tilos a gépjárműtárolóban akkor is, ha a vezető előtte értesíti a telephelyvezetőt?",
+    "options": [
+      "Üzemanyag lefejtése",
+      "Menetokmányok rendezése",
+      "Vezetőülés beállítása",
+      "Jármű rakományának szemrevételezése"
+    ],
+    "correct": 0,
+    "explanation": "Az OTSZ a gépjárműtároló helyiségben és tárolóhelyen tiltja az üzemanyag lefejtését. A telephelyvezető értesítése nem írja felül a tilalmat.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A",
+      "title": "54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat",
+      "locator": "220. § (3)",
+      "fact": "Gépjárműtároló helyiségben vagy tárolóhelyen üzemanyagot, éghető folyadékot, gázt lefejteni tilos.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-SAF-032",
+    "category": "hutSafety",
+    "question": "Éghető folyadékot szállító gépjárművet tárolnak. Milyen elrendezést ír elő az OTSZ a többi járműhöz képest?",
+    "options": [
+      "Közös sorban, azonos rakománnyal",
+      "Elkülönítve, önálló kiállással",
+      "Közös sorban, üres tartállyal",
+      "Közrefogva két üres járművel"
+    ],
+    "correct": 1,
+    "explanation": "Az erre a célra létesített külön tárolóhelyen a járműveket más járművektől elkülönítve kell elhelyezni. Mindegyiknek ki kell tudnia állni a többiek mozgatása nélkül.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A",
+      "title": "54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat",
+      "locator": "220. § (1)",
+      "fact": "Éghető folyadékot és gázt szállító gépjármű külön tárolóban, más járművektől elkülönítve helyezhető el, önálló kiállási lehetőséggel.",
+      "readDate": "2026-11-28"
+    }
+  }
+]

@@ -107,7 +107,7 @@ const TEACHER_LED = new Set([
   // Finland: Hygiene Passport courses, metsästäjävalmennuskurssit
   "fihygiene", "fihunt",
   // Hungary: Red Cross and driving school first aid courses, hatósági képzés courses for insurance intermediaries
-  "huelsoseg", "hubizt",
+  "hutruck", "huelsoseg", "hubizt",
   // Romania: meditații and UMF admission prep courses, rezidențiat prep courses
   "roadmed", "rorezid",
   // Greece: KEMEA-contracted training centres for private security personnel, insurers' and training providers' preparation programmes for the Bank of Greece certification

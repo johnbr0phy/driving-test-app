@@ -1,0 +1,602 @@
+[
+  {
+    "sourceId": "HUTR-PILOT-004",
+    "category": "hutMechanics",
+    "question": "Mivel kell a rögzítőféknek megtartania a leállított tehergépkocsit a vezető távollétében is?",
+    "options": [
+      "Folyamatos légnyomással",
+      "Folyamatos olajnyomással",
+      "Állandó elektromos táplálással",
+      "Mechanikus alkatrészekkel"
+    ],
+    "correct": 3,
+    "explanation": "A rögzítőféknek a rögzített állapotot kizárólag mechanikus alkatrészekkel kell fenntartania. Ez a megtartás módjára vonatkozik, nem arra, hogy a féket milyen energiával működtetik vagy oldják.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "30. § (7)",
+      "fact": "A rögzítő fékrendszer a vezető távollétében is teljesíti az előírt rögzítési hatásosságot, és kizárólag mechanikus alkatrészekkel tartja fenn a rögzített állapotot.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-005",
+    "category": "hutMechanics",
+    "question": "Tehergépkocsin tengelyenként eltérő szerkezetű abroncsokat használnak. Hová kell felszerelni a radiál abroncsokat?",
+    "options": [
+      "Hátsó tengelyre",
+      "Első tengelyre",
+      "Hajtott tengelyre",
+      "Kormányzott tengelyre"
+    ],
+    "correct": 0,
+    "explanation": "Eltérő szerkezetű abroncsok tengelyenkénti alkalmazásakor a radiál abroncsokat a hátsó tengelyre vagy tengelyekre kell szerelni. Ezt nem az dönti el, hogy melyik tengely hajtott.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "36. § (5), (7)",
+      "fact": "A személygépkocsitól eltérő gépjárművek tengelyein lehet eltérő szerkezetű abroncs, de ilyenkor a radiál abroncsokat a hátsó tengelyre vagy tengelyekre kell helyezni, a hajtott tengely helyétől függetlenül. Egy tengelyen a szerkezetnek azonosnak kell lennie.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-006",
+    "category": "hutChecks",
+    "question": "Egy N3 kategóriájú tehergépkocsi abroncsának átmérője 1 méter. Mennyi a futófelület mintázatának előírt legkisebb magassága?",
+    "options": [
+      "1,6 mm",
+      "3 mm",
+      "2 mm",
+      "4 mm"
+    ],
+    "correct": 1,
+    "explanation": "Az N3 kategóriában a 0,75 méternél nagyobb átmérőjű abroncs mintázatának a teljes futófelületen el kell érnie a 3 mm-t. Az 1,6 mm-es követelmény itt nem alkalmazható.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "36. § (4) a), b) ba)-bb)",
+      "fact": "Az M1, N1, O1 és O2 kategórián kívüli járműveken a 0,75 méternél nagyobb átmérőjű abroncs mintázatának teljes felületén legalább 3 mm magasság szükséges. Az 1 méteres átmérő saját feladatadat.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-003",
+    "category": "hutMechanics",
+    "question": "Mi gyújtja meg a befecskendezett gázolajat a dízelmotor hengerében a szokásos égési folyamat során?",
+    "options": [
+      "Sűrítéskor felhevült levegő",
+      "Gyújtógyertya villamos szikrája",
+      "Porlasztócsúcs villamos íve",
+      "Kipufogószelep izzó felülete"
+    ],
+    "correct": 0,
+    "explanation": "A gázolaj a sűrítés során felmelegedett levegőben gyullad meg. A dízelmotor normál égéséhez ezért nem kell gyújtószikra.",
+    "source": {
+      "url": "https://www.cummins.com/en-na/news/how-do-diesel-engines-work",
+      "title": "Cummins: How do diesel engines work? Updated July 2026",
+      "locator": "How does a diesel engine work?, paragraphs 2-4",
+      "fact": "Compression heats the cylinder air; injected fuel ignites in that hot air.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-004",
+    "category": "hutMechanics",
+    "question": "Milyen helyzetben vannak a négyütemű dízelmotor szelepei a sűrítési ütem alatt?",
+    "options": [
+      "Szívószelep nyitva, kipufogó zárva",
+      "Szívószelep és kipufogószelep zárva",
+      "Szívószelep zárva, kipufogó nyitva",
+      "Szívószelep és kipufogószelep nyitva"
+    ],
+    "correct": 1,
+    "explanation": "Sűrítéskor mindkét szelep zárva van, miközben a dugattyú felfelé halad. Így a hengerben lévő levegő összenyomódik.",
+    "source": {
+      "url": "https://www.cummins.com/en-na/news/how-do-diesel-engines-work",
+      "title": "Cummins: How do diesel engines work? Updated July 2026",
+      "locator": "How does a diesel engine work step-by-step? Compression stroke",
+      "fact": "Both intake and exhaust valves close during the upward compression stroke.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-005",
+    "category": "hutMechanics",
+    "question": "A négyütemű dízelmotor melyik ütemében hajtja lefelé a dugattyút az égés energiája?",
+    "options": [
+      "Szívási ütemben",
+      "Sűrítési ütemben",
+      "Munkaütemben",
+      "Kipufogási ütemben"
+    ],
+    "correct": 2,
+    "explanation": "Az égés a munkaütemben hajtja lefelé a dugattyút. A sűrítési ütemben a dugattyú felfelé mozog.",
+    "source": {
+      "url": "https://www.cummins.com/en-na/news/how-do-diesel-engines-work",
+      "title": "Cummins: How do diesel engines work? Updated July 2026",
+      "locator": "How does a diesel engine work step-by-step? Power stroke",
+      "fact": "Combustion drives the piston down during the power stroke.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-006",
+    "category": "hutMechanics",
+    "question": "Melyik alkatrész alakítja forgómozgássá a dugattyúk felől érkező mozgást a tehergépkocsi motorjában?",
+    "options": [
+      "Vezérműtengely",
+      "Szelephimba",
+      "Befecskendezőszivattyú",
+      "Forgattyústengely"
+    ],
+    "correct": 3,
+    "explanation": "A forgattyústengely alakítja át a dugattyúk mozgását forgómozgássá. A hajtórudak továbbítják hozzá a dugattyúkra ható erőt.",
+    "source": {
+      "url": "https://www.cummins.com/en-na/news/how-do-diesel-engines-work",
+      "title": "Cummins: How do diesel engines work? Updated July 2026",
+      "locator": "How does a diesel engine work step-by-step? Connecting Rods; Crankshaft",
+      "fact": "Connecting rods transmit piston force to the crankshaft, which converts linear motion to rotation.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-007",
+    "category": "hutMechanics",
+    "question": "Mi az izzógyertya feladata az ilyen indítássegítővel felszerelt dízelmotor hidegindításakor?",
+    "options": [
+      "Égéstéri levegő melegítése",
+      "Gázolaj villamos szikráztatása",
+      "Motorolaj nyomásának emelése",
+      "Porlasztó nyitásának vezérlése"
+    ],
+    "correct": 0,
+    "explanation": "Az izzógyertya fűtőelemként segíti a hidegindítást. Nem szikrával gyújtja meg a befecskendezett üzemanyagot.",
+    "source": {
+      "url": "https://www.cummins.com/en-na/news/how-do-diesel-engines-work",
+      "title": "Cummins: How do diesel engines work? Updated July 2026",
+      "locator": "How does a diesel engine work? Glow plugs paragraph",
+      "fact": "Glow plugs heat the compressed air and help cold starting; they do not spark-ignite fuel.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-008",
+    "category": "hutMechanics",
+    "question": "Honnan kapja a forgatásához szükséges energiát a hagyományos kipufogógáz-turbófeltöltő turbinakereke?",
+    "options": [
+      "Motor kenőolaj-szivattyújától",
+      "Kiáramló kipufogógázból",
+      "Hűtőrendszer folyadékáramából",
+      "Tengelykapcsoló tárcsájától"
+    ],
+    "correct": 1,
+    "explanation": "A kipufogógáz energiája forgatja a turbinakereket. A közös tengely viszi át a forgást a kompresszorkerékre.",
+    "source": {
+      "url": "https://www.cummins.com/en-na/components/turbochargers/how-a-turbocharger-works",
+      "title": "Cummins: How a Turbocharger Works",
+      "locator": "How Does a Turbocharger Work? turbine paragraph",
+      "fact": "Exhaust gas drives the turbine wheel, connected by a shaft to the compressor.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-009",
+    "category": "hutMechanics",
+    "question": "Hogyan tesz lehetővé nagyobb teljesítményt a turbófeltöltő azonos méretű dízelmotorban?",
+    "options": [
+      "Levegő helyett több gázt vezet vissza",
+      "Gázolaj helyett olajat porlaszt be",
+      "Több levegőt juttat a hengerekbe",
+      "Kisebb légnyomást hoz létre bent"
+    ],
+    "correct": 2,
+    "explanation": "A feltöltő több levegőt sűrít a hengerbe. A rendelkezésre álló több oxigén mellett több üzemanyag égethető el.",
+    "source": {
+      "url": "https://www.cummins.com/en-na/components/turbochargers/how-a-turbocharger-works",
+      "title": "Cummins: How a Turbocharger Works",
+      "locator": "Introductory explanation; compressor paragraph",
+      "fact": "Compressed intake air permits more fuel combustion and increased power for the same engine size.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-010",
+    "category": "hutMechanics",
+    "question": "Melyik káros következményt előzi meg a megfelelően felszerelt légszűrő a dízelmotor szívórendszerében?",
+    "options": [
+      "Hűtőfolyadék felforrását",
+      "Üzemanyag visszafolyását",
+      "Kenőolaj túltöltését",
+      "Szennyeződés beszívását"
+    ],
+    "correct": 3,
+    "explanation": "Légszűrő nélkül szennyeződés kerülhet a motorba. A Scania kezelési útmutatója ezért tiltja a motor indítását a szűrő nélkül.",
+    "source": {
+      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
+      "title": "scania-dc13-pde",
+      "locator": "p. 40 Air cleaner, Warning",
+      "fact": "An engine without its air filter may suck in dirt; no industrial interval or specification is transferred.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-011",
+    "category": "hutMechanics",
+    "question": "Miért szükséges megfelelő hűtőfolyadékot használni nyáron is, amikor nincs fagyveszély?",
+    "options": [
+      "Korrózióvédelem miatt is",
+      "Alacsonyabb forráspont miatt",
+      "Kisebb kenőolajszint miatt",
+      "Üzemanyagszűrés miatt is"
+    ],
+    "correct": 0,
+    "explanation": "A hűtőfolyadék adalékai a korrózió ellen is védenek, és emelik a forráspontot. Ezekre a tulajdonságokra fagymentes időben is szükség van.",
+    "source": {
+      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
+      "title": "scania-dc13-pde",
+      "locator": "p. 42 Coolant; Hot climates",
+      "fact": "Coolant provides corrosion protection and a higher boiling point even where temperatures remain above freezing.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-012",
+    "category": "hutMechanics",
+    "question": "Mit jelöl a motorolaj adatlapján szereplő SAE viszkozitási osztály, például a 15W-40?",
+    "options": [
+      "Olajcsere időpontját",
+      "Olaj viszkozitási besorolását",
+      "Olajszűrő áteresztőképességét",
+      "Motor megengedett fordulatát"
+    ],
+    "correct": 1,
+    "explanation": "A SAE 15W-40 viszkozitási osztály. Önmagában nem helyettesíti a motorhoz szükséges gyártói minőségi jóváhagyást.",
+    "source": {
+      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
+      "title": "scania-dc13-pde",
+      "locator": "p. 24 Oil grade; Viscosity class table",
+      "fact": "The manual separates oil quality requirements from SAE viscosity classes and their ambient temperature ranges.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-013",
+    "category": "hutMechanics",
+    "question": "Miért ír elő a Scania útmutató rövid alapjárati járatást a menet utáni motorleállítás előtt?",
+    "options": [
+      "Abroncsnyomás helyreállításáért",
+      "Tengelykapcsoló teljes oldásáért",
+      "Turbófeltöltő védelméért",
+      "Akkumulátor leválasztásáért"
+    ],
+    "correct": 2,
+    "explanation": "A Scania tehergépkocsi-útmutató a turbófeltöltő károsodásának megelőzésére írja elő a rövid alapjárati járatást. A pontos eljárást mindig az adott jármű kezelési útmutatója határozza meg.",
+    "source": {
+      "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
+      "title": "scania-driver-extracts",
+      "locator": "EG power take-off, Important: engine shutdown after driving",
+      "fact": "After driving, idle for about one minute before shutdown to avoid turbocharger damage; question asks purpose, not universal timing.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-014",
+    "category": "hutMechanics",
+    "question": "Miért különösen fontos a tisztaság a dízelmotor üzemanyag-ellátó rendszerének megbontásakor?",
+    "options": [
+      "Víz így kevésbé párolog el",
+      "Gázolaj dermedéspontja csökken",
+      "Tartály nyomása így megmarad",
+      "Apró részecske is hibát okozhat"
+    ],
+    "correct": 3,
+    "explanation": "A befecskendezőrendszer az igen apró szennyeződésekre is érzékeny. Ezért a csatlakozók és környezetük tisztasága a rendszer működését védi.",
+    "source": {
+      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
+      "title": "scania-dc13-pde",
+      "locator": "p. 56 Fuel system, Cleanliness requirements",
+      "fact": "Even small foreign particles can cause serious fuel-system malfunctions.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-015",
+    "category": "hutMechanics",
+    "question": "Kiürült egy MAN tehergépkocsi gázolajtartálya. Melyik műveletre van szükség a feltöltést követően?",
+    "options": [
+      "Üzemanyagrendszer légtelenítésére",
+      "Hűtőrendszer nyomáspróbájára",
+      "Szívócső teljes leszerelésére",
+      "Tengelykapcsoló utánállítására"
+    ],
+    "correct": 0,
+    "explanation": "A MAN útmutatója szerint a kiürült tartály után az üzemanyagrendszert légteleníteni kell. Az adott változathoz előírt eljárást kell követni.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "pp. 89-90 Bleeding the fuel system",
+      "fact": "Fuel system must be bled after its tank runs empty or after fuel pre-filter replacement.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-016",
+    "category": "hutMechanics",
+    "question": "Mit kell eltávolítani a MAN gázolaj-előszűrőjéből az előírt leeresztési művelet során?",
+    "options": [
+      "Kenőolajat és adalékot",
+      "Kondenzvizet és szennyeződést",
+      "Hűtőfolyadékot és habot",
+      "Sűrített levegőt és kormot"
+    ],
+    "correct": 1,
+    "explanation": "Az előszűrő leeresztése az összegyűlt kondenzvizet és szennyeződést távolítja el. A kifolyó anyagot megfelelő edényben kell felfogni.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 89 Draining the fuel pre-filter",
+      "fact": "The drain operation removes condensation and contamination into a suitable pan.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-017",
+    "category": "hutMechanics",
+    "question": "Miért kapcsolhat be erősebben a hűtőventilátor, amikor nagy terheléssel, lassan halad a tehergépkocsi?",
+    "options": [
+      "Kevesebb villamos fogyasztó működik",
+      "Kisebb lett a befecskendezési nyomás",
+      "Kevés lehet a menetszél hűtőhatása",
+      "Megnőtt a fékrendszer légtartaléka"
+    ],
+    "correct": 2,
+    "explanation": "Kis sebesség és nagy motorterhelés mellett kevés lehet a hűtőn átáramló menetszél. A ventilátor ilyenkor a szükséges légáramot egészíti ki.",
+    "source": {
+      "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
+      "title": "zf-clutches",
+      "locator": "Fan clutches: Vehicle’s engine cooling system",
+      "fact": "High load combined with reduced vehicle speed can cause heat accumulation; fan engagement supplies cooling air.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-018",
+    "category": "hutMechanics",
+    "question": "Melyik alkatrészhez továbbítja a kiemelővilla a tengelykapcsoló működtetéséhez kapott erőt?",
+    "options": [
+      "Lendkerék fogaskoszorújához",
+      "Sebességváltó kapcsolórúdjához",
+      "Főtengely szíjtárcsájához",
+      "Kinyomócsapágyhoz"
+    ],
+    "correct": 3,
+    "explanation": "A kiemelővilla a tengelykapcsoló rásegítőjétől a kinyomócsapágyhoz továbbítja az erőt. Ez a kuplung kiemelésének része.",
+    "source": {
+      "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
+      "title": "zf-clutches",
+      "locator": "Release forks: Advantages",
+      "fact": "Release fork transmits release force from the clutch booster to the release bearing.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-019",
+    "category": "hutMechanics",
+    "question": "Mi a kettős tömegű lendkerék egyik fő feladata az ilyen szerkezetű tehergépkocsiban?",
+    "options": [
+      "Csavaró lengések csillapítása",
+      "Kormányholtjáték megszüntetése",
+      "Légféktartályok feltöltése",
+      "Hűtőfolyadék keringtetése"
+    ],
+    "correct": 0,
+    "explanation": "A kettős tömegű lendkerék mérsékli a motor felől az erőátvitelre jutó csavaró lengéseket. Ez a váltó és a tengelykapcsoló terhelését is csökkenti.",
+    "source": {
+      "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
+      "title": "zf-clutches",
+      "locator": "Dual mass flywheel: function FAQ",
+      "fact": "DMF isolates engine torsional vibrations from the driveline.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-020",
+    "category": "hutMechanics",
+    "question": "Milyen közeggel működik a SACHS ConAct rendszer tengelykapcsolót kiemelő hengere a felszerelt járműben?",
+    "options": [
+      "Folyékony hűtőközeggel",
+      "Sűrített levegővel",
+      "Motor kenőolajával",
+      "Fék hidraulikafolyadékával"
+    ],
+    "correct": 1,
+    "explanation": "A ConAct pneumatikus tengelykapcsoló-működtető rendszer. A kiemelőhengert elektropneumatikus vezérlés működteti.",
+    "source": {
+      "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
+      "title": "zf-clutches",
+      "locator": "SACHS ConAct; ConAct system design",
+      "fact": "ConAct is a pneumatic clutch actuator with an electropneumatic control valve.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-021",
+    "category": "hutMechanics",
+    "question": "Melyik mozgáskülönbséget szünteti meg a bekapcsolt keresztirányú differenciálzár egy hajtott hátsó tengelyen?",
+    "options": [
+      "Első és hátsó tengely lengését",
+      "Motor és váltó fordulatkülönbségét",
+      "Bal és jobb kerék fordulatkülönbségét",
+      "Alváz és tengely magasságkülönbségét"
+    ],
+    "correct": 2,
+    "explanation": "A keresztirányú differenciálzár bekapcsolásával megszűnik a bal és jobb hajtott kerék közötti differenciálműködés. Szilárd burkolaton ezért nehezítheti a kormányzást és terhelheti a hajtást.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 62 activated transverse differential locks on surfaced ground",
+      "fact": "Engaged transverse differential locks remove differential function between left and right rear wheels.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-022",
+    "category": "hutMechanics",
+    "question": "Melyik két egység között szünteti meg a fordulatkülönbséget a két hajtott hátsó tengely hosszirányú differenciálzára?",
+    "options": [
+      "Motor és sebességváltó között",
+      "Két kormányzott kerék között",
+      "Váltó és mellékhajtás között",
+      "Két hajtott hátsó tengely között"
+    ],
+    "correct": 3,
+    "explanation": "A hosszirányú, tengelyközi differenciálzár a két hajtott hátsó tengely közti differenciálműködést szünteti meg. Nem az egy tengelyen lévő két kereket kapcsolja össze.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 62 activated interaxle differential locks on surfaced ground",
+      "fact": "Interaxle differential lock eliminates differential function between first and second driven rear axles.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-023",
+    "category": "hutMechanics",
+    "question": "Milyen hajtást ad az első kerekeknek a bekapcsolható MAN HydroDrive rendszer?",
+    "options": [
+      "Hidrosztatikus hajtást",
+      "Állandó lánchajtást",
+      "Közvetlen villamos hajtást",
+      "Szíjjal kapcsolt hajtást"
+    ],
+    "correct": 0,
+    "explanation": "A MAN HydroDrive az első kerekek nem állandóan bekapcsolt hidrosztatikus hajtása. Kiegészítő vonóerőt ad megfelelő üzemi körülmények között.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 61 MAN HydroDrive functional description",
+      "fact": "HydroDrive is a non-permanently engaged hydrostatic drive for the front wheels.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-024",
+    "category": "hutMechanics",
+    "question": "Mit tart közel állandó értéken a tehergépkocsi működő légrugós szintszabályozása változó terhelés mellett?",
+    "options": [
+      "Motor alapjárati fordulatát",
+      "Alváz talaj feletti magasságát",
+      "Gumiabroncsok légnyomását",
+      "Sebességváltó olajnyomását"
+    ],
+    "correct": 1,
+    "explanation": "A légrugózás szintszabályozása terheléstől függetlenül tartja az alváz beállított magasságát. A gumiabroncs légnyomását ettől külön kell ellenőrizni.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 66 Running gear functional description",
+      "fact": "Air suspension keeps the vehicle frame at the same height irrespective of load.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-025",
+    "category": "hutMechanics",
+    "question": "Mi lehet a következménye, ha légrugós tehergépkocsival hibásan beállított menetmagasságban haladnak?",
+    "options": [
+      "Megnő a hűtőfolyadék térfogata",
+      "Csökken a motor sűrítési aránya",
+      "Elfogyhat a rendelkezésre álló rugóút",
+      "Megszűnik a gázolaj előszűrése"
+    ],
+    "correct": 2,
+    "explanation": "Hibás menetmagasságnál kevés vagy semennyi rugóút sem maradhat. A MAN útmutató a fékezési és kormányzási viselkedés megváltozására is figyelmeztet.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 67 Risk from incorrectly adjusted driving height",
+      "fact": "Incorrect driving height can leave little or no spring travel and alter braking and steering.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-026",
+    "category": "hutMechanics",
+    "question": "Mi hajtja a hidraulikus szivattyút a ZF EPHS kormányrásegítő rendszerrel felszerelt tehergépkocsiban?",
+    "options": [
+      "Közvetlenül a kardántengely",
+      "Kizárólag a főtengely szíja",
+      "Féklevegővel működő turbina",
+      "Külön villanymotor"
+    ],
+    "correct": 3,
+    "explanation": "Az EPHS szivattyúját a hajtáslánctól független villanymotor hajtja. Ez a rendszer leállított belső égésű motor mellett is biztosíthat hidraulikus rásegítést.",
+    "source": {
+      "url": "https://www.zf.com/products/en/cv/products_76436.html?pageLink=contact_divider658792",
+      "title": "zf-steering",
+      "locator": "Features & Capabilities; Engine-Off Operation",
+      "fact": "EPHS uses an electric motor independent of drivetrain and can provide pressure with the engine off.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-027",
+    "category": "hutMechanics",
+    "question": "Mit jelent a tehergépkocsi gumiabroncsának méretjelölésében az oldalfalmagasság és szélesség arányszáma?",
+    "options": [
+      "Magasságot a szélesség százalékában",
+      "Szélességet a kerékátmérő arányában",
+      "Terhelést a nyomás százalékában",
+      "Felniátmérőt a magasság arányában"
+    ],
+    "correct": 0,
+    "explanation": "Az abroncs méretjelölésének arányszáma az oldalfalmagasságot az abroncsszélesség százalékában adja meg. Nem terhelési vagy nyomásadat.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 93 Wheels and tyres, tyre-sidewall legend 2",
+      "fact": "Aspect ratio is tyre height divided by tyre width, expressed as a percentage.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-028",
+    "category": "hutMechanics",
+    "question": "Milyen mértékegységben szerepel a keréktárcsa átmérője a tehergépkocsi szokásos abroncsméret-jelölésében?",
+    "options": [
+      "Milliméterben",
+      "Hüvelykben",
+      "Centiméterben",
+      "Deciméterben"
+    ],
+    "correct": 1,
+    "explanation": "A keréktárcsa átmérőjét hüvelykben tüntetik fel. Az abroncs szélességének jelölése ezzel szemben milliméteres adat.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 93 Wheels and tyres, tyre-sidewall legend 1 and 3",
+      "fact": "Tyre width is given in mm and rim diameter in inches.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-MEC-029",
+    "category": "hutMechanics",
+    "question": "Melyik adatot jelöli a gumiabroncs oldalfalán feltüntetett sebességindex a terhelési index mellett?",
+    "options": [
+      "Előírt keréknyomást",
+      "Kerékpánt szélességét",
+      "Sebességi besorolást",
+      "Gyártás naptári hetét"
+    ],
+    "correct": 2,
+    "explanation": "A sebességindex az abroncs sebességi besorolása. A terhelési index külön jelölés, és egyes vagy ikerszereléshez is lehet megadott értéke.",
+    "source": {
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "man-truck-recovery",
+      "locator": "p. 93 Wheels and tyres, tyre-sidewall legends 4-6",
+      "fact": "The sidewall legend distinguishes load indexes for single and twin tyres from speed index.",
+      "readDate": "2026-11-28"
+    }
+  }
+]

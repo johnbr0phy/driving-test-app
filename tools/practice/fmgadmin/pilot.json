@@ -45,18 +45,18 @@
     "domain": "fmgObjects",
     "skill": "normalizedMappingPriority",
     "format": "single",
-    "stem": "Both mapping types match a FortiGate. Which normalized interface mapping does FortiManager use?",
-    "explanation": "Per-device mappings take precedence over per-platform mappings when a normalized interface is used in a policy. FortiManager uses the first matching mapping under that priority rule.",
+    "stem": "A normalized interface maps per-device to port2 and per-platform to port1. Which interface is used in policies?",
+    "explanation": "The per-device mapping takes precedence, so the policy uses port2. FortiManager does not combine the two mappings or reject them simply because their mapped interfaces differ.",
     "id": "FMGA-T1-003",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Per-platform mapping",
-      "Most recently saved mapping",
-      "Per-device mapping",
-      "Alphabetically first mapping"
+      "port1",
+      "port1 and port2",
+      "port2",
+      "No interface"
     ],
     "correct": [
       2
@@ -87,7 +87,7 @@
     "domain": "fmgPolicy",
     "skill": "discardWorkflowSession",
     "format": "single",
-    "stem": "What happens to later workflow sessions when an administrator discards an earlier session?",
+    "stem": "An administrator discards a workflow session. What happens to sessions created after it?",
     "explanation": "Discarding a workflow session also discards all later sessions. Saving a session for later work is a different operation from discarding it.",
     "id": "FMGA-T1-005",
     "section": "fmg",
@@ -95,7 +95,7 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "They are also discarded",
+      "They are also removed",
       "They remain pending",
       "They become read-only",
       "They require approval"
@@ -129,18 +129,18 @@
     "domain": "fmgAdmin",
     "skill": "predefinedProfilePrivileges",
     "format": "matrix",
-    "stem": "Match each permission combination to its unmodified built-in administrator profile. Profiles may be used more than once:",
-    "explanation": "Standard_User enables read/write device privileges without system privileges. Super_User enables all system and device privileges, while Package_User enables read/write policies and objects with read-only system and other privileges.",
+    "stem": "Match each default permission pair to its built-in administrator profile. Profiles may be used more than once:",
+    "explanation": "The detailed permissions table distinguishes these profiles by specific settings. Package_User can modify device configurations even though its System Settings permission is read-only; its device privileges are not uniformly read-only.",
     "id": "FMGA-T1-007",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Device privileges writable; system privileges disabled",
-      "Firewall objects writable; system settings read-only",
-      "All system and device privileges enabled",
-      "Firewall policies writable; other device privileges read-only"
+      "System Settings: None; Retrieve Configuration: Read-Write",
+      "System Settings: Read-Only; Manage Device Configurations: Read-Write",
+      "Global Package Assignment: Read-Write; Policy Check: Read-Write",
+      "Script Access: None; Device Manager: Read-Only"
     ],
     "columns": [
       "Super_User",
@@ -152,7 +152,7 @@
       2,
       3,
       0,
-      3
+      1
     ]
   },
   {
@@ -160,17 +160,17 @@
     "skill": "retrieveCreatesRevision",
     "format": "single",
     "stem": "Retrieve Config finds differences between the device and repository. What happens to revision history?",
-    "explanation": "Retrieve Config creates a new revision with a new ID when the running configuration differs from the repository. It does not overwrite the existing revision.",
+    "explanation": "Retrieve Config creates a new device configuration revision with a new ID when the running configuration differs from the repository. It does not overwrite the existing device revision.",
     "id": "FMGA-T1-008",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Previous revisions are removed",
-      "Latest revision is overwritten",
-      "New revision is added",
-      "Revision history is unchanged"
+      "New ADOM revision is added",
+      "Latest device revision is overwritten",
+      "New device revision is added",
+      "Device revision history is unchanged"
     ],
     "correct": [
       2
@@ -180,8 +180,8 @@
     "domain": "fmgObjects",
     "skill": "resynchronizeLocalPolicyEdits",
     "format": "single",
-    "stem": "After policies change directly on a managed FortiGate, which action resynchronizes policies and objects?",
-    "explanation": "Policies changed directly on the FortiGate must be reimported to resynchronize policies and objects. Retrieving the device configuration alone does not complete that policy import.",
+    "stem": "An administrator edits firewall rules on a managed FortiGate. Which operation updates FortiManager's central database?",
+    "explanation": "Import Policy Package brings the edited firewall policies into the selected package and their objects into the common database. Retrieving the device configuration alone does not complete that policy import.",
     "id": "FMGA-T1-009",
     "section": "fmg",
     "test": 1,
@@ -191,7 +191,7 @@
       "Retrieve device configuration",
       "Refresh device status",
       "Save an ADOM revision",
-      "Reimport device policies"
+      "Import policy package"
     ],
     "correct": [
       3
@@ -199,32 +199,32 @@
   },
   {
     "domain": "fmgTrouble",
-    "skill": "diagnoseConfigStatus",
+    "skill": "selectDebugApplication",
     "format": "matrix",
-    "stem": "Match each event to the configuration status shown in Device Manager. Statuses may be used more than once:",
-    "explanation": "An installation failure or unsynchronized changes on both sides produces Conflict. A device-side change that has not synchronized produces Out of Sync, while a lost connection produces Unknown.",
+    "stem": "Select the application argument for diagnose debug application for each task. Applications may be used more than once:",
+    "explanation": "The curl application provides debugging for large database backups and restores through FTP. FortiGuard query and update processing use fgdsvr and fgdupd respectively; fdssvrd is the FDS server daemon.",
     "id": "FMGA-T1-010",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Installation fails",
-      "Both sides change; automatic synchronization does not occur",
-      "Only FortiGate changes; its configuration has not reached FortiManager",
-      "Connection to the managed device goes down"
+      "Monitor a large database backup sent through FTP",
+      "Monitor a large database restore performed through FTP",
+      "Inspect FortiGuard query processing",
+      "Inspect FortiGuard update processing"
     ],
     "columns": [
-      "Modified",
-      "Out of Sync",
-      "Unknown",
-      "Conflict"
+      "curl",
+      "fgdupd",
+      "fdssvrd",
+      "fgdsvr"
     ],
     "correct": [
+      0,
+      0,
       3,
-      3,
-      1,
-      2
+      1
     ]
   }
 ]

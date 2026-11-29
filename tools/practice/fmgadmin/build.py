@@ -49,7 +49,11 @@ def build(paths, pilot=False):
         nsingle = cat['perTest'] - nmat
         for test in (1, 2, 0):
             scale = 3 if test == 0 else 1
-            chosen = single[:nsingle * scale] + matrix[:nmat * scale]
+            chosen = single[:nsingle * scale]
+            # Spread matching items through the domain before the cross-domain weave.
+            for offset, item in enumerate(matrix[:nmat * scale]):
+                slot = round((offset + 1) * len(chosen) / (nmat * scale + 1))
+                chosen.insert(slot, item)
             del single[:nsingle * scale]
             del matrix[:nmat * scale]
             assigned.extend((test, row) for row in chosen)

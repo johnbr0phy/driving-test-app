@@ -52,15 +52,15 @@
     "format": "single",
     "stem": "Retrieve Config finds differences between the device and repository. What happens to revision history?",
     "options": [
-      "Previous revisions are removed",
-      "Latest revision is overwritten",
-      "New revision is added",
-      "Revision history is unchanged"
+      "New ADOM revision is added",
+      "Latest device revision is overwritten",
+      "New device revision is added",
+      "Device revision history is unchanged"
     ],
     "correct": [
       2
     ],
-    "explanation": "Retrieve Config creates a new revision with a new ID when the running configuration differs from the repository. It does not overwrite the existing revision.",
+    "explanation": "Retrieve Config creates a new device configuration revision with a new ID when the running configuration differs from the repository. It does not overwrite the existing device revision.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
       "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration revision history",
@@ -73,12 +73,12 @@
     "domain": "fmgPolicy",
     "skill": "discardWorkflowSession",
     "format": "single",
-    "stem": "What happens to later workflow sessions when an administrator discards an earlier session?",
+    "stem": "An administrator discards a workflow session. What happens to sessions created after it?",
     "options": [
       "They remain pending",
       "They become read-only",
       "They require approval",
-      "They are also discarded"
+      "They are also removed"
     ],
     "correct": [
       3
@@ -96,17 +96,17 @@
     "domain": "fmgObjects",
     "skill": "normalizedMappingPriority",
     "format": "single",
-    "stem": "Both mapping types match a FortiGate. Which normalized interface mapping does FortiManager use?",
+    "stem": "A normalized interface maps per-device to port2 and per-platform to port1. Which interface is used in policies?",
     "options": [
-      "Per-device mapping",
-      "Per-platform mapping",
-      "Most recently saved mapping",
-      "Alphabetically first mapping"
+      "port2",
+      "port1",
+      "port1 and port2",
+      "No interface"
     ],
     "correct": [
       0
     ],
-    "explanation": "Per-device mappings take precedence over per-platform mappings when a normalized interface is used in a policy. FortiManager uses the first matching mapping under that priority rule.",
+    "explanation": "The per-device mapping takes precedence, so the policy uses port2. FortiManager does not combine the two mappings or reject them simply because their mapped interfaces differ.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/36781/normalized-interfaces",
       "title": "FortiManager 7.6.1 Administration Guide: Normalized interfaces",
@@ -165,22 +165,22 @@
     "domain": "fmgObjects",
     "skill": "resynchronizeLocalPolicyEdits",
     "format": "single",
-    "stem": "After policies change directly on a managed FortiGate, which action resynchronizes policies and objects?",
+    "stem": "An administrator edits firewall rules on a managed FortiGate. Which operation updates FortiManager's central database?",
     "options": [
       "Retrieve device configuration",
       "Refresh device status",
       "Save an ADOM revision",
-      "Reimport device policies"
+      "Import policy package"
     ],
     "correct": [
       3
     ],
-    "explanation": "Policies changed directly on the FortiGate must be reimported to resynchronize policies and objects. Retrieving the device configuration alone does not complete that policy import.",
+    "explanation": "Import Policy Package brings the edited firewall policies into the selected package and their objects into the common database. Retrieving the device configuration alone does not complete that policy import.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
       "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
-      "locator": "Opening guidance after the import policy wizard description",
-      "fact": "Changes made directly on FortiGate require reimporting policies to resynchronize policies and objects."
+      "locator": "Opening guidance on direct FortiGate changes; Import Policy Package step; concluding paragraph on common database and selected package",
+      "fact": "Changes made directly on FortiGate require reimporting policies to resynchronize policies and objects. Import Policy Package is selected in the wizard; objects are imported into the common database and policies into the selected package."
     }
   },
   {
@@ -188,12 +188,12 @@
     "domain": "fmgAdmin",
     "skill": "predefinedProfilePrivileges",
     "format": "matrix",
-    "stem": "Match each permission combination to its unmodified built-in administrator profile. Profiles may be used more than once:",
+    "stem": "Match each default permission pair to its built-in administrator profile. Profiles may be used more than once:",
     "rows": [
-      "Device privileges writable; system privileges disabled",
-      "Firewall objects writable; system settings read-only",
-      "All system and device privileges enabled",
-      "Firewall policies writable; other device privileges read-only"
+      "System Settings: None; Retrieve Configuration: Read-Write",
+      "System Settings: Read-Only; Manage Device Configurations: Read-Write",
+      "Global Package Assignment: Read-Write; Policy Check: Read-Write",
+      "Script Access: None; Device Manager: Read-Only"
     ],
     "columns": [
       "Restricted_User",
@@ -205,46 +205,46 @@
       1,
       3,
       2,
-      3
+      0
     ],
-    "explanation": "Standard_User enables read/write device privileges without system privileges. Super_User enables all system and device privileges, while Package_User enables read/write policies and objects with read-only system and other privileges.",
+    "explanation": "The detailed permissions table distinguishes these profiles by specific settings. Package_User can modify device configurations even though its System Settings permission is read-only; its device privileges are not uniformly read-only.",
     "source": {
-      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/958144/administrator-profiles",
-      "title": "FortiManager 7.6.1 Administration Guide: Administrator profiles",
-      "locator": "Predefined system profiles list, Standard_User, Super_User, Package_User and Restricted_User",
-      "fact": "Row 1: Standard_User has no system privileges and read/write access to all device privileges. Row 2: Package_User has read/write policy and objects privileges, with read-only system and other privileges. Row 3: Super_User has all system and device privileges enabled. Row 4: Package_User has read/write policy and objects privileges, with read-only system and other privileges. Restricted_User instead has no system privileges and read-only device privileges."
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/392019/permissions",
+      "title": "FortiManager 7.6.1 Administration Guide: Permissions",
+      "locator": "Default profile permissions table: System Settings, Retrieve Configuration from Devices, Manage Device Configurations, Assignment, Policy Check, Script Access and Device Manager",
+      "fact": "Row1 Standard_User: System Settings None, Retrieve Configuration Read-Write. Row2 Package_User: System Settings Read-Only, Manage Device Configurations Read-Write. Row3 Super_User: Assignment Read-Write, Policy Check Read-Write; other profiles have None or Read-Only Assignment. Row4 Restricted_User: Script Access None, Device Manager Read-Only. The specific permissions table overrides the administrator-profiles page's broad claim that Package_User has read-only other privileges."
     }
   },
   {
     "sourceId": "FMGA-PILOT-010",
     "domain": "fmgTrouble",
-    "skill": "diagnoseConfigStatus",
+    "skill": "selectDebugApplication",
     "format": "matrix",
-    "stem": "Match each event to the configuration status shown in Device Manager. Statuses may be used more than once:",
+    "stem": "Select the application argument for diagnose debug application for each task. Applications may be used more than once:",
     "rows": [
-      "Installation fails",
-      "Both sides change; automatic synchronization does not occur",
-      "Only FortiGate changes; its configuration has not reached FortiManager",
-      "Connection to the managed device goes down"
+      "Monitor a large database backup sent through FTP",
+      "Monitor a large database restore performed through FTP",
+      "Inspect FortiGuard query processing",
+      "Inspect FortiGuard update processing"
     ],
     "columns": [
-      "Modified",
-      "Conflict",
-      "Out of Sync",
-      "Unknown"
+      "curl",
+      "fgdsvr",
+      "fgdupd",
+      "fdssvrd"
     ],
     "correct": [
+      0,
+      0,
       1,
-      1,
-      2,
-      3
+      2
     ],
-    "explanation": "An installation failure or unsynchronized changes on both sides produces Conflict. A device-side change that has not synchronized produces Out of Sync, while a lost connection produces Unknown.",
+    "explanation": "The curl application provides debugging for large database backups and restores through FTP. FortiGuard query and update processing use fgdsvr and fgdupd respectively; fdssvrd is the FDS server daemon.",
     "source": {
-      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/804314/viewing-configuration-status",
-      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration status",
-      "locator": "Config Status table, Conflict, Out of Sync, Unknown and Modified",
-      "fact": "Row 1: Install failed is listed under Conflict. Row 2: Changes on both FortiManager and the managed device that are not auto synced to FortiManager are listed under Conflict. Row 3: Changes on the managed device not synced to FortiManager are listed under Out of Sync. Row 4: Connection goes down is listed under Unknown. Modified refers to changes on FortiManager not synchronized with the managed device."
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+      "title": "FortiManager 7.6.1 CLI Reference: debug",
+      "locator": "debug application, Variable / Description entries for curl, fgdsvr, fgdupd and fdssvrd",
+      "fact": "Row 1: curl enables debug monitoring for a large database backup via FTP. Row 2: curl enables debug monitoring for a large database restore via FTP. Row 3: fgdsvr sets the debug level of the FortiGuard query daemon. Row 4: fgdupd sets the debug level of the FortiGuard update daemon. fdssvrd sets the debug level of the FDS server daemon."
     }
   }
 ]

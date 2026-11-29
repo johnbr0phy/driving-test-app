@@ -36,10 +36,10 @@
     "fact": "FortiManager HA heartbeat packets use TCP port 5199."
   },
   "FMGA-T1-007": {
-    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/958144/administrator-profiles",
-    "title": "FortiManager 7.6.1 Administration Guide: Administrator profiles",
-    "locator": "Predefined system profiles list, Standard_User, Super_User, Package_User and Restricted_User",
-    "fact": "Row 1: Standard_User has no system privileges and read/write access to all device privileges. Row 2: Package_User has read/write policy and objects privileges, with read-only system and other privileges. Row 3: Super_User has all system and device privileges enabled. Row 4: Package_User has read/write policy and objects privileges, with read-only system and other privileges. Restricted_User instead has no system privileges and read-only device privileges."
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/392019/permissions",
+    "title": "FortiManager 7.6.1 Administration Guide: Permissions",
+    "locator": "Default profile permissions table: System Settings, Retrieve Configuration from Devices, Manage Device Configurations, Assignment, Policy Check, Script Access and Device Manager",
+    "fact": "Row1 Standard_User: System Settings None, Retrieve Configuration Read-Write. Row2 Package_User: System Settings Read-Only, Manage Device Configurations Read-Write. Row3 Super_User: Assignment Read-Write, Policy Check Read-Write; other profiles have None or Read-Only Assignment. Row4 Restricted_User: Script Access None, Device Manager Read-Only. The specific permissions table overrides the administrator-profiles page's broad claim that Package_User has read-only other privileges."
   },
   "FMGA-T1-008": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
@@ -50,13 +50,13 @@
   "FMGA-T1-009": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
     "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
-    "locator": "Opening guidance after the import policy wizard description",
-    "fact": "Changes made directly on FortiGate require reimporting policies to resynchronize policies and objects."
+    "locator": "Opening guidance on direct FortiGate changes; Import Policy Package step; concluding paragraph on common database and selected package",
+    "fact": "Changes made directly on FortiGate require reimporting policies to resynchronize policies and objects. Import Policy Package is selected in the wizard; objects are imported into the common database and policies into the selected package."
   },
   "FMGA-T1-010": {
-    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/804314/viewing-configuration-status",
-    "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration status",
-    "locator": "Config Status table, Conflict, Out of Sync, Unknown and Modified",
-    "fact": "Row 1: Install failed is listed under Conflict. Row 2: Changes on both FortiManager and the managed device that are not auto synced to FortiManager are listed under Conflict. Row 3: Changes on the managed device not synced to FortiManager are listed under Out of Sync. Row 4: Connection goes down is listed under Unknown. Modified refers to changes on FortiManager not synchronized with the managed device."
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+    "title": "FortiManager 7.6.1 CLI Reference: debug",
+    "locator": "debug application, Variable / Description entries for curl, fgdsvr, fgdupd and fdssvrd",
+    "fact": "Row 1: curl enables debug monitoring for a large database backup via FTP. Row 2: curl enables debug monitoring for a large database restore via FTP. Row 3: fgdsvr sets the debug level of the FortiGuard query daemon. Row 4: fgdupd sets the debug level of the FortiGuard update daemon. fdssvrd sets the debug level of the FDS server daemon."
   }
 }

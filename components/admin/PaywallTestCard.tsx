@@ -38,8 +38,8 @@ function Th({ children, right, title, sticky }: { children: React.ReactNode; rig
 export function PaywallTestCard({ t }: { t: PaywallTest }) {
   return (
     <Card
-          title="Paywall test, English readers"
-          subtitle={`50/50 by browser${t.since ? `, since ${fmtDay(t.since.slice(0, 10))}` : ""}`}
+          title="John vs Classic (ended)"
+          subtitle={`Historical results, 50/50 by browser${t.since ? `, since ${fmtDay(t.since.slice(0, 10))}` : ""}`}
         >
           <TableScroll className="-mx-2">
             <table className="w-full text-sm">
@@ -102,10 +102,8 @@ export function PaywallTestCard({ t }: { t: PaywallTest }) {
               ? "No purchases from the test yet."
               : t.pValue < 0.05
                 ? `The difference is unlikely to be chance (p = ${t.pValue.toFixed(3)}).`
-                : `Too close to call so far (p = ${t.pValue.toFixed(2)}); keep it running.`}{" "}
-            Each browser keeps its side. Spanish, Vietnamese, Korean and Chinese readers are not in the test. Preview a side with ?paywall=john or
-            ?paywall=classic, and the message of a visit with ?paywallHit=2 or 3. Return visits: half of browsers get the new message, half the
-            first one again (counted since Nov 13 2026; a reopen within 10 minutes is the same visit).{" "}
+                : `No clear difference (p = ${t.pValue.toFixed(2)}).`}{" "}
+            Enrollment has ended. Purchases from previously opened checkouts can still arrive. The return-visit test compared new copy with the original message.{" "}
             {t.returnPValue === null
               ? "No purchases on return visits yet."
               : t.returnPValue < 0.05

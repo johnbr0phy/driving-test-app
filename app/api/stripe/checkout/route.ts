@@ -1,7 +1,6 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { after, NextRequest, NextResponse } from 'next/server';
 import { getStripe, getPremiumProductId, PREMIUM_PRICE_ID, PREMIUM_PRODUCT } from '@/lib/stripe';
 import { getAdminDb, getAdminAuth } from '@/lib/firebase-admin';
-import { isPaywallHit, isPaywallReturnArm, isPaywallVariant } from '@/lib/paywallTestIds';
 import { isLockArm } from '@/lib/lockTestIds';
 import { premiumPriceFor, stripeUnitAmount } from '@/lib/pricing';
 import { checkoutDimensions, checkoutMeasurementAllowed } from '@/lib/server/checkoutDimensions';
@@ -9,6 +8,9 @@ import { visitorCountry } from '@/lib/server/visitorCountry';
 import { SITE_URL } from '@/lib/siteUrl';
 import { allowGuestCheckout, guestKeyCookie, GUEST_SIGN_IN_WINDOW_MS, newGuestKey } from '@/lib/server/guestCheckout';
 import { requestIp } from '@/lib/server/answerRateLimit';
+import { childPreviewContext } from '@/lib/paywallPreviewContext';
+import { PAYWALL_PREVIEW_TEST_ID, isPaywallPreviewId } from '@/lib/paywallPreviewTestIds';
+import { previewRequestAllowed, recordPreviewCheckout } from '@/lib/server/paywallPreviewTest';
 
 export async function POST(request: NextRequest) {
   try {
@@ -38,7 +40,7 @@ export async function POST(request: NextRequest) {
     }
 
     const body = await request.json();
-    const { email: bodyEmail, returnUrl, returnPath: rawReturnPath, location, paywallVariant, paywallHit, paywallReturn, lockArm, source: bodySource, landing: bodyLanding } = body;
+    const { email: bodyEmail, returnUrl, returnPath: rawReturnPath, location, lockArm, source: bodySource, landing: bodyLanding } = body;
     // The account's own address when it has one: an address from the body
     // would attach this checkout to someone else's Stripe customer. A guest
     // types theirs into Stripe instead.
@@ -138,6 +140,11 @@ export async function POST(request: NextRequest) {
     const country = visitorCountry(request);
     const dimensions = body.checkoutDevice && checkoutMeasurementAllowed(request, returnPath, country, email, classMember)
       ? checkoutDimensions(body) : {};
+    const referer = request.headers.get('referer');
+    const sourcePage = referer && URL.canParse(referer) ? new URL(referer) : null;
+    const sourceAllowed = !sourcePage || (sourcePage.origin === request.nextUrl.origin && !childPreviewContext(sourcePage.pathname, sourcePage.search));
+    const previewId = sourceAllowed && isPaywallPreviewId(body.paywallPreviewId) && previewRequestAllowed(request, returnPath, email, classMember)
+      ? body.paywallPreviewId : null;
     const price = premiumPriceFor(country);
 
     const productId = price.currency === 'usd' ? null : await getPremiumProductId();
@@ -170,20 +177,26 @@ export async function POST(request: NextRequest) {
         ...(userId && email ? { userId, email } : { guest: '1', guestKey: guestKey!.hash }),
         ...(location && { location }),
         ...dimensions,
+        ...(previewId && { paywallPreviewTest: PAYWALL_PREVIEW_TEST_ID }),
         ...(country && { country }),
         ...(source && { source }),
         ...(landing && { landing }),
-        // Which side of the English paywall test (lib/paywallTest.ts) the buyer saw.
-        ...(isPaywallVariant(paywallVariant) && { paywallVariant }),
         // Which arm of the v1 lock share test (lib/lockTest.ts) the buyer was in.
         ...(isLockArm(lockArm) && { lockArm }),
-        // Which paywall message they last saw: first, second or third visit.
-        ...(isPaywallHit(paywallHit) && { paywallHit: String(paywallHit) }),
-        // And whether return visits get the new message or the first one again.
-        ...(isPaywallReturnArm(paywallReturn) && { paywallReturn }),
       },
     });
 
+    if (previewId && session.url && session.livemode !== false) {
+      const startedAt = new Date();
+      // A slow analytics write must never hold the Stripe redirect.
+      after(async () => {
+        try {
+          await recordPreviewCheckout(adminDb, session.id, previewId, startedAt);
+        } catch (error) {
+          console.error('Could not attribute Premium preview checkout', error);
+        }
+      });
+    }
     const res = NextResponse.json({ checkoutUrl: session.url });
     if (guestKey) {
       res.cookies.set(guestKeyCookie(session.id), guestKey.key, {

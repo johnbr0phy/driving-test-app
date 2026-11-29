@@ -9,6 +9,9 @@ import { voiceFor, isKnownExamId } from '@/lib/email-voice';
 import Stripe from 'stripe';
 import { FieldValue } from 'firebase-admin/firestore';
 import { checkoutDimensions } from '@/lib/server/checkoutDimensions';
+import { isInternalEmail } from '@/lib/internal';
+import { PAYWALL_PREVIEW_TEST_ID } from '@/lib/paywallPreviewTestIds';
+import { previewPurchaseFields } from '@/lib/server/paywallPreviewTest';
 import { purchaseExam } from '@/lib/purchaseAttribution';
 import { guestSignInLink, isGuestSession, resolveGuestBuyer, type GuestBuyer } from '@/lib/server/guestCheckout';
 import { SITE_URL } from '@/lib/siteUrl';
@@ -178,6 +181,13 @@ export async function POST(request: NextRequest) {
       // Create payment record for audit trail
       await adminDb.runTransaction(async tx => {
         if ((await tx.get(paymentRef)).exists) return;
+        const pendingRefundRef = paymentIntentId ? adminDb.collection('pendingStripeRefunds').doc(paymentIntentId) : null;
+        const pendingRefund = pendingRefundRef ? (await tx.get(pendingRefundRef)).data() : undefined;
+        const buyerEmail = session.metadata?.email || session.customer_email || session.customer_details?.email || null;
+        const markedSession = session.metadata?.paywallPreviewTest === PAYWALL_PREVIEW_TEST_ID;
+        const preview = (markedSession || session.recovered_from) && session.livemode !== false && !isInternalEmail(buyerEmail)
+          ? await previewPurchaseFields(adminDb, tx, session.recovered_from ?? session.id, paymentIntentId ?? session.id, event.created, markedSession)
+          : {};
         tx.set(paymentRef, {
         userId,
         stripeCustomerId: session.customer,
@@ -188,14 +198,16 @@ export async function POST(request: NextRequest) {
         amountUsdCents,
         country: session.metadata?.country || null,
         status: 'succeeded',
-        email: session.metadata?.email || session.customer_email || session.customer_details?.email || null,
+        ...pendingRefund,
+        email: buyerEmail,
+        ...preview,
         // Paid without being signed in (lib/server/guestCheckout.ts).
         guestCheckout: guestBuyer ? (guestBuyer.createdForGuest ? 'new_account' : 'existing_account') : null,
         // What the buyer paid from, for revenue by exam and paywall on the /admin Today tab.
         location: session.metadata?.location || null,
         exam: checkoutExam,
         ...checkoutDimensions(session.metadata),
-        // The English paywall test's variant (lib/paywallTest.ts), when the buyer saw it.
+        // Keep the retired English paywall fields on sessions created before retirement.
         paywallVariant: session.metadata?.paywallVariant || null,
         // And which paywall message (1 first visit, 2 second, 3 third on).
         paywallHit: Number(session.metadata?.paywallHit) || null,
@@ -207,6 +219,7 @@ export async function POST(request: NextRequest) {
         landing: session.metadata?.landing || null,
         createdAt: new Date().toISOString(),
         });
+        if (pendingRefundRef && pendingRefund) tx.delete(pendingRefundRef);
       });
 
       console.log(
@@ -252,15 +265,21 @@ export async function POST(request: NextRequest) {
       const charge = event.data.object as Stripe.Charge;
       const paymentIntentId = typeof charge.payment_intent === 'string' ? charge.payment_intent : charge.payment_intent?.id;
       if (paymentIntentId) {
-        const paymentRef = getAdminDb().collection('payments').doc(paymentIntentId);
-        const paymentDoc = await paymentRef.get();
-        if (paymentDoc.exists) {
-          await paymentRef.update({
+        const db = getAdminDb();
+        const paymentRef = db.collection('payments').doc(paymentIntentId);
+        const pendingRef = db.collection('pendingStripeRefunds').doc(paymentIntentId);
+        await db.runTransaction(async tx => {
+          const payment = await tx.get(paymentRef);
+          // Stripe can deliver the refund before completion. Keep it separate
+          // until the payment ledger entry exists, including on webhook retries.
+          const current = payment.exists ? payment.data() : (await tx.get(pendingRef)).data();
+          if (current?.status === 'refunded' || current?.refundedCents >= charge.amount_refunded) return;
+          tx.set(payment.exists ? paymentRef : pendingRef, {
             status: charge.amount_refunded >= charge.amount ? 'refunded' : 'partially_refunded',
             refundedCents: charge.amount_refunded,
-            refundedAt: new Date().toISOString(),
-          });
-        }
+            refundedAt: new Date(event.created * 1000).toISOString(),
+          }, { merge: true });
+        });
       }
       break;
     }

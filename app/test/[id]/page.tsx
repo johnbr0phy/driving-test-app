@@ -13,10 +13,13 @@ import { generateTest, shuffleQuestionOptions } from "@/lib/testGenerator";
 import { Question } from "@/types";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
+import { useIsPremium } from "@/hooks/useIsPremium";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { en, es, vi, ko, zh } from "@/i18n";
 import { PaywallModal } from "@/components/PaywallModal";
+import { dmvHeaderStatsContext } from "@/lib/statsPaywallPreview";
+import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { trackPaywallDismissed, trackPaywallHit, trackStatsEntry, trackViewItem } from "@/lib/analytics";
 import { DMV_EXAM_ID } from "@/lib/classes";
 import { recordClassAnswer, recordClassTest } from "@/lib/classProgress";
@@ -40,8 +43,8 @@ export default function TestPage() {
   const ctaText = (language === "es" ? es.testCtas : language === "vi" ? vi.testCtas : language === "ko" ? ko.testCtas : language === "zh" ? zh.testCtas : en.testCtas)[ctaIndex];
 
   const isGuest = useStore((state) => state.isGuest);
-  const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
-  const isPremium = hydrated ? hasPremiumAccess() : false;
+  const { isPremium } = useIsPremium();
+  const inClass = inClassFor(useClassMemberships(), DMV_EXAM_ID);
 
   const handleUpgrade = () => startCheckout({ location: "practice_test_4", itemId: "test_header_stats" });
 
@@ -207,7 +210,7 @@ export default function TestPage() {
         progress={Object.keys(answers).length / questions.length}
         confirmExit
         right={
-          isPremium ? (
+          isPremium || inClass ? (
             <Link
               href="/stats"
               onClick={() => noteStatsSource("bar_link")}
@@ -275,7 +278,9 @@ export default function TestPage() {
       </div>
 
       <PaywallModal
-        open={paywallOpen}
+        examId="dmv"
+        previewContext={paywallOpen ? dmvHeaderStatsContext(useStore.getState().getQuestionPerformance()) : undefined}
+        open={paywallOpen && !isPremium && !inClass}
         onOpenChange={(open) => {
           if (!open && paywallOpen) trackPaywallDismissed("practice_test_4", "test_header_stats");
           setPaywallOpen(open);

@@ -88,6 +88,9 @@ export default function PrivacyPage() {
                 Stripe to add Premium to your Tigertest account, or to make one for you if you don&apos;t have one;
                 a new account&apos;s receipt carries a sign-in link that works for 7 days. When analytics is allowed,
                 we also record the type of device and which locked practice item you selected, if available.
+                When comparing Premium offers, we use a random code in your browser to remember the version
+                you saw and count whether you continued free practice, opened checkout or bought Premium
+                within seven days. We keep this code at Tigertest.
               </li>
               <li>
                 <strong>AI assistants:</strong> if you connect Claude, ChatGPT or another assistant, the sign-in link

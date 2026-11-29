@@ -20,7 +20,7 @@ const db = {
     doc: id => docRef(`${name}/${id}`),
     where: (field, _op, value) => ({ limit: () => ({ get: async () => ({ docs: [...rows].filter(([k, v]) => k.startsWith(`${name}/`) && v[field] === value).map(([k, v]) => ({ id: k.slice(name.length + 1), data: () => v })) }) }) }),
   }),
-  runTransaction: async fn => fn({ get: r => r.get(), set: (r, d, o) => r.set(d, o) }),
+  runTransaction: async fn => fn({ get: r => r.get(), set: (r, d, o) => r.set(d, o), delete: r => rows.delete(r.key) }),
 };
 const tick = () => new Promise(r => setImmediate(r));
 
@@ -68,11 +68,16 @@ let receipts = [], refunds = [], cookie = '', refundError = null;
 const jar = new Map(); // one browser's cookies
 const jarHeader = () => [...jar].map(([k, v]) => `${k}=${v}`).join('; ');
 
+let afterResponse = [];
+const flushAfterResponse = () => Promise.all(afterResponse.splice(0).map(task => task()));
 const oldLoad = Module._load;
-let checkout, webhook, guestSession, verify, purchaseReceipt;
+let checkout, webhook, guestSession, verify, purchaseReceipt, previewExposure;
 try {
   Module._load = function (request, parent, main) {
     if (request === '@/lib/firebase-admin') return { getAdminDb: () => db, getAdminAuth: () => auth };
+    if (request === 'next/server' && parent?.filename.endsWith('/stripe/checkout/route.ts')) {
+      return { ...oldLoad.call(this, request, parent, main), after: task => afterResponse.push(task) };
+    }
     if (request === '@/lib/stripe') return { getStripe: () => stripe, getPremiumProductId: async () => 'prod', PREMIUM_PRICE_ID: 'price_usd', PREMIUM_PRODUCT: { name: 'Premium' } };
     if (request === '@/lib/server/durableEmail') return { sendDurableEmail: async o => { receipts.push(o); return 'sent'; } };
     if (request === '@/lib/server/visitorCountry') return { visitorCountry: () => 'US' };
@@ -80,6 +85,7 @@ try {
   };
   process.env.STRIPE_SECRET_KEY = 'sk_test';
   checkout = require('../app/api/stripe/checkout/route.ts').POST;
+  previewExposure = require('../app/api/analytics/paywall-preview/route.ts').POST;
   webhook = require('../app/api/stripe/webhook/route.ts').POST;
   guestSession = require('../app/api/stripe/guest-session/route.ts').POST;
   verify = require('../app/api/stripe/verify-purchase/route.ts').POST;
@@ -119,8 +125,8 @@ function pay(id, email, status = 'paid') {
   s.payment_status = status;
   s.customer_details = { email };
 }
-const fireWebhook = async (id, type = 'checkout.session.completed') => {
-  event = { id: `evt_${id}_${type}`, type, data: { object: sessions.get(id) } };
+const fireWebhook = async (id, type = 'checkout.session.completed', paidSeconds = Math.floor(Date.now() / 1000)) => {
+  event = { id: `evt_${id}_${type}`, type, created: paidSeconds, data: { object: sessions.get(id) } };
   return json(await webhook(new NextRequest('https://www.tigertest.io/api/stripe/webhook', { method: 'POST', headers: { 'stripe-signature': 's' }, body: '{}' })));
 };
 // The success page, from this browser (all its cookies) or with given ones.
@@ -128,7 +134,7 @@ const back = async (id, c = jarHeader()) => json(await post(guestSession, '/api/
 const verifyAs = async (id, uid) => json(await post(verify, '/api/stripe/verify-purchase', { sessionId: id }, `tok-${uid}`));
 const premium = uid => rows.get(`users/${uid}`)?.subscription?.isPremium === true;
 
-beforeEach(() => { rows.clear(); users = new Map(); sessions.clear(); created = []; receipts = []; refunds = []; cookie = ''; refundError = null; jar.clear(); });
+beforeEach(() => { afterResponse = []; rows.clear(); users = new Map(); sessions.clear(); created = []; receipts = []; refunds = []; cookie = ''; refundError = null; jar.clear(); });
 
 // ---- scenarios ----------------------------------------------------------
 test('guest checkout: no customer, Stripe makes one, metadata has no userId', async () => {
@@ -562,4 +568,117 @@ test('checkout succeeds without optional dimensions for ineligible or malformed 
   assert.equal((await post(checkout, '/api/stripe/checkout', { ...body, checkoutItem: 'buyer@example.com' }, `tok-${buyer.uid}`, 'tt-cc=US', { 'user-agent': userAgent })).status, 200);
   assert.equal(created.at(-1).metadata.checkoutDevice, 'tablet');
   assert.equal(created.at(-1).metadata.checkoutItem, undefined);
+});
+
+const previewId = 'f1353b1e-c5d5-444e-a238-23ea214ad660';
+const previewHeaders = { 'user-agent': 'Mozilla/5.0 (iPhone) Mobile Safari/605.1.15', referer: 'https://www.tigertest.io/rbt/test/4' };
+const expose = (kind, cookie = 'tt-cc=US', headers = previewHeaders, token) =>
+  post(previewExposure, '/api/analytics/paywall-preview', { id: previewId, kind }, token, cookie, headers);
+
+test('first lock, direct checkout race, delayed confirmation and retry count one browser', async () => {
+  const body = { returnPath: '/rbt/dashboard', paywallPreviewId: previewId, paywallVariant: 'john', paywallHit: 2, paywallReturn: 'new' };
+  const res = await post(checkout, '/api/stripe/checkout', body, undefined, 'tt-cc=US', previewHeaders);
+  assert.equal(res.status, 200);
+  await flushAfterResponse();
+  const id = [...sessions.keys()].pop();
+  const expKey = 'paywallPreviewExposures/' + previewId;
+  const exp = { ...rows.get(expKey) };
+  assert.equal(exp.arm, 'preview');
+  assert.equal(exp.checkoutAt, exp.exposedAt);
+  const meta = created.at(-1).metadata;
+  assert.equal(meta.paywallPreviewTest, 'paywallPreview1');
+  assert.equal(meta.paywallVariant, undefined);
+  assert.equal(meta.paywallHit, undefined);
+  assert.equal(meta.paywallReturn, undefined);
+  assert.ok(!JSON.stringify(meta).includes(previewId));
+  assert.equal((await expose('exposed')).status, 204);
+  assert.deepEqual(rows.get(expKey), exp);
+  assert.equal((await expose('continued')).status, 204);
+  const firstExit = rows.get(expKey).continuedAt;
+  assert.ok(firstExit);
+  assert.equal((await expose('continued')).status, 204);
+  assert.equal(rows.get(expKey).continuedAt, firstExit);
+
+  const key = 'payments/pi_' + id;
+  pay(id, 'guest@example.com', 'unpaid');
+  await fireWebhook(id);
+  assert.ok(!rows.has(key));
+  pay(id, 'guest@example.com');
+  const paidAt = Math.floor(Date.parse(exp.exposedAt) / 1000) + 86400;
+  await fireWebhook(id, 'checkout.session.async_payment_succeeded', paidAt);
+  await fireWebhook(id, 'checkout.session.async_payment_succeeded', paidAt + 600);
+  assert.equal(rows.get(key).paywallPreviewId, previewId);
+  assert.equal(rows.get(key).paywallPreviewArm, 'preview');
+  assert.equal(rows.get(key).paywallPreviewPaidAt, new Date(paidAt * 1000).toISOString());
+});
+
+test('Stripe payment outside the seven-day window still grants Premium, without conversion credit', async () => {
+  await expose('exposed');
+  const buyer = addUser('signed@example.com');
+  await post(checkout, '/api/stripe/checkout', { paywallPreviewId: previewId, returnPath: '/rbt/dashboard' }, 'tok-' + buyer.uid, 'tt-cc=US', previewHeaders);
+  const id = [...sessions.keys()].pop();
+  pay(id, buyer.email);
+  await fireWebhook(id, 'checkout.session.async_payment_succeeded', Math.ceil(Date.now() / 1000) + 7 * 86400);
+  await flushAfterResponse();
+  assert.equal(rows.get('payments/pi_' + id).status, 'succeeded');
+  assert.equal(rows.get('payments/pi_' + id).paywallPreviewArm, undefined);
+  assert.equal(premium(buyer.uid), true);
+});
+
+test('preview counts exclude non-mobile, test, native, child/class, internal, foreign and denied requests', async () => {
+  const internal = addUser('me@johnbrophy.net');
+  const student = addUser('student@example.com');
+  rows.set('users/' + student.uid, { classMemberships: ['class'] });
+  for (const [cookie, moreHeaders, token] of [
+    ['tt-cc=US; tt-consent=denied', {}], ['tt-cc=GB', {}], ['', {}],
+    ['tt-cc=US', { 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) Firefox/150' }],
+    ['tt-cc=US', { 'user-agent': previewHeaders['user-agent'] + ' TigerTestApp/4.3' }],
+    ['tt-cc=US', { 'user-agent': 'some testing bot' }],
+    ['tt-cc=US', { referer: 'https://outside.example.com/rbt/test/4' }],
+    ['tt-cc=US', { referer: 'https://www.tigertest.io/cogat/dashboard' }],
+    ['tt-cc=US', { referer: 'https://www.tigertest.io/upgrade?redirect=%2Fks2-sats%2Fdashboard' }],
+    ['tt-cc=US', {}, 'tok-' + internal.uid], ['tt-cc=US', {}, 'tok-' + student.uid],
+  ]) {
+    assert.equal((await expose('exposed', cookie, { ...previewHeaders, ...moreHeaders }, token)).status, 403);
+  }
+  assert.equal(rows.has('paywallPreviewExposures/' + previewId), false);
+});
+
+test('settlement before the background checkout write still attributes the paid browser', async () => {
+  const response = await post(checkout, '/api/stripe/checkout', { paywallPreviewId: previewId }, undefined, 'tt-cc=US', previewHeaders);
+  assert.equal(response.status, 200);
+  const id = [...sessions.keys()].pop();
+  const payment = 'payments/pi_' + id;
+  pay(id, 'early@example.com');
+  assert.equal((await fireWebhook(id)).status, 200);
+  assert.equal(rows.get(payment).paywallPreviewId, undefined);
+  await flushAfterResponse();
+  assert.equal(rows.get(payment).paywallPreviewId, previewId);
+  assert.equal(rows.get(payment).status, 'succeeded');
+  assert.equal(rows.get('paywallPreviewExposures/' + previewId).arm, 'preview');
+});
+
+test('full refund before purchase confirmation remains fully refunded after older partial events and purchase retries', async () => {
+  await post(checkout, '/api/stripe/checkout', { paywallPreviewId: previewId }, undefined, 'tt-cc=US', previewHeaders);
+  const id = [...sessions.keys()].pop();
+  const intent = 'pi_' + id;
+  const payment = 'payments/' + intent;
+  const refunded = async amount => {
+    event = { type: 'charge.refunded', created: Math.floor(Date.now() / 1000),
+      data: { object: { payment_intent: intent, amount: 999, amount_refunded: amount } } };
+    const req = new NextRequest('https://www.tigertest.io/api/stripe/webhook', { method: 'POST', headers: {'stripe-signature': 's'}, body: '{}' });
+    assert.equal((await webhook(req)).status, 200);
+  };
+  await refunded(999);
+  await refunded(500);
+  assert.equal(rows.has(payment), false);
+  pay(id, 'refunded@example.com');
+  assert.equal((await fireWebhook(id)).status, 200);
+  await flushAfterResponse();
+  await refunded(500);
+  assert.equal((await fireWebhook(id)).status, 200);
+  assert.equal(rows.get(payment).paywallPreviewId, previewId);
+  assert.equal(rows.get(payment).status, 'refunded');
+  assert.equal(rows.get(payment).refundedCents, 999);
+  assert.equal(rows.has('pendingStripeRefunds/' + intent), false);
 });

@@ -7,6 +7,7 @@ import { Check, ChevronRight, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { PaywallModal } from "@/components/PaywallModal";
+import { communityQuestionSample } from "@/lib/statsPaywallPreview";
 import { GuestSaveCard } from "@/components/GuestSaveCard";
 import { QuizRow } from "@/components/QuizRow";
 import { QuestionImage } from "@/components/QuestionImage";
@@ -80,7 +81,8 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
   // and 2 is free end to end, so nothing locks there.
   const FREE_RATE_LIMIT = 3;
   const ratesLockable = !isPremium && !routes.isDrillFree(testId);
-  const hasCommunityRates = missIndices.some((i) => communityMap.has(questions[i].questionId));
+  const firstWithRate = missIndices.find((i) => communityMap.has(questions[i].questionId));
+  const rateSample = firstWithRate === undefined ? undefined : communityMap.get(questions[firstWithRate].questionId);
 
   const openTest4Paywall = () =>
     upgrade.openPaywall("practice_test_4", "test_4", "Practice Test 4");
@@ -130,6 +132,16 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
     <div className="relative container mx-auto px-4 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl space-y-6">
       <PaywallModal
         examId={routes.id}
+        previewContext={upgrade.paywallFeature === "full_stats" ? {
+          examId: routes.id,
+          kind: "stats",
+          title: `Common mistakes on ${routes.stateTestLabel?.(testId) ?? `Practice Test ${displayTestNumber(testId)}`}`,
+          stat: communityQuestionSample(rateSample),
+        } : {
+          examId: routes.id,
+          kind: "test",
+          title: nextStateLabel ?? `Practice Test ${displayTestNumber(nextTestId)}`,
+        }}
         open={upgrade.paywallOpen}
         onOpenChange={upgrade.onOpenChange}
         feature={upgrade.paywallFeature}
@@ -210,7 +222,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
                 : { value: "–", label: t("results.notAnswered"), color: "text-gray-500 dark:text-gray-400" };
               return (
                 <Fragment key={index}>
-                {drillIdx === FREE_RATE_LIMIT && ratesLockable && hasCommunityRates && (
+                {drillIdx === FREE_RATE_LIMIT && ratesLockable && rateSample && (
                   <button
                     onClick={() =>
                       upgrade.openPaywall("full_stats", "results_drill_rates", "Results Miss Rates")

@@ -37,6 +37,7 @@ import { heroLine } from "@/lib/heroCopy";
 import { useHeroVariant } from "@/hooks/useHeroVariant";
 import { useExamLocks } from "@/hooks/useExamLocks";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
+import { practiceTestOffer, trainingSetOffer } from "@/lib/examPremiumOffer";
 import { useExamPaywall } from "@/components/exam/ExamLockScreen";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
 
@@ -235,7 +236,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
         <ProgressCard
           title={partTitle}
           isPremiumLocked={locked}
-          onClick={locked ? () => paywall.open(`set_${def.setNumber}`, partTitle) : undefined}
+          onClick={locked ? () => paywall.open(`set_${def.setNumber}`, partTitle, trainingSetOffer(exam, partTitle, p.size, def.categories[0])) : undefined}
           subtitle={def.weightLabel ? `${progress.correct}/${progress.total} · ${def.weightLabel}` : `${progress.correct}/${progress.total}`}
           completed={progress.complete}
           stepNumber={stepNumber}
@@ -261,6 +262,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     const len = testLength(testId);
     const mock = isMockTest(exam, n);
     const stateLabel = routes.stateTestLabel?.(testId);
+    const testLabel = stateLabel ?? (mock ? `Full-length mock ${n - exam.testCount}` : `Practice Test ${n}`);
     const bestPct = bestRaw !== null ? Math.round((bestRaw / len) * 100) : null;
     const completed = testComplete(testId);
     const current = hydrated ? getCurrentTest(testId) : undefined;
@@ -311,7 +313,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           href={locked || hasAttempts ? undefined : routes.test(testId)}
           onClick={
             locked
-              ? () => paywall.open(`test_${n}`, stateLabel ?? (mock ? `Full-length mock ${n - exam.testCount}` : `Practice Test ${n}`))
+              ? () => paywall.open(`test_${n}`, testLabel, practiceTestOffer(exam, n, testLabel))
               : hasAttempts
                 ? () => setExpandedTest(isExpanded ? null : testId)
                 : undefined

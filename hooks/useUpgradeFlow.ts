@@ -13,7 +13,7 @@ export type PaywallFeature = string;
 //
 // returnPath is where Stripe sends the buyer back, and where the purchase is
 // verified (/dashboard for the DMV, the exam dashboard for SAT and ACT).
-export function useUpgradeFlow(location: string, returnPath = "/dmv/dashboard") {
+export function useUpgradeFlow(location: string, returnPath = "/dmv/dashboard", originExamId?: string) {
   const [paywallOpen, setPaywallOpen] = useState(false);
   const [paywallItem, setPaywallItem] = useState<string>();
   const [paywallFeature, setPaywallFeature] = useState<PaywallFeature>("practice_test_4");
@@ -31,7 +31,8 @@ export function useUpgradeFlow(location: string, returnPath = "/dmv/dashboard") 
     setPaywallOpen(open);
   };
 
-  const handleUpgrade = () => startCheckout({ location, returnPath, feature: paywallFeature, itemId: paywallItem });
+  const handleDirectUpgrade = (feature: string, itemId?: string) => startCheckout({ location, returnPath, feature, itemId, originExamId });
+  const handleUpgrade = () => handleDirectUpgrade(paywallFeature, paywallItem);
 
-  return { paywallOpen, paywallFeature, openPaywall, onOpenChange, handleUpgrade };
+  return { paywallOpen, paywallFeature, openPaywall, onOpenChange, handleUpgrade, handleDirectUpgrade };
 }

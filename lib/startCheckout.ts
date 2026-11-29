@@ -4,7 +4,7 @@ import { auth } from "@/lib/firebase";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
 import { checkoutHttpFailure, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
 import { checkoutAttribution } from "@/lib/funnel";
-import { paywallHitForCheckout, paywallReturnForCheckout, paywallVariantForCheckout } from "@/lib/paywallTest";
+import { paywallPreviewIdForCheckout } from "@/lib/paywallPreviewTest";
 
 /**
  * Sends the buyer to Stripe Checkout for Premium. Signed in, the purchase
@@ -21,6 +21,7 @@ export async function startCheckout(opts: {
   /** What GA4 records as the item; defaults to the location. */
   feature?: string;
   itemId?: string;
+  originExamId?: string;
 }): Promise<void> {
   const feature = opts.feature ?? opts.location;
   let buyer: CheckoutBuyer = "unknown";
@@ -50,9 +51,7 @@ export async function startCheckout(opts: {
         ...(opts.returnPath ? { returnPath: opts.returnPath } : {}),
         location: opts.location,
         ...(measurement && { checkoutDevice: measurement.checkout_device, checkoutItem: measurement.checkout_item }),
-        paywallVariant: paywallVariantForCheckout(),
-        paywallHit: paywallHitForCheckout(),
-        paywallReturn: paywallReturnForCheckout(),
+        paywallPreviewId: paywallPreviewIdForCheckout(opts.originExamId, opts.returnPath),
       }),
     });
     failure = response.ok ? "invalid_response" : checkoutHttpFailure(response.status);

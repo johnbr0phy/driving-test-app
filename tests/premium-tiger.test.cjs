@@ -9,7 +9,7 @@ const read = (p) => fs.readFileSync(path.join(__dirname, '..', p), 'utf8');
 
 test('the paywall shows the upsold test\'s crowned tiger', () => {
   const src = read('components/PaywallModal.tsx');
-  assert.match(src, /src=\{getTigerAsset\(examId, 1\)\}/);
+  assert.match(src, /src=\{getTigerAsset\(theme\.id \?\? originExamId, 1\)\}/);
   assert.match(src, /examId = "dmv",/);
   assert.doesNotMatch(src, /tiger_face_01\.png/);
   // Every exam's paywall names its test.

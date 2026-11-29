@@ -2,22 +2,19 @@
 
 import { CARD, TabHeader, fmtUpdated, useAdminFetch } from "@/components/admin/AdminTabParts";
 import { GuestPromptTestCard } from "@/components/admin/GuestPromptTestCard";
+import { PaywallPreviewTestCard } from "@/components/admin/PaywallPreviewTestCard";
 import { PaywallTestCard } from "@/components/admin/PaywallTestCard";
 import { TopPrepperTestCard } from "@/components/admin/TopPrepperTestCard";
 import type { ConversionPayload } from "@/lib/server/conversion";
+import type { PaywallPreviewReport } from "@/lib/server/paywallPreviewReport";
 import type { OpportunitiesPayload } from "@/lib/server/opportunities";
-
-// The A/B tests tab on /admin: the experiments still running, nothing else.
-// When a test ends, take its card off this tab rather than keeping final counts. The
-// sign-up message card fetches its own counts; the paywall
-// test rides the Today tab's payload and the top prepper holdout the
-// Conversion tab's (both served from lib/server/adminCache).
 
 export function ABTestsTab() {
   const opp = useAdminFetch<OpportunitiesPayload>("/api/admin/opportunities");
   const conv = useAdminFetch<ConversionPayload>("/api/admin/conversion");
-  const refreshing = opp.refreshing || conv.refreshing;
-  const updating = opp.updating || conv.updating;
+  const preview = useAdminFetch<PaywallPreviewReport>("/api/admin/paywall-preview");
+  const refreshing = opp.refreshing || conv.refreshing || preview.refreshing;
+  const updating = opp.updating || conv.updating || preview.updating;
   const t = conv.data?.topPrepper;
 
   return (
@@ -27,14 +24,27 @@ export function ABTestsTab() {
         onRefresh={() => {
           void opp.reload(true);
           void conv.reload(true);
+          void preview.reload(true);
         }}
         refreshing={refreshing}
         updating={updating}
       />
+      {preview.data ? (
+        <PaywallPreviewTestCard report={preview.data} />
+      ) : (
+        <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>
+          {preview.error || "Loading the Classic vs Preview test..."}
+        </div>
+      )}
       {opp.loading ? (
-        <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the paywall test...</div>
+        <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the archived John vs Classic test...</div>
       ) : opp.data?.paywallTest ? (
-        <PaywallTestCard t={opp.data.paywallTest} />
+        <details className="mb-3 sm:mb-4">
+          <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
+            Ended: John vs Classic paywall
+          </summary>
+          <div className="mt-2"><PaywallTestCard t={opp.data.paywallTest} /></div>
+        </details>
       ) : null}
       <GuestPromptTestCard />
       {conv.loading ? (

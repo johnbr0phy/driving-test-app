@@ -5,8 +5,9 @@ import { useHydration } from "@/hooks/useHydration";
 import { getExamById, getExamForSetId, getExamForTestId, examFamilyId } from "@/lib/exams";
 
 /**
- * Whether this browser has started an exam: "dmv" once a state is picked in
- * onboarding, a registry exam once its dashboard was opened or it has any
+ * Whether this browser has started an exam: "dmv" once its landing question
+ * is answered or a state is picked, a registry exam once its dashboard was
+ * opened or it has any
  * progress (which also covers a signed-in account on a new device). Being a
  * guest is site-wide, so this is what keeps "Go to Dashboard" and "Sign up to
  * save" on the exams the person actually started.
@@ -14,7 +15,7 @@ import { getExamById, getExamForSetId, getExamForTestId, examFamilyId } from "@/
 type StudyState = ReturnType<typeof useStore.getState>;
 
 export function hasStartedExam(state: StudyState, examId: string): boolean {
-  if (examId === "dmv") return !!state.selectedState;
+  if (examId === "dmv") return state.startedExams.includes(examId) || !!state.selectedState;
   if (state.startedExams.includes(examId)) return true;
   if (!getExamById(examId)) return false;
   const owns = (e: ReturnType<typeof getExamById>) => !!e && examFamilyId(e) === examId;

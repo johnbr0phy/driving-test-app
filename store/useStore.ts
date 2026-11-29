@@ -508,6 +508,13 @@ export const useStore = create<AppState>()(
       },
 
       setSelectedState: (state: string) => {
+        // The landing's universal answer already belongs to every state's
+        // first set. Choosing a state for the first time must keep it.
+        if (!get().selectedState) {
+          set({ selectedState: state });
+          get().saveToFirestore();
+          return;
+        }
         // Clear all DMV data when switching states. Other exams (CDL, HTL)
         // are namespaced by pseudo state code / ID range and survive: a
         // histotech who later picks a DMV state must not lose their HTL

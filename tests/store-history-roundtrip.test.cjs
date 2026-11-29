@@ -81,6 +81,30 @@ function finish(store, testId, bank) {
   store.getState().completeTest(testId, score, questions, answers);
 }
 
+test('a DMV landing answer survives the first state choice and sync, but a state switch resets it', async () => {
+  for (const correct of [true, false]) {
+    docs.clear();
+    docs.set(PATH, { selectedState: null, completedTests: [] });
+    let { useStore, flushPendingSaves } = await signIn();
+    const { dmvLandingTryQuestions } = require('../lib/dmvLandingTryQuestion.ts');
+    const q = dmvLandingTryQuestions().en;
+    useStore.getState().answerTrainingSetQuestion(1, q.questionId, correct);
+    useStore.getState().markExamStarted('dmv');
+    useStore.getState().setSelectedState('NY');
+    const field = correct ? 'masteredIds' : 'wrongQueue';
+    assert.deepEqual(useStore.getState().trainingSets[1][field], [q.questionId]);
+    assert.equal(useStore.getState().trainingAnswerHistory.length, 1);
+    await flushPendingSaves(10000);
+    ({ useStore, flushPendingSaves } = await signIn());
+    assert.deepEqual(useStore.getState().trainingSets[1][field], [q.questionId]);
+    assert.ok(useStore.getState().startedExams.includes('dmv'));
+    useStore.getState().setSelectedState('CA');
+    assert.equal(useStore.getState().trainingSets[1], undefined);
+    assert.equal(useStore.getState().trainingAnswerHistory.length, 0);
+    await flushPendingSaves(10000);
+  }
+});
+
 test('finished tests are identical on another device, however many there are', async () => {
   docs.clear();
   // An account from before this change: one finished test stored in full.

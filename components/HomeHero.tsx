@@ -1,7 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { ThemedScreenshot } from "@/components/ThemedScreenshot";
+import { useState } from "react";
+import { LandingTryQuestion } from "@/components/exam/LandingTryQuestion";
+import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
+import type { Language } from "@/i18n";
+import { DMV_ROUTES } from "@/lib/examRoutes";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/contexts/AuthContext";
 import { useStore } from "@/store/useStore";
@@ -11,7 +15,8 @@ import { useExamStarted } from "@/hooks/useExamStarted";
 // The DMV dashboard is open to everyone and asks for the state at the top, so
 // the CTA always goes straight there, like the exam landings
 // (components/exam/ExamLandingHero.tsx). Fresh visitors become guests on the
-// way in. "Go to Dashboard" only once the DMV was started (a state picked):
+// way in. "Go to Dashboard" once DMV was started (a state picked or the
+// landing question answered):
 // being a guest is site-wide, so a guest who only started CDL still gets
 // "Start practicing" here.
 function useHomeCta() {
@@ -26,20 +31,30 @@ function useHomeCta() {
   return { hasSession, onStart };
 }
 
-function StartButton() {
+function StartButton({ heldLabel }: { heldLabel?: string | null }) {
   const { hasSession, onStart } = useHomeCta();
   const { t } = useTranslation();
   return (
     <Button asChild className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-6 text-lg rounded-full">
-      <Link href="/dmv/dashboard" onClick={onStart}>
-        {hasSession ? t("common.goToDashboard") : t("common.startPracticing")}
+      <Link href={DMV_ROUTES.dashboard} onClick={onStart}>
+        {heldLabel ?? (hasSession ? t("common.goToDashboard") : t("common.startPracticing"))}
       </Link>
     </Button>
   );
 }
 
-export function HomeHero() {
-  const { t } = useTranslation();
+export function HomeHero({ questions }: { questions: Partial<Record<Language, TryQuestion>> }) {
+  const { t, language } = useTranslation();
+  const { hasSession } = useHomeCta();
+  const selectedState = useStore((s) => s.selectedState);
+  const markExamStarted = useStore((s) => s.markExamStarted);
+  const [heldLabel, setHeldLabel] = useState<string | null>(null);
+  const lang = questions[language] ? language : "en";
+  const q = questions[lang];
+  const hold = () => {
+    setHeldLabel((label) => label ?? (hasSession ? t("common.goToDashboard") : t("common.startPracticing")));
+    markExamStarted("dmv");
+  };
 
   return (
     <>
@@ -47,38 +62,15 @@ export function HomeHero() {
         {t("landing.heroSubtitle")}
       </p>
 
-      <StartButton />
-
-      {/* Product Screenshots */}
-      <div className="mt-16 flex flex-col md:flex-row items-center justify-center gap-8">
-        <div className="relative">
-          <div className="rounded-2xl shadow-2xl overflow-hidden border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
-            <ThemedScreenshot
-              src="/mobile.png"
-              alt="Tigertest mobile DMV practice test training mode"
-              width={280}
-              height={560}
-              className="w-[200px] md:w-[240px]"
-              sizes="(min-width: 768px) 240px, 200px"
-            />
-          </div>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-6 text-center">{t("landing.trainOnMobile")}</p>
-        </div>
-
-        <div className="relative">
-          <div className="rounded-2xl shadow-2xl overflow-hidden border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
-            <ThemedScreenshot
-              src="/desktop.png"
-              alt="Tigertest desktop DMV practice test interface"
-              width={700}
-              height={480}
-              className="w-[320px] md:w-[500px]"
-              sizes="(min-width: 768px) 500px, 320px"
-            />
-          </div>
-          <p className="text-sm text-gray-500 dark:text-gray-400 mt-6 text-center">{t("landing.testOnDesktop")}</p>
-        </div>
-      </div>
+      <StartButton heldLabel={heldLabel} />
+      {q && (!hasSession || heldLabel !== null) && (
+        <LandingTryQuestion
+          key={lang}
+          q={{ ...q, practiceHref: selectedState ? DMV_ROUTES.training(1) : DMV_ROUTES.dashboard }}
+          lang={lang}
+          onAnswer={hold}
+        />
+      )}
     </>
   );
 }

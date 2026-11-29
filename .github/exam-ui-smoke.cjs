@@ -69,6 +69,42 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
    const r=await fetch(base+route,{signal:AbortSignal.timeout(180000)});await r.arrayBuffer();if(r.status!==200)throw Error(route+' returned '+r.status);report.push({exam:exam.id,route,status:r.status});
   }
  }
+ // Exercise a real zero-score attempt through all50 answer buttons, then reload progress.
+ for(const exam of registry.filter(e=>e.passPct===null)){
+  await restart();
+  const ctx=await browser.newContext({viewport:{width:1215,height:790}});
+  await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
+  const page=await ctx.newPage();const bank=JSON.parse(fs.readFileSync(`data/${exam.id}-questions.json`,'utf8'));
+  const rawErrors=[];page.on('pageerror',e=>rawErrors.push(e.stack||String(e)));
+  await page.goto(base+exam.slug+'/test/1',{waitUntil:'load',timeout:180000});
+  const answered=[];
+  for(let n=1;n<=exam.questionsPerTest;n++){
+   await page.getByText(`Question ${n} of ${exam.questionsPerTest}`,{exact:true}).waitFor({timeout:60000});
+   const stem=await page.getByRole('heading',{level:2}).first().innerText();const q=bank.find(q=>q.question===stem);
+   if(!q)throw Error('Unrecognized rendered stem '+stem);
+   const wrong='ABCD'.split('').find(l=>l!==q.correctAnswer);const option=q['option'+wrong];
+   const choices=page.getByRole('group').getByRole('button');
+   const labels=await choices.allTextContents();const index=labels.findIndex(t=>t.replace(/^[A-D]\)\s*/,'').trim()===option);
+   if(index<0)throw Error('Wrong-option text absent '+q.questionId+' '+JSON.stringify(labels));
+   await choices.nth(index).click();answered.push(q.questionId);
+  }
+  await page.waitForURL('**/test/1/results',{timeout:180000});
+  await page.getByText('Raw practice score only. The exam owner does not publish a numeric passing threshold.',{exact:true}).waitFor({timeout:60000});
+  const resultText=await page.locator('body').innerText();
+  if(!/0\s*(?:out of|\/|of)\s*50/.test(resultText))throw Error('Expected raw zero of50 '+resultText);
+  if(/\b(?:PASSED|FAILED|Ready for the exam)\b/.test(resultText))throw Error('Raw result contains pass or fail verdict');
+  await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'raw-zero-results.png')});
+  await page.goto(base+exam.slug+'/dashboard',{waitUntil:'load',timeout:180000});
+  await page.getByText('1/8',{exact:true}).waitFor({timeout:60000});
+  await page.reload({waitUntil:'load'});await page.getByText('1/8',{exact:true}).waitFor({timeout:60000});
+  await page.getByText('Completed',{exact:true}).first().waitFor();
+  await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'raw-zero-dashboard-reloaded.png')});
+  const share=await fetch(base+`/api/og/score-card?score=0&total=50&state=${exam.stateCode}&testId=${exam.idBase+1}`);const image=Buffer.from(await share.arrayBuffer());
+  if(share.status!==200||image.subarray(1,4).toString()!=='PNG')throw Error('Raw share card did not render');
+  fs.writeFileSync(path.join(out,'raw-zero-share-card.png'),image);
+  fs.writeFileSync(path.join(out,'raw-score-flow.json'),JSON.stringify({candidate:request.commit,answered,score:0,total:50,progressAfterReload:'1/8',resultText,errors:rawErrors},null,2));
+  await ctx.close();
+ }
  // Confirm the committed landing assets resolve as real PNG files.
  if(!request.captureOnly)for(const exam of registry){for(const suffix of ['desktop','desktop-dark','mobile','mobile-dark']){
   const route=`/landing/${exam.id}-${suffix}.png`;const r=await fetch(base+route);const bytes=Buffer.from(await r.arrayBuffer());if(r.status!==200||bytes.subarray(1,4).toString()!=='PNG')throw Error('Missing screenshot '+route);report.push({exam:exam.id,route,status:r.status,bytes:bytes.length});

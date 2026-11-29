@@ -3351,6 +3351,13 @@ export const vi: TranslationKeys = {
     sgm8Trusts: "Unit trusts",
     sgm8Products: "Fund products",
     // Florida Health Agent
+    cslbOrganization: "Business Organization and Licensing",
+    cslbFinances: "Business Finances",
+    cslbEmployment: "Employment Requirements",
+    cslbInsuranceLiens: "Insurance and Liens",
+    cslbContracts: "Contract Requirements and Execution",
+    cslbPublicWorks: "Public Works",
+    cslbSafety: "Safety",
     flhTypes: "Types of health policies",
     flhProvisions: "Policy provisions and riders",
     flhSocial: "Social insurance",

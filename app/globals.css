@@ -15625,6 +15625,22 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
   100% { transform: scale(1); }
 }
 
+/* California CSLB Law and Business */
+[data-theme="cslblaw"] {
+  --brand: 273 8% 38%;
+  --brand-foreground: 0 0% 100%;
+  --brand-hover: 273 8% 33%;
+  --brand-dark: 273 10% 28%;
+  --brand-darker: 273 12% 22%;
+  --brand-muted: 273 8% 65%;
+  --brand-light: 273 8% 95%;
+  --brand-light-hover: 273 8% 91%;
+  --brand-border: 273 8% 78%;
+  --brand-border-light: 273 8% 88%;
+  --brand-gradient-from: 273 8% 95%;
+  --brand-gradient-to: 273 8% 98%;
+}
+
 /* Florida Health Agent */
 [data-theme="flhealth"] {
   --brand: 161 10% 40%;
@@ -15641,6 +15657,18 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
   --brand-gradient-to: 161 10% 98%;
 }
 
+
+.dark [data-theme="cslblaw"] {
+    --brand: 273 8% 48.2%;
+    --brand-hover: 273 8% 40.2%;
+    --brand-light: 273 8% 13%;
+    --brand-gradient-to: 273 8% 11%;
+    --brand-border-light: 273 8% 24%;
+    --brand-border: 273 8% 34%;
+    --brand-muted: 273 8% 45%;
+    --brand-dark: 273 10% 65%;
+    --brand-darker: 273 12% 78%;
+  }
 
 .dark [data-theme="flhealth"] {
     --brand: 161 10% 43.4%;

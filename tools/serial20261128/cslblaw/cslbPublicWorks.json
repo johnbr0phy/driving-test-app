@@ -2,14 +2,14 @@
   {
     "questionId": "CSLBL-PUB-001",
     "category": "cslbPublicWorks",
-    "question": "Under California's ordinary ratio, 45 straight-time journeyman hours in one craft require how many apprentice hours?",
+    "question": "A California public-works craft totals 45 straight-time journeyman hours. What minimum apprentice hours does the ordinary ratio require?",
     "options": [
       "9 hours",
       "5 hours",
       "15 hours",
       "45 hours"
     ],
-    "explanation": "DIR states the ordinary ratio as one apprentice hour for every five journeyman hours. Dividing 45 by five gives nine apprentice hours; applicable exemptions and approved standards must also be checked.",
+    "explanation": "DIR calculates the ordinary minimum separately for each craft across the public-works project using straight-time hours. One apprentice hour per five journeyman hours gives 45 divided by 5, or 9 hours; exemptions must also be checked.",
     "source": {
       "url": "https://www.dir.ca.gov/das/publicworksfaq.html",
       "locator": "Minimum apprentice ratio, straight-time hours by craft",
@@ -22,15 +22,15 @@
     "category": "cslbPublicWorks",
     "question": "A public-works contractor lacks apprentice-training approval. Who receives its California DAS140 contract-award information?",
     "options": [
-      "All applicable local committees",
-      "Nearest committee for that craft",
-      "Owner's preferred training committee",
-      "Committee used on the previous job"
+      "All programs serving the craft and area",
+      "One program per craft in the project area",
+      "All programs for that craft statewide",
+      "Programs approving the general contractor"
     ],
-    "explanation": "DIR directs a contractor without approval to train apprentices to send DAS140 information to all apprenticeship committees able to supply the project. Sending it only to the awarding agency does not meet that instruction.",
+    "explanation": "DIR requires a contractor not already approved to train to send DAS 140 to every apprenticeship program serving the project area for each craft it intends to employ. Choosing just one program per craft does not satisfy this notification rule.",
     "source": {
-      "url": "https://www.dir.ca.gov/Public-Works/Apprentices.html",
-      "locator": "Contractors Responsibilities, DAS140",
+      "url": "https://www.dir.ca.gov/das/publicworksfaq.html",
+      "locator": "Notification of Contract Award, where to send DAS 140",
       "fact": "Contractor notapproved totrain mustnotifyallapplicablecommittees abletosupplycraftandsite.",
       "fetched": "2026-11-29"
     }

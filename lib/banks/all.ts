@@ -268,6 +268,7 @@ import "./hklesfi8";
 import "./txpersonal";
 import "./ccht";
 import "./schoolbus";
+import "./cslblaw";
 import "./flhealth";
 import "./mtlptv";
 import "./sgpgi";

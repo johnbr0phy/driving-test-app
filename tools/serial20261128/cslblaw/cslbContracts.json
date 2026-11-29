@@ -2,12 +2,12 @@
   {
     "questionId": "CSLBL-CON-001",
     "category": "cslbContracts",
-    "question": "Besides scope and price, what schedule must a California home-improvement change order address?",
+    "question": "Which schedule must a California home-improvement change order state its effect on?",
     "options": [
       "Progress payment schedule",
-      "Warranty expiration schedule",
-      "Inspection appointment schedule",
-      "Subcontractor hiring schedule"
+      "Project completion schedule",
+      "Material delivery schedule",
+      "Building inspection schedule"
     ],
     "explanation": "CSLB requires the change order to identify the extra work, the price adjustment and the effect on the progress-payment schedule. An inspection schedule is not a substitute for the required payment terms.",
     "source": {
@@ -20,18 +20,18 @@
   {
     "questionId": "CSLBL-CON-002",
     "category": "cslbContracts",
-    "question": "Which digital contact detail must a California home-improvement contract give for the contractor?",
+    "question": "California home-improvement contracts must give a phone number for help locating and completing which document?",
     "options": [
-      "Email address",
-      "Business website",
-      "Social media handle",
-      "Online payment username"
+      "Notice of cancellation",
+      "Conditional lien waiver",
+      "Change order form",
+      "Warranty claim form"
     ],
-    "explanation": "The 2026 AB1327 requirements include the contractor's email address in the home-improvement contract. A website or social media account does not replace that contact detail.",
+    "explanation": "The 2026 CSLB bulletin explains that home-improvement contracts must include a telephone number to help buyers locate and complete the notice of cancellation. That required assistance concerns cancellation, rather than lien waivers or warranty claims.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/IndustryBulletins/2026/New%20Laws.FINAL.pdf",
       "locator": "AB1327 summary, PDFpage1",
-      "fact": "AB1327requirescontractoremailaddress inhomeimprovementcontracts; noassertionemailcancellationneverexistedearlier.",
+      "fact": "AB1327 telephone assistance is for locating and completing Notice of Cancellation.",
       "fetched": "2026-11-29"
     }
   }

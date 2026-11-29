@@ -1,0 +1,74 @@
+[
+  {
+    "questionId": "FLSL-POL-001",
+    "category": "flslPolicyLaw",
+    "question": "A bound risk's premium reaches the originating agent but not the insurer. How is receipt treated?",
+    "options": [
+      "Insurer is deemed to have received it",
+      "Insured must pay again before claiming",
+      "Claims wait until the agent remits it",
+      "Coverage starts when the insurer is paid"
+    ],
+    "explanation": "Section 626.926 treats the insurer as having received the premium when the placing surplus lines or originating agent receives it after the risk is bound. The insurer remains responsible for covered losses despite the agent's unpaid balance.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.926(1)",
+      "fetched": "2026-11-29",
+      "fact": "After a risk is bound, receipt by the placing agent counts as insurer receipt in insurer-insured coverage disputes."
+    }
+  },
+  {
+    "questionId": "FLSL-POL-002",
+    "category": "flslPolicyLaw",
+    "question": "What minimum type is required for Florida's surplus lines notice about unapproved policy rates and forms?",
+    "options": [
+      "14-point boldface",
+      "12-point boldface",
+      "14-point regular",
+      "12-point regular"
+    ],
+    "explanation": "Section 626.924 requires this notice on the policy face in at least 14-point boldface type. This is the specific rates-and-forms notice, distinct from the separate guaranty-protection warning.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.924(2)",
+      "fetched": "2026-11-29",
+      "fact": "The rates-and-forms notice must be on the policy face in at least 14-point boldface type."
+    }
+  },
+  {
+    "questionId": "FLSL-POL-003",
+    "category": "flslPolicyLaw",
+    "question": "In which circumstance does Chapter 627 govern a lawfully exported Florida insurance contract?",
+    "options": [
+      "Express application to surplus lines",
+      "Carrier inclusion on the eligible list",
+      "Policyholder incorporated in Florida",
+      "Producer appointed by an admitted insurer"
+    ],
+    "explanation": "Section 626.913 excludes Chapter 627 except where a provision specifically applies to surplus lines insurers. Eligibility or a Florida insured does not alone trigger the entire chapter.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.913(4)",
+      "fetched": "2026-11-29",
+      "fact": "Chapter 627 does not apply unless specifically stated to apply to surplus lines insurers."
+    }
+  },
+  {
+    "questionId": "FLSL-POL-004",
+    "category": "flslPolicyLaw",
+    "question": "What legal effect does Florida give contracts properly procured under its Surplus Lines Law?",
+    "options": [
+      "Enforceable like an admitted policy",
+      "Enforceable after carrier admission",
+      "Subject to domicile law alone",
+      "Dependent on the agent's solvency"
+    ],
+    "explanation": "Section 626.925 makes properly procured surplus lines contracts fully valid and enforceable. Their recognition does not depend on the insurer later becoming admitted.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.925",
+      "fetched": "2026-11-29",
+      "fact": "Properly procured surplus lines insurance is valid and enforceable like comparable authorized-insurer contracts."
+    }
+  }
+]

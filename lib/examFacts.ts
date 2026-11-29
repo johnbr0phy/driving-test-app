@@ -44,6 +44,45 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  flsurplus: {
+  answer: "Florida's surplus lines insurance exam covers Florida eligibility and administration rules, agent responsibilities and agent licensing. Pearson's current outline specifies 40 scored questions plus 10 unscored pretest questions in one hour, and the candidate handbook sets a 70% pass mark. Tigertest provides four untimed 40-question practice tests matching the scored-question count and the three official domain weights.",
+  rows: [
+    {
+      label: "Real exam",
+      value: "40 scored plus 10 unscored pretest questions"
+    },
+    {
+      label: "Time",
+      value: "60 minutes"
+    },
+    {
+      label: "Pass mark",
+      value: "70%"
+    },
+    {
+      label: "Practice",
+      value: "160 original questions; four 40-question tests"
+    },
+    {
+      label: "Blueprint",
+      value: "Eligibility and administration 45%; agent responsibilities 45%; licensing 10%"
+    },
+    {
+      label: "Edition",
+      value: "January 2026 outline; next edition effective January 1, 2027"
+    },
+    {
+      label: "Access",
+      value: "Free to start; one-time US $9.99 Premium unlocks locked steps and full statistics"
+    }
+  ],
+  basedOn: "Pearson Florida 121003, PDF page 20, and candidate handbook, PDF page 14, checked November 29, 2026",
+  source: {
+    name: "Pearson Florida insurance content outlines",
+    url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf"
+  },
+  tigertest: "Tigertest has four topic training sets and four nonoverlapping 40-question practice tests. Training reuses the same 160-question bank. Practice has no unscored pretest items or exam clock. Start free; Premium is a one-time US $9.99 purchase."
+},
   fmgadmin: {
     answer: "The Fortinet NSE 6 FortiManager 7.6 Administrator exam assesses centralized administration of FortiGate devices using FortiManager. It has 30 to 40 questions in 70 minutes and reports pass or fail; Fortinet does not publish a numeric passing cutoff. The current product versions are FortiManager 7.6.1 and FortiOS 7.6.",
     rows: [

@@ -3451,6 +3451,11 @@ export const en = {
     sgm8Trusts: "Unit trusts",
     sgm8Products: "Fund products",
     // Florida Health Agent
+    flslEligibility: "Eligibility and Administration",
+    flslPolicyLaw: "Policy and Claims Rules",
+    flslRecords: "Placement and Records",
+    flslTaxConduct: "Taxes and Market Conduct",
+    flslLicensing: "Agent Licensing",
     flhTypes: "Types of health policies",
     flhProvisions: "Policy provisions and riders",
     flhSocial: "Social insurance",

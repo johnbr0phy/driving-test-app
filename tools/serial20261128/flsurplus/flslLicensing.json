@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "FLSL-LIC-001",
+    "category": "flslLicensing",
+    "question": "Who is responsible for biennial continuation of a Florida surplus lines agent's own appointment?",
+    "options": [
+      "Appointed licensee",
+      "Appointing carrier",
+      "Originating producer",
+      "Service office"
+    ],
+    "explanation": "Section 626.927 places renewal or continuation of this appointment on the licensee. It is not renewed by each eligible insurer whose business the agent places.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.927(3)",
+      "fetched": "2026-11-29",
+      "fact": "The surplus lines appointment is renewed or continued biennially by the licensee."
+    }
+  },
+  {
+    "questionId": "FLSL-LIC-002",
+    "category": "flslLicensing",
+    "question": "An appointment expires while the agent's license remains valid. What happens to the authority it conferred?",
+    "options": [
+      "Authority under that appointment ends",
+      "Authority lasts until license expiry",
+      "Authority lasts until quarter-end",
+      "Authority remains for existing accounts"
+    ],
+    "explanation": "Section 626.431 removes authority conferred by the expired appointment. A continuing license does not allow activities that still require that appointment.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.431(1)",
+      "fetched": "2026-11-29",
+      "fact": "Expiration removes appointment authority and bars activities requiring it."
+    }
+  }
+]

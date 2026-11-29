@@ -15718,3 +15718,31 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 248 85% 69%;
     --brand-darker: 248 85% 78%;
   }
+
+/* Florida Surplus Lines Insurance */
+[data-theme="flsurplus"] {
+  --brand: 87 10% 38%;
+  --brand-foreground: 0 0% 100%;
+  --brand-hover: 87 10% 33%;
+  --brand-dark: 87 12% 28%;
+  --brand-darker: 87 14% 22%;
+  --brand-muted: 87 10% 65%;
+  --brand-light: 87 10% 95%;
+  --brand-light-hover: 87 10% 91%;
+  --brand-border: 87 10% 78%;
+  --brand-border-light: 87 10% 88%;
+  --brand-gradient-from: 87 10% 95%;
+  --brand-gradient-to: 87 10% 98%;
+}
+
+  .dark [data-theme="flsurplus"] {
+    --brand: 87 10% 42.9%;
+    --brand-hover: 87 10% 34.9%;
+    --brand-light: 87 10% 13%;
+    --brand-gradient-to: 87 10% 11%;
+    --brand-border-light: 87 10% 24%;
+    --brand-border: 87 10% 34%;
+    --brand-muted: 87 10% 45%;
+    --brand-dark: 87 12% 65%;
+    --brand-darker: 87 14% 78%;
+  }

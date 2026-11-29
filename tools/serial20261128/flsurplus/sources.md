@@ -25,4 +25,11 @@ This is a separate surplus-lines license with the resident general-lines license
 ## Practice design and exclusions
 Four nonoverlapping 40-question tests, 160 original questions total, reproduce the scored-question count and exact 18/18/4 domain split. Subdomain allocations are editorial. Four topic training sets reuse this bank. Practice is untimed and in English, without the real exam's ten unscored questions. Premium uses the existing US price and insurance tiger.
 
-Detailed insurer-capital figures, volatile service fees, fines and dollar amounts are excluded. Federal eligibility overlay is being checked before any affected question is authored. The FSLSO Agent Procedures Manual is not used as a source for authored wording or examples. Public statutory text and independently accessible official guidance supply the facts.
+Detailed insurer-capital figures, volatile service fees, fines and dollar amounts are excluded. Federal eligibility standards are applied alongside state law; state capital and history figures are omitted where federal preemption affects them. The FSLSO Agent Procedures Manual is not used as a source for authored wording or examples. Public statutory text and independently accessible official guidance supply the facts.
+
+## Federal nonadmitted insurance overlay
+Office of the Law Revision Counsel, 15 USC 8202, 8204 and 8206, fetched 2026-11-29:
+https://uscode.house.gov/us/usc/119-134/t15/s8202/
+https://uscode.house.gov/us/usc/119-134/t15/s8204/
+https://uscode.house.gov/us/usc/119-134/t15/s8206/
+Section 8202: home-state placement regulation and broker licensing, preserving the workers compensation exception. Section 8204: national eligibility constraints and NAIC Quarterly Listing for alien insurers. Section 8206(6): principal residence/business, all-risk-outside and affiliated-group home-state rules. Indexed exempt-purchaser figures are not tested.

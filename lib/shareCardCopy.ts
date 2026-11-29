@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  flsurplus: { title: "Florida Surplus Lines Practice Test", description: "Study Florida surplus lines eligibility, placement rules, agent responsibilities and licensing with four 40-question practice tests." },
   ukwolvph: { title: "Free Wolverhampton Private Hire Practice Test", description: "200 original study questions on licensing, safeguarding, disability, privacy and road safety. Free to start." },
   bcrealestate: { title: "Free BC Real Estate Exam Practice Test", description: "200 original questions for the British Columbia real estate trading services exam: the Real Estate Services Act, agency, contracts, land title, strata, mortgage math and valuation." },
   nzboat: { title: "NZ Day Skipper Practice Test", description: "200 original questions on New Zealand's boating rules, buoys, lights, tides and emergencies for the Coastguard Day Skipper course. Free to start." },

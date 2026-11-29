@@ -1,0 +1,92 @@
+[
+  {
+    "questionId": "FLSL-ELI-001",
+    "category": "flslEligibility",
+    "question": "Which risk falls outside the special aviation export route provided by Florida Statutes section 626.917?",
+    "options": [
+      "Company aircraft used solely for executives",
+      "Airport operator's premises liability",
+      "Commercial hangarkeeper's liability",
+      "Aviation products liability"
+    ],
+    "explanation": "Section 626.917 excludes aircraft used solely to transport the insured's executives, employees and guests. Airport, aviation-product and hangarkeeper liabilities are among the aviation risks addressed by that section.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.917(1)-(2)",
+      "fetched": "2026-11-29",
+      "fact": "Special aviation export provisions do not apply to aircraft solely transporting the insured's executives, employees and guests."
+    }
+  },
+  {
+    "questionId": "FLSL-ELI-002",
+    "category": "flslEligibility",
+    "question": "Which coverage is excepted from Florida's export restriction on deductibles unavailable among authorized insurers?",
+    "options": [
+      "Windstorm insurance",
+      "Commercial burglary cover",
+      "General liability cover",
+      "Machinery breakdown cover"
+    ],
+    "explanation": "Section 626.916 makes exceptions for windstorm and extended coverage connected with fire insurance. The ordinary deductible restriction therefore does not apply to windstorm in the same way.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.916(1)(c)",
+      "fetched": "2026-11-29",
+      "fact": "Windstorm is an express exception to the restriction on deductibles for exported coverage."
+    }
+  },
+  {
+    "questionId": "FLSL-ELI-003",
+    "category": "flslEligibility",
+    "question": "What confers membership in FSLSO on a surplus lines practitioner in Florida?",
+    "options": [
+      "Holding the relevant license",
+      "Election by its governors",
+      "Carrier appointment",
+      "Acceptance of the first policy filing"
+    ],
+    "explanation": "Section 626.921 deems surplus lines agents members as a condition of holding the license. Membership does not wait for the agent's first transaction.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.921(2)",
+      "fetched": "2026-11-29",
+      "fact": "Surplus lines agents are deemed members of FSLSO as a condition of holding their licenses."
+    }
+  },
+  {
+    "questionId": "FLSL-ELI-004",
+    "category": "flslEligibility",
+    "question": "For export under a unique policy form, where must the surplus lines agent file that form?",
+    "options": [
+      "Office of Insurance Regulation",
+      "Florida Surplus Lines Service Office",
+      "Department of Financial Services",
+      "Florida Insurance Guaranty Association"
+    ],
+    "explanation": "Section 626.916 places the unique-form filing with the Office of Insurance Regulation. Filing transaction information with FSLSO is a different function.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.916(1)(b)",
+      "fetched": "2026-11-29",
+      "fact": "A surplus lines agent seeking to use the unique-form exception files the form with the office."
+    }
+  },
+  {
+    "questionId": "FLSL-ELI-005",
+    "category": "flslEligibility",
+    "question": "OIR believes an eligible insurer no longer pays just Florida claims reasonably promptly. What action must follow?",
+    "options": [
+      "Withdrawal of surplus lines eligibility",
+      "Suspension of the producing agency",
+      "Transfer of claims to the guaranty association",
+      "Cancellation of outstanding insurance policies"
+    ],
+    "explanation": "Section 626.919 requires withdrawal of the insurer's eligibility on this ground. It addresses future eligibility rather than automatically canceling existing contracts.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.919(1)",
+      "fetched": "2026-11-29",
+      "fact": "Reason to believe the insurer fails to make reasonably prompt payment of just claims requires withdrawal of eligibility."
+    }
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "questionId": "FLSL-TAX-001",
+    "category": "flslTaxConduct",
+    "question": "Which charge is excluded from premium when calculating Florida's surplus lines premium receipts tax?",
+    "options": [
+      "FSLSO statutory service fee",
+      "Agent's per-policy fee",
+      "Insurer's inspection charge",
+      "Membership charge for insurance"
+    ],
+    "explanation": "Section 626.932 includes insurance-related charges and the filing agent's per-policy fee in premium. It specifically excludes the statutory FSLSO service fee imposed under section 626.9325.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.932(6)",
+      "fetched": "2026-11-29",
+      "fact": "The statutory FSLSO service fee is excluded from premium for premium-receipts tax, unlike the authorized filing-agent per-policy fee."
+    }
+  },
+  {
+    "questionId": "FLSL-TAX-002",
+    "category": "flslTaxConduct",
+    "question": "Florida is the NRRA home state for a multistate policy. What premium enters Florida's tax base?",
+    "options": [
+      "Gross premium for the whole policy",
+      "Premium for Florida risks",
+      "Premium excluding catastrophe cover",
+      "Premium less agent commission"
+    ],
+    "explanation": "Section 626.932 uses gross premium when Florida is the NRRA home state, even if some exposures are outside Florida. Reporting identifies the in-state and out-of-state portions without limiting the tax base to the former.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.932(3)",
+      "fetched": "2026-11-29",
+      "fact": "A multistate policy with Florida as NRRA home state is taxed on gross premium."
+    }
+  },
+  {
+    "questionId": "FLSL-TAX-003",
+    "category": "flslTaxConduct",
+    "question": "When must a surplus lines agent collect the premium receipts tax from the insured?",
+    "options": [
+      "On delivery of initial coverage evidence",
+      "On filing the quarterly affidavit",
+      "On receipt of the insurer's final policy",
+      "On the first policy anniversary"
+    ],
+    "explanation": "Section 626.932 ties collection to delivery of the cover note, certificate, policy or other initial confirmation. An earlier cover note prevents waiting for the final policy as a general rule.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.932(1)",
+      "fetched": "2026-11-29",
+      "fact": "The agent collects premium receipts tax at delivery of initial confirmation of insurance."
+    }
+  },
+  {
+    "questionId": "FLSL-TAX-004",
+    "category": "flslTaxConduct",
+    "question": "Which placement is exempt from the FSLSO service fee under Florida Statutes section 626.9325?",
+    "options": [
+      "County government's liability policy",
+      "Commercial airline's aircraft policy",
+      "Private hospital's property policy",
+      "Private nonprofit's surety bond"
+    ],
+    "explanation": "Section 626.9325 exempts risks of state government, counties, municipalities and their agencies. The tax exemption for certain aviation risks should not be confused with this service-fee exemption.",
+    "source": {
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/0626.html",
+      "locator": "626.9325(4)",
+      "fetched": "2026-11-29",
+      "fact": "County-government risks are exempt from the statutory service fee."
+    }
+  }
+]

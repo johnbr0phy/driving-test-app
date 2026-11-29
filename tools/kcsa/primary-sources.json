@@ -1,0 +1,166 @@
+{
+  "account": {
+    "url": "https://kubernetes.io/docs/concepts/security/service-accounts/",
+    "accessed": "2026-11-29"
+  },
+  "api": {
+    "url": "https://kubernetes.io/docs/reference/access-authn-authz/controlling-access/",
+    "accessed": "2026-11-29"
+  },
+  "audit": {
+    "url": "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/",
+    "accessed": "2026-11-29"
+  },
+  "authn": {
+    "url": "https://kubernetes.io/docs/reference/access-authn-authz/authentication/",
+    "accessed": "2026-11-29"
+  },
+  "certs": {
+    "url": "https://kubernetes.io/docs/setup/best-practices/certificates/",
+    "accessed": "2026-11-29"
+  },
+  "checklist": {
+    "url": "https://kubernetes.io/docs/concepts/security/security-checklist/",
+    "accessed": "2026-11-29"
+  },
+  "communication": {
+    "url": "https://kubernetes.io/docs/concepts/architecture/control-plane-node-communication/",
+    "accessed": "2026-11-29"
+  },
+  "context": {
+    "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "accessed": "2026-11-29"
+  },
+  "controller": {
+    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager/",
+    "accessed": "2026-11-29"
+  },
+  "encryption": {
+    "url": "https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/",
+    "accessed": "2026-11-29"
+  },
+  "etcd": {
+    "url": "https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/",
+    "accessed": "2026-11-29"
+  },
+  "fourcs": {
+    "url": "https://kubernetes.io/docs/concepts/security/overview/",
+    "accessed": "2026-11-29"
+  },
+  "fourcs-model": {
+    "url": "https://kubernetes.io/ko/docs/concepts/security/overview/",
+    "accessed": "2026-11-29"
+  },
+  "governance": {
+    "url": "https://contribute.cncf.io/community/tags/security-and-compliance/publications/automated-governance-maturity-model.md",
+    "accessed": "2026-11-29"
+  },
+  "istio": {
+    "url": "https://istio.io/latest/docs/concepts/security/",
+    "accessed": "2026-11-29"
+  },
+  "kubeconfig": {
+    "url": "https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/",
+    "accessed": "2026-11-29"
+  },
+  "kubelet": {
+    "url": "https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/",
+    "accessed": "2026-11-29"
+  },
+  "multitenancy": {
+    "url": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
+    "accessed": "2026-11-29"
+  },
+  "network": {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+    "accessed": "2026-11-29"
+  },
+  "overview": {
+    "url": "https://kubernetes.io/docs/concepts/security/cloud-native-security/",
+    "accessed": "2026-11-29"
+  },
+  "probeconcepts": {
+    "url": "https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/",
+    "accessed": "2026-11-29"
+  },
+  "proxy": {
+    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/",
+    "accessed": "2026-11-29"
+  },
+  "psa": {
+    "url": "https://kubernetes.io/docs/concepts/security/pod-security-admission/",
+    "accessed": "2026-11-29"
+  },
+  "pss": {
+    "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "accessed": "2026-11-29"
+  },
+  "quota": {
+    "url": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+    "accessed": "2026-11-29"
+  },
+  "rbac": {
+    "url": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "accessed": "2026-11-29"
+  },
+  "rbacgood": {
+    "url": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
+    "accessed": "2026-11-29"
+  },
+  "runtime": {
+    "url": "https://kubernetes.io/docs/concepts/containers/runtime-class/",
+    "accessed": "2026-11-29"
+  },
+  "scheduler": {
+    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-scheduler/",
+    "accessed": "2026-11-29"
+  },
+  "scheduling": {
+    "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/",
+    "accessed": "2026-11-29"
+  },
+  "secrets": {
+    "url": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/",
+    "accessed": "2026-11-29"
+  },
+  "secrettypes": {
+    "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+    "accessed": "2026-11-29"
+  },
+  "supplychain": {
+    "url": "https://tag-security.cncf.io/community/working-groups/supply-chain-security/supply-chain-security-paper/sscsp/",
+    "accessed": "2026-11-29"
+  },
+  "usernamespaces": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/user-namespaces/",
+    "accessed": "2026-11-29"
+  },
+  "vap": {
+    "url": "https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/",
+    "accessed": "2026-11-29"
+  },
+  "volume": {
+    "url": "https://kubernetes.io/docs/concepts/storage/volumes/",
+    "accessed": "2026-11-29"
+  },
+  "webhooks": {
+    "url": "https://kubernetes.io/docs/concepts/cluster-administration/admission-webhooks-good-practices/",
+    "accessed": "2026-11-29"
+  },
+  "whitepaper": {
+    "url": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "accessed": "2026-11-29"
+  },
+  "oscal": {
+    "url": "https://pages.nist.gov/OSCAL/learn/concepts/layer/",
+    "accessed": "2026-11-29"
+  },
+  "oscal-assessment": {
+    "url": "https://pages.nist.gov/OSCAL/learn/concepts/layer/assessment/",
+    "accessed": "2026-11-29"
+  },
+  "openscap": {
+    "url": "https://www.open-scap.org/features/standards/",
+    "accessed": "2026-11-29"
+  }
+}

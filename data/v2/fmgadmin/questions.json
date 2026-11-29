@@ -2566,20 +2566,20 @@
   },
   {
     "domain": "fmgAdmin",
-    "skill": "privacyUnmaskCredential",
+    "skill": "privacyMaskedFields",
     "format": "single",
-    "stem": "Which secret restores original log values when FortiAnalyzer privacy masking is enabled?",
-    "explanation": "The administrator profile defines the Data Mask Key needed to see original masked data. It is not a per-device log encryption key.",
+    "stem": "Which field can FortiManager mask in an administrator profile when FortiAnalyzer features are enabled?",
+    "explanation": "The Masked Data Fields list includes Source MAC. Destination MAC and transport port numbers are not in the documented selectable list.",
     "id": "FMGA-D-038",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "ADOM's log encryption key",
-      "Profile's Data Mask Key",
-      "Device's log encryption key",
-      "Administrator's private masking key"
+      "Destination MAC",
+      "Source MAC",
+      "Source port",
+      "Destination port"
     ],
     "correct": [
       1

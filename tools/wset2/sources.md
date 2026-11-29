@@ -1,6 +1,6 @@
 # WSET Level 2 Award in Wines sources
 
-Research checkpoint, fetched 2026-11-29. All questions are original and written from primary facts. No official sample question, past paper, dump or commercial practice item may be copied or rewritten. A 20-item source-mapped pilot is under independent review; it has not passed release gates.
+Research checkpoint, fetched 2026-11-29. All questions are original and written from primary facts. No official sample question, past paper, dump or commercial practice item may be copied or rewritten. The 20-item source-mapped pilot is on a quality hold. Blind and source/context reviews are complete, but the retained options-only result is 17/20 (85%), above the unchanged 82% ceiling. It is not approved for expansion or release.
 
 ## Owner and format
 

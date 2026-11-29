@@ -1,6 +1,7 @@
 "use client";
 
 import { ProgressSyncConflictNotice } from '@/components/ProgressSyncConflictNotice';
+import { AccountLoadBoundary } from '@/components/AccountLoadBoundary';
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
@@ -63,7 +64,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
     <ThemeProvider>
       <LanguageProvider>
         <AuthProvider>
-          {children}
+          <AccountLoadBoundary>{children}</AccountLoadBoundary>
           <ProgressSyncConflictNotice />
           <PremiumTheme />
           <FunnelVisit />

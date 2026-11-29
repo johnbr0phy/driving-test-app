@@ -166,7 +166,7 @@ const TEACHER_LED = new Set([
   "txpersonal",
   "ccht",
   "schoolbus",
-  "flhealth", "txlifeonly",
+  "sgpgi", "flhealth", "txlifeonly",
   "aswbclin", "ncmhce", "phr", "shrmcp", "aphr", "ccs", "rhia", "rdexam", "cemap",
   // Build run (November 2026)
   "fpc",

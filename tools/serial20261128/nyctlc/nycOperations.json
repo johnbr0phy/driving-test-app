@@ -162,17 +162,17 @@
   {
     "questionId": "NYCTLC-OPS-011",
     "category": "nycOperations",
-    "question": "Under Chapter 80, which app can process taxi card payments when approved by TLC?",
+    "question": "Which system must an E-Hail app integrate with for taxi credit-card payments under Chapter 80?",
     "options": [
-      "E-Hail payment app",
-      "Taxi fleet's payment app",
-      "Driver's merchant-payment app",
-      "Passenger's banking app"
+      "Vehicle's Technology System",
+      "Vehicle's taximeter alone",
+      "Affiliated base's billing system",
+      "Passenger's banking system"
     ],
-    "explanation": "Chapter 80 permits the vehicle's Technology System or an approved E-Hail application to process card payments. A separate driver, base or garage terminal is not one of those channels.",
+    "explanation": "Chapter 80 prohibits accepting credit-card payment through an E-Hail application that does not integrate with the Technology System. The rule requires this vehicle-system integration, not merely a separate payment or billing connection.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-17(e)(1)(iv)"
+      "locator": "80-17(j)(5)"
     }
   },
   {

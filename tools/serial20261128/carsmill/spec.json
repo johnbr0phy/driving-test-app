@@ -1,0 +1,106 @@
+{
+  "examId": "carsmill",
+  "stateCode": "CARSMILL",
+  "idBase": 57200,
+  "questionIdPrefix": "RSMILL-",
+  "slug": "red-seal-millwright",
+  "landingPath": "red-seal-millwright-practice-test",
+  "engine": "v1",
+  "status": "pilot and source depth only; no expansion before gates",
+  "passPct": 70,
+  "realQuestions": 135,
+  "realMinutes": 240,
+  "bankSize": 200,
+  "questionsPerTest": 50,
+  "testCount": 4,
+  "blueprint": [
+    {
+      "category": "millCommon",
+      "segment": "COM",
+      "label": "Common Occupational Skills",
+      "count": 9,
+      "pool": 36
+    },
+    {
+      "category": "millRigging",
+      "segment": "RIG",
+      "label": "Rigging and Moving",
+      "count": 6,
+      "pool": 24
+    },
+    {
+      "category": "millTransmission",
+      "segment": "TRN",
+      "label": "Mechanical Power Transmission",
+      "count": 12,
+      "pool": 48
+    },
+    {
+      "category": "millProcess",
+      "segment": "PRO",
+      "label": "Material Handling and Process Systems",
+      "count": 9,
+      "pool": 36
+    },
+    {
+      "category": "millFluid",
+      "segment": "FLU",
+      "label": "Fluid Power Systems",
+      "count": 8,
+      "pool": 32
+    },
+    {
+      "category": "millMaintenance",
+      "segment": "MNT",
+      "label": "Maintenance and Commissioning",
+      "count": 6,
+      "pool": 24
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Common Skills and Rigging",
+      "categories": [
+        "millCommon",
+        "millRigging"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Mechanical Power Transmission",
+      "categories": [
+        "millTransmission"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Material Handling and Process",
+      "categories": [
+        "millProcess"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Fluid Power and Maintenance",
+      "categories": [
+        "millFluid",
+        "millMaintenance"
+      ],
+      "size": 56
+    }
+  ],
+  "practiceDifference": "Four shorter representative 50-question blocks versus real 135; untimed; source depth pending",
+  "officialCounts": [
+    25,
+    17,
+    32,
+    24,
+    21,
+    16
+  ],
+  "currentStandard": "2017 RSOS explicitly current exam basis; 2026 new exam under development",
+  "futureSwitch": "No dated switch published; watch owner trade page",
+  "premium": true,
+  "region": "ca",
+  "tiger": "existing appropriate mechanical tiger; no image edits"
+}

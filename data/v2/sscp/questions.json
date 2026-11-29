@@ -1,0 +1,5462 @@
+[
+  {
+    "id": "SSCP-CONCEPTS-001",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A contractor without payroll duties can read salary records, which stay accurate and online. Which property is breached?",
+    "options": [
+      "Confidentiality, through unauthorized disclosure",
+      "Integrity, through unauthorized modification",
+      "Availability, through loss of timely access",
+      "Non-repudiation, through a disputed origin"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The issue is unauthorized disclosure. Integrity and availability may remain intact while confidentiality fails."
+  },
+  {
+    "id": "SSCP-CONCEPTS-002",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A transfer instruction's destination account was altered but never disclosed. Which property has failed?",
+    "options": [
+      "Privacy of the account holder",
+      "Integrity of the payment instruction",
+      "Confidentiality of the payment instruction",
+      "Availability of the payment service"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Unauthorized modification compromises integrity. Secrecy alone does not ensure that a transaction remains correct."
+  },
+  {
+    "id": "SSCP-CONCEPTS-003",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A booking platform's records are accurate and protected, but an outage stops service. Which property is affected?",
+    "options": [
+      "Confidentiality of the customer data",
+      "Accountability of the booking staff",
+      "Availability of the service to customers",
+      "Integrity of the stored bookings"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Availability concerns timely usable access. Correct and confidential records do not help users if the service is inaccessible."
+  },
+  {
+    "id": "SSCP-CONCEPTS-004",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Technicians share one admin account, so nobody can tell who made a disputed change. Which property is weakest?",
+    "options": [
+      "Confidentiality of the shared account password",
+      "Availability of administrative access",
+      "Integrity of the change history",
+      "Accountability"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Individual accountability requires attributable actions. A shared identity obscures the actor even when the action is otherwise permitted and the history is intact."
+  },
+  {
+    "id": "SSCP-CONCEPTS-005",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An assessor scoring bids privately owns a stake in one bidder. Which action addresses the ethical concern?",
+    "options": [
+      "Disclose the stake so it can be managed",
+      "Continue, since the work is within the assessor's expertise",
+      "Score that bidder more harshly to offset any bias",
+      "Keep the stake private and document the scoring method"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Disclosing the conflict allows appropriate management of impartiality. Technical competence or a documented method does not remove a financial conflict."
+  },
+  {
+    "id": "SSCP-CONCEPTS-006",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A sponsor asks a tester to drop a confirmed material weakness from the report to avoid delay. Which duty applies?",
+    "options": [
+      "Move the weakness to an informal note for the sponsor",
+      "Keep the finding and state it honestly and accurately",
+      "Remove it if the sponsor accepts the weakness in writing",
+      "Downgrade the weakness to low so launch can proceed"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Honest reporting must preserve supported material findings. A sponsor may accept a risk, but that does not justify removing it from the record."
+  },
+  {
+    "id": "SSCP-CONCEPTS-007",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An administrator is given forensic work beyond their competence, and an expert may be brought in. What should they do?",
+    "options": [
+      "Practise on the original evidence to learn the tools quickly",
+      "Decline the assignment without arranging any other help",
+      "Arrange for a qualified examiner to perform or guide the work",
+      "Do the forensic work and mention limited experience in the report"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Obtain qualified support rather than claim expertise they lack. Diligent service includes recognizing professional limits and still getting the work done properly."
+  },
+  {
+    "id": "SSCP-CONCEPTS-008",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A practitioner changing jobs still holds a former employer's confidential design documents. Which duty applies?",
+    "options": [
+      "Keep them, since the former employer gave them legitimately",
+      "Use them internally if nothing leaves the new company",
+      "Share only the non-technical sections with the new employer",
+      "Return or securely dispose of them as instructed"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Protect the entrusted information and follow authorized return or disposal requirements. Changing jobs does not grant permission to keep or disclose it."
+  },
+  {
+    "id": "SSCP-CONCEPTS-009",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A technician is asked to assess a supplier system outside the signed authorization, without supplier consent. What is needed first?",
+    "options": [
+      "Written sign-off from the third-party owner to test it",
+      "Verbal go-ahead from the internal colleague who asked",
+      "Scan schedule agreed with the internal help desk",
+      "Non-disclosure agreement signed by the tester"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Confirm authority and scope for the supplier system. A request from an internal colleague does not establish authorization over another party's assets."
+  },
+  {
+    "id": "SSCP-CONCEPTS-010",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An operator suspects a colleague of a policy breach, and a confidential reporting process exists. Which route is appropriate?",
+    "options": [
+      "Warn the team in a group chat about the behavior",
+      "Give factual observations through the designated channel",
+      "Confront the colleague privately and ask for an explanation",
+      "Copy the colleague's files to build a case before reporting"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Use the designated escalation channel with factual observations. Public accusations or a private investigation beyond the operator's authority are not part of the role."
+  },
+  {
+    "id": "SSCP-CONCEPTS-011",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A documented backup check is assigned to an administrator, within approved access, with no unusual risk. What should they do?",
+    "options": [
+      "Request a policy exception before starting the task",
+      "Hold the task for the next change board meeting",
+      "Carry it out as written",
+      "Escalate the verification task for manager sign-off"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Perform the authorized procedure. Escalating every ordinary assigned task would not improve accountability or execution."
+  },
+  {
+    "id": "SSCP-CONCEPTS-012",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team has a legitimate need the access policy forbids, and the policy has a formal exception route. How should it proceed?",
+    "options": [
+      "Proceed and record the business justification afterward",
+      "Ask an administrator to grant the access informally",
+      "Edit the policy text so it matches the team's need",
+      "Ask the accountable risk owner for a documented exception"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Request a documented authorized exception instead of silently bypassing policy. A business need does not itself grant exception authority."
+  },
+  {
+    "id": "SSCP-CONCEPTS-013",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A service rejects connections that fail a machine-enforced network rule. Which control category is this?",
+    "options": [
+      "Logical (technical) control",
+      "Administrative control",
+      "Physical control",
+      "Operational control"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Automated rule enforcement is technical. The policy authorizing the rule is administrative, but the question asks about its implementation."
+  },
+  {
+    "id": "SSCP-CONCEPTS-014",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A secured doorway restricts entry to a room of confidential paper records. Which control category is the doorway?",
+    "options": [
+      "Compensating control",
+      "Physical control",
+      "Technical control",
+      "Administrative control"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The mechanism controls physical entry. A written visitor rule is a separate administrative control."
+  },
+  {
+    "id": "SSCP-CONCEPTS-015",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Management issues a binding rule on who may approve access exceptions. Which category is the rule?",
+    "options": [
+      "Physical control",
+      "Corrective control",
+      "Administrative control",
+      "Technical control"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The policy defines organizational authority and is administrative. It does not directly act as a physical barrier or machine enforcement point."
+  },
+  {
+    "id": "SSCP-CONCEPTS-016",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Operators get role-specific practice and are assessed on secure recovery tasks. Which kind of control is this?",
+    "options": [
+      "Technical recovery control",
+      "Physical security control",
+      "Detective monitoring control",
+      "Personnel training control"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Training and demonstrated competence are administrative personnel controls that prepare people for their duties. A system mechanism cannot establish operator competence."
+  },
+  {
+    "id": "SSCP-CONCEPTS-017",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A transaction service rejects submissions lacking required authorization. Which functional purpose does this serve?",
+    "options": [
+      "Preventive",
+      "Detective",
+      "Corrective",
+      "Deterrent"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The control stops the unauthorized submission from completing. A later audit would serve a detective purpose."
+  },
+  {
+    "id": "SSCP-CONCEPTS-018",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An automated review finds a privileged account used outside its approved window yesterday. Which purpose does it serve?",
+    "options": [
+      "Compensating",
+      "Detective",
+      "Preventive",
+      "Recovery"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The review identifies a past violation. It did not stop the original activity from occurring."
+  },
+  {
+    "id": "SSCP-CONCEPTS-019",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A process restores an accidentally altered security setting to its approved value. Which functional purpose is this?",
+    "options": [
+      "Preventive",
+      "Directive",
+      "Corrective",
+      "Detective"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Returning the approved state is corrective. Merely generating an alert would leave the altered state in place."
+  },
+  {
+    "id": "SSCP-CONCEPTS-020",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A legacy appliance cannot run the required agent, so a restricted gateway covers the same exposure. What role does the gateway serve?",
+    "options": [
+      "Corrective",
+      "Deterrent",
+      "Recovery",
+      "Compensating"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "It substitutes for a required control that cannot be implemented. This requires approval and evaluation rather than an assumption of automatic equivalence."
+  },
+  {
+    "id": "SSCP-CONCEPTS-021",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A virtual machine processes production data, but no team owns it. Which record brings it under management?",
+    "options": [
+      "Inventory entry naming an accountable owner",
+      "Vulnerability scan report for the machine",
+      "Patch schedule for its guest operating system",
+      "A classification label for the data it holds"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "An accurate inventory with ownership enables accountability and later control actions. Scanning or patching alone does not establish who is responsible."
+  },
+  {
+    "id": "SSCP-CONCEPTS-022",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A product's vendor support period and logging may not meet policy. Which activity belongs before purchase approval?",
+    "options": [
+      "Tagging the asset when it is delivered",
+      "Evaluating it against security requirements",
+      "Baselining its configuration after deployment",
+      "Scanning it for vulnerabilities after installation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Evaluate acquisition requirements before committing to the product. Later inventory or scanning does not resolve unsuitable capabilities."
+  },
+  {
+    "id": "SSCP-CONCEPTS-023",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An application has an approved baseline and a supported patch ready for its window. Which activity keeps it secure?",
+    "options": [
+      "Repeating the original acceptance test without patching",
+      "Updating the inventory record without changing the system",
+      "Installing it through change control",
+      "Deferring the patch until the next major version upgrade"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Maintain the supported configuration through the approved change process. Initial acceptance is not the end of security management."
+  },
+  {
+    "id": "SSCP-CONCEPTS-024",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A leased device holding organizational data is due for return, and retention is checked. What must happen before release?",
+    "options": [
+      "Delete the user folders and return the device",
+      "Mark the device as disposed in the inventory",
+      "Run a factory reset without verifying the result",
+      "Sanitize its storage and record the result"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Authorized disposition specifies sanitization and release requirements. Deleting folders, an unverified reset or an inventory update alone does not protect stored information."
+  },
+  {
+    "id": "SSCP-CONCEPTS-025",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An unapproved network change would alter access paths to a regulated service. Which assessment should inform approval?",
+    "options": [
+      "Security impact analysis",
+      "Post-implementation review",
+      "Rollback rehearsal",
+      "Capacity forecast"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Assess security impact and dependencies before authorization. A technically feasible change may still create unacceptable exposure."
+  },
+  {
+    "id": "SSCP-CONCEPTS-026",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A tested change has an impact assessment and rollback plan, but its change owner has not agreed. Which step remains?",
+    "options": [
+      "Update the configuration baseline first",
+      "Obtain sign-off from the designated change owner",
+      "Deploy it, since testing has already succeeded",
+      "Rehearse the rollback plan a second time"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Obtain the required authorization before implementation. Successful testing does not replace the organization's approval boundary."
+  },
+  {
+    "id": "SSCP-CONCEPTS-027",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An update hits a pre-agreed stop condition, and the recovery plan calls for a rollback. Which action follows?",
+    "options": [
+      "Apply a quick fix in production to finish",
+      "Extend the window and keep troubleshooting",
+      "Return the service to its previous version",
+      "Continue the rollout while monitoring closely"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Execute the approved rollback when its trigger is met. Continuing a failed rollout despite the stop condition ignores the authorized plan."
+  },
+  {
+    "id": "SSCP-CONCEPTS-028",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A change script finished without error, but permissions and other functions are unconfirmed. Which step completes the change?",
+    "options": [
+      "Closing the record because the script succeeded",
+      "Scheduling the next change in the series",
+      "Notifying users that the work is finished",
+      "Testing results against the acceptance criteria"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Verify actual outcomes against acceptance criteria. Script completion alone does not establish correct behavior."
+  },
+  {
+    "id": "SSCP-CONCEPTS-029",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Staff cannot recognize signs of impersonation in urgent payment requests. Which awareness activity targets this gap?",
+    "options": [
+      "Teach the warning signs and the call-back check",
+      "Run an unannounced impersonation test before any teaching",
+      "Publish completion figures for the existing course",
+      "Collect annual policy acknowledgement signatures"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Teach recognition of relevant warning signs and the approved verification process. Testing behavior before explaining the expectation does not close the knowledge gap."
+  },
+  {
+    "id": "SSCP-CONCEPTS-030",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An exercise shows named incident contacts do not know their handoff duties. Which training is needed?",
+    "options": [
+      "Emailing the updated contact list",
+      "Role rehearsal for the named responders",
+      "General phishing awareness module",
+      "Quiz on the plan's handoff section"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Role rehearsal lets participants practice coordination and handoffs. A quiz or general awareness does not build the practical skill."
+  },
+  {
+    "id": "SSCP-CONCEPTS-031",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Management wants evidence that an awareness campaign improved handling, not just attendance. What should be evaluated?",
+    "options": [
+      "Number of posters displayed in offices",
+      "Staff satisfaction scores for the campaign",
+      "Changes in how staff report and handle threats",
+      "Percentage of staff who completed the course"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Measure appropriate behavior and outcomes using a fair, approved method. Completion counts establish exposure to training, not effectiveness."
+  },
+  {
+    "id": "SSCP-CONCEPTS-032",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A new reporting channel replaces the one shown in every awareness poster. What maintenance action is required?",
+    "options": [
+      "Keep the posters, since staff will learn the change",
+      "Mention the new channel only in next year's course",
+      "Take down all posters until the next campaign",
+      "Revise the materials to show the new route"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Update the material so employees can follow the current process. Outdated instructions undermine otherwise effective awareness."
+  },
+  {
+    "id": "SSCP-CONCEPTS-033",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A vendor not on the visitor list arrives at a secure site with a convincing business card. What should happen before entry?",
+    "options": [
+      "Confirm the visit with the named host through site procedure",
+      "Admit the vendor because the business card looks genuine",
+      "Issue a badge now and check with the host afterward",
+      "Have the vendor sign the log and proceed unescorted"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Verify authorization through the site process. A claimed affiliation is not itself permission to enter."
+  },
+  {
+    "id": "SSCP-CONCEPTS-034",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A visitor is approved to inspect one equipment room under supervision. Which control keeps the visit in scope?",
+    "options": [
+      "Camera covering the building entrance",
+      "Staff escort for the whole visit",
+      "Visitor badge valid throughout the building",
+      "Signed confidentiality agreement"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Provide the required escort and restrict movement to approved areas. Registration, a badge or an agreement does not limit where the visitor goes."
+  },
+  {
+    "id": "SSCP-CONCEPTS-035",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A contractor is leaving after a visit with a temporary badge still active. Which action closes that access?",
+    "options": [
+      "Let the badge lapse at its monthly expiry date",
+      "Ask the contractor to destroy it after leaving",
+      "Collect and deactivate the credential before departure",
+      "Record the departure time in the visitor log only"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Recover or deactivate the temporary credential according to procedure. A completed visitor log alone may leave the badge usable."
+  },
+  {
+    "id": "SSCP-CONCEPTS-036",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Investigators must establish whether a technician entered a restricted room at a disputed time. Which evidence is relevant?",
+    "options": [
+      "Technician's current badge entitlements",
+      "Reception visitor sign-in sheet",
+      "Room's planned maintenance schedule",
+      "Door access logs for that room and period"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Physical access records can support the timeline, subject to their reliability. A current entitlement does not prove a past entry, and staff do not sign the visitor sheet."
+  },
+  {
+    "id": "SSCP-CONCEPTS-037",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An updated AI security filter rejects known legitimate transactions in staging. What should happen before promotion?",
+    "options": [
+      "Test it against representative acceptance cases",
+      "Promote it, since the vendor certified the model",
+      "Promote it and tune the thresholds in production",
+      "Retrain it in production on the rejected transactions"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Validate the update against acceptance criteria before promotion. A model update needs outcome testing just as other security-control changes do."
+  },
+  {
+    "id": "SSCP-CONCEPTS-038",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An automated classification service affects sensitive data, but no team answers for its errors or changes. Which gap should be closed?",
+    "options": [
+      "Routing error reports to the vendor help desk",
+      "Named accountability for running and reviewing it",
+      "Higher accuracy threshold for the model",
+      "Publication of the model's training data sources"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Assign accountable ownership for operation and review. A technically accurate model still needs organizational responsibility."
+  },
+  {
+    "id": "SSCP-CONCEPTS-039",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A training pipeline retains personal records that add nothing to its approved goal. Which change reduces privacy exposure?",
+    "options": [
+      "Keep them in case a future purpose arises",
+      "Move the extra records to cheaper archive storage",
+      "Stop keeping data the stated purpose does not need",
+      "Encrypt the extra records and keep all of them"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Minimize retained data to the justified purpose and obligations. Encryption or cheaper storage still keeps the unnecessary data, and accuracy does not authorize unrelated retention."
+  },
+  {
+    "id": "SSCP-CONCEPTS-040",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpConcepts",
+    "skill": "concepts",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Policy requires explaining later how an automated access recommendation was produced and who approved it. What should be kept?",
+    "options": [
+      "Final business outcome stored in the case file",
+      "Model's overall accuracy statistics",
+      "Vendor's product documentation for the model",
+      "Inputs, model version and who signed off"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Document the decision provenance and human authorization. An outcome, overall accuracy or vendor documentation cannot explain how this recommendation was used."
+  },
+  {
+    "id": "SSCP-ACCESS-001",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A verifier checks a memorized passphrase. Which category describes this evidence?",
+    "options": [
+      "Knowledge factor",
+      "Possession factor",
+      "Inherence factor",
+      "Location factor"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A memorized secret is a knowledge factor."
+  },
+  {
+    "id": "SSCP-ACCESS-002",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A user completes the challenge of a registered hardware authenticator. Which factor category is the device?",
+    "options": [
+      "Somewhere you are",
+      "Something you have",
+      "Something you know",
+      "Something you are"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Control of the authenticator is a possession factor; the device being familiar to the user does not make it a knowledge factor."
+  },
+  {
+    "id": "SSCP-ACCESS-003",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An authenticator compares a fingerprint with its enrolled template. Which category describes the biometric characteristic?",
+    "options": [
+      "Possession factor",
+      "Behavioral risk signal",
+      "Inherence factor",
+      "Knowledge factor"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A biometric characteristic is an inherence factor. Its use within an authenticator does not turn it into a memorized secret."
+  },
+  {
+    "id": "SSCP-ACCESS-004",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An access service notes an unusual login location alongside authentication. What is the location?",
+    "options": [
+      "A possession factor the user holds",
+      "Knowledge factor the user supplies",
+      "Inherence factor of the user",
+      "Risk signal rather than a factor"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Location can influence risk assessment, but is not by itself proof of knowledge, possession or a biometric characteristic."
+  },
+  {
+    "id": "SSCP-ACCESS-005",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Before issuing an account, an organization validates evidence linking an applicant to a claimed identity. Which process is this?",
+    "options": [
+      "Identity proofing",
+      "Authentication",
+      "Identity federation",
+      "Provisioning"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Identity proofing establishes confidence in the claimed identity before enrollment. Provisioning follows once the identity is accepted."
+  },
+  {
+    "id": "SSCP-ACCESS-006",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An enrolled employee uses a registered credential to prove control of an existing account. Which process is this?",
+    "options": [
+      "Federation",
+      "Authentication",
+      "Identity proofing",
+      "Authorization"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Authentication verifies the claimant using an authenticator associated with the account."
+  },
+  {
+    "id": "SSCP-ACCESS-007",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An application checks whether a signed-in analyst may read a specific confidential report. Which process is this?",
+    "options": [
+      "Accounting",
+      "Identification",
+      "Authorization",
+      "Authentication"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Authorization decides whether the authenticated principal may perform the requested action."
+  },
+  {
+    "id": "SSCP-ACCESS-008",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A service records which account exported a file, when and the result. Which function does this support?",
+    "options": [
+      "Authorization",
+      "Account provisioning",
+      "Identification",
+      "Accounting (auditing)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Accounting records activity for attribution and review. It does not itself grant permission."
+  },
+  {
+    "id": "SSCP-ACCESS-009",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A new hire passed identity checks and the manager approved a job role. Which lifecycle action implements this?",
+    "options": [
+      "Provisioning the entitlements for that role",
+      "Recertifying the entitlements for that role",
+      "Granting broad access and trimming it later",
+      "Deprovisioning the hire's guest account"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Provision the approved role and only its required entitlements. Recertification reviews existing access; it does not create it."
+  },
+  {
+    "id": "SSCP-ACCESS-010",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An employee moves from purchasing to support and no longer needs purchasing permissions. Which lifecycle action fits?",
+    "options": [
+      "Create a second account for the support work",
+      "Grant support rights and remove the purchasing rights",
+      "Grant support rights and keep the purchasing rights",
+      "Leave rights unchanged until the next quarterly review"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Review and adjust access for the new role, removing obsolete rights rather than accumulating them."
+  },
+  {
+    "id": "SSCP-ACCESS-011",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An employee leaves at an agreed time. Which identity lifecycle action must be coordinated with it?",
+    "options": [
+      "Reset the password and keep the account active",
+      "Remove the mailbox but keep its group memberships",
+      "Disable the account and end its sessions on departure",
+      "Disable the account at the next quarterly review"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Disable access and associated sessions or credentials under the separation procedure, timed to the departure."
+  },
+  {
+    "id": "SSCP-ACCESS-012",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A quarterly review asks owners to confirm assigned permissions are still justified. Which activity is this?",
+    "options": [
+      "Access provisioning",
+      "Identity proofing",
+      "Account deprovisioning",
+      "Access recertification"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Recertification evaluates continued need; it is distinct from initial provisioning or removal."
+  },
+  {
+    "id": "SSCP-ACCESS-013",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Within policy, a file owner chooses which colleagues get access to the file. Which access model is this?",
+    "options": [
+      "Discretionary access control",
+      "Mandatory access control",
+      "Role-based access control",
+      "Rule-based access control"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Discretionary control lets an authorized owner determine access to the object."
+  },
+  {
+    "id": "SSCP-ACCESS-014",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A system enforces central classification labels and clearances that file owners cannot override. Which model is this?",
+    "options": [
+      "Rule-based access control",
+      "Mandatory access control",
+      "Discretionary access control",
+      "Attribute-based access control"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Mandatory control enforces centrally governed label rules rather than owner discretion."
+  },
+  {
+    "id": "SSCP-ACCESS-015",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Permissions are assigned to the payroll-clerk job function, and users inherit them through it. Which model is this?",
+    "options": [
+      "Mandatory access control",
+      "Attribute-based access control",
+      "Role-based access control",
+      "Discretionary access control"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Role-based control assigns permissions through defined roles such as a job function."
+  },
+  {
+    "id": "SSCP-ACCESS-016",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A rule evaluates user department, resource sensitivity and device compliance together. Which model is this?",
+    "options": [
+      "Role-based access control",
+      "Rule-based access control",
+      "Mandatory access control",
+      "Attribute-based access control"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Attribute-based control evaluates attributes of the subject, object and environment together."
+  },
+  {
+    "id": "SSCP-ACCESS-017",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An identity provider sends an XML-based assertion to a partner service for federated sign-in. Which mechanism fits?",
+    "options": [
+      "SAML 2.0",
+      "OpenID Connect",
+      "OAuth 2.0",
+      "Kerberos"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "SAML uses XML assertions for federation. OpenID Connect uses JSON ID tokens, and Kerberos is a ticket protocol for one realm or trusted realms."
+  },
+  {
+    "id": "SSCP-ACCESS-018",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A user lets a scheduling service reach part of another service with scoped tokens, not the password. Which mechanism fits?",
+    "options": [
+      "LDAP",
+      "OAuth 2.0",
+      "SAML 2.0",
+      "Kerberos"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "OAuth supports delegated authorization using scoped access tokens; it does not alone define user authentication."
+  },
+  {
+    "id": "SSCP-ACCESS-019",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A client needs an identity layer over OAuth that returns an ID token. Which mechanism fits?",
+    "options": [
+      "SAML 2.0",
+      "RADIUS",
+      "OpenID Connect",
+      "OAuth 2.0 on its own"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "OpenID Connect adds an authentication and identity layer, including ID tokens, to OAuth. OAuth alone issues access tokens, not ID tokens."
+  },
+  {
+    "id": "SSCP-ACCESS-020",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A file server grants access because the account is in an approved group on the domain controller. Which mechanism is this?",
+    "options": [
+      "SAML group attribute asserted by a partner",
+      "OAuth scope granted to a client app",
+      "OpenID Connect group claim from a social login",
+      "Directory group membership"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Membership in a directory group maps the account to the local entitlement. No federation or token exchange with an outside party is involved."
+  },
+  {
+    "id": "SSCP-ACCESS-021",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A validly signed token was issued for a different application. Which check stops this service accepting it?",
+    "options": [
+      "Audience (aud) validation",
+      "Expiry (exp) validation",
+      "Issuer (iss) validation",
+      "Signature validation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Audience validation ensures that a token is intended for the receiving service. The signature can be valid even when the token was meant for another application."
+  },
+  {
+    "id": "SSCP-ACCESS-022",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A previously valid token is presented after its permitted lifetime. Which check rejects this use?",
+    "options": [
+      "Nonce validation",
+      "Expiry (exp) validation",
+      "Not-before (nbf) validation",
+      "Audience (aud) validation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Expiry enforcement limits acceptance beyond the token's validity window. Not-before covers a token used too early, not too late."
+  },
+  {
+    "id": "SSCP-ACCESS-023",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A token names an identity provider this service never agreed to trust. Which check is missing if it is accepted?",
+    "options": [
+      "Signature algorithm validation",
+      "Scope validation",
+      "Issuer (iss) validation",
+      "Audience (aud) validation"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The service must trust and validate the issuer, not merely accept a structurally valid token."
+  },
+  {
+    "id": "SSCP-ACCESS-024",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A valid token for this service permits reading, but the caller requests deletion. Which check should deny it?",
+    "options": [
+      "Signature validation of the presented token",
+      "Audience validation of the token",
+      "Expiry validation of the token",
+      "Permission check for that operation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Authorization must compare the requested operation with the granted permissions; the token being valid, current and meant for this service is not enough."
+  },
+  {
+    "id": "SSCP-ACCESS-025",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Administrators need elevated rights only in maintenance windows but keep them all month. Which improvement fits?",
+    "options": [
+      "Just-in-time privileged access",
+      "Quarterly recertification of the admin rights",
+      "Separate admin accounts kept active all month",
+      "Longer passwords on the admin accounts"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Time-bound elevation reduces standing privilege while supporting authorized work. Reviews and stronger passwords leave the rights in place all month."
+  },
+  {
+    "id": "SSCP-ACCESS-026",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "One employee can both request and authorize a sensitive payment. Which improvement addresses this conflict?",
+    "options": [
+      "Job rotation",
+      "Separation of duties",
+      "Least privilege",
+      "Need to know"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Splitting request and approval between people reduces the ability of one person to complete conflicting steps unchecked."
+  },
+  {
+    "id": "SSCP-ACCESS-027",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A batch job reads one queue, but its machine account can administer the whole platform. Which improvement fits?",
+    "options": [
+      "Credential rotation for the machine account",
+      "Shorter session timeouts for the machine account",
+      "Least privilege for the machine account",
+      "Separation of duties for the machine account"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Limit the service identity to the operations and resources the job actually needs. Rotating its credential leaves the excessive rights in place."
+  },
+  {
+    "id": "SSCP-ACCESS-028",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A user without direct permission reaches a restricted folder through nested groups. Which investigation explains this?",
+    "options": [
+      "Recheck the user's direct permissions only",
+      "Remove the user from every group and retest",
+      "Review the folder's encryption settings",
+      "Trace permissions through group inheritance"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Inherited and nested group grants can create effective access beyond direct assignments. Removing all groups would break justified access without explaining the cause."
+  },
+  {
+    "id": "SSCP-ACCESS-029",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Authentication must be bound to the real verifier so a lookalike site cannot relay a typed secret. Which approach fits?",
+    "options": [
+      "FIDO2 / WebAuthn passkeys",
+      "SMS one-time passcodes",
+      "Authenticator-app one-time codes",
+      "Push notifications to approve sign-in"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Origin-bound public-key authenticators resist phishing. A typed one-time code or an approved push can be relayed by a lookalike site in real time."
+  },
+  {
+    "id": "SSCP-ACCESS-030",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A captured authentication response must not work in a later login. Which design meets this?",
+    "options": [
+      "Encrypting the response under a static key",
+      "Fresh random challenge for each login",
+      "Longer static password",
+      "Longer session timeout"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Replay resistance comes from fresh challenges or nonces, so a previously accepted response is not valid again."
+  },
+  {
+    "id": "SSCP-ACCESS-031",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "At enrollment, the system rejects common and known compromised passwords. Which safeguard is this?",
+    "options": [
+      "Composition rules requiring symbols",
+      "Stored password hints for recovery",
+      "Blocklist screening of new passwords",
+      "Mandatory periodic password expiry"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Blocklist screening rejects unsuitable password choices at establishment or change. Expiry and composition rules do not reject known compromised values."
+  },
+  {
+    "id": "SSCP-ACCESS-032",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A caller who lost all authenticators requests a replacement credential. Which process must confirm their claim?",
+    "options": [
+      "Reset based on the caller ID shown",
+      "Reset after answering security questions only",
+      "Emailing a temporary password to the caller",
+      "Identity-verified account recovery"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Recovery verification protects the account when normal authenticators are unavailable; convenience must not bypass identity assurance."
+  },
+  {
+    "id": "SSCP-ACCESS-033",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A disabled account's existing session still works because the application never invalidated it. Which action fixes this?",
+    "options": [
+      "Terminate the session on the server side",
+      "Wait for the existing session to time out",
+      "Reset the disabled account's password",
+      "Lock the account a second time"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Invalidate active sessions as supported by the application; disabling the account or resetting its password may not end a session that is already open."
+  },
+  {
+    "id": "SSCP-ACCESS-034",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A user no longer wants a third-party app to reach their documents through an approved delegation. What should be withdrawn?",
+    "options": [
+      "Document sharing links the user created",
+      "App's OAuth grant and its tokens",
+      "User's own account password",
+      "User's directory group memberships"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Revoke the delegated authorization grant and its token access. Changing the user's password may not revoke tokens already issued to the app."
+  },
+  {
+    "id": "SSCP-ACCESS-035",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A transferred employee keeps access only through an old departmental group. Which change removes that access?",
+    "options": [
+      "Add a deny rule to the new group",
+      "Recertify the old group at next year's review",
+      "Take the user out of the old departmental group",
+      "Rename the old departmental group"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Remove the obsolete group grant while preserving justified permissions for the new role. Renaming or waiting leaves the access in place."
+  },
+  {
+    "id": "SSCP-ACCESS-036",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An application credential was disclosed in a support attachment. Which lifecycle action addresses its validity?",
+    "options": [
+      "Delete the support attachment",
+      "Restrict who can read the ticket",
+      "Monitor the credential for misuse",
+      "Rotate it and revoke the exposed value"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Replace and revoke the exposed secret through a coordinated rotation process; deleting the attachment alone does not invalidate a copy someone already has."
+  },
+  {
+    "id": "SSCP-ACCESS-037",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Domain A accepts identities from domain B, but B does not accept A's. Which trust is this?",
+    "options": [
+      "One-way trust",
+      "Two-way trust",
+      "Transitive trust",
+      "Forest-wide trust"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "One-way trust permits recognition in one direction only; it does not imply reciprocal trust."
+  },
+  {
+    "id": "SSCP-ACCESS-038",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two domains explicitly accept each other's identities under the configured agreement. Which trust description fits?",
+    "options": [
+      "Transitive trust through a third domain",
+      "Two-way (bidirectional) trust",
+      "One-way incoming trust",
+      "One-way outgoing trust"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A bidirectional relationship permits identity recognition in both directions, subject to separate authorization rules."
+  },
+  {
+    "id": "SSCP-ACCESS-039",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A trust allows recognition through an intermediate trusted domain, without direct agreements between every pair. Which trust is this?",
+    "options": [
+      "One-way trust",
+      "Explicit pairwise trust",
+      "Transitive trust",
+      "Non-transitive trust"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Transitivity allows trust to extend through defined relationships. It must not be assumed for every trust arrangement."
+  },
+  {
+    "id": "SSCP-ACCESS-040",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpAccess",
+    "skill": "access",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A system trusts a partner identity but still checks each requested operation against policy. Which decision stays separate?",
+    "options": [
+      "Identity federation agreement",
+      "User authentication at sign-in",
+      "Cross-domain trust setup",
+      "Resource-level authorization"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Recognition of an identity does not automatically authorize every resource operation. Resource authorization remains necessary."
+  },
+  {
+    "id": "SSCP-RISK-001",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organized group has the intent and capability to disrupt the organization. What does the group represent?",
+    "options": [
+      "Threat source",
+      "Vulnerability",
+      "Attack vector",
+      "Residual risk"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The actor is a threat source. A weakness it might exploit would be a vulnerability, and the path it uses would be an attack vector."
+  },
+  {
+    "id": "SSCP-RISK-002",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A public application runs an unsupported component with a known exploitable flaw. What does that weakness represent?",
+    "options": [
+      "Risk event",
+      "Vulnerability",
+      "Threat agent",
+      "Exploit"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The exploitable weakness is a vulnerability. An exploit is the code or technique that takes advantage of it, and a threat agent is the actor."
+  },
+  {
+    "id": "SSCP-RISK-003",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A service interruption would prevent payroll processing and create contractual penalties. What do those consequences represent?",
+    "options": [
+      "Threat events",
+      "Control gaps",
+      "Impact on the business",
+      "Likelihood of occurrence"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The consequences to organizational objectives are business impacts. Likelihood concerns how probable the event is, not what it would cost."
+  },
+  {
+    "id": "SSCP-RISK-004",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A deployed access gateway enforces approved connection policy. What does this measure represent?",
+    "options": [
+      "Residual risk",
+      "Vulnerability",
+      "Threat vector",
+      "Safeguard"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "An implemented safeguard modifies risk by enforcing a protective measure. Residual risk is what remains after such measures."
+  },
+  {
+    "id": "SSCP-RISK-005",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A business drops a proposed service because its exposure exceeds tolerance and no controls fit. Which treatment is this?",
+    "options": [
+      "Risk avoidance",
+      "Risk mitigation",
+      "Risk transfer",
+      "Risk deferral"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Avoidance removes the activity creating the exposure rather than operating it with controls."
+  },
+  {
+    "id": "SSCP-RISK-006",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team deploys tested restrictions to cut the likelihood of unauthorized access and keeps the service. Which treatment is this?",
+    "options": [
+      "Risk escalation",
+      "Risk mitigation",
+      "Risk avoidance",
+      "Risk transference"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Mitigation reduces likelihood or impact through controls while the activity continues."
+  },
+  {
+    "id": "SSCP-RISK-007",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organization buys insurance for defined incident costs but still runs its systems securely. Which treatment covers those costs?",
+    "options": [
+      "Risk avoidance",
+      "Risk mitigation",
+      "Risk transference",
+      "Risk acceptance"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Insurance can transfer specified financial exposure, without transferring all responsibility or eliminating the risk."
+  },
+  {
+    "id": "SSCP-RISK-008",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "The authorized owner documents a decision to run a small, in-tolerance exposure without more controls. Which treatment is this?",
+    "options": [
+      "Risk avoidance",
+      "Risk transfer",
+      "Risk mitigation",
+      "Risk acceptance"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Authorized acceptance explicitly retains the assessed residual risk."
+  },
+  {
+    "id": "SSCP-RISK-009",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Nobody agrees which subsidiaries, networks or period a requested review covers. Which task settles this first?",
+    "options": [
+      "Scoping the assessment",
+      "Rating likelihood and impact",
+      "Inventorying the affected assets",
+      "Selecting risk treatments"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Scope establishes what is and is not included in the review. Assets and ratings cannot be settled until the boundary is agreed."
+  },
+  {
+    "id": "SSCP-RISK-010",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An assessor must find which data stores and services depend on an aging platform. Which task is this?",
+    "options": [
+      "Defining the assessment scope",
+      "Identifying the affected assets",
+      "Estimating exploit likelihood",
+      "Selecting compensating controls"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Identify the assets and dependencies before interpreting their exposure. Scope is already set; this task finds what sits inside it."
+  },
+  {
+    "id": "SSCP-RISK-011",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A weakness is known, and management needs a view of how probable and how serious exploitation would be. Which task provides this?",
+    "options": [
+      "Selection of a risk treatment",
+      "Reconciliation of the asset inventory",
+      "Risk analysis of likelihood and impact",
+      "Vulnerability scanning of the platform"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Risk estimation considers likelihood and impact in context, rather than treating the weakness alone as the complete risk. Treatment selection comes after analysis."
+  },
+  {
+    "id": "SSCP-RISK-012",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A risk register entry has an agreed response but nobody answerable for it. Which task is missing?",
+    "options": [
+      "Rescoring the risk's likelihood",
+      "Adding the risk to next year's assessment",
+      "Approving the response a second time",
+      "Naming an accountable owner"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Assigning a response owner makes follow-through accountable and trackable."
+  },
+  {
+    "id": "SSCP-RISK-013",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A vulnerability score summarizes a flaw's technical traits before this organization's business use is considered. What does it express?",
+    "options": [
+      "Technical severity of the flaw",
+      "Business risk to the organization",
+      "Exploitability of the flaw in this network",
+      "Effectiveness of existing controls"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A base severity score describes the flaw itself. It is useful input but does not alone establish organizational priority or local exposure."
+  },
+  {
+    "id": "SSCP-RISK-014",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two exposed systems share a flaw, but one supports an essential clinical service. Which factor justifies prioritizing it?",
+    "options": [
+      "Control coverage",
+      "Asset criticality",
+      "Technical severity",
+      "Exploit maturity"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Asset criticality reflects the importance and potential business impact of the affected service. Severity and exploit maturity are the same for both systems."
+  },
+  {
+    "id": "SSCP-RISK-015",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Attackers are actively using a weakness against comparable organizations. Which factor has changed?",
+    "options": [
+      "Technical severity score",
+      "Control effectiveness",
+      "Likelihood of exploitation",
+      "Asset criticality"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Observed exploitation changes the evidence about threat activity and likelihood. The flaw's technical severity is unchanged."
+  },
+  {
+    "id": "SSCP-RISK-016",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A mitigation is deployed, but testing shows requests still bypass it. Which factor must be reassessed?",
+    "options": [
+      "Asset criticality",
+      "Threat capability",
+      "Technical severity",
+      "Control effectiveness"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The control's effectiveness is poor even though its installation was completed."
+  },
+  {
+    "id": "SSCP-RISK-017",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A scanner reports a vulnerable version, but the vendor may have backported a fix. Which step confirms whether it applies?",
+    "options": [
+      "Validate it against the vendor's advisory",
+      "Patch immediately on the scanner's result",
+      "Close it as a false positive",
+      "Raise it to critical priority"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Validate evidence and vendor applicability before treating the scanner result as confirmed or dismissing it."
+  },
+  {
+    "id": "SSCP-RISK-018",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Several confirmed weaknesses compete for limited maintenance time. Which task decides what is fixed first?",
+    "options": [
+      "Fixing them by base score alone",
+      "Risk-based prioritization",
+      "Fixing them in order of discovery",
+      "Fixing the easiest ones first"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Prioritization ranks confirmed remediation work using exposure and business impact, not merely discovery order, effort or a raw score."
+  },
+  {
+    "id": "SSCP-RISK-019",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A tested patch has change approval for tonight's window. What is the next remediation step?",
+    "options": [
+      "Close the change record as completed",
+      "Update the configuration baseline to the patched state",
+      "Install the patch as scheduled",
+      "Rescan the system to confirm the fix"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Implement the authorized correction according to the change plan. Rescanning, closing the record and updating the baseline all follow a successful deployment."
+  },
+  {
+    "id": "SSCP-RISK-020",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A patch job reports success, but proof is needed that the vulnerability is gone. Which task provides it?",
+    "options": [
+      "Rely on the deployment log",
+      "Close the ticket on the vendor notice",
+      "Ask the owner to confirm by email",
+      "Rescan or retest the system"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Verification checks the resulting condition; a successful deployment log or an owner's statement alone is insufficient."
+  },
+  {
+    "id": "SSCP-RISK-021",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An alert flags a malicious login, but the login proves legitimate. How is the alert classified?",
+    "options": [
+      "False positive",
+      "False negative",
+      "True negative",
+      "Test alert"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A false positive flags an event as malicious when the malicious condition is absent."
+  },
+  {
+    "id": "SSCP-RISK-022",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A confirmed malicious transfer occurred, but the rule did not alert. How is the result classified?",
+    "options": [
+      "Duplicate alert",
+      "False negative",
+      "False positive",
+      "True negative"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A false negative misses the malicious condition that was present."
+  },
+  {
+    "id": "SSCP-RISK-023",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A rule alerts on a file transfer that investigation confirms was malicious. How is this classified?",
+    "options": [
+      "True negative",
+      "Informational alert",
+      "True positive",
+      "False positive"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A true positive correctly detects the malicious condition."
+  },
+  {
+    "id": "SSCP-RISK-024",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A benign health check occurs and the detection system correctly raises no alert. How is this classified?",
+    "options": [
+      "False negative",
+      "True positive",
+      "Suppressed alert",
+      "True negative"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A true negative correctly leaves the absent malicious condition unflagged. A suppressed alert would mean an alert fired and was hidden."
+  },
+  {
+    "id": "SSCP-RISK-025",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team cannot tell unusual outbound volume from nightly processing because normal is undefined. Which task closes the gap?",
+    "options": [
+      "Profiling expected traffic over time",
+      "Raising the outbound volume threshold",
+      "Correlating volume with login events",
+      "Blocking all nightly outbound transfers"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A representative baseline establishes expected behavior and variation. Raising a threshold without one only hides alerts."
+  },
+  {
+    "id": "SSCP-RISK-026",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "One failed login is inconclusive, but repeated failures plus later privilege changes may form a pattern. Which analysis is needed?",
+    "options": [
+      "Retention review of each source",
+      "Event correlation across sources",
+      "Log normalization of each source",
+      "Baseline profiling of each source"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Correlation links relevant events across sources and time to support interpretation."
+  },
+  {
+    "id": "SSCP-RISK-027",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two systems log the same incident in different time zones with an unexplained clock offset. What is needed before ordering events?",
+    "options": [
+      "Exclude the system whose clock is wrong",
+      "Edit the original logs to the correct time",
+      "Convert times to one reference and record the offset",
+      "Order the events by when the SIEM received them"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Normalize time information while retaining original evidence and recording the offset assumptions. Editing originals damages evidence."
+  },
+  {
+    "id": "SSCP-RISK-028",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An investigation relies on logs that application administrators can silently alter. Which control addresses this?",
+    "options": [
+      "Keep the logs for a longer retention period",
+      "Compress and archive the logs monthly",
+      "Raise the logging verbosity",
+      "Send logs to a write-protected central store"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Restrict and protect retained logs against unauthorized modification. Longer retention or more detail does not stop administrators altering them."
+  },
+  {
+    "id": "SSCP-RISK-029",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Assessors will inspect packages and settings on each host with an approved read account. Which approach fits?",
+    "options": [
+      "Credentialed vulnerability scanning",
+      "Unauthenticated network scanning",
+      "Penetration testing",
+      "Passive traffic analysis"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Credentialed assessment can inspect internal configuration that an unauthenticated scan may not reveal."
+  },
+  {
+    "id": "SSCP-RISK-030",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team needs to know which services are reachable from the internet without internal credentials. Which approach fits?",
+    "options": [
+      "Static code review",
+      "External unauthenticated scan",
+      "Credentialed scan of each host",
+      "Internal segmentation test"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "External exposure assessment examines the organization from the relevant outside vantage point."
+  },
+  {
+    "id": "SSCP-RISK-031",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Under signed rules of engagement, testers check whether weaknesses can be chained to reach an agreed goal. Which approach fits?",
+    "options": [
+      "Compliance audit",
+      "Tabletop exercise",
+      "Penetration test",
+      "Vulnerability scan"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Authorized penetration testing validates exploitation paths within explicit scope and constraints. A scan finds weaknesses but does not chain them."
+  },
+  {
+    "id": "SSCP-RISK-032",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An assessor checks retained approvals and access-review records against a stated requirement. Which approach fits?",
+    "options": [
+      "Penetration test of the access system",
+      "Vulnerability scan of the review tool",
+      "Red team exercise",
+      "Compliance audit"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Compliance evidence review assesses conformity to stated requirements, rather than actively exploiting systems."
+  },
+  {
+    "id": "SSCP-RISK-033",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team must decide when old customer records may be deleted, sparing those under legal hold. Which obligation applies?",
+    "options": [
+      "Retention obligations",
+      "Data localization obligations",
+      "Breach notification obligations",
+      "Purpose limitation obligations"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Retention requirements and holds govern how long records must remain available and when disposal is permitted."
+  },
+  {
+    "id": "SSCP-RISK-034",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A service would move regulated records to another jurisdiction. Which obligation governs that placement?",
+    "options": [
+      "Consent and withdrawal rules",
+      "Data residency and transfer rules",
+      "Retention and disposal rules",
+      "Breach notification timing rules"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Data-location and cross-border requirements must be assessed for the specific context."
+  },
+  {
+    "id": "SSCP-RISK-035",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An analyst wants to reuse personal records for something unrelated to why they were collected. Which privacy issue applies?",
+    "options": [
+      "Storage limitation",
+      "Data portability",
+      "Purpose limitation",
+      "Data minimization"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The permitted purpose and applicable authority for processing determine whether the new use is allowed. Minimization concerns how much data is collected, not reuse."
+  },
+  {
+    "id": "SSCP-RISK-036",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A confirmed disclosure may require telling a regulator or affected people within a set period. Which obligation is involved?",
+    "options": [
+      "Records retention requirements",
+      "Data residency requirements",
+      "Purpose limitation requirements",
+      "Breach notification requirements"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Notification duties depend on the applicable law and facts; no single deadline applies universally."
+  },
+  {
+    "id": "SSCP-RISK-037",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A review samples 200 required access approvals and finds 10 missing. What proportion is missing?",
+    "options": [
+      "5%",
+      "10%",
+      "2%",
+      "20%"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "10 divided by 200 equals 0.05, or 5%. The sample does not by itself establish the whole-population rate."
+  },
+  {
+    "id": "SSCP-RISK-038",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Of 150 vulnerabilities due this month, 30 remain open at the deadline. What percentage remains open?",
+    "options": [
+      "80%",
+      "20%",
+      "30%",
+      "15%"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "30 divided by 150 equals 0.20, or 20%. 80% is the share that was closed."
+  },
+  {
+    "id": "SSCP-RISK-039",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A rule detects 40 of 50 malicious test events. What percentage was detected?",
+    "options": [
+      "20%",
+      "90%",
+      "80%",
+      "40%"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "40 divided by 50 equals 0.80, or 80%. This measures detection within the defined test set, not all possible attacks."
+  },
+  {
+    "id": "SSCP-RISK-040",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpRisk",
+    "skill": "risk",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A program tests 60 backups and restores 57 successfully. What is the success percentage?",
+    "options": [
+      "57%",
+      "5%",
+      "93%",
+      "95%"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "57 divided by 60 equals 0.95, or 95%. The result is an observed test outcome, not a guarantee for future recovery."
+  },
+  {
+    "id": "SSCP-INCIDENT-001",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Before any incident, a team checks contact lists, roles, tools and escalation paths. Which activity is this?",
+    "options": [
+      "Preparation",
+      "Detection and analysis",
+      "Containment",
+      "Lessons learned"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Preparation establishes the capabilities needed to respond effectively before anything happens."
+  },
+  {
+    "id": "SSCP-INCIDENT-002",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Responders examine evidence from an unusual account alert to decide whether an incident exists. Which activity is this?",
+    "options": [
+      "Recovery and restoration",
+      "Triage and analysis",
+      "Preparation",
+      "Eradication of the cause"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Analysis interprets the event and establishes whether it is an incident and how far it reaches."
+  },
+  {
+    "id": "SSCP-INCIDENT-003",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Under the response plan, a compromised workstation is cut off from other production systems. Which activity is this?",
+    "options": [
+      "Recovery",
+      "Preparation",
+      "Containment",
+      "Eradication"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Containment limits ongoing damage and spread while supporting further response. Removing the cause is eradication, which comes after."
+  },
+  {
+    "id": "SSCP-INCIDENT-004",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "After recovery, a team records why escalation failed and changes the procedure. Which activity is this?",
+    "options": [
+      "Containment",
+      "Eradication",
+      "Detection",
+      "Lessons learned"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Post-incident improvement uses lessons to strengthen future prevention and response."
+  },
+  {
+    "id": "SSCP-INCIDENT-005",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An intrusion is contained and its persistence mechanism found. Which activity removes it before return to service?",
+    "options": [
+      "Eradication",
+      "Containment",
+      "Recovery",
+      "Preservation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Eradication removes the established malicious cause and persistence, rather than merely isolating or reconnecting the service."
+  },
+  {
+    "id": "SSCP-INCIDENT-006",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A cleaned system and verified backup are ready, and the owner authorizes restoring the function. Which activity follows?",
+    "options": [
+      "Imaging the disk for evidence",
+      "Returning the service to production",
+      "Removing the persistence mechanism",
+      "Isolating the host from the network"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Restoration returns a trusted service to operation under the recovery plan. Cleaning and isolation are already complete."
+  },
+  {
+    "id": "SSCP-INCIDENT-007",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A recovered service is running, and responders watch for recurrence or residual behavior. Which activity is this?",
+    "options": [
+      "Second eradication pass",
+      "Evidence acquisition",
+      "Post-restoration monitoring",
+      "Further containment"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Monitoring after restoration helps identify incomplete recovery or renewed compromise."
+  },
+  {
+    "id": "SSCP-INCIDENT-008",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "The response lead must give business teams a factual update on scope, impact and next steps. Which activity is this?",
+    "options": [
+      "Public statement on social media",
+      "Legal hold notice to custodians",
+      "Technical root-cause report",
+      "Status briefing via the agreed channel"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Status communication coordinates stakeholders using verified information and the agreed channel. A root-cause report comes later and serves a different audience."
+  },
+  {
+    "id": "SSCP-INCIDENT-009",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An analyst is about to work on the only copy of a relevant storage image. Which safeguard is needed first?",
+    "options": [
+      "Make a verified duplicate and analyze that instead",
+      "Analyze the image directly and log every action",
+      "Hash the image once analysis is finished",
+      "Compress the image first to save space"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Preserve the original and work on controlled copies so the source evidence remains available. Logging actions does not undo changes to the only copy."
+  },
+  {
+    "id": "SSCP-INCIDENT-010",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An evidence drive passes from the collector to the forensic examiner. Which record preserves the handoff?",
+    "options": [
+      "Case timeline",
+      "Chain-of-custody record",
+      "Forensic analysis report",
+      "Evidence hash list"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Record who transferred and received the evidence, when, and under what handling conditions. A hash shows the content is unchanged but not who held it."
+  },
+  {
+    "id": "SSCP-INCIDENT-011",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An examination would extend to privately owned devices outside the current authorization. What must be resolved first?",
+    "options": [
+      "Tools that can read the private devices",
+      "Storage for the private device images",
+      "Legal basis to examine those devices",
+      "Hashes of the private devices before imaging"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Confirm legal and organizational authority for the additional scope rather than assuming access permission. Tools and storage are irrelevant until authority exists."
+  },
+  {
+    "id": "SSCP-INCIDENT-012",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An examiner's conclusion relies on several tools and transformations. Which record lets a peer assess the reasoning?",
+    "options": [
+      "Final conclusion with the examiner's signature",
+      "List of evidence items received",
+      "Custody log for the evidence",
+      "Notes on methods, tool versions and assumptions"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Document methods, tool details, assumptions and relevant results so the analysis can be repeated and evaluated."
+  },
+  {
+    "id": "SSCP-INCIDENT-013",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An examiner needs running-process and memory state that is lost at power-off. Which evidence activity fits?",
+    "options": [
+      "Volatile data collection",
+      "Disk imaging after shutdown",
+      "Log export from the SIEM",
+      "Hashing the powered-off drive"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Capture relevant volatile evidence using an approved method before it disappears, while recording any changes caused by collection."
+  },
+  {
+    "id": "SSCP-INCIDENT-014",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A case needs a controlled copy of stored files and file-system metadata for later study. Which activity fits?",
+    "options": [
+      "Screenshot of the desktop",
+      "Forensic disk imaging",
+      "Live memory capture",
+      "Network packet capture"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Acquire persistent storage evidence using approved procedures that preserve file-system metadata. Memory and packet capture collect different evidence."
+  },
+  {
+    "id": "SSCP-INCIDENT-015",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "After moving a collected image, an examiner compares its digest with the acquisition digest. What is the purpose?",
+    "options": [
+      "To prove who created the original files",
+      "To timestamp the evidence for court use",
+      "To confirm the copy matches what was acquired",
+      "To encrypt the copy while it is transferred"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The comparison checks that the copied evidence matches the recorded image; it does not encrypt it or prove every fact about its source."
+  },
+  {
+    "id": "SSCP-INCIDENT-016",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Responders must order validated login, process and transfer events to see how compromise unfolded. Which product serves this?",
+    "options": [
+      "Evidence inventory",
+      "Chain-of-custody form",
+      "Root-cause statement",
+      "Incident timeline"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "An incident timeline combines supported events and time assumptions into an ordered account."
+  },
+  {
+    "id": "SSCP-INCIDENT-017",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A plan targets restoring a business function within four hours of disruption. Which measure is this?",
+    "options": [
+      "Recovery time objective (RTO)",
+      "Recovery point objective (RPO)",
+      "Maximum tolerable downtime (MTD)",
+      "Mean time to repair (MTTR)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The recovery time objective is the targeted restoration interval. MTTR is an average repair time, not a business target."
+  },
+  {
+    "id": "SSCP-INCIDENT-018",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A business can lose at most the last 15 minutes of committed records. Which measure expresses this?",
+    "options": [
+      "Maximum tolerable downtime",
+      "Recovery point objective",
+      "Recovery time objective",
+      "Work recovery time"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The recovery point objective expresses the tolerated data-loss interval measured back from the disruption."
+  },
+  {
+    "id": "SSCP-INCIDENT-019",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An impact analysis finds the longest outage the organization can survive. Which measure is this?",
+    "options": [
+      "Recovery point objective",
+      "Mean time between failures",
+      "Maximum tolerable downtime",
+      "Recovery time objective"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Maximum tolerable downtime describes the outer business limit, which should be longer than the recovery time objective set within it."
+  },
+  {
+    "id": "SSCP-INCIDENT-020",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Policy keeps weekly backup copies for six months before expiry. Which measure is this?",
+    "options": [
+      "Backup frequency",
+      "Backup window",
+      "Recovery point objective",
+      "Backup retention period"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Retention specifies how long backup copies are kept. Frequency is how often they are taken, and the window is when the job runs."
+  },
+  {
+    "id": "SSCP-INCIDENT-021",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A backup copies all data in scope, regardless of earlier backups. Which approach is this?",
+    "options": [
+      "Full backup",
+      "Incremental backup",
+      "Differential backup",
+      "Transaction log backup"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A full backup copies the whole selected scope."
+  },
+  {
+    "id": "SSCP-INCIDENT-022",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A backup copies changes since the most recent backup of any type, full or incremental. Which approach is this?",
+    "options": [
+      "Mirror copy",
+      "Incremental backup",
+      "Differential backup",
+      "Full backup"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Incremental backup captures changes since the preceding backup; restoration may require the complete relevant chain."
+  },
+  {
+    "id": "SSCP-INCIDENT-023",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A backup copies all changes since the last full backup, even ones copied yesterday. Which approach is this?",
+    "options": [
+      "Full backup",
+      "Continuous replica",
+      "Differential backup",
+      "Incremental backup"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Differential backup accumulates changes since the full baseline, so each one grows until the next full backup."
+  },
+  {
+    "id": "SSCP-INCIDENT-024",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Operators rebuild an isolated service from a retained copy and verify its data and functions. What was performed?",
+    "options": [
+      "Backup integrity checksum",
+      "Backup job completion check",
+      "Replication health check",
+      "Restoration test"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A restoration test checks recoverability and function; a checksum or completed job does not show the service can be rebuilt."
+  },
+  {
+    "id": "SSCP-INCIDENT-025",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Ransomware could reach production and always-writable backups through the same credentials. Which design feature addresses this?",
+    "options": [
+      "Offline or immutable backup copy",
+      "Second copy on the same storage array",
+      "More frequent snapshots on production",
+      "Backups encrypted with the production key"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "An isolated copy reduces the chance that the same compromised access can alter all recovery data. Extra copies or snapshots on reachable storage share the same weakness."
+  },
+  {
+    "id": "SSCP-INCIDENT-026",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Primary and recovery facilities sit in the same flood zone. Which design feature addresses this?",
+    "options": [
+      "Second rack in the same building",
+      "Alternate site in a different hazard area",
+      "Warm site across the street",
+      "UPS and generator at the primary site"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Geographic separation should account for shared hazards and dependencies, not just a different street address."
+  },
+  {
+    "id": "SSCP-INCIDENT-027",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A service must keep running when one server fails, without a rebuild. Which feature addresses this?",
+    "options": [
+      "Cold standby built on demand",
+      "Extended hardware support contract",
+      "Redundant servers with automatic failover",
+      "Nightly backups of the server"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Redundant live capacity supports continuity after a component failure. Backups and cold standby require a rebuild first."
+  },
+  {
+    "id": "SSCP-INCIDENT-028",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A service runs at an alternate site and must return to normal without losing new records. Which plan is required?",
+    "options": [
+      "Failover runbook",
+      "Tabletop exercise",
+      "Backup rotation schedule",
+      "Documented failback procedure"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Failback planning coordinates return, synchronization and validation after alternate operation. A failover runbook covers moving away, not back."
+  },
+  {
+    "id": "SSCP-INCIDENT-029",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Participants check a recovery plan line by line for contacts and roles, with no scenario. Which activity is this?",
+    "options": [
+      "Read-through review",
+      "Tabletop exercise",
+      "Parallel test",
+      "Full interruption test"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A read-through (checklist) review checks the documented plan, contacts and roles. A tabletop or structured walkthrough adds a scenario to discuss."
+  },
+  {
+    "id": "SSCP-INCIDENT-030",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Participants discuss decisions and escalation during a simulated outage, without moving live workloads. Which exercise is this?",
+    "options": [
+      "Full interruption test",
+      "Tabletop exercise",
+      "Checklist review",
+      "Live failover simulation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A tabletop uses a scenario to practice coordination and decision-making without executing a live recovery."
+  },
+  {
+    "id": "SSCP-INCIDENT-031",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Technicians rebuild an isolated application from retained data copies and test it. Which exercise is this?",
+    "options": [
+      "Checklist review",
+      "Full interruption test",
+      "Backup restoration test",
+      "Tabletop exercise"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A technical restoration exercise verifies the ability to reconstruct and use the service from recovery material without disrupting production."
+  },
+  {
+    "id": "SSCP-INCIDENT-032",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Under a test plan, a service moves real processing to its alternate environment and checks continuity. Which exercise is this?",
+    "options": [
+      "Parallel test",
+      "Tabletop exercise",
+      "Structured walkthrough",
+      "Full interruption test"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A full interruption test moves real processing to the alternate site and proves continuity there. A parallel test runs the alternate site alongside production without moving it."
+  },
+  {
+    "id": "SSCP-INCIDENT-033",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "RTO is four hours and RPO 30 minutes. Recovery takes three hours and loses 20 minutes of records. Which is correct?",
+    "options": [
+      "Both targets are met",
+      "Only the RTO is met",
+      "Only the RPO is met",
+      "Neither target is met"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Three hours is within four, and 20 minutes is within 30, so both targets are met."
+  },
+  {
+    "id": "SSCP-INCIDENT-034",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "RTO is two hours and RPO ten minutes. Recovery takes 90 minutes and loses 25 minutes of transactions. Which is correct?",
+    "options": [
+      "RTO and RPO both missed",
+      "RTO met, RPO missed",
+      "RTO missed, RPO met",
+      "RTO and RPO both met"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Restoration is within two hours, but data loss exceeds ten minutes."
+  },
+  {
+    "id": "SSCP-INCIDENT-035",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "RTO is one hour and RPO 15 minutes. Recovery takes 80 minutes and loses five minutes of updates. Which is correct?",
+    "options": [
+      "Both the time and data-loss targets are met",
+      "Both the time and data-loss targets are missed",
+      "The time target is missed but the data-loss target is met",
+      "The time target is met but the data-loss target is missed"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The 80-minute restoration exceeds the one-hour RTO, while five minutes of loss is within the RPO."
+  },
+  {
+    "id": "SSCP-INCIDENT-036",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpIncident",
+    "skill": "incident",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "RTO is three hours and RPO five minutes. Recovery takes four hours and loses 12 minutes of bookings. Which is correct?",
+    "options": [
+      "Only the recovery time objective is achieved",
+      "Only the recovery point objective is achieved",
+      "Both objectives are achieved",
+      "Neither objective is achieved"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Both the restoration interval and the data-loss interval exceed their respective targets."
+  },
+  {
+    "id": "SSCP-CRYPTO-001",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A data store uses one secret key to both encrypt and decrypt records. Which mechanism is this?",
+    "options": [
+      "Symmetric encryption, such as AES",
+      "Asymmetric encryption, such as RSA",
+      "Hashing, such as SHA-256",
+      "Key stretching, such as PBKDF2"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Symmetric encryption uses a shared secret key for encryption and decryption. A hash is one-way and cannot be decrypted."
+  },
+  {
+    "id": "SSCP-CRYPTO-002",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A sender encrypts a small secret with the recipient's public key, so only the private key recovers it. Which mechanism is this?",
+    "options": [
+      "Digital signature",
+      "Asymmetric encryption",
+      "Symmetric encryption",
+      "HMAC"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Public-key encryption uses a key pair, with the private key retained by the recipient. A signature uses the sender's private key and does not hide the content."
+  },
+  {
+    "id": "SSCP-CRYPTO-003",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A fixed-length digest of a file is published separately so recipients can check downloads. What produces the digest?",
+    "options": [
+      "Digital signature",
+      "Stream cipher keystream",
+      "Cryptographic hash function",
+      "HMAC with a shared secret key"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A cryptographic hash maps the file to a digest. The trusted delivery of the reference digest matters because a bare hash does not authenticate its publisher."
+  },
+  {
+    "id": "SSCP-CRYPTO-004",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A publisher signs a release with a private key so recipients verify integrity and origin with the public key. Which mechanism is this?",
+    "options": [
+      "HMAC",
+      "Public-key encryption of the release",
+      "Published SHA-256 hash",
+      "Digital signature"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A digital signature supports integrity and origin authentication when the verifying key is trusted. It does not by itself hide the software contents."
+  },
+  {
+    "id": "SSCP-CRYPTO-005",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A storage design needs secrecy plus detection of ciphertext tampering from one symmetric construction. Which mechanism fits?",
+    "options": [
+      "Authenticated encryption such as AES-GCM",
+      "AES in CBC mode on its own",
+      "AES in ECB mode",
+      "SHA-256 digest stored with the ciphertext"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Authenticated encryption combines confidentiality with integrity protection when used correctly. CBC or ECB alone gives no tamper detection."
+  },
+  {
+    "id": "SSCP-CRYPTO-006",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two services share a secret and must verify message authenticity without hiding or publicly verifying it. Which mechanism fits?",
+    "options": [
+      "Plain SHA-256 digest",
+      "HMAC",
+      "Digital signature",
+      "AES encryption under the shared secret"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A keyed MAC supports shared-key message authentication without encryption. A plain hash has no key, and a signature is for public verification."
+  },
+  {
+    "id": "SSCP-CRYPTO-007",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A password store must keep no recoverable passwords and give identical passwords distinct verifiers. Which mechanism fits?",
+    "options": [
+      "One unsalted SHA-256 hash per password",
+      "Base64 encoding of each password",
+      "Slow, salted hash such as bcrypt or Argon2",
+      "AES encryption of each password"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A suitable password hashing scheme with unique salts protects stored verifiers. Encrypted passwords are recoverable, and unsalted hashes make identical passwords match."
+  },
+  {
+    "id": "SSCP-CRYPTO-008",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A system needs unpredictable key material, not values derived from a timestamp. What should supply it?",
+    "options": [
+      "Seed taken from the system clock",
+      "Standard non-cryptographic random function",
+      "Hash of the hostname and time",
+      "CSPRNG seeded from system entropy"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A cryptographically secure random generator supplies suitable unpredictability. Clock values and ordinary random functions can be predicted."
+  },
+  {
+    "id": "SSCP-CRYPTO-009",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organization must stop others producing signatures under its software-publisher identity. Which safeguard addresses this?",
+    "options": [
+      "Keep the signing key in an HSM with controlled use",
+      "Publish the public key on more servers",
+      "Extend the code signing certificate's validity",
+      "Keep the verification key secret"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Protect the private signing key and control its use; public verification keys need not be secret."
+  },
+  {
+    "id": "SSCP-CRYPTO-010",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A client must confirm a server certificate was issued, through any intermediates, by a CA it trusts. Which check is this?",
+    "options": [
+      "Key usage checking",
+      "Certificate chain validation",
+      "Certificate hostname matching",
+      "Revocation checking"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Chain validation establishes the certificate's relationship to an accepted trust anchor, subject to the other relevant checks."
+  },
+  {
+    "id": "SSCP-CRYPTO-011",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A certificate is otherwise valid but issued for a different server name. Which validation step catches this?",
+    "options": [
+      "Revocation status checking",
+      "Validity period checking",
+      "Subject alternative name matching",
+      "Certificate chain validation"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Identity matching checks that the certificate applies to the intended peer, not merely that a trusted issuer signed it."
+  },
+  {
+    "id": "SSCP-CRYPTO-012",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An unexpired certificate's key was compromised and its issuer withdrew trust. Which check detects this?",
+    "options": [
+      "Checking the validity dates",
+      "Checking the chain to the root",
+      "Checking the subject name",
+      "Checking OCSP or the CRL"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Revocation-status checking can identify a certificate withdrawn before normal expiration, according to the validation policy."
+  },
+  {
+    "id": "SSCP-CRYPTO-013",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A new encrypted service needs a securely generated key delivered only to it. Which lifecycle activity is needed?",
+    "options": [
+      "Key creation and provisioning",
+      "Key rotation to a new version",
+      "Key escrow with a third party",
+      "Key destruction and zeroization"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Secure generation and provisioning establish appropriate initial key material and access. Rotation needs an existing key to replace."
+  },
+  {
+    "id": "SSCP-CRYPTO-014",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A key reached its usage limit; new data needs a replacement key while old data stays readable. Which activity is needed?",
+    "options": [
+      "Key revocation",
+      "Key rotation",
+      "Key destruction",
+      "Key escrow"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Rotation introduces a replacement and manages the transition; old decryption needs must be handled deliberately rather than by destroying the old key."
+  },
+  {
+    "id": "SSCP-CRYPTO-015",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A legally retained archive must be read, and its old key sits in an approved recovery system. Which activity serves this?",
+    "options": [
+      "Rotating the archive key to a new one",
+      "Re-encrypting with a new key",
+      "Retrieving the archived key under policy",
+      "Generating a fresh key for the archive"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Authorized key recovery supports legitimate access to protected historical material. A new key cannot decrypt data protected under the old one."
+  },
+  {
+    "id": "SSCP-CRYPTO-016",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A retired key has no remaining use or retention need and must be made permanently unusable. Which activity applies?",
+    "options": [
+      "Key archival",
+      "Key suspension",
+      "Key escrow",
+      "Key destruction"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Destroy retired key material according to the applicable procedure once dependencies and retention are resolved. Archival or suspension keeps it available."
+  },
+  {
+    "id": "SSCP-CRYPTO-017",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A web application needs HTTPS protection for client-to-server traffic. Which mechanism provides the secure channel?",
+    "options": [
+      "TLS",
+      "IPsec",
+      "SSH",
+      "S/MIME"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "HTTPS uses TLS to protect the application connection when peer validation and configuration are correct."
+  },
+  {
+    "id": "SSCP-CRYPTO-018",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two gateways must protect selected IP traffic between networks without changing applications. Which mechanism fits?",
+    "options": [
+      "WPA3",
+      "IPsec in tunnel mode",
+      "TLS",
+      "SSH port forwarding"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "IPsec protects IP traffic according to configured policies and can support gateway tunnels. TLS and SSH work per application connection."
+  },
+  {
+    "id": "SSCP-CRYPTO-019",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An administrator needs an encrypted interactive command session to a remote server. Which mechanism fits?",
+    "options": [
+      "SFTP",
+      "SNMPv3",
+      "SSH",
+      "Telnet"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "SSH supports secure remote administration with host and user authentication. Telnet is unencrypted, and SFTP is for file transfer."
+  },
+  {
+    "id": "SSCP-CRYPTO-020",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Off-site backup volumes must stay protected if one is taken without its separately held key. Which mechanism addresses this?",
+    "options": [
+      "TLS on the backup network",
+      "IPsec between the sites",
+      "Hash of each volume",
+      "Encryption at rest"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Stored-data encryption protects the volume under the stated key condition. Channel encryption protects data in transit, and a hash does not hide anything."
+  },
+  {
+    "id": "SSCP-CRYPTO-021",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An application keeps readable decryption keys beside the encrypted records in a widely accessible location. Which change fixes this?",
+    "options": [
+      "Move the keys into a separate key management service",
+      "Use a longer key length",
+      "Compress the records before encrypting them",
+      "Encrypt the keys with a key hard-coded in the app"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Separate key access from ciphertext access. Encryption offers little protection when the same unauthorized party can readily obtain the key, whatever its length."
+  },
+  {
+    "id": "SSCP-CRYPTO-022",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "AES-GCM takes a per-message input that must be unique under a key. Which obligation must be enforced?",
+    "options": [
+      "Derive the nonce from the plaintext",
+      "Pick a new nonce each time",
+      "Keep the nonce secret from the recipient",
+      "Reuse one random nonce per session"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Follow the construction's nonce requirements. Reuse under the same key can undermine GCM security, while the nonce itself need not be secret."
+  },
+  {
+    "id": "SSCP-CRYPTO-023",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organization inventories algorithms so it can swap weak cryptography without redesigning apps. Which capability is this?",
+    "options": [
+      "Perfect forward secrecy",
+      "Defense in depth",
+      "Cryptographic agility",
+      "Cryptographic key escrow"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Cryptographic agility supports controlled algorithm and key transitions as requirements and threats change."
+  },
+  {
+    "id": "SSCP-CRYPTO-024",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpCrypto",
+    "skill": "crypto",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A signed record must stay verifiable years after the signer's certificate expires. What should be planned?",
+    "options": [
+      "Re-sign the record with a current key each year",
+      "Keep only the signed file and the public key",
+      "Extend the signer's certificate indefinitely",
+      "Keep trusted timestamps and revocation data with it"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Retain the evidence needed by the long-term validation approach, such as trusted timing and certificate status. A present-day check alone does not plan future validation."
+  },
+  {
+    "id": "SSCP-NETWORK-001",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A device chooses the next hop toward a destination IP subnet. Which decision is this?",
+    "options": [
+      "Layer 3 (network) routing",
+      "Layer 2 (data link) switching",
+      "Layer 4 (transport) port filtering",
+      "Layer 7 (application) inspection"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Routing toward an IP destination is a network-layer function."
+  },
+  {
+    "id": "SSCP-NETWORK-002",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A rule permits TCP port 443 and denies TCP port 23. Which type of check is this?",
+    "options": [
+      "Data-link-layer (Layer 2) filter",
+      "Transport-layer (Layer 4) filter",
+      "Network-layer (Layer 3) route",
+      "Application-layer (Layer 7) inspection"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "TCP ports are transport-layer identifiers. A port number alone does not prove the application content is safe."
+  },
+  {
+    "id": "SSCP-NETWORK-003",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A gateway examines the structure of an HTTP request before allowing it. Which type of check is this?",
+    "options": [
+      "Network-layer address filtering",
+      "Link-layer MAC filtering",
+      "Application-layer inspection",
+      "Transport-layer port filtering"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "HTTP request semantics are application-layer information rather than merely a port or IP address."
+  },
+  {
+    "id": "SSCP-NETWORK-004",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A bridge uses a destination MAC address to choose a forwarding interface. Which decision is this?",
+    "options": [
+      "Layer 3 routing",
+      "Layer 4 filtering",
+      "Layer 1 signal repeating",
+      "Layer 2 switching"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "MAC-based Ethernet forwarding is a data-link-layer function."
+  },
+  {
+    "id": "SSCP-NETWORK-005",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A perimeter device tracks connection state and uses it to judge return traffic. Which control is this?",
+    "options": [
+      "Stateful firewall",
+      "Stateless packet filter",
+      "Web application firewall",
+      "Network intrusion detection sensor"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A stateful firewall evaluates traffic in the context of tracked connections. A stateless filter judges each packet on its own."
+  },
+  {
+    "id": "SSCP-NETWORK-006",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team needs a control for suspicious HTTP request patterns aimed at a public web application. Which control fits?",
+    "options": [
+      "Application-aware forward proxy",
+      "Web application firewall",
+      "Stateful network firewall",
+      "Network intrusion detection sensor"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A web application firewall focuses on traffic to web applications. It supplements rather than replaces secure application code. A forward proxy serves outbound users."
+  },
+  {
+    "id": "SSCP-NETWORK-007",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A sensor gets mirrored traffic and raises alerts but sits outside the forwarding path and cannot drop packets. Which control is this?",
+    "options": [
+      "Stateful firewall",
+      "Network access control appliance",
+      "Network intrusion detection system",
+      "Network intrusion prevention system"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A passive detection sensor observes and alerts. An intrusion prevention system sits inline so it can block."
+  },
+  {
+    "id": "SSCP-NETWORK-008",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A joining endpoint is checked against device and identity policy before getting network access. Which control is this?",
+    "options": [
+      "Stateful firewall",
+      "Network intrusion detection sensor",
+      "VPN concentrator",
+      "802.1X with NAC posture checks"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Network access control evaluates admission or placement according to the organization's access policy."
+  },
+  {
+    "id": "SSCP-NETWORK-009",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Visitor laptops share an unrestricted network with internal workstations. Which change first separates them?",
+    "options": [
+      "Separate guest VLAN or SSID",
+      "WPA3 encryption on the shared network",
+      "MAC filtering of the visitor laptops",
+      "Longer passphrase for the shared Wi-Fi"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Separate guests into an appropriately controlled zone rather than treating visitors as internal peers. Encryption and passphrases do not separate them."
+  },
+  {
+    "id": "SSCP-NETWORK-010",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two VLANs exist, but the router passes all traffic between them. Which change makes the separation real?",
+    "options": [
+      "Port security on the access switches",
+      "ACLs allowing only the required flows",
+      "Third VLAN for the servers",
+      "New VLAN ID numbers on both segments"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Enforce inter-segment policy at the routing or filtering boundary. VLAN separation alone does not restrict routed traffic."
+  },
+  {
+    "id": "SSCP-NETWORK-011",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An appliance exposes its admin service to all user subnets. Which change reduces this exposure?",
+    "options": [
+      "Rename the default admin account",
+      "Display a legal warning banner at login",
+      "Allow management only from an admin network",
+      "Move the admin service to a different port"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Restrict and protect management access using approved administrative paths and authentication. A different port is still reachable from every subnet."
+  },
+  {
+    "id": "SSCP-NETWORK-012",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A sensor watches internet ingress, but suspicious traffic moves only between internal server segments. Which change helps?",
+    "options": [
+      "Raise the internet sensor's sensitivity",
+      "Add more signatures to the internet sensor",
+      "Move the internet sensor into the DMZ",
+      "Add a tap where that east-west traffic flows"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Observe the path carrying the relevant internal traffic; a sensor cannot inspect traffic that never reaches it, however it is tuned."
+  },
+  {
+    "id": "SSCP-NETWORK-013",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Two office gateways keep a protected tunnel between their private networks. Which pattern is this?",
+    "options": [
+      "Site-to-site VPN",
+      "Remote-access VPN",
+      "Reverse proxy",
+      "Virtual desktop service"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A site-to-site VPN connects networks through their gateways."
+  },
+  {
+    "id": "SSCP-NETWORK-014",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A managed laptop opens an authenticated tunnel into the organization from outside the office. Which pattern is this?",
+    "options": [
+      "Reverse proxy",
+      "Remote-access VPN",
+      "Site-to-site VPN",
+      "Jump server"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A remote-access VPN connects an individual remote endpoint to permitted organizational resources."
+  },
+  {
+    "id": "SSCP-NETWORK-015",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A user works in a centrally hosted desktop session where apps and data stay hosted. Which pattern is this?",
+    "options": [
+      "Site-to-site VPN",
+      "Split-tunnel VPN access",
+      "VDI service",
+      "Remote-access VPN"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Virtual desktop access presents a remote desktop session; controls are still needed for permitted data transfers."
+  },
+  {
+    "id": "SSCP-NETWORK-016",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "External users reach one web app through a gateway that forwards to its backend, without joining the network. Which pattern is this?",
+    "options": [
+      "Forward proxy",
+      "Remote-access VPN",
+      "Site-to-site VPN",
+      "Reverse proxy"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A reverse proxy fronts the published application rather than granting general network membership. A forward proxy serves internal users going out."
+  },
+  {
+    "id": "SSCP-NETWORK-017",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A Wi-Fi client must not accept an impersonated enterprise authentication server during EAP. Which check addresses this?",
+    "options": [
+      "Validate the RADIUS server's certificate",
+      "Accept any certificate the network presents",
+      "Hide the network SSID",
+      "Enable MAC address filtering"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Correct server-certificate validation helps prevent trusting an impersonated authentication service."
+  },
+  {
+    "id": "SSCP-NETWORK-018",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organization must revoke one employee's Wi-Fi access without changing a shared secret. Which design supports this?",
+    "options": [
+      "Hidden SSID",
+      "WPA3-Enterprise with 802.1X",
+      "WPA3-Personal with a shared passphrase",
+      "MAC address filtering"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Individual enterprise credentials allow per-user lifecycle and revocation rather than reliance on one shared passphrase."
+  },
+  {
+    "id": "SSCP-NETWORK-019",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Public Wi-Fi guests should not reach each other's devices directly. Which behavior should be configured?",
+    "options": [
+      "WPA3-Personal encryption",
+      "Band steering between radios",
+      "Client (peer-to-peer) isolation",
+      "Hidden network SSID"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Client isolation limits direct guest-to-guest reachability where supported and correctly configured. Encryption protects the air link, not device-to-device reachability."
+  },
+  {
+    "id": "SSCP-NETWORK-020",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An access point gets no security fixes and cannot meet required wireless protection. Which response fits?",
+    "options": [
+      "Enable WPA3 through configuration",
+      "Hide the network name",
+      "Lower the radio transmit power",
+      "Replace it with supported hardware"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Replace or retire unsupported equipment under the approved plan rather than assume configuration can add unavailable capabilities."
+  },
+  {
+    "id": "SSCP-NETWORK-021",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Thousands of hosts flood a public website so legitimate clients get no response. Which threat is this?",
+    "options": [
+      "Distributed denial of service",
+      "DNS cache poisoning",
+      "On-path interception of traffic",
+      "ARP spoofing"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Distributed denial of service targets availability through traffic or resource exhaustion from multiple sources."
+  },
+  {
+    "id": "SSCP-NETWORK-022",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "On hotel Wi-Fi, an attacker relays a guest's traffic through their laptop and alters it. Which threat is this?",
+    "options": [
+      "Port scanning",
+      "On-path (man-in-the-middle) attack",
+      "Distributed denial of service",
+      "Replay of captured traffic"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "An on-path adversary can intercept traffic; authenticated protected channels help address this threat."
+  },
+  {
+    "id": "SSCP-NETWORK-023",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A resolver stores a forged name-to-address result and sends users to the wrong host. Which threat is this?",
+    "options": [
+      "Domain typosquatting",
+      "DNS amplification",
+      "DNS cache poisoning",
+      "ARP spoofing"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "DNS cache poisoning introduces false resolution data into a resolver's cache. Typosquatting relies on users mistyping a name instead."
+  },
+  {
+    "id": "SSCP-NETWORK-024",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A visitor plugs a personal laptop into a wall jack and gets an internal address meant for managed devices. Which threat is this?",
+    "options": [
+      "Evil twin access point",
+      "VLAN hopping through a trunk port",
+      "MAC flooding of the switch",
+      "Rogue endpoint on a wired port"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The issue is unauthorized network attachment, which admission and port controls can help address."
+  },
+  {
+    "id": "SSCP-NETWORK-025",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A volumetric attack saturates the internet circuit before local equipment sees the traffic. Which measure helps?",
+    "options": [
+      "Upstream scrubbing by the ISP",
+      "Larger on-premises firewall",
+      "Rate limiting on the web server",
+      "Faster ports on the local switch"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Upstream filtering can reduce attack traffic before it consumes the constrained link. Anything on premises sits behind the saturated circuit."
+  },
+  {
+    "id": "SSCP-NETWORK-026",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A client on an untrusted network must detect peer impersonation and message tampering. Which control protects the exchange?",
+    "options": [
+      "Hidden wireless SSID",
+      "Mutually authenticated TLS channel",
+      "Private VLAN on the client side",
+      "Unkeyed hash of each message"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "An authenticated protected channel provides peer validation and integrity when configured correctly. An attacker can recompute an unkeyed hash."
+  },
+  {
+    "id": "SSCP-NETWORK-027",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A validating resolver must detect forged signed DNS data through a chain of trust. Which mechanism provides this?",
+    "options": [
+      "Split-horizon DNS",
+      "DNS response rate limiting",
+      "DNSSEC",
+      "DNS over HTTPS"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "DNSSEC validates signed DNS data using trust relationships; it does not encrypt ordinary DNS queries. DNS over HTTPS encrypts queries but does not validate the data."
+  },
+  {
+    "id": "SSCP-NETWORK-028",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Only approved devices should obtain normal access through enterprise network ports. Which mechanism enforces that joining condition?",
+    "options": [
+      "Storm control on access ports",
+      "DHCP snooping",
+      "Spanning tree root guard",
+      "802.1X port-based authentication"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Port-based admission can evaluate identity and device policy before granting access. The other features protect switch operation, not admission."
+  },
+  {
+    "id": "SSCP-NETWORK-029",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A building sensor reports to one management application but can contact every internal subnet. Which change fits?",
+    "options": [
+      "Firewall it to reach only that service",
+      "Change its default admin password",
+      "Upgrade it to the latest firmware",
+      "Move it to the guest Wi-Fi"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Restrict its network paths to the required communications and manage exceptions explicitly. The other steps leave every subnet reachable."
+  },
+  {
+    "id": "SSCP-NETWORK-030",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An administrator receives a firmware image in an unverified message. What must be established before installing it?",
+    "options": [
+      "That the current configuration is backed up",
+      "That the vendor's signature or hash matches",
+      "That an antivirus scan finds nothing",
+      "That a maintenance window is booked"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Verify the authorized source and integrity through the vendor's supported validation process. A clean antivirus scan does not prove the image is genuine."
+  },
+  {
+    "id": "SSCP-NETWORK-031",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A new device still uses the manufacturer's widely known initial login. Which provisioning action addresses this?",
+    "options": [
+      "Apply the latest firmware first",
+      "Add the device to the asset inventory",
+      "Change the default credentials before use",
+      "Disable the device's web interface"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Replace default credentials and establish the approved identity configuration before normal operation."
+  },
+  {
+    "id": "SSCP-NETWORK-032",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Security maintenance for a deployed sensor ends next year. Which lifecycle activity should begin?",
+    "options": [
+      "Keep it running with no changes",
+      "Buy spare units of the same model",
+      "Remove it from monitoring",
+      "Plan its replacement and interim controls"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Plan a supported replacement or approved retirement and manage exposure during the transition."
+  },
+  {
+    "id": "SSCP-NETWORK-033",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Nobody can explain or own an active firewall exception. Which governance information is missing?",
+    "options": [
+      "Named owner and business justification",
+      "Rule's hit count",
+      "Rule's position in the policy",
+      "Rule's creation timestamp"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "An accountable owner and justified purpose are needed to review whether the exception remains appropriate. Technical details do not explain why it exists."
+  },
+  {
+    "id": "SSCP-NETWORK-034",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "In a first-match policy, a deny rule never fires because an earlier broad allow matches first. What must be examined?",
+    "options": [
+      "Rule's object group names",
+      "Sequence of rules in the policy",
+      "Deny rule's logging setting",
+      "Default deny at the end"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Rule order determines which matching action is applied in a first-match policy."
+  },
+  {
+    "id": "SSCP-NETWORK-035",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An approved firewall change needs evidence that the app works and prohibited paths stay blocked. Which activity supplies it?",
+    "options": [
+      "Peer review of the rule text",
+      "Comparing rule counts before and after",
+      "Testing allowed and denied flows",
+      "Configuration syntax check"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Test representative permitted and denied flows rather than relying only on a syntactically valid configuration."
+  },
+  {
+    "id": "SSCP-NETWORK-036",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A partner connection was authorized only until a project ended yesterday, with no extension. Which action follows?",
+    "options": [
+      "Leave it until the annual audit",
+      "Log its traffic for another month",
+      "Ask the partner to stop using it",
+      "Remove or disable the partner rule"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Remove or disable the expired exception through the authorized process so temporary access does not become permanent."
+  },
+  {
+    "id": "SSCP-NETWORK-037",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A router is administered over an unprotected remote session. Which improvement protects the administrator's exchange?",
+    "options": [
+      "Use SSH from a restricted admin subnet",
+      "Change the router's enable password",
+      "Add a legal banner to the login",
+      "Move Telnet to a non-standard port"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Use authenticated encrypted administration, such as properly configured SSH, and restrict its reachability. Telnet on any port still sends traffic in clear text."
+  },
+  {
+    "id": "SSCP-NETWORK-038",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Device events cannot be correlated because their timestamps differ widely. Which control addresses this?",
+    "options": [
+      "Larger local log buffers",
+      "NTP time synchronization",
+      "Syslog forwarding",
+      "SNMP polling"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Maintain time synchronization and record time-zone information for useful correlation. Forwarding logs does not fix wrong clocks."
+  },
+  {
+    "id": "SSCP-NETWORK-039",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A failed appliance may take its locally stored event history with it. Which logging design reduces this risk?",
+    "options": [
+      "Write logs to a USB drive on the device",
+      "Enable debug logging on the device",
+      "Forward events to a central syslog or SIEM",
+      "Increase the local log buffer"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Forward relevant events to a protected central collection service. Anything kept on or in the device can be lost with it."
+  },
+  {
+    "id": "SSCP-NETWORK-040",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpNetwork",
+    "skill": "network",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A replacement appliance must be rebuilt after hardware failure. Which artifact helps restore its policy?",
+    "options": [
+      "Device's original factory configuration",
+      "Vendor's hardening guide",
+      "Last syslog export",
+      "Backup of the known-good configuration"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A protected backup of the approved configuration supports controlled reconstruction and validation."
+  },
+  {
+    "id": "SSCP-SYSTEMS-001",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A workstation should run only software allowed by an application policy. Which endpoint control enforces this?",
+    "options": [
+      "Application allowlisting",
+      "Antivirus signature scanning",
+      "Endpoint detection and response",
+      "Host-based firewall"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Allowlisting restricts execution to the permitted set. Antivirus blocks known bad files but lets unknown software run."
+  },
+  {
+    "id": "SSCP-SYSTEMS-002",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team needs visibility into suspicious process chains and host activity to investigate compromise. Which capability fits?",
+    "options": [
+      "Host-based firewall",
+      "Endpoint detection and response",
+      "Application allowlisting policy",
+      "Full-disk encryption"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "EDR records process and endpoint activity for detection and investigation."
+  },
+  {
+    "id": "SSCP-SYSTEMS-003",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organization wants to limit disclosure from a stolen, powered-off laptop. Which endpoint safeguard addresses this?",
+    "options": [
+      "Host-based firewall",
+      "Firmware password",
+      "Full-disk encryption",
+      "File-level access permissions"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Full-disk encryption protects stored data under the stated key and device condition. File permissions can be bypassed by reading the drive in another machine."
+  },
+  {
+    "id": "SSCP-SYSTEMS-004",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A laptop must reject unsolicited inbound connections even outside the corporate network. Which local control does this?",
+    "options": [
+      "Full-disk encryption",
+      "Application allowlisting",
+      "On-demand VPN client",
+      "Host-based firewall"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A host firewall applies network policy at the endpoint, including away from the enterprise perimeter."
+  },
+  {
+    "id": "SSCP-SYSTEMS-005",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An apparent document utility secretly performs unauthorized actions once installed. Which malware type is this?",
+    "options": [
+      "Trojan",
+      "Worm",
+      "Virus",
+      "Adware"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A Trojan disguises malicious behavior within an apparently useful or legitimate program."
+  },
+  {
+    "id": "SSCP-SYSTEMS-006",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A malicious program spreads between vulnerable systems on its own, without a host file. Which malware type is this?",
+    "options": [
+      "Logic bomb",
+      "Worm",
+      "Virus",
+      "Trojan"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A worm self-propagates between systems. A virus needs a host file to spread."
+  },
+  {
+    "id": "SSCP-SYSTEMS-007",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A program makes business files inaccessible and demands payment for recovery. Which malware type is this?",
+    "options": [
+      "Rootkit",
+      "Wiper",
+      "Ransomware",
+      "Spyware"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Ransomware uses encryption or other denial of access for extortion; payment does not guarantee recovery. A wiper destroys data without offering recovery."
+  },
+  {
+    "id": "SSCP-SYSTEMS-008",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An unauthorized program silently records browsing and activity for an outside party. Which malware type is this?",
+    "options": [
+      "Adware",
+      "Rootkit",
+      "Ransomware",
+      "Spyware"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Spyware covertly collects information about users or their activity. Adware displays unwanted advertising."
+  },
+  {
+    "id": "SSCP-SYSTEMS-009",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A convincing email urgently asks to change a supplier's payment account. What validates the request first?",
+    "options": [
+      "Call the supplier on a number from existing records",
+      "Reply to the email to confirm the change",
+      "Call the number in the email's signature",
+      "Check that the sender's domain looks right"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Use a previously established independent contact method rather than contact details supplied in the unverified request. A lookalike domain can pass a quick check."
+  },
+  {
+    "id": "SSCP-SYSTEMS-010",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An employee gets a suspected phishing message, has not interacted with it, and must report it. What should they do?",
+    "options": [
+      "Delete it and tell no one",
+      "Submit it using the designated report button or mailbox",
+      "Forward the phishing message to colleagues as a warning",
+      "Reply to the phishing message asking who sent it"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Report through the designated channel so the security team can assess and respond. Forwarding spreads the message, and deleting it leaves others exposed."
+  },
+  {
+    "id": "SSCP-SYSTEMS-011",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A user typed an account password into a confirmed fraudulent page. Which credential action stops further misuse?",
+    "options": [
+      "Scan the laptop and keep the password",
+      "Delete the lure email and keep the password",
+      "Reset the password and revoke active sessions",
+      "Block the fraudulent page and keep the password"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Revoke or replace the exposed credential and address active sessions through the response process. Blocking the page does not stop an attacker who already has the password."
+  },
+  {
+    "id": "SSCP-SYSTEMS-012",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Responders investigating a targeted impersonation need its original headers and content. Which handling action helps?",
+    "options": [
+      "Send the responders a screenshot of it",
+      "Delete it so nobody else clicks it",
+      "Paste its text into a new email to them",
+      "Export the original message file intact"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Preserve the message evidence using the approved process. A screenshot or pasted text loses the headers responders need."
+  },
+  {
+    "id": "SSCP-SYSTEMS-013",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organization must enforce phone configuration, inventory and compliance on all enrolled handsets. Which capability fits?",
+    "options": [
+      "Mobile device management (MDM)",
+      "Mobile application management (MAM)",
+      "Remote wipe service",
+      "Network access control"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mobile device management governs device-level configuration and compliance. MAM manages only business apps and their data."
+  },
+  {
+    "id": "SSCP-SYSTEMS-014",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A company must control only its business apps and data on staff-owned phones. Which capability fits?",
+    "options": [
+      "Mobile VPN profile",
+      "Mobile application management (MAM)",
+      "Mobile device management (MDM)",
+      "Full-device remote wipe"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Mobile application management applies policy at the application and business-data level without managing the whole device."
+  },
+  {
+    "id": "SSCP-SYSTEMS-015",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A bring-your-own-device program must keep work documents apart from personal photos and messages. Which principle applies?",
+    "options": [
+      "Full-device wipe policy",
+      "Mobile VPN profile",
+      "Containerization of work data",
+      "Full-device encryption"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A managed container separates work and personal data with clear policy. Full-device encryption protects both together but does not separate them."
+  },
+  {
+    "id": "SSCP-SYSTEMS-016",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A managed phone with sensitive work data is lost, and policy allows removing that data remotely. Which capability is needed?",
+    "options": [
+      "Remote location tracking",
+      "Remote lock with a new PIN",
+      "Carrier SIM block",
+      "Remote wipe command"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "An authorized remote wipe removes the designated data when the device is reachable; it is not a guarantee that an offline device was wiped. Locking or tracking leaves the data on the phone."
+  },
+  {
+    "id": "SSCP-SYSTEMS-017",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A provider supplies VMs and storage; the customer manages the guest OS and applications. Which service model is this?",
+    "options": [
+      "Infrastructure as a Service",
+      "Platform as a Service",
+      "Software as a Service",
+      "Function as a Service"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "IaaS supplies infrastructure while leaving guest operating systems and applications under customer management."
+  },
+  {
+    "id": "SSCP-SYSTEMS-018",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A provider manages the OS and runtime; the customer deploys its own application. Which service model is this?",
+    "options": [
+      "On-premises hosting",
+      "Platform as a Service",
+      "Infrastructure as a Service",
+      "Software as a Service"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "PaaS provides a managed application platform while the customer controls its deployed application."
+  },
+  {
+    "id": "SSCP-SYSTEMS-019",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Employees use a provider-run business application in a browser and set permitted options. Which service model is this?",
+    "options": [
+      "Infrastructure as a Service",
+      "Desktop as a Service",
+      "Software as a Service",
+      "Platform as a Service"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "SaaS provides the application itself, with limited customer configuration rather than management of the underlying stack."
+  },
+  {
+    "id": "SSCP-SYSTEMS-020",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An organization runs its own servers, operating systems and application in its own facility. Which arrangement is this?",
+    "options": [
+      "Private cloud IaaS from a provider",
+      "Colocation in a provider's data center",
+      "Software as a Service",
+      "On-premises hosting"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "This is customer-managed on-premises hosting. Colocation places owned servers in someone else's facility."
+  },
+  {
+    "id": "SSCP-SYSTEMS-021",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A cloud is provisioned for the exclusive use of one organization with several business units. Which model fits?",
+    "options": [
+      "Private cloud",
+      "Community cloud",
+      "Hybrid cloud",
+      "Public cloud"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A private cloud is for exclusive organizational use and can be operated on or off premises."
+  },
+  {
+    "id": "SSCP-SYSTEMS-022",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A provider offers cloud services that anyone may sign up for and use. Which deployment model fits?",
+    "options": [
+      "Multi-cloud",
+      "Public cloud",
+      "Private cloud",
+      "Community cloud"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A public cloud is provisioned for open use by the general public, subject to service agreements."
+  },
+  {
+    "id": "SSCP-SYSTEMS-023",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Several organizations with shared compliance needs use a cloud provisioned only for that group. Which model fits?",
+    "options": [
+      "Hybrid cloud",
+      "Multi-tenant SaaS",
+      "Community cloud",
+      "Private cloud"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A community cloud serves a defined group of organizations with shared concerns."
+  },
+  {
+    "id": "SSCP-SYSTEMS-024",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Separate private and public clouds are linked by technology allowing data and app portability. Which model fits?",
+    "options": [
+      "Multi-cloud",
+      "Community cloud",
+      "Private cloud",
+      "Hybrid cloud"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A hybrid cloud combines distinct cloud infrastructures bound by portability technology. Multi-cloud means using several providers, not necessarily bound together."
+  },
+  {
+    "id": "SSCP-SYSTEMS-025",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An IaaS contract makes the customer maintain the guest OS, and a security update is due. What must the customer do?",
+    "options": [
+      "Apply the update to the guest OS itself",
+      "Wait for the provider to update the guest",
+      "Patch the provider's hypervisor hosts",
+      "Open a ticket asking the provider to update it"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The customer must patch the guest under the stated responsibility model; provider infrastructure maintenance does not replace this duty."
+  },
+  {
+    "id": "SSCP-SYSTEMS-026",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A SaaS customer has opened a confidential workspace to every employee. Which customer action fixes this?",
+    "options": [
+      "Request the provider's audit report",
+      "Limit sharing to the people who need it",
+      "Ask the provider to encrypt the workspace",
+      "Enable the provider's DDoS protection"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Review and correct tenant permissions. Provider encryption or assurance does not decide the customer's own sharing choices."
+  },
+  {
+    "id": "SSCP-SYSTEMS-027",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Before approving a cloud supplier, an organization needs evidence of its controls and independent assessment scope. Which activity fits?",
+    "options": [
+      "Test its platform without its permission",
+      "Ask for its list of customer references",
+      "Review its SOC 2 Type II or ISO 27001 report",
+      "Rely on its marketing security page"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Assess applicable assurance evidence and its scope rather than infer control effectiveness from a marketing claim. Unauthorized testing of a provider is not acceptable."
+  },
+  {
+    "id": "SSCP-SYSTEMS-028",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A business may leave its cloud service next year and must keep its records usable. Which contract task addresses this?",
+    "options": [
+      "Agree a longer initial contract term",
+      "Agree a service level credit schedule",
+      "Agree a single sign-on integration",
+      "Agree data export and deletion terms"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Define exit, data export, retention and disposal requirements before dependence makes migration difficult."
+  },
+  {
+    "id": "SSCP-SYSTEMS-029",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "VMs run under a hypervisor installed directly on hardware, with no host operating system beneath. Which architecture is this?",
+    "options": [
+      "Type 1 (bare-metal) hypervisor",
+      "Type 2 (hosted) hypervisor",
+      "Container runtime",
+      "Hardware emulator"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A type 1 hypervisor runs directly on the hardware."
+  },
+  {
+    "id": "SSCP-SYSTEMS-030",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A desktop virtualization app runs on top of a general-purpose host operating system. Which architecture is this?",
+    "options": [
+      "Hardware emulator",
+      "Type 2 hypervisor",
+      "Type 1 hypervisor",
+      "Container on the host kernel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A type 2 hypervisor is hosted by an operating system."
+  },
+  {
+    "id": "SSCP-SYSTEMS-031",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Isolated application environments share the host kernel instead of running separate guest kernels. Which architecture is this?",
+    "options": [
+      "Type 2 hypervisor guests",
+      "Hardware partitions",
+      "OS-level containers",
+      "Type 1 hypervisor guests"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Containers share the host kernel, making host isolation and hardening important. Hypervisor guests each run their own kernel."
+  },
+  {
+    "id": "SSCP-SYSTEMS-032",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An administrator saves a VM's state at a point in time for short-term rollback. What is created?",
+    "options": [
+      "Golden image template",
+      "Live migration",
+      "VM export to OVF",
+      "VM snapshot"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A snapshot records a point-in-time state. It should not automatically be treated as an independent protected backup."
+  },
+  {
+    "id": "SSCP-SYSTEMS-033",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "One admin console can change every VM in a cluster. Which security focus addresses its concentrated privilege?",
+    "options": [
+      "Hardening the management plane",
+      "Patching the guest operating systems",
+      "Encrypting each virtual disk",
+      "Adding more hosts to the cluster"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Protect the management plane with restricted access, strong authentication, monitoring and approved changes. Guest patching does not limit the console."
+  },
+  {
+    "id": "SSCP-SYSTEMS-034",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A sensitive guest has unneeded shared folders and device passthrough to its host. Which hardening change fits?",
+    "options": [
+      "Migrate the guest to another host",
+      "Disable the unneeded integration features",
+      "Encrypt the shared folders",
+      "Snapshot the guest before any change"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Remove unnecessary host integration to reduce exposure while preserving required functionality. Encryption leaves the paths open."
+  },
+  {
+    "id": "SSCP-SYSTEMS-035",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A team wants to deploy a virtual appliance from an unverified mirror. Which check is needed first?",
+    "options": [
+      "Import it into an isolated network first",
+      "Check the mirror site's TLS certificate",
+      "Verify it against the vendor's published hash",
+      "Scan it with antivirus before import"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Validate provenance and integrity through the authorized source. A valid TLS certificate only proves the mirror's name, not that the file is genuine."
+  },
+  {
+    "id": "SSCP-SYSTEMS-036",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A cluster holds unused, unowned test guests with old credentials. Which lifecycle action reduces this exposure?",
+    "options": [
+      "Snapshot them for possible later use",
+      "Rotate their passwords and keep them",
+      "Move them to a separate test cluster",
+      "Decommission the unowned guests"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Identify ownership and retire abandoned guests through the approved process, including retained data handling."
+  },
+  {
+    "id": "SSCP-SYSTEMS-037",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An application mixes user-supplied values into database query text. Which change separates values from query structure?",
+    "options": [
+      "Prepared statements with bound parameters",
+      "Escaping quotes in the user input",
+      "Client-side input validation",
+      "Stored procedures built with dynamic SQL"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Parameterized queries keep supplied values distinct from the command structure. Escaping and client-side checks can be bypassed."
+  },
+  {
+    "id": "SSCP-SYSTEMS-038",
+    "section": "sscp",
+    "test": 0,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A web page shows untrusted text in HTML. Which protection makes it render as data, not markup?",
+    "options": [
+      "Serving the page over HTTPS",
+      "Context-aware output encoding",
+      "Parameterized database queries",
+      "Server-side input length limits"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Encoding untrusted content for its HTML context prevents it being interpreted as executable markup. Length limits and HTTPS do not stop cross-site scripting."
+  },
+  {
+    "id": "SSCP-SYSTEMS-039",
+    "section": "sscp",
+    "test": 1,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A signed-in user edits a record ID and gets another customer's private record. Which server check is missing?",
+    "options": [
+      "Encrypted record identifiers",
+      "Rate limiting of record requests",
+      "Object-level authorization check",
+      "Stronger session tokens"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The service must authorize access to the requested object for the current user, not merely verify that someone is signed in. Hiding identifiers does not replace the check."
+  },
+  {
+    "id": "SSCP-SYSTEMS-040",
+    "section": "sscp",
+    "test": 2,
+    "module": 1,
+    "domain": "sscpSystems",
+    "skill": "systems",
+    "difficulty": 2,
+    "format": "single",
+    "stem": "An application imports an outdated library with a known flaw. Which lifecycle activity addresses this?",
+    "options": [
+      "Pinning the library to its current version",
+      "Adding a web application firewall rule",
+      "Obfuscating the application code",
+      "Dependency scanning and upgrading the component"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Track and evaluate dependencies, then update or otherwise mitigate the affected component. Pinning keeps the flawed version."
+  }
+]

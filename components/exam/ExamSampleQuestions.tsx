@@ -1,0 +1,421 @@
+import { getExamQuestions } from "@/lib/examData";
+import { examBaseLanguage, getExamById, localizeExam, type ExamId } from "@/lib/exams";
+import { examLandingLocale } from "@/lib/examSeo";
+import type { Language } from "@/i18n";
+import { getCatalogEntry } from "@/lib/testCatalog";
+import { getSignIdForQuestion } from "@/lib/signImages";
+import { hasPositionDependentAnswers } from "@/lib/shuffleOptions";
+import type { Question } from "@/types";
+import { SITE_URL } from "@/lib/siteUrl";
+
+const siteUrl = SITE_URL;
+
+const LETTERS = ["A", "B", "C", "D"] as const;
+
+/**
+ * A few real questions from the bank, one per topic, with the answer and the
+ * explanation in plain text. Searches like "LTO exam questions and answers"
+ * and assistants asked for example questions both want this text on the page,
+ * not behind a tap. Picks the last question of each category in ID order, so
+ * the sample is stable between builds; questions drawn as a sign image are
+ * skipped (the stem alone would read "What does this sign mean?"), and so are
+ * "A and B" / "all of the above" items, whose options cannot move. Banks often
+ * store every key at one letter, so each sample's options are rotated (order
+ * kept) to spread the keys over A to D.
+ *
+ * Server component: the page must import its bank module ("@/lib/banks/<id>")
+ * first, which keeps the bank out of every other page.
+ */
+export function pickSampleQuestions(bank: Question[], count: number): Question[] {
+  const byCategory = new Map<string, Question[]>();
+  for (const q of [...bank].sort((a, b) => a.questionId.localeCompare(b.questionId))) {
+    if (getSignIdForQuestion(q.questionId) || hasPositionDependentAnswers(q)) continue;
+    const list = byCategory.get(q.category) ?? [];
+    list.push(q);
+    byCategory.set(q.category, list);
+  }
+  return [...byCategory.values()]
+    .map((list) => list[list.length - 1])
+    .slice(0, count)
+    .map((q, n) => rotateKeyTo(q, KEY_SPREAD[n % KEY_SPREAD.length]));
+}
+
+const KEY_SPREAD = [1, 3, 0, 2, 2, 0, 3, 1];
+
+/** The same options in the same cyclic order, turned so the key sits at `target`. */
+function rotateKeyTo(q: Question, target: number): Question {
+  const opts = [q.optionA, q.optionB, q.optionC, q.optionD];
+  const key = Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));
+  const r = (key - target + 4) % 4;
+  const turned = opts.map((_, i) => opts[(i + r) % 4]);
+  return {
+    ...q,
+    optionA: turned[0],
+    optionB: turned[1],
+    optionC: turned[2],
+    optionD: turned[3],
+    correctAnswer: LETTERS[target],
+    correctIndex: target,
+  };
+}
+
+// Headings in each language a landing is written in; English otherwise.
+export const SAMPLE_COPY: Partial<Record<Language, { title: (name: string) => string; sub: (n: number, total: string) => string; answer: string; quiz: (name: string) => string }>> = {
+  en: {
+    title: (name) => `${name} sample questions and answers`,
+    sub: (n, total) => `${n} of the ${total} practice questions, one from each topic, with the answer explained.`,
+    answer: "Answer",
+    quiz: (name) => `${name} sample questions`,
+  },
+  es: {
+    title: (name) => `Preguntas de ejemplo del ${name} con respuestas`,
+    sub: (n, total) => `${n} de las ${total} preguntas de práctica, una de cada tema, con la respuesta explicada.`,
+    answer: "Respuesta",
+    quiz: (name) => `Preguntas de ejemplo: ${name}`,
+  },
+  de: {
+    title: (name) => `${name}: Beispielfragen mit Antworten`,
+    sub: (n, total) => `${n} der ${total} Übungsfragen, eine aus jedem Thema, mit erklärter Antwort.`,
+    answer: "Antwort",
+    quiz: (name) => `${name}: Beispielfragen`,
+  },
+  fr: {
+    title: (name) => `${name}\u00a0: exemples de questions et réponses`,
+    sub: (n, total) => `${n} des ${total} questions d'entraînement, une par thème, avec la réponse expliquée.`,
+    answer: "Réponse",
+    quiz: (name) => `${name}\u00a0: exemples de questions`,
+  },
+  it: {
+    title: (name) => `${name}: domande di esempio con risposte`,
+    sub: (n, total) => `${n} delle ${total} domande di esercitazione, una per argomento, con la risposta spiegata.`,
+    answer: "Risposta",
+    quiz: (name) => `${name}: domande di esempio`,
+  },
+  pl: {
+    title: (name) => `${name}: przykładowe pytania z odpowiedziami`,
+    sub: (n, total) => `${n} z ${total} pytań treningowych, po jednym z każdego tematu, z wyjaśnioną odpowiedzią.`,
+    answer: "Odpowiedź",
+    quiz: (name) => `${name}: przykładowe pytania`,
+  },
+  nl: {
+    title: (name) => `${name}: voorbeeldvragen met antwoorden`,
+    sub: (n, total) => `${n} van de ${total} oefenvragen, één per onderwerp, met uitleg bij het antwoord.`,
+    answer: "Antwoord",
+    quiz: (name) => `${name}: voorbeeldvragen`,
+  },
+  pt: {
+    title: (name) => `${name}: perguntas de exemplo com respostas`,
+    sub: (n, total) => `${n} das ${total} perguntas de treino, uma de cada tema, com a resposta explicada.`,
+    answer: "Resposta",
+    quiz: (name) => `${name}: perguntas de exemplo`,
+  },
+  sv: {
+    title: (name) => `${name}: exempelfrågor med svar`,
+    sub: (n, total) => `${n} av de ${total} övningsfrågorna, en från varje ämne, med förklarat svar.`,
+    answer: "Svar",
+    quiz: (name) => `${name}: exempelfrågor`,
+  },
+  nb: {
+    title: (name) => `${name}: eksempeloppgaver med svar`,
+    sub: (n, total) => `${n} av ${total} øvingsoppgaver med forklaring.`,
+    answer: "Svar",
+    quiz: (name) => `${name}: eksempeloppgaver`,
+  },
+  da: {
+    title: (name) => `${name}: eksempler på spørgsmål med svar`,
+    sub: (n, total) => `${n} af de ${total} øvelsesspørgsmål, ét fra hvert emne, med svaret forklaret.`,
+    answer: "Svar",
+    quiz: (name) => `${name}: eksempler på spørgsmål`,
+  },
+  fi: {
+    title: (name) => `${name}: esimerkkikysymykset vastauksineen`,
+    sub: (n, total) => `${n}/${total} harjoituskysymyksestä, yksi kustakin aiheesta, vastaus selitettynä.`,
+    answer: "Vastaus",
+    quiz: (name) => `${name}: esimerkkikysymykset`,
+  },
+  hu: {
+    title: (name) => `${name}: mintakérdések válaszokkal`,
+    sub: (n, total) => `${n} a(z) ${total} gyakorlókérdésből, minden témából egy, elmagyarázott válasszal.`,
+    answer: "Válasz",
+    quiz: (name) => `${name}: mintakérdések`,
+  },
+  ro: {
+    title: (name) => `${name}: exemple de întrebări cu răspunsuri`,
+    sub: (n, total) => `${n} din cele ${Number(total.replace(/\D/g, "")) % 100 >= 20 || (Number(total.replace(/\D/g, "")) % 100 === 0 && total !== "0") ? `${total} de` : total} întrebări de exersare, câte una din fiecare temă, cu răspunsul explicat.`,
+    answer: "Răspuns",
+    quiz: (name) => `${name}: exemple de întrebări`,
+  },
+  el: {
+    title: (name) => `${name}: δείγμα ερωτήσεων με απαντήσεις`,
+    sub: (n, total) => `${n} από τις ${total} ερωτήσεις εξάσκησης, μία από κάθε θέμα, με εξήγηση της απάντησης.`,
+    answer: "Απάντηση",
+    quiz: (name) => `${name}: δείγμα ερωτήσεων`,
+  },
+};
+
+/**
+ * `lang` picks the bank (a translated one when registered, else the base
+ * bank) and the headings; it defaults to the exam's base language, so a
+ * native exam's landing shows its own questions with no prop.
+ */
+export function ExamSampleQuestions({
+  examId,
+  count = 6,
+  lang,
+  page,
+}: {
+  examId: ExamId;
+  count?: number;
+  lang?: Language;
+  /** A page that is not the exam's catalog landing (a state version): its own name, question total and URL path. */
+  page?: { shortName: string; name: string; questions: number; path: string };
+}) {
+  const exam = getExamById(examId);
+  const entry = getCatalogEntry(examId);
+  const test = page
+    ? { shortName: page.shortName, name: page.name, questions: page.questions, href: page.path }
+    : entry;
+  if (!exam || !test) return null;
+  const language = lang ?? examBaseLanguage(exam);
+  const sample = pickSampleQuestions(getExamQuestions(examId, language), count);
+  if (sample.length === 0) return null;
+  const copy = SAMPLE_COPY[language] ?? SAMPLE_COPY.en!;
+  // English pages keep the catalog's English name; other languages use the exam's own.
+  const shortName = language === "en" ? test.shortName : localizeExam(exam, language).shortName;
+  const locale = examLandingLocale(examId, language);
+  const total = test.questions.toLocaleString(locale);
+  const landing = page ? page.path : language === examBaseLanguage(exam) ? exam.landingPath ?? test.href : exam.translations?.[language]?.landingPath ?? test.href;
+
+  const options = (q: Question) => [q.optionA, q.optionB, q.optionC, q.optionD];
+  const key = (q: Question) => Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));
+  const url = `${siteUrl}${landing}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Quiz",
+    "@id": `${url}#sample-questions`,
+    name: copy.quiz(shortName),
+    about: language === "en" ? test.name : localizeExam(exam, language).name,
+    inLanguage: locale,
+    educationalLevel: "beginner",
+    isAccessibleForFree: true,
+    isPartOf: { "@id": `${url}#webpage` },
+    hasPart: sample.map((q) => {
+      const opts = options(q);
+      return {
+        "@type": "Question",
+        eduQuestionType: "Multiple choice",
+        text: q.question,
+        acceptedAnswer: { "@type": "Answer", text: opts[key(q)] },
+        suggestedAnswer: opts.filter((_, i) => i !== key(q)).map((text) => ({ "@type": "Answer", text })),
+        comment: { "@type": "Comment", text: q.explanation },
+      };
+    }),
+  };
+
+  return (
+    <section aria-labelledby="sample-questions" className="max-w-3xl mx-auto px-6 py-16 md:py-24">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <h2 id="sample-questions" className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 text-center mb-4">
+        {copy.title(shortName)}
+      </h2>
+      <p className="text-gray-600 dark:text-gray-300 text-center mb-10">
+        {copy.sub(sample.length, total)}
+      </p>
+      <ol className="space-y-6">
+        {sample.map((q, n) => (
+          <li key={q.questionId} className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-4">
+              {n + 1}. {q.question}
+            </h3>
+            <ul className="space-y-2 mb-4">
+              {options(q).map((opt, i) => (
+                <li
+                  key={i}
+                  className={
+                    i === key(q)
+                      ? "rounded-lg border border-green-300 dark:border-green-800 bg-green-50 dark:bg-green-950 px-3 py-2 text-green-900 dark:text-green-100"
+                      : "rounded-lg border border-gray-200 dark:border-gray-800 px-3 py-2 text-gray-700 dark:text-gray-200"
+                  }
+                >
+                  <span className="font-semibold mr-2">{LETTERS[i]}.</span>
+                  {opt}
+                </li>
+              ))}
+            </ul>
+            <p className="text-gray-700 dark:text-gray-200">
+              <strong className="text-gray-900 dark:text-gray-50">{copy.answer}: {LETTERS[key(q)]}.</strong>{" "}
+              {q.explanation}
+            </p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+/**
+ * The same block for a DMV state page: six of that state's own questions
+ * (state law, one per topic) from data/questions.json. English only; the
+ * page passes the state's rows so this file never imports the DMV bank.
+ * With `missed` (lib/server/stateMostMissed.ts), it shows the state questions
+ * real test-takers miss most instead, each with its miss rate: data only
+ * Tigertest has, which makes each state page its own.
+ */
+export function DmvSampleQuestions({
+  questions,
+  stateName,
+  path,
+  missed,
+}: {
+  questions: Question[];
+  stateName: string;
+  path: string;
+  missed?: { questionId: string; errorRate: number; total: number }[];
+}) {
+  const byId = new Map(questions.map((q) => [q.questionId, q]));
+  const missedRows = (missed ?? []).filter((m) => {
+    const q = byId.get(m.questionId);
+    return q && !getSignIdForQuestion(q.questionId) && !hasPositionDependentAnswers(q);
+  });
+  const useMissed = missedRows.length >= 3;
+  const rate = new Map(missedRows.map((m) => [m.questionId, m]));
+  const sample = useMissed ? spreadSampleKeys(missedRows.map((m) => byId.get(m.questionId)!)) : pickSampleQuestions(questions, 6);
+  if (sample.length === 0) return null;
+  const options = (q: Question) => [q.optionA, q.optionB, q.optionC, q.optionD];
+  const key = (q: Question) => Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));
+  const url = `${siteUrl}${path}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Quiz",
+    "@id": `${url}#sample-questions`,
+    name: `${stateName} DMV permit test sample questions`,
+    about: `${stateName} DMV written knowledge test`,
+    inLanguage: "en-US",
+    educationalLevel: "beginner",
+    isAccessibleForFree: true,
+    hasPart: sample.map((q) => {
+      const opts = options(q);
+      return {
+        "@type": "Question",
+        eduQuestionType: "Multiple choice",
+        text: q.question,
+        acceptedAnswer: { "@type": "Answer", text: opts[key(q)] },
+        suggestedAnswer: opts.filter((_, i) => i !== key(q)).map((text) => ({ "@type": "Answer", text })),
+        comment: { "@type": "Comment", text: q.explanation },
+      };
+    }),
+  };
+  return (
+    <section aria-labelledby="sample-questions" className="mb-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <h2 id="sample-questions" className="text-3xl font-bold text-gray-900 dark:text-gray-50 text-center mb-3">
+        {useMissed ? `The ${stateName} permit test questions people miss most` : `${stateName} permit test questions and answers`}
+      </h2>
+      <p className="text-gray-600 dark:text-gray-300 text-center mb-8">
+        {useMissed ? (
+          <>
+            The {sample.length} questions on {stateName}&apos;s own laws that Tigertest users get wrong most often, with the
+            answer explained.
+          </>
+        ) : (
+          <>{sample.length} of the questions on {stateName}&apos;s own laws, with the answer explained.</>
+        )}
+      </p>
+      <ol className="space-y-5">
+        {sample.map((q, n) => (
+          <li key={q.questionId} className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+            {rate.get(q.questionId) && (
+              <p className="mb-2 text-sm font-semibold text-brand-dark">
+                {rate.get(q.questionId)!.errorRate}% of people missed this ({rate.get(q.questionId)!.total.toLocaleString("en-US")} answers)
+              </p>
+            )}
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-4">
+              {n + 1}. {q.question}
+            </h3>
+            <ul className="space-y-2 mb-4">
+              {options(q).map((opt, i) => (
+                <li
+                  key={i}
+                  className={
+                    i === key(q)
+                      ? "rounded-lg border border-green-300 dark:border-green-800 bg-green-50 dark:bg-green-950 px-3 py-2 text-green-900 dark:text-green-100"
+                      : "rounded-lg border border-gray-200 dark:border-gray-800 px-3 py-2 text-gray-700 dark:text-gray-200"
+                  }
+                >
+                  <span className="font-semibold mr-2">{LETTERS[i]}.</span>
+                  {opt}
+                </li>
+              ))}
+            </ul>
+            <p className="text-gray-700 dark:text-gray-200">
+              <strong className="text-gray-900 dark:text-gray-50">Answer: {LETTERS[key(q)]}.</strong> {q.explanation}
+            </p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+/** Keys spread over A to D (options turned, order kept), for any list shown in full. */
+export function spreadSampleKeys(list: Question[]): Question[] {
+  return list.map((q, n) => (hasPositionDependentAnswers(q) ? q : rotateKeyTo(q, KEY_SPREAD[n % KEY_SPREAD.length])));
+}
+
+/** Question cards with the answer marked and explained; `note` adds a line per question (a miss rate). */
+export function SampleQuestionCards({ sample, note }: { sample: Question[]; note?: (q: Question) => string | undefined }) {
+  const options = (q: Question) => [q.optionA, q.optionB, q.optionC, q.optionD];
+  const key = (q: Question) => Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));
+  return (
+    <ol className="space-y-6">
+      {sample.map((q, n) => (
+        <li key={q.questionId} className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+          {note?.(q) && <p className="mb-2 text-sm font-semibold text-brand-dark">{note(q)}</p>}
+          <h2 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-4">
+            {n + 1}. {q.question}
+          </h2>
+          <ul className="space-y-2 mb-4">
+            {options(q).map((opt, i) => (
+              <li
+                key={i}
+                className={
+                  i === key(q)
+                    ? "rounded-lg border border-green-300 dark:border-green-800 bg-green-50 dark:bg-green-950 px-3 py-2 text-green-900 dark:text-green-100"
+                    : "rounded-lg border border-gray-200 dark:border-gray-800 px-3 py-2 text-gray-700 dark:text-gray-200"
+                }
+              >
+                <span className="font-semibold mr-2">{LETTERS[i]}.</span>
+                {opt}
+              </li>
+            ))}
+          </ul>
+          <p className="text-gray-700 dark:text-gray-200">
+            <strong className="text-gray-900 dark:text-gray-50">Answer: {LETTERS[key(q)]}.</strong> {q.explanation}
+          </p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** A Quiz node for any list of questions shown with answers. */
+export function quizJsonLd(url: string, name: string, about: string, sample: Question[]) {
+  const options = (q: Question) => [q.optionA, q.optionB, q.optionC, q.optionD];
+  const key = (q: Question) => Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));
+  return {
+    "@type": "Quiz",
+    "@id": `${url}#questions`,
+    name,
+    about,
+    inLanguage: "en-US",
+    isAccessibleForFree: true,
+    hasPart: sample.map((q) => ({
+      "@type": "Question",
+      eduQuestionType: "Multiple choice",
+      text: q.question,
+      acceptedAnswer: { "@type": "Answer", text: options(q)[key(q)] },
+      suggestedAnswer: options(q).filter((_, i) => i !== key(q)).map((text) => ({ "@type": "Answer", text })),
+      comment: { "@type": "Comment", text: q.explanation },
+    })),
+  };
+}

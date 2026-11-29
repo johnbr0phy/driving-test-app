@@ -1,0 +1,97 @@
+{
+  "id": "nccptcpt",
+  "engine": "v2",
+  "idBase": null,
+  "idBaseReason": "v2 uses string question IDs, no v1 numeric block allocated",
+  "prefix": "NCCPT",
+  "section": "cpt",
+  "slug": "/nccpt-cpt",
+  "landingPath": "/nccpt-cpt-practice-test",
+  "owner": "National Council for Certified Personal Trainers",
+  "outline": "Current standalone outline and August 2026 manual Appendix 2 (2025 JTA)",
+  "real": {
+    "items": 140,
+    "scored": 125,
+    "pretest": 15,
+    "minutes": 120,
+    "scoring": "Scaled; current owner documents do not publish numeric cutoff or raw conversion"
+  },
+  "practice": {
+    "tests": 2,
+    "itemsPerTest": 100,
+    "bankSize": 200,
+    "minutesPerTest": 86,
+    "score": "Percent correct; no official scaled-score conversion",
+    "goal": 80,
+    "goalMeaning": "Editorial study target, not official passing rule",
+    "heldOut": [
+      2
+    ],
+    "steps": 8,
+    "drills": 6
+  },
+  "premium": {
+    "currency": "USD",
+    "amount": 9.99,
+    "tiger": "nasm",
+    "lockedDrills": [
+      "program",
+      "technique",
+      "professional"
+    ],
+    "lockedTests": [
+      2
+    ]
+  },
+  "categories": [
+    {
+      "key": "cptScience",
+      "label": "Applied Science",
+      "segment": "SCI",
+      "perTest": 25,
+      "pool": 50
+    },
+    {
+      "key": "cptNutrition",
+      "label": "Nutrition",
+      "segment": "NUT",
+      "perTest": 8,
+      "pool": 16
+    },
+    {
+      "key": "cptIntake",
+      "label": "Intake and Ongoing Evaluation",
+      "segment": "INT",
+      "perTest": 12,
+      "pool": 24
+    },
+    {
+      "key": "cptProgram",
+      "label": "Program Design and Implementation",
+      "segment": "PRG",
+      "perTest": 25,
+      "pool": 50
+    },
+    {
+      "key": "cptTechnique",
+      "label": "Exercise Technique and Instruction",
+      "segment": "TEC",
+      "perTest": 25,
+      "pool": 50
+    },
+    {
+      "key": "cptProfessional",
+      "label": "Professional Practice and Responsibility",
+      "segment": "PRO",
+      "perTest": 5,
+      "pool": 10
+    }
+  ],
+  "differences": [
+    "100-question representative blocks versus 125 scored plus15 pretest real items",
+    "86-minute practice clock approximates real120/140 pace; no pretest items",
+    "Study percentage and80% target do not predict scaled exam pass",
+    "Not ISSA open-note unproctored course final",
+    "No proprietary exam questions, diagnostic tests, or claims of exhaustive coverage"
+  ]
+}

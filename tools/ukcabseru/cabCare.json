@@ -1,0 +1,377 @@
+[
+  {
+    "domain": "cabCare",
+    "test": 1,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "Up to what age is a passenger a child for safeguarding purposes?",
+    "options": [
+      "Until their 16th birthday",
+      "Until their 17th birthday",
+      "Until their 18th birthday",
+      "Until their 21st birthday"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Safeguarding children covers anyone under 18, including a 17-year-old who travels independently.",
+    "sourceRef": "Handbook p. 19, Who is a child or an adult at risk?"
+  },
+  {
+    "domain": "cabCare",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which licensing outcome does TfL specify after a driver behaves sexually inappropriately towards a passenger?",
+    "options": [
+      "Temporary suspension from driving taxis",
+      "Loss of the taxi driver's licence",
+      "Formal warning on the driver's licensing record",
+      "Shorter term for the driver's taxi licence"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "If TfL finds that a driver has behaved in this way towards a passenger, the driver will lose their taxi driver's licence.",
+    "sourceRef": "Handbook p. 31, Unacceptable sexual behaviour"
+  },
+  {
+    "domain": "cabCare",
+    "test": 1,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A driver publicly bullies another cabbie online. What can TfL review in response?",
+    "options": [
+      "Fitness to hold a taxi driver's licence",
+      "The class of the vehicle's MOT test",
+      "Entitlement to the driver's DVLA licence",
+      "The classification of the driver's insurance"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A driver's online conduct can affect their fitness to be licensed. The guidance includes bullying of other licensed drivers.",
+    "sourceRef": "Handbook p. 31, Social media"
+  },
+  {
+    "domain": "cabCare",
+    "test": 1,
+    "difficulty": 3,
+    "format": "single",
+    "passage": "A radio circuit arranged a journey. Afterwards, the driver reports a concern about the treatment of a young passenger to the police. The driver hired the cab from a separate business.",
+    "stem": "Who else should receive the driver's safeguarding report?",
+    "options": [
+      "The company renting out the vehicle",
+      "The taxi licensing team that issued the badge",
+      "The school nearest the collection point",
+      "The company that accepted the booking"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "For an app or radio-circuit booking, a safeguarding report to the police should also go to the business that accepted that booking.",
+    "sourceRef": "Handbook p. 20, How you can help"
+  },
+  {
+    "domain": "cabCare",
+    "test": 1,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two ways might TfL invite a driver to respond to a passenger complaint?",
+    "options": [
+      "Give comments in writing",
+      "Meet the complainant in mediation",
+      "Attend a fact-finding interview",
+      "Appear before the local council"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "TfL may seek a written response or invite the driver to an interview to establish the facts. Its approach depends on the seriousness of the complaint.",
+    "sourceRef": "Handbook p. 30, Complaints"
+  },
+  {
+    "domain": "cabCare",
+    "test": 1,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "To report a safeguarding concern to the police when there is no emergency, call [[1]].",
+    "blanks": [
+      [
+        "111",
+        "101",
+        "999",
+        "119"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Use 101 for a non-emergency police report. In an emergency call 999.",
+    "sourceRef": "Handbook p. 20, How you can help"
+  },
+  {
+    "domain": "cabCare",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "When carrying an unaccompanied child, whose name should the driver establish?",
+    "options": [
+      "The person who owns the payment card",
+      "The headteacher at the child's school",
+      "The adult meeting the child on arrival",
+      "The controller who assigned the fare"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Knowing the name of the adult who will meet the child is part of the safeguarding guidance for an unaccompanied journey.",
+    "sourceRef": "Handbook p. 19, Carrying unaccompanied children in your taxi"
+  },
+  {
+    "domain": "cabCare",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "A safeguarding referral mentions county lines. What kind of exploitation does this describe?",
+    "options": [
+      "Using young people for forced begging",
+      "Using young people for financial fraud",
+      "Using young people for unpaid labour",
+      "Using young people to sell drugs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "County lines is a form of criminal exploitation involving children and young adults in the drugs trade. A taxi driver with a safeguarding concern should report it to the police.",
+    "sourceRef": "Handbook p. 19, County lines"
+  },
+  {
+    "domain": "cabCare",
+    "test": 2,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "You could avoid congestion by taking a longer route. When should the passenger hear your reasons?",
+    "options": [
+      "Before you leave the direct route",
+      "As you rejoin the direct route",
+      "When you explain the final fare",
+      "Once the extra mileage is known"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Discuss the longer route before taking it. The passenger may prefer to remain in traffic on the direct route.",
+    "sourceRef": "Handbook p. 30, Helping your passengers"
+  },
+  {
+    "domain": "cabCare",
+    "test": 2,
+    "difficulty": 3,
+    "format": "single",
+    "passage": "A visitor asks to go from the station to a hotel and gives no route preference. Mill Lane runs straight between the two, taking 15 minutes. Fern Road is a quieter detour. Grove Road loops west and saves two minutes. Bridge Lane goes round the park and has fewer junctions. Traffic is flowing normally.",
+    "stem": "Which route should the driver normally take under TfL's customer service guidance?",
+    "options": [
+      "Fern Road",
+      "Mill Lane",
+      "Grove Road",
+      "Bridge Lane"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A passenger can expect the most direct route, which is Mill Lane. A quicker detour is a different choice to discuss with the passenger.",
+    "sourceRef": "Handbook p. 30, Helping your passengers"
+  },
+  {
+    "domain": "cabCare",
+    "test": 2,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two alternatives does TfL list for reporting concerns about a child if approaching the police feels inappropriate?",
+    "options": [
+      "Victim Support",
+      "Childline",
+      "Crimestoppers",
+      "NSPCC"
+    ],
+    "select": 2,
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "TfL names Crimestoppers and the NSPCC as options for concerns about children. A passenger in immediate danger needs emergency help.",
+    "sourceRef": "Handbook p. 20, How you can help"
+  },
+  {
+    "domain": "cabCare",
+    "test": 2,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "An untrained driver has called 999 for a seriously ill passenger. The driver can give first aid under instructions from [[1]].",
+    "blanks": [
+      [
+        "a radio dispatcher",
+        "the passenger who made the booking",
+        "the vehicle owner",
+        "an emergency call handler"
+      ]
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Follow the emergency services' instructions. TfL also recognises instructions from a medical professional or appropriate first aid or medical training.",
+    "sourceRef": "Handbook p. 30, Entering the back of your taxi"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which circumstance places an adult within TfL's safeguarding definition of an adult at risk?",
+    "options": [
+      "Being new to the area and needing directions",
+      "Needing extra care and support",
+      "Depending on taxis for the commute",
+      "Being retired and travelling alone"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The definition turns on a need for additional care and support. Age, occupation or travelling without a companion alone does not establish that need.",
+    "sourceRef": "Handbook p. 19, Who is a child or an adult at risk?"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "When should you ask a regular passenger whether they have a preferred route?",
+    "options": [
+      "At the end of the journey",
+      "After entering the first major road",
+      "At the beginning of the journey",
+      "When the meter switches tariff"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Ask at the outset. A passenger who makes the journey regularly may already have a particular route in mind.",
+    "sourceRef": "Handbook p. 30, Helping your passengers"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which details about people involved does TfL suggest including in a note about a safeguarding concern?",
+    "options": [
+      "Names, addresses and physical descriptions",
+      "Names, phone numbers and dates of birth",
+      "Addresses, phone numbers and relationships",
+      "Physical descriptions, dates of birth and relationships"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The handbook suggests noting names, addresses and what the people involved looked like. The time, date and an account of what happened also help the police.",
+    "sourceRef": "Handbook p. 20, How you can help"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 1,
+    "format": "single",
+    "stem": "Which organisation handles passenger complaints using the contact details displayed inside London taxis?",
+    "options": [
+      "London TravelWatch",
+      "Transport for London",
+      "Greater London Authority",
+      "London Councils"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The sign inside the taxi gives passengers the contact details for TfL, which has a team that deals with complaints about taxis and drivers.",
+    "sourceRef": "Handbook p. 30, Complaints"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 2,
+    "format": "single",
+    "stem": "Which organisation accredits TfL for work involving men and boys in preventing violence against women?",
+    "options": [
+      "Victim Support",
+      "Transport Focus",
+      "Crimestoppers",
+      "White Ribbon"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "White Ribbon works to prevent men's violence against women and girls. TfL is a White Ribbon accredited organisation.",
+    "sourceRef": "Handbook p. 31, Ending violence against women and girls"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 3,
+    "format": "single",
+    "passage": "An adult tells a driver they have been forced to work without pay. They are now safe and have spoken to the police. They would like the number of a service specialising in this kind of exploitation.",
+    "stem": "Which number from the handbook is the specialist helpline for this concern?",
+    "options": [
+      "0800 555 111",
+      "0808 800 5000",
+      "08000 121 700",
+      "0800 1111"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The Modern Slavery and Exploitation Helpline is on 08000 121 700. TfL lists it separately from Crimestoppers and the NSPCC.",
+    "sourceRef": "Handbook p. 20, How you can help"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 2,
+    "format": "multi",
+    "stem": "Which two tasks does TfL give as examples of reasonable passenger assistance?",
+    "options": [
+      "Helping a passenger board",
+      "Checking a passenger in at a terminal",
+      "Escorting a passenger to a platform",
+      "Unloading a passenger's suitcase"
+    ],
+    "select": 2,
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "TfL gives help boarding or leaving and help loading or unloading luggage as examples. Its guidance recognises a certified medical condition that prevents a driver from providing this assistance.",
+    "sourceRef": "Handbook p. 30, Helping your passengers"
+  },
+  {
+    "domain": "cabCare",
+    "test": 0,
+    "difficulty": 2,
+    "format": "cloze",
+    "stem": "A lane runs towards town each morning and away from town each evening. This is [[1]].",
+    "blanks": [
+      [
+        "a one-way loop",
+        "a tidal-flow system",
+        "a contraflow diversion",
+        "an access-only zone"
+      ]
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Tidal flow changes the direction of traffic at different times. Drivers should know when local restrictions change when planning a passenger's route.",
+    "sourceRef": "Handbook p. 30, Helping your passengers"
+  }
+]

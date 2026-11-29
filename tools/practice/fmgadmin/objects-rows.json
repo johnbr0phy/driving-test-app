@@ -1,0 +1,622 @@
+[
+  {
+    "sourceId": "FMGA-OBJ-001",
+    "domain": "fmgObjects",
+    "skill": "unmatchedObjectMapping",
+    "format": "single",
+    "stem": "Which configuration does an object supply when a device matches none of its dynamic mapping rules?",
+    "options": [
+      "Object default configuration",
+      "First listed device mapping",
+      "Last installed device value",
+      "Nearest matching platform value"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Devices or platforms that do not match a dynamic mapping receive the default configuration set for the object. An unrelated device mapping is not selected as a fallback.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/267078/per-device-and-per-platform-dynamic-mapping",
+      "title": "FortiManager 7.6.1 Administration Guide: Per-device and per-platform dynamic mapping",
+      "locator": "Third paragraph",
+      "fact": "Devices or platforms which do not match dynamic mapping receive the default configuration set for the object."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-002",
+    "domain": "fmgObjects",
+    "skill": "normalizedMetadataSyntax",
+    "format": "single",
+    "stem": "Which syntax inserts the metadata variable uplink into a normalized interface's Mapped Interface Name field?",
+    "options": [
+      "\\${uplink}",
+      "\\$(uplink)",
+      "{uplink}",
+      "%uplink%"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The normalized-interface mapping field accepts metadata variables entered manually as \\$(variable_name). The guide specifically states that this field lacks the variable selection window.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/164838/configuring-normalized-interface-per-platform-mapping-rules",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-platform mapping rules",
+      "locator": "To configure per-platform mapping rules, note on Mapped Interface Name",
+      "fact": "Mapped Interface Name supports metadata variables manually using $(variable_name); the selection window is not supported."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-003",
+    "domain": "fmgObjects",
+    "skill": "metadataLocalScope",
+    "format": "single",
+    "stem": "Where is a metadata variable available when created in an ordinary ADOM rather than Global Database?",
+    "options": [
+      "Every ADOM of the same version",
+      "Every ADOM on the appliance",
+      "The ADOM that contains it",
+      "The root ADOM and its devices"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Metadata variables created in an ordinary ADOM are available only in that ADOM. Matching versions do not make the variables shared.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/478643/adom-level-metadata-variables",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM-level metadata variables",
+      "locator": "Paragraph beginning You can configure",
+      "fact": "Metadata variables created in Policy & Objects > Advanced > Metadata Variables are only available in the ADOMs in which they were created."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-004",
+    "domain": "fmgObjects",
+    "skill": "metadataDeviceFallback",
+    "format": "single",
+    "stem": "A metadata variable has no mapping for the target device. Which value does FortiManager use?",
+    "options": [
+      "Most recent imported value",
+      "First configured device value",
+      "Empty string",
+      "Configured default value"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The metadata variable's Default Value is used whenever a per-device mapping is unavailable. FortiManager does not use another device's value as the fallback.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/478643/adom-level-metadata-variables",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM-level metadata variables",
+      "locator": "Create variable settings table, Default Value",
+      "fact": "Default Value is used whenever a per-device mapping is unavailable."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-005",
+    "domain": "fmgObjects",
+    "skill": "importInterfaceCoverage",
+    "format": "single",
+    "stem": "When importing a package, which FortiGate interfaces require mappings even if no imported policy references them?",
+    "options": [
+      "All enabled interfaces",
+      "Only physical interfaces",
+      "Only interfaces with addresses",
+      "All interfaces with link up"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The import wizard requires mappings for all enabled device interfaces. It also offers automatic mappings for unused interfaces, so policy use is not the deciding factor.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+      "locator": "Specify mapping types for enabled FortiGate interfaces",
+      "fact": "All enabled interfaces require a mapping; Add mapping for all unused device interfaces creates mappings for unused interfaces."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-006",
+    "domain": "fmgObjects",
+    "skill": "importConflictAuthority",
+    "format": "single",
+    "stem": "An import detects conflicting object values. Which sources can the administrator choose between to resolve them?",
+    "options": [
+      "Device database and revision history",
+      "FortiGate and FortiManager",
+      "Global Database and selected ADOM",
+      "Policy package and device group"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The import wizard lets the administrator select either the FortiGate value or the FortiManager value for an object conflict. It does not resolve the conflict by choosing a revision repository.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+      "locator": "Object conflicts and object page dependency paragraphs",
+      "fact": "For detected object conflicts, choose whether to use the value from FortiGate or FortiManager."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-007",
+    "domain": "fmgObjects",
+    "skill": "duplicateObjectCriterion",
+    "format": "single",
+    "stem": "Which pair of objects qualifies for merging through the Find Duplicate Objects tool in FortiManager?",
+    "options": [
+      "Same name and different definitions",
+      "Different names and overlapping ranges",
+      "Different names and identical definitions",
+      "Same group and different definitions"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Duplicate objects have identical definitions but different names. Overlapping address ranges do not by themselves meet that definition.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/261636/find-and-merge-duplicate-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Find and merge duplicate objects",
+      "locator": "Opening paragraph",
+      "fact": "Duplicate objects have the same definition but different names and can be merged into one object."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-008",
+    "domain": "fmgObjects",
+    "skill": "deployNormalizedMappingChanges",
+    "format": "single",
+    "stem": "Which operation applies revised normalized-interface platform rules to the affected managed FortiGate devices?",
+    "options": [
+      "Retrieve device configuration",
+      "Save an ADOM revision",
+      "Refresh device status",
+      "Reinstall affected packages"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Changing a normalized-interface mapping modifies the object and affected packages. Reinstall those packages to deliver the changes to their devices; retrieving configuration reads in the opposite direction.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/164838/configuring-normalized-interface-per-platform-mapping-rules",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-platform mapping rules",
+      "locator": "Opening two paragraphs",
+      "fact": "Changing mapping rules modifies the object and sets affected policy packages to Modified; reinstall affected packages to provide the changes to the device."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-009",
+    "domain": "fmgObjects",
+    "skill": "newInterfacePolicyMapping",
+    "format": "single",
+    "stem": "A new interface exists in the device database. What makes it available when creating policies?",
+    "options": [
+      "Create a per-device normalized mapping",
+      "Assign an interface alias on the device",
+      "Add it to the target's zone membership",
+      "Enable its administrative access"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Create a normalized interface with per-device mapping to make the new interface usable in policies. An alias, zone membership, or administrative access does not create that required mapping.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/80387/configuring-normalized-interface-per-device-mapping-rules",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-device mapping rules",
+      "locator": "Opening paragraph and creation steps",
+      "fact": "After creating an interface on FortiManager, create a dynamic interface with per-device mapping so it can be used in policies."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-010",
+    "domain": "fmgObjects",
+    "skill": "installValidationFailure",
+    "format": "single",
+    "stem": "During installation validation, one target has an invalid object. How does the wizard handle that device?",
+    "options": [
+      "Installs its device settings alone",
+      "Skips it for installation",
+      "Removes its policy assignment",
+      "Imports its current object values"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Devices with validation errors are skipped for installation. Validation includes policies and objects, interfaces, and installation preparation.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/153046/installing-policy-packages-and-device-settings",
+      "title": "FortiManager 7.6.1 Administration Guide: Installing policy packages and device settings",
+      "locator": "Device validation paragraph",
+      "fact": "Devices with validation errors are skipped for installation; validation includes policy and object, interface, and installation preparation."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-011",
+    "domain": "fmgObjects",
+    "skill": "duplicateObjectsDuringImport",
+    "format": "single",
+    "stem": "What does the import wizard do with duplicate objects detected while processing policy dependencies?",
+    "options": [
+      "Imports renamed copies",
+      "Replaces existing definitions",
+      "Leaves them unimported",
+      "Merges their address ranges"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The import wizard does not import duplicates. Conflicting definitions instead require choosing a FortiGate or FortiManager value.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+      "locator": "Object dependency and conflict paragraph",
+      "fact": "The object page searches for dependencies and reports conflicts; duplicates will not be imported."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-012",
+    "domain": "fmgObjects",
+    "skill": "objectSelectorPaneMode",
+    "format": "single",
+    "stem": "Which display configuration permits the Object Selector frame to open when selecting a policy cell?",
+    "options": [
+      "Icon View enabled",
+      "Feature Visibility hidden",
+      "Policy Block enabled",
+      "Dual Pane disabled"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The Object Selector frame is available only when Display Policy & Objects in Dual Pane is disabled. Icon or table presentation does not replace that requirement.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/27611/using-the-object-selector",
+      "title": "FortiManager 7.6.1 Administration Guide: Using the object selector",
+      "locator": "Opening two paragraphs",
+      "fact": "Object Selector opens on selecting a policy-list cell and is available only when Display Policy & Objects in Dual Pane is disabled."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-013",
+    "domain": "fmgObjects",
+    "skill": "findReplaceSearchScope",
+    "format": "single",
+    "stem": "An administrator starts Find and Replace on an object in one policy. What is searched?",
+    "options": [
+      "All policies in all packages",
+      "Policies in the selected package",
+      "Policies on the selected device",
+      "Policies in the selected folder"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Find and Replace searches all policies in all policy packages, then allows the administrator to select the occurrences to replace. Starting from one policy does not restrict the search to its package.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/830340/find-and-replace-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Find and replace objects",
+      "locator": "Steps after right-click Find and Replace",
+      "fact": "All policies in all policy packages are searched and occurrences displayed; selected entries are replaced."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-014",
+    "domain": "fmgObjects",
+    "skill": "unsupportedEmsImport",
+    "format": "single",
+    "stem": "Which configuration must be created separately because FortiManager does not support importing it from FortiGate?",
+    "options": [
+      "Firewall address objects",
+      "FortiClient EMS configuration",
+      "Firewall policy packages",
+      "Interface mapping rules"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The guide explicitly excludes importing FortiClient EMS configuration from FortiGate and directs administrators to create EMS connectors. Policy packages and their objects are supported imports.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+      "locator": "Final note",
+      "fact": "Importing the FortiClient EMS configuration from FortiGate is not supported."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-015",
+    "domain": "fmgObjects",
+    "skill": "incrementalConsistencyCheck",
+    "format": "single",
+    "stem": "When consistency checking runs automatically during installation, which policies are checked to reduce performance impact?",
+    "options": [
+      "Every policy on each target",
+      "Every policy in the ADOM",
+      "Modified or added policies",
+      "Policies with no recorded hits"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The automatic installation check evaluates only modified or added policies. This has less performance impact than a full consistency check.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/233367/perform-a-policy-consistency-check",
+      "title": "FortiManager 7.6.1 Administration Guide: Perform a policy consistency check",
+      "locator": "Paragraph beginning A policy consistency check",
+      "fact": "When checking automatically during an install, only modified or added policies are checked."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-016",
+    "domain": "fmgObjects",
+    "skill": "objectChangeRevert",
+    "format": "single",
+    "stem": "Which control restores an earlier version of one object from its editor's Revision History table?",
+    "options": [
+      "Retrieve Config",
+      "View Diff",
+      "Import Configuration",
+      "Revert"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Select the earlier revision in the object editor's Revision History table and click Revert. View Diff inspects changes but does not restore them.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/203839/edit-an-object",
+      "title": "FortiManager 7.6.1 Administration Guide: Edit an object",
+      "locator": "To revert a change",
+      "fact": "Edit the object, select a revision in Revision History, click Revert and then OK."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-017",
+    "domain": "fmgObjects",
+    "skill": "objectDatabaseImmediateGui",
+    "format": "single",
+    "stem": "After saving an object edit, when does the policy table in the GUI reflect the change?",
+    "options": [
+      "Immediately after the edit",
+      "After the next device install",
+      "After an ADOM revision is saved",
+      "After a policy package is imported"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Object edits appear immediately in the policy table without copying to the database. Installing is required to push appropriate changes to devices, not to refresh this GUI representation.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/203839/edit-an-object",
+      "title": "FortiManager 7.6.1 Administration Guide: Edit an object",
+      "locator": "Opening paragraph",
+      "fact": "After editing an object in the object database, changes are immediately reflected in the GUI policy table; no copying to the database is required."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-018",
+    "domain": "fmgObjects",
+    "skill": "ordinaryAdomObjectDatabase",
+    "format": "single",
+    "stem": "How are objects organized across ordinary ADOMs in FortiManager's Policy & Objects database model?",
+    "options": [
+      "One database for each package",
+      "One database unique to each ADOM",
+      "One database for each device group",
+      "One database shared by every ADOM"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "All objects within an ADOM are managed by a single database unique to that ADOM. Separate packages in an ADOM do not each get an independent object database.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/180515/managing-objects-and-dynamic-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Managing objects and dynamic objects",
+      "locator": "Opening paragraph",
+      "fact": "All objects within an ADOM are managed by a single database unique to that ADOM."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-019",
+    "domain": "fmgObjects",
+    "skill": "objectRelatedExportFormats",
+    "format": "matrix",
+    "stem": "Match each FortiManager output to its offered download formats. A format may be used more than once:",
+    "rows": [
+      "Metadata variable export",
+      "Policy package export",
+      "Policy Package Consistency Check report",
+      "Policy Hit Count Report"
+    ],
+    "columns": [
+      "JSON or CSV",
+      "Excel or CSV",
+      "PDF only",
+      "CSV or PDF"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Metadata variables export as JSON or CSV, while policy packages export as Excel or CSV. The consistency-check report offers PDF; the policy hit-count report offers CSV or PDF.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/233367/perform-a-policy-consistency-check",
+      "title": "FortiManager 7.6.1 Administration Guide: Perform a policy consistency check",
+      "locator": "To perform a policy check, export steps; row 1: ADOM-level metadata variables (478643), To export metadata variables; row 2: Export a policy package (597602), opening paragraph",
+      "fact": "Row 1: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/478643/adom-level-metadata-variables specifies Export as JSON or Export as CSV. Row 2: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/597602/export-a-policy-package specifies Microsoft Excel or CSV. Row 3: policy consistency check export is PDF. Row 4: Policy Hit Count Report exports CSV or PDF."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-020",
+    "domain": "fmgObjects",
+    "skill": "vipZoneBindingStages",
+    "format": "matrix",
+    "stem": "Match each VIP import or installation case to the resulting binding or interface choice:",
+    "rows": [
+      "Imported VIP originally bound to an interface inside a zone: ADOM binding",
+      "Automatically created per-device mapping for that imported VIP: interface binding",
+      "Installed VIP without a matching per-device mapping: FortiGate binding",
+      "External interface outside the selected zone: availability for an additional mapping"
+    ],
+    "columns": [
+      "Zone name",
+      "Original member interface",
+      "ANY",
+      "Not selectable"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "FortiManager binds the imported VIP to the zone and maps the device to its original interface. Without a matching per-device mapping it installs ANY; a selected zone limits available external interfaces to its members.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/646724/vip-mapping",
+      "title": "FortiManager 7.6.1 Administration Guide: VIP mapping",
+      "locator": "Paragraphs beginning When importing a policy package and In FortiOS",
+      "fact": "Row 1: importing a VIP whose interface belongs to a zone binds it to the zone. Row 2: enabled per-device mapping automatically maps that device to the specific original interface. Row 3: without a matching per-device mapping, installation converts the binding to ANY. Row 4: only an external interface belonging to the selected zone can be selected."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-021",
+    "domain": "fmgObjects",
+    "skill": "ipv6TemplateConstraints",
+    "format": "matrix",
+    "stem": "Classify each IPv6 address-template proposal. Results may be used more than once:",
+    "rows": [
+      "Six segments of 16 bits; prefix length 2 bits",
+      "Five segments of 18 bits; prefix length 24 bits",
+      "Seven segments of 12 bits; prefix length 8 bits",
+      "Four segments of 17 bits; prefix length 48 bits"
+    ],
+    "columns": [
+      "Within these limits",
+      "Too many segments",
+      "Segment exceeds bit limit",
+      "Prefix below minimum length"
+    ],
+    "correct": [
+      0,
+      2,
+      1,
+      2
+    ],
+    "explanation": "FortiManager permits at most six segments, at most 16 bits per segment, and a prefix longer than one bit. The six-segment proposal satisfies these limits; the 18-bit and 17-bit segments exceed the width limit, while seven segments exceeds the count limit.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/605904/creating-an-ipv6-address-template",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating an IPv6 address template",
+      "locator": "Subnet Segments settings and final two paragraphs",
+      "fact": "Row 1: six segments allowed, each maximum 16 bits, prefix greater than 1 bit; six 16-bit segments and a two-bit prefix meet all three limits. Row 2: 18-bit segments exceed the 16-bit maximum, while five segments and a 24-bit prefix satisfy their limits. Row 3: seven segments exceed the six-segment maximum, while 12-bit segments and an eight-bit prefix satisfy their limits. Row 4: 17-bit segments exceed the 16-bit maximum, while four segments and a 48-bit prefix satisfy their limits."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-022",
+    "domain": "fmgObjects",
+    "skill": "objectCliConfigurationContexts",
+    "format": "matrix",
+    "stem": "Match each CLI setting to the configuration context containing it. Contexts may be used more than once:",
+    "rows": [
+      "set partial-install enable",
+      "set objects-force-deletion disable",
+      "set default-mapping enable",
+      "set arp-reply disable"
+    ],
+    "columns": [
+      "config system global",
+      "config system admin setting",
+      "config dynamic interface",
+      "config firewall vip > config dynamic_mapping"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Partial installation belongs to system global, while forced object deletion belongs to system admin setting. The documented normalized-interface example enables default-mapping at its object level; the VIP example sets arp-reply inside the per-device dynamic_mapping entry.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/267078/per-device-and-per-platform-dynamic-mapping",
+      "title": "FortiManager 7.6.1 Administration Guide: Per-device and per-platform dynamic mapping",
+      "locator": "Dynamic mapping examples: Example 1 Dynamic VIP and Example 3 Dynamic Interface; row 1 Installing objects (271400), To enable partial install; row 2 Remove an object (322714), Deleting used objects",
+      "fact": "Row 1: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/271400/installing-objects shows partial-install under config system global. Row 2: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/322714/remove-an-object shows objects-force-deletion under config system admin setting. Row 3: Example 3 sets default-mapping enable in config dynamic interface, before config dynamic_mapping. Row 4: Example 1 sets arp-reply disable in a per-device entry under config firewall vip > config dynamic_mapping."
+    }
+  },
+  {
+    "sourceId": "FMGA-OBJ-023",
+    "domain": "fmgObjects",
+    "skill": "ssidMappingDhcpFields",
+    "format": "matrix",
+    "stem": "Match each SSID per-device mapping field to the DHCP configuration that makes it available:",
+    "rows": [
+      "Address Range",
+      "DHCP Server IP",
+      "Type: Regular or IPsec",
+      "Mode: Server or Relay"
+    ],
+    "columns": [
+      "DHCP on, Server mode",
+      "DHCP on, Relay mode",
+      "DHCP on, either mode",
+      "DHCP off"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "explanation": "Address Range is available with DHCP enabled in Server mode, while DHCP Server IP requires Relay mode. Type and Mode are available whenever DHCP Server is enabled.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/108680/adding-ssid-per-device-mapping",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding SSID per-device mapping",
+      "locator": "Settings table: Address Range, DHCP Server IP, Type and Mode",
+      "fact": "Row 1: Address Range only available when DHCP Server is ON and Mode is Server. Row 2: DHCP Server IP only available when DHCP Server is ON and Mode is Relay. Row 3: Type (Regular or IPsec) only available when DHCP Server is ON. Row 4: Mode (Server or Relay) only available when DHCP Server is ON."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-005",
+    "domain": "fmgObjects",
+    "skill": "normalizedMappingPriority",
+    "format": "single",
+    "stem": "A normalized interface maps per-device to port2 and per-platform to port1. Which interface is used in policies?",
+    "options": [
+      "port2",
+      "port1",
+      "port1 and port2",
+      "No interface"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The per-device mapping takes precedence, so the policy uses port2. FortiManager does not combine the two mappings or reject them simply because their mapped interfaces differ.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/36781/normalized-interfaces",
+      "title": "FortiManager 7.6.1 Administration Guide: Normalized interfaces",
+      "locator": "Opening paragraph",
+      "fact": "A normalized interface can contain per-device and per-platform mappings; per-device mappings have higher priority when used in a policy, and the first match is used."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-008",
+    "domain": "fmgObjects",
+    "skill": "resynchronizeLocalPolicyEdits",
+    "format": "single",
+    "stem": "An administrator edits firewall rules on a managed FortiGate. Which operation updates FortiManager's central database?",
+    "options": [
+      "Retrieve device configuration",
+      "Refresh device status",
+      "Save an ADOM revision",
+      "Import policy package"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Import Policy Package brings the edited firewall policies into the selected package and their objects into the common database. Retrieving the device configuration alone does not complete that policy import.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+      "locator": "Opening guidance on direct FortiGate changes; Import Policy Package step; concluding paragraph on common database and selected package",
+      "fact": "Changes made directly on FortiGate require reimporting policies to resynchronize policies and objects. Import Policy Package is selected in the wizard; objects are imported into the common database and policies into the selected package."
+    }
+  }
+]

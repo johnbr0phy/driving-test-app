@@ -38,14 +38,14 @@
   {
     "questionId": "S95-DEV-003",
     "category": "s95Devices",
-    "question": "FDNY authorizes a panel reset after a pull-station alarm. What must be restored first?",
+    "question": "After FDNY authorizes resetting a manual alarm, which sequence restores the system?",
     "options": [
-      "Activated station handle",
-      "Panel silence switch",
-      "Zone isolation switch",
-      "Annunciator acknowledge button"
+      "Pull station, then control panel",
+      "Control panel, then pull station",
+      "Annunciator, then control panel",
+      "Control panel, then annunciator"
     ],
-    "explanation": "The FDNY S-95 study material requires the activated manual station to be restored before the main panel is reset. Silencing the panel does not return the station to its normal position.",
+    "explanation": "The FDNY S-95 study material requires the activated manual station to be returned to normal before resetting the main fire alarm control panel. Resetting the panel first cannot clear a station that remains activated.",
     "source": {
       "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
       "locator": "October 2026 edition, physical page(s) 28-29",

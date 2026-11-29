@@ -151,16 +151,16 @@
     "skill": "centralOverwriteDeviceChange",
     "format": "single",
     "stem": "A per-device policy edit disappears after package installation. Which database behavior explains this?",
-    "explanation": "A policy-package push overwrites corresponding device-database settings with centrally generated settings. Direct changes there can therefore be replaced during installation.",
+    "explanation": "A policy-package push overwrites corresponding device-database settings with centrally generated settings. The replacement is driven by the central modules, not by retrieving the live FortiGate configuration.",
     "id": "FMGA-T1-008",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Automatic expiration of local revisions",
-      "Device changes require matching timestamps",
-      "Policy names are regenerated during retrieval",
+      "Newest stored revision restores device entries",
+      "Live FortiGate settings replace device entries",
+      "ADOM defaults replace per-device exceptions",
       "Central settings overwrite corresponding entries"
     ],
     "correct": [
@@ -837,18 +837,18 @@
     "domain": "fmgDevices",
     "skill": "enforcedModelFirmware",
     "format": "single",
-    "stem": "A model specifies Enforce Firmware Version. How does FortiManager handle the real device's different release?",
-    "explanation": "Enforcement can upgrade or downgrade the device to the selected firmware. It is not limited to moving to a newer release.",
+    "stem": "During ZTP, a FortiGate runs newer firmware than its model's selection. What can FortiManager do?",
+    "explanation": "Enforce Firmware Version can downgrade a device to the selected model firmware. It is not limited to upgrading older devices.",
     "id": "FMGA-T1-039",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Accepts any newer release",
-      "Upgrades but never downgrades",
-      "Upgrades or downgrades to the selection",
-      "Reports the mismatch without changes"
+      "Update the model to match the device",
+      "Retain the release pending manual rollback",
+      "Downgrade the device to the model release",
+      "Require another model matching the device"
     ],
     "correct": [
       2
@@ -879,18 +879,18 @@
     "domain": "fmgDevices",
     "skill": "vmPortProvisioning",
     "format": "single",
-    "stem": "Which model type exposes Port Provisioning when creating an offline device in FortiManager?",
-    "explanation": "Port Provisioning sets the number of ports initialized on FortiGate-VM models. Hardware models instead have separate eligible switch-port splitting options.",
+    "stem": "What port-count range can Port Provisioning select when adding an offline FortiGate-VM model?",
+    "explanation": "Port Provisioning offers 1 through 10 ports during FortiGate-VM initialization. The count is configured using the provision_instances_on_vm script.",
     "id": "FMGA-T2-001",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "FortiGate-VM",
-      "FortiGate 60F",
-      "FortiGate 100F",
-      "FortiGate 80E"
+      "1-10 ports",
+      "1-16 ports",
+      "2-10 ports",
+      "2-16 ports"
     ],
     "correct": [
       0
@@ -901,17 +901,17 @@
     "skill": "individualCpuInspection",
     "format": "single",
     "stem": "Which action exposes individual processor utilization from the System Resources widget in FortiManager?",
-    "explanation": "Clicking the CPU chart in Real-Time view exposes individual CPU usage. Historical selection changes the time presentation rather than selecting individual processors.",
+    "explanation": "Click the CPU chart in the Real-Time display to view individual CPU usage. Clicking it again returns to the standard view.",
     "id": "FMGA-T2-002",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Select Historical in the widget editor",
+      "Double-click the CPU value in the widget header",
       "Click the CPU chart in Real-Time view",
-      "Shorten the chart refresh interval",
-      "Expand the CPU history time range"
+      "Choose Individual CPUs from the widget menu",
+      "Select a processor number in the widget editor"
     ],
     "correct": [
       1
@@ -1266,30 +1266,30 @@
     "domain": "fmgDevices",
     "skill": "firmwareTemplateEffects",
     "format": "matrix",
-    "stem": "Select the documented behavior or preparation for each firmware-template scenario:",
-    "explanation": "Alternate-partition upgrading causes two reboots. Closed networks require manually importing and pushing each path image; FortiExtender images must first be obtained from Customer Service & Support. Clearing the direct FortiGuard download option selects FortiManager as the source.",
+    "stem": "Which firmware-template options apply to each deployment? FortiExtender images are already imported. Choices may repeat:",
+    "explanation": "Boot from Alternate Partition After Upgrade applies only to FortiGates. Follow The Recommended Upgrade Path is unavailable in a closed network, where each image must instead be imported and manually pushed in order.",
     "id": "FMGA-T2-019",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "A FortiGate upgrade uses Boot from Alternate Partition After Upgrade",
-      "A closed-network deployment needs every release in the recommended path",
-      "An administrator prepares a FortiExtender version for selection",
-      "Let Device Download Firmware from FortiGuard is cleared"
+      "FortiGate; FortiManager has Internet access",
+      "FortiGate; FortiManager operates in a closed network",
+      "FortiSwitch; FortiManager has Internet access",
+      "FortiExtender; FortiManager has Internet access"
     ],
     "columns": [
-      "Use the image supplied by FortiManager",
-      "Expect two device reboots",
-      "Download from Customer Service & Support, then import",
-      "Import each image and push it manually in order"
+      "Both firmware options",
+      "Neither firmware option",
+      "Follow The Recommended Upgrade Path only",
+      "Boot from Alternate Partition After Upgrade only"
     ],
     "correct": [
-      1,
+      0,
       3,
       2,
-      0
+      2
     ]
   },
   {
@@ -1398,18 +1398,18 @@
     "domain": "fmgDevices",
     "skill": "nestedDeviceGroups",
     "format": "single",
-    "stem": "Which statement about custom device-group membership in FortiManager is correct?",
-    "explanation": "FortiManager permits nested custom device groups. Devices can also be added or removed after group creation; membership is not fixed at creation.",
+    "stem": "Which membership behavior does FortiManager support for custom device groups?",
+    "explanation": "FortiManager allows administrators to place one custom device group under another. This is explicit group nesting, rather than automatic grouping based on names or device platforms.",
     "id": "FMGA-T2-024",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Membership is restricted to one platform",
-      "Each group needs its own policy package",
-      "Membership must be fixed when creating it",
-      "A custom group can contain another group"
+      "Combining sibling groups by matching names",
+      "Inheriting members from a sibling group",
+      "Nesting groups automatically by device platform",
+      "Nesting one custom group inside another"
     ],
     "correct": [
       3
@@ -1417,20 +1417,20 @@
   },
   {
     "domain": "fmgTrouble",
-    "skill": "certificateSerialMismatch",
+    "skill": "trustedManagerSerialCapacity",
     "format": "single",
-    "stem": "FortiGate receives a valid FortiManager certificate, but its serial differs from the authentication message. What follows?",
-    "explanation": "The serial in the authentication message must match the certificate. Certificate validity alone does not make the authentication succeed.",
+    "stem": "How many unique FortiManager serial numbers can a FortiGate's local trusted list contain?",
+    "explanation": "The FortiGate local trusted list holds up to ten unique FortiManager serial numbers. This list identifies the managers to which the FortiGate will yield management rights.",
     "id": "FMGA-T2-025",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Authentication fails",
-      "Read-only management",
-      "Silent serial replacement",
-      "SSH fallback"
+      "10",
+      "2",
+      "4",
+      "8"
     ],
     "correct": [
       0
@@ -2049,7 +2049,7 @@
     "domain": "fmgAdmin",
     "skill": "defaultAdomDeletion",
     "format": "single",
-    "stem": "Which empty ADOM remains protected from deletion by a super-user administrator in FortiManager?",
+    "stem": "A default device-type ADOM is empty. What happens when a super-user tries to delete it?",
     "explanation": "Default ADOMs cannot be deleted. Removing devices satisfies a prerequisite for deleting a custom ADOM, but does not make a default ADOM deletable.",
     "id": "FMGA-D-015",
     "section": "fmg",
@@ -2057,10 +2057,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Custom customer ADOM",
-      "Custom regional ADOM",
-      "Default device-type ADOM",
-      "Custom backup-mode ADOM"
+      "It is removed until the next reboot",
+      "Its device-type mapping is reassigned",
+      "Deletion is unavailable for this ADOM",
+      "It is recreated with default settings"
     ],
     "correct": [
       2
@@ -2113,17 +2113,17 @@
     "skill": "batchAdomUpgrade",
     "format": "single",
     "stem": "Which condition allows several ADOMs to be selected for the same simultaneous upgrade operation?",
-    "explanation": "A batch upgrade requires the ADOMs to start on the same version. Sharing accounts or package names does not satisfy that requirement.",
+    "explanation": "Simultaneous ADOM upgrades require matching starting ADOM versions. Matching device firmware or operating modes does not replace that condition.",
     "id": "FMGA-D-018",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Matching administrator profiles",
+      "Matching target FortiOS patch releases",
       "Matching current ADOM versions",
-      "Matching number of managed devices",
-      "Matching policy package names"
+      "Matching managed FortiGate firmware versions",
+      "Matching ADOM operating modes"
     ],
     "correct": [
       1
@@ -2257,20 +2257,20 @@
   },
   {
     "domain": "fmgTrouble",
-    "skill": "tclImportedAsCli",
+    "skill": "tclImportTransports",
     "format": "single",
-    "stem": "A Tcl file imported through Import CLI Script fails to run. Which import method preserves its intended type?",
-    "explanation": "Use execute fmscript import through the CLI with the Tcl type. The GUI CLI import treats the file as ordinary CLI script content.",
+    "stem": "Which protocol pair can FortiManager use to import a Tcl script through its CLI?",
+    "explanation": "The execute fmscript import command supports FTP or SCP for Tcl imports. GUI Import CLI Script imports the file as ordinary CLI content instead.",
     "id": "FMGA-D-025",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "execute fmscript import via FTP/SCP",
-      "GUI template import as text",
-      "GUI policy import with all objects",
-      "execute fgfm reclaim-dev-tunnel"
+      "FTP or SCP",
+      "SFTP or HTTPS",
+      "HTTP or TFTP",
+      "SCP or SFTP"
     ],
     "correct": [
       0
@@ -2568,18 +2568,18 @@
     "domain": "fmgAdmin",
     "skill": "privacyUnmaskCredential",
     "format": "single",
-    "stem": "With FortiAnalyzer features enabled, which credential lets an administrator reveal hidden log-field values?",
-    "explanation": "The Data Mask Key is the encryption key needed to see the original masked data. The account password is not the unmasking key.",
+    "stem": "Which secret restores original log values when FortiAnalyzer privacy masking is enabled?",
+    "explanation": "The administrator profile defines the Data Mask Key needed to see original masked data. It is not a per-device log encryption key.",
     "id": "FMGA-D-038",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Administrator login password",
-      "Data Mask Key",
-      "Backup encryption password",
-      "Remote authentication shared secret"
+      "ADOM's log encryption key",
+      "Profile's Data Mask Key",
+      "Device's log encryption key",
+      "Administrator's private masking key"
     ],
     "correct": [
       1
@@ -2778,18 +2778,18 @@
     "domain": "fmgTrouble",
     "skill": "missingTemplateVariables",
     "format": "single",
-    "stem": "A device has an X beside its name during CLI-template assignment. What can block installation?",
-    "explanation": "The X can identify missing required metadata values. Hovering over the icon shows which values have not been set.",
+    "stem": "During CLI-template assignment, what does an X beside a device name indicate?",
+    "explanation": "The X identifies a device missing metadata values used by the script and prevents installation. Hover over the icon to see which variables have not been set.",
     "id": "FMGA-D-048",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "No firmware upgrade is scheduled",
-      "Its inventory name differs from hostname",
-      "The device belongs to a nested group",
-      "Required metadata values are unset"
+      "Missing normalized interface mappings",
+      "Missing policy installation targets",
+      "Missing ADOM workspace approvals",
+      "Missing device metadata values"
     ],
     "correct": [
       3
@@ -3045,18 +3045,18 @@
     "domain": "fmgDevices",
     "skill": "haFgfmInterfaceRestriction",
     "format": "single",
-    "stem": "Which FortiGate HA interface arrangement should be avoided for establishing its connection to FortiManager?",
-    "explanation": "The guide specifically excludes ha-mgmt-interface and standalone-mgmt-vdom for the FGFM connection. A reachable shared cluster interface is a different arrangement.",
+    "stem": "Which pair should both be avoided for a FortiGate cluster's FGFM connection?",
+    "explanation": "The guide excludes both ha-mgmt-interface and standalone-mgmt-vdom from establishing the FGFM connection. These are dedicated per-member management arrangements, not the cluster's shared interfaces.",
     "id": "FMGA-D-059",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Routed interface in the management path",
-      "Shared cluster interface with FGFM access",
-      "ha-mgmt-interface or standalone-mgmt-vdom",
-      "Production interface reachable by FortiManager"
+      "Shared VLAN interface and dedicated HA management interface",
+      "Standalone management VDOM and shared physical interface",
+      "Dedicated HA management interface and standalone management VDOM",
+      "Shared physical interface and shared VLAN interface"
     ],
     "correct": [
       2
@@ -3150,18 +3150,18 @@
     "domain": "fmgDevices",
     "skill": "modelHaEditable",
     "format": "single",
-    "stem": "Which FortiGate HA configuration can be modified through the HA Status widget in FortiManager?",
-    "explanation": "The HA Status widget allows model-cluster configuration. For real FortiGate devices the HA settings are learned rather than managed through this widget.",
+    "stem": "Which dashboard widget lets an administrator edit a model HA cluster member's priority?",
+    "explanation": "In the HA Status widget, select a model cluster member and click Edit to change its Priority. FortiManager cannot use this widget to configure HA on real FortiGate devices.",
     "id": "FMGA-D-064",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Real cluster heartbeats",
-      "Real cluster priority",
-      "Real cluster session pickup",
-      "Model cluster configuration"
+      "System Information",
+      "Configuration and Installation Status",
+      "System Resources",
+      "HA Status"
     ],
     "correct": [
       3
@@ -3298,17 +3298,17 @@
     "skill": "interfaceActionPlatformMismatch",
     "format": "single",
     "stem": "Which platform difference produces the documented interface-action preview error in FortiManager?",
-    "explanation": "Check that the selected platform has the interface port type required by the action. Successful preview on another platform does not establish that compatibility.",
+    "explanation": "The documented Post Action Preview error occurs when the selected platform lacks the port type used by the interface action. A platform with the same port type previews successfully.",
     "id": "FMGA-D-071",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Different interface description",
-      "Different SNMP interface index",
-      "Missing required interface port type",
-      "Different administrative link state"
+      "Unsupported interface speed setting",
+      "Unsupported interface MTU setting",
+      "Unavailable interface port type",
+      "Unavailable hardware offload capability"
     ],
     "correct": [
       2
@@ -3339,8 +3339,8 @@
     "domain": "fmgDevices",
     "skill": "fortiflexLicensePreparation",
     "format": "single",
-    "stem": "Besides a configured connector, what must exist in FortiFlex before installing a managed VM's license?",
-    "explanation": "The FortiFlex Configuration and Flex Entitlement must already exist. Policy packages and system templates do not replace those licensing objects.",
+    "stem": "Which device-specific pair must exist before license installation through a configured FortiFlex connector?",
+    "explanation": "A Configuration and Flex Entitlement must already have been created for the device in FortiFlex. A BYOL file belongs to the separate License File installation method.",
     "id": "FMGA-D-073",
     "section": "fmg",
     "test": 0,
@@ -3348,9 +3348,9 @@
     "difficulty": 2,
     "options": [
       "Configuration and Flex Entitlement",
-      "ADOM revision and device group",
-      "Policy package and interface mapping",
-      "System template and installation log"
+      "Configuration and activation token",
+      "Flex Entitlement and BYOL file",
+      "Activation token and BYOL file"
     ],
     "correct": [
       0
@@ -3381,7 +3381,7 @@
     "domain": "fmgPolicy",
     "skill": "workflowSavedSession",
     "format": "single",
-    "stem": "A workflow session is saved for later. What allows creation of another session in that ADOM?",
+    "stem": "A workflow session is saved for later. Which action permits another session in that ADOM?",
     "explanation": "A saved workflow session must be submitted or discarded before a new session can be created. Merely unlocking the ADOM does not remove this restriction.",
     "id": "FMGA-D-075",
     "section": "fmg",
@@ -3389,10 +3389,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Unlocking the ADOM",
-      "Installing a different package",
-      "Submitting or discarding it",
-      "Retrieving the device configuration"
+      "Unlocking and relocking the ADOM",
+      "Logging out and starting a new login",
+      "Submitting the session for approval",
+      "Reopening and saving the session"
     ],
     "correct": [
       2
@@ -3549,18 +3549,18 @@
     "domain": "fmgAdmin",
     "skill": "backupManagementExtensions",
     "format": "single",
-    "stem": "What does a system backup preserve from active FortiManager management extensions on the appliance?",
-    "explanation": "A system backup includes configuration for each enabled management extension. The inclusion is not limited to a default extension.",
+    "stem": "Which management-extension content is included in a FortiManager system backup?",
+    "explanation": "A system backup includes the configuration of every enabled management extension. The guide describes configuration inclusion, not backing up extension container images.",
     "id": "FMGA-D-083",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Only the extension license records",
-      "Only the default extension's configuration",
-      "Each enabled extension's configuration",
-      "Every available extension's configuration"
+      "Container images and runtime caches",
+      "License records and log archives",
+      "Configuration of enabled extensions",
+      "Configuration and container images"
     ],
     "correct": [
       2
@@ -4236,18 +4236,18 @@
     "domain": "fmgTrouble",
     "skill": "cliTemplateOperationalCommands",
     "format": "single",
-    "stem": "Which command category is unsupported when FortiManager provisioning content is assigned as a CLI template?",
-    "explanation": "CLI templates do not support execute or diagnose commands. Device metadata is supported and is not the cause described here.",
+    "stem": "Which command pair does FortiManager document as unsupported in CLI templates?",
+    "explanation": "The CLI-template documentation explicitly excludes execute and diagnose commands. Device and device VDOM metadata fields are supported.",
     "id": "FMGA-D-114",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Interface configuration",
-      "Operational execute and diagnose",
-      "Device metadata substitution",
-      "VDOM metadata substitution"
+      "get and diagnose",
+      "execute and diagnose",
+      "show and execute",
+      "get and show"
     ],
     "correct": [
       1

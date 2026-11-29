@@ -44,7 +44,7 @@
   "FMGA-T1-008": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/470303/indirect-device-database-editing",
     "title": "FortiManager 7.6.1 Administration Guide: Indirect device database editing",
-    "locator": "Paragraph beginning Any configuration",
+    "locator": "Paragraphs beginning Any configuration and After the device database",
     "fact": "Central modules push generated settings to the device database on the next policy package install, overwriting existing configuration for those settings."
   },
   "FMGA-T1-009": {
@@ -242,13 +242,13 @@
   "FMGA-T2-001": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
     "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
-    "locator": "Port Provisioning",
-    "fact": "Port Provisioning is only available for FortiGate-VM device models."
+    "locator": "Port Provisioning: selectable port count and FortiGate-VM availability",
+    "fact": "Port Provisioning selects 1-10 ports to provision during FortiGate-VM initialization."
   },
   "FMGA-T2-002": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/625548/system-resources-widget",
     "title": "FortiManager 7.6.1 Administration Guide: System resources widget",
-    "locator": "Final paragraph",
+    "locator": "Final paragraph beginning To view individual CPU usage",
     "fact": "In Real-Time display, clicking the CPU chart shows individual CPU usage; clicking again returns to the standard view."
   },
   "FMGA-T2-003": {
@@ -350,8 +350,8 @@
   "FMGA-T2-019": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/360034/creating-firmware-templates",
     "title": "FortiManager 7.6.1 Administration Guide: Creating firmware templates",
-    "locator": "Opening FortiExtender paragraph; Upgrade Options: Boot from Alternate Partition After Upgrade, Let Device Download Firmware from FortiGuard, Upgrade Path closed-network note",
-    "fact": "The alternate-partition option causes two reboots. In a closed network, Follow The Recommended Upgrade Path is unsupported; each image must be imported and manually pushed in order. FortiExtender images are unavailable on FortiGuard and must be downloaded from Customer Service & Support and imported into FortiManager. Clearing the FortiGuard-download option selects FortiManager as the image source."
+    "locator": "Upgrade Options: Boot from Alternate Partition After Upgrade; Upgrade Path closed-network restriction; opening supported products list",
+    "fact": "Boot from Alternate Partition After Upgrade applies only to FortiGates. Follow The Recommended Upgrade Path is unsupported in a closed network. Firmware templates support FortiGate, FortiSwitch and FortiExtender; FortiExtender images must be imported before selection."
   },
   "FMGA-T2-020": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",
@@ -386,8 +386,8 @@
   "FMGA-T2-025": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/328789/fortigate-to-fortimanager-authentication",
     "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fortigate to fortimanager authentication",
-    "locator": "Authentication checklist and failure paragraph",
-    "fact": "FortiGate compares message serial to certificate serial, checks its allowed serial table, and validates certificate; any failure rejects management."
+    "locator": "Communication sequence for authentication, opening paragraph beginning Each FortiGate unit",
+    "fact": "Each FortiGate maintains a local trusted list containing up to ten unique FortiManager serial-number entries."
   },
   "FMGA-T2-026": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/667061/creating-adoms",
@@ -626,8 +626,8 @@
   "FMGA-D-025": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/354799/import-a-script",
     "title": "FortiManager 7.6.1 Administration Guide: Import a script",
-    "locator": "Importing Tcl scripts",
-    "fact": "Tcl scripts must be imported via FortiManager CLI using FTP/SCP and TCL type; GUI Import CLI Script imports them as CLI and they will not work correctly."
+    "locator": "Importing Tcl scripts, command syntax beginning execute fmscript import",
+    "fact": "The execute fmscript import command imports Tcl scripts through FTP or SCP, with TCL specified as the script type."
   },
   "FMGA-D-026": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424836/adom-versions",
@@ -764,7 +764,7 @@
   "FMGA-D-048": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/984179/assigning-cli-templates-to-managed-devices",
     "title": "FortiManager 7.6.1 Administration Guide: Assigning CLI templates to managed devices",
-    "locator": "Step3 note about X icon",
+    "locator": "Assignment step 3, paragraph beginning When a device is missing meta variables",
     "fact": "A device missing required script meta variables shows an X and cannot have the script installed; hovering reveals missing variables."
   },
   "FMGA-D-049": {
@@ -902,7 +902,7 @@
   "FMGA-D-071": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/760182/previewing-interface-actions",
     "title": "FortiManager 7.6.1 Administration Guide: Previewing interface actions",
-    "locator": "Post Action Preview examples",
+    "locator": "Post Action Preview examples beginning In the following example",
     "fact": "Previewing an interface action on a platform without the same port type displays an error; a matching type previews successfully."
   },
   "FMGA-D-072": {

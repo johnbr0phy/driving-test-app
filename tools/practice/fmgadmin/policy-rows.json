@@ -441,12 +441,12 @@
     "domain": "fmgPolicy",
     "skill": "workflowSavedSession",
     "format": "single",
-    "stem": "A workflow session is saved for later. What allows creation of another session in that ADOM?",
+    "stem": "A workflow session is saved for later. Which action permits another session in that ADOM?",
     "options": [
-      "Unlocking the ADOM",
-      "Installing a different package",
-      "Retrieving the device configuration",
-      "Submitting or discarding it"
+      "Unlocking and relocking the ADOM",
+      "Logging out and starting a new login",
+      "Reopening and saving the session",
+      "Submitting the session for approval"
     ],
     "correct": [
       3

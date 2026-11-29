@@ -358,12 +358,12 @@
     "domain": "fmgAdmin",
     "skill": "defaultAdomDeletion",
     "format": "single",
-    "stem": "Which empty ADOM remains protected from deletion by a super-user administrator in FortiManager?",
+    "stem": "A default device-type ADOM is empty. What happens when a super-user tries to delete it?",
     "options": [
-      "Custom customer ADOM",
-      "Default device-type ADOM",
-      "Custom regional ADOM",
-      "Custom backup-mode ADOM"
+      "It is removed until the next reboot",
+      "Deletion is unavailable for this ADOM",
+      "Its device-type mapping is reassigned",
+      "It is recreated with default settings"
     ],
     "correct": [
       1
@@ -383,15 +383,15 @@
     "format": "single",
     "stem": "Which condition allows several ADOMs to be selected for the same simultaneous upgrade operation?",
     "options": [
-      "Matching administrator profiles",
-      "Matching number of managed devices",
+      "Matching target FortiOS patch releases",
+      "Matching managed FortiGate firmware versions",
       "Matching current ADOM versions",
-      "Matching policy package names"
+      "Matching ADOM operating modes"
     ],
     "correct": [
       2
     ],
-    "explanation": "A batch upgrade requires the ADOMs to start on the same version. Sharing accounts or package names does not satisfy that requirement.",
+    "explanation": "Simultaneous ADOM upgrades require matching starting ADOM versions. Matching device firmware or operating modes does not replace that condition.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/503484/upgrading-an-adom",
       "title": "FortiManager 7.6.1 Administration Guide: Upgrading an ADOM",
@@ -427,17 +427,17 @@
     "domain": "fmgAdmin",
     "skill": "privacyUnmaskCredential",
     "format": "single",
-    "stem": "With FortiAnalyzer features enabled, which credential lets an administrator reveal hidden log-field values?",
+    "stem": "Which secret restores original log values when FortiAnalyzer privacy masking is enabled?",
     "options": [
-      "Data Mask Key",
-      "Administrator login password",
-      "Backup encryption password",
-      "Remote authentication shared secret"
+      "Profile's Data Mask Key",
+      "ADOM's log encryption key",
+      "Device's log encryption key",
+      "Administrator's private masking key"
     ],
     "correct": [
       0
     ],
-    "explanation": "The Data Mask Key is the encryption key needed to see the original masked data. The account password is not the unmasking key.",
+    "explanation": "The administrator profile defines the Data Mask Key needed to see original masked data. It is not a per-device log encryption key.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles",
       "title": "FortiManager 7.6.1 Administration Guide: Creating administrator profiles",
@@ -588,17 +588,17 @@
     "domain": "fmgAdmin",
     "skill": "backupManagementExtensions",
     "format": "single",
-    "stem": "What does a system backup preserve from active FortiManager management extensions on the appliance?",
+    "stem": "Which management-extension content is included in a FortiManager system backup?",
     "options": [
-      "Only the extension license records",
-      "Only the default extension's configuration",
-      "Every available extension's configuration",
-      "Each enabled extension's configuration"
+      "Container images and runtime caches",
+      "License records and log archives",
+      "Configuration and container images",
+      "Configuration of enabled extensions"
     ],
     "correct": [
       3
     ],
-    "explanation": "A system backup includes configuration for each enabled management extension. The inclusion is not limited to a default extension.",
+    "explanation": "A system backup includes the configuration of every enabled management extension. The guide describes configuration inclusion, not backing up extension container images.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/112240/backing-up-the-system",
       "title": "FortiManager 7.6.1 Administration Guide: Backing up the system",

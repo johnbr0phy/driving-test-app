@@ -29,19 +29,19 @@
     "format": "single",
     "stem": "A per-device policy edit disappears after package installation. Which database behavior explains this?",
     "options": [
-      "Automatic expiration of local revisions",
+      "Newest stored revision restores device entries",
       "Central settings overwrite corresponding entries",
-      "Device changes require matching timestamps",
-      "Policy names are regenerated during retrieval"
+      "Live FortiGate settings replace device entries",
+      "ADOM defaults replace per-device exceptions"
     ],
     "correct": [
       1
     ],
-    "explanation": "A policy-package push overwrites corresponding device-database settings with centrally generated settings. Direct changes there can therefore be replaced during installation.",
+    "explanation": "A policy-package push overwrites corresponding device-database settings with centrally generated settings. The replacement is driven by the central modules, not by retrieving the live FortiGate configuration.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/470303/indirect-device-database-editing",
       "title": "FortiManager 7.6.1 Administration Guide: Indirect device database editing",
-      "locator": "Paragraph beginning Any configuration",
+      "locator": "Paragraphs beginning Any configuration and After the device database",
       "fact": "Central modules push generated settings to the device database on the next policy package install, overwriting existing configuration for those settings."
     }
   },
@@ -191,18 +191,18 @@
     "stem": "Which action exposes individual processor utilization from the System Resources widget in FortiManager?",
     "options": [
       "Click the CPU chart in Real-Time view",
-      "Select Historical in the widget editor",
-      "Shorten the chart refresh interval",
-      "Expand the CPU history time range"
+      "Double-click the CPU value in the widget header",
+      "Choose Individual CPUs from the widget menu",
+      "Select a processor number in the widget editor"
     ],
     "correct": [
       0
     ],
-    "explanation": "Clicking the CPU chart in Real-Time view exposes individual CPU usage. Historical selection changes the time presentation rather than selecting individual processors.",
+    "explanation": "Click the CPU chart in the Real-Time display to view individual CPU usage. Clicking it again returns to the standard view.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/625548/system-resources-widget",
       "title": "FortiManager 7.6.1 Administration Guide: System resources widget",
-      "locator": "Final paragraph",
+      "locator": "Final paragraph beginning To view individual CPU usage",
       "fact": "In Real-Time display, clicking the CPU chart shows individual CPU usage; clicking again returns to the standard view."
     }
   },
@@ -278,24 +278,24 @@
   {
     "sourceId": "FMGA-TRB-013",
     "domain": "fmgTrouble",
-    "skill": "certificateSerialMismatch",
+    "skill": "trustedManagerSerialCapacity",
     "format": "single",
-    "stem": "FortiGate receives a valid FortiManager certificate, but its serial differs from the authentication message. What follows?",
+    "stem": "How many unique FortiManager serial numbers can a FortiGate's local trusted list contain?",
     "options": [
-      "Authentication fails",
-      "Read-only management",
-      "Silent serial replacement",
-      "SSH fallback"
+      "10",
+      "2",
+      "4",
+      "8"
     ],
     "correct": [
       0
     ],
-    "explanation": "The serial in the authentication message must match the certificate. Certificate validity alone does not make the authentication succeed.",
+    "explanation": "The FortiGate local trusted list holds up to ten unique FortiManager serial numbers. This list identifies the managers to which the FortiGate will yield management rights.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/328789/fortigate-to-fortimanager-authentication",
       "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fortigate to fortimanager authentication",
-      "locator": "Authentication checklist and failure paragraph",
-      "fact": "FortiGate compares message serial to certificate serial, checks its allowed serial table, and validates certificate; any failure rejects management."
+      "locator": "Communication sequence for authentication, opening paragraph beginning Each FortiGate unit",
+      "fact": "Each FortiGate maintains a local trusted list containing up to ten unique FortiManager serial-number entries."
     }
   },
   {
@@ -485,24 +485,24 @@
   {
     "sourceId": "FMGA-TRB-022",
     "domain": "fmgTrouble",
-    "skill": "tclImportedAsCli",
+    "skill": "tclImportTransports",
     "format": "single",
-    "stem": "A Tcl file imported through Import CLI Script fails to run. Which import method preserves its intended type?",
+    "stem": "Which protocol pair can FortiManager use to import a Tcl script through its CLI?",
     "options": [
-      "GUI template import as text",
-      "execute fmscript import via FTP/SCP",
-      "GUI policy import with all objects",
-      "execute fgfm reclaim-dev-tunnel"
+      "SFTP or HTTPS",
+      "FTP or SCP",
+      "HTTP or TFTP",
+      "SCP or SFTP"
     ],
     "correct": [
       1
     ],
-    "explanation": "Use execute fmscript import through the CLI with the Tcl type. The GUI CLI import treats the file as ordinary CLI script content.",
+    "explanation": "The execute fmscript import command supports FTP or SCP for Tcl imports. GUI Import CLI Script imports the file as ordinary CLI content instead.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/354799/import-a-script",
       "title": "FortiManager 7.6.1 Administration Guide: Import a script",
-      "locator": "Importing Tcl scripts",
-      "fact": "Tcl scripts must be imported via FortiManager CLI using FTP/SCP and TCL type; GUI Import CLI Script imports them as CLI and they will not work correctly."
+      "locator": "Importing Tcl scripts, command syntax beginning execute fmscript import",
+      "fact": "The execute fmscript import command imports Tcl scripts through FTP or SCP, with TCL specified as the script type."
     }
   },
   {
@@ -579,21 +579,21 @@
     "domain": "fmgTrouble",
     "skill": "missingTemplateVariables",
     "format": "single",
-    "stem": "A device has an X beside its name during CLI-template assignment. What can block installation?",
+    "stem": "During CLI-template assignment, what does an X beside a device name indicate?",
     "options": [
-      "No firmware upgrade is scheduled",
-      "Required metadata values are unset",
-      "Its inventory name differs from hostname",
-      "The device belongs to a nested group"
+      "Missing normalized interface mappings",
+      "Missing device metadata values",
+      "Missing policy installation targets",
+      "Missing ADOM workspace approvals"
     ],
     "correct": [
       1
     ],
-    "explanation": "The X can identify missing required metadata values. Hovering over the icon shows which values have not been set.",
+    "explanation": "The X identifies a device missing metadata values used by the script and prevents installation. Hover over the icon to see which variables have not been set.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/984179/assigning-cli-templates-to-managed-devices",
       "title": "FortiManager 7.6.1 Administration Guide: Assigning CLI templates to managed devices",
-      "locator": "Step3 note about X icon",
+      "locator": "Assignment step 3, paragraph beginning When a device is missing meta variables",
       "fact": "A device missing required script meta variables shows an X and cannot have the script installed; hovering reveals missing variables."
     }
   },
@@ -673,19 +673,19 @@
     "format": "single",
     "stem": "Which platform difference produces the documented interface-action preview error in FortiManager?",
     "options": [
-      "Different interface description",
-      "Missing required interface port type",
-      "Different SNMP interface index",
-      "Different administrative link state"
+      "Unsupported interface speed setting",
+      "Unavailable interface port type",
+      "Unsupported interface MTU setting",
+      "Unavailable hardware offload capability"
     ],
     "correct": [
       1
     ],
-    "explanation": "Check that the selected platform has the interface port type required by the action. Successful preview on another platform does not establish that compatibility.",
+    "explanation": "The documented Post Action Preview error occurs when the selected platform lacks the port type used by the interface action. A platform with the same port type previews successfully.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/760182/previewing-interface-actions",
       "title": "FortiManager 7.6.1 Administration Guide: Previewing interface actions",
-      "locator": "Post Action Preview examples",
+      "locator": "Post Action Preview examples beginning In the following example",
       "fact": "Previewing an interface action on a platform without the same port type displays an error; a matching type previews successfully."
     }
   },
@@ -878,17 +878,17 @@
     "domain": "fmgTrouble",
     "skill": "cliTemplateOperationalCommands",
     "format": "single",
-    "stem": "Which command category is unsupported when FortiManager provisioning content is assigned as a CLI template?",
+    "stem": "Which command pair does FortiManager document as unsupported in CLI templates?",
     "options": [
-      "Interface configuration",
-      "Device metadata substitution",
-      "Operational execute and diagnose",
-      "VDOM metadata substitution"
+      "get and diagnose",
+      "show and execute",
+      "execute and diagnose",
+      "get and show"
     ],
     "correct": [
       2
     ],
-    "explanation": "CLI templates do not support execute or diagnose commands. Device metadata is supported and is not the cause described here.",
+    "explanation": "The CLI-template documentation explicitly excludes execute and diagnose commands. Device and device VDOM metadata fields are supported.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/759109/cli-templates",
       "title": "FortiManager 7.6.1 Administration Guide: CLI templates",

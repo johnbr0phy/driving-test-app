@@ -297,15 +297,15 @@
       "stimulusId": "TOEICR-T2-S5",
       "stem": "Which service does Fernfield Interiors include in its regular weekly plant care charge?",
       "options": [
-        "Buying new pots",
-        "Replacing damaged planters",
+        "Checking soil acidity",
+        "Treating leaf insects",
         "Cleaning the leaves",
-        "Moving air vents"
+        "Adding plant nutrients"
       ],
       "correct": [
         2
       ],
-      "explanation": "Leaf cleaning is listed within plant care. New containers are expressly excluded and are charged separately on this invoice.",
+      "explanation": "The invoice expressly includes leaf cleaning in regular plant care. It does not list soil testing, insect treatment or plant nutrients as included services.",
       "evidence": {
         "source": "original:TOEICR-T2-S5",
         "rule": "Plant care includes watering, leaf cleaning, and routine trimming; it does not include new containers."
@@ -401,10 +401,10 @@
       "stimulusId": "TOEICR-T2-S6",
       "stem": "Why must residents reserve a place at the workshop's free monthly repair demonstrations?",
       "options": [
-        "Each repair needs measuring",
+        "Materials are prepared for each visitor",
         "The room has limited seating",
-        "Visitors receive quotations",
-        "Different tools are needed each month"
+        "Each visitor is assigned a workbench",
+        "The makers plan individual consultations"
       ],
       "correct": [
         1
@@ -427,15 +427,15 @@
       "stimulusId": "TOEICR-T2-S6",
       "stem": "What will residents be better able to decide after attending a repair demonstration?",
       "options": [
-        "Which workshop business should merge",
-        "When their furniture will be delivered",
+        "Which tools suit different types of wood",
+        "How to apply a protective surface finish",
         "Whether restoration is worth investigating",
-        "Where to buy replacement furniture"
+        "How to price repaired furniture for resale"
       ],
       "correct": [
         2
       ],
-      "explanation": "The sessions help residents judge whether a piece could be restored before seeking a quote. They do not establish delivery dates or provide replacement-furniture shopping advice.",
+      "explanation": "The sessions help residents judge whether a piece could be restored before seeking a quotation. The report does not say the sessions teach finishing techniques or resale pricing.",
       "evidence": {
         "source": "original:TOEICR-T2-S6",
         "rule": "Help residents judge whether an old piece could be restored before requesting a quotation."
@@ -947,12 +947,12 @@
       "difficulty": 1,
       "format": "single",
       "stimulusId": "TOEICR-T2-M1",
-      "stem": "By when must Cella request delivery changes to avoid an additional charge from Printwell?",
+      "stem": "When must Printwell receive Cella's requested delivery changes for the change to remain free?",
       "options": [
-        "October 17 at noon",
-        "October 18 at noon",
-        "October 19 at 9 a.m.",
-        "October 20 at 8:30 a.m."
+        "Before noon on October 17",
+        "Before noon on October 18",
+        "Before 9 a.m. on October 19",
+        "Before 8:30 a.m. on October 20"
       ],
       "correct": [
         1
@@ -1129,17 +1129,17 @@
       "difficulty": 3,
       "format": "single",
       "stimulusId": "TOEICR-T2-M3",
-      "stem": "Which new hotel arrangement could allow Nola to cancel Remi's existing taxi reservation?",
+      "stem": "How much time does the hotel's shuttle leave before Remi's required equipment check?",
       "options": [
-        "Early access to a guest room",
-        "Unchanged overnight room rate",
-        "Room held until eight that evening",
-        "Conference shuttle arriving at one"
+        "Ten minutes",
+        "Twenty minutes",
+        "Thirty minutes",
+        "Fifteen minutes"
       ],
       "correct": [
         3
       ],
-      "explanation": "The hotel shuttle arrives at 1 p.m., before Remi's required 1:15 check, making it a suitable alternative to the taxi. Early room access supports her hotel stop but does not itself replace transport.",
+      "explanation": "The shuttle arrives at 1 p.m., and Remi must report for the equipment check at 1:15 p.m. That leaves fifteen minutes, not the hour before her presentation.",
       "evidence": {
         "source": "original:TOEICR-T2-M3",
         "rule": "Email: cancel12:50 taxi only if hotel offers suitable alternative; hotel: shuttle arrives13:00; required equipment check13:15."
@@ -1183,15 +1183,15 @@
       "stimulusId": "TOEICR-T2-M3",
       "stem": "How can Remi obtain a seat on the hotel's complimentary shuttle to the conference?",
       "options": [
-        "Ask the conference organizers before traveling",
-        "Reserve through the station ticket desk",
+        "Email the hotel reservations team in advance",
+        "Select transport during online check-in",
         "Request one at reception when checking in",
-        "Pay the driver at the front entrance"
+        "Join the queue at the departure point"
       ],
       "correct": [
         2
       ],
-      "explanation": "The hotel allocates shuttle seats when guests arrive at reception. The station ticket desk handles train reservations, not hotel transport.",
+      "explanation": "The hotel allocates shuttle seats when guests arrive at reception. Neither advance email booking nor joining a departure queue is the stated allocation procedure.",
       "evidence": {
         "source": "original:TOEICR-T2-M3",
         "rule": "Seats are allocated on arrival at reception ... request one when she checks in."
@@ -1470,14 +1470,14 @@
       "stem": "What should Vesta do after Marden approves a correction to the current invoice?",
       "options": [
         "Await the replacement before paying",
-        "Pay using the purchase order",
-        "Deduct it from a future project",
-        "Send the original source document again"
+        "Pay the corrected amount before reissue",
+        "Pay in full and claim a separate refund",
+        "Request a credit against its next invoice"
       ],
       "correct": [
         0
       ],
-      "explanation": "The invoice says to wait for a replacement document before paying when a correction is approved. The purchase order helps match payment, but does not replace the corrected invoice.",
+      "explanation": "Marden instructs clients to wait for a replacement invoice before paying an approved correction. It does not direct them to pay first and obtain a refund or later credit.",
       "evidence": {
         "source": "original:TOEICR-T2-M5",
         "rule": "Corrections approved before due date appear on replacement invoice; wait for that document before submitting payment."

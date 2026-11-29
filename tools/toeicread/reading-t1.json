@@ -1079,10 +1079,10 @@
       "stimulusId": "TOEICR-T1-M2",
       "stem": "How would Bramble handle an unavailable item in the order described on Freshframe's invoice?",
       "options": [
-        "Ship available items and back-order the rest",
+        "Contact Freshframe after partial dispatch",
         "Hold dispatch pending customer contact",
-        "Refund unavailable items automatically",
-        "Substitute a product at the same price"
+        "Contact Freshframe when new stock arrives",
+        "Request a new order before reserving stock"
       ],
       "correct": [
         1
@@ -1411,24 +1411,24 @@
       "test": 1,
       "module": 1,
       "domain": "toeicMultipleTexts",
-      "skill": "Interpreting a revised appointment",
+      "skill": "Cross-document time calculation",
       "difficulty": 2,
       "format": "single",
       "stimulusId": "TOEICR-T1-M5",
-      "stem": "Which appointment replaces the original interview time that conflicted with Keiko's cinema job?",
+      "stem": "How long after Keiko's cinema work ends is the revised museum appointment scheduled?",
       "options": [
-        "Thursday, 12 February, at 2:30 p.m.",
-        "Tuesday, 10 February, at 11 a.m.",
-        "Thursday, 12 February, at 1 p.m.",
-        "Tuesday, 10 February, at 2:30 p.m."
+        "Thirty minutes",
+        "One hour",
+        "Ninety minutes",
+        "Two hours"
       ],
       "correct": [
-        0
+        2
       ],
-      "explanation": "Visitor Services offers Thursday, 12 February, at 2:30 p.m. The Tuesday 11 a.m. appointment is the one Keiko cannot attend because she works until 1 p.m.",
+      "explanation": "Keiko's email says her cinema job finishes at 1 p.m. The museum's reply offers 2:30 p.m., leaving ninety minutes between work and the appointment.",
       "evidence": {
         "source": "original:TOEICR-T1-M5",
-        "rule": "Original email invite Tuesday10Feb11; cannot attend; reply new Thursday12Feb2:30."
+        "rule": "Applicant email: cinema work ends13:00; museum reply: revised appointment14:30; difference90minutes."
       }
     },
     {
@@ -1463,21 +1463,21 @@
       "test": 1,
       "module": 1,
       "domain": "toeicMultipleTexts",
-      "skill": "Linking an advertised task to interview instructions",
+      "skill": "Interview preparation detail",
       "difficulty": 2,
       "format": "single",
       "stimulusId": "TOEICR-T1-M5",
       "stem": "What will Keiko receive on arrival to prepare for the interview activity described in the advertisement?",
       "options": [
-        "List of references to contact before starting",
+        "Visitor survey to summarize briefly",
         "Visitor-enquiry scenario to study briefly",
-        "Collection history for a formal presentation",
-        "Audio guide to repair during the appointment"
+        "Gallery route to describe to the panel",
+        "Event notice to read aloud to the panel"
       ],
       "correct": [
         1
       ],
-      "explanation": "The advertisement mentions a role-play, and the reply says Daniel will provide a visitor-enquiry scenario with ten minutes to read it. A presentation and specialist collection knowledge are explicitly unnecessary.",
+      "explanation": "The reply says Daniel will provide a visitor-enquiry scenario with ten minutes to read it. It does not assign a visitor-survey summary or a gallery-route presentation.",
       "evidence": {
         "source": "original:TOEICR-T1-M5",
         "rule": "Ad role-play at interview, no presentation/specialist knowledge; reply visitor-enquiry scenario on arrival with10min reading."

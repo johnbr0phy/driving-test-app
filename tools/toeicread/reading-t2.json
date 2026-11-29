@@ -662,9 +662,9 @@
       "stimulusId": "TOEICR-T2-L3",
       "stem": "What happens when an employee suggests a correction to a searchable catalog entry?",
       "options": [
-        "The original image is replaced",
-        "The entry is removed from searches",
-        "The employee receives the printed catalog",
+        "A second volunteer confirms the new wording",
+        "The employee checks a later catalog edition",
+        "The original designer confirms the correction",
         "The archivist checks the source page"
       ],
       "correct": [
@@ -869,20 +869,20 @@
       "difficulty": 3,
       "format": "single",
       "stimulusId": "TOEICR-T2-M1",
-      "stem": "Which change to the mounted-sign delivery is needed to follow Cella's original instructions?",
+      "stem": "Which changes would make Printwell's dispatch notice match Cella's delivery instructions?",
       "options": [
-        "Move it to October 22",
-        "Send it to Pell Display Workshop",
-        "Increase the shipment to 180",
-        "Arrange collection by gallery staff"
+        "Advance the programs and redirect the signs",
+        "Delay the programs and redirect the signs",
+        "Delay both shipments and retain both addresses",
+        "Retain both dates and redirect the programs"
       ],
       "correct": [
         1
       ],
-      "explanation": "The notice routes the signs to the gallery, while the email sends them to Pell for fitting before the event. October 22 is when Pell brings finished signs to the gallery, not when Printwell should deliver them.",
+      "explanation": "Programs must move from October 19 to October 20, and the mounted signs must go to Pell instead of the gallery. The signs can still arrive on October 20 before their fitting on October 21.",
       "evidence": {
         "source": "original:TOEICR-T2-M1",
-        "rule": "Email: mounted signs should go to Pell Display Workshop; notice: mounted signs delivery to Havil Gallery."
+        "rule": "Email requests programs20Oct and signsPell; notice programs19Oct and signsGallery. Delayprograms1day,redirectsigns."
       }
     },
     {
@@ -999,17 +999,17 @@
       "difficulty": 2,
       "format": "single",
       "stimulusId": "TOEICR-T2-M2",
-      "stem": "Which advertised arrangement is Arin asking the market manager to change for the application?",
+      "stem": "Which date in the vacancy notice conflicts with Arin's stated availability?",
       "options": [
-        "Application deadline",
-        "Saturday shift duration",
-        "Employment start month",
-        "Candidate visit date"
+        "March 3",
+        "April 1",
+        "September 30",
+        "March 12"
       ],
       "correct": [
         3
       ],
-      "explanation": "The advertised visit is March 12, during Arin's March 10-14 absence, so Arin requests the following week. Arin explicitly accepts all advertised working hours.",
+      "explanation": "The vacancy's March 12 visit falls within Arin's March 10-14 absence. The application deadline is March 3, before that trip.",
       "evidence": {
         "source": "original:TOEICR-T2-M2",
         "rule": "Advertisement: shortlisted candidates visit March 12. Email: absent March 10-14; requests following week if shortlisted."
@@ -1047,7 +1047,7 @@
       "test": 2,
       "module": 1,
       "domain": "toeicMultipleTexts",
-      "skill": "crossTextInference",
+      "skill": "detail",
       "difficulty": 2,
       "format": "single",
       "stimulusId": "TOEICR-T2-M2",
@@ -1079,10 +1079,10 @@
       "stimulusId": "TOEICR-T2-M2",
       "stem": "Why does the market require shortlisted candidates to observe a demonstration before their discussion?",
       "options": [
-        "To obtain comments from regular visitors",
-        "To complete the sound technician's training",
-        "To discuss organizing a comparable event",
-        "To help traders sell their remaining goods"
+        "To compare demonstrations at different markets",
+        "To evaluate the presenter's product knowledge",
+        "To explain how they would organize a similar event",
+        "To suggest ways to advertise that trader's products"
       ],
       "correct": [
         2
@@ -1259,20 +1259,20 @@
       "difficulty": 3,
       "format": "single",
       "stimulusId": "TOEICR-T2-M4",
-      "stem": "By what time should Davi collect a pass for the cloth-printing session if available?",
+      "stem": "How long after his expected arrival can Davi collect the cloth-printing pass at the latest?",
       "options": [
-        "1:00 p.m.",
-        "1:10 p.m.",
-        "1:20 p.m.",
-        "1:30 p.m."
+        "Five minutes",
+        "Fifteen minutes",
+        "Ten minutes",
+        "Twenty minutes"
       ],
       "correct": [
         2
       ],
-      "explanation": "Cloth printing starts at 1:30, and passes must be collected at least ten minutes before the session, making 1:20 the deadline. Davi's expected 1:10 arrival is not the latest collection time.",
+      "explanation": "Davi expects to arrive at 1:10. The 1:30 cloth-printing session requires pass collection by 1:20, so he has ten minutes after arriving.",
       "evidence": {
         "source": "original:TOEICR-T2-M4",
-        "rule": "Schedule: cloth printing13:30; passes at least10minutes before; messages:Davi considering cloth printing."
+        "rule": "Messages arrival13:10; schedule cloth-printing13:30 and pass10minutes before =>latest13:20,10minutes after arrival."
       }
     },
     {
@@ -1281,7 +1281,7 @@
       "test": 2,
       "module": 1,
       "domain": "toeicMultipleTexts",
-      "skill": "crossTextInference",
+      "skill": "detail",
       "difficulty": 2,
       "format": "single",
       "stimulusId": "TOEICR-T2-M4",
@@ -1467,20 +1467,20 @@
       "difficulty": 1,
       "format": "single",
       "stimulusId": "TOEICR-T2-M5",
-      "stem": "What should Vesta do after Marden approves a correction to the current invoice?",
+      "stem": "Which number does Marden specifically ask Vesta to quote in an invoice query?",
       "options": [
-        "Await the replacement before paying",
-        "Pay the corrected amount before reissue",
-        "Pay in full and claim a separate refund",
-        "Request a credit against its next invoice"
+        "M318",
+        "Q62",
+        "VE209",
+        "M813"
       ],
       "correct": [
         0
       ],
-      "explanation": "Marden instructs clients to wait for a replacement invoice before paying an approved correction. It does not direct them to pay first and obtain a refund or later credit.",
+      "explanation": "The invoice directs queries to quote M318. Q62 identifies the quotation and VE209 is the purchase order, so neither is the requested invoice reference.",
       "evidence": {
         "source": "original:TOEICR-T2-M5",
-        "rule": "Corrections approved before due date appear on replacement invoice; wait for that document before submitting payment."
+        "rule": "Invoice: Queries should quote invoice M318; quoteQ62; purchaseorderVE209."
       }
     }
   ]

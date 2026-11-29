@@ -2,14 +2,14 @@
   {
     "questionId": "FLPER-PRV-001",
     "category": "flpProvisions",
-    "question": "A Florida claimant requests proof-of-loss forms in writing. Who must supply the forms?",
+    "question": "A Florida insurer supplies proof-of-loss forms. Who remains responsible for completing them?",
     "options": [
-      "The issuing insurer",
-      "The claimant's mortgage lender",
-      "The state insurance office",
-      "The claimant's repair contractor"
+      "Claimant",
+      "Issuing insurer",
+      "Appointed producer",
+      "DFS Consumer Services"
     ],
-    "explanation": "Florida Statutes 627.425 requires the insurer to furnish the forms on written request. The claimant remains responsible for completing the proof of loss.",
+    "explanation": "Florida Statutes 627.425 requires the insurer to furnish forms on written request. Supplying them does not transfer responsibility for completing the proof from the claimant to the insurer.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.425",
       "locator": "Entire section",
@@ -20,25 +20,25 @@
   {
     "questionId": "FLPER-PRV-002",
     "category": "flpProvisions",
-    "question": "Which detail must a Florida individual property policy specify under the general policy-content statute?",
+    "question": "A Florida policy's exact premium is determined at termination. What must the contract specify?",
     "options": [
-      "Coverage effective period",
-      "Adjuster's professional history",
-      "Agent's commission percentage",
-      "Insurer's investment allocation"
+      "Calculation basis and rates",
+      "Deposit amount without rates",
+      "Producer commission schedule",
+      "Insurer target loss ratio"
     ],
-    "explanation": "Florida Statutes 627.413 requires the policy to state when coverage takes effect and how long it continues. The statute does not require the listed commission or investment details.",
+    "explanation": "Florida Statutes 627.413 requires the basis and rates for determining and paying a premium when its exact amount is calculated at intervals or termination. A deposit alone does not supply that required basis.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.413",
-      "locator": "Subsection (1)(d)",
-      "fact": "Every policy specifies effective time and coverage period, subject to statutory exceptions.",
+      "locator": "Subsection (2)",
+      "fact": "Policy states basis and rates if exact premium determinable at intervals or termination.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "FLPER-PRV-003",
     "category": "flpProvisions",
-    "question": "An insurer denies coverage partly because of a consumer report. What FCRA notice is required?",
+    "question": "An insurer declines an application partly because of a consumer report. What FCRA notice is required?",
     "options": [
       "Adverse-action notice",
       "Policy nonrenewal notice",

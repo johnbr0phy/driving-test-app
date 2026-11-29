@@ -1,23 +1,26 @@
 {
-  "commit": "719c218c397b6404cc4579cb08c1fdd7db9fcedd",
-  "tree": "681d3e128604c55247fcd98189c6fa914962c66d",
+  "commit": "e8f678537e06bd91dc4ce02a6bea241a592d4df8",
+  "tree": "4869fe0e1ac11da13e976cc75bf6ab3b2968d5b6",
   "exams": [
     {
-      "id": "toeicread",
+      "id": "toeflread",
       "engine": "v2",
       "plan": {
         "1": {
           "read": {
-            "1": 100
+            "1": 35,
+            "2:lower": 15,
+            "2:upper": 15
           }
         },
         "2": {
           "read": {
-            "1": 100
+            "1": 35,
+            "2:lower": 15,
+            "2:upper": 15
           }
         }
       }
     }
-  ],
-  "captureOnly": false
+  ]
 }

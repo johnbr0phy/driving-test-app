@@ -1,0 +1,104 @@
+{
+  "examId": "cslblaw",
+  "stateCode": "CSLBLAW",
+  "idBase": 55900,
+  "questionIdPrefix": "CSLBL-",
+  "slug": "/california-contractor-law",
+  "landingPath": "/california-contractor-law-practice-test",
+  "passPct": 70,
+  "passPctKind": "Editorial practice target only, not an official CSLB passing percentage",
+  "realScoredQuestions": null,
+  "realMinutes": 210,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "outlineEffective": "2021-12-01",
+  "outlineRevision": "13E-LAW (03-2026)",
+  "blueprintRounding": "Official approximate weights 13/15/20/12/21/5/14% represented by 7/7/10/6/10/3/7 per 50. This yields 14/14/20/12/20/6/14% in practice.",
+  "categories": [
+    {
+      "key": "cslbOrganization",
+      "label": "Business Organization and Licensing",
+      "segment": "ORG",
+      "perTest": 7,
+      "pool": 28
+    },
+    {
+      "key": "cslbFinances",
+      "label": "Business Finances",
+      "segment": "FIN",
+      "perTest": 7,
+      "pool": 28
+    },
+    {
+      "key": "cslbEmployment",
+      "label": "Employment Requirements",
+      "segment": "EMP",
+      "perTest": 10,
+      "pool": 40
+    },
+    {
+      "key": "cslbInsuranceLiens",
+      "label": "Insurance and Liens",
+      "segment": "INS",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "cslbContracts",
+      "label": "Contract Requirements and Execution",
+      "segment": "CON",
+      "perTest": 10,
+      "pool": 40
+    },
+    {
+      "key": "cslbPublicWorks",
+      "label": "Public Works",
+      "segment": "PUB",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "cslbSafety",
+      "label": "Safety",
+      "segment": "SAF",
+      "perTest": 7,
+      "pool": 28
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Organization and Finances",
+      "categories": [
+        "cslbOrganization",
+        "cslbFinances"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Employment and Public Works",
+      "categories": [
+        "cslbEmployment",
+        "cslbPublicWorks"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Insurance, Liens and Safety",
+      "categories": [
+        "cslbInsuranceLiens",
+        "cslbSafety"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Contracts and Execution",
+      "categories": [
+        "cslbContracts"
+      ],
+      "size": 40
+    }
+  ],
+  "premiumUsd": 9.99,
+  "tiger": "osha",
+  "limitations": "Four representative 50-question blocks. Official count and fixed pass percentage not stated in fetched owner sources; 70% is an editorial practice target. No official length or clock simulation. California Law and Business only, not a trade-class examination."
+}

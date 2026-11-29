@@ -5,6 +5,7 @@
 // y = score %, dashed line at the 80% pass mark.
 
 import { useEffect, useRef, useState } from "react";
+import { practicePassResult } from "@/lib/examScoring";
 import { TestSession } from "@/types";
 import { useTranslation } from "@/contexts/LanguageContext";
 
@@ -14,7 +15,7 @@ export interface AttemptPoint {
   score: number;
   total: number;
   pct: number;
-  passed: boolean;
+  passed: boolean | null;
 }
 
 function formatDate(value: Date | string | undefined, locale: string): string {
@@ -27,7 +28,7 @@ function formatDate(value: Date | string | undefined, locale: string): string {
 export function sessionsToAttemptPoints(
   sessions: TestSession[],
   locale: string = "en-US",
-  passPct: number = 80
+  passPct: number | null = 80
 ): AttemptPoint[] {
   return sessions.map((s, i) => {
     const total = s.totalQuestions || 50;
@@ -41,7 +42,7 @@ export function sessionsToAttemptPoints(
       pct,
       // The same line as the results page: a rounded percent passed 112/150
       // on a 75% test whose pass mark is 113.
-      passed: score >= Math.ceil((total * passPct) / 100),
+      passed: practicePassResult(score, total, passPct),
     };
   });
 }
@@ -53,7 +54,7 @@ export function AttemptChart({
 }: {
   attempts: AttemptPoint[];
   // Where the dashed pass line sits (DMV 80, HTL 70) and its label.
-  passPct?: number;
+  passPct?: number | null;
   passLabel?: string;
 }) {
   const { t } = useTranslation();
@@ -102,7 +103,7 @@ export function AttemptChart({
       viewBox={`0 0 ${W} ${H}`}
       className="w-full h-auto"
       role="group"
-      aria-label={`Attempt history. Pass mark ${passPct}%. ${attempts.map((a) => `Attempt ${a.n}, ${a.date}: ${a.score} out of ${a.total}, ${a.pct}%, ${a.passed ? "passed" : "not passed"}`).join(". ")}`}
+      aria-label={`Attempt history. ${passPct === null ? "Raw practice scores." : `Pass mark ${passPct}%.`} ${attempts.map((a) => `Attempt ${a.n}, ${a.date}: ${a.score} out of ${a.total}, ${a.pct}%${a.passed === null ? "" : a.passed ? ", passed" : ", not passed"}`).join(". ")}`}
       onMouseLeave={() => setHover(null)}
     >
       {/* Gridlines + y labels */}
@@ -114,7 +115,8 @@ export function AttemptChart({
           </text>
         </g>
       ))}
-      {/* Pass line */}
+      {/* Only published numeric thresholds have a pass line. */}
+      {passPct !== null && <>
       <line
         x1={PAD.l}
         x2={W - PAD.r}
@@ -128,6 +130,7 @@ export function AttemptChart({
       <text x={W - PAD.r} y={y(passPct) - 5} textAnchor="end" className="fill-green-600" fontSize="10">
         {passLabel ?? t("dashboard.chartPassLine")}
       </text>
+      </>}
 
       {/* Date labels */}
       {labelIdx.map((i) => (

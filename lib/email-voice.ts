@@ -40,7 +40,7 @@ export interface EmailVoice {
   testCount: number;
   /** Training sets + practice tests, the dashboard's "N steps". */
   stepCount: number;
-  passPct: number;
+  passPct: number | null;
   /** App paths, without the host. */
   dashboardPath: string;
   statsPath: string;

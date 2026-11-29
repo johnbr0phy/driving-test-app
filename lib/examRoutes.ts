@@ -42,7 +42,7 @@ export interface ExamRoutes {
   /** Label shown where the DMV flow shows the state name. */
   examLabel?: string;
   /** Pass line drawn on the attempt chart. */
-  chartPassPct: number;
+  chartPassPct: number | null;
   /** Which training set the results plan should point at after a test. */
   planTrainingSet: (testId: number, weakCategories: { category: string }[]) => PlanTrainingSet;
 }

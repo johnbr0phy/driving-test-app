@@ -142,13 +142,13 @@ export default function ClassPage() {
               <div className={stat}><p className="text-xs text-gray-600 dark:text-gray-300">{c.activeThisWeek}</p><p className="text-xl font-bold text-gray-900 dark:text-gray-50">{c.xOfY(report.activeThisWeek, report.memberCount)}</p></div>
               <div className={stat}><p className="text-xs text-gray-600 dark:text-gray-300">{c.questionsAnswered}</p><p className="text-xl font-bold text-gray-900 dark:text-gray-50">{report.answered.toLocaleString(c.locale)}</p></div>
               <div className={stat}><p className="text-xs text-gray-600 dark:text-gray-300">{c.classAccuracy}</p><p className="text-xl font-bold text-gray-900 dark:text-gray-50">{report.answered ? `${accuracy}%` : "-"}</p></div>
-              <div className={stat}><p className="text-xs text-gray-600 dark:text-gray-300">{c.passedATest(report.passPct)}</p><p className="text-xl font-bold text-gray-900 dark:text-gray-50">{c.xOfY(report.passedATest, report.memberCount)}</p></div>
+              <div className={stat}><p className="text-xs text-gray-600 dark:text-gray-300">{report.passPct === null ? "Completed a practice test" : c.passedATest(report.passPct)}</p><p className="text-xl font-bold text-gray-900 dark:text-gray-50">{c.xOfY(report.passPct === null ? report.students.filter((s) => s.testsTaken > 0).length : report.passedATest, report.memberCount)}</p></div>
             </div>
 
             {report.topics.length > 0 && (
               <div className={card}>
                 <h2 className="font-semibold text-gray-900 dark:text-gray-50 mb-1">{c.struggleTitle}</h2>
-                <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">{c.struggleBody(report.passPct)}</p>
+                <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">{report.passPct === null ? "Topics ordered by practice accuracy, without a passing threshold." : c.struggleBody(report.passPct)}</p>
                 <div className="space-y-2.5">
                   {report.topics.map((t) => {
                     const p = pct(t.correct, t.answered);
@@ -206,7 +206,7 @@ export default function ClassPage() {
                       <td className="pr-3 tabular-nums">{s.answered ? `${pct(s.correct, s.answered)}%` : "-"}</td>
                       <td>
                         {s.bestTest ? (
-                          <span className={`rounded-sm px-2 py-0.5 text-xs font-medium ${scoreChip(s.bestTest.pct >= report.passPct ? "good" : "near")}`}>
+                          <span className={`rounded-sm px-2 py-0.5 text-xs font-medium ${scoreChip(report.passPct === null ? "raw" : s.bestTest.pct >= report.passPct ? "good" : "near")}`}>
                             {c.testPct(s.bestTest.testNumber, s.bestTest.pct)}
                           </span>
                         ) : (

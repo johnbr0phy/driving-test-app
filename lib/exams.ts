@@ -124,7 +124,8 @@ export interface ExamConfig {
    *  training set (RBT's scenario questions, which make up Practice Test 5). */
   trainingExcludePrefix?: string;
   questionsPerTest: number;
-  passPct: number;
+  /** Null when the owner publishes no numeric threshold; show raw scores only. */
+  passPct: number | null;
   /** Questions per content area in each practice test (sums to questionsPerTest). */
   blueprint: Record<string, number>;
   trainingSets: ExamTrainingSetDef[];

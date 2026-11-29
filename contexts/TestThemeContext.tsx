@@ -17,7 +17,7 @@ export interface TestTheme {
   totalTests: number;
   totalTrainingSets: number;
   questionsPerTest: number;
-  passPercentage: number;
+  passPercentage: number | null;
   // Route base
   routeBase: string;
   dashboardPath: string;

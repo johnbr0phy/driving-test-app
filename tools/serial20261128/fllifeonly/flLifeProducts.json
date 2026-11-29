@@ -22,14 +22,592 @@
     "question": "How does indexed universal life normally obtain its link to a stock index?",
     "options": [
       "Interest-crediting formula",
-      "Direct ownership of shares",
-      "Separate equity subaccount",
-      "Guaranteed stock dividends"
+      "Annual premium schedule",
+      "Guaranteed cash-value floor",
+      "Policy loan interest rate"
     ],
     "explanation": "Indexed universal life credits interest using a formula linked to an index. The policyholder does not directly own the stocks represented by the index.",
     "source": {
       "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
       "locator": "Types of Policies: Indexed Universal Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-003",
+    "category": "flLifeProducts",
+    "question": "Which feature distinguishes ordinary whole life premiums from annually renewable term premiums as the insured ages?",
+    "options": [
+      "Level payments for life",
+      "Annual increases with age",
+      "Payments ending at retirement",
+      "Adjustments with market returns"
+    ],
+    "explanation": "Ordinary whole life spreads the cost across the insured's lifetime using level premiums. Renewable term premiums generally rise as the insured ages.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Types of Policies: Whole Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-004",
+    "category": "flLifeProducts",
+    "question": "Which life insurance design completes its entire required premium funding when the contract begins?",
+    "options": [
+      "Single-premium whole life",
+      "Annual renewable term life",
+      "Flexible-premium universal life",
+      "Ordinary whole life insurance"
+    ],
+    "explanation": "Single-premium whole life is paid up with one payment at inception. Paying one premium on an ordinary whole life policy does not complete its funding.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Types of Policies: Single Premium Whole Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-005",
+    "category": "flLifeProducts",
+    "question": "What can change premiums under interest-sensitive whole life despite its guaranteed minimum cash value?",
+    "options": [
+      "Insurer investment experience",
+      "Beneficiary marital status",
+      "Frequency of beneficiary changes",
+      "Length of the free-look period"
+    ],
+    "explanation": "Interest-sensitive whole life can adjust premiums based on insurance costs and the insurer's investment returns. Its minimum cash value remains guaranteed.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Types of Policies: Interest Sensitive Whole Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-006",
+    "category": "flLifeProducts",
+    "question": "Lower interest credits leave a universal life policy underfunded. What may keep the original coverage active?",
+    "options": [
+      "Additional premium payments",
+      "Changing the named beneficiary",
+      "Electing a faster settlement",
+      "Reducing the premium frequency"
+    ],
+    "explanation": "Universal life flexibility does not remove the need to fund insurance charges. Additional premiums may be necessary when interest credits and existing funding are insufficient.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Types of Policies: Universal Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-007",
+    "category": "flLifeProducts",
+    "question": "What primarily causes the investment account value in variable life insurance to rise or fall?",
+    "options": [
+      "Selected funds' performance",
+      "Changes in the insured's age",
+      "Changes in premium due dates",
+      "Beneficiary life expectancy"
+    ],
+    "explanation": "Variable life account value depends in part on the performance of selected investments. It can decline, including through loss of the initial investment.",
+    "source": {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/variable-life",
+      "locator": "What is variable life insurance?; Can I lose money?",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-008",
+    "category": "flLifeProducts",
+    "question": "Which policy combines adjustable premium funding with cash values held in separate investment accounts?",
+    "options": [
+      "Variable universal life",
+      "Interest-sensitive whole life",
+      "Indexed whole life",
+      "Decreasing term life"
+    ],
+    "explanation": "Variable universal life combines universal life premium flexibility with separate investment accounts selected by the owner. Indexed life instead uses an interest-crediting formula.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Types of Policies: Universal Life; Variable Universal Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-009",
+    "category": "flLifeProducts",
+    "question": "How does the face amount behave throughout the coverage period of a level term policy?",
+    "options": [
+      "Remains unchanged",
+      "Falls with each renewal",
+      "Tracks accumulated interest",
+      "Rises with the insured's age"
+    ],
+    "explanation": "Level term maintains the same face amount through its stated term. This describes the benefit amount, rather than a promise that renewal premiums cannot change.",
+    "source": {
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance",
+      "locator": "Types of Term Insurance: Level or Decreasing Term",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-010",
+    "category": "flLifeProducts",
+    "question": "Which coverage design best matches a mortgage balance expected to decline during a stated period?",
+    "options": [
+      "Decreasing term insurance",
+      "Return-of-premium insurance",
+      "Ordinary whole life insurance",
+      "Single-premium whole life"
+    ],
+    "explanation": "Decreasing term reduces the face amount over time, making it suitable for a declining debt. Whole life ordinarily provides continuing permanent protection rather than a scheduled declining benefit.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Types of Policies: Credit Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-011",
+    "category": "flLifeProducts",
+    "question": "An insured survives the full duration of return-of-premium term coverage. What benefit distinguishes this design?",
+    "options": [
+      "Refund of premiums",
+      "Lifetime paid-up coverage",
+      "Accumulated policy dividends",
+      "Renewal at the original rate"
+    ],
+    "explanation": "Return-of-premium term refunds premiums when the insured survives the covered term under the contract. It does not automatically turn into paid-up permanent insurance.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Types of Policies: Return of Premium Term",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-012",
+    "category": "flLifeProducts",
+    "question": "Which term arrangement repeatedly provides one-year coverage periods rather than one continuous twenty-year period?",
+    "options": [
+      "Annually renewable term",
+      "Twenty-pay whole life",
+      "Single-premium term",
+      "Survivorship life insurance"
+    ],
+    "explanation": "Annually renewable term renews coverage one year at a time. A twenty-pay whole life policy describes the premium payment period for permanent coverage.",
+    "source": {
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance",
+      "locator": "Term Insurance; Types of Term Insurance: Renewable Term",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-013",
+    "category": "flLifeProducts",
+    "question": "An insured develops diabetes before a renewable term ends. What does the renewal feature preserve?",
+    "options": [
+      "Coverage without new health proof",
+      "Premiums fixed at original age",
+      "Permanent cash value accumulation",
+      "An increased benefit without cost"
+    ],
+    "explanation": "Renewable term permits continuation without new evidence of insurability within the renewal provisions. Renewal premiums can still rise with age.",
+    "source": {
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance",
+      "locator": "Types of Term Insurance: Renewable Term",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-014",
+    "category": "flLifeProducts",
+    "question": "What changes when an owner exercises a term policy's conversion privilege within its permitted period?",
+    "options": [
+      "Coverage becomes permanent",
+      "Premiums stop being required",
+      "Coverage becomes decreasing term",
+      "Death proceeds become installments"
+    ],
+    "explanation": "Conversion exchanges term coverage for permanent insurance without new health evidence within the allowed period. It does not make the new coverage paid up.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview",
+      "locator": "Most Common Concerns: Conversion of Term Insurance",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-015",
+    "category": "flLifeProducts",
+    "question": "Two partners share a first-to-die life policy. Which event triggers its contractual death benefit?",
+    "options": [
+      "Death of either partner",
+      "Death of the surviving partner",
+      "Retirement of either partner",
+      "Dissolution of the partnership"
+    ],
+    "explanation": "First-to-die joint life pays when the first covered person dies. Survivorship life delays its death benefit until the last covered person dies.",
+    "source": {
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance",
+      "locator": "Other Coverage: Joint Life Insurance",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-016",
+    "category": "flLifeProducts",
+    "question": "A couple wants one death benefit after both have died. Which coverage matches that objective?",
+    "options": [
+      "Survivorship life insurance",
+      "Joint first-to-die insurance",
+      "Joint and survivor annuity",
+      "Family term insurance rider"
+    ],
+    "explanation": "Survivorship life covers multiple insureds and pays at the last death. A joint and survivor annuity instead provides income based on covered lives.",
+    "source": {
+      "url": "https://www.dfs.ny.gov/consumers/life_insurance",
+      "locator": "Other Coverage: Joint Life and Survivor Insurance",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-017",
+    "category": "flLifeProducts",
+    "question": "A retiree pays one premium and wants income beginning next month. Which annuity fits this timing?",
+    "options": [
+      "Immediate annuity",
+      "Deferred fixed annuity",
+      "Flexible-premium annuity",
+      "Deferred variable annuity"
+    ],
+    "explanation": "An immediate annuity starts income at the end of the first payment period. Deferred annuities postpone the beginning of income.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p5 (PDF p4): Immediate Annuities",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-018",
+    "category": "flLifeProducts",
+    "question": "Which annuity classification describes contributions building value now with income scheduled to begin years later?",
+    "options": [
+      "Deferred annuity",
+      "Immediate life annuity",
+      "Period-certain payout",
+      "Joint lifetime payout"
+    ],
+    "explanation": "Deferred annuities accumulate value before a future income starting date. Immediate annuities begin payments soon after purchase.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p5 (PDF p4): Deferred Annuities",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-019",
+    "category": "flLifeProducts",
+    "question": "An annuity owner wants to vary deposit dates and amounts within limits. Which funding arrangement fits?",
+    "options": [
+      "Flexible premiums",
+      "Scheduled installments",
+      "One initial premium",
+      "Fixed income payments"
+    ],
+    "explanation": "Flexible-premium annuities allow varied amounts and timing within contract limits. Scheduled installment contracts specify the amounts and frequency of contributions.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p5 (PDF p4): Single Premium or Installment Premium",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-020",
+    "category": "flLifeProducts",
+    "question": "Does funding an annuity with one payment establish when its income payments must begin?",
+    "options": [
+      "No, income may be deferred",
+      "Yes, income begins immediately",
+      "Yes, income begins at retirement",
+      "No, income must await death"
+    ],
+    "explanation": "Single premium describes how the contract is funded. Both an immediate annuity and a deferred annuity can be purchased with one payment.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p5 (PDF p4): Immediate; Deferred; Single Premium",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-021",
+    "category": "flLifeProducts",
+    "question": "Which annuity phase includes purchase payments and investment growth before the owner elects periodic income?",
+    "options": [
+      "Accumulation phase",
+      "Annuitization phase",
+      "Guaranteed payout period",
+      "Refund settlement period"
+    ],
+    "explanation": "The accumulation phase is the period of contributions and growth. The annuitization or payout phase begins when the contract pays the selected income stream.",
+    "source": {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
+      "locator": "How do variable annuities work?: Accumulation phase",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-022",
+    "category": "flLifeProducts",
+    "question": "Who bears the investment risk supporting the guaranteed benefits of a traditional fixed annuity?",
+    "options": [
+      "Issuing insurance company",
+      "Owner choosing the contract",
+      "Agent recommending the product",
+      "Beneficiary receiving proceeds"
+    ],
+    "explanation": "The insurer bears investment risk in a traditional fixed annuity and supports the contractual guarantees. This differs from variable subaccount investment risk borne by the owner.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p5 (PDF p4): Fixed Annuities",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-023",
+    "category": "flLifeProducts",
+    "question": "What may happen to money allocated to variable annuity subaccounts during a severe market decline?",
+    "options": [
+      "Principal may be lost",
+      "Deposits become fully insured",
+      "Losses become insurer loans",
+      "Premiums automatically increase"
+    ],
+    "explanation": "Variable annuity investments can lose value, including original principal. Any optional insurance guarantee must be evaluated separately under its contract conditions.",
+    "source": {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
+      "locator": "Can I lose money in a variable annuity?: Investment risk",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-024",
+    "category": "flLifeProducts",
+    "question": "Which indexed-annuity feature determines the share of an index increase used to calculate credited interest?",
+    "options": [
+      "Participation rate",
+      "Minimum interest guarantee",
+      "Surrender charge schedule",
+      "Annual contract fee"
+    ],
+    "explanation": "A participation rate applies a percentage to index growth. A cap instead limits the rate credited.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf",
+      "locator": "Printed p6 (PDF p11): How Insurers Determine Indexed Interest",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-025",
+    "category": "flLifeProducts",
+    "question": "Which indexed-annuity feature limits credited interest even when the reference index rises much more sharply?",
+    "options": [
+      "Cap rate",
+      "Premium bonus",
+      "Participation rate",
+      "Minimum value guarantee"
+    ],
+    "explanation": "A cap sets the maximum credited rate for the term. It differs from the proportion applied by a participation rate.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf",
+      "locator": "Printed p6 (PDF p11): How Insurers Determine Indexed Interest",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-026",
+    "category": "flLifeProducts",
+    "question": "An initial fixed annuity rate expires. Which contractual interest commitment continues through later rate periods?",
+    "options": [
+      "Guaranteed minimum rate",
+      "Original introductory rate",
+      "Most recent renewal rate",
+      "Average historical rate"
+    ],
+    "explanation": "The renewal rate can change, but the contractual minimum remains. The original promotional rate need not continue.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf",
+      "locator": "Printed p4 (PDF p9): Fixed Annuities",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-027",
+    "category": "flLifeProducts",
+    "question": "Which payout usually provides the largest monthly lifetime income for the same annuity premium?",
+    "options": [
+      "Life only",
+      "Life with installment refund",
+      "Life with twenty years certain",
+      "Joint and last survivor"
+    ],
+    "explanation": "Life-only payments stop at the annuitant's death without a refund or guaranteed remaining period. Removing those survivor protections ordinarily permits higher monthly income.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p12 (PDF p11): Life Income, Life Only",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-028",
+    "category": "flLifeProducts",
+    "question": "An annuitant outlives a life-with-ten-years-certain guarantee. How long do payments continue after year ten?",
+    "options": [
+      "Until the annuitant dies",
+      "Until original premiums return",
+      "For another ten-year period",
+      "Until the beneficiary dies"
+    ],
+    "explanation": "The certain period establishes a minimum payment period, not a maximum. The life feature continues payments while the annuitant remains alive.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p12 (PDF p11): Period Certain and Life",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-029",
+    "category": "flLifeProducts",
+    "question": "Which annuity payout guarantees payments for fifteen years even if the annuitant dies earlier?",
+    "options": [
+      "Fixed period",
+      "Straight life income",
+      "Fixed amount",
+      "Joint lifetime income"
+    ],
+    "explanation": "A fixed-period payout pays for the selected number of years. It is distinct from a life-only payout, which ends at death.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p12 (PDF p11): Fixed Period",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-030",
+    "category": "flLifeProducts",
+    "question": "An owner selects a fixed monthly annuity payment without a lifetime guarantee. When do payments end?",
+    "options": [
+      "When funds are exhausted",
+      "When the first year ends",
+      "When market prices decline",
+      "When the owner retires"
+    ],
+    "explanation": "Under a fixed-amount payout, payments continue until available funds run out. Choosing the dollar amount does not itself provide a lifetime guarantee.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p12 (PDF p11): Fixed Amount",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-031",
+    "category": "flLifeProducts",
+    "question": "A joint and survivor annuitant dies. What determines the payment amount for the surviving annuitant?",
+    "options": [
+      "Contract's survivor percentage",
+      "Deceased annuitant's final wages",
+      "Beneficiary's requested amount",
+      "Current estate administration costs"
+    ],
+    "explanation": "Joint and survivor payouts continue for the survivor under the selected terms. The survivor payment may remain level or decrease as the contract specifies.",
+    "source": {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
+      "locator": "How do variable annuities work?: Payout phase",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-032",
+    "category": "flLifeProducts",
+    "question": "An annuitant dies before recovering the purchase amount under installment refund. Who receives the unpaid balance?",
+    "options": [
+      "Named beneficiary",
+      "Insurer's shareholders",
+      "Original selling agent",
+      "Former premium payor"
+    ],
+    "explanation": "The installment-refund option provides remaining guaranteed value to the beneficiary when the annuitant dies before receiving it. Life-only income lacks that refund protection.",
+    "source": {
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p12 (PDF p11): Installment Refund",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-033",
+    "category": "flLifeProducts",
+    "question": "What does a guaranteed minimum income benefit protect when variable annuity investments perform poorly?",
+    "options": [
+      "Value available for annuitization",
+      "Every subaccount's market price",
+      "Full withdrawal value on demand",
+      "Amount of future purchase payments"
+    ],
+    "explanation": "This living benefit guarantees a minimum value that can be converted to income, subject to its conditions. That income base need not equal the cash value available for withdrawal.",
+    "source": {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
+      "locator": "What are some optional benefits?: Guaranteed minimum income benefits",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-034",
+    "category": "flLifeProducts",
+    "question": "Which optional benefit can continue permitted annual withdrawals for life after annuity account value reaches zero?",
+    "options": [
+      "Guaranteed lifetime withdrawal benefit",
+      "Guaranteed minimum accumulation benefit",
+      "Enhanced accumulation death benefit",
+      "Initial purchase-payment bonus credit"
+    ],
+    "explanation": "A guaranteed lifetime withdrawal benefit can continue the permitted withdrawal amount even after contract value is exhausted. The guarantee depends on compliance with the rider's conditions.",
+    "source": {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
+      "locator": "What are some optional benefits?: Guaranteed lifetime withdrawal benefits",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-035",
+    "category": "flLifeProducts",
+    "question": "Why can an annuity offering a purchase-payment bonus produce less value than a comparable contract?",
+    "options": [
+      "Higher ongoing expenses",
+      "Shorter initial funding period",
+      "Fewer scheduled premium notices",
+      "Earlier beneficiary designation"
+    ],
+    "explanation": "The SEC cautions that added fees and expenses can outweigh bonus credits. A bonus is not a substitute for comparing the contract's total costs and restrictions.",
+    "source": {
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
+      "locator": "What are some optional benefits?: Bonus credits",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-PRO-036",
+    "category": "flLifeProducts",
+    "question": "What generally happens to previously credited fixed-indexed annuity interest when the next index term declines?",
+    "options": [
+      "Earlier credits stay locked in",
+      "Earlier credits become loans",
+      "Earlier credits offset the decline",
+      "Earlier credits revert to premiums"
+    ],
+    "explanation": "Interest credited for completed index terms is generally retained. Subsequent index losses do not reverse it.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf",
+      "locator": "Printed p4 (PDF p9): Fixed Indexed Annuities",
       "accessed": "2026-11-28"
     }
   }

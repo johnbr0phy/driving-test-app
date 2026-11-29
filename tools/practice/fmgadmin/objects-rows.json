@@ -29,15 +29,15 @@
     "format": "single",
     "stem": "Which syntax inserts the metadata variable uplink into a normalized interface's Mapped Interface Name field?",
     "options": [
-      "${uplink}",
-      "$(uplink)",
+      "\\${uplink}",
+      "\\$(uplink)",
       "{{uplink}}",
       "%uplink%"
     ],
     "correct": [
       1
     ],
-    "explanation": "The normalized-interface mapping field accepts metadata variables entered manually as $(variable_name). The guide specifically states that this field lacks the variable selection window.",
+    "explanation": "The normalized-interface mapping field accepts metadata variables entered manually as \\$(variable_name). The guide specifically states that this field lacks the variable selection window.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/164838/configuring-normalized-interface-per-platform-mapping-rules",
       "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-platform mapping rules",
@@ -163,24 +163,24 @@
   {
     "sourceId": "FMGA-OBJ-008",
     "domain": "fmgObjects",
-    "skill": "forceDeletionProtection",
+    "skill": "deployNormalizedMappingChanges",
     "format": "single",
-    "stem": "Which setting prevents administrators from deleting objects that policies or other objects still reference?",
+    "stem": "Which operation applies revised normalized-interface platform rules to the affected managed FortiGate devices?",
     "options": [
-      "partial-install disable",
-      "default-mapping disable",
-      "workspace-mode normal",
-      "objects-force-deletion disable"
+      "Retrieve device configuration",
+      "Save an ADOM revision",
+      "Refresh device status",
+      "Reinstall affected packages"
     ],
     "correct": [
       3
     ],
-    "explanation": "Disabling objects-force-deletion prevents deletion of used objects. Partial install controls object installation, not whether referenced objects may be deleted.",
+    "explanation": "Changing a normalized-interface mapping modifies the object and affected packages. Reinstall those packages to deliver the changes to their devices; retrieving configuration reads in the opposite direction.",
     "source": {
-      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/322714/remove-an-object",
-      "title": "FortiManager 7.6.1 Administration Guide: Remove an object",
-      "locator": "Deleting used objects, CLI setting and final paragraph",
-      "fact": "config system admin setting: set objects-force-deletion disable prevents deletion of used objects; default is enable."
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/164838/configuring-normalized-interface-per-platform-mapping-rules",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-platform mapping rules",
+      "locator": "Opening two paragraphs",
+      "fact": "Changing mapping rules modifies the object and sets affected policy packages to Modified; reinstall affected packages to provide the changes to the device."
     }
   },
   {
@@ -232,24 +232,24 @@
   {
     "sourceId": "FMGA-OBJ-011",
     "domain": "fmgObjects",
-    "skill": "enablePartialObjectInstall",
+    "skill": "duplicateObjectsDuringImport",
     "format": "single",
-    "stem": "Which global CLI setting makes Install Object(s) available for objects already used by managed devices?",
+    "stem": "What does the import wizard do with duplicate objects detected while processing policy dependencies?",
     "options": [
-      "workspace-mode normal",
-      "lock-preempt enable",
-      "partial-install enable",
-      "workspace-unlock-after-install enable"
+      "Imports renamed copies",
+      "Replaces existing definitions",
+      "Leaves them unimported",
+      "Merges their address ranges"
     ],
     "correct": [
       2
     ],
-    "explanation": "Partial install must be enabled with set partial-install enable under config system global. Workspace locking settings do not enable this object-install action.",
+    "explanation": "The import wizard does not import duplicates. Conflicting definitions instead require choosing a FortiGate or FortiManager value.",
     "source": {
-      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/271400/installing-objects",
-      "title": "FortiManager 7.6.1 Administration Guide: Installing objects",
-      "locator": "Opening paragraph and To enable partial install",
-      "fact": "Partial install must be enabled in the CLI for manual object installation: config system global; set partial-install enable."
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+      "locator": "Object dependency and conflict paragraph",
+      "fact": "The object page searches for dependencies and reports conflicts; duplicates will not be imported."
     }
   },
   {
@@ -512,20 +512,20 @@
   {
     "sourceId": "FMGA-OBJ-022",
     "domain": "fmgObjects",
-    "skill": "partialObjectInstallOutcomes",
+    "skill": "objectCliConfigurationContexts",
     "format": "matrix",
-    "stem": "Match each partial-install case to what FortiManager displays. Responses may be used more than once:",
+    "stem": "Match each CLI setting to the configuration context containing it. Contexts may be used more than once:",
     "rows": [
-      "Target list for an object not used in any policy",
-      "Install Preview for an object with invalid configuration",
-      "Install Preview for metadata variables used in an object",
-      "Policy package status after an object is installed separately"
+      "set partial-install enable",
+      "set objects-force-deletion disable",
+      "set defmap-intf \"port3\"",
+      "set extip 172.18.26.100 in a device-specific VIP mapping"
     ],
     "columns": [
-      "No record found",
-      "Configuration errors",
-      "Resolved real values",
-      "Modified"
+      "config system global",
+      "config system admin setting",
+      "config dynamic interface",
+      "config firewall vip > config dynamic_mapping"
     ],
     "correct": [
       0,
@@ -533,12 +533,12 @@
       2,
       3
     ],
-    "explanation": "Unused objects show no target records, and invalid configurations produce preview errors. Metadata variables appear as actual values in the preview; partial object installation leaves packages marked modified until their next installation.",
+    "explanation": "Partial installation is a global setting, while forced object deletion belongs to administrator settings. A normalized interface uses defmap-intf at its object level; a VIP external address override belongs inside its per-device dynamic_mapping entry.",
     "source": {
-      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/271400/installing-objects",
-      "title": "FortiManager 7.6.1 Administration Guide: Installing objects",
-      "locator": "To install objects to devices, notes after Install Preview and final status paragraph",
-      "fact": "Row 1: unused-in-policy object device list displays No record found. Row 2: invalid configuration causes Install Preview to display configuration errors. Row 3: metadata variables in Install Preview display the real value. Row 4: after object installation, policy packages are flagged modified until the next package installation."
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/267078/per-device-and-per-platform-dynamic-mapping",
+      "title": "FortiManager 7.6.1 Administration Guide: Per-device and per-platform dynamic mapping",
+      "locator": "Dynamic mapping examples: Example 1 Dynamic VIP and Example 3 Dynamic Interface; row 1 Installing objects (271400), To enable partial install; row 2 Remove an object (322714), Deleting used objects",
+      "fact": "Row 1: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/271400/installing-objects shows partial-install under config system global. Row 2: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/322714/remove-an-object shows objects-force-deletion under config system admin setting. Row 3: Example 3 sets defmap-intf in config dynamic interface, before config dynamic_mapping. Row 4: Example 1 sets extip in a per-device entry under config firewall vip > config dynamic_mapping."
     }
   },
   {

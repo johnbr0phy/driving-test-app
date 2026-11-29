@@ -1,0 +1,1082 @@
+[
+  {
+    "sourceId": "FMGA-TRB-001",
+    "domain": "fmgTrouble",
+    "skill": "unknownWithoutRevision",
+    "format": "single",
+    "stem": "A newly added model has no generated revision. Which configuration status can FortiManager display?",
+    "options": [
+      "Unknown",
+      "Conflict",
+      "Auto-update",
+      "Out of Sync"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Unknown can reflect the absence of a generated revision. It does not necessarily mean that conflicting edits were made.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/804314/viewing-configuration-status",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration status",
+      "locator": "Config Status table, Unknown",
+      "fact": "Unknown may occur when no revision is generated, as with an added model device, or when the connection goes down."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-002",
+    "domain": "fmgTrouble",
+    "skill": "centralOverwriteDeviceChange",
+    "format": "single",
+    "stem": "A per-device policy edit disappears after package installation. Which database behavior explains this?",
+    "options": [
+      "Automatic expiration of local revisions",
+      "Central settings overwrite corresponding entries",
+      "Device changes require matching timestamps",
+      "Policy names are regenerated during retrieval"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A policy-package push overwrites corresponding device-database settings with centrally generated settings. Direct changes there can therefore be replaced during installation.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/470303/indirect-device-database-editing",
+      "title": "FortiManager 7.6.1 Administration Guide: Indirect device database editing",
+      "locator": "Paragraph beginning Any configuration",
+      "fact": "Central modules push generated settings to the device database on the next policy package install, overwriting existing configuration for those settings."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-003",
+    "domain": "fmgTrouble",
+    "skill": "deviceEditNotInstalled",
+    "format": "single",
+    "stem": "An interface address was edited in Device Manager, but the FortiGate still uses its old address. Why?",
+    "options": [
+      "The ADOM must be recreated",
+      "The device must be authorized again",
+      "The change has not been installed",
+      "The revision must be renamed"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Editing the device database does not immediately change the FortiGate. The changes must be installed to the managed device.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/60090/direct-device-database-editing",
+      "title": "FortiManager 7.6.1 Administration Guide: Direct device database editing",
+      "locator": "Paragraph beginning After you change",
+      "fact": "After editing device-database settings, install the changes to the device; installation compares configurations and installs or removes differences."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-004",
+    "domain": "fmgTrouble",
+    "skill": "mvcFirmwareUpgradeBlocked",
+    "format": "single",
+    "stem": "FortiManager rejects a cluster firmware upgrade and reports Local Only HA Upgrade Mode. What explains this?",
+    "options": [
+      "Missing system-template assignment",
+      "Identical member priority values",
+      "Unassigned global policy package",
+      "Multi-version cluster operation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "FortiManager prevents upgrades of FortiGate HA clusters operating in MVC mode. The local-only upgrade mode is the documented indicator in this workflow.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/644092/firmware-upgrades-prevented-for-fortigate-ha-clusters-in-mvc-mode",
+      "title": "FortiManager 7.6.1 Administration Guide: Firmware upgrades prevented for FortiGate HA clusters in MVC mode",
+      "locator": "Opening paragraph and example, local-only upgrade mode",
+      "fact": "FortiManager detects MVC-enabled HA clusters, warns and prevents firmware upgrades; the example uses upgrade-mode local-only."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-005",
+    "domain": "fmgTrouble",
+    "skill": "migrationMissingDeviceCredentials",
+    "format": "single",
+    "stem": "Tunnel reclamation fails after a FortiManager license migration for FortiGate-initiated onboarding. What may be missing?",
+    "options": [
+      "FortiGate administrator credentials",
+      "ADOM metadata field definitions",
+      "FortiGuard update-server priority",
+      "FortiGate cluster heartbeat addresses"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "FortiManager may not have stored the FortiGate administrator credentials during this onboarding path. Update valid credentials before reclaiming the tunnel.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/453870/appendix-c-re-establishing-the-fgfm-tunnel-after-vm-license-migration",
+      "title": "FortiManager 7.6.1 Administration Guide: Appendix C - Re-establishing the FGFM tunnel after VM license migration",
+      "locator": "FGFM connection established through FortiGate",
+      "fact": "With FortiGate-initiated onboarding and FortiManager authorization, FortiManager may lack the device administrator username and password; update them before reclaiming the tunnel after license migration."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-006",
+    "domain": "fmgTrouble",
+    "skill": "refreshFgfmStatus",
+    "format": "single",
+    "stem": "Which FortiManager command refreshes Device Manager's view of FGFM status without requesting tunnel reclamation?",
+    "options": [
+      "execute fgfm reclaim-dev-tunnel",
+      "execute fgfm resync-dev-status",
+      "execute device replace user",
+      "diagnose debug application dump"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "resync-dev-status synchronizes the FGFM status displayed in Device Manager. reclaim-dev-tunnel requests a different operation.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/861511/fgfm",
+      "title": "FortiManager 7.6.1 CLI Reference: Fgfm",
+      "locator": "fgfm resync-dev-status",
+      "fact": "execute fgfm resync-dev-status resynchronizes FGFM status to Device Manager; the device name is optional."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-007",
+    "domain": "fmgTrouble",
+    "skill": "findHighCpuProcess",
+    "format": "single",
+    "stem": "Which FortiManager view identifies individual running processes responsible for high CPU or memory consumption?",
+    "options": [
+      "Configuration Revision History",
+      "Policy Package Diff",
+      "Process Monitor",
+      "FortiGuard Service Status"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Process Monitor associates resource consumption with individual processes. A revision comparison cannot identify the process consuming CPU.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/123719/using-the-process-monitor",
+      "title": "FortiManager 7.6.1 Administration Guide: Using the process monitor",
+      "locator": "Opening paragraph",
+      "fact": "Process Monitor shows running processes with CPU and memory usage and disk I/O; administrators can sort, filter and terminate processes."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-008",
+    "domain": "fmgTrouble",
+    "skill": "vmDiskCapacityWarning",
+    "format": "single",
+    "stem": "FortiManager VM reports insufficient allocated storage although some disk space is free. Which condition can trigger this?",
+    "options": [
+      "Disk usage below the warning threshold",
+      "Absence of a configured RAID controller",
+      "Multiple saved device configurations",
+      "Allocation below the licensed amount"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The widget can warn because allocated disk capacity is below the licensed amount. Free space within that allocation does not establish adequate provisioned capacity.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/625548/system-resources-widget",
+      "title": "FortiManager 7.6.1 Administration Guide: System resources widget",
+      "locator": "Paragraph beginning On VMs",
+      "fact": "VM warnings appear when allocated hard-drive space is less than the licensed amount, or assigned memory/CPUs are too low."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-009",
+    "domain": "fmgTrouble",
+    "skill": "individualCpuInspection",
+    "format": "single",
+    "stem": "Averages hide a busy CPU on FortiManager. How can the System Resources widget show individual processors?",
+    "options": [
+      "Click the real-time CPU chart",
+      "Open a configuration revision",
+      "Select the disk history view",
+      "Export the notification list"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Clicking the CPU chart in Real-Time display exposes individual CPU usage. An average can hide an imbalance between processors.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/625548/system-resources-widget",
+      "title": "FortiManager 7.6.1 Administration Guide: System resources widget",
+      "locator": "Final paragraph",
+      "fact": "In Real-Time display, clicking the CPU chart shows individual CPU usage; clicking again returns to the standard view."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-010",
+    "domain": "fmgTrouble",
+    "skill": "ipv4FgfmFirewallPort",
+    "format": "single",
+    "stem": "An intervening firewall blocks IPv4 management sessions. Which destination service must be reachable on FortiManager?",
+    "options": [
+      "UDP 541",
+      "TCP 541",
+      "TCP 5199",
+      "UDP 9443"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "IPv4 FGFM uses TCP port 541. UDP 9443 is not the SSL management-session listener.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/621612/protocol-components",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol components",
+      "locator": "Opening paragraphs",
+      "fact": "IPv4 FGFM runs over SSL using TCP/541; FortiManager listens on TCP port 541 for incoming session requests."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-011",
+    "domain": "fmgTrouble",
+    "skill": "keepAliveLossThreshold",
+    "format": "single",
+    "stem": "At default FGFM timing, how many consecutive missing keep-alive messages cause FortiManager to consider a device offline?",
+    "options": [
+      "Two messages",
+      "Five messages",
+      "Three messages",
+      "Six messages"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "At the documented default timing, three consecutive missed messages cause the offline determination. This is six minutes at the default two-minute interval.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/579138/keep-alive-messages",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Keep alive messages",
+      "locator": "Opening paragraph",
+      "fact": "FortiGate sends keep-alive messages every120seconds; after three consecutive misses (360seconds) FortiManager considers it unreachable or offline."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-012",
+    "domain": "fmgTrouble",
+    "skill": "keepAliveScalingCost",
+    "format": "single",
+    "stem": "What tradeoff accompanies a shorter FGFM keep-alive interval when FortiManager manages many FortiGates?",
+    "options": [
+      "Longer device-failure detection",
+      "Fewer database update requests",
+      "Reduced certificate validation",
+      "Higher processing overhead"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A shorter interval improves failure detection but adds processing work across many devices. It is not a free scaling improvement.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/579138/keep-alive-messages",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Keep alive messages",
+      "locator": "Customizing the Keep-Alive settings",
+      "fact": "Shorter intervals detect failures faster but can generate substantial FortiManager processing overhead when managing many devices."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-013",
+    "domain": "fmgTrouble",
+    "skill": "certificateSerialMismatch",
+    "format": "single",
+    "stem": "FortiGate receives a valid FortiManager certificate, but its serial differs from the authentication message. What follows?",
+    "options": [
+      "Authentication fails",
+      "Management begins read-only",
+      "The serial is silently replaced",
+      "The tunnel switches to SSH"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The serial in the authentication message must match the certificate. Certificate validity alone does not make the authentication succeed.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/328789/fortigate-to-fortimanager-authentication",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fortigate to fortimanager authentication",
+      "locator": "Authentication checklist and failure paragraph",
+      "fact": "FortiGate compares message serial to certificate serial, checks its allowed serial table, and validates certificate; any failure rejects management."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-014",
+    "domain": "fmgTrouble",
+    "skill": "newSessionAuthentication",
+    "format": "single",
+    "stem": "When is certificate authentication repeated after a managed FortiGate loses and restores its FGFM connection?",
+    "options": [
+      "At the next ADOM backup",
+      "At the start of the new SSL session",
+      "At the next firmware download",
+      "At the next administrator login"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Every new SSL session starts with authentication. The device does not wait for a firmware download or administrator login.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/328789/fortigate-to-fortimanager-authentication",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fortigate to fortimanager authentication",
+      "locator": "Paragraph after authentication checklist",
+      "fact": "The authentication process occurs at the start of any new SSL session."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-015",
+    "domain": "fmgTrouble",
+    "skill": "detectNatMismatch",
+    "format": "single",
+    "stem": "How does FortiManager detect that a connected FortiGate is behind address translation?",
+    "options": [
+      "Compares device and ADOM versions",
+      "Counts simultaneous FGFM sockets",
+      "Compares declared and remote IP addresses",
+      "Checks the policy package checksum"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The declared and observed remote IP addresses reveal address translation. ADOM versions and policy checksums do not determine NAT placement.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/810568/protocol-operation-on-fortimanager",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol operation on fortimanager",
+      "locator": "Second paragraph",
+      "fact": "FortiManager compares the FortiGate declared IP address with the actual remote IP address to determine NAT presence."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-016",
+    "domain": "fmgTrouble",
+    "skill": "differentiateNatDevices",
+    "format": "single",
+    "stem": "Several FortiGates share a translated public address. How does FortiManager distinguish their tunnel destinations?",
+    "options": [
+      "Shares one policy-package identifier",
+      "Uses each administrator login port",
+      "Assigns matching physical interface names",
+      "Allocates unique internal IP addresses"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "FortiManager allocates distinct internal-use addresses for the tunnels. Sharing a translated public address does not merge the devices into one destination.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/810568/protocol-operation-on-fortimanager",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol operation on fortimanager",
+      "locator": "Third and fourth paragraphs",
+      "fact": "FortiManager assigns unique internal-use IP addresses to FortiGates behind NAT to distinguish and route to each over SSL."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-017",
+    "domain": "fmgTrouble",
+    "skill": "publicAddressStillTunneled",
+    "format": "single",
+    "stem": "A FortiGate has a directly reachable public address. How does FortiManager send its management traffic?",
+    "options": [
+      "Through the secure tunnel",
+      "Through unencrypted direct sockets",
+      "Through a mandatory IPsec overlay",
+      "Through the FortiGuard download service"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Management traffic continues to use the secure tunnel even without NAT. Direct routability does not replace that tunnel with unencrypted sessions.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/810568/protocol-operation-on-fortimanager",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Protocol operation on fortimanager",
+      "locator": "Paragraph beginning Regardless whether",
+      "fact": "FortiManager always sends management traffic through the secure tunnel regardless of whether the FortiGate is behind NAT."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-018",
+    "domain": "fmgTrouble",
+    "skill": "bothPrivateNetworks",
+    "format": "single",
+    "stem": "Both appliances occupy separate private networks behind NAT. What must be configured on at least one side?",
+    "options": [
+      "Matching interface names",
+      "Virtual IP mapping",
+      "Identical private subnets",
+      "Shared HA cluster priority"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A Virtual IP on one side provides the required reachable mapping. Giving both networks the same private subnet does not create that reachability.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/971952/scenario-5-both-devices-behind-nat",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Scenario 5 both devices behind nat",
+      "locator": "Entire scenario",
+      "fact": "With FortiManager and FortiGate on different private networks behind NAT, a Virtual IP must be set up on one side."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-019",
+    "domain": "fmgTrouble",
+    "skill": "managementAddressRollbackTimer",
+    "format": "single",
+    "stem": "A management-address change breaks FortiGate connectivity. Which statement describes the documented 15-minute recovery timer?",
+    "options": [
+      "Extended by each failed policy install",
+      "Configured under the system template",
+      "Hardcoded and cannot be disabled",
+      "Reset by selecting Refresh in Device Manager"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The protocol guide states that this timer is fixed and cannot be disabled. It is distinct from the configurable option that permits a reboot during installation rollback.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/673377/making-changes-to-the-fortigate-management-ip-address",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Making changes to the fortigate management ip address",
+      "locator": "Both paragraphs",
+      "fact": "If a management-IP change breaks connectivity, after15minutes FortiGate reverts to the last known good configuration; the timer is hardcoded and cannot be configured or disabled."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-020",
+    "domain": "fmgTrouble",
+    "skill": "restrictedCentralManagementField",
+    "format": "single",
+    "stem": "A database script changing system central-management fmg returns \"not allowed to change\". Which target can apply it?",
+    "options": [
+      "Device Database",
+      "Policy Package or ADOM Database",
+      "Provisioning CLI Template",
+      "Remote FortiGate Directly (via CLI)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "These central-management fields are protected from database scripts and CLI templates. A script run directly on the remote FortiGate is the documented alternative.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+      "locator": "Final paragraphs on system central-management",
+      "fact": "fmg and other listed central-management fields cannot be changed by database scripts or CLI templates; use a CLI script targeting Remote FortiGate Directly (via CLI)."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-021",
+    "domain": "fmgTrouble",
+    "skill": "consolePagingScriptStall",
+    "format": "single",
+    "stem": "A long remote script stops at a screenful of output. Which FortiGate console setting should be checked?",
+    "options": [
+      "console-output standard",
+      "admin-scp enable",
+      "gui-theme mariner",
+      "hostname default"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "console-output must be standard for these scripts. Paging can leave the device and FortiManager waiting for each other.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+      "locator": "Paragraph beginning Before using scripts",
+      "fact": "Set console-output to standard or scripts and output longer than one screen will not execute or display correctly."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-022",
+    "domain": "fmgTrouble",
+    "skill": "tclImportedAsCli",
+    "format": "single",
+    "stem": "A Tcl file imported through Import CLI Script fails to run. Which import method preserves its intended type?",
+    "options": [
+      "GUI template import with a .txt extension",
+      "CLI execute fmscript import with TCL type",
+      "GUI policy import with full object selection",
+      "CLI execute fgfm reclaim-dev-tunnel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Use execute fmscript import through the CLI with the Tcl type. The GUI CLI import treats the file as ordinary CLI script content.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/354799/import-a-script",
+      "title": "FortiManager 7.6.1 Administration Guide: Import a script",
+      "locator": "Importing Tcl scripts",
+      "fact": "Tcl scripts must be imported via FortiManager CLI using FTP/SCP and TCL type; GUI Import CLI Script imports them as CLI and they will not work correctly."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-023",
+    "domain": "fmgTrouble",
+    "skill": "unknownActionPreviousLine",
+    "format": "single",
+    "stem": "A remote script reports \"unknown action\" after entering an object context. Which line should be examined first?",
+    "options": [
+      "Last successful installation comment",
+      "First scheduled execution timestamp",
+      "Preceding context-selection command",
+      "Next device-group assignment"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The error can result from the previous context-selection line failing. The displayed line may be interpreted in the wrong context as a result.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+      "locator": "Error Messages, unknown action",
+      "fact": "unknown action generally indicates the previous line was not executed, especially when that line accesses an object such as config router static."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-024",
+    "domain": "fmgTrouble",
+    "skill": "scriptParseErrorCause",
+    "format": "single",
+    "stem": "A script returns \"command parse error\" for a specific line. Which problem commonly produces this?",
+    "options": [
+      "Unassigned provisioning template",
+      "Different device display name",
+      "Pending administrator approval",
+      "Misspelled keyword or invalid command format"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Check spelling and command structure on the failing line. A template assignment is not the documented explanation for this parsing error.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+      "locator": "Error Messages, command parse error",
+      "fact": "command parse error means the line could not be parsed as a valid FortiGate CLI command, commonly because of misspelled keywords or incorrect format."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-025",
+    "domain": "fmgTrouble",
+    "skill": "scriptFailedMinusOne",
+    "format": "single",
+    "stem": "A synchronized FortiGate returns \"Device branch7 failed-1\". Which script defect should be checked?",
+    "options": [
+      "Missing or erroneous end statement",
+      "Duplicate revision description",
+      "Unselected provisioning-template preview",
+      "Empty device-group comment"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For a synchronized device, inspect the script ending and its end statement. The guide also names lack of synchronization as another possible cause.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+      "locator": "Error Messages, Device XXX failed-1",
+      "fact": "Device XXX failed-1 usually indicates a problem at the end of the script, such as a missing or erroneous end statement; it can also occur if the device is unsynchronized."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-026",
+    "domain": "fmgTrouble",
+    "skill": "missingTemplateVariables",
+    "format": "single",
+    "stem": "A device has an X beside its name during CLI-template assignment. What can block installation?",
+    "options": [
+      "No firmware upgrade is scheduled",
+      "Required metadata values are unset",
+      "Its inventory name differs from hostname",
+      "The device belongs to a nested group"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The X can identify missing required metadata values. Hovering over the icon shows which values have not been set.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/984179/assigning-cli-templates-to-managed-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Assigning CLI templates to managed devices",
+      "locator": "Step3 note about X icon",
+      "fact": "A device missing required script meta variables shows an X and cannot have the script installed; hovering reveals missing variables."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-027",
+    "domain": "fmgTrouble",
+    "skill": "legacyLoginTopology",
+    "format": "single",
+    "stem": "FortiManager can reach a FortiGate, but the browser authorization popup cannot. Which onboarding choice addresses this topology?",
+    "options": [
+      "Enable automatic model linking",
+      "Assign a local certificate template",
+      "Use legacy login",
+      "Import an ADOM revision"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Legacy login avoids the browser popup connection requirement in this topology. Creating a model is a different onboarding approach.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/824556/adding-online-devices-using-discover-mode-and-legacy-login",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode and legacy login",
+      "locator": "Opening paragraphs",
+      "fact": "For FortiOS7.0.0andlater legacy login is useful where browser popup authorization cannot connect to online FortiGate devices."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-028",
+    "domain": "fmgTrouble",
+    "skill": "offlineModeDiscoveryBlocked",
+    "format": "single",
+    "stem": "An online FortiGate is unreachable from Discover Device while FortiManager offline mode is enabled. What explains this?",
+    "options": [
+      "The device must have a different hostname",
+      "The ADOM must contain a policy package",
+      "The cluster requires a reserved interface",
+      "Offline mode prevents device discovery"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "FortiManager cannot discover devices in offline mode. The device being online does not override the manager's offline setting.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/398671/adding-online-devices-using-discover-mode",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode",
+      "locator": "Paragraph beginning FortiManager cannot communicate",
+      "fact": "Offline mode prevents FortiManager communicating with FortiGate and discovering devices."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-029",
+    "domain": "fmgTrouble",
+    "skill": "modelExistingPasswordFailure",
+    "format": "single",
+    "stem": "Initial auto-push fails for a model with an existing admin password. What must FortiManager have first?",
+    "options": [
+      "Imported configuration or configured password",
+      "A disabled local administrator account",
+      "A different model-device serial number",
+      "An empty policy package in the ADOM"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Import the existing configuration or configure the password in FortiManager before the initial push. It cannot unset an existing FortiGate admin password without knowing that password.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Paragraphs beginning When adding a model device",
+      "fact": "For a model configured with an admin password, import existing configuration or set the password in FortiManager before first push; otherwise installation fails because it cannot unset the password without knowing it."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-030",
+    "domain": "fmgTrouble",
+    "skill": "interfaceActionPlatformMismatch",
+    "format": "single",
+    "stem": "An interface action previews successfully for one platform but errors on another. What should be checked?",
+    "options": [
+      "Whether both use the same ADOM name",
+      "Whether the selected port type exists",
+      "Whether both use the same DNS servers",
+      "Whether the template comment is filled"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Check that the selected platform has the interface port type required by the action. Successful preview on another platform does not establish that compatibility.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/760182/previewing-interface-actions",
+      "title": "FortiManager 7.6.1 Administration Guide: Previewing interface actions",
+      "locator": "Post Action Preview examples",
+      "fact": "Previewing an interface action on a platform without the same port type displays an error; a matching type previews successfully."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-031",
+    "domain": "fmgTrouble",
+    "skill": "optimalInstallVerification",
+    "format": "single",
+    "stem": "What does verify-install optimal check during FortiManager deployment, according to the CLI reference?",
+    "options": [
+      "Administrator session timeout",
+      "FortiGuard license expiration",
+      "Command errors",
+      "Template group membership"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The optimal setting verifies installation for command errors. It is not a general license or template-membership check.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+      "title": "FortiManager 7.6.1 CLI Reference: Dm",
+      "locator": "verify-install description",
+      "fact": "verify-install optimal verifies installation for command errors; enable always verifies and disable disables verification."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-032",
+    "domain": "fmgTrouble",
+    "skill": "mergeAfterRemoteScript",
+    "format": "single",
+    "stem": "Which system dm setting substitutes configuration merging for a full retrieve after a remote script runs?",
+    "options": [
+      "force-remote-diff enable",
+      "log-autoupdate enable",
+      "skip-scep-check enable",
+      "conf-merge-after-script enable"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "conf-merge-after-script changes the post-script handling to a merge. force-remote-diff controls installation comparison instead.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+      "title": "FortiManager 7.6.1 CLI Reference: Dm",
+      "locator": "conf-merge-after-script",
+      "fact": "conf-merge-after-script enables merging configuration after a remote script instead of a full retrieve; default disable."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-033",
+    "domain": "fmgTrouble",
+    "skill": "installRetryDelay",
+    "format": "single",
+    "stem": "With retries enabled, which system dm setting controls the wait after a failed configuration installation?",
+    "options": [
+      "retry-intvl",
+      "install-image-timeout",
+      "fgfm_keepalive_itvl",
+      "nr-retry"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "retry-intvl controls the delay between attempts. nr-retry controls how many times FortiManager retries.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+      "title": "FortiManager 7.6.1 CLI Reference: Dm",
+      "locator": "retry-intvl",
+      "fact": "retry-intvl is the interval before another configuration-installation attempt after a failure; nr-retry controls the number of attempts."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-034",
+    "domain": "fmgTrouble",
+    "skill": "scriptCountLimit",
+    "format": "single",
+    "stem": "FortiManager refuses to save another script after many were created. What documented limit should be investigated?",
+    "options": [
+      "Maximum ADOM revision age",
+      "Maximum number of stored scripts",
+      "Maximum managed interface speed",
+      "Maximum policy-block nesting depth"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The guide identifies a limit on stored scripts. Removing an obsolete script can make space for the new one.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
+      "locator": "Troubleshooting Tips",
+      "fact": "FortiManager has a limit on the number of scripts; removing an old script may permit saving the current one."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-035",
+    "domain": "fmgTrouble",
+    "skill": "inspectActiveDebugLevels",
+    "format": "single",
+    "stem": "Which command shows the current active debug-level settings when diagnosing excessive FortiManager diagnostic output?",
+    "options": [
+      "diagnose debug reset",
+      "diagnose debug application dump",
+      "diagnose debug info",
+      "diagnose debug sysinfo"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "debug info displays the active debug-level settings. debug reset changes those settings rather than simply reporting them.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+      "title": "FortiManager 7.6.1 CLI Reference: Debug",
+      "locator": "debug info",
+      "fact": "diagnose debug info shows active debug-level settings."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-036",
+    "domain": "fmgTrouble",
+    "skill": "fgfmDebugMultipleDevices",
+    "format": "single",
+    "stem": "How are multiple device names supplied to the fgfmsd application debug filter on FortiManager?",
+    "options": [
+      "Joined by slash characters",
+      "Listed as separate port numbers",
+      "Written as a wildcard-only expression",
+      "Separated by commas"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Separate multiple device names with commas in the fgfmsd filter. An empty string instead clears that filter.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+      "title": "FortiManager 7.6.1 CLI Reference: Debug",
+      "locator": "debug application fgfmsd",
+      "fact": "fgfmsd supports a device-name filter; multiple device names are separated by commas and an empty string resets it."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-037",
+    "domain": "fmgTrouble",
+    "skill": "oneStartCoreDump",
+    "format": "single",
+    "stem": "Which coredump subcommand enables capture only the next time a particular daemon starts?",
+    "options": [
+      "enable-once",
+      "enable-pid",
+      "crash-pid",
+      "upload"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "enable-once applies to the next daemon start. enable-pid targets a process that is already running.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+      "title": "FortiManager 7.6.1 CLI Reference: Debug",
+      "locator": "debug coredump, enable-once",
+      "fact": "enable-once enables a daemon core dump the next time it starts, one time only."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-038",
+    "domain": "fmgTrouble",
+    "skill": "systemInfoLogCadence",
+    "format": "single",
+    "stem": "With diagnose debug sysinfo-log enabled, how frequently does FortiManager generate a system-information log file?",
+    "options": [
+      "Every 30 seconds",
+      "Every 2 minutes",
+      "Every 15 minutes",
+      "Every 60 minutes"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The documented interval is two minutes. This is the cadence of system-information log generation, not an FGFM timeout.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+      "title": "FortiManager 7.6.1 CLI Reference: Debug",
+      "locator": "debug sysinfo-log",
+      "fact": "diagnose debug sysinfo-log generates one system-information log file every two minutes."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-039",
+    "domain": "fmgTrouble",
+    "skill": "cliTemplateOperationalCommands",
+    "format": "single",
+    "stem": "A CLI template contains an execute command that will not run. Which limitation explains the failure?",
+    "options": [
+      "Templates require encrypted script files",
+      "Templates cannot use device meta fields",
+      "Templates exclude operational commands",
+      "Templates require a global policy package"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "CLI templates do not support execute or diagnose commands. Device metadata is supported and is not the cause described here.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/759109/cli-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: CLI templates",
+      "locator": "Paragraph beginning CLI templates do not support",
+      "fact": "CLI templates do not support execute and diagnose commands; they work with device and device VDOM meta fields."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-040",
+    "domain": "fmgTrouble",
+    "skill": "configurationStatusDiagnosis",
+    "format": "matrix",
+    "stem": "Match each configuration condition to Device Manager's status. Statuses may be used more than once:",
+    "rows": [
+      "Changes exist on FortiManager and have not reached the managed device",
+      "Changes on FortiGate were automatically retrieved to the manager",
+      "Changes exist on FortiGate and have not synchronized to the manager",
+      "Changes exist on both sides without automatic synchronization"
+    ],
+    "columns": [
+      "Auto-update",
+      "Conflict",
+      "Modified",
+      "Out of Sync"
+    ],
+    "correct": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "explanation": "Modified identifies pending manager-side changes, while Out of Sync identifies unsynchronized device-side changes. Automatically retrieved changes show Auto-update; unresolved changes on both sides can show Conflict.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/804314/viewing-configuration-status",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration status",
+      "locator": "Config Status table: Modified, Auto-update, Out of Sync, Conflict",
+      "fact": "Modified: changes on FortiManager unsynchronized. Auto-update: device changes auto-synced. Out of Sync: device changes not synced. Conflict: changes on both sides not auto-synced (or install failed)."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-041",
+    "domain": "fmgTrouble",
+    "skill": "diagnosticApplicationRoles",
+    "format": "matrix",
+    "stem": "Choose the diagnose debug application selector for each investigation. Selectors may be used more than once:",
+    "rows": [
+      "Trace the deployment manager",
+      "Inspect the dynamic data monitor for one device",
+      "Trace deployment-manager SSH activity",
+      "Inspect real-time monitoring activity"
+    ],
+    "columns": [
+      "ddmd",
+      "rtmmond",
+      "depmanager",
+      "dmssh"
+    ],
+    "correct": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "explanation": "The deployment manager uses depmanager, with dmssh for its SSH activity. ddmd targets the dynamic data monitor, while rtmmond targets real-time monitoring.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+      "title": "FortiManager 7.6.1 CLI Reference: Debug",
+      "locator": "debug application descriptions: depmanager, ddmd, dmssh, rtmmond",
+      "fact": "depmanager is deployment manager; ddmd is dynamic data monitor and accepts a device-name filter; dmssh is deployment manager SSH; rtmmond is real-time monitor."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-042",
+    "domain": "fmgTrouble",
+    "skill": "deploymentTimeoutDefaults",
+    "format": "matrix",
+    "stem": "Match each system dm setting to its documented default duration. Durations may be used more than once:",
+    "rows": [
+      "fgfm-auto-retrieve-timeout",
+      "install-image-timeout",
+      "install-fds-timeout",
+      "install-tunnel-retry-itvl"
+    ],
+    "columns": [
+      "60 seconds",
+      "10 minutes",
+      "30 minutes",
+      "60 minutes"
+    ],
+    "correct": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "explanation": "Auto-retrieve waits up to 30 minutes by default, and image transfer plus upgrade up to 60 minutes. The update wait is 10 minutes; the install tunnel-retry interval is 60 seconds.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
+      "title": "FortiManager 7.6.1 CLI Reference: Dm",
+      "locator": "Variable descriptions for the four named timeout settings",
+      "fact": "Defaults: fgfm-auto-retrieve-timeout1800seconds; install-image-timeout3600seconds; install-fds-timeout10minutes; install-tunnel-retry-itvl60seconds."
+    }
+  },
+  {
+    "sourceId": "FMGA-TRB-043",
+    "domain": "fmgTrouble",
+    "skill": "fgfmRecoveryStateChanges",
+    "format": "matrix",
+    "stem": "Identify what supplies the configuration at each stage of FGFM installation recovery:",
+    "rows": [
+      "Initial application of the proposed change",
+      "First recovery attempt after management connectivity fails",
+      "Reboot recovery after connectivity still fails, when reboot is allowed",
+      "Preparation of the reverse changes before installation"
+    ],
+    "columns": [
+      "Set commands applied in memory",
+      "Unset commands applied by FortiGate",
+      "Previous saved configuration file",
+      "Unset commands supplied by FortiManager"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "FortiManager supplies both forward and reverse commands. FortiGate first applies the change in memory, then tries the reverse commands after a connectivity loss, with optional reboot recovery from the saved configuration.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/141304/fgfm-recovery-logic",
+      "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Fgfm recovery logic",
+      "locator": "For each install and numbered FortiGate recovery logic",
+      "fact": "FortiManager sends set commands and reverse unset commands. FortiGate initially applies set commands in memory; on lost FGFM it applies unset; if still down and reboot allowed, reboot recovers the prior configuration file."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-007",
+    "domain": "fmgTrouble",
+    "skill": "initialRevisionDiffOrdering",
+    "format": "single",
+    "stem": "Why can the first committed revision show unexpected differences from the initially retrieved configuration?",
+    "options": [
+      "ADOM version mismatch",
+      "Automatic policy renumbering",
+      "Different configuration ordering",
+      "Stored certificate changes"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The initial retrieval preserves the FortiGate configuration order. Device Manager sequences a committed configuration differently, so the initial comparison can show more changes than the administrator made.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/154827/comparing-different-configuration-files",
+      "title": "FortiManager 7.6.1 Administration Guide: Comparing different configuration files",
+      "locator": "Example comparing version/ID 1 and version/ID 2",
+      "fact": "The initially retrieved configuration retains FortiGate ordering; after editing and committing in Device Manager, configuration items are sequenced differently, causing extra differences in the comparison."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-010",
+    "domain": "fmgTrouble",
+    "skill": "selectDebugApplication",
+    "format": "matrix",
+    "stem": "Select the application argument for diagnose debug application for each task. Applications may be used more than once:",
+    "rows": [
+      "Monitor a large database backup sent through FTP",
+      "Monitor a large database restore performed through FTP",
+      "Inspect FortiGuard query processing",
+      "Inspect FortiGuard update processing"
+    ],
+    "columns": [
+      "curl",
+      "fgdsvr",
+      "fgdupd",
+      "fdssvrd"
+    ],
+    "correct": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "explanation": "The curl application provides debugging for large database backups and restores through FTP. FortiGuard query and update processing use fgdsvr and fgdupd respectively; fdssvrd is the FDS server daemon.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
+      "title": "FortiManager 7.6.1 CLI Reference: debug",
+      "locator": "debug application, Variable / Description entries for curl, fgdsvr, fgdupd and fdssvrd",
+      "fact": "Row 1: curl enables debug monitoring for a large database backup via FTP. Row 2: curl enables debug monitoring for a large database restore via FTP. Row 3: fgdsvr sets the debug level of the FortiGuard query daemon. Row 4: fgdupd sets the debug level of the FortiGuard update daemon. fdssvrd sets the debug level of the FDS server daemon."
+    }
+  }
+]

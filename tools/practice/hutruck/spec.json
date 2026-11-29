@@ -1,0 +1,127 @@
+{
+  "examId": "hutruck",
+  "engine": "v1",
+  "stateCode": "HUTRUCK",
+  "idBase": 55600,
+  "prefix": "HUTR",
+  "slug": "hungary-truck-theory",
+  "landingPath": "/hu/c-kategoria-kresz-teszt",
+  "language": "hu",
+  "locale": "hu-HU",
+  "owner": "Közlekedési Alkalmassági és Vizsgaközpont",
+  "name": "C kategóriás elméleti gyakorlóteszt",
+  "outline": "KAV ordinary Category C syllabus version 6, effective 2025-02-26, current owner index read 2026-11-28",
+  "realAssessment": [
+    {
+      "name": "Közlekedési alapismeretek",
+      "questions": 25,
+      "minutes": 25,
+      "passPoints": 30,
+      "maxPoints": 35
+    },
+    {
+      "name": "Szerkezeti és üzemeltetési ismeretek",
+      "questions": 25,
+      "minutes": 25,
+      "passPoints": 21,
+      "maxPoints": 25
+    },
+    {
+      "name": "Munkavédelem, tűzvédelem, szállítás",
+      "questions": 25,
+      "minutes": 25,
+      "passPoints": 21,
+      "maxPoints": 25
+    }
+  ],
+  "passPct": 86,
+  "studyGoal": "Editorial equal-weight 43/50 goal, not equivalent to any official separately scored component",
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "bankSize": 200,
+  "allocation": "Representative mixed practice blocks, not full official exams. 17 traffic/driving,17 mechanics/checks,16 work/fire/transport per block. Internal topic split editorial; official component question counts are equal25. No official internal blueprint published. Untimed equal item scores; no official weighted traffic scoring, separate pass rules, practical driving/routine tests or vendor image/video interface simulated.",
+  "categories": [
+    {
+      "key": "hutTraffic",
+      "label": "Közlekedési szabályok",
+      "segment": "TRA",
+      "perTest": 12,
+      "pool": 48
+    },
+    {
+      "key": "hutDriving",
+      "label": "Vezetéselmélet",
+      "segment": "DRV",
+      "perTest": 5,
+      "pool": 20
+    },
+    {
+      "key": "hutMechanics",
+      "label": "Szerkezet és üzemeltetés",
+      "segment": "MEC",
+      "perTest": 13,
+      "pool": 52
+    },
+    {
+      "key": "hutChecks",
+      "label": "Műszaki ellenőrzések",
+      "segment": "CHK",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "hutSafety",
+      "label": "Munka- és tűzvédelem",
+      "segment": "SAF",
+      "perTest": 8,
+      "pool": 32
+    },
+    {
+      "key": "hutCargo",
+      "label": "Szállítás és rakomány",
+      "segment": "CAR",
+      "perTest": 8,
+      "pool": 32
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Közlekedési szabályok",
+      "categories": [
+        "hutTraffic"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Vezetés és rakomány",
+      "categories": [
+        "hutDriving",
+        "hutCargo"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Szerkezet és üzemeltetés",
+      "categories": [
+        "hutMechanics"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Ellenőrzés és munkabiztonság",
+      "categories": [
+        "hutChecks",
+        "hutSafety"
+      ],
+      "size": 48
+    }
+  ],
+  "steps": 8,
+  "premium": true,
+  "price": {
+    "currency": "HUF",
+    "amount": 3490
+  },
+  "tiger": "existing truck-role tiger, pending eight-image visual verification",
+  "languageReview": "Independent model language/content review required; no human-native claim"
+}

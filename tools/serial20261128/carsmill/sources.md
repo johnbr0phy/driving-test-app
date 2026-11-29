@@ -25,3 +25,7 @@ Actual one-page PDF read. Units and assumptions must be explicit. No safety-load
 ## Exclusions and pending coverage
 
 No exam-administration items, official samples, past papers, province-specific rules or universal claims about manufacturer-specific tolerances. Root incidentally saw three owner examples in the web reader; excluded from author and reviewer packets and not adapted. Balanced operating-principle and diagnostic coverage remains under review. No completed-bank claim.
+
+## Source-depth hold
+
+Current RSOS and formulas provide selected procedural and calculation facts, but balanced operating-principle and diagnostic coverage remains incomplete, especially hydraulic/pneumatic systems. SKF rolling-bearing guidance supplies selected mechanical facts; Parker pneumatic controls supplies selected logic principles, while the hydraulic service document could not be read in full. A learning-objective list is not a substitute for the missing instructional facts. No questions drafted or bank review claimed. Resume only after a complete primary fact ledger closes these coverage gaps.

@@ -1,6 +1,6 @@
 # FDNY F-03 sources
 
-Every question is original and mapped to primary facts. No official sample questions, past questions or commercial practice material is used. Sources fetched and read 2026-11-29. The current artifact is a reviewed-in-progress pilot; the complete bank is not yet approved.
+Every question is original and mapped to primary facts. No official sample questions, past questions or commercial practice material is used. Sources fetched and read 2026-11-29. The current artifact is a complete 100-question draft undergoing independent review; it is not yet approved.
 
 ## Outline and format
 
@@ -8,7 +8,7 @@ FDNY consolidated F-03/F-04 study booklet: https://www.nyc.gov/assets/fdny/downl
 
 Downloaded through the official home4.nyc.gov mirror. The January 2026 revision updates contact and payment information; the substantive material uses the 2022 Fire Code. The PDF has 59 pages. F-03 covers the entire booklet, including temporary-event duties at the designated premises and special theatre precautions. F-04 omits the theatre section and is a separate citywide temporary-assembly credential; this bank covers F-03 only.
 
-Physical pages 5 and 7 establish 25 questions, 38 minutes, a passing score of at least 70%, and one best answer from four choices. FDNY publishes no numerical domain weights. The planned 7/5/5/8 topic allocation is editorial, with 100 original items in four nonoverlapping 25-question tests and four topic training steps. Practice is untimed and does not reproduce the touchscreen examination or its administration. Physical page 8 contains administrative sample questions and was excluded from the author and reviewer source text. No samples were adapted.
+Physical pages 5 and 7 establish 25 questions, 38 minutes, a passing score of at least 70%, and one best answer from four choices. FDNY publishes no numerical domain weights. The 7/5/5/8 topic allocation is editorial, with 100 original items in four nonoverlapping 25-question tests and four topic training steps. Practice is untimed and does not reproduce the touchscreen examination or its administration. Physical page 8 contains administrative sample questions and was excluded from the author and reviewer source text. No samples were adapted.
 
 ## Primary Fire Code and rules
 

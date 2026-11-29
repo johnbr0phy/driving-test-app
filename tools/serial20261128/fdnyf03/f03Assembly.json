@@ -79,16 +79,16 @@
   },
   {
     "questionId": "F03-ASM-007",
-    "question": "How does FDNY classify a delivery contractor inside an assembly building during an emergency?",
+    "question": "Which assembly group covers a banquet hall used for food and drink consumption?",
     "options": [
-      "Building occupant",
-      "External responder",
-      "FEP staff member",
-      "Assembly safety personnel"
+      "Assembly Group A-2",
+      "Assembly Group A-1",
+      "Assembly Group A-3",
+      "Assembly Group A-4"
     ],
-    "explanation": "FDNY defines building occupants as all persons in the building, including employees, building staff and visitors. A contractor inside is an occupant; presence alone does not make the person emergency staff.",
-    "source": "FDNY F-03/F-04 study booklet, physical page 12, printed page 4",
-    "objective": "Include staff, employees and visitors in the meaning of building occupants."
+    "explanation": "The FDNY booklet places banquet halls and other assembly uses intended for food or drink consumption in Group A-2. Performing arts, worship and indoor spectator sports have different assembly classifications.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 14, printed page 6, Assembly Group Occupancies",
+    "objective": "Distinguish banquet-hall food and drink occupancy from other assembly uses."
   },
   {
     "questionId": "F03-ASM-008",
@@ -157,16 +157,16 @@
   },
   {
     "questionId": "F03-ASM-013",
-    "question": "Whose emergency instructions should an F-03 holder follow when directing an evacuation?",
+    "question": "Which staff category implements a Level 2 emergency preparedness plan at an assembly premises?",
     "options": [
-      "Fire safety director or responsible plan staff",
-      "Event producer or visiting production staff",
-      "Security supervisor or ticketing personnel",
-      "Stage manager or front-of-house team"
+      "FEP staff",
+      "FLS staff",
+      "Central station operators",
+      "Fire brigade members"
     ],
-    "explanation": "Assembly safety personnel follow the fire safety director or other building staff responsible for implementing the emergency plan. Current Fire Code distinguishes Level 1 FLS staffing from Level 2 FEP staffing; not every assembly site has the same staffing category.",
-    "source": "FDNY F-03/F-04 booklet physical pages 23-24; current NYC Fire Code FC407.2.2 and FC407.3.2, physical page 22",
-    "objective": "Follow the designated emergency-plan staff instructions during a fire or alarm."
+    "explanation": "FDNY defines FEP staff as the people identified in the fire and emergency preparedness plan as responsible for its implementation. Current FC407.3 addresses Level 2 assembly premises and FEP staff; FC407.2 specifies FLS staff for Level 1 premises.",
+    "source": "FDNY F-03/F-04 booklet physical page 12; current NYC Fire Code FC407.2.2 and FC407.3.2, physical page 22",
+    "objective": "Distinguish Level 2 FEP staff from Level 1 FLS staff."
   },
   {
     "questionId": "F03-ASM-014",
@@ -183,14 +183,14 @@
   },
   {
     "questionId": "F03-ASM-015",
-    "question": "Who must arrange correction of defects found during an assembly visual safety check?",
+    "question": "When must the responsible person arrange correction of defects found during the pre-event check?",
     "options": [
-      "Building owner or designated supervisor",
-      "Event producer or production supervisor",
-      "Box-office manager or ticketing supervisor",
-      "Head usher or audience-services supervisor"
+      "Immediately",
+      "Before the next scheduled inspection",
+      "By the end of the event",
+      "Within 24 hours"
     ],
-    "explanation": "The building owner or designated responsible person must be made aware of defects and arrange immediate correction. Some impairments also require further action under the Fire Code before an event can proceed.",
+    "explanation": "FDNY requires the owner or designated responsible person to arrange immediate correction of defects. An impairment that cannot be resolved immediately requires further action under the Fire Code before the event proceeds.",
     "source": "FDNY F-03/F-04 study booklet, physical page 24, printed page 16",
     "objective": "Arrange immediate correction of defects discovered during the pre-event check."
   },
@@ -287,25 +287,25 @@
   },
   {
     "questionId": "F03-ASM-023",
-    "question": "Which exit access arrangement meets the FDNY booklet's requirements during assembly occupancy?",
+    "question": "Which exit-door arrangement meets the booklet's egress requirements while the assembly space is occupied?",
     "options": [
-      "Open without a key",
-      "Open with a staff-held key",
-      "Open with a posted access code",
-      "Open through an usher-controlled release"
+      "Unlocked for opening from the egress side",
+      "Locked with a key at the usher post",
+      "Locked with an access code posted beside it",
+      "Locked with a remote-release operator on duty"
     ],
-    "explanation": "The FDNY booklet requires assembly exits to be unblocked, unlocked and properly marked during occupancy. Requiring a key, an access code or an usher to release the exit does not meet that unlocked-exit requirement.",
+    "explanation": "The booklet requires exits to be unlocked during occupancy. A locked exit requiring a separate key, code or staff-operated release does not satisfy that requirement merely because the unlocking method is available.",
     "source": "FDNY F-03/F-04 study booklet, physical page 25, printed page 17",
     "objective": "Check that exits are unlocked, not merely unobstructed."
   },
   {
     "questionId": "F03-ASM-024",
-    "question": "Where is audience standing prohibited even when the venue has authorized standing areas?",
+    "question": "Where does the Fire Code prohibit audience standing regardless of an otherwise authorized standing arrangement?",
     "options": [
       "At the head of an aisle",
-      "Within an approved rear standing area",
-      "In an approved balcony standing row",
-      "Within the marked standing boundary"
+      "At the rear of a cross passageway",
+      "Behind the last row on a balcony",
+      "Along the side of a passageway"
     ],
     "explanation": "NYC Fire Code prohibits standing in an aisle or at its head. Approved standing areas in passageways and balconies remain subject to their specific arrangement and clearance limits.",
     "source": "2022 NYC Fire Code, Chapter 4, FC407.5.2, printed/physical page 23",
@@ -313,27 +313,27 @@
   },
   {
     "questionId": "F03-ASM-025",
-    "question": "What must designated hazardous-material storage areas be kept away from in an assembly occupancy?",
+    "question": "What separation does FDNY specifically require for hazardous materials under the ESCAPE storage check?",
     "options": [
-      "Ignition sources",
-      "Fire alarm detectors",
-      "Portable extinguishers",
-      "Water supply valves"
+      "Distance from ignition sources",
+      "Distance from ventilation openings",
+      "Distance from exterior walls",
+      "Distance from moisture sources"
     ],
-    "explanation": "FDNY requires hazardous materials to remain in designated areas away from ignition sources. Nearby protective equipment does not replace the need to separate the materials from potential ignition.",
+    "explanation": "The ESCAPE storage check requires hazardous materials to be in designated areas away from ignition sources. Other material-specific precautions may apply, but they do not replace that stated fire-safety separation.",
     "source": "FDNY F-03/F-04 study booklet, physical page 25, printed page 17",
     "objective": "Keep hazardous materials in designated areas away from ignition sources."
   },
   {
     "questionId": "F03-ASM-026",
-    "question": "What response does FDNY specify when an F-03 holder finds excessive crowding in their area?",
+    "question": "Who must an F-03 holder immediately notify when their assigned area becomes excessively crowded?",
     "options": [
-      "Notify the supervisor and follow instructions",
-      "Notify the box office and recount reservations",
-      "Notify the event promoter and revise capacity",
-      "Notify the usher team and close all entrances"
+      "Their supervisor",
+      "The FDNY dispatcher",
+      "The event medical coordinator",
+      "The building maintenance office"
     ],
-    "explanation": "The FDNY booklet requires immediate notice to the supervisor and following instructions when an assigned area becomes excessively crowded. Revising capacity or closing entrances independently is not the prescribed reporting response.",
+    "explanation": "FDNY instructs the F-03 holder to inform their supervisor immediately about excessive crowding and follow the supervisor's instructions. Other emergency notification duties may apply if the situation develops into an emergency.",
     "source": "FDNY F-03/F-04 study booklet, physical page 27, printed page 19",
     "objective": "Report excessive crowding to the supervisor immediately."
   },

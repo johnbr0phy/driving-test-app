@@ -3,6 +3,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const T = require('../lib/tigerTimeEngagement.ts');
 const R = require('../lib/server/dailyRank.ts');
+const S = require('../lib/server/tigerTimeEngagement.ts');
 const t0 = Date.parse('2026-11-29T12:00:00Z');
 
 test('check, practice, check measures a sequence and first place once per learner-day', () => {
@@ -104,6 +105,10 @@ function fakeDb() {
   };
 }
 const right = key => ({ key, ok: true });
+// A day's totals summed over its shard docs, the way the admin reader does.
+const shardPaths = (db, day) => [...db.data.keys()].filter(p => p.startsWith(`${T.TIGER_ENGAGEMENT_DAYS}/${day}_`));
+const dayTotals = (db, day) => S.sumTigerShards(shardPaths(db, day).map(p => ({ id: p.split('/').pop(), data: db.data.get(p) })))[0];
+const hasDay = (db, day) => shardPaths(db, day).length > 0 || db.data.has(`${T.TIGER_ENGAGEMENT_DAYS}/${day}`);
 
 test('server first attempts are idempotent and analytics survives subsequent writes', async () => {
   const db = fakeDb(), day = '2026-11-20', id = 'u_sample';
@@ -115,7 +120,7 @@ test('server first attempts are idempotent and analytics survives subsequent wri
   await R.recordRankAnswers(db, day, id, batch, new Date(t0 + 3000), true);
   await R.recordRankAnswers(db, day, id, [right('wrong')], new Date(t0 + 4000), true);
   await R.recordTigerCheck(db, day, 'sample', new Date(t0 + 61_000));
-  const totals = db.data.get(`${T.TIGER_ENGAGEMENT_DAYS}/${day}`);
+  const totals = dayTotals(db, day);
   assert.equal(totals.checkers, 1);
   assert.equal(totals.checks, 2);
   assert.equal(totals.answers, 2);
@@ -133,11 +138,11 @@ test('unmeasured practice and guest progress merges do not inflate engagement', 
   await R.recordRankAnswers(db, day, 'b_sample', [right('guest')], new Date(t0 + 3000), true);
   await R.mergeGuestDay(db, day, 'b_sample', 'u_sample', new Date(t0 + 4000));
   await R.recordTigerCheck(db, day, 'sample', new Date(t0 + 61_000));
-  const totals = db.data.get(`${T.TIGER_ENGAGEMENT_DAYS}/${day}`);
+  const totals = dayTotals(db, day);
   assert.equal(totals.checkers, 1);
   assert.equal(totals.checks, 2);
-  assert.equal(totals.answers, undefined);
-  assert.equal(totals.loops, undefined);
+  assert.equal(totals.answers, 0);
+  assert.equal(totals.loops, 0);
   assert.equal(db.data.get(`dailyRank/${day}/people/u_sample`).engagement.checks, 2);
 });
 
@@ -147,9 +152,9 @@ test('different learners count separately; new day never inherits the previous s
     await R.recordRankAnswers(db, day, `u_${uid}`, [right('before')], new Date(t0));
     await R.recordTigerCheck(db, day, uid, new Date(t0 + 1000));
   }
-  assert.equal(db.data.get(`${T.TIGER_ENGAGEMENT_DAYS}/${day}`).checkers, 2);
+  assert.equal(dayTotals(db, day).checkers, 2);
   await R.recordRankAnswers(db, '2026-11-23', 'u_one', [right('new-day')], new Date(t0 + 2000), true);
-  assert.equal(db.data.has(`${T.TIGER_ENGAGEMENT_DAYS}/2026-11-23`), false);
+  assert.equal(hasDay(db, '2026-11-23'), false);
 });
 
 test('checks without a correct rank do not create empty aggregate days', async () => {
@@ -157,5 +162,61 @@ test('checks without a correct rank do not create empty aggregate days', async (
   await R.recordTigerCheck(db, '2026-11-24', 'missing', new Date(t0));
   await R.recordRankAnswers(db, '2026-11-24', 'u_wrong', [{ key: 'wrong', ok: false }], new Date(t0));
   await R.recordTigerCheck(db, '2026-11-24', 'wrong', new Date(t0 + 1000));
-  assert.equal(db.data.has(`${T.TIGER_ENGAGEMENT_DAYS}/2026-11-24`), false);
+  assert.equal(hasDay(db, '2026-11-24'), false);
+});
+
+test('daily totals are sharded blind increments: no transaction reads them, the reader sums every shard', async () => {
+  const db = fakeDb(), day = '2026-11-25';
+  const reads = [];
+  const run = db.runTransaction;
+  db.runTransaction = fn => run(tx => fn({ ...tx, get: r => { reads.push(r.path); return tx.get(r); } }));
+  const random = Math.random;
+  let n = 0;
+  Math.random = () => ((n++ % S.TIGER_SHARDS) + 0.5) / S.TIGER_SHARDS;
+  try {
+    for (const uid of ['one', 'two', 'three']) {
+      await R.recordRankAnswers(db, day, `u_${uid}`, [right('before')], new Date(t0));
+      await R.recordTigerCheck(db, day, uid, new Date(t0 + 1000));
+      await R.recordRankAnswers(db, day, `u_${uid}`, [right('after')], new Date(t0 + 2000), true);
+    }
+  } finally { Math.random = random; }
+  assert.ok(shardPaths(db, day).length > 1, 'writes spread over several shard docs');
+  assert.equal(db.data.has(`${T.TIGER_ENGAGEMENT_DAYS}/${day}`), false, 'no single hot day doc');
+  assert.ok(!reads.some(p => p.startsWith(T.TIGER_ENGAGEMENT_DAYS)), 'no transaction reads the totals');
+  const totals = dayTotals(db, day);
+  assert.equal(totals.checkers, 3);
+  assert.equal(totals.answers, 3);
+  assert.equal(totals.resumed, 3);
+  for (const p of shardPaths(db, day)) assert.match(p.split('/').pop(), /^\d{4}-\d{2}-\d{2}_\d+$/);
+});
+
+test('the admin reader sums shards per day, newest first, and keeps a pre-sharding day doc', () => {
+  const rows = S.sumTigerShards([
+    { id: '2026-11-28', data: { checks: 2, startedAt: '2026-11-28T09:00:00.000Z' } },
+    { id: '2026-11-28_3', data: { checks: 1, answers: 4 }, createdAt: '2026-11-28T08:00:00.000Z' },
+    { id: '2026-11-29_0', data: { checks: 5 }, createdAt: '2026-11-29T10:00:00.000Z' },
+    { id: '2026-11-29_7', data: { checks: 1, checkers: 1 }, createdAt: '2026-11-29T07:00:00.000Z' },
+  ]);
+  assert.deepEqual(rows.map(r => r.day), ['2026-11-29', '2026-11-28']);
+  assert.equal(rows[0].checks, 6);
+  assert.equal(rows[0].checkers, 1);
+  assert.equal(rows[0].startedAt, '2026-11-29T07:00:00.000Z');
+  assert.equal(rows[1].checks, 3);
+  assert.equal(rows[1].answers, 4);
+  assert.equal(rows[1].startedAt, '2026-11-28T08:00:00.000Z');
+  assert.ok(S.tigerShardRangeEnd('2026-11-29') > '2026-11-29_9');
+  const route = require('node:fs').readFileSync(require('node:path').join(__dirname, '../app/api/admin/tiger-time/route.ts'), 'utf8');
+  assert.match(route, /sumTigerShards\(/);
+  assert.match(route, /tigerShardRangeEnd\(today\)/);
+});
+
+test('the stats panel skips checks inside the server gap, so tab switches send nothing', () => {
+  const { tigerCheckDue } = require('../hooks/useTigerTimeCheck.ts');
+  assert.equal(tigerCheckDue(0, t0), true, 'the first check goes out');
+  assert.equal(tigerCheckDue(t0, t0 + T.TIGER_CHECK_GAP_MS - 1), false);
+  assert.equal(tigerCheckDue(t0, t0 + T.TIGER_CHECK_GAP_MS), true);
+  assert.equal(tigerCheckDue(0, t0, true), false, 'never two at once');
+  const src = require('node:fs').readFileSync(require('node:path').join(__dirname, '../hooks/useTigerTimeCheck.ts'), 'utf8');
+  assert.match(src, /if \(tries === 0 && !tigerCheckDue\(lastCheckAt, Date\.now\(\), checking\)\) return;/);
+  assert.match(src, /if \(ok\) lastCheckAt = Date\.now\(\);/);
 });

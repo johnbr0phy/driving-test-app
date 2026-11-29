@@ -255,6 +255,70 @@ test('second guest purchase on an account an earlier guest checkout made: Premiu
   assert.equal(receipts.length, 1);
 });
 
+// Two sessions both made while the account was not yet Premium (a wallet
+// session left open in another tab, then a card checkout): the first payment
+// grants, the second is refunded and never rewrites purchasedAt.
+async function startSignedIn(u, body = {}) {
+  const r = await json(await post(checkout, '/api/stripe/checkout', { location: 'stats_page', ...body }, `tok-${u.uid}`));
+  assert.equal(r.status, 200, JSON.stringify(r.body));
+  return [...sessions.keys()].pop();
+}
+
+test('signed-in first purchase is granted and never refunded', async () => {
+  const u = addUser('first@example.com');
+  const id = await startSignedIn(u);
+  pay(id, u.email);
+  assert.deepEqual((await fireWebhook(id)).body, { received: true });
+  assert.ok(premium(u.uid));
+  assert.deepEqual(refunds, []);
+  assert.equal(rows.get(`fulfilledCheckouts/${id}`).duplicatePurchase, undefined);
+  // Retried and delayed-method events for the same session refund nothing.
+  await fireWebhook(id); await fireWebhook(id, 'checkout.session.async_payment_succeeded');
+  assert.deepEqual(refunds, []);
+  assert.equal(receipts.length, 3); // durable email dedupes by key
+  assert.equal(new Set(receipts.map(r => r.dedupeKey)).size, 1);
+});
+
+test('signed-in buyer paying a second open session after Premium is refunded once, purchasedAt kept', async () => {
+  const u = addUser('double@example.com');
+  const wallet = await startSignedIn(u, { checkoutMode: 'apple_pay' });
+  const card = await startSignedIn(u);
+  pay(card, u.email);
+  await fireWebhook(card);
+  assert.ok(premium(u.uid));
+  const granted = structuredClone(rows.get(`users/${u.uid}`).subscription);
+
+  pay(wallet, u.email);
+  assert.deepEqual((await fireWebhook(wallet)).body, { received: true, skipped: 'already_premium_refunded' });
+  assert.deepEqual(refunds.map(r => [r.payment_intent, r.reason, r.key]), [[`pi_${wallet}`, 'duplicate', `account-duplicate-${wallet}`]]);
+  assert.equal(rows.get(`fulfilledCheckouts/${wallet}`).duplicatePurchase, true);
+  assert.deepEqual(rows.get(`users/${u.uid}`).subscription, granted, 'the first purchase stays the entitlement');
+  assert.equal(rows.has(`payments/pi_${wallet}`), false, 'no revenue row for a refunded duplicate');
+  assert.equal(receipts.length, 1);
+  // A retry asks Stripe again under the same key (Stripe dedupes) and grants nothing.
+  await fireWebhook(wallet);
+  assert.equal(refunds.length, 2); assert.equal(refunds[1].key, refunds[0].key);
+  assert.deepEqual(rows.get(`users/${u.uid}`).subscription, granted);
+  // Its return page still confirms Premium for the account.
+  assert.equal((await verifyAs(wallet, u.uid)).body.isPremium, true);
+});
+
+test('a signed-in duplicate refund Stripe refuses for good is recorded, not retried', async () => {
+  const u = addUser('refused@example.com');
+  rows.set(`users/${u.uid}`, { subscription: { isPremium: true, purchasedAt: '2026-01-01T00:00:00.000Z', stripePaymentId: 'pi_older' } });
+  const id = await json(await post(checkout, '/api/stripe/checkout', { location: 'stats_page' }, `tok-${u.uid}`));
+  assert.equal(id.status, 400, 'an account already Premium cannot open a new session');
+  // A session made before the account became Premium still settles later.
+  rows.delete(`users/${u.uid}`);
+  const late = await startSignedIn(u);
+  rows.set(`users/${u.uid}`, { subscription: { isPremium: true, purchasedAt: '2026-01-01T00:00:00.000Z', stripePaymentId: 'pi_older' } });
+  pay(late, u.email);
+  refundError = Object.assign(new Error('No such payment_intent'), { type: 'StripeInvalidRequestError', code: 'resource_missing' });
+  assert.deepEqual((await fireWebhook(late)).body, { received: true, skipped: 'duplicate_refund_failed' });
+  assert.equal(rows.get(`guestCheckoutProblems/${late}`).problem, 'duplicate_refund_failed');
+  assert.equal(rows.get(`users/${u.uid}`).subscription.purchasedAt, '2026-01-01T00:00:00.000Z');
+});
+
 test('attacker opens a checkout early, victim pays as a guest, attacker then pays with the victim\'s email', async () => {
   const attacker = await startGuest(); const attackerCookie = cookie; jar.clear(); // the victim's own browser
   const victim = await startGuest(); pay(victim, 'victim@example.com');
@@ -774,6 +838,9 @@ test('the inline wallet returns an Elements session and a safe success path; hos
   assert.equal(params.customer_creation, 'always');
   assert.equal(params.metadata.userId, buyer.uid);
   assert.equal(params.after_expiration, undefined, 'unopened wallets must not send recovery emails');
+  // A wallet session lives about as long as Stripe allows at minimum, not the default day.
+  const ttl = params.expires_at - Math.floor(Date.now() / 1000);
+  assert.ok(ttl >= 30 * 60 && ttl <= 32 * 60, `wallet session expires in ${ttl}s`);
   assert.equal(params.success_url, undefined);
   assert.equal(params.cancel_url, undefined);
   assert.equal(params.line_items[0].price, 'price_usd');
@@ -786,6 +853,7 @@ test('the inline wallet returns an Elements session and a safe success path; hos
   assert.match((await hosted.json()).checkoutUrl, /^https:\/\/checkout\.stripe\.test/);
   assert.equal(created[1].after_expiration.recovery.enabled, true);
   assert.equal(created[1].ui_mode, undefined);
+  assert.equal(created[1].expires_at, undefined, 'hosted checkout keeps Stripe\'s default expiry');
 });
 
 test('wallet preparation consumes neither real checkout starts nor the hosted guest checkout allowance', async () => {

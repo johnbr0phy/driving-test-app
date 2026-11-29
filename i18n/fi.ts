@@ -456,6 +456,7 @@ export const fi: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Tällä tilillä on jo Premium. Lataa sivu uudelleen käyttääksesi sitä.",
     unlockPremiumContent: "Avaa Premium-sisältö",
     studySmart: "Opiskele fiksusti.",
     passFirstTime: "Läpi ensimmäisellä kerralla.",

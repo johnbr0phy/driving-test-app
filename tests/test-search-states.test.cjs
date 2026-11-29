@@ -66,3 +66,36 @@ test("every state variant is discoverable by its state and the start of its exam
     }
   }
 });
+
+test("a half-typed state name never adds that state's versions above exact matches", () => {
+  const keys = (q, region) => searchAllTests(q, region).hits.map((h) => h.key);
+  const nor = keys("nor", "NO");
+  assert.equal(nor[0], "nocarb", nor.join(", "));
+  assert.ok(!nor.some((k) => /-nc$|-nd$/.test(k)), nor.join(", "));
+  for (const region of ["NZ", "UK"]) {
+    const found = searchAllTests("new", region).hits;
+    assert.ok(found.length > 0, region);
+    assert.notEqual(found[0].region, "US", `${region}: ${found.map((h) => h.key).join(", ")}`);
+    assert.ok(!found.some((h) => /^(realestate|insurance|pnc)-/.test(h.key)), region);
+  }
+  const mic = keys("mic", "US");
+  assert.ok(mic.includes("az104"), mic.join(", "));
+  assert.ok(!mic.some((k) => /-mi$/.test(k)), mic.join(", "));
+  const mass = keys("mass", "US");
+  assert.ok(mass.includes("mblex"), mass.join(", "));
+  assert.ok(!mass.some((k) => /-ma$/.test(k)), mass.join(", "));
+});
+
+test("a whole state name or its code beside a word still finds the state versions", () => {
+  for (const q of ["texas life", "tx life", "texas lif"]) {
+    const found = searchAllTests(q, "US").hits.map((h) => h.key);
+    assert.ok(found.includes("insurance-tx") && found.includes("txlifeonly"), `${q}: ${found.join(", ")}`);
+  }
+  assert.ok(hrefs("new york").includes("/real-estate/ny/dashboard"));
+  assert.equal(hrefs("new y")[0], "/dmv/dashboard?state=NY");
+});
+
+test("vendor IT certifications are worldwide, not US-only", () => {
+  const { regionOfTest } = require("../lib/region.ts");
+  for (const id of ["genaileader", "kcna", "ccna", "az900"]) assert.equal(regionOfTest(id), "GLOBAL", id);
+});

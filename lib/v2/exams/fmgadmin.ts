@@ -16,7 +16,7 @@ export const FMGADMIN: ExamV2Config = {
   fullName: "Fortinet NSE 6 FortiManager 7.6 Administrator exam",
   tagline: "Six domain drills and two 40-question practice tests in 70 minutes each.",
   icon: "lock",
-  theme: { brand: "241 70% 46%", brandDark: "241 70% 34%", brandLight: "241 65% 96%" },
+  theme: { brand: "241 70% 57%", brandDark: "241 70% 43%", brandLight: "241 60% 96%" },
   breakSeconds: 0,
   sections: [{
     key: "fmg", name: "FortiManager Administrator", shortName: "FortiManager",

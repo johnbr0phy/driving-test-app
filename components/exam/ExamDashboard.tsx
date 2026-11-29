@@ -289,7 +289,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     } else if (completed && bestPct !== null) {
       subtitle = `${t("dashboard.bestScore")}: ${bestPct}%`;
     } else if (bestPct !== null) {
-      subtitle = `${t("dashboard.bestScore")}: ${bestPct}%. ${exam.passPct === null ? "Raw practice score" : ui.needToPass(exam.passPct)}`;
+      subtitle = `${t("dashboard.bestScore")}: ${bestPct}%. ${exam.passPct === null ? ui.rawPracticeScore : ui.needToPass(exam.passPct)}`;
     }
 
     let stamp: { label: string; color: "green" | "amber" | "red" } | undefined;
@@ -297,7 +297,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
       stamp = { label: t("dashboard.stampContinue"), color: "amber" };
     } else if (bestRaw !== null) {
       if (bestRaw === len) stamp = { label: t("dashboard.stampMastered"), color: "green" };
-      else if (exam.passPct === null) stamp = { label: "Completed", color: "green" };
+      else if (exam.passPct === null) stamp = { label: t("dashboard.stampComplete"), color: "green" };
       else if (scoreCompletes(testId, bestRaw)) stamp = { label: t("dashboard.stampPassed"), color: "green" };
       else stamp = { label: t("dashboard.stampKeepGoing"), color: "amber" };
     }

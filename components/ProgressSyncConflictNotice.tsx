@@ -16,6 +16,7 @@ export function ProgressSyncConflictNotice() {
     <div role="alert" className="fixed bottom-4 left-4 right-4 z-[100] mx-auto max-w-xl rounded-xl border border-amber-400 bg-amber-50 p-4 text-amber-950 shadow-lg">
       <p className="font-bold">Refresh to get your latest progress</p>
       <p className="mt-1 text-sm">Unsaved answers may be lost when you refresh.</p>
+      <p className="mt-1 text-sm">Saving to your account is paused. Repeat any reset or delete after refreshing.</p>
       <button type="button" disabled={refreshing} onClick={() => {
         setRefreshing(true);
         window.location.reload();

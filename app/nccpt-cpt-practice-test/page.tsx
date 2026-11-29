@@ -9,6 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
+import { formatPrice, USD_PRICE } from "@/lib/pricing";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
 
@@ -41,7 +42,7 @@ const faqs = [
   },
   {
     "q": "Is NCCPT-CPT practice free?",
-    "a": "It is free to start, with no account needed. Applied Science, Nutrition, Intake and Ongoing Evaluation, and Practice Test 1 are free. Premium adds the remaining three drills, Practice Test 2 and full stats for one payment with no subscription. US Premium costs $9.99; local pricing may differ."
+    "a": `It is free to start, with no account needed. Applied Science, Nutrition, Intake and Ongoing Evaluation, and Practice Test 1 are free. Premium adds the remaining three drills, Practice Test 2 and full stats for one payment with no subscription. US Premium costs ${formatPrice(USD_PRICE)}; local pricing may differ.`
   }
 ];
 

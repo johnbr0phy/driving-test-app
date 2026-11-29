@@ -44,3 +44,18 @@ export function syncLandingResume(state: StudyState, previous?: StudyState) {
     // Progress and the landing still work if storage is unavailable.
   }
 }
+
+// The DMV landing (components/HomeHero.tsx) has no registry exam id, so it
+// reads the saved store itself: a guest or account that picked a state or
+// answered the DMV question gets the dashboard link before paint.
+export const DMV_RESUME_SCRIPT = `
+(function () {
+  try {
+    var marker = document.currentScript;
+    var saved = JSON.parse(localStorage.getItem("driving-test-storage") || "null");
+    var s = saved && saved.state;
+    if (!s || !(s.isGuest || s.userId)) return;
+    var started = Array.isArray(s.startedExams) && s.startedExams.indexOf("dmv") >= 0;
+    if (started || s.selectedState) marker.setAttribute("data-resume", "");
+  } catch (e) {}
+})();`;

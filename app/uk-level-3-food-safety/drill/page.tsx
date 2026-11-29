@@ -1,6 +1,5 @@
 "use client";
 
-import "@/lib/banks/ukfood3";
 import { ExamDrillPage } from "@/components/exam/ExamDrillPage";
 import { getExamById } from "@/lib/exams";
 

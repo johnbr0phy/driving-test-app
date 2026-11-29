@@ -1,6 +1,5 @@
 "use client";
 
-import "@/lib/banks/rotaxi";
 import { ExamDrillPage } from "@/components/exam/ExamDrillPage";
 import { getExamById } from "@/lib/exams";
 

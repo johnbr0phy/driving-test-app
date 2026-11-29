@@ -15,8 +15,17 @@ export function checkoutDeviceFor(userAgent: string, touchPoints: number): Check
   return /Mobile|iPhone|iPod|Android/i.test(userAgent) ? "mobile" : "desktop";
 }
 
+// Bare names are the DMV's own paywalls. Every v1 and v2 exam sends
+// "<family>_<where>" (checkoutLocation), including its results page and miss
+// drill, so a shared component never reports another exam as the DMV.
 const DMV_LOCATIONS = new Set(["dashboard", "training_set_4", "practice_test_4", "stats_page", "full_stats", "results_page", "test_hub", "drill"]);
-const EXAM_LOCATION = /^([a-z][a-z0-9-]{0,31})_(?:dashboard|set|test|stats|drill)$/;
+const EXAM_LOCATION = /^([a-z][a-z0-9-]{0,31})_(?:dashboard|set|test|stats|drill|results)$/;
+
+/** The checkout location for a page shared by the DMV and v1 exams. */
+export function checkoutLocation(family: string, where: "results" | "drill"): string {
+  if (family === "dmv") return where === "results" ? "results_page" : "drill";
+  return `${family}_${where}`;
+}
 const FIXED_ITEMS = new Set(["email_unlock", "full_stats", "stats_question_list", "community_wrong_questions", "drill_locked", "drill_locked_row", "results_drill_rates", "test_header_stats", "training_header_stats", "quizzes_premium"]);
 const NUMBERED_ITEM = /^(?:set|test|drill_test)_[1-9][0-9]{0,2}$/;
 

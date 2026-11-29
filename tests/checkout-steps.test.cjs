@@ -282,15 +282,44 @@ test('wallet preparation stays out of the funnel until the buyer opens the sheet
   assert.equal(checkout.isGuest, true);
   assert.equal(window.location.href, undefined);
   assert.deepEqual(events, []);
+  // A cancelled Apple Pay sheet is a click only: no begin_checkout, no experiment checkout start.
   checkout.onClick();
-  assert.deepEqual(events.map(e => e.name), ['checkout_click', 'begin_checkout']);
+  assert.deepEqual(events.map(e => e.name), ['checkout_click']);
   assert.equal(events[0].params.checkout_item, opts.itemId);
   await new Promise(resolve => setImmediate(resolve));
+  assert.equal(requests.length, 1, 'cancel records no wallet_started');
+  checkout.onConfirm();
+  assert.deepEqual(events.map(e => e.name), ['checkout_click', 'begin_checkout']);
+  await new Promise(resolve => setImmediate(resolve));
   assert.deepEqual(requests.at(-1), {paywallTest, id, kind: 'wallet_started', sessionId: 'cs_wallet'});
+  assert.equal(await checkout.alreadyPremium(), false, 'a guest has no account to check');
   auth.currentUser = { uid: 'another-buyer' };
   assert.equal(checkout.isCurrentBuyer(), false);
   checkout.onClick();
+  checkout.onConfirm();
   assert.equal(events.length, 2);
+});
+
+test('v1 results and drill paywalls report their own exam, the DMV keeps its bare names', () => {
+  const { checkoutLocation } = require('../lib/checkoutSteps.ts');
+  const { purchaseExam } = require('../lib/purchaseAttribution.ts');
+  assert.equal(checkoutLocation('dmv', 'results'), 'results_page');
+  assert.equal(checkoutLocation('dmv', 'drill'), 'drill');
+  for (const [where, location] of [['results', 'cdl_results'], ['drill', 'cdl_drill']]) {
+    assert.equal(checkoutLocation('cdl', where), location);
+    assert.equal(checkoutExamId(location), 'cdl');
+    assert.equal(purchaseExam(location), 'cdl');
+    assert.equal(checkoutItemId('results_drill_rates', location), 'results_drill_rates');
+  }
+  assert.equal(checkoutExamId('results_page'), 'dmv');
+  assert.equal(checkoutExamId('drill'), 'dmv');
+  // The shared v1 components pass the family location and the exam's dashboard.
+  const fs = require('node:fs');
+  const results = fs.readFileSync('components/exam/ExamResultsPage.tsx', 'utf8');
+  assert.match(results, /useUpgradeFlow\(checkoutLocation\(examFamilyId\(exam\), "results"\), routes\.dashboard, exam\.id\)/);
+  const drill = fs.readFileSync('components/MissDrill.tsx', 'utf8');
+  assert.match(drill, /useUpgradeFlow\(checkoutLocation\(.*, "drill"\), routes\.dashboard, drillExam\?\.id\)/);
+  assert.ok(!/useUpgradeFlow\("(results_page|drill)"\)/.test(results + drill));
 });
 
 test('unavailable wallet and invalid wallet returns do not redirect, alert or report a checkout', async () => {

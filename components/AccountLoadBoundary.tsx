@@ -1,17 +1,65 @@
 'use client';
 
+import { useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { useStore } from '@/store/useStore';
-import { AccountLoadRetry } from '@/components/AccountLoadRetry';
 
-/** Failed initial account reads need a retry on practice pages too. */
+/**
+ * A failed initial account read (offline, the deadline in lib/accountLoad.ts,
+ * a migration error) never hides the page. The site stays usable and a compact
+ * notice at the top says saving to the account is paused until a retry loads
+ * it. Saves are already gated on loadedUid in the store, so nothing reaches the
+ * account meanwhile. Pages with their own inline retry (stats, signup, login,
+ * upgrade) keep it.
+ */
 export function AccountLoadBoundary({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
   const loadedUid = useStore((state) => state.loadedUid);
   const firestoreLoaded = useStore((state) => state.firestoreLoaded);
+  const failed = !!user && !loading && firestoreLoaded && loadedUid !== user.uid;
 
-  if (user && !loading && firestoreLoaded && loadedUid !== user.uid) {
-    return <AccountLoadRetry key={user.uid} uid={user.uid} />;
-  }
-  return children;
+  return (
+    <>
+      {children}
+      {failed && user ? <AccountLoadNotice key={user.uid} uid={user.uid} /> : null}
+    </>
+  );
+}
+
+export function AccountLoadNotice({ uid }: { uid: string }) {
+  const { logout } = useAuth();
+  const [busy, setBusy] = useState(false);
+
+  return (
+    <div
+      role="status"
+      className="fixed top-4 left-4 right-4 z-50 mx-auto flex max-w-md flex-wrap items-center gap-3 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900 shadow-lg dark:border-amber-700 dark:bg-amber-950 dark:text-amber-100"
+    >
+      <p className="min-w-0 flex-1">We couldn&apos;t load your saved progress. Saving to your account is paused.</p>
+      <div className="flex shrink-0 gap-2">
+        <button
+          type="button"
+          disabled={busy}
+          onClick={async () => {
+            setBusy(true);
+            try { await useStore.getState().loadUserData(uid); } finally { setBusy(false); }
+          }}
+          className="rounded-lg bg-black px-3 py-1.5 font-semibold text-white disabled:opacity-60 dark:bg-white dark:text-gray-900"
+        >
+          {busy ? 'Loading…' : 'Try again'}
+        </button>
+        <button
+          type="button"
+          disabled={busy}
+          onClick={async () => {
+            setBusy(true);
+            try { await logout(); } finally { setBusy(false); }
+          }}
+          className="rounded-lg border border-amber-400 px-3 py-1.5 font-semibold disabled:opacity-60 dark:border-amber-600"
+        >
+          Sign out
+        </button>
+      </div>
+    </div>
+  );
 }

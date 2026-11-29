@@ -1,6 +1,5 @@
 "use client";
 
-import "@/lib/banks/osha30";
 import { ExamDrillPage } from "@/components/exam/ExamDrillPage";
 import { getExamById } from "@/lib/exams";
 

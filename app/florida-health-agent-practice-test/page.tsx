@@ -9,6 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
+import { formatPrice, USD_PRICE } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
 
@@ -61,7 +62,7 @@ const faq = [
   },
   {
     "q": "How much practice is free?",
-    "a": "Start with a free topic set or the first practice test. Premium is a one-time US $9.99 purchase that unlocks the remaining locked steps and full statistics."
+    "a": `Start with a free topic set or the first practice test. Premium is a one-time US ${formatPrice(USD_PRICE)} purchase that unlocks the remaining locked steps and full statistics.`
   }
 ];
 

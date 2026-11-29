@@ -81,14 +81,46 @@ function rebuild<T>(key: string, build: () => Promise<T>): Promise<Entry<T>> {
   return job;
 }
 
-function revalidateLater<T>(key: string, build: () => Promise<T>): void {
-  const run = () => rebuild(key, build).catch((error) => console.error(`[adminCache] ${key}: rebuild failed`, error));
+// A STALE answer starts a background rebuild, and useAdminFetch polls every
+// few seconds until the fresh copy lands. Polls land on other serverless
+// instances, whose inFlight map is empty, so without a shared claim every
+// poll started another full scan (builds take 5 to 17 s, polls come every
+// 4 s), and the parallel scans slowed each other down. The claim lives on
+// the cache doc: writeStore's set() replaces the doc and so releases it, and
+// a crashed rebuild's claim simply expires.
+export const REBUILD_LEASE_MS = 120_000;
+
+/** True when this caller may rebuild: no other rebuild claimed in the last REBUILD_LEASE_MS. */
+export async function claimRebuild(key: string, now = Date.now()): Promise<boolean> {
+  const ref = getAdminDb().collection(COLLECTION).doc(key);
   try {
-    after(run);
+    return await getAdminDb().runTransaction(async (tx) => {
+      const snap = await tx.get(ref);
+      const claimed = snap.get('rebuildingAt');
+      if (typeof claimed === 'number' && now - claimed < REBUILD_LEASE_MS) return false;
+      tx.set(ref, { rebuildingAt: now }, { merge: true });
+      return true;
+    });
+  } catch (error) {
+    // Firestore trouble: rebuild anyway rather than leave the numbers stale.
+    console.error(`[adminCache] ${key}: could not claim rebuild`, error);
+    return true;
+  }
+}
+
+function revalidateLater<T>(key: string, build: () => Promise<T>): void {
+  const run = async () => {
+    // Same instance: share the running job without touching Firestore.
+    if (!inFlight.has(key) && !(await claimRebuild(key))) return;
+    await rebuild(key, build);
+  };
+  const safeRun = () => run().catch((error) => console.error(`[adminCache] ${key}: rebuild failed`, error));
+  try {
+    after(safeRun);
   } catch {
     // Outside a request scope (a script): nothing keeps the process alive
     // for us, so just start it.
-    void run();
+    void safeRun();
   }
 }
 

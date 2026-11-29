@@ -456,6 +456,7 @@ export const da: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Denne konto har allerede Premium. Genindlæs siden for at bruge det.",
     unlockPremiumContent: "Lås Premium-indhold op",
     studySmart: "Lær smart.",
     passFirstTime: "Bestå i første forsøg.",

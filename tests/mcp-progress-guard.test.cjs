@@ -204,6 +204,7 @@ test('shared notice is persistent, account-filtered and warns about unsynced wor
   assert.match(source, /item\.uid === user\?\.uid/);
   assert.match(source, /Refresh to get your latest progress/);
   assert.match(source, /Unsaved answers may be lost when you refresh/);
+  assert.match(source, /Saving to your account is paused. Repeat any reset or delete after refreshing./);
   assert.match(source, /window\.location\.reload\(\)/);
   assert.doesNotMatch(source, /setTimeout|setInterval|useEffect/);
 });

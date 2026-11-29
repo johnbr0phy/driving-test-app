@@ -9,14 +9,16 @@ import { useTestResults } from "@/hooks/useTestResults";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { ResultsHeroDebrief } from "@/components/results/ResultsHeroDebrief";
 import { ResultsDebriefBody } from "@/components/results/ResultsDebriefBody";
-import { ExamConfig, isMockTest } from "@/lib/exams";
+import { ExamConfig, examFamilyId, isMockTest } from "@/lib/exams";
+import { checkoutLocation } from "@/lib/checkoutSteps";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
 
 export function ExamResultsPage({ exam }: { exam: ExamConfig }) {
   const { exam: localized, routes, ui } = useLocalizedExam(exam);
   const testId = useExamTestParam(routes, "results");
   const results = useTestResults(testId, routes);
-  const upgrade = useUpgradeFlow("results_page");
+  // This exam's own paywall location and dashboard, never the DMV's defaults.
+  const upgrade = useUpgradeFlow(checkoutLocation(examFamilyId(exam), "results"), routes.dashboard, exam.id);
 
   if (!results.ready) {
     return (

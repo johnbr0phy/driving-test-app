@@ -456,6 +456,7 @@ export const ro: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Acest cont are deja Premium. Reîncarcă pagina pentru a-l folosi.",
     unlockPremiumContent: "Deblochează conținutul Premium",
     studySmart: "Învață inteligent.",
     passFirstTime: "Treci din prima.",

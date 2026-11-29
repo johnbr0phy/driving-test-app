@@ -98,6 +98,8 @@ Copy `app/vtne/` and replace `vtne` with `<id>` (in `getExamById`, `examAppMetad
 PascalCase name in component names: `layout.tsx`, `page.tsx` (redirects to the dashboard),
 `dashboard/page.tsx`, `drill/page.tsx`, `stats/page.tsx`. Each is a few lines around a shared
 component; if a wrapper needs more than that, the change belongs in the shared component.
+Only `stats/page.tsx` imports `@/lib/banks/<id>`: the drill page reads saved sessions, never the
+bank, so a bank import there only adds the questions to its bundle.
 
 Do **not** add `test/[id]`, `test/[id]/results` or `practice/[n]` folders. Every exam's test,
 results and practice pages are the shared `app/[slug]/...` routes (`lib/examAppRoute.ts`), which

@@ -456,6 +456,7 @@ export const sv: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Det här kontot har redan Premium. Ladda om sidan för att använda det.",
     unlockPremiumContent: "Lås upp Premium-innehåll",
     studySmart: "Plugga smart.",
     passFirstTime: "Klara det på första försöket.",

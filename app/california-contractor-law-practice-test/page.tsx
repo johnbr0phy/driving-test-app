@@ -9,6 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
+import { formatPrice, USD_PRICE } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
 
@@ -61,7 +62,7 @@ const faq = [
   },
   {
     "q": "How much practice is free?",
-    "a": "108 training questions across two topic sets and two practice tests are free with no account. Premium is a one-time US $9.99 purchase that adds the other 92 training questions, two more practice tests and full statistics."
+    "a": `108 training questions across two topic sets and two practice tests are free with no account. Premium is a one-time US ${formatPrice(USD_PRICE)} purchase that adds the other 92 training questions, two more practice tests and full statistics.`
   }
 ];
 

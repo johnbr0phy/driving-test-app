@@ -456,6 +456,7 @@ export const hu: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Ennek a fióknak már van Premium előfizetése. Töltsd újra az oldalt a használatához.",
     unlockPremiumContent: "Premium tartalom feloldása",
     studySmart: "Tanulj okosan.",
     passFirstTime: "Sikerüljön elsőre.",

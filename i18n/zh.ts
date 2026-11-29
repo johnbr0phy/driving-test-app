@@ -4485,6 +4485,7 @@ export const zh: TranslationKeys = {
 
   // Paywall modal
   paywall: {
+    alreadyPremium: "此账户已拥有 Premium。请刷新页面以使用。",
     unlockPremiumContent: "解锁 Premium 高级版内容",
     studySmart: "聪明学习，",
     passFirstTime: "一次通过。",

@@ -456,6 +456,7 @@ export const el: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Αυτός ο λογαριασμός έχει ήδη Premium. Φορτώστε ξανά τη σελίδα για να το χρησιμοποιήσετε.",
     unlockPremiumContent: "Ξεκλείδωσε το περιεχόμενο Premium",
     studySmart: "Διάβασε έξυπνα.",
     passFirstTime: "Πέρνα με την πρώτη.",

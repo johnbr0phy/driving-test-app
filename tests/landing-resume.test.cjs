@@ -50,3 +50,32 @@ test("local progress updates, account changes and resets maintain the hint for t
   syncLandingResume(fresh, reset);
   assert.equal(values.size, 0);
 });
+
+test("the DMV landing marks returning DMV visitors before paint and leaves everyone else on the card", () => {
+  const { DMV_RESUME_SCRIPT } = require("../lib/landingResume.ts");
+  const run = (state) => {
+    const attributes = new Map();
+    const marker = { dataset: {}, setAttribute: (key, value) => attributes.set(key, value) };
+    const storage = { getItem(key) { assert.equal(key, "driving-test-storage"); return state === undefined ? null : JSON.stringify({ state, version: 1 }); } };
+    new Function("localStorage", "document", DMV_RESUME_SCRIPT)(storage, { currentScript: marker });
+    return attributes.has("data-resume");
+  };
+  assert.equal(run({ isGuest: true, startedExams: ["dmv"], selectedState: null }), true);
+  assert.equal(run({ isGuest: false, userId: "u1", startedExams: [], selectedState: "CA" }), true);
+  assert.equal(run({ isGuest: true, startedExams: ["cdl"], selectedState: null }), false, "another exam only");
+  assert.equal(run({ isGuest: false, userId: null, startedExams: ["dmv"], selectedState: "CA" }), false, "no session");
+  assert.equal(run(undefined), false);
+});
+
+test("the DMV hero reuses the pre-paint resume mark and never switches the visitor's language", () => {
+  const fs = require("node:fs");
+  const hero = fs.readFileSync(require("node:path").join(__dirname, "../components/HomeHero.tsx"), "utf8");
+  assert.match(hero, /__html: DMV_RESUME_SCRIPT/);
+  assert.match(hero, /data-try-first=""/);
+  assert.match(hero, /className="landing-try-start/);
+  assert.match(hero, /switchLanguage=\{false\}/);
+  const card = fs.readFileSync(require("node:path").join(__dirname, "../components/exam/LandingTryQuestion.tsx"), "utf8");
+  assert.match(card, /lang && switchLanguage && setLanguage\(lang\)/);
+  const context = fs.readFileSync(require("node:path").join(__dirname, "../contexts/LanguageContext.tsx"), "utf8");
+  assert.match(context, /!mounted && pathname && isDmvLandingPath\(pathname\) \? "en"/, "DMV landings render English until mount, like the server");
+});

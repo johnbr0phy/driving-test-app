@@ -274,7 +274,7 @@ export const ro: TranslationKeys = {
     debriefFailSubImproved: "Cu {{imp}} puncte mai bine decât la prima încercare. Ține-o tot așa.",
     debriefFailSubGeneric: "Fiecare greșeală de mai jos se poate corecta pe loc. E cel mai rapid drum în sus.",
     debriefPassCoach: "Trecut: ești în zona verde.",
-    debriefPerfectCoach: "Punctaj maxim. Ești pregătit pentru examenul adevărat.",
+    debriefPerfectCoach: "Punctaj maxim. Ai răspuns corect la toate întrebările.",
     debriefPassSubWeak: "{{cat}} e singurul tău punct slab rămas. Pune-l la punct.",
     debriefPassSubClean: "Parcurs curat. Exersează în continuare ca să rămână fixat până la examen.",
     meterBuilding: "În progres",

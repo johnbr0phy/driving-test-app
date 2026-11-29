@@ -38,42 +38,42 @@ async function loadTiger(file: string, percentage: number, origin: string): Prom
   return readFile(join(process.cwd(), "public", getTigerFace(percentage).slice(1)));
 }
 
-function getTagline(percentage: number, passed: boolean, lang: string): string {
+function getTagline(percentage: number, passed: boolean, lang: string, isDmv: boolean): string {
   if (lang === "es") {
     if (passed) {
       if (percentage >= 100) return "PUNTUACIÓN PERFECTA";
-      if (percentage >= 90) return "LISTO PARA EL DMV";
+      if (isDmv && percentage >= 90) return "LISTO PARA EL DMV";
       if (percentage >= 80) return "APROBÉ MI EXAMEN DEL DMV";
       return "APROBÉ POR POCO";
     }
     if (percentage >= 50) return "REPROBÉ MI EXAMEN DEL DMV";
     if (percentage >= 30) return "EL DMV PUEDE ESPERAR";
-    if (percentage >= 10) return "NECESITO MÁS PRÁCTICA";
+    if (!isDmv || percentage >= 10) return "NECESITO MÁS PRÁCTICA";
     return "CREO QUE TOMARÉ EL AUTOBÚS";
   }
 
   if (lang === "vi") {
     if (passed) {
       if (percentage >= 100) return "ĐIỂM TUYỆT ĐỐI";
-      if (percentage >= 90) return "SẴN SÀNG ĐI THI DMV";
+      if (isDmv && percentage >= 90) return "SẴN SÀNG ĐI THI DMV";
       if (percentage >= 80) return "ĐÃ ĐẬU BÀI THI THỬ DMV";
       return "ĐẬU SÍT SAO";
     }
     if (percentage >= 50) return "RỚT BÀI THI THỬ DMV";
     if (percentage >= 30) return "DMV CHỜ CHÚT NHÉ";
-    if (percentage >= 10) return "CẦN LUYỆN THÊM";
+    if (!isDmv || percentage >= 10) return "CẦN LUYỆN THÊM";
     return "CHẮC PHẢI ĐI XE BUÝT THÔI";
   }
 
   if (passed) {
     if (percentage >= 100) return "PERFECT SCORE";
-    if (percentage >= 90) return "READY FOR THE DMV";
+    if (isDmv && percentage >= 90) return "READY FOR THE DMV";
     if (percentage >= 80) return "PASSED MY DMV PRACTICE TEST";
     return "BARELY PASSED";
   }
   if (percentage >= 50) return "FAILED MY DMV PRACTICE TEST";
   if (percentage >= 30) return "THE DMV CAN WAIT";
-  if (percentage >= 10) return "NEED MORE PRACTICE";
+  if (!isDmv || percentage >= 10) return "NEED MORE PRACTICE";
   return "GUESS I'M TAKING THE BUS";
 }
 
@@ -126,7 +126,8 @@ export async function GET(request: NextRequest) {
     return new Response("Invalid state code", { status: 400 });
   }
 
-  const percentage = Math.round((score / total) * 100);
+  const exactPercentage = (score / total) * 100;
+  const percentage = Math.round(exactPercentage);
   const passed = exam ? practicePassResult(score, total, exam.passPct) : percentage >= 70;
   const rawScore = passed === null;
 
@@ -151,7 +152,8 @@ export async function GET(request: NextRequest) {
       : lang === "vi"
         ? "ĐÃ THÀNH THẠO PHẦN LUYỆN TẬP DMV"
         : "MASTERED MY DMV TRAINING")
-    : getTagline(percentage, passed === true, lang).replace("DMV", exam?.shortName.toUpperCase() ?? "DMV");
+    : getTagline(exam ? exactPercentage : percentage, passed === true, lang, !exam)
+      .replace("DMV", exam?.shortName.toUpperCase() ?? "DMV");
   const stateName = stateObj.name;
 
   // The DMV's own names for its sets and tests ("Signs & Signals", "Test A"),

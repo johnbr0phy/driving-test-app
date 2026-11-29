@@ -4395,7 +4395,7 @@ export const en = {
     debriefFailSubImproved: "Up {{imp}} points since your first try. Keep stacking.",
     debriefFailSubGeneric: "Every miss below is fixable right now — that's the fastest way up.",
     debriefPassCoach: "That's a pass — you're in the Ready zone.",
-    debriefPerfectCoach: "Perfect score. You're ready for the real thing.",
+    debriefPerfectCoach: "Perfect score. You answered every question correctly.",
     debriefPassSubWeak: "{{cat}} is the one soft spot left. Make it bulletproof.",
     debriefPassSubClean: "Clean run. Keep the reps up so it stays sharp for the real thing.",
     meterBuilding: "Building",

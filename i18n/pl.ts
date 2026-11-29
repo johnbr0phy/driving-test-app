@@ -273,7 +273,7 @@ export const pl: TranslationKeys = {
     debriefFailSubImproved: "{{imp}} pkt więcej niż za pierwszym razem. Tak trzymaj.",
     debriefFailSubGeneric: "Każdy błąd poniżej możesz poprawić od razu: to najszybsza droga w górę.",
     debriefPassCoach: "Zdane: jesteś w strefie gotowości.",
-    debriefPerfectCoach: "Wynik idealny. Jesteś gotów na prawdziwy egzamin.",
+    debriefPerfectCoach: "Maksymalny wynik. Wszystkie odpowiedzi są poprawne.",
     debriefPassSubWeak: "{{cat}} to twój ostatni słaby punkt. Dopracuj go.",
     debriefPassSubClean: "Czysty przebieg. Ćwicz dalej, żeby forma została do egzaminu.",
     meterBuilding: "W budowie",

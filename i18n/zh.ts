@@ -4297,7 +4297,7 @@ export const zh: TranslationKeys = {
     debriefFailSubImproved: "比第一次提高了 {{imp}} 分。继续积累。",
     debriefFailSubGeneric: "下面每一道错题现在都能改正，这是提分最快的方法。",
     debriefPassCoach: "通过了！你已经进入“准备就绪”区间。",
-    debriefPerfectCoach: "满分！你已经准备好迎接正式考试了。",
+    debriefPerfectCoach: "满分！你答对了所有题目。",
     debriefPassSubWeak: "{{cat}} 是最后一个薄弱点，把它练扎实。",
     debriefPassSubClean: "表现很稳。继续练习，保持手感直到正式考试。",
     meterBuilding: "积累中",

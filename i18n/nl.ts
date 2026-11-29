@@ -273,7 +273,7 @@ export const nl: TranslationKeys = {
     debriefFailSubImproved: "{{imp}} punten beter dan je eerste poging. Ga zo door.",
     debriefFailSubGeneric: "Elke fout hieronder kun je nu meteen verbeteren: de snelste weg omhoog.",
     debriefPassCoach: "Geslaagd: je zit in de zone Klaar.",
-    debriefPerfectCoach: "Perfecte score. Je bent klaar voor het echte examen.",
+    debriefPerfectCoach: "Perfecte score. Je hebt alle vragen goed beantwoord.",
     debriefPassSubWeak: "{{cat}} is je laatste zwakke plek. Maak het waterdicht.",
     debriefPassSubClean: "Foutloos. Blijf oefenen zodat het scherp blijft tot het examen.",
     meterBuilding: "In opbouw",

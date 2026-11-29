@@ -4295,7 +4295,7 @@ export const vi: TranslationKeys = {
     debriefFailSubImproved: "Tăng {{imp}} điểm so với lần thử đầu. Cứ tích lũy tiếp nhé.",
     debriefFailSubGeneric: "Mọi câu sai bên dưới đều có thể sửa được ngay bây giờ — đó là cách nhanh nhất để đi lên.",
     debriefPassCoach: "Vậy là đậu — bạn đang ở vùng Sẵn sàng.",
-    debriefPerfectCoach: "Điểm tuyệt đối. Bạn đã sẵn sàng cho kỳ thi thật.",
+    debriefPerfectCoach: "Điểm tuyệt đối. Bạn đã trả lời đúng tất cả các câu hỏi.",
     debriefPassSubWeak: "{{cat}} là điểm yếu duy nhất còn lại. Hãy làm cho nó thật vững.",
     debriefPassSubClean: "Một lượt hoàn hảo. Cứ luyện đều để giữ phong độ cho kỳ thi thật.",
     meterBuilding: "Đang xây dựng",

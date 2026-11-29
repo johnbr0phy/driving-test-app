@@ -85,12 +85,18 @@ test('downloadable score cards use the exam pass mark and preserve raw, training
       assert.doesNotMatch(html, /PASSED|FAILED|READY FOR/);
     }
     for (const [query, tagline, label] of [
+      ['score=0&total=50&state=KCSA&testId=57901', 'NEED MORE PRACTICE', 'FAILED'],
       ['score=37&total=50&state=KCSA&testId=57901', 'FAILED MY KCSA PRACTICE TEST', 'FAILED'],
       ['score=38&total=50&state=KCSA&testId=57901', 'BARELY PASSED', 'PASSED'],
+      ['score=45&total=50&state=KCSA&testId=57901', 'PASSED MY KCSA PRACTICE TEST', 'PASSED'],
+      ['score=199&total=200&state=KCSA&testId=57901', 'PASSED MY KCSA PRACTICE TEST', 'PASSED'],
+      ['score=50&total=50&state=KCSA&testId=57901', 'PERFECT SCORE', 'PASSED'],
       // 112/150 rounds to the displayed 75%, but a 75% mark requires 113 correct.
       ['score=112&total=150&state=KCSA&testId=57901&lang=es', 'REPROBÉ MI EXAMEN DEL KCSA', 'REPROBADO'],
       ['score=30&total=50&state=CIVICS&testId=601&lang=vi', 'ĐẬU SÍT SAO', 'ĐẬU'],
       ['score=35&total=50&state=CA&testId=1', 'BARELY PASSED', 'PASSED'],
+      ['score=0&total=50&state=CA&testId=1', "GUESS I&#x27;M TAKING THE BUS", 'FAILED'],
+      ['score=45&total=50&state=CA&testId=1', 'READY FOR THE DMV', 'PASSED'],
       ['score=50&total=50&state=KCSA&setId=1', 'MASTERED MY KCSA TRAINING', 'MASTERED'],
     ]) {
       const html = await renderCard(query);

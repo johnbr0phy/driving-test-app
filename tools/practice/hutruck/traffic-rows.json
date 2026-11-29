@@ -304,10 +304,10 @@
     "category": "hutTraffic",
     "question": "Irányonként négy felfestett sávos úton melyik a tehergépkocsival használható legbelső sáv, a balra bekanyarodástól eltekintve?",
     "options": [
-      "Jobbról az első sávig",
-      "Jobbról a harmadik sávig",
-      "Jobbról a negyedik sávig",
-      "Jobbról a második sávig"
+      "Jobbról az első sáv",
+      "Jobbról a harmadik sáv",
+      "Jobbról a negyedik sáv",
+      "Jobbról a második sáv"
     ],
     "correct": 3,
     "explanation": "A jobbról második sávot tehergépkocsi is használhatja a párhuzamos közlekedés szabályai szerint, például előzéskor. A harmadik és további belső sávokra a balra bekanyarodás esetét kivéve csak személygépkocsi és motorkerékpár hajthat rá.",
@@ -347,7 +347,7 @@
       "Az egyesüléshez előbb érkezőt",
       "A terelővonal átlépése nélkül haladót",
       "A cipzárelv szerint sorra kerülőt",
-      "A jobb irányjelzést előbb használót"
+      "Az irányjelzést korábban megkezdőt"
     ],
     "correct": 1,
     "explanation": "A megszűnő sávból érkezőnek elsőbbséget kell adnia annak, aki terelővonal átlépése nélkül továbbhaladhat.",
@@ -982,15 +982,15 @@
   {
     "sourceId": "HUTR-DRV-002",
     "category": "hutDriving",
-    "question": "Éjszaka tehergépkocsit követ. Melyik körülmény miatt tiltja a KRESZ a távolsági fényszóró használatát?",
+    "question": "Éjszaka tehergépkocsit követ. Melyik követési helyzetben tiltja a KRESZ a távolsági fényszóró használatát?",
     "options": [
-      "Az elöl haladó hátsó lámpáinak láthatósága",
-      "A vezető elvakítása a visszapillantó tükrén át",
-      "Az elöl haladó féklámpáinak felvillanása",
-      "Az elöl haladó tompított fényszórójának használata"
+      "Ha az elöl haladó hátsó helyzetjelzői láthatók",
+      "Ha a fény a tükrön át vakíthatja az elöl haladót",
+      "Ha a tompított fény hatótávján belülre ér",
+      "Ha a megálláshoz szükséges követési távolságra ér"
     ],
     "correct": 1,
-    "explanation": "A távolsági fényszóró a visszapillantó tükrön keresztül is elvakíthatja az elöl haladó vezetőt. Ilyen követési távolságból nem szabad használni.",
+    "explanation": "A tilalom olyan követési távolságnál érvényes, ahonnan a távolsági fény a visszapillantó tükrön át elvakíthatja az elöl haladó vezetőt. A tompított fény hatótávolsága és a megálláshoz szükséges követési távolság nem ezt a világítási határt határozza meg.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
@@ -1104,10 +1104,10 @@
     "category": "hutDriving",
     "question": "MAN tehergépkocsival szilárd útra ért, a keresztirányú differenciálzár bekapcsolva maradt. Miért válik nehezebbé a kormányzás?",
     "options": [
-      "Mert nő a kormánymű áttétele",
+      "Mert megnő a hátsó kerekek fordulatszám-különbsége",
       "Mert az első és hátsó tengely fordulata azonos",
-      "Mert kikapcsol a kormányrásegítés",
-      "Mert azonos a két kerék fordulata"
+      "Mert megszűnik a külső hátsó kerék hajtása",
+      "Mert a két hátsó kerék azonos fordulatra kényszerül"
     ],
     "correct": 3,
     "explanation": "A keresztirányú zár megszünteti a bal és jobb hátsó kerék közötti fordulatszám-kiegyenlítést. A MAN szerint szilárd talajra érve a zárakat ki kell kapcsolni.",
@@ -1304,7 +1304,7 @@
     "category": "hutDriving",
     "question": "A Volvo Driver Alert Support a vezető figyelmét értékeli. Melyik viselkedésből következtethet álmosságra a leírás szerint?",
     "options": [
-      "A rendszeres fokozatváltásokból",
+      "Az ismétlődő, indokolatlan fékezésekből",
       "A sávjelzések gyakori keresztezéséből",
       "A gázpedál gyakori felengedéséből",
       "A kormánykerék változatlan állásából"

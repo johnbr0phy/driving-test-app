@@ -29,17 +29,17 @@
   },
   {
     "questionId": "KCSA-CO-002",
-    "source": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
-    "section": "Retain",
-    "proposition": "The Retain policy leaves the storage asset and its previous data for manual reclamation. Deleting the claim does not sanitize the data or create a snapshot.",
-    "sha256": "9ed568258f58b340d7814eb37bcd06e4fdadde2bb64fc9c7d7eaf110e1ad01c5"
+    "source": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "section": "Delegating volume permission and ownership change to CSI driver",
+    "proposition": "When a CSI driver supports VOLUME_MOUNT_GROUP, ownership handling is delegated to that driver. Kubernetes does not perform its usual ownership changes, so fsGroupChangePolicy does not take effect.",
+    "sha256": "c9bd2f7b672493d40af26a3d66143a1b93d38b2ae771128d294fd90ba947c5ac"
   },
   {
     "questionId": "KCSA-CO-003",
-    "source": "https://kubernetes.io/docs/tasks/access-application-cluster/configure-access-multiple-clusters/",
-    "section": "Warning about trusted sources",
-    "proposition": "Kubernetes warns that a specially crafted kubeconfig can cause code execution or file exposure on the client. A kubeconfig is client access configuration, not a replacement for server-side role definitions.",
-    "sha256": "9875f9344e45260c746506b309beb178317c72569fd2ef37d91d9eb526f6603b"
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/authentication/",
+    "section": "client-go credential plugins; Configuration",
+    "proposition": "The exec entry configures an external program that returns client credentials. Token and certificate entries supply credentials without that executable mechanism, which is why kubeconfig provenance matters.",
+    "sha256": "1ae6f96cee4f9373c80cb1666a9bfe82cda6187373409d62d7b7605af90c682b"
   },
   {
     "questionId": "KCSA-CO-004",
@@ -65,30 +65,30 @@
   {
     "questionId": "KCSA-FU-003",
     "source": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
-    "section": "RoleBinding referencing ClusterRole",
-    "proposition": "A RoleBinding grants the referenced permissions within its own namespace, even when it references a ClusterRole. A ClusterRoleBinding would be needed to grant that role across the cluster.",
-    "sha256": "600d08ea3c6a61b14b55442ad43bcfa8a08d3f76f57f6c14ed6a823836119f22"
+    "section": "Auto-reconciliation",
+    "proposition": "By default, API-server startup restores missing permissions in default ClusterRoles through auto-reconciliation. Label aggregation instead combines rules into configured aggregate roles.",
+    "sha256": "cb893863fa07aecbc30620b0674453517a5204b6ad612fc6d58be0a0778ee158"
   },
   {
     "questionId": "KCSA-FU-004",
     "source": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
-    "section": "Both egress and ingress must allow connection",
-    "proposition": "The source Pod must be permitted to send the connection and the destination Pod must be permitted to receive it. NetworkPolicy evaluates those two directions independently.",
-    "sha256": "69ab373ccabdac30ced01df1d2a4e17e7ec65a00e28fe20ab02fe7038acc3a46"
+    "section": "The two sorts of pod isolation",
+    "proposition": "Reply traffic for an allowed connection is implicitly allowed. It does not require an independent reverse-direction allowance as though it were a new connection.",
+    "sha256": "e0269c1b9702ec6d028a9fe96166db93d650da252234d1f3a8837b11d87fcd33"
   },
   {
     "questionId": "KCSA-FU-005",
     "source": "https://kubernetes.io/docs/concepts/configuration/secret/",
-    "section": "Secret as subPath volume mount",
-    "proposition": "A Secret mounted through subPath does not receive automatic updates. Ordinary Secret volume projections use an eventually consistent update mechanism, but that does not apply to subPath mounts.",
-    "sha256": "34eef8107730c24acdffce422a006d09aa22adbed84a4507cec5d2716781d9d0"
+    "section": "Using Secrets as files from a Pod",
+    "proposition": "A Secret used through a subPath mount does not receive automatic updates. Ordinary Secret volumes can be read-only and still receive eventually consistent projections of changes.",
+    "sha256": "7b885720fb672ce828b4f8b6494ffe4c5d0a4cd04e336c78e20e531ac1150931"
   },
   {
     "questionId": "KCSA-TH-001",
     "source": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
-    "section": "Aggregate resource consumption per namespace",
-    "proposition": "ResourceQuota constrains aggregate resource consumption in a namespace, including requested CPU. LimitRange constrains individual objects or supplies defaults rather than setting the namespace total.",
-    "sha256": "17302132be7b1af3f8ab962b013371def8107ef212b11921c06a9330d3460ed8"
+    "section": "Resource quotas; Caution",
+    "proposition": "Changing quota does not retroactively affect already-created resources. The quota can reject subsequent requests that would violate its limits, but it does not evict existing Pods to enforce the new total.",
+    "sha256": "bdd08f437afcd49bf561add790db3c1083df03e0bef994dcca9c5488a78ae9bc"
   },
   {
     "questionId": "KCSA-TH-002",
@@ -101,8 +101,8 @@
     "questionId": "KCSA-TH-003",
     "source": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
     "section": "allowPrivilegeEscalation",
-    "proposition": "Setting allowPrivilegeEscalation to false controls the no_new_privs behavior. A read-only root filesystem restricts writes, and runAsNonRoot checks the starting user identity instead.",
-    "sha256": "0ae9b8c05c875283007642a69d39499fd7e7eb4fa8cf25e55c4116378c721f18"
+    "proposition": "Setting allowPrivilegeEscalation to false enables the no_new_privs behavior. Starting as a non-root user or making the root filesystem read-only does not provide that same control.",
+    "sha256": "c5f710bf1a7547a869b4909a9e6fbcb1418a8ba1c0d18231c6e7f6b0d6b603cf"
   },
   {
     "questionId": "KCSA-PL-001",
@@ -113,17 +113,17 @@
   },
   {
     "questionId": "KCSA-PL-002",
-    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
-    "section": "Service Mesh",
-    "proposition": "A service mesh can encrypt communication between workloads. Circuit breaking and retries address resilience rather than confidentiality of traffic.",
-    "sha256": "b316ad35150f9c39c19d77344e94d5ac9b76acc9c35222242dfe16270783d1d7"
+    "source": "https://istio.io/latest/docs/concepts/security/",
+    "section": "Permissive mode",
+    "proposition": "Istio permissive mode accepts both plaintext and mutual TLS traffic to support gradual migration. It does not require all clients to use mutual TLS.",
+    "sha256": "a3332a00aefc439961ab87add3026ffc20e5e57b4ef7ad0e2415248d7fbb3a81"
   },
   {
     "questionId": "KCSA-PL-003",
-    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
-    "section": "Signing, Trust, and Integrity; Deploy",
-    "proposition": "Validation before an artifact is used belongs at deployment admission. Signing earlier in the build process does not replace checking the artifact against deployment policy.",
-    "sha256": "7d3588b5f556774e2a43b6e817cb1707f3abc0035785e4568cc246d48cf10eea"
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/",
+    "section": "What is Validating Admission Policy?",
+    "proposition": "ValidatingAdmissionPolicy provides declarative in-process validation using CEL. Validating admission webhooks instead involve an external webhook service.",
+    "sha256": "fb0c90a5ce6f3d05a5c6ffb9a1e2f3b154aa7b7c69358b473cfa8b4749428f8b"
   },
   {
     "questionId": "KCSA-CF-001",
@@ -134,9 +134,9 @@
   },
   {
     "questionId": "KCSA-CF-002",
-    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
-    "section": "Regulatory Audits",
-    "proposition": "The CNCF whitepaper recommends evidence showing how applicable requirements are implemented, with automation and non-repudiation where possible. Performance and inventory records may contribute, but do not themselves establish that mapping.",
-    "sha256": "b4029b92045df55f2d42c222b6b4ca68064e6cb75d05e9a6a71ffcdda8f78e33"
+    "source": "https://pages.nist.gov/OSCAL/",
+    "section": "Providing control-related information in machine-readable formats",
+    "proposition": "OSCAL provides machine-readable formats for security controls, their implementation and assessment. SPDX is commonly used for software bills of materials, a different kind of record.",
+    "sha256": "680a8b1d580eac9b7f1848c2f034ce518395c0c676d171885229243876fd8eae"
   }
 ]

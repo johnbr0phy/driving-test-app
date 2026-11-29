@@ -6,6 +6,10 @@ from pilot import ROWS
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 URLS={
+ 'client-auth':'https://kubernetes.io/docs/reference/access-authn-authz/authentication/',
+ 'validating-policy':'https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/',
+ 'istio-security':'https://istio.io/latest/docs/concepts/security/',
+ 'oscal':'https://pages.nist.gov/OSCAL/',
  'whitepaper':'https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/',
  'checklist':'https://kubernetes.io/docs/concepts/security/security-checklist/',
  'kubelet':'https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/',

@@ -33,3 +33,12 @@ Question-specific sections and propositions are recorded in pilot-fact-map.json.
 ## Product scope
 
 Four planned representative 50-question practices from 200 original items; not four full 60-question mocks. Four separate topic training steps. Four independently authored choices and one best answer per practice item. Only defensive security recognition, configuration purposes, evidence and controls are tested. No exploit procedures, evasion or attack replication. No claims of endorsement, official question access or guaranteed certification. No protected certification logos are used. Frequently changing legal obligations, fees and experimental controls are not question material.
+
+## Pilot repair sources, fetched 2026-11-29
+
+- Client credential plugins: https://kubernetes.io/docs/reference/access-authn-authz/authentication/
+- In-process CEL admission policies: https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/
+- Mesh peer authentication modes: https://istio.io/latest/docs/concepts/security/
+- NIST OSCAL, an example of machine-readable compliance tooling: https://pages.nist.gov/OSCAL/
+
+OSCAL is used as an illustrative public compliance tool within the automation topic; the owner outline does not name it individually. The current CNCF curriculum repository, https://github.com/cncf/curriculum, identifies its documents as current and available under CC BY 4.0+. The KCSA PDF last changed at commit 007442fa374ea3bd6e9217450388041803ad06ce on 2024-06-24; no newer KCSA outline was found in the owner update screen.

@@ -15718,3 +15718,31 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 248 85% 69%;
     --brand-darker: 248 85% 78%;
   }
+
+/* MOT Tester Group B */
+[data-theme="ukmotb"] {
+  --brand: 249 10% 46%;
+  --brand-foreground: 0 0% 100%;
+  --brand-hover: 249 10% 41%;
+  --brand-dark: 249 12% 36%;
+  --brand-darker: 249 14% 30%;
+  --brand-muted: 249 10% 65%;
+  --brand-light: 249 10% 95%;
+  --brand-light-hover: 249 10% 91%;
+  --brand-border: 249 10% 78%;
+  --brand-border-light: 249 10% 88%;
+  --brand-gradient-from: 249 10% 95%;
+  --brand-gradient-to: 249 10% 98%;
+}
+
+  .dark [data-theme="ukmotb"] {
+    --brand: 249 10% 49.7%;
+    --brand-hover: 249 10% 41.7%;
+    --brand-light: 249 10% 13%;
+    --brand-gradient-to: 249 10% 11%;
+    --brand-border-light: 249 10% 24%;
+    --brand-border: 249 10% 34%;
+    --brand-muted: 249 10% 45%;
+    --brand-dark: 249 12% 65%;
+    --brand-darker: 249 14% 78%;
+  }

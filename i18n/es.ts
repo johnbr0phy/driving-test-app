@@ -3351,6 +3351,11 @@ export const es: TranslationKeys = {
     sgm8Trusts: "Unit trusts",
     sgm8Products: "Fund products",
     // Florida Health Agent
+    motbLighting: "Lighting and Electrical Equipment",
+    motbGuide: "Tester Duties and Procedures",
+    motbBraking: "Braking Requirements",
+    motbInspection: "Tyres, Suspension and Emissions",
+    motbPriorTopics: "Previous Training Topics",
     flhTypes: "Types of health policies",
     flhProvisions: "Policy provisions and riders",
     flhSocial: "Social insurance",

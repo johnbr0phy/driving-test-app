@@ -44,6 +44,49 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukmotb: {
+    answer: "The 2026/27 MOT tester Group B annual assessment covers cars and passenger vehicles in Great Britain. DVSA specifies 30 multiple-choice questions, an 80% pass mark and a usual completion time of around one hour. Notes and the MOT inspection manual may be used. Tigertest provides four untimed 30-question practice tests following the published 4/5/5/12/4 topic allocation.",
+    rows: [
+      {
+        label: "Assessment year",
+        value: "1 April 2026 to 31 March 2027"
+      },
+      {
+        label: "Scope",
+        value: "Great Britain; Group B cars and passenger vehicles, not Northern Ireland or Group A"
+      },
+      {
+        label: "Real assessment",
+        value: "30 multiple-choice questions, taken online"
+      },
+      {
+        label: "Duration",
+        value: "Usually around one hour"
+      },
+      {
+        label: "Pass mark",
+        value: "80%, equivalent to 24 of 30"
+      },
+      {
+        label: "Reference material",
+        value: "Notes and the MOT inspection manual permitted"
+      },
+      {
+        label: "Practice",
+        value: "120 original questions; four untimed 30-question tests"
+      },
+      {
+        label: "Access",
+        value: "Free to start; one-time £7.99 Premium unlocks locked steps and full statistics"
+      }
+    ],
+    basedOn: "DVSA 2026/27 Group B training-topic allocation and GOV.UK annual assessment guidance, checked November 29, 2026",
+    source: {
+      name: "DVSA annual MOT assessment guidance",
+      url: "https://www.gov.uk/mot-tester-training-assessments/taking-your-assessment"
+    },
+    tigertest: "Tigertest has four topic training sets and four nonoverlapping 30-question practice tests using the same 120-question bank. This is independent study practice, not the official provider assessment. Premium is a one-time £7.99 purchase in the UK."
+  },
   fmgadmin: {
     answer: "The Fortinet NSE 6 FortiManager 7.6 Administrator exam assesses centralized administration of FortiGate devices using FortiManager. It has 30 to 40 questions in 70 minutes and reports pass or fail; Fortinet does not publish a numeric passing cutoff. The current product versions are FortiManager 7.6.1 and FortiOS 7.6.",
     rows: [

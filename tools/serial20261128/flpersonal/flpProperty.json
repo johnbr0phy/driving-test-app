@@ -56,7 +56,7 @@
   {
     "questionId": "FLPER-PRO-004",
     "category": "flpProperty",
-    "question": "A tenant buys an HO-4 policy. Which property generally remains outside its building protection?",
+    "question": "A tenant buys an HO-4 policy. Which property generally remains outside its property coverage?",
     "options": [
       "Landlord-owned apartment building",
       "Tenant-installed kitchen cabinets",
@@ -92,14 +92,14 @@
   {
     "questionId": "FLPER-PRO-006",
     "category": "flpProperty",
-    "question": "An HO-8 covers an older house. What materials may its usual loss settlement permit?",
+    "question": "An HO-8 covers an older house. Which basis does its usual dwelling repair settlement use?",
     "options": [
       "Common construction substitutes",
-      "Exact antique materials only",
-      "Materials chosen without cost limits",
-      "Original materials at auction prices"
+      "Matching the original materials",
+      "Market value of the entire home",
+      "Depreciated cost of original work"
     ],
-    "explanation": "HO-8 commonly uses construction substitutes for costly older materials. It does not promise exact historical reproduction regardless of cost.",
+    "explanation": "HO-8 commonly bases repairs on construction materials that serve as equivalents to costly older materials. That differs from pricing an exact reproduction of the original work.",
     "source": {
       "url": "https://www.floir.gov/property-casualty/homeowners-insurance",
       "locator": "HO-8 Older Home Form",
@@ -221,15 +221,15 @@
     "question": "An NFIP-insured house becomes uninhabitable after flooding. Which expense does the dwelling policy exclude?",
     "options": [
       "Temporary accommodation costs",
-      "Repair of covered building damage",
-      "Removal of covered flood debris",
-      "Repair of covered personal property"
+      "Repair of flood-damaged furnace",
+      "Removal of flood debris indoors",
+      "Replacement of ruined built-in cabinets"
     ],
     "explanation": "The NFIP Dwelling Form excludes loss of use and additional living expenses. Coverage for direct physical flood damage does not itself pay hotel costs.",
     "source": {
       "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/appendix-Appendix%20A(1)%20to%20Part%2061",
-      "locator": "Dwelling Form V.A.2-3",
-      "fact": "Loss of use and additional living expenses are excluded.",
+      "locator": "Dwelling Form V.A.3 and V.A.5; III.A.7.j,o; III.C.1.a",
+      "fact": "Loss of use and ALE are excluded; furnace/cabinet flood damage and indoor debris removal fall within stated property coverages.",
       "fetched": "2026-11-29"
     }
   },

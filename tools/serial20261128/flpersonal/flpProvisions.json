@@ -164,12 +164,12 @@
   {
     "questionId": "FLPER-PRV-010",
     "category": "flpProvisions",
-    "question": "An insured receives a summons after a covered auto crash. What does the Personal Auto Policy require?",
+    "question": "After receiving a summons for an auto crash, when must the PAP insured send it to the insurer?",
     "options": [
-      "Prompt forwarding to the insurer",
-      "Retention until the court hearing",
-      "Delivery only to the sales agent",
-      "Return to the claimant unsigned"
+      "Promptly upon receipt",
+      "After obtaining a police report",
+      "After the claimant proves liability",
+      "With the next premium payment"
     ],
     "explanation": "Part E requires prompt delivery of notices and legal papers connected with the accident or loss. Waiting for the hearing can prevent timely handling of the defense.",
     "source": {
@@ -182,12 +182,12 @@
   {
     "questionId": "FLPER-PRV-011",
     "category": "flpProvisions",
-    "question": "Before disposing of a damaged car, what opportunity must the Personal Auto Policy claimant provide?",
+    "question": "Under the PAP, whose inspection opportunity must an insured preserve before repairing a damaged vehicle?",
     "options": [
-      "Insurer inspection and appraisal",
-      "Mortgage lender title search",
-      "Claimant's independent road test",
-      "Producer premium recalculation"
+      "Insurer and its appraiser",
+      "Insured's chosen repair shop only",
+      "Vehicle manufacturer only",
+      "Lender and its title agent"
     ],
     "explanation": "Part E requires the claimant to permit inspection and appraisal before repair or disposal. This preserves evidence needed to determine the covered loss.",
     "source": {
@@ -254,14 +254,14 @@
   {
     "questionId": "FLPER-PRV-015",
     "category": "flpProvisions",
-    "question": "When must a person seeking coverage submit proof of loss under the unendorsed Personal Auto Policy?",
+    "question": "Under the unendorsed PAP, which event triggers the duty to submit proof of loss?",
     "options": [
-      "When the insurer requires it",
-      "Only after an appraisal award",
-      "Only after a lawsuit is filed",
-      "At every annual policy renewal"
+      "Insurer requests the proof",
+      "Insured reports the accident",
+      "Repairer issues a written estimate",
+      "Claimant retains legal counsel"
     ],
-    "explanation": "Part E requires proof of loss when the insurer calls for it. It is a claim requirement, not an annual renewal document.",
+    "explanation": "Part E requires proof of loss when the insurer requires it. Reporting an accident and complying with other claim duties remain separate obligations.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
       "locator": "Page 12, Part E B.5",
@@ -275,11 +275,11 @@
     "question": "How are the insurer's defense costs treated under the unendorsed Personal Auto Policy liability agreement?",
     "options": [
       "Paid outside the liability limit",
-      "Subtracted from the collision limit",
-      "Shared equally with the claimant",
-      "Limited to the medical-payments sum"
+      "Charged against the liability limit",
+      "Split equally with the insured",
+      "Reimbursed only after a favorable verdict"
     ],
-    "explanation": "Part A pays defense costs the insurer incurs in addition to the liability limit. Those costs do not use the collision or medical-payments limit.",
+    "explanation": "Part A pays defense costs the insurer incurs in addition to the liability limit. They do not reduce the amount available under that limit for covered damages.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
       "locator": "Page 2, Part A Insuring Agreement A",
@@ -416,14 +416,14 @@
   {
     "questionId": "FLPER-PRV-024",
     "category": "flpProvisions",
-    "question": "Does agreeing to appraisal waive the unendorsed Personal Auto Policy insurer's other rights?",
+    "question": "After agreeing to appraisal under the unendorsed PAP, what may the insurer still contest?",
     "options": [
-      "No, policy rights remain reserved",
-      "Yes, all exclusions are waived",
-      "Yes, but only the deductible remains",
-      "No, unless the insured chooses first"
+      "Whether the policy covers the loss",
+      "Whether its chosen appraiser may participate",
+      "Whether appraisal requires separate appraisers",
+      "Whether an umpire can join an appraisal award"
     ],
-    "explanation": "Part D expressly preserves the insurer's policy rights when it agrees to appraisal. Fixing a loss amount does not automatically establish coverage.",
+    "explanation": "Part D preserves the insurer's rights under the policy despite agreement to appraisal. Determining the amount of damage does not waive a coverage defense.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
       "locator": "Page 12, Part D Appraisal B",
@@ -470,12 +470,12 @@
   {
     "questionId": "FLPER-PRV-027",
     "category": "flpProvisions",
-    "question": "After an auto insurer pays a loss, which action could impair its subrogation rights?",
+    "question": "After an auto insurer pays a collision loss, which proposed agreement threatens its recovery rights?",
     "options": [
-      "Releasing the responsible driver",
-      "Preserving photographs of damage",
-      "Identifying witnesses to the crash",
-      "Sending the insurer repair invoices"
+      "Releasing the at-fault driver from liability",
+      "Accepting payment subject to insurer recovery",
+      "Authorizing insurer pursuit of the claim",
+      "Settling only an unrelated medical bill"
     ],
     "explanation": "The PAP requires the insured to preserve the insurer's recovery rights after a loss. Releasing the responsible party can remove a right the insurer would otherwise pursue.",
     "source": {
@@ -506,14 +506,14 @@
   {
     "questionId": "FLPER-PRV-029",
     "category": "flpProvisions",
-    "question": "How does an insured's bankruptcy affect the insurer's obligations under the unendorsed Personal Auto Policy?",
+    "question": "The insured files bankruptcy while a covered PAP liability claim is pending. What happens to the insurer's obligation?",
     "options": [
-      "Contract obligations remain",
-      "Liability limits automatically double",
-      "Coverage converts to excess only",
-      "All pending claims become excluded"
+      "It continues under the policy",
+      "It waits until the estate pays creditors",
+      "It passes to the bankruptcy trustee",
+      "It ends when the insured receives discharge"
     ],
-    "explanation": "The bankruptcy provision says the insured's bankruptcy or insolvency does not release the insurer from its policy obligations. It does not create a new coverage layer or higher limit.",
+    "explanation": "The PAP bankruptcy clause says the insured's bankruptcy or insolvency does not relieve the insurer of its obligations. The claim remains governed by the policy rather than the insured's ability to pay creditors.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
       "locator": "Page 12, Part F Bankruptcy",
@@ -578,14 +578,14 @@
   {
     "questionId": "FLPER-PRV-033",
     "category": "flpProvisions",
-    "question": "An insured changes the car's principal garaging location midterm. What may the PAP insurer adjust?",
+    "question": "A PAP insured moves the car to a different garaging territory. What policy response is permitted?",
     "options": [
-      "Policy premium",
-      "Vehicle purchase price",
-      "Original accident date",
-      "Claimant's legal damages"
+      "Recalculation of the premium",
+      "Automatic reduction of liability limits",
+      "Suspension of collision until renewal",
+      "Replacement of the policy period"
     ],
-    "explanation": "The policy permits premium adjustments when rating information changes, including the principal garaging location. The change does not rewrite past accident facts or the vehicle purchase contract.",
+    "explanation": "The PAP permits a premium adjustment when rating information such as principal garaging location changes. Its Changes clause does not automatically reduce limits or reset the policy term.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
       "locator": "Page 12, Part F Changes B.3",
@@ -632,14 +632,14 @@
   {
     "questionId": "FLPER-PRV-036",
     "category": "flpProvisions",
-    "question": "An NFIP insured's claim is denied. What may preserve a mortgagee's separate valid claim?",
+    "question": "The NFIP denies an insured's claim. Which duty can preserve a mortgagee's otherwise valid claim?",
     "options": [
-      "Compliance with mortgage-clause duties",
-      "Insured's promise to repay the loan",
-      "Mortgagee's waiver of the mortgage",
-      "Immediate transfer of title to FEMA"
+      "Paying an overdue premium on demand",
+      "Requiring the borrower to waive recovery",
+      "Waiting for foreclosure before notifying FEMA",
+      "Replacing the insured's policy with a binder"
     ],
-    "explanation": "The SFIP protects a mortgagee's valid claim despite denial to the insured if the mortgagee meets its specified duties. Those include required risk notices, payment of demanded premiums and proof of loss when required.",
+    "explanation": "The mortgage clause can preserve a mortgagee's valid claim despite denial to the insured. Its duties include paying an overdue premium on demand if the insured neglected payment, along with other required notices and proof.",
     "source": {
       "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/June%202025%20NFIP_SFIP_Commentary%20(508c).pdf",
       "locator": "VII.N.3, PDF page 44",
@@ -650,14 +650,14 @@
   {
     "questionId": "FLPER-PRV-037",
     "category": "flpProvisions",
-    "question": "Under the NFIP Dwelling Form, what happens when the insured keeps damaged property as agreed salvage?",
+    "question": "Under the NFIP Dwelling Form, how does agreed retention of damaged property affect settlement?",
     "options": [
-      "Proceeds reduced by salvage value",
-      "Policy deductible waived entirely",
-      "Replacement cost paid twice",
-      "Ownership transferred to the lender"
+      "Salvage value is deducted from proceeds",
+      "Salvage value replaces the deductible",
+      "Salvage value is added to proceeds",
+      "Salvage value is charged as next year's premium"
     ],
-    "explanation": "The SFIP permits agreed retention of damaged property with its salvage value deducted from proceeds. Keeping useful remnants does not entitle the insured to duplicate recovery.",
+    "explanation": "When the parties agree that the insured keeps the damaged property, its salvage value is deducted from the proceeds. It does not replace the policy deductible.",
     "source": {
       "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/June%202025%20NFIP_SFIP_Commentary%20(508c).pdf",
       "locator": "VII.L, PDF page 44",
@@ -704,32 +704,32 @@
   {
     "questionId": "FLPER-PRV-040",
     "category": "flpProvisions",
-    "question": "Which characteristic allows a person to contract for insurance under Florida Statutes 627.406?",
+    "question": "Under Florida law, may a competent 16-year-old contract for insurance on property the minor owns?",
     "options": [
-      "Competent legal capacity",
-      "Ownership of a Florida home",
-      "Employment by the insurer",
-      "Previous insurance claim experience"
+      "Yes, under the statutory minor exception",
+      "No, property insurance requires age eighteen",
+      "Only if a parent owns the property jointly",
+      "Only after a court emancipates the minor"
     ],
-    "explanation": "Section 627.406 recognizes the power of a person with competent legal capacity to contract for insurance. Home ownership or claim experience is not the general legal-capacity test.",
+    "explanation": "Section 627.406 permits a minor aged at least 15 by nearest birthday to insure the minor's own property or liabilities despite minority. Separate limitations apply to unperformed premium promises and guardian-administered estates.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.406",
-      "locator": "Subsection (1)",
-      "fact": "Competent legal capacity permits insurance contracting.",
+      "locator": "Subsection (2)",
+      "fact": "Minor15orolder by nearest birthday may contract for own property/liabilities despite minority.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "FLPER-PRV-041",
     "category": "flpProvisions",
-    "question": "What problem can prevent contract formation when the proposed duties cannot be understood from the agreed terms?",
+    "question": "Parties agree to insurance but leave its covered property and promised protection undecided. Which formation requirement is missing?",
     "options": [
-      "Indefinite essential terms",
-      "Absence of a prior claim",
-      "Failure to appoint an adjuster",
-      "Lack of an appraisal award"
+      "Sufficiently definite essential terms",
+      "Competent legal capacity",
+      "Consideration from both parties",
+      "A lawful purpose for the transaction"
     ],
-    "explanation": "Florida instruction 416.3 requires essential terms clear enough to identify each party's obligations. Claim handling arrangements do not cure uncertainty over the agreement itself.",
+    "explanation": "Florida contract instruction 416.3 requires essential terms clear enough to identify obligations. Leaving the property and protection undecided raises that issue, even if capacity, consideration and lawful purpose exist.",
     "source": {
       "url": "https://www-media.floridabar.org/uploads/2026/09/Entire-Document-SJI-CB-10-29-2025.pdf",
       "locator": "Instruction 416.3, PDF page 63",
@@ -740,14 +740,14 @@
   {
     "questionId": "FLPER-PRV-042",
     "category": "flpProvisions",
-    "question": "Which information helps a homeowners underwriter assess an applicant's previous insured losses?",
+    "question": "Which applicant detail may a homeowners underwriter consider alongside the condition and location of the dwelling?",
     "options": [
-      "Prior claims history",
-      "Mortgage amortization schedule",
-      "County voter registration record",
-      "Current flood elevation certificate"
+      "Losses reported on earlier policies",
+      "Beneficiary choices on a life policy",
+      "Named executor in a personal will",
+      "Settlement instructions on a bank account"
     ],
-    "explanation": "DFS identifies the applicant's loss history as an underwriting factor. A flood elevation certificate may address present property exposure but does not report the applicant's prior claims.",
+    "explanation": "DFS identifies the applicant's credit and loss history among homeowners underwriting considerations. The other listed personal arrangements do not supply that property-risk history.",
     "source": {
       "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
       "locator": "Underwriting",
@@ -758,48 +758,48 @@
   {
     "questionId": "FLPER-PRV-043",
     "category": "flpProvisions",
-    "question": "Which inspection finding directly helps a homeowners underwriter assess the building's current condition?",
+    "question": "Who ordinarily pays for an insurer-requested four-point inspection of an older Florida home?",
     "options": [
-      "Deteriorated electrical wiring",
-      "Applicant's previous claim count",
-      "Insurer's current surplus balance",
-      "Producer's commission agreement"
+      "Applicant or insured",
+      "Insurer ordering the inspection",
+      "Mortgage servicer",
+      "Insurance agency"
     ],
-    "explanation": "DFS lists electrical wiring and other building systems among underwriting considerations. Claims history is relevant separately but is not a physical-condition finding from inspecting the home.",
+    "explanation": "DFS distinguishes the four-point inspection, paid by the applicant or insured, from the insurer's own underwriting inspection. The four points concern roof, plumbing, electrical wiring, and heating or air conditioning.",
     "source": {
       "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
-      "locator": "Inspections and Underwriting",
-      "fact": "Home systems/condition assessed in underwriting.",
+      "locator": "Inspections:4-Point Inspection",
+      "fact": "Applicant/insured pays for requested4-point inspection of older home.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "FLPER-PRV-044",
     "category": "flpProvisions",
-    "question": "An innocent Florida application error is immaterial and changes no underwriting decision. Does that error alone bar recovery?",
+    "question": "A Florida applicant innocently misstated roof age; the truth would have changed acceptance. Can section 627.409 affect recovery?",
     "options": [
-      "No, statutory grounds are absent",
-      "Yes, every answer is a warranty",
-      "Yes, if discovered after a claim",
-      "No, but all limits are halved"
+      "Yes, materiality can suffice without fraud",
+      "No, an innocent error cannot affect recovery",
+      "Only if the applicant signed a warranty",
+      "Only if the insurer inspected before issue"
     ],
-    "explanation": "Section 627.409 does not let every innocent immaterial error defeat recovery. Fraud, materiality or the specified effect on a good-faith underwriting decision must support the denial.",
+    "explanation": "An application statement is a representation, not a warranty. Even an innocent error can affect recovery if material to acceptance of the risk or within the statute's other underwriting grounds; fraud is not the sole basis.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.409",
       "locator": "Subsection (1)",
-      "fact": "Immaterial nonfraudulent error with no specified underwriting effect not enough.",
+      "fact": "Misrepresentation may affect recovery if material to acceptance/risk, even absent fraud.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "FLPER-PRV-045",
     "category": "flpProvisions",
-    "question": "In an FCRA adverse-action notice, what must the insurer explain about the reporting agency?",
+    "question": "Which statement about the consumer-reporting agency belongs in an FCRA insurance adverse-action notice?",
     "options": [
-      "It did not make the insurance decision",
-      "It must reverse the insurer's decision",
-      "It guarantees the quoted premium",
-      "It approves policy exclusions"
+      "Agency did not make the decision",
+      "Agency can explain the insurer's reasons",
+      "Agency approved the coverage denial",
+      "Agency can overturn the underwriting result"
     ],
     "explanation": "The FCRA requires disclosure that the reporting agency did not decide the adverse action and cannot give its specific reasons. The insurer made the underwriting decision using the report.",
     "source": {
@@ -814,10 +814,10 @@
     "category": "flpProvisions",
     "question": "Before non-exempt sharing with an unaffiliated marketer, what opportunity does GLBA generally give the consumer?",
     "options": [
-      "Opt out of the disclosure",
-      "Select a replacement insurer",
-      "Appoint the insurer's auditor",
-      "Negotiate a lower deductible"
+      "Opt out before disclosure occurs",
+      "Request deletion only after disclosure",
+      "Approve each recipient's privacy policy",
+      "Delay disclosure until policy renewal"
     ],
     "explanation": "GLBA generally requires notice and an opportunity to opt out before non-exempt disclosure of nonpublic personal information to a nonaffiliated third party. Servicing and other statutory exceptions require separate analysis.",
     "source": {
@@ -830,14 +830,14 @@
   {
     "questionId": "FLPER-PRV-047",
     "category": "flpProvisions",
-    "question": "Which disclosure may fall within GLBA's transaction-servicing exception to the general opt-out rule?",
+    "question": "An insurer sends data needed to administer a requested policy to a processor. Which GLBA exception may apply?",
     "options": [
-      "Data needed to administer a requested policy",
-      "Customer list sold for unrelated advertising",
-      "Account access code sold to telemarketers",
-      "Medical history offered to retail advertisers"
+      "Transaction servicing",
+      "Unrelated third-party marketing",
+      "Public-directory compilation",
+      "Consumer-report dispute investigation"
     ],
-    "explanation": "Section 6802(e) permits disclosures necessary to administer or service a transaction requested or authorized by the consumer. That exception is distinct from selling information for unrelated marketing.",
+    "explanation": "Section 6802(e)(1) permits necessary disclosure to effect, administer or service a transaction requested or authorized by the consumer. A policy-administration processor can fall within that exception.",
     "source": {
       "url": "https://uscode.house.gov/us/usc/t15/chapter94-subchapterI.html",
       "locator": "15 USC 6802(e)(1)",
@@ -848,14 +848,14 @@
   {
     "questionId": "FLPER-PRV-048",
     "category": "flpProvisions",
-    "question": "How may a named insured request midterm cancellation under the unendorsed Personal Auto Policy?",
+    "question": "Without returning the policy, how may a named insured cancel under the unendorsed PAP?",
     "options": [
       "Advance written notice to the insurer",
-      "Unreturned voicemail to a repair shop",
-      "Notice only to the vehicle lienholder",
-      "Silence after receiving a claim form"
+      "Oral notice to the insurer alone",
+      "Written notice after the requested date",
+      "Nonpayment accompanied by an oral request"
     ],
-    "explanation": "The PAP permits cancellation by returning the policy or giving advance written notice of the intended cancellation date. Merely communicating with a lender or repairer does not satisfy that clause.",
+    "explanation": "The form allows the named insured to return the policy or give advance written notice stating when cancellation will take effect. This question excludes return of the policy and tests the notice method.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
       "locator": "Page 13, Termination A.1",

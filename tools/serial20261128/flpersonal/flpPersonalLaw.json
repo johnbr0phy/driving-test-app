@@ -164,14 +164,14 @@
   {
     "questionId": "FLPER-LAW-010",
     "category": "flpPersonalLaw",
-    "question": "When does Florida's statutory hurricane period end after the last statewide hurricane watch or warning terminates?",
+    "question": "Florida's last hurricane watch or warning ends Monday at noon. When does the statutory hurricane period end?",
     "options": [
-      "72 hours later",
-      "24 hours later",
-      "48 hours later",
-      "Immediately upon termination"
+      "Thursday at noon",
+      "Tuesday at noon",
+      "Wednesday at noon",
+      "Monday at midnight"
     ],
-    "explanation": "For residential hurricane coverage, the period ends 72 hours after termination of the last hurricane watch or warning issued for any part of Florida.",
+    "explanation": "The statutory period continues 72 hours after the last hurricane watch or warning for any part of Florida terminates. Seventy-two hours after Monday noon is Thursday noon.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.4025",
       "locator": "Subsection (2)(c)2",
@@ -254,14 +254,14 @@
   {
     "questionId": "FLPER-LAW-015",
     "category": "flpPersonalLaw",
-    "question": "A Florida premium-finance agreement grants cancellation authority. What must precede cancellation for a missed installment?",
+    "question": "A Florida premium-finance agreement grants cancellation authority. What minimum written intent notice precedes cancellation for default?",
     "options": [
-      "At least 10 days' written intent notice",
-      "Immediate notice after cancellation takes effect",
-      "A signed release from every insured",
-      "At least 45 days' oral warning"
+      "10 days",
+      "5 days",
+      "20 days",
+      "45 days"
     ],
-    "explanation": "The finance company must mail the insured at least 10 days' written notice of intent to cancel, allowing payment of the defaulted installment. It then follows the statutory cancellation procedure.",
+    "explanation": "Section 627.848 requires at least 10 days' mailed written intent notice, allowing the defaulted installment to be received. The finance company may then request cancellation under the statutory procedure.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/627.848.html",
       "locator": "Subsection (1)(a)1-2",
@@ -290,7 +290,7 @@
   {
     "questionId": "FLPER-LAW-017",
     "category": "flpPersonalLaw",
-    "question": "A comparable private-market offer is 15% above Citizens' premium. Does that satisfy Citizens' new-applicant market-availability test?",
+    "question": "A comparable authorized-insurer offer costs 15% more than Citizens. Does it satisfy Citizens' new-applicant market-availability test?",
     "options": [
       "No, the offer is within its threshold",
       "Yes, any higher premium qualifies",
@@ -344,7 +344,7 @@
   {
     "questionId": "FLPER-LAW-020",
     "category": "flpPersonalLaw",
-    "question": "Ignoring limits, what Florida PIP disability benefit applies to $1,000 of covered lost gross income?",
+    "question": "Ignoring deductibles and limits, what Florida PIP disability benefit applies to $1,000 of covered lost gross income?",
     "options": [
       "$600",
       "$800",

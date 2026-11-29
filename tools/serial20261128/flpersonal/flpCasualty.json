@@ -308,18 +308,18 @@
   {
     "questionId": "FLPER-CAS-018",
     "category": "flpCasualty",
-    "question": "Which conduct triggers the base PAP liability exclusion concerning the insured's purpose in causing harm?",
+    "question": "Which loss caused by the insured is excluded under the base Personal Auto Policy's liability coverage?",
     "options": [
-      "Deliberately damaging another car",
-      "Carelessly missing a stop sign",
-      "Misjudging the distance to a wall",
-      "Accidentally backing into a bicycle"
+      "Ramming a car to punish its owner",
+      "Hitting a car while exceeding the speed limit",
+      "Striking a car while reading a text",
+      "Hitting a car after ignoring a stop sign"
     ],
-    "explanation": "The base PAP excludes liability for injury or property damage intentionally caused by the insured. Carelessness is not the same as an intent to cause harm.",
+    "explanation": "The base PAP excludes liability for damage the insured intends to cause. A traffic violation or careless action does not by itself establish an intent to damage property.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
       "locator": "PP 00 01 09 18 p3, Part A Exclusions A.1",
-      "fact": "Liability excludes intentionally caused bodily injury or property damage.",
+      "fact": "Part A excludes intentionally caused injury or damage; negligent auto accidents remain within its insuring agreement subject to other terms.",
       "fetched": "2026-11-29"
     }
   },
@@ -488,14 +488,14 @@
   {
     "questionId": "FLPER-CAS-028",
     "category": "flpCasualty",
-    "question": "Beyond extra limits, what feature may distinguish umbrella liability from protection following the underlying form?",
+    "question": "Compared with strictly following-form excess, what additional protection may an umbrella's wording provide?",
     "options": [
-      "Coverage for additional liability risks",
-      "Replacement of all property insurance",
-      "Payment of every excluded liability",
-      "Removal of all underlying deductibles"
+      "Liability risks absent from primary cover",
+      "Greater limits for primary-covered risks",
+      "A second layer above the primary limit",
+      "Larger aggregates for primary-covered risks"
     ],
-    "explanation": "An umbrella may cover a broader range of liability risks than the underlying policy. That possibility depends on its wording and does not mean every excluded claim is covered.",
+    "explanation": "An umbrella may insure liability exposures outside the underlying policy's scope. Strictly following-form excess adopts the underlying provisions, so additional limits alone do not distinguish the two.",
     "source": {
       "url": "https://www.oregon.gov/das/Risk/Pages/InsTermlgy.aspx",
       "locator": "Umbrella Liability Policy; Following-Form Excess Liability Policy",

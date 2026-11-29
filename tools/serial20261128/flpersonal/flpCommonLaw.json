@@ -146,14 +146,14 @@
   {
     "questionId": "FLPER-COM-009",
     "category": "flpCommonLaw",
-    "question": "Where may a Florida agent keep policy records when they are stored electronically?",
+    "question": "What condition must electronically stored Florida policy records meet under section 626.748?",
     "options": [
-      "Readily accessible to the department",
-      "Only on an office desktop computer",
-      "Only at the insurer headquarters",
-      "At a custodian inaccessible to DFS"
+      "Readily accessible for required information",
+      "Printed annually at the agency",
+      "Stored only on the original insurer computer",
+      "Filed with DFS whenever a policy expires"
     ],
-    "explanation": "The statute permits electronic or photographic storage when records are readily accessible to the department. It does not require a particular office computer.",
+    "explanation": "Section 626.748 permits electronic storage where required information can be readily obtained. It does not require annual paper copies or automatic filing with DFS after each expiration.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.748",
       "locator": "Agent records",
@@ -164,17 +164,17 @@
   {
     "questionId": "FLPER-COM-010",
     "category": "flpCommonLaw",
-    "question": "An agent receives client premiums for an insurer without an appointment. Where must those funds go?",
+    "question": "An agent receives premiums for an admitted insurer that has not appointed her. Where must they be held?",
     "options": [
-      "Separate trust account",
-      "Agency operating account",
-      "Personal savings account",
-      "Commission advance account"
+      "Separate account for that insurer",
+      "Combined account for unappointed insurers",
+      "Agency operating account until remittance",
+      "Agent's personal account pending appointment"
     ],
     "explanation": "Section 626.561 requires a separate account for premiums received for an insurer with which the agent is not appointed, subject to the statutory surplus-lines exception.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.561",
-      "locator": "Subsection (2)",
+      "locator": "Subsection (1)",
       "fact": "Separate account for premiums for insurer not appointed; surplus lines exception.",
       "fetched": "2026-11-29"
     }
@@ -434,14 +434,14 @@
   {
     "questionId": "FLPER-COM-025",
     "category": "flpCommonLaw",
-    "question": "A Florida insurer conditions coverage on a compulsory power of attorney to settle every claim. What is the rule?",
+    "question": "An agent requires power of attorney for her agency as a coverage condition, outside premium financing. Is that permitted?",
     "options": [
-      "Such compulsory authority is prohibited",
-      "Such authority replaces a claims license",
-      "Such authority is required for financed policies",
-      "Such authority is valid if printed prominently"
+      "No, even with a signed consent",
+      "Yes, if separately signed",
+      "Yes, if revocable by the insured",
+      "No, unless the agent collects premiums"
     ],
-    "explanation": "The statute prohibits compulsory powers of attorney in insurance. Separate informed authority meeting the statute is different from making it a condition of coverage.",
+    "explanation": "Section 626.9541(1)(y) prohibits conditioning purchase or continuation on this agency authority, outside the specified premium-finance exception. Separate signing does not cure the compulsory condition.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
       "locator": "Subsection (1)(y)",
@@ -452,18 +452,18 @@
   {
     "questionId": "FLPER-COM-026",
     "category": "flpCommonLaw",
-    "question": "A Florida agent advertises a credential that falsely implies specialized insurance training. Which practice is implicated?",
+    "question": "A Florida agent uses a title falsely implying specialized financial training. Which practice is implicated?",
     "options": [
       "Misleading professional designation",
       "Unlawful sharing of commissions",
       "Failure to maintain an appointment",
       "Unauthorized premium financing"
     ],
-    "explanation": "Using a designation that falsely implies special insurance expertise or training is an unfair practice. Merely displaying the label does not establish an appointment or finance arrangement.",
+    "explanation": "Section 626.9541(1)(ff) bars designations falsely implying special financial knowledge or training. The provision also addresses misleading claims of expertise beyond the agent's qualifications.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.9541",
       "locator": "Subsection (1)(ff)",
-      "fact": "False or misleading designation suggesting specialized insurance expertise prohibited.",
+      "fact": "Designation may not falsely imply specialized financial knowledge or training.",
       "fetched": "2026-11-29"
     }
   },

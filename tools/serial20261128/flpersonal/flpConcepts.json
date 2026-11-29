@@ -92,14 +92,14 @@
   {
     "questionId": "FLPER-CON-006",
     "category": "flpConcepts",
-    "question": "Why can many households share the cost of losses through an insurance pool?",
+    "question": "Which arrangement transfers household property risk through an insurance pool?",
     "options": [
-      "Contributions fund members' losses",
-      "Equal payments to every insured",
-      "Identical damage across homes",
-      "Accident prevention by premiums"
+      "Premiums fund covered losses across households",
+      "Each household saves for its own repairs",
+      "One household spreads savings among banks",
+      "Neighbors lend repayable repair funds"
     ],
-    "explanation": "Pooling spreads losses across contributors, replacing uncertain individual losses with more predictable contributions.",
+    "explanation": "Insurance pooling combines contributions to finance covered losses across insured participants. Individual savings retain risk, and a repayable loan finances rather than transfers a loss.",
     "source": {
       "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
       "locator": "Printed p.6, Pooling and Diversification",
@@ -131,9 +131,9 @@
     "question": "Why is insuring houses concentrated along one hurricane path harder to diversify?",
     "options": [
       "One event can damage many homes",
-      "One premium is due per house",
-      "Claims follow completed repairs",
-      "Each building was bought separately"
+      "Homes have similar expected losses",
+      "Homes have different replacement values",
+      "Policies have different renewal dates"
     ],
     "explanation": "Related catastrophe losses undermine the independence that makes pooling effective.",
     "source": {
@@ -218,14 +218,14 @@
   {
     "questionId": "FLPER-CON-013",
     "category": "flpConcepts",
-    "question": "Why must an insurer be able to determine whether a claimed loss occurred?",
+    "question": "An adjuster establishes a fire's date, location and damage amount. Which insurability condition does this demonstrate?",
     "options": [
-      "To establish a basis for payment",
-      "To guarantee a profit",
-      "To avoid collecting premium",
-      "To identify future claimants"
+      "Definite and measurable loss",
+      "Independent exposures",
+      "Economically affordable premiums",
+      "Noncatastrophic exposure"
     ],
-    "explanation": "Verifiable losses give the insurer an objective basis for deciding claims.",
+    "explanation": "An insurable loss must be determinable in occurrence and severity. Establishing what happened, where, when and the damage amount addresses that condition.",
     "source": {
       "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
       "locator": "Printed p.10, final condition for insurability",
@@ -236,14 +236,14 @@
   {
     "questionId": "FLPER-CON-014",
     "category": "flpConcepts",
-    "question": "An owner deliberately damages insured furniture to collect payment. Which hazard does this illustrate?",
+    "question": "An applicant plans to inflate the amount of any future claim. Which hazard does this attitude create?",
     "options": [
       "Moral hazard",
       "Morale hazard",
       "Physical hazard",
-      "Unavoidable natural hazard"
+      "Legal hazard"
     ],
-    "explanation": "Deliberate loss creation for financial gain illustrates moral hazard.",
+    "explanation": "Dishonesty aimed at obtaining insurance money is moral hazard. Morale hazard concerns carelessness or indifference rather than planned deception.",
     "source": {
       "url": "https://content.naic.org/sites/default/files/inline-files/prod_serv_marketreg_rii_zb.pdf",
       "locator": "Printed pp.11-12, Moral Hazard",
@@ -688,10 +688,10 @@
     "category": "flpConcepts",
     "question": "Which arrangement illustrates blanket property coverage rather than coverage confined to a single listed location?",
     "options": [
-      "Coverage extending across several sites",
-      "Coverage issued for one named building",
-      "Coverage ending when a home is sold",
-      "Coverage limited to a scheduled painting"
+      "One shared property limit across several sites",
+      "A separate scheduled limit for each site",
+      "A separate policy for each building",
+      "One limit for a scheduled painting"
     ],
     "explanation": "Blanket coverage extends across multiple locations or classes of property.",
     "source": {
@@ -884,14 +884,14 @@
   {
     "questionId": "FLPER-CON-050",
     "category": "flpConcepts",
-    "question": "Under Florida's theft statute, how long must the intended deprivation of another's property last?",
+    "question": "A person knowingly takes another's property intending to return it later. Does temporary deprivation alone exclude Florida theft?",
     "options": [
-      "It may be temporary or permanent",
-      "It must extend beyond one year",
-      "It must outlast the insurance term",
-      "It must permanently destroy value"
+      "No, temporary deprivation can qualify",
+      "Yes, permanent deprivation is necessary",
+      "Yes, unless the property is resold",
+      "No, but only after the owner reports it"
     ],
-    "explanation": "Theft can involve an intent to deprive the owner temporarily or permanently.",
+    "explanation": "Section 812.014 includes the intent to deprive an owner temporarily or permanently. Planning to return property does not by itself exclude theft when the other statutory elements exist.",
     "source": {
       "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0812/Sections/0812.014.html",
       "locator": "Subsection (1)",

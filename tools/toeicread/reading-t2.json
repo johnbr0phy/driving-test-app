@@ -999,20 +999,20 @@
       "difficulty": 2,
       "format": "single",
       "stimulusId": "TOEICR-T2-M2",
-      "stem": "Which date in the vacancy notice conflicts with Arin's stated availability?",
+      "stem": "How many days after the application deadline does Arin's stated absence begin?",
       "options": [
-        "March 3",
-        "April 1",
-        "September 30",
-        "March 12"
+        "Three days",
+        "Five days",
+        "Nine days",
+        "Seven days"
       ],
       "correct": [
         3
       ],
-      "explanation": "The vacancy's March 12 visit falls within Arin's March 10-14 absence. The application deadline is March 3, before that trip.",
+      "explanation": "Applications close March 3, and Arin leaves on March 10. The start of the absence is seven days after the deadline.",
       "evidence": {
         "source": "original:TOEICR-T2-M2",
-        "rule": "Advertisement: shortlisted candidates visit March 12. Email: absent March 10-14; requests following week if shortlisted."
+        "rule": "Vacancy deadlineMarch3; applicant absencebeginsMarch10; difference7days."
       }
     },
     {
@@ -1073,24 +1073,24 @@
       "test": 2,
       "module": 1,
       "domain": "toeicMultipleTexts",
-      "skill": "purpose",
-      "difficulty": 2,
+      "skill": "detail",
+      "difficulty": 1,
       "format": "single",
       "stimulusId": "TOEICR-T2-M2",
-      "stem": "Why does the market require shortlisted candidates to observe a demonstration before their discussion?",
+      "stem": "At what time does the advertised coordinator's regular Saturday shift finish?",
       "options": [
-        "To compare demonstrations at different markets",
-        "To evaluate the presenter's product knowledge",
-        "To explain how they would organize a similar event",
-        "To suggest ways to advertise that trader's products"
+        "Noon",
+        "1 p.m.",
+        "2 p.m.",
+        "3 p.m."
       ],
       "correct": [
         2
       ],
-      "explanation": "The advertisement links observation to discussing how candidates would run a similar event. Gathering visitor comments is a job duty, not the stated purpose of the selection visit.",
+      "explanation": "The vacancy states working hours of 8 a.m. to 2 p.m. each Saturday. The end of the regular shift is therefore 2 p.m.",
       "evidence": {
         "source": "original:TOEICR-T2-M2",
-        "rule": "Observe a demonstration and discuss how they would run a similar event."
+        "rule": "Vacancy hours8a.m.to2p.m.everySaturday."
       }
     },
     {

@@ -28,9 +28,20 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
     for(const route of [`${exam.slug}/dashboard`,device==='desktop'?`${exam.slug}/test/1`:`${exam.slug}/practice/1`]){
      const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
      try{await page.waitForFunction(()=>['en','en-US'].includes(document.documentElement.lang),{},{timeout:60000});}catch(e){fs.writeFileSync(path.join(out,'failure.html'),await page.content());await page.screenshot({path:path.join(out,'failure.png')});throw e;} const language=await page.locator('html').getAttribute('lang'); if(!['en','en-US'].includes(language))throw Error('Expected English page '+route+': '+language); report.push({exam:exam.id,theme,device,route,status:response.status(),language});
+     if(route.endsWith('/dashboard')){
+      await page.getByText('0/8',{exact:true}).waitFor({timeout:60000});
+      await page.screenshot({path:path.join(out,`${exam.id}-dashboard-${device}-${theme}.png`)});
+      report[report.length-1].freshProgress='0/8';
+     }
     }
     await page.waitForSelector('text=A)',{timeout:180000});await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
-    await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});await ctx.close();
+    await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});
+    if(device==='desktop'){
+     await page.getByRole('button').filter({hasText:/^A\)/}).first().click();
+     await page.getByText('Question 2 of 50',{exact:true}).waitFor({timeout:60000});
+     report[report.length-1].answerAdvancedToQuestion=2;
+    }
+    await ctx.close();
    }
   }
   for(const route of [exam.landingPath,`/og/${exam.id}`,'/','/tests','/sitemaps/exams']){

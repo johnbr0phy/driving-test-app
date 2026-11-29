@@ -34,5 +34,689 @@
       "fact": "Chlorine50ppm75F1min.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "NYCF-CLN-003",
+    "category": "nyfCleaning",
+    "question": "In manual ware washing, what belongs in the compartment between washing and sanitizing?",
+    "options": [
+      "Clean hot rinse water",
+      "Fresh detergent solution",
+      "Chlorine sanitizing solution",
+      "Cold water with detergent"
+    ],
+    "explanation": "The second compartment rinses detergent from the washed items. Sanitizing follows in the third compartment.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(a)(1)-(3), PDF26",
+      "fact": "Wash then clean hot rinse then sanitize.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-004",
+    "category": "nyfCleaning",
+    "question": "What determines the minimum usable size of each compartment in a manual ware-washing sink?",
+    "options": [
+      "Largest utensil needing immersion",
+      "Average plate diameter",
+      "Number of seats in the dining room",
+      "Width of the clean drain board"
+    ],
+    "explanation": "Each compartment must permit complete immersion of the largest equipment or utensils washed there. A sink sized only for typical plates may be inadequate.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(a), PDF26",
+      "fact": "Compartments large/deep enough for largest item full immersion.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-005",
+    "category": "nyfCleaning",
+    "question": "When may NYC glassware be washed in a two-compartment sink using a combination detergent-sanitizer?",
+    "options": [
+      "Manufacturer permits that method",
+      "Final rinse is at least 140\u00b0F",
+      "Glassware is used only for water",
+      "Sink compartments have equal volume"
+    ],
+    "explanation": "The exception is for glasses and requires manufacturer instructions permitting the combination product in the first compartment, followed by clean-water rinsing. It does not generally authorize two sinks for all tableware.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(a)(3)(C), PDF27",
+      "fact": "Glass-only two compartment exception per combination-product instructions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-006",
+    "category": "nyfCleaning",
+    "question": "What minimum food-contact surface temperature must a high-temperature mechanical dishwasher achieve under NYC rules?",
+    "options": [
+      "160\u00b0F",
+      "140\u00b0F",
+      "170\u00b0F",
+      "180\u00b0F"
+    ],
+    "explanation": "NYC requires the surfaces being sanitized to reach at least 160\u00b0F. This is a surface-temperature requirement, not a specified final-rinse water temperature.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(b)(1), PDF27",
+      "fact": "Machine food-contact surfaces at least160F.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-007",
+    "category": "nyfCleaning",
+    "question": "Which check determines the chemical concentration in a restaurant's sanitizing solution?",
+    "options": [
+      "Matching sanitizer test kit",
+      "Liquid-depth measurement",
+      "Foam-height comparison",
+      "Water-hardness reading"
+    ],
+    "explanation": "A test kit or another suitable device measures concentration in parts per million. Appearance and depth do not establish sanitizer strength.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(a)(3)(B), PDF27",
+      "fact": "Use testkit/device to measure ppm.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-008",
+    "category": "nyfCleaning",
+    "question": "When must a sanitizing solution's pH be measured as part of chemical ware-washing checks?",
+    "options": [
+      "When pH affects sanitizer performance",
+      "Only when the solution looks cloudy",
+      "Only after a dishwasher repair",
+      "Whenever the water source changes"
+    ],
+    "explanation": "The code requires pH measurement when pH affects the chemical sanitizer's performance. A clear-looking solution can still have unsuitable chemistry.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(a)(3)(B), PDF27",
+      "fact": "Measure pH when performance depends on pH.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-009",
+    "category": "nyfCleaning",
+    "question": "After sanitizing drinking glasses, which drying method meets NYC ware-washing requirements?",
+    "options": [
+      "Air drying on the drain board",
+      "Wiping with disposable paper towels",
+      "Polishing with a clean linen cloth",
+      "Drying with a reusable microfiber towel"
+    ],
+    "explanation": "Sanitized tableware must air dry. Towels can transfer contamination back to a surface that has just been sanitized.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(c), PDF27",
+      "fact": "All utensils/tableware/foodcontactequipment air dry after sanitizing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-010",
+    "category": "nyfCleaning",
+    "question": "A cutting board changes from raw beef to raw fish. What treatment is required before reuse?",
+    "options": [
+      "Clean and sanitize it",
+      "Rinse it with hot water",
+      "Wipe it with a dry cloth",
+      "Sanitize it without washing"
+    ],
+    "explanation": "Food-contact surfaces must be cleaned and sanitized before use with a different type of raw animal food. The rule applies even though both products will later be cooked.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.27(b)(1), PDF26",
+      "fact": "Clean/sanitize between different raw animal foods.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-011",
+    "category": "nyfCleaning",
+    "question": "When may equipment remain assembled during cleaning under NYC food-contact surface requirements?",
+    "options": [
+      "When designed for cleaning in place",
+      "When its parts require hand tools",
+      "When it processes only cooked food",
+      "When it is used for one daily batch"
+    ],
+    "explanation": "Equipment must be disassembled unless it is specifically constructed for cleaning in place. Limited use or handling cooked food does not create that exception.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.27(b), PDF26",
+      "fact": "Disassemble unless specifically constructed for CIP.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-012",
+    "category": "nyfCleaning",
+    "question": "Where should a moist cloth used on food-contact surfaces be kept between uses?",
+    "options": [
+      "In a sanitizing solution",
+      "In plain warm water",
+      "In a detergent solution",
+      "On a clean dry counter"
+    ],
+    "explanation": "A moist food-spill wiping cloth must be stored in sanitizing solution between uses. Detergent or plain water is not the required holding treatment.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.27(c)(1), PDF26",
+      "fact": "Moist food-contact wipingcloth in sanitizing solution.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-013",
+    "category": "nyfCleaning",
+    "question": "A damp cloth is assigned to wiping dining-chair backs. Which other use is prohibited for that cloth?",
+    "options": [
+      "Wiping a food-preparation counter",
+      "Wiping another dining-chair back",
+      "Wiping a non-food-contact shelf",
+      "Wiping the exterior of a cabinet"
+    ],
+    "explanation": "Moist cloths for non-food-contact surfaces must be dedicated to that purpose. A separate cloth is needed for food-contact surfaces.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.27(c)(1)-(2), PDF26",
+      "fact": "Separate dedicated cloths for foodcontact and nonfoodcontact purposes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-014",
+    "category": "nyfCleaning",
+    "question": "When must a restaurant clean garbage receptacles and their covers before putting them back into service?",
+    "options": [
+      "After each emptying",
+      "After each weekly collection cycle",
+      "When the next liner is removed",
+      "When visible stains remain overnight"
+    ],
+    "explanation": "The code requires cleaning after emptying and before reuse. Replacing a liner alone does not fulfill that requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.24(c), PDF26",
+      "fact": "Clean receptacles/covers afteremptying before reuse.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-015",
+    "category": "nyfCleaning",
+    "question": "What drainage feature is required of equipment designed for cleaning by circulating solutions internally?",
+    "options": [
+      "Self-draining or fully evacuable",
+      "Permanent retention of rinse water",
+      "Drain outlet below a liquid seal",
+      "Closed sump retaining sanitizer"
+    ],
+    "explanation": "A cleaning-in-place system must be self-draining or capable of complete evacuation. Trapped liquid can remain after the cleaning cycle.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d)(3), PDF21",
+      "fact": "CIP system selfdraining or completely evacuated.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-016",
+    "category": "nyfCleaning",
+    "question": "Which ingredient makes a silver-polishing compound prohibited for utensils used in food service?",
+    "options": [
+      "Cyanide preparation",
+      "Calcium carbonate",
+      "Sodium bicarbonate",
+      "Silicon dioxide"
+    ],
+    "explanation": "NYC prohibits cyanide-containing preparations for cleaning or polishing the listed food-service metals and utensils. Other formulations still must be used according to their instructions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d)(4), PDF21",
+      "fact": "No cyanidepreparation for polishing foodservice metals/utensils.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-017",
+    "category": "nyfCleaning",
+    "question": "Which type of compound is specifically barred from sanitizing food-contact surfaces under NYC rules?",
+    "options": [
+      "Phenolic compound",
+      "Chlorine compound",
+      "Iodine compound",
+      "Quaternary ammonium compound"
+    ],
+    "explanation": "Phenolic compounds may not sanitize food-contact surfaces. The other types have permitted methods with specified conditions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(g)(4), PDF22",
+      "fact": "Phenolic compounds prohibited for foodcontact sanitizing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-018",
+    "category": "nyfCleaning",
+    "question": "Which federal agency must approve chemical sanitizers used on food and food-contact surfaces in NYC?",
+    "options": [
+      "Environmental Protection Agency",
+      "Food and Drug Administration",
+      "Department of Agriculture",
+      "Occupational Safety and Health Administration"
+    ],
+    "explanation": "Article 81 requires EPA-approved chemical sanitizers and antimicrobial agents. Approval for a different type of product is not interchangeable with sanitizer approval.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d)(5), PDF21",
+      "fact": "Only EPAapproved chemicalsanitizers/antimicrobials.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-019",
+    "category": "nyfCleaning",
+    "question": "After applying a cleaning compound to a food-contact surface, what determines the required removal procedure?",
+    "options": [
+      "Product label directions",
+      "Color of the cleaning liquid",
+      "Age of the surface material",
+      "Temperature of the next food batch"
+    ],
+    "explanation": "The compound must be rinsed and removed as its label directs so toxic residues are not left behind. Food-contact use does not mean every product is a no-rinse product.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(g)(3), PDF22",
+      "fact": "Rinse/remove cleaning compounds per label to avoid toxicresidues.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-020",
+    "category": "nyfCleaning",
+    "question": "Which supplies must be stored separately from a restaurant's bactericides and cleaning compounds?",
+    "options": [
+      "Insecticides and rodenticides",
+      "Unused mop heads and brushes",
+      "Replacement cleaning spray triggers",
+      "Sealed packages of wiping cloths"
+    ],
+    "explanation": "Cleaning compounds and bactericides cannot be stored with insecticides, rodenticides or other toxic materials. Separating these classes reduces chemical mix-ups.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(g)(2), PDF21",
+      "fact": "Separate bactericides/cleaners from pesticides/othertoxics.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-021",
+    "category": "nyfCleaning",
+    "question": "In what containers must a restaurant keep its insecticides and rodenticides?",
+    "options": [
+      "Original containers",
+      "Food-grade squeeze bottles",
+      "Color-coded unmarked bottles",
+      "Open containers in a locked cabinet"
+    ],
+    "explanation": "The Health Code requires the original containers. Using food-grade containers does not make pesticide transfer acceptable.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(g)(2), PDF21",
+      "fact": "Pesticides retained originalcontainers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-022",
+    "category": "nyfCleaning",
+    "question": "What must a container of a toxic cleaning substance display under NYC storage rules?",
+    "options": [
+      "Prominent labeling required by law",
+      "Only the worker's initials",
+      "Only the date it was purchased",
+      "Only a color-coded cap"
+    ],
+    "explanation": "Toxic and hazardous substance containers must carry prominent labeling that complies with applicable law. An internal color code alone does not replace required labeling.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(g)(1), PDF21",
+      "fact": "Toxic material containers prominently labeled underapplicablelaw.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-023",
+    "category": "nyfCleaning",
+    "question": "Which agency's approval does NYC specify for food-grade lubricants used on restaurant equipment?",
+    "options": [
+      "Food and Drug Administration",
+      "Environmental Protection Agency",
+      "Department of Transportation",
+      "Consumer Product Safety Commission"
+    ],
+    "explanation": "Article 81 requires food-grade lubricants approved by the FDA. This is a different product requirement from EPA approval of chemical sanitizers.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d)(2), PDF21",
+      "fact": "FDAapproved foodgrade lubricants.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-024",
+    "category": "nyfCleaning",
+    "question": "A mixer uses approved food-grade lubricant. What restriction still applies to that lubricant?",
+    "options": [
+      "It must not contact food",
+      "It may coat the mixing bowl",
+      "It may replace a release agent",
+      "It may be mixed into sticky dough"
+    ],
+    "explanation": "Even approved food-grade lubricant must not leak onto or contact food or food-contact surfaces. The designation does not authorize intentional food use.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d)(2), PDF21",
+      "fact": "Lubricants mustnot leak/contactfood/foodcontactsurfaces.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-025",
+    "category": "nyfCleaning",
+    "question": "A cutting board's deep scoring prevents effective cleaning. Which maintenance action meets NYC requirements?",
+    "options": [
+      "Resurface or replace the board",
+      "Apply food-grade mineral oil",
+      "Use more concentrated sanitizer",
+      "Extend the detergent soak time"
+    ],
+    "explanation": "A scored board must be resurfaced or replaced when it can no longer be effectively cleaned and sanitized. Stronger chemicals do not repair inaccessible grooves.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d)(1), PDF20-21",
+      "fact": "Replace/resurface scoredboards no longer cleanable.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-026",
+    "category": "nyfCleaning",
+    "question": "Which repair is prohibited on the food-contact surface of a restaurant's mixing paddle?",
+    "options": [
+      "Applying lead-free paint",
+      "Replacing a worn removable blade",
+      "Fitting a food-grade replacement part",
+      "Resurfacing an approved cutting insert"
+    ],
+    "explanation": "Food-contact surfaces may not be painted, even with lead-free paint. The code separately requires food-grade construction and excludes toxic materials.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d), PDF20",
+      "fact": "Foodcontact surfaces shallnot be painted.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-027",
+    "category": "nyfCleaning",
+    "question": "Which equipment feature satisfies the code's description of easily movable equipment for cleaning access?",
+    "options": [
+      "Casters with flexible utility connections",
+      "Fixed legs with exposed attachment bolts",
+      "Wall brackets with concealed fasteners",
+      "Floor anchors with removable decorative caps"
+    ],
+    "explanation": "Equipment on casters with flexible or quick-disconnecting utility connections can be moved for cleaning. Removable trim does not make anchored equipment easily movable.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(n), PDF3",
+      "fact": "Movable equipment on wheels/casters with flexible/extensible/quickdisconnect utilities.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-028",
+    "category": "nyfCleaning",
+    "question": "Stationary equipment is raised on legs rather than floor-sealed. What minimum clearance must it provide?",
+    "options": [
+      "Six inches",
+      "Four inches",
+      "Eight inches",
+      "Twelve inches"
+    ],
+    "explanation": "NYC requires at least six inches beneath equipment installed this way so cleaning can reach underneath. Floor sealing or easy mobility are separate permitted installation approaches.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(c), PDF20",
+      "fact": "Raised fixedequipment at least6inches floorclearance.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-029",
+    "category": "nyfCleaning",
+    "question": "What design feature must a ware-washing drain board have for handling cleaned utensils?",
+    "options": [
+      "Self-draining surface",
+      "Level surface retaining rinse water",
+      "Absorbent lining beneath the utensils",
+      "Raised rim that forms a soaking basin"
+    ],
+    "explanation": "Drain boards must drain themselves and must not obstruct ware-washing operations. They are not meant to hold standing rinse water.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(c), PDF27",
+      "fact": "Drainboards selfdraining adequate unobstructing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-030",
+    "category": "nyfCleaning",
+    "question": "Which floor surface is suitable for a restaurant's food preparation area under NYC construction rules?",
+    "options": [
+      "Hard, nonabsorbent flooring",
+      "Washable wall-to-wall carpet",
+      "Unsealed softwood boards",
+      "Absorbent cork tiles"
+    ],
+    "explanation": "Food-preparation floors must be hard, durable, nonabsorbent and easily cleaned. Carpeting is prohibited in these areas.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(e)(1), PDF21",
+      "fact": "Foodprep floors hard smooth durable nonabsorbent cleanable; carpet prohibited.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-031",
+    "category": "nyfCleaning",
+    "question": "What tool requirement supports routine disassembly of food-processing equipment for cleaning?",
+    "options": [
+      "Simple tools kept near the equipment",
+      "Special tools stored only off site",
+      "Power tools reserved for annual servicing",
+      "Keys accessible only to the manufacturer"
+    ],
+    "explanation": "NYC calls for equipment that can be taken apart with simple tools, with those tools readily available nearby. The aim is to make routine cleaning practical.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.17(d)(2), PDF21",
+      "fact": "Simple disassemblytools readilyavailable near equipment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-032",
+    "category": "nyfCleaning",
+    "question": "Which observation means a food-contact surface does not meet the code's basic cleanliness standard?",
+    "options": [
+      "Grease detectable by touch",
+      "Dry stainless steel with no residue",
+      "Intact smooth food-grade plastic",
+      "Sanitized metal at room temperature"
+    ],
+    "explanation": "Food-contact surfaces must be clean to sight and touch and free of grease and other residues. A surface may fail that standard even when it looks clean from a distance.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.27(b), PDF26",
+      "fact": "Foodcontact clean to sight/touch noresidue.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-033",
+    "category": "nyfCleaning",
+    "question": "For fixed equipment sanitized by swabbing, how does solution strength compare with the immersion requirement?",
+    "options": [
+      "At least twice as strong",
+      "Exactly the same strength",
+      "Half as strong",
+      "Four times weaker"
+    ],
+    "explanation": "The listed swabbing method requires at least twice the sanitizer strength used for immersion. This addresses fixed equipment rather than small items submerged in a sink.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(ii)(7), PDF6",
+      "fact": "Swabbingfixed equipment at least2x immersion strength.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-034",
+    "category": "nyfCleaning",
+    "question": "What maximum pH applies to NYC's specified iodine immersion-sanitizing method?",
+    "options": [
+      "5.0",
+      "4.0",
+      "6.5",
+      "7.5"
+    ],
+    "explanation": "The iodine method requires pH no higher than 5.0, along with its concentration, temperature and contact-time conditions. Concentration alone does not establish that this method is effective.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(ii)(3), PDF5",
+      "fact": "Iodine method pH<=5.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-035",
+    "category": "nyfCleaning",
+    "question": "What concentration does NYC specify for one-minute quaternary-ammonium immersion at 75\u00b0F?",
+    "options": [
+      "200 ppm",
+      "50 ppm",
+      "150 ppm",
+      "400 ppm"
+    ],
+    "explanation": "The listed quaternary-ammonium immersion method uses 200 ppm for at least one minute at 75\u00b0F. Its concentration differs from the listed chlorine method.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(ii)(4), PDF5",
+      "fact": "Quat200ppm75F1minute.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-036",
+    "category": "nyfCleaning",
+    "question": "At 75\u00b0F and suitable pH, what minimum available iodine is required for one-minute immersion?",
+    "options": [
+      "12.5 ppm",
+      "5 ppm",
+      "10 ppm",
+      "25 ppm"
+    ],
+    "explanation": "The iodine immersion method specifies at least 12.5 ppm available iodine. The other required conditions include at least one minute and pH no higher than 5.0.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(ii)(3), PDF5",
+      "fact": "Iodine at least12.5ppm75F1minute pH<=5.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-037",
+    "category": "nyfCleaning",
+    "question": "When can culinary-quality steam be used to sanitize equipment too large for immersion?",
+    "options": [
+      "When steam can be confined inside",
+      "Whenever an exterior vent releases vapor",
+      "Only after a chlorine immersion cycle",
+      "Only when the equipment is refrigerated"
+    ],
+    "explanation": "NYC lists steam as a sanitizing method for oversized equipment when the steam can be confined. Merely passing steam across an open exterior is not this method.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(ii)(6), PDF6",
+      "fact": "Steam for equipment toolarge toimmerse ifsteamconfined.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-038",
+    "category": "nyfCleaning",
+    "question": "Why must a chemical dishwashing machine's sanitizer concentration be checked even when dosing is automatic?",
+    "options": [
+      "To avoid toxic residues from overdosing",
+      "To eliminate the need for washing",
+      "To keep every sanitizer at neutral pH",
+      "To replace the machine's rinse cycle"
+    ],
+    "explanation": "Automatic equipment still must use an effective concentration without leaving toxic residues. Checking the solution confirms that dosing is appropriate.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(b)(2), PDF27",
+      "fact": "Machineconcentration mustavoid toxicresidues.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-039",
+    "category": "nyfCleaning",
+    "question": "Which action removes food residues before a food-contact surface receives its pathogen-killing treatment?",
+    "options": [
+      "Cleaning",
+      "Sanitizing",
+      "Air drying",
+      "Temperature calibration"
+    ],
+    "explanation": "Cleaning removes residues, while sanitizing is the subsequent treatment aimed at pathogens. A surface must be properly cleaned before the sanitizing step.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.27(b) and81.29(a), PDF26",
+      "fact": "Cleanfoodresidues before sanitizing sequence.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-040",
+    "category": "nyfCleaning",
+    "question": "Which part of equipment counts as a food-contact surface even without directly touching the food?",
+    "options": [
+      "Surface from which liquid drains into food",
+      "Outer casing touched only by staff",
+      "Underside of a permanently sealed base",
+      "Wheel bracket beneath the equipment"
+    ],
+    "explanation": "The definition includes surfaces from which liquids or residues may drain back into food or onto other food-contact surfaces. Direct contact is not the only way contamination can transfer.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(p), PDF3",
+      "fact": "Foodcontact includes surfaces drainingresidues intofood orfoodcontact.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

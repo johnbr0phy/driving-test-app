@@ -417,14 +417,14 @@
   },
   {
     "questionId": "F03-PRO-033",
-    "question": "A manager wants to verify a reported fire before anyone calls 911. When must reporting occur?",
+    "question": "Which authorization requirement applies before an employee makes a mandatory fire report to FDNY?",
     "options": [
-      "On becoming aware of the fire",
-      "After manager confirmation",
-      "After alarm-company notice",
-      "After a full building search"
+      "No prior authorization required",
+      "Duty supervisor authorization",
+      "Owner or deputy authorization",
+      "FEP coordinator authorization"
     ],
-    "explanation": "FC401.2.1 requires immediate reporting and prohibits anyone from delaying it. A manager cannot make confirmation or permission a prerequisite.",
+    "explanation": "FC401.2.1 requires immediate reporting by anyone who becomes aware of a fire or emergency. No owner or other person may prevent or delay that report, so managerial authorization cannot be a prerequisite.",
     "source": "FC401.2.1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
     "objective": "Prohibit managerial permission requirements that delay emergency reporting."
   },
@@ -469,14 +469,14 @@
   },
   {
     "questionId": "F03-PRO-037",
-    "question": "A new display leaves a pull station visible but unreachable. What correction is required?",
+    "question": "Which access arrangement meets FDNY requirements for a manual pull station during an assembly event?",
     "options": [
-      "Restore access to its control",
-      "Add an overhead location sign",
-      "Post an usher by the display",
-      "Mark its location on the plan"
+      "Direct access from the public floor",
+      "Access through a staffed ticket window",
+      "Access through an attendant-operated gate",
+      "Access using the supervisor's key"
     ],
-    "explanation": "FDNY requires manual stations to remain unobstructed and accessible. A sign or staff assignment does not replace physical access to operate the station.",
+    "explanation": "The FDNY booklet requires manual stations to be conspicuous, unobstructed and easily accessible. They let occupants raise the alarm; access cannot depend on a staff-controlled gate, window or key.",
     "source": "Guide printed pp.29-30, 4.1; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
     "objective": "Keep manual alarm controls physically accessible as well as visible."
   },
@@ -521,14 +521,14 @@
   },
   {
     "questionId": "F03-PRO-041",
-    "question": "You call from a lobby about an injured guest upstairs. Which locations should you report?",
+    "question": "Besides the patient's exact location, which additional location does FDNY ask a medical caller to state?",
     "options": [
-      "Your position and the patient's",
-      "Patient's room and assembly area",
-      "Your post and ambulance station",
-      "Entrance used and first-aid room"
+      "Caller's current position",
+      "Designated ambulance entrance",
+      "Closest usable stairwell",
+      "Building's first-aid station"
     ],
-    "explanation": "The FDNY medical-emergency guidance asks for both the caller's location and the patient's location when they differ. It also calls for the number of patients, their condition and any hazards.",
+    "explanation": "FDNY asks for the caller's location and the patient's location when they differ. An ambulance entrance may help responders, but it does not replace identifying where the caller is.",
     "source": "Guide printed p.35, 5.3; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
     "objective": "Give the dispatcher both caller and patient locations when they differ."
   },
@@ -599,14 +599,14 @@
   },
   {
     "questionId": "F03-PRO-047",
-    "question": "An extinguisher is accessible but partly hidden by unavoidable room features. What additional provision is required?",
+    "question": "Which wayfinding method is required where room features unavoidably obscure an otherwise accessible extinguisher?",
     "options": [
-      "Signs indicating its location",
-      "Location notes in the service log",
-      "Inventory entry at reception",
-      "Floor plan in the staff office"
+      "Signs or other location markings",
+      "Announcements to each audience",
+      "Directions printed in event programs",
+      "Verbal directions from nearby staff"
     ],
-    "explanation": "FC906.6 requires signs or other markings indicating the extinguisher's location where visual obstruction cannot be completely avoided. The unit must still remain physically unobstructed and accessible.",
+    "explanation": "FC906.6 requires signs or other markings indicating extinguisher locations where visual obstruction cannot be completely avoided. Spoken directions or event programs do not replace those markings; physical access must remain clear.",
     "source": "FC906.6; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
     "objective": "Add identifying signs where unavoidable visual obstruction remains while physical access is clear."
   },
@@ -614,7 +614,7 @@
     "questionId": "F03-PRO-048",
     "question": "What support is required for a hand-held portable extinguisher installed outside a cabinet?",
     "options": [
-      "Supplied mounting bracket",
+      "Supplied hanger or bracket",
       "General storage shelf",
       "Portable equipment rack",
       "Weight-rated wall hook"
@@ -625,16 +625,16 @@
   },
   {
     "questionId": "F03-PRO-049",
-    "question": "Because of theft risk, an assembly venue proposes locking an extinguisher cabinet. What condition permits this?",
+    "question": "A theft-prone venue proposes ready access to a locked extinguisher cabinet. Whose acceptance is required?",
     "options": [
-      "Approved means of ready access",
-      "Owner's written permission",
-      "Spare key at security desk",
-      "Another unit in same corridor"
+      "Fire Commissioner or representative",
+      "Building owner or managing agent",
+      "Cabinet manufacturer or installer",
+      "Security manager or shift supervisor"
     ],
-    "explanation": "FC906.8 normally prohibits locked cabinets but permits this theft-risk exception when an approved means of ready access is provided. Merely keeping a spare key elsewhere does not establish approval or ready access.",
-    "source": "FC906.8 exception 1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
-    "objective": "Apply the approved-ready-access condition to a lockable extinguisher cabinet subject to theft."
+    "explanation": "FC906.8 permits the theft-risk exception only with an approved means of ready access. FC202 defines approved as acceptable to the Fire Commissioner or a duly authorized representative; owner consent alone does not meet that definition.",
+    "source": "FC906.8 exception 1 and FC202 definitions APPROVED and COMMISSIONER; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf ; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf",
+    "objective": "Identify the approval authority for the ready-access method of a theft-risk extinguisher cabinet."
   },
   {
     "questionId": "F03-PRO-050",
@@ -664,27 +664,27 @@
   },
   {
     "questionId": "F03-PRO-052",
-    "question": "Besides an attached tag, where may ordinary monthly extinguisher inspections be permanently recorded?",
+    "question": "What feature must an approved electronic method provide when recording monthly portable-extinguisher inspections?",
     "options": [
-      "Inspection checklist on file",
-      "Supplier's service invoice",
-      "Inspector's work schedule",
-      "Building's purchase records"
+      "Permanent inspection records",
+      "Automatic inspector signatures",
+      "Remote access for building staff",
+      "Automatic monthly reports to FDNY"
     ],
-    "explanation": "FC906.2.1.1 permits a filed inspection checklist, an attached tag or label, or an approved permanent electronic method. Annual-service paperwork does not by itself record the monthly inspections.",
+    "explanation": "FC906.2.1.1 permits an approved electronic method that provides a permanent record. Attached tags or labels and a filed inspection checklist are the other stated formats; automatic signatures or monthly transmission to FDNY are not the specified electronic-record condition.",
     "source": "FC906.2.1.1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
-    "objective": "Accept a filed checklist as a permitted permanent monthly inspection record medium."
+    "objective": "Recognize the permanent-record requirement for an approved electronic monthly-inspection record method."
   },
   {
     "questionId": "F03-PRO-053",
-    "question": "A dry-chemical unit meets every electronic-monitoring exception condition. What minimum physical-inspection frequency applies?",
+    "question": "A dry-chemical unit meets every monitoring-exception condition. What minimum inspection frequency verifies availability and working order?",
     "options": [
       "Once every 3 years",
       "Once every month",
       "Once every year",
       "Once every 5 years"
     ],
-    "explanation": "FC906.2.1.1 allows an inspection at least every three years only when all conditions of its listed and approved electronic-monitoring exception are satisfied. This changes the ordinary monthly inspection interval, not the separate annual servicing requirement.",
+    "explanation": "FC906.2.1.1 allows the physical availability-and-working-order inspection at least every three years only when all conditions of the listed and approved electronic-monitoring exception are met. This does not change the separate annual servicing requirement.",
     "source": "FC906.2.1.1 exception; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
     "objective": "Apply the three-year physical-inspection interval only to units meeting the full electronic-monitoring exception."
   },
@@ -703,16 +703,16 @@
   },
   {
     "questionId": "F03-PRO-055",
-    "question": "Which service tag is appropriate for a portable extinguisher exposed to the weather?",
+    "question": "Which material feature does FDNY describe for service tags supplied for extinguishers kept outside?",
     "options": [
-      "Standard outdoor service tags",
-      "Annual indoor service tags",
-      "Weatherproof inventory labels",
-      "Monthly inspection checklists"
+      "Tear-resistant stock",
+      "Rigid laminated plates",
+      "Reflective metallic stock",
+      "Transparent plastic stock"
     ],
-    "explanation": "The FDNY booklet directs staff to request standard outdoor extinguisher tags from the supplier. These use durable, tear-resistant material; ordinary inventory labels are not the required service tags.",
+    "explanation": "The FDNY booklet describes the standard outdoor tag material as durable and tear resistant. Staff should request these outdoor service tags from the extinguisher supplier rather than substitute general inventory labels.",
     "source": "Guide printed p.48, 6.3; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
-    "objective": "Request FDNY outdoor service tags for outdoor extinguishers."
+    "objective": "Recognize the specified tear-resistant material of FDNY standard outdoor extinguisher tags."
   },
   {
     "questionId": "F03-PRO-056",
@@ -729,14 +729,14 @@
   },
   {
     "questionId": "F03-PRO-057",
-    "question": "A charging lithium-ion battery begins swelling and leaking. What response does FDNY specify?",
+    "question": "A tablet battery leaks without smoke or flames. After stopping use, whom should staff call?",
     "options": [
-      "Stop charging and call 911",
-      "Stop use; arrange repair",
-      "Call 911 after charging",
-      "Stop use until tomorrow"
+      "911 dispatcher",
+      "Venue maintenance office",
+      "Device supplier's service line",
+      "Event medical station"
     ],
-    "explanation": "The FDNY booklet treats changes in shape and leaking as warning signs requiring immediate cessation of use or charging and a 911 call. A routine repair appointment does not replace the emergency notification.",
+    "explanation": "The FDNY booklet lists leaking among the warning signs that require stopping use or charging and calling 911. Visible smoke or flames are not prerequisites for that emergency notification.",
     "source": "Guide printed p.49, section 7; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
     "objective": "Stop battery use or charging and seek emergency assistance on warning signs."
   },
@@ -768,14 +768,14 @@
   },
   {
     "questionId": "F03-PRO-060",
-    "question": "A lithium-ion battery catches fire in a room. What should staff do while leaving?",
+    "question": "During a battery-fire evacuation, what does FDNY recommend doing with the room door while leaving?",
     "options": [
-      "Close the door behind you if safe",
-      "Close it after charging stops",
-      "Close it after fighting the fire",
-      "Close it after ventilating the room"
+      "Close the door",
+      "Leave the door fully open",
+      "Leave the door halfway open",
+      "Leave the door slightly open"
     ],
-    "explanation": "FDNY instructs people to leave and close the door, then call 911 from a safe location. Assembly staff should move occupants to safety and notify the supervisor, rather than attempt to fight a battery fire.",
+    "explanation": "FDNY instructs people to leave and close the door, then call 911 from a safe location. Close it only if safely possible while leaving; staff should not stay to fight the battery fire.",
     "source": "Guide printed pp.49-50, section 7; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
     "objective": "Evacuate and close the door if safe during a lithium-ion battery fire."
   }

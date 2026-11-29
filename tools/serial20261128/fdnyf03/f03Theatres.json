@@ -274,12 +274,12 @@
   },
   {
     "questionId": "F03-THR-022",
-    "question": "Which theatre safety activity must continue during each performance, beyond the daily initial inspection?",
+    "question": "Which theatre condition is specifically listed for inspection during each performance rather than the daily checks?",
     "options": [
-      "Monitoring the smoking prohibition",
-      "Activation testing of stage alarm boxes",
-      "Checking operation of fire pumps",
-      "Checking manual smoke-vent controls"
+      "Smoking prohibition observed",
+      "Stage alarm boxes operable",
+      "Smoke-vent controls available",
+      "Fire pumps in working order"
     ],
     "explanation": "FDNY Rules place smoking compliance among the performance inspections. Stage alarm tests, protection-system checks and manual smoke-vent checks are listed under daily inspections.",
     "source": "3 RCNY403-02(c)(2)(A), printed212 / PDF207; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
@@ -300,27 +300,27 @@
   },
   {
     "questionId": "F03-THR-024",
-    "question": "Which schedule still governs periodic protection-system testing after a theatre completes its daily safety checks?",
+    "question": "Which schedule governs periodic protection-system tests at a theatre that also conducts daily safety inspections?",
     "options": [
-      "Fire Code test intervals",
-      "Scenery-change schedule",
-      "Production opening dates",
-      "Performance intervals"
+      "System-specific Fire Code intervals",
+      "Monthly for every protection system",
+      "Annually for every protection system",
+      "Daily before audience admission"
     ],
-    "explanation": "The theatre inspection rule supplements applicable periodic inspection, testing and maintenance requirements. Completing the daily inspection does not change the Fire Code schedule for system testing.",
+    "explanation": "FDNY theatre inspections supplement the separately applicable periodic inspection and testing requirements. The daily theatre check does not replace system-specific Fire Code intervals with one common monthly, annual or daily schedule.",
     "source": "3 RCNY403-02(a), printed211 / PDF206; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
     "objective": "Recognize that theatre daily inspections supplement rather than replace periodic protection-system inspections."
   },
   {
     "questionId": "F03-THR-025",
-    "question": "Besides inspection results, which staff activity must the theatre inspection logbook also document?",
+    "question": "Besides inspections, which staff activity must the theatre inspection logbook document under the theatre rule?",
     "options": [
-      "FLS or FEP staff training",
-      "Ticket-counter shift changes",
-      "Stage crew production rehearsals",
-      "Concession staff stock checks"
+      "Emergency-plan training sessions",
+      "Certificate renewal examinations",
+      "Respirator fit-testing sessions",
+      "Occupational medical examinations"
     ],
-    "explanation": "FDNY Rules require the theatre logbook to document FLS or FEP staff training as well as fire-safety inspections. It is not simply a record of staffing or production activity.",
+    "explanation": "FDNY Rules require the theatre logbook to document FLS or FEP staff training as well as fire-safety inspections. Safety-related examinations and other occupational records do not substitute for that emergency-plan training record.",
     "source": "3 RCNY403-02(d)(1), printed213 / PDF208; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
     "objective": "Include staff training documentation in the theatre logbook."
   },
@@ -339,20 +339,20 @@
   },
   {
     "questionId": "F03-THR-027",
-    "question": "What additional access arrangement permits limited standing in a rear seating passage only 6 feet deep?",
+    "question": "The shallow-rear-passage standing exception requires direct aisle-head access to another passage. Where must it lie?",
     "options": [
-      "Outer passage directly reached from every aisle head",
-      "Outer passage reached through the adjacent auditorium",
-      "Side passage reached through a staffed backstage door",
-      "Side passage reached through the ticket-office lobby"
+      "Behind the seating passage",
+      "Along the auditorium side",
+      "Between the seating blocks",
+      "In front of the stage"
     ],
-    "explanation": "The Fire Code allows at most two standing rows in this shallow rear passage only with an additional outer rear passage directly and straightly accessible from all aisle heads. An indirect route through another room does not meet that condition.",
+    "explanation": "For a rear seating passage six feet deep or less, the Fire Code requires an additional outer passage behind it, with straight and direct access from all aisle heads. At most two standing rows may then be permitted; a side or central passage is not the specified additional arrangement.",
     "source": "FC407.5.3(3), printed/PDF23; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
-    "objective": "Recognize the outer-passage/direct-aisle-access condition for shallow rear-passage standing."
+    "objective": "Locate the outer passage behind a shallow rear seating passage under the conditional standing exception."
   },
   {
     "questionId": "F03-THR-028",
-    "question": "Every theatre seat has a clearly visible exit. Who may grant an exit-announcement exception?",
+    "question": "A theatre has no standees, and every seat has a visible exit. Who may waive exit announcements?",
     "options": [
       "Fire commissioner",
       "Theatre owner",
@@ -378,16 +378,16 @@
   },
   {
     "questionId": "F03-THR-030",
-    "question": "What maximum heat-release rate applies to foam-plastic theatre scenery under the specified Fire Code tests?",
+    "question": "Which laboratory report can establish the specific Fire Code performance requirement for foam-plastic theatre scenery?",
     "options": [
-      "100 kW",
-      "50 kW",
-      "150 kW",
-      "200 kW"
+      "UL 1975 heat-release report",
+      "NFPA 701 flame-propagation report",
+      "NFPA 260 cigarette-ignition report",
+      "ASTM E84 surface-burning report"
     ],
-    "explanation": "The Fire Code requires foam-plastic scenery to have a maximum heat-release rate of 100 kW under UL 1975 or NFPA 289 with a 20 kW ignition source. This is a scenery requirement; the separate foam-plastic sign limit is different.",
+    "explanation": "The Fire Code accepts UL 1975 testing for foam-plastic scenery, or NFPA 289 testing with a 20 kW ignition source. A general flame-propagation, cigarette-ignition or surface-burning report does not establish this specific heat-release criterion.",
     "source": "FC805.2, printed/PDF7; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-8-2022.pdf",
-    "objective": "Recognize foam-plastic scenery as subject to its own maximum heat-release performance requirement."
+    "objective": "Recognize acceptable heat-release test evidence for foam-plastic Group A scenery, rather than the shared numeric threshold."
   },
   {
     "questionId": "F03-THR-031",
@@ -417,16 +417,16 @@
   },
   {
     "questionId": "F03-THR-033",
-    "question": "What determines continued compliance after theatre material receives its required flame-retardant treatment?",
+    "question": "What maximum retreatment period runs from the last filed affidavit for non-inherently flame-resistant theatre decorations?",
     "options": [
-      "Effective treatment during actual use",
-      "Compliance at original installation",
-      "Unexpired treatment-service contract",
-      "Presence of the original treatment label"
+      "3 years",
+      "1 year",
+      "2 years",
+      "5 years"
     ],
-    "explanation": "The Fire Code requires flame-retardant treatment to retain its effectiveness under actual conditions of use. Initial treatment or certification does not end that continuing requirement; the Code does not supply a universal retreatment interval here.",
-    "source": "FC801.3, printed/PDF1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-8-2022.pdf",
-    "objective": "Recognize that flame-retardant effectiveness must survive actual conditions of use."
+    "explanation": "FDNY Rules require retreatment by the end of the manufacturer-warranted effectiveness period, and in no case later than three years from the last filed treatment affidavit. A shorter warranty or an earlier treatment-damaging event can require retreatment sooner.",
+    "source": "3 RCNY805-01(d)(2)(C), printed403 / PDF398; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf",
+    "objective": "Recognize the three-year outer retreatment limit measured from the last filed affidavit for non-inherently flame-resistant theatre decorations."
   },
   {
     "questionId": "F03-THR-034",
@@ -456,14 +456,14 @@
   },
   {
     "questionId": "F03-THR-036",
-    "question": "For lawful single-row theatre standees, which marking supports the exception from the default rope separator?",
+    "question": "For lawful single-row theatre standees, what must durable floor marks identify to replace the default separator?",
     "options": [
-      "Durable approved marks for each position",
-      "Durable marking around the entire standing area",
-      "Overhead sign identifying the standing section",
-      "Numbered identification on each admission ticket"
+      "Each individual standing position",
+      "Outer perimeter of the standing area",
+      "Centerline through the standing row",
+      "Two ends of the standing row"
     ],
-    "explanation": "The Fire Code exception requires a lawful designated single row with each standee location durably marked in an approved manner. A boundary around the whole area alone does not meet that individual-position condition.",
+    "explanation": "The Fire Code exception requires each individual standee location in the lawful single row to be durably marked in an approved manner. A perimeter, centerline or row-end marking alone does not identify those individual positions.",
     "source": "FC407.5.1 exception, printed/PDF23; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
     "objective": "Recognize the individually marked single-row theatre standing exception to default separators."
   },
@@ -495,12 +495,12 @@
   },
   {
     "questionId": "F03-THR-039",
-    "question": "Which approval must cover a chemical selected to make theatre materials flame resistant under the Code?",
+    "question": "Which FDNY document must cover the chemical type used for flame-retardant treatment of theatre materials?",
     "options": [
-      "FDNY certificate of approval for that type",
-      "DOB approval of the theatre seating plan",
-      "Theatre owner approval of the purchase",
-      "Production manager approval of the scenery"
+      "Certificate of approval",
+      "Certificate of fitness",
+      "Certificate of operation",
+      "Special-effects permit"
     ],
     "explanation": "The Fire Code requires the flame-retardant chemical type to have an FDNY certificate of approval. The applicator's certificate and the finished article's compliance documentation serve separate purposes.",
     "source": "FC801.8, printed/PDF1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-8-2022.pdf",
@@ -508,15 +508,15 @@
   },
   {
     "questionId": "F03-THR-040",
-    "question": "Where must no-smoking signs be posted at a theatre facility where smoking is entirely prohibited?",
+    "question": "Which locations require no-smoking signs at a theatre facility where smoking is entirely prohibited?",
     "options": [
-      "Every entrance",
-      "Main entrance only",
-      "Ticket counters only",
-      "Backstage entrance only"
+      "Entrances and hazardous-material areas",
+      "Exits and restroom doorways",
+      "Seating sections and ticket counters",
+      "Balcony stairs and concession counters"
     ],
-    "explanation": "The Fire Code requires conspicuous no-smoking signs at all entrances to a facility where smoking is entirely prohibited. Signs at only selected entrances do not satisfy that location requirement.",
+    "explanation": "The Fire Code requires conspicuous no-smoking signs at all entrances to a facility where smoking is entirely prohibited and at hazardous-material storage, handling or use areas. Posting at other convenient locations does not replace these specified locations.",
     "source": "FC310.3.1, printed/PDF19; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-3-2022.pdf",
-    "objective": "Recognize no-smoking signs at all entrances of a wholly smoke-free theatre facility."
+    "objective": "Recognize no-smoking sign locations at entrances and hazardous-material areas in a wholly smoke-free theatre facility."
   }
 ]

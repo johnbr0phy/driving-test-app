@@ -365,14 +365,14 @@
   },
   {
     "questionId": "F03-ASM-029",
-    "question": "Which limitation must a Level 2 plan consider when identifying occupants needing evacuation assistance?",
+    "question": "A regular visitor temporarily needs evacuation help after surgery. Which Level 2 planning treatment applies?",
     "options": [
-      "Temporary or permanent infirmity",
-      "Only a permanent physical disability",
-      "Only a registered mobility disability",
-      "Only a condition requiring a wheelchair"
+      "Include in the assistance procedures",
+      "Use a separate Level 3 assistance plan",
+      "Refer assistance planning to EMS",
+      "Require a permanent disability finding"
     ],
-    "explanation": "FC401.5.3 requires procedures for occupants needing help because of an infirmity, disability or other special need. It does not limit assistance to registered, permanent or wheelchair-related disabilities.",
+    "explanation": "Level 2 procedures must address assistance for occupants with an infirmity, disability or other special need. A temporary impairment can qualify; permanence is not a condition in FC401.5.3(6).",
     "source": "NYC Fire Code 2022, FC401.5.3(6), current FDNY chapter PDF checked 2026-11-29",
     "objective": "Plan assistance for occupants with disabilities or other special needs."
   },
@@ -430,7 +430,7 @@
   },
   {
     "questionId": "F03-ASM-034",
-    "question": "A staffed 200-person assembly venue has regular stage performances. Which emergency plan level applies below Level 1?",
+    "question": "A staffed 200-person comedy theatre has regular stage performances. Which plan level applies below Level 1?",
     "options": [
       "Level 2",
       "Level 3",
@@ -456,40 +456,40 @@
   },
   {
     "questionId": "F03-ASM-036",
-    "question": "Which notification service meets an FEP coordinator's citywide emergency-information access requirement?",
+    "question": "Which citywide service satisfies an FEP coordinator's public emergency-notification access requirement?",
     "options": [
       "Notify NYC",
-      "NYC 311 service requests",
-      "FDNY Business permit alerts",
-      "DOB NOW filing notifications"
+      "NYC 311",
+      "NY-Alert",
+      "Ready Business"
     ],
-    "explanation": "FEP coordinators and FLS directors must have access to an approved public emergency notification system while performing their duties. A venue's internal operational records do not supply these public emergency notices.",
+    "explanation": "FC401.9 identifies the city emergency notification service and CorpNet, or another approved system providing NYC emergency notices. Access must be readily available while the coordinator performs duties at the premises.",
     "source": "NYC Fire Code 2022, FC401.9, current FDNY chapter PDF checked 2026-11-29",
     "objective": "Identify approved public emergency notification access for coordinators."
   },
   {
     "questionId": "F03-ASM-037",
-    "question": "What must designated Level 2 staff include in their briefing to newly arriving responders?",
+    "question": "Which information pair does the Level 2 plan expressly require staff to give arriving responders?",
     "options": [
       "Emergency location and response taken",
-      "Occupant load and evacuation capacity",
-      "System faults and service schedules",
-      "Staff assignments and access hours"
+      "Command assignments and triage priorities",
+      "Staging points and responder assignments",
+      "Hazard boundaries and re-entry decisions"
     ],
-    "explanation": "The Level 2 plan must address notifying arriving responders of the emergency's location and the response already taken. Routine business records do not replace this incident briefing.",
+    "explanation": "FC401.5.3(4) expressly calls for notification of the emergency location and the response already taken. The other pairs concern possible incident-command decisions, not this specified staff briefing.",
     "source": "NYC Fire Code 2022, FC401.5.3(4), current FDNY chapter PDF checked 2026-11-29",
     "objective": "Brief responders on emergency location and actions already taken."
   },
   {
     "questionId": "F03-ASM-038",
-    "question": "What determines the required preparedness level of a single plan covering different building occupancies?",
+    "question": "How are preparedness levels determined for a single plan covering a mixed-use building?",
     "options": [
-      "Requirements of every covered occupancy",
-      "Requirements for the combined floor area",
-      "Requirements of the largest occupant group",
-      "Requirements for the building's original use"
+      "By requirements for each occupancy",
+      "By the combined occupant load",
+      "By the predominant floor-area use",
+      "By the newest occupancy approval"
     ],
-    "explanation": "A single plan may cover several occupancies only if it meets or exceeds the emergency-preparedness level required for each. The largest tenant's requirements do not automatically cover every other use.",
+    "explanation": "FC416.2 allows a single plan only if it meets or exceeds the preparedness level required for each covered occupancy. Size, predominant use and tenancy age do not replace that condition.",
     "source": "NYC Fire Code 2022, FC416.2, current FDNY chapter PDF checked 2026-11-29",
     "objective": "Apply the minimum scope of a combined mixed-occupancy plan."
   },
@@ -547,16 +547,16 @@
   },
   {
     "questionId": "F03-ASM-043",
-    "question": "A venue implements its emergency plan during a real incident. Which preparedness record must document this?",
+    "question": "Which paper format meets the Fire Code requirement for an emergency preparedness log?",
     "options": [
-      "The emergency-preparedness log",
-      "The alarm-system inspection register",
-      "The annual staff attendance roster",
-      "The monthly extinguisher checklist"
+      "Bound book with consecutively numbered pages",
+      "Bound book with unnumbered dated pages",
+      "Loose-leaf binder with numbered pages",
+      "Loose-leaf binder with unnumbered dated pages"
     ],
-    "explanation": "The log must document plan implementation as well as drills, education, staff training and plan reviews. An actual activation of the plan therefore belongs in the emergency-preparedness record.",
-    "source": "NYC Fire Code 2022, FC401.8.3, current FDNY chapter PDF checked 2026-11-29",
-    "objective": "Record actual emergency-plan implementation separately from drills."
+    "explanation": "FC401.8.2 specifies a bound logbook with consecutively numbered pages. An approved electronic format or another approved recordkeeping form is also allowed; the unapproved paper alternatives do not match the specified format.",
+    "source": "NYC Fire Code 2022, FC401.8.2, current FDNY chapter PDF checked 2026-11-29",
+    "objective": "Recognize the specified paper format for emergency preparedness records."
   },
   {
     "questionId": "F03-ASM-044",
@@ -573,14 +573,14 @@
   },
   {
     "questionId": "F03-ASM-045",
-    "question": "Which storage proposal is prohibited in a required exit passageway absent specific legal authorization?",
+    "question": "All routes remain clear. Which location still prohibits storing metal chairs without specific legal authorization?",
     "options": [
-      "Spare metal chairs stacked beside the path",
-      "Fire extinguisher in its designated cabinet",
-      "Emergency lighting in its installed fixture",
-      "Exit identification on its approved bracket"
+      "Required exit passageway",
+      "Outdoor gathering area",
+      "Backstage loading area",
+      "Indoor exhibition area"
     ],
-    "explanation": "An exit or exit passageway cannot be used for purposes inconsistent with egress, including storage of combustible or noncombustible materials, except as authorized. Metal storage is not automatically exempt.",
+    "explanation": "FC1027.3 prohibits storage of combustible or noncombustible material in an exit or exit passageway except as authorized. Noncombustible metal chairs are covered by that prohibition.",
     "source": "NYC Fire Code 2022, FC1027.3, current FDNY chapter PDF checked 2026-11-29",
     "objective": "Apply the exit-passageway storage prohibition to noncombustible materials."
   },
@@ -599,14 +599,14 @@
   },
   {
     "questionId": "F03-ASM-047",
-    "question": "Which placement of a mirror is expressly prohibited by the egress-maintenance rules?",
+    "question": "Which mirror placement is prohibited even when it causes no confusion about exit direction?",
     "options": [
       "On an exit door",
-      "On a wall near an exit without confusion",
+      "On a wall facing an exit",
       "On a nearby storage-room door",
-      "On a cabinet outside the egress route"
+      "On a wall beside an exit"
     ],
-    "explanation": "Mirrors must not be placed on exit doors, and mirrors near an exit must not confuse the direction of exit. Unrestricted door movement does not remove the identification problem.",
+    "explanation": "FC1027.3.5 specifically prohibits mirrors on exit doors. The separate rule for mirrors in or adjacent to exits prohibits placement that confuses exit direction; absence of confusion does not waive the exit-door prohibition.",
     "source": "NYC Fire Code 2022, FC1027.3.5, current FDNY chapter PDF checked 2026-11-29",
     "objective": "Identify the specific prohibition on mirrors mounted on exit doors."
   },
@@ -638,14 +638,14 @@
   },
   {
     "questionId": "F03-ASM-050",
-    "question": "Besides its Not An Exit notice, what must identify a storeroom door resembling an egress door?",
+    "question": "Besides Not An Exit, what wording must an approved sign on a misleading nonexit door include?",
     "options": [
-      "The room it serves",
-      "The floor's maximum occupancy",
-      "The direction of door swing",
-      "The door's fire-resistance rating"
+      "Identification of the room",
+      "Staff Only access restriction",
+      "Keep Closed instruction",
+      "No Admittance warning"
     ],
-    "explanation": "A nonexit door that can be confused with an egress door must have an approved sign reading Not An Exit and identifying the room. Staff Only does not supply the required identification.",
+    "explanation": "FC1027.8 requires both Not An Exit and identification of the room reached through the door. Access restrictions and door-position instructions do not identify that room.",
     "source": "NYC Fire Code 2022, FC1027.8, current FDNY chapter PDF checked 2026-11-29",
     "objective": "Identify both required elements of a misleading nonexit door sign."
   },

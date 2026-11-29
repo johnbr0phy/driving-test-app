@@ -1,0 +1,1082 @@
+[
+  {
+    "sourceId": "FMGA-DEV-001",
+    "domain": "fmgDevices",
+    "skill": "discoverAuthorization",
+    "format": "single",
+    "stem": "What is completed when FortiManager successfully finishes the Discover Device wizard for an online FortiGate?",
+    "options": [
+      "Addition and authorization",
+      "Factory reset and registration",
+      "Firmware upgrade and reboot",
+      "Revision restore and approval"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Discover mode adds and authorizes an online device. It does not require a factory reset or automatically upgrade its firmware.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/398671/adding-online-devices-using-discover-mode",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode",
+      "locator": "Opening paragraph, Discover option",
+      "fact": "When the Discover wizard completes, the online device is added to FortiManager and authorized."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-002",
+    "domain": "fmgDevices",
+    "skill": "discoverConnectionSynchronization",
+    "format": "single",
+    "stem": "After adding an online FortiGate, what must succeed before FortiManager establishes the device connection?",
+    "options": [
+      "Policy package assignment",
+      "Device synchronization",
+      "System template assignment",
+      "Device group creation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Successful synchronization establishes the device connection. Adding the device or assigning a template alone is insufficient.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/398671/adding-online-devices-using-discover-mode",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode",
+      "locator": "Paragraph beginning Adding an online device",
+      "fact": "Adding an online device does not immediately connect it; device connection occurs only after successful synchronization."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-003",
+    "domain": "fmgDevices",
+    "skill": "modelLinkWithoutSerial",
+    "format": "single",
+    "stem": "Which identifier can link a model FortiGate when its hardware serial number is not yet known?",
+    "options": [
+      "Management IP address",
+      "FortiCloud account name",
+      "Pre-shared key",
+      "Policy package UUID"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A pre-shared key identifies the model when its serial number is not available. An IP address is not the alternate linking identifier in this wizard.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Link Device By",
+      "fact": "Model devices can be linked by Serial Number or Pre-Shared Key; use a pre-shared key when the serial number is unknown."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-004",
+    "domain": "fmgDevices",
+    "skill": "uniqueModelSecrets",
+    "format": "single",
+    "stem": "Two planned branch FortiGates use pre-shared keys for model linking. How should those keys be assigned?",
+    "options": [
+      "Same within each ADOM",
+      "Same for matching platforms",
+      "Derived from the cluster ID",
+      "Unique for each device"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Each model device needs its own pre-shared key. Sharing one within an ADOM or across matching platforms does not meet this requirement.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Serial Number or Pre-Shared Key",
+      "fact": "If using a pre-shared key, each device must have a unique pre-shared key."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-005",
+    "domain": "fmgDevices",
+    "skill": "modelConfigurationReplacement",
+    "format": "single",
+    "stem": "What happens to a new FortiGate's configuration when its matching model configuration is deployed through ZTP?",
+    "options": [
+      "Replaced by the model configuration",
+      "Merged by policy sequence number",
+      "Retained as the active configuration",
+      "Copied into the Global Database"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The model configuration overwrites the FortiGate configuration. Model mode is therefore intended for new deployments without an existing configuration to preserve.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Opening guidance on Add Model Device mode",
+      "fact": "Model mode is for new deployments with no pre-existing configuration to preserve; the model configuration overwrites the real FortiGate configuration during ZTP."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-006",
+    "domain": "fmgDevices",
+    "skill": "associateModelConfiguration",
+    "format": "single",
+    "stem": "Which operation associates a local configuration file with an offline model for automatic installation?",
+    "options": [
+      "Retrieve Config",
+      "Import Revision",
+      "Import Policy Package",
+      "Download Factory Default"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Import Revision associates the configuration file with the model. FortiManager does not retrieve a configuration from the real device merely because it matches that model.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Paragraphs beginning A configuration file and Use the Import Revision",
+      "fact": "A configuration file must be associated with the model device for automatic install; use Import Revision to associate the file."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-007",
+    "domain": "fmgDevices",
+    "skill": "supportedPlatformLookup",
+    "format": "single",
+    "stem": "Which FortiManager command confirms whether a device model and firmware version are supported before onboarding?",
+    "options": [
+      "diagnose dvm device list",
+      "diagnose dvm adom list",
+      "diagnose dvm supported-platforms list",
+      "diagnose dvm task list"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The supported-platforms list provides the model and firmware support information. A list of currently managed devices does not establish platform support.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Opening command",
+      "fact": "diagnose dvm supported-platforms list confirms supported device models and firmware versions."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-008",
+    "domain": "fmgDevices",
+    "skill": "enforcedModelFirmware",
+    "format": "single",
+    "stem": "A model specifies Enforce Firmware Version. How does FortiManager handle the real device's different release?",
+    "options": [
+      "Accepts any newer release",
+      "Upgrades but never downgrades",
+      "Reports the mismatch without changes",
+      "Upgrades or downgrades to the selection"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Enforcement can upgrade or downgrade the device to the selected firmware. It is not limited to moving to a newer release.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Enforce Firmware Version",
+      "fact": "The firmware version field shows the firmware that will be upgraded or downgraded on the device."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-009",
+    "domain": "fmgDevices",
+    "skill": "vmPortProvisioning",
+    "format": "single",
+    "stem": "Which model type exposes Port Provisioning when creating an offline device in FortiManager?",
+    "options": [
+      "FortiGate-VM",
+      "FortiGate 60F",
+      "FortiGate 100F",
+      "FortiGate 80E"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Port Provisioning sets the number of ports initialized on FortiGate-VM models. Hardware models instead have separate eligible switch-port splitting options.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Port Provisioning",
+      "fact": "Port Provisioning is only available for FortiGate-VM device models."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-010",
+    "domain": "fmgDevices",
+    "skill": "blueprintChangesNotRetroactive",
+    "format": "single",
+    "stem": "A device blueprint is edited after several branches were onboarded. Which devices receive the changed settings?",
+    "options": [
+      "Previously assigned offline devices",
+      "New devices added with it",
+      "Every member of its device groups",
+      "Previously assigned online devices"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Blueprint changes apply to subsequently added devices. Editing a blueprint does not retroactively reconfigure existing branches.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/55038/using-device-blueprints-for-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Using device blueprints for model devices",
+      "locator": "To edit or delete a device blueprint, Edit",
+      "fact": "Changes to a blueprint affect only new devices added after the changes; previously configured devices are unaffected."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-011",
+    "domain": "fmgDevices",
+    "skill": "blueprintWizardOwnership",
+    "format": "single",
+    "stem": "When a model uses a blueprint, where is its pre-run template selection defined?",
+    "options": [
+      "Imported FortiGate revision",
+      "Device dashboard override",
+      "Selected device blueprint",
+      "Global administrator profile"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The blueprint supplies the pre-run template selection. These blueprint-controlled fields cannot be independently specified in the Add Device wizard.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "Use Device Blueprint",
+      "fact": "With a selected blueprint, Enforce Firmware Version, Add to Device Group, Add to Folder, Pre-run CLI Templates, Assign Policy Package and Provisioning Template are imported and cannot be specified in the wizard."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-012",
+    "domain": "fmgDevices",
+    "skill": "blueprintBulkOnboarding",
+    "format": "single",
+    "stem": "Which bulk onboarding input can use a device blueprint to configure multiple model FortiGates?",
+    "options": [
+      "Downloaded install log",
+      "ADOM revision archive",
+      "Exported object database",
+      "CSV device import"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "CSV model-device imports can select a device blueprint. An ADOM revision or object export is not the bulk-device input described here.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/55038/using-device-blueprints-for-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Using device blueprints for model devices",
+      "locator": "Opening paragraphs and concluding creation paragraph",
+      "fact": "A blueprint can be selected when importing multiple model devices from a CSV file."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-013",
+    "domain": "fmgDevices",
+    "skill": "nestedDeviceGroups",
+    "format": "single",
+    "stem": "How can a regional device group contain several branch groups in FortiManager Device Manager?",
+    "options": [
+      "Add the branch groups as members",
+      "Convert the region to a backup ADOM",
+      "Assign one shared cluster identifier",
+      "Copy each branch into a policy folder"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Device groups can be nested, so a regional group can contain branch groups. This does not require changing ADOM mode or creating a cluster.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/551924/adding-custom-device-groups",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding custom device groups",
+      "locator": "Final paragraph",
+      "fact": "FortiManager allows nested device groups, such as Device Group A under Device Group B."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-014",
+    "domain": "fmgDevices",
+    "skill": "deletePopulatedGroup",
+    "format": "single",
+    "stem": "What must happen before a populated custom device group can be deleted from FortiManager?",
+    "options": [
+      "All devices must be offline",
+      "All devices must leave the group",
+      "All members must share a template",
+      "All member policies must be disabled"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The group must be empty before deletion. Devices being offline does not remove their membership.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/143484/managing-device-groups",
+      "title": "FortiManager 7.6.1 Administration Guide: Managing device groups",
+      "locator": "Delete Group",
+      "fact": "All devices must be deleted from a group before the group can be deleted."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-015",
+    "domain": "fmgDevices",
+    "skill": "defaultGroupsReadOnly",
+    "format": "single",
+    "stem": "Which device-group type cannot be edited through the Device Group menu in FortiManager?",
+    "options": [
+      "Nested branch groups",
+      "Groups without assigned devices",
+      "Default device groups",
+      "Groups assigned system templates"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Default groups cannot be edited using this menu. Custom groups can be edited, including those that contain nested groups or have template assignments.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/143484/managing-device-groups",
+      "title": "FortiManager 7.6.1 Administration Guide: Managing device groups",
+      "locator": "Edit Group",
+      "fact": "Default device groups cannot be edited."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-016",
+    "domain": "fmgDevices",
+    "skill": "groupCapacityLimit",
+    "format": "single",
+    "stem": "What determines the maximum number of device groups a FortiManager installation can create?",
+    "options": [
+      "Number of enabled administrator accounts",
+      "Number of configured ADOM revisions",
+      "Number of available policy packages",
+      "Supported device and VDOM capacity"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The group limit equals the device/VDOM capacity supported by the license or model. It is not based on administrator or policy-package counts.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/512274/device-groups",
+      "title": "FortiManager 7.6.1 Administration Guide: Device groups",
+      "locator": "Final paragraph",
+      "fact": "Maximum device groups equals maximum supported devices/VDOMs for the VM license or model."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-017",
+    "domain": "fmgDevices",
+    "skill": "systemTemplateAuthority",
+    "format": "single",
+    "stem": "A linked system template specifies a DNS server. Which value supplies that setting for the device?",
+    "options": [
+      "Template value",
+      "Latest retrieved revision value",
+      "Device Manager database value",
+      "Global Database object value"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For linked settings, the system template supplies the value. The per-device database does not override the selected template setting.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/992405/system-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: System templates",
+      "locator": "Opening paragraph",
+      "fact": "When a device is linked to a system template, selected settings come from the template and not the Device Manager database."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-018",
+    "domain": "fmgDevices",
+    "skill": "systemTemplateImport",
+    "format": "single",
+    "stem": "How can an existing FortiGate supply settings when an administrator creates a system template?",
+    "options": [
+      "Export its policy package",
+      "Import from the selected device",
+      "Restore its ADOM revision",
+      "Clone its administrator profile"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A system template can import settings from a selected device. Exporting a policy package deals with policy configuration instead.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/992405/system-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: System templates",
+      "locator": "Paragraph beginning To import settings",
+      "fact": "More > Import allows settings to be imported from a specific device into a system template."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-019",
+    "domain": "fmgDevices",
+    "skill": "preRunOrder",
+    "format": "single",
+    "stem": "During zero-touch provisioning, when are pre-run CLI templates executed relative to other provisioning templates?",
+    "options": [
+      "After the final device install",
+      "After system templates only",
+      "Before provisioning templates",
+      "After every scheduled script"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Pre-run CLI templates execute before provisioning templates. They are not post-install scripts.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/456678/adding-cli-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding CLI templates",
+      "locator": "Opening paragraphs",
+      "fact": "Pre-run CLI templates are intended for model devices and ZTP and run before provisioning templates."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-020",
+    "domain": "fmgDevices",
+    "skill": "cliTemplateGroupNesting",
+    "format": "single",
+    "stem": "Which entries can be members of a CLI template group in FortiManager provisioning templates?",
+    "options": [
+      "CLI scripts and device groups",
+      "Policy packages and object groups",
+      "Device revisions and ADOM revisions",
+      "Templates and other template groups"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A CLI template group can contain individual templates and other template groups. Device revisions are not template-group members.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/982694/cli-template-groups",
+      "title": "FortiManager 7.6.1 Administration Guide: CLI template groups",
+      "locator": "Members",
+      "fact": "CLI template group members can be templates or other template groups."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-021",
+    "domain": "fmgDevices",
+    "skill": "provisioningPreviewVariables",
+    "format": "single",
+    "stem": "How does Preview CLI Configuration display metadata references inside a provisioning template before installation?",
+    "options": [
+      "Variable names",
+      "Resolved values for every device",
+      "Empty strings for all references",
+      "Values from the global ADOM"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "This preview shows metadata variable names. It does not substitute their resolved device-specific values.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/896769/viewing-the-cli-preview-for-provisioning-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing the CLI preview for provisioning templates",
+      "locator": "Paragraph beginning If metadata variables",
+      "fact": "Provisioning template CLI preview displays metadata variable names, not their resolved values."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-022",
+    "domain": "fmgDevices",
+    "skill": "previewModelAndReal",
+    "format": "single",
+    "stem": "Which devices can be selected when viewing a provisioning template's CLI configuration preview?",
+    "options": [
+      "Online devices only",
+      "Real and model devices",
+      "Model devices only",
+      "Synchronized HA members only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The preview supports real and model devices. A model does not need to become an online device before its template can be previewed.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/896769/viewing-the-cli-preview-for-provisioning-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing the CLI preview for provisioning templates",
+      "locator": "Paragraph beginning When a provisioning template",
+      "fact": "CLI configuration preview supports both real and model devices and allows selecting a device from the dropdown."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-023",
+    "domain": "fmgDevices",
+    "skill": "discoverOperatingHa",
+    "format": "single",
+    "stem": "Which address should be specified when adding an operating FortiGate HA cluster to FortiManager?",
+    "options": [
+      "Any reserved management address",
+      "Cluster heartbeat interface address",
+      "Primary device IP address",
+      "Secondary device IP address"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Use the primary device IP address when adding the operating cluster. The cluster heartbeat address is not the discovery address described by the procedure.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+      "locator": "Paragraph beginning You can also add an operating",
+      "fact": "To add an operating FortiGate HA cluster, specify the primary device IP address."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-024",
+    "domain": "fmgDevices",
+    "skill": "clusterManagementUnit",
+    "format": "single",
+    "stem": "How does FortiManager represent an operating FortiGate HA cluster for managed-device purposes?",
+    "options": [
+      "One device for every member",
+      "One device for every heartbeat",
+      "Separate primary and backup ADOMs",
+      "One managed device for the cluster"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "FortiManager treats the HA cluster as a single managed device. Its individual members remain visible within the cluster.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+      "locator": "Paragraph beginning You can also add an operating",
+      "fact": "FortiManager handles a FortiGate HA cluster as a single managed device."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-025",
+    "domain": "fmgDevices",
+    "skill": "haAutoLinkStart",
+    "format": "single",
+    "stem": "With auto-link enabled, when does FortiManager begin linking a newly added model HA cluster?",
+    "options": [
+      "After all cluster members connect",
+      "After its first member connects",
+      "After a primary priority is saved",
+      "After its first policy package is created"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Model HA auto-link begins after all members connect. A single connected member does not satisfy this start condition.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+      "locator": "Model HA cluster step, Automatically Link to Real Device",
+      "fact": "When auto-link is enabled, auto-link starts after all cluster members are connected."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-026",
+    "domain": "fmgDevices",
+    "skill": "haPreRunBothMembers",
+    "format": "single",
+    "stem": "Which members receive pre-run CLI templates configured while adding a model FortiGate HA cluster?",
+    "options": [
+      "Primary member only",
+      "Primary and secondary members",
+      "Highest-priority member only",
+      "First member to connect only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The configured pre-run CLI templates apply to both members. They are not confined to the primary or the first device to connect.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+      "locator": "Opening list of configurations applied to both",
+      "fact": "Pre-run CLI templates and provisioned instances set for a model HA cluster apply to both primary and secondary devices."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-027",
+    "domain": "fmgDevices",
+    "skill": "modelNodePriority",
+    "format": "single",
+    "stem": "Two model HA members have priorities 120 and 220. Which member is considered primary?",
+    "options": [
+      "Member with priority 120",
+      "Member with the lower serial number",
+      "Member with priority 220",
+      "Member created first in Device Manager"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The model HA member with priority 220 has the higher priority. Creation order does not override this documented selection.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/812355/configuring-model-ha-cluster-members",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring model HA cluster members",
+      "locator": "Priority (0-512)",
+      "fact": "The cluster member with the higher priority number is considered primary."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-028",
+    "domain": "fmgDevices",
+    "skill": "haFgfmInterfaceRestriction",
+    "format": "single",
+    "stem": "Which FortiGate HA interface arrangement should be avoided for establishing its connection to FortiManager?",
+    "options": [
+      "Routed interface in the management path",
+      "Shared cluster interface with FGFM access",
+      "Production interface reachable by FortiManager",
+      "ha-mgmt-interface or standalone-mgmt-vdom"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The guide specifically excludes ha-mgmt-interface and standalone-mgmt-vdom for the FGFM connection. A reachable shared cluster interface is a different arrangement.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
+      "locator": "Paragraph beginning FortiGate devices in an HA cluster",
+      "fact": "HA members should not use ha-mgmt-interface or standalone-mgmt-vdom to establish FGFM."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-029",
+    "domain": "fmgDevices",
+    "skill": "modelHaEditable",
+    "format": "single",
+    "stem": "Which FortiGate HA configuration can be modified through the HA Status widget in FortiManager?",
+    "options": [
+      "Model cluster configuration",
+      "Operating cluster heartbeat configuration",
+      "Operating cluster priority configuration",
+      "Operating cluster session-pickup configuration"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The HA Status widget allows model-cluster configuration. For real FortiGate devices the HA settings are learned rather than managed through this widget.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/812355/configuring-model-ha-cluster-members",
+      "title": "FortiManager 7.6.1 Administration Guide: Configuring model HA cluster members",
+      "locator": "Opening paragraphs",
+      "fact": "After a model HA device is created, its HA configuration can be modified using the HA Status widget."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-030",
+    "domain": "fmgDevices",
+    "skill": "airgapVmLicense",
+    "format": "single",
+    "stem": "Why can FortiManager install a license on a managed FortiGate VM in an air-gapped environment?",
+    "options": [
+      "FortiGate validates through public DNS",
+      "FortiManager supplies the license information",
+      "ADOM revisions contain vendor entitlements",
+      "The policy package bypasses license checks"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The managed VM receives license information directly from FortiManager. This does not imply that license checks are bypassed.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/418188/installing-vm-licenses-on-managed-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Installing VM licenses on managed devices",
+      "locator": "Opening paragraphs",
+      "fact": "FortiManager retrieves provided license-file or FortiFlex configuration information and provides it directly to the managed VM, permitting air-gapped installation."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-031",
+    "domain": "fmgDevices",
+    "skill": "fortiflexLicensePreparation",
+    "format": "single",
+    "stem": "Besides a configured connector, what must exist in FortiFlex before installing a managed VM's license?",
+    "options": [
+      "ADOM revision and device group",
+      "Policy package and interface mapping",
+      "Configuration and Flex Entitlement",
+      "System template and installation log"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The FortiFlex Configuration and Flex Entitlement must already exist. Policy packages and system templates do not replace those licensing objects.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/418188/installing-vm-licenses-on-managed-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Installing VM licenses on managed devices",
+      "locator": "Installing licenses using the FortiFlex connector, opening paragraph",
+      "fact": "Before FortiFlex license installation, configure the connector and create a Configuration and Flex Entitlement for the device."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-032",
+    "domain": "fmgDevices",
+    "skill": "vmLicenseReboot",
+    "format": "single",
+    "stem": "What does a managed FortiGate VM do to complete license installation performed through FortiManager?",
+    "options": [
+      "Reimports its policy package",
+      "Creates a backup-mode ADOM",
+      "Changes its template membership",
+      "Reboots"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The managed device reboots to finish license installation. Reimporting policies is not the completion mechanism.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/418188/installing-vm-licenses-on-managed-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Installing VM licenses on managed devices",
+      "locator": "After a license has been installed",
+      "fact": "After FortiManager installs the license, the device reboots to complete installation."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-033",
+    "domain": "fmgDevices",
+    "skill": "scriptCommentSyntax",
+    "format": "single",
+    "stem": "Which line prefix marks a comment that FortiManager will skip in a CLI script?",
+    "options": [
+      "#",
+      "//",
+      "--",
+      ";"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A number sign marks a comment line in the documented CLI script format. The other prefixes are not its documented comment syntax.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+      "locator": "Scripts can be written in one of two formats",
+      "fact": "A CLI-script comment line starts with # and is not executed."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-034",
+    "domain": "fmgDevices",
+    "skill": "scriptDevicePrerequisite",
+    "format": "single",
+    "stem": "What must already be configured on FortiManager before its scripting facility can be used?",
+    "options": [
+      "One approved workflow session",
+      "At least one FortiGate device",
+      "One Global Database assignment",
+      "At least one model HA cluster"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "At least one FortiGate device must be configured. The prerequisite does not specifically require HA or a Global Database assignment.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
+      "title": "FortiManager 7.6.1 Administration Guide: Scripts",
+      "locator": "Second paragraph",
+      "fact": "At least one FortiGate device must be configured before scripts can be used."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-035",
+    "domain": "fmgDevices",
+    "skill": "scriptGroupPolicyTarget",
+    "format": "single",
+    "stem": "A script group targets Policy Package or ADOM Database. What is selected when running it?",
+    "options": [
+      "Cluster member serial number",
+      "Provisioning template group",
+      "Policy package",
+      "FortiManager network interface"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "This script-group target prompts for a policy package. Device-targeted groups instead prompt for devices.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/691604/cli-script-group",
+      "title": "FortiManager 7.6.1 Administration Guide: CLI script group",
+      "locator": "Run Script",
+      "fact": "For a script group targeting Policy Package or ADOM Database, select the policy package from the dropdown and Run Now."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-036",
+    "domain": "fmgDevices",
+    "skill": "postInstallScriptSchedule",
+    "format": "single",
+    "stem": "What happens to scheduling when automatic execution after each device install is enabled for a script?",
+    "options": [
+      "Daily scheduling becomes mandatory",
+      "The schedule runs before each install",
+      "The schedule becomes device-specific",
+      "No schedule can be created"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The automatic-after-install option excludes creating a schedule. It is an event-triggered execution choice, not an additional recurrence.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/910004/schedule-a-script",
+      "title": "FortiManager 7.6.1 Administration Guide: Schedule a script",
+      "locator": "Enable Automatic execute after each device install",
+      "fact": "If automatic execution after each device install is selected, no schedule can be created."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-037",
+    "domain": "fmgDevices",
+    "skill": "scriptValidationPlatform",
+    "format": "single",
+    "stem": "What should be selected so script validation uses syntax appropriate to the intended FortiGate hardware?",
+    "options": [
+      "Validation device platform",
+      "Installation target ADOM mode",
+      "Administrator permission profile",
+      "Device group display format"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Choose the intended device platform for validation. A display format or administrator profile does not select the platform syntax.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/683059/validate-script-syntax",
+      "title": "FortiManager 7.6.1 Administration Guide: Validate script syntax",
+      "locator": "Selecting the validation platform",
+      "fact": "Validation uses syntax from the selected device platform; choose the correct platform in the dropdown."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-038",
+    "domain": "fmgDevices",
+    "skill": "scriptDeviceFilters",
+    "format": "single",
+    "stem": "Which script target disables advanced filters such as platform, build, hostname, and serial number?",
+    "options": [
+      "Remote FortiGate Directly",
+      "Policy Package or ADOM Database",
+      "Device Database",
+      "Remote device selected from a group"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Advanced device filters are unavailable for the Policy Package or ADOM Database target. They apply to device-oriented targets instead.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/219334/add-a-script",
+      "title": "FortiManager 7.6.1 Administration Guide: Add a script",
+      "locator": "Advanced Device Filters",
+      "fact": "Advanced device filters are unavailable if Run Script on is Policy Package or ADOM Database."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-039",
+    "domain": "fmgDevices",
+    "skill": "systemTemplateSectionFields",
+    "format": "matrix",
+    "stem": "Select the system-template section containing each setting. Sections may be used more than once:",
+    "rows": [
+      "Enable SCP",
+      "Local Domain Name",
+      "Source IP for time synchronization",
+      "Geographic Coordinate"
+    ],
+    "columns": [
+      "DNS",
+      "Admin Settings",
+      "NTP Server",
+      "SNMP"
+    ],
+    "correct": [
+      1,
+      0,
+      2,
+      1
+    ],
+    "explanation": "Admin Settings includes SCP and geographic coordinates. DNS contains the local domain, while NTP Server contains the time-service source IP.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/992405/system-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: System templates",
+      "locator": "Widget descriptions: Admin Settings, DNS, NTP Server",
+      "fact": "Enable SCP and Geographic Coordinate are in Admin Settings. Local Domain Name is in DNS. Source IP for time synchronization is in NTP Server."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-040",
+    "domain": "fmgDevices",
+    "skill": "jinjaDeviceDatabaseValues",
+    "format": "matrix",
+    "stem": "Match each device-database value to its Jinja variable. Variables may be used more than once:",
+    "rows": [
+      "Inventory name assigned when adding the device",
+      "FortiOS hostname reported by the managed device",
+      "Interface identifier used for management",
+      "Address used inside the management tunnel"
+    ],
+    "columns": [
+      "DVMDB.hostname",
+      "DVMDB.tunnel_ip",
+      "DVMDB.name",
+      "DVMDB.mgmt_if"
+    ],
+    "correct": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "explanation": "DVMDB.name and DVMDB.hostname expose distinct inventory and FortiOS names. The management-interface variable identifies an interface, whereas tunnel_ip holds the tunnel address.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/906193/using-fortimanager-predefined-jinja-variables-for-device-database",
+      "title": "FortiManager 7.6.1 Administration Guide: Using FortiManager predefined Jinja variables for Device Database",
+      "locator": "Supported Device Database Variables and rendered Example 2",
+      "fact": "DVMDB.name is the device Name; DVMDB.hostname is Hostname; DVMDB.mgmt_if is the management interface (example port1); DVMDB.tunnel_ip is Tunnel IP."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-041",
+    "domain": "fmgDevices",
+    "skill": "csvModelFieldRequirements",
+    "format": "matrix",
+    "stem": "Classify each CSV column when importing model devices. Requirement categories may be used more than once:",
+    "rows": [
+      "Device Blueprint",
+      "HA Mode",
+      "An administrator-defined branch_id metadata variable",
+      "Priority"
+    ],
+    "columns": [
+      "Required for every device",
+      "Required for HA devices",
+      "Optional metadata column",
+      "Unsupported CSV column"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "explanation": "Every device row requires a blueprint. HA rows additionally require HA Mode and Priority; a named metadata variable can be provided as an optional column.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/277097/import-model-devices-from-a-csv-file",
+      "title": "FortiManager 7.6.1 Administration Guide: Import model devices from a CSV file",
+      "locator": "Supported fields table: Device Blueprint, HA Mode, Metadata_Variables, Priority",
+      "fact": "Device Blueprint is required. HA Mode and Priority are required for HA devices. Metadata-variable columns are optional."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-042",
+    "domain": "fmgDevices",
+    "skill": "certificateProvisioningResponsibilities",
+    "format": "matrix",
+    "stem": "Identify the component responsible for each action when provisioning certificates through the local FortiManager CA:",
+    "rows": [
+      "Generate the CSR for a managed VPN device",
+      "Sign the managed device's CSR",
+      "Hold the installed CA certificate and public key",
+      "Create an ADOM's private and public key pair"
+    ],
+    "columns": [
+      "Managed FortiGate",
+      "FortiManager",
+      "External SCEP server",
+      "Administrator workstation"
+    ],
+    "correct": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "explanation": "FortiGate creates the CSR and receives the resulting CA certificate. FortiManager maintains the ADOM CA keys and signs requests in this local-CA workflow.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/549422/certificate-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: Certificate templates",
+      "locator": "Opening paragraphs and automatic installation steps",
+      "fact": "FortiGate generates the CSR. FortiManager signs it. The CA certificate with public key is installed on FortiGate. FortiManager creates the ADOM key pair when the ADOM is created."
+    }
+  },
+  {
+    "sourceId": "FMGA-DEV-043",
+    "domain": "fmgDevices",
+    "skill": "autoLinkSignatureUpdateDecisions",
+    "format": "matrix",
+    "stem": "For each auto-link scenario, select which database FortiManager updates. Unmentioned databases already match:",
+    "rows": [
+      "Policy uses newer IPS content; its Internet Service database is unused",
+      "Policy uses newer Internet Service content; its IPS content is older",
+      "Policy uses newer Application Signature content; its IPS content matches",
+      "Policy references older Internet Service content; newer IPS content is unused"
+    ],
+    "columns": [
+      "IPS only",
+      "Internet Service only",
+      "Application Signature only",
+      "None of these databases"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "FortiManager checks each database independently. It updates a database only when the policy package uses a newer version than the FortiGate has; unused or equal/older content does not trigger an update.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/615344/adding-offline-model-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Adding offline model devices",
+      "locator": "When FortiManager performs database updates, three criteria",
+      "fact": "After auto-link each database is checked individually. No update if the database is unused by the policy or its used version is equal/older. A used database newer than the FortiGate version is updated. Row outcomes: IPS, Internet Service, Application Signature, none."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-002",
+    "domain": "fmgDevices",
+    "skill": "revisionInstallationStatus",
+    "format": "single",
+    "stem": "A revision shows N/A in its Installation column. What does this indicate?",
+    "options": [
+      "Rejected by the device",
+      "Not sent to the device",
+      "Removed from the repository",
+      "Identical to the running configuration"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "N/A means that this revision was not sent to the device. Its changes may instead have been included in a later revision that was installed.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration revision history",
+      "locator": "Information columns table, Installation",
+      "fact": "N/A in the Installation column means the revision was not sent to the device; changes from it may have been included in a later installed revision."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-003",
+    "domain": "fmgDevices",
+    "skill": "retrieveCreatesRevision",
+    "format": "single",
+    "stem": "Retrieve Config finds differences between the device and repository. What happens to revision history?",
+    "options": [
+      "New ADOM revision is added",
+      "Latest device revision is overwritten",
+      "New device revision is added",
+      "Device revision history is unchanged"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Retrieve Config creates a new device configuration revision with a new ID when the running configuration differs from the repository. It does not overwrite the existing device revision.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration revision history",
+      "locator": "Toolbar buttons table, Retrieve Config",
+      "fact": "When Retrieve Config finds differences between the device configuration and the repository configuration, it creates a new revision and assigns a new ID."
+    }
+  }
+]

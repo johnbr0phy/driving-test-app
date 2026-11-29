@@ -82,13 +82,19 @@ const SYNONYMS: Record<string, string> = {
   plumbers: "plumber", welders: "welder", carpenters: "carpenter", firefighters: "firefighter", guards: "guard", banks: "bank",
 };
 
+function queryTerms(normalizedQuery: string): string[] {
+  // PRC also names the Philippine regulator. Expand it only in the reported TOEFL phrase.
+  const text = normalizedQuery.replace(/\b(toefl(?: ibt)? reading) prc\b/g, "$1 practice");
+  return words(text.replace(/'s\b/g, "")).map((term) => SYNONYMS[term] ?? term);
+}
+
 /**
  * One key for every way of typing the same search, for grouping them in
  * /admin: generic words dropped, spellings folded, words sorted. "CNA
  * practice test", "cna exam" and "exam cna" are all "cna".
  */
 export function searchIntentKey(query: string): string {
-  const all = words(normalizeQuery(query).replace(/'s\b/g, "")).map((t) => SYNONYMS[t] ?? t);
+  const all = queryTerms(normalizeQuery(query));
   const specific = all.filter((t) => !GENERIC.has(t));
   return [...new Set(specific.length > 0 ? specific : all)].sort().join(" ");
 }
@@ -342,7 +348,7 @@ export function searchAllTests(query: string, region: Region, popularity: Record
 function searchAllTestsRanked(query: string, region: Region, popularity: Record<string, number> = {}): SearchResult {
   // "realestate" is how people type it; every test writes "real estate".
   const q = normalizeQuery(query).replace(/\brealestate\b/g, "real estate");
-  const allTerms = words(q.replace(/'s\b/g, "")).map((t) => SYNONYMS[t] ?? t);
+  const allTerms = queryTerms(q);
   if (allTerms.length === 0) return { hits: [], fuzzy: false };
   const specific = allTerms.filter((t) => !GENERIC.has(t));
   const terms = specific.length > 0 ? specific : allTerms;

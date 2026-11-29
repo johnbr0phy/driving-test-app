@@ -5,6 +5,18 @@ const { searchAllTests, searchIntentKey } = require("../lib/testSearch.ts");
 const { TEST_CATALOG } = require("../lib/testCatalog.ts");
 const { EXAM_VARIANTS } = require("../lib/exams.ts");
 
+test("the reported TOEFL Reading shorthand finds the existing practice test", () => {
+  for (const query of ["TOEFL Reading Prc", "TOEFL iBT Reading Prc"]) {
+    const result = searchAllTests(query, "US");
+    assert.equal(result.hits[0]?.href, "/toefl-reading/dashboard");
+    assert.ok(!result.partial && !result.fuzzy);
+    assert.equal(searchIntentKey(query), searchIntentKey(query.replace("Prc", "practice")));
+  }
+  assert.equal(searchAllTests("PRC pharmacist", "PH").hits[0]?.key, "phpharm");
+  assert.equal(searchIntentKey("PRC pharmacist"), "pharmacist prc");
+  assert.ok(searchAllTests("TOEFL Reading braille", "US").partial);
+});
+
 test("every catalog exam and state variant is discoverable by its full title", () => {
   for (const exam of [...TEST_CATALOG, ...EXAM_VARIANTS]) {
     const result = searchAllTests(exam.name, "US");

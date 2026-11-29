@@ -1,26 +1,18 @@
 {
-  "commit": "e8f678537e06bd91dc4ce02a6bea241a592d4df8",
-  "tree": "4869fe0e1ac11da13e976cc75bf6ab3b2968d5b6",
+  "commit": "3ceba42b6364f0a4e872a3f52cacae2e6cbfc6ca",
+  "tree": "86786f9b4b85a2864a6b051039325701d4aeac5e",
   "exams": [
     {
-      "id": "toeflread",
-      "engine": "v2",
-      "plan": {
-        "1": {
-          "read": {
-            "1": 35,
-            "2:lower": 15,
-            "2:upper": 15
-          }
-        },
-        "2": {
-          "read": {
-            "1": 35,
-            "2:lower": 15,
-            "2:upper": 15
-          }
-        }
+      "id": "kcna",
+      "engine": "v1",
+      "lang": "en",
+      "pools": {
+        "kcnaFundamentals": 88,
+        "kcnaOrchestration": 56,
+        "kcnaDelivery": 32,
+        "kcnaArchitecture": 24
       }
     }
-  ]
+  ],
+  "captureOnly": true
 }

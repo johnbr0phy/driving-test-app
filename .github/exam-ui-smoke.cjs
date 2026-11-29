@@ -1,129 +1,99 @@
-const assert = require('node:assert/strict');
-const { spawn, execFileSync } = require('node:child_process');
-const fs = require('node:fs');
-const path = require('node:path');
-const { chromium } = require('playwright');
-
-const base = 'http://127.0.0.1:3123';
-const out = path.resolve('ui-evidence');
-fs.mkdirSync(out, { recursive: true });
-const serverLog = fs.openSync(path.join(out, 'search-next.log'), 'w');
-const server = spawn('node_modules/.bin/next', ['dev', '--hostname', '127.0.0.1', '--port', '3123'], {
-  detached: true,
-  stdio: ['ignore', serverLog, serverLog],
-  env: { ...process.env, NEXT_TELEMETRY_DISABLED: '1', NODE_OPTIONS: '--max-old-space-size=4096' },
-});
-fs.closeSync(serverLog);
-const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
-const report = { candidate: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(), routes: [], errors: [] };
-const resultPath = path.join(out, 'routes.json');
-let browser;
-let submitted = 0;
-
-async function ready() {
-  const deadline = Date.now() + 180000;
-  while (Date.now() < deadline) {
-    if (server.exitCode !== null || server.signalCode) throw Error('Next dev stopped before it was ready');
-    try {
-      const res = await fetch(base + '/robots.txt', { signal: AbortSignal.timeout(5000) });
-      await res.arrayBuffer();
-      if (res.ok) return;
-    } catch {}
-    await delay(500);
-  }
-  throw Error('Next dev did not become ready');
+const {chromium}=require('playwright');
+const fs=require('fs'),cp=require('child_process'),path=require('path');
+const base='http://localhost:3123',out=path.resolve('ui-evidence');fs.mkdirSync(out,{recursive:true});
+const request=JSON.parse(fs.readFileSync('../control/.github/exam-preflight-request.json','utf8'));
+const registry=JSON.parse(cp.execFileSync('node_modules/.bin/tsx',['-e',`import {getExamById} from './lib/exams'; console.log(JSON.stringify(${JSON.stringify(request.exams.map(e=>e.id))}.map(id=>getExamById(id))))`],{encoding:'utf8'}));
+const log=fs.openSync(path.join(out,'next-dev.log'),'w');
+const startServer=()=>cp.spawn('node_modules/.bin/next',['dev','--port','3123'],{detached:true,stdio:['ignore',log,log],env:{...process.env,NEXT_TELEMETRY_DISABLED:'1',NODE_OPTIONS:'--max-old-space-size=4096'}});
+let server=startServer();
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function ready(){for(let i=0;i<120;i++){try{const r=await fetch(base+'/robots.txt',{signal:AbortSignal.timeout(15000)});if(r.status<500)return;}catch{} await sleep(1000);}throw Error('Server did not become ready');}
+async function stopServer(){
+ const previous=server;if(!previous)return;
+ if(previous.exitCode===null&&previous.signalCode===null){
+  const exited=new Promise(resolve=>previous.once('exit',resolve));
+  try{process.kill(-previous.pid,'SIGTERM')}catch(e){if(e.code!=='ESRCH')throw e;}
+  const stopped=await Promise.race([exited.then(()=>true),sleep(10000).then(()=>false)]);
+  if(!stopped){try{process.kill(-previous.pid,'SIGKILL')}catch(e){if(e.code!=='ESRCH')throw e;}await Promise.race([exited,sleep(3000)]);}
+ }
 }
-
-async function closeServer() {
-  if (server.exitCode === null && !server.signalCode) {
-    const stopped = new Promise(resolve => server.once('exit', resolve));
-    try { process.kill(-server.pid, 'SIGTERM'); } catch (err) { if (err.code !== 'ESRCH') throw err; }
-    if (await Promise.race([stopped.then(() => true), delay(5000).then(() => false)])) return;
-    try { process.kill(-server.pid, 'SIGKILL'); } catch (err) { if (err.code !== 'ESRCH') throw err; }
-    await Promise.race([stopped, delay(2000)]);
-  }
-}
-
-async function check() {
-  await ready();
-  browser = await chromium.launch();
-  const context = await browser.newContext({ locale: 'en-US', serviceWorkers: 'block' });
-  await context.addCookies([{ name: 'tt-cc', value: 'US', url: base }, { name: 'tt-consent', value: 'denied', url: base }]);
-  await context.route('**/*', route => {
-    const { origin, pathname } = new URL(route.request().url());
-    if (origin !== base) return route.abort();
-    if (pathname === '/api/feedback/test-request') {
-      submitted++;
-      return route.abort();
+async function restart(){console.log(new Date().toISOString(),'Restarting hosted development server');await stopServer();server=startServer();await ready();}
+(async()=>{let browser;try{
+ await ready();
+ // Compile the initial route fully before Chromium requests its hydration bundle.
+ for(const exam of registry){await (await fetch(base+exam.slug+'/dashboard')).text();}
+ await sleep(10000);
+ const warm=await fetch(base+'/_next/static/chunks/app/layout.js');const warmText=await warm.text();
+ fs.writeFileSync(path.join(out,'bundle-warmup.json'),JSON.stringify({status:warm.status,headers:Object.fromEntries(warm.headers),bytes:Buffer.byteLength(warmText),diskBytes:fs.statSync('.next/static/chunks/app/layout.js').size}));
+ try{new (require('vm').Script)(warmText);}catch(e){fs.writeFileSync(path.join(out,'warmup-bad-script.js'),warmText);throw e;}
+ browser=await chromium.launch();const report=[];
+ for(const exam of registry){if(!exam)throw Error('Unknown exam');
+  for(const theme of ['light','dark']){
+   for(const device of ['desktop','mobile']){
+    await restart();
+    await (await fetch(base+exam.slug+'/dashboard')).text();
+    await sleep(3000);
+    const ctx=await browser.newContext({viewport:device==='desktop'?{width:1215,height:790}:{width:384,height:640},deviceScaleFactor:device==='mobile'?2:1,colorScheme:theme});
+    await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
+    await ctx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
+    const page=await ctx.newPage();page.on('console',m=>{if(m.type()==='error')fs.appendFileSync(path.join(out,'console-errors.log'),m.text()+' '+JSON.stringify(m.location())+'\n')});page.on('response',async r=>{if(r.url().includes('/_next/static/')&&new URL(r.url()).pathname.endsWith('.js')){try{const js=await r.text();new (require('vm').Script)(js);}catch(e){fs.appendFileSync(path.join(out,'script-errors.log'),r.url()+' '+String(e)+'\n');try{fs.writeFileSync(path.join(out,'bad-script-'+Date.now()+'.js'),await r.text())}catch{}}}});page.on('pageerror',e=>fs.appendFileSync(path.join(out,'browser-errors.log'),page.url()+' '+(e.stack||String(e))+'\n'));
+    for(const route of [exam.landingPath,`${exam.slug}/dashboard`,device==='desktop'?`${exam.slug}/test/1`:`${exam.slug}/practice/1`]){
+     console.log(new Date().toISOString(),theme,device,route);
+     const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
+     try{await page.waitForFunction(()=>['en','en-US'].includes(document.documentElement.lang),{},{timeout:60000});}catch(e){fs.writeFileSync(path.join(out,'failure.html'),await page.content());await page.screenshot({path:path.join(out,'failure.png')});throw e;} const language=await page.locator('html').getAttribute('lang'); if(!['en','en-US'].includes(language))throw Error('Expected English page '+route+': '+language); report.push({exam:exam.id,theme,device,route,status:response.status(),language});
+     await page.addStyleTag({content:'nextjs-portal{display:none!important}'});
+     if(route===exam.landingPath){await page.locator('h1').waitFor();await page.screenshot({path:path.join(out,`${exam.id}-landing-${device}-${theme}.png`)});}
+     if(route.endsWith('/dashboard')){
+      await page.getByText('0/8',{exact:true}).waitFor({timeout:60000});
+      await page.screenshot({path:path.join(out,`${exam.id}-dashboard-${device}-${theme}.png`)});
+      report[report.length-1].freshProgress='0/8';
+      const stepCounts={training:await page.locator('[id^="training-"]').count(),tests:await page.locator('[id^="test-"]').count()};
+      if(stepCounts.training!==4||stepCounts.tests!==4)throw Error('Expected four training steps and four tests: '+JSON.stringify(stepCounts));
+      report[report.length-1].stepCounts=stepCounts;
+     }
     }
-    if (pathname.startsWith('/api/analytics/') || pathname.startsWith('/_vercel/insights/')) {
-      return route.fulfill({ status: 204, body: '' });
+    await page.waitForSelector('text=A)',{timeout:180000});await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
+    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Horizontal overflow on question route');
+    await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});
+    if(device==='desktop'){
+     await page.getByRole('button').filter({hasText:/^A\)/}).first().click();
+     await page.getByText(`Question 2 of ${exam.questionsPerTest}`,{exact:true}).waitFor({timeout:60000});
+     report[report.length-1].answerAdvancedToQuestion=2;
     }
-    return route.continue();
-  });
-  const page = await context.newPage();
-  page.setDefaultTimeout(15000);
-  page.setDefaultNavigationTimeout(180000);
-  const response = await page.goto(base, { waitUntil: 'load' });
-  assert.equal(response.status(), 200);
-  const box = page.getByPlaceholder('Search for your test', { exact: true });
-  await box.waitFor();
-  await page.waitForFunction(() => {
-    const input = document.querySelector('input[role="combobox"]');
-    return input && Object.keys(input).some(key => key.startsWith('__reactProps$'));
-  }, null, { timeout: 60000 });
-  const hasRequest = page.locator('#missing-test-email');
-  const unavailable = page.getByText(/We don.t have .+ yet\. Closest matches:/);
-  // The deliberately missing term proves hydration and exercises the 800 ms settle timer.
-  const absent = 'zzqvzxwtn';
-  await box.fill(absent);
-  await hasRequest.waitFor();
-  await page.getByText('Are we missing your test?', { exact: true }).waitFor();
-  await page.getByRole('button', { name: 'Let me know', exact: true }).waitFor();
-  assert.equal(await page.getByRole('option').count(), 0);
-  report.routes.push({ route: '/', query: absent, hits: 0, requestVisible: true });
-
-  const first = page.getByRole('option').first();
-  async function matching(term, key, name) {
-    await box.fill(term);
-    const top = page.locator('#hit-' + key);
-    await top.getByRole('button', { name: new RegExp(name) }).waitFor();
-    // A partial match also shows the result immediately, but incorrectly adds the form after settling.
-    await page.waitForTimeout(1250);
-    assert.equal(await first.getAttribute('id'), 'hit-' + key);
-    assert.equal(await hasRequest.count(), 0);
-    assert.equal(await unavailable.count(), 0);
-    const label = await top.innerText();
-    report.routes.push({ route: '/', query: term, first: label, requestVisible: false });
-    return top.getByRole('button');
+    await ctx.close();
+   }
   }
-
-  await matching('PRC pharmacist', 'phpharm', 'Pharmacist Board Exam Reviewer');
-  const target = await matching('TOEFL Reading Prc', 'toeflread', 'TOEFL Reading Practice Test');
-  await Promise.all([page.waitForURL(base + '/toefl-reading/dashboard'), target.click()]);
-  await page.getByRole('heading', { name: 'What score are you aiming for?' }).waitFor({ timeout: 60000 });
-  const goal = page.getByRole('button', { name: /^75\s+About 38 of 50 correct$/ });
-  await goal.click();
-  await page.getByText('0/9', { exact: true }).waitFor();
-  await page.locator('a[href="/toefl-reading/test/1"]').first().waitFor({ state: 'visible' });
-  const locale = await page.locator('html').getAttribute('lang');
-  assert.match(locale, /^en(?:-US)?$/i);
-  report.routes.push({ route: new URL(page.url()).pathname, goal: 75, progress: '0/9', locale, practiceTest: '/toefl-reading/test/1' });
-  assert.equal(submitted, 0);
-}
-
-(async () => {
-  try {
-    await check();
-    report.status = 'passed';
-  } catch (error) {
-    report.status = 'failed';
-    report.errors.push(String(error.stack || error));
-    process.exitCode = 1;
-  } finally {
-    report.requestsSubmitted = submitted;
-    fs.writeFileSync(resultPath, JSON.stringify(report, null, 2));
-    if (browser) await browser.close();
-    await closeServer();
+  for(const route of [exam.landingPath,exam.slug,`${exam.slug}/stats`,`${exam.slug}/drill`,`${exam.slug}/test/1/results`,`/og/${exam.id}`,'/','/tests','/sitemaps/exams']){
+   console.log(new Date().toISOString(),'HTTP route',route);
+   await restart();
+   const r=await fetch(base+route,{signal:AbortSignal.timeout(180000)});await r.arrayBuffer();if(r.status!==200)throw Error(route+' returned '+r.status);report.push({exam:exam.id,route,status:r.status});
   }
-})().catch(error => { console.error(error); process.exitCode = 1; });
+ }
+ // Confirm the committed landing assets resolve as real PNG files.
+ if(!request.captureOnly)for(const exam of registry){for(const suffix of ['desktop','desktop-dark','mobile','mobile-dark']){
+  const route=`/landing/${exam.id}-${suffix}.png`;const r=await fetch(base+route);const bytes=Buffer.from(await r.arrayBuffer());if(r.status!==200||bytes.subarray(1,4).toString()!=='PNG')throw Error('Missing screenshot '+route);report.push({exam:exam.id,route,status:r.status,bytes:bytes.length});
+ }}
+ // Compare the same cold landing -> dashboard flow on an unchanged existing exam.
+ const baselineExam=JSON.parse(cp.execFileSync('node_modules/.bin/tsx',['-e',"import {getExamById} from './lib/exams'; console.log(JSON.stringify(getExamById('txlifeonly')))"],{encoding:'utf8'}));
+ const baselineReports=[];
+ for(const theme of ['light','dark']){
+  await restart();await (await fetch(base+baselineExam.slug+'/dashboard')).text();await sleep(3000);
+  const baselineCtx=await browser.newContext({viewport:{width:1215,height:790},colorScheme:theme});
+  await baselineCtx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
+  await baselineCtx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
+  const baseline=await baselineCtx.newPage();const baselineErrors=[];
+  baseline.on('pageerror',e=>baselineErrors.push({route:baseline.url(),error:e.stack||String(e)}));
+  for(const route of [baselineExam.landingPath,baselineExam.slug+'/dashboard',baselineExam.slug+'/test/1']){
+   const r=await baseline.goto(base+route,{waitUntil:'load',timeout:180000});await sleep(5000);
+   if(r.status()!==200)throw Error('Baseline route failed '+route);
+   if(route.endsWith('/test/1'))await baseline.waitForSelector('text=A)',{timeout:180000});
+   await baseline.addStyleTag({content:'nextjs-portal{display:none!important}'});
+   const view=route===baselineExam.landingPath?'landing':route.endsWith('/dashboard')?'dashboard':'question';
+   await baseline.screenshot({path:path.join(out,`baseline-${view}-${theme}.png`)});
+   baselineReports.push({route,theme,status:r.status()});
+  }
+  baselineReports.push({theme,errors:baselineErrors});await baselineCtx.close();
+ }
+ fs.writeFileSync(path.join(out,'baseline-root-diagnostics.json'),JSON.stringify(baselineReports,null,2));
+ fs.writeFileSync(path.join(out,'routes.json'),JSON.stringify({candidate:request.commit,tree:request.tree,captureOnly:!!request.captureOnly,routes:report},null,2));
+}finally{if(browser)await browser.close();await stopServer();}})().catch(e=>{console.error(e);process.exitCode=1;});

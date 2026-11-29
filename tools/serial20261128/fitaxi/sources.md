@@ -11,3 +11,12 @@ All eventual questions will be original and fact-mapped to primary rules. No que
 ## Primary law and standards
 
 Pending direct source-depth assessment. Do not draft from outline headings or general driving memory. No sample or past questions used. Language, training grouping, topic-minimum disclosure and detailed coverage must be settled before draft.
+
+## Additional direct source assessment
+
+- Finlex Transport Services Act320/2017, https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2017/320/fin@latest , fetched2026-11-29. Current sections25,25a,151,152 directly read. Use explicit latest suffix: bare fin@ returned original text despite consolidation metadata.
+- Finlex Road Traffic Act729/2018, https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2018/729/fin@latest , fetched2026-11-29. Current sections94-95 directly read for child restraints and wheelchair responsibility.
+
+## Source-depth hold
+
+Independent source researcher directly fetched current training regulation and rationale, assistance-dog guide, technical vehicle regulation and fleet report. Those provide useful partial facts but do not establish sufficient distinct assistance and special-needs content for half of a200-item bank. Curriculum headings are not teaching facts; procurement specifications are not all national requirements. Detailed impairment-specific assistance, transfers, lift operation and first aid remain insufficiently sourced. No questions, wiring, reviews or PR. Preserve this research for a future source-complete build.

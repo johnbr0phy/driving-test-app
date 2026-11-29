@@ -1,0 +1,36 @@
+[
+  {
+    "questionId": "SGCG-FW-001",
+    "category": "sgcgWorkers",
+    "question": "Under current MOM medical-insurance requirements, who receives direct insurer payment once a migrant-worker claim is admissible?",
+    "options": [
+      "Hospital providing treatment",
+      "Worker making the application",
+      "Employer sponsoring the permit",
+      "Agent arranging the placement"
+    ],
+    "explanation": "For policies starting from July2025, MOM requires direct payment to hospitals after claim admissibility. This avoids the employer having to pay first and seek reimbursement.",
+    "source": {
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+      "locator": "Enhanced MI: Stage2",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-002",
+    "category": "sgcgWorkers",
+    "question": "Which cost must a Singapore employer bear without passing it to its Work Permit holder?",
+    "options": [
+      "Purchase of medical insurance",
+      "Agreed medical-bill co-payment",
+      "Voluntary personal travel cover",
+      "Optional family health insurance"
+    ],
+    "explanation": "MOM prohibits transferring the cost of purchasing required medical insurance to the worker. A medical-bill co-payment is a separate arrangement subject to consent and statutory conditions.",
+    "source": {
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+      "locator": "Intro and co-pay arrangement",
+      "fetched": "2026-11-29"
+    }
+  }
+]

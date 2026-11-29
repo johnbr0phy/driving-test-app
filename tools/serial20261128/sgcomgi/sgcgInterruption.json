@@ -1,0 +1,36 @@
+[
+  {
+    "questionId": "SGCG-BI-001",
+    "category": "sgcgInterruption",
+    "question": "Under Etiqa Consequential Loss, which figure reduces the payment after an insured interruption?",
+    "options": [
+      "Expenses saved during closure",
+      "Outstanding sums from customers",
+      "Value of undamaged machinery",
+      "Premium on the property policy"
+    ],
+    "explanation": "The gross-profit specification deducts relevant business expenses saved because of the damage. An undamaged asset is not itself a saving in those expenses.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 specificationI(a)-(b)",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-002",
+    "category": "sgcgInterruption",
+    "question": "Under Etiqa Consequential Loss, when does the indemnity period begin following covered property damage?",
+    "options": [
+      "When the damage occurs",
+      "When repair work commences",
+      "When the claim is admitted",
+      "When annual accounts close"
+    ],
+    "explanation": "The defined indemnity period begins with the damage and covers its effect on business results, subject to the scheduled maximum. It does not wait for repairs or claim admission.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 indemnity period definition",
+      "fetched": "2026-11-29"
+    }
+  }
+]

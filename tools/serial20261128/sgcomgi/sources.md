@@ -1,6 +1,6 @@
 # Singapore ComGI sources
 
-All questions will be original and fact-mapped to primary text. No official samples, past papers, question pools, commercial prep or paid study text are used.
+All questions are original and fact-mapped to primary text. No official samples, past papers, question pools, commercial prep or paid study text are used.
 
 ## Official outline and format
 - Singapore College of Insurance, Certification in General Insurance, https://www.scicollege.org.sg/Exam/ExamDetails/CGINM , fetched 2026-11-29. ComGI is a distinct 50-question single-answer module, 75 minutes, 70% minimum grade, one mark per correct answer and no deduction. English computer-screen, closed-book. Ten public chapter groups; liability parts I and II are combined in our provisional editorial category. Official topic weights are not published. Commercial GI Certification additionally requires BCP; this bank is ComGI practice only.
@@ -17,3 +17,19 @@ All questions will be original and fact-mapped to primary text. No official samp
 
 ## Scope and exclusions
 Source-depth screening is in progress. Intended 200 original items, four nonoverlapping 50-question practice tests and four training sets. Editorial weights, not SCI item allocations. Exact proprietary eBook contents and item style are not reproduced. No fees, fines, changing monetary limits, official test logistics questions, or product-specific deadlines will be tested. No claim of whole-qualification coverage or affiliation.
+
+## Additional directly read primary sources
+- MOM WICA overview, https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/what-is-wica , fetched 2026-11-29. Compensation types and statutory alternative to civil litigation.
+- MOM WICA coverage, https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/who-is-covered , fetched 2026-11-29. Employee scope, exclusions and continued eligibility.
+- MOM WICA versus common law, https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/wica-versus-common-law , fetched 2026-11-29. Work causation versus fault, election and process.
+- MOM eligible WICA claims, https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/eligible-claims , fetched 2026-11-29. Employment, business travel, employer transport and personal detours.
+- MOM migrant-worker medical insurance, https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance , fetched 2026-11-29. Current July 2025 requirements, direct hospital payment, premium responsibility and medical co-pay distinction.
+- AIG Professional Indemnity, https://www.aig.sg/home/solutions/business-products-and-services/financial-lines/professional-indemnity , fetched 2026-11-29. Named product's liability, defamation, documents, dishonesty and intellectual-property features. Summary only; no invented exclusions.
+- MSIG Directors and Officers Liability, https://www.msig.com.sg/commercial/directors-officers-liability , fetched 2026-11-29. Individual cover versus company reimbursement, outside board extension and retired-person reporting extension. Product-specific summary.
+- Etiqa Theft, https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Theft-Policy-Wording.pdf , fetched 2026-11-29. Version 3, 2019-06-04, current index link. Entry/exit requirements, property scope, claims, reinstatement and pair/set clause.
+- Etiqa Plate Glass, https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Plate-Glass-Insurance-Policy-Wording.pdf , fetched 2026-11-29. Breakage versus scratches, fixed glass, intrinsic value and expressly endorsed extensions.
+- Etiqa Commercial All Risks, https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Commercial-All-Risks-Policy-Wording.pdf , fetched 2026-11-29. Version 5, 2019-10-01, current index link. Contract exclusions, conditional endorsements, hire purchase and leasing clauses.
+- Institute Cargo Clauses (A), 2009, insurer-hosted primary wording, https://www.if-insurance.com/globalassets/industrial/files/marine-cargo/institute-clauses/institute-cargo-clauses-a-2009.pdf , fetched 2026-11-29. CL382, 2009-01-01. Operative cargo cover, exclusions, transit, recovery and loss mitigation. Named standard, not a statement that every Singapore policy adopts it.
+- AICG Aircraft Insurance Policy AVN1D, https://www.aicg.co.uk/common/Uploaded%20files/AICG%20site/AVN%20Wordings/2017/AVN1D_030816.pdf , fetched 2026-11-29. Dated 2016-08-03, nonbinding model wording. Definitions and sections distinguish hull, passenger and non-passenger liability, permitted uses and flight/taxiing/ground. Direct PDF snapshot read after web reader could not open it. No universal Singapore adoption claim.
+
+Berkley/XCover marine document was screened but its cover says DRAFT ONLY. It is excluded as evidence of a current contract; the separately sourced Institute Cargo Clauses are used instead. Singapore Marine Insurance Act full text could not be fetched and unread sections are not used.

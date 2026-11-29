@@ -1,0 +1,36 @@
+[
+  {
+    "questionId": "SGCG-PRO-001",
+    "category": "sgcgProperty",
+    "question": "Under Etiqa Fire, which loss falls within the basic grant without a special extension?",
+    "options": [
+      "Lightning damage without fire",
+      "Stock lost through fermentation",
+      "Theft during a warehouse fire",
+      "Boiler damage from explosion"
+    ],
+    "explanation": "Etiqa Fire covers lightning even when no fire follows. Theft during a fire is excluded from the basic grant.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2018/11/Etiqa-Fire-Policy-Wording.pdf",
+      "locator": "Page1 insuring clause and condition5",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-PRO-002",
+    "category": "sgcgProperty",
+    "question": "Etiqa Fire insures property below its value. Which clause proportionately reduces an otherwise covered partial loss?",
+    "options": [
+      "Average condition",
+      "Contribution condition",
+      "Marine insurance condition",
+      "Reinstatement condition"
+    ],
+    "explanation": "Average allocates part of the loss to an underinsured policyholder. Contribution concerns other insurance covering the same property.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2018/11/Etiqa-Fire-Policy-Wording.pdf",
+      "locator": "Page4 condition17",
+      "fetched": "2026-11-29"
+    }
+  }
+]

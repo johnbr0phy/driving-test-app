@@ -1,0 +1,36 @@
+[
+  {
+    "questionId": "SGCG-PEC-001",
+    "category": "sgcgPecuniary",
+    "question": "A stocktake reveals shortages. Under Etiqa Fidelity Guarantee, what must support a claim for this loss?",
+    "options": [
+      "Evidence of employee dishonesty",
+      "Agreement on stock valuation",
+      "Confirmation of forced entry",
+      "Proof of continuous insurance"
+    ],
+    "explanation": "Etiqa Fidelity Guarantee excludes stocktaking shortages unless employee fraud or dishonesty can be clearly established. A missing-stock calculation alone does not establish the insured cause.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Fidelity-Guarantee-Policy-Wording.pdf",
+      "locator": "Page 2, condition 4(ii), Excluded Contingencies",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-PEC-002",
+    "category": "sgcgPecuniary",
+    "question": "Under Etiqa Money, when can theft using a safe's combination escape the key warranty exclusion?",
+    "options": [
+      "Code obtained by threats",
+      "Code copied from office records",
+      "Code shared with a colleague",
+      "Code left in an unlocked drawer"
+    ],
+    "explanation": "Etiqa Money's key warranty makes an exception when keys or combination numbers are obtained through threats or violence. Merely obtaining the code from records or another person does not satisfy that exception.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2023/02/Policy-Wording-Money-Insurance-01122015.pdf",
+      "locator": "Feb 2025 version 2.0, page 3, Key Warranty",
+      "fetched": "2026-11-29"
+    }
+  }
+]

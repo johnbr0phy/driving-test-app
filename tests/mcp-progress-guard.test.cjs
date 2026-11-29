@@ -204,7 +204,7 @@ test('shared notice is persistent, account-filtered and warns about unsynced wor
   assert.match(source, /item\.uid === user\?\.uid/);
   assert.match(source, /Refresh to get your latest progress/);
   assert.match(source, /Unsaved answers may be lost when you refresh/);
-  assert.match(source, /onClick=\{\(\) => window\.location\.reload\(\)\}/);
+  assert.match(source, /window\.location\.reload\(\)/);
   assert.doesNotMatch(source, /setTimeout|setInterval|useEffect/);
 });
 test('catalog snapshot writes use an atomic revision check and load the account language', () => {

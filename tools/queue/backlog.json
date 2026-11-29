@@ -2,6 +2,24 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous.",
   "candidates": [
     {
+      "id": "fllifeonly",
+      "name": "Florida Life Agent (2-14)",
+      "owner": "Florida Department of Financial Services / Pearson VUE",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "insurance",
+        "txlifeonly",
+        "flhealth"
+      ],
+      "sells": 1.0,
+      "search": [
+        "florida 2-14",
+        "florida life agent",
+        "florida life insurance exam"
+      ]
+    },
+    {
       "id": "cmaa",
       "name": "NHA CMAA Medical Administrative Assistant",
       "owner": "NHA",

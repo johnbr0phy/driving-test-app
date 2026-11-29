@@ -1,0 +1,87 @@
+{
+  "id": "ukmotb",
+  "stateCode": "UKMOTB",
+  "idBase": 57000,
+  "questionIdPrefix": "MOTB-",
+  "slug": "mot-tester-group-b",
+  "landingPath": "/mot-tester-group-b-practice-test",
+  "passPct": 80,
+  "realQuestions": 30,
+  "realMinutes": 60,
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "bankSize": 120,
+  "outline": "DVSA2026/27 exact4/5/5/12/4 question allocation. Old2025/26 URL slug serves updated2026/27 document; verify title.",
+  "categories": [
+    {
+      "key": "motbLighting",
+      "label": "Lighting and Electrical Equipment",
+      "perTest": 4,
+      "segment": "LGT",
+      "pool": 16
+    },
+    {
+      "key": "motbGuide",
+      "label": "Tester Duties and Procedures",
+      "perTest": 5,
+      "segment": "GDE",
+      "pool": 20
+    },
+    {
+      "key": "motbBraking",
+      "label": "Braking Requirements",
+      "perTest": 5,
+      "segment": "BRK",
+      "pool": 20
+    },
+    {
+      "key": "motbInspection",
+      "label": "Tyres, Suspension and Emissions",
+      "perTest": 12,
+      "segment": "INS",
+      "pool": 48
+    },
+    {
+      "key": "motbPriorTopics",
+      "label": "Previous Training Topics",
+      "perTest": 4,
+      "segment": "PRV",
+      "pool": 16
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Lighting and Previous Topics",
+      "categories": [
+        "motbLighting",
+        "motbPriorTopics"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Tester Duties and Procedures",
+      "categories": [
+        "motbGuide"
+      ],
+      "size": 20
+    },
+    {
+      "name": "Braking Requirements",
+      "categories": [
+        "motbBraking"
+      ],
+      "size": 20
+    },
+    {
+      "name": "Tyres, Suspension and Emissions",
+      "categories": [
+        "motbInspection"
+      ],
+      "size": 48
+    }
+  ],
+  "premium": "existingGBPprice",
+  "tiger": "reuse existing mechanic or driving tiger, verifyassets",
+  "differences": "120 original items;four30question scored-lengthtests;fourtrainingstepsreusebank;untimedEnglishsingleanswerpractice. Realonlineassessmentallowsnotes/manuals andusuallytakesaboutonehour. Not officialprovider assessment.",
+  "futureSwitch": "2027-04-01"
+}

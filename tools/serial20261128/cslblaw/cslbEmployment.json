@@ -1,0 +1,722 @@
+[
+  {
+    "questionId": "CSLBL-EMP-001",
+    "category": "cslbEmployment",
+    "question": "Under California's general overtime rule, what premium applies to the thirteenth hour of a workday?",
+    "options": [
+      "Double the regular rate",
+      "One-and-a-half times the rate",
+      "Regular rate plus ten percent",
+      "Triple the regular rate"
+    ],
+    "explanation": "California's general rule pays double time for work beyond 12 hours in a workday. Time-and-a-half covers hours beyond eight through twelve; special schedules and exemptions have separate rules.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Overtime.htm",
+      "locator": "Opening general overtime provisions",
+      "fact": "General daily overtime beyond12hours is doubletime.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-002",
+    "category": "cslbEmployment",
+    "question": "Which payment generally enters the regular rate when calculating overtime for a California nonexempt employee?",
+    "options": [
+      "Production incentive bonus",
+      "Business mileage reimbursement",
+      "Discretionary holiday gift",
+      "Vacation pay for time not worked"
+    ],
+    "explanation": "DIR includes nondiscretionary production bonuses in the regular-rate calculation. Expense reimbursements and genuinely discretionary gifts are examples of excluded payments.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Overtime.htm",
+      "locator": "Questions3-4",
+      "fact": "Nondiscretionary bonuses enter regularrate; expense reimbursement andgifts excluded.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-003",
+    "category": "cslbEmployment",
+    "question": "What is California's deadline for reporting a newly hired employee to EDD after work begins?",
+    "options": [
+      "Within 20 calendar days",
+      "Within 15 calendar days",
+      "By the next quarterly return",
+      "Within 30 calendar days"
+    ],
+    "explanation": "EDD requires the new-hire report within 20 calendar days of the start-of-work date. Filing the quarterly wage report does not replace this report.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 1, Step 3",
+      "fact": "New employees must be reported within 20 calendar days of start of work.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-004",
+    "category": "cslbEmployment",
+    "question": "After what minimum separation must a returning employee be reported as a rehire to EDD?",
+    "options": [
+      "60 consecutive days",
+      "30 consecutive days",
+      "90 consecutive days",
+      "One complete calendar quarter"
+    ],
+    "explanation": "EDD treats a worker returning after at least 60 consecutive days of separation as a reportable rehire. The interval is measured in days, not calendar quarters.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 1, Step 3",
+      "fact": "Rehired employees after separation of at least 60 consecutive days are reportable.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-005",
+    "category": "cslbEmployment",
+    "question": "Which certificate does a new employee complete for California personal income tax withholding?",
+    "options": [
+      "State Form DE 4",
+      "Federal Form W-4",
+      "State Form DE 34",
+      "Federal Form W-9"
+    ],
+    "explanation": "Form DE 4 supplies California withholding information. The current federal Form W-4 is for federal withholding and does not replace DE 4.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 16, Form W-4 and DE 4",
+      "fact": "DE 4 is used for California PIT; post-2019 W-4 is federal only.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-006",
+    "category": "cslbEmployment",
+    "question": "Which pair of California payroll taxes is paid by the employer rather than withheld?",
+    "options": [
+      "UI and ETT contributions",
+      "SDI and PIT withholdings",
+      "UI and SDI contributions",
+      "ETT and PIT withholdings"
+    ],
+    "explanation": "California UI and ETT are employer contributions. SDI and California personal income tax are normally withheld from employees' wages.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 8, State Payroll Taxes",
+      "fact": "UI and ETT are employer paid; SDI and PIT are employee withholdings.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-007",
+    "category": "cslbEmployment",
+    "question": "For EDD purposes, how long must a covered employer generally keep its payroll records?",
+    "options": [
+      "At least four years",
+      "At least two years",
+      "At least three years",
+      "At least seven years"
+    ],
+    "explanation": "EDD requires employers to retain payroll records for at least four years. Other record categories can have different retention rules.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 12, Recordkeeping",
+      "fact": "Covered employers must retain payroll records for at least four years.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-008",
+    "category": "cslbEmployment",
+    "question": "Which California quarterly filing lists wages and income tax withheld for each individual employee?",
+    "options": [
+      "DE 9C wage continuation report",
+      "DE 9 contribution reconciliation",
+      "DE 88 payroll tax deposit",
+      "DE 34 new-employee report"
+    ],
+    "explanation": "DE 9C reports each employee's subject wages, PIT wages and PIT withheld. DE 9 reconciles the employer's quarterly contributions and withholdings with deposits.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 1, Step 5",
+      "fact": "DE 9C reports individual employee wages and PIT withheld; DE 9 reconciles totals.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-009",
+    "category": "cslbEmployment",
+    "question": "How should an employer record lodging provided as taxable compensation for an employee's services?",
+    "options": [
+      "Include its cash value in wages",
+      "Record only the cash payments",
+      "Deduct it from gross earnings",
+      "Treat it as a payroll tax credit"
+    ],
+    "explanation": "EDD payroll records must include the cash value of in-kind wages, including lodging. Paying compensation in a noncash form does not by itself remove it from payroll records.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 12, Recordkeeping",
+      "fact": "Records include cash value of in-kind wages such as meals and lodging.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-010",
+    "category": "cslbEmployment",
+    "question": "When must a business register with EDD after first becoming a subject employer?",
+    "options": [
+      "Within 15 days",
+      "Within 20 working days",
+      "At the end of that quarter",
+      "Before the annual return"
+    ],
+    "explanation": "EDD requires registration within 15 days after the business becomes a subject employer. This registration deadline differs from the new-hire reporting deadline.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 1, Step 2",
+      "fact": "Register within 15 days of becoming a subject employer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-011",
+    "category": "cslbEmployment",
+    "question": "After buying a business, how must the buyer treat retained staff for California new-hire reporting?",
+    "options": [
+      "Include retained staff as new hires",
+      "Carry over the seller's filings",
+      "Report only changed job titles",
+      "Wait for their next pay increase"
+    ],
+    "explanation": "EDD treats employees retained by a business purchaser as new hires of the purchaser. Keeping the same duties does not remove the purchaser's reporting obligation.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 1, Step 3",
+      "fact": "Purchaser retaining employees must report them as new hires.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-012",
+    "category": "cslbEmployment",
+    "question": "When California's ABC test applies, who must establish that its three requirements are satisfied?",
+    "options": [
+      "Company engaging the worker",
+      "Individual worker",
+      "Customer ordering the project",
+      "Payroll processing firm"
+    ],
+    "explanation": "The hiring entity must demonstrate all three ABC conditions to establish independent-contractor status. The starting presumption under this test is employee status.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 7, ABC Test",
+      "fact": "Hiring entity must demonstrate all three ABC requirements.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-013",
+    "category": "cslbEmployment",
+    "question": "Under California's ABC test, how must the services relate to the company's normal operations?",
+    "options": [
+      "Outside its usual course",
+      "Within its busiest department",
+      "Outside its normal work hours",
+      "Within a separately priced job"
+    ],
+    "explanation": "The ABC test requires the work to fall outside the hiring entity's usual course of business. Separate billing or different working hours does not satisfy that condition.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE 44, printed page 7, ABC condition B",
+      "fact": "ABC condition B requires work outside usual course of hiring entity business.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-014",
+    "category": "cslbEmployment",
+    "question": "Which EDD form requests a written determination of a worker's California employment-tax status?",
+    "options": [
+      "Form DE 1870",
+      "Form DE 38",
+      "Form DE 542",
+      "Form DE 231"
+    ],
+    "explanation": "DE 1870 asks EDD for a written determination of whether workers are employees or independent contractors. DE 38 is a self-assessment guide; DE 542 reports independent contractors.",
+    "source": {
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE44, printed page7, How Can I Get Additional Information?",
+      "fact": "DE1870 requests written EDD employment-tax status determination; DE38 is determination guide and DE542 independent contractor report.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-015",
+    "category": "cslbEmployment",
+    "question": "Which document is excluded from California's statutory right to inspect an employee's personnel file?",
+    "options": [
+      "Employment reference letter",
+      "Disciplinary warning",
+      "Performance review",
+      "Grievance investigation report"
+    ],
+    "explanation": "The personnel-file inspection rule excludes letters of reference. Records used to evaluate performance or address grievances generally fall within the inspection right.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_RightToInspectPersonnelFiles.htm",
+      "locator": "Excluded records and examples of personnel records",
+      "fact": "Letters of reference are excluded from Labor Code 1198.5 inspection rights.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-016",
+    "category": "cslbEmployment",
+    "question": "Absent an agreed extension, when must a California employer permit inspection after a written personnel-record request?",
+    "options": [
+      "Within 30 calendar days",
+      "Within 10 business days",
+      "Within 21 calendar days",
+      "Within 45 calendar days"
+    ],
+    "explanation": "California generally requires personnel-record inspection within 30 calendar days after receipt of the written request. The separate payroll-record deadline is 21 calendar days.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_RightToInspectPersonnelFiles.htm",
+      "locator": "Opening inspection requirement",
+      "fact": "Personnel inspection must be permitted no later than 30 calendar days after written request.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-017",
+    "category": "cslbEmployment",
+    "question": "What is California's outside deadline for complying with an employee's reasonable payroll-record inspection request?",
+    "options": [
+      "21 calendar days",
+      "30 calendar days",
+      "15 working days",
+      "End of the next pay period"
+    ],
+    "explanation": "Payroll records must be available as soon as practicable and no later than 21 calendar days after the request. Personnel-file requests follow a different deadline.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Paydays.htm",
+      "locator": "FAQ 7, inspecting payroll records",
+      "fact": "Payroll inspection request must be complied with within 21 calendar days.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-018",
+    "category": "cslbEmployment",
+    "question": "Which Social Security number format is permitted on a California itemized wage statement?",
+    "options": [
+      "Last four digits only",
+      "First five digits only",
+      "Complete nine-digit number",
+      "Last six digits plus initials"
+    ],
+    "explanation": "A wage statement may show only the last four Social Security digits or an employee identification number other than the Social Security number. The full Social Security number is not required.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Paydays.htm",
+      "locator": "FAQ 8, itemized statement requirements",
+      "fact": "Wage statement uses last four SSN digits or non-SSN employee identification number.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-019",
+    "category": "cslbEmployment",
+    "question": "Under California's general final-pay rule, when are earned wages due after an employee is discharged?",
+    "options": [
+      "At the time of discharge",
+      "On the next regular payday",
+      "Within 72 hours of discharge",
+      "By the next banking day"
+    ],
+    "explanation": "California's general rule makes earned wages due immediately upon discharge. Special rules apply to specified industries and employment arrangements.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Paydays.htm",
+      "locator": "Opening final wages provisions, Labor Code 201",
+      "fact": "General discharged-employee rule requires immediate payment of earned wages.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-020",
+    "category": "cslbEmployment",
+    "question": "An employee without a fixed-term contract quits without notice. When is final pay generally due in California?",
+    "options": [
+      "Within 72 hours of quitting",
+      "At the next scheduled payday",
+      "Within 24 hours of quitting",
+      "At the end of that workweek"
+    ],
+    "explanation": "Under California's general rule, an employee who quits without at least 72 hours' notice must receive final wages within 72 hours. Giving sufficient advance notice changes the due time.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Paydays.htm",
+      "locator": "Final wages on quitting, Labor Code 202",
+      "fact": "Quit without 72 hours prior notice requires payment within 72 hours; no definite-period written contract.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-021",
+    "category": "cslbEmployment",
+    "question": "Absent a contrary collective agreement, which rate applies when paying earned unused vacation at separation?",
+    "options": [
+      "Employee's final rate of pay",
+      "Rate when each hour accrued",
+      "Average rate over the last year",
+      "Statewide minimum wage rate"
+    ],
+    "explanation": "California generally requires earned, unused vacation to be paid at the final rate of pay when employment ends. Vacation is not valued using the historical rate when each hour was earned.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Vacation.htm",
+      "locator": "Opening vacation provisions; Labor Code 227.3",
+      "fact": "Unused earned vacation is paid at final rate unless otherwise stipulated by CBA.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-022",
+    "category": "cslbEmployment",
+    "question": "How are losses from a worker's ordinary negligence generally allocated under California wage-deduction rules?",
+    "options": [
+      "Employer bears the full loss",
+      "Employee bears the full loss",
+      "Both share the loss equally",
+      "Employee bears one-quarter"
+    ],
+    "explanation": "Losses caused by ordinary negligence are generally the employer's business expense and cannot be deducted from earned wages. Dividing the loss does not make an otherwise unlawful deduction permissible.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Deductions.htm",
+      "locator": "FAQ on accidental loss, breakage and simple negligence",
+      "fact": "Employer bears accidental loss and losses from simple negligence; wage deduction not lawful.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-023",
+    "category": "cslbEmployment",
+    "question": "Under California's general rule, when must the first meal period begin during an eight-hour workday?",
+    "options": [
+      "By the end of hour five",
+      "By the start of hour five",
+      "By the end of hour six",
+      "At any time before clocking out"
+    ],
+    "explanation": "The first required meal period must begin no later than the end of the fifth hour of work. The general rule requires an uninterrupted meal period of at least 30 minutes.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_MealPeriods.htm",
+      "locator": "FAQ 3, timing requirements",
+      "fact": "First required meal must be provided no later than end of fifth hour.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-024",
+    "category": "cslbEmployment",
+    "question": "For construction employees covered by Wage Order 16, how are authorized rest periods counted?",
+    "options": [
+      "Compensable working time",
+      "Unpaid break time",
+      "Accrued vacation time",
+      "Paid nonworking time"
+    ],
+    "explanation": "Wage Order 16 counts authorized rest periods as hours worked and prohibits a deduction from wages. They are distinct from qualifying off-duty meal periods.",
+    "source": {
+      "url": "https://www.dir.ca.gov/IWC/IWCArticle16.pdf",
+      "locator": "Section 11(C), PDF page 7",
+      "fact": "Authorized rest period time counts as hours worked with no wage deduction.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-025",
+    "category": "cslbEmployment",
+    "question": "A supervisor knows an employee worked unapproved overtime. How must the earned overtime be handled?",
+    "options": [
+      "Pay the earned premium",
+      "Pay straight time as discipline",
+      "Withhold pay until approval",
+      "Replace it with unpaid leave"
+    ],
+    "explanation": "An employer must pay for overtime it knew or should have known was worked, even if prior approval was missing. The employer may address the policy violation separately.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Overtime.htm",
+      "locator": "FAQ 2, unauthorized overtime",
+      "fact": "Unauthorized overtime must be paid when employer knew or should have known; discipline is separate.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-026",
+    "category": "cslbEmployment",
+    "question": "Under Wage Order 16's executive exemption, what minimum proportion of work time must involve exempt duties?",
+    "options": [
+      "More than 50 percent",
+      "More than 25 percent",
+      "More than 40 percent",
+      "More than 75 percent"
+    ],
+    "explanation": "Wage Order 16 defines primarily as more than one-half of the employee's work time. The exemption also requires the applicable duties and salary conditions; satisfying this time threshold alone is not enough.",
+    "source": {
+      "url": "https://www.dir.ca.gov/IWC/IWCArticle16.pdf",
+      "locator": "Sections 1(A) and 2(O); PDF pages 2-3",
+      "fact": "Primarily means more than half employee work time; exemption also requires qualifying duties and salary.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-027",
+    "category": "cslbEmployment",
+    "question": "How does California treat unused vacation accumulated under an employer's established paid-leave policy?",
+    "options": [
+      "Vested wages not subject to forfeiture",
+      "Conditional wages forfeitable under policy",
+      "Benefits vesting when leave is approved",
+      "Benefits vesting after each full year"
+    ],
+    "explanation": "Vacation accumulated under an established policy is vested wages and cannot be forfeited. The employer may control when vacation is taken and impose a reasonable prospective accrual cap, but cannot erase the accumulated entitlement.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Vacation.htm",
+      "locator": "Opening discussion; Suastez; earned vacation as wages",
+      "fact": "Earned vacation is wages and vests as labor is performed.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-028",
+    "category": "cslbEmployment",
+    "question": "What share of a facility's workforce speaking another language triggers translation of California's harassment-prevention policy?",
+    "options": [
+      "At least ten percent",
+      "At least five percent",
+      "At least twenty percent",
+      "At least twenty-five percent"
+    ],
+    "explanation": "The employer must translate its harassment, discrimination and retaliation policy into each language spoken by at least ten percent of the workforce at the facility or establishment.",
+    "source": {
+      "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2020/03/Sexual-Harassment-Fact-Sheet_ENG.pdf",
+      "locator": "Page 2, employer action 5",
+      "fact": "Policy translation required for each language spoken by at least ten percent of facility workforce.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-029",
+    "category": "cslbEmployment",
+    "question": "For covered employees hired for less than six months, when is California harassment-prevention training due?",
+    "options": [
+      "30 calendar days or 100 hours, whichever occurs first",
+      "30 calendar days or 100 hours, whichever occurs last",
+      "60 calendar days or 200 hours, whichever occurs first",
+      "60 calendar days or 200 hours, whichever occurs last"
+    ],
+    "explanation": "Covered temporary and seasonal employees hired for less than six months must be trained within 30 calendar days after hire or 100 hours worked, whichever occurs first. The six-month deadline for other new hires does not replace this rule.",
+    "source": {
+      "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Sexual-Harassment-Prevention-Training-For-Employers-FAQ_ENG.pdf",
+      "locator": "Page 3, seasonal and temporary employees",
+      "fact": "Employees hired less than six months: training within thirty calendar days or one hundred hours worked whichever first.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-030",
+    "category": "cslbEmployment",
+    "question": "A worker commutes 25 minutes to the usual reporting shop, then travels 35 and 20 minutes between required work locations. Under Wage Order 16, what travel time is payable?",
+    "options": [
+      "55 minutes of travel",
+      "80 minutes of travel",
+      "35 minutes of travel",
+      "20 minutes of travel"
+    ],
+    "explanation": "The required travel after reporting is 35 + 20 = 55 minutes. Wage Order 16 requires compensation for employer-mandated travel after the first required reporting location; the ordinary commute to that location is separate.",
+    "source": {
+      "url": "https://www.dir.ca.gov/IWC/IWCArticle16.pdf",
+      "locator": "Section 5(A), PDF page 5",
+      "fact": "All employer-mandated travel after first required reporting location is compensable.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-031",
+    "category": "cslbEmployment",
+    "question": "For a California employer with eight employees, what harassment-prevention training must supervisors receive every two years?",
+    "options": [
+      "At least two hours",
+      "At least one hour",
+      "At least three hours",
+      "At least four hours"
+    ],
+    "explanation": "Employers with five or more employees must provide supervisors at least two hours of harassment and abusive-conduct prevention training every two years. The nonsupervisory requirement is one hour.",
+    "source": {
+      "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Sexual-Harassment-Prevention-Training-For-Employers-FAQ_ENG.pdf",
+      "locator": "Page 1, general training requirements",
+      "fact": "Five-plus employers: supervisors two hours every two years; nonsupervisors one hour.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-032",
+    "category": "cslbEmployment",
+    "question": "Who supplies required harassment-prevention training for an agency's employee assigned to work for a contractor?",
+    "options": [
+      "Temporary-services employer",
+      "Contractor receiving the worker",
+      "Worker using personal time",
+      "Project owner arranging access"
+    ],
+    "explanation": "The CRD guidance assigns this training obligation to the temporary-services employer, rather than its client. The rule specifically concerns workers employed by such an agency.",
+    "source": {
+      "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Sexual-Harassment-Prevention-Training-For-Employers-FAQ_ENG.pdf",
+      "locator": "Page 3, temporary and seasonal employees",
+      "fact": "Temporary-services employer supplies harassment training for its assigned employees, not client.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-033",
+    "category": "cslbEmployment",
+    "question": "A new hire completed compliant harassment training last year. When must they acknowledge the new employer's policy?",
+    "options": [
+      "Within six months of starting",
+      "Within thirty days of starting",
+      "Within three months of starting",
+      "Within twelve months of starting"
+    ],
+    "explanation": "An employee with qualifying training within the prior two years need not repeat that training immediately. The employee must read and acknowledge the new employer's anti-harassment policy within six months of assuming the position; the employer remains responsible for verifying the prior training.",
+    "source": {
+      "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Sexual-Harassment-Prevention-Training-For-Employers-FAQ_ENG.pdf",
+      "locator": "Page 4, prior compliant training; 2 CCR 11024(b)(6)",
+      "fact": "Employee with compliant training in prior two years must read and acknowledge new employer policy within six months of new position.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-034",
+    "category": "cslbEmployment",
+    "question": "Under Labor Code 1198.5, what is the minimum personnel-record retention period following termination of employment?",
+    "options": [
+      "Three years after termination",
+      "Two years after termination",
+      "Four years after termination",
+      "Six years after termination"
+    ],
+    "explanation": "Labor Code 1198.5 requires retention for at least three years after termination. This specific requirement does not displace longer retention duties under other laws, including FEHA rules for covered employers.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_RightToInspectPersonnelFiles.htm",
+      "locator": "Opening employer duties under Labor Code 1198.5",
+      "fact": "Labor Code 1198.5: personnel records maintained at least three years after termination.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-035",
+    "category": "cslbEmployment",
+    "question": "What is the largest workforce allowed to use the IIPP small-employer log of job-specific training instructions?",
+    "options": [
+      "Nine employees",
+      "Ten employees",
+      "Nineteen employees",
+      "Twenty employees"
+    ],
+    "explanation": "The log exception applies to employers with fewer than ten employees, so nine is the largest qualifying workforce. The log must document instructions on hazards unique to the assignment when an employee is hired or given new duties.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3203.html",
+      "locator": "3203(b)(2), Exception 1",
+      "fact": "Fewer-than-ten employers may keep log of job-specific hazard instructions at hiring/new duties.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-036",
+    "category": "cslbEmployment",
+    "question": "Under 2 CCR 11024's harassment-training documentation rule, what minimum record-retention period is specified?",
+    "options": [
+      "Two years",
+      "One year",
+      "Three years",
+      "Four years"
+    ],
+    "explanation": "The harassment-training documentation rule specifies a minimum of two years. Records include employee names, training dates, provider details and training materials; this minimum does not override longer applicable record-retention duties.",
+    "source": {
+      "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Sexual-Harassment-Prevention-Training-For-Employers-FAQ_ENG.pdf",
+      "locator": "Page5, documentation question; 2CCR11024(b)(2)",
+      "fact": "Harassment training documentation retained minimum two years, kept on employer premises.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-037",
+    "category": "cslbEmployment",
+    "question": "Which federal form reports an employee's annual wages and tax withholding to that employee?",
+    "options": [
+      "Form W-2 wage statement",
+      "Form W-4 withholding certificate",
+      "Form 941 quarterly return",
+      "Form 940 unemployment return"
+    ],
+    "explanation": "IRS Publication 15 directs employers to furnish Form W-2 to report wages and taxes to employees. Form W-4 instead supplies information used to calculate withholding.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p15",
+      "locator": "2026 Publication 15, Information Returns and calendar",
+      "fact": "Employers furnish W-2 reporting wages and tax withholding.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-038",
+    "category": "cslbEmployment",
+    "question": "How is federal unemployment tax under FUTA funded for a covered private construction employer?",
+    "options": [
+      "Employer payment without withholding",
+      "Equal employer and employee shares",
+      "Employee deduction from gross wages",
+      "Federal deduction from state benefits"
+    ],
+    "explanation": "FUTA is paid by the employer and is not withheld from employee wages. It differs from employment taxes that include an employee withholding component.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p15",
+      "locator": "2026 Publication 15, section 14, Federal Unemployment Tax",
+      "fact": "Only employer pays FUTA; not withheld from employee wages.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-039",
+    "category": "cslbEmployment",
+    "question": "Under California's general weekly overtime rule, how is paid vacation for unworked hours treated?",
+    "options": [
+      "Excluded from hours actually worked",
+      "Added to hours actually worked",
+      "Counted only after forty hours",
+      "Counted at half the paid hours"
+    ],
+    "explanation": "Paid vacation for time not worked does not count as hours worked in determining weekly overtime. Actual work hours, including paid rest periods, are treated differently.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Overtime.htm",
+      "locator": "FAQ 7, overtime based on hours actually worked",
+      "fact": "Overtime is based on hours actually worked; paid vacation does not count as work hours.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-040",
+    "category": "cslbEmployment",
+    "question": "Who pays for a pre-employment physical examination that a California contractor requires as a hiring condition?",
+    "options": [
+      "Company requiring the examination",
+      "Applicant seeking the position",
+      "Applicant through a wage deduction",
+      "Applicant through an insurance claim"
+    ],
+    "explanation": "California prohibits requiring an applicant to pay for a medical or physical examination imposed as a condition of employment. The employer must bear that cost.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Deductions.htm",
+      "locator": "Medical or Physical Examinations; Labor Code 222.5",
+      "fact": "Employer may not require applicant to pay for required pre-employment examination.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

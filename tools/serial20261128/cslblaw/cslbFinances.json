@@ -1,0 +1,506 @@
+[
+  {
+    "questionId": "CSLBL-FIN-001",
+    "category": "cslbFinances",
+    "question": "Which accounting category includes a construction company's unpaid invoices from material suppliers?",
+    "options": [
+      "Accounts payable",
+      "Accounts receivable",
+      "Retained earnings",
+      "Prepaid expenses"
+    ],
+    "explanation": "The CSLB reference book classifies money owed to suppliers and subcontractors as accounts payable. Accounts receivable are amounts owed to the contractor by customers.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Business Management, printedpage32 / PDFpage55",
+      "fact": "Accounts payable are amounts owed tosuppliers/subcontractors.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-002",
+    "category": "cslbFinances",
+    "question": "Which calculation measures a contractor's current ratio when reviewing short-term debt coverage?",
+    "options": [
+      "Current assets / current liabilities",
+      "Current liabilities / current assets",
+      "Net income / total company assets",
+      "Total liabilities / owners' equity"
+    ],
+    "explanation": "The CSLB reference book calculates the current ratio by dividing current assets by current liabilities. Reversing those figures gives the reciprocal, not the current ratio.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Business Management, printedpage37 / PDFpage60",
+      "fact": "Current ratio=currentassets/currentliabilities.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-003",
+    "category": "cslbFinances",
+    "question": "A contractor finishes billed work in April and collects in June. Under accrual accounting, when is revenue recorded?",
+    "options": [
+      "In April",
+      "In June",
+      "At contract signing",
+      "At fiscal year-end"
+    ],
+    "explanation": "Accrual accounting recognizes revenue when earned, even if payment comes later. Receiving a deposit is the recognition trigger under cash accounting, not accrual accounting.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 28, PDF 51, Accrual Basis",
+      "fact": "Revenue recognized when earned and expenses when incurred, regardless of payment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-004",
+    "category": "cslbFinances",
+    "question": "Which pair is absent from strict cash-basis accounting but appears under the accrual method?",
+    "options": [
+      "Accounts receivable and payable",
+      "Cash receipts and disbursements",
+      "Capital contributions and drawings",
+      "Loan proceeds and principal repayments"
+    ],
+    "explanation": "The CSLB reference book explains that strict cash accounting omits receivables and payables because cash has not moved. Actual cash receipts and payments are recorded.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 27, PDF 50, Cash Basis",
+      "fact": "Strict cash method does not record receivables or payables.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-005",
+    "category": "cslbFinances",
+    "question": "Which financial statement shows a contractor's resources and obligations on a particular date?",
+    "options": [
+      "Balance sheet",
+      "Profit report",
+      "Cash journal",
+      "Expense budget"
+    ],
+    "explanation": "A balance sheet reports financial position at a point in time. An income statement instead summarizes revenue and expenses over a period.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed pages 28-29, PDF 51-52, Balance Sheet",
+      "fact": "Balance sheet is point-in-time financial condition.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-006",
+    "category": "cslbFinances",
+    "question": "Which report compares a contractor's revenue with related expenses for the previous quarter?",
+    "options": [
+      "Income statement",
+      "Bank reconciliation",
+      "Equipment list",
+      "Receivables ledger"
+    ],
+    "explanation": "The income statement reports revenue, expenses and the resulting profit or loss for a period. A receivables ledger tracks customer amounts due rather than the full operating result.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 33, PDF 56, Income Statement",
+      "fact": "Income statement summarizes revenue/expenses/profit over a period.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-007",
+    "category": "cslbFinances",
+    "question": "Current assets are $92,000 and current liabilities are $57,000. What is the contractor's working capital?",
+    "options": [
+      "$35,000",
+      "$149,000",
+      "$57,000",
+      "$92,000"
+    ],
+    "explanation": "Working capital equals current assets minus current liabilities: $92,000 minus $57,000 is $35,000. Adding the two does not measure the amount remaining after current debts.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 37, PDF 60, Current Ratio",
+      "fact": "Working capital=current assets-current liabilities; original numbers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-008",
+    "category": "cslbFinances",
+    "question": "Which asset does the CSLB reference book subtract from current assets in its simple quick-ratio calculation?",
+    "options": [
+      "Inventory on hand",
+      "Bank balance",
+      "Trade receivables",
+      "Undeposited checks"
+    ],
+    "explanation": "The book's simple calculation subtracts inventory to focus on assets more readily converted to cash. It does not subtract cash itself.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 37, PDF 60, Quick Ratio",
+      "fact": "Simple quick assets=current assets minus inventory.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-009",
+    "category": "cslbFinances",
+    "question": "A contractor has $310,000 in assets and $225,000 in liabilities. What is the owners' equity?",
+    "options": [
+      "$85,000",
+      "$535,000",
+      "$225,000",
+      "$310,000"
+    ],
+    "explanation": "Assets equal liabilities plus owners' equity. Subtracting $225,000 from $310,000 leaves $85,000 attributable to the owners.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 29, PDF 52, Balance Sheet",
+      "fact": "Assets=liabilities+equity; original numbers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-010",
+    "category": "cslbFinances",
+    "question": "Which equity account accumulates corporate profits after deducting dividends declared since formation?",
+    "options": [
+      "Retained earnings",
+      "Capital stock",
+      "Trade receivables",
+      "Income tax payable"
+    ],
+    "explanation": "Retained earnings are cumulative earnings less dividends declared. Common stock records owners' share investment rather than accumulated undistributed profit.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 33, PDF 56, Retained Earnings",
+      "fact": "Cumulative earnings minus cumulative dividends declared.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-011",
+    "category": "cslbFinances",
+    "question": "How does the CSLB reference book value owned operating equipment on the balance sheet?",
+    "options": [
+      "Cost less accumulated depreciation",
+      "Current replacement purchase price",
+      "Estimated auction selling price",
+      "Original cost plus repair spending"
+    ],
+    "explanation": "The reference book records fixed assets at original cost less accumulated depreciation. A current replacement or resale price is a different measure.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 31, PDF 54, Property Plant Equipment",
+      "fact": "Fixed assets at original cost less accumulated depreciation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-012",
+    "category": "cslbFinances",
+    "question": "Which obligation normally belongs among current liabilities in a contractor's financial statement?",
+    "options": [
+      "Debt due within one year",
+      "Ten-year mortgage",
+      "Owners' capital",
+      "Operating equipment"
+    ],
+    "explanation": "Current liabilities are obligations due within a year of the balance-sheet date. Longer-term debt is classified separately from its current portion.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 32, PDF 55, Current Liabilities",
+      "fact": "Debts due within one year are current liabilities.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-013",
+    "category": "cslbFinances",
+    "question": "What does notes payable record for a contractor's outstanding written promissory note?",
+    "options": [
+      "Unpaid principal balance",
+      "Original loan amount",
+      "Accumulated interest",
+      "Equipment collateral value"
+    ],
+    "explanation": "The CSLB book defines notes payable as the principal balance owed on a written promissory note. Accumulated interest and collateral value are separate amounts.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 32, PDF 55, Notes Payable",
+      "fact": "Principal outstanding under written promissory note.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-014",
+    "category": "cslbFinances",
+    "question": "An owner owes for completed work, excluding retention. Where does the contractor record that claim?",
+    "options": [
+      "Accounts receivable",
+      "Payroll owed",
+      "Customer advances",
+      "Long-term equipment debt"
+    ],
+    "explanation": "Amounts due from customers for construction work, apart from retention, are accounts receivable. Payroll payable is a liability owed by the contractor.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 31, PDF 54, Accounts Receivable",
+      "fact": "Customer amounts due other than retentions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-015",
+    "category": "cslbFinances",
+    "question": "A contractor pays next year's office insurance premium early. Which asset category initially applies?",
+    "options": [
+      "Prepaid expenses",
+      "Plant and equipment",
+      "Work receivables",
+      "Resale materials"
+    ],
+    "explanation": "Prepaid expenses are goods or services paid for before use. The advance insurance payment is not equipment or a customer receivable.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 31, PDF 54, Prepaid Expenses",
+      "fact": "Payment for goods/services before use, including insurance.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-016",
+    "category": "cslbFinances",
+    "question": "What accounting term describes earned progress money withheld pending satisfactory completion and acceptance?",
+    "options": [
+      "Retention receivable",
+      "Customer deposits",
+      "Interest payable",
+      "Unissued capital stock"
+    ],
+    "explanation": "Retention is earned money held back from progress payments until the stated completion conditions are met. It is different from an advance received before earning the payment.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 31, PDF 54, Retention",
+      "fact": "Earned part of progress payments withheld pending satisfactory completion/final acceptance; no fixed percentage asserted.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-017",
+    "category": "cslbFinances",
+    "question": "Which long-term contract method reports profits and losses as portions of the work are accomplished?",
+    "options": [
+      "Percentage of completion",
+      "Completed contract method",
+      "Strict cash accounting",
+      "Straight-line depreciation"
+    ],
+    "explanation": "Percentage-of-completion accounting reports results based on work accomplished. Completed-contract accounting waits for the contract to be completed.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 28, PDF 51, Accrual methods",
+      "fact": "Percentage of completion reports profits/losses based on work accomplished.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-018",
+    "category": "cslbFinances",
+    "question": "When does the completed-contract method report a contract's gross income and related costs?",
+    "options": [
+      "In the completion year",
+      "At each progress billing",
+      "At the contract award",
+      "At each calendar year start"
+    ],
+    "explanation": "The CSLB reference book places the contract's income and associated costs in the year the contract is completed. Progress-based recognition belongs to a different method.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 28, PDF 51, Completed Contract",
+      "fact": "Gross income and related costs reported in completion year; no tax eligibility claim.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-019",
+    "category": "cslbFinances",
+    "question": "An investor funds a contractor in exchange for ownership and future profits. What funding type applies?",
+    "options": [
+      "Equity investment",
+      "Bank borrowing",
+      "Supplier credit",
+      "Progress billing"
+    ],
+    "explanation": "Equity funds come from investors who acquire an ownership interest and a share of future profits. Debt instead creates a repayment obligation.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 39, PDF 62, Sources of Financing",
+      "fact": "Equity investors acquire control/share of profits; debt repayment distinction.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-020",
+    "category": "cslbFinances",
+    "question": "Which arrangement normally requires principal repayment and periodic interest without transferring ownership?",
+    "options": [
+      "Debt financing",
+      "Share investment",
+      "Retained profit",
+      "Partner capital"
+    ],
+    "explanation": "Debt financing creates an obligation to repay borrowed funds with interest. Equity contributions generally exchange funds for an ownership interest.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 39, PDF 62, Sources of Financing",
+      "fact": "Debt requires principal repayment and interest; owner normally retains control.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-021",
+    "category": "cslbFinances",
+    "question": "Which bank facility addresses short-term payroll needs while an awarded construction contract awaits payment?",
+    "options": [
+      "Working-capital line of credit",
+      "Long-term equipment mortgage",
+      "Customer retention release",
+      "Additional common-stock issue"
+    ],
+    "explanation": "The CSLB book describes a bank line of credit as a source of short-term working capital, repayable when the contractor is paid. A long-term equipment loan serves a different financing need.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 40, PDF 63, Short-Term",
+      "fact": "Credit line supplies short-term working capital to complete awarded contract.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-022",
+    "category": "cslbFinances",
+    "question": "Under CSLB's lending discussion, which factor concerns workload, equipment availability and resources to absorb losses?",
+    "options": [
+      "Capacity",
+      "Character",
+      "Certainty",
+      "Collateral"
+    ],
+    "explanation": "The reference book groups these operating and financial resources under capacity. Character concerns experience and reputation, while certainty examines repayment risks.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 40, PDF 63, lender evaluation",
+      "fact": "Capacity includes workload, equipment and financial ability to withstand reasonable loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-023",
+    "category": "cslbFinances",
+    "question": "Which ratio compares financing supplied by creditors with the owners' stake in the business?",
+    "options": [
+      "Total liabilities / net worth",
+      "Net sales / total assets",
+      "Net income / net sales",
+      "Current assets / current debt"
+    ],
+    "explanation": "The CSLB reference book uses total liabilities divided by net worth to compare creditor financing with owner financing. Sales-to-assets and income-to-sales ratios measure other relationships.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 38, PDF 61, Financial Analysis",
+      "fact": "Total liabilities/net worth compares creditors and owners financing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-024",
+    "category": "cslbFinances",
+    "question": "For an ordinary California lump-sum construction contract, materials tax is generally based on what amount?",
+    "options": [
+      "Purchase cost of materials",
+      "Installed contract price",
+      "Appraised property value",
+      "Net project profit"
+    ],
+    "explanation": "CDTFA generally treats the contractor as the consumer of materials used in a lump-sum contract, with tax on the contractor's cost. The full installed project price is not that tax base.",
+    "source": {
+      "url": "https://www.cdtfa.ca.gov/industry/construction-contractors/industry-topics.htm",
+      "locator": "Materials and Lump-Sum sections",
+      "fact": "Consumer contractor pays tax on cost of materials under ordinary lump-sum contract.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-025",
+    "category": "cslbFinances",
+    "question": "How does California generally classify contractors who furnish and install fixtures for nongovernment customers?",
+    "options": [
+      "Retailers of the fixtures",
+      "Consumers of the fixtures",
+      "Wholesalers of the building",
+      "Agents of the supplier"
+    ],
+    "explanation": "CDTFA generally classifies contractors as retailers of fixtures they furnish and install. The consumer rule for construction materials does not automatically apply to fixtures.",
+    "source": {
+      "url": "https://www.cdtfa.ca.gov/industry/construction-contractors/industry-topics.htm",
+      "locator": "Fixtures section",
+      "fact": "Contractors are retailers of fixtures furnished/installed; ordinary nongovernment contracts.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-026",
+    "category": "cslbFinances",
+    "question": "A taxable tool bought out of state arrives without California sales tax. Which tax generally applies to its California use?",
+    "options": [
+      "California use tax",
+      "Property transfer tax",
+      "Unemployment tax",
+      "Franchise income tax"
+    ],
+    "explanation": "Use tax generally applies to taxable purchases from out-of-state vendors for California use when California sales tax was not paid. It complements sales tax rather than replacing income or employment taxes.",
+    "source": {
+      "url": "https://www.cdtfa.ca.gov/industry/construction-contractors/industry-topics.htm",
+      "locator": "Use Tax section",
+      "fact": "Taxable out-of-state purchases without California sales tax for California use owe use tax.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-027",
+    "category": "cslbFinances",
+    "question": "A contractor pays a separate shop to fabricate materials for its use. What enters the taxable cost?",
+    "options": [
+      "Materials plus outside fabrication",
+      "Materials excluding fabrication",
+      "Fabrication excluding materials",
+      "Full installed construction price"
+    ],
+    "explanation": "CDTFA includes third-party fabrication charges in the taxable cost of materials to the contractor. The rule differs from a consumer contractor doing its own fabrication.",
+    "source": {
+      "url": "https://www.cdtfa.ca.gov/industry/construction-contractors/industry-topics.htm",
+      "locator": "Materials, When Materials Are Fabricated by a Third Party",
+      "fact": "Outside fabrication charges are part of taxable material cost.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-028",
+    "category": "cslbFinances",
+    "question": "Where are California construction sales and use generally allocated for local and district tax purposes?",
+    "options": [
+      "Project location",
+      "Registered office",
+      "Customer's mailing address",
+      "Supplier's warehouse"
+    ],
+    "explanation": "CDTFA treats the jobsite as the location where fixture sales and material use occur. It may differ from the contractor's registered business address.",
+    "source": {
+      "url": "https://www.cdtfa.ca.gov/industry/construction-contractors/industry-topics.htm",
+      "locator": "Local and District Taxes",
+      "fact": "Generally allocate local/district tax to each job location.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

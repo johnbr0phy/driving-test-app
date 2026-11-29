@@ -1,0 +1,722 @@
+[
+  {
+    "questionId": "CSLBL-CON-001",
+    "category": "cslbContracts",
+    "question": "Which schedule is expressly included in California's required 'Note About Extra Work and Change Orders'?",
+    "options": [
+      "Progress payment schedule",
+      "Project completion schedule",
+      "Material delivery schedule",
+      "Building inspection schedule"
+    ],
+    "explanation": "CSLB requires the change order to identify the extra work, the price adjustment and the effect on the progress-payment schedule. An inspection schedule is not a substitute for the required payment terms.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/ContractingForSuccess.pdf",
+      "locator": "Extra Work and Change Orders, PDFpages11-14",
+      "fact": "Writtenchangeorder describes scope,cost,and effectonprogresspayments.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-002",
+    "category": "cslbContracts",
+    "question": "California home-improvement contracts must give a phone number for help locating and completing which document?",
+    "options": [
+      "Notice of cancellation",
+      "Conditional lien waiver",
+      "Change order form",
+      "Warranty claim form"
+    ],
+    "explanation": "The 2026 CSLB bulletin explains that home-improvement contracts must include a telephone number to help buyers locate and complete the notice of cancellation. That required assistance concerns cancellation, rather than lien waivers or warranty claims.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/IndustryBulletins/2026/New%20Laws.FINAL.pdf",
+      "locator": "AB1327 summary, PDFpage1",
+      "fact": "AB1327 telephone assistance is for locating and completing Notice of Cancellation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-003",
+    "category": "cslbContracts",
+    "question": "Which estimating document converts dimensions on project drawings into a list of required material amounts?",
+    "options": [
+      "Quantity takeoff",
+      "Progress billing schedule",
+      "Subcontractor payment release",
+      "Inspection correction list"
+    ],
+    "explanation": "CSLB describes a takeoff as the quantities and measurements obtained from plans. Those quantities are converted to costs when preparing the estimate.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Operations management, printed page 41, PDF page 64",
+      "fact": "Material quantities and measurements taken from plans are takeoffs used to estimate costs.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-004",
+    "category": "cslbContracts",
+    "question": "Materials cost $4,200 plus $336 tax and $180 freight. What cost belongs in the estimate?",
+    "options": [
+      "$4,716",
+      "$4,536",
+      "$4,380",
+      "$4,200"
+    ],
+    "explanation": "CSLB instructs estimators to include both sales tax and freight in material costs. Adding $4,200 + $336 + $180 gives $4,716; the lower totals omit one or both additions.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Bidding and estimation, printed page 41, PDF page 64",
+      "fact": "Material estimates include sales tax and freight. Original stipulated costs total 4200+336+180=4716; no actual tax rate asserted.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-005",
+    "category": "cslbContracts",
+    "question": "Payment funds arrive after a supplier's discount deadline. Which price should the contractor use in its estimate?",
+    "options": [
+      "Undiscounted supplier price",
+      "Discounted supplier price",
+      "Expected average of both prices",
+      "Discounted price plus finance cost"
+    ],
+    "explanation": "CSLB permits counting a cash discount only when sufficient resources will be available for payment within its deadline. Because these funds arrive afterward, the estimate must use the undiscounted price.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Bidding and estimation, printed page 41, PDF page 64",
+      "fact": "Cash discounts should not enter estimates unless sufficient financial resources will be available for payment during discount period.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-006",
+    "category": "cslbContracts",
+    "question": "Labor wages total $9,600; payroll taxes, benefits and insurance add 25%. What labor cost belongs in the estimate?",
+    "options": [
+      "$12,000",
+      "$9,600",
+      "$2,400",
+      "$7,200"
+    ],
+    "explanation": "CSLB requires labor estimates to include wages and associated payroll taxes, benefits and insurance. The additional cost is $9,600 x 25% = $2,400, making the total $12,000.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Bidding and estimation, printed page 41, PDF page 64",
+      "fact": "Labor cost includes wages plus payroll taxes, benefits, vacation and required insurance; original arithmetic example.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-007",
+    "category": "cslbContracts",
+    "question": "Estimated project costs total $84,000. What bid includes an additional profit equal to 15% of costs?",
+    "options": [
+      "$96,600",
+      "$98,824",
+      "$84,015",
+      "$71,400"
+    ],
+    "explanation": "CSLB explains that profit is added after costs are totaled. Here the added profit is $84,000 x 15% = $12,600, so the bid is $96,600; dividing by 85% would instead target a sales margin.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Bidding and estimation, printed pages 41-42, PDF pages 64-65",
+      "fact": "Profit is added after all costs are totaled; original calculation explicitly uses percentage of costs.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-008",
+    "category": "cslbContracts",
+    "question": "After a bid is accepted, which document becomes the baseline budget for controlling that project?",
+    "options": [
+      "Estimate supporting the bid",
+      "Schedule of progress payments",
+      "Latest forecast of total cost",
+      "Owner's schedule of values"
+    ],
+    "explanation": "CSLB identifies the estimate underlying the accepted bid as the project budget. A billing schedule allocates receipts, while a later forecast predicts costs rather than supplying the original control baseline.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Construction process, printed page 42, PDF page 65",
+      "fact": "Estimate supporting bid becomes project budget.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-009",
+    "category": "cslbContracts",
+    "question": "A completed phase cost $18,400 against its $16,000 budget. What cost variance should the manager record?",
+    "options": [
+      "$2,400 unfavorable",
+      "$2,400 favorable",
+      "$34,400 unfavorable",
+      "$16,000 favorable"
+    ],
+    "explanation": "The project estimate supplies the budget for cost control. Actual cost exceeds budget by $18,400 - $16,000 = $2,400, making the variance unfavorable.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Construction process and controlling costs, printed pages 42 and 45, PDF pages 65 and 68",
+      "fact": "Project estimate is budget used for cost control; original comparison uses completed phase to compare like scope.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-010",
+    "category": "cslbContracts",
+    "question": "Which basic scheduling tool graphically displays starting and finishing times for a project's individual activities?",
+    "options": [
+      "Bar chart",
+      "Quantity worksheet",
+      "Payment application",
+      "Organization chart"
+    ],
+    "explanation": "CSLB describes the bar chart as a graphical display of the start and finish times of project tasks. An organization chart describes reporting relationships instead of timing.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Construction process, printed page 42, PDF page 65",
+      "fact": "Bar chart graphically shows task start and finish times.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-011",
+    "category": "cslbContracts",
+    "question": "A task on the critical path slips two days without recovery. What happens to project completion?",
+    "options": [
+      "Delayed by two days",
+      "No change",
+      "Two days earlier",
+      "Delayed only if costs rise"
+    ],
+    "explanation": "CSLB explains that delay in a critical-path task delays the project. With no recovery and no available float on that path, the two-day slip moves completion by two days.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Construction process, printed page 42, PDF page 65",
+      "fact": "Delay in critical path tasks causes overall project delay.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-012",
+    "category": "cslbContracts",
+    "question": "What document records unfinished or deficient items identified during a construction project's final walk-through?",
+    "options": [
+      "Punch list",
+      "Bid abstract",
+      "Purchase requisition",
+      "Progress payment schedule"
+    ],
+    "explanation": "CSLB recommends a walk-through near completion to identify remaining items and correct deficiencies. A punch list records those outstanding tasks, rather than comparing bids or requesting materials.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Communication, printed page 47, PDF page 70",
+      "fact": "Frequent punch lists and near-end walkthrough identify items left to complete and deficiencies.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-013",
+    "category": "cslbContracts",
+    "question": "Which records establish whether a customer's requested alteration is outside the work originally agreed upon?",
+    "options": [
+      "Contract scope and specifications",
+      "Invoices and delivery slips",
+      "Timesheets and attendance records",
+      "License and insurance documents"
+    ],
+    "explanation": "CSLB explains that determining extra work depends on the scope of the original agreement. Cost records show spending, but do not by themselves establish what the contractor promised to build.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Extras, printed page 47, PDF page 70",
+      "fact": "Clear original written agreement defines whether requested work is added or changed.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-014",
+    "category": "cslbContracts",
+    "question": "What does California require for disclosing a financing charge in a home-improvement contract?",
+    "options": [
+      "Dollar amount outside contract price",
+      "Annual rate beside contract price",
+      "Dollar amount within contract price",
+      "Percentage of financed balance"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the finance charge in dollars and cents, separate from the contract amount. A percentage rate or an amount absorbed into the contract price does not supply the required separate dollar disclosure.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(d)(6), PDF page 400; 7159.5(a)(1)-(2), PDF page 410",
+      "fact": "Finance Charge heading is followed by dollars and cents; finance charge stated separately from contract amount.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-015",
+    "category": "cslbContracts",
+    "question": "What deadline applies to giving a California home-improvement buyer the fully signed, dated contract copy?",
+    "options": [
+      "Before any work starts",
+      "Before first progress billing",
+      "Before cancellation time expires",
+      "Within three business days of signing"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the signed, dated copy before work begins. It does not create a three-business-day delivery allowance after signing; receipt of the copy starts the applicable cancellation period.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(c)(3)(A), PDF page 398",
+      "fact": "Buyer must receive copy signed and dated by both parties before any work starts.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-016",
+    "category": "cslbContracts",
+    "question": "When must both parties sign a home-improvement change order relative to the work it covers?",
+    "options": [
+      "Before that work begins",
+      "With the next progress invoice",
+      "After the owner inspects that work",
+      "Before the final lien release"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the written change order to be signed before its work begins. Later billing or inspection does not satisfy that timing requirement.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(c)(5), PDF pages 398-399",
+      "fact": "Written change order must be signed by parties before commencement of covered work.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-017",
+    "category": "cslbContracts",
+    "question": "What additional project description is required in a California home-improvement contract for a swimming pool?",
+    "options": [
+      "Scaled plan with specifications",
+      "Equipment catalog with dimensions",
+      "Material list with written dimensions",
+      "Site photograph with pool boundaries"
+    ],
+    "explanation": "Business and Professions Code 7159 requires a plan and scale drawing showing pool dimensions, shape and construction and equipment specifications. A catalog, written list or marked photograph alone does not replace the scaled plan.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(d)(7), PDF page 400",
+      "fact": "Swimming pool project description includes plan and scale drawing with shape, size, dimensions and specifications.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-018",
+    "category": "cslbContracts",
+    "question": "A home-improvement progress-payment schedule states dollar amounts. What must each installment specifically correspond to?",
+    "options": [
+      "Work and materials for that phase",
+      "Percentage of total contract price",
+      "Purchasing and delivery dates",
+      "Owner's financing draw schedule"
+    ],
+    "explanation": "Business and Professions Code 7159 requires each scheduled payment to describe its phase, including the work, services and materials to be supplied. A date or percentage alone does not give the required description.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(d)(9), PDF page 400",
+      "fact": "Progress schedule must describe each phase and work/services/materials with payment amount.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-019",
+    "category": "cslbContracts",
+    "question": "Besides the contractor's postal address, what address must a home-improvement contract give for cancellation notices?",
+    "options": [
+      "Contractor's email address",
+      "Project lender's email address",
+      "Salesperson's residential address",
+      "Material supplier's billing address"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the contractor's email address on the first page for sending the Notice of Cancellation. An email address for the lender or a postal address for another participant does not meet that requirement.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(c)(3)(B)(ii), PDF page 398",
+      "fact": "First page must give contractor name, postal address and email address to which Notice of Cancellation may be sent.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-020",
+    "category": "cslbContracts",
+    "question": "A home-improvement sales presentation is principally in Spanish. What language must the cancellation-rights notice use?",
+    "options": [
+      "Spanish notice",
+      "English notice",
+      "Bilingual notice in every case",
+      "Language chosen by the contractor"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the notice to use the language principally used in the oral sales presentation. The language is not selected merely by the contractor's preference.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(e)(6)(C)(iv), PDF page 404",
+      "fact": "Cancellation-rights notice must use language principally used in oral sales presentation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-021",
+    "category": "cslbContracts",
+    "question": "A 70-year-old negotiates and signs an ordinary remodeling contract at home. Which cancellation-rights notice applies?",
+    "options": [
+      "Five-day notice",
+      "Three-day notice",
+      "Seven-day notice",
+      "Ten-day notice"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the five-business-day notice for a senior buyer in this ordinary covered transaction. Negotiating at home avoids the contractor-business-premises exception; the seven-day notice concerns qualifying disaster repairs.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(e)(6)(A)-(B), PDF pages 403-404; CSLB Warnings and Exceptions, Five-day right to cancel",
+      "fact": "Five-business-day right applies to senior buyer age 65+; contracts negotiated at contractor place of business are excepted. Original buyer is 70 and negotiates at home.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-022",
+    "category": "cslbContracts",
+    "question": "Which cancellation period applies to home repairs for damage from a disaster covered by a declared emergency?",
+    "options": [
+      "Seven business days",
+      "Five calendar days",
+      "Three business days",
+      "Ten calendar days"
+    ],
+    "explanation": "Business and Professions Code 7159 provides the seven-business-day cancellation notice for qualifying residential disaster repair or restoration. The ordinary three-day period does not govern that case.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(e)(7), PDF page 406",
+      "fact": "Qualifying declared-emergency disaster repairs carry seven business day cancellation notice.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-023",
+    "category": "cslbContracts",
+    "question": "After receiving a valid home-improvement cancellation notice, how soon must the contractor return the buyer's payments?",
+    "options": [
+      "Within 10 days",
+      "Within 20 days",
+      "Within 30 days",
+      "Within 45 days"
+    ],
+    "explanation": "The notice required by Business and Professions Code 7159 gives the contractor 10 days after receipt of cancellation to return what the buyer paid. The 20-day rule concerns collecting goods made available by the buyer.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(e)(6)(B)(i), PDF page 404",
+      "fact": "Contractor must return payments within 10 days of receipt of notice of cancellation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-024",
+    "category": "cslbContracts",
+    "question": "A home-improvement contract requires contractor-furnished joint control. Who may not hold a financial interest in it?",
+    "options": [
+      "Contractor furnishing it",
+      "Owner financing the work",
+      "Construction lender",
+      "Independent escrow company"
+    ],
+    "explanation": "Business and Professions Code 7159 bars the contractor furnishing joint control from holding a financial or other interest in that arrangement. The provision identifies that contractor, rather than prohibiting every party involved in financing or administering payments.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(c)(8), PDF page 399",
+      "fact": "Contractor furnishing joint control cannot have financial or other interest in it.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-025",
+    "category": "cslbContracts",
+    "question": "How must a salesperson's commission paid from a home-improvement contract price follow the customer's installments?",
+    "options": [
+      "Proportionately as payments arrive",
+      "Entirely with the first installment",
+      "Entirely before materials are ordered",
+      "Equally over the warranty period"
+    ],
+    "explanation": "Business and Professions Code 7159.5 requires commission payments from the contract price to be pro rata with payments made to the contractor. Front-loading the full commission does not follow that rule.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.5(a)(7), PDF page 411",
+      "fact": "Commission from contract price must be paid pro rata in proportion to payments to contractor.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-026",
+    "category": "cslbContracts",
+    "question": "For ordinary home-improvement progress payments, how does using a lender affect the advance-payment prohibition?",
+    "options": [
+      "Same advance-payment restriction",
+      "No limit after loan approval",
+      "No limit after loan recording",
+      "Advance chosen by the lender"
+    ],
+    "explanation": "Business and Professions Code 7159.5 extends the prohibition on excess advance payments to lenders and financiers. A lender's involvement alone is not an exemption from the work-performed or material-delivered rule.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.5(a)(5), PDF page 410",
+      "fact": "Advance payment restriction extends to any lender or financier; excludes special bond/joint-control exemption.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-027",
+    "category": "cslbContracts",
+    "question": "An ordinary home-improvement material installment is not a downpayment. What event permits collection for those materials?",
+    "options": [
+      "Delivery of those materials",
+      "Supplier quote approval",
+      "Material purchase order",
+      "Issue of the building permit"
+    ],
+    "explanation": "Business and Professions Code 7159 prohibits collecting progress payments for materials not yet delivered. Ordering them or obtaining a permit does not substitute for delivery; special statutory bond or joint-control exemptions differ.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(d)(9)(C) and 7159.5(a)(5), PDF pages 400 and 410",
+      "fact": "Except downpayment, normal progress collection cannot exceed materials delivered or work performed; specific exemptions exist.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-028",
+    "category": "cslbContracts",
+    "question": "Which arrangement can exempt a home-improvement contractor from normal downpayment and progress-payment limits?",
+    "options": [
+      "Project performance and payment bond",
+      "Standard contractor license bond",
+      "Commercial general liability policy",
+      "Customer-approved weekly billing plan"
+    ],
+    "explanation": "Business and Professions Code 7159.5 exempts qualifying performance and payment bonds, equivalent bonds or approved joint control covering full performance and payment. A standard license bond does not create that exemption.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.5(a)(8), PDF page 411",
+      "fact": "Furnishing qualifying performance/payment bond or equivalent or approved joint control exempts paragraphs 3,4,5 payment limits.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-029",
+    "category": "cslbContracts",
+    "question": "How many completed cancellation forms must accompany the ordinary home-improvement cancellation-rights notice given to the buyer?",
+    "options": [
+      "Two copies",
+      "One copy",
+      "Three copies",
+      "Four copies"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the completed Notice of Cancellation in duplicate. It must also be attached and easily detachable for the buyer's use.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(e)(6)(C)(vi), PDF page 405",
+      "fact": "Completed Notice of Cancellation must accompany rights notice in duplicate.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-030",
+    "category": "cslbContracts",
+    "question": "Under BPC 7159, which agency is expressly named for complaints about a missing cancellation notice?",
+    "options": [
+      "Contractors State License Board",
+      "Department of Consumer Affairs",
+      "Attorney General's Public Inquiry Unit",
+      "County consumer protection office"
+    ],
+    "explanation": "Business and Professions Code 7159 expressly names CSLB as the agency to which a buyer may complain when the required Notice of Cancellation is missing. Other consumer-protection offices are not the body named by this provision.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(a)(6), PDF page 397",
+      "fact": "Buyer may complain to CSLB if applicable Notice of Cancellation is missing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-031",
+    "category": "cslbContracts",
+    "question": "Who must initiate the contact for work to qualify under California's service-and-repair contract provisions?",
+    "options": [
+      "Prospective buyer",
+      "Salesperson",
+      "Material supplier",
+      "Neighborhood repair canvasser"
+    ],
+    "explanation": "Business and Professions Code 7159.10 requires the prospective buyer to initiate contact requesting the work. A contractor-generated solicitation does not satisfy that condition.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.10(a)(1)(B), PDF page 414",
+      "fact": "Prospective buyer must initiate contact for service and repair contract.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-032",
+    "category": "cslbContracts",
+    "question": "Which scope qualifies under California's special service-and-repair contract provisions?",
+    "options": [
+      "Work needed for the reported problem",
+      "Work on that equipment approved in writing",
+      "Work added through a signed change order",
+      "Work in the same trade below the price cap"
+    ],
+    "explanation": "Business and Professions Code 7159.10 limits these contracts to goods and services reasonably necessary for the problem that prompted the buyer's call. Written approval of unrelated additions or staying within a trade and price limit does not satisfy that scope condition.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.10(a)(1)(C), PDF page 414",
+      "fact": "No goods/services beyond those reasonably necessary for problem that prompted contact.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-033",
+    "category": "cslbContracts",
+    "question": "For service-and-repair work requiring building inspection, when does correcting the fault count as completion?",
+    "options": [
+      "After the department accepts it",
+      "When the technician leaves",
+      "When replacement parts function",
+      "After the warranty period ends"
+    ],
+    "explanation": "Business and Professions Code 7159.10 defines completion to include building-department acceptance and approval when applicable. Finishing the physical correction alone does not meet that definition.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.10(a)(2), PDF page 414",
+      "fact": "Completion includes fully corrected conditions and applicable building department acceptance and approval.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-034",
+    "category": "cslbContracts",
+    "question": "When may a contractor accept payment under a qualifying California service-and-repair contract for home repairs?",
+    "options": [
+      "After the work is completed",
+      "When parts are ordered",
+      "At the service visit's start",
+      "When the customer approves the estimate"
+    ],
+    "explanation": "Business and Professions Code 7159.10 requires that no payment be due or accepted until completion. The ordinary home-improvement downpayment concept does not apply to a qualifying service-and-repair contract.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.10(a)(1)(D), PDF page 414",
+      "fact": "No payment due or accepted until service and repair work completed.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-035",
+    "category": "cslbContracts",
+    "question": "A service-and-repair time-and-materials bill would exceed the estimate. What must the contractor obtain first?",
+    "options": [
+      "Buyer's written authorization",
+      "Buyer's oral authorization",
+      "Technician's written authorization",
+      "Written notice to the buyer"
+    ],
+    "explanation": "Business and Professions Code 7159.14 requires the buyer's written authorization before a time-and-materials amount exceeds the estimate. Oral approval or merely sending written notice does not meet that requirement.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.14(a)(4), PDF page 419",
+      "fact": "Actual time/materials service repair amount cannot exceed estimate without buyer written authorization.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-036",
+    "category": "cslbContracts",
+    "question": "What must a California service-and-repair contractor do with parts replaced during the service call?",
+    "options": [
+      "Offer them to the customer",
+      "Retain until license renewal",
+      "Discard after photographing",
+      "Return to the supplier"
+    ],
+    "explanation": "Business and Professions Code 7159.14 requires the contractor to offer replaced parts to the customer. The contract includes a checkbox for the customer to permit the contractor to take them.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.14(a)(10), PDF page 420; 7159.10(e)(9)-(10), PDF page 417",
+      "fact": "Service repair contractor must offer replaced parts to customer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-037",
+    "category": "cslbContracts",
+    "question": "A service-and-repair contractor charges for travel and inspection. How many separate service charges may it impose?",
+    "options": [
+      "One combined service charge",
+      "Two separate charges",
+      "Three if repairs follow",
+      "One charge per worker"
+    ],
+    "explanation": "Business and Professions Code 7159.14 allows only one service charge, including a trip charge or inspection fee. Separately naming those components does not authorize multiple service charges.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.14(a)(8), PDF page 419",
+      "fact": "Only one service charge allowed; service charge includes trip charge and inspection fee.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-038",
+    "category": "cslbContracts",
+    "question": "A service-and-repair advertisement discloses a service charge. When must its amount be disclosed to the customer?",
+    "options": [
+      "During the customer's initial call",
+      "When the technician arrives onsite",
+      "After diagnosis is completed",
+      "With the final repair invoice"
+    ],
+    "explanation": "Business and Professions Code 7159.14 requires disclosure of the service-charge amount when the customer initiates the call. Advertising that a charge exists does not postpone disclosure of its amount.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159.14(a)(9), PDF pages 419-420",
+      "fact": "Existence of service charge disclosed in advertisements; amount disclosed when customer initiates call.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-039",
+    "category": "cslbContracts",
+    "question": "A contract requires private arbitration. What allows both parties to use CSLB's arbitration program instead?",
+    "options": [
+      "Signed waiver by both parties",
+      "Signed waiver by the buyer",
+      "Oral consent from both parties",
+      "Complaint signed by both parties"
+    ],
+    "explanation": "CSLB explains that both parties must sign a waiver of the private-arbitration clause to remove that barrier to its program. Oral consent, a unilateral waiver or a joint complaint does not supply that signed mutual waiver; other program conditions still apply.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Arbitration, printed page 49, PDF page 72",
+      "fact": "Parties agreeing private arbitration cannot access CSLB arbitration unless both sign waiver of contractual clause.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-CON-040",
+    "category": "cslbContracts",
+    "question": "Which completion term does California require in a standard home-improvement contract?",
+    "options": [
+      "Approximate completion date",
+      "Guaranteed completion date",
+      "Construction duration in weeks",
+      "Projected final inspection date"
+    ],
+    "explanation": "Business and Professions Code 7159 requires the approximate completion date under that heading. A guaranteed deadline is not required, and a duration alone or a projected inspection date does not provide the specified completion entry.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC 7159(d)(11), PDF page 401",
+      "fact": "Contract must include approximate completion date under specified heading.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

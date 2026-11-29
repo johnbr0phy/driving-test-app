@@ -1,0 +1,506 @@
+[
+  {
+    "questionId": "CSLBL-SAF-001",
+    "category": "cslbSafety",
+    "question": "How often must California construction supervisors hold toolbox safety meetings with their crews at minimum?",
+    "options": [
+      "Every 10 working days",
+      "Every 10 calendar days",
+      "Every 20 working days",
+      "Every 30 calendar days"
+    ],
+    "explanation": "Cal/OSHA construction rule1509 requires toolbox or equivalent crew safety meetings at least every ten working days. Calendar-day and longer working-day schedules state a different interval.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1509.html",
+      "locator": "Title8section1509(e)",
+      "fact": "Toolboxmeetings atleastevery10workingdays.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-002",
+    "category": "cslbSafety",
+    "question": "Who must receive California's construction Code of Safe Practices when the employer chooses distribution over posting?",
+    "options": [
+      "Each supervisory employee",
+      "Every employee on site",
+      "Designated safety representative",
+      "Each subcontractor's owner"
+    ],
+    "explanation": "Title8section1509 allows distribution to each supervisory employee instead of posting at the job-site office. Those supervisors must keep the code readily available.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1509.html",
+      "locator": "Title8section1509(c)",
+      "fact": "Postedconspicuously eachjobsiteoffice orprovidedto eachsupervisoremployee readilyavailable.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-003",
+    "category": "cslbSafety",
+    "question": "Without exigent circumstances, what is the outside reporting deadline after learning of a serious workplace injury?",
+    "options": [
+      "Eight hours after knowledge",
+      "Twenty-four hours after knowledge",
+      "Five days after medical treatment",
+      "Next business day after knowledge"
+    ],
+    "explanation": "Cal/OSHA requires immediate reporting, meaning as soon as practically possible and no later than eight hours after the employer knows or should know. Eight hours is an outside limit, not permission to wait.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/342.html",
+      "locator": "Title 8 section 342(a)",
+      "fact": "Immediate report within eight hours of actual or constructive knowledge absent exigent circumstances.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-004",
+    "category": "cslbSafety",
+    "question": "Which hospital visit alone does not meet Cal/OSHA's inpatient-hospitalization definition of a serious injury?",
+    "options": [
+      "Admission solely for diagnostic tests",
+      "Admission for treatment of burns",
+      "Admission for surgical fracture repair",
+      "Admission for treatment of poisoning"
+    ],
+    "explanation": "Hospital admission solely for medical observation or diagnostic testing is excluded from the inpatient-hospitalization criterion. An amputation, lost eye or serious permanent disfigurement can independently make an injury reportable.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/330.html",
+      "locator": "Title 8 section 330(h)",
+      "fact": "Serious injury includes inpatient hospitalization except observation or diagnostic testing only.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-005",
+    "category": "cslbSafety",
+    "question": "When an employer uses the request-response IIPP access method, what is its outside response deadline?",
+    "options": [
+      "Five business days after receipt",
+      "Ten business days after receipt",
+      "Fifteen calendar days after receipt",
+      "Thirty calendar days after receipt"
+    ],
+    "explanation": "Under the request-response method, the employer must provide access in a reasonable time and no later than five business days after receiving the request. The regulation separately permits qualifying unobstructed electronic access.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3203.html",
+      "locator": "3203(a)(8)(B)(1)-(2)",
+      "fact": "Requested IIPP access no later than five business days; qualifying unobstructed electronic access alternative.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-006",
+    "category": "cslbSafety",
+    "question": "Which detail belongs in required IIPP training documentation along with employee names, dates and topics?",
+    "options": [
+      "Identity of training providers",
+      "Location of the training room",
+      "Duration of each training session",
+      "Employee assessment scores"
+    ],
+    "explanation": "The IIPP training-record rule lists employee identification, dates, types of training and training providers. Room location, session length and assessment scores do not replace any of those specified details.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3203.html",
+      "locator": "Title 8 section 3203(b)(2)",
+      "fact": "Training documentation includes employee identity, dates, types and training providers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-007",
+    "category": "cslbSafety",
+    "question": "Without replenishment, how much drinking water must twelve outdoor workers have for a four-hour shift?",
+    "options": [
+      "12 gallons for the crew",
+      "6 gallons for the crew",
+      "24 gallons for the crew",
+      "48 gallons for the crew"
+    ],
+    "explanation": "California requires enough water to provide one quart per worker per hour. Twelve workers times four hours equals 48 quarts, or 12 gallons; effective replenishment can permit a smaller initial supply.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(c)",
+      "fact": "Water supply must permit one quart per employee per hour; replenishment permitted.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-008",
+    "category": "cslbSafety",
+    "question": "At what outdoor temperature must required shade already be present under California's heat-illness rule?",
+    "options": [
+      "Above 80 degrees Fahrenheit",
+      "At 85 degrees Fahrenheit",
+      "Above 90 degrees Fahrenheit",
+      "At 95 degrees Fahrenheit"
+    ],
+    "explanation": "Shade must be present when the temperature exceeds 80 degrees Fahrenheit. At 80 degrees or below, employers must still provide timely shade on an employee's request.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(d)(1)-(2)",
+      "fact": "Shade present above 80 F; timely on request at 80 F or below.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-009",
+    "category": "cslbSafety",
+    "question": "For outdoor construction, when do California's additional high-heat procedures become required based on temperature?",
+    "options": [
+      "At 95 degrees Fahrenheit",
+      "At 80 degrees Fahrenheit",
+      "At 85 degrees Fahrenheit",
+      "At 100 degrees Fahrenheit"
+    ],
+    "explanation": "High-heat procedures apply to covered industries, including construction, when the temperature reaches or exceeds 95 degrees Fahrenheit. The threshold for having shade present is different.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(a)(2) and (e)",
+      "fact": "Construction high-heat procedures apply at 95 F or above.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-010",
+    "category": "cslbSafety",
+    "question": "How long must a newly assigned worker be closely observed while acclimatizing in a high-heat area?",
+    "options": [
+      "First 14 days of employment",
+      "First 7 days of employment",
+      "First 30 days of employment",
+      "First 3 scheduled work shifts"
+    ],
+    "explanation": "The heat rule requires close observation by a supervisor or designee during the first 14 days of employment for a worker newly assigned to a high-heat area. This is an acclimatization measure.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(g)(2)",
+      "fact": "New employee assigned high-heat area closely observed first 14 days of employment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-011",
+    "category": "cslbSafety",
+    "question": "In a trench four feet deep, what is the maximum lateral travel to safe egress?",
+    "options": [
+      "25 feet along the trench",
+      "15 feet along the trench",
+      "35 feet along the trench",
+      "50 feet along the trench"
+    ],
+    "explanation": "Trenches four feet or more in depth need a stairway, ladder, ramp or other safe exit arranged so workers travel no more than 25 feet laterally. The distance is travel along the trench, not its depth.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "Title 8 section 1541(c)(2)",
+      "fact": "Safe egress in trenches four feet or deeper within 25 feet lateral travel.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-012",
+    "category": "cslbSafety",
+    "question": "Without retaining devices, how far must hazardous spoil piles be kept from an excavation's edge?",
+    "options": [
+      "At least two feet",
+      "At least one foot",
+      "At least three feet",
+      "At least four feet"
+    ],
+    "explanation": "Excavated material that could fall or roll into the excavation must be kept at least two feet from the edge, restrained by suitable devices, or protected by a combination as needed.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "Title 8 section 1541(j)(2)",
+      "fact": "Hazardous material or equipment kept at least two feet from edge or retained.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-013",
+    "category": "cslbSafety",
+    "question": "Which designation must the person conducting required daily excavation safety inspections meet under Cal/OSHA?",
+    "options": [
+      "Competent person",
+      "Registered professional engineer",
+      "Licensed geotechnical consultant",
+      "Certified special inspector"
+    ],
+    "explanation": "California requires these inspections to be conducted by a competent person. They are required before work, as needed during the shift, and after a rainstorm or other hazard-increasing occurrence when employee exposure is anticipated.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "1541(k)(1)",
+      "fact": "Daily excavation inspections made by competent person; before work and after hazard-increasing occurrences.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-014",
+    "category": "cslbSafety",
+    "question": "Which excavation condition provides an express exception to the requirement for a cave-in protective system?",
+    "options": [
+      "Excavation entirely in stable rock",
+      "Excavation used for only one shift",
+      "Excavation with water pumped out",
+      "Excavation beside an existing footing"
+    ],
+    "explanation": "An excavation entirely in stable rock is an express exception. Another exception requires both a depth under five feet and a competent person's examination showing no potential cave-in.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541_1.html",
+      "locator": "Title 8 section 1541.1(a)(1)",
+      "fact": "Stable rock exception; under-five-foot exception requires competent examination no cave-in indication.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-015",
+    "category": "cslbSafety",
+    "question": "How long is a standard California Underground Service Alert excavation ticket valid before renewal is needed?",
+    "options": [
+      "28 calendar days",
+      "14 calendar days",
+      "30 calendar days",
+      "60 calendar days"
+    ],
+    "explanation": "The CSLB law book gives a standard USA ticket a 28-calendar-day validity period. An excavation continuing beyond that period requires renewal before expiration; special continual-excavation tickets have separate rules.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 62, PDF page 85, Steps Required for Compliance",
+      "fact": "Standard USA ticket valid28calendar days; renew before expiration if excavation continues.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-016",
+    "category": "cslbSafety",
+    "question": "Absent a prior-inquiry exception, what deadline applies after a California employer notes a required safety data sheet is missing?",
+    "options": [
+      "Seven working days",
+      "Fifteen calendar days",
+      "Twenty-five working days",
+      "Thirty calendar days"
+    ],
+    "explanation": "California requires a written inquiry to the responsible manufacturer or importer within seven working days of noting the missing information. The rule has specified exceptions for qualifying recent inquiries.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5194.html",
+      "locator": "Title 8 section 5194(g)(12)(A), missing safety data sheet inquiry",
+      "fact": "Written inquiry is required within seven working days after noting the missing SDS information, subject to specified prior-inquiry exceptions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-017",
+    "category": "cslbSafety",
+    "question": "When can a portable container filled from a labeled chemical container qualify for the labeling exception?",
+    "options": [
+      "Immediate use by the transferring worker",
+      "Same-day use by the entire crew",
+      "Overnight storage in a locked cabinet",
+      "Use by anyone after verbal instruction"
+    ],
+    "explanation": "The exception is for the immediate use of the employee who makes the transfer. Immediate use means that person controls and uses it within the same work shift.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5194.html",
+      "locator": "Title 8 section 5194(c), Immediate use; 5194(f)(8)",
+      "fact": "Portable-container exception limited to immediate use by worker making transfer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-018",
+    "category": "cslbSafety",
+    "question": "After learning significant new chemical-hazard information, how soon must an employer revise the relevant labels?",
+    "options": [
+      "Within six months",
+      "Within three months",
+      "Within thirty days",
+      "Within twelve months"
+    ],
+    "explanation": "Title 8 requires label revision within six months after becoming aware of significant new hazard information. Chemicals shipped after that period must carry the new information.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5194.html",
+      "locator": "5194(f)(11)",
+      "fact": "Significant new chemical-hazard information triggers label revision within six months.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-019",
+    "category": "cslbSafety",
+    "question": "When must an employee receive the medical evaluation needed for required respirator use at work?",
+    "options": [
+      "Before fit testing or required use",
+      "After passing the first fit test",
+      "Within thirty days of first use",
+      "After completing a trial work shift"
+    ],
+    "explanation": "The respiratory-protection rule requires medical evaluation before fit testing or required workplace use. A fit test checks the facepiece seal and does not replace medical evaluation.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5144.html",
+      "locator": "Title 8 section 5144(e)(1)",
+      "fact": "Medical evaluation precedes fit testing or required respirator use.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-020",
+    "category": "cslbSafety",
+    "question": "With no changes requiring earlier testing, how often must a required tight-fitting respirator be fit tested?",
+    "options": [
+      "At least once each year",
+      "Every second year",
+      "Every fifth year",
+      "At each shift change"
+    ],
+    "explanation": "Fit testing is required before initial use and at least annually. A different facepiece or a physical change affecting fit can require another test sooner.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5144.html",
+      "locator": "Title 8 section 5144(f)(2)-(3)",
+      "fact": "Tight-fitting respirator fit testing initial, changed facepiece, annually and relevant physical changes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-021",
+    "category": "cslbSafety",
+    "question": "A subcontractor will perform excavation beside the general contractor's work. Whose USA ticket must cover it?",
+    "options": [
+      "Subcontractor's own excavation ticket",
+      "General contractor's project ticket",
+      "Property owner's excavation permit",
+      "Shared ticket held by the surveyor"
+    ],
+    "explanation": "Every contractor or subcontractor performing excavation must have its own USA identification number for the excavation it performs. Another contractor's ticket does not replace that obligation.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 62, PDF page 85, Steps Required for Compliance",
+      "fact": "Every excavating contractor or subcontractor must have own USA ticket for excavation performed.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-022",
+    "category": "cslbSafety",
+    "question": "What filtration does Cal/OSHA specify for vacuuming where silica-dust cleanup could expose employees?",
+    "options": [
+      "HEPA-rated particulate filtration",
+      "MERV 13 ventilation filtration",
+      "Coarse-mesh prefiltration alone",
+      "Water-separator filtration alone"
+    ],
+    "explanation": "The silica housekeeping rule specifies HEPA-filtered vacuuming as a dust-minimizing method. Dry sweeping is restricted when it could contribute to exposure and feasible alternatives exist.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_3.html",
+      "locator": "1532.3(f)(1)",
+      "fact": "Housekeeping rule specifies HEPA-filtered vacuuming among exposure-minimizing methods.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-023",
+    "category": "cslbSafety",
+    "question": "With feasible alternatives available, when may compressed air clean surfaces that could release respirable silica?",
+    "options": [
+      "With local dust-capture ventilation",
+      "With P100 respirators for cleaners",
+      "With a restricted cleanup zone",
+      "With air pressure below 30 psi"
+    ],
+    "explanation": "When feasible alternatives exist, compressed air may be used only with ventilation that effectively captures the generated dust cloud. Respirators, access restriction or reduced pressure alone do not satisfy this silica housekeeping exception.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_3.html",
+      "locator": "Title 8 section 1532.3(f)(2)",
+      "fact": "Compressed air allowed with effective capture ventilation or no feasible alternative method.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-024",
+    "category": "cslbSafety",
+    "question": "Cal/OSHA's asbestos presumption for thermal-system insulation covers buildings constructed no later than which year?",
+    "options": [
+      "1980",
+      "1970",
+      "1985",
+      "1990"
+    ],
+    "explanation": "Thermal-system insulation and surfacing material in buildings constructed no later than 1980 are presumed asbestos-containing material. The presumption can be rebutted using the procedures specified in the asbestos rule.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1529.html",
+      "locator": "1529(b), PACM; 1529(k)(5)",
+      "fact": "Thermal-system insulation in pre1981 buildings is PACM unless presumption rebutted.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-025",
+    "category": "cslbSafety",
+    "question": "Excluding abrasive blasting, what is California's construction lead exposure limit as an eight-hour time-weighted average?",
+    "options": [
+      "10 micrograms per cubic meter",
+      "2 micrograms per cubic meter",
+      "25 micrograms per cubic meter",
+      "50 micrograms per cubic meter"
+    ],
+    "explanation": "California's construction lead PEL is 10 micrograms per cubic meter as an eight-hour average. The action level is 2; abrasive blasting has a separate transitional limit.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_1.html",
+      "locator": "Title 8 section 1532.1(b) and (c)(1)",
+      "fact": "General lead PEL 10 micrograms/m3 eight-hour TWA; abrasive blasting exception 25 until 2030.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-026",
+    "category": "cslbSafety",
+    "question": "What is California's construction lead action level, calculated as an eight-hour time-weighted average?",
+    "options": [
+      "2 micrograms per cubic meter",
+      "5 micrograms per cubic meter",
+      "10 micrograms per cubic meter",
+      "30 micrograms per cubic meter"
+    ],
+    "explanation": "California defines the lead action level as 2 micrograms per cubic meter averaged over eight hours, without credit for respirator use. The action level is distinct from the permissible exposure limit.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_1.html",
+      "locator": "Title 8 section 1532.1(b), Action level definition",
+      "fact": "The lead action level is 2 micrograms per cubic meter as an eight-hour TWA, without credit for respirator use.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-027",
+    "category": "cslbSafety",
+    "question": "What alternative does Cal/OSHA permit instead of GFCIs for temporary electrical supplies at building sites?",
+    "options": [
+      "Assured equipment grounding conductor program",
+      "Annual portable-tool replacement program",
+      "Monthly branch-circuit load-balancing program",
+      "Written extension-cord color-coding plan"
+    ],
+    "explanation": "California permits an assured equipment grounding conductor program, GFCIs, or both under this construction-site rule. The alternative program requires written procedures, inspections and specified electrical testing.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/2405_4.html",
+      "locator": "Title 8 section 2405.4(b)-(d)",
+      "fact": "GFCIs or assured equipment grounding conductor program or both permitted for construction sites.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-028",
+    "category": "cslbSafety",
+    "question": "Under California's excavation rules, an atmosphere below what oxygen concentration is considered oxygen-deficient?",
+    "options": [
+      "19.5 percent oxygen",
+      "18.0 percent oxygen",
+      "20.9 percent oxygen",
+      "23.5 percent oxygen"
+    ],
+    "explanation": "The excavation rule identifies oxygen deficiency as an atmosphere containing less than 19.5 percent oxygen. Where such a hazard could exist, excavations deeper than four feet require testing before entry.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "1541(g)(1)(A)-(B)",
+      "fact": "Atmosphere containing less than19.5percent oxygen is oxygen-deficient.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

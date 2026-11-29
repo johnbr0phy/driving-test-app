@@ -329,6 +329,7 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   schoolbus: { title: "CDL School Bus Endorsement Practice Test", description: "Study for the CDL school bus (S) endorsement with 200 questions on mirrors, loading students, evacuation, railroad crossings and bus operation." },
   sgpgi: { title: "Singapore PGI Practice Test", description: "Study personal motor, property, accident, travel and other personal insurance with original questions and explanations." },
   sgm8: { title: "CMFAS M8 Practice Test", description: "Prepare for Singapore's Collective Investment Schemes module with original questions on fund pricing, investment risk and financial markets." },
+  fllifeonly: { title: "Florida Life Agent Practice Test", description: "Study for the 2-14 life-only license with original questions on life policies, annuities, contract terms and Florida insurance law." },
   flhealth: { title: "Florida Health Agent Practice Test", description: "Study for the 2-40 health-only license with original questions on coverage, policy terms and Florida insurance law." },
   mtlptv: { title: "Malta LPTV Driver Practice Test", description: "Study light passenger transport vehicle operation, safety, current Malta law, routes and passenger service with original knowledge questions." },
   txlifeonly: { title: "Texas Life Agent Practice Test", description: "Prepare for the Texas Life Agent license with questions on life insurance, annuities, underwriting and state law." },

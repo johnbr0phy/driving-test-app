@@ -161,6 +161,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   schoolbus: "US",
   nyctlc: "US",
   flhealth: "US",
+  fllifeonly: "US",
   txlifeonly: "US",
   fdnyf03: "US",
   uklitu: "UK", uknmc: "UK", ukseru: "UK", ukcabseru: "UK", ukdrone: "UK", uksqe1: "UK", aatl2: "UK", cemap: "UK", ukcemap2: "UK",
@@ -207,7 +208,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 export const NON_DRIVING_TESTS = new Set([
   "fdnyf03",
   "nccptcpt",
-  "flhealth", "txlifeonly",
+  "fllifeonly", "flhealth", "txlifeonly",
   "ccht",
   "txpersonal",
   "faaama",

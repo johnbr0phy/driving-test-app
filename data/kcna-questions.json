@@ -788,7 +788,7 @@
     "state": "ALL",
     "questionId": "KCNA-FUN-057",
     "category": "kcnaFundamentals",
-    "question": "Which pull policy skips fetching an image when it is already present locally?",
+    "question": "Which policy fetches a missing image but skips registry contact when that image is already local?",
     "optionA": "IfNotPresent",
     "optionB": "Always",
     "optionC": "Never",
@@ -858,14 +858,14 @@
     "state": "ALL",
     "questionId": "KCNA-FUN-062",
     "category": "kcnaFundamentals",
-    "question": "Which OCI image component describes its filesystem layers and their content identities?",
+    "question": "Which OCI image component directly references both its configuration object and filesystem layer blobs?",
     "optionA": "Image configuration",
     "optionB": "Image manifest",
     "optionC": "Image index",
     "optionD": "Filesystem layer archive",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The image manifest records metadata and content-addressable references to the image components. Together with configuration and filesystem layers, it forms the image."
+    "explanation": "The image manifest contains descriptors referencing the configuration object and layer blobs. Image configuration records runtime settings and uncompressed layer identities, but does not reference itself as a separate configuration object."
   },
   {
     "type": "KCNA",

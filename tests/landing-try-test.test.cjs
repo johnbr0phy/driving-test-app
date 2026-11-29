@@ -26,6 +26,8 @@ test("old assignments and preview links cannot restore B or send experiment outc
     "lib/analytics.ts",
     "app/dmv/dashboard/page.tsx",
     "hooks/usePurchaseReturn.ts",
+    "next.config.ts",
+    "components/HomeHero.tsx",
   ]) {
     assert.doesNotMatch(read(path), /landingTryTest|LandingTryTestCard|noteLandingTry|data-ltq|tryq|try-play|LANDING_TRY_/, path);
   }

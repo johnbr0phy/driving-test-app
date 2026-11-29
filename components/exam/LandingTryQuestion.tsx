@@ -46,7 +46,14 @@ const COPY: Partial<Record<Language, { label: string; hint: string; right: strin
   el: { label: "Δοκίμασε μία ερώτηση", hint: "Διάλεξε μια απάντηση", right: "Σωστά!", wrong: "Όχι ακριβώς.", next: "Συνέχισε", saved: "Μετράει στο πρώτο σου σετ εξάσκησης.", more: "Κύλησε για όλο το κείμενο" },
 };
 
-export function LandingTryQuestion({ q, rich, lang, onAnswer }: { q: TryQuestion; rich?: TryRichNodes; lang?: Language; onAnswer?: () => void }) {
+export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer }: {
+  q: TryQuestion;
+  rich?: TryRichNodes;
+  lang?: Language;
+  /** "Keep going" switches the visitor to `lang` (a landing in its URL's language). */
+  switchLanguage?: boolean;
+  onAnswer?: () => void;
+}) {
   const { user, loading } = useAuth();
   const { setLanguage } = useTranslation();
   const isGuest = useStore((s) => s.isGuest);
@@ -218,7 +225,7 @@ export function LandingTryQuestion({ q, rich, lang, onAnswer }: { q: TryQuestion
             <Link
               href={q.practiceHref}
               // Switching language refreshes the page, so it waits for this tap.
-              onClick={() => lang && setLanguage(lang)}
+              onClick={() => lang && switchLanguage && setLanguage(lang)}
               className="inline-flex items-center rounded-full bg-gray-900 dark:bg-white px-6 py-3 text-base font-medium text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200"
             >
               {copy.next}

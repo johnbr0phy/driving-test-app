@@ -33,7 +33,7 @@ export function isDmvPath(pathname: string | null | undefined): boolean {
 }
 
 /** The DMV landing and state pages (not its app routes, which follow the person's language). */
-function isDmvLandingPath(pathname: string): boolean {
+export function isDmvLandingPath(pathname: string): boolean {
   return DMV_PAGES.has(pathname) || DMV_SUFFIXES.some((s) => pathname.endsWith(s));
 }
 

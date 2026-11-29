@@ -178,10 +178,16 @@ function testHit(test: TestCatalogEntry): SearchHit {
 /** Match state-specific titles too, including short searches such as "texas life". */
 function variantTitleHits(terms: string[]): SearchHit[] {
   return EXAM_VARIANTS.flatMap((v) => {
-    if (!v.jurisdiction || !nameRun(terms, words(v.jurisdiction.name.toLowerCase()))) return [];
+    if (!v.jurisdiction) return [];
+    // The whole state name, or its code beside another word ("tx life"): a
+    // half-typed name ("nor", "mic", "new") is a guess, not a state.
+    const run = nameRun(terms, words(v.jurisdiction.name.toLowerCase()));
+    const code = v.jurisdiction.code.toLowerCase();
+    const byCode = terms.length > 1 && terms.includes(code);
+    if (!(run && run[2]) && !byCode) return [];
     const title = v.name.toLowerCase();
     const titleWords = words(title);
-    if (!terms.every((t) => termIn(t, title, titleWords))) return [];
+    if (!terms.every((t) => (byCode && t === code) || termIn(t, title, titleWords))) return [];
     const test = TEST_CATALOG.find((t) => t.id === v.variantOf);
     return test ? [{ key: v.id, test, title: v.name, subtitle: test.org, href: `${v.slug}/dashboard`, region: regionOfTest(test.id) }] : [];
   });
@@ -195,21 +201,22 @@ const DRIVING_WORD = /^(dmv|dps|mvd|bmv|rmv|permit|driving|driver|drivers|licens
 const STATE_ALIASES: Record<string, string> = { nyc: "ny", nys: "ny", socal: "ca", norcal: "ca" };
 
 /**
- * Where a state's name sits in the query, as [first term, terms used], or null.
- * Words match in order; the last one may be half typed when it ends the query
- * ("new y", "north car", "calif"), so search-as-you-type finds the state early.
+ * Where a state's name sits in the query, as [first term, terms used, whole
+ * name typed], or null. Words match in order; the last one may be half typed
+ * when it ends the query ("new y", "north car", "calif"), so search-as-you-type
+ * finds the state early. Such a match has `false` as its third value.
  */
-function nameRun(terms: string[], nameWords: string[]): [number, number] | null {
+function nameRun(terms: string[], nameWords: string[]): [number, number, boolean] | null {
   for (let i = 0; i < terms.length; i++) {
     let k = 0;
     while (k < nameWords.length && i + k < terms.length && terms[i + k] === nameWords[k]) k++;
-    if (k === nameWords.length) return [i, k];
+    if (k === nameWords.length) return [i, k, true];
     // The query ends after whole words of the name ("new", "north"): the rest is still to come.
-    if (k > 0 && i + k === terms.length && terms.slice(i, i + k).join(" ").length >= 3) return [i, k];
+    if (k > 0 && i + k === terms.length && terms.slice(i, i + k).join(" ").length >= 3) return [i, k, false];
     const last = i + k === terms.length - 1;
     if (last && k < nameWords.length && nameWords[k].startsWith(terms[i + k])) {
       const typed = terms.slice(i, i + k + 1).join(" ");
-      if (typed.length >= 3) return [i, k + 1];
+      if (typed.length >= 3) return [i, k + 1, false];
     }
   }
   return null;
@@ -219,6 +226,8 @@ interface StateHit {
   hit: SearchHit;
   /** Found only by a bare code ("ny", "az") with no driving word, so a test literally named that ranks first. */
   bareCode: boolean;
+  /** Found only by a half-typed name ("mic", "nor"): outside the US it ranks after the tests that match. */
+  typed?: boolean;
 }
 
 function stateHits(rawTerms: string[]): StateHit[] {
@@ -244,13 +253,14 @@ function stateHits(rawTerms: string[]): StateHit[] {
           region: "US",
         },
         bareCode: !run && !drivingWord,
+        typed: !!run && !run[2] && !byCode,
       });
     }
   }
   // A bare state name ("washington", "texas practice test"): that state's own
   // versions of the state-sold tests come right after its DMV test.
   const named = hits.filter((h) => !h.bareCode);
-  if (named.length === 1 && !drivingWord) {
+  if (named.length === 1 && !named[0].typed && !drivingWord) {
     const code = named[0].hit.key.slice("dmv:".length);
     const versions: StateHit[] = EXAM_VARIANTS.filter((v) => v.jurisdiction?.code === code).flatMap((v) => {
       const test = TEST_CATALOG.find((t) => t.id === v.variantOf);
@@ -410,7 +420,11 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
     const lead = stateMatches.some((m) => m.bareCode) ? rank(named).filter(drop) : [];
     const leadKeys = new Set(lead.map((h) => h.key));
     const tests = rank(exact).filter((h) => drop(h) && !leadKeys.has(h.key));
-    return { hits: [...lead, ...stateMatches.map((m) => m.hit), ...tests].slice(0, MAX_HITS), fuzzy: false };
+    // Outside the US a half-typed state name ("nor", "new") is more likely the
+    // start of a local test's name: those tests go first.
+    const later = region === "US" ? [] : stateMatches.filter((m) => m.typed).map((m) => m.hit);
+    const states = stateMatches.filter((m) => !later.includes(m.hit)).map((m) => m.hit);
+    return { hits: [...lead, ...states, ...tests, ...later].slice(0, MAX_HITS), fuzzy: false };
   }
 
   // "california dmc": a slip in a driving word next to a state.

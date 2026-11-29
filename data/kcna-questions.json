@@ -88,14 +88,14 @@
     "state": "ALL",
     "questionId": "KCNA-FUN-007",
     "category": "kcnaFundamentals",
-    "question": "Which application setting is appropriate for a ConfigMap without additional confidentiality protection?",
-    "optionA": "Database secret",
-    "optionB": "Private TLS key",
-    "optionC": "Display language",
-    "optionD": "Registry token",
+    "question": "Which Kubernetes object is designed for nonconfidential application settings such as display-language preferences?",
+    "optionA": "Secret",
+    "optionB": "Service",
+    "optionC": "ConfigMap",
+    "optionD": "ResourceQuota",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "ConfigMaps store non-confidential configuration separately from application code. Passwords, private keys and access tokens need an appropriate secret-management mechanism."
+    "explanation": "A ConfigMap holds nonconfidential configuration separately from the container image. Secrets are intended for confidential values, Services provide network access, and ResourceQuotas limit resource consumption."
   },
   {
     "type": "KCNA",
@@ -144,14 +144,14 @@
     "state": "ALL",
     "questionId": "KCNA-ORC-003",
     "category": "kcnaOrchestration",
-    "question": "What does a failed readiness probe cause for a Pod behind a matching Service?",
+    "question": "With default Service settings, what follows a Pod becoming unready after readiness-probe failures?",
     "optionA": "Restart of its container",
     "optionB": "Deletion of its Pod object",
     "optionC": "Removal from ready endpoints",
     "optionD": "Reassignment to a new node",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Readiness determines whether the Pod should receive regular Service traffic. A readiness failure does not itself restart the container, delete the Pod or move it to another node."
+    "explanation": "Readiness controls whether a Pod receives regular Service traffic. Becoming unready removes it from ready endpoints; readiness failure alone does not restart, delete or reschedule it."
   },
   {
     "type": "KCNA",
@@ -172,14 +172,14 @@
     "state": "ALL",
     "questionId": "KCNA-ORC-005",
     "category": "kcnaOrchestration",
-    "question": "Which cluster component must implement traffic rules for Pod isolation to work?",
+    "question": "A cluster accepts NetworkPolicy objects but traffic remains unrestricted. Which implementation should be checked?",
     "optionA": "Cluster network plugin",
-    "optionB": "Cluster DNS addon",
-    "optionC": "Cluster image registry",
-    "optionD": "Cluster storage driver",
+    "optionB": "Service routing proxy",
+    "optionC": "Cluster DNS server",
+    "optionD": "HTTP Ingress controller",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "NetworkPolicy requires a supporting network plugin. Creating policy objects alone does not ensure that the network implements their restrictions."
+    "explanation": "NetworkPolicy enforcement depends on a supporting network plugin. DNS resolution, Service routing and HTTP ingress handling are separate networking functions."
   },
   {
     "type": "KCNA",
@@ -214,14 +214,14 @@
     "state": "ALL",
     "questionId": "KCNA-DEL-002",
     "category": "kcnaDelivery",
-    "question": "What should a GitOps agent do after observing drift from the declared desired state?",
-    "optionA": "Adopt observed state as desired",
-    "optionB": "Suspend observation until the next release",
-    "optionC": "Replace repository history with runtime data",
-    "optionD": "Attempt to apply the declared state",
+    "question": "Which OpenGitOps principle describes agents repeatedly bringing runtime resources into agreement with stored declarations?",
+    "optionA": "Versioned and immutable",
+    "optionB": "Pulled automatically",
+    "optionC": "Declarative",
+    "optionD": "Continuously reconciled",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Continuous reconciliation observes the actual system and attempts to apply the desired state. Drift does not automatically authorize changing the desired-state source or its history."
+    "explanation": "Continuous reconciliation observes the system and attempts to apply its desired state. Declarative state, versioned storage and automatic pulling are related but separate GitOps principles."
   },
   {
     "type": "KCNA",
@@ -242,14 +242,14 @@
     "state": "ALL",
     "questionId": "KCNA-ARC-001",
     "category": "kcnaArchitecture",
-    "question": "Which measurement should use a Prometheus gauge rather than a counter?",
-    "optionA": "Requests completed since start",
-    "optionB": "Memory currently in use",
-    "optionC": "Bytes transmitted since start",
-    "optionD": "Jobs completed since start",
+    "question": "Which Prometheus instrumentation type directly records current queue depth as one value?",
+    "optionA": "Counter",
+    "optionB": "Gauge",
+    "optionC": "Histogram",
+    "optionD": "Summary",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A gauge can increase or decrease, making it suitable for current memory use. Cumulative completed work or transmitted bytes normally fits a counter, which rises until reset."
+    "explanation": "A gauge records a current numerical value that may rise or fall. A counter accumulates events, while histograms and summaries describe distributions of observations."
   },
   {
     "type": "KCNA",
@@ -257,26 +257,26 @@
     "questionId": "KCNA-ARC-002",
     "category": "kcnaArchitecture",
     "question": "Which telemetry signal shows the causal journey of one request through several services?",
-    "optionA": "CPU metrics",
-    "optionB": "Pod inventory",
+    "optionA": "Application logs",
+    "optionB": "CPU metrics",
     "optionC": "Distributed trace",
-    "optionD": "Configuration snapshot",
+    "optionD": "Stack profiles",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A trace links spans representing work performed along a request path. Aggregate resource measurements and configuration inventories do not by themselves show that request's journey."
+    "explanation": "A distributed trace links spans representing work performed along a request path. Logs capture events, metrics describe measurements, and profiles sample execution behavior; they do not inherently provide the linked request journey."
   },
   {
     "type": "KCNA",
     "state": "ALL",
     "questionId": "KCNA-ARC-003",
     "category": "kcnaArchitecture",
-    "question": "Which scaling change is possible when an application uses separate, loosely coupled services?",
-    "optionA": "Expand the whole application as one unit",
-    "optionB": "Replicate a shared executable for both",
-    "optionC": "Increase resources for one combined process",
-    "optionD": "Add checkout instances independently",
+    "question": "Which burden commonly grows when a monolith is divided into separately managed microservices?",
+    "optionA": "Shared-memory dependence",
+    "optionB": "Whole-application releases",
+    "optionC": "Cross-feature code coupling",
+    "optionD": "Operational coordination",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Independent services can be deployed and scaled separately. A rise in checkout demand need not require the same increase in search capacity, although managing more services adds operational overhead."
+    "explanation": "Separating services makes independent development and scaling possible but increases the number of deployed components to operate and observe. The additional management overhead is a tradeoff, not proof that microservices always improve a system."
   }
 ]

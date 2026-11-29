@@ -1,0 +1,514 @@
+[
+  {
+    "questionId": "NYCTLC-OPS-001",
+    "category": "nycOperations",
+    "question": "A passenger gives no routing preference. Which route must the TLC driver normally choose?",
+    "options": [
+      "Shortest reasonable route",
+      "Fastest reasonable route",
+      "Least expensive lawful route",
+      "Least congested lawful route"
+    ],
+    "explanation": "TLC Chapter 80 specifies the shortest reasonable route when the passenger has not requested another route. The rule does not simply require the fastest or cheapest route.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-16(a)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-002",
+    "category": "nycOperations",
+    "question": "A taxi receipt includes a card account number. How many trailing digits must it show?",
+    "options": [
+      "Four digits",
+      "Three digits",
+      "Five digits",
+      "Six digits"
+    ],
+    "explanation": "TLC Chapter 80 requires the last four digits of the card account number on the receipt when applicable. The receipt also identifies the fare, trip and driver.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-16(d)(3)(x)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-003",
+    "category": "nycOperations",
+    "question": "Whose consent normally permits locking rear doors while a TLC vehicle is operating for hire?",
+    "options": [
+      "Passenger in the vehicle",
+      "Affiliated base dispatcher",
+      "Owner of the leased vehicle",
+      "Driver assigned to the shift"
+    ],
+    "explanation": "TLC Chapter 80 permits rear-door locking with a passenger's consent or request, or another reason specified in the rules. The driver's preference alone is not permission.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-15(c)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-004",
+    "category": "nycOperations",
+    "question": "For an E-Payment taxi trip, which classification permits fare calculation without the taximeter?",
+    "options": [
+      "Flex Fare trip",
+      "Airport flat-fare trip",
+      "Account-billed trip",
+      "Accessible taxi trip"
+    ],
+    "explanation": "Chapter 80 requires taximeter fare calculation for E-Payment taxi trips unless the trip is a Flex Fare trip. Paying electronically does not itself remove the taximeter requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(j)(3)-(4)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-005",
+    "category": "nycOperations",
+    "question": "When must a TLC driver forward passenger toll payments to the E-ZPass tag holder?",
+    "options": [
+      "End of the shift or lease period",
+      "After each trip involving a toll",
+      "Before the next passenger pickup",
+      "Within seven days of collection"
+    ],
+    "explanation": "TLC Chapter 80 sets the end of the shift or lease period for remitting collected tolls to the tag holder. It does not allow a routine monthly remittance instead.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-15(d)(4)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-006",
+    "category": "nycOperations",
+    "question": "What child-age cutoff allows an extra rear-seat lap passenger in a taxi at its passenger limit?",
+    "options": [
+      "Under seven years",
+      "Under five years",
+      "Under six years",
+      "Under eight years"
+    ],
+    "explanation": "Chapter 80's taxi and street-hail-livery passenger-limit exception concerns an additional child under seven held on an adult passenger's lap in the rear. This is the specific TLC capacity exception.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-15(e)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-007",
+    "category": "nycOperations",
+    "question": "Which service may an FHV driver promote without separate written TLC marketing approval?",
+    "options": [
+      "Services of the affiliated base",
+      "Services of a nearby hotel",
+      "Services of a preferred restaurant",
+      "Services of a local repair garage"
+    ],
+    "explanation": "TLC Chapter 80 makes an exception for an FHV or SHL driver promoting the vehicle's affiliated base. Other passenger marketing requires prior written Commission approval.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-15(g)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-008",
+    "category": "nycOperations",
+    "question": "Where must a livery driver wait when stopped at their affiliated base?",
+    "options": [
+      "Base-provided off-street parking",
+      "Nearest vacant taxi-stand position",
+      "Curb directly outside the base",
+      "Nearest passenger-loading zone"
+    ],
+    "explanation": "TLC Chapter 80 directs livery drivers to use the off-street facilities provided by the base owner. Applicable parking rules continue to apply.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-15(j)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-009",
+    "category": "nycOperations",
+    "question": "At the end of a yellow-taxi trip, when must a receipt be offered?",
+    "options": [
+      "Whether or not the passenger asks",
+      "When the passenger pays by card",
+      "When the passenger requests one",
+      "When the trip crosses a city boundary"
+    ],
+    "explanation": "TLC Chapter 80 requires a receipt offer at the end of a taxicab trip. The duty is not restricted to card payments or advance requests.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-16(d)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-010",
+    "category": "nycOperations",
+    "question": "Who has the right to select what plays on driver-controlled audio during a TLC trip?",
+    "options": [
+      "Passenger taking the trip",
+      "Driver operating the vehicle",
+      "Dispatcher assigning the trip",
+      "Owner supplying the vehicle"
+    ],
+    "explanation": "TLC Chapter 80 gives the passenger the right to select the audio. The driver must also adjust or switch the equipment on or off as requested.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-16(e)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-011",
+    "category": "nycOperations",
+    "question": "Which system must an E-Hail app integrate with for taxi credit-card payments under Chapter 80?",
+    "options": [
+      "Vehicle's technology system",
+      "Vehicle's taximeter",
+      "Affiliated base's billing system",
+      "Passenger's banking system"
+    ],
+    "explanation": "Chapter 80 prohibits accepting credit-card payment through an E-Hail application that does not integrate with the Technology System. The rule requires this vehicle-system integration, not merely a separate payment or billing connection.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(j)(5)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-012",
+    "category": "nycOperations",
+    "question": "Network failure prevents a taxi's card payment after a trip. Which alternative must be offered?",
+    "options": [
+      "Cash payment",
+      "Personal check",
+      "Invoice to the base",
+      "Bank transfer to the driver"
+    ],
+    "explanation": "If lack of network coverage prevents card processing, the driver must offer cash payment or transport to a place with coverage. A private transfer or base invoice is not the specified alternative.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(e)(1)(v)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-013",
+    "category": "nycOperations",
+    "question": "When must a taxi driver disclose that its card-payment system is not working?",
+    "options": [
+      "Before engaging the taximeter",
+      "Before the passenger states a destination",
+      "Before opening the passenger door",
+      "Before entering an airport taxi queue"
+    ],
+    "explanation": "TLC Chapter 80 requires the warning before the meter is engaged. Telling the passenger only at the destination does not satisfy that condition.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(e)(1)(iii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-014",
+    "category": "nycOperations",
+    "question": "Before a taxi trip to Albany begins, how must the trip charge be established?",
+    "options": [
+      "Negotiated flat amount",
+      "Twice the final meter reading",
+      "Standard city meter rate alone",
+      "Airport flat rate plus distance"
+    ],
+    "explanation": "TLC Chapter 80 requires a negotiated flat charge for an out-of-city destination other than Nassau, Westchester or Newark Airport. A promise to pay double the meter is not a flat amount.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(f)(1)(i)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-015",
+    "category": "nycOperations",
+    "question": "Where must a metered-taxi driver announce the fare change on a Queens-to-Nassau trip?",
+    "options": [
+      "New York City boundary",
+      "Exit from the last expressway",
+      "First highway toll plaza",
+      "Boundary of the pickup neighborhood"
+    ],
+    "explanation": "TLC Chapter 80 requires telling the passenger when the vehicle crosses the city limits so the passenger can check the meter reading. A borough or expressway boundary is different.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(f)(2)(iii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-016",
+    "category": "nycOperations",
+    "question": "For a metered taxi trip to Westchester, how is the outside-city portion charged?",
+    "options": [
+      "Twice its metered amount",
+      "Same as its metered amount",
+      "Half its metered amount",
+      "Three times its metered amount"
+    ],
+    "explanation": "TLC Chapter 80 applies the ordinary meter amount within the city and twice the meter amount for the portion outside the city. It does not double the entire journey.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(f)(2)(ii)(A)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-017",
+    "category": "nycOperations",
+    "question": "A yellow-taxi driver cannot return found luggage to its owner. Where must it go?",
+    "options": [
+      "Police precinct as NYPD directs",
+      "Nearest airport information desk",
+      "Garage holding the taxi lease",
+      "Commission licensing office"
+    ],
+    "explanation": "TLC Chapter 80 requires taxicab property that cannot be returned to go without delay to a police precinct as NYPD directs. The base alternative applies to FHV and SHL property.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-18(b)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-018",
+    "category": "nycOperations",
+    "question": "A yellow-taxi passenger refuses the metered fare. Which meter position begins the prescribed dispute procedure?",
+    "options": [
+      "Off or Vacant position",
+      "Hired with waiting time running",
+      "JFK flat-fare position",
+      "Out-of-city rate position"
+    ],
+    "explanation": "TLC Chapter 80 first requires the meter to be off or Vacant and the fare recorded. The prescribed procedure then directs the driver to the nearest police precinct for instructions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(b)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-019",
+    "category": "nycOperations",
+    "question": "Which body must receive details and the holding location of property not returned to its passenger?",
+    "options": [
+      "Taxi and Limousine Commission",
+      "NYPD Property Clerk Division",
+      "Taxi fleet's lost-property desk",
+      "Affiliated dispatch base"
+    ],
+    "explanation": "Chapter 80 requires prompt notice to the Commission of found-property details and where the property is held. This notification duty is separate from physically delivering the property.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-18(d)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-020",
+    "category": "nycOperations",
+    "question": "Besides an NYPD-directed precinct, where may an FHV driver deliver property they cannot return?",
+    "options": [
+      "Vehicle's affiliated base",
+      "Nearest taxi fleet garage",
+      "Commission licensing office",
+      "Municipal lost-property center"
+    ],
+    "explanation": "For FHVs and street hail liveries, Chapter 80 permits delivery to the vehicle's base or an NYPD-directed police precinct if return to the passenger is not possible. The yellow-taxicab rule differs.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-18(b)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-021",
+    "category": "nycOperations",
+    "question": "Who may initiate adding another passenger to an ongoing ordinary yellow-taxi trip?",
+    "options": [
+      "Passenger already taking the trip",
+      "Taxi driver carrying the passenger",
+      "Taxi-stand dispatcher nearby",
+      "Prospective rider on the sidewalk"
+    ],
+    "explanation": "TLC Chapter 80 allows additional passengers during a taxicab trip at the current passenger's request. The driver must not suggest adding someone.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(a)(2)-(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-022",
+    "category": "nycOperations",
+    "question": "Within what distance of an authorized taxi stand must a taxi driver avoid cruising for passengers?",
+    "options": [
+      "One hundred feet",
+      "Fifty feet",
+      "Two hundred feet",
+      "Twenty-five feet"
+    ],
+    "explanation": "TLC Chapter 80 prohibits cruising to solicit passengers within 100 feet of an authorized taxi stand. Joining the stand under its rules is different.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(a)(4)(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-023",
+    "category": "nycOperations",
+    "question": "For TLC's recorded return-home exception, which restriction defines where the passenger's destination may be?",
+    "options": [
+      "Directly on the route home",
+      "Anywhere within the home borough",
+      "Within one mile of the home route",
+      "Within one mile of the home address"
+    ],
+    "explanation": "TLC Chapter 80 requires the destination to be directly on the route to home or garage, alongside the return purpose and trip-record entry. Merely being nearby is not the stated exception.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(a)(5)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-024",
+    "category": "nycOperations",
+    "question": "Which service may normally accept a passenger who hails it on a public street?",
+    "options": [
+      "Yellow taxicab",
+      "Black car",
+      "Livery car",
+      "Luxury limousine"
+    ],
+    "explanation": "Yellow taxicabs have street-hail authority. The other listed services are FHVs, whose pickups normally require prearrangement through an authorized licensed base.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(a); 80-19(c)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-025",
+    "category": "nycOperations",
+    "question": "At an ordinary taxi stand, which drivers must remain seated and ready for passengers?",
+    "options": [
+      "First two drivers in line",
+      "First driver in line only",
+      "First three drivers in line",
+      "Last two drivers in line"
+    ],
+    "explanation": "TLC Chapter 80 requires the drivers of the first two vehicles to remain in their seats ready for passengers. Relief stands are excluded from this particular requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(d)(6)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-026",
+    "category": "nycOperations",
+    "question": "How long may a driver occupy an ordinary taxi stand on relief time?",
+    "options": [
+      "No longer than one hour",
+      "No longer than thirty minutes",
+      "No longer than two hours",
+      "No longer than fifteen minutes"
+    ],
+    "explanation": "TLC Chapter 80 permits no more than one hour on relief time or Personal Use-Off Duty at an ordinary taxi stand. Posted relief-stand restrictions are a separate rule.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(d)(5)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-027",
+    "category": "nycOperations",
+    "question": "An on-duty driver is third in a taxi-stand line. How far may they stand from the vehicle?",
+    "options": [
+      "No more than fifteen feet",
+      "No more than five feet",
+      "No more than thirty feet",
+      "No more than fifty feet"
+    ],
+    "explanation": "TLC Chapter 80 limits the distance to 15 feet for other on-duty drivers in the taxi-stand line. The first two drivers must remain seated.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(d)(6)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-028",
+    "category": "nycOperations",
+    "question": "Which position may a driver take at a relief stand, subject to its posted restrictions?",
+    "options": [
+      "Any vacant position",
+      "Rear position in the line only",
+      "Front position in the line only",
+      "Position assigned by a base only"
+    ],
+    "explanation": "TLC Chapter 80 permits any vacant relief-stand position, subject to vehicle-type and time restrictions. The ordinary taxi-stand rule requires joining at the rear.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(d)(7)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-029",
+    "category": "nycOperations",
+    "question": "A taxi driver returns from relief time at an airport holding area. Where must they rejoin?",
+    "options": [
+      "End of the feed line",
+      "Former place in the feed line",
+      "Front of the short-haul line",
+      "First vacant terminal curb space"
+    ],
+    "explanation": "TLC Chapter 80 requires rejoining at the end of the feed line after relief time. A driver does not retain the earlier queue position.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(e)(2)(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-030",
+    "category": "nycOperations",
+    "question": "Which airports does Chapter 80 name in its restriction on accepting FHV dispatches at pickup locations?",
+    "options": [
+      "Kennedy and LaGuardia",
+      "Kennedy and Newark",
+      "LaGuardia and Newark",
+      "Newark and Stewart"
+    ],
+    "explanation": "Section 80-19(f) names Kennedy and LaGuardia. While located at either airport, an FHV driver may accept dispatch only while parked somewhere other than its designated passenger pickup locations.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-19(f)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-031",
+    "category": "nycOperations",
+    "question": "For an ordinary on-duty metered street hail, when may a taxi driver first ask the destination?",
+    "options": [
+      "After the passenger is seated",
+      "After the passenger raises a hand",
+      "After the driver opens a window",
+      "After luggage reaches the trunk"
+    ],
+    "explanation": "TLC Chapter 80 prohibits trying to learn the destination before the passenger is seated in an ordinary hail. Flex Fare and properly recorded return-home or garage trips have specific exceptions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(a)(4)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-OPS-032",
+    "category": "nycOperations",
+    "question": "Before ending a trip for continued smoking, how many requests to stop must the driver make?",
+    "options": [
+      "At least two requests",
+      "At least one request",
+      "At least three requests",
+      "At least four requests"
+    ],
+    "explanation": "TLC Chapter 80 requires asking at least twice before requiring a smoking passenger to leave. Any discharge must be in a safe location.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(b)(10)"
+    }
+  }
+]

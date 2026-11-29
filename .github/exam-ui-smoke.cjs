@@ -6,8 +6,10 @@ fs.mkdirSync(out, { recursive: true });
 const request = JSON.parse(fs.readFileSync('../control/.github/exam-preflight-request.json', 'utf8'));
 if (request.exams.length !== 1 || request.exams[0].id !== 'toeicread') throw Error('Wrong candidate');
 const report = [], errors = [];
+// Navigation and reloads replace page styles. Hide the development badge at capture time.
+const screenshotStyle = 'nextjs-portal { display: none !important; }';
 const log = fs.openSync(path.join(out, 'next-dev.log'), 'w');
-let server, browser;
+let server, browser, activePage;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function stop() {
  if (!server) return;
@@ -25,7 +27,15 @@ async function start() {
  for (let i = 0; i < 120; i++) { try { const r = await fetch(base + '/robots.txt'); if (r.status < 500) return; } catch {} await sleep(1000); }
  throw Error('Server not ready');
 }
+async function screenshot(page, options) {
+ await page.waitForFunction(() => [...document.images].filter(img => {
+  const r = img.getBoundingClientRect(); return r.width && r.height && r.bottom > 0 && r.top < innerHeight;
+ }).every(img => img.complete && img.naturalWidth > 0), {}, { timeout: 60000 });
+ return page.screenshot(options);
+}
 async function navigate(page, route, meta) {
+ activePage = page;
+ console.log("Opening", JSON.stringify({ ...meta, route }));
  const r = await page.goto(base + route, { waitUntil: 'load', timeout: 180000 });
  if (r.status() !== 200) throw Error(route + ': ' + r.status());
  await page.waitForFunction(() => ['en', 'en-US'].includes(document.documentElement.lang), {}, { timeout: 60000 });
@@ -79,9 +89,11 @@ async function capturePassage(page, index, meta) {
  await page.getByRole('button', { name: 'Hide passage', exact: true }).waitFor();
  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
  await page.evaluate(() => document.activeElement?.blur());
- await page.screenshot({ path: path.join(out, `toeicread-q${n}-${meta.device}-${meta.theme}.png`) });
+ await screenshot(page, { style: screenshotStyle, path: path.join(out, `toeicread-q${n}-${meta.device}-${meta.theme}.png`) });
  if (n === 47) {
-  await page.screenshot({ path: path.join(out, `toeicread-${meta.device}${meta.theme === 'dark' ? '-dark' : ''}.png`) });
+  if (meta.device === 'mobile') await page.getByRole('button', { name: 'Hide passage', exact: true }).click();
+  await screenshot(page, { style: screenshotStyle, path: path.join(out, `toeicread-${meta.device}${meta.theme === 'dark' ? '-dark' : ''}.png`) });
+  if (meta.device === 'mobile') await page.getByRole('button', { name: 'Show passage', exact: true }).click();
  }
 }
 async function splitTest(page, meta) {
@@ -130,6 +142,7 @@ async function splitTest(page, meta) {
    await page.getByText(`Block ${b + 1} complete`, { exact: true }).waitFor();
    await page.getByText(`${correct} / 25 correct`, { exact: true }).first().waitFor();
   }
+  console.log("Submitted block", JSON.stringify({ ...meta, block: b + 1, correct, total: 25 }));
   blocks.push({ number: b + 1, count: 25, seconds: 1125, correct, first: expectedIds[b * 25], last: expectedIds[b * 25 + 24] });
   if (b === 0) {
    await page.getByRole('button', { name: 'Save and exit', exact: true }).click();
@@ -155,7 +168,7 @@ async function splitTest(page, meta) {
   await page.getByText(`Block ${block.number}: ${block.correct} / 25 correct`, { exact: true }).waitFor();
  }
  Object.assign(test, { blocks, resultRawCount: await raw.textContent(), resultScoreLabel: 'Practice percent correct', passagePositions: [31, 47, 76] });
- await page.screenshot({ path: path.join(out, `toeicread-results-${meta.device}-${meta.theme}.png`) });
+ await screenshot(page, { style: screenshotStyle, path: path.join(out, `toeicread-results-${meta.device}-${meta.theme}.png`) });
 }
 async function fullTest(page, meta) {
  const test = await navigate(page, testRoute, { ...meta, mode: 'full' });
@@ -181,19 +194,23 @@ async function fullTest(page, meta) {
   await (await fetch(base + '/toeic-reading/dashboard')).text();
   await sleep(3000);
   const context = await browser.newContext({ viewport: device === 'desktop' ? { width: 1215, height: 790 } : { width: 384, height: 640 }, deviceScaleFactor: device === 'mobile' ? 2 : 1, colorScheme: theme });
+  context.setDefaultTimeout(60000);
+  context.setDefaultNavigationTimeout(180000);
   await context.addCookies([{ name: 'tt-cc', value: 'US', url: base }, { name: 'tt-consent', value: 'denied', url: base }]);
   await context.addInitScript(t => localStorage.setItem('tigertest-theme', t), theme);
   const page = await context.newPage();
   page.on('pageerror', e => errors.push({ theme, device, route: page.url(), error: e.stack || String(e) }));
   await navigate(page, '/toeic-reading-practice-test', { theme, device });
   await page.locator('h1').waitFor();
-  await page.screenshot({ path: path.join(out, `toeicread-landing-${device}-${theme}.png`) });
+  await screenshot(page, { style: screenshotStyle, path: path.join(out, `toeicread-landing-${device}-${theme}.png`) });
   const dash = await navigate(page, '/toeic-reading/dashboard', { theme, device });
   await page.getByRole('button', { name: /^75\s+Personal practice goal/ }).click();
   dash.chosenGoal = 75;
   await page.getByText('0/8', { exact: true }).waitFor({ timeout: 60000 });
+  await page.getByText('Start with a grammar drill or the first 25 questions of Practice Test 1.', { exact: true }).waitFor();
+  dash.examSpecificHeroCopy = true;
   dash.freshProgress = '0/8';
-  await page.screenshot({ path: path.join(out, `toeicread-dashboard-${device}-${theme}.png`) });
+  await screenshot(page, { style: screenshotStyle, path: path.join(out, `toeicread-dashboard-${device}-${theme}.png`) });
   await splitTest(page, { theme, device });
   await fullTest(page, { theme, device });
   const drill = await navigate(page, '/toeic-reading/practice/1?level=exam', { theme, device });
@@ -206,8 +223,8 @@ async function fullTest(page, meta) {
   heldOut.premiumGate = true;
   await context.close();
  }
+ await start();
  for (const route of ['/toeic-reading', '/toeic-reading/stats', '/toeic-reading/test/1/results', '/toeic-reading/test/2', '/og/toeicread', '/', '/tests', '/sitemaps/exams']) {
-  await start();
   const r = await fetch(base + route, { signal: AbortSignal.timeout(180000) });
   const body = await r.text();
   if (r.status !== 200) throw Error(route + ': ' + r.status);
@@ -224,6 +241,8 @@ async function fullTest(page, meta) {
  for (const theme of ['light', 'dark']) {
   await start();
   const ctx = await browser.newContext({ colorScheme: theme });
+  ctx.setDefaultTimeout(60000);
+  ctx.setDefaultNavigationTimeout(180000);
   await ctx.addInitScript(t => localStorage.setItem('tigertest-theme', t), theme);
   const page = await ctx.newPage();
   page.on('pageerror', e => baseline.push({ theme, route: page.url(), error: e.stack || String(e) }));
@@ -232,5 +251,12 @@ async function fullTest(page, meta) {
  }
  fs.writeFileSync(path.join(out, 'baseline-root-diagnostics.json'), JSON.stringify(baseline, null, 2));
  fs.writeFileSync(path.join(out, 'routes.json'), JSON.stringify({ candidate: request.commit, tree: request.tree, captureOnly: !!request.captureOnly, routes: report, errors }, null, 2));
+ } catch (error) {
+  if (activePage && !activePage.isClosed()) {
+   await activePage.screenshot({ path: path.join(out, 'failure-page.png'), fullPage: true }).catch(() => {});
+   const state = await activePage.evaluate(() => ({ url: location.href, text: document.body.innerText, v2: localStorage.getItem('tigertest-v2') })).catch(e => ({ diagnosticError: String(e) }));
+   fs.writeFileSync(path.join(out, 'failure-page-state.json'), JSON.stringify(state, null, 2));
+  }
+  throw error;
  } finally { if (browser) await browser.close(); await stop(); }
 })().catch(e => { fs.writeFileSync(path.join(out, 'failure.json'), JSON.stringify({ error: String(e), report, errors }, null, 2)); console.error(e); process.exitCode = 1; });

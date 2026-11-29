@@ -4,7 +4,10 @@ from pathlib import Path
 from collections import Counter
 from items import ITEMS as PILOT
 from fundamentals_extra import ITEMS as FUNDAMENTALS
-ITEMS = PILOT + FUNDAMENTALS
+from orchestration_extra import ITEMS as ORCHESTRATION
+from delivery_extra import ITEMS as DELIVERY
+from architecture_extra import ITEMS as ARCHITECTURE
+ITEMS = PILOT + FUNDAMENTALS + ORCHESTRATION + DELIVERY + ARCHITECTURE
 ROOT = Path(__file__).resolve().parents[2]
 SEGMENTS = {"kcnaFundamentals":"FUN", "kcnaOrchestration":"ORC", "kcnaDelivery":"DEL", "kcnaArchitecture":"ARC"}
 counts = Counter()

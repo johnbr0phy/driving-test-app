@@ -312,5 +312,311 @@
   ],
   "KCNA-FUN-088": [
     "quota"
+  ],
+  "KCNA-ORC-007": [
+    "service"
+  ],
+  "KCNA-ORC-008": [
+    "service"
+  ],
+  "KCNA-ORC-009": [
+    "service"
+  ],
+  "KCNA-ORC-010": [
+    "service"
+  ],
+  "KCNA-ORC-011": [
+    "dns",
+    "service"
+  ],
+  "KCNA-ORC-012": [
+    "dns"
+  ],
+  "KCNA-ORC-013": [
+    "ingress"
+  ],
+  "KCNA-ORC-014": [
+    "ingress"
+  ],
+  "KCNA-ORC-015": [
+    "networkpolicy"
+  ],
+  "KCNA-ORC-016": [
+    "networkpolicy"
+  ],
+  "KCNA-ORC-017": [
+    "networkpolicy"
+  ],
+  "KCNA-ORC-018": [
+    "networkpolicy"
+  ],
+  "KCNA-ORC-019": [
+    "networkpolicy"
+  ],
+  "KCNA-ORC-020": [
+    "debugpods"
+  ],
+  "KCNA-ORC-021": [
+    "debugservices",
+    "dns"
+  ],
+  "KCNA-ORC-022": [
+    "networkplugins"
+  ],
+  "KCNA-ORC-023": [
+    "pv"
+  ],
+  "KCNA-ORC-024": [
+    "volumes"
+  ],
+  "KCNA-ORC-025": [
+    "volumes"
+  ],
+  "KCNA-ORC-026": [
+    "volumes"
+  ],
+  "KCNA-ORC-027": [
+    "storageclass"
+  ],
+  "KCNA-ORC-028": [
+    "pv"
+  ],
+  "KCNA-ORC-029": [
+    "pv"
+  ],
+  "KCNA-ORC-030": [
+    "pv"
+  ],
+  "KCNA-ORC-031": [
+    "pv"
+  ],
+  "KCNA-ORC-032": [
+    "pv"
+  ],
+  "KCNA-ORC-033": [
+    "volumes"
+  ],
+  "KCNA-ORC-034": [
+    "storageclass"
+  ],
+  "KCNA-ORC-035": [
+    "pv"
+  ],
+  "KCNA-ORC-036": [
+    "volumes"
+  ],
+  "KCNA-ORC-037": [
+    "volumes"
+  ],
+  "KCNA-ORC-038": [
+    "secrets"
+  ],
+  "KCNA-ORC-039": [
+    "secrets"
+  ],
+  "KCNA-ORC-040": [
+    "secrets"
+  ],
+  "KCNA-ORC-041": [
+    "serviceaccount"
+  ],
+  "KCNA-ORC-042": [
+    "serviceaccount"
+  ],
+  "KCNA-ORC-043": [
+    "serviceaccount"
+  ],
+  "KCNA-ORC-044": [
+    "rbac"
+  ],
+  "KCNA-ORC-045": [
+    "rbac"
+  ],
+  "KCNA-ORC-046": [
+    "rbac"
+  ],
+  "KCNA-ORC-047": [
+    "access"
+  ],
+  "KCNA-ORC-048": [
+    "access"
+  ],
+  "KCNA-ORC-049": [
+    "access"
+  ],
+  "KCNA-ORC-050": [
+    "securitycontext",
+    "serviceaccount"
+  ],
+  "KCNA-ORC-051": [
+    "securitycontext"
+  ],
+  "KCNA-ORC-052": [
+    "podsecurity"
+  ],
+  "KCNA-ORC-053": [
+    "debugservices"
+  ],
+  "KCNA-ORC-054": [
+    "debugservices"
+  ],
+  "KCNA-ORC-055": [
+    "probes"
+  ],
+  "KCNA-ORC-056": [
+    "probes"
+  ],
+  "KCNA-DEL-004": [
+    "g-continuous-integration"
+  ],
+  "KCNA-DEL-005": [
+    "g-continuous-integration"
+  ],
+  "KCNA-DEL-006": [
+    "g-continuous-deployment",
+    "g-continuous-delivery"
+  ],
+  "KCNA-DEL-007": [
+    "g-canary-deployment"
+  ],
+  "KCNA-DEL-008": [
+    "g-blue-green-deployment"
+  ],
+  "KCNA-DEL-009": [
+    "gitops"
+  ],
+  "KCNA-DEL-010": [
+    "gitops"
+  ],
+  "KCNA-DEL-011": [
+    "helm"
+  ],
+  "KCNA-DEL-012": [
+    "helmuse"
+  ],
+  "KCNA-DEL-013": [
+    "helmuse"
+  ],
+  "KCNA-DEL-014": [
+    "g-continuous-delivery"
+  ],
+  "KCNA-DEL-015": [
+    "helmuse"
+  ],
+  "KCNA-DEL-016": [
+    "helm"
+  ],
+  "KCNA-DEL-017": [
+    "deployment"
+  ],
+  "KCNA-DEL-018": [
+    "deployment"
+  ],
+  "KCNA-DEL-019": [
+    "g-loosely-coupled-architecture"
+  ],
+  "KCNA-DEL-020": [
+    "deployment"
+  ],
+  "KCNA-DEL-021": [
+    "deployment"
+  ],
+  "KCNA-DEL-022": [
+    "kubectl"
+  ],
+  "KCNA-DEL-023": [
+    "kubectl"
+  ],
+  "KCNA-DEL-024": [
+    "kubectl",
+    "logging"
+  ],
+  "KCNA-DEL-025": [
+    "kubectl"
+  ],
+  "KCNA-DEL-026": [
+    "kubectl"
+  ],
+  "KCNA-DEL-027": [
+    "debugpods",
+    "kubectl"
+  ],
+  "KCNA-DEL-028": [
+    "lifecycle"
+  ],
+  "KCNA-DEL-029": [
+    "lifecycle"
+  ],
+  "KCNA-DEL-030": [
+    "images"
+  ],
+  "KCNA-DEL-031": [
+    "init"
+  ],
+  "KCNA-DEL-032": [
+    "logging"
+  ],
+  "KCNA-ARC-004": [
+    "prometheus"
+  ],
+  "KCNA-ARC-005": [
+    "prometheus"
+  ],
+  "KCNA-ARC-006": [
+    "promoverview"
+  ],
+  "KCNA-ARC-007": [
+    "promoverview"
+  ],
+  "KCNA-ARC-008": [
+    "g-devops"
+  ],
+  "KCNA-ARC-009": [
+    "alertmanager"
+  ],
+  "KCNA-ARC-010": [
+    "otelintro"
+  ],
+  "KCNA-ARC-011": [
+    "otelcollector"
+  ],
+  "KCNA-ARC-012": [
+    "g-infrastructure-as-code"
+  ],
+  "KCNA-ARC-013": [
+    "otel"
+  ],
+  "KCNA-ARC-014": [
+    "g-observability"
+  ],
+  "KCNA-ARC-015": [
+    "cncf"
+  ],
+  "KCNA-ARC-016": [
+    "g-reliability"
+  ],
+  "KCNA-ARC-017": [
+    "g-serverless"
+  ],
+  "KCNA-ARC-018": [
+    "g-service-mesh"
+  ],
+  "KCNA-ARC-019": [
+    "g-microservices-architecture"
+  ],
+  "KCNA-ARC-020": [
+    "cncf"
+  ],
+  "KCNA-ARC-021": [
+    "contribute"
+  ],
+  "KCNA-ARC-022": [
+    "community"
+  ],
+  "KCNA-ARC-023": [
+    "community"
+  ],
+  "KCNA-ARC-024": [
+    "sigs"
   ]
 }

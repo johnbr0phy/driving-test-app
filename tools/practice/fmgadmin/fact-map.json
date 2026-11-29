@@ -348,10 +348,10 @@
     "fact": "Row 1: FortiOS 7.6.x has install/import support only in ADOM 7.6. Row 2: FortiOS 7.4.x supports install/import in ADOM 7.4 and 7.2, not 7.6. Row 3: FortiOS 7.2.x supports install/import in ADOM 7.4 and 7.2, not 7.6. Row 4: FortiManager 7.6.1 is not compatible with FortiOS 7.0.x."
   },
   "FMGA-T2-019": {
-    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/906193/using-fortimanager-predefined-jinja-variables-for-device-database",
-    "title": "FortiManager 7.6.1 Administration Guide: Using FortiManager predefined Jinja variables for Device Database",
-    "locator": "Supported Device Database Variables and rendered Example 2",
-    "fact": "DVMDB.name is the device Name; DVMDB.hostname is Hostname; DVMDB.mgmt_if is the management interface (example port1); DVMDB.tunnel_ip is Tunnel IP."
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/360034/creating-firmware-templates",
+    "title": "FortiManager 7.6.1 Administration Guide: Creating firmware templates",
+    "locator": "Install Window: End Time; Upgrade Options: Boot from Alternate Partition After Upgrade, Let Device Download Firmware from FortiGuard, Only upgrade FortiGate Clusters with all members up",
+    "fact": "Alternate partition option causes two reboots, upgrading the inactive partition then returning to active. If not completed by End Time, upgrade stops. With all members up required, a down HA secondary causes the cluster upgrade to be skipped. Clearing Let Device Download Firmware from FortiGuard makes the device download from FortiManager."
   },
   "FMGA-T2-020": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",

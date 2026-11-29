@@ -908,33 +908,33 @@
   {
     "sourceId": "FMGA-DEV-040",
     "domain": "fmgDevices",
-    "skill": "jinjaDeviceDatabaseValues",
+    "skill": "firmwareTemplateEffects",
     "format": "matrix",
-    "stem": "Match each device-database value to its Jinja variable. Variables may be used more than once:",
+    "stem": "Match each firmware-template condition to its documented behavior during a FortiGate upgrade:",
     "rows": [
-      "Inventory name assigned when adding the device",
-      "FortiOS hostname reported by the managed device",
-      "Interface identifier used for management",
-      "Address used inside the management tunnel"
+      "Boot from Alternate Partition After Upgrade is selected",
+      "The install window ends before the operation finishes",
+      "All members up is required, but an HA secondary is down",
+      "Let Device Download Firmware from FortiGuard is cleared"
     ],
     "columns": [
-      "DVMDB.hostname",
-      "DVMDB.tunnel_ip",
-      "DVMDB.name",
-      "DVMDB.mgmt_if"
+      "Upgrade stops at the configured deadline",
+      "Cluster upgrade is skipped",
+      "FortiManager supplies the image",
+      "Device reboots twice"
     ],
     "correct": [
-      2,
-      0,
       3,
-      1
+      0,
+      1,
+      2
     ],
-    "explanation": "DVMDB.name and DVMDB.hostname expose distinct inventory and FortiOS names. The management-interface variable identifies an interface, whereas tunnel_ip holds the tunnel address.",
+    "explanation": "The alternate-partition option causes two reboots. An unfinished upgrade stops at the install-window end; the all-members-up requirement skips a cluster with a down secondary. Clearing the FortiGuard download option selects FortiManager as the image source.",
     "source": {
-      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/906193/using-fortimanager-predefined-jinja-variables-for-device-database",
-      "title": "FortiManager 7.6.1 Administration Guide: Using FortiManager predefined Jinja variables for Device Database",
-      "locator": "Supported Device Database Variables and rendered Example 2",
-      "fact": "DVMDB.name is the device Name; DVMDB.hostname is Hostname; DVMDB.mgmt_if is the management interface (example port1); DVMDB.tunnel_ip is Tunnel IP."
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/360034/creating-firmware-templates",
+      "title": "FortiManager 7.6.1 Administration Guide: Creating firmware templates",
+      "locator": "Install Window: End Time; Upgrade Options: Boot from Alternate Partition After Upgrade, Let Device Download Firmware from FortiGuard, Only upgrade FortiGate Clusters with all members up",
+      "fact": "Alternate partition option causes two reboots, upgrading the inactive partition then returning to active. If not completed by End Time, upgrade stops. With all members up required, a down HA secondary causes the cluster upgrade to be skipped. Clearing Let Device Download Firmware from FortiGuard makes the device download from FortiManager."
     }
   },
   {

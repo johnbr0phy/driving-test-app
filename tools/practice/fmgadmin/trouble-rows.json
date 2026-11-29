@@ -73,7 +73,7 @@
     "domain": "fmgTrouble",
     "skill": "mvcFirmwareUpgradeBlocked",
     "format": "single",
-    "stem": "FortiManager rejects a cluster firmware upgrade and reports Local Only HA Upgrade Mode. What explains this?",
+    "stem": "FortiManager denies firmware maintenance and reports Local Only HA Upgrade Mode. What explains this?",
     "options": [
       "Missing system-template assignment",
       "Identical member priority values",
@@ -142,12 +142,12 @@
     "domain": "fmgTrouble",
     "skill": "findHighCpuProcess",
     "format": "single",
-    "stem": "Which FortiManager view identifies individual running processes responsible for high CPU or memory consumption?",
+    "stem": "Which FortiManager view attributes resource consumption to individual daemons while the appliance is running?",
     "options": [
-      "Configuration Revision History",
-      "Policy Package Diff",
+      "Revision History",
+      "Package Diff",
       "Process Monitor",
-      "FortiGuard Service Status"
+      "Service Status"
     ],
     "correct": [
       2
@@ -283,9 +283,9 @@
     "stem": "FortiGate receives a valid FortiManager certificate, but its serial differs from the authentication message. What follows?",
     "options": [
       "Authentication fails",
-      "Management begins read-only",
-      "The serial is silently replaced",
-      "The tunnel switches to SSH"
+      "Read-only management",
+      "Silent serial replacement",
+      "SSH fallback"
     ],
     "correct": [
       0
@@ -326,7 +326,7 @@
     "domain": "fmgTrouble",
     "skill": "detectNatMismatch",
     "format": "single",
-    "stem": "How does FortiManager detect that a connected FortiGate is behind address translation?",
+    "stem": "How does FortiManager determine whether NAT separates it from a connected FortiGate endpoint?",
     "options": [
       "Compares device and ADOM versions",
       "Counts simultaneous FGFM sockets",
@@ -349,7 +349,7 @@
     "domain": "fmgTrouble",
     "skill": "differentiateNatDevices",
     "format": "single",
-    "stem": "Several FortiGates share a translated public address. How does FortiManager distinguish their tunnel destinations?",
+    "stem": "How does FortiManager differentiate several FortiGates sharing one NAT mapping during tunnel routing?",
     "options": [
       "Shares one policy-package identifier",
       "Uses each administrator login port",
@@ -375,9 +375,9 @@
     "stem": "A FortiGate has a directly reachable public address. How does FortiManager send its management traffic?",
     "options": [
       "Through the secure tunnel",
-      "Through unencrypted direct sockets",
-      "Through a mandatory IPsec overlay",
-      "Through the FortiGuard download service"
+      "Direct plaintext sockets",
+      "IPsec overlay",
+      "FortiGuard downloads"
     ],
     "correct": [
       0
@@ -464,7 +464,7 @@
     "domain": "fmgTrouble",
     "skill": "consolePagingScriptStall",
     "format": "single",
-    "stem": "A long remote script stops at a screenful of output. Which FortiGate console setting should be checked?",
+    "stem": "A long remote script pauses after one screenful. Which setting should be checked on FortiGate?",
     "options": [
       "console-output standard",
       "admin-scp enable",
@@ -489,10 +489,10 @@
     "format": "single",
     "stem": "A Tcl file imported through Import CLI Script fails to run. Which import method preserves its intended type?",
     "options": [
-      "GUI template import with a .txt extension",
-      "CLI execute fmscript import with TCL type",
-      "GUI policy import with full object selection",
-      "CLI execute fgfm reclaim-dev-tunnel"
+      "GUI template import as text",
+      "execute fmscript import via FTP/SCP",
+      "GUI policy import with all objects",
+      "execute fgfm reclaim-dev-tunnel"
     ],
     "correct": [
       1
@@ -510,7 +510,7 @@
     "domain": "fmgTrouble",
     "skill": "unknownActionPreviousLine",
     "format": "single",
-    "stem": "A remote script reports \"unknown action\" after entering an object context. Which line should be examined first?",
+    "stem": "After a failed config router static line, a script reports \"unknown action\". Where should troubleshooting focus?",
     "options": [
       "Last successful installation comment",
       "First scheduled execution timestamp",
@@ -538,7 +538,7 @@
       "Unassigned provisioning template",
       "Different device display name",
       "Pending administrator approval",
-      "Misspelled keyword or invalid command format"
+      "Keyword spelling and syntax"
     ],
     "correct": [
       3
@@ -625,12 +625,12 @@
     "domain": "fmgTrouble",
     "skill": "offlineModeDiscoveryBlocked",
     "format": "single",
-    "stem": "An online FortiGate is unreachable from Discover Device while FortiManager offline mode is enabled. What explains this?",
+    "stem": "Why does Discover Device fail for reachable FortiGates while FortiManager is configured for disconnected operation?",
     "options": [
-      "The device must have a different hostname",
-      "The ADOM must contain a policy package",
-      "The cluster requires a reserved interface",
-      "Offline mode prevents device discovery"
+      "Authorization has expired",
+      "The ADOM lacks a policy package",
+      "HA interfaces need reservation",
+      "Communication is disabled"
     ],
     "correct": [
       3
@@ -763,7 +763,7 @@
     "domain": "fmgTrouble",
     "skill": "scriptCountLimit",
     "format": "single",
-    "stem": "FortiManager refuses to save another script after many were created. What documented limit should be investigated?",
+    "stem": "What documented limit can prevent saving another CLI automation file after many have been created?",
     "options": [
       "Maximum ADOM revision age",
       "Maximum number of stored scripts",
@@ -878,12 +878,12 @@
     "domain": "fmgTrouble",
     "skill": "cliTemplateOperationalCommands",
     "format": "single",
-    "stem": "A CLI template contains an execute command that will not run. Which limitation explains the failure?",
+    "stem": "Which command category is unsupported when FortiManager provisioning content is assigned as a CLI template?",
     "options": [
-      "Templates require encrypted script files",
-      "Templates cannot use device meta fields",
-      "Templates exclude operational commands",
-      "Templates require a global policy package"
+      "Interface configuration",
+      "Device metadata substitution",
+      "Operational execute and diagnose",
+      "VDOM metadata substitution"
     ],
     "correct": [
       2

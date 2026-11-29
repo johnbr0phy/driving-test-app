@@ -339,7 +339,7 @@
     "domain": "fmgTrouble",
     "skill": "mvcFirmwareUpgradeBlocked",
     "format": "single",
-    "stem": "FortiManager rejects a cluster firmware upgrade and reports Local Only HA Upgrade Mode. What explains this?",
+    "stem": "FortiManager denies firmware maintenance and reports Local Only HA Upgrade Mode. What explains this?",
     "explanation": "FortiManager prevents upgrades of FortiGate HA clusters operating in MVC mode. The local-only upgrade mode is the documented indicator in this workflow.",
     "id": "FMGA-T1-017",
     "section": "fmg",
@@ -732,7 +732,7 @@
     "domain": "fmgTrouble",
     "skill": "findHighCpuProcess",
     "format": "single",
-    "stem": "Which FortiManager view identifies individual running processes responsible for high CPU or memory consumption?",
+    "stem": "Which FortiManager view attributes resource consumption to individual daemons while the appliance is running?",
     "explanation": "Process Monitor associates resource consumption with individual processes. A revision comparison cannot identify the process consuming CPU.",
     "id": "FMGA-T1-034",
     "section": "fmg",
@@ -740,10 +740,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Configuration Revision History",
+      "Revision History",
       "Process Monitor",
-      "Policy Package Diff",
-      "FortiGuard Service Status"
+      "Package Diff",
+      "Service Status"
     ],
     "correct": [
       1
@@ -1264,32 +1264,32 @@
   },
   {
     "domain": "fmgDevices",
-    "skill": "jinjaDeviceDatabaseValues",
+    "skill": "firmwareTemplateEffects",
     "format": "matrix",
-    "stem": "Match each device-database value to its Jinja variable. Variables may be used more than once:",
-    "explanation": "DVMDB.name and DVMDB.hostname expose distinct inventory and FortiOS names. The management-interface variable identifies an interface, whereas tunnel_ip holds the tunnel address.",
+    "stem": "Match each firmware-template condition to its documented behavior during a FortiGate upgrade:",
+    "explanation": "The alternate-partition option causes two reboots. An unfinished upgrade stops at the install-window end; the all-members-up requirement skips a cluster with a down secondary. Clearing the FortiGuard download option selects FortiManager as the image source.",
     "id": "FMGA-T2-019",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Inventory name assigned when adding the device",
-      "FortiOS hostname reported by the managed device",
-      "Interface identifier used for management",
-      "Address used inside the management tunnel"
+      "Boot from Alternate Partition After Upgrade is selected",
+      "The install window ends before the operation finishes",
+      "All members up is required, but an HA secondary is down",
+      "Let Device Download Firmware from FortiGuard is cleared"
     ],
     "columns": [
-      "DVMDB.name",
-      "DVMDB.mgmt_if",
-      "DVMDB.tunnel_ip",
-      "DVMDB.hostname"
+      "FortiManager supplies the image",
+      "Device reboots twice",
+      "Cluster upgrade is skipped",
+      "Upgrade stops at the configured deadline"
     ],
     "correct": [
-      0,
-      3,
       1,
-      2
+      3,
+      2,
+      0
     ]
   },
   {
@@ -1428,9 +1428,9 @@
     "difficulty": 2,
     "options": [
       "Authentication fails",
-      "Management begins read-only",
-      "The serial is silently replaced",
-      "The tunnel switches to SSH"
+      "Read-only management",
+      "Silent serial replacement",
+      "SSH fallback"
     ],
     "correct": [
       0
@@ -1608,7 +1608,7 @@
     "domain": "fmgTrouble",
     "skill": "detectNatMismatch",
     "format": "single",
-    "stem": "How does FortiManager detect that a connected FortiGate is behind address translation?",
+    "stem": "How does FortiManager determine whether NAT separates it from a connected FortiGate endpoint?",
     "explanation": "The declared and observed remote IP addresses reveal address translation. ADOM versions and policy checksums do not determine NAT placement.",
     "id": "FMGA-T2-034",
     "section": "fmg",
@@ -1734,7 +1734,7 @@
     "domain": "fmgTrouble",
     "skill": "differentiateNatDevices",
     "format": "single",
-    "stem": "Several FortiGates share a translated public address. How does FortiManager distinguish their tunnel destinations?",
+    "stem": "How does FortiManager differentiate several FortiGates sharing one NAT mapping during tunnel routing?",
     "explanation": "FortiManager allocates distinct internal-use addresses for the tunnels. Sharing a translated public address does not merge the devices into one destination.",
     "id": "FMGA-T2-040",
     "section": "fmg",
@@ -1784,10 +1784,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Through unencrypted direct sockets",
+      "Direct plaintext sockets",
       "Through the secure tunnel",
-      "Through a mandatory IPsec overlay",
-      "Through the FortiGuard download service"
+      "IPsec overlay",
+      "FortiGuard downloads"
     ],
     "correct": [
       1
@@ -2217,7 +2217,7 @@
     "domain": "fmgTrouble",
     "skill": "consolePagingScriptStall",
     "format": "single",
-    "stem": "A long remote script stops at a screenful of output. Which FortiGate console setting should be checked?",
+    "stem": "A long remote script pauses after one screenful. Which setting should be checked on FortiGate?",
     "explanation": "console-output must be standard for these scripts. Paging can leave the device and FortiManager waiting for each other.",
     "id": "FMGA-D-023",
     "section": "fmg",
@@ -2267,10 +2267,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "CLI execute fmscript import with TCL type",
-      "GUI template import with a .txt extension",
-      "GUI policy import with full object selection",
-      "CLI execute fgfm reclaim-dev-tunnel"
+      "execute fmscript import via FTP/SCP",
+      "GUI template import as text",
+      "GUI policy import with all objects",
+      "execute fgfm reclaim-dev-tunnel"
     ],
     "correct": [
       0
@@ -2484,7 +2484,7 @@
     "domain": "fmgTrouble",
     "skill": "unknownActionPreviousLine",
     "format": "single",
-    "stem": "A remote script reports \"unknown action\" after entering an object context. Which line should be examined first?",
+    "stem": "After a failed config router static line, a script reports \"unknown action\". Where should troubleshooting focus?",
     "explanation": "The error can result from the previous context-selection line failing. The displayed line may be interpreted in the wrong context as a result.",
     "id": "FMGA-D-034",
     "section": "fmg",
@@ -2621,7 +2621,7 @@
       "Unassigned provisioning template",
       "Different device display name",
       "Pending administrator approval",
-      "Misspelled keyword or invalid command format"
+      "Keyword spelling and syntax"
     ],
     "correct": [
       3
@@ -3129,7 +3129,7 @@
     "domain": "fmgTrouble",
     "skill": "offlineModeDiscoveryBlocked",
     "format": "single",
-    "stem": "An online FortiGate is unreachable from Discover Device while FortiManager offline mode is enabled. What explains this?",
+    "stem": "Why does Discover Device fail for reachable FortiGates while FortiManager is configured for disconnected operation?",
     "explanation": "FortiManager cannot discover devices in offline mode. The device being online does not override the manager's offline setting.",
     "id": "FMGA-D-063",
     "section": "fmg",
@@ -3137,10 +3137,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "The device must have a different hostname",
-      "The ADOM must contain a policy package",
-      "Offline mode prevents device discovery",
-      "The cluster requires a reserved interface"
+      "Authorization has expired",
+      "The ADOM lacks a policy package",
+      "Communication is disabled",
+      "HA interfaces need reservation"
     ],
     "correct": [
       2
@@ -3663,7 +3663,7 @@
     "domain": "fmgTrouble",
     "skill": "scriptCountLimit",
     "format": "single",
-    "stem": "FortiManager refuses to save another script after many were created. What documented limit should be investigated?",
+    "stem": "What documented limit can prevent saving another CLI automation file after many have been created?",
     "explanation": "The guide identifies a limit on stored scripts. Removing an obsolete script can make space for the new one.",
     "id": "FMGA-D-088",
     "section": "fmg",
@@ -4236,7 +4236,7 @@
     "domain": "fmgTrouble",
     "skill": "cliTemplateOperationalCommands",
     "format": "single",
-    "stem": "A CLI template contains an execute command that will not run. Which limitation explains the failure?",
+    "stem": "Which command category is unsupported when FortiManager provisioning content is assigned as a CLI template?",
     "explanation": "CLI templates do not support execute or diagnose commands. Device metadata is supported and is not the cause described here.",
     "id": "FMGA-D-114",
     "section": "fmg",
@@ -4244,10 +4244,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Templates require encrypted script files",
-      "Templates exclude operational commands",
-      "Templates cannot use device meta fields",
-      "Templates require a global policy package"
+      "Interface configuration",
+      "Operational execute and diagnose",
+      "Device metadata substitution",
+      "VDOM metadata substitution"
     ],
     "correct": [
       1

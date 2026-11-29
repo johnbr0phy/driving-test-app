@@ -1,0 +1,152 @@
+[
+  {
+    "sourceId": "HUTR-PILOT-001",
+    "category": "hutTraffic",
+    "question": "Mennyi a 12 tonna megengedett legnagyobb össztömegű tehergépkocsi általános sebességhatára lakott területen kívüli autóúton?",
+    "options": ["70 km/h", "80 km/h", "90 km/h", "110 km/h"],
+    "correct": 0,
+    "explanation": "A 3500 kg feletti tehergépkocsi autóúton legfeljebb 70 km/h-val haladhat. A 80 km/h-s általános határ az autópályára vonatkozik; a körülmények vagy más korlátozás alacsonyabb sebességet is szükségessé tehetnek.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "26. § (1) a)-b), (4)",
+      "fact": "A 3500 kg feletti tehergépkocsi az egyéb gépjárművekre vonatkozó kategóriába tartozik: autópályán 80, lakott területen kívül egyéb úton 70 km/h a főszabály szerinti felső határ.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-002",
+    "category": "hutTraffic",
+    "question": "Irányonként kétsávos autópályán hány órakor kezdődik a 7500 kg feletti megengedett legnagyobb össztömegű tehergépkocsik előzési tilalma?",
+    "options": ["5 órakor", "6 órakor", "7 órakor", "8 órakor"],
+    "correct": 1,
+    "explanation": "Az ilyen tehergépkocsikra 6 és 22 óra között vonatkozik az előzési tilalom az irányonként két forgalmi sávos autópályán és autóúton. A tömegküszöbnél a megengedett legnagyobb össztömeg számít.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "37. § (6)",
+      "fact": "Az azonos irányú forgalomnak két sávot biztosító autópályán és autóúton 6 és 22 óra között tilos előzni 7500 kg feletti megengedett legnagyobb össztömegű tehergépkocsival.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-003",
+    "category": "hutDriving",
+    "question": "Ködben 45 méterre lát el. Melyik útnak kell ezen belül maradnia a sebesség megválasztásakor?",
+    "options": ["Fékezés kezdetétől megtett útnak", "Reakcióidő alatt megtett útnak", "Észleléstől megállásig megtett útnak", "Fékhatás kialakulásáig megtett útnak"],
+    "correct": 2,
+    "explanation": "A sebességet úgy kell megválasztani, hogy a jármű a belátott távolságon belül megállítható legyen. Ehhez a veszély észlelésétől a megállásig megtett teljes utat kell figyelembe venni, nem csupán a fékezés alatti utat.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
+      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
+      "locator": "26. § (4)",
+      "fact": "A választott sebességnek lehetővé kell tennie a jármű megállítását a vezető által belátott távolságon belül és az adott körülmények között várható akadály előtt. A 45 méter a feladat saját helyzetadata.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-004",
+    "category": "hutMechanics",
+    "question": "Mivel kell a rögzítőféknek megtartania a leállított tehergépkocsit a vezető távollétében is?",
+    "options": ["Folyamatos légnyomással", "Folyamatos olajnyomással", "Állandó elektromos táplálással", "Mechanikus alkatrészekkel"],
+    "correct": 3,
+    "explanation": "A rögzítőféknek a rögzített állapotot kizárólag mechanikus alkatrészekkel kell fenntartania. Ez a megtartás módjára vonatkozik, nem arra, hogy a féket milyen energiával működtetik vagy oldják.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "30. § (7)",
+      "fact": "A rögzítő fékrendszer a vezető távollétében is teljesíti az előírt rögzítési hatásosságot, és kizárólag mechanikus alkatrészekkel tartja fenn a rögzített állapotot.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-005",
+    "category": "hutMechanics",
+    "question": "Tehergépkocsin tengelyenként eltérő szerkezetű abroncsokat használnak. Hová kell felszerelni a radiál abroncsokat?",
+    "options": ["Hátsó tengelyre", "Első tengelyre", "Hajtott tengelyre", "Kormányzott tengelyre"],
+    "correct": 0,
+    "explanation": "Eltérő szerkezetű abroncsok tengelyenkénti alkalmazásakor a radiál abroncsokat a hátsó tengelyre vagy tengelyekre kell szerelni. Ezt nem az dönti el, hogy melyik tengely hajtott.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "36. § (5), (7)",
+      "fact": "A személygépkocsitól eltérő gépjárművek tengelyein lehet eltérő szerkezetű abroncs, de ilyenkor a radiál abroncsokat a hátsó tengelyre vagy tengelyekre kell helyezni, a hajtott tengely helyétől függetlenül. Egy tengelyen a szerkezetnek azonosnak kell lennie.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-006",
+    "category": "hutChecks",
+    "question": "Egy N3 kategóriájú tehergépkocsi abroncsának átmérője 1 méter. Mennyi a futófelület mintázatának előírt legkisebb magassága?",
+    "options": ["1,6 mm", "3 mm", "2 mm", "4 mm"],
+    "correct": 1,
+    "explanation": "Az N3 kategóriában a 0,75 méternél nagyobb átmérőjű abroncs mintázatának a teljes futófelületen el kell érnie a 3 mm-t. Az 1,6 mm-es követelmény itt nem alkalmazható.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "36. § (4) a), b) ba)-bb)",
+      "fact": "Az M1, N1, O1 és O2 kategórián kívüli járműveken a 0,75 méternél nagyobb átmérőjű abroncs mintázatának teljes felületén legalább 3 mm magasság szükséges. Az 1 méteres átmérő saját feladatadat.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-007",
+    "category": "hutSafety",
+    "question": "Rakodás után poros lett a gépkocsivezető egyéni védőszemüvege. Kinek feladata a használótól elvárható tisztítás?",
+    "options": ["Munkavédelmi képviselőnek", "Foglalkozás-egészségügyi orvosnak", "Gépkocsivezetőnek", "Védőeszköz beszállítójának"],
+    "correct": 2,
+    "explanation": "A munkavállalónak rendeltetésszerűen kell használnia az egyéni védőeszközt, és gondoskodnia kell a tőle elvárható tisztításáról. Ez a kötelezettség a védőszemüveget használó gépkocsivezetőt terheli.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+      "title": "1993. évi XCIII. törvény a munkavédelemről",
+      "locator": "60. § (1) b)",
+      "fact": "A munkavállaló köteles az egyéni védőeszközt rendeltetésszerűen használni és a tőle elvárható tisztítását biztosítani.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-008",
+    "category": "hutSafety",
+    "question": "A tehergépkocsi előírt porral oltóját más oltóanyagú készülékkel helyettesítené. Melyik jellemzőnek kell legalább azonosnak lennie?",
+    "options": ["Oltóanyag tömegének", "Tartály térfogatának", "Üzemi nyomásnak", "Oltási teljesítménynek"],
+    "correct": 3,
+    "explanation": "Más oltóanyagú hordozható készülék akkor helyettesítheti az előírt készüléket, ha legalább azonos az oltási teljesítménye. Az oltóanyag azonos tömege önmagában nem teljesíti ezt a követelményt.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "107. § (1), (3)",
+      "fact": "Az előírt hordozható tűzoltó készülék más oltóanyagú hordozható készülékkel is kiváltható, ha az oltási teljesítmény legalább azonos.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-009",
+    "category": "hutCargo",
+    "question": "A megrakott tehergépkocsi össztömege megfelelő. Melyik adat szab határt annak, hová helyezhetők a raklapok?",
+    "options": ["Megengedett tengelyterhelés", "Motor névleges teljesítménye", "Sebességkorlátozó beállítása", "Üzemanyagtartály térfogata"],
+    "correct": 0,
+    "explanation": "A rakomány elosztásakor az össztömeghatáron belül is be kell tartani a megengedett legnagyobb és a szükséges legkisebb tengelyterhelést. A megfelelő össztömeg ezért önmagában nem igazolja a megfelelő elhelyezést.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "82/A. § (3)",
+      "fact": "A rakomány elosztásánál a megengedett maximális össztömeg mellett a megengedett maximális és a szükséges minimális tengelyterhelést is figyelembe kell venni.",
+      "readDate": "2026-11-28"
+    }
+  },
+  {
+    "sourceId": "HUTR-PILOT-010",
+    "category": "hutCargo",
+    "question": "A rakomány súlya 10 kN. Mekkora menetirányú erőnek kell ellenállnia a rögzítésnek az előírás szerint?",
+    "options": ["5 kN", "8 kN", "10 kN", "4 kN"],
+    "correct": 1,
+    "explanation": "Menetirányban a rakomány súlyának 0,8-szorosával kell számolni: 10 × 0,8 = 8 kN. Az 5 kN az oldalirányú és a menetiránnyal szembeni, 0,5-szörös követelménynek felelne meg.",
+    "source": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
+      "title": "6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről",
+      "locator": "82/A. § (2) a)-c)",
+      "fact": "A rakományrögzítésnek menetirányban a rakomány súlyának 0,8-szorosával, oldalirányban és menetiránnyal szemben a súly 0,5-szörösével egyenlő erőnek kell ellenállnia. A 10 kN saját feladatadat.",
+      "readDate": "2026-11-28"
+    }
+  }
+]

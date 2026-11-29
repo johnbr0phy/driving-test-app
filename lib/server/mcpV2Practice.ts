@@ -86,6 +86,7 @@ import '@/lib/v2/banks/sfpd1';
 import '@/lib/v2/banks/sfappbuilder';
 import '@/lib/v2/banks/cysa';
 import '@/lib/v2/banks/fortinse';
+import '@/lib/v2/banks/fmgadmin';
 import '@/lib/v2/banks/pentestplus';
 import '@/lib/v2/banks/securityx';
 import '@/lib/v2/banks/servicenowcsa';

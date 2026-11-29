@@ -3,7 +3,7 @@
 All questions are original and fact-mapped to primary text. No official samples, past papers, question pools, commercial prep or paid study text are used.
 
 ## Official outline and format
-- Singapore College of Insurance, Certification in General Insurance, https://www.scicollege.org.sg/Exam/ExamDetails/CGINM , fetched 2026-11-29. ComGI is a distinct 50-question single-answer module, 75 minutes, 70% minimum grade, one mark per correct answer and no deduction. English computer-screen, closed-book. Ten public chapter groups; liability parts I and II are combined in our provisional editorial category. Official topic weights are not published. Commercial GI Certification additionally requires BCP; this bank is ComGI practice only.
+- Singapore College of Insurance, Certification in General Insurance, https://www.scicollege.org.sg/Exam/ExamDetails/CGINM , fetched 2026-11-29. ComGI is a distinct 50-question single-answer module, 75 minutes, 70% minimum grade, one mark per correct answer and no deduction. English computer-screen, closed-book. Ten public chapter groups; liability parts I and II are combined in our editorial category. Official topic weights are not published. Commercial GI Certification additionally requires BCP; this bank is ComGI practice only.
 - SCI Important Regulatory Notice, https://www.scicollege.org.sg/docs/IMP_REGULATORY.pdf , fetched 2026-11-29. Document dated 2026-06-30, owner link updated 2026-07-03. Updates list other modules, not ComGI. No public ComGI future switch date established. Registered eBook version record is not publicly accessible and is not claimed to have been reviewed.
 
 ## Primary product texts, source screen
@@ -16,7 +16,7 @@ All questions are original and fact-mapped to primary text. No official samples,
 - Singapore MOM, Work Injury Compensation Insurance, https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/work-injury-compensation-insurance , fetched 2026-11-29. Employer policies, designated insurers, mandatory manual-worker cover, accurate occupational declarations and optional extensions.
 
 ## Scope and exclusions
-Source-depth screening is in progress. Intended 200 original items, four nonoverlapping 50-question practice tests and four training sets. Editorial weights, not SCI item allocations. Exact proprietary eBook contents and item style are not reproduced. No fees, fines, changing monetary limits, official test logistics questions, or product-specific deadlines will be tested. No claim of whole-qualification coverage or affiliation.
+Public source-depth screening supports 200 representative original items, four nonoverlapping 50-question practice tests and four training sets. Editorial weights, not SCI item allocations. Exact proprietary eBook contents and item style are not reproduced. No fees, fines, changing monetary limits, official test logistics questions, or product-specific deadlines will be tested. No claim of whole-qualification coverage or affiliation.
 
 ## Additional directly read primary sources
 - MOM WICA overview, https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/what-is-wica , fetched 2026-11-29. Compensation types and statutory alternative to civil litigation.

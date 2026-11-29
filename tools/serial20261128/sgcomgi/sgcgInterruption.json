@@ -32,5 +32,379 @@
       "locator": "Page4 indemnity period definition",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "SGCG-BI-003",
+    "category": "sgcgInterruption",
+    "question": "What must the property insurer have done for Etiqa Consequential Loss's material-damage proviso?",
+    "options": [
+      "Paid or admitted liability",
+      "Issued a renewal invitation",
+      "Completed a site inspection",
+      "Recorded a repair quotation"
+    ],
+    "explanation": "Etiqa requires the property to be insured against the damage and the property insurer to have paid or admitted liability. A survey or quotation alone does not meet that proviso.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page1 insuring proviso",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-004",
+    "category": "sgcgInterruption",
+    "question": "Which figure does Etiqa Consequential Loss multiply by the gross-profit rate for turnover loss?",
+    "options": [
+      "Shortfall against standard turnover",
+      "Total sales before the damage",
+      "Total repair expenditure incurred",
+      "Cash receipts during closure"
+    ],
+    "explanation": "The turnover-loss calculation applies the gross-profit rate to the damage-related shortfall against standard turnover. It does not reimburse all missing sales as profit.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 specificationI(a)",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-005",
+    "category": "sgcgInterruption",
+    "question": "What caps increased cost of working under Etiqa Consequential Loss Specification I?",
+    "options": [
+      "Gross profit on turnover preserved",
+      "Total turnover before the loss",
+      "Full value of damaged property",
+      "Annual wages before the incident"
+    ],
+    "explanation": "Eligible increased working cost is capped by the gross profit on the turnover reduction it avoids. Saving revenue does not justify spending beyond the specified economic limit.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 specificationI(b)",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-006",
+    "category": "sgcgInterruption",
+    "question": "In Etiqa's gross-profit definition, which stock figure is added to turnover?",
+    "options": [
+      "Closing stock",
+      "Opening stock",
+      "Maximum stock",
+      "Average stock"
+    ],
+    "explanation": "Etiqa adds closing stock to turnover, then deducts opening stock and specified working expenses. Confusing the stock dates reverses their effect on the calculation.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 GrossProfit definition",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-007",
+    "category": "sgcgInterruption",
+    "question": "Which expense class is deducted in Etiqa's insured gross-profit definition?",
+    "options": [
+      "Specified working expenses",
+      "Insured standing charges",
+      "Auditors' claim preparation fees",
+      "Replacement machinery costs"
+    ],
+    "explanation": "The formula deducts the working expenses identified in the schedule. Insured standing charges are not a substitute for that specified deduction.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 GrossProfit and SpecifiedWorkingExpenses",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-008",
+    "category": "sgcgInterruption",
+    "question": "How does Etiqa define turnover when customers have received trade discounts?",
+    "options": [
+      "Sales net of discounts allowed",
+      "Sales before discounts allowed",
+      "Sales plus discounts allowed",
+      "Sales less outstanding invoices"
+    ],
+    "explanation": "Turnover is the money paid or payable for delivered goods or rendered services, less discounts. Outstanding payment does not by itself remove an earned sale.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 Turnover definition",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-009",
+    "category": "sgcgInterruption",
+    "question": "Goods are delivered before a fire but payment is outstanding. How does Etiqa treat this revenue?",
+    "options": [
+      "Included as money payable",
+      "Included only when collected",
+      "Excluded until the next renewal",
+      "Excluded if stock was insured"
+    ],
+    "explanation": "Etiqa turnover includes amounts payable for goods sold and delivered. It is not restricted to cash already received.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 Turnover definition",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-010",
+    "category": "sgcgInterruption",
+    "question": "What is the unadjusted reference period for Etiqa's rate of gross profit?",
+    "options": [
+      "Previous financial year",
+      "Previous calendar quarter",
+      "Current indemnity period",
+      "Next projected financial year"
+    ],
+    "explanation": "The starting rate is that earned during the financial year immediately before the damage. Applicable trend adjustments then address changes in the business.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 RateOfGrossProfit",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-011",
+    "category": "sgcgInterruption",
+    "question": "For Etiqa Consequential Loss, which period supplies the annual turnover figure?",
+    "options": [
+      "Year before the incident",
+      "Last completed tax year",
+      "Scheduled indemnity period",
+      "Twelve months after repairs"
+    ],
+    "explanation": "Annual turnover means the twelve months immediately preceding the damage. That rolling period need not match the accounting year.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 AnnualTurnover",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-012",
+    "category": "sgcgInterruption",
+    "question": "A seasonal shop closes after a fire. What starts Etiqa's standard-turnover comparison?",
+    "options": [
+      "Corresponding prior-year period",
+      "Immediately preceding month",
+      "Average month since opening",
+      "First month after reopening"
+    ],
+    "explanation": "Standard turnover starts with the corresponding period in the previous twelve months. Using the immediately preceding month could ignore the business's seasonal pattern.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 StandardTurnover",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-013",
+    "category": "sgcgInterruption",
+    "question": "Why does Etiqa adjust the historical turnover and gross-profit figures for business trends?",
+    "options": [
+      "Estimate undisturbed trading",
+      "Revalue the damaged machinery",
+      "Replace the actual sales records",
+      "Match the premium paid last year"
+    ],
+    "explanation": "The adjustment aims to estimate results that would have occurred without the insured damage. It is not a property valuation or premium-matching exercise.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 trends adjustment",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-014",
+    "category": "sgcgInterruption",
+    "question": "During repairs, an Etiqa insured trades from temporary premises. How are those sales treated?",
+    "options": [
+      "Included in actual turnover",
+      "Added to the insured loss",
+      "Offset against repair costs",
+      "Ignored until the shop reopens"
+    ],
+    "explanation": "Sales elsewhere for the business's benefit count in actual turnover during the indemnity period. The location change does not make those continuing sales disappear.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 memo1",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-015",
+    "category": "sgcgInterruption",
+    "question": "Etiqa's gross-profit sum insured is below the required annual basis. What follows for a claim?",
+    "options": [
+      "Proportionate reduction",
+      "Automatic full-limit payment",
+      "Deduction of the premium",
+      "Replacement with a wages claim"
+    ],
+    "explanation": "Specification I reduces the amount payable proportionately when the gross-profit sum insured is inadequate. Reaching the sum insured is not the only effect of underinsurance.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 specificationI proviso",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-016",
+    "category": "sgcgInterruption",
+    "question": "For an indemnity period longer than twelve months, how is Etiqa's gross-profit insurance basis adjusted?",
+    "options": [
+      "Annual turnover is scaled upward",
+      "Gross-profit rate is halved",
+      "Annual turnover stays unchanged",
+      "Standing charges are excluded"
+    ],
+    "explanation": "The underinsurance basis uses a proportionately increased multiple of annual turnover when the maximum indemnity period exceeds twelve months. The gross-profit rate itself is not halved.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 specificationI proviso",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-017",
+    "category": "sgcgInterruption",
+    "question": "What does Etiqa's auditors' fees item reimburse in an interruption claim?",
+    "options": [
+      "Certifying accounting evidence",
+      "Routine statutory audit work",
+      "Negotiating the renewal premium",
+      "Designing replacement premises"
+    ],
+    "explanation": "The auditors' fees item covers reasonable costs of producing and certifying the required accounting details. It is not general cover for the business's annual audit.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 memo4",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-018",
+    "category": "sgcgInterruption",
+    "question": "Etiqa's insured leaves some standing charges uninsured. How does this affect increased working cost recovery?",
+    "options": [
+      "Only a specified proportion counts",
+      "Full recovery of extra cost",
+      "Conversion to a repair claim",
+      "Only saved wages become recoverable"
+    ],
+    "explanation": "Memo 2 restricts the additional expenditure brought into account by a ratio involving net profit and insured standing charges. Uninsured standing charges therefore affect the increased-cost calculation.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page4 memo2",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-019",
+    "category": "sgcgInterruption",
+    "question": "Which event avoids Etiqa Consequential Loss cover under its business-continuance condition?",
+    "options": [
+      "Permanent discontinuance",
+      "Temporary insured closure",
+      "Seasonal reduction in sales",
+      "Trading from temporary premises"
+    ],
+    "explanation": "Etiqa condition 7 distinguishes permanent discontinuance or winding up from an interruption followed by recovery. A temporary closure is the kind of situation the cover may address.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page2 condition7(a)",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-020",
+    "category": "sgcgInterruption",
+    "question": "A supplier shortage stops production without insured damage at the premises. What does basic Etiqa Consequential Loss require?",
+    "options": [
+      "Physical loss from a listed peril",
+      "A fall in sales revenue alone",
+      "An overdue customer invoice",
+      "A reduction in available workers"
+    ],
+    "explanation": "The basic wording requires interruption consequent on the specified damage at the insured premises. A supply interruption alone does not satisfy that grant.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page1 insuring clause",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-021",
+    "category": "sgcgInterruption",
+    "question": "Under Etiqa's dual-basis wages wording, which employees' remuneration is excluded from its wages definition?",
+    "options": [
+      "Employees accounted for as salaried",
+      "Employees receiving holiday pay",
+      "Employees with hourly remuneration",
+      "Employees paid during the closure"
+    ],
+    "explanation": "The wages definition excludes remuneration treated as salaries in the books. Holiday pay is included rather than being the dividing line.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page5 Wages definition",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-022",
+    "category": "sgcgInterruption",
+    "question": "For Etiqa's dual-basis wages cover, what links the rate of wages to the business?",
+    "options": [
+      "Wages divided by turnover",
+      "Wages as a proportion of assets",
+      "Wages compared with repair costs",
+      "Wages divided by the premium"
+    ],
+    "explanation": "The rate is based on wages in relation to turnover during the preceding financial year, with relevant adjustments. Asset values do not supply its denominator.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page5 RateOfWages",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-023",
+    "category": "sgcgInterruption",
+    "question": "Under Etiqa Consequential Loss, how should opening and closing stock be valued?",
+    "options": [
+      "Normal depreciated stock value",
+      "New-for-old replacement",
+      "Expected retail price",
+      "Historic purchase price throughout"
+    ],
+    "explanation": "The stock values follow the insured's normal accounting method with appropriate depreciation. The policy does not impose a universal new-for-old stock valuation.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 GrossProfit NB1",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-BI-024",
+    "category": "sgcgInterruption",
+    "question": "Which turnover decline is counted under Etiqa Consequential Loss's shortage definition?",
+    "options": [
+      "Decline attributable to the incident",
+      "Decline caused by a new competitor",
+      "Decline forecast before the incident",
+      "Decline from an unrelated seasonal dip"
+    ],
+    "explanation": "The shortage must result from the damage. The standard-turnover and trend provisions distinguish that loss from changes that would have happened anyway.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
+      "locator": "Page3 ShortageInTurnover; page4 trends",
+      "fetched": "2026-11-29"
+    }
   }
 ]

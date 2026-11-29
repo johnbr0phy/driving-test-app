@@ -146,14 +146,14 @@
   {
     "questionId": "NYCTLC-LIC-010",
     "category": "nycLicensing",
-    "question": "New York revokes a driver's chauffeur's license. What must happen to their TLC license?",
+    "question": "New York revokes a driver's chauffeur's license. When must the TLC license be surrendered?",
     "options": [
-      "Immediate surrender to TLC",
-      "Keep it at the base",
-      "Seek a restricted license",
-      "Retain it until expiration"
+      "To TLC immediately",
+      "To TLC within thirty days",
+      "After a separate TLC surrender order",
+      "With the next TLC renewal application"
     ],
-    "explanation": "TLC Chapter 80 requires immediate surrender of the TLC driver license when the New York chauffeur's license or New York driving privileges are revoked. Its printed expiration date does not postpone that duty.",
+    "explanation": "Chapter 80 requires immediate surrender of the TLC driver license when the New York chauffeur's license or New York driving privileges are revoked. A separate surrender order or renewal date is not the trigger.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-11(c)(4)"
@@ -162,14 +162,14 @@
   {
     "questionId": "NYCTLC-LIC-011",
     "category": "nycLicensing",
-    "question": "A TLC driver rents a privately registered car. What additional vehicle status is required for fares?",
+    "question": "Which agency's vehicle license must cover a rented sedan used for NYC fare-paying trips?",
     "options": [
-      "TLC licensing for for-hire use",
-      "Base rental approval",
-      "Commercial rental insurance",
-      "Named rental-driver status"
+      "NYC TLC",
+      "NYS DMV",
+      "NYC DOT",
+      "NYS DOT"
     ],
-    "explanation": "TLC Chapter 80 prohibits knowingly operating a vehicle for hire unless it is a licensed taxicab, for-hire vehicle or street hail livery. A driver's own TLC license does not license a rental car.",
+    "explanation": "Chapter 80 prohibits knowingly using a vehicle for hire unless it is a licensed taxicab, for-hire vehicle or street hail livery. The required Commission vehicle license is distinct from DMV registration and transportation-agency authorizations.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-11(d)"
@@ -386,14 +386,14 @@
   {
     "questionId": "NYCTLC-LIC-025",
     "category": "nycLicensing",
-    "question": "A renewing driver previously completed and certified trafficking-awareness training. What may replace repeating that training?",
+    "question": "For a previously certified driver, which alternative to repeating trafficking-awareness training does Chapter 80 specify?",
     "options": [
-      "Review approved materials and certify it",
-      "Submit the original certificate again",
-      "Obtain a base manager's yearly attestation",
-      "Attend a general defensive-driving class"
+      "Written-material review with certification",
+      "Provider interview with certification",
+      "Written assessment with certification",
+      "Prior-certificate resubmission with certification"
     ],
-    "explanation": "TLC Chapter 80 allows qualifying drivers to obtain and review the Commission's continuing sex-trafficking-awareness materials and certify doing so. Prior completion alone does not satisfy the continuing requirement.",
+    "explanation": "Chapter 80 permits a previously trained and certified driver to obtain and review the Commission's continuing trafficking-awareness materials and certify that review. It does not substitute an interview, assessment or resubmission of the prior certificate for this procedure.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-04(j)(7)(iii)"

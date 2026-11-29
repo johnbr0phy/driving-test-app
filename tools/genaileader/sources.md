@@ -383,3 +383,15 @@ Fetched 2026-11-29. Official primary source supporting the named objectives in o
 ## Current-source exclusions
 
 The Video Intelligence API appears in the owner outline but its live documentation announces deprecation on 2026-09-14 and shutdown on 2027-09-14. We exclude questions recommending it for new deployments. Generic sampling-parameter concepts do not imply every model permits every setting. Current evaluation documentation, including adaptive and static rubrics, supersedes obsolete evaluation taxonomy. Failed or redirect-only lookup pages were not used as fact evidence.
+
+## translate-text
+
+https://docs.cloud.google.com/translate/docs/translate-text
+
+Fetched 2026-11-29. Official documentation: plain-text language selection, document formatting preservation and its limitations. Retrieval SHA-256 665f51894b86487f24c502f8000f57a25166551b96c1bba5d46491568d4fdb5a.
+
+## translate-docs
+
+https://docs.cloud.google.com/translate/docs/advanced/translate-documents
+
+Fetched 2026-11-29. Official documentation: plain-text language selection, document formatting preservation and its limitations. Retrieval SHA-256 0fdb8867357db732b170ddb41ab309f1826efbe2fc2f12dc1feef9becffe1a97.

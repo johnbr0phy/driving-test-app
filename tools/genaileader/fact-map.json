@@ -1,8 +1,8 @@
 {
   "GAL-FUN-001": {
     "source": "glossary",
-    "locator": "clustering: humans can optionally supply meaning after examples are grouped",
-    "itemSha256": "86fd6a3e7d1b10775e8148c01b8ba8eeb2967238c5af309bec676cf7d80b5a1f"
+    "locator": "clustering",
+    "itemSha256": "bad6c28a6046035846f6290070461095f19d6c9433331a2295a0387582b29398"
   },
   "GAL-FUN-002": {
     "source": "glossary",
@@ -16,13 +16,13 @@
   },
   "GAL-FUN-004": {
     "source": "glossary",
-    "locator": "context window; token: may be smaller than a word or a whole word",
-    "itemSha256": "21e59b5499bd6d169d4375e794792c617350c10b83e70c1ec5f6120b54cbb316"
+    "locator": "context window; token",
+    "itemSha256": "9cdfb94d2e459ff76b6856fcc192c20ff3d37a1a91c8efb3420cdac06842496f"
   },
   "GAL-FUN-005": {
     "source": "overview",
-    "locator": "multiple modalities including images and audio",
-    "itemSha256": "236f36f56565b6a1265b1c17b7520c74d55656558ed72154f612bc5c2cbc3a6a"
+    "locator": "multiple modalities including text, images and audio; glossary multimodal model and multilingual language model",
+    "itemSha256": "d550b46ac47d1bc3e57f687007be23cbc5a9b1dd514380dec8aac1bff0f42ad5"
   },
   "GAL-FUN-006": {
     "source": "study",
@@ -41,8 +41,18 @@
   },
   "GAL-APP-003": {
     "source": "study",
-    "locator": "p7: Document Translation API",
-    "itemSha256": "9949d17704f6814312ea73f0338194dedd9d03b6a22f1520ebca146c4460c90c"
+    "locator": "p7 Document Translation; additional translation documentation needed for plain-text comparison",
+    "itemSha256": "9d7ef4822dfcd88c265f9ce68978fcc18f85bed08e39c58de98e87e2216a1ffb",
+    "supportingSources": [
+      {
+        "source": "translate-text",
+        "locator": "Advanced text translation; target/source languages"
+      },
+      {
+        "source": "translate-docs",
+        "locator": "Introduction: formatting and layout; scanned PDF limitations"
+      }
+    ]
   },
   "GAL-PLT-001": {
     "source": "modelgarden",
@@ -72,18 +82,18 @@
   },
   "GAL-PRM-001": {
     "source": "glossary",
-    "locator": "few-shot prompting: requires a lengthier prompt; context window",
-    "itemSha256": "9a5ebbd2cee35988b6ace24cf3efcbcd824e996389d0f2a2621bb13d5f5b3e67"
+    "locator": "few-shot prompting; context window",
+    "itemSha256": "c9879864e12cf69e2b08a0a85ebee22daffb0c527ab2ec995621e6a704e25a3f"
   },
   "GAL-PRM-002": {
     "source": "parameters",
-    "locator": "Top-P",
-    "itemSha256": "417023af63c59558276619a83af787c8e337ab06218fd1a39d870ecd9ff0649b"
+    "locator": "Top-P; original illustrative probability values",
+    "itemSha256": "a005d73d59d6169e840d02dfe5fa6d7ffdadd96ab47e0ef0357f07926c522947"
   },
   "GAL-QUA-001": {
     "source": "rag",
-    "locator": "Overview and data retrieval; glossary retrieval-augmented generation",
-    "itemSha256": "e2c97e9c7850e24a536e7ba1456907c69c295fd2de6faebc0cb623e73ece21aa"
+    "locator": "Retrieval and Generation",
+    "itemSha256": "7645b5143e80d1df507594e16e9c3022728f02b963bad5cc1e652004ae5748ec"
   },
   "GAL-QUA-002": {
     "source": "glossary",
@@ -108,8 +118,8 @@
   },
   "GAL-BUS-003": {
     "source": "scc",
-    "locator": "Overview: risk management; postures and policies; built-in/integrated/third-party findings. Outline4.2 explicitly names service; study10 describes posture visibility.",
-    "itemSha256": "63ec0928179757b2445b7a383061398353cc1578bf81a555ded05b642da84e53",
+    "locator": "Findings are records of threats or other issues that a service has found",
+    "itemSha256": "db5d1debc558047fc456a3dfce548034a41933325533429a23eaa6356f762908",
     "supportingSources": [
       {
         "source": "iam",

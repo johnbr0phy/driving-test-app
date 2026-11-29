@@ -1195,13 +1195,13 @@
     "questionId": "SGCG-LIA-038",
     "category": "sgcgLiability",
     "question": "Under AIG professional indemnity, which circumstance connects a confidentiality breach to its listed professional-liability cover?",
-    "optionA": "Disclosure in office lease negotiations",
+    "optionA": "Disclosure negotiating firm's own lease",
     "optionB": "Disclosure while advising a client",
-    "optionC": "Disclosure during staff recruitment",
-    "optionD": "Disclosure in supplier price talks",
+    "optionC": "Disclosure recruiting firm's own staff",
+    "optionD": "Disclosure buying firm's own supplies",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "AIG links the listed confidentiality exposure to performing or failing to perform professional services. Routine dealings as an employer, tenant or purchaser are not the provision of client advice."
+    "explanation": "AIG links the confidentiality exposure to performing or failing to perform professional services. The firm's own hiring, leasing and purchasing activities are specified here as its internal administration, not services performed for a client."
   },
   {
     "type": "SGCOMGI",
@@ -1320,14 +1320,14 @@
     "state": "ALL",
     "questionId": "SGCG-LIA-047",
     "category": "sgcgLiability",
-    "question": "Which consultancy expense fits MSIG D&O's public-relations feature after a claim creates adverse publicity?",
-    "optionA": "Product-launch publicity campaign",
-    "optionB": "Routine investor newsletter design",
-    "optionC": "Necessary crisis-response advice",
-    "optionD": "Annual brand-awareness research",
+    "question": "After a claim, which expenditure does MSIG's D&O public-relations expenses feature expressly describe?",
+    "optionA": "Venue hire for a press briefing",
+    "optionB": "Publicity campaign's media budget",
+    "optionC": "Crisis consultant's advisory fee",
+    "optionD": "Reprinting withdrawn press material",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "MSIG describes reasonable and necessary public-relations consultant fees to limit adverse publicity from a claim or crisis. Routine promotion and communications work are not the stated purpose."
+    "explanation": "MSIG expressly describes reasonable and necessary fees of a public-relations consultant to limit claim-related or crisis-related adverse publicity. The summary identifies those professional fees, rather than a general budget for every publicity expense."
   },
   {
     "type": "SGCOMGI",
@@ -1880,14 +1880,14 @@
     "state": "ALL",
     "questionId": "SGCG-MAR-019",
     "category": "sgcgMarine",
-    "question": "Under AVN1D, which defence rule applies to a groundless claim within the liability cover?",
-    "optionA": "Defence requires admitted liability",
-    "optionB": "Defence follows an adverse judgment",
-    "optionC": "Defence may precede proof of liability",
-    "optionD": "Defence requires an insured-funded trial",
+    "question": "Under AVN1D, a judgment exceeds the liability limit. How are approved defence costs allocated?",
+    "optionA": "Entirely to the insurer",
+    "optionB": "Entirely to the insured",
+    "optionC": "Proportionately between the parties",
+    "optionD": "To insurers within the unused limit",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "AVN1D permits and obliges insurers to handle covered claims even if groundless, false or fraudulent. Defence does not depend on first establishing or admitting the insured's liability."
+    "explanation": "AVN1D normally pays approved defence costs in addition to the liability settlement. When the judgment exceeds the limit, insurers pay the proportion of costs that the limit bears to the judgment, leaving the balance to the insured."
   },
   {
     "type": "SGCOMGI",
@@ -1950,14 +1950,14 @@
     "state": "ALL",
     "questionId": "SGCG-ENG-004",
     "category": "sgcgEngineering",
-    "question": "Under Etiqa Contractors' All Risks, which damage to contract works falls within the contractor's maintenance visits cover?",
-    "optionA": "Caused during original construction",
-    "optionB": "Caused by ordinary use after handover",
-    "optionC": "Caused by later tenant alterations",
-    "optionD": "Caused by contractual maintenance work",
+    "question": "Under Etiqa Contractors' All Risks, which maintenance-period damage falls within maintenance visits cover?",
+    "optionA": "Pipe ruptured by an old erection defect",
+    "optionB": "Pipe cracked by a falling tree",
+    "optionC": "Pipe broken by the building's user",
+    "optionD": "Pipe broken by contractual servicing",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The maintenance visits extension covers damage to contract works caused by the insured contractor while fulfilling contractual maintenance obligations. Damage merely occurring during the maintenance period is not enough."
+    "explanation": "The maintenance visits extension covers contract-works damage caused by the insured contractor in carrying out contractual maintenance. Damage occurring during the same period from an earlier construction defect or another cause does not meet that causal requirement."
   },
   {
     "type": "SGCOMGI",
@@ -2300,14 +2300,14 @@
     "state": "ALL",
     "questionId": "SGCG-PEC-013",
     "category": "sgcgPecuniary",
-    "question": "Under Etiqa Money Insurance, what applies to an otherwise uninsured empty safe damaged during attempted theft?",
-    "optionA": "Repair or replacement can be paid",
-    "optionB": "Cover requires money to be stolen",
-    "optionC": "Payment is limited to money inside",
-    "optionD": "Cover requires complete safe removal",
+    "question": "Under Etiqa Money Insurance, a theft-damaged safe has separate property cover. How does the safe-repair provision respond?",
+    "optionA": "Safe-repair promise does not apply",
+    "optionB": "Shares repair cost proportionately",
+    "optionC": "Pays above the other insurer's limit",
+    "optionD": "Pays before other property cover",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Etiqa Money Insurance covers repair or replacement of an otherwise uninsured safe damaged in connection with theft or attempted theft. The extension does not require money to have been inside or successfully stolen."
+    "explanation": "Etiqa's safe-repair promise applies to a safe or strongroom that is not otherwise insured. Separate property insurance therefore prevents that promise applying, rather than making it a contributing or excess layer."
   },
   {
     "type": "SGCOMGI",
@@ -2524,14 +2524,14 @@
     "state": "ALL",
     "questionId": "SGCG-FW-013",
     "category": "sgcgWorkers",
-    "question": "Which employment event automatically ends individual cover under Etiqa Foreign Workers Medical?",
-    "optionA": "Dismissal from employment",
-    "optionB": "Transfer to another department",
-    "optionC": "Paid annual leave",
-    "optionD": "Promotion to a supervisory role",
+    "question": "An employee resigns during Etiqa's medical-policy year. When does their cover terminate on employment grounds?",
+    "optionA": "Effective termination date",
+    "optionB": "Notice-of-resignation date",
+    "optionC": "Insurer's deletion processing date",
+    "optionD": "Policy anniversary after resignation",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Etiqa automatically terminates individual cover when employment terminates. An internal transfer, paid leave or promotion does not itself end employment, although other policy conditions still apply."
+    "explanation": "Etiqa ties automatic termination on employment grounds to the date employment terminates. Giving notice or processing a deletion does not replace that date; another automatic-termination event could end cover earlier."
   },
   {
     "type": "SGCOMGI",
@@ -2552,14 +2552,14 @@
     "state": "ALL",
     "questionId": "SGCG-FW-015",
     "category": "sgcgWorkers",
-    "question": "For Etiqa Foreign Workers Medical, which history supports prior knowledge despite no formal diagnosis?",
-    "optionA": "Family history without personal symptoms",
-    "optionB": "Normal screening before enrolment",
-    "optionC": "Distinct symptoms before enrolment",
-    "optionD": "First symptoms after cover began",
+    "question": "An undiagnosed illness caused clear symptoms before Etiqa cover. Which rule governs treatment during the first employment year?",
+    "optionA": "Exclusion starts at formal diagnosis",
+    "optionB": "Employer awareness is also required",
+    "optionC": "Pre-existing exclusion can apply",
+    "optionD": "Emergency admission removes exclusion",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Etiqa includes clear and distinct symptoms among the grounds for reasonable knowledge of a pre-existing illness. A formal diagnosis is not essential; family history alone is not a personal symptom or diagnosis."
+    "explanation": "Etiqa treats clear symptoms as evidence of reasonable knowledge even without a diagnosis. Its exclusion for known pre-existing conditions applies during the first 12 months with the same employer; knowledge by the worker can suffice without employer awareness."
   },
   {
     "type": "SGCOMGI",
@@ -2622,14 +2622,14 @@
     "state": "ALL",
     "questionId": "SGCG-GRP-004",
     "category": "sgcgGroup",
-    "question": "Under AIG Corporate Edge GPA, which payment enters the defined salary basis?",
-    "optionA": "Overtime payments for extra shifts",
-    "optionB": "Commission on completed sales",
+    "question": "Under AIG Corporate Edge GPA, which payment forms part of defined Basic Monthly Salary?",
+    "optionA": "Monthly overtime payments",
+    "optionB": "Monthly sales commissions",
     "optionC": "Annual performance bonus",
     "optionD": "Monthly variable component",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The definition includes the monthly variable component but excludes overtime, commission, dividends and bonuses. Not every payment appearing on a payslip is basic monthly salary."
+    "explanation": "AIG's Basic Monthly Salary definition includes the monthly variable component but excludes overtime, commissions, dividends and bonuses. The separate Annual Salary definition has different provisions and is not the basis asked about here."
   },
   {
     "type": "SGCOMGI",
@@ -2776,14 +2776,14 @@
     "state": "ALL",
     "questionId": "SGCG-GRP-015",
     "category": "sgcgGroup",
-    "question": "Under Singlife Corporate Travel, an incident occurs during cover on an earlier journey. Which date controls eligibility?",
-    "optionA": "Claim submission date",
-    "optionB": "Medical bill payment date",
-    "optionC": "Date the trip began",
-    "optionD": "Employer notification date",
+    "question": "Under Singlife Corporate Travel, a journey starts before inception but an accident falls within policy dates. Which timing controls eligibility?",
+    "optionA": "Accident date",
+    "optionB": "Claim submission date",
+    "optionC": "Journey departure date",
+    "optionD": "Date treatment begins",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The policy excludes trips that began before the period of insurance. An incident during the period does not by itself bring such a trip within cover."
+    "explanation": "Singlife excludes a trip that begins before the period of insurance even if the accident happens within that period. The journey's start, rather than the later incident or claim date, prevents this trip qualifying."
   },
   {
     "type": "SGCOMGI",

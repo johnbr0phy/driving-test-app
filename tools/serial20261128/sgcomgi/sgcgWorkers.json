@@ -206,14 +206,14 @@
   {
     "questionId": "SGCG-FW-013",
     "category": "sgcgWorkers",
-    "question": "Which employment event automatically ends individual cover under Etiqa Foreign Workers Medical?",
+    "question": "An employee resigns during Etiqa's medical-policy year. When does their cover terminate on employment grounds?",
     "options": [
-      "Dismissal from employment",
-      "Transfer to another department",
-      "Paid annual leave",
-      "Promotion to a supervisory role"
+      "Effective termination date",
+      "Notice-of-resignation date",
+      "Insurer's deletion processing date",
+      "Policy anniversary after resignation"
     ],
-    "explanation": "Etiqa automatically terminates individual cover when employment terminates. An internal transfer, paid leave or promotion does not itself end employment, although other policy conditions still apply.",
+    "explanation": "Etiqa ties automatic termination on employment grounds to the date employment terminates. Giving notice or processing a deletion does not replace that date; another automatic-termination event could end cover earlier.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
       "locator": "Page 10: General Condition 13(c)",
@@ -240,17 +240,17 @@
   {
     "questionId": "SGCG-FW-015",
     "category": "sgcgWorkers",
-    "question": "For Etiqa Foreign Workers Medical, which history supports prior knowledge despite no formal diagnosis?",
+    "question": "An undiagnosed illness caused clear symptoms before Etiqa cover. Which rule governs treatment during the first employment year?",
     "options": [
-      "Distinct symptoms before enrolment",
-      "Family history without personal symptoms",
-      "Normal screening before enrolment",
-      "First symptoms after cover began"
+      "Pre-existing exclusion can apply",
+      "Exclusion starts at formal diagnosis",
+      "Employer awareness is also required",
+      "Emergency admission removes exclusion"
     ],
-    "explanation": "Etiqa includes clear and distinct symptoms among the grounds for reasonable knowledge of a pre-existing illness. A formal diagnosis is not essential; family history alone is not a personal symptom or diagnosis.",
+    "explanation": "Etiqa treats clear symptoms as evidence of reasonable knowledge even without a diagnosis. Its exclusion for known pre-existing conditions applies during the first 12 months with the same employer; knowledge by the worker can suffice without employer awareness.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
-      "locator": "Page 3: Pre-existing Illness",
+      "locator": "Page 3: Pre-existing Illness; page 7: General Exclusion 21",
       "fetched": "2026-11-29"
     }
   },

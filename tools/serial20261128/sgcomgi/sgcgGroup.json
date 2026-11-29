@@ -53,14 +53,14 @@
   {
     "questionId": "SGCG-GRP-004",
     "category": "sgcgGroup",
-    "question": "Under AIG Corporate Edge GPA, which payment enters the defined salary basis?",
+    "question": "Under AIG Corporate Edge GPA, which payment forms part of defined Basic Monthly Salary?",
     "options": [
       "Monthly variable component",
-      "Overtime payments for extra shifts",
-      "Commission on completed sales",
+      "Monthly overtime payments",
+      "Monthly sales commissions",
       "Annual performance bonus"
     ],
-    "explanation": "The definition includes the monthly variable component but excludes overtime, commission, dividends and bonuses. Not every payment appearing on a payslip is basic monthly salary.",
+    "explanation": "AIG's Basic Monthly Salary definition includes the monthly variable component but excludes overtime, commissions, dividends and bonuses. The separate Annual Salary definition has different provisions and is not the basis asked about here.",
     "source": {
       "url": "https://www.aig.sg/content/dam/aig/apac/singapore/documents/other/corporate-edge-group-personal-accident-policy-wordings-10th-Oct-2025.pdf",
       "locator": "SGAH CGU GPA202510, page 5, Basic Monthly Salary",
@@ -240,17 +240,17 @@
   {
     "questionId": "SGCG-GRP-015",
     "category": "sgcgGroup",
-    "question": "Under Singlife Corporate Travel, an incident occurs during cover on an earlier journey. Which date controls eligibility?",
+    "question": "Under Singlife Corporate Travel, a journey starts before inception but an accident falls within policy dates. Which timing controls eligibility?",
     "options": [
-      "Date the trip began",
+      "Journey departure date",
+      "Accident date",
       "Claim submission date",
-      "Medical bill payment date",
-      "Employer notification date"
+      "Date treatment begins"
     ],
-    "explanation": "The policy excludes trips that began before the period of insurance. An incident during the period does not by itself bring such a trip within cover.",
+    "explanation": "Singlife excludes a trip that begins before the period of insurance even if the accident happens within that period. The journey's start, rather than the later incident or claim date, prevents this trip qualifying.",
     "source": {
       "url": "https://singlife.com/content/dam/public/sg/documents/lifestyle-insurance/singlife-travel-insurance/policy-documents/corporate-travel-insurance-policy.pdf",
-      "locator": "December 2025, printed page 32, General Exclusion 21",
+      "locator": "December 2025, printed page 32, General Exception 21",
       "fetched": "2026-11-29"
     }
   },
@@ -267,7 +267,7 @@
     "explanation": "The curtailment section deducts refunds in any form. A voucher can therefore reduce the recoverable amount even though it is not a cash refund.",
     "source": {
       "url": "https://singlife.com/content/dam/public/sg/documents/lifestyle-insurance/singlife-travel-insurance/policy-documents/corporate-travel-insurance-policy.pdf",
-      "locator": "December 2025, printed page 19, Section 10",
+      "locator": "Printed page 18 (PDF page 20), Section 10 Trip interruption, special conditions",
       "fetched": "2026-11-29"
     }
   }

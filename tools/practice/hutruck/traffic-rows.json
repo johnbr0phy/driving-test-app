@@ -502,7 +502,7 @@
   {
     "sourceId": "HUTR-TRA-026",
     "category": "hutTraffic",
-    "question": "Az Ön előtt haladó jármű már jelzi előzési szándékát. Mikor kezdheti meg a megelőzését?",
+    "question": "Az elöl haladó jelzi előzési szándékát. Melyik feltétel hiányzik még a megelőzéséhez, ha a többi teljesül?",
     "options": [
       "Ha az elöl haladót hangjelzéssel figyelmeztette",
       "Ha az elöl haladó visszavonta előzési szándékát",
@@ -742,15 +742,15 @@
   {
     "sourceId": "HUTR-TRA-038",
     "category": "hutTraffic",
-    "question": "A tehergépkocsin külön munkahely-megvilágító lámpa van. Melyik helyzetben tiltja annak használatát a KRESZ?",
+    "question": "Sötétben, lakott területen kívüli üres úton halad. Melyik lámpa használatát tiltja a KRESZ mozgó járművön?",
     "options": [
-      "Sötétben végzett állóhelyi munkánál",
-      "A jármű mozgása közben",
-      "Álló jármű rakodása közben",
-      "Nappali állóhelyi munkánál"
+      "Tompított fényszóróét",
+      "Munkahely-megvilágító lámpáét",
+      "Távolsági fényszóróét",
+      "Első helyzetjelző lámpáét"
     ],
     "correct": 1,
-    "explanation": "Mozgó járművön munkahely-megvilágító lámpát használni tilos. Ez nem közúti menetvilágítás.",
+    "explanation": "A KRESZ mozgó járművön tiltja a munkahely-megvilágító lámpát és a keresőlámpát. A menetvilágításra szolgáló felsorolt lámpákra más használati szabályok vonatkoznak.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
@@ -1062,15 +1062,15 @@
   {
     "sourceId": "HUTR-DRV-006",
     "category": "hutDriving",
-    "question": "Egy autó közvetlenül a Scania elé sorol, az AEB még nem figyelmeztet. Hogyan értelmezze ezt?",
+    "question": "Egy autó közvetlenül a Scania elé sorol. Melyik feltételhez köti a kézikönyv az AEB általi felismerését?",
     "options": [
-      "Az autó sebessége már megfelelőnek bizonyult",
-      "Az autó felismerése még késhet",
-      "A szükséges fékutat már ellenőrizte a rendszer",
-      "Az ütközési veszélyt már kizárta a rendszer"
+      "Besorolás előtti irányjelzéshez",
+      "Belépéshez az azonosítási zónába",
+      "Azonos menetsebesség eléréséhez",
+      "Féklámpájának felvillanásához"
     ],
     "correct": 1,
-    "explanation": "A közvetlenül besoroló autót az AEB csak az azonosítási zónába érkezve ismerheti fel. A figyelmeztetés hiánya ezért nem igazolja a biztonságos távolságot; a vezetőnek önállóan kell felmérnie a helyzetet és szükség szerint fékeznie.",
+    "explanation": "A Scania szerint a közvetlenül besoroló jármű csak az azonosítási zónába érkezve ismerhető fel. A rendszer nem az irányjelző vagy a féklámpa jelzésére alapozza ezt a feltételt.",
     "source": {
       "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
       "title": "Scania driver manual extracts",
@@ -1224,10 +1224,10 @@
     "category": "hutDriving",
     "question": "Az úton mélyebb vízréteg alakul ki, a jármű sebessége változatlan. Hogyan változik a vízenfutás kockázata?",
     "options": [
-      "Csökken a víz nagyobb tömege miatt",
-      "Nő a vastagabb vízréteg miatt",
-      "Csökken az abroncs hűlése miatt",
-      "Csak a levegő hőmérsékletétől függ"
+      "Változatlan marad",
+      "Növekszik",
+      "Csökken",
+      "Csak gyorsításkor növekszik"
     ],
     "correct": 1,
     "explanation": "A vízenfutás esélyét a több víz önmagában is növeli; nem csak a sebesség növelése számít. A sebességet ezért a megváltozott útviszonyokhoz kell igazítani.",
@@ -1282,20 +1282,20 @@
   {
     "sourceId": "HUTR-DRV-017",
     "category": "hutDriving",
-    "question": "A Volvo melyik sebességválasztási hibát emeli ki a kanyarban, sebességhatár alatt bekövetkező felborulások okaként?",
+    "question": "A Volvo Dynamic Steeringre épülő Stability Assist a megcsúszás korai jeleit érzékeli. Hogyan avatkozik be?",
     "options": [
-      "A körülményekhez túl gyors haladást",
-      "A felkapcsoláshoz túl lassú haladást",
-      "A motorfék használatához túl lassú haladást",
-      "A visszakapcsoláshoz túl gyors haladást"
+      "Ellenirányú kormányzással",
+      "Egyes kerékfékek működtetésével",
+      "Motor forgatónyomatékának csökkentésével",
+      "Pótkocsi fékeinek működtetésével"
     ],
     "correct": 0,
-    "explanation": "A megengedett legnagyobb sebesség alatti haladás is lehet túl gyors az adott helyzetben. A Volvo baleseti összefoglalója ezt a felborulások egyik gyakori okaként írja le.",
+    "explanation": "A Volvo Stability Assist korai megcsúszásnál ellenkormányzással segít visszanyerni az irányítást. Az egyes kerekek fékezése és a motor nyomatékának csökkentése a leírásban az ESC beavatkozása.",
     "source": {
       "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/news-stories/insights/articles/2023/aug/whitepaper-guide/how-to-reduce-the-risk-of-common-truck-accidents-wp-eng.pdf",
       "title": "Volvo Trucks: How to reduce the risk of common truck accidents, 2023",
-      "locator": "5. oldal: Vehicle rollovers, Common causes",
-      "fact": "A Volvo szerint a felborulások gyakori oka az adott helyzethez túl nagy sebesség, ami a táblázott sebességhatár átlépése nélkül is előfordulhat.",
+      "locator": "5. oldal (PDF page 4), Vehicle rollovers, Stability Assist",
+      "fact": "A Volvo Dynamic Steeringre épülő Stability Assist korán észleli a megcsúszás jeleit és ellenkormányoz. A szomszédos leírás ESC nyomatékcsökkentést/kerékfékezést, Stretch brake pótkocsifékezést ír le.",
       "readDate": "2026-11-28"
     }
   },

@@ -162,20 +162,20 @@
   {
     "sourceId": "HUTR-SAF-009",
     "category": "hutSafety",
-    "question": "Veszélyes üzemzavart észlel rakodás közben. Mikor kell erről tájékoztatnia a munkáltatót a dolgozónak?",
+    "question": "A dolgozó veszélyes üzemzavart észlel. Kit tájékoztat azonnal, és kitől kér intézkedést, ha nem tudja elhárítani?",
     "options": [
-      "A műszak átadásakor",
-      "A napi fuvar befejezésekor",
-      "Haladéktalanul",
-      "Az ismételt előforduláskor"
+      "Hatóságot tájékoztatja, munkáltatótól kér",
+      "Gyártót tájékoztatja, felettesétől kér",
+      "Munkáltatót tájékoztatja, felettesétől kér",
+      "Munkáltatót tájékoztatja, hatóságtól kér"
     ],
     "correct": 2,
-    "explanation": "A veszélyt jelentő rendellenességről a munkáltatót azonnal tájékoztatni kell. A dolgozó a tőle elvárható módon megszünteti azt, vagy intézkedést kér felettesétől.",
+    "explanation": "A munkavédelmi törvény szerint a munkáltatót kell azonnal tájékoztatni. A dolgozó a tőle elvárható módon megszünteti a hibát, vagy intézkedést kér a felettesétől.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
       "title": "1993. évi XCIII. törvény a munkavédelemről",
       "locator": "60. § (1) g)",
-      "fact": "A veszélyt jelentő rendellenességről, üzemzavarról a munkáltatót azonnal tájékoztatni kell.",
+      "fact": "60. § (1) g): a munkáltató azonnali tájékoztatása mellett a dolgozó a hibát tőle elvárhatóan megszünteti, vagy erre intézkedést kér a felettesétől.",
       "readDate": "2026-11-28"
     }
   },
@@ -242,55 +242,55 @@
   {
     "sourceId": "HUTR-SAF-013",
     "category": "hutSafety",
-    "question": "Az új dolgozó még nem sajátította el az előírt biztonsági ismereteket. Milyen foglalkoztatás nem megengedett?",
+    "question": "Milyen tartalommal kell írásban rögzíteni a tehergépkocsi-vezető munkavédelmi oktatásának elvégzését a törvény szerint?",
     "options": [
-      "Felügyelt betanulás",
-      "Elméleti képzés",
-      "Önálló munkavégzés",
-      "Felügyelt gyakorlás"
+      "Óraszámmal és oktatói bizonyítvánnyal",
+      "Vizsgaeredménnyel és oktatói aláírással",
+      "Tematikával és a résztvevők aláírásával",
+      "Tematikával és munkáltatói bélyegzővel"
     ],
     "correct": 2,
-    "explanation": "Az előírt munkavédelmi ismeretek megszerzéséig a dolgozó önállóan nem foglalkoztatható. Ez nem zárja ki a felügyelt betanulást.",
+    "explanation": "A munkavédelmi törvény az oktatás tematikáját és a résztvevők aláírását követeli meg az írásos rögzítésben. Az oktatói aláírás vagy a munkáltatói bélyegző nem helyettesíti a résztvevők aláírását.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
       "title": "1993. évi XCIII. törvény a munkavédelemről",
-      "locator": "55. § (2)",
-      "fact": "Az előírt ismeretek megszerzéséig a munkavállaló önállóan nem foglalkoztatható.",
+      "locator": "55. § (1)",
+      "fact": "Az oktatás elvégzését a tematika megjelölésével és a résztvevők aláírásával ellátva írásban kell rögzíteni.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-SAF-014",
     "category": "hutSafety",
-    "question": "A rakodóhely dolgozója nem tagja a mentőcsapatnak. Melyik tervrészt kell vele ismertetni a munkavédelmi törvény szerint?",
+    "question": "Milyen szaktevékenységnek minősül a rakodóhely mentési tervének elkészítése a munkavédelmi törvény szerint?",
     "options": [
-      "Vállalat összes telephelyének tervét",
-      "Mentőcsapat belső feladatmegosztását",
-      "Tűzoltóság felvonulási útvonalait",
-      "Munkahelyére vonatkozó részt"
+      "Munkabiztonsági és tűzvédelmi",
+      "Munkaegészségügyi és környezetvédelmi",
+      "Tűzvédelmi és vagyonvédelmi",
+      "Munkabiztonsági és munkaegészségügyi"
     ],
     "correct": 3,
-    "explanation": "A mentési terv munkahelyre vonatkozó részét minden érintett dolgozóval ismertetni kell. Ez a kötelezettség nem függ attól, hogy a dolgozót kijelölték-e mentési feladatra.",
+    "explanation": "A mentési terv elkészítését a törvény munkabiztonsági és munkaegészségügyi szaktevékenységnek minősíti. A terv nem csupán tűzesetekre vonatkozik, ezért a tűzvédelmi szakterület megnevezése nem helyettesíti ezt.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
       "title": "1993. évi XCIII. törvény a munkavédelemről",
-      "locator": "45. § (1)-(2)",
-      "fact": "A mentési terv munkahelyre vonatkozó részét minden érintett munkavállalóval ismertetni kell.",
+      "locator": "45. § (1), (3)",
+      "fact": "A mentési terv elkészítése munkabiztonsági és munkaegészségügyi szaktevékenység.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-SAF-015",
     "category": "hutSafety",
-    "question": "Egyenlőtlenül terhelt láda kézi mozgatása előtt milyen adatot ír elő a rendelet a tömegen kívül?",
+    "question": "Egyenlőtlenül terhelt láda kézi mozgatása előtt miről kell lehetőség szerint pontos tájékoztatást adni a tömegen kívül?",
     "options": [
-      "Súlypontját vagy nehezebb oldalát",
-      "Térfogatát és külső méreteit",
-      "Fogantyúi közötti távolságát",
-      "Burkolatának felületi érdességét"
+      "Súlypontjáról vagy nehezebb oldaláról",
+      "Térfogatáról és külső méreteiről",
+      "Fogantyúi közötti távolságáról",
+      "Burkolatának felületi érdességéről"
     ],
     "correct": 0,
-    "explanation": "A kézi tehermozgatásról szóló rendelet egyenlőtlen tehereloszlásnál a súlypontról vagy a legnehezebb oldalról kér a lehető legpontosabb előzetes tájékoztatást. Más kezelési jellemzők is számíthatnak, de nem helyettesítik ezt az adatot.",
+    "explanation": "A kézi tehermozgatásról szóló rendelet szerint lehetőség szerint pontos előzetes tájékoztatás kell a súlypontról vagy a legnehezebb oldalról is. Más kezelési jellemzők nem helyettesítik ezt az adatot.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B",
       "title": "25/1998. (XII. 27.) EüM rendelet a kézi tehermozgatásról",
@@ -302,20 +302,20 @@
   {
     "sourceId": "HUTR-SAF-016",
     "category": "hutSafety",
-    "question": "A dolgozó nem emel. Melyik rakodási művelet lehet mégis hátsérülési kockázattal járó kézi tehermozgatás?",
+    "question": "Melyik intézkedést helyezi első helyre a kézi tehermozgatás kockázatának kezelésében az erre vonatkozó rendelet?",
     "options": [
-      "Teher emelése villástargoncával",
-      "Nehéz láda helyben megtartása",
-      "Teher emelése daruvezérlővel",
-      "Rakomány továbbítása futószalaggal"
+      "Emelési technika oktatását",
+      "Gépesített anyagmozgatás bevezetését",
+      "Gyakoribb pihenők beiktatását",
+      "Teherelosztást több dolgozó között"
     ],
     "correct": 1,
-    "explanation": "A kézi tehermozgatás fogalmába a teher tartása is beletartozik, ha a teher jellemzői vagy az ergonómiai feltételek hátsérülést okozhatnak. Nem szükséges hozzá felemelés vagy helyváltoztatás.",
+    "explanation": "A rendelet elsőként a kézi tehermozgatás kiküszöbölését írja elő műszaki vagy szervezési intézkedéssel. Ha ez nem oldható meg, a megmaradó kockázatot a lehető legkisebbre kell csökkenteni.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B",
       "title": "25/1998. (XII. 27.) EüM rendelet a kézi tehermozgatásról",
-      "locator": "2. § a)",
-      "fact": "A 2. § a) szerint a munkavállaló által végzett, hátsérülési kockázattal járó teher-tartás is kézi tehermozgatás; a fogalom nem korlátozódik emelésre.",
+      "locator": "3. § (1) a)-b)",
+      "fact": "A munkáltató műszaki, illetve szervezési intézkedésekkel kiküszöböli a kézi tehermozgatást; ha ez nem oldható meg, a kockázatot a lehető legkisebbre csökkenti. Gépesítés saját példája a műszaki kiküszöbölésnek.",
       "readDate": "2026-11-28"
     }
   },
@@ -406,7 +406,7 @@
     "options": [
       "Emelési magasság növekedését",
       "Emelési pont oldalra csúszását",
-      "Jármű lassú lesüllyedését",
+      "Jármű lesüllyedését",
       "Jármű tengely körüli elfordulását"
     ],
     "correct": 2,
@@ -422,40 +422,40 @@
   {
     "sourceId": "HUTR-SAF-022",
     "category": "hutSafety",
-    "question": "A MAN TG3 kerékcseréjekor a jármű már emelőn áll. Melyik műveletet tiltja az útmutató?",
+    "question": "Milyen felületkezelést ír elő a MAN TG3 a kerékanyák és kerékcsavarmenetek számára kerékcserénél?",
     "options": [
-      "Kerékanyák lecsavarását",
-      "Központosító hüvelyek felhelyezését",
-      "Kerék lehúzását a hüvelyeken",
-      "Motor beindítását"
+      "Vékony motorolajréteg felvitelét",
+      "Rézpaszta felvitelét a menetre",
+      "Vízálló zsír vékony felvitelét",
+      "Olaj és zsír nélkül hagyást"
     ],
     "correct": 3,
-    "explanation": "Megemelt járműnél a MAN tiltja a motor beindítását és a felépítmény mozgatását. A kerékanyák eltávolítása és a kerék központosító hüvelyeken történő lehúzása a megfelelően előkészített kerékcsere része.",
+    "explanation": "A MAN tiltja a kerékanyák, kerékcsavarok és meneteik olajozását vagy zsírozását. A kenés miatt a kötés fellazulhat, és a csavar vagy a menet megsérülhet.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
-      "locator": "pp. 94 and 98, Wheel changing and tyre pressures",
-      "fact": "A 94. oldal tiltja a motor indítását vagy a felépítmény mozgatását megemelt járműnél. A 98. oldal a kerékcsere lépései között írja elő a központosító hüvelyek felhelyezését, a maradék anyák lecsavarását és a kerék lehúzását.",
+      "locator": "94. oldal, Risk of accident due to lubricated wheel nuts or wheel studs",
+      "fact": "A MAN tiltja a kerékanyák, kerékcsavarok és kerékcsavarmenetek olajozását vagy zsírozását.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-SAF-023",
     "category": "hutSafety",
-    "question": "Mi okozhat égési sérülést a forró motor hűtőfolyadék-betöltő sapkájának hirtelen levételekor a Scania útmutatója szerint?",
+    "question": "Scania motor mellett egy acél segédkeretet hegesztenek. Hová kell csatlakoztatni a hegesztő testcsipeszét az útmutató szerint?",
     "options": [
-      "Kicsapó folyadék és gőz",
-      "Beszívott külső levegő",
-      "Forró olaj visszaáramlása",
-      "Megnövekvő üzemanyagnyomás"
+      "Segédkeretre, a varrat közelébe",
+      "Motorblokkra, a tartóbak közelébe",
+      "Generátorházra, a rögzítőfülnél",
+      "Akkumulátor negatív pólusára"
     ],
     "correct": 0,
-    "explanation": "A nyomás alatt álló forró hűtőrendszerből folyadék és gőz csaphat ki. A Scania ezért tiltja a sapka forró motornál történő felnyitását; elkerülhetetlen nyitásnál előbb lassan kell leengedni a nyomást.",
+    "explanation": "A testcsipeszt a hegesztendő alkatrész közelében kell csatlakoztatni, nem a motorra. A Scania azt is tiltja, hogy a hegesztőáram csapágyon haladjon át.",
     "source": {
       "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
       "title": "Scania DC13 PDE kezelési kézikönyv, 15.0, 2026",
-      "locator": "11. oldal, Cooling system",
-      "fact": "Hot coolant and steam may spray out and cause burns; never open the coolant filler cap when the engine is hot.",
+      "locator": "12. oldal, Electric welding",
+      "fact": "A hegesztő testcsipeszét a hegesztendő alkatrész közelében kell csatlakoztatni; nem a motorra és nem úgy, hogy az áram csapágyon haladhasson át. A segédkeret saját alkalmazási példa.",
       "readDate": "2026-11-28"
     }
   },
@@ -482,20 +482,20 @@
   {
     "sourceId": "HUTR-SAF-025",
     "category": "hutSafety",
-    "question": "Milyen tartályban kell tárolni az egészségre veszélyes vegyszereket a Scania biztonsági útmutatójának előírása szerint?",
+    "question": "Melyik maró anyag miatt szükséges szem- és bőrvédelem az ólomakkumulátor kezelésénél a Scania útmutatója szerint?",
     "options": [
-      "Jelölt, élelmiszeripari minősítésűben",
-      "Lezárt, raktári számmal ellátottban",
-      "Jóváhagyott, egyértelműen jelöltben",
-      "Jelölt, hőálló falú zárhatóban"
+      "Sósav",
+      "Foszforsav",
+      "Kénsav",
+      "Salétromsav"
     ],
     "correct": 2,
-    "explanation": "A Scania jóváhagyott, egyértelműen jelölt tartályt ír elő, illetéktelenek számára nem hozzáférhető helyen. A tartály tisztasága vagy átlátszósága önmagában nem elegendő.",
+    "explanation": "A Scania biztonsági útmutatója szerint az akkumulátor erősen maró kénsavat tartalmaz. Kezelésekor a szemet, a bőrt és a ruházatot védeni kell.",
     "source": {
       "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
       "title": "Scania DC13 PDE kezelési kézikönyv, 15.0, 2026",
-      "locator": "10. oldal, Chemicals",
-      "fact": "Store hazardous chemicals in approved and clearly marked containers, inaccessible to unauthorised persons.",
+      "locator": "12. oldal, Batteries",
+      "fact": "A Scania DC13 PDE biztonsági útmutatója erősen maró kénsavat nevez meg az akkumulátorban, és szem-, bőr- és ruhavédelmet ír elő.",
       "readDate": "2026-11-28"
     }
   },
@@ -564,13 +564,13 @@
     "category": "hutSafety",
     "question": "Ki köteles a hegesztés befejezése után a helyszínt és környezetét tűzvédelmi szempontból átvizsgálni?",
     "options": [
-      "Következő műszak vezetője",
-      "Telephelyre érkező fuvarozó",
+      "Munkát közvetlenül irányító vezető",
+      "Engedély feltételeit meghatározó személy",
       "Munkát végző személyek",
-      "Ügyeletes tűzoltóság tagjai"
+      "Helyszínt átvevő létesítményvezető"
     ],
     "correct": 2,
-    "explanation": "A tűzveszélyes tevékenységet végzők vizsgálják át a helyszínt és környezetét, és megszüntetik a tüzet okozó körülményeket. Ez a munka befejezéséhez tartozik, nem a következő műszak feladata.",
+    "explanation": "Az OTSZ a munkát végző személyekre bízza a helyszín és környezete átvizsgálását, valamint a tüzet okozó körülmények megszüntetését. A közvetlen irányító a helyszín átadásában kap külön feladatot.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A",
       "title": "54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat",
@@ -742,12 +742,12 @@
   {
     "sourceId": "HUTR-CAR-006",
     "category": "hutCargo",
-    "question": "A rakományt a homlokfal támasztja meg. Melyik adatot kell alapul venni e megtámasztás teherbírásához?",
+    "question": "A rakományt a homlokfalnak támasztva rögzítik. Melyik jellemző figyelembevételét írja elő ehhez a műszaki rendelet?",
     "options": [
-      "Jármű teljes hasznos teherbírását",
-      "Homlokfal igazolt szilárdságát",
-      "Hátsó tengely megengedett terhelését",
-      "Rögzítőhevederek összes szakítóerejét"
+      "Homlokfal teljes magasságáét",
+      "Homlokfal szilárdságáét",
+      "Homlokfal saját tömegéét",
+      "Homlokfal lemezvastagságáét"
     ],
     "correct": 1,
     "explanation": "A rögzítéshez használt homlokfal, oldalfal, rakonca és rögzítési pont szilárdsági követelményeit figyelembe kell venni. A fal puszta jelenléte nem igazolja, hogy a terhelést elviseli.",
@@ -762,20 +762,20 @@
   {
     "sourceId": "HUTR-CAR-007",
     "category": "hutCargo",
-    "question": "A rakományegységek közt üres tér marad. Melyik megoldás alkalmas az előírás szerint ennek kitámasztására?",
+    "question": "Melyik megoldás alkalmazása önmagában nem elegendő a rakomány megfelelő rögzítéséhez a műszaki rendelet szerint?",
     "options": [
-      "Csomagolófólia kifeszítése a hézag fölé",
-      "Ponyva ráterítése a hézagos sorokra",
-      "Terhelést felvevő térkitöltő behelyezése",
-      "Heveder alatti élvédő áthelyezése"
+      "Megfogószerkezetes rögzítés",
+      "Közvetlen kikötözés",
+      "Csúszásgátló alátét elhelyezése",
+      "Torlaszolásos rögzítés"
     ],
     "correct": 2,
-    "explanation": "A rendelet megengedi az üres terek erre alkalmas anyaggal történő kitöltését az elmozdulás megakadályozására. A csomagolófólia, a ponyva és a heveder élvédője nem a hézagot kitámasztó elem.",
+    "explanation": "A műszaki rendelet külön kimondja, hogy a csúszásgátló alátét önmagában nem elegendő. A többi felsorolt módszer alkalmazható, ha a szükséges rögzítőerőket és a többi biztonsági feltételt teljesíti.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
       "title": "6/1990. (IV. 12.) KöHÉM rendelet",
-      "locator": "82/A. § (1) c)",
-      "fact": "A rakomány elmozdulása kitámasztással, állványzattal vagy az üres terek alkalmas anyaggal kitöltésével is megakadályozható.",
+      "locator": "82/A. § (5), (8)",
+      "fact": "A megfelelő rögzítéshez önmagában nem elegendő a csúszásmentes rakfelület vagy a rakomány és rakfelület közötti csúszásgátló alátét; a felsorolt rögzítési módszerek a (5) bekezdésből származnak.",
       "readDate": "2026-11-28"
     }
   },
@@ -844,10 +844,10 @@
     "category": "hutCargo",
     "question": "A rögzítés eltér a rendeletben meghatározott rakományrögzítési szabványoktól. Kit terhel a biztonsági feltételek teljesülésének biztosítása és igazolása?",
     "options": [
-      "Rakomány címzettjét",
-      "Út kezelőjét",
+      "Gépjárművezetőt",
+      "Feladót",
       "Üzembentartót",
-      "Mérlegkezelőt"
+      "Rakomány címzettjét"
     ],
     "correct": 2,
     "explanation": "Ha a rögzítés nem felel meg a felsorolt szabványoknak, az üzembentartó felelőssége a rendeletben rögzített biztonsági feltételek teljesülésének biztosítása és igazolása. Az eltérés tehát nem jelent mentességet.",
@@ -1042,40 +1042,40 @@
   {
     "sourceId": "HUTR-CAR-021",
     "category": "hutCargo",
-    "question": "Apró szemcsés ömlesztett árut szállít nyitott platón. Melyik megoldás teljesíti a KRESZ takarási követelményét?",
+    "question": "Zárt kocsiszekrényű tehergépkocsi tetején szállítana rakományt. Milyen felszerelést követel meg ehhez a KRESZ?",
     "options": [
-      "Szemcséket visszatartó, rögzített ponyva",
-      "Rakományt leszorító keresztirányú heveder",
-      "Rakománynál nagyobb szemű rögzített háló",
-      "Megemelt oldalfalak takarás nélkül"
+      "Tetőcsomagtartót",
+      "Csúszásgátló alátétet",
+      "Élvédős leszorítóhevedert",
+      "Merev rakománytakaró fedelet"
     ],
     "correct": 0,
-    "explanation": "A takarásnak meg kell akadályoznia a rakomány leszóródását. Az apró szemcséket átengedő háló, a heveder vagy a fedés nélküli magasítás önmagában nem teljesíti ezt.",
+    "explanation": "A KRESZ szerint zárt kocsiszekrényű jármű tetején csak felszerelt tetőcsomagtartón szabad rakományt elhelyezni. A rögzítőheveder vagy a csúszásgátló alátét ezt nem helyettesíti.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
-      "locator": "47. § (2) d)",
-      "fact": "A rakományt olyan módon kell lefedni, hogy ne szóródjon le.",
+      "locator": "47. § (3)",
+      "fact": "Zárt kocsiszekrényű jármű tetején rakomány csak akkor helyezhető el, ha tetőcsomagtartó van felszerelve.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-CAR-022",
     "category": "hutCargo",
-    "question": "Díj ellenében végzett árufuvarozás során hogyan köteles a vezető a fuvarlevelet vezetni és hitelesíteni?",
+    "question": "Ki hitelesíti aláírásával a menet közben vezetett fuvarlevelet, és ki igazolja azon az elvégzett fuvarozási teljesítményt?",
     "options": [
-      "Hetente összesítve, bélyegzővel",
-      "Eseményszerűen, aláírásával",
-      "Nap végén becslésből, kézjeggyel",
-      "Havonta összesítve, ellenjegyzéssel"
+      "Fuvaroztató hitelesít, vezető igazol",
+      "Vezető hitelesít, fuvaroztató igazol",
+      "Üzembentartó hitelesít, vezető igazol",
+      "Vezető hitelesít, üzembentartó igazol"
     ],
     "correct": 1,
-    "explanation": "A jármű vezetője a szállítás során eseményszerűen vezeti a fuvarlevelet, és aláírásával hitelesíti. A heti vagy havi utólagos összesítés nem ezt jelenti.",
+    "explanation": "A vezető eseményszerűen vezeti a fuvarlevelet, és aláírásával hitelesíti. Közúti közlekedési szolgáltatásnál a megrendelőnek, illetve fuvaroztatónak kell igazolnia az elvégzett teljesítményt.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/2011-261-20-22",
       "title": "261/2011. (XII. 7.) Korm. rendelet",
       "locator": "22. § (5), (7)",
-      "fact": "A vezető a fuvarlevelet a szállítás során eseményszerűen vezeti és aláírásával hitelesíti.",
+      "fact": "A vezető eseményszerűen vezeti és aláírásával hitelesíti a fuvarlevelet; a megrendelő, illetve fuvaroztató igazolja az elvégzett teljesítményt, árufuvarozásnál az áru átvételét is.",
       "readDate": "2026-11-28"
     }
   },
@@ -1182,20 +1182,20 @@
   {
     "sourceId": "HUTR-CAR-028",
     "category": "hutCargo",
-    "question": "Uniós szabály szerinti árufuvarozásban az egyik héten 50 órát vezetett. Legfeljebb mennyit vezethet a következő héten?",
+    "question": "Az uniós szabályok szerinti árufuvarozásban legfeljebb hány csökkentett napi pihenőidő tartható két heti pihenőidő között?",
     "options": [
-      "45 órát",
-      "50 órát",
-      "56 órát",
-      "40 órát"
+      "Kettő",
+      "Négy",
+      "Öt",
+      "Három"
     ],
     "correct": 3,
-    "explanation": "Bármely két egymást követő hét összesített vezetési ideje legfeljebb 90 óra. Az 50 órás hetet ezért legfeljebb 40 órás vezetési hét követheti.",
+    "explanation": "Az 561/2006/EK rendelet két heti pihenőidő között legfeljebb három csökkentett napi pihenőidőt enged. A korlátot a két heti pihenő közötti időszakra kell alkalmazni.",
     "source": {
       "url": "https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231",
       "title": "561/2006/EK rendelet, egységes szerkezet 2024-12-31",
-      "locator": "6. cikk (2)-(3)",
-      "fact": "A heti vezetés legfeljebb 56 óra, bármely egymást követő két hét összesen legfeljebb 90 óra; az 50 óra saját példa.",
+      "locator": "8. cikk (4)",
+      "fact": "Bármely két heti pihenőidő között legfeljebb három csökkentett napi pihenőidő lehet.",
       "readDate": "2026-11-28"
     }
   },

@@ -350,8 +350,8 @@
   "FMGA-T2-019": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/360034/creating-firmware-templates",
     "title": "FortiManager 7.6.1 Administration Guide: Creating firmware templates",
-    "locator": "Install Window: End Time; Upgrade Options: Boot from Alternate Partition After Upgrade, Let Device Download Firmware from FortiGuard, Only upgrade FortiGate Clusters with all members up",
-    "fact": "Alternate partition option causes two reboots, upgrading the inactive partition then returning to active. If not completed by End Time, upgrade stops. With all members up required, a down HA secondary causes the cluster upgrade to be skipped. Clearing Let Device Download Firmware from FortiGuard makes the device download from FortiManager."
+    "locator": "Opening FortiExtender paragraph; Upgrade Options: Boot from Alternate Partition After Upgrade, Let Device Download Firmware from FortiGuard, Upgrade Path closed-network note",
+    "fact": "The alternate-partition option causes two reboots. In a closed network, Follow The Recommended Upgrade Path is unsupported; each image must be imported and manually pushed in order. FortiExtender images are unavailable on FortiGuard and must be downloaded from Customer Service & Support and imported into FortiManager. Clearing the FortiGuard-download option selects FortiManager as the image source."
   },
   "FMGA-T2-020": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/54616/adom-revisions",
@@ -374,8 +374,8 @@
   "FMGA-T2-023": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
     "title": "FortiManager 7.6.1 CLI Reference: Debug",
-    "locator": "debug application descriptions: depmanager, ddmd, dmssh, rtmmond",
-    "fact": "depmanager is deployment manager; ddmd is dynamic data monitor and accepts a device-name filter; dmssh is deployment manager SSH; rtmmond is real-time monitor."
+    "locator": "debug application table: ddmd, oftpd, sqlreportd, storaged",
+    "fact": "ddmd monitors dynamic data and accepts a device-name filter. oftpd accepts an IPv4 address, serial number or device name to filter output. sqlreportd without level and filter arguments shows its current debug level and filter. storaged debugs communication with Java clients."
   },
   "FMGA-T2-024": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/551924/adding-custom-device-groups",
@@ -534,10 +534,10 @@
     "fact": "If users or policy packages reference an ADOM, Delete Anyway deletes the ADOM and its references."
   },
   "FMGA-D-010": {
-    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/456678/adding-cli-templates",
-    "title": "FortiManager 7.6.1 Administration Guide: Adding CLI templates",
-    "locator": "Opening paragraphs",
-    "fact": "Pre-run CLI templates are intended for model devices and ZTP and run before provisioning templates."
+    "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/680244/sequence-of-operations-for-installation-to-managed-devices",
+    "title": "FortiManager 7.6.1 Administration Guide: Sequence of operations for installation to managed devices",
+    "locator": "Execution sequence for model devices, first two paragraphs",
+    "fact": "Pre-run CLI/Jinja templates run once on a model device. They apply to its Device Database, not directly to the target FortiGate, and are automatically unassigned from the model after application."
   },
   "FMGA-D-011": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/673377/making-changes-to-the-fortigate-management-ip-address",
@@ -656,8 +656,8 @@
   "FMGA-D-030": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/277097/import-model-devices-from-a-csv-file",
     "title": "FortiManager 7.6.1 Administration Guide: Import model devices from a CSV file",
-    "locator": "Supported fields table: Device Blueprint, HA Mode, Metadata_Variables, Priority",
-    "fact": "Device Blueprint is required. HA Mode and Priority are required for HA devices. Metadata-variable columns are optional."
+    "locator": "Supported fields table: Serial Number, Device Blueprint, Name, Cluster Name, Priority, HA Mode, Metadata_Variables",
+    "fact": "Serial Number, Device Blueprint and Name are required for every imported model. Cluster Id, Cluster Name, Priority and HA Mode are required for HA devices. Administrator-defined metadata columns are optional. Pair1: missing standalone Blueprint and HA Priority invalidates both. Pair2: standalone without Priority valid; HA without Name invalid. Pair3: standalone without Serial Number invalid; HA without branch_id valid. Pair4: standalone without Cluster Name valid; HA without region_code valid."
   },
   "FMGA-D-031": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
@@ -812,8 +812,8 @@
   "FMGA-D-056": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/549422/certificate-templates",
     "title": "FortiManager 7.6.1 Administration Guide: Certificate templates",
-    "locator": "Opening paragraphs and automatic installation steps",
-    "fact": "FortiGate generates the CSR. FortiManager signs it. The CA certificate with public key is installed on FortiGate. FortiManager creates the ADOM key pair when the ADOM is created."
+    "locator": "Create template settings: Type, Optional Information, Key Type, Key Size and Online SCEP Enrollment",
+    "fact": "Row1: CA Server URL and Challenge Password under Online SCEP Enrollment are available only with External type. Row2: Key Size lists 512,1024,1536,2048 bits without a type restriction. Row3: Organization and email are optional information without a type restriction. Row4: Key Type is RSA and cannot be edited, for either type."
   },
   "FMGA-D-057": {
     "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/141304/fgfm-recovery-logic",

@@ -4,17 +4,17 @@
     "skill": "discoverAuthorization",
     "format": "single",
     "stem": "What is completed when FortiManager successfully finishes the Discover Device wizard for an online FortiGate?",
-    "explanation": "Discover mode adds and authorizes an online device. It does not require a factory reset or automatically upgrade its firmware.",
+    "explanation": "Completing Discover mode adds the online device and authorizes it. A successfully completed wizard does not leave the device awaiting a separate authorization step.",
     "id": "FMGA-T1-001",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Addition and authorization",
-      "Factory reset and registration",
-      "Firmware upgrade and reboot",
-      "Revision restore and approval"
+      "Added and authorized",
+      "Added pending authorization",
+      "Authorized but absent from inventory",
+      "Discovered pending manual addition"
     ],
     "correct": [
       0
@@ -213,18 +213,18 @@
     "domain": "fmgTrouble",
     "skill": "deviceEditNotInstalled",
     "format": "single",
-    "stem": "An interface address was edited in Device Manager, but the FortiGate still uses its old address. Why?",
-    "explanation": "Editing the device database does not immediately change the FortiGate. The changes must be installed to the managed device.",
+    "stem": "An interface edit is saved in Device Manager. Which operation applies it to the managed FortiGate?",
+    "explanation": "Device-database edits must be installed to affect the FortiGate. Retrieval copies configuration in the opposite direction, while refreshing updates displayed status.",
     "id": "FMGA-T1-011",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "The ADOM must be recreated",
-      "The device must be authorized again",
-      "The change has not been installed",
-      "The revision must be renamed"
+      "Retrieve the running configuration",
+      "Re-import policies and objects",
+      "Install device settings",
+      "Refresh device status"
     ],
     "correct": [
       2
@@ -669,18 +669,18 @@
     "domain": "fmgTrouble",
     "skill": "refreshFgfmStatus",
     "format": "single",
-    "stem": "Which FortiManager command refreshes Device Manager's view of FGFM status without requesting tunnel reclamation?",
-    "explanation": "resync-dev-status synchronizes the FGFM status displayed in Device Manager. reclaim-dev-tunnel requests a different operation.",
+    "stem": "An operator runs execute fgfm resync-dev-status for branch7. What information does this update?",
+    "explanation": "resync-dev-status synchronizes FGFM information with Device Manager. It does not retrieve the running configuration or replace administrator credentials.",
     "id": "FMGA-T1-031",
     "section": "fmg",
     "test": 1,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "execute fgfm reclaim-dev-tunnel",
-      "execute device replace user",
-      "execute fgfm resync-dev-status",
-      "diagnose debug application dump"
+      "Stored administrator credentials",
+      "Running configuration in the repository",
+      "Device Manager connection information",
+      "Management tunnel ownership"
     ],
     "correct": [
       2
@@ -900,18 +900,18 @@
     "domain": "fmgTrouble",
     "skill": "individualCpuInspection",
     "format": "single",
-    "stem": "Averages hide a busy CPU on FortiManager. How can the System Resources widget show individual processors?",
-    "explanation": "Clicking the CPU chart in Real-Time display exposes individual CPU usage. An average can hide an imbalance between processors.",
+    "stem": "Which action exposes individual processor utilization from the System Resources widget in FortiManager?",
+    "explanation": "Clicking the CPU chart in Real-Time view exposes individual CPU usage. Historical selection changes the time presentation rather than selecting individual processors.",
     "id": "FMGA-T2-002",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Open a configuration revision",
-      "Click the real-time CPU chart",
-      "Select the disk history view",
-      "Export the notification list"
+      "Select Historical in the widget editor",
+      "Click the CPU chart in Real-Time view",
+      "Shorten the chart refresh interval",
+      "Expand the CPU history time range"
     ],
     "correct": [
       1
@@ -1026,7 +1026,7 @@
     "domain": "fmgTrouble",
     "skill": "ipv4FgfmFirewallPort",
     "format": "single",
-    "stem": "An intervening firewall blocks IPv4 management sessions. Which destination service must be reachable on FortiManager?",
+    "stem": "An IPv4 firewall blocks FortiGate-to-FortiManager FGFM sessions. Which destination service must be reachable on FortiManager?",
     "explanation": "IPv4 FGFM uses TCP port 541. UDP 9443 is not the SSL management-session listener.",
     "id": "FMGA-T2-008",
     "section": "fmg",
@@ -1266,24 +1266,24 @@
     "domain": "fmgDevices",
     "skill": "firmwareTemplateEffects",
     "format": "matrix",
-    "stem": "Match each firmware-template condition to its documented behavior during a FortiGate upgrade:",
-    "explanation": "The alternate-partition option causes two reboots. An unfinished upgrade stops at the install-window end; the all-members-up requirement skips a cluster with a down secondary. Clearing the FortiGuard download option selects FortiManager as the image source.",
+    "stem": "Select the documented behavior or preparation for each firmware-template scenario:",
+    "explanation": "Alternate-partition upgrading causes two reboots. Closed networks require manually importing and pushing each path image; FortiExtender images must first be obtained from Customer Service & Support. Clearing the direct FortiGuard download option selects FortiManager as the source.",
     "id": "FMGA-T2-019",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Boot from Alternate Partition After Upgrade is selected",
-      "The install window ends before the operation finishes",
-      "All members up is required, but an HA secondary is down",
+      "A FortiGate upgrade uses Boot from Alternate Partition After Upgrade",
+      "A closed-network deployment needs every release in the recommended path",
+      "An administrator prepares a FortiExtender version for selection",
       "Let Device Download Firmware from FortiGuard is cleared"
     ],
     "columns": [
-      "FortiManager supplies the image",
-      "Device reboots twice",
-      "Cluster upgrade is skipped",
-      "Upgrade stops at the configured deadline"
+      "Use the image supplied by FortiManager",
+      "Expect two device reboots",
+      "Download from Customer Service & Support, then import",
+      "Import each image and push it manually in order"
     ],
     "correct": [
       1,
@@ -1366,50 +1366,50 @@
   },
   {
     "domain": "fmgTrouble",
-    "skill": "diagnosticApplicationRoles",
+    "skill": "diagnosticApplicationFilters",
     "format": "matrix",
-    "stem": "Choose the diagnose debug application selector for each investigation. Selectors may be used more than once:",
-    "explanation": "The deployment manager uses depmanager, with dmssh for its SSH activity. ddmd targets the dynamic data monitor, while rtmmond targets real-time monitoring.",
+    "stem": "Choose the diagnose debug application selector suited to each investigation. Selectors may be reused:",
+    "explanation": "oftpd accepts a serial-number filter. sqlreportd reports its current level and filter when both arguments are omitted. storaged handles Java-client communication; ddmd monitors dynamic data and can restrict output to a named device.",
     "id": "FMGA-T2-023",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Trace the deployment manager",
-      "Inspect the dynamic data monitor for one device",
-      "Trace deployment-manager SSH activity",
-      "Inspect real-time monitoring activity"
+      "Restrict output by supplying a device serial number as the filter",
+      "Read the existing verbosity and filter by omitting both arguments",
+      "Investigate communication with a Java client",
+      "Inspect changing device data using branch7 as the name filter"
     ],
     "columns": [
-      "depmanager",
-      "rtmmond",
+      "sqlreportd",
+      "oftpd",
       "ddmd",
-      "dmssh"
+      "storaged"
     ],
     "correct": [
+      1,
       0,
-      2,
       3,
-      1
+      2
     ]
   },
   {
     "domain": "fmgDevices",
     "skill": "nestedDeviceGroups",
     "format": "single",
-    "stem": "How can administrators organize branch collections hierarchically within FortiManager's Device Manager?",
-    "explanation": "Device groups can be nested, so a regional group can contain branch groups. This does not require changing ADOM mode or creating a cluster.",
+    "stem": "Which statement about custom device-group membership in FortiManager is correct?",
+    "explanation": "FortiManager permits nested custom device groups. Devices can also be added or removed after group creation; membership is not fixed at creation.",
     "id": "FMGA-T2-024",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Create a backup ADOM",
-      "Share a cluster identifier",
-      "Use a policy folder",
-      "Nest custom groups"
+      "Membership is restricted to one platform",
+      "Each group needs its own policy package",
+      "Membership must be fixed when creating it",
+      "A custom group can contain another group"
     ],
     "correct": [
       3
@@ -1902,17 +1902,17 @@
     "domain": "fmgTrouble",
     "skill": "bothPrivateNetworks",
     "format": "single",
-    "stem": "Both appliances occupy separate private networks behind NAT. What must be configured on at least one side?",
-    "explanation": "A Virtual IP on one side provides the required reachable mapping. Giving both networks the same private subnet does not create that reachability.",
+    "stem": "FortiManager and FortiGate occupy separate private networks behind NAT. What must be configured on one side?",
+    "explanation": "The documented two-sided NAT topology requires a Virtual IP on one side. Outbound source translation alone does not provide the required incoming mapping.",
     "id": "FMGA-D-008",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Matching interface names",
-      "Identical private subnets",
-      "Shared HA cluster priority",
+      "Outbound source translation alone",
+      "FGFM keep-alive acceleration",
+      "A loopback interface alone",
       "Virtual IP mapping"
     ],
     "correct": [
@@ -1942,20 +1942,20 @@
   },
   {
     "domain": "fmgDevices",
-    "skill": "preRunOrder",
+    "skill": "preRunAssignmentLifetime",
     "format": "single",
-    "stem": "During zero-touch deployment, when does FortiManager execute the CLI content designated as pre-run?",
-    "explanation": "Pre-run CLI templates execute before provisioning templates. They are not post-install scripts.",
+    "stem": "What happens to a pre-run template's assignment after FortiManager applies it to a model's Device Database?",
+    "explanation": "Pre-run CLI/Jinja templates run once against the model Device Database and are then unassigned automatically. They are not retained for each subsequent policy installation.",
     "id": "FMGA-D-010",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "After the final device install",
-      "Before provisioning templates",
-      "After system templates only",
-      "After every scheduled script"
+      "Retained until first successful auto-link",
+      "Automatically removed from that model",
+      "Retained for every later policy install",
+      "Converted to a regular CLI assignment"
     ],
     "correct": [
       1
@@ -2217,18 +2217,18 @@
     "domain": "fmgTrouble",
     "skill": "consolePagingScriptStall",
     "format": "single",
-    "stem": "A long remote script pauses after one screenful. Which setting should be checked on FortiGate?",
-    "explanation": "console-output must be standard for these scripts. Paging can leave the device and FortiManager waiting for each other.",
+    "stem": "A long CLI script stalls during remote execution. Which appliance and console-output mode should be configured?",
+    "explanation": "The managed FortiGate must use standard console output. Paging can leave the device and FortiManager waiting for each other during a long script.",
     "id": "FMGA-D-023",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "admin-scp enable",
-      "gui-theme mariner",
-      "console-output standard",
-      "hostname default"
+      "FortiGate: more",
+      "FortiManager: standard",
+      "FortiGate: standard",
+      "FortiManager: more"
     ],
     "correct": [
       2
@@ -2382,30 +2382,30 @@
     "domain": "fmgDevices",
     "skill": "csvModelFieldRequirements",
     "format": "matrix",
-    "stem": "Classify each CSV column when importing model devices. Requirement categories may be used more than once:",
-    "explanation": "Every device row requires a blueprint. HA rows additionally require HA Mode and Priority; a named metadata variable can be provided as an optional column.",
+    "stem": "Which entry in each CSV pair meets model-import requirements? Other fields and blueprints are valid; branch_id and region_code are administrator-defined metadata:",
+    "explanation": "Every model needs Serial Number, Device Blueprint and Name. Priority and Cluster Name are cluster-specific requirements. Administrator-defined metadata columns are optional, so omitting them does not invalidate these otherwise complete entries.",
     "id": "FMGA-D-030",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Device Blueprint",
-      "HA Mode",
-      "An administrator-defined branch_id metadata variable",
-      "Priority"
+      "Standalone: Device Blueprint omitted; HA: Priority omitted",
+      "Standalone: Priority omitted; HA: Name omitted",
+      "Standalone: Serial Number omitted; HA: branch_id omitted",
+      "Standalone: Cluster Name omitted; HA: region_code omitted"
     ],
     "columns": [
-      "Required for every device",
-      "Required for HA devices",
-      "Optional metadata column",
-      "Unsupported CSV column"
+      "Both entries",
+      "Standalone entry only",
+      "HA entry only",
+      "Neither entry"
     ],
     "correct": [
-      0,
+      3,
       1,
       2,
-      1
+      0
     ]
   },
   {
@@ -2484,18 +2484,18 @@
     "domain": "fmgTrouble",
     "skill": "unknownActionPreviousLine",
     "format": "single",
-    "stem": "After a failed config router static line, a script reports \"unknown action\". Where should troubleshooting focus?",
-    "explanation": "The error can result from the previous context-selection line failing. The displayed line may be interpreted in the wrong context as a result.",
+    "stem": "A remote CLI script reports \"unknown action\". Which failure commonly causes this message?",
+    "explanation": "The message generally indicates that the preceding line did not execute, especially a command that selects an object context. A missing final end statement is instead associated with Device XXX failed-1.",
     "id": "FMGA-D-034",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Last successful installation comment",
-      "Preceding context-selection command",
-      "First scheduled execution timestamp",
-      "Next device-group assignment"
+      "Final end statement was omitted",
+      "Preceding context command did not run",
+      "A numeric argument exceeds its range",
+      "A quoted string is unterminated"
     ],
     "correct": [
       1
@@ -2589,18 +2589,18 @@
     "domain": "fmgDevices",
     "skill": "clusterManagementUnit",
     "format": "single",
-    "stem": "How does FortiManager account for the members of an operating FortiGate HA cluster?",
-    "explanation": "FortiManager treats the HA cluster as a single managed device. Its individual members remain visible within the cluster.",
+    "stem": "How does FortiManager account for an operating FortiGate HA pair in its managed-device inventory?",
+    "explanation": "FortiManager treats the operating HA cluster as a single managed device. It still displays information about the individual members within that cluster.",
     "id": "FMGA-D-039",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "One device for every member",
-      "One device for every heartbeat",
+      "Two independent managed devices",
+      "Two devices plus a cluster record",
       "One managed device for the pair",
-      "Separate primary and backup ADOMs"
+      "One device plus an offline model"
     ],
     "correct": [
       2
@@ -2953,32 +2953,32 @@
   },
   {
     "domain": "fmgDevices",
-    "skill": "certificateProvisioningResponsibilities",
+    "skill": "certificateTemplateConfiguration",
     "format": "matrix",
-    "stem": "Identify the component responsible for each action when provisioning certificates through the local FortiManager CA:",
-    "explanation": "FortiGate creates the CSR and receives the resulting CA certificate. FortiManager maintains the ADOM CA keys and signs requests in this local-CA workflow.",
+    "stem": "For which certificate-template types is each proposed configuration available in FortiManager? Types may be reused:",
+    "explanation": "SCEP enrollment fields are available only for External templates. Both template types offer 1536-bit keys and optional organization and email fields. Key Type is fixed to RSA, so ECDSA cannot be selected.",
     "id": "FMGA-D-056",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Generate the CSR for a managed VPN device",
-      "Sign the managed device's CSR",
-      "Hold the installed CA certificate and public key",
-      "Create an ADOM's private and public key pair"
+      "CA Server URL and challenge password fields",
+      "A 1536-bit key size selection",
+      "Organization and email fields left empty",
+      "Key Type changed to ECDSA"
     ],
     "columns": [
-      "Administrator workstation",
-      "Managed FortiGate",
-      "External SCEP server",
-      "FortiManager"
+      "Neither type",
+      "Local type only",
+      "Both types",
+      "External type only"
     ],
     "correct": [
-      1,
       3,
-      1,
-      3
+      2,
+      2,
+      0
     ]
   },
   {
@@ -3360,18 +3360,18 @@
     "domain": "fmgTrouble",
     "skill": "optimalInstallVerification",
     "format": "single",
-    "stem": "What does verify-install optimal check during FortiManager deployment, according to the CLI reference?",
-    "explanation": "The optimal setting verifies installation for command errors. It is not a general license or template-membership check.",
+    "stem": "What does verify-install optimal check during a FortiManager configuration deployment?",
+    "explanation": "The CLI reference defines optimal as verification for command errors. The enable setting instead always verifies installation against the remote configuration.",
     "id": "FMGA-D-074",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Administrator session timeout",
+      "Every setting in the remote configuration",
       "Command errors",
-      "FortiGuard license expiration",
-      "Template group membership"
+      "Only differences in firewall policy order",
+      "Only changes made by CLI templates"
     ],
     "correct": [
       1
@@ -3466,17 +3466,17 @@
     "skill": "vmLicenseReboot",
     "format": "single",
     "stem": "What does a managed FortiGate VM do to complete license installation performed through FortiManager?",
-    "explanation": "The managed device reboots to finish license installation. Reimporting policies is not the completion mechanism.",
+    "explanation": "The managed VM reboots to complete license installation. Reloading entitlement data or restarting only a management process is not the documented completion behavior.",
     "id": "FMGA-D-079",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Reimports its policy package",
-      "Creates a backup-mode ADOM",
-      "Reboots",
-      "Changes its template membership"
+      "Reloads its entitlement cache",
+      "Restarts its management daemon",
+      "Restarts the virtual machine",
+      "Activates without a restart"
     ],
     "correct": [
       2
@@ -3663,18 +3663,18 @@
     "domain": "fmgTrouble",
     "skill": "scriptCountLimit",
     "format": "single",
-    "stem": "What documented limit can prevent saving another CLI automation file after many have been created?",
-    "explanation": "The guide identifies a limit on stored scripts. Removing an obsolete script can make space for the new one.",
+    "stem": "A new CLI script cannot be saved despite valid syntax. Which documented workaround should be tried?",
+    "explanation": "The stored-script limit can prevent saving a new script. Removing an obsolete script frees an entry; clearing execution history does not remove a stored script.",
     "id": "FMGA-D-088",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Maximum ADOM revision age",
-      "Maximum managed interface speed",
-      "Maximum number of stored scripts",
-      "Maximum policy-block nesting depth"
+      "Clear device execution history",
+      "Reduce script-log retention",
+      "Remove an unused stored script",
+      "Split the file into shorter scripts"
     ],
     "correct": [
       2

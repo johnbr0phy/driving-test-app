@@ -50,17 +50,17 @@
     "domain": "fmgTrouble",
     "skill": "deviceEditNotInstalled",
     "format": "single",
-    "stem": "An interface address was edited in Device Manager, but the FortiGate still uses its old address. Why?",
+    "stem": "An interface edit is saved in Device Manager. Which operation applies it to the managed FortiGate?",
     "options": [
-      "The ADOM must be recreated",
-      "The device must be authorized again",
-      "The change has not been installed",
-      "The revision must be renamed"
+      "Retrieve the running configuration",
+      "Re-import policies and objects",
+      "Install device settings",
+      "Refresh device status"
     ],
     "correct": [
       2
     ],
-    "explanation": "Editing the device database does not immediately change the FortiGate. The changes must be installed to the managed device.",
+    "explanation": "Device-database edits must be installed to affect the FortiGate. Retrieval copies configuration in the opposite direction, while refreshing updates displayed status.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/60090/direct-device-database-editing",
       "title": "FortiManager 7.6.1 Administration Guide: Direct device database editing",
@@ -119,17 +119,17 @@
     "domain": "fmgTrouble",
     "skill": "refreshFgfmStatus",
     "format": "single",
-    "stem": "Which FortiManager command refreshes Device Manager's view of FGFM status without requesting tunnel reclamation?",
+    "stem": "An operator runs execute fgfm resync-dev-status for branch7. What information does this update?",
     "options": [
-      "execute fgfm reclaim-dev-tunnel",
-      "execute fgfm resync-dev-status",
-      "execute device replace user",
-      "diagnose debug application dump"
+      "Stored administrator credentials",
+      "Device Manager connection information",
+      "Running configuration in the repository",
+      "Management tunnel ownership"
     ],
     "correct": [
       1
     ],
-    "explanation": "resync-dev-status synchronizes the FGFM status displayed in Device Manager. reclaim-dev-tunnel requests a different operation.",
+    "explanation": "resync-dev-status synchronizes FGFM information with Device Manager. It does not retrieve the running configuration or replace administrator credentials.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/861511/fgfm",
       "title": "FortiManager 7.6.1 CLI Reference: Fgfm",
@@ -188,17 +188,17 @@
     "domain": "fmgTrouble",
     "skill": "individualCpuInspection",
     "format": "single",
-    "stem": "Averages hide a busy CPU on FortiManager. How can the System Resources widget show individual processors?",
+    "stem": "Which action exposes individual processor utilization from the System Resources widget in FortiManager?",
     "options": [
-      "Click the real-time CPU chart",
-      "Open a configuration revision",
-      "Select the disk history view",
-      "Export the notification list"
+      "Click the CPU chart in Real-Time view",
+      "Select Historical in the widget editor",
+      "Shorten the chart refresh interval",
+      "Expand the CPU history time range"
     ],
     "correct": [
       0
     ],
-    "explanation": "Clicking the CPU chart in Real-Time display exposes individual CPU usage. An average can hide an imbalance between processors.",
+    "explanation": "Clicking the CPU chart in Real-Time view exposes individual CPU usage. Historical selection changes the time presentation rather than selecting individual processors.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/625548/system-resources-widget",
       "title": "FortiManager 7.6.1 Administration Guide: System resources widget",
@@ -211,7 +211,7 @@
     "domain": "fmgTrouble",
     "skill": "ipv4FgfmFirewallPort",
     "format": "single",
-    "stem": "An intervening firewall blocks IPv4 management sessions. Which destination service must be reachable on FortiManager?",
+    "stem": "An IPv4 firewall blocks FortiGate-to-FortiManager FGFM sessions. Which destination service must be reachable on FortiManager?",
     "options": [
       "UDP 541",
       "TCP 541",
@@ -395,17 +395,17 @@
     "domain": "fmgTrouble",
     "skill": "bothPrivateNetworks",
     "format": "single",
-    "stem": "Both appliances occupy separate private networks behind NAT. What must be configured on at least one side?",
+    "stem": "FortiManager and FortiGate occupy separate private networks behind NAT. What must be configured on one side?",
     "options": [
-      "Matching interface names",
+      "Outbound source translation alone",
       "Virtual IP mapping",
-      "Identical private subnets",
-      "Shared HA cluster priority"
+      "FGFM keep-alive acceleration",
+      "A loopback interface alone"
     ],
     "correct": [
       1
     ],
-    "explanation": "A Virtual IP on one side provides the required reachable mapping. Giving both networks the same private subnet does not create that reachability.",
+    "explanation": "The documented two-sided NAT topology requires a Virtual IP on one side. Outbound source translation alone does not provide the required incoming mapping.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.0/fortigate-fortimanager-communications-protocol-guide/971952/scenario-5-both-devices-behind-nat",
       "title": "FortiManager 7.6.0 FortiGate/FortiManager Communications Protocol Guide: Scenario 5 both devices behind nat",
@@ -464,17 +464,17 @@
     "domain": "fmgTrouble",
     "skill": "consolePagingScriptStall",
     "format": "single",
-    "stem": "A long remote script pauses after one screenful. Which setting should be checked on FortiGate?",
+    "stem": "A long CLI script stalls during remote execution. Which appliance and console-output mode should be configured?",
     "options": [
-      "console-output standard",
-      "admin-scp enable",
-      "gui-theme mariner",
-      "hostname default"
+      "FortiGate: standard",
+      "FortiGate: more",
+      "FortiManager: standard",
+      "FortiManager: more"
     ],
     "correct": [
       0
     ],
-    "explanation": "console-output must be standard for these scripts. Paging can leave the device and FortiManager waiting for each other.",
+    "explanation": "The managed FortiGate must use standard console output. Paging can leave the device and FortiManager waiting for each other during a long script.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/990788/scripts",
       "title": "FortiManager 7.6.1 Administration Guide: Scripts",
@@ -510,17 +510,17 @@
     "domain": "fmgTrouble",
     "skill": "unknownActionPreviousLine",
     "format": "single",
-    "stem": "After a failed config router static line, a script reports \"unknown action\". Where should troubleshooting focus?",
+    "stem": "A remote CLI script reports \"unknown action\". Which failure commonly causes this message?",
     "options": [
-      "Last successful installation comment",
-      "First scheduled execution timestamp",
-      "Preceding context-selection command",
-      "Next device-group assignment"
+      "Final end statement was omitted",
+      "A numeric argument exceeds its range",
+      "Preceding context command did not run",
+      "A quoted string is unterminated"
     ],
     "correct": [
       2
     ],
-    "explanation": "The error can result from the previous context-selection line failing. The displayed line may be interpreted in the wrong context as a result.",
+    "explanation": "The message generally indicates that the preceding line did not execute, especially a command that selects an object context. A missing final end statement is instead associated with Device XXX failed-1.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
       "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
@@ -694,17 +694,17 @@
     "domain": "fmgTrouble",
     "skill": "optimalInstallVerification",
     "format": "single",
-    "stem": "What does verify-install optimal check during FortiManager deployment, according to the CLI reference?",
+    "stem": "What does verify-install optimal check during a FortiManager configuration deployment?",
     "options": [
-      "Administrator session timeout",
-      "FortiGuard license expiration",
+      "Every setting in the remote configuration",
+      "Only differences in firewall policy order",
       "Command errors",
-      "Template group membership"
+      "Only changes made by CLI templates"
     ],
     "correct": [
       2
     ],
-    "explanation": "The optimal setting verifies installation for command errors. It is not a general license or template-membership check.",
+    "explanation": "The CLI reference defines optimal as verification for command errors. The enable setting instead always verifies installation against the remote configuration.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/784395/dm",
       "title": "FortiManager 7.6.1 CLI Reference: Dm",
@@ -763,17 +763,17 @@
     "domain": "fmgTrouble",
     "skill": "scriptCountLimit",
     "format": "single",
-    "stem": "What documented limit can prevent saving another CLI automation file after many have been created?",
+    "stem": "A new CLI script cannot be saved despite valid syntax. Which documented workaround should be tried?",
     "options": [
-      "Maximum ADOM revision age",
-      "Maximum number of stored scripts",
-      "Maximum managed interface speed",
-      "Maximum policy-block nesting depth"
+      "Clear device execution history",
+      "Remove an unused stored script",
+      "Reduce script-log retention",
+      "Split the file into shorter scripts"
     ],
     "correct": [
       1
     ],
-    "explanation": "The guide identifies a limit on stored scripts. Removing an obsolete script can make space for the new one.",
+    "explanation": "The stored-script limit can prevent saving a new script. Removing an obsolete script frees an entry; clearing execution history does not remove a stored script.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/71780/cli-scripts",
       "title": "FortiManager 7.6.1 Administration Guide: CLI scripts",
@@ -931,33 +931,33 @@
   {
     "sourceId": "FMGA-TRB-041",
     "domain": "fmgTrouble",
-    "skill": "diagnosticApplicationRoles",
+    "skill": "diagnosticApplicationFilters",
     "format": "matrix",
-    "stem": "Choose the diagnose debug application selector for each investigation. Selectors may be used more than once:",
+    "stem": "Choose the diagnose debug application selector suited to each investigation. Selectors may be reused:",
     "rows": [
-      "Trace the deployment manager",
-      "Inspect the dynamic data monitor for one device",
-      "Trace deployment-manager SSH activity",
-      "Inspect real-time monitoring activity"
+      "Restrict output by supplying a device serial number as the filter",
+      "Read the existing verbosity and filter by omitting both arguments",
+      "Investigate communication with a Java client",
+      "Inspect changing device data using branch7 as the name filter"
     ],
     "columns": [
       "ddmd",
-      "rtmmond",
-      "depmanager",
-      "dmssh"
+      "oftpd",
+      "sqlreportd",
+      "storaged"
     ],
     "correct": [
+      1,
       2,
-      0,
       3,
-      1
+      0
     ],
-    "explanation": "The deployment manager uses depmanager, with dmssh for its SSH activity. ddmd targets the dynamic data monitor, while rtmmond targets real-time monitoring.",
+    "explanation": "oftpd accepts a serial-number filter. sqlreportd reports its current level and filter when both arguments are omitted. storaged handles Java-client communication; ddmd monitors dynamic data and can restrict output to a named device.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/cli-reference/576677/debug",
       "title": "FortiManager 7.6.1 CLI Reference: Debug",
-      "locator": "debug application descriptions: depmanager, ddmd, dmssh, rtmmond",
-      "fact": "depmanager is deployment manager; ddmd is dynamic data monitor and accepts a device-name filter; dmssh is deployment manager SSH; rtmmond is real-time monitor."
+      "locator": "debug application table: ddmd, oftpd, sqlreportd, storaged",
+      "fact": "ddmd monitors dynamic data and accepts a device-name filter. oftpd accepts an IPv4 address, serial number or device name to filter output. sqlreportd without level and filter arguments shows its current debug level and filter. storaged debugs communication with Java clients."
     }
   },
   {

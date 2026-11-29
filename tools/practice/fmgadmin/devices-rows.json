@@ -6,15 +6,15 @@
     "format": "single",
     "stem": "What is completed when FortiManager successfully finishes the Discover Device wizard for an online FortiGate?",
     "options": [
-      "Addition and authorization",
-      "Factory reset and registration",
-      "Firmware upgrade and reboot",
-      "Revision restore and approval"
+      "Added and authorized",
+      "Added pending authorization",
+      "Authorized but absent from inventory",
+      "Discovered pending manual addition"
     ],
     "correct": [
       0
     ],
-    "explanation": "Discover mode adds and authorizes an online device. It does not require a factory reset or automatically upgrade its firmware.",
+    "explanation": "Completing Discover mode adds the online device and authorizes it. A successfully completed wizard does not leave the device awaiting a separate authorization step.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/398671/adding-online-devices-using-discover-mode",
       "title": "FortiManager 7.6.1 Administration Guide: Adding online devices using Discover mode",
@@ -280,17 +280,17 @@
     "domain": "fmgDevices",
     "skill": "nestedDeviceGroups",
     "format": "single",
-    "stem": "How can administrators organize branch collections hierarchically within FortiManager's Device Manager?",
+    "stem": "Which statement about custom device-group membership in FortiManager is correct?",
     "options": [
-      "Nest custom groups",
-      "Create a backup ADOM",
-      "Share a cluster identifier",
-      "Use a policy folder"
+      "A custom group can contain another group",
+      "Membership is restricted to one platform",
+      "Each group needs its own policy package",
+      "Membership must be fixed when creating it"
     ],
     "correct": [
       0
     ],
-    "explanation": "Device groups can be nested, so a regional group can contain branch groups. This does not require changing ADOM mode or creating a cluster.",
+    "explanation": "FortiManager permits nested custom device groups. Devices can also be added or removed after group creation; membership is not fixed at creation.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/551924/adding-custom-device-groups",
       "title": "FortiManager 7.6.1 Administration Guide: Adding custom device groups",
@@ -416,24 +416,24 @@
   {
     "sourceId": "FMGA-DEV-019",
     "domain": "fmgDevices",
-    "skill": "preRunOrder",
+    "skill": "preRunAssignmentLifetime",
     "format": "single",
-    "stem": "During zero-touch deployment, when does FortiManager execute the CLI content designated as pre-run?",
+    "stem": "What happens to a pre-run template's assignment after FortiManager applies it to a model's Device Database?",
     "options": [
-      "After the final device install",
-      "After system templates only",
-      "Before provisioning templates",
-      "After every scheduled script"
+      "Retained until first successful auto-link",
+      "Retained for every later policy install",
+      "Automatically removed from that model",
+      "Converted to a regular CLI assignment"
     ],
     "correct": [
       2
     ],
-    "explanation": "Pre-run CLI templates execute before provisioning templates. They are not post-install scripts.",
+    "explanation": "Pre-run CLI/Jinja templates run once against the model Device Database and are then unassigned automatically. They are not retained for each subsequent policy installation.",
     "source": {
-      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/456678/adding-cli-templates",
-      "title": "FortiManager 7.6.1 Administration Guide: Adding CLI templates",
-      "locator": "Opening paragraphs",
-      "fact": "Pre-run CLI templates are intended for model devices and ZTP and run before provisioning templates."
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/680244/sequence-of-operations-for-installation-to-managed-devices",
+      "title": "FortiManager 7.6.1 Administration Guide: Sequence of operations for installation to managed devices",
+      "locator": "Execution sequence for model devices, first two paragraphs",
+      "fact": "Pre-run CLI/Jinja templates run once on a model device. They apply to its Device Database, not directly to the target FortiGate, and are automatically unassigned from the model after application."
     }
   },
   {
@@ -533,17 +533,17 @@
     "domain": "fmgDevices",
     "skill": "clusterManagementUnit",
     "format": "single",
-    "stem": "How does FortiManager account for the members of an operating FortiGate HA cluster?",
+    "stem": "How does FortiManager account for an operating FortiGate HA pair in its managed-device inventory?",
     "options": [
-      "One device for every member",
-      "One device for every heartbeat",
-      "Separate primary and backup ADOMs",
+      "Two independent managed devices",
+      "Two devices plus a cluster record",
+      "One device plus an offline model",
       "One managed device for the pair"
     ],
     "correct": [
       3
     ],
-    "explanation": "FortiManager treats the HA cluster as a single managed device. Its individual members remain visible within the cluster.",
+    "explanation": "FortiManager treats the operating HA cluster as a single managed device. It still displays information about the individual members within that cluster.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/334482/adding-a-fortigate-ha-cluster",
       "title": "FortiManager 7.6.1 Administration Guide: Adding a FortiGate HA cluster",
@@ -719,15 +719,15 @@
     "format": "single",
     "stem": "What does a managed FortiGate VM do to complete license installation performed through FortiManager?",
     "options": [
-      "Reimports its policy package",
-      "Creates a backup-mode ADOM",
-      "Changes its template membership",
-      "Reboots"
+      "Reloads its entitlement cache",
+      "Restarts its management daemon",
+      "Activates without a restart",
+      "Restarts the virtual machine"
     ],
     "correct": [
       3
     ],
-    "explanation": "The managed device reboots to finish license installation. Reimporting policies is not the completion mechanism.",
+    "explanation": "The managed VM reboots to complete license installation. Reloading entitlement data or restarting only a management process is not the documented completion behavior.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/418188/installing-vm-licenses-on-managed-devices",
       "title": "FortiManager 7.6.1 Administration Guide: Installing VM licenses on managed devices",
@@ -910,18 +910,18 @@
     "domain": "fmgDevices",
     "skill": "firmwareTemplateEffects",
     "format": "matrix",
-    "stem": "Match each firmware-template condition to its documented behavior during a FortiGate upgrade:",
+    "stem": "Select the documented behavior or preparation for each firmware-template scenario:",
     "rows": [
-      "Boot from Alternate Partition After Upgrade is selected",
-      "The install window ends before the operation finishes",
-      "All members up is required, but an HA secondary is down",
+      "A FortiGate upgrade uses Boot from Alternate Partition After Upgrade",
+      "A closed-network deployment needs every release in the recommended path",
+      "An administrator prepares a FortiExtender version for selection",
       "Let Device Download Firmware from FortiGuard is cleared"
     ],
     "columns": [
-      "Upgrade stops at the configured deadline",
-      "Cluster upgrade is skipped",
-      "FortiManager supplies the image",
-      "Device reboots twice"
+      "Import each image and push it manually in order",
+      "Download from Customer Service & Support, then import",
+      "Use the image supplied by FortiManager",
+      "Expect two device reboots"
     ],
     "correct": [
       3,
@@ -929,12 +929,12 @@
       1,
       2
     ],
-    "explanation": "The alternate-partition option causes two reboots. An unfinished upgrade stops at the install-window end; the all-members-up requirement skips a cluster with a down secondary. Clearing the FortiGuard download option selects FortiManager as the image source.",
+    "explanation": "Alternate-partition upgrading causes two reboots. Closed networks require manually importing and pushing each path image; FortiExtender images must first be obtained from Customer Service & Support. Clearing the direct FortiGuard download option selects FortiManager as the source.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/360034/creating-firmware-templates",
       "title": "FortiManager 7.6.1 Administration Guide: Creating firmware templates",
-      "locator": "Install Window: End Time; Upgrade Options: Boot from Alternate Partition After Upgrade, Let Device Download Firmware from FortiGuard, Only upgrade FortiGate Clusters with all members up",
-      "fact": "Alternate partition option causes two reboots, upgrading the inactive partition then returning to active. If not completed by End Time, upgrade stops. With all members up required, a down HA secondary causes the cluster upgrade to be skipped. Clearing Let Device Download Firmware from FortiGuard makes the device download from FortiManager."
+      "locator": "Opening FortiExtender paragraph; Upgrade Options: Boot from Alternate Partition After Upgrade, Let Device Download Firmware from FortiGuard, Upgrade Path closed-network note",
+      "fact": "The alternate-partition option causes two reboots. In a closed network, Follow The Recommended Upgrade Path is unsupported; each image must be imported and manually pushed in order. FortiExtender images are unavailable on FortiGuard and must be downloaded from Customer Service & Support and imported into FortiManager. Clearing the FortiGuard-download option selects FortiManager as the image source."
     }
   },
   {
@@ -942,63 +942,63 @@
     "domain": "fmgDevices",
     "skill": "csvModelFieldRequirements",
     "format": "matrix",
-    "stem": "Classify each CSV column when importing model devices. Requirement categories may be used more than once:",
+    "stem": "Which entry in each CSV pair meets model-import requirements? Other fields and blueprints are valid; branch_id and region_code are administrator-defined metadata:",
     "rows": [
-      "Device Blueprint",
-      "HA Mode",
-      "An administrator-defined branch_id metadata variable",
-      "Priority"
+      "Standalone: Device Blueprint omitted; HA: Priority omitted",
+      "Standalone: Priority omitted; HA: Name omitted",
+      "Standalone: Serial Number omitted; HA: branch_id omitted",
+      "Standalone: Cluster Name omitted; HA: region_code omitted"
     ],
     "columns": [
-      "Required for every device",
-      "Required for HA devices",
-      "Optional metadata column",
-      "Unsupported CSV column"
+      "Both entries",
+      "Standalone entry only",
+      "HA entry only",
+      "Neither entry"
     ],
     "correct": [
-      0,
+      3,
       1,
       2,
-      1
+      0
     ],
-    "explanation": "Every device row requires a blueprint. HA rows additionally require HA Mode and Priority; a named metadata variable can be provided as an optional column.",
+    "explanation": "Every model needs Serial Number, Device Blueprint and Name. Priority and Cluster Name are cluster-specific requirements. Administrator-defined metadata columns are optional, so omitting them does not invalidate these otherwise complete entries.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/277097/import-model-devices-from-a-csv-file",
       "title": "FortiManager 7.6.1 Administration Guide: Import model devices from a CSV file",
-      "locator": "Supported fields table: Device Blueprint, HA Mode, Metadata_Variables, Priority",
-      "fact": "Device Blueprint is required. HA Mode and Priority are required for HA devices. Metadata-variable columns are optional."
+      "locator": "Supported fields table: Serial Number, Device Blueprint, Name, Cluster Name, Priority, HA Mode, Metadata_Variables",
+      "fact": "Serial Number, Device Blueprint and Name are required for every imported model. Cluster Id, Cluster Name, Priority and HA Mode are required for HA devices. Administrator-defined metadata columns are optional. Pair1: missing standalone Blueprint and HA Priority invalidates both. Pair2: standalone without Priority valid; HA without Name invalid. Pair3: standalone without Serial Number invalid; HA without branch_id valid. Pair4: standalone without Cluster Name valid; HA without region_code valid."
     }
   },
   {
     "sourceId": "FMGA-DEV-042",
     "domain": "fmgDevices",
-    "skill": "certificateProvisioningResponsibilities",
+    "skill": "certificateTemplateConfiguration",
     "format": "matrix",
-    "stem": "Identify the component responsible for each action when provisioning certificates through the local FortiManager CA:",
+    "stem": "For which certificate-template types is each proposed configuration available in FortiManager? Types may be reused:",
     "rows": [
-      "Generate the CSR for a managed VPN device",
-      "Sign the managed device's CSR",
-      "Hold the installed CA certificate and public key",
-      "Create an ADOM's private and public key pair"
+      "CA Server URL and challenge password fields",
+      "A 1536-bit key size selection",
+      "Organization and email fields left empty",
+      "Key Type changed to ECDSA"
     ],
     "columns": [
-      "Managed FortiGate",
-      "FortiManager",
-      "External SCEP server",
-      "Administrator workstation"
+      "Local type only",
+      "External type only",
+      "Both types",
+      "Neither type"
     ],
     "correct": [
-      0,
       1,
-      0,
-      1
+      2,
+      2,
+      3
     ],
-    "explanation": "FortiGate creates the CSR and receives the resulting CA certificate. FortiManager maintains the ADOM CA keys and signs requests in this local-CA workflow.",
+    "explanation": "SCEP enrollment fields are available only for External templates. Both template types offer 1536-bit keys and optional organization and email fields. Key Type is fixed to RSA, so ECDSA cannot be selected.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/549422/certificate-templates",
       "title": "FortiManager 7.6.1 Administration Guide: Certificate templates",
-      "locator": "Opening paragraphs and automatic installation steps",
-      "fact": "FortiGate generates the CSR. FortiManager signs it. The CA certificate with public key is installed on FortiGate. FortiManager creates the ADOM key pair when the ADOM is created."
+      "locator": "Create template settings: Type, Optional Information, Key Type, Key Size and Online SCEP Enrollment",
+      "fact": "Row1: CA Server URL and Challenge Password under Online SCEP Enrollment are available only with External type. Row2: Key Size lists 512,1024,1536,2048 bits without a type restriction. Row3: Organization and email are optional information without a type restriction. Row4: Key Type is RSA and cannot be edited, for either type."
     }
   },
   {

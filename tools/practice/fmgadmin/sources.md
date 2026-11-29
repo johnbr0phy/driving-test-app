@@ -86,7 +86,6 @@ All 200 items are original. Each editable source row records the exact tested fa
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode (fetched 2026-11-28): FMGA-PILOT-004, FMGA-POL-019, FMGA-POL-020, FMGA-POL-021, FMGA-POL-022, FMGA-POL-023, FMGA-POL-024.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424836/adom-versions (fetched 2026-11-28): FMGA-ADM-030, FMGA-ADM-031.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/453870/appendix-c-re-establishing-the-fgfm-tunnel-after-vm-license-migration (fetched 2026-11-28): FMGA-TRB-005.
-- https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/456678/adding-cli-templates (fetched 2026-11-28): FMGA-DEV-019.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/470303/indirect-device-database-editing (fetched 2026-11-28): FMGA-TRB-002.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/478643/adom-level-metadata-variables (fetched 2026-11-28): FMGA-OBJ-003, FMGA-OBJ-004, FMGA-OBJ-019.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/503484/upgrading-an-adom (fetched 2026-11-28): FMGA-ADM-015.
@@ -110,6 +109,7 @@ All 200 items are original. Each editable source row records the exact tested fa
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/66530/adom-device-modes (fetched 2026-11-28): FMGA-ADM-006, FMGA-ADM-007, FMGA-ADM-008.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/667061/creating-adoms (fetched 2026-11-28): FMGA-ADM-009, FMGA-ADM-010.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/675151/creating-administrator-profiles (fetched 2026-11-28): FMGA-ADM-016, FMGA-ADM-017, FMGA-ADM-018.
+- https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/680244/sequence-of-operations-for-installation-to-managed-devices (fetched 2026-11-28): FMGA-DEV-019.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/683059/validate-script-syntax (fetched 2026-11-28): FMGA-DEV-037.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/685996/view-licensing-status (fetched 2026-11-28): FMGA-ADV-023, FMGA-ADV-024.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/691604/cli-script-group (fetched 2026-11-28): FMGA-DEV-035.

@@ -162,14 +162,14 @@
   {
     "questionId": "NYCTLC-LIC-011",
     "category": "nycLicensing",
-    "question": "Which agency's vehicle license must cover a rented sedan used for NYC fare-paying trips?",
+    "question": "Which agency's vehicle license must cover a rented sedan carrying fares wholly within New York City?",
     "options": [
       "NYC TLC",
       "NYS DMV",
       "NYC DOT",
       "NYS DOT"
     ],
-    "explanation": "Chapter 80 prohibits knowingly using a vehicle for hire unless it is a licensed taxicab, for-hire vehicle or street hail livery. The required Commission vehicle license is distinct from DMV registration and transportation-agency authorizations.",
+    "explanation": "Chapter 80 prohibits knowingly using a vehicle for hire unless it is a licensed taxicab, for-hire vehicle or street hail livery. The required Commission vehicle license is distinct from DMV registration and transportation-agency authorizations. This question concerns trips wholly within the city, rather than reciprocal trips to an outside issuing jurisdiction.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-11(d)"

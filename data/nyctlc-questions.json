@@ -144,14 +144,14 @@
     "state": "ALL",
     "questionId": "NYCTLC-LIC-011",
     "category": "nycLicensing",
-    "question": "Which agency's vehicle license must cover a rented sedan used for NYC fare-paying trips?",
+    "question": "Which agency's vehicle license must cover a rented sedan carrying fares wholly within New York City?",
     "optionA": "NYS DMV",
     "optionB": "NYC DOT",
     "optionC": "NYC TLC",
     "optionD": "NYS DOT",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Chapter 80 prohibits knowingly using a vehicle for hire unless it is a licensed taxicab, for-hire vehicle or street hail livery. The required Commission vehicle license is distinct from DMV registration and transportation-agency authorizations."
+    "explanation": "Chapter 80 prohibits knowingly using a vehicle for hire unless it is a licensed taxicab, for-hire vehicle or street hail livery. The required Commission vehicle license is distinct from DMV registration and transportation-agency authorizations. This question concerns trips wholly within the city, rather than reciprocal trips to an outside issuing jurisdiction."
   },
   {
     "type": "NYCTLC",
@@ -1152,7 +1152,7 @@
     "state": "ALL",
     "questionId": "NYCTLC-OPS-023",
     "category": "nycOperations",
-    "question": "A logged-off taxi records its return home. Which passenger destination can qualify for the return-trip exception?",
+    "question": "For TLC's recorded return-home exception, which restriction defines where the passenger's destination may be?",
     "optionA": "Anywhere within the home borough",
     "optionB": "Within one mile of the home route",
     "optionC": "Directly on the route home",

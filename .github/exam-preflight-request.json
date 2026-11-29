@@ -1,20 +1,20 @@
 {
-  "commit": "e8c796f1f5fb8d200c74287af4c4c12170f63827",
-  "tree": "c586dd8275ed00dac7f73369c20daf8f737821e6",
+  "commit": "19f35e74bb5cd6dbaa75444b3da5fc260dd369a1",
+  "tree": "a6f7e2f31138f97c45dd60283a6a2abcb47bcc94",
   "exams": [
     {
-      "id": "flpersonal",
+      "id": "fllifeonly",
       "engine": "v1",
       "lang": "en",
       "pools": {
-        "flpProperty": 20,
-        "flpCasualty": 28,
-        "flpConcepts": 56,
-        "flpProvisions": 48,
-        "flpCommonLaw": 28,
-        "flpPersonalLaw": 20
+        "flLifeProducts": 36,
+        "flLifeProvisions": 36,
+        "flLifeApplications": 16,
+        "flLifeUnderwriting": 12,
+        "flLifeRetirement": 16,
+        "flLifeCommon": 48,
+        "flLifeState": 36
       }
     }
-  ],
-  "captureOnly": true
+  ]
 }

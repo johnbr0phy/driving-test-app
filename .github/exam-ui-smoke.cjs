@@ -70,7 +70,7 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
   }
  }
  // Confirm the committed landing assets resolve as real PNG files.
- if(!request.captureOnly)for(const exam of registry){for(const suffix of ['desktop','desktop-dark','mobile','mobile-dark']){
+ for(const exam of registry){for(const suffix of ['desktop','desktop-dark','mobile','mobile-dark']){
   const route=`/landing/${exam.id}-${suffix}.png`;const r=await fetch(base+route);const bytes=Buffer.from(await r.arrayBuffer());if(r.status!==200||bytes.subarray(1,4).toString()!=='PNG')throw Error('Missing screenshot '+route);report.push({exam:exam.id,route,status:r.status,bytes:bytes.length});
  }}
  // Read-only comparison against an unchanged existing route for root hydration diagnostics.
@@ -79,5 +79,5 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
  const baseline=await baselineCtx.newPage();const baselineErrors=[];baseline.on('pageerror',e=>baselineErrors.push(e.stack||String(e)));
  const baselineResponse=await baseline.goto(base+'/txlifeonly/dashboard',{waitUntil:'load',timeout:180000});await sleep(5000);
  fs.writeFileSync(path.join(out,'baseline-root-diagnostics.json'),JSON.stringify({route:'/txlifeonly/dashboard',status:baselineResponse.status(),errors:baselineErrors},null,2));await baselineCtx.close();
- fs.writeFileSync(path.join(out,'routes.json'),JSON.stringify({candidate:request.commit,tree:request.tree,captureOnly:!!request.captureOnly,routes:report},null,2));
+ fs.writeFileSync(path.join(out,'routes.json'),JSON.stringify({candidate:request.commit,tree:request.tree,routes:report},null,2));
 }finally{if(browser)await browser.close();await stopServer();}})().catch(e=>{console.error(e);process.exitCode=1;});

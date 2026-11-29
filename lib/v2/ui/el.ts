@@ -17,6 +17,17 @@ export const EL: V2UiTranslation = {
   },
 
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `Σετ ${n}` : `Σετ ${n} από ${total}`,
+    blockComplete: (n: number) => `Ολοκληρώθηκε το σετ ${n}`,
+    practiceFormat: "Μορφή εξάσκησης",
+    questionBlocks: (n: number) => `Σετ με ${q(n)}`,
+    fullTest: (n: number) => `Πλήρες τεστ (${q(n)})`,
+    blockAutoSubmit: "Όταν λήξει ο χρόνος, το σετ υποβάλλεται αυτόματα.",
+    saveAndExit: "Αποθήκευση και έξοδος",
+    startBlock: (n: number) => `Έναρξη του σετ ${n}`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `Συνέχεια στο σετ ${n}` : `Συνέχεια στο σετ ${n} από ${total}`,
+    submitBlock: "Υποβολή σετ",
+
     loadingTest: "Φόρτωση του τεστ σου...",
     exitTest: "Έξοδος από το τεστ",
     moduleTitle: (section: string, module: number) => `${section} · Ενότητα ${module}`,

@@ -4944,6 +4944,21 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     tigertest:
       "Tigertest has two full Academic Reading tests and seven drills by question type, with a band score estimate. Only Reading is covered; Listening, Writing and Speaking are not.",
   },
+  toeicread: {
+    answer: "The standard TOEIC Listening & Reading test has a Reading section with 100 questions in 75 minutes. Part 5 has 30 incomplete sentences, Part 6 has 16 text-completion questions, and Part 7 has 29 single-passage and 25 multiple-passage questions. Each question has four choices and one best answer.",
+    rows: [
+      { label: "Scope", value: "Standard Reading section, Parts 5 to 7" },
+      { label: "Questions", value: "100: 30 incomplete sentences, 16 text completion, 54 reading comprehension" },
+      { label: "Time", value: "75 minutes" },
+      { label: "Choices", value: "Four per question; one best answer" },
+      { label: "Practice result", value: "Raw correct out of 100 on a full form, also shown as percent correct; no official score conversion" },
+      { label: "Access", value: "Test 1 and three drills free to start; Premium adds Test 2, three more drills and full stats, with one payment at your local price" },
+      { label: "Exam owner", value: "ETS" },
+    ],
+    basedOn: "IIBC's standard TOEIC Listening & Reading Test Format and Content and ETS's test overview, checked November 29, 2026",
+    source: { name: "IIBC: Test Format and Content", url: "https://www.iibc-global.org/english/toeic/test/lr/about/format.html" },
+    tigertest: "Tigertest has two Reading tests of 100 original questions each. Take 25 questions at a time and see your score after each sitting, or choose a full 75-minute mock. The six drills reuse Test 1. Test 2 has its own questions. Goals are personal practice targets. Listening, Speaking, Writing and adaptive institutional testing are not covered. TOEIC is a registered trademark of ETS, which does not sponsor or endorse Tigertest.",
+  },
   toeflread: {
     answer:
       "Since January 21, 2026, the TOEFL iBT Reading section comes first and has 50 items in about 30 minutes, some of them unscored. It is two-stage adaptive: a first stage, then an easier or harder second stage of about 9 minutes, with no going back. There are three task types: Complete the Words (about 30 items: short academic paragraphs where you type the missing second half of every second word), Read in Daily Life (notices, emails, messages and menus of 15 to 150 words with two or three questions each) and Read an Academic Passage (about 200 words with five questions). Reading is scored on a 1 to 6 scale in half bands, like the other three sections.",

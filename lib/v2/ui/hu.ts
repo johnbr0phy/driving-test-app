@@ -15,6 +15,17 @@ export const HU: V2UiTranslation = {
   },
 
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `${n}. blokk` : `${n}. blokk (összesen ${total})`,
+    blockComplete: (n: number) => `${n}. blokk befejezve`,
+    practiceFormat: "Gyakorlási mód",
+    questionBlocks: (n: number) => `${n} kérdéses blokkok`,
+    fullTest: (n: number) => `Teljes teszt (${n} kérdés)`,
+    blockAutoSubmit: "Ha lejár az idő, a rendszer automatikusan beküldi a blokk válaszait.",
+    saveAndExit: "Mentés és kilépés",
+    startBlock: (n: number) => `${n}. blokk indítása`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `${n}. blokk folytatása` : `${n}. blokk folytatása (összesen ${total})`,
+    submitBlock: "Blokk beküldése",
+
     loadingTest: "A teszted betöltése...",
     exitTest: "Kilépés a tesztből",
     moduleTitle: (section: string, module: number) => `${section} · ${module}. modul`,

@@ -192,6 +192,7 @@ const BORROWED_SETS: Record<string, string> = {
   // Texas Biology EOC wears the AP Biology tiger.
   staarbio: "apbio",
   toeflread: "ieltsread",
+  toeicread: "ieltsread",
   ukwater: "caplumb",
   ukdsc1: "hunter",
   ukg3: "caplumb",

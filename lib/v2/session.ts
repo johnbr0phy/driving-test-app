@@ -1,4 +1,4 @@
-import { AnswerValue, ExamV2Config, QuestionV2, SectionDef, StageState, TestSessionV2, TestResultV2, SectionResult } from "./types";
+import { AnswerValue, ExamV2Config, ModuleDef, QuestionV2, SectionDef, SessionLength, StageState, TestSessionV2, TestResultV2, SectionResult } from "./types";
 import { stagesOf } from "./registry";
 import { isCorrect } from "./grading";
 import { scaleFor } from "./scales";
@@ -33,26 +33,54 @@ function halve<T>(items: T[]): T[] {
   return items.filter((_, i) => i % 2 === 0);
 }
 
-export function stageTimeLimit(timeLimit: number, length?: "full" | "half"): number {
+export function stageTimeLimit(timeLimit: number, length?: SessionLength): number {
   return length === "half" ? Math.ceil(timeLimit / 2) : timeLimit;
 }
 
-function buildStage(bank: QuestionV2[], testNumber: number, section: SectionDef, module: number, timeLimit: number, variant?: "lower" | "upper", length?: "full" | "half"): StageState {
-  const all = questionsForStage(bank, testNumber, section.key, module, variant);
-  const questions = length === "half" ? halve(all) : all;
-  timeLimit = stageTimeLimit(timeLimit, length);
+interface SessionStageDef {
+  section: SectionDef;
+  module: ModuleDef;
+  firstQuestionIndex?: number;
+}
+
+/** Old sessions with no length retain the official module layout even on an exam that now defaults to blocks. */
+export function sessionStagesOf(exam: ExamV2Config, length?: SessionLength): SessionStageDef[] {
+  const stages = stagesOf(exam);
+  const size = exam.practiceBlockSize;
+  if (length !== "blocks" || !size || !Number.isInteger(size) || size < 1 || stages.length !== 1) return stages;
+  const { section, module } = stages[0];
+  if (module.adaptive || size >= module.questionCount) return stages;
+
+  const elapsedAt = (count: number) => Math.round(module.timeLimit * count / module.questionCount);
+  const blocks: SessionStageDef[] = [];
+  for (let start = 0; start < module.questionCount; start += size) {
+    const end = Math.min(start + size, module.questionCount);
+    blocks.push({
+      section,
+      module: { ...module, questionCount: end - start, timeLimit: elapsedAt(end) - elapsedAt(start) },
+      firstQuestionIndex: start,
+    });
+  }
+  return blocks;
+}
+
+function buildStage(bank: QuestionV2[], testNumber: number, def: SessionStageDef, length?: SessionLength, variant?: "lower" | "upper"): StageState {
+  const { section, module, firstQuestionIndex } = def;
+  let questions = questionsForStage(bank, testNumber, section.key, module.module, variant);
+  if (firstQuestionIndex !== undefined) questions = questions.slice(firstQuestionIndex, firstQuestionIndex + module.questionCount);
+  if (length === "half") questions = halve(questions);
   const optionOrder: Record<string, number[]> = {};
   for (const q of questions) optionOrder[q.id] = optionOrderFor(q);
   return {
     section: section.key,
-    module,
+    module: module.module,
     variant,
     questionIds: questions.map((q) => q.id),
     optionOrder,
     answers: {},
     flagged: [],
     eliminated: {},
-    remaining: timeLimit,
+    remaining: stageTimeLimit(module.timeLimit, length),
     current: 0,
   };
 }
@@ -62,8 +90,9 @@ export function sessionKey(examId: string, testNumber: number) {
 }
 
 /** New session: every non-adaptive stage is built now; adaptive stages are built when reached. */
-export function createSession(exam: ExamV2Config, bank: QuestionV2[], testNumber: number, length: "full" | "half" = "full"): TestSessionV2 {
-  const stages = stagesOf(exam).map(({ section, module }) => buildStage(bank, testNumber, section, module.module, module.timeLimit, undefined, length));
+export function createSession(exam: ExamV2Config, bank: QuestionV2[], testNumber: number, length: SessionLength = exam.practiceBlockSize ? "blocks" : "full"): TestSessionV2 {
+  const defs = sessionStagesOf(exam, length);
+  const stages = defs.map((def) => buildStage(bank, testNumber, def, length));
   // Adaptive stages get their variant (and question list) when the previous
   // module is submitted; until then they hold the variant-free items only.
   return {
@@ -74,14 +103,19 @@ export function createSession(exam: ExamV2Config, bank: QuestionV2[], testNumber
     stage: 0,
     phase: "intro",
     stages,
-    ...(length === "half" ? { length } : {}),
+    ...(length === "half" || defs[0]?.firstQuestionIndex !== undefined ? { length } : {}),
   };
 }
 
-/** Switch a session that has not started between full and half length (keeps the timing choice). */
-export function withLength(exam: ExamV2Config, bank: QuestionV2[], session: TestSessionV2, length: "full" | "half"): TestSessionV2 {
+/** Switch a session's format before starting, keeping the timing choice. */
+export function withLength(exam: ExamV2Config, bank: QuestionV2[], session: TestSessionV2, length: SessionLength): TestSessionV2 {
+  if (session.phase !== "intro" || session.stage !== 0) return session;
+  const first = session.stages[0];
+  const limit = sessionStagesOf(exam, session.length)[0]?.module.timeLimit;
+  if (!first || limit === undefined || first.runningSince || first.remaining !== stageTimeLimit(limit, session.length)
+    || first.current !== 0 || first.flagged.length || Object.keys(first.answers).length || Object.keys(first.eliminated).length) return session;
   const fresh = createSession(exam, bank, session.testNumber, length);
-  return { ...fresh, key: session.key, startedAt: session.startedAt, timing: session.timing, length };
+  return { ...fresh, key: session.key, startedAt: session.startedAt, timing: session.timing, length: fresh.length ?? "full" };
 }
 
 /** Accuracy on a stage, used to pick the next adaptive variant. */
@@ -97,14 +131,13 @@ export function stageAccuracy(stage: StageState, byId: Map<string, QuestionV2>):
 /** Resolve an adaptive stage's variant from the previous stage of the same section. */
 export function resolveAdaptive(exam: ExamV2Config, bank: QuestionV2[], session: TestSessionV2, stageIndex: number, byId: Map<string, QuestionV2>): StageState {
   const stage = session.stages[stageIndex];
-  const defs = stagesOf(exam);
-  const def = defs[stageIndex];
+  const def = sessionStagesOf(exam, session.length)[stageIndex];
   if (!def.module.adaptive) return stage;
   const prev = session.stages[stageIndex - 1];
   const hasVariants = bank.some((q) => q.test === session.testNumber && q.section === stage.section && q.module === stage.module && q.variant);
   if (!hasVariants) return stage;
   const variant = prev && prev.section === stage.section && stageAccuracy(prev, byId) >= def.module.adaptive.threshold ? "upper" : "lower";
-  return buildStage(bank, session.testNumber, def.section, stage.module, def.module.timeLimit, variant, session.length);
+  return buildStage(bank, session.testNumber, def, session.length, variant);
 }
 
 /** Seconds left right now, accounting for a running clock. */
@@ -157,7 +190,7 @@ export function scoreSession(exam: ExamV2Config, session: TestSessionV2, byId: M
     examId: exam.id,
     testNumber: session.testNumber,
     timing: session.timing ?? "standard",
-    ...(half ? { length: "half" as const } : {}),
+    ...(session.length === "half" || session.length === "blocks" ? { length: session.length } : {}),
     completedAt: new Date().toISOString(),
     sections,
     composite: exam.composite.combine(sections),

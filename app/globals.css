@@ -2664,6 +2664,20 @@
   }
 
   /* TOEFL Reading theme: muted olive green (v2 exam; matches lib/v2/exams/toeflread.ts theme) */
+  /* TOEIC Reading theme */
+  [data-theme="toeicread"] {
+    --brand: 183 10% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 183 10% 95%;
+    --brand-hover: 183 10% 19%;
+    --brand-dark: 183 10% 17%;
+    --brand-darker: 183 10% 12%;
+    --brand-muted: 183 10% 68%;
+    --brand-border: 183 10% 80%;
+    --brand-border-light: 183 10% 89%;
+    --brand-gradient-to: 183 10% 97%;
+  }
+
   [data-theme="toeflread"] {
     --brand: 84 25% 38%;
     --brand-foreground: 0 0% 100%;
@@ -10674,6 +10688,18 @@
     --brand-muted: 356 40% 45%;
     --brand-dark: 356 85% 65%;
     --brand-darker: 356 75% 78%;
+  }
+
+  .dark [data-theme="toeicread"] {
+    --brand: 183 10% 43.5%;
+    --brand-hover: 183 10% 35.5%;
+    --brand-light: 183 10% 13%;
+    --brand-gradient-to: 183 10% 11%;
+    --brand-border-light: 183 10% 24%;
+    --brand-border: 183 10% 34%;
+    --brand-muted: 183 10% 45%;
+    --brand-dark: 183 10% 65%;
+    --brand-darker: 183 10% 78%;
   }
 
   .dark [data-theme="toeflread"] {

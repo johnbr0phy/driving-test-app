@@ -15,6 +15,16 @@ export const SV: V2UiTranslation = {
   },
 
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `Del ${n}` : `Del ${n} av ${total}`,
+    blockComplete: (n: number) => `Del ${n} klar`,
+    practiceFormat: "Övningsform",
+    questionBlocks: (n: number) => `${n} frågor per del`,
+    fullTest: (n: number) => `Hela provet (${n} frågor)`,
+    blockAutoSubmit: "När tiden är slut lämnas den här delen in automatiskt.",
+    saveAndExit: "Spara och avsluta",
+    startBlock: (n: number) => `Starta del ${n}`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `Fortsätt med del ${n}` : `Fortsätt med del ${n} av ${total}`,
+    submitBlock: "Lämna in delen",
     // ExamRunner: loading and chrome
     loadingTest: "Laddar ditt prov...",
     exitTest: "Avsluta provet",

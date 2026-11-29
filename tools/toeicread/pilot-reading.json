@@ -1,0 +1,281 @@
+{
+  "stimuli": [
+    {
+      "id": "TOEICR-T1-S1",
+      "title": "Workshop notice",
+      "text": "**Harbor Street Repair Studio**\n\nOur Saturday lamp-repair workshop has moved from the front shop to the upstairs classroom. The entrance to that room is beside the courtyard gate. Please bring one small lamp and its power cord; tools will be provided. Because the classroom has only eight workbenches, advance registration is essential. If the session fills, we will add names to a waiting list rather than accept visitors on the day. The usual Saturday repair counter downstairs will remain open to customers."
+    },
+    {
+      "id": "TOEICR-T1-L1",
+      "title": "Email about a trial service",
+      "text": "**To:** Branch managers\n**From:** Elena Cho, Operations\n**Subject:** Collection service trial\n\nThank you for sending your comments on the proposed evening collection service. We had planned to begin at all six branches next month. However, the courier can provide only one vehicle during the trial, so we will begin at the Riverside and Northgate branches. Those locations are close enough for a single driver to visit both before the sorting depot closes.\n\nFor the first four weeks, staff will accept parcels for evening collection until 5:30 p.m. Please continue recording them in the usual system, but select the new evening-service code. This will allow us to compare demand with our existing afternoon collection without asking staff to keep a separate spreadsheet.\n\nWe will review the figures after the fourth week. High demand alone will not determine whether the service expands: the courier must also demonstrate that parcels reach the depot on time. Please note any missed collections in the comments field, even when the parcel is successfully collected the following morning.\n\nManagers at the other branches need not change their current collection arrangements. I will send everyone the findings before we make a decision about the next stage. In the meantime, please direct customer enquiries about the trial to me rather than promise a date for its introduction elsewhere."
+    },
+    {
+      "id": "TOEICR-T1-M1",
+      "title": "Venue information and a booking email",
+      "text": "**Cedar Lane Meeting Rooms: booking information**\n\nOur rooms can be booked for a morning session (9 a.m. to noon), an afternoon session (1 to 5 p.m.), or a full day. Birch accommodates 12 people and has a built-in screen. Willow accommodates 24 and has movable tables; a screen can be hired separately. Oak accommodates 40 and includes a stage and a fixed projector. All rooms have wireless Internet access. Refreshments are available in the shared lounge.\n\nA booking is held provisionally for three working days after we send a quotation. To confirm it, return the signed booking form within that period. Payment is due seven days before the event. Furniture arrangements must be requested at least two working days in advance.\n\n**Email**\n**To:** Bookings, Cedar Lane Meeting Rooms\n**From:** Marcus Bell\n**Subject:** Quotation for 18 June\n\nThank you for the quotation you sent yesterday for Willow on 18 June. I have attached the signed form. Our training group has grown from 16 to 20, but we would still like the same room. The trainer plans to use small discussion groups, so please arrange four tables with five chairs at each. We will begin at 1 p.m. and finish at 4:30.\n\nWe will bring our own portable display, so please remove the screen hire from the quotation. Internet access will be useful, however, as participants will complete an online activity. Could you send a revised total? Our finance team will arrange payment next week, well before the stated deadline.\n\nMarcus"
+    }
+  ],
+  "questions": [
+    {
+      "id": "TOEICR-T1-047",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicShortTexts",
+      "skill": "Purpose and detail",
+      "difficulty": 1,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-S1",
+      "stem": "Which items does the notice ask participants to bring to the repair workshop?",
+      "options": [
+        "Small lamp and its power cord",
+        "Hand tools and a replacement bulb",
+        "Protective gloves and a receipt",
+        "Spare cable and a table covering"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Participants must bring one small lamp and its power cord. Tools are supplied, and the notice does not require a replacement bulb.",
+      "evidence": {
+        "source": "original:TOEICR-T1-S1",
+        "rule": "Bring smalllamp and powercord; toolsprovided."
+      }
+    },
+    {
+      "id": "TOEICR-T1-048",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicShortTexts",
+      "skill": "Distinguishing services",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-S1",
+      "stem": "What remains available downstairs while the Saturday workshop takes place in the classroom?",
+      "options": [
+        "Extra benches for workshop visitors",
+        "Regular repairs for shop customers",
+        "Storage for participants' own tools",
+        "Registration for a second session"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The usual Saturday repair counter remains open downstairs. The workshop has moved upstairs, and the notice does not offer extra workshop benches below.",
+      "evidence": {
+        "source": "original:TOEICR-T1-S1",
+        "rule": "Usual Saturday repair counter downstairs remains open."
+      }
+    },
+    {
+      "id": "TOEICR-T1-061",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicLongTexts",
+      "skill": "Reason and inference",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-L1",
+      "stem": "Why were Riverside and Northgate chosen for the initial evening collection service trial?",
+      "options": [
+        "Their staff requested the new service",
+        "Their customers send the most parcels",
+        "Their locations suit the available route",
+        "Their afternoon collections end earliest"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "One vehicle can serve both nearby branches before the depot closes. Demand and staff preferences are not given as the reason for choosing them.",
+      "evidence": {
+        "source": "original:TOEICR-T1-L1",
+        "rule": "One vehicle; branches close enough to serve before depot closes."
+      }
+    },
+    {
+      "id": "TOEICR-T1-062",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicLongTexts",
+      "skill": "Paraphrased detail",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-L1",
+      "stem": "How should staff distinguish trial parcels from those using the existing afternoon collection?",
+      "options": [
+        "Enter them in a separate spreadsheet",
+        "List them in the comments field",
+        "Record them after the courier arrives",
+        "Choose a different code in the system"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Staff should use the usual system with the new evening-service code. The comments field is for missed collections, not the routine classification of all trial parcels.",
+      "evidence": {
+        "source": "original:TOEICR-T1-L1",
+        "rule": "Usual system with new evening-service code; no separate spreadsheet."
+      }
+    },
+    {
+      "id": "TOEICR-T1-063",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicLongTexts",
+      "skill": "Connecting details",
+      "difficulty": 3,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-L1",
+      "stem": "Which result could prevent expansion even if many customers use the trial service?",
+      "options": [
+        "Repeated late arrivals at the depot",
+        "Frequent errors on customer invoices",
+        "Increased damage to parcel packaging",
+        "Incorrect addresses on delivery labels"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Expansion depends on timely delivery to the depot as well as demand. The message explicitly says high demand alone will not decide the outcome.",
+      "evidence": {
+        "source": "original:TOEICR-T1-L1",
+        "rule": "Courier must also demonstrate parcels reach depot on time."
+      }
+    },
+    {
+      "id": "TOEICR-T1-076",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicMultipleTexts",
+      "skill": "Cross-document inference",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-M1",
+      "stem": "Why can Marcus retain the room he requested despite the larger training group?",
+      "options": [
+        "Birch accommodates twenty-two people",
+        "Willow accommodates twenty-four people",
+        "Oak provides twenty movable chairs",
+        "Lounge has twenty additional places"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Marcus still requests Willow for 20 participants, and the information gives that room a capacity of 24. The shared lounge is described as a refreshment area, not extra training space.",
+      "evidence": {
+        "source": "original:TOEICR-T1-M1",
+        "rule": "Willow capacity24; emailgroup20 retains room."
+      }
+    },
+    {
+      "id": "TOEICR-T1-077",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicMultipleTexts",
+      "skill": "Combining schedule details",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-M1",
+      "stem": "Which advertised booking period matches the training session Marcus describes in his email?",
+      "options": [
+        "Morning session from nine until noon",
+        "Full day including both time periods",
+        "Afternoon session from one until five",
+        "Evening session beginning after five"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The training runs from 1 p.m. to 4:30 p.m., within the advertised afternoon period of 1 to 5 p.m. Neither the morning period nor a full day matches the session described.",
+      "evidence": {
+        "source": "original:TOEICR-T1-M1",
+        "rule": "Afternoon1-5; session1-4:30."
+      }
+    },
+    {
+      "id": "TOEICR-T1-078",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicMultipleTexts",
+      "skill": "Time limits in a document",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-M1",
+      "stem": "How long after the venue sends a quotation is the booking held provisionally?",
+      "options": [
+        "Until seven days before the event",
+        "For two working days after payment",
+        "Until the morning of the session",
+        "For three working days"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "The room information gives three working days after the quotation for returning the form. Seven days before the event is the payment deadline.",
+      "evidence": {
+        "source": "original:TOEICR-T1-M1",
+        "rule": "Provisionalhold3workingdays afterquotationsent; returnwithinperiod."
+      }
+    },
+    {
+      "id": "TOEICR-T1-079",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicMultipleTexts",
+      "skill": "Reason for a revision",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-M1",
+      "stem": "What change does Marcus request when asking the venue to revise its quotation?",
+      "options": [
+        "Remove a charge for hired equipment",
+        "Reduce the number of places reserved",
+        "Add payment for refreshments served",
+        "Include an additional hour of access"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Marcus will bring a portable display, so he asks for screen hire to be removed. The participant count has increased, and no refreshment order is made.",
+      "evidence": {
+        "source": "original:TOEICR-T1-M1",
+        "rule": "Bring own display; remove screenhire."
+      }
+    },
+    {
+      "id": "TOEICR-T1-080",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicMultipleTexts",
+      "skill": "Combining service details",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-M1",
+      "stem": "Which included facility will support the activity Marcus mentions for the training participants?",
+      "options": [
+        "Fixed projection equipment in Oak",
+        "Wireless Internet access in the rooms",
+        "Refreshment service in the lounge",
+        "Built-in presentation screen in Birch"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Participants will complete an online activity, which uses the wireless Internet included in every room. Oak and Birch have equipment, but Marcus has booked Willow.",
+      "evidence": {
+        "source": "original:TOEICR-T1-M1",
+        "rule": "Allroomswireless; onlineactivityplanned."
+      }
+    }
+  ]
+}

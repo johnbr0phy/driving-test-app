@@ -13,6 +13,17 @@ export const ES: V2UiTranslation = {
     cancel: "Cancelar",
   },
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `Bloque ${n}` : `Bloque ${n} de ${total}`,
+    blockComplete: (n: number) => `Bloque ${n} completado`,
+    practiceFormat: "Formato de práctica",
+    questionBlocks: (n: number) => `Bloques de ${n} ${preguntas(n)}`,
+    fullTest: (n: number) => `Examen completo (${n} ${preguntas(n)})`,
+    blockAutoSubmit: "Cuando se acabe el tiempo, el bloque se enviará automáticamente.",
+    saveAndExit: "Guardar y salir",
+    startBlock: (n: number) => `Empezar el bloque ${n}`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `Reanudar el bloque ${n}` : `Reanudar el bloque ${n} de ${total}`,
+    submitBlock: "Enviar bloque",
+
     loadingTest: "Cargando tu examen...",
     exitTest: "Salir del examen",
     moduleTitle: (section: string, module: number) => `${section} · Módulo ${module}`,

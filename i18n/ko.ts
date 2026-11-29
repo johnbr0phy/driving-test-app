@@ -4479,6 +4479,7 @@ export const ko: TranslationKeys = {
 
   // Paywall modal
   paywall: {
+    alreadyPremium: "이 계정에는 이미 Premium이 있습니다. 페이지를 새로고침하여 사용하세요.",
     unlockPremiumContent: "프리미엄 콘텐츠 잠금 해제",
     studySmart: "똑똑하게 공부하고,",
     passFirstTime: "한 번에 합격하세요.",

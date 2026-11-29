@@ -21,7 +21,7 @@ export const UKCABSERU: ExamV2Config = {
   fullName: "London Taxi Driver Safety, Equality and Regulatory Understanding Assessment",
   tagline: "Practise the rules for driving a licensed London black cab.",
   icon: "car",
-  theme: { brand: "214 13% 25%", brandDark: "214 13% 18%", brandLight: "214 13% 96%" },
+  theme: { brand: "214 9% 17%", brandDark: "214 9% 12%", brandLight: "214 9% 96%" },
   breakSeconds: 0,
   sections: [{
     key: "cabSeru", name: "Taxi driver SERU", shortName: "SERU",

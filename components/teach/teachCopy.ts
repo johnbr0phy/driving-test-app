@@ -145,9 +145,12 @@ export interface TeachCopy {
   questionsAnswered: string;
   classAccuracy: string;
   passedATest: (pct: number) => string;
+  /** passedATest for an exam with no numeric pass mark (`passPct: null`). */
+  completedATest: string;
   xOfY: (x: number, y: number) => string;
   struggleTitle: string;
   struggleBody: (pct: number) => string;
+  struggleBodyRaw: string;
   rightOfAnswered: (right: number, answered: number) => string;
   studentsTitle: string;
   studentsHint: string;
@@ -210,6 +213,7 @@ export interface TeachCopy {
   needsHelpWith: string;
   notEnoughYet: (min: number, name: string, answered: number) => string;
   nothingStandsOut: (min: number, pass: number) => string;
+  nothingStandsOutRaw: string;
   repeatMissed: (n: number) => string;
   byTopic: string;
   tooFewToJudge: (right: number, answered: number) => string;
@@ -389,9 +393,11 @@ export const teachEn: TeachCopy = {
   questionsAnswered: "Questions answered",
   classAccuracy: "Class accuracy",
   passedATest: (pct) => `Passed a practice test (${pct}%+)`,
+  completedATest: "Completed a practice test",
   xOfY: (x, y) => `${x} of ${y}`,
   struggleTitle: "Where your class struggles",
   struggleBody: (pct) => `Accuracy by topic, weakest first. Green is at or above the ${pct}% pass mark.`,
+  struggleBodyRaw: "Topics ordered by practice accuracy, without a passing threshold.",
   rightOfAnswered: (right, answered) => `${right} of ${answered} right`,
   studentsTitle: "Students",
   studentsHint: "Click a student to see what they need help with.",
@@ -451,6 +457,7 @@ export const teachEn: TeachCopy = {
   notEnoughYet: (min, name, answered) =>
     `Not enough practice yet to tell. We call out weak topics after ${min} answers${answered > 0 ? ` (${name} has ${answered})` : ""}; the questions they missed are below.`,
   nothingStandsOut: (min, pass) => `Nothing stands out: every topic with ${min}+ answers is at or above the ${pass}% pass mark.`,
+  nothingStandsOutRaw: "No missed topics among those with enough answers to summarize.",
   repeatMissed: (n) => `Missed ${plural(n, "question", "questions")} more than once: the strongest sign of a real gap.`,
   byTopic: "By topic",
   tooFewToJudge: (right, answered) => `Too few to judge (${right} of ${answered})`,

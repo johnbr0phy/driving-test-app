@@ -4577,6 +4577,7 @@ export const en = {
 
   // Paywall modal
   paywall: {
+    alreadyPremium: "This account already has Premium. Reload the page to use it.",
     unlockPremiumContent: "Unlock Premium Content",
     studySmart: "Study smart.",
     passFirstTime: "Pass first time.",

@@ -9,6 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
+import { formatPrice, premiumPriceFor } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
 
@@ -61,7 +62,7 @@ const faq = [
   },
   {
     "q": "How much practice is free?",
-    "a": "Start with a free topic set or the first practice test. Premium is a one-time EUR 8.99 purchase in Malta that unlocks the remaining locked steps and full statistics. Prices are localised for other countries."
+    "a": `Start with a free topic set or the first practice test. Premium is a one-time ${formatPrice(premiumPriceFor("MT"))} purchase in Malta that unlocks the remaining locked steps and full statistics. Prices are localised for other countries.`
   }
 ];
 

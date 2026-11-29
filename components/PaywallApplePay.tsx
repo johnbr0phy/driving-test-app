@@ -2,13 +2,11 @@
 
 import { useLayoutEffect, useRef, useState } from "react";
 import { useTheme } from "@/contexts/ThemeContext";
+import { useTranslation } from "@/contexts/LanguageContext";
 import { loadPaywallStripe, probePaywallApplePay } from "@/lib/paywallStripe";
 import { useStore } from "@/store/useStore";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { canOfferApplePay, mountPaywallApplePay } from "@/lib/paywallApplePay";
-
-// Shown in place of a second charge; the page shows Premium once reloaded.
-const ALREADY_PREMIUM = "This account already has Premium. Reload the page to use it.";
 
 interface Props {
   prepare: () => Promise<ApplePayCheckout>;
@@ -19,6 +17,10 @@ interface Props {
 
 export function PaywallApplePay({ prepare, disabled = false, onBusyChange, onTotalChange }: Props) {
   const { resolvedTheme } = useTheme();
+  const { t } = useTranslation();
+  // Shown in place of a second charge; the page shows Premium once reloaded.
+  const alreadyPremiumText = useRef("");
+  alreadyPremiumText.current = t("paywall.alreadyPremium");
   const theme = useRef(resolvedTheme);
   const controller = useRef<ReturnType<typeof mountPaywallApplePay> | null>(null);
   const container = useRef<HTMLDivElement>(null);
@@ -51,7 +53,7 @@ export function PaywallApplePay({ prepare, disabled = false, onBusyChange, onTot
         const state = useStore.getState();
         return !state.isGuest && state.subscription?.isPremium === true;
       },
-      premium: () => setError(ALREADY_PREMIUM),
+      premium: () => setError(alreadyPremiumText.current),
       disabled: () => disabledRef.current,
       show: price => {
         window.clearTimeout(timeout);

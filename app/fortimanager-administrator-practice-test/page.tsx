@@ -9,6 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
+import { formatPrice, USD_PRICE } from "@/lib/pricing";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
 
@@ -41,7 +42,7 @@ const faqs = [
   },
   {
     "q": "Is FortiManager Administrator practice free?",
-    "a": "It is free to start, with no account needed. Administration, Device manager, Policy management and Practice Test 1 are free. Premium adds Objects and imports, Advanced configuration, Troubleshooting, Practice Test 2 and full stats for one payment with no subscription. US Premium costs $9.99; local pricing may differ."
+    "a": `It is free to start, with no account needed. Administration, Device manager, Policy management and Practice Test 1 are free. Premium adds Objects and imports, Advanced configuration, Troubleshooting, Practice Test 2 and full stats for one payment with no subscription. US Premium costs ${formatPrice(USD_PRICE)}; local pricing may differ.`
   }
 ];
 

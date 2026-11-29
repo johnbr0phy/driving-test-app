@@ -128,8 +128,8 @@ export function getShareCard(id: string, language = "en"): ShareCard | undefined
 const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
   ukwolvph: { color: "hsl(3, 87%, 48%)", tint: "hsl(3, 40%, 96%)" },
   "schoolbus": { color: "hsl(12, 14%, 46%)", tint: "hsl(12, 14%, 95%)" },
-  "sgpgi": { color: "hsl(248, 85%, 40%)", tint: "hsl(248, 40%, 96%)" },
-  "sgm8": { color: "hsl(173, 48%, 30%)", tint: "hsl(173, 40%, 96%)" },
+  "sgpgi": { color: "hsl(248, 86%, 57%)", tint: "hsl(248, 60%, 96%)" },
+  "sgm8": { color: "hsl(290, 44%, 51%)", tint: "hsl(290, 44%, 96%)" },
   "nyctlc": { color: "hsl(27, 5%, 30%)", tint: "hsl(27, 5%, 96%)" },
   "flhealth": { color: "hsl(161, 10%, 40%)", tint: "hsl(161, 10%, 96%)" },
   "mtlptv": { color: "hsl(359, 10%, 48%)", tint: "hsl(359, 10%, 95%)" },
@@ -918,8 +918,8 @@ const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
     "tint": "hsl(222, 80%, 96%)"
   },
   "ukcabseru": {
-    "color": "hsl(214, 13%, 25%)",
-    "tint": "hsl(214, 13%, 96%)"
+    "color": "hsl(214, 9%, 17%)",
+    "tint": "hsl(214, 9%, 96%)"
   },
   "ukseru": {
     "color": "hsl(232, 80%, 43%)",

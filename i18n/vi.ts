@@ -4477,6 +4477,7 @@ export const vi: TranslationKeys = {
 
   // Paywall modal
   paywall: {
+    alreadyPremium: "Tài khoản này đã có Premium. Hãy tải lại trang để sử dụng.",
     unlockPremiumContent: "Mở khóa nội dung Premium",
     studySmart: "Học thông minh.",
     passFirstTime: "Đậu ngay lần đầu.",

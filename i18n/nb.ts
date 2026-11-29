@@ -428,6 +428,7 @@ export const nb: TranslationKeys = {
     tapToCollapse: "Trykk for å lukke",
   },
   paywall: {
+    alreadyPremium: "Denne kontoen har allerede Premium. Last inn siden på nytt for å bruke det.",
     unlockPremiumContent: "Lås opp Premium",
     studySmart: "Øv målrettet.",
     passFirstTime: "Forbered deg til prøven.",

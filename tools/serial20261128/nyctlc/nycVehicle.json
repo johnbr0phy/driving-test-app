@@ -162,14 +162,14 @@
   {
     "questionId": "NYCTLC-VEH-011",
     "category": "nycVehicle",
-    "question": "Under Chapter 80, how many separate e-hail application devices may a taxicab driver use?",
+    "question": "How many e-hail application devices may a taxi driver use separately from the Technology System?",
     "options": [
       "One device",
       "Two devices",
       "Three devices",
       "One device per licensed app"
     ],
-    "explanation": "Chapter 80 permits no more than one electronic device with an e-hail application, separate from the Technology System. Multiple installed applications do not increase this separate-device allowance.",
+    "explanation": "Chapter 80 permits one e-hail application device separate from the taxi's Technology System. This is the additional e-hail-device allowance, not the total number of electronic devices in the vehicle.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-22(f)"
@@ -214,10 +214,10 @@
     "options": [
       "Vehicle registration and insurance card",
       "Vehicle registration and TLC driver license",
-      "Insurance card and TLC driver license",
+      "Insurance card and chauffeur's license",
       "TLC driver license and chauffeur's license"
     ],
-    "explanation": "Chapter 80 expressly permits legible copies of the vehicle registration and insurance card. The separate requirement to display the TLC driver license does not offer the same copy alternative.",
+    "explanation": "Chapter 80 expressly permits legible copies of the vehicle registration and insurance card. Its document provision does not extend the same permission to the driver licenses listed in the other pairs.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-24(a)(1)(i)-(ii)"
@@ -306,17 +306,17 @@
   {
     "questionId": "NYCTLC-VEH-020",
     "category": "nycVehicle",
-    "question": "After accepting an E-Hail request, which Technology System status must a taxi driver use?",
+    "question": "Which roof-light repair may a driver personally perform under the Chapter 80 exception?",
     "options": [
-      "Logged on, unavailable for street hail",
-      "Logged off, available for street hail",
-      "Logged on, available for street hail",
-      "Logged off, unavailable for street hail"
+      "Replace a defective bulb or fuse",
+      "Replace a defective switch or relay",
+      "Replace damaged wiring or connectors",
+      "Replace a defective socket or controller"
     ],
-    "explanation": "After accepting an E-Hail request, the driver must remain logged on but unavailable for street hail in the Technology System. Logging off is a different procedure.",
+    "explanation": "Chapter 80 permits a driver to replace a defective bulb or fuse. Its prohibition on tampering with roof or interior lights and their connections does not give the driver the same exception for switches, wiring or other parts.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-25(c)"
+      "locator": "80-26(f)(1)"
     }
   },
   {

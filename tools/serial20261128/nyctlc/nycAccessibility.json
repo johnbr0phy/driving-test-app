@@ -98,12 +98,12 @@
   {
     "questionId": "NYCTLC-ACC-007",
     "category": "nycAccessibility",
-    "question": "Under TLC's WAV guide, what is tightened immediately before the shoulder strap is connected?",
+    "question": "In TLC's WAV sequence, which task immediately precedes connecting the shoulder strap?",
     "options": [
-      "Lap belt",
-      "Front securements",
-      "Back securements",
-      "Wheelchair brakes"
+      "Tightening the lap belt",
+      "Tightening front securements",
+      "Tightening rear securements",
+      "Locking the wheelchair brakes"
     ],
     "explanation": "Step 10 tightens the lap belt. Step 11 then connects the shoulder strap, and step 12 tightens that strap.",
     "source": {
@@ -162,17 +162,17 @@
   {
     "questionId": "NYCTLC-ACC-011",
     "category": "nycAccessibility",
-    "question": "Which package-handling duties does TLC specify when a passenger with a disability requests assistance?",
+    "question": "Which system must remain on while a driver operates an accessible vehicle under Chapter 80?",
     "options": [
-      "Load, secure and retrieve packages",
-      "Load, weigh and retrieve packages",
-      "Label, secure and retrieve packages",
-      "Load, secure and deliver packages indoors"
+      "Technology System",
+      "Taximeter",
+      "Roof light",
+      "Advertising tablet"
     ],
-    "explanation": "The accessible-service duties include placing, securing and retrieving a passenger's packages and personal items upon request.",
+    "explanation": "Chapter 80 prohibits operating an accessible vehicle unless its Technology System is turned on. This requirement does not mean that the taximeter or roof light must remain on throughout operation.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-20(a)(6)(v)"
+      "locator": "80-20(a)(6)(iii)"
     }
   },
   {
@@ -277,9 +277,9 @@
     "question": "When calling NYC's current accessible-taxi hotline, what does the passenger select?",
     "options": [
       "E-Hail company",
-      "Borough dispatch office",
-      "Taxi inspection district",
-      "Driver license class"
+      "Pickup borough",
+      "Vehicle seating capacity",
+      "Pickup time window"
     ],
     "explanation": "The current TLC accessible-ride page says hotline callers choose an E-Hail company. A smartphone app is another way to book, but is not mandatory.",
     "source": {

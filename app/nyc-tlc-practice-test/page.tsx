@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const faq = [
   {
     "q": "What is the real TLC exam format?",
-    "a": "PSI gives the TLC Driver License exam on a computer. It has 80 multiple-choice questions and allows up to two hours. These practice blocks are shorter, with 50 questions each."
+    "a": "PSI gives the TLC Driver License exam on a computer. It has 80 multiple-choice questions and allows up to two hours. These practice blocks are shorter, with 50 questions each. They do not simulate the supplied atlas or Manhattan address-key exercises."
   },
   {
     "q": "What score do I need to pass?",

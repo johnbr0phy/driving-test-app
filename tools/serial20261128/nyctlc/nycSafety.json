@@ -34,14 +34,14 @@
   {
     "questionId": "NYCTLC-SAF-003",
     "category": "nycSafety",
-    "question": "After a crash, which pair of documents must a TLC driver show the other party?",
+    "question": "After damaging another car, which document pair does TLC Chapter 80 expressly require showing its present driver?",
     "options": [
       "Chauffeur and TLC licenses",
       "Chauffeur license and registration",
       "TLC license and insurance card",
       "Registration and insurance card"
     ],
-    "explanation": "Chapter 80 requires showing both driver licenses, plus the rate card or vehicle license where applicable. Insurance details must also be provided.",
+    "explanation": "Chapter 80 expressly lists the chauffeur and TLC driver licenses, plus the rate card or vehicle license where applicable. Other crash-reporting laws can require additional documents, including an insurance card.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-13(a)(4)(i)-(ii)"
@@ -182,7 +182,7 @@
     "options": [
       "Annual and for-cause tests",
       "Renewal and random tests",
-      "Pre-trip and post-shift tests",
+      "Pre-employment and roadside tests",
       "Post-crash and transfer tests"
     ],
     "explanation": "Nonexempt drivers must pass both annual and for-cause screenings. Chapter 80 separately exempts NYC police officers and paratransit drivers from annual testing.",
@@ -260,10 +260,10 @@
     "category": "nycSafety",
     "question": "Which event must precede the hours limit for TLC's defense when a trip runs over?",
     "options": [
-      "Passenger trip begins",
-      "Passenger booking is made",
-      "Dispatch offer is accepted",
-      "Driver reaches pickup location"
+      "Trip departure",
+      "Trip booking",
+      "Trip assignment",
+      "Arrival at trip pickup"
     ],
     "explanation": "TLC allows a defense when a single trip begins before the limit and causes the overrun. Booking or accepting that trip beforehand does not by itself satisfy this rule.",
     "source": {
@@ -274,14 +274,14 @@
   {
     "questionId": "NYCTLC-SAF-018",
     "category": "nycSafety",
-    "question": "After an electronic-device conviction, what deadline applies to the required TLC distracted-driving course?",
+    "question": "After conviction under TLC's electronic-device-use rule, when must a driver finish the required distraction course?",
     "options": [
       "Within sixty days",
       "Within thirty days",
       "Within forty-five days",
       "Within ninety days"
     ],
-    "explanation": "The course must be completed within 60 days after conviction, and the driver must provide proof of completion.",
+    "explanation": "A conviction for violating TLC's electronic-device-use rule requires completing the distracted-driving course within sixty days after conviction and providing completion proof.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-14(g)(2)"
@@ -306,14 +306,14 @@
   {
     "questionId": "NYCTLC-SAF-020",
     "category": "nycSafety",
-    "question": "An FHV uses a fixed one-touch unit. Which brief base communication fits the device-use exception?",
+    "question": "An FHV driver uses a mounted unit's voice control. Which brief base message fits TLC's exception?",
     "options": [
-      "Accepting the next trip assignment",
-      "Discussing next week's lease terms",
-      "Reviewing last month's earnings",
-      "Scheduling a vehicle inspection"
+      "Confirming a pickup assignment",
+      "Confirming a shift replacement",
+      "Confirming a vehicle exchange",
+      "Confirming a fuel-card authorization"
     ],
-    "explanation": "The exception is for a short communication about a dispatch, using the permitted fixed equipment and voice or one-touch controls.",
+    "explanation": "The short base communication must concern a dispatch. The exception also requires the specified equipment and voice or one-touch operation; other brief business messages do not qualify merely because they use the same equipment.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-03 definitions (8)(3)(i)-(iii)"
@@ -530,14 +530,14 @@
   {
     "questionId": "NYCTLC-SAF-034",
     "category": "nycSafety",
-    "question": "At simultaneous perpendicular stops, which approach gives a driver priority when both continue straight?",
+    "question": "Two drivers going straight stop together at perpendicular STOP signs. Which has priority?",
     "options": [
-      "Approach from the right",
-      "Approach on the wider road",
-      "Approach from the left",
-      "Approach on the straighter road"
+      "Driver on the other's right",
+      "Driver on the other's left",
+      "Driver on the wider street",
+      "Driver on the higher-speed street"
     ],
-    "explanation": "For simultaneous perpendicular arrivals at stop signs, the driver on the left yields to the driver on the right.",
+    "explanation": "When drivers stop simultaneously at perpendicular STOP signs, the driver on the left yields to the driver on the right. Street width or the posted speed does not replace that rule.",
     "source": {
       "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-5-intersections-and-turns",
       "locator": "Right-of-Way"
@@ -578,17 +578,17 @@
   {
     "questionId": "NYCTLC-SAF-037",
     "category": "nycSafety",
-    "question": "How much lane width does New York's passing guidance reserve for a motorcycle?",
+    "question": "Passing a motorcycle on a two-way road, return right before oncoming traffic comes within what distance?",
     "options": [
-      "One full traffic lane",
-      "Half a traffic lane",
-      "Two full traffic lanes",
-      "One-and-a-half traffic lanes"
+      "200 feet",
+      "100 feet",
+      "300 feet",
+      "500 feet"
     ],
-    "explanation": "A motorcycle receives the same full lane width as another vehicle. Do not share its lane while passing.",
+    "explanation": "After passing on the left, you must be able to return to the right before an oncoming vehicle is within 200 feet. Passing a motorcycle also requires allowing it a full lane.",
     "source": {
       "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-6-passing",
-      "locator": "Passing: motorcycles"
+      "locator": "How to Pass on the Left: return before oncoming traffic is within 200 feet"
     }
   },
   {

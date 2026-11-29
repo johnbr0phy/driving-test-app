@@ -50,17 +50,17 @@
   {
     "questionId": "NYCTLC-LIC-004",
     "category": "nycLicensing",
-    "question": "How must TLC communicate specific reasons for denying a license renewal on fitness grounds?",
+    "question": "When must a TLC driver pay the fee for a license renewal application?",
     "options": [
-      "In writing",
-      "By a telephone interview",
-      "At an in-person conference",
-      "Through a recorded oral decision"
+      "When filing the application",
+      "When the renewal is approved",
+      "When receiving the replacement card",
+      "When the current license expires"
     ],
-    "explanation": "Chapter 80 requires the Chairperson to inform the applicant in writing of the specific reasons for denial. An oral explanation alone is not the required form.",
+    "explanation": "Chapter 80 requires the original or renewal license fee when the application is filed. Approval or delivery of the new card is not the payment trigger.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-08(a)"
+      "locator": "80-07(b)"
     }
   },
   {
@@ -226,17 +226,17 @@
   {
     "questionId": "NYCTLC-LIC-015",
     "category": "nycLicensing",
-    "question": "Which airport staff function is specifically covered by TLC's prohibition on driver gifts?",
+    "question": "License expiration may be advanced for drug-testing unavailability during which period before its scheduled end?",
     "options": [
-      "Baggage handling",
-      "Aircraft maintenance",
-      "Catering preparation",
-      "Retail sales"
+      "Final 90 days",
+      "Final 30 days",
+      "Final 60 days",
+      "Final 180 days"
     ],
-    "explanation": "Chapter 80's transportation-terminal gift prohibition explicitly includes baggage handling. Its listed functions also include ground transportation information, dispatching, security, and traffic or parking control.",
+    "explanation": "Chapter 80 allows a driver who will be unavailable for drug testing during the ninety days before expiration to request an earlier expiration date. The request must meet the Commission's form and frequency requirements.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-12(a)(2)(i)-(v)"
+      "locator": "80-06(c)"
     }
   },
   {
@@ -258,17 +258,17 @@
   {
     "questionId": "NYCTLC-LIC-017",
     "category": "nycLicensing",
-    "question": "Which address is sufficient for TLC to use when sending a driver official communications?",
+    "question": "Which contact-information pair does Chapter 80 expressly require from a license renewal applicant?",
     "options": [
-      "Mailing address given to the Commission",
-      "Mailing address supplied to DMV",
-      "Vehicle address filed with TLC",
-      "Business address supplied to the IRS"
+      "Current mailing and email addresses",
+      "Mailing address and mobile number",
+      "Email address and home phone number",
+      "Home and mobile telephone numbers"
     ],
-    "explanation": "Chapter 80 makes a communication sufficient if sent to the last mailing address the driver provided to the Commission. An address in a different official record does not replace that driver-supplied address.",
+    "explanation": "Chapter 80 requires the applicant's current mailing address and a current, valid email address. Its contact-information provision does not substitute telephone numbers for either address.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-12(i)(3)(i)"
+      "locator": "80-04(m); 80-03(c)(1)"
     }
   },
   {
@@ -466,14 +466,14 @@
   {
     "questionId": "NYCTLC-LIC-030",
     "category": "nycLicensing",
-    "question": "Under reciprocity, a driver picks up in NYC. Where may that new trip end?",
+    "question": "Which jurisdiction determines the allowed destination for a new NYC pickup under a driver's reciprocal recognition?",
     "options": [
-      "In the driver's issuing jurisdiction",
-      "In any county adjoining New York City",
-      "In any New York State jurisdiction",
-      "In any state with a chauffeur-license system"
+      "Jurisdiction licensing that for-hire driver",
+      "Jurisdiction where the passenger resides",
+      "Jurisdiction registering the vehicle",
+      "Jurisdiction housing the booking office"
     ],
-    "explanation": "Chapter 80 permits a qualifying reciprocal driver to pick up in NYC for travel to that driver's issuing jurisdiction. Reciprocity is not blanket permission for a new NYC pickup to travel to any destination.",
+    "explanation": "Chapter 80 permits the new NYC pickup to travel to the driver's issuing jurisdiction. A passenger's residence, a vehicle's registration or the booking office's location is not the legal basis of that destination permission.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-21(b)(2); 80-21(c)"
@@ -562,17 +562,17 @@
   {
     "questionId": "NYCTLC-LIC-036",
     "category": "nycLicensing",
-    "question": "Which combination of vehicle classes may a TLC Driver License holder operate under Chapter 80?",
+    "question": "Under Chapter 80's special permission, which vehicle may an eligible paratransit license holder drive?",
     "options": [
-      "Taxis, street hail liveries and FHVs",
-      "Taxis and street hail liveries only",
-      "Street hail liveries and black cars only",
-      "Black cars and luxury limousines only"
+      "Accessible street hail livery",
+      "Accessible medallion taxicab",
+      "Wheelchair-equipped black car",
+      "Wheelchair-equipped luxury limousine"
     ],
-    "explanation": "Chapter 80 defines the TLC Driver License as covering taxicabs, street hail liveries and for-hire vehicles. Its scope is not limited to just one of the listed subgroups.",
+    "explanation": "Chapter 80 specifically permits an eligible holder of a valid paratransit driver license to drive an accessible street hail livery. That special permission does not extend to the other vehicle classes.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-03(c)(4)"
+      "locator": "80-05(a)-(b)"
     }
   }
 ]

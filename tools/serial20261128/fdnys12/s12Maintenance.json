@@ -83,5 +83,1195 @@
       "S-12 PDF p105"
     ],
     "sourceFact": "When tubercules and slime are found during an obstruction investigation, they are tested for MIC."
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D02",
+    "question": "What prevents tank-repair scrapings from entering sprinkler piping while work is underway?",
+    "key": "Temporary protection over the discharge outlet",
+    "distractors": [
+      "Permanent screening over the overflow pipe",
+      "Additional pressure in the distribution main",
+      "Temporary plugging of the water-level gauge"
+    ],
+    "explanation": "The S-12 guide calls for protecting the tank discharge outlet during repairs and removing that temporary protection immediately afterward. This keeps loose material out of the sprinkler piping without leaving the outlet obstructed.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp60 S-12 screened subject text"
+    ],
+    "sourceFact": "Prevent tank-repair debris from entering the sprinkler outlet and remove temporary outlet protection afterward.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D03",
+    "question": "Which observations belong in the mechanical operating assessment of a running fire pump?",
+    "key": "Noise, vibration and overheating",
+    "distractors": [
+      "Gong tone, strobe rate and alarm location",
+      "Fuel colour, tank capacity and pipe coating",
+      "Valve labels, hose threads and outlet dimensions"
+    ],
+    "explanation": "The FDNY guide and Port Authority inspection guidance identify unusual noise, vibration and overheating as abnormal operating findings. Normal supply, cooling and pressure response should not be confused with those symptoms.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp98 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp104 2017 8.3.2.9(1)(e)-(f)"
+    ],
+    "sourceFact": "Recognize unusual pump noise, vibration or overheating as operating abnormalities requiring corrective attention.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No universal electric/diesel test frequency; no universal defect color; no instruction to adjust a running pump or touch hot machinery."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D04",
+    "question": "During an electric fire pump no-flow test, which outlet normally provides cooling-water discharge?",
+    "key": "Circulation relief valve",
+    "distractors": [
+      "Inspector test connection",
+      "Tank overflow outlet",
+      "Dry-valve priming connection"
+    ],
+    "explanation": "The S-12 guide identifies circulation-relief discharge during electric-pump no-flow operation. It removes heat while the main test discharge is closed; the applicable cooling arrangement depends on pump and driver design.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp61 12.3 pump test continuation",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp104 2017 8.3.2.9(1)(i), (3)(e)"
+    ],
+    "sourceFact": "Recognize cooling-water discharge expected from the applicable circulation-relief valve or heat exchanger during a no-flow pump test.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Distinguish the installed cooling arrangement: electric motor and radiator-cooled diesel pumps use circulation relief; a heat-exchanger-cooled engine has heat-exchanger waterflow. Do not teach bearing leakage as the normal packing-gland leakage fact. No no-flow schedule or adjustment procedure."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D06",
+    "question": "Which post-installation change should prompt review of whether sprinkler coverage remains suitable?",
+    "key": "Relocation of overhead mechanical equipment",
+    "distractors": [
+      "Replaced pump oil filter",
+      "Renewed water-level gauge glass",
+      "Recalibrated supply-pressure gauge"
+    ],
+    "explanation": "The S-12 guide flags changes in walls, ceilings and mechanical equipment because they can affect coverage or spray patterns. Administrative record changes do not by themselves change the protected arrangement.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp61 S-12 screened subject text"
+    ],
+    "sourceFact": "Recognize layout, ceiling and equipment changes that require sprinkler-coverage review.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Detect changed layout/ceiling/equipment as coverage-review triggers; A01 owns the legal duty to extend required coverage."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D07",
+    "question": "Stored cartons block a sprinkler spray pattern. What type of deficiency has the inspector found?",
+    "key": "Discharge obstruction",
+    "distractors": [
+      "Supply-pressure imbalance",
+      "Thermal-element leakage",
+      "Alarm-retarding failure"
+    ],
+    "explanation": "The guide requires correction of unacceptable obstructions to sprinkler spray. The finding concerns interference with distribution, without assuming one universal clearance dimension for every sprinkler listing.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp61,64 S-12 subject text"
+    ],
+    "sourceFact": "Recognize stored material obstructing sprinkler discharge as a protection deficiency.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No universal 18-inch clearance. Numeric clearance and listing exceptions require separate evidence. Keep focus on stored-material obstruction, not building alterations D06 or deflector function B36."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D08",
+    "question": "Apparently incompatible sprinkler response types share one protected area. Who should investigate the installation?",
+    "key": "Qualified fire suppression piping contractor",
+    "distractors": [
+      "Central-station alarm dispatcher",
+      "Fire alarm maintenance technician",
+      "Property insurance billing specialist"
+    ],
+    "explanation": "The S-12 guide refers apparently unsuitable or mixed-response installations for qualified investigation. The finding does not authorize an ordinary inspection holder to redesign the system or infer response solely from bulb diameter.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp62 S-12 subject text"
+    ],
+    "sourceFact": "Recognize apparently unsuitable or mixed sprinkler thermal responses as findings requiring qualified investigation.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Referral finding only. Do not assert a universal occupancy installation mandate or identify thermal response solely by bulb diameter. B37 defines response classifications; B28 concerns matching replacement characteristics."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D09",
+    "question": "A flexible sprinkler hose lacks attachment to the building structure. How should this finding be handled?",
+    "key": "Refer it for qualified investigation",
+    "distractors": [
+      "Accept it as normal flexible movement",
+      "Treat it as a pressure-gauge defect",
+      "Classify it as an alarm-circuit fault"
+    ],
+    "explanation": "The guide specifically lists unsecured flexible sprinkler hoses among installations requiring investigation by a qualified contractor. Flexible construction does not eliminate the need for the appropriate structural attachment.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp62 S-12 screened subject text"
+    ],
+    "sourceFact": "Recognize improperly secured flexible sprinkler hoses or unprotected spaces as referral findings.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D10",
+    "question": "Which condition is unacceptable at a dry-pipe valve intermediate chamber during external inspection?",
+    "key": "Water leaking from the chamber",
+    "distractors": [
+      "Valve trim in its normal position",
+      "Legible component identification",
+      "Electrical components in service"
+    ],
+    "explanation": "The owner guide and corroborating Port Authority row require checking that the intermediate chamber is not leaking. This is an external condition check, not a diagnosis of one particular failed internal part.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp67 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp34 2017 13.4.5.1.3(3)"
+    ],
+    "sourceFact": "Identify leakage from a dry-pipe valve intermediate chamber as an external inspection finding.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No gauge schedule or proposed relaxation of NYC monthly visits; no universal diagnosis of the leaking component."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D11",
+    "question": "Which instructions govern inspection of sprinkler heat tape before freezing weather?",
+    "key": "Heat-tape manufacturer requirements",
+    "distractors": [
+      "Central-station dispatch procedures",
+      "Tank-fill valve flow chart",
+      "Sprinkler spare-stock schedule"
+    ],
+    "explanation": "The guide directs inspection of heat tape according to its manufacturer before freezing conditions. Instructions for unrelated system components do not establish the heat-tape inspection procedure.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp63 S-12 subject text"
+    ],
+    "sourceFact": "Identify manufacturer-guided heat-tape inspection before freezing weather.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No annual interval claim or unsourced installation temperature. This is heat-tape readiness, distinct from water-tank heating D26."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D12",
+    "question": "What is the purpose of the guide's quarterly physical inspection of sprinkler alarm devices?",
+    "key": "Check for physical damage",
+    "distractors": [
+      "Measure full pump capacity",
+      "Prove the remote alarm path",
+      "Record dry-valve trip pressure"
+    ],
+    "explanation": "The quarterly component inspection checks alarm devices for physical damage. Functional alarm testing is a separate task, and this component interval does not remove NYC's monthly COF visual-inspection requirement.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp63 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp16 2017 5.2.4; 2017 13.2.6.1.1,13.2.6.2.1"
+    ],
+    "sourceFact": "Distinguish quarterly physical inspection of alarm devices from functional alarm testing.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Quarterly alarm-device physical damage check is a component task; monthly NYC COF visual inspection remains. D35 owns functional alarm intervals."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D13",
+    "question": "At which system component is the hydraulic design nameplate checked for secure attachment?",
+    "key": "Sprinkler riser or control valve",
+    "distractors": [
+      "FDC swivel or ball-drip outlet",
+      "Tank overflow or sight-glass valve",
+      "Pump exhaust or ventilation louver"
+    ],
+    "explanation": "The guide locates the hydraulic nameplate at the sprinkler riser or control valve and requires secure attachment and legibility. The check concerns the physical availability of design information, not recalculation of the hydraulic design.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp63 Hydraulic Name Plate",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp17 2014 5.2.6, explicit NJ/NYC row"
+    ],
+    "sourceFact": "Verify that the hydraulic design nameplate is present, securely attached and legible.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Physical presence and usability only; C48 owns interpreting the plate data. No question implying quarterly component inspection removes the NYC monthly visual inspection."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D14",
+    "question": "Which sign identifies auxiliary drains, antifreeze sections and heat-tape locations for the sprinkler system?",
+    "key": "System information sign",
+    "distractors": [
+      "Fire department connection sign",
+      "Valve supervisory circuit label",
+      "Sprinkler temperature-rating chart"
+    ],
+    "explanation": "The guide assigns these locations to the system information sign. FDC identification and individual equipment labels serve other purposes and do not replace this system-level information.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp63 S-12 screened subject text"
+    ],
+    "sourceFact": "Identify auxiliary drains, antifreeze and heat-tape locations on the system information sign.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D15",
+    "question": "Process hazards prevent safe access to exposed sprinkler hangers. When should their inspection occur?",
+    "key": "During each scheduled process shutdown",
+    "distractors": [
+      "Only after a sprinkler operates",
+      "At the next insurance renewal",
+      "After the next five-year pressure test"
+    ],
+    "explanation": "The guide provides for inspection during each scheduled shutdown where process operations make access unsafe. This is distinct from the stated routine concealed-space inspection exemption.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp52,63,64 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp19 2017 5.2.3-5.2.3.4"
+    ],
+    "sourceFact": "Apply floor-level annual hanger inspection, concealed-space exemption and inaccessible-area shutdown provisions.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Annual floor-level hanger inspection with concealed-space exemption and process-safety shutdown access. No universal waiver of all concealed-space investigation."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D17",
+    "question": "How often does the component schedule require inspection of spare sprinklers and compatible wrenches?",
+    "key": "Annually",
+    "distractors": [
+      "Monthly",
+      "Quarterly",
+      "Every five years"
+    ],
+    "explanation": "The guide and corroborating Port Authority row specify annual inspection of the spare supply for suitable number, types and wrenches. This inventory task is separate from the general monthly inspection of the sprinkler system.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp64 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp21 2017 5.2.1.4"
+    ],
+    "sourceFact": "Identify annual inspection of the spare-sprinkler inventory for sufficient, suitable spares and compatible wrenches.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Test the inventory inspection task/annual interval only. B47 owns spare minimum quantities and B48 owns wrench-storage arrangement; do not author another quantity or tool-choice item here."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D18",
+    "question": "Which valve condition belongs on the weekly idle fire-pump inspection checklist?",
+    "key": "Suction and discharge valves fully open",
+    "distractors": [
+      "Suction open and discharge throttled",
+      "Suction throttled and discharge fully open",
+      "Suction closed and bypass fully open"
+    ],
+    "explanation": "The guide and Port Authority manual require confirming the pump suction and discharge valves are fully open during the weekly visual inspection. This readiness check is distinct from the position of a test-header outlet during discharge testing.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp64 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp100 2017 8.2.2"
+    ],
+    "sourceFact": "Inspect fire-pump valves, pressure indications, leakage and suction-screen condition weekly.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Weekly idle pump-system checklist; no universal no-flow running-test schedule and no implication that the test outlet should be open (C39)."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D19",
+    "question": "An FDC beside a loading bay is exposed to vehicle impact. What protection does FC 912.3.3 require?",
+    "key": "Approved protective barriers",
+    "distractors": [
+      "Additional waterflow supervision",
+      "Increased FDC inlet pressure",
+      "Supplemental fire-watch patrols"
+    ],
+    "explanation": "FC 912.3.3 requires approved protection where FDCs are exposed to vehicular damage. The requirement addresses physical exposure and does not prescribe one universal protective-post dimension here.",
+    "sourcePages": [
+      "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf PDF pp46 912.3.3"
+    ],
+    "sourceFact": "Recognize vehicle-impact exposure that requires protective measures for an FDC.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Use routine vehicle proximity such as curbside, parking or loading. Do not invent bollard dimensions. C11 owns clear working-space dimensions; D31 owns connection hardware condition. Replaces the unsupported universal diesel 70 F rule."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D20",
+    "question": "Which condition belongs in a diesel fire-pump fuel-system inspection?",
+    "key": "Condition of flexible fuel hoses",
+    "distractors": [
+      "Starting-battery electrolyte level",
+      "Engine heat-exchanger coolant level",
+      "Right-angle gear-drive oil level"
+    ],
+    "explanation": "The guide includes flexible fuel hoses and their connections in the diesel fuel-system inspection. Phase indicators, alarm-valve parts and hydraulic plates belong to other system checks.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65 S-12 screened subject text"
+    ],
+    "sourceFact": "Check diesel fuel quantity, selector position and fuel-system condition during routine inspection.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Inspect fuel level against applicable requirements and control/hoses condition; no unverified universal fuel fraction or weekly schedule."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D21",
+    "question": "Which inspection finding directly concerns a diesel fire pump's cooling system?",
+    "key": "Insufficient heat-exchanger water supply",
+    "distractors": [
+      "Low right-angle gear-drive oil level",
+      "Weak starting-battery charger output",
+      "Leakage at flexible fuel connections"
+    ],
+    "explanation": "The guide includes adequate cooling water to the heat exchanger and the condition of hoses and connections in cooling-system checks. The listed finding concerns heat removal rather than sprinkler distribution or alarms.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65 S-12 screened subject text"
+    ],
+    "sourceFact": "Check diesel lubrication and cooling-system condition during routine inspection.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Lubrication/cooling condition checks only; no manipulation of a running pump or universal schedule."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D22",
+    "question": "Which paired observations belong to the diesel fire-pump starting-battery inspection?",
+    "key": "Electrolyte level and charge rate",
+    "distractors": [
+      "Coolant level and heater status",
+      "Fuel level and float-switch position",
+      "Oil pressure and gearcase level"
+    ],
+    "explanation": "The owner guide includes battery electrolyte level, charger condition and charging rate in the starting-battery inspection. This is an observation task and does not authorize electrical repairs or charger adjustment.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65 S-12 subject text"
+    ],
+    "sourceFact": "Check starting-battery electrolyte and charging indications during diesel fire-pump inspection.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Ordinary engine starting-battery visual checks only. Excludes the unrelated chapter 19 battery subject. No electrical repair, contact with electrolyte, charger adjustment, or frequency claim."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D23",
+    "question": "Which electric fire-pump controller indication should be off when phase rotation is normal?",
+    "key": "Reverse-phase warning",
+    "distractors": [
+      "Controller power indication",
+      "Normal-phase indication",
+      "Transfer-switch ready indication"
+    ],
+    "explanation": "The guide identifies a normal-phase indication, or absence of the reverse-phase warning as applicable, among normal electric-pump observations. These are external indications, not permission to open energized equipment.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65 S-12 screened subject text"
+    ],
+    "sourceFact": "Recognize normal controller, transfer and phase indications on an electric fire-pump system.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Normal controller/transfer/phase indication checks only; do not authorize opening energized equipment."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D24",
+    "question": "For a non-pressure storage tank with attended water-level alarm supervision, what component water-level inspection interval is specified?",
+    "key": "Quarterly",
+    "distractors": [
+      "Weekly",
+      "Semiannually",
+      "Annually"
+    ],
+    "explanation": "The guide and Port Authority row specify quarterly water-level component inspection with qualifying constantly attended supervision. NYC monthly COF visual inspections still apply; pressure tanks have a separate monthly inspection and testing rule.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp130 2017 9.2.1.1-9.2.1.2",
+      "https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf PDF pp413 901-02(c); printed page 418, pressure-tank exclusion"
+    ],
+    "sourceFact": "Select the water-level component inspection interval for non-pressure storage tanks according to attended alarm supervision.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Owner guide and PA support monthly without attended water-level supervision and quarterly with qualifying supervised alarms. Restrict to non-pressure storage tanks. Rule 901-02(c) separately requires sprinkler pressure tanks to be inspected/tested at least monthly. General FC901.6.2.1 monthly COF visual inspection remains required; a component interval is not permission to skip visits. Omit pressure-tank air-pressure intervals."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D25",
+    "question": "During heating season, tank-water temperature alarms report to a constantly attended location. How often is temperature recorded?",
+    "key": "Monthly",
+    "distractors": [
+      "Daily",
+      "Weekly",
+      "Quarterly"
+    ],
+    "explanation": "The guide and the explicitly NYC-supported PA row specify monthly temperature inspection and recording with the attended-alarm arrangement during the heating season. Weekly applies without that supervision; heater inspections and functional tests have separate requirements.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp131,132 2014 9.2.4.2; 2017 9.2.3.3"
+    ],
+    "sourceFact": "Select heating-season tank-water temperature inspection and recording intervals according to attended low-temperature supervision.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Use exact supervision and heating-season conditions. Supervised monthly branch has explicit2014 support; unsupervised weekly branch matches owner and PA generic row. Root resolves monthly visual overlay separately.",
+      "Use weekly without attended alarm and monthly for the explicitly NYC-supported attended-alarm branch, during heating season when mean temperature is below 40 F. Do not use PA NYS quarterly branch. This is temperature measurement/recording, not heater inspection or alarm functional testing."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D26",
+    "question": "During heating season, tank-heater alarms report to a constantly attended location. What heater inspection interval applies?",
+    "key": "Weekly",
+    "distractors": [
+      "Daily",
+      "Monthly",
+      "Semiannually"
+    ],
+    "explanation": "The owner guide and PA NYC comparison support weekly heater inspection with the specified attended low-temperature supervision. Without that arrangement, the inspection is daily; this is not the tank-water recording or alarm-testing interval.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65,66 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp132 2014 9.2.3.1; 2017 9.2.2.2"
+    ],
+    "sourceFact": "Select heating-season tank-heater inspection intervals according to supervised low-temperature alarms at a constantly attended location.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Specify supervised low-temperature alarm connected to constantly attended location for weekly branch. Daily branch matches owner and generic PA row. Do not reduce all alarm installations to the same condition.",
+      "Daily without the specified attended supervision; weekly with it for NYC. Do not treat any local low-temperature alarm as equivalent. This is inspecting the heater, not temperature recording D25 or high-limit switch testing D46."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D27",
+    "question": "Which part of a sprinkler tank inspection addresses combustible storage and external fire exposures?",
+    "key": "Surrounding-area assessment",
+    "distractors": [
+      "Internal coating assessment",
+      "Water-level indicator test",
+      "Fill-valve performance test"
+    ],
+    "explanation": "The guide requires checking the area around the tank for combustible materials and other fire exposures. This surroundings check is separate from the tank's internal corrosion assessment.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp66 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp134 2017 9.2.4.1-9.2.4.5"
+    ],
+    "sourceFact": "Inspect tank exteriors, supports and surroundings for damage and fire exposures.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Exterior/support/surrounding exposure conditions; no frequency claim. D28 covers tank interior."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D28",
+    "question": "Which pair of findings belongs in a sprinkler tank's interior condition report?",
+    "key": "Pitting and coating failure",
+    "distractors": [
+      "Controller arcing and phase reversal",
+      "Exhaust leakage and coolant loss",
+      "Clapper sticking and swivel seizure"
+    ],
+    "explanation": "The guide identifies pitting, corrosion and coating failure as interior deterioration findings. Recognizing the condition does not authorize confined-space entry or specify a repair method.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp66 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp135 2017 9.2.5.3"
+    ],
+    "sourceFact": "Recognize tank-interior pitting, corrosion, coating failure and accumulated debris as deterioration findings.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No three-year/five-year rule; no decision to enter a tank, perform confined-space work, or repair a coating."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D29",
+    "question": "A preaction valve resets without removing its faceplate. What internal inspection interval may the stated exception allow?",
+    "key": "Five years",
+    "distractors": [
+      "Two years",
+      "Three years",
+      "Ten years"
+    ],
+    "explanation": "The guide and corroborating PA row permit a five-year internal inspection interval for valves that reset without faceplate removal. The ordinary annual internal inspection requirement applies when that exception does not fit.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp66 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp38,41 2017 13.4.3.1.4-13.4.3.1.4.1; 2017 13.4.4.1.4-13.4.4.1.4.1"
+    ],
+    "sourceFact": "Distinguish annual internal preaction/deluge inspection from the external-reset exception.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Annual internal check with five-year permission where reset needs no faceplate removal; preserve exact valve type and exception."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D31",
+    "question": "Which condition should an inspector expect of an FDC coupling swivel?",
+    "key": "Smooth rotation without damage",
+    "distractors": [
+      "A fixed position locked against rotation",
+      "Rotation possible only under water pressure",
+      "Free movement with its gasket removed"
+    ],
+    "explanation": "The guide requires undamaged FDC couplings or swivels that rotate smoothly, with gaskets present and serviceable. Smooth movement does not justify removing a required seal.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp67 S-12 subject text"
+    ],
+    "sourceFact": "Inspect FDC swivels, caps, gaskets and clapper for missing, damaged or malfunctioning parts.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Hardware condition only. Do not duplicate FDC clear-space C11, color/sign C10, lower-check backflow function C12, ball-drip function C13 or impact exposure D19."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D32",
+    "question": "A control valve has a tamper-evident seal but no lock or supervision. What inspection interval applies?",
+    "key": "Weekly",
+    "distractors": [
+      "Daily",
+      "Monthly",
+      "Quarterly"
+    ],
+    "explanation": "The guide and PA NYC comparison specify weekly inspection for a sealed-only valve. The locked or supervised branch is monthly; electrical supervision does not import a different jurisdiction's quarterly allowance.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp67,68 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp14 2017 13.3.2.1-13.3.2.1.2"
+    ],
+    "sourceFact": "Select sealed-valve versus locked or supervised control-valve inspection intervals.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Weekly sealed-only valve inspection versus monthly locked/supervised branch. Do not import PA quarterly NYS-only electrical-supervision row."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D33",
+    "question": "FDNY-witnessed acceptance finds an installation defective. After correction, what normally follows without an authorized certification alternative?",
+    "key": "Retesting the installation",
+    "distractors": [
+      "Visual review at the next monthly visit",
+      "Approval based on the repair invoice",
+      "Deferral to the annual flow test"
+    ],
+    "explanation": "FC 901.5 requires correction and retesting after a failed witnessed acceptance test. Where rules specifically permit professional certification of corrections, that alternative may apply; the question excludes that case.",
+    "sourcePages": [
+      "https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf PDF pp2 901.5"
+    ],
+    "sourceFact": "Identify correction and retesting after an installation fails an FDNY-witnessed acceptance test.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Preserve the rule-authorized alternative of licensed/certified professional correction certification where applicable. Distinct from A25 operational residential flow-test same-day notification and A31 restoration after an impairment. This consumes reserve R-A1 once and replaces overlapping pump circulation-relief objective."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D34",
+    "question": "With no test result requiring earlier access, how often are alarm-valve internals inspected?",
+    "key": "Every five years",
+    "distractors": [
+      "Every two years",
+      "Every three years",
+      "Every ten years"
+    ],
+    "explanation": "The guide and corroborating PA row specify five-year internal inspection of alarm-valve components, with more frequent work where test results indicate the need. This is different from routine external inspection.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp69 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp29,404 2017 13.4.1.2; 2017 13.4.2.1"
+    ],
+    "sourceFact": "Identify the periodic internal inspection requirement for check valves and alarm-valve internals.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Five-year internal check/alarm valve tasks; retain greater-frequency requirement when indicated by alarm-valve tests."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D35",
+    "question": "Which functional test intervals distinguish mechanical waterflow alarms from vane or pressure-switch waterflow alarms?",
+    "key": "Quarterly; semiannually",
+    "distractors": [
+      "Monthly; quarterly",
+      "Semiannually; annually",
+      "Annually; every five years"
+    ],
+    "explanation": "The guide specifies quarterly testing for mechanical waterflow alarms and semiannual testing for vane or pressure-switch devices. Physical damage inspections are separate from these functional tests.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp70,72 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp16 2017 5.3.2.1-5.3.2.2"
+    ],
+    "sourceFact": "Select mechanical versus vane/pressure waterflow alarm test intervals.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D36",
+    "question": "Freezing conditions prevent using the wet-system inspector test connection. What alternative does the guide permit?",
+    "key": "Bypass connection",
+    "distractors": [
+      "Main-drain connection",
+      "Pressure-tank gauge drain",
+      "Fire-pump test header"
+    ],
+    "explanation": "The owner guide permits the bypass connection when freezing weather or other circumstances prevent use of the inspector's test connection for wet-system alarm testing. This is a stated test-method exception, not a waiver of testing.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp70 S-12 screened subject text"
+    ],
+    "sourceFact": "Recognize the inspector's test connection and permitted bypass exception for wet-system alarm testing.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D37",
+    "question": "A sprinkler system's sole supply passes through a backflow preventer. What downstream main-drain testing interval applies?",
+    "key": "Quarterly",
+    "distractors": [
+      "Monthly",
+      "Semiannually",
+      "Annually"
+    ],
+    "explanation": "The guide and corroborating PA row specify quarterly downstream main-drain testing for the stated sole-supply arrangement. Ordinary supply testing is annual; neither interval replaces monthly visual inspections.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp70,72 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp24 2017 13.2.5-13.2.5.2"
+    ],
+    "sourceFact": "Distinguish annual main-drain testing for an ordinary supply from quarterly testing downstream of a sole backflow or pressure-reducing supply.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Keep annual ordinary supply versus quarterly sole backflow/pressure-reducing supply distinction; avoid claiming every riser versus each supply lead-in until exact test-location requirement is resolved. Monthly visual visits are not main-drain tests.",
+      "Keep the sole-supply condition. Do not ask each-riser versus each-supply-lead-in test location, manifold exception details, or imply main-drain testing is the monthly visual inspection."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D38",
+    "question": "Full-flow drain-test pressure has materially fallen from earlier results. What is the appropriate response?",
+    "key": "Investigate the supply change and correct defects",
+    "distractors": [
+      "Reset the pressure gauge zero",
+      "Use static pressure instead of flow pressure",
+      "Accept the latest result as the baseline"
+    ],
+    "explanation": "The guide requires investigation of a material decline in full-flow pressure and correction as needed. Recording a new baseline alone does not explain the change in water-supply performance.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp70 S-12 screened subject text"
+    ],
+    "sourceFact": "Interpret a material fall in full-flow drain-test pressure as requiring investigation and correction.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Investigate a material full-flow pressure reduction; no numeric ten-percent question without its specific primary citation."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D39",
+    "question": "Which component is checked for leakage and condensate drainage on a diesel fire-pump engine?",
+    "key": "Exhaust system",
+    "distractors": [
+      "Battery charging circuit",
+      "Sprinkler alarm trim",
+      "Tank-level gauge assembly"
+    ],
+    "explanation": "The guide identifies exhaust leakage and the condensate trap as diesel exhaust-system inspection concerns. They are distinct from the fuel, lubrication, cooling and starting-battery checks.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp65 S-12 subject text"
+    ],
+    "sourceFact": "Identify diesel fire-pump exhaust leakage and condensate-trap condition as inspection concerns.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Exhaust-system checks only, not fuel D20, lubrication/cooling D21, starting batteries D22 or operating noise/overheating D03. No antifreeze concentration, field mixing, listing permission, testing method or schedule retained."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D40",
+    "question": "A sprinkler gauge has a 200 psi full scale. What error corresponds to the stated 3% accuracy limit?",
+    "key": "6 psi",
+    "distractors": [
+      "3 psi",
+      "10 psi",
+      "20 psi"
+    ],
+    "explanation": "The guide measures allowable error against full scale, not the current reading. Three percent of 200 psi is 6 psi; gauges outside the allowed accuracy require recalibration or replacement.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp70 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp14 2017 13.2.7.2-13.2.7.3"
+    ],
+    "sourceFact": "Determine gauge testing or replacement interval and acceptable calibration accuracy.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Five-year gauge comparison/replacement, three percent of full scale, not three percent of reading."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D41",
+    "question": "At what service age does the stated fast-response sprinkler sampling or replacement requirement first apply?",
+    "key": "20 years",
+    "distractors": [
+      "10 years",
+      "30 years",
+      "50 years"
+    ],
+    "explanation": "The guide's consistent reference rows and PA corroboration establish the twenty-year fast-response threshold, with ten-year repeat testing. The malformed five-year sentence in the guide is not used as authority.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp71,83,97 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp23 2017 5.3.1.1.1.3"
+    ],
+    "sourceFact": "Select fast-response sprinkler service-age testing and retesting intervals.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "20-year initial and ten-year repeat fast-response testing/replacement route; ignore guide corrupted five-year prose."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D42",
+    "question": "Which manufacturing year falls under the guide's mandatory pre-1920 sprinkler replacement rule?",
+    "key": "1915",
+    "distractors": [
+      "1930",
+      "1940",
+      "1950"
+    ],
+    "explanation": "The guide requires replacement of all sprinkler heads manufactured before 1920. This manufacture-date rule is distinct from service-age sampling routes for later standard sprinklers.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp71,97 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp22,23 2017 5.3.1.1.1-5.3.1.1.1.2; 2017 5.3.1.1.1.5"
+    ],
+    "sourceFact": "Distinguish standard sprinkler requirements at 50 years, 75 years and pre-1920 manufacture.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Keep 50-year/ten-year, 75-year/five-year and pre-1920 replacement branches distinct; no extension to dry/fast-response special categories."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D43",
+    "question": "One sampled dry sprinkler does not meet service-age performance requirements. Which sprinklers require replacement?",
+    "key": "All in the represented area",
+    "distractors": [
+      "Only the failed sampled sprinkler",
+      "Only unsampled units on its branch",
+      "Only those manufactured in the same month"
+    ],
+    "explanation": "The guide requires replacement of the sprinklers in the area represented by a sample when one sample fails. This concerns service-age testing of dry sprinklers, not the dry-pipe valve trip test.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp71 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp23 2017 5.3.1.1.1.6; 2017 5.3.1.3"
+    ],
+    "sourceFact": "Select the dry-sprinkler service-age test interval and the response to a failed representative sample.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Dry sprinkler service-age rule, not dry-pipe system trip tests. Failed representative sample means replacement in represented area."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D44",
+    "question": "Extra-high solder sprinklers rated at least 325 F face sustained maximum ambient temperatures. What sample-test interval applies?",
+    "key": "Five years",
+    "distractors": [
+      "One year",
+      "Ten years",
+      "Twenty years"
+    ],
+    "explanation": "The guide and PA corroboration specify five-year sample testing for the stated extra-high-temperature solder sprinklers under sustained maximum ambient exposure. The condition is not generalized to every high-temperature sprinkler.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp70 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp23 2017 5.3.1.1.1.4"
+    ],
+    "sourceFact": "Recognize periodic testing for extra-high-temperature solder sprinklers exposed to sustained high ambient temperatures.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Solder-type extra-high-temperature units rated at least 325 F under specified sustained high ambient conditions; do not generalize to all high-temperature sprinklers."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D45",
+    "question": "With adequate water supply, which additional flow point joins churn and rated flow in annual pump testing?",
+    "key": "150% of rated flow",
+    "distractors": [
+      "50% of rated flow",
+      "75% of rated flow",
+      "100% of rated flow"
+    ],
+    "explanation": "The annual pump evaluation includes churn, rated flow and 150% of rated flow where the supply can support it. The source provides a supply-limited exception, so this question explicitly assumes adequate supply.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp71,72 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp105,106 2017 8.3.3.1,8.3.3.1.1,8.3.3.10"
+    ],
+    "sourceFact": "Identify annual pump flow testing across required flow conditions and verification of alarm operation.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Annual churn/rated/150-percent pump-flow evaluation with supply-limited exception; no unqualified 150-percent demand where supply cannot provide it."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D46",
+    "question": "While a tank heating system operates, how often are its high-water-temperature limit switches tested?",
+    "key": "Monthly",
+    "distractors": [
+      "Weekly",
+      "Quarterly",
+      "Annually"
+    ],
+    "explanation": "The guide and explicitly NYC-labelled PA row require monthly high-temperature-limit testing while the tank heater is in service. This is distinct from low-temperature observations and routine heater inspection.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp72 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp132 2014 9.3.4, explicit NYC/NJ row"
+    ],
+    "sourceFact": "Identify monthly testing of tank-heater high-water-temperature limit switches while the heating system operates.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No low-temperature-alarm schedule or generalized pre-season-only requirement. Monthly visual inspection overlay does not replace this specified functional test; qualified-worker scope stays with root audit."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D47",
+    "question": "How often are sprinkler tank high- and low-water-level alarms functionally tested?",
+    "key": "Semiannually",
+    "distractors": [
+      "Monthly",
+      "Quarterly",
+      "Every five years"
+    ],
+    "explanation": "The guide and explicitly 2014-labelled NYC PA row specify semiannual water-level alarm testing. Five years applies to the separate level-indicator accuracy and movement test.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp72 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp130,131 2014 9.3.5; 2017 9.3.1"
+    ],
+    "sourceFact": "Distinguish semiannual high/low water-level alarm tests from five-year level-indicator accuracy and movement tests.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Semiannual high/low level-alarm test has explicit2014 support; five-year level-indicator test has matching owner plus PA generic corroboration. Treat the two tasks separately in evidence records.",
+      "2014-labelled NYC row directly supports the semiannual alarm branch. The five-year indicator branch is owner-guide plus generic PA corroboration only. Do not claim direct 2014 reading for the entire composite objective."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D48",
+    "question": "What change initiates the functional test of an automatic sprinkler tank-fill valve?",
+    "key": "Lowering the tank water level",
+    "distractors": [
+      "Raising sprinkler air pressure",
+      "Closing the tank vent",
+      "Heating the level-gauge glass"
+    ],
+    "explanation": "The guide describes lowering the water level to demonstrate automatic filling and measuring and recording refill performance. A pressure or vent change is not the specified way to demand water from the fill valve.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp72 S-12 screened subject text"
+    ],
+    "sourceFact": "Test an automatic tank-fill valve by lowering the level and recording refill performance.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Demonstrate automatic refill by lowering level and recording refill performance; no annual interval or unsupported fill-rate requirement."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D49",
+    "question": "After exercising a sprinkler control valve through its full range, where should it be left?",
+    "key": "Normal operating position",
+    "distractors": [
+      "Midpoint of its available travel",
+      "Position reached at the last alarm",
+      "Opposite position from its original setting"
+    ],
+    "explanation": "The guide requires full-range operation and return to the normal operating position. The normal position depends on the valve's function, so it should not be assumed to be closed after every test.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp72,73 S-12 screened subject text"
+    ],
+    "sourceFact": "Exercise control valves through their range and return them to the correct operating position.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Full travel and restoration to the normal operating position; no universal quarter-turn backoff or annual interval added."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D50",
+    "question": "For a handwheel-operated valve, the supervisory signal must occur within how many initial revolutions?",
+    "key": "Two revolutions",
+    "distractors": [
+      "Four revolutions",
+      "Six revolutions",
+      "Ten revolutions"
+    ],
+    "explanation": "The guide and PA row require the signal during the first two handwheel revolutions, or the applicable one-fifth stem-travel criterion. These are movement limits from the normal position, not an allowance after major closure.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp73 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp15 2017 13.3.3.5.1-13.3.3.5.3"
+    ],
+    "sourceFact": "Determine the movement limit within which a valve supervisory switch should signal.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "First two handwheel revolutions or one-fifth stem travel as applicable; not two revolutions after the one-fifth threshold."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D51",
+    "question": "Before deluge flow testing, which nearby equipment needs protective arrangements?",
+    "key": "Equipment vulnerable to discharge damage",
+    "distractors": [
+      "Equipment bearing current inspection labels",
+      "Equipment connected to a separate alarm zone",
+      "Equipment installed after the last pressure test"
+    ],
+    "explanation": "The guide and PA row require protection for devices that system discharge could damage during the test. This precaution does not authorize omission of required flow testing or disabling necessary protection.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp73 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp41 2017 13.4.4.2.2"
+    ],
+    "sourceFact": "Recognize the need to protect equipment that could be damaged by discharge during a deluge-system flow test.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No preaction/deluge frequency equivalence; no permission to disable required protection or omit a required full-flow test."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D52",
+    "question": "Air appears immediately at a dry-valve priming-level test opening. What condition may this indicate?",
+    "key": "Insufficient priming water",
+    "distractors": [
+      "Excessive priming water",
+      "Excessive water-supply pressure",
+      "Reversed alarm-valve flow"
+    ],
+    "explanation": "The guide states that immediate air discharge can indicate low priming water. If water must be added, the manufacturer's instructions govern; the observation alone does not prescribe a refill quantity.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp73 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp35 2017 A.13.4.5.2.1"
+    ],
+    "sourceFact": "Interpret water or immediate air at a dry-valve priming-level test and refer to manufacturer instructions when priming water must be added.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No quarterly/annual air-alarm schedule, no prescribed refill quantity, and no implication that an ordinary S-12 holder may perform a licensed test."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D53",
+    "question": "For a non-freezer dry-pipe system, what event requires full-flow trip testing before the ordinary three-year point?",
+    "key": "System alteration",
+    "distractors": [
+      "Change of supervising maintenance staff",
+      "Change of central-station service company",
+      "Change of inspection report format"
+    ],
+    "explanation": "The guide and PA row require full-flow dry-valve trip testing at the stated periodic interval and whenever the system is altered. Annual partial tests in intervening years do not remove this event-triggered requirement.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp73,74 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp35 2017 13.4.5.2.2-13.4.5.2.2.3"
+    ],
+    "sourceFact": "Distinguish annual dry-valve trip testing from periodic full-flow and post-alteration testing.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Annual warm-weather trip; full-open at three years or system alteration, partial in intervening years; retain freezer moisture exception."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D54",
+    "question": "During a dry-valve trip test, when does the water-delivery timing measurement end?",
+    "key": "Steady water reaches the test connection",
+    "distractors": [
+      "Air pressure first begins to decrease",
+      "The dry valve first starts to trip",
+      "The automatic air compressor starts"
+    ],
+    "explanation": "The guide records water-delivery time from complete opening of the test connection to the start of steady waterflow there. Valve-trip time and trip pressure are separate observations.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp74 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp35,36 2017 A.13.4.5.2.2.2; 2017 13.4.5.2.5.1-13.4.5.2.5.2"
+    ],
+    "sourceFact": "Identify dry-valve trip pressure, trip time and water-delivery time as separate test records.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Measure trip pressure, valve-trip time and steady-water arrival time as different records. D55 owns interpretation against past performance."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D55",
+    "question": "How should a dry-system water-delivery time be evaluated when reviewing a recurring trip test?",
+    "key": "Compare with original and previous performance",
+    "distractors": [
+      "Apply a universal sixty-second limit",
+      "Use the pump controller starting delay",
+      "Use the best result from another building"
+    ],
+    "explanation": "The guide and PA explanatory material call for comparison with prior performance and the applicable design. A sixty-second delivery criterion does not apply universally to every dry system.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp74 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp35 2017 A.13.4.5.2.2.2"
+    ],
+    "sourceFact": "Recognize that water-delivery time is compared with prior performance, not a universal 60-second criterion.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No universal 60-second acceptance criterion. Compare with original acceptance/prior performance and applicable design."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D56",
+    "question": "Which schedule distinguishes pressure-reducing valve partial-flow testing from full-flow testing?",
+    "key": "Annual partial; five-year full",
+    "distractors": [
+      "Quarterly partial; annual full",
+      "Semiannual partial; three-year full",
+      "Five-year partial; ten-year full"
+    ],
+    "explanation": "The guide and corroborating PA row specify annual partial-flow testing and a five-year full-flow test. This schedule is for pressure-reducing valves, not a pump circulation-relief valve.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp74 S-12 screened subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp16 2017 13.5.1.2-13.5.1.3"
+    ],
+    "sourceFact": "Distinguish annual partial-flow and five-year full-flow pressure-reducing valve tests.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Pressure-reducing valve partial-flow versus full-flow testing; do not conflate with pressure-relief valve operation."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D57",
+    "question": "What minimum flow target is used for a backflow preventer's forward-flow test?",
+    "key": "Design flow demand",
+    "distractors": [
+      "Jockey pump flow",
+      "Tank make-up flow",
+      "Domestic peak flow"
+    ],
+    "explanation": "The guide and PA row use the required system demand for forward-flow testing through the backflow preventer. Small pressure-maintenance flow or average domestic demand does not establish that capacity.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp75 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp408 2017 13.7.2.1"
+    ],
+    "sourceFact": "Identify system demand as the minimum flow target when assessing a backflow preventer by forward-flow testing.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No universal mandatory subsequent backflow-performance test; no test frequency, exceptions or occupational permissions inferred. Downstream hose-demand details can be sourced to guide p75 but are unnecessary to this narrowed objective."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D58",
+    "question": "After water enters a dry-pipe system, what maintenance addresses liquid trapped at low points?",
+    "key": "Drain the auxiliary low-point connections",
+    "distractors": [
+      "Increase the maintained air pressure",
+      "Raise the sprinkler temperature rating",
+      "Disconnect the waterflow alarm circuit"
+    ],
+    "explanation": "The guide requires low-point drainage after the system is filled with water and before freezing weather, with further attention as needed. Increasing air pressure is not a substitute for removing trapped liquid.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp76,77 S-12 screened subject text"
+    ],
+    "sourceFact": "Drain auxiliary low points after water entry and before freezing conditions.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "Drain dry-system auxiliary low points after water entry and before freezing; no unsourced universal daily interval."
+    ]
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D59",
+    "question": "A nearby public water main breaks. Which sprinkler maintenance concern should be considered afterward?",
+    "key": "Possible internal obstruction",
+    "distractors": [
+      "Loss of sprinkler thermal sensitivity",
+      "Failure of alarm-retarding calibration",
+      "Reversal of the fire-pump motor phases"
+    ],
+    "explanation": "The guide lists a public-water-main break among reasons for an obstruction investigation. The event prompts assessment of possible debris; it does not itself establish that every component must be replaced.",
+    "sourcePages": [
+      "https://home4.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf PDF pp105 S-12 subject text",
+      "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/2023-ITM-Manual.pdf PDF pp26 2017 14.3.2, general condition-triggered investigation only"
+    ],
+    "sourceFact": "Recognize a plugged inspector test connection or nearby public-water-main break as a reason to investigate possible internal obstruction.",
+    "sourceConstraints": [
+      "Apply the global constraints below. Do not extend this objective into uncited numeric, licensing or installation claims.",
+      "No five-year schedule, risk-analysis exception, automatic whole-building inspection rule, or claim that PA repeats the exact two owner-guide triggers."
+    ]
   }
 ]

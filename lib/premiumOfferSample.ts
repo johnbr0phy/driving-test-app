@@ -8,12 +8,12 @@ import { getSignIdForQuestion } from "@/lib/signImages";
 import { shuffleQuestionOptions } from "@/lib/shuffleOptions";
 import { getBank } from "@/lib/v2/bank";
 import { relabelChoices } from "@/lib/v2/grading";
-import { isTestLocked } from "@/lib/v2/premium";
+import { isDrillLocked, isTestLocked } from "@/lib/v2/premium";
 import { isPrintable, samplePassage } from "@/lib/v2/printable";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 import { optionOrderFor } from "@/lib/v2/session";
-import { drillCoversQuestion } from "@/lib/v2/training";
-import type { ExamV2Config } from "@/lib/v2/types";
+import { drillCoversQuestion, drillQuestions } from "@/lib/v2/training";
+import type { ExamV2Config, QuestionV2 } from "@/lib/v2/types";
 
 export interface PremiumOfferSample {
   id: string;
@@ -48,16 +48,26 @@ function sampleV2(exam: ExamV2Config, topic?: string): PremiumOfferSample | null
   const freeTests = new Set(exam.tests
     .filter(test => !test.heldOut && !isTestLocked(exam, test.number, false))
     .map(test => test.number));
-  const candidates = getBank(exam.id).questions.filter(q =>
-    freeTests.has(q.test) && !!q.explanation?.trim() && isPrintable(exam.id, q, "any")
-  );
+  const bank = getBank(exam.id).questions;
+  // The offer can expand a whole plain-text reading passage. Public topic
+  // pages and search results keep their shorter default.
+  const readable = (q: QuestionV2) =>
+    !!q.explanation?.trim() && isPrintable(exam.id, q, "any", Infinity);
+  let candidates = bank.filter(q => freeTests.has(q.test) && readable(q));
+  if (!candidates.length) {
+    // PSAT reserves every full test. Its test-0 practice items live in the
+    // drills; use only questions reachable from an unlocked drill.
+    candidates = exam.drills.filter(d => !isDrillLocked(exam, d.key, false))
+      .flatMap(d => drillQuestions(bank, d, exam))
+      .filter(q => q.test === 0 && readable(q));
+  }
   const drill = topic && exam.drills.find(d => d.key === topic);
   const topicMatches = topic ? candidates.filter(q => drill ? drillCoversQuestion(drill, q) : q.domain === topic) : [];
   const pool = topicMatches.length ? topicMatches : candidates;
   const q = pool.find(item => !item.passage && !item.stimulusId) ?? pool[0];
   if (!q) return null;
   const order = optionOrderFor(q);
-  const passage = samplePassage(exam.id, q);
+  const passage = samplePassage(exam.id, q, Infinity);
   return {
     id: q.id, stem: q.stem, options: order.map(i => q.options![i]),
     correctIndex: order.indexOf(q.correct![0]), explanation: relabelChoices(q.explanation, order),
@@ -65,7 +75,7 @@ function sampleV2(exam: ExamV2Config, topic?: string): PremiumOfferSample | null
   };
 }
 
-/** One item from a free practice test. Opening or answering the preview never starts a test or saves an answer. */
+/** One item from a free practice test or drill. Opening or answering the preview never starts a test or saves an answer. */
 export async function loadPremiumOfferSample(examId: string, language: Language, topic?: string): Promise<PremiumOfferSample | null> {
   if (examId === "dmv" || examId === "driving") {
     const { generateTest } = await import("@/lib/testGenerator");

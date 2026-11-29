@@ -41,3 +41,28 @@ test("a state exam opened from outside its dashboard previews the state's real f
   const free = examTestQuestions(getExamById("realestate-ca"), 1, "en");
   assert.ok(free.some(question => question.questionId === sample.id));
 });
+
+test("PSAT previews an accessible drill item without revealing its held-out test", async () => {
+  const sample = await loadPremiumOfferSample("psat", "en", "writing");
+  const exam = getExamV2("psat");
+  const { drillQuestions } = require("../lib/v2/training.ts");
+  const { isDrillLocked } = require("../lib/v2/premium.ts");
+  const bank = getBank("psat").questions;
+  const writing = exam.drills.find(d => d.key === "writing");
+  assert.equal(isDrillLocked(exam, writing.key, false), false);
+  const q = drillQuestions(bank, writing, exam).find(q => q.id === sample.id);
+  assert.equal(q.test, 0);
+  assert.equal(sample.options[sample.correctIndex], q.options[q.correct[0]]);
+});
+
+test("IELTS Reading shows the complete passage from a free question without changing public print samples", async () => {
+  const { getStimulus } = require("../lib/v2/bank.ts");
+  const { isPrintable } = require("../lib/v2/printable.ts");
+  const sample = await loadPremiumOfferSample("ieltsread", "en", "headings");
+  const q = getBank("ieltsread").questions.find(q => q.id === sample.id);
+  assert.equal(q.test, 1);
+  assert.equal(q.domain, "ieltsHeadings");
+  assert.ok(sample.passage.includes(getStimulus("ieltsread", q).text));
+  assert.equal(sample.options[sample.correctIndex], q.options[q.correct[0]]);
+  assert.equal(isPrintable("ieltsread", q, "any"), false);
+});

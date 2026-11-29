@@ -102,7 +102,12 @@ function QuestionPreview({ examId, topic }: { examId: string; topic?: string }) 
   return (
     <div className="space-y-3">
       <p className="text-xs font-semibold text-brand-dark">Free practice sample</p>
-      {sample.passage && <blockquote className="border-l-2 border-brand pl-3 text-sm">{render(sample.passage)}</blockquote>}
+      {sample.passage && (sample.passage.length > 650 ? (
+        <details className="rounded-lg border border-brand-border-light bg-brand-light p-3">
+          <summary className="cursor-pointer text-sm font-semibold text-brand-dark">Read the full passage</summary>
+          <div className="mt-2 text-sm">{render(sample.passage)}</div>
+        </details>
+      ) : <blockquote className="border-l-2 border-brand pl-3 text-sm">{render(sample.passage)}</blockquote>)}
       <div className="font-semibold">{render(sample.stem)}</div>
       <div className="space-y-2">
         {sample.options.map((option, i) => (

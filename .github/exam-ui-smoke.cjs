@@ -57,7 +57,7 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
     await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});
     if(device==='desktop'){
      await page.getByRole('button').filter({hasText:/^A\)/}).first().click();
-     await page.getByText('Question 2 of 50',{exact:true}).waitFor({timeout:60000});
+     await page.getByText(`Question 2 of ${exam.questionsPerTest}`,{exact:true}).waitFor({timeout:60000});
      report[report.length-1].answerAdvancedToQuestion=2;
     }
     await ctx.close();

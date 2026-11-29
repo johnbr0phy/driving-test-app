@@ -238,30 +238,30 @@
     "category": "cslbContracts",
     "question": "What does California require for disclosing a financing charge in a home-improvement contract?",
     "options": [
-      "As a separately stated amount",
-      "Combined with the material allowance",
-      "Deducted from the downpayment",
-      "Included only in the final invoice"
+      "Dollar amount outside contract price",
+      "Annual rate beside contract price",
+      "Dollar amount within contract price",
+      "Percentage of financed balance"
     ],
-    "explanation": "Business and Professions Code 7159.5 requires a separate finance charge to be stated separately from the contract amount. The contract amount otherwise includes profit, labor and materials.",
+    "explanation": "Business and Professions Code 7159 requires the finance charge in dollars and cents, separate from the contract amount. A percentage rate or an amount absorbed into the contract price does not supply the required separate dollar disclosure.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
-      "locator": "BPC 7159.5(a)(1)-(2), PDF page 410",
-      "fact": "Separate finance charge must be set out separately from contract amount.",
+      "locator": "BPC 7159(d)(6), PDF page 400; 7159.5(a)(1)-(2), PDF page 410",
+      "fact": "Finance Charge heading is followed by dollars and cents; finance charge stated separately from contract amount.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "CSLBL-CON-015",
     "category": "cslbContracts",
-    "question": "When must a California home-improvement buyer receive the contract copy signed and dated by both parties?",
+    "question": "What deadline applies to giving a California home-improvement buyer the fully signed, dated contract copy?",
     "options": [
       "Before any work starts",
-      "At the first invoice",
-      "After material delivery",
-      "Before final payment becomes due"
+      "Before first progress billing",
+      "Before cancellation time expires",
+      "Within three business days of signing"
     ],
-    "explanation": "Business and Professions Code 7159 requires delivery of the signed, dated copy before work begins. Waiting for an invoice or material delivery is too late if work has started.",
+    "explanation": "Business and Professions Code 7159 requires the signed, dated copy before work begins. It does not create a three-business-day delivery allowance after signing; receipt of the copy starts the applicable cancellation period.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
       "locator": "BPC 7159(c)(3)(A), PDF page 398",
@@ -416,14 +416,14 @@
   {
     "questionId": "CSLBL-CON-024",
     "category": "cslbContracts",
-    "question": "A home-improvement contractor furnishes joint control. Which relationship with that arrangement is prohibited?",
+    "question": "A home-improvement contract requires contractor-furnished joint control. Who may not hold a financial interest in it?",
     "options": [
-      "Financial interest in it",
-      "Receipt of approved disbursements",
-      "Submission of project invoices",
-      "Coordination of progress inspections"
+      "Contractor furnishing it",
+      "Owner financing the work",
+      "Construction lender",
+      "Independent escrow company"
     ],
-    "explanation": "Business and Professions Code 7159 bars the contractor from having a financial or other interest in the joint control it furnishes. Ordinary administration of the construction project does not itself create that ownership interest.",
+    "explanation": "Business and Professions Code 7159 bars the contractor furnishing joint control from holding a financial or other interest in that arrangement. The provision identifies that contractor, rather than prohibiting every party involved in financing or administering payments.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
       "locator": "BPC 7159(c)(8), PDF page 399",
@@ -560,14 +560,14 @@
   {
     "questionId": "CSLBL-CON-032",
     "category": "cslbContracts",
-    "question": "What scope restriction applies when a contractor uses California's service-and-repair contract rules for a requested fix?",
+    "question": "Which scope qualifies under California's special service-and-repair contract provisions?",
     "options": [
-      "Work reasonably needed for that problem",
-      "Any upgrades approved at the visit",
-      "All maintenance due that calendar year",
-      "Any work within the same license class"
+      "Work needed for the reported problem",
+      "Work on that equipment approved in writing",
+      "Work added through a signed change order",
+      "Work in the same trade below the price cap"
     ],
-    "explanation": "Business and Professions Code 7159.10 limits the sale to goods or services reasonably necessary to address the problem that prompted the call. Adding unrelated upgrades prevents reliance on those special contract provisions.",
+    "explanation": "Business and Professions Code 7159.10 limits these contracts to goods and services reasonably necessary for the problem that prompted the buyer's call. Written approval of unrelated additions or staying within a trade and price limit does not satisfy that scope condition.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
       "locator": "BPC 7159.10(a)(1)(C), PDF page 414",

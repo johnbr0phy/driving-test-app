@@ -164,18 +164,18 @@
   {
     "questionId": "CSLBL-ORG-010",
     "category": "cslbOrganization",
-    "question": "A qualifier delegates all direct supervision. Which continuing duty does California law require of that qualifier?",
+    "question": "What minimum voting-stock ownership lets a responsible managing officer request exemption from the qualifying-individual bond?",
     "options": [
-      "Monitor and remain available to assist",
-      "Remain onsite throughout each shift",
-      "Countersign every project purchase order",
-      "Personally approve each building inspection"
+      "Ten percent ownership",
+      "Five percent ownership",
+      "Twenty percent ownership",
+      "Fifty percent ownership"
     ],
-    "explanation": "Business and Professions Code 7068.1 permits delegated direct supervision when the qualifier monitors and remains available to assist. It does not require continuous onsite attendance or personal approval of every project transaction.",
+    "explanation": "CSLB permits an RMO owning at least 10% of the corporation's voting stock to submit a qualifying-individual bond exemption certification. The exemption does not remove the contractor's separate license bond requirement.",
     "source": {
-      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
-      "locator": "BPC 7068.1(c)(3)-(4), PDF page 287",
-      "fact": "Qualifier can satisfy supervision and control by monitoring and being available to assist those delegated direct supervision; direct supervision is separately defined.",
+      "url": "https://www.cslb.ca.gov/Contractors/Maintain_License/Bond_Information/Bond_Requirements.aspx",
+      "locator": "Bond of Qualifying Individual, ownership exemption",
+      "fact": "RMO with10%or morevotingstock may submitbondexemptioncertification.",
       "fetched": "2026-11-29"
     }
   },
@@ -290,18 +290,18 @@
   {
     "questionId": "CSLBL-ORG-017",
     "category": "cslbOrganization",
-    "question": "How does California treat dividing a larger construction project into small contracts to avoid licensing?",
+    "question": "Which amount controls California's minor-work price limit when a project is split among several contracts?",
     "options": [
-      "Minor-work exemption unavailable",
-      "Separate-invoice exemption",
-      "Owner-materials exemption",
-      "Post-inspection exemption"
+      "Total price of the entire project",
+      "Labor and materials on each invoice",
+      "Labor costs across the project",
+      "Price of each separately bid phase"
     ],
-    "explanation": "Business and Professions Code 7048 excludes work that is part of a larger operation or is divided to evade licensing. Separate invoices do not turn the overall project into exempt minor work.",
+    "explanation": "Business and Professions Code 7048 uses the aggregate project price for labor, materials and all other items. Separate contracts or invoices do not make the price test apply separately to each part; the other exemption conditions must also be met.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
-      "locator": "BPC 7048(b), PDF page 268",
-      "fact": "Minor-work exemption unavailable for parts of larger operation or divided contracts used to evade licensing.",
+      "locator": "BPC 7048(a)-(b), PDF page 268",
+      "fact": "Minor-work price condition applies to aggregate price for labor, materials and all other items on one undertaking or project under one or more contracts; division cannot evade licensing.",
       "fetched": "2026-11-29"
     }
   },
@@ -347,11 +347,11 @@
     "question": "A contractor advertises being insured. What additional information must appear in that same advertisement?",
     "options": [
       "Type of insurance coverage",
-      "Premium payment date",
-      "Insurer financial rating",
-      "Policy renewal anniversary"
+      "Name of insurance carrier",
+      "Policy coverage limit",
+      "Insurance policy number"
     ],
-    "explanation": "Business and Professions Code 7027.4 requires identification of the insurance type when a contractor advertises being insured. A generic claim alone is insufficient.",
+    "explanation": "Business and Professions Code 7027.4 requires the advertisement to identify the type of insurance carried. Naming the insurer, policy number or coverage limit does not replace that identification.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
       "locator": "BPC 7027.4(a), PDF page 243",
@@ -401,9 +401,9 @@
     "question": "A person advertises qualifying exempt minor repairs without holding CSLB credentials. What must the advertisement disclose?",
     "options": [
       "Unlicensed status",
-      "Expected completion date",
-      "Cancellation period",
-      "Supplier account number"
+      "Maximum project price",
+      "Permit-free scope of work",
+      "No-employee business model"
     ],
     "explanation": "Business and Professions Code 7027.2 requires an unlicensed advertiser to state that the person is not licensed. The work must also remain within the conditions of the minor-work exemption.",
     "source": {
@@ -454,16 +454,16 @@
     "category": "cslbOrganization",
     "question": "A contractor hires an already registered home improvement salesperson. When must it notify CSLB?",
     "options": [
-      "Before employment begins",
-      "At license renewal",
-      "After the first signed contract",
-      "Within one year of hiring"
+      "Before the salesperson starts work",
+      "Within 10 days after work starts",
+      "Within 30 days after work starts",
+      "Within 90 days after work starts"
     ],
-    "explanation": "Business and Professions Code 7154 requires written notice before employing a registered salesperson. The person already having a registration does not remove the employer notification duty.",
+    "explanation": "Business and Professions Code 7154 requires the employment-notification form to be submitted before the registered salesperson begins work for the contractor. The 90-day deadline applies when that employment ends, not when work begins.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
-      "locator": "BPC 7154(a), PDF page 393",
-      "fact": "Contractor must notify CSLB in writing prior to employing registered HIS.",
+      "locator": "BPC 7154(a)-(b), PDF page 393",
+      "fact": "Employment notification form must be submitted before HIS begins work; termination form must be submitted within 90 days after employment ceases.",
       "fetched": "2026-11-29"
     }
   },

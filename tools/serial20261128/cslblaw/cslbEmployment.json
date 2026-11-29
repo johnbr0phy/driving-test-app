@@ -236,18 +236,18 @@
   {
     "questionId": "CSLBL-EMP-014",
     "category": "cslbEmployment",
-    "question": "What does a signed independent-contractor agreement establish about a worker's legal classification in California?",
+    "question": "Which EDD form requests a written determination of a worker's California employment-tax status?",
     "options": [
-      "Label alone does not decide it",
-      "Signature establishes the status",
-      "Status follows the payment method",
-      "Status follows the contract length"
+      "Form DE 1870",
+      "Form DE 38",
+      "Form DE 542",
+      "Form DE 231"
     ],
-    "explanation": "DIR explains that an agreement calling someone an independent contractor does not determine legal status. The actual relationship must satisfy the applicable legal test.",
+    "explanation": "DE 1870 asks EDD for a written determination of whether workers are employees or independent contractors. DE 38 is a self-assessment guide; DE 542 reports independent contractors.",
     "source": {
-      "url": "https://www.dir.ca.gov/dlse/faq_independentcontractor.htm",
-      "locator": "FAQ on agreement and independent-contractor label",
-      "fact": "An agreement designating independent-contractor status does not decide classification.",
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "locator": "2026 DE44, printed page7, How Can I Get Additional Information?",
+      "fact": "DE1870 requests written EDD employment-tax status determination; DE38 is determination guide and DE542 independent contractor report.",
       "fetched": "2026-11-29"
     }
   },
@@ -380,14 +380,14 @@
   {
     "questionId": "CSLBL-EMP-022",
     "category": "cslbEmployment",
-    "question": "An employee accidentally breaks a company drill through ordinary negligence. Who generally bears that loss?",
+    "question": "How are losses from a worker's ordinary negligence generally allocated under California wage-deduction rules?",
     "options": [
-      "Employer's operating expense",
-      "Deduction from wages",
-      "Charge against earned leave",
-      "Forfeiture of earned bonuses"
+      "Employer bears the full loss",
+      "Employee bears the full loss",
+      "Both share the loss equally",
+      "Employee bears one-quarter"
     ],
-    "explanation": "California generally places accidental losses and ordinary-negligence losses on the employer. They cannot simply be deducted from earned wages.",
+    "explanation": "Losses caused by ordinary negligence are generally the employer's business expense and cannot be deducted from earned wages. Dividing the loss does not make an otherwise unlawful deduction permissible.",
     "source": {
       "url": "https://www.dir.ca.gov/dlse/FAQ_Deductions.htm",
       "locator": "FAQ on accidental loss, breakage and simple negligence",
@@ -470,14 +470,14 @@
   {
     "questionId": "CSLBL-EMP-027",
     "category": "cslbEmployment",
-    "question": "For California wage-law purposes, how is paid vacation earned under an established employer policy classified?",
+    "question": "How does California treat unused vacation accumulated under an employer's established paid-leave policy?",
     "options": [
-      "Wages vested as work is performed",
-      "Gratuities granted when leave begins",
-      "Insurance benefits payable on leave",
-      "Deferred profit-sharing payments"
+      "Vested wages not subject to forfeiture",
+      "Conditional wages forfeitable under policy",
+      "Benefits vesting when leave is approved",
+      "Benefits vesting after each full year"
     ],
-    "explanation": "California treats earned vacation as wages that vest as labor is performed. This is why an employer cannot forfeit an employee's earned vacation merely because it was not used.",
+    "explanation": "Vacation accumulated under an established policy is vested wages and cannot be forfeited. The employer may control when vacation is taken and impose a reasonable prospective accrual cap, but cannot erase the accumulated entitlement.",
     "source": {
       "url": "https://www.dir.ca.gov/dlse/FAQ_Vacation.htm",
       "locator": "Opening discussion; Suastez; earned vacation as wages",
@@ -614,14 +614,14 @@
   {
     "questionId": "CSLBL-EMP-035",
     "category": "cslbEmployment",
-    "question": "Which IIPP training record may an employer with fewer than ten employees use under the documentation exception?",
+    "question": "What is the largest workforce allowed to use the IIPP small-employer log of job-specific training instructions?",
     "options": [
-      "Log of job-specific hazard instruction",
-      "Annual general-policy acknowledgment",
-      "Attendance sheet for company orientation",
-      "Copy of each worker's trade certificate"
+      "Nine employees",
+      "Ten employees",
+      "Nineteen employees",
+      "Twenty employees"
     ],
-    "explanation": "An employer with fewer than ten employees may keep a log of instructions about hazards unique to the employee's assignment, provided on hiring or assignment of new duties. A general acknowledgment or trade certificate does not document those instructions.",
+    "explanation": "The log exception applies to employers with fewer than ten employees, so nine is the largest qualifying workforce. The log must document instructions on hazards unique to the assignment when an employee is hired or given new duties.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/3203.html",
       "locator": "3203(b)(2), Exception 1",
@@ -632,18 +632,18 @@
   {
     "questionId": "CSLBL-EMP-036",
     "category": "cslbEmployment",
-    "question": "Which employees define the required hazard scope for a supervisor's training under California's IIPP rule?",
+    "question": "Under 2 CCR 11024's harassment-training documentation rule, what minimum record-retention period is specified?",
     "options": [
-      "Employees under immediate direction and control",
-      "Everyone present on the same construction project",
-      "Employees holding the same trade qualification",
-      "Everyone employed by the property owner"
+      "Two years",
+      "One year",
+      "Three years",
+      "Four years"
     ],
-    "explanation": "A supervisor's training must address the hazards faced by employees under that supervisor's immediate direction and control. The rule does not define this scope by trade credentials or by the property owner's workforce.",
+    "explanation": "The harassment-training documentation rule specifies a minimum of two years. Records include employee names, training dates, provider details and training materials; this minimum does not override longer applicable record-retention duties.",
     "source": {
-      "url": "https://www.dir.ca.gov/title8/3203.html",
-      "locator": "3203(a)(7)(F)",
-      "fact": "Supervisor training addresses hazards of employees under immediate direction and control.",
+      "url": "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2022/11/Sexual-Harassment-Prevention-Training-For-Employers-FAQ_ENG.pdf",
+      "locator": "Page5, documentation question; 2CCR11024(b)(2)",
+      "fact": "Harassment training documentation retained minimum two years, kept on employer premises.",
       "fetched": "2026-11-29"
     }
   },

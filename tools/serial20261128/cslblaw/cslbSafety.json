@@ -95,11 +95,11 @@
     "question": "Which detail belongs in required IIPP training documentation along with employee names, dates and topics?",
     "options": [
       "Identity of training providers",
-      "Employees' annual wage rates",
-      "Customers' inspection approvals",
-      "Trainers' contractor license numbers"
+      "Location of the training room",
+      "Duration of each training session",
+      "Employee assessment scores"
     ],
-    "explanation": "The IIPP documentation rule includes employee identification, training dates, training types and providers. It does not substitute project approvals or payroll details for the provider information.",
+    "explanation": "The IIPP training-record rule lists employee identification, dates, types of training and training providers. Room location, session length and assessment scores do not replace any of those specified details.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/3203.html",
       "locator": "Title 8 section 3203(b)(2)",
@@ -272,18 +272,18 @@
   {
     "questionId": "CSLBL-SAF-016",
     "category": "cslbSafety",
-    "question": "When must workers have ready access to safety data sheets for hazardous chemicals in their work areas?",
+    "question": "Which numbered section of a safety data sheet contains first-aid measures under California's hazard-communication rule?",
     "options": [
-      "Throughout each working shift",
-      "During office hours",
-      "At weekly safety meetings",
-      "During project orientation"
+      "Section 4",
+      "Section 6",
+      "Section 8",
+      "Section 11"
     ],
-    "explanation": "Safety data sheets must be readily accessible during each work shift to employees in their work areas. Office availability alone is insufficient when it does not provide that access.",
+    "explanation": "Safety data sheet Section 4 contains first-aid measures. Section 6 covers accidental release, Section 8 exposure controls and personal protection, and Section 11 toxicological information.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/5194.html",
-      "locator": "Title 8 section 5194(g)(8)",
-      "fact": "SDS readily accessible during each work shift to employees in their work areas.",
+      "locator": "5194(g)(2)(D), (F), (H), (K)",
+      "fact": "SDS Section4 first aid,6 accidental release,8 exposure controls/PPE,11 toxicology.",
       "fetched": "2026-11-29"
     }
   },
@@ -400,12 +400,12 @@
     "category": "cslbSafety",
     "question": "With feasible alternatives available, when may compressed air clean surfaces that could release respirable silica?",
     "options": [
-      "With ventilation capturing the dust cloud",
-      "With a disposable mask worn nearby",
-      "With doors opened after blowing",
-      "With the cleanup limited to five minutes"
+      "With local dust-capture ventilation",
+      "With P100 respirators for cleaners",
+      "With a restricted cleanup zone",
+      "With air pressure below 30 psi"
     ],
-    "explanation": "Compressed air may be used with a ventilation system that effectively captures the dust cloud. The other exception is when no alternative method is feasible, which this question rules out.",
+    "explanation": "When feasible alternatives exist, compressed air may be used only with ventilation that effectively captures the generated dust cloud. Respirators, access restriction or reduced pressure alone do not satisfy this silica housekeeping exception.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/1532_3.html",
       "locator": "Title 8 section 1532.3(f)(2)",
@@ -416,14 +416,14 @@
   {
     "questionId": "CSLBL-SAF-024",
     "category": "cslbSafety",
-    "question": "A 1976 building's pipe insulation has never been assessed. How does Cal/OSHA initially classify it?",
+    "question": "Cal/OSHA's asbestos presumption for thermal-system insulation covers buildings constructed no later than which year?",
     "options": [
-      "Presumed asbestos-containing material",
-      "Confirmed asbestos-containing material",
-      "Asbestos-free material pending analysis",
-      "Material outside the asbestos standard"
+      "1980",
+      "1970",
+      "1985",
+      "1990"
     ],
-    "explanation": "Thermal-system insulation in a building constructed no later than 1980 is presumed asbestos-containing material. The employer must use the permitted procedures to rebut that presumption; age alone does not confirm a laboratory result.",
+    "explanation": "Thermal-system insulation and surfacing material in buildings constructed no later than 1980 are presumed asbestos-containing material. The presumption can be rebutted using the procedures specified in the asbestos rule.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/1529.html",
       "locator": "1529(b), PACM; 1529(k)(5)",
@@ -455,9 +455,9 @@
     "question": "Where must required lead-protective clothing be removed when an employee finishes the work shift?",
     "options": [
       "Designated change area",
-      "Employee parking area",
-      "Open equipment storage yard",
-      "Employee's home laundry area"
+      "Controlled work zone",
+      "Dedicated equipment-cleaning area",
+      "Restricted waste-handling area"
     ],
     "explanation": "The lead rule requires protective clothing to be removed only in the provided change areas at the end of the shift. Contaminated clothing awaiting cleaning or disposal belongs in a closed container there.",
     "source": {

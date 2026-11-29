@@ -12,23 +12,85 @@
   "bankSize": 200,
   "testCount": 4,
   "questionsPerTest": 50,
-  "engine": "v1; raw-score presentation requires implementation before release",
+  "engine": "v1: add opt-in score-only presentation for an unpublished official passing threshold",
   "categories": [
-    {"key":"galFundamentals","segment":"FUN","label":"AI Fundamentals","count":15,"pool":60},
-    {"key":"galApplications","segment":"APP","label":"Google AI Applications","count":8,"pool":32},
-    {"key":"galPlatform","segment":"PLT","label":"Platforms and Agent Tools","count":10,"pool":40},
-    {"key":"galPrompting","segment":"PRM","label":"Prompting and Sampling","count":5,"pool":20},
-    {"key":"galQuality","segment":"QUA","label":"Grounding and Evaluation","count":5,"pool":20},
-    {"key":"galBusiness","segment":"BUS","label":"Business and Responsible AI","count":7,"pool":28}
+    {
+      "key": "galFundamentals",
+      "segment": "FUN",
+      "label": "AI Fundamentals",
+      "count": 15,
+      "pool": 60
+    },
+    {
+      "key": "galApplications",
+      "segment": "APP",
+      "label": "Google AI Applications",
+      "count": 8,
+      "pool": 32
+    },
+    {
+      "key": "galPlatform",
+      "segment": "PLT",
+      "label": "Platforms and Agent Tools",
+      "count": 10,
+      "pool": 40
+    },
+    {
+      "key": "galPrompting",
+      "segment": "PRM",
+      "label": "Prompting and Sampling",
+      "count": 5,
+      "pool": 20
+    },
+    {
+      "key": "galQuality",
+      "segment": "QUA",
+      "label": "Grounding and Evaluation",
+      "count": 5,
+      "pool": 20
+    },
+    {
+      "key": "galBusiness",
+      "segment": "BUS",
+      "label": "Business and Responsible AI",
+      "count": 7,
+      "pool": 28
+    }
   ],
   "training": [
-    {"name":"AI Fundamentals","categories":["galFundamentals"],"size":60},
-    {"name":"Google AI Applications","categories":["galApplications"],"size":32},
-    {"name":"Platforms and Model Output","categories":["galPlatform","galPrompting"],"size":60},
-    {"name":"Deployment and Governance","categories":["galQuality","galBusiness"],"size":48}
+    {
+      "name": "AI Fundamentals",
+      "categories": [
+        "galFundamentals"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Google AI Applications",
+      "categories": [
+        "galApplications"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Platforms and Model Output",
+      "categories": [
+        "galPlatform",
+        "galPrompting"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Deployment and Governance",
+      "categories": [
+        "galQuality",
+        "galBusiness"
+      ],
+      "size": 48
+    }
   ],
   "blueprintNote": "Owner approximately30/35/20/15; integer50-item practice rounds to30/36/20/14. Representative practice, not exact official forms. No100-question mocks.",
-  "premium":true,
-  "tiger":"gcdl",
-  "safety":"Ordinary professional business use, quality, access control and governance only; no attack execution, exploit development, weapons or biological engineering."
+  "premium": true,
+  "tiger": "gcdl",
+  "safety": "Ordinary professional business use, quality, access control and governance only; no attack execution, exploit development, weapons or biological engineering."
 }

@@ -123,6 +123,7 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
    }
    await page.waitForURL('**/test/1/results',{timeout:180000});
    await page.locator('[data-achievement]').waitFor({timeout:60000});
+   await page.getByText('Perfect score. You answered every question correctly.',{exact:true}).waitFor({timeout:60000});
    const passedText=await page.locator('body').innerText();if(!/50\s*(?:out of|\/|of)\s*50/.test(passedText))throw Error('Expected50of50 on retake');
    await page.waitForFunction(()=>{const i=document.querySelector('[data-achievement] img');return i&&i.complete&&i.naturalWidth>0},null,{timeout:60000});
    await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'passing-results.png')});

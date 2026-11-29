@@ -1,18 +1,20 @@
 {
-  "commit": "d975ed05c930a3786b7840c27d74b5715c074f0f",
-  "tree": "e164b79e44462157cccb25041bfbaac64e2514ce",
+  "commit": "d96d2f34db7104a0c4047c38f84f29c3e787be63",
+  "tree": "b6af45b5b9d63e2c144e9701dfaf4f6fb343a02e",
+  "metadataOnly": true,
+  "captureOnly": true,
   "exams": [
     {
-      "id": "kcna",
+      "id": "genaileader",
       "engine": "v1",
-      "lang": "en",
       "pools": {
-        "kcnaFundamentals": 88,
-        "kcnaOrchestration": 56,
-        "kcnaDelivery": 32,
-        "kcnaArchitecture": 24
+        "galFundamentals": 60,
+        "galApplications": 32,
+        "galPlatform": 40,
+        "galPrompting": 20,
+        "galQuality": 20,
+        "galBusiness": 28
       }
     }
-  ],
-  "captureOnly": false
+  ]
 }

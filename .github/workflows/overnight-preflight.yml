@@ -44,6 +44,8 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
               for field in ("commit", "tree"):
                   print(f"{field}={request[field]}", file=output)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print("metadata_only=" + str(bool(request.get("metadataOnly"))).lower(), file=output)
           print("Requested exams:", ", ".join(ids))
           PY
       - name: Check out the candidate
@@ -73,7 +75,25 @@ jobs:
       - name: Install dependencies
         working-directory: candidate
         run: npm ci --no-audit --no-fund
+      - name: Generate metadata only (not release validation)
+        if: steps.target.outputs.metadata_only == 'true'
+        working-directory: candidate
+        run: |
+          npx tsx scripts/build-training-parts.ts
+          python3 -I tools/build_exam_sources.py
+          npx tsx scripts/build-landing-dates.ts
+          mkdir -p metadata-evidence
+          cp lib/trainingParts.json lib/examBankSizes.json lib/examSources.json lib/landingDates.json lib/examLaunchDates.json metadata-evidence/
+          git diff --stat > metadata-evidence/changes.txt
+          git rev-parse HEAD > metadata-evidence/candidate.txt
+      - name: Preserve generated metadata
+        if: steps.target.outputs.metadata_only == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: exam-generated-metadata
+          path: candidate/metadata-evidence/
       - name: Capture normal routes and light/dark views
+        if: steps.target.outputs.metadata_only != 'true'
         working-directory: candidate
         run: |
           npx playwright install --with-deps chromium
@@ -81,15 +101,17 @@ jobs:
           node exam-ui-smoke.cjs
           rm exam-ui-smoke.cjs
       - name: Preserve browser evidence
-        if: always()
+        if: always() && steps.target.outputs.metadata_only != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: exam-ui-evidence
           path: candidate/ui-evidence/
       - name: bash scripts/automerge-checks.sh
+        if: steps.target.outputs.metadata_only != 'true'
         working-directory: candidate
         run: bash scripts/automerge-checks.sh
       - name: Validate each exam against its blueprint
+        if: steps.target.outputs.metadata_only != 'true'
         working-directory: candidate
         run: |
           python3 - <<'PY'

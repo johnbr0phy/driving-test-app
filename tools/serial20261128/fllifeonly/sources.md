@@ -25,7 +25,7 @@ Fees, fines, indexed tax limits, guaranty dollar limits and office-holder names 
 
 ## Review status
 
-This is a work-in-progress source checkpoint, not a release approval. Pilot structural checks passed and independent blind reviewers verified the keys and repaired content. The exact current pilot options-only score is 12/14, above the 82% ceiling, and remains recorded as a failed diagnostic. The complete bank must satisfy the original review thresholds and full unchanged checks before publication. No threshold or baseline is changed.
+The complete bank has exact-content independent blind and contextual coverage for 200/200 questions. Its retained options-only picks score 155/200 (77.5%), passing the unchanged 82% ceiling. All reported surface cues received separate full-context adjudication; no confirmed cue or ambiguity remains. Repaired source rows were rebuilt and independently reviewed again, preserving prior picks for unchanged content. The early 14-question pilot scored 12/14 and failed the ceiling; that diagnostic remains recorded and was not presented as approval. See `review-report.md` for provenance and validation scope. Hosted full checks and route evidence are recorded separately before publication. No threshold or baseline changed.
 
 ## Question source inventory
 

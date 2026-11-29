@@ -1,6 +1,6 @@
 "use client";
 
-import { startCheckout } from "@/lib/startCheckout";
+import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { noteStatsSource } from "@/lib/statsViews";
 import { useState, useEffect, Suspense, useRef, useCallback } from "react";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
@@ -24,7 +24,6 @@ import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { states } from "@/data/states";
 import { en, es, vi, ko, zh } from "@/i18n";
 import { PaywallModal } from "@/components/PaywallModal";
-import { dmvHeaderStatsContext } from "@/lib/statsPaywallPreview";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { trackPaywallDismissed, trackPaywallHit, trackStatsEntry, trackViewItem } from "@/lib/analytics";
 import { DMV_EXAM_ID } from "@/lib/classes";
@@ -59,7 +58,7 @@ function TrainingPageContent() {
   const dmvAnswered = v1GuestCounts(selectedState, completedTests, trainingAnswerHistory).answered;
   const sharePrompt = useSharePrompt(hydrated && premiumReady && !isPremium && language === "en", dmvAnswered, "dmv_training");
 
-  const handleUpgrade = () => startCheckout({ location: "training_set_4", itemId: "training_header_stats" });
+  const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: "training_set_4", itemId: "training_header_stats" });
   const training = useStore((state) => state.training);
   const trainingSets = useStore((state) => state.trainingSets);
   const answerTrainingQuestion = useStore((state) => state.answerTrainingQuestion);
@@ -462,7 +461,6 @@ function TrainingPageContent() {
 
       <PaywallModal
         examId="dmv"
-        previewContext={paywallOpen ? dmvHeaderStatsContext(useStore.getState().getQuestionPerformance()) : undefined}
         open={paywallOpen && !isPremium && !inClass}
         onOpenChange={(open) => {
           if (!open && paywallOpen) trackPaywallDismissed("training_set_4", "training_header_stats");
@@ -470,6 +468,7 @@ function TrainingPageContent() {
         }}
         feature="training_set_4"
         onUpgrade={handleUpgrade}
+        prepareApplePay={prepareApplePay}
         isGuest={isGuest}
         onSignUp={() => router.push("/signup")}
       />

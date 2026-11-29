@@ -1,7 +1,13 @@
-import { PAYWALL_PREVIEW_WINDOW_MS, type PaywallPreviewArm } from "@/lib/paywallPreviewTestIds";
+import {
+  APPLE_PAY_PAYWALL_TEST_ID, PAYWALL_PREVIEW_WINDOW_MS,
+  type ApplePayPaywallArm, type CohortPaywallTest, type PaywallPreviewArm,
+} from "@/lib/paywallPreviewTestIds";
+
+type PaywallArm = ApplePayPaywallArm | PaywallPreviewArm;
 
 interface Exposure {
   id: string;
+  test?: unknown;
   arm?: unknown;
   exposedAt?: unknown;
   checkoutAt?: unknown;
@@ -9,30 +15,34 @@ interface Exposure {
 }
 
 interface Payment {
+  paywallPreviewTest?: unknown;
   paywallPreviewId?: unknown;
   paywallPreviewArm?: unknown;
   paywallPreviewPaidAt?: unknown;
   status?: unknown;
 }
 
-function armCounts(arm: PaywallPreviewArm) {
+function armCounts(arm: PaywallArm) {
   return { arm, exposed: 0, checkouts: 0, continued: 0, mature: 0, buyers: 0, refunded: 0 };
 }
 
-export type PaywallPreviewReport = ReturnType<typeof paywallPreviewReport>;
+export type PaywallExperimentReport = ReturnType<typeof paywallExperimentReport>;
 
 const time = (value: unknown): number => typeof value === "string" ? Date.parse(value) : NaN;
 
 // Exposure IDs exist once per browser. Match Stripe payment records here and return only counts.
-export function paywallPreviewReport(exposures: Exposure[], payments: Payment[], now: number) {
-  const counts = { classic: armCounts("classic"), preview: armCounts("preview") };
-  const mature = new Map<string, { arm: PaywallPreviewArm; exposedAt: number }>();
+export function paywallExperimentReport(test: CohortPaywallTest, exposures: Exposure[], payments: Payment[], now: number) {
+  const challenger = test === APPLE_PAY_PAYWALL_TEST_ID ? "john" : "preview";
+  const classic = armCounts("classic");
+  const treatment = armCounts(challenger);
+  const counts = (arm: PaywallArm) => arm === "classic" ? classic : treatment;
+  const mature = new Map<string, { arm: PaywallArm; exposedAt: number }>();
   let firstExposure: number | undefined;
   for (const exposure of exposures) {
-    if (exposure.arm !== "classic" && exposure.arm !== "preview") continue;
+    if (exposure.test !== test || (exposure.arm !== "classic" && exposure.arm !== challenger)) continue;
     const exposedAt = time(exposure.exposedAt);
     if (!Number.isFinite(exposedAt) || exposedAt > now) continue;
-    const row = counts[exposure.arm];
+    const row = exposure.arm === "classic" ? classic : treatment;
     row.exposed++;
     firstExposure = Math.min(firstExposure ?? exposedAt, exposedAt);
     const cutoff = exposedAt + PAYWALL_PREVIEW_WINDOW_MS;
@@ -42,7 +52,7 @@ export function paywallPreviewReport(exposures: Exposure[], payments: Payment[],
     if (continuedAt >= exposedAt && continuedAt < cutoff && continuedAt <= now) row.continued++;
     if (cutoff <= now) {
       row.mature++;
-      mature.set(exposure.id, { arm: exposure.arm, exposedAt });
+      mature.set(exposure.id, { arm: row.arm, exposedAt });
     }
   }
 
@@ -50,7 +60,7 @@ export function paywallPreviewReport(exposures: Exposure[], payments: Payment[],
   const refunded = new Set<string>();
   for (const payment of payments) {
     const id = payment.paywallPreviewId;
-    if (typeof id !== "string") continue;
+    if (payment.paywallPreviewTest !== test || typeof id !== "string") continue;
     const exposure = mature.get(id);
     if (!exposure || exposure.arm !== payment.paywallPreviewArm) continue;
     const paidAt = time(payment.paywallPreviewPaidAt);
@@ -61,10 +71,11 @@ export function paywallPreviewReport(exposures: Exposure[], payments: Payment[],
       refunded.add(id);
     }
   }
-  for (const id of retained) counts[mature.get(id)!.arm].buyers++;
-  for (const id of refunded) counts[mature.get(id)!.arm].refunded++;
+  for (const id of retained) counts(mature.get(id)!.arm).buyers++;
+  for (const id of refunded) counts(mature.get(id)!.arm).refunded++;
   return {
+    test,
     since: firstExposure === undefined ? null : new Date(firstExposure).toISOString(),
-    variants: [counts.classic, counts.preview],
+    variants: [classic, treatment],
   };
 }

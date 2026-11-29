@@ -95,17 +95,11 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
       <div className="relative container mx-auto px-4 sm:px-6 py-6 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl">
         <PaywallModal
           examId={routes.id}
-          previewContext={{
-            examId: routes.id,
-            kind: "drill",
-            topic: misses[unlockedCount]?.question.category,
-            title: testFilter ? `Review your misses from ${stateTestLabel ?? `Test ${routes.displayTestNumber(testFilter)}`}` : "Review your missed questions",
-            detail: `Practise the ${lockedCount} remaining ${lockedCount === 1 ? "question" : "questions"} you missed.`,
-          }}
           open={upgrade.paywallOpen}
           onOpenChange={upgrade.onOpenChange}
           feature={upgrade.paywallFeature}
           onUpgrade={upgrade.handleUpgrade}
+          prepareApplePay={upgrade.prepareApplePay}
           isGuest={isGuest}
           onSignUp={() => router.push(routes.signup)}
         />

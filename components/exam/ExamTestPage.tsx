@@ -24,7 +24,6 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
 import { recordClassAnswer, recordClassTest } from "@/lib/classProgress";
 import { useExamLocks } from "@/hooks/useExamLocks";
-import { practiceTestOffer } from "@/lib/examPremiumOffer";
 import { ExamLockScreen } from "@/components/exam/ExamLockScreen";
 
 export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
@@ -165,7 +164,6 @@ export function ExamTestPage({ exam: source }: { exam: ExamConfig }) {
         title={title}
         where="test"
         itemKey={`test_${testNumber}`}
-        previewContext={practiceTestOffer(exam, testNumber, routes.stateTestLabel?.(testId))}
       />
     );
   }

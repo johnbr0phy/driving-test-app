@@ -10,8 +10,8 @@ import Stripe from 'stripe';
 import { FieldValue } from 'firebase-admin/firestore';
 import { checkoutDimensions } from '@/lib/server/checkoutDimensions';
 import { isInternalEmail } from '@/lib/internal';
-import { PAYWALL_PREVIEW_TEST_ID } from '@/lib/paywallPreviewTestIds';
-import { previewPurchaseFields } from '@/lib/server/paywallPreviewTest';
+import { isCohortPaywallTest } from '@/lib/paywallPreviewTestIds';
+import { paywallPurchaseFields } from '@/lib/server/paywallExperiment';
 import { purchaseExam } from '@/lib/purchaseAttribution';
 import { guestSignInLink, isGuestSession, resolveGuestBuyer, type GuestBuyer } from '@/lib/server/guestCheckout';
 import { SITE_URL } from '@/lib/siteUrl';
@@ -184,9 +184,10 @@ export async function POST(request: NextRequest) {
         const pendingRefundRef = paymentIntentId ? adminDb.collection('pendingStripeRefunds').doc(paymentIntentId) : null;
         const pendingRefund = pendingRefundRef ? (await tx.get(pendingRefundRef)).data() : undefined;
         const buyerEmail = session.metadata?.email || session.customer_email || session.customer_details?.email || null;
-        const markedSession = session.metadata?.paywallPreviewTest === PAYWALL_PREVIEW_TEST_ID;
-        const preview = (markedSession || session.recovered_from) && session.livemode !== false && !isInternalEmail(buyerEmail)
-          ? await previewPurchaseFields(adminDb, tx, session.recovered_from ?? session.id, paymentIntentId ?? session.id, event.created, markedSession)
+        const version = session.metadata?.paywallPreviewTest;
+        const markedTest = isCohortPaywallTest(version) ? version : undefined;
+        const attribution = (markedTest || session.recovered_from) && session.livemode !== false && !isInternalEmail(buyerEmail)
+          ? await paywallPurchaseFields(adminDb, tx, session.recovered_from ?? session.id, paymentIntentId ?? session.id, event.created, markedTest)
           : {};
         tx.set(paymentRef, {
         userId,
@@ -200,7 +201,7 @@ export async function POST(request: NextRequest) {
         status: 'succeeded',
         ...pendingRefund,
         email: buyerEmail,
-        ...preview,
+        ...attribution,
         // Paid without being signed in (lib/server/guestCheckout.ts).
         guestCheckout: guestBuyer ? (guestBuyer.createdForGuest ? 'new_account' : 'existing_account') : null,
         // What the buyer paid from, for revenue by exam and paywall on the /admin Today tab.

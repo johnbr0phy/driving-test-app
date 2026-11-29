@@ -2,19 +2,20 @@
 
 import { CARD, TabHeader, fmtUpdated, useAdminFetch } from "@/components/admin/AdminTabParts";
 import { GuestPromptTestCard } from "@/components/admin/GuestPromptTestCard";
-import { PaywallPreviewTestCard } from "@/components/admin/PaywallPreviewTestCard";
+import { PaywallExperimentCard } from "@/components/admin/PaywallExperimentCard";
 import { PaywallTestCard } from "@/components/admin/PaywallTestCard";
 import { TopPrepperTestCard } from "@/components/admin/TopPrepperTestCard";
 import type { ConversionPayload } from "@/lib/server/conversion";
-import type { PaywallPreviewReport } from "@/lib/server/paywallPreviewReport";
+import type { PaywallExperimentReport } from "@/lib/server/paywallExperimentReport";
 import type { OpportunitiesPayload } from "@/lib/server/opportunities";
 
 export function ABTestsTab() {
   const opp = useAdminFetch<OpportunitiesPayload>("/api/admin/opportunities");
   const conv = useAdminFetch<ConversionPayload>("/api/admin/conversion");
-  const preview = useAdminFetch<PaywallPreviewReport>("/api/admin/paywall-preview");
-  const refreshing = opp.refreshing || conv.refreshing || preview.refreshing;
-  const updating = opp.updating || conv.updating || preview.updating;
+  const active = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview?run=apple-pay");
+  const preview = useAdminFetch<PaywallExperimentReport>("/api/admin/paywall-preview");
+  const refreshing = opp.refreshing || conv.refreshing || active.refreshing || preview.refreshing;
+  const updating = opp.updating || conv.updating || active.updating || preview.updating;
   const t = conv.data?.topPrepper;
 
   return (
@@ -24,24 +25,35 @@ export function ABTestsTab() {
         onRefresh={() => {
           void opp.reload(true);
           void conv.reload(true);
+          void active.reload(true);
           void preview.reload(true);
         }}
         refreshing={refreshing}
         updating={updating}
       />
-      {preview.data ? (
-        <PaywallPreviewTestCard report={preview.data} />
+      {active.data ? (
+        <PaywallExperimentCard report={active.data} />
       ) : (
         <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>
-          {preview.error || "Loading the Classic vs Preview test..."}
+          {active.error || "Loading the Classic vs John test..."}
         </div>
       )}
+      <details className="mb-3 sm:mb-4">
+        <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
+          Classic vs contextual Preview (ended)
+        </summary>
+        <div className="mt-2">
+          {preview.data ? <PaywallExperimentCard report={preview.data} /> : (
+            <div className={`${CARD} text-sm text-gray-500`}>{preview.error || "Loading archived results..."}</div>
+          )}
+        </div>
+      </details>
       {opp.loading ? (
         <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the archived John vs Classic test...</div>
       ) : opp.data?.paywallTest ? (
         <details className="mb-3 sm:mb-4">
           <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
-            Ended: John vs Classic paywall
+            Original John vs Classic (ended)
           </summary>
           <div className="mt-2"><PaywallTestCard t={opp.data.paywallTest} /></div>
         </details>

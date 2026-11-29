@@ -1,28 +1,31 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { isInternalEmail } from "@/lib/internal";
-import { PAYWALL_PREVIEW_TEST_ID } from "@/lib/paywallPreviewTestIds";
+import { APPLE_PAY_PAYWALL_TEST_ID, PAYWALL_PREVIEW_TEST_ID } from "@/lib/paywallPreviewTestIds";
 import { requireAdmin } from "@/lib/server/adminAuth";
 import { cachedAdminPayload, cachedJson, wantsRefresh } from "@/lib/server/adminCache";
 import { getInternalUids } from "@/lib/server/internalUsers";
-import { paywallPreviewReport } from "@/lib/server/paywallPreviewReport";
+import { paywallExperimentReport } from "@/lib/server/paywallExperimentReport";
 
 export async function GET(request: NextRequest) {
   const denied = await requireAdmin(request);
   if (denied) return denied;
+  const activeRun = request.nextUrl.searchParams.get("run") === "apple-pay";
+  const test = activeRun ? APPLE_PAY_PAYWALL_TEST_ID : PAYWALL_PREVIEW_TEST_ID;
+  const collection = activeRun ? "paywallApplePayExposures" : "paywallPreviewExposures";
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: PAYWALL_PREVIEW_TEST_ID,
+      key: `paywall-report-${test}`,
       ttlMs: 5 * 60_000,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),
       build: async () => {
         const db = getAdminDb();
         const [exposures, payments, internalUids] = await Promise.all([
-          db.collection("paywallPreviewExposures").where("test", "==", PAYWALL_PREVIEW_TEST_ID)
-            .select("arm", "exposedAt", "checkoutAt", "continuedAt").get(),
-          db.collection("payments").where("paywallPreviewTest", "==", PAYWALL_PREVIEW_TEST_ID)
-            .select("paywallPreviewId", "paywallPreviewArm", "paywallPreviewPaidAt", "status", "email", "userId").get(),
+          db.collection(collection).where("test", "==", test)
+            .select("test", "arm", "exposedAt", "checkoutAt", "continuedAt").get(),
+          db.collection("payments").where("paywallPreviewTest", "==", test)
+            .select("paywallPreviewTest", "paywallPreviewId", "paywallPreviewArm", "paywallPreviewPaidAt", "status", "email", "userId").get(),
           getInternalUids(),
         ]);
         const internalBrowsers = new Set<string>();
@@ -33,7 +36,8 @@ export async function GET(request: NextRequest) {
           }
         }
         const eligible = exposures.docs.filter(doc => !internalBrowsers.has(doc.id));
-        return paywallPreviewReport(
+        return paywallExperimentReport(
+          test,
           eligible.map(doc => ({ ...doc.data(), id: doc.id })),
           outcomes,
           Date.now(),

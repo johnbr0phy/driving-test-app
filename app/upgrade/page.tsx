@@ -43,7 +43,7 @@ function UpgradeContent() {
     ? ["Review the questions you miss", "Access premium practice and stats across Tigertest", "One-time purchase, no subscription"]
     : QUIZ_BENEFITS;
   const replayQuery = new URLSearchParams({ redirect: returnPath }).toString();
-  const { paywallOpen, openPaywall, onOpenChange, handleUpgrade } = useUpgradeFlow("upgrade_page", returnPath, examId);
+  const { paywallOpen, openPaywall, onOpenChange, handleUpgrade, prepareApplePay } = useUpgradeFlow("upgrade_page", returnPath, examId);
   const open = () => openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
 
   useEffect(() => {
@@ -79,18 +79,6 @@ function UpgradeContent() {
       </div>
       <PaywallModal
         examId={examId}
-        previewContext={course ? {
-          examId,
-          kind: "test",
-          title: `${course.name} practice`,
-          benefits,
-        } : {
-          examId,
-          kind: "quiz",
-          title: "Create more quizzes",
-          detail: `Build quizzes with up to ${QUIZ_LIMITS.premium.questions} questions each.`,
-          benefits,
-        }}
         open={ready && !skipOffer && paywallOpen}
         onOpenChange={(open) => {
           onOpenChange(open);
@@ -98,6 +86,7 @@ function UpgradeContent() {
         }}
         feature="quizzes"
         onUpgrade={handleUpgrade}
+        prepareApplePay={prepareApplePay}
         benefits={benefits}
         hideSocialProof={course?.id !== "dmv"}
         isGuest={!user}

@@ -118,7 +118,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
   }
   const overviewHref = routes.drill(drill.key);
   if (isDrillLocked(exam, drill.key, isPremium) && !hasDrillProgress(drillsMap, basicsMap, exam, drill)) {
-    return <DrillLockScreen exam={exam} drill={drill} detail={t.basicsLockDetail(skills.length)} previewTitle={ui.dashboard.basicsStepTitle(drill.name)} backHref={overviewHref} />;
+    return <DrillLockScreen exam={exam} drill={drill} detail={t.basicsLockDetail(skills.length)} backHref={overviewHref} />;
   }
 
   const nextSkill = skills.find((s, i) => i !== skillIndex && !basicsMap[basicsKey(exam.id, s.id)]?.done);

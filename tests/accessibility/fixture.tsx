@@ -38,7 +38,7 @@ function Fixture() {
  {mode === 'contrast' && <><button className="text-gray-500 dark:text-gray-400 hover:text-gray-700">Light surface action</button><div className="bg-gradient-to-b from-gray-950 to-green-950 p-4"><button className="text-gray-400 hover:text-white">Dark surface action</button><p className="text-gray-400">Training complete</p></div></>}
  {mode === 'calculator' && <Calculator />}
  {mode === 'quiz' && <QuizRow chipValue="10" chipLabel="misses" question={dmv.question} options={['First choice', 'Second choice']} correctAnswer="Second choice"/>}
- {mode === 'paywall' && <><button onClick={() => setOpen(true)}>Open premium</button><PaywallModal open={open} onOpenChange={setOpen} feature="fixture" onUpgrade={async () => { }} isGuest onSignUp={() => { }}/></>}
+ {mode === 'paywall' && <><button onClick={() => setOpen(true)}>Open premium</button><PaywallModal designPreview="classic" open={open} onOpenChange={setOpen} feature="fixture" onUpgrade={async () => { }} isGuest onSignUp={() => { }}/></>}
  {mode === 'timer' && <><Timer remaining={() => 0} onExpire={() => setExpires(n => n + 1)}/><output aria-label="Expirations">{expires}</output></>}
  <output aria-label="Selections">{count}</output><output aria-label="Answer">{JSON.stringify(answer)}</output>
  <button>After fixture</button>

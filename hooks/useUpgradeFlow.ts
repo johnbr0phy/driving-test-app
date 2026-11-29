@@ -1,6 +1,6 @@
 "use client";
 
-import { startCheckout } from "@/lib/startCheckout";
+import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { useState } from "react";
 import { trackPaywallDismissed, trackPaywallHit, trackViewItem } from "@/lib/analytics";
 
@@ -31,8 +31,7 @@ export function useUpgradeFlow(location: string, returnPath = "/dmv/dashboard", 
     setPaywallOpen(open);
   };
 
-  const handleDirectUpgrade = (feature: string, itemId?: string) => startCheckout({ location, returnPath, feature, itemId, originExamId });
-  const handleUpgrade = () => handleDirectUpgrade(paywallFeature, paywallItem);
+  const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location, returnPath, feature: paywallFeature, itemId: paywallItem, originExamId });
 
-  return { paywallOpen, paywallFeature, openPaywall, onOpenChange, handleUpgrade, handleDirectUpgrade };
+  return { paywallOpen, paywallFeature, openPaywall, onOpenChange, handleUpgrade, prepareApplePay };
 }

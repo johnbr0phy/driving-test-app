@@ -16,8 +16,9 @@ import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
  *    from the session id (guestUidFor), so no other session, however early it
  *    was opened, can claim an account another one made;
  *  - the request must come from the browser that started the checkout: it
- *    holds a random key in an httpOnly cookie (one per checkout, so two tabs
- *    never clobber each other) whose hash is in the session's metadata, so a
+ *    holds a random key in an httpOnly cookie. Hosted sessions use separate
+ *    cookies; wallet sessions salt and reuse a browser key. Its hash is in
+ *    the session's metadata, so a
  *    leaked success URL (history, analytics, a screenshot) is worth nothing.
  * That browser may ask again (a sign-in that failed on the way is retried)
  * until someone sets a password or links Google on the account, or a day
@@ -61,11 +62,36 @@ export function newGuestKey(): { key: string; hash: string } {
   return { key, hash: sha256(key) };
 }
 
+type BrowserCookie = { name: string; value: string };
+
+export function isWalletClaimCookie(cookie: BrowserCookie): boolean {
+  return /^__Host-tt-wallet-[a-f0-9]{20}$/.test(cookie.name) && /^[A-Za-z0-9_-]{32}$/.test(cookie.value);
+}
+
+/** A paywall can prepare a session many times before anyone pays. Reuse a
+ * host-only browser cookie; concurrent first visits get different cookie names.
+ * A fresh salt ensures Stripe never receives a stable wallet browser identifier. */
+export function walletGuestKey(cookies: BrowserCookie[]) {
+  const existing = cookies.find(isWalletClaimCookie);
+  const cookieName = existing?.name ?? `__Host-tt-wallet-${randomBytes(10).toString('hex')}`;
+  const key = existing?.value ?? randomBytes(24).toString('base64url');
+  const salt = randomBytes(16).toString('hex');
+  return { cookieName, key, salt, hash: sha256(`${salt}:${key}`) };
+}
+
+export function browserStartedGuestCheckout(session: Stripe.Checkout.Session, cookies: BrowserCookie[]): boolean {
+  if (session.metadata?.walletGuestSalt) {
+    return cookies.some(cookie => isWalletClaimCookie(cookie) && guestKeyMatches(session, cookie.value));
+  }
+  return guestKeyMatches(session, cookies.find(cookie => cookie.name === guestKeyCookie(session.id))?.value);
+}
+
 /** Whether the cookie's key is the one this session was started with. */
 export function guestKeyMatches(session: Stripe.Checkout.Session, cookieKey: string | undefined | null): boolean {
   const expected = session.metadata?.guestKey;
   if (!expected || !cookieKey) return false;
-  const a = Buffer.from(sha256(cookieKey));
+  const salt = session.metadata?.walletGuestSalt;
+  const a = Buffer.from(sha256(salt ? `${salt}:${cookieKey}` : cookieKey));
   const b = Buffer.from(expected);
   return a.length === b.length && timingSafeEqual(a, b);
 }
@@ -124,10 +150,12 @@ export async function resolveGuestBuyer(session: Stripe.Checkout.Session): Promi
  * otherwise spend the Stripe API's rate limit. Fails open on a Firestore
  * error: a real buyer must never be blocked by it.
  */
-export async function allowGuestCheckout(ip: string, now = new Date()): Promise<boolean> {
+export async function allowGuestCheckout(ip: string, scope: 'hosted' | 'wallet' = 'hosted', now = new Date()): Promise<boolean> {
   const db = getAdminDb();
   const day = now.toISOString().slice(0, 10);
-  const ref = db.collection('guestCheckoutLimits').doc(`${sha256(`guest-checkout-ip:${ip}`).slice(0, 32)}_${day}`);
+  // Preparing wallet buttons must never use the budget for tapping the buy button.
+  const bucket = scope === 'wallet' ? 'guest-wallet-ip' : 'guest-checkout-ip';
+  const ref = db.collection('guestCheckoutLimits').doc(`${sha256(`${bucket}:${ip}`).slice(0, 32)}_${day}`);
   try {
     return await db.runTransaction(async (tx) => {
       const used = ((await tx.get(ref)).data()?.count as number) || 0;

@@ -24,7 +24,6 @@ import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { PaywallModal } from "@/components/PaywallModal";
-import { communityQuestionSample, personalTopicSample } from "@/lib/statsPaywallPreview";
 import { Question } from "@/types";
 import { getExamQuestions } from "@/lib/examData";
 import { ExamConfig } from "@/lib/exams";
@@ -232,19 +231,11 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
     <StatsPageShell backHref={returnHref} backLabel={t("common.back")}>
           <PaywallModal
             examId={exam.id}
-            previewContext={{
-              examId: exam.id,
-              kind: "stats",
-              benefits: examPaywallCopy(lang).stats(examQuestions.length, exam.shortName),
-              title: showCommunity ? `Common mistakes on ${exam.shortName}` : `Your ${exam.shortName} stats`,
-              stat: !upgrade.paywallOpen ? undefined : showCommunity
-                ? communityQuestionSample(communityData?.questions[0])
-                : personalTopicSample(questionsWithPerformance, (q) => exam.categoryLabels[q.category] ?? q.category),
-            }}
             open={upgrade.paywallOpen}
             onOpenChange={(open) => open ? openStatsPaywall("full_stats", "Full Stats") : upgrade.onOpenChange(false)}
             feature="full_stats"
             onUpgrade={upgrade.handleUpgrade}
+            prepareApplePay={upgrade.prepareApplePay}
             benefits={examPaywallCopy(lang).stats(examQuestions.length, exam.shortName)}
             isGuest={isGuest}
             onSignUp={() => router.push(signupDestination)}

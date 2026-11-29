@@ -27,7 +27,6 @@ import { useV2Premium } from "@/hooks/useV2Premium";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { useCommunityAvailable } from "@/hooks/useCommunityStats";
 import { hasDrillProgress, isDrillLocked, isTestLocked } from "@/lib/v2/premium";
-import { drillOffer, timedTestOffer } from "@/lib/examPremiumOffer";
 import { useV2Paywall, V2Paywall } from "./V2Paywall";
 import { V1ProgressCarryOver } from "./V1ProgressCarryOver";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
@@ -293,10 +292,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                     stamp={stamp}
                     isPremiumLocked={gated}
                     href={gated ? undefined : href}
-                    onClick={gated ? () => {
-                      const label = ui.drillItemLabel(s.def.name);
-                      paywall.open(`drill_${s.def.key}`, label, drillOffer(exam, s.def, basics ? ui.basicsStepTitle(s.def.name) : label));
-                    } : undefined}
+                    onClick={gated ? () => paywall.open(`drill_${s.def.key}`, ui.drillItemLabel(s.def.name)) : undefined}
                   />
                 </div>
                 </div>
@@ -340,7 +336,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
                     href={hasAttempts || s.locked ? undefined : routes.test(s.def.number)}
                     onClick={
                       s.locked
-                        ? () => paywall.open(`test_${s.def.number}`, s.def.name, timedTestOffer(exam, s.def.name))
+                        ? () => paywall.open(`test_${s.def.number}`, s.def.name)
                         : hasAttempts
                           ? () => setExpandedTest(isExpanded ? null : s.def.number)
                           : undefined

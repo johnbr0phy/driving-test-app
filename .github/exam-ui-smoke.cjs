@@ -33,9 +33,10 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
     await page.screenshot({path:path.join(out,`${exam.id}-${device}-hu${theme==='dark'?'-dark':''}.png`)});await ctx.close();
    }
   }
-  const ctx=await browser.newContext(),page=await ctx.newPage();
-  for(const route of [exam.landingPath,`/og/${exam.id}`,'/hu','/tests','/sitemaps/exams']){if(route==='/tests'||route==='/sitemaps/exams'){await page.goto('about:blank');await restart();}const r=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(r.status()!==200)throw Error(route+' returned '+r.status());report.push({exam:exam.id,route,status:r.status()});}
-  await ctx.close();
+  for(const route of [exam.landingPath,`/og/${exam.id}`,'/hu','/tests','/sitemaps/exams']){
+   await restart();
+   const r=await fetch(base+route);await r.arrayBuffer();if(r.status!==200)throw Error(route+' returned '+r.status);report.push({exam:exam.id,route,status:r.status});
+  }
  }
  fs.writeFileSync(path.join(out,'routes.json'),JSON.stringify({candidate:request.commit,tree:request.tree,routes:report},null,2));
 }finally{if(browser)await browser.close();server.kill('SIGTERM');}})().catch(e=>{console.error(e);process.exitCode=1;server.kill('SIGTERM');});

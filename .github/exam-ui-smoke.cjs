@@ -59,8 +59,10 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
      const groups=page.getByRole('group');
      for(let row=0;row<4;row++){if(await groups.nth(row).getByRole('button').count()!==4)throw Error('Matrix choice count');await groups.nth(row).getByRole('button').first().click();}
      const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+1);if(overflow)throw Error('Matrix horizontal overflow');
-     await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.evaluate(()=>window.scrollTo(0,0));
-     await page.screenshot({path:path.join(out,`${exam.id}-matrix-mobile${theme==='dark'?'-dark':''}.png`),fullPage:true});
+     await page.addStyleTag({content:'nextjs-portal{display:none!important}'});
+     await page.screenshot({path:path.join(out,`${exam.id}-matrix-mobile-bottom${theme==='dark'?'-dark':''}.png`)});
+     await page.locator('.v2-scroll').evaluate(el=>{el.scrollTop=0;});await sleep(150);
+     await page.screenshot({path:path.join(out,`${exam.id}-matrix-mobile${theme==='dark'?'-dark':''}.png`)});
      report.push({exam:exam.id,theme,device,route:exam.slug+'/test/1',status:200,matrixRows:4,matrixChoices:16,selection:'four rows selected through normal UI',horizontalOverflow:false});
     }
     await ctx.close();

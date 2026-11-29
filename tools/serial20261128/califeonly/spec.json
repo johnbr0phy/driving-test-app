@@ -1,0 +1,165 @@
+{
+  "id": "califeonly",
+  "stateCode": "CALIFEONLY",
+  "idBase": 57500,
+  "questionPrefix": "CALO-",
+  "slug": "california-life-agent",
+  "landing": "california-life-agent-practice-test",
+  "passPct": 60,
+  "realQuestions": 75,
+  "practiceQuestionsPerTest": 50,
+  "testCount": 4,
+  "bankSize": 200,
+  "format": "Single-answer multiple choice; four shorter representative nonoverlapping 50-item practice blocks, not full-length simulations. No official timer or unscored items.",
+  "outline": "CDI Life License Examination Objectives, effective 2026-01-01, 2025-Life-License-Examination-Objectives.docx",
+  "rounding": "Subdomain question counts scaled from75 to50 and rounded with totals constrained to50. General15, life33, riders2. Approximation disclosed; no claim of exact official form.",
+  "categories": [
+    {
+      "key": "caloConcepts",
+      "segment": "CON",
+      "label": "Insurance Concepts",
+      "perTest": 6,
+      "pool": 24,
+      "officialCount": 9
+    },
+    {
+      "key": "caloContractLaw",
+      "segment": "LAW",
+      "label": "Contract Law",
+      "perTest": 4,
+      "pool": 16,
+      "officialCount": 6
+    },
+    {
+      "key": "caloMarketplace",
+      "segment": "MKT",
+      "label": "Insurance Marketplace",
+      "perTest": 5,
+      "pool": 20,
+      "officialCount": 7
+    },
+    {
+      "key": "caloLifeBasics",
+      "segment": "BAS",
+      "label": "Life Insurance Basics",
+      "perTest": 5,
+      "pool": 20,
+      "officialCount": 8
+    },
+    {
+      "key": "caloPolicies",
+      "segment": "POL",
+      "label": "Types of Life Policies",
+      "perTest": 7,
+      "pool": 28,
+      "officialCount": 10
+    },
+    {
+      "key": "caloAnnuities",
+      "segment": "ANN",
+      "label": "Annuities",
+      "perTest": 5,
+      "pool": 20,
+      "officialCount": 8
+    },
+    {
+      "key": "caloReplacement",
+      "segment": "REP",
+      "label": "Replacement and Cancellation",
+      "perTest": 3,
+      "pool": 12,
+      "officialCount": 4
+    },
+    {
+      "key": "caloProvisions",
+      "segment": "PRO",
+      "label": "Individual Life Contracts",
+      "perTest": 7,
+      "pool": 28,
+      "officialCount": 10
+    },
+    {
+      "key": "caloTax",
+      "segment": "TAX",
+      "label": "Life and Annuity Taxation",
+      "perTest": 2,
+      "pool": 8,
+      "officialCount": 3
+    },
+    {
+      "key": "caloGroup",
+      "segment": "GRP",
+      "label": "Group Life Insurance",
+      "perTest": 1,
+      "pool": 4,
+      "officialCount": 2
+    },
+    {
+      "key": "caloSocial",
+      "segment": "SOC",
+      "label": "Social Security Disability",
+      "perTest": 1,
+      "pool": 4,
+      "officialCount": 1
+    },
+    {
+      "key": "caloUnderwriting",
+      "segment": "UND",
+      "label": "Underwriting and Claims",
+      "perTest": 2,
+      "pool": 8,
+      "officialCount": 3
+    },
+    {
+      "key": "caloRiders",
+      "segment": "RID",
+      "label": "Life Policy Riders",
+      "perTest": 2,
+      "pool": 8,
+      "officialCount": 4
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "General Insurance",
+      "categories": [
+        "caloConcepts",
+        "caloContractLaw",
+        "caloMarketplace"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Life Basics and Policies",
+      "categories": [
+        "caloLifeBasics",
+        "caloPolicies"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Annuities and Policy Contracts",
+      "categories": [
+        "caloAnnuities",
+        "caloReplacement",
+        "caloProvisions"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Tax, Claims and Additional Benefits",
+      "categories": [
+        "caloTax",
+        "caloGroup",
+        "caloSocial",
+        "caloUnderwriting",
+        "caloRiders"
+      ],
+      "size": 32
+    }
+  ],
+  "premium": "Existing standard US one-time9.99; last half of8steps; Test1free",
+  "tiger": "insurance",
+  "sourceStatus": "Current outline fetched; question-specific primary source map and pilot pending",
+  "pilotSize": 20
+}

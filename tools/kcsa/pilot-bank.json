@@ -242,7 +242,7 @@
     "state": "ALL",
     "questionId": "KCSA-PL-003",
     "category": "kcsaPlatform",
-    "question": "Which Kubernetes admission mechanism evaluates administrator-defined CEL expressions inside the API server?",
+    "question": "Which admission mechanism uses CEL for in-process validation rules instead of an external webhook service?",
     "optionA": "ResourceQuota admission",
     "optionB": "ValidatingAdmissionPolicy",
     "optionC": "Pod Security admission",

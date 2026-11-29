@@ -162,8 +162,8 @@ ROWS = [('OV001',
   'Permissive mode'),
  ('PL003',
   'kcsaPlatform',
-  'Which Kubernetes admission mechanism evaluates administrator-defined CEL expressions inside the API '
-  'server?',
+  'Which admission mechanism uses CEL for in-process validation rules instead of an external webhook '
+  'service?',
   ['ValidatingAdmissionPolicy',
    'ResourceQuota admission',
    'Pod Security admission',

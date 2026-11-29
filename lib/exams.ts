@@ -25922,97 +25922,97 @@ const schoolbus: ExamConfig = {
 // CSLB 13E-LAW (03-2026), effective December 2021: approximate weights 13/15/20/12/21/5/14%.
 // Rounded to 7/7/10/6/10/3/7 per 50. passPct is an editorial practice target; CSLB does not publish a fixed cutoff here.
 const cslblaw: ExamConfig = {
-  "idBase": 55900,
-  "stateCode": "CSLBLAW",
-  "slug": "/california-contractor-law",
-  "landingPath": "/california-contractor-law-practice-test",
-  "questionIdPrefix": "CSLBL-",
-  "testCount": 4,
-  "questionsPerTest": 50,
-  "passPct": 70,
-  "id": "cslblaw",
-  "name": "California Contractor Law Practice Test",
-  "shortName": "California Contractor Law",
-  "fullName": "California CSLB Law and Business",
-  "examLabel": "Law and Business",
-  "icon": "hardhat",
-  "blueprint": {
-    "cslbOrganization": 7,
-    "cslbFinances": 7,
-    "cslbEmployment": 10,
-    "cslbInsuranceLiens": 6,
-    "cslbContracts": 10,
-    "cslbPublicWorks": 3,
-    "cslbSafety": 7
+  idBase: 55900,
+  stateCode: "CSLBLAW",
+  slug: "/california-contractor-law",
+  landingPath: "/california-contractor-law-practice-test",
+  questionIdPrefix: "CSLBL-",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  id: "cslblaw",
+  name: "California Contractor Law Practice Test",
+  shortName: "California Contractor Law",
+  fullName: "California CSLB Law and Business",
+  examLabel: "Law and Business",
+  icon: "hardhat",
+  blueprint: {
+    cslbOrganization: 7,
+    cslbFinances: 7,
+    cslbEmployment: 10,
+    cslbInsuranceLiens: 6,
+    cslbContracts: 10,
+    cslbPublicWorks: 3,
+    cslbSafety: 7
   },
-  "trainingSets": [
+  trainingSets: [
     {
-      "setNumber": 1,
-      "id": 55901,
-      "name": "Organization and Finances",
-      "categories": [
+      setNumber: 1,
+      id: 55901,
+      name: "Organization and Finances",
+      categories: [
         "cslbOrganization",
         "cslbFinances"
       ],
-      "size": 56,
-      "weightLabel": "14 of 50 practice questions"
+      size: 56,
+      weightLabel: "14 of 50 practice questions"
     },
     {
-      "setNumber": 2,
-      "id": 55902,
-      "name": "Employment and Public Works",
-      "categories": [
+      setNumber: 2,
+      id: 55902,
+      name: "Employment and Public Works",
+      categories: [
         "cslbEmployment",
         "cslbPublicWorks"
       ],
-      "size": 52,
-      "weightLabel": "13 of 50 practice questions"
+      size: 52,
+      weightLabel: "13 of 50 practice questions"
     },
     {
-      "setNumber": 3,
-      "id": 55903,
-      "name": "Insurance, Liens and Safety",
-      "categories": [
+      setNumber: 3,
+      id: 55903,
+      name: "Insurance, Liens and Safety",
+      categories: [
         "cslbInsuranceLiens",
         "cslbSafety"
       ],
-      "size": 52,
-      "weightLabel": "13 of 50 practice questions"
+      size: 52,
+      weightLabel: "13 of 50 practice questions"
     },
     {
-      "setNumber": 4,
-      "id": 55904,
-      "name": "Contracts and Execution",
-      "categories": [
+      setNumber: 4,
+      id: 55904,
+      name: "Contracts and Execution",
+      categories: [
         "cslbContracts"
       ],
-      "size": 40,
-      "weightLabel": "10 of 50 practice questions"
+      size: 40,
+      weightLabel: "10 of 50 practice questions"
     }
   ],
-  "categoryLabels": {
-    "cslbOrganization": "Business Organization and Licensing",
-    "cslbFinances": "Business Finances",
-    "cslbEmployment": "Employment Requirements",
-    "cslbInsuranceLiens": "Insurance and Liens",
-    "cslbContracts": "Contract Requirements and Execution",
-    "cslbPublicWorks": "Public Works",
-    "cslbSafety": "Safety"
+  categoryLabels: {
+    cslbOrganization: "Business Organization and Licensing",
+    cslbFinances: "Business Finances",
+    cslbEmployment: "Employment Requirements",
+    cslbInsuranceLiens: "Insurance and Liens",
+    cslbContracts: "Contract Requirements and Execution",
+    cslbPublicWorks: "Public Works",
+    cslbSafety: "Safety"
   },
-  "copy": {
-    "guestPrompt": "to save your California contractor law scores and missed questions",
-    "trainingHeading": "Train by topic",
-    "trainingSub": "Study California licensing, finance, employment, contracts, liens, public works and safety.",
-    "testsHeading": "Contractor law practice tests \u00b7 50 questions \u00b7 70% practice target",
-    "heroSubs": [
+  copy: {
+    guestPrompt: "to save your California contractor law scores and missed questions",
+    trainingHeading: "Train by topic",
+    trainingSub: "Study California licensing, finance, employment, contracts, liens, public works and safety.",
+    testsHeading: "Contractor law practice tests \u00b7 50 questions \u00b7 70% practice target",
+    heroSubs: [
       "Four training sets, four practice tests. Start with Organization and Finances.",
       "Apply the rules in a topic training set.",
       "Take a practice test and check your score by topic.",
       "Revisit missed questions before taking another test.",
       "Review your results across all four practice tests."
     ],
-    "sourceLine": "Original questions follow CSLB's seven-domain Law and Business outline and current California sources. The 70% target is for practice, not an official passing score.",
-    "analyticsKey": "cslblaw"
+    sourceLine: "Original questions follow CSLB's seven-domain Law and Business outline and current California sources. The 70% target is for practice, not an official passing score.",
+    analyticsKey: "cslblaw"
   }
 };
 

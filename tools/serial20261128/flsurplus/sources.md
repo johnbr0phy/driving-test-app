@@ -1,6 +1,6 @@
 # Florida Surplus Lines Agent (1-20) sources
 
-All questions are original, authored from current primary law. No official sample questions, past papers or commercial question banks are used.
+All questions are original, authored from current primary law and official public operational guidance. No official sample questions, past papers or commercial question banks are used.
 
 ## Outline and current edition
 Pearson VUE Florida Insurance Examination Content Outlines, November 2026 publication, fetched 2026-11-29:
@@ -33,3 +33,21 @@ https://uscode.house.gov/us/usc/119-134/t15/s8202/
 https://uscode.house.gov/us/usc/119-134/t15/s8204/
 https://uscode.house.gov/us/usc/119-134/t15/s8206/
 Section 8202: home-state placement regulation and broker licensing, preserving the workers compensation exception. Section 8204: national eligibility constraints and NAIC Quarterly Listing for alien insurers. Section 8206(6): principal residence/business, all-risk-outside and affiliated-group home-state rules. Indexed exempt-purchaser figures are not tested.
+
+## Outline cross-references: surcharges and assessments
+Florida Senate, 2026 Florida Statutes, fetched 2026-11-29:
+https://www.flsenate.gov/Laws/Statutes/2026/252.372
+Section 252.372: annual emergency-management surcharge policy scope, treatment, surplus-lines remittance route and dedicated funding. The full section was read; dollar amounts are not tested.
+
+https://www.flsenate.gov/Laws/Statutes/2026/215.555
+Section 215.555(6)(b)1 and 7-9: Florida Hurricane Catastrophe Fund emergency-assessment scope, nonpremium treatment and adjustments for unearned premium. Targeted statutory paragraphs were read. Items describe statutory conditions and do not assert that an assessment is currently active or test a current assessment percentage.
+
+https://www.flsenate.gov/Laws/Statutes/2026/627.351
+Section 627.351(6)(b)1 and 3.a-c: Citizens assessable insureds versus assessable insurers and the policyholder-surcharge/emergency-assessment sequence. Targeted statutory paragraphs were read. These assessment provisions do not supply authority for unreconciled residential cancellation or hurricane-repair questions.
+
+## Public filing guidance
+Florida Surplus Lines Service Office, Filing FAQs, directly fetched and read 2026-11-29:
+https://www.fslso.com/filing/filing-requirements/filing-faqs
+Selected topics: Lloyd's UMR attribution; layered-policy allocation and identifiers; broker-of-record transfers; policy extensions and ERP tails; nonmonetary endorsements; multistate master policies; audit-period assignment. Exact question/subsection locators accompany the private objective plan and will accompany authored rows.
+
+Only operational facts are used. The page's examples, interface navigation, transaction codes, current fee calculations and unreconciled insurer-reporting timing are excluded. Its linked restricted Agent Procedures Manual is not an authoring source. Zero premium with a separate policy fee is distinguished from an endorsement with no monetary transaction.

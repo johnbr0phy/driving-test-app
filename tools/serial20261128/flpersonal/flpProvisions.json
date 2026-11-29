@@ -52,5 +52,815 @@
       "fact": "Adverse action based wholly or partly on consumer report triggers notice and specified disclosures.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "FLPER-PRV-004",
+    "category": "flpProvisions",
+    "question": "Where does the Personal Auto Policy show the liability limits selected for the insured vehicle?",
+    "options": [
+      "Declarations",
+      "Insuring agreement",
+      "Definitions",
+      "Duties after loss"
+    ],
+    "explanation": "The Personal Auto Policy refers to the declarations for the selected liability limits. Its insuring agreement describes the coverage promise rather than selecting the individual policy's limits.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 4, Part A Limit of Liability",
+      "fact": "Selected limits appear in declarations.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-005",
+    "category": "flpProvisions",
+    "question": "Which Personal Auto Policy section contains the promise to pay covered damages owed after an accident?",
+    "options": [
+      "Liability insuring agreement",
+      "Supplementary payments",
+      "General policy definitions",
+      "Appraisal condition"
+    ],
+    "explanation": "The Part A insuring agreement promises payment for covered bodily injury or property damage for which an insured becomes legally responsible. Supplementary payments address additional specified expenses.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 2, Part A Insuring Agreement",
+      "fact": "Insuring agreement sets liability payment promise.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-006",
+    "category": "flpProvisions",
+    "question": "Which policy provision requires an insured to help investigate and defend a covered claim?",
+    "options": [
+      "Cooperation condition",
+      "Coverage territory",
+      "Liability limit",
+      "Liberalization clause"
+    ],
+    "explanation": "Part E of the Personal Auto Policy requires cooperation with investigation, settlement and defense. Territory and limits determine where and how much protection applies, not this claim-handling duty.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E B.1",
+      "fact": "Person seeking coverage must cooperate.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-007",
+    "category": "flpProvisions",
+    "question": "Which insurance market is the federal Terrorism Risk Insurance Program principally designed to support?",
+    "options": [
+      "Commercial property and casualty",
+      "Personal auto and homeowners",
+      "Individual life and annuities",
+      "Private health and disability"
+    ],
+    "explanation": "Treasury describes TRIP as a federal backstop for eligible commercial property and casualty terrorism losses. Its scope does not mean an ordinary personal policy automatically includes or excludes terrorism.",
+    "source": {
+      "url": "https://home.treasury.gov/system/files/311/2026ProgramEffectivenessReportFINAL.pdf",
+      "locator": "II. Background, printed page 3, and III. TRIP Overview, pages 4-5",
+      "fact": "Program supports eligible commercial property/casualty terrorism risk coverage, not ordinary personal-lines policies.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-008",
+    "category": "flpProvisions",
+    "question": "After a named insured dies, whose vehicle-related legal responsibilities can the unendorsed Personal Auto Policy cover?",
+    "options": [
+      "Estate's legal representative",
+      "Every beneficiary of the estate",
+      "Buyer of the deceased's vehicle",
+      "Deceased's nonresident employer"
+    ],
+    "explanation": "The transfer provision protects the deceased's legal representative for responsibility to maintain or use the covered auto. It does not automatically insure every beneficiary or a purchaser.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 14, Transfer of Your Interest A.2",
+      "fact": "Legal representative covered for maintaining or using covered auto, until policy end.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-009",
+    "category": "flpProvisions",
+    "question": "Under the unendorsed Personal Auto Policy, when can failure to perform post-loss duties defeat coverage?",
+    "options": [
+      "When it prejudices the insurer",
+      "Whenever any deadline is missed",
+      "Only after a criminal conviction",
+      "Only when the vehicle is totaled"
+    ],
+    "explanation": "Part E makes prejudice to the insurer the relevant condition for denying coverage because post-loss duties were not met. The provision does not say every technical failure automatically defeats coverage.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E opening",
+      "fact": "Failure to comply with listed duties must prejudice insurer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-010",
+    "category": "flpProvisions",
+    "question": "An insured receives a summons after a covered auto crash. What does the Personal Auto Policy require?",
+    "options": [
+      "Prompt forwarding to the insurer",
+      "Retention until the court hearing",
+      "Delivery only to the sales agent",
+      "Return to the claimant unsigned"
+    ],
+    "explanation": "Part E requires prompt delivery of notices and legal papers connected with the accident or loss. Waiting for the hearing can prevent timely handling of the defense.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E B.2",
+      "fact": "Promptly send insurer legal papers and notices.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-011",
+    "category": "flpProvisions",
+    "question": "Before disposing of a damaged car, what opportunity must the Personal Auto Policy claimant provide?",
+    "options": [
+      "Insurer inspection and appraisal",
+      "Mortgage lender title search",
+      "Claimant's independent road test",
+      "Producer premium recalculation"
+    ],
+    "explanation": "Part E requires the claimant to permit inspection and appraisal before repair or disposal. This preserves evidence needed to determine the covered loss.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E D.3",
+      "fact": "Insurer allowed inspection and appraisal before repair or disposal.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-012",
+    "category": "flpProvisions",
+    "question": "An insured reasonably covers a broken car window after a loss. How does the Personal Auto Policy treat that expense?",
+    "options": [
+      "Pays reasonable protection costs",
+      "Deducts it from the liability limit",
+      "Pays only after repair completion",
+      "Treats it as routine maintenance"
+    ],
+    "explanation": "Part E requires reasonable protection against further loss and promises payment of reasonable expenses incurred for that protection. Routine maintenance is a different issue.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E D.1",
+      "fact": "Reasonable post-loss protective expenses paid.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-013",
+    "category": "flpProvisions",
+    "question": "Besides contacting the insurer, whom must an auto-theft claimant promptly notify under the Personal Auto Policy?",
+    "options": [
+      "Police",
+      "Vehicle manufacturer",
+      "County tax collector",
+      "Original selling dealer"
+    ],
+    "explanation": "Part E requires prompt police notification when a covered or nonowned auto is stolen. Contacting a dealer or tax office does not replace that requirement.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E D.2",
+      "fact": "Prompt police notice required for stolen vehicle.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-014",
+    "category": "flpProvisions",
+    "question": "Who pays for a physical examination reasonably required by the insurer under the Personal Auto Policy?",
+    "options": [
+      "Auto insurer",
+      "Examined claimant",
+      "Claimant's health plan",
+      "At-fault driver personally"
+    ],
+    "explanation": "Part E states that the insurer pays for physical examinations it reasonably requires and arranges. The claimant's duty to attend does not transfer that expense to the claimant.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E B.3.a",
+      "fact": "Insurer pays required physical exams.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-015",
+    "category": "flpProvisions",
+    "question": "When must a person seeking coverage submit proof of loss under the unendorsed Personal Auto Policy?",
+    "options": [
+      "When the insurer requires it",
+      "Only after an appraisal award",
+      "Only after a lawsuit is filed",
+      "At every annual policy renewal"
+    ],
+    "explanation": "Part E requires proof of loss when the insurer calls for it. It is a claim requirement, not an annual renewal document.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part E B.5",
+      "fact": "Proof of loss submitted when required by insurer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-016",
+    "category": "flpProvisions",
+    "question": "How are the insurer's defense costs treated under the unendorsed Personal Auto Policy liability agreement?",
+    "options": [
+      "Paid outside the liability limit",
+      "Subtracted from the collision limit",
+      "Shared equally with the claimant",
+      "Limited to the medical-payments sum"
+    ],
+    "explanation": "Part A pays defense costs the insurer incurs in addition to the liability limit. Those costs do not use the collision or medical-payments limit.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 2, Part A Insuring Agreement A",
+      "fact": "Insurer defense costs paid in addition to liability limit.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-017",
+    "category": "flpProvisions",
+    "question": "What ends the unendorsed Personal Auto Policy insurer's duty to defend a covered liability claim?",
+    "options": [
+      "Limit paid in judgments or settlements",
+      "Claimant demanding more than the limit",
+      "Insured admitting fault at the scene",
+      "Defense costs reaching the policy limit"
+    ],
+    "explanation": "The Part A duty ends when judgments or settlements exhaust the applicable liability limit. A high demand or accumulated defense expenses alone does not satisfy that condition.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 2, Part A Insuring Agreement A",
+      "fact": "Defense ends upon exhaustion by judgments or settlements.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-018",
+    "category": "flpProvisions",
+    "question": "Who controls an appropriate settlement of a covered liability claim under the unendorsed Personal Auto Policy?",
+    "options": [
+      "Insurer handling the claim",
+      "Insured through written veto",
+      "Producer who sold the policy",
+      "Umpire selected by appraisers"
+    ],
+    "explanation": "Part A authorizes the insurer to settle or defend as it considers appropriate. This wording does not give the insured the consent-to-settle veto found in some other insurance contracts.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 2, Part A Insuring Agreement A",
+      "fact": "Insurer may settle or defend as it considers appropriate.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-019",
+    "category": "flpProvisions",
+    "question": "Which cost is a supplementary payment under the Personal Auto Policy for a suit the insurer defends?",
+    "options": [
+      "Premium for an appeal bond",
+      "Fine imposed for reckless driving",
+      "Cost of repairing the insured car",
+      "Deductible on the claimant's policy"
+    ],
+    "explanation": "The supplementary-payments provision includes premiums on appeal bonds in defended suits. It is not a promise to pay traffic fines or vehicle repair costs.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Pages 2-3, Supplementary Payments 2",
+      "fact": "Appeal bond premiums paid in defended suits.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-020",
+    "category": "flpProvisions",
+    "question": "An insurer requests trial attendance. Which lost income does the Personal Auto Policy supplementary provision address?",
+    "options": [
+      "Earnings from missed work",
+      "Dividends missed during trial",
+      "Rental income from vacant property",
+      "Unrealized investment appreciation"
+    ],
+    "explanation": "The policy addresses loss of earnings from attendance at the insurer's request, within its stated limit. It expressly distinguishes earnings from other income.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 3, Supplementary Payments 4",
+      "fact": "Lost earnings, not other income, for requested hearing/trial attendance.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-021",
+    "category": "flpProvisions",
+    "question": "Which dispute can trigger the unendorsed Personal Auto Policy's appraisal procedure for vehicle damage?",
+    "options": [
+      "Amount of the covered loss",
+      "Whether the policy was cancelled",
+      "Whether an exclusion is valid",
+      "Whether liability was negligent"
+    ],
+    "explanation": "The Part D appraisal clause addresses disagreement over the amount of loss. Appraisal does not replace a coverage decision or determine negligence.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Pages 11-12, Part D Appraisal",
+      "fact": "Appraisal addresses loss amount and insurer retains rights.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-022",
+    "category": "flpProvisions",
+    "question": "In Personal Auto Policy appraisal, how is the expense of the umpire normally allocated?",
+    "options": [
+      "Equally between the two parties",
+      "Entirely to the insurer",
+      "Entirely to the policyholder",
+      "To whichever party loses"
+    ],
+    "explanation": "Each party pays its chosen appraiser and shares the appraisal and umpire expenses equally. The clause does not make the losing party pay all costs.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 11, Part D Appraisal A",
+      "fact": "Own appraiser paid separately; appraisal/umpire expenses shared equally.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-023",
+    "category": "flpProvisions",
+    "question": "What agreement makes a loss-amount decision binding under the Personal Auto Policy appraisal clause?",
+    "options": [
+      "Any two of the three participants",
+      "Both parties and all appraisers",
+      "Only the insurer's appraiser",
+      "Only the independent umpire"
+    ],
+    "explanation": "The two appraisers and the umpire form the appraisal process. Agreement by any two produces a binding decision on the amount addressed by the clause.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 11, Part D Appraisal A",
+      "fact": "Decision agreed by any two is binding.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-024",
+    "category": "flpProvisions",
+    "question": "Does agreeing to appraisal waive the unendorsed Personal Auto Policy insurer's other rights?",
+    "options": [
+      "No, policy rights remain reserved",
+      "Yes, all exclusions are waived",
+      "Yes, but only the deductible remains",
+      "No, unless the insured chooses first"
+    ],
+    "explanation": "Part D expressly preserves the insurer's policy rights when it agrees to appraisal. Fixing a loss amount does not automatically establish coverage.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part D Appraisal B",
+      "fact": "Insurer does not waive policy rights by agreeing to appraisal.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-025",
+    "category": "flpProvisions",
+    "question": "Two equally limited policies share applicable liability coverage under the PAP. What share does each normally pay?",
+    "options": [
+      "One-half of the covered loss",
+      "The entire loss in sequence",
+      "Only its separate deductible",
+      "One-quarter of the covered loss"
+    ],
+    "explanation": "The PAP other-insurance clause uses the ratio of each applicable limit to the total. Equal limits therefore produce equal shares, subject to applicable limits and excess provisions.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 4, Part A Other Insurance",
+      "fact": "Proportion based on applicable liability limits.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-026",
+    "category": "flpProvisions",
+    "question": "For a borrowed nonowned car, how does the PAP generally apply its liability coverage alongside the owner's collectible insurance?",
+    "options": [
+      "Excess over the owner's coverage",
+      "Primary ahead of the owner's coverage",
+      "Equal sharing without regard to limits",
+      "Replacement of the owner's coverage"
+    ],
+    "explanation": "The unendorsed PAP generally makes its liability coverage for a vehicle the insured does not own excess over other collectible insurance. Specifically written excess policies are treated separately.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 4, Part A Other Insurance",
+      "fact": "Nonowned auto liability generally excess, subject to specifically excess exception.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-027",
+    "category": "flpProvisions",
+    "question": "After an auto insurer pays a loss, which action could impair its subrogation rights?",
+    "options": [
+      "Releasing the responsible driver",
+      "Preserving photographs of damage",
+      "Identifying witnesses to the crash",
+      "Sending the insurer repair invoices"
+    ],
+    "explanation": "The PAP requires the insured to preserve the insurer's recovery rights after a loss. Releasing the responsible party can remove a right the insurer would otherwise pursue.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 13, Our Right to Recover Payment A",
+      "fact": "Insured must not prejudice subrogation after loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-028",
+    "category": "flpProvisions",
+    "question": "An insured recovers the same auto damages after insurer payment. What does the PAP require?",
+    "options": [
+      "Reimbursement up to insurer payment",
+      "Retention of both full recoveries",
+      "Refund only of the policy deductible",
+      "Division of recovery with the producer"
+    ],
+    "explanation": "The PAP requires recovery proceeds to be held in trust for the insurer and reimbursement to the extent of its payment. The insured cannot keep duplicate compensation for the same paid loss.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 13, Our Right to Recover Payment B",
+      "fact": "Reimburse insurer to extent paid after recovery from another.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-029",
+    "category": "flpProvisions",
+    "question": "How does an insured's bankruptcy affect the insurer's obligations under the unendorsed Personal Auto Policy?",
+    "options": [
+      "Contract obligations remain",
+      "Liability limits automatically double",
+      "Coverage converts to excess only",
+      "All pending claims become excluded"
+    ],
+    "explanation": "The bankruptcy provision says the insured's bankruptcy or insolvency does not release the insurer from its policy obligations. It does not create a new coverage layer or higher limit.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part F Bankruptcy",
+      "fact": "Insured bankruptcy does not relieve insurer obligations.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-030",
+    "category": "flpProvisions",
+    "question": "What does the unendorsed Personal Auto Policy require before rights and duties are assigned to a buyer?",
+    "options": [
+      "Insurer's written consent",
+      "Buyer's proof of registration",
+      "Producer's verbal agreement",
+      "Seller's signed bill of sale"
+    ],
+    "explanation": "The transfer provision requires the insurer's written consent to assignment, subject to the separate death provision. Transferring vehicle ownership is not itself an assignment of the policy.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 14, Transfer of Your Interest A",
+      "fact": "Rights/duties not assigned without written insurer consent.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-031",
+    "category": "flpProvisions",
+    "question": "Which date controls the PAP policy-period requirement for an accident reported after expiration?",
+    "options": [
+      "Date the accident occurred",
+      "Date the claim was reported",
+      "Date the adjuster inspected",
+      "Date the insurer issued payment"
+    ],
+    "explanation": "The PAP applies to accidents and losses occurring during its stated policy period and within its territory. Reporting after expiration does not by itself change when the accident occurred, though notice duties still matter.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 13, Policy Period and Territory A",
+      "fact": "Accident/loss must occur during policy period.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-032",
+    "category": "flpProvisions",
+    "question": "Which destination lies within the unendorsed Personal Auto Policy's stated coverage territory?",
+    "options": [
+      "Canada",
+      "Mexico",
+      "Costa Rica",
+      "United Kingdom"
+    ],
+    "explanation": "The PAP territory includes the United States, its territories or possessions, Puerto Rico and Canada. Its base wording does not extend to Mexico or the other listed countries.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 13, Policy Period and Territory B",
+      "fact": "PAP territory includes Canada, US territories and Puerto Rico.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-033",
+    "category": "flpProvisions",
+    "question": "An insured changes the car's principal garaging location midterm. What may the PAP insurer adjust?",
+    "options": [
+      "Policy premium",
+      "Vehicle purchase price",
+      "Original accident date",
+      "Claimant's legal damages"
+    ],
+    "explanation": "The policy permits premium adjustments when rating information changes, including the principal garaging location. The change does not rewrite past accident facts or the vehicle purchase contract.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part F Changes B.3",
+      "fact": "Principal garaging change may change premium.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-034",
+    "category": "flpProvisions",
+    "question": "A PAP coverage broadening adds no premium and is not a general revision. When does it apply?",
+    "options": [
+      "When implemented in the insured's state",
+      "Only at the next policy renewal",
+      "Only after a signed new application",
+      "When the next covered claim is paid"
+    ],
+    "explanation": "The PAP liberalization wording applies such a broadening from implementation in the state. It excludes a general program revision combining broadenings and restrictions.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 12, Part F Changes C",
+      "fact": "Qualifying free broadening applies on state implementation date.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-035",
+    "category": "flpProvisions",
+    "question": "Under the NFIP Dwelling Form, whose interest is included when covered building proceeds are paid?",
+    "options": [
+      "Known mortgagee and insured",
+      "Insured and any visiting tenant",
+      "Insured and selling real-estate agent",
+      "Mortgagee and local tax assessor"
+    ],
+    "explanation": "The SFIP mortgage clause pays building losses to the insured and relevant mortgagees as their interests appear. A visiting tenant or sales agent does not gain a payment interest merely through that role.",
+    "source": {
+      "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/June%202025%20NFIP_SFIP_Commentary%20(508c).pdf",
+      "locator": "VII.N.2, PDF page 44",
+      "fact": "Building proceeds include mortgagee interests.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-036",
+    "category": "flpProvisions",
+    "question": "An NFIP insured's claim is denied. What may preserve a mortgagee's separate valid claim?",
+    "options": [
+      "Compliance with mortgage-clause duties",
+      "Insured's promise to repay the loan",
+      "Mortgagee's waiver of the mortgage",
+      "Immediate transfer of title to FEMA"
+    ],
+    "explanation": "The SFIP protects a mortgagee's valid claim despite denial to the insured if the mortgagee meets its specified duties. Those include required risk notices, payment of demanded premiums and proof of loss when required.",
+    "source": {
+      "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/June%202025%20NFIP_SFIP_Commentary%20(508c).pdf",
+      "locator": "VII.N.3, PDF page 44",
+      "fact": "Valid mortgagee claim may survive insured denial subject to duties.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-037",
+    "category": "flpProvisions",
+    "question": "Under the NFIP Dwelling Form, what happens when the insured keeps damaged property as agreed salvage?",
+    "options": [
+      "Proceeds reduced by salvage value",
+      "Policy deductible waived entirely",
+      "Replacement cost paid twice",
+      "Ownership transferred to the lender"
+    ],
+    "explanation": "The SFIP permits agreed retention of damaged property with its salvage value deducted from proceeds. Keeping useful remnants does not entitle the insured to duplicate recovery.",
+    "source": {
+      "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/June%202025%20NFIP_SFIP_Commentary%20(508c).pdf",
+      "locator": "VII.L, PDF page 44",
+      "fact": "Retained salvage value reduces proceeds.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-038",
+    "category": "flpProvisions",
+    "question": "Which exchange can supply consideration when forming an insurance contract under ordinary Florida contract principles?",
+    "options": [
+      "Premium promise for coverage promise",
+      "Claim notice for an appraisal demand",
+      "Inspection report for a loss inventory",
+      "Proof of loss for a police report"
+    ],
+    "explanation": "Consideration is the agreed exchange of value, which can include promises. Premium and coverage obligations supply the exchange; claim documents concern later performance.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/09/Entire-Document-SJI-CB-10-29-2025.pdf",
+      "locator": "Instruction 416.3, PDF pages 63-64",
+      "fact": "Exchange of value may consist of promises.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-039",
+    "category": "flpProvisions",
+    "question": "Which evidence determines agreement to contract terms under Florida's objective formation rule?",
+    "options": [
+      "Parties' words and conduct",
+      "One party's unspoken intention",
+      "Later preference for another policy",
+      "Assumed approval by a relative"
+    ],
+    "explanation": "Florida instruction 416.3 directs attention to what the parties said and did. A private intention that was never expressed does not determine whether they objectively agreed.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/09/Entire-Document-SJI-CB-10-29-2025.pdf",
+      "locator": "Instruction 416.3, PDF page 63",
+      "fact": "Agreement judged objectively from words and conduct.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-040",
+    "category": "flpProvisions",
+    "question": "Which characteristic allows a person to contract for insurance under Florida Statutes 627.406?",
+    "options": [
+      "Competent legal capacity",
+      "Ownership of a Florida home",
+      "Employment by the insurer",
+      "Previous insurance claim experience"
+    ],
+    "explanation": "Section 627.406 recognizes the power of a person with competent legal capacity to contract for insurance. Home ownership or claim experience is not the general legal-capacity test.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.406",
+      "locator": "Subsection (1)",
+      "fact": "Competent legal capacity permits insurance contracting.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-041",
+    "category": "flpProvisions",
+    "question": "What problem can prevent contract formation when the proposed duties cannot be understood from the agreed terms?",
+    "options": [
+      "Indefinite essential terms",
+      "Absence of a prior claim",
+      "Failure to appoint an adjuster",
+      "Lack of an appraisal award"
+    ],
+    "explanation": "Florida instruction 416.3 requires essential terms clear enough to identify each party's obligations. Claim handling arrangements do not cure uncertainty over the agreement itself.",
+    "source": {
+      "url": "https://www-media.floridabar.org/uploads/2026/09/Entire-Document-SJI-CB-10-29-2025.pdf",
+      "locator": "Instruction 416.3, PDF page 63",
+      "fact": "Essential terms must be sufficiently clear.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-042",
+    "category": "flpProvisions",
+    "question": "Which information helps a homeowners underwriter assess an applicant's previous insured losses?",
+    "options": [
+      "Prior claims history",
+      "Mortgage amortization schedule",
+      "County voter registration record",
+      "Current flood elevation certificate"
+    ],
+    "explanation": "DFS identifies the applicant's loss history as an underwriting factor. A flood elevation certificate may address present property exposure but does not report the applicant's prior claims.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Underwriting",
+      "fact": "Credit and loss history considered during underwriting.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-043",
+    "category": "flpProvisions",
+    "question": "Which inspection finding directly helps a homeowners underwriter assess the building's current condition?",
+    "options": [
+      "Deteriorated electrical wiring",
+      "Applicant's previous claim count",
+      "Insurer's current surplus balance",
+      "Producer's commission agreement"
+    ],
+    "explanation": "DFS lists electrical wiring and other building systems among underwriting considerations. Claims history is relevant separately but is not a physical-condition finding from inspecting the home.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Inspections and Underwriting",
+      "fact": "Home systems/condition assessed in underwriting.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-044",
+    "category": "flpProvisions",
+    "question": "An innocent Florida application error is immaterial and changes no underwriting decision. Does that error alone bar recovery?",
+    "options": [
+      "No, statutory grounds are absent",
+      "Yes, every answer is a warranty",
+      "Yes, if discovered after a claim",
+      "No, but all limits are halved"
+    ],
+    "explanation": "Section 627.409 does not let every innocent immaterial error defeat recovery. Fraud, materiality or the specified effect on a good-faith underwriting decision must support the denial.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.409",
+      "locator": "Subsection (1)",
+      "fact": "Immaterial nonfraudulent error with no specified underwriting effect not enough.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-045",
+    "category": "flpProvisions",
+    "question": "In an FCRA adverse-action notice, what must the insurer explain about the reporting agency?",
+    "options": [
+      "It did not make the insurance decision",
+      "It must reverse the insurer's decision",
+      "It guarantees the quoted premium",
+      "It approves policy exclusions"
+    ],
+    "explanation": "The FCRA requires disclosure that the reporting agency did not decide the adverse action and cannot give its specific reasons. The insurer made the underwriting decision using the report.",
+    "source": {
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s1681m/",
+      "locator": "1681m(a)(3)(B)",
+      "fact": "Notice explains CRA did not make adverse decision.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-046",
+    "category": "flpProvisions",
+    "question": "Before non-exempt sharing with an unaffiliated marketer, what opportunity does GLBA generally give the consumer?",
+    "options": [
+      "Opt out of the disclosure",
+      "Select a replacement insurer",
+      "Appoint the insurer's auditor",
+      "Negotiate a lower deductible"
+    ],
+    "explanation": "GLBA generally requires notice and an opportunity to opt out before non-exempt disclosure of nonpublic personal information to a nonaffiliated third party. Servicing and other statutory exceptions require separate analysis.",
+    "source": {
+      "url": "https://uscode.house.gov/us/usc/t15/chapter94-subchapterI.html",
+      "locator": "15 USC 6802(a)-(b)",
+      "fact": "Non-exempt nonaffiliate sharing requires notice and opt-out opportunity.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-047",
+    "category": "flpProvisions",
+    "question": "Which disclosure may fall within GLBA's transaction-servicing exception to the general opt-out rule?",
+    "options": [
+      "Data needed to administer a requested policy",
+      "Customer list sold for unrelated advertising",
+      "Account access code sold to telemarketers",
+      "Medical history offered to retail advertisers"
+    ],
+    "explanation": "Section 6802(e) permits disclosures necessary to administer or service a transaction requested or authorized by the consumer. That exception is distinct from selling information for unrelated marketing.",
+    "source": {
+      "url": "https://uscode.house.gov/us/usc/t15/chapter94-subchapterI.html",
+      "locator": "15 USC 6802(e)(1)",
+      "fact": "Necessary authorized transaction servicing exception.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-048",
+    "category": "flpProvisions",
+    "question": "How may a named insured request midterm cancellation under the unendorsed Personal Auto Policy?",
+    "options": [
+      "Advance written notice to the insurer",
+      "Unreturned voicemail to a repair shop",
+      "Notice only to the vehicle lienholder",
+      "Silence after receiving a claim form"
+    ],
+    "explanation": "The PAP permits cancellation by returning the policy or giving advance written notice of the intended cancellation date. Merely communicating with a lender or repairer does not satisfy that clause.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "Page 13, Termination A.1",
+      "fact": "Named insured may return policy or give advance written cancellation notice.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

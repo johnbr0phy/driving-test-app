@@ -34,5 +34,329 @@
       "fact": "HO-3 structure coverage applies to all perils except those excluded.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "FLPER-PRO-003",
+    "category": "flpProperty",
+    "question": "Which cause of loss is ordinarily named in an HO-2 broad form homeowners policy?",
+    "options": [
+      "Weight of ice and snow",
+      "Long-term foundation settling",
+      "Overflow of a nearby river",
+      "Gradual decay of roof timbers"
+    ],
+    "explanation": "The HO-2 broad form names weight of ice and snow among its covered perils. Flooding and gradual deterioration are different exposures.",
+    "source": {
+      "url": "https://www.floir.gov/property-casualty/homeowners-insurance",
+      "locator": "HO-2 Broad Form",
+      "fact": "HO-2 named perils include weight of ice, snow or sleet.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-004",
+    "category": "flpProperty",
+    "question": "A tenant buys an HO-4 policy. Which property generally remains outside its building protection?",
+    "options": [
+      "Landlord-owned apartment building",
+      "Tenant-installed kitchen cabinets",
+      "Furniture owned by the tenant",
+      "Clothing kept in the apartment"
+    ],
+    "explanation": "HO-4 principally protects the tenant's belongings and liability, with protection for certain tenant improvements. It does not insure the landlord's apartment building.",
+    "source": {
+      "url": "https://www.floir.gov/property-casualty/homeowners-insurance",
+      "locator": "Renters (HO-4)",
+      "fact": "HO-4 does not insure structures apart from specified renter-installed fixtures.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-005",
+    "category": "flpProperty",
+    "question": "Compared with HO-3, what additional peril protection does an HO-5 generally give personal belongings?",
+    "options": [
+      "Losses unless a cause is excluded",
+      "Only losses involving forced entry",
+      "Only losses inside the dwelling",
+      "Losses without any policy exclusions"
+    ],
+    "explanation": "HO-5 generally extends open-peril protection to personal property. HO-3 ordinarily uses named perils for those belongings.",
+    "source": {
+      "url": "https://www.floir.gov/property-casualty/homeowners-insurance",
+      "locator": "HO-5 Comprehensive Form",
+      "fact": "HO-5 covers personal belongings on an open-peril basis.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-006",
+    "category": "flpProperty",
+    "question": "An HO-8 covers an older house. What materials may its usual loss settlement permit?",
+    "options": [
+      "Common construction substitutes",
+      "Exact antique materials only",
+      "Materials chosen without cost limits",
+      "Original materials at auction prices"
+    ],
+    "explanation": "HO-8 commonly uses construction substitutes for costly older materials. It does not promise exact historical reproduction regardless of cost.",
+    "source": {
+      "url": "https://www.floir.gov/property-casualty/homeowners-insurance",
+      "locator": "HO-8 Older Home Form",
+      "fact": "HO-8 commonly uses equivalent construction materials rather than exact costly replacements.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-007",
+    "category": "flpProperty",
+    "question": "Which cause belongs to the basic DP-1 perils before extended coverage is added?",
+    "options": [
+      "Internal explosion",
+      "Accidental plumbing overflow",
+      "Weight of accumulated snow",
+      "Burglary damage to doors"
+    ],
+    "explanation": "The basic DP-1 perils are fire, lightning and internal explosion. The broader dwelling forms add other named causes.",
+    "source": {
+      "url": "https://www.ncdoi.gov/consumers/homeowners-insurance/dwelling-policies",
+      "locator": "DP-1: Basic Form",
+      "fact": "Base DP-1 names fire, lightning and internal explosion.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-008",
+    "category": "flpProperty",
+    "question": "Which loss does the DP-2 broad form name beyond the basic DP-1 perils?",
+    "options": [
+      "Damage during a burglary",
+      "Damage from routine aging",
+      "Damage from soil settlement",
+      "Damage from recurring seepage"
+    ],
+    "explanation": "DP-2 includes burglary damage among its additional named perils. This does not mean it automatically insures every item stolen.",
+    "source": {
+      "url": "https://www.ncdoi.gov/consumers/homeowners-insurance/dwelling-policies",
+      "locator": "DP-2: Broad Form",
+      "fact": "DP-2 names burglary damage among additional perils.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-009",
+    "category": "flpProperty",
+    "question": "Under an ordinary DP-3, how are covered causes determined for the insured personal property?",
+    "options": [
+      "By the listed perils",
+      "By the building's market value",
+      "By any accidental cause",
+      "By the owner's liability"
+    ],
+    "explanation": "DP-3 gives the dwelling and other structures open-peril protection, while personal property remains covered on a named-peril basis.",
+    "source": {
+      "url": "https://www.ncdoi.gov/consumers/homeowners-insurance/dwelling-policies",
+      "locator": "DP-3: Special Form",
+      "fact": "DP-3 contents retain named-peril coverage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-010",
+    "category": "flpProperty",
+    "question": "An owner insures a rental house under a dwelling form. What protection commonly needs separate arranging?",
+    "options": [
+      "Personal liability protection",
+      "Protection for the dwelling",
+      "Coverage for other structures",
+      "Coverage for household contents"
+    ],
+    "explanation": "Dwelling forms typically do not include liability protection. They can provide building, other-structures and contents coverage according to the selected form and declarations.",
+    "source": {
+      "url": "https://www.ncdoi.gov/consumers/homeowners-insurance/dwelling-policies",
+      "locator": "Dwelling Fire Insurance Basics; DP-1",
+      "fact": "Dwelling policies typically omit liability but can include property coverages.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-011",
+    "category": "flpProperty",
+    "question": "A valuable collection exceeds homeowners sublimits. Which addition best addresses that particular coverage gap?",
+    "options": [
+      "Scheduled personal property",
+      "Increased dwelling ordinance cover",
+      "Additional living expense cover",
+      "Higher personal liability limits"
+    ],
+    "explanation": "Scheduling specified valuables, or using a personal articles floater, can address ordinary homeowners sublimits. Increasing liability or dwelling coverage does not increase the collection's property limit.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/publication-hoi-pp-consumer-homeowners.pdf",
+      "locator": "PDF p11, printed p5, Optional Coverages",
+      "fact": "Personal articles floaters or scheduled property endorsements cover specified high-value possessions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-012",
+    "category": "flpProperty",
+    "question": "Which item can NFIP contents coverage protect in a basement when installed and operating?",
+    "options": [
+      "Clothes washing machine",
+      "Upholstered sectional sofa",
+      "Bookcase with stored novels",
+      "Carpet over finished flooring"
+    ],
+    "explanation": "The Standard Flood Insurance Policy limits basement contents protection to specified equipment, including clothes washers and dryers. Ordinary furnishings do not receive the same protection.",
+    "source": {
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/appendix-Appendix%20A(1)%20to%20Part%2061",
+      "locator": "Dwelling Form III.B.5",
+      "fact": "Basement contents include functioning clothes washers and dryers, with installation and power conditions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-013",
+    "category": "flpProperty",
+    "question": "An NFIP-insured house becomes uninhabitable after flooding. Which expense does the dwelling policy exclude?",
+    "options": [
+      "Temporary accommodation costs",
+      "Repair of covered building damage",
+      "Removal of covered flood debris",
+      "Repair of covered personal property"
+    ],
+    "explanation": "The NFIP Dwelling Form excludes loss of use and additional living expenses. Coverage for direct physical flood damage does not itself pay hotel costs.",
+    "source": {
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/appendix-Appendix%20A(1)%20to%20Part%2061",
+      "locator": "Dwelling Form V.A.2-3",
+      "fact": "Loss of use and additional living expenses are excluded.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-014",
+    "category": "flpProperty",
+    "question": "Which movement fits the NFIP meaning of mudflow rather than an excluded earth movement?",
+    "options": [
+      "Water carrying liquid mud",
+      "A slope collapsing as one mass",
+      "Rock falling from a steep cliff",
+      "Soil settling beneath a foundation"
+    ],
+    "explanation": "NFIP mudflow involves liquid mud flowing over normally dry land as water carries earth. Landslides and saturated soil masses moving down slopes are distinguished from mudflow.",
+    "source": {
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/appendix-Appendix%20A(1)%20to%20Part%2061",
+      "locator": "Dwelling Form II.C.20",
+      "fact": "Mudflow differs from landslide, slope failure and moving saturated soil masses.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-015",
+    "category": "flpProperty",
+    "question": "Under the NFIP Dwelling Form, which item belongs to building coverage rather than contents?",
+    "options": [
+      "Central heating furnace",
+      "Portable clothes dryer",
+      "Freestanding barbecue grill",
+      "Window air-conditioning unit"
+    ],
+    "explanation": "Furnaces are listed under NFIP building coverage. Clothes dryers, grills and window air conditioners are listed as personal property.",
+    "source": {
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/appendix-Appendix%20A(1)%20to%20Part%2061",
+      "locator": "Dwelling Form III.A.7.j and III.B.4",
+      "fact": "Furnaces are building property; listed portable appliances are contents.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-016",
+    "category": "flpProperty",
+    "question": "A homeowner wants protection against direct shaking damage. Which purchase ordinarily fills the homeowners exclusion?",
+    "options": [
+      "Earthquake insurance",
+      "Water-backup endorsement",
+      "Flood insurance alone",
+      "Personal umbrella coverage"
+    ],
+    "explanation": "Ordinary homeowners insurance generally excludes earthquake damage. An earthquake policy or endorsement addresses that exposure, subject to its terms.",
+    "source": {
+      "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/eq-ins.cfm",
+      "locator": "Before You Buy Earthquake Insurance",
+      "fact": "Homeowners coverage generally excludes earthquake damage; separate coverage may be purchased.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-017",
+    "category": "flpProperty",
+    "question": "Which dwelling is the HO-7 form specifically designed to insure as a residence?",
+    "options": [
+      "Manufactured mobile home",
+      "Apartment occupied by a tenant",
+      "Individually owned condominium",
+      "Historic masonry townhouse"
+    ],
+    "explanation": "HO-7 is designed for manufactured or mobile homes. The structure and occupancy determine the appropriate form, rather than treating every residence as a conventional site-built house.",
+    "source": {
+      "url": "https://www.floir.gov/property-casualty/homeowners-insurance",
+      "locator": "HO-7 Mobile Home Form",
+      "fact": "HO-7 supplies specialized coverage for manufactured and mobile homes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-018",
+    "category": "flpProperty",
+    "question": "A boat owner carries only liability insurance. Which loss calls for separate physical damage protection?",
+    "options": [
+      "Storm damage to the owner's hull",
+      "Liability for striking another boat",
+      "Liability for injuring a swimmer",
+      "Liability for damaging a dock"
+    ],
+    "explanation": "Boat liability protects against covered legal responsibility to others. Damage to the insured boat itself is a physical damage exposure.",
+    "source": {
+      "url": "https://myfloridacfo.com/division/consumers/storm/general-disaster-faqs",
+      "locator": "Boat sinking and marina damage FAQs",
+      "fact": "Boat liability insurance does not replace the insured boat after its own physical loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-019",
+    "category": "flpProperty",
+    "question": "A coastal homeowners policy excludes windstorm. Which additional purchase directly addresses roof damage from wind?",
+    "options": [
+      "Separate windstorm protection",
+      "Scheduled jewelry coverage",
+      "Increased flood building limits",
+      "Personal excess liability"
+    ],
+    "explanation": "When windstorm is excluded from homeowners coverage, separate wind protection may be needed. Flood insurance addresses a different cause of loss.",
+    "source": {
+      "url": "https://content.naic.org/sites/default/files/publication-hoi-pp-consumer-homeowners.pdf",
+      "locator": "PDF p11, printed p5, Optional Coverages",
+      "fact": "Coastal homeowners may need separate wind coverage when excluded.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRO-020",
+    "category": "flpProperty",
+    "question": "After a covered fire, what does homeowners additional living expense coverage generally reimburse?",
+    "options": [
+      "Extra costs above normal living",
+      "Normal mortgage payments alone",
+      "Every household expense incurred",
+      "Purchase price of a replacement home"
+    ],
+    "explanation": "Additional living expense coverage addresses reasonable increases in living costs while covered damage displaces the household. Ordinary expenses that continue unchanged are not additional costs.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Coverage: Loss of Use / Additional Living Expenses",
+      "fact": "ALE reimburses reasonable additional living costs following covered displacement.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

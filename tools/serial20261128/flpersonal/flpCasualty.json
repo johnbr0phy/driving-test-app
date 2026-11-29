@@ -34,5 +34,473 @@
       "fact": "UM covers accidental bodily injury, including death, caused by uninsured or underinsured at-fault motorists.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "FLPER-CAS-003",
+    "category": "flpCasualty",
+    "question": "Which auto coverage addresses damages owed for another person's injuries caused by the insured driver?",
+    "options": [
+      "Bodily injury liability",
+      "Medical payments coverage",
+      "Property damage liability",
+      "Collision damage protection"
+    ],
+    "explanation": "Bodily injury liability responds to covered legal responsibility for injuries to others. Medical payments coverage serves a different purpose and does not depend on that liability.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Common Coverages: Bodily Injury Liability",
+      "fact": "BI liability addresses injury damages owed to other people.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-004",
+    "category": "flpCasualty",
+    "question": "A driver negligently destroys a neighbor's fence. Which auto coverage addresses the resulting damages?",
+    "options": [
+      "Property damage liability",
+      "Other-than-collision coverage",
+      "Personal injury protection",
+      "Uninsured motorist protection"
+    ],
+    "explanation": "Property damage liability addresses covered damage the insured causes to another person's property. Other-than-collision coverage concerns physical damage to the insured vehicle.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Common Coverages: Property Damage Liability",
+      "fact": "Property damage liability covers damage to others' property.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-005",
+    "category": "flpCasualty",
+    "question": "What determines auto medical payments eligibility when otherwise covered injuries arise from an accident?",
+    "options": [
+      "Coverage terms, regardless of fault",
+      "A finding against the other driver",
+      "A conviction of the insured driver",
+      "Exhaustion of collision protection"
+    ],
+    "explanation": "Medical payments coverage pays eligible medical or funeral expenses without requiring a determination of fault. Its insured-person and coverage provisions still apply.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Common Coverages: Medical Payments",
+      "fact": "Medical payments covers necessary medical and funeral expenses regardless of fault.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-006",
+    "category": "flpCasualty",
+    "question": "A deer strikes the insured car. Which physical damage coverage ordinarily handles the loss?",
+    "options": [
+      "Other than collision",
+      "Uninsured motorist coverage",
+      "Bodily injury liability",
+      "Collision with another vehicle"
+    ],
+    "explanation": "Contact with an animal is classified as other than collision, often called comprehensive. The physical impact does not make this loss a collision claim.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Common Coverages: Comprehensive and Collision",
+      "fact": "Animal contact is allocated to comprehensive, not collision.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-007",
+    "category": "flpCasualty",
+    "question": "When does optional rental reimbursement ordinarily pay for a temporary vehicle after car damage?",
+    "options": [
+      "Following a covered vehicle loss",
+      "During scheduled maintenance work",
+      "Whenever a vacation rental is booked",
+      "After the vehicle lease expires"
+    ],
+    "explanation": "Rental reimbursement generally requires a covered claim that creates the need for substitute transportation. It is not general payment for any car rental.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Common Coverages: Rental Reimbursement",
+      "fact": "Rental reimbursement requires a covered loss creating the rental need.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-008",
+    "category": "flpCasualty",
+    "question": "Which optional auto protection most directly addresses a roadside battery jump after an ordinary breakdown?",
+    "options": [
+      "Towing and labor coverage",
+      "Rental reimbursement coverage",
+      "Property damage liability",
+      "Comprehensive damage coverage"
+    ],
+    "explanation": "Towing and labor or roadside assistance coverage addresses services such as a battery jump. Physical damage coverage does not normally pay routine mechanical service.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Common Coverages: Towing and Labor",
+      "fact": "Towing and labor covers emergency roadside services.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-009",
+    "category": "flpCasualty",
+    "question": "How does a combined single liability limit apply when one accident causes injuries and property damage?",
+    "options": [
+      "One shared maximum for both",
+      "Separate maxima for each claimant",
+      "A separate maximum for each vehicle",
+      "One maximum for medical bills only"
+    ],
+    "explanation": "A combined single limit is shared by covered bodily injury and property damage from one accident. It does not provide a separate full limit for each injured person.",
+    "source": {
+      "url": "https://insurance.maryland.gov/Consumer/Documents/agencyhearings/NAIC%202021-2022%20Auto%20Insurance%20%20Database%20Report.pdf",
+      "locator": "Printed p60 / PDF p65, BI/PD Combined Single Limits Liability",
+      "fact": "A combined limit applies to BI, PD or their combination from one accident.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-010",
+    "category": "flpCasualty",
+    "question": "In split auto liability limits, what does the bodily injury per-person limit restrict?",
+    "options": [
+      "Damages from one person's injury",
+      "All property damage in the crash",
+      "All injuries during the policy year",
+      "Damage to each insured automobile"
+    ],
+    "explanation": "The base Personal Auto Policy applies the per-person limit to damages arising from one person's bodily injury. A separate per-accident bodily injury limit also applies.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p4, Part A Limit of Liability A",
+      "fact": "Per-person BI limit applies to all damages arising from one person's injury.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-011",
+    "category": "flpCasualty",
+    "question": "Who meets the base Personal Auto Policy definition of family member through household residence?",
+    "options": [
+      "A foster child living with the insured",
+      "An unrelated adult paying rent",
+      "A cousin living in another city",
+      "A neighbor borrowing the insured car"
+    ],
+    "explanation": "The base PAP includes a resident ward or foster child in its family-member definition. An unrelated adult roommate does not qualify merely by sharing the home.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p1, Definitions F",
+      "fact": "Resident wards and foster children are included as family members.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-012",
+    "category": "flpCasualty",
+    "question": "Under the base PAP, how is a private car leased in writing for one year treated?",
+    "options": [
+      "As owned by the lessee",
+      "As owned only by the leasing firm",
+      "As a temporary substitute vehicle",
+      "As an uninsured nonowned vehicle"
+    ],
+    "explanation": "For the base PAP's definitions, a qualifying private passenger auto leased in writing for at least six continuous months is treated as owned by the lessee.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p1, Definitions C",
+      "fact": "Qualifying written long-term leases are deemed ownership.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-013",
+    "category": "flpCasualty",
+    "question": "Which action meets the base Personal Auto Policy definition of occupying an insured vehicle?",
+    "options": [
+      "Stepping out of the car",
+      "Walking toward a parked car",
+      "Watching the car from a porch",
+      "Standing beside its parking space"
+    ],
+    "explanation": "The base PAP definition includes getting into, onto, out of or off a vehicle. Merely approaching or observing it is different.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p1, Definitions G",
+      "fact": "Occupying includes getting out or off.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-014",
+    "category": "flpCasualty",
+    "question": "Which reason supports temporary-substitute status under the base PAP when the insured borrows another car?",
+    "options": [
+      "Own car is being repaired",
+      "Own car has less luggage space",
+      "Own car is expensive to refuel",
+      "Own car is parked at home"
+    ],
+    "explanation": "The base PAP recognizes a borrowed temporary substitute when the covered vehicle is out of normal use for specified reasons, including repair. A preference for another car is not enough.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p1, Definitions J.4",
+      "fact": "Temporary substitute requires breakdown, repair, servicing, loss or destruction.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-015",
+    "category": "flpCasualty",
+    "question": "Which borrowed car best fits the base PAP physical damage definition of a nonowned auto?",
+    "options": [
+      "Friend's car used for one outing",
+      "Employer's car assigned for daily use",
+      "Resident spouse's separately owned car",
+      "Insured's second unlisted automobile"
+    ],
+    "explanation": "Part D includes an occasional borrowed private passenger car in the insured's custody. Ownership by the insured or a family member, or regular availability to either, prevents qualification under that provision.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p8, Part D Insuring Agreement C.1",
+      "fact": "Nonowned auto excludes vehicles owned or regularly available to insured or family.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-016",
+    "category": "flpCasualty",
+    "question": "What must an insured do to preserve automatic newly acquired auto coverage under the base PAP?",
+    "options": [
+      "Request insurance within its deadline",
+      "Wait until the next policy renewal",
+      "Rely solely on vehicle registration",
+      "Notify the seller of the old policy"
+    ],
+    "explanation": "The base PAP gives initial newly acquired auto coverage subject to a timely request to insure the vehicle. Applicable time periods differ with the coverage and existing protection.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p2, Definitions K.2",
+      "fact": "Newly acquired auto coverage requires a request within the applicable time period.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-017",
+    "category": "flpCasualty",
+    "question": "Under base PAP liability coverage, which person qualifies through use of the covered car?",
+    "options": [
+      "Friend driving it with permission",
+      "Friend watching from the sidewalk",
+      "Pedestrian injured by the car",
+      "Mechanic who owns a different car"
+    ],
+    "explanation": "Part A includes a person using the covered auto as an insured, subject to exclusions. Being an injured third party does not itself make someone an insured.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p2, Part A Insuring Agreement B.2",
+      "fact": "Any person using the covered auto is an insured, subject to exclusions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-018",
+    "category": "flpCasualty",
+    "question": "Which conduct triggers the base PAP liability exclusion concerning the insured's purpose in causing harm?",
+    "options": [
+      "Deliberately damaging another car",
+      "Carelessly missing a stop sign",
+      "Misjudging the distance to a wall",
+      "Accidentally backing into a bicycle"
+    ],
+    "explanation": "The base PAP excludes liability for injury or property damage intentionally caused by the insured. Carelessness is not the same as an intent to cause harm.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p3, Part A Exclusions A.1",
+      "fact": "Liability excludes intentionally caused bodily injury or property damage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-019",
+    "category": "flpCasualty",
+    "question": "The insured accidentally crushes their own suitcase with their car. Which base PAP liability exclusion applies?",
+    "options": [
+      "Property owned by the insured",
+      "Property used by the public",
+      "Property outside the home",
+      "Property without a purchase receipt"
+    ],
+    "explanation": "Part A excludes damage to property owned or transported by the insured. Liability insurance is not a substitute for first-party protection of the insured's own possessions.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p3, Part A Exclusions A.2",
+      "fact": "Owned or transported property damage is excluded from liability.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-020",
+    "category": "flpCasualty",
+    "question": "Which rented property is excepted from the base PAP liability exclusion for property in the insured's care?",
+    "options": [
+      "Private garage",
+      "Borrowed power equipment",
+      "Rented moving trailer",
+      "Leased office computer"
+    ],
+    "explanation": "The base PAP makes an exception for damage to a residence or private garage. The general rented, used or cared-for property exclusion otherwise remains applicable.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p3, Part A Exclusions A.3",
+      "fact": "Residence or private garage is excepted from rented/used/in-care property exclusion.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-021",
+    "category": "flpCasualty",
+    "question": "Which arrangement is excepted from the base PAP liability exclusion for public or livery use?",
+    "options": [
+      "Commuters sharing trip expenses",
+      "Passengers paying taxi fares",
+      "App customers buying rides",
+      "Tourists hiring a car and driver"
+    ],
+    "explanation": "A share-the-expense car pool is an exception to the base PAP's public or livery conveyance exclusion. Commercial passenger transport presents a different exposure.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p3, Part A Exclusions A.5",
+      "fact": "Share-the-expense carpool is excepted from livery exclusion.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-022",
+    "category": "flpCasualty",
+    "question": "Under base PAP liability, which business-use vehicle escapes the general exclusion for nonautomotive business activities?",
+    "options": [
+      "Private passenger automobile",
+      "Heavy delivery truck",
+      "Commercial passenger bus",
+      "Large construction dump truck"
+    ],
+    "explanation": "The general nonautomotive business-use exclusion has an exception for private passenger autos, pickups, vans and qualifying trailers. It is incorrect to assume every business use of a personal car is excluded.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p3, Part A Exclusions A.7",
+      "fact": "General business-use exclusion excepts private passenger autos, pickups, vans and qualifying trailers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-023",
+    "category": "flpCasualty",
+    "question": "Base PAP medical payments can protect the named insured in which situation outside a vehicle?",
+    "options": [
+      "Struck by a car while walking",
+      "Falling down stairs at home",
+      "Burned while cooking dinner",
+      "Injured while playing tennis"
+    ],
+    "explanation": "Part B includes the named insured as a pedestrian struck by a road-use motor vehicle or a trailer. It is not general accident or health insurance.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p5, Part B Insuring Agreement B.1",
+      "fact": "Named insured and family pedestrians are covered when struck by qualifying vehicles.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-024",
+    "category": "flpCasualty",
+    "question": "When does the base PAP medical payments employment exclusion apply to an otherwise eligible injury?",
+    "options": [
+      "Workers' compensation is available",
+      "The insured was commuting alone",
+      "The car belongs to an employer",
+      "The insured has a salaried job"
+    ],
+    "explanation": "Part B excludes injury occurring in employment when workers' compensation benefits are required or available. Employment status alone does not establish that exclusion.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p5, Part B Exclusions 4",
+      "fact": "Employment injury excluded if workers compensation benefits required or available.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-025",
+    "category": "flpCasualty",
+    "question": "What exception can restore base PAP physical damage protection for an otherwise excluded mechanical breakdown?",
+    "options": [
+      "Damage resulting from total theft",
+      "Damage discovered during servicing",
+      "Damage after the warranty expires",
+      "Damage following missed maintenance"
+    ],
+    "explanation": "Part D's wear, freezing, breakdown and tire-damage exclusion does not apply when the damage results from total theft of the covered or qualifying nonowned auto.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 pp9-10, Part D Exclusions 2",
+      "fact": "Total-theft damage is excepted from the mechanical-breakdown exclusion.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-026",
+    "category": "flpCasualty",
+    "question": "Which physical damage coverage applies to a qualifying nonowned auto under the base PAP?",
+    "options": [
+      "Broadest coverage on listed autos",
+      "Narrowest coverage on listed autos",
+      "Only coverage selected by its owner",
+      "Collision regardless of declarations"
+    ],
+    "explanation": "Part D applies the broadest coverage applicable to any covered auto shown in the declarations to a qualifying nonowned auto. This remains subject to the policy's conditions and exclusions.",
+    "source": {
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
+      "locator": "PP 00 01 09 18 p8, Part D Insuring Agreement A",
+      "fact": "Nonowned auto receives broadest applicable physical damage coverage on listed covered autos.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-027",
+    "category": "flpCasualty",
+    "question": "Where does umbrella liability normally sit when a covered claim exhausts the applicable primary liability limit?",
+    "options": [
+      "Above the underlying liability layer",
+      "Within the primary policy deductible",
+      "Instead of the first liability layer",
+      "Alongside the insured's collision cover"
+    ],
+    "explanation": "An umbrella provides an excess liability layer above underlying coverage. Its own terms determine whether and how it responds to the claim.",
+    "source": {
+      "url": "https://www.oregon.gov/das/Risk/Pages/InsTermlgy.aspx",
+      "locator": "Umbrella Liability Policy",
+      "fact": "Umbrella supplies excess coverage above an underlying liability policy.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-028",
+    "category": "flpCasualty",
+    "question": "Beyond extra limits, what feature may distinguish umbrella liability from protection following the underlying form?",
+    "options": [
+      "Coverage for additional liability risks",
+      "Replacement of all property insurance",
+      "Payment of every excluded liability",
+      "Removal of all underlying deductibles"
+    ],
+    "explanation": "An umbrella may cover a broader range of liability risks than the underlying policy. That possibility depends on its wording and does not mean every excluded claim is covered.",
+    "source": {
+      "url": "https://www.oregon.gov/das/Risk/Pages/InsTermlgy.aspx",
+      "locator": "Umbrella Liability Policy; Following-Form Excess Liability Policy",
+      "fact": "Umbrella may be broader than underlying coverage; following-form coverage generally follows underlying provisions.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

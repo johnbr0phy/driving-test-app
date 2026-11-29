@@ -69,7 +69,7 @@ const EXAM_BLURBS: Record<string, string> = {
   nyctlc: "Practice for the New York City TLC Driver License exam with original questions on licensing, vehicle rules, passenger service, accessibility, safe driving and geography. Four shorter 50-question practice blocks.",
   fllifeonly: "Prepare for Florida's standalone 2-14 Life Agent license with original questions on life policies, annuities, provisions, underwriting, retirement and Florida law.",
   flhealth: "Prepare for Florida's standalone 2-40 Health Agent license with original questions on medical plans, disability, Medicare, policy provisions and state law.",
-  fdnyf03: "Prepare for the FDNY F-03 Certificate of Fitness with 100 original questions on assembly safety, egress, theatre precautions, temporary events and fire protection. Four 25-question practice tests.",
+  fdnyf03: "Prepare for the FDNY F-03 Certificate of Fitness with 200 original questions on assembly safety, egress, theatre precautions, temporary events and fire protection. Four extended 50-question practice tests.",
   txlifeonly: "Prepare for the Texas Life Agent license with questions on life insurance, annuities, underwriting and state law.",
   ccht: "Study for the NNCC CCHT exam with questions on vascular access, dialysis equipment, infection control and patient safety.",
   txpersonal: "Texas personal lines agent exam practice on home and auto policies, insurance contracts and Texas insurance law.",

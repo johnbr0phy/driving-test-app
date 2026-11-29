@@ -11,14 +11,14 @@ FUN|ai-glossary LLM;study3|NLP encompasses human-language generation, translatio
 FUN|study3|Supervised learning requires paired examples and outcomes
 FUN|glossary regression model|Continuous numeric prediction versus category prediction
 FUN|glossary classification model|Assigning messages to predefined categories
-FUN|glossary clustering|Human interpretation assigns business meaning to discovered clusters; not another learning-approach identification
+FUN|glossary centroid;clustering|A centroid represents a cluster center; conceptual vocabulary only
 FUN|glossary self-supervised learning|Self-supervision derives labels from unlabeled examples, reducing manual labeling
 FUN|glossary reward|Reward is numerical feedback from an action outcome, distinct from chosen action or observation
 FUN|study4|Relational rows and fixed columns are structured
 FUN|study4|Free-form recordings are unstructured
 FUN|glossary categorical data|Named classes differ from measured quantities
 FUN|glossary numerical data|Numeric-looking identifiers such as postal codes remain categorical; numeric ordering is not a quantity relationship
-FUN|glossary unlabeled example|An unlabeled example has input features but lacks its target outcome
+FUN|glossary unlabeled example;accuracy;ground truth|Unlabeled inference cases require actual outcomes before prediction accuracy can be measured
 FUN|study4|Missing required fields reduce completeness
 FUN|study4|Conflicting units undermine consistency
 FUN|study4|Unrelated task records reduce relevance
@@ -26,7 +26,7 @@ FUN|study4|Incorrect recorded values reduce accuracy
 FUN|study4|Accessible data must be usable and in suitable format
 FUN|study4|Ingestion brings source data into pipeline
 FUN|study4|Preparation cleans and transforms data
-FUN|study4|Training learns model behavior from data
+FUN|glossary loss|Training loss measures discrepancy between predictions and target labels
 FUN|study4|Deployment makes a trained model available
 FUN|study4|Model management continues after deployment
 FUN|glossary inference|Inference uses a trained model to produce outputs
@@ -52,8 +52,8 @@ FUN|study4|Platform bridges models and application tooling
 FUN|study4 landscape Model|Identify the model layer between underlying compute and user application; not training-stage identification
 FUN|study4|Infrastructure provides compute and storage
 FUN|study3|Drafting a new description is creation
-FUN|study3|Condensing a report is summarization
-FUN|study3|Finding information across records is discovery
+FUN|summarization How it works|Abstractive summarization composes new sentences rather than selecting source sentences
+FUN|search-details Personalized browse|Content discovery can personalize a feed without an explicit search query
 FUN|study3|Automating a repeated handoff is workflow automation
 FUN|glossary pre-training|Pretraining is broad initial learning before task refinement; identify stage from data breadth
 FUN|study9;glossary fine-tuning|Additional task-specific training is suitable for stable specialized behavior; distinguish from supplying current runtime facts

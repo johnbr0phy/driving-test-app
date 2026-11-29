@@ -401,3 +401,9 @@ https://docs.cloud.google.com/text-to-speech/docs/ssml
 
 Fetched 2026-11-29. Speech Synthesis Markup Language: supported break elements control pause timing. Retrieval SHA-256 3d9a1e98f0f1edba66775bce7d63c8e9c5b6df299a09f49b797b8f01a6d9a672.
 
+## summarization
+
+https://cloud.google.com/use-cases/ai-summarization
+
+Fetched 2026-11-29. Official conceptual definitions of extractive and abstractive summarization. Retrieval SHA-256 06eafa4c0d0dcd720b52e9136143cd9ddb7b931a4f7bf41454560f1d47f3e12c.
+

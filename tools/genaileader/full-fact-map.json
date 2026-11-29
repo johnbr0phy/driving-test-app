@@ -53,17 +53,17 @@
   "GAL-FUN-010": {
     "source": "glossary",
     "locator": "natural language processing; natural language understanding",
-    "itemSha256": "16ef9daefde06fa85dfa2b9998e66603b1527744d19b940d974e1a44ef4058e4"
+    "itemSha256": "0dd7b97dec6b5bde9cc24b676bcd9abd96aef5d15dd6f455540908d50b8e5948"
   },
   "GAL-FUN-011": {
     "source": "study",
     "locator": "p3 supervised learning; glossary self-supervised learning",
-    "itemSha256": "61381316f625c51e2d29009dad2bef072875c7858f01b0cd34e0b876fe61f558"
+    "itemSha256": "167d4e83d97bf246fe2abc89fd8103cb78b17fa17da8779fa53f973d502df92d"
   },
   "GAL-FUN-012": {
     "source": "glossary",
     "locator": "regression model: logistic regression probability",
-    "itemSha256": "91442085c579c990574c33598a9ffba31e04139a2cdb1a8299c594935c8798ba"
+    "itemSha256": "2c6b705c1805a967a14f71b0884c57c8663716010ccc5823db4af707cd3d88e7"
   },
   "GAL-FUN-013": {
     "source": "glossary",
@@ -72,8 +72,8 @@
   },
   "GAL-FUN-014": {
     "source": "glossary",
-    "locator": "clustering: optional human meaning after grouping",
-    "itemSha256": "37127ff696839c23cd2a616b6773cd90a7e095b006f75341634a170d71962110"
+    "locator": "centroid; clustering",
+    "itemSha256": "317ae625bfd8ffd4a607e400b8ea440db5698fc8a4bbd222341bed41de93f405"
   },
   "GAL-FUN-015": {
     "source": "glossary",
@@ -107,8 +107,8 @@
   },
   "GAL-FUN-021": {
     "source": "glossary",
-    "locator": "unlabeled example; inference",
-    "itemSha256": "a24f50825f4b41cec3280b49aa735641d3460ab9a548bcda1959f72cfacc9b05"
+    "locator": "unlabeled example; accuracy; ground truth",
+    "itemSha256": "df36088d6692bfb2271dd2b3e16858e52dc88492bb4432e4275d0d473ca3686b"
   },
   "GAL-FUN-022": {
     "source": "study",
@@ -147,8 +147,8 @@
   },
   "GAL-FUN-029": {
     "source": "glossary",
-    "locator": "parameter: weights and biases learned during training",
-    "itemSha256": "fc33577303c7e7e134b87286dbd8d64f1ce86cb17b350a112331479577c9ccd5"
+    "locator": "loss",
+    "itemSha256": "7ae871a84cf538a1a335370a26a3a653ecdf49ea023d07aeeaaec0ad9406af4d"
   },
   "GAL-FUN-030": {
     "source": "study",
@@ -157,8 +157,8 @@
   },
   "GAL-FUN-031": {
     "source": "study",
-    "locator": "p4 model management; p9 performance tracking",
-    "itemSha256": "1f4a9dd9de062bfeedbdc0d6a0954b2378b768f648a766e0b46f1c50de1eb7fa"
+    "locator": "p4 model management; p9 performance tracking and versioning",
+    "itemSha256": "82747ebf8a6477030b4d6229444bdbfc9f33896a731a17142bd4072faa0f48fe"
   },
   "GAL-FUN-032": {
     "source": "glossary",
@@ -188,7 +188,7 @@
   "GAL-FUN-037": {
     "source": "study",
     "locator": "p3 foundation models",
-    "itemSha256": "d7cdb8328dd8eb5f0010e580d232b9250434b347affba139e3fe49e4f626fa88"
+    "itemSha256": "8c8fb5638dfe7579f6717dbf9d78036d6c4934f543f6740ddf12a47082c6675b"
   },
   "GAL-FUN-038": {
     "source": "study",
@@ -198,7 +198,7 @@
   "GAL-FUN-039": {
     "source": "diffusion",
     "locator": "section2.2 diffusion models",
-    "itemSha256": "3c3e0f1886f7bd784e9bd384a88d66267459016984534619d0e3e81ab961dc49"
+    "itemSha256": "1631023d84898686ef7b84d7bb4ce810d4082025d4fd5173bba3563eddd5acd7"
   },
   "GAL-FUN-040": {
     "source": "glossary",
@@ -252,8 +252,8 @@
   },
   "GAL-FUN-050": {
     "source": "study",
-    "locator": "p6 agent components and reasoning loop",
-    "itemSha256": "1cbd19f1442292ce6413ba8122a98d84aee46fb42f92bc6f8563a1ffe1c9fe7c"
+    "locator": "p6 agent and reasoning loop",
+    "itemSha256": "38048583c70e9eaa20746cfe8d10897188bd5dfcbd38d5fee5208f1cabfe80a1"
   },
   "GAL-FUN-051": {
     "source": "study",
@@ -276,14 +276,14 @@
     "itemSha256": "139b890686ccc1dcaf17b50935c7a90424da9b1de49b50bf10a43a61b92df404"
   },
   "GAL-FUN-055": {
-    "source": "study",
-    "locator": "p3 summarize: concise version of longer content",
-    "itemSha256": "5a0e9588371fdf2296be87ebc9aaa0ee52f13bb953b8eb9322922f5dc7883096"
+    "source": "summarization",
+    "locator": "How it works: extractive and abstractive summarization",
+    "itemSha256": "b3a9856d150d2622e89dfdba3a4e71846f96a1c801aff58de83670afd020933b"
   },
   "GAL-FUN-056": {
-    "source": "study",
-    "locator": "p3 discover; p4 accurate and relevant data",
-    "itemSha256": "02f7d109f10bb2e1b6155657049883a9053a22ed76d43ea2e39a7c2089e50c4a"
+    "source": "search-details",
+    "locator": "Personalized browse",
+    "itemSha256": "c6eb089be022540291d1f5d8d1e0f651224f3a9c5e57efc56ad3b238f65c7001"
   },
   "GAL-FUN-057": {
     "source": "study",

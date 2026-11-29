@@ -22,12 +22,12 @@
   {
     "sourceId": "HUTR-PILOT-005",
     "category": "hutMechanics",
-    "question": "Tehergépkocsin tengelyenként eltérő szerkezetű abroncsokat használnak. Hová kell felszerelni a radiál abroncsokat?",
+    "question": "Háromtengelyes tehergépkocsira radiál és diagonál abroncsokat szerelnek. Melyik elrendezés felel meg a műszaki rendeletnek?",
     "options": [
-      "Hátsó tengelyre",
-      "Első tengelyre",
-      "Hajtott tengelyre",
-      "Kormányzott tengelyre"
+      "Elsőn diagonál, két hátsón radiál",
+      "Elsőn radiál, két hátsón diagonál",
+      "Elsőn és középsőn radiál, utolsón diagonál",
+      "Elsőn és utolsón radiál, középsőn diagonál"
     ],
     "correct": 0,
     "explanation": "Eltérő szerkezetű abroncsok tengelyenkénti alkalmazásakor a radiál abroncsokat a hátsó tengelyre vagy tengelyekre kell szerelni. Ezt nem az dönti el, hogy melyik tengely hajtott.",
@@ -165,9 +165,9 @@
     "question": "Hogyan tesz lehetővé nagyobb teljesítményt a turbófeltöltő azonos méretű dízelmotorban?",
     "options": [
       "Nagyobb sűrítési arányt állít be",
-      "Megemeli a gázolaj fűtőértékét",
+      "Megemeli a befecskendezési nyomást",
       "Több levegőt juttat a hengerekbe",
-      "Növeli a hengerek lökettérfogatát"
+      "Előrébb hozza a befecskendezés kezdetét"
     ],
     "correct": 2,
     "explanation": "A feltöltő több levegőt sűrít a hengerbe. A rendelkezésre álló több oxigén mellett több üzemanyag égethető el.",
@@ -184,9 +184,9 @@
     "category": "hutMechanics",
     "question": "Melyik káros következményt előzi meg a megfelelően felszerelt légszűrő a dízelmotor szívórendszerében?",
     "options": [
-      "Hűtőfolyadék felforrását",
-      "Üzemanyag visszafolyását",
-      "Kenőolaj túltöltését",
+      "Töltőlevegő túlmelegedését",
+      "Turbó túltöltési nyomását",
+      "Kipufogógáz visszaáramlását",
       "Szennyeződés beszívását"
     ],
     "correct": 3,
@@ -202,12 +202,12 @@
   {
     "sourceId": "HUTR-MEC-011",
     "category": "hutMechanics",
-    "question": "Miért szükséges megfelelő hűtőfolyadékot használni nyáron is, amikor nincs fagyveszély?",
+    "question": "Melyik feladatot látja el a hűtőfolyadék adaléka nyáron is, amikor nincs fagyveszély?",
     "options": [
-      "Korrózióvédelem miatt is",
-      "Alacsonyabb forráspont miatt",
-      "Kisebb kenőolajszint miatt",
-      "Üzemanyagszűrés miatt is"
+      "Korrózió elleni védelem",
+      "Alacsonyabb forráspont biztosítása",
+      "Lerakódott vízkő feloldása",
+      "Termosztát nyitáspontjának csökkentése"
     ],
     "correct": 0,
     "explanation": "A hűtőfolyadék adalékai a korrózió ellen is védenek, és emelik a forráspontot. Ezekre a tulajdonságokra fagymentes időben is szükség van.",
@@ -224,10 +224,10 @@
     "category": "hutMechanics",
     "question": "Mit jelent a motorolaj adatlapján feltüntetett SAE 15W-40 jelzés a kenőanyag jellemzői között?",
     "options": [
-      "Olajcsere időpontját",
+      "Olaj teljesítményszintjét",
       "Olaj viszkozitási besorolását",
-      "Olajszűrő áteresztőképességét",
-      "Motor megengedett fordulatát"
+      "Olaj bázisszámát és hamutartalmát",
+      "Olaj gyártói jóváhagyását"
     ],
     "correct": 1,
     "explanation": "A SAE 15W-40 viszkozitási osztály. Önmagában nem helyettesíti a motorhoz szükséges gyártói minőségi jóváhagyást.",
@@ -285,9 +285,9 @@
     "question": "Kiürült a MAN TG3 gázolajtartálya. Melyik művelet szükséges az üzemanyag újbóli betöltése után?",
     "options": [
       "Üzemanyagrendszer légtelenítése",
-      "Befecskendezők nyitónyomás-állítása",
-      "Tartály szellőzőszelepének lezárása",
-      "Üzemanyag-visszafolyó ág kiiktatása"
+      "Befecskendezők újbóli kódolása",
+      "Üzemanyagszűrő cseréje",
+      "Hibamemória törlése indítás előtt"
     ],
     "correct": 0,
     "explanation": "A MAN útmutatója szerint a kiürült tartály után az üzemanyagrendszert légteleníteni kell. Az adott változathoz előírt eljárást kell követni.",
@@ -342,11 +342,11 @@
   {
     "sourceId": "HUTR-MEC-018",
     "category": "hutMechanics",
-    "question": "Melyik alkatrészhez továbbítja a kiemelővilla a tengelykapcsoló működtetéséhez kapott erőt?",
+    "question": "Melyik alkatrészhez továbbítja közvetlenül a kiemelővilla a tengelykapcsoló működtetéséhez kapott erőt?",
     "options": [
-      "Lendkerék fogaskoszorújához",
-      "Sebességváltó kapcsolórúdjához",
-      "Főtengely szíjtárcsájához",
+      "Kuplungtárcsa agyához",
+      "Váltó nyelestengelyéhez",
+      "Kuplungfőhenger dugattyújához",
       "Kinyomócsapágyhoz"
     ],
     "correct": 3,
@@ -367,7 +367,7 @@
       "Csavaró lengések csillapítása",
       "Váltó áttételének módosítása",
       "Kuplung holtjátékának utánállítása",
-      "Hajtás forgásirányának megfordítása"
+      "Fogaskerekek fordulatszámának egyeztetése"
     ],
     "correct": 0,
     "explanation": "A kettős tömegű lendkerék mérsékli a motor felől az erőátvitelre jutó csavaró lengéseket. Ez a váltó és a tengelykapcsoló terhelését is csökkenti.",
@@ -402,12 +402,12 @@
   {
     "sourceId": "HUTR-MEC-021",
     "category": "hutMechanics",
-    "question": "Melyik mozgáskülönbséget szünteti meg a bekapcsolt keresztirányú differenciálzár egy hajtott hátsó tengelyen?",
+    "question": "Mely elemek között szünteti meg a fordulatkülönbséget a hátsó tengely keresztirányú differenciálzára?",
     "options": [
-      "Első és hátsó tengely lengését",
-      "Motor és váltó fordulatkülönbségét",
-      "Bal és jobb kerék fordulatkülönbségét",
-      "Alváz és tengely magasságkülönbségét"
+      "Első és hátsó hajtott tengely",
+      "Váltó be- és kimenőtengelye",
+      "Bal és jobb hajtott kerék",
+      "Két hátsó hajtott tengely"
     ],
     "correct": 2,
     "explanation": "A keresztirányú differenciálzár bekapcsolásával megszűnik a bal és jobb hajtott kerék közötti differenciálműködés. Szilárd burkolaton ezért nehezítheti a kormányzást és terhelheti a hajtást.",
@@ -624,10 +624,10 @@
     "category": "hutMechanics",
     "question": "Mi történhet a rugóerőtárolós fékkel, ha a kioldását biztosító légnyomás túlságosan lecsökken?",
     "options": [
-      "Még jobban kioldódik",
+      "Csak fékpedálra tud befékezni",
       "Önműködően befékezhet",
-      "Üzemi nyomását megemeli",
-      "Légrugózást kapcsol be"
+      "Tartalék levegővel kioldva marad",
+      "Befékezésre képtelenné válik"
     ],
     "correct": 1,
     "explanation": "A rugóerőtárolós fék oldásához megfelelő légnyomás szükséges. Ennek csökkenésekor a rugóerő fékezést válthat ki.",
@@ -764,10 +764,10 @@
     "category": "hutMechanics",
     "question": "A DOE által ismertetett dízelmotorban hogyan jut az olaj a mozgó alkatrészek felületei közé?",
     "options": [
-      "Szivattyú által nyomás alá helyezve",
-      "Olajteknőből kanócon felszívódva",
-      "Felső tartályból gravitációs adagolással",
-      "Forgó alkatrészek szórásával kizárólag"
+      "Olajszivattyú nyomásával",
+      "Forgattyúsház gáznyomásával",
+      "Dugattyúk szívóhatásával",
+      "Főtengely felcsapó olajával"
     ],
     "correct": 0,
     "explanation": "A DOE dízelmotor-leírása szerint szivattyú juttatja az olajat a mozgó alkatrészek közé. Az így létrejövő olajfilm megakadályozza a káros közvetlen fémes érintkezést.",
@@ -842,15 +842,15 @@
   {
     "sourceId": "HUTR-MEC-043",
     "category": "hutMechanics",
-    "question": "A DOE kézikönyve szerint a nagy dízelmotor kenőrendszerében mikor hűtik vissza az olajat?",
+    "question": "A DOE leírása szerinti nagy dízelmotorban hová továbbítják az olajhűtőből kilépő olajat a kenéshez?",
     "options": [
-      "A motorblokkba történő szétosztás előtt",
-      "A csapágyakból való kilépés után",
-      "Az olajteknőben való összegyűlés után",
-      "A szivattyúba történő belépés előtt"
+      "Motorblokk elosztó olajcsatornáiba",
+      "Olajteknő gyűjtőterébe",
+      "Olajszivattyú szívóvezetékébe",
+      "Nyomáshatároló visszafolyó ágába"
     ],
     "correct": 0,
-    "explanation": "A DOE kézikönyvében ismertetett közepes és nagy dízelmotorokban az olajat a motorblokkba való szétosztás előtt hűtik. Ehhez belső vagy külső olajhűtőt használnak.",
+    "explanation": "A DOE leírásában a közepes és nagy dízelmotorok olaját a motorblokkba való szétosztás előtt hűtik. A csapágyak kenése után az olaj visszafolyik az olajteknőbe; ez a körfolyamat másik szakasza.",
     "source": {
       "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf",
       "title": "DOE Fundamentals Handbook Mechanical Science, Volume 1, 1993",
@@ -1024,10 +1024,10 @@
     "category": "hutMechanics",
     "question": "Mit jelent a tehergépkocsi abroncsának oldalfalán egymás után feltüntetett két terhelési index?",
     "options": [
-      "Hideg és meleg állapot határait",
-      "Egyes és ikerszerelés határait",
-      "Első és hátsó tengely nyomását",
-      "Új és kopott futófelület méretét"
+      "Hideg és meleg abroncs terhelhetőségét",
+      "Egyes és ikerszerelés terhelhetőségét",
+      "Kormányzott és hajtott kerék terhelhetőségét",
+      "Álló és mozgó jármű terhelhetőségét"
     ],
     "correct": 1,
     "explanation": "Az abroncs oldalfalán külön terhelési index szerepelhet egyes és ikerszerelésre. Az alkalmazott szereléshez tartozó besorolást kell figyelembe venni.",
@@ -1142,15 +1142,15 @@
   {
     "sourceId": "HUTR-CHK-006",
     "category": "hutChecks",
-    "question": "Melyik műszerrel ellenőrizhető az etilén-glikol alapú hűtőfolyadék fagyálló-koncentrációja a Scania útmutató szerint?",
+    "question": "Melyik műszert írja elő a Scania útmutató az etilén-glikolos hűtőfolyadék fagyálló-koncentrációjának ellenőrzésére?",
     "options": [
-      "Kompressziómérővel",
-      "Abroncsnyomásmérővel",
-      "Refraktométerrel",
-      "Nyomatékkulccsal"
+      "Úszós sűrűségmérőt",
+      "Elektronikus pH-mérőt",
+      "Refraktométert",
+      "Vezetőképesség-mérőt"
     ],
     "correct": 2,
-    "explanation": "A Scania útmutató refraktométert ír elő a fagyálló-tartalom mérésére. A folyadék színe önmagában nem adja meg a koncentrációját.",
+    "explanation": "A Scania útmutatója refraktométeres mérést ír elő a fagyálló-tartalom ellenőrzésére. A kérdés a gyártó által megadott eljárásra vonatkozik, nem az összes lehetséges folyadékvizsgálati módszerre.",
     "source": {
       "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
       "title": "Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026",
@@ -1265,15 +1265,15 @@
     "question": "Melyik hibát jelzi a MAN TG3 akkumulátor alakú piros lámpája a műszerfali jelmagyarázat szerint?",
     "options": [
       "Generátor vagy csatlakozásának hibáját",
-      "Indítómotor fogaskerekének hibáját",
-      "Akkumulátorfűtés kapcsolójának hibáját",
-      "Világítás biztosítékának szakadását"
+      "Akkumulátor alacsony töltöttségét",
+      "Akkumulátor elhasználódott állapotát",
+      "Akkumulátor alacsony elektrolitszintjét"
     ],
     "correct": 0,
     "explanation": "A MAN TG3 jelmagyarázatában az akkumulátor alakú piros jel a generátor hibájához tartozik. A hibaüzenetek a generátor meghibásodását és a hibás villamos csatlakozást is lehetséges okként sorolják fel.",
     "source": {
-      "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
-      "title": "Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026",
+      "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
+      "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
       "locator": "p. 53 Check lamps in instrumentation (visually checked); fault message Alternator energy source failed",
       "fact": "Visually verified p53 table pairs a red battery pictogram with Alternator malfunction; Alternator energy source failed lists alternator failure or defective electrical connection.",
       "readDate": "2026-11-28"

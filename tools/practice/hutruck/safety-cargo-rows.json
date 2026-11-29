@@ -84,7 +84,7 @@
     "category": "hutSafety",
     "question": "Melyik megoldás elsőbbségét írja elő a munkavédelmi törvény az egyes dolgozók külön felszerelésével szemben?",
     "options": [
-      "Egyéni védőfelszerelés",
+      "Dolgozók rendszeres váltása",
       "Gyakoribb orvosi vizsgálat",
       "Kollektív műszaki védelem",
       "Veszélyre figyelmeztető oktatás"
@@ -402,12 +402,12 @@
   {
     "sourceId": "HUTR-SAF-021",
     "category": "hutSafety",
-    "question": "A MAN szerint mit okozhat a túl hosszan terhelt hidraulikus emelő a jármű megfelelő emelési pontján?",
+    "question": "Mi történhet a helyesen elhelyezett hidraulikus emelővel, ha a MAN szerint túl hosszú ideig terhelik?",
     "options": [
-      "Emelési magasság növekedését",
-      "Emelési pont oldalra csúszását",
-      "Jármű lesüllyedését",
-      "Jármű tengely körüli elfordulását"
+      "Dugattyúja mechanikusan reteszelődhet",
+      "Pumpakarja hirtelen visszacsaphat",
+      "Fokozatosan megsüllyedhet",
+      "Dugattyúja oldalra elhajolhat"
     ],
     "correct": 2,
     "explanation": "A MAN szerint az emelő túl hosszan tartó emelés vagy túlterhelés miatt megsüllyedhet. A megemelt járművet lehetőség szerint bakokkal is alá kell támasztani, és biztosítatlan jármű alá feküdni tilos.",
@@ -462,15 +462,15 @@
   {
     "sourceId": "HUTR-SAF-024",
     "category": "hutSafety",
-    "question": "Miért különösen veszélyes a szikraképződés az ólomakkumulátor töltése közben a Scania biztonsági útmutatója szerint?",
+    "question": "Milyen gázkeverék képződése okoz robbanásveszélyt az ólomakkumulátor töltésekor a Scania biztonsági útmutatója szerint?",
     "options": [
-      "Töltéskor oxigén helyett nitrogén képződik",
-      "Robbanékony durranógáz képződik",
-      "Töltéskor szén-dioxid fejlődik",
-      "Elpárolog a fémes ólom"
+      "Metán és levegő keveréke",
+      "Hidrogén és oxigén keveréke",
+      "Acetilén és levegő keveréke",
+      "Szén-monoxid és levegő keveréke"
     ],
     "correct": 1,
-    "explanation": "Az akkumulátorban különösen töltés közben durranógáz képződik, amely erősen robbanásveszélyes. A szikra ezt meggyújthatja.",
+    "explanation": "Az akkumulátorban különösen töltés közben hidrogén és oxigén keveréke, azaz durranógáz képződik. Ez erősen robbanásveszélyes, ezért a közelében a szikraképződés is tilos.",
     "source": {
       "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
       "title": "Scania DC13 PDE kezelési kézikönyv, 15.0, 2026",
@@ -726,16 +726,16 @@
     "options": [
       "Maximumokat és szükséges minimumokat",
       "Maximumokat, alsó határ nélkül",
-      "Minimumokat, külön felső határ nélkül",
+      "Maximumokat, minimumot csak a hajtott tengelyen",
       "Minden tengely azonos terhelését"
     ],
     "correct": 0,
-    "explanation": "A rakomány elosztásakor a maximális tengelyterheléseket és a szükséges minimális tengelyterheléseket is be kell tartani. Az azonos első és hátsó tengelyterhelés önmagában nem követelmény és nem bizonyítja a megfelelést.",
+    "explanation": "A rakomány elosztásakor a maximális és a szükséges minimális tengelyterheléseket is figyelembe kell venni. Minimum nem csak a hajtott tengelyre lehet előírva: a rendelet a kormányzott tengely szükséges terhelését is meghatározza.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E",
       "title": "6/1990. (IV. 12.) KöHÉM rendelet",
-      "locator": "82/A. § (3)",
-      "fact": "A rakomány elosztásakor az össztömeghatáron belül figyelembe kell venni a maximális és szükséges minimális tengelyterhelést.",
+      "locator": "82/A. § (3); 33. § (2)",
+      "fact": "A rakomány elosztásakor a maximális és szükséges minimális tengelyterheléseket is figyelembe kell venni; a 33. § (2) a kormányzott tengelyre is előír minimális terhelést.",
       "readDate": "2026-11-28"
     }
   },
@@ -1047,7 +1047,7 @@
       "Tetőcsomagtartót",
       "Csúszásgátló alátétet",
       "Élvédős leszorítóhevedert",
-      "Merev rakománytakaró fedelet"
+      "Tetőbe épített rögzítőszemeket"
     ],
     "correct": 0,
     "explanation": "A KRESZ szerint zárt kocsiszekrényű jármű tetején csak felszerelt tetőcsomagtartón szabad rakományt elhelyezni. A rögzítőheveder vagy a csúszásgátló alátét ezt nem helyettesíti.",
@@ -1104,10 +1104,10 @@
     "category": "hutCargo",
     "question": "Saját számlás áruszállítást végeznek 12 tonna megengedett össztömegű tehergépkocsival. Melyik okmány kötelező ehhez a forgalomban?",
     "options": [
-      "Díjas fuvarlevél",
-      "Áruátvételi elismervény",
-      "Megrendelői fuvarutasítás",
-      "Saját számlás menetlevél"
+      "Fuvarlevél",
+      "Szállítólevél",
+      "Útnyilvántartás",
+      "Menetlevél"
     ],
     "correct": 3,
     "explanation": "A saját számlás áruszállítást végző, 7,5 tonnánál nagyobb megengedett össztömegű tehergépjármű saját számlás menetlevéllel vehet részt a közúti forgalomban. A 12 tonnás jármű ebbe a körbe tartozik.",
@@ -1222,12 +1222,12 @@
   {
     "sourceId": "HUTR-CAR-030",
     "category": "hutCargo",
-    "question": "Hol tartható meg a rendszeres heti pihenő az uniós szabályok szerinti árufuvarozást végző vezető számára?",
+    "question": "Milyen elhelyezést és költségviselést ír elő az uniós rendelet a rendszeres heti pihenő szállására?",
     "options": [
-      "Fekvőhelyes fülkében, álló járműben",
-      "Megfelelő külső szálláshelyen",
-      "Őrzött parkolóban, a vezetőülésen",
-      "Álló járműben, kikapcsolt menetíróval"
+      "Fekvőhelyes fülke, munkáltatói költségre",
+      "Külső szállás, munkáltatói költségre",
+      "Külső szállás, a vezető költségére",
+      "Külső szállás, megosztott költséggel"
     ],
     "correct": 1,
     "explanation": "A rendszeres heti pihenő nem tartható a járműben. Megfelelő alvási és tisztálkodási lehetőséget nyújtó szálláshely szükséges, amelynek költségét a munkáltató fedezi.",

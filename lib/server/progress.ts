@@ -554,7 +554,15 @@ export async function setSelectedState(
     const snap = await tx.get(userRef);
     const data = (snap.data() ?? {}) as FirestoreUserDoc;
     const now = new Date().toISOString();
-    // Match useStore.setSelectedState: only DMV progress is reset. Registry
+    // Match useStore.setSelectedState: the first state choice keeps DMV
+    // progress (the landing's universal answer belongs to every state).
+    if (!data.selectedState) {
+      const first = { selectedState: stateCode, lastUpdated: now };
+      if (snap.exists) tx.update(userRef, { ...first, 'mcpProgressRevisions.catalog': ProgressFieldValue.increment(1) });
+      else tx.set(userRef, { ...first, mcpProgressRevisions: { catalog: ProgressFieldValue.increment(1) } }, { merge: true });
+      return { ok: true as const, data: { selectedState: stateCode } };
+    }
+    // Switching states resets only DMV progress. Registry
     // exams use IDs 101+ and pseudo state codes and must survive a DMV choice.
     // Keep the read and filtered replacement atomic against another answer.
     const payload = {

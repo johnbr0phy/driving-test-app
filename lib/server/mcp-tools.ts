@@ -908,7 +908,7 @@ const tools: ToolEntry[] = [
   {
     name: 'set_user_state',
     description:
-      "Sets the user's DMV state. DESTRUCTIVE: clears all test history, training progress, and mastery data. You MUST confirm with the user before calling this — explain that their progress will be reset. The `confirm: true` argument is required and forces you to obtain that confirmation first.",
+      "Sets the user's DMV state. DESTRUCTIVE when changing an existing state: clears all test history, training progress, and mastery data (a first state choice keeps progress). You MUST confirm with the user before calling this: explain that their progress will be reset if they already had a state. The `confirm: true` argument is required and forces you to obtain that confirmation first.",
     register(server, ctx) {
       server.registerTool(
         'set_user_state',

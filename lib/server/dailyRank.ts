@@ -19,7 +19,7 @@
  */
 import { createHash } from 'crypto';
 import { FieldValue, type Firestore, type Transaction } from 'firebase-admin/firestore';
-import { TIGER_ENGAGEMENT_DAYS, tigerCheck, tigerAnswers, type TigerEngagement } from '@/lib/tigerTimeEngagement';
+import { tigerCheck, tigerAnswers, type TigerEngagement } from '@/lib/tigerTimeEngagement';
 import { writeTigerDelta } from '@/lib/server/tigerTimeEngagement';
 import {
   RANK_COUNT_CAP,
@@ -215,11 +215,10 @@ export async function recordTigerCheck(db: Firestore, day: string, uid: string, 
     if (!place) return;
     const change = tigerCheck(snap.get('engagement') as TigerEngagement | undefined, place, now.getTime());
     if (!change) return;
-    const daily = db.collection(TIGER_ENGAGEMENT_DAYS).doc(day);
-    const daySnap = await tx.get(daily);
+    // Totals go to a random shard as blind increments: no read of the day's
+    // totals here, so checks never contend with answer flushes on one doc.
     tx.update(ref, { engagement: change.state });
     writeTigerDelta(tx, db, day, change.delta);
-    if (!daySnap.exists) tx.set(daily, { startedAt: now.toISOString() }, { merge: true });
   });
 }
 

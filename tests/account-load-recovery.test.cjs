@@ -11,7 +11,7 @@ let buttonBusy = false;
 let writes = 0;
 let useStore;
 const originalLoad = Module._load;
-let AccountLoadBoundary, AccountLoadRetry, ProgressSyncConflictNotice;
+let AccountLoadBoundary, AccountLoadNotice, AccountLoadRetry, ProgressSyncConflictNotice;
 try {
   Module._load = function(request, parent, ...rest) {
     if (request === 'firebase/firestore') return {
@@ -37,7 +37,7 @@ try {
     };
     return loadStoreDependencies.call(this, request, parent, ...rest);
   };
-  ({ AccountLoadBoundary } = require('../components/AccountLoadBoundary.tsx'));
+  ({ AccountLoadBoundary, AccountLoadNotice } = require('../components/AccountLoadBoundary.tsx'));
   ({ AccountLoadRetry } = require('../components/AccountLoadRetry.tsx'));
   ({ ProgressSyncConflictNotice } = require('../components/ProgressSyncConflictNotice.tsx'));
 } finally { Module._load = originalLoad; }
@@ -50,6 +50,13 @@ const snapshot = (count) => ({
 });
 const button = (element) => React.Children.toArray(element.props.children).find((child) => child.type === 'button');
 const boundary = () => AccountLoadBoundary({ children: 'practice page' });
+const buttons = (element) => React.Children.toArray(element?.props?.children).flatMap((child) =>
+  child?.type === 'button' ? [child] : child?.props ? buttons(child) : []);
+// The page always renders; a failed account load adds a notice beside it.
+const page = () => boundary().props.children[0];
+const notice = () => boundary().props.children[1];
+const tryAgain = () => buttons(AccountLoadNotice(notice().props))[0];
+const signOutButton = () => buttons(AccountLoadNotice(notice().props))[1];
 const settle = () => new Promise((resolve) => setImmediate(resolve));
 
 function setup(t, uid) {
@@ -75,7 +82,8 @@ test('a stalled initial read settles, preserves local progress and cannot author
   assert.equal(useStore.getState().firestoreLoaded, true);
   assert.equal(useStore.getState().loadedUid, null);
   assert.equal(useStore.getState().training.correctCount, 7);
-  assert.equal(boundary().type, AccountLoadRetry);
+  assert.equal(page(), 'practice page', 'The site stays usable while the account is not loaded');
+  assert.equal(notice().type, AccountLoadNotice);
   await useStore.getState().saveToFirestore();
   assert.equal(writes, 0);
 });
@@ -88,28 +96,44 @@ test('retry loads fresh progress on the same page; a late timed-out response can
   t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
   await loading;
   authState.loading = false;
-  const retryScreen = boundary();
+  const retry = tryAgain();
   read = async () => snapshot(12);
-  await button(AccountLoadRetry(retryScreen.props)).props.onClick();
+  await retry.props.onClick();
   assert.equal(buttonBusy, false);
   assert.equal(useStore.getState().training.correctCount, 12);
-  assert.equal(boundary(), 'practice page');
+  assert.equal(page(), 'practice page');
+  assert.equal(notice(), null);
   resolveOld(snapshot(2));
   await settle();
   assert.equal(useStore.getState().training.correctCount, 12);
 });
 
-test('a failed retry re-enables Try again and leaves the recovery screen visible', async (t) => {
+test('a failed retry re-enables Try again and leaves the notice visible', async (t) => {
   setup(t, 'retry-stalls');
   useStore.setState({ firestoreLoaded: true });
   authState.loading = false;
   read = () => new Promise(() => {});
-  const retry = button(AccountLoadRetry(boundary().props)).props.onClick();
-  assert.equal(button(AccountLoadRetry(boundary().props)).props.disabled, true);
+  const retry = tryAgain().props.onClick();
+  assert.equal(tryAgain().props.disabled, true);
   t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
   await retry;
-  assert.equal(button(AccountLoadRetry(boundary().props)).props.disabled, false);
-  assert.equal(boundary().type, AccountLoadRetry);
+  assert.equal(tryAgain().props.disabled, false);
+  assert.equal(notice().type, AccountLoadNotice);
+  assert.equal(page(), 'practice page');
+});
+
+test('Sign out on the load notice uses the account logout', async (t) => {
+  setup(t, 'sign-out-load');
+  useStore.setState({ firestoreLoaded: true });
+  let logouts = 0;
+  authState = { user: { uid: 'sign-out-load' }, loading: false, logout: async () => { logouts++; } };
+  await signOutButton().props.onClick();
+  assert.equal(logouts, 1);
+  assert.equal(buttonBusy, false);
+});
+
+test('pages with an inline retry still render the shared retry screen', () => {
+  assert.equal(button(AccountLoadRetry({ uid: 'inline' })).props.children, 'Try again');
 });
 
 test('normal loads and immediate failures settle without waiting for the deadline', async (t) => {
@@ -117,16 +141,18 @@ test('normal loads and immediate failures settle without waiting for the deadlin
   read = async () => snapshot(15);
   await useStore.getState().loadUserData(authState.user.uid);
   authState.loading = false;
-  assert.equal(boundary(), 'practice page');
+  assert.equal(page(), 'practice page');
+  assert.equal(notice(), null);
   t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
   assert.equal(useStore.getState().training.correctCount, 15);
 
   useStore.setState({ loadedUid: null });
   read = async () => { throw new Error('Offline'); };
   await useStore.getState().loadUserData(authState.user.uid);
-  assert.equal(boundary().type, AccountLoadRetry);
+  assert.equal(notice().type, AccountLoadNotice);
   authState = { user: null, loading: false };
-  assert.equal(boundary(), 'practice page', 'Guests do not get an account retry screen');
+  assert.equal(page(), 'practice page');
+  assert.equal(notice(), null, 'Guests do not get an account load notice');
 });
 
 test('Refresh page requests a full reload immediately and keeps the stale-save guard active', (t) => {

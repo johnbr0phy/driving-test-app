@@ -40,6 +40,8 @@ export type RankState = {
   /** The server's count at the last sync (the "N more" line is relative to it). */
   serverCorrect: number;
   syncedAt: number;
+  /** Whose status the last sync applied (null: a guest). Unset after a reset. */
+  uid?: string | null;
 };
 
 export type RankView = {
@@ -78,6 +80,15 @@ export function addAnswer(s: RankState, exam: string, questionId: string, ok: bo
     pending: [...s.pending, { e: exam, q: questionId, ok }],
     correct: s.correct + (ok ? 1 : 0),
   };
+}
+
+/**
+ * Pure: whether a sign-in must fetch the status now. Only when the local state
+ * is not this account's (a guest count, another account, a sign-out reset);
+ * a restored session on a page load keeps the STALE_MS throttle.
+ */
+export function rankSyncForced(s: RankState, uid: string): boolean {
+  return s.uid !== uid;
 }
 
 /** Pure: what the UI shows. */
@@ -197,6 +208,7 @@ function applyStatus(status: RankStatus, sent: Pending[]) {
     placeGoal: status.placeGoal ?? null,
     enterTop: status.enterTop ?? null,
     syncedAt: Date.now(),
+    uid: auth.currentUser?.uid ?? null,
   });
 }
 
@@ -284,12 +296,15 @@ export async function mergeRankOnSignIn() {
   const user = auth.currentUser;
   const browserId = getBrowserId();
   if (!user || localOnly()) return;
-  if (!browserId) return refreshRank(true);
+  // onAuthStateChanged fires on every page load for a restored session: only
+  // bypass the throttle when the local rank is not this account's yet.
+  const sync = () => refreshRank(rankSyncForced(load(), user.uid));
+  if (!browserId) return sync();
   const mark = `${KEY}-merged`;
   const tag = `${user.uid}:${today()}`;
   try {
     // The marker skips merging only. Sign-out cleared the displayed rank.
-    if (localStorage.getItem(mark) === tag) return refreshRank(true);
+    if (localStorage.getItem(mark) === tag) return sync();
   } catch {
     // Merge anyway; the server makes it safe to repeat.
   }
@@ -300,7 +315,7 @@ export async function mergeRankOnSignIn() {
       body: JSON.stringify({ browserId }),
     });
     if (auth.currentUser !== user) return;
-    if (!res.ok) return refreshRank(true);
+    if (!res.ok) return sync();
     const status = (await res.json()) as RankStatus;
     if (auth.currentUser !== user) return;
     applyStatus(status, []);

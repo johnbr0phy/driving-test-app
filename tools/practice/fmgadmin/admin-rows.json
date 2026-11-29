@@ -82,7 +82,7 @@
     "domain": "fmgAdmin",
     "skill": "defaultAdomSelection",
     "format": "single",
-    "stem": "A default device-type ADOM is visible but cannot be selected. What enables selection?",
+    "stem": "What makes an empty predefined ADOM selectable from FortiManager's login or ADOM selection dropdown?",
     "options": [
       "Assigning a policy package",
       "Adding a device of that type",
@@ -337,7 +337,7 @@
     "format": "single",
     "stem": "Delete Anyway removes an empty ADOM referenced by users and packages. What happens to those references?",
     "options": [
-      "They are deleted with the ADOM",
+      "They are removed",
       "They are reassigned to root",
       "They remain as unresolved entries",
       "They are reassigned to Global Database"
@@ -358,7 +358,7 @@
     "domain": "fmgAdmin",
     "skill": "defaultAdomDeletion",
     "format": "single",
-    "stem": "Which administrative domain cannot be deleted even after all of its devices are removed?",
+    "stem": "Which empty ADOM remains protected from deletion by a super-user administrator in FortiManager?",
     "options": [
       "Custom customer ADOM",
       "Default device-type ADOM",
@@ -406,10 +406,10 @@
     "format": "single",
     "stem": "An ADOM Scoped Admin profile grants System Settings Read-Write. Which access remains possible?",
     "options": [
-      "Only assigned-ADOM settings",
-      "Only device-level settings",
-      "Only read-only global settings",
-      "Read-write global settings"
+      "Every ADOM's policy packages",
+      "Every ADOM's administrator accounts",
+      "Assigned ADOM settings only",
+      "System-wide configuration"
     ],
     "correct": [
       3
@@ -427,7 +427,7 @@
     "domain": "fmgAdmin",
     "skill": "privacyUnmaskCredential",
     "format": "single",
-    "stem": "With FortiAnalyzer features enabled, what is needed to reveal original data hidden by privacy masking?",
+    "stem": "With FortiAnalyzer features enabled, which credential lets an administrator reveal hidden log-field values?",
     "options": [
       "Data Mask Key",
       "Administrator login password",
@@ -588,7 +588,7 @@
     "domain": "fmgAdmin",
     "skill": "backupManagementExtensions",
     "format": "single",
-    "stem": "Which additional configuration is included in a system backup when management extensions are enabled?",
+    "stem": "What does a system backup preserve from active FortiManager management extensions on the appliance?",
     "options": [
       "Only the extension license records",
       "Only the default extension's configuration",

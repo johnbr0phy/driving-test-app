@@ -96,9 +96,9 @@
     "domain": "fmgDevices",
     "skill": "modelConfigurationReplacement",
     "format": "single",
-    "stem": "What happens to a new FortiGate's configuration when its matching model configuration is deployed through ZTP?",
+    "stem": "What happens to existing settings when a newly linked FortiGate receives its initial ZTP deployment?",
     "options": [
-      "Replaced by the model configuration",
+      "Replaced by the stored configuration",
       "Merged by policy sequence number",
       "Retained as the active configuration",
       "Copied into the Global Database"
@@ -234,7 +234,7 @@
     "domain": "fmgDevices",
     "skill": "blueprintWizardOwnership",
     "format": "single",
-    "stem": "When a model uses a blueprint, where is its pre-run template selection defined?",
+    "stem": "A model inherits its onboarding settings. Where must its pre-run template selection be changed?",
     "options": [
       "Imported FortiGate revision",
       "Device dashboard override",
@@ -257,11 +257,11 @@
     "domain": "fmgDevices",
     "skill": "blueprintBulkOnboarding",
     "format": "single",
-    "stem": "Which bulk onboarding input can use a device blueprint to configure multiple model FortiGates?",
+    "stem": "Which bulk onboarding input applies blueprint settings when multiple offline FortiGates are added to FortiManager?",
     "options": [
-      "Downloaded install log",
-      "ADOM revision archive",
-      "Exported object database",
+      "Install log",
+      "ADOM revision",
+      "Object database",
       "CSV device import"
     ],
     "correct": [
@@ -280,12 +280,12 @@
     "domain": "fmgDevices",
     "skill": "nestedDeviceGroups",
     "format": "single",
-    "stem": "How can a regional device group contain several branch groups in FortiManager Device Manager?",
+    "stem": "How can administrators organize branch collections hierarchically within FortiManager's Device Manager?",
     "options": [
-      "Add the branch groups as members",
-      "Convert the region to a backup ADOM",
-      "Assign one shared cluster identifier",
-      "Copy each branch into a policy folder"
+      "Nest custom groups",
+      "Create a backup ADOM",
+      "Share a cluster identifier",
+      "Use a policy folder"
     ],
     "correct": [
       0
@@ -303,12 +303,12 @@
     "domain": "fmgDevices",
     "skill": "deletePopulatedGroup",
     "format": "single",
-    "stem": "What must happen before a populated custom device group can be deleted from FortiManager?",
+    "stem": "What is required before deleting a custom collection of FortiGates from Device Manager?",
     "options": [
-      "All devices must be offline",
-      "All devices must leave the group",
-      "All members must share a template",
-      "All member policies must be disabled"
+      "Offline members",
+      "Empty membership",
+      "Uniform template assignment",
+      "Disabled member policies"
     ],
     "correct": [
       1
@@ -351,9 +351,9 @@
     "format": "single",
     "stem": "What determines the maximum number of device groups a FortiManager installation can create?",
     "options": [
-      "Number of enabled administrator accounts",
-      "Number of configured ADOM revisions",
-      "Number of available policy packages",
+      "Administrator account count",
+      "Saved ADOM revision count",
+      "Available policy package count",
       "Supported device and VDOM capacity"
     ],
     "correct": [
@@ -375,9 +375,9 @@
     "stem": "A linked system template specifies a DNS server. Which value supplies that setting for the device?",
     "options": [
       "Template value",
-      "Latest retrieved revision value",
-      "Device Manager database value",
-      "Global Database object value"
+      "Retrieved value",
+      "Device DB value",
+      "Global value"
     ],
     "correct": [
       0
@@ -418,7 +418,7 @@
     "domain": "fmgDevices",
     "skill": "preRunOrder",
     "format": "single",
-    "stem": "During zero-touch provisioning, when are pre-run CLI templates executed relative to other provisioning templates?",
+    "stem": "During zero-touch deployment, when does FortiManager execute the CLI content designated as pre-run?",
     "options": [
       "After the final device install",
       "After system templates only",
@@ -441,7 +441,7 @@
     "domain": "fmgDevices",
     "skill": "cliTemplateGroupNesting",
     "format": "single",
-    "stem": "Which entries can be members of a CLI template group in FortiManager provisioning templates?",
+    "stem": "What can administrators combine as members when creating a reusable CLI provisioning collection?",
     "options": [
       "CLI scripts and device groups",
       "Policy packages and object groups",
@@ -467,9 +467,9 @@
     "stem": "How does Preview CLI Configuration display metadata references inside a provisioning template before installation?",
     "options": [
       "Variable names",
-      "Resolved values for every device",
-      "Empty strings for all references",
-      "Values from the global ADOM"
+      "Resolved values",
+      "Empty strings",
+      "Global values"
     ],
     "correct": [
       0
@@ -512,8 +512,8 @@
     "format": "single",
     "stem": "Which address should be specified when adding an operating FortiGate HA cluster to FortiManager?",
     "options": [
-      "Any reserved management address",
-      "Cluster heartbeat interface address",
+      "Reserved management IP",
+      "Heartbeat interface IP",
       "Primary device IP address",
       "Secondary device IP address"
     ],
@@ -533,12 +533,12 @@
     "domain": "fmgDevices",
     "skill": "clusterManagementUnit",
     "format": "single",
-    "stem": "How does FortiManager represent an operating FortiGate HA cluster for managed-device purposes?",
+    "stem": "How does FortiManager account for the members of an operating FortiGate HA cluster?",
     "options": [
       "One device for every member",
       "One device for every heartbeat",
       "Separate primary and backup ADOMs",
-      "One managed device for the cluster"
+      "One managed device for the pair"
     ],
     "correct": [
       3
@@ -556,7 +556,7 @@
     "domain": "fmgDevices",
     "skill": "haAutoLinkStart",
     "format": "single",
-    "stem": "With auto-link enabled, when does FortiManager begin linking a newly added model HA cluster?",
+    "stem": "When does automatic linking begin after FortiManager adds a newly defined model HA pair?",
     "options": [
       "After all cluster members connect",
       "After its first member connects",
@@ -651,9 +651,9 @@
     "stem": "Which FortiGate HA configuration can be modified through the HA Status widget in FortiManager?",
     "options": [
       "Model cluster configuration",
-      "Operating cluster heartbeat configuration",
-      "Operating cluster priority configuration",
-      "Operating cluster session-pickup configuration"
+      "Real cluster heartbeats",
+      "Real cluster priority",
+      "Real cluster session pickup"
     ],
     "correct": [
       0
@@ -671,12 +671,12 @@
     "domain": "fmgDevices",
     "skill": "airgapVmLicense",
     "format": "single",
-    "stem": "Why can FortiManager install a license on a managed FortiGate VM in an air-gapped environment?",
+    "stem": "How can an isolated FortiGate VM receive licensing data without direct access to external services?",
     "options": [
-      "FortiGate validates through public DNS",
-      "FortiManager supplies the license information",
-      "ADOM revisions contain vendor entitlements",
-      "The policy package bypasses license checks"
+      "Through public DNS validation",
+      "Through FortiManager delivery",
+      "Through an ADOM revision archive",
+      "Through policy-based validation bypass"
     ],
     "correct": [
       1
@@ -786,12 +786,12 @@
     "domain": "fmgDevices",
     "skill": "scriptGroupPolicyTarget",
     "format": "single",
-    "stem": "A script group targets Policy Package or ADOM Database. What is selected when running it?",
+    "stem": "A script group targets an ADOM's central configuration. What input does Run Script require?",
     "options": [
-      "Cluster member serial number",
-      "Provisioning template group",
+      "Member serial",
+      "Template group",
       "Policy package",
-      "FortiManager network interface"
+      "Network interface"
     ],
     "correct": [
       2
@@ -832,7 +832,7 @@
     "domain": "fmgDevices",
     "skill": "scriptValidationPlatform",
     "format": "single",
-    "stem": "What should be selected so script validation uses syntax appropriate to the intended FortiGate hardware?",
+    "stem": "Which editor selection makes command checking appropriate for the intended FortiGate hardware?",
     "options": [
       "Validation device platform",
       "Installation target ADOM mode",

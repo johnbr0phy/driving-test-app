@@ -6,4 +6,4 @@ The v1 exam uses `/florida-life-agent`, landing `/florida-life-agent-practice-te
 
 Build with `python3 -I tools/serial20261128/fllifeonly/build.py`. Category source files, `spec.json`, and `sources.md` live in that directory. The source ledger identifies the official outline, handbook and primary materials. The exam belongs to the US real estate, insurance, securities and notary hub, uses the existing insurance tiger and shield icon, and has a muted olive theme (69/5/40). Standard one-time US $9.99 Premium opens the locked steps and full statistics. With eight steps, Sets 3 and 4 and Tests 3 and 4 are locked; Test 1 is free. No logo or tiger artwork is changed.
 
-Bank validation, independent review, generated metadata and hosted visual checks are recorded in the build report when complete; this wiring note makes no claim that those checks have run.
+The teacher-led registration and landing FAQ identify a Florida life insurance licensing course. The complete 200-question blind/context review and 155/200 options-only result are documented in `tools/serial20261128/fllifeonly/review-report.md`; hosted route and full-check evidence is linked in the PR.

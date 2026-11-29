@@ -52,7 +52,7 @@ test('raw attempt history has no pass line or pass/fail label, including a zero 
   } finally { globalThis.React = previousReact; }
 });
 
-test('raw-score download at zero and full marks never claims pass or fail', async () => {
+test('downloadable score cards use the exam pass mark and preserve raw, training and DMV results', async () => {
   const Module = require('node:module');
   const original = Module._load;
   let GET;
@@ -60,9 +60,8 @@ test('raw-score download at zero and full marks never claims pass or fail', asyn
     Module._load = function(request, parent, main) {
       if (request === 'next/og') return { ImageResponse: class { constructor(tree) { this.tree = tree; } } };
       if (request === 'fs/promises') return { readFile: async () => Buffer.from('image') };
-      if (request === '@/lib/exams') return { getExamByStateCode: () => ({ passPct: null, id: 'raw', shortName: 'Raw Exam', examLabel: 'Raw Exam', idBase: 57800, trainingSets: [] }) };
       if (request === '@/lib/resultsCopy') return { getTigerFace: () => '/tiger.png' };
-      if (request === '@/data/states') return { states: [] };
+      if (request === '@/data/states') return { states: [{ code: 'CA', name: 'California' }] };
       if (request === '@/i18n') return { createT: () => key => key };
       return original.call(this, request, parent, main);
     };
@@ -74,13 +73,29 @@ test('raw-score download at zero and full marks never claims pass or fail', asyn
   globalThis.fetch = async () => ({ ok: true, arrayBuffer: async () => Buffer.from('image') });
   try {
     const { renderToStaticMarkup } = require('react-dom/server');
+    async function renderCard(query) {
+      const response = await GET({ nextUrl: new URL(`https://example.test/api/og/score-card?${query}`) });
+      return renderToStaticMarkup(response.tree);
+    }
     for (const score of [0, 50]) {
-      const response = await GET({ nextUrl: new URL(`https://example.test/api/og/score-card?score=${score}&total=50&state=RAW&testId=57801`) });
-      const html = renderToStaticMarkup(response.tree);
+      const html = await renderCard(`score=${score}&total=50&state=GENAILEADER&testId=57801`);
       assert.match(html, /PRACTICE COMPLETE/);
       assert.match(html, /RAW SCORE/);
       assert.match(html, new RegExp(`${score} out of 50 correct`));
       assert.doesNotMatch(html, /PASSED|FAILED|READY FOR/);
+    }
+    for (const [query, tagline, label] of [
+      ['score=37&total=50&state=KCSA&testId=57901', 'FAILED MY KCSA PRACTICE TEST', 'FAILED'],
+      ['score=38&total=50&state=KCSA&testId=57901', 'BARELY PASSED', 'PASSED'],
+      // 112/150 rounds to the displayed 75%, but a 75% mark requires 113 correct.
+      ['score=112&total=150&state=KCSA&testId=57901&lang=es', 'REPROBÉ MI EXAMEN DEL KCSA', 'REPROBADO'],
+      ['score=30&total=50&state=CIVICS&testId=601&lang=vi', 'ĐẬU SÍT SAO', 'ĐẬU'],
+      ['score=35&total=50&state=CA&testId=1', 'BARELY PASSED', 'PASSED'],
+      ['score=50&total=50&state=KCSA&setId=1', 'MASTERED MY KCSA TRAINING', 'MASTERED'],
+    ]) {
+      const html = await renderCard(query);
+      assert.ok(html.includes(`>${tagline}<`), query);
+      assert.ok(html.includes(`>${label}<`), query);
     }
   } finally { globalThis.React = previousReact; globalThis.fetch = previousFetch; }
 });

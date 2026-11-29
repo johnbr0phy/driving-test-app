@@ -1,0 +1,87 @@
+[
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B02",
+    "question": "Why can an automatic wet-pipe sprinkler discharge immediately when its heat-sensitive element operates?",
+    "key": "Water already fills the piping",
+    "distractors": [
+      "Air has been compressed",
+      "Detection opens each head",
+      "Pump keeps each head open"
+    ],
+    "explanation": "The FDNY S-12 guide describes wet-pipe systems as water-filled piping connected to a water supply. Opening a sprinkler releases that water without first clearing compressed air from the piping.",
+    "sourcePages": [
+      "S-12 PDF pp25-26"
+    ],
+    "sourceFact": "A wet-pipe system contains water, allowing immediate discharge from sprinklers opened by heat."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B08",
+    "question": "During normal dry-pipe operation, which change allows the valve to trip after a sprinkler opens?",
+    "key": "Reduced air pressure in piping",
+    "distractors": [
+      "Increased air pressure in piping",
+      "Reduced water supply pressure",
+      "Increased tank water level"
+    ],
+    "explanation": "The FDNY S-12 guide explains that an opened sprinkler releases compressed air or nitrogen. The resulting pressure reduction permits water pressure to open the dry-pipe valve.",
+    "sourcePages": [
+      "S-12 PDF p28"
+    ],
+    "sourceFact": "Release of compressed air or nitrogen permits water pressure to open the dry-pipe valve."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B18",
+    "question": "After a deluge valve opens, which sprinkler heads discharge water from the supplied system?",
+    "key": "Every open head on that system",
+    "distractors": [
+      "Heads heated to their rated point",
+      "Heads in the detector's room only",
+      "Nearest head to the control valve"
+    ],
+    "explanation": "The FDNY S-12 guide describes deluge heads as already open. Once the valve admits water, discharge occurs through all those heads rather than waiting for individual thermal elements.",
+    "sourcePages": [
+      "S-12 PDF p31"
+    ],
+    "sourceFact": "Deluge heads are open at all times; opening the water control valve supplies all heads."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B26",
+    "question": "What releases the closure in a glass-bulb sprinkler when its operating temperature is reached?",
+    "key": "Heat-induced bulb fracture",
+    "distractors": [
+      "Solder melting",
+      "Pressure-driven bulb collapse",
+      "Smoke-triggered cap withdrawal"
+    ],
+    "explanation": "The FDNY S-12 guide describes glass-bulb sprinklers as opening when heat causes the bulb to break. Melting solder is associated with the fusible-link arrangement instead.",
+    "sourcePages": [
+      "S-12 PDF p38"
+    ],
+    "sourceFact": "Some sprinklers use a glass bulb that breaks under heat; fusible-link types use solder with a fixed melting point."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B36",
+    "question": "Which characteristic of sprinkler discharge is determined by the shape of the deflector?",
+    "key": "Shape of the water spray",
+    "distractors": [
+      "Opening temperature",
+      "Water supply pressure",
+      "Thermal response sensitivity"
+    ],
+    "explanation": "The FDNY S-12 guide identifies the deflector as the component that shapes discharged water into its spray pattern. The heat-sensitive element determines when the sprinkler opens.",
+    "sourcePages": [
+      "S-12 PDF pp26,42"
+    ],
+    "sourceFact": "The shape of the deflector determines the spray pattern of water discharged from the sprinkler."
+  }
+]

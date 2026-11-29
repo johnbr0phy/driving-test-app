@@ -1,0 +1,87 @@
+[
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C12",
+    "question": "What does the lower check valve prevent at a sprinkler system fire department connection?",
+    "key": "Reverse flow toward the inlet",
+    "distractors": [
+      "Air loss from the dry valve",
+      "Excess pressure at the pump",
+      "Freezing in the inlet piping"
+    ],
+    "explanation": "The FDNY S-12 guide explains that this check valve prevents the private water supply from flowing back into the fire department connection. Drainage of trapped water is the ball drip's function.",
+    "sourcePages": [
+      "S-12 PDF p35"
+    ],
+    "sourceFact": "The lower check valve prevents backflow of the private water supply into the fire department connection."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C14",
+    "question": "What provides delivery pressure from a gravity tank to the sprinkler outlets it supplies?",
+    "key": "Water elevation",
+    "distractors": [
+      "Air pressure in the tank",
+      "Continuous pump discharge",
+      "Suction at sprinkler heads"
+    ],
+    "explanation": "The FDNY S-12 guide attributes gravity-tank delivery pressure to elevation above the discharge outlet. Fill pumps replenish the tank; they are not needed to propel its stored water through the system.",
+    "sourcePages": [
+      "S-12 PDF pp35,47"
+    ],
+    "sourceFact": "Gravity tanks distribute water by gravity; available pressure depends on tank elevation above the outlet."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C35",
+    "question": "What is the normal purpose of a jockey pump in a sprinkler installation?",
+    "key": "Restore pressure after minor leaks",
+    "distractors": [
+      "Supply full design fire flow",
+      "Refill the elevated storage tank",
+      "Raise pressure at upper-floor heads"
+    ],
+    "explanation": "The FDNY S-12 guide describes the jockey pump as maintaining system pressure after small leakage losses. A fire pump supplies demands beyond the jockey pump's capacity.",
+    "sourcePages": [
+      "S-12 PDF p50"
+    ],
+    "sourceFact": "A pressure-maintenance or jockey pump restores pressure after slight drops caused by leakage."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C45",
+    "question": "Which sprinkler installation is suitable for a vane-type waterflow switch in its supply piping?",
+    "key": "Automatic wet-pipe system",
+    "distractors": [
+      "Dry-pipe system with nitrogen",
+      "Single-interlock preaction system",
+      "Double-interlock preaction system"
+    ],
+    "explanation": "The FDNY S-12 guide excludes vane-type waterflow switches from dry-pipe and preaction systems. Pressure-type switches are commonly used for those systems.",
+    "sourcePages": [
+      "S-12 PDF p37"
+    ],
+    "sourceFact": "Vane-type switches must not monitor waterflow in dry-pipe or preaction systems; pressure-type switches commonly serve those systems."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C47",
+    "question": "What condition is an alarm retarding device intended to prevent from causing a false alarm?",
+    "key": "Brief supply-pressure surges",
+    "distractors": [
+      "Sustained flow from an open head",
+      "Prolonged flow from a broken pipe",
+      "Low temperature inside a tank"
+    ],
+    "explanation": "The FDNY S-12 guide explains that temporary pressure surges can lift an alarm-check valve clapper. A retarding device prevents these brief disturbances from producing false alarms.",
+    "sourcePages": [
+      "S-12 PDF pp37-38"
+    ],
+    "sourceFact": "An alarm retarding device prevents false alarms when temporary supply-pressure surges lift the alarm-check valve clapper."
+  }
+]

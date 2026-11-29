@@ -1,0 +1,87 @@
+[
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D01",
+    "question": "Why is the pressure-tank sight-glass valve closed after the water level has been checked?",
+    "key": "To isolate a possible glass break",
+    "distractors": [
+      "To vent surplus compressed air",
+      "To reset the tank fill controls",
+      "To relieve excess water pressure"
+    ],
+    "explanation": "The FDNY S-12 guide explains that closing this valve isolates the sight glass from the tank. A broken glass then cannot release the tank's stored water or air pressure.",
+    "sourcePages": [
+      "S-12 PDF p60"
+    ],
+    "sourceFact": "Closing the water gauge valve isolates the tank from the sight glass so a glass break does not affect water volume or air pressure."
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D05",
+    "question": "Why must a centrifugal fire pump receive water whenever it is being operated?",
+    "key": "Cooling and lubrication",
+    "distractors": [
+      "Priming without heat removal",
+      "Pressure sensing and venting",
+      "Lubrication without cooling"
+    ],
+    "explanation": "The FDNY S-12 guide states that centrifugal pumps depend on the water supply for both cooling and lubrication. Treating the water as only a priming supply misses its continuing protective role.",
+    "sourcePages": [
+      "S-12 PDF p61"
+    ],
+    "sourceFact": "A centrifugal pump relies on its water supply for cooling and lubrication and must not operate without water."
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D16",
+    "question": "An inspection finds a sprinkler with an empty glass bulb. What corrective work is required?",
+    "key": "Sprinkler replacement",
+    "distractors": [
+      "Bulb refilling onsite",
+      "Bulb-only replacement",
+      "Higher pressure setting"
+    ],
+    "explanation": "The FDNY S-12 guide requires replacement of a glass-bulb sprinkler whose bulb has emptied. Changing system pressure or servicing the bulb does not satisfy that requirement.",
+    "sourcePages": [
+      "S-12 PDF p64"
+    ],
+    "sourceFact": "Glass-bulb sprinklers must be replaced if the bulbs have emptied."
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D30",
+    "question": "Which observation at a reduced-pressure backflow assembly indicates a condition requiring attention during inspection?",
+    "key": "Continuous relief-port discharge",
+    "distractors": [
+      "Open isolation valves",
+      "No flow at the relief port",
+      "Normal water supply pressure"
+    ],
+    "explanation": "The FDNY S-12 guide calls for checking that the differential-sensing relief port is not continuously discharging. Open isolation valves are the normal operating condition described for the assembly.",
+    "sourcePages": [
+      "S-12 PDF p67"
+    ],
+    "sourceFact": "Reduced-pressure assemblies are checked for absence of continuous relief-port discharge and normally open isolation valves."
+  },
+  {
+    "category": "s12Maintenance",
+    "segment": "MNT",
+    "objectiveId": "D60",
+    "question": "Tubercules and slime discovered inside sprinkler piping should be tested for which suspected condition?",
+    "key": "Microbiologically influenced corrosion",
+    "distractors": [
+      "Air-pressure imbalance",
+      "Water-hammer fatigue",
+      "Dissolved mineral scaling"
+    ],
+    "explanation": "The FDNY S-12 guide identifies tubercules and slime as findings requiring testing for microbiologically influenced corrosion. Mineral deposits are a separate possible obstruction source.",
+    "sourcePages": [
+      "S-12 PDF p105"
+    ],
+    "sourceFact": "When tubercules and slime are found during an obstruction investigation, they are tested for MIC."
+  }
+]

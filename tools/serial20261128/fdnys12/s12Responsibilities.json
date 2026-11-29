@@ -1,0 +1,92 @@
+[
+  {
+    "category": "s12Responsibilities",
+    "segment": "ADM",
+    "objectiveId": "A04",
+    "question": "Who serves as impairment coordinator when no individual has been specifically designated for the building?",
+    "key": "Building owner",
+    "distractors": [
+      "Sprinkler installation contractor",
+      "Central station operator",
+      "Most senior maintenance worker"
+    ],
+    "explanation": "The NYC Fire Code assigns this role to the building owner when there is no specific designee. A contractor or monitoring company does not automatically inherit it.",
+    "sourcePages": [
+      "S-12 PDF p13",
+      "2022 NYC Fire Code Chapter 9 PDF p5, FC 901.7.1"
+    ],
+    "sourceFact": "In the absence of a specific designee, the owner is considered the impairment coordinator."
+  },
+  {
+    "category": "s12Responsibilities",
+    "segment": "ADM",
+    "objectiveId": "A19",
+    "question": "Occupants must be notified when a planned sprinkler outage is expected to exceed what duration?",
+    "key": "30 minutes",
+    "distractors": [
+      "15 minutes",
+      "60 minutes",
+      "90 minutes"
+    ],
+    "explanation": "The NYC Fire Code requires notification of occupants in affected areas when the estimated sprinkler outage exceeds 30 minutes. This occupant-notification threshold is separate from FDNY notification requirements.",
+    "sourcePages": [
+      "S-12 PDF p16",
+      "2022 NYC Fire Code Chapter 9 PDF p7, FC 901.7.3"
+    ],
+    "sourceFact": "Notify occupants in affected areas when the estimated sprinkler or fire alarm outage exceeds 30 minutes."
+  },
+  {
+    "category": "s12Responsibilities",
+    "segment": "ADM",
+    "objectiveId": "A21",
+    "question": "With other protection operating, which planned sprinkler outage requires FDNY notification because of its extent?",
+    "key": "Two floors for one hour",
+    "distractors": [
+      "One room for two hours",
+      "One floor for four hours",
+      "One floor for six hours"
+    ],
+    "explanation": "The NYC Fire Code requires FDNY notification when a sprinkler outage affects more than one floor. A short duration does not remove that notification requirement.",
+    "sourcePages": [
+      "S-12 PDF p14",
+      "2022 NYC Fire Code Chapter 9 PDF pp7-8, FC 901.7.5.2"
+    ],
+    "sourceFact": "FDNY must be notified when a sprinkler system is or will be out of service on more than one floor."
+  },
+  {
+    "category": "s12Responsibilities",
+    "segment": "ADM",
+    "objectiveId": "A24",
+    "question": "Which timing information belongs in the initial FDNY notification of a planned sprinkler outage?",
+    "key": "Start time and expected duration",
+    "distractors": [
+      "Last inspection and next test dates",
+      "Contract date and warranty period",
+      "Repair shift and invoice due date"
+    ],
+    "explanation": "The NYC Fire Code requires the planned start date and time and the estimated outage duration. Contract and inspection dates do not describe when protection will be unavailable.",
+    "sourcePages": [
+      "S-12 PDF p14",
+      "2022 NYC Fire Code Chapter 9 PDF p8, FC 901.7.5.3"
+    ],
+    "sourceFact": "A planned outage report includes the date and time the system will be placed out of service and its estimated duration."
+  },
+  {
+    "category": "s12Responsibilities",
+    "segment": "ADM",
+    "objectiveId": "A34",
+    "question": "For how long must fire-watch records remain on the premises after the watch concludes?",
+    "key": "At least 48 hours",
+    "distractors": [
+      "At least 24 hours",
+      "At least 72 hours",
+      "At least 96 hours"
+    ],
+    "explanation": "The NYC Fire Code requires records on the premises during the watch and for at least 48 hours afterward. The retention period does not end with the patrol assignment.",
+    "sourcePages": [
+      "S-12 PDF p14",
+      "2022 NYC Fire Code Chapter 9 PDF p6, FC 901.7.2.1"
+    ],
+    "sourceFact": "Fire-watch records remain on the premises during the watch and for a minimum of 48 hours after it concludes."
+  }
+]

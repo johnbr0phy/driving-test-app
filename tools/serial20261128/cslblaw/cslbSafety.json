@@ -272,18 +272,18 @@
   {
     "questionId": "CSLBL-SAF-016",
     "category": "cslbSafety",
-    "question": "Which numbered section of a safety data sheet contains first-aid measures under California's hazard-communication rule?",
+    "question": "Absent a prior-inquiry exception, what deadline applies after a California employer notes a required safety data sheet is missing?",
     "options": [
-      "Section 4",
-      "Section 6",
-      "Section 8",
-      "Section 11"
+      "Seven working days",
+      "Fifteen calendar days",
+      "Twenty-five working days",
+      "Thirty calendar days"
     ],
-    "explanation": "Safety data sheet Section 4 contains first-aid measures. Section 6 covers accidental release, Section 8 exposure controls and personal protection, and Section 11 toxicological information.",
+    "explanation": "California requires a written inquiry to the responsible manufacturer or importer within seven working days of noting the missing information. The rule has specified exceptions for qualifying recent inquiries.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/5194.html",
-      "locator": "5194(g)(2)(D), (F), (H), (K)",
-      "fact": "SDS Section4 first aid,6 accidental release,8 exposure controls/PPE,11 toxicology.",
+      "locator": "Title 8 section 5194(g)(12)(A), missing safety data sheet inquiry",
+      "fact": "Written inquiry is required within seven working days after noting the missing SDS information, subject to specified prior-inquiry exceptions.",
       "fetched": "2026-11-29"
     }
   },
@@ -463,7 +463,7 @@
     "source": {
       "url": "https://www.dir.ca.gov/title8/1532_1.html",
       "locator": "Title 8 section 1532.1(b), Action level definition",
-      "fact": "Lead action level2ug/m3eight-hourTWAwithoutregardtouseofrespirators.",
+      "fact": "The lead action level is 2 micrograms per cubic meter as an eight-hour TWA, without credit for respirator use.",
       "fetched": "2026-11-29"
     }
   },

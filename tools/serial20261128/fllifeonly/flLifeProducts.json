@@ -104,17 +104,17 @@
   {
     "questionId": "FLLIFE-PRO-007",
     "category": "flLifeProducts",
-    "question": "What primarily causes the investment account value in variable life insurance to rise or fall?",
+    "question": "Under variable life insurance, which mechanism determines investment results in the owner's selected separate-account funds?",
     "options": [
-      "Selected funds' performance",
-      "Insured's age",
-      "Premium frequency",
-      "Beneficiary's longevity"
+      "Returns on underlying investments",
+      "Interest declared by the insurer",
+      "Interest linked to an external index",
+      "Interest fixed at contract issue"
     ],
-    "explanation": "Variable life account value depends in part on the performance of selected investments. It can decline, including through loss of the initial investment.",
+    "explanation": "Selected separate-account investments produce the investment gains or losses in variable life insurance. Their performance affects cash value, alongside premiums and policy charges. This differs from an insurer-declared, index-crediting, or contractually fixed interest mechanism.",
     "source": {
       "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/variable-life",
-      "locator": "What is variable life insurance?; Can I lose money?",
+      "locator": "What is variable life insurance?; Can I lose money?: Investment risk",
       "accessed": "2026-11-28"
     }
   },
@@ -325,17 +325,17 @@
   {
     "questionId": "FLLIFE-PRO-020",
     "category": "flLifeProducts",
-    "question": "Does funding an annuity with one payment establish when its income payments must begin?",
+    "question": "How does single-premium funding constrain when a purchased annuity's periodic income payments can begin?",
     "options": [
-      "No, income may be deferred",
-      "Yes, at retirement",
-      "Yes, upon issue",
-      "No, only after death"
+      "Immediate or deferred commencement",
+      "Commencement at contract delivery",
+      "Commencement at retirement age",
+      "Commencement after one full year"
     ],
-    "explanation": "Single premium describes how the contract is funded. Both an immediate annuity and a deferred annuity can be purchased with one payment.",
+    "explanation": "Single premium identifies the funding arrangement, not a required income start date. An owner can purchase either an immediate annuity or a deferred annuity with one payment, so paying once does not require commencement at delivery, retirement, or after one year.",
     "source": {
-      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
-      "locator": "Printed p5 (PDF p4): Immediate; Deferred; Single Premium",
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/annuityoverview",
+      "locator": "Funding Your Annuity",
       "accessed": "2026-11-28"
     }
   },
@@ -376,14 +376,14 @@
   {
     "questionId": "FLLIFE-PRO-023",
     "category": "flLifeProducts",
-    "question": "What may happen to money allocated to variable annuity subaccounts during a severe market decline?",
+    "question": "Without additional investment guarantees, which funds in a variable annuity subaccount are exposed to market losses?",
     "options": [
-      "Loss of original principal",
-      "Full premium protection",
-      "Automatic policy loans",
-      "Guaranteed income increases"
+      "Principal and accumulated earnings",
+      "Earnings above the premiums paid",
+      "Interest credited during that year",
+      "Gains exceeding the death benefit"
     ],
-    "explanation": "Variable annuity investments can lose value, including original principal. Any optional insurance guarantee must be evaluated separately under its contract conditions.",
+    "explanation": "Variable annuity investment risk can affect the original principal as well as investment earnings. A death benefit or another insurance feature has its own terms and does not by itself remove market risk from the subaccount value during accumulation.",
     "source": {
       "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
       "locator": "Can I lose money in a variable annuity?: Investment risk",

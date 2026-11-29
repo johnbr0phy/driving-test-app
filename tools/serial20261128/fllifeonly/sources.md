@@ -36,7 +36,7 @@ Checked 2026-11-28. Each row identifies the official page and the original quest
 - https://content.naic.org/consumer/small-business.htm - FLLIFE-RET-011.
 - https://content.naic.org/sites/default/files/publication-anb-lp-consumer-annuities.pdf - FLLIFE-PRO-019, FLLIFE-PRO-024, FLLIFE-PRO-025, FLLIFE-PRO-026, FLLIFE-PRO-035, FLLIFE-PRO-036.
 - https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.421.html - FLLIFE-UND-012.
-- https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf - FLLIFE-PRO-017, FLLIFE-PRO-018, FLLIFE-PRO-020, FLLIFE-PRO-027, FLLIFE-PRO-028, FLLIFE-PRO-029, FLLIFE-PRO-030, FLLIFE-PRO-032.
+- https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf - FLLIFE-PRO-017, FLLIFE-PRO-018, FLLIFE-PRO-027, FLLIFE-PRO-028, FLLIFE-PRO-029, FLLIFE-PRO-030, FLLIFE-PRO-032.
 - https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/life-insurance-guide.pdf - FLLIFE-PRV-004, FLLIFE-PRV-007, FLLIFE-PRV-014, FLLIFE-PRV-015, FLLIFE-PRV-019, FLLIFE-PRV-020, FLLIFE-PRV-022, FLLIFE-PRV-024, FLLIFE-UND-009, FLLIFE-UND-010, FLLIFE-UND-011.
 - https://myfloridacfo.com/docs-sf/insurance-agents-and-agency-services-libraries/public-archive/licensure/exams/crophailstudymanual.pdf - FLLIFE-APP-006, FLLIFE-APP-007, FLLIFE-APP-008.
 - https://uscode.house.gov/us/usc/119-124/t26/s7702A/ - FLLIFE-RET-013.
@@ -45,7 +45,8 @@ Checked 2026-11-28. Each row identifies the official page and the original quest
 - https://www.dfs.ny.gov/consumers/life_insurance - FLLIFE-PRO-005, FLLIFE-PRO-009, FLLIFE-PRO-012, FLLIFE-PRO-013, FLLIFE-PRO-015, FLLIFE-PRO-016, FLLIFE-PRV-003, FLLIFE-PRV-005, FLLIFE-PRV-008, FLLIFE-PRV-009, FLLIFE-PRV-011, FLLIFE-PRV-012, FLLIFE-PRV-013, FLLIFE-PRV-023, FLLIFE-PRV-025, FLLIFE-PRV-026, FLLIFE-PRV-027, FLLIFE-PRV-028, FLLIFE-PRV-032, FLLIFE-PRV-033, FLLIFE-PRV-036.
 - https://www.dfs.ny.gov/consumers/life_insurance/annuity_products - FLLIFE-PRO-031.
 - https://www.dfs.ny.gov/system/files/documents/2024/07/indiv_term_life_prod_outline_20240708.pdf - FLLIFE-PRV-018.
-- https://www.fincen.gov/resources/statutes-regulations/guidance/anti-money-laundering-program-and-suspicious-activity - FLLIFE-APP-009, FLLIFE-APP-010, FLLIFE-APP-011, FLLIFE-APP-012.
+- https://www.fincen.gov/resources/statutes-regulations/guidance/anti-money-laundering-program-and-suspicious-activity - FLLIFE-APP-009, FLLIFE-APP-010, FLLIFE-APP-011.
+- https://www.fincen.gov/resources/statutes-regulations/guidance/frequently-asked-questions-anti-money-laundering-program/ - FLLIFE-APP-012.
 - https://www.flsenate.gov/Laws/Statutes/2026/626.99 - FLLIFE-LAW-033, FLLIFE-LAW-034.
 - https://www.flsenate.gov/Laws/Statutes/2026/627.404 - FLLIFE-UND-007, FLLIFE-UND-008.
 - https://www.flsenate.gov/Laws/Statutes/2026/627.406 - FLLIFE-APP-002, FLLIFE-APP-016.
@@ -107,6 +108,7 @@ Checked 2026-11-28. Each row identifies the official page and the original quest
 - https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.404.html - FLLIFE-UND-001, FLLIFE-UND-002.
 - https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.409.html - FLLIFE-APP-001.
 - https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.453.html - FLLIFE-LAW-001.
+- https://www.myfloridacfo.com/division/consumers/understanding-insurance/annuityoverview - FLLIFE-PRO-020.
 - https://www.myfloridacfo.com/division/consumers/understanding-insurance/lifeinsuranceoverview - FLLIFE-PRO-001, FLLIFE-PRO-002, FLLIFE-PRO-003, FLLIFE-PRO-004, FLLIFE-PRO-006, FLLIFE-PRO-008, FLLIFE-PRO-010, FLLIFE-PRO-011, FLLIFE-PRO-014, FLLIFE-PRV-001, FLLIFE-PRV-002, FLLIFE-PRV-021, FLLIFE-PRV-029.
 - https://www.ssa.gov/survivor/eligibility - FLLIFE-RET-012.
 

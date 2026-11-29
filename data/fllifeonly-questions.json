@@ -88,14 +88,14 @@
     "state": "ALL",
     "questionId": "FLLIFE-PRO-007",
     "category": "flLifeProducts",
-    "question": "What primarily causes the investment account value in variable life insurance to rise or fall?",
-    "optionA": "Insured's age",
-    "optionB": "Premium frequency",
-    "optionC": "Selected funds' performance",
-    "optionD": "Beneficiary's longevity",
+    "question": "Under variable life insurance, which mechanism determines investment results in the owner's selected separate-account funds?",
+    "optionA": "Interest declared by the insurer",
+    "optionB": "Interest linked to an external index",
+    "optionC": "Returns on underlying investments",
+    "optionD": "Interest fixed at contract issue",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Variable life account value depends in part on the performance of selected investments. It can decline, including through loss of the initial investment."
+    "explanation": "Selected separate-account investments produce the investment gains or losses in variable life insurance. Their performance affects cash value, alongside premiums and policy charges. This differs from an insurer-declared, index-crediting, or contractually fixed interest mechanism."
   },
   {
     "type": "FLLIFEONLY",
@@ -270,14 +270,14 @@
     "state": "ALL",
     "questionId": "FLLIFE-PRO-020",
     "category": "flLifeProducts",
-    "question": "Does funding an annuity with one payment establish when its income payments must begin?",
-    "optionA": "Yes, at retirement",
-    "optionB": "Yes, upon issue",
-    "optionC": "No, only after death",
-    "optionD": "No, income may be deferred",
+    "question": "How does single-premium funding constrain when a purchased annuity's periodic income payments can begin?",
+    "optionA": "Commencement at contract delivery",
+    "optionB": "Commencement at retirement age",
+    "optionC": "Commencement after one full year",
+    "optionD": "Immediate or deferred commencement",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Single premium describes how the contract is funded. Both an immediate annuity and a deferred annuity can be purchased with one payment."
+    "explanation": "Single premium identifies the funding arrangement, not a required income start date. An owner can purchase either an immediate annuity or a deferred annuity with one payment, so paying once does not require commencement at delivery, retirement, or after one year."
   },
   {
     "type": "FLLIFEONLY",
@@ -312,14 +312,14 @@
     "state": "ALL",
     "questionId": "FLLIFE-PRO-023",
     "category": "flLifeProducts",
-    "question": "What may happen to money allocated to variable annuity subaccounts during a severe market decline?",
-    "optionA": "Full premium protection",
-    "optionB": "Automatic policy loans",
-    "optionC": "Loss of original principal",
-    "optionD": "Guaranteed income increases",
+    "question": "Without additional investment guarantees, which funds in a variable annuity subaccount are exposed to market losses?",
+    "optionA": "Earnings above the premiums paid",
+    "optionB": "Interest credited during that year",
+    "optionC": "Principal and accumulated earnings",
+    "optionD": "Gains exceeding the death benefit",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Variable annuity investments can lose value, including original principal. Any optional insurance guarantee must be evaluated separately under its contract conditions."
+    "explanation": "Variable annuity investment risk can affect the original principal as well as investment earnings. A death benefit or another insurance feature has its own terms and does not by itself remove market risk from the subaccount value during accumulation."
   },
   {
     "type": "FLLIFEONLY",
@@ -1055,13 +1055,13 @@
     "questionId": "FLLIFE-APP-004",
     "category": "flLifeApplications",
     "question": "For Florida policy litigation, when must a true application copy have been incorporated into the life policy?",
-    "optionA": "When the applicant signs a claim",
-    "optionB": "When the insurer denies a claim",
-    "optionC": "When the agent closes the file",
+    "optionA": "When the policy was delivered",
+    "optionB": "At the first policy anniversary",
+    "optionC": "When the policy was reinstated",
     "optionD": "When the policy was issued",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Section 627.408 requires a true copy to be attached to or otherwise made part of the policy when issued. Keeping the application in an agent's file does not satisfy that condition."
+    "explanation": "Section 627.408 requires a true copy to be attached to or otherwise made part of the policy when issued. The separate right to request an application copy after renewal or reinstatement does not replace that condition."
   },
   {
     "type": "FLLIFEONLY",
@@ -1173,7 +1173,7 @@
     "optionD": "Evaluate the training's substance",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "FinCEN permits reliance on adequate training supplied by another financial institution. The insurer must evaluate its substance; a certificate of attendance alone is insufficient."
+    "explanation": "FinCEN generally calls for evaluating third-party training. For agents retained by or affiliated with another entity subject to an AML program rule, reasonable reliance on that entity's compliance program is allowed. The insurer retains compliance responsibility and should have procedures for apparent training deficiencies."
   },
   {
     "type": "FLLIFEONLY",
@@ -1824,14 +1824,14 @@
     "state": "ALL",
     "questionId": "FLLIFE-COM-015",
     "category": "flLifeCommon",
-    "question": "Which identity must a qualifying Florida branch share with its licensed agency to avoid separate licensure?",
-    "optionA": "Mailing address and insurer",
-    "optionB": "Telephone number and manager",
-    "optionC": "Name and federal tax number",
-    "optionD": "Owner surname and bank account",
+    "question": "A Florida branch meets the other licensure-exemption conditions. Which details must match its licensed agency?",
+    "optionA": "Agency name and agent in charge",
+    "optionB": "Federal tax ID and office address",
+    "optionC": "Agency name and federal tax ID",
+    "optionD": "Agent in charge and phone number",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A qualifying branch uses the licensed agency's name and federal tax identification number. It also needs a designated agent in charge and timely submission of required contact information."
+    "explanation": "A qualifying branch must transact business under the licensed agency's name and federal tax identification number. It must also have a designated agent in charge and submit its address and telephone number to the department within the statutory period; those contact details need not match the main agency."
   },
   {
     "type": "FLLIFEONLY",
@@ -1965,13 +1965,13 @@
     "questionId": "FLLIFE-COM-025",
     "category": "flLifeCommon",
     "question": "A Florida agent holds multiple insurance licenses. Which update course satisfies the license-specific course requirement?",
-    "optionA": "One matching a license held",
-    "optionB": "One covering each license held",
-    "optionC": "One chosen by the largest insurer",
-    "optionD": "One covering any professional license",
+    "optionA": "Course for any held license",
+    "optionB": "Course for every held license",
+    "optionC": "Course for longest-held license",
+    "optionD": "Course for highest-volume license",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The statute permits an update specific to at least one of the insurance licenses held. It does not require a separate update for every license."
+    "explanation": "Section 626.2815(3) requires a licensee with multiple insurance licenses to complete an update course specific to at least one license held. It does not select the longest-held or highest-volume license or require a separate update for each license."
   },
   {
     "type": "FLLIFEONLY",
@@ -2664,28 +2664,28 @@
     "state": "ALL",
     "questionId": "FLLIFE-LAW-027",
     "category": "flLifeState",
-    "question": "A Florida annuity customer requests compensation details. What amount information must the agent disclose?",
-    "optionA": "Only the exact final commission",
-    "optionB": "Only the insurer's average commission",
-    "optionC": "A reasonable estimate or range",
-    "optionD": "The agent's total annual earnings",
+    "question": "Which amount disclosure is required when a Florida annuity customer asks about the agent's cash compensation?",
+    "optionA": "Exact compensation after issue",
+    "optionB": "Maximum compensation under contract",
+    "optionC": "Reasonable compensation estimate",
+    "optionD": "Minimum guaranteed compensation",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "On request, section 627.4554 requires a reasonable estimate of cash compensation; amounts or percentages may be expressed as a range. Whether payments recur must also be disclosed."
+    "explanation": "On request, section 627.4554 requires a reasonable estimate of the agent's cash compensation, which may be stated as a range of amounts or percentages. The rule does not require an exact final calculation or substitute a contractual maximum or guaranteed minimum for that estimate."
   },
   {
     "type": "FLLIFEONLY",
     "state": "ALL",
     "questionId": "FLLIFE-LAW-028",
     "category": "flLifeState",
-    "question": "What must the written record of a Florida annuity recommendation contain?",
-    "optionA": "Recommendation and competing carrier ratings",
-    "optionB": "Recommendation and future annual review dates",
-    "optionC": "Recommendation and every rejected market product",
-    "optionD": "Recommendation and reasons supporting it",
+    "question": "What must an agent document alongside a Florida annuity recommendation in the required written record?",
+    "optionA": "Consumer's signed acceptance of it",
+    "optionB": "Insurer's written approval of it",
+    "optionC": "Price comparison with alternatives",
+    "optionD": "Reasons supporting the selection",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Section 627.4554 requires a contemporaneous written record of the recommendation and its basis. It does not turn that record into a comparison of every product available in the market."
+    "explanation": "Section 627.4554(5)(a)4.a requires a written record of the recommendation and its basis at the time of recommendation or sale. This provision requires the agent's supporting reasons; it does not specify consumer acceptance, insurer approval, or alternative-price comparison as the required accompanying record."
   },
   {
     "type": "FLLIFEONLY",
@@ -2707,13 +2707,13 @@
     "questionId": "FLLIFE-LAW-030",
     "category": "flLifeState",
     "question": "When must an insurer review each recommended Florida annuity under its required supervision procedures?",
-    "optionA": "After the first annual statement",
-    "optionB": "Before issuing the annuity",
-    "optionC": "At the first withdrawal request",
-    "optionD": "After the surrender period ends",
+    "optionA": "Before the contract is delivered",
+    "optionB": "Before the contract is issued",
+    "optionC": "Before the free-look period ends",
+    "optionD": "Before the initial income payment",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Section 627.4554 requires recommendation review before issuance. Screening can identify transactions needing additional review, but does not move the required review to an annual statement."
+    "explanation": "Section 627.4554 requires recommendation review before issuance. Delivery, expiration of the free-look period, and the first income payment are different contract milestones and do not replace the pre-issuance review requirement."
   },
   {
     "type": "FLLIFEONLY",

@@ -240,14 +240,14 @@
   {
     "questionId": "FLLIFE-COM-015",
     "category": "flLifeCommon",
-    "question": "Which identity must a qualifying Florida branch share with its licensed agency to avoid separate licensure?",
+    "question": "A Florida branch meets the other licensure-exemption conditions. Which details must match its licensed agency?",
     "options": [
-      "Name and federal tax number",
-      "Mailing address and insurer",
-      "Telephone number and manager",
-      "Owner surname and bank account"
+      "Agency name and federal tax ID",
+      "Agency name and agent in charge",
+      "Federal tax ID and office address",
+      "Agent in charge and phone number"
     ],
-    "explanation": "A qualifying branch uses the licensed agency's name and federal tax identification number. It also needs a designated agent in charge and timely submission of required contact information.",
+    "explanation": "A qualifying branch must transact business under the licensed agency's name and federal tax identification number. It must also have a designated agent in charge and submit its address and telephone number to the department within the statutory period; those contact details need not match the main agency.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.112.html",
       "locator": "626.112(7)(b)",
@@ -412,12 +412,12 @@
     "category": "flLifeCommon",
     "question": "A Florida agent holds multiple insurance licenses. Which update course satisfies the license-specific course requirement?",
     "options": [
-      "One matching a license held",
-      "One covering each license held",
-      "One chosen by the largest insurer",
-      "One covering any professional license"
+      "Course for any held license",
+      "Course for every held license",
+      "Course for longest-held license",
+      "Course for highest-volume license"
     ],
-    "explanation": "The statute permits an update specific to at least one of the insurance licenses held. It does not require a separate update for every license.",
+    "explanation": "Section 626.2815(3) requires a licensee with multiple insurance licenses to complete an update course specific to at least one license held. It does not select the longest-held or highest-volume license or require a separate update for each license.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.2815.html",
       "locator": "626.2815(3)",

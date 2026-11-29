@@ -21,8 +21,14 @@
   },
   "GAL-FUN-005": {
     "source": "overview",
-    "locator": "multiple modalities including text, images and audio; glossary multimodal model and multilingual language model",
-    "itemSha256": "d550b46ac47d1bc3e57f687007be23cbc5a9b1dd514380dec8aac1bff0f42ad5"
+    "locator": "overview multiple modalities; gemma-card Description explicitly contrasts multimodal inputs and multilingual languages",
+    "itemSha256": "d550b46ac47d1bc3e57f687007be23cbc5a9b1dd514380dec8aac1bff0f42ad5",
+    "supportingSources": [
+      {
+        "source": "gemma-card",
+        "locator": "Description: multimodal input and multilingual support are distinct"
+      }
+    ]
   },
   "GAL-FUN-006": {
     "source": "study",
@@ -40,9 +46,9 @@
     "itemSha256": "b0e612b1f72d93f1b956b872be881d4f14815eecfb3eb8784c9aa591688686ca"
   },
   "GAL-APP-003": {
-    "source": "study",
-    "locator": "p7 Document Translation; additional translation documentation needed for plain-text comparison",
-    "itemSha256": "9d7ef4822dfcd88c265f9ce68978fcc18f85bed08e39c58de98e87e2216a1ffb",
+    "source": "translate-docs",
+    "locator": "Translate a document from Cloud Storage; Models and glossaries require source language",
+    "itemSha256": "ce9f985ee767b41ac2513d152a6ad6b66063cc2e95ea38a490415ce39cc40196",
     "supportingSources": [
       {
         "source": "translate-text",
@@ -92,8 +98,8 @@
   },
   "GAL-QUA-001": {
     "source": "rag",
-    "locator": "Retrieval and Generation",
-    "itemSha256": "7645b5143e80d1df507594e16e9c3022728f02b963bad5cc1e652004ae5748ec"
+    "locator": "Data indexing: index called corpus structures knowledge base for searching",
+    "itemSha256": "8fdda4106edd91a8360deffe7d2f415df8853915ab92cb21619c359645d001b3"
   },
   "GAL-QUA-002": {
     "source": "glossary",
@@ -118,8 +124,8 @@
   },
   "GAL-BUS-003": {
     "source": "scc",
-    "locator": "Findings are records of threats or other issues that a service has found",
-    "itemSha256": "db5d1debc558047fc456a3dfce548034a41933325533429a23eaa6356f762908",
+    "locator": "Overview risk management; iam Access in Google Cloud; kms overview; armor overview",
+    "itemSha256": "ac446e46c00a18e4df07e0189483b5be32a509ce808bb49374a03f66dd42aaa3",
     "supportingSources": [
       {
         "source": "iam",

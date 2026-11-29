@@ -116,14 +116,14 @@
     "state": "ALL",
     "questionId": "GAL-APP-003",
     "category": "galApplications",
-    "question": "Which requirement distinguishes Document Translation from translating plain text?",
-    "optionA": "Retaining the page layout",
-    "optionB": "Choosing the target language",
-    "optionC": "Accepting a Unicode string",
-    "optionD": "Detecting the source language",
+    "question": "Without a glossary or specified model, how does Document Translation handle an omitted source-language code?",
+    "optionA": "Source language is detected",
+    "optionB": "Project locale supplies the language",
+    "optionC": "English becomes the source language",
+    "optionD": "Target language supplies the source",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Document Translation handles formatted documents while preserving their layout. Merely selecting languages or supplying text does not require the document-specific layout capability."
+    "explanation": "For an ordinary request without a glossary or specified model, Document Translation detects the source language. Requests specifying a glossary or model require the source language code. The project locale and target language do not supply a default."
   },
   {
     "type": "GENAILEADER",
@@ -214,14 +214,14 @@
     "state": "ALL",
     "questionId": "GAL-QUA-001",
     "category": "galQuality",
-    "question": "In RAG, what is added to the user query as context for generation?",
-    "optionA": "Evaluation rubric text",
-    "optionB": "Fine-tuning example labels",
-    "optionC": "Service monitoring log entries",
-    "optionD": "Retrieved source passages",
+    "question": "In RAG Engine, what is the purpose of a corpus?",
+    "optionA": "Storing updated model weights",
+    "optionB": "Recording response evaluation ratings",
+    "optionC": "Setting model safety thresholds",
+    "optionD": "Organizing knowledge for searching",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "RAG retrieves relevant information from its knowledge base and adds that information to the query as context for generation. Evaluation criteria assess responses afterward rather than supplying the retrieved evidence."
+    "explanation": "RAG Engine creates an index called a corpus that organizes the knowledge base for searching. Model weights, evaluation results and generation safety settings serve different purposes."
   },
   {
     "type": "GENAILEADER",
@@ -270,13 +270,13 @@
     "state": "ALL",
     "questionId": "GAL-BUS-003",
     "category": "galBusiness",
-    "question": "What does a Security Command Center finding represent in an organization's cloud environment?",
-    "optionA": "Resource billing attribution",
-    "optionB": "Granted access permission",
-    "optionC": "Encryption key version",
-    "optionD": "Detected security issue",
+    "question": "For Security Command Center and IAM respectively, which pairing matches their primary roles?",
+    "optionA": "Key rotation; network inspection",
+    "optionB": "Permission grants; risk detection",
+    "optionC": "Network filtering; key storage",
+    "optionD": "Risk findings; access control",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A finding records a threat or other issue discovered in the cloud environment. It is distinct from the configuration or inventory records for permissions, billing and cryptographic keys."
+    "explanation": "Security Command Center provides findings about cloud security risks. IAM controls access by granting permissions through roles. Cloud KMS manages encryption keys, while Cloud Armor provides application traffic protection."
   }
 ]

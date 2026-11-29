@@ -22,6 +22,7 @@ Question-specific source locators and factual propositions are in fact-map.json,
 
 
 
+
 ## Question-specific primary inventory
 
 - https://www.cslb.ca.gov/Resources/GuidesAndPublications/ContractingForSuccess.pdf (fetched 2026-11-29). CSLBL-CON-001. Locators: Extra Work and Change Orders, PDFpages11-14.
@@ -59,7 +60,7 @@ Question-specific source locators and factual propositions are in fact-map.json,
 - https://www.dir.ca.gov/title8/5144.html (fetched 2026-11-29). CSLBL-SAF-019, CSLBL-SAF-020. Locators: Title 8 section 5144(e)(1); Title 8 section 5144(f)(2)-(3).
 - https://www.dir.ca.gov/title8/1532_3.html (fetched 2026-11-29). CSLBL-SAF-022, CSLBL-SAF-023. Locators: 1532.3(f)(1); Title 8 section 1532.3(f)(2).
 - https://www.dir.ca.gov/title8/1529.html (fetched 2026-11-29). CSLBL-SAF-024. Locators: 1529(b), PACM; 1529(k)(5).
-- https://www.dir.ca.gov/title8/1532_1.html (fetched 2026-11-29). CSLBL-SAF-025, CSLBL-SAF-026. Locators: Title 8 section 1532.1(b) and (c)(1); Title 8 section 1532.1(g)(2)(D)-(E).
+- https://www.dir.ca.gov/title8/1532_1.html (fetched 2026-11-29). CSLBL-SAF-025, CSLBL-SAF-026. Locators: Title 8 section 1532.1(b) and (c)(1); Title 8 section 1532.1(b), Action level definition.
 - https://www.dir.ca.gov/title8/2405_4.html (fetched 2026-11-29). CSLBL-SAF-027. Locators: Title 8 section 2405.4(b)-(d).
 
 ## Effective dates and access limitations

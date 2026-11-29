@@ -7525,6 +7525,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "SCI's M9 exam page, SCI's study text notice and MAS Notice FAA-N26, checked November 2026",
     source: { name: "Singapore College of Insurance: M9 exam details", url: "https://www.scicollege.org.sg/Exam/ExamDetails/M9" },
   },
+  sgcomgi: {
+    answer: "SCI's Commercial General Insurance (ComGI) module has 50 multiple-choice questions in 75 minutes, a 70% passing grade and no negative marking. The English exam is closed-book and computer-screen based. Tigertest offers 200 original questions in four nonoverlapping 50-question tests and four topic sets. The nine practice categories combine the public outline's two liability chapters. Weights are editorial and named policy examples illustrate specific contracts.",
+    rows: [
+      { label: "Real exam", value: "50 multiple-choice questions; closed book" },
+      { label: "Time", value: "75 minutes" },
+      { label: "Pass mark", value: "70% (35 of 50); no negative marking" },
+      { label: "Practice", value: "200 questions; four 50-question tests and four topic sets" },
+      { label: "Coverage", value: "Ten public chapter groups; nine editorial practice categories" },
+      { label: "Scope", value: "ComGI module; BCP is a separate certification requirement" },
+    ],
+    basedOn: "SCI public CGINM outline and format, checked November 29, 2026",
+    source: { name: "Singapore College of Insurance CGI examinations", url: "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM" },
+  },
   sgpgi: {
     answer: "SCI's Personal General Insurance (PGI) module is an English, closed-book computer-screen exam with 50 multiple-choice questions in 75 minutes and a 70% passing grade. It covers personal motor, property, accident, travel, liability, critical illness, hospital cash, domestic worker and golfer insurance. Tigertest provides 200 original questions in four nonoverlapping 50-question tests and four topic sets. Topic weights are editorial and the paid SCI eBook is not reproduced.",
     rows: [

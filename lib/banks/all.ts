@@ -1,3 +1,4 @@
+import "./sgcomgi";
 // Every question bank, for scripts that need all of them at once
 // (scripts/build-training-parts.ts). Never import this from an app page:
 // it would bundle every exam's questions into that page.

@@ -32,5 +32,243 @@
       "locator": "Intro and co-pay arrangement",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "SGCG-FW-003",
+    "category": "sgcgWorkers",
+    "question": "Which treatment must required migrant-worker medical insurance cover even when the condition is unrelated to work?",
+    "options": [
+      "Inpatient care and day surgery",
+      "Outpatient visits and dental care",
+      "Medical evacuation and repatriation",
+      "Routine screening and vaccinations"
+    ],
+    "explanation": "MOM requires inpatient and day-surgery coverage, including conditions that need not arise from work.",
+    "source": {
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+      "locator": "What it should cover",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-004",
+    "category": "sgcgWorkers",
+    "question": "What must support an employer's permitted medical-bill co-payment arrangement with a non-domestic Work Permit holder?",
+    "options": [
+      "Contract provision and full worker consent",
+      "Verbal instruction from the employer alone",
+      "Recruitment agent's standard commission form",
+      "Insurer's renewal notice to the employer"
+    ],
+    "explanation": "MOM requires an express employment-contract or collective-agreement provision and the worker's full consent, alongside other restrictions.",
+    "source": {
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+      "locator": "Co-pay arrangement",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-005",
+    "category": "sgcgWorkers",
+    "question": "Which Work Permit holder may avoid duplicate medical insurance under MOM's stated exception?",
+    "options": [
+      "Dependant's Pass holder with qualifying cover",
+      "Worker covered only for workplace injury",
+      "Worker whose spouse has personal insurance",
+      "Worker with employer-funded outpatient visits"
+    ],
+    "explanation": "The exception requires a concurrent Dependant's Pass and qualifying existing cover for the entire Work Permit validity.",
+    "source": {
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+      "locator": "Exception for a Work Permit holder also holding a Dependant's Pass",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-006",
+    "category": "sgcgWorkers",
+    "question": "Which underwriting feature forms part of MOM's enhanced migrant-worker medical insurance requirements from July 2025?",
+    "options": [
+      "Age-differentiated premiums",
+      "Occupation-based premiums",
+      "Uniform premiums for every age",
+      "Nationality-based premiums"
+    ],
+    "explanation": "The enhanced requirements include premiums differentiated between two age bands.",
+    "source": {
+      "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
+      "locator": "Enhanced MI: Stage 2",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-007",
+    "category": "sgcgWorkers",
+    "question": "Under Etiqa Foreign Workers Medical, how is the annual limit applied across multiple admissions?",
+    "options": [
+      "Aggregate for each person per policy year",
+      "Separate allowance for each hospital visit",
+      "Shared allowance for the employer's staff",
+      "Separate allowance for each diagnosed illness"
+    ],
+    "explanation": "Etiqa defines an aggregate annual limit for each insured person. Separate admissions do not each create a new annual allowance.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 2: Annual Limit; page 8: General Condition 6",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-008",
+    "category": "sgcgWorkers",
+    "question": "Under Etiqa Foreign Workers Medical, where does the basic contract provide medical cover?",
+    "options": [
+      "Within Singapore",
+      "Throughout Southeast Asia",
+      "Within the worker's home country",
+      "Worldwide during employment"
+    ],
+    "explanation": "Etiqa's operative cover is for non-work-related sickness and accident within Singapore.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 1: operative coverage",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-009",
+    "category": "sgcgWorkers",
+    "question": "Which hospital category does Etiqa Foreign Workers Medical specify for its ordinary treatment cover?",
+    "options": [
+      "Singapore government restructured hospitals",
+      "Any licensed private hospital in Singapore",
+      "Any hospital chosen by the employer",
+      "Hospitals approved in the worker's home country"
+    ],
+    "explanation": "Etiqa restricts ordinary treatment to Singapore Government Restructured Hospitals. Its COVID-19 extension has additional specified arrangements.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 2: Hospital definition; page 4: COVID-19 extension",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-010",
+    "category": "sgcgWorkers",
+    "question": "Which cost belongs to Etiqa Foreign Workers Medical's other-hospital-services benefit during an eligible admission?",
+    "options": [
+      "Medically necessary inpatient diagnostics",
+      "Purchase of personal medical equipment",
+      "Travel home following discharge",
+      "Unrelated preventive health screening"
+    ],
+    "explanation": "Etiqa lists medically necessary inpatient diagnostic procedures among other hospital services.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 5: Benefits 3; pages 6-7: exclusions",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-011",
+    "category": "sgcgWorkers",
+    "question": "Etiqa Foreign Workers Medical pays for follow-up care after discharge subject to which clinical connection?",
+    "options": [
+      "Same condition treated during admission",
+      "Any newly discovered condition after discharge",
+      "Any condition certified by the employer",
+      "Any illness reported during the policy year"
+    ],
+    "explanation": "The follow-up benefit requires the same attending physician and the condition responsible for the admission or day surgery.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 5: Benefit 7 Post-Hospitalisation Treatment",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-012",
+    "category": "sgcgWorkers",
+    "question": "Under Etiqa Foreign Workers Medical, what happens when an insured chooses a ward above entitlement?",
+    "options": [
+      "Hospital expenses are pro-rated",
+      "Annual cover ends",
+      "Hospital expenses are paid in full",
+      "Later admissions are excluded"
+    ],
+    "explanation": "Etiqa applies its pro-ration percentages when an insured person enters a higher ward class.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 9: General Condition 7 Pro-Ration Factor",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-013",
+    "category": "sgcgWorkers",
+    "question": "Under Etiqa Foreign Workers Medical, which event automatically ends an employee's individual cover?",
+    "options": [
+      "Termination of employment",
+      "Departmental transfer",
+      "Change of the payroll bank",
+      "Annual medical check"
+    ],
+    "explanation": "Etiqa lists termination of employment among the automatic termination events.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 10: General Condition 13(c)",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-014",
+    "category": "sgcgWorkers",
+    "question": "An employee joins Etiqa Foreign Workers Medical after policy inception. Which date defines their effective date?",
+    "options": [
+      "Later enrolment date",
+      "Policy inception",
+      "First quotation request",
+      "First arrival in Singapore"
+    ],
+    "explanation": "Etiqa uses the later of policy commencement and the insured person's first enrolment. Commencement conditions also apply.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 2: Effective Date",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-015",
+    "category": "sgcgWorkers",
+    "question": "Under Etiqa Foreign Workers Medical, which previous circumstance can establish knowledge of a pre-existing condition?",
+    "options": [
+      "Clear symptoms before cover",
+      "Diagnosis after an unrelated claim",
+      "Hospital selection before a journey",
+      "Cover bought before symptoms"
+    ],
+    "explanation": "Etiqa includes clear prior symptoms among the ways reasonable knowledge of a pre-existing condition may be established.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 3: Pre-existing Illness",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-FW-016",
+    "category": "sgcgWorkers",
+    "question": "An eligible worker is hospitalised when Etiqa medical cover would start. When can cover become effective?",
+    "options": [
+      "Day following discharge",
+      "Admission date",
+      "Receipt of the hospital bill",
+      "Assignment of a new physician"
+    ],
+    "explanation": "Etiqa delays commencement for a person already confined in hospital until the day after discharge.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
+      "locator": "Page 8: General Condition 2 Commencement of Cover",
+      "fetched": "2026-11-29"
+    }
   }
 ]

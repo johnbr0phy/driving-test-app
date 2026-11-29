@@ -38,10 +38,10 @@
     "category": "flLifeProducts",
     "question": "Which feature distinguishes ordinary whole life premiums from annually renewable term premiums as the insured ages?",
     "options": [
-      "Level payments for life",
-      "Annual increases with age",
-      "Payments ending at retirement",
-      "Adjustments with market returns"
+      "Level premiums throughout life",
+      "Age-based increases",
+      "Index-linked changes",
+      "Retirement-based reductions"
     ],
     "explanation": "Ordinary whole life spreads the cost across the insured's lifetime using level premiums. Renewable term premiums generally rise as the insured ages.",
     "source": {
@@ -56,9 +56,9 @@
     "question": "Which life insurance design completes its entire required premium funding when the contract begins?",
     "options": [
       "Single-premium whole life",
-      "Annual renewable term life",
-      "Flexible-premium universal life",
-      "Ordinary whole life insurance"
+      "Ordinary whole life",
+      "Ten-pay whole life",
+      "Flexible-premium universal life"
     ],
     "explanation": "Single-premium whole life is paid up with one payment at inception. Paying one premium on an ordinary whole life policy does not complete its funding.",
     "source": {
@@ -90,9 +90,9 @@
     "question": "Lower interest credits leave a universal life policy underfunded. What may keep the original coverage active?",
     "options": [
       "Additional premium payments",
-      "Changing the named beneficiary",
-      "Electing a faster settlement",
-      "Reducing the premium frequency"
+      "Borrowing more cash value",
+      "Reducing future deposits",
+      "Changing beneficiaries"
     ],
     "explanation": "Universal life flexibility does not remove the need to fund insurance charges. Additional premiums may be necessary when interest credits and existing funding are insufficient.",
     "source": {
@@ -107,9 +107,9 @@
     "question": "What primarily causes the investment account value in variable life insurance to rise or fall?",
     "options": [
       "Selected funds' performance",
-      "Changes in the insured's age",
-      "Changes in premium due dates",
-      "Beneficiary life expectancy"
+      "Insured's age",
+      "Premium frequency",
+      "Beneficiary's longevity"
     ],
     "explanation": "Variable life account value depends in part on the performance of selected investments. It can decline, including through loss of the initial investment.",
     "source": {
@@ -141,9 +141,9 @@
     "question": "How does the face amount behave throughout the coverage period of a level term policy?",
     "options": [
       "Remains unchanged",
-      "Falls with each renewal",
-      "Tracks accumulated interest",
-      "Rises with the insured's age"
+      "Declines",
+      "Increases",
+      "Varies with markets"
     ],
     "explanation": "Level term maintains the same face amount through its stated term. This describes the benefit amount, rather than a promise that renewal premiums cannot change.",
     "source": {
@@ -158,9 +158,9 @@
     "question": "Which coverage design best matches a mortgage balance expected to decline during a stated period?",
     "options": [
       "Decreasing term insurance",
-      "Return-of-premium insurance",
-      "Ordinary whole life insurance",
-      "Single-premium whole life"
+      "Level term",
+      "Whole life",
+      "Annual renewable term"
     ],
     "explanation": "Decreasing term reduces the face amount over time, making it suitable for a declining debt. Whole life ordinarily provides continuing permanent protection rather than a scheduled declining benefit.",
     "source": {
@@ -174,10 +174,10 @@
     "category": "flLifeProducts",
     "question": "An insured survives the full duration of return-of-premium term coverage. What benefit distinguishes this design?",
     "options": [
-      "Refund of premiums",
-      "Lifetime paid-up coverage",
-      "Accumulated policy dividends",
-      "Renewal at the original rate"
+      "Return of paid premiums",
+      "Paid-up life coverage",
+      "Accumulated dividends",
+      "Guaranteed renewal"
     ],
     "explanation": "Return-of-premium term refunds premiums when the insured survives the covered term under the contract. It does not automatically turn into paid-up permanent insurance.",
     "source": {
@@ -192,9 +192,9 @@
     "question": "Which term arrangement repeatedly provides one-year coverage periods rather than one continuous twenty-year period?",
     "options": [
       "Annually renewable term",
-      "Twenty-pay whole life",
-      "Single-premium term",
-      "Survivorship life insurance"
+      "Twenty-payment whole life",
+      "Single-premium term insurance",
+      "Joint survivorship life insurance"
     ],
     "explanation": "Annually renewable term renews coverage one year at a time. A twenty-pay whole life policy describes the premium payment period for permanent coverage.",
     "source": {
@@ -225,10 +225,10 @@
     "category": "flLifeProducts",
     "question": "What changes when an owner exercises a term policy's conversion privilege within its permitted period?",
     "options": [
-      "Coverage becomes permanent",
-      "Premiums stop being required",
-      "Coverage becomes decreasing term",
-      "Death proceeds become installments"
+      "Permanent coverage",
+      "Paid-up coverage",
+      "Decreasing coverage",
+      "Installment benefits"
     ],
     "explanation": "Conversion exchanges term coverage for permanent insurance without new health evidence within the allowed period. It does not make the new coverage paid up.",
     "source": {
@@ -242,10 +242,10 @@
     "category": "flLifeProducts",
     "question": "Two partners share a first-to-die life policy. Which event triggers its contractual death benefit?",
     "options": [
-      "Death of either partner",
-      "Death of the surviving partner",
-      "Retirement of either partner",
-      "Dissolution of the partnership"
+      "First insured death",
+      "Last insured death",
+      "Either partner's retirement",
+      "Partnership dissolution"
     ],
     "explanation": "First-to-die joint life pays when the first covered person dies. Survivorship life delays its death benefit until the last covered person dies.",
     "source": {
@@ -277,9 +277,9 @@
     "question": "A retiree pays one premium and wants income beginning next month. Which annuity fits this timing?",
     "options": [
       "Immediate annuity",
-      "Deferred fixed annuity",
-      "Flexible-premium annuity",
-      "Deferred variable annuity"
+      "Fixed deferred",
+      "Variable deferred",
+      "Flexible premium deferred"
     ],
     "explanation": "An immediate annuity starts income at the end of the first payment period. Deferred annuities postpone the beginning of income.",
     "source": {
@@ -294,9 +294,9 @@
     "question": "Which annuity classification describes contributions building value now with income scheduled to begin years later?",
     "options": [
       "Deferred annuity",
-      "Immediate life annuity",
-      "Period-certain payout",
-      "Joint lifetime payout"
+      "Immediate annuity",
+      "Life-only payout",
+      "Period certain"
     ],
     "explanation": "Deferred annuities accumulate value before a future income starting date. Immediate annuities begin payments soon after purchase.",
     "source": {
@@ -311,9 +311,9 @@
     "question": "An annuity owner wants to vary deposit dates and amounts within limits. Which funding arrangement fits?",
     "options": [
       "Flexible premiums",
-      "Scheduled installments",
-      "One initial premium",
-      "Fixed income payments"
+      "Scheduled premiums",
+      "Single premium deposit",
+      "Level premium payments"
     ],
     "explanation": "Flexible-premium annuities allow varied amounts and timing within contract limits. Scheduled installment contracts specify the amounts and frequency of contributions.",
     "source": {
@@ -328,9 +328,9 @@
     "question": "Does funding an annuity with one payment establish when its income payments must begin?",
     "options": [
       "No, income may be deferred",
-      "Yes, income begins immediately",
-      "Yes, income begins at retirement",
-      "No, income must await death"
+      "Yes, at retirement",
+      "Yes, upon issue",
+      "No, only after death"
     ],
     "explanation": "Single premium describes how the contract is funded. Both an immediate annuity and a deferred annuity can be purchased with one payment.",
     "source": {
@@ -345,9 +345,9 @@
     "question": "Which annuity phase includes purchase payments and investment growth before the owner elects periodic income?",
     "options": [
       "Accumulation phase",
-      "Annuitization phase",
-      "Guaranteed payout period",
-      "Refund settlement period"
+      "Payout phase",
+      "Surrender period",
+      "Life income period"
     ],
     "explanation": "The accumulation phase is the period of contributions and growth. The annuitization or payout phase begins when the contract pays the selected income stream.",
     "source": {
@@ -361,10 +361,10 @@
     "category": "flLifeProducts",
     "question": "Who bears the investment risk supporting the guaranteed benefits of a traditional fixed annuity?",
     "options": [
-      "Issuing insurance company",
-      "Owner choosing the contract",
-      "Agent recommending the product",
-      "Beneficiary receiving proceeds"
+      "Insurer",
+      "Policyowner",
+      "Sales agent",
+      "Beneficiary"
     ],
     "explanation": "The insurer bears investment risk in a traditional fixed annuity and supports the contractual guarantees. This differs from variable subaccount investment risk borne by the owner.",
     "source": {
@@ -378,10 +378,10 @@
     "category": "flLifeProducts",
     "question": "What may happen to money allocated to variable annuity subaccounts during a severe market decline?",
     "options": [
-      "Principal may be lost",
-      "Deposits become fully insured",
-      "Losses become insurer loans",
-      "Premiums automatically increase"
+      "Loss of original principal",
+      "Full premium protection",
+      "Automatic policy loans",
+      "Guaranteed income increases"
     ],
     "explanation": "Variable annuity investments can lose value, including original principal. Any optional insurance guarantee must be evaluated separately under its contract conditions.",
     "source": {
@@ -396,9 +396,9 @@
     "question": "Which indexed-annuity feature determines the share of an index increase used to calculate credited interest?",
     "options": [
       "Participation rate",
-      "Minimum interest guarantee",
-      "Surrender charge schedule",
-      "Annual contract fee"
+      "Index crediting cap",
+      "Annual surrender rate",
+      "Guaranteed minimum yield"
     ],
     "explanation": "A participation rate applies a percentage to index growth. A cap instead limits the rate credited.",
     "source": {
@@ -430,9 +430,9 @@
     "question": "An initial fixed annuity rate expires. Which contractual interest commitment continues through later rate periods?",
     "options": [
       "Guaranteed minimum rate",
-      "Original introductory rate",
-      "Most recent renewal rate",
-      "Average historical rate"
+      "Original rate",
+      "Last renewal rate",
+      "Historical average yield"
     ],
     "explanation": "The renewal rate can change, but the contractual minimum remains. The original promotional rate need not continue.",
     "source": {
@@ -464,8 +464,8 @@
     "question": "An annuitant outlives a life-with-ten-years-certain guarantee. How long do payments continue after year ten?",
     "options": [
       "Until the annuitant dies",
-      "Until original premiums return",
-      "For another ten-year period",
+      "Until principal is repaid",
+      "Until year twenty",
       "Until the beneficiary dies"
     ],
     "explanation": "The certain period establishes a minimum payment period, not a maximum. The life feature continues payments while the annuitant remains alive.",
@@ -481,9 +481,9 @@
     "question": "Which annuity payout guarantees payments for fifteen years even if the annuitant dies earlier?",
     "options": [
       "Fixed period",
-      "Straight life income",
+      "Life only",
       "Fixed amount",
-      "Joint lifetime income"
+      "Refund life"
     ],
     "explanation": "A fixed-period payout pays for the selected number of years. It is distinct from a life-only payout, which ends at death.",
     "source": {
@@ -515,14 +515,14 @@
     "question": "A joint and survivor annuitant dies. What determines the payment amount for the surviving annuitant?",
     "options": [
       "Contract's survivor percentage",
-      "Deceased annuitant's final wages",
-      "Beneficiary's requested amount",
-      "Current estate administration costs"
+      "Survivor's age at death",
+      "Outstanding premium balance",
+      "Beneficiary's selection"
     ],
     "explanation": "Joint and survivor payouts continue for the survivor under the selected terms. The survivor payment may remain level or decrease as the contract specifies.",
     "source": {
-      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/annuities/variable-annuities",
-      "locator": "How do variable annuities work?: Payout phase",
+      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/annuities-guide.pdf",
+      "locator": "Printed p12 (PDF p11): Joint and Last Survivor",
       "accessed": "2026-11-28"
     }
   },
@@ -531,10 +531,10 @@
     "category": "flLifeProducts",
     "question": "An annuitant dies before recovering the purchase amount under installment refund. Who receives the unpaid balance?",
     "options": [
-      "Named beneficiary",
-      "Insurer's shareholders",
-      "Original selling agent",
-      "Former premium payor"
+      "Beneficiary",
+      "Estate executor",
+      "Premium payor",
+      "Insurer's shareholders"
     ],
     "explanation": "The installment-refund option provides remaining guaranteed value to the beneficiary when the annuitant dies before receiving it. Life-only income lacks that refund protection.",
     "source": {
@@ -583,9 +583,9 @@
     "question": "Why can an annuity offering a purchase-payment bonus produce less value than a comparable contract?",
     "options": [
       "Higher ongoing expenses",
-      "Shorter initial funding period",
-      "Fewer scheduled premium notices",
-      "Earlier beneficiary designation"
+      "Shorter funding period",
+      "Fewer premium notices",
+      "Earlier income dates"
     ],
     "explanation": "The SEC cautions that added fees and expenses can outweigh bonus credits. A bonus is not a substitute for comparing the contract's total costs and restrictions.",
     "source": {

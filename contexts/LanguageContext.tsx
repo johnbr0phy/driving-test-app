@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useMemo, useCallback, useState } 
 import { usePathname, useRouter } from "next/navigation";
 import { Language, createT, type EnglishLocale } from "@/i18n";
 import { useStore } from "@/store/useStore";
-import { pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
+import { isDmvLandingPath, pageLanguage, testPageLanguage, pageEnglishLocale } from "@/lib/pageLanguage";
 import { countryLanguage, languageIsChosen, readLanguageCookie, writeLanguageCookie } from "@/lib/language";
 import { REGION_COOKIE, isRegion, type Region } from "@/lib/region";
 import { urlLanguage } from "@/lib/urlLanguage";
@@ -58,9 +58,15 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   // A test's own pages run in the test's language (lib/pageLanguage.ts).
   const testLanguages = useStore((state) => state.testLanguages);
   const dmvState = useStore((state) => state.selectedState);
+  // The DMV landing and state pages are static English HTML; the saved pick
+  // (es, vi, ko, zh) comes from localStorage, so it applies after mount to
+  // keep the first client render the same as the server's.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const pagePreferred = !mounted && pathname && isDmvLandingPath(pathname) ? "en" : preferredLanguage;
   const language =
     testPageLanguage(pathname, preferredLanguage, testLanguages ?? {}, dmvState) ??
-    pageLanguage(pathname, preferredLanguage, chosen);
+    pageLanguage(pathname, pagePreferred, chosen);
 
   // Cookie-only visitors (including geo-selected UK) may not have an account
   // or a persisted store pick. Read after mount to preserve hydration parity.

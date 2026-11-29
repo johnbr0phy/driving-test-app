@@ -17,6 +17,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { landingUpdatedAt } from "@/lib/landingDates";
 import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/siteSchema";
 import { examOffers } from "@/lib/examSeo";
+import { formatPrice, USD_PRICE } from "@/lib/pricing";
 
 const siteUrl = SITE_URL;
 
@@ -50,7 +51,7 @@ const faqs = [
   {
     k: "faq2",
     q: "Can I use Tigertest for free?",
-    a: "Yes. Tigertest is free to start in all 50 states, with no credit card or account required. Free users get Training Sets 1 and 2 and Practice Tests 1 and 2. Premium ($9.99 one-time, not a subscription) unlocks Training Sets 3 and 4, Practice Tests 3 and 4 and full question analytics.",
+    a: `Yes. Tigertest is free to start in all 50 states, with no credit card or account required. Free users get Training Sets 1 and 2 and Practice Tests 1 and 2. Premium (${formatPrice(USD_PRICE)} one-time, not a subscription) unlocks Training Sets 3 and 4, Practice Tests 3 and 4 and full question analytics.`,
   },
   {
     k: "faq3",

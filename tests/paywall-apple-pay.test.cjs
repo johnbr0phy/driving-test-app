@@ -19,7 +19,8 @@ function fixture() {
   const busy = [];
   const payment = {
     sessionId: "cs_wallet", clientSecret: "secret", returnUrl: "/dmv/dashboard?session_id=cs_wallet&success=true",
-    isGuest: true, isCurrentBuyer: () => true, onClick: test.mock.fn(), onError: test.mock.fn(),
+    isGuest: true, isCurrentBuyer: () => true, onClick: test.mock.fn(), onConfirm: test.mock.fn(), onError: test.mock.fn(),
+    alreadyPremium: test.mock.fn(async () => false),
   };
   const session = { id: "cs_wallet", status: {type: "open"}, email: null, total: { total: { amount: "CA$13.99" } } };
   const actions = {
@@ -42,7 +43,10 @@ function fixture() {
   const stripe = { initCheckout: test.mock.fn(() => checkout) };
   const view = {
     load: async () => stripe,
+    available: test.mock.fn(async () => true),
     prepare: test.mock.fn(async () => payment),
+    alreadyPremium: () => false,
+    premium: test.mock.fn(),
     disabled: () => false,
     show: total => totals.push(total),
     error: message => errors.push(message),
@@ -117,9 +121,12 @@ test("guest approval includes wallet email and hands off only once to the verifi
   f.events.ready({ availablePaymentMethods: { applePay: true } });
   f.events.cancel();
   assert.deepEqual(f.completed, []);
+  assert.equal(f.payment.onClick.mock.callCount(), 1);
+  assert.equal(f.payment.onConfirm.mock.callCount(), 0, "a cancelled sheet is not a checkout start");
   await Promise.all([f.events.confirm(f.event), f.events.confirm(f.event)]);
   await f.events.confirm(f.event);
   assert.equal(f.payment.onClick.mock.callCount(), 1);
+  assert.equal(f.payment.onConfirm.mock.callCount(), 1);
   assert.equal(f.confirms.length, 1);
   assert.equal(f.confirms[0].email, f.event.billingDetails.email);
   assert.equal(f.confirms[0].expressCheckoutConfirmEvent, f.event);
@@ -165,19 +172,27 @@ test("signed-in payment retains the account email and a declined payment keeps o
   close();
 });
 
-test("Stripe.js and session creation overlap, then iframe and validated Checkout actions overlap", async () => {
+test("a session is made only after Stripe.js reports Apple Pay, then iframe and validated Checkout actions overlap", async () => {
   const f = fixture();
-  const script = deferred(), payment = deferred(), actions = deferred();
+  const script = deferred(), probe = deferred(), payment = deferred(), actions = deferred();
   f.view.load = test.mock.fn(() => script.promise);
+  f.view.available = test.mock.fn(() => probe.promise);
   f.view.prepare = test.mock.fn(() => payment.promise);
   f.checkout.loadActions = test.mock.fn(() => actions.promise);
   const wallet = mountPaywallApplePay({}, f.view, "dark");
   await nextTurn();
   assert.equal(f.view.load.mock.callCount(), 1);
-  assert.equal(f.view.prepare.mock.callCount(), 1);
+  assert.equal(f.view.prepare.mock.callCount(), 0);
   assert.equal(f.checkout.createExpressCheckoutElement.mock.callCount(), 0);
 
   script.resolve(f.stripe);
+  await nextTurn();
+  assert.equal(f.view.available.mock.callCount(), 1);
+  assert.equal(f.view.available.mock.calls[0].arguments[0], f.stripe);
+  assert.equal(f.view.prepare.mock.callCount(), 0, "no session before the wallet check");
+  probe.resolve(true);
+  await nextTurn();
+  assert.equal(f.view.prepare.mock.callCount(), 1);
   payment.resolve(f.payment);
   await nextTurn();
   assert.equal(f.checkout.loadActions.mock.callCount(), 1);
@@ -190,6 +205,7 @@ test("Stripe.js and session creation overlap, then iframe and validated Checkout
   await nextTurn();
   assert.equal(f.totals.at(-1), "CA$13.99");
   assert.equal(f.payment.onClick.mock.callCount(), 0);
+  assert.equal(f.payment.onConfirm.mock.callCount(), 0);
 
   const options = f.stripe.initCheckout.mock.calls[0].arguments[0].elementsOptions;
   assert.deepEqual(options.appearance, {theme: "night", variables: {borderRadius: "24px"}});
@@ -232,15 +248,51 @@ test("a Strict Mode replay starts a single session and an SDK failure leaves oth
   mountPaywallApplePay({}, f.view, "light").destroy();
   const wallet = mountPaywallApplePay({}, f.view, "light");
   await nextTurn();
-  assert.equal(f.view.prepare.mock.callCount(), 1);
+  assert.equal(f.view.prepare.mock.callCount(), 0);
   assert.equal(f.view.load.mock.callCount(), 1);
   script.reject(new Error("Stripe.js unavailable"));
   await nextTurn();
   assert.deepEqual(f.totals, [null]);
   assert.deepEqual(f.busy, []);
   assert.equal(f.element.mount.mock.callCount(), 0);
+  assert.equal(f.view.prepare.mock.callCount(), 0);
   assert.equal(f.payment.onClick.mock.callCount(), 0);
   wallet.destroy();
+});
+
+test("a device whose wallet Stripe reports unavailable never creates a Checkout Session", async () => {
+  for (const answer of [false, "throw"]) {
+    const f = fixture();
+    f.view.available = test.mock.fn(async () => { if (answer === "throw") throw Error("probe failed"); return answer; });
+    const wallet = mountPaywallApplePay({}, f.view, "light");
+    await nextTurn(); await nextTurn();
+    assert.equal(f.view.available.mock.callCount(), 1);
+    assert.equal(f.view.prepare.mock.callCount(), 0, String(answer));
+    assert.equal(f.stripe.initCheckout.mock.callCount(), 0);
+    assert.deepEqual(f.totals, [null]);
+    wallet.destroy();
+  }
+});
+
+test("an account that became Premium after the session was made is stopped before Stripe charges it", async () => {
+  for (const where of ["store", "account"]) {
+    const f = fixture();
+    f.payment.isGuest = false;
+    if (where === "store") f.view.alreadyPremium = () => true;
+    else f.payment.alreadyPremium = test.mock.fn(async () => true);
+    const close = mountPaywallApplePay({}, f.view, "light").destroy;
+    await nextTurn();
+    f.events.ready({ availablePaymentMethods: { applePay: true } });
+    await f.events.confirm(f.event);
+    assert.equal(f.confirms.length, 0, where);
+    assert.equal(f.event.paymentFailed.mock.callCount(), 1);
+    assert.equal(f.view.premium.mock.callCount(), 1);
+    assert.deepEqual(f.completed, []);
+    assert.equal(f.payment.onClick.mock.callCount(), 1);
+    assert.equal(f.payment.onConfirm.mock.callCount(), 0, "no begin_checkout for a stopped payment");
+    assert.deepEqual(f.busy, [true, false]);
+    close();
+  }
 });
 
 test("eligible prewarming shares just the SDK, retries a blocked script and never prepares a payment", async () => {

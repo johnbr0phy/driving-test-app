@@ -566,3 +566,17 @@ test('the panel has no "Next goal" box; only first place gets one (Nov 25 2026)'
   assert.match(src, /const firstPlace = goal\?\.kind === "first" \|\| goal\?\.kind === "tiedFirst";/);
   assert.match(src, /\{firstPlace && \(/);
 });
+
+test('a restored session keeps the rank refresh throttle; a new account on this browser forces one', () => {
+  const day = C.today();
+  const owned = { ...C.freshState(day), syncedAt: Date.now(), uid: 'u1' };
+  assert.equal(C.rankSyncForced(owned, 'u1'), false, 'page loads of the same account stay unforced');
+  assert.equal(C.rankSyncForced({ ...owned, uid: null }, 'u1'), true, 'a guest count is not the account');
+  assert.equal(C.rankSyncForced({ ...owned, uid: 'u2' }, 'u1'), true);
+  assert.equal(C.rankSyncForced(C.freshState(day), 'u1'), true, 'a sign-out reset forces the next sign-in');
+  const src = read('lib/dailyRankClient.ts');
+  const merge = src.slice(src.indexOf('export async function mergeRankOnSignIn'), src.indexOf('export function resetRankOnSignOut'));
+  assert.doesNotMatch(merge, /refreshRank\(true\)/);
+  assert.match(merge, /refreshRank\(rankSyncForced\(load\(\), user\.uid\)\)/);
+  assert.match(src, /uid: auth\.currentUser\?\.uid \?\? null,/);
+});

@@ -4477,6 +4477,7 @@ export const es: TranslationKeys = {
 
   // Paywall modal
   paywall: {
+    alreadyPremium: "Esta cuenta ya tiene Premium. Recarga la página para usarlo.",
     unlockPremiumContent: "Desbloquear contenido Premium",
     studySmart: "Estudia inteligente.",
     passFirstTime: "Aprueba a la primera.",

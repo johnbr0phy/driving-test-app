@@ -457,6 +457,7 @@ export const pt: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Esta conta já tem Premium. Recarregue a página para usá-lo.",
     unlockPremiumContent: "Desbloquear o conteúdo Premium",
     studySmart: "Estudar com cabeça.",
     passFirstTime: "Passar à primeira.",

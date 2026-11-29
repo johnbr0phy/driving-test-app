@@ -455,6 +455,7 @@ export const nl: TranslationKeys = {
   },
 
   paywall: {
+    alreadyPremium: "Dit account heeft al Premium. Laad de pagina opnieuw om het te gebruiken.",
     unlockPremiumContent: "Ontgrendel Premium",
     studySmart: "Slim leren.",
     passFirstTime: "In één keer slagen.",

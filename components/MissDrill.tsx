@@ -19,6 +19,8 @@ import { QuestionImage } from "@/components/QuestionImage";
 import { getSignIdForQuestion } from "@/lib/signImages";
 import { computeMissSummary } from "@/lib/missedQuestions";
 import { ExamRoutes, testIdFromParam } from "@/lib/examRoutes";
+import { checkoutLocation } from "@/lib/checkoutSteps";
+import { examFamilyId, getExamById } from "@/lib/exams";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
@@ -41,7 +43,10 @@ export function MissDrill({ routes }: { routes: ExamRoutes }) {
   const selectedState = useStore((state) => state.selectedState);
   const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
   const isGuest = useStore((state) => state.isGuest);
-  const upgrade = useUpgradeFlow("drill");
+  // The DMV keeps its bare "drill" location; a v1 exam sends its own, and
+  // checkout returns to that exam's dashboard.
+  const drillExam = routes.id === "dmv" ? undefined : getExamById(routes.id);
+  const upgrade = useUpgradeFlow(checkoutLocation(drillExam ? examFamilyId(drillExam) : routes.id, "drill"), routes.dashboard, drillExam?.id);
   const { data: communityData } = useCommunityStats();
 
   const testFilter = testIdFromParam(routes, searchParams.get("test"));

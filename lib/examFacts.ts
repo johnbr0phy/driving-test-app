@@ -90,8 +90,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "value": "3 hours 30 minutes"
     },
     {
-      "label": "Official count and pass score",
-      "value": "No fixed figures stated in the checked owner guide; inquire with CSLB"
+      "label": "Official question count and pass mark",
+      "value": "Not published in CSLB study guide 13E-LAW (03-2026); ask CSLB"
     },
     {
       "label": "Practice bank",

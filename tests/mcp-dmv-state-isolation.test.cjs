@@ -47,9 +47,22 @@ test('changing DMV state preserves registry exams, jurisdiction variants and all
  assert.deepEqual(db.data.mcpProgressRevisions,{catalog:5,v2:8,quiz:3});
 });
 
-test('first DMV state uses merge creation with a revision and empty DMV defaults',async()=>{
+test('first DMV state uses merge creation with a revision and writes only the state',async()=>{
  const db=database();const result=await setSelectedState('alice','TX',db);
  assert.equal(result.ok,true);assert.equal(db.writes[0].kind,'set');assert.equal(db.data.selectedState,'TX');
- assert.deepEqual(db.data.currentTests,{});assert.deepEqual(db.data.trainingSets,{});assert.deepEqual(db.data.completedTests,[]);
+ assert.deepEqual(Object.keys(db.writes[0].payload).sort(),['lastUpdated','mcpProgressRevisions','selectedState']);
  assert.deepEqual(db.data.mcpProgressRevisions,{catalog:1});
+});
+
+test('first DMV state on an existing account keeps DMV progress, like the client store',async()=>{
+ const fixture={
+  currentTests:{1:{answers:{0:'A'}}},trainingSets:{1:{masteredIds:['UNIV-001'],wrongQueue:[]}},
+  trainingAnswerHistory:[{questionId:'UNIV-001',isCorrect:true}],
+  training:{questionsAnswered:['UNIV-001'],correctCount:1,incorrectCount:0,currentStreak:1,bestStreak:1,totalCorrectAllTime:1,masteredQuestionIds:[],lastQuestionId:'UNIV-001'},
+  mcpProgressRevisions:{catalog:2},
+ };
+ const db=database(fixture);const result=await setSelectedState('alice','OH',db);
+ assert.equal(result.ok,true);assert.equal(db.writes[0].kind,'update');assert.equal(db.data.selectedState,'OH');
+ for(const key of ['currentTests','trainingSets','trainingAnswerHistory','training'])assert.deepEqual(db.data[key],fixture[key],key);
+ assert.deepEqual(db.data.mcpProgressRevisions,{catalog:3});
 });

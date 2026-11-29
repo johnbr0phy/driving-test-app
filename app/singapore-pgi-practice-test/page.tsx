@@ -10,10 +10,12 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
+import { formatPrice, premiumPriceFor } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
+const SG_PRICE = formatPrice(premiumPriceFor("SG"));
 
 const title = "Free Singapore PGI Practice Test 2026 - Personal General Insurance";
 const metaDescription = "Practice Singapore PGI with 200 original questions across seven personal insurance topics, four 50-question tests and explanations. Free to start.";
@@ -69,7 +71,7 @@ const jsonLd = {
         {"@type": "Question", "name": "How many questions and how much time does PGI allow?", "acceptedAnswer": {"@type": "Answer", "text": "The real PGI module has 50 multiple-choice questions in 75 minutes. SCI delivers it in English as a closed-book computer-screen exam. Tigertest provides four nonoverlapping 50-question practice tests without the official exam timer."}},
         {"@type": "Question", "name": "Which personal insurance topics does this practice cover?", "acceptedAnswer": {"@type": "Answer", "text": "The seven public SCI areas are private motor, personal property, personal accident, travel, personal liability, critical illness and hospital cash, and other personal insurance including domestic workers and golfers. The practice allocation is editorial because SCI publishes no domain weights."}},
         {"@type": "Question", "name": "Does passing PGI alone complete the personal insurance certificate?", "acceptedAnswer": {"@type": "Answer", "text": "SCI lists Basic Insurance Concepts and Principles (BCP) and Personal General Insurance (PGI) as separate modules for its Certificate in Personal General Insurance. This practice bank covers PGI topics; it does not cover the separate BCP module or issue a certificate."}},
-        {"@type": "Question", "name": "How does Tigertest differ from the official study text?", "acceptedAnswer": {"@type": "Answer", "text": "Tigertest uses original questions mapped to the public outline and Singapore primary sources. The proprietary SCI eBook was not reproduced, and its current edition could not be independently confirmed. Named insurer policies illustrate specific contracts rather than universal cover. Practice is free to start; Premium adds more topic sets, tests and full stats for a one-time S$12.99 in Singapore."}},
+        {"@type": "Question", "name": "How does Tigertest differ from the official study text?", "acceptedAnswer": {"@type": "Answer", "text": `Tigertest uses original questions mapped to the public outline and Singapore primary sources. The proprietary SCI eBook was not reproduced, and its current edition could not be independently confirmed. Named insurer policies illustrate specific contracts rather than universal cover. Practice is free to start; Premium adds more topic sets, tests and full stats for a one-time ${SG_PRICE} in Singapore.`}},
         classFaqJsonLd("sgpgi"),
       ],
     },
@@ -269,7 +271,7 @@ export default function SingaporePgiLandingPage() {
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How does Tigertest differ from the official study text?</h3>
-            <p className="text-gray-600 dark:text-gray-300">Tigertest uses original questions mapped to the public outline and Singapore primary sources. The proprietary SCI eBook was not reproduced, and its current edition could not be independently confirmed. Named insurer policies illustrate specific contracts rather than universal cover. Practice is free to start; Premium adds more topic sets, tests and full stats for a one-time S$12.99 in Singapore.</p>
+            <p className="text-gray-600 dark:text-gray-300">Tigertest uses original questions mapped to the public outline and Singapore primary sources. The proprietary SCI eBook was not reproduced, and its current edition could not be independently confirmed. Named insurer policies illustrate specific contracts rather than universal cover. Practice is free to start; Premium adds more topic sets, tests and full stats for a one-time {SG_PRICE} in Singapore.</p>
           </div>
           <ExamClassFaq examId="sgpgi" />
         </div>

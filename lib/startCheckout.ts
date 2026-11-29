@@ -1,6 +1,7 @@
 "use client";
 
-import { auth } from "@/lib/firebase";
+import { doc, getDoc } from "firebase/firestore";
+import { auth, db } from "@/lib/firebase";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
 import { checkoutHttpFailure, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
 import { checkoutAttribution } from "@/lib/funnel";
@@ -42,8 +43,29 @@ export interface ApplePayCheckout {
   returnUrl: string;
   isGuest: boolean;
   isCurrentBuyer: () => boolean;
+  /** The buyer used the wallet (cancel or confirm): one `checkout_click`. */
   onClick: () => void;
+  /** The buyer approved the payment: `begin_checkout` and the experiment's checkout start. */
+  onConfirm: () => void;
   onError: () => void;
+  /** Whether the signed-in account already holds Premium (bought in another tab or device). */
+  alreadyPremium: () => Promise<boolean>;
+}
+
+const PREMIUM_CHECK_MS = 2500;
+
+/** One account read before the wallet charges. A slow or failed read never blocks the purchase: the webhook refunds a duplicate. */
+async function accountHasPremium(uid: string): Promise<boolean> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    const read = getDoc(doc(db, "users", uid)).then(snap => snap.data()?.subscription?.isPremium === true);
+    const timeout = new Promise<boolean>(resolve => { timer = setTimeout(() => resolve(false), PREMIUM_CHECK_MS); });
+    return await Promise.race([read, timeout]);
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 /** Prepare the wallet without counting a checkout until the buyer uses it. */
@@ -66,12 +88,16 @@ export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<Ap
     onClick() {
       if (!isCurrentBuyer()) return;
       trackCheckoutStep("checkout_click", context(), feature);
+    },
+    onConfirm() {
+      if (!isCurrentBuyer()) return;
       trackCheckoutStep("begin_checkout", context(), feature);
       recordWalletCheckoutStart(sessionId, opts.originExamId, opts.returnPath);
     },
     onError() {
       trackCheckoutStep("checkout_error", context(), feature, "rejected");
     },
+    alreadyPremium: () => (user && isCurrentBuyer() ? accountHasPremium(user.uid) : Promise.resolve(false)),
   };
 }
 

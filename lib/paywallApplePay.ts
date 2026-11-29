@@ -21,7 +21,13 @@ export function canOfferApplePay(): boolean {
 
 interface WalletView {
   load: () => Promise<Stripe | null>;
+  /** Whether Stripe would show Apple Pay here, asked without a Checkout Session. */
+  available: (stripe: Stripe) => Promise<boolean>;
   prepare: () => Promise<ApplePayCheckout>;
+  /** The account's Premium as this tab knows it. */
+  alreadyPremium: () => boolean;
+  /** Stop a wallet payment for an account that already has Premium. */
+  premium: () => void;
   disabled: () => boolean;
   show: (total: string | null) => void;
   error: (message: string) => void;
@@ -39,6 +45,7 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
   let active = true;
   let confirming = false;
   let completed = false;
+  let clicked = false;
   let started = false;
   let element: StripeCheckoutExpressCheckoutElement | undefined;
   let checkout: StripeCheckout | undefined;
@@ -47,9 +54,22 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
     // Strict Mode can tear down its first effect before this microtask starts.
     await Promise.resolve();
     if (!active) return;
-    const [stripe, payment] = await Promise.all([view.load(), view.prepare()]);
+    const stripe = await view.load();
     if (!active) return;
-    if (!stripe || !payment.isCurrentBuyer()) {
+    if (!stripe) {
+      view.show(null);
+      return;
+    }
+    // ApplePaySession.canMakePayments() is true on Apple devices with no card.
+    // Ask Stripe first so those browsers never create a Checkout Session.
+    if (!(await view.available(stripe))) {
+      if (active) view.show(null);
+      return;
+    }
+    if (!active) return;
+    const payment = await view.prepare();
+    if (!active) return;
+    if (!payment.isCurrentBuyer()) {
       view.show(null);
       return;
     }
@@ -84,14 +104,21 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
     });
 
     // Checkout-bound Elements first expose customer intent on cancel or confirm.
-    // Session preparation and a ready button never count as a checkout start.
-    function noteStart() {
-      if (started) return;
-      started = true;
+    // Session preparation and a ready button never count as a click; a
+    // cancelled sheet is a click only, and only an approved payment starts checkout.
+    function noteClick() {
+      if (clicked) return;
+      clicked = true;
       payment.onClick();
     }
+    function noteStart() {
+      noteClick();
+      if (started) return;
+      started = true;
+      payment.onConfirm();
+    }
     element.on("cancel", () => {
-      if (active && available && actions && !confirming && !completed && payment.isCurrentBuyer()) noteStart();
+      if (active && available && actions && !confirming && !completed && payment.isCurrentBuyer()) noteClick();
     });
     element.on("confirm", async event => {
       if (confirming || completed) return;
@@ -103,6 +130,19 @@ export function mountPaywallApplePay(container: HTMLElement, view: WalletView, t
       confirming = true;
       view.busy(true);
       try {
+        noteClick();
+        // The session was checked when it was made. Premium bought since, in
+        // another tab or on another device, must not be charged again.
+        if (view.alreadyPremium() || await payment.alreadyPremium()) {
+          event.paymentFailed({ reason: "fail" });
+          if (active) view.premium();
+          return;
+        }
+        if (!active || !payment.isCurrentBuyer()) {
+          event.paymentFailed({ reason: "fail" });
+          if (active) view.show(null);
+          return;
+        }
         noteStart();
         const email = event.billingDetails?.email?.trim() || actions.getSession().email;
         if (payment.isGuest && !email) {

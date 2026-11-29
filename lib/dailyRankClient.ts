@@ -14,7 +14,7 @@
 import { useSyncExternalStore } from "react";
 import { auth } from "@/lib/firebase";
 import { getBrowserId } from "@/lib/enrollment";
-import { isTestBrowser } from "@/lib/internal";
+import { isTestBrowser, isInternalBrowser } from "@/lib/internal";
 import { tigerDay, topPercentFromCutoffs, type RankNext, type RankStatus } from "@/lib/dailyRank";
 
 const KEY = "tigertest-daily-rank";
@@ -217,7 +217,7 @@ export async function flushRank() {
     const res = await fetch("/api/rank/today", {
       method: "POST",
       headers: await headers(),
-      body: JSON.stringify({ browserId: getBrowserId(), answers: sent }),
+      body: JSON.stringify({ browserId: getBrowserId(), answers: sent, measureEngagement: !isInternalBrowser(auth.currentUser?.email) }),
       keepalive: true,
     });
     if (res.ok) applyStatus((await res.json()) as RankStatus, sent);
@@ -251,6 +251,28 @@ export async function refreshRank(force = false) {
     }
   } catch {
     // Keep the local count.
+  }
+}
+
+/** Count only explicit visible stats checks, after pre-check answers are saved. */
+export async function noteTigerTimeCheck(): Promise<boolean> {
+  if (typeof window === "undefined" || document.visibilityState !== "visible") return true;
+  const user = auth.currentUser;
+  if (!user || isInternalBrowser(user.email)) return true;
+  const day = today();
+  await flushRank();
+  // A concurrent or failed answer flush must not become practice after this check.
+  if (inFlight || load().pending.length) return false;
+  if (auth.currentUser?.uid !== user.uid || day !== today() || isInternalBrowser(user.email) || document.visibilityState !== "visible") return true;
+  try {
+    const token = await user.getIdToken();
+    const res = await fetch("/api/analytics/tiger-time", {
+      method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ day }), keepalive: true,
+    });
+    return res.ok;
+  } catch {
+    return false;
   }
 }
 

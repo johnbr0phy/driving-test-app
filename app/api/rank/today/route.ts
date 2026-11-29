@@ -64,7 +64,7 @@ export async function POST(request: NextRequest) {
           .set({ rateLimited: { total: FieldValue.increment(dropped), daily: { [today]: FieldValue.increment(dropped) } } }, { merge: true })
           .catch(() => {});
       }
-      correct = await recordRankAnswers(db, caller.day, caller.personId, answers.slice(0, granted));
+      correct = await recordRankAnswers(db, caller.day, caller.personId, answers.slice(0, granted), new Date(), body.measureEngagement === true && !caller.internal);
     } else {
       correct = await personCorrect(db, caller.day, caller.personId);
     }

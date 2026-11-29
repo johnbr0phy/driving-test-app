@@ -28,3 +28,5 @@ The "Questions by exam" table's Enrolled column counts distinct people with at l
 
 
 Daily updates use `lib/server/ai.ts` for atomic per-request reservations and provider fallback. The update label is provider-neutral. Budget-read errors pause generation. Both providers must be unavailable before the card says paused.
+
+**Tiger Time engagement** (Nov 29 2026, `components/admin/TigerTimeEngagementCard.tsx`, `/api/admin/tiger-time`): next to stats traffic on Growth. Daily signed-in learner counts for visible rank checks, repeat checks, first-attempt practice within 30 minutes, check/practice/check sequences, practice after seeing places 2-10, and reaching first after practice. Rates show their denominators. Headlines sum the last seven completed Eastern days (learner-days); today's table row is partial, lists use Show more, and the card has its own refresh/error/empty states. Reads only aggregate records from the last 90 calendar days from `tigerTimeEngagementDays`, never scans accounts. No historical backfill or claim of causal lift. Measurement, exclusions and retention are in `daily-rank.md`.

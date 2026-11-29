@@ -3,6 +3,7 @@ import { getAdminAuth } from '@/lib/firebase-admin';
 import { BROWSER_ID_RE } from '@/lib/server/weeklyActiveLearners';
 import { tigerDay } from '@/lib/dailyRank';
 import { personIdForBrowser, personIdForUid } from '@/lib/server/dailyRank';
+import { isInternalEmail } from '@/lib/internal';
 
 /** Who is asking, and the Tiger Time day, for the /api/rank routes. */
 export type RankCaller = {
@@ -10,6 +11,7 @@ export type RankCaller = {
   browserId: string | null;
   personId: string | null;
   day: string;
+  internal: boolean;
 };
 
 export async function rankCaller(request: NextRequest, body: { browserId?: unknown } = {}): Promise<RankCaller> {
@@ -21,15 +23,17 @@ export async function rankCaller(request: NextRequest, body: { browserId?: unkno
   const browserId = bRaw && BROWSER_ID_RE.test(bRaw) ? bRaw : null;
 
   let uid: string | null = null;
+  let internal = false;
   const header = request.headers.get('authorization');
   if (header?.startsWith('Bearer ')) {
     try {
       const decoded = await getAdminAuth().verifyIdToken(header.slice(7));
       uid = decoded.uid;
+      internal = isInternalEmail(decoded.email);
     } catch {
       uid = null;
     }
   }
   const personId = uid ? personIdForUid(uid) : browserId ? personIdForBrowser(browserId) : null;
-  return { uid, browserId, personId, day };
+  return { uid, browserId, personId, day, internal };
 }

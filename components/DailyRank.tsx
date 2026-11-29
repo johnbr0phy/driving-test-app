@@ -11,6 +11,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { RANK_NEAR_TOP, RANK_SHOW_TOP_PERCENT_MAX, nextGoal, tigerTimeLeftMs, type RankNext } from "@/lib/dailyRank";
 import { flushRank, refreshRank, useDailyRank } from "@/lib/dailyRankClient";
+import { TIGER_CHECK_EVENT, useTigerTimeCheck } from "@/hooks/useTigerTimeCheck";
 
 // Daily rank surfaces (lib/dailyRank.ts). They show for everyone, and only
 // once the person has 1 correct
@@ -185,6 +186,7 @@ export function DailyRankChip({ href: hrefOverride, compact = false }: {
         if (pathname === href) {
           window.scrollTo({ top: 0, left: 0, behavior: "instant" });
           void flushRank().then(() => refreshRank(true));
+          window.dispatchEvent(new Event(TIGER_CHECK_EVENT));
         }
       }}
       title={t("dailyRank.chipLink")}
@@ -247,6 +249,7 @@ export function DailyRankPanel({
   const rank = useDailyRank();
   const { t, language } = useTranslation();
   const left = useTigerTimeLeft(language);
+  const checkRef = useTigerTimeCheck(on && anchor && !guestSignIn && !!user && !!rank && rank.correct > 0, pathname);
   useEffect(() => {
     if (on) void flushRank().then(() => refreshRank(true));
   }, [on]);
@@ -266,6 +269,7 @@ export function DailyRankPanel({
   const eyebrow = "text-xs font-semibold uppercase tracking-[0.14em] text-gray-500 dark:text-gray-400";
   return (
     <section
+      ref={checkRef}
       id={anchor ? "today-rank" : undefined}
       data-daily-rank-panel
       aria-label={t("dailyRank.label")}

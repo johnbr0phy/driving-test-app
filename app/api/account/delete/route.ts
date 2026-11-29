@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { FieldPath } from "firebase-admin/firestore";
+import { FieldPath, FieldValue } from "firebase-admin/firestore";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 
 // Deletes the signed-in person's account and the data tied to it (privacy
@@ -73,6 +73,13 @@ export async function POST(request: NextRequest) {
     await deleteWhere(db, "classes", "teacherUid", uid, true);
     await deleteWhere(db, "enrollments", "uid", uid);
     await deleteWhere(db, "tigerTimeWinners", "uid", uid);
+    // Engagement shares the short-lived rank day; anonymous daily totals remain.
+    const rankDays = await db.collection("dailyRank").listDocuments();
+    for (const day of rankDays) {
+      const person = day.collection("people").doc(`u_${uid}`);
+      const snapshot = await person.get();
+      if (snapshot.get("engagement")) await person.update({ engagement: FieldValue.delete() });
+    }
     const reports = await db.collection("questionReports").where("uid", "==", uid).get();
     for (const d of reports.docs) await d.ref.update({ uid: null, email: null });
     await deleteWhere(db, "oauth_refresh_tokens", "userId", uid);

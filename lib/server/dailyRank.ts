@@ -19,6 +19,8 @@
  */
 import { createHash } from 'crypto';
 import { FieldValue, type Firestore, type Transaction } from 'firebase-admin/firestore';
+import { TIGER_ENGAGEMENT_DAYS, tigerCheck, tigerAnswers, type TigerEngagement } from '@/lib/tigerTimeEngagement';
+import { writeTigerDelta } from '@/lib/server/tigerTimeEngagement';
 import {
   RANK_COUNT_CAP,
   RANK_DISTRIBUTION_TTL_MS,
@@ -113,7 +115,7 @@ function writeDelta(tx: Transaction, db: Firestore, day: string, delta: RankHist
 }
 
 /** Records first-time answers and returns the person's correct count today. */
-export async function recordRankAnswers(db: Firestore, day: string, personId: string, answers: RankAnswer[], now = new Date()): Promise<number> {
+export async function recordRankAnswers(db: Firestore, day: string, personId: string, answers: RankAnswer[], now = new Date(), measureEngagement = false): Promise<number> {
   return db.runTransaction(async (tx) => {
     const ref = personRef(db, day, personId);
     const snap = await tx.get(ref);
@@ -122,7 +124,13 @@ export async function recordRankAnswers(db: Firestore, day: string, personId: st
     const after = applyAnswers(before, answers);
     if (after.k.length === before.k.length && after.w.length === before.w.length) return correctOf(before);
     const grew = correctOf(after) > correctOf(before);
-    writePerson(tx, db, day, personId, after, now, grew ? now.toISOString() : reachedAtOf(snap), {}, firstAtOf(snap));
+    const engagement = snap.get('engagement') as TigerEngagement | undefined;
+    const change = measureEngagement && personId.startsWith('u_')
+      ? tigerAnswers(engagement, after.k.length + after.w.length - before.k.length - before.w.length, after.k.length - before.k.length, now.getTime())
+      : null;
+    const extra = engagement ? { engagement: change?.state ?? engagement } : {};
+    writePerson(tx, db, day, personId, after, now, grew ? now.toISOString() : reachedAtOf(snap), extra, firstAtOf(snap));
+    if (change) writeTigerDelta(tx, db, day, change.delta);
     writeDelta(tx, db, day, histogramDelta(correctOf(before), correctOf(after)), now);
     return correctOf(after);
   });
@@ -143,7 +151,8 @@ export async function mergeGuestDay(db: Firestore, day: string, guestId: string,
     const merged = mergePeople(account, guest);
     const grew = correctOf(merged) > correctOf(account);
     const firsts = [firstAtOf(aSnap), firstAtOf(gSnap)].filter((x): x is string => !!x).sort();
-    writePerson(tx, db, day, accountId, merged, now, grew ? now.toISOString() : reachedAtOf(aSnap), {}, firsts[0] ?? null);
+    const engagement = aSnap.get('engagement');
+    writePerson(tx, db, day, accountId, merged, now, grew ? now.toISOString() : reachedAtOf(aSnap), engagement ? { engagement } : {}, firsts[0] ?? null);
     writePerson(tx, db, day, guestId, emptyPerson(), now, null, { mergedInto: accountId });
     // Out of both old buckets, into the merged one.
     const delta = addHistogramDeltas(
@@ -192,6 +201,26 @@ export async function statusFor(db: Firestore, day: string, correct: number): Pr
   const at = String(Math.min(correct, RANK_COUNT_CAP));
   const withMe = (h[at] ?? 0) > 0 ? h : addHistograms(h, { [at]: 1 });
   return rankStatus(day, withMe, correct);
+}
+
+/** Stats-panel checks are separate from automatic rank status requests. */
+export async function recordTigerCheck(db: Firestore, day: string, uid: string, now = new Date()) {
+  const distribution = await loadDistribution(db, day);
+  const ref = personRef(db, day, personIdForUid(uid));
+  return db.runTransaction(async tx => {
+    const snap = await tx.get(ref);
+    const correct = Number(snap.get('c')) || 0;
+    if (!snap.exists || correct < 1 || snap.get('mergedInto')) return;
+    const place = rankStatus(day, distribution, correct).place;
+    if (!place) return;
+    const change = tigerCheck(snap.get('engagement') as TigerEngagement | undefined, place, now.getTime());
+    if (!change) return;
+    const daily = db.collection(TIGER_ENGAGEMENT_DAYS).doc(day);
+    const daySnap = await tx.get(daily);
+    tx.update(ref, { engagement: change.state });
+    writeTigerDelta(tx, db, day, change.delta);
+    if (!daySnap.exists) tx.set(daily, { startedAt: now.toISOString() }, { merge: true });
+  });
 }
 
 // ── Tiger Time winners ──────────────────────────────────────────────────────

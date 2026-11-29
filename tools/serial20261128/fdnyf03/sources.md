@@ -1,6 +1,6 @@
 # FDNY F-03 sources
 
-Every question is original and mapped to primary facts. No official sample questions, past questions or commercial practice material is used. Sources fetched and read 2026-11-29. The current artifact is a complete 100-question draft undergoing independent review; it is not yet approved.
+Every question is original and mapped to primary facts. No official sample questions, past questions or commercial practice material is used. Sources fetched and read 2026-11-29. The complete 100-question bank has passed the source, blind-answer, options-only and contextual reviews recorded below. Hosted full checks and route screenshots are separate publication gates.
 
 ## Outline and format
 
@@ -43,3 +43,11 @@ FDNY certificate page: https://www.nyc.gov/site/fdny/business/all-certifications
 NYC Business certificate description: https://nyc-business.nyc.gov/nycbusiness/description/cof-f03
 
 These confirm the certificate applies to a specific person and location. Application and payment wording differs between legacy business copy and the updated booklet; those administrative facts are not tested. The study material and applicable law support original subject questions, not a claim of FDNY affiliation or access to its examination bank.
+
+## Build review, 2026-11-29
+
+All 100 final questions were answered by independent reviewers using shuffled, anonymous keyless packets. Retained final agreement is 97/100. The three low-confidence differences were settled from primary text: THR-003 permits one balcony standing row (FC407.5.4); ASM-021 uses the inclusive 5,000-person Level 1 threshold (FC407.2.1); ASM-028 applies the unstaffed-hall exception (FC407.3.3). These source resolutions are not counted as blind agreement.
+
+Fresh options-only reviewers received no stems, keys, categories or source notes. Final matching judgments total 76/100, below the unchanged 82% ceiling. Separate reviewers read stems and options together and adjudicated every reported surface hit. No confirmed cues remain. Changed questions were rebuilt from these source files and re-reviewed; unchanged judgments were retained. Forty-one distinct full-draft questions received substantive review repairs, in addition to earlier pilot refinement. Primary-source audits checked all 100 final facts and explanations; those audits were key-visible and are not presented as blind answering.
+
+Original validators pass the 28/20/20/32 pools, four distinct options per item, answer patterns, length ranks and option references. Median stem length is 14 words. No exact or >=0.65 content-token Jaccard matches were found within this bank or against 800 items in the firefighter, security-guard, OSHA and OSHA30 banks. This lexical screen supplements the source/objective audits; it does not prove semantic independence by itself. Persistent private review packets and exact-row hashes remain in the supervised build folder.

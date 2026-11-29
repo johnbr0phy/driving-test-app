@@ -59,7 +59,7 @@ export interface ClassExamInfo {
   /** Where a student lands after joining. */
   home: string;
   /** The pass line the class page measures topics and tests against. */
-  passPct: number;
+  passPct: number | null;
   topicLabel: (key: string) => string;
 }
 
@@ -209,7 +209,7 @@ export interface ClassQuestionRow {
 }
 
 export interface ClassReport extends ClassSummary {
-  passPct: number;
+  passPct: number | null;
   answered: number;
   correct: number;
   activeThisWeek: number;

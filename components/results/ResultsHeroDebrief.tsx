@@ -67,19 +67,20 @@ export function ResultsHeroDebrief({
     if (checkedResult.current === testSession.id) return;
     checkedResult.current = testSession.id;
     const newlyCompleted = takeAchievementCelebration(testSession.id);
-    setEarned(passed && newlyCompleted);
-    setShowFireworks(passed && newlyCompleted);
+    setEarned(passed === true && newlyCompleted);
+    setShowFireworks(passed === true && newlyCompleted);
   }, [passed, testSession.id]);
 
   const progressLabel = { en: "See your progress", es: "Ver tu progreso", vi: "Xem tiến độ của bạn", ko: "내 진행 상황 보기", zh: "查看你的进步", de: "Fortschritt ansehen", fr: "Voir votre progression", it: "Vedi i tuoi progressi", pl: "Zobacz postępy", nl: "Bekijk je voortgang", pt: "Ver o progresso", sv: "Se dina framsteg", da: "Se dit fremskridt", nb: "Se framgangen din", fi: "Katso edistymisesi", hu: "Haladásod megtekintése", ro: "Vezi progresul tău", el: "Δες την πρόοδό σου" }[language];
   const completedLabel = { en: "Practice test complete", es: "Prueba de práctica completada", vi: "Hoàn thành bài thi thử", ko: "모의시험 완료", zh: "模拟考试完成", de: "Übungstest geschafft", fr: "Test d'entraînement terminé", it: "Test di esercitazione completato", pl: "Test próbny ukończony", nl: "Oefentoets klaar", pt: "Teste de treino concluído", sv: "Övningsprovet är klart", da: "Øvelsesprøve klaret", nb: "Øvingsprøve fullført", fi: "Harjoituskoe tehty", hu: "Gyakorló teszt kész", ro: "Test de exersare terminat", el: "Το τεστ εξάσκησης ολοκληρώθηκε" }[language];
 
-  const answersFromPass = Math.max(passScore - score, 1);
+  const rawScoreOnly = passPct === null;
+  const answersFromPass = passScore === null ? 0 : Math.max(passScore - score, 1);
   const missCount = totalQuestions - score;
   // The amber band: the last 15 points before the pass mark.
-  const closeAt = Math.max(passPct - 15, 0);
-  const isBaseline = !passed && attemptNumber === 1;
-  const isLow = !passed && percentage < closeAt;
+  const closeAt = passPct === null ? 0 : Math.max(passPct - 15, 0);
+  const isBaseline = !rawScoreOnly && !passed && attemptNumber === 1;
+  const isLow = !rawScoreOnly && !passed && percentage < closeAt;
 
   // True while any training set of this test is unfinished. Every test
   // question lives in a training set, so the misses get explained there.
@@ -125,7 +126,10 @@ export function ResultsHeroDebrief({
 
   let coachLine: string;
   let coachSub: string;
-  if (passed) {
+  if (rawScoreOnly) {
+    coachLine = completedLabel;
+    coachSub = "Raw practice score only. The exam owner does not publish a numeric passing threshold.";
+  } else if (passed) {
     coachLine = percentage >= 100 ? t("results.debriefPerfectCoach") : t("results.debriefPassCoach");
     coachSub =
       missCount > 0 && weakCategories[0]
@@ -173,7 +177,7 @@ export function ResultsHeroDebrief({
       )}
 
       <div className="relative container mx-auto px-4 pt-8 pb-4 max-w-lg md:max-w-2xl lg:max-w-4xl space-y-3">
-        {passed ? (
+        {passed || rawScoreOnly ? (
           <AchievementCelebration
             examId={routes.id}
             earned={earned}
@@ -189,7 +193,7 @@ export function ResultsHeroDebrief({
             <Button variant="outline" onClick={startNext} className="h-12 w-full bg-white font-semibold dark:bg-gray-900">{passCtaLabel}</Button>
             <div className="flex flex-wrap gap-2">
               {missCount > 0 && <Button variant="ghost" onClick={onDrill} className="h-11 flex-1 whitespace-normal">{passGhostLabel}</Button>}
-              <ShareButton score={score} totalQuestions={totalQuestions} percentage={percentage} passed={passed} testId={testId} stateCode={testSession.state} className="h-11 flex-1 border border-gray-200 bg-white font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800" />
+              <ShareButton score={score} totalQuestions={totalQuestions} percentage={percentage} passed={passed === true} testId={testId} stateCode={testSession.state} className="h-11 flex-1 border border-gray-200 bg-white font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800" />
             </div>
           </AchievementCelebration>
         ) : (
@@ -239,8 +243,8 @@ export function ResultsHeroDebrief({
             <div className="relative">
               <div className="flex h-2.5 rounded-full overflow-hidden">
                 <div className="bg-red-100 dark:bg-red-900" style={{ width: `${closeAt}%` }} />
-                <div className="bg-amber-100 dark:bg-amber-900" style={{ width: `${passPct - closeAt}%` }} />
-                <div className="bg-green-100 dark:bg-green-900" style={{ width: `${100 - passPct}%` }} />
+                <div className="bg-amber-100 dark:bg-amber-900" style={{ width: `${(passPct ?? 0) - closeAt}%` }} />
+                <div className="bg-green-100 dark:bg-green-900" style={{ width: `${100 - (passPct ?? 0)}%` }} />
               </div>
               <div className="absolute top-2.5 w-px h-2.5 bg-gray-300 dark:bg-gray-600" style={{ left: `${passPct}%` }} />
               <div
@@ -266,7 +270,7 @@ export function ResultsHeroDebrief({
         <DailyRankCard />
 
         <div className="flex gap-1.5 flex-wrap">
-          {!passed && <span className="rounded-full bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 px-2.5 py-1 text-[11px] font-medium text-gray-600 dark:text-gray-300">
+          {!passed && !rawScoreOnly && <span className="rounded-full bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 px-2.5 py-1 text-[11px] font-medium text-gray-600 dark:text-gray-300">
             {t("results.chipCorrect")
               .replace("{{score}}", String(score))
               .replace("{{total}}", String(totalQuestions))}
@@ -289,7 +293,7 @@ export function ResultsHeroDebrief({
           )}
         </div>
 
-        {passed ? null : isLow && nextTrainingSet !== null ? (
+        {passed || rawScoreOnly ? null : isLow && nextTrainingSet !== null ? (
           // Well short of the pass line with training left: lead with training.
           <div className="flex flex-col sm:flex-row gap-2">
             <Button

@@ -1,0 +1,201 @@
+questionId	source	locator	assessedObjective
+GAL-FUN-001	glossary	clustering	What does membership in the same customer cluster establish about those customers?
+GAL-FUN-002	glossary	policy; reward	A reinforcement-learning agent changes its probabilities of actions in a given state. What has changed?
+GAL-FUN-003	glossary	label; labeled example	A model predicts when invoices will be settled. Which historical field should serve as its target label?
+GAL-FUN-004	glossary	context window; token	Which measurement checks a document against a language model's context capacity?
+GAL-FUN-005	overview	overview multiple modalities; gemma-card Description explicitly contrasts multimodal inputs and multilingual languages	What distinguishes multimodal capability from multilingual capability in a generative model?
+GAL-FUN-006	study	p4: Gemma local deployments; glossary Gemma confirms open models	A team needs customizable model weights for deployment on its own hardware. Which Google family fits?
+GAL-FUN-007	glossary	data augmentation	Which image-processing operation is an example of data augmentation?
+GAL-FUN-008	study	p3 deep learning	Which architectural feature makes a neural network a deep-learning model?
+GAL-FUN-009	glossary	discriminative model	Which task can a discriminative model perform even when its target is not a category?
+GAL-FUN-010	glossary	natural language processing; natural language understanding	Which task uses natural language understanding rather than language generation?
+GAL-FUN-011	study	p3 supervised learning; glossary self-supervised learning	Which training arrangement is supervised learning?
+GAL-FUN-012	glossary	regression model: logistic regression probability	Logistic regression produces 0.78 before assignment to a class. What does this value represent?
+GAL-FUN-013	glossary	classification model	A support model assigns requests to billing, delivery or returns. What is its predicted output type?
+GAL-FUN-014	glossary	centroid; clustering	In centroid-based clustering, what does a centroid represent?
+GAL-FUN-015	glossary	self-supervised learning	Which source supplies surrogate labels during self-supervised learning?
+GAL-FUN-016	glossary	reward; policy	A simulation scores how well an agent's action serves its objective. What is this numerical feedback called?
+GAL-FUN-017	study	p4 structured and unstructured data	Which representation makes sales records structured rather than a free-form narrative?
+GAL-FUN-018	glossary	semi-supervised learning	Which training arrangement is semi-supervised learning?
+GAL-FUN-019	glossary	categorical data; numerical data	Which field represents a category rather than a measured numerical quantity?
+GAL-FUN-020	glossary	numerical data: numeric-looking categorical identifiers	A customer identifier contains digits. Which test determines whether it should be treated as numerical data?
+GAL-FUN-021	glossary	unlabeled example; accuracy; ground truth	A classifier produces predictions for unlabeled cases. What additional information is needed to measure their accuracy?
+GAL-FUN-022	glossary	value imputation	A team estimates missing feature values instead of discarding incomplete examples. Which technique is this?
+GAL-FUN-023	study	p4 consistent data and preparation	Weight records use kilograms and pounds. Which transformation produces consistent measurements before combining them?
+GAL-FUN-024	study	p4 quality data: relevant	A model for current online support uses complete, accurate records from an unrelated sales process. Which dimension needs attention?
+GAL-FUN-025	study	p4 quality data: accurate and consistent	A supplier ledger records a verified price incorrectly in every system. Which quality problem remains?
+GAL-FUN-026	study	p4 accessible data	A dataset is complete and correct, but the team cannot obtain it in a usable format. Which quality dimension is missing?
+GAL-FUN-027	study	p4 ML lifecycle: data ingestion	Which activity is data ingestion in an ML pipeline?
+GAL-FUN-028	study	p4 data preparation	A team standardizes date formats and removes duplicate records. Which ML lifecycle activity is it performing?
+GAL-FUN-029	glossary	loss	During supervised model training, what does loss measure?
+GAL-FUN-030	study	p4 model deployment	What is the purpose of model deployment?
+GAL-FUN-031	study	p4 model management; p9 performance tracking and versioning	Which responsibility falls within model management?
+GAL-FUN-032	glossary	inference	A deployed model assigns a category to a new request. What is this operation called?
+GAL-FUN-033	glossary	offline inference; static inference; online inference	Which workload is a suitable example of offline inference?
+GAL-FUN-034	glossary	validation set; test set	A team repeatedly compares model versions before final testing. Which dataset should support that comparison?
+GAL-FUN-035	glossary	test set	Why keep final test examples out of both training and model-selection decisions?
+GAL-FUN-036	glossary	early stopping	Which loss pattern signals that early stopping may help prevent further overfitting?
+GAL-FUN-037	glossary	distillation	Which pairing best matches a distilled student model compared with its teacher?
+GAL-FUN-038	study	p3 LLM and foundation models	How do large language models relate to foundation models?
+GAL-FUN-039	diffusion	section2.2 diffusion models	Which process is characteristic of diffusion-based image generation?
+GAL-FUN-040	glossary	prompt tuning	What does prompt tuning learn while the underlying model parameters remain frozen?
+GAL-FUN-041	study	p4 Google model families	Which Google model family is positioned for conversational assistance and multimodal question answering?
+GAL-FUN-042	study	p4 Imagen	Which requested deliverable matches Imagen's core generative capability?
+GAL-FUN-043	study	p4 Veo; p7 Cloud Vision	A team has a still image and wants to generate moving content from it. Which family fits?
+GAL-FUN-044	study	p10 modality	A service accepts photographs and produces captions. Which pairing correctly describes its input and output modalities?
+GAL-FUN-045	study	p10 latency and performance	Which model-performance measure captures the delay a user experiences before receiving a response?
+GAL-FUN-046	study	p10 performance and cost	Two models meet the task's quality and speed requirements. Which measure helps compare their operating efficiency?
+GAL-FUN-047	study	p10 availability and reliability	During demand peaks, a model service stops accepting requests. Which selection criterion was inadequately verified?
+GAL-FUN-048	ai-operations	Design for scalability	Which change primarily tests the scalability of an AI deployment?
+GAL-FUN-049	study	p4 gen AI landscape	Which landscape layer contains the interface through which employees directly use generative AI capabilities?
+GAL-FUN-050	study	p6 agent and reasoning loop	Which workflow most clearly demonstrates an agent going beyond a single model response?
+GAL-FUN-051	study	p4 platform layer	Which layer supplies deployment tools and data-management APIs that connect models with applications and agents?
+GAL-FUN-052	study	p4 model layer	An AI application calls a learned algorithm to produce responses. Which landscape component is that algorithm?
+GAL-FUN-053	study	p4 infrastructure layer	Which resource belongs to the infrastructure layer rather than the application interface?
+GAL-FUN-054	glossary	embedding layer; embedding space; embedding vector	What does the dimensionality of an embedding vector describe?
+GAL-FUN-055	summarization	How it works: extractive and abstractive summarization	A summary restates source ideas in newly composed sentences. Which summarization method is this?
+GAL-FUN-056	search-details	Personalized browse	Which content-discovery capability uses a visitor's context and navigation patterns to tailor a feed?
+GAL-FUN-057	study	p3 automate; functions taking action	Which part of a routine request workflow is automation, rather than an advisory output?
+GAL-FUN-058	glossary	pre-training; fine-tuning	Which dataset best matches the initial pretraining stage of a general-purpose foundation model?
+GAL-FUN-059	glossary	fine-tuning	Which adaptation performs additional training on a pretrained model for a specialized task?
+GAL-FUN-060	glossary	parameter; hyperparameter; batch size; epoch	Which value is normally learned during model training rather than chosen as a training setting?
+GAL-APP-001	study	p5: customer experience products	A contact center wants suggestions for human representatives during ongoing conversations. Which offering fits best?
+GAL-APP-002	study	p5: Gemini Notebook	A researcher wants answers grounded in uploaded project documents. Which Google application addresses this workflow?
+GAL-APP-003	translate-docs	Translate a document from Cloud Storage; Models and glossaries require source language	Without a glossary or specified model, how does Document Translation handle an omitted source-language code?
+GAL-APP-004	workspace	Conquer your inbox	A salesperson needs help composing a response within an existing email thread. Which Workspace integration fits?
+GAL-APP-005	meet-notes	After the meeting: notes document stored in organizer Google Drive	Where does Meet save the generated notes document after a meeting?
+GAL-APP-006	study	p5 Google Workspace with Gemini	A presenter wants an illustration generated directly in an existing deck. Which integration is designed for this workflow?
+GAL-APP-007	workspace	Become a data expert instantly	A team wants to organize tabular sales data using natural-language requests. Which Workspace integration is the closest fit?
+GAL-APP-008	workspace	Gemini: secure everyday AI assistant at work	Which Google offering is positioned as an everyday conversational assistant for brainstorming and content creation?
+GAL-APP-009	study	p8 Gems	An analyst repeatedly applies the same review instructions in Gemini. Which feature packages those instructions for reuse?
+GAL-APP-010	notebook-chat	Select a citation to review the quote in context	What happens when a user selects a citation in a Gemini Notebook chat response?
+GAL-APP-011	workspace	Turn trusted business files into audio overviews	Which material grounds a Gemini Notebook Audio Overview?
+GAL-APP-012	notebook-chat	Select which sources the model should use	What can a researcher control through source selection in Gemini Notebook chat?
+GAL-APP-013	study	p5 Gemini Enterprise	An employee portal needs answers across connected company repositories. Which offering targets that organization-wide search experience?
+GAL-APP-014	search-details	Blended Search	Which Agent Search feature lets one application query website and document data stores together?
+GAL-APP-015	search-details	Search: understand intent; keyword and semantic search	Which retrieval approach considers the meaning of a query as well as its literal words?
+GAL-APP-016	search-details	Grounded AI answer generation	What does Agent Search include with grounded generated answers to identify supporting evidence?
+GAL-APP-017	assist-basics	Conversation profiles; messages	What does an Agent Assist conversation profile contain?
+GAL-APP-018	assist-features	Generative AI session summarization: multiple human agents	Two human agents handle different portions of a call. What summary does each receive at wrap-up?
+GAL-APP-019	assist-features	Agent coaching	A support agent needs timely reminders about required procedural steps during a call. Which feature fits?
+GAL-APP-020	insights-overview	Conversation analytics and topic modeling	Managers want to identify recurring contact reasons across thousands of customer conversations. Which product is the closest fit?
+GAL-APP-021	insights-sentiment	Sentiment analysis: emotional intent	A conversation receives a positive sentiment result. Which interpretation is supported by that result alone?
+GAL-APP-022	assist-basics	Virtual agent stage and handoff stage	Customers should receive automated replies before escalation to a person. Which contact-center component handles that initial conversation?
+GAL-APP-023	study	p5 CCaaS foundation	A company needs the cloud-native platform beneath its customer-service conversations and AI assistance. Which offering fills that role?
+GAL-APP-024	speech-adaptation	Overview; Improve recognition of words and phrases	Speech-to-Text misrecognizes uncommon product names. Which feature can bias recognition toward those terms?
+GAL-APP-025	diarization	Speaker diarization: word tags identify individual voices	A diarized transcript marks words with speaker numbers. What do those numbers represent?
+GAL-APP-026	voice	Voices; Other audio output settings	Which speech characteristic can a team choose through the Text-to-Speech voice selection?
+GAL-APP-027	ssml	break element	A team needs a deliberate pause within a synthesized announcement. Which supported control expresses it?
+GAL-APP-028	docai	Document AI components: identify key-value pairs	A finance workflow needs named fields from scanned supplier forms. Which Document AI capability produces this output?
+GAL-APP-029	docai	Digitize documents using OCR to get text and layout	Which result is specifically produced by OCR when processing a photographed sign?
+GAL-APP-030	vision	Image labeling: detect objects and concepts	A photo catalog needs tags such as furniture or vehicle. Which Vision capability is appropriate?
+GAL-APP-031	language	Entity analysis; content classification; syntactic analysis	Which Natural Language result identifies the organizations and locations mentioned in a customer message?
+GAL-APP-032	language	Entity sentiment analysis	A review names a hotel but the analyst wants the writer's attitude toward it. Which analysis fits?
+GAL-PLT-001	modelgarden	Overview and Advantages; study p9 Model Registry tracks versions	A team wants to compare supported models from Google and partners. Where should it begin?
+GAL-PLT-002	functions	Introduction: model outputs structured tool name/parameters; application executes tool.	What does a model return when it requests an external tool through function calling?
+GAL-PLT-003	playbooks	Introduction: basic building block; defer conversation handling	In Conversational Agents, what supplies task instructions to an LLM and can delegate conversation handling?
+GAL-PLT-004	orgmodels	Control access to Model Garden models; vertexai.allowedModels	An administrator must deny access to unapproved Model Garden models across projects. Which policy fits?
+GAL-PLT-005	study	p6 MLOps tools	Which platform capability coordinates collaboration, monitoring and improvement across a model's operational lifecycle?
+GAL-PLT-006	study	p6 AutoML and custom training	A team has labeled data but limited experience implementing training algorithms. Which option reduces custom model-building effort?
+GAL-PLT-007	study	p6 Model Builder: fully custom with ML framework	Which model-building path lets a team supply its own training code and ML framework?
+GAL-PLT-008	gemma-card	Usage and limitations	Before choosing Gemma, a team wants its documented intended uses and limitations. Which resource directly addresses these?
+GAL-PLT-009	open-models	Overview of self-deployed models	A team requires control over a model's deployment environment within its own Google Cloud project. Which approach fits?
+GAL-PLT-010	open-models	Self-deploy open models: publish outputs subject to licensing terms	An open model's weights are downloadable. What should a team check before publishing commercial outputs?
+GAL-PLT-011	study	p5 Google AI Studio	A developer wants to experiment quickly with Gemini prompts before planning production deployment. Which tool is positioned for this?
+GAL-PLT-012	study	p5 Agent Studio	Which studio does the study guide position for building and deploying production AI applications at scale?
+GAL-PLT-013	study	p6 reasoning loop: observes, interprets, reasons, acts	A tool returns the current stock count to an agent. What is this within the reasoning loop?
+GAL-PLT-014	study	p6 agent components: model and tools	An agent must choose its next step from available tools. Which component supplies the learned decision-making capability?
+GAL-PLT-015	functions	Application executes function; tool result returned to model	Which evidence shows that a booking tool actually changed the reservation system?
+GAL-PLT-016	study	p6 deterministic agents	A support process must follow explicitly defined conversational transitions. Which agent design most directly represents that requirement?
+GAL-PLT-017	study	p6 Types of agents	Which agent type uses both predefined conversation paths and LLM-directed responses?
+GAL-PLT-018	playbooks	Playbook data: Goals, Instructions, Examples	Which playbook component contains sample conversations that demonstrate desired interactions?
+GAL-PLT-019	study	p5 Tooling: Data stores provide access to information	Which tooling resource provides a collection of business documents for an agent to retrieve from?
+GAL-PLT-020	functions	Function declarations and function calls	What does a function declaration describe for the model?
+GAL-PLT-021	study	p9 versioning with Model Registry	A release manager needs to distinguish successive versions of a model. Which named service supports that record?
+GAL-PLT-022	study	p5 tooling: extensions	Which tooling concept connects an agent to an external service through an API?
+GAL-PLT-023	study	p5 tooling: plugins	In the study guide's tooling taxonomy, what is the role of a plugin?
+GAL-PLT-024	cloudrun	Services versus instances; autoscaling	A team needs an autoscaling HTTPS endpoint for its application. Which Cloud Run resource fits?
+GAL-PLT-025	cloudrun	Cloud Run jobs; When to use Cloud Run jobs	A scheduled Cloud Run workload must process a file batch and then exit. Which resource fits?
+GAL-PLT-026	appscript	Apps Script overview	A developer wants JavaScript automation using built-in Gmail and Calendar libraries. Which tool is designed for that workflow?
+GAL-PLT-027	appsheet	No-code applications; capture data; workflow logic	A business team wants forms and workflow logic without writing application code. Which tool is the closest fit?
+GAL-PLT-028	storage	Objects stored in buckets	A retrieval pipeline needs a bucket of original PDF files. Which storage product directly supplies that object store?
+GAL-PLT-029	cloudsql	Cloud SQL overview	An application needs managed PostgreSQL tables for business records. Which Google Cloud service fits this relational requirement?
+GAL-PLT-030	study	p6 AI on the edge	A factory runs visual inspection on a server beside its production line. Which deployment pattern is illustrated?
+GAL-PLT-031	nano	Gemini Nano and Android AICore	Which Google model is designed for local generative-AI capabilities through Android's AICore service?
+GAL-PLT-032	litert	Efficient conversion, runtime and optimization; cross-platform deployment	A team has a compatible model and needs an efficient runtime across mobile and edge devices. Which tool fits?
+GAL-PLT-033	hypercomputer	Performance-optimized infrastructure: TPUs	Which type of computation is TPU hardware specifically designed to accelerate?
+GAL-PLT-034	hypercomputer	System architecture; Benefits: High performance and goodput	What does AI Hypercomputer goodput measure?
+GAL-PLT-035	cloudrun	What is Cloud Run? source-based deployment	When using a supported Cloud Run source deployment, what happens to the submitted application code?
+GAL-PLT-036	cloud-benefits	On-demand infrastructure and physical hardware maintenance	Which responsibility primarily moves to the provider when a team uses cloud infrastructure?
+GAL-PLT-037	orgmodels	Policy evaluations; default when no policy set or inherited	An organization denies access to a model; its project defines no local model policy. What applies?
+GAL-PLT-038	study	p9 automate with Agent Platform Pipelines	A team repeats the same multi-step ML workflow for each release. Which platform capability automates that sequence?
+GAL-PLT-039	orgmodels	Model actions: predict, deploy, tune	A model policy permits prediction but must restrict further training. Which model action should it control?
+GAL-PLT-040	open-models	Considerations: support provided directly by partner	Who handles model-specific support for a self-deployed offering licensed through Cloud Marketplace?
+GAL-PRM-001	glossary	few-shot prompting; context window	Where are task demonstrations supplied when a team uses few-shot prompting?
+GAL-PRM-002	parameters	Top-P; original illustrative probability values	Token probabilities are 0.45, 0.30, 0.15 and 0.10. With top-p 0.90, how many remain eligible?
+GAL-PRM-003	prompting	Components of a prompt: instructions	Which prompt component tells the model the work it should perform?
+GAL-PRM-004	prompting	Components of a prompt: contextual information	A prompt includes the company's return policy before asking for a reply. What role does that policy play?
+GAL-PRM-005	prompting	Components of a prompt: response format	Which prompt component specifies JSON, a table or a bulleted list for the answer?
+GAL-PRM-006	study	p8 role prompting	What does role prompting primarily guide?
+GAL-PRM-007	study	p8 zero-shot prompting	A prompt gives instructions and source material but no demonstrations. Which prompting approach does it use?
+GAL-PRM-008	prompting	Components of a prompt: System instructions	Which prompt mechanism sets behavioral directives across a set of tasks in many model APIs?
+GAL-PRM-009	prompting	Few-shot examples: input and corresponding output	Which material constitutes a few-shot demonstration for a classification task?
+GAL-PRM-010	prompting	Conflicting instructions and examples	A prompt requests numeric ratings, but its demonstrations use text labels. Which prompt defect is present?
+GAL-PRM-011	prompting	Structure: ordering, labeling and delimiters	What purpose do section labels and delimiters serve in a prompt?
+GAL-PRM-012	prompting	Prompt and system design issues: too many tasks	A prompt attempts several distinct cognitive operations in one pass. Which redesign does Google recommend testing?
+GAL-PRM-013	glossary	prompt chaining	Which workflow is prompt chaining?
+GAL-PRM-014	study	p8 ReAct	Which approach combines intermediate reasoning with actions that obtain information through tools?
+GAL-PRM-015	study	p8 chain-of-thought	A demonstration includes intermediate reasoning before its conclusion. Which prompting technique does this illustrate?
+GAL-PRM-016	parameters	Temperature; model support caveat	On a model that supports it, which parameter primarily adjusts randomness during token sampling?
+GAL-PRM-017	parameters	Maximum output tokens	An application must limit how much text a model can generate per response. Which control caps that length?
+GAL-PRM-018	study	p8 safety settings; p9 model limitations	Which output property do configured safety filters primarily assess?
+GAL-PRM-019	prompting	Components of a prompt: recap	Which prompt component briefly restates key constraints and response requirements near the end?
+GAL-PRM-020	prompting	Sample prompt template	Which artifact is a prompt template?
+GAL-QUA-001	rag	Data indexing: index called corpus structures knowledge base for searching	In RAG Engine, what is the purpose of a corpus?
+GAL-QUA-002	glossary	groundedness: source support differs from factuality	An evaluator checks whether generated claims are supported by retrieved passages. Which quality is being assessed?
+GAL-QUA-003	grounding	Grounding with Agent Search	Which grounding option connects a model to document collections stored in Google's managed retrieval application?
+GAL-QUA-004	grounding	Grounding with Google Search	A supported model must use broad public-web information. Which Google grounding option serves this purpose?
+GAL-QUA-005	rag	Retrieval	In RAG, what does the retrieval stage select in response to the user's query?
+GAL-QUA-006	rag	Generation; context augmentation	After relevant passages are retrieved, how are they normally used in retrieval-augmented generation?
+GAL-QUA-007	rag	Data transformation: chunking	During RAG preparation, what does chunking do to a document?
+GAL-QUA-008	glossary	groundedness: grounded model not always factual	A response accurately reflects a source that contains an error. Which description can still apply to the response?
+GAL-QUA-009	study	p9 knowledge cutoff	What does a model's knowledge cutoff describe?
+GAL-QUA-010	eval-metrics	Agent evaluation: tool_use_quality	Which agent evaluation metric directly assesses whether its function calls correctly address the user request?
+GAL-QUA-011	study	p9 edge cases	What does edge-case evaluation primarily investigate?
+GAL-QUA-012	hitl	How does human-in-the-loop work: active learning	In active learning, who selects the data to be sent for human labeling?
+GAL-QUA-013	study	p9 post-generation review	What distinguishes post-generation human review in the study guide's deployment lifecycle?
+GAL-QUA-014	eval-metrics	Targeted quality metrics: INSTRUCTION_FOLLOWING	An evaluator checks whether a response respected the requested constraints. Which targeted metric matches this assessment?
+GAL-QUA-015	eval-metrics	Targeted quality metrics: TEXT_QUALITY	An evaluator scores fluency, coherence and grammar. Which targeted quality dimension is being measured?
+GAL-QUA-016	eval-metrics	Static rubrics; adaptive rubrics	What distinguishes a static evaluation rubric from an adaptive one?
+GAL-QUA-017	evaluation	Custom functions	A team has written a deterministic validator for its own output rules. Which evaluation method can incorporate it?
+GAL-QUA-018	evaluation	Computation-based metrics	Which evaluation approach uses deterministic comparisons when reference answers are available?
+GAL-QUA-019	study	p9 Drift monitoring	Which Google tool does the study guide associate with detecting changes in deployed model accuracy?
+GAL-QUA-020	evaluation	Evaluation dataset generation: production logs	Which evaluation-data source directly samples how an AI application is being used in practice?
+GAL-BUS-001	privacy	Introduction: definition and token consistency	An analytics team replaces email addresses with consistent cryptographically generated tokens. Which privacy technique is used?
+GAL-BUS-002	iam	Access in Google Cloud; Principal, Role, Resource	In Google Cloud IAM, what groups the permissions granted to a principal on a resource?
+GAL-BUS-003	scc	Overview risk management; iam Access in Google Cloud; kms overview; armor overview	For Security Command Center and IAM respectively, which pairing matches their primary roles?
+GAL-BUS-004	study	p10 top-down and bottom-up strategy	Which approach combines top-down and bottom-up contributions to an AI adoption strategy?
+GAL-BUS-005	business-usecase	Business goal and success criteria: direct financial gains	Which measure describes a business outcome rather than a model or service characteristic?
+GAL-BUS-006	business-usecase	Type of AI/ML: determine whether AI is required	A workflow routes records using a complete, fixed lookup table. Which starting approach best fits that requirement?
+GAL-BUS-007	study	p10 needs: privacy	Private employee records will be inputs to a new assistant. Which planning requirement does this data sensitivity determine?
+GAL-BUS-008	study	p10 needs: connectivity	A field application must work where internet access is unreliable. Which planning constraint is raised?
+GAL-BUS-009	business-usecase	Analyze existing business offerings and capabilities	Which activity assesses existing capabilities before an AI use case is implemented?
+GAL-BUS-010	ai-operations	Foster a culture of operational excellence: continuous learning	An operations team schedules recurring training as AI tools evolve. Which practice does this implement?
+GAL-BUS-011	study	p10 resources	Which group captures the implementation resources highlighted in the study guide?
+GAL-BUS-012	business-usecase	Operational efficiency; employee working hours	Which metric best captures staff effort for an AI-assisted writing workflow that includes mandatory review?
+GAL-BUS-013	business-strategy	Baseline current metrics before release	What does measuring the current business process provide before an AI rollout?
+GAL-BUS-014	business-usecase	Business process change	What should a business-process-change assessment examine when adopting an AI assistant?
+GAL-BUS-015	study	p10 continuous improvement	A team revises its AI service using feedback and measured results. Which strategic practice is this?
+GAL-BUS-016	study	p10 Responsible AI and Secure AI; p9 Fairness	Which concern is specifically about responsible use of AI rather than protecting AI assets from unauthorized activity?
+GAL-BUS-017	ai-governance	Use explainable AI	Which concept concerns helping people understand how a model arrives at its outputs?
+GAL-BUS-018	ai-governance	Establish accountability	Clear ownership of AI development, deployment and outcomes implements which governance principle?
+GAL-BUS-019	ai-governance	Track data lineage	Which information belongs in a data-lineage record?
+GAL-BUS-020	privacy	Supported cryptographic methods: deterministic encryption	Which Sensitive Data Protection method can support authorized re-identification of protected values?
+GAL-BUS-021	privacy	Supported cryptographic methods: format preserving encryption	What distinguishes format-preserving encryption from a transformation that changes the input format?
+GAL-BUS-022	iam-secure	Use limited predefined or custom roles; custom roles	An organization needs a role with its own selected permissions. Which IAM construct defines that set?
+GAL-BUS-023	iam	Principals: human users and workloads	Which IAM principal type represents an application workload?
+GAL-BUS-024	iam	Allow policies and role bindings	Which relationship is recorded by an IAM allow-policy binding?
+GAL-BUS-025	saif	Harmonize platform-level controls	Teams operate several AI platforms with different security settings. Which SAIF element addresses consistent organizational protection?
+GAL-BUS-026	saif	Extend detection and response	An organization adds AI-service alerts to its incident workflow. Which SAIF principle does that apply?
+GAL-BUS-027	saif	Contextualize AI system risks in surrounding business processes	A risk review examines how failures of an AI assistant would affect the company's approval workflow. Which SAIF element fits?
+GAL-BUS-028	glossary	selection bias; coverage bias	An evaluation sample comes from one city although the service targets all locations. Which bias concern is raised?

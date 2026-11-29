@@ -18,7 +18,7 @@ import { ClassQuestions } from "@/components/teach/ClassQuestions";
 import { StudentDetail } from "@/components/teach/StudentDetail";
 import { scoreBar, scoreChip, scoreLevel, scoreTrack } from "@/components/teach/scoreColors";
 
-type QuizReportData = ClassReport & { plays: number };
+type QuizReportData = Omit<ClassReport, "passPct"> & { plays: number; passPct: number };
 
 function pct(correct: number, answered: number): number {
   return answered ? Math.round((correct / answered) * 100) : 0;

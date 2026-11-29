@@ -73,7 +73,7 @@ export async function GET(req: NextRequest) {
     };
     const dmvPassPct = new Map(STATES.map((st) => [st.code, st.passingScore]));
     const passPctOf = (state: string | undefined, examId: string) =>
-      examId === COMMUNITY_DMV_KEY ? dmvPassPct.get(state ?? "") ?? 80 : getExamByStateCode(state)?.passPct ?? 80;
+      examId === COMMUNITY_DMV_KEY ? dmvPassPct.get(state ?? "") ?? 80 : (getExamByStateCode(state) ? getExamByStateCode(state)!.passPct : 80);
 
     const lookups = new Map<string, ReturnType<typeof classQuestionLookup>>();
     const lookup = (examId: string) => {

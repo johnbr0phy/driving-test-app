@@ -42,7 +42,7 @@ function studentDetail(
   m: MemberDoc,
   label: (k: string) => string,
   classTopics: Record<string, { a: number; c: number }>,
-  passPct: number,
+  passPct: number | null,
   optionCount: (questionId: string) => number,
 ): ClassStudentDetail {
   const share = (c: number, a: number) => (a ? c / a : 0);
@@ -68,7 +68,7 @@ function studentDetail(
     .sort((a, b) => Number(b.judged) - Number(a.judged) || (a.judged ? share(a.correct, a.answered) - share(b.correct, b.answered) : b.answered - a.answered));
   const focus =
     (m.answered ?? 0) >= STUDENT_MIN_ANSWERS
-      ? topics.filter((t) => t.judged && (t.correct / t.answered) * 100 < passPct).slice(0, 3).map((t) => t.key)
+      ? topics.filter((t) => t.judged && (passPct === null ? t.correct < t.answered : (t.correct / t.answered) * 100 < passPct)).slice(0, 3).map((t) => t.key)
       : [];
   const missed = Object.entries(m.missed ?? {})
     .filter(([, n]) => n > 0)
@@ -92,7 +92,7 @@ function studentDetail(
  */
 export interface ReportSubject {
   name: string;
-  passPct: number;
+  passPct: number | null;
   topicLabel: (key: string) => string;
   lookup: (questionId: string) => ClassQuestionDisplay | undefined;
 }
@@ -105,7 +105,7 @@ export function buildClassReport(
   subject?: ReportSubject,
 ): ClassReport {
   const exam = subject ? undefined : classExamInfo(c.examId, c.state);
-  const passPct = subject?.passPct ?? exam?.passPct ?? 70;
+  const passPct = subject ? subject.passPct : exam ? exam.passPct : 70;
   const label = (k: string) => subject?.topicLabel(k) ?? exam?.topicLabel(k) ?? k;
   const weekAgo = now - WEEK_MS;
   const lookup = subject?.lookup ?? classQuestionLookup(c.examId);
@@ -180,7 +180,7 @@ export function buildClassReport(
     answered: students.reduce((s, x) => s + x.answered, 0),
     correct: students.reduce((s, x) => s + x.correct, 0),
     activeThisWeek: students.filter((s) => s.lastActive && Date.parse(s.lastActive) >= weekAgo).length,
-    passedATest: students.filter((s) => s.bestTest && s.bestTest.pct >= passPct).length,
+    passedATest: students.filter((s) => s.bestTest && passPct !== null && s.bestTest.pct >= passPct).length,
     topics: Object.entries(topicTotals)
       .map(([key, v]) => ({ key, label: label(key), answered: v.a, correct: v.c }))
       .sort((a, b) => a.correct / a.answered - b.correct / b.answered),

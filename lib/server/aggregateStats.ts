@@ -93,7 +93,7 @@ function newExitTally(now: number) {
     now,
     examOf: (id) => (dmvIds.has(id) ? COMMUNITY_DMV_KEY : examOf(id)),
     passPctOf: (state, examId) =>
-      examId === COMMUNITY_DMV_KEY ? dmvPassPct.get(state ?? "") ?? 80 : getExamByStateCode(state)?.passPct ?? 80,
+      examId === COMMUNITY_DMV_KEY ? dmvPassPct.get(state ?? "") ?? 80 : (getExamByStateCode(state) ? getExamByStateCode(state)!.passPct : 80),
   });
 }
 

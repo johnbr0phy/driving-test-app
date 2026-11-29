@@ -477,6 +477,7 @@ export const ro: TranslationKeys = {
     ],
     oneTimePayment: "Plată unică",
     cheaperThanRetest: "Mai ieftin decât să dai examenul din nou",
+    payByCard: "Plătește cu cardul",
     getPremium: "Ia Premium",
     illTakeMyChances: "Îmi asum riscul",
     socialProof: "Peste 2.000 de cursanți au trecut cu Tigertest",

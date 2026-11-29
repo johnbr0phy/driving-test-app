@@ -4464,6 +4464,7 @@ export const vi: TranslationKeys = {
     ],
     oneTimePayment: "thanh toán một lần",
     cheaperThanRetest: "Rẻ hơn thi lại",
+    payByCard: "Thanh toán bằng thẻ",
     getPremium: "Mua Premium",
     illTakeMyChances: "Tôi sẽ thử vận may",
     socialProof: "Hơn 2.000 học viên đã thi đậu với Tigertest",

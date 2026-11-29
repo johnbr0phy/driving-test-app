@@ -19,6 +19,7 @@ import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { safeAuthDestination, signupForDestination } from "@/lib/authDestination";
 import { upgradeCourse } from "@/lib/upgradeCourse";
 import { paywallTheme } from "@/lib/paywallTheme";
+import "@/components/v2/theme.css";
 import { QUIZ_LIMITS } from "@/lib/quizzes";
 
 const QUIZ_BENEFITS = [

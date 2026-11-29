@@ -477,6 +477,7 @@ export const el: TranslationKeys = {
     ],
     oneTimePayment: "Εφάπαξ πληρωμή",
     cheaperThanRetest: "Φθηνότερο από μια επανεξέταση",
+    payByCard: "Πληρωμή με κάρτα",
     getPremium: "Πάρε το Premium",
     illTakeMyChances: "Θα το ρισκάρω",
     socialProof: "Πάνω από 2.000 άτομα πέρασαν με το Tigertest",

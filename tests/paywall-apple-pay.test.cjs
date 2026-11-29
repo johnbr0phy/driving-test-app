@@ -4,6 +4,11 @@ const assert = require("node:assert/strict");
 const { mountPaywallApplePay, canOfferApplePay } = require("../lib/paywallApplePay.ts");
 
 const nextTurn = () => new Promise(resolve => setImmediate(resolve));
+function deferred() {
+  let resolve, reject;
+  const promise = new Promise((ok, fail) => { resolve = ok; reject = fail; });
+  return { promise, resolve, reject };
+}
 
 function fixture() {
   const events = {};
@@ -30,10 +35,11 @@ function fixture() {
     destroy: test.mock.fn(),
   };
   const checkout = {
+    changeAppearance: test.mock.fn(),
     loadActions: async () => ({ type: "success", actions }),
     createExpressCheckoutElement: test.mock.fn(() => element),
   };
-  const stripe = { initCheckout: () => checkout };
+  const stripe = { initCheckout: test.mock.fn(() => checkout) };
   const view = {
     load: async () => stripe,
     prepare: test.mock.fn(async () => payment),
@@ -44,7 +50,7 @@ function fixture() {
     complete: url => completed.push(url),
   };
   const event = { expressPaymentType: "apple_pay", billingDetails: {email: "learner@example.test"}, paymentFailed: test.mock.fn() };
-  return { events, totals, errors, completed, confirms, busy, payment, session, event, actions, element, checkout, view };
+  return { events, totals, errors, completed, confirms, busy, payment, session, event, actions, element, checkout, stripe, view };
 }
 
 test("preflight skips insecure, unsupported and native browsers, including a throwing Apple API", () => {
@@ -75,7 +81,7 @@ test("preflight skips insecure, unsupported and native browsers, including a thr
 
 test("ready only shows an available Apple Pay wallet and presents Stripe's exact total", async () => {
   const f = fixture();
-  const unmount = mountPaywallApplePay({}, f.view);
+  const unmount = mountPaywallApplePay({}, f.view, "light").destroy;
   await nextTurn();
   assert.equal(f.element.mount.mock.callCount(), 1);
   const options = f.checkout.createExpressCheckoutElement.mock.calls[0].arguments[0];
@@ -91,12 +97,12 @@ test("ready only shows an available Apple Pay wallet and presents Stripe's exact
 
 test("an unmounted paywall cannot start preparing or mount its stale wallet", async () => {
   const f = fixture();
-  mountPaywallApplePay({}, f.view)();
+  mountPaywallApplePay({}, f.view, "light").destroy();
   await nextTurn();
   assert.equal(f.view.prepare.mock.callCount(), 0);
   let release;
   f.view.prepare = () => new Promise(resolve => { release = resolve; });
-  const close = mountPaywallApplePay({}, f.view);
+  const close = mountPaywallApplePay({}, f.view, "light").destroy;
   await nextTurn();
   close();
   release(f.payment);
@@ -106,8 +112,9 @@ test("an unmounted paywall cannot start preparing or mount its stale wallet", as
 
 test("guest approval includes wallet email and hands off only once to the verified purchase return", async () => {
   const f = fixture();
-  const close = mountPaywallApplePay({}, f.view);
+  const close = mountPaywallApplePay({}, f.view, "light").destroy;
   await nextTurn();
+  f.events.ready({ availablePaymentMethods: { applePay: true } });
   f.events.cancel();
   assert.deepEqual(f.completed, []);
   await Promise.all([f.events.confirm(f.event), f.events.confirm(f.event)]);
@@ -125,8 +132,9 @@ test("guest approval includes wallet email and hands off only once to the verifi
 test("guest without wallet contact and a buyer whose account changed cannot confirm", async () => {
   for (const change of ["email", "buyer", "disabled"]) {
     const f = fixture();
-    const close = mountPaywallApplePay({}, f.view);
+    const close = mountPaywallApplePay({}, f.view, "light").destroy;
     await nextTurn();
+    f.events.ready({ availablePaymentMethods: { applePay: true } });
     if (change === "email") f.event.billingDetails = {};
     if (change === "buyer") f.payment.isCurrentBuyer = () => false;
     if (change === "disabled") f.view.disabled = () => true;
@@ -146,12 +154,129 @@ test("signed-in payment retains the account email and a declined payment keeps o
     received = args;
     return { type: "error", error: { message: "Try another payment method." } };
   };
-  const close = mountPaywallApplePay({}, f.view);
+  const close = mountPaywallApplePay({}, f.view, "light").destroy;
   await nextTurn();
+  f.events.ready({ availablePaymentMethods: { applePay: true } });
   await f.events.confirm(f.event);
   assert.equal("email" in received, false);
   assert.deepEqual(f.errors, ["Try another payment method."]);
   assert.deepEqual(f.completed, []);
   assert.deepEqual(f.busy, [true, false]);
   close();
+});
+
+test("Stripe.js and session creation overlap, then iframe and validated Checkout actions overlap", async () => {
+  const f = fixture();
+  const script = deferred(), payment = deferred(), actions = deferred();
+  f.view.load = test.mock.fn(() => script.promise);
+  f.view.prepare = test.mock.fn(() => payment.promise);
+  f.checkout.loadActions = test.mock.fn(() => actions.promise);
+  const wallet = mountPaywallApplePay({}, f.view, "dark");
+  await nextTurn();
+  assert.equal(f.view.load.mock.callCount(), 1);
+  assert.equal(f.view.prepare.mock.callCount(), 1);
+  assert.equal(f.checkout.createExpressCheckoutElement.mock.callCount(), 0);
+
+  script.resolve(f.stripe);
+  payment.resolve(f.payment);
+  await nextTurn();
+  assert.equal(f.checkout.loadActions.mock.callCount(), 1);
+  assert.equal(f.element.mount.mock.callCount(), 1);
+  f.events.ready({ availablePaymentMethods: {applePay: true} });
+  assert.deepEqual(f.totals, []);
+  await f.events.confirm(f.event);
+  assert.equal(f.confirms.length, 0);
+  actions.resolve({ type: "success", actions: f.actions });
+  await nextTurn();
+  assert.equal(f.totals.at(-1), "CA$13.99");
+  assert.equal(f.payment.onClick.mock.callCount(), 0);
+
+  const options = f.stripe.initCheckout.mock.calls[0].arguments[0].elementsOptions;
+  assert.deepEqual(options.appearance, {theme: "night", variables: {borderRadius: "24px"}});
+  const elementOptions = f.checkout.createExpressCheckoutElement.mock.calls[0].arguments[0];
+  assert.equal(elementOptions.buttonHeight, 48);
+  assert.equal(elementOptions.buttonTheme, undefined); // Stripe chooses the contrast from Appearance.
+  wallet.setTheme("light");
+  wallet.setTheme("light");
+  assert.equal(f.checkout.changeAppearance.mock.callCount(), 1);
+  assert.deepEqual(f.checkout.changeAppearance.mock.calls[0].arguments[0], {theme: "stripe", variables: {borderRadius: "24px"}});
+  assert.equal(f.view.prepare.mock.callCount(), 1);
+  assert.equal(f.element.mount.mock.callCount(), 1);
+  wallet.destroy();
+});
+
+test("an early ready signal cannot expose an unavailable or invalid session", async () => {
+  for (const reason of ["id", "status", "buyer", "loaderror", "actions", "close"]) {
+    const f = fixture(), result = deferred();
+    f.checkout.loadActions = () => result.promise;
+    const wallet = mountPaywallApplePay({}, f.view, "light");
+    await nextTurn();
+    f.events.ready({ availablePaymentMethods: {applePay: true} });
+    if (reason === "id") f.session.id = "cs_wrong";
+    if (reason === "status") f.session.status.type = "complete";
+    if (reason === "buyer") f.payment.isCurrentBuyer = () => false;
+    if (reason === "loaderror") f.events.loaderror();
+    if (reason === "close") wallet.destroy();
+    result.resolve(reason === "actions" ? {type: "error"} : {type: "success", actions: f.actions});
+    await nextTurn();
+    assert.ok(f.totals.every(value => value === null), reason);
+    assert.deepEqual(f.completed, []);
+    if (reason !== "close") wallet.destroy();
+  }
+});
+
+test("a Strict Mode replay starts a single session and an SDK failure leaves other checkout available", async () => {
+  const f = fixture();
+  const script = deferred();
+  f.view.load = test.mock.fn(() => script.promise);
+  mountPaywallApplePay({}, f.view, "light").destroy();
+  const wallet = mountPaywallApplePay({}, f.view, "light");
+  await nextTurn();
+  assert.equal(f.view.prepare.mock.callCount(), 1);
+  assert.equal(f.view.load.mock.callCount(), 1);
+  script.reject(new Error("Stripe.js unavailable"));
+  await nextTurn();
+  assert.deepEqual(f.totals, [null]);
+  assert.deepEqual(f.busy, []);
+  assert.equal(f.element.mount.mock.callCount(), 0);
+  assert.equal(f.payment.onClick.mock.callCount(), 0);
+  wallet.destroy();
+});
+
+test("eligible prewarming shares just the SDK, retries a blocked script and never prepares a payment", async () => {
+  const sdkPath = require.resolve("@stripe/stripe-js/pure");
+  const helperPath = require.resolve("../lib/paywallStripe.ts");
+  const savedSdk = require.cache[sdkPath], savedWindow = Object.getOwnPropertyDescriptor(globalThis, "window");
+  const savedKey = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY;
+  const blocked = deferred();
+  const load = test.mock.fn(() => blocked.promise);
+  require.cache[sdkPath] = { id: sdkPath, filename: sdkPath, loaded: true, exports: { loadStripe: load } };
+  const win = {isSecureContext: true};
+  Object.defineProperty(globalThis, "window", {configurable: true, value: win});
+  process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY = "pk_test";
+  try {
+    const {warmPaywallApplePay, loadPaywallStripe} = require(helperPath);
+    warmPaywallApplePay();
+    assert.equal(load.mock.callCount(), 0);
+    win.ApplePaySession = {canMakePayments: () => true};
+    warmPaywallApplePay();
+    warmPaywallApplePay();
+    const waiting = loadPaywallStripe();
+    assert.equal(load.mock.callCount(), 1);
+    blocked.reject(new Error("Script blocked"));
+    assert.equal(await waiting, null);
+    const stripe = {};
+    load.mock.mockImplementation(() => Promise.resolve(stripe));
+    assert.equal(await loadPaywallStripe(), stripe);
+    warmPaywallApplePay();
+    assert.equal(load.mock.callCount(), 2);
+  } finally {
+    delete require.cache[helperPath];
+    if (savedSdk) require.cache[sdkPath] = savedSdk;
+    else delete require.cache[sdkPath];
+    if (savedKey === undefined) delete process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY;
+    else process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY = savedKey;
+    delete globalThis.window;
+    if (savedWindow) Object.defineProperty(globalThis, "window", savedWindow);
+  }
 });

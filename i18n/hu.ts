@@ -477,6 +477,7 @@ export const hu: TranslationKeys = {
     ],
     oneTimePayment: "Egyszeri fizetés",
     cheaperThanRetest: "Olcsóbb, mint egy pótvizsga",
+    payByCard: "Fizetés kártyával",
     getPremium: "Kérem a Premiumot",
     illTakeMyChances: "Megpróbálom így",
     socialProof: "Több mint 2000 tanuló vizsgázott sikeresen a Tigertesttel",

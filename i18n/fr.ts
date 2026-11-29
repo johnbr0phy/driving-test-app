@@ -477,6 +477,7 @@ export const fr: TranslationKeys = {
     ],
     oneTimePayment: "paiement unique",
     cheaperThanRetest: "Moins cher qu'un nouvel examen",
+    payByCard: "Payer par carte",
     getPremium: "Passer à Premium",
     illTakeMyChances: "Je tente ma chance",
     socialProof: "Plus de 2 000 candidats ont réussi avec Tigertest",

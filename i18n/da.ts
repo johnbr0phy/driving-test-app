@@ -477,6 +477,7 @@ export const da: TranslationKeys = {
     ],
     oneTimePayment: "Engangsbetaling",
     cheaperThanRetest: "Billigere end en omprøve",
+    payByCard: "Betal med kort",
     getPremium: "Få Premium",
     illTakeMyChances: "Jeg prøver uden",
     socialProof: "Over 2.000 har bestået med Tigertest",

@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { loadStripe } from "@stripe/stripe-js/pure";
+import { useLayoutEffect, useRef, useState } from "react";
+import { useTheme } from "@/contexts/ThemeContext";
+import { loadPaywallStripe } from "@/lib/paywallStripe";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { canOfferApplePay, mountPaywallApplePay } from "@/lib/paywallApplePay";
 
@@ -13,22 +14,38 @@ interface Props {
 }
 
 export function PaywallApplePay({ prepare, disabled = false, onBusyChange, onTotalChange }: Props) {
+  const { resolvedTheme } = useTheme();
+  const theme = useRef(resolvedTheme);
+  const controller = useRef<ReturnType<typeof mountPaywallApplePay> | null>(null);
   const container = useRef<HTMLDivElement>(null);
   const disabledRef = useRef(disabled);
   const [total, setTotal] = useState<string | null>(null);
+  const [checking, setChecking] = useState(false);
   const [error, setError] = useState("");
   disabledRef.current = disabled;
 
-  useEffect(() => {
+  useLayoutEffect(() => {
+    theme.current = resolvedTheme;
+    controller.current?.setTheme(resolvedTheme);
+  }, [resolvedTheme]);
+
+  useLayoutEffect(() => {
     setTotal(null);
     setError("");
+    setChecking(false);
     const key = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY;
     if (!key || !container.current || !canOfferApplePay()) return;
-    const unmount = mountPaywallApplePay(container.current, {
-      load: () => loadStripe(key),
+    setChecking(true);
+    // Keep the hosted button in place while Stripe checks the wallet. Release
+    // the space if a browser extension or a stalled connection silences Stripe.
+    const timeout = window.setTimeout(() => setChecking(false), 8000);
+    controller.current = mountPaywallApplePay(container.current, {
+      load: loadPaywallStripe,
       prepare,
       disabled: () => disabledRef.current,
       show: price => {
+        window.clearTimeout(timeout);
+        setChecking(false);
         setTotal(price);
         onTotalChange?.(price);
       },
@@ -38,16 +55,19 @@ export function PaywallApplePay({ prepare, disabled = false, onBusyChange, onTot
         onBusyChange?.(busy);
       },
       complete: url => window.location.assign(url),
-    });
+    }, theme.current);
     return () => {
-      unmount();
+      window.clearTimeout(timeout);
+      controller.current?.destroy();
+      controller.current = null;
       onTotalChange?.(null);
     };
   }, [prepare, onBusyChange, onTotalChange]);
 
   return (
-    <div className={total ? "w-full" : "pointer-events-none invisible absolute h-0 w-full overflow-hidden"} aria-hidden={!total} inert={!total || disabled}>
-      <div ref={container} />
+    <div className={total || checking ? "relative w-full" : "pointer-events-none invisible absolute h-0 w-full overflow-hidden"} aria-hidden={!total} inert={!total || disabled}>
+      {checking && <div className="h-12 w-full rounded-full bg-gray-100 motion-safe:animate-pulse dark:bg-gray-800" />}
+      <div ref={container} className={total ? undefined : "invisible absolute inset-x-0 top-0"} />
       {error && total && <p className="mt-1 text-sm text-red-700 dark:text-red-300" role="alert">{error}</p>}
     </div>
   );

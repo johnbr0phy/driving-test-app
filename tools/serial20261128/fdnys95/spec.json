@@ -1,0 +1,78 @@
+{
+  "id": "fdnys95",
+  "stateCode": "FDNYS95",
+  "idBase": 57100,
+  "questionIdPrefix": "S95-",
+  "slug": "fdny-s95",
+  "landingPath": "/fdny-s95-practice-test",
+  "passPct": 70,
+  "realQuestions": 35,
+  "realMinutes": 53,
+  "testCount": 4,
+  "questionsPerTest": 35,
+  "bankSize": 140,
+  "outline": "FDNY S-95 October2026 owner study guide. Editorial chapter-based coverage; owner publishes no domain weights.",
+  "categories": [
+    {
+      "key": "s95ScopeSignals",
+      "label": "Supervision and Signals",
+      "perTest": 8,
+      "segment": "SIG",
+      "pool": 32
+    },
+    {
+      "key": "s95Devices",
+      "label": "Devices and Alarm Response",
+      "perTest": 11,
+      "segment": "DEV",
+      "pool": 44
+    },
+    {
+      "key": "s95Inspection",
+      "label": "Inspections, Records and Impairments",
+      "perTest": 11,
+      "segment": "INS",
+      "pool": 44
+    },
+    {
+      "key": "s95FireSafety",
+      "label": "Extinguishers and Battery Safety",
+      "perTest": 5,
+      "segment": "SAF",
+      "pool": 20
+    }
+  ],
+  "premium": "existingUSDprice",
+  "tiger": "reuse existing firefighting tiger; no images modified",
+  "differences": "140 original questions; four nonoverlapping35-question practices and four topic training steps. Untimed English practice, not official FDNY questions. No official domain weights published; editorial allocation.",
+  "trainingSets": [
+    {
+      "name": "Supervision and Signals",
+      "categories": [
+        "s95ScopeSignals"
+      ],
+      "size": 32
+    },
+    {
+      "name": "Devices and Alarm Response",
+      "categories": [
+        "s95Devices"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Inspections, Records and Impairments",
+      "categories": [
+        "s95Inspection"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Extinguishers and Battery Safety",
+      "categories": [
+        "s95FireSafety"
+      ],
+      "size": 20
+    }
+  ]
+}

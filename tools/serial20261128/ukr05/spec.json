@@ -1,0 +1,123 @@
+{
+  "examId": "ukr05",
+  "stateCode": "UKR05",
+  "prefix": "R05-",
+  "idBase": 56400,
+  "slug": "/cii-r05-financial-protection",
+  "landingPath": "/cii-r05-financial-protection-practice-test",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "realQuestions": 50,
+  "realMinutes": 60,
+  "priceUSD": 9.99,
+  "categories": [
+    {
+      "key": "r05Market",
+      "segment": "MKT",
+      "label": "Consumer and market factors",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "r05Needs",
+      "segment": "NEE",
+      "label": "Protection needs and sources",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "r05State",
+      "segment": "STA",
+      "label": "State and local authority benefits",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "r05Life",
+      "segment": "LIF",
+      "label": "Life assurance and pension protection",
+      "perTest": 8,
+      "pool": 32
+    },
+    {
+      "key": "r05Tax",
+      "segment": "TAX",
+      "label": "Protection taxation",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "r05Income",
+      "segment": "INC",
+      "label": "Income protection",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "r05Critical",
+      "segment": "CRI",
+      "label": "Critical illness",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "r05Care",
+      "segment": "CAR",
+      "label": "Long-term care",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "r05Other",
+      "segment": "OTH",
+      "label": "Other protection insurance",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "r05Advice",
+      "segment": "ADV",
+      "label": "Protection advice and priorities",
+      "perTest": 6,
+      "pool": 24
+    }
+  ],
+  "training": [
+    {
+      "name": "Needs and Support",
+      "categories": [
+        "r05Market",
+        "r05Needs",
+        "r05State",
+        "r05Care"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Life and Tax",
+      "categories": [
+        "r05Life",
+        "r05Tax"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Income and Critical Illness",
+      "categories": [
+        "r05Income",
+        "r05Critical"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Products and Advice",
+      "categories": [
+        "r05Other",
+        "r05Advice"
+      ],
+      "size": 48
+    }
+  ],
+  "blueprintNote": "CII R05 syllabus published June 2026, examinable 1 September 2026 to 31 August 2027, tax year 2026/27. Official per-50 guide weights 3/3/3/8/6/6/6/3/6/6; actual exam may vary by two per outcome. Four distinct 50-question practice tests; no official affiliation or timed simulation. Source screening must clear before drafting."
+}

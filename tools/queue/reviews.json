@@ -2062,6 +2062,14 @@
         "pr": 1096
       }
     ],
+    "nyctlc": [
+      {
+        "date": "2026-11-28",
+        "kind": "blind review at build",
+        "findings": 83,
+        "note": "All200 current questions have exact-content independent keyless review receipts and200/200 agreement.83 distinct full-draft items revised; every changed version rebuilt/re-reviewed. Current options-only consolidation136/200 (68%): K31/42 S32/36 G73/122;32 raw S hits independently contextualized,0 confirmed cues. One full-context cue disagreement retained with a separate contextual decision and primary-rule comparison. No unresolved findings. This is content-bound consolidation, not one new final200-item session. See tools/serial20261128/nyctlc/review.md. Bank SHA256 93be23ad0239c6e0f0e352f54ed7bc778d46f63516e9a1aad352c303d7814457."
+      }
+    ],
     "cslblaw": [
       {
         "date": "2026-11-29",

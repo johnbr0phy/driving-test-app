@@ -9062,6 +9062,20 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "S.L. 65.33 regulation 40 and Third Schedule, checked November 28, 2026",
     source: { name: "Current Light Passenger Transport Services Regulations", url: "https://legislation.mt/eli/sl/65.33/eng" },
   },
+  fdnyf03: {
+    answer: "The FDNY F-03 Certificate of Fitness covers indoor place of assembly safety at designated premises. The exam has 25 multiple-choice questions, allows 38 minutes and requires at least 70% to pass.",
+    rows: [
+      { label: "Exam owner", value: "New York City Fire Department (FDNY)" },
+      { label: "Official exam", value: "25 multiple-choice questions in 38 minutes; one correct answer per question" },
+      { label: "Pass mark", value: "At least 70%" },
+      { label: "Certificate scope", value: "Visual indoor place of assembly safety at designated premises; not testing or repairs" },
+      { label: "Practice format", value: "200 original questions, four extended untimed 50-question tests and four topic sets in English" },
+      { label: "Topic allocation", value: "Editorial chapter-based coverage; FDNY publishes no official domain weights" },
+      { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
+    ],
+    basedOn: "FDNY F-03 study material, revised January 2026, checked November 29, 2026",
+    source: { name: "FDNY F-03 Notice of Exam and Study Materials", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf" },
+  },
   txlifeonly: {
     answer: "The Texas Life Agent exam covers life policies, annuities, underwriting and Texas insurance law. The English exam allows 120 minutes for 80 scored questions and 10 unscored questions.",
     rows: [

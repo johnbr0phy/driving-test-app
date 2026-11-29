@@ -1,0 +1,60 @@
+{
+  "examId": "fdnyf03",
+  "stateCode": "FDNYF03",
+  "idBase": 57300,
+  "questionIdPrefix": "F03-",
+  "slug": "fdny-f03",
+  "landingPath": "fdny-f03-practice-test",
+  "engine": "v1",
+  "bankSize": 200,
+  "questionsPerTest": 50,
+  "testCount": 4,
+  "passPct": 70,
+  "realQuestions": 25,
+  "realMinutes": 38,
+  "scope": "F03 covers entirebook includingtemporaryevents at designatedpremises andspecialtheatreprecautions;F04 separatecitywidecredential notbuilt",
+  "officialWeights": null,
+  "blueprint": [
+    {
+      "category": "f03Assembly",
+      "segment": "ASM",
+      "label": "Assembly Safety and Egress",
+      "count": 14,
+      "pool": 56
+    },
+    {
+      "category": "f03Theatres",
+      "segment": "THR",
+      "label": "Theatre Fire Precautions",
+      "count": 10,
+      "pool": 40
+    },
+    {
+      "category": "f03Temporary",
+      "segment": "TMP",
+      "label": "Temporary Assembly Events",
+      "count": 11,
+      "pool": 44
+    },
+    {
+      "category": "f03Protection",
+      "segment": "PRO",
+      "label": "Fire Protection and Emergency Response",
+      "count": 15,
+      "pool": 60
+    }
+  ],
+  "trainingSizes": [
+    56,
+    40,
+    44,
+    60
+  ],
+  "dashboardSteps": 8,
+  "priceRegion": "us",
+  "premium": true,
+  "tiger": "ffi",
+  "icon": "siren",
+  "sourceRevision": "January2026 contact/payment update; substantive2022FireCode",
+  "status": "200-item expansion under independent review"
+}

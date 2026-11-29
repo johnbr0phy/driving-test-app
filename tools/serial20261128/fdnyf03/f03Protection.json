@@ -1,0 +1,782 @@
+[
+  {
+    "questionId": "F03-PRO-001",
+    "question": "What causes the alarm signal when a single-action pull station lever is pulled down?",
+    "options": [
+      "An internal switch closes",
+      "A heat-sensitive cap releases",
+      "A water-flow vane moves",
+      "An optical detector senses smoke"
+    ],
+    "explanation": "The FDNY booklet explains that pulling a single-action station's lever lets an internal switch close and send the alarm signal. Heat-sensitive caps are associated with sprinkler operation.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 37, printed page 29, 4.1 Manual or pull station devices",
+    "objective": "Explain the single-action manual-station activation mechanism."
+  },
+  {
+    "questionId": "F03-PRO-002",
+    "question": "After an activated pull station is restored, where must the alarm system also be reset?",
+    "options": [
+      "Main fire alarm control panel",
+      "Pull-station key switch",
+      "Detector reset switch",
+      "Remote alarm annunciator"
+    ],
+    "explanation": "The FDNY booklet says restoring the pull station alone does not reset the system: the alarm must also be reset at the main fire alarm control panel. Resetting is subject to FDNY direction and the appropriate certificate holder.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 38, printed page 30, 4.1 Manual or pull station devices",
+    "objective": "Distinguish device restoration from system reset at the FACP."
+  },
+  {
+    "questionId": "F03-PRO-003",
+    "question": "What does a wet standpipe system normally contain while no fire is in progress?",
+    "options": [
+      "Water throughout the piping",
+      "Compressed air throughout the piping",
+      "Water only at the inlet connection",
+      "Empty piping above the lowest floor"
+    ],
+    "explanation": "The FDNY booklet describes wet standpipe systems as charged, meaning they remain filled with water. Dry systems are not normally filled with water.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 40, printed page 32, 4.4 Standpipe system",
+    "objective": "Distinguish the standby condition of wet and dry standpipes."
+  },
+  {
+    "questionId": "F03-PRO-004",
+    "question": "Which fuel makes a commercial cooking-appliance fire Class K under the FDNY classification?",
+    "options": [
+      "Vegetable oil or animal fat",
+      "Gasoline or fuel oil",
+      "Wood or paper packaging",
+      "Magnesium or metallic sodium"
+    ],
+    "explanation": "The FDNY booklet identifies cooking-appliance fires involving vegetable oils, animal oils or fats as Class K. Flammable-liquid fuels such as gasoline belong to Class B.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 52, printed page 44, 6 Portable Fire Extinguishers: fire classes",
+    "objective": "Distinguish Class K cooking media from Class B liquids and other fuels."
+  },
+  {
+    "questionId": "F03-PRO-005",
+    "question": "What must an ordinary portable extinguisher's monthly inspection record identify under the FDNY booklet?",
+    "options": [
+      "Inspection date and inspector's name or initials",
+      "Inspection date and extinguisher's serial number",
+      "Inspection date and cylinder pressure reading",
+      "Inspection date and next hydrostatic test deadline"
+    ],
+    "explanation": "The FDNY booklet requires the monthly quick-check record to show the inspection date and the inspector's name or initials. A serial number or pressure reading does not supply the required inspector identity.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 54, printed page 46, 6.2 Portable Fire Extinguisher Inspections: Monthly",
+    "objective": "Identify the date and inspector identity required in a monthly extinguisher inspection record."
+  },
+  {
+    "questionId": "F03-PRO-006",
+    "question": "Which double-action alarm-station sequence does the FDNY booklet describe for initiating an alarm?",
+    "options": [
+      "Open door, then pull lever",
+      "Pull lever, then open door",
+      "Turn handle, then raise lever",
+      "Press button, then turn handle"
+    ],
+    "explanation": "The FDNY booklet describes opening a door, lifting a cover or breaking glass as a first action, then operating the exposed switch or lever. Follow the operating instructions on the installed station; double-action means two actions are needed to initiate its alarm.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 37, printed page 29",
+    "objective": "Recognize the cover or glass action before operating a double-action station."
+  },
+  {
+    "questionId": "F03-PRO-007",
+    "question": "Why must an actual fire be reported by telephone even while the building alarm sounds?",
+    "options": [
+      "Interior signals may not reach FDNY",
+      "Audible signals identify only the floor",
+      "Pull stations contact medical staff first",
+      "Detector signals bypass central stations"
+    ],
+    "explanation": "The FDNY booklet warns that interior pull stations may not directly transmit to FDNY. An actual or suspected fire therefore requires direct reporting rather than assuming the sounding alarm has notified responders.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 37, printed page 29",
+    "objective": "Report an actual or suspected fire directly to FDNY even when the building alarm is sounding."
+  },
+  {
+    "questionId": "F03-PRO-008",
+    "question": "What responds to fire conditions to release the cap on a conventional closed sprinkler head?",
+    "options": [
+      "Heat-sensitive element",
+      "Smoke-sensing chamber",
+      "Water-flow alarm switch",
+      "Manual alarm lever"
+    ],
+    "explanation": "The FDNY booklet explains that a heat-sensitive element holds the sprinkler cap in place. Smoke detection and water-flow alarm devices have different functions.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 40, printed page 32",
+    "objective": "Distinguish heat-sensitive sprinkler release from smoke detection."
+  },
+  {
+    "questionId": "F03-PRO-009",
+    "question": "What is the principal protective purpose of water discharged by a building sprinkler system?",
+    "options": [
+      "Control or extinguish fire",
+      "Detect the earliest smoke particles",
+      "Remove heat through roof vents",
+      "Direct occupants toward exits"
+    ],
+    "explanation": "The FDNY booklet identifies controlling and extinguishing fire as the sprinkler system's purpose. Suppression is distinct from smoke removal or occupant notification.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 40, printed page 32",
+    "objective": "Recognize the sprinkler system purpose of controlling or extinguishing fire."
+  },
+  {
+    "questionId": "F03-PRO-010",
+    "question": "Which certificate identifies the citywide sprinkler supervision role described in the F-03 study booklet?",
+    "options": [
+      "S-12",
+      "S-95",
+      "F-01",
+      "F-03"
+    ],
+    "explanation": "The FDNY booklet identifies S-12 for citywide sprinkler supervision, including inspections and ensuring maintenance. F-03 assembly duties do not grant that separate system-supervision role.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 40, printed page 32",
+    "objective": "Distinguish the S-12 sprinkler-supervision role from assembly-safety duties."
+  },
+  {
+    "questionId": "F03-PRO-011",
+    "question": "Which certificate identifies fire alarm supervision and responsibility for ensuring maintenance in the FDNY booklet?",
+    "options": [
+      "S-95",
+      "W-96",
+      "F-04",
+      "S-12"
+    ],
+    "explanation": "The booklet names S-95 for supervision of fire alarm systems. This role does not by itself authorize every technical testing, cleaning, servicing or repair task; the appropriate qualified personnel must perform that work.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 41, printed page 33",
+    "objective": "Recognize the S-95 alarm-supervision role and the responsibility to ensure qualified maintenance."
+  },
+  {
+    "questionId": "F03-PRO-012",
+    "question": "An unavailable standpipe chiefly removes which resource used by firefighters operating inside a building?",
+    "options": [
+      "Water delivery for hose operations",
+      "Radio coverage between fire crews",
+      "Emergency lighting for search teams",
+      "Voice announcements to occupants"
+    ],
+    "explanation": "The FDNY booklet describes standpipes as a water delivery system for manual firefighting. Their loss can prevent firefighters from obtaining water at the building's standpipe outlets.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 40, printed page 32",
+    "objective": "Identify the standpipe role in supplying manual firefighting water."
+  },
+  {
+    "questionId": "F03-PRO-013",
+    "question": "Cell service is unavailable at your post. Whom should you immediately notify to arrange emergency communication?",
+    "options": [
+      "Your supervisor",
+      "Building alarm technician",
+      "Event telephone attendant",
+      "Venue security dispatcher"
+    ],
+    "explanation": "FDNY guidance says to notify your supervisor immediately when your post has no cellular service, then plan another form of communication for emergencies. A telephone or alarm role alone does not replace that prescribed coordination.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 42, printed page 34",
+    "objective": "Arrange alternative emergency communication when cellular service is unavailable at the post."
+  },
+  {
+    "questionId": "F03-PRO-014",
+    "question": "Besides the premises and fire location, which telephone contact should a caller give the dispatcher?",
+    "options": [
+      "Caller's callback number",
+      "Building owner's office number",
+      "Alarm company's service number",
+      "Premises' main switchboard number"
+    ],
+    "explanation": "The FDNY fire reporting procedure includes a telephone number for a return call to the reporter, along with the business address, extent and exact location of the fire if known. A general premises or service-company contact does not necessarily reach that caller.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 43, printed page 35",
+    "objective": "Provide business address, fire location, extent and callback number when reporting fire."
+  },
+  {
+    "questionId": "F03-PRO-015",
+    "question": "Unless their location is unsafe, where should an injured guest await medical assistance?",
+    "options": [
+      "Where they are found",
+      "First-aid room",
+      "Ambulance entrance",
+      "Outdoor assembly point"
+    ],
+    "explanation": "The FDNY booklet says not to move a victim unless the location is unsafe. Moving someone merely to make access more convenient is not that exception; follow medical or dispatcher instructions.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 44, printed page 36",
+    "objective": "Do not move a medical casualty unless their location is unsafe."
+  },
+  {
+    "questionId": "F03-PRO-016",
+    "question": "Who provides safety personnel a way to notify an event's on-site emergency health care facility?",
+    "options": [
+      "Building owner or designated person",
+      "Event physician or triage nurse",
+      "Ambulance dispatcher or crew chief",
+      "Central-station operator or technician"
+    ],
+    "explanation": "The FDNY booklet assigns the building owner or designated person responsibility for providing the communication method to reach an on-site emergency health care facility. Safety personnel should know that method and follow the medical emergency reporting protocol.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 43, printed page 35",
+    "objective": "Use the established communication method to contact an on-site medical facility."
+  },
+  {
+    "questionId": "F03-PRO-017",
+    "question": "With no trained responder present, which assignment does FDNY specify for a responsible person?",
+    "options": [
+      "Remain with the casualty",
+      "Prepare the first-aid treatment room",
+      "Retrieve the casualty's medical records",
+      "Staff the emergency coordination desk"
+    ],
+    "explanation": "FDNY guidance calls for a responsible person to stay with the casualty when trained responders are absent. Follow dispatcher or on-site medical instructions; assigning someone to remain does not authorize untrained first-aid treatment.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 44, printed page 36",
+    "objective": "Arrange trained responders and someone to remain with a medical casualty while following dispatcher or medical-personnel instructions."
+  },
+  {
+    "questionId": "F03-PRO-018",
+    "question": "Which location does FDNY specify for meeting an arriving ambulance crew?",
+    "options": [
+      "Nearest entrance or emergency access point",
+      "Main entrance used for public admission",
+      "Service gate used by delivery vehicles",
+      "Exit beside the outdoor assembly area"
+    ],
+    "explanation": "The FDNY booklet directs a designated person to meet the ambulance at the nearest entrance or emergency access point and guide the crew to the casualty. A delivery gate, public entrance or assembly-area exit is not automatically that location.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 44, printed page 36",
+    "objective": "Arrange a designated person to meet and guide arriving ambulance personnel."
+  },
+  {
+    "questionId": "F03-PRO-019",
+    "question": "In a major chemical spill, which notification sequence does the FDNY booklet specify?",
+    "options": [
+      "911, then the designated supervisor",
+      "Supervisor, then the 911 dispatcher",
+      "Building owner, then the material supplier",
+      "Material supplier, then the supervisor"
+    ],
+    "explanation": "The FDNY booklet calls for immediate notification to the Fire Department through 911, followed by notification to the supervisor or designated person. Internal notification is not a prerequisite to the emergency call.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 44, printed page 36",
+    "objective": "Notify FDNY before internal reporting for a major chemical spill."
+  },
+  {
+    "questionId": "F03-PRO-020",
+    "question": "During an active-shooter emergency without fire or smoke, which device should not be activated?",
+    "options": [
+      "Manual fire alarm pull station",
+      "Emergency telephone connection",
+      "Staff two-way radio",
+      "Designated emergency communication system"
+    ],
+    "explanation": "The FDNY booklet says not to activate the manual fire alarm solely for an active-shooter emergency. Manual pull stations are reserved for fire or smoke conditions; other emergency reporting procedures still apply.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 48, printed page 40",
+    "objective": "Avoid activating manual fire alarms solely for an active-shooter emergency."
+  },
+  {
+    "questionId": "F03-PRO-021",
+    "question": "If you cannot speak during an emergency telephone call, how should you handle the connection?",
+    "options": [
+      "Leave it open so dispatch can listen",
+      "Keep it open with the microphone muted",
+      "End it and wait for a return call",
+      "Redial until another dispatcher answers"
+    ],
+    "explanation": "The FDNY booklet instructs callers who cannot speak to leave the line open so the dispatcher can listen. Muting the microphone would prevent that listening.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 48, printed page 40",
+    "objective": "If unable to speak on an emergency call, leave the line open for the dispatcher."
+  },
+  {
+    "questionId": "F03-PRO-022",
+    "question": "After an extinguisher has been discharged, what must be supplied before work can resume?",
+    "options": [
+      "Fully charged replacement",
+      "New inspection label",
+      "Order for recharging",
+      "Fresh safety seal"
+    ],
+    "explanation": "The FDNY booklet requires a fully charged replacement before work resumes after an extinguisher discharge. A tag, seal or future service order does not restore the missing extinguishing capacity.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 51, printed page 43",
+    "objective": "Replace a discharged extinguisher with a fully charged unit before work resumes."
+  },
+  {
+    "questionId": "F03-PRO-023",
+    "question": "What fire condition limits when a trained certificate holder may consider portable extinguisher use?",
+    "options": [
+      "Size and spread within the unit's capacity",
+      "Flames confined to a single room",
+      "Smoke absent from the adjoining corridor",
+      "Flames remaining below ceiling height"
+    ],
+    "explanation": "FDNY guidance limits consideration to fires that trained personnel can readily extinguish with the available unit. A room boundary or flame height alone does not establish that capacity, and notification and evacuation duties still apply.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 51, printed page 43",
+    "objective": "Recognize that only trained personnel should consider portable extinguishment, limited to a fire within the unit capability."
+  },
+  {
+    "questionId": "F03-PRO-024",
+    "question": "Which sequence correctly expands the P.A.S.S. reminder used for portable extinguisher operation?",
+    "options": [
+      "Pull, Aim, Squeeze, Sweep",
+      "Pull, Aim, Sweep, Squeeze",
+      "Point, Activate, Squeeze, Sweep",
+      "Position, Aim, Sweep, Stop"
+    ],
+    "explanation": "The FDNY booklet defines P.A.S.S. as Pull, Aim, Squeeze, Sweep. The reminder supports trained use and the operating instructions on the extinguisher.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 52, printed page 44",
+    "objective": "Recognize Pull, Aim, Squeeze, Sweep as the extinguisher operating sequence."
+  },
+  {
+    "questionId": "F03-PRO-025",
+    "question": "Which fuel would make a fire an ordinary Class A fire under FDNY classifications?",
+    "options": [
+      "Paper and cloth",
+      "Gasoline and kerosene",
+      "Vegetable oil in a fryer",
+      "Magnesium and titanium"
+    ],
+    "explanation": "The FDNY booklet places ordinary combustibles such as paper, wood and cloth in Class A. Flammable liquids, cooking media and ignitable metals have different classifications.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 52, printed page 44",
+    "objective": "Recognize ordinary combustible wood, paper and cloth as Class A fuels."
+  },
+  {
+    "questionId": "F03-PRO-026",
+    "question": "Why must an extinguisher agent for energized electrical equipment be suitable for Class C use?",
+    "options": [
+      "It must not conduct electricity",
+      "It must form a foam blanket",
+      "It must leave a cooling water film",
+      "It must penetrate porous fuels"
+    ],
+    "explanation": "FDNY guidance requires nonconductive extinguishing media while electrical equipment remains energized. Once power is shut off, the remaining burning material determines the appropriate fire class and agent.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 52, printed page 44",
+    "objective": "Recognize energized electrical equipment as a Class C hazard requiring nonconductive extinguishing media."
+  },
+  {
+    "questionId": "F03-PRO-027",
+    "question": "Which burning material falls within Class D under the FDNY extinguisher classifications?",
+    "options": [
+      "Metallic magnesium",
+      "Wood shavings",
+      "Hydraulic oil",
+      "Cooking fat"
+    ],
+    "explanation": "The FDNY booklet identifies ignitable metals, including magnesium, as Class D fuels. Wood, oil and cooking fat belong to other classes.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 52, printed page 44",
+    "objective": "Recognize ignitable metals as Class D fuels."
+  },
+  {
+    "questionId": "F03-PRO-028",
+    "question": "What does a slash through a shaded fire-class symbol on an extinguisher mean?",
+    "options": [
+      "Do not use for that fire class",
+      "Use after removing the safety pin",
+      "Agent suitable only for outdoor use",
+      "Additional training required for that class"
+    ],
+    "explanation": "The FDNY booklet says a shaded symbol with a slash identifies a fire type for which the extinguisher must not be used. Training does not change that equipment limitation.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 53, printed page 45",
+    "objective": "Read a slashed extinguisher symbol as a prohibited application."
+  },
+  {
+    "questionId": "F03-PRO-029",
+    "question": "Which pair belongs to the FDNY monthly portable-extinguisher inspection checklist?",
+    "options": [
+      "Charge and tamper-seal condition",
+      "Room humidity and seal condition",
+      "Charge and cylinder temperature",
+      "Cylinder temperature and room humidity"
+    ],
+    "explanation": "FDNY monthly inspection checks charge, designated placement, signs of actuation or tampering, and visible damage affecting operation. Room humidity and cylinder temperature are not the checklist pair specified here. Approved electronic monitoring may modify inspection arrangements.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 54, printed page 46",
+    "objective": "Identify charge, placement, tampering and visible damage as monthly quick-check concerns."
+  },
+  {
+    "questionId": "F03-PRO-030",
+    "question": "Which certificate should an approved company's technician hold for ordinary annual portable-extinguisher service?",
+    "options": [
+      "W-96",
+      "F-03",
+      "S-95",
+      "F-01"
+    ],
+    "explanation": "The FDNY booklet identifies a W-96 holder from an approved company for ordinary annual extinguisher service and replacement of the inspection tag. This differs from the monthly quick check and does not determine every qualified in-house servicing exception.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 54, printed page 46",
+    "objective": "Recognize the qualified W-96 role in ordinary approved-company annual portable-extinguisher service."
+  },
+  {
+    "questionId": "F03-PRO-031",
+    "question": "Which battery-management function does FDNY specifically identify in its warning about incompatible chargers and packs?",
+    "options": [
+      "Charge cutoff at full capacity",
+      "Low-charge display dimming",
+      "Automatic shutdown after inactivity",
+      "Battery-level indicator calibration"
+    ],
+    "explanation": "The FDNY booklet warns that an incompatible charger and battery may defeat the cutoff preventing overcharging. Compatibility must be verified; the warning concerns this charging safeguard rather than merely the accuracy of a display.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 58, printed page 50",
+    "objective": "Recognize battery/charger compatibility and safe battery-management cutoff operation."
+  },
+  {
+    "questionId": "F03-PRO-032",
+    "question": "Which range matches FDNY warnings about lithium-ion battery reignition after visible flames stop?",
+    "options": [
+      "Minutes to days",
+      "Seconds to minutes",
+      "Minutes to hours",
+      "Weeks to months"
+    ],
+    "explanation": "The FDNY booklet warns that lithium-ion batteries can unexpectedly reignite minutes, hours or days after visible fire is extinguished. Continued internal heating can persist without visible flames; the stated range is not a safe waiting period.",
+    "source": "FDNY F-03/F-04 study booklet, physical page 59, printed page 51",
+    "objective": "Recognize delayed lithium-ion battery reignition after visible flames stop."
+  },
+  {
+    "questionId": "F03-PRO-033",
+    "question": "Which authorization requirement applies before an employee makes a mandatory fire report to FDNY?",
+    "options": [
+      "No prior authorization required",
+      "Duty supervisor authorization",
+      "Owner or deputy authorization",
+      "FEP coordinator authorization"
+    ],
+    "explanation": "FC401.2.1 requires immediate reporting by anyone who becomes aware of a fire or emergency. No owner or other person may prevent or delay that report, so managerial authorization cannot be a prerequisite.",
+    "source": "FC401.2.1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+    "objective": "Prohibit managerial permission requirements that delay emergency reporting."
+  },
+  {
+    "questionId": "F03-PRO-034",
+    "question": "Where must a required emergency-reporting sign be posted in a Group A building?",
+    "options": [
+      "Main front entrance lobby",
+      "Every enclosed stair landing",
+      "Fire alarm control room",
+      "Each assembly room exit"
+    ],
+    "explanation": "FC401.2.2 places this sign conspicuously in the main front entrance lobby. The rule has exemptions, so this question concerns a building where the sign is required.",
+    "source": "FC401.2.2; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf",
+    "objective": "Locate a required emergency-reporting sign in the main front entrance lobby."
+  },
+  {
+    "questionId": "F03-PRO-035",
+    "question": "Who may direct an exception to the instruction against using elevators during a fire?",
+    "options": [
+      "Responding firefighters",
+      "Building maintenance manager",
+      "Assembly supervisor",
+      "Elevator service mechanic"
+    ],
+    "explanation": "The FDNY booklet prohibits elevator use during a fire unless the Fire Department instructs otherwise. An assembly assignment or maintenance role does not provide that authority.",
+    "source": "Guide printed p.30, 4.2(e); https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Identify FDNY as the authority for an exception to no elevator use during a fire."
+  },
+  {
+    "questionId": "F03-PRO-036",
+    "question": "Which fire-alarm component provides a visible warning to occupants who cannot hear the sounders?",
+    "options": [
+      "Flashing strobe lights",
+      "Lit exit signs",
+      "Sprinkler pressure gauges",
+      "Emergency lighting"
+    ],
+    "explanation": "The FDNY booklet identifies flashing lights, or strobes, among the components that warn occupants. Exit signs identify escape routes rather than announce an alarm condition.",
+    "source": "Guide printed p.33, 4.5; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Recognize strobes as the visual occupant-notification component of an alarm system."
+  },
+  {
+    "questionId": "F03-PRO-037",
+    "question": "Which access arrangement meets FDNY requirements for a manual pull station during an assembly event?",
+    "options": [
+      "Direct access from the public floor",
+      "Access through a staffed ticket window",
+      "Access through an attendant-operated gate",
+      "Access using the supervisor's key"
+    ],
+    "explanation": "The FDNY booklet requires manual stations to be conspicuous, unobstructed and easily accessible. They let occupants raise the alarm; access cannot depend on a staff-controlled gate, window or key.",
+    "source": "Guide printed pp.29-30, 4.1; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Keep manual alarm controls physically accessible as well as visible."
+  },
+  {
+    "questionId": "F03-PRO-038",
+    "question": "Who must receive on-site notice when someone discovers an unplanned partial sprinkler-system outage?",
+    "options": [
+      "Owner and impairment coordinator",
+      "Owner and event booking manager",
+      "System installer and stage manager",
+      "Alarm technician and head usher"
+    ],
+    "explanation": "FC901.7.4 requires notification of the owner and impairment coordinator when an unplanned condition makes a system wholly or partly inoperable. Required reporting to FDNY is a separate obligation.",
+    "source": "FC901.7.4; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Notify both owner and impairment coordinator after discovering an unplanned system outage."
+  },
+  {
+    "questionId": "F03-PRO-039",
+    "question": "Who serves as impairment coordinator when no individual has been specifically designated for that role?",
+    "options": [
+      "Building owner",
+      "Senior assembly attendant",
+      "Sprinkler service technician",
+      "Central-station supervisor"
+    ],
+    "explanation": "Under FC901.7.1, the owner is considered the impairment coordinator if no specific designee exists. The role does not automatically pass to an assembly attendant or contractor.",
+    "source": "FC901.7.1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Assign impairment-coordinator responsibility to the owner in the absence of a designee."
+  },
+  {
+    "questionId": "F03-PRO-040",
+    "question": "A sprinkler system is out of service. Without other FDNY directions, which protection is required?",
+    "options": [
+      "Evacuation or compliant fire watch",
+      "Evacuation only if smoke appears",
+      "Extra extinguishers and staff radios",
+      "Alarm testing at hourly intervals"
+    ],
+    "explanation": "FC901.7.2 requires evacuation or a fire watch meeting the code unless FDNY directs otherwise. A watch must satisfy its applicable staffing and duty requirements; extra equipment alone is not a substitute.",
+    "source": "FC901.7.2; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Recognize evacuation or compliant fire watch during a protection-system outage unless FDNY directs otherwise."
+  },
+  {
+    "questionId": "F03-PRO-041",
+    "question": "Besides the patient's exact location, which additional location does FDNY ask a medical caller to state?",
+    "options": [
+      "Caller's current position",
+      "Designated ambulance entrance",
+      "Closest usable stairwell",
+      "Building's first-aid station"
+    ],
+    "explanation": "FDNY asks for the caller's location and the patient's location when they differ. An ambulance entrance may help responders, but it does not replace identifying where the caller is.",
+    "source": "Guide printed p.35, 5.3; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Give the dispatcher both caller and patient locations when they differ."
+  },
+  {
+    "questionId": "F03-PRO-042",
+    "question": "Which extinguisher class label covers a small fuel-oil fire under the FDNY fire classifications?",
+    "options": [
+      "Class B",
+      "Class C",
+      "Class K",
+      "Class D"
+    ],
+    "explanation": "Fuel oil is a combustible liquid covered by Class B. Class K concerns cooking oils or fats in cooking appliances, not fuel oil; an appropriate label alone does not establish that staff should attempt extinguishment.",
+    "source": "Guide printed p.44, section 6; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Choose Class B labeling for a combustible-liquid fire."
+  },
+  {
+    "questionId": "F03-PRO-043",
+    "question": "Qualified personnel de-energize burning equipment. Only paper remains alight. Which class now governs extinguisher selection?",
+    "options": [
+      "Class A",
+      "Class C",
+      "Class B",
+      "Class D"
+    ],
+    "explanation": "Once equipment is de-energized, the remaining fuel determines whether a Class A or B extinguisher is appropriate. Paper is a Class A fuel; Class C addresses the energized electrical hazard.",
+    "source": "Guide printed p.44, section 6; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Reclassify a de-energized electrical-equipment fire by the remaining fuel."
+  },
+  {
+    "questionId": "F03-PRO-044",
+    "question": "Which fire falls outside an extinguisher's indicated classes when its label reads 10-B:C?",
+    "options": [
+      "Burning paper cartons",
+      "Burning spilled gasoline",
+      "Burning energized motor",
+      "Burning fuel oil"
+    ],
+    "explanation": "The B:C marking covers combustible-liquid and energized-electrical hazards. Paper requires Class A capability, which this label does not show.",
+    "source": "Guide printed pp.44-45, section 6; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Interpret a multi-rated extinguisher as limited to the displayed fire classes."
+  },
+  {
+    "questionId": "F03-PRO-045",
+    "question": "Which compatibility matters when selecting a portable extinguisher to protect a commercial cooking appliance?",
+    "options": [
+      "Fixed suppression-system agent",
+      "Kitchen hood cleaning solution",
+      "Appliance temperature controls",
+      "Kitchen gas shutoff mechanism"
+    ],
+    "explanation": "FC906.4 requires the approved portable extinguisher for cooking-grease fires to be compatible with the fixed extinguishing system's agent. The appliance's controls do not establish that compatibility.",
+    "source": "FC906.4; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Match a cooking-grease portable extinguisher to the fixed system agent."
+  },
+  {
+    "questionId": "F03-PRO-046",
+    "question": "Without specially approved placement, where does the Fire Code require portable extinguishers in assembly buildings?",
+    "options": [
+      "Along normal paths of travel",
+      "At staff equipment rooms",
+      "Behind service counters",
+      "Beside electrical supply panels"
+    ],
+    "explanation": "FC906.5 places extinguishers in conspicuous, readily accessible locations along normal travel paths. FDNY may approve other placement for particular hazards or risks such as theft.",
+    "source": "FC906.5; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Locate extinguishers along normal travel paths under the ordinary placement rule."
+  },
+  {
+    "questionId": "F03-PRO-047",
+    "question": "Which wayfinding method is required where room features unavoidably obscure an otherwise accessible extinguisher?",
+    "options": [
+      "Signs or other location markings",
+      "Announcements to each audience",
+      "Directions printed in event programs",
+      "Verbal directions from nearby staff"
+    ],
+    "explanation": "FC906.6 requires signs or other markings indicating extinguisher locations where visual obstruction cannot be completely avoided. Spoken directions or event programs do not replace those markings; physical access must remain clear.",
+    "source": "FC906.6; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Add identifying signs where unavoidable visual obstruction remains while physical access is clear."
+  },
+  {
+    "questionId": "F03-PRO-048",
+    "question": "What support is required for a hand-held portable extinguisher installed outside a cabinet?",
+    "options": [
+      "Supplied hanger or bracket",
+      "General storage shelf",
+      "Portable equipment rack",
+      "Weight-rated wall hook"
+    ],
+    "explanation": "FC906.7 requires the supplied hanger or bracket, securely anchored according to the manufacturer's installation instructions. A general storage fixture is not the specified support.",
+    "source": "FC906.7; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Use the supplied hanger or bracket for a hand-held extinguisher outside a cabinet."
+  },
+  {
+    "questionId": "F03-PRO-049",
+    "question": "A theft-prone venue proposes ready access to a locked extinguisher cabinet. Whose acceptance is required?",
+    "options": [
+      "Fire Commissioner or representative",
+      "Building owner or managing agent",
+      "Cabinet manufacturer or installer",
+      "Security manager or shift supervisor"
+    ],
+    "explanation": "FC906.8 permits the theft-risk exception only with an approved means of ready access. FC202 defines approved as acceptable to the Fire Commissioner or a duly authorized representative; owner consent alone does not meet that definition.",
+    "source": "FC906.8 exception 1 and FC202 definitions APPROVED and COMMISSIONER; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf ; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-2-2022.pdf",
+    "objective": "Identify the approval authority for the ready-access method of a theft-risk extinguisher cabinet."
+  },
+  {
+    "questionId": "F03-PRO-050",
+    "question": "A hand-held extinguisher weighs 45 pounds gross. What is its maximum permitted top mounting height?",
+    "options": [
+      "3.5 feet above the floor",
+      "4 feet above the floor",
+      "5 feet above the floor",
+      "6 feet above the floor"
+    ],
+    "explanation": "FC906.9.2 limits the top of a hand-held extinguisher over 40 pounds gross to 3.5 feet above the floor. The five-foot limit applies to units weighing 40 pounds or less.",
+    "source": "FC906.9.2; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Apply the lower upper-mounting-height limit to hand-held extinguishers over 40 pounds."
+  },
+  {
+    "questionId": "F03-PRO-051",
+    "question": "What minimum clearance is required between the floor and an installed hand-held extinguisher's base?",
+    "options": [
+      "4 inches",
+      "2 inches",
+      "6 inches",
+      "12 inches"
+    ],
+    "explanation": "FC906.9.3 requires at least four inches between the floor and the bottom of an installed hand-held extinguisher. Wheeled units have a separate provision and are not the units described here.",
+    "source": "FC906.9.3; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Apply the minimum floor-to-base clearance for installed hand-held extinguishers."
+  },
+  {
+    "questionId": "F03-PRO-052",
+    "question": "What feature must an approved electronic method provide when recording monthly portable-extinguisher inspections?",
+    "options": [
+      "Permanent inspection records",
+      "Automatic inspector signatures",
+      "Remote access for building staff",
+      "Automatic monthly reports to FDNY"
+    ],
+    "explanation": "FC906.2.1.1 permits an approved electronic method that provides a permanent record. Attached tags or labels and a filed inspection checklist are the other stated formats; automatic signatures or monthly transmission to FDNY are not the specified electronic-record condition.",
+    "source": "FC906.2.1.1; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Recognize the permanent-record requirement for an approved electronic monthly-inspection record method."
+  },
+  {
+    "questionId": "F03-PRO-053",
+    "question": "A dry-chemical unit meets every monitoring-exception condition. What minimum inspection frequency verifies availability and working order?",
+    "options": [
+      "Once every 3 years",
+      "Once every month",
+      "Once every year",
+      "Once every 5 years"
+    ],
+    "explanation": "FC906.2.1.1 allows the physical availability-and-working-order inspection at least every three years only when all conditions of the listed and approved electronic-monitoring exception are met. This does not change the separate annual servicing requirement.",
+    "source": "FC906.2.1.1 exception; https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf",
+    "objective": "Apply the three-year physical-inspection interval only to units meeting the full electronic-monitoring exception."
+  },
+  {
+    "questionId": "F03-PRO-054",
+    "question": "Where should the QR code on a standard extinguisher service tag take the user?",
+    "options": [
+      "Approved extinguisher company list",
+      "Manufacturer's dealer list",
+      "City's current license directory",
+      "Supplier's technician roster"
+    ],
+    "explanation": "The FDNY booklet says the QR code should open the updated FDNY-approved extinguisher company list. That list lets staff check the company's current approval, which a general business listing does not establish.",
+    "source": "Guide printed p.47, 6.3; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Use the FDNY-approved company list reached through a service-tag QR code to verify company status."
+  },
+  {
+    "questionId": "F03-PRO-055",
+    "question": "Which material feature does FDNY describe for service tags supplied for extinguishers kept outside?",
+    "options": [
+      "Tear-resistant stock",
+      "Rigid laminated plates",
+      "Reflective metallic stock",
+      "Transparent plastic stock"
+    ],
+    "explanation": "The FDNY booklet describes the standard outdoor tag material as durable and tear resistant. Staff should request these outdoor service tags from the extinguisher supplier rather than substitute general inventory labels.",
+    "source": "Guide printed p.48, 6.3; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Recognize the specified tear-resistant material of FDNY standard outdoor extinguisher tags."
+  },
+  {
+    "questionId": "F03-PRO-056",
+    "question": "Whose certification does FDNY recommend checking when purchasing a device powered by a lithium-ion battery?",
+    "options": [
+      "Nationally recognized testing lab",
+      "Municipal electrical inspection unit",
+      "Local consumer-protection office",
+      "Authorized battery repair shop"
+    ],
+    "explanation": "The FDNY booklet recommends purchasing and using devices certified by a Nationally Recognized Testing Laboratory. A repair shop's involvement does not replace that device certification.",
+    "source": "Guide printed p.49, section 7; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Recognize NRTL certification as the device-purchase criterion in FDNY battery guidance."
+  },
+  {
+    "questionId": "F03-PRO-057",
+    "question": "A tablet battery leaks without smoke or flames. After stopping use, whom should staff call?",
+    "options": [
+      "911 dispatcher",
+      "Venue maintenance office",
+      "Device supplier's service line",
+      "Event medical station"
+    ],
+    "explanation": "The FDNY booklet lists leaking among the warning signs that require stopping use or charging and calling 911. Visible smoke or flames are not prerequisites for that emergency notification.",
+    "source": "Guide printed p.49, section 7; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Stop battery use or charging and seek emergency assistance on warning signs."
+  },
+  {
+    "questionId": "F03-PRO-058",
+    "question": "A staff tablet may be charged at the venue. Which power connection follows FDNY battery guidance?",
+    "options": [
+      "Direct connection to a wall outlet",
+      "Connection through a power strip",
+      "Connection via outlet adapter",
+      "Connection via protected power strip"
+    ],
+    "explanation": "The FDNY booklet specifies plugging a lithium-ion device directly into a wall outlet and warns against power strips or overloaded outlets. This tablet scenario does not permit guests to charge prohibited mobility-device batteries at an event.",
+    "source": "Guide printed p.49, section 7; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Use a direct wall outlet for otherwise permitted lithium-ion device charging."
+  },
+  {
+    "questionId": "F03-PRO-059",
+    "question": "Where does FDNY direct users to take worn-out lithium-ion cells that need disposal?",
+    "options": [
+      "NYC battery recycling center",
+      "Ordinary recycling bin",
+      "Mixed-waste collection",
+      "Venue's metal recycling container"
+    ],
+    "explanation": "FDNY directs users to a NYC Battery Recycling Center and prohibits putting these batteries in ordinary trash or recycling bins. A general recycling stream is not the designated battery collection route.",
+    "source": "Guide printed p.49, section 7; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Take discarded lithium-ion batteries to a designated battery recycling center."
+  },
+  {
+    "questionId": "F03-PRO-060",
+    "question": "In FDNY's battery-fire guidance, which action accompanies leaving before calling 911 from a safe location?",
+    "options": [
+      "Closing the room door",
+      "Operating a manual pull station",
+      "Alerting the building supervisor",
+      "Counting evacuees outside"
+    ],
+    "explanation": "FDNY instructs people to leave and close the door, then call 911 from a safe location. Close it only if safely possible while leaving; staff should not stay to fight the battery fire.",
+    "source": "Guide printed pp.49-50, section 7; https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "objective": "Evacuate and close the door if safe during a lithium-ion battery fire."
+  }
+]

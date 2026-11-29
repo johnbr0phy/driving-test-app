@@ -12,7 +12,7 @@
     "explanation": "A hand-washing sink must be no more than 25 feet from a food preparation, service or ware-washing area. Access must also remain unobstructed.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
-      "locator": "81.21(a)(1), PDF24",
+      "locator": "81.21(a)(1), PDF24; 81.21(a)(2), PDF page 24",
       "fact": "Handwashsink within25feet.",
       "fetched": "2026-11-29"
     }
@@ -146,14 +146,14 @@
   {
     "questionId": "NYCF-FAC-009",
     "category": "nyfFacilities",
-    "question": "Which type of pest-control installation is prohibited in a NYC restaurant under the Health Code?",
+    "question": "Which pest-control installation is prohibited in a NYC restaurant under the Health Code?",
     "options": [
-      "Unlocked bait station",
-      "Dated sticky insect monitor",
-      "Rodent barrier on an outside door",
-      "Trap checked by a licensed professional"
+      "Bait station with an unlocked lid",
+      "Bait station with a keyed cover",
+      "Adhesive monitor with a dated label",
+      "Door sweep with a tension brush"
     ],
-    "explanation": "Unprotected or unlocked bait stations are prohibited. Monitoring devices and physical exclusion can be components of an integrated pest-management program.",
+    "explanation": "NYC Health Code prohibits unprotected or unlocked bait stations. A lid alone does not satisfy the requirement for a locked, protected station.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.23(d)(4), PDF25",
@@ -164,14 +164,14 @@
   {
     "questionId": "NYCF-FAC-010",
     "category": "nyfFacilities",
-    "question": "How must garbage containers be closed while stored before street placement and collection?",
+    "question": "Which container meets NYC requirements for garbage awaiting placement at the curb for collection?",
     "options": [
-      "With tightly fitting lids secured",
-      "With loose lids resting on top",
-      "With cardboard over the rim",
-      "With open tops under a canopy"
+      "Watertight metal bin with a latched fitted lid",
+      "Tied refuse bag inside a closed cardboard carton",
+      "Lidded metal bin with drainage holes in its base",
+      "Covered wire basket lined with a tied refuse bag"
     ],
-    "explanation": "Waste awaiting removal must be in watertight, pest-resistant containers with tight lids securely fastened. Simply sheltering an open container does not exclude pests.",
+    "explanation": "Waste awaiting street placement must be in easily cleanable, watertight, pest-resistant containers with securely fastened tight lids. Liners and lids do not correct absorbent walls, open mesh or drainage holes.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.24(a), PDF25",
@@ -200,14 +200,14 @@
   {
     "questionId": "NYCF-FAC-012",
     "category": "nyfFacilities",
-    "question": "How must a breakable light bulb over an exposed food preparation surface be protected?",
+    "question": "Which lighting assembly meets NYC food-protection requirements above an exposed preparation counter?",
     "options": [
-      "Shatterproof coating or enclosure",
-      "Higher wattage and a dimmer",
-      "Reflective shade open underneath",
-      "Colored glass and a ceramic socket"
+      "Fluorescent tube in a sleeve with end caps",
+      "Fluorescent tube in an open-ended sleeve",
+      "Glass bulb inside a wire safety cage",
+      "Glass bulb beneath a metal reflector shade"
     ],
-    "explanation": "Breakable lighting near food must be rendered shatterproof or shielded and encased. The protection must keep fragments from falling into food or onto food-contact surfaces.",
+    "explanation": "Lighting that could contaminate food if it breaks must be shatterproof or shielded and encased. End caps close a protective sleeve; an open sleeve, cage or reflector does not contain all broken glass.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.19(b), PDF23",
@@ -218,18 +218,18 @@
   {
     "questionId": "NYCF-FAC-013",
     "category": "nyfFacilities",
-    "question": "What must the design and installation of a kitchen ventilation hood prevent during cooking?",
+    "question": "What is NYC's maximum permitted carbon monoxide concentration inside a food service establishment?",
     "options": [
-      "Grease or condensate dripping onto food",
-      "Fresh air entering the preparation area",
-      "Steam being carried toward the exhaust",
-      "Warm air moving through the hood"
+      "9 parts per million",
+      "15 parts per million",
+      "25 parts per million",
+      "50 parts per million"
     ],
-    "explanation": "Hoods must prevent accumulated grease or condensation from dripping onto food or food-contact surfaces. Removing heat, steam and fumes is part of proper ventilation.",
+    "explanation": "NYC limits carbon monoxide in food establishments to nine parts per million. Ventilation must control fumes as well as heat, steam and odors.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
-      "locator": "81.19(c)(2), PDF23",
-      "fact": "Hoods prevent grease/condensate collecting on walls/ceilings and dripping onto food/contact surfaces.",
+      "locator": "81.19(c)(5), PDF23",
+      "fact": "Concentrations of carbon monoxide gases shall not exceed nine parts per million.",
       "fetched": "2026-11-29"
     }
   },
@@ -326,14 +326,14 @@
   {
     "questionId": "NYCF-FAC-019",
     "category": "nyfFacilities",
-    "question": "Which use is permitted for a designated hand-washing sink in a NYC restaurant?",
+    "question": "A cook rinses herbs in a hand-washing sink. Which correction meets NYC requirements?",
     "options": [
-      "Washing employees' hands",
-      "Thawing wrapped frozen fish",
-      "Rinsing knives between ingredients",
-      "Filling a floor-cleaning bucket"
+      "Move the task to a food-washing sink",
+      "Sanitize this basin between the two uses",
+      "Put the herbs in a colander in this basin",
+      "Schedule rinsing before employees wash hands"
     ],
-    "explanation": "A hand-washing sink is reserved for hand washing. Food preparation, utensil washing and utility work require other appropriate facilities.",
+    "explanation": "A hand-washing sink cannot be used for another purpose. Sanitizing, using a colander or separating the activities by time does not permit food washing there.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.21(a)(2), PDF24",
@@ -344,14 +344,14 @@
   {
     "questionId": "NYCF-FAC-020",
     "category": "nyfFacilities",
-    "question": "What language requirement applies to signs directing restaurant employees to wash hands after toilet use?",
+    "question": "Every kitchen worker reads Spanish but no English. Which languages must the hand-washing signs use?",
     "options": [
-      "English and other languages workers need",
-      "English regardless of staff comprehension",
-      "Only the language used by customers",
-      "Only the manager's preferred language"
+      "English and Spanish together",
+      "Spanish without an English version",
+      "English with spoken Spanish instructions",
+      "Spanish or universally recognized pictures"
     ],
-    "explanation": "Signs must be in English and any other languages necessary for all food workers to understand them. They must be conspicuous near or above hand-washing sinks.",
+    "explanation": "NYC requires English and any other languages necessary for the food workers to understand the signs. Even when every worker reads Spanish, the English version is still required.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.21(c), PDF24",
@@ -416,7 +416,7 @@
   {
     "questionId": "NYCF-FAC-024",
     "category": "nyfFacilities",
-    "question": "A caterer rents shared kitchen space without Agriculture and Markets licensing. What authorization is required?",
+    "question": "A shared-kitchen caterer is neither licensed nor regulated by Agriculture and Markets. What authorization is required?",
     "options": [
       "Its own food service permit",
       "Only the kitchen operator's permit",

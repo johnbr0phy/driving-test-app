@@ -4,12 +4,12 @@
     "category": "nyfTemperature",
     "question": "Without a request for undercooking, what minimum internal temperature must NYC ground-beef patties reach?",
     "options": [
-      "158\u00b0F",
-      "150\u00b0F",
-      "155\u00b0F",
-      "165\u00b0F"
+      "158°F",
+      "150°F",
+      "155°F",
+      "165°F"
     ],
-    "explanation": "NYC requires ground meat other than poultry to reach 158\u00b0F without interrupting cooking, unless the consumer orders otherwise. The separate poultry standard is 165\u00b0F.",
+    "explanation": "NYC requires ground meat other than poultry to reach 158°F without interrupting cooking, unless the consumer orders otherwise. The separate poultry standard is 165°F.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.09(c)(4), PDF13",
@@ -20,14 +20,14 @@
   {
     "questionId": "NYCF-TMP-002",
     "category": "nyfTemperature",
-    "question": "Soup leaves hot holding at 140\u00b0F at 10:40 a.m. By when must cooling bring it to 70\u00b0F?",
+    "question": "Soup leaves hot holding at 140°F at 10:40 a.m. By when must cooling bring it to 70°F?",
     "options": [
       "12:40 p.m.",
       "11:40 a.m.",
       "2:40 p.m.",
       "4:40 p.m."
     ],
-    "explanation": "The first cooling stage must reach 70\u00b0F within two hours of removal from hot holding. Two hours after 10:40 a.m. is 12:40 p.m.",
+    "explanation": "The first cooling stage must reach 70°F within two hours of removal from hot holding. Two hours after 10:40 a.m. is 12:40 p.m.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.09(e)(1), PDF14",
@@ -74,14 +74,14 @@
   {
     "questionId": "NYCF-TMP-005",
     "category": "nyfTemperature",
-    "question": "Previously cooked, refrigerated food is prepared for one customer. When may it be served at any temperature?",
+    "question": "Which service plan permits previously cooked, refrigerated soup to be served at any temperature?",
     "options": [
-      "Without any holding delay",
-      "After four hours on display",
-      "After return to overnight storage",
-      "Throughout a buffet service"
+      "Prepared for an individual order and served immediately",
+      "Prepared for several orders and held at the pass",
+      "Prepared before lunch and portioned as orders arrive",
+      "Prepared for an individual order and reserved for later"
     ],
-    "explanation": "The holding-temperature exception applies to cooked, refrigerated food prepared for immediate service in response to an individual order. It does not authorize holding that food on a buffet at any temperature.",
+    "explanation": "The exception applies when cooked, refrigerated food is prepared for immediate service in response to an individual consumer order. Batch preparation or a later service time does not qualify under this exception.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.09(a)(1), PDF12",
@@ -272,14 +272,14 @@
   {
     "questionId": "NYCF-TMP-016",
     "category": "nyfTemperature",
-    "question": "What should a worker do during microwave reheating when the package gives no manipulation instructions?",
+    "question": "What handling is required while reheating covered food in a microwave without label instructions?",
     "options": [
-      "Rotate or stir the food",
-      "Leave the food undisturbed",
-      "Remove the cover halfway",
-      "Heat only around the edges"
+      "Rotate or stir during heating",
+      "Stir only after heating finishes",
+      "Turn the container before heating starts",
+      "Keep the container still throughout heating"
     ],
-    "explanation": "NYC requires food to be rotated or stirred during microwave reheating, or otherwise manipulated according to label instructions. It must also remain covered during heating.",
+    "explanation": "Food must be rotated or stirred during microwave reheating unless label instructions specify another manipulation. Moving it only before or after heating does not satisfy this during-heating requirement.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.09(d)(1), PDF13",
@@ -290,18 +290,18 @@
   {
     "questionId": "NYCF-TMP-017",
     "category": "nyfTemperature",
-    "question": "During two-stage cooling, how long may the second stage from 70°F to 41°F take?",
+    "question": "Under NYC's ROP rules, how much additional time is allowed for cooling from 70°F to 41°F?",
     "options": [
       "4 additional hours",
       "2 additional hours",
       "6 additional hours",
       "8 additional hours"
     ],
-    "explanation": "After the first stage reaches 70°F, the manual allows up to four additional hours to reach 41°F or below. This is the second stage, not a new six-hour allowance.",
+    "explanation": "The reduced-oxygen packaging provision requires every part of the package to cool from 140°F to 70°F within two hours, then to 41°F or below within four additional hours. This question addresses the specific ROP rule.",
     "source": {
-      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
-      "locator": "PDF28, Cooling teaching section",
-      "fact": "Cool from 70°F to 41°F within an additional 4 hours or less.",
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.12(d)(4), PDF17",
+      "fact": "Every part of an ROP package must cool from 140°F to 70°F within two hours and to 41°F or below within four additional hours.",
       "fetched": "2026-11-29"
     }
   },
@@ -364,12 +364,12 @@
     "category": "nyfTemperature",
     "question": "How should a pan be covered during rapid cooling when overhead contamination is prevented?",
     "options": [
-      "Loosely, allowing heat to escape",
-      "Tightly, with its lid clamped",
-      "Directly against the food surface",
-      "With several insulating layers"
+      "Loose-fitting lid",
+      "Clamped airtight lid",
+      "Plastic wrap against the food",
+      "Sealed foil cover"
     ],
-    "explanation": "Cooling containers should be loosely covered, or uncovered when protected from overhead contamination. A tight seal impedes the heat transfer that the cooling provision requires.",
+    "explanation": "The code permits a loosely covered container, or an uncovered container when protected from overhead contamination. This arrangement facilitates heat transfer from the food surface.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.09(e)(1)(F), PDF14",
@@ -418,12 +418,12 @@
     "category": "nyfTemperature",
     "question": "While sauce cools in an ice-water bath, what should the worker do as the ice melts?",
     "options": [
-      "Add ice and stir the sauce",
-      "Drain the bath and cover tightly",
-      "Replace ice with warm tap water",
-      "Leave the sauce unstirred overnight"
+      "Stir sauce and replenish melting ice",
+      "Stir bath water and leave sauce still",
+      "Stir sauce and let the ice melt completely",
+      "Replace ice after sauce reaches 70°F"
     ],
-    "explanation": "The manual directs workers to stir food periodically in an ice bath and replace the ice as it melts. This keeps the bath effective while helping heat leave the sauce.",
+    "explanation": "The manual directs workers to stir the food periodically and replace bath ice as it melts. Stirring only the bath or delaying replenishment does not follow that procedure.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "PDF29, Established Methods to Assist Rapid Cooling",
@@ -470,14 +470,14 @@
   {
     "questionId": "NYCF-TMP-027",
     "category": "nyfTemperature",
-    "question": "After microwave thawing, when must raw food move to conventional equipment to finish its preparation?",
+    "question": "When must microwave-thawed raw chicken transfer to conventional equipment to complete cooking?",
     "options": [
-      "Immediately, for continuous cooking",
-      "After an hour of countertop rest",
-      "After overnight refrigerator storage",
-      "After cooling back to frozen"
+      "Immediately, as cooking continues",
+      "After refrigeration until the next order",
+      "After a two-hour chilled holding period",
+      "After resting covered until evenly thawed"
     ],
-    "explanation": "Microwave-thawed food must transfer immediately into conventional cooking equipment as part of a continuous process, unless cooking continues uninterrupted in the microwave itself.",
+    "explanation": "Microwave thawing must lead immediately into conventional cooking as one continuous process, unless cooking continues uninterrupted in the microwave. Chilled holding or a separate resting period interrupts that required process.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.09(f)(3), PDF14",
@@ -542,14 +542,14 @@
   {
     "questionId": "NYCF-TMP-031",
     "category": "nyfTemperature",
-    "question": "Where should a worker insert a probe when checking the internal temperature of a thick roast?",
+    "question": "Where should a worker place the probe to measure the internal temperature of a bone-in roast?",
     "options": [
-      "Into its thickest central area",
-      "Just under the browned surface",
-      "Against the roasting pan base",
-      "Between the meat and its cover"
+      "Center of the largest muscle",
+      "Meat immediately beside the bone",
+      "Fat pocket inside the roast",
+      "Muscle just beneath the crust"
     ],
-    "explanation": "The manual directs the probe into the thickest part or geometric center of the food. Measuring the pan or the browned surface does not establish the internal food temperature.",
+    "explanation": "The manual directs the probe into the thickest part or geometric center of the food and recommends readings at several points. A reading near the crust or within a fat pocket does not substitute for checking the central meat.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "PDF3 Thermometers; PDF4 How to use a Thermometer",
@@ -650,14 +650,14 @@
   {
     "questionId": "NYCF-TMP-037",
     "category": "nyfTemperature",
-    "question": "Food held using time alone is nearing its deadline. Which action would improperly extend its use?",
+    "question": "A worker proposes refrigerating time-controlled food to extend its use. What happens to its discard deadline?",
     "options": [
-      "Refrigerating it to restart the clock",
-      "Serving it before the deadline",
-      "Discarding it at the deadline",
-      "Maintaining its original discard label"
+      "Remains unchanged",
+      "Restarts when food reaches 41°F",
+      "Pauses until food leaves refrigeration",
+      "Extends by time spent under cold control"
     ],
-    "explanation": "Food under time-only control cannot be returned to temperature control with the intent of extending its use. It must be served or discarded within the original permitted period.",
+    "explanation": "NYC Health Code prohibits returning time-controlled food to temperature control to extend its use. Refrigeration does not restart or pause the original limit, and returning food instead of discarding it is not a permitted salvage method.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.10(a), PDF14; 81.10(a)(5), PDF15",

@@ -236,14 +236,14 @@
   {
     "questionId": "NYCF-HAZ-014",
     "category": "nyfHazards",
-    "question": "Which cooking practice can transfer an allergen to food that does not contain that ingredient?",
+    "question": "Which shared kitchen item can transfer shellfish allergens to fries prepared with a separate utensil?",
     "options": [
-      "Sharing fryer oil",
-      "Changing gloves",
-      "Separate utensils",
-      "Covering meals"
+      "Oil also used to fry breaded shrimp",
+      "Oven holding separate covered pans",
+      "Cart carrying sealed ingredient tubs",
+      "Cooler holding closed food containers"
     ],
-    "explanation": "NYC allergy guidance identifies shared fryer oil as a source of cross-contact. An ingredient can reach another dish even when that dish does not list it in its recipe.",
+    "explanation": "Separate utensils do not prevent cross-contact through shared fryer oil. NYC allergy guidance specifically identifies fryer oil as a route by which allergens can reach another food.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
       "locator": "PDF1, Prevent Cross-Contact",
@@ -254,14 +254,14 @@
   {
     "questionId": "NYCF-HAZ-015",
     "category": "nyfHazards",
-    "question": "A nut garnish is removed from a finished salad for an allergic customer. What remains possible?",
+    "question": "A peanut garnish was mistakenly added to an allergic customer's salad. How should staff correct it?",
     "options": [
-      "Reaction to trace residue",
-      "Reaction only to whole nuts",
-      "Protection from salad dressing",
-      "Protection from refrigeration"
+      "Prepare a new salad from fresh ingredients",
+      "Transfer the salad after picking out nuts",
+      "Remove garnished leaves and add new ones",
+      "Rinse the salad and add fresh dressing"
     ],
-    "explanation": "Picking nuts out does not make a dish suitable for someone with that allergy. Even a tiny remaining amount can cause a severe reaction.",
+    "explanation": "The NYC poster warns against picking nuts out of a salad because tiny amounts can cause severe reactions. Prepare a replacement without the allergen and prevent cross-contact during preparation.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
       "locator": "PDF1, Prevent Cross-Contact",
@@ -272,18 +272,18 @@
   {
     "questionId": "NYCF-HAZ-016",
     "category": "nyfHazards",
-    "question": "A server cannot confirm whether a sauce contains milk. What should the customer be told?",
+    "question": "A guest asks whether a purchased sauce contains milk. Which source should staff check?",
     "options": [
-      "Ingredient status is uncertain",
-      "Milk is probably absent",
-      "Cooking should remove the risk",
-      "A small serving should be safe"
+      "Product's ingredient label",
+      "Restaurant's menu description",
+      "Brand's advertising brochure",
+      "Previous order's ingredient label"
     ],
-    "explanation": "The NYC poster says to tell customers when staff are unsure whether a menu item contains the food. Customers must be able to make an informed decision.",
+    "explanation": "The NYC allergy poster tells staff to check ingredients and read packaged-food labels. A menu description or label from a previous delivery cannot establish the ingredients in the product being used.",
     "source": {
-      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
-      "locator": "PDF1, If a Customer Says They Have a Food Allergy or Intolerance",
-      "fact": "Tell customers when uncertain whether a menu item contains the food; let them make an informed decision.",
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-safety-updates-presentation.pdf",
+      "locator": "PDF5, NYC Food allergies can be serious poster image, prevention bullets",
+      "fact": "Check all ingredients and read labels on packaged foods.",
       "fetched": "2026-11-29"
     }
   },
@@ -416,18 +416,18 @@
   {
     "questionId": "NYCF-HAZ-024",
     "category": "nyfHazards",
-    "question": "HACCP monitoring shows that a critical limit was missed. What must happen at that point?",
+    "question": "Which toxin accumulates when predatory fish eat smaller fish that have consumed toxic algae?",
     "options": [
-      "Immediate corrective action",
-      "Routine plan renewal",
-      "Annual system verification",
-      "Next scheduled hazard analysis"
+      "Ciguatoxin",
+      "Histamine",
+      "Botulinum toxin",
+      "Staphylococcal toxin"
     ],
-    "explanation": "The manual calls for immediate corrective action when monitoring shows hazards are not controlled. Routine review cannot substitute for dealing with the failed control.",
+    "explanation": "The manual describes ciguatoxin passing from algae to small fish and then to larger predatory fish. Histamine associated with scombroid poisoning forms during decomposition rather than through this food-chain process.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
-      "locator": "PDF36, Seven Steps of HACCP, step 5",
-      "fact": "Immediate corrective action is required when hazards are not controlled at critical control points.",
+      "locator": "PDF12, continuation of Biological Hazards, predatory fish and ciguatoxin",
+      "fact": "Toxic algae consumed by small fish can lead to ciguatoxin accumulation in predatory fish such as barracuda.",
       "fetched": "2026-11-29"
     }
   },
@@ -470,7 +470,7 @@
   {
     "questionId": "NYCF-HAZ-027",
     "category": "nyfHazards",
-    "question": "When must a required HACCP plan receive approval from the NYC Health Department before use?",
+    "question": "When must a required HACCP plan receive approval from the NYC Health Department?",
     "options": [
       "Before implementation",
       "After a trial run",
@@ -490,12 +490,12 @@
     "category": "nyfHazards",
     "question": "Where must a NYC establishment keep its approved HACCP plan available for inspection on request?",
     "options": [
-      "At the establishment",
-      "With the supplier",
-      "With the distributor",
-      "At a training office"
+      "In a file at the restaurant",
+      "Only at an off-site head office",
+      "At the plan consultant's office",
+      "In an off-site records archive"
     ],
-    "explanation": "Article 81 requires the approved plan to remain at the establishment and be available to Department inspectors on request. A copy held only by an outside organization does not meet this requirement.",
+    "explanation": "Article 81 requires the approved plan to remain at the establishment and be available to Department inspectors on request. Keeping the only copy at a head office, consultant or off-site archive does not meet that requirement.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.06(b)(2), PDF8",

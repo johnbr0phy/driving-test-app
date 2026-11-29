@@ -95,9 +95,9 @@
     "question": "Which warning must appear on unpasteurized juice bottled by a restaurant for direct sale?",
     "options": [
       "May contain harmful bacteria",
-      "Consume only after shaking",
-      "May contain added sweeteners",
-      "Consume only with a meal"
+      "May contain allergenic sulfites",
+      "May contain natural fruit toxins",
+      "May contain pesticide residues"
     ],
     "explanation": "The label must warn that the unpasteurized product may contain harmful bacteria that can cause serious illness. NYC also requires ingredients, the packager, a use-by date and refrigeration instructions.",
     "source": {
@@ -185,9 +185,9 @@
     "question": "Which package condition suggests a frozen delivery has thawed and then been frozen again?",
     "options": [
       "Water stains and frozen liquid outside",
-      "Intact wrapping and firm product",
-      "Printed cold-storage directions",
-      "Dry carton and unbroken seal"
+      "Torn label with an exposed barcode",
+      "Crushed carton corners and scuffed print",
+      "Punctured wrapper beneath a broken strap"
     ],
     "explanation": "Water stains, frozen liquid on packaging and ice crystals can indicate thawing and refreezing. The manual says to reject frozen packages showing these signs.",
     "source": {
@@ -362,32 +362,32 @@
   {
     "questionId": "NYCF-REC-021",
     "category": "nyfReceiving",
-    "question": "Which task is a dedicated culinary sink intended to serve in a restaurant kitchen?",
+    "question": "Without a dedicated culinary sink, where may a restaurant wash raw vegetables under NYC rules?",
     "options": [
-      "Washing produce before preparation",
-      "Rinsing used mop heads",
-      "Washing hands before beginning food work",
-      "Emptying cleaning buckets"
+      "Sanitized compartment of a ware-washing sink",
+      "Sanitized basin of a hand-washing sink",
+      "Utility basin with a food-grade colander",
+      "Slop sink holding a food-grade pan"
     ],
-    "explanation": "A dedicated culinary sink is used only for washing foods before further preparation. It cannot double as a utility, slop or hand-washing sink.",
+    "explanation": "NYC permits food washing in a compartment of a multi-compartment sink when no culinary sink is provided. It must be indirectly drained, cleaned and sanitized before use; hand-washing, slop and utility sinks cannot be used for food washing.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.07(a)(1), PDF9",
-      "fact": "Dedicated culinary sink for washing foods only, not slop utility or hand washing.",
+      "fact": "Without a culinary sink, food may be washed in a food-grade container/colander or one compartment of a multi-compartment sink; food-washing sinks cannot be slop, utility or hand-washing sinks and must be indirectly wasted and sanitized.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "NYCF-REC-022",
     "category": "nyfReceiving",
-    "question": "What must a self-service salad bar have to protect exposed food against customer contamination?",
+    "question": "Which salad-bar arrangement meets NYC requirements when customers serve themselves from exposed food pans?",
     "options": [
-      "Protective shield or guard",
-      "Separate overhead exhaust fan",
-      "Posted portion-size instructions",
-      "Dedicated dining-room thermostat"
+      "Pans beneath a protective shield",
+      "Pans monitored by a dining-room attendant",
+      "Pans with long-handled serving tongs",
+      "Pans replaced with each fresh batch"
     ],
-    "explanation": "Self-service food equipment must have protective shields or guards. Instructions to diners do not replace the physical protection required for exposed food.",
+    "explanation": "Self-service equipment must have protective shields or guards. Attendants, utensils and frequent replacement do not substitute for this barrier against customer contamination.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.07(e)(2), PDF10",
@@ -418,12 +418,12 @@
     "category": "nyfReceiving",
     "question": "Which arrangement is permitted for sugar offered to customers at a self-service coffee counter?",
     "options": [
-      "Protected pour-type dispenser",
-      "Uncovered bowl with a spoon",
-      "Open saucer beside the cups",
-      "Loose heap on a serving tray"
+      "Glass pourer with an attached spout lid",
+      "Individual portions on saucers under napkins",
+      "Sugar cubes in a basket with serving tongs",
+      "Granulated sugar in a bowl with a ladle"
     ],
-    "explanation": "Sugar and other condiments must be offered in protected containers or dispensers, original containers, or individual packages. An exposed bowl does not provide the required protection.",
+    "explanation": "Sugar may be supplied in a pour-type dispenser, protected container or individual package. A napkin, tongs or a ladle does not by itself enclose exposed sugar.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.07(f), PDF10",
@@ -438,7 +438,7 @@
     "options": [
       "Handle extending clear of food",
       "Handle buried in food",
-      "Scoop covered by food",
+      "Entire utensil, handle included, buried",
       "Handle touching food"
     ],
     "explanation": "A dispensing utensil may stay in food if its handle extends out and does not touch the food. This separates the hand-contact portion from the food being served.",
@@ -452,14 +452,14 @@
   {
     "questionId": "NYCF-REC-026",
     "category": "nyfReceiving",
-    "question": "A manager permits a brief kitchen tour. What must be protected during the visit?",
+    "question": "Under what arrangement may an operator authorize a brief tour through a restaurant kitchen?",
     "options": [
-      "Exposed food and clean supplies",
-      "Sealed invoices and delivery notes",
-      "Staff schedules and payroll files",
-      "Empty refuse bins and drain covers"
+      "With exposed food and clean supplies protected",
+      "With clean coats and hair restraints issued to visitors",
+      "With a certified supervisor escorting every visitor",
+      "With burners off and refrigerator doors kept closed"
     ],
-    "explanation": "Brief visits may be authorized only with steps to protect exposed food and clean equipment, utensils and supplies. Visitors otherwise have no general access to preparation, storage or ware-washing areas.",
+    "explanation": "The operator may authorize brief tours if exposed food and clean equipment, utensils and supplies are protected against contamination. An escort or visitor clothing alone does not establish that protection.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.07(q), PDF11",
@@ -524,14 +524,14 @@
   {
     "questionId": "NYCF-REC-030",
     "category": "nyfReceiving",
-    "question": "What documentation accompanies a small shellfish purchase split from a larger lot by a retailer?",
+    "question": "A retailer sells a restaurant twelve clams from a larger delivery. What documentation must accompany them?",
     "options": [
-      "Split-lot identification tag",
-      "Restaurant purchase order",
-      "Retail shelf-price label",
-      "Verbal harvest assurance"
+      "Tag carrying the original shellfish identification",
+      "Invoice listing the retailer and clam quantity",
+      "Receipt listing the purchase date and price",
+      "Label stating the retail packing date and weight"
     ],
-    "explanation": "A retailer dividing a shellfish lot must supply a split-lot tag with the information from the original tag. The purchase order alone does not establish the shellfish source.",
+    "explanation": "A small shellfish purchase from a retailer needs a split-lot tag carrying all the original tag information. Retail sales and packing details alone do not preserve the required source identification.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "Receiving Foods: Shellfish, PDF5",
@@ -542,14 +542,14 @@
   {
     "questionId": "NYCF-REC-031",
     "category": "nyfReceiving",
-    "question": "Why is damp flour unacceptable when checking an incoming delivery of dry ingredients?",
+    "question": "Flour arrives in damp sacks without visible mold. What should the receiving worker do?",
     "options": [
-      "Moisture encourages mold growth",
-      "Moisture destroys the flour protein",
-      "Moisture confirms insecticide use",
-      "Moisture eliminates the milling grade"
+      "Reject the affected sacks",
+      "Sift the flour before storing",
+      "Dry the sacks before shelving",
+      "Reserve the flour for baked foods"
     ],
-    "explanation": "Dry goods must be dry at receipt because moisture supports mold and deterioration. Dampness is a product-condition problem even when the package has no visible holes.",
+    "explanation": "Dry ingredients must be dry when received because moisture supports mold and deterioration. Sifting, drying the package or planning to cook the flour does not make this an acceptable dry-food delivery.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "Receiving Foods: Dry Foods, PDF7",
@@ -560,14 +560,14 @@
   {
     "questionId": "NYCF-REC-032",
     "category": "nyfReceiving",
-    "question": "When should a restaurant arrange food deliveries to support safe receiving and prompt storage?",
+    "question": "Which delivery procedure follows the course manual's guidance for receiving incoming food supplies?",
     "options": [
-      "When staff can inspect arrivals",
-      "During the busiest service period",
-      "Before any employees arrive",
-      "After the receiving area closes"
+      "Inspect at arrival, then move into storage",
+      "Count packages, then inspect after meal service",
+      "Sign the invoice, then inspect after shelving",
+      "Check the invoice, then let the driver shelve"
     ],
-    "explanation": "Deliveries should arrive when workers can inspect them and move them promptly to appropriate storage. An unattended arrival bypasses that first opportunity to check safety.",
+    "explanation": "Arrange receiving so staff can inspect incoming food and place it promptly in appropriate storage. Checking quantities or paperwork does not replace inspecting the products when they arrive.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "Receiving Foods introduction, PDF4",

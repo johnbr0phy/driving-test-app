@@ -164,14 +164,14 @@
   {
     "questionId": "NYCF-HYG-010",
     "category": "nyfHygiene",
-    "question": "A worker returns from using the toilet. When must handwashing occur before resuming food duties?",
+    "question": "A worker leaves the restroom to resume kitchen duties. When is handwashing required?",
     "options": [
-      "Before returning to work",
-      "After donning gloves",
-      "At the next break",
-      "After the next order"
+      "Before resuming any work",
+      "After handling sealed packages",
+      "When gloves next need replacement",
+      "At the scheduled handwashing break"
     ],
-    "explanation": "Article 81 requires thorough handwashing after toilet use before returning to work. A work schedule or glove change does not postpone that requirement.",
+    "explanation": "Article 81 requires handwashing after using the toilet and before returning to work. Waiting until exposed food is handled or a scheduled break occurs does not satisfy this requirement.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.13(d), PDF19",
@@ -218,14 +218,14 @@
   {
     "questionId": "NYCF-HYG-013",
     "category": "nyfHygiene",
-    "question": "How should a food worker use hand sanitizer in relation to proper handwashing during work?",
+    "question": "Before starting work, a cook applies hand sanitizer. Which additional step does NYC require?",
     "options": [
-      "As an additional measure",
-      "As a replacement after toilet use",
-      "As a replacement before gloves",
-      "As a substitute when hands look clean"
+      "Wash with soap and water",
+      "Rinse under running water",
+      "Dry with a paper towel",
+      "Put on disposable gloves"
     ],
-    "explanation": "The manual allows hand sanitizer in addition to proper handwashing. It expressly says not to use sanitizer as a substitute.",
+    "explanation": "The manual says hand sanitizer may supplement handwashing but cannot replace it. Starting work still requires washing with soap and water, even if hands have been treated with sanitizer.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "PDF23, The Don't Habits, item 5",
@@ -236,32 +236,32 @@
   {
     "questionId": "NYCF-HYG-014",
     "category": "nyfHygiene",
-    "question": "Which item provides a suitable barrier when a worker picks up a ready-to-eat pastry?",
+    "question": "Which method may a worker use to transfer ready-to-eat pastries to a display tray?",
     "options": [
-      "Food-grade deli paper",
-      "Reusable wiping cloth",
-      "Paper towel from a pocket",
-      "Clean sleeve of a uniform"
+      "Lift each pastry with deli tissue",
+      "Grip only each pastry's underside",
+      "Touch only the dry pastry crust",
+      "Lift each pastry with washed fingers"
     ],
-    "explanation": "Article 81 permits suitable utensils, food-grade gloves, waxed paper or an equivalent barrier. Deli paper provides the barrier without hand contact with the pastry.",
+    "explanation": "Deli tissue is an accepted barrier for handling ready-to-eat food. Bare-hand contact is not permitted merely because hands were washed or only a dry or hidden part of the food is touched.",
     "source": {
-      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
-      "locator": "81.07(j), PDF10; manual PDF23, Bare hand contact",
-      "fact": "Suitable food-grade barriers must prevent bare-hand contact; manual includes deli paper.",
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF23, Bare hand contact; PDF25, Bare hand contact teaching explanation",
+      "fact": "Deli paper and suitable utensils prevent prohibited bare-hand contact with ready-to-eat foods; washing hands does not permit bare-hand contact.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "NYCF-HYG-015",
     "category": "nyfHygiene",
-    "question": "For which task does NYC allow bare-hand contact when the stated cooking will follow?",
+    "question": "Which of these food preparation tasks may a NYC worker perform with bare hands?",
     "options": [
-      "Shaping meat for required cooking",
-      "Garnishing a cooked steak",
-      "Slicing bread for immediate service",
-      "Portioning washed salad greens"
+      "Shaping raw meat patties for cooking",
+      "Shredding cooked pork for sandwiches",
+      "Arranging roast beef slices on plates",
+      "Adding cooked chicken to salad bowls"
     ],
-    "explanation": "The bare-hand-contact prohibition has an exception when the food will later receive the minimum required heat treatment. Foods being served ready to eat do not meet that exception.",
+    "explanation": "Article 81 permits bare-hand contact when the food will subsequently receive the required heat treatment. The cooked meats in the other tasks are being handled for service without that further cooking step.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.07(j), PDF10",
@@ -290,14 +290,14 @@
   {
     "questionId": "NYCF-HYG-017",
     "category": "nyfHygiene",
-    "question": "A worker develops an illness that could spread through food. Who should the worker inform at work?",
+    "question": "A food worker develops a food-transmissible illness. Which reporting route does the manual require?",
     "options": [
-      "Food-service supervisor",
-      "Food delivery driver",
-      "Equipment service contractor",
-      "Restaurant reservation customer"
+      "Tell the food-service supervisor",
+      "Leave a note for the next shift",
+      "Update the staff scheduling app",
+      "Ask a coworker to arrange coverage"
     ],
-    "explanation": "The manual makes the employee responsible for informing the supervisor of illness. That enables the supervisor to apply the appropriate work restriction.",
+    "explanation": "The manual makes the employee responsible for informing the supervisor of illness. Attendance arrangements or a message for another shift do not replace that notification.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "PDF23, Exclusion of sick Employees",
@@ -308,14 +308,14 @@
   {
     "questionId": "NYCF-HYG-018",
     "category": "nyfHygiene",
-    "question": "A worker has not reported illness. What health responsibility still belongs to the supervisor?",
+    "question": "Beyond receiving illness reports, what employee-health duty does the manual assign to food-service supervisors?",
     "options": [
-      "Watch for signs of illness",
-      "Rely on illness reports",
-      "Check cooks alone",
-      "Wait for a customer complaint"
+      "Observe workers for signs of illness",
+      "Take every worker's temperature",
+      "Obtain daily medical clearances",
+      "Arrange routine stool testing"
     ],
-    "explanation": "The manual requires supervisors to remain vigilant for signs of illness as well as training workers to report it. A lack of a report does not remove this responsibility.",
+    "explanation": "The manual directs supervisors to remain vigilant and observe signs that employees may be sick. That duty applies in addition to employees reporting their own illnesses.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
       "locator": "PDF23, Exclusion of sick Employees",
@@ -326,14 +326,14 @@
   {
     "questionId": "NYCF-HYG-019",
     "category": "nyfHygiene",
-    "question": "What type of beverage container may a NYC food worker use in a food preparation area?",
+    "question": "Which personal refreshment may a worker consume in the preparation area under the NYC exception?",
     "options": [
-      "Closed container",
-      "Open coffee mug",
-      "Uncovered drinking glass",
-      "Wide uncovered bowl"
+      "Water from a closed drinking container",
+      "Coffee from an open cup below the counter",
+      "Crackers from a covered snack box",
+      "Fruit from a disposable serving cup"
     ],
-    "explanation": "Article 81 permits workers to drink from closed containers as an exception to the food-area eating and drinking restriction. An open mug or glass does not meet that exception.",
+    "explanation": "Article 81 allows beverages in closed containers as an exception to the food-area eating and drinking restriction. Covered food packages do not create an equivalent exception for eating.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.13(h), PDF19",
@@ -416,14 +416,14 @@
   {
     "questionId": "NYCF-HYG-024",
     "category": "nyfHygiene",
-    "question": "A customer tells a server about a food intolerance. Who must receive that information for preparation?",
+    "question": "A guest reports a milk intolerance while ordering. What communication should the server make?",
     "options": [
-      "Kitchen staff preparing the meal",
-      "Cashier processing the payment",
-      "Host managing table assignments",
-      "Supplier delivering tomorrow's food"
+      "Send the intolerance details to the kitchen",
+      "Send only the requested ingredient omissions",
+      "Keep the details with the dining-room supervisor",
+      "Ask the guest to speak to the chef at pickup"
     ],
-    "explanation": "The current NYC poster directs servers to communicate a food allergy or intolerance to kitchen staff. Relaying it only to staff handling seating or payment does not inform those preparing the meal.",
+    "explanation": "The NYC poster says to communicate a food allergy or intolerance to kitchen staff. Sending only ingredient omissions can omit the reason that preparation and cross-contact precautions matter.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/food-allergies-intolerances-cobrand-poster.pdf",
       "locator": "PDF1, If a Customer Says They Have a Food Allergy or Intolerance",

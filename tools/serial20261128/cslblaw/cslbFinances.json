@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "CSLBL-FIN-001",
+    "category": "cslbFinances",
+    "question": "Which accounting category includes a construction company's unpaid invoices from material suppliers?",
+    "options": [
+      "Accounts payable",
+      "Accounts receivable",
+      "Retained earnings",
+      "Prepaid expenses"
+    ],
+    "explanation": "The CSLB reference book classifies money owed to suppliers and subcontractors as accounts payable. Accounts receivable are amounts owed to the contractor by customers.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Business Management, printedpage32 / PDFpage55",
+      "fact": "Accounts payable are amounts owed tosuppliers/subcontractors.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-FIN-002",
+    "category": "cslbFinances",
+    "question": "Which calculation measures a contractor's current ratio when reviewing short-term debt coverage?",
+    "options": [
+      "Current assets / current liabilities",
+      "Current liabilities / current assets",
+      "Net income / total company assets",
+      "Total liabilities / owners' equity"
+    ],
+    "explanation": "The CSLB reference book calculates the current ratio by dividing current assets by current liabilities. Reversing those figures gives the reciprocal, not the current ratio.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Business Management, printedpage37 / PDFpage60",
+      "fact": "Current ratio=currentassets/currentliabilities.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

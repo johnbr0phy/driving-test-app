@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "CSLBL-SAF-001",
+    "category": "cslbSafety",
+    "question": "How often must California construction supervisors hold toolbox safety meetings with their crews at minimum?",
+    "options": [
+      "Every 10 working days",
+      "Every 10 calendar days",
+      "Every 20 working days",
+      "Every 30 calendar days"
+    ],
+    "explanation": "Cal/OSHA construction rule1509 requires toolbox or equivalent crew safety meetings at least every ten working days. Calendar-day and longer working-day schedules state a different interval.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1509.html",
+      "locator": "Title8section1509(e)",
+      "fact": "Toolboxmeetings atleastevery10workingdays.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-002",
+    "category": "cslbSafety",
+    "question": "How may a construction employer provide its Code of Safe Practices instead of posting it?",
+    "options": [
+      "Give each supervisor ready access",
+      "File it with the project lender",
+      "Send it to the payroll service",
+      "Attach it to the final invoice"
+    ],
+    "explanation": "Title8section1509 allows the code to be posted at each job-site office or provided to each supervisory employee for ready access. Off-site administrative filing alone is not that alternative.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1509.html",
+      "locator": "Title8section1509(c)",
+      "fact": "Postedconspicuously eachjobsiteoffice orprovidedto eachsupervisoremployee readilyavailable.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

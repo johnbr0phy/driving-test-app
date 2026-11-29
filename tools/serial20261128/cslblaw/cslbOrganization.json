@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "CSLBL-ORG-001",
+    "category": "cslbOrganization",
+    "question": "A California contractor operates 30 hours weekly. What minimum weekly participation must its responsible managing employee provide?",
+    "options": [
+      "24 hours",
+      "30 hours",
+      "32 hours",
+      "20 hours"
+    ],
+    "explanation": "Business and Professions Code 7068 defines active engagement as 32 hours or 80% of weekly operating hours, whichever is less. Here, 80% of 30 is 24 hours.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC7068(c), PDFpage286",
+      "fact": "RME active engagement is lesser of32hours or80percent of operatinghours; original30hour example yields24.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-ORG-002",
+    "category": "cslbOrganization",
+    "question": "What must a California qualifying individual do when direct construction supervision is delegated?",
+    "options": [
+      "Monitor work and remain available",
+      "Transfer qualification to the delegate",
+      "Limit oversight to license renewal",
+      "Obtain a new classification first"
+    ],
+    "explanation": "Business and Professions Code 7068.1 permits delegation while requiring the qualifier to monitor and remain available to assist. Delegation does not transfer the qualifying responsibility.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "BPC7068.1(c), PDFpage287",
+      "fact": "Supervision/control includes monitoring andbeing available toassist delegates.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

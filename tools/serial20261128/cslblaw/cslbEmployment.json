@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "CSLBL-EMP-001",
+    "category": "cslbEmployment",
+    "question": "Under California's general overtime rule, what premium applies to the thirteenth hour of a workday?",
+    "options": [
+      "Double the regular rate",
+      "One-and-a-half times the rate",
+      "Regular rate plus ten percent",
+      "Triple the regular rate"
+    ],
+    "explanation": "California's general rule pays double time for work beyond 12 hours in a workday. Time-and-a-half covers hours beyond eight through twelve; special schedules and exemptions have separate rules.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Overtime.htm",
+      "locator": "Opening general overtime provisions",
+      "fact": "General daily overtime beyond12hours is doubletime.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-EMP-002",
+    "category": "cslbEmployment",
+    "question": "Which payment generally enters the regular rate when calculating overtime for a California nonexempt employee?",
+    "options": [
+      "Production incentive bonus",
+      "Business mileage reimbursement",
+      "Discretionary holiday gift",
+      "Vacation pay for unused workdays"
+    ],
+    "explanation": "DIR includes nondiscretionary production bonuses in the regular-rate calculation. Expense reimbursements and genuinely discretionary gifts are examples of excluded payments.",
+    "source": {
+      "url": "https://www.dir.ca.gov/dlse/FAQ_Overtime.htm",
+      "locator": "Questions3-4",
+      "fact": "Nondiscretionary bonuses enter regularrate; expense reimbursement andgifts excluded.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

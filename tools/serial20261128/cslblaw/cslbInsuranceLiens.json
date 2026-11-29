@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "CSLBL-INS-001",
+    "category": "cslbInsuranceLiens",
+    "question": "What makes a California conditional final-payment lien release binding after it is signed?",
+    "options": [
+      "Evidence the claimant was paid",
+      "Recording the original contract",
+      "Expiration of the bid deadline",
+      "Approval of the building permit"
+    ],
+    "explanation": "CSLB explains that a conditional final-payment release binds when there is evidence of payment to that claimant. A signature alone does not satisfy the payment condition.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/Conditional_And_Unconditional_Waiver_Release_Form.aspx",
+      "locator": "Conditional Waiver and Release Upon Final Payment",
+      "fact": "Conditional finalrelease binding onlyif evidenceofpayment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-002",
+    "category": "cslbInsuranceLiens",
+    "question": "A California mechanics lien secures unpaid construction charges against which property?",
+    "options": [
+      "Property improved by the work",
+      "Every property owned by the debtor",
+      "Claimant's principal business site",
+      "Contractor's equipment at the site"
+    ],
+    "explanation": "A mechanics lien is a claim against the improved real property. It is not a general claim attaching every asset owned by the debtor.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/",
+      "locator": "Understanding Mechanics Liens introductory explanation",
+      "fact": "Unpaid construction participants mayfilealien on improvedhomeownerproperty.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

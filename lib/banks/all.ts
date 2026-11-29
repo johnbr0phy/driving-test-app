@@ -277,6 +277,7 @@ import "./ukcemap2";
 import "./sgftt";
 import "./sgres";
 import "./hkiiqe1";
+import "./hkiiqe3";
 import "./hklesfi1";
 import "./nzfirearms";
 import "./nzlcq";

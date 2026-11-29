@@ -15718,3 +15718,31 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 248 85% 69%;
     --brand-darker: 248 85% 78%;
   }
+
+
+/* IIQE Paper III: long term insurance. */
+[data-theme="hkiiqe3"] {
+  --brand: 261 25% 48%;
+  --brand-hover: 261 25% 40%;
+  --brand-light: 261 25% 96%;
+  --brand-dark: 261 25% 34%;
+  --brand-darker: 261 25% 24%;
+  --brand-border: 261 25% 70%;
+  --brand-border-light: 261 25% 88%;
+  --brand-muted: 261 25% 65%;
+  --brand-ring: 261 25% 48%;
+  --brand-gradient-to: 261 25% 98%;
+}
+
+
+  .dark [data-theme="hkiiqe3"] {
+    --brand: 261 25% 50%;
+    --brand-hover: 261 25% 42%;
+    --brand-light: 261 25% 13%;
+    --brand-gradient-to: 261 25% 11%;
+    --brand-border-light: 261 25% 24%;
+    --brand-border: 261 25% 34%;
+    --brand-muted: 261 25% 45%;
+    --brand-dark: 261 25% 65%;
+    --brand-darker: 261 25% 78%;
+  }

@@ -9075,6 +9075,20 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "CEA's Prepare for the RES Examination page and RES Examination Syllabus 2027, checked November 2026",
     source: { name: "CEA: Prepare for the real estate salesperson examination", url: "https://www.cea.gov.sg/real-estate-professionals/for-aspiring-real-estate-salespersons/real-estate-salesperson-examination/prepare-for-the-real-estate-salesperson-examination/" },
   },
+  hkiiqe3: {
+    answer: "IIQE Paper III, Long Term Insurance, covers life insurance plans, riders, policy provisions and procedures in Hong Kong. VTC's PEAK Exam Centre administers it for the Insurance Authority. The real paper has 50 multiple-choice questions in 75 minutes, presented in English and Chinese, with a 70% pass mark. Tigertest provides original English practice with no timer and one answer per question.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "75 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Languages", value: "English and Chinese" },
+      { label: "Syllabus", value: "2022 Paper III Study Notes, five chapters" },
+      { label: "Practice", value: "200 original English questions; four distinct 50-question tests and four topic sets; untimed" },
+      { label: "Access", value: "Free to start; Premium adds Sets 3 and 4, Tests 3 and 4, and full stats" },
+    ],
+    basedOn: "PEAK IIQE handbook effective 1 September 2026 and current Paper III syllabus, checked 29 November 2026",
+    source: { name: "PEAK Exam Centre: IIQE handbook", url: "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf" },
+  },
   hkiiqe1: {
     answer:
       "IIQE Paper I, Principles and Practice of Insurance, is the compulsory paper of Hong Kong's Insurance Intermediaries Qualifying Examination, which anyone seeking an Insurance Authority licence as an insurance agent, technical representative (agent) or technical representative (broker) must pass, together with the paper for their line of business. The Vocational Training Council runs it for the Insurance Authority through its PEAK Exam Centre. Paper I has 75 multiple-choice questions in 2 hours, presented in both English and Chinese, and the pass mark is 70%. It can be taken on paper or on a computer screen, and remote invigilation is offered for Paper I. Results are given as pass or fail only.",

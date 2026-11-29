@@ -2067,6 +2067,17 @@ export const ko: TranslationKeys = {
     sgresPrivateSale: "Private Property Sales & Leasing",
     sgresHdb: "HDB Sale & Rental",
     sgresTaxFinance: "Property Taxes & Finance",
+    // hkiiqe3
+    iiqe3Principles: "Principles and premiums",
+    iiqe3Types: "Life insurance plans",
+    iiqe3Annuities: "Annuities and group plans",
+    iiqe3Disability: "Disability benefits",
+    iiqe3Accident: "Accident and critical illness",
+    iiqe3Medical: "Medical and insurability riders",
+    iiqe3Provisions: "Policy provisions",
+    iiqe3Values: "Policy values and options",
+    iiqe3Application: "Applications and conduct",
+    iiqe3Underwriting: "Underwriting and claims",
     // hkiiqe1
     iiqeRisk: "Risk and Insurance",
     iiqeLaw: "Contract and Agency Law",

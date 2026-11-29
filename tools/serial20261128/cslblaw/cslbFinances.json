@@ -40,10 +40,10 @@
     "category": "cslbFinances",
     "question": "Under accrual accounting, when does a contractor recognize revenue from work already earned?",
     "options": [
-      "When the work is earned",
-      "When the check is deposited",
-      "When the bid is accepted",
-      "When financing is approved"
+      "When work is earned",
+      "At collection",
+      "On bid acceptance",
+      "At loan approval"
     ],
     "explanation": "Accrual accounting recognizes revenue when earned, even if payment comes later. Receiving a deposit is the recognition trigger under cash accounting, not accrual accounting.",
     "source": {
@@ -59,9 +59,9 @@
     "question": "Which unpaid items are absent from a strict cash-basis record of construction operations?",
     "options": [
       "Receivables and payables",
-      "Loan receipts and repayments",
-      "Equipment purchases paid in cash",
-      "Customer checks already deposited"
+      "Loan proceeds",
+      "Cash equipment purchases",
+      "Deposited customer checks"
     ],
     "explanation": "The CSLB reference book explains that strict cash accounting omits receivables and payables because cash has not moved. Actual cash receipts and payments are recorded.",
     "source": {
@@ -77,9 +77,9 @@
     "question": "Which financial statement shows a contractor's resources and obligations on a particular date?",
     "options": [
       "Balance sheet",
-      "Income statement",
-      "Cash receipts journal",
-      "Project expense budget"
+      "Profit report",
+      "Cash journal",
+      "Expense budget"
     ],
     "explanation": "A balance sheet reports financial position at a point in time. An income statement instead summarizes revenue and expenses over a period.",
     "source": {
@@ -96,8 +96,8 @@
     "options": [
       "Income statement",
       "Bank reconciliation",
-      "Equipment inventory",
-      "Accounts receivable ledger"
+      "Equipment list",
+      "Receivables ledger"
     ],
     "explanation": "The income statement reports revenue, expenses and the resulting profit or loss for a period. A receivables ledger tracks customer amounts due rather than the full operating result.",
     "source": {
@@ -131,9 +131,9 @@
     "question": "Which asset does the CSLB reference book subtract from current assets in its simple quick-ratio calculation?",
     "options": [
       "Inventory on hand",
-      "Bank account balance",
-      "Customer receivables",
-      "Undeposited customer checks"
+      "Bank balance",
+      "Trade receivables",
+      "Undeposited checks"
     ],
     "explanation": "The book's simple calculation subtracts inventory to focus on assets more readily converted to cash. It does not subtract cash itself.",
     "source": {
@@ -167,9 +167,9 @@
     "question": "Which equity account represents corporate earnings accumulated after deducting dividends declared since formation?",
     "options": [
       "Retained earnings",
-      "Common stock at par",
-      "Accounts receivable",
-      "Accrued taxes payable"
+      "Capital stock",
+      "Trade receivables",
+      "Income tax payable"
     ],
     "explanation": "Retained earnings are cumulative earnings less dividends declared. Common stock records owners' share investment rather than accumulated undistributed profit.",
     "source": {
@@ -203,9 +203,9 @@
     "question": "Which obligation normally belongs among current liabilities in a contractor's financial statement?",
     "options": [
       "Debt due within one year",
-      "Mortgage balance due in ten years",
-      "Owners' original capital investment",
-      "Equipment retained for ongoing use"
+      "Ten-year mortgage",
+      "Owners' capital",
+      "Operating equipment"
     ],
     "explanation": "Current liabilities are obligations due within a year of the balance-sheet date. Longer-term debt is classified separately from its current portion.",
     "source": {
@@ -221,9 +221,9 @@
     "question": "What does notes payable record for a contractor's outstanding written promissory note?",
     "options": [
       "Unpaid principal balance",
-      "Original proceeds before repayments",
-      "Interest charged since borrowing",
-      "Market value of pledged equipment"
+      "Original loan amount",
+      "Accumulated interest",
+      "Equipment collateral value"
     ],
     "explanation": "The CSLB book defines notes payable as the principal balance owed on a written promissory note. Accumulated interest and collateral value are separate amounts.",
     "source": {
@@ -239,8 +239,8 @@
     "question": "An owner owes for completed work, excluding retention. Where does the contractor record that claim?",
     "options": [
       "Accounts receivable",
-      "Accrued payroll payable",
-      "Customer advance deposits",
+      "Payroll owed",
+      "Customer advances",
       "Long-term equipment debt"
     ],
     "explanation": "Amounts due from customers for construction work, apart from retention, are accounts receivable. Payroll payable is a liability owed by the contractor.",
@@ -257,9 +257,9 @@
     "question": "A contractor pays next year's office insurance premium early. Which asset category initially applies?",
     "options": [
       "Prepaid expenses",
-      "Fixed operating equipment",
-      "Unbilled work receivable",
-      "Materials held for resale"
+      "Plant and equipment",
+      "Work receivables",
+      "Resale materials"
     ],
     "explanation": "Prepaid expenses are goods or services paid for before use. The advance insurance payment is not equipment or a customer receivable.",
     "source": {
@@ -275,9 +275,9 @@
     "question": "What accounting term describes earned progress money withheld pending satisfactory completion and acceptance?",
     "options": [
       "Retention receivable",
-      "Customer advance deposit",
-      "Accrued interest payable",
-      "Unissued share capital"
+      "Customer deposits",
+      "Interest payable",
+      "Unissued capital stock"
     ],
     "explanation": "Retention is earned money held back from progress payments until the stated completion conditions are met. It is different from an advance received before earning the payment.",
     "source": {
@@ -310,10 +310,10 @@
     "category": "cslbFinances",
     "question": "When does the completed-contract method report a contract's gross income and related costs?",
     "options": [
-      "In the year of completion",
-      "When each progress invoice is sent",
-      "When the contract is first awarded",
-      "At the start of each calendar year"
+      "In the completion year",
+      "At each progress billing",
+      "At the contract award",
+      "At each calendar year start"
     ],
     "explanation": "The CSLB reference book places the contract's income and associated costs in the year the contract is completed. Progress-based recognition belongs to a different method.",
     "source": {
@@ -329,9 +329,9 @@
     "question": "An investor funds a contractor in exchange for ownership and future profits. What financing is this?",
     "options": [
       "Equity financing",
-      "Secured bank borrowing",
-      "Supplier trade credit",
-      "Customer progress billing"
+      "Bank debt",
+      "Supplier credit",
+      "Progress billing"
     ],
     "explanation": "Equity funds come from investors who acquire an ownership interest and a share of future profits. Debt instead creates a repayment obligation.",
     "source": {
@@ -347,9 +347,9 @@
     "question": "Which financing arrangement normally requires repayment of principal and periodic interest without transferring ownership?",
     "options": [
       "Debt financing",
-      "Common-share investment",
-      "Retained operating profit",
-      "Partner capital contribution"
+      "Share investment",
+      "Retained profit",
+      "Partner capital"
     ],
     "explanation": "Debt financing creates an obligation to repay borrowed funds with interest. Equity contributions generally exchange funds for an ownership interest.",
     "source": {
@@ -418,10 +418,10 @@
     "category": "cslbFinances",
     "question": "For an ordinary California lump-sum construction contract, materials tax is generally based on what amount?",
     "options": [
-      "Contractor's purchase cost",
-      "Total installed contract price",
-      "Customer's appraised property value",
-      "Contractor's net project profit"
+      "Purchase cost of materials",
+      "Installed contract price",
+      "Appraised property value",
+      "Net project profit"
     ],
     "explanation": "CDTFA generally treats the contractor as the consumer of materials used in a lump-sum contract, with tax on the contractor's cost. The full installed project price is not that tax base.",
     "source": {
@@ -437,9 +437,9 @@
     "question": "How does California generally classify contractors who furnish and install fixtures for nongovernment customers?",
     "options": [
       "Retailers of the fixtures",
-      "Consumers of every installed item",
-      "Wholesalers of the completed building",
-      "Agents of the material supplier"
+      "Consumers of the fixtures",
+      "Wholesalers of the building",
+      "Agents of the supplier"
     ],
     "explanation": "CDTFA generally classifies contractors as retailers of fixtures they furnish and install. The consumer rule for construction materials does not automatically apply to fixtures.",
     "source": {
@@ -455,9 +455,9 @@
     "question": "A taxable tool bought out of state arrives without California sales tax. Which tax generally applies to its California use?",
     "options": [
       "California use tax",
-      "Local real-property transfer tax",
-      "Employer unemployment tax",
-      "Corporate franchise tax"
+      "Property transfer tax",
+      "Unemployment tax",
+      "Franchise income tax"
     ],
     "explanation": "Use tax generally applies to taxable purchases from out-of-state vendors for California use when California sales tax was not paid. It complements sales tax rather than replacing income or employment taxes.",
     "source": {
@@ -490,10 +490,10 @@
     "category": "cslbFinances",
     "question": "Where are California construction sales and use generally allocated for local and district tax purposes?",
     "options": [
-      "Job location",
-      "Contractor's registered office",
+      "Construction jobsite",
+      "Registered office",
       "Customer's mailing address",
-      "Supplier's distribution center"
+      "Supplier's warehouse"
     ],
     "explanation": "CDTFA treats the jobsite as the location where fixture sales and material use occur. It may differ from the contractor's registered business address.",
     "source": {

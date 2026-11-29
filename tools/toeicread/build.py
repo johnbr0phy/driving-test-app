@@ -11,8 +11,9 @@ ROOT = HERE.parents[1]
 
 
 def build(pilot=False):
-    files = [HERE / ('pilot-language.json' if pilot else 'language.json'),
-             HERE / ('pilot-reading.json' if pilot else 'reading.json')]
+    files = [HERE / name for name in (
+        ['pilot-language.json', 'pilot-reading.json'] if pilot else
+        ['language.json', 'reading-t1.json', 'reading-t2.json'])]
     stimuli, questions, evidence = [], [], {}
     for path in files:
         source = json.loads(path.read_text())

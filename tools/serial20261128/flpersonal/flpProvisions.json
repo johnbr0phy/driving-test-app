@@ -164,36 +164,36 @@
   {
     "questionId": "FLPER-PRV-010",
     "category": "flpProvisions",
-    "question": "After receiving a summons for an auto crash, when must the PAP insured send it to the insurer?",
+    "question": "Who selects the physician for a reasonably required physical examination under the unendorsed Personal Auto Policy?",
     "options": [
-      "Promptly upon receipt",
-      "After obtaining a police report",
-      "After the claimant proves liability",
-      "With the next premium payment"
+      "Insurer",
+      "Claimant",
+      "Treating physician",
+      "Claimant's attorney"
     ],
-    "explanation": "Part E requires prompt delivery of notices and legal papers connected with the accident or loss. Waiting for the hearing can prevent timely handling of the defense.",
+    "explanation": "Part E permits examinations by physicians selected by the insurer, as often as reasonably required. The insurer also pays for those examinations.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
-      "locator": "Page 12, Part E B.2",
-      "fact": "Promptly send insurer legal papers and notices.",
+      "locator": "Page 12, Part E B.3.a",
+      "fact": "Insurer selects physicians for reasonably required physical examinations.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "FLPER-PRV-011",
     "category": "flpProvisions",
-    "question": "Under the PAP, whose inspection opportunity must an insured preserve before repairing a damaged vehicle?",
+    "question": "Which authorization must a person seeking PAP coverage provide during the insurer's investigation?",
     "options": [
-      "Insurer and its appraiser",
-      "Insured's chosen repair shop only",
-      "Vehicle manufacturer only",
-      "Lender and its title agent"
+      "Access to pertinent medical records",
+      "Transfer of the insured vehicle title",
+      "Release of the responsible driver",
+      "Assignment of the liability limit"
     ],
-    "explanation": "Part E requires the claimant to permit inspection and appraisal before repair or disposal. This preserves evidence needed to determine the covered loss.",
+    "explanation": "Part E requires authorization for the insurer to obtain medical reports and other pertinent records. It does not require the other transfers or releases listed.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
-      "locator": "Page 12, Part E D.3",
-      "fact": "Insurer allowed inspection and appraisal before repair or disposal.",
+      "locator": "Page 12, Part E B.4",
+      "fact": "Claimant must authorize medical reports and other pertinent records.",
       "fetched": "2026-11-29"
     }
   },
@@ -326,18 +326,18 @@
   {
     "questionId": "FLPER-PRV-019",
     "category": "flpProvisions",
-    "question": "Which cost is a supplementary payment under the Personal Auto Policy for a suit the insurer defends?",
+    "question": "Under the base PAP, when does the insurer's supplementary judgment-interest obligation end?",
     "options": [
-      "Premium for an appeal bond",
-      "Fine imposed for reckless driving",
-      "Cost of repairing the insured car",
-      "Deductible on the claimant's policy"
+      "On offering its covered share of the judgment",
+      "When the claimant files an appeal",
+      "When the entire judgment is collected",
+      "On the original policy expiration date"
     ],
-    "explanation": "The supplementary-payments provision includes premiums on appeal bonds in defended suits. It is not a promise to pay traffic fines or vehicle repair costs.",
+    "explanation": "The duty ends when the insurer offers to pay the portion of the judgment within its liability limit. It does not continue automatically until the entire judgment is collected.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
-      "locator": "Pages 2-3, Supplementary Payments 2",
-      "fact": "Appeal bond premiums paid in defended suits.",
+      "locator": "Page 3, Supplementary Payments 3",
+      "fact": "Postjudgment interest duty ends on offer to pay judgment part not exceeding liability limit.",
       "fetched": "2026-11-29"
     }
   },
@@ -416,17 +416,17 @@
   {
     "questionId": "FLPER-PRV-024",
     "category": "flpProvisions",
-    "question": "After agreeing to appraisal under the unendorsed PAP, what may the insurer still contest?",
+    "question": "After agreeing to appraisal under the unendorsed PAP, which dispute can the insurer still raise?",
     "options": [
-      "Whether the policy covers the loss",
-      "Whether its chosen appraiser may participate",
-      "Whether appraisal requires separate appraisers",
-      "Whether an umpire can join an appraisal award"
+      "Whether an exclusion bars the claim",
+      "Whether its appraiser's bill is its expense",
+      "Whether umpire expenses are shared equally",
+      "Whether a two-person appraisal award binds"
     ],
-    "explanation": "Part D preserves the insurer's rights under the policy despite agreement to appraisal. Determining the amount of damage does not waive a coverage defense.",
+    "explanation": "Agreement to appraisal does not waive the insurer's policy rights, including applicable exclusions. The appraisal clause separately sets expense sharing and the effect of an award agreed by any two appraisers or umpire.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
-      "locator": "Page 12, Part D Appraisal B",
+      "locator": "Pages 11-12, Part D Appraisal A-B",
       "fact": "Insurer does not waive policy rights by agreeing to appraisal.",
       "fetched": "2026-11-29"
     }
@@ -578,18 +578,18 @@
   {
     "questionId": "FLPER-PRV-033",
     "category": "flpProvisions",
-    "question": "A PAP insured moves the car to a different garaging territory. What policy response is permitted?",
+    "question": "What instrument may change or waive the unendorsed PAP's terms under its Changes provision?",
     "options": [
-      "Recalculation of the premium",
-      "Automatic reduction of liability limits",
-      "Suspension of collision until renewal",
-      "Replacement of the policy period"
+      "Insurer-issued endorsement",
+      "Agent's verbal assurance",
+      "Insured's application alone",
+      "Adjuster's loss estimate"
     ],
-    "explanation": "The PAP permits a premium adjustment when rating information such as principal garaging location changes. Its Changes clause does not automatically reduce limits or reset the policy term.",
+    "explanation": "Part F states that policy terms may be changed or waived by an endorsement issued by the insurer. An oral assurance or loss estimate does not serve that contractual function.",
     "source": {
       "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/property-casualty-companies/personal-commercial-auto-forms/pp-00-01-09-18.pdf",
-      "locator": "Page 12, Part F Changes B.3",
-      "fact": "Principal garaging change may change premium.",
+      "locator": "Page 12, Part F Changes A",
+      "fact": "Terms may not be changed or waived except by endorsement issued by insurer.",
       "fetched": "2026-11-29"
     }
   },
@@ -740,14 +740,14 @@
   {
     "questionId": "FLPER-PRV-042",
     "category": "flpProvisions",
-    "question": "Which applicant detail may a homeowners underwriter consider alongside the condition and location of the dwelling?",
+    "question": "An applicant moves to another homeowners insurer. How may that insurer treat the applicant's earlier paid claims?",
     "options": [
-      "Losses reported on earlier policies",
-      "Beneficiary choices on a life policy",
-      "Named executor in a personal will",
-      "Settlement instructions on a bank account"
+      "Consider them in underwriting",
+      "Disregard them once the prior policy expires",
+      "Consider only claims still unpaid",
+      "Use them only after its first renewal"
     ],
-    "explanation": "DFS identifies the applicant's credit and loss history among homeowners underwriting considerations. The other listed personal arrangements do not supply that property-risk history.",
+    "explanation": "DFS lists the applicant's loss history as an underwriting factor. Changing carriers or resolving earlier claims does not remove that history from consideration.",
     "source": {
       "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
       "locator": "Underwriting",

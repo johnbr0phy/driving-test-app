@@ -86,3 +86,7 @@ The NAIC regulator textbook supplies stable insurance concepts only, not contemp
 Ordinary copyright notices on public explanatory sources do not license copying their wording; questions and explanations here are independently written. Starwind material with an express sharing restriction was excluded. Access-controlled Citizens forms were not used. No third-party contact, paid source account or Claude account was used.
 
 A DFS auto overview simplifies the emergency-medical-condition requirement. PIP items instead follow the current text of section 627.736. Older cancellation summaries were not used where current statutes provide the governing rule. No unavailable document was treated as factual confirmation.
+
+## Subsequent source audit, 2026-11-29
+
+All 17 changed rows were independently checked against primary text. Corrected locators include section 626.572(5), section 20.121(1), the unnumbered binder provision in 627.420, and Personal Auto Policy Part D Appraisal A-B on pages 11-12. The fact map records each current locator. This source audit does not clear the outstanding question-quality review.

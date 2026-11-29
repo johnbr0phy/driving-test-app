@@ -8313,6 +8313,22 @@
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
 
+  /* New York City TLC Driver */
+  [data-theme="nyctlc"] {
+    --brand: 27 5% 30%;
+    --brand-foreground: 0 0% 100%;
+    --brand-hover: 27 5% 25%;
+    --brand-dark: 27 7% 25%;
+    --brand-darker: 27 9% 20%;
+    --brand-muted: 27 5% 65%;
+    --brand-light: 27 5% 95%;
+    --brand-light-hover: 27 5% 91%;
+    --brand-border: 27 5% 78%;
+    --brand-border-light: 27 5% 88%;
+    --brand-gradient-from: 27 5% 95%;
+    --brand-gradient-to: 27 5% 98%;
+  }
+
   .dark {
     color-scheme: dark;
     --background: 224 71% 4%;
@@ -15719,21 +15735,6 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-darker: 248 85% 78%;
   }
 
-/* New York City TLC Driver */
-[data-theme="nyctlc"] {
-  --brand: 27 5% 30%;
-  --brand-foreground: 0 0% 100%;
-  --brand-hover: 27 5% 25%;
-  --brand-dark: 27 7% 25%;
-  --brand-darker: 27 9% 20%;
-  --brand-muted: 27 5% 65%;
-  --brand-light: 27 5% 95%;
-  --brand-light-hover: 27 5% 91%;
-  --brand-border: 27 5% 78%;
-  --brand-border-light: 27 5% 88%;
-  --brand-gradient-from: 27 5% 95%;
-  --brand-gradient-to: 27 5% 98%;
-}
 
   .dark [data-theme="nyctlc"] {
     --brand: 27 5% 45.7%;

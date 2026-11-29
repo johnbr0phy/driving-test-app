@@ -116,3 +116,5 @@ No variable fares, fines, application prices, construction closures or journey-t
   Items: NYCTLC-GEO-039. Exact locators in `fact-map.json`.
 - https://www.nyc.gov/html/dot/html/pr2022/restoration-national-medallions.shtml
   Items: NYCTLC-GEO-040. Exact locators in `fact-map.json`.
+
+- https://www.nyc.gov/assets/tlc/downloads/pdf/cyclist_awareness_decal_rule.pdf, fetched 2026-11-28. Current primary material; item and clause mapping in `fact-map.json`.

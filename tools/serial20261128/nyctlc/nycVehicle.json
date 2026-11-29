@@ -34,17 +34,17 @@
   {
     "questionId": "NYCTLC-VEH-003",
     "category": "nycVehicle",
-    "question": "What may replace a five-borough indexed street map in a taxicab or street hail livery?",
+    "question": "Who must have pressed the seals on a taxi's taximeter and cable housing?",
     "options": [
-      "GPS device",
-      "Trip list",
-      "Borough map",
-      "Base radio"
+      "Commission or its authorized designee",
+      "DMV or its authorized designee",
+      "NYPD or its authorized designee",
+      "DOT or its authorized designee"
     ],
-    "explanation": "TLC Chapter 80 requires either an indexed street map covering New York City's five boroughs or a geographic position system device. A home-borough map does not provide the stated coverage.",
+    "explanation": "Chapter 80 requires taximeter and cable-housing seals pressed by the Commission or its authorized designee. Seals must also be intact and show no signs of tampering.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-23(a)(4)"
+      "locator": "80-26(a)(5)"
     }
   },
   {
@@ -66,17 +66,17 @@
   {
     "questionId": "NYCTLC-VEH-005",
     "category": "nycVehicle",
-    "question": "Before carrying passengers, what supply must be installed for a taximeter's printing function?",
+    "question": "After ending a trip for a defective meter, which doors does TLC specifically require locking?",
     "options": [
-      "Receipt paper",
-      "Blank trip-record forms",
-      "Preprinted fare vouchers",
-      "Spare rate-card labels"
+      "Rear doors",
+      "Front doors",
+      "Driver door only",
+      "Front passenger door only"
     ],
-    "explanation": "TLC Chapter 80 prohibits picking up or transporting a passenger unless the taximeter has paper for printing receipts. Separate paper forms are not the specified supply.",
+    "explanation": "Chapter 80's procedure for ending a trip because of a defective taximeter specifically requires locking the rear doors. Logging off, reporting the defect and returning the vehicle for attention are additional duties.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-26(a)(6)"
+      "locator": "80-26(a)(3)(ii)"
     }
   },
   {
@@ -114,14 +114,14 @@
   {
     "questionId": "NYCTLC-VEH-008",
     "category": "nycVehicle",
-    "question": "How must a black-car driver display their TLC license under the protective-holder exception?",
+    "question": "Which vehicles are exempt from mounting the TLC license holder behind the driver's seat?",
     "options": [
-      "Visible from the passenger seat",
-      "Beside the rear plate",
-      "Inside the center console",
-      "Facing out through the windshield"
+      "Black cars and luxury limousines",
+      "Liveries and luxury limousines",
+      "Black cars and street hail liveries",
+      "Liveries and street hail liveries"
     ],
-    "explanation": "Black cars need not mount the protective holder on the back of the driver's seat, but the TLC license must be clearly visible from the passenger seat and available for passenger inspection. Storing it out of sight does not satisfy the exception.",
+    "explanation": "Chapter 80 exempts black cars and luxury limousines from the holder's prescribed seat-back mounting location. Their drivers must still display the license clearly to passengers.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-24(a)(2)(i)"
@@ -130,30 +130,30 @@
   {
     "questionId": "NYCTLC-VEH-009",
     "category": "nycVehicle",
-    "question": "For how much of a work shift must required exterior vehicle markings remain unobstructed?",
+    "question": "During an interjurisdictional reciprocal trip, temporary NYC stops must occur within what period after initial pickup?",
     "options": [
-      "At all times on duty",
-      "While carrying paying riders",
-      "While waiting at taxi stands",
-      "During street-hail pickups only"
+      "24 hours",
+      "12 hours",
+      "48 hours",
+      "72 hours"
     ],
-    "explanation": "TLC Chapter 80 requires the driver to keep required exterior markings clean and unobstructed throughout the work shift. Their visibility is not limited to passenger trips.",
+    "explanation": "Chapter 80 allows temporary discharge and pickup of the same passengers in NYC during the authorized interjurisdictional trip, provided all stops occur within twenty-four hours of the initial pickup.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-22(d)"
+      "locator": "80-21(b)(3)"
     }
   },
   {
     "questionId": "NYCTLC-VEH-010",
     "category": "nycVehicle",
-    "question": "What authorizes equipment not listed in TLC rules for installation in a taxicab?",
+    "question": "Who must give written permission to install otherwise unlisted equipment in a yellow taxicab?",
     "options": [
-      "Written Commission approval",
-      "Inspector approval by telephone",
-      "Seller certification",
-      "Insurer's letter"
+      "Taxi and Limousine Commission",
+      "Department of Motor Vehicles",
+      "Department of Transportation",
+      "Department of Environmental Protection"
     ],
-    "explanation": "TLC Chapter 80 requires written Commission authorization for unlisted equipment or mechanical or electronic devices in a taxicab or street hail livery. A seller's certification does not supply that authorization.",
+    "explanation": "Chapter 80 requires written Commission authorization for equipment not specifically listed in the rules. Approval from another agency is not the exception provided in this equipment provision.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-22(e)"
@@ -162,14 +162,14 @@
   {
     "questionId": "NYCTLC-VEH-011",
     "category": "nycVehicle",
-    "question": "Besides its Technology System and accessible-dispatch device, how many e-hail devices may a taxi driver use?",
+    "question": "Under Chapter 80, how many separate e-hail application devices may a taxicab driver use?",
     "options": [
-      "One additional device",
-      "Two additional devices",
-      "Three additional devices",
+      "One device",
+      "Two devices",
+      "Three devices",
       "One device per licensed app"
     ],
-    "explanation": "TLC Chapter 80 permits no more than one electronic device with an e-hail application, separate from the Technology System or accessible-dispatch device. Installing several apps does not increase the device allowance.",
+    "explanation": "Chapter 80 permits no more than one electronic device with an e-hail application, separate from the Technology System. Multiple installed applications do not increase this separate-device allowance.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-22(f)"
@@ -210,17 +210,17 @@
   {
     "questionId": "NYCTLC-VEH-014",
     "category": "nycVehicle",
-    "question": "What inspection responsibility does a driver retain after a vehicle has passed its official inspection?",
+    "question": "Which documents may a for-hire driver carry as legible copies under Chapter 80?",
     "options": [
-      "Continuing personal equipment checks",
-      "Checks at each shift change",
-      "Checks before the first daily trip",
-      "Checks after scheduled maintenance"
+      "Vehicle registration and insurance card",
+      "Vehicle registration and TLC driver license",
+      "Insurance card and TLC driver license",
+      "TLC driver license and chauffeur's license"
     ],
-    "explanation": "TLC Chapter 80 requires continuing personal inspection and a reasonable determination that equipment is in good working order. A previous official inspection does not replace this ongoing driver duty.",
+    "explanation": "Chapter 80 expressly permits legible copies of the vehicle registration and insurance card. The separate requirement to display the TLC driver license does not offer the same copy alternative.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-22(b)"
+      "locator": "80-24(a)(1)(i)-(ii)"
     }
   },
   {
@@ -242,17 +242,17 @@
   {
     "questionId": "NYCTLC-VEH-016",
     "category": "nycVehicle",
-    "question": "Which entry is added after completing a trip between NYC and an issuing jurisdiction?",
+    "question": "What end-of-trip detail must be added to the Chapter 80 issuing-jurisdiction trip record?",
     "options": [
       "Actual finishing time",
-      "Scheduled pickup location",
-      "Passenger's name or identifier",
-      "Location of intermediate stops"
+      "Total amount collected",
+      "Actual distance traveled",
+      "Passenger payment method"
     ],
-    "explanation": "TLC Chapter 80 specifically requires adding the completion time at the end. Pickup details, passenger identification and intermediate-stop locations belong in the trip record prepared beforehand.",
+    "explanation": "Chapter 80 specifically requires adding the time of completion to the issuing-jurisdiction trip record. This provision does not name fare collected, total distance or payment method as that required final entry.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-21(e)(3)(i)-(vi)"
+      "locator": "80-21(e)(3)(vi)"
     }
   },
   {
@@ -306,49 +306,49 @@
   {
     "questionId": "NYCTLC-VEH-020",
     "category": "nycVehicle",
-    "question": "Who must authorize rewriting a written TLC trip record, either wholly or in part?",
+    "question": "After accepting an E-Hail request, which Technology System status must a taxi driver use?",
     "options": [
-      "Commission",
-      "Base manager",
-      "Vehicle owner",
-      "Passenger"
+      "Logged on, unavailable for street hail",
+      "Logged off, available for street hail",
+      "Logged on, available for street hail",
+      "Logged off, unavailable for street hail"
     ],
-    "explanation": "TLC Chapter 80 prohibits rewriting a written trip record, wholly or partly, without Commission authorization. The ordinary correction procedure preserves the original entry rather than replacing the record.",
+    "explanation": "After accepting an E-Hail request, the driver must remain logged on but unavailable for street hail in the Technology System. Logging off is a different procedure.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-25(e)(2)"
+      "locator": "80-25(c)"
     }
   },
   {
     "questionId": "NYCTLC-VEH-021",
     "category": "nycVehicle",
-    "question": "A taxi's Technology System fails between trips. When must its operation be restored?",
+    "question": "Which controls must automatically govern a taxi's roof light under Chapter 80?",
     "options": [
-      "Before accepting another trip",
-      "Before the current shift ends",
-      "Before the next scheduled inspection",
-      "Before the next driver takes over"
+      "Taximeter button or ignition switch",
+      "Dispatch screen or driver's seat sensor",
+      "Rear-door switch or payment terminal",
+      "Gear selector or dashboard override"
     ],
-    "explanation": "TLC Chapter 80 requires fixing a failed or malfunctioning Technology System before accepting any new passenger trips. The rule does not allow finishing a shift with new trips first.",
+    "explanation": "Chapter 80 requires the roof light to be controlled automatically only by movement of the taximeter button or ignition switch. It does not authorize the other proposed control arrangements.",
     "source": {
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-25(e)"
+      "locator": "80-26(f)(2)"
     }
   },
   {
     "questionId": "NYCTLC-VEH-022",
     "category": "nycVehicle",
-    "question": "What Technology System entry must a taxi driver make when going off duty?",
+    "question": "Where must a taxicab's required cyclist-awareness decals be placed under the adopted marking rule?",
     "options": [
-      "Appropriate off-duty code",
-      "Payment code",
-      "Next driver number",
-      "Maintenance entry"
+      "Inside both rear passenger doors",
+      "On both rear passenger headrests",
+      "On the partition facing the rear seat",
+      "On the rear windshield's interior"
     ],
-    "explanation": "TLC Chapter 80 requires the appropriate off-duty code as part of logging off. Payment or maintenance entries do not perform that function.",
+    "explanation": "TLC's adopted cyclist-awareness rule requires the Commission-provided decals inside both rear passenger doors. A warning elsewhere in the passenger compartment does not satisfy the specified placement.",
     "source": {
-      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
-      "locator": "80-25(b)(1)"
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/cyclist_awareness_decal_rule.pdf",
+      "locator": "58-32(f)(3), adopted September 17, 2025"
     }
   },
   {

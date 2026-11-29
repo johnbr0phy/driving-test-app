@@ -88,6 +88,12 @@ async function capturePassage(page, index, meta) {
  assert.equal(st.stages[st.stage].questionIds[localNumber - 1], form[index].id);
  await page.getByRole('button', { name: 'Hide passage', exact: true }).waitFor();
  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+ if (n === 31) {
+  assert.equal(await page.locator('.v2-rich u').count(), 0, 'Completion blanks must not become underline markup');
+  const text = (await page.locator('.v2-rich').allTextContents()).join(' ');
+  assert.equal((text.match(/_{3,}/g) || []).length, 4, 'All four authored completion blanks must stay visible');
+  report[report.length - 1].completionBlanks = 4;
+ }
  await page.evaluate(() => document.activeElement?.blur());
  await screenshot(page, { style: screenshotStyle, path: path.join(out, `toeicread-q${n}-${meta.device}-${meta.theme}.png`) });
  if (n === 47) {
@@ -240,13 +246,19 @@ async function fullTest(page, meta) {
  const baseline = [];
  for (const theme of ['light', 'dark']) {
   await start();
-  const ctx = await browser.newContext({ colorScheme: theme });
+  await (await fetch(base + '/ielts-reading/dashboard')).text();
+  await sleep(3000);
+  const ctx = await browser.newContext({ viewport: { width: 1215, height: 790 }, colorScheme: theme });
+  await ctx.addCookies([{ name: 'tt-cc', value: 'US', url: base }, { name: 'tt-consent', value: 'denied', url: base }]);
   ctx.setDefaultTimeout(60000);
   ctx.setDefaultNavigationTimeout(180000);
   await ctx.addInitScript(t => localStorage.setItem('tigertest-theme', t), theme);
   const page = await ctx.newPage();
   page.on('pageerror', e => baseline.push({ theme, route: page.url(), error: e.stack || String(e) }));
-  for (const route of ['/ielts-reading-practice-test', '/ielts-reading/dashboard']) { await navigate(page, route, { baseline: true, theme }); await sleep(3000); }
+  for (const route of ['/ielts-reading-practice-test', '/ielts-reading/dashboard']) {
+   await navigate(page, route, { baseline: true, theme }); await sleep(3000);
+   await screenshot(page, { style: screenshotStyle, path: path.join(out, `baseline-ielts-${route.includes('dashboard') ? 'dashboard' : 'landing'}-${theme}.png`) });
+  }
   await ctx.close();
  }
  fs.writeFileSync(path.join(out, 'baseline-root-diagnostics.json'), JSON.stringify(baseline, null, 2));

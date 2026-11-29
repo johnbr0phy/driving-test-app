@@ -370,12 +370,12 @@
     "category": "hutTraffic",
     "question": "Lakott területen kívül nagyméretű tehergépkocsiját előznék. Milyen módon köteles segíteni a másik jármű elhaladását?",
     "optionA": "Balra húzódással és gázelvétellel",
-    "optionB": "Sebességnöveléssel és jobbra jelzéssel",
+    "optionB": "Jobbra húzódva, lassítási kötelezettség nélkül",
     "optionC": "Jobbra húzódva, ha kell, lassítva",
     "optionD": "Változatlan nyomvonalon, egyenletes tempóval",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A nagyméretű jármű vezetője lakott területen kívül az úttest szélére húzódással, szükség szerint lassítással segíti az előzést. Sebességnöveléssel akadályozni tilos."
+    "explanation": "A nagyméretű jármű vezetője lakott területen kívül az úttest szélére húzódással és szükség szerint lassítással is köteles segíteni az előzést. A kötelesség tehát nem korlátozódik a jobbra húzódásra."
   },
   {
     "type": "HUTRUCK",
@@ -592,14 +592,14 @@
     "state": "ALL",
     "questionId": "HUTR-TRA-043",
     "category": "hutTraffic",
-    "question": "Kék villogót és szirénát használó mentő érkezik hátulról. Hogyan kell biztosítania az akadálytalan továbbhaladását?",
-    "optionA": "Sebességnöveléssel a következő lehajtóig",
-    "optionB": "Fékezéssel a forgalmi sáv közepén",
-    "optionC": "Félrehúzódással, szükség szerint megállva",
-    "optionD": "Vészvillogóval jelezve, azonos nyomvonalon",
+    "question": "Kék villogót és szirénát használó mentőnek húzódik félre. Mikor követeli meg a KRESZ a megállást is?",
+    "optionA": "Minden esetben, a félrehúzódás után",
+    "optionB": "Csak útkereszteződésben történő találkozáskor",
+    "optionC": "Ha az akadálytalan továbbhaladásához szükséges",
+    "optionD": "Csak a mentő vezetőjének külön felszólítására",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A fény- és hangjelzést együttesen használó mentőnek minden helyzetben elsőbbséget kell adni. Az akadálytalan továbbhaladást félrehúzódással, szükség esetén megállással kell lehetővé tenni."
+    "explanation": "A KRESZ félrehúzódást és a szükséghez képest megállást ír elő a fény- és hangjelzést együttesen használó mentő számára. A megállás nem minden félrehúzódás után kötelező, és szükségessége nem csak útkereszteződésben vagy külön felszólításkor merülhet fel."
   },
   {
     "type": "HUTRUCK",

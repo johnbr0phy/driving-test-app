@@ -17,9 +17,9 @@
     "question": "After an activated pull station is restored, where must the alarm system also be reset?",
     "options": [
       "Main fire alarm control panel",
-      "Nearest sprinkler control valve",
-      "Central station telephone console",
-      "Floor smoke detector housing"
+      "Pull-station key switch",
+      "Detector reset switch",
+      "Remote alarm annunciator"
     ],
     "explanation": "The FDNY booklet says restoring the pull station alone does not reset the system: the alarm must also be reset at the main fire alarm control panel. Resetting is subject to FDNY direction and the appropriate certificate holder.",
     "source": "FDNY F-03/F-04 study booklet, physical page 38, printed page 30, 4.1 Manual or pull station devices",
@@ -34,7 +34,7 @@
       "Water only at the inlet connection",
       "Empty piping above the lowest floor"
     ],
-    "explanation": "The FDNY booklet describes wet standpipe systems as charged, meaning continuously filled with water. Dry standpipe pipes are empty when not needed.",
+    "explanation": "The FDNY booklet describes wet standpipe systems as charged, meaning they remain filled with water. Dry systems are not normally filled with water.",
     "source": "FDNY F-03/F-04 study booklet, physical page 40, printed page 32, 4.4 Standpipe system",
     "objective": "Distinguish the standby condition of wet and dry standpipes."
   },
@@ -53,15 +53,15 @@
   },
   {
     "questionId": "F03-PRO-005",
-    "question": "Where may the monthly extinguisher quick-check record be kept instead of on the tag?",
+    "question": "What must an ordinary portable extinguisher's monthly inspection record identify under the FDNY booklet?",
     "options": [
-      "Approved permanent electronic record",
-      "Event coordinator's temporary worksheet",
-      "Building evacuation floor diagram",
-      "Extinguisher purchase receipt file"
+      "Inspection date and inspector's name or initials",
+      "Inspection date and extinguisher's serial number",
+      "Inspection date and cylinder pressure reading",
+      "Inspection date and next hydrostatic test deadline"
     ],
-    "explanation": "The FDNY booklet permits an approved electronic method that provides a permanent record as an alternative to the back of the extinguisher tag. The entry must include the inspection date and inspector's name or initials.",
+    "explanation": "The FDNY booklet requires the monthly quick-check record to show the inspection date and the inspector's name or initials. A serial number or pressure reading does not supply the required inspector identity.",
     "source": "FDNY F-03/F-04 study booklet, physical page 54, printed page 46, 6.2 Portable Fire Extinguisher Inspections: Monthly",
-    "objective": "Identify the permitted electronic alternative for monthly extinguisher records."
+    "objective": "Identify the date and inspector identity required in a monthly extinguisher inspection record."
   }
 ]

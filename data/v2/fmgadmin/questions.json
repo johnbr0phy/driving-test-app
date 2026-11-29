@@ -1396,20 +1396,20 @@
   },
   {
     "domain": "fmgDevices",
-    "skill": "nestedDeviceGroups",
+    "skill": "deviceGroupNameCharacters",
     "format": "single",
-    "stem": "Which membership behavior does FortiManager support for custom device groups?",
-    "explanation": "FortiManager allows administrators to place one custom device group under another. This is explicit group nesting, rather than automatic grouping based on names or device platforms.",
+    "stem": "Which custom device-group name meets FortiManager's character restrictions?",
+    "explanation": "Custom device-group names allow letters, numbers, hyphens and underscores. Spaces, periods and slashes are outside the documented character set.",
     "id": "FMGA-T2-024",
     "section": "fmg",
     "test": 2,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Combining sibling groups by matching names",
-      "Inheriting members from a sibling group",
-      "Nesting groups automatically by device platform",
-      "Nesting one custom group inside another"
+      "Branch.West",
+      "Branch/West",
+      "Branch West",
+      "Branch_West"
     ],
     "correct": [
       3
@@ -3297,7 +3297,7 @@
     "domain": "fmgTrouble",
     "skill": "interfaceActionPlatformMismatch",
     "format": "single",
-    "stem": "Which platform difference produces the documented interface-action preview error in FortiManager?",
+    "stem": "An interface action previews on one model but errors on another. Which compatibility check does the guide identify?",
     "explanation": "The documented Post Action Preview error occurs when the selected platform lacks the port type used by the interface action. A platform with the same port type previews successfully.",
     "id": "FMGA-D-071",
     "section": "fmg",

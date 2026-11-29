@@ -278,24 +278,24 @@
   {
     "sourceId": "FMGA-DEV-013",
     "domain": "fmgDevices",
-    "skill": "nestedDeviceGroups",
+    "skill": "deviceGroupNameCharacters",
     "format": "single",
-    "stem": "Which membership behavior does FortiManager support for custom device groups?",
+    "stem": "Which custom device-group name meets FortiManager's character restrictions?",
     "options": [
-      "Nesting one custom group inside another",
-      "Combining sibling groups by matching names",
-      "Inheriting members from a sibling group",
-      "Nesting groups automatically by device platform"
+      "Branch.West",
+      "Branch/West",
+      "Branch West",
+      "Branch_West"
     ],
     "correct": [
-      0
+      3
     ],
-    "explanation": "FortiManager allows administrators to place one custom device group under another. This is explicit group nesting, rather than automatic grouping based on names or device platforms.",
+    "explanation": "Custom device-group names allow letters, numbers, hyphens and underscores. Spaces, periods and slashes are outside the documented character set.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/551924/adding-custom-device-groups",
       "title": "FortiManager 7.6.1 Administration Guide: Adding custom device groups",
-      "locator": "Final paragraph",
-      "fact": "FortiManager allows nested device groups, such as Device Group A under Device Group B."
+      "locator": "Creating a new device group, Name field note",
+      "fact": "Group names contain only numbers0-9, lettersa-z/A-Z, hyphens and underscores."
     }
   },
   {

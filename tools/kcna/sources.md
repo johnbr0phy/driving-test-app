@@ -126,3 +126,6 @@ The generated question-sources.json maps each original question to these source 
 - `g-loosely-coupled-architecture`: https://glossary.cncf.io/loosely-coupled-architecture/ (fetched 2026-11-29).
 - `oci_manifest`: https://raw.githubusercontent.com/opencontainers/image-spec/main/manifest.md (fetched 2026-11-29).
 - `oci_config`: https://github.com/opencontainers/image-spec/blob/main/config.md (fetched 2026-11-29).
+
+- `downward`: https://kubernetes.io/docs/concepts/workloads/pods/downward-api/ (checked 2026-11-29; Pod metadata fieldRef versus container resourceFieldRef).
+- `docs_pr`: https://kubernetes.io/docs/contribute/new-content/open-a-pr/ (checked 2026-11-29; documentation contribution review workflow).

@@ -325,6 +325,7 @@
     "service"
   ],
   "KCNA-ORC-010": [
+    "components",
     "service"
   ],
   "KCNA-ORC-011": [
@@ -408,7 +409,7 @@
     "volumes"
   ],
   "KCNA-ORC-037": [
-    "volumes"
+    "downward"
   ],
   "KCNA-ORC-038": [
     "secrets"
@@ -420,6 +421,7 @@
     "secrets"
   ],
   "KCNA-ORC-041": [
+    "rbac",
     "serviceaccount"
   ],
   "KCNA-ORC-042": [
@@ -472,7 +474,9 @@
     "g-continuous-integration"
   ],
   "KCNA-DEL-005": [
-    "g-continuous-integration"
+    "g-continuous-integration",
+    "g-continuous-deployment",
+    "gitops"
   ],
   "KCNA-DEL-006": [
     "g-continuous-deployment",
@@ -500,7 +504,7 @@
     "helmuse"
   ],
   "KCNA-DEL-014": [
-    "g-continuous-delivery"
+    "helmuse"
   ],
   "KCNA-DEL-015": [
     "helmuse"
@@ -574,13 +578,15 @@
     "g-devops"
   ],
   "KCNA-ARC-009": [
-    "alertmanager"
+    "alertmanager",
+    "promoverview"
   ],
   "KCNA-ARC-010": [
     "otelintro"
   ],
   "KCNA-ARC-011": [
-    "otelcollector"
+    "otelcollector",
+    "otelintro"
   ],
   "KCNA-ARC-012": [
     "g-infrastructure-as-code"
@@ -601,7 +607,10 @@
     "g-serverless"
   ],
   "KCNA-ARC-018": [
-    "g-service-mesh"
+    "g-service-mesh",
+    "ingress",
+    "networkpolicy",
+    "dns"
   ],
   "KCNA-ARC-019": [
     "g-microservices-architecture"
@@ -610,10 +619,11 @@
     "cncf"
   ],
   "KCNA-ARC-021": [
-    "contribute"
+    "docs_pr"
   ],
   "KCNA-ARC-022": [
-    "community"
+    "community",
+    "sigs"
   ],
   "KCNA-ARC-023": [
     "community"

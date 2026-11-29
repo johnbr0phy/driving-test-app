@@ -91,6 +91,7 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
   }
   await page.waitForURL('**/test/1/results',{timeout:180000});
   if(exam.passPct===null)await page.getByText('Raw practice score only. The exam owner does not publish a numeric passing threshold.',{exact:true}).waitFor({timeout:60000});
+  if(exam.passPct!==null)await page.getByText('0/50 correct',{exact:true}).first().waitFor({timeout:60000});
   const resultText=await page.locator('body').innerText();
   if(!/0\s*(?:out of|\/|of)\s*50/.test(resultText))throw Error('Expected raw zero of50 '+resultText);
   if(exam.passPct===null&&/\b(?:PASSED|FAILED|Ready for the exam)\b/.test(resultText))throw Error('Raw result contains pass or fail verdict');

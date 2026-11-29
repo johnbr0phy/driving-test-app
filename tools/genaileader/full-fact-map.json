@@ -336,9 +336,9 @@
     "itemSha256": "f19e9d79823f95d9135264ddcf0a3df72ca19b567ab613c726089514e0ca4fe1"
   },
   "GAL-APP-005": {
-    "source": "workspace",
-    "locator": "Turn meetings into action; AI notetaking",
-    "itemSha256": "3892f8dea8aa7aa5ef9c21b240eedc96c1475be95f3b95141fb4b4388ff841ba"
+    "source": "meet-notes",
+    "locator": "After the meeting: notes document stored in organizer Google Drive",
+    "itemSha256": "d4709b9105610839334e4d5135abe5a617f9fba4ead9fdf24f9b35c94a140b6d"
   },
   "GAL-APP-006": {
     "source": "study",
@@ -352,8 +352,8 @@
   },
   "GAL-APP-008": {
     "source": "workspace",
-    "locator": "Get everyday AI help",
-    "itemSha256": "046492a6b1b6ac02fee13e0a3a941bae10538ded98ae79b1a552e16288e7c34b"
+    "locator": "Gemini: secure everyday AI assistant at work",
+    "itemSha256": "6cf5ec239e5fd5ef048c55669eca7db8ea7e0f8623a6dca98fe6ed63845e72ea"
   },
   "GAL-APP-009": {
     "source": "study",
@@ -363,17 +363,17 @@
   "GAL-APP-010": {
     "source": "notebook-chat",
     "locator": "Select a citation to review the quote in context",
-    "itemSha256": "4b04961a58cb432d8522f7bb84520df5bca043febe98393698a0302229d7f103"
+    "itemSha256": "b4e351c0b46d9d613fca4ad02aa968b407c564c47a8cd6f93ec0d415785fff41"
   },
   "GAL-APP-011": {
     "source": "workspace",
     "locator": "Turn trusted business files into audio overviews",
-    "itemSha256": "42a10571e7c7fbd10a8f7941f44d08fcd847b26d7ef2fcc81eb5585222633386"
+    "itemSha256": "ee94b26898d949337a06e2a9a0b1e1e61dbb9ffeec9e8e87ed2208e4b4a60e6f"
   },
   "GAL-APP-012": {
     "source": "notebook-chat",
-    "locator": "Select or deselect sources for questions",
-    "itemSha256": "5521ba1dccbef60d55df47e535e556e0544d5d3000eac43daabfcd291190176c"
+    "locator": "Select which sources the model should use",
+    "itemSha256": "2d690a53a1b683f1840e04a420c06ca1f0892951d0e9bb60c5aca6ecd44fea2f"
   },
   "GAL-APP-013": {
     "source": "study",
@@ -382,8 +382,8 @@
   },
   "GAL-APP-014": {
     "source": "search-details",
-    "locator": "Blended Search: website and document data stores",
-    "itemSha256": "fa2cbb75b9d03c7045a696fc99a10322791d81490f22db5cf7dd2daff8ce1264"
+    "locator": "Blended Search",
+    "itemSha256": "398839976a61b7ce50a8d7a565446873c617aa6e65cbf313c1ce4f5d132a3dd7"
   },
   "GAL-APP-015": {
     "source": "search-details",
@@ -393,7 +393,7 @@
   "GAL-APP-016": {
     "source": "search-details",
     "locator": "Grounded AI answer generation",
-    "itemSha256": "6daf9336eb47998e8d1e628e015da268ed3013c5a8de0f5decae8401936c12a4"
+    "itemSha256": "652945ce58fc98e6223f7e43f8902355776b39f88fc3fe09f14a399373b5078e"
   },
   "GAL-APP-017": {
     "source": "assist-basics",
@@ -403,12 +403,12 @@
   "GAL-APP-018": {
     "source": "assist-features",
     "locator": "Generative AI session summarization: multiple human agents",
-    "itemSha256": "fb3c34b0d08544a1dec486b3d742e26d50b840d112fbbdf13d4c8814bedba9e3"
+    "itemSha256": "a00026cfcbf42d19c4051f220e7eac851ca2de1fb1d0ce4365c4302fe090f267"
   },
   "GAL-APP-019": {
     "source": "assist-features",
-    "locator": "Agent coaching; knowledge assist; sentiment analysis",
-    "itemSha256": "6cd710dbe5dd93eedd4a0764d0b9766db6001cfa4d2e79aadcd43aa02ceec411"
+    "locator": "Agent coaching",
+    "itemSha256": "9cff83a9b86e38a10222bf8613e68caff01ca53b8b1dbb832d8c2d38131fbd68"
   },
   "GAL-APP-020": {
     "source": "insights-overview",
@@ -442,13 +442,13 @@
   },
   "GAL-APP-026": {
     "source": "voice",
-    "locator": "Cloud Text-to-Speech basics: text or SSML to audio",
-    "itemSha256": "60541c5a453bb86060539540b71c69c5995571d22760a7557624749f97ecac58"
+    "locator": "Voices; Other audio output settings",
+    "itemSha256": "d86c82ae426d8d7c0b7f9f2b89b46bff4eaea5b537765566d0af72992f79201c"
   },
   "GAL-APP-027": {
     "source": "ssml",
-    "locator": "Introduction and break element",
-    "itemSha256": "00b9a49959b0f8918a575be0774e004280033894b3436b41972f9e296b3c6539"
+    "locator": "break element",
+    "itemSha256": "d5f92bcb96d8482bcb07fe870d81429f7151f188e2f9369d3e42a3959cfb97cd"
   },
   "GAL-APP-028": {
     "source": "docai",
@@ -503,8 +503,8 @@
   },
   "GAL-PLT-005": {
     "source": "study",
-    "locator": "p6 platform and MLOps tools",
-    "itemSha256": "11978a19eec810c4522a3b88fe25ed521801a804990cd48852a9810f952b26f6"
+    "locator": "p6 MLOps tools",
+    "itemSha256": "6edf6e96787f33fa3cfa4d1baa591d05b8fec50eb95db1e926b911962f2205ac"
   },
   "GAL-PLT-006": {
     "source": "study",
@@ -513,13 +513,13 @@
   },
   "GAL-PLT-007": {
     "source": "study",
-    "locator": "p6 custom training",
-    "itemSha256": "4ae350a3a0f6f16d21910f5f47d76afcaf7bba8a5f853ba8e96a8035a56361d2"
+    "locator": "p6 Model Builder: fully custom with ML framework",
+    "itemSha256": "14ee0c003254e5dd82db93f6ff3816409412a146175bbd57924127e5b37a5173"
   },
   "GAL-PLT-008": {
     "source": "gemma-card",
     "locator": "Usage and limitations",
-    "itemSha256": "ee59fb7bc9d4beca801536bd3ad74c6c47a950d4c71b3c6c00ac5720bc132ff5"
+    "itemSha256": "43d1e54a5ff1e04fbbd10001ae76ddd641c5b533ac5762d826f358fadd03a465"
   },
   "GAL-PLT-009": {
     "source": "open-models",
@@ -528,8 +528,8 @@
   },
   "GAL-PLT-010": {
     "source": "open-models",
-    "locator": "Self-deploy open models: licensing terms",
-    "itemSha256": "2f132459c3eadc0cfffc7be1a80d12509c06d1d49c98ffd87f45eecd9480ef25"
+    "locator": "Self-deploy open models: publish outputs subject to licensing terms",
+    "itemSha256": "5fe831617095b6d525423f58574d421ec59fa0e6a80d7251d2d11b79cba3dfb4"
   },
   "GAL-PLT-011": {
     "source": "study",
@@ -539,12 +539,12 @@
   "GAL-PLT-012": {
     "source": "study",
     "locator": "p5 Agent Studio",
-    "itemSha256": "3d4f6e6e00e13da49da90329a9b65f02a33b000bc79932cfa35c3a84055bbb74"
+    "itemSha256": "df8694107138228e94ad301d448cca758269f0677ee07d0ae5ad21c8159d5be8"
   },
   "GAL-PLT-013": {
     "source": "study",
-    "locator": "p6 reasoning loop",
-    "itemSha256": "79ebfc57af550a66aa630e5d9dc59c1a22b9467dcf5e9751cbc64c1d24bb80dd"
+    "locator": "p6 reasoning loop: observes, interprets, reasons, acts",
+    "itemSha256": "c5b1b31d91b9ddfa5574019dae96fe4c82479fbd7cd12f8c102b657eb68533b8"
   },
   "GAL-PLT-014": {
     "source": "study",
@@ -553,8 +553,8 @@
   },
   "GAL-PLT-015": {
     "source": "functions",
-    "locator": "Use cases: fetching data versus taking action",
-    "itemSha256": "fb1c9544da4e1f2f62055eb20745bdf773b446b626010c570972b8efac6baba1"
+    "locator": "Application executes function; tool result returned to model",
+    "itemSha256": "7e3ce9d2c700d02c34ab74b86e5fa3ecbedf057c553140d4acb88ba64361d697"
   },
   "GAL-PLT-016": {
     "source": "study",
@@ -563,23 +563,23 @@
   },
   "GAL-PLT-017": {
     "source": "study",
-    "locator": "p6 hybrid agents",
-    "itemSha256": "f31f0926e82a3d16fb9be3bab5b5f7f3c62978bc9d564a9b3d4c6df66d920ec5"
+    "locator": "p6 Types of agents",
+    "itemSha256": "784b5f0d3929e82ae6718769e80f68dee9251de5113cd13e5d8b367f0d0dcc30"
   },
   "GAL-PLT-018": {
     "source": "playbooks",
-    "locator": "Playbook data: Instructions and Examples",
-    "itemSha256": "a9340815a60f7ad634c79cda381c955e60001937b5ad3420677453fb671130e9"
+    "locator": "Playbook data: Goals, Instructions, Examples",
+    "itemSha256": "48c98cb3bf7e529bc68d67527c38ba4ed0f41c3b109bf58ed35c3f50db40ca40"
   },
   "GAL-PLT-019": {
     "source": "study",
-    "locator": "p5 tooling: data stores",
-    "itemSha256": "d63d00d4ce12e582d1dbd2fa614d7ac1bb49055b38ce1bc56e562d2290492163"
+    "locator": "p5 Tooling: Data stores provide access to information",
+    "itemSha256": "fc3b522888ca6018189af89635f86632d7946ccaf7275da927e2f16c9a49de8f"
   },
   "GAL-PLT-020": {
     "source": "functions",
-    "locator": "Submit prompt and function declarations; schema format",
-    "itemSha256": "af487779820ece93faafffa4861e93a0eb9415992b6f8a3625eb359eb9318483"
+    "locator": "Function declarations and function calls",
+    "itemSha256": "3d27c1a05e61b81146e7736ec52beb1f6d522fc5f94df53569208c11ae604eeb"
   },
   "GAL-PLT-021": {
     "source": "study",
@@ -598,13 +598,13 @@
   },
   "GAL-PLT-024": {
     "source": "cloudrun",
-    "locator": "Services, jobs, worker pools; Cloud Run services",
-    "itemSha256": "0b8d12031c821ee09290d1bb1640250ce494d2f0a195412e271e04bdf528d10e"
+    "locator": "Cloud Run services",
+    "itemSha256": "b1d77bece73c7630fd7d319f28e8792ec185fe59973da69b85c25717e3e8c202"
   },
   "GAL-PLT-025": {
     "source": "cloudrun",
-    "locator": "Asynchronous workloads: changes in Cloud Storage buckets",
-    "itemSha256": "caed617293ab06fb069d937bc4a5e2c9aeeca2fcdf595441f236335691d5fab8"
+    "locator": "Asynchronous workloads",
+    "itemSha256": "533908efcde3a02563791f29a61250647d97d31b967ed25c2b8111bcbfac97fd"
   },
   "GAL-PLT-026": {
     "source": "appscript",
@@ -628,8 +628,8 @@
   },
   "GAL-PLT-030": {
     "source": "study",
-    "locator": "p6 edge computing",
-    "itemSha256": "776d7206f02dafcb51de000c327908a5140996ca735f36a35fbcf37e23c05dbd"
+    "locator": "p6 AI on the edge",
+    "itemSha256": "f530517f476db8539939135350422b6c999d3a2c5c11f8bc0894ccd1ece2c4c6"
   },
   "GAL-PLT-031": {
     "source": "nano",
@@ -644,7 +644,7 @@
   "GAL-PLT-033": {
     "source": "hypercomputer",
     "locator": "Performance-optimized infrastructure: TPUs",
-    "itemSha256": "09aa833a260b55d499acc71d5d957190e0b6cce0c81a51addfc8144905cfbbf1"
+    "itemSha256": "d12feccc0f986648fbdbf721991e9c09afd4d7a17e5127418c11bdbbbff60455"
   },
   "GAL-PLT-034": {
     "source": "hypercomputer",
@@ -653,8 +653,8 @@
   },
   "GAL-PLT-035": {
     "source": "hypercomputer",
-    "locator": "System architecture: three integrated components",
-    "itemSha256": "1fc98d118f0fd3895bd2471cd004e3900d9d831e29adcc9ac5cd232fa88c5b2b"
+    "locator": "System architecture",
+    "itemSha256": "d2326e94cbeb9e9019530a73d0ab906c7af44540f135b0f4821e830cc15241b4"
   },
   "GAL-PLT-036": {
     "source": "cloud-benefits",
@@ -663,8 +663,8 @@
   },
   "GAL-PLT-037": {
     "source": "orgmodels",
-    "locator": "Policy evaluations; default if no policy set or inherited",
-    "itemSha256": "0254cf35e72904656dbded8273066df83d41fc0f9f4b018e7f537b3f6ae2283c"
+    "locator": "Policy evaluations; default when no policy set or inherited",
+    "itemSha256": "0487b4383933d3d7638fbb6bf0446f1b4169a53e252006846f718d287fa7a726"
   },
   "GAL-PLT-038": {
     "source": "study",
@@ -678,8 +678,8 @@
   },
   "GAL-PLT-040": {
     "source": "open-models",
-    "locator": "Model-as-a-service offerings avoid manual deployment",
-    "itemSha256": "425d1a90ab2a419f1631df7ac7983f8c65386a972cea2b6f2b3a9cf97c9e608a"
+    "locator": "Considerations: support provided directly by partner",
+    "itemSha256": "2ee5dde6f66166969e9541152aa7549b08bc5133a2fe40e1b6f61c502e0635bc"
   },
   "GAL-PRM-001": {
     "source": "glossary",
@@ -703,13 +703,13 @@
   },
   "GAL-PRM-005": {
     "source": "prompting",
-    "locator": "Response format",
-    "itemSha256": "e6da8f345467d64b39c818d71ff96f547bf73ecd68b8f97fe39e052777ddf1ca"
+    "locator": "Components of a prompt: response format",
+    "itemSha256": "d779359749a25b3a53d9c9a27e235834cf0d3622e6968cbaede3afebf95160b6"
   },
   "GAL-PRM-006": {
     "source": "study",
     "locator": "p8 role prompting",
-    "itemSha256": "8df6127369f3a296d997bbd3133b67ad8e8f9507ea7fedbd2846973b83080588"
+    "itemSha256": "28f253352da3109ff83809ca914ddeb020c44f362543ddf11569f21003fb38a1"
   },
   "GAL-PRM-007": {
     "source": "study",
@@ -723,23 +723,23 @@
   },
   "GAL-PRM-009": {
     "source": "prompting",
-    "locator": "Examples and edge cases",
-    "itemSha256": "727769718c2903e10aab31d44a26da66b346c1d52c3ea3b8ab5caa47a9b2595a"
+    "locator": "Few-shot examples: input and corresponding output",
+    "itemSha256": "e3d66189fc81052156d784bfe82ea0a064c90d38f381d51cc8413c44dd6a4dd1"
   },
   "GAL-PRM-010": {
     "source": "prompting",
-    "locator": "Conflicting or contradictory instructions and examples",
-    "itemSha256": "1300ad458a5006540f387d7b40ec0188bb79dd446dfd3d97ff90cb3c2d1470ba"
+    "locator": "Conflicting instructions and examples",
+    "itemSha256": "b8847f709a21ed80b0e593abf729dbee69f114465a774b6c34163d1c7b2f0764"
   },
   "GAL-PRM-011": {
     "source": "prompting",
     "locator": "Structure: ordering, labeling and delimiters",
-    "itemSha256": "9a90352fc6bb2455ca33412971488bd96137f5f31763963b229304da3c22e83c"
+    "itemSha256": "9aff8e82ecb466797c90a139c6305e0dbda12dc3a4ddd5e09be70e9d01c227dc"
   },
   "GAL-PRM-012": {
     "source": "prompting",
-    "locator": "Break down complex tasks",
-    "itemSha256": "7ee6363badc352b3aebb90fd25970b0d0dbfca030b9005298fe200b9d69687d2"
+    "locator": "Prompt and system design issues: too many tasks",
+    "itemSha256": "3e51c87b734675567202c8c6acf7b776d6e72cf5a38aba5978f52ff5d28137bd"
   },
   "GAL-PRM-013": {
     "source": "glossary",
@@ -754,7 +754,7 @@
   "GAL-PRM-015": {
     "source": "study",
     "locator": "p8 chain-of-thought",
-    "itemSha256": "1eca4bcd5f84935cec3d1c7a984657f7cf85b429cd5f4e374fa8762f591f134b"
+    "itemSha256": "bca6b9194cfedc1f66bcd87c9805e099de1f165a00a4c92de05b0632d1cfb3e6"
   },
   "GAL-PRM-016": {
     "source": "parameters",
@@ -769,17 +769,17 @@
   "GAL-PRM-018": {
     "source": "study",
     "locator": "p8 safety settings; p9 model limitations",
-    "itemSha256": "7913185a8340ebd4fd3378f343f13d7a88d10e1195bf70def75b07b9e89649a2"
+    "itemSha256": "1d3905d28df5799095c5b309e584581e7f8d8eafe82fe95d5ee8ffa48ec58d34"
   },
   "GAL-PRM-019": {
     "source": "prompting",
-    "locator": "Iterate and evaluate prompts",
-    "itemSha256": "c0e3fc8e0fd223c289ddeb310ce8f5bf65a654993cd9d6156f7c9418eabb8882"
+    "locator": "Components of a prompt: recap",
+    "itemSha256": "953635260dd9287b3fac7f98a931cebf4f71e337e600b02325c34842ed1b5739"
   },
   "GAL-PRM-020": {
     "source": "prompting",
     "locator": "Sample prompt template",
-    "itemSha256": "f3126c31d6ed8a161a00df15a33f308e578f0c3efd07cad5dc503d02bfac97f6"
+    "itemSha256": "01a58499148a0312f999645d48334562b8c02840ea8e1774179b3ee03e3d0683"
   },
   "GAL-QUA-001": {
     "source": "rag",

@@ -407,3 +407,5 @@ https://cloud.google.com/use-cases/ai-summarization
 
 Fetched 2026-11-29. Official conceptual definitions of extractive and abstractive summarization. Retrieval SHA-256 06eafa4c0d0dcd720b52e9136143cd9ddb7b931a4f7bf41454560f1d47f3e12c.
 
+
+- `meet-notes`: https://support.google.com/meet/answer/14754931?hl=en (retrieved 2026-11-29T20:23:35.210520+00:00; payload SHA256 23b1a0b1773a02fec5f9cea90682d428dd16a9879fa7cc6e0a40c6285ba21da3). Meet notes storage and sharing behavior.

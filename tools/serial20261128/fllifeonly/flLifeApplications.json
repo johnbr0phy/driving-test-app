@@ -70,12 +70,12 @@
   {
     "questionId": "FLLIFE-APP-005",
     "category": "flLifeApplications",
-    "question": "How does Florida's recovery rule treat a nonfraudulent application error material to risk acceptance?",
+    "question": "Under Florida law, how can a material application error affect recovery even without intentional fraud?",
     "options": [
-      "It can prevent policy recovery",
-      "It requires only a premium adjustment",
-      "It affects future renewals only",
-      "It leaves the insurer's duties unchanged"
+      "Bar payment of policy benefits",
+      "Limit payment to premiums received",
+      "Reduce benefits by unpaid premiums",
+      "Reduce benefits in proportion to risk"
     ],
     "explanation": "Under section 627.409, materiality to acceptance of the risk is an independent ground that may prevent recovery. Intentional fraud is not required for that ground.",
     "source": {
@@ -155,7 +155,7 @@
   {
     "questionId": "FLLIFE-APP-010",
     "category": "flLifeApplications",
-    "question": "How must an insurance company involve agents who sell covered products in its AML program?",
+    "question": "Which AML arrangement does FinCEN require when an insurer sells covered products through independent agents?",
     "options": [
       "Integrate and monitor their work",
       "Require each agent's own program",
@@ -164,7 +164,7 @@
     ],
     "explanation": "FinCEN requires insurers to integrate their agents and brokers into the insurer's program and monitor compliance. The insurer retains responsibility for the program's effectiveness.",
     "source": {
-      "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/anti-money-laundering-program-and-suspicious-activity",
+      "url": "https://www.fincen.gov/resources/advisories/fincen-guidance-fin-2008-g004replaces-103105-faqs",
       "locator": "Question 5: agents and brokers",
       "accessed": "2026-11-28"
     }
@@ -189,17 +189,17 @@
   {
     "questionId": "FLLIFE-APP-012",
     "category": "flLifeApplications",
-    "question": "How may an insurer rely on another financial institution's AML training of its agents?",
+    "question": "FinCEN allows reasonable reliance on another regulated entity's AML training for agents with which connection?",
     "options": [
-      "Evaluate the training's substance",
-      "Accept attendance certificates alone",
-      "Require repeat in-house instruction",
-      "Obtain FinCEN instructor approval"
+      "Retained by or affiliated with it",
+      "Licensed in the same states",
+      "Selling the same product lines",
+      "Referred to it by policyholders"
     ],
-    "explanation": "FinCEN generally calls for evaluating third-party training. For agents retained by or affiliated with another entity subject to an AML program rule, reasonable reliance on that entity's compliance program is allowed. The insurer retains compliance responsibility and should have procedures for apparent training deficiencies.",
+    "explanation": "FinCEN permits reasonable reliance when the agent is retained by or affiliated with another entity subject to an AML program rule. The insurer still needs procedures to address signs that the other entity's agents are not properly trained; matching licenses or product lines does not establish this relationship.",
     "source": {
-      "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/frequently-asked-questions-anti-money-laundering-program/",
-      "locator": "FIN-2008-G004, Question 7 and footnote 2: third-party training and reasonable reliance",
+      "url": "https://www.fincen.gov/resources/advisories/fincen-guidance-fin-2008-g004replaces-103105-faqs",
+      "locator": "FIN-2008-G004 Question 7, regulated-entity reliance paragraph and footnote 2",
       "accessed": "2026-11-28"
     }
   },

@@ -45,8 +45,8 @@ Checked 2026-11-28. Each row identifies the official page and the original quest
 - https://www.dfs.ny.gov/consumers/life_insurance - FLLIFE-PRO-005, FLLIFE-PRO-009, FLLIFE-PRO-012, FLLIFE-PRO-013, FLLIFE-PRO-015, FLLIFE-PRO-016, FLLIFE-PRV-003, FLLIFE-PRV-005, FLLIFE-PRV-008, FLLIFE-PRV-009, FLLIFE-PRV-011, FLLIFE-PRV-012, FLLIFE-PRV-013, FLLIFE-PRV-023, FLLIFE-PRV-025, FLLIFE-PRV-026, FLLIFE-PRV-027, FLLIFE-PRV-028, FLLIFE-PRV-032, FLLIFE-PRV-033, FLLIFE-PRV-036.
 - https://www.dfs.ny.gov/consumers/life_insurance/annuity_products - FLLIFE-PRO-031.
 - https://www.dfs.ny.gov/system/files/documents/2024/07/indiv_term_life_prod_outline_20240708.pdf - FLLIFE-PRV-018.
-- https://www.fincen.gov/resources/statutes-regulations/guidance/anti-money-laundering-program-and-suspicious-activity - FLLIFE-APP-009, FLLIFE-APP-010, FLLIFE-APP-011.
-- https://www.fincen.gov/resources/statutes-regulations/guidance/frequently-asked-questions-anti-money-laundering-program/ - FLLIFE-APP-012.
+- https://www.fincen.gov/resources/advisories/fincen-guidance-fin-2008-g004replaces-103105-faqs - FLLIFE-APP-010, FLLIFE-APP-012.
+- https://www.fincen.gov/resources/statutes-regulations/guidance/anti-money-laundering-program-and-suspicious-activity - FLLIFE-APP-009, FLLIFE-APP-011.
 - https://www.flsenate.gov/Laws/Statutes/2026/626.99 - FLLIFE-LAW-033, FLLIFE-LAW-034.
 - https://www.flsenate.gov/Laws/Statutes/2026/627.404 - FLLIFE-UND-007, FLLIFE-UND-008.
 - https://www.flsenate.gov/Laws/Statutes/2026/627.406 - FLLIFE-APP-002, FLLIFE-APP-016.

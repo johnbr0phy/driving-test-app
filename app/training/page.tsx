@@ -24,7 +24,6 @@ import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { states } from "@/data/states";
 import { en, es, vi, ko, zh } from "@/i18n";
 import { PaywallModal } from "@/components/PaywallModal";
-import { dmvHeaderStatsContext } from "@/lib/statsPaywallPreview";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { trackPaywallDismissed, trackPaywallHit, trackStatsEntry, trackViewItem } from "@/lib/analytics";
 import { DMV_EXAM_ID } from "@/lib/classes";
@@ -462,7 +461,6 @@ function TrainingPageContent() {
 
       <PaywallModal
         examId="dmv"
-        previewContext={paywallOpen ? dmvHeaderStatsContext(useStore.getState().getQuestionPerformance()) : undefined}
         open={paywallOpen && !isPremium && !inClass}
         onOpenChange={(open) => {
           if (!open && paywallOpen) trackPaywallDismissed("training_set_4", "training_header_stats");

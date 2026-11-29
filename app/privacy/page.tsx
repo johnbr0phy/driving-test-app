@@ -90,7 +90,7 @@ export default function PrivacyPage() {
                 a new account&apos;s receipt carries a sign-in link that works for 7 days. When analytics is allowed,
                 we also record the type of device and which locked practice item you selected, if available.
                 When comparing Premium offers, we use a random code in your browser to remember the version
-                you saw and count whether you continued free practice, opened checkout or bought Premium
+                you saw, show a returning visitor the next message, and count whether you continued free practice, opened checkout or bought Premium
                 within seven days. We keep this code at Tigertest.
               </li>
               <li>

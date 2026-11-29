@@ -15,9 +15,9 @@ import type { ExamTopicV2 } from "./topicPages";
 const MAX_SAMPLE_PASSAGE = 1600;
 
 /** A text-only passage short enough to print, or null. */
-export function samplePassage(examId: string, q: QuestionV2, maxLength = MAX_SAMPLE_PASSAGE): Stimulus | null {
+export function samplePassage(examId: string, q: QuestionV2): Stimulus | null {
   const s = getStimulus(examId, q);
-  if (!s || s.figure || s.text.length > maxLength || /\||\{\{|\[\[/.test(s.text)) return null;
+  if (!s || s.figure || s.text.length > MAX_SAMPLE_PASSAGE || /\||\{\{|\[\[/.test(s.text)) return null;
   return s;
 }
 
@@ -26,9 +26,9 @@ export function samplePassage(examId: string, q: QuestionV2, maxLength = MAX_SAM
  * or highlight markup, and either no passage ("alone"), a short text passage
  * ("passage") or either ("any"). Held-out tests are the caller's to drop.
  */
-export function isPrintable(examId: string, q: QuestionV2, passage: "alone" | "passage" | "any", maxPassageLength = MAX_SAMPLE_PASSAGE): boolean {
+export function isPrintable(examId: string, q: QuestionV2, passage: "alone" | "passage" | "any"): boolean {
   const hasPassage = !!(q.passage || q.stimulusId);
-  if (hasPassage && samplePassage(examId, q, maxPassageLength) === null) return false;
+  if (hasPassage && samplePassage(examId, q) === null) return false;
   if (passage === "alone" && hasPassage) return false;
   if (passage === "passage" && !hasPassage) return false;
   return (

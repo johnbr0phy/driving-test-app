@@ -6,7 +6,6 @@ import { getTigerAsset } from "@/lib/tigerAssets";
 import { useEffect, useRef, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { PaywallModal } from "@/components/PaywallModal";
-import type { PremiumOfferContext } from "@/components/ContextualPremiumOffer";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
 import { GuestSaveCard, v1GuestCounts } from "@/components/GuestSaveCard";
 import { Card, CardContent } from "@/components/ui/card";
@@ -87,7 +86,6 @@ function DashboardContent() {
   // Paywall state
   const [paywallOpen, setPaywallOpen] = useState(false);
   const [paywallItem, setPaywallItem] = useState<string>();
-  const [previewContext, setPreviewContext] = useState<PremiumOfferContext>();
   const [paywallFeature, setPaywallFeature] = useState<"training_set_4" | "practice_test_4" | "full_stats">("training_set_4");
   const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: paywallFeature, itemId: paywallItem });
   const [showPurchaseSuccess, setShowPurchaseSuccess] = useState(false);
@@ -214,9 +212,7 @@ function DashboardContent() {
     feature: "training_set_4" | "practice_test_4" | "full_stats",
     cardId: string,
     cardLabel: string,
-    context: PremiumOfferContext,
   ) => {
-    setPreviewContext(context);
     trackViewItem(feature);
     trackPaywallHit(cardId, cardLabel, "dashboard", feature);
     setPaywallItem(cardId);
@@ -234,10 +230,7 @@ function DashboardContent() {
     unlockAsked.current = true;
     url.searchParams.delete("unlock");
     window.history.replaceState(null, "", url.pathname + url.search + url.hash);
-    if (!isPremium) handlePremiumClick("training_set_4", "email_unlock", "Premium", {
-      examId: "dmv", kind: "general", title: "Your full DMV practice course",
-      benefits: ["Unlock Tests C and D and their training sets", "See your accuracy on each question"],
-    });
+    if (!isPremium) handlePremiumClick("training_set_4", "email_unlock", "Premium");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hydrated, authLoading, user, firestoreLoaded, isPremium]);
 
@@ -335,7 +328,6 @@ function DashboardContent() {
         {/* Paywall Modal */}
         <PaywallModal
           examId="dmv"
-          previewContext={previewContext}
           open={paywallOpen}
           onOpenChange={(open) => {
             if (!open && paywallOpen) trackPaywallDismissed("dashboard", paywallItem, paywallFeature);
@@ -557,10 +549,7 @@ function DashboardContent() {
                     href={trainingLocked ? undefined : `/practice/${id}`}
                     onClick={
                       trainingLocked
-                        ? () => handlePremiumClick("training_set_4", `set_${id}`, `Training Set ${id}`, {
-                            examId: "dmv", kind: "drill", title: t(`trainingSets.${id}`),
-                            detail: `Practise all ${trainingProgress.total} questions in this training set.`,
-                          })
+                        ? () => handlePremiumClick("training_set_4", `set_${id}`, `Training Set ${id}`)
                         : undefined
                     }
                   />
@@ -583,10 +572,7 @@ function DashboardContent() {
                     href={testLocked || hasAttempts ? undefined : `/test/${id}`}
                     onClick={
                       testLocked
-                        ? () => handlePremiumClick("practice_test_4", `test_${id}`, `Practice Test ${id}`, {
-                            examId: "dmv", kind: "test", title: `${stateName ?? "DMV"} ${t(`practiceTests.${id}`)}`,
-                            detail: "Take the full 50-question practice test and review your misses.",
-                          })
+                        ? () => handlePremiumClick("practice_test_4", `test_${id}`, `Practice Test ${id}`)
                         : hasAttempts
                           ? () => setExpandedTest(isExpanded ? null : id)
                           : undefined
@@ -638,10 +624,7 @@ function DashboardContent() {
                           <button
                             onClick={() => {
                               if (drillLocked) {
-                                handlePremiumClick("full_stats", `drill_test_${id}`, `Test ${id} Miss Drill`, {
-                                  examId: "dmv", kind: "drill", title: `Review your misses from ${t(`practiceTests.${id}`)}`,
-                                  detail: `Practise ${stillMissed} ${stillMissed === 1 ? "question" : "questions"} you missed on this test.`,
-                                });
+                                handlePremiumClick("full_stats", `drill_test_${id}`, `Test ${id} Miss Drill`);
                               } else {
                                 router.push(`/drill?test=${id}`);
                               }

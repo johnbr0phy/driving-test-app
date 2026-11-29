@@ -16,8 +16,6 @@ import { DmvStatePrompt } from "@/components/dashboard/DmvStatePicker";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { PaywallModal } from "@/components/PaywallModal";
-import { communityQuestionSample, personalTopicSample } from "@/lib/statsPaywallPreview";
-import type { CommunityQuestion } from "@/hooks/useCommunityStats";
 import { Question } from "@/types";
 import { getQuestionsData } from "@/lib/testGenerator";
 import { getExamForQuestionId } from "@/lib/exams";
@@ -87,7 +85,6 @@ function StatsContent() {
   const [sortField, setSortField] = useState<SortField>("wrong");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
 
-  const [communitySample, setCommunitySample] = useState<CommunityQuestion>();
   const upgrade = useUpgradeFlow("stats_page");
   const openStatsPaywall = (item: string, label: string) => upgrade.openPaywall("stats_page", item, label);
 
@@ -257,14 +254,6 @@ function StatsContent() {
         {/* Paywall Modal */}
         <PaywallModal
           examId="dmv"
-          previewContext={{
-            examId: "dmv",
-            kind: "stats",
-            title: activeTab === "community" ? "Common mistakes on the DMV test" : "Your DMV practice stats",
-            stat: !upgrade.paywallOpen ? undefined : activeTab === "community"
-              ? communityQuestionSample(communitySample)
-              : personalTopicSample(questionsWithPerformance, (q) => t(`categories.${q.category}`)),
-          }}
           open={upgrade.paywallOpen}
           onOpenChange={(open) => open ? openStatsPaywall("full_stats", "Full Stats") : upgrade.onOpenChange(false)}
           feature="full_stats"
@@ -309,10 +298,7 @@ function StatsContent() {
         {activeTab === "community" && (
           <CommunityWrongQuestions
             isPremium={isPremium}
-            onUpgradeClick={(sample) => {
-              setCommunitySample(sample);
-              openStatsPaywall("community_wrong_questions", "Community Wrong Questions");
-            }}
+            onUpgradeClick={() => openStatsPaywall("community_wrong_questions", "Community Wrong Questions")}
           />
         )}
 

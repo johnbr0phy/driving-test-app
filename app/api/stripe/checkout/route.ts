@@ -9,8 +9,8 @@ import { SITE_URL } from '@/lib/siteUrl';
 import { allowGuestCheckout, guestKeyCookie, GUEST_SIGN_IN_WINDOW_MS, newGuestKey, walletGuestKey } from '@/lib/server/guestCheckout';
 import { requestIp } from '@/lib/server/answerRateLimit';
 import { childPreviewContext } from '@/lib/paywallPreviewContext';
-import { PAYWALL_PREVIEW_TEST_ID, isPaywallPreviewId } from '@/lib/paywallPreviewTestIds';
-import { preparePreviewWallet, previewRequestAllowed, recordPreviewCheckout } from '@/lib/server/paywallPreviewTest';
+import { APPLE_PAY_PAYWALL_TEST_ID, isPaywallPreviewId } from '@/lib/paywallPreviewTestIds';
+import { preparePaywallWallet, paywallMeasurementAllowed, recordPaywallCheckout } from '@/lib/server/paywallExperiment';
 
 export async function POST(request: NextRequest) {
   try {
@@ -147,7 +147,8 @@ export async function POST(request: NextRequest) {
     const referer = request.headers.get('referer');
     const sourcePage = referer && URL.canParse(referer) ? new URL(referer) : null;
     const sourceAllowed = !sourcePage || (sourcePage.origin === request.nextUrl.origin && !childPreviewContext(sourcePage.pathname, sourcePage.search));
-    const previewId = sourceAllowed && isPaywallPreviewId(body.paywallPreviewId) && previewRequestAllowed(request, returnPath, email, classMember)
+    const experimentId = sourceAllowed && body.paywallTest === APPLE_PAY_PAYWALL_TEST_ID &&
+      isPaywallPreviewId(body.paywallPreviewId) && paywallMeasurementAllowed(request, returnPath, email, classMember)
       ? body.paywallPreviewId : null;
     const price = premiumPriceFor(country);
 
@@ -193,7 +194,7 @@ export async function POST(request: NextRequest) {
         ...(walletKey && { walletGuestSalt: walletKey.salt }),
         ...(location && { location }),
         ...dimensions,
-        ...(previewId && { paywallPreviewTest: PAYWALL_PREVIEW_TEST_ID }),
+        ...(experimentId && { paywallPreviewTest: APPLE_PAY_PAYWALL_TEST_ID }),
         ...(country && { country }),
         ...(source && { source }),
         ...(landing && { landing }),
@@ -205,21 +206,21 @@ export async function POST(request: NextRequest) {
     if (wallet && !session.client_secret) {
       return NextResponse.json({ error: 'Apple Pay is unavailable' }, { status: 503 });
     }
-    if (wallet && previewId && session.livemode !== false) {
+    if (wallet && experimentId && session.livemode !== false) {
       // Finish linking before the wallet can be clicked. A passive mount is not a checkout start.
       try {
-        await preparePreviewWallet(adminDb, session.id, previewId);
+        await preparePaywallWallet(adminDb, session.id, experimentId);
       } catch (error) {
         console.error('Could not attribute Premium wallet checkout', error);
       }
-    } else if (!wallet && previewId && session.url && session.livemode !== false) {
+    } else if (!wallet && experimentId && session.url && session.livemode !== false) {
       const startedAt = new Date();
       // A slow analytics write must never hold the Stripe redirect.
       after(async () => {
         try {
-          await recordPreviewCheckout(adminDb, session.id, previewId, startedAt);
+          await recordPaywallCheckout(adminDb, session.id, experimentId, startedAt);
         } catch (error) {
-          console.error('Could not attribute Premium preview checkout', error);
+          console.error('Could not attribute paywall checkout', error);
         }
       });
     }

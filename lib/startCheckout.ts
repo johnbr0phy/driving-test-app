@@ -4,7 +4,8 @@ import { auth } from "@/lib/firebase";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
 import { checkoutHttpFailure, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
 import { checkoutAttribution } from "@/lib/funnel";
-import { paywallPreviewIdForCheckout, recordWalletCheckoutStart } from "@/lib/paywallPreviewTest";
+import { paywallExperimentIdForCheckout, recordWalletCheckoutStart } from "@/lib/paywallExperiment";
+import { APPLE_PAY_PAYWALL_TEST_ID } from "@/lib/paywallPreviewTestIds";
 
 export interface CheckoutOptions {
   location: string;
@@ -18,6 +19,7 @@ export interface CheckoutOptions {
 /** Both payment interfaces use the same identity, return path, price and attribution. */
 function requestSession(opts: CheckoutOptions, token: string | null, email: string | null | undefined, wallet: boolean) {
   const measurement = checkoutContext(opts.location, opts.itemId, token ? "signed_in" : "guest");
+  const id = paywallExperimentIdForCheckout(opts.originExamId, opts.returnPath);
   return fetch("/api/stripe/checkout", {
     method: "POST",
     headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
@@ -29,7 +31,7 @@ function requestSession(opts: CheckoutOptions, token: string | null, email: stri
       location: opts.location,
       ...(wallet && { checkoutMode: "apple_pay" }),
       ...(measurement && { checkoutDevice: measurement.checkout_device, checkoutItem: measurement.checkout_item }),
-      paywallPreviewId: paywallPreviewIdForCheckout(opts.originExamId, opts.returnPath),
+      ...(id && { paywallTest: APPLE_PAY_PAYWALL_TEST_ID, paywallPreviewId: id }),
     }),
   });
 }

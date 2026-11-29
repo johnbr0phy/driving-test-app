@@ -14,9 +14,10 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import * as dicts from "@/i18n";
 import Image from "next/image";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
-import { ContextualPremiumOffer, type PremiumOfferContext } from "@/components/ContextualPremiumOffer";
-import { usePaywallPreviewArm } from "@/hooks/usePaywallPreviewArm";
-import { recordPaywallPreviewFreeExit } from "@/lib/paywallPreviewTest";
+import { SupportPaywallModal } from "@/components/SupportPaywallModal";
+import type { PaywallHit } from "@/lib/paywallTestIds";
+import { usePaywallExperiment } from "@/hooks/usePaywallExperiment";
+import { recordPaywallFreeExit } from "@/lib/paywallExperiment";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { PaywallApplePay } from "@/components/PaywallApplePay";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
@@ -43,16 +44,21 @@ interface PaywallModalBaseProps {
   hideSocialProof?: boolean;
   /** The test being upsold: the paywall shows its crowned Premium tiger. Default the DMV's. */
   examId?: string;
-  previewContext?: PremiumOfferContext;
 }
 type PaywallModalProps = PaywallModalBaseProps & (
-  | { prepareApplePay: () => Promise<ApplePayCheckout>; designPreview?: undefined; walletPreview?: never }
-  | { designPreview: "classic" | "preview"; prepareApplePay?: never; walletPreview?: React.ReactNode }
+  | { prepareApplePay: () => Promise<ApplePayCheckout>; designPreview?: undefined; previewHit?: never; walletPreview?: never }
+  | { designPreview: "classic" | "john"; previewHit?: PaywallHit; prepareApplePay?: never; walletPreview?: React.ReactNode }
 );
+
+const RETURN_HEADLINES: Partial<Record<PaywallHit, [string, string]>> = {
+  2: ["Back for more?", "Unlock all of it."],
+  3: ["Still deciding?", "Pay once. Keep it."],
+};
 
 export function PaywallModal({
   open,
   onOpenChange,
+  feature,
   onUpgrade,
   isGuest = false,
   onSignUp,
@@ -61,8 +67,8 @@ export function PaywallModal({
   badge,
   hideSocialProof = false,
   examId = "dmv",
-  previewContext,
   designPreview,
+  previewHit,
   walletPreview,
   prepareApplePay,
 }: PaywallModalProps) {
@@ -84,29 +90,37 @@ export function PaywallModal({
   if (open) paidRef.current = isGuest && !isNative ? guestPaidEmail() : null;
   const paidEmail = paidRef.current;
 
-  const originExamId = previewContext?.examId ?? examId;
-  const experimentArm = usePaywallPreviewArm(open && !isNative && !paidEmail && !designPreview, originExamId);
-  const arm = designPreview ?? experimentArm;
+  const assignment = usePaywallExperiment(open && !isNative && !paidEmail && !designPreview, examId);
+  const lastAssignment = useRef(assignment);
+  if (open) lastAssignment.current = assignment;
+  const shown = open ? assignment : lastAssignment.current;
+  const arm = designPreview ?? shown?.arm;
+  const hit = previewHit ?? shown?.hit ?? 1;
+  const shownHeadline = RETURN_HEADLINES[hit] ?? headline;
   const dismiss = () => {
-    if (experimentArm) recordPaywallPreviewFreeExit();
+    if (assignment && !designPreview) recordPaywallFreeExit(examId);
     onOpenChange(false);
   };
+  const theme = useMemo(() => paywallTheme(examId), [examId]);
 
-  const theme = useMemo(() => paywallTheme(originExamId), [originExamId]);
-
-  if (arm === "preview" && !isNative && !paidEmail) {
-    const context: PremiumOfferContext = {
-      kind: "general", title: "Tigertest Premium", ...previewContext,
-      examId: originExamId, benefits: previewContext?.benefits ?? benefits,
-    };
+  // Do not show a different sales pitch or prepare a wallet while identity and assignment settle.
+  if (open && !designPreview && !isNative && !paidEmail && assignment === undefined) {
     return (
       <Dialog open={open} onOpenChange={onOpenChange}>
-        <DialogContent data-theme={theme.id} style={theme.style} className={`sm:max-w-md p-0 gap-0 ${theme.className}`} aria-describedby={undefined}>
-          <DialogTitle className="sr-only">{context.title}</DialogTitle>
-          <ContextualPremiumOffer context={context} onUpgrade={onUpgrade} onClose={dismiss} />
+        <DialogContent aria-describedby={undefined} className="sm:max-w-sm">
+          <DialogTitle className="text-base">{t("common.loading")}</DialogTitle>
         </DialogContent>
       </Dialog>
     );
+  }
+
+  if (arm === "john") {
+    return <SupportPaywallModal
+      open={open} onOpenChange={onOpenChange} onDecline={dismiss}
+      feature={feature} onUpgrade={onUpgrade} isGuest={isGuest} onSignUp={onSignUp}
+      benefits={benefits} hit={hit} paidEmail={paidEmail} theme={theme}
+      {...(prepareApplePay ? { prepareApplePay } : { walletPreview })}
+    />;
   }
 
   const handleUpgrade = async () => {
@@ -125,16 +139,16 @@ export function PaywallModal({
         <DialogHeader className="pb-4">
           <div className="flex items-center gap-3">
             <Image
-              src={getTigerAsset(theme.id ?? originExamId, 1)}
+              src={getTigerAsset(theme.id ?? examId, 1)}
               alt="Tigertest"
               width={56}
               height={56}
               className="flex-shrink-0"
             />
             <DialogTitle className="text-2xl font-bold leading-tight text-gray-900 dark:text-gray-50">
-              {headline?.[0] ?? t("paywall.studySmart")}
+              {shownHeadline?.[0] ?? t("paywall.studySmart")}
               <br />
-              {headline?.[1] ?? t("paywall.passFirstTime")}
+              {shownHeadline?.[1] ?? t("paywall.passFirstTime")}
             </DialogTitle>
           </div>
           <DialogDescription className="sr-only">
@@ -209,8 +223,8 @@ export function PaywallModal({
           </div>
         ) : (
           <div className="flex flex-col items-center gap-2">
-            {open && (designPreview ? walletPreview : arm !== undefined &&
-              <PaywallApplePay prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />)}
+            {open && (prepareApplePay ?
+              <PaywallApplePay key={assignment ? "enrolled" : "standard"} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} /> : walletPreview)}
             <Button
               onClick={handleUpgrade}
               disabled={loading || walletBusy}

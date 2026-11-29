@@ -79,18 +79,6 @@ function UpgradeContent() {
       </div>
       <PaywallModal
         examId={examId}
-        previewContext={course ? {
-          examId,
-          kind: "test",
-          title: `${course.name} practice`,
-          benefits,
-        } : {
-          examId,
-          kind: "quiz",
-          title: "Create more quizzes",
-          detail: `Build quizzes with up to ${QUIZ_LIMITS.premium.questions} questions each.`,
-          benefits,
-        }}
         open={ready && !skipOffer && paywallOpen}
         onOpenChange={(open) => {
           onOpenChange(open);

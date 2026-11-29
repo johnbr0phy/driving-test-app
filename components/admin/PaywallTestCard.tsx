@@ -111,12 +111,12 @@ export function PaywallTestCard({ t }: { t: PaywallTest }) {
                 : `New against first again: too close to call (p = ${t.returnPValue.toFixed(2)}).`}
           </p>
           <Variations>
-          <VariationFrame name="John, first visit" src="/admin/preview/paywall?paywall=john&paywallHit=1" />
-          <VariationFrame name="Classic, first visit" src="/admin/preview/paywall?paywall=classic&paywallHit=1" />
-          <VariationFrame name="John, second visit" src="/admin/preview/paywall?paywall=john&paywallHit=2" />
-          <VariationFrame name="Classic, second visit" src="/admin/preview/paywall?paywall=classic&paywallHit=2" />
-          <VariationFrame name="John, third visit on" src="/admin/preview/paywall?paywall=john&paywallHit=3" />
-          <VariationFrame name="Classic, third visit on" src="/admin/preview/paywall?paywall=classic&paywallHit=3" />
+          <VariationFrame name="John, first visit" src="/admin/preview/paywall?archive=original&paywall=john&paywallHit=1" />
+          <VariationFrame name="Classic, first visit" src="/admin/preview/paywall?archive=original&paywall=classic&paywallHit=1" />
+          <VariationFrame name="John, second visit" src="/admin/preview/paywall?archive=original&paywall=john&paywallHit=2" />
+          <VariationFrame name="Classic, second visit" src="/admin/preview/paywall?archive=original&paywall=classic&paywallHit=2" />
+          <VariationFrame name="John, third visit on" src="/admin/preview/paywall?archive=original&paywall=john&paywallHit=3" />
+          <VariationFrame name="Classic, third visit on" src="/admin/preview/paywall?archive=original&paywall=classic&paywallHit=3" />
           </Variations>
         </Card>
   );

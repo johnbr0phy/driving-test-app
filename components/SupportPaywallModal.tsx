@@ -2,7 +2,6 @@
 
 // "Hi, I'm John" paywall: the same Premium (local price, lib/pricing.ts), pitched as chipping in to
 // keep Tigertest running, with the Premium features as the thank-you.
-// Kept for the historical admin preview of the retired John vs Classic experiment.
 
 import { useState } from "react";
 import {
@@ -21,12 +20,15 @@ import { PaywallApplePay } from "@/components/PaywallApplePay";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import type { PaywallHit } from "@/lib/paywallTestIds";
+import type { paywallTheme } from "@/lib/paywallTheme";
 
 interface SupportPaywallBaseProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   feature: string;
   onUpgrade: () => Promise<void>;
+  onDecline?: () => void;
+  theme?: ReturnType<typeof paywallTheme>;
   /** Exam-specific bullets (SAT, ACT). Defaults to the short DMV list. */
   benefits?: string[];
   isGuest?: boolean;
@@ -71,7 +73,9 @@ const MESSAGES: Record<PaywallHit, { title: string; body: (price: string) => str
 export function SupportPaywallModal({
   open,
   onOpenChange,
+  onDecline,
   onUpgrade,
+  theme,
   isGuest = false,
   onSignUp,
   benefits,
@@ -100,7 +104,7 @@ export function SupportPaywallModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-sm p-6 gap-0">
+      <DialogContent data-theme={theme?.id} style={theme?.style} className={`sm:max-w-sm p-6 gap-0 ${theme?.className ?? ""}`}>
         <div className="flex items-center gap-3 mb-3">
           <JohnFace size={64} />
           <DialogTitle className="text-2xl font-bold leading-tight text-gray-900 dark:text-gray-50">
@@ -130,7 +134,7 @@ export function SupportPaywallModal({
             </p>
             <Button
               onClick={() => onOpenChange(false)}
-              className="w-full bg-brand hover:bg-brand-hover text-white font-semibold py-6 text-base rounded-full"
+              className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
             >
               {en.paywall.okGotIt}
             </Button>
@@ -143,7 +147,7 @@ export function SupportPaywallModal({
             <Button
               onClick={isGuest && isNative ? onSignUp : handleUpgrade}
               disabled={loading || walletBusy}
-              className="w-full bg-brand hover:bg-brand-hover text-white font-semibold py-6 text-base rounded-full"
+              className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
             >
               {loading ? (
                 "Loading..."
@@ -167,7 +171,7 @@ export function SupportPaywallModal({
               </button>
             )}
             <button
-              onClick={() => onOpenChange(false)}
+              onClick={onDecline ?? (() => onOpenChange(false))}
               disabled={loading}
               className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 py-2 transition-colors disabled:opacity-50"
             >

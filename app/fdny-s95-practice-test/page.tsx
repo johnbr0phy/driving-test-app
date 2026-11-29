@@ -16,9 +16,9 @@ const siteUrl = SITE_URL;
 
 const title = "Free FDNY S-95 Practice Test 2026";
 const metaDescription =
-  "Study for the FDNY S-95 Certificate of Fitness with 140 original questions on fire alarm supervision, devices, inspections, records and fire safety.";
+  "Study for the FDNY S-95 Certificate of Fitness with 100 original questions on fire alarm supervision, devices, inspections, records and fire safety.";
 const description =
-  "Study for the FDNY S-95 Certificate of Fitness with 140 original questions on fire alarm supervision, devices, inspections, records and fire safety.";
+  "Study for the FDNY S-95 Certificate of Fitness with 100 original questions on fire alarm supervision, devices, inspections, records and fire safety.";
 
 export const metadata: Metadata = {
   title,
@@ -55,7 +55,7 @@ const jsonLd = {
       applicationCategory: "EducationalApplication",
       operatingSystem: "Any",
       offers: examOffers("fdnys95", "USD"),
-      featureList: ["140 original questions", "Four 35-question tests", "Four topic sets", "Answer explanations"],
+      featureList: ["100 original questions", "Four shorter 25-question tests", "Four topic sets", "Answer explanations"],
       publisher: { "@id": `${siteUrl}/#organization` },
     },
     {
@@ -74,12 +74,12 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the FDNY S-95 pass mark?",
-          acceptedAnswer: { "@type": "Answer", text: "FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its 35-question practice tests." },
+          acceptedAnswer: { "@type": "Answer", text: "FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its shorter 25-question practice tests." },
         },
         {
           "@type": "Question",
           name: "How does this practice compare with the official exam?",
-          acceptedAnswer: { "@type": "Answer", text: "Tigertest has 140 original questions across four untimed tests and four topic sets in English. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions." },
+          acceptedAnswer: { "@type": "Answer", text: "Tigertest has 100 original questions across four untimed 25-question tests and four topic sets in English. These practices are shorter than the official 35-question exam. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions." },
         },
         {
           "@type": "Question",
@@ -93,10 +93,10 @@ const jsonLd = {
 };
 
 const contentAreas = [
-  { name: "Supervision and Signals", weight: "8 of 35" },
-  { name: "Devices and Alarm Response", weight: "11 of 35" },
-  { name: "Inspections, Records and Impairments", weight: "11 of 35" },
-  { name: "Extinguishers and Battery Safety", weight: "5 of 35" },
+  { name: "Supervision and Signals", weight: "6 of 25" },
+  { name: "Devices and Alarm Response", weight: "8 of 25" },
+  { name: "Inspections, Records and Impairments", weight: "7 of 25" },
+  { name: "Extinguishers and Battery Safety", weight: "4 of 25" },
 ];
 
 export default function FdnyS95LandingPage() {
@@ -117,7 +117,7 @@ export default function FdnyS95LandingPage() {
           <ExamLandingHero
             dashboardHref="/fdny-s95/dashboard"
             shortName="FDNY S-95"
-            subtitle="Practice fire alarm supervision, devices, inspections and fire safety with 140 original questions. Free to start, no account needed."
+            subtitle="Practice fire alarm supervision, devices, inspections and fire safety with 100 original questions. Free to start, no account needed."
             shots={{ mobile: "/landing/fdnys95-mobile.png", desktop: "/landing/fdnys95-desktop.png" }}
           />
         </div>
@@ -149,7 +149,7 @@ export default function FdnyS95LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Each untimed practice test has 35 questions from the four topics below. The passing line is 70%.
+                Each shorter, untimed practice test has 25 questions from the four topics below. The passing line is 70%.
               </p>
             </div>
           </div>
@@ -165,7 +165,7 @@ export default function FdnyS95LandingPage() {
                 What Each FDNY S-95 Practice Test Covers
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Each 35-question practice test covers chapters from the October 2026 FDNY study guide. These counts are our editorial allocation; FDNY publishes no official topic weights.
+                Each shorter 25-question practice test covers chapters from the October 2026 FDNY study guide. These counts are our editorial allocation; FDNY publishes no official topic weights.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -263,13 +263,13 @@ export default function FdnyS95LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the FDNY S-95 pass mark?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its 35-question practice tests.
+              FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its shorter 25-question practice tests.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How does this practice compare with the official exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Tigertest has 140 original questions across four untimed tests and four topic sets in English. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions.
+              Tigertest has 100 original questions across four untimed 25-question tests and four topic sets in English. These practices are shorter than the official 35-question exam. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions.
             </p>
           </div>
           <div>
@@ -291,7 +291,7 @@ export default function FdnyS95LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Try Your First FDNY S-95 Practice Test</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start with Supervision and Signals or take a mixed 35-question test.</p>
+          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start with Supervision and Signals or take a shorter mixed 25-question test.</p>
           <ExamLandingCTA dashboardHref="/fdny-s95/dashboard" />
         </div>
       </div>

@@ -9,70 +9,70 @@
   "realQuestions": 35,
   "realMinutes": 53,
   "testCount": 4,
-  "questionsPerTest": 35,
-  "bankSize": 140,
+  "questionsPerTest": 25,
+  "bankSize": 100,
   "outline": "FDNY S-95 October2026 owner study guide. Editorial chapter-based coverage; owner publishes no domain weights.",
   "categories": [
     {
       "key": "s95ScopeSignals",
       "label": "Supervision and Signals",
-      "perTest": 8,
+      "perTest": 6,
       "segment": "SIG",
-      "pool": 32
+      "pool": 24
     },
     {
       "key": "s95Devices",
       "label": "Devices and Alarm Response",
-      "perTest": 11,
+      "perTest": 8,
       "segment": "DEV",
-      "pool": 44
+      "pool": 32
     },
     {
       "key": "s95Inspection",
       "label": "Inspections, Records and Impairments",
-      "perTest": 11,
+      "perTest": 7,
       "segment": "INS",
-      "pool": 44
+      "pool": 28
     },
     {
       "key": "s95FireSafety",
       "label": "Extinguishers and Battery Safety",
-      "perTest": 5,
+      "perTest": 4,
       "segment": "SAF",
-      "pool": 20
+      "pool": 16
     }
   ],
   "premium": "existingUSDprice",
   "tiger": "reuse existing firefighting tiger; no images modified",
-  "differences": "140 original questions; four nonoverlapping35-question practices and four topic training steps. Untimed English practice, not official FDNY questions. No official domain weights published; editorial allocation.",
+  "differences": "100 original questions; four nonoverlapping25-question representative practice blocks and four topic training steps. Each practice block is shorter than the real35-question53-minuteexam. Untimed English practice, not official FDNY questions; editorial allocation, no published domainweights.",
   "trainingSets": [
     {
       "name": "Supervision and Signals",
       "categories": [
         "s95ScopeSignals"
       ],
-      "size": 32
+      "size": 24
     },
     {
       "name": "Devices and Alarm Response",
       "categories": [
         "s95Devices"
       ],
-      "size": 44
+      "size": 32
     },
     {
       "name": "Inspections, Records and Impairments",
       "categories": [
         "s95Inspection"
       ],
-      "size": 44
+      "size": 28
     },
     {
       "name": "Extinguishers and Battery Safety",
       "categories": [
         "s95FireSafety"
       ],
-      "size": 20
+      "size": 16
     }
   ]
 }

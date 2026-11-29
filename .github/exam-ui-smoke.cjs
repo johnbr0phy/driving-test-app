@@ -94,7 +94,12 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
   const resultText=await page.locator('body').innerText();
   if(!/0\s*(?:out of|\/|of)\s*50/.test(resultText))throw Error('Expected raw zero of50 '+resultText);
   if(exam.passPct===null&&/\b(?:PASSED|FAILED|Ready for the exam)\b/.test(resultText))throw Error('Raw result contains pass or fail verdict');
-  await page.waitForFunction(()=>{const image=document.querySelector('[data-achievement] img');return image&&image.complete&&image.naturalWidth>0},{},{timeout:60000});
+  fs.writeFileSync(path.join(out,'raw-result-dom.html'),await page.content());
+  fs.writeFileSync(path.join(out,'raw-result-before-image.json'),JSON.stringify({candidate:request.commit,resultText,errors:rawErrors},null,2));
+  // A zero score on a graded exam uses the baseline coach card; raw-score exams use the achievement card.
+  const resultImageSelector=exam.passPct===null?'[data-achievement] img':'img[alt="Tiger coach"]';
+  if(exam.passPct!==null&&await page.locator('[data-achievement]').count())throw Error('Zero-score graded attempt incorrectly celebrated');
+  await page.waitForFunction(selector=>{const image=document.querySelector(selector);return image&&image.complete&&image.naturalWidth>0},resultImageSelector,{timeout:60000});
   await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'raw-zero-results.png')});
   await page.goto(base+exam.slug+'/dashboard',{waitUntil:'load',timeout:180000});
   await page.getByText('1/8',{exact:true}).waitFor({timeout:60000});

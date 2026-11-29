@@ -508,14 +508,14 @@
     "state": "ALL",
     "questionId": "GAL-FUN-037",
     "category": "galFundamentals",
-    "question": "What tradeoff can arise when distilling a large teacher model into a smaller student?",
-    "optionA": "Faster inference with some reduction in prediction quality",
-    "optionB": "Lower memory use with a larger parameter count",
-    "optionC": "Faster inference with a larger runtime memory footprint",
-    "optionD": "Lower runtime energy use with identical predictions guaranteed",
+    "question": "Which pairing best matches a distilled student model compared with its teacher?",
+    "optionA": "Faster inference and somewhat lower prediction quality",
+    "optionB": "Faster inference and somewhat higher prediction quality",
+    "optionC": "Slower inference and somewhat higher prediction quality",
+    "optionD": "Slower inference and somewhat lower prediction quality",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Distillation transfers knowledge from a teacher to a smaller student. The student can use less memory and energy and run inference faster, but its predictions are typically somewhat less accurate; identical results are not guaranteed."
+    "explanation": "A smaller distilled student generally performs inference faster than its teacher but typically makes somewhat poorer predictions. Distillation aims to retain useful learned behavior while reducing computational requirements; it does not normally improve on the teacher's prediction quality."
   },
   {
     "type": "GENAILEADER",

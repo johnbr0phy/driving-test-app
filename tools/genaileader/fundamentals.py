@@ -256,14 +256,14 @@ ROWS = [('Which image-processing operation is an example of data augmentation?',
   'solve every cause of poor learning.',
   'glossary',
   'early stopping'),
- ('What tradeoff can arise when distilling a large teacher model into a smaller student?',
-  ['Faster inference with some reduction in prediction quality',
-   'Lower memory use with a larger parameter count',
-   'Faster inference with a larger runtime memory footprint',
-   'Lower runtime energy use with identical predictions guaranteed'],
-  'Distillation transfers knowledge from a teacher to a smaller student. The student can use less memory and '
-  'energy and run inference faster, but its predictions are typically somewhat less accurate; identical '
-  'results are not guaranteed.',
+ ('Which pairing best matches a distilled student model compared with its teacher?',
+  ['Faster inference and somewhat lower prediction quality',
+   'Faster inference and somewhat higher prediction quality',
+   'Slower inference and somewhat higher prediction quality',
+   'Slower inference and somewhat lower prediction quality'],
+  'A smaller distilled student generally performs inference faster than its teacher but typically makes '
+  'somewhat poorer predictions. Distillation aims to retain useful learned behavior while reducing '
+  "computational requirements; it does not normally improve on the teacher's prediction quality.",
   'glossary',
   'distillation'),
  ('How do large language models relate to foundation models?',

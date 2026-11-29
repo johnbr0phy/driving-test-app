@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "November 28, 2026";
+const UPDATED = "November 29, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -79,6 +79,13 @@ export default function PrivacyPage() {
                 We use it only to tell you how many you got right today (Tiger Time, midnight to midnight
                 Eastern time) and where that puts you; nobody else sees it. If your account wins a day, we keep the date
                 and your count with your account and email you to say so, until you delete the account.
+              </li>
+              <li>
+                <strong>Tiger Time engagement:</strong> for signed-in learners who allow analytics, we note when the
+                rank panel is visible on a stats page, the rank at that check, and whether they answer new questions
+                and check again within 30 minutes. These temporary daily records use the existing daily rank account
+                record and are removed by the daily cleanup after three days, or when you delete your account.
+                We keep daily totals without account identifiers to understand whether people use Tiger Time.
               </li>
               <li>
                 <strong>Payments.</strong> On compatible web browsers, opening a Premium offer can load Stripe to display

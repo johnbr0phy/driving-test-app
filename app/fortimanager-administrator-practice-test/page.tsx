@@ -144,7 +144,7 @@ export default function FortiManagerLandingPage() {
           <ExamLandingHero
             dashboardHref="/fortimanager-administrator/dashboard"
             shortName="FortiManager Administrator"
-            subtitle="200 original FortiManager questions across six topic drills. Free to start, no account needed."
+            subtitle="200 original FortiManager questions, six topic drills and two practice tests. Free to start, no account needed."
             shots={{ mobile: "/landing/fmgadmin-mobile.png", desktop: "/landing/fmgadmin-desktop.png" }}
           />
         </div>

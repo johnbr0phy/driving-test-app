@@ -3368,6 +3368,13 @@ export const zh: TranslationKeys = {
     flLifeCommon: "Florida Agent Duties and Ethics",
     flLifeState: "Florida Life and Annuity Law",
     // Florida Health Agent
+    cslbOrganization: "Business Organization and Licensing",
+    cslbFinances: "Business Finances",
+    cslbEmployment: "Employment Requirements",
+    cslbInsuranceLiens: "Insurance and Liens",
+    cslbContracts: "Contract Requirements and Execution",
+    cslbPublicWorks: "Public Works",
+    cslbSafety: "Safety",
     flhTypes: "Types of health policies",
     flhProvisions: "Policy provisions and riders",
     flhSocial: "Social insurance",

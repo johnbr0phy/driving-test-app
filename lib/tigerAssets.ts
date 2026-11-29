@@ -113,6 +113,7 @@ const BORROWED_SETS: Record<string, string> = {
   cct: "cet",
   crat: "cet",
   cnor: "cst",
+  cslblaw: "osha",
   contractorlaw: "osha",
   natecore: "epa608",
   osha30: "osha",

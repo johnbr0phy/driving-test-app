@@ -1,0 +1,434 @@
+[
+  {
+    "questionId": "CSLBL-INS-001",
+    "category": "cslbInsuranceLiens",
+    "question": "Cleared progress funds arrived, but the final balance remains unpaid. Which California release acknowledges the received payment?",
+    "options": [
+      "Unconditional progress release",
+      "Conditional progress release",
+      "Unconditional final release",
+      "Conditional final release"
+    ],
+    "explanation": "An unconditional progress-payment release acknowledges progress funds already received while the job has an unpaid final balance. A final release addresses the final payment, and a conditional release is used before payment is established.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/Conditional_And_Unconditional_Waiver_Release_Form.aspx",
+      "locator": "Unconditional Waiver and Release Upon Progress Payment",
+      "fact": "Unconditional progress form acknowledgesreceivedprogresspayment, notfinalpayment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-002",
+    "category": "cslbInsuranceLiens",
+    "question": "Late preliminary notice generally protects California lien rights for work supplied how many days before service?",
+    "options": [
+      "20 days",
+      "10 days",
+      "30 days",
+      "60 days"
+    ],
+    "explanation": "CSLB explains that late preliminary notice reaches back twenty days and also protects subsequent work. Serving late does not automatically preserve the entire earlier period.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/How_To_Prevent_A_Mechanics_Lien.aspx",
+      "locator": "Keep Track of Paperwork, Preliminary Notice",
+      "fact": "Late notice reaches20days before delivery andafterwards.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-003",
+    "category": "cslbInsuranceLiens",
+    "question": "Which active California license requires workers' compensation coverage even when its holder has no employees?",
+    "options": [
+      "C-8 Concrete",
+      "C-10 Electrical",
+      "C-33 Painting and Decorating",
+      "C-6 Cabinet, Millwork and Finish Carpentry"
+    ],
+    "explanation": "CSLB lists C-8 among the classifications requiring coverage even without employees. The no-employee exemption remains available to eligible holders of other classifications.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Contractors/Maintain_License/Workers_Compensation.aspx",
+      "locator": "Contractor Requirements, classification exceptions",
+      "fact": "Active C-8 coverage is mandatory without employees.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-004",
+    "category": "cslbInsuranceLiens",
+    "question": "Who must appear as certificate holder on workers' compensation insurance evidence submitted for a California license?",
+    "options": [
+      "Contractors State License Board",
+      "Department of Insurance",
+      "Construction lender",
+      "Project awarding agency"
+    ],
+    "explanation": "CSLB requires its own name as certificate holder. Identifying an insurer or a project lender does not meet that certificate requirement.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Contractors/Maintain_License/Workers_Compensation.aspx",
+      "locator": "Acceptable Documents, Certificate of Workers' Compensation Insurance",
+      "fact": "CSLB must be certificate holder.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-005",
+    "category": "cslbInsuranceLiens",
+    "question": "Which California agency issues the self-insurance certification accepted instead of a workers' compensation policy?",
+    "options": [
+      "Department of Industrial Relations",
+      "Employment Development Department",
+      "Department of Consumer Affairs",
+      "Secretary of State"
+    ],
+    "explanation": "CSLB accepts a certification of self-insurance through DIR. Setting aside company money without the required authorization is not equivalent to approved self-insurance.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Contractors/Maintain_License/Workers_Compensation.aspx",
+      "locator": "Acceptable Documents, Certification of Self-Insurance",
+      "fact": "Certification comes through DIR.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-006",
+    "category": "cslbInsuranceLiens",
+    "question": "Which qualifier prevents a California contractor from claiming a workers' compensation exemption for having no hired personnel?",
+    "options": [
+      "Responsible managing employee",
+      "Responsible managing officer",
+      "Responsible managing member",
+      "Responsible managing manager"
+    ],
+    "explanation": "CSLB excludes licenses qualified by an RME from the exemption. An RME is an employee, unlike the other qualifier titles, which do not by themselves establish exemption eligibility.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Contractors/Maintain_License/Workers_Compensation.aspx",
+      "locator": "Exemption from Workers' Compensation",
+      "fact": "RME-qualified license cannot claim exemption.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-007",
+    "category": "cslbInsuranceLiens",
+    "question": "Required workers' compensation coverage lapses on a California contractor's license. What license consequence follows?",
+    "options": [
+      "Suspension",
+      "Classification reduction",
+      "Automatic voluntary surrender",
+      "Conversion to inactive status"
+    ],
+    "explanation": "CSLB identifies suspension as the consequence of failing to maintain required coverage. Work during suspension is unlicensed work.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Contractors/Maintain_License/Workers_Compensation.aspx",
+      "locator": "Workers' Compensation Suspension",
+      "fact": "Required coverage must be continuous; lapse causes suspension.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-008",
+    "category": "cslbInsuranceLiens",
+    "question": "A contractor damages a visitor's property during construction. Which policy generally responds to the resulting claim?",
+    "options": [
+      "Commercial general liability",
+      "Workers' compensation",
+      "Business interruption coverage",
+      "Employee health insurance"
+    ],
+    "explanation": "The CSLB law book describes CGL as covering liability to members of the public for covered property damage and bodily injury. Workers' compensation concerns employment-related injury or illness.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.20, Commercial General Liability Insurance",
+      "fact": "CGL addresses covered liability to nonemployees for bodily injury and property damage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-009",
+    "category": "cslbInsuranceLiens",
+    "question": "Which California business form must carry CGL insurance as a condition of its contractor license?",
+    "options": [
+      "Limited liability company",
+      "General partnership",
+      "Sole proprietorship",
+      "Corporation"
+    ],
+    "explanation": "The CSLB law book identifies LLC licensees as subject to the licensing-law liability-insurance requirement. Customers may require coverage from other business forms through the contract.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.20, Commercial General Liability Insurance; BPC 7071.19",
+      "fact": "LLC licenses require liability insurance.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-010",
+    "category": "cslbInsuranceLiens",
+    "question": "An insured home-improvement contractor discloses its CGL coverage. What insurer information must the homeowner receive?",
+    "options": [
+      "Name and telephone number",
+      "Premium and renewal date",
+      "Claims and payouts",
+      "Assets and financial rating"
+    ],
+    "explanation": "CSLB requires the insurer's name and telephone number in writing so the homeowner can verify coverage. The disclosure is not a statement of the contractor's claims history.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.20, CGL disclosure; CCR 872(a)",
+      "fact": "Insured home-improvement contractor gives insurer name and telephone number in writing.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-011",
+    "category": "cslbInsuranceLiens",
+    "question": "An injury award increases for an employer's serious and willful misconduct. Who bears that increase?",
+    "options": [
+      "Employer personally",
+      "Workers' compensation carrier",
+      "Injured worker's health insurer",
+      "Uninsured Employers Benefits Trust Fund"
+    ],
+    "explanation": "The CSLB law book states that the insurer is not liable for this increase and cannot insure it. Ordinary workers' compensation coverage does not transfer this misconduct liability.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.25, Compensation for Serious and Willful Employer Misconduct",
+      "fact": "Insurer may not cover serious-and-willful employer misconduct increase.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-012",
+    "category": "cslbInsuranceLiens",
+    "question": "Where does an unpaid California subcontractor file a mechanics lien against the improved real estate?",
+    "options": [
+      "County recorder's office",
+      "Superior court clerk's office",
+      "CSLB enforcement office",
+      "City building department"
+    ],
+    "explanation": "A mechanics lien is recorded with the county recorder. Filing a later foreclosure lawsuit is a separate court procedure.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/What_Is_A_Mechanics_Lien.aspx",
+      "locator": "Opening definition",
+      "fact": "Mechanics lien is recorded at county recorder.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-013",
+    "category": "cslbInsuranceLiens",
+    "question": "Absent an extension, a California claimant must sue to foreclose within what period after recording its lien?",
+    "options": [
+      "90 days",
+      "30 days",
+      "60 days",
+      "120 days"
+    ],
+    "explanation": "The CSLB law book gives 90 days after recording for the foreclosure action. The separate deadlines for initially recording a lien should not be substituted for that enforcement period.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed pp.53-54, Lien Foreclosure Action deadlines",
+      "fact": "Foreclosure action is due within 90 days after recording, subject to extension.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-014",
+    "category": "cslbInsuranceLiens",
+    "question": "What recorded notice warns prospective buyers that a pending lawsuit affects the property they may acquire?",
+    "options": [
+      "Lis pendens",
+      "Preliminary notice",
+      "Notice of cessation",
+      "Notice of nonresponsibility"
+    ],
+    "explanation": "The CSLB glossary defines lis pendens as notice of a pending lawsuit affecting real property. A preliminary notice identifies a potential construction claimant before a lien is enforced.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.56, Lis Pendens",
+      "fact": "Lis pendens warns of pending litigation affecting real property.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-015",
+    "category": "cslbInsuranceLiens",
+    "question": "Which unpaid participant lacks statutory mechanics lien rights solely from the described supply relationship?",
+    "options": [
+      "Wholesaler supplying a material dealer",
+      "Lumber dealer supplying the contractor",
+      "Drywall subcontractor supplying labor",
+      "Equipment lessor supplying the contractor"
+    ],
+    "explanation": "The CSLB law book distinguishes a supplier to a material supplier from a supplier to the contractor. A material supplier is not treated as the owner's agent for extending lien rights to its own supplier.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.50, Mechanics Liens",
+      "fact": "Material supplier's supplier is not entitled to statutory lien.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-016",
+    "category": "cslbInsuranceLiens",
+    "question": "On a private construction project, a stop payment notice primarily reaches which source of recovery?",
+    "options": [
+      "Undisbursed money",
+      "Building and land",
+      "Other corporate vehicles",
+      "Future rent"
+    ],
+    "explanation": "The CSLB law book distinguishes a claim against construction funds from a mechanics lien against real property. The stop payment notice targets funds held for the construction project.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.51, Stop Notices",
+      "fact": "Mechanics lien concerns property; stop notice concerns construction funds.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-017",
+    "category": "cslbInsuranceLiens",
+    "question": "What accompanies a private-project stop payment notice to require a construction lender to withhold funds?",
+    "options": [
+      "Surety bond covering claimant liability",
+      "Performance bond covering project completion",
+      "Payment bond covering subcontractor invoices",
+      "License bond covering statutory violations"
+    ],
+    "explanation": "CSLB explains that a stop payment notice must carry the claimant's bond to bind the construction lender. A contractor's performance bond addresses a different obligation.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.58, Stop Notice",
+      "fact": "Stop notice must be bonded to bind construction lender.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-018",
+    "category": "cslbInsuranceLiens",
+    "question": "What treatment applies to prior payments when calculating the amount of a California mechanics lien?",
+    "options": [
+      "Deduct credits",
+      "Add credits",
+      "Defer adjustments",
+      "Cap credits at retainage"
+    ],
+    "explanation": "The CSLB glossary requires the claim amount after deducting credits and offsets. The lien demand is not simply the original contract price.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.55, Claim of Lien item 1",
+      "fact": "Claim demand deducts credits and offsets.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-019",
+    "category": "cslbInsuranceLiens",
+    "question": "A claimant records a mechanics lien but omits required service and proof. What is the result?",
+    "options": [
+      "Lien cannot be enforced",
+      "Lien takes junior priority",
+      "Lien amount is capped",
+      "Lien lasts only thirty days"
+    ],
+    "explanation": "The CSLB law book states that failure to serve the lien and complete the required proof of service makes it unenforceable. Recording alone does not complete all the requirements.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.55, Notice of Mechanics Lien and proof of service",
+      "fact": "Failure to serve lien and confirm service affidavit makes lien unenforceable.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-020",
+    "category": "cslbInsuranceLiens",
+    "question": "How does missing a mechanics lien deadline affect a licensed builder's otherwise timely contract claim?",
+    "options": [
+      "No automatic bar to suit",
+      "Automatic bar to suit",
+      "Recovery limited to retainage",
+      "Recovery limited to material costs"
+    ],
+    "explanation": "CSLB explains that mechanics lien remedies do not exclude an otherwise available contract action. Losing a statutory lien does not itself erase the underlying contract claim.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.51, Other Remedies",
+      "fact": "Contract action may remain available without perfected lien rights.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-021",
+    "category": "cslbInsuranceLiens",
+    "question": "An eligible nonparticipating owner uses a notice of nonresponsibility. Which actions are required after learning of construction?",
+    "options": [
+      "Posting and recording",
+      "Mailing and notarizing",
+      "Posting and mailing",
+      "Mailing and permitting"
+    ],
+    "explanation": "The CSLB glossary requires posting conspicuously on site and recording the notice within ten days after discovering the work. Simply notifying the tenant does not replace those actions.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed pp.56-57, Notice of Non-Responsibility",
+      "fact": "Notice must be posted conspicuously and recorded within ten days of discovery.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-022",
+    "category": "cslbInsuranceLiens",
+    "question": "Which document can trigger a sixty-day lien-recording deadline for a direct contractor when properly recorded and served?",
+    "options": [
+      "Notice of completion",
+      "Notice of nonresponsibility",
+      "Notice of default",
+      "Notice of pending action"
+    ],
+    "explanation": "A valid notice of completion can trigger a sixty-day period measured from recording that notice, subject to applicable service rules. Without a qualifying recorded notice, the general period is ninety days after completion.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 54, original contractor checklist; Civil Code 8412",
+      "fact": "Direct contractor records by the earlier of 90 days after completion or 60 days after recording a qualifying notice; applicable service conditions apply.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-023",
+    "category": "cslbInsuranceLiens",
+    "question": "A California bonded stop payment notice claims $24,000. What minimum bond amount does the statutory ratio require?",
+    "options": [
+      "$30,000",
+      "$24,000",
+      "$36,000",
+      "$48,000"
+    ],
+    "explanation": "The bond is one and one-quarter times the claim. Multiplying $24,000 by 1.25 gives $30,000; the claim alone is insufficient security.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 55, Bonded Stop Notice",
+      "fact": "The bond is 1.25 times the claim; original calculation $24,000 x 1.25 = $30,000.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-INS-024",
+    "category": "cslbInsuranceLiens",
+    "question": "A supplier serves preliminary notice before delivering materials. What does this tell the property owner?",
+    "options": [
+      "Possible later claim if unpaid",
+      "Current failure to pay an invoice",
+      "Recorded lien already on title",
+      "Court order requiring immediate payment"
+    ],
+    "explanation": "CSLB says preliminary notice identifies someone who supplies or will supply the improvement and may claim a lien if unpaid. It can arrive before supplies, so it is not proof of an overdue bill.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/How_To_Prevent_A_Mechanics_Lien.aspx",
+      "locator": "Keep Track of Paperwork, Preliminary Notice",
+      "fact": "Preliminary notice may precede delivery and announces potential lien rights.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

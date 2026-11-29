@@ -1,0 +1,218 @@
+[
+  {
+    "questionId": "CSLBL-PUB-001",
+    "category": "cslbPublicWorks",
+    "question": "A California public-works craft totals 45 straight-time journeyman hours. What minimum apprentice hours does the ordinary ratio require?",
+    "options": [
+      "9 hours",
+      "5 hours",
+      "15 hours",
+      "45 hours"
+    ],
+    "explanation": "DIR calculates the ordinary minimum separately for each craft across the public-works project using straight-time hours. One apprentice hour per five journeyman hours gives 45 divided by 5, or 9 hours; exemptions must also be checked.",
+    "source": {
+      "url": "https://www.dir.ca.gov/das/publicworksfaq.html",
+      "locator": "Minimum apprentice ratio, straight-time hours by craft",
+      "fact": "Ordinary1:5 minimum appliesstraighttimehoursin craft;45/5=9.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-002",
+    "category": "cslbPublicWorks",
+    "question": "A public-works contractor lacks apprentice-training approval. Who receives its California DAS140 contract-award information?",
+    "options": [
+      "All programs serving the craft and area",
+      "One program per craft in the project area",
+      "All programs for that craft statewide",
+      "Programs approving the general contractor"
+    ],
+    "explanation": "DIR requires a contractor not already approved to train to send DAS 140 to every apprenticeship program serving the project area for each craft it intends to employ. Choosing just one program per craft does not satisfy this notification rule.",
+    "source": {
+      "url": "https://www.dir.ca.gov/das/publicworksfaq.html",
+      "locator": "Notification of Contract Award, where to send DAS 140",
+      "fact": "Contractor notapproved totrain mustnotifyallapplicablecommittees abletosupplycraftandsite.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-003",
+    "category": "cslbPublicWorks",
+    "question": "Which two factors identify the applicable general prevailing wage determination for a California public-works crew?",
+    "options": [
+      "Craft and project county",
+      "Craft and employer's home county",
+      "Craft and worker's home county",
+      "Craft and payroll-processing county"
+    ],
+    "explanation": "DIR determines prevailing wages for the craft or classification in the project locality. The employer's headquarters or worker's residence does not select the project rate.",
+    "source": {
+      "url": "https://www.dir.ca.gov/OPRL/FAQ_PrevailingWage.html",
+      "locator": "Q1 and Q3, methodology and general determinations",
+      "fact": "Determinations are by craft or classification and locality.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-004",
+    "category": "cslbPublicWorks",
+    "question": "A wage determination has double asterisks after its expiration date. What must work after that date reflect?",
+    "options": [
+      "Predetermined rate changes",
+      "Original rates",
+      "Rates negotiated after acceptance",
+      "Next bid's wage schedule"
+    ],
+    "explanation": "DIR uses double asterisks for scheduled changes that apply after the stated date. A single-asterisk determination follows a different rule.",
+    "source": {
+      "url": "https://www.dir.ca.gov/OPRL/FAQ_PrevailingWage.html",
+      "locator": "Q8, double asterisks",
+      "fact": "Double asterisks indicate predetermined increases for later work.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-005",
+    "category": "cslbPublicWorks",
+    "question": "A needed public-works craft is absent from DIR's general schedules. What should the awarding body request?",
+    "options": [
+      "Special prevailing wage determination",
+      "Neighboring county's general rate",
+      "State minimum-wage determination",
+      "Prior contractor's negotiated rate"
+    ],
+    "explanation": "The awarding body may request a special determination for a craft or classification absent from general determinations. A neighboring county's schedule does not substitute for that process.",
+    "source": {
+      "url": "https://www.dir.ca.gov/OPRL/FAQ_PrevailingWage.html",
+      "locator": "Q4, special prevailing wage determination",
+      "fact": "Awarding body may request special determination for craft not covered generally.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-006",
+    "category": "cslbPublicWorks",
+    "question": "Without a stricter contract schedule, how frequently must required California public-works certified payroll be submitted?",
+    "options": [
+      "At least monthly",
+      "At milestones",
+      "At final acceptance",
+      "With quarterly taxes"
+    ],
+    "explanation": "DIR requires submission within a month after the payroll period ends, and a contract may require it more often. Project milestones do not determine the minimum frequency.",
+    "source": {
+      "url": "https://www.dir.ca.gov/Public-Works/PublicWorksSB854FAQ.html",
+      "locator": "Certified Payroll Reporting, Who Must Report, and When",
+      "fact": "Certified payroll is submitted at least monthly unless contract requires more frequent submission.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-007",
+    "category": "cslbPublicWorks",
+    "question": "A subcontractor sends required certified payroll to the prime. Which additional submission remains its responsibility?",
+    "options": [
+      "Direct filing with DIR",
+      "County recorder filing",
+      "CSLB filing",
+      "Project lender copies"
+    ],
+    "explanation": "DIR requires each contractor and subcontractor to submit its own required records to the Labor Commissioner. Giving records to another project participant does not replace that filing.",
+    "source": {
+      "url": "https://www.dir.ca.gov/Public-Works/PublicWorksSB854FAQ.html",
+      "locator": "Certified Payroll Reporting, each company and submissions to other agencies",
+      "fact": "Each contractor submits its own certified payroll to DIR; prime submission is not substitute.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-008",
+    "category": "cslbPublicWorks",
+    "question": "Which coverage must a public-works contractor have for its employees to qualify for DIR registration?",
+    "options": [
+      "Workers' compensation",
+      "Business interruption",
+      "Errors and omissions",
+      "Employee life"
+    ],
+    "explanation": "DIR lists workers' compensation for employees among registration requirements. The other policies do not satisfy that employee-injury coverage requirement.",
+    "source": {
+      "url": "https://www.dir.ca.gov/Public-Works/Contractor-Registration.html",
+      "locator": "Who Is Eligible to Register?",
+      "fact": "Registration requires workers' compensation coverage for employees.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-009",
+    "category": "cslbPublicWorks",
+    "question": "An unpaid supplier on a bonded city project seeks recovery from the surety. Which security applies?",
+    "options": [
+      "Labor and material payment bond",
+      "Contractor's bid bond",
+      "Contractor's performance bond",
+      "Employee dishonesty bond"
+    ],
+    "explanation": "A payment bond addresses unpaid labor and material claims. The performance bond instead protects completion according to the project requirements.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.19, Bonds; p.57, Payment Bond",
+      "fact": "Payment bond supplies a claimant remedy for labor and materials.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-010",
+    "category": "cslbPublicWorks",
+    "question": "A city contractor abandons work before completion. Which bond primarily protects the city against that failure?",
+    "options": [
+      "Performance bond",
+      "Labor and material payment bond",
+      "Mechanics lien release bond",
+      "Workers' compensation policy"
+    ],
+    "explanation": "The CSLB law book describes the performance bond as guaranteeing completion according to plans and specifications. A payment bond primarily addresses claims for unpaid labor and materials.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.19, Bonds",
+      "fact": "Performance bond guarantees project completion to plans and specifications.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-011",
+    "category": "cslbPublicWorks",
+    "question": "An unpaid subcontractor seeks retained funds on a public school project. Which construction remedy targets those funds?",
+    "options": [
+      "Stop payment notice",
+      "Mechanics lien on school grounds",
+      "Notice of nonresponsibility",
+      "Notice of project completion"
+    ],
+    "explanation": "CSLB distinguishes the stop notice against funds from a mechanics lien against property. Public works do not permit a mechanics lien on the public property.",
+    "source": {
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed p.51, Stop Notices",
+      "fact": "Public works allow stop notice against funds, not mechanics lien against public property.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-PUB-012",
+    "category": "cslbPublicWorks",
+    "question": "A contractor asks whether a project falls under prevailing-wage law. Which DIR decision addresses that issue?",
+    "options": [
+      "Coverage determination",
+      "General wage determination",
+      "Special wage determination",
+      "Predetermined wage change"
+    ],
+    "explanation": "DIR's coverage-determination process addresses whether a specific project or type of work is subject to public-works requirements. General and special wage determinations identify rates rather than deciding coverage.",
+    "source": {
+      "url": "https://www.dir.ca.gov/OPRL/FAQ_PrevailingWage.html",
+      "locator": "Q13, coverage determination",
+      "fact": "Interested party may request written coverage determination for specific project/type of work.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

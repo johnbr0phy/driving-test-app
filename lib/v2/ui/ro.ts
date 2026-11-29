@@ -18,6 +18,16 @@ export const RO: V2UiTranslation = {
   },
 
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `Grupa ${n}` : `Grupa ${n} din ${total}`,
+    blockComplete: (n: number) => `Ai terminat grupa ${n}`,
+    practiceFormat: "Mod de exersare",
+    questionBlocks: (n: number) => `Grupe de câte ${n} întrebări`,
+    fullTest: (n: number) => `Test complet (${n} întrebări)`,
+    blockAutoSubmit: "La expirarea timpului, răspunsurile pentru această grupă se trimit automat.",
+    saveAndExit: "Salvează și ieși",
+    startBlock: (n: number) => `Începe grupa ${n}`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `Reia grupa ${n}` : `Reia grupa ${n} din ${total}`,
+    submitBlock: "Trimite răspunsurile grupei",
     loadingTest: "Se încarcă testul tău...",
     exitTest: "Ieși din test",
     moduleTitle: (section: string, module: number) => `${section} · Modulul ${module}`,

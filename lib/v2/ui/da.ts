@@ -14,6 +14,17 @@ export const DA: V2UiTranslation = {
     cancel: "Annuller",
   },
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `Sæt ${n}` : `Sæt ${n} af ${total}`,
+    blockComplete: (n: number) => `Sæt ${n} gennemført`,
+    practiceFormat: "Øvelsesform",
+    questionBlocks: (n: number) => `Sæt med ${n} spørgsmål`,
+    fullTest: (n: number) => `Hel prøve (${n} spørgsmål)`,
+    blockAutoSubmit: "Når tiden er gået, afleveres sættet automatisk.",
+    saveAndExit: "Gem og afslut",
+    startBlock: (n: number) => `Start sæt ${n}`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `Fortsæt med sæt ${n}` : `Fortsæt med sæt ${n} af ${total}`,
+    submitBlock: "Aflever sæt",
+
     loadingTest: "Indlæser din prøve...",
     exitTest: "Forlad prøven",
     moduleTitle: (section: string, module: number) => `${section} · Modul ${module}`,

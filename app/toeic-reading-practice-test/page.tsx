@@ -16,9 +16,9 @@ const siteUrl = SITE_URL;
 
 const title = "Free TOEIC Reading Practice Test 2026 - Parts 5 to 7";
 const metaDescription =
-  "Free TOEIC Reading practice: two original 100-question forms, 75 minutes each, six drills for Parts 5 to 7, and explanations. Free to start.";
+  "Practise TOEIC Reading in 25-question sittings, try six topic drills or take a full 75-minute mock. Includes 200 original questions with explanations.";
 const description =
-  "Practise the Reading section of the standard TOEIC Listening & Reading test with 200 original questions across two 100-question forms. Each full form lasts 75 minutes and covers Parts 5 to 7: incomplete sentences, text completion and reading comprehension. Six drills reuse Test 1; Test 2 is held out of drills. Results show practice percent correct and the actual correct count, with no official score conversion.";
+  "Practise the Reading section of the standard TOEIC Listening & Reading test with 200 original questions across two 100-question forms. Take each form in four 25-question sittings or as a single 75-minute mock. Both cover Parts 5 to 7: incomplete sentences, text completion and reading comprehension. Six drills reuse Test 1; Test 2 is held out of drills. Results show practice percent correct and the actual correct count, with no official score conversion.";
 
 const faqs = [
   {
@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     "q": "How are these practice tests organised?",
-    "a": "Each form follows that 30, 16, 29 and 25 question split in one 75-minute section. You can return to earlier questions before submitting. Optional untimed and half-length modes are available. The computer practice interface does not reproduce the official paper answer sheet."
+    "a": "Each practice test starts in four sittings of 25 questions. You get 18 minutes 45 seconds per sitting, or you can practise untimed. Submit a sitting to see your score and come back for the next one. Each passage stays with its questions. Choose the full mock before starting to take all 100 in 75 minutes."
   },
   {
     "q": "Do the drills contain different questions from the tests?",
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     "q": "Will I get an official TOEIC score?",
-    "a": "No. Results show your practice percent correct and actual correct count. On a full form, 75 correct out of 100 is 75%. Half-length practice has 50 questions, so 38 correct is 76%. Tigertest does not convert this into an official TOEIC score or predict a pass. Your selected goal is a personal practice target."
+    "a": "No. Results show your practice percent correct and actual correct count. On a full form, 75 correct out of 100 is 75%. Each short sitting also shows a score out of 25. Tigertest does not convert this into an official TOEIC score or predict a pass. Your selected goal is a personal practice target."
   },
   {
     "q": "Does this cover the whole TOEIC exam?",
@@ -84,7 +84,7 @@ const jsonLd = {
       offers: examOffers("toeicread"),
       featureList: [
         "200 original Reading questions with explanations",
-        "Two 100-question Reading forms, 75 minutes each",
+        "Four 25-question sittings per test, with an optional 100-question full mock",
         "Parts 5 to 7: incomplete sentences, text completion and reading comprehension",
         "Six drills reusing Test 1; Test 2 held out of drills",
         "Practice percent correct and actual correct counts, with no official score conversion",
@@ -130,7 +130,7 @@ export default function ToeicReadingLandingPage() {
           <ExamLandingHero
             dashboardHref="/toeic-reading/dashboard"
             shortName="TOEIC Reading"
-            subtitle="Practise one skill at a time with 14 to 25 questions, or take a full 100-question Reading test. Free to start, no account needed."
+            subtitle="Take 25 questions at a time and pick up where you left off, or try a full 75-minute Reading mock. Free to start, no account needed."
             shots={{ mobile: "/landing/toeicread-mobile.png", desktop: "/landing/toeicread-desktop.png" }}
           />
         </div>
@@ -160,9 +160,9 @@ export default function ToeicReadingLandingPage() {
               <Monitor className="w-7 h-7 text-gray-500 dark:text-gray-400" />
             </div>
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Full Practice Tests</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Reading Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Two full Reading forms with 100 questions and a 75-minute clock each. Revisit questions before submitting. Practice Test 2 has 100 separate questions held out of the drills. Optional untimed and half-length modes are also available.
+                Take each test in four sittings of 25 questions. Finish a sitting to see your score, then come back when you have time for the next one. For exam-day pacing, choose the full 100-question mock. Practice Test 2 uses questions you have never seen in the drills.
               </p>
             </div>
           </div>

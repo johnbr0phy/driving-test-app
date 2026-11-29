@@ -16,6 +16,17 @@ export const FR: V2UiTranslation = {
   },
 
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `Bloc ${n}` : `Bloc ${n} sur ${total}`,
+    blockComplete: (n: number) => `Bloc ${n} terminé`,
+    practiceFormat: "Mode d'entraînement",
+    questionBlocks: (n: number) => `Blocs de ${n} ${questions(n)}`,
+    fullTest: (n: number) => `Test complet (${n} ${questions(n)})`,
+    blockAutoSubmit: "À la fin du temps imparti, les réponses de ce bloc sont envoyées automatiquement.",
+    saveAndExit: "Enregistrer et quitter",
+    startBlock: (n: number) => `Commencer le bloc ${n}`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `Reprendre le bloc ${n}` : `Reprendre le bloc ${n} sur ${total}`,
+    submitBlock: "Envoyer le bloc",
+
     // ExamRunner: loading and chrome
     loadingTest: "Chargement de votre test...",
     exitTest: "Quitter le test",

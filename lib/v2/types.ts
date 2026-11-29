@@ -170,6 +170,8 @@ export interface DrillDef {
 export interface ExamV2Config {
   /** Keep started legacy drills open after dividing them into smaller dashboard steps. */
   preserveSplitDrillAccess?: boolean;
+  /** Default to timed blocks on a single fixed module. Choose boundaries that keep each passage together. */
+  practiceBlockSize?: number;
   id: string;
   slug: string;
   /** SEO landing page, the only URL of the exam meant to rank. */
@@ -249,18 +251,20 @@ export interface ExamV2Config {
   };
 }
 
-/** One in-progress or finished full-length test. */
+export type SessionLength = "full" | "half" | "blocks";
+
+/** One in-progress or finished practice test. */
 export interface TestSessionV2 {
   /** Untimed practice is chosen before the first module starts. */
   timing?: "standard" | "untimed";
-  /** Half-length practice (every other item, half the time), chosen before the first module starts. */
-  length?: "full" | "half";
+  /** A saved session without a length uses the original full-length format. */
+  length?: SessionLength;
   key: string;
   examId: string;
   testNumber: number;
   startedAt: string;
   completedAt?: string;
-  /** Index into the flattened module list (section x module). */
+  /** Index into this session's stages (one per module or practice block). */
   stage: number;
   /** Phase within the current stage. */
   phase: "intro" | "questions" | "review" | "break";
@@ -298,8 +302,8 @@ export interface SectionResult {
 
 export interface TestResultV2 {
   timing?: "standard" | "untimed";
-  /** A half-length sitting: section scores are estimated from half the items. */
-  length?: "full" | "half";
+  /** Only half-length sittings estimate section scores from a subset of the form. */
+  length?: SessionLength;
   key: string;
   examId: string;
   testNumber: number;

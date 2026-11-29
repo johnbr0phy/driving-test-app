@@ -17,6 +17,17 @@ export const FI: V2UiTranslation = {
   },
 
   runner: {
+    blockOf: (n: number, total?: number) => total === undefined ? `Jakso ${n}` : `Jakso ${n}/${total}`,
+    blockComplete: (n: number) => `Jakso ${n} suoritettu`,
+    practiceFormat: "Harjoittelutapa",
+    questionBlocks: (n: number) => `${n} kysymyksen jaksot`,
+    fullTest: (n: number) => `Koko testi (${kys(n)})`,
+    blockAutoSubmit: "Kun aika loppuu, jakson vastaukset lähetetään automaattisesti.",
+    saveAndExit: "Tallenna ja poistu",
+    startBlock: (n: number) => `Aloita jakso ${n}`,
+    resumeBlock: (n: number, total?: number) => total === undefined ? `Jatka jaksoa ${n}` : `Jatka jaksoa ${n}/${total}`,
+    submitBlock: "Lähetä jakson vastaukset",
+
     loadingTest: "Ladataan testiäsi...",
     exitTest: "Poistu testistä",
     moduleTitle: (section: string, module: number) => `${section} · Moduuli ${module}`,

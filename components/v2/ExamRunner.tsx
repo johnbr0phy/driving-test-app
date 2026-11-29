@@ -10,7 +10,7 @@ import { Flag, ChevronLeft, ChevronRight, Calculator as CalcIcon, BookOpen, X, S
 import { ExamV2Config, StageState, TestSessionV2, AnswerValue } from "@/lib/v2/types";
 import { getBank, getQuestionIndex, getStimulus } from "@/lib/v2/bank";
 import { stagesOf, v2Routes } from "@/lib/v2/registry";
-import { createSession, remainingNow, resolveAdaptive, scoreSession, sessionKey, stageTimeLimit, withLength } from "@/lib/v2/session";
+import { createSession, remainingNow, resolveAdaptive, scoreSession, sessionKey, sessionStagesOf, stageAccuracy, stageTimeLimit, withLength } from "@/lib/v2/session";
 import { isAnswered, isComplete } from "@/lib/v2/grading";
 import { useV2Store } from "@/store/useV2Store";
 import { useHydration } from "@/hooks/useHydration";
@@ -41,7 +41,8 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
 
   const bank = useMemo(() => getBank(exam.id).questions, [exam.id]);
   const byId = useMemo(() => getQuestionIndex(exam.id), [exam.id]);
-  const stageDefs = useMemo(() => stagesOf(exam), [exam]);
+  const stageDefs = useMemo(() => sessionStagesOf(exam, session?.length), [exam, session?.length]);
+  const blocks = session?.length === "blocks";
 
   const [tool, setTool] = useState<"none" | "calc" | "ref" | "palette">("none");
   const [eliminator, setEliminator] = useState(false);
@@ -76,6 +77,26 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
     [update]
   );
 
+  // Short practice waits for an explicit restart after leaving the page.
+  const pauseBlock = useCallback(() => {
+    const saved = useV2Store.getState().sessions[key];
+    if (saved?.length !== "blocks" || (saved.phase !== "questions" && saved.phase !== "review")) return;
+    putSession({
+      ...saved,
+      phase: "intro",
+      stages: saved.stages.map((st, i) => i === saved.stage ? { ...st, remaining: remainingNow(st), runningSince: undefined } : st),
+    });
+  }, [key, putSession]);
+
+  useEffect(() => {
+    if (!blocks) return;
+    window.addEventListener("pagehide", pauseBlock);
+    return () => {
+      window.removeEventListener("pagehide", pauseBlock);
+      pauseBlock();
+    };
+  }, [blocks, pauseBlock]);
+
   const stage = session?.stages[session.stage];
   const def = session ? stageDefs[session.stage] : undefined;
   const question = stage ? byId.get(stage.questionIds[stage.current]) : undefined;
@@ -101,7 +122,7 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
     setTool("none");
     setConfirm(null);
     const cur = useV2Store.getState().sessions[key];
-    if (!cur) return;
+    if (!cur || (cur.phase !== "questions" && cur.phase !== "review")) return;
     const st = cur.stages[cur.stage];
     const closed: StageState = { ...st, remaining: remainingNow(st), runningSince: undefined, submittedAt: new Date().toISOString() };
     const stages = cur.stages.map((x, i) => (i === cur.stage ? closed : x));
@@ -152,7 +173,7 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
 
   const total = stage.questionIds.length;
   const answeredCount = stage.questionIds.filter((id) => isAnswered(stage.answers[id])).length;
-  const stageTitle = def.section.modules.length > 1 ? t.moduleTitle(def.section.name, def.module.module) : def.section.name;
+  const stageTitle = blocks ? t.blockOf(session.stage + 1, session.stages.length) : def.section.modules.length > 1 ? t.moduleTitle(def.section.name, def.module.module) : def.section.name;
   const limit = stageTimeLimit(def.module.timeLimit, session.length);
   const timed = limit > 0 && session.timing !== "untimed";
   const linear = !!def.section.linear;
@@ -201,7 +222,8 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
   }
 
   function exitAndPause() {
-    update((s) => ({
+    if (blocks) pauseBlock();
+    else update((s) => ({
       ...s,
       stages: s.stages.map((st, i) => (i === s.stage && st.runningSince ? { ...st, remaining: remainingNow(st), runningSince: undefined } : st)),
     }));
@@ -216,13 +238,21 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
 
   // ---------- Intro ----------
   if (session.phase === "intro") {
-    const isResume = timed && stage.runningSince === undefined && stage.remaining < limit;
+    const isResume = (timed && stage.runningSince === undefined && stage.remaining < limit) || (blocks && (stage.current > 0 || answeredCount > 0 || stage.flagged.length > 0 || Object.keys(stage.eliminated).length > 0));
+    const previous = blocks && !isResume ? session.stages[session.stage - 1] : undefined;
+    const fullQuestionCount = stagesOf(exam).reduce((sum, { module }) => sum + module.questionCount, 0);
     return (
       <FocusMode className="v2-focus">
         <TopBar title={exam.shortName} onExit={() => setConfirm("exit")} />
         <div className="v2-scroll">
           <div className="mx-auto max-w-2xl px-4 py-8">
-            <div className="text-sm font-semibold uppercase tracking-wide text-brand-dark">{t.sectionOf(exam.sections.findIndex((s) => s.key === def.section.key) + 1, exam.sections.length)}</div>
+            {previous && (
+              <div className="mb-6 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-4">
+                <h2 className="font-bold">{t.blockComplete(session.stage)}</h2>
+                <p className="mt-1 text-lg tabular-nums">{ui.results.correctOfTotal(Math.round(stageAccuracy(previous, byId) * previous.questionIds.length), previous.questionIds.length)}</p>
+              </div>
+            )}
+            <div className="text-sm font-semibold uppercase tracking-wide text-brand-dark">{blocks ? def.section.name : t.sectionOf(exam.sections.findIndex((s) => s.key === def.section.key) + 1, exam.sections.length)}</div>
             <h1 className="mt-1 text-2xl font-bold md:text-3xl">{stageTitle}</h1>
             <div className="mt-3 flex flex-wrap gap-2 text-sm">
               <span className="rounded-full bg-gray-100 dark:bg-gray-800 px-3 py-1 font-semibold">{t.questionCount(total)}</span>
@@ -239,12 +269,24 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
               )}
               {linear && <span className="rounded-full bg-amber-50 dark:bg-amber-950 px-3 py-1 font-semibold text-amber-800 dark:text-amber-300">{t.noGoingBack}</span>}
             </div>
-            {session.stage === 0 && stage.remaining === limit && !stage.runningSince && stage.current === 0 && Object.keys(stage.answers).length === 0 && (
+            {session.stage === 0 && !isResume && stage.remaining === limit && !stage.runningSince && stage.current === 0 && Object.keys(stage.answers).length === 0 && (
               <div className="mt-4 space-y-2 text-sm">
-                <label className="flex items-center gap-2">
+                {exam.practiceBlockSize && session.length !== "half" ? (
+                  <fieldset className="space-y-2">
+                    <legend className="mb-1 font-semibold">{t.practiceFormat}</legend>
+                    <label className="flex items-center gap-2">
+                      <input type="radio" name="practice-format" checked={blocks} onChange={() => update((s) => withLength(exam, bank, s, "blocks"))} />
+                      {t.questionBlocks(exam.practiceBlockSize)}
+                    </label>
+                    <label className="flex items-center gap-2">
+                      <input type="radio" name="practice-format" checked={!blocks} onChange={() => update((s) => withLength(exam, bank, s, "full"))} />
+                      {t.fullTest(fullQuestionCount)}
+                    </label>
+                  </fieldset>
+                ) : <label className="flex items-center gap-2">
                   <input type="checkbox" checked={session.length === "half"} onChange={(e) => update((s) => withLength(exam, bank, s, e.target.checked ? "half" : "full"))} />
                   {t.halfLengthPractice}
-                </label>
+                </label>}
                 {stagesOf(exam).some(({ module }) => module.timeLimit > 0) && (
                   <label className="flex items-center gap-2">
                     <input type="checkbox" checked={session.timing === "untimed"} onChange={(e) => update((s) => ({ ...s, timing: e.target.checked ? "untimed" : "standard" }))} />
@@ -263,14 +305,15 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
                 ) : (
                   <li>{t.freeRule}</li>
                 )}
-                {timed && <li>{t.autoSubmit}</li>}
+                {timed && <li>{blocks ? t.blockAutoSubmit : t.autoSubmit}</li>}
               </ul>
             </div>
           </div>
         </div>
         <BottomBar>
-          <button type="button" onClick={startModule} className="v2-tap mx-auto w-full rounded-xl bg-brand text-base font-bold text-white md:max-w-xs">
-            {isResume ? t.resumeModule : t.startModule}
+          {previous && <button type="button" onClick={exitAndPause} className="v2-tap flex-1 rounded-xl border-2 border-gray-300 dark:border-gray-700 font-semibold">{t.saveAndExit}</button>}
+          <button type="button" onClick={startModule} className={`v2-tap rounded-xl bg-brand text-base font-bold text-white ${previous ? "flex-1" : "mx-auto w-full md:max-w-xs"}`}>
+            {blocks ? (isResume ? t.resumeBlock(session.stage + 1) : t.startBlock(session.stage + 1)) : isResume ? t.resumeModule : t.startModule}
           </button>
         </BottomBar>
         {confirm === "exit" && <Confirm title={t.leaveTitle} body={t.leaveBodyIntro} okLabel={t.leave} onOk={exitAndPause} onCancel={() => setConfirm(null)} />}
@@ -321,7 +364,7 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
             {ui.common.back}
           </button>
           <button type="button" onClick={() => (unanswered > 0 ? setConfirm("submit") : submitStage())} className="v2-tap flex-1 rounded-xl bg-brand text-base font-bold text-white">
-            {t.submitModule}
+            {blocks ? t.submitBlock : t.submitModule}
           </button>
         </BottomBar>
         {confirm === "submit" && <Confirm title={t.unansweredCount(unanswered)} body={t.submitAnywayBody} okLabel={t.submit} onOk={submitStage} onCancel={() => setConfirm(null)} />}
@@ -403,7 +446,7 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
             </div>
             {isLast ? (
               <button type="button" onClick={() => (unanswered > 0 ? setConfirm("submit") : submitStage())} disabled={!answeredHere} className="v2-tap shrink-0 rounded-xl bg-brand px-5 text-base font-bold text-white disabled:opacity-40 md:w-40">
-                {t.submitSection}
+                {blocks ? t.submitBlock : t.submitSection}
               </button>
             ) : (
               <button type="button" onClick={() => goTo(1)} disabled={!answeredHere} className="v2-tap shrink-0 rounded-xl bg-brand px-5 text-base font-bold text-white disabled:opacity-40 md:w-32">
@@ -452,7 +495,7 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
         </Sheet>
       )}
       {confirm === "submit" && <Confirm title={t.unansweredCount(unanswered)} body={t.submitAnywayBody} okLabel={t.submit} onOk={submitStage} onCancel={() => setConfirm(null)} />}
-      {confirm === "exit" && <Confirm title={t.leaveTitle} body={t.leaveBodyQuestions} okLabel={t.leave} onOk={exitAndPause} onCancel={() => setConfirm(null)} />}
+      {confirm === "exit" && <Confirm title={t.leaveTitle} body={blocks ? t.leaveBodyIntro : t.leaveBodyQuestions} okLabel={t.leave} onOk={exitAndPause} onCancel={() => setConfirm(null)} />}
     </FocusMode>
   );
 }

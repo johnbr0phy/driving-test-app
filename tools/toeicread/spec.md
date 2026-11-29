@@ -5,7 +5,9 @@ Exam ID `toeicread`, prefix `TOEICR-`, V2, `/toeic-reading`, landing
 
 Scope: the standard linear TOEIC Listening & Reading exam's Reading section,
 Parts 5 to 7 only. Two original 100-question forms, 75 minutes each, one
-Reading module. Each form contains 30 incomplete sentences, 16 text completion
+Reading module. Default practice splits each form into four consecutive 25-question
+sittings with a score after each. Keep the questions about each passage together.
+The optional full mock uses one 75-minute timer. Each form contains 30 incomplete sentences, 16 text completion
 items on four texts, 29 single-passage items and 25 multiple-passage items.
 Four choices and one best answer. Test 2 is held out of drills.
 

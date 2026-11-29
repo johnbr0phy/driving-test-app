@@ -133,9 +133,13 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
                 {s.scaled}{scale.max === 100 && scale.min === 0 ? "%" : ""}{" "}
                 {scale.band > 0 && <span className="text-sm font-semibold text-gray-500 dark:text-gray-400">{t.scoreBand(Math.max(scale.min, s.scaled - scale.band), Math.min(scale.max, s.scaled + scale.band))}</span>}
               </div>
-              <div className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+              {result.length === "blocks" ? (
+                <ul className="mt-2 space-y-1 text-sm text-gray-600 dark:text-gray-300">
+                  {s.byModule.map((block, i) => <li key={i}>{ui.dashboard.rowLabel(ui.runner.blockOf(i + 1), t.correctOfTotal(block.raw, block.total))}</li>)}
+                </ul>
+              ) : <div className="mt-1 text-xs text-gray-500 dark:text-gray-400">
                 {s.byModule.map((m) => t.moduleLine(m.module, m.variant, m.raw, m.total)).join(" · ")}
-              </div>
+              </div>}
               {capped && (
                 <p className="mt-2 text-xs font-medium text-amber-800 dark:text-amber-300">
                   {t.cappedNote(scale.max, Math.round((def.modules.find((m) => m.adaptive)?.adaptive?.threshold ?? 0.6) * 100), def.scale.max)}

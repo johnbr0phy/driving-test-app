@@ -4957,7 +4957,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     ],
     basedOn: "IIBC's standard TOEIC Listening & Reading Test Format and Content and ETS's test overview, checked November 29, 2026",
     source: { name: "IIBC: Test Format and Content", url: "https://www.iibc-global.org/english/toeic/test/lr/about/format.html" },
-    tigertest: "Tigertest has 200 original questions across two 100-question Reading forms and six drills. The drills reuse Test 1; Test 2 is held out. Goals are personal practice targets. Listening, Speaking, Writing and adaptive institutional testing are not covered. TOEIC is a registered trademark of ETS, which does not sponsor or endorse Tigertest.",
+    tigertest: "Tigertest has two Reading tests of 100 original questions each. Take 25 questions at a time and see your score after each sitting, or choose a full 75-minute mock. The six drills reuse Test 1. Test 2 has its own questions. Goals are personal practice targets. Listening, Speaking, Writing and adaptive institutional testing are not covered. TOEIC is a registered trademark of ETS, which does not sponsor or endorse Tigertest.",
   },
   toeflread: {
     answer:

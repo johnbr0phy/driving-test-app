@@ -62,7 +62,9 @@ into 4 to 6 training sets. Plan at least eight completable dashboard steps per e
 Keep everyday practice available in shorter, independently startable drills. Use a
 100-question practice test only when the exam owner's current format specifies 100 questions
 for the exam or section being simulated. Record the source in the bank's `sources.md` and
-label the 100-question sitting as a full-length mock.
+label the 100-question sitting as a full-length mock. Where the format allows, split the
+form into shorter sittings by default. Keep each shared passage or case with its questions,
+show a score after each sitting and let the learner return for the next one.
 
 Pick counts from the real exam's published outline (ACS, test plan, content outline). Say which
 outline and revision in a comment on the ExamConfig blueprint. For a bank-only job (a pilot, a

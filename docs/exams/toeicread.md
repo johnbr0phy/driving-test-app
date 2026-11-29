@@ -5,7 +5,7 @@ Route `/toeic-reading`, landing `/toeic-reading-practice-test`, bank
 `data/v2/toeicread/questions.json`, source and build command
 `python3 -I tools/toeicread/build.py`. Question prefix `TOEICR-`, test numbers
 1 and 2; no V1 numeric IDs or state code. Each form contains 100 original
-four-choice questions in one freely navigable `read` module lasting 75 minutes:
+four-choice questions in a single authored `read` module:
 30 Part 5, 16 Part 6 on four texts, 29 Part 7 single-passage items on ten texts,
 and 25 multiple-passage items on two pairs and three triples. Test 2 alone is
 held out. Six drills use all Test 1 questions: grammar 15, vocabulary 15,
@@ -15,9 +15,11 @@ Six drills and two tests give eight completable dashboard steps without Basics.
 
 Scoring uses the identity 0 to 100 table, band 0: practice percent correct,
 equal to raw correct out of 100 on a full form. The result card separately
-shows actual correct/total. The shared optional half-length mode asks 50
-questions in 37 minutes 30 seconds and normalizes correct responses to a
-percentage. Optional untimed practice remains available. Goals are personal
+shows actual correct/total. New attempts default to four consecutive sittings
+of 25 questions. Each sitting keeps whole passages together, lasts 18 minutes
+45 seconds and has its own score. The next clock starts when the learner starts
+that sitting. The full mock covers all 100 in one 75-minute sitting. Either
+format can be taken untimed. Goals are personal
 practice targets; there is no official score conversion, pass standard,
 readiness claim or combined Listening and Reading score. Only standard
 Reading Parts 5 to 7 are covered, not Listening, Speaking, Writing, adaptive

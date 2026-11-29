@@ -12,8 +12,8 @@ import { BarChart3, ChevronRight, Smartphone, Monitor, Pencil, CheckCircle, User
 import { ExamV2Config, TestResultV2 } from "@/lib/v2/types";
 import { goalFor } from "@/lib/v2/goals";
 import { getBank } from "@/lib/v2/bank";
-import { getSectionV2, stagesOf, v2Routes } from "@/lib/v2/registry";
-import { sessionKey } from "@/lib/v2/session";
+import { getSectionV2, v2Routes } from "@/lib/v2/registry";
+import { sessionKey, sessionStagesOf } from "@/lib/v2/session";
 import { drillQuestions, drillStateFor, EMPTY_DRILL } from "@/lib/v2/training";
 import { basicsDone, basicsFor } from "@/lib/v2/basics";
 import { useV2Store, resultsForExam } from "@/store/useV2Store";
@@ -54,7 +54,7 @@ function shortDate(iso: string, examId: string, lang: Language) {
 export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   useTrackDashboardView();
   const routes = v2Routes(exam);
-  const ui = useV2Ui().dashboard;
+  const { dashboard: ui, runner, results: resultLabels } = useV2Ui();
   const heroVariant = useHeroVariant();
   const hydrated = useHydration();
   // Opening this dashboard makes it the current test (the logo's home).
@@ -70,7 +70,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const setGoal = useV2Store((s) => s.setGoal);
   const removeSession = useV2Store((s) => s.removeSession);
   const bank = useMemo(() => getBank(exam.id).questions, [exam.id]);
-  const stageDefs = stagesOf(exam);
   const history = useMemo(() => resultsForExam(results, exam.id), [results, exam.id]);
   const [editingGoal, setEditingGoal] = useState(false);
   const [expandedTest, setExpandedTest] = useState<number | null>(null);
@@ -302,19 +301,22 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
 
           {/* Full-length tests: the desktop simulation */}
           <p className="text-[11px] font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400 mb-2 flex items-center gap-1.5">
-            <Monitor className="h-3.5 w-3.5" /> {ui.desktopHeading}
+            <Monitor className="h-3.5 w-3.5" /> {exam.practiceBlockSize ? resultLabels.practiceTests : ui.desktopHeading}
           </p>
           <div className="mb-6 space-y-1.5">
             {testSteps.map((s, index) => {
               const hasAttempts = s.attempts.length > 0;
               const isExpanded = expandedTest === s.def.number;
-              const def = s.session ? stageDefs[s.session.stage] : undefined;
+              const def = s.session ? sessionStagesOf(exam, s.session.length)[s.session.stage] : undefined;
 
               const adaptive = exam.sections.some((x) => x.modules.some((m) => m.adaptive));
               // One-section exams name their length in questions, not "1 sections".
               const shape = exam.sections.length === 1 ? ui.testShapeQuestions(exam.sections[0].modules.reduce((n, m) => n + m.questionCount, 0)) : ui.testShapeSections(exam.sections.length);
-              let subtitle = ui.testSubtitle(shape, exam.testLength, adaptive, !!s.def.heldOut);
-              if (s.locked) subtitle = ui.testSubtitleLocked(shape, exam.testLength, !!s.def.heldOut);
+              const practiceShape = exam.practiceBlockSize ? runner.questionBlocks(exam.practiceBlockSize) : shape;
+              const practiceLength = exam.practiceBlockSize ? runner.fullTest(exam.sections[0].modules[0].questionCount) : exam.testLength;
+              let subtitle = ui.testSubtitle(practiceShape, practiceLength, adaptive, !!s.def.heldOut);
+              if (s.locked) subtitle = ui.testSubtitleLocked(practiceShape, practiceLength, !!s.def.heldOut);
+              else if (s.session?.length === "blocks") subtitle = runner.resumeBlock(s.session.stage + 1, s.session.stages.length);
               else if (s.session && def) subtitle = ui.testInProgress(def.section.name, def.module.module);
               else if (s.complete && s.best !== null) subtitle = ui.testBestHit(s.best, goal);
               else if (s.best !== null) subtitle = ui.testBestToGo(s.best, goal);

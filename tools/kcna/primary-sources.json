@@ -1,0 +1,354 @@
+{
+  "components": {
+    "url": "https://kubernetes.io/docs/concepts/overview/components/",
+    "fetched": "2026-11-29"
+  },
+  "pods": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "fetched": "2026-11-29"
+  },
+  "deployments": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+    "fetched": "2026-11-29"
+  },
+  "configmap": {
+    "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+    "fetched": "2026-11-29"
+  },
+  "namespaces": {
+    "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+    "fetched": "2026-11-29"
+  },
+  "services": {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+    "fetched": "2026-11-29"
+  },
+  "volumes": {
+    "url": "https://kubernetes.io/docs/concepts/storage/volumes/",
+    "fetched": "2026-11-29"
+  },
+  "probes": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+    "fetched": "2026-11-29"
+  },
+  "rbac": {
+    "url": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "fetched": "2026-11-29"
+  },
+  "networkpolicy": {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+    "fetched": "2026-11-29"
+  },
+  "gitops": {
+    "url": "https://opengitops.dev/",
+    "fetched": "2026-11-29"
+  },
+  "logs": {
+    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_logs/",
+    "fetched": "2026-11-29"
+  },
+  "metrics": {
+    "url": "https://prometheus.io/docs/concepts/metric_types/",
+    "fetched": "2026-11-29"
+  },
+  "traces": {
+    "url": "https://opentelemetry.io/docs/concepts/signals/traces/",
+    "fetched": "2026-11-29"
+  },
+  "microservices": {
+    "url": "https://glossary.cncf.io/microservices-architecture/",
+    "fetched": "2026-11-29"
+  },
+  "secrets": {
+    "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+    "fetched": "2026-11-29"
+  },
+  "quotas": {
+    "url": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+    "fetched": "2026-11-29"
+  },
+  "ingress": {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+    "fetched": "2026-11-29"
+  },
+  "otel_logs": {
+    "url": "https://opentelemetry.io/docs/concepts/signals/logs/",
+    "fetched": "2026-11-29"
+  },
+  "otel_metrics": {
+    "url": "https://opentelemetry.io/docs/concepts/signals/metrics/",
+    "fetched": "2026-11-29"
+  },
+  "otel_profiles": {
+    "url": "https://opentelemetry.io/docs/concepts/signals/profiles/",
+    "fetched": "2026-11-29"
+  },
+  "objects": {
+    "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/",
+    "fetched": "2026-11-29"
+  },
+  "labels": {
+    "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/",
+    "fetched": "2026-11-29"
+  },
+  "annotations": {
+    "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/",
+    "fetched": "2026-11-29"
+  },
+  "names": {
+    "url": "https://kubernetes.io/docs/concepts/overview/working-with-objects/names/",
+    "fetched": "2026-11-29"
+  },
+  "images": {
+    "url": "https://kubernetes.io/docs/concepts/containers/images/",
+    "fetched": "2026-11-29"
+  },
+  "containers": {
+    "url": "https://kubernetes.io/docs/concepts/containers/",
+    "fetched": "2026-11-29"
+  },
+  "runtime": {
+    "url": "https://kubernetes.io/docs/concepts/architecture/cri/",
+    "fetched": "2026-11-29"
+  },
+  "init": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/init-containers/",
+    "fetched": "2026-11-29"
+  },
+  "lifecycle": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+    "fetched": "2026-11-29"
+  },
+  "deployment": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+    "fetched": "2026-11-29"
+  },
+  "replicaset": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/",
+    "fetched": "2026-11-29"
+  },
+  "statefulset": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/",
+    "fetched": "2026-11-29"
+  },
+  "daemonset": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/",
+    "fetched": "2026-11-29"
+  },
+  "job": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/job/",
+    "fetched": "2026-11-29"
+  },
+  "cronjob": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/",
+    "fetched": "2026-11-29"
+  },
+  "resources": {
+    "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+    "fetched": "2026-11-29"
+  },
+  "assign": {
+    "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/",
+    "fetched": "2026-11-29"
+  },
+  "taints": {
+    "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/",
+    "fetched": "2026-11-29"
+  },
+  "nodes": {
+    "url": "https://kubernetes.io/docs/concepts/architecture/nodes/",
+    "fetched": "2026-11-29"
+  },
+  "quota": {
+    "url": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+    "fetched": "2026-11-29"
+  },
+  "service": {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+    "fetched": "2026-11-29"
+  },
+  "dns": {
+    "url": "https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/",
+    "fetched": "2026-11-29"
+  },
+  "pv": {
+    "url": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+    "fetched": "2026-11-29"
+  },
+  "storageclass": {
+    "url": "https://kubernetes.io/docs/concepts/storage/storage-classes/",
+    "fetched": "2026-11-29"
+  },
+  "serviceaccount": {
+    "url": "https://kubernetes.io/docs/concepts/security/service-accounts/",
+    "fetched": "2026-11-29"
+  },
+  "podsecurity": {
+    "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+    "fetched": "2026-11-29"
+  },
+  "logging": {
+    "url": "https://kubernetes.io/docs/concepts/cluster-administration/logging/",
+    "fetched": "2026-11-29"
+  },
+  "kubeconfig": {
+    "url": "https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/",
+    "fetched": "2026-11-29"
+  },
+  "debugpods": {
+    "url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/",
+    "fetched": "2026-11-29"
+  },
+  "debugservices": {
+    "url": "https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/",
+    "fetched": "2026-11-29"
+  },
+  "kubectl": {
+    "url": "https://kubernetes.io/docs/reference/kubectl/quick-reference/",
+    "fetched": "2026-11-29"
+  },
+  "prometheus": {
+    "url": "https://prometheus.io/docs/concepts/metric_types/",
+    "fetched": "2026-11-29"
+  },
+  "otel": {
+    "url": "https://opentelemetry.io/docs/concepts/signals/",
+    "fetched": "2026-11-29"
+  },
+  "oci": {
+    "url": "https://opencontainers.org/about/overview/",
+    "fetched": "2026-11-29"
+  },
+  "cncf": {
+    "url": "https://www.cncf.io/about/who-we-are/",
+    "fetched": "2026-11-29"
+  },
+  "contribute": {
+    "url": "https://kubernetes.io/docs/contribute/",
+    "fetched": "2026-11-29"
+  },
+  "helm": {
+    "url": "https://helm.sh/docs/topics/charts/",
+    "fetched": "2026-11-29"
+  },
+  "helmuse": {
+    "url": "https://helm.sh/docs/intro/using_helm/",
+    "fetched": "2026-11-29"
+  },
+  "otelintro": {
+    "url": "https://opentelemetry.io/docs/what-is-opentelemetry/",
+    "fetched": "2026-11-29"
+  },
+  "otelcollector": {
+    "url": "https://opentelemetry.io/docs/collector/",
+    "fetched": "2026-11-29"
+  },
+  "community": {
+    "url": "https://kubernetes.io/community/",
+    "fetched": "2026-11-29"
+  },
+  "g-continuous-integration": {
+    "url": "https://glossary.cncf.io/continuous-integration/",
+    "fetched": "2026-11-29"
+  },
+  "g-continuous-deployment": {
+    "url": "https://glossary.cncf.io/continuous-deployment/",
+    "fetched": "2026-11-29"
+  },
+  "g-blue-green-deployment": {
+    "url": "https://glossary.cncf.io/blue-green-deployment/",
+    "fetched": "2026-11-29"
+  },
+  "g-canary-deployment": {
+    "url": "https://glossary.cncf.io/canary-deployment/",
+    "fetched": "2026-11-29"
+  },
+  "g-microservices-architecture": {
+    "url": "https://glossary.cncf.io/microservices-architecture/",
+    "fetched": "2026-11-29"
+  },
+  "g-serverless": {
+    "url": "https://glossary.cncf.io/serverless/",
+    "fetched": "2026-11-29"
+  },
+  "g-service-mesh": {
+    "url": "https://glossary.cncf.io/service-mesh/",
+    "fetched": "2026-11-29"
+  },
+  "g-reliability": {
+    "url": "https://glossary.cncf.io/reliability/",
+    "fetched": "2026-11-29"
+  },
+  "g-observability": {
+    "url": "https://glossary.cncf.io/observability/",
+    "fetched": "2026-11-29"
+  },
+  "hpa": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+    "fetched": "2026-11-29"
+  },
+  "disruptions": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions/",
+    "fetched": "2026-11-29"
+  },
+  "access": {
+    "url": "https://kubernetes.io/docs/concepts/security/controlling-access/",
+    "fetched": "2026-11-29"
+  },
+  "securitycontext": {
+    "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "fetched": "2026-11-29"
+  },
+  "networkplugins": {
+    "url": "https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/",
+    "fetched": "2026-11-29"
+  },
+  "sigs": {
+    "url": "https://github.com/kubernetes/community/blob/master/sig-list.md",
+    "fetched": "2026-11-29"
+  },
+  "g-container": {
+    "url": "https://glossary.cncf.io/container/",
+    "fetched": "2026-11-29"
+  },
+  "promoverview": {
+    "url": "https://prometheus.io/docs/introduction/overview/",
+    "fetched": "2026-11-29"
+  },
+  "alertmanager": {
+    "url": "https://prometheus.io/docs/alerting/latest/alertmanager/",
+    "fetched": "2026-11-29"
+  },
+  "g-infrastructure-as-code": {
+    "url": "https://glossary.cncf.io/infrastructure-as-code/",
+    "fetched": "2026-11-29"
+  },
+  "g-devops": {
+    "url": "https://glossary.cncf.io/devops/",
+    "fetched": "2026-11-29"
+  },
+  "g-continuous-delivery": {
+    "url": "https://glossary.cncf.io/continuous-delivery/",
+    "fetched": "2026-11-29"
+  },
+  "g-loosely-coupled-architecture": {
+    "url": "https://glossary.cncf.io/loosely-coupled-architecture/",
+    "fetched": "2026-11-29"
+  },
+  "oci_manifest": {
+    "url": "https://raw.githubusercontent.com/opencontainers/image-spec/main/manifest.md",
+    "fetched": "2026-11-29"
+  },
+  "oci_config": {
+    "url": "https://github.com/opencontainers/image-spec/blob/main/config.md",
+    "fetched": "2026-11-29"
+  },
+  "downward": {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/downward-api/",
+    "fetched": "2026-11-29"
+  },
+  "docs_pr": {
+    "url": "https://kubernetes.io/docs/contribute/new-content/open-a-pr/",
+    "fetched": "2026-11-29"
+  }
+}

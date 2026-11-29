@@ -1,0 +1,194 @@
+[
+  {
+    "questionId": "NYCTLC-SAF-001",
+    "category": "nycSafety",
+    "question": "What continuous period without carrying for-hire passengers resets the TLC daily driving-hour count?",
+    "options": [
+      "Eight consecutive hours",
+      "Six consecutive hours",
+      "Ten consecutive hours",
+      "Twelve consecutive hours"
+    ],
+    "explanation": "TLC Chapter 80 resets the daily ten-hour count after at least eight consecutive hours without transporting passengers for hire. The reset period differs from the daily carrying limit.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-002",
+    "category": "nycSafety",
+    "question": "Which period defines the TLC weekly limit on transporting passengers for hire?",
+    "options": [
+      "Monday through Sunday",
+      "Sunday through Saturday",
+      "Any rolling seven days",
+      "Seven days after shift start"
+    ],
+    "explanation": "TLC Chapter 80 defines the weekly period as Monday through Sunday. It is not a rolling seven-day calculation.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-003",
+    "category": "nycSafety",
+    "question": "After a crash, which personal credentials must a TLC driver show the other party?",
+    "options": [
+      "Chauffeur and TLC licenses",
+      "Registration and inspection sticker",
+      "Base permit and lease agreement",
+      "Insurance card and course certificate"
+    ],
+    "explanation": "The driver must show both licenses and, when applicable, the rate card or vehicle license.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(a)(4)(i)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-004",
+    "category": "nycSafety",
+    "question": "Which insurance details must a TLC driver provide after a collision involving property damage?",
+    "options": [
+      "Carrier name and policy number",
+      "Agent name and premium amount",
+      "Coverage limits and renewal date",
+      "Repair estimate and claim number"
+    ],
+    "explanation": "The required identifying information includes the insurer and policy number, alongside driver and vehicle details.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(a)(4)(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-005",
+    "category": "nycSafety",
+    "question": "Who must receive an immediate collision report from the driver under TLC rules?",
+    "options": [
+      "Vehicle owner",
+      "Insurance adjuster",
+      "Inspection mechanic",
+      "Dispatch passenger"
+    ],
+    "explanation": "A driver involved in a collision must immediately report it to the vehicle owner.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(a)(5)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-006",
+    "category": "nycSafety",
+    "question": "After drinking alcohol, how long must a TLC driver avoid driving or occupying the vehicle?",
+    "options": [
+      "At least six hours",
+      "At least two hours",
+      "At least eight hours",
+      "At least twelve hours"
+    ],
+    "explanation": "The rule bars driving or occupying the vehicle for at least six hours after consuming intoxicating liquor. Impairment remains prohibited afterward.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(b)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-007",
+    "category": "nycSafety",
+    "question": "How does an earlier negative drug test affect a later TLC impaired-driving charge?",
+    "options": [
+      "It provides no exemption",
+      "It bars charges that day",
+      "It postpones any investigation",
+      "It requires a second positive test"
+    ],
+    "explanation": "An impaired-driving charge is independent of previous drug-test results.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(b)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-008",
+    "category": "nycSafety",
+    "question": "What permits TLC to require a drug test outside the regular annual schedule?",
+    "options": [
+      "Reasonable suspicion of unsafe drug use",
+      "Routine expiration of a vehicle lease",
+      "Passenger preference for a new driver",
+      "Transfer between two licensed bases"
+    ],
+    "explanation": "TLC can order testing when it reasonably suspects drug use has made a driver unfit to operate safely.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(c)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-009",
+    "category": "nycSafety",
+    "question": "Which state agency must permit the provider conducting a TLC annual drug test?",
+    "options": [
+      "Department of Health",
+      "Department of Motor Vehicles",
+      "Department of Transportation",
+      "Department of Labor"
+    ],
+    "explanation": "Annual testing requires a TLC-designated provider with the requisite New York State Department of Health permit.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(d)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-010",
+    "category": "nycSafety",
+    "question": "Which drivers are expressly exempt from annual drug testing under TLC Chapter 80?",
+    "options": [
+      "New York City police officers",
+      "Drivers leasing wheelchair vehicles",
+      "Drivers holding commercial licenses",
+      "Drivers working outside rush hour"
+    ],
+    "explanation": "The rule exempts New York City police officers and paratransit drivers; ordinary TLC drivers remain subject to annual testing.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(d)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-011",
+    "category": "nycSafety",
+    "question": "How early can annual drug testing occur before a three-year TLC license expires?",
+    "options": [
+      "Ninety days before expiration",
+      "Thirty days before expiration",
+      "Sixty days before expiration",
+      "One hundred twenty days before expiration"
+    ],
+    "explanation": "Third-year annual testing may occur no earlier than 90 days before the license expiration date.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(d)(5)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-012",
+    "category": "nycSafety",
+    "question": "Which required drug tests must a driver pass to retain a valid TLC license?",
+    "options": [
+      "Annual and for-cause tests",
+      "Annual tests after the first year",
+      "For-cause tests after a collision",
+      "Renewal tests in the third year"
+    ],
+    "explanation": "Drivers must pass every required drug test, including annual testing and testing ordered for cause.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(e)"
+    }
+  }
+]

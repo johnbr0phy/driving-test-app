@@ -8973,6 +8973,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "Federal school bus endorsement, test methods and passing standards in 49 CFR 383.123, 383.133 and 383.135, checked November 2026",
     source: { name: "49 CFR 383.123, Requirements for a school bus endorsement", url: "https://www.ecfr.gov/current/title-49/section-383.123" },
   },
+  nyctlc: {
+    answer: "The New York City TLC Driver License exam tests knowledge from the driver license course and passenger assistance and WAV training. PSI delivers 80 multiple-choice questions on a computer, with up to two hours allowed. Passing requires 56 correct answers, or 70%. Tigertest offers 200 original English questions in four shorter 50-question practice blocks and four topic sets.",
+    rows: [
+      { label: "Real exam", value: "80 multiple-choice questions; computer-based at PSI" },
+      { label: "Time", value: "Up to 120 minutes" },
+      { label: "Pass mark", value: "70%: 56 correct out of 80" },
+      { label: "Practice", value: "200 original English questions; four 50-question tests; four topic sets" },
+      { label: "Topic allocation", value: "Editorial practice counts; TLC publishes no numerical weights" },
+      { label: "Scope", value: "Knowledge practice alongside required classroom and hands-on WAV training" },
+    ],
+    basedOn: "TLC Licensing Education and official driver materials, checked November 28, 2026",
+    source: { name: "NYC TLC Licensing Education", url: "https://www.nyc.gov/site/tlc/drivers/driver-education.page" },
+  },
   flhealth: {
     answer: "Florida's standalone 2-40 Health Agent exam covers health policies, provisions, social insurance, underwriting and Florida law. Pearson's current outline specifies 85 scored questions plus 10 unscored pretest questions in two hours. The handbook sets a 70% pass mark. Tigertest provides four shorter, nonoverlapping 50-question practice tests and four topic sets, using the outline effective January 2026.",
     rows: [

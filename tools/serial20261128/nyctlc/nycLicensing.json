@@ -1,0 +1,578 @@
+[
+  {
+    "questionId": "NYCTLC-LIC-001",
+    "category": "nycLicensing",
+    "question": "A TLC driver changes their email address. When must the Commission receive the update?",
+    "options": [
+      "Within ten days",
+      "Within five days",
+      "Within thirty days",
+      "Within fifteen days"
+    ],
+    "explanation": "TLC Chapter 80 requires address and email changes to be reported within ten days. The reporting deadline is separate from the renewal cycle.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(i)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-002",
+    "category": "nycLicensing",
+    "question": "A public servant demands a gratuity from a TLC driver. Which agencies must receive the report?",
+    "options": [
+      "TLC and NYC DOI",
+      "DMV and NYC DOT",
+      "OATH and NYS DMV",
+      "TLC and Port Authority"
+    ],
+    "explanation": "TLC Chapter 80 requires immediate reporting to both the Commission and the NYC Department of Investigation. A demand is reportable even if the driver does not pay.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(b)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-003",
+    "category": "nycLicensing",
+    "question": "How soon must a driver report a lost TLC license, excluding weekends and holidays?",
+    "options": [
+      "Within 72 hours",
+      "Within 24 hours",
+      "Within seven days",
+      "Within five working days"
+    ],
+    "explanation": "TLC Chapter 80 requires written notice within 72 hours, excluding weekends and holidays. This is the loss-reporting deadline, not the address-change deadline.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-10(a)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-004",
+    "category": "nycLicensing",
+    "question": "What must a driver do when their TLC license becomes unreadable or unrecognizable?",
+    "options": [
+      "Surrender it for replacement",
+      "Keep it with a legible photocopy",
+      "Present it at the next renewal",
+      "Have the base certify a duplicate"
+    ],
+    "explanation": "TLC Chapter 80 requires immediate surrender of an unreadable or unrecognizable license to the Commission for replacement and reissue. A photocopy does not satisfy that duty.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-10(b)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-005",
+    "category": "nycLicensing",
+    "question": "A driver's appearance changes significantly. Who must arrange the new TLC license photograph?",
+    "options": [
+      "TLC at its offices",
+      "DMV at its next renewal",
+      "Base staff at the garage",
+      "Driver at a passport-photo shop"
+    ],
+    "explanation": "The driver must contact the Commission and arrange to have a new photograph taken at its offices. TLC Chapter 80 does not authorize replacing the attached photograph privately.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-10(e)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-006",
+    "category": "nycLicensing",
+    "question": "Which restrictions remain binding when a chauffeur also holds a valid TLC driver license?",
+    "options": [
+      "Restrictions on the chauffeur's license",
+      "Restrictions listed by the base alone",
+      "Restrictions printed on the rate card",
+      "Restrictions on the TLC license alone"
+    ],
+    "explanation": "TLC Chapter 80 expressly requires compliance with all restrictions on the chauffeur's license. Holding a TLC license does not remove those restrictions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-10(c)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-007",
+    "category": "nycLicensing",
+    "question": "A licensed colleague offers to share a Technology System login. Whose credentials must the driver use?",
+    "options": [
+      "Their own individual credentials",
+      "Credentials of the vehicle's owner",
+      "Credentials assigned to the shift",
+      "Their colleague's registered login"
+    ],
+    "explanation": "TLC Chapter 80 prohibits using another driver's TLC license or Technology System login credentials. The prohibition applies even if the colleague is licensed and gives permission.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-11(e)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-008",
+    "category": "nycLicensing",
+    "question": "During a work shift, when may another person occupy a TLC vehicle's driver's seat?",
+    "options": [
+      "In an emergency",
+      "During an unpaid meal break",
+      "While waiting at a taxi stand",
+      "When the base gives permission"
+    ],
+    "explanation": "TLC Chapter 80 allows another person to operate the vehicle or occupy the driver's seat during a work shift only in an emergency. Ordinary breaks and base permission are not listed exceptions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-11(f)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-009",
+    "category": "nycLicensing",
+    "question": "A TLC license expires while renewal is pending. When may the driver resume work?",
+    "options": [
+      "After TLC approves the renewal",
+      "After paying the renewal charge",
+      "After submitting the last document",
+      "After the base verifies the filing"
+    ],
+    "explanation": "An expired license is not valid to drive while the renewal application is pending. TLC Chapter 80 requires Commission approval before it may be used again.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-06(d)(1)-(2); 80-11(b)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-010",
+    "category": "nycLicensing",
+    "question": "New York revokes a driver's chauffeur's license. What must happen to their TLC license?",
+    "options": [
+      "Immediate surrender to TLC",
+      "Temporary storage at the base",
+      "Exchange for a restricted license",
+      "Retention until its printed expiry"
+    ],
+    "explanation": "TLC Chapter 80 requires immediate surrender of the TLC driver license when the New York chauffeur's license or New York driving privileges are revoked. Its printed expiration date does not postpone that duty.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-11(c)(4)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-011",
+    "category": "nycLicensing",
+    "question": "A TLC driver rents a privately registered car. What additional vehicle status is required for fares?",
+    "options": [
+      "TLC licensing for for-hire use",
+      "Base approval for temporary rental",
+      "Rental coverage for business travel",
+      "Driver listing on the rental agreement"
+    ],
+    "explanation": "TLC Chapter 80 prohibits knowingly operating a vehicle for hire unless it is a licensed taxicab, for-hire vehicle or street hail livery. A driver's own TLC license does not license a rental car.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-11(d)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-012",
+    "category": "nycLicensing",
+    "question": "After a criminal conviction, how soon must a TLC licensee send the Commission written notice?",
+    "options": [
+      "Within 15 calendar days",
+      "Within 30 calendar days",
+      "Within ten business days",
+      "Within three business days"
+    ],
+    "explanation": "TLC Chapter 80 requires written notification within 15 calendar days after a criminal conviction. The later duty to supply a certified court disposition is measured from sentencing.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(h)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-013",
+    "category": "nycLicensing",
+    "question": "Which document must a convicted TLC licensee provide within fifteen days after sentencing?",
+    "options": [
+      "Certified certificate of disposition",
+      "Signed account of the court hearing",
+      "Copy of the original arrest report",
+      "Receipt for the criminal court fine"
+    ],
+    "explanation": "TLC Chapter 80 requires a certified copy of the certificate of disposition issued by the court clerk within fifteen days after sentencing. The driver's own account is not the required court document.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(h)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-014",
+    "category": "nycLicensing",
+    "question": "Before TLC personnel examine a vehicle, what must its driver remove from the interior?",
+    "options": [
+      "All currency",
+      "Passenger receipts",
+      "Insurance documents",
+      "Driver identification"
+    ],
+    "explanation": "TLC Chapter 80 requires removal of all currency from the vehicle's interior before Commission personnel examine it. Required vehicle and driver documents must remain available for inspection.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(i)(4)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-015",
+    "category": "nycLicensing",
+    "question": "A rider attempts to use the car to escape a crime. Who must receive an immediate report?",
+    "options": [
+      "Police",
+      "TLC licensing staff",
+      "Vehicle's insurance carrier",
+      "Base compliance manager"
+    ],
+    "explanation": "TLC Chapter 80 requires immediate reporting to police of an attempt to use the vehicle to commit a crime or escape a crime scene. Reporting only to the base does not satisfy this rule.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(l)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-016",
+    "category": "nycLicensing",
+    "question": "An authorized TLC representative asks a driver to identify themselves. Which details are expressly required?",
+    "options": [
+      "Name and license number",
+      "Name and daily trip earnings",
+      "Base name and weekly work hours",
+      "Vehicle owner and lease balance"
+    ],
+    "explanation": "TLC Chapter 80 requires cooperation, including providing the driver's name, license number and documents the driver must possess. Earnings and lease balances are not the identification details listed in this provision.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(j)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-017",
+    "category": "nycLicensing",
+    "question": "Which mailing address makes a communication from TLC sufficient under the driver conduct rules?",
+    "options": [
+      "Last address the driver provided",
+      "Address on the vehicle registration",
+      "Address used for the driver's taxes",
+      "Address of the affiliated base office"
+    ],
+    "explanation": "TLC Chapter 80 says Commission communications are sufficient when sent to the driver's last supplied mailing address. This is why keeping that address current matters.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(i)(3)(i)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-018",
+    "category": "nycLicensing",
+    "question": "Who may receive official city notices for a licensee at the licensee's mailing address?",
+    "options": [
+      "Another person who lives there",
+      "Only the licensee in person",
+      "Any employee of the licensee's base",
+      "Any resident of the same building"
+    ],
+    "explanation": "TLC Chapter 80 permits official notices to be left with a family member or another person who lives at the licensee's mailing address. Living elsewhere in the same building is not the stated qualification.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-04(i)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-019",
+    "category": "nycLicensing",
+    "question": "A suspended TLC license is approaching expiration. What renewal obligation does its holder have?",
+    "options": [
+      "Meet the ordinary renewal requirements",
+      "Wait for suspension to end before filing",
+      "Renew within thirty days after reinstatement",
+      "Obtain a base waiver of the filing deadline"
+    ],
+    "explanation": "TLC Chapter 80 requires a suspended licensee to apply for renewal under the usual renewal provisions. Filing a renewal does not make the suspended license valid for driving.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-06(e)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-020",
+    "category": "nycLicensing",
+    "question": "For a renewed TLC driver license, when does the next three-year term begin?",
+    "options": [
+      "Previous license's expiration date",
+      "Date the renewal form is submitted",
+      "Date the new license is delivered",
+      "Date the renewal payment is processed"
+    ],
+    "explanation": "TLC Chapter 80 measures the renewal term from the previous license's expiration date. Processing or delivery later than that date does not reset the term.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-06(b)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-021",
+    "category": "nycLicensing",
+    "question": "How often per license term may TLC advance expiration because a driver will be unavailable for testing?",
+    "options": [
+      "Once during that term",
+      "Twice during that term",
+      "Once in each calendar year",
+      "Whenever the base confirms travel"
+    ],
+    "explanation": "TLC Chapter 80 allows one request during a license term to advance and reset expiration when the holder will be unavailable for drug testing during the final ninety days. The proper Commission form must be complete and accurate.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-06(c)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-022",
+    "category": "nycLicensing",
+    "question": "How far before expiration must a TLC holder file a completed license renewal application?",
+    "options": [
+      "At least 30 days",
+      "At least 60 days",
+      "At least 15 days",
+      "At least 90 days"
+    ],
+    "explanation": "TLC Chapter 80 requires the completed renewal application at least thirty days before expiration. Later submission risks the review continuing after the license expires.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-06(d)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-023",
+    "category": "nycLicensing",
+    "question": "What is the latest a TLC license holder may submit a late renewal application?",
+    "options": [
+      "180 days after expiration",
+      "90 days after expiration",
+      "One year after expiration",
+      "30 days after expiration"
+    ],
+    "explanation": "TLC Chapter 80 permits a late renewal application up to 180 days after expiration. The expired license remains invalid for driving until renewal is approved.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-06(d)(2),(4)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-024",
+    "category": "nycLicensing",
+    "question": "At renewal, how old may the required defensive-driving course completion certificate be at most?",
+    "options": [
+      "Three years",
+      "Eighteen months",
+      "Two years",
+      "Four years"
+    ],
+    "explanation": "TLC Chapter 80 requires a defensive-driving certificate issued no more than three years before the renewal application date. The course must be approved by New York State DMV.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-04(j)(1)(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-025",
+    "category": "nycLicensing",
+    "question": "A renewing driver previously completed and certified trafficking-awareness training. What may replace repeating that training?",
+    "options": [
+      "Review approved materials and certify it",
+      "Submit the original certificate again",
+      "Obtain a base manager's yearly attestation",
+      "Attend a general defensive-driving class"
+    ],
+    "explanation": "TLC Chapter 80 allows qualifying drivers to obtain and review the Commission's continuing sex-trafficking-awareness materials and certify doing so. Prior completion alone does not satisfy the continuing requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-04(j)(7)(iii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-026",
+    "category": "nycLicensing",
+    "question": "A driver's chauffeur-license status changes while renewal is pending. Who must be informed?",
+    "options": [
+      "TLC Chairperson",
+      "Vehicle inspection station",
+      "Insurance claims department",
+      "Defensive-driving course provider"
+    ],
+    "explanation": "TLC Chapter 80 requires applicants to tell the Chairperson about material changes while an application is pending. A change in chauffeur's license status is explicitly included.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-04(o)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-027",
+    "category": "nycLicensing",
+    "question": "For good cause, who may select the physician for a TLC fitness examination?",
+    "options": [
+      "Taxi and Limousine Commission",
+      "Driver's affiliated dispatch base",
+      "Vehicle owner's insurance company",
+      "New York City Department of Finance"
+    ],
+    "explanation": "TLC Chapter 80 permits the Commission to require examination by a licensed physician it chooses. An existing license may be suspended or revoked for failure to undergo a required physical or mental examination.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-04(e)(3)-(4)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-028",
+    "category": "nycLicensing",
+    "question": "Which agency must approve the defensive-driving course used to renew a TLC driver license?",
+    "options": [
+      "New York State DMV",
+      "NYC Department of Transportation",
+      "Port Authority of NY and NJ",
+      "NYC Department of Investigation"
+    ],
+    "explanation": "TLC Chapter 80 requires a New York State DMV-approved defensive-driving course. This differs from other TLC training that must be taken at a TLC-authorized education provider.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-04(j); 80-04(j)(1)(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-029",
+    "category": "nycLicensing",
+    "question": "When must a renewing driver complete the required TLC License Renewal Course?",
+    "options": [
+      "Within 90 days before applying",
+      "Within 30 days after applying",
+      "Within one year before expiration",
+      "Within 180 days after expiration"
+    ],
+    "explanation": "TLC Chapter 80 places the renewal course within the ninety days before the renewal application date. The separate late-renewal window does not replace that course requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-04(j)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-030",
+    "category": "nycLicensing",
+    "question": "Which credential authorizes an issuing jurisdiction's driver to operate its vehicle for prearranged transportation?",
+    "options": [
+      "Qualified Driver's License",
+      "Qualified Vehicle License",
+      "Vehicle's certificate of registration",
+      "Base's dispatch authorization"
+    ],
+    "explanation": "TLC Chapter 80 defines the Qualified Driver's License as the issuing jurisdiction's authorization for its driver. A Qualified Vehicle License applies to the vehicle rather than its driver.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-03(c)(5)-(6)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-031",
+    "category": "nycLicensing",
+    "question": "TLC requests a required document the driver can reasonably obtain. When must it be produced?",
+    "options": [
+      "When the Commission requires it",
+      "At the next scheduled vehicle inspection",
+      "With the driver's next renewal packet",
+      "After a separate tribunal order is issued"
+    ],
+    "explanation": "TLC Chapter 80 requires production of licenses, rate cards, trip records and other required or reasonably obtainable documents when the Commission requires them. The rule does not defer production until renewal.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-12(i)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-032",
+    "category": "nycLicensing",
+    "question": "Which body hears TLC rule violations through its Taxi and Limousine Tribunal?",
+    "options": [
+      "OATH",
+      "New York State DMV",
+      "NYC Department of Finance",
+      "Port Authority Police"
+    ],
+    "explanation": "Chapter 80 identifies the Taxi and Limousine Tribunal at OATH as the tribunal for TLC adjudications. DMV and the Department of Finance handle different matters.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-02(e)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-033",
+    "category": "nycLicensing",
+    "question": "An out-of-state chauffeur has suspended New York driving privileges. Where may they accept NYC for-hire work?",
+    "options": [
+      "Neither in taxis nor for-hire vehicles",
+      "In vehicles registered outside New York",
+      "In cars dispatched by their existing base",
+      "In liveries but not in yellow taxicabs"
+    ],
+    "explanation": "TLC Chapter 80 prohibits driving a taxicab, for-hire vehicle or street hail livery when New York driving privileges are suspended or revoked. An out-of-state chauffeur's license does not override that prohibition.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-11(c)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-034",
+    "category": "nycLicensing",
+    "question": "A driver claims workers' compensation for an injury preventing driving. Where must their TLC license go?",
+    "options": [
+      "To the Commission",
+      "To the vehicle owner",
+      "To the compensation insurer",
+      "To the driver's affiliated base"
+    ],
+    "explanation": "TLC Chapter 80 requires the driver to stop for-hire driving and surrender the license to the Commission when claiming workers' compensation for an injury preventing that work. Merely leaving it at the base does not satisfy the rule.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(b)(1)(i)-(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-035",
+    "category": "nycLicensing",
+    "question": "After a disabling work injury, what documentation permits TLC to return the surrendered license?",
+    "options": [
+      "Recovery and compensation benefits ended",
+      "Recovery and a new vehicle lease signed",
+      "Benefits reduced and a base shift offered",
+      "Medical treatment finished and renewal filed"
+    ],
+    "explanation": "TLC Chapter 80 requires documentation that the driver has recovered and is no longer receiving workers' compensation benefits. A base's offer of work does not establish those conditions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(b)(2)(i)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-LIC-036",
+    "category": "nycLicensing",
+    "question": "Which vehicle group is covered by the unified TLC Driver License in Chapter 80?",
+    "options": [
+      "Taxis, street hail liveries and FHVs",
+      "Taxis, school buses and commuter vans",
+      "Liveries, transit buses and rental trucks",
+      "FHVs, ambulances and municipal buses"
+    ],
+    "explanation": "Chapter 80 defines the TLC Driver License as a license to drive taxicabs, street hail liveries and for-hire vehicles. It is not a general commercial license for buses and trucks.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-03(c)(4)"
+    }
+  }
+]

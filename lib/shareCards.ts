@@ -130,6 +130,7 @@ const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
   "schoolbus": { color: "hsl(12, 14%, 46%)", tint: "hsl(12, 14%, 95%)" },
   "sgpgi": { color: "hsl(248, 85%, 40%)", tint: "hsl(248, 40%, 96%)" },
   "sgm8": { color: "hsl(173, 48%, 30%)", tint: "hsl(173, 40%, 96%)" },
+  "nyctlc": { color: "hsl(27, 5%, 30%)", tint: "hsl(27, 5%, 96%)" },
   "flhealth": { color: "hsl(161, 10%, 40%)", tint: "hsl(161, 10%, 96%)" },
   "mtlptv": { color: "hsl(359, 10%, 48%)", tint: "hsl(359, 10%, 95%)" },
   "txlifeonly": { color: "hsl(238, 6%, 40%)", tint: "hsl(238, 6%, 95%)" },

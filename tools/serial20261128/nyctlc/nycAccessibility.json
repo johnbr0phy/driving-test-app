@@ -1,0 +1,34 @@
+[
+  {
+    "questionId": "NYCTLC-ACC-001",
+    "category": "nycAccessibility",
+    "question": "According to TLC's WAV guide, where does the passenger's lap belt connect?",
+    "options": [
+      "Back securements",
+      "Front securements",
+      "Wheelchair armrests",
+      "Vehicle door pillars"
+    ],
+    "explanation": "TLC's WAV securement guide connects the lap belt to the back securements. The wheelchair attachments and passenger restraints serve different functions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/driver-ed/wav-securement-howto-print-english.pdf",
+      "locator": "WAV securement pamphlet, step 9"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-002",
+    "category": "nycAccessibility",
+    "question": "Where does required assistance end when a wheelchair user leaves an accessible taxi?",
+    "options": [
+      "Curbside beside the vehicle",
+      "Entrance of the destination building",
+      "First step inside the building",
+      "Building's staffed reception desk"
+    ],
+    "explanation": "TLC Chapter 80 requires assistance exiting the vehicle to the curbside. This rule does not define a building-door or reception escort service.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(a)(6)(iv)"
+    }
+  }
+]

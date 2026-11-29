@@ -1,0 +1,354 @@
+[
+  {
+    "questionId": "NYCTLC-GEO-001",
+    "category": "nycGeography",
+    "question": "A trip crosses the Williamsburg Bridge between Brooklyn and Manhattan. Which river lies below?",
+    "options": [
+      "East River",
+      "Hudson River",
+      "Harlem River",
+      "Bronx River"
+    ],
+    "explanation": "NYC DOT identifies the Williamsburg Bridge as an East River crossing between Manhattan and Brooklyn. The Hudson separates Manhattan from New Jersey.",
+    "source": {
+      "url": "https://www.nyc.gov/html/dot/html/infrastructure/williamsburg-bridge.shtml",
+      "locator": "DOT Williamsburg Bridge, About the Bridge"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-002",
+    "category": "nycGeography",
+    "question": "A passenger gives a Brooklyn destination using its county name. Which county should the driver recognize?",
+    "options": [
+      "Kings County",
+      "Richmond County",
+      "New York County",
+      "Nassau County"
+    ],
+    "explanation": "The TLC study guide pairs Brooklyn with Kings County. Richmond County is Staten Island and New York County is Manhattan.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/driver_education_study_guide.pdf",
+      "locator": "Study guide PDF page 2, Boroughs and Counties"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-003",
+    "category": "nycGeography",
+    "question": "A passenger requests the 59th Street Bridge. Which crossing should the driver recognize?",
+    "options": [
+      "Ed Koch Queensboro Bridge",
+      "Robert F. Kennedy Bridge",
+      "Bronx-Whitestone Bridge",
+      "Alexander Hamilton Bridge"
+    ],
+    "explanation": "NYC DOT identifies the Ed Koch Queensboro Bridge as the 59th Street Bridge. It connects Manhattan and Queens.",
+    "source": {
+      "url": "https://www.nyc.gov/html/dot/html/infrastructure/queensboro-bridge.shtml",
+      "locator": "About the Bridge, first paragraph"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-004",
+    "category": "nycGeography",
+    "question": "Which bridge directly links Chinatown in Lower Manhattan with Downtown Brooklyn across the river?",
+    "options": [
+      "Manhattan Bridge",
+      "Williamsburg Bridge",
+      "Queensboro Bridge",
+      "Robert F. Kennedy Bridge"
+    ],
+    "explanation": "NYC DOT places the Manhattan Bridge between Chinatown and Downtown Brooklyn. Its Manhattan approach is farther downtown than the Williamsburg Bridge.",
+    "source": {
+      "url": "https://www.nyc.gov/html/dot/html/infrastructure/manhattan-bridge.shtml",
+      "locator": "About the Bridge, first paragraph"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-005",
+    "category": "nycGeography",
+    "question": "The Brooklyn Bridge connects Lower Manhattan with which neighborhood on its opposite side?",
+    "options": [
+      "Brooklyn Heights",
+      "Long Island City",
+      "Downtown Flushing",
+      "Greenpoint"
+    ],
+    "explanation": "NYC DOT describes the Brooklyn Bridge as connecting Lower Manhattan and Brooklyn Heights. Long Island City is in Queens.",
+    "source": {
+      "url": "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml",
+      "locator": "About the Bridge, first paragraph"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-006",
+    "category": "nycGeography",
+    "question": "A driver crosses the Verrazzano-Narrows Bridge. Which pair of boroughs does this crossing connect?",
+    "options": [
+      "Brooklyn and Staten Island",
+      "Manhattan and Staten Island",
+      "Brooklyn and the Bronx",
+      "Manhattan and Brooklyn"
+    ],
+    "explanation": "MTA identifies the bridge endpoints as Fort Hamilton in Brooklyn and Fort Wadsworth in Staten Island. It joins the Staten Island Expressway on the island side.",
+    "source": {
+      "url": "https://www.mta.info/agency/bridges-and-tunnels/verrazzano-narrows-bridge",
+      "locator": "Final two paragraphs, borough and highway connections"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-007",
+    "category": "nycGeography",
+    "question": "A passenger uses the former name for the Hugh L. Carey Tunnel. What is it?",
+    "options": [
+      "Brooklyn-Battery Tunnel",
+      "Queens-Midtown Tunnel",
+      "Lincoln Tunnel",
+      "Holland Tunnel"
+    ],
+    "explanation": "MTA identifies Brooklyn-Battery Tunnel as the former name of the Hugh L. Carey Tunnel. The Queens-Midtown Tunnel serves a different borough connection.",
+    "source": {
+      "url": "https://www.mta.info/agency/bridges-and-tunnels/hugh-l-carey-tunnel",
+      "locator": "Opening paragraph"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-008",
+    "category": "nycGeography",
+    "question": "After leaving Manhattan through the Queens-Midtown Tunnel, which Queens neighborhood contains the tunnel portal?",
+    "options": [
+      "Hunters Point",
+      "Jackson Heights",
+      "Forest Hills",
+      "College Point"
+    ],
+    "explanation": "MTA places the Queens portal in Hunters Point, within Long Island City. The tunnel connects this area with Midtown Manhattan.",
+    "source": {
+      "url": "https://www.mta.info/agency/bridges-and-tunnels/queens-midtown-tunnel",
+      "locator": "Final paragraph"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-009",
+    "category": "nycGeography",
+    "question": "Which major sports venue is reached from Manhattan using the Macombs Dam Bridge?",
+    "options": [
+      "Yankee Stadium",
+      "Citi Field",
+      "Barclays Center",
+      "Madison Square Garden"
+    ],
+    "explanation": "NYC DOT identifies the Macombs Dam Bridge as a major route from Manhattan to Yankee Stadium. Its Bronx end reaches East 161st Street and Jerome Avenue.",
+    "source": {
+      "url": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-harlem.shtml",
+      "locator": "Macombs Dam Bridge, opening paragraph"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-010",
+    "category": "nycGeography",
+    "question": "Which neighborhoods lie at the two ends of the University Heights Bridge crossing?",
+    "options": [
+      "Inwood and University Heights",
+      "Harlem and Mott Haven",
+      "Washington Heights and Highbridge",
+      "East Harlem and Port Morris"
+    ],
+    "explanation": "NYC DOT places the bridge between West 207th Street in Inwood and West Fordham Road in University Heights. It is north of the Washington and Alexander Hamilton bridges.",
+    "source": {
+      "url": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-harlem.shtml",
+      "locator": "West 207th Street/University Heights Bridge, opening paragraph"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-011",
+    "category": "nycGeography",
+    "question": "In which direction does the Third Avenue Bridge carry vehicles across the Harlem River?",
+    "options": [
+      "Bronx toward Manhattan",
+      "Manhattan toward Bronx",
+      "Queens toward Manhattan",
+      "Manhattan toward Queens"
+    ],
+    "explanation": "NYC DOT states that the Third Avenue Bridge carries traffic south from the Bronx into Manhattan. It is not a northbound crossing.",
+    "source": {
+      "url": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-harlem.shtml",
+      "locator": "Third Avenue Bridge, paragraph describing southbound traffic"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-012",
+    "category": "nycGeography",
+    "question": "A route crosses the Throgs Neck Bridge. Which boroughs lie at its two ends?",
+    "options": [
+      "Bronx and Queens",
+      "Bronx and Manhattan",
+      "Brooklyn and Queens",
+      "Queens and Staten Island"
+    ],
+    "explanation": "MTA describes the Throgs Neck Bridge as a Bronx-Queens crossing. Fort Schuyler is on its Bronx side and Fort Totten is on its Queens side.",
+    "source": {
+      "url": "https://www.mta.info/agency/bridges-and-tunnels/throgs-neck-bridge",
+      "locator": "Opening and final paragraphs"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-013",
+    "category": "nycGeography",
+    "question": "Where should a driver locate Grand Central Terminal's main entrance on East 42nd Street?",
+    "options": [
+      "Park Avenue",
+      "Madison Avenue",
+      "Third Avenue",
+      "Lexington Avenue"
+    ],
+    "explanation": "Grand Central Terminal lists its main entrance at 89 East 42nd Street at Park Avenue. This is the terminal entrance, not a different station entrance nearby.",
+    "source": {
+      "url": "https://grandcentralterminal.com/",
+      "locator": "Getting to the Terminal, Directions"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-014",
+    "category": "nycGeography",
+    "question": "Which street has the visitor entrance for passengers going to the Empire State Building Observation Deck?",
+    "options": [
+      "West 34th Street",
+      "West 42nd Street",
+      "East 23rd Street",
+      "East 50th Street"
+    ],
+    "explanation": "The Observation Deck entrance is at 20 West 34th Street between Fifth and Sixth avenues. The building also has a Fifth Avenue address.",
+    "source": {
+      "url": "https://www.esbnyc.com/visit/when-visit",
+      "locator": "Where Is the Empire State Building? and entrance FAQ"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-015",
+    "category": "nycGeography",
+    "question": "In which Manhattan neighborhood is the Metropolitan Museum of Art's main Fifth Avenue building?",
+    "options": [
+      "Upper East Side",
+      "Upper West Side",
+      "Murray Hill",
+      "Washington Heights"
+    ],
+    "explanation": "The Metropolitan Museum places its Fifth Avenue building on the Upper East Side, bordering Central Park. The Met Cloisters is a separate location.",
+    "source": {
+      "url": "https://www.metmuseum.org/plan-your-visit",
+      "locator": "Location, Hours and Directions, Getting There"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-016",
+    "category": "nycGeography",
+    "question": "A passenger requests the Whitney Museum of American Art. Which street has its main address?",
+    "options": [
+      "Gansevoort Street",
+      "Washington Street",
+      "Greenwich Street",
+      "Hudson Street"
+    ],
+    "explanation": "The Whitney lists its address and car-service arrival point as 99 Gansevoort Street. Nearby Hudson Street is suggested for hailing a cab, not the museum address.",
+    "source": {
+      "url": "https://whitney.org/visit",
+      "locator": "Location, Address and Taxis"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-017",
+    "category": "nycGeography",
+    "question": "Which borough contains John F. Kennedy International Airport, beside Jamaica Bay in New York City?",
+    "options": [
+      "Queens",
+      "Brooklyn",
+      "Staten Island",
+      "Manhattan"
+    ],
+    "explanation": "The Port Authority places JFK in southeastern Queens on Jamaica Bay. It is within New York City.",
+    "source": {
+      "url": "https://www.panynj.gov/content/dam/airports/statistics/statistics-general-info/annual-atr/ATR_2024.pdf",
+      "locator": "2024 Airport Traffic Report, printed page 3, JFK Size and Location"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-018",
+    "category": "nycGeography",
+    "question": "Which pair of bays borders LaGuardia Airport in the northwestern part of Queens?",
+    "options": [
+      "Flushing and Bowery bays",
+      "Jamaica and Sheepshead bays",
+      "Newark and Raritan bays",
+      "Little and Pelham bays"
+    ],
+    "explanation": "The Port Authority identifies Flushing and Bowery bays as LaGuardia's waterfront boundaries. Jamaica Bay is associated with JFK.",
+    "source": {
+      "url": "https://www.panynj.gov/content/dam/airports/statistics/statistics-general-info/annual-atr/ATR_2024.pdf",
+      "locator": "2024 Airport Traffic Report, printed page 10, LaGuardia Size and Location"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-019",
+    "category": "nycGeography",
+    "question": "Newark Liberty International Airport occupies land in which two cities in New Jersey?",
+    "options": [
+      "Newark and Elizabeth",
+      "Newark and Jersey City",
+      "Elizabeth and Bayonne",
+      "Jersey City and Hoboken"
+    ],
+    "explanation": "The Port Authority places Newark Liberty Airport in Newark and Elizabeth. It lies in Essex and Union counties.",
+    "source": {
+      "url": "https://www.panynj.gov/content/dam/airports/statistics/statistics-general-info/annual-atr/ATR_2024.pdf",
+      "locator": "2024 Airport Traffic Report, printed page 7, EWR Size and Location"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-020",
+    "category": "nycGeography",
+    "question": "Which street forms the address of the Bronx Zoo's main entrance at number 2300?",
+    "options": [
+      "Southern Boulevard",
+      "Grand Concourse",
+      "White Plains Road",
+      "East Tremont Avenue"
+    ],
+    "explanation": "The Bronx Zoo gives 2300 Southern Boulevard for this entrance. Its separate Bronx River entrance is reached near Bronx River Parkway and Boston Road.",
+    "source": {
+      "url": "https://bronxzoo.com/plan-your-visit/getting-here",
+      "locator": "By Car, For Drivers Using GPS"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-021",
+    "category": "nycGeography",
+    "question": "Which New York Botanical Garden entrance is directly across from the Metro-North Botanical Garden station?",
+    "options": [
+      "Mosholu Entrance",
+      "Everett Garden Gate",
+      "East Gate",
+      "Main Entrance"
+    ],
+    "explanation": "NYBG identifies the Mosholu Entrance as the entrance across from the Botanical Garden station. Its main public entrance is a different entry point.",
+    "source": {
+      "url": "https://www.nybg.org/visit/how-to-get-here/",
+      "locator": "Public Transportation, By Metro-North Railroad; Entry Points, Mosholu Entrance"
+    }
+  },
+  {
+    "questionId": "NYCTLC-GEO-022",
+    "category": "nycGeography",
+    "question": "A passenger wants Carnegie Hall's box office. Which intersection should the driver recognize?",
+    "options": [
+      "57th Street and Seventh Avenue",
+      "59th Street and Fifth Avenue",
+      "53rd Street and Sixth Avenue",
+      "42nd Street and Eighth Avenue"
+    ],
+    "explanation": "Carnegie Hall lists its box office at 57th Street and Seventh Avenue. Its mailing address is 881 Seventh Avenue.",
+    "source": {
+      "url": "https://shop.carnegiehall.org/pages/contact-us",
+      "locator": "Box Office"
+    }
+  }
+]

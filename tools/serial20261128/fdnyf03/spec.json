@@ -6,8 +6,8 @@
   "slug": "fdny-f03",
   "landingPath": "fdny-f03-practice-test",
   "engine": "v1",
-  "bankSize": 100,
-  "questionsPerTest": 25,
+  "bankSize": 200,
+  "questionsPerTest": 50,
   "testCount": 4,
   "passPct": 70,
   "realQuestions": 25,
@@ -19,36 +19,36 @@
       "category": "f03Assembly",
       "segment": "ASM",
       "label": "Assembly Safety and Egress",
-      "count": 7,
-      "pool": 28
+      "count": 14,
+      "pool": 56
     },
     {
       "category": "f03Theatres",
       "segment": "THR",
       "label": "Theatre Fire Precautions",
-      "count": 5,
-      "pool": 20
+      "count": 10,
+      "pool": 40
     },
     {
       "category": "f03Temporary",
       "segment": "TMP",
       "label": "Temporary Assembly Events",
-      "count": 5,
-      "pool": 20
+      "count": 11,
+      "pool": 44
     },
     {
       "category": "f03Protection",
       "segment": "PRO",
       "label": "Fire Protection and Emergency Response",
-      "count": 8,
-      "pool": 32
+      "count": 15,
+      "pool": 60
     }
   ],
   "trainingSizes": [
-    28,
-    20,
-    20,
-    32
+    56,
+    40,
+    44,
+    60
   ],
   "dashboardSteps": 8,
   "priceRegion": "us",
@@ -56,5 +56,5 @@
   "tiger": "ffi",
   "icon": "siren",
   "sourceRevision": "January2026 contact/payment update; substantive2022FireCode",
-  "status": "pilot;fullfactdepthpending"
+  "status": "200-item expansion under independent review"
 }

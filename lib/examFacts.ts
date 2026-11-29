@@ -9069,7 +9069,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Official exam", value: "25 multiple-choice questions in 38 minutes; one correct answer per question" },
       { label: "Pass mark", value: "At least 70%" },
       { label: "Certificate scope", value: "Visual indoor place of assembly safety at designated premises; not testing or repairs" },
-      { label: "Practice format", value: "100 original questions, four untimed 25-question tests and four topic sets in English" },
+      { label: "Practice format", value: "200 original questions, four extended untimed 50-question tests and four topic sets in English" },
       { label: "Topic allocation", value: "Editorial chapter-based coverage; FDNY publishes no official domain weights" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],

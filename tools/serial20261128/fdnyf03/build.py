@@ -5,7 +5,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-POOLS = {'f03Assembly': 28, 'f03Theatres': 20, 'f03Temporary': 20, 'f03Protection': 32}
+POOLS = {'f03Assembly': 56, 'f03Theatres': 40, 'f03Temporary': 44, 'f03Protection': 60}
 PHASES = {'f03Assembly': 0, 'f03Theatres': 1, 'f03Temporary': 2, 'f03Protection': 3}
 
 

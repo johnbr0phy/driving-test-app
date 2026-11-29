@@ -16,9 +16,9 @@ const siteUrl = SITE_URL;
 
 const title = "Free FDNY F-03 Practice Test 2026";
 const metaDescription =
-  "Study for the FDNY F-03 Certificate of Fitness with 100 original questions on assembly safety, egress, theatre precautions, temporary events and fire protection.";
+  "Study for the FDNY F-03 Certificate of Fitness with 200 original questions on assembly safety, egress, theatre precautions, temporary events and fire protection.";
 const description =
-  "Study for the FDNY F-03 Certificate of Fitness with 100 original questions on assembly safety, egress, theatre precautions, temporary events and fire protection.";
+  "Study for the FDNY F-03 Certificate of Fitness with 200 original questions on assembly safety, egress, theatre precautions, temporary events and fire protection.";
 
 export const metadata: Metadata = {
   title,
@@ -55,7 +55,7 @@ const jsonLd = {
       applicationCategory: "EducationalApplication",
       operatingSystem: "Any",
       offers: examOffers("fdnyf03", "USD"),
-      featureList: ["100 original questions", "Four 25-question tests", "Four topic sets", "Answer explanations"],
+      featureList: ["200 original questions", "Four 50-question tests", "Four topic sets", "Answer explanations"],
       publisher: { "@id": `${siteUrl}/#organization` },
     },
     {
@@ -74,12 +74,12 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "What is the FDNY F-03 pass mark?",
-          acceptedAnswer: { "@type": "Answer", text: "FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its 25-question practice tests." },
+          acceptedAnswer: { "@type": "Answer", text: "FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its 50-question practice tests." },
         },
         {
           "@type": "Question",
           name: "How does this practice compare with the official exam?",
-          acceptedAnswer: { "@type": "Answer", text: "Tigertest has 100 original questions across four untimed 25-question tests and four topic sets in English. The question count matches the official exam; the 38-minute limit and touchscreen examination environment are not reproduced. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions." },
+          acceptedAnswer: { "@type": "Answer", text: "Tigertest has 200 original questions across four untimed 50-question tests and four topic sets in English. These extended practice tests are twice the official 25-question exam length; the 38-minute limit and touchscreen examination environment are not reproduced. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions." },
         },
         {
           "@type": "Question",
@@ -93,10 +93,10 @@ const jsonLd = {
 };
 
 const contentAreas = [
-  { name: "Assembly Safety and Egress", weight: "7 of 25" },
-  { name: "Theatre Fire Precautions", weight: "5 of 25" },
-  { name: "Temporary Assembly Events", weight: "5 of 25" },
-  { name: "Fire Protection and Emergencies", weight: "8 of 25" },
+  { name: "Assembly Safety and Egress", weight: "14 of 50" },
+  { name: "Theatre Fire Precautions", weight: "10 of 50" },
+  { name: "Temporary Assembly Events", weight: "11 of 50" },
+  { name: "Fire Protection and Emergencies", weight: "15 of 50" },
 ];
 
 export default function FdnyF03LandingPage() {
@@ -117,7 +117,7 @@ export default function FdnyF03LandingPage() {
           <ExamLandingHero
             dashboardHref="/fdny-f03/dashboard"
             shortName="FDNY F-03"
-            subtitle="Practice assembly safety, egress, theatre precautions and fire protection with 100 original questions. Free to start, no account needed."
+            subtitle="Practice assembly safety, egress, theatre precautions and fire protection with 200 original questions. Free to start, no account needed."
             shots={{ mobile: "/landing/fdnyf03-mobile.png", desktop: "/landing/fdnyf03-desktop.png" }}
           />
         </div>
@@ -165,7 +165,7 @@ export default function FdnyF03LandingPage() {
                 What Each FDNY F-03 Practice Test Covers
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Each 25-question practice test covers chapters from the FDNY study guide updated in January 2026. These counts are our editorial allocation; FDNY publishes no official topic weights.
+                Each 50-question practice test covers chapters from the FDNY study guide updated in January 2026. These counts are our editorial allocation; FDNY publishes no official topic weights.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -263,13 +263,13 @@ export default function FdnyF03LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the FDNY F-03 pass mark?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its 25-question practice tests.
+              FDNY requires a score of at least 70%. Tigertest uses the same passing percentage for its 50-question practice tests.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How does this practice compare with the official exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Tigertest has 100 original questions across four untimed 25-question tests and four topic sets in English. The question count matches the official exam; the 38-minute limit and touchscreen examination environment are not reproduced. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions.
+              Tigertest has 200 original questions across four untimed 50-question tests and four topic sets in English. These extended practice tests are twice the official 25-question exam length; the 38-minute limit and touchscreen examination environment are not reproduced. The topic mix is editorial because FDNY publishes no domain weights. These are not official FDNY questions.
             </p>
           </div>
           <div>
@@ -291,7 +291,7 @@ export default function FdnyF03LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Try Your First FDNY F-03 Practice Test</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start with Assembly Safety and Egress or take a mixed 25-question test.</p>
+          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start with Assembly Safety and Egress or take a mixed 50-question test.</p>
           <ExamLandingCTA dashboardHref="/fdny-f03/dashboard" />
         </div>
       </div>

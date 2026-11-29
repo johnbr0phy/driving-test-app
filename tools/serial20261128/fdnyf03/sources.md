@@ -1,6 +1,6 @@
 # FDNY F-03 sources
 
-Every question is original and mapped to primary facts. No official sample questions, past questions or commercial practice material is used. Sources fetched and read 2026-11-29. The complete 100-question bank has passed the source, blind-answer, options-only and contextual reviews recorded below. Hosted full checks and route screenshots are separate publication gates.
+Every question is original and mapped to primary facts. No official sample questions, past questions or commercial practice material is used. Sources fetched and read 2026-11-29. The original 100-question checkpoint passed the source, blind-answer, options-only and contextual reviews recorded below. Hosted full checks and route screenshots are separate publication gates.
 
 ## Outline and format
 
@@ -8,7 +8,7 @@ FDNY consolidated F-03/F-04 study booklet: https://www.nyc.gov/assets/fdny/downl
 
 Downloaded through the official home4.nyc.gov mirror. The January 2026 revision updates contact and payment information; the substantive material uses the 2022 Fire Code. The PDF has 59 pages. F-03 covers the entire booklet, including temporary-event duties at the designated premises and special theatre precautions. F-04 omits the theatre section and is a separate citywide temporary-assembly credential; this bank covers F-03 only.
 
-Physical pages 5 and 7 establish 25 questions, 38 minutes, a passing score of at least 70%, and one best answer from four choices. FDNY publishes no numerical domain weights. The 7/5/5/8 topic allocation is editorial, with 100 original items in four nonoverlapping 25-question tests and four topic training steps. Practice is untimed and does not reproduce the touchscreen examination or its administration. Physical page 8 contains administrative sample questions and was excluded from the author and reviewer source text. No samples were adapted.
+Physical pages 5 and 7 establish 25 questions, 38 minutes, a passing score of at least 70%, and one best answer from four choices. FDNY publishes no numerical domain weights. The final 14/10/11/15 topic allocation is editorial, with 200 original items in four nonoverlapping extended 50-question tests and four topic training steps. Each practice test is twice the real question count. Practice is untimed and does not reproduce the touchscreen examination or its administration. Physical page 8 contains administrative sample questions and was excluded from the author and reviewer source text. No samples were adapted.
 
 ## Primary Fire Code and rules
 
@@ -51,3 +51,13 @@ All 100 final questions were answered by independent reviewers using shuffled, a
 Fresh options-only reviewers received no stems, keys, categories or source notes. Final matching judgments total 76/100, below the unchanged 82% ceiling. Separate reviewers read stems and options together and adjudicated every reported surface hit. No confirmed cues remain. Changed questions were rebuilt from these source files and re-reviewed; unchanged judgments were retained. Forty-one distinct full-draft questions received substantive review repairs, in addition to earlier pilot refinement. Primary-source audits checked all 100 final facts and explanations; those audits were key-visible and are not presented as blind answering.
 
 Original validators pass the 28/20/20/32 pools, four distinct options per item, answer patterns, length ranks and option references. Median stem length is 14 words. No exact or >=0.65 content-token Jaccard matches were found within this bank or against 800 items in the firefighter, security-guard, OSHA and OSHA30 banks. This lexical screen supplements the source/objective audits; it does not prove semantic independence by itself. Persistent private review packets and exact-row hashes remain in the supervised build folder.
+
+## Expansion to 200 questions
+
+The original 100 rows and their review evidence are retained. The additional 100 source rows are undergoing independent review; the historical 100-item hosted capture is not release approval. The final coverage adds current emergency planning, egress maintenance, decorative materials, applicable tent safety and protection-system requirements. These supplements are editorial study coverage, not published FDNY exam weights.
+
+Current primary supplements checked 2026-11-29:
+- https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf (FC401,407,416)
+- https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-8-2022.pdf (decorative vegetation and theatre scenery)
+- https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-10-2022.pdf (FC1027 egress maintenance)
+- https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-31-2022.pdf (tent provisions incorporated by rule403-01)

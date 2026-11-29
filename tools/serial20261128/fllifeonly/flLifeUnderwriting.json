@@ -36,17 +36,17 @@
   {
     "questionId": "FLLIFE-UND-003",
     "category": "flLifeUnderwriting",
-    "question": "Which purpose generally permits an insurer to obtain a consumer report under the FCRA?",
+    "question": "Which consumer-report content triggers the FCRA's specific consent requirement before an insurer obtains it?",
     "options": [
-      "Underwriting a requested policy",
-      "Evaluating an unrelated sales prospect",
-      "Checking a beneficiary's spending habits",
-      "Researching a competitor's customers"
+      "Medical information",
+      "Credit payment history",
+      "Motor vehicle record",
+      "Criminal conviction record"
     ],
-    "explanation": "The FCRA permits a report for underwriting insurance involving the consumer. An unrelated marketing or competitor-research purpose does not establish that insurance underwriting purpose.",
+    "explanation": "The FTC identifies medical information as requiring the applicant's permission before the reporting agency supplies it. Other consumer reports still require a permissible purpose, such as underwriting insurance involving the consumer.",
     "source": {
       "url": "https://www.ftc.gov/business-guidance/resources/consumer-reports-what-insurers-need-know",
-      "locator": "Insurer Obligations",
+      "locator": "Insurer Obligations; Getting and Using Medical Information",
       "accessed": "2026-11-28"
     }
   },
@@ -74,8 +74,8 @@
     "options": [
       "It did not make the decision",
       "It set the final premium rate",
-      "It must reverse the insurer's decision",
-      "It guarantees the report's accuracy"
+      "It can explain the insurer's reasons",
+      "It selected the underwriting class"
     ],
     "explanation": "The notice must state that the reporting agency did not make the adverse decision and cannot explain the insurer's specific reasons. The insurer makes the underwriting decision.",
     "source": {
@@ -104,12 +104,12 @@
   {
     "questionId": "FLLIFE-UND-007",
     "category": "flLifeUnderwriting",
-    "question": "Under Florida law, what can establish insurable interest between close relatives without financial dependence?",
+    "question": "What is Florida's nonpecuniary basis for insurable interest between people closely related by blood or law?",
     "options": [
       "Substantial love and affection",
-      "Joint ownership of a business",
-      "Written promise to split proceeds",
-      "Agreement to pay equal premiums"
+      "Consent to the insurance purchase",
+      "Residence in the same household",
+      "Appointment as estate executor"
     ],
     "explanation": "Section 627.404 recognizes substantial love and affection between people closely related by blood or law. The relative need not establish a separate business or financial relationship for that category.",
     "source": {
@@ -172,34 +172,34 @@
   {
     "questionId": "FLLIFE-UND-011",
     "category": "flLifeUnderwriting",
-    "question": "What does a life insurer obtain through a health questionnaire or physical examination?",
+    "question": "Which organization maintains underwriting information supplied by member life insurance companies about insurance applicants?",
     "options": [
-      "Evidence of insurability",
-      "Proof of premium payment",
-      "Consent to assign benefits",
-      "Acknowledgment of policy delivery"
+      "MIB, Inc.",
+      "NAIC",
+      "FINRA",
+      "State insurance department"
     ],
-    "explanation": "The DFS guide describes a signed health questionnaire or physical examination as evidence of insurability. These provide underwriting information rather than proof of payment or delivery.",
+    "explanation": "The DFS guide describes MIB as a data bank containing information supplied by member insurers. Its records can include application information and legally obtainable examination or laboratory information.",
     "source": {
       "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/life-insurance-guide.pdf",
-      "locator": "p22: Evidence of Insurability",
+      "locator": "p21: Medical Privacy and the Medical Information Bureau",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-UND-012",
     "category": "flLifeUnderwriting",
-    "question": "When reviewing an issued policy, which stated interest rate identifies the minimum cash-value crediting commitment?",
+    "question": "With premium requirements met, Florida law allows how long after coverage takes effect for policy delivery?",
     "options": [
-      "Guaranteed rate",
-      "Projected rate",
-      "Current dividend rate",
-      "Illustrated portfolio return"
+      "60 days",
+      "10 days",
+      "20 days",
+      "30 days"
     ],
-    "explanation": "The DFS guide distinguishes the guaranteed rate from a projected rate when reviewing policy terms. A projection does not establish the insurer's minimum contractual crediting obligation.",
+    "explanation": "Section 627.421 requires the policy to be mailed, delivered, or electronically transmitted no later than 60 days after coverage takes effect, subject to the insurer's premium-payment requirements.",
     "source": {
-      "url": "https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/life-insurance-guide.pdf",
-      "locator": "p17: Life Insurance Consumer Tips, guaranteed versus projected rate",
+      "url": "https://leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.421.html",
+      "locator": "2026 Florida Statutes 627.421(1), first sentence",
       "accessed": "2026-11-28"
     }
   }

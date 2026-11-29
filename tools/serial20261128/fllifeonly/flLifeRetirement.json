@@ -55,10 +55,10 @@
     "category": "flLifeRetirement",
     "question": "Who makes the plan contributions to a conventional SEP established for eligible employees?",
     "options": [
-      "Employer",
-      "Employee",
-      "Insurer",
-      "Trustee"
+      "Employer alone",
+      "Employees through salary deferrals",
+      "Employer matching employee deferrals",
+      "Employer plus required employee payments"
     ],
     "explanation": "A conventional SEP uses employer contributions to employee IRAs. It differs from arrangements funded by employee salary deferrals, such as a SIMPLE IRA plan.",
     "source": {
@@ -70,14 +70,14 @@
   {
     "questionId": "FLLIFE-RET-005",
     "category": "flLifeRetirement",
-    "question": "A Roth IRA owner is 60. What additional condition generally makes an earnings distribution qualified?",
+    "question": "For a 60-year-old, what holding period is required for a qualified Roth IRA earnings distribution?",
     "options": [
-      "Completion of the five-tax-year period",
-      "Termination of all paid employment",
-      "Conversion to an annuity payout",
-      "Exhaustion of traditional IRA assets"
+      "Five tax years",
+      "Three tax years",
+      "Seven tax years",
+      "Ten tax years"
     ],
-    "explanation": "IRS Publication 590-B requires the five-tax-year period plus a qualifying circumstance, such as reaching age 59 1/2. Reaching that age alone does not satisfy both requirements.",
+    "explanation": "A qualified Roth IRA distribution requires the five-tax-year period plus a qualifying circumstance, such as reaching age 59 1/2. The period begins with the first tax year for which a contribution was made to a Roth IRA for the owner.",
     "source": {
       "url": "https://www.irs.gov/publications/p590b",
       "locator": "What Are Qualified Distributions?",
@@ -104,14 +104,14 @@
   {
     "questionId": "FLLIFE-RET-007",
     "category": "flLifeRetirement",
-    "question": "What supports an employer's promise under an unfunded, nonqualified deferred compensation arrangement?",
+    "question": "An employer becomes insolvent. What claim ordinarily supports its participant's unfunded nonqualified deferred compensation benefits?",
     "options": [
-      "Employer's general assets",
-      "Participant's separately owned IRA",
-      "Federal deposit insurance coverage",
-      "Mandatory insurer reserve deposits"
+      "General unsecured claim",
+      "Secured claim on business assets",
+      "Priority claim over secured lenders",
+      "Ownership claim to separate funds"
     ],
-    "explanation": "The IRS describes nonqualified deferred compensation as generally an unfunded, unsecured promise of future payment. Employer insolvency can leave the promised payment unavailable.",
+    "explanation": "The IRS describes the unfunded benefit as an employer promise that is not secured. Even a trust used to support payment remains part of the employer's general assets and is subject to creditor claims on insolvency.",
     "source": {
       "url": "https://www.irs.gov/irm/part4/irm_04-023-005r",
       "locator": "IRM 4.23.5.16.1(5), unfunded nonqualified deferred compensation",
@@ -143,7 +143,7 @@
       "Employer's funds alone",
       "Employee payroll deductions",
       "Equal employer-employee shares",
-      "Employee payments after retirement"
+      "Employee-paid first premium only"
     ],
     "explanation": "Noncontributory insurance does not require insured employees to pay any part of the premium. Employee-funded coverage is contributory even when payments are collected through payroll.",
     "source": {
@@ -228,7 +228,7 @@
       "Proceeds above the policy's cost",
       "Entire proceeds including paid premiums",
       "Unrecovered cost before policy earnings",
-      "Death benefit less premiums paid"
+      "Portion set by the exclusion ratio"
     ],
     "explanation": "IRS Publication 525 includes surrender proceeds exceeding the policy's cost in income. The unrecovered investment in the contract is not taxed again.",
     "source": {

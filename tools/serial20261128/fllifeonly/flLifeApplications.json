@@ -53,12 +53,12 @@
   {
     "questionId": "FLLIFE-APP-004",
     "category": "flLifeApplications",
-    "question": "When is a Florida life application admissible as evidence in litigation over the policy?",
+    "question": "For Florida policy litigation, when must a true application copy have been incorporated into the life policy?",
     "options": [
-      "When incorporated at issue",
-      "When signed before a notary",
-      "When kept by the writing agent",
-      "When reviewed during a claim"
+      "When the policy was issued",
+      "When the applicant signs a claim",
+      "When the insurer denies a claim",
+      "When the agent closes the file"
     ],
     "explanation": "Section 627.408 requires a true copy to be attached to or otherwise made part of the policy when issued. Keeping the application in an agent's file does not satisfy that condition.",
     "source": {
@@ -70,17 +70,17 @@
   {
     "questionId": "FLLIFE-APP-005",
     "category": "flLifeApplications",
-    "question": "Which ground can independently defeat recovery for an inaccurate medical answer on a Florida life application?",
+    "question": "How does Florida's recovery rule treat a nonfraudulent application error material to risk acceptance?",
     "options": [
-      "Material effect on risk acceptance",
-      "Intent to deceive plus actual loss",
-      "Fraud proven by criminal conviction",
-      "Medical error regardless of relevance"
+      "It can prevent policy recovery",
+      "It requires only a premium adjustment",
+      "It affects future renewals only",
+      "It leaves the insurer's duties unchanged"
     ],
-    "explanation": "Section 627.409 allows a material misrepresentation or omission to affect recovery without requiring intentional fraud in every case. An immaterial clerical error does not meet that ground.",
+    "explanation": "Under section 627.409, materiality to acceptance of the risk is an independent ground that may prevent recovery. Intentional fraud is not required for that ground.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.409",
-      "locator": "627.409(1)(a)-(b)",
+      "locator": "627.409(1)(a)",
       "accessed": "2026-11-28"
     }
   },
@@ -104,12 +104,12 @@
   {
     "questionId": "FLLIFE-APP-007",
     "category": "flLifeApplications",
-    "question": "Why is an ordinary life insurance policy described as a unilateral contract in insurance law?",
+    "question": "In a unilateral life insurance contract, whose promise is legally enforceable under insurance law?",
     "options": [
-      "Insurer's promise is enforceable",
-      "Equal promises by both parties",
-      "Applicant's continuing health promise",
-      "Agent's guarantee of returns"
+      "Insurer's promise alone",
+      "Policyowner's promise alone",
+      "Both parties' promises",
+      "Neither party's promise"
     ],
     "explanation": "The insurer makes the legally enforceable promise to pay under the contract. The policyowner can stop paying premiums, although coverage may then lapse under the policy's conditions.",
     "source": {
@@ -160,7 +160,7 @@
       "Integrate and monitor their work",
       "Require each agent's own program",
       "Delegate to each selling agent",
-      "Monitor company employees alone"
+      "Rely on state licensing oversight"
     ],
     "explanation": "FinCEN requires insurers to integrate their agents and brokers into the insurer's program and monitor compliance. The insurer retains responsibility for the program's effectiveness.",
     "source": {
@@ -172,14 +172,14 @@
   {
     "questionId": "FLLIFE-APP-011",
     "category": "flLifeApplications",
-    "question": "Who may test an insurer's AML program when the testing must be independent?",
+    "question": "What format does FinCEN require for the results of an insurer's independent AML testing?",
     "options": [
-      "Uninvolved internal audit staff",
-      "Compliance officer who runs it",
-      "Staff implementing its controls",
-      "Agent reviewing their own sales"
+      "Written findings and recommendations",
+      "Oral briefing with attendance record",
+      "Annual pass-or-fail certification",
+      "Regulator-issued examination report"
     ],
-    "explanation": "FinCEN permits internal testing by people independent of the program's operation. Independence requires a fair, unbiased assessment; hiring an outside firm is not mandatory.",
+    "explanation": "FinCEN requires independent testing results to be put in writing, including recommendations to senior management. The guidance permits internal testing and does not require a regulator to perform the review.",
     "source": {
       "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/anti-money-laundering-program-and-suspicious-activity",
       "locator": "Question 6, element 4: independent testing",
@@ -189,85 +189,85 @@
   {
     "questionId": "FLLIFE-APP-012",
     "category": "flLifeApplications",
-    "question": "Which customer transaction is a FinCEN warning sign that warrants closer AML examination?",
+    "question": "How may an insurer rely on another financial institution's AML training of its agents?",
     "options": [
-      "Early surrender paid to a stranger",
-      "Premium paid from personal checking",
-      "Beneficiary updated after marriage",
-      "Coverage increased after childbirth"
+      "Evaluate the training's substance",
+      "Accept attendance certificates alone",
+      "Require repeat in-house instruction",
+      "Obtain FinCEN instructor approval"
     ],
-    "explanation": "FinCEN identifies early termination with a refund directed to an apparently unrelated third party as a red flag. A warning sign calls for examination and does not by itself prove money laundering.",
+    "explanation": "FinCEN permits reliance on adequate training supplied by another financial institution. The insurer must evaluate its substance; a certificate of attendance alone is insufficient.",
     "source": {
       "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/anti-money-laundering-program-and-suspicious-activity",
-      "locator": "Question 12: examples of suspicious activity",
+      "locator": "Question 7: training by another financial institution; evaluation of substance",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-APP-013",
     "category": "flLifeApplications",
-    "question": "What must a financial institution explain in a privacy notice under the Gramm-Leach-Bliley Act?",
+    "question": "When must a financial institution ordinarily give a new customer the initial GLBA privacy notice?",
     "options": [
-      "Its information-sharing practices",
-      "Its claim reserve assumptions",
-      "Its investment return projections",
-      "Its agent commission schedule"
+      "By the relationship's establishment",
+      "Within 30 days after account opening",
+      "With the first annual privacy notice",
+      "Before the first optional disclosure"
     ],
-    "explanation": "The Gramm-Leach-Bliley Act requires disclosure of information-sharing practices. The notice addresses consumer financial privacy rather than the contract's pricing or investment performance.",
+    "explanation": "The initial privacy notice is generally due no later than establishment of the customer relationship. Regulation P provides limited exceptions for delayed delivery; the rule is not merely a deadline before optional disclosure.",
     "source": {
-      "url": "https://www.ftc.gov/business-guidance/resources/how-comply-privacy-consumer-financial-information-rule-gramm-leach-bliley-act",
-      "locator": "Introduction; The Contents of the Privacy Notice",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1016/4/",
+      "locator": "12 CFR 1016.4(a)(1), (e)",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-APP-014",
     "category": "flLifeApplications",
-    "question": "What does exercising a GLBA opt-out generally restrict, subject to the law's exceptions?",
+    "question": "Under GLBA, how long does a consumer's opt-out direction concerning nonaffiliated disclosures remain effective?",
     "options": [
-      "Sharing with nonaffiliated parties",
-      "Reporting to insurance regulators",
-      "Keeping required transaction records",
-      "Sending policy notices to customers"
+      "Until revoked by the consumer",
+      "Until the next annual notice",
+      "Until the customer relationship ends",
+      "For five years before renewal"
     ],
-    "explanation": "The GLBA opt-out limits certain disclosures of nonpublic personal information to nonaffiliated third parties. Exceptions allow disclosures such as legally required regulatory reporting.",
+    "explanation": "The direction remains effective until the consumer revokes it in writing or electronically as permitted. Closing the relationship does not end protection for information collected during that relationship.",
     "source": {
-      "url": "https://www.ftc.gov/business-guidance/resources/how-comply-privacy-consumer-financial-information-rule-gramm-leach-bliley-act",
-      "locator": "Introduction; Opt-Out Notices; Exceptions",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1016/7/",
+      "locator": "12 CFR 1016.7(i)(1)-(2)",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-APP-015",
     "category": "flLifeApplications",
-    "question": "Before obtaining medical information through a consumer reporting agency, whose permission must the insurer obtain?",
+    "question": "What is the FCRA's consent-form requirement before an insurer obtains an applicant's medical report?",
     "options": [
-      "Insurance applicant's permission",
-      "Writing agent's permission",
-      "Proposed beneficiary's permission",
-      "Insurance commissioner's permission"
+      "Oral, electronic, or written consent",
+      "Electronic or written consent only",
+      "Notarized paper authorization only",
+      "Witnessed paper authorization only"
     ],
-    "explanation": "The FTC explains that the applicant's permission is required before a consumer reporting agency supplies medical information. Permission from an agent or proposed beneficiary is not a substitute.",
+    "explanation": "The FTC explains that consent to obtain medical information may be oral, electronic, or written. The FCRA does not require a notarized or witnessed paper authorization.",
     "source": {
       "url": "https://www.ftc.gov/business-guidance/resources/consumer-reports-what-insurers-need-know",
-      "locator": "Getting and Using Medical Information",
+      "locator": "Examples: Section 604(g), forms of consumer consent",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-APP-016",
     "category": "flLifeApplications",
-    "question": "What contractual right can a qualifying Florida minor exercise over their own life policy?",
+    "question": "How does Florida treat an unemancipated 16-year-old's unperformed promise to pay life insurance premiums?",
     "options": [
-      "Surrender it and discharge benefits",
-      "Require premiums returned at adulthood",
-      "Repudiate it solely because of age",
-      "Bind a guardian's estate without consent"
+      "Unenforceable against the minor",
+      "Enforceable after policy delivery",
+      "Enforceable if stated in writing",
+      "Enforceable after the first payment"
     ],
-    "explanation": "Section 627.406 gives a qualifying minor power to surrender the contract and give a valid discharge. Minority alone does not create a right to repudiate the policy.",
+    "explanation": "Although a qualifying minor may exercise policy rights, section 627.406 expressly excepts an unemancipated minor's unperformed agreement to pay premiums. That promise does not bind the minor, whether made by note or otherwise.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.406",
-      "locator": "627.406(2)-(3)",
+      "locator": "627.406(2), unperformed premium agreement exception",
       "accessed": "2026-11-28"
     }
   }

@@ -1,0 +1,218 @@
+{
+  "fetched": "2026-11-29",
+  "status": "Partial public-source ledger; not a release coverage claim",
+  "sources": {
+    "geography": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/how-does-geography-affect-a-wine-s-style/",
+      "facts": [
+        "Riper grapes generally have more sugar and lower acidity.",
+        "Equator-facing slopes receive more sunlight and warmth.",
+        "Cold air can collect at the foot of a slope, increasing frost exposure.",
+        "Higher altitude can moderate heat and preserve freshness.",
+        "Cold ocean air and fog can moderate a warm vineyard."
+      ],
+      "limits": "Do not use its erroneous Fahrenheit conversion. Typical effects depend on local conditions."
+    },
+    "blending": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/why-is-wine-blended/",
+      "facts": [
+        "Blends can combine varieties, sites, barrels or vintages.",
+        "Reserve wines help maintain a consistent non-vintage Champagne style.",
+        "Merlot can bring roundness to Cabernet-based blends; Cabernet supplies structure."
+      ],
+      "limits": "Do not use proposed Chianti legal percentage changes."
+    },
+    "ageing": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/why-do-we-age-wine/",
+      "facts": [
+        "Most wines are intended for early consumption.",
+        "Concentrated flavour plus acidity or tannin can support ageing.",
+        "Fresh fruit aromas may fade as other aromas develop.",
+        "Red-wine tannins commonly become softer with bottle ageing."
+      ],
+      "limits": "Not every wine improves with age; no fixed peak-age promises."
+    },
+    "merlot": {
+      "url": "https://www.bordeaux.com/en/grape-varieties/merlot/",
+      "facts": [
+        "Merlot ripens relatively early, with moderate acidity and supple texture.",
+        "It is strongly associated with Saint-Emilion and Pomerol.",
+        "Fruit can include cherry and plum; bottle-aged examples can develop chocolate or coffee notes."
+      ],
+      "limits": "Typical profiles, not universal analytical limits."
+    },
+    "cabernet_bordeaux": {
+      "url": "https://www.bordeaux.com/en/grape-varieties/cabernet-sauvignon/",
+      "facts": [
+        "Cabernet Sauvignon ripens later than Merlot.",
+        "Warm gravel sites of the Medoc and Graves suit it.",
+        "Firm tannin and blackcurrant character contribute structure and ageing potential."
+      ],
+      "limits": "Do not generalise alcohol level across climates."
+    },
+    "cabernet_australia": {
+      "url": "https://www.wineaustralia.com/market-insights/regions-and-varieties/cabernet-sauvignon",
+      "facts": [
+        "Margaret River has a mild maritime climate and Cabernet is often blended with Merlot.",
+        "Coonawarra examples commonly have blackcurrant fruit and firm tannin.",
+        "Pumping over extracts colour and tannin during red fermentation."
+      ],
+      "limits": "Skip planted-area and production statistics; observe syllabus regions."
+    },
+    "pinot_burgundy": {
+      "url": "https://www.bourgogne-wines.com/wine-and-terroir/our-grape-varietals-our-colors/pinot-noir/the-bourgogne-wine-region-birthplace-of-the-pinot-noir-varietal,2798,10603.html",
+      "facts": [
+        "Young Pinot Noir can show cherry and berry aromas.",
+        "Age can bring mushroom, truffle and leather notes and a paler brick hue.",
+        "Tannins can soften with age; structure varies by site and vintage."
+      ],
+      "limits": "Do not call all Burgundy Pinot light-bodied."
+    },
+    "pinot_nz": {
+      "url": "https://www.nzwine.com/en/winestyles/pinot-noir/",
+      "facts": [
+        "Marlborough Pinot often has fresh red fruit and acidity.",
+        "Central Otago includes warmer sites producing fuller, firmer wines and cooler sites with lighter red-fruit expressions."
+      ],
+      "limits": "Use named syllabus regions; exclude promotional superlatives and fixed drinking windows."
+    },
+    "shiraz": {
+      "url": "https://www.wineaustralia.com/market-insights/regions-and-varieties/shiraz",
+      "facts": [
+        "Barossa Shiraz commonly has full body and ripe dark fruit.",
+        "Hunter Valley Shiraz is commonly medium-bodied with red fruit and savoury character.",
+        "Old oak gives less obvious oak flavour than new barrels."
+      ],
+      "limits": "Use Barossa and Hunter examples; several other regions in this article are outside the Level 2 Shiraz list."
+    },
+    "sauvignon": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/understanding-grapes-spotlight-on-sauvignon-blanc/",
+      "facts": [
+        "Cool to moderate conditions suit Sauvignon Blanc's acidity and herbaceous aromas.",
+        "Stainless steel preserves fruit without new-oak flavours.",
+        "Sancerre and Pouilly-Fume commonly make dry, high-acid Sauvignon Blanc.",
+        "Bordeaux and Margaret River may blend it with Semillon.",
+        "Casablanca receives cooling sea breezes and morning fog."
+      ],
+      "limits": "Describe typical styles, not mandatory oak or universal flavour rules."
+    },
+    "chardonnay_us": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/behind-the-grape-chardonnay-wines-in-the-us/",
+      "facts": [
+        "Carneros benefits from cooling air from San Pablo Bay.",
+        "Santa Barbara's east-west mountain gaps let Pacific air reach vines.",
+        "Warm-climate examples can have ripe stone and tropical fruit.",
+        "Oak, malolactic conversion and lees can contribute toast, butter and creamy texture.",
+        "Stainless steel and avoiding malolactic conversion can preserve a fresher fruit-led style."
+      ],
+      "limits": "Do not attribute every creamy aroma solely to oak."
+    },
+    "riesling": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/german-riesling-explored/",
+      "facts": [
+        "Riesling retains acidity during a long ripening season.",
+        "Pradikat categories concern harvest ripeness, not simply finished sweetness.",
+        "Stopping fermentation leaves residual grape sugar.",
+        "Eiswein pressing separates concentrated juice from frozen water."
+      ],
+      "limits": "No unsupported legal sugar thresholds; no universal sweetness inference from alcohol alone."
+    },
+    "pinot_gris": {
+      "url": "https://www.vinsalsace.com/en/tastes-and-colours/grapes-varieties/light-or-full-bodied/pinot-gris-dalsace/",
+      "facts": [
+        "Alsace Pinot Gris commonly has substantial body and a rounded texture.",
+        "Aromas may include smoke, dried apricot, honey and beeswax."
+      ],
+      "limits": "Not always intensely aromatic or sweet; do not imply unique food pairings."
+    },
+    "grigio": {
+      "url": "https://dellevenezie.it/en/types/",
+      "facts": [
+        "Delle Venezie Pinot Grigio includes still white and copper-coloured ramato styles.",
+        "Its fruit-led still wines range from dry to medium sweet."
+      ],
+      "limits": "Do not use the page's malformed acidity units or treat a minimum alcohol figure as every wine's strength."
+    },
+    "sparkling": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/a-guide-to-sparkling-wine-production-methods-and-regional-styles/",
+      "facts": [
+        "Traditional-method second fermentation occurs in bottle.",
+        "Lees breakdown contributes bread and pastry aromas.",
+        "Riddling moves sediment to the neck; disgorgement removes it.",
+        "Dosage adjusts final sweetness after disgorgement.",
+        "Tank-method wines generally emphasise primary fruit.",
+        "Asti can use a single fermentation of aromatic grape juice.",
+        "Extra Dry is sweeter than Brut."
+      ],
+      "limits": "Confirm regulatory numbers elsewhere; not all tank sparkling is lightly sparkling or inexpensive."
+    },
+    "port": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/the-history-of-port/",
+      "facts": [
+        "Spirit is added during fermentation, retaining natural grape sugar.",
+        "Prolonged oxygen contact in wood gives aged tawny amber colour and nutty aromas.",
+        "Vintage Port can form sediment during bottle ageing.",
+        "LBV spends longer in wood before bottling than Vintage Port."
+      ],
+      "limits": "No historical trivia or exact regulatory ageing figures from this overview."
+    },
+    "pairing": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/winter-wine-and-food-matching/",
+      "facts": [
+        "Sweet food can make a wine seem drier, less fruity and more bitter.",
+        "Acidic food can reduce perceived wine acidity, making low-acid wines seem flat.",
+        "Salt can soften bitterness and acidity.",
+        "Chilli can increase the perception of alcohol."
+      ],
+      "limits": "Perception varies by person; no single universally correct dish pairing."
+    },
+    "spice": {
+      "url": "https://www.wsetglobal.com/news-insights/insight-opinion/how-to-pair-drinks-with-spice/",
+      "facts": [
+        "Higher alcohol can amplify the burning sensation with chilli.",
+        "Residual sweetness can soften perceived chilli heat.",
+        "Tannin may feel harsher with hot spice."
+      ],
+      "limits": "Describe components and stated preferences, not a uniquely correct wine for a cuisine."
+    },
+    "nebbiolo": {
+      "url": "https://www.langhevini.it/en/i-vitigni-del-territorio/nebbiolo/",
+      "facts": [
+        "Vineyard profile: early budding creates vulnerability to spring frost while late ripening requires suitable warm exposures.",
+        "Vineyard profile: well-exposed hillsides, especially southern or southwestern aspects, suit the grape.",
+        "Wine profile: tannin-rich skins produce powerful wines that can benefit from slow ageing.",
+        "Terroir: sensitivity to soil and climate can create meaningful variation over small distances."
+      ],
+      "limits": "Fetched/read 2026-11-29. No precise acidity level or Barolo-versus-Barbaresco comparison established here."
+    },
+    "barbera": {
+      "url": "https://www.viniastimonferrato.it/en/vitigni/barbera/",
+      "facts": [
+        "Aptitude for cultivation and use: berries contain high fixed acidity and anthocyanins.",
+        "Aptitude for cultivation and use: wines range from young, sometimes semi-sparkling reds to examples intended for ageing.",
+        "Phenology: medium-late ripening is reported for this Piedmont context.",
+        "Cultivation: considerable fertility and consistent production accompany susceptibility to bunch mould and acid rot."
+      ],
+      "limits": "Fetched/read 2026-11-29. Does not state low tannin or an exact Barbera d'Asti versus Barolo comparison. Calendar dates omitted because site-specific."
+    },
+    "semillon": {
+      "url": "https://www.wineaustralia.com/market-insights/regions-and-varieties/semillon",
+      "facts": [
+        "Hunter Valley section: early harvesting preserves acidity; the usual style is fermented dry in stainless steel and bottled early.",
+        "Hunter Valley section: young examples have light body, lemon character and high acidity; bottle ageing can develop fig, toast and honey without oak maturation.",
+        "Barossa Valley section: richer, ripe, full-bodied examples using oak coexist with lighter, crisper unoaked styles."
+      ],
+      "limits": "Fetched/read 2026-11-29. Strong production/ageing contrast. Do not infer toast necessarily means oak. No support here for Bordeaux/Sauternes comparison."
+    },
+    "albarino": {
+      "url": "https://www.riasbaixaswines.com/about/vineyards-and-winemaking/",
+      "facts": [
+        "Viticultural practices: elevated pergola training encourages air circulation in the humid, rainy climate, helping limit mildew and improve ripening.",
+        "Winemaking: abundant natural acidity supports a crisp style; blocking malolactic fermentation preserves freshness, while using it creates a rounder profile.",
+        "Winemaking: extended lees contact can add texture and complexity and preserve freshness before bottling.",
+        "Winemaking: oak fermentation/ageing is an option for texture, complexity and ageing potential; it is not mandatory for Albariño."
+      ],
+      "limits": "Fetched/read 2026-11-29. Good process/style evidence. Do not assume all producers use each technique."
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "examId": "flpersonal",
+  "stateCode": "FLPERSONAL",
+  "idBase": 56100,
+  "questionIdPrefix": "FLPER-",
+  "slug": "/florida-personal-lines",
+  "landingPath": "/florida-personal-lines-practice-test",
+  "passPct": 70,
+  "passPctKind": "Official Pearson Florida passing percentage",
+  "realScoredQuestions": 100,
+  "realPretestQuestions": 8,
+  "realMinutes": 120,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "outlineEffective": "2026-01-01",
+  "outlineRevision": "Pearson12100311/2026, PDF17-19 current2026; future edition43-45 from2027-01-01",
+  "blueprintRounding": "Official10/13/28/24/15/10 percent. Practice5/7/14/12/7/5 per50, equivalent10/14/28/24/14/10 percent.",
+  "categories": [
+    {
+      "key": "flpProperty",
+      "label": "Types of Property Policies",
+      "segment": "PRO",
+      "perTest": 5,
+      "pool": 20
+    },
+    {
+      "key": "flpCasualty",
+      "label": "Types of Casualty Policies",
+      "segment": "CAS",
+      "perTest": 7,
+      "pool": 28
+    },
+    {
+      "key": "flpConcepts",
+      "label": "Insurance Terms and Concepts",
+      "segment": "CON",
+      "perTest": 14,
+      "pool": 56
+    },
+    {
+      "key": "flpProvisions",
+      "label": "Policy Provisions and Contract Law",
+      "segment": "PRV",
+      "perTest": 12,
+      "pool": 48
+    },
+    {
+      "key": "flpCommonLaw",
+      "label": "Florida Rules Common to All Lines",
+      "segment": "COM",
+      "perTest": 7,
+      "pool": 28
+    },
+    {
+      "key": "flpPersonalLaw",
+      "label": "Florida Personal Lines Rules",
+      "segment": "LAW",
+      "perTest": 5,
+      "pool": 20
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Property and Casualty Policies",
+      "categories": [
+        "flpProperty",
+        "flpCasualty"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Insurance Terms and Concepts",
+      "categories": [
+        "flpConcepts"
+      ],
+      "size": 56
+    },
+    {
+      "name": "Policy Provisions and Contracts",
+      "categories": [
+        "flpProvisions"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Florida Insurance Rules",
+      "categories": [
+        "flpCommonLaw",
+        "flpPersonalLaw"
+      ],
+      "size": 48
+    }
+  ],
+  "premiumUsd": 9.99,
+  "tiger": "insurance",
+  "limitations": "Four shorter representative50-question blocks with no pretest items or clock, not full100-scored-question simulations. Personal noncommercial risks only, distinct from Florida2-20 general-lines."
+}

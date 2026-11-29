@@ -1,0 +1,230 @@
+[
+  {
+    "domain": "fmgAdmin",
+    "skill": "backupAdomObjectStorage",
+    "format": "single",
+    "stem": "Where are firewall address objects stored after import into a backup-mode ADOM?",
+    "explanation": "FortiManager stores objects imported into backup-mode ADOMs in the Device Manager database. Their visibility in Policy & Objects does not mean they are in the central database.",
+    "id": "FMGA-T1-001",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "Device Manager database",
+      "Central object database",
+      "Global Database ADOM",
+      "Configuration revision repository"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "domain": "fmgDevices",
+    "skill": "revisionInstallationStatus",
+    "format": "single",
+    "stem": "A revision shows N/A in its Installation column. What does this indicate?",
+    "explanation": "N/A means that this revision was not sent to the device. Its changes may instead have been included in a later revision that was installed.",
+    "id": "FMGA-T1-002",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "Rejected by the device",
+      "Not sent to the device",
+      "Removed from the repository",
+      "Identical to the running configuration"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "domain": "fmgObjects",
+    "skill": "normalizedMappingPriority",
+    "format": "single",
+    "stem": "Both mapping types match a FortiGate. Which normalized interface mapping does FortiManager use?",
+    "explanation": "Per-device mappings take precedence over per-platform mappings when a normalized interface is used in a policy. FortiManager uses the first matching mapping under that priority rule.",
+    "id": "FMGA-T1-003",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "Per-platform mapping",
+      "Most recently saved mapping",
+      "Per-device mapping",
+      "Alphabetically first mapping"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "domain": "fmgTrouble",
+    "skill": "initialRevisionDiffOrdering",
+    "format": "single",
+    "stem": "Why can the first committed revision show unexpected differences from the initially retrieved configuration?",
+    "explanation": "The initial retrieval preserves the FortiGate configuration order. Device Manager sequences a committed configuration differently, so the initial comparison can show more changes than the administrator made.",
+    "id": "FMGA-T1-004",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "ADOM version mismatch",
+      "Automatic policy renumbering",
+      "Stored certificate changes",
+      "Different configuration ordering"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "domain": "fmgPolicy",
+    "skill": "discardWorkflowSession",
+    "format": "single",
+    "stem": "What happens to later workflow sessions when an administrator discards an earlier session?",
+    "explanation": "Discarding a workflow session also discards all later sessions. Saving a session for later work is a different operation from discarding it.",
+    "id": "FMGA-T1-005",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "They are also discarded",
+      "They remain pending",
+      "They become read-only",
+      "They require approval"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "domain": "fmgAdvanced",
+    "skill": "haHeartbeatTransport",
+    "format": "single",
+    "stem": "Which transport and port carry heartbeat packets between members of a FortiManager HA cluster?",
+    "explanation": "FortiManager HA heartbeat packets use TCP port 5199. The specified port must be paired with TCP, not UDP.",
+    "id": "FMGA-T1-006",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "UDP 5199",
+      "TCP 5199",
+      "TCP 541",
+      "UDP 541"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "domain": "fmgAdmin",
+    "skill": "predefinedProfilePrivileges",
+    "format": "matrix",
+    "stem": "Match each permission combination to its unmodified built-in administrator profile. Profiles may be used more than once:",
+    "explanation": "Standard_User enables read/write device privileges without system privileges. Super_User enables all system and device privileges, while Package_User enables read/write policies and objects with read-only system and other privileges.",
+    "id": "FMGA-T1-007",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "rows": [
+      "Device privileges writable; system privileges disabled",
+      "Firewall objects writable; system settings read-only",
+      "All system and device privileges enabled",
+      "Firewall policies writable; other device privileges read-only"
+    ],
+    "columns": [
+      "Super_User",
+      "Restricted_User",
+      "Standard_User",
+      "Package_User"
+    ],
+    "correct": [
+      2,
+      3,
+      0,
+      3
+    ]
+  },
+  {
+    "domain": "fmgDevices",
+    "skill": "retrieveCreatesRevision",
+    "format": "single",
+    "stem": "Retrieve Config finds differences between the device and repository. What happens to revision history?",
+    "explanation": "Retrieve Config creates a new revision with a new ID when the running configuration differs from the repository. It does not overwrite the existing revision.",
+    "id": "FMGA-T1-008",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "Previous revisions are removed",
+      "Latest revision is overwritten",
+      "New revision is added",
+      "Revision history is unchanged"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "domain": "fmgObjects",
+    "skill": "resynchronizeLocalPolicyEdits",
+    "format": "single",
+    "stem": "After policies change directly on a managed FortiGate, which action resynchronizes policies and objects?",
+    "explanation": "Policies changed directly on the FortiGate must be reimported to resynchronize policies and objects. Retrieving the device configuration alone does not complete that policy import.",
+    "id": "FMGA-T1-009",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "options": [
+      "Retrieve device configuration",
+      "Refresh device status",
+      "Save an ADOM revision",
+      "Reimport device policies"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "domain": "fmgTrouble",
+    "skill": "diagnoseConfigStatus",
+    "format": "matrix",
+    "stem": "Match each event to the configuration status shown in Device Manager. Statuses may be used more than once:",
+    "explanation": "An installation failure or unsynchronized changes on both sides produces Conflict. A device-side change that has not synchronized produces Out of Sync, while a lost connection produces Unknown.",
+    "id": "FMGA-T1-010",
+    "section": "fmg",
+    "test": 1,
+    "module": 1,
+    "difficulty": 2,
+    "rows": [
+      "Installation fails",
+      "Both sides change; automatic synchronization does not occur",
+      "Only FortiGate changes; its configuration has not reached FortiManager",
+      "Connection to the managed device goes down"
+    ],
+    "columns": [
+      "Modified",
+      "Out of Sync",
+      "Unknown",
+      "Conflict"
+    ],
+    "correct": [
+      3,
+      3,
+      1,
+      2
+    ]
+  }
+]

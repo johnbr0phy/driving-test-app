@@ -1,0 +1,250 @@
+[
+  {
+    "sourceId": "FMGA-PILOT-001",
+    "domain": "fmgAdmin",
+    "skill": "backupAdomObjectStorage",
+    "format": "single",
+    "stem": "Where are firewall address objects stored after import into a backup-mode ADOM?",
+    "options": [
+      "Device Manager database",
+      "Central object database",
+      "Global Database ADOM",
+      "Configuration revision repository"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "FortiManager stores objects imported into backup-mode ADOMs in the Device Manager database. Their visibility in Policy & Objects does not mean they are in the central database.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/77952/adom-modes",
+      "title": "FortiManager 7.6.1 Administration Guide: ADOM modes",
+      "locator": "Backup mode ADOMs, paragraph beginning \"When you add a device\"",
+      "fact": "Firewall address and service objects imported into a backup-mode ADOM are stored in the Device Manager database, not the central database."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-002",
+    "domain": "fmgDevices",
+    "skill": "revisionInstallationStatus",
+    "format": "single",
+    "stem": "A revision shows N/A in its Installation column. What does this indicate?",
+    "options": [
+      "Rejected by the device",
+      "Not sent to the device",
+      "Removed from the repository",
+      "Identical to the running configuration"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "N/A means that this revision was not sent to the device. Its changes may instead have been included in a later revision that was installed.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration revision history",
+      "locator": "Information columns table, Installation",
+      "fact": "N/A in the Installation column means the revision was not sent to the device; changes from it may have been included in a later installed revision."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-003",
+    "domain": "fmgDevices",
+    "skill": "retrieveCreatesRevision",
+    "format": "single",
+    "stem": "Retrieve Config finds differences between the device and repository. What happens to revision history?",
+    "options": [
+      "Previous revisions are removed",
+      "Latest revision is overwritten",
+      "New revision is added",
+      "Revision history is unchanged"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Retrieve Config creates a new revision with a new ID when the running configuration differs from the repository. It does not overwrite the existing revision.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/871900/viewing-configuration-revision-history",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration revision history",
+      "locator": "Toolbar buttons table, Retrieve Config",
+      "fact": "When Retrieve Config finds differences between the device configuration and the repository configuration, it creates a new revision and assigns a new ID."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-004",
+    "domain": "fmgPolicy",
+    "skill": "discardWorkflowSession",
+    "format": "single",
+    "stem": "What happens to later workflow sessions when an administrator discards an earlier session?",
+    "options": [
+      "They remain pending",
+      "They become read-only",
+      "They require approval",
+      "They are also discarded"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Discarding a workflow session also discards all later sessions. Saving a session for later work is a different operation from discarding it.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/424502/workflow-mode",
+      "title": "FortiManager 7.6.1 Administration Guide: Workflow mode",
+      "locator": "Paragraph beginning \"If one approver from each approval group\"",
+      "fact": "When a workflow session is discarded, all later sessions are also discarded."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-005",
+    "domain": "fmgObjects",
+    "skill": "normalizedMappingPriority",
+    "format": "single",
+    "stem": "Both mapping types match a FortiGate. Which normalized interface mapping does FortiManager use?",
+    "options": [
+      "Per-device mapping",
+      "Per-platform mapping",
+      "Most recently saved mapping",
+      "Alphabetically first mapping"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Per-device mappings take precedence over per-platform mappings when a normalized interface is used in a policy. FortiManager uses the first matching mapping under that priority rule.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/36781/normalized-interfaces",
+      "title": "FortiManager 7.6.1 Administration Guide: Normalized interfaces",
+      "locator": "Opening paragraph",
+      "fact": "A normalized interface can contain per-device and per-platform mappings; per-device mappings have higher priority when used in a policy, and the first match is used."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-006",
+    "domain": "fmgAdvanced",
+    "skill": "haHeartbeatTransport",
+    "format": "single",
+    "stem": "Which transport and port carry heartbeat packets between members of a FortiManager HA cluster?",
+    "options": [
+      "UDP 5199",
+      "TCP 5199",
+      "TCP 541",
+      "UDP 541"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "FortiManager HA heartbeat packets use TCP port 5199. The specified port must be paired with TCP, not UDP.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/248695/synchronizing-the-fortimanager-configuration-and-ha-heartbeat",
+      "title": "FortiManager 7.6.1 Administration Guide: Synchronizing the FortiManager configuration and HA heartbeat",
+      "locator": "Paragraph beginning \"While the FortiManager cluster is operating\"",
+      "fact": "FortiManager HA heartbeat packets use TCP port 5199."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-007",
+    "domain": "fmgTrouble",
+    "skill": "initialRevisionDiffOrdering",
+    "format": "single",
+    "stem": "Why can the first committed revision show unexpected differences from the initially retrieved configuration?",
+    "options": [
+      "ADOM version mismatch",
+      "Automatic policy renumbering",
+      "Different configuration ordering",
+      "Stored certificate changes"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The initial retrieval preserves the FortiGate configuration order. Device Manager sequences a committed configuration differently, so the initial comparison can show more changes than the administrator made.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/154827/comparing-different-configuration-files",
+      "title": "FortiManager 7.6.1 Administration Guide: Comparing different configuration files",
+      "locator": "Example comparing version/ID 1 and version/ID 2",
+      "fact": "The initially retrieved configuration retains FortiGate ordering; after editing and committing in Device Manager, configuration items are sequenced differently, causing extra differences in the comparison."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-008",
+    "domain": "fmgObjects",
+    "skill": "resynchronizeLocalPolicyEdits",
+    "format": "single",
+    "stem": "After policies change directly on a managed FortiGate, which action resynchronizes policies and objects?",
+    "options": [
+      "Retrieve device configuration",
+      "Refresh device status",
+      "Save an ADOM revision",
+      "Reimport device policies"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Policies changed directly on the FortiGate must be reimported to resynchronize policies and objects. Retrieving the device configuration alone does not complete that policy import.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects",
+      "title": "FortiManager 7.6.1 Administration Guide: Importing policies and objects",
+      "locator": "Opening guidance after the import policy wizard description",
+      "fact": "Changes made directly on FortiGate require reimporting policies to resynchronize policies and objects."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-009",
+    "domain": "fmgAdmin",
+    "skill": "predefinedProfilePrivileges",
+    "format": "matrix",
+    "stem": "Match each permission combination to its unmodified built-in administrator profile. Profiles may be used more than once:",
+    "rows": [
+      "Device privileges writable; system privileges disabled",
+      "Firewall objects writable; system settings read-only",
+      "All system and device privileges enabled",
+      "Firewall policies writable; other device privileges read-only"
+    ],
+    "columns": [
+      "Restricted_User",
+      "Standard_User",
+      "Super_User",
+      "Package_User"
+    ],
+    "correct": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "explanation": "Standard_User enables read/write device privileges without system privileges. Super_User enables all system and device privileges, while Package_User enables read/write policies and objects with read-only system and other privileges.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/958144/administrator-profiles",
+      "title": "FortiManager 7.6.1 Administration Guide: Administrator profiles",
+      "locator": "Predefined system profiles list, Standard_User, Super_User, Package_User and Restricted_User",
+      "fact": "Row 1: Standard_User has no system privileges and read/write access to all device privileges. Row 2: Package_User has read/write policy and objects privileges, with read-only system and other privileges. Row 3: Super_User has all system and device privileges enabled. Row 4: Package_User has read/write policy and objects privileges, with read-only system and other privileges. Restricted_User instead has no system privileges and read-only device privileges."
+    }
+  },
+  {
+    "sourceId": "FMGA-PILOT-010",
+    "domain": "fmgTrouble",
+    "skill": "diagnoseConfigStatus",
+    "format": "matrix",
+    "stem": "Match each event to the configuration status shown in Device Manager. Statuses may be used more than once:",
+    "rows": [
+      "Installation fails",
+      "Both sides change; automatic synchronization does not occur",
+      "Only FortiGate changes; its configuration has not reached FortiManager",
+      "Connection to the managed device goes down"
+    ],
+    "columns": [
+      "Modified",
+      "Conflict",
+      "Out of Sync",
+      "Unknown"
+    ],
+    "correct": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "explanation": "An installation failure or unsynchronized changes on both sides produces Conflict. A device-side change that has not synchronized produces Out of Sync, while a lost connection produces Unknown.",
+    "source": {
+      "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/804314/viewing-configuration-status",
+      "title": "FortiManager 7.6.1 Administration Guide: Viewing configuration status",
+      "locator": "Config Status table, Conflict, Out of Sync, Unknown and Modified",
+      "fact": "Row 1: Install failed is listed under Conflict. Row 2: Changes on both FortiManager and the managed device that are not auto synced to FortiManager are listed under Conflict. Row 3: Changes on the managed device not synced to FortiManager are listed under Out of Sync. Row 4: Connection goes down is listed under Unknown. Modified refers to changes on FortiManager not synchronized with the managed device."
+    }
+  }
+]

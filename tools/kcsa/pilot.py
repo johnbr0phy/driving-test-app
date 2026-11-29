@@ -1,12 +1,5 @@
 """Original KCSA pilot. Choices are independently authored for each item."""
-ROWS = [('OV001',
-  'kcsaOverview',
-  'Which check establishes whether an approved signer vouched for an image before deployment?',
-  ['Signature verification', 'Vulnerability scanning', 'Dependency enumeration', 'Container benchmarking'],
-  'Signature verification checks an artifact against a trusted signing identity. Vulnerability scanning '
-  'instead looks for known weaknesses and does not establish who approved the artifact.',
-  'whitepaper',
-  'Signing, Trust, and Integrity'),
+ROWS = [('OV001', 'kcsaOverview', 'For container image signing, which artifact does the CNCF whitepaper identify as the signing target?', ['Image manifest', 'Image configuration file', 'Unpacked filesystem tree', 'Registry repository index'], 'The CNCF whitepaper describes container image signing as signing the container image manifest. It separately describes configuration-file and package signing; those are not the stated target of its container-image signing process.', 'whitepaper', 'Signing, Trust, and Integrity'),
  ('OV002',
   'kcsaOverview',
   'Which control conceals packaged application layers as artifacts pass through distribution systems?',

@@ -28,11 +28,11 @@ Curriculum: https://github.com/cncf/curriculum/blob/master/KCSA%20Curriculum.pdf
 - security-context: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/ (fetched 2026-11-29).
 - whitepaper: https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/ (fetched 2026-11-29).
 
-Question-specific sections and propositions are recorded in pilot-fact-map.json. Kubernetes documentation is CC BY 4.0, https://github.com/kubernetes/website/blob/main/LICENSE. Questions and explanations independently paraphrase technical facts; no source illustrations, logos or lengthy text are reproduced. Cloud Native Security Whitepaper v2 is the May 2022 edition, consulted for stable lifecycle and assurance principles, not current law.
+Question-specific sections and propositions are recorded in question-sources.json; the initial pilot also retains pilot-fact-map.json. Kubernetes documentation is CC BY 4.0, https://github.com/kubernetes/website/blob/main/LICENSE. Questions and explanations independently paraphrase technical facts; no source illustrations, logos or lengthy text are reproduced. Cloud Native Security Whitepaper v2 is the May 2022 edition, consulted for stable lifecycle and assurance principles, not current law.
 
 ## Product scope
 
-Four planned representative 50-question practices from 200 original items; not four full 60-question mocks. Four separate topic training steps. Four independently authored choices and one best answer per practice item. Only defensive security recognition, configuration purposes, evidence and controls are tested. No exploit procedures, evasion or attack replication. No claims of endorsement, official question access or guaranteed certification. No protected certification logos are used. Frequently changing legal obligations, fees and experimental controls are not question material.
+Four representative 50-question practice blocks from 200 original items; not four full 60-question mocks. Four separate topic training steps. Four independently authored choices and one best answer per practice item. Only defensive security recognition, configuration purposes, evidence and controls are tested. No exploit procedures, evasion or attack replication. No claims of endorsement, official question access or guaranteed certification. No protected certification logos are used. Frequently changing legal obligations, fees and experimental controls are not question material.
 
 ## Pilot repair sources, fetched 2026-11-29
 

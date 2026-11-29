@@ -1,0 +1,54 @@
+{
+  "examId": "fdnys12",
+  "stateCode": "FDNYS12",
+  "idBase": 57400,
+  "questionIdPrefix": "S12-",
+  "slug": "fdny-s12",
+  "landingPath": "fdny-s12-practice-test",
+  "engine": "v1",
+  "bankSize": 200,
+  "questionsPerTest": 50,
+  "testCount": 4,
+  "passPct": 70,
+  "realQuestions": 75,
+  "realMinutes": 135,
+  "officialWeights": null,
+  "allocation": "Editorial coverage of current owner S12 chapters1-16, excluding S15-only material; subject to source reconciliation",
+  "blueprint": [
+    {
+      "category": "s12Responsibilities",
+      "segment": "ADM",
+      "label": "Responsibilities and Impairments",
+      "count": 9,
+      "pool": 36
+    },
+    {
+      "category": "s12Systems",
+      "segment": "SYS",
+      "label": "Systems and Sprinkler Heads",
+      "count": 12,
+      "pool": 48
+    },
+    {
+      "category": "s12Equipment",
+      "segment": "EQP",
+      "label": "Water Supplies and Equipment",
+      "count": 14,
+      "pool": 56
+    },
+    {
+      "category": "s12Maintenance",
+      "segment": "MNT",
+      "label": "Inspection and Maintenance",
+      "count": 15,
+      "pool": 60
+    }
+  ],
+  "dashboardSteps": 8,
+  "priceRegion": "us",
+  "premium": true,
+  "tiger": "ffi",
+  "icon": "siren",
+  "sourceRevision": "March2024 ApplyPay guide;2022FireCode;July2026compiledrules",
+  "status": "provisional blueprint; source reconciliation and pilot review pending"
+}

@@ -10,6 +10,7 @@ import Image from "next/image";
 import { Smartphone, Monitor } from "lucide-react";
 import { states } from "@/data/states";
 import { HomeHero, HomeCTA } from "@/components/HomeHero";
+import { dmvLandingTryQuestions } from "@/lib/dmvLandingTryQuestion";
 import { T } from "@/components/T";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
@@ -145,7 +146,7 @@ export default function DmvLandingPage() {
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             <T k="landing.heroTitle">Free DMV Practice Tests for All 50 States</T>
           </h1>
-          <HomeHero />
+          <HomeHero questions={dmvLandingTryQuestions()} />
         </div>
       </div>
 

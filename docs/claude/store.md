@@ -5,7 +5,7 @@ Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code chang
 ### Zustand Store Structure
 
 The store in `/store/useStore.ts` is the single source of truth. Key sections:
-- `selectedState` — drives which questions are loaded; clearing state clears all progress
+- `selectedState`: drives which questions are loaded; switching an existing state clears DMV progress. The first state choice preserves progress from the landing's universal question.
 - `currentTests` — in-progress test sessions (questions, answers, timestamps)
 - `completedTests` — full history of finished tests
 - `training` / `trainingSets` — training mode progress with mastery tracking

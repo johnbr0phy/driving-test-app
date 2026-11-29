@@ -2,36 +2,36 @@
   {
     "questionId": "CSLBL-CON-001",
     "category": "cslbContracts",
-    "question": "When must parties authorize extra bathroom work under a California home-improvement contract?",
+    "question": "Besides scope and price, what schedule must a California home-improvement change order address?",
     "options": [
-      "Before installation begins",
-      "When the final invoice arrives",
-      "After the permit closes",
-      "During project acceptance"
+      "Progress payment schedule",
+      "Warranty expiration schedule",
+      "Inspection appointment schedule",
+      "Subcontractor hiring schedule"
     ],
-    "explanation": "CSLB requires the written change order to be signed before work covered by the change begins. Waiting for an invoice or inspection does not meet that timing requirement.",
+    "explanation": "CSLB requires the change order to identify the extra work, the price adjustment and the effect on the progress-payment schedule. An inspection schedule is not a substitute for the required payment terms.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/ContractingForSuccess.pdf",
       "locator": "Extra Work and Change Orders, PDFpages11-14",
-      "fact": "Writtenchangeorder signedbeforecommencementofchangedwork.",
+      "fact": "Writtenchangeorder describes scope,cost,and effectonprogresspayments.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "CSLBL-CON-002",
     "category": "cslbContracts",
-    "question": "Which electronic cancellation channel was added to California home-improvement requirements for 2026?",
+    "question": "Which digital contact detail must a California home-improvement contract give for the contractor?",
     "options": [
-      "Email to the listed address",
-      "Text to the sales agent",
-      "Message through the permit portal",
-      "Voicemail to the contractor"
+      "Email address",
+      "Business website",
+      "Social media handle",
+      "Online payment username"
     ],
-    "explanation": "AB1327 requires the contractor's email address in the contract and permits the buyer to cancel by email. Contacting a supplier, inspector or insurer is not notice to the contractor.",
+    "explanation": "The 2026 AB1327 requirements include the contractor's email address in the home-improvement contract. A website or social media account does not replace that contact detail.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/IndustryBulletins/2026/New%20Laws.FINAL.pdf",
       "locator": "AB1327 summary, PDFpage1",
-      "fact": "2026homeimprovement emailcancellation andcontractoremail disclosure.",
+      "fact": "AB1327requirescontractoremailaddress inhomeimprovementcontracts; noassertionemailcancellationneverexistedearlier.",
       "fetched": "2026-11-29"
     }
   }

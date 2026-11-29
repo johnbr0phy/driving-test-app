@@ -2,36 +2,36 @@
   {
     "questionId": "CSLBL-INS-001",
     "category": "cslbInsuranceLiens",
-    "question": "What makes a California conditional final-payment lien release binding after it is signed?",
+    "question": "A claimant received cleared progress funds but is still owed a final balance. Which California release fits?",
     "options": [
-      "Evidence the claimant was paid",
-      "Recording the original contract",
-      "Expiration of the bid deadline",
-      "Approval of the building permit"
+      "Unconditional progress release",
+      "Conditional progress release",
+      "Unconditional final release",
+      "Conditional final release"
     ],
-    "explanation": "CSLB explains that a conditional final-payment release binds when there is evidence of payment to that claimant. A signature alone does not satisfy the payment condition.",
+    "explanation": "An unconditional progress-payment release acknowledges progress funds already received while the job has an unpaid final balance. A final release addresses the final payment, and a conditional release is used before payment is established.",
     "source": {
       "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/Conditional_And_Unconditional_Waiver_Release_Form.aspx",
-      "locator": "Conditional Waiver and Release Upon Final Payment",
-      "fact": "Conditional finalrelease binding onlyif evidenceofpayment.",
+      "locator": "Unconditional Waiver and Release Upon Progress Payment",
+      "fact": "Unconditional progress form acknowledgesreceivedprogresspayment, notfinalpayment.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "CSLBL-INS-002",
     "category": "cslbInsuranceLiens",
-    "question": "A California mechanics lien secures unpaid construction charges against which property?",
+    "question": "Late preliminary notice generally protects California lien rights for work supplied how many days before service?",
     "options": [
-      "Property improved by the work",
-      "Every property owned by the debtor",
-      "Claimant's principal business site",
-      "Contractor's equipment at the site"
+      "20 days",
+      "10 days",
+      "30 days",
+      "60 days"
     ],
-    "explanation": "A mechanics lien is a claim against the improved real property. It is not a general claim attaching every asset owned by the debtor.",
+    "explanation": "CSLB explains that late preliminary notice reaches back twenty days and also protects subsequent work. Serving late does not automatically preserve the entire earlier period.",
     "source": {
-      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/",
-      "locator": "Understanding Mechanics Liens introductory explanation",
-      "fact": "Unpaid construction participants mayfilealien on improvedhomeownerproperty.",
+      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/How_To_Prevent_A_Mechanics_Lien.aspx",
+      "locator": "Keep Track of Paperwork, Preliminary Notice",
+      "fact": "Late notice reaches20days before delivery andafterwards.",
       "fetched": "2026-11-29"
     }
   }

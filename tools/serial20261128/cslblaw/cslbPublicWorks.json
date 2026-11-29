@@ -2,7 +2,7 @@
   {
     "questionId": "CSLBL-PUB-001",
     "category": "cslbPublicWorks",
-    "question": "Under California's ordinary public-works apprenticeship ratio, 45 journeyman hours require how many apprentice hours?",
+    "question": "Under California's ordinary ratio, 45 straight-time journeyman hours in one craft require how many apprentice hours?",
     "options": [
       "9 hours",
       "5 hours",
@@ -11,9 +11,9 @@
     ],
     "explanation": "DIR states the ordinary ratio as one apprentice hour for every five journeyman hours. Dividing 45 by five gives nine apprentice hours; applicable exemptions and approved standards must also be checked.",
     "source": {
-      "url": "https://www.dir.ca.gov/Public-Works/Apprentices.html",
-      "locator": "Contractors Responsibilities",
-      "fact": "Ordinary apprentice:journeyman hours1:5,45/5=9.",
+      "url": "https://www.dir.ca.gov/das/publicworksfaq.html",
+      "locator": "Minimum apprentice ratio, straight-time hours by craft",
+      "fact": "Ordinary1:5 minimum appliesstraighttimehoursin craft;45/5=9.",
       "fetched": "2026-11-29"
     }
   },
@@ -22,16 +22,16 @@
     "category": "cslbPublicWorks",
     "question": "A public-works contractor lacks apprentice-training approval. Who receives its California DAS140 contract-award information?",
     "options": [
-      "Every committee able to supply apprentices",
-      "Only the project's awarding agency",
-      "Only the contractor's liability insurer",
-      "Every contractor bidding for the job"
+      "All applicable local committees",
+      "Nearest committee for that craft",
+      "Owner's preferred training committee",
+      "Committee used on the previous job"
     ],
     "explanation": "DIR directs a contractor without approval to train apprentices to send DAS140 information to all apprenticeship committees able to supply the project. Sending it only to the awarding agency does not meet that instruction.",
     "source": {
       "url": "https://www.dir.ca.gov/Public-Works/Apprentices.html",
       "locator": "Contractors Responsibilities, DAS140",
-      "fact": "Nonapprovedtrainers sendawardinfo toallapprenticeshipcommittees ableto supplysite.",
+      "fact": "Contractor notapproved totrain mustnotifyallapplicablecommittees abletosupplycraftandsite.",
       "fetched": "2026-11-29"
     }
   }

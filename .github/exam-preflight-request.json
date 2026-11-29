@@ -1,26 +1,18 @@
 {
-  "commit": "c99ff746525983ff61161302105c837e4afb3e51",
-  "tree": "7b325adc526f76aad220259a7f78f8501ab24787",
+  "commit": "3aa5ef5c33d67d0a16fbefc1c91e055eaf25ad50",
+  "tree": "0d04ac0182a04e1c97bfabb8ade0245828d8ee06",
   "exams": [
     {
-      "id": "fmgadmin",
-      "engine": "v2",
-      "plan": {
-        "1": {
-          "fmg": {
-            "1": 40
-          }
-        },
-        "2": {
-          "fmg": {
-            "1": 40
-          }
-        },
-        "0": {
-          "fmg": {
-            "1": 120
-          }
-        }
+      "id": "hutruck",
+      "engine": "v1",
+      "lang": "hu",
+      "pools": {
+        "hutTraffic": 48,
+        "hutDriving": 20,
+        "hutMechanics": 52,
+        "hutChecks": 16,
+        "hutSafety": 32,
+        "hutCargo": 32
       }
     }
   ]

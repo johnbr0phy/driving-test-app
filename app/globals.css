@@ -15747,3 +15747,29 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-dark: 27 7% 65%;
     --brand-darker: 27 9% 78%;
   }
+
+/* FDNY F-03: muted violet, distinct from existing nearby hues. */
+[data-theme="fdnyf03"] {
+  --brand: 258 10% 48%;
+  --brand-hover: 258 10% 40%;
+  --brand-light: 258 10% 96%;
+  --brand-dark: 258 15% 32%;
+  --brand-darker: 258 20% 24%;
+  --brand-muted: 258 10% 70%;
+  --brand-border: 258 10% 78%;
+  --brand-border-light: 258 10% 88%;
+  --brand-gradient-from: 258 10% 95%;
+  --brand-gradient-to: 258 10% 98%;
+}
+
+  .dark [data-theme="fdnyf03"] {
+    --brand: 258 10% 49.4%;
+    --brand-hover: 258 10% 41.4%;
+    --brand-light: 258 10% 13%;
+    --brand-gradient-to: 258 10% 11%;
+    --brand-border-light: 258 10% 24%;
+    --brand-border: 258 10% 34%;
+    --brand-muted: 258 10% 45%;
+    --brand-dark: 258 15% 65%;
+    --brand-darker: 258 20% 78%;
+  }

@@ -162,6 +162,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   nyctlc: "US",
   flhealth: "US",
   txlifeonly: "US",
+  fdnyf03: "US",
   uklitu: "UK", uknmc: "UK", ukseru: "UK", ukcabseru: "UK", ukdrone: "UK", uksqe1: "UK", aatl2: "UK", cemap: "UK", ukcemap2: "UK",
   iedtt: "IE", iedttcv: "IE", iesafepass: "IE", iespsv: "IE", ieqfa: "IE", iepsa: "IE", iegarda: "IE", iehcap: "IE", ieplumbt2: "IE", cabcguard: "CA",
   caon: "CA", caqc: "CA", cabc: "CA", caab: "CA", camb: "CA", osslt: "CA", capal: "CA", caelec: "CA",
@@ -204,6 +205,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "fdnyf03",
   "nccptcpt",
   "flhealth", "txlifeonly",
   "ccht",

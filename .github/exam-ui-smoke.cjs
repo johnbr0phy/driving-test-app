@@ -189,6 +189,8 @@ async function fullTest(page, meta) {
   await page.locator('h1').waitFor();
   await page.screenshot({ path: path.join(out, `toeicread-landing-${device}-${theme}.png`) });
   const dash = await navigate(page, '/toeic-reading/dashboard', { theme, device });
+  await page.getByRole('button', { name: /^75\s+Personal practice goal/ }).click();
+  dash.chosenGoal = 75;
   await page.getByText('0/8', { exact: true }).waitFor({ timeout: 60000 });
   dash.freshProgress = '0/8';
   await page.screenshot({ path: path.join(out, `toeicread-dashboard-${device}-${theme}.png`) });

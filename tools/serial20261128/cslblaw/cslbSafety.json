@@ -74,18 +74,18 @@
   {
     "questionId": "CSLBL-SAF-005",
     "category": "cslbSafety",
-    "question": "During an imminent-danger evacuation, who may remain if provided the safeguards required for corrective work?",
+    "question": "When an employer uses the request-response IIPP access method, what is its outside response deadline?",
     "options": [
-      "Workers needed to correct the hazard",
-      "Workers assigned to finish the shift",
-      "Supervisors observing normal production",
-      "Employees who sign a risk waiver"
+      "Five business days after receipt",
+      "Ten business days after receipt",
+      "Fifteen calendar days after receipt",
+      "Thirty calendar days after receipt"
     ],
-    "explanation": "The IIPP rule removes exposed personnel except those needed to correct the condition. Those remaining must have the safeguards necessary for that corrective work.",
+    "explanation": "Under the request-response method, the employer must provide access in a reasonable time and no later than five business days after receiving the request. The regulation separately permits qualifying unobstructed electronic access.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/3203.html",
-      "locator": "Title 8 section 3203(a)(6)(B)",
-      "fact": "Necessary corrective personnel may remain with safeguards during imminent-hazard removal.",
+      "locator": "3203(a)(8)(B)(1)-(2)",
+      "fact": "Requested IIPP access no later than five business days; qualifying unobstructed electronic access alternative.",
       "fetched": "2026-11-29"
     }
   },
@@ -218,18 +218,18 @@
   {
     "questionId": "CSLBL-SAF-013",
     "category": "cslbSafety",
-    "question": "After a rainstorm, what must happen before workers return to an excavation exposed to increased hazards?",
+    "question": "Which designation must the person conducting required daily excavation safety inspections meet under Cal/OSHA?",
     "options": [
-      "Inspection by a competent person",
-      "Inspection after the next work shift",
-      "Approval from the material supplier",
-      "Survey only of the excavation depth"
+      "Competent person",
+      "Registered professional engineer",
+      "Licensed geotechnical consultant",
+      "Certified special inspector"
     ],
-    "explanation": "A competent person must inspect after a rainstorm or another event that increases excavation hazards. The inspection covers the excavation, surrounding area and protective systems.",
+    "explanation": "California requires these inspections to be conducted by a competent person. They are required before work, as needed during the shift, and after a rainstorm or other hazard-increasing occurrence when employee exposure is anticipated.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/1541.html",
-      "locator": "Title 8 section 1541(k)(1)",
-      "fact": "Competent-person inspections before work, daily/as needed and after rainstorms or hazard increases.",
+      "locator": "1541(k)(1)",
+      "fact": "Daily excavation inspections made by competent person; before work and after hazard-increasing occurrences.",
       "fetched": "2026-11-29"
     }
   },
@@ -254,18 +254,18 @@
   {
     "questionId": "CSLBL-SAF-015",
     "category": "cslbSafety",
-    "question": "Where possible, what base setback suits an extension ladder with a 20-foot working length?",
+    "question": "How long is a standard California Underground Service Alert excavation ticket valid before renewal is needed?",
     "options": [
-      "Five feet from top support",
-      "Four feet from top support",
-      "Six feet from top support",
-      "Ten feet from top support"
+      "28 calendar days",
+      "14 calendar days",
+      "30 calendar days",
+      "60 calendar days"
     ],
-    "explanation": "The horizontal distance should be one-quarter of the working length measured along the ladder. One-quarter of 20 feet is five feet.",
+    "explanation": "The CSLB law book gives a standard USA ticket a 28-calendar-day validity period. An excavation continuing beyond that period requires renewal before expiration; special continual-excavation tickets have separate rules.",
     "source": {
-      "url": "https://www.dir.ca.gov/title8/3276.html",
-      "locator": "Title 8 section 3276(e)(9)",
-      "fact": "Non-self-supporting ladder base distance one-quarter working length where possible.",
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 62, PDF page 85, Steps Required for Compliance",
+      "fact": "Standard USA ticket valid28calendar days; renew before expiration if excavation continues.",
       "fetched": "2026-11-29"
     }
   },
@@ -308,18 +308,18 @@
   {
     "questionId": "CSLBL-SAF-018",
     "category": "cslbSafety",
-    "question": "After initial hazard-communication training, which workplace change requires additional instruction under the California rule?",
+    "question": "After learning significant new chemical-hazard information, how soon must an employer revise the relevant labels?",
     "options": [
-      "Introduction of a new chemical hazard",
-      "Purchase of the same chemical again",
-      "Change in the chemical invoice number",
-      "Replacement of an identical container"
+      "Within six months",
+      "Within three months",
+      "Within thirty days",
+      "Within twelve months"
     ],
-    "explanation": "Additional hazard-communication training is required whenever a new chemical hazard is introduced. Another shipment of a chemical already covered does not by itself create a new hazard.",
+    "explanation": "Title 8 requires label revision within six months after becoming aware of significant new hazard information. Chemicals shipped after that period must carry the new information.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/5194.html",
-      "locator": "Title 8 section 5194(h)(1)",
-      "fact": "Hazard-communication training initial assignment and whenever new chemical hazard introduced.",
+      "locator": "5194(f)(11)",
+      "fact": "Significant new chemical-hazard information triggers label revision within six months.",
       "fetched": "2026-11-29"
     }
   },
@@ -362,36 +362,36 @@
   {
     "questionId": "CSLBL-SAF-021",
     "category": "cslbSafety",
-    "question": "How often must a worker perform a user seal check on a tight-fitting respirator?",
+    "question": "A subcontractor will perform excavation beside the general contractor's work. Whose USA ticket must cover it?",
     "options": [
-      "Every time it is put on",
-      "At annual fit testing",
-      "When ordering cartridges",
-      "On the first day of each month"
+      "Subcontractor's own excavation ticket",
+      "General contractor's project ticket",
+      "Property owner's excavation permit",
+      "Shared ticket held by the surveyor"
     ],
-    "explanation": "A user seal check is required every time a tight-fitting respirator is donned. The separate annual fit test does not replace these checks.",
+    "explanation": "Every contractor or subcontractor performing excavation must have its own USA identification number for the excavation it performs. Another contractor's ticket does not replace that obligation.",
     "source": {
-      "url": "https://www.dir.ca.gov/title8/5144.html",
-      "locator": "Title 8 section 5144(g)(1)(C)",
-      "fact": "User seal check each time tight-fitting respirator is donned.",
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 62, PDF page 85, Steps Required for Compliance",
+      "fact": "Every excavating contractor or subcontractor must have own USA ticket for excavation performed.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "CSLBL-SAF-022",
     "category": "cslbSafety",
-    "question": "Which routine silica-dust cleanup method is permitted when effective vacuuming and wet sweeping are feasible?",
+    "question": "What filtration does Cal/OSHA specify for vacuuming where silica-dust cleanup could expose employees?",
     "options": [
-      "HEPA-filtered vacuuming",
-      "Dry sweeping with a soft broom",
-      "Compressed air without capture",
-      "Dry brushing into open bins"
+      "HEPA-rated particulate filtration",
+      "MERV 13 ventilation filtration",
+      "Coarse-mesh prefiltration alone",
+      "Water-separator filtration alone"
     ],
-    "explanation": "The silica rule restricts dry sweeping or brushing when it could contribute to exposure and feasible dust-minimizing methods are available. HEPA-filtered vacuuming is one of the specified alternatives.",
+    "explanation": "The silica housekeeping rule specifies HEPA-filtered vacuuming as a dust-minimizing method. Dry sweeping is restricted when it could contribute to exposure and feasible alternatives exist.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/1532_3.html",
-      "locator": "Title 8 section 1532.3(f)(1)-(2)",
-      "fact": "Dry sweeping barred where exposure possible unless wet sweeping/HEPA/other minimizing methods infeasible.",
+      "locator": "1532.3(f)(1)",
+      "fact": "Housekeeping rule specifies HEPA-filtered vacuuming among exposure-minimizing methods.",
       "fetched": "2026-11-29"
     }
   },
@@ -416,18 +416,18 @@
   {
     "questionId": "CSLBL-SAF-024",
     "category": "cslbSafety",
-    "question": "Without rebuttal evidence, how is thermal-system insulation in a building completed in 1976 classified under Cal/OSHA?",
+    "question": "A 1976 building's pipe insulation has never been assessed. How does Cal/OSHA initially classify it?",
     "options": [
       "Presumed asbestos-containing material",
-      "Nonfriable asbestos-free material",
-      "Confirmed lead-containing material",
-      "Unregulated demolition debris"
+      "Confirmed asbestos-containing material",
+      "Asbestos-free material pending analysis",
+      "Material outside the asbestos standard"
     ],
-    "explanation": "The asbestos rule presumes thermal-system insulation and surfacing material in buildings constructed no later than 1980 contains asbestos. The presumption can be rebutted only through the procedures the rule permits.",
+    "explanation": "Thermal-system insulation in a building constructed no later than 1980 is presumed asbestos-containing material. The employer must use the permitted procedures to rebut that presumption; age alone does not confirm a laboratory result.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/1529.html",
-      "locator": "Title 8 section 1529(b), Presumed Asbestos Containing Material",
-      "fact": "PACM thermal-system insulation/surfacing material in buildings no later than 1980 unless rebutted.",
+      "locator": "1529(b), PACM; 1529(k)(5)",
+      "fact": "Thermal-system insulation in pre1981 buildings is PACM unless presumption rebutted.",
       "fetched": "2026-11-29"
     }
   },
@@ -488,18 +488,18 @@
   {
     "questionId": "CSLBL-SAF-028",
     "category": "cslbSafety",
-    "question": "A five-foot excavation could contain hazardous gas. What is required before employees enter it?",
+    "question": "Under California's excavation rules, an atmosphere below what oxygen concentration is considered oxygen-deficient?",
     "options": [
-      "Atmospheric testing before entry",
-      "Atmospheric testing after first entry",
-      "Visual inspection of soil alone",
-      "Gas testing only after symptoms"
+      "19.5 percent oxygen",
+      "18.0 percent oxygen",
+      "20.9 percent oxygen",
+      "23.5 percent oxygen"
     ],
-    "explanation": "Where a hazardous atmosphere exists or could reasonably be expected, excavations deeper than four feet must be tested before entry. Appearance and a worker's symptoms cannot replace the required testing.",
+    "explanation": "The excavation rule identifies oxygen deficiency as an atmosphere containing less than 19.5 percent oxygen. Where such a hazard could exist, excavations deeper than four feet require testing before entry.",
     "source": {
       "url": "https://www.dir.ca.gov/title8/1541.html",
-      "locator": "Title 8 section 1541(g)(1)(A)",
-      "fact": "Potentially hazardous atmospheres in excavations deeper than four feet tested before employee entry.",
+      "locator": "1541(g)(1)(A)-(B)",
+      "fact": "Atmosphere containing less than19.5percent oxygen is oxygen-deficient.",
       "fetched": "2026-11-29"
     }
   }

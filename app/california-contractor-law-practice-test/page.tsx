@@ -61,7 +61,7 @@ const faq = [
   },
   {
     "q": "How much practice is free?",
-    "a": "Start with a free topic set or the first practice test. Premium is a one-time US $9.99 purchase that unlocks the remaining locked steps and full statistics."
+    "a": "108 training questions across two topic sets and two practice tests are free with no account. Premium is a one-time US $9.99 purchase that adds the other 92 training questions, two more practice tests and full statistics."
   }
 ];
 

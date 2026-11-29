@@ -40,12 +40,12 @@
     "category": "cslbPublicWorks",
     "question": "Which two factors identify the applicable general prevailing wage determination for a California public-works crew?",
     "options": [
-      "Craft and project locality",
-      "Firm size and annual sales",
-      "Worker age and hire date",
-      "Contract value and profit margin"
+      "Craft and project county",
+      "Craft and employer's home county",
+      "Craft and worker's home county",
+      "Craft and payroll-processing county"
     ],
-    "explanation": "DIR issues determinations for a craft or classification within a geographic area. The employer's business size does not select the rate.",
+    "explanation": "DIR determines prevailing wages for the craft or classification in the project locality. The employer's headquarters or worker's residence does not select the project rate.",
     "source": {
       "url": "https://www.dir.ca.gov/OPRL/FAQ_PrevailingWage.html",
       "locator": "Q1 and Q3, methodology and general determinations",
@@ -56,7 +56,7 @@
   {
     "questionId": "CSLBL-PUB-004",
     "category": "cslbPublicWorks",
-    "question": "A wage determination has double asterisks after its expiration date. What must later project work reflect?",
+    "question": "A wage determination has double asterisks after its expiration date. What must work after that date reflect?",
     "options": [
       "Predetermined rate changes",
       "Original rates",
@@ -77,11 +77,11 @@
     "question": "A needed public-works craft is absent from DIR's general schedules. What should the awarding body request?",
     "options": [
       "Special prevailing wage determination",
-      "Independent contractor classification",
-      "Temporary wage withholding agreement",
-      "Apprenticeship ratio exemption"
+      "Neighboring county's general rate",
+      "State minimum-wage determination",
+      "Prior contractor's negotiated rate"
     ],
-    "explanation": "DIR provides a special determination when the craft or classification has no general determination. Requesting an apprenticeship exemption would not establish its wage.",
+    "explanation": "The awarding body may request a special determination for a craft or classification absent from general determinations. A neighboring county's schedule does not substitute for that process.",
     "source": {
       "url": "https://www.dir.ca.gov/OPRL/FAQ_PrevailingWage.html",
       "locator": "Q4, special prevailing wage determination",
@@ -200,18 +200,18 @@
   {
     "questionId": "CSLBL-PUB-012",
     "category": "cslbPublicWorks",
-    "question": "Which funding arrangement can make contracted construction public works under California's general statutory definition?",
+    "question": "A contractor asks whether a project falls under prevailing-wage law. Which DIR decision addresses that issue?",
     "options": [
-      "Partial payment from public funds",
-      "Private funds with city permits",
-      "Private funds with inspections",
-      "Private funds near a public highway"
+      "Coverage determination",
+      "General wage determination",
+      "Special wage determination",
+      "Predetermined wage change"
     ],
-    "explanation": "DIR's general definition includes work paid in whole or in part from public funds. Permit approval or a nearby highway alone does not establish that funding element.",
+    "explanation": "DIR's coverage-determination process addresses whether a specific project or type of work is subject to public-works requirements. General and special wage determinations identify rates rather than deciding coverage.",
     "source": {
-      "url": "https://www.dir.ca.gov/Public-Works/PublicWorks.html",
-      "locator": "Public works general definition",
-      "fact": "Contract construction funded wholly or partly by public funds is within general public-works definition.",
+      "url": "https://www.dir.ca.gov/OPRL/FAQ_PrevailingWage.html",
+      "locator": "Q13, coverage determination",
+      "fact": "Interested party may request written coverage determination for specific project/type of work.",
       "fetched": "2026-11-29"
     }
   }

@@ -34,5 +34,473 @@
       "fact": "Postedconspicuously eachjobsiteoffice orprovidedto eachsupervisoremployee readilyavailable.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "CSLBL-SAF-003",
+    "category": "cslbSafety",
+    "question": "Without exigent circumstances, what is the outside reporting deadline after learning of a serious workplace injury?",
+    "options": [
+      "Eight hours after knowledge",
+      "Twenty-four hours after knowledge",
+      "Five days after medical treatment",
+      "Next business day after knowledge"
+    ],
+    "explanation": "Cal/OSHA requires immediate reporting, meaning as soon as practically possible and no later than eight hours after the employer knows or should know. Eight hours is an outside limit, not permission to wait.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/342.html",
+      "locator": "Title 8 section 342(a)",
+      "fact": "Immediate report within eight hours of actual or constructive knowledge absent exigent circumstances.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-004",
+    "category": "cslbSafety",
+    "question": "Which hospital visit alone does not meet Cal/OSHA's inpatient-hospitalization definition of a serious injury?",
+    "options": [
+      "Admission solely for diagnostic tests",
+      "Admission for treatment of burns",
+      "Admission for surgical fracture repair",
+      "Admission for treatment of poisoning"
+    ],
+    "explanation": "Hospital admission solely for medical observation or diagnostic testing is excluded from the inpatient-hospitalization criterion. An amputation, lost eye or serious permanent disfigurement can independently make an injury reportable.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/330.html",
+      "locator": "Title 8 section 330(h)",
+      "fact": "Serious injury includes inpatient hospitalization except observation or diagnostic testing only.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-005",
+    "category": "cslbSafety",
+    "question": "During an imminent-danger evacuation, who may remain if provided the safeguards required for corrective work?",
+    "options": [
+      "Workers needed to correct the hazard",
+      "Workers assigned to finish the shift",
+      "Supervisors observing normal production",
+      "Employees who sign a risk waiver"
+    ],
+    "explanation": "The IIPP rule removes exposed personnel except those needed to correct the condition. Those remaining must have the safeguards necessary for that corrective work.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3203.html",
+      "locator": "Title 8 section 3203(a)(6)(B)",
+      "fact": "Necessary corrective personnel may remain with safeguards during imminent-hazard removal.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-006",
+    "category": "cslbSafety",
+    "question": "Which detail belongs in required IIPP training documentation along with employee names, dates and topics?",
+    "options": [
+      "Identity of training providers",
+      "Employees' annual wage rates",
+      "Customers' inspection approvals",
+      "Trainers' contractor license numbers"
+    ],
+    "explanation": "The IIPP documentation rule includes employee identification, training dates, training types and providers. It does not substitute project approvals or payroll details for the provider information.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3203.html",
+      "locator": "Title 8 section 3203(b)(2)",
+      "fact": "Training documentation includes employee identity, dates, types and training providers.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-007",
+    "category": "cslbSafety",
+    "question": "Without replenishment, how much drinking water must twelve outdoor workers have for a four-hour shift?",
+    "options": [
+      "12 gallons for the crew",
+      "6 gallons for the crew",
+      "24 gallons for the crew",
+      "48 gallons for the crew"
+    ],
+    "explanation": "California requires enough water to provide one quart per worker per hour. Twelve workers times four hours equals 48 quarts, or 12 gallons; effective replenishment can permit a smaller initial supply.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(c)",
+      "fact": "Water supply must permit one quart per employee per hour; replenishment permitted.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-008",
+    "category": "cslbSafety",
+    "question": "At what outdoor temperature must required shade already be present under California's heat-illness rule?",
+    "options": [
+      "Above 80 degrees Fahrenheit",
+      "At 85 degrees Fahrenheit",
+      "Above 90 degrees Fahrenheit",
+      "At 95 degrees Fahrenheit"
+    ],
+    "explanation": "Shade must be present when the temperature exceeds 80 degrees Fahrenheit. At 80 degrees or below, employers must still provide timely shade on an employee's request.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(d)(1)-(2)",
+      "fact": "Shade present above 80 F; timely on request at 80 F or below.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-009",
+    "category": "cslbSafety",
+    "question": "For outdoor construction, when do California's additional high-heat procedures become required based on temperature?",
+    "options": [
+      "At 95 degrees Fahrenheit",
+      "At 80 degrees Fahrenheit",
+      "At 85 degrees Fahrenheit",
+      "At 100 degrees Fahrenheit"
+    ],
+    "explanation": "High-heat procedures apply to covered industries, including construction, when the temperature reaches or exceeds 95 degrees Fahrenheit. The threshold for having shade present is different.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(a)(2) and (e)",
+      "fact": "Construction high-heat procedures apply at 95 F or above.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-010",
+    "category": "cslbSafety",
+    "question": "How long must a newly assigned worker be closely observed while acclimatizing in a high-heat area?",
+    "options": [
+      "First 14 days of employment",
+      "First 7 days of employment",
+      "First 30 days of employment",
+      "First 3 scheduled work shifts"
+    ],
+    "explanation": "The heat rule requires close observation by a supervisor or designee during the first 14 days of employment for a worker newly assigned to a high-heat area. This is an acclimatization measure.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3395.html",
+      "locator": "Title 8 section 3395(g)(2)",
+      "fact": "New employee assigned high-heat area closely observed first 14 days of employment.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-011",
+    "category": "cslbSafety",
+    "question": "In a trench four feet deep, what is the maximum lateral travel to safe egress?",
+    "options": [
+      "25 feet along the trench",
+      "15 feet along the trench",
+      "35 feet along the trench",
+      "50 feet along the trench"
+    ],
+    "explanation": "Trenches four feet or more in depth need a stairway, ladder, ramp or other safe exit arranged so workers travel no more than 25 feet laterally. The distance is travel along the trench, not its depth.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "Title 8 section 1541(c)(2)",
+      "fact": "Safe egress in trenches four feet or deeper within 25 feet lateral travel.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-012",
+    "category": "cslbSafety",
+    "question": "Without retaining devices, how far must hazardous spoil piles be kept from an excavation's edge?",
+    "options": [
+      "At least two feet",
+      "At least one foot",
+      "At least three feet",
+      "At least four feet"
+    ],
+    "explanation": "Excavated material that could fall or roll into the excavation must be kept at least two feet from the edge, restrained by suitable devices, or protected by a combination as needed.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "Title 8 section 1541(j)(2)",
+      "fact": "Hazardous material or equipment kept at least two feet from edge or retained.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-013",
+    "category": "cslbSafety",
+    "question": "After a rainstorm, what must happen before workers return to an excavation exposed to increased hazards?",
+    "options": [
+      "Inspection by a competent person",
+      "Inspection after the next work shift",
+      "Approval from the material supplier",
+      "Survey only of the excavation depth"
+    ],
+    "explanation": "A competent person must inspect after a rainstorm or another event that increases excavation hazards. The inspection covers the excavation, surrounding area and protective systems.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "Title 8 section 1541(k)(1)",
+      "fact": "Competent-person inspections before work, daily/as needed and after rainstorms or hazard increases.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-014",
+    "category": "cslbSafety",
+    "question": "Which excavation condition provides an express exception to the requirement for a cave-in protective system?",
+    "options": [
+      "Excavation entirely in stable rock",
+      "Excavation used for only one shift",
+      "Excavation with water pumped out",
+      "Excavation beside an existing footing"
+    ],
+    "explanation": "An excavation entirely in stable rock is an express exception. Another exception requires both a depth under five feet and a competent person's examination showing no potential cave-in.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541_1.html",
+      "locator": "Title 8 section 1541.1(a)(1)",
+      "fact": "Stable rock exception; under-five-foot exception requires competent examination no cave-in indication.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-015",
+    "category": "cslbSafety",
+    "question": "Where possible, what base setback suits an extension ladder with a 20-foot working length?",
+    "options": [
+      "Five feet from top support",
+      "Four feet from top support",
+      "Six feet from top support",
+      "Ten feet from top support"
+    ],
+    "explanation": "The horizontal distance should be one-quarter of the working length measured along the ladder. One-quarter of 20 feet is five feet.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/3276.html",
+      "locator": "Title 8 section 3276(e)(9)",
+      "fact": "Non-self-supporting ladder base distance one-quarter working length where possible.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-016",
+    "category": "cslbSafety",
+    "question": "When must workers have ready access to safety data sheets for hazardous chemicals in their work areas?",
+    "options": [
+      "Throughout each working shift",
+      "During office hours",
+      "At weekly safety meetings",
+      "During project orientation"
+    ],
+    "explanation": "Safety data sheets must be readily accessible during each work shift to employees in their work areas. Office availability alone is insufficient when it does not provide that access.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5194.html",
+      "locator": "Title 8 section 5194(g)(8)",
+      "fact": "SDS readily accessible during each work shift to employees in their work areas.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-017",
+    "category": "cslbSafety",
+    "question": "When can a portable container filled from a labeled chemical container qualify for the labeling exception?",
+    "options": [
+      "Immediate use by the transferring worker",
+      "Same-day use by the entire crew",
+      "Overnight storage in a locked cabinet",
+      "Use by anyone after verbal instruction"
+    ],
+    "explanation": "The exception is for the immediate use of the employee who makes the transfer. Immediate use means that person controls and uses it within the same work shift.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5194.html",
+      "locator": "Title 8 section 5194(c), Immediate use; 5194(f)(8)",
+      "fact": "Portable-container exception limited to immediate use by worker making transfer.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-018",
+    "category": "cslbSafety",
+    "question": "After initial hazard-communication training, which workplace change requires additional instruction under the California rule?",
+    "options": [
+      "Introduction of a new chemical hazard",
+      "Purchase of the same chemical again",
+      "Change in the chemical invoice number",
+      "Replacement of an identical container"
+    ],
+    "explanation": "Additional hazard-communication training is required whenever a new chemical hazard is introduced. Another shipment of a chemical already covered does not by itself create a new hazard.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5194.html",
+      "locator": "Title 8 section 5194(h)(1)",
+      "fact": "Hazard-communication training initial assignment and whenever new chemical hazard introduced.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-019",
+    "category": "cslbSafety",
+    "question": "When must an employee receive the medical evaluation needed for required respirator use at work?",
+    "options": [
+      "Before fit testing or required use",
+      "After passing the first fit test",
+      "Within thirty days of first use",
+      "After completing a trial work shift"
+    ],
+    "explanation": "The respiratory-protection rule requires medical evaluation before fit testing or required workplace use. A fit test checks the facepiece seal and does not replace medical evaluation.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5144.html",
+      "locator": "Title 8 section 5144(e)(1)",
+      "fact": "Medical evaluation precedes fit testing or required respirator use.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-020",
+    "category": "cslbSafety",
+    "question": "With no changes requiring earlier testing, how often must a required tight-fitting respirator be fit tested?",
+    "options": [
+      "At least once each year",
+      "Every second year",
+      "Every fifth year",
+      "At each shift change"
+    ],
+    "explanation": "Fit testing is required before initial use and at least annually. A different facepiece or a physical change affecting fit can require another test sooner.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5144.html",
+      "locator": "Title 8 section 5144(f)(2)-(3)",
+      "fact": "Tight-fitting respirator fit testing initial, changed facepiece, annually and relevant physical changes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-021",
+    "category": "cslbSafety",
+    "question": "How often must a worker perform a user seal check on a tight-fitting respirator?",
+    "options": [
+      "Every time it is put on",
+      "At annual fit testing",
+      "When ordering cartridges",
+      "On the first day of each month"
+    ],
+    "explanation": "A user seal check is required every time a tight-fitting respirator is donned. The separate annual fit test does not replace these checks.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/5144.html",
+      "locator": "Title 8 section 5144(g)(1)(C)",
+      "fact": "User seal check each time tight-fitting respirator is donned.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-022",
+    "category": "cslbSafety",
+    "question": "Which routine silica-dust cleanup method is permitted when effective vacuuming and wet sweeping are feasible?",
+    "options": [
+      "HEPA-filtered vacuuming",
+      "Dry sweeping with a soft broom",
+      "Compressed air without capture",
+      "Dry brushing into open bins"
+    ],
+    "explanation": "The silica rule restricts dry sweeping or brushing when it could contribute to exposure and feasible dust-minimizing methods are available. HEPA-filtered vacuuming is one of the specified alternatives.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_3.html",
+      "locator": "Title 8 section 1532.3(f)(1)-(2)",
+      "fact": "Dry sweeping barred where exposure possible unless wet sweeping/HEPA/other minimizing methods infeasible.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-023",
+    "category": "cslbSafety",
+    "question": "With feasible alternatives available, when may compressed air clean surfaces that could release respirable silica?",
+    "options": [
+      "With ventilation capturing the dust cloud",
+      "With a disposable mask worn nearby",
+      "With doors opened after blowing",
+      "With the cleanup limited to five minutes"
+    ],
+    "explanation": "Compressed air may be used with a ventilation system that effectively captures the dust cloud. The other exception is when no alternative method is feasible, which this question rules out.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_3.html",
+      "locator": "Title 8 section 1532.3(f)(2)",
+      "fact": "Compressed air allowed with effective capture ventilation or no feasible alternative method.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-024",
+    "category": "cslbSafety",
+    "question": "Without rebuttal evidence, how is thermal-system insulation in a building completed in 1976 classified under Cal/OSHA?",
+    "options": [
+      "Presumed asbestos-containing material",
+      "Nonfriable asbestos-free material",
+      "Confirmed lead-containing material",
+      "Unregulated demolition debris"
+    ],
+    "explanation": "The asbestos rule presumes thermal-system insulation and surfacing material in buildings constructed no later than 1980 contains asbestos. The presumption can be rebutted only through the procedures the rule permits.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1529.html",
+      "locator": "Title 8 section 1529(b), Presumed Asbestos Containing Material",
+      "fact": "PACM thermal-system insulation/surfacing material in buildings no later than 1980 unless rebutted.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-025",
+    "category": "cslbSafety",
+    "question": "Excluding abrasive blasting, what is California's construction lead exposure limit as an eight-hour time-weighted average?",
+    "options": [
+      "10 micrograms per cubic meter",
+      "2 micrograms per cubic meter",
+      "25 micrograms per cubic meter",
+      "50 micrograms per cubic meter"
+    ],
+    "explanation": "California's construction lead PEL is 10 micrograms per cubic meter as an eight-hour average. The action level is 2; abrasive blasting has a separate transitional limit.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_1.html",
+      "locator": "Title 8 section 1532.1(b) and (c)(1)",
+      "fact": "General lead PEL 10 micrograms/m3 eight-hour TWA; abrasive blasting exception 25 until 2030.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-026",
+    "category": "cslbSafety",
+    "question": "Where must required lead-protective clothing be removed when an employee finishes the work shift?",
+    "options": [
+      "Designated change area",
+      "Employee parking area",
+      "Open equipment storage yard",
+      "Employee's home laundry area"
+    ],
+    "explanation": "The lead rule requires protective clothing to be removed only in the provided change areas at the end of the shift. Contaminated clothing awaiting cleaning or disposal belongs in a closed container there.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1532_1.html",
+      "locator": "Title 8 section 1532.1(g)(2)(D)-(E)",
+      "fact": "Protective clothing removed only in change areas at work-shift completion.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-027",
+    "category": "cslbSafety",
+    "question": "What alternative does Cal/OSHA permit instead of GFCIs for temporary electrical supplies at building sites?",
+    "options": [
+      "Assured equipment grounding conductor program",
+      "Annual portable-tool replacement program",
+      "Monthly branch-circuit load-balancing program",
+      "Written extension-cord color-coding plan"
+    ],
+    "explanation": "California permits an assured equipment grounding conductor program, GFCIs, or both under this construction-site rule. The alternative program requires written procedures, inspections and specified electrical testing.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/2405_4.html",
+      "locator": "Title 8 section 2405.4(b)-(d)",
+      "fact": "GFCIs or assured equipment grounding conductor program or both permitted for construction sites.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "CSLBL-SAF-028",
+    "category": "cslbSafety",
+    "question": "A five-foot excavation could contain hazardous gas. What is required before employees enter it?",
+    "options": [
+      "Atmospheric testing before entry",
+      "Atmospheric testing after first entry",
+      "Visual inspection of soil alone",
+      "Gas testing only after symptoms"
+    ],
+    "explanation": "Where a hazardous atmosphere exists or could reasonably be expected, excavations deeper than four feet must be tested before entry. Appearance and a worker's symptoms cannot replace the required testing.",
+    "source": {
+      "url": "https://www.dir.ca.gov/title8/1541.html",
+      "locator": "Title 8 section 1541(g)(1)(A)",
+      "fact": "Potentially hazardous atmospheres in excavations deeper than four feet tested before employee entry.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

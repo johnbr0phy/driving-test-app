@@ -38,12 +38,12 @@
   {
     "questionId": "CSLBL-FIN-003",
     "category": "cslbFinances",
-    "question": "Under accrual accounting, when does a contractor recognize revenue from work already earned?",
+    "question": "A contractor finishes billed work in April and collects in June. Under accrual accounting, when is revenue recorded?",
     "options": [
-      "When work is earned",
-      "At collection",
-      "On bid acceptance",
-      "At loan approval"
+      "In April",
+      "In June",
+      "At contract signing",
+      "At fiscal year-end"
     ],
     "explanation": "Accrual accounting recognizes revenue when earned, even if payment comes later. Receiving a deposit is the recognition trigger under cash accounting, not accrual accounting.",
     "source": {
@@ -56,12 +56,12 @@
   {
     "questionId": "CSLBL-FIN-004",
     "category": "cslbFinances",
-    "question": "Which unpaid items are absent from a strict cash-basis record of construction operations?",
+    "question": "Which pair is absent from strict cash-basis accounting but appears under the accrual method?",
     "options": [
-      "Receivables and payables",
-      "Loan proceeds",
-      "Cash equipment purchases",
-      "Deposited customer checks"
+      "Accounts receivable and payable",
+      "Cash receipts and disbursements",
+      "Capital contributions and drawings",
+      "Loan proceeds and principal repayments"
     ],
     "explanation": "The CSLB reference book explains that strict cash accounting omits receivables and payables because cash has not moved. Actual cash receipts and payments are recorded.",
     "source": {
@@ -164,7 +164,7 @@
   {
     "questionId": "CSLBL-FIN-010",
     "category": "cslbFinances",
-    "question": "Which equity account represents corporate earnings accumulated after deducting dividends declared since formation?",
+    "question": "Which equity account accumulates corporate profits after deducting dividends declared since formation?",
     "options": [
       "Retained earnings",
       "Capital stock",
@@ -326,10 +326,10 @@
   {
     "questionId": "CSLBL-FIN-019",
     "category": "cslbFinances",
-    "question": "An investor funds a contractor in exchange for ownership and future profits. What financing is this?",
+    "question": "An investor funds a contractor in exchange for ownership and future profits. What funding type applies?",
     "options": [
-      "Equity financing",
-      "Bank debt",
+      "Equity investment",
+      "Bank borrowing",
       "Supplier credit",
       "Progress billing"
     ],
@@ -344,7 +344,7 @@
   {
     "questionId": "CSLBL-FIN-020",
     "category": "cslbFinances",
-    "question": "Which financing arrangement normally requires repayment of principal and periodic interest without transferring ownership?",
+    "question": "Which arrangement normally requires principal repayment and periodic interest without transferring ownership?",
     "options": [
       "Debt financing",
       "Share investment",
@@ -470,18 +470,18 @@
   {
     "questionId": "CSLBL-FIN-027",
     "category": "cslbFinances",
-    "question": "Which records does CDTFA specifically recommend retaining to substantiate a contractor's untaxed transactions?",
+    "question": "A contractor pays a separate shop to fabricate materials for its use. What enters the taxable cost?",
     "options": [
-      "Documents supporting nontaxable sales",
-      "Employee vacation request forms",
-      "Project safety-meeting attendance",
-      "Equipment maintenance checklists"
+      "Materials plus outside fabrication",
+      "Materials excluding fabrication",
+      "Fabrication excluding materials",
+      "Full installed construction price"
     ],
-    "explanation": "CDTFA lists documentation supporting nontaxable purchases or sales among the records contractors should keep. Safety and personnel documents do not establish the claimed tax treatment.",
+    "explanation": "CDTFA includes third-party fabrication charges in the taxable cost of materials to the contractor. The rule differs from a consumer contractor doing its own fabrication.",
     "source": {
       "url": "https://www.cdtfa.ca.gov/industry/construction-contractors/industry-topics.htm",
-      "locator": "Recordkeeping section",
-      "fact": "Keep supporting documents for nontaxable purchases/sales.",
+      "locator": "Materials, When Materials Are Fabricated by a Third Party",
+      "fact": "Outside fabrication charges are part of taxable material cost.",
       "fetched": "2026-11-29"
     }
   },
@@ -490,7 +490,7 @@
     "category": "cslbFinances",
     "question": "Where are California construction sales and use generally allocated for local and district tax purposes?",
     "options": [
-      "Construction jobsite",
+      "Project location",
       "Registered office",
       "Customer's mailing address",
       "Supplier's warehouse"

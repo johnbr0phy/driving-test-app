@@ -184,7 +184,7 @@
     "category": "cslbInsuranceLiens",
     "question": "An injury award increases for an employer's serious and willful misconduct. Who bears that increase?",
     "options": [
-      "Employer without policy coverage",
+      "Employer personally",
       "Workers' compensation carrier",
       "Injured worker's health insurer",
       "Uninsured Employers Benefits Trust Fund"
@@ -292,12 +292,12 @@
     "category": "cslbInsuranceLiens",
     "question": "What accompanies a private-project stop payment notice to require a construction lender to withhold funds?",
     "options": [
-      "Claimant's bond",
-      "Owner's completion certificate",
-      "Contractor's license renewal",
-      "Supplier's tax registration"
+      "Claimant's stop-notice bond",
+      "Contractor's performance bond",
+      "Owner's payment guarantee",
+      "Supplier's credit affidavit"
     ],
-    "explanation": "CSLB explains that the notice must be bonded to bind the construction lender. A completion certificate does not replace the claimant's security for the notice.",
+    "explanation": "CSLB explains that a stop payment notice must carry the claimant's bond to bind the construction lender. A contractor's performance bond addresses a different obligation.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
       "locator": "Printed p.58, Stop Notice",
@@ -328,10 +328,10 @@
     "category": "cslbInsuranceLiens",
     "question": "A claimant records a mechanics lien but omits required service and proof. What is the result?",
     "options": [
-      "Unenforceable lien",
-      "Extended payment deadline",
-      "Court judgment",
-      "Mortgage priority"
+      "Lien cannot be enforced",
+      "Lien takes junior priority",
+      "Lien amount is capped",
+      "Lien lasts only thirty days"
     ],
     "explanation": "The CSLB law book states that failure to serve the lien and complete the required proof of service makes it unenforceable. Recording alone does not complete all the requirements.",
     "source": {
@@ -346,10 +346,10 @@
     "category": "cslbInsuranceLiens",
     "question": "A properly licensed builder misses a mechanics lien deadline. Which separate remedy may remain available?",
     "options": [
-      "Breach-of-contract action",
-      "Late preliminary notice",
-      "Backdated completion notice",
-      "Automatic property foreclosure"
+      "Breach-of-contract suit",
+      "Lien foreclosure suit",
+      "Private lien renewal",
+      "Lien priority appeal"
     ],
     "explanation": "CSLB explains that mechanics lien remedies do not exclude an otherwise available contract action. Losing a statutory lien does not itself erase the underlying contract claim.",
     "source": {
@@ -380,36 +380,36 @@
   {
     "questionId": "CSLBL-INS-022",
     "category": "cslbInsuranceLiens",
-    "question": "What generally shortens a direct contractor's lien-recording window from ninety days to sixty after completion?",
+    "question": "Which recorded owner document can trigger a direct contractor's sixty-day deadline to record a California mechanics lien?",
     "options": [
       "Owner's valid notice of completion",
       "Contractor's final invoice",
       "Building inspector's correction notice",
       "Supplier's preliminary notice"
     ],
-    "explanation": "CSLB explains that a properly recorded notice of completion reduces the direct contractor's recording window to sixty days. Required service rules also apply; sending a final invoice does not trigger this reduction.",
+    "explanation": "A valid notice of completion can trigger a sixty-day period measured from recording that notice, subject to applicable service rules. Without a qualifying recorded notice, the general period is ninety days after completion.",
     "source": {
-      "url": "https://www.cslb.ca.gov/Consumers/Legal_Issues_For_Consumers/Mechanics_Lien/How_To_Prevent_A_Mechanics_Lien.aspx",
-      "locator": "Notice of Completion",
-      "fact": "Notice of completion shortens direct contractor recording period to 60 days.",
+      "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
+      "locator": "Printed page 54, original contractor checklist; Civil Code8412",
+      "fact": "Direct contractor records by earlier of90daysaftercompletion or60daysafterrecording qualifyingnotice; serviceconditions apply.",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "CSLBL-INS-023",
     "category": "cslbInsuranceLiens",
-    "question": "Who, besides the unpaid supplier itself, may execute and verify its California mechanics lien claim?",
+    "question": "A California bonded stop payment notice claims $24,000. What minimum bond amount does the statutory ratio require?",
     "options": [
-      "Authorized representative",
-      "Project building inspector",
-      "County tax assessor",
-      "Owner's mortgage appraiser"
+      "$30,000",
+      "$24,000",
+      "$36,000",
+      "$48,000"
     ],
-    "explanation": "The CSLB glossary permits signature and verification by the claimant or the claimant's agent. Inspection or appraisal duties do not supply that authority.",
+    "explanation": "The bond is one and one-quarter times the claim. Multiplying $24,000 by 1.25 gives $30,000; the claim alone is insufficient security.",
     "source": {
       "url": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf",
-      "locator": "Printed p.55, Claim of Lien",
-      "fact": "Claim may be signed and verified by claimant or claimant's agent.",
+      "locator": "Printed page55, Bonded Stop Notice",
+      "fact": "Bond amount1.25 times claim; original24000*1.25=30000.",
       "fetched": "2026-11-29"
     }
   },

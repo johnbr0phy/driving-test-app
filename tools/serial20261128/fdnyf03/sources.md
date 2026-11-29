@@ -1,20 +1,45 @@
 # FDNY F-03 sources
 
-Every question will be original and mapped to primary facts. No official samples or past questions are used. This is a source and pilot specification, not a completed bank. Fetched 2026-11-29.
+Every question is original and mapped to primary facts. No official sample questions, past questions or commercial practice material is used. Sources fetched and read 2026-11-29. The current artifact is a reviewed-in-progress pilot; the complete bank is not yet approved.
 
 ## Outline and format
 
 FDNY consolidated F-03/F-04 study booklet: https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf
-Downloaded through official home4.nyc.gov mirror. January 2026 revision for contact/payment information, substantive 2022 Fire Code. PDF59pages. F-03 covers the entire booklet, including temporary-event duties at the designated premises and special theatre precautions. F-04 omits theatre section and is a separate citywide temporary-assembly credential; this bank is F-03 only. Physical pages5/7 establish25questions,38minutes,70%pass,onebestansweroffour. No official domainweights; proposed7/5/5/8 allocation is editorial. Planned100originalitems,four25-questiontests,fourtrainingsteps. Physicalpage8 officialadministrationexamples excluded from author/reviewer text. Root incidentally saw those through webreader; noneused oradapted.
+
+Downloaded through the official home4.nyc.gov mirror. The January 2026 revision updates contact and payment information; the substantive material uses the 2022 Fire Code. The PDF has 59 pages. F-03 covers the entire booklet, including temporary-event duties at the designated premises and special theatre precautions. F-04 omits the theatre section and is a separate citywide temporary-assembly credential; this bank covers F-03 only.
+
+Physical pages 5 and 7 establish 25 questions, 38 minutes, a passing score of at least 70%, and one best answer from four choices. FDNY publishes no numerical domain weights. The planned 7/5/5/8 topic allocation is editorial, with 100 original items in four nonoverlapping 25-question tests and four topic training steps. Practice is untimed and does not reproduce the touchscreen examination or its administration. Physical page 8 contains administrative sample questions and was excluded from the author and reviewer source text. No samples were adapted.
 
 ## Primary Fire Code and rules
 
 FDNY Fire Code index: https://www.nyc.gov/site/fdny/codes/fire-code/fire-code.page
-Current2022FireCode with ownercorrections; bookletreferencesFC403,404,906. Direct applicable passages must be read before testing them.
 
-FDNY Rules: https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf
-Owner rules page https://www.nyc.gov/site/fdny/codes/fire-department-rules/fire-dept-rules.page identifies compilationpublishedJuly1,2026. Relevant403-01,403-02,404-01. No proposedrules listed asofcheck. Read directapplicable sections and resolvebookletconflicts before authoring.
+FDNY Rules, July 1, 2026 compilation: https://www.nyc.gov/assets/fdny/downloads/pdf/about/fdny-rules.pdf
+
+The owner index identifies the 2022 Fire Code, effective April 15, 2022, with posted corrections. The rules page, https://www.nyc.gov/site/fdny/codes/fire-department-rules/fire-dept-rules.page, lists no proposed rules at this check. Its 2026 amendment concerns ambulance charges, not these assembly duties.
+
+Current Chapter 4: https://home4.nyc.gov/assets/fdny/downloads/pdf/about/chapter-4-2022.pdf
+
+Read FC403 and FC407, including seating plans, standing restrictions and announcement qualifications. The booklet's broad FC404 reference is stale: current FC404 concerns office buildings; assembly occupancies are in FC407. Preserve plan-level thresholds and exceptions, authorized standing areas and approved announcement alternatives. R403-01 covers street fairs and similar outdoor gatherings. R403-02 covers theatre inspections, performance duties and records. R404-01 definitions distinguish an outdoor assembly area from indoor relocation.
+
+Current Chapter 9: https://www.nyc.gov/assets/fdny/downloads/pdf/about/chapter-9-2022.pdf
+
+Read FC901.7 and FC906, including impairment exceptions, inspection records, servicing and mounting qualifications. Current rule text controls when the study booklet is abbreviated or inconsistent.
+
+## Qualifications and exclusions
+
+- Generator fueling at street fairs is permitted only when the event is not open to the public, including after closing, not solely before opening.
+- The theatre closed-door rule concerns proscenium wall doors. Daily checks, performance checks and after-performance stage duties are distinct. A theatre's immediate system-outage reporting must reach FDNY.
+- Approved electronic theatre records are an alternative to a bound journal. Extinguisher inspection records may also use a filed checklist; electronic monitoring can change the ordinary monthly inspection interval.
+- F-03 does not authorize specialized alarm, sprinkler, LPG or extinguisher servicing work. Preserve the relevant qualification and supervision limits. S-95 visual supervision does not authorize technical maintenance or repairs.
+- Preserve outdoor-event scope, normal site-specific communication requirements, permitted standing and announcement exceptions. Omit ambiguous passage-width boundaries and blanket immediate F-01 requirements.
+- Battery questions concern compatible equipment and occupant safety. Omit residential charging-room dimensions and categorical bans on every aftermarket replacement. Medical response preserves dispatcher instructions; extinguisher use remains limited to trained users and suitable small fires.
+- No exam administration, fees, fines, historical casualty trivia, officeholders, official question material or firearm tactics are tested.
 
 ## Identity
 
-https://www.nyc.gov/site/fdny/business/all-certifications/cof-f03.page and https://nyc-business.nyc.gov/nycbusiness/description/cof-f03 confirm specific-person/location certificate for assemblysafety. Application/paymentcopy is inconsistent acrosslegacybusinesspageandnewbooklet; nottested. No examadministration,fees,fines,officeholder or officialsamplequestions. No firearm/tacticalinstructions; emergencyresponse only protectivecivilianprocedures fromownertext.
+FDNY certificate page: https://www.nyc.gov/site/fdny/business/all-certifications/cof-f03.page
+
+NYC Business certificate description: https://nyc-business.nyc.gov/nycbusiness/description/cof-f03
+
+These confirm the certificate applies to a specific person and location. Application and payment wording differs between legacy business copy and the updated booklet; those administrative facts are not tested. The study material and applicable law support original subject questions, not a claim of FDNY affiliation or access to its examination bank.

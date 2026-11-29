@@ -12,3 +12,8 @@ Every question is original, written from underlying facts. No source prose, case
 
 ## Scope and omissions
 English untimed single-answer practice, not a replica of statement-combination items. No statutory monetary limits, fees, changing rates, source cases or past exam content. Source changes that conflict with2022 notes must be resolved against current primary rules before use.
+
+## Current regulatory supplement
+- IA Practice Note on Illustration Rate Caps in Benefit Illustration for Participating Policies, effective1 July2025. https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20250228-5-EN/20250228-5-EN.pdf fetched2026-11-29 in full from HKMA official repository. Paragraphs1.3,2.1-2.4,3.1-3.7 distinguish projected benefits, scope and actual returns; current numerical caps are deliberately not tested.
+- IA Interpretation Note on the Review Mechanism for Illustration Rate Caps, July2026. https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260708-3-EN/20260708-3-EN.pdf fetched2026-11-29 in full. Establishes review mechanism, not a new guarantee or announcement of changed caps. Detailed actuarial formulas are outside this bank.
+- Current GL16/GL34 and GL25/27/28/29/30 direct IA downloads returned403. The2022 notes remain the owner's exam reference, but superseded or unverified detailed regulatory appendices are not treated as current. No current corporate fund-governance, remuneration, fulfillment-ratio calculation, precise gift exceptions or FNA exemption questions are drafted from inaccessible material.

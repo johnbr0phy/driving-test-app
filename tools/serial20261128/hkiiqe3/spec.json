@@ -1,0 +1,126 @@
+{
+  "id": "hkiiqe3",
+  "stateCode": "HKIIQE3",
+  "idBase": 56800,
+  "questionIdPrefix": "HKIIQE3-",
+  "slug": "iiqe-paper-3",
+  "landingPath": "/iiqe-paper-3-practice-test",
+  "passPct": 70,
+  "realQuestions": 50,
+  "realMinutes": 75,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "bankSize": 200,
+  "outline": "IA Paper III 2022 edition, printed vi:10/20/24/24/22%",
+  "categories": [
+    {
+      "key": "iiqe3Principles",
+      "label": "Principles and premiums",
+      "perTest": 5,
+      "segment": "PRI",
+      "pool": 20
+    },
+    {
+      "key": "iiqe3Types",
+      "label": "Life insurance plans",
+      "perTest": 6,
+      "segment": "TYP",
+      "pool": 24
+    },
+    {
+      "key": "iiqe3Annuities",
+      "label": "Annuities and group plans",
+      "perTest": 4,
+      "segment": "ANN",
+      "pool": 16
+    },
+    {
+      "key": "iiqe3Disability",
+      "label": "Disability benefits",
+      "perTest": 5,
+      "segment": "DIS",
+      "pool": 20
+    },
+    {
+      "key": "iiqe3Accident",
+      "label": "Accident and critical illness",
+      "perTest": 4,
+      "segment": "ACC",
+      "pool": 16
+    },
+    {
+      "key": "iiqe3Medical",
+      "label": "Medical and insurability riders",
+      "perTest": 3,
+      "segment": "MED",
+      "pool": 12
+    },
+    {
+      "key": "iiqe3Provisions",
+      "label": "Policy provisions",
+      "perTest": 6,
+      "segment": "PRO",
+      "pool": 24
+    },
+    {
+      "key": "iiqe3Values",
+      "label": "Policy values and options",
+      "perTest": 6,
+      "segment": "VAL",
+      "pool": 24
+    },
+    {
+      "key": "iiqe3Application",
+      "label": "Applications and conduct",
+      "perTest": 6,
+      "segment": "APP",
+      "pool": 24
+    },
+    {
+      "key": "iiqe3Underwriting",
+      "label": "Underwriting and claims",
+      "perTest": 5,
+      "segment": "UND",
+      "pool": 20
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Principles and Life Plans",
+      "categories": [
+        "principles",
+        "types",
+        "annuities"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Riders and Medical Benefits",
+      "categories": [
+        "disability",
+        "accident",
+        "medical"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Policy Provisions and Values",
+      "categories": [
+        "provisions",
+        "values"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Applications and Claims",
+      "categories": [
+        "application",
+        "underwriting"
+      ],
+      "size": 44
+    }
+  ],
+  "premium": "HKD78 existing regional price",
+  "tiger": "existing insurance tiger",
+  "differences": "English untimed single-answer practice; no combination-of-statements format;200 originals across4 nonoverlapping50-question blocks; training reusesbank"
+}

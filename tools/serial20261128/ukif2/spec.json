@@ -1,0 +1,113 @@
+{
+  "examId": "ukif2",
+  "stateCode": "UKIF2",
+  "idBase": 56000,
+  "questionIdPrefix": "CII2-",
+  "slug": "/cii-if2",
+  "landingPath": "/cii-if2-practice-test",
+  "passPct": 70,
+  "passPctKind": "CII standard pass mark; real results can be adjusted through awarding",
+  "realScoredQuestions": 100,
+  "realMinutes": 120,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "outlineEffective": "2026-01-01",
+  "outlineEnds": "2026-12-31",
+  "nextOutlineEffective": "2027-01-01",
+  "blueprintRounding": "Official LO1-7 weights 36/31/2/21/2/5/3 per100. Practice18/15/1/11/1/2/2 per50. LO1 split equally into personal and commercial products.",
+  "categories": [
+    {
+      "key": "if2Personal",
+      "label": "Personal Insurance Products",
+      "segment": "PER",
+      "perTest": 9,
+      "pool": 36
+    },
+    {
+      "key": "if2Commercial",
+      "label": "Commercial Insurance Products",
+      "segment": "COM",
+      "perTest": 9,
+      "pool": 36
+    },
+    {
+      "key": "if2Underwriting",
+      "label": "Underwriting and Policy Wordings",
+      "segment": "UND",
+      "perTest": 15,
+      "pool": 60
+    },
+    {
+      "key": "if2Premiums",
+      "label": "Premium Calculations",
+      "segment": "PRE",
+      "perTest": 1,
+      "pool": 4
+    },
+    {
+      "key": "if2Claims",
+      "label": "Claims Practice",
+      "segment": "CLM",
+      "perTest": 11,
+      "pool": 44
+    },
+    {
+      "key": "if2Conditions",
+      "label": "Policy Conditions in Claims",
+      "segment": "CND",
+      "perTest": 1,
+      "pool": 4
+    },
+    {
+      "key": "if2Technology",
+      "label": "Technology and Data Protection",
+      "segment": "TEC",
+      "perTest": 2,
+      "pool": 8
+    },
+    {
+      "key": "if2Service",
+      "label": "Customer Service",
+      "segment": "SER",
+      "perTest": 2,
+      "pool": 8
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Personal Lines and Service",
+      "categories": [
+        "if2Personal",
+        "if2Service"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Commercial Lines and Technology",
+      "categories": [
+        "if2Commercial",
+        "if2Technology"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Underwriting and Policy Wordings",
+      "categories": [
+        "if2Underwriting"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Claims and Calculations",
+      "categories": [
+        "if2Claims",
+        "if2Conditions",
+        "if2Premiums"
+      ],
+      "size": 52
+    }
+  ],
+  "premiumGbp": 7.99,
+  "tiger": "insurance",
+  "limitations": "Four shorter representative nonoverlapping50-question blocks, not official100-question or two-hour simulations. England and Wales/English law scope as specified. No reproduction of CII questions. Source coverage and pilot pending."
+}

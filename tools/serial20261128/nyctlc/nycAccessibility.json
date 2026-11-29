@@ -30,5 +30,357 @@
       "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
       "locator": "80-20(a)(6)(iv)"
     }
+  },
+  {
+    "questionId": "NYCTLC-ACC-003",
+    "category": "nycAccessibility",
+    "question": "TLC's WAV guide places the lap belt's red release button at which location?",
+    "options": [
+      "Right hip",
+      "Left hip",
+      "Chest center",
+      "Seat center"
+    ],
+    "explanation": "The illustrated guide places the lap belt across the passenger's lap, with its red release button at the right hip.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/driver-ed/wav-securement-howto-print-english.pdf",
+      "locator": "Step 8; PDF page 4"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-004",
+    "category": "nycAccessibility",
+    "question": "How many securement straps does TLC's WAV guide tell drivers to use?",
+    "options": [
+      "Six straps",
+      "Four straps",
+      "Five straps",
+      "Eight straps"
+    ],
+    "explanation": "The guide says to use all six straps: the wheelchair securements and the passenger's lap and shoulder restraints have separate jobs.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/driver-ed/wav-securement-howto-print-english.pdf",
+      "locator": "Tips; PDF page 2"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-005",
+    "category": "nycAccessibility",
+    "question": "In TLC's WAV sequence, what immediately follows tightening the front securements?",
+    "options": [
+      "Locking the wheelchair brakes",
+      "Connecting the shoulder strap",
+      "Tightening the lap belt",
+      "Sliding back securements into tracks"
+    ],
+    "explanation": "Step 4 tightens the front securements. Step 5 locks the wheelchair brakes, before the back securements are placed in the tracks.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/driver-ed/wav-securement-howto-print-english.pdf",
+      "locator": "Steps 4-6; PDF pages 3-4"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-006",
+    "category": "nycAccessibility",
+    "question": "After tightening all WAV restraints, how does TLC's guide check wheelchair securement?",
+    "options": [
+      "Gently push and pull the chair",
+      "Check only the brake lever positions",
+      "Ask the passenger to lift each wheel",
+      "Release one rear strap and retighten"
+    ],
+    "explanation": "The guide directs the driver to gently push and pull the wheelchair to test securement, then ask whether the passenger is comfortable.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/driver-ed/wav-securement-howto-print-english.pdf",
+      "locator": "After step 12; PDF page 1"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-007",
+    "category": "nycAccessibility",
+    "question": "Which item occupying the rear seats permits a front-seat passenger under TLC rules?",
+    "options": [
+      "Passenger mobility aids",
+      "Passenger shopping bags",
+      "Passenger suitcases",
+      "Passenger sports equipment"
+    ],
+    "explanation": "Step 10 tightens the lap belt. Step 11 then connects the shoulder strap, and step 12 tightens that strap.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/driver-ed/wav-securement-howto-print-english.pdf",
+      "locator": "Steps 10-12; PDF page 1"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-008",
+    "category": "nycAccessibility",
+    "question": "A wheelchair passenger requests a companion. What limits companions in an accessible taxi?",
+    "options": [
+      "Vehicle legal seating capacity",
+      "One companion per wheelchair",
+      "Two companions per booking",
+      "Seats left after one driver guest"
+    ],
+    "explanation": "An accessible taxi must accept as many companions as can legally be seated, as well as a service animal accompanying the passenger.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(a)(6)(vi)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-009",
+    "category": "nycAccessibility",
+    "question": "A passenger's folded mobility aid occupies the rear seats. Which seating arrangement does TLC allow?",
+    "options": [
+      "Passenger in the front seat",
+      "Passenger alongside the rear aid",
+      "Passenger seated in the cargo area",
+      "Passenger sharing the driver seat"
+    ],
+    "explanation": "The front-seat restriction has an exception when a passenger's mobility aids occupy the rear seats.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-15(f)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-010",
+    "category": "nycAccessibility",
+    "question": "A passenger with a disability needs help counting the fare. What does TLC require on request?",
+    "options": [
+      "Count cash aloud",
+      "Have the base quote the fare",
+      "Read the meter twice",
+      "Ask another passenger to count"
+    ],
+    "explanation": "On request, the driver must help the passenger count money aloud, and help access the card reader when needed.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(a)(6)(vii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-011",
+    "category": "nycAccessibility",
+    "question": "A passenger with a disability requests help with packages. What assistance does TLC require?",
+    "options": [
+      "Place, secure and retrieve them",
+      "Load them but leave retrieval to others",
+      "Retrieve them but leave loading to others",
+      "Carry them only after base approval"
+    ],
+    "explanation": "The accessible-service duties include placing, securing and retrieving a passenger's packages and personal items upon request.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(a)(6)(v)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-012",
+    "category": "nycAccessibility",
+    "question": "What extra fare may a taxi charge for transporting a passenger's service animal?",
+    "options": [
+      "No extra fare",
+      "One additional passenger fare",
+      "Base dispatch surcharge",
+      "Round-trip cleaning deposit"
+    ],
+    "explanation": "TLC prohibits an extra charge for a service animal or other assistance accompanying a passenger with a disability.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-17(a)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-013",
+    "category": "nycAccessibility",
+    "question": "A passenger's disability affects their behavior. Which fact alone permits a disorderly-conduct refusal?",
+    "options": [
+      "Conduct apart from disability",
+      "Need for repeated directions",
+      "Disability-related speech pattern",
+      "Disability-related movements"
+    ],
+    "explanation": "The disorderly or intoxicated passenger exception does not allow refusal solely because a person's disability causes the behavior. The rule requires a separate justified basis.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(b)(9)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-014",
+    "category": "nycAccessibility",
+    "question": "An animal is not in a kennel. Which status defeats TLC's container-based refusal exception?",
+    "options": [
+      "Service animal accompanying passenger",
+      "Pet with a city dog license",
+      "Pet booked through a dispatch app",
+      "Animal with a vaccination record"
+    ],
+    "explanation": "Although the general animal exception concerns a kennel or suitable container, it expressly excludes service animals accompanying passengers with disabilities.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(b)(7)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-015",
+    "category": "nycAccessibility",
+    "question": "A driver worries about seat damage. Which item is expressly excluded from TLC's article-damage refusal exception?",
+    "options": [
+      "Mobility aid",
+      "Leaking paint can",
+      "Unwrapped sharp tool",
+      "Mud-covered luggage"
+    ],
+    "explanation": "The exception for articles that may damage the vehicle expressly does not include mobility aids or service animals accompanying a passenger with a disability.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(b)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-016",
+    "category": "nycAccessibility",
+    "question": "A passenger with a disability travels alone. What condition may the driver impose before accepting them?",
+    "options": [
+      "No attendant requirement",
+      "Attendant for trips outside Manhattan",
+      "Attendant for rear-seat passengers",
+      "Attendant for cash-paying passengers"
+    ],
+    "explanation": "A TLC driver must not require a passenger with a disability to be accompanied by an attendant.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-20(a)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-017",
+    "category": "nycAccessibility",
+    "question": "Which marking identifies a wheelchair-accessible yellow or green taxi on NYC streets?",
+    "options": [
+      "Wheelchair symbol on hood and sides",
+      "Blue stripe around the roof light",
+      "White stripe across the rear window",
+      "Wheelchair symbol only on the meter"
+    ],
+    "explanation": "TLC identifies wheelchair-accessible taxis by the wheelchair symbol on the hood and sides of the vehicle.",
+    "source": {
+      "url": "https://www.nyc.gov/site/tlc/passengers/find-an-accessible-ride.page",
+      "locator": "Street hail: yellow or green taxis"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-018",
+    "category": "nycAccessibility",
+    "question": "How can a passenger without an app request an accessible yellow or green taxi?",
+    "options": [
+      "Call the accessible e-hail hotline",
+      "Call the NY DMV booking office",
+      "Call the borough parking office",
+      "Call the taxi inspection station"
+    ],
+    "explanation": "The current Accessible E-Hail service offers a telephone hotline as well as participating apps, so an app is not required.",
+    "source": {
+      "url": "https://www.nyc.gov/site/tlc/passengers/find-an-accessible-ride.page",
+      "locator": "E-Hail or call: yellow or green taxis"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-019",
+    "category": "nycAccessibility",
+    "question": "Under NYC's accessible FHV service, how should a WAV fare compare with the equivalent non-WAV trip?",
+    "options": [
+      "Same fare",
+      "Fixed wheelchair supplement",
+      "Double the base fare",
+      "Separate city-set flat fare"
+    ],
+    "explanation": "TLC says accessible for-hire service must be offered at the same fare as non-accessible service.",
+    "source": {
+      "url": "https://www.nyc.gov/site/tlc/passengers/find-an-accessible-ride.page",
+      "locator": "Accessible for-hire vehicles"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-020",
+    "category": "nycAccessibility",
+    "question": "A car service offers advance reservations and on-demand trips. Which must its accessible service offer?",
+    "options": [
+      "Both booking options",
+      "Advance reservations only",
+      "On-demand bookings only",
+      "A separate city booking schedule"
+    ],
+    "explanation": "Accessible for-hire service must offer the same booking options as the non-accessible service, including reservations and on-demand service.",
+    "source": {
+      "url": "https://www.nyc.gov/site/tlc/passengers/find-an-accessible-ride.page",
+      "locator": "Accessible for-hire vehicles"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-021",
+    "category": "nycAccessibility",
+    "question": "A wheelchair user prefers to transfer into a standard taxi. What does TLC's passenger guidance permit?",
+    "options": [
+      "Choosing a non-accessible vehicle",
+      "Using only a wheelchair-accessible taxi",
+      "Riding only in an accessible FHV",
+      "Using only a pre-booked green taxi"
+    ],
+    "explanation": "The guidance allows a passenger who can and prefers to transfer to use a standard, non-accessible vehicle.",
+    "source": {
+      "url": "https://www.nyc.gov/site/tlc/passengers/find-an-accessible-ride.page",
+      "locator": "Using an accessible vehicle; passenger choice"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-022",
+    "category": "nycAccessibility",
+    "question": "An accessible FHV starts a trip in Queens. Which destination lies within TLC's required service area?",
+    "options": [
+      "Nassau County",
+      "Suffolk County",
+      "Rockland County",
+      "Orange County"
+    ],
+    "explanation": "TLC lists trips from any of the five boroughs to the five boroughs, Nassau and Westchester counties, and the three regional airports.",
+    "source": {
+      "url": "https://www.nyc.gov/site/tlc/passengers/find-an-accessible-ride.page",
+      "locator": "Accessible for-hire vehicles; service area"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-023",
+    "category": "nycAccessibility",
+    "question": "A driver refuses a ride because of a wheelchair. Which city channel accepts the passenger's complaint?",
+    "options": [
+      "311",
+      "511",
+      "NY DMV road-test booking",
+      "Port Authority lost property"
+    ],
+    "explanation": "TLC directs passengers to report accessible-service refusals to 311, including the vehicle and trip details when available.",
+    "source": {
+      "url": "https://www.nyc.gov/site/tlc/passengers/find-an-accessible-ride.page",
+      "locator": "Report a problem"
+    }
+  },
+  {
+    "questionId": "NYCTLC-ACC-024",
+    "category": "nycAccessibility",
+    "question": "Which current program handles wheelchair-accessible taxi trips previously sent through Accessible Dispatch?",
+    "options": [
+      "Accessible E-Hail",
+      "Airport Short-Haul",
+      "Medallion Relief",
+      "Commuter Van Authorization"
+    ],
+    "explanation": "TLC's February 2026 notice says all Accessible Dispatch trips moved to Accessible E-Hail on March 1, 2026. The former MTM dispatch arrangement ended.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_26_02_english.pdf",
+      "locator": "February 2, 2026 notice; transition effective March 1, 2026"
+    }
   }
 ]

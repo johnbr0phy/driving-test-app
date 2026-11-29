@@ -2,7 +2,9 @@
 import json
 from pathlib import Path
 from collections import Counter
-from items import ITEMS
+from items import ITEMS as PILOT
+from fundamentals_extra import ITEMS as FUNDAMENTALS
+ITEMS = PILOT + FUNDAMENTALS
 ROOT = Path(__file__).resolve().parents[2]
 SEGMENTS = {"kcnaFundamentals":"FUN", "kcnaOrchestration":"ORC", "kcnaDelivery":"DEL", "kcnaArchitecture":"ARC"}
 counts = Counter()
@@ -17,6 +19,7 @@ for i, (category, stem, key, wrong, why, sources) in enumerate(ITEMS):
                      **{f"option{letter}": text for letter,text in zip("ABCD",options)},
                      correctAnswer="ABCD"[slot], correctIndex=slot, explanation=why))
     mapping[qid] = sources
+rows.sort(key=lambda q: (list(SEGMENTS).index(q["category"]),q["questionId"]))
 path=ROOT / "data/kcna-questions.json"
 path.parent.mkdir(exist_ok=True)
 path.write_text(json.dumps(rows, ensure_ascii=False, indent=2)+"\n")

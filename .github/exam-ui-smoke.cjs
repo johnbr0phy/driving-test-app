@@ -71,7 +71,7 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
   }
  }
  // Exercise a real zero-score attempt through all50 answer buttons, then reload progress.
- for(const exam of registry.filter(e=>e.passPct===null)){
+ for(const exam of registry){
   await restart();
   const ctx=await browser.newContext({viewport:{width:1215,height:790}});
   await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
@@ -90,10 +90,10 @@ async function restart(){console.log(new Date().toISOString(),'Restarting hosted
    await choices.nth(index).click();answered.push(q.questionId);
   }
   await page.waitForURL('**/test/1/results',{timeout:180000});
-  await page.getByText('Raw practice score only. The exam owner does not publish a numeric passing threshold.',{exact:true}).waitFor({timeout:60000});
+  if(exam.passPct===null)await page.getByText('Raw practice score only. The exam owner does not publish a numeric passing threshold.',{exact:true}).waitFor({timeout:60000});
   const resultText=await page.locator('body').innerText();
   if(!/0\s*(?:out of|\/|of)\s*50/.test(resultText))throw Error('Expected raw zero of50 '+resultText);
-  if(/\b(?:PASSED|FAILED|Ready for the exam)\b/.test(resultText))throw Error('Raw result contains pass or fail verdict');
+  if(exam.passPct===null&&/\b(?:PASSED|FAILED|Ready for the exam)\b/.test(resultText))throw Error('Raw result contains pass or fail verdict');
   await page.waitForFunction(()=>{const image=document.querySelector('[data-achievement] img');return image&&image.complete&&image.naturalWidth>0},{},{timeout:60000});
   await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await page.screenshot({path:path.join(out,'raw-zero-results.png')});
   await page.goto(base+exam.slug+'/dashboard',{waitUntil:'load',timeout:180000});

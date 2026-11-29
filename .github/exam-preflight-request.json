@@ -1,20 +1,21 @@
 {
-  "commit": "a8336bc37f16c2bef4552f878a2db68683cca981",
-  "tree": "17d81fc9f44643bd487893ba822308a14cde04e8",
+  "commit": "f3aae4cc9d4d344311aaf2fd40911de42ae3e035",
+  "tree": "7b293effdb84c9f4a88ffd8fead4f3ae5f485817",
   "exams": [
     {
-      "id": "genaileader",
+      "id": "kcsa",
       "engine": "v1",
       "lang": "en",
       "pools": {
-        "galFundamentals": 60,
-        "galApplications": 32,
-        "galPlatform": 40,
-        "galPrompting": 20,
-        "galQuality": 20,
-        "galBusiness": 28
+        "kcsaOverview": 28,
+        "kcsaComponents": 44,
+        "kcsaFundamentals": 44,
+        "kcsaThreats": 32,
+        "kcsaPlatform": 32,
+        "kcsaCompliance": 20
       }
     }
   ],
-  "captureOnly": false
+  "captureOnly": true,
+  "metadataOnly": true
 }

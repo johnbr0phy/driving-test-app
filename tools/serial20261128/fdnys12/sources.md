@@ -21,3 +21,7 @@ All questions will be original and mapped to primary facts. No question bank, of
 Plan: 200 items, four nonoverlapping untimed 50-question representative practice blocks and four topic training sets, initially 0/8. Blocks are shorter than the real 75-question assessment. Allocation 9/12/14/15 is editorial, not official weights. Existing US Premium pricing applies. No full-length or exam-identical claim.
 
 Exclude administrative sample pages 10-11, S-15 foam material (including interleaved entries), chapters 17-19, fees and test-administration questions. No diagrams or photos are republished. Manufacturer-specific settings, legacy exceptions, internal guide contradictions and changed-standard frequencies remain on hold until reconciled; unresolved facts will be omitted. Recalled model identification requires current authoritative evidence. Source breadth inventory is conditional and is not publication approval.
+
+## Supplemental primary technical source
+
+- Viking VK102 technical data, Form F_031414 Rev 04 March 2025: https://www.vikinggroupinc.com/sites/default/files/2026-07/031414.pdf (read directly 2026-11-29 through the web PDF reader). PDF page 1, section 5 Operation confirms that heat expands liquid inside the bulb, breaking the glass and releasing the closure. Independently checked by the source reviewer. Local download returned HTTP 403; no local-file hash is claimed. Used only for an original factual explanation, with no copied diagram or source wording.

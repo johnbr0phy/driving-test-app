@@ -42,7 +42,7 @@ function inline(text: string, keyBase: string, renderSlot?: RenderSlot): ReactNo
       return;
     }
     part = part.replace(new RegExp(DOLLAR, "g"), "$");
-    const tokens = part.split(/(\{\{\d+\u0002[^{}]+\}\}|\[\[\d+\]\]|\*\*[^*]+\*\*|__[^_]+__|\*[^*\n]+\*)/g);
+    const tokens = part.split(/(\{\{\d+\u0002[^{}]+\}\}|\[\[\d+\]\]|\*\*[^*]+\*\*|(?<!_)__[^_]+__(?!_)|\*[^*\n]+\*)/g);
     tokens.forEach((tok, j) => {
       const key = `${keyBase}-${i}-${j}`;
       const mark = tok.match(/^\{\{(\d+)\u0002([^{}]+)\}\}$/);
@@ -50,7 +50,7 @@ function inline(text: string, keyBase: string, renderSlot?: RenderSlot): ReactNo
       if (mark) out.push(<Fragment key={key}>{renderSlot ? renderSlot({ kind: "mark", index: Number(mark[1]), text: mark[2] }) : inline(mark[2], key)}</Fragment>);
       else if (blank) out.push(<Fragment key={key}>{renderSlot ? renderSlot({ kind: "blank", n: Number(blank[1]) }) : "_____"}</Fragment>);
       else if (tok.startsWith("**") && tok.endsWith("**")) out.push(<strong key={key}>{tok.slice(2, -2)}</strong>);
-      else if (tok.startsWith("__") && tok.endsWith("__")) out.push(<u key={key} className="decoration-2 underline-offset-2">{tok.slice(2, -2)}</u>);
+      else if (/^__[^_]+__$/.test(tok)) out.push(<u key={key} className="decoration-2 underline-offset-2">{tok.slice(2, -2)}</u>);
       else if (tok.startsWith("*") && tok.endsWith("*") && tok.length > 2) out.push(<em key={key}>{tok.slice(1, -1)}</em>);
       else if (tok) out.push(<Fragment key={key}>{tok}</Fragment>);
     });

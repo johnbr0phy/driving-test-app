@@ -1,0 +1,200 @@
+{
+  "stimuli": [
+    {
+      "id": "TOEICR-T1-P6-01",
+      "title": "Email: Changing a workshop booking",
+      "text": "To: Workshop participants\nFrom: Leena Patel, Claywell Studio\nSubject: New booking page\n\nSince Monday, our new booking page (31) ____ more than 60 reservations. The trial is going well, but several participants have asked how to change an existing booking.\n\n(32) ____\nYou can then choose a different time without entering your contact details again. Any change you save is (33) ____ copied into the room calendar, without staff involvement. Instructors see the revised time immediately.\n\nWe will add a short video guide next week. (34) ____, reception staff are available now to explain the process by telephone. Please have your reservation number ready when you call.\n\nThank you,\nLeena"
+    }
+  ],
+  "questions": [
+    {
+      "id": "TOEICR-T1-001",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicGrammar",
+      "skill": "Adverb forms",
+      "difficulty": 1,
+      "format": "single",
+      "stem": "The technician inspected each valve ____ before restarting the water pump:",
+      "options": ["careful", "carefully", "care", "carefulness"],
+      "correct": [1],
+      "explanation": "Carefully describes how the technician inspected the valves, so an adverb is needed. Careful is an adjective and cannot modify inspected here.",
+      "evidence": {
+        "source": "https://dictionary.cambridge.org/grammar/british-grammar/adverbs-functions",
+        "rule": "Adverbs can modify verbs; carefully supplies the manner of the action inspected in this original sentence."
+      }
+    },
+    {
+      "id": "TOEICR-T1-002",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicGrammar",
+      "skill": "Verb complements",
+      "difficulty": 2,
+      "format": "single",
+      "stem": "To avoid ____ customer records, use the import tool instead of typing names again:",
+      "options": ["duplicating", "to duplicate", "duplicate", "duplicated"],
+      "correct": [0],
+      "explanation": "Avoid takes an -ing verb form, so duplicating completes the sentence. To duplicate incorrectly uses a to-infinitive after avoid.",
+      "evidence": {
+        "source": "https://dictionary.cambridge.org/grammar/british-grammar/word-patterns-avoid-doing-something",
+        "rule": "When avoid is followed by another verb, that verb takes the -ing form."
+      }
+    },
+    {
+      "id": "TOEICR-T1-003",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicGrammar",
+      "skill": "Possessive relative clauses",
+      "difficulty": 2,
+      "format": "single",
+      "stem": "Employees ____ access cards expire this month should visit reception before Friday:",
+      "options": ["whom", "which", "who", "whose"],
+      "correct": [3],
+      "explanation": "Whose connects the employees to their access cards. Who refers to people but does not express the possession needed before access cards.",
+      "evidence": {
+        "source": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-whose",
+        "rule": "Whose introduces a relative clause expressing possession, including possession by people."
+      }
+    },
+    {
+      "id": "TOEICR-T1-004",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicVocabulary",
+      "skill": "Fees and charges",
+      "difficulty": 2,
+      "format": "single",
+      "stem": "Because members pay no entry charge, staff should ____ the fee on their bookings:",
+      "options": ["reduce", "retain", "collect", "waive"],
+      "correct": [3],
+      "explanation": "Waive means to stop requiring a payment that could otherwise be demanded. Reduce means to make the amount smaller, which does not by itself mean that no payment is required.",
+      "evidence": {
+        "source": "https://dictionary.cambridge.org/dictionary/english/waive; https://dictionary.cambridge.org/dictionary/english/reduce",
+        "rule": "Waive can mean not demanding something one has a right to demand; reduce means make smaller. The original sentence specifies that members pay nothing."
+      }
+    },
+    {
+      "id": "TOEICR-T1-005",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicVocabulary",
+      "skill": "Plans and certainty",
+      "difficulty": 2,
+      "format": "single",
+      "stem": "The launch date remains ____ until the supplier confirms when the packaging will arrive:",
+      "options": ["permanent", "punctual", "tentative", "frequent"],
+      "correct": [2],
+      "explanation": "Tentative describes a plan that is not yet certain or agreed. The date depends on information that the supplier has not confirmed.",
+      "evidence": {
+        "source": "https://dictionary.cambridge.org/dictionary/english/tentative",
+        "rule": "Tentative can describe a plan or idea that is not certain or agreed."
+      }
+    },
+    {
+      "id": "TOEICR-T1-006",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicVocabulary",
+      "skill": "Supplies and stock",
+      "difficulty": 2,
+      "format": "single",
+      "stem": "Please ____ the printer's paper supply; only two sheets remain in the tray:",
+      "options": ["replenish", "distribute", "catalogue", "consolidate"],
+      "correct": [0],
+      "explanation": "Replenish means to fill something up again. The small amount of paper remaining shows that the supply needs more sheets.",
+      "evidence": {
+        "source": "https://dictionary.cambridge.org/dictionary/english/replenish",
+        "rule": "Replenish means fill again or restore an earlier level; the original sentence describes a nearly exhausted paper supply."
+      }
+    },
+    {
+      "id": "TOEICR-T1-031",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicCompletion",
+      "skill": "Tense in context",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-P6-01",
+      "stem": "Which option completes gap (31)?",
+      "options": ["will process", "is processing", "has processed", "processes"],
+      "correct": [2],
+      "explanation": "Has processed reports reservations received from Monday up to the present. Will process refers to the future, which does not fit this report of the trial's progress since Monday.",
+      "evidence": {
+        "source": "TOEICR-T1-P6-01; https://dictionary.cambridge.org/grammar/british-grammar/since",
+        "rule": "Since Monday identifies a past starting point for the period continuing to the email's present; the present perfect reports the reservations processed in that period."
+      }
+    },
+    {
+      "id": "TOEICR-T1-032",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicCompletion",
+      "skill": "Sentence coherence",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-P6-01",
+      "stem": "Which sentence completes gap (32)?",
+      "options": [
+        "Your instructor receives a printed attendance list at the beginning of each workshop.",
+        "A link in your confirmation email opens the details of your current booking.",
+        "A link on the payment page displays a list of the materials used in class.",
+        "Your confirmation email will arrive after you attend the session you have reserved."
+      ],
+      "correct": [1],
+      "explanation": "Opening the current booking explains how participants can then choose a different time without re-entering their details. A list of class materials would not provide that connection.",
+      "evidence": {
+        "source": "TOEICR-T1-P6-01",
+        "rule": "Original passage evidence: the preceding sentence raises changing an existing booking; the following sentence describes choosing another time while retaining contact details. Opening the existing booking links those ideas."
+      }
+    },
+    {
+      "id": "TOEICR-T1-033",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicCompletion",
+      "skill": "Process vocabulary in context",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-P6-01",
+      "stem": "Which option completes gap (33)?",
+      "options": ["manually", "automatically", "occasionally", "previously"],
+      "correct": [1],
+      "explanation": "Automatically fits a system that copies each saved change without staff involvement. Occasionally would suggest that this happens only sometimes, whereas the email describes what happens with any change.",
+      "evidence": {
+        "source": "TOEICR-T1-P6-01; https://dictionary.cambridge.org/dictionary/english/automatically; https://dictionary.cambridge.org/dictionary/english/occasionally",
+        "rule": "Automatically can describe a system completing a task without human control; occasionally means sometimes but not often. The original text specifies any saved change, no staff involvement and immediate visibility."
+      }
+    },
+    {
+      "id": "TOEICR-T1-034",
+      "section": "read",
+      "test": 1,
+      "module": 1,
+      "domain": "toeicCompletion",
+      "skill": "Time transitions",
+      "difficulty": 2,
+      "format": "single",
+      "stimulusId": "TOEICR-T1-P6-01",
+      "stem": "Which option completes gap (34)?",
+      "options": ["Afterward", "Similarly", "Meanwhile", "Consequently"],
+      "correct": [2],
+      "explanation": "Meanwhile introduces help available while participants wait for the video guide. Afterward would place that help after the guide's arrival, which conflicts with available now.",
+      "evidence": {
+        "source": "TOEICR-T1-P6-01; https://dictionary.cambridge.org/dictionary/english/meanwhile; https://dictionary.cambridge.org/dictionary/english/afterwards",
+        "rule": "Meanwhile covers the period before an expected event; afterward/afterwards means after the time mentioned. The original email contrasts next week's video with telephone help now."
+      }
+    }
+  ]
+}

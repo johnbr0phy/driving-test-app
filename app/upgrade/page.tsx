@@ -6,7 +6,7 @@
 // uses, with quiz benefits listed, and sends the buyer back to ?redirect
 // (default /create) after Stripe.
 
-import { Suspense, useEffect } from "react";
+import { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { PaywallModal } from "@/components/PaywallModal";
@@ -45,12 +45,22 @@ function UpgradeContent() {
     : QUIZ_BENEFITS;
   const replayQuery = new URLSearchParams({ redirect: returnPath }).toString();
   const { paywallOpen, openPaywall, onOpenChange, handleUpgrade, prepareApplePay } = useUpgradeFlow("upgrade_page", returnPath, examId);
-  const open = () => openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
+  // The modal this page opens by itself is a page visit, not a tap on a lock:
+  // it must not enroll the browser in the paywall experiment or make a wallet
+  // session (docs/claude/premium.md). The button below opens it for real.
+  const [autoOpened, setAutoOpened] = useState(false);
+  const open = () => {
+    setAutoOpened(false);
+    openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
+  };
 
   useEffect(() => {
     if (!ready) return;
     if (skipOffer) router.replace(returnPath);
-    else openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
+    else {
+      setAutoOpened(true);
+      openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
+    }
     // openPaywall is recreated each render; the page opens the modal once auth settles.
   }, [ready, skipOffer, router, returnPath]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -80,6 +90,7 @@ function UpgradeContent() {
       </div>
       <PaywallModal
         examId={examId}
+        passive={autoOpened}
         open={ready && !skipOffer && paywallOpen}
         onOpenChange={(open) => {
           onOpenChange(open);

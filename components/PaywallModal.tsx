@@ -44,6 +44,12 @@ interface PaywallModalBaseProps {
   hideSocialProof?: boolean;
   /** The test being upsold: the paywall shows its crowned Premium tiger. Default the DMV's. */
   examId?: string;
+  /**
+   * Opened by the page itself, not by a tap on a lock (/upgrade). Shows
+   * Classic with card checkout only: no experiment enrollment and no wallet
+   * session, since visiting a page alone must not enroll the browser.
+   */
+  passive?: boolean;
 }
 type PaywallModalProps = PaywallModalBaseProps & (
   | { prepareApplePay: () => Promise<ApplePayCheckout>; designPreview?: undefined; previewHit?: never; walletPreview?: never }
@@ -67,6 +73,7 @@ export function PaywallModal({
   badge,
   hideSocialProof = false,
   examId = "dmv",
+  passive = false,
   designPreview,
   previewHit,
   walletPreview,
@@ -91,7 +98,7 @@ export function PaywallModal({
   if (open) paidRef.current = isGuest && !isNative ? guestPaidEmail() : null;
   const paidEmail = paidRef.current;
 
-  const assignment = usePaywallExperiment(open && !isNative && !paidEmail && !designPreview, examId);
+  const assignment = usePaywallExperiment(open && !passive && !isNative && !paidEmail && !designPreview, examId);
   const lastAssignment = useRef(assignment);
   if (open) lastAssignment.current = assignment;
   const shown = open ? assignment : lastAssignment.current;
@@ -103,11 +110,11 @@ export function PaywallModal({
     onOpenChange(false);
   };
   useEffect(() => {
-    if (open && !designPreview && !isNative && !paidEmail) warmPaywallApplePay();
-  }, [open, designPreview, isNative, paidEmail]);
+    if (open && !passive && !designPreview && !isNative && !paidEmail) warmPaywallApplePay();
+  }, [open, passive, designPreview, isNative, paidEmail]);
 
   // Do not show a different sales pitch or prepare a wallet while identity and assignment settle.
-  if (open && !designPreview && !isNative && !paidEmail && assignment === undefined) {
+  if (open && !passive && !designPreview && !isNative && !paidEmail && assignment === undefined) {
     return (
       <Dialog open={open} onOpenChange={onOpenChange}>
         <DialogContent aria-describedby={undefined} className="sm:max-w-sm">
@@ -227,7 +234,7 @@ export function PaywallModal({
           </div>
         ) : (
           <div className="flex flex-col items-center gap-2">
-            {open && (prepareApplePay ?
+            {open && !passive && (prepareApplePay ?
               <PaywallApplePay key={assignment ? "enrolled" : "standard"} prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} /> : walletPreview)}
             <Button
               onClick={handleUpgrade}

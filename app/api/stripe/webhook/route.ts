@@ -93,7 +93,7 @@ export async function POST(request: NextRequest) {
         const [fulfilled, user, payment] = await Promise.all([tx.get(checkoutRef), tx.get(userRef), tx.get(paymentRef)]);
         if (fulfilled.exists) {
           if (fulfilled.data()?.userId !== userId) throw new Error('Checkout ownership mismatch');
-          if (fulfilled.data()?.duplicateGuestPurchase === true) return 'duplicate';
+          if (fulfilled.data()?.duplicateGuestPurchase === true || fulfilled.data()?.duplicatePurchase === true) return 'duplicate';
           return fulfilled.data()?.legacyProcessed === true ? 'legacy' : 'current';
         }
         const data = user.data() ?? {};
@@ -111,10 +111,17 @@ export async function POST(request: NextRequest) {
             reconciledAt: new Date().toISOString() });
           return 'legacy';
         }
-        // A guest who paid with the email of an account that already has
-        // Premium bought nothing new: refunded below, never granted twice.
-        if (guestBuyer && data.subscription?.isPremium === true) {
-          tx.set(checkoutRef, { userId, eventId: event.id, duplicateGuestPurchase: true,
+        // An account that already has Premium from another payment or grant
+        // bought nothing new: refunded below, never granted twice, and its
+        // purchasedAt is left alone. A guest who paid with that account's
+        // email, or a signed-in buyer paying a second session (a wallet
+        // session left open in another tab, or wallet and card both used).
+        // The fences above already caught this payment's own entitlement, and
+        // the client never writes subscription, so a first purchase always
+        // finds isPremium unset here and is granted below.
+        if (data.subscription?.isPremium === true) {
+          tx.set(checkoutRef, { userId, eventId: event.id,
+            ...(guestBuyer ? { duplicateGuestPurchase: true } : { duplicatePurchase: true }),
             stripePaymentIntentId: paymentIntentId ?? null, fulfilledAt: new Date().toISOString() });
           return 'duplicate';
         }
@@ -133,9 +140,10 @@ export async function POST(request: NextRequest) {
       if (fulfillmentStatus === 'legacy') return NextResponse.json({ received: true, skipped: 'legacy_processed' });
       if (fulfillmentStatus === 'duplicate') {
         // Idempotent: a retried event refunds nothing twice.
+        const buyerKind = guestBuyer ? 'guest' : 'account';
         if (paymentIntentId) {
           try {
-            await stripe.refunds.create({ payment_intent: paymentIntentId, reason: 'duplicate' }, { idempotencyKey: `guest-duplicate-${session.id}` });
+            await stripe.refunds.create({ payment_intent: paymentIntentId, reason: 'duplicate' }, { idempotencyKey: `${buyerKind}-duplicate-${session.id}` });
           } catch (err) {
             const code = (err as { code?: string; type?: string })?.code;
             const type = (err as { type?: string })?.type;
@@ -145,19 +153,19 @@ export async function POST(request: NextRequest) {
               // this idempotency key for a day) is recorded for a person to
               // refund by hand; retrying it would only loop for days.
               if (type === 'StripeInvalidRequestError') {
-                console.error(`[webhook] duplicate guest purchase ${session.id} cannot be refunded:`, err);
+                console.error(`[webhook] duplicate ${buyerKind} purchase ${session.id} cannot be refunded:`, err);
                 await adminDb.collection('guestCheckoutProblems').doc(session.id).set({
                   problem: 'duplicate_refund_failed', userId, paymentIntentId,
                   error: String((err as Error)?.message ?? err).slice(0, 300), at: new Date().toISOString(),
                 }, { merge: true });
                 return NextResponse.json({ received: true, skipped: 'duplicate_refund_failed' });
               }
-              console.error(`[webhook] duplicate guest purchase ${session.id} not refunded yet:`, err);
+              console.error(`[webhook] duplicate ${buyerKind} purchase ${session.id} not refunded yet:`, err);
               return NextResponse.json({ error: 'Refund pending; retry required' }, { status: 503 });
             }
           }
         }
-        console.log(`Guest purchase ${session.id} refunded: account ${userId} already had Premium`);
+        console.log(`Duplicate ${buyerKind} purchase ${session.id} refunded: account ${userId} already had Premium`);
         return NextResponse.json({ received: true, skipped: 'already_premium_refunded' });
       }
 

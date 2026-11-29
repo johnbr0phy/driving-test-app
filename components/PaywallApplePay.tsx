@@ -2,9 +2,13 @@
 
 import { useLayoutEffect, useRef, useState } from "react";
 import { useTheme } from "@/contexts/ThemeContext";
-import { loadPaywallStripe } from "@/lib/paywallStripe";
+import { loadPaywallStripe, probePaywallApplePay } from "@/lib/paywallStripe";
+import { useStore } from "@/store/useStore";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { canOfferApplePay, mountPaywallApplePay } from "@/lib/paywallApplePay";
+
+// Shown in place of a second charge; the page shows Premium once reloaded.
+const ALREADY_PREMIUM = "This account already has Premium. Reload the page to use it.";
 
 interface Props {
   prepare: () => Promise<ApplePayCheckout>;
@@ -41,7 +45,13 @@ export function PaywallApplePay({ prepare, disabled = false, onBusyChange, onTot
     const timeout = window.setTimeout(() => setChecking(false), 8000);
     controller.current = mountPaywallApplePay(container.current, {
       load: loadPaywallStripe,
+      available: probePaywallApplePay,
       prepare,
+      alreadyPremium: () => {
+        const state = useStore.getState();
+        return !state.isGuest && state.subscription?.isPremium === true;
+      },
+      premium: () => setError(ALREADY_PREMIUM),
       disabled: () => disabledRef.current,
       show: price => {
         window.clearTimeout(timeout);

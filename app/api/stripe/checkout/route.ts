@@ -181,6 +181,10 @@ export async function POST(request: NextRequest) {
         ui_mode: 'custom' as const,
         payment_method_types: ['card' as const],
         return_url: successUrl,
+        // A wallet session is made for an open paywall, not a tap on Buy.
+        // Expire it soon (Stripe's minimum is 30 minutes; one more absorbs
+        // clock skew) so a forgotten tab cannot be paid hours later.
+        expires_at: Math.floor(Date.now() / 1000) + 31 * 60,
         // The public price shown on the paywall already uses the visitor's currency.
         adaptive_pricing: { enabled: false },
       } : {

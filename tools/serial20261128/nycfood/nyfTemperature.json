@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "NYCF-TMP-001",
+    "category": "nyfTemperature",
+    "question": "For a standard order, what minimum internal temperature must a NYC restaurant's ground-beef patty reach?",
+    "options": [
+      "158\u00b0F",
+      "150\u00b0F",
+      "155\u00b0F",
+      "165\u00b0F"
+    ],
+    "explanation": "NYC requires ground meat other than poultry to reach 158\u00b0F without interrupting cooking, unless the consumer orders otherwise. The separate poultry standard is 165\u00b0F.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(c)(4), PDF13",
+      "fact": "Ground/comminuted nonpoultry meat must reach158F unless otherwise ordered.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-002",
+    "category": "nyfTemperature",
+    "question": "Soup leaves hot holding at 140\u00b0F at 10:40 a.m. By when must cooling bring it to 70\u00b0F?",
+    "options": [
+      "12:40 p.m.",
+      "11:40 a.m.",
+      "2:40 p.m.",
+      "4:40 p.m."
+    ],
+    "explanation": "The first cooling stage must reach 70\u00b0F within two hours of removal from hot holding. Two hours after 10:40 a.m. is 12:40 p.m.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(e)(1), PDF14",
+      "fact": "Cool140Fto70Fwithin2hours.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

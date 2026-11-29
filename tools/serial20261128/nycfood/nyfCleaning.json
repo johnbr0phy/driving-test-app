@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "NYCF-CLN-001",
+    "category": "nyfCleaning",
+    "question": "At 170\u00b0F, how long must utensils remain fully immersed for manual hot-water sanitizing in NYC?",
+    "options": [
+      "30 seconds",
+      "15 seconds",
+      "10 seconds",
+      "20 seconds"
+    ],
+    "explanation": "Manual hot-water sanitizing requires complete immersion for at least 30 seconds at 170\u00b0F or above. A shorter dip does not meet this method.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.29(a)(3)(A), PDF26",
+      "fact": "Hotwater sanitizing170F30seconds.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-CLN-002",
+    "category": "nyfCleaning",
+    "question": "For one-minute chlorine immersion at 75\u00b0F, what minimum available-chlorine concentration does NYC's Health Code specify?",
+    "options": [
+      "50 ppm",
+      "25 ppm",
+      "100 ppm",
+      "200 ppm"
+    ],
+    "explanation": "The specified chlorine immersion method uses at least 50 ppm available chlorine at 75\u00b0F for one minute. The 200 ppm figure applies to the listed quaternary ammonium method.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(ii)(2), PDF5",
+      "fact": "Chlorine50ppm75F1min.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

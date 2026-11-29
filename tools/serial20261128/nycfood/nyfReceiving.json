@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "NYCF-REC-001",
+    "category": "nyfReceiving",
+    "question": "Which delivered seafood is exempt from NYC's shellfish-tag retention requirement when sold without other parts?",
+    "options": [
+      "Shucked scallop adductor muscles",
+      "Oysters in their shells",
+      "Shucked clam meat",
+      "Mussels in their shells"
+    ],
+    "explanation": "The Health Code specifically exempts shucked scallop adductor muscles from keeping tags. The exemption does not extend to the other molluscan shellfish listed.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.04(c), PDF6",
+      "fact": "No tags required to be kept for shucked scallop adductor muscles.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-REC-002",
+    "category": "nyfReceiving",
+    "question": "Which item returned from a customer's table may be served to another customer in NYC?",
+    "options": [
+      "Mustard packet with its seal intact",
+      "Bread roll in an open basket",
+      "Butter portion on an uncovered plate",
+      "Lemon wedge on a drink saucer"
+    ],
+    "explanation": "Previously served food generally cannot be served again. An individually wrapped item is excepted when its wrapper seal remains unopened.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.07(l), PDF10",
+      "fact": "Exception to re-service prohibition for individually wrapped foods with unopened seal.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

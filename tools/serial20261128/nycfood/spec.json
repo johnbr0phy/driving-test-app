@@ -1,0 +1,91 @@
+{
+  "examId": "nycfood",
+  "stateCode": "NYCFOOD",
+  "prefix": "NYCF-",
+  "idBase": 56300,
+  "slug": "/nyc-food-protection",
+  "landingPath": "/nyc-food-protection-practice-test",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "realQuestions": 50,
+  "realMinutes": 60,
+  "priceUSD": 9.99,
+  "categories": [
+    {
+      "key": "nyfHazards",
+      "segment": "HAZ",
+      "label": "Foodborne hazards",
+      "perTest": 7,
+      "pool": 28
+    },
+    {
+      "key": "nyfHygiene",
+      "segment": "HYG",
+      "label": "Personal hygiene",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "nyfReceiving",
+      "segment": "REC",
+      "label": "Receiving and storage",
+      "perTest": 8,
+      "pool": 32
+    },
+    {
+      "key": "nyfTemperature",
+      "segment": "TMP",
+      "label": "Time and temperature",
+      "perTest": 12,
+      "pool": 48
+    },
+    {
+      "key": "nyfCleaning",
+      "segment": "CLN",
+      "label": "Cleaning and sanitizing",
+      "perTest": 10,
+      "pool": 40
+    },
+    {
+      "key": "nyfFacilities",
+      "segment": "FAC",
+      "label": "Facilities and pest control",
+      "perTest": 7,
+      "pool": 28
+    }
+  ],
+  "training": [
+    {
+      "name": "Hazards and Personal Hygiene",
+      "categories": [
+        "nyfHazards",
+        "nyfHygiene"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Receiving and Facilities",
+      "categories": [
+        "nyfReceiving",
+        "nyfFacilities"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Time and Temperature",
+      "categories": [
+        "nyfTemperature"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Cleaning and Sanitizing",
+      "categories": [
+        "nyfCleaning"
+      ],
+      "size": 40
+    }
+  ],
+  "blueprintNote": "Editorial allocation across the owner course/manual; no official question weights published. Four distinct50-question tests match real item count; no60-minute timer or official certification."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "NYCF-HAZ-001",
+    "category": "nyfHazards",
+    "question": "Which organisms must controls address when a NYC establishment uses reduced oxygen packaging?",
+    "options": [
+      "C. botulinum and L. monocytogenes",
+      "Salmonella and Campylobacter",
+      "Norovirus and hepatitis A",
+      "Trichinella and Anisakis"
+    ],
+    "explanation": "Article 81 requires controls against growth and toxin formation from C. botulinum or Listeria monocytogenes in reduced oxygen packaging. Removing air does not make the food sterile.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.12(a), PDF17",
+      "fact": "ROP requires at least two controls to prevent C.botulinum or L.monocytogenes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-HAZ-002",
+    "category": "nyfHazards",
+    "question": "A laboratory reports a food's water activity. What characteristic does that value describe?",
+    "options": [
+      "Free moisture available in the food",
+      "Total water added during preparation",
+      "Acidity of the finished food",
+      "Percentage of water lost in cooking"
+    ],
+    "explanation": "Water activity measures free moisture, rather than total water content. The Health Code defines it using the food's vapor pressure relative to pure water at the same temperature.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.03(c), PDF2",
+      "fact": "Aw measures free moisture using vapor pressure ratio.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

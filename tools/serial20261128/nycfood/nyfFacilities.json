@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "NYCF-FAC-001",
+    "category": "nyfFacilities",
+    "question": "What is NYC's maximum distance from a food preparation area to a hand-washing sink?",
+    "options": [
+      "25 feet",
+      "15 feet",
+      "35 feet",
+      "50 feet"
+    ],
+    "explanation": "A hand-washing sink must be no more than 25 feet from a food preparation, service or ware-washing area. Access must also remain unobstructed.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.21(a)(1), PDF24",
+      "fact": "Handwashsink within25feet.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-FAC-002",
+    "category": "nyfFacilities",
+    "question": "Which agency licenses the pest professional contracted by a NYC restaurant under its Health Code?",
+    "options": [
+      "NYS Environmental Conservation",
+      "NYC Health and Mental Hygiene",
+      "NYS Agriculture and Markets",
+      "NYC Consumer and Worker Protection"
+    ],
+    "explanation": "The required pest professional is licensed by the New York State Department of Environmental Conservation. The restaurant must keep records that include the professional's license number.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.23(b)(2), PDF25",
+      "fact": "Exterminator must be licensed by NYSDEC.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

@@ -1,4 +1,4 @@
-# Original items with question-specific primary-source locators.
+# Original source rows. Rebuild with python3 tools/genaileader/build.py.
 ROWS = [('FUN',
   'A retailer groups purchase histories without predefined customer segments. Which learning approach fits '
   'this task?',
@@ -89,16 +89,17 @@ ROWS = [('FUN',
   'modelgarden',
   'Overview and Advantages; study p9 Model Registry tracks versions'),
  ('PLT',
-  'An assistant needs live inventory counts from an existing API. Which integration should the team use?',
-  ['Fine-tune on archived stock reports',
-   'Index warehouse manuals for retrieval',
-   'Call the inventory lookup function',
-   'Add examples from prior stock queries'],
+  'What does a model return when it requests an external tool through function calling?',
+  ['Function implementation source',
+   'Remote service response body',
+   'Function name and arguments',
+   'Completed execution trace'],
   2,
-  'Function calling connects a model-driven application with external APIs. Fine-tuning on past reports '
-  'cannot reliably supply the current stock count.',
+  'Function calling returns structured data identifying a tool and its arguments. The application executes '
+  'that tool and provides the result to the model; the model does not itself return the completed external '
+  'execution.',
   'functions',
-  'Use cases: Integrate with external APIs'),
+  'Introduction: model outputs structured tool name/parameters; application executes tool.'),
  ('PLT',
   'In Conversational Agents, what supplies task instructions to an LLM and can delegate conversation '
   'handling?',
@@ -178,11 +179,14 @@ ROWS = [('FUN',
   'iam',
   'Access in Google Cloud; Principal, Role, Resource'),
  ('BUS',
-  'Which fairness criterion requires equal true-positive rates across groups defined by a sensitive '
-  'attribute?',
-  ['Demographic parity', 'Predictive parity', 'Counterfactual fairness', 'Equality of opportunity'],
+  "Which Google Cloud service centralizes posture findings across an organization's cloud resources?",
+  ['Cloud Key Management Service',
+   'Identity and Access Management',
+   'Cloud Armor policies',
+   'Security Command Center'],
   3,
-  'Equality of opportunity compares true-positive rates across groups. Demographic parity compares positive '
-  'prediction rates rather than conditioning on the actual positive outcome.',
-  'glossary',
-  'equality of opportunity; demographic parity')]
+  'Security Command Center brings together findings about risks and resource posture. IAM controls '
+  'permissions, while Cloud KMS manages cryptographic keys and Cloud Armor provides application protection.',
+  'scc',
+  'Overview: risk management; postures and policies; built-in/integrated/third-party findings. Outline4.2 '
+  'explicitly names service; study10 describes posture visibility.')]

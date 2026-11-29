@@ -51,13 +51,19 @@
   },
   "GAL-PLT-002": {
     "source": "functions",
-    "locator": "Use cases: Integrate with external APIs",
-    "itemSha256": "14820594ef9938cd1be1bf44700e626e165a072e143aabe1a0bbf204c4e4198c"
+    "locator": "Introduction: model outputs structured tool name/parameters; application executes tool.",
+    "itemSha256": "ae7019b0d48952ff2898d54b200b58059da80e01b82c4e2f48587dbf3a96b8a9"
   },
   "GAL-PLT-003": {
     "source": "playbooks",
     "locator": "Introduction: basic building block; defer conversation handling",
-    "itemSha256": "4679ba78ba064911dba336e57f1de330409e775b9a659ead92877b87be0c668f"
+    "itemSha256": "4679ba78ba064911dba336e57f1de330409e775b9a659ead92877b87be0c668f",
+    "supportingSources": [
+      {
+        "source": "entities",
+        "locator": "Entity types define how parameter data is extracted"
+      }
+    ]
   },
   "GAL-PLT-004": {
     "source": "orgmodels",
@@ -87,7 +93,13 @@
   "GAL-BUS-001": {
     "source": "privacy",
     "locator": "Introduction: definition and token consistency",
-    "itemSha256": "f82db7f497963282ee7d431bfcc4c65bbbff7d96352404a963530ae96a6326ca"
+    "itemSha256": "f82db7f497963282ee7d431bfcc4c65bbbff7d96352404a963530ae96a6326ca",
+    "supportingSources": [
+      {
+        "source": "deidentify",
+        "locator": "Redaction transformation removes detected text"
+      }
+    ]
   },
   "GAL-BUS-002": {
     "source": "iam",
@@ -95,8 +107,22 @@
     "itemSha256": "16944d11656fa99434a10f2114145a0c882e34ef7ba987f88f30fbd918027881"
   },
   "GAL-BUS-003": {
-    "source": "glossary",
-    "locator": "equality of opportunity; demographic parity",
-    "itemSha256": "3f644cfec0657f7af90c8b983a30383f05e46d6fde9ddced9004c51d665c6036"
+    "source": "scc",
+    "locator": "Overview: risk management; postures and policies; built-in/integrated/third-party findings. Outline4.2 explicitly names service; study10 describes posture visibility.",
+    "itemSha256": "63ec0928179757b2445b7a383061398353cc1578bf81a555ded05b642da84e53",
+    "supportingSources": [
+      {
+        "source": "iam",
+        "locator": "Access in Google Cloud"
+      },
+      {
+        "source": "kms",
+        "locator": "Overview introduction: creates and manages cryptographic keys"
+      },
+      {
+        "source": "armor",
+        "locator": "Overview and security policies: application protection"
+      }
+    ]
   }
 }

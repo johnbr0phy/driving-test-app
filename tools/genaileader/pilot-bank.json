@@ -144,14 +144,14 @@
     "state": "ALL",
     "questionId": "GAL-PLT-002",
     "category": "galPlatform",
-    "question": "An assistant needs live inventory counts from an existing API. Which integration should the team use?",
-    "optionA": "Fine-tune on archived stock reports",
-    "optionB": "Index warehouse manuals for retrieval",
-    "optionC": "Call the inventory lookup function",
-    "optionD": "Add examples from prior stock queries",
+    "question": "What does a model return when it requests an external tool through function calling?",
+    "optionA": "Function implementation source",
+    "optionB": "Remote service response body",
+    "optionC": "Function name and arguments",
+    "optionD": "Completed execution trace",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Function calling connects a model-driven application with external APIs. Fine-tuning on past reports cannot reliably supply the current stock count."
+    "explanation": "Function calling returns structured data identifying a tool and its arguments. The application executes that tool and provides the result to the model; the model does not itself return the completed external execution."
   },
   {
     "type": "GENAILEADER",
@@ -270,13 +270,13 @@
     "state": "ALL",
     "questionId": "GAL-BUS-003",
     "category": "galBusiness",
-    "question": "Which fairness criterion requires equal true-positive rates across groups defined by a sensitive attribute?",
-    "optionA": "Demographic parity",
-    "optionB": "Predictive parity",
-    "optionC": "Counterfactual fairness",
-    "optionD": "Equality of opportunity",
+    "question": "Which Google Cloud service centralizes posture findings across an organization's cloud resources?",
+    "optionA": "Cloud Key Management Service",
+    "optionB": "Identity and Access Management",
+    "optionC": "Cloud Armor policies",
+    "optionD": "Security Command Center",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Equality of opportunity compares true-positive rates across groups. Demographic parity compares positive prediction rates rather than conditioning on the actual positive outcome."
+    "explanation": "Security Command Center brings together findings about risks and resource posture. IAM controls permissions, while Cloud KMS manages cryptographic keys and Cloud Armor provides application protection."
   }
 ]

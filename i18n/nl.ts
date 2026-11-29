@@ -476,6 +476,7 @@ export const nl: TranslationKeys = {
     ],
     oneTimePayment: "eenmalige betaling",
     cheaperThanRetest: "Goedkoper dan een herexamen",
+    payByCard: "Betaal met een kaart",
     getPremium: "Premium nemen",
     illTakeMyChances: "Ik waag het erop",
     socialProof: "Meer dan 2.000 cursisten slaagden met Tigertest",

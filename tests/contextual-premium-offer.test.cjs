@@ -5,7 +5,7 @@ const { readFileSync } = require("node:fs");
 const { getSiteTigerAsset, getTigerAsset } = require("../lib/tigerAssets.ts");
 const { paywallTheme } = require("../lib/paywallTheme.ts");
 
-test("the active designs can use the originating exam palette, including state-specific exams", () => {
+test("the upgrade page retains its exam branding and state-specific mascot", () => {
   assert.equal(paywallTheme("rbt").id, "rbt");
   const state = paywallTheme("realestate-ca");
   assert.equal(getTigerAsset(state.id, 1), getTigerAsset("realestate", 1));

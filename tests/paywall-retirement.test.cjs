@@ -3,7 +3,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const React = require('react');
 const { renderToStaticMarkup } = require('react-dom/server');
-const { createT } = require('../i18n/index.ts');
+const { createT, LANGUAGES } = require('../i18n/index.ts');
 global.React = React;
 require.extensions['.css'] = () => {};
 
@@ -12,14 +12,14 @@ function stub(id, exports) {
   require.cache[filename] = { id: filename, filename, loaded: true, exports };
 }
 
-let visit, lastDialog, paidEmail, isNative;
+let visit, lastDialog, paidEmail, isNative, language = 'en';
 const reads = [], freeExits = [];
 stub('../hooks/usePaywallExperiment.ts', { usePaywallExperiment(active, examId) {
   reads.push([active, examId]);
   return active ? visit : null;
 } });
 stub('../lib/paywallExperiment.ts', { recordPaywallFreeExit: examId => freeExits.push(examId) });
-stub('../contexts/LanguageContext.tsx', { useTranslation: () => ({ language: 'en', t: createT('en') }) });
+stub('../contexts/LanguageContext.tsx', { useTranslation: () => ({ language, t: createT(language) }) });
 stub('../lib/guestPaidHint.ts', { guestPaidEmail: () => paidEmail });
 stub('../hooks/useIsNativeApp.ts', { useIsNativeApp: () => isNative });
 stub('../hooks/usePremiumPrice.ts', { usePremiumPrice: () => '$9.99' });
@@ -39,7 +39,7 @@ function findAction(element, label) {
   return React.Children.toArray(element.props.children).map(child => findAction(child, label)).find(Boolean);
 }
 
-test('the assigned paywalls share wallet, exam palette and card checkout at every visit', () => {
+test('the assigned paywalls share wallet, site palette and card checkout at every visit', () => {
   for (const [arm, titles, fallback] of [
     ['classic', ['Study smart.', 'Back for more?', 'Still deciding?'], 'Get Premium'],
     ['john', ['Hi, I&#x27;m John!', 'Me again!', 'Third time lucky?'], 'Chip in $9.99'],
@@ -50,10 +50,39 @@ test('the assigned paywalls share wallet, exam palette and card checkout at ever
       assert.ok(html.includes(title), title);
       assert.ok(html.includes(fallback), fallback);
       assert.equal(html.split('Stripe Apple Pay').length, 2);
-      assert.match(html, /data-theme="rbt"/);
+      assert.doesNotMatch(html, /data-theme=|--brand:|v2-shell/);
       assert.deepEqual(reads.at(-1), [true, 'rbt']);
     });
   }
+});
+
+test('ready wallets get a separate card button and visible one-time price in both designs', () => {
+  for (const [designPreview, alone] of [['classic', 'Get Premium'], ['john', 'Chip in $9.99']]) {
+    const html = render({ ...common, designPreview, walletPreview: 'Apple Pay' });
+    assert.match(html, />Pay by card<\/button>/);
+    assert.match(html, /\$9\.99/);
+    assert.match(html, /one-time payment/i);
+    assert.ok(!html.includes(alone));
+    const card = html.match(/<button[^>]*>Pay by card<\/button>/)[0];
+    assert.match(card, /\bh-12\b/);
+    assert.match(card, /\brounded-full\b/);
+    const standalone = render({ ...common, designPreview, walletPreview: false });
+    assert.ok(standalone.includes(alone));
+    assert.doesNotMatch(standalone, /Pay by card/);
+  }
+});
+
+test('Classic localizes both the card method and standalone action in every supported language', () => {
+  try {
+    for (const { code } of LANGUAGES) {
+      language = code;
+      const t = createT(language);
+      const label = t('paywall.payByCard');
+      if (code !== 'en') assert.notEqual(label, 'Pay by card', code);
+      assert.ok(render({ ...common, designPreview: 'classic', walletPreview: 'Apple Pay' }).includes(label), code);
+      assert.ok(render({ ...common, designPreview: 'classic' }).includes(t('paywall.getPremium')), code);
+    }
+  } finally { language = 'en'; }
 });
 
 test('the explicit free choice counts once and backdrop dismissal only closes', () => {
@@ -102,7 +131,20 @@ test('archived John impressions no longer write to Firestore', async () => {
   assert.deepEqual(await response.json(), { ok: true });
 });
 
-test('modal palettes match v1 families, state variants, the v2 shell, and the site default', () => {
+test('both dialogs use the site palette across exams and Classic keeps the correct mascot', () => {
+  const { getTigerAsset } = require('../lib/tigerAssets.ts');
+  for (const [examId, tiger] of [['rbt', 'rbt'], ['realestate-ca', 'realestate'], ['ccat', 'ccat'], ['dmv', 'dmv']]) {
+    for (const designPreview of ['classic', 'john']) {
+      const html = render({ ...common, examId, designPreview, walletPreview: 'Apple Pay' });
+      assert.doesNotMatch(html, /data-theme=|--brand:|v2-shell/);
+      assert.match(html, /bg-brand/);
+      assert.match(html, /text-green-600/);
+      if (designPreview === 'classic') assert.ok(decodeURIComponent(html).includes(getTigerAsset(tiger, 1)));
+    }
+  }
+});
+
+test('the page behind the paywall retains its exam theme', () => {
   const { paywallTheme } = require('../lib/paywallTheme.ts');
   const { getExamV2 } = require('../lib/v2/registry.ts');
   const { v2ThemeStyle } = require('../lib/v2/darkTheme.ts');

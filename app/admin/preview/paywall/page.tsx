@@ -19,8 +19,8 @@ function PaywallDesign() {
   const v2 = EXAMS_V2.find(exam => exam.id === id);
   const demoWallet = params.get("archive") !== "original" && (
     <button type="button" disabled aria-label="Apple Pay design preview"
-      className="min-h-11 w-full rounded-md bg-black text-lg font-semibold text-white [@supports(-webkit-appearance:-apple-pay-button)]:[-webkit-appearance:-apple-pay-button]">
-      Apple Pay
+      className="h-12 w-full rounded-full bg-black text-lg font-semibold text-white dark:bg-white dark:text-black [-webkit-appearance:-apple-pay-button] [-apple-pay-button-type:plain] [-apple-pay-button-style:black] dark:[-apple-pay-button-style:white]">
+      <span className="[@supports(-webkit-appearance:-apple-pay-button)]:sr-only">Apple Pay</span>
     </button>
   );
   return (

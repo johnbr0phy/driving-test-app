@@ -4466,6 +4466,7 @@ export const zh: TranslationKeys = {
     ],
     oneTimePayment: "一次性付费",
     cheaperThanRetest: "比重考还便宜",
+    payByCard: "使用银行卡支付",
     getPremium: "获取 Premium 高级版",
     illTakeMyChances: "我碰碰运气吧",
     socialProof: "已有 2,000 多名学生用 Tigertest 通过考试",

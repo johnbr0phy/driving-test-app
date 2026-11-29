@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   Dialog,
   DialogContent,
@@ -24,8 +24,8 @@ import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import { guestPaidEmail } from "@/lib/guestPaidHint";
 import { getTigerAsset } from "@/lib/tigerAssets";
-import { paywallTheme } from "@/lib/paywallTheme";
-import "@/components/v2/theme.css";
+import { getExamById } from "@/lib/exams";
+import { warmPaywallApplePay } from "@/lib/paywallStripe";
 
 interface PaywallModalBaseProps {
   open: boolean;
@@ -75,6 +75,7 @@ export function PaywallModal({
   const localPrice = usePremiumPrice();
   const [walletPrice, setWalletPrice] = useState<string | null>(null);
   const price = walletPrice ?? localPrice;
+  const walletVisible = Boolean(walletPrice || walletPreview);
   const { t, language } = useTranslation();
   const dict = dicts[language] ?? dicts.en;
   const [loading, setLoading] = useState(false);
@@ -101,7 +102,9 @@ export function PaywallModal({
     if (assignment && !designPreview) recordPaywallFreeExit(examId);
     onOpenChange(false);
   };
-  const theme = useMemo(() => paywallTheme(examId), [examId]);
+  useEffect(() => {
+    if (open && !designPreview && !isNative && !paidEmail) warmPaywallApplePay();
+  }, [open, designPreview, isNative, paidEmail]);
 
   // Do not show a different sales pitch or prepare a wallet while identity and assignment settle.
   if (open && !designPreview && !isNative && !paidEmail && assignment === undefined) {
@@ -118,11 +121,12 @@ export function PaywallModal({
     return <SupportPaywallModal
       open={open} onOpenChange={onOpenChange} onDecline={dismiss}
       feature={feature} onUpgrade={onUpgrade} isGuest={isGuest} onSignUp={onSignUp}
-      benefits={benefits} hit={hit} paidEmail={paidEmail} theme={theme}
+      benefits={benefits} hit={hit} paidEmail={paidEmail}
       {...(prepareApplePay ? { prepareApplePay } : { walletPreview })}
     />;
   }
 
+  const tigerId = getExamById(examId)?.variantOf ?? examId;
   const handleUpgrade = async () => {
     if (loading || walletBusy) return;
     setLoading(true);
@@ -135,11 +139,11 @@ export function PaywallModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent data-theme={theme.id} style={theme.style} className={`sm:max-w-md p-6 gap-0 ${theme.className}`}>
+      <DialogContent className="sm:max-w-md p-6 gap-0">
         <DialogHeader className="pb-4">
           <div className="flex items-center gap-3">
             <Image
-              src={getTigerAsset(theme.id ?? examId, 1)}
+              src={getTigerAsset(tigerId, 1)}
               alt="Tigertest"
               width={56}
               height={56}
@@ -165,7 +169,7 @@ export function PaywallModal({
             <ul className="space-y-2.5">
               {(benefits ?? dict.paywall.benefits).map((benefit, index) => (
                 <li key={index} className="flex items-center gap-2.5 text-sm text-gray-800 dark:text-gray-100">
-                  <CheckCircle className="h-5 w-5 text-brand-dark fill-brand-light flex-shrink-0" />
+                  <CheckCircle className="h-5 w-5 text-green-600 dark:text-green-400 fill-green-100 dark:fill-green-900 flex-shrink-0" />
                   <span>{benefit}</span>
                 </li>
               ))}
@@ -198,7 +202,7 @@ export function PaywallModal({
             </p>
             <Button
               onClick={dismiss}
-              className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
+              className="w-full bg-brand hover:bg-brand-hover text-white font-semibold py-6 text-base rounded-full"
             >
               {t("paywall.okGotIt")}
             </Button>
@@ -210,7 +214,7 @@ export function PaywallModal({
             </p>
             <Button
               onClick={onSignUp}
-              className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
+              className="w-full bg-brand hover:bg-brand-hover text-white font-semibold py-6 text-base rounded-full"
             >
               {t("common.createAccount")}
             </Button>
@@ -228,9 +232,9 @@ export function PaywallModal({
             <Button
               onClick={handleUpgrade}
               disabled={loading || walletBusy}
-              className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
+              className="h-12 w-full rounded-full bg-brand text-base font-semibold text-white hover:bg-brand-hover"
             >
-              {loading ? t("common.loading") : t("paywall.getPremium")}
+              {loading ? t("common.loading") : t(walletVisible ? "paywall.payByCard" : "paywall.getPremium")}
             </Button>
             {/* Guests can pay without an account (lib/startCheckout.ts); one is
                 made from the email they give Stripe. */}
@@ -238,7 +242,7 @@ export function PaywallModal({
               <button
                 onClick={onSignUp}
                 disabled={loading}
-                className="text-sm text-brand-dark py-1 disabled:opacity-50"
+                className="text-sm text-gray-600 dark:text-gray-300 py-1 disabled:opacity-50"
               >
                 <span className="underline">{t("common.createAccount")}</span>
               </button>

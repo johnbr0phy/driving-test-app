@@ -477,6 +477,7 @@ export const sv: TranslationKeys = {
     ],
     oneTimePayment: "Engångsbetalning",
     cheaperThanRetest: "Billigare än att göra om provet",
+    payByCard: "Betala med kort",
     getPremium: "Skaffa Premium",
     illTakeMyChances: "Jag chansar",
     socialProof: "Över 2 000 elever har klarat provet med Tigertest",

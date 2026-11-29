@@ -477,6 +477,7 @@ export const fi: TranslationKeys = {
     ],
     oneTimePayment: "Kertamaksu",
     cheaperThanRetest: "Edullisempi kuin uusintakoe",
+    payByCard: "Maksa kortilla",
     getPremium: "Hanki Premium",
     illTakeMyChances: "Kokeilen ilman",
     socialProof: "Yli 2 000 opiskelijaa on päässyt läpi Tigertestin avulla",

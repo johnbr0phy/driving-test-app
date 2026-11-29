@@ -439,6 +439,7 @@ export const nb: TranslationKeys = {
     benefits: ["Flere øvingsspørsmål", "Se hvilke spørsmål du oftest svarer feil på", "Se andelen riktige på hvert spørsmål", "Finn spørsmålene som gir flest feil", "Én betaling"],
     oneTimePayment: "engangsbetaling",
     cheaperThanRetest: "Et engangskjøp",
+    payByCard: "Betal med kort",
     getPremium: "Kjøp Premium",
     illTakeMyChances: "Fortsett uten Premium",
     socialProof: "Øv sammen med andre på Tigertest",

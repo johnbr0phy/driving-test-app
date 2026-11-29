@@ -4564,6 +4564,7 @@ export const en = {
     ],
     oneTimePayment: "one-time payment",
     cheaperThanRetest: "Cheaper than a retest",
+    payByCard: "Pay by card",
     getPremium: "Get Premium",
     illTakeMyChances: "I'll take my chances",
     socialProof: "2,000+ students passed with Tigertest",

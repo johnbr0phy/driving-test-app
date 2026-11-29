@@ -4466,6 +4466,7 @@ export const ko: TranslationKeys = {
     ],
     oneTimePayment: "1회 결제",
     cheaperThanRetest: "재시험 비용보다 저렴합니다",
+    payByCard: "카드로 결제",
     getPremium: "프리미엄 시작하기",
     illTakeMyChances: "그냥 운에 맡길게요",
     socialProof: "2,000명 이상이 Tigertest로 합격했습니다",

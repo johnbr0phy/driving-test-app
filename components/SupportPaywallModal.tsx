@@ -20,7 +20,6 @@ import { PaywallApplePay } from "@/components/PaywallApplePay";
 import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import type { PaywallHit } from "@/lib/paywallTestIds";
-import type { paywallTheme } from "@/lib/paywallTheme";
 
 interface SupportPaywallBaseProps {
   open: boolean;
@@ -28,7 +27,6 @@ interface SupportPaywallBaseProps {
   feature: string;
   onUpgrade: () => Promise<void>;
   onDecline?: () => void;
-  theme?: ReturnType<typeof paywallTheme>;
   /** Exam-specific bullets (SAT, ACT). Defaults to the short DMV list. */
   benefits?: string[];
   isGuest?: boolean;
@@ -75,7 +73,6 @@ export function SupportPaywallModal({
   onOpenChange,
   onDecline,
   onUpgrade,
-  theme,
   isGuest = false,
   onSignUp,
   benefits,
@@ -87,6 +84,8 @@ export function SupportPaywallModal({
   const localPrice = usePremiumPrice();
   const [walletPrice, setWalletPrice] = useState<string | null>(null);
   const price = walletPrice ?? localPrice;
+  const walletVisible = Boolean(walletPrice || walletPreview);
+  const checkoutLabel = walletVisible ? en.paywall.payByCard : `Chip in ${price}`;
   const message = MESSAGES[hit];
   const [loading, setLoading] = useState(false);
   const [walletBusy, setWalletBusy] = useState(false);
@@ -104,7 +103,7 @@ export function SupportPaywallModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent data-theme={theme?.id} style={theme?.style} className={`sm:max-w-sm p-6 gap-0 ${theme?.className ?? ""}`}>
+      <DialogContent className="sm:max-w-sm p-6 gap-0">
         <div className="flex items-center gap-3 mb-3">
           <JohnFace size={64} />
           <DialogTitle className="text-2xl font-bold leading-tight text-gray-900 dark:text-gray-50">
@@ -134,7 +133,7 @@ export function SupportPaywallModal({
             </p>
             <Button
               onClick={() => onOpenChange(false)}
-              className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
+              className="w-full bg-brand hover:bg-brand-hover text-white font-semibold py-6 text-base rounded-full"
             >
               {en.paywall.okGotIt}
             </Button>
@@ -147,17 +146,17 @@ export function SupportPaywallModal({
             <Button
               onClick={isGuest && isNative ? onSignUp : handleUpgrade}
               disabled={loading || walletBusy}
-              className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
+              className="h-12 w-full rounded-full bg-brand text-base font-semibold text-white hover:bg-brand-hover"
             >
               {loading ? (
                 "Loading..."
               ) : (
-                isGuest && isNative ? "Sign up free to chip in" : `Chip in ${price}`
+                isGuest && isNative ? "Sign up free to chip in" : checkoutLabel
               )}
             </Button>
-            {!(isGuest && isNative) && (
+            {!isNative && (
               <div className="text-sm font-medium text-gray-600 dark:text-gray-300">
-                One-time payment
+                {walletVisible ? `One-time payment of ${price}` : "One-time payment"}
               </div>
             )}
             {/* Guests pay without an account; Stripe's email makes one. */}

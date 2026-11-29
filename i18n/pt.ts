@@ -478,6 +478,7 @@ export const pt: TranslationKeys = {
     ],
     oneTimePayment: "pagamento único",
     cheaperThanRetest: "Mais barato do que repetir o exame",
+    payByCard: "Pagar com cartão",
     getPremium: "Obter Premium",
     illTakeMyChances: "Vou arriscar",
     socialProof: "Mais de 2000 alunos passaram com o Tigertest",

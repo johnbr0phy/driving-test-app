@@ -1,18 +1,18 @@
 {
-  "commit": "056e7fa1dc8e31e611db75d40e23398ff7b26138",
-  "tree": "cfbc9c07ab5f7d1277fed67289b113d2cd3bbe2f",
+  "commit": "8083eb4bb37992d1276e61587bd468a6aa14d7e1",
+  "tree": "49cb786030cfe43c0e7069606a34ba33df7faba2",
   "exams": [
     {
-      "id": "hutruck",
+      "id": "nyctlc",
       "engine": "v1",
-      "lang": "hu",
+      "lang": "en",
       "pools": {
-        "hutTraffic": 48,
-        "hutDriving": 20,
-        "hutMechanics": 52,
-        "hutChecks": 16,
-        "hutSafety": 32,
-        "hutCargo": 32
+        "nycLicensing": 36,
+        "nycVehicle": 24,
+        "nycOperations": 32,
+        "nycAccessibility": 24,
+        "nycSafety": 44,
+        "nycGeography": 40
       }
     }
   ]

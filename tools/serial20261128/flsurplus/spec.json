@@ -1,0 +1,88 @@
+{
+  "id": "flsurplus",
+  "stateCode": "FLSURPLUS",
+  "idBase": 56900,
+  "questionIdPrefix": "FLSL-",
+  "slug": "florida-surplus-lines",
+  "landingPath": "/florida-surplus-lines-practice-test",
+  "passPct": 70,
+  "realQuestions": 40,
+  "realPretest": 10,
+  "realMinutes": 60,
+  "testCount": 4,
+  "questionsPerTest": 40,
+  "bankSize": 160,
+  "outline": "Pearson Florida current2026 PDFpage20; domains45/45/10%,18/18/4of40. Subdomain allocation editorial.",
+  "categories": [
+    {
+      "key": "flslEligibility",
+      "label": "Eligibility and Administration",
+      "perTest": 9,
+      "segment": "ELI",
+      "pool": 36
+    },
+    {
+      "key": "flslPolicyLaw",
+      "label": "Policy and Claims Rules",
+      "perTest": 9,
+      "segment": "POL",
+      "pool": 36
+    },
+    {
+      "key": "flslRecords",
+      "label": "Placement and Records",
+      "perTest": 10,
+      "segment": "REC",
+      "pool": 40
+    },
+    {
+      "key": "flslTaxConduct",
+      "label": "Taxes and Market Conduct",
+      "perTest": 8,
+      "segment": "TAX",
+      "pool": 32
+    },
+    {
+      "key": "flslLicensing",
+      "label": "Agent Licensing",
+      "perTest": 4,
+      "segment": "LIC",
+      "pool": 16
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Eligibility and Administration",
+      "categories": [
+        "flslEligibility"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Policy and Claims Rules",
+      "categories": [
+        "flslPolicyLaw"
+      ],
+      "size": 36
+    },
+    {
+      "name": "Placement and Records",
+      "categories": [
+        "flslRecords"
+      ],
+      "size": 40
+    },
+    {
+      "name": "Taxes, Conduct and Licensing",
+      "categories": [
+        "flslTaxConduct",
+        "flslLicensing"
+      ],
+      "size": 48
+    }
+  ],
+  "premium": "USD9.99 existingUSprice",
+  "tiger": "existing insurance tiger",
+  "differences": "160 original questions across4nonoverlapping40question scored-length blocks;fourtrainingstepsreusebank;untimedEnglishsingleanswerpractice,no10pretestitems orofficialexamreproduction",
+  "futureSwitch": "2027-01-01"
+}

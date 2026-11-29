@@ -1,0 +1,75 @@
+{
+  "id": "nyctlc",
+  "stateCode": "NYCTLC",
+  "idBase": 55700,
+  "prefix": "NYCTLC-",
+  "slug": "/nyc-tlc",
+  "landingPath": "/nyc-tlc-practice-test",
+  "engine": "v1",
+  "passPct": 70,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "realQuestions": 80,
+  "realMinutes": 120,
+  "categories": {
+    "nycLicensing": [
+      "LIC",
+      9,
+      "Licensing and Driver Duties"
+    ],
+    "nycVehicle": [
+      "VEH",
+      6,
+      "Vehicle and Equipment"
+    ],
+    "nycOperations": [
+      "OPS",
+      8,
+      "Passenger Service and Operations"
+    ],
+    "nycAccessibility": [
+      "ACC",
+      6,
+      "Accessibility and WAV Service"
+    ],
+    "nycSafety": [
+      "SAF",
+      11,
+      "Vision Zero and Safe Driving"
+    ],
+    "nycGeography": [
+      "GEO",
+      10,
+      "New York City Geography"
+    ]
+  },
+  "trainingSets": [
+    [
+      "Licensing and Vehicle Rules",
+      [
+        "nycLicensing",
+        "nycVehicle"
+      ]
+    ],
+    [
+      "Passenger and Accessible Service",
+      [
+        "nycOperations",
+        "nycAccessibility"
+      ]
+    ],
+    [
+      "Vision Zero and Safe Driving",
+      [
+        "nycSafety"
+      ]
+    ],
+    [
+      "New York City Geography",
+      [
+        "nycGeography"
+      ]
+    ]
+  ],
+  "allocation": "Editorial representative allocation of current TLC course topics and 2019 guide scope; TLC does not publish numerical exam weights. Four shorter nonoverlapping50-item practice blocks, not full80-item exam simulations."
+}

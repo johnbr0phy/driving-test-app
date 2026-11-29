@@ -1,0 +1,706 @@
+[
+  {
+    "questionId": "NYCTLC-SAF-001",
+    "category": "nycSafety",
+    "question": "What continuous period without carrying for-hire passengers resets the TLC daily driving-hour count?",
+    "options": [
+      "Eight consecutive hours",
+      "Six consecutive hours",
+      "Ten consecutive hours",
+      "Twelve consecutive hours"
+    ],
+    "explanation": "TLC Chapter 80 resets the daily ten-hour count after at least eight consecutive hours without transporting passengers for hire. The reset period differs from the daily carrying limit.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-002",
+    "category": "nycSafety",
+    "question": "Which period defines the TLC weekly limit on transporting passengers for hire?",
+    "options": [
+      "Monday through Sunday",
+      "Sunday through Saturday",
+      "Any rolling seven days",
+      "Seven days after shift start"
+    ],
+    "explanation": "TLC Chapter 80 defines the weekly period as Monday through Sunday. It is not a rolling seven-day calculation.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-003",
+    "category": "nycSafety",
+    "question": "After damaging another car, which document pair does TLC Chapter 80 expressly require showing its present driver?",
+    "options": [
+      "Chauffeur and TLC licenses",
+      "Chauffeur license and registration",
+      "TLC license and insurance card",
+      "Registration and insurance card"
+    ],
+    "explanation": "Chapter 80 expressly lists the chauffeur and TLC driver licenses, plus the rate card or vehicle license where applicable. Other crash-reporting laws can require additional documents, including an insurance card.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(a)(4)(i)-(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-004",
+    "category": "nycSafety",
+    "question": "Which insurance details must a TLC driver provide after a collision involving property damage?",
+    "options": [
+      "Carrier name and policy number",
+      "Agent name and premium amount",
+      "Coverage limits and renewal date",
+      "Repair estimate and claim number"
+    ],
+    "explanation": "The required identifying information includes the insurer and policy number, alongside driver and vehicle details.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(a)(4)(ii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-005",
+    "category": "nycSafety",
+    "question": "Who must receive an immediate collision report from the driver under TLC rules?",
+    "options": [
+      "Owner of the vehicle",
+      "Trip dispatcher",
+      "Collision witness",
+      "Insurance claims adjuster"
+    ],
+    "explanation": "A driver involved in a collision must immediately report it to the vehicle owner.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-13(a)(5)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-006",
+    "category": "nycSafety",
+    "question": "After drinking alcohol, how long must a TLC driver avoid driving or occupying the vehicle?",
+    "options": [
+      "At least six hours",
+      "At least two hours",
+      "At least eight hours",
+      "At least twelve hours"
+    ],
+    "explanation": "The rule bars driving or occupying the vehicle for at least six hours after consuming intoxicating liquor. Impairment remains prohibited afterward.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(b)(1)-(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-007",
+    "category": "nycSafety",
+    "question": "How does an earlier negative drug test affect a later TLC impaired-driving charge?",
+    "options": [
+      "It provides no exemption",
+      "It bars charges that day",
+      "It postpones any investigation",
+      "It requires a second positive test"
+    ],
+    "explanation": "An impaired-driving charge is independent of previous drug-test results.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(b)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-008",
+    "category": "nycSafety",
+    "question": "Who pays for a drug screening that TLC orders because of suspected unsafe drug use?",
+    "options": [
+      "Driver undergoing screening",
+      "Owner of the licensed vehicle",
+      "Base dispatching the driver",
+      "Commission ordering the check"
+    ],
+    "explanation": "For-cause screening is performed at the driver's expense by a Commission-approved, state-licensed provider.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(c)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-009",
+    "category": "nycSafety",
+    "question": "Which state agency must permit the provider conducting a TLC annual drug test?",
+    "options": [
+      "Department of Health",
+      "Department of Motor Vehicles",
+      "Department of Transportation",
+      "Department of Labor"
+    ],
+    "explanation": "Annual testing requires a TLC-designated provider with the requisite New York State Department of Health permit.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(d)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-010",
+    "category": "nycSafety",
+    "question": "Which drivers are expressly exempt from annual drug testing under TLC Chapter 80?",
+    "options": [
+      "New York City police officers",
+      "Vehicle owner-drivers",
+      "Commercial license holders",
+      "Wheelchair vehicle drivers"
+    ],
+    "explanation": "The rule exempts New York City police officers and paratransit drivers; ordinary TLC drivers remain subject to annual testing.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(d)(1)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-011",
+    "category": "nycSafety",
+    "question": "How early can annual drug testing occur before a three-year TLC license expires?",
+    "options": [
+      "Ninety days before expiration",
+      "Thirty days before expiration",
+      "Sixty days before expiration",
+      "One hundred twenty days before expiration"
+    ],
+    "explanation": "Third-year annual testing may occur no earlier than 90 days before the license expiration date.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(d)(5)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-012",
+    "category": "nycSafety",
+    "question": "For drivers without screening exemptions, which required drug checks does TLC demand they pass?",
+    "options": [
+      "Annual and for-cause tests",
+      "Renewal and random tests",
+      "Pre-employment and roadside tests",
+      "Post-crash and transfer tests"
+    ],
+    "explanation": "Nonexempt drivers must pass both annual and for-cause screenings. Chapter 80 separately exempts NYC police officers and paratransit drivers from annual testing.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(d)(1), 80-14(e)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-013",
+    "category": "nycSafety",
+    "question": "What happens to a TLC license when a required drug sample cannot be tested?",
+    "options": [
+      "Immediate suspension",
+      "License renewal",
+      "Ban on night shifts",
+      "Restricted permit"
+    ],
+    "explanation": "An untestable sample triggers summary suspension. Revocation can follow a hearing; the result is not treated as a pass.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(e)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-014",
+    "category": "nycSafety",
+    "question": "Without a qualifying reset, what is the TLC passenger-carrying limit in any 24 hours?",
+    "options": [
+      "10 hours total",
+      "8 hours total",
+      "12 hours total",
+      "14 hours total"
+    ],
+    "explanation": "The daily limit is ten hours transporting passengers for hire. Eight consecutive hours without such passengers resets that count.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-015",
+    "category": "nycSafety",
+    "question": "What is the TLC weekly cap on time spent transporting passengers for hire?",
+    "options": [
+      "Sixty hours",
+      "Forty hours",
+      "Fifty hours",
+      "Seventy hours"
+    ],
+    "explanation": "The weekly cap is 60 hours during the defined Monday-through-Sunday period.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(3)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-016",
+    "category": "nycSafety",
+    "question": "A driver carries passengers five hours, drives empty two and waits one. What counts toward TLC limits?",
+    "options": [
+      "Five hours",
+      "Six hours",
+      "Seven hours",
+      "Eight hours"
+    ],
+    "explanation": "Only the five passenger-carrying hours enter this calculation. Empty driving and time between trips are excluded.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(1)(i)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-017",
+    "category": "nycSafety",
+    "question": "Which milestone determines eligibility for TLC's defense when completing a trip exceeds a driving-time limit?",
+    "options": [
+      "Trip departure",
+      "Trip booking",
+      "Trip assignment",
+      "Arrival at trip pickup"
+    ],
+    "explanation": "TLC allows a defense when a single trip begins before the limit and causes the overrun. Booking or accepting that trip beforehand does not by itself satisfy this rule.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(1)(iv)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-018",
+    "category": "nycSafety",
+    "question": "After conviction under TLC's electronic-device-use rule, when must a driver finish the required distraction course?",
+    "options": [
+      "Within sixty days",
+      "Within thirty days",
+      "Within forty-five days",
+      "Within ninety days"
+    ],
+    "explanation": "A conviction for violating TLC's electronic-device-use rule requires completing the distracted-driving course within sixty days after conviction and providing completion proof.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(g)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-019",
+    "category": "nycSafety",
+    "question": "Which situation counts as TLC device use even without an active phone conversation?",
+    "options": [
+      "Hands-free earpiece near the ear",
+      "Dispatch phone charging in a holder",
+      "Silent phone stored on a rear seat",
+      "Mounted device with its screen dark"
+    ],
+    "explanation": "The definition specifically includes a device enabling hands-free operation positioned in or near the ear.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-03 definitions (8)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-020",
+    "category": "nycSafety",
+    "question": "An FHV driver uses a mounted unit's voice control. Which brief base message fits TLC's exception?",
+    "options": [
+      "Confirming a pickup assignment",
+      "Confirming a shift replacement",
+      "Confirming a vehicle exchange",
+      "Confirming a fuel-card authorization"
+    ],
+    "explanation": "The short base communication must concern a dispatch. The exception also requires the specified equipment and voice or one-touch operation; other brief business messages do not qualify merely because they use the same equipment.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-03 definitions (8)(3)(i)-(iii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-021",
+    "category": "nycSafety",
+    "question": "TLC lacks a driver's distracted-driving course record. What minimum response period must its proof-submission notice allow?",
+    "options": [
+      "Ten days",
+      "Five days",
+      "Fifteen days",
+      "Thirty days"
+    ],
+    "explanation": "When TLC has not received the provider's completion record, its notice must give the driver at least ten days from the notice date to mail proof before suspension. This is separate from the course-completion deadline.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(g)(2)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-022",
+    "category": "nycSafety",
+    "question": "Who determines whether an injury is critical under the TLC Serious Crash rule?",
+    "options": [
+      "Responding emergency medical personnel",
+      "Hospital emergency-department doctor",
+      "Driver's primary-care physician",
+      "TLC-appointed medical examiner"
+    ],
+    "explanation": "For this rule, critical injury is determined by the emergency medical personnel responding to the crash.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(h)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-023",
+    "category": "nycSafety",
+    "question": "What nap length does TLC Vision Zero training suggest can help reduce driver fatigue?",
+    "options": [
+      "15 to 20 minutes",
+      "5 to 10 minutes",
+      "25 to 30 minutes",
+      "35 to 40 minutes"
+    ],
+    "explanation": "The curriculum suggests a 15-to-20-minute nap can reduce fatigue. Drivers should stop driving when tired.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/taxi_school_vision_zero.pdf",
+      "locator": "PDF page 16: Fatigued Driving"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-024",
+    "category": "nycSafety",
+    "question": "What minimum clearance around a cyclist does TLC Vision Zero recommend for drivers?",
+    "options": [
+      "3 feet",
+      "1 foot",
+      "2 feet",
+      "4 feet"
+    ],
+    "explanation": "The curriculum recommends at least three feet around a cyclist in all directions. This is TLC safety guidance.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/taxi_school_vision_zero.pdf",
+      "locator": "PDF page 24: Driving with Bicyclists"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-025",
+    "category": "nycSafety",
+    "question": "New York requires signaling how far before changing lanes on an ordinary roadway?",
+    "options": [
+      "100 feet",
+      "50 feet",
+      "150 feet",
+      "200 feet"
+    ],
+    "explanation": "New York requires a turn or lane-change signal at least 100 feet in advance.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-6-passing",
+      "locator": "Passing: lane-change signals"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-026",
+    "category": "nycSafety",
+    "question": "What minimum following interval does TLC recommend in its Ten Tips for Safe Drivers?",
+    "options": [
+      "Four seconds",
+      "Two seconds",
+      "Three seconds",
+      "Six seconds"
+    ],
+    "explanation": "TLC recommends at least a four-second space cushion. Conditions may require more room.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/tlc_safe_drive_top_ten_tips.pdf",
+      "locator": "PDF page 1: Following Too Closely"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-027",
+    "category": "nycSafety",
+    "question": "Within what distance of an oncoming vehicle must a New York driver dim high beams?",
+    "options": [
+      "500 feet",
+      "200 feet",
+      "300 feet",
+      "1,000 feet"
+    ],
+    "explanation": "Low beams are required within 500 feet of an oncoming vehicle; the following-vehicle distance is different.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-10-special-driving-conditions",
+      "locator": "Night Driving"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-028",
+    "category": "nycSafety",
+    "question": "Which turning speed does TLC Vision Zero teaching identify as a safe target?",
+    "options": [
+      "5 mph",
+      "3 mph",
+      "8 mph",
+      "10 mph"
+    ],
+    "explanation": "The curriculum identifies 5 mph as a safe turning speed. Drivers must also watch for pedestrians and bicyclists.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/taxi_school_vision_zero.pdf",
+      "locator": "PDF page 13: Left Turns"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-029",
+    "category": "nycSafety",
+    "question": "On a New York City street without a posted limit, what speed limit applies?",
+    "options": [
+      "25 mph",
+      "20 mph",
+      "30 mph",
+      "35 mph"
+    ],
+    "explanation": "New York City's default limit is 25 mph unless another limit is posted. Drivers must also adjust to conditions.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-8-defensive-driving",
+      "locator": "Speed"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-030",
+    "category": "nycSafety",
+    "question": "A driver extends the left arm downward, palm back. What signal does this indicate?",
+    "options": [
+      "Slowing or stopping",
+      "Turning to the left",
+      "Turning to the right",
+      "Reversing from a space"
+    ],
+    "explanation": "A left arm angled downward with the palm facing backward signals slowing or stopping.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-5-intersections-and-turns",
+      "locator": "Turns: hand-signal illustration and its alternative text"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-031",
+    "category": "nycSafety",
+    "question": "A volunteer firefighter responds using a personal vehicle. Which warning-light color does New York permit?",
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Amber"
+    ],
+    "explanation": "Volunteer firefighters may use blue lights on personal vehicles. Volunteer ambulance or rescue-squad members may use green.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-5-intersections-and-turns",
+      "locator": "Blue, Green and Amber Lights"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-032",
+    "category": "nycSafety",
+    "question": "At a railroad crossing with flashing red lights, what minimum stopping distance does DMV specify?",
+    "options": [
+      "At least 15 feet",
+      "At least 5 feet",
+      "At least 10 feet",
+      "At least 20 feet"
+    ],
+    "explanation": "Stop at least fifteen feet from the tracks when the railroad warning lights flash red.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-10-special-driving-conditions",
+      "locator": "Railroad Crossing Signals"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-033",
+    "category": "nycSafety",
+    "question": "While waiting to turn left across opposing traffic, how should the front wheels point?",
+    "options": [
+      "Straight ahead",
+      "Leftward",
+      "Rightward",
+      "Toward opposing traffic"
+    ],
+    "explanation": "Straight wheels reduce the chance of being pushed into opposing traffic if struck from behind.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-5-intersections-and-turns",
+      "locator": "Right-of-Way; Turns"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-034",
+    "category": "nycSafety",
+    "question": "Two drivers going straight stop together at perpendicular STOP signs. Which has priority?",
+    "options": [
+      "Driver on the other's right",
+      "Driver on the other's left",
+      "Driver on the wider street",
+      "Driver on the higher-speed street"
+    ],
+    "explanation": "When drivers stop simultaneously at perpendicular STOP signs, the driver on the left yields to the driver on the right. Street width or the posted speed does not replace that rule.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-5-intersections-and-turns",
+      "locator": "Right-of-Way"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-035",
+    "category": "nycSafety",
+    "question": "When following another vehicle at night, within what distance must high beams be dimmed?",
+    "options": [
+      "200 feet",
+      "100 feet",
+      "300 feet",
+      "500 feet"
+    ],
+    "explanation": "Low beams are required within 200 feet of a vehicle ahead, even when it occupies a different lane.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-10-special-driving-conditions",
+      "locator": "Night Driving"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-036",
+    "category": "nycSafety",
+    "question": "Turning left between two one-way roads, which lane should you enter on a two-lane destination?",
+    "options": [
+      "Left lane",
+      "Right lane",
+      "Either lane",
+      "Open lane"
+    ],
+    "explanation": "The manual directs this turn from the left lane into the destination road's left lane.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-5-intersections-and-turns",
+      "locator": "Turns: Left Turn from One-Way Road into One-Way Road"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-037",
+    "category": "nycSafety",
+    "question": "Passing a motorcycle on a two-way road, return right before oncoming traffic comes within what distance?",
+    "options": [
+      "200 feet",
+      "100 feet",
+      "300 feet",
+      "500 feet"
+    ],
+    "explanation": "After passing on the left, you must be able to return to the right before an oncoming vehicle is within 200 feet. Passing a motorcycle also requires allowing it a full lane.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-6-passing",
+      "locator": "How to Pass on the Left: return before oncoming traffic is within 200 feet"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-038",
+    "category": "nycSafety",
+    "question": "A school bus flashes red across a divided highway. What must opposing drivers do?",
+    "options": [
+      "Stop before reaching the bus",
+      "Proceed behind the median",
+      "Pass slowly with hazard lights",
+      "Stop if children are visible"
+    ],
+    "explanation": "New York requires stopping even on the opposite side of a divided highway.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-6-passing",
+      "locator": "School Buses"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-039",
+    "category": "nycSafety",
+    "question": "How far from a stopped school bus with flashing red lights should a driver stop?",
+    "options": [
+      "At least twenty feet",
+      "At least five feet",
+      "At least ten feet",
+      "At least fifteen feet"
+    ],
+    "explanation": "The manual specifies a minimum stopping distance of twenty feet from the school bus.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-6-passing",
+      "locator": "School Buses"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-040",
+    "category": "nycSafety",
+    "question": "How are hours already penalized for exceeding TLC daily limits treated when calculating a weekly violation?",
+    "options": [
+      "Excluded from the weekly violation",
+      "Counted again for the weekly violation",
+      "Halved for the weekly violation",
+      "Transferred to the next week's total"
+    ],
+    "explanation": "Time used as the basis for a daily-limit violation cannot also be counted toward a weekly-limit violation.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/rule_book_current_chapter_80.pdf",
+      "locator": "80-14(f)(1)(iii)"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-041",
+    "category": "nycSafety",
+    "question": "Which headlight setting improves visibility when rain, fog or falling snow reflects light back?",
+    "options": [
+      "Low beams",
+      "High beams",
+      "Parking lights",
+      "Daytime running lights"
+    ],
+    "explanation": "Low beams reduce reflected glare compared with high beams in these conditions.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-10-special-driving-conditions",
+      "locator": "Driving in Rain, Fog, or Snow"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-042",
+    "category": "nycSafety",
+    "question": "Daytime rain requires windshield wipers. Which additional vehicle lighting does New York law require?",
+    "options": [
+      "Headlights",
+      "Sidelights",
+      "Roof lamp",
+      "Hazard lights"
+    ],
+    "explanation": "Weather requiring wipers also requires headlights. Daytime running lights are insufficient.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-10-special-driving-conditions",
+      "locator": "Driving in Rain, Fog, or Snow"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-043",
+    "category": "nycSafety",
+    "question": "During freezing weather, which road structures tend to become icy before ordinary road surfaces?",
+    "options": [
+      "Bridges and overpasses",
+      "Tunnels and underpasses",
+      "Sheltered ramps and alleys",
+      "Streets and sunken roadways"
+    ],
+    "explanation": "Bridges, ramps and overpasses freeze early, so approach them cautiously as freezing precipitation begins.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-10-special-driving-conditions",
+      "locator": "How to Drive in Winter"
+    }
+  },
+  {
+    "questionId": "NYCTLC-SAF-044",
+    "category": "nycSafety",
+    "question": "Your rear wheels slide left on ice. Which direction should you initially steer?",
+    "options": [
+      "In the skid's direction",
+      "Against the skid's direction",
+      "Keep the steering centered",
+      "Toward the nearest curb"
+    ],
+    "explanation": "For a rear-wheel skid, steer in the direction the rear wheels slide, then adjust as traction returns.",
+    "source": {
+      "url": "https://dmv.ny.gov/new-york-state-drivers-manual-and-practice-tests/chapter-10-special-driving-conditions",
+      "locator": "How to Drive in Winter: rear-wheel skids"
+    }
+  }
+]

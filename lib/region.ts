@@ -159,6 +159,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   txpersonal: "US",
   ccht: "US",
   schoolbus: "US",
+  nyctlc: "US",
   flhealth: "US",
   fllifeonly: "US",
   txlifeonly: "US",

@@ -241,6 +241,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nycLicensing: "Licensing and Driver Duties",
+    nycVehicle: "Vehicle and Equipment",
+    nycOperations: "Passenger Service and Operations",
+    nycAccessibility: "Accessibility and WAV Service",
+    nycSafety: "Vision Zero and Safe Driving",
+    nycGeography: "New York City Geography",
+
     nocarbSpeed: "Speed and positioning",
     nocarbRoadUsers: "Drivers and road users",
     nocarbDuties: "Driver and owner duties",

@@ -142,12 +142,12 @@
   {
     "sourceId": "HUTR-MEC-008",
     "category": "hutMechanics",
-    "question": "Melyik energiaforrás forgatja a hagyományos turbófeltöltő turbinakerekét a tehergépkocsi dízelmotorjának működése közben?",
+    "question": "Milyen energiaforrás forgatja a hagyományos turbófeltöltő turbinakerekét a dízelmotor működése közben?",
     "options": [
-      "Motor kenőolaj-szivattyújától",
-      "Kiáramló kipufogógázból",
-      "Hűtőrendszer folyadékáramából",
-      "Tengelykapcsoló tárcsájától"
+      "Főtengelyről vezetett szíjhajtás",
+      "Kiáramló kipufogógáz",
+      "Akkumulátorról táplált villanymotor",
+      "Nyomás alatt keringő motorolaj"
     ],
     "correct": 1,
     "explanation": "A kipufogógáz energiája forgatja a turbinakereket. A közös tengely viszi át a forgást a kompresszorkerékre.",
@@ -164,10 +164,10 @@
     "category": "hutMechanics",
     "question": "Hogyan tesz lehetővé nagyobb teljesítményt a turbófeltöltő azonos méretű dízelmotorban?",
     "options": [
-      "Levegő helyett több gázt vezet vissza",
-      "Gázolaj helyett olajat porlaszt be",
+      "Nagyobb sűrítési arányt állít be",
+      "Megemeli a gázolaj fűtőértékét",
       "Több levegőt juttat a hengerekbe",
-      "Kisebb légnyomást hoz létre bent"
+      "Növeli a hengerek lökettérfogatát"
     ],
     "correct": 2,
     "explanation": "A feltöltő több levegőt sűrít a hengerbe. A rendelkezésre álló több oxigén mellett több üzemanyag égethető el.",
@@ -244,10 +244,10 @@
     "category": "hutMechanics",
     "question": "Miért ír elő a Scania útmutató rövid alapjárati járatást a menet utáni motorleállítás előtt?",
     "options": [
-      "Abroncsnyomás helyreállításáért",
-      "Tengelykapcsoló teljes oldásáért",
+      "Befecskendezők légtelenítéséért",
+      "Motorolaj ülepítéséért",
       "Turbófeltöltő védelméért",
-      "Akkumulátor leválasztásáért"
+      "Hűtőrendszer nyomásmentesítéséért"
     ],
     "correct": 2,
     "explanation": "A Scania tehergépkocsi-útmutató a turbófeltöltő károsodásának megelőzésére írja elő a rövid alapjárati járatást. A pontos eljárást mindig az adott jármű kezelési útmutatója határozza meg.",
@@ -262,12 +262,12 @@
   {
     "sourceId": "HUTR-MEC-014",
     "category": "hutMechanics",
-    "question": "Miért különösen fontos a tisztaság a dízelmotor üzemanyag-ellátó rendszerének megbontásakor?",
+    "question": "Milyen veszély miatt különösen fontos a tisztaság a dízelmotor üzemanyagrendszerének megbontásakor?",
     "options": [
-      "Víz így kevésbé párolog el",
-      "Gázolaj dermedéspontja csökken",
-      "Tartály nyomása így megmarad",
-      "Apró részecske is hibát okozhat"
+      "Gázolaj gyorsabb oxidációja miatt",
+      "Üzemanyag cetánszámcsökkenése miatt",
+      "Gázolaj párolgási vesztesége miatt",
+      "Részecskék okozta működészavar miatt"
     ],
     "correct": 3,
     "explanation": "A befecskendezőrendszer az igen apró szennyeződésekre is érzékeny. Ezért a csatlakozók és környezetük tisztasága a rendszer működését védi.",
@@ -282,12 +282,12 @@
   {
     "sourceId": "HUTR-MEC-015",
     "category": "hutMechanics",
-    "question": "Kiürült egy MAN tehergépkocsi gázolajtartálya. Melyik műveletre van szükség a feltöltést követően?",
+    "question": "Kiürült a MAN TG3 gázolajtartálya. Melyik művelet szükséges az üzemanyag újbóli betöltése után?",
     "options": [
-      "Üzemanyagrendszer légtelenítésére",
-      "Hűtőrendszer nyomáspróbájára",
-      "Szívócső teljes leszerelésére",
-      "Tengelykapcsoló utánállítására"
+      "Üzemanyagrendszer légtelenítése",
+      "Befecskendezők nyitónyomás-állítása",
+      "Tartály szellőzőszelepének lezárása",
+      "Üzemanyag-visszafolyó ág kiiktatása"
     ],
     "correct": 0,
     "explanation": "A MAN útmutatója szerint a kiürült tartály után az üzemanyagrendszert légteleníteni kell. Az adott változathoz előírt eljárást kell követni.",
@@ -304,10 +304,10 @@
     "category": "hutMechanics",
     "question": "Mit kell eltávolítani a MAN gázolaj-előszűrőjéből az előírt leeresztési művelet során?",
     "options": [
-      "Kenőolajat és adalékot",
+      "Üzemanyagban megrekedt levegőt",
       "Kondenzvizet és szennyeződést",
-      "Hűtőfolyadékot és habot",
-      "Sűrített levegőt és kormot"
+      "Gázolajban oldott adalékokat",
+      "Visszafolyó üzemanyag feleslegét"
     ],
     "correct": 1,
     "explanation": "Az előszűrő leeresztése az összegyűlt kondenzvizet és szennyeződést távolítja el. A kifolyó anyagot megfelelő edényben kell felfogni.",
@@ -324,17 +324,17 @@
     "category": "hutMechanics",
     "question": "Miért kapcsolhat be erősebben a hűtőventilátor, amikor nagy terheléssel, lassan halad a tehergépkocsi?",
     "options": [
-      "Kevesebb villamos fogyasztó működik",
-      "Kisebb lett a befecskendezési nyomás",
+      "A termosztát ilyenkor lezárja a hűtőt",
+      "A folyadék körforgása ilyenkor leáll",
       "Kevés lehet a menetszél hűtőhatása",
-      "Megnőtt a fékrendszer légtartaléka"
+      "A ventilátor ilyenkor csökkenti a nyomást"
     ],
     "correct": 2,
     "explanation": "Kis sebesség és nagy motorterhelés mellett kevés lehet a hűtőn átáramló menetszél. A ventilátor ilyenkor a szükséges légáramot egészíti ki.",
     "source": {
       "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
       "title": "ZF Aftermarket: Clutch Systems for trucks, trailers and buses",
-      "locator": "Fan clutches: Vehicle's engine cooling system",
+      "locator": "Fan clutches: engine cooling airflow at low speed and high load",
       "fact": "High load combined with reduced vehicle speed can cause heat accumulation; fan engagement supplies cooling air.",
       "readDate": "2026-11-28"
     }
@@ -365,9 +365,9 @@
     "question": "Mi a kettős tömegű lendkerék egyik fő feladata az ilyen szerkezetű tehergépkocsiban?",
     "options": [
       "Csavaró lengések csillapítása",
-      "Kormányholtjáték megszüntetése",
-      "Légféktartályok feltöltése",
-      "Hűtőfolyadék keringtetése"
+      "Váltó áttételének módosítása",
+      "Kuplung holtjátékának utánállítása",
+      "Hajtás forgásirányának megfordítása"
     ],
     "correct": 0,
     "explanation": "A kettős tömegű lendkerék mérsékli a motor felől az erőátvitelre jutó csavaró lengéseket. Ez a váltó és a tengelykapcsoló terhelését is csökkenti.",
@@ -442,20 +442,20 @@
   {
     "sourceId": "HUTR-MEC-023",
     "category": "hutMechanics",
-    "question": "Milyen hajtást ad az első kerekeknek a bekapcsolható MAN HydroDrive rendszer?",
+    "question": "Mire szolgál a MAN TG3 bekapcsolható elsőkerékhajtása, a HydroDrive, a kezelési útmutató szerint?",
     "options": [
-      "Hidrosztatikus hajtást",
-      "Állandó lánchajtást",
-      "Közvetlen villamos hajtást",
-      "Szíjjal kapcsolt hajtást"
+      "Rövid idejű tapadássegítésre kis sebességnél",
+      "Tartós összkerékhajtásra országúti üzemben",
+      "Nagy sebességű kanyarstabilizálásra",
+      "Folyamatos hajtásra a hátsó tengely helyett"
     ],
     "correct": 0,
-    "explanation": "A MAN HydroDrive az első kerekek nem állandóan bekapcsolt hidrosztatikus hajtása. Kiegészítő vonóerőt ad megfelelő üzemi körülmények között.",
+    "explanation": "A MAN HydroDrive rövid idejű, kis sebességű használatra készült, amikor további vonóerő szükséges. Nem állandó elsőkerékhajtás.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "p. 61 MAN HydroDrive functional description",
-      "fact": "HydroDrive is a non-permanently engaged hydrostatic drive for the front wheels.",
+      "locator": "p. 61 MAN HydroDrive, Functional description",
+      "fact": "MAN HydroDrive is non-permanent hydrostatic front-wheel drive, designed for short-term low-speed use when additional traction is required.",
       "readDate": "2026-11-28"
     }
   },
@@ -464,10 +464,10 @@
     "category": "hutMechanics",
     "question": "Mit tart közel állandó értéken a tehergépkocsi működő légrugós szintszabályozása változó terhelés mellett?",
     "options": [
-      "Motor alapjárati fordulatát",
+      "Légrugók belső légnyomását",
       "Alváz talaj feletti magasságát",
-      "Gumiabroncsok légnyomását",
-      "Sebességváltó olajnyomását"
+      "Tengelyekre jutó terhelést",
+      "Lengéscsillapítók terhelőerejét"
     ],
     "correct": 1,
     "explanation": "A légrugózás szintszabályozása terheléstől függetlenül tartja az alváz beállított magasságát. A gumiabroncs légnyomását ettől külön kell ellenőrizni.",
@@ -482,12 +482,12 @@
   {
     "sourceId": "HUTR-MEC-025",
     "category": "hutMechanics",
-    "question": "Mi lehet a következménye, ha légrugós tehergépkocsival hibásan beállított menetmagasságban haladnak?",
+    "question": "Milyen rugózási problémát okozhat a hibás menetmagasság a MAN légrugós tehergépkocsiján?",
     "options": [
-      "Megnő a hűtőfolyadék térfogata",
-      "Csökken a motor sűrítési aránya",
+      "Állandóvá válhat a légrugó nyomása",
+      "Azonos lesz minden tengely terhelése",
       "Elfogyhat a rendelkezésre álló rugóút",
-      "Megszűnik a gázolaj előszűrése"
+      "Felcserélődhet a rugózás két végállása"
     ],
     "correct": 2,
     "explanation": "Hibás menetmagasságnál kevés vagy semennyi rugóút sem maradhat. A MAN útmutató a fékezési és kormányzási viselkedés megváltozására is figyelmeztet.",
@@ -522,20 +522,20 @@
   {
     "sourceId": "HUTR-MEC-027",
     "category": "hutMechanics",
-    "question": "Mit jelent a tehergépkocsi gumiabroncsának méretjelölésében az oldalfalmagasság és szélesség arányszáma?",
+    "question": "Mit jelent a 70-es szám a tehergépkocsi 315/70 R22.5 méretjelölésű gumiabroncsán?",
     "options": [
-      "Magasságot a szélesség százalékában",
-      "Szélességet a kerékátmérő arányában",
-      "Terhelést a nyomás százalékában",
-      "Felniátmérőt a magasság arányában"
+      "Oldalfalmagasság a szélesség százalékában",
+      "Futófelület szélessége milliméterben",
+      "Kerékpánt átmérője centiméterben",
+      "Külső átmérő az oldalfal százalékában"
     ],
     "correct": 0,
     "explanation": "Az abroncs méretjelölésének arányszáma az oldalfalmagasságot az abroncsszélesség százalékában adja meg. Nem terhelési vagy nyomásadat.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "p. 93 Wheels and tyres, tyre-sidewall legend 2",
-      "fact": "Aspect ratio is tyre height divided by tyre width, expressed as a percentage.",
+      "locator": "p. 93 Wheels and tyres, sidewall diagram callout 2 (visually checked)",
+      "fact": "The p93 sidewall diagram shows 315/70 R22.5; callout 2 identifies 70 as tyre height divided by width, in percent.",
       "readDate": "2026-11-28"
     }
   },
@@ -562,20 +562,20 @@
   {
     "sourceId": "HUTR-MEC-029",
     "category": "hutMechanics",
-    "question": "Melyik tulajdonsághoz tartozó besorolást jelöli az abroncson a terhelési index után feltüntetett betű?",
+    "question": "Mit jelöl a tehergépkocsi abroncsán a 154/150 L felirat végén álló L betű?",
     "options": [
       "Előírt keréknyomást",
-      "Kerékpánt szélességét",
+      "Teherbírási tartományt",
       "Megengedett sebességet",
-      "Gyártás naptári hetét"
+      "Radiál szerkezeti felépítést"
     ],
     "correct": 2,
     "explanation": "A sebességindex az abroncs sebességi besorolása. A terhelési index külön jelölés, és egyes vagy ikerszereléshez is lehet megadott értéke.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "p. 93 Wheels and tyres, tyre-sidewall legends 4-6",
-      "fact": "The sidewall legend distinguishes load indexes for single and twin tyres from speed index.",
+      "locator": "p. 93 Wheels and tyres, sidewall diagram callout 6 (visually checked)",
+      "fact": "The p93 sidewall diagram shows 154/150 L; callouts 4 and 5 identify single/twin load indices and callout 6 identifies L as speed index.",
       "readDate": "2026-11-28"
     }
   },
@@ -584,9 +584,9 @@
     "category": "hutMechanics",
     "question": "Melyik jelenséget igyekszik megakadályozni a működő ABS erős fékezés közben a jármű kerekeinél?",
     "options": [
-      "Gumiabroncsok felmelegedését",
-      "Jármű rugózásának berugózását",
-      "Motor fordulatszámának csökkenését",
+      "Hajtott kerekek kipörgését gyorsításkor",
+      "Jármű elgurulását emelkedőn induláskor",
+      "Kerekek eltérő fordulatát kanyarodáskor",
       "Fékezett kerekek blokkolását"
     ],
     "correct": 3,
@@ -605,9 +605,9 @@
     "question": "Melyik jeladók adataiból ismeri fel az ABS a fékezett kerék blokkolásának veszélyét?",
     "options": [
       "Kerékfordulatszám-érzékelőkéből",
-      "Hűtőfolyadék-hőmérőkéből",
-      "Üzemanyagszint-érzékelőkéből",
-      "Fülkemagasság-érzékelőkéből"
+      "Fékpedálút-érzékelőkéből",
+      "Féktartálynyomás-érzékelőkéből",
+      "Fékbetétkopás-érzékelőkéből"
     ],
     "correct": 0,
     "explanation": "Az ABS kerékfordulatszám-érzékelői jelzik, ha egy kerék blokkolás felé tart. A rendszer ezután a féknyomás szabályozásával avatkozik be.",
@@ -642,12 +642,12 @@
   {
     "sourceId": "HUTR-MEC-033",
     "category": "hutMechanics",
-    "question": "Melyik feltétel szükséges a MAN elektromos rögzítőfékének normál oldásához a bekapcsolt gyújtás mellett?",
+    "question": "A MAN TG3 elektromos rögzítőfékének oldásakor melyik feltétel szükséges a bekapcsolt gyújtás mellett?",
     "options": [
-      "Lenyitott vezetőfülke",
-      "Felkapcsolt tompított fény",
+      "Nyomásmentes üzemi fékkörök",
+      "Folyamatosan működő kompresszor",
       "Megfelelő féklevegőnyomás",
-      "Bekapcsolt differenciálzár"
+      "Benyomott gáz- és fékpedál együtt"
     ],
     "correct": 2,
     "explanation": "Az elektromos vezérlés nem teszi feleslegessé a sűrített levegőt. A MAN útmutatója az oldáshoz bekapcsolt gyújtást és elegendő fékrendszeri tárolónyomást ír elő.",
@@ -702,7 +702,7 @@
   {
     "sourceId": "HUTR-MEC-036",
     "category": "hutMechanics",
-    "question": "Egy 24 voltos MAN tehergépkocsi indítását segítik. Milyen névleges feszültségű külső akkumulátoros rendszer használható?",
+    "question": "Milyen névleges feszültségű külső akkumulátorrendszert ír elő a MAN TG3 útmutatója indítássegítéshez?",
     "options": [
       "12 voltos",
       "24 voltos",
@@ -724,10 +724,10 @@
     "category": "hutMechanics",
     "question": "Honnan ad át teljesítményt a Scania EG mellékhajtás a jármű külső munkaberendezésének?",
     "options": [
-      "Első kerékcsapágyból",
-      "Kormánymű fogaslécéből",
+      "Motor főtengelyéről közvetlenül",
+      "Osztómű külön kihajtásából",
       "Sebességváltóból",
-      "Hűtőventilátorból"
+      "Hátsó differenciálműből"
     ],
     "correct": 2,
     "explanation": "Az EG mellékhajtás a sebességváltóra szerelt, annak előtéttengelyéről hajtott egység. A teljesítményt külső berendezéshez továbbítja.",
@@ -762,12 +762,12 @@
   {
     "sourceId": "HUTR-MEC-039",
     "category": "hutMechanics",
-    "question": "Mi választja el egymástól a megfelelően kent motor mozgó csapágyfelületeit működés közben?",
+    "question": "Milyen állapot előzi meg a közvetlen fémes érintkezést a dízelmotor siklócsapágyaiban üzem közben?",
     "options": [
-      "Vékony olajfilm",
-      "Sűrített levegőréteg",
-      "Hűtőfolyadék-hártya",
-      "Megkeményedett koromréteg"
+      "Vékony olajfilm a felületek között",
+      "Olaj csak a csapágy kilépő oldalán",
+      "Zsír az olaj helyett a csapágyban",
+      "Száraz futás a bemelegedés után"
     ],
     "correct": 0,
     "explanation": "A kenőolaj vékony rétege akadályozza meg a közvetlen fémes érintkezést. Olajfilm nélkül a nagy súrlódás gyors károsodást okozhat.",
@@ -784,10 +784,10 @@
     "category": "hutMechanics",
     "question": "Milyen további feladatot lát el a motorolaj a csapágyaknál a kenés mellett?",
     "options": [
-      "Szelepek nyitását időzíti",
+      "Csapágyhézagot mechanikusan beállít",
       "Súrlódási hőt vezet el",
-      "Befecskendezést porlasztja",
-      "Levegőt sűrít a hengerben"
+      "Kopott felületekről fémet leválaszt",
+      "Csapágyházban lerakódást képez"
     ],
     "correct": 1,
     "explanation": "Az olaj a csapágyak súrlódása során keletkező hőt is felveszi és elszállítja. A kenés és a hőelvezetés együtt védi a csapágyfelületeket.",
@@ -804,10 +804,10 @@
     "category": "hutMechanics",
     "question": "Mit távolít el a motorolajból az olajszűrő a nyomás alatt keringő kenési rendszerben?",
     "options": [
-      "Gázolaj teljes mennyiségét",
-      "Olaj összes adalékanyagát",
+      "Oldott gázolajat",
+      "Viszkozitásjavító adalékokat",
       "Kopásból származó részecskéket",
-      "Olaj összes oldott gázát"
+      "Oldott vízgőzt"
     ],
     "correct": 2,
     "explanation": "Az olajszűrő felfogja a kenőanyagban lévő szennyeződéseket, köztük a kopásból származó fémrészecskéket. Nem az olaj hasznos adalékainak eltávolítására szolgál.",
@@ -822,60 +822,60 @@
   {
     "sourceId": "HUTR-MEC-042",
     "category": "hutMechanics",
-    "question": "Melyik egység korlátozza a túl nagy olajnyomást a motor nyomás alatt működő kenőrendszerében?",
+    "question": "Hová vezeti vissza a nyomáshatároló szelep az olajat, ha túl nagy a kenőrendszer nyomása?",
     "options": [
-      "Üzemanyag-előszűrő",
-      "Hűtőfolyadék-termosztát",
-      "Légszűrő eltömődésjelzője",
-      "Nyomáshatároló szelep"
+      "Olajszűrő utáni főcsatornába",
+      "Hengerfej kenőfurataiba",
+      "Főtengely csapágyaihoz",
+      "Olajteknőbe"
     ],
     "correct": 3,
-    "explanation": "A nyomáshatároló szelep túl nagy nyomásnál olajat vezet vissza az olajteknő felé. Ezzel a kenőrendszer nyomását korlátozza.",
+    "explanation": "A DOE műszaki kézikönyve szerint a szelep túl nagy nyomásnál az olajteknőbe vezeti vissza az olajat. Így a fő olajcsatornák nyomását határolja.",
     "source": {
       "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf",
       "title": "DOE Fundamentals Handbook Mechanical Science, Volume 1, 1993",
-      "locator": "ME-01 printed p. 14 Engine Lubrication",
-      "fact": "Pressure relief valves return oil to the pan under high pressure.",
+      "locator": "ME-01 p. 14 Engine Lubrication, pressure relief valve",
+      "fact": "A pressure relief valve maintains pressure in the oil galleries and returns oil to the oil pan upon high pressure.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-MEC-043",
     "category": "hutMechanics",
-    "question": "Mit hűt a kenőrendszerben elhelyezett olajhűtő, mielőtt az a motor belső részeihez jut?",
+    "question": "A DOE kézikönyve szerint a nagy dízelmotor kenőrendszerében mikor hűtik vissza az olajat?",
     "options": [
-      "Keringő kenőanyagot",
-      "Befecskendezett gázolajat",
-      "Beszívott friss levegőt",
-      "Visszavezetett kipufogógázt"
+      "A motorblokkba történő szétosztás előtt",
+      "A csapágyakból való kilépés után",
+      "Az olajteknőben való összegyűlés után",
+      "A szivattyúba történő belépés előtt"
     ],
     "correct": 0,
-    "explanation": "Az olajhűtő a keringő kenőolaj hőmérsékletét csökkenti. A töltőlevegő visszahűtése másik hőcserélő feladata.",
+    "explanation": "A DOE kézikönyvében ismertetett közepes és nagy dízelmotorokban az olajat a motorblokkba való szétosztás előtt hűtik. Ehhez belső vagy külső olajhűtőt használnak.",
     "source": {
       "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf",
       "title": "DOE Fundamentals Handbook Mechanical Science, Volume 1, 1993",
-      "locator": "ME-01 printed p. 14 Engine Lubrication",
-      "fact": "Internal or external oil coolers cool oil before distribution to the engine block.",
+      "locator": "ME-01 p. 14 Engine Lubrication, oil cooling",
+      "fact": "In medium to large diesel engines, oil is cooled before being distributed into the block, using an internal or external oil cooler.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-MEC-044",
     "category": "hutMechanics",
-    "question": "Mit szállít el a folyadékhűtés a motorblokkból és a hengerfejből működés közben?",
+    "question": "Hol áramlik a dízelmotor folyadékhűtésében a hengerfalaktól és a hengerfejből hőt felvevő közeg?",
     "options": [
-      "Fölösleges villamos töltést",
-      "Felesleges hőenergiát",
-      "Kipufogógáz teljes tömegét",
-      "Elhasznált üzemanyagszűrőt"
+      "Szívócsatornákban, a levegővel együtt",
+      "Blokk és hengerfej hűtőjárataiban",
+      "Olajcsatornákban, a kenőanyag helyén",
+      "Kipufogócsatornákban, a gázokkal együtt"
     ],
     "correct": 1,
-    "explanation": "A folyadékhűtés a motor belső részeiből hőt vezet el. A zárt körben többek között szivattyú, hűtő vagy hőcserélő és termosztát található.",
+    "explanation": "A DOE kézikönyve a vízköpenyt a motorblokkban és a hengerfejben kialakított hűtőjáratokként írja le. Ezekben a folyadék átveszi a motor felesleges hőjét.",
     "source": {
       "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf",
       "title": "DOE Fundamentals Handbook Mechanical Science, Volume 1, 1993",
-      "locator": "ME-01 printed p. 12 Engine Cooling",
-      "fact": "Liquid cooling transfers waste heat from the block and internal parts through a closed circuit.",
+      "locator": "ME-01 p. 12 Engine Cooling, water jacket definition",
+      "fact": "Water jacket consists of coolant passages in the block and heads; liquid cooling transfers waste heat from block and internal parts.",
       "readDate": "2026-11-28"
     }
   },
@@ -982,15 +982,15 @@
   {
     "sourceId": "HUTR-MEC-050",
     "category": "hutMechanics",
-    "question": "Mire alakítja az akkumulátor egyenáramát a Bosch inverter az elektromos tehergépkocsi hajtómotorjának táplálásakor?",
+    "question": "Milyen villamos átalakítást végez a Bosch inverter az elektromos tehergépkocsi akkumulátora és hajtómotorja között?",
     "options": [
-      "Mechanikus fékezőerővé",
-      "Sűrített levegővé",
-      "Hidraulikus folyadékárammá",
-      "Váltakozó árammá"
+      "Váltakozó áramból egyenáramot készít",
+      "Egyenáram feszültségét csökkenti",
+      "Váltakozó áram feszültségét növeli",
+      "Egyenáramból váltakozó áramot készít"
     ],
     "correct": 3,
-    "explanation": "Az inverter az akkumulátor egyenáramából a villamos hajtómotorhoz szükséges váltakozó áramot állít elő. Elektronikusan szabályozza és felügyeli a motor ellátását.",
+    "explanation": "A Bosch inverter az akkumulátor egyenáramát a hajtómotor számára szükséges váltakozó árammá alakítja. A hajtómotor táplálásához tehát az áram jellegét is megváltoztatja.",
     "source": {
       "url": "https://www.bosch-mobility.com/en/solutions/power-electronics/inverter-cv/",
       "title": "Bosch Mobility: Inverter for commercial vehicles",
@@ -1082,20 +1082,20 @@
   {
     "sourceId": "HUTR-CHK-003",
     "category": "hutChecks",
-    "question": "Az előírt módon mérve a motorolajszint a MAX jel fölött van. Mit ír elő a MAN útmutatója?",
+    "question": "Olajat töltött a MAN motorjába. Mikor ellenőrizze újra a szintet az útmutató szerint?",
     "options": [
-      "Utántöltést a betöltőnyakig",
-      "Alapjárat emelését a csökkenésig",
-      "Mérést működő hűtőventilátorral",
-      "Felesleges olaj eltávolítását"
+      "Amint a betöltés befejeződött",
+      "Miután az olajnyomás felépült",
+      "Miközben a motor alapjáraton jár",
+      "Miután az olaj az olajteknőbe lefolyt"
     ],
     "correct": 3,
-    "explanation": "A MAX fölötti szintnél a felesleges olajat el kell távolítani. A túl magas szintet nem szabad további feltöltéssel vagy járatással kezelni.",
+    "explanation": "A MAN útmutatója szerint utántöltés után meg kell várni, hogy az olaj teljesen az olajteknőbe folyjon. Ezután következik az ismételt szintellenőrzés.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "p. 84 Checking the engine oil level using the oil dipstick",
-      "fact": "Pump out engine oil if level exceeds MAX.",
+      "locator": "p. 84 Topping up engine oil",
+      "fact": "After topping up through the filler neck, allow engine oil to run completely into the oil sump, then check the oil level again.",
       "readDate": "2026-11-28"
     }
   },
@@ -1124,10 +1124,10 @@
     "category": "hutChecks",
     "question": "Miért kell lehűlésre várni a forró motor hűtőfolyadék-tartályának felnyitása előtt?",
     "options": [
-      "Abroncsok nyomása még változik",
+      "Vákuum szívhatja be a sapkát",
       "Forró gőz csaphat ki nyomás alatt",
-      "Féklevegő kerülhet a tartályba",
-      "Tartályban a gázolaj még tágul"
+      "Hűtőfolyadék dermedhet a nyílásban",
+      "Nyitástól megszűnhet a korrózióvédelem"
     ],
     "correct": 1,
     "explanation": "A meleg hűtőrendszer nyomás alatt áll, és felnyitáskor forró gőz vagy folyadék távozhat. A MAN útmutató ezért lehűlést, majd lassú nyitást ír elő.",
@@ -1162,20 +1162,20 @@
   {
     "sourceId": "HUTR-CHK-007",
     "category": "hutChecks",
-    "question": "Honnan kell ellenőrizni a MAN tehergépkocsi kerekeihez tartozó pontos felfújási nyomást?",
+    "question": "Honnan vegye a pontos abroncsnyomást, ha a MAN kézikönyvének táblázata csak szükségértéket ad?",
     "options": [
-      "Motor kenőanyag-jóváhagyása",
-      "Váltó áttételi táblázata",
-      "Rögzítőfék kezelési címkéje",
-      "Abroncs gyártói dokumentációja"
+      "Oldalfali legnagyobb nyomásból",
+      "Korábban leszerelt abroncs adatából",
+      "TPM legutóbbi meleg méréséből",
+      "Abroncs gyártói dokumentációjából"
     ],
     "correct": 3,
-    "explanation": "A MAN útmutató az abroncsgyártó dokumentációjára utal a pontos értékekhez. A nyomás az abroncs típusától és gyártójától is függ, ezért a segélyhelyzeti táblázat csak tájékoztató.",
+    "explanation": "A MAN táblázatainak értékei vészhelyzeti tájékoztató adatok. A pontos nyomást az abroncsgyártó dokumentációja alapján kell meghatározni, mert az gyártónként és abroncstípusonként változhat.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "p. 122 tyre pressure note preceding Jump start",
-      "fact": "Exact tyre pressure values must come from tyre manufacturer documentation; manual emergency table gives reference values only.",
+      "locator": "pp. 116-117 Tyre pressure tables, exact values note",
+      "fact": "MAN tyre-pressure tables are emergency reference values; exact pressure must come from tyre manufacturer documentation and varies by manufacturer and tyre type.",
       "readDate": "2026-11-28"
     }
   },
@@ -1185,9 +1185,9 @@
     "question": "Más előírt felfújási értékű gumit kapott a MAN TPM rendszerű jármű. Mit kell hozzáigazítani?",
     "options": [
       "Névleges abroncsnyomást a menüben",
-      "Motor alapjáratát a menüben",
-      "Légrugó felső végállását",
-      "Üzemi fék tárolónyomását"
+      "TPM hőmérsékleti alapértékét",
+      "Kerékmodul helyazonosítóját",
+      "TPM figyelmeztetési hangerőt"
     ],
     "correct": 0,
     "explanation": "A MAN TPM rendszerénél az új abroncshoz tartozó névleges nyomást a jármű menüjében kell beállítani. A keréknyomás-ellenőrzéshez ennek megfelelő referenciaérték szükséges.",
@@ -1204,10 +1204,10 @@
     "category": "hutChecks",
     "question": "Mit okozhat a Scania kerékcsere-útmutató szerint a vastag rozsda vagy festék az illeszkedő felületeken?",
     "options": [
-      "Motorolajnyomás ingadozását",
+      "Keréknyomás tartós emelkedését",
       "Kerékanyák fellazulását",
-      "Fékfolyadék forráspontemelkedését",
-      "Légszűrő gyors eltömődését"
+      "Csavarok előfeszítésének növekedését",
+      "Felni névleges átmérőváltozását"
     ],
     "correct": 1,
     "explanation": "A vastag festék-, rozsda- vagy szennyeződésréteg a kerékanyák fellazulásához vezethet. Ezért a kerék és az agy érintkező felületeinek tisztasága fontos.",
@@ -1222,72 +1222,72 @@
   {
     "sourceId": "HUTR-CHK-010",
     "category": "hutChecks",
-    "question": "Indulás előtt kevés a féklevegő a MAN tehergépkocsiban. Mit kell megvárni a mozgás megkezdéséig?",
+    "question": "Alacsony féklevegőnyomás miatt áll a MAN TG3. Melyik feltétel teljesülése után indulhat el?",
     "options": [
-      "Hűtőventilátor első bekapcsolását",
-      "Légrugó legfelső helyzetét",
-      "Előírt tárolónyomás kialakulását",
-      "Tartályok teljes légtelenedését"
+      "Rögzítőfék oldása még aktív nyomásjelzéssel",
+      "Egy fékkör feltöltődése, a többitől függetlenül",
+      "Megfelelő tárolónyomás, megszűnt hibaüzenet",
+      "Kompresszor indulása még alacsony nyomásnál"
     ],
     "correct": 2,
-    "explanation": "Elindulni csak megfelelő féklevegőnyomással szabad. Ha a rendszer nem éri el az előírt nyomást, a hibát meg kell javíttatni.",
+    "explanation": "A MAN TG3 útmutatója megfelelő tárolónyomást és az üzenet megszűnését írja elő. A rögzítőfék részleges oldása vagy a kompresszor működése önmagában nem elég.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "p. 137 insufficient supply pressure in brake circuits",
-      "fact": "Do not drive without adequate supply pressure; allow pressure build-up and obtain repair if pressure cannot be reached.",
+      "locator": "p. 55 Safety and information, low supply pressure in brake circuit III",
+      "fact": "For low brake-circuit-III supply pressure, run engine until correct supply pressure is reached and message disappears; only move once sufficient pressure reached.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-CHK-011",
     "category": "hutChecks",
-    "question": "Mit jelent, ha a MAN elektromos kézifékének ellenőrzőlámpája a működtetést követően villog?",
+    "question": "Mit jelez a MAN TG3 elektromos rögzítőfékének villogó ellenőrzőlámpája a fék működtetése után?",
     "options": [
-      "Teljes fékhatás biztosan megvan",
-      "Fékbetétek hőmérséklete megfelelő",
-      "Automata oldás már befejeződött",
-      "Biztos rögzítés nem igazolt"
+      "Rögzítőfék megbízható befékezését",
+      "Rögzítőfék túlmelegedését",
+      "Rögzítőfék teljes kioldását",
+      "Rögzítőfék bizonytalan befékezését"
     ],
     "correct": 3,
-    "explanation": "A MAN útmutató szerint a villogó ellenőrzőlámpa nem biztonságosan befékezett állapotot jelez. Ilyenkor nem szabad a jármű megtartását kész ténynek venni.",
+    "explanation": "A MAN TG3 útmutatója szerint a villogó ellenőrzőlámpa azt jelzi, hogy a rögzítőfék nincs biztonságosan befékezve. A folyamatos világítás jelzi a befékezett állapotot.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "p. 55 parking brake display significance; p. 60 fault procedure",
-      "fact": "Parking-brake check lamp flashes when parking brake is not safely engaged.",
+      "locator": "p. 55 Electric parking brake, Display/Significance",
+      "fact": "TG3 electric parking-brake check lamp lights when engaged; flashes if parking brake is not engaged safely.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-CHK-012",
     "category": "hutChecks",
-    "question": "Melyik egység hibája merül fel, ha járó motornál tartósan világít az akkumulátortöltés visszajelzője?",
+    "question": "Melyik hibát jelzi a MAN TG3 akkumulátor alakú piros lámpája a műszerfali jelmagyarázat szerint?",
     "options": [
-      "Generátor vagy annak áramköre",
-      "Sebességváltó fogaskereke",
-      "Üzemanyagtartály szellőzője",
-      "Kipufogó mechanikus tartója"
+      "Generátor vagy csatlakozásának hibáját",
+      "Indítómotor fogaskerekének hibáját",
+      "Akkumulátorfűtés kapcsolójának hibáját",
+      "Világítás biztosítékának szakadását"
     ],
     "correct": 0,
-    "explanation": "A töltésjelző tartós világítását generátorhiba vagy villamos hiba okozhatja. A Scania útmutató a generátor hajtószíját is ellenőrzendőként nevezi meg.",
+    "explanation": "A MAN TG3 jelmagyarázatában az akkumulátor alakú piros jel a generátor hibájához tartozik. A hibaüzenetek a generátor meghibásodását és a hibás villamos csatlakozást is lehetséges okként sorolják fel.",
     "source": {
       "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
       "title": "Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026",
-      "locator": "p. 17 Charging indicator lamp",
-      "fact": "If charging lamp remains on after drive-belt inspection, alternator or electrical-system fault may be present; generic indicator principle.",
+      "locator": "p. 53 Check lamps in instrumentation (visually checked); fault message Alternator energy source failed",
+      "fact": "Visually verified p53 table pairs a red battery pictogram with Alternator malfunction; Alternator energy source failed lists alternator failure or defective electrical connection.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-CHK-013",
     "category": "hutChecks",
-    "question": "Kiégett a tehergépkocsi egyik lámpájának izzója. Melyik jellemző alapján válasszon csereizzót?",
+    "question": "Melyik követelmény érvényes a tehergépkocsi lámpájához választott csereizzóra a műszaki rendelet szerint?",
     "options": [
-      "Bármely azonos üvegszín alapján",
-      "Lámpatípus előírt adatai alapján",
-      "Legnagyobb kapható teljesítményből",
-      "Csak a csomagolás mérete alapján"
+      "Foglalatának és színének kell egyeznie",
+      "Előírt műszaki jellemzői egyezzenek",
+      "Teljesítménye legalább az eredeti legyen",
+      "Feszültsége és üvegmérete egyezzen"
     ],
     "correct": 1,
     "explanation": "A berendezés típusára előírt műszaki jellemzőjű izzót szabad használni. Az azonos szín vagy a nagyobb teljesítmény önmagában nem biztosít megfelelőséget.",
@@ -1304,10 +1304,10 @@
     "category": "hutChecks",
     "question": "A telephely elhagyása előtt melyik ellenőrzés tartozik a vezető KRESZ szerinti kötelezettségeihez?",
     "options": [
-      "Befecskendező próbapadi mérése",
-      "Futómű szögeinek műszeres beállítása",
+      "Hűtőfolyadék szintjének vizsgálata",
+      "Motorolaj szintjének vizsgálata",
       "Előírt lámpák működésének vizsgálata",
-      "Hengerek kompressziójának felvétele"
+      "Ablakmosó folyadékszintjének vizsgálata"
     ],
     "correct": 2,
     "explanation": "A KRESZ előírja a kötelező világító- és fényjelző berendezések ellenőrzését a telephelyről indulás előtt. A vizsgálatot az adott körülmények között indokolt módon kell elvégezni.",

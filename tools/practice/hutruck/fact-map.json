@@ -73,7 +73,7 @@
     "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
     "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
     "locator": "29. § (2)",
-    "fact": "A körforgalom elhagyásakor a művelet előtt kellő időben megkezdett, befejezésig folyamatos irányjelzés kell.",
+    "fact": "A körforgalomba behajtás kivétel az irányjelzési kötelezettség alól; a körforgalomból jobbra letérést előre megkezdett, befejezésig folyamatos irányjelzéssel kell jelezni.",
     "readDate": "2026-11-28"
   },
   "HUTR-TRA-012": {
@@ -94,7 +94,7 @@
     "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
     "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
     "locator": "27. § (1)-(2)",
-    "fact": "3500 kg felett vagy 7 méternél hosszabb járművel lakott területen kívül legalább egy előző személygépkocsi besorolását lehetővé tevő távolság kell, a felsorolt kivételekkel. A feladat kétsávos útja irányonként egy sávot jelent, és előzési tilalom nincs feltételezve.",
+    "fact": "3500 kg felett vagy 7 méternél hosszabb járművel lakott területen kívül a főszabály legalább egy előző személygépkocsi biztonságos besorolásához követel helyet; a §27(2) felsorolja a kivételeket.",
     "readDate": "2026-11-28"
   },
   "HUTR-TRA-015": {
@@ -164,7 +164,7 @@
     "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
     "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
     "locator": "14. § (1) e); 27. § (1)",
-    "fact": "A Legkisebb követési távolság tábla tiltja az előtte haladó jármű jelzett távolságnál közelebbi követését.",
+    "fact": "A tehergépkocsi-jelképes Legkisebb követési távolság tábla a 3500 kg megengedett legnagyobb össztömeget meghaladó tehergépkocsikra, vontatókra, mezőgazdasági vontatókra és lassú járművekre vonatkozik.",
     "readDate": "2026-11-28"
   },
   "HUTR-TRA-025": {
@@ -441,10 +441,10 @@
     "readDate": "2026-11-28"
   },
   "HUTR-DRV-016": {
-    "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/news/insights/articles/2022/sep/how-data-and-wireless-technology-are-preventing-trucks-from-breaking-down/How%20technology%20contribute%20to%20efficient%20driving-White%20paper.pdf",
-    "title": "Volvo Trucks: How technology can contribute to efficient driving",
-    "locator": "3. oldal: Frequent use of ESC",
-    "fact": "A Volvo a menetstabilizáló ismétlődő beavatkozását a jármű feletti uralom elvesztésének visszatérő kockázatával kapcsolja össze; például síkos burkolat vagy egyenlőtlen terhelés lehet az ok.",
+    "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/news-stories/insights/articles/2023/aug/whitepaper-guide/how-to-reduce-the-risk-of-common-truck-accidents-wp-eng.pdf",
+    "title": "Volvo Trucks: How to reduce the risk of common truck accidents, 2023",
+    "locator": "3. oldal: Electronic Stability Control; 5. oldal: Vehicle rollovers",
+    "fact": "A Volvo leírása szerint az ESC tapadásvesztés vagy instabilitás észlelésekor csökkenti a nyomatékot és egyenként fékezi a megfelelő kerekeket, hogy segítsen visszanyerni a stabilitást.",
     "readDate": "2026-11-28"
   },
   "HUTR-DRV-017": {
@@ -590,7 +590,7 @@
   "HUTR-MEC-017": {
     "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
     "title": "ZF Aftermarket: Clutch Systems for trucks, trailers and buses",
-    "locator": "Fan clutches: Vehicle's engine cooling system",
+    "locator": "Fan clutches: engine cooling airflow at low speed and high load",
     "fact": "High load combined with reduced vehicle speed can cause heat accumulation; fan engagement supplies cooling air.",
     "readDate": "2026-11-28"
   },
@@ -632,8 +632,8 @@
   "HUTR-MEC-023": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-    "locator": "p. 61 MAN HydroDrive functional description",
-    "fact": "HydroDrive is a non-permanently engaged hydrostatic drive for the front wheels.",
+    "locator": "p. 61 MAN HydroDrive, Functional description",
+    "fact": "MAN HydroDrive is non-permanent hydrostatic front-wheel drive, designed for short-term low-speed use when additional traction is required.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-024": {
@@ -660,8 +660,8 @@
   "HUTR-MEC-027": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-    "locator": "p. 93 Wheels and tyres, tyre-sidewall legend 2",
-    "fact": "Aspect ratio is tyre height divided by tyre width, expressed as a percentage.",
+    "locator": "p. 93 Wheels and tyres, sidewall diagram callout 2 (visually checked)",
+    "fact": "The p93 sidewall diagram shows 315/70 R22.5; callout 2 identifies 70 as tyre height divided by width, in percent.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-028": {
@@ -674,8 +674,8 @@
   "HUTR-MEC-029": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-    "locator": "p. 93 Wheels and tyres, tyre-sidewall legends 4-6",
-    "fact": "The sidewall legend distinguishes load indexes for single and twin tyres from speed index.",
+    "locator": "p. 93 Wheels and tyres, sidewall diagram callout 6 (visually checked)",
+    "fact": "The p93 sidewall diagram shows 154/150 L; callouts 4 and 5 identify single/twin load indices and callout 6 identifies L as speed index.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-030": {
@@ -765,22 +765,22 @@
   "HUTR-MEC-042": {
     "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf",
     "title": "DOE Fundamentals Handbook Mechanical Science, Volume 1, 1993",
-    "locator": "ME-01 printed p. 14 Engine Lubrication",
-    "fact": "Pressure relief valves return oil to the pan under high pressure.",
+    "locator": "ME-01 p. 14 Engine Lubrication, pressure relief valve",
+    "fact": "A pressure relief valve maintains pressure in the oil galleries and returns oil to the oil pan upon high pressure.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-043": {
     "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf",
     "title": "DOE Fundamentals Handbook Mechanical Science, Volume 1, 1993",
-    "locator": "ME-01 printed p. 14 Engine Lubrication",
-    "fact": "Internal or external oil coolers cool oil before distribution to the engine block.",
+    "locator": "ME-01 p. 14 Engine Lubrication, oil cooling",
+    "fact": "In medium to large diesel engines, oil is cooled before being distributed into the block, using an internal or external oil cooler.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-044": {
     "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf",
     "title": "DOE Fundamentals Handbook Mechanical Science, Volume 1, 1993",
-    "locator": "ME-01 printed p. 12 Engine Cooling",
-    "fact": "Liquid cooling transfers waste heat from the block and internal parts through a closed circuit.",
+    "locator": "ME-01 p. 12 Engine Cooling, water jacket definition",
+    "fact": "Water jacket consists of coolant passages in the block and heads; liquid cooling transfers waste heat from block and internal parts.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-045": {
@@ -856,8 +856,8 @@
   "HUTR-CHK-003": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-    "locator": "p. 84 Checking the engine oil level using the oil dipstick",
-    "fact": "Pump out engine oil if level exceeds MAX.",
+    "locator": "p. 84 Topping up engine oil",
+    "fact": "After topping up through the filler neck, allow engine oil to run completely into the oil sump, then check the oil level again.",
     "readDate": "2026-11-28"
   },
   "HUTR-CHK-004": {
@@ -884,8 +884,8 @@
   "HUTR-CHK-007": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-    "locator": "p. 122 tyre pressure note preceding Jump start",
-    "fact": "Exact tyre pressure values must come from tyre manufacturer documentation; manual emergency table gives reference values only.",
+    "locator": "pp. 116-117 Tyre pressure tables, exact values note",
+    "fact": "MAN tyre-pressure tables are emergency reference values; exact pressure must come from tyre manufacturer documentation and varies by manufacturer and tyre type.",
     "readDate": "2026-11-28"
   },
   "HUTR-CHK-008": {
@@ -905,22 +905,22 @@
   "HUTR-CHK-010": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-    "locator": "p. 137 insufficient supply pressure in brake circuits",
-    "fact": "Do not drive without adequate supply pressure; allow pressure build-up and obtain repair if pressure cannot be reached.",
+    "locator": "p. 55 Safety and information, low supply pressure in brake circuit III",
+    "fact": "For low brake-circuit-III supply pressure, run engine until correct supply pressure is reached and message disappears; only move once sufficient pressure reached.",
     "readDate": "2026-11-28"
   },
   "HUTR-CHK-011": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-    "locator": "p. 55 parking brake display significance; p. 60 fault procedure",
-    "fact": "Parking-brake check lamp flashes when parking brake is not safely engaged.",
+    "locator": "p. 55 Electric parking brake, Display/Significance",
+    "fact": "TG3 electric parking-brake check lamp lights when engaged; flashes if parking brake is not engaged safely.",
     "readDate": "2026-11-28"
   },
   "HUTR-CHK-012": {
     "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
     "title": "Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026",
-    "locator": "p. 17 Charging indicator lamp",
-    "fact": "If charging lamp remains on after drive-belt inspection, alternator or electrical-system fault may be present; generic indicator principle.",
+    "locator": "p. 53 Check lamps in instrumentation (visually checked); fault message Alternator energy source failed",
+    "fact": "Visually verified p53 table pairs a red battery pictogram with Alternator malfunction; Alternator energy source failed lists alternator failure or defective electrical connection.",
     "readDate": "2026-11-28"
   },
   "HUTR-CHK-013": {
@@ -1060,7 +1060,7 @@
     "url": "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B",
     "title": "25/1998. (XII. 27.) EüM rendelet a kézi tehermozgatásról",
     "locator": "2. § a)",
-    "fact": "A kézi tehermozgatás fogalma a teher tartását, felemelését, levételét, letevését, tolását, húzását, továbbítását és mozgatását is felöleli.",
+    "fact": "A 2. § a) szerint a munkavállaló által végzett, hátsérülési kockázattal járó teher-tartás is kézi tehermozgatás; a fogalom nem korlátozódik emelésre.",
     "readDate": "2026-11-28"
   },
   "HUTR-SAF-017": {
@@ -1087,22 +1087,22 @@
   "HUTR-SAF-020": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
-    "locator": "73. oldal, Risk of material damage due to unsecured objects",
-    "fact": "Unsecured objects may fall during tilting; securely stow away loose objects before tilting the cab.",
+    "locator": "p. 73, Cab and attachments: Before tilting; unsecured objects",
+    "fact": "A fülke billentése előtt ki kell üríteni a tárolórekeszeket, hamutartókat, tárolódobozt és hűtőt. A laza tárgyakat biztonságosan el kell helyezni, mert billentés közben leeshetnek.",
     "readDate": "2026-11-28"
   },
   "HUTR-SAF-021": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
     "locator": "94. oldal, Risk of injury due to the vehicle lowering",
-    "fact": "The jack may lower due to lifting for too long and overloading; never lie underneath an unsecured vehicle.",
+    "fact": "A MAN figyelmeztet arra, hogy az emelő túl hosszan tartó emelés vagy túlterhelés miatt megsüllyedhet. Lehetőség szerint alátámasztó bakot kell használni; biztosítatlan jármű alá feküdni tilos.",
     "readDate": "2026-11-28"
   },
   "HUTR-SAF-022": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
-    "locator": "94. oldal, Wheel change safety",
-    "fact": "Never start the engine or move the vehicle body whilst the vehicle is raised; ensure no people are in the cab.",
+    "locator": "pp. 94 and 98, Wheel changing and tyre pressures",
+    "fact": "A 94. oldal tiltja a motor indítását vagy a felépítmény mozgatását megemelt járműnél. A 98. oldal a kerékcsere lépései között írja elő a központosító hüvelyek felhelyezését, a maradék anyák lecsavarását és a kerék lehúzását.",
     "readDate": "2026-11-28"
   },
   "HUTR-SAF-023": {
@@ -1192,8 +1192,8 @@
   "HUTR-CAR-003": {
     "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
     "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
-    "locator": "47. § (1); KöHÉM 82/A. § (3)",
-    "fact": "A jármű össztömege terhelés után nem haladhatja meg a megengedett legnagyobb össztömeget. A 18 és 12 tonna saját számítási adat.",
+    "locator": "47. § (1); 1. számú függelék II. t)-v)",
+    "fact": "A saját tömeg az üzemanyaggal feltöltött, szükséges tartozékokkal ellátott üres jármű tömege. Az össztömeg ehhez hozzáadja a rajta levő személyek, rakomány és egyéb tárgyak tömegét; az össztömeg nem haladhatja meg a megengedett legnagyobb össztömeget.",
     "readDate": "2026-11-28"
   },
   "HUTR-CAR-004": {

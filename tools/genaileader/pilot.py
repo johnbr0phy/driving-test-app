@@ -1,22 +1,25 @@
 # Original source rows. Rebuild with python3 tools/genaileader/build.py.
 ROWS = [('FUN',
-  'A retailer groups purchase histories without predefined customer segments. Which learning approach fits '
-  'this task?',
-  ['Unsupervised learning', 'Supervised learning', 'Reinforcement learning', 'Transfer learning'],
+  'Customer records have been clustered without labels. How can analysts give the resulting groups business '
+  'meaning?',
+  ['Review groups and assign descriptions',
+   'Provide target labels before clustering',
+   'Treat cluster numbers as priority ranks',
+   'Infer revenue targets from cluster size'],
   0,
-  'Unsupervised learning finds patterns in unlabeled data. Supervised learning instead needs target labels '
-  'for the examples.',
-  'study',
-  'p3: three learning approaches'),
+  'After clustering groups related examples, people can optionally interpret and describe the groups. This '
+  'interpretation does not require target labels before clustering, and cluster numbers do not inherently '
+  'rank business priority.',
+  'glossary',
+  'clustering: humans can optionally supply meaning after examples are grouped'),
  ('FUN',
-  'A model improves delivery decisions using rewards from a simulated environment. Which learning approach '
-  'applies?',
-  ['Self-supervised learning', 'Reinforcement learning', 'Supervised learning', 'Unsupervised learning'],
+  'A reinforcement-learning agent changes its probabilities of actions in a given state. What has changed?',
+  ['Reward signal', 'Policy', 'State observation', 'Action result'],
   1,
-  'Reinforcement learning uses feedback from interactions to improve a policy. Supervised classification '
-  'learns from labeled examples rather than reward signals.',
-  'study',
-  'p3: reinforcement learning; glossary reinforcement learning supports policy detail'),
+  'A policy maps states to probabilities of actions. A reward is instead the numerical result of taking an '
+  'action in a state, so changing action-selection probabilities changes the policy.',
+  'glossary',
+  'policy; reward'),
  ('FUN',
   'A model predicts when invoices will be settled. Which historical field should serve as its target label?',
   ['Invoice issue date', 'Contractual due date', 'Actual payment date', 'Purchase order date'],
@@ -26,17 +29,14 @@ ROWS = [('FUN',
   'glossary',
   'label; labeled example'),
  ('FUN',
-  'An assistant must consider an entire long report before answering. Which model property limits that '
-  'input?',
-  ['Output vocabulary size',
-   'Number of training epochs',
-   'Sampling temperature range',
-   'Context window capacity'],
+  'Two equally long documents tokenize differently. Which measurement determines how much context capacity '
+  'each uses?',
+  ['Word count', 'Character count', 'File size in bytes', 'Model token count'],
   3,
-  'The context window limits how much information a model can consider in a request. Temperature affects '
-  'sampling rather than the input capacity.',
-  'study',
-  'p9: context window'),
+  'Context capacity is measured in tokens. Equal word counts need not produce equal token counts, so the '
+  "model's tokenization, rather than the document file size or word count, determines the amount used.",
+  'glossary',
+  'context window; token: may be smaller than a word or a whole word'),
  ('FUN',
   'A system must interpret spoken instructions alongside photographs. Which model capability addresses this '
   'requirement?',
@@ -121,14 +121,14 @@ ROWS = [('FUN',
   'orgmodels',
   'Control access to Model Garden models; vertexai.allowedModels'),
  ('PRM',
-  'A classifier prompt supplies three labeled examples before a new message. Which prompting technique is '
-  'used?',
-  ['Role prompting', 'Few-shot prompting', 'Zero-shot prompting', 'Prompt chaining'],
+  'Adding demonstrations turns a zero-shot prompt into a few-shot prompt. Which resource requirement '
+  'directly increases?',
+  ['Training dataset size', 'Prompt token budget', 'Model weight storage', 'Output token ceiling'],
   1,
-  'Few-shot prompting includes several demonstrations of the task. Prompt chaining instead breaks work into '
-  'connected prompting steps.',
-  'study',
-  'p8: prompting techniques'),
+  'Few-shot examples occupy space in the prompt, increasing the input token requirement. Including '
+  'demonstrations does not itself retrain the model, enlarge its stored weights or raise the output limit.',
+  'glossary',
+  'few-shot prompting: requires a lengthier prompt; context window'),
  ('PRM',
   'A team adjusts top-p while generating draft descriptions. What does this setting primarily control?',
   ['Maximum input length',

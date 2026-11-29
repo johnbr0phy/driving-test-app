@@ -151,3 +151,235 @@ Fetched 2026-11-29. Official documentation supporting item-specific facts and di
 https://cloud.google.com/sensitive-data-protection/docs/deidentify-sensitive-data
 
 Fetched 2026-11-29. Official documentation supporting item-specific facts and distractor explanations; locator in fact-map.json. Retrieval SHA-256 49b87cf9a4a84816042791d7293c125b10750ad639754a5fe096fd7df0580ebe.
+
+## workspace
+
+https://workspace.google.com/solutions/ai/
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 0844a5e659b9e56249383d12183df245495b9639b1ce8a1ae572a7285976a4ae.
+
+## notebook
+
+https://support.google.com/notebooklm/answer/16215270?hl=en
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 e3190ac7295e4fcffc5acb4d7a52161e7f76aa45f59e689696e204b3c98aa06c.
+
+## search
+
+https://cloud.google.com/generative-ai-app-builder/docs/introduction
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 5f5d83c27c8a81cafbbbddb388e19a0a3d6101759b0bf7592df9462fd75d739a.
+
+## speech
+
+https://cloud.google.com/speech-to-text/docs/basics
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 094c05dad49280f10196534493946012af9c5467f51019e2be1e32dbecb66973.
+
+## voice
+
+https://cloud.google.com/text-to-speech/docs/basics
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 27bd6d0980a17ec28266e04e2fdb537db955036dbc40d3fda716072c2a4da560.
+
+## docai
+
+https://cloud.google.com/document-ai/docs/overview
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 a3f19d7e1b4c2ae134c23eee4b98a544582da8ebe79a454f36d5ce2a02d538a0.
+
+## vision
+
+https://cloud.google.com/vision/docs/features-list
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 d86343cb5cb87320c7ef4d4b44c565f41145fe523ebd52ae153842640e36c50d.
+
+## language
+
+https://cloud.google.com/natural-language/docs/basics
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 676bcac2fa18b16d08b52c7f719cb66fbd2372d7fed7791677574ee95759e832.
+
+## assist-basics
+
+https://docs.cloud.google.com/gemini-enterprise-cx/agent-assist/basics
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 cb9d1dd0b3188d1e0bcdec8a4521dcec716f02f5e34dabd8eb934379fb3bd112.
+
+## assist-features
+
+https://docs.cloud.google.com/contact-center/ccai-platform/docs/agent-assist
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 291e9ae97a274a4f716e406a46cff00e56c614c6ab465b2a8aee9cf9f68e3d20.
+
+## insights-overview
+
+https://docs.cloud.google.com/contact-center/ccai-platform/docs/conversational-insights
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 712a11aa1404cbfe4a27a1970d3e2fc8d6193cf3a8cc974d27c4f0ca1a53e8bb.
+
+## insights-sentiment
+
+https://docs.cloud.google.com/gemini-enterprise-cx/insights/sentiment-analysis
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 7dd8d2d84b1aae401457b680d5b53665260da228e7f806c6cee16cd0bed29f8c.
+
+## search-details
+
+https://docs.cloud.google.com/generative-ai-app-builder/docs/about-generic-search
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 7d5805d4b5db4c4f931cd4dc28814ffcb64abf6aad2cbdf4f82ab78c00470434.
+
+## hypercomputer
+
+https://docs.cloud.google.com/ai-hypercomputer/docs/overview
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 98a7c94a8328cdef26461e5e654fab2309676f3e4b242986ef5d4f909b8ef4ca.
+
+## cloudrun
+
+https://cloud.google.com/run/docs/overview/what-is-cloud-run
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 97dbf17e64337d0733962eaa1801c5c6b0d90bd3ebda0e9d764218df6183aba6.
+
+## appscript
+
+https://developers.google.com/apps-script/overview
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 b012f805710c003f07640bb64991c3174fed08e5492fabf717ffbf6159bc8a9c.
+
+## appsheet
+
+https://about.appsheet.com/home/
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 a36281485aec42d6350e7691e31e0c45f33bdc9641d9e4f0a211c67dfcf153d8.
+
+## storage
+
+https://cloud.google.com/storage/docs/introduction
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 cf12085bf6cf02ec4038079adb1fcc2bab368721161d14c21dce35ee09d0fa81.
+
+## litert
+
+https://ai.google.dev/edge/litert
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 0cd11e8075228d363b5e97645510466eaa30fd3ce1ed8a525e5e74bdaa22b6f4.
+
+## nano
+
+https://developer.android.com/ai/gemini-nano
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 00e899625a38999ff49cdba52c842c283060067e2f8dc3b961d1776cc7580d38.
+
+## eval-metrics
+
+https://cloud.google.com/vertex-ai/generative-ai/docs/models/determine-eval
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 9a2be213d8fb59eea52347952b06f841196d8cf19ddb9ca533a87d0ca855a574.
+
+## business-usecase
+
+https://docs.cloud.google.com/docs/ai-ml/generative-ai/evaluate-define-generative-ai-use-case
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 b37564c8b7f252dc27babe98d6bc30326eb62f16ab2f673ff7fb202cc1a2b21c.
+
+## business-strategy
+
+https://cloud.google.com/transform/how-to-build-an-effective-ai-strategy
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 ca30cce1c4c1d40e990d5dba45aaf76661ac9e1781954444f237d28c3f897d77.
+
+## ai-glossary
+
+https://docs.cloud.google.com/docs/ai-ml/generative-ai/glossary
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 dc0284febccfbde977b434bb7614c73094fc756d6cbd76d50e7f8bd426f49bc2.
+
+## cloudrun-functions
+
+https://cloud.google.com/run/docs/deploy-functions
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 46ffa9bfbaec708cab4355d9cbbb4954e396c15b01ae67ca2e98c3670809d454.
+
+## genai-overview
+
+https://cloud.google.com/ai/generative-ai
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 932c726093d21d317f5dd215090883119cbf3e2903fbba900da6030f77062cd6.
+
+## notebook-chat
+
+https://support.google.com/notebooklm/answer/16179559?hl=en
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 9582a69f92d847be628ffa3434c044a092c26841a7491bae43acddf0772b4065.
+
+## notebook-faq
+
+https://support.google.com/gemininotebook/answer/16269187?hl=en
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 55b3784b84fb701e884c902154bbf748580477424986d718be9f55ea2dc4a44c.
+
+## diarization
+
+https://cloud.google.com/speech-to-text/docs/multiple-voices
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 5674c0f5f49034a4d28b32f5c9c3fcabc280dd1fcb186ff69502cd73007c6a83.
+
+## iam-secure
+
+https://docs.cloud.google.com/iam/docs/using-iam-securely
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 2330d36621d9653d88e6c1c0eae907a974d769f4b374b2beaa356c2af0434c5d.
+
+## responsible-ai
+
+https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/responsible-ai
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 e96b27307c38ff8c069b39c29c03386cf721b9115584784278b0068f9d81fd74.
+
+## cloudsql
+
+https://cloud.google.com/sql/docs/introduction
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 83a8351b0c122950b9940a678cb2fca9aac18a3883badf13a521c2dd75f1f3e6.
+
+## cloud-benefits
+
+https://cloud.google.com/learn/what-is-cloud-computing
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 8898aa0234908d1e0b53464eaf2000ae635717f8e22e04af3107b99962d117f4.
+
+## open-models
+
+https://cloud.google.com/vertex-ai/generative-ai/docs/open-models/use-open-models
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 2c965bea450072ed684680b365dcb23a29787571b1d399cc53cbe97893b4eef8.
+
+## diffusion
+
+https://imagen.research.google/paper.pdf
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 71815f28b25e2e0521434b41842dc7005b558d2bcf19083e432c6303c6470927.
+
+## ai-governance
+
+https://docs.cloud.google.com/architecture/framework/security/use-ai-securely-and-responsibly
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 39b3a472ec691d988a8ec05073196ad618a0222373cfe03bc028c1f3cc080c0a.
+
+## ai-operations
+
+https://docs.cloud.google.com/architecture/framework/perspectives/ai-ml/operational-excellence
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 5bf03ea670b52e8fd00bd36d1ce92d250ec7130874208a0089eeaef18f07a1d0.
+
+## gemma-card
+
+https://ai.google.dev/gemma/docs/core/model_card_3
+
+Fetched 2026-11-29. Official primary source supporting the named objectives in objectives.tsv; question-specific locators are recorded in fact-map.json. Retrieval SHA-256 646323e6be1d7c389a37f930bfd6ef09e1ed782ed74d28500032409999faa1bf.
+
+## Current-source exclusions
+
+The Video Intelligence API appears in the owner outline but its live documentation announces deprecation on 2026-09-14 and shutdown on 2027-09-14. We exclude questions recommending it for new deployments. Generic sampling-parameter concepts do not imply every model permits every setting. Current evaluation documentation, including adaptive and static rubrics, supersedes obsolete evaluation taxonomy. Failed or redirect-only lookup pages were not used as fact evidence.

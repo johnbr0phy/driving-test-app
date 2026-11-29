@@ -1,10 +1,10 @@
 """Original component-security and compliance items, with key-first choices."""
 ROWS = [
 ('CO005', 'kcsaComponents',
- 'Administrators need a private API endpoint remotely. Which access component does the Kubernetes checklist suggest?',
- ['Bastion host', 'Ingress controller', 'NodePort Service', 'ExternalName Service'],
- 'The security checklist recommends restricting the Kubernetes API from public access and using a bastion host where appropriate. Ingress and Service types expose or resolve application services; they are not the documented administrative access intermediary.',
- 'checklist', 'Network security'),
+ 'Anonymous API access is enabled. What happens when bearer-token authentication rejects an invalid token?',
+ ['401 Unauthorized', '403 Forbidden', '200 OK as anonymous', '400 Bad Request'],
+ 'When API-server token authentication rejects an invalid token, Kubernetes returns 401 Unauthorized even if anonymous access is enabled. A request without a bearer token can instead be treated as anonymous; rejected credentials do not receive that fallback.',
+ 'authn', 'Anonymous requests'),
 ('CO006', 'kcsaComponents',
  'Which kubeconfig material lets a client verify an API server signed by a private issuer?',
  ['Cluster CA certificate', 'Client private key', 'Service account token', 'Image signing certificate'],
@@ -198,7 +198,7 @@ ROWS = [
 ('CO044', 'kcsaComponents',
  'In which kube-proxy configuration can iptables-localhost-nodeports change whether NodePorts are reachable through localhost?',
  ['iptables with IPv4', 'iptables with IPv6', 'nftables with IPv4', 'nftables with IPv6'],
- 'The kube-proxy reference limits iptables-localhost-nodeports to iptables mode with IPv4. Localhost NodePorts are not allowed in other proxy modes or with IPv6, so this flag does not enable that behavior there.',
+ 'The kube-proxy reference limits the iptables-localhost-nodeports flag to iptables mode with IPv4. This flag does not control IPv6 or nftables behavior; other proxy-mode features and settings have their own applicability.',
  'proxy', 'iptables-localhost-nodeports'),
 ]
 ROWS += [
@@ -268,9 +268,9 @@ ROWS += [
  'The CNCF governance model separates assessment results from actions taken on those results. An admission rejection records prevention of delivery; a signed scanner report can establish the finding without establishing that any release was blocked.',
  'governance', 'Evaluation; Enforcement'),
 ('CF016', 'kcsaCompliance',
- 'Which artifact preserves what automated checks concluded about a particular platform release six months ago?',
- ['Versioned evaluation results', 'Versioned policy definitions', 'Versioned resource observations', 'Versioned deployment approvals'],
- 'The governance model requires versioned evaluation results for historical analysis. Policy definitions describe criteria, resource observations describe inputs, and deployment approvals record authorization; none independently records the assessment conclusions.',
+ "Which evidence pair meets CNCF's assessment requirement for checking a workload's network-isolation control?",
+ ['Policy manifests and connection tests', 'Policy manifests and schema validations', 'Traffic captures and connection tests', 'Traffic captures and runtime metrics'],
+ 'CNCF requires assessment requirements to include configuration and behavioral elements. Policy manifests describe the configured rules, while connection tests exercise behavior. Two configuration checks or two runtime observations do not supply both forms of evidence.',
  'governance', 'Evaluation'),
 ('CF017', 'kcsaCompliance',
  'A privileged workload exception reaches renewal. Which review evaluates whether its security deviation remains acceptable?',

@@ -2,38 +2,36 @@
 
 ROWS = [('OV004',
   'kcsaOverview',
-  'In the 4Cs model, which weakness remains despite thoroughly hardened application code?',
-  ['Insecure hosting foundation',
-   'Unvalidated input',
-   'Unsafe deserialization',
-   'Missing application authorization'],
-  'The Kubernetes 4Cs model treats outer layers as foundations for inner layers. Code-level protection '
-  'cannot compensate for an insecure cloud or hosting foundation.',
+  'In the 4Cs model, which layer is the trusted computing base for the Kubernetes cluster?',
+  ['Cloud layer', 'Cluster layer', 'Container layer', 'Code layer'],
+  'The Kubernetes 4Cs overview identifies the cloud, colocated servers or enterprise data center as the '
+  'trusted computing base. The cluster, containers and application code depend on this hosting foundation.',
   'fourcs-model',
   'The 4Cs of Cloud Native security'),
  ('OV005',
   'kcsaOverview',
-  'A cluster moves to privately owned servers. Which guidance should inform its infrastructure hardening?',
-  ['Hosting platform documentation',
-   'Registry operating guide',
-   'Application framework guide',
-   'Kubernetes client library guidance'],
-  'The Kubernetes security overview directs operators to security documentation for the infrastructure they '
-  'actually use, including their own hardware. Guidance for application or image tooling does not establish '
-  'the hosting platform controls.',
-  'fourcs',
-  'Cloud provider security'),
+  'Which cloud IAM design follows Kubernetes guidance for control-plane and worker-node infrastructure '
+  'access?',
+  ['Separate grants for their resource duties',
+   'Identical grants based on cluster membership',
+   'Grants inherited from namespace RoleBindings',
+   'Shared grant copied from Kubernetes cluster-admin'],
+  'Kubernetes infrastructure guidance calls for distinct cloud-provider permissions for the control plane '
+  'and nodes, limited to resources each must manage. Kubernetes RBAC bindings do not themselves define the '
+  "hosting provider's permission assignments.",
+  'fourcs-model',
+  'Infrastructure security; Kubernetes access to cloud provider API'),
  ('OV006',
   'kcsaOverview',
-  'A migration changes who operates the Kubernetes deployment stack. What security assignment needs '
-  'reassessment?',
-  ['Provider and customer duties',
-   'Pod and Service name ownership',
-   'Image and container naming',
-   'Deployment and ReplicaSet ownership'],
-  'The CNCF whitepaper calls for reevaluating asset risks and responsibilities when technology ownership and '
-  'management change. Kubernetes object ownership does not define the security duties shared between '
-  'providers and customer teams.',
+  'Under CNCF role guidance, which duty remains separate when developers implement application security '
+  'measures?',
+  ['Setting organizational security policy',
+   'Correcting insecure workload configuration',
+   'Implementing application access checks',
+   'Adding security checks to application code'],
+  'The CNCF whitepaper distinguishes implementing and executing security measures from setting '
+  'organizational policy. Developer involvement in security does not eliminate separation of duties between '
+  'those responsibilities.',
   'whitepaper',
   'Roles and Responsibilities'),
  ('OV007',
@@ -95,16 +93,16 @@ ROWS = [('OV004',
   'Virtual control plane per tenant'),
  ('OV012',
   'kcsaOverview',
-  'Which tenant characteristic most directly changes the security boundary required when choosing cluster '
-  'sharing?',
-  ['Mutual trust between tenants',
-   'Matching application release dates',
-   'Shared container image formats',
-   'Common deployment object names'],
-  'The Kubernetes multi-tenancy guidance makes tenant trust and isolation requirements central to sharing '
-  'decisions. Tenants that do not trust each other may require stronger isolation than cooperating teams.',
+  'Tenants use dedicated node pools in one cluster. Which service remains a shared security boundary?',
+  ['Kubernetes API service',
+   'Node-local container runtime',
+   "Each node's host kernel",
+   'Local ephemeral-storage device'],
+  'Kubernetes multi-tenancy guidance warns that dedicated nodes do not remove the shared API service unless '
+  'separate control planes are also used. Tenant isolation therefore still requires control-plane access '
+  'controls after worker placement is separated.',
   'multitenancy',
-  'Isolation'),
+  'Node Isolation'),
  ('OV013',
   'kcsaOverview',
   'Why should administrators validate seccomp and MAC profiles against workloads in a shared tenant cluster?',
@@ -119,27 +117,24 @@ ROWS = [('OV004',
   'Sandboxing containers'),
  ('OV014',
   'kcsaOverview',
-  'A threat model reveals a new trust boundary. When should its security requirements enter development?',
-  ['During application design',
-   'At production handover',
-   'At registry publication',
-   'After the first release review'],
-  'The CNCF whitepaper says security requirements should enter early and be treated like other design '
-  'requirements. Deferring them until distribution or production can force architectural rework.',
+  'What control type does CNCF assign to unit testing infrastructure-as-code entities and inputs?',
+  ['Preventive control', 'Detective control', 'Corrective control', 'Compensating control'],
+  'The CNCF whitepaper classifies unit tests of IaC entities and inputs as preventive controls. It '
+  'distinguishes them from security testing of built infrastructure, which it classifies as detective.',
   'whitepaper',
-  'Security Checks in Development'),
+  'Testing'),
  ('OV015',
   'kcsaOverview',
-  'Which environment arrangement supports isolated development and non-functional security testing before '
-  'production deployment?',
-  ['Dedicated development, test and production',
-   'One cluster context with sequential labels',
-   'One production namespace with test tags',
-   'One shared runtime with separate branches'],
-  'The CNCF whitepaper recommends dedicated development, testing and production environments. Naming '
-  'conventions or source branches alone do not give developers isolated runtime environments for testing.',
-  'whitepaper',
-  'Security Checks in Development'),
+  "Which RBAC grant confines a developer's workload permissions to one staging namespace?",
+  ['RoleBinding in that namespace',
+   'ClusterRoleBinding with those rules',
+   'RoleBinding in kube-system',
+   'Unbound ClusterRole with those rules'],
+  'Kubernetes RBAC guidance recommends RoleBindings rather than ClusterRoleBindings to grant rights within a '
+  'particular namespace. The grant belongs in the namespace where the developer needs access; merely '
+  'defining a ClusterRole does not bind it to the developer.',
+  'rbacgood',
+  'Least privilege'),
  ('OV016',
   'kcsaOverview',
   'Which review practice addresses unintended security consequences before a small infrastructure change is '
@@ -154,15 +149,12 @@ ROWS = [('OV004',
   'Code Review'),
  ('OV017',
   'kcsaOverview',
-  'Which infrastructure component warrants earlier security-test investment when the team has limited '
-  'test-writing capacity?',
-  ['Frequently revised role templates',
-   'Stable tested DNS configuration',
-   'Unchanged base-image build rules',
-   'Stable reviewed network manifests'],
-  'The CNCF whitepaper prioritizes tests for business-critical, high-threat, frequently changed or '
-  'historically defective infrastructure. Repeated revisions to role templates make regression coverage '
-  'particularly valuable even when the other components also need testing.',
+  'Which analysis identifies high-risk infrastructure paths when selecting targets for new security-test '
+  'coverage?',
+  ['Threat modeling', 'Code coverage analysis', 'Build performance profiling', 'Dependency license analysis'],
+  'The CNCF whitepaper identifies threat modeling as a way to find high-risk, high-impact hotspots for '
+  'security tests. Code coverage measures what existing tests execute, but does not itself establish the '
+  'security impact of an untested path.',
   'whitepaper',
   'Development of Tests'),
  ('OV018',
@@ -191,26 +183,26 @@ ROWS = [('OV004',
   'Static Analysis and Security Testing'),
  ('OV020',
   'kcsaOverview',
-  'Which result validates SOC detection during an authorized non-production security exercise against '
-  'deployed infrastructure?',
-  ['Expected alerts reach the SOC',
-   'Valid manifest schemas',
-   'Signed build attestations',
-   'Resource requests match capacity plans'],
-  'The CNCF whitepaper describes dynamic analysis in dedicated test environments as a way to ensure the SOC '
-  'detects unusual behavior and to configure production alerting. Schema validation and signing do not test '
-  'that detection path.',
+  'Which testing approach checks whether a SOC detects unusual behavior from deployed workloads in staging?',
+  ['Dynamic infrastructure analysis',
+   'Static application-manifest analysis',
+   'Container dependency scanning',
+   'Build reproducibility testing'],
+  'The CNCF whitepaper includes testing SOC detection of unusual behavior in dynamic analysis of deployed '
+  'infrastructure. It places that testing in a non-production runtime environment, where actual behavior can '
+  'exercise detection.',
   'whitepaper',
   'Dynamic Analysis'),
  ('OV021',
   'kcsaOverview',
-  'Where should an IaC scanner present contextual findings so developers can act before merging changes?',
-  ['IDE or pull-request feedback',
-   'Monthly production audit archive',
-   'Runtime-only availability dashboard',
-   'Registry-only artifact retention report'],
-  'The CNCF whitepaper recommends integrating security findings into familiar tools, including the IDE or '
-  'pull-request workflow. Contextual feedback there lets the code owner correct the issue early.',
+  'An IaC scan flags a risky template change. Who should receive contextual feedback for remediation?',
+  ['Owner of the affected code',
+   'Operator of the scanning service',
+   'Maintainer of the image registry',
+   'Owner of the deployment dashboard'],
+  'The CNCF whitepaper calls for actionable findings in familiar development tools so the owner of the '
+  'affected code or application component can correct them. Operating the scanner does not make its operator '
+  'the owner of every template it scans.',
   'whitepaper',
   'Security Checks in Development'),
  ('OV022',
@@ -220,25 +212,13 @@ ROWS = [('OV004',
   ['Redaction before writing logs',
    'Base64 Secret encoding',
    'Read-only Secret mount',
-   'Change to the mounted volume name'],
-  'Kubernetes Secret guidance requires applications to protect confidential values after reading them, '
-  'including avoiding cleartext logging. A read-only mount prevents file writes but does not stop the '
-  'application from logging what it reads.',
+   'Redaction in the log viewer'],
+  'Kubernetes Secret guidance requires applications to avoid writing confidential values into cleartext logs '
+  'after reading them. Hiding a value in the viewer leaves the underlying log record exposed, while a '
+  'read-only mount only prevents writes to the mounted file.',
   'secrets',
   'Protect Secret data after reading'),
- ('OV023',
-  'kcsaOverview',
-  'A production image contains troubleshooting tools unused by its application. Which packaging change '
-  'reduces exposure?',
-  ['Omit shells and debuggers',
-   'Move tools into another image layer',
-   'Rename the troubleshooting binaries',
-   'Keep tools but remove their labels'],
-  'The Kubernetes security checklist recommends production images with only the program and required '
-  'dependencies, excluding shells and debugging utilities. Moving unnecessary tools between layers leaves '
-  'them present in the final image.',
-  'checklist',
-  'Images'),
+('OV023', 'kcsaOverview', 'A running Pod lacks diagnostic binaries. Which mechanism supplies them without replacing the Pod?', ['Ephemeral debug container', 'New init container', 'Exec in its application container', 'New regular sidecar container'], 'The Kubernetes checklist recommends ephemeral debugging to support minimal production images. An ephemeral container can be added to an existing Pod; adding an ordinary container requires replacement, and exec alone does not supply missing binaries.', 'ephemeral-containers', 'Understanding ephemeral containers; Uses for ephemeral containers'),
  ('OV024',
   'kcsaOverview',
   'An image fails after switching runAsUser from root. Which image property should be checked first?',
@@ -253,14 +233,14 @@ ROWS = [('OV004',
   'Images'),
  ('OV025',
   'kcsaOverview',
-  'Why rescan an unchanged production image after its original vulnerability scan passed before deployment?',
-  ['Newly disclosed component flaws',
-   'Automatic layer replacement',
-   'Expired Pod resource version',
-   'Rotation of its container process ID'],
-  'The CNCF whitepaper calls for continuous scanning of images used by running containers to identify newly '
-  'found vulnerabilities. New vulnerability information can change an assessment even when the image '
-  'contents have not changed.',
+  "An image's digest is unchanged. Which update can alter its known-vulnerability assessment?",
+  ['Advisory for a bundled dependency',
+   'Patch to the worker-node kernel',
+   'Certificate for the registry endpoint',
+   'Signing key for build attestations'],
+  'The CNCF whitepaper recommends scanning images of running containers for newly found vulnerabilities. An '
+  'advisory can reveal a flaw in unchanged packaged software; changing a host patch, registry certificate or '
+  "signing key does not change that image's component vulnerabilities.",
   'whitepaper',
   'Image Scanning'),
  ('OV026',
@@ -277,17 +257,14 @@ ROWS = [('OV004',
   'Problem Analysis'),
  ('OV027',
   'kcsaOverview',
-  'What does completing the Kubernetes security checklist establish for a cluster with specialized isolation '
-  'requirements?',
-  ['Coverage of baseline guidance',
-   'Proof of complete tenant isolation',
-   'Certification of application safety',
-   'Acceptance of all residual risks'],
-  'The Kubernetes checklist describes itself as a non-exhaustive starting point. Its recommendations can be '
-  'too strict or too lax for particular environments, so specialized requirements still need their own risk '
-  'analysis.',
+  'A sensitive Pod must use machines labeled security-tier=restricted. Which mechanism directly specifies '
+  'that placement requirement?',
+  ['Node selectors', 'Pod tolerations', 'Scheduling priority', 'Topology spread constraints'],
+  'The Kubernetes security checklist describes node selectors as key-value requirements in the Pod '
+  'specification for choosing deployment nodes. This mechanism can help enforce placement according to '
+  'workload sensitivity.',
   'checklist',
-  'Introduction'),
+  'Pod placement; Node Selectors'),
  ('OV028',
   'kcsaOverview',
   'An application must perform cryptographic operations without exporting its private key. Which component '
@@ -303,11 +280,11 @@ ROWS = [('OV004',
   'Runtime protection: storage'),
  ('TH004',
   'kcsaThreats',
-  'Tenant namespaces have CPU, memory and object-count quotas. Which shared resource remains outside those '
-  'controls?',
-  ['Network bandwidth', 'Requested Pod memory', 'Requested Pod CPU', 'Number of ConfigMaps'],
-  'The Kubernetes multi-tenancy guidance states that quotas cannot protect every kind of shared resource, '
-  'including network traffic. CPU, memory and API object-count quotas do not establish bandwidth isolation.',
+  'Which shared resource requires a separate limiting mechanism beyond a native namespace ResourceQuota?',
+  ['Network bandwidth', 'Requested Pod memory', 'PersistentVolumeClaim count', 'Total requested storage'],
+  'Kubernetes multi-tenancy guidance identifies network traffic as a shared resource that quotas cannot '
+  'protect. ResourceQuota can instead account for resources such as requested memory, persistent storage and '
+  'counts of supported API objects.',
   'multitenancy',
   'Quotas'),
  ('TH005',
@@ -326,13 +303,13 @@ ROWS = [('OV004',
  ('TH006',
   'kcsaThreats',
   'Which storage permission should remain with trusted operators because it can expose host filesystems?',
-  ['Creating arbitrary PersistentVolumes',
-   'Creating permitted PersistentVolumeClaims',
-   'Reading assigned PersistentVolumeClaims',
-   'Listing available StorageClass names'],
-  'Kubernetes RBAC guidance identifies arbitrary PersistentVolume creation as sensitive because it includes '
-  'hostPath volumes. Constrained tenants should use PersistentVolumeClaims backed by storage created or '
-  'provisioned under trusted administration.',
+  ['Creating PersistentVolumes',
+   'Creating PersistentVolumeClaims',
+   'Updating PersistentVolumeClaims',
+   'Deleting PersistentVolumeClaims'],
+  'Kubernetes RBAC guidance restricts PersistentVolume creation to trusted operators because that authority '
+  'includes hostPath-backed volumes. Constrained tenants should request approved storage through '
+  'PersistentVolumeClaims instead of defining the underlying volumes.',
   'rbacgood',
   'Persistent volume creation'),
  ('TH007',
@@ -349,14 +326,11 @@ ROWS = [('OV004',
   'Access to proxy subresource of Nodes'),
  ('TH008',
   'kcsaThreats',
-  'Which namespace change requires security review because it can alter Pod Security Admission enforcement?',
-  ['Editing policy-selection labels',
-   'Editing billing annotations',
-   'Changing descriptive annotations',
-   'Adding a cost-center annotation'],
-  'Pod Security Admission uses namespace labels to select policy. The RBAC good-practices guidance warns '
-  'that namespace-label modification can weaken administrator-intended policy, unlike an unrelated '
-  'descriptive annotation.',
+  'Which namespace field must be protected because Pod Security Admission reads its selected policy level '
+  'there?',
+  ['metadata.labels', 'metadata.annotations', 'spec.finalizers', 'status.conditions'],
+  'Pod Security Admission selects policy through namespace labels. Kubernetes RBAC guidance therefore warns '
+  'that permission to modify these labels can allow a more permissive policy than administrators intended.',
   'rbacgood',
   'Namespace modification'),
  ('TH009',
@@ -373,26 +347,27 @@ ROWS = [('OV004',
   'Set the AppArmor Profile for a Container'),
  ('TH010',
   'kcsaThreats',
-  'A deleted username will be reassigned to a new employee. Which Kubernetes records need review?',
-  ['RBAC bindings naming that user',
-   'Pod annotations naming the old team',
-   'Image tags published by that user',
-   'Service selectors naming the old app'],
-  'Kubernetes RBAC guidance warns that a new account with the same name as a deleted user can inherit rights '
-  'assigned to that name. Stale RoleBinding and ClusterRoleBinding subjects therefore require review.',
+  'An identity provider reuses a deleted username. What happens to RBAC grants still naming it?',
+  ['They apply to the new account',
+   'They require the original directory UID',
+   'They expire with the deleted account',
+   'They require manual rebinding'],
+  'Kubernetes RBAC guidance warns that a new account with the same username can inherit existing grants to '
+  'that name. Deleting the identity in an external provider does not itself remove those user subjects from '
+  'Kubernetes bindings.',
   'rbacgood',
   'Periodic review'),
  ('TH011',
   'kcsaThreats',
-  'Why should incident procedures capture suspect container state before routine replacement by the '
-  'orchestrator?',
-  ['Runtime changes may disappear on restart',
-   'Replacement preserves every process state',
-   'Pod names provide immutable disk snapshots',
-   'New replicas inherit complete local logs'],
-  'The CNCF whitepaper notes that runtime container changes are not persisted across restarts and that '
-  'orchestration can unintentionally mishandle evidence. Incident tooling must capture the state needed for '
-  'investigation before it is lost.',
+  'A suspect Kubernetes container will restart. Which evidence is most directly at risk without separate '
+  'collection?',
+  ['Edits in its writable container layer',
+   'Logs already exported to a collector',
+   'Data held on a persistent volume',
+   'Original image retained in a registry'],
+  'The CNCF incident-response guidance warns that runtime container changes are not persisted across '
+  'restarts. Changes in the writable container layer therefore need timely capture, unlike copies already '
+  'preserved in external storage.',
   'whitepaper',
   'Incident Response'),
  ('TH012',
@@ -466,30 +441,29 @@ ROWS = [('OV004',
   'Runtime'),
  ('TH018',
   'kcsaThreats',
-  'A workload contacts a newly identified malicious domain. Which control addresses this runtime network '
-  'signal?',
-  ['Egress detection and filtering',
-   'Image provenance verification',
-   'API request-body auditing',
-   'Ingress certificate renewal'],
-  'The CNCF whitepaper recommends detecting and denying container traffic to malicious domains. Image '
-  "provenance can establish artifact origin, but it does not directly restrict a running workload's outbound "
-  'destinations.',
+  'A workload uses encrypted outbound connections. Which additional control addresses traffic to malicious '
+  'remote endpoints?',
+  ['Destination-aware egress filtering',
+   'Mutual TLS between workloads',
+   'Ingress host-based routing',
+   'Overlay network encryption'],
+  'The CNCF whitepaper recommends detecting and denying container traffic to malicious domains. Encryption '
+  'and mutual authentication protect a connection but do not, by themselves, restrict outbound communication '
+  'to approved destinations.',
   'whitepaper',
   'Runtime'),
  ('TH019',
   'kcsaThreats',
-  'Which runtime control detects unauthorized changes to container binaries, certificates and remote-access '
-  'settings?',
-  ['File integrity monitoring',
-   'Image signature verification',
-   'TLS traffic inspection',
-   'Resource usage monitoring'],
-  'The CNCF whitepaper recommends monitoring critical files and preventing changes to binaries, certificates '
-  'and remote-access configuration. Verifying an image signature does not establish that these files remain '
-  'unchanged after the container starts.',
-  'whitepaper',
-  'Runtime'),
+  'For a Localhost seccomp profile, where does Kubernetes resolve the relative localhostProfile path?',
+  ["Node's kubelet seccomp directory",
+   "Application image's root directory",
+   'Directory containing the Pod manifest',
+   "Kubeconfig file's parent directory"],
+  "Kubernetes security-context guidance resolves localhostProfile relative to the node's kubelet seccomp "
+  "profile location. The profile is preconfigured on the node, not read from the submitted manifest's "
+  'directory or the application image.',
+  'context',
+  'Set the Seccomp Profile for a Container'),
  ('TH020',
   'kcsaThreats',
   'A service must reject projected credentials after their bound Pod is deleted. Which validation fits?',
@@ -525,26 +499,26 @@ ROWS = [('OV004',
   "What you can't do with network policies"),
  ('TH023',
   'kcsaThreats',
-  'A new policy denies a previously allowed connection. What determines whether the existing session closes?',
-  ['Network plugin implementation',
-   'ServiceAccount token expiration',
-   'Pod termination grace period',
-   'API-server authorization cache'],
-  'Kubernetes leaves the effect of NetworkPolicy changes on existing connections to the network '
-  'implementation. A policy update alone does not guarantee immediate termination of an established session.',
+  'How is an established session handled after a newly restrictive NetworkPolicy takes effect?',
+  ['According to network implementation',
+   'Closed at policy synchronization',
+   'Allowed until its normal closure',
+   'Reset after a standard grace period'],
+  'Kubernetes leaves the effect of NetworkPolicy changes on established connections to the network '
+  'implementation. Neither immediate closure nor preserving every existing session is a portable assumption.',
   'network',
   "NetworkPolicy's impact on existing connections"),
  ('TH024',
   'kcsaThreats',
-  'Why must segmentation testing include hostNetwork Pods separately from Pods using the ordinary cluster '
-  'network?',
-  ['Host traffic classification can differ',
-   'Selectors match Service objects instead',
-   'Policies start applying after Pod restart',
-   'Namespace names override Pod selectors'],
-  'Kubernetes documents implementation-dependent NetworkPolicy handling for hostNetwork Pods. Many plugins '
-  'cannot distinguish their traffic from other node traffic, so ordinary Pod-selector assumptions require '
-  'verification.',
+  'A CNI cannot distinguish hostNetwork Pod traffic. How does it classify that traffic for NetworkPolicy '
+  'matching?',
+  ['As traffic from the node IP',
+   'As ordinary Pod-selector matches',
+   'As matching every namespace selector',
+   'As blocked before policy evaluation'],
+  'Kubernetes documents that an implementation unable to distinguish hostNetwork Pod traffic ignores these '
+  'Pods when matching Pod or namespace selectors. It treats the traffic like other traffic to or from the '
+  'node IP.',
   'network',
   'NetworkPolicy and hostNetwork pods'),
  ('TH025',
@@ -562,26 +536,26 @@ ROWS = [('OV004',
   'Configure least-privilege access to Secrets'),
  ('TH026',
   'kcsaThreats',
-  'A new datastore encryption key becomes primary. What moves existing Secrets onto the new key?',
-  ['Rewriting the stored objects',
-   'Restarting the scheduler',
-   'Rotating the kubelet certificates',
-   'Renewing the API-server certificate'],
-  'Kubernetes encryption guidance requires existing Secrets to be rewritten after the new key is selected '
-  'for writes. Updating encryption configuration does not by itself re-encrypt previously stored objects.',
+  'During datastore key rotation, which step migrates Secrets already stored under the previous key?',
+  ['Rewriting existing Secret records',
+   'Reloading API-server configuration',
+   'Keeping old and new keys listed',
+   'Making the new key first in configuration'],
+  'Kubernetes encryption guidance requires rewriting existing Secrets to store them under the newly selected '
+  'key. Loading or reordering keys changes encryption and decryption configuration without rewriting '
+  'existing records.',
   'encryption',
   'Rotate a decryption key'),
  ('TH027',
   'kcsaThreats',
-  'Why does permission to edit admission-webhook configurations require review beyond ordinary application '
-  'configuration access?',
-  ['Visibility into admitted objects',
-   'Authority over stored etcd backups',
-   'Access to container process memory',
-   'Possession of node bootstrap keys'],
-  'Kubernetes RBAC guidance states that controlling webhook configurations allows control over webhooks that '
-  'read admitted objects; mutating webhooks can also change them. These configurations therefore govern '
-  'access to potentially sensitive API object contents.',
+  'What information can a matching admission webhook receive when reviewing a Kubernetes Secret creation?',
+  ['Content of the object being admitted',
+   'Metadata with Secret values redacted',
+   'Every Secret stored in the namespace',
+   'Only requester identity and resource name'],
+  'Kubernetes RBAC guidance warns that admission webhooks can read admitted objects, including their '
+  'contents. This is visibility into objects passing through admission, not an automatic listing of all '
+  'previously stored Secrets.',
   'rbacgood',
   'Control admission webhooks'),
  ('TH028',
@@ -609,14 +583,15 @@ ROWS = [('OV004',
   'Bind verb'),
  ('TH030',
   'kcsaThreats',
-  'A diagnostic account has impersonation permission. Which detail determines the authority available '
-  'through that grant?',
-  ['Permissions of allowed target identities',
-   'Expiration time of its local kubeconfig',
-   'Number of namespaces listed by kubectl',
-   'Image tags used by the diagnostic tools'],
-  'Kubernetes RBAC guidance explains that impersonation provides the rights of the identity being '
-  'impersonated. Reviewers should therefore assess the permitted target identities and their privileges.',
+  "Which rights authorize an API request after Kubernetes accepts the caller's permitted identity "
+  'impersonation?',
+  ['Rights of the impersonated identity',
+   'Intersection of caller and target rights',
+   'Union of caller and target rights',
+   'Original caller rights in target namespace'],
+  "Kubernetes impersonation lets an authorized caller act with the impersonated identity's rights. The "
+  "authorization decision is not restricted to the intersection of those rights with the original caller's "
+  'permissions.',
   'rbacgood',
   'Impersonate verb'),
  ('TH031',
@@ -632,16 +607,5 @@ ROWS = [('OV004',
   'TokenRequest creation.',
   'rbacgood',
   'Token request'),
- ('TH032',
-  'kcsaThreats',
-  'Which combined authority warrants separation when administering Kubernetes API client certificate '
-  'requests?',
-  ['CSR submission and approval',
-   'CSR listing and watching',
-   'CSR annotation editing',
-   'CSR reading and event retrieval'],
-  'Kubernetes RBAC guidance warns that creating CSRs and approving them for the kube-apiserver client signer '
-  'can produce additional authenticating identities. Submission and approval authority need separate review, '
-  'rather than being treated like read-only CSR administration.',
-  'rbacgood',
-  'CSRs and certificate issuing')]
+('TH032', 'kcsaThreats', 'Which built-in signer issues general Kubernetes API client identities rather than node-specific credentials?', ['kubernetes.io/kube-apiserver-client', 'kubernetes.io/kube-apiserver-client-kubelet', 'kubernetes.io/kubelet-serving', 'kubernetes.io/legacy-unknown'], 'The kube-apiserver-client signer is intended for general API client certificates, so approval authority over its requests needs careful review. The kubelet client signer restricts subjects to node identities, while legacy-unknown provides no standard trust guarantee.', 'certificate-requests', 'Kubernetes signers'),
+]

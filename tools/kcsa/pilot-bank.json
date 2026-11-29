@@ -4,14 +4,14 @@
     "state": "ALL",
     "questionId": "KCSA-OV-001",
     "category": "kcsaOverview",
-    "question": "Which check establishes whether an approved signer vouched for an image before deployment?",
-    "optionA": "Signature verification",
-    "optionB": "Vulnerability scanning",
-    "optionC": "Dependency enumeration",
-    "optionD": "Container benchmarking",
+    "question": "For container image signing, which artifact does the CNCF whitepaper identify as the signing target?",
+    "optionA": "Image manifest",
+    "optionB": "Image configuration file",
+    "optionC": "Unpacked filesystem tree",
+    "optionD": "Registry repository index",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Signature verification checks an artifact against a trusted signing identity. Vulnerability scanning instead looks for known weaknesses and does not establish who approved the artifact."
+    "explanation": "The CNCF whitepaper describes container image signing as signing the container image manifest. It separately describes configuration-file and package signing; those are not the stated target of its container-image signing process."
   },
   {
     "type": "Universal",

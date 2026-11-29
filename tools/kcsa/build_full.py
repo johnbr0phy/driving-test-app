@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the original KCSA bank while preserving reviewed pilot item content."""
+"""Build the original KCSA bank while preserving current pilot-source item content."""
 import hashlib
 import json
 import runpy
@@ -39,4 +39,4 @@ facts.sort(key=lambda f: (order[by_id[f['questionId']]['category']], f['question
 (ROOT / 'data').mkdir(exist_ok=True)
 (ROOT / 'data/kcsa-questions.json').write_text(json.dumps(bank, indent=2) + '\n')
 (HERE / 'question-sources.json').write_text(json.dumps(facts, indent=2) + '\n')
-print('Built 200 original KCSA items; preserved all 20 pilot objects exactly.')
+print('Built 200 original KCSA items; preserved all 20 current pilot-source objects exactly.')

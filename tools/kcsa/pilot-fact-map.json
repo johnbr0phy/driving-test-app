@@ -3,8 +3,8 @@
     "questionId": "KCSA-OV-001",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Signing, Trust, and Integrity",
-    "proposition": "Signature verification checks an artifact against a trusted signing identity. Vulnerability scanning instead looks for known weaknesses and does not establish who approved the artifact.",
-    "sha256": "c53aeb593cbfc3e853ac3ae79bb2837869999712982090aed7875750d0cee04b"
+    "proposition": "The CNCF whitepaper describes container image signing as signing the container image manifest. It separately describes configuration-file and package signing; those are not the stated target of its container-image signing process.",
+    "sha256": "4396fecadefe23e293a41c889304bc56a67cdec620c3bf07a50076ee00bca658"
   },
   {
     "questionId": "KCSA-OV-002",

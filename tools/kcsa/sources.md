@@ -91,3 +91,5 @@ These upstream references support original defensive study items in the six owne
 - oscal-assessment: https://pages.nist.gov/OSCAL/learn/concepts/layer/assessment/ (fetched 2026-11-29).
 - openscap: https://www.open-scap.org/features/standards/ (fetched 2026-11-29).
 - dynamic-admission: https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/ (fetched 2026-11-29).
+
+Supplemental item sources, fetched 2026-11-29: Kubernetes ephemeral containers, https://kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/ (diagnostic containers in existing Pods); Kubernetes certificate requests, https://kubernetes.io/docs/reference/access-authn-authz/certificate-signing-requests/ (built-in signer scopes); persistent volumes, https://kubernetes.io/docs/concepts/storage/persistent-volumes/ (access modes do not enforce write protection).

@@ -3,8 +3,8 @@
     "questionId": "KCSA-OV-001",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Signing, Trust, and Integrity",
-    "proposition": "Signature verification checks an artifact against a trusted signing identity. Vulnerability scanning instead looks for known weaknesses and does not establish who approved the artifact.",
-    "sha256": "c53aeb593cbfc3e853ac3ae79bb2837869999712982090aed7875750d0cee04b"
+    "proposition": "The CNCF whitepaper describes container image signing as signing the container image manifest. It separately describes configuration-file and package signing; those are not the stated target of its container-image signing process.",
+    "sha256": "4396fecadefe23e293a41c889304bc56a67cdec620c3bf07a50076ee00bca658"
   },
   {
     "questionId": "KCSA-OV-002",
@@ -24,22 +24,22 @@
     "questionId": "KCSA-OV-004",
     "source": "https://kubernetes.io/ko/docs/concepts/security/overview/",
     "section": "The 4Cs of Cloud Native security",
-    "proposition": "The Kubernetes 4Cs model treats outer layers as foundations for inner layers. Code-level protection cannot compensate for an insecure cloud or hosting foundation.",
-    "sha256": "63b461e0d9b536f16f74fbd6697e63bad3406729ea5e5d6460ee88afdc29292c"
+    "proposition": "The Kubernetes 4Cs overview identifies the cloud, colocated servers or enterprise data center as the trusted computing base. The cluster, containers and application code depend on this hosting foundation.",
+    "sha256": "3dc0bffcc4e0edbe858065ca2edeae8042a18e432bbe15b1a933fb95db08c031"
   },
   {
     "questionId": "KCSA-OV-005",
-    "source": "https://kubernetes.io/docs/concepts/security/overview/",
-    "section": "Cloud provider security",
-    "proposition": "The Kubernetes security overview directs operators to security documentation for the infrastructure they actually use, including their own hardware. Guidance for application or image tooling does not establish the hosting platform controls.",
-    "sha256": "5fa90f0c200cb424bae795fa9e14ad93954aadda971ad9349f5f9cf28feddcbf"
+    "source": "https://kubernetes.io/ko/docs/concepts/security/overview/",
+    "section": "Infrastructure security; Kubernetes access to cloud provider API",
+    "proposition": "Kubernetes infrastructure guidance calls for distinct cloud-provider permissions for the control plane and nodes, limited to resources each must manage. Kubernetes RBAC bindings do not themselves define the hosting provider's permission assignments.",
+    "sha256": "d05bd7076ac6badd625546381a35719cca23f5286549e7ad8922a9f5f640803f"
   },
   {
     "questionId": "KCSA-OV-006",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Roles and Responsibilities",
-    "proposition": "The CNCF whitepaper calls for reevaluating asset risks and responsibilities when technology ownership and management change. Kubernetes object ownership does not define the security duties shared between providers and customer teams.",
-    "sha256": "6cc88569a14c06e8edf14e4085621bd518bbaa4a87813933af9bf61a8cb7b0b3"
+    "proposition": "The CNCF whitepaper distinguishes implementing and executing security measures from setting organizational policy. Developer involvement in security does not eliminate separation of duties between those responsibilities.",
+    "sha256": "9dfa35ca0a2654a555dd02362a30440dfeab0836c8e0cf487a983d2b3040ace2"
   },
   {
     "questionId": "KCSA-OV-007",
@@ -79,9 +79,9 @@
   {
     "questionId": "KCSA-OV-012",
     "source": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
-    "section": "Isolation",
-    "proposition": "The Kubernetes multi-tenancy guidance makes tenant trust and isolation requirements central to sharing decisions. Tenants that do not trust each other may require stronger isolation than cooperating teams.",
-    "sha256": "dac19fa86ee66b94f2ca97d65346ec5e294abea12819c5a41d6fda6f3419c6bb"
+    "section": "Node Isolation",
+    "proposition": "Kubernetes multi-tenancy guidance warns that dedicated nodes do not remove the shared API service unless separate control planes are also used. Tenant isolation therefore still requires control-plane access controls after worker placement is separated.",
+    "sha256": "859e8802e40c91ebc05e2249094b61c819d9d3a937c9152ef4356e79f8ea71e3"
   },
   {
     "questionId": "KCSA-OV-013",
@@ -93,16 +93,16 @@
   {
     "questionId": "KCSA-OV-014",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
-    "section": "Security Checks in Development",
-    "proposition": "The CNCF whitepaper says security requirements should enter early and be treated like other design requirements. Deferring them until distribution or production can force architectural rework.",
-    "sha256": "7fb7832fc26f6ef1d9c6a3387557393b5a7edffdfcff797680b0840cb518f9fd"
+    "section": "Testing",
+    "proposition": "The CNCF whitepaper classifies unit tests of IaC entities and inputs as preventive controls. It distinguishes them from security testing of built infrastructure, which it classifies as detective.",
+    "sha256": "888584309f0aaf214920fda70cee02afba0f3413447731756c087f9895cffd95"
   },
   {
     "questionId": "KCSA-OV-015",
-    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
-    "section": "Security Checks in Development",
-    "proposition": "The CNCF whitepaper recommends dedicated development, testing and production environments. Naming conventions or source branches alone do not give developers isolated runtime environments for testing.",
-    "sha256": "8d2b7624b0d8ad8ed421d5653800c7e492eb6ec7bfe127c4d321495a8fb9e79f"
+    "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
+    "section": "Least privilege",
+    "proposition": "Kubernetes RBAC guidance recommends RoleBindings rather than ClusterRoleBindings to grant rights within a particular namespace. The grant belongs in the namespace where the developer needs access; merely defining a ClusterRole does not bind it to the developer.",
+    "sha256": "a68631626abdfc116cf66c3a829d8bf8fa509c709f803116a057460681ddabd1"
   },
   {
     "questionId": "KCSA-OV-016",
@@ -115,8 +115,8 @@
     "questionId": "KCSA-OV-017",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Development of Tests",
-    "proposition": "The CNCF whitepaper prioritizes tests for business-critical, high-threat, frequently changed or historically defective infrastructure. Repeated revisions to role templates make regression coverage particularly valuable even when the other components also need testing.",
-    "sha256": "9cd9e2539a245e6046a2520787f0ca9e118c85bb42320f46bc91438a19cc2be8"
+    "proposition": "The CNCF whitepaper identifies threat modeling as a way to find high-risk, high-impact hotspots for security tests. Code coverage measures what existing tests execute, but does not itself establish the security impact of an untested path.",
+    "sha256": "3be81b98474ba2f23b44e78e525aafb242588b3828a700f603045b20b8058981"
   },
   {
     "questionId": "KCSA-OV-018",
@@ -136,29 +136,29 @@
     "questionId": "KCSA-OV-020",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Dynamic Analysis",
-    "proposition": "The CNCF whitepaper describes dynamic analysis in dedicated test environments as a way to ensure the SOC detects unusual behavior and to configure production alerting. Schema validation and signing do not test that detection path.",
-    "sha256": "8ed6f7268bebf308379008ada2eb9664145664a683ab6978841f169e524244ef"
+    "proposition": "The CNCF whitepaper includes testing SOC detection of unusual behavior in dynamic analysis of deployed infrastructure. It places that testing in a non-production runtime environment, where actual behavior can exercise detection.",
+    "sha256": "41769f5560835ffc32a2deb49d07f738eb01b82fe96103573afec3ceba54fec9"
   },
   {
     "questionId": "KCSA-OV-021",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Security Checks in Development",
-    "proposition": "The CNCF whitepaper recommends integrating security findings into familiar tools, including the IDE or pull-request workflow. Contextual feedback there lets the code owner correct the issue early.",
-    "sha256": "0446f03cd2fe667d8c309246d3da1bcf4b9210b26d59ae7bed2eb341a57838eb"
+    "proposition": "The CNCF whitepaper calls for actionable findings in familiar development tools so the owner of the affected code or application component can correct them. Operating the scanner does not make its operator the owner of every template it scans.",
+    "sha256": "6c080439dab3a4920e777878e16f48f5bcb1645c84e69aea5a02f419153bd4f0"
   },
   {
     "questionId": "KCSA-OV-022",
     "source": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/",
     "section": "Protect Secret data after reading",
-    "proposition": "Kubernetes Secret guidance requires applications to protect confidential values after reading them, including avoiding cleartext logging. A read-only mount prevents file writes but does not stop the application from logging what it reads.",
-    "sha256": "7ba0c410ba45e5baf7a3e12609f0af8a867f04ef8f190ab42109266a1afcef89"
+    "proposition": "Kubernetes Secret guidance requires applications to avoid writing confidential values into cleartext logs after reading them. Hiding a value in the viewer leaves the underlying log record exposed, while a read-only mount only prevents writes to the mounted file.",
+    "sha256": "6a447d8b5ac57de0107d7cad1dde3b625a5c78a54a8cd7937560d01f163d3c2b"
   },
   {
     "questionId": "KCSA-OV-023",
-    "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
-    "section": "Images",
-    "proposition": "The Kubernetes security checklist recommends production images with only the program and required dependencies, excluding shells and debugging utilities. Moving unnecessary tools between layers leaves them present in the final image.",
-    "sha256": "825d2dd274a4c91ea5505a6dc61d02e0dddd1dec5c2b30f91d92a4c4fbfa6a13"
+    "source": "https://kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/",
+    "section": "Understanding ephemeral containers; Uses for ephemeral containers",
+    "proposition": "The Kubernetes checklist recommends ephemeral debugging to support minimal production images. An ephemeral container can be added to an existing Pod; adding an ordinary container requires replacement, and exec alone does not supply missing binaries.",
+    "sha256": "8a4ae535577136e6eca1271fa57b5c3923254a2f650eab4d39b36648fbdcb980"
   },
   {
     "questionId": "KCSA-OV-024",
@@ -171,8 +171,8 @@
     "questionId": "KCSA-OV-025",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Image Scanning",
-    "proposition": "The CNCF whitepaper calls for continuous scanning of images used by running containers to identify newly found vulnerabilities. New vulnerability information can change an assessment even when the image contents have not changed.",
-    "sha256": "eb231ebfe85c1825469eba8da5a2dc13ad4e7f026e07b527e464f4aa056e9e68"
+    "proposition": "The CNCF whitepaper recommends scanning images of running containers for newly found vulnerabilities. An advisory can reveal a flaw in unchanged packaged software; changing a host patch, registry certificate or signing key does not change that image's component vulnerabilities.",
+    "sha256": "50e2a846ff06ff4aabf8f9be9bf0d3fa60cbf28abc5709809eeb445e8ea5a6a6"
   },
   {
     "questionId": "KCSA-OV-026",
@@ -184,9 +184,9 @@
   {
     "questionId": "KCSA-OV-027",
     "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
-    "section": "Introduction",
-    "proposition": "The Kubernetes checklist describes itself as a non-exhaustive starting point. Its recommendations can be too strict or too lax for particular environments, so specialized requirements still need their own risk analysis.",
-    "sha256": "11ab480589f14383744c67ca09cb124012efd0826be8819203ba55c57d069198"
+    "section": "Pod placement; Node Selectors",
+    "proposition": "The Kubernetes security checklist describes node selectors as key-value requirements in the Pod specification for choosing deployment nodes. This mechanism can help enforce placement according to workload sensitivity.",
+    "sha256": "ab2ceb012eb584f6c7e9ce7f413160b24c581637397bcbe29b434cdfecd8ecb6"
   },
   {
     "questionId": "KCSA-OV-028",
@@ -225,10 +225,10 @@
   },
   {
     "questionId": "KCSA-CO-005",
-    "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
-    "section": "Network security",
-    "proposition": "The Kubernetes security checklist recommends restricting external API-server access even for managed distributions. Provider operation of the control plane does not make public API exposure a required configuration.",
-    "sha256": "95999b627645bd2b65f22ee9617b755a6b47710fd5f2677f13aa8a4ba8cd2798"
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/authentication/",
+    "section": "Anonymous requests",
+    "proposition": "When API-server token authentication rejects an invalid token, Kubernetes returns 401 Unauthorized even if anonymous access is enabled. A request without a bearer token can instead be treated as anonymous; rejected credentials do not receive that fallback.",
+    "sha256": "7945e0bd25d0b62c8b0c75e35e91942af8bdd4a37d29b3583c4a8ecc82211d81"
   },
   {
     "questionId": "KCSA-CO-006",
@@ -284,7 +284,7 @@
     "source": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager/",
     "section": "profiling",
     "proposition": "The controller-manager profiling flag enables the profiling web interface. Disabling the secure port has a broader effect than removing profiling, while lowering log verbosity does not disable that interface.",
-    "sha256": "7c0264a6223d2e1c0cfd4a8a0fc19ba9c36bf3c1d99ce5c0dfda8f643cc486cc"
+    "sha256": "3ebc9de3af21f263794595c7a2fce3cb1b1ed309126de5fb474fe4a6071d33f7"
   },
   {
     "questionId": "KCSA-CO-014",
@@ -340,7 +340,7 @@
     "source": "https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/",
     "section": "Kubelet authorization",
     "proposition": "The kubelet maps /metrics requests to the nodes/metrics subresource. The Kubernetes guide warns that nodes/proxy access is broader and that even its get permission can authorize powerful container operations.",
-    "sha256": "ac311a26946a0be4bb8f53ce1d01b2b311762afe395449dd0182a23dd9bb62e9"
+    "sha256": "0ff016740c2b5edc333ecbffbe0d55dd613a49daf969228fd3355d5829125331"
   },
   {
     "questionId": "KCSA-CO-022",
@@ -436,9 +436,9 @@
   {
     "questionId": "KCSA-CO-035",
     "source": "https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/",
-    "section": "Resource requirements for etcd",
-    "proposition": "The etcd operating guide links resource starvation and delayed heartbeats to leadership instability. Isolating or guaranteeing its resources addresses this risk; adding application replicas can increase contention.",
-    "sha256": "1821661e023a02f373c49d70f2bb4a52ed0c51fab46b684228ec24cd15273698"
+    "section": "Understanding etcdctl and etcdutl",
+    "proposition": "The Kubernetes etcd guide distinguishes etcdutl, which performs administration directly on data files including snapshot restoration, from etcdctl, the network client. Kubernetes API clients and cluster bootstrap tools do not replace that documented data-file utility.",
+    "sha256": "2b51bc075721f03cb7714aec68dd91a95ef4523e42b23c5e60d7dd5ab33fb6f2"
   },
   {
     "questionId": "KCSA-CO-036",
@@ -484,10 +484,10 @@
   },
   {
     "questionId": "KCSA-CO-042",
-    "source": "https://kubernetes.io/docs/concepts/security/cloud-native-security/",
-    "section": "Runtime protection: storage",
-    "proposition": "Kubernetes runtime storage guidance calls for authenticating connections between nodes and network storage. Backups, local ownership and capacity limits address different properties and do not establish the remote endpoint identity.",
-    "sha256": "1e1737997c8fdcba0edae80c178a0276ae7db0a0b98cfe4ab4844bc7fc95aecb"
+    "source": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+    "section": "Access Modes",
+    "proposition": "Kubernetes uses volume access modes for matching and some mounting constraints. ReadOnlyMany alone does not enforce write protection once storage is mounted, so it must not be treated as a filesystem write-control guarantee.",
+    "sha256": "692f2e7032d23808e35b75d775b55e38ac3fbee96109ff2f2877d10b94bd0b96"
   },
   {
     "questionId": "KCSA-CO-043",
@@ -498,10 +498,10 @@
   },
   {
     "questionId": "KCSA-CO-044",
-    "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
-    "section": "Network security",
-    "proposition": "The security checklist notes that not every CNI encrypts traffic and suggests a service mesh when that capability is absent. NetworkPolicy filters communication but its presence does not itself establish encryption.",
-    "sha256": "f9b3e5984069432f37f8528b17b5fd04dfc78f02d130d89523b071fb40dbf23f"
+    "source": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/",
+    "section": "iptables-localhost-nodeports",
+    "proposition": "The kube-proxy reference limits the iptables-localhost-nodeports flag to iptables mode with IPv4. This flag does not control IPv6 or nftables behavior; other proxy-mode features and settings have their own applicability.",
+    "sha256": "6bbfd19734e5f67809f6251892999353d54e2824b4baacd805f2700f113b8d50"
   },
   {
     "questionId": "KCSA-FU-001",
@@ -571,7 +571,7 @@
     "source": "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
     "section": "Baseline: Host Namespaces",
     "proposition": "Baseline disallows sharing the host PID, IPC, or network namespace. Setting hostPID to true violates this rule even when the containers are not privileged.",
-    "sha256": "26d739971655f440d409e4161e2ba70521120d522410a59031030857cd4ade35"
+    "sha256": "cdf3130d9efeace9047a71a84e0565dafc29465ace013a792950d61bffa50863"
   },
   {
     "questionId": "KCSA-FU-011",
@@ -612,8 +612,8 @@
     "questionId": "KCSA-FU-016",
     "source": "https://kubernetes.io/docs/reference/access-authn-authz/authentication/",
     "section": "X.509 client certificates",
-    "proposition": "Kubernetes does not provide individual client-certificate revocation, so an issued certificate remains valid until expiry while its issuer remains trusted. Removing authorization grants is a separate control.",
-    "sha256": "80f07e25d94511717870218422addd63b3fbcee07e377097b03246643437b5af"
+    "proposition": "Kubernetes does not support individual client-certificate revocation. The old certificate remains valid until expiry while its issuer remains trusted; replacing it or deleting its signing request does not revoke it, and RoleBindings control authorization.",
+    "sha256": "aaf298b0fd2a6f50f6de8b6984b013f2ad70abbeb48bb9f34f5db0b3b3cf366d"
   },
   {
     "questionId": "KCSA-FU-017",
@@ -682,8 +682,8 @@
     "questionId": "KCSA-FU-026",
     "source": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/",
     "section": "Restrict Secret access to specific containers",
-    "proposition": "Secret access can be limited to the container that needs it through its volume mount or environment configuration. Sharing a Pod does not require mounting every Secret into every container.",
-    "sha256": "7988e273119e00eed9e528dd5f234e9ae22450aa4988e7cfc5da3cadd54a8158"
+    "proposition": "A container needs a volumeMount referencing the Secret volume to receive its files through that mount. Defining the volume at Pod level does not mount it into every container; container security and scheduling settings do not select its volumes.",
+    "sha256": "21bd5e6ee472b784d073729cf3ed3d3502483648583cb86e00ed697d0656871a"
   },
   {
     "questionId": "KCSA-FU-027",
@@ -717,8 +717,8 @@
     "questionId": "KCSA-FU-031",
     "source": "https://kubernetes.io/docs/concepts/security/secrets-good-practices/",
     "section": "Configure least-privilege access to Secrets",
-    "proposition": "Secret guidance recommends audit alerts for events such as one user concurrently reading multiple Secrets. Those requests directly expose confidential values, unlike the listed operational resources.",
-    "sha256": "1f2e7fb874fe729b81c71c688f4c0b658e87de17b047be75ab3215519c8068d6"
+    "proposition": "Kubernetes Secret guidance specifically recommends alerts for concurrent reading of multiple Secrets by a single user. Watching, rotating or rereading a credential can be ordinary operation; the documented alert concerns concurrent access across several Secrets.",
+    "sha256": "a4f609cb79849c3747932ac53232c5ca2b1a11147ac6835654cd06c1d632450e"
   },
   {
     "questionId": "KCSA-FU-032",
@@ -753,7 +753,7 @@
     "source": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
     "section": "Behavior of to and from selectors",
     "proposition": "Kubernetes does not define whether address translation happens before or after NetworkPolicy processing. The policy may therefore see an original address or a rewritten address depending on the implementation.",
-    "sha256": "4e824159a7b291baabb2bd86fe0820bd17cabac13fdda792cbb506aedaaddd11"
+    "sha256": "bfc52951df096307ce4c18dd6b32c7a0b802aa3bf9b5aaa43b507c57db0097be"
   },
   {
     "questionId": "KCSA-FU-037",
@@ -807,9 +807,9 @@
   {
     "questionId": "KCSA-FU-044",
     "source": "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/",
-    "section": "Audit stages",
-    "proposition": "API auditing records request activity, including the identity and operation. Ordinary Kubernetes Event objects describe operational events and are distinct from audit events.",
-    "sha256": "4145c7fe712dc9f247be2140a460c93a8908ef7eb8b60961644a8578aa4caf3d"
+    "section": "Log entry truncation",
+    "proposition": "Audit event and batch truncation is disabled by default. Configuring a maximum event size does not activate it; the corresponding audit-log-truncate-enabled or audit-webhook-truncate-enabled flag must also enable the feature.",
+    "sha256": "93699ceb89815301408ac01a7f17c656543c488ba93cf254dee3053c0b7dbda9"
   },
   {
     "questionId": "KCSA-TH-001",
@@ -836,8 +836,8 @@
     "questionId": "KCSA-TH-004",
     "source": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
     "section": "Quotas",
-    "proposition": "The Kubernetes multi-tenancy guidance states that quotas cannot protect every kind of shared resource, including network traffic. CPU, memory and API object-count quotas do not establish bandwidth isolation.",
-    "sha256": "ae3edd718b536f3c97d085410e71c86dee7338c362c01f46a85650f18bc2f63e"
+    "proposition": "Kubernetes multi-tenancy guidance identifies network traffic as a shared resource that quotas cannot protect. ResourceQuota can instead account for resources such as requested memory, persistent storage and counts of supported API objects.",
+    "sha256": "baae903f7cfc055ff3dfe386bf3647977ef42845bdc8fc3acea5e37d22423a27"
   },
   {
     "questionId": "KCSA-TH-005",
@@ -850,8 +850,8 @@
     "questionId": "KCSA-TH-006",
     "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
     "section": "Persistent volume creation",
-    "proposition": "Kubernetes RBAC guidance identifies arbitrary PersistentVolume creation as sensitive because it includes hostPath volumes. Constrained tenants should use PersistentVolumeClaims backed by storage created or provisioned under trusted administration.",
-    "sha256": "7cb65cd50ab746f4cb070ecf6dd568cf3dda70cf60450825997fa0686ccea47e"
+    "proposition": "Kubernetes RBAC guidance restricts PersistentVolume creation to trusted operators because that authority includes hostPath-backed volumes. Constrained tenants should request approved storage through PersistentVolumeClaims instead of defining the underlying volumes.",
+    "sha256": "f5ce90e60d4bfe7a53a58bcdeb30b708193b1b5f28bb2dc5903810471f7ce009"
   },
   {
     "questionId": "KCSA-TH-007",
@@ -864,8 +864,8 @@
     "questionId": "KCSA-TH-008",
     "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
     "section": "Namespace modification",
-    "proposition": "Pod Security Admission uses namespace labels to select policy. The RBAC good-practices guidance warns that namespace-label modification can weaken administrator-intended policy, unlike an unrelated descriptive annotation.",
-    "sha256": "cac11aee38fb14efa5e7749601f671e0e2e845ff4b279d7c019564a04956f1eb"
+    "proposition": "Pod Security Admission selects policy through namespace labels. Kubernetes RBAC guidance therefore warns that permission to modify these labels can allow a more permissive policy than administrators intended.",
+    "sha256": "d1555091b49d8aa114927ea84f56ab384f26dcf84eb74e2bc1cd584609d3648d"
   },
   {
     "questionId": "KCSA-TH-009",
@@ -878,15 +878,15 @@
     "questionId": "KCSA-TH-010",
     "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
     "section": "Periodic review",
-    "proposition": "Kubernetes RBAC guidance warns that a new account with the same name as a deleted user can inherit rights assigned to that name. Stale RoleBinding and ClusterRoleBinding subjects therefore require review.",
-    "sha256": "bc1e6d36204c05050ebb03184f4c891e07d291fb66ca94d34611cf7bb7c65253"
+    "proposition": "Kubernetes RBAC guidance warns that a new account with the same username can inherit existing grants to that name. Deleting the identity in an external provider does not itself remove those user subjects from Kubernetes bindings.",
+    "sha256": "90b4f8f4fe6c3b33d1129c8904dcdf32254926913b3a464976b7054605668e4d"
   },
   {
     "questionId": "KCSA-TH-011",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Incident Response",
-    "proposition": "The CNCF whitepaper notes that runtime container changes are not persisted across restarts and that orchestration can unintentionally mishandle evidence. Incident tooling must capture the state needed for investigation before it is lost.",
-    "sha256": "0063892e1fa957af35a855f18bd8124bdba2149f9b4bc780bac90e4af7987698"
+    "proposition": "The CNCF incident-response guidance warns that runtime container changes are not persisted across restarts. Changes in the writable container layer therefore need timely capture, unlike copies already preserved in external storage.",
+    "sha256": "c4a74fe806c3f8eaf3513b14bc667db76860f1cfb9f483fa9aa0fe9763b41266"
   },
   {
     "questionId": "KCSA-TH-012",
@@ -934,15 +934,15 @@
     "questionId": "KCSA-TH-018",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Runtime",
-    "proposition": "The CNCF whitepaper recommends detecting and denying container traffic to malicious domains. Image provenance can establish artifact origin, but it does not directly restrict a running workload's outbound destinations.",
-    "sha256": "0c032fb5ab0bd078cdeed84d7cf814315cc73db7cac5e541bc6de96ab2a0432e"
+    "proposition": "The CNCF whitepaper recommends detecting and denying container traffic to malicious domains. Encryption and mutual authentication protect a connection but do not, by themselves, restrict outbound communication to approved destinations.",
+    "sha256": "8271343eed30fe82aca83746ce67b547c71106584285c65b763bcb50856b7c40"
   },
   {
     "questionId": "KCSA-TH-019",
-    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
-    "section": "Runtime",
-    "proposition": "The CNCF whitepaper recommends monitoring critical files and preventing changes to binaries, certificates and remote-access configuration. Verifying an image signature does not establish that these files remain unchanged after the container starts.",
-    "sha256": "dc3e59ee3fc91ab29b3ce243cb38d919637c1551947d25ce711f0455bdb68a38"
+    "source": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "section": "Set the Seccomp Profile for a Container",
+    "proposition": "Kubernetes security-context guidance resolves localhostProfile relative to the node's kubelet seccomp profile location. The profile is preconfigured on the node, not read from the submitted manifest's directory or the application image.",
+    "sha256": "4d59200838db5cfbef7d40b6a4fcb81782f2ed1f44945835b0d7c1f905de71cc"
   },
   {
     "questionId": "KCSA-TH-020",
@@ -969,15 +969,15 @@
     "questionId": "KCSA-TH-023",
     "source": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
     "section": "NetworkPolicy's impact on existing connections",
-    "proposition": "Kubernetes leaves the effect of NetworkPolicy changes on existing connections to the network implementation. A policy update alone does not guarantee immediate termination of an established session.",
-    "sha256": "d4aed73e768d748aaa5422b5d755d4be5d46815e568f1c6fcdb0d3d4cb2c8652"
+    "proposition": "Kubernetes leaves the effect of NetworkPolicy changes on established connections to the network implementation. Neither immediate closure nor preserving every existing session is a portable assumption.",
+    "sha256": "534c7b7004bfecad3df4038be5cf5a61ddb96942e749e76a1af2eb67b5853d9e"
   },
   {
     "questionId": "KCSA-TH-024",
     "source": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
     "section": "NetworkPolicy and hostNetwork pods",
-    "proposition": "Kubernetes documents implementation-dependent NetworkPolicy handling for hostNetwork Pods. Many plugins cannot distinguish their traffic from other node traffic, so ordinary Pod-selector assumptions require verification.",
-    "sha256": "6f3861c73dcbfb26b47ca2ee02927b662db7841d3a4bc5dc8f0614b32362a41b"
+    "proposition": "Kubernetes documents that an implementation unable to distinguish hostNetwork Pod traffic ignores these Pods when matching Pod or namespace selectors. It treats the traffic like other traffic to or from the node IP.",
+    "sha256": "8b6a0670ea88677a740f2f09ceb6ea49e48a949ff99c7a23e3bfefeb675e918c"
   },
   {
     "questionId": "KCSA-TH-025",
@@ -990,15 +990,15 @@
     "questionId": "KCSA-TH-026",
     "source": "https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/",
     "section": "Rotate a decryption key",
-    "proposition": "Kubernetes encryption guidance requires existing Secrets to be rewritten after the new key is selected for writes. Updating encryption configuration does not by itself re-encrypt previously stored objects.",
-    "sha256": "94cc7a0d54b2feec4aaa7f2f7aefb12d33ec25235ff33f367c6e379d593b2fb3"
+    "proposition": "Kubernetes encryption guidance requires rewriting existing Secrets to store them under the newly selected key. Loading or reordering keys changes encryption and decryption configuration without rewriting existing records.",
+    "sha256": "b0ef7307b98101d13e4122470f3415ea653707ae2f34e4798cfaeca112f07824"
   },
   {
     "questionId": "KCSA-TH-027",
     "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
     "section": "Control admission webhooks",
-    "proposition": "Kubernetes RBAC guidance states that controlling webhook configurations allows control over webhooks that read admitted objects; mutating webhooks can also change them. These configurations therefore govern access to potentially sensitive API object contents.",
-    "sha256": "19c60444c4a2ca63ed25905a52cf122f2fd62dd0b6db9b7bb22bea831c8e5547"
+    "proposition": "Kubernetes RBAC guidance warns that admission webhooks can read admitted objects, including their contents. This is visibility into objects passing through admission, not an automatic listing of all previously stored Secrets.",
+    "sha256": "8358a717ae0320a30e25030ae587ad8a106039b6ee11005d29ce8d17414a8033"
   },
   {
     "questionId": "KCSA-TH-028",
@@ -1018,8 +1018,8 @@
     "questionId": "KCSA-TH-030",
     "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
     "section": "Impersonate verb",
-    "proposition": "Kubernetes RBAC guidance explains that impersonation provides the rights of the identity being impersonated. Reviewers should therefore assess the permitted target identities and their privileges.",
-    "sha256": "33259ff92ab7453c71736d97d5c32b6be25cd57ad3863792af321b1b948b45e8"
+    "proposition": "Kubernetes impersonation lets an authorized caller act with the impersonated identity's rights. The authorization decision is not restricted to the intersection of those rights with the original caller's permissions.",
+    "sha256": "5276a8274d1eb85bb661efa8ccd6a39fb123cf8ceaf4b802c6a4b754485d41a9"
   },
   {
     "questionId": "KCSA-TH-031",
@@ -1030,10 +1030,10 @@
   },
   {
     "questionId": "KCSA-TH-032",
-    "source": "https://kubernetes.io/docs/concepts/security/rbac-good-practices/",
-    "section": "CSRs and certificate issuing",
-    "proposition": "Kubernetes RBAC guidance warns that creating CSRs and approving them for the kube-apiserver client signer can produce additional authenticating identities. Submission and approval authority need separate review, rather than being treated like read-only CSR administration.",
-    "sha256": "7274c3bbc797e27703828d2ce0f57295fc7a5354b60b713927b32a8c8502996e"
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/certificate-signing-requests/",
+    "section": "Kubernetes signers",
+    "proposition": "The kube-apiserver-client signer is intended for general API client certificates, so approval authority over its requests needs careful review. The kubelet client signer restricts subjects to node identities, while legacy-unknown provides no standard trust guarantee.",
+    "sha256": "79825e186cb9797c92faae331abbc9630ba45da0d723ff8a5707576791431017"
   },
   {
     "questionId": "KCSA-PL-001",
@@ -1061,7 +1061,7 @@
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Build Pipeline",
     "proposition": "CNCF guidance recommends gathering and signing pipeline metadata so later stages can verify prerequisite stages. A final artifact alone does not establish which checks preceded it.",
-    "sha256": "18b4c15704babb3b1795ad14e6aabd5f4eb31654610a7fdf893e90c5e75cd354"
+    "sha256": "8eee7987ae1a0bb869789ed1df2302380723d822f52fa60470d17f9d9f2ae147"
   },
   {
     "questionId": "KCSA-PL-005",
@@ -1074,15 +1074,15 @@
     "questionId": "KCSA-PL-006",
     "source": "https://tag-security.cncf.io/community/working-groups/supply-chain-security/supply-chain-security-paper/sscsp/",
     "section": "Build Workers",
-    "proposition": "The build environment should contain the supplied sources and dependencies, with tooling provided by the worker image. Fetching undeclared source material during execution breaks that boundary.",
-    "sha256": "db2caa7dc8decb77e5c2989c612d04df9c40234e1d26ea91e867c3dc1b10acce"
+    "proposition": "CNCF requires sources and dependencies to be supplied as build inputs, rather than fetching source material outside the provided parameters during execution. Declaring the missing dependency for a new build preserves that boundary; a signature alone does not make an undeclared input part of it.",
+    "sha256": "3691c2a14038b2850ba6ab0342253a6de055cac9d1203a8d578c450e11f4fcba"
   },
   {
     "questionId": "KCSA-PL-007",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Build Pipeline",
     "proposition": "CNCF recommends dedicated, separate CI servers for infrastructure builds requiring elevated privileges. Job labels or timing do not provide the specified separation.",
-    "sha256": "b4b020c4a4fd2be353489b5838294968a3fe2d48a511546d51d2c104612764b3"
+    "sha256": "f5df3fbc00a6fd21fc9ad353549f70ece1fffbdd38d8910724e896f6db55ff3f"
   },
   {
     "questionId": "KCSA-PL-008",
@@ -1095,29 +1095,29 @@
     "questionId": "KCSA-PL-009",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Distribute",
-    "proposition": "CNCF guidance calls for revoking signing keys when compromise makes artifacts untrusted. Rebuilding with the compromised identity does not restore trust in that identity.",
-    "sha256": "748fea83672ae97efc0a462ae49834d02fed5a0fc425789fe712c40b52b42531"
+    "proposition": "CNCF guidance calls for revoking signing keys when compromise makes artifacts untrusted. Issuing a new key or signing new artifacts does not itself withdraw trust from the compromised identity.",
+    "sha256": "7d837879ab66d512fd0f461244a6659dddeba2e3674ca7953809cd95e419271b"
   },
   {
     "questionId": "KCSA-PL-010",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Artifacts & Images Registry Staging",
     "proposition": "CNCF recommends separate private registries for development artifacts and a staging or pre-production registry for production-ready images. That separation supports controls at different pipeline stages.",
-    "sha256": "8f143ca9aa3f941c0d806d5361a3555c3ccfbd97ea8332af7bc707bcb471be2e"
+    "sha256": "dc8df31ae7ee127dcfd3c2525a768c19785a02f6322389c6be00bc2fe8262411"
   },
   {
     "questionId": "KCSA-PL-011",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Artifacts & Images Registry Staging",
     "proposition": "CNCF recommends limiting public base-image imports to authorized developers. General read access to a registry does not establish authority to introduce shared base images.",
-    "sha256": "38e4c64713be7af2ff01c80f7c41636184b8acfdf3064bb996b2f71cbe91b7a9"
+    "sha256": "0549e11c5415418fb92ebd70248596f854f2e7c68d377743008fea695461c028"
   },
   {
     "questionId": "KCSA-PL-012",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Artifacts & Images Registry Staging",
     "proposition": "CNCF calls for a dedicated authentication and permission model for every registry. A private network location alone does not establish which users or workloads may read or publish artifacts.",
-    "sha256": "da3ce9541109675d8e35a7c03792a184bdad1140d885d00acc33254478e73d16"
+    "sha256": "f0a0a24e51bc53afb47ffe27c0606264e02d6fe914a66626d94d0ae752be2670"
   },
   {
     "questionId": "KCSA-PL-013",
@@ -1130,8 +1130,8 @@
     "questionId": "KCSA-PL-014",
     "source": "https://kubernetes.io/docs/concepts/security/cloud-native-security/",
     "section": "Observability and runtime security",
-    "proposition": "Kubernetes guidance says to review the entire chain feeding a dashboard for resilience and integrity. Protecting the display alone does not establish that its incoming evidence is trustworthy.",
-    "sha256": "0ceb20910c99f6e6d4fcbb0a3ed040e5a893ec5b774a10d2d3496e2a736b885e"
+    "proposition": "Kubernetes cloud-native security guidance identifies cryptographically measured boot as a protection below the Kubernetes layer. Disk encryption protects stored data, while node authentication and image signatures address different trust boundaries from the host startup sequence.",
+    "sha256": "9525105b7738fa189e7db62bdc8849a3f74429897852e2490bb7c30f02b9f12d"
   },
   {
     "questionId": "KCSA-PL-015",
@@ -1145,7 +1145,7 @@
     "source": "https://kubernetes.io/docs/concepts/security/cloud-native-security/",
     "section": "Observability and runtime security",
     "proposition": "Kubernetes guidance recommends cryptographic protections against log tampering and unauthorized reading. Encryption for confidentiality alone does not address every integrity requirement.",
-    "sha256": "35f6621c585f81d0dd078e265ff9cd90fa654fd45515e0f91dfb5ff5f35700ff"
+    "sha256": "0c544cfea5809ff9c8c4b47684558aa5518586105968f90d30f0208a25e90330"
   },
   {
     "questionId": "KCSA-PL-017",
@@ -1171,16 +1171,16 @@
   {
     "questionId": "KCSA-PL-020",
     "source": "https://istio.io/latest/docs/concepts/security/",
-    "section": "Mutual TLS authentication",
-    "proposition": "After mutual TLS establishes identities, the server-side proxy authorizes the request before forwarding it. Authentication alone does not establish permission for every operation.",
-    "sha256": "5bc4c0096bb2cd8e0aff9fcd7dfcda9c46216744e74d4b8128f1dd923afff144"
+    "section": "Authorization policies",
+    "proposition": "Istio evaluates DENY policies before ALLOW policies. Matching an ALLOW policy cannot bypass a matching DENY policy, irrespective of which was created more recently or has narrower matching conditions.",
+    "sha256": "1a97bcc3b817ac3996d50b8b74e5ee91ca200021b9e1c1f7b374758bca7e34c9"
   },
   {
     "questionId": "KCSA-PL-021",
     "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
     "section": "Authentication & Authorization",
-    "proposition": "The Kubernetes security checklist recommends an offline CA or a managed online CA with effective access controls. Distributing its signing material broadly undermines that protection.",
-    "sha256": "0feb5507a17183702f72d53e5afe236e78e3541451fd85f6261d72232ded9abd"
+    "proposition": "The Kubernetes security checklist permits a managed online CA with effective access controls. Per-client authorization limits signing authority to approved identities; network reachability, shared credentials or server-only TLS do not establish an individual client's signing permission.",
+    "sha256": "c7243a1cb69bc9b269f0296f590d919053de578047d353fcb4b7f64c6e1b5d3a"
   },
   {
     "questionId": "KCSA-PL-022",
@@ -1200,8 +1200,8 @@
     "questionId": "KCSA-PL-024",
     "source": "https://istio.io/latest/docs/concepts/security/",
     "section": "Identity and certificate management",
-    "proposition": "The Istio agent monitors certificate expiration and repeats the provisioning process for certificate and key rotation. A signed certificate's expiry is not extended locally by the proxy.",
-    "sha256": "aab5365678aae5c5f484ce851ac20279c18c8ff100a25cbf76ed683d28afd550"
+    "proposition": "The Istio agent monitors expiration and repeats the certificate provisioning process for rotation. Istiod signs the requested certificate, while the agent delivers the resulting credentials to Envoy through its secret discovery service.",
+    "sha256": "9edd4c943b82790ca543d100e5d813843a568e2fa3b6794a50c126372b79a459"
   },
   {
     "questionId": "KCSA-PL-025",
@@ -1228,8 +1228,8 @@
     "questionId": "KCSA-PL-028",
     "source": "https://kubernetes.io/docs/concepts/security/multi-tenancy/",
     "section": "Network isolation",
-    "proposition": "Kubernetes multi-tenancy guidance identifies service meshes as a source of Layer 7 policies based on workload identity. Resource quotas constrain consumption rather than application-layer communication.",
-    "sha256": "334296fe9ddaa76a2cc5b11898bb9a5f694b3718ff33620feb2dc53dc57644f6"
+    "proposition": "Kubernetes multi-tenancy guidance identifies service meshes as a source of Layer 7 policies based on workload identity. Basic NetworkPolicy filters connections at lower network layers, while HTTP routing alone does not establish identity-based permission.",
+    "sha256": "7e95f4317ef811f8cbcbb8ab3d31e62ef555a0d5400ddf0cf9cd36b75fd75c2e"
   },
   {
     "questionId": "KCSA-PL-029",
@@ -1241,9 +1241,9 @@
   {
     "questionId": "KCSA-PL-030",
     "source": "https://kubernetes.io/docs/concepts/cluster-administration/admission-webhooks-good-practices/",
-    "section": "Use a load balancer to ensure webhook availability",
-    "proposition": "Kubernetes recommends load balancing and multiple webhook backends, such as replicas behind a ClusterIP Service. Increasing a timeout does not supply another available backend.",
-    "sha256": "19af2b3a1709b3943fab8db98d9a0fa0eb7324680b4e162c8f8ea36e9f0bdd9e"
+    "section": "Avoid self-mutations",
+    "proposition": "Kubernetes recommends excluding the namespace hosting the webhook with namespaceSelector to avoid intercepting requests needed to recover its own Pods. objectSelector matches the target object's labels instead of its namespace labels; clientConfig.service identifies the backend.",
+    "sha256": "7966ad1532d84aee8835dce74c3d2820a04bd376f7e575e4679609c79bce448c"
   },
   {
     "questionId": "KCSA-PL-031",
@@ -1255,9 +1255,9 @@
   {
     "questionId": "KCSA-PL-032",
     "source": "https://kubernetes.io/docs/concepts/cluster-administration/admission-webhooks-good-practices/",
-    "section": "Don't rely on mutating webhook invocation order",
-    "proposition": "Mutating webhook order is not dependable, and later mutations can alter earlier results. Validating admission should check the resulting state before the object is admitted.",
-    "sha256": "abada25f806c4984d2b92f2f344a42e88013fc6d8133779e348c344569d0633f"
+    "section": "Fail open and validate the final state",
+    "proposition": "Kubernetes recommends failurePolicy: Ignore for mutating webhooks and a validating controller to enforce the resulting state. This allows already-compliant requests through a mutator outage while retaining policy enforcement during validating admission.",
+    "sha256": "8a6f9b789d94a97d5f56dec95ff8c5a7fb778e16b7c93cc91afc859b324d1020"
   },
   {
     "questionId": "KCSA-CF-001",
@@ -1277,8 +1277,8 @@
     "questionId": "KCSA-CF-003",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Regulatory Audits",
-    "proposition": "The CNCF Cloud Native Security Whitepaper calls for evaluating which standards apply to the organization and how their requirements apply to its actual systems. A provider certification does not by itself settle the scope of every service using the cluster.",
-    "sha256": "40acd4ba142dd96d01147e9cb0f69f2c04dac18ea26e3bf0cd58a3b9bf6f3710"
+    "proposition": "CNCF directs organizations to establish which regulatory standards apply and how their requirements map to their actual systems. Shared infrastructure, provider controls or support contracts do not by themselves determine the regulatory scope of each business service and its data.",
+    "sha256": "1a8cda8a9fc8d96331d603d280d55af56a400137116160b65e5d4d4e8dde07a9"
   },
   {
     "questionId": "KCSA-CF-004",
@@ -1296,17 +1296,17 @@
   },
   {
     "questionId": "KCSA-CF-006",
-    "source": "https://www.open-scap.org/features/standards/",
-    "section": "SCAP Standard",
-    "proposition": "The OpenSCAP standards documentation identifies SCAP as supporting automated configuration, vulnerability, patch and technical compliance checking. Software inventory formats can describe components but do not themselves define this checking framework.",
-    "sha256": "6b2b2c63e3a5fd469c9832d1779a20fb9e2dab00fa0554649fd08245ca70ecf0"
+    "source": "https://pages.nist.gov/OSCAL/learn/concepts/layer/",
+    "section": "Implementation Layer Overview",
+    "proposition": "OSCAL Component Definition describes how a reusable component implements controls. A system can import and tailor that content into its System Security Plan; the component description is not itself the deployed system plan or a selection of baseline controls.",
+    "sha256": "0d7cc146a881a86044864340344846661b625728ad898da8cc730f9788546873"
   },
   {
     "questionId": "KCSA-CF-007",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Threat Modeling",
-    "proposition": "The CNCF threat-modeling guidance begins with a scoped architecture containing processes, stores, security boundaries and their interactions. Resource totals or rollout statistics do not describe where data crosses those boundaries.",
-    "sha256": "f7bbd02bf7b52690822a5889765d416c92733ea88c32ac11c95a061b43a91c24"
+    "proposition": "The CNCF threat-modeling sequence identifies processes, data stores and security boundaries, then models their interactions with special attention to crossings of those boundaries. Replica membership or common team ownership does not replace that trust-boundary analysis.",
+    "sha256": "da2b527bdb61f5e97b293816ac2c0b8f9fe1db58b6d0f9623916bbc6d49425bf"
   },
   {
     "questionId": "KCSA-CF-008",
@@ -1333,15 +1333,15 @@
     "questionId": "KCSA-CF-011",
     "source": "https://contribute.cncf.io/community/tags/security-and-compliance/publications/automated-governance-maturity-model.md",
     "section": "Evaluation",
-    "proposition": "The CNCF Automated Governance Maturity Model calls for detecting and resolving policy conflicts. A workload cannot satisfy incompatible requirements simultaneously; changing it to one value would not resolve the conflicting policies.",
-    "sha256": "a1011fd2028419dc14f8a022af94c7e6e250fda4ea3a84ecb0bb6290e44d729c"
+    "proposition": "The Automated Governance Maturity Model calls for running services to be evaluated against policy-driven assessment requirements no less frequently than daily. Pre-deployment evaluation is also required but does not replace evaluation of services already running.",
+    "sha256": "f206394234415a11445cb07a94b8f0ea6ca1e3c5a7982a88a1a503f712f4c2ba"
   },
   {
     "questionId": "KCSA-CF-012",
     "source": "https://contribute.cncf.io/community/tags/security-and-compliance/publications/automated-governance-maturity-model.md",
     "section": "Enforcement",
     "proposition": "The governance model differentiates enforcement responses by the type and severity of a violation. An image vulnerability score does not capture the significance of every policy violation, such as a workload configuration failure.",
-    "sha256": "e0f8fa251ae45b8dd246a5af3c52512d0d4472029a445bbacc7df63c5a948bfd"
+    "sha256": "9aed0b3c34c69b7a2544f348a0bdcf28d2470dada0180f83cdf2a36bb1bf53a1"
   },
   {
     "questionId": "KCSA-CF-013",
@@ -1354,8 +1354,8 @@
     "questionId": "KCSA-CF-014",
     "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
     "section": "Compliance",
-    "proposition": "The CNCF compliance guidance recommends machine-readable control frameworks and languages for baseline checking. Such checks guide hardening, but the whitepaper cautions that benchmarks do not cover every custom data flow or usage pattern.",
-    "sha256": "fd8bf79a2395551ca06feb9aeae3625fa086f99d459a02f36d8614e34100a394"
+    "proposition": "CNCF recommends machine-readable hardening benchmarks while warning that they cannot consider custom data flows and platform usage. Passing the checked configuration baseline does not settle risks arising from an application-specific interaction.",
+    "sha256": "6b588927e18752dffe6918af82a0c962b7b0722e1fde0ba9eff2127223e1edd2"
   },
   {
     "questionId": "KCSA-CF-015",
@@ -1368,22 +1368,22 @@
     "questionId": "KCSA-CF-016",
     "source": "https://contribute.cncf.io/community/tags/security-and-compliance/publications/automated-governance-maturity-model.md",
     "section": "Evaluation",
-    "proposition": "The governance model calls for versioned evaluation results accessible for historical analysis. Current configuration and policy definitions do not establish what an earlier assessment actually concluded.",
-    "sha256": "04bc8a012105608c19e83b7c56031def925f106a77e3477a97be300d4fe4e525"
+    "proposition": "CNCF requires assessment requirements to include configuration and behavioral elements. Policy manifests describe the configured rules, while connection tests exercise behavior. Two configuration checks or two runtime observations do not supply both forms of evidence.",
+    "sha256": "4069f8f3382f5cc386a6fbc34b579f86ef2b7ee0244377d6a386876551569656"
   },
   {
     "questionId": "KCSA-CF-017",
     "source": "https://contribute.cncf.io/community/tags/security-and-compliance/publications/automated-governance-maturity-model.md",
-    "section": "Evaluation",
-    "proposition": "The CNCF governance model requires periodic review and risk assessment of policy exceptions. The original waiver or an unchanged policy digest does not establish that accepting the deviation remains appropriate under current conditions.",
-    "sha256": "e2092db34fc2d72f08db5f2e428a11be59d241ebb236d9d7d44fc69435a4516d"
+    "section": "Evaluation; Enforcement",
+    "proposition": "CNCF requires periodic risk assessment of policy exceptions. Conformance can confirm the known deviation, and readiness or control-implementation reviews serve other purposes; renewal requires revisiting the risk accepted by that exception.",
+    "sha256": "c814a0abd09c1d2b47ca461cc8e99b3b05b9bf019db9c3cfa17ae390dc16c0df"
   },
   {
     "questionId": "KCSA-CF-018",
     "source": "https://contribute.cncf.io/community/tags/security-and-compliance/publications/automated-governance-maturity-model.md",
     "section": "Evaluation",
-    "proposition": "The governance model includes behavioral and configuration elements in assessment requirements. Connection tests examine what the system actually permits, while reviewing manifest structure remains a configuration check.",
-    "sha256": "6b47b65b5742c9f6f4b9a4bb72859950c55b19fabcdadfda484b5f9be0c950f1"
+    "proposition": "The governance model defines a finding as a result that fails or requires manual review. An exception is an approved deviation, an enforcement action responds to evaluation, and a requirement defines what an assessment checks.",
+    "sha256": "d7dff51383eb6133941527ec57c262ecf115180f6f28394bac46b42d77713123"
   },
   {
     "questionId": "KCSA-CF-019",

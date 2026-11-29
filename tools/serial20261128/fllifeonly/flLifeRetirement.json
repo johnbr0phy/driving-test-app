@@ -1,0 +1,274 @@
+[
+  {
+    "questionId": "FLLIFE-RET-001",
+    "category": "flLifeRetirement",
+    "question": "A beneficiary receives interest on retained life insurance proceeds. How is that interest generally treated federally?",
+    "options": [
+      "Taxable interest income",
+      "Excluded death benefit",
+      "Tax-deferred policy value",
+      "Nontaxable premium refund"
+    ],
+    "explanation": "The IRS generally excludes death proceeds received by a beneficiary, but interest paid on those proceeds is taxable. The two components have different income-tax treatment.",
+    "source": {
+      "url": "https://www.irs.gov/faqs/interest-dividends-other-types-of-income/life-insurance-disability-insurance-proceeds",
+      "locator": "Answer: life insurance proceeds and interest",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-002",
+    "category": "flLifeRetirement",
+    "question": "How is a partial withdrawal taxed before annuitization of a nonqualified annuity purchased in 2020?",
+    "options": [
+      "Earnings before unrecovered cost",
+      "Unrecovered cost before earnings",
+      "Cost and earnings proportionately",
+      "Cost alone until annuitization"
+    ],
+    "explanation": "IRS Publication 575 generally allocates a partial nonperiodic withdrawal from a modern nonqualified annuity to earnings first. Recovering after-tax cost first is a different allocation rule.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p575",
+      "locator": "Distribution Before Annuity Starting Date From a Nonqualified Plan",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-003",
+    "category": "flLifeRetirement",
+    "question": "For federal retirement-plan classification, a cash balance arrangement belongs to which type of plan?",
+    "options": [
+      "Defined benefit pension",
+      "Profit-sharing plan",
+      "Money-purchase plan",
+      "Employee stock ownership plan"
+    ],
+    "explanation": "The IRS classifies a cash balance plan as a defined benefit plan, despite its hypothetical individual accounts. The benefit follows the plan's formula rather than an actual participant investment account.",
+    "source": {
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-plans-definitions",
+      "locator": "Cash balance plan",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-004",
+    "category": "flLifeRetirement",
+    "question": "Who makes the plan contributions to a conventional SEP established for eligible employees?",
+    "options": [
+      "Employer alone",
+      "Employees through salary deferrals",
+      "Employer matching employee deferrals",
+      "Employer plus required employee payments"
+    ],
+    "explanation": "A conventional SEP uses employer contributions to employee IRAs. It differs from arrangements funded by employee salary deferrals, such as a SIMPLE IRA plan.",
+    "source": {
+      "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep",
+      "locator": "Choose a SEP plan; Who contributes",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-005",
+    "category": "flLifeRetirement",
+    "question": "For a 60-year-old, what holding period is required for a qualified Roth IRA earnings distribution?",
+    "options": [
+      "Five tax years",
+      "Three tax years",
+      "Seven tax years",
+      "Ten tax years"
+    ],
+    "explanation": "A qualified Roth IRA distribution requires the five-tax-year period plus a qualifying circumstance, such as reaching age 59 1/2. The period begins with the first tax year for which a contribution was made to a Roth IRA for the owner.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p590b",
+      "locator": "What Are Qualified Distributions?",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-006",
+    "category": "flLifeRetirement",
+    "question": "When must the original owner begin required minimum distributions from their own Roth IRA?",
+    "options": [
+      "No lifetime requirement",
+      "At retirement",
+      "Five years after opening",
+      "At the traditional IRA starting age"
+    ],
+    "explanation": "IRS Publication 590-B permits the original Roth IRA owner to leave amounts in the IRA for life. Rules for beneficiaries after the owner's death are different.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p590b",
+      "locator": "What Is a Roth IRA?; Must You Withdraw or Use Assets?",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-007",
+    "category": "flLifeRetirement",
+    "question": "An employer becomes insolvent. What claim ordinarily supports its participant's unfunded nonqualified deferred compensation benefits?",
+    "options": [
+      "General unsecured claim",
+      "Secured claim on business assets",
+      "Priority claim over secured lenders",
+      "Ownership claim to separate funds"
+    ],
+    "explanation": "The IRS describes the unfunded benefit as an employer promise that is not secured. Even a trust used to support payment remains part of the employer's general assets and is subject to creditor claims on insolvency.",
+    "source": {
+      "url": "https://www.irs.gov/irm/part4/irm_04-023-005r",
+      "locator": "IRM 4.23.5.16.1(5), unfunded nonqualified deferred compensation",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-008",
+    "category": "flLifeRetirement",
+    "question": "Which employer can ordinarily sponsor a 403(b) tax-sheltered annuity arrangement for its employees?",
+    "options": [
+      "Public school district",
+      "Retail partnership",
+      "Manufacturing company",
+      "For-profit hospital"
+    ],
+    "explanation": "The IRS identifies public schools and certain tax-exempt organizations as eligible 403(b) sponsors. An ordinary for-profit business does not qualify simply because it employs people.",
+    "source": {
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-plans-definitions",
+      "locator": "403(b) tax-sheltered annuity (TSA) plan",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-009",
+    "category": "flLifeRetirement",
+    "question": "How are premiums normally funded under a noncontributory employer group life insurance plan?",
+    "options": [
+      "Employer's funds alone",
+      "Employee payroll deductions",
+      "Equal employer-employee shares",
+      "Employee-paid first premium only"
+    ],
+    "explanation": "Noncontributory insurance does not require insured employees to pay any part of the premium. Employee-funded coverage is contributory even when payments are collected through payroll.",
+    "source": {
+      "url": "https://www.insurancecompact.org/standards/record-adopted-standards/group-whole-life-insurance-policy-and-certificate-uniform",
+      "locator": "Definition (16), Noncontributory Insurance; F. Contributions (1)",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-010",
+    "category": "flLifeRetirement",
+    "question": "How are premiums federally treated when a business buys life insurance naming itself as beneficiary?",
+    "options": [
+      "Nondeductible business expense",
+      "Deductible insurance expense",
+      "Deductible compensation cost",
+      "Deferred employee-benefit deduction"
+    ],
+    "explanation": "Internal Revenue Code section 264 denies a deduction for life insurance premiums when the taxpayer is directly or indirectly a beneficiary. A business purpose does not turn these premiums into a deductible insurance expense.",
+    "source": {
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partIX-sec264.htm",
+      "locator": "264(a)(1)",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-011",
+    "category": "flLifeRetirement",
+    "question": "Who normally receives the death benefit under a company's key person life insurance policy?",
+    "options": [
+      "Insured employee's employer",
+      "Insured employee's estate",
+      "Surviving spouse or children",
+      "Employee's retirement trust"
+    ],
+    "explanation": "The NAIC explains that the business owns key person life insurance and receives the death proceeds. The benefit protects the business from the financial impact of losing that person.",
+    "source": {
+      "url": "https://content.naic.org/consumer/small-business.htm",
+      "locator": "What is key person life insurance?",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-012",
+    "category": "flLifeRetirement",
+    "question": "For adult-child Social Security survivor eligibility, a qualifying disability must have begun before what birthday?",
+    "options": [
+      "22nd birthday",
+      "18th birthday",
+      "21st birthday",
+      "26th birthday"
+    ],
+    "explanation": "SSA states that an adult child may qualify on a deceased parent's record if the disability began before age 22. Other eligibility conditions still apply.",
+    "source": {
+      "url": "https://www.ssa.gov/survivor/eligibility",
+      "locator": "Adult children with a disability",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-013",
+    "category": "flLifeRetirement",
+    "question": "Which premium-funding test determines whether a newly issued life policy becomes a modified endowment contract?",
+    "options": [
+      "Seven-pay premium test",
+      "Cash-value accumulation test",
+      "Guideline premium test",
+      "Annual additions test"
+    ],
+    "explanation": "Internal Revenue Code section 7702A defines a modified endowment contract using the seven-pay test. The cash-value accumulation and guideline premium tests address qualification as life insurance under section 7702.",
+    "source": {
+      "url": "https://uscode.house.gov/us/usc/119-124/t26/s7702A/",
+      "locator": "7702A(a)-(b)",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-014",
+    "category": "flLifeRetirement",
+    "question": "Which portion of cash received on surrendering a life policy is generally included in income?",
+    "options": [
+      "Proceeds above the policy's cost",
+      "Entire proceeds including paid premiums",
+      "Unrecovered cost before policy earnings",
+      "Portion set by the exclusion ratio"
+    ],
+    "explanation": "IRS Publication 525 includes surrender proceeds exceeding the policy's cost in income. The unrecovered investment in the contract is not taxed again.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p525",
+      "locator": "Life Insurance Proceeds: Surrender of policy for cash",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-015",
+    "category": "flLifeRetirement",
+    "question": "Which exchange generally qualifies for federal nonrecognition when the owner and annuitant remain unchanged?",
+    "options": [
+      "Annuity directly for another annuity",
+      "Annuity directly for life insurance",
+      "Annuity directly for an endowment",
+      "Annuity surrendered to buy mutual funds"
+    ],
+    "explanation": "IRS Publication 575 allows a qualifying annuity-for-annuity exchange without recognizing gain. An annuity exchanged for life insurance or an endowment does not receive that treatment for accumulated gain.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p575",
+      "locator": "Transfers of Annuity Contracts: Tax-free exchange",
+      "accessed": "2026-11-28"
+    }
+  },
+  {
+    "questionId": "FLLIFE-RET-016",
+    "category": "flLifeRetirement",
+    "question": "Which income source generally counts as compensation when determining eligibility to contribute to an IRA?",
+    "options": [
+      "Wages for personal services",
+      "Interest from bank deposits",
+      "Dividends from owned shares",
+      "Payments from a retirement annuity"
+    ],
+    "explanation": "IRS Publication 590-A includes wages and other personal-service earnings as compensation. Investment income and pension or annuity payments generally do not qualify as compensation for this purpose.",
+    "source": {
+      "url": "https://www.irs.gov/publications/p590a",
+      "locator": "What Is Compensation?; What Isn't Compensation?",
+      "accessed": "2026-11-28"
+    }
+  }
+]

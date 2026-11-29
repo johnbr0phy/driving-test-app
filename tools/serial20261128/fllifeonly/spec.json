@@ -1,0 +1,104 @@
+{
+  "examId": "fllifeonly",
+  "stateCode": "FLLIFEONLY",
+  "idBase": 55800,
+  "questionIdPrefix": "FLLIFE-",
+  "slug": "/florida-life-agent",
+  "landingPath": "/florida-life-agent-practice-test",
+  "passPct": 70,
+  "realScoredQuestions": 85,
+  "realPretestQuestions": 10,
+  "realMinutes": 120,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "outlineEffective": "2026-01-01",
+  "nextOutlineEffective": "2027-01-01",
+  "blueprintRounding": "Official weights of 17.5%, 17.5%, 14%, 9%, 24% and 18% are represented by 9, 9, 7, 4, 12 and 9 items per 50-question block. The third domain is split 4+3 for training organization.",
+  "categories": [
+    {
+      "key": "flLifeProducts",
+      "label": "Life Policies and Annuities",
+      "segment": "PRO",
+      "perTest": 9,
+      "pool": 36
+    },
+    {
+      "key": "flLifeProvisions",
+      "label": "Riders and Policy Provisions",
+      "segment": "PRV",
+      "perTest": 9,
+      "pool": 36
+    },
+    {
+      "key": "flLifeApplications",
+      "label": "Applications and Contracts",
+      "segment": "APP",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "flLifeUnderwriting",
+      "label": "Underwriting and Delivery",
+      "segment": "UND",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "flLifeRetirement",
+      "label": "Retirement and Tax Concepts",
+      "segment": "RET",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "flLifeCommon",
+      "label": "Florida Agent Duties and Ethics",
+      "segment": "COM",
+      "perTest": 12,
+      "pool": 48
+    },
+    {
+      "key": "flLifeState",
+      "label": "Florida Life and Annuity Law",
+      "segment": "LAW",
+      "perTest": 9,
+      "pool": 36
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Products and Applications",
+      "categories": [
+        "flLifeProducts",
+        "flLifeApplications"
+      ],
+      "size": 52
+    },
+    {
+      "name": "Provisions and Underwriting",
+      "categories": [
+        "flLifeProvisions",
+        "flLifeUnderwriting"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Florida Agent Duties and Ethics",
+      "categories": [
+        "flLifeCommon"
+      ],
+      "size": 48
+    },
+    {
+      "name": "Retirement and Florida Life Law",
+      "categories": [
+        "flLifeRetirement",
+        "flLifeState"
+      ],
+      "size": 52
+    }
+  ],
+  "premiumUsd": 9.99,
+  "tiger": "insurance",
+  "limitations": "Four shorter, representative 50-question blocks, not full 85-scored-question simulations. No unscored pretest items. Practice does not replace required licensing education."
+}

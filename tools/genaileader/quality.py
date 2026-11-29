@@ -76,16 +76,12 @@ ROWS = [("Which grounding option connects a model to document collections stored
   'typical-case averages and service-load testing.',
   'study',
   'p9 edge cases'),
- ('Which workflow directly integrates human judgment into an AI decision process?',
-  ['Authors select training infrastructure before development',
-   'Operators inspect server utilization after release',
-   'Users accept the default recommendation without review',
-   'Reviewers assess proposed decisions before approval'],
-  'Human-in-the-loop workflows integrate human input and feedback into model use. Reviewing proposed '
-  'decisions provides direct oversight; infrastructure operation or unexamined acceptance does not '
-  'provide that judgment.',
-  'study',
-  'p9 Humans in the loop; high-risk decisions'),
+ ('In active learning, who selects the data to be sent for human labeling?',
+  ['The annotator', 'The data supplier', 'The project manager', 'The model'],
+  'In active learning, the model selects data for a human to label. Google describes this as one way of '
+  'integrating human feedback and making annotation more efficient.',
+  'hitl',
+  'How does human-in-the-loop work: active learning'),
  ("What distinguishes post-generation human review in the study guide's deployment lifecycle?",
   ['Reviewing outputs and user feedback during actual use',
    'Validating candidate outputs before release',

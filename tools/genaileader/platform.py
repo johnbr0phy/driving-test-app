@@ -275,7 +275,7 @@ ROWS = [("Which platform capability coordinates collaboration, monitoring and im
   'concerns deploying models without a managed API.',
   'orgmodels',
   'Model actions: predict, deploy, tune'),
- ("Where does Google direct support requests about a self-deployed third-party model's own behavior?",
+ ('Who handles model-specific support for a self-deployed offering licensed through Cloud Marketplace?',
   ['Google Cloud platform support',
    'Cloud Marketplace support',
    'The Model Garden community forum',

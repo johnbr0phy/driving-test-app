@@ -685,7 +685,7 @@
   "GAL-PLT-040": {
     "source": "open-models",
     "locator": "Considerations: support provided directly by partner",
-    "itemSha256": "334613e53b364fafae7f32d3b78d1a12f102182d0df0c758304fdb3954095d88"
+    "itemSha256": "8ae018b1d73a15cd6869b2e939c59a0b67439d1991dd24cbc846cc3088cf0b0f"
   },
   "GAL-PRM-001": {
     "source": "glossary",
@@ -843,9 +843,9 @@
     "itemSha256": "c5ce8075856fc06bd6582f74aa09507b5528d941ac1122a1454ef835dccb344f"
   },
   "GAL-QUA-012": {
-    "source": "study",
-    "locator": "p9 Humans in the loop; high-risk decisions",
-    "itemSha256": "9d7a6f852c90ea3aaf1e2ff8eb414169f36efe098b0e1170030cdd8b10eed62d"
+    "source": "hitl",
+    "locator": "How does human-in-the-loop work: active learning",
+    "itemSha256": "5a7f59fdec479fab57e8bd09b03e1119b1168b34b7cd281ddfd3e28262630084"
   },
   "GAL-QUA-013": {
     "source": "study",
@@ -1015,7 +1015,13 @@
   "GAL-BUS-022": {
     "source": "iam-secure",
     "locator": "Use limited predefined or custom roles; custom roles",
-    "itemSha256": "5666afafb0807a498b899d38bffb8849181d82f7b31a96ff859c5edd47cf27a9"
+    "itemSha256": "5666afafb0807a498b899d38bffb8849181d82f7b31a96ff859c5edd47cf27a9",
+    "supportingSources": [
+      {
+        "source": "iam",
+        "locator": "Custom roles: granular permissions you specify"
+      }
+    ]
   },
   "GAL-BUS-023": {
     "source": "iam",

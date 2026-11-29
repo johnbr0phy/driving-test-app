@@ -149,7 +149,7 @@ export default function FdnyF03LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Each untimed practice test has 25 questions from the four topics below. The passing line is 70%.
+                Each untimed practice test has 50 questions from the four topics below. The passing line is 70%.
               </p>
             </div>
           </div>

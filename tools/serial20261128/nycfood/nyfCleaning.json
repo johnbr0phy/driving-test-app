@@ -2,14 +2,14 @@
   {
     "questionId": "NYCF-CLN-001",
     "category": "nyfCleaning",
-    "question": "At 170\u00b0F, how long must utensils remain fully immersed for manual hot-water sanitizing in NYC?",
+    "question": "At 170°F, how long must utensils remain fully immersed for manual hot-water sanitizing in NYC?",
     "options": [
       "30 seconds",
       "15 seconds",
       "10 seconds",
       "20 seconds"
     ],
-    "explanation": "Manual hot-water sanitizing requires complete immersion for at least 30 seconds at 170\u00b0F or above. A shorter dip does not meet this method.",
+    "explanation": "Manual hot-water sanitizing requires complete immersion for at least 30 seconds at 170°F or above. A shorter dip does not meet this method.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.29(a)(3)(A), PDF26",
@@ -20,14 +20,14 @@
   {
     "questionId": "NYCF-CLN-002",
     "category": "nyfCleaning",
-    "question": "For one-minute chlorine immersion at 75\u00b0F, what minimum available-chlorine concentration does NYC's Health Code specify?",
+    "question": "For one-minute chlorine immersion at 75°F, what minimum available-chlorine concentration does NYC's Health Code specify?",
     "options": [
       "50 ppm",
       "25 ppm",
       "100 ppm",
       "200 ppm"
     ],
-    "explanation": "The specified chlorine immersion method uses at least 50 ppm available chlorine at 75\u00b0F for one minute. The 200 ppm figure applies to the listed quaternary ammonium method.",
+    "explanation": "The specified chlorine immersion method uses at least 50 ppm available chlorine at 75°F for one minute. The 200 ppm figure applies to the listed quaternary ammonium method.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.03(ii)(2), PDF5",
@@ -77,7 +77,7 @@
     "question": "When may NYC glassware be washed in a two-compartment sink using a combination detergent-sanitizer?",
     "options": [
       "Manufacturer permits that method",
-      "Final rinse is at least 140\u00b0F",
+      "Final rinse is at least 140°F",
       "Glassware is used only for water",
       "Sink compartments have equal volume"
     ],
@@ -94,12 +94,12 @@
     "category": "nyfCleaning",
     "question": "What minimum food-contact surface temperature must a high-temperature mechanical dishwasher achieve under NYC rules?",
     "options": [
-      "160\u00b0F",
-      "140\u00b0F",
-      "170\u00b0F",
-      "180\u00b0F"
+      "160°F",
+      "140°F",
+      "170°F",
+      "180°F"
     ],
-    "explanation": "NYC requires the surfaces being sanitized to reach at least 160\u00b0F. This is a surface-temperature requirement, not a specified final-rinse water temperature.",
+    "explanation": "NYC requires the surfaces being sanitized to reach at least 160°F. This is a surface-temperature requirement, not a specified final-rinse water temperature.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.29(b)(1), PDF27",
@@ -110,12 +110,12 @@
   {
     "questionId": "NYCF-CLN-007",
     "category": "nyfCleaning",
-    "question": "Which check determines the chemical concentration in a restaurant's sanitizing solution?",
+    "question": "Which instrument verifies the strength of a chlorine solution used for manual ware washing?",
     "options": [
-      "Matching sanitizer test kit",
-      "Liquid-depth measurement",
-      "Foam-height comparison",
-      "Water-hardness reading"
+      "Chlorine concentration test strips",
+      "Iodine concentration test strips",
+      "Water-hardness test strips",
+      "Solution pH test strips"
     ],
     "explanation": "A test kit or another suitable device measures concentration in parts per million. Appearance and depth do not establish sanitizer strength.",
     "source": {
@@ -329,9 +329,9 @@
     "question": "After applying a cleaning compound to a food-contact surface, what determines the required removal procedure?",
     "options": [
       "Product label directions",
-      "Color of the cleaning liquid",
-      "Age of the surface material",
-      "Temperature of the next food batch"
+      "Standard hot-water contact time",
+      "Surface manufacturer warranty",
+      "Restaurant cleaning frequency chart"
     ],
     "explanation": "The compound must be rinsed and removed as its label directs so toxic residues are not left behind. Food-contact use does not mean every product is a no-rinse product.",
     "source": {
@@ -365,9 +365,9 @@
     "question": "In what containers must a restaurant keep its insecticides and rodenticides?",
     "options": [
       "Original containers",
-      "Food-grade squeeze bottles",
-      "Color-coded unmarked bottles",
-      "Open containers in a locked cabinet"
+      "Labeled compatible transfer bottles",
+      "Sealed food-grade storage jars",
+      "Dated professional dosing bottles"
     ],
     "explanation": "The Health Code requires the original containers. Using food-grade containers does not make pesticide transfer acceptable.",
     "source": {
@@ -380,18 +380,18 @@
   {
     "questionId": "NYCF-CLN-022",
     "category": "nyfCleaning",
-    "question": "What must a container of a toxic cleaning substance display under NYC storage rules?",
+    "question": "Which location meets NYC rules for storing a restaurant worker's first-aid medication?",
     "options": [
-      "Prominent labeling required by law",
-      "Only the worker's initials",
-      "Only the date it was purchased",
-      "Only a color-coded cap"
+      "Cabinet in a non-food storage area",
+      "Covered box among packaged foods",
+      "Separate shelf in a dry-food pantry",
+      "Sealed bin above wrapped utensils"
     ],
-    "explanation": "Toxic and hazardous substance containers must carry prominent labeling that complies with applicable law. An internal color code alone does not replace required labeling.",
+    "explanation": "NYC Health Code requires first-aid supplies and medications to be kept in non-food storage areas without risking food contamination. Sealing a container does not make a food-storage location suitable.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
-      "locator": "81.17(g)(1), PDF21",
-      "fact": "Toxic material containers prominently labeled underapplicablelaw.",
+      "locator": "Article 81, section 81.17(g)(5), PDF page 22",
+      "fact": "Medicinal first-aid supplies and medications must be kept in non-food storage areas without risk of food contamination.",
       "fetched": "2026-11-29"
     }
   },
@@ -416,14 +416,14 @@
   {
     "questionId": "NYCF-CLN-024",
     "category": "nyfCleaning",
-    "question": "A mixer uses approved food-grade lubricant. What restriction still applies to that lubricant?",
+    "question": "Which contact is prohibited for an approved lubricant used inside a restaurant mixer?",
     "options": [
-      "It must not contact food",
-      "It may coat the mixing bowl",
-      "It may replace a release agent",
-      "It may be mixed into sticky dough"
+      "Contact with food-contact surfaces",
+      "Contact with enclosed drive gears",
+      "Contact with shaft bearings",
+      "Contact with external motor fittings"
     ],
-    "explanation": "Even approved food-grade lubricant must not leak onto or contact food or food-contact surfaces. The designation does not authorize intentional food use.",
+    "explanation": "NYC Health Code prohibits approved food-grade lubricants from leaking or contacting food or food-contact surfaces. Approval does not permit incidental contact with the mixing bowl or other food-contact parts.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.17(d)(2), PDF21",
@@ -470,12 +470,12 @@
   {
     "questionId": "NYCF-CLN-027",
     "category": "nyfCleaning",
-    "question": "Which equipment feature satisfies the code's description of easily movable equipment for cleaning access?",
+    "question": "A heavy range has casters. Which utility connection supports its classification as easily moveable?",
     "options": [
-      "Casters with flexible utility connections",
-      "Fixed legs with exposed attachment bolts",
-      "Wall brackets with concealed fasteners",
-      "Floor anchors with removable decorative caps"
+      "Flexible connection allowing movement",
+      "Rigid copper line with an isolation valve",
+      "Fixed pipe with a threaded coupling",
+      "Anchored line with an inspection port"
     ],
     "explanation": "Equipment on casters with flexible or quick-disconnecting utility connections can be moved for cleaning. Removable trim does not make anchored equipment easily movable.",
     "source": {
@@ -506,14 +506,14 @@
   {
     "questionId": "NYCF-CLN-029",
     "category": "nyfCleaning",
-    "question": "What design feature must a ware-washing drain board have for handling cleaned utensils?",
+    "question": "For which items must a NYC restaurant provide adequate ware-washing drain-board space?",
     "options": [
-      "Self-draining surface",
-      "Level surface retaining rinse water",
-      "Absorbent lining beneath the utensils",
-      "Raised rim that forms a soaking basin"
+      "Soiled items and sanitized items",
+      "Sanitized items but not soiled items",
+      "Soiled items but not sanitized items",
+      "Washed items awaiting the rinse"
     ],
-    "explanation": "Drain boards must drain themselves and must not obstruct ware-washing operations. They are not meant to hold standing rinse water.",
+    "explanation": "NYC Health Code requires adequate drain boards for soiled items before washing and clean items after sanitization. Providing space on only one side does not meet both handling needs.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.29(c), PDF27",
@@ -542,12 +542,12 @@
   {
     "questionId": "NYCF-CLN-031",
     "category": "nyfCleaning",
-    "question": "What tool requirement supports routine disassembly of food-processing equipment for cleaning?",
+    "question": "Which tools does NYC identify as suitable for disassembling equipment during routine cleaning?",
     "options": [
-      "Simple tools kept near the equipment",
-      "Special tools stored only off site",
-      "Power tools reserved for annual servicing",
-      "Keys accessible only to the manufacturer"
+      "Mallets, screwdrivers and open-end wrenches",
+      "Gear pullers, drills and torque multipliers",
+      "Rivet guns, punches and hydraulic presses",
+      "Welders, grinders and cutting torches"
     ],
     "explanation": "NYC calls for equipment that can be taken apart with simple tools, with those tools readily available nearby. The aim is to make routine cleaning practical.",
     "source": {
@@ -560,14 +560,14 @@
   {
     "questionId": "NYCF-CLN-032",
     "category": "nyfCleaning",
-    "question": "Which observation means a food-contact surface does not meet the code's basic cleanliness standard?",
+    "question": "Which inspection standard applies to a food-contact surface after it has been cleaned?",
     "options": [
-      "Grease detectable by touch",
-      "Dry stainless steel with no residue",
-      "Intact smooth food-grade plastic",
-      "Sanitized metal at room temperature"
+      "Clean to sight and touch",
+      "Clean to sight and odor",
+      "No residue visible under magnification",
+      "No odor detectable after drying"
     ],
-    "explanation": "Food-contact surfaces must be clean to sight and touch and free of grease and other residues. A surface may fail that standard even when it looks clean from a distance.",
+    "explanation": "NYC Health Code requires food-contact surfaces to be clean to both sight and touch. A visually clear surface can still carry a greasy film detectable by touch.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.27(b), PDF26",
@@ -614,14 +614,14 @@
   {
     "questionId": "NYCF-CLN-035",
     "category": "nyfCleaning",
-    "question": "What concentration does NYC specify for one-minute quaternary-ammonium immersion at 75\u00b0F?",
+    "question": "What concentration does NYC specify for one-minute quaternary-ammonium immersion at 75°F?",
     "options": [
       "200 ppm",
       "50 ppm",
       "150 ppm",
       "400 ppm"
     ],
-    "explanation": "The listed quaternary-ammonium immersion method uses 200 ppm for at least one minute at 75\u00b0F. Its concentration differs from the listed chlorine method.",
+    "explanation": "The listed quaternary-ammonium immersion method uses 200 ppm for at least one minute at 75°F. Its concentration differs from the listed chlorine method.",
     "source": {
       "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
       "locator": "81.03(ii)(4), PDF5",
@@ -632,7 +632,7 @@
   {
     "questionId": "NYCF-CLN-036",
     "category": "nyfCleaning",
-    "question": "At 75\u00b0F and suitable pH, what minimum available iodine is required for one-minute immersion?",
+    "question": "At 75°F and suitable pH, what minimum available iodine is required for one-minute immersion?",
     "options": [
       "12.5 ppm",
       "5 ppm",
@@ -668,12 +668,12 @@
   {
     "questionId": "NYCF-CLN-038",
     "category": "nyfCleaning",
-    "question": "Why must a chemical dishwashing machine's sanitizer concentration be checked even when dosing is automatic?",
+    "question": "What additional risk can excessive sanitizer concentration create in a chemical dishwashing machine?",
     "options": [
-      "To avoid toxic residues from overdosing",
-      "To eliminate the need for washing",
-      "To keep every sanitizer at neutral pH",
-      "To replace the machine's rinse cycle"
+      "Toxic residues on treated surfaces",
+      "Reduced contact time from faster drying",
+      "Dilution of the final rinse supply",
+      "Lower temperature of the wash solution"
     ],
     "explanation": "Automatic equipment still must use an effective concentration without leaving toxic residues. Checking the solution confirms that dosing is appropriate.",
     "source": {

@@ -34,5 +34,833 @@
       "fact": "Cool140Fto70Fwithin2hours.",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "NYCF-TMP-003",
+    "category": "nyfTemperature",
+    "question": "What is the minimum temperature for keeping cooked rice hot during regular NYC restaurant service?",
+    "options": [
+      "140°F",
+      "135°F",
+      "145°F",
+      "130°F"
+    ],
+    "explanation": "NYC requires potentially hazardous foods in hot holding to remain at 140°F or above. The lower hot-holding value used in some other codes does not replace this city requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(a), PDF12",
+      "fact": "General hot holding requires at least 140°F.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-004",
+    "category": "nyfTemperature",
+    "question": "What is the highest permitted temperature for refrigerated potato salad under ordinary NYC cold-holding rules?",
+    "options": [
+      "41°F",
+      "45°F",
+      "40°F",
+      "38°F"
+    ],
+    "explanation": "The general NYC cold-holding limit is 41°F or below. A refrigerator may be set colder, but 41°F is the maximum for this food.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(a), PDF12",
+      "fact": "General cold holding requires 41°F or below.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-005",
+    "category": "nyfTemperature",
+    "question": "Previously cooked, refrigerated food is prepared for one customer. When may it be served at any temperature?",
+    "options": [
+      "Without any holding delay",
+      "After four hours on display",
+      "After return to overnight storage",
+      "Throughout a buffet service"
+    ],
+    "explanation": "The holding-temperature exception applies to cooked, refrigerated food prepared for immediate service in response to an individual order. It does not authorize holding that food on a buffet at any temperature.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(a)(1), PDF12",
+      "fact": "Cooked refrigerated food prepared for immediate service on an individual consumer order may be served at any temperature.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-006",
+    "category": "nyfTemperature",
+    "question": "Which activity can qualify as active necessary preparation while food is outside required holding temperatures?",
+    "options": [
+      "Cutting ingredients for a dish",
+      "Waiting for a burner to open",
+      "Keeping trays for later orders",
+      "Reheating a cooked casserole"
+    ],
+    "explanation": "Food may be out of holding temperature during active necessary preparation. Waiting in storage and reheating are not covered by that exception and require temperature control.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(a)(4), PDF12",
+      "fact": "Active necessary preparation excludes heating, cooling, cooking, reheating and storage.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-007",
+    "category": "nyfTemperature",
+    "question": "Which minimum internal temperature and holding time must a chicken breast reach during uninterrupted cooking?",
+    "options": [
+      "165°F for 15 seconds",
+      "155°F for 15 seconds",
+      "158°F for 15 seconds",
+      "165°F for 2 seconds"
+    ],
+    "explanation": "All parts of poultry must reach at least 165°F for 15 seconds without interrupting cooking. Reaching that temperature for only two seconds does not meet the stated NYC requirement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(c)(1), PDF12",
+      "fact": "Poultry requires 165°F for 15 seconds without interruption.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-008",
+    "category": "nyfTemperature",
+    "question": "Without an undercooking request, which minimum cooking treatment applies to an intact pork chop?",
+    "options": [
+      "150°F for 15 seconds",
+      "145°F for 15 seconds",
+      "150°F for 5 seconds",
+      "155°F for 5 seconds"
+    ],
+    "explanation": "NYC requires ordinary pork and foods containing it to reach 150°F for 15 seconds unless the consumer orders otherwise. Whole roasts and ground or comminuted pork have separate provisions.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(c)(2), PDF13",
+      "fact": "Pork other than whole roasts or ground/comminuted pork requires 150°F for 15 seconds unless otherwise ordered.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-009",
+    "category": "nyfTemperature",
+    "question": "Under the NYC whole-roast schedule, how long must every part remain at 145°F to comply?",
+    "options": [
+      "4 minutes",
+      "12 minutes",
+      "28 minutes",
+      "36 minutes"
+    ],
+    "explanation": "The whole-roast schedule pairs 145°F with four minutes. The schedule allows lower temperatures only with the longer corresponding cooking times.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(c)(3), PDF13",
+      "fact": "Whole-roast table pairs 145°F with 4 minutes.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-010",
+    "category": "nyfTemperature",
+    "question": "What minimum internal temperature does NYC require for beef punctured by mechanical tenderizing before cooking?",
+    "options": [
+      "155°F",
+      "145°F",
+      "150°F",
+      "158°F"
+    ],
+    "explanation": "Meat whose surface has been mechanically tenderized or injected by breaking, puncturing or scoring must reach at least 155°F. The 158°F requirement applies to ground or comminuted meat.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(c)(5), PDF13",
+      "fact": "Mechanically tenderized or injected meat must reach at least 155°F.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-011",
+    "category": "nyfTemperature",
+    "question": "What minimum cooking treatment applies to unpasteurized shell eggs when no less-cooked style is requested?",
+    "options": [
+      "145°F for 15 seconds",
+      "140°F for 15 seconds",
+      "145°F for 5 seconds",
+      "150°F for 5 seconds"
+    ],
+    "explanation": "Unpasteurized raw eggs and foods containing them must reach at least 145°F for 15 seconds. The provision allows a lower temperature when needed to meet a consumer request for a particular less-cooked egg style.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(c)(6), PDF13",
+      "fact": "Unpasteurized eggs require 145°F for 15 seconds unless a requested style requires a lower temperature.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-012",
+    "category": "nyfTemperature",
+    "question": "After raw fish finishes cooking in a microwave, how long must it stand covered before service?",
+    "options": [
+      "2 minutes",
+      "15 seconds",
+      "30 seconds",
+      "5 minutes"
+    ],
+    "explanation": "Raw animal food cooked in a microwave must stand covered for two minutes after cooking. This follows the required heating, covering and rotation or stirring during cooking.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(c)(7), PDF13",
+      "fact": "Microwaved raw animal foods must stand covered for 2 minutes after cooking.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-013",
+    "category": "nyfTemperature",
+    "question": "How much time may reheating previously cooked food take before it reaches the required hot-holding preparation temperature?",
+    "options": [
+      "2 hours from starting",
+      "4 hours from starting",
+      "6 hours from starting",
+      "8 hours from starting"
+    ],
+    "explanation": "Previously cooked and cooled food being reheated for hot holding must reach its required reheating temperature within two hours. Hot-holding equipment is not a reason to extend that deadline.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(d), PDF13",
+      "fact": "Reheating to at least 165°F must be completed within 2 hours of commencing reheating.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-014",
+    "category": "nyfTemperature",
+    "question": "Which reheating treatment is required before yesterday's chilled stew can enter hot holding today?",
+    "options": [
+      "165°F for 15 seconds",
+      "140°F for 15 seconds",
+      "158°F for 15 seconds",
+      "165°F for 5 seconds"
+    ],
+    "explanation": "Food that was cooked, cooled and reheated for hot holding must reach at least 165°F for 15 seconds. Merely reaching the 140°F holding temperature is insufficient for reheating this stew.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(d), PDF13",
+      "fact": "Previously cooked and cooled PHF must be reheated to at least 165°F for 15 seconds before hot holding.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-015",
+    "category": "nyfTemperature",
+    "question": "Commercially precooked chili leaves a hermetically sealed container for hot holding. Which heating standard applies?",
+    "options": [
+      "140°F within 2 hours",
+      "135°F within 2 hours",
+      "140°F within 4 hours",
+      "165°F within 4 hours"
+    ],
+    "explanation": "Commercially processed precooked food from a hermetically sealed container must reach 140°F within two hours of removal. This specific rule differs from reheating food previously cooked and cooled in the restaurant.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(d)(2), PDF14",
+      "fact": "Commercially processed precooked PHF from hermetically sealed containers must reach 140°F within 2 hours of removal.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-016",
+    "category": "nyfTemperature",
+    "question": "What should a worker do during microwave reheating when the package gives no manipulation instructions?",
+    "options": [
+      "Rotate or stir the food",
+      "Leave the food undisturbed",
+      "Remove the cover halfway",
+      "Heat only around the edges"
+    ],
+    "explanation": "NYC requires food to be rotated or stirred during microwave reheating, or otherwise manipulated according to label instructions. It must also remain covered during heating.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(d)(1), PDF13",
+      "fact": "Microwave reheating requires covering and rotation/stirring or label-directed manipulation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-017",
+    "category": "nyfTemperature",
+    "question": "During two-stage cooling, how long may the second stage from 70°F to 41°F take?",
+    "options": [
+      "4 additional hours",
+      "2 additional hours",
+      "6 additional hours",
+      "8 additional hours"
+    ],
+    "explanation": "After the first stage reaches 70°F, the manual allows up to four additional hours to reach 41°F or below. This is the second stage, not a new six-hour allowance.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF28, Cooling teaching section",
+      "fact": "Cool from 70°F to 41°F within an additional 4 hours or less.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-018",
+    "category": "nyfTemperature",
+    "question": "Salad mixed from room-temperature ingredients requires refrigeration. What cooling target and deadline apply after preparation?",
+    "options": [
+      "41°F within 4 hours",
+      "45°F within 4 hours",
+      "41°F within 6 hours",
+      "70°F within 2 hours"
+    ],
+    "explanation": "Potentially hazardous food prepared from or combined with room-temperature ingredients must reach 41°F or below within four hours. The 140°F-to-70°F first stage applies to cooling food from cooking or hot holding instead.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(e)(2), PDF14",
+      "fact": "Room-temperature ingredient mixtures requiring refrigeration must reach 41°F or below within 4 hours of preparation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-019",
+    "category": "nyfTemperature",
+    "question": "Which container height meets the NYC shallow-pan specification used to help rapidly cool cooked food?",
+    "options": [
+      "Less than 4 inches",
+      "Exactly 4 inches",
+      "Between 4 and 6 inches",
+      "At least 6 inches"
+    ],
+    "explanation": "Current Article 81 specifies shallow cooling pans or containers less than four inches high. The code takes priority over older manual wording describing four-inch-deep pans.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(e)(1)(A), PDF14",
+      "fact": "Shallow cooling pans or containers must be less than 4 inches in height.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-020",
+    "category": "nyfTemperature",
+    "question": "A large cooked roast is cooling too slowly. Which change helps heat leave the meat faster?",
+    "options": [
+      "Divide it into smaller portions",
+      "Wrap it in several foil layers",
+      "Place it in a deeper pan",
+      "Leave it whole on the counter"
+    ],
+    "explanation": "Dividing food into smaller or thinner portions helps rapid cooling. Wrapping a large roast or leaving it intact on a counter does not replace an effective cooling method.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(e)(1)(B), PDF14",
+      "fact": "Dividing food into smaller or thinner pieces is an approved aid to rapid cooling.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-021",
+    "category": "nyfTemperature",
+    "question": "How should a pan be covered during rapid cooling when overhead contamination is prevented?",
+    "options": [
+      "Loosely, allowing heat to escape",
+      "Tightly, with its lid clamped",
+      "Directly against the food surface",
+      "With several insulating layers"
+    ],
+    "explanation": "Cooling containers should be loosely covered, or uncovered when protected from overhead contamination. A tight seal impedes the heat transfer that the cooling provision requires.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(e)(1)(F), PDF14",
+      "fact": "Cooling containers must be loosely covered or uncovered if protected from overhead contamination.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-022",
+    "category": "nyfTemperature",
+    "question": "How should several hot-food containers be arranged in cooling equipment to maximize heat transfer?",
+    "options": [
+      "Separated with exposed sidewalls",
+      "Stacked with lids touching",
+      "Nested inside one another",
+      "Wrapped together as one bundle"
+    ],
+    "explanation": "The code requires arranging containers for maximum heat transfer through their walls, without stacking or nesting. Separating them allows those surfaces to release heat.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(e)(1)(E), PDF14",
+      "fact": "Arrange cooling containers for maximum heat transfer; do not stack or nest them.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-023",
+    "category": "nyfTemperature",
+    "question": "Which container material best supports rapid cooling by conducting heat away from cooked food?",
+    "options": [
+      "Stainless steel",
+      "Food-grade plastic",
+      "Glazed ceramic",
+      "Insulated foam"
+    ],
+    "explanation": "The manual recommends metal containers, including stainless steel or aluminum, because they conduct heat well. This helps transfer heat out of the food during cooling.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF29, Established Methods to Assist Rapid Cooling",
+      "fact": "Metal containers such as stainless steel or aluminum conduct heat well and are recommended for cooling.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-024",
+    "category": "nyfTemperature",
+    "question": "While sauce cools in an ice-water bath, what should the worker do as the ice melts?",
+    "options": [
+      "Add ice and stir the sauce",
+      "Drain the bath and cover tightly",
+      "Replace ice with warm tap water",
+      "Leave the sauce unstirred overnight"
+    ],
+    "explanation": "The manual directs workers to stir food periodically in an ice bath and replace the ice as it melts. This keeps the bath effective while helping heat leave the sauce.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF29, Established Methods to Assist Rapid Cooling",
+      "fact": "Stir food in an ice bath periodically and replace melting ice.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-025",
+    "category": "nyfTemperature",
+    "question": "What is the maximum potable-water temperature permitted when thawing frozen food under a running stream?",
+    "options": [
+      "70°F",
+      "41°F",
+      "80°F",
+      "100°F"
+    ],
+    "explanation": "Running-water thawing requires potable water at 70°F or below. The food must also be submerged, with enough flow to carry loose particles into the overflow.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(f)(2), PDF14",
+      "fact": "Running-water thawing requires potable water at no more than 70°F.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-026",
+    "category": "nyfTemperature",
+    "question": "Which sink setup meets the running-water thawing rule for frozen potentially hazardous food in NYC?",
+    "options": [
+      "Submerged with flow into overflow",
+      "Submerged in a motionless basin",
+      "Above water with occasional rinses",
+      "Submerged with the overflow blocked"
+    ],
+    "explanation": "The food must be completely submerged under potable running water, with enough velocity to float loose particles into the overflow. A standing basin does not meet that method.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(f)(2), PDF14",
+      "fact": "Food must be fully submerged with running water sufficient to float particles into the overflow.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-027",
+    "category": "nyfTemperature",
+    "question": "After microwave thawing, when must raw food move to conventional equipment to finish its preparation?",
+    "options": [
+      "Immediately, for continuous cooking",
+      "After an hour of countertop rest",
+      "After overnight refrigerator storage",
+      "After cooling back to frozen"
+    ],
+    "explanation": "Microwave-thawed food must transfer immediately into conventional cooking equipment as part of a continuous process, unless cooking continues uninterrupted in the microwave itself.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(f)(3), PDF14",
+      "fact": "Microwave thawing must be followed immediately by uninterrupted cooking.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-028",
+    "category": "nyfTemperature",
+    "question": "A whole frozen turkey will serve several customers. What must happen before conventional cooking begins?",
+    "options": [
+      "Complete thawing of the bird",
+      "Partial thawing of the breast",
+      "Removal of surface ice only",
+      "Thawing during the first roast hour"
+    ],
+    "explanation": "Whole frozen poultry must be completely thawed before conventional cooking. The exception for a single portion intended for one consumer does not apply to this turkey.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(f)(5), PDF14",
+      "fact": "Whole frozen poultry other than a single portion must thaw completely before conventional cooking.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-029",
+    "category": "nyfTemperature",
+    "question": "One frozen fish fillet needs no separate thawing stage if which preparation plan is followed?",
+    "options": [
+      "Cook it without interruption",
+      "Warm it briefly, then refrigerate",
+      "Heat it halfway, then store cold",
+      "Defrost it on an unheated grill"
+    ],
+    "explanation": "The code permits thawing as part of conventional cooking when the process is uninterrupted. Partially warming food and storing it for later cooking does not meet that method.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(f)(4), PDF14",
+      "fact": "Thawing may occur as part of conventional cooking without interruption.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-030",
+    "category": "nyfTemperature",
+    "question": "Within what accuracy range must a food-temperature measuring device be calibrated under NYC rules?",
+    "options": [
+      "Plus or minus 2°F",
+      "Plus or minus 1°F",
+      "Plus or minus 5°F",
+      "Plus or minus 10°F"
+    ],
+    "explanation": "Food thermometers and other devices measuring internal food temperatures must be calibrated to plus or minus 2°F. A five-degree error exceeds the permitted tolerance.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(g), PDF14",
+      "fact": "Food temperature devices must be calibrated to plus or minus 2°F.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-031",
+    "category": "nyfTemperature",
+    "question": "Where should a worker insert a probe when checking the internal temperature of a thick roast?",
+    "options": [
+      "Into its thickest central area",
+      "Just under the browned surface",
+      "Against the roasting pan base",
+      "Between the meat and its cover"
+    ],
+    "explanation": "The manual directs the probe into the thickest part or geometric center of the food. Measuring the pan or the browned surface does not establish the internal food temperature.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF3 Thermometers; PDF4 How to use a Thermometer",
+      "fact": "Insert the probe into the thickest part or geometric center.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-032",
+    "category": "nyfTemperature",
+    "question": "How deeply should a bimetallic stem thermometer enter food to immerse its full sensing area?",
+    "options": [
+      "From its tip to the indentation",
+      "Only its pointed metal tip",
+      "Halfway to its dial face",
+      "Only its first quarter inch"
+    ],
+    "explanation": "The entire sensing portion of a bimetallic thermometer runs from the probe tip to the indentation on the stem. Inserting just the point may not provide an accurate food reading.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF4, How to use a Thermometer",
+      "fact": "Insert the entire sensing portion, from tip to stem indentation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-033",
+    "category": "nyfTemperature",
+    "question": "What is the maximum ambient storage temperature NYC allows for intact shell eggs before use?",
+    "options": [
+      "45°F",
+      "38°F",
+      "41°F",
+      "50°F"
+    ],
+    "explanation": "Intact shell eggs may be stored at an ambient temperature of 45°F or below under the specific egg exception. This is not the general cold-holding limit for prepared foods.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(a)(2), PDF12",
+      "fact": "Intact shell eggs must be stored at an ambient temperature of 45°F or below.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-034",
+    "category": "nyfTemperature",
+    "question": "At sea level, what reading should a thermometer show in properly stirred ice-water slush?",
+    "options": [
+      "32°F",
+      "0°F",
+      "35°F",
+      "41°F"
+    ],
+    "explanation": "The ice-point calibration method uses a 50/50 ice-water slush with a reference temperature of 32°F. Zero degrees Fahrenheit is not the calibration point for this mixture.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF4, Ice-Point Method",
+      "fact": "Proper ice-water slush is 32°F at sea level.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-035",
+    "category": "nyfTemperature",
+    "question": "At sea level, which temperature is the reference when calibrating a thermometer in boiling water?",
+    "options": [
+      "212°F",
+      "180°F",
+      "200°F",
+      "220°F"
+    ],
+    "explanation": "The manual uses 212°F for the boiling-point calibration method at sea level. The stated altitude matters because the boiling temperature changes with elevation.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/rii/fpc-manual.pdf",
+      "locator": "PDF3, Boiling-Point Method",
+      "fact": "Boiling water at sea level provides a 212°F calibration reference.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-036",
+    "category": "nyfTemperature",
+    "question": "What is NYC's usual maximum storage temperature for smoked fish without a salt-based exception?",
+    "options": [
+      "38°F",
+      "32°F",
+      "41°F",
+      "45°F"
+    ],
+    "explanation": "Processed fish products must ordinarily remain at 38°F or below until service. The code specifies separate exceptions for certain sufficiently salted products; ordinary smoked fish does not use the general 41°F maximum.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(a)(3), PDF12",
+      "fact": "Processed fish products generally must remain at no more than 38°F until served.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-037",
+    "category": "nyfTemperature",
+    "question": "Food held using time alone is nearing its deadline. Which action would improperly extend its use?",
+    "options": [
+      "Refrigerating it to restart the clock",
+      "Serving it before the deadline",
+      "Discarding it at the deadline",
+      "Maintaining its original discard label"
+    ],
+    "explanation": "Food under time-only control cannot be returned to temperature control with the intent of extending its use. It must be served or discarded within the original permitted period.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.10(a), PDF14; 81.10(a)(5), PDF15",
+      "fact": "Food under time control must not return to temperature control to extend its use.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-038",
+    "category": "nyfTemperature",
+    "question": "Cold food using time control remains 68°F at its four-hour check. What is the total holding limit?",
+    "options": [
+      "6 hours from removal",
+      "4 hours from the check",
+      "6 hours from the check",
+      "8 hours from removal"
+    ],
+    "explanation": "Cold food that begins at 41°F or below may use a maximum six-hour period if it remains below 70°F at four hours. The check does not start a new holding period.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.10(a)(1)-(2), PDF14-15",
+      "fact": "The six-hour cold-food limit starts at removal; at four hours food must remain below 70°F.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-039",
+    "category": "nyfTemperature",
+    "question": "Food leaves compliant hot holding at 11 a.m. Under time-only control, when must unused food be discarded?",
+    "options": [
+      "3 p.m. that day",
+      "1 p.m. that day",
+      "5 p.m. that day",
+      "7 p.m. that day"
+    ],
+    "explanation": "Food removed from required hot holding may remain at ambient temperature for no more than four hours. Adding four hours to 11 a.m. gives 3 p.m.; unused food must then be discarded.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.10(a)(3),(5), PDF15",
+      "fact": "Hot food time control is limited to 4 hours after removal.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-040",
+    "category": "nyfTemperature",
+    "question": "Raw eggs await preparation at a preschool. Which holding arrangement complies with NYC requirements?",
+    "options": [
+      "Storage under refrigeration",
+      "Six-hour time-only labeling",
+      "Four-hour time-only labeling",
+      "Two-hour counter rotation"
+    ],
+    "explanation": "Time alone cannot control raw eggs held for foods prepared for children in preschool programs. The temperature requirements of Article 81 remain applicable.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.10(c)(1)(ii), PDF15",
+      "fact": "Time alone is prohibited for raw eggs held before preparation for infants and preschool children.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-041",
+    "category": "nyfTemperature",
+    "question": "Beyond removal and discard details, what measurement must appear on a six-hour time-control label?",
+    "options": [
+      "Time and temperature at four hours",
+      "Room temperature after one hour",
+      "Refrigerator setting at two hours",
+      "Cooking temperature at six hours"
+    ],
+    "explanation": "A six-hour label must include the time and food temperature measured four hours after removal from cold holding. The room temperature or refrigerator setting does not replace that food measurement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.10(b)(2), PDF15",
+      "fact": "Six-hour labeling includes time and temperature measured four hours after removal.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-042",
+    "category": "nyfTemperature",
+    "question": "How long must a time-control label stay on its container while the food remains in service?",
+    "options": [
+      "Until the food is served or discarded",
+      "Until its first temperature check",
+      "Until the next worker begins a shift",
+      "Until the container reaches the counter"
+    ],
+    "explanation": "Labels and markings must stay legible and remain on the container until the food is served or discarded. A shift change does not remove the need to track the original deadline.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.10(b)(3), PDF15",
+      "fact": "Labels must remain legible and attached until food is served or discarded.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-043",
+    "category": "nyfTemperature",
+    "question": "Which setting prohibits time-only holding for ready-to-eat food that would otherwise need refrigeration?",
+    "options": [
+      "Self-service salad buffet",
+      "Staffed restaurant plating station",
+      "Restaurant kitchen pass",
+      "Staffed indoor banquet kitchen"
+    ],
+    "explanation": "NYC prohibits time as the sole public health control for ready-to-eat potentially hazardous foods in self-service salad bars or buffets. Temperature control must continue in that setting.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.10(c)(2)(iv), PDF15",
+      "fact": "Self-service salad bars and buffets cannot use time alone for ready-to-eat PHF.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-044",
+    "category": "nyfTemperature",
+    "question": "Fish requiring parasite destruction will stay at -4°F before raw service. What minimum freezing period applies?",
+    "options": [
+      "7 days",
+      "24 hours",
+      "48 hours",
+      "3 days"
+    ],
+    "explanation": "One permitted method keeps the fish frozen and stored at -4°F for 168 hours, or seven days. Shorter periods require the different temperatures specified in the code.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(b)(1), PDF12",
+      "fact": "Freezing and storage at -4°F requires 168 hours (7 days).",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-045",
+    "category": "nyfTemperature",
+    "question": "Fish is frozen at -31°F, then stored at -4°F. What storage period completes this parasite-destruction method?",
+    "options": [
+      "24 hours",
+      "15 hours",
+      "6 hours",
+      "12 hours"
+    ],
+    "explanation": "The specified method combines freezing at -31°F with storage at -4°F for at least 24 hours. The 15-hour alternative requires storage at -31°F as well.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(b)(1), PDF12",
+      "fact": "Freezing at -31°F then storage at -4°F requires 24 hours.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-046",
+    "category": "nyfTemperature",
+    "question": "What feeding condition must be met for net-pen salmon to qualify for the raw-service freezing exemption?",
+    "options": [
+      "Formulated feed without infective parasites",
+      "Live feed caught near the pens",
+      "Any feed approved by the restaurant",
+      "Wild fish supplied without processing"
+    ],
+    "explanation": "The farm-raised fish exception requires the specified net-pen or land-based rearing and formulated feed containing no live parasites infective to the fish. Being farm-raised alone does not establish this exemption.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.09(b)(2)(C), PDF12",
+      "fact": "Aquacultured fish must have specified rearing and formulated feed without live infective parasites for the exception.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-047",
+    "category": "nyfTemperature",
+    "question": "When must the probe thermocouple be calibrated for cook-chill or sous-vide processing under NYC requirements?",
+    "options": [
+      "Before every batch",
+      "At each month's start",
+      "After every tenth batch",
+      "At each battery change"
+    ],
+    "explanation": "Cook-chill and sous-vide thermometers must be calibrated before each batch process. Additional calibration is required according to manufacturer instructions and when accuracy may have been compromised.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.12(g)(1), PDF18",
+      "fact": "Cook-chill/sous-vide thermocouples require calibration before every batch process.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "NYCF-TMP-048",
+    "category": "nyfTemperature",
+    "question": "ROP refrigeration continuously logs time and temperature. How often must staff visually check that system operates properly?",
+    "options": [
+      "Twice each day",
+      "Once each day",
+      "Once each week",
+      "Twice each week"
+    ],
+    "explanation": "Reduced-oxygen packaged food must be held in a refrigeration unit with continuous electronic time-and-temperature monitoring. Staff must also visually examine the system for proper operation twice daily.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/about/healthcode/health-code-article81.pdf",
+      "locator": "81.12(d)(5), PDF17",
+      "fact": "ROP refrigeration requires continuous electronic monitoring and visual checks twice daily.",
+      "fetched": "2026-11-29"
+    }
   }
 ]

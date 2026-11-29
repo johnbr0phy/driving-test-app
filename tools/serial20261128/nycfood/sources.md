@@ -38,3 +38,5 @@ The manual's eight-allergen list is outdated. NYC Health's newer Food Safety Upd
 Article 81 includes the adopted §81.55 modification-request update effective July 13, 2025: https://rules.cityofnewyork.us/rule/amendment-of-health-code-provisions-relating-to-requests-for-modification/
 
 A FY2026 regulatory agenda proposing future FDA Food Code alignment is not proof of adoption. No pending proposal was used to change the NYC temperature rules.
+
+Current Article 81 also controls two older-manual conflicts: microwave reheating reaches 165°F followed by two covered standing minutes (§81.09(d)(1)), rather than the manual's 190°F; rapid-cooling shallow containers are less than four inches high (§81.09(e)(1)(A)). These current provisions were checked directly on 2026-11-29.

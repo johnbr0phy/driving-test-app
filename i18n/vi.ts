@@ -3357,6 +3357,14 @@ export const vi: TranslationKeys = {
     sgm8Planning: "Investment considerations",
     sgm8Trusts: "Unit trusts",
     sgm8Products: "Fund products",
+    // Florida Life Agent (2-14)
+    flLifeProducts: "Life Policies and Annuities",
+    flLifeProvisions: "Riders and Policy Provisions",
+    flLifeApplications: "Applications and Contracts",
+    flLifeUnderwriting: "Underwriting and Delivery",
+    flLifeRetirement: "Retirement and Tax Concepts",
+    flLifeCommon: "Florida Agent Duties and Ethics",
+    flLifeState: "Florida Life and Annuity Law",
     // Florida Health Agent
     cslbOrganization: "Business Organization and Licensing",
     cslbFinances: "Business Finances",

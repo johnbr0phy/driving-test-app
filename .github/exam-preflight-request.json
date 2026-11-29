@@ -1,21 +1,20 @@
 {
-  "commit": "2499b72d3e8d07083f40e86303f13a2ff045d2fd",
-  "tree": "1d177057d898deb82e3dee54a987397260a95fef",
+  "commit": "e8c796f1f5fb8d200c74287af4c4c12170f63827",
+  "tree": "c586dd8275ed00dac7f73369c20daf8f737821e6",
   "exams": [
     {
-      "id": "cslblaw",
+      "id": "flpersonal",
       "engine": "v1",
       "lang": "en",
       "pools": {
-        "cslbOrganization": 28,
-        "cslbFinances": 28,
-        "cslbEmployment": 40,
-        "cslbInsuranceLiens": 24,
-        "cslbContracts": 40,
-        "cslbPublicWorks": 12,
-        "cslbSafety": 28
+        "flpProperty": 20,
+        "flpCasualty": 28,
+        "flpConcepts": 56,
+        "flpProvisions": 48,
+        "flpCommonLaw": 28,
+        "flpPersonalLaw": 20
       }
     }
   ],
-  "captureOnly": false
+  "captureOnly": true
 }

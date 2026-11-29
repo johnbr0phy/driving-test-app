@@ -1,0 +1,56 @@
+[
+  {
+    "questionId": "MOTB-GDE-001",
+    "category": "motbGuide",
+    "question": "Which term describes stopping an MOT because the station's brake tester unexpectedly breaks down?",
+    "options": [
+      "Aborted test",
+      "Abandoned test",
+      "Refusal to test",
+      "Partial retest"
+    ],
+    "explanation": "The MOT testing guide uses abort for a problem with the station equipment or tester. Abandonment concerns a vehicle that becomes unsafe to continue testing or has items that cannot be examined.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-testing-guide/h-documentation",
+      "locator": "VT30 - Refusal of an MOT test certificate",
+      "fetched": "2026-11-29",
+      "fact": "A test stopped because of VTS equipment or tester problems is aborted."
+    }
+  },
+  {
+    "questionId": "MOTB-GDE-002",
+    "category": "motbGuide",
+    "question": "Who must repeat an MOT when an unexpected road test exceeds the tester's driving entitlement?",
+    "options": [
+      "Appropriately licensed tester, in full",
+      "Current tester, with a licensed driver",
+      "Licensed colleague, road portion only",
+      "Current tester, after a static substitute"
+    ],
+    "explanation": "The MOT testing guide requires the test to be aborted and repeated in full by a tester with the appropriate driving licence. Handing over just the road test does not meet that requirement.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-testing-guide/e-tester",
+      "locator": "Restricted driving licences for tester",
+      "fetched": "2026-11-29",
+      "fact": "If a necessary road test emerges beyond the tester's licence entitlement, abort and repeat the full test with an appropriately licensed tester."
+    }
+  },
+  {
+    "questionId": "MOTB-GDE-003",
+    "category": "motbGuide",
+    "question": "At the original testing station, what alternative can establish entitlement to a duplicate MOT certificate?",
+    "options": [
+      "Presenting the vehicle concerned",
+      "Producing its insurance schedule",
+      "Showing the keeper's driving licence",
+      "Providing its current service record"
+    ],
+    "explanation": "The MOT testing guide permits presentation of the vehicle at the original VTS as an alternative proof of entitlement. The normal document route uses the test number or V5C reference with the registration mark.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-testing-guide/h-documentation",
+      "locator": "Duplication of test documentation",
+      "fetched": "2026-11-29",
+      "fact": "At the original VTS, presenting the subject vehicle may establish the right to a duplicate certificate."
+    }
+  }
+]

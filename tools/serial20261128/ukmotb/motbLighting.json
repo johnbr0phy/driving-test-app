@@ -1,0 +1,56 @@
+[
+  {
+    "questionId": "MOTB-LGT-001",
+    "category": "motbLighting",
+    "question": "What evidence supports an approved LED replacement in a 2014 car's existing halogen headlamp?",
+    "options": [
+      "Corresponding manufacturer approval sticker",
+      "Original lamp's existing approval mark",
+      "Supplier invoice identifying the bulb",
+      "Installer beam-alignment certificate"
+    ],
+    "explanation": "The MOT inspection manual accepts an LED replacement approved for that lamp when the corresponding manufacturer-issued sticker meets the stated requirements. An invoice or the original lamp marking does not replace that evidence.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+      "locator": "4.1.4, Headlamp conversions and replacement light sources",
+      "fetched": "2026-11-29",
+      "fact": "A compatible approved LEDr replacement may be accepted with its required corresponding manufacturer-issued approval sticker."
+    }
+  },
+  {
+    "questionId": "MOTB-LGT-002",
+    "category": "motbLighting",
+    "question": "Which colours may front fog lamps emit on a car first used in 2022?",
+    "options": [
+      "White or yellow",
+      "White or amber",
+      "Amber or red",
+      "Yellow or red"
+    ],
+    "explanation": "The current MOT inspection manual permits white or yellow front fog lamps. Rear fog lamps must emit red light.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+      "locator": "4.5.1 and 4.5.4, emitted colours",
+      "fetched": "2026-11-29",
+      "fact": "Front fog lamps may emit white or yellow light; rear fog lamps emit red."
+    }
+  },
+  {
+    "questionId": "MOTB-LGT-003",
+    "category": "motbLighting",
+    "question": "A daytime running lamp extinguishes when its adjacent direction indicator flashes. How is this treated?",
+    "options": [
+      "Permitted switching behaviour",
+      "Minor fault in lamp operation",
+      "Major fault in indicator switching",
+      "Permitted only on pre-2018 cars"
+    ],
+    "explanation": "The MOT inspection manual permits a daytime running lamp to switch off while the indicator on that side operates. This behaviour alone is not a defect.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/4-lamps-reflectors-and-electrical-equipment",
+      "locator": "4.2.3, Daytime running lamps",
+      "fetched": "2026-11-29",
+      "fact": "A DRL may switch off when the same-side indicator operates."
+    }
+  }
+]

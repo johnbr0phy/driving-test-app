@@ -1,0 +1,146 @@
+[
+  {
+    "questionId": "MOTB-INS-001",
+    "category": "motbInspection",
+    "question": "Which tyre grooves are excluded when assessing the depth of the tread pattern?",
+    "options": [
+      "Shallower secondary grooves and sipes",
+      "Primary grooves across the centre",
+      "Grooves containing wear indicators",
+      "Primary grooves around the circumference"
+    ],
+    "explanation": "The MOT inspection manual excludes secondary grooves or sipes that were shallower than primary grooves when new. Grooves containing tread-wear indicators are primary grooves.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+      "locator": "5.2.3, Tread depth, primary and secondary grooves",
+      "fetched": "2026-11-29",
+      "fact": "Secondary grooves and sipes shallower than primary grooves when new are not considered when assessing tread depth."
+    }
+  },
+  {
+    "questionId": "MOTB-INS-002",
+    "category": "motbInspection",
+    "question": "A 12mm tyre cut reveals cord when gently opened. What determines the outcome?",
+    "options": [
+      "Visible cord requires rejection",
+      "Length below 25mm permits acceptance",
+      "Section width sets the decision alone",
+      "Depth matters only if the tyre bulges"
+    ],
+    "explanation": "The MOT inspection manual requires rejection when cord can be seen after a cut is opened without further damage, regardless of its length. The size threshold is relevant to the separate case where cord can be felt but not seen.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+      "locator": "5.2.3, Condition and fitment, cut-assessment criteria",
+      "fetched": "2026-11-29",
+      "fact": "Visible exposed ply or cord requires failure irrespective of cut size."
+    }
+  },
+  {
+    "questionId": "MOTB-INS-003",
+    "category": "motbInspection",
+    "question": "Where must a modern five-seat car tyre maintain at least 1.6mm of primary tread?",
+    "options": [
+      "Central three-quarters, full circumference",
+      "Full width, at three equidistant points",
+      "Central half, around the full circumference",
+      "Any three-quarters, excluding the shoulders"
+    ],
+    "explanation": "The MOT inspection manual requires at least 1.6mm in the primary grooves across the central three-quarters and around the entire circumference. An arbitrary three-quarter band is not the rule for this vehicle.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+      "locator": "5.2.3, Tread depth, vehicles requiring 1.6mm",
+      "fetched": "2026-11-29",
+      "fact": "Relevant passenger-car primary tread must be at least 1.6mm across the central three-quarters around the full circumference."
+    }
+  },
+  {
+    "questionId": "MOTB-INS-004",
+    "category": "motbInspection",
+    "question": "When lowering a jacked vehicle, which observation requires rejection for an insecure coil spring?",
+    "options": [
+      "Failure to return to its proper seat",
+      "Coils separating as the axle drops",
+      "Compression as vehicle weight returns",
+      "Movement while the wheel hangs free"
+    ],
+    "explanation": "The MOT inspection manual checks whether the spring locates correctly when the suspension returns to its normal running position. Movement during unloading does not by itself establish insecure attachment.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+      "locator": "5.3.1, Springs, security during jacking and lowering",
+      "fetched": "2026-11-29",
+      "fact": "Reject a coil spring that does not correctly locate when the suspension returns to its normal running position."
+    }
+  },
+  {
+    "questionId": "MOTB-INS-005",
+    "category": "motbInspection",
+    "question": "What finding justifies rejecting a rubber suspension bush rather than accepting its designed compliance?",
+    "options": [
+      "Serious breakdown of its bonded material",
+      "Visible elastic movement under leverage",
+      "Lateral movement with suspension unloaded",
+      "Movement exceeding that of a metal joint"
+    ],
+    "explanation": "The MOT inspection manual allows designed compliance in rubber or synthetic bushes. Rejection requires visible serious deterioration of the bonding or flexible material.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+      "locator": "5.3.4, Suspension joints, pins and bushes",
+      "fetched": "2026-11-29",
+      "fact": "Rubber or synthetic bushes are rejected for visible serious deterioration, not simply designed compliance."
+    }
+  },
+  {
+    "questionId": "MOTB-INS-006",
+    "category": "motbInspection",
+    "question": "A suspension joint cover is severely deteriorated but still excludes dirt. What category applies?",
+    "options": [
+      "Minor defect",
+      "Major defect",
+      "Dangerous defect",
+      "Advisory only"
+    ],
+    "explanation": "The MOT inspection manual lists severe deterioration as minor while a missing cover, or one that no longer excludes dirt, is major. The question specifies that the protective function remains.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/5-axles-wheels-tyres-and-suspension",
+      "locator": "5.3.4(b)(i)-(ii), suspension joint dust cover",
+      "fetched": "2026-11-29",
+      "fact": "A severely deteriorated suspension joint dust cover is minor; missing or ineffective protection is major."
+    }
+  },
+  {
+    "questionId": "MOTB-INS-007",
+    "category": "motbInspection",
+    "question": "Which emissions standard applies to a 1999 car fitted with a proven 1993 replacement engine?",
+    "options": [
+      "Standard for the engine's age",
+      "Standard for the vehicle's first use",
+      "Standard at the replacement date",
+      "Current default catalyst limits"
+    ],
+    "explanation": "For a vehicle first used before 1 September 2002, the MOT inspection manual applies the older engine's standard when its age is proved. The vehicle-age rule applies to vehicles first used on or after that date.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/8-nuisance",
+      "locator": "8.2.1.2, Vehicles fitted with a different engine",
+      "fetched": "2026-11-29",
+      "fact": "A pre-September 2002 vehicle with a proven older replacement engine uses the emissions standards applicable to that engine."
+    }
+  },
+  {
+    "questionId": "MOTB-INS-008",
+    "category": "motbInspection",
+    "question": "How are smoke readings from two genuinely separate diesel exhaust systems combined for assessment?",
+    "options": [
+      "Mean of both tailpipe readings",
+      "Higher tailpipe reading alone",
+      "Lower reading after repeating it",
+      "Sum of both readings without adjustment"
+    ],
+    "explanation": "The MOT inspection manual requires testing both tailpipes and averaging the readings. A balance tube between otherwise separate systems does not change that treatment.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/8-nuisance",
+      "locator": "8.2.2.2, dual exhaust systems",
+      "fetched": "2026-11-29",
+      "fact": "For a diesel dual exhaust system, repeat the smoke test and average the tailpipe readings."
+    }
+  }
+]

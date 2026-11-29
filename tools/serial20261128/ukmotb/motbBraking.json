@@ -1,0 +1,56 @@
+[
+  {
+    "questionId": "MOTB-BRK-001",
+    "category": "motbBraking",
+    "question": "An AWD vehicle requires a roller parking-brake test. Which mode must an ATL tester use?",
+    "options": [
+      "Manual mode",
+      "Automatic axle sequence",
+      "Applied-brake mode on every vehicle",
+      "Service-brake efficiency mode"
+    ],
+    "explanation": "The MOT inspection manual requires ATL roller testers to operate in manual mode for 4WD/AWD vehicles requiring this parking-brake test. Applied parking-brake testing is a separate approved procedure.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+      "locator": "1.4.1, Performance, 4WD/AWD vehicles",
+      "fetched": "2026-11-29",
+      "fact": "ATL roller brake testers must use manual mode for 4WD/AWD vehicles required to undergo roller parking-brake testing."
+    }
+  },
+  {
+    "questionId": "MOTB-BRK-002",
+    "category": "motbBraking",
+    "question": "Below what remaining thickness is a brake pad classified as dangerous because of wear?",
+    "options": [
+      "1.5mm remaining",
+      "1.0mm remaining",
+      "2.0mm remaining",
+      "3.0mm remaining"
+    ],
+    "explanation": "The MOT inspection manual classifies a pad or lining worn below 1.5mm as dangerous. Reaching a wear indicator is separately listed as a major defect.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+      "locator": "1.1.13(a)(ii), Brake linings and pads",
+      "fetched": "2026-11-29",
+      "fact": "Brake lining or pad thickness below 1.5mm is a dangerous defect."
+    }
+  },
+  {
+    "questionId": "MOTB-BRK-003",
+    "category": "motbBraking",
+    "question": "Which flexible-brake-hose defect is classified as dangerous rather than major during the inspection?",
+    "options": [
+      "Hydraulic fluid leaking at a connection",
+      "Hose wall bulging under pressure",
+      "Hose material becoming porous",
+      "Ferrule corrosion with no failure risk"
+    ],
+    "explanation": "The MOT inspection manual categorises hydraulic leakage from a hose or its connection as dangerous. Bulging, porosity and excessive ferrule corrosion without likely failure are major defects.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/1-brakes",
+      "locator": "1.1.12(c)(ii), (d), (e), (f)",
+      "fetched": "2026-11-29",
+      "fact": "Hydraulic hose or connection leakage is dangerous; bulging, porosity and excessive ferrule corrosion without likely failure are major."
+    }
+  }
+]

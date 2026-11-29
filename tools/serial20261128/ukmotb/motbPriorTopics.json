@@ -1,0 +1,56 @@
+[
+  {
+    "questionId": "MOTB-PRV-001",
+    "category": "motbPriorTopics",
+    "question": "Which MOT class applies to a zero-emission goods vehicle with a 4,000kg design gross weight?",
+    "options": [
+      "Class 7",
+      "Class 4",
+      "Class 5",
+      "Outside these MOT classes"
+    ],
+    "explanation": "The current MOT inspection manual includes zero-emission goods vehicles over 3,500kg and up to 4,250kg in Class 7. The definition excludes combustion-engine hybrids and range extenders.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+      "locator": "Vehicle classifications, Class 7; zero emission vehicle definition",
+      "fetched": "2026-11-29",
+      "fact": "Zero-emission goods vehicles with DGW from 3,501kg to 4,250kg inclusive are Class 7."
+    }
+  },
+  {
+    "questionId": "MOTB-PRV-002",
+    "category": "motbPriorTopics",
+    "question": "How are additional disabled-driver controls treated when they leave the standard vehicle equipment unaffected?",
+    "options": [
+      "Outside test scope; report observed defects",
+      "Tested as replacements for standard controls",
+      "Tested only during a mandatory road test",
+      "Included only with an adaptation certificate"
+    ],
+    "explanation": "The MOT inspection manual excludes these additional controls from testable items but requires observed defects to be reported to the presenter. Controls that replace or affect standard equipment are inspected normally.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/introduction",
+      "locator": "16. Disabled driver's controls",
+      "fetched": "2026-11-29",
+      "fact": "Additional disabled-driver controls not adversely affecting standard equipment are not testable; observed defects are reported."
+    }
+  },
+  {
+    "questionId": "MOTB-PRV-003",
+    "category": "motbPriorTopics",
+    "question": "What joint is required for a structural steel patch laid over an existing panel?",
+    "options": [
+      "Continuous seam weld",
+      "Spaced plug welds",
+      "Original-pattern spot welds",
+      "Intermittent stitch welds"
+    ],
+    "explanation": "The MOT inspection manual requires continuous seam welding for patch repairs of this kind. Spot, stitch or plug welding can replace original spot welding only when the original panel or section has been removed.",
+    "source": {
+      "url": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/appendix-a-structural-integrity-and-corrosion",
+      "locator": "10. Acceptable methods of repair",
+      "fetched": "2026-11-29",
+      "fact": "Overlay patch repairs require continuous seam welding; the original-panel replacement exception permits specified alternative welds."
+    }
+  }
+]

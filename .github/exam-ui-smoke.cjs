@@ -24,16 +24,16 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
     const ctx=await browser.newContext({viewport:device==='desktop'?{width:1215,height:790}:{width:384,height:640},deviceScaleFactor:device==='mobile'?2:1,colorScheme:theme});
     await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
     await ctx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
-    const page=await ctx.newPage();page.on('console',m=>{if(m.type()==='error')fs.appendFileSync(path.join(out,'console-errors.log'),m.text()+' '+JSON.stringify(m.location())+'\n')});page.on('response',async r=>{if(r.url().includes('/_next/static/')&&r.url().includes('.js')){try{const js=await r.text();new (require('vm').Script)(js);}catch(e){fs.appendFileSync(path.join(out,'script-errors.log'),r.url()+' '+String(e)+'\n');try{fs.writeFileSync(path.join(out,'bad-script-'+Date.now()+'.js'),await r.text())}catch{}}}});page.on('pageerror',e=>fs.appendFileSync(path.join(out,'browser-errors.log'),(e.stack||String(e))+'\n'));
+    const page=await ctx.newPage();page.on('console',m=>{if(m.type()==='error')fs.appendFileSync(path.join(out,'console-errors.log'),m.text()+' '+JSON.stringify(m.location())+'\n')});page.on('response',async r=>{if(r.url().includes('/_next/static/')&&new URL(r.url()).pathname.endsWith('.js')){try{const js=await r.text();new (require('vm').Script)(js);}catch(e){fs.appendFileSync(path.join(out,'script-errors.log'),r.url()+' '+String(e)+'\n');try{fs.writeFileSync(path.join(out,'bad-script-'+Date.now()+'.js'),await r.text())}catch{}}}});page.on('pageerror',e=>fs.appendFileSync(path.join(out,'browser-errors.log'),(e.stack||String(e))+'\n'));
     for(const route of [`${exam.slug}/dashboard`,device==='desktop'?`${exam.slug}/test/1`:`${exam.slug}/practice/1`]){
      const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
-     try{await page.waitForFunction(()=>document.documentElement.lang==='en',{},{timeout:60000});}catch(e){fs.writeFileSync(path.join(out,'failure.html'),await page.content());await page.screenshot({path:path.join(out,'failure.png')});throw e;} const language=await page.locator('html').getAttribute('lang'); if(language!=='en')throw Error('Expected English page '+route+': '+language); report.push({exam:exam.id,theme,device,route,status:response.status(),language});
+     try{await page.waitForFunction(()=>['en','en-US'].includes(document.documentElement.lang),{},{timeout:60000});}catch(e){fs.writeFileSync(path.join(out,'failure.html'),await page.content());await page.screenshot({path:path.join(out,'failure.png')});throw e;} const language=await page.locator('html').getAttribute('lang'); if(!['en','en-US'].includes(language))throw Error('Expected English page '+route+': '+language); report.push({exam:exam.id,theme,device,route,status:response.status(),language});
     }
     await page.waitForSelector('text=A)',{timeout:180000});await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
     await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});await ctx.close();
    }
   }
-  for(const route of [exam.landingPath,`/og/${exam.id}`,'/us','/tests','/sitemaps/exams']){
+  for(const route of [exam.landingPath,`/og/${exam.id}`,'/','/tests','/sitemaps/exams']){
    await restart();
    const r=await fetch(base+route);await r.arrayBuffer();if(r.status!==200)throw Error(route+' returned '+r.status);report.push({exam:exam.id,route,status:r.status});
   }

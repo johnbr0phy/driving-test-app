@@ -84,5 +84,872 @@
       "S-12 PDF pp24,69"
     ],
     "sourceFact": "An alarm retarding device prevents false alarms when temporary supply-pressure surges lift the alarm-check valve clapper."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C01",
+    "question": "How can an independent second water source improve sprinkler protection during a supply interruption?",
+    "key": "Provide a backup during an outage",
+    "distractors": [
+      "Reduce the needed discharge flow",
+      "Replace individual control valves",
+      "Increase the tank refill interval"
+    ],
+    "explanation": "The FDNY S-12 guide explains that a primary supply may become unavailable or lose capacity. A second source offers redundancy; it does not reduce the water needed to control a fire.",
+    "sourcePages": [
+      "S-12 PDF p33"
+    ],
+    "sourceFact": "A secondary supply can compensate when the primary water supply is unavailable or its pressure or volume falls."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C02",
+    "question": "Which pair determines whether a water source can adequately supply an operating sprinkler system?",
+    "key": "Available flow and pressure",
+    "distractors": [
+      "Tank size and age",
+      "Pipe size and supply height",
+      "Valve rating and inlet pressure"
+    ],
+    "explanation": "The FDNY S-12 guide requires enough water at an acceptable pressure. A supply can have adequate pressure but still lack sufficient flow for the system.",
+    "sourcePages": [
+      "S-12 PDF p33"
+    ],
+    "sourceFact": "Water supply adequacy depends on having enough water at acceptable pressure."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C03",
+    "question": "Which tool operates the non-indicating municipal supply valve inside a recessed sidewalk box?",
+    "key": "Special curb key",
+    "distractors": [
+      "Valve handwheel",
+      "Pipe wrench",
+      "Sprinkler wrench"
+    ],
+    "explanation": "The FDNY S-12 guide describes the curb valve as a non-indicating control valve operated with a special key wrench. Its sidewalk box provides access to the operating nut.",
+    "sourcePages": [
+      "S-12 PDF p33"
+    ],
+    "sourceFact": "The non-indicating curb valve is located in a recessed sidewalk box and operated with a special key wrench."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C04",
+    "question": "Which detail belongs in a control-valve record along with its location and opening direction?",
+    "key": "Turns needed to open it",
+    "distractors": [
+      "Maximum flow rate",
+      "Nominal pipe diameter",
+      "Required discharge pressure"
+    ],
+    "explanation": "The FDNY S-12 guide lists the number of turns to open a valve among its records. This documents how that valve operates, rather than an alarm or tank setting.",
+    "sourcePages": [
+      "S-12 PDF p33"
+    ],
+    "sourceFact": "A valve record includes exact location, installation date, make, opening direction, opening turn count and maintenance."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C05",
+    "question": "Where does a post-indicator valve show whether its internal gate is open or closed?",
+    "key": "Position display window",
+    "distractors": [
+      "Pressure gauge on the riser",
+      "Direction arrow on the cap",
+      "Color band around the handle"
+    ],
+    "explanation": "The FDNY S-12 guide describes an opening in the post that displays the valve position. A riser gauge shows pressure, which is not the post indicator reading.",
+    "sourcePages": [
+      "S-12 PDF p33"
+    ],
+    "sourceFact": "A post-indicator valve displays open or closed position through a telltale opening in the post."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C06",
+    "question": "What does a fully extended stem indicate on an intact OS&Y sprinkler control valve?",
+    "key": "Open gate",
+    "distractors": [
+      "Shut gate",
+      "Midstroke",
+      "Travel stop reached"
+    ],
+    "explanation": "The FDNY S-12 guide identifies a fully extended OS&Y stem with the open position. A stem all the way in indicates the closed position.",
+    "sourcePages": [
+      "S-12 PDF p34"
+    ],
+    "sourceFact": "An OS&Y valve is open with its stem all the way out and closed with its stem all the way in."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C07",
+    "question": "How do sectional control valves limit lost sprinkler protection during properly authorized repair work?",
+    "key": "Isolate the affected area",
+    "distractors": [
+      "Bypass damaged heads",
+      "Boost other risers",
+      "Drain the whole system"
+    ],
+    "explanation": "The FDNY S-12 guide describes closing the supply to the section being repaired while leaving other sections supplied. The valves do not create a bypass around damaged heads.",
+    "sourcePages": [
+      "S-12 PDF p34"
+    ],
+    "sourceFact": "Indicating control valves can shut off only the sections being repaired while the rest remains supplied."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C08",
+    "question": "Where must the sign locating a sidewalk sprinkler shutoff box be conspicuously posted?",
+    "key": "Exterior wall opposite the box",
+    "distractors": [
+      "Inside the pump-room doorway",
+      "Beside the nearest street hydrant",
+      "On the basement riser placard"
+    ],
+    "explanation": "NYC Fire Code 903.5.4 places the sign on the exterior wall directly opposite the sidewalk box. Its wording identifies the shutoff valve and the distance from the sign.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter 9 PDF p17; 903.5.4"
+    ],
+    "sourceFact": "FC903.5.4 requires conspicuous exterior-wall signage directly opposite the sidewalk sprinkler control-valve box."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C09",
+    "question": "What is the purpose of the exterior fire department connection on a sprinkler system?",
+    "key": "Admit supplemental pumper water",
+    "distractors": [
+      "Drain the system after testing",
+      "Measure available municipal flow",
+      "Refill the air-maintenance tank"
+    ],
+    "explanation": "The FDNY S-12 guide defines the connection as the means for the fire department to add water to the system. It supplements the existing supply rather than serving as the main drain.",
+    "sourcePages": [
+      "S-12 PDF p22,34,35"
+    ],
+    "sourceFact": "The fire department connection permits pumping supplemental water into the sprinkler system."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C10",
+    "question": "What cap color identifies a connection serving only a nonautomatic sprinkler system in NYC?",
+    "key": "Silver",
+    "distractors": [
+      "Green",
+      "Yellow",
+      "Red"
+    ],
+    "explanation": "NYC Fire Code 912.4.1 requires silver caps for a connection serving only a nonautomatic sprinkler system. Green identifies automatic sprinklers; the current requirement specifies the caps.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter 9 PDF p46,47; 912.4.1"
+    ],
+    "sourceFact": "FC912.4.1(3) specifies silver caps and SPRINKLER identification for connections serving only nonautomatic sprinkler systems."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C11",
+    "question": "Absent an approved exception, what clear working-space width is required at a fire department connection?",
+    "key": "36 inches",
+    "distractors": [
+      "24 inches",
+      "48 inches",
+      "78 inches"
+    ],
+    "explanation": "NYC Fire Code 912.3.2 requires at least 36 inches of width and depth, with 78 inches of height. The height requirement is not the required width.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter 9 PDF p46; 912.3.2"
+    ],
+    "sourceFact": "FC912.3.2 requires FDC working space at least36 inches wide,36 inches deep and78 inches high unless otherwise required or approved."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C13",
+    "question": "Why does the horizontal ball drip drain piping outside the lower check valve after pumping?",
+    "key": "Prevent blockage from freezing",
+    "distractors": [
+      "Keep the tank water level steady",
+      "Prevent reverse flow to the tank",
+      "Maintain pressure for the gong"
+    ],
+    "explanation": "The FDNY S-12 guide explains that the ball drip opens when pumper pressure stops so trapped water can drain. This protects the connection from freezing; the check valve performs the backflow function.",
+    "sourcePages": [
+      "S-12 PDF p20,35"
+    ],
+    "sourceFact": "The horizontal automatic ball drip drains piping between the lower check valve and FDC after pressure ceases, preventing freezing."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C15",
+    "question": "What drives water from an adequately elevated gravity tank into sprinkler piping without a distribution pump?",
+    "key": "Weight of the stored water",
+    "distractors": [
+      "Air compressed in the tank",
+      "Refill pump suction",
+      "Alarm-valve pressure"
+    ],
+    "explanation": "The FDNY S-12 guide explains that gravity supplies the sprinkler piping from the elevated tank. A fill pump may replenish storage, but it is not required to drive this discharge.",
+    "sourcePages": [
+      "S-12 PDF p35,47"
+    ],
+    "sourceFact": "A gravity tank delivers water through the sprinkler system by gravity without distribution pumping equipment."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C16",
+    "question": "What normally starts and stops a gravity-tank fill pump as the stored water level changes?",
+    "key": "Float controls",
+    "distractors": [
+      "Riser switches",
+      "Overflow pipe",
+      "Alarm valve trim"
+    ],
+    "explanation": "The FDNY S-12 guide describes floats starting the fill pump at a low level and stopping it at the desired level. Overflow piping handles excess water if that control fails.",
+    "sourcePages": [
+      "S-12 PDF p47"
+    ],
+    "sourceFact": "Gravity-tank floats start the fill pump when water is low and stop it at the desired level."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C17",
+    "question": "Which tank feature carries away excess water if gravity-tank filling fails to stop?",
+    "key": "Overflow pipe",
+    "distractors": [
+      "Supply riser",
+      "Suction screen",
+      "Air relief port"
+    ],
+    "explanation": "The FDNY S-12 guide identifies an overflow pipe as the route for excess tank water when floats fail to stop filling. The system supply riser has a different function.",
+    "sourcePages": [
+      "S-12 PDF p47"
+    ],
+    "sourceFact": "Gravity-tank overflow piping drains excess water when the floats fail to stop the fill pump."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C18",
+    "question": "Which parts require freeze protection when an exposed gravity-tank installation faces low outdoor temperatures?",
+    "key": "Tank and associated piping",
+    "distractors": [
+      "Tank roof and ladder",
+      "Fill-pump controller",
+      "Level-alarm wiring"
+    ],
+    "explanation": "The FDNY S-12 guide calls for heating or insulation that prevents water in the tank and connected piping from freezing. Protecting only controls would leave the stored water and supply path vulnerable.",
+    "sourcePages": [
+      "S-12 PDF p47,48"
+    ],
+    "sourceFact": "All parts of a gravity tank and its water supply piping need insulation or heating against freezing."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C19",
+    "question": "Why is heavy ice buildup on the exterior of an elevated gravity tank hazardous?",
+    "key": "Added load can weaken supports",
+    "distractors": [
+      "Ice expands the water",
+      "Freezing raises line pressure",
+      "Meltwater overfills the tank"
+    ],
+    "explanation": "The FDNY S-12 guide warns that ice weight can weaken tank supports and cause collapse. Falling ice is another hazard, even when water inside the tank remains liquid.",
+    "sourcePages": [
+      "S-12 PDF p48"
+    ],
+    "sourceFact": "Ice buildup adds weight that can weaken tank supports; falling icicles can cause injury or damage."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C20",
+    "question": "What is the direct fire-protection consequence of a gravity tank remaining below its required water level?",
+    "key": "Inadequate reserve during discharge",
+    "distractors": [
+      "Excess flow through all closed heads",
+      "Immediate opening of the drain valve",
+      "Reduced sensitivity of heat elements"
+    ],
+    "explanation": "The FDNY S-12 guide stresses maintaining enough stored water to supply sprinklers during a fire. A low tank level reduces available supply; it does not change a sprinkler thermal element.",
+    "sourcePages": [
+      "S-12 PDF p48"
+    ],
+    "sourceFact": "A gravity tank needs its required water supply to feed the sprinkler system during a fire."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C21",
+    "question": "What pushes stored water from a pressure tank into the sprinkler system during discharge?",
+    "key": "Compressed air",
+    "distractors": [
+      "Vent suction",
+      "Fill-pump rotation",
+      "Alarm-clapper weight"
+    ],
+    "explanation": "The FDNY S-12 guide explains that compressed air forces water from a pressure tank. This discharge principle differs from the elevation head of a gravity tank.",
+    "sourcePages": [
+      "S-12 PDF p36,45"
+    ],
+    "sourceFact": "Compressed air in a pressure tank permits forceful discharge of stored water into the sprinkler system."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C22",
+    "question": "A stabilized pressure-tank gauge reads below the system design level; what does FDNY require?",
+    "key": "Immediate corrective action",
+    "distractors": [
+      "Next annual service",
+      "Drain to a lower mark",
+      "Change the alarm setting"
+    ],
+    "explanation": "FDNY Rule 901-02(c)(4) requires immediate correction when water is below the design level. Two-thirds is a common level, but the system design controls the required setting.",
+    "sourcePages": [
+      "FDNY Rules July 2026 PDF p413; 901-02(c)(4); printed page 418"
+    ],
+    "sourceFact": "Rule901-02(c)(4) specifies the2/3 level or system design level and immediate correction below design."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C23",
+    "question": "After excess water is drained from a sprinkler pressure tank, what air-pressure target applies?",
+    "key": "System design pressure",
+    "distractors": [
+      "City static pressure",
+      "Pump discharge rating",
+      "Relief-valve opening pressure"
+    ],
+    "explanation": "FDNY Rule 901-02(c)(5) requires introducing compressed air until the design air pressure is obtained. It does not substitute a universal pressure for the actual system design.",
+    "sourcePages": [
+      "FDNY Rules July 2026 PDF p413; 3RCNY901-02(c)(5)"
+    ],
+    "sourceFact": "Rule901-02(c)(5) requires restoring pressure-tank air to design pressure after excess water is drained to design level."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C24",
+    "question": "What limits how long a pressure tank can supply water before another source is needed?",
+    "key": "Finite stored water volume",
+    "distractors": [
+      "Number of supervisory switches",
+      "Diameter of the glass gauge",
+      "Length of the air supply line"
+    ],
+    "explanation": "The FDNY S-12 guide identifies limited stored water as an important pressure-tank constraint. Adequate initial pressure does not make the water supply unlimited.",
+    "sourcePages": [
+      "S-12 PDF p36,45"
+    ],
+    "sourceFact": "Pressure tanks store a limited amount of water, an important limitation on their use as a supply."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C25",
+    "question": "What does the settling basin at the bottom of a sprinkler pressure tank help prevent?",
+    "key": "Sediment entering distribution piping",
+    "distractors": [
+      "Compressed air reaching design pressure",
+      "Excess water reaching the overflow",
+      "Heat transfer through the tank walls"
+    ],
+    "explanation": "The FDNY S-12 guide describes the basin as retaining sediment and other foreign matter. Its function concerns debris entering the sprinkler system, rather than regulating tank pressure.",
+    "sourcePages": [
+      "S-12 PDF p36"
+    ],
+    "sourceFact": "A pressure-tank settling basin prevents sediment and foreign material from entering the sprinkler system."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C26",
+    "question": "Which two quantities have high and low supervisory alarms on a tank supplying pressurized water?",
+    "key": "Air pressure and liquid level",
+    "distractors": [
+      "Water heat and pump speed",
+      "Flow and pipe temperature",
+      "Motor current and flow rate"
+    ],
+    "explanation": "The FDNY S-12 guide describes one high/low alarm system for air pressure and another for water level. These functions monitor conditions that affect the tank water supply.",
+    "sourcePages": [
+      "S-12 PDF p46"
+    ],
+    "sourceFact": "Primary-supply pressure tanks have high/low air-pressure and high/low water-level alarm functions."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C27",
+    "question": "Which pair of conditions is monitored by the electrical supervisory devices on a gravity tank?",
+    "key": "Water level and temperature",
+    "distractors": [
+      "Air pressure and pump speed",
+      "Pump flow and clearances",
+      "Valve torque and flow speed"
+    ],
+    "explanation": "The FDNY S-12 guide identifies gravity-tank water temperature and level as supervised conditions. Pressure-tank air monitoring is a different application.",
+    "sourcePages": [
+      "S-12 PDF p48"
+    ],
+    "sourceFact": "Gravity-tank electrical supervisory devices monitor water temperature and water level."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C28",
+    "question": "Which pump falls outside the FDNY guide definition of a fire pump by its function?",
+    "key": "Pump used only to fill a tank",
+    "distractors": [
+      "Pump feeding a sprinkler riser",
+      "Pump feeding hose standpipes",
+      "Pump raising fire-demand pressure"
+    ],
+    "explanation": "The FDNY S-12 guide expressly excludes a pump used only for tank filling. A fire pump supplies liquid flow and pressure dedicated to fire protection.",
+    "sourcePages": [
+      "S-12 PDF p22"
+    ],
+    "sourceFact": "A pump used only to fill a tank is not a fire pump under the guide definition."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C29",
+    "question": "Why must water enter a standard centrifugal fire pump under a positive suction head?",
+    "key": "It cannot lift its supply water",
+    "distractors": [
+      "It cannot boost pressure",
+      "It requires mixed air and water",
+      "It depends on discharge siphoning"
+    ],
+    "explanation": "The FDNY S-12 guide describes the standard centrifugal pump as needing water fed to its inlet under pressure. Unlike a vertical turbine arrangement, it is not intended to lift water from the source.",
+    "sourcePages": [
+      "S-12 PDF p36,48,49"
+    ],
+    "sourceFact": "A standard centrifugal fire pump requires a pressurized suction supply because it is not designed to lift water from its source."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C30",
+    "question": "Which rotating part transfers energy to water as it passes through a centrifugal fire pump?",
+    "key": "Impeller",
+    "distractors": [
+      "Drive coupling",
+      "Packing gland",
+      "Discharge check valve"
+    ],
+    "explanation": "The FDNY S-12 guide describes the impeller acting on incoming water and discharging it with increased pressure and flow. The coupling transmits rotation to the pump rather than acting directly on the water.",
+    "sourcePages": [
+      "S-12 PDF p49"
+    ],
+    "sourceFact": "Water reaching the centrifugal pump rotating impeller is discharged at increased pressure and flow."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C31",
+    "question": "Which pump arrangement can draw from a source below it without a pressurized suction supply?",
+    "key": "Vertical turbine pump",
+    "distractors": [
+      "Horizontal centrifugal pump",
+      "Inline jockey pump",
+      "Split-case booster pump"
+    ],
+    "explanation": "The FDNY S-12 guide distinguishes the vertical turbine pump by its ability to draw water from sources such as wells or ponds. The standard centrifugal arrangement needs positive inlet pressure.",
+    "sourcePages": [
+      "S-12 PDF p49"
+    ],
+    "sourceFact": "A vertical turbine pump can draw water from streams, ponds or wells without the pressurized suction supply required by the standard centrifugal pump."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C32",
+    "question": "Why does the FDNY guide favor stored water over relying directly on a well?",
+    "key": "Sudden loss of available yield",
+    "distractors": [
+      "Rapid clogging of dry valves",
+      "Loss of tank air compression",
+      "Continuous reverse flow at the inlet"
+    ],
+    "explanation": "The FDNY S-12 guide warns that a well can dry up unexpectedly. It describes using a well to fill storage as a way to provide a more reliable source for the fire pump.",
+    "sourcePages": [
+      "S-12 PDF p49"
+    ],
+    "sourceFact": "A well used as the main direct supply can dry up without warning; filling a storage tank provides a more reliable arrangement."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C33",
+    "question": "Why must reservoir-pump intake screens and foot valves be protected from leaves and gravel?",
+    "key": "Equipment damage or blocked piping",
+    "distractors": [
+      "Rapid water heating",
+      "Excess no-flow pressure",
+      "Reduced thermal sensitivity"
+    ],
+    "explanation": "The FDNY S-12 guide warns that debris at the suction supply can damage the pump or obstruct sprinkler piping. Intake screening protects the water path, not sprinkler temperature ratings.",
+    "sourcePages": [
+      "S-12 PDF p49"
+    ],
+    "sourceFact": "Mud, gravel, leaves and other intake debris can damage the pump or obstruct sprinkler-system piping."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C34",
+    "question": "What normally initiates an automatic fire pump when demand exceeds the pressure-maintenance pump capacity?",
+    "key": "Falling system water pressure",
+    "distractors": [
+      "Rising tank level",
+      "Falling pump-room temperature",
+      "Rising municipal supply pressure"
+    ],
+    "explanation": "The FDNY S-12 guide describes automatic fire-pump activation following a system pressure drop beyond the pressure-maintenance pump capacity. A higher tank level is not that hydraulic start trigger.",
+    "sourcePages": [
+      "S-12 PDF p50"
+    ],
+    "sourceFact": "Automatic fire, booster or special-service pumps start when system pressure drops beyond pressure-maintenance capacity."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C36",
+    "question": "A sprinkler booster pump addresses which shortfall when the highest heads cannot receive adequate pressure?",
+    "key": "Insufficient pressure for fire demand",
+    "distractors": [
+      "Small leakage losses during standby",
+      "Low water level in a refill tank",
+      "Low compressed-air pressure in dry piping"
+    ],
+    "explanation": "The FDNY S-12 guide describes a booster pump raising sprinkler supply pressure to meet system demand. Small standby leakage losses are the distinct role of a jockey pump.",
+    "sourcePages": [
+      "S-12 PDF p50"
+    ],
+    "sourceFact": "A sprinkler booster pump increases water pressure when pressure at the highest sprinkler is inadequate for system demand."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C37",
+    "question": "In the FDNY guide arrangement, what supplies the suction of a special-service fire pump?",
+    "key": "Gravity tank",
+    "distractors": [
+      "City main",
+      "Open reservoir",
+      "Underground well"
+    ],
+    "explanation": "The FDNY S-12 guide describes special-service pumps taking suction from gravity tanks and increasing available pressure and flow. This is a supply function rather than minor-leak pressure maintenance.",
+    "sourcePages": [
+      "S-12 PDF p50"
+    ],
+    "sourceFact": "The guide special-service pump arrangement takes suction from a gravity tank to raise available system pressure and volume."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C38",
+    "question": "What can the remote fire-pump push buttons described in the FDNY study guide do?",
+    "key": "Start the pump only",
+    "distractors": [
+      "Start and stop the pump",
+      "Stop the pump only",
+      "Reset the pump pressure setting"
+    ],
+    "explanation": "The FDNY S-12 guide describes these remote buttons as start controls, not stop controls. The statement concerns that described arrangement, rather than every possible controller feature.",
+    "sourcePages": [
+      "S-12 PDF p50"
+    ],
+    "sourceFact": "The remote push buttons described by the guide start but do not stop the fire pump."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C39",
+    "question": "In what position must a fire-pump test outlet valve be supervised under NYC Fire Code?",
+    "key": "Shut",
+    "distractors": [
+      "Fully open",
+      "Half open",
+      "Last tested setting"
+    ],
+    "explanation": "NYC Fire Code 913.4.1 specifically requires closed-position supervision of test outlet valves. This differs from the open supervision required for the pump supply path.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter 9 PDF p47; 913.4.1"
+    ],
+    "sourceFact": "FC913.4.1 requires fire-pump test outlet valves to be supervised closed."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C40",
+    "question": "What failure are electric fire-pump power supervisory devices intended to identify before an emergency?",
+    "key": "Loss of electrical supply",
+    "distractors": [
+      "Low tank level",
+      "Clogged intake screen",
+      "Leakage at the pump shaft seal"
+    ],
+    "explanation": "The FDNY S-12 guide explains that power supervision alerts the holder or monitoring station to electrical supply failure. Hydraulic and mechanical conditions need their own monitoring or inspections.",
+    "sourcePages": [
+      "S-12 PDF p51"
+    ],
+    "sourceFact": "Electric fire-pump supervision signals power failure to support availability of electrical power during an emergency."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C41",
+    "question": "What determines the minimum acceptable temperature for a diesel fire-pump room under NYC requirements?",
+    "key": "Code and engine requirements",
+    "distractors": [
+      "General 40 F minimum alone",
+      "Engine output and room volume",
+      "Typical winter outdoor minimum"
+    ],
+    "explanation": "NYC Fire Code 913.3 requires a pump-room temperature above 40 F, and 913.3.1 also requires meeting the engine manufacturer minimum. A higher manufacturer minimum cannot be replaced with the general threshold.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter 9 PDF p47,48; 913.2;913.3;913.3.1;913.5.4"
+    ],
+    "sourceFact": "FC913.3 requires pump-room temperature above40F;913.3.1 prohibits temperature below the engine manufacturer minimum."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C42",
+    "question": "Besides an opened sprinkler, which event can produce a waterflow alarm from a sprinkler system?",
+    "key": "Rupture of a water-filled pipe",
+    "distractors": [
+      "Bell circuit failure",
+      "Loss of room lighting",
+      "Valve indicator movement"
+    ],
+    "explanation": "The FDNY S-12 guide notes that flow can result from fire discharge, leakage or broken piping. A waterflow alarm therefore needs prompt attention but does not establish the cause by itself.",
+    "sourcePages": [
+      "S-12 PDF p36,37"
+    ],
+    "sourceFact": "Sprinkler waterflow may result from fire, leakage or accidental piping rupture."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C43",
+    "question": "How is a low-air-pressure equipment notification distinguished from a signal indicating a fire emergency?",
+    "key": "Supervisory signal",
+    "distractors": [
+      "Alarm appliance",
+      "Fire alarm",
+      "Waterflow alarm signal"
+    ],
+    "explanation": "The FDNY S-12 guide classifies conditions needing attention to equipment as supervisory signals. An alarm signal indicates an emergency such as fire; an appliance is the device delivering a notification.",
+    "sourcePages": [
+      "S-12 PDF p20,24,37"
+    ],
+    "sourceFact": "A supervisory signal calls for action concerning equipment or system supervision, while an alarm signal indicates an emergency requiring immediate action."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C44",
+    "question": "Which sprinkler alarm device produces an audible warning using water rather than an electric sounder?",
+    "key": "Water motor gong",
+    "distractors": [
+      "Waterflow vane switch",
+      "Water-pressure switch",
+      "Valve-position indicator"
+    ],
+    "explanation": "The FDNY S-12 guide identifies a water motor gong as an audible sprinkler alarm. Flow switches initiate signals but are not themselves the water-operated sounder.",
+    "sourcePages": [
+      "S-12 PDF p37"
+    ],
+    "sourceFact": "A water motor gong is an approved type of audible sprinkler alarm device."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C46",
+    "question": "Which switch type commonly monitors waterflow through dry-pipe or preaction valve trim lines?",
+    "key": "Pressure type",
+    "distractors": [
+      "Float type",
+      "Valve-position switch",
+      "Vane-paddle type"
+    ],
+    "explanation": "The FDNY S-12 guide describes pressure-type switches on trim lines as common waterflow monitors for dry-pipe and preaction systems. A vane switch in the main pipe is not suitable for those applications.",
+    "sourcePages": [
+      "S-12 PDF p37"
+    ],
+    "sourceFact": "Pressure-type waterflow switches mounted on trim lines commonly monitor dry-pipe and preaction systems."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C48",
+    "question": "On a hydraulic placard, what does the required gallons-per-minute value describe for the system?",
+    "key": "Design water-flow demand",
+    "distractors": [
+      "Stored water capacity",
+      "Inspection drain duration",
+      "Pump rotation rate"
+    ],
+    "explanation": "The FDNY S-12 guide lists required flow, pressure and design density on the hydraulic placard. Gallons per minute expresses required flow, rather than the volume stored in a tank.",
+    "sourcePages": [
+      "S-12 PDF p23"
+    ],
+    "sourceFact": "A hydraulic placard states design density, required gallons per minute and required pressure."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C49",
+    "question": "Which basis distinguishes pipe-schedule sizing from hydraulic calculations for a prescribed water application area?",
+    "key": "Head count and occupancy",
+    "distractors": [
+      "Flow and friction loss",
+      "Density and operating area",
+      "Residual pressure and demand"
+    ],
+    "explanation": "The FDNY S-12 guide describes pipe-schedule sizing as based on sprinkler count and occupancy. Hydraulic sizing instead calculates delivery of a prescribed quantity of water over an area.",
+    "sourcePages": [
+      "S-12 PDF p23"
+    ],
+    "sourceFact": "Pipe-schedule sizing uses sprinkler count and occupancy, whereas hydraulic calculations size piping for prescribed water application over an area."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C50",
+    "question": "Which valve controls downstream pressure under both flowing and static conditions rather than releasing excess pressure?",
+    "key": "Pressure-reducing valve",
+    "distractors": [
+      "Pressure-relief valve",
+      "Alarm-check valve",
+      "Automatic drain valve"
+    ],
+    "explanation": "The FDNY S-12 guide defines a pressure-reducing valve by its control of downstream pressure in both conditions. A relief valve releases excess pressure instead.",
+    "sourcePages": [
+      "S-12 PDF p24"
+    ],
+    "sourceFact": "A pressure-reducing valve reduces downstream static and residual pressure; a relief valve releases excess air or water pressure."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C51",
+    "question": "Which observation most directly indicates a weakened support arrangement for sprinkler distribution piping?",
+    "key": "Sagging between hanger points",
+    "distractors": [
+      "Different pipe diameters at a reducer",
+      "Flexible coupling at an expansion joint",
+      "Vertical feed entering a cross main"
+    ],
+    "explanation": "The FDNY S-12 guide warns that deficient supports can lead to leaking or ruptured piping. Sagging is a mechanical support concern rather than a change to sprinkler thermal response.",
+    "sourcePages": [
+      "S-12 PDF p51,52"
+    ],
+    "sourceFact": "Missing or defective pipe hangers can lead to rupture or leakage; sagging and displacement indicate support deficiencies."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C52",
+    "question": "Which proposed use of sprinkler piping conflicts with the FDNY guide support requirements?",
+    "key": "Hanging an unrelated cable tray",
+    "distractors": [
+      "Attaching a pipe hanger",
+      "Joining a branch line",
+      "Installing approved sway bracing"
+    ],
+    "explanation": "The FDNY S-12 guide prohibits supporting other components from sprinkler piping or its hanger assemblies. System supports must carry their intended sprinkler loads, not unrelated building services.",
+    "sourcePages": [
+      "S-12 PDF p51,52"
+    ],
+    "sourceFact": "Other components may not be supported by sprinkler piping or its hanger assemblies; makeshift hangers are also prohibited."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C53",
+    "question": "Which sprinkler piping member directly supplies branch lines rather than connecting to individual sprinkler heads?",
+    "key": "Cross main",
+    "distractors": [
+      "System riser",
+      "Feed main",
+      "Sprinkler drop"
+    ],
+    "explanation": "The FDNY S-12 guide identifies cross mains or loop mains as the piping directly connected to branch lines. Branch lines connect to heads, while feed mains supply cross mains.",
+    "sourcePages": [
+      "S-12 PDF p56"
+    ],
+    "sourceFact": "Branch lines connect directly to sprinkler heads; cross or loop mains connect to branch lines; feed mains connect to cross or loop mains."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C54",
+    "question": "Which factors does the FDNY guide identify as affecting the spacing of sprinkler pipe hangers?",
+    "key": "Pipe material, size and structure",
+    "distractors": [
+      "Valve locations and pump settings",
+      "Tank capacity and alarm voltage",
+      "Ceiling finish and thermal ratings"
+    ],
+    "explanation": "The FDNY S-12 guide lists material, diameter, connections and structural conditions among the factors affecting hanger spacing. A spacing suitable for one arrangement does not automatically fit another.",
+    "sourcePages": [
+      "S-12 PDF p57"
+    ],
+    "sourceFact": "Hanger spacing varies with pipe material and diameter, connections, structural capacity and attachment conditions."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C55",
+    "question": "What role do flexible sprinkler-pipe couplings serve near building movement joints alongside seismic bracing?",
+    "key": "Accommodate relative movement",
+    "distractors": [
+      "Replace pipe supports",
+      "Increase supply pressure",
+      "Block sprinkler heat transfer"
+    ],
+    "explanation": "The FDNY S-12 guide describes flexible connections as protection against movement-related damage. Bracing restrains motion in specified directions; flexibility at a movement joint serves a complementary purpose.",
+    "sourcePages": [
+      "S-12 PDF p58"
+    ],
+    "sourceFact": "Seismic restraints resist lateral, longitudinal and vertical motion; flexible connections protect piping where building movement can occur."
+  },
+  {
+    "category": "s12Equipment",
+    "segment": "EQP",
+    "objectiveId": "C56",
+    "question": "In a new building, how must dedicated sprinkler risers be painted before hydrostatic testing?",
+    "key": "Red, even if later enclosed",
+    "distractors": [
+      "Green, even if later enclosed",
+      "Red, only where left exposed",
+      "Yellow, only where left exposed"
+    ],
+    "explanation": "NYC Building Code 903.6.1 requires new-building risers and cross connections to be red before hydrostatic testing, even if later enclosed. Green applies to dedicated sprinkler valve handles, and required product labels must remain legible.",
+    "sourcePages": [
+      "NYC Building Code 2022 chapter 9 PDF p18,19; 903.6-903.6.5"
+    ],
+    "sourceFact": "BC903.6.1 requires new-building sprinkler risers and cross connections painted red before hydrostatic testing regardless of later enclosure;903.6 prohibits obscuring required labels."
   }
 ]

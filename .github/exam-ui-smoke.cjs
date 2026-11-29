@@ -4,11 +4,20 @@ const base='http://localhost:3123',out=path.resolve('ui-evidence');fs.mkdirSync(
 const request=JSON.parse(fs.readFileSync('../control/.github/exam-preflight-request.json','utf8'));
 const registry=JSON.parse(cp.execFileSync('node_modules/.bin/tsx',['-e',`import {getExamById} from './lib/exams'; console.log(JSON.stringify(${JSON.stringify(request.exams.map(e=>e.id))}.map(id=>getExamById(id))))`],{encoding:'utf8'}));
 const log=fs.openSync(path.join(out,'next-dev.log'),'w');
-const startServer=()=>cp.spawn('node_modules/.bin/next',['dev','--port','3123'],{stdio:['ignore',log,log],env:{...process.env,NEXT_TELEMETRY_DISABLED:'1',NODE_OPTIONS:'--max-old-space-size=4096'}});
+const startServer=()=>cp.spawn('node_modules/.bin/next',['dev','--port','3123'],{detached:true,stdio:['ignore',log,log],env:{...process.env,NEXT_TELEMETRY_DISABLED:'1',NODE_OPTIONS:'--max-old-space-size=4096'}});
 let server=startServer();
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function ready(){for(let i=0;i<120;i++){try{const r=await fetch(base+'/robots.txt');if(r.status<500)return;}catch{} await sleep(1000);}throw Error('Server did not become ready');}
-async function restart(){if(server.exitCode===null){const exited=new Promise(resolve=>server.once('exit',resolve));server.kill('SIGTERM');await exited;}server=startServer();await ready();}
+async function ready(){for(let i=0;i<120;i++){try{const r=await fetch(base+'/robots.txt',{signal:AbortSignal.timeout(15000)});if(r.status<500)return;}catch{} await sleep(1000);}throw Error('Server did not become ready');}
+async function stopServer(){
+ const previous=server;if(!previous)return;
+ if(previous.exitCode===null&&previous.signalCode===null){
+  const exited=new Promise(resolve=>previous.once('exit',resolve));
+  try{process.kill(-previous.pid,'SIGTERM')}catch(e){if(e.code!=='ESRCH')throw e;}
+  const stopped=await Promise.race([exited.then(()=>true),sleep(10000).then(()=>false)]);
+  if(!stopped){try{process.kill(-previous.pid,'SIGKILL')}catch(e){if(e.code!=='ESRCH')throw e;}await Promise.race([exited,sleep(3000)]);}
+ }
+}
+async function restart(){console.log(new Date().toISOString(),'Restarting hosted development server');await stopServer();server=startServer();await ready();}
 (async()=>{let browser;try{
  await ready();
  // Compile the initial route fully before Chromium requests its hydration bundle.
@@ -29,6 +38,7 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
     await ctx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
     const page=await ctx.newPage();page.on('console',m=>{if(m.type()==='error')fs.appendFileSync(path.join(out,'console-errors.log'),m.text()+' '+JSON.stringify(m.location())+'\n')});page.on('response',async r=>{if(r.url().includes('/_next/static/')&&new URL(r.url()).pathname.endsWith('.js')){try{const js=await r.text();new (require('vm').Script)(js);}catch(e){fs.appendFileSync(path.join(out,'script-errors.log'),r.url()+' '+String(e)+'\n');try{fs.writeFileSync(path.join(out,'bad-script-'+Date.now()+'.js'),await r.text())}catch{}}}});page.on('pageerror',e=>fs.appendFileSync(path.join(out,'browser-errors.log'),(e.stack||String(e))+'\n'));
     for(const route of [exam.landingPath,`${exam.slug}/dashboard`,device==='desktop'?`${exam.slug}/test/1`:`${exam.slug}/practice/1`]){
+     console.log(new Date().toISOString(),theme,device,route);
      const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
      try{await page.waitForFunction(()=>['en','en-US'].includes(document.documentElement.lang),{},{timeout:60000});}catch(e){fs.writeFileSync(path.join(out,'failure.html'),await page.content());await page.screenshot({path:path.join(out,'failure.png')});throw e;} const language=await page.locator('html').getAttribute('lang'); if(!['en','en-US'].includes(language))throw Error('Expected English page '+route+': '+language); report.push({exam:exam.id,theme,device,route,status:response.status(),language});
      await page.addStyleTag({content:'nextjs-portal{display:none!important}'});
@@ -43,6 +53,7 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
      }
     }
     await page.waitForSelector('text=A)',{timeout:180000});await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());
+    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Horizontal overflow on question route');
     await page.screenshot({path:path.join(out,`${exam.id}-${device}${theme==='dark'?'-dark':''}.png`)});
     if(device==='desktop'){
      await page.getByRole('button').filter({hasText:/^A\)/}).first().click();
@@ -53,9 +64,20 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
    }
   }
   for(const route of [exam.landingPath,exam.slug,`${exam.slug}/stats`,`${exam.slug}/drill`,`${exam.slug}/test/1/results`,`/og/${exam.id}`,'/','/tests','/sitemaps/exams']){
+   console.log(new Date().toISOString(),'HTTP route',route);
    await restart();
-   const r=await fetch(base+route);await r.arrayBuffer();if(r.status!==200)throw Error(route+' returned '+r.status);report.push({exam:exam.id,route,status:r.status});
+   const r=await fetch(base+route,{signal:AbortSignal.timeout(180000)});await r.arrayBuffer();if(r.status!==200)throw Error(route+' returned '+r.status);report.push({exam:exam.id,route,status:r.status});
   }
  }
+ // Confirm the committed landing assets resolve as real PNG files.
+ for(const exam of registry){for(const suffix of ['desktop','desktop-dark','mobile','mobile-dark']){
+  const route=`/landing/${exam.id}-${suffix}.png`;const r=await fetch(base+route);const bytes=Buffer.from(await r.arrayBuffer());if(r.status!==200||bytes.subarray(1,4).toString()!=='PNG')throw Error('Missing screenshot '+route);report.push({exam:exam.id,route,status:r.status,bytes:bytes.length});
+ }}
+ // Read-only comparison against an unchanged existing route for root hydration diagnostics.
+ await restart();await (await fetch(base+'/txlifeonly/dashboard')).text();await sleep(3000);
+ const baselineCtx=await browser.newContext({viewport:{width:1215,height:790}});await baselineCtx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
+ const baseline=await baselineCtx.newPage();const baselineErrors=[];baseline.on('pageerror',e=>baselineErrors.push(e.stack||String(e)));
+ const baselineResponse=await baseline.goto(base+'/txlifeonly/dashboard',{waitUntil:'load',timeout:180000});await sleep(5000);
+ fs.writeFileSync(path.join(out,'baseline-root-diagnostics.json'),JSON.stringify({route:'/txlifeonly/dashboard',status:baselineResponse.status(),errors:baselineErrors},null,2));await baselineCtx.close();
  fs.writeFileSync(path.join(out,'routes.json'),JSON.stringify({candidate:request.commit,tree:request.tree,routes:report},null,2));
-}finally{if(browser)await browser.close();server.kill('SIGTERM');}})().catch(e=>{console.error(e);process.exitCode=1;server.kill('SIGTERM');});
+}finally{if(browser)await browser.close();await stopServer();}})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -7,6 +7,7 @@ import { useHydration } from "@/hooks/useHydration";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { states } from "@/data/states";
 import { useCommunityStats } from "@/hooks/useCommunityStats";
+import { minimumPassingScore, practicePassResult } from "@/lib/examScoring";
 import { DMV_ROUTES, ExamRoutes } from "@/lib/examRoutes";
 
 // Shared data/derived-state for the test results page: the session, score,
@@ -74,8 +75,8 @@ export function useTestResults(testId: number, routes: ExamRoutes = DMV_ROUTES) 
   // The exam's own pass mark, the same rule its dashboard uses to turn a
   // test green (DMV 40 of 50, a registry exam's passPct).
   const passPct = routes.chartPassPct;
-  const passScore = Math.ceil((totalQuestions * passPct) / 100);
-  const passed = score >= passScore;
+  const passScore = minimumPassingScore(totalQuestions, passPct);
+  const passed = practicePassResult(score, totalQuestions, passPct);
   const stateName =
     routes.examLabel ?? (states.find((s) => s.code === testSession.state)?.name || testSession.state);
 

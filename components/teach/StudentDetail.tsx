@@ -94,7 +94,7 @@ function Body({ student, report, quiz }: { student: ClassStudentRow; report: Cla
           </div>
         ) : (
           <p className="text-sm text-gray-800 dark:text-gray-100">
-            {c.nothingStandsOut(STUDENT_TOPIC_MIN_ANSWERS, pass)}
+            {pass === null ? "No missed topics among those with enough answers to summarize." : c.nothingStandsOut(STUDENT_TOPIC_MIN_ANSWERS, pass)}
           </p>
         )}
         {repeat > 0 && (

@@ -1,0 +1,144 @@
+{
+  "GAL-FUN-001": {
+    "source": "glossary",
+    "locator": "clustering",
+    "itemSha256": "bad6c28a6046035846f6290070461095f19d6c9433331a2295a0387582b29398"
+  },
+  "GAL-FUN-002": {
+    "source": "glossary",
+    "locator": "policy; reward",
+    "itemSha256": "503ddae96a6e37b011c4f1f7016eddc9bcb92523449584fe6fdd2cdb4212d077"
+  },
+  "GAL-FUN-003": {
+    "source": "glossary",
+    "locator": "label; labeled example",
+    "itemSha256": "b54d639b78e92441ff3ee2591156e6041259f56ac1d7d072e7e3665db8151298"
+  },
+  "GAL-FUN-004": {
+    "source": "glossary",
+    "locator": "context window; token",
+    "itemSha256": "9cdfb94d2e459ff76b6856fcc192c20ff3d37a1a91c8efb3420cdac06842496f"
+  },
+  "GAL-FUN-005": {
+    "source": "overview",
+    "locator": "overview multiple modalities; gemma-card Description explicitly contrasts multimodal inputs and multilingual languages",
+    "itemSha256": "d550b46ac47d1bc3e57f687007be23cbc5a9b1dd514380dec8aac1bff0f42ad5",
+    "supportingSources": [
+      {
+        "source": "gemma-card",
+        "locator": "Description: multimodal input and multilingual support are distinct"
+      }
+    ]
+  },
+  "GAL-FUN-006": {
+    "source": "study",
+    "locator": "p4: Gemma local deployments; glossary Gemma confirms open models",
+    "itemSha256": "d8d06a56ae9d0f86b0940fc8ce0b152e4c35b94e9c72009278a024bf7b7c6daf"
+  },
+  "GAL-APP-001": {
+    "source": "study",
+    "locator": "p5: customer experience products",
+    "itemSha256": "4a7c74836f1a729d824489ff67b1e357c81c3c3cc49ec0f769040437e7c2aec4"
+  },
+  "GAL-APP-002": {
+    "source": "study",
+    "locator": "p5: Gemini Notebook",
+    "itemSha256": "b0e612b1f72d93f1b956b872be881d4f14815eecfb3eb8784c9aa591688686ca"
+  },
+  "GAL-APP-003": {
+    "source": "translate-docs",
+    "locator": "Translate a document from Cloud Storage; Models and glossaries require source language",
+    "itemSha256": "ce9f985ee767b41ac2513d152a6ad6b66063cc2e95ea38a490415ce39cc40196",
+    "supportingSources": [
+      {
+        "source": "translate-text",
+        "locator": "Advanced text translation; target/source languages"
+      },
+      {
+        "source": "translate-docs",
+        "locator": "Introduction: formatting and layout; scanned PDF limitations"
+      }
+    ]
+  },
+  "GAL-PLT-001": {
+    "source": "modelgarden",
+    "locator": "Overview and Advantages; study p9 Model Registry tracks versions",
+    "itemSha256": "fdb30e30cfeab23945853d90e19dd4d3515e7705af2a2cca1ca98780634a3ec5"
+  },
+  "GAL-PLT-002": {
+    "source": "functions",
+    "locator": "Introduction: model outputs structured tool name/parameters; application executes tool.",
+    "itemSha256": "ae7019b0d48952ff2898d54b200b58059da80e01b82c4e2f48587dbf3a96b8a9"
+  },
+  "GAL-PLT-003": {
+    "source": "playbooks",
+    "locator": "Introduction: basic building block; defer conversation handling",
+    "itemSha256": "4679ba78ba064911dba336e57f1de330409e775b9a659ead92877b87be0c668f",
+    "supportingSources": [
+      {
+        "source": "entities",
+        "locator": "Entity types define how parameter data is extracted"
+      }
+    ]
+  },
+  "GAL-PLT-004": {
+    "source": "orgmodels",
+    "locator": "Control access to Model Garden models; vertexai.allowedModels",
+    "itemSha256": "11506225bd91c557722f97e40627853651fd1b0f9d798181e88e2c5abee5e6b5"
+  },
+  "GAL-PRM-001": {
+    "source": "glossary",
+    "locator": "few-shot prompting; context window",
+    "itemSha256": "c9879864e12cf69e2b08a0a85ebee22daffb0c527ab2ec995621e6a704e25a3f"
+  },
+  "GAL-PRM-002": {
+    "source": "parameters",
+    "locator": "Top-P; original illustrative probability values",
+    "itemSha256": "a005d73d59d6169e840d02dfe5fa6d7ffdadd96ab47e0ef0357f07926c522947"
+  },
+  "GAL-QUA-001": {
+    "source": "rag",
+    "locator": "Data indexing: index called corpus structures knowledge base for searching",
+    "itemSha256": "8fdda4106edd91a8360deffe7d2f415df8853915ab92cb21619c359645d001b3"
+  },
+  "GAL-QUA-002": {
+    "source": "glossary",
+    "locator": "groundedness: source support differs from factuality",
+    "itemSha256": "e334363fe0467dfbaa194f623c214e404a0b3c9359b798ea501a66d1c1936f49"
+  },
+  "GAL-BUS-001": {
+    "source": "privacy",
+    "locator": "Introduction: definition and token consistency",
+    "itemSha256": "f82db7f497963282ee7d431bfcc4c65bbbff7d96352404a963530ae96a6326ca",
+    "supportingSources": [
+      {
+        "source": "deidentify",
+        "locator": "Redaction transformation removes detected text"
+      }
+    ]
+  },
+  "GAL-BUS-002": {
+    "source": "iam",
+    "locator": "Access in Google Cloud; Principal, Role, Resource",
+    "itemSha256": "16944d11656fa99434a10f2114145a0c882e34ef7ba987f88f30fbd918027881"
+  },
+  "GAL-BUS-003": {
+    "source": "scc",
+    "locator": "Overview risk management; iam Access in Google Cloud; kms overview; armor overview",
+    "itemSha256": "ac446e46c00a18e4df07e0189483b5be32a509ce808bb49374a03f66dd42aaa3",
+    "supportingSources": [
+      {
+        "source": "iam",
+        "locator": "Access in Google Cloud"
+      },
+      {
+        "source": "kms",
+        "locator": "Overview introduction: creates and manages cryptographic keys"
+      },
+      {
+        "source": "armor",
+        "locator": "Overview and security policies: application protection"
+      }
+    ]
+  }
+}

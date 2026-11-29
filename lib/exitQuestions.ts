@@ -121,7 +121,7 @@ const median = (xs: number[]) => {
 export function createExitTally(opts: {
   now: number;
   examOf: (questionId: string) => string | undefined;
-  passPctOf: (testState: string | undefined, examId: string) => number;
+  passPctOf: (testState: string | undefined, examId: string) => number | null;
 }) {
   const exams = new Map<string, ExamTally>();
   const quietBefore = opts.now - EXIT_QUIET_DAYS * 24 * 3_600_000;
@@ -173,7 +173,8 @@ export function createExitTally(opts: {
       }
       const total = Number(test?.totalQuestions) || answers.length;
       const score = Number(test?.score);
-      if (examId && total > 0 && Number.isFinite(score) && (score / total) * 100 >= opts.passPctOf(test?.state, examId)) {
+      const threshold = examId ? opts.passPctOf(test?.state, examId) : null;
+      if (examId && threshold !== null && total > 0 && Number.isFinite(score) && (score / total) * 100 >= threshold) {
         passed.add(examId);
       }
     });
@@ -353,7 +354,7 @@ export function findAccountExit(
   data: { trainingAnswerHistory?: unknown; completedTests?: unknown },
   opts: {
     examOf: (questionId: string) => string | undefined;
-    passPctOf: (testState: string | undefined, examId: string) => number;
+    passPctOf: (testState: string | undefined, examId: string) => number | null;
   },
 ): AccountExit | null {
   let last: { examId: string; questionId: string; isCorrect: boolean; t: number; test: boolean } | null = null;
@@ -383,7 +384,8 @@ export function findAccountExit(
     }
     const total = Number(test?.totalQuestions) || answers.length;
     const score = Number(test?.score);
-    if (examId && total > 0 && Number.isFinite(score) && (score / total) * 100 >= opts.passPctOf(test?.state, examId)) {
+    const threshold = examId ? opts.passPctOf(test?.state, examId) : null;
+    if (examId && threshold !== null && total > 0 && Number.isFinite(score) && (score / total) * 100 >= threshold) {
       passed.add(examId);
     }
   }

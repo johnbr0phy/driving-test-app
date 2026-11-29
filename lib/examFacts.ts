@@ -5193,6 +5193,18 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the CompTIA Project+ PK0-005 exam objectives (document version 7.0), the Project+ certification page and CompTIA's December 2024 Project+ article, checked November 2026",
     source: { name: "CompTIA: Project+ certification", url: "https://www.comptia.org/en-us/certifications/project/" },
   },
+  genaileader: {
+    answer: "Google Cloud's Generative AI Leader exam has 50 to 60 multiple-choice questions in 90 minutes. Its four domains cover AI fundamentals, Google Cloud offerings, techniques to improve model output, and business strategy. Google reports pass or fail without publishing a numeric passing threshold. Tigertest provides 200 original questions in four nonoverlapping 50-question practice tests and reports raw scores.",
+    rows: [
+      { label: "Real exam", value: "50 to 60 questions, 90 minutes" },
+      { label: "Practice bank", value: "200 original questions" },
+      { label: "Practice tests", value: "4 nonoverlapping tests of 50" },
+      { label: "Scoring", value: "Raw practice scores; no official conversion" },
+      { label: "Training", value: "4 topic sets; saved progress" },
+    ],
+    basedOn: "the current Generative AI Leader exam guide and primary Google documentation, checked November 29, 2026",
+    source: { name: "Google Cloud", url: "https://cloud.google.com/learn/certification/generative-ai-leader" },
+  },
   gcdl: {
     answer:
       "The Google Cloud Digital Leader exam has 50 to 60 multiple choice and multiple select questions in 90 minutes and costs 99 USD. Google reports pass or fail and does not publish a passing score. The exam guide launched on August 12, 2026 weights Digital Transformation, Data Transformation, Innovating with AI, Modernize Infrastructure and Applications, and Trust and Security at about 18 percent each, and Scaling with Google Cloud Operations at about 10 percent.",

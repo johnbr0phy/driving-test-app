@@ -1,5 +1,7 @@
 "use client";
 
+import { practiceStepComplete } from "@/lib/examScoring";
+
 // Shared dashboard for registry exams: the DMV dashboard's step list, driven
 // by an ExamConfig. Every exam alternates training and tests (Set 1, Test 1,
 // Set 2, Test 2...), so people test themselves early; when the counts differ
@@ -89,7 +91,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   // A full-length mock has its own length (ExamConfig.mockExams), so the pass
   // line is per test.
   const testLength = (testId: number) => examTestLength(exam, testId - exam.idBase);
-  const passScoreFor = (testId: number) => Math.ceil((exam.passPct / 100) * testLength(testId));
+  const scoreCompletes = (testId: number, score: number | null) => practiceStepComplete(score, testLength(testId), exam.passPct);
 
   const missSummary = computeMissSummary(hydrated ? completedTests : [], exam.stateCode, routes.testIds);
   const [expandedTest, setExpandedTest] = useState<number | null>(null);
@@ -184,7 +186,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
       }
     } else if (match?.[1] === "test") {
       const testId = routes.testIds.find((id) => routes.displayTestNumber(id) === Number(match[2]));
-      if (testId && (getTestAttemptStats(testId)?.bestScore ?? -1) >= passScoreFor(testId)) {
+      if (testId && scoreCompletes(testId, getTestAttemptStats(testId)?.bestScore ?? null)) {
         rowId = `test-${Number(match[2])}`;
       }
     }
@@ -202,7 +204,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   const testComplete = (testId: number) => {
     if (!hydrated) return false;
     const stats = getTestAttemptStats(testId);
-    return stats ? stats.bestScore >= passScoreFor(testId) : false;
+    return scoreCompletes(testId, stats?.bestScore ?? null);
   };
 
   const completedSteps = [
@@ -287,7 +289,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
     } else if (completed && bestPct !== null) {
       subtitle = `${t("dashboard.bestScore")}: ${bestPct}%`;
     } else if (bestPct !== null) {
-      subtitle = `${t("dashboard.bestScore")}: ${bestPct}%. ${ui.needToPass(exam.passPct)}`;
+      subtitle = `${t("dashboard.bestScore")}: ${bestPct}%. ${exam.passPct === null ? "Raw practice score" : ui.needToPass(exam.passPct)}`;
     }
 
     let stamp: { label: string; color: "green" | "amber" | "red" } | undefined;
@@ -295,7 +297,8 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
       stamp = { label: t("dashboard.stampContinue"), color: "amber" };
     } else if (bestRaw !== null) {
       if (bestRaw === len) stamp = { label: t("dashboard.stampMastered"), color: "green" };
-      else if (bestRaw >= passScoreFor(testId)) stamp = { label: t("dashboard.stampPassed"), color: "green" };
+      else if (exam.passPct === null) stamp = { label: "Completed", color: "green" };
+      else if (scoreCompletes(testId, bestRaw)) stamp = { label: t("dashboard.stampPassed"), color: "green" };
       else stamp = { label: t("dashboard.stampKeepGoing"), color: "amber" };
     }
 
@@ -353,7 +356,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               <AttemptChart
                 attempts={attemptPoints}
                 passPct={exam.passPct}
-                passLabel={ui.pctToPass(exam.passPct)}
+                passLabel={exam.passPct === null ? undefined : ui.pctToPass(exam.passPct)}
               />
               <div className="mt-2 space-y-2">
                 {stillMissed > 0 && (

@@ -7805,6 +7805,20 @@
     --brand-gradient-to: 345 70% 96%;
   }
 
+  /* IIQE Paper II: General Insurance */
+  [data-theme="hkiiqe2"] {
+    --brand: 261 75% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 261 75% 96%;
+    --brand-hover: 261 75% 40%;
+    --brand-dark: 261 75% 36%;
+    --brand-darker: 261 65% 26%;
+    --brand-muted: 261 25% 70%;
+    --brand-border: 261 25% 80%;
+    --brand-border-light: 261 22% 89%;
+    --brand-gradient-to: 266 75% 96%;
+  }
+
   /* IIQE Paper 1 (Hong Kong insurance intermediaries) theme */
   [data-theme="hkiiqe1"] {
     --brand: 215 70% 22%;
@@ -14491,6 +14505,18 @@
     --brand-muted: 350 25% 45%;
     --brand-dark: 350 70% 65%;
     --brand-darker: 350 60% 78%;
+  }
+
+  .dark [data-theme="hkiiqe2"] {
+    --brand: 261 75% 50%;
+    --brand-hover: 261 75% 42%;
+    --brand-light: 261 45% 13%;
+    --brand-gradient-to: 266 40% 11%;
+    --brand-border-light: 261 22% 24%;
+    --brand-border: 261 25% 34%;
+    --brand-muted: 261 25% 45%;
+    --brand-dark: 261 75% 66%;
+    --brand-darker: 261 65% 78%;
   }
 
   .dark [data-theme="hkiiqe1"] {

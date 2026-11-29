@@ -2067,6 +2067,18 @@ export const zh: TranslationKeys = {
     sgresPrivateSale: "Private Property Sales & Leasing",
     sgresHdb: "HDB Sale & Rental",
     sgresTaxFinance: "Property Taxes & Finance",
+    // hkiiqe2
+    iiqe2Motor: "Motor Insurance",
+    iiqe2Health: "Health Insurance and VHIS",
+    iiqe2Packages: "Household, Helper and Travel",
+    iiqe2Property: "Property and Pecuniary Insurance",
+    iiqe2Engineering: "Engineering Insurance",
+    iiqe2Liability: "Liability Insurance",
+    iiqe2Marine: "Marine Insurance",
+    iiqe2Underwriting: "Underwriting Procedures",
+    iiqe2Wording: "Policy Wording and Renewal",
+    iiqe2Claims: "Claims Handling",
+    iiqe2Service: "Customer Service and Conduct",
     // hkiiqe1
     iiqeRisk: "Risk and Insurance",
     iiqeLaw: "Contract and Agency Law",

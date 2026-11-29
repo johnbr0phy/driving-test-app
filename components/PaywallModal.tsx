@@ -18,13 +18,15 @@ import { ContextualPremiumOffer, type PremiumOfferContext } from "@/components/C
 import { usePaywallPreviewArm } from "@/hooks/usePaywallPreviewArm";
 import { recordPaywallPreviewFreeExit } from "@/lib/paywallPreviewTest";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { PaywallApplePay } from "@/components/PaywallApplePay";
+import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import { guestPaidEmail } from "@/lib/guestPaidHint";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { paywallTheme } from "@/lib/paywallTheme";
 import "@/components/v2/theme.css";
 
-interface PaywallModalProps {
+interface PaywallModalBaseProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   feature: string;
@@ -42,9 +44,11 @@ interface PaywallModalProps {
   /** The test being upsold: the paywall shows its crowned Premium tiger. Default the DMV's. */
   examId?: string;
   previewContext?: PremiumOfferContext;
-  /** The admin design gallery does not enroll visitors. */
-  designPreview?: "classic" | "preview";
 }
+type PaywallModalProps = PaywallModalBaseProps & (
+  | { prepareApplePay: () => Promise<ApplePayCheckout>; designPreview?: undefined; walletPreview?: never }
+  | { designPreview: "classic" | "preview"; prepareApplePay?: never; walletPreview?: React.ReactNode }
+);
 
 export function PaywallModal({
   open,
@@ -59,11 +63,16 @@ export function PaywallModal({
   examId = "dmv",
   previewContext,
   designPreview,
+  walletPreview,
+  prepareApplePay,
 }: PaywallModalProps) {
-  const price = usePremiumPrice();
+  const localPrice = usePremiumPrice();
+  const [walletPrice, setWalletPrice] = useState<string | null>(null);
+  const price = walletPrice ?? localPrice;
   const { t, language } = useTranslation();
   const dict = dicts[language] ?? dicts.en;
   const [loading, setLoading] = useState(false);
+  const [walletBusy, setWalletBusy] = useState(false);
   // In the native app, Stripe checkout would violate Apple's/Google's
   // in-app purchase rules — show an informational notice instead.
   const isNative = useIsNativeApp();
@@ -101,6 +110,7 @@ export function PaywallModal({
   }
 
   const handleUpgrade = async () => {
+    if (loading || walletBusy) return;
     setLoading(true);
     try {
       await onUpgrade();
@@ -199,9 +209,11 @@ export function PaywallModal({
           </div>
         ) : (
           <div className="flex flex-col items-center gap-2">
+            {open && (designPreview ? walletPreview : arm !== undefined &&
+              <PaywallApplePay prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />)}
             <Button
               onClick={handleUpgrade}
-              disabled={loading}
+              disabled={loading || walletBusy}
               className="w-full bg-brand hover:bg-brand-hover text-brand-foreground font-semibold py-6 text-base rounded-full"
             >
               {loading ? t("common.loading") : t("paywall.getPremium")}

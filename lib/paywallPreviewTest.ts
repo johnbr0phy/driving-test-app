@@ -32,8 +32,8 @@ export function paywallPreviewIdForCheckout(originExamId?: string, returnPath?: 
   }
 }
 
-function report(id: string, kind: "exposed" | "continued", originExamId?: string): Promise<void> {
-  const key = id + kind;
+function report(id: string, kind: "exposed" | "continued" | "wallet_started", originExamId?: string, sessionId?: string): Promise<void> {
+  const key = id + kind + (sessionId ?? "");
   if (acknowledged.has(key)) return Promise.resolve();
   const existing = pending.get(key);
   if (existing) return existing;
@@ -44,7 +44,7 @@ function report(id: string, kind: "exposed" | "continued", originExamId?: string
     const response = await fetch("/api/analytics/paywall-preview", {
       method: "POST", keepalive: true,
       headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
-      body: JSON.stringify({ id, kind }),
+      body: JSON.stringify({ id, kind, ...(sessionId && { sessionId }) }),
     });
     if (response.ok) acknowledged.add(key);
   })().catch(() => { /* A subsequent lock encounter retries the same browser key. */ })
@@ -72,4 +72,9 @@ export function exposePaywallPreview(language: string, originExamId?: string): P
 export function recordPaywallPreviewFreeExit(): void {
   const id = paywallPreviewIdForCheckout();
   if (id) void report(id, "exposed").then(() => report(id, "continued"));
+}
+
+export function recordWalletCheckoutStart(sessionId: string, originExamId?: string, returnPath?: string | null): void {
+  const id = paywallPreviewIdForCheckout(originExamId, returnPath);
+  if (id) void report(id, "wallet_started", originExamId, sessionId);
 }

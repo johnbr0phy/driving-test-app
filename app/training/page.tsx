@@ -1,6 +1,6 @@
 "use client";
 
-import { startCheckout } from "@/lib/startCheckout";
+import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { noteStatsSource } from "@/lib/statsViews";
 import { useState, useEffect, Suspense, useRef, useCallback } from "react";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
@@ -59,7 +59,7 @@ function TrainingPageContent() {
   const dmvAnswered = v1GuestCounts(selectedState, completedTests, trainingAnswerHistory).answered;
   const sharePrompt = useSharePrompt(hydrated && premiumReady && !isPremium && language === "en", dmvAnswered, "dmv_training");
 
-  const handleUpgrade = () => startCheckout({ location: "training_set_4", itemId: "training_header_stats" });
+  const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: "training_set_4", itemId: "training_header_stats" });
   const training = useStore((state) => state.training);
   const trainingSets = useStore((state) => state.trainingSets);
   const answerTrainingQuestion = useStore((state) => state.answerTrainingQuestion);
@@ -470,6 +470,7 @@ function TrainingPageContent() {
         }}
         feature="training_set_4"
         onUpgrade={handleUpgrade}
+        prepareApplePay={prepareApplePay}
         isGuest={isGuest}
         onSignUp={() => router.push("/signup")}
       />

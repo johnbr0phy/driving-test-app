@@ -72,12 +72,51 @@ export async function recordPreviewCheckout(db: Firestore, session: string, id: 
   });
 }
 
+/** Wallet sessions exist before the learner acts. Associate a real exposure
+ * with its session but leave the checkout timestamp unset until interaction. */
+export async function preparePreviewWallet(db: Firestore, session: string, id: string, at = new Date()): Promise<void> {
+  const exposureRef = db.collection("paywallPreviewExposures").doc(id);
+  await db.runTransaction(async tx => {
+    const exposure = (await tx.get(exposureRef)).data();
+    const exposedAt = exposure?.exposedAt ?? at.toISOString();
+    if (!withinPreviewWindow(exposedAt, at.getTime())) return;
+    if (!exposure) tx.set(exposureRef, exposureData(id, at));
+    tx.set(db.collection("paywallPreviewCheckouts").doc(session), { id, exposedAt, wallet: true });
+  });
+}
+
+async function markWalletStart(db: Firestore, tx: Transaction, id: string, at: string) {
+  const ref = db.collection("paywallPreviewExposures").doc(id);
+  const exposure = (await tx.get(ref)).data();
+  if (exposure && withinPreviewWindow(exposure.exposedAt, Date.parse(at)) &&
+      (!exposure.checkoutAt || at < exposure.checkoutAt)) {
+    tx.set(ref, { checkoutAt: at }, { merge: true });
+  }
+}
+
+export async function recordWalletStart(db: Firestore, session: string, id: string, at = new Date()): Promise<void> {
+  const ref = db.collection("paywallPreviewCheckouts").doc(session);
+  await db.runTransaction(async tx => {
+    const checkout = (await tx.get(ref)).data();
+    if (checkout?.wallet === true && checkout.id === id) {
+      await markWalletStart(db, tx, id, at.toISOString());
+    }
+  });
+}
+
 export async function previewPurchaseFields(
   db: Firestore, tx: Transaction, session: string, paymentId: string, paidSeconds: number, markedSession: boolean,
 ) {
   const ref = db.collection("paywallPreviewCheckouts").doc(session);
   const checkout = (await tx.get(ref)).data();
-  if (checkout && isPaywallPreviewId(checkout.id)) return purchaseFields(checkout.id, checkout.exposedAt, paidSeconds);
+  if (checkout && isPaywallPreviewId(checkout.id)) {
+    const fields = purchaseFields(checkout.id, checkout.exposedAt, paidSeconds);
+    // The wallet can settle even if the browser closes before its click beacon arrives.
+    if (checkout.wallet && fields.paywallPreviewPaidAt) {
+      await markWalletStart(db, tx, checkout.id, fields.paywallPreviewPaidAt);
+    }
+    return fields;
+  }
   if (markedSession) tx.set(ref, { paymentId, paidSeconds });
   return {};
 }

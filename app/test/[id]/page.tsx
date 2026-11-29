@@ -1,6 +1,6 @@
 "use client";
 
-import { startCheckout } from "@/lib/startCheckout";
+import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { noteStatsSource } from "@/lib/statsViews";
 import { useState, useEffect, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
@@ -46,7 +46,7 @@ export default function TestPage() {
   const { isPremium } = useIsPremium();
   const inClass = inClassFor(useClassMemberships(), DMV_EXAM_ID);
 
-  const handleUpgrade = () => startCheckout({ location: "practice_test_4", itemId: "test_header_stats" });
+  const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: "practice_test_4", itemId: "test_header_stats" });
 
   const selectedState = useStore((state) => state.selectedState);
   const getCurrentTest = useStore((state) => state.getCurrentTest);
@@ -287,6 +287,7 @@ export default function TestPage() {
         }}
         feature="practice_test_4"
         onUpgrade={handleUpgrade}
+        prepareApplePay={prepareApplePay}
         isGuest={isGuest}
         onSignUp={() => router.push("/signup")}
       />

@@ -6,11 +6,11 @@ import { premiumPriceFor, stripeUnitAmount } from '@/lib/pricing';
 import { checkoutDimensions, checkoutMeasurementAllowed } from '@/lib/server/checkoutDimensions';
 import { visitorCountry } from '@/lib/server/visitorCountry';
 import { SITE_URL } from '@/lib/siteUrl';
-import { allowGuestCheckout, guestKeyCookie, GUEST_SIGN_IN_WINDOW_MS, newGuestKey } from '@/lib/server/guestCheckout';
+import { allowGuestCheckout, guestKeyCookie, GUEST_SIGN_IN_WINDOW_MS, newGuestKey, walletGuestKey } from '@/lib/server/guestCheckout';
 import { requestIp } from '@/lib/server/answerRateLimit';
 import { childPreviewContext } from '@/lib/paywallPreviewContext';
 import { PAYWALL_PREVIEW_TEST_ID, isPaywallPreviewId } from '@/lib/paywallPreviewTestIds';
-import { previewRequestAllowed, recordPreviewCheckout } from '@/lib/server/paywallPreviewTest';
+import { preparePreviewWallet, previewRequestAllowed, recordPreviewCheckout } from '@/lib/server/paywallPreviewTest';
 
 export async function POST(request: NextRequest) {
   try {
@@ -35,16 +35,19 @@ export async function POST(request: NextRequest) {
       }
     }
     const isGuest = decodedToken === null;
-    if (isGuest && !(await allowGuestCheckout(requestIp(request)))) {
+    const body = await request.json();
+    const wallet = body.checkoutMode === 'apple_pay';
+    if (isGuest && !(await allowGuestCheckout(requestIp(request), wallet ? 'wallet' : 'hosted'))) {
       return NextResponse.json({ error: 'Too many checkouts from this network today. Please sign in to buy, or try again tomorrow.' }, { status: 429 });
     }
 
-    const body = await request.json();
-    const { email: bodyEmail, returnUrl, returnPath: rawReturnPath, location, lockArm, source: bodySource, landing: bodyLanding } = body;
+    const { returnUrl, returnPath: rawReturnPath, location, lockArm, source: bodySource, landing: bodyLanding } = body;
     // The account's own address when it has one: an address from the body
     // would attach this checkout to someone else's Stripe customer. A guest
     // types theirs into Stripe instead.
-    const email: string | null = isGuest ? null : decodedToken!.email || bodyEmail || null;
+    const email = decodedToken
+      ? decodedToken.email || (await getAdminAuth().getUser(decodedToken.uid)).email || null
+      : null;
     // Where the buyer lands afterwards (and where the purchase is verified).
     // Same-site paths only: "/sat", never "//evil.com" or a full URL.
     // A simple query may ride along ("/cdl/stats?tab=community") so a guest
@@ -99,7 +102,8 @@ export async function POST(request: NextRequest) {
 
     // A guest's browser gets a random key (httpOnly cookie, hash in the
     // metadata): only this browser can be signed in from the success page.
-    const guestKey = isGuest ? newGuestKey() : null;
+    const walletKey = isGuest && wallet ? walletGuestKey(request.cookies.getAll()) : null;
+    const guestKey = isGuest ? walletKey ?? newGuestKey() : null;
 
     // Create or retrieve Stripe customer (signed in). A guest's customer is
     // made by Checkout from the email they type there.
@@ -112,7 +116,7 @@ export async function POST(request: NextRequest) {
 
       if (existingCustomers.data.length > 0) {
         customerId = existingCustomers.data[0].id;
-      } else {
+      } else if (!wallet) {
         const customer = await stripe.customers.create({
           email,
           metadata: {
@@ -149,9 +153,14 @@ export async function POST(request: NextRequest) {
 
     const productId = price.currency === 'usd' ? null : await getPremiumProductId();
 
-    // Create Checkout Session
+    const successUrl = `${baseUrl}${returnPath}${returnJoin}session_id={CHECKOUT_SESSION_ID}&success=true`;
     const session = await stripe.checkout.sessions.create({
-      ...(customerId ? { customer: customerId } : { customer_creation: 'always' as const }),
+      ...(customerId ? { customer: customerId } : {
+        // A wallet may be prepared without a purchase. Let Stripe make a new
+        // Customer when the buyer pays and use an authenticated address only.
+        customer_creation: 'always' as const,
+        ...(email && { customer_email: email }),
+      }),
       mode: 'payment',
       // Dollars use the Stripe price; other currencies the same Stripe product,
       // so the description and image are set once, in the Stripe dashboard.
@@ -167,14 +176,21 @@ export async function POST(request: NextRequest) {
               quantity: 1,
             },
       ],
-      // A signed-in buyer who leaves gets a link back to this checkout by
-      // email once it expires (lib/checkoutRecovery.ts, the webhook sends it).
-      // Not for guests: their sign-in cookie is keyed to this session's id.
-      ...(isGuest ? {} : { after_expiration: { recovery: { enabled: true } } }),
-      success_url: `${baseUrl}${returnPath}${returnJoin}session_id={CHECKOUT_SESSION_ID}&success=true`,
-      cancel_url: `${baseUrl}${returnPath}${returnJoin}canceled=true`,
+      ...(wallet ? {
+        ui_mode: 'custom' as const,
+        payment_method_types: ['card' as const],
+        return_url: successUrl,
+        // The public price shown on the paywall already uses the visitor's currency.
+        adaptive_pricing: { enabled: false },
+      } : {
+        // Only an intentional hosted checkout gets an abandoned checkout email.
+        ...(isGuest ? {} : { after_expiration: { recovery: { enabled: true } } }),
+        success_url: successUrl,
+        cancel_url: `${baseUrl}${returnPath}${returnJoin}canceled=true`,
+      }),
       metadata: {
         ...(userId && email ? { userId, email } : { guest: '1', guestKey: guestKey!.hash }),
+        ...(walletKey && { walletGuestSalt: walletKey.salt }),
         ...(location && { location }),
         ...dimensions,
         ...(previewId && { paywallPreviewTest: PAYWALL_PREVIEW_TEST_ID }),
@@ -186,7 +202,17 @@ export async function POST(request: NextRequest) {
       },
     });
 
-    if (previewId && session.url && session.livemode !== false) {
+    if (wallet && !session.client_secret) {
+      return NextResponse.json({ error: 'Apple Pay is unavailable' }, { status: 503 });
+    }
+    if (wallet && previewId && session.livemode !== false) {
+      // Finish linking before the wallet can be clicked. A passive mount is not a checkout start.
+      try {
+        await preparePreviewWallet(adminDb, session.id, previewId);
+      } catch (error) {
+        console.error('Could not attribute Premium wallet checkout', error);
+      }
+    } else if (!wallet && previewId && session.url && session.livemode !== false) {
       const startedAt = new Date();
       // A slow analytics write must never hold the Stripe redirect.
       after(async () => {
@@ -197,13 +223,17 @@ export async function POST(request: NextRequest) {
         }
       });
     }
-    const res = NextResponse.json({ checkoutUrl: session.url });
+    const res = NextResponse.json(wallet ? {
+      clientSecret: session.client_secret,
+      returnUrl: successUrl.replace('{CHECKOUT_SESSION_ID}', session.id),
+      sessionId: session.id,
+    } : { checkoutUrl: session.url }, { headers: { 'Cache-Control': 'no-store' } });
     if (guestKey) {
-      res.cookies.set(guestKeyCookie(session.id), guestKey.key, {
+      res.cookies.set(walletKey?.cookieName ?? guestKeyCookie(session.id), guestKey.key, {
         httpOnly: true,
-        secure: process.env.NODE_ENV === 'production',
+        secure: !!walletKey || process.env.NODE_ENV === 'production',
         sameSite: 'lax',
-        path: '/api/stripe',
+        path: walletKey ? '/' : '/api/stripe',
         maxAge: GUEST_SIGN_IN_WINDOW_MS / 1000,
       });
     }

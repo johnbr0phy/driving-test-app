@@ -3,8 +3,7 @@ import { getStripe } from '@/lib/stripe';
 import { getAdminAuth, getAdminDb } from '@/lib/firebase-admin';
 import {
   GUEST_SIGN_IN_WINDOW_MS,
-  guestKeyCookie,
-  guestKeyMatches,
+  browserStartedGuestCheckout,
   isGuestSession,
   maskEmail,
   resolveGuestBuyer,
@@ -32,7 +31,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ status: 'not_guest' });
     }
     // A leaked success URL opened anywhere else is worth nothing.
-    if (!guestKeyMatches(session, request.cookies.get(guestKeyCookie(session.id))?.value)) {
+    if (!browserStartedGuestCheckout(session, request.cookies.getAll())) {
       return NextResponse.json({ status: 'other_browser' });
     }
     if (session.payment_status !== 'paid') {

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { childPreviewContext } from "@/lib/paywallPreviewContext";
 import { isPaywallPreviewId } from "@/lib/paywallPreviewTestIds";
-import { previewRequestAllowed, recordPreviewExposure } from "@/lib/server/paywallPreviewTest";
+import { previewRequestAllowed, recordPreviewExposure, recordWalletStart } from "@/lib/server/paywallPreviewTest";
 
 export async function POST(request: NextRequest) {
   try {
@@ -13,7 +13,9 @@ export async function POST(request: NextRequest) {
       return new NextResponse(null, { status: 403 });
     }
     const body = await request.json().catch(() => null);
-    if (!isPaywallPreviewId(body?.id) || (body.kind !== "exposed" && body.kind !== "continued")) {
+    const walletStart = body?.kind === "wallet_started" && typeof body.sessionId === "string" &&
+      /^cs_[a-zA-Z0-9_]{1,240}$/.test(body.sessionId);
+    if (!isPaywallPreviewId(body?.id) || (body.kind !== "exposed" && body.kind !== "continued" && !walletStart)) {
       return new NextResponse(null, { status: 400 });
     }
     const db = getAdminDb();
@@ -26,7 +28,8 @@ export async function POST(request: NextRequest) {
         return new NextResponse(null, { status: 403 });
       }
     }
-    await recordPreviewExposure(db, body.id, body.kind);
+    if (walletStart) await recordWalletStart(db, body.sessionId, body.id);
+    else await recordPreviewExposure(db, body.id, body.kind);
     return new NextResponse(null, { status: 204 });
   } catch (error) {
     console.error("Could not record Premium preview exposure", error);

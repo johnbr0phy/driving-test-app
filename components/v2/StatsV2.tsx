@@ -173,6 +173,7 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
         onOpenChange={upgrade.onOpenChange}
         feature="full_stats"
         onUpgrade={upgrade.handleUpgrade}
+        prepareApplePay={upgrade.prepareApplePay}
         benefits={examPaywallCopy(lang).stats(rows.length, exam.shortName)}
         isGuest={isGuest}
         onSignUp={() => router.push(`/signup?redirect=${encodeURIComponent(routes.stats)}`)}

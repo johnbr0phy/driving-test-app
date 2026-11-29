@@ -146,6 +146,7 @@ export function ResultsDebriefBody({ results, upgrade }: Props) {
         onOpenChange={upgrade.onOpenChange}
         feature={upgrade.paywallFeature}
         onUpgrade={upgrade.handleUpgrade}
+        prepareApplePay={upgrade.prepareApplePay}
         isGuest={isGuest}
         onSignUp={() => router.push(routes.signup)}
       />

@@ -56,6 +56,7 @@ export function useExamPaywall(exam: ExamConfig, routes: ExamRoutes, where: "das
         onOpenChange={upgrade.onOpenChange}
         feature={`${family}_premium`}
         onUpgrade={upgrade.handleUpgrade}
+        prepareApplePay={upgrade.prepareApplePay}
         benefits={examPremiumBenefits(exam, language)}
         isGuest={isGuest}
         onSignUp={() => router.push(routes.signup)}

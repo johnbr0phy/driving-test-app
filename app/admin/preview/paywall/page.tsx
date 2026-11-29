@@ -17,7 +17,12 @@ function PaywallDesign() {
   const params = useSearchParams();
   const requestedHit = Number(params.get("paywallHit"));
   const hit = isPaywallHit(requestedHit) ? requestedHit : 1;
-  const props = { open: true, onOpenChange: noop, feature: "Premium", onUpgrade: demoCheckout };
+  // The archive illustrates the wallet layout without loading Stripe or creating a session.
+  const walletPreview = <button type="button" disabled aria-label="Apple Pay design preview"
+    className="min-h-11 w-full rounded-md bg-black text-lg font-semibold text-white [@supports(-webkit-appearance:-apple-pay-button)]:[-webkit-appearance:-apple-pay-button]">
+    Apple Pay
+  </button>;
+  const props = { open: true, onOpenChange: noop, feature: "Premium", onUpgrade: demoCheckout, walletPreview };
   if (params.get("paywall") === "john") return <SupportPaywallModal {...props} hit={hit} />;
 
   const headline: [string, string] | undefined = hit === 2 ? ["Back for more?", "Unlock all of it."]

@@ -1,6 +1,6 @@
 "use client";
 
-import { startCheckout } from "@/lib/startCheckout";
+import { useCheckoutActions } from "@/hooks/useCheckoutActions";
 import { getTigerAsset } from "@/lib/tigerAssets";
 
 import { useEffect, useRef, useState, Suspense } from "react";
@@ -89,6 +89,7 @@ function DashboardContent() {
   const [paywallItem, setPaywallItem] = useState<string>();
   const [previewContext, setPreviewContext] = useState<PremiumOfferContext>();
   const [paywallFeature, setPaywallFeature] = useState<"training_set_4" | "practice_test_4" | "full_stats">("training_set_4");
+  const { handleUpgrade, prepareApplePay } = useCheckoutActions({ location: paywallFeature, itemId: paywallItem });
   const [showPurchaseSuccess, setShowPurchaseSuccess] = useState(false);
   const schoolJoinedSlug = searchParams.get("school_joined");
   const [showSchoolJoined, setShowSchoolJoined] = useState(!!schoolJoinedSlug);
@@ -240,9 +241,6 @@ function DashboardContent() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hydrated, authLoading, user, firestoreLoaded, isPremium]);
 
-  // Handle upgrade (redirect to Stripe)
-  const handleUpgrade = () => startCheckout({ location: paywallFeature, itemId: paywallItem });
-
   // Compute completion states
   const trainingSetComplete = (id: number) => {
     if (!hydrated) return false;
@@ -345,6 +343,7 @@ function DashboardContent() {
           }}
           feature={paywallFeature}
           onUpgrade={handleUpgrade}
+          prepareApplePay={prepareApplePay}
           isGuest={isGuest}
           onSignUp={() => router.push("/signup")}
         />

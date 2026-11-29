@@ -43,7 +43,7 @@ function UpgradeContent() {
     ? ["Review the questions you miss", "Access premium practice and stats across Tigertest", "One-time purchase, no subscription"]
     : QUIZ_BENEFITS;
   const replayQuery = new URLSearchParams({ redirect: returnPath }).toString();
-  const { paywallOpen, openPaywall, onOpenChange, handleUpgrade } = useUpgradeFlow("upgrade_page", returnPath, examId);
+  const { paywallOpen, openPaywall, onOpenChange, handleUpgrade, prepareApplePay } = useUpgradeFlow("upgrade_page", returnPath, examId);
   const open = () => openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
 
   useEffect(() => {
@@ -98,6 +98,7 @@ function UpgradeContent() {
         }}
         feature="quizzes"
         onUpgrade={handleUpgrade}
+        prepareApplePay={prepareApplePay}
         benefits={benefits}
         hideSocialProof={course?.id !== "dmv"}
         isGuest={!user}

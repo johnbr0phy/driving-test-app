@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { PaywallModal } from "@/components/PaywallModal";
 import { useStore } from "@/store/useStore";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
+import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { ExamV2Config } from "@/lib/v2/types";
 import { v2Routes } from "@/lib/v2/registry";
 import { V2_PAYWALL_PREFIX } from "@/lib/v2/premium";
@@ -33,6 +34,7 @@ export function useV2Paywall(exam: ExamV2Config, location: string) {
       open: upgrade.paywallOpen,
       onOpenChange: upgrade.onOpenChange,
       onUpgrade: upgrade.handleUpgrade,
+      prepareApplePay: upgrade.prepareApplePay,
     },
   };
 }
@@ -43,12 +45,14 @@ export function V2Paywall({
   open,
   onOpenChange,
   onUpgrade,
+  prepareApplePay,
 }: {
   exam: ExamV2Config;
   previewContext?: PremiumOfferContext;
   open: boolean;
   onOpenChange: (open: boolean) => void;
   onUpgrade: () => Promise<void>;
+  prepareApplePay: () => Promise<ApplePayCheckout>;
 }) {
   const router = useRouter();
   const isGuest = useStore((s) => s.isGuest || !s.userId);
@@ -61,6 +65,7 @@ export function V2Paywall({
       onOpenChange={onOpenChange}
       feature={`${exam.id}_premium`}
       onUpgrade={onUpgrade}
+      prepareApplePay={prepareApplePay}
       isGuest={isGuest}
       onSignUp={() => router.push(`/signup?redirect=${encodeURIComponent(routes.dashboard)}`)}
       benefits={exam.premium?.benefits}

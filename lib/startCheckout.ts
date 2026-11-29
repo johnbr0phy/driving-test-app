@@ -4,7 +4,74 @@ import { auth } from "@/lib/firebase";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
 import { checkoutHttpFailure, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
 import { checkoutAttribution } from "@/lib/funnel";
-import { paywallPreviewIdForCheckout } from "@/lib/paywallPreviewTest";
+import { paywallPreviewIdForCheckout, recordWalletCheckoutStart } from "@/lib/paywallPreviewTest";
+
+export interface CheckoutOptions {
+  location: string;
+  returnPath?: string | null;
+  /** What GA4 records as the item; defaults to the location. */
+  feature?: string;
+  itemId?: string;
+  originExamId?: string;
+}
+
+/** Both payment interfaces use the same identity, return path, price and attribution. */
+function requestSession(opts: CheckoutOptions, token: string | null, email: string | null | undefined, wallet: boolean) {
+  const measurement = checkoutContext(opts.location, opts.itemId, token ? "signed_in" : "guest");
+  return fetch("/api/stripe/checkout", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
+    body: JSON.stringify({
+      email: email ?? undefined,
+      returnUrl: window.location.origin,
+      ...checkoutAttribution(),
+      ...(opts.returnPath ? { returnPath: opts.returnPath } : {}),
+      location: opts.location,
+      ...(wallet && { checkoutMode: "apple_pay" }),
+      ...(measurement && { checkoutDevice: measurement.checkout_device, checkoutItem: measurement.checkout_item }),
+      paywallPreviewId: paywallPreviewIdForCheckout(opts.originExamId, opts.returnPath),
+    }),
+  });
+}
+
+export interface ApplePayCheckout {
+  clientSecret: string;
+  sessionId: string;
+  returnUrl: string;
+  isGuest: boolean;
+  isCurrentBuyer: () => boolean;
+  onClick: () => void;
+  onError: () => void;
+}
+
+/** Prepare the wallet without counting a checkout until the buyer uses it. */
+export async function prepareApplePayCheckout(opts: CheckoutOptions): Promise<ApplePayCheckout> {
+  await auth.authStateReady();
+  const user = auth.currentUser;
+  const isCurrentBuyer = () => (auth.currentUser?.uid ?? null) === (user?.uid ?? null);
+  const token = user ? await user.getIdToken() : null;
+  const response = await requestSession(opts, token, user?.email, true);
+  if (!response.ok) throw new Error("Apple Pay unavailable");
+  const { clientSecret, sessionId, returnUrl } = await response.json();
+  if (!isCurrentBuyer() || typeof clientSecret !== "string" || !clientSecret || typeof sessionId !== "string" ||
+      typeof returnUrl !== "string" || new URL(returnUrl).origin !== window.location.origin) {
+    throw new Error("Invalid wallet session");
+  }
+  const context = () => checkoutContext(opts.location, opts.itemId, user ? "signed_in" : "guest");
+  const feature = opts.feature ?? opts.location;
+  return {
+    clientSecret, sessionId, returnUrl, isCurrentBuyer, isGuest: !user,
+    onClick() {
+      if (!isCurrentBuyer()) return;
+      trackCheckoutStep("checkout_click", context(), feature);
+      trackCheckoutStep("begin_checkout", context(), feature);
+      recordWalletCheckoutStart(sessionId, opts.originExamId, opts.returnPath);
+    },
+    onError() {
+      trackCheckoutStep("checkout_error", context(), feature, "rejected");
+    },
+  };
+}
 
 /**
  * Sends the buyer to Stripe Checkout for Premium. Signed in, the purchase
@@ -15,14 +82,7 @@ import { paywallPreviewIdForCheckout } from "@/lib/paywallPreviewTest";
  * returnPath is where Stripe sends them back and the purchase is verified;
  * the server falls back to the DMV dashboard when it is left out.
  */
-export async function startCheckout(opts: {
-  location: string;
-  returnPath?: string | null;
-  /** What GA4 records as the item; defaults to the location. */
-  feature?: string;
-  itemId?: string;
-  originExamId?: string;
-}): Promise<void> {
+export async function startCheckout(opts: CheckoutOptions): Promise<void> {
   const feature = opts.feature ?? opts.location;
   let buyer: CheckoutBuyer = "unknown";
   let failure: CheckoutFailure = "auth_restore";
@@ -36,24 +96,8 @@ export async function startCheckout(opts: {
     trackCheckoutStep("checkout_click", context(), feature);
     failure = "auth_token";
     const idToken = current ? await current.getIdToken() : null;
-    const measurement = context();
     failure = "network";
-    const response = await fetch("/api/stripe/checkout", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        ...(idToken ? { Authorization: `Bearer ${idToken}` } : {}),
-      },
-      body: JSON.stringify({
-        email: current?.email ?? undefined,
-        returnUrl: window.location.origin,
-        ...checkoutAttribution(),
-        ...(opts.returnPath ? { returnPath: opts.returnPath } : {}),
-        location: opts.location,
-        ...(measurement && { checkoutDevice: measurement.checkout_device, checkoutItem: measurement.checkout_item }),
-        paywallPreviewId: paywallPreviewIdForCheckout(opts.originExamId, opts.returnPath),
-      }),
-    });
+    const response = await requestSession(opts, idToken, current?.email, false);
     failure = response.ok ? "invalid_response" : checkoutHttpFailure(response.status);
     const data = await response.json();
     if (!response.ok || data?.error) {

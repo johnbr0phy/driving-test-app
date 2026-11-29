@@ -7,7 +7,7 @@ const { checkoutDeviceFor, checkoutItemId, checkoutExamId } = require('../lib/ch
 
 const auth = {};
 const originalLoad = Module._load;
-let startCheckout, trackPaywallDismissed, preview;
+let startCheckout, prepareApplePayCheckout, trackPaywallDismissed, preview;
 try {
   Module._load = function(request, parent, main) {
     if (request === '@/lib/firebase') return { auth };
@@ -15,7 +15,7 @@ try {
     if (request === '@/lib/enrollment') return {};
     return originalLoad.call(this, request, parent, main);
   };
-  ({ startCheckout } = require('../lib/startCheckout.ts'));
+  ({ startCheckout, prepareApplePayCheckout } = require('../lib/startCheckout.ts'));
   preview = require('../lib/paywallPreviewTest.ts');
   ({ trackPaywallDismissed } = require('../lib/analytics.ts'));
 } finally { Module._load = originalLoad; }
@@ -167,4 +167,32 @@ test('shared paywall child-course exclusions match every current exam dashboard'
   for (const exam of TEST_CATALOG) {
     assert.equal(childPreviewContext('/upgrade', '', exam.id), isChildPath(exam.dashboardHref), exam.id);
   }
+});
+
+test('wallet preparation stays out of the funnel until the buyer opens the sheet', async () => {
+  response = () => Response.json({ sessionId: 'cs_wallet', clientSecret: 'cs_wallet_secret_example',
+    returnUrl: 'https://www.tigertest.io/rbt/dashboard?session_id=cs_wallet&success=true' });
+  const checkout = await prepareApplePayCheckout({ ...opts, returnPath: '/rbt/dashboard' });
+  assert.equal(requests[0].checkoutMode, 'apple_pay');
+  assert.equal(requests[0].checkoutItem, opts.itemId);
+  assert.equal(checkout.isGuest, true);
+  assert.equal(window.location.href, undefined);
+  assert.deepEqual(events, []);
+  checkout.onClick();
+  assert.deepEqual(events.map(e => e.name), ['checkout_click', 'begin_checkout']);
+  assert.equal(events[0].params.checkout_item, opts.itemId);
+  auth.currentUser = { uid: 'another-buyer' };
+  assert.equal(checkout.isCurrentBuyer(), false);
+  checkout.onClick();
+  assert.equal(events.length, 2);
+});
+
+test('unavailable wallet and invalid wallet returns do not redirect, alert or report a checkout', async () => {
+  global.alert = () => assert.fail('wallet setup must leave the normal checkout available');
+  response = () => new Response(null, { status: 503 });
+  await assert.rejects(prepareApplePayCheckout(opts));
+  response = () => Response.json({ sessionId: 'cs_bad', clientSecret: 'example', returnUrl: 'https://example.org/' });
+  await assert.rejects(prepareApplePayCheckout(opts));
+  assert.deepEqual(events, []);
+  assert.equal(window.location.href, undefined);
 });

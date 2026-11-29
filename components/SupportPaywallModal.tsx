@@ -17,10 +17,12 @@ import { en } from "@/i18n";
 import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { JohnFace } from "@/components/JohnFace";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { PaywallApplePay } from "@/components/PaywallApplePay";
+import type { ApplePayCheckout } from "@/lib/startCheckout";
 import { GuestPaidNotice } from "@/components/GuestPaidNotice";
 import type { PaywallHit } from "@/lib/paywallTestIds";
 
-interface SupportPaywallModalProps {
+interface SupportPaywallBaseProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   feature: string;
@@ -34,6 +36,11 @@ interface SupportPaywallModalProps {
   /** Masked address a guest checkout from this browser already paid for (lib/guestPaidHint.ts). */
   paidEmail?: string | null;
 }
+
+type SupportPaywallModalProps = SupportPaywallBaseProps & (
+  | { prepareApplePay: () => Promise<ApplePayCheckout>; walletPreview?: never }
+  | { walletPreview: React.ReactNode; prepareApplePay?: never }
+);
 
 const DMV_BENEFITS = [
   "Safety & Emergencies and State Laws",
@@ -70,13 +77,19 @@ export function SupportPaywallModal({
   benefits,
   hit = 1,
   paidEmail = null,
+  prepareApplePay,
+  walletPreview,
 }: SupportPaywallModalProps) {
-  const price = usePremiumPrice();
+  const localPrice = usePremiumPrice();
+  const [walletPrice, setWalletPrice] = useState<string | null>(null);
+  const price = walletPrice ?? localPrice;
   const message = MESSAGES[hit];
   const [loading, setLoading] = useState(false);
+  const [walletBusy, setWalletBusy] = useState(false);
   const isNative = useIsNativeApp();
 
   const handleUpgrade = async () => {
+    if (loading || walletBusy) return;
     setLoading(true);
     try {
       await onUpgrade();
@@ -124,9 +137,12 @@ export function SupportPaywallModal({
           </div>
         ) : (
           <div className="flex flex-col items-center gap-1">
+            {open && !isNative && (prepareApplePay
+              ? <PaywallApplePay prepare={prepareApplePay} disabled={loading} onBusyChange={setWalletBusy} onTotalChange={setWalletPrice} />
+              : walletPreview)}
             <Button
               onClick={isGuest && isNative ? onSignUp : handleUpgrade}
-              disabled={loading}
+              disabled={loading || walletBusy}
               className="w-full bg-brand hover:bg-brand-hover text-white font-semibold py-6 text-base rounded-full"
             >
               {loading ? (

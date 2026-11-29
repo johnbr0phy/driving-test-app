@@ -269,6 +269,7 @@ function StatsContent() {
           onOpenChange={(open) => open ? openStatsPaywall("full_stats", "Full Stats") : upgrade.onOpenChange(false)}
           feature="full_stats"
           onUpgrade={upgrade.handleUpgrade}
+          prepareApplePay={upgrade.prepareApplePay}
           isGuest={isGuest}
           onSignUp={() => router.push(signupDestination)}
         />

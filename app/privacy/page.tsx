@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "November 27, 2026";
+const UPDATED = "November 28, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -81,7 +81,8 @@ export default function PrivacyPage() {
                 and your count with your account and email you to say so, until you delete the account.
               </li>
               <li>
-                <strong>Payments:</strong> if you buy Premium, Stripe handles the card or other payment method. We receive
+                <strong>Payments.</strong> On compatible web browsers, opening a Premium offer can load Stripe to display
+                Apple Pay and prepare a checkout. If you pay, Stripe processes the payment. We receive
                 the amount, currency, country, date, the page you bought from and how you first found Tigertest (the
                 first page you opened and whether you came from a search engine, an AI assistant, a friend&apos;s link
                 or directly), never your card number. If you buy without being signed in, we use the email you give
@@ -159,7 +160,8 @@ export default function PrivacyPage() {
             <ul className={ul}>
               <li>
                 <strong>Needed to work:</strong> sign-in, your progress and settings (kept in your browser&apos;s storage),
-                your country, language and theme, and your cookie choice.
+                your country, language and theme, and your cookie choice. If you open a guest checkout, a secure cookie
+                helps us match a completed payment to the browser that started it.
               </li>
               <li>
                 <strong>Google Analytics</strong> (cookies named _ga): how people use the site. In the EU, EEA, UK and

@@ -57,7 +57,12 @@ let event;
 const stripe = {
   customers: { list: async () => ({ data: [] }), create: async ({ email }) => ({ id: `cus_${email}` }) },
   checkout: { sessions: {
-    create: async params => { created.push(params); const id = `cs_test_${created.length}`; sessions.set(id, { id, created: Math.floor(Date.now() / 1000), metadata: params.metadata, payment_status: 'unpaid', currency: 'usd', amount_total: 999, payment_intent: `pi_${id}` }); return { id, url: `https://checkout.stripe.test/${id}` }; },
+    create: async params => {
+      created.push(params);
+      const id = `cs_test_${created.length}`;
+      sessions.set(id, { id, created: Math.floor(Date.now() / 1000), metadata: params.metadata, payment_status: 'unpaid', currency: 'usd', amount_total: 999, payment_intent: `pi_${id}` });
+      return params.ui_mode === 'custom' ? { id, client_secret: `${id}_secret_test`, url: null } : { id, url: `https://checkout.stripe.test/${id}` };
+    },
     retrieve: async id => { const s = sessions.get(id); if (!s) throw new Error('No such checkout.session'); return s; },
   } },
   webhooks: { constructEvent: () => event },
@@ -681,4 +686,97 @@ test('full refund before purchase confirmation remains fully refunded after olde
   assert.equal(rows.get(payment).status, 'refunded');
   assert.equal(rows.get(payment).refundedCents, 999);
   assert.equal(rows.has('pendingStripeRefunds/' + intent), false);
+});
+
+const walletBody = { checkoutMode: 'apple_pay', returnPath: '/ccat/stats?tab=community', checkoutDevice: 'mobile', checkoutItem: 'ccat_stats', paywallPreviewId: previewId };
+const startWallet = (token, cookies = 'tt-cc=US', fields = {}) =>
+  post(checkout, '/api/stripe/checkout', { ...walletBody, ...fields }, token, cookies, previewHeaders);
+const walletClick = (id, sessionId, cookies = 'tt-cc=US') =>
+  post(previewExposure, '/api/analytics/paywall-preview', { id, sessionId, kind: 'wallet_started' }, undefined, cookies, previewHeaders);
+
+const walletCookie = response => {
+  const set = response.headers.get('set-cookie');
+  assert.match(set, /^__Host-tt-wallet-[a-f0-9]{20}=[A-Za-z0-9_-]{32};/);
+  assert.match(set, /; Path=\/;/i);
+  assert.match(set, /; Secure/i);
+  assert.match(set, /; HttpOnly/i);
+  return set.split(';')[0];
+};
+
+test('the inline wallet returns an Elements session and a safe success path; hosted keeps its redirect', async () => {
+  const buyer = addUser('wallet@example.com');
+  const wallet = await startWallet('tok-' + buyer.uid, 'tt-cc=US', { returnUrl: 'https://outside.example', email: 'different@example.com' });
+  assert.equal(wallet.status, 200);
+  const data = await wallet.json();
+  const params = created[0];
+  assert.equal(params.ui_mode, 'custom');
+  assert.deepEqual(params.payment_method_types, ['card']);
+  assert.deepEqual(params.adaptive_pricing, { enabled: false });
+  assert.equal(params.customer, undefined);
+  assert.equal(params.customer_email, buyer.email);
+  assert.equal(params.customer_creation, 'always');
+  assert.equal(params.metadata.userId, buyer.uid);
+  assert.equal(params.after_expiration, undefined, 'unopened wallets must not send recovery emails');
+  assert.equal(params.success_url, undefined);
+  assert.equal(params.cancel_url, undefined);
+  assert.equal(params.line_items[0].price, 'price_usd');
+  assert.equal(data.clientSecret, data.sessionId + '_secret_test');
+  assert.equal(data.returnUrl, 'https://www.tigertest.io/ccat/stats?tab=community&session_id=' + data.sessionId + '&success=true');
+  assert.equal(params.return_url, data.returnUrl.replace(data.sessionId, '{CHECKOUT_SESSION_ID}'));
+  assert.equal(wallet.headers.get('set-cookie'), null);
+
+  const hosted = await post(checkout, '/api/stripe/checkout', {}, 'tok-' + buyer.uid);
+  assert.match((await hosted.json()).checkoutUrl, /^https:\/\/checkout\.stripe\.test/);
+  assert.equal(created[1].after_expiration.recovery.enabled, true);
+  assert.equal(created[1].ui_mode, undefined);
+});
+
+test('wallet preparation consumes neither real checkout starts nor the hosted guest checkout allowance', async () => {
+  const wallet = await startWallet();
+  const data = await wallet.json();
+  assert.equal(wallet.status, 200);
+  const exp = 'paywallPreviewExposures/' + previewId;
+  assert.ok(rows.has(exp));
+  assert.equal(rows.get(exp).checkoutAt, undefined);
+  assert.equal(created[0].after_expiration, undefined);
+  assert.equal((await walletClick(previewId, '../bad')).status, 400);
+  assert.equal((await walletClick('e1353b1e-c5d5-444e-a238-23ea214ad660', data.sessionId)).status, 204);
+  assert.equal((await walletClick(previewId, 'cs_other')).status, 204);
+  assert.equal((await walletClick(previewId, data.sessionId, 'tt-cc=US; tt-consent=denied')).status, 403);
+  assert.equal(rows.get(exp).checkoutAt, undefined);
+  assert.equal((await walletClick(previewId, data.sessionId)).status, 204);
+  const first = rows.get(exp).checkoutAt;
+  assert.ok(first);
+  assert.equal((await walletClick(previewId, data.sessionId)).status, 204);
+  assert.equal(rows.get(exp).checkoutAt, first);
+  const { GUEST_CHECKOUTS_PER_IP_PER_DAY } = require('../lib/server/guestCheckout.ts');
+  for (let i = 1; i < GUEST_CHECKOUTS_PER_IP_PER_DAY; i++) assert.equal((await startWallet()).status, 200);
+  assert.equal((await startWallet()).status, 429);
+  assert.equal((await post(checkout, '/api/stripe/checkout', {})).status, 200);
+});
+
+test('guest wallet claim reuses a browser key across mounts, salts every session, and accepts either first tab', async () => {
+  const first = await startWallet();
+  const tab1 = walletCookie(first);
+  const firstId = (await first.json()).sessionId;
+  const concurrent = await startWallet();
+  const tab2 = walletCookie(concurrent);
+  assert.notEqual(tab1.split('=')[0], tab2.split('=')[0]);
+  const jar = tab1 + '; ' + tab2;
+  const next = await startWallet(undefined, jar);
+  assert.equal(walletCookie(next), tab1);
+  assert.notEqual(created[0].metadata.guestKey, created[2].metadata.guestKey);
+  assert.notEqual(created[0].metadata.walletGuestSalt, created[2].metadata.walletGuestSalt);
+
+  const latest = (await next.json()).sessionId;
+  pay(firstId, 'first@example.com');
+  await fireWebhook(firstId);
+  assert.ok(rows.get('paywallPreviewExposures/' + previewId).checkoutAt, 'paying covers a lost start beacon');
+  assert.equal(rows.get('payments/pi_' + firstId).paywallPreviewId, previewId);
+  assert.equal((await post(purchaseReceipt, '/api/stripe/purchase-receipt', { sessionId: firstId }, undefined, jar)).status, 200);
+  assert.equal((await post(purchaseReceipt, '/api/stripe/purchase-receipt', { sessionId: firstId }, undefined, tab2)).status, 202);
+  assert.equal((await back(firstId, tab2)).body.status, 'other_browser');
+  assert.equal((await back(firstId, jar)).body.status, 'sign_in');
+  pay(latest, 'second@example.com');
+  assert.equal((await back(latest, jar)).body.status, 'sign_in');
 });

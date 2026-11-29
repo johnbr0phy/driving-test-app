@@ -189,12 +189,12 @@
   {
     "questionId": "HKIIQE3-TYP-012",
     "category": "iiqe3Types",
-    "question": "Which event triggers payment under a pure endowment rather than an ordinary endowment plan?",
+    "question": "Which event is required for payment of the face amount under a pure endowment?",
     "options": [
       "Survival to the specified date",
-      "Death before the specified date",
-      "First premium payment",
-      "First annual policy review"
+      "Death during the specified term",
+      "Either survival or earlier death",
+      "Death after the specified term"
     ],
     "explanation": "The IA Study Notes distinguish the survival-only pure endowment from an ordinary endowment that also pays on earlier death. A premium payment alone does not trigger the benefit.",
     "source": {
@@ -293,10 +293,10 @@
     "category": "iiqe3Types",
     "question": "A universal life owner skips premiums after the initial year. What principally threatens continuation of cover?",
     "options": [
-      "Insufficient cash value",
-      "Missed dividend payment",
-      "Change of beneficiary",
-      "Late annual report"
+      "Cash value falling below required charges",
+      "Premiums falling below the first-year total",
+      "Credited interest falling below charges",
+      "Cash value falling below the death benefit"
     ],
     "explanation": "The IA Study Notes allow flexible premiums but require enough cash value to meet expenses and mortality charges. A premium holiday is not cost-free cover.",
     "source": {
@@ -393,14 +393,14 @@
   {
     "questionId": "HKIIQE3-TYP-024",
     "category": "iiqe3Types",
-    "question": "For a unit-linked policy, how is the unit purchase price normally selected when premiums are allocated?",
+    "question": "A policy allocates HK$1,200 when units cost HK$3, versus HK$2 at inception. How many units are bought?",
     "options": [
-      "Price applicable at purchase",
-      "Price fixed at policy inception",
-      "Price applying at the next claim",
-      "Price at the previous annual review"
+      "400 units",
+      "600 units",
+      "2,400 units",
+      "3,600 units"
     ],
-    "explanation": "The IA Study Notes describe premiums buying units at the price applicable when purchased. Inception does not fix the price of every later allocation.",
+    "explanation": "The IA Study Notes allocate units at the price applicable when purchased. HK$1,200 divided by HK$3 buys 400 units; the inception price does not apply to this allocation.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
       "locator": "PDFpage33,section2.2.2(a)",

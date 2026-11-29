@@ -3,7 +3,7 @@
 import { Lock } from "lucide-react";
 import { QuizRow } from "@/components/QuizRow";
 import { useTranslation } from "@/contexts/LanguageContext";
-import { useCommunityStats, type CommunityStatsData } from "@/hooks/useCommunityStats";
+import { useCommunityStats, type CommunityQuestion, type CommunityStatsData } from "@/hooks/useCommunityStats";
 import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { showsTestTakerCount } from "@/lib/communityStats";
 
@@ -12,7 +12,7 @@ const FREE_LIMIT_MOBILE = 2;
 
 interface Props {
   isPremium: boolean;
-  onUpgradeClick: () => void;
+  onUpgradeClick: (sample: CommunityQuestion) => void;
 }
 
 export function CommunityWrongQuestions(props: Props) {
@@ -134,7 +134,7 @@ export function CommunityWrongQuestionsList({
                 {t("stats.upgradeToSeeFullList")}
               </p>
               <button
-                onClick={onUpgradeClick}
+                onClick={() => onUpgradeClick(data.questions[FREE_LIMIT])}
                 className="inline-flex items-center px-4 py-2 bg-brand text-white text-sm font-medium rounded-full hover:bg-brand-hover transition-colors shadow-lg"
               >
                 {t("common.unlockWithPremium")}

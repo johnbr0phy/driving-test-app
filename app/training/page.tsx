@@ -24,6 +24,8 @@ import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { states } from "@/data/states";
 import { en, es, vi, ko, zh } from "@/i18n";
 import { PaywallModal } from "@/components/PaywallModal";
+import { dmvHeaderStatsContext } from "@/lib/statsPaywallPreview";
+import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { trackPaywallDismissed, trackPaywallHit, trackStatsEntry, trackViewItem } from "@/lib/analytics";
 import { DMV_EXAM_ID } from "@/lib/classes";
 import { recordClassAnswer } from "@/lib/classProgress";
@@ -44,15 +46,14 @@ function TrainingPageContent() {
 
   const selectedState = useStore((state) => state.selectedState);
   const isGuest = useStore((state) => state.isGuest);
-  const hasPremiumAccess = useStore((state) => state.hasPremiumAccess);
+  const inClass = inClassFor(useClassMemberships(), DMV_EXAM_ID);
   const [paywallOpen, setPaywallOpen] = useState(false);
   // Picked after mount so the server HTML and first client render match.
   const [ctaIndex, setCtaIndex] = useState(0);
   useEffect(() => setCtaIndex(Math.floor(Math.random() * en.testCtas.length)), []);
   const ctaText = (language === "es" ? es.testCtas : language === "vi" ? vi.testCtas : language === "ko" ? ko.testCtas : language === "zh" ? zh.testCtas : en.testCtas)[ctaIndex];
-  const isPremium = hydrated ? hasPremiumAccess() : false;
   // Non-paying people on a roll get John's "tell a friend" ask in place of a question.
-  const { ready: premiumReady } = useIsPremium();
+  const { isPremium, ready: premiumReady } = useIsPremium();
   const completedTests = useStore((state) => state.completedTests);
   const trainingAnswerHistory = useStore((state) => state.trainingAnswerHistory);
   const dmvAnswered = v1GuestCounts(selectedState, completedTests, trainingAnswerHistory).answered;
@@ -360,7 +361,7 @@ function TrainingPageContent() {
         subtitle={isSetMode && setProgress ? `${setProgress.correct}/${setProgress.total} ${t("trainingPage.questionsCorrect")}` : undefined}
         progress={isSetMode && setProgress && setProgress.total > 0 ? setProgress.correct / setProgress.total : undefined}
         right={
-          isPremium ? (
+          isPremium || inClass ? (
             <Link
               href="/stats"
               onClick={() => noteStatsSource("bar_link")}
@@ -460,7 +461,9 @@ function TrainingPageContent() {
       </div>
 
       <PaywallModal
-        open={paywallOpen}
+        examId="dmv"
+        previewContext={paywallOpen ? dmvHeaderStatsContext(useStore.getState().getQuestionPerformance()) : undefined}
+        open={paywallOpen && !isPremium && !inClass}
         onOpenChange={(open) => {
           if (!open && paywallOpen) trackPaywallDismissed("training_set_4", "training_header_stats");
           setPaywallOpen(open);

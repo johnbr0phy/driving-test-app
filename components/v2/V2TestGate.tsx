@@ -14,6 +14,9 @@ import { useIsNativeApp } from "@/hooks/useIsNativeApp";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { useV2Paywall, V2Paywall } from "./V2Paywall";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { ExamPremiumLockOffer } from "@/components/exam/ExamPremiumLockOffer";
+import { timedTestOffer } from "@/lib/examPremiumOffer";
+import { recordPaywallPreviewFreeExit } from "@/lib/paywallPreviewTest";
 import { useV2Ui } from "@/lib/v2/ui";
 
 /**
@@ -49,28 +52,32 @@ export function V2TestGate({
 
   const test = exam.tests.find((t) => t.number === testNumber);
   const testName = test?.name ?? ui.practiceTestN(testNumber);
+  const itemKey = `test_${testNumber}`;
+  const context = timedTestOffer(exam, testName);
   return (
-    <div className="flex flex-1 items-center justify-center bg-gray-50 dark:bg-gray-950 px-6 py-12">
-      <div className="w-full max-w-md text-center">
-        <Image src={getTigerAsset(exam.id, 1)} alt="" width={112} height={112} className="mx-auto h-28 w-28 object-contain" />
-        <h1 className="mt-3 flex items-center justify-center gap-2 text-2xl font-bold text-gray-900 dark:text-gray-50">
-          <Lock className="h-5 w-5 text-gray-500 dark:text-gray-400" /> {exam.shortName} {testName}
-        </h1>
-        <p className="mt-2 text-gray-600 dark:text-gray-300">
-          {ui.testLockBody(!!test?.heldOut, ui.otherPremiumExams)}
-        </p>
-        <button
-          type="button"
-          onClick={() => paywall.open(`test_${testNumber}`, testName)}
-          className="mt-6 w-full rounded-xl bg-brand py-3.5 text-base font-bold text-white"
-        >
-          {ui.unlockWithPremium(isNative ? null : price)}
-        </button>
-        <Link href={routes.dashboard} className="mt-3 block text-sm font-semibold text-gray-500 dark:text-gray-400">
-          {ui.backToDashboardLink}
-        </Link>
+    <ExamPremiumLockOffer context={context} onUpgrade={() => paywall.directUpgrade(itemKey)} dashboard={routes.dashboard}>
+      <div className="flex flex-1 items-center justify-center bg-gray-50 dark:bg-gray-950 px-6 py-12">
+        <div className="w-full max-w-md text-center">
+          <Image src={getTigerAsset(exam.id, 1)} alt="" width={112} height={112} className="mx-auto h-28 w-28 object-contain" />
+          <h1 className="mt-3 flex items-center justify-center gap-2 text-2xl font-bold text-gray-900 dark:text-gray-50">
+            <Lock className="h-5 w-5 text-gray-500 dark:text-gray-400" /> {exam.shortName} {testName}
+          </h1>
+          <p className="mt-2 text-gray-600 dark:text-gray-300">
+            {ui.testLockBody(!!test?.heldOut, ui.otherPremiumExams)}
+          </p>
+          <button
+            type="button"
+            onClick={() => paywall.open(itemKey, testName, context)}
+            className="mt-6 w-full rounded-xl bg-brand py-3.5 text-base font-bold text-brand-foreground hover:bg-brand-hover focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+          >
+            {ui.unlockWithPremium(isNative ? null : price)}
+          </button>
+          <Link href={routes.dashboard} onClick={() => recordPaywallPreviewFreeExit()} className="mt-3 block text-sm font-semibold text-gray-500 dark:text-gray-400">
+            {ui.backToDashboardLink}
+          </Link>
+        </div>
+        <V2Paywall exam={exam} {...paywall.modalProps} />
       </div>
-      <V2Paywall exam={exam} {...paywall.modalProps} />
-    </div>
+    </ExamPremiumLockOffer>
   );
 }

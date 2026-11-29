@@ -16,6 +16,8 @@ import { DmvStatePrompt } from "@/components/dashboard/DmvStatePicker";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { PaywallModal } from "@/components/PaywallModal";
+import { communityQuestionSample, personalTopicSample } from "@/lib/statsPaywallPreview";
+import type { CommunityQuestion } from "@/hooks/useCommunityStats";
 import { Question } from "@/types";
 import { getQuestionsData } from "@/lib/testGenerator";
 import { getExamForQuestionId } from "@/lib/exams";
@@ -85,6 +87,7 @@ function StatsContent() {
   const [sortField, setSortField] = useState<SortField>("wrong");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
 
+  const [communitySample, setCommunitySample] = useState<CommunityQuestion>();
   const upgrade = useUpgradeFlow("stats_page");
   const openStatsPaywall = (item: string, label: string) => upgrade.openPaywall("stats_page", item, label);
 
@@ -106,7 +109,7 @@ function StatsContent() {
 
   // Get performance data and merge with questions
   const questionsWithPerformance = useMemo((): QuestionWithPerformance[] => {
-    if (!hydrated) return [];
+    if (!hydrated || !accountReady) return [];
 
     const performance = getQuestionPerformance();
     const performanceMap = new Map(
@@ -123,7 +126,7 @@ function StatsContent() {
         accuracy: perf?.accuracy || 0,
       };
     });
-  }, [stateQuestions, getQuestionPerformance, hydrated]);
+  }, [stateQuestions, getQuestionPerformance, hydrated, accountReady]);
 
   // Sort questions
   const sortedQuestions = useMemo(() => {
@@ -253,6 +256,15 @@ function StatsContent() {
         <div className="relative container mx-auto px-4 py-6 max-w-3xl">
         {/* Paywall Modal */}
         <PaywallModal
+          examId="dmv"
+          previewContext={{
+            examId: "dmv",
+            kind: "stats",
+            title: activeTab === "community" ? "Common mistakes on the DMV test" : "Your DMV practice stats",
+            stat: !upgrade.paywallOpen ? undefined : activeTab === "community"
+              ? communityQuestionSample(communitySample)
+              : personalTopicSample(questionsWithPerformance, (q) => t(`categories.${q.category}`)),
+          }}
           open={upgrade.paywallOpen}
           onOpenChange={(open) => open ? openStatsPaywall("full_stats", "Full Stats") : upgrade.onOpenChange(false)}
           feature="full_stats"
@@ -296,7 +308,10 @@ function StatsContent() {
         {activeTab === "community" && (
           <CommunityWrongQuestions
             isPremium={isPremium}
-            onUpgradeClick={() => openStatsPaywall("community_wrong_questions", "Community Wrong Questions")}
+            onUpgradeClick={(sample) => {
+              setCommunitySample(sample);
+              openStatsPaywall("community_wrong_questions", "Community Wrong Questions");
+            }}
           />
         )}
 

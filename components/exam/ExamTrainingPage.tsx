@@ -33,6 +33,7 @@ import { v1GuestCounts } from "@/components/GuestSaveCard";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
 import { useTestSetMigration } from "@/hooks/useTestSetMigration";
 import { useExamLocks } from "@/hooks/useExamLocks";
+import { trainingSetOffer } from "@/lib/examPremiumOffer";
 import { ExamLockScreen } from "@/components/exam/ExamLockScreen";
 
 // Shared training page for registry exams: the DMV training page (set mode
@@ -299,7 +300,17 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
   const setLabel = partInfo ? trainingPartName(partInfo, lang) : setDef?.name ?? ui.setN(setNumber ?? 0);
 
   if (accessLocked) {
-    return <ExamLockScreen exam={source} routes={routes} ui={ui} title={setLabel} where="set" itemKey={`set_${setNumber}`} />;
+    return (
+      <ExamLockScreen
+        exam={source}
+        routes={routes}
+        ui={ui}
+        title={setLabel}
+        where="set"
+        itemKey={`set_${setNumber}`}
+        previewContext={trainingSetOffer(exam, setLabel, partInfo?.size ?? setDef?.size, setDef?.categories[0])}
+      />
+    );
   }
   const followingPart = part ? unfinishedPart(part) : undefined;
   const dashboardHref = `${routes.dashboard}?completed=training:${setNumber}${part ? `&part=${part}` : ""}`;

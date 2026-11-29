@@ -54,3 +54,13 @@ export function v2DarkThemeStyle(theme: ExamV2Config["theme"]): CSSProperties {
     "--v2-brand-dark-dm-override": `${dh} ${ds}% ${Math.max(bl + 15, 65)}%`,
   } as CSSProperties;
 }
+
+/** Use the same theme on the exam page and on dialogs mounted outside it. */
+export function v2ThemeStyle(theme: ExamV2Config["theme"]): CSSProperties {
+  return {
+    "--v2-brand-override": theme.brand,
+    "--v2-brand-dark-override": theme.brandDark,
+    "--v2-brand-light-override": theme.brandLight,
+    ...v2DarkThemeStyle(theme),
+  } as CSSProperties;
+}

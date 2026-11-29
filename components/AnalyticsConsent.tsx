@@ -62,6 +62,7 @@ export function AnalyticsConsent() {
     if (allowed && enabled.current === false && typeof w.gtag === "function") {
       w.gtag("config", GA_ID, { page_path: pathname });
     }
+    if (enabled.current !== allowed) window.dispatchEvent(new Event("tigertest-analytics-permission"));
     enabled.current = allowed;
     setBanner(needsConsentBanner(pathname));
   }, [pathname]);

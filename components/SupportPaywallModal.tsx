@@ -2,7 +2,7 @@
 
 // "Hi, I'm John" paywall: the same Premium (local price, lib/pricing.ts), pitched as chipping in to
 // keep Tigertest running, with the Premium features as the thank-you.
-// PaywallModal renders it for English readers (same props).
+// Kept for the historical admin preview of the retired John vs Classic experiment.
 
 import { useState } from "react";
 import {

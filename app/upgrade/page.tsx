@@ -12,44 +12,63 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { PaywallModal } from "@/components/PaywallModal";
 import { useUpgradeFlow } from "@/hooks/useUpgradeFlow";
 import { useIsPremium } from "@/hooks/useIsPremium";
-import { useAuth } from "@/contexts/AuthContext";
+import { useAccountNavigation } from "@/hooks/useAccountNavigation";
+import { AccountLoadRetry } from "@/components/AccountLoadRetry";
+import { useCurrentTest } from "@/hooks/useHomePath";
+import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
+import { safeAuthDestination, signupForDestination } from "@/lib/authDestination";
+import { upgradeCourse } from "@/lib/upgradeCourse";
+import { paywallTheme } from "@/lib/paywallTheme";
 import { QUIZ_LIMITS } from "@/lib/quizzes";
 
-const BENEFITS = [
+const QUIZ_BENEFITS = [
   `Up to ${QUIZ_LIMITS.premium.quizzes} quizzes with ${QUIZ_LIMITS.premium.questions} questions each`,
-  "All four DMV practice tests and training sets",
+  "Full question stats across Tigertest",
   "One-time purchase, no subscription",
 ];
 
 function UpgradeContent() {
   const params = useSearchParams();
   const router = useRouter();
-  const { user, loading } = useAuth();
-  const { isPremium, ready } = useIsPremium();
-  const redirect = params.get("redirect") ?? "/create";
-  const returnPath = redirect.startsWith("/") && !redirect.startsWith("//") ? redirect : "/create";
-  const { paywallOpen, openPaywall, onOpenChange, handleUpgrade } = useUpgradeFlow("upgrade_page", returnPath);
+  const { user, ready, loadFailed } = useAccountNavigation();
+  const { isPremium } = useIsPremium();
+  const currentTest = useCurrentTest();
+  const returnPath = safeAuthDestination(params.get("redirect"), "/create");
+  const course = upgradeCourse(returnPath);
+  const examId = course?.id ?? currentTest?.id ?? "site";
+  const memberships = useClassMemberships();
+  const skipOffer = isPremium || !!course && (course.free || inClassFor(memberships, course.id, course.familyId));
+  const theme = paywallTheme(examId);
+  const benefits = course
+    ? ["Review the questions you miss", "Access premium practice and stats across Tigertest", "One-time purchase, no subscription"]
+    : QUIZ_BENEFITS;
+  const replayQuery = new URLSearchParams({ redirect: returnPath }).toString();
+  const { paywallOpen, openPaywall, onOpenChange, handleUpgrade } = useUpgradeFlow("upgrade_page", returnPath, examId);
   const open = () => openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
 
   useEffect(() => {
-    if (loading || !ready) return;
-    if (isPremium) router.replace(returnPath);
+    if (!ready) return;
+    if (skipOffer) router.replace(returnPath);
     else openPaywall("quizzes", "quizzes_premium", "Quizzes Premium");
     // openPaywall is recreated each render; the page opens the modal once auth settles.
-  }, [loading, ready, isPremium, router, returnPath]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [ready, skipOffer, router, returnPath]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (user && loadFailed) return <AccountLoadRetry uid={user.uid} />;
 
   return (
-    <div className="flex-1 bg-gray-50 dark:bg-gray-950 px-4 py-12">
+    <div data-theme={theme.id} style={theme.style} className={`flex-1 bg-gray-50 dark:bg-gray-950 px-4 py-12 ${theme.className}`}>
       <div className="max-w-md mx-auto text-center">
         <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-2">Tigertest Premium</h1>
         <p className="text-gray-600 dark:text-gray-300 mb-6">
-          {isPremium ? "You already have Premium. Taking you back." : "One purchase unlocks more quizzes, more questions and the full DMV course."}
+          {skipOffer ? "Taking you back to your practice." : course
+            ? `Explore Premium for your ${course.name} practice.`
+            : "One purchase lets you create more quizzes with more questions."}
         </p>
-        {!isPremium && (
+        {ready && !skipOffer && (
           <button
             type="button"
             onClick={open}
-            className="inline-flex items-center justify-center rounded-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-6 py-3 font-semibold"
+            className="inline-flex items-center justify-center rounded-full bg-brand text-brand-foreground hover:bg-brand-hover px-6 py-3 font-semibold"
           >
             See what&apos;s included
           </button>
@@ -59,16 +78,30 @@ function UpgradeContent() {
         </p>
       </div>
       <PaywallModal
-        open={paywallOpen}
+        examId={examId}
+        previewContext={course ? {
+          examId,
+          kind: "test",
+          title: `${course.name} practice`,
+          benefits,
+        } : {
+          examId,
+          kind: "quiz",
+          title: "Create more quizzes",
+          detail: `Build quizzes with up to ${QUIZ_LIMITS.premium.questions} questions each.`,
+          benefits,
+        }}
+        open={ready && !skipOffer && paywallOpen}
         onOpenChange={(open) => {
           onOpenChange(open);
           if (!open) router.push(returnPath);
         }}
         feature="quizzes"
         onUpgrade={handleUpgrade}
-        benefits={BENEFITS}
+        benefits={benefits}
+        hideSocialProof={course?.id !== "dmv"}
         isGuest={!user}
-        onSignUp={() => router.push(`/signup?redirect=${encodeURIComponent(`/upgrade?redirect=${returnPath}`)}`)}
+        onSignUp={() => router.push(signupForDestination("/upgrade", replayQuery))}
       />
     </div>
   );

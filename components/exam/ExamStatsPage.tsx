@@ -24,6 +24,7 @@ import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { inClassFor, useClassMemberships } from "@/hooks/useClassMemberships";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { PaywallModal } from "@/components/PaywallModal";
+import { communityQuestionSample, personalTopicSample } from "@/lib/statsPaywallPreview";
 import { Question } from "@/types";
 import { getExamQuestions } from "@/lib/examData";
 import { ExamConfig } from "@/lib/exams";
@@ -125,7 +126,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
   }, [communityRaw, examQuestions]);
 
   const questionsWithPerformance = useMemo((): QuestionWithPerformance[] => {
-    if (!hydrated) return [];
+    if (!hydrated || !accountReady) return [];
     const performanceMap = new Map(
       getQuestionPerformance(exam.stateCode).map((p) => [p.questionId, p])
     );
@@ -139,7 +140,7 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
         accuracy: perf?.accuracy || 0,
       };
     });
-  }, [examQuestions, exam.stateCode, getQuestionPerformance, hydrated]);
+  }, [examQuestions, exam.stateCode, getQuestionPerformance, hydrated, accountReady]);
 
   const sortedQuestions = useMemo(() => {
     return [...questionsWithPerformance].sort((a, b) => {
@@ -231,6 +232,15 @@ function ExamStatsContent({ exam: source }: { exam: ExamConfig }) {
     <StatsPageShell backHref={returnHref} backLabel={t("common.back")}>
           <PaywallModal
             examId={exam.id}
+            previewContext={{
+              examId: exam.id,
+              kind: "stats",
+              benefits: examPaywallCopy(lang).stats(examQuestions.length, exam.shortName),
+              title: showCommunity ? `Common mistakes on ${exam.shortName}` : `Your ${exam.shortName} stats`,
+              stat: !upgrade.paywallOpen ? undefined : showCommunity
+                ? communityQuestionSample(communityData?.questions[0])
+                : personalTopicSample(questionsWithPerformance, (q) => exam.categoryLabels[q.category] ?? q.category),
+            }}
             open={upgrade.paywallOpen}
             onOpenChange={(open) => open ? openStatsPaywall("full_stats", "Full Stats") : upgrade.onOpenChange(false)}
             feature="full_stats"

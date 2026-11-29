@@ -1,5 +1,7 @@
 "use client";
 
+import { useState } from "react";
+import type { PremiumOfferContext } from "@/components/ContextualPremiumOffer";
 import { useRouter } from "next/navigation";
 import { PaywallModal } from "@/components/PaywallModal";
 import { useStore } from "@/store/useStore";
@@ -17,10 +19,17 @@ export function useV2Paywall(exam: ExamV2Config, location: string) {
   const routes = v2Routes(exam);
   const ui = useV2Ui().dashboard;
   const upgrade = useUpgradeFlow(`${exam.id}_${location}`, routes.dashboard);
+  const [previewContext, setPreviewContext] = useState<PremiumOfferContext>();
+  const feature = `${exam.id}_premium`;
+  const itemId = (key: string) => `${V2_PAYWALL_PREFIX}${exam.id}_${key}`;
   return {
-    open: (itemKey: string, itemLabel: string) =>
-      upgrade.openPaywall(`${exam.id}_premium`, `${V2_PAYWALL_PREFIX}${exam.id}_${itemKey}`, ui.paywallItem(exam.shortName, itemLabel)),
+    open: (itemKey: string, itemLabel: string, context: PremiumOfferContext) => {
+      setPreviewContext(context);
+      upgrade.openPaywall(feature, itemId(itemKey), ui.paywallItem(exam.shortName, itemLabel));
+    },
+    directUpgrade: (itemKey: string) => upgrade.handleDirectUpgrade(feature, itemId(itemKey)),
     modalProps: {
+      previewContext,
       open: upgrade.paywallOpen,
       onOpenChange: upgrade.onOpenChange,
       onUpgrade: upgrade.handleUpgrade,
@@ -30,11 +39,13 @@ export function useV2Paywall(exam: ExamV2Config, location: string) {
 
 export function V2Paywall({
   exam,
+  previewContext,
   open,
   onOpenChange,
   onUpgrade,
 }: {
   exam: ExamV2Config;
+  previewContext?: PremiumOfferContext;
   open: boolean;
   onOpenChange: (open: boolean) => void;
   onUpgrade: () => Promise<void>;
@@ -45,6 +56,7 @@ export function V2Paywall({
   return (
     <PaywallModal
       examId={exam.id}
+      previewContext={previewContext}
       open={open}
       onOpenChange={onOpenChange}
       feature={`${exam.id}_premium`}

@@ -33,6 +33,7 @@ import { trackDailyQuizAnswer } from "@/lib/analytics";
 import { showsTestTakerCount } from "@/lib/communityStats";
 import { examPaywallCopy } from "@/lib/examPaywallCopy";
 import { PaywallModal } from "@/components/PaywallModal";
+import { communityQuestionSample, personalTopicSample } from "@/lib/statsPaywallPreview";
 import { CommonMistakesSoon, GatedStatsList, STATS_FREE_ROWS, StatsPageShell, StatsSortBar, StatsTab, StatsTabs, accuracyChipColor } from "@/components/stats/StatsParts";
 import { V2StatsRow, plainStem } from "./V2StatsRow";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
@@ -154,10 +155,20 @@ function StatsV2Content({ exam }: { exam: ExamV2Config }) {
   };
 
 
+  const communitySample = communityRows[0];
   return (
     <StatsPageShell backHref={returnHref} backLabel={ui.common.back}>
       <PaywallModal
         examId={exam.id}
+        previewContext={{
+          examId: exam.id,
+          kind: "stats",
+          benefits: examPaywallCopy(lang).stats(rows.length, exam.shortName),
+          title: showCommunity ? `Common mistakes on ${exam.shortName}` : `Your ${exam.shortName} stats`,
+          stat: !upgrade.paywallOpen ? undefined : showCommunity
+            ? communityQuestionSample(communitySample && { ...communitySample, question: plainStem(communitySample.question) })
+            : personalTopicSample(rows, (q) => exam.domainLabels[q.domain] ?? q.domain),
+        }}
         open={upgrade.paywallOpen}
         onOpenChange={upgrade.onOpenChange}
         feature="full_stats"

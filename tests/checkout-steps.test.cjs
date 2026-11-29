@@ -7,16 +7,16 @@ const { checkoutDeviceFor, checkoutItemId, checkoutExamId } = require('../lib/ch
 
 const auth = {};
 const originalLoad = Module._load;
-let startCheckout, trackPaywallDismissed;
+let startCheckout, trackPaywallDismissed, preview;
 try {
   Module._load = function(request, parent, main) {
     if (request === '@/lib/firebase') return { auth };
     if (request === '@/lib/funnel') return { checkoutAttribution: () => ({}) };
-    if (request === '@/lib/paywallTest') return { paywallVariantForCheckout: () => null, paywallHitForCheckout: () => null, paywallReturnForCheckout: () => null };
     if (request === '@/lib/enrollment') return {};
     return originalLoad.call(this, request, parent, main);
   };
   ({ startCheckout } = require('../lib/startCheckout.ts'));
+  preview = require('../lib/paywallPreviewTest.ts');
   ({ trackPaywallDismissed } = require('../lib/analytics.ts'));
 } finally { Module._load = originalLoad; }
 
@@ -31,7 +31,7 @@ beforeEach(() => {
     gtag(_type, name, params) { events.push({ name, params }); } };
   Object.defineProperty(global, 'navigator', { configurable: true, value: { userAgent: mobileUA, maxTouchPoints: 5 } });
   global.document = { cookie: 'tt-cc=US' };
-  global.localStorage = { getItem: k => storage.get(k) ?? null };
+  global.localStorage = { getItem: k => storage.get(k) ?? null, setItem: (k, v) => storage.set(k, v) };
   global.alert = () => {};
   response = () => Response.json({ checkoutUrl: 'https://checkout.stripe.test/' });
   global.fetch = async (url, options) => { requests.push(JSON.parse(options.body)); return response(); };
@@ -114,4 +114,57 @@ test('only predefined feature patterns cross the payment boundary', () => {
   assert.equal(checkoutDeviceFor('Mozilla Mac OS X (Macintosh)', 5), 'tablet');
   assert.equal(checkoutDeviceFor('Mozilla/5.0 (Android 14; Tablet)', 5), 'tablet');
   assert.equal(checkoutDeviceFor('Mozilla/5.0 (Windows NT 10.0)', 0), 'desktop');
+});
+
+test('first eligible mobile English lock assigns once, survives another lock and a failed exposure, then joins checkout', async () => {
+  const tick = () => new Promise(resolve => setImmediate(resolve));
+  assert.equal(preview.paywallPreviewIdForCheckout(), undefined);
+  assert.equal(preview.exposePaywallPreview('fr'), null);
+  document.cookie = 'tt-cc=GB';
+  assert.equal(preview.exposePaywallPreview('en'), null);
+  document.cookie = 'tt-cc=US';
+  window.location.pathname = '/upgrade';
+  window.location.search = '?redirect=%2Fks2-sats%2Fdashboard';
+  assert.equal(preview.exposePaywallPreview('en'), null);
+  window.location.search = '';
+  assert.equal(preview.exposePaywallPreview('en', 'elevenplus'), null);
+  assert.equal(storage.size, 0);
+  assert.equal(requests.length, 0);
+
+  document.cookie = 'tt-cc=GB; tt-consent=granted';
+  response = () => new Response(null, {status: 503});
+  const arm = preview.exposePaywallPreview('en');
+  assert.ok(['classic', 'preview'].includes(arm));
+  const id = preview.paywallPreviewIdForCheckout();
+  assert.ok(id);
+  await tick();
+  response = () => Response.json({checkoutUrl: 'https://checkout.stripe.test/'});
+  window.location.pathname = '/sat/dashboard';
+  assert.equal(preview.exposePaywallPreview('en'), arm);
+  assert.equal(preview.exposePaywallPreview('en'), arm);
+  await tick();
+  assert.deepEqual(requests, [{id, kind: 'exposed'}, {id, kind: 'exposed'}]);
+
+  preview.recordPaywallPreviewFreeExit();
+  preview.recordPaywallPreviewFreeExit();
+  await tick();
+  assert.deepEqual(requests.at(-1), {id, kind: 'continued'});
+  assert.equal(requests.length, 3);
+  await startCheckout(opts);
+  assert.equal(requests.at(-1).paywallPreviewId, id);
+  assert.ok(!('paywallVariant' in requests.at(-1)));
+  assert.equal(preview.paywallPreviewIdForCheckout('elevenplus'), undefined);
+  assert.equal(preview.paywallPreviewIdForCheckout(undefined, '/cogat/dashboard'), undefined);
+  document.cookie = 'tt-cc=GB; tt-consent=denied';
+  assert.equal(preview.exposePaywallPreview('en'), null);
+  assert.equal(preview.paywallPreviewIdForCheckout(), undefined);
+});
+
+test('shared paywall child-course exclusions match every current exam dashboard', () => {
+  const {TEST_CATALOG} = require('../lib/testCatalog.ts');
+  const {isChildPath} = require('../lib/privacyRegion.ts');
+  const {childPreviewContext} = require('../lib/paywallPreviewContext.ts');
+  for (const exam of TEST_CATALOG) {
+    assert.equal(childPreviewContext('/upgrade', '', exam.id), isChildPath(exam.dashboardHref), exam.id);
+  }
 });

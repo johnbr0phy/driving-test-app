@@ -175,9 +175,9 @@
     "question": "Under Etiqa Foreign Workers Medical, who must provide post-hospitalisation treatment for the original condition?",
     "options": [
       "Same attending physician",
-      "Any hospital-appointed specialist",
-      "Employer's panel physician",
-      "Any physician with a referral"
+      "Hospital's specialist",
+      "Employer's panel doctor",
+      "Referred medical practitioner"
     ],
     "explanation": "Etiqa requires treatment by the same attending physician for the condition responsible for the admission or day surgery. A panel appointment or referral alone does not satisfy that physician requirement.",
     "source": {
@@ -223,14 +223,14 @@
   {
     "questionId": "SGCG-FW-014",
     "category": "sgcgWorkers",
-    "question": "Under Etiqa Foreign Workers Medical, which event defines the effective date when later than policy commencement?",
+    "question": "Hired 1 April, declared 2 April, enrolled 4 April: Etiqa's policy commences 6 April. What is this employee's defined effective date?",
     "options": [
-      "First enrolment into the policy",
-      "First day employed by the firm",
-      "Issue of the employee's Work Permit",
-      "Receipt of the employee's premium"
+      "6 April",
+      "4 April",
+      "2 April",
+      "1 April"
     ],
-    "explanation": "Etiqa defines the effective date as the later of commencement and first enrolment. Employment, pass issuance and premium receipt do not replace that defined date; commencement conditions also apply.",
+    "explanation": "Etiqa uses the later of commencement and first enrolment, giving 6 April here. Enrolment before the policy starts does not advance the defined date; separate commencement conditions still apply.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
       "locator": "Page 2: Effective Date",

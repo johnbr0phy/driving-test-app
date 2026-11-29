@@ -70,14 +70,14 @@
   {
     "questionId": "SGCG-GRP-005",
     "category": "sgcgGroup",
-    "question": "Under AIG Corporate Edge GPA, which party bears contractual responsibility for paying the premium?",
+    "question": "Under AIG Corporate Edge GPA, who is contractually responsible for premium payments?",
     "options": [
-      "Policyholder organisation",
-      "Claim beneficiary",
-      "Treating medical practitioner",
-      "Insured employee's dependant"
+      "Named policyholder",
+      "Each insured employee",
+      "Broker arranging the cover",
+      "Payroll agent making deductions"
     ],
-    "explanation": "AIG defines the policyholder as the legal entity responsible for payment of the premium. A beneficiary receives a benefit but does not thereby become the policyholder.",
+    "explanation": "AIG Corporate Edge GPA assigns responsibility for premium payments to the legal entity or organisation named as policyholder. Arranging the cover or administering deductions does not transfer that contractual responsibility.",
     "source": {
       "url": "https://www.aig.sg/content/dam/aig/apac/singapore/documents/other/corporate-edge-group-personal-accident-policy-wordings-10th-Oct-2025.pdf",
       "locator": "SGAH CGU GPA202510, page 12, Policyholder",
@@ -138,14 +138,14 @@
   {
     "questionId": "SGCG-GRP-009",
     "category": "sgcgGroup",
-    "question": "Under AIG Corporate Edge GPA, which document establishes whether optional weekly disablement benefits were selected?",
+    "question": "Under AIG Corporate Edge GPA, which record specifies the weekly benefits purchased for this employer?",
     "options": [
-      "Policy schedule",
-      "Accident form",
-      "Hospital invoice",
-      "Medical discharge summary"
+      "Current policy schedule",
+      "Insurer's premium quotation",
+      "Standard policy wording",
+      "Employer's application form"
     ],
-    "explanation": "Weekly benefits apply when the relevant cover is specified in the schedule. Medical records establish facts about an injury, not which optional cover was purchased.",
+    "explanation": "Weekly indemnity benefits apply only when selected and shown on the policy schedule. Generic wording describes available cover, while a quotation or application does not replace the issued schedule recording the purchased benefits.",
     "source": {
       "url": "https://www.aig.sg/content/dam/aig/apac/singapore/documents/other/corporate-edge-group-personal-accident-policy-wordings-10th-Oct-2025.pdf",
       "locator": "SGAH CGU GPA202510, page 21, Weekly Benefits",

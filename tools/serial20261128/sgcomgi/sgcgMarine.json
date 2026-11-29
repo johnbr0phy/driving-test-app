@@ -104,14 +104,14 @@
   {
     "questionId": "SGCG-MAR-007",
     "category": "sgcgMarine",
-    "question": "Under Institute Cargo Clauses (A) 2009, which expense illustrates reasonable mitigation after insured damage?",
+    "question": "Under Institute Cargo Clauses (A) 2009, insured flooding damages cargo. Which additional expense may be reimbursed?",
     "options": [
-      "Drying after a covered flood",
-      "Packing cargo before dispatch",
-      "Cleaning containers before loading",
-      "Storing unsold seasonal cargo"
+      "Emergency drying charges",
+      "Late-delivery penalties",
+      "Lost resale margin",
+      "Routine warehouse overhead"
     ],
-    "explanation": "Reasonable charges to avert or minimise a recoverable loss can be reimbursed under the duty of assured clause. Routine preparation and commercial storage serve a different purpose.",
+    "explanation": "Institute Cargo Clauses (A) reimburse reasonable charges incurred to avert or minimise a recoverable loss. Drying wet cargo to prevent further deterioration meets that purpose; contractual penalties and ordinary trading costs do not.",
     "source": {
       "url": "https://www.if-insurance.com/globalassets/industrial/files/marine-cargo/institute-clauses/institute-cargo-clauses-a-2009.pdf",
       "locator": "CL382, clause 16",
@@ -206,14 +206,14 @@
   {
     "questionId": "SGCG-MAR-013",
     "category": "sgcgMarine",
-    "question": "Under AVN1D, a manoeuvring aircraft temporarily stops while taxiing under its own power. Which classification continues?",
+    "question": "Under AVN1D, a fixed-wing aircraft pauses while manoeuvring under its own power before takeoff. Which risk applies?",
     "options": [
       "Taxiing",
       "Moored",
       "Ground risk",
-      "Takeoff flight"
+      "Flight"
     ],
-    "explanation": "AVN1D states that taxiing does not cease merely because the aircraft temporarily halts. Flight has a separate definition.",
+    "explanation": "AVN1D treats movement under the aircraft's own power outside flight as taxiing and says a temporary halt does not end it. Physical immobility during that halt does not automatically make this a ground risk.",
     "source": {
       "url": "https://www.aicg.co.uk/common/Uploaded%20files/AICG%20site/AVN%20Wordings/2017/AVN1D_030816.pdf",
       "locator": "AVN1D 03.08.16, page 4, Definitions 5-8",
@@ -223,14 +223,14 @@
   {
     "questionId": "SGCG-MAR-014",
     "category": "sgcgMarine",
-    "question": "Under AVN1D, what scheduled amount caps the hull payment for a covered aircraft loss?",
+    "question": "Under AVN1D, what caps payment for a destroyed aircraft before applicable deductions?",
     "options": [
-      "Agreed value of the aircraft",
-      "Passenger injury limit",
-      "Annual aircraft premium",
-      "Baggage liability limit per person"
+      "Agreed aircraft value",
+      "Pre-loss market value",
+      "Cost of a new replacement",
+      "Latest surveyor valuation"
     ],
-    "explanation": "The aircraft loss or damage section limits payment to the agreed value specified in the schedule. Liability limits belong to separate sections.",
+    "explanation": "AVN1D caps aircraft loss or damage payments at the agreed value in the schedule, before applicable deductions. Market value or replacement cost is not substituted for that contractual cap.",
     "source": {
       "url": "https://www.aicg.co.uk/common/Uploaded%20files/AICG%20site/AVN%20Wordings/2017/AVN1D_030816.pdf",
       "locator": "AVN1D 03.08.16, page 6, Section I, Coverage 1(a)",
@@ -274,14 +274,14 @@
   {
     "questionId": "SGCG-MAR-017",
     "category": "sgcgMarine",
-    "question": "Under AVN1D, which section addresses covered injury to a passenger while boarding the aircraft?",
+    "question": "Under AVN1D, when does the passenger bodily injury provision first apply to a traveller?",
     "options": [
-      "Passenger legal liability",
-      "Aircraft hull damage",
-      "Non-passenger legal liability",
-      "Emergency removal costs"
+      "While entering the aircraft",
+      "Once seated inside the cabin",
+      "When the aircraft starts taxiing",
+      "At commencement of takeoff"
     ],
-    "explanation": "AVN1D passenger liability includes accidental bodily injury while entering, aboard or alighting from the aircraft. Hull cover concerns the aircraft itself.",
+    "explanation": "AVN1D passenger bodily injury coverage includes entering, being aboard and alighting from the aircraft, subject to its terms. It therefore does not wait for seating or aircraft movement.",
     "source": {
       "url": "https://www.aicg.co.uk/common/Uploaded%20files/AICG%20site/AVN%20Wordings/2017/AVN1D_030816.pdf",
       "locator": "AVN1D 03.08.16, pages 7-8, Sections II and III",
@@ -308,31 +308,31 @@
   {
     "questionId": "SGCG-MAR-019",
     "category": "sgcgMarine",
-    "question": "Under AVN1D, what remains available when a covered liability allegation is groundless or fraudulent?",
+    "question": "Under AVN1D, which defence rule applies to a groundless claim within the liability cover?",
     "options": [
-      "Defence of legal proceedings",
-      "Uninvestigated compensation",
-      "Aircraft premium refund",
-      "Replacement of the insured aircraft"
+      "Defence may precede proof of liability",
+      "Defence requires admitted liability",
+      "Defence follows an adverse judgment",
+      "Defence requires an insured-funded trial"
     ],
-    "explanation": "For liability covered by the policy, AVN1D provides a defence even if the allegations are groundless, false or fraudulent. A defence obligation does not establish that compensation is owed.",
+    "explanation": "AVN1D permits and obliges insurers to handle covered claims even if groundless, false or fraudulent. Defence does not depend on first establishing or admitting the insured's liability.",
     "source": {
       "url": "https://www.aicg.co.uk/common/Uploaded%20files/AICG%20site/AVN%20Wordings/2017/AVN1D_030816.pdf",
-      "locator": "AVN1D 03.08.16, page 9, Supplementary Payments",
+      "locator": "AVN1D 03.08.16, page 9, Defence and Settlement Payments, paragraph 1",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-MAR-020",
     "category": "sgcgMarine",
-    "question": "Under Institute Cargo Clauses (A) 2009, what follows a claim under the both-to-blame collision clause?",
+    "question": "Under Institute Cargo Clauses (A) 2009, who may defend a carrier's both-to-blame claim, and fund it?",
     "options": [
-      "Notice enabling insurers to defend",
-      "Payment solely by the cargo owner",
-      "Transfer of cargo title to the carrier",
-      "Cancellation of the cargo declaration"
+      "Insurers, at their own expense",
+      "Assured, at insurers' expense",
+      "Carrier, at the assured's expense",
+      "Insurers, at the assured's expense"
     ],
-    "explanation": "The assured must notify insurers of a claim under the contract of carriage's both-to-blame collision clause. Insurers may defend that claim at their own cost.",
+    "explanation": "After receiving notice, insurers have the right to defend the assured against the carrier's both-to-blame collision claim at their own expense. The clause does not transfer those defence costs to the assured.",
     "source": {
       "url": "https://www.if-insurance.com/globalassets/industrial/files/marine-cargo/institute-clauses/institute-cargo-clauses-a-2009.pdf",
       "locator": "CL382, clause 3",

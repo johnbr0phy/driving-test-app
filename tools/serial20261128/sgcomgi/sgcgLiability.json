@@ -106,10 +106,10 @@
     "category": "sgcgLiability",
     "question": "After a fatal workplace accident, which group does MOM identify as able to claim WICA compensation?",
     "options": [
-      "Dependants of the deceased",
-      "Beneficiaries named in a will",
-      "Directors of the employing company",
-      "Nominees under a life policy"
+      "Employee's dependants",
+      "Will beneficiaries",
+      "Employer's directors",
+      "Life insurance nominees"
     ],
     "explanation": "MOM identifies the deceased employee's dependants as able to claim. A will or life-policy nomination does not itself confer that WICA role.",
     "source": {
@@ -242,10 +242,10 @@
     "category": "sgcgLiability",
     "question": "A Singapore employer sends an employee abroad. Which WICA position applies to injuries on assignment?",
     "options": [
-      "Work-related accidents remain eligible",
-      "Eligibility ends at the national border",
-      "Eligibility requires a common-law rider",
-      "Eligibility requires a foreign court award"
+      "Work injuries remain eligible",
+      "Territorial exclusion on departure",
+      "Common-law rider required",
+      "Foreign compensation award required"
     ],
     "explanation": "MOM includes work-related injuries suffered on an overseas assignment for a local employer. The overseas location does not itself require a common-law claim or rider.",
     "source": {
@@ -328,9 +328,9 @@
     "question": "What provider credential must a Singapore employer check when renewing compulsory WIC insurance?",
     "options": [
       "MOM designation for WIC business",
-      "MAS insurance-broker registration",
-      "General insurance association membership",
-      "Overseas workers compensation licence"
+      "MAS broker registration",
+      "General insurance association member",
+      "Foreign compensation insurer licence"
     ],
     "explanation": "MOM requires WIC policies to be bought or renewed with designated insurers. Intermediary registration, industry membership or an overseas licence is not that designation.",
     "source": {
@@ -413,9 +413,9 @@
     "question": "Which undertaking falls under Etiqa Public Liability's exception for liabilities assumed by agreement?",
     "options": [
       "Paying for a client's own negligence",
-      "Paying for a visitor injured by staff",
-      "Paying for a neighbour's wall staff broke",
-      "Paying for a passer-by struck by stock"
+      "Paying for staff injury to a guest",
+      "Paying for a wall broken by staff",
+      "Paying for a pedestrian hit by stock"
     ],
     "explanation": "Etiqa excludes liability assumed by agreement that would not otherwise attach. A promise to pay for the client's own negligence creates a different obligation from liability for the insured's own harmful acts.",
     "source": {
@@ -444,14 +444,14 @@
   {
     "questionId": "SGCG-LIA-027",
     "category": "sgcgLiability",
-    "question": "Which damage falls within Etiqa Public Liability's worked-on-property exception when a contractor drills a panel?",
+    "question": "Drilling a casing damages it and scratches an adjacent pump. How does Etiqa's work-damage exception apply?",
     "options": [
-      "Panel fractured by the drilling",
-      "Adjacent window struck by falling tools",
-      "Visitor's watch struck by loose debris",
-      "Neighbour's sign hit by a falling ladder"
+      "Casing damage excluded",
+      "Both losses excluded",
+      "Pump damage excluded",
+      "Neither accidental loss excluded"
     ],
-    "explanation": "Etiqa excludes damage directly resulting from work to the part being worked on. This exception does not extend merely because other property is nearby; other policy terms still apply.",
+    "explanation": "Etiqa excludes damage directly resulting from work to the part being worked on, here the casing. This specific exception does not also exclude damage to the adjacent pump; other policy exceptions must be considered separately.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 2: Exception 3(c)",
@@ -529,12 +529,12 @@
   {
     "questionId": "SGCG-LIA-032",
     "category": "sgcgLiability",
-    "question": "Etiqa's scheduled car-park endorsement overlaps motor cover for the same damage. What does the endorsement pay?",
+    "question": "How does Etiqa's scheduled car-park endorsement treat the portion of damage covered by motor insurance?",
     "options": [
-      "Nothing for the otherwise insured damage",
-      "Half the loss with the motor insurer",
-      "Balance above the motor sum insured",
-      "Full loss before seeking contribution"
+      "Excludes the overlapping amount",
+      "Shares it equally with motor cover",
+      "Pays it before the motor insurer",
+      "Pays it after the motor insurer"
     ],
     "explanation": "The car-park endorsement excludes loss or damage insofar as another insurance covers it. Its other-insurance proviso is not the ordinary rateable-contribution response.",
     "source": {
@@ -549,9 +549,9 @@
     "question": "Which exclusion remains under Etiqa's scheduled tenants' liability endorsement for damage to rented premises?",
     "options": [
       "Liability created solely by agreement",
-      "Liability arising from occupying premises",
-      "Liability involving landlord-owned fittings",
-      "Liability for premises under tenant control"
+      "Occupier's legal liability",
+      "Damage to landlord's fittings",
+      "Damage to premises under tenant control"
     ],
     "explanation": "The endorsement removes the custody/control exclusion for rented premises and fittings and covers occupiers' liability. It still excludes liability that exists only because the insured assumed it by agreement.",
     "source": {
@@ -580,17 +580,17 @@
   {
     "questionId": "SGCG-LIA-035",
     "category": "sgcgLiability",
-    "question": "Under Etiqa's scheduled vibration extension, which cracking claim can pass the structural-damage restriction?",
+    "question": "Which claim can fall within Etiqa's scheduled vibration extension for damage to neighbouring property?",
     "options": [
-      "Cracks impairing building stability",
-      "Cracks affecting the sale price alone",
-      "Cracks requiring cosmetic redecoration",
-      "Cracks spoiling a decorative finish"
+      "Cracks destabilising an occupied shop",
+      "Cracks in a building under demolition",
+      "Cracks spoiling plaster appearance",
+      "Cost of installing preventive supports"
     ],
-    "explanation": "Etiqa excludes cracking damage unless building stability or the safety of users is impaired. Visible damage or reduced sale value alone does not satisfy this condition.",
+    "explanation": "Etiqa requires cracking to impair structural stability or user safety. The extension excludes buildings under demolition and preventive safety costs, so these are distinct restrictions on the extension.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
-      "locator": "Printed page 9: Vibration and Weakening of Support (b)(iii)",
+      "locator": "Printed page 9: Vibration and Weakening of Support (b)(i)-(iii)",
       "fetched": "2026-11-29"
     }
   },
@@ -634,11 +634,11 @@
     "question": "Under AIG professional indemnity, which circumstance connects a confidentiality breach to its listed professional-liability cover?",
     "options": [
       "Disclosure while advising a client",
-      "Disclosure during a private family dispute",
-      "Disclosure while selling personal property",
-      "Disclosure during a neighbourhood dispute"
+      "Disclosure in office lease negotiations",
+      "Disclosure during staff recruitment",
+      "Disclosure in supplier price talks"
     ],
-    "explanation": "AIG links the listed confidentiality exposure to performing or failing to perform professional services. Private activities do not acquire that connection merely because the person is a consultant.",
+    "explanation": "AIG links the listed confidentiality exposure to performing or failing to perform professional services. Routine dealings as an employer, tenant or purchaser are not the provision of client advice.",
     "source": {
       "url": "https://www.aig.sg/home/solutions/business-products-and-services/financial-lines/professional-indemnity",
       "locator": "What is covered: Professional Liability",
@@ -665,14 +665,14 @@
   {
     "questionId": "SGCG-LIA-040",
     "category": "sgcgLiability",
-    "question": "Which loss fits AIG professional indemnity's document feature when the consultant is legally responsible?",
+    "question": "Which document loss falls within AIG's professional indemnity feature on the circumstances stated?",
     "options": [
-      "Client's original deed held for advice",
+      "Client deeds entrusted for advice",
+      "Client copies retained by the client",
       "Consultant's payroll ledger",
-      "Consultant's own share register",
       "Consultant's office lease copy"
     ],
-    "explanation": "AIG describes documents belonging to third parties for which the insured is legally responsible. Its document feature is not described as cover for the insured's own administrative records.",
+    "explanation": "AIG describes third-party documents for which the insured is legally responsible, such as client deeds entrusted for advice. Client copies retained by the client do not on the stated facts establish that responsibility; the consultant's own records lack third-party ownership.",
     "source": {
       "url": "https://www.aig.sg/home/solutions/business-products-and-services/financial-lines/professional-indemnity",
       "locator": "What is covered: Loss of documents",
@@ -701,10 +701,10 @@
     "category": "sgcgLiability",
     "question": "Which appeal expenditure does AIG list within its professional indemnity defence-costs feature for an insured claim?",
     "options": [
-      "Legal representation fees",
-      "Damages awarded to the claimant",
-      "Interest added to the judgment",
-      "Security deposited pending appeal"
+      "Appeal lawyer's fees",
+      "Claimant's compensation award",
+      "Judgment interest",
+      "Security pending appeal"
     ],
     "explanation": "AIG lists reasonable fees, costs and expenses incurred in an appeal. Compensation, judgment interest and security are distinct from the legal fees described by this feature.",
     "source": {
@@ -804,9 +804,9 @@
     "question": "Under MSIG D&O's retirement extension, which date must fall within the insurance period?",
     "options": [
       "Wrongful act",
-      "Claim after retirement",
-      "Retirement from the board",
-      "Service of court proceedings"
+      "Claim",
+      "Retirement",
+      "Service of proceedings"
     ],
     "explanation": "MSIG says the wrongful act must occur during the insurance period, while the claim may be made after retirement. A later reporting opportunity does not change the required timing of the act.",
     "source": {

@@ -70,14 +70,14 @@
   {
     "questionId": "SGCG-PRO-005",
     "category": "sgcgProperty",
-    "question": "Which change requires endorsement under Etiqa Fire even though the nature of the stock remains unchanged?",
+    "question": "Stock moves to an unscheduled warehouse without endorsement. How does Etiqa Fire insurance respond?",
     "options": [
-      "Transfer to an unlisted warehouse",
-      "Relocation within the listed storeroom",
-      "Replacement of worn storage shelving",
-      "Repacking goods in identical cartons"
+      "Ceases to attach at the new location",
+      "Transfers subject to an extra excess",
+      "Continues until the next renewal",
+      "Becomes subject to average on each loss"
     ],
-    "explanation": "Condition 8 requires endorsement when insured property moves away from the place stated in the policy. Internal movement within that place does not itself trigger the removal provision.",
+    "explanation": "Condition 8 says insurance ceases to attach to affected property moved from the stated location unless the insurer sanctions the change by endorsement before loss. Average addresses inadequate value, not an unauthorised location.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2018/11/Etiqa-Fire-Policy-Wording.pdf",
       "locator": "Page 2 condition 8(c)",
@@ -362,11 +362,11 @@
     "question": "After a notified occupancy change increases risk, what may Etiqa Plate Glass do?",
     "options": [
       "Charge extra or decline continuation",
-      "Increase the excess without changing premium",
-      "Replace the glass at the next renewal",
-      "Restrict claims to the former tenancy"
+      "Keep existing cover unchanged until renewal",
+      "Suspend cover pending a fresh proposal",
+      "Increase the excess instead of the premium"
     ],
-    "explanation": "Condition 3 gives the insurer the option of a suitable extra premium or refusal to continue when an alteration increases risk. Notification alone does not guarantee unchanged cover.",
+    "explanation": "Condition 3 expressly permits a suitable extra premium or refusal to continue when an alteration increases risk. It does not prescribe an automatic excess increase or continuation unchanged until renewal.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Plate-Glass-Insurance-Policy-Wording.pdf",
       "locator": "Page 2 condition 3 Alterations",
@@ -395,7 +395,7 @@
     "category": "sgcgProperty",
     "question": "Which loss is expressly excluded under Etiqa Commercial All Risks despite an accidental-loss description?",
     "options": [
-      "Missing equipment found only at stocktake",
+      "Unexplained shortage discovered at stocktake",
       "Machine casing dented by falling shelving",
       "Equipment shattered by a vehicle impact",
       "Stock crushed by a collapsing display"

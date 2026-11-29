@@ -1717,10 +1717,10 @@
       "skill": "Late payments",
       "difficulty": 2,
       "format": "single",
-      "stem": "The invoice is now ____ because its payment date passed two weeks ago:",
+      "stem": "The unpaid invoice is now ____ because its payment date passed two weeks ago:",
       "options": [
         "provisional",
-        "payable",
+        "prepaid",
         "overdue",
         "inclusive"
       ],
@@ -1817,7 +1817,7 @@
       "skill": "Relative locations",
       "difficulty": 2,
       "format": "single",
-      "stem": "The two offices are ____ and share a wall, allowing easy access between them:",
+      "stem": "The two offices are ____: they share a wall beside the main staircase.",
       "options": [
         "remote",
         "detached",

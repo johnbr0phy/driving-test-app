@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "FLPER-COM-001",
+    "category": "flpCommonLaw",
+    "question": "How does Florida classify an insurer formed under Ontario law, regardless of where it sells policies?",
+    "options": [
+      "Alien insurer",
+      "Foreign insurer",
+      "Domestic insurer",
+      "Reciprocal insurer"
+    ],
+    "explanation": "Florida Statutes 624.06 classifies an insurer formed outside the United States and its jurisdictions as alien. An insurer formed in another US state is foreign rather than alien.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/624.06",
+      "locator": "Subsections (1)-(3)",
+      "fact": "Domestic formed Florida; foreign other US jurisdiction; alien outside those jurisdictions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-COM-002",
+    "category": "flpCommonLaw",
+    "question": "In what capacity does a Florida agent hold collected premiums that belong to an insurer?",
+    "options": [
+      "Fiduciary custodian",
+      "Unsecured borrower",
+      "Commission beneficiary",
+      "Premium finance lender"
+    ],
+    "explanation": "Florida Statutes 626.561 treats premiums belonging to others as trust funds received in a fiduciary capacity. Receiving the money does not turn it into the agent's own funds.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/626.561",
+      "locator": "Subsection (1)",
+      "fact": "Premiums and return premiums belonging to insurers or others held in fiduciary capacity as trust funds.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

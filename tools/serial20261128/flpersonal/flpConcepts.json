@@ -1,0 +1,56 @@
+[
+  {
+    "questionId": "FLPER-CON-001",
+    "category": "flpConcepts",
+    "question": "Replacement cost is $3,200 and depreciation is $800. What is actual cash value before any deductible?",
+    "options": [
+      "$2,400",
+      "$3,200",
+      "$4,000",
+      "$800"
+    ],
+    "explanation": "Actual cash value deducts depreciation from replacement cost. Subtracting $800 from $3,200 gives $2,400 before applying any deductible.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Replacement Cost vs Actual Cash Value",
+      "fact": "ACV equals replacement cost less depreciation.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-002",
+    "category": "flpConcepts",
+    "question": "When must an insured have an insurable interest for a Florida property loss to be recoverable?",
+    "options": [
+      "When the loss occurs",
+      "When the claim is settled",
+      "When the application is signed",
+      "When the insurer inspects"
+    ],
+    "explanation": "Florida Statutes 627.405 requires insurable interest at the time of loss. A financial interest acquired only by the settlement date cannot satisfy that requirement.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.405",
+      "locator": "Subsections (1)-(3)",
+      "fact": "Property insurance enforceable only for persons with insurable interest at time of loss.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CON-003",
+    "category": "flpConcepts",
+    "question": "Lightning damages a house. What insurance term describes lightning as the cause of the loss?",
+    "options": [
+      "Peril",
+      "Physical hazard",
+      "Exposure unit",
+      "Deductible"
+    ],
+    "explanation": "A peril is a cause of loss, such as lightning or fire. A physical hazard is a condition that increases the chance or severity of loss.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/homeownersinsuranceoverview",
+      "locator": "Opening definition of peril",
+      "fact": "Peril is something causing or potentially causing injury, loss or destruction.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

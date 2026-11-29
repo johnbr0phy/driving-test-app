@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "FLPER-CAS-001",
+    "category": "flpCasualty",
+    "question": "A driver hits a concrete barrier. Which coverage addresses repairs to the insured car?",
+    "options": [
+      "Collision coverage",
+      "Property damage liability",
+      "Comprehensive coverage",
+      "Uninsured motorist coverage"
+    ],
+    "explanation": "Collision covers damage to the insured vehicle from impact with an object such as a barrier. Property damage liability addresses damage the insured causes to someone else's property.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Common Coverages: Collision and Property Damage",
+      "fact": "Collision covers impact with objects except animals, regardless of fault.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-CAS-002",
+    "category": "flpCasualty",
+    "question": "Which loss is the focus of Florida uninsured motorist coverage after an at-fault uninsured driver crashes?",
+    "options": [
+      "Injury to an insured person",
+      "Damage to the insured vehicle",
+      "Injury to the uninsured driver",
+      "Damage to roadside property"
+    ],
+    "explanation": "Florida UM coverage addresses an insured person's bodily injury caused by an uninsured or underinsured at-fault motorist. It does not serve as collision coverage for the insured car.",
+    "source": {
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/personal-automobile-insurance-overview",
+      "locator": "Uninsured/Underinsured Motorist Coverage",
+      "fact": "UM covers accidental bodily injury, including death, caused by uninsured or underinsured at-fault motorists.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

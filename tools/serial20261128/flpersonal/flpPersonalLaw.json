@@ -1,0 +1,38 @@
+[
+  {
+    "questionId": "FLPER-LAW-001",
+    "category": "flpPersonalLaw",
+    "question": "In a 2026 Florida auto-negligence lawsuit, a plaintiff is 55% at fault. What recovery is available?",
+    "options": [
+      "No damages recovered",
+      "45% of proven damages",
+      "55% of proven damages",
+      "All proven economic damages"
+    ],
+    "explanation": "Florida Statutes 768.81 bars recovery by a party more than 50% at fault in a covered negligence action. A proportional 45% award ignores that threshold; the medical-negligence exception does not apply here.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/768.81",
+      "locator": "Subsection (6)",
+      "fact": "Party greater than 50% at fault cannot recover in covered negligence actions; medical-negligence exception.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-LAW-002",
+    "category": "flpPersonalLaw",
+    "question": "Which vehicle falls outside Florida's PIP motor-vehicle definition because of its number of wheels?",
+    "options": [
+      "Two-wheel motorcycle",
+      "Four-wheel family sedan",
+      "Four-wheel personal pickup",
+      "Four-wheel camper van"
+    ],
+    "explanation": "Florida Statutes 627.732 defines a motor vehicle for these PIP provisions as having four or more wheels, subject to the other statutory conditions and exclusions. A two-wheel motorcycle fails that wheel-count requirement.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.732",
+      "locator": "Subsection (3)",
+      "fact": "PIP motor-vehicle definition requires four or more wheels and highway-use criteria.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

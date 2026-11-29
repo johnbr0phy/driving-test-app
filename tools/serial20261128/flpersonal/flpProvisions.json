@@ -1,0 +1,56 @@
+[
+  {
+    "questionId": "FLPER-PRV-001",
+    "category": "flpProvisions",
+    "question": "A Florida claimant requests proof-of-loss forms in writing. Who must supply the forms?",
+    "options": [
+      "The issuing insurer",
+      "The claimant's mortgage lender",
+      "The state insurance office",
+      "The claimant's repair contractor"
+    ],
+    "explanation": "Florida Statutes 627.425 requires the insurer to furnish the forms on written request. The claimant remains responsible for completing the proof of loss.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.425",
+      "locator": "Entire section",
+      "fact": "Insurer must furnish proof-of-loss forms upon written request; claimant completes them.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-002",
+    "category": "flpProvisions",
+    "question": "Which detail must a Florida individual property policy specify under the general policy-content statute?",
+    "options": [
+      "Coverage effective period",
+      "Adjuster's professional history",
+      "Agent's commission percentage",
+      "Insurer's investment allocation"
+    ],
+    "explanation": "Florida Statutes 627.413 requires the policy to state when coverage takes effect and how long it continues. The statute does not require the listed commission or investment details.",
+    "source": {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.413",
+      "locator": "Subsection (1)(d)",
+      "fact": "Every policy specifies effective time and coverage period, subject to statutory exceptions.",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "FLPER-PRV-003",
+    "category": "flpProvisions",
+    "question": "An insurer denies coverage partly because of a consumer report. What FCRA notice is required?",
+    "options": [
+      "Adverse-action notice",
+      "Policy nonrenewal notice",
+      "Claim reservation-of-rights letter",
+      "Premium audit statement"
+    ],
+    "explanation": "The FCRA requires notice when a consumer report contributes to an adverse action. The consumer must also receive reporting-agency details and information about report-access and dispute rights.",
+    "source": {
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s1681m/",
+      "locator": "Subsection (a)",
+      "fact": "Adverse action based wholly or partly on consumer report triggers notice and specified disclosures.",
+      "fetched": "2026-11-29"
+    }
+  }
+]

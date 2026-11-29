@@ -121,14 +121,14 @@
   {
     "questionId": "HKIIQE3-UND-008",
     "category": "iiqe3Underwriting",
-    "question": "What is the purpose of a specialised medical questionnaire sent to an applicant's physician?",
+    "question": "What distinguishes a specialised medical questionnaire from a general medical report used in life underwriting?",
     "options": [
-      "Details of a particular illness",
-      "Beneficiary's age and identity",
-      "Projected surrender benefits",
-      "Household income details"
+      "Focus on a disclosed condition",
+      "Restriction to family medical history",
+      "Requirement for a new physical examination",
+      "Exclusion of earlier treatment records"
     ],
-    "explanation": "The IA Study Notes describe specialised questionnaires as a way to investigate a particular illness or condition. They supplement medical underwriting rather than establish policy benefits or financial capacity.",
+    "explanation": "The IA Study Notes describe a separate questionnaire targeted at a particular illness or condition needing enquiry. It may go to an attending or examining physician and is not inherently a new physical examination.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
       "locator": "PDF page 125, 5.3.2b(c)",
@@ -138,14 +138,14 @@
   {
     "questionId": "HKIIQE3-UND-009",
     "category": "iiqe3Underwriting",
-    "question": "What may a life applicant ask to receive after undergoing medical tests requested for underwriting?",
+    "question": "An insurer proposes medical tests for underwriting. What information may the applicant request before agreeing?",
     "options": [
-      "Applicant's test results",
-      "Mortality pricing tables",
-      "Other applicants' health reports",
-      "Reinsurance instructions"
+      "Tests planned and their purpose",
+      "Provisional results before testing",
+      "Acceptance terms before testing",
+      "Promise of a standard-risk decision"
     ],
-    "explanation": "The IA Study Notes state that applicants may know what tests are proposed, why the information is needed and, if requested, their results. That right does not extend to other applicants' medical information.",
+    "explanation": "The IA Study Notes give the applicant the right to know what tests are proposed and why the information is needed. This does not require the insurer to decide the risk before obtaining the evidence.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
       "locator": "PDF page 126, 5.3.2b(d)",
@@ -155,14 +155,14 @@
   {
     "questionId": "HKIIQE3-UND-010",
     "category": "iiqe3Underwriting",
-    "question": "How does premium loading allow an insurer to accommodate a life presenting above-normal mortality risk?",
+    "question": "In Extra Percentage Tables, what determines the grouping of sub-standard lives for additional premiums?",
     "options": [
-      "Higher charge for the cover",
-      "Reduced policy reserve",
-      "Shorter claims deadline",
-      "Longer premium payment grace"
+      "Expected mortality relative to standard",
+      "Expected medical expenses per claim",
+      "Expected investment return on premiums",
+      "Expected surrender rate before maturity"
     ],
-    "explanation": "The IA Study Notes describe loading as an additional premium reflecting the extra mortality risk. It changes the price rather than the claims-processing period or grace period.",
+    "explanation": "The IA Study Notes describe groups based on expected percentages of standard mortality. Additional premiums reflect excess mortality, rather than expected medical bills or investment performance.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
       "locator": "PDF page 126, 5.3.3(b)",
@@ -189,17 +189,17 @@
   {
     "questionId": "HKIIQE3-UND-012",
     "category": "iiqe3Underwriting",
-    "question": "Which payment should the policy issuance system verify before completing its routine processing of new cover?",
+    "question": "What payment status should the insurer's system confirm when preparing approved new life cover?",
     "options": [
-      "Initial premium",
-      "First dividend",
-      "Renewal commission",
-      "Maturity payment"
+      "First premium received",
+      "First premium requested",
+      "First premium quotation accepted",
+      "First premium scheduled for collection"
     ],
-    "explanation": "The IA Study Notes describe creating the client record and verifying receipt of the first premium during issuance. Later benefits and renewal transactions belong to subsequent administration.",
+    "explanation": "The IA Study Notes say the issuance system verifies receipt of the first premium. Requesting or arranging future collection is not the same confirmation.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
-      "locator": "PDF page 127, 5.4.1, opening paragraph",
+      "locator": "PDF page 127, 5.4.1",
       "fetched": "2026-11-29"
     }
   },
@@ -208,12 +208,12 @@
     "category": "iiqe3Underwriting",
     "question": "Why does losing the policy document not by itself extinguish an otherwise valid life insurance contract?",
     "options": [
-      "Evidence of the agreement",
-      "Receipt replaces terms",
-      "New policy issued",
-      "Cover arises on nomination"
+      "It records an existing agreement",
+      "It is replaced by a new agreement",
+      "It is equivalent to a premium receipt",
+      "It transfers title through possession"
     ],
-    "explanation": "The IA Study Notes distinguish the contract from the document evidencing it. Loss still requires checks because another person may have an interest in the policy.",
+    "explanation": "The IA Study Notes distinguish the insurance contract from the document evidencing it. Losing the evidence does not itself terminate the agreement, although the insurer must investigate possible third-party interests.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
       "locator": "PDF page 129, 5.6.1(b)",
@@ -274,14 +274,14 @@
   {
     "questionId": "HKIIQE3-UND-017",
     "category": "iiqe3Underwriting",
-    "question": "Which document normally establishes that the insured has died when an insurer processes a life claim?",
+    "question": "An overseas death certificate is available. What form does the insurer normally require for a life claim?",
     "options": [
-      "Original death certificate",
-      "Copy of the identity card",
-      "Beneficiary nomination form",
-      "Original premium receipt"
+      "Original certificate",
+      "Uncertified photocopy",
+      "Scanned certificate printout",
+      "Notarised translation alone"
     ],
-    "explanation": "The IA Study Notes identify the original death certificate as the normal evidence of death. Identity documents establish identity or age rather than the occurrence of death.",
+    "explanation": "The IA Study Notes require production of the original death certificate. An overseas death may call for further enquiries, but a copy or translation alone is not the specified original evidence.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
       "locator": "PDF page 130, 5.6.2(c)",
@@ -325,17 +325,17 @@
   {
     "questionId": "HKIIQE3-UND-020",
     "category": "iiqe3Underwriting",
-    "question": "Which interest needs protection when an insurer obtains a surrender discharge after a policy transfer?",
+    "question": "A bank holds security over a life policy. How should the insurer handle the owner's surrender request?",
     "options": [
-      "Assignee's interest",
-      "Named beneficiary's consent",
-      "Selling agent's fee",
-      "Former trustee's approval"
+      "Protect the bank's claim in settlement",
+      "Pay the owner and leave the loan private",
+      "Treat the bank as a revocable beneficiary",
+      "Cancel the security on accepting surrender"
     ],
-    "explanation": "The IA Study Notes require appropriate protection of assignees and other third-party interests when obtaining a surrender release. A policyowner's request does not remove those interests.",
+    "explanation": "The IA Study Notes require protection of an assignee's interest when obtaining a surrender discharge. The owner's request does not remove a bank's existing security over the policy.",
     "source": {
       "url": "https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf",
-      "locator": "PDF page 131, 5.6.3(c)",
+      "locator": "PDF page 130, 5.6.3(a); PDF page 131, 5.6.3(c)",
       "fetched": "2026-11-29"
     }
   }

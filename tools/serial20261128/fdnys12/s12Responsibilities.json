@@ -57,19 +57,19 @@
     "category": "s12Responsibilities",
     "segment": "ADM",
     "objectiveId": "A24",
-    "question": "Which timing information belongs in the initial FDNY notification of a planned sprinkler outage?",
-    "key": "Start time and expected duration",
+    "question": "Which identifier accompanies the supervising holder's name in an FDNY sprinkler outage notification?",
+    "key": "Certificate of Fitness number",
     "distractors": [
-      "Last inspection and next test dates",
-      "Contract date and warranty period",
-      "Repair shift and invoice due date"
+      "Building alteration permit number",
+      "Maintenance service contract number",
+      "Central station account number"
     ],
-    "explanation": "The NYC Fire Code requires the planned start date and time and the estimated outage duration. Contract and inspection dates do not describe when protection will be unavailable.",
+    "explanation": "The NYC Fire Code requires the name and Certificate of Fitness number of the holder supervising the impaired system. A building permit or monitoring account does not identify that credential.",
     "sourcePages": [
       "S-12 PDF p14",
       "2022 NYC Fire Code Chapter 9 PDF p8, FC 901.7.5.3"
     ],
-    "sourceFact": "A planned outage report includes the date and time the system will be placed out of service and its estimated duration."
+    "sourceFact": "FC901.7.5.3(9) requires the name and certificate number of the COF holder responsible for supervising the impaired system."
   },
   {
     "category": "s12Responsibilities",

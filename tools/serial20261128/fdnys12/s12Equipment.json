@@ -20,18 +20,18 @@
     "category": "s12Equipment",
     "segment": "EQP",
     "objectiveId": "C14",
-    "question": "What provides delivery pressure from a gravity tank to the sprinkler outlets it supplies?",
-    "key": "Water elevation",
+    "question": "Ignoring friction, what static pressure does thirty feet of water elevation produce at an outlet?",
+    "key": "13.0 psi",
     "distractors": [
-      "Air pressure in the tank",
-      "Continuous pump discharge",
-      "Suction at sprinkler heads"
+      "30.0 psi",
+      "69.3 psi",
+      "43.3 psi"
     ],
-    "explanation": "The FDNY S-12 guide attributes gravity-tank delivery pressure to elevation above the discharge outlet. Fill pumps replenish the tank; they are not needed to propel its stored water through the system.",
+    "explanation": "The FDNY S-12 guide gives 0.433 psi per foot of elevation. Multiplying 30 by 0.433 gives 12.99 psi, approximately 13.0 psi; dividing by 0.433 reverses the conversion.",
     "sourcePages": [
       "S-12 PDF pp35,47"
     ],
-    "sourceFact": "Gravity tanks distribute water by gravity; available pressure depends on tank elevation above the outlet."
+    "sourceFact": "PDF47: every1foot of elevation above discharge outlet generates0.433psi."
   },
   {
     "category": "s12Equipment",
@@ -71,14 +71,14 @@
     "category": "s12Equipment",
     "segment": "EQP",
     "objectiveId": "C47",
-    "question": "What condition is an alarm retarding device intended to prevent from causing a false alarm?",
-    "key": "Brief supply-pressure surges",
+    "question": "Which alarm-valve accessory reduces nuisance signals caused by short changes in the incoming water supply?",
+    "key": "Retarding chamber",
     "distractors": [
-      "Sustained flow from an open head",
-      "Prolonged flow from a broken pipe",
-      "Low temperature inside a tank"
+      "Pressure-reducing valve",
+      "Automatic ball drip",
+      "Air-maintenance device"
     ],
-    "explanation": "The FDNY S-12 guide explains that temporary pressure surges can lift an alarm-check valve clapper. A retarding device prevents these brief disturbances from producing false alarms.",
+    "explanation": "The FDNY S-12 guide describes an alarm retarding device preventing brief supply-pressure surges from causing false alarms. A pressure-reducing valve regulates downstream pressure rather than providing that alarm delay.",
     "sourcePages": [
       "S-12 PDF pp37-38"
     ],

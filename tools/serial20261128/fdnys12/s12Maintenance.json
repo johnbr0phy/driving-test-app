@@ -3,14 +3,14 @@
     "category": "s12Maintenance",
     "segment": "MNT",
     "objectiveId": "D01",
-    "question": "Why is the pressure-tank sight-glass valve closed after the water level has been checked?",
-    "key": "To isolate a possible glass break",
+    "question": "What should be closed after a routine pressure-tank water-level check has been completed?",
+    "key": "Sight-glass isolating valves",
     "distractors": [
-      "To vent surplus compressed air",
-      "To reset the tank fill controls",
-      "To relieve excess water pressure"
+      "Main sprinkler supply valve",
+      "Tank discharge control valve",
+      "Riser sectional control valves"
     ],
-    "explanation": "The FDNY S-12 guide explains that closing this valve isolates the sight glass from the tank. A broken glass then cannot release the tank's stored water or air pressure.",
+    "explanation": "The FDNY S-12 guide explains that closing the sight-glass valves isolates the tank if the glass breaks. A stopped motor or disabled electrical alarm does not itself provide an open path out of the tank.",
     "sourcePages": [
       "S-12 PDF p60"
     ],
@@ -20,14 +20,14 @@
     "category": "s12Maintenance",
     "segment": "MNT",
     "objectiveId": "D05",
-    "question": "Why must a centrifugal fire pump receive water whenever it is being operated?",
+    "question": "Which continuing functions does supply water perform inside an operating centrifugal fire pump?",
     "key": "Cooling and lubrication",
     "distractors": [
-      "Priming without heat removal",
-      "Pressure sensing and venting",
-      "Lubrication without cooling"
+      "Priming and air separation",
+      "Pressure sensing and speed control",
+      "Seal compression and flow metering"
     ],
-    "explanation": "The FDNY S-12 guide states that centrifugal pumps depend on the water supply for both cooling and lubrication. Treating the water as only a priming supply misses its continuing protective role.",
+    "explanation": "The FDNY S-12 guide states that centrifugal fire pumps rely on their water supply for cooling and lubrication. Water is needed throughout operation, not merely for initial priming.",
     "sourcePages": [
       "S-12 PDF p61"
     ],
@@ -54,14 +54,14 @@
     "category": "s12Maintenance",
     "segment": "MNT",
     "objectiveId": "D30",
-    "question": "Which observation at a reduced-pressure backflow assembly indicates a condition requiring attention during inspection?",
-    "key": "Continuous relief-port discharge",
+    "question": "Which RPZ assembly opening is checked for continuous discharge during its routine visual inspection?",
+    "key": "Differential relief port",
     "distractors": [
-      "Open isolation valves",
-      "No flow at the relief port",
-      "Normal water supply pressure"
+      "Upstream test cock",
+      "Downstream pressure tap",
+      "Inlet gauge connection"
     ],
-    "explanation": "The FDNY S-12 guide calls for checking that the differential-sensing relief port is not continuously discharging. Open isolation valves are the normal operating condition described for the assembly.",
+    "explanation": "The FDNY S-12 guide requires checking that the differential-sensing relief port is not continuously discharging. The named inspection concerns this relief opening, rather than a test cock or gauge connection.",
     "sourcePages": [
       "S-12 PDF p67"
     ],
@@ -72,13 +72,13 @@
     "segment": "MNT",
     "objectiveId": "D60",
     "question": "Tubercules and slime discovered inside sprinkler piping should be tested for which suspected condition?",
-    "key": "Microbiologically influenced corrosion",
+    "key": "Microbial corrosion",
     "distractors": [
-      "Air-pressure imbalance",
-      "Water-hammer fatigue",
-      "Dissolved mineral scaling"
+      "Mineral scaling",
+      "Galvanic attack",
+      "Pressure fatigue"
     ],
-    "explanation": "The FDNY S-12 guide identifies tubercules and slime as findings requiring testing for microbiologically influenced corrosion. Mineral deposits are a separate possible obstruction source.",
+    "explanation": "The FDNY S-12 guide calls for testing tubercules and slime for microbiologically influenced corrosion, abbreviated MIC. Mineral deposits are another obstruction source, but they do not replace the specified microbial investigation.",
     "sourcePages": [
       "S-12 PDF p105"
     ],

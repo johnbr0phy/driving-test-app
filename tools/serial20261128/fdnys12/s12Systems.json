@@ -2,19 +2,19 @@
   {
     "category": "s12Systems",
     "segment": "SYS",
-    "objectiveId": "B02",
-    "question": "Why can an automatic wet-pipe sprinkler discharge immediately when its heat-sensitive element operates?",
-    "key": "Water already fills the piping",
+    "objectiveId": "B03",
+    "question": "In wet-pipe protection, which event directly opens the seal of an ordinary automatic sprinkler?",
+    "key": "Rated heat at that sprinkler",
     "distractors": [
-      "Air has been compressed",
-      "Detection opens each head",
-      "Pump keeps each head open"
+      "Waterflow at an adjacent head",
+      "Smoke at a ceiling detector",
+      "Pressure drop at the pump controller"
     ],
-    "explanation": "The FDNY S-12 guide describes wet-pipe systems as water-filled piping connected to a water supply. Opening a sprinkler releases that water without first clearing compressed air from the piping.",
+    "explanation": "The FDNY S-12 guide explains that an ordinary automatic sprinkler opens when its own heat-sensitive element reaches its operating condition. A detector or another open sprinkler does not directly release its seal.",
     "sourcePages": [
       "S-12 PDF pp25-26"
     ],
-    "sourceFact": "A wet-pipe system contains water, allowing immediate discharge from sprinklers opened by heat."
+    "sourceFact": "PDF26: a heat-sensitive releasing element holds the cap; a temperature rise to its predetermined level opens the sprinkler."
   },
   {
     "category": "s12Systems",
@@ -54,14 +54,14 @@
     "category": "s12Systems",
     "segment": "SYS",
     "objectiveId": "B26",
-    "question": "What releases the closure in a glass-bulb sprinkler when its operating temperature is reached?",
-    "key": "Heat-induced bulb fracture",
+    "question": "How does heat release the closure of a liquid-filled bulb sprinkler during a fire?",
+    "key": "Liquid expansion fractures the glass",
     "distractors": [
-      "Solder melting",
-      "Pressure-driven bulb collapse",
-      "Smoke-triggered cap withdrawal"
+      "Liquid drains through a vent hole",
+      "Metal seat expansion lifts the cap",
+      "Spring tension pulls the bulb free"
     ],
-    "explanation": "The FDNY S-12 guide describes glass-bulb sprinklers as opening when heat causes the bulb to break. Melting solder is associated with the fusible-link arrangement instead.",
+    "explanation": "The FDNY S-12 guide describes heat causing the glass bulb to expand and break. The released closure is not operated by a vented bulb or an expanding metal seat.",
     "sourcePages": [
       "S-12 PDF p38"
     ],
@@ -71,14 +71,14 @@
     "category": "s12Systems",
     "segment": "SYS",
     "objectiveId": "B36",
-    "question": "Which characteristic of sprinkler discharge is determined by the shape of the deflector?",
-    "key": "Shape of the water spray",
+    "question": "Which sprinkler part forms the required discharge pattern over the area it protects?",
+    "key": "Deflector plate",
     "distractors": [
-      "Opening temperature",
-      "Water supply pressure",
-      "Thermal response sensitivity"
+      "Outlet seat",
+      "Frame arms",
+      "Fusible link"
     ],
-    "explanation": "The FDNY S-12 guide identifies the deflector as the component that shapes discharged water into its spray pattern. The heat-sensitive element determines when the sprinkler opens.",
+    "explanation": "The FDNY S-12 guide identifies the deflector as the component that shapes the water spray. The thermal element controls release, while the deflector distributes the discharged water.",
     "sourcePages": [
       "S-12 PDF pp26,42"
     ],

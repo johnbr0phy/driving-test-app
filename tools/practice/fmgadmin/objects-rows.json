@@ -31,7 +31,7 @@
     "options": [
       "\\${uplink}",
       "\\$(uplink)",
-      "{{uplink}}",
+      "{uplink}",
       "%uplink%"
     ],
     "correct": [
@@ -190,15 +190,15 @@
     "format": "single",
     "stem": "A new interface exists in the device database. What makes it available when creating policies?",
     "options": [
-      "Normalized interface mapping",
-      "New policy package folder",
-      "New ADOM revision",
-      "Object revision restore"
+      "Create a per-device normalized mapping",
+      "Assign an interface alias on the device",
+      "Add it to the target's zone membership",
+      "Enable its administrative access"
     ],
     "correct": [
       0
     ],
-    "explanation": "Create a normalized interface with per-device mapping to use the new interface in policies. Merely saving a revision does not create that mapping.",
+    "explanation": "Create a normalized interface with per-device mapping to make the new interface usable in policies. An alias, zone membership, or administrative access does not create that required mapping.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/80387/configuring-normalized-interface-per-device-mapping-rules",
       "title": "FortiManager 7.6.1 Administration Guide: Configuring normalized interface per-device mapping rules",
@@ -482,12 +482,12 @@
     "domain": "fmgObjects",
     "skill": "ipv6TemplateConstraints",
     "format": "matrix",
-    "stem": "Classify each proposed IPv6 address-template configuration by the FortiManager limit it satisfies or violates:",
+    "stem": "Classify each IPv6 address-template proposal. Results may be used more than once:",
     "rows": [
-      "Six segments of 8 bits; prefix length 32 bits",
-      "Seven segments of 8 bits; prefix length 32 bits",
-      "Three segments of 17 bits; prefix length 32 bits",
-      "Three segments of 8 bits; prefix length 1 bit"
+      "Six segments of 16 bits; prefix length 2 bits",
+      "Five segments of 18 bits; prefix length 24 bits",
+      "Seven segments of 12 bits; prefix length 8 bits",
+      "Four segments of 17 bits; prefix length 48 bits"
     ],
     "columns": [
       "Within these limits",
@@ -497,16 +497,16 @@
     ],
     "correct": [
       0,
-      1,
       2,
-      3
+      1,
+      2
     ],
-    "explanation": "FortiManager permits no more than six segments and no more than 16 bits per segment. The IPv6 address prefix must be longer than one bit, so the six-segment proposal meets all three stated limits.",
+    "explanation": "FortiManager permits at most six segments, at most 16 bits per segment, and a prefix longer than one bit. The six-segment proposal satisfies these limits; the 18-bit and 17-bit segments exceed the width limit, while seven segments exceeds the count limit.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/605904/creating-an-ipv6-address-template",
       "title": "FortiManager 7.6.1 Administration Guide: Creating an IPv6 address template",
       "locator": "Subnet Segments settings and final two paragraphs",
-      "fact": "Row 1: six segments allowed, each maximum 16 bits, prefix greater than 1 bit; six 8-bit segments and 32-bit prefix satisfy all limits. Row 2: seven exceeds six-segment maximum. Row 3: 17 exceeds 16-bit segment maximum. Row 4: one-bit prefix violates greater-than-one-bit minimum."
+      "fact": "Row 1: six segments allowed, each maximum 16 bits, prefix greater than 1 bit; six 16-bit segments and a two-bit prefix meet all three limits. Row 2: 18-bit segments exceed the 16-bit maximum, while five segments and a 24-bit prefix satisfy their limits. Row 3: seven segments exceed the six-segment maximum, while 12-bit segments and an eight-bit prefix satisfy their limits. Row 4: 17-bit segments exceed the 16-bit maximum, while four segments and a 48-bit prefix satisfy their limits."
     }
   },
   {
@@ -518,8 +518,8 @@
     "rows": [
       "set partial-install enable",
       "set objects-force-deletion disable",
-      "set defmap-intf \"port3\"",
-      "set extip 172.18.26.100 in a device-specific VIP mapping"
+      "set default-mapping enable",
+      "set arp-reply disable"
     ],
     "columns": [
       "config system global",
@@ -533,12 +533,12 @@
       2,
       3
     ],
-    "explanation": "Partial installation is a global setting, while forced object deletion belongs to administrator settings. A normalized interface uses defmap-intf at its object level; a VIP external address override belongs inside its per-device dynamic_mapping entry.",
+    "explanation": "Partial installation belongs to system global, while forced object deletion belongs to system admin setting. The documented normalized-interface example enables default-mapping at its object level; the VIP example sets arp-reply inside the per-device dynamic_mapping entry.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/267078/per-device-and-per-platform-dynamic-mapping",
       "title": "FortiManager 7.6.1 Administration Guide: Per-device and per-platform dynamic mapping",
       "locator": "Dynamic mapping examples: Example 1 Dynamic VIP and Example 3 Dynamic Interface; row 1 Installing objects (271400), To enable partial install; row 2 Remove an object (322714), Deleting used objects",
-      "fact": "Row 1: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/271400/installing-objects shows partial-install under config system global. Row 2: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/322714/remove-an-object shows objects-force-deletion under config system admin setting. Row 3: Example 3 sets defmap-intf in config dynamic interface, before config dynamic_mapping. Row 4: Example 1 sets extip in a per-device entry under config firewall vip > config dynamic_mapping."
+      "fact": "Row 1: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/271400/installing-objects shows partial-install under config system global. Row 2: https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/322714/remove-an-object shows objects-force-deletion under config system admin setting. Row 3: Example 3 sets default-mapping enable in config dynamic interface, before config dynamic_mapping. Row 4: Example 1 sets arp-reply disable in a per-device entry under config firewall vip > config dynamic_mapping."
     }
   },
   {

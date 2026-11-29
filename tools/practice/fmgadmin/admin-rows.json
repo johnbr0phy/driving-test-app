@@ -197,12 +197,12 @@
     "domain": "fmgAdmin",
     "skill": "splitVdomModeCompatibility",
     "format": "single",
-    "stem": "Which arrangement is unsupported when distributing one FortiGate's VDOMs across multiple administrative domains?",
+    "stem": "In Advanced device mode, which ADOM arrangement is unsupported when splitting a FortiGate's VDOMs?",
     "options": [
       "Using separately assigned administrators",
       "Using separate customer ADOM names",
       "Mixing normal and backup ADOMs",
-      "Keeping every ADOM in normal mode"
+      "Keeping each ADOM in normal ADOM mode"
     ],
     "correct": [
       2

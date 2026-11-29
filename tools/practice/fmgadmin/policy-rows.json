@@ -372,17 +372,17 @@
     "domain": "fmgPolicy",
     "skill": "restrictedWorkspaceScope",
     "format": "single",
-    "stem": "A restricted administrator enters workspace editing. What remains possible for other administrators in that ADOM?",
+    "stem": "How does a restricted administrator's workspace lock affect other administrators editing IPS profiles?",
     "options": [
-      "Editing IPS profile objects",
-      "Editing the full ADOM freely",
-      "Editing the locked profiles",
-      "Editing System Settings freely"
+      "Their editing remains available",
+      "Their changes require approval",
+      "Their access becomes read-only",
+      "Their access awaits logout"
     ],
     "correct": [
       0
     ],
-    "explanation": "A restricted administrator clicking the workspace lock does not lock the entire ADOM. Other local and restricted administrators can still edit IPS, Web Filter, and Application Control objects.",
+    "explanation": "The restricted administrator's workspace lock does not lock the entire ADOM. Other local and restricted administrators can continue editing IPS, Web Filter, and Application Control objects.",
     "source": {
       "url": "https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/707240/workspace-mode-for-restricted-administrators",
       "title": "FortiManager 7.6.1 Administration Guide: Workspace mode for restricted administrators",

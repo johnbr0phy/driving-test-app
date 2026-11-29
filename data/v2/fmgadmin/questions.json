@@ -265,7 +265,7 @@
     "options": [
       "\\$(uplink)",
       "\\${uplink}",
-      "{{uplink}}",
+      "{uplink}",
       "%uplink%"
     ],
     "correct": [
@@ -1047,7 +1047,7 @@
     "domain": "fmgAdmin",
     "skill": "splitVdomModeCompatibility",
     "format": "single",
-    "stem": "Which arrangement is unsupported when distributing one FortiGate's VDOMs across multiple administrative domains?",
+    "stem": "In Advanced device mode, which ADOM arrangement is unsupported when splitting a FortiGate's VDOMs?",
     "explanation": "FortiManager does not support splitting one FortiGate's VDOMs between ADOMs in different normal/backup modes. Advanced device mode does not remove that restriction.",
     "id": "FMGA-T2-009",
     "section": "fmg",
@@ -1058,7 +1058,7 @@
       "Mixing normal and backup ADOMs",
       "Using separately assigned administrators",
       "Using separate customer ADOM names",
-      "Keeping every ADOM in normal mode"
+      "Keeping each ADOM in normal ADOM mode"
     ],
     "correct": [
       0
@@ -1840,17 +1840,17 @@
     "skill": "newInterfacePolicyMapping",
     "format": "single",
     "stem": "A new interface exists in the device database. What makes it available when creating policies?",
-    "explanation": "Create a normalized interface with per-device mapping to use the new interface in policies. Merely saving a revision does not create that mapping.",
+    "explanation": "Create a normalized interface with per-device mapping to make the new interface usable in policies. An alias, zone membership, or administrative access does not create that required mapping.",
     "id": "FMGA-D-005",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Normalized interface mapping",
-      "New policy package folder",
-      "New ADOM revision",
-      "Object revision restore"
+      "Create a per-device normalized mapping",
+      "Assign an interface alias on the device",
+      "Add it to the target's zone membership",
+      "Enable its administrative access"
     ],
     "correct": [
       0
@@ -2331,18 +2331,18 @@
     "domain": "fmgObjects",
     "skill": "ipv6TemplateConstraints",
     "format": "matrix",
-    "stem": "Classify each proposed IPv6 address-template configuration by the FortiManager limit it satisfies or violates:",
-    "explanation": "FortiManager permits no more than six segments and no more than 16 bits per segment. The IPv6 address prefix must be longer than one bit, so the six-segment proposal meets all three stated limits.",
+    "stem": "Classify each IPv6 address-template proposal. Results may be used more than once:",
+    "explanation": "FortiManager permits at most six segments, at most 16 bits per segment, and a prefix longer than one bit. The six-segment proposal satisfies these limits; the 18-bit and 17-bit segments exceed the width limit, while seven segments exceeds the count limit.",
     "id": "FMGA-D-028",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "rows": [
-      "Six segments of 8 bits; prefix length 32 bits",
-      "Seven segments of 8 bits; prefix length 32 bits",
-      "Three segments of 17 bits; prefix length 32 bits",
-      "Three segments of 8 bits; prefix length 1 bit"
+      "Six segments of 16 bits; prefix length 2 bits",
+      "Five segments of 18 bits; prefix length 24 bits",
+      "Seven segments of 12 bits; prefix length 8 bits",
+      "Four segments of 17 bits; prefix length 48 bits"
     ],
     "columns": [
       "Prefix below minimum length",
@@ -2352,9 +2352,9 @@
     ],
     "correct": [
       3,
-      2,
       1,
-      0
+      2,
+      1
     ]
   },
   {
@@ -2862,18 +2862,18 @@
     "domain": "fmgPolicy",
     "skill": "restrictedWorkspaceScope",
     "format": "single",
-    "stem": "A restricted administrator enters workspace editing. What remains possible for other administrators in that ADOM?",
-    "explanation": "A restricted administrator clicking the workspace lock does not lock the entire ADOM. Other local and restricted administrators can still edit IPS, Web Filter, and Application Control objects.",
+    "stem": "How does a restricted administrator's workspace lock affect other administrators editing IPS profiles?",
+    "explanation": "The restricted administrator's workspace lock does not lock the entire ADOM. Other local and restricted administrators can continue editing IPS, Web Filter, and Application Control objects.",
     "id": "FMGA-D-052",
     "section": "fmg",
     "test": 0,
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Editing the full ADOM freely",
-      "Editing the locked profiles",
-      "Editing System Settings freely",
-      "Editing IPS profile objects"
+      "Their changes require approval",
+      "Their access becomes read-only",
+      "Their access awaits logout",
+      "Their editing remains available"
     ],
     "correct": [
       3
@@ -2884,7 +2884,7 @@
     "skill": "objectCliConfigurationContexts",
     "format": "matrix",
     "stem": "Match each CLI setting to the configuration context containing it. Contexts may be used more than once:",
-    "explanation": "Partial installation is a global setting, while forced object deletion belongs to administrator settings. A normalized interface uses defmap-intf at its object level; a VIP external address override belongs inside its per-device dynamic_mapping entry.",
+    "explanation": "Partial installation belongs to system global, while forced object deletion belongs to system admin setting. The documented normalized-interface example enables default-mapping at its object level; the VIP example sets arp-reply inside the per-device dynamic_mapping entry.",
     "id": "FMGA-D-053",
     "section": "fmg",
     "test": 0,
@@ -2893,8 +2893,8 @@
     "rows": [
       "set partial-install enable",
       "set objects-force-deletion disable",
-      "set defmap-intf \"port3\"",
-      "set extip 172.18.26.100 in a device-specific VIP mapping"
+      "set default-mapping enable",
+      "set arp-reply disable"
     ],
     "columns": [
       "config system admin setting",

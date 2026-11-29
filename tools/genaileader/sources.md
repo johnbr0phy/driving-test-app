@@ -395,3 +395,9 @@ Fetched 2026-11-29. Official documentation: plain-text language selection, docum
 https://docs.cloud.google.com/translate/docs/advanced/translate-documents
 
 Fetched 2026-11-29. Official documentation: plain-text language selection, document formatting preservation and its limitations. Retrieval SHA-256 0fdb8867357db732b170ddb41ab309f1826efbe2fc2f12dc1feef9becffe1a97.
+## ssml
+
+https://docs.cloud.google.com/text-to-speech/docs/ssml
+
+Fetched 2026-11-29. Speech Synthesis Markup Language: supported break elements control pause timing. Retrieval SHA-256 3d9a1e98f0f1edba66775bce7d63c8e9c5b6df299a09f49b797b8f01a6d9a672.
+

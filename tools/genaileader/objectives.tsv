@@ -1,0 +1,200 @@
+FUN|glossary clustering|Cluster membership establishes similarity on selected features, not identical outcomes (pilot)
+FUN|glossary policy;reward|Changed state-action probabilities change the policy (pilot)
+FUN|glossary label|Target outcome differs from input dates (pilot)
+FUN|glossary context window;token|Measure document context use in model tokens (pilot)
+FUN|overview;gemma-card Description|Distinguish multimodal data types from multilingual human languages (pilot)
+FUN|study4;glossary Gemma|Customizable open model weights (pilot)
+FUN|study3|AI is broader than machine learning
+FUN|study3|Deep learning uses multilayer neural networks
+FUN|glossary discriminative model|Discriminative models predict labels from input features; labels may be categorical or numeric
+FUN|ai-glossary LLM;study3|NLP encompasses human-language generation, translation and summarization
+FUN|study3|Supervised learning requires paired examples and outcomes
+FUN|glossary regression model|Continuous numeric prediction versus category prediction
+FUN|glossary classification model|Assigning messages to predefined categories
+FUN|glossary clustering|Human interpretation assigns business meaning to discovered clusters; not another learning-approach identification
+FUN|glossary self-supervised learning|Self-supervision derives labels from unlabeled examples, reducing manual labeling
+FUN|glossary reward|Reward is numerical feedback from an action outcome, distinct from chosen action or observation
+FUN|study4|Relational rows and fixed columns are structured
+FUN|study4|Free-form recordings are unstructured
+FUN|glossary categorical data|Named classes differ from measured quantities
+FUN|glossary numerical data|Numeric-looking identifiers such as postal codes remain categorical; numeric ordering is not a quantity relationship
+FUN|glossary unlabeled example|An unlabeled example has input features but lacks its target outcome
+FUN|study4|Missing required fields reduce completeness
+FUN|study4|Conflicting units undermine consistency
+FUN|study4|Unrelated task records reduce relevance
+FUN|study4|Incorrect recorded values reduce accuracy
+FUN|study4|Accessible data must be usable and in suitable format
+FUN|study4|Ingestion brings source data into pipeline
+FUN|study4|Preparation cleans and transforms data
+FUN|study4|Training learns model behavior from data
+FUN|study4|Deployment makes a trained model available
+FUN|study4|Model management continues after deployment
+FUN|glossary inference|Inference uses a trained model to produce outputs
+FUN|glossary batch inference;dynamic inference|Batch inference precomputes predictions together; online inference answers on demand
+FUN|glossary validation set|Validation supports model choice before final evaluation
+FUN|glossary test set|Held-out data assesses generalization
+FUN|glossary overfitting|Good training performance can conceal poor generalization
+FUN|study3|Foundation models can adapt to multiple downstream tasks
+FUN|study3|LLMs specialize in understanding and generating language
+FUN|diffusion section2.2|Diffusion generation iteratively denoises from noise; conceptual mechanism only
+FUN|glossary prompt tuning|Learned soft prompts differ from edited text instructions
+FUN|study4|Gemini family supports multimodal business tasks
+FUN|study4|Imagen generates images from descriptions
+FUN|study4|Veo creates video from text or still images
+FUN|study10 model modality|Check output as well as input modality: image understanding alone does not establish image generation
+FUN|study10|Latency constraints can outweigh larger model capability
+FUN|study10|Model cost and quality must be evaluated together
+FUN|study10|Availability under expected load affects selection
+FUN|ai-operations Design for scalability|Model and system scalability must accommodate growing demand
+FUN|study4|Application layer is user-facing interaction
+FUN|study4|Agent layer acts toward a goal using tools
+FUN|study4|Platform bridges models and application tooling
+FUN|study4 landscape Model|Identify the model layer between underlying compute and user application; not training-stage identification
+FUN|study4|Infrastructure provides compute and storage
+FUN|study3|Drafting a new description is creation
+FUN|study3|Condensing a report is summarization
+FUN|study3|Finding information across records is discovery
+FUN|study3|Automating a repeated handoff is workflow automation
+FUN|glossary pre-training|Pretraining is broad initial learning before task refinement; identify stage from data breadth
+FUN|study9;glossary fine-tuning|Additional task-specific training is suitable for stable specialized behavior; distinguish from supplying current runtime facts
+FUN|glossary parameter;hyperparameter|Learned model parameters differ from externally chosen training settings
+APP|study5;assist|Agent Assist supports human representatives (pilot)
+APP|study5;notebook|Source-grounded notebook research (pilot)
+APP|translate-docs|Automatic source-language detection in a request without a glossary or specified model (pilot)
+APP|workspace;study5|Gmail drafting within Workspace
+APP|workspace;study5|Meet meeting summaries within workflow
+APP|workspace;study5|Slides image creation in presentations
+APP|workspace|Sheets organization and analysis assistance
+APP|study5|Gemini app general conversational productivity
+APP|study8|Gems reusable customized instructions
+APP|notebook-chat opening;notebook-faq citation caveat|Notebook citations allow checking response against quoted source context, without promising every claim has a separate citation
+APP|workspace Audio Overviews;study11|Audio overview turns source material into an audio summary
+APP|notebook|Notebook source selection controls response grounding
+APP|study5;search|Enterprise internal search across connected sources
+APP|search|Website search differs from enterprise internal data search
+APP|search-details Retrieval|Semantic retrieval matches meaning through embeddings, not just exact terms
+APP|search|Search-backed answer generation differs from a result list
+APP|assist-basics Conversation profiles|Conversation profiles configure which suggestions human agents receive
+APP|assist-features Generative AI session summarization|Conversation summary supports wrap-up notes after a customer exchange
+APP|assist-features Agent coaching|Agent coaching cards give procedural guidance during a conversation, distinct from answering customers
+APP|insights-overview overview|Conversation analytics detects aggregate call topics and themes
+APP|insights-sentiment Conversation-level sentiment|Conversation sentiment measures emotional tone; not evidence of resolution or factual correctness
+APP|study5;agents|Virtual agents handle customer conversations directly
+APP|study5|CCaaS supplies the contact-center foundation
+APP|speech|Speech-to-Text converts audio into transcript
+APP|diarization Speaker diarization|Diarization labels distinct speakers, without identifying real-world personal identities
+APP|voice|Text-to-Speech produces spoken output
+APP|voice|SSML controls aspects of speech rendering
+APP|docai|Document AI extracts structured fields from documents
+APP|docai|OCR extracts text rather than translating it
+APP|vision|Image labels identify depicted concepts
+APP|language|Entity extraction identifies people, places and organizations
+APP|language Sentiment analysis|Natural Language sentiment distinguishes positive or negative tone from named-entity extraction
+PLT|modelgarden|Discover Google and partner models (pilot)
+PLT|functions|Function call is tool name and arguments, application executes (pilot)
+PLT|playbooks|Task instructions and delegation in playbooks (pilot)
+PLT|orgmodels|Allowed-models organizational policy (pilot)
+PLT|study6 MLOps;ai-operations collaboration|Platform MLOps tooling coordinates model development and operational monitoring across teams
+PLT|study6|AutoML reduces custom model-building effort
+PLT|study6|Custom training supports chosen ML frameworks
+PLT|gemma-card Usage and limitations|A model card records intended uses and known limitations; use an actual card, no universal field guarantee
+PLT|open-models overview|Self-deployed models run within customer project/VPC; managed model APIs avoid manual model deployment
+PLT|open-models Open models;Self-deployed partner models|Access to model weights does not remove model-specific licensing terms; no legal interpretation or license guarantees
+PLT|study5|AI Studio for rapid prototyping
+PLT|study5|Agent Studio for production-oriented application work
+PLT|study6|Agent reasoning loop observes, reasons and acts
+PLT|study6 Agent components|Agent model decides how to pursue a goal while tools perform environmental interactions
+PLT|study6 Agent components;functions Use cases|A tool can change external application state, not just retrieve information; benign task examples only
+PLT|agents|Deterministic flow specifies conversational transitions
+PLT|agents;playbooks|Hybrid combines explicit flows and generative playbooks
+PLT|playbooks|Instructions differ from example conversations
+PLT|study5|Data stores supply information rather than actions
+PLT|functions introduction|Tool declarations supplied to a model describe available actions; distinct from emitted call arguments
+PLT|study9 Managing your model|Model Registry tracks model versions for release management
+PLT|study5|Extensions connect external services
+PLT|study5|Plugins add integrations or skills
+PLT|cloudrun Cloud Run services|Cloud Run hosts request-serving application code with managed infrastructure
+PLT|cloudrun Asynchronous workloads|Cloud Run functions respond to storage, messaging or other application events
+PLT|appscript overview|Apps Script automates and extends Workspace applications
+PLT|appsheet overview|AppSheet supports no-code application creation
+PLT|storage overview;rag ingestion|Cloud Storage holds object data such as source documents for retrieval
+PLT|cloudsql overview|Cloud SQL provides managed relational data storage; no claim that every database is relational
+PLT|study6|Edge deployment processes near the data source
+PLT|nano overview|Gemini Nano supports local on-device AI capabilities
+PLT|litert overview|LiteRT supports efficient on-device model execution
+PLT|hypercomputer Performance-optimized infrastructure|Google Cloud TPUs are accelerators optimized for large matrix operations
+PLT|hypercomputer Performance-optimized infrastructure|GPU accelerators supply AI compute; focus supported workload role rather than unverified hardware mechanics
+PLT|hypercomputer System architecture|AI Hypercomputer integrates accelerators, networking/storage, software and consumption options
+PLT|cloud-benefits overview|Cloud infrastructure supplies on-demand resources without purchasing and maintaining physical hardware
+PLT|orgmodels|Policy scope inherits through organization and projects
+PLT|study9 Managing your model|Pipelines automate repeatable ML workflows; moved from QUA20 to platform category
+PLT|orgmodels Model actions|Organization model policy can distinguish access to prediction, deployment and tuning actions
+PLT|overview Introduction;open-models|A managed pretrained model API enables inference without a custom training project; distinct from AutoML training
+PRM|glossary few-shot prompting|Demonstrations are supplied in input context, not stored weights (pilot)
+PRM|parameters Top-P|Apply cumulative probability cutoff to an original token distribution (pilot)
+PRM|prompting|Explicit instruction states the desired task
+PRM|prompting|Context supplies task-relevant background
+PRM|prompting|Output format instruction constrains response structure
+PRM|prompting|Role prompting guides style and perspective
+PRM|study8|Zero-shot has no task demonstrations
+PRM|study8|One-shot provides one demonstration
+PRM|prompting|Representative examples clarify edge cases
+PRM|prompting|Contradictory examples weaken instruction consistency
+PRM|prompting|Delimiters distinguish instruction from supplied material
+PRM|prompting|Break complex task into smaller subtasks
+PRM|glossary prompt chaining|Chaining sends one prompt response into a subsequent prompt
+PRM|study8|ReAct alternates reasoning and tool-based action
+PRM|study8|Worked intermediate reasoning exemplifies chain-of-thought prompting
+PRM|parameters|Temperature influences token randomness where supported
+PRM|parameters|Output-token limit caps generated length
+PRM|study8 Safety settings;overview safety filters|Safety filters address harmful content categories, not proof of factual correctness
+PRM|prompting iteration;evaluation workflow|Evaluate prompt variants against representative tasks before choosing a prompt
+PRM|prompting Sample prompt template|Templates combine stable instructions with variable task inputs
+QUA|rag Data indexing|RAG Engine corpus organizes knowledge for searching (pilot)
+QUA|glossary groundedness|Support from supplied sources (pilot)
+QUA|grounding|First-party grounding uses private enterprise information
+QUA|grounding|Web grounding obtains public current information
+QUA|rag|Retrieval selects relevant material before generation
+QUA|rag|Augmentation adds retrieved context to model input
+QUA|rag|Document chunking supports useful retrieval units
+QUA|glossary groundedness|Source-supported text can be grounded yet factually incorrect when its source is wrong
+QUA|study9|Knowledge cutoff differs from a live information feed
+QUA|study9|Hallucinations can be fluent but unsupported
+QUA|study9|Rare edge cases need evaluation beyond common scenarios
+QUA|study9|Human oversight is needed for high-impact outputs
+QUA|study9|Predeployment review differs from postdeployment feedback
+QUA|eval-metrics Targeted quality metrics|Instruction-following evaluation assesses compliance with requested constraints
+QUA|eval-metrics Targeted quality metrics|Text quality concerns fluency, coherence and grammar rather than source factuality
+QUA|eval-metrics Static rubrics|Static rubric keeps the same scoring guidelines across examples
+QUA|evaluation Custom functions|Custom evaluation logic addresses specialized requirements not covered by built-in metrics; purpose only, no implementation
+QUA|evaluation computation-based metrics|Computation-based metrics compare against references rather than using an LLM judge
+QUA|study9|Monitoring identifies drift after deployment
+QUA|evaluation workflow|Evaluation datasets represent the intended tasks and responses being assessed; compare model candidates using shared examples
+BUS|privacy|Pseudonymization replaces identifiers with tokens (pilot)
+BUS|iam|Roles group permissions (pilot)
+BUS|scc;iam|Distinguish posture-risk findings from access control through paired service roles (pilot)
+BUS|study10|Top-down vision complements bottom-up use-case discovery
+BUS|business-usecase Business goal and success criteria|Select a focused use case aligned with measurable business goals; no universal mandated rollout order
+BUS|study10|User population determines required scale
+BUS|study10|Sensitivity of inputs informs privacy requirements
+BUS|study10|Connectivity limits constrain deployment choices
+BUS|business-usecase existing capabilities|Assess existing tools and capabilities before choosing how to implement a business use case
+BUS|ai-operations culture|Continuous team learning develops the skills required to operate and improve AI solutions
+BUS|study10|Total implementation resources include people, money and time
+BUS|business-usecase measurable targets|Choose among plausible outcome metrics for a specified business goal, never a business benefit among unrelated technical counts
+BUS|business-strategy baseline current metrics|Measure the existing process baseline before comparing post-adoption outcomes; no unsupported causal guarantee
+BUS|business-usecase Business process change|Adoption changes user workflows and operating processes, not only the deployed technology
+BUS|study10|Feedback informs continued refinement
+BUS|study10|Responsible AI applies throughout the lifecycle
+BUS|outline4.3;glossary interpretability|Explainability helps people understand outputs
+BUS|ai-governance Establish accountability|Assign clear responsibility for AI development, deployment and outcomes
+BUS|ai-governance Track data lineage|Data lineage records source origins and transformations to trace possible errors or bias
+BUS|privacy;deidentify redaction|Redaction removes detected text; two-way pseudonymization permits controlled re-identification, not all pseudonymization
+BUS|privacy|Transformation choice depends on data-use requirements
+BUS|iam-secure Least privilege|Grant only the roles needed for the task rather than broad basic roles
+BUS|iam|Service accounts represent workloads rather than people
+BUS|iam|Allow policies bind principals to roles on resources
+BUS|saif|Secure AI builds on existing security foundations
+BUS|saif|Detection and response extend to AI systems
+BUS|saif|Controls should adapt to evolving AI risk
+BUS|glossary selection bias|Coverage bias occurs when sampled population differs from intended users; business implications only

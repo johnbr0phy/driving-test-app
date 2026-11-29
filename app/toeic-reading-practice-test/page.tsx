@@ -130,7 +130,7 @@ export default function ToeicReadingLandingPage() {
           <ExamLandingHero
             dashboardHref="/toeic-reading/dashboard"
             shortName="TOEIC Reading"
-            subtitle="Two full TOEIC Reading forms and 200 original questions. Free to start, no account needed."
+            subtitle="Practise one skill at a time with 14 to 25 questions, or take a full 100-question Reading test. Free to start, no account needed."
             shots={{ mobile: "/landing/toeicread-mobile.png", desktop: "/landing/toeicread-desktop.png" }}
           />
         </div>

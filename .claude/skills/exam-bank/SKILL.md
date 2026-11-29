@@ -59,6 +59,11 @@ collide, e.g. `forkStability`), label, per-test count and ID segment. Per-test c
 each category pool is exactly four times its per-test count, so the pool is 200. Group categories
 into 4 to 6 training sets. Plan at least eight completable dashboard steps per exam and per state version. Four training sets and four practice tests meet the minimum.
 
+Keep everyday practice available in shorter, independently startable drills. Use a
+100-question practice test only when the exam owner's current format specifies 100 questions
+for the exam or section being simulated. Record the source in the bank's `sources.md` and
+label the 100-question sitting as a full-length mock.
+
 Pick counts from the real exam's published outline (ACS, test plan, content outline). Say which
 outline and revision in a comment on the ExamConfig blueprint. For a bank-only job (a pilot, a
 rewrite, extra questions for an existing exam) only the state code, prefix, categories and pools

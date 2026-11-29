@@ -13,7 +13,7 @@ export const TOEICREAD: ExamV2Config = {
   name: "TOEIC Reading Practice Test",
   shortName: "TOEIC Reading",
   fullName: "TOEIC Listening & Reading: Reading Section",
-  tagline: "Practise Reading Parts 5 to 7: incomplete sentences, text completion and reading comprehension. Two original 100-question forms, 75 minutes each.",
+  tagline: "Choose a topic drill with 14 to 25 questions or take a full Reading mock with 100 questions in 75 minutes.",
   theme: { brand: "183 10% 24%", brandDark: "183 10% 17%", brandLight: "183 10% 95%" },
   breakSeconds: 0,
   sections: [{

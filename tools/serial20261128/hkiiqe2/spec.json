@@ -1,0 +1,116 @@
+{
+  "examId": "hkiiqe2",
+  "stateCode": "HKIIQE2",
+  "idBase": 56700,
+  "prefix": "HKIIQE2-",
+  "slug": "iiqe-paper-2",
+  "landingPath": "/iiqe-paper-2-practice-test",
+  "passPct": 70,
+  "realQuestions": 50,
+  "realMinutes": 75,
+  "bankSize": 200,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintStatus": "Official 2022 Study Notes page v: products46%, underwriting34%, claims10%, service10%. Editorial splits within products and underwriting.",
+  "categories": [
+    {
+      "key": "iiqe2Motor",
+      "label": "Motor Insurance",
+      "segment": "MOT",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "iiqe2Health",
+      "label": "Health Insurance and VHIS",
+      "segment": "HEA",
+      "perTest": 5,
+      "pool": 20
+    },
+    {
+      "key": "iiqe2Packages",
+      "label": "Household, Helper and Travel",
+      "segment": "PAC",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "iiqe2Property",
+      "label": "Property and Pecuniary Insurance",
+      "segment": "PRO",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "iiqe2Engineering",
+      "label": "Engineering Insurance",
+      "segment": "ENG",
+      "perTest": 2,
+      "pool": 8
+    },
+    {
+      "key": "iiqe2Liability",
+      "label": "Liability Insurance",
+      "segment": "LIA",
+      "perTest": 3,
+      "pool": 12
+    },
+    {
+      "key": "iiqe2Marine",
+      "label": "Marine Insurance",
+      "segment": "MAR",
+      "perTest": 2,
+      "pool": 8
+    },
+    {
+      "key": "iiqe2Underwriting",
+      "label": "Underwriting Procedures",
+      "segment": "UND",
+      "perTest": 8,
+      "pool": 32
+    },
+    {
+      "key": "iiqe2Wording",
+      "label": "Policy Wording and Renewal",
+      "segment": "WOR",
+      "perTest": 9,
+      "pool": 36
+    },
+    {
+      "key": "iiqe2Claims",
+      "label": "Claims Handling",
+      "segment": "CLM",
+      "perTest": 5,
+      "pool": 20
+    },
+    {
+      "key": "iiqe2Service",
+      "label": "Customer Service and Conduct",
+      "segment": "SER",
+      "perTest": 5,
+      "pool": 20
+    }
+  ],
+  "trainingPlan": [
+    [
+      "iiqe2Motor",
+      "iiqe2Health",
+      "iiqe2Packages"
+    ],
+    [
+      "iiqe2Property",
+      "iiqe2Engineering",
+      "iiqe2Liability",
+      "iiqe2Marine"
+    ],
+    [
+      "iiqe2Underwriting",
+      "iiqe2Wording"
+    ],
+    [
+      "iiqe2Claims",
+      "iiqe2Service"
+    ]
+  ],
+  "identity": "IIQE Paper II General Insurance; Paper I is separately required for general-insurance licensing. English practice; real paper bilingual English and Traditional Chinese. Practice uses single-answer items, no combination-of-statements format or enforced timer."
+}

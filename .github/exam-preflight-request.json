@@ -1,20 +1,21 @@
 {
-  "commit": "91a408b4a56fa4b78e83ed1d502959ed71fb5b40",
-  "tree": "5c55125247bfd460f2337e6127a8fccc5a0ee5df",
+  "commit": "7167524267ebb224c887611e2e9bc0cc84be2383",
+  "tree": "657f7f54195841eb50f2df2bfd652947a196ab26",
   "exams": [
     {
-      "id": "fllifeonly",
+      "id": "cslblaw",
       "engine": "v1",
       "lang": "en",
       "pools": {
-        "flLifeProducts": 36,
-        "flLifeProvisions": 36,
-        "flLifeApplications": 16,
-        "flLifeUnderwriting": 12,
-        "flLifeRetirement": 16,
-        "flLifeCommon": 48,
-        "flLifeState": 36
+        "cslbOrganization": 28,
+        "cslbFinances": 28,
+        "cslbEmployment": 40,
+        "cslbInsuranceLiens": 24,
+        "cslbContracts": 40,
+        "cslbPublicWorks": 12,
+        "cslbSafety": 28
       }
     }
-  ]
+  ],
+  "captureOnly": true
 }

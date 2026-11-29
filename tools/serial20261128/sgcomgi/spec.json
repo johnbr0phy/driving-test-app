@@ -1,0 +1,100 @@
+{
+  "examId": "sgcomgi",
+  "stateCode": "SGCOMGI",
+  "idBase": 56600,
+  "prefix": "SGCG-",
+  "slug": "singapore-comgi",
+  "landingPath": "/singapore-comgi-practice-test",
+  "passPct": 70,
+  "realQuestions": 50,
+  "realMinutes": 75,
+  "bankSize": 200,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintStatus": "Provisional editorial allocations across public SCI outline; no official weights published. Complete source-depth screen before drafting.",
+  "categories": [
+    {
+      "key": "sgcgProperty",
+      "label": "Property Insurance",
+      "segment": "PRO",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "sgcgInterruption",
+      "label": "Business Interruption",
+      "segment": "BI",
+      "perTest": 6,
+      "pool": 24
+    },
+    {
+      "key": "sgcgLiability",
+      "label": "Liability and Contingency",
+      "segment": "LIA",
+      "perTest": 12,
+      "pool": 48
+    },
+    {
+      "key": "sgcgMotor",
+      "label": "Commercial Motor",
+      "segment": "MOT",
+      "perTest": 5,
+      "pool": 20
+    },
+    {
+      "key": "sgcgMarine",
+      "label": "Marine and Aviation",
+      "segment": "MAR",
+      "perTest": 5,
+      "pool": 20
+    },
+    {
+      "key": "sgcgEngineering",
+      "label": "Construction, Machinery and Bonds",
+      "segment": "ENG",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "sgcgPecuniary",
+      "label": "Pecuniary Insurance",
+      "segment": "PEC",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "sgcgWorkers",
+      "label": "Foreign Worker Insurance",
+      "segment": "FW",
+      "perTest": 4,
+      "pool": 16
+    },
+    {
+      "key": "sgcgGroup",
+      "label": "Group PA and Corporate Travel",
+      "segment": "GRP",
+      "perTest": 4,
+      "pool": 16
+    }
+  ],
+  "trainingPlan": [
+    [
+      "sgcgProperty",
+      "sgcgInterruption"
+    ],
+    [
+      "sgcgLiability"
+    ],
+    [
+      "sgcgMotor",
+      "sgcgMarine",
+      "sgcgEngineering"
+    ],
+    [
+      "sgcgPecuniary",
+      "sgcgWorkers",
+      "sgcgGroup"
+    ]
+  ],
+  "identity": "Standalone ComGI module, not BCP, PGI or entire Commercial GI Certification. BCP is additionally required for that certification."
+}

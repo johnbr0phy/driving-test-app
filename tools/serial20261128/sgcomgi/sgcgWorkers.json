@@ -53,14 +53,14 @@
   {
     "questionId": "SGCG-FW-004",
     "category": "sgcgWorkers",
-    "question": "What must support an employer's permitted medical-bill co-payment arrangement with a non-domestic Work Permit holder?",
+    "question": "A non-domestic Work Permit holder consents to medical co-payments. Where must the option be expressly recorded?",
     "options": [
-      "Contract provision and full worker consent",
-      "Verbal instruction from the employer alone",
-      "Recruitment agent's standard commission form",
-      "Insurer's renewal notice to the employer"
+      "Employment contract or collective agreement",
+      "Hospital admission consent form",
+      "Insurer's reimbursement application",
+      "Employer's signed payroll authorisation"
     ],
-    "explanation": "MOM requires an express employment-contract or collective-agreement provision and the worker's full consent, alongside other restrictions.",
+    "explanation": "MOM requires an express employment-contract or collective-agreement provision as well as full worker consent. Consent or a payroll instruction alone does not replace that provision; amount and duration restrictions also apply.",
     "source": {
       "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
       "locator": "Co-pay arrangement",
@@ -70,14 +70,14 @@
   {
     "questionId": "SGCG-FW-005",
     "category": "sgcgWorkers",
-    "question": "Which Work Permit holder may avoid duplicate medical insurance under MOM's stated exception?",
+    "question": "With MOM's medical benefits already met, which concurrent pass allows a Work Permit holder's insurance exception?",
     "options": [
-      "Dependant's Pass holder with qualifying cover",
-      "Worker covered only for workplace injury",
-      "Worker whose spouse has personal insurance",
-      "Worker with employer-funded outpatient visits"
+      "Dependant's Pass",
+      "Long-Term Visit Pass",
+      "Special Pass",
+      "Student's Pass"
     ],
-    "explanation": "The exception requires a concurrent Dependant's Pass and qualifying existing cover for the entire Work Permit validity.",
+    "explanation": "MOM names concurrent Dependant's Pass holders whose existing medical plan meets the Work Permit requirements. The plan must also cover the whole Work Permit validity.",
     "source": {
       "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/medical-insurance",
       "locator": "Exception for a Work Permit holder also holding a Dependant's Pass",
@@ -155,31 +155,31 @@
   {
     "questionId": "SGCG-FW-010",
     "category": "sgcgWorkers",
-    "question": "Which cost belongs to Etiqa Foreign Workers Medical's other-hospital-services benefit during an eligible admission?",
+    "question": "Which admission charge falls under Etiqa Foreign Workers Medical's other-hospital-services benefit rather than another benefit?",
     "options": [
-      "Medically necessary inpatient diagnostics",
-      "Purchase of personal medical equipment",
-      "Travel home following discharge",
-      "Unrelated preventive health screening"
+      "Use of the operating theatre",
+      "Surgeon's operating fee",
+      "Daily ward accommodation",
+      "Physician's bedside consultation"
     ],
-    "explanation": "Etiqa lists medically necessary inpatient diagnostic procedures among other hospital services.",
+    "explanation": "Etiqa lists operating-theatre use under Other Hospital Services. It places the surgeon's fee, room and board, and daily physician visits in separate benefit categories.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
-      "locator": "Page 5: Benefits 3; pages 6-7: exclusions",
+      "locator": "Page 5: Benefits 3, 4 and 5; page 4: Benefit 1",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-FW-011",
     "category": "sgcgWorkers",
-    "question": "Etiqa Foreign Workers Medical pays for follow-up care after discharge subject to which clinical connection?",
+    "question": "Under Etiqa Foreign Workers Medical, who must provide post-hospitalisation treatment for the original condition?",
     "options": [
-      "Same condition treated during admission",
-      "Any newly discovered condition after discharge",
-      "Any condition certified by the employer",
-      "Any illness reported during the policy year"
+      "Same attending physician",
+      "Any hospital-appointed specialist",
+      "Employer's panel physician",
+      "Any physician with a referral"
     ],
-    "explanation": "The follow-up benefit requires the same attending physician and the condition responsible for the admission or day surgery.",
+    "explanation": "Etiqa requires treatment by the same attending physician for the condition responsible for the admission or day surgery. A panel appointment or referral alone does not satisfy that physician requirement.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
       "locator": "Page 5: Benefit 7 Post-Hospitalisation Treatment",
@@ -206,14 +206,14 @@
   {
     "questionId": "SGCG-FW-013",
     "category": "sgcgWorkers",
-    "question": "Under Etiqa Foreign Workers Medical, which event automatically ends an employee's individual cover?",
+    "question": "Which employment event automatically ends individual cover under Etiqa Foreign Workers Medical?",
     "options": [
-      "Termination of employment",
-      "Departmental transfer",
-      "Change of the payroll bank",
-      "Annual medical check"
+      "Dismissal from employment",
+      "Transfer to another department",
+      "Paid annual leave",
+      "Promotion to a supervisory role"
     ],
-    "explanation": "Etiqa lists termination of employment among the automatic termination events.",
+    "explanation": "Etiqa automatically terminates individual cover when employment terminates. An internal transfer, paid leave or promotion does not itself end employment, although other policy conditions still apply.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
       "locator": "Page 10: General Condition 13(c)",
@@ -223,14 +223,14 @@
   {
     "questionId": "SGCG-FW-014",
     "category": "sgcgWorkers",
-    "question": "An employee joins Etiqa Foreign Workers Medical after policy inception. Which date defines their effective date?",
+    "question": "Under Etiqa Foreign Workers Medical, which event defines the effective date when later than policy commencement?",
     "options": [
-      "Later enrolment date",
-      "Policy inception",
-      "First quotation request",
-      "First arrival in Singapore"
+      "First enrolment into the policy",
+      "First day employed by the firm",
+      "Issue of the employee's Work Permit",
+      "Receipt of the employee's premium"
     ],
-    "explanation": "Etiqa uses the later of policy commencement and the insured person's first enrolment. Commencement conditions also apply.",
+    "explanation": "Etiqa defines the effective date as the later of commencement and first enrolment. Employment, pass issuance and premium receipt do not replace that defined date; commencement conditions also apply.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
       "locator": "Page 2: Effective Date",
@@ -240,14 +240,14 @@
   {
     "questionId": "SGCG-FW-015",
     "category": "sgcgWorkers",
-    "question": "Under Etiqa Foreign Workers Medical, which previous circumstance can establish knowledge of a pre-existing condition?",
+    "question": "For Etiqa Foreign Workers Medical, which history supports prior knowledge despite no formal diagnosis?",
     "options": [
-      "Clear symptoms before cover",
-      "Diagnosis after an unrelated claim",
-      "Hospital selection before a journey",
-      "Cover bought before symptoms"
+      "Distinct symptoms before enrolment",
+      "Family history without personal symptoms",
+      "Normal screening before enrolment",
+      "First symptoms after cover began"
     ],
-    "explanation": "Etiqa includes clear prior symptoms among the ways reasonable knowledge of a pre-existing condition may be established.",
+    "explanation": "Etiqa includes clear and distinct symptoms among the grounds for reasonable knowledge of a pre-existing illness. A formal diagnosis is not essential; family history alone is not a personal symptom or diagnosis.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
       "locator": "Page 3: Pre-existing Illness",
@@ -257,14 +257,14 @@
   {
     "questionId": "SGCG-FW-016",
     "category": "sgcgWorkers",
-    "question": "An eligible worker is hospitalised when Etiqa medical cover would start. When can cover become effective?",
+    "question": "Under Etiqa medical cover's hospital-confinement rule, when can cover begin for someone already hospitalised?",
     "options": [
-      "Day following discharge",
-      "Admission date",
-      "Receipt of the hospital bill",
-      "Assignment of a new physician"
+      "Day after hospital discharge",
+      "Scheduled policy commencement date",
+      "Date declared fit for discharge",
+      "Date of the next policy renewal"
     ],
-    "explanation": "Etiqa delays commencement for a person already confined in hospital until the day after discharge.",
+    "explanation": "Etiqa's hospital-confinement provision postpones commencement until the day after actual discharge. Being certified fit for discharge is not the same event; other commencement conditions remain relevant.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/03/Foreign-Workers-Medical-Annual-Policy-Wording_1-July-2025.pdf",
       "locator": "Page 8: General Condition 2 Commencement of Cover",

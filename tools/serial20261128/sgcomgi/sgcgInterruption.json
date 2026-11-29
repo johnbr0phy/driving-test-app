@@ -206,17 +206,17 @@
   {
     "questionId": "SGCG-BI-013",
     "category": "sgcgInterruption",
-    "question": "Why does Etiqa adjust the historical turnover and gross-profit figures for business trends?",
+    "question": "What should Etiqa's trend-adjusted trading figures represent for the period following property damage?",
     "options": [
-      "Estimate undisturbed trading",
-      "Revalue the damaged machinery",
-      "Replace the actual sales records",
-      "Match the premium paid last year"
+      "Results expected without the damage",
+      "Actual results during the shutdown",
+      "Prior-year figures without adjustment",
+      "Best results in the previous five years"
     ],
-    "explanation": "The adjustment aims to estimate results that would have occurred without the insured damage. It is not a property valuation or premium-matching exercise.",
+    "explanation": "The trend provision estimates the results the business would have achieved during the relevant period had the damage not happened. It can account for special circumstances as well as historical figures.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
-      "locator": "Page4 trends adjustment",
+      "locator": "Page 4 trends adjustment following Standard Turnover",
       "fetched": "2026-11-29"
     }
   },
@@ -240,17 +240,17 @@
   {
     "questionId": "SGCG-BI-015",
     "category": "sgcgInterruption",
-    "question": "Etiqa's gross-profit sum insured is below the required annual basis. What follows for a claim?",
+    "question": "Etiqa's gross-profit sum insured is half the required basis. How is a smaller partial loss settled?",
     "options": [
-      "Proportionate reduction",
-      "Automatic full-limit payment",
-      "Deduction of the premium",
-      "Replacement with a wages claim"
+      "Half the assessed loss",
+      "Full loss up to the sum insured",
+      "Loss less the shortfall in cover",
+      "Loss limited to half the sum insured"
     ],
-    "explanation": "Specification I reduces the amount payable proportionately when the gross-profit sum insured is inadequate. Reaching the sum insured is not the only effect of underinsurance.",
+    "explanation": "Specification I proportionately reduces the amount payable when the sum insured is inadequate. A sum insured at half the required basis produces half the otherwise assessed loss, even below the policy limit.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
-      "locator": "Page3 specificationI proviso",
+      "locator": "Page 3 Specification I underinsurance proviso",
       "fetched": "2026-11-29"
     }
   },
@@ -291,34 +291,34 @@
   {
     "questionId": "SGCG-BI-018",
     "category": "sgcgInterruption",
-    "question": "Etiqa's insured leaves some standing charges uninsured. How does this affect increased working cost recovery?",
+    "question": "Profit is 20 units, insured standing charges 30 and total standing charges 80. Under Etiqa Memo 2, what expenditure share counts?",
     "options": [
-      "Only a specified proportion counts",
-      "Full recovery of extra cost",
-      "Conversion to a repair claim",
-      "Only saved wages become recoverable"
+      "50%",
+      "37.5%",
+      "62.5%",
+      "25%"
     ],
-    "explanation": "Memo 2 restricts the additional expenditure brought into account by a ratio involving net profit and insured standing charges. Uninsured standing charges therefore affect the increased-cost calculation.",
+    "explanation": "Memo 2 uses (net profit + insured standing charges) divided by (net profit + all standing charges). The fraction is (20 + 30) / (20 + 80), or 50%, before other claim restrictions.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
-      "locator": "Page4 memo2",
+      "locator": "Page 4 Memo 2",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-BI-019",
     "category": "sgcgInterruption",
-    "question": "Which event avoids Etiqa Consequential Loss cover under its business-continuance condition?",
+    "question": "Which business change engages Etiqa Consequential Loss's avoidance provision unless the insurer agrees to continuation?",
     "options": [
-      "Permanent discontinuance",
-      "Temporary insured closure",
-      "Seasonal reduction in sales",
-      "Trading from temporary premises"
+      "Trading passes to a receiver",
+      "Management appoints a new auditor",
+      "Owners retain a restructuring adviser",
+      "Management renegotiates a supplier contract"
     ],
-    "explanation": "Etiqa condition 7 distinguishes permanent discontinuance or winding up from an interruption followed by recovery. A temporary closure is the kind of situation the cover may address.",
+    "explanation": "Condition 7 includes a business carried on by a receiver, even if trading continues. An adviser helping management is not itself a receiver taking over the business.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Consequential-Loss-Policy-Wording.pdf",
-      "locator": "Page2 condition7(a)",
+      "locator": "Page 2 condition 7(a)",
       "fetched": "2026-11-29"
     }
   },

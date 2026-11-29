@@ -8310,16 +8310,16 @@
   }
 
   [data-theme="sgcomgi"] {
-    --brand: 254 85% 40%;
-    --brand-hover: 254 85% 35%;
-    --brand-dark: 254 85% 30%;
-    --brand-darker: 254 85% 25%;
-    --brand-light: 254 40% 96%;
-    --brand-light-hover: 254 40% 92%;
-    --brand-border: 254 40% 78%;
-    --brand-border-light: 254 40% 88%;
-    --brand-gradient-from: 254 40% 96%;
-    --brand-gradient-to: 254 30% 98%;
+    --brand: 88 5% 30%;
+    --brand-hover: 88 5% 25%;
+    --brand-dark: 88 5% 20%;
+    --brand-darker: 88 5% 15%;
+    --brand-light: 88 5% 96%;
+    --brand-light-hover: 88 5% 92%;
+    --brand-border: 88 5% 78%;
+    --brand-border-light: 88 5% 88%;
+    --brand-gradient-from: 88 5% 96%;
+    --brand-gradient-to: 88 5% 98%;
   }
 
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
@@ -15733,12 +15733,12 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
   }
 
   .dark [data-theme="sgcomgi"] {
-    --brand: 254 85% 50%;
-    --brand-hover: 254 85% 42%;
-    --brand-light: 254 40% 13%;
-    --brand-gradient-to: 254 30% 11%;
-    --brand-border-light: 254 35% 24%;
-    --brand-border: 254 40% 34%;
-    --brand-dark: 254 85% 69%;
-    --brand-darker: 254 85% 78%;
+    --brand: 88 5% 44.4%;
+    --brand-hover: 88 5% 36.4%;
+    --brand-light: 88 5% 13%;
+    --brand-gradient-to: 88 5% 11%;
+    --brand-border-light: 88 5% 24%;
+    --brand-border: 88 5% 34%;
+    --brand-dark: 88 5% 65%;
+    --brand-darker: 88 5% 78%;
   }

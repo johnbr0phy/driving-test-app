@@ -36,17 +36,17 @@
   {
     "questionId": "SGCG-PRO-003",
     "category": "sgcgProperty",
-    "question": "Which property needs express inclusion under Etiqa Fire rather than the basic stock description?",
+    "question": "Which stock requires express inclusion under Etiqa Fire despite an otherwise applicable merchandise description?",
     "options": [
       "Goods held on commission",
-      "Owned finished merchandise",
-      "Owned office furniture",
-      "Owned packaging materials"
+      "Purchased finished goods",
+      "Owned packaging",
+      "Owned raw materials awaiting use"
     ],
-    "explanation": "Etiqa Fire requires goods held in trust or on commission to be expressly included. Ownership and the scheduled description matter when arranging stock cover.",
+    "explanation": "Condition 7 expressly excludes goods held in trust or on commission unless included. The other examples are owned stock rather than that excluded category.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2018/11/Etiqa-Fire-Policy-Wording.pdf",
-      "locator": "Page2 condition7(a)",
+      "locator": "Page 2 condition 7(a)",
       "fetched": "2026-11-29"
     }
   },
@@ -70,17 +70,17 @@
   {
     "questionId": "SGCG-PRO-005",
     "category": "sgcgProperty",
-    "question": "Which change calls for an endorsement under Etiqa Fire before the property suffers a loss?",
+    "question": "Which change requires endorsement under Etiqa Fire even though the nature of the stock remains unchanged?",
     "options": [
-      "Moving stock to another premises",
-      "Replacing a sales administrator",
-      "Changing the annual audit date",
-      "Changing a customer credit term"
+      "Transfer to an unlisted warehouse",
+      "Relocation within the listed storeroom",
+      "Replacement of worn storage shelving",
+      "Repacking goods in identical cartons"
     ],
-    "explanation": "Etiqa Fire conditions require insurer approval for removing insured property to a different location. An unchanged administrative arrangement does not relocate the insured risk.",
+    "explanation": "Condition 8 requires endorsement when insured property moves away from the place stated in the policy. Internal movement within that place does not itself trigger the removal provision.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2018/11/Etiqa-Fire-Policy-Wording.pdf",
-      "locator": "Page2 condition8(c)",
+      "locator": "Page 2 condition 8(c)",
       "fetched": "2026-11-29"
     }
   },
@@ -189,17 +189,17 @@
   {
     "questionId": "SGCG-PRO-012",
     "category": "sgcgProperty",
-    "question": "Under Etiqa Fire, which explosion falls within its stated domestic-gas exception?",
+    "question": "Under basic Etiqa Fire, which explosion can be treated as fire without a separate extension?",
     "options": [
-      "Cooking gas in an ordinary office",
-      "Steam boiler at a factory",
-      "Explosives in a storage magazine",
-      "Industrial gas at the gasworks"
+      "Mains cooking gas in an office kitchen",
+      "Steam pressure in a factory boiler",
+      "Process gas in a manufacturing vessel",
+      "Stored explosives in a warehouse"
     ],
-    "explanation": "Etiqa treats the specified domestic or illuminating gas explosion as fire when the building is not a gasworks and does not generate the gas. Boiler and explosives risks do not gain cover from that exception.",
+    "explanation": "Condition 7 treats domestic or illuminating gas explosions as fire if the building neither generates gas nor forms part of a gasworks. The general explosion exclusion otherwise applies.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2018/11/Etiqa-Fire-Policy-Wording.pdf",
-      "locator": "Page2 condition7(h)",
+      "locator": "Page 2 condition 7(h)",
       "fetched": "2026-11-29"
     }
   },
@@ -274,17 +274,17 @@
   {
     "questionId": "SGCG-PRO-017",
     "category": "sgcgProperty",
-    "question": "Etiqa Theft pays a stock claim. What happens to the available sum insured without reinstatement?",
+    "question": "Etiqa Theft responds to stolen stock. What reduces the remaining sum insured before reinstatement?",
     "options": [
-      "It falls by the amount paid",
-      "It resets to the original amount",
-      "It falls by the annual premium",
-      "It rises by the replacement cost"
+      "Loss amount when the loss occurs",
+      "Settlement amount when paid",
+      "Unpaid claim balance",
+      "Replacement purchase cost"
     ],
-    "explanation": "A payment reduces the remaining Etiqa Theft sum insured unless cover is reinstated on the required terms. Renewal and reinstatement are separate matters.",
+    "explanation": "Condition 6 reduces the sum insured immediately by the amount of loss or damage. That amount need not equal a later payment after average or other limitations.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Theft-Policy-Wording.pdf",
-      "locator": "Page2 conditions, sum insured reduction",
+      "locator": "Page 2 condition 6 Reinstatement",
       "fetched": "2026-11-29"
     }
   },
@@ -325,51 +325,51 @@
   {
     "questionId": "SGCG-PRO-020",
     "category": "sgcgProperty",
-    "question": "Under basic Etiqa Plate Glass valuation, what is paid for a broken decorative window?",
+    "question": "What valuation basis applies to an ordinary plain window under basic Etiqa Plate Glass?",
     "options": [
-      "Intrinsic value as plain glass",
-      "Artistic value of its decoration",
-      "Cost of the original design work",
-      "Market value as a collectible"
+      "Intrinsic cost of the glass",
+      "Original purchase price",
+      "New glass plus trading losses",
+      "Complete shopfront market value"
     ],
-    "explanation": "Etiqa values replacement on the stated ordinary plain-glass basis unless special treatment is agreed. Decorative value is not automatically part of the basic indemnity.",
+    "explanation": "The wording limits ordinary plain glazing to intrinsic cost. Glass containing decoration requires prior insurer consent recorded by endorsement, so it cannot simply be assumed covered on a plain-glass basis.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Plate-Glass-Insurance-Policy-Wording.pdf",
-      "locator": "Page1 insuring clause and exception(a)",
+      "locator": "Page 1 insuring clause; exception (a); valuation paragraph",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-PRO-021",
     "category": "sgcgProperty",
-    "question": "Which expense remains with the insured under Etiqa Plate Glass when replacing a broken pane?",
+    "question": "Which expense does Etiqa Plate Glass expressly allocate to the insured when the company replaces glass?",
     "options": [
-      "Removing obstructing fittings",
-      "Supplying ordinary replacement glass",
-      "Fitting a covered replacement pane",
-      "Replacing covered fixed glass"
+      "Restoring adjacent wall tiles",
+      "Replacement pane material",
+      "Cutting the new glass to size",
+      "Glazing the replacement pane"
     ],
-    "explanation": "The Etiqa wording places the cost of removing and replacing fittings or obstructions on the insured. That cost is distinct from covered glass replacement.",
+    "explanation": "The wording places alteration, removal and restoration of obstructing fittings, frames, fixtures and tiles on the insured. The company's election to replace the glass does not transfer those expenses.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Plate-Glass-Insurance-Policy-Wording.pdf",
-      "locator": "Page1 conditions regarding fittings",
+      "locator": "Page 1 replacement paragraph following exceptions",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-PRO-022",
     "category": "sgcgProperty",
-    "question": "Which change must be notified under Etiqa Plate Glass even if the panes remain unchanged?",
+    "question": "After a notified occupancy change increases risk, what may Etiqa Plate Glass do?",
     "options": [
-      "Change of occupancy",
-      "Change of window cleaner",
-      "Change of internal bookkeeper",
-      "Change of stationery supplier"
+      "Charge extra or decline continuation",
+      "Increase the excess without changing premium",
+      "Replace the glass at the next renewal",
+      "Restrict claims to the former tenancy"
     ],
-    "explanation": "Etiqa Plate Glass requires notice of changes in occupancy or tenancy. This is a change in the insured exposure, not a routine supplier substitution.",
+    "explanation": "Condition 3 gives the insurer the option of a suitable extra premium or refusal to continue when an alteration increases risk. Notification alone does not guarantee unchanged cover.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Plate-Glass-Insurance-Policy-Wording.pdf",
-      "locator": "Page2 condition on tenancy or occupancy",
+      "locator": "Page 2 condition 3 Alterations",
       "fetched": "2026-11-29"
     }
   },
@@ -393,17 +393,17 @@
   {
     "questionId": "SGCG-PRO-024",
     "category": "sgcgProperty",
-    "question": "Under Etiqa Commercial All Risks, which loss is excluded despite an unexplained shortage in assets?",
+    "question": "Which loss is expressly excluded under Etiqa Commercial All Risks despite an accidental-loss description?",
     "options": [
-      "Loss discovered by inventory only",
-      "Sudden insured physical damage",
-      "Covered damage while at premises",
-      "Accidental damage within the grant"
+      "Missing equipment found only at stocktake",
+      "Machine casing dented by falling shelving",
+      "Equipment shattered by a vehicle impact",
+      "Stock crushed by a collapsing display"
     ],
-    "explanation": "Etiqa excludes losses revealed only by taking inventory. An unexplained shortage is not proof of an insured physical event.",
+    "explanation": "Exception (h) excludes loss or damage discovered only when taking inventory. A broad accidental-loss description does not remove that specific exclusion.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/policy_documents_and_forms/policy-wordings/Etiqa-Commercial-All-Risks-Policy-Wording.pdf",
-      "locator": "Page1 exceptions",
+      "locator": "Page 1 exception (h)",
       "fetched": "2026-11-29"
     }
   }

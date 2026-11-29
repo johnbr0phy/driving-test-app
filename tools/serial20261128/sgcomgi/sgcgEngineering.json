@@ -32,5 +32,243 @@
       "locator": "Feb 2025 version 6.0, page 2, Memo 1 - Sum Insured",
       "fetched": "2026-11-29"
     }
+  },
+  {
+    "questionId": "SGCG-ENG-003",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Contractors' All Risks, which section addresses covered injury to a passerby near construction?",
+    "options": [
+      "Third-party liability",
+      "Material damage to the works",
+      "Testing of installed machinery",
+      "Maintenance visits extension"
+    ],
+    "explanation": "The third-party liability section addresses covered accidental bodily injury associated with the insured construction work. Material damage cover concerns insured property.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2023/02/Etiqa_Contractors_All_Risks_Policy_Wording.pdf",
+      "locator": "February 2025 v3, page 3, Section II",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-004",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Contractors' All Risks, what does the maintenance visits extension cover after completion?",
+    "options": [
+      "Damage during remedial operations",
+      "Damage during original erection",
+      "Damage from ordinary building use",
+      "Damage during tenant alterations"
+    ],
+    "explanation": "Maintenance visits cover concerns damage caused by the insured contractor while carrying out contractual maintenance obligations. Extended maintenance has a broader construction-period trigger.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2023/02/Etiqa_Contractors_All_Risks_Policy_Wording.pdf",
+      "locator": "February 2025 v3, page 8, Maintenance Visits Cover",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-005",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Contractors' All Risks, how does cross liability treat the named insured parties?",
+    "options": [
+      "As separate policyholders",
+      "As parties sharing one excess",
+      "As uninsured neighbouring owners",
+      "As guarantors of each other's work"
+    ],
+    "explanation": "Cross liability applies as though a separate policy had been issued to each insured party, subject to the extension's terms. It does not multiply the overall liability limit.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2023/02/Etiqa_Contractors_All_Risks_Policy_Wording.pdf",
+      "locator": "February 2025 v3, page 7, Cross Liability",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-006",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Contractors' All Risks, how are free-issue materials brought within the insured contract value?",
+    "options": [
+      "Declare their value for cover",
+      "Deduct their contract value",
+      "Transfer title to the insurer",
+      "Prove their purchase"
+    ],
+    "explanation": "The free-issue materials extension requires declaration of their value and payment of the additional premium. Receiving materials without purchasing them does not make their value irrelevant.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2023/02/Etiqa_Contractors_All_Risks_Policy_Wording.pdf",
+      "locator": "February 2025 v3, page 8, Free Issue Materials",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-007",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Contractors' All Risks, which uncertainty activates the marine 50/50 damage allocation provision?",
+    "options": [
+      "Whether it happened before site arrival",
+      "Whether the supplier was paid",
+      "Whether a damage warranty still applies",
+      "Whether replacement is commercially needed"
+    ],
+    "explanation": "The provision addresses damage discovered after arrival where it cannot be established whether damage happened before or after arrival at the site. It allocates the loss between the marine and contract works insurers.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2023/02/Etiqa_Contractors_All_Risks_Policy_Wording.pdf",
+      "locator": "February 2025 v3, page 9, Marine 50/50 Clause",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-008",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Machinery Breakdown, which milestone must occur before a machine enters the insured operational phase?",
+    "options": [
+      "Successful performance acceptance tests",
+      "Delivery to the insured premises",
+      "Final payment to the equipment supplier",
+      "Signature of the supply contract"
+    ],
+    "explanation": "Etiqa Machinery Breakdown applies after successful completion of performance acceptance tests. Delivery or payment alone does not establish that milestone.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2019/09/M15-Machinery-Breakdown-Policy.pdf",
+      "locator": "February 2025 v6, page 1, insuring clause",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-009",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Machinery Breakdown, which cause is excluded as gradual deterioration rather than sudden damage?",
+    "options": [
+      "Progressive corrosion",
+      "Centrifugal rupture",
+      "Electrical short circuit",
+      "Sudden casting-defect failure"
+    ],
+    "explanation": "The machinery wording excludes gradual deterioration, including corrosion. It identifies sudden damage from centrifugal force, short circuit and casting defects among the insured causes, subject to the terms.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2019/09/M15-Machinery-Breakdown-Policy.pdf",
+      "locator": "February 2025 v6, page 1, insuring clause and Exception 9",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-010",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Machinery Breakdown, one occurrence damages several insured items. Which deductible applies?",
+    "options": [
+      "Highest single applicable deductible",
+      "Sum of each item's deductible",
+      "Lowest of the item deductibles",
+      "Average of the applicable deductibles"
+    ],
+    "explanation": "Where one occurrence damages more than one item, the insured bears only the highest single applicable deductible. The item deductibles are not added together.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2019/09/M15-Machinery-Breakdown-Policy.pdf",
+      "locator": "February 2025 v6, page 1, Exception 1",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-011",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Machinery Breakdown, what valuation basis applies when an insured machine is destroyed?",
+    "options": [
+      "Pre-damage actual value",
+      "Original price without depreciation",
+      "Upgraded replacement cost",
+      "Outstanding equipment finance balance"
+    ],
+    "explanation": "For a destroyed item, Etiqa Machinery Breakdown uses its actual value immediately before the loss, allowing for depreciation. This differs from setting the sum insured at new replacement value.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2019/09/M15-Machinery-Breakdown-Policy.pdf",
+      "locator": "February 2025 v6, page 2, Memo 2(b)",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-012",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Machinery Breakdown, how is the value of salvage treated in a repair settlement?",
+    "options": [
+      "Taken into account in settlement",
+      "Excluded from calculation",
+      "Substituted for the deductible",
+      "Added to the new replacement value"
+    ],
+    "explanation": "The repair settlement provisions take any salvage value into account. Salvage does not replace the policy deductible.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2019/09/M15-Machinery-Breakdown-Policy.pdf",
+      "locator": "February 2025 v6, page 2, Memo 2(a)",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-013",
+    "category": "sgcgEngineering",
+    "question": "A contractor obtains a performance bond payable to its developer. Who is the beneficiary?",
+    "options": [
+      "Developer receiving the undertaking",
+      "Insurer issuing the undertaking",
+      "Contractor procuring the undertaking",
+      "Party indemnifying the contractor"
+    ],
+    "explanation": "The Singapore Court of Appeal describes the beneficiary as the party receiving the bond issuer's undertaking. The contractor arranging the bond is the account party.",
+    "source": {
+      "url": "https://www.elitigation.sg/gd/s/2021_SGCA_62",
+      "locator": "AXA Insurance Pte Ltd v Chiu Teng Construction Co Pte Ltd [2021] SGCA 62, paragraph 4",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-014",
+    "category": "sgcgEngineering",
+    "question": "For an on-demand performance bond, what ordinarily triggers payment under its specified documentary terms?",
+    "options": [
+      "Compliant demand and documents",
+      "Proof of completed remedial work",
+      "Judgment establishing contractual breach",
+      "Admission of the full debt"
+    ],
+    "explanation": "An on-demand bond is triggered by a demand and documents complying with its terms. An indemnity requiring proof of underlying facts operates differently.",
+    "source": {
+      "url": "https://www.elitigation.sg/gd/s/2021_SGCA_62",
+      "locator": "AXA Insurance Pte Ltd v Chiu Teng Construction Co Pte Ltd [2021] SGCA 62, paragraph 33",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-015",
+    "category": "sgcgEngineering",
+    "question": "Under Singapore bond law, what determines whether an instrument creates primary or secondary liability?",
+    "options": [
+      "Construction of its terms",
+      "Printed title",
+      "Beneficiary's occupation",
+      "Amount of the issuer's premium"
+    ],
+    "explanation": "The Court of Appeal distinguishes a guarantee's secondary liability from an indemnity's primary liability by construing the instrument. Its label alone is not decisive.",
+    "source": {
+      "url": "https://www.elitigation.sg/gd/s/2021_SGCA_62",
+      "locator": "AXA Insurance Pte Ltd v Chiu Teng Construction Co Pte Ltd [2021] SGCA 62, paragraphs 20-23",
+      "fetched": "2026-11-29"
+    }
+  },
+  {
+    "questionId": "SGCG-ENG-016",
+    "category": "sgcgEngineering",
+    "question": "Under Etiqa Machinery Breakdown, which component of a repair bill is excluded from the indemnity?",
+    "options": [
+      "Cost of improvements",
+      "Necessary dismantling expenses",
+      "Ordinary freight for spare parts",
+      "Wages to restore serviceability"
+    ],
+    "explanation": "The settlement provisions exclude alterations, additions, improvements and overhauls. Necessary work to restore the machine to its former serviceability has a different purpose.",
+    "source": {
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2019/09/M15-Machinery-Breakdown-Policy.pdf",
+      "locator": "February 2025 v6, page 2, Memo 2",
+      "fetched": "2026-11-29"
+    }
   }
 ]

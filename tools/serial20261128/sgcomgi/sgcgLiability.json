@@ -87,14 +87,14 @@
   {
     "questionId": "SGCG-LIA-006",
     "category": "sgcgLiability",
-    "question": "After a work injury, which change does not itself remove an employee's WICA eligibility?",
+    "question": "An injured employee's work pass is cancelled. What happens to the employee's existing WICA entitlement?",
     "options": [
-      "Cancellation of the work pass",
-      "Self-employment at injury",
-      "Absence of an employment link",
-      "Domestic service duties"
+      "Entitlement continues",
+      "Medical expenses continue alone",
+      "Claim transfers to a new employer",
+      "Compensation ends on departure"
     ],
-    "explanation": "MOM says eligibility continues after cancellation of a work pass. Coverage still depends on the original employment and work connection.",
+    "explanation": "MOM states that cancellation of a work pass does not end eligibility for a work injury claim. Continued employment is not required either.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/who-is-covered",
       "locator": "Who can claim: continued eligibility",
@@ -104,14 +104,14 @@
   {
     "questionId": "SGCG-LIA-007",
     "category": "sgcgLiability",
-    "question": "For a fatal workplace accident, who may claim WICA compensation on the employee's behalf?",
+    "question": "After a fatal workplace accident, which group does MOM identify as able to claim WICA compensation?",
     "options": [
       "Dependants of the deceased",
-      "Customers awaiting deliveries",
-      "Creditors of the employer",
-      "Shareholders of the insurer"
+      "Beneficiaries named in a will",
+      "Directors of the employing company",
+      "Nominees under a life policy"
     ],
-    "explanation": "MOM identifies the deceased employee's dependants as eligible to make the claim.",
+    "explanation": "MOM identifies the deceased employee's dependants as able to claim. A will or life-policy nomination does not itself confer that WICA role.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/who-is-covered",
       "locator": "Who can claim: dependants",
@@ -223,14 +223,14 @@
   {
     "questionId": "SGCG-LIA-014",
     "category": "sgcgLiability",
-    "question": "Which interruption to a business journey ordinarily takes a traffic accident outside WICA coverage?",
+    "question": "During client travel, an employee detours for personal shopping. How does WICA treat an accident there?",
     "options": [
-      "Detour to collect personal shopping",
-      "Direct transfer to another client",
-      "Trip to the assigned meeting venue",
-      "Return to the workplace after a visit"
+      "Excluded during that detour",
+      "Insured if a company car is used",
+      "Insured if travel is reimbursed",
+      "Excluded for the entire working day"
     ],
-    "explanation": "MOM excludes accidents during personal detours, even when the underlying journey is for work.",
+    "explanation": "MOM excludes traffic accidents during a personal detour regardless of transport mode. That does not exclude every other work activity that day.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/eligible-claims",
       "locator": "Scenarios not covered: personal detour",
@@ -240,14 +240,14 @@
   {
     "questionId": "SGCG-LIA-015",
     "category": "sgcgLiability",
-    "question": "A locally employed technician is hurt during an overseas assignment. Which factor supports WICA eligibility?",
+    "question": "A Singapore employer sends an employee abroad. Which WICA position applies to injuries on assignment?",
     "options": [
-      "Injury on assigned duties",
-      "Accident occurring in Singapore",
-      "Treatment back home",
-      "Assignment for a full policy year"
+      "Work-related accidents remain eligible",
+      "Eligibility ends at the national border",
+      "Eligibility requires a common-law rider",
+      "Eligibility requires a foreign court award"
     ],
-    "explanation": "MOM includes work-related injuries on overseas assignments for employees of local employers.",
+    "explanation": "MOM includes work-related injuries suffered on an overseas assignment for a local employer. The overseas location does not itself require a common-law claim or rider.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/who-is-covered",
       "locator": "Who can claim: overseas assignment",
@@ -257,14 +257,14 @@
   {
     "questionId": "SGCG-LIA-016",
     "category": "sgcgLiability",
-    "question": "Which home incident fits MOM's WICA coverage guidance during an approved flexible working arrangement?",
+    "question": "An employee cuts a hand assembling client samples at home. Which arrangement supports WICA coverage?",
     "options": [
-      "Injury while carrying out job duties",
-      "Injury while washing household laundry",
-      "Injury during private garden repairs",
-      "Injury while cleaning family dishes"
+      "Home working approved by the employer",
+      "Home contents insurance in force",
+      "Home registered as a business address",
+      "Home equipment owned by the employee"
     ],
-    "explanation": "MOM distinguishes work duties under approved flexible arrangements from household chores and other private activities.",
+    "explanation": "MOM includes injury while performing work duties under an employer-approved flexible arrangement. Home insurance or business-address registration does not replace that employment connection.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/eligible-claims",
       "locator": "Scenarios covered and not covered: flexible work",
@@ -291,14 +291,14 @@
   {
     "questionId": "SGCG-LIA-018",
     "category": "sgcgLiability",
-    "question": "Which employee group must have WIC insurance regardless of the level of earnings?",
+    "question": "Which employee must have WIC insurance despite earning above the non-manual salary threshold?",
     "options": [
-      "Employees performing manual work",
-      "Employees holding managerial titles",
-      "Employees doing non-manual work",
-      "Employees assigned office duties"
+      "Supervisor regularly loading crates",
+      "Accountant preparing audit files",
+      "Sales adviser working by telephone",
+      "Dispatcher allocating vehicle routes"
     ],
-    "explanation": "MOM makes insurance compulsory for all manual employees. Non-manual employees are subject to a salary-based requirement.",
+    "explanation": "MOM requires WIC insurance for employees doing manual work regardless of salary. Actual loading duties matter even when the employee has a supervisory title.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/work-injury-compensation-insurance",
       "locator": "Who needs to be insured",
@@ -308,14 +308,14 @@
   {
     "questionId": "SGCG-LIA-019",
     "category": "sgcgLiability",
-    "question": "An employee outside compulsory WIC insurance groups has a valid claim. Who remains responsible?",
+    "question": "An uninsured employee outside compulsory WIC insurance groups has a valid claim. Who must compensate them?",
     "options": [
-      "Employer despite the lack of cover",
-      "Employee through private savings",
-      "Government through a universal fund",
-      "Insurer of the employee's residence"
+      "Employer",
+      "Employer's public liability insurer",
+      "Employee's group medical insurer",
+      "Designated insurer chosen by MOM"
     ],
-    "explanation": "Optional insurance does not remove the employer's obligation to pay valid WICA compensation.",
+    "explanation": "MOM says employers remain liable for valid claims by these employees even when they chose not to insure them. Being outside compulsory insurance groups does not remove WICA entitlement.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/work-injury-compensation-insurance",
       "locator": "Who needs to be insured: other employees",
@@ -325,14 +325,14 @@
   {
     "questionId": "SGCG-LIA-020",
     "category": "sgcgLiability",
-    "question": "What must an employer verify about the provider when renewing compulsory WIC insurance?",
+    "question": "What provider credential must a Singapore employer check when renewing compulsory WIC insurance?",
     "options": [
-      "Designated insurer status",
-      "Industry membership",
-      "Employee travel cover",
-      "Main contractor appointment"
+      "MOM designation for WIC business",
+      "MAS insurance-broker registration",
+      "General insurance association membership",
+      "Overseas workers compensation licence"
     ],
-    "explanation": "Current WIC policies must come from a designated insurer and comply with MOM's compulsory terms.",
+    "explanation": "MOM requires WIC policies to be bought or renewed with designated insurers. Intermediary registration, industry membership or an overseas licence is not that designation.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/work-injury-compensation-insurance",
       "locator": "Policies starting from 1 January 2021: designated insurer",
@@ -342,14 +342,14 @@
   {
     "questionId": "SGCG-LIA-021",
     "category": "sgcgLiability",
-    "question": "Which inaccurate declaration can leave an employer incompletely protected by its WIC insurance policy?",
+    "question": "An employer declares forklift drivers as clerks for WIC insurance. What consequence does MOM warn of?",
     "options": [
-      "Nature of employees' occupations",
-      "Preferred hospital",
-      "Employees' pension investments",
-      "Employees' family doctors"
+      "Incomplete policy protection",
+      "Full cover at the declared premium",
+      "Transfer of claims to motor insurance",
+      "Loss of employees' statutory claims"
     ],
-    "explanation": "MOM requires accurate occupation information. Incorrect information requested by the insurer may prevent full policy protection.",
+    "explanation": "MOM warns that inaccurate occupation information can leave the employer incompletely covered. An insurance declaration does not itself remove an injured employee's statutory entitlement.",
     "source": {
       "url": "https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/work-injury-compensation-insurance",
       "locator": "Policies starting from 1 January 2021: accurate information",
@@ -410,14 +410,14 @@
   {
     "questionId": "SGCG-LIA-025",
     "category": "sgcgLiability",
-    "question": "Which obligation falls outside Etiqa Public Liability's basic cover because it exists solely by agreement?",
+    "question": "Which undertaking falls under Etiqa Public Liability's exception for liabilities assumed by agreement?",
     "options": [
-      "Liability created by a contractual promise",
-      "Liability for accidentally injuring a visitor",
-      "Liability for damaging a neighbour's wall",
-      "Liability established without any contract"
+      "Paying for a client's own negligence",
+      "Paying for a visitor injured by staff",
+      "Paying for a neighbour's wall staff broke",
+      "Paying for a passer-by struck by stock"
     ],
-    "explanation": "Etiqa excludes liability assumed by agreement that would not otherwise attach.",
+    "explanation": "Etiqa excludes liability assumed by agreement that would not otherwise attach. A promise to pay for the client's own negligence creates a different obligation from liability for the insured's own harmful acts.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 2: Exception 1",
@@ -444,14 +444,14 @@
   {
     "questionId": "SGCG-LIA-027",
     "category": "sgcgLiability",
-    "question": "A repairer directly damages the component being worked on. Which Etiqa Public Liability exclusion applies?",
+    "question": "Which damage falls within Etiqa Public Liability's worked-on-property exception when a contractor drills a panel?",
     "options": [
-      "Property under repair",
-      "Property beyond the territorial limits",
-      "Property owned by another contractor",
-      "Property affected by ordinary ageing"
+      "Panel fractured by the drilling",
+      "Adjacent window struck by falling tools",
+      "Visitor's watch struck by loose debris",
+      "Neighbour's sign hit by a falling ladder"
     ],
-    "explanation": "Etiqa excludes damage to the part being worked on when it results directly from that work.",
+    "explanation": "Etiqa excludes damage directly resulting from work to the part being worked on. This exception does not extend merely because other property is nearby; other policy terms still apply.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 2: Exception 3(c)",
@@ -461,14 +461,14 @@
   {
     "questionId": "SGCG-LIA-028",
     "category": "sgcgLiability",
-    "question": "Under Etiqa Public Liability, which judgment satisfies the basic jurisdiction clause for an otherwise covered claim?",
+    "question": "A Malaysian judgment is registered in Singapore. How does Etiqa Public Liability's basic jurisdiction clause apply?",
     "options": [
-      "First-instance judgment from Singapore",
-      "Foreign judgment paid in Singapore",
-      "Foreign judgment against a local firm",
-      "Foreign judgment concerning local damage"
+      "Original judgment location controls",
+      "Registration makes it a local judgment",
+      "Claimant's residence controls",
+      "Insured's Singapore address suffices"
     ],
-    "explanation": "Etiqa requires the judgment to originate in a competent Singapore court at first instance.",
+    "explanation": "Etiqa requires a judgment first delivered or obtained from a competent Singapore court. Registering a foreign judgment locally does not change where it was first obtained.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 2: Jurisdiction clause",
@@ -481,11 +481,11 @@
     "question": "Which approval does Etiqa Public Liability require before the insured independently settles an accident claim?",
     "options": [
       "Insurer's written consent",
-      "Broker's advice",
-      "Claimant's medical discharge",
-      "Accountant's approval"
+      "Insurer's oral agreement",
+      "Broker's written recommendation",
+      "Defence solicitor's settlement advice"
     ],
-    "explanation": "The conduct-of-proceedings condition requires the company's written consent to settlement, admissions and other specified actions.",
+    "explanation": "Etiqa requires the insurer's consent in writing before the insured settles or makes an admission, offer, promise or payment. Advice from another participant is not the specified consent.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 3: Condition 6",
@@ -529,31 +529,31 @@
   {
     "questionId": "SGCG-LIA-032",
     "category": "sgcgLiability",
-    "question": "Etiqa's car-park endorsement is scheduled. Which vehicle exposure does it add to Public Liability?",
+    "question": "Etiqa's scheduled car-park endorsement overlaps motor cover for the same damage. What does the endorsement pay?",
     "options": [
-      "Customers' cars under parking attendants' control",
-      "Employees' cars on public-road commutes",
-      "Delivery vehicles used for goods transport",
-      "Company cars undergoing scheduled repairs"
+      "Nothing for the otherwise insured damage",
+      "Half the loss with the motor insurer",
+      "Balance above the motor sum insured",
+      "Full loss before seeking contribution"
     ],
-    "explanation": "The endorsement addresses vehicles controlled by the insured or its attendants while in the insured's car park.",
+    "explanation": "The car-park endorsement excludes loss or damage insofar as another insurance covers it. Its other-insurance proviso is not the ordinary rateable-contribution response.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
-      "locator": "Printed page 6: Car Park Endorsement",
+      "locator": "Printed page 6: Car Park Endorsement proviso (a)",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-LIA-033",
     "category": "sgcgLiability",
-    "question": "Which Etiqa Public Liability extension addresses damage to fixtures in premises leased by the insured?",
+    "question": "Which exclusion remains under Etiqa's scheduled tenants' liability endorsement for damage to rented premises?",
     "options": [
-      "Tenants' liability endorsement",
-      "Employees' effects endorsement",
-      "Private work for directors endorsement",
-      "Non-owned automobiles endorsement"
+      "Liability created solely by agreement",
+      "Liability arising from occupying premises",
+      "Liability involving landlord-owned fittings",
+      "Liability for premises under tenant control"
     ],
-    "explanation": "The tenants' extension relaxes the custody exclusion for hired, leased or rented premises and their fixtures or fittings.",
+    "explanation": "The endorsement removes the custody/control exclusion for rented premises and fittings and covers occupiers' liability. It still excludes liability that exists only because the insured assumed it by agreement.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 8: Tenants Liability Endorsement",
@@ -580,31 +580,31 @@
   {
     "questionId": "SGCG-LIA-035",
     "category": "sgcgLiability",
-    "question": "Under Etiqa's scheduled vibration extension, which expenditure remains specifically excluded from liability insurance cover?",
+    "question": "Under Etiqa's scheduled vibration extension, which cracking claim can pass the structural-damage restriction?",
     "options": [
-      "Preventive safety measures",
-      "Repairing a destabilised wall",
-      "Replacing fractured supports",
-      "Rebuilding a damaged boundary"
+      "Cracks impairing building stability",
+      "Cracks affecting the sale price alone",
+      "Cracks requiring cosmetic redecoration",
+      "Cracks spoiling a decorative finish"
     ],
-    "explanation": "The vibration extension expressly excludes expenditure on safety measures to prevent damage to third-party property.",
+    "explanation": "Etiqa excludes cracking damage unless building stability or the safety of users is impaired. Visible damage or reduced sale value alone does not satisfy this condition.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
-      "locator": "Printed page 9: Vibration and Weakening of Support (b)(ii)",
+      "locator": "Printed page 9: Vibration and Weakening of Support (b)(iii)",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-LIA-036",
     "category": "sgcgLiability",
-    "question": "Under Etiqa's underground-services warranty, what loss remains outside indemnity even after required enquiries are completed?",
+    "question": "After compliance with Etiqa's underground-services warranty, which claim is within its stated indemnity restriction?",
     "options": [
-      "Consequential damage from interruption",
-      "Repair costs for the damaged cable",
-      "Repair costs for the damaged pipeline",
-      "Repair costs for the damaged facility"
+      "Restoring a severed cable",
+      "Replacing stock spoiled by the outage",
+      "Hiring generators during the interruption",
+      "Repairing a neighbouring shop window"
     ],
-    "explanation": "The warranty restricts indemnity to repairing the underground facilities and excludes consequential damage.",
+    "explanation": "The warranty restricts indemnity to repairing the underground cables, pipes or facilities themselves. It excludes consequential damage and does not extend this particular indemnity to unrelated above-ground repairs.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 9: Warranty Concerning Underground Cables and Pipes",
@@ -614,14 +614,14 @@
   {
     "questionId": "SGCG-LIA-037",
     "category": "sgcgLiability",
-    "question": "Which exposure falls under Etiqa Public Liability's specific professional-indemnity exclusion?",
+    "question": "Which consultant claim fits Etiqa Public Liability's professional-indemnity exclusion rather than ordinary premises liability?",
     "options": [
-      "Consultant liability insurable under PI",
-      "Premises liability for a visitor's fall",
-      "Liability for accidentally damaging a fence",
-      "Liability for injuring a passing pedestrian"
+      "Loss from an erroneous feasibility report",
+      "Fall over a loose reception mat",
+      "Injury from a falling office shelf",
+      "Damage from an unsecured entrance sign"
     ],
-    "explanation": "The professional-indemnity exclusion removes specified professional liabilities that are indemnifiable under a PI policy.",
+    "explanation": "Etiqa excludes consultants' liabilities indemnifiable under professional indemnity insurance. Loss caused by an erroneous professional report is that exposure; ordinary premises hazards have a different basis.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2026/11/Etiqa-Public-Liability-Policy-Wording.pdf",
       "locator": "Printed page 5: Professional Indemnity and Product Liability Exclusion",
@@ -631,14 +631,14 @@
   {
     "questionId": "SGCG-LIA-038",
     "category": "sgcgLiability",
-    "question": "Which exposure fits AIG's professional liability feature when a consultant handles a client's confidential plans?",
+    "question": "Under AIG professional indemnity, which circumstance connects a confidentiality breach to its listed professional-liability cover?",
     "options": [
-      "Unauthorised disclosure during services",
-      "Physical theft of the office printer",
-      "Accidental injury in the reception area",
-      "Loss of rent after damage to the office"
+      "Disclosure while advising a client",
+      "Disclosure during a private family dispute",
+      "Disclosure while selling personal property",
+      "Disclosure during a neighbourhood dispute"
     ],
-    "explanation": "AIG lists confidentiality breaches in performing or failing to perform professional services within its professional liability feature.",
+    "explanation": "AIG links the listed confidentiality exposure to performing or failing to perform professional services. Private activities do not acquire that connection merely because the person is a consultant.",
     "source": {
       "url": "https://www.aig.sg/home/solutions/business-products-and-services/financial-lines/professional-indemnity",
       "locator": "What is covered: Professional Liability",
@@ -665,14 +665,14 @@
   {
     "questionId": "SGCG-LIA-040",
     "category": "sgcgLiability",
-    "question": "Whose records are addressed by AIG's professional indemnity loss-of-documents feature when legal responsibility exists?",
+    "question": "Which loss fits AIG professional indemnity's document feature when the consultant is legally responsible?",
     "options": [
-      "Third-party documents",
-      "Internal payroll records",
-      "Own share certificates",
-      "Unrelated insurer files"
+      "Client's original deed held for advice",
+      "Consultant's payroll ledger",
+      "Consultant's own share register",
+      "Consultant's office lease copy"
     ],
-    "explanation": "AIG describes this feature in relation to third-party documents for which the insured is legally responsible.",
+    "explanation": "AIG describes documents belonging to third parties for which the insured is legally responsible. Its document feature is not described as cover for the insured's own administrative records.",
     "source": {
       "url": "https://www.aig.sg/home/solutions/business-products-and-services/financial-lines/professional-indemnity",
       "locator": "What is covered: Loss of documents",
@@ -682,14 +682,14 @@
   {
     "questionId": "SGCG-LIA-041",
     "category": "sgcgLiability",
-    "question": "Who receives protection under AIG's employee-dishonesty feature when an employee commits fraud during insured operations?",
+    "question": "An employee defrauds a client. Under AIG professional indemnity, whose protection does the dishonesty feature describe?",
     "options": [
-      "Insured who did not perpetrate it",
-      "Employee who committed the fraud",
-      "Customer who organised the deception",
-      "Director acting as the actual perpetrator"
+      "Insured firm uninvolved in the fraud",
+      "Employee who carried out the fraud",
+      "Client as an additional insured",
+      "External auditor as an insured party"
     ],
-    "explanation": "AIG protects the insured other than the actual perpetrator under this feature.",
+    "explanation": "AIG describes protection for the insured other than the actual perpetrator of employee fraud. It does not say the feature turns claimants or external professionals into insureds.",
     "source": {
       "url": "https://www.aig.sg/home/solutions/business-products-and-services/financial-lines/professional-indemnity",
       "locator": "What is covered: Dishonesty of employees",
@@ -699,14 +699,14 @@
   {
     "questionId": "SGCG-LIA-042",
     "category": "sgcgLiability",
-    "question": "Which expense appears within AIG's professional indemnity defence-costs feature alongside investigation and settlement costs?",
+    "question": "Which appeal expenditure does AIG list within its professional indemnity defence-costs feature for an insured claim?",
     "options": [
-      "Reasonable appeal expenses",
-      "Annual compliance costs",
-      "Licence renewal costs",
-      "General staff development expenses"
+      "Legal representation fees",
+      "Damages awarded to the claimant",
+      "Interest added to the judgment",
+      "Security deposited pending appeal"
     ],
-    "explanation": "AIG includes reasonable appeal costs in its defence-costs summary.",
+    "explanation": "AIG lists reasonable fees, costs and expenses incurred in an appeal. Compensation, judgment interest and security are distinct from the legal fees described by this feature.",
     "source": {
       "url": "https://www.aig.sg/home/solutions/business-products-and-services/financial-lines/professional-indemnity",
       "locator": "What is covered: Defence costs",
@@ -750,14 +750,14 @@
   {
     "questionId": "SGCG-LIA-045",
     "category": "sgcgLiability",
-    "question": "Which appointment meets MSIG's stated condition for its D&O outside-directorship extension to apply?",
+    "question": "Which outside-board appointment meets MSIG D&O's stated condition for its outside-directorship extension?",
     "options": [
-      "Outside board seat requested by the company",
-      "Inherited board seat",
-      "Privately selected board appointment",
-      "Board seat accepted without company input"
+      "Company asks its director to join",
+      "Client invites the director personally",
+      "Director buys a stake and joins",
+      "Shareholders elect the director privately"
     ],
-    "explanation": "MSIG links this extension to outside-board service requested by the company.",
+    "explanation": "MSIG links the extension to outside-board service requested by the company. A client invitation, personal investment or private election does not by itself establish that request.",
     "source": {
       "url": "https://www.msig.com.sg/commercial/directors-officers-liability",
       "locator": "Features: Outside Directorship Extension Cover",
@@ -784,14 +784,14 @@
   {
     "questionId": "SGCG-LIA-047",
     "category": "sgcgLiability",
-    "question": "Under MSIG D&O, which service addresses negative publicity arising from a claim or crisis?",
+    "question": "Which consultancy expense fits MSIG D&O's public-relations feature after a claim creates adverse publicity?",
     "options": [
-      "Public relations consultancy",
-      "Environmental testing",
-      "Reinstatement survey",
-      "Financial statement audit"
+      "Necessary crisis-response advice",
+      "Product-launch publicity campaign",
+      "Routine investor newsletter design",
+      "Annual brand-awareness research"
     ],
-    "explanation": "MSIG lists reasonable and necessary consultant expenses to reduce the adverse publicity effects.",
+    "explanation": "MSIG describes reasonable and necessary public-relations consultant fees to limit adverse publicity from a claim or crisis. Routine promotion and communications work are not the stated purpose.",
     "source": {
       "url": "https://www.msig.com.sg/commercial/directors-officers-liability",
       "locator": "Features: Public Relations Expenses",
@@ -801,14 +801,14 @@
   {
     "questionId": "SGCG-LIA-048",
     "category": "sgcgLiability",
-    "question": "MSIG's retirement reporting extension considers when which event occurred before a later claim is made?",
+    "question": "Under MSIG D&O's retirement extension, which date must fall within the insurance period?",
     "options": [
-      "Wrongful act during the insurance period",
-      "Retirement after company dissolution",
-      "Public announcement of a threatened claim",
-      "Appointment before incorporation"
+      "Wrongful act",
+      "Claim after retirement",
+      "Retirement from the board",
+      "Service of court proceedings"
     ],
-    "explanation": "MSIG says the wrongful act must occur during the insurance period for its retired-person reporting extension.",
+    "explanation": "MSIG says the wrongful act must occur during the insurance period, while the claim may be made after retirement. A later reporting opportunity does not change the required timing of the act.",
     "source": {
       "url": "https://www.msig.com.sg/commercial/directors-officers-liability",
       "locator": "Features: Extended Reporting Cover for Retired Insured Persons",

@@ -70,34 +70,34 @@
   {
     "questionId": "SGCG-MOT-005",
     "category": "sgcgMotor",
-    "question": "A gearbox fails and the lorry then overturns. Which damage can Etiqa Section I distinguish for cover?",
+    "question": "A gearbox fails and the lorry overturns. Which damage can Etiqa Commercial Vehicle Section I cover?",
     "options": [
-      "Collision loss after the failure",
-      "Internal wear causing the failure",
-      "Standalone gearbox breakdown",
-      "Loss of delivery income afterward"
+      "Crushed cab and body panels",
+      "Pre-accident gearbox wear",
+      "Failed internal gear components",
+      "Lost delivery income"
     ],
-    "explanation": "Section I includes overturning consequent on mechanical breakdown while separately excluding the breakdown itself. Consequential trading loss is also outside the own-damage grant.",
+    "explanation": "Section I covers overturning consequent on mechanical breakdown, while excluding the breakdown itself and consequential loss. A collision need not have occurred.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page2 sectionI1(a) and exceptions(i)",
+      "locator": "Page 2 Section I 1(a); exceptions (i)",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-MOT-006",
     "category": "sgcgMotor",
-    "question": "Under Etiqa Commercial Vehicle, what must accompany a repair authorised within the stated limit?",
+    "question": "Which submission satisfies Etiqa Commercial Vehicle's documentation requirement for repairs authorised within the permitted limit?",
     "options": [
-      "Detailed estimate sent to the insurer",
-      "Renewal proposal sent to the broker",
-      "Police conviction of the other driver",
-      "Replacement vehicle registration"
+      "Itemised estimate of repair costs",
+      "Damage photographs without costings",
+      "Repairer's certificate of roadworthiness",
+      "Signed collection receipt after repairs"
     ],
-    "explanation": "The policy permits limited repair authorisation if a detailed estimate is sent without delay. A conviction or renewal document is not the condition for that permission.",
+    "explanation": "Section I 4 requires a detailed estimate to be forwarded to the insurer. Damage photographs and completion documents do not substitute for that estimate.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page2 sectionI4",
+      "locator": "Page 2 Section I 4(b)",
       "fetched": "2026-11-29"
     }
   },
@@ -121,51 +121,51 @@
   {
     "questionId": "SGCG-MOT-008",
     "category": "sgcgMotor",
-    "question": "When can Etiqa Commercial Vehicle Section II cover an accident beyond ordinary road driving?",
+    "question": "Which loading-related accident can fall within Etiqa Commercial Vehicle Section II rather than its off-carriageway exclusion?",
     "options": [
-      "During loading or unloading",
-      "Warehouse repairs",
-      "Customer building repairs",
-      "During manufacture of the cargo"
+      "Crate hits a passer-by while lifted onto a roadside lorry",
+      "Crate hits a visitor inside the collection warehouse",
+      "Load hits a customer inside the delivery building",
+      "Unloaded goods hit a visitor across a private yard"
     ],
-    "explanation": "Section II includes liability connected with loading or unloading the insured vehicle, subject to its exclusions. Unrelated warehouse or manufacturing operations are different exposures.",
+    "explanation": "Section II includes loading and unloading. Its exception removes accidents beyond the carriageway or thoroughfare while bringing loads to the vehicle or taking them away after unloading.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page3 sectionII1",
+      "locator": "Page 3 Section II 1; exception (i)",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-MOT-009",
     "category": "sgcgMotor",
-    "question": "An insured lorry damages goods it carries. Which Etiqa Section II exclusion is relevant?",
+    "question": "Which accidental property loss falls outside Etiqa Commercial Vehicle Section II's basic liability cover?",
     "options": [
-      "Property being conveyed",
-      "Property in a neighbouring garden",
-      "Property of another road user",
-      "Property fixed beside the carriageway"
+      "Customers' goods damaged on the lorry",
+      "Neighbour's gate struck while reversing",
+      "Parked car struck at a road junction",
+      "Streetlight struck during a delivery"
     ],
-    "explanation": "The liability section excludes property being conveyed by the vehicle. Cargo insurance addresses a different exposure from liability for damage to unrelated third-party property.",
+    "explanation": "Section II excludes property being conveyed by the insured vehicle, as well as specified property owned or controlled by the insured. Third-party ownership does not remove the carried-goods exclusion.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page3 sectionII exception(iii)",
+      "locator": "Page 3 Section II exception (iii)",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-MOT-010",
     "category": "sgcgMotor",
-    "question": "A lorry's weight damages a bridge. How does Etiqa Commercial Vehicle Section II treat this?",
+    "question": "Which bridge damage is specifically excluded by Etiqa Commercial Vehicle Section II despite the driver's negligence?",
     "options": [
-      "Excluded weight-related damage",
-      "Covered as ordinary cargo damage",
-      "Covered as vehicle own damage",
-      "Deferred until the renewal date"
+      "Deck failure under load weight",
+      "Parapet struck while reversing",
+      "Pier struck after a steering error",
+      "Railing struck by projecting cargo"
     ],
-    "explanation": "Section II excludes damage to bridges and roads caused by vehicle or load weight or vibration. This specific exclusion differs from an ordinary collision with third-party property.",
+    "explanation": "Section II excludes bridge and road damage from the weight or vibration of the vehicle or its load. That is distinct from a vehicle colliding with bridge structures.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page3 sectionII exception(iv)",
+      "locator": "Page 3 Section II exception (iv)",
       "fetched": "2026-11-29"
     }
   },
@@ -223,51 +223,51 @@
   {
     "questionId": "SGCG-MOT-014",
     "category": "sgcgMotor",
-    "question": "Where does Etiqa Commercial Vehicle specify the insured vehicle's permitted uses?",
+    "question": "Which document does Etiqa Commercial Vehicle's Limitations as to Use entry identify for permitted uses?",
     "options": [
-      "Schedule",
-      "Repair estimate",
-      "Claimant's statement",
-      "Vehicle service record"
+      "Policy schedule",
+      "Standard policy definitions",
+      "Proposal declaration",
+      "General claims conditions"
     ],
-    "explanation": "The Limitations as to Use entry directs the reader to the schedule. A repair estimate or service record does not amend those policy permissions.",
+    "explanation": "The Limitations as to Use entry says to refer to the schedule. Other contract documents do not replace that specific pointer.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page6 LimitationsAsToUse",
+      "locator": "Page 6 Limitations as to Use",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-MOT-015",
     "category": "sgcgMotor",
-    "question": "A driver continues after an accident before necessary repairs. What does Etiqa exclude?",
+    "question": "An accident-damaged lorry is driven before repairs. Which loss does Etiqa's safeguarding condition specifically exclude?",
     "options": [
-      "Additional damage caused by driving",
-      "Every earlier insured collision loss",
-      "Every subsequent unrelated claim",
-      "Original damage to third-party property"
+      "Further vehicle damage during that driving",
+      "Original body damage at impact",
+      "Original accidental damage to the engine",
+      "Damage to a roadside fence in the accident"
     ],
-    "explanation": "Condition 3 excludes the extension of damage caused by driving before necessary repairs. It does not state that every earlier insured loss is erased.",
+    "explanation": "Condition 3 excludes extension of damage or further vehicle damage if the vehicle is driven before necessary repairs. It does not retrospectively remove the original accidental damage solely on that basis.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page6 generalcondition3",
+      "locator": "Page 6 General Condition 3",
       "fetched": "2026-11-29"
     }
   },
   {
     "questionId": "SGCG-MOT-016",
     "category": "sgcgMotor",
-    "question": "Which document should an Etiqa insured forward unanswered after a motor accident?",
+    "question": "An accident claimant serves a writ on an Etiqa motor insured. What should the insured do?",
     "options": [
-      "Writ served by a claimant",
-      "Routine vehicle service invoice",
-      "Road-tax renewal reminder",
-      "Fuel supplier's monthly statement"
+      "Forward it unanswered to Etiqa",
+      "Deny the allegations before forwarding",
+      "Send it to the repairer for a response",
+      "Reply through the driver and copy Etiqa"
     ],
-    "explanation": "The accident-notification condition requires a writ, summons or claim communication to go unanswered to the insurer. Routine operating invoices are not legal claim documents.",
+    "explanation": "Condition 4(c) requires claim correspondence and court process to be forwarded unanswered to the insurer. The insured should not first send its own response.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page6 condition4(c)",
+      "locator": "Page 6 General Condition 4(c)",
       "fetched": "2026-11-29"
     }
   },
@@ -291,17 +291,17 @@
   {
     "questionId": "SGCG-MOT-018",
     "category": "sgcgMotor",
-    "question": "What settlement option does Etiqa retain for covered commercial-vehicle own damage?",
+    "question": "Who chooses between cash settlement and repair under Etiqa Commercial Vehicle's own-damage settlement provision?",
     "options": [
-      "Repair or replace rather than cash",
-      "Require the insured to accept a loan",
-      "Transfer the policy to the repairer",
-      "Settle from another driver's wages"
+      "Insurer exercising its policy option",
+      "Insured choosing after a repair estimate",
+      "Repairer following the market valuation",
+      "Loss adjuster bound by the insured's preference"
     ],
-    "explanation": "Section I permits the insurer to choose cash, repair, reinstatement or replacement. It is not limited to the policyholder's preferred cash settlement.",
+    "explanation": "Section I 2 gives the insurer the option to pay cash, repair, reinstate or replace. It does not give the insured an overriding election of settlement method.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page2 sectionI2",
+      "locator": "Page 2 Section I 2",
       "fetched": "2026-11-29"
     }
   },
@@ -325,17 +325,17 @@
   {
     "questionId": "SGCG-MOT-020",
     "category": "sgcgMotor",
-    "question": "Which contractual liability is excluded by Etiqa Commercial Vehicle's general agreement exception?",
+    "question": "Which promise creates liability caught by Etiqa Commercial Vehicle's agreement exclusion?",
     "options": [
-      "Liability created solely by agreement",
-      "Liability existing without an agreement",
-      "Liability from negligent road driving",
-      "Liability for a covered loading accident"
+      "Pay another driver's loss despite no independent liability",
+      "Pay damages for the insured driver's negligent turn",
+      "Pay repair costs for a negligently struck parked car",
+      "Pay injury damages for a negligent loading act"
     ],
-    "explanation": "The exception concerns liability that would not attach without the agreement. Ordinary liability existing independently of the contract is not excluded by that exception alone.",
+    "explanation": "The exception removes liability that would not exist without the agreement. Assuming another driver's loss without an independent legal obligation differs from promising to meet damages already owed for negligence.",
     "source": {
       "url": "https://www.etiqa.com.sg/wp-content/uploads/2025/10/Commercial-Motor-Policy-Wording-V4.pdf",
-      "locator": "Page5 generalexception3",
+      "locator": "Page 5 General Exception 3",
       "fetched": "2026-11-29"
     }
   }

@@ -26,3 +26,12 @@ Public Kubernetes project documentation (CC BY4.0) and other project-owner sourc
 - metrics: https://prometheus.io/docs/concepts/metric_types/ (fetched2026-11-29).
 - traces: https://opentelemetry.io/docs/concepts/signals/traces/ (fetched2026-11-29).
 - microservices: https://glossary.cncf.io/microservices-architecture/ (fetched2026-11-29).
+
+## Supplemental explanation sources
+
+- secrets: https://kubernetes.io/docs/concepts/configuration/secret/ (fetched 2026-11-29), supporting related resource and telemetry distinctions.
+- quotas: https://kubernetes.io/docs/concepts/policy/resource-quotas/ (fetched 2026-11-29), supporting related resource and telemetry distinctions.
+- ingress: https://kubernetes.io/docs/concepts/services-networking/ingress/ (fetched 2026-11-29), supporting related resource and telemetry distinctions.
+- otel_logs: https://opentelemetry.io/docs/concepts/signals/logs/ (fetched 2026-11-29), supporting related resource and telemetry distinctions.
+- otel_metrics: https://opentelemetry.io/docs/concepts/signals/metrics/ (fetched 2026-11-29), supporting related resource and telemetry distinctions.
+- otel_profiles: https://opentelemetry.io/docs/concepts/signals/profiles/ (fetched 2026-11-29), supporting related resource and telemetry distinctions.

@@ -18,7 +18,10 @@
     "pods"
   ],
   "KCNA-FUN-007": [
-    "configmap"
+    "configmap",
+    "secrets",
+    "services",
+    "quotas"
   ],
   "KCNA-FUN-008": [
     "namespaces"
@@ -36,7 +39,9 @@
     "rbac"
   ],
   "KCNA-ORC-005": [
-    "networkpolicy"
+    "networkpolicy",
+    "components",
+    "ingress"
   ],
   "KCNA-ORC-006": [
     "services"
@@ -54,7 +59,10 @@
     "metrics"
   ],
   "KCNA-ARC-002": [
-    "traces"
+    "traces",
+    "otel_logs",
+    "otel_metrics",
+    "otel_profiles"
   ],
   "KCNA-ARC-003": [
     "microservices"

@@ -337,8 +337,8 @@
   },
   "GAL-APP-005": {
     "source": "workspace",
-    "locator": "Turn meetings into action",
-    "itemSha256": "de7484b3cad5a556a8270a2b4845f59cafc343ae0d2a5750acb5d7f1df4d4728"
+    "locator": "Turn meetings into action; AI notetaking",
+    "itemSha256": "3892f8dea8aa7aa5ef9c21b240eedc96c1475be95f3b95141fb4b4388ff841ba"
   },
   "GAL-APP-006": {
     "source": "study",
@@ -353,7 +353,7 @@
   "GAL-APP-008": {
     "source": "workspace",
     "locator": "Get everyday AI help",
-    "itemSha256": "cb4c139de67e9eca50539a947d57ea71f9be8d0f3df9a3eab8016234f6338db0"
+    "itemSha256": "046492a6b1b6ac02fee13e0a3a941bae10538ded98ae79b1a552e16288e7c34b"
   },
   "GAL-APP-009": {
     "source": "study",
@@ -362,18 +362,18 @@
   },
   "GAL-APP-010": {
     "source": "notebook-chat",
-    "locator": "Citations: hover for full quote; select for context",
-    "itemSha256": "7aeef0cac9fe6827cc671d02f2e4ae8d41a86c65dcffe9a199f72e91eb754cf7"
+    "locator": "Select a citation to review the quote in context",
+    "itemSha256": "4b04961a58cb432d8522f7bb84520df5bca043febe98393698a0302229d7f103"
   },
   "GAL-APP-011": {
     "source": "workspace",
-    "locator": "Get instant insights with Gemini Notebook",
-    "itemSha256": "122a46e3a704e7b80e498ee9b920e1c645fcd2cc4f891465d62136fe8dab2112"
+    "locator": "Turn trusted business files into audio overviews",
+    "itemSha256": "42a10571e7c7fbd10a8f7941f44d08fcd847b26d7ef2fcc81eb5585222633386"
   },
   "GAL-APP-012": {
     "source": "notebook-chat",
     "locator": "Select or deselect sources for questions",
-    "itemSha256": "9dfd4d46a22cacf1c7c0a37b0f61179e405e01c8dcb98057dacefa8e66769613"
+    "itemSha256": "5521ba1dccbef60d55df47e535e556e0544d5d3000eac43daabfcd291190176c"
   },
   "GAL-APP-013": {
     "source": "study",
@@ -382,33 +382,33 @@
   },
   "GAL-APP-014": {
     "source": "search-details",
-    "locator": "Data sources: Website",
-    "itemSha256": "7e0cf007a41f64034ec476704b564b5235539894799bbbd6b850ca6a6dc56b1f"
+    "locator": "Blended Search: website and document data stores",
+    "itemSha256": "fa2cbb75b9d03c7045a696fc99a10322791d81490f22db5cf7dd2daff8ce1264"
   },
   "GAL-APP-015": {
     "source": "search-details",
-    "locator": "Search: keyword and semantic search",
-    "itemSha256": "12b8b0e717ca15612c283bd527e7492b231259e2f3a9a641502bbf24b086da58"
+    "locator": "Search: understand intent; keyword and semantic search",
+    "itemSha256": "450875f3476acf708706a40acdc109ad518c57548845854f5f973855be3e5694"
   },
   "GAL-APP-016": {
     "source": "search-details",
     "locator": "Grounded AI answer generation",
-    "itemSha256": "6031ff491cce765c26162f4c1d02738566af50afa5d47f2b4f49b55a1621edf2"
+    "itemSha256": "6daf9336eb47998e8d1e628e015da268ed3013c5a8de0f5decae8401936c12a4"
   },
   "GAL-APP-017": {
     "source": "assist-basics",
-    "locator": "Conversation profiles",
-    "itemSha256": "8d8221c05bfc626f5e9c6f3cd68e99b9e2c9837365ab6f4bc42985011fc199fa"
+    "locator": "Conversation profiles; messages",
+    "itemSha256": "8e99d9c526a69ea2d451f354d75303ad1b21d0eb261918a93a356bb5f7116f51"
   },
   "GAL-APP-018": {
     "source": "assist-features",
-    "locator": "Generative AI session summarization",
-    "itemSha256": "6421ca406d2f736bad82b9bb91eb4c1c12a5975beb3c826dd59d066e7bd1192d"
+    "locator": "Generative AI session summarization: multiple human agents",
+    "itemSha256": "fb3c34b0d08544a1dec486b3d742e26d50b840d112fbbdf13d4c8814bedba9e3"
   },
   "GAL-APP-019": {
     "source": "assist-features",
-    "locator": "Agent coaching: guidance and compliance reminders",
-    "itemSha256": "26978d0f768718e33aa42c18b538a7b6ac3fa329df4f76e444f667bfa4e0f826"
+    "locator": "Agent coaching; knowledge assist; sentiment analysis",
+    "itemSha256": "6cd710dbe5dd93eedd4a0764d0b9766db6001cfa4d2e79aadcd43aa02ceec411"
   },
   "GAL-APP-020": {
     "source": "insights-overview",
@@ -428,7 +428,7 @@
   "GAL-APP-023": {
     "source": "study",
     "locator": "p5 CCaaS foundation",
-    "itemSha256": "7bcb474686cc9250744275fea08828795325c2465d01c9f2769733918e050e98"
+    "itemSha256": "a703bd0969cc7680f7fa9f8c845beb3853dd9a467452bb229ebd663653f629f8"
   },
   "GAL-APP-024": {
     "source": "speech",
@@ -442,13 +442,13 @@
   },
   "GAL-APP-026": {
     "source": "voice",
-    "locator": "Cloud Text-to-Speech basics",
-    "itemSha256": "917046f773c00a7ccb961ced8b96187817e6e2597761084f7185216b6679f462"
+    "locator": "Cloud Text-to-Speech basics: text or SSML to audio",
+    "itemSha256": "60541c5a453bb86060539540b71c69c5995571d22760a7557624749f97ecac58"
   },
   "GAL-APP-027": {
     "source": "ssml",
-    "locator": "break element: controls pauses; time specifies duration",
-    "itemSha256": "2be2c3ec82d6605e6e23c73f38681f9e557c9099011067c3ec150be7f576506a"
+    "locator": "Introduction and break element",
+    "itemSha256": "00b9a49959b0f8918a575be0774e004280033894b3436b41972f9e296b3c6539"
   },
   "GAL-APP-028": {
     "source": "docai",
@@ -691,6 +691,96 @@
     "locator": "Top-P; original illustrative probability values",
     "itemSha256": "a005d73d59d6169e840d02dfe5fa6d7ffdadd96ab47e0ef0357f07926c522947"
   },
+  "GAL-PRM-003": {
+    "source": "prompting",
+    "locator": "Components of a prompt: instructions",
+    "itemSha256": "9db6c72ff319b1e17dc7029735323cdf325346db1dda02ef1288f68565b773f5"
+  },
+  "GAL-PRM-004": {
+    "source": "prompting",
+    "locator": "Components of a prompt: contextual information",
+    "itemSha256": "3a660cc584c668192eaff6e96ad39861291ab9189a4a79fc94e1847d995470f4"
+  },
+  "GAL-PRM-005": {
+    "source": "prompting",
+    "locator": "Response format",
+    "itemSha256": "e6da8f345467d64b39c818d71ff96f547bf73ecd68b8f97fe39e052777ddf1ca"
+  },
+  "GAL-PRM-006": {
+    "source": "study",
+    "locator": "p8 role prompting",
+    "itemSha256": "8df6127369f3a296d997bbd3133b67ad8e8f9507ea7fedbd2846973b83080588"
+  },
+  "GAL-PRM-007": {
+    "source": "study",
+    "locator": "p8 zero-shot prompting",
+    "itemSha256": "15865ae44596cb0f3b492713adcb615ceb44bccba44448143519c6eb02b752fd"
+  },
+  "GAL-PRM-008": {
+    "source": "study",
+    "locator": "p8 one-shot prompting",
+    "itemSha256": "4e94683590361b509063e84697dadbd540774bd6a57e9c070f1cc217488b329b"
+  },
+  "GAL-PRM-009": {
+    "source": "prompting",
+    "locator": "Examples and edge cases",
+    "itemSha256": "727769718c2903e10aab31d44a26da66b346c1d52c3ea3b8ab5caa47a9b2595a"
+  },
+  "GAL-PRM-010": {
+    "source": "prompting",
+    "locator": "Conflicting or contradictory instructions and examples",
+    "itemSha256": "1300ad458a5006540f387d7b40ec0188bb79dd446dfd3d97ff90cb3c2d1470ba"
+  },
+  "GAL-PRM-011": {
+    "source": "prompting",
+    "locator": "Structure: ordering, labeling and delimiters",
+    "itemSha256": "9a90352fc6bb2455ca33412971488bd96137f5f31763963b229304da3c22e83c"
+  },
+  "GAL-PRM-012": {
+    "source": "prompting",
+    "locator": "Break down complex tasks",
+    "itemSha256": "7ee6363badc352b3aebb90fd25970b0d0dbfca030b9005298fe200b9d69687d2"
+  },
+  "GAL-PRM-013": {
+    "source": "glossary",
+    "locator": "prompt chaining",
+    "itemSha256": "403835c47ffe87f2a2074ea1ee3876de65f56f9ea1c7ddc8a391f32e5a2fe5a8"
+  },
+  "GAL-PRM-014": {
+    "source": "study",
+    "locator": "p8 ReAct",
+    "itemSha256": "3eed0da8956f1f6ff0eab0d5d392c8d6574ee583d3479d8d509a764f52677202"
+  },
+  "GAL-PRM-015": {
+    "source": "study",
+    "locator": "p8 chain-of-thought",
+    "itemSha256": "1eca4bcd5f84935cec3d1c7a984657f7cf85b429cd5f4e374fa8762f591f134b"
+  },
+  "GAL-PRM-016": {
+    "source": "parameters",
+    "locator": "Temperature; model support caveat",
+    "itemSha256": "fb3a9e3a4d80909cb13691551e5f5f38e617b7457be23b8e6164efbcab960778"
+  },
+  "GAL-PRM-017": {
+    "source": "parameters",
+    "locator": "Maximum output tokens",
+    "itemSha256": "838ffa5c10c0cfb8abde97ba1635f3d49cb649ef479bc88c62b1d7c66786f4a3"
+  },
+  "GAL-PRM-018": {
+    "source": "study",
+    "locator": "p8 safety settings; p9 model limitations",
+    "itemSha256": "7913185a8340ebd4fd3378f343f13d7a88d10e1195bf70def75b07b9e89649a2"
+  },
+  "GAL-PRM-019": {
+    "source": "prompting",
+    "locator": "Iterate and evaluate prompts",
+    "itemSha256": "c0e3fc8e0fd223c289ddeb310ce8f5bf65a654993cd9d6156f7c9418eabb8882"
+  },
+  "GAL-PRM-020": {
+    "source": "prompting",
+    "locator": "Sample prompt template",
+    "itemSha256": "f3126c31d6ed8a161a00df15a33f308e578f0c3efd07cad5dc503d02bfac97f6"
+  },
   "GAL-QUA-001": {
     "source": "rag",
     "locator": "Data indexing: index called corpus structures knowledge base for searching",
@@ -700,6 +790,96 @@
     "source": "glossary",
     "locator": "groundedness: source support differs from factuality",
     "itemSha256": "e334363fe0467dfbaa194f623c214e404a0b3c9359b798ea501a66d1c1936f49"
+  },
+  "GAL-QUA-003": {
+    "source": "grounding",
+    "locator": "Grounding with Agent Search and RAG Engine",
+    "itemSha256": "0d81aa141629f4eadb70206786bd8c5c45a8b165776bec0fdbc337462bf6c7ec"
+  },
+  "GAL-QUA-004": {
+    "source": "grounding",
+    "locator": "Grounding with Google Search",
+    "itemSha256": "332a59d615490424208cdb2bc39c7b4799bfe07919cff4c233fddcf3c9c730ef"
+  },
+  "GAL-QUA-005": {
+    "source": "rag",
+    "locator": "Retrieval",
+    "itemSha256": "0cdac2b0adae82e5f04b42d3ab7f48d7b290b7dbeffb8f16dd9bc9a721f641cb"
+  },
+  "GAL-QUA-006": {
+    "source": "rag",
+    "locator": "Generation; context augmentation",
+    "itemSha256": "bdd5e75f714e5ccb0b61a188af9f7d84950f9f5601958f554642309798f53c42"
+  },
+  "GAL-QUA-007": {
+    "source": "rag",
+    "locator": "Data transformation; embedding; retrieval",
+    "itemSha256": "edb42f8c447aceb59e02cebb5dd0b6636ebc0a389edd88b45ef572da1f2d5970"
+  },
+  "GAL-QUA-008": {
+    "source": "glossary",
+    "locator": "groundedness: grounded model not always factual",
+    "itemSha256": "51d3ee5c0fc446741f31082227bdb92f76871caa31735520f4c69caf52906932"
+  },
+  "GAL-QUA-009": {
+    "source": "study",
+    "locator": "p9 knowledge cutoff",
+    "itemSha256": "87955eefab4871f3be624e62322fcf1191220126f98e7c50d1adef4dfd6b81a1"
+  },
+  "GAL-QUA-010": {
+    "source": "study",
+    "locator": "p9 hallucinations",
+    "itemSha256": "2ee198434a7021ea4d2abaf6370f44d9e1885b65efa62283c1b0f805626b847b"
+  },
+  "GAL-QUA-011": {
+    "source": "study",
+    "locator": "p9 edge cases",
+    "itemSha256": "295443b0c5e50565de2d1f12cdcdc9c2f822b57892cfc3bb005c249c05f078e1"
+  },
+  "GAL-QUA-012": {
+    "source": "study",
+    "locator": "p9 sensitive applications and high-risk decisions",
+    "itemSha256": "94a77f37b165ff4ec88b256a9c935b3e39d97db7bb4c23271bcdaee505f89677"
+  },
+  "GAL-QUA-013": {
+    "source": "study",
+    "locator": "p9 pre-generation and post-generation review",
+    "itemSha256": "7aac02830818e573ddec105f7e30e10601deee8113a7e79ee2027783b6650349"
+  },
+  "GAL-QUA-014": {
+    "source": "eval-metrics",
+    "locator": "Targeted quality metrics: INSTRUCTION_FOLLOWING",
+    "itemSha256": "01a79a754b460b314d979f8c1c467c87b932427b24f1ef217b1a02d0d3a119ac"
+  },
+  "GAL-QUA-015": {
+    "source": "eval-metrics",
+    "locator": "Targeted quality metrics: TEXT_QUALITY",
+    "itemSha256": "b6e44ad523d1503b24daaece91e6a347d914832a0872b46ae4ab054f6584d6af"
+  },
+  "GAL-QUA-016": {
+    "source": "eval-metrics",
+    "locator": "Static rubrics",
+    "itemSha256": "c44f5062d9eacc6f3c941aad946e3f7d0a6a582343e043b525501eecc5991272"
+  },
+  "GAL-QUA-017": {
+    "source": "evaluation",
+    "locator": "Custom functions",
+    "itemSha256": "b8e04ccd0575ef8acc09ebe4b1e6056d8156afd1de55e197a22bd8903a96333f"
+  },
+  "GAL-QUA-018": {
+    "source": "evaluation",
+    "locator": "Computation-based metrics",
+    "itemSha256": "bdb74f1eda6516f790a52038ea9d329fd1897096ffbb6e9b99b3303b383193ab"
+  },
+  "GAL-QUA-019": {
+    "source": "study",
+    "locator": "p9 drift monitoring",
+    "itemSha256": "9e225108713ed02ee451a8b5c6c374bc81d99a0732ab34ef209bd25276ed6925"
+  },
+  "GAL-QUA-020": {
+    "source": "evaluation",
+    "locator": "Use cases: compare models on specific tasks and criteria",
+    "itemSha256": "a6ca3842abacc70c3f5da3b4ca8b9d38031b67450e14d65306c8f6dcce86a8e5"
   },
   "GAL-BUS-001": {
     "source": "privacy",

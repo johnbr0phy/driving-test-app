@@ -265,6 +265,7 @@ export const TEACHES: Record<string, string> = {
   gmat: "GMAT prep",
   ieltsread: "an IELTS preparation course",
   toeflread: "a TOEFL preparation course",
+  toeicread: "a TOEIC Reading preparation course",
   mcat: "MCAT prep",
   naplex: "a NAPLEX review course",
   dat: "DAT prep",

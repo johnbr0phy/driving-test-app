@@ -282,10 +282,10 @@
     "format": "single",
     "stem": "When should the Global Database ADOM be upgraded relative to ADOMs using its policies?",
     "options": [
-      "Before upgrading any dependent ADOM",
-      "Only while dependent ADOMs are deleted",
-      "After disabling all dependent administrators",
-      "After dependent ADOMs reach supported versions"
+      "Before any dependent ADOM is upgraded",
+      "After one dependent ADOM is upgraded",
+      "At any point once a global package is assigned",
+      "After all dependent ADOMs reach supported versions"
     ],
     "correct": [
       3

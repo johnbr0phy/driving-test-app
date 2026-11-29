@@ -671,12 +671,12 @@
     "domain": "fmgDevices",
     "skill": "airgapVmLicense",
     "format": "single",
-    "stem": "How can an isolated FortiGate VM receive licensing data without direct access to external services?",
+    "stem": "Which FortiManager action delivers a BYOL file to a managed FortiGate without Internet access?",
     "options": [
-      "Through public DNS validation",
-      "Through FortiManager delivery",
-      "Through an ADOM revision archive",
-      "Through policy-based validation bypass"
+      "Install Wizard",
+      "Install VM License",
+      "Import Configuration",
+      "Retrieve Configuration"
     ],
     "correct": [
       1

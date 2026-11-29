@@ -35,7 +35,7 @@ export const FMGADMIN: ExamV2Config = {
     fmgTrouble: "Troubleshooting",
   },
   drills: [
-    { key: "administration", name: "Administration", section: "fmg", domains: ["fmgAdmin"], blurb: "Initial setup, ADOMs, administrator access, backups and workspace modes." },
+    { key: "administration", name: "Administration", section: "fmg", domains: ["fmgAdmin"], blurb: "Initial setup, ADOMs, administrator access and system backups." },
     { key: "devices", name: "Device manager", section: "fmg", domains: ["fmgDevices"], blurb: "Device registration, provisioning, scripts and configuration revisions." },
     { key: "policy", name: "Policy management", section: "fmg", domains: ["fmgPolicy"], blurb: "Policy packages, targets, locks, workflow sessions and ADOM revisions." },
     { key: "objects", name: "Objects and imports", section: "fmg", domains: ["fmgObjects"], blurb: "Dynamic objects, interface mappings, policy imports and installations." },

@@ -73,11 +73,11 @@
     "domain": "fmgTrouble",
     "skill": "mvcFirmwareUpgradeBlocked",
     "format": "single",
-    "stem": "FortiManager denies firmware maintenance and reports Local Only HA Upgrade Mode. What explains this?",
+    "stem": "FortiManager blocks a FortiGate HA firmware upgrade with Local Only HA Upgrade Mode. Why?",
     "options": [
-      "Missing system-template assignment",
-      "Identical member priority values",
-      "Unassigned global policy package",
+      "Disconnected secondary member",
+      "Firmware image signature mismatch",
+      "Missing FortiGate firmware license",
       "Multi-version cluster operation"
     ],
     "correct": [
@@ -556,12 +556,12 @@
     "domain": "fmgTrouble",
     "skill": "scriptFailedMinusOne",
     "format": "single",
-    "stem": "A synchronized FortiGate returns \"Device branch7 failed-1\". Which script defect should be checked?",
+    "stem": "Which CLI-script defect usually causes \"Device branch7 failed-1\" on a synchronized FortiGate?",
     "options": [
-      "Missing or erroneous end statement",
-      "Duplicate revision description",
-      "Unselected provisioning-template preview",
-      "Empty device-group comment"
+      "Missing or invalid end statement",
+      "Wrong output command target",
+      "Abbreviated configuration keyword",
+      "Incorrect VDOM entry context"
     ],
     "correct": [
       0
@@ -648,12 +648,12 @@
     "domain": "fmgTrouble",
     "skill": "modelExistingPasswordFailure",
     "format": "single",
-    "stem": "Initial auto-push fails for a model with an existing admin password. What must FortiManager have first?",
+    "stem": "What must FortiManager know before initially pushing a model configuration to a password-protected FortiGate?",
     "options": [
-      "Imported configuration or configured password",
-      "A disabled local administrator account",
-      "A different model-device serial number",
-      "An empty policy package in the ADOM"
+      "Existing device admin password",
+      "FortiManager admin password",
+      "Model registration pre-shared key",
+      "Backup-file encryption password"
     ],
     "correct": [
       0
@@ -671,12 +671,12 @@
     "domain": "fmgTrouble",
     "skill": "interfaceActionPlatformMismatch",
     "format": "single",
-    "stem": "An interface action previews successfully for one platform but errors on another. What should be checked?",
+    "stem": "Which platform difference produces the documented interface-action preview error in FortiManager?",
     "options": [
-      "Whether both use the same ADOM name",
-      "Whether the selected port type exists",
-      "Whether both use the same DNS servers",
-      "Whether the template comment is filled"
+      "Different interface description",
+      "Missing required interface port type",
+      "Different SNMP interface index",
+      "Different administrative link state"
     ],
     "correct": [
       1

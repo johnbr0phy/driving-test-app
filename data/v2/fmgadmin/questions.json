@@ -339,7 +339,7 @@
     "domain": "fmgTrouble",
     "skill": "mvcFirmwareUpgradeBlocked",
     "format": "single",
-    "stem": "FortiManager denies firmware maintenance and reports Local Only HA Upgrade Mode. What explains this?",
+    "stem": "FortiManager blocks a FortiGate HA firmware upgrade with Local Only HA Upgrade Mode. Why?",
     "explanation": "FortiManager prevents upgrades of FortiGate HA clusters operating in MVC mode. The local-only upgrade mode is the documented indicator in this workflow.",
     "id": "FMGA-T1-017",
     "section": "fmg",
@@ -348,9 +348,9 @@
     "difficulty": 2,
     "options": [
       "Multi-version cluster operation",
-      "Missing system-template assignment",
-      "Identical member priority values",
-      "Unassigned global policy package"
+      "Disconnected secondary member",
+      "Firmware image signature mismatch",
+      "Missing FortiGate firmware license"
     ],
     "correct": [
       0
@@ -2204,10 +2204,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Before upgrading any dependent ADOM",
-      "After dependent ADOMs reach supported versions",
-      "Only while dependent ADOMs are deleted",
-      "After disabling all dependent administrators"
+      "Before any dependent ADOM is upgraded",
+      "After all dependent ADOMs reach supported versions",
+      "After one dependent ADOM is upgraded",
+      "At any point once a global package is assigned"
     ],
     "correct": [
       1
@@ -2652,7 +2652,7 @@
     "domain": "fmgTrouble",
     "skill": "scriptFailedMinusOne",
     "format": "single",
-    "stem": "A synchronized FortiGate returns \"Device branch7 failed-1\". Which script defect should be checked?",
+    "stem": "Which CLI-script defect usually causes \"Device branch7 failed-1\" on a synchronized FortiGate?",
     "explanation": "For a synchronized device, inspect the script ending and its end statement. The guide also names lack of synchronization as another possible cause.",
     "id": "FMGA-D-042",
     "section": "fmg",
@@ -2660,10 +2660,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Duplicate revision description",
-      "Missing or erroneous end statement",
-      "Unselected provisioning-template preview",
-      "Empty device-group comment"
+      "Wrong output command target",
+      "Missing or invalid end statement",
+      "Abbreviated configuration keyword",
+      "Incorrect VDOM entry context"
     ],
     "correct": [
       1
@@ -3171,7 +3171,7 @@
     "domain": "fmgTrouble",
     "skill": "modelExistingPasswordFailure",
     "format": "single",
-    "stem": "Initial auto-push fails for a model with an existing admin password. What must FortiManager have first?",
+    "stem": "What must FortiManager know before initially pushing a model configuration to a password-protected FortiGate?",
     "explanation": "Import the existing configuration or configure the password in FortiManager before the initial push. It cannot unset an existing FortiGate admin password without knowing that password.",
     "id": "FMGA-D-065",
     "section": "fmg",
@@ -3179,10 +3179,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Imported configuration or configured password",
-      "A disabled local administrator account",
-      "A different model-device serial number",
-      "An empty policy package in the ADOM"
+      "Existing device admin password",
+      "FortiManager admin password",
+      "Model registration pre-shared key",
+      "Backup-file encryption password"
     ],
     "correct": [
       0
@@ -3276,7 +3276,7 @@
     "domain": "fmgDevices",
     "skill": "airgapVmLicense",
     "format": "single",
-    "stem": "How can an isolated FortiGate VM receive licensing data without direct access to external services?",
+    "stem": "Which FortiManager action delivers a BYOL file to a managed FortiGate without Internet access?",
     "explanation": "The managed VM receives license information directly from FortiManager. This does not imply that license checks are bypassed.",
     "id": "FMGA-D-070",
     "section": "fmg",
@@ -3284,10 +3284,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Through public DNS validation",
-      "Through FortiManager delivery",
-      "Through an ADOM revision archive",
-      "Through policy-based validation bypass"
+      "Install Wizard",
+      "Install VM License",
+      "Import Configuration",
+      "Retrieve Configuration"
     ],
     "correct": [
       1
@@ -3297,7 +3297,7 @@
     "domain": "fmgTrouble",
     "skill": "interfaceActionPlatformMismatch",
     "format": "single",
-    "stem": "An interface action previews successfully for one platform but errors on another. What should be checked?",
+    "stem": "Which platform difference produces the documented interface-action preview error in FortiManager?",
     "explanation": "Check that the selected platform has the interface port type required by the action. Successful preview on another platform does not establish that compatibility.",
     "id": "FMGA-D-071",
     "section": "fmg",
@@ -3305,10 +3305,10 @@
     "module": 1,
     "difficulty": 2,
     "options": [
-      "Whether both use the same ADOM name",
-      "Whether both use the same DNS servers",
-      "Whether the selected port type exists",
-      "Whether the template comment is filled"
+      "Different interface description",
+      "Different SNMP interface index",
+      "Missing required interface port type",
+      "Different administrative link state"
     ],
     "correct": [
       2

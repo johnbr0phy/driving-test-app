@@ -76,6 +76,7 @@ All 200 items are original. Each editable source row records the exact tested fa
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/337348/importing-policies-and-objects (fetched 2026-11-28): FMGA-OBJ-005, FMGA-OBJ-006, FMGA-OBJ-011, FMGA-OBJ-014, FMGA-PILOT-008.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/354799/import-a-script (fetched 2026-11-28): FMGA-TRB-022.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/357486/locking-an-adom (fetched 2026-11-28): FMGA-POL-014, FMGA-POL-015.
+- https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/360034/creating-firmware-templates (fetched 2026-11-28): FMGA-DEV-040.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/36781/normalized-interfaces (fetched 2026-11-28): FMGA-PILOT-005.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/379799/deleting-adoms (fetched 2026-11-28): FMGA-ADM-013, FMGA-ADM-014.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/387482/install-and-unlock-setting-for-workspace-mode (fetched 2026-11-28): FMGA-POL-018.
@@ -133,7 +134,6 @@ All 200 items are original. Each editable source row records the exact tested fa
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/881037/locking-a-policy-package (fetched 2026-11-28): FMGA-POL-016.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/889421/fortiguard (fetched 2026-11-28): FMGA-ADV-013, FMGA-ADV-014.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/896769/viewing-the-cli-preview-for-provisioning-templates (fetched 2026-11-28): FMGA-DEV-021, FMGA-DEV-022.
-- https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/906193/using-fortimanager-predefined-jinja-variables-for-device-database (fetched 2026-11-28): FMGA-DEV-040.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/910004/schedule-a-script (fetched 2026-11-28): FMGA-DEV-036.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/91209/create-new-policy-packages (fetched 2026-11-28): FMGA-POL-002.
 - https://docs.fortinet.com/document/fortimanager/7.6.1/administration-guide/978091/enabling-push-updates (fetched 2026-11-28): FMGA-ADV-017, FMGA-ADV-018, FMGA-ADV-019.

@@ -482,20 +482,20 @@
   {
     "sourceId": "HUTR-MEC-025",
     "category": "hutMechanics",
-    "question": "A MAN TG3 légrugózásának kézi vezérlése közben megnyomja a STOP gombot. Melyik magasságon marad az alváz?",
+    "question": "A MAN TG3 alvázát a kívánt magasságra állította. Mely gombokat nyomja egyszerre az M1 szint tárolásához?",
     "options": [
-      "Az előírt normál menetmagasságon",
-      "A legutóbb tárolt M1 magasságon",
-      "A gombnyomáskor elért magasságon",
-      "A lehetséges legalsó magasságon"
+      "M1 és emelés",
+      "M1 és elsőtengely-választás",
+      "M1 és STOP",
+      "M1 és M2"
     ],
     "correct": 2,
-    "explanation": "A STOP gomb azonnal megszakítja a szintszabályozási műveletet, és az elért magasságot tartja. A normál menetmagasság és a tárolt szint kiválasztása külön művelet.",
+    "explanation": "Bekapcsolt gyújtásnál a kívánt magasság beállítása után a STOP és az M1 gombot egyszerre kell megnyomni a szint eltárolásához. Az M1 önálló megnyomása a korábban tárolt szint előhívására szolgál.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery and towing, TG3, DI.99185-1068, 04/2026",
-      "locator": "67. oldal, STOP button on driving height control",
-      "fact": "A STOP gomb azonnal leállít minden szabályozási folyamatot, és megtartja az elért járműmagasságot.",
+      "locator": "68. oldal, Programming a level; Raising or lowering the vehicle frame to a programmed level",
+      "fact": "A kívánt szint beállítása után a STOP és az M1 vagy M2 gomb egyidejű megnyomása tárolja a magasságot; a gyújtásnak bekapcsolva kell lennie.",
       "readDate": "2026-11-28"
     }
   },
@@ -504,9 +504,9 @@
     "category": "hutMechanics",
     "question": "Mi hajtja a hidraulikus szivattyút a ZF EPHS kormányrásegítő rendszerrel felszerelt tehergépkocsiban?",
     "options": [
-      "Közvetlenül a kardántengely",
-      "Kizárólag a főtengely szíja",
-      "Féklevegővel működő turbina",
+      "Főtengelyről hajtott szíj",
+      "Vezérműhajtás fogaskereke",
+      "Sebességváltó mellékhajtása",
       "Külön villanymotor"
     ],
     "correct": 3,
@@ -1182,12 +1182,12 @@
   {
     "sourceId": "HUTR-CHK-008",
     "category": "hutChecks",
-    "question": "Más előírt felfújási értékű gumit kapott a MAN TPM rendszerű jármű. Mit kell hozzáigazítani?",
+    "question": "Más előírt felfújási értékű gumit kapott a MAN TPM rendszerű jármű. Melyik beállítási eljárás szükséges?",
     "options": [
-      "Névleges abroncsnyomást a menüben",
-      "TPM hőmérsékleti alapértékét",
-      "Kerékmodul helyazonosítóját",
-      "TPM figyelmeztetési hangerőt"
+      "Névleges nyomás megadása a jármű menüjében",
+      "Álló helyzetű nyomástanítás a nullázógombbal",
+      "Nyomásriasztási küszöb átállítása a kerékmodulon",
+      "Automatikus nyomástanulás menet közben"
     ],
     "correct": 0,
     "explanation": "A MAN TPM rendszerénél az új abroncshoz tartozó névleges nyomást a jármű menüjében kell beállítani. A keréknyomás-ellenőrzéshez ennek megfelelő referenciaérték szükséges.",

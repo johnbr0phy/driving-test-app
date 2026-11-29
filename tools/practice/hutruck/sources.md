@@ -21,7 +21,7 @@ All questions are original. No official sample questions, exam bank or commercia
 
 The source rows and generated `fact-map.json` record the exact locator, tested fact and read date for every item. Manufacturer statements retain their system scope; model-specific values are not generalized.
 
-- 1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól: https://njt.jog.gov.hu/jogszabaly/1975-1-20-24, read 2026-11-28. 65 draft items.
+- 1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól: https://njt.jog.gov.hu/jogszabaly/1975-1-20-24, read 2026-11-28. 63 draft items.
 - Scania driver manual extracts: https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html, read 2026-11-28. 8 draft items.
 - MAN Breakdown assistance, recovery, towing: TGL, TGM, TGS, TGX, 04/2026: https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3, read 2026-11-28. 33 draft items.
 - Volvo Trucks: How to exit a motorway in a fuel-efficient way: https://www.volvotrucks.com/en-en/news-stories/insights/articles/2019/feb/how-to-exit-a-motorway-in-a-fuel-efficient-way.html, read 2026-11-28. 1 draft items.
@@ -29,7 +29,7 @@ The source rows and generated `fact-map.json` record the exact locator, tested f
 - MICHELIN: What is Aquaplaning and how to avoid it?: https://www.michelin.co.uk/auto/advice/driving-tips/aquaplaning, read 2026-11-28. 2 draft items.
 - Volvo Trucks tackles right-turn accident scenarios: https://www.volvogroup.com/en/news-and-media/news/2011/may/news-101582.html, read 2026-11-28. 1 draft items.
 - Volvo Trucks: How to reduce the risk of common truck accidents, 2023: https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/news-stories/insights/articles/2023/aug/whitepaper-guide/how-to-reduce-the-risk-of-common-truck-accidents-wp-eng.pdf, read 2026-11-28. 3 draft items.
-- 6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről: https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E, read 2026-11-28. 21 draft items.
+- 6/1990. (IV. 12.) KöHÉM rendelet a közúti járművek forgalomba helyezésének és forgalomban tartásának műszaki feltételeiről: https://njt.jog.gov.hu/jogszabaly/1990-6-20-5E, read 2026-11-28. 20 draft items.
 - Cummins: How do diesel engines work? Updated July 2026: https://www.cummins.com/en-na/news/how-do-diesel-engines-work, read 2026-11-28. 5 draft items.
 - Cummins: How a Turbocharger Works: https://www.cummins.com/en-na/components/turbochargers/how-a-turbocharger-works, read 2026-11-28. 2 draft items.
 - Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026: https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000, read 2026-11-28. 9 draft items.
@@ -42,7 +42,7 @@ The source rows and generated `fact-map.json` record the exact locator, tested f
 - 1993. évi XCIII. törvény a munkavédelemről: https://njt.jog.gov.hu/jogszabaly/1993-93-00-00, read 2026-11-28. 13 draft items.
 - 25/1998. (XII. 27.) EüM rendelet a kézi tehermozgatásról: https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B, read 2026-11-28. 2 draft items.
 - 54/2014. (XII. 5.) BM rendelet, Országos Tűzvédelmi Szabályzat: https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A, read 2026-11-28. 5 draft items.
-- 261/2011. (XII. 7.) Korm. rendelet: https://njt.jog.gov.hu/jogszabaly/2011-261-20-22, read 2026-11-28. 2 draft items.
+- 261/2011. (XII. 7.) Korm. rendelet: https://njt.jog.gov.hu/jogszabaly/2011-261-20-22, read 2026-11-28. 5 draft items.
 - 561/2006/EK rendelet, egységes szerkezet 2024-12-31: https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02006R0561-20241231, read 2026-11-28. 6 draft items.
 - 165/2014/EU rendelet, egységes szerkezet 2024-12-31: https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=CELEX:02014R0165-20241231, read 2026-11-28. 2 draft items.
 

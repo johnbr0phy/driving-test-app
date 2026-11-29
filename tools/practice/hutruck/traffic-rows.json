@@ -302,15 +302,15 @@
   {
     "sourceId": "HUTR-TRA-016",
     "category": "hutTraffic",
-    "question": "Irányonként három felfestett sávos úton hol előzhet tehergépkocsival, ha külön előzési tilalom nincs?",
+    "question": "Irányonként négy felfestett sávos úton meddig sorolhat balra tehergépkocsival előzéskor, külön tilalom hiányában?",
     "options": [
-      "Bármelyik bal oldali sávban",
-      "Kizárólag a legbelső sávban",
-      "A második és harmadik sávban",
-      "A második sávban"
+      "Jobbról az első sávig",
+      "Jobbról a harmadik sávig",
+      "Jobbról a negyedik sávig",
+      "Jobbról a második sávig"
     ],
     "correct": 3,
-    "explanation": "A tehergépkocsi előzéshez a második sávot használhatja. A harmadik és további belső sávokra a balra bekanyarodás esetét kivéve csak személygépkocsi és motorkerékpár hajthat rá.",
+    "explanation": "Előzés céljából tehergépkocsival a jobbról második sáv használható. A harmadik és további belső sávokra a balra bekanyarodás esetét kivéve csak személygépkocsi és motorkerékpár hajthat rá.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
@@ -322,12 +322,12 @@
   {
     "sourceId": "HUTR-TRA-017",
     "category": "hutTraffic",
-    "question": "Irányonként kétsávos úton 12 tonnás tehergépkocsival előzött a belső sávban. A külső sáv szabad. Hová soroljon?",
+    "question": "Irányonként kétsávos úton 12 tonnás tehergépkocsival befejezte az előzést. A külső sáv szabad. Mi a teendője?",
     "options": [
-      "A külső forgalmi sávba",
-      "A belső sáv közepére",
-      "A leállósáv bal szélére",
-      "A két forgalmi sáv határára"
+      "Visszatérni a külső sávba",
+      "Bent maradni a következő jármű előzéséig",
+      "Bent maradni, amíg hátulról nem közelednek",
+      "Visszatérni a következő kereszteződés előtt"
     ],
     "correct": 0,
     "explanation": "Az előzés befejezése után vissza kell térni a külső sávba. A több jármű előzése érdekében megengedett belső sávban maradás kivétele nem vonatkozik a 12 tonnás tehergépkocsira.",
@@ -422,20 +422,20 @@
   {
     "sourceId": "HUTR-TRA-022",
     "category": "hutTraffic",
-    "question": "A kereszteződés előtt \"Balra bekanyarodni tilos\" tábla áll. Melyik másik manővert tiltja ez ugyanott?",
+    "question": "A \"Balra bekanyarodni tilos\" tábla melyik útkereszteződésben tiltja a megfordulást?",
     "options": [
-      "A jobbra bekanyarodást",
-      "A megfordulást",
-      "Az egyenes továbbhaladást",
-      "A belső sávba besorolást"
+      "Mindegyikben a feloldó tábláig",
+      "Csak a közvetlenül utána következőben",
+      "Mindegyikben a lakott terület végéig",
+      "Csak a következő főútkereszteződésben"
     ],
     "correct": 1,
-    "explanation": "A tábla a balra bekanyarodáson túl a megfordulást is tiltja az adott kereszteződésben.",
+    "explanation": "A tábla annak az útkereszteződésnek a balra bekanyarodási és megfordulási tilalmát jelzi, amely előtt elhelyezték. Nem a későbbi főútkereszteződésig vagy a település végéig érvényes általános övezeti tilalom.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
       "locator": "14. § (1) b), (5)",
-      "fact": "Balra bekanyarodni tilos tábla az előtte levő útkereszteződésben a megfordulást is tiltja.",
+      "fact": "A Balra bekanyarodni tilos tábla megfordulást is tilt; hatálya arra az útkereszteződésre terjed ki, amely előtt elhelyezték.",
       "readDate": "2026-11-28"
     }
   },

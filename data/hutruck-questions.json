@@ -1082,14 +1082,14 @@
     "state": "ALL",
     "questionId": "HUTR-MEC-010",
     "category": "hutMechanics",
-    "question": "Miért ír elő a Scania várakozást motorleállítás után, a légszűrőház felnyitása előtt?",
+    "question": "Miért ír elő várakozást a Scania DC13 PDE kézikönyve motorleállítás után, a légszűrőház felnyitása előtt?",
     "optionA": "Szívócső túlnyomásának megszűnéséért",
     "optionB": "Turbó utóforgásának megszűnéséért",
     "optionC": "Forró szűrőbetét visszahűléséért",
     "optionD": "Kartergáz-vezeték kiürüléséért",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A turbófeltöltő a motor leállítása után még egy ideig forog és levegőt szív be. A Scania ezért néhány perc várakozást ír elő a légszűrőház felnyitása előtt."
+    "explanation": "A turbófeltöltő a motor leállítása után még egy ideig forog és levegőt szív be. A DC13 PDE kézikönyve ezért várakozást ír elő a légszűrőház felnyitása előtt."
   },
   {
     "type": "HUTRUCK",
@@ -1391,10 +1391,10 @@
     "questionId": "HUTR-MEC-032",
     "category": "hutMechanics",
     "question": "Oldott rugóerőtárolós féknél túlságosan lecsökken a rögzítőfékkör légnyomása. Mi történhet a fékkel?",
-    "optionA": "Csak fékpedálra tud befékezni",
-    "optionB": "Oldva marad, csak hibajelzést ad",
-    "optionC": "Csak a rögzítőfék kapcsolójára fékez",
-    "optionD": "Kezelői beavatkozás nélkül befékez",
+    "optionA": "Fékezésre képtelenné válik",
+    "optionB": "Hibajelzést adva oldva marad",
+    "optionC": "Váltakozva befékez és kiold",
+    "optionD": "Önműködően befékez",
     "correctAnswer": "D",
     "correctIndex": 3,
     "explanation": "A rugóerőtárolós fék oldásához megfelelő légnyomás szükséges. Ennek csökkenésekor a rugóerő fékezést válthat ki."
@@ -1544,14 +1544,14 @@
     "state": "ALL",
     "questionId": "HUTR-MEC-043",
     "category": "hutMechanics",
-    "question": "A Scania előírása szerint milyen vizsgálat alapozza meg az LDF-3 olaj hosszabb csereperiódusát?",
+    "question": "A Scania DC13 PDE kézikönyve szerint milyen vizsgálat alapozza meg az LDF-3 olaj hosszabb csereperiódusát?",
     "optionA": "Üzemi olajnyomás rendszeres mérése",
     "optionB": "Olaj színváltozásának szemrevételezése",
     "optionC": "Sorozatos laboratóriumi olajelemzés",
     "optionD": "Utántöltési mennyiség rendszeres mérése",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A Scania olajelemzések sorozatának eredményére alapozza a megfelelő csereperiódus megállapítását. Az olajnyomás vagy a szín önmagában nem helyettesíti az előírt vizsgálatokat."
+    "explanation": "A DC13 PDE kézikönyve olajelemzések sorozatának eredményére alapozza a megfelelő csereperiódus megállapítását. Az olajnyomás vagy a szín önmagában nem helyettesíti az előírt vizsgálatokat."
   },
   {
     "type": "HUTRUCK",

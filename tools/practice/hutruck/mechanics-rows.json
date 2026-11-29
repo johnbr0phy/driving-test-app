@@ -182,7 +182,7 @@
   {
     "sourceId": "HUTR-MEC-010",
     "category": "hutMechanics",
-    "question": "Miért ír elő a Scania várakozást motorleállítás után, a légszűrőház felnyitása előtt?",
+    "question": "Miért ír elő várakozást a Scania DC13 PDE kézikönyve motorleállítás után, a légszűrőház felnyitása előtt?",
     "options": [
       "Szívócső túlnyomásának megszűnéséért",
       "Forró szűrőbetét visszahűléséért",
@@ -190,7 +190,7 @@
       "Turbó utóforgásának megszűnéséért"
     ],
     "correct": 3,
-    "explanation": "A turbófeltöltő a motor leállítása után még egy ideig forog és levegőt szív be. A Scania ezért néhány perc várakozást ír elő a légszűrőház felnyitása előtt.",
+    "explanation": "A turbófeltöltő a motor leállítása után még egy ideig forog és levegőt szív be. A DC13 PDE kézikönyve ezért várakozást ír elő a légszűrőház felnyitása előtt.",
     "source": {
       "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
       "title": "Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026",
@@ -624,10 +624,10 @@
     "category": "hutMechanics",
     "question": "Oldott rugóerőtárolós féknél túlságosan lecsökken a rögzítőfékkör légnyomása. Mi történhet a fékkel?",
     "options": [
-      "Csak fékpedálra tud befékezni",
-      "Kezelői beavatkozás nélkül befékez",
-      "Oldva marad, csak hibajelzést ad",
-      "Csak a rögzítőfék kapcsolójára fékez"
+      "Fékezésre képtelenné válik",
+      "Önműködően befékez",
+      "Hibajelzést adva oldva marad",
+      "Váltakozva befékez és kiold"
     ],
     "correct": 1,
     "explanation": "A rugóerőtárolós fék oldásához megfelelő légnyomás szükséges. Ennek csökkenésekor a rugóerő fékezést válthat ki.",
@@ -842,7 +842,7 @@
   {
     "sourceId": "HUTR-MEC-043",
     "category": "hutMechanics",
-    "question": "A Scania előírása szerint milyen vizsgálat alapozza meg az LDF-3 olaj hosszabb csereperiódusát?",
+    "question": "A Scania DC13 PDE kézikönyve szerint milyen vizsgálat alapozza meg az LDF-3 olaj hosszabb csereperiódusát?",
     "options": [
       "Sorozatos laboratóriumi olajelemzés",
       "Üzemi olajnyomás rendszeres mérése",
@@ -850,7 +850,7 @@
       "Utántöltési mennyiség rendszeres mérése"
     ],
     "correct": 0,
-    "explanation": "A Scania olajelemzések sorozatának eredményére alapozza a megfelelő csereperiódus megállapítását. Az olajnyomás vagy a szín önmagában nem helyettesíti az előírt vizsgálatokat.",
+    "explanation": "A DC13 PDE kézikönyve olajelemzések sorozatának eredményére alapozza a megfelelő csereperiódus megállapítását. Az olajnyomás vagy a szín önmagában nem helyettesíti az előírt vizsgálatokat.",
     "source": {
       "url": "https://til.scania.com/idcplg?IdcService=TIL_GET_FILE&RevisionSelectionMethod=Specific&dDocName=OPM_0000842_01&dID=804093&idcGlobalVariable=1500010125700000100000",
       "title": "Scania DC13 PDE industrial engine operator manual, issue 15.0, 2026",

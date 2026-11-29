@@ -78,6 +78,7 @@ import dkjagtDa from "@/lib/landings/dkjagt.da.json";
 import fitheoryFi from "@/lib/landings/fitheory.fi.json";
 import fihuntFi from "@/lib/landings/fihunt.fi.json";
 import hukreszHu from "@/lib/landings/hukresz.hu.json";
+import hutruckHu from "@/lib/landings/hutruck.hu.json";
 import huelsosegHu from "@/lib/landings/huelsoseg.hu.json";
 import hubiztHu from "@/lib/landings/hubizt.hu.json";
 import rodrpcivRo from "@/lib/landings/rodrpciv.ro.json";
@@ -143,6 +144,7 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "fitheory.fi": fitheoryFi as TranslatedLandingContent,
   "fihunt.fi": fihuntFi as TranslatedLandingContent,
   "hukresz.hu": hukreszHu as TranslatedLandingContent,
+  "hutruck.hu": hutruckHu as TranslatedLandingContent,
   "huelsoseg.hu": huelsosegHu as TranslatedLandingContent,
   "hubizt.hu": hubiztHu as TranslatedLandingContent,
   "rodrpciv.ro": rodrpcivRo as TranslatedLandingContent,

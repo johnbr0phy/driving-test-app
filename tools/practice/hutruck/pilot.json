@@ -32,14 +32,14 @@
     "state": "ALL",
     "questionId": "HUTR-DRV-001",
     "category": "hutDriving",
-    "question": "Ködben 45 méterre lát el. Melyik útnak kell ezen belül maradnia a sebesség megválasztásakor?",
-    "optionA": "Fékezés kezdetétől megtett útnak",
-    "optionB": "Reakcióidő alatt megtett útnak",
-    "optionC": "Észleléstől megállásig megtett útnak",
-    "optionD": "Fékhatás kialakulásáig megtett útnak",
+    "question": "Ködben a sebesség megválasztásához melyik útszakaszt kell összevetni a belátható távolsággal?",
+    "optionA": "Fékpedál lenyomásától a megállásig",
+    "optionB": "Veszély észlelésétől a fékezésig",
+    "optionC": "Veszély észlelésétől a megállásig",
+    "optionD": "Lassulás kezdetétől a megállásig",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A sebességet úgy kell megválasztani, hogy a jármű a belátott távolságon belül megállítható legyen. Ehhez a veszély észlelésétől a megállásig megtett teljes utat kell figyelembe venni, nem csupán a fékezés alatti utat."
+    "explanation": "A KRESZ szerint a járműnek a belátott távolságon belül megállíthatónak kell lennie. Ezért a veszély észlelésétől a megállásig megtett utat kell számításba venni, beleértve a vezető reakcióideje alatt megtett utat is."
   },
   {
     "type": "HUTRUCK",
@@ -88,14 +88,14 @@
     "state": "ALL",
     "questionId": "HUTR-SAF-001",
     "category": "hutSafety",
-    "question": "Rakodás után poros lett a gépkocsivezető egyéni védőszemüvege. Kinek feladata a használótól elvárható tisztítás?",
-    "optionA": "Munkavédelmi képviselőnek",
-    "optionB": "Foglalkozás-egészségügyi orvosnak",
-    "optionC": "Gépkocsivezetőnek",
-    "optionD": "Védőeszköz beszállítójának",
+    "question": "A kiadott védőszemüvegnél kit terhel a napi áttörlés, és ki köteles gondoskodni a javíttatásról?",
+    "optionA": "Áttörlés: munkáltató; javíttatás: munkáltató",
+    "optionB": "Áttörlés: munkáltató; javíttatás: viselő",
+    "optionC": "Áttörlés: viselő; javíttatás: munkáltató",
+    "optionD": "Áttörlés: viselő; javíttatás: viselő",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A munkavállalónak rendeltetésszerűen kell használnia az egyéni védőeszközt, és gondoskodnia kell a tőle elvárható tisztításáról. Ez a kötelezettség a védőszemüveget használó gépkocsivezetőt terheli."
+    "explanation": "A munkavédelmi törvény szerint a munkavállaló gondoskodik a tőle elvárható tisztításról, például a napi áttörlésről. A védőeszköz javítását a munkáltató köteles biztosítani; ezt a kötelezettségét nem váltja ki a viselő tisztítási feladata."
   },
   {
     "type": "HUTRUCK",
@@ -116,14 +116,14 @@
     "state": "ALL",
     "questionId": "HUTR-CAR-001",
     "category": "hutCargo",
-    "question": "A megrakott tehergépkocsi össztömege megfelelő. Melyik adat szab határt annak, hová helyezhetők a raklapok?",
-    "optionA": "Megengedett tengelyterhelés",
-    "optionB": "Motor névleges teljesítménye",
-    "optionC": "Sebességkorlátozó beállítása",
-    "optionD": "Üzemanyagtartály térfogata",
+    "question": "Egy kéttengelyes tehergépkocsi tényleges tömege rakománnyal 16 tonna. Legalább mekkora terhelés jusson a kormányzott tengelyre?",
+    "optionA": "4 tonna",
+    "optionB": "3,2 tonna",
+    "optionC": "4,8 tonna",
+    "optionD": "8 tonna",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "A rakomány elosztásakor az össztömeghatáron belül is be kell tartani a megengedett legnagyobb és a szükséges legkisebb tengelyterhelést. A megfelelő össztömeg ezért önmagában nem igazolja a megfelelő elhelyezést."
+    "explanation": "Kéttengelyes járműnél a kormányzott tengely terhelése legalább a tényleges tömeg 25%-a: 16 × 0,25 = 4 tonna. A 3,2 tonna a három vagy több tengelyes járművekre előírt 20%-ból adódna."
   },
   {
     "type": "HUTRUCK",

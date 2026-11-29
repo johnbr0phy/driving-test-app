@@ -270,6 +270,7 @@ import "./ccht";
 import "./schoolbus";
 import "./flhealth";
 import "./mtlptv";
+import "./hutruck";
 import "./sgpgi";
 import "./txlifeonly";
 import "./cemap";

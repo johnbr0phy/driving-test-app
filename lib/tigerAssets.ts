@@ -245,7 +245,7 @@ const BORROWED_SETS: Record<string, string> = {
   // Finland (Nov 2026): motorcycle the motorcycle tiger, truck and bus the CDL tiger, hygiene passport the UK food hygiene tiger, hunting the hunter tiger.
   fimoto: "moto", fitruck: "cdl", fihygiene: "ukfood", ukfood3: "ukfood", fihunt: "hunter",
   // Hungary (Nov 2026): motorcycle the motorcycle tiger, GKI the CDL tiger, first aid the CPR tiger, insurance the life and health insurance tiger.
-  hukreszmoto: "moto", hugki: "cdl", huelsoseg: "cpr", hubizt: "insurance",
+  hukreszmoto: "moto", hutruck: "cdl", hugki: "cdl", huelsoseg: "cpr", hubizt: "insurance",
   // Romania (Nov 2026): Driver CPC the CDL tiger, taxi the car tiger, medicine admission the SAT tiger.
   // Rezidențiat has its own medical-resident set above, without nursing insignia.
   rocpi: "cdl", rotaxi: "driving", roadmed: "sat",

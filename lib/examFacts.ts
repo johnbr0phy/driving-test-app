@@ -6246,6 +6246,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "KAV curriculum and exam requirements for categories A2 (2020), A after A1/A2 (2023) and AM (2023), Government Decree 326/2011 Annex 7 and the KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force in November 2026, checked November 2026",
     source: { name: "KAV Közlekedési Alkalmassági és Vizsgaközpont", url: "https://www.vizsgakozpont.hu/" },
   },
+  hutruck: {
+    answer: "Hungary's ordinary Category C truck licence has three separate computer-based theory exams, each with 25 questions and 25 minutes. Traffic and driving knowledge requires 30 of 35 points; mechanics and operation, and work safety, fire safety and transport, each require 21 of 25. Each component must be passed separately. Tigertest offers 200 original Hungarian text questions in four nonoverlapping 50-question mixed practice blocks and four topic sets. The 43/50 goal and topic allocation are editorial, not an official pass prediction. This is supplementary text practice: visual recognition, spatial and video tasks, the vendor interface and practical tests are not reproduced.",
+    rows: [
+      { label: "Real assessment", value: "Three separate 25-question theory exams" },
+      { label: "Time", value: "25 minutes per component" },
+      { label: "Pass rules", value: "30/35 traffic; 21/25 mechanics; 21/25 work, fire and transport" },
+      { label: "Practice", value: "200 Hungarian questions; four mixed 50-question blocks and four topic sets" },
+      { label: "Study goal", value: "43/50, an editorial equal-weight goal; official scoring differs" },
+      { label: "Access", value: "Free to start; Premium unlocks the remaining steps for HUF 3,490" },
+    ],
+    basedOn: "KAV Category C syllabus version 6, effective February 26, 2025; checked November 28, 2026",
+    source: { name: "KAV Category C syllabus and examination requirements", url: "https://www.vizsgakozpont.hu/uploads/2025/dokumentumok/tantervi_es_vizsgakov_-_c_kategoria_202502.doc_-_signed.pdf" },
+  },
   hugki: {
     answer:
       "The GKI (gépjárművezetői képesítési igazolvány) is Hungary's EU Driver CPC, which truck and bus drivers need to drive for work. After a compulsory course of at least 44 hours (66 for truck and bus together), you sit three computer-based theory exams at a KAV centre: safe and rational driving, applying the regulations, and health, safety, service and logistics. Each has 40 multiple-choice questions in 40 minutes, and you need 30 of 40 points in each. A 120-minute written case study (60 of 100 points to pass) and practical exams follow, and everything must be passed within a year of starting the course. According to the trade press, since September 2022 the theory exams can be taken in English or Russian without an interpreter. The GKI card carries the EU code 95, is valid for five years and is renewed by periodic training of at least 35 hours.",

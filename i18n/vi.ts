@@ -3372,6 +3372,13 @@ export const vi: TranslationKeys = {
     pgiLiability: "Personal Liability Insurance",
     pgiHealth: "Critical Illness and Hospital Cash",
     pgiOther: "Domestic Worker and Golfer Insurance",
+    // Hungarian Category C truck theory
+    hutTraffic: "Traffic rules",
+    hutDriving: "Driving theory",
+    hutMechanics: "Mechanics and operation",
+    hutChecks: "Technical checks",
+    hutSafety: "Work and fire safety",
+    hutCargo: "Transport and cargo",
     // sgm9a
     sgm9aIntro: "Introduction to Structured Products",
     sgm9aRisk: "Risk Considerations of Structured Products",

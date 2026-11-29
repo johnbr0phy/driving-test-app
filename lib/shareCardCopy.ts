@@ -412,6 +412,7 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   rodrpciv: { title: "Romania Driving Theory Test", description: "Review priority to the right, trams, level crossings, speed limits and signs for the category B exam." },
   hukresz: { title: "Hungary KRESZ Theory Test", description: "Practise Hungarian signs, the right-hand rule, trams, speed limits and level crossings in English, in full 55-question tests." },
   hukreszmoto: { title: "Hungary Motorcycle Theory Test", description: "Practise Hungarian rules for riders in English: AM, A1, A2 and A limits, filtering, bus lanes, mopeds, braking and cornering, in full 55-question tests." },
+  hutruck: { title: "C kategóriás elméleti gyakorlóteszt", description: "Közlekedési, műszaki, munkabiztonsági és rakománykezelési ismeretek magyarul. Szöveges kiegészítő gyakorlás a C kategóriához." },
   hugki: { title: "Hungary GKI Driver CPC Test", description: "Practise driving times, tachographs, brakes, loads, passengers and Hungarian heavy vehicle rules in English, in 40-question tests." },
   huelsoseg: { title: "Elsősegély vizsga", description: "Újraélesztés, stabil oldalfekvés, vérzések, sérülések és belgyógyászati vészhelyzetek magyarul, a jogosítványhoz." },
   hubizt: { title: "Biztosításközvetítői vizsga", description: "A pénzügyi piac szereplői, biztosítási alapfogalmak és szerződésjog magyarul, 40 kérdéses tesztekben." },

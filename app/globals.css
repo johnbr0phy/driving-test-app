@@ -8313,6 +8313,20 @@
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
 
+/* Hungarian Category C truck theory */
+[data-theme="hutruck"] {
+  --brand: 261 75% 48%;
+  --brand-hover: 261 75% 43%;
+  --brand-dark: 261 75% 35%;
+  --brand-darker: 261 75% 25%;
+  --brand-light: 261 40% 96%;
+  --brand-light-hover: 261 40% 92%;
+  --brand-border: 261 40% 78%;
+  --brand-border-light: 261 40% 88%;
+  --brand-gradient-from: 261 40% 96%;
+  --brand-gradient-to: 261 30% 98%;
+}
+
   .dark {
     color-scheme: dark;
     --background: 224 71% 4%;
@@ -15717,4 +15731,16 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-border: 248 40% 34%;
     --brand-dark: 248 85% 69%;
     --brand-darker: 248 85% 78%;
+  }
+
+
+.dark [data-theme="hutruck"] {
+    --brand: 261 75% 50%;
+    --brand-hover: 261 75% 43%;
+    --brand-light: 261 40% 13%;
+    --brand-gradient-to: 261 30% 11%;
+    --brand-border-light: 261 35% 24%;
+    --brand-border: 261 40% 34%;
+    --brand-dark: 261 75% 66%;
+    --brand-darker: 261 75% 78%;
   }

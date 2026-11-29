@@ -1068,6 +1068,7 @@ const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
     "color": "hsl(160, 25%, 22%)",
     "tint": "hsl(160, 25%, 96%)"
   },
+  "hutruck": { color: "hsl(261, 75%, 48%)", tint: "hsl(261, 40%, 96%)" },
   "hugki": {
     "color": "hsl(40, 25%, 22%)",
     "tint": "hsl(40, 25%, 96%)"

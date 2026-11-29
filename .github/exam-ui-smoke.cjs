@@ -11,6 +11,12 @@ async function ready(){for(let i=0;i<120;i++){try{const r=await fetch(base+'/rob
 async function restart(){if(server.exitCode===null){const exited=new Promise(resolve=>server.once('exit',resolve));server.kill('SIGTERM');await exited;}server=startServer();await ready();}
 (async()=>{let browser;try{
  await ready();
+ // Compile the initial route fully before Chromium requests its hydration bundle.
+ for(const exam of registry){await (await fetch(base+exam.slug+'/dashboard')).text();}
+ await sleep(10000);
+ const warm=await fetch(base+'/_next/static/chunks/app/layout.js');const warmText=await warm.text();
+ fs.writeFileSync(path.join(out,'bundle-warmup.json'),JSON.stringify({status:warm.status,headers:Object.fromEntries(warm.headers),bytes:Buffer.byteLength(warmText),diskBytes:fs.statSync('.next/static/chunks/app/layout.js').size}));
+ try{new (require('vm').Script)(warmText);}catch(e){fs.writeFileSync(path.join(out,'warmup-bad-script.js'),warmText);throw e;}
  browser=await chromium.launch();const report=[];
  for(const exam of registry){if(!exam)throw Error('Unknown exam');
   for(const theme of ['light','dark']){

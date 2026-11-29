@@ -189,12 +189,12 @@
   {
     "questionId": "FLLIFE-LAW-012",
     "category": "flLifeState",
-    "question": "What must Florida life policies ordinarily show when proceeds are payable in installments?",
+    "question": "What must the installment table in a Florida life policy ordinarily disclose?",
     "options": [
-      "Amounts and periods of installments",
-      "Only the total original face amount",
-      "Only the insurer's annual dividend rate",
-      "Amounts of each previous premium"
+      "Payment amounts and payment periods",
+      "Payment dates and beneficiary shares",
+      "Interest forecasts and mortality assumptions",
+      "Payment frequency and tax withholding"
     ],
     "explanation": "Section 627.462 requires a table showing installment amounts and periods. The Office may permit omission of tables it considers impractical to include.",
     "source": {
@@ -223,14 +223,14 @@
   {
     "questionId": "FLLIFE-LAW-014",
     "category": "flLifeState",
-    "question": "Which transaction is exempt from Florida's statutory life replacement-notice requirement?",
+    "question": "Which transaction avoids statutory notice to the current life insurer when coverage changes?",
     "options": [
-      "Conversion with the current insurer",
-      "Replacement with an unrelated insurer",
-      "Surrender to finance new coverage",
-      "Exchange prompted by higher premiums"
+      "Exercise of its contractual conversion right",
+      "Replacement through an unaffiliated carrier",
+      "Surrender to finance another carrier policy",
+      "Exchange based on a lower premium"
     ],
-    "explanation": "Section 627.4605 excludes conversions with the current insurer, along with specified other transactions. A replacement is not exempt merely because the proposed premium changes.",
+    "explanation": "Section 627.4605 exempts an application to the current insurer exercising a contractual change or conversion privilege from notice to that insurer. Other statutory exemptions are specified; a lower proposed premium alone is not one.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.4605",
       "locator": "627.4605",
@@ -291,12 +291,12 @@
   {
     "questionId": "FLLIFE-LAW-018",
     "category": "flLifeState",
-    "question": "Which document describes each insured person's protection under a Florida group life policy?",
+    "question": "Which document must a Florida group life insurer issue for delivery to each insured?",
     "options": [
       "Individual insurance certificate",
-      "Insurer's certificate of authority",
-      "Employer's annual actuarial statement",
-      "Agent's appointment confirmation"
+      "Copy of the master policy",
+      "Group enrollment application",
+      "Summary of employer contributions"
     ],
     "explanation": "Section 627.565 requires an individual certificate for delivery to each insured person. The certificate describes protection, beneficiaries, dependent coverage, and applicable conversion rights.",
     "source": {
@@ -359,14 +359,14 @@
   {
     "questionId": "FLLIFE-LAW-022",
     "category": "flLifeState",
-    "question": "Which right may be included in an assignment of Florida group life coverage?",
+    "question": "An insured assigns Florida group life ownership rights. What governs whether those rights may transfer?",
     "options": [
-      "The individual conversion privilege",
-      "The employer's right to set salaries",
-      "The insurer's underwriting authority",
-      "The agent's commission entitlement"
+      "Applicable policy and assignment terms",
+      "Written consent of every group member",
+      "Employer approval after retirement only",
+      "Conversion to individual insurance first"
     ],
-    "explanation": "Section 627.571 permits assignment of incidents of ownership, including conversion and beneficiary rights, subject to policy terms. It does not transfer the insurer's business authority.",
+    "explanation": "Section 627.571 recognizes assignment of group life ownership rights, including conversion and beneficiary rights, subject to the policy and the relevant assignment agreement or arrangement. Assignment does not first require conversion to an individual policy.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.571",
       "locator": "627.571",
@@ -393,14 +393,14 @@
   {
     "questionId": "FLLIFE-LAW-024",
     "category": "flLifeState",
-    "question": "What reinstatement window must Florida's standard individual annuity provision allow after stipulated-payment default?",
+    "question": "For nonreversionary, nonsurvivorship individual fixed-dollar annuities, what reinstatement period must Florida contracts provide?",
     "options": [
       "One year from default",
       "Ninety days from default",
       "Two years from default",
       "Three years from default"
     ],
-    "explanation": "Section 627.470 provides one year for a written reinstatement application, unless cash surrender value has been paid. Overdue payments and indebtedness must also be addressed.",
+    "explanation": "For an individual fixed-dollar annuity other than a reversionary or survivorship annuity, section 627.470 requires a one-year reinstatement provision unless cash surrender value has been paid. Overdue payments and indebtedness must also be addressed.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.470",
       "locator": "627.470",
@@ -410,14 +410,14 @@
   {
     "questionId": "FLLIFE-LAW-025",
     "category": "flLifeState",
-    "question": "After an age error causes Florida annuity overpayments, how may the insurer recover them?",
+    "question": "Which adjustment may Florida annuity terms provide when an age misstatement caused overpayments?",
     "options": [
-      "Offset current or subsequent payments",
-      "Reduce the annuitant's life policy benefit",
-      "Cancel every future annuity payment",
-      "Collect only from the selling agent"
+      "Future offsets with limited contractual interest",
+      "Future offsets without any interest permitted",
+      "Immediate repayment with statutory penalty interest",
+      "Reduced installments based on the misstated age"
     ],
-    "explanation": "Section 627.468 allows overpayments, with permitted interest, to be charged against current or succeeding payments. It does not require automatic cancellation of the annuity.",
+    "explanation": "Section 627.468 permits the overpayments plus contractually specified interest, capped at six percent yearly, to be charged against current or succeeding annuity payments. Correct age controls the benefit adjustment.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.468",
       "locator": "627.468",
@@ -461,14 +461,14 @@
   {
     "questionId": "FLLIFE-LAW-028",
     "category": "flLifeState",
-    "question": "What record must a Florida agent make when recommending an annuity to a consumer?",
+    "question": "What must the written record of a Florida annuity recommendation contain?",
     "options": [
-      "Written recommendation and its basis",
-      "Oral recommendation recorded by memory",
-      "Signed acknowledgment of every alternative",
-      "Insurer guarantee of future suitability"
+      "Recommendation and reasons supporting it",
+      "Recommendation and competing carrier ratings",
+      "Recommendation and future annual review dates",
+      "Recommendation and every rejected market product"
     ],
-    "explanation": "The agent must make a written record of the recommendation and its basis at the time of recommendation or sale. The requirement is not satisfied by relying on memory.",
+    "explanation": "Section 627.4554 requires a contemporaneous written record of the recommendation and its basis. It does not turn that record into a comparison of every product available in the market.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.4554",
       "locator": "627.4554(5)(a)4.a",
@@ -478,14 +478,14 @@
   {
     "questionId": "FLLIFE-LAW-029",
     "category": "flLifeState",
-    "question": "Who must sign the Florida form documenting refusal to provide annuity consumer-profile information?",
+    "question": "What must the signed refusal form establish when an annuity customer withholds consumer-profile information?",
     "options": [
-      "The consumer refusing the information",
-      "The insurer's compliance officer",
-      "The agent's supervising producer",
-      "The annuity's contingent beneficiary"
+      "Refusal and understanding of its consequences",
+      "Refusal and waiver of all insurer duties",
+      "Refusal and approval of the proposed product",
+      "Refusal and release from replacement notices"
     ],
-    "explanation": "The statute calls for a consumer-signed statement documenting refusal and understanding of the consequences. An agent's or supervisor's signature does not replace the consumer's acknowledgment.",
+    "explanation": "Section 627.4554 requires the consumer-signed statement to document both the refusal and the consumer's understanding of the ramifications of missing or insufficient information. It is not a general waiver of statutory protections.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.4554",
       "locator": "627.4554(5)(a)4.b",
@@ -580,14 +580,14 @@
   {
     "questionId": "FLLIFE-LAW-035",
     "category": "flLifeState",
-    "question": "How does a Florida life policyowner designate a secondary addressee for qualifying lapse notices?",
+    "question": "When must a Florida life insurer first explain the right to designate a secondary notice addressee?",
     "options": [
-      "Written name and address to insurer",
-      "Oral instructions to the beneficiary",
-      "Beneficiary designation alone",
-      "Automatic selection of the oldest child"
+      "At application for the policy",
+      "At the first policy anniversary",
+      "When a premium enters its grace period",
+      "When the insured reaches age sixty-four"
     ],
-    "explanation": "Section 627.4555 calls for a written designation by name and address. The insurer must explain the right at application; merely naming a beneficiary does not designate a secondary notice recipient.",
+    "explanation": "Section 627.4555 requires notice of the designation right at application. The policyowner may also make a written designation while the policy is in force; the qualifying lapse protections have separate age and policy-duration conditions.",
     "source": {
       "url": "https://www.flsenate.gov/Laws/Statutes/2026/627.4555",
       "locator": "627.4555(1)",

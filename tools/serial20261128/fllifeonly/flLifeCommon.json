@@ -2,14 +2,14 @@
   {
     "questionId": "FLLIFE-COM-001",
     "category": "flLifeCommon",
-    "question": "In what legal capacity does a Florida agent receive premiums belonging to an insurer?",
+    "question": "An agency holds a customer's return premium pending payment. What is the money's legal status?",
     "options": [
-      "Fiduciary",
-      "Unsecured debtor",
-      "Beneficial owner",
-      "Secured creditor"
+      "Trust funds held for the customer",
+      "Agency revenue until disbursement",
+      "Insurer surplus pending allocation",
+      "Commission reserve of the agent"
     ],
-    "explanation": "Section 626.561 treats premiums belonging to insurers or others as trust funds received in a fiduciary capacity. The agent must account for and pay over those funds, rather than treat them as personal assets.",
+    "explanation": "Section 626.561 treats return premiums belonging to others as trust funds. Holding the money temporarily does not make it agency income or an earned commission.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/Sections/0626.561.html",
       "locator": "626.561(1)",
@@ -53,14 +53,14 @@
   {
     "questionId": "FLLIFE-COM-004",
     "category": "flLifeCommon",
-    "question": "Which business falls within Florida's definition of an insurer through the contracts it issues?",
+    "question": "Which contract provider is included in Florida's definition of an insurer through that business alone?",
     "options": [
-      "Company issuing annuities",
-      "Agency placing applications",
-      "Firm collecting referral leads",
-      "Service preparing illustrations"
+      "Company issuing annuity contracts",
+      "Company issuing brokerage contracts",
+      "Company issuing trust agreements",
+      "Company issuing mortgage agreements"
     ],
-    "explanation": "Section 624.03 includes a person in the business of entering annuity contracts as an insurer. An intermediary does not become an insurer merely by helping place coverage.",
+    "explanation": "Florida's definition of insurer expressly includes a person engaged in entering into annuity contracts. Issuing a brokerage, trust, or mortgage agreement does not by itself satisfy that insurance definition.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0624/Sections/0624.03.html",
       "locator": "624.03",
@@ -87,14 +87,14 @@
   {
     "questionId": "FLLIFE-COM-006",
     "category": "flLifeCommon",
-    "question": "Which activity remains an insurance transaction after a Florida policy has already been issued?",
+    "question": "Which statutory term includes subsequent matters arising from an issued Florida insurance contract?",
     "options": [
-      "Servicing a coverage change",
-      "Purchasing office equipment",
-      "Hiring a building contractor",
-      "Preparing employee payroll"
+      "Transacting insurance business",
+      "Negotiating insurance coverage",
+      "Soliciting insurance applications",
+      "Appointing insurance producers"
     ],
-    "explanation": "Transacting insurance includes subsequent matters arising out of an insurance contract, as well as solicitation and effectuation. Ordinary office administration is not included merely because an insurer performs it.",
+    "explanation": "Section 624.10 includes matters subsequent to effectuation and arising out of an insurance contract within transacting insurance. Solicitation, negotiation, and effectuation are also included stages, rather than the limit of the definition.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0624/Sections/0624.10.html",
       "locator": "624.10(5)",
@@ -206,14 +206,14 @@
   {
     "questionId": "FLLIFE-COM-013",
     "category": "flLifeCommon",
-    "question": "When may a salaried life-insurer representative solicit Florida contracts without an individual producer's license?",
+    "question": "An unlicensed salaried life-insurer representative accompanies a licensed, appointed agent. For whom must solicitation be conducted?",
     "options": [
-      "With a licensed and appointed agent",
-      "Under the company's office manager",
-      "Using company-approved illustrations",
-      "After completing insurer sales training"
+      "That accompanying agent",
+      "The insurer's sales manager",
+      "Any agent employed by the insurer",
+      "The agency's designated principal"
     ],
-    "explanation": "The exception requires the representative to accompany a licensed and appointed agent and solicit for that agent. Salary or company materials alone do not create the exception.",
+    "explanation": "The exception requires the salaried insurer representative to be accompanied by a licensed and appointed agent and to solicit for and on behalf of that agent. Accompaniment alone does not satisfy the exception.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.112.html",
       "locator": "626.112(6)",
@@ -223,14 +223,14 @@
   {
     "questionId": "FLLIFE-COM-014",
     "category": "flLifeCommon",
-    "question": "Which Florida business qualifies for the single-agent exemption from separate insurance agency licensure?",
+    "question": "One licensed agent owns and operates an agency without other licensees. Which business name permits exemption?",
     "options": [
-      "Sole agent using an individual name",
-      "Sole agent using a trade name",
-      "Sole agent employing another agent",
-      "Sole agent appointing sales agents"
+      "Owner's individual name",
+      "Registered agency trade name",
+      "Insurer's corporate name",
+      "Owner's professional brand"
     ],
-    "explanation": "The exemption requires a single licensed agent operating in the individual's name without employing, using or appointing other licensees. Using a trade name does not meet that exemption.",
+    "explanation": "The agency-license exemption applies to a business owned and operated by a single licensed agent in that agent's individual name, with no other employed, used, or appointed licensees. A trade name does not meet the individual-name condition.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.112.html",
       "locator": "626.112(7)(a)",
@@ -274,31 +274,31 @@
   {
     "questionId": "FLLIFE-COM-017",
     "category": "flLifeCommon",
-    "question": "Which deficiency supports compulsory discipline of a Florida insurance agent despite an absence of dishonesty?",
+    "question": "Which ground is expressly listed for compulsory discipline, rather than discretionary discipline, of a Florida agent?",
     "options": [
-      "Insufficient technical skill",
-      "Limited product selection",
-      "Small annual sales volume",
-      "Preference for one insurer"
+      "Demonstrated technical incompetence",
+      "Discipline in another profession",
+      "Unrequested sales calls after 9 p.m.",
+      "Cancellation of another resident license"
     ],
-    "explanation": "Demonstrated lack of reasonably adequate knowledge and technical competence is a ground under section 626.611. The department need not establish dishonesty to apply that ground.",
+    "explanation": "Section 626.611(1)(h) expressly makes demonstrated lack of reasonably adequate knowledge and technical competence a compulsory disciplinary ground. Section 626.621 lists adverse action in another regulated profession, prohibited solicitation hours, and cancellation of another state's resident license among discretionary grounds, when compulsory grounds do not otherwise apply.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.611.html",
-      "locator": "626.611(1)(h)",
+      "locator": "626.611(1)(h); compare 626.621(15),(17),(18)",
       "accessed": "2026-11-28"
     }
   },
   {
     "questionId": "FLLIFE-COM-018",
     "category": "flLifeCommon",
-    "question": "An agent temporarily spends a client's return premium without permission. How does Florida treat this?",
+    "question": "An agent temporarily spends a client's return premium without permission. Which statutory misconduct category applies?",
     "options": [
-      "Diversion of entrusted funds",
-      "Permitted short-term advance",
-      "Commission payment adjustment",
-      "Routine premium reconciliation"
+      "Misappropriation of entrusted funds",
+      "Unlawful division of commissions",
+      "Misrepresentation in applications",
+      "Discrimination in premium charges"
     ],
-    "explanation": "Section 626.561 addresses temporary as well as permanent diversion of funds belonging to others. An intention to repay does not convert the diversion into an authorized advance.",
+    "explanation": "Section 626.561(3) covers unauthorized temporary as well as permanent diversion or misappropriation of funds belonging to others. Intending to replace the return premium does not remove the conduct from that provision.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.561.html",
       "locator": "626.561(3)",
@@ -393,14 +393,14 @@
   {
     "questionId": "FLLIFE-COM-024",
     "category": "flLifeCommon",
-    "question": "How may excess approved continuing-education hours from a Florida agent's completed biennium be used?",
+    "question": "Florida permits excess continuing-education hours from a completed biennium to be carried into which compliance period?",
     "options": [
-      "Carried into the next period",
-      "Substituted for insurer appointments",
-      "Transferred to another licensee",
-      "Converted into permanent exemption"
+      "Immediately following period",
+      "Any of the next three periods",
+      "Period selected by the provider",
+      "Next period for ethics hours only"
     ],
-    "explanation": "Section 626.2815 permits excess hours to carry into the next compliance period. This does not eliminate future education or appointment requirements.",
+    "explanation": "Excess hours accumulated during a two-year compliance period may be carried forward to the next compliance period under section 626.2815(3)(g). This provision does not give the provider a choice among future periods or limit carryforward to ethics hours.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.2815.html",
       "locator": "626.2815(3)(g)",
@@ -498,11 +498,11 @@
     "question": "With whom must a Florida agent file the schedule for an otherwise lawful commission rebate?",
     "options": [
       "Insurer issuing the policy",
-      "County business licensing office",
-      "Policyholder's tax adviser",
-      "Office regulating securities"
+      "Department of Financial Services",
+      "Office of Insurance Regulation",
+      "Agency's supervising agent"
     ],
-    "explanation": "Section 626.572 requires filing the schedule with the insurer issuing the affected policy. The agent must also display the schedule and make copies available.",
+    "explanation": "The rebate schedule must be filed with the insurer issuing the policy. Section 626.572 also requires the schedule to be prominently displayed in public view at the agent's place of business and a copy to be available to insureds on request.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.572.html",
       "locator": "626.572(1)(b),(e)",
@@ -566,11 +566,11 @@
     "question": "Which records must a Florida agent retain for the most recent five years concerning lawful rebates?",
     "options": [
       "Schedules and their effective dates",
-      "Recipient medical examination reports",
-      "Insurer dividend scale projections",
-      "Referral source appointment records"
+      "Recipient registers and amounts paid",
+      "Consent forms signed by recipients",
+      "Approval letters issued by regulators"
     ],
-    "explanation": "Section 626.572 requires retaining rebate schedules and their effective dates for five years. This is distinct from the premium-payment record rule.",
+    "explanation": "Section 626.572(2) requires an agent to maintain copies of all rebate schedules for the most recent five years and a record of when those schedules were in effect. The specified retention requirement concerns schedules and dates.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.572.html",
       "locator": "626.572(2)",
@@ -599,12 +599,12 @@
     "category": "flLifeCommon",
     "question": "For Florida complaint-record purposes, which communication meets the statutory definition of an insurance complaint?",
     "options": [
-      "Written expression of a grievance",
-      "Verbal request for a quotation",
-      "Written request for an illustration",
-      "Verbal inquiry about a beneficiary"
+      "Written protest about a claim delay",
+      "Spoken objection to a claim denial",
+      "Written request for a coverage quote",
+      "Spoken grievance about agent conduct"
     ],
-    "explanation": "Section 626.9541 defines a complaint here as a written communication primarily expressing a grievance. A routine request for information is not enough.",
+    "explanation": "For this complaint-record provision, a complaint is a written communication primarily expressing a grievance. A written protest about delay qualifies; a routine written inquiry does not, and the definition does not include purely spoken grievances.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
       "locator": "626.9541(1)(j)",
@@ -633,12 +633,12 @@
     "category": "flLifeCommon",
     "question": "Misleading comparisons induce a customer to surrender coverage for another insurer's policy. Which practice occurs?",
     "options": [
-      "Twisting through misrepresentation",
-      "Churning through value extraction",
-      "Sliding through added coverage",
-      "Rebating through commission sharing"
+      "Twisting",
+      "Churning",
+      "Sliding",
+      "Rebating"
     ],
-    "explanation": "Twisting includes misleading comparisons or fraudulent material omissions intended to induce specified policy actions or another-insurer coverage. Churning specifically concerns use of existing values for same-insurer purchases under the statutory conditions.",
+    "explanation": "Knowingly misleading comparisons used to induce policy surrender or a policy with another insurer fall within twisting. Churning concerns specified misuse of existing policy values with the same insurer; sliding concerns added coverage, and rebating concerns an inducement or return of consideration.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
       "locator": "626.9541(1)(l),(aa)1",
@@ -682,14 +682,14 @@
   {
     "questionId": "FLLIFE-COM-041",
     "category": "flLifeCommon",
-    "question": "Which advertising claim misrepresents government involvement under Florida's insurance unfair-practices statute when no such backing exists?",
+    "question": "Florida's prohibition on advertising that implies government backing applies a misleading-impression test based on whose understanding?",
     "options": [
-      "State guarantees policy returns",
-      "State licenses insurance agents",
-      "State investigates insurance complaints",
-      "State regulates insurance transactions"
+      "Reasonable person viewing the ad",
+      "Licensed agent reviewing the ad",
+      "Insurer executive approving the ad",
+      "Regulator examining the ad"
     ],
-    "explanation": "Section 626.9541 prohibits advertising that misleadingly suggests government guarantees insurance returns or backs insurance obligations. Licensing and regulation do not create such a guarantee.",
+    "explanation": "Section 626.9541(1)(a)9 uses a reasonable-person standard. It prohibits advertisements that would mislead such a person into mistakenly believing the state or Federal Government is responsible for sales, backs credit, guarantees returns, or provides payment of insurance obligations.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
       "locator": "626.9541(1)(a)9",
@@ -716,14 +716,14 @@
   {
     "questionId": "FLLIFE-COM-043",
     "category": "flLifeCommon",
-    "question": "An agent invents medical history to secure a commission. Which Florida prohibition addresses this conduct?",
+    "question": "Besides knowledge of falsity, what purpose supports Florida's specified prohibition against misrepresentation in insurance applications?",
     "options": [
-      "False application representations",
-      "Unfair discrimination between insureds",
-      "Unlawful limitation of conversion rights",
-      "Interference with dividend elections"
+      "Obtaining a fee or other benefit",
+      "Causing the insurer a financial loss",
+      "Concealing a prior felony record",
+      "Obtaining confidential client data"
     ],
-    "explanation": "Section 626.9541 prohibits knowingly false written or oral application representations for compensation or other benefit. The violation does not depend on a later claim.",
+    "explanation": "Section 626.9541(1)(k)1 specifies knowingly false or fraudulent application or negotiation statements made to obtain a fee, commission, money, or other benefit. Causing a financial loss, concealing a criminal record, or obtaining private data is not the stated purpose element.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
       "locator": "626.9541(1)(k)1",
@@ -737,10 +737,10 @@
     "options": [
       "Denial without reasonable inquiry",
       "Changing an application secretly",
-      "Misrepresenting settlement terms",
+      "Intentional deception to underpay a claim",
       "Submitting a fabricated claim"
     ],
-    "explanation": "Section 626.9541(1)(i)3.d places unreasonable investigation failures within the general-business-practice provision. Altered application documents and settlement misrepresentations are separately prohibited without that paragraph's frequency requirement.",
+    "explanation": "Section 626.9541(1)(i)3.d requires denials without reasonable investigations to occur with frequency indicating a general business practice. Subparagraph (i)2 separately addresses material misrepresentation intended to settle for less favorable terms; (i)1 addresses settlement using secretly altered application documents, and (u)1 addresses knowingly false claims.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
       "locator": "626.9541(1)(i)1-3, (u)1",
@@ -769,12 +769,12 @@
     "category": "flLifeCommon",
     "question": "What must an insurer's written claim-denial explanation connect under Florida's unfair claims settlement provisions?",
     "options": [
-      "Policy basis with relevant facts",
-      "Payment history with risk class",
-      "Agent assessment with sales notes",
-      "Reserve estimates with claim value"
+      "Policy basis with facts or law",
+      "Policy exclusions with appeal steps",
+      "Claim chronology with review rights",
+      "Claim evidence with processing rules"
     ],
-    "explanation": "The explanation must reasonably connect the policy basis with the facts or applicable law. The unfair-practice provision addresses failure to provide this promptly as a general business practice.",
+    "explanation": "Section 626.9541(1)(i)3.f calls for a prompt, reasonable written explanation of the basis in the insurance policy in relation to the facts or applicable law. A chronology, appeal procedure, or processing rule does not replace that required connection.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
       "locator": "626.9541(1)(i)3.f",
@@ -787,11 +787,11 @@
     "question": "An agent markets life coverage as ownership shares in the insurer. Which description accurately classifies this conduct?",
     "options": [
       "Misrepresentation of policy nature",
-      "Permitted explanation of dividends",
-      "Authorized premium financing offer",
-      "Valid assignment of policy benefits"
+      "Unfair discrimination in benefits",
+      "False statements about competitors",
+      "Unlawful rebating of commissions"
     ],
-    "explanation": "Section 626.9541 prohibits misrepresenting a policy as shares of stock or misrepresenting ownership interest in the company. Possible policy dividends do not turn the policy into stock.",
+    "explanation": "Section 626.9541(1)(a)8 prohibits misrepresenting a policy as shares of stock or another interest in the insurer or another company. The conduct concerns the nature of the policy, rather than unequal benefits, competitor statements, or commission rebates.",
     "source": {
       "url": "https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0626/Sections/0626.9541.html",
       "locator": "626.9541(1)(a)8",

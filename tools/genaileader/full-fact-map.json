@@ -1,0 +1,414 @@
+{
+  "GAL-FUN-001": {
+    "source": "glossary",
+    "locator": "clustering",
+    "itemSha256": "bad6c28a6046035846f6290070461095f19d6c9433331a2295a0387582b29398"
+  },
+  "GAL-FUN-002": {
+    "source": "glossary",
+    "locator": "policy; reward",
+    "itemSha256": "503ddae96a6e37b011c4f1f7016eddc9bcb92523449584fe6fdd2cdb4212d077"
+  },
+  "GAL-FUN-003": {
+    "source": "glossary",
+    "locator": "label; labeled example",
+    "itemSha256": "b54d639b78e92441ff3ee2591156e6041259f56ac1d7d072e7e3665db8151298"
+  },
+  "GAL-FUN-004": {
+    "source": "glossary",
+    "locator": "context window; token",
+    "itemSha256": "9cdfb94d2e459ff76b6856fcc192c20ff3d37a1a91c8efb3420cdac06842496f"
+  },
+  "GAL-FUN-005": {
+    "source": "overview",
+    "locator": "overview multiple modalities; gemma-card Description explicitly contrasts multimodal inputs and multilingual languages",
+    "itemSha256": "d550b46ac47d1bc3e57f687007be23cbc5a9b1dd514380dec8aac1bff0f42ad5",
+    "supportingSources": [
+      {
+        "source": "gemma-card",
+        "locator": "Description: multimodal input and multilingual support are distinct"
+      }
+    ]
+  },
+  "GAL-FUN-006": {
+    "source": "study",
+    "locator": "p4: Gemma local deployments; glossary Gemma confirms open models",
+    "itemSha256": "d8d06a56ae9d0f86b0940fc8ce0b152e4c35b94e9c72009278a024bf7b7c6daf"
+  },
+  "GAL-FUN-007": {
+    "source": "study",
+    "locator": "p3 AI and ML definitions",
+    "itemSha256": "2648cc654ea8984ba5ce2f81741e54414af62ea47b19765bffaa2a15c3afd455"
+  },
+  "GAL-FUN-008": {
+    "source": "study",
+    "locator": "p3 deep learning",
+    "itemSha256": "268751bcb448eda7e60158667c9c2f35b8ba68e180b4139f91ed7945f807e589"
+  },
+  "GAL-FUN-009": {
+    "source": "glossary",
+    "locator": "discriminative model",
+    "itemSha256": "347fe6f9d12f1e99a2382e7bf1c6ab0be2be9f8b60131aa7e1758047bec8825a"
+  },
+  "GAL-FUN-010": {
+    "source": "ai-glossary",
+    "locator": "NLP and LLM; study3",
+    "itemSha256": "db9f5242e488f40a48537d221acd67e612d28c2778172cd49d8087d13d83f4e0"
+  },
+  "GAL-FUN-011": {
+    "source": "study",
+    "locator": "p3 supervised learning",
+    "itemSha256": "1628b1f63b7318925c3f85909fd89820c8e37d66ca441fb1d2d8216a1a1dbcce"
+  },
+  "GAL-FUN-012": {
+    "source": "glossary",
+    "locator": "regression model; classification model",
+    "itemSha256": "2c515d865c43aef6e55de5feb373099e12db2a2da6ab1f3d46f55ca8f5dd9025"
+  },
+  "GAL-FUN-013": {
+    "source": "glossary",
+    "locator": "classification model",
+    "itemSha256": "3845c04c1df4384bfbb5c02790898d9a528c555966007763f4df777752537754"
+  },
+  "GAL-FUN-014": {
+    "source": "glossary",
+    "locator": "clustering: optional human interpretation after grouping",
+    "itemSha256": "f6264f9d0bab8af3b8cb2b627c0838962795c465bd2e0e14d900056a980653b1"
+  },
+  "GAL-FUN-015": {
+    "source": "glossary",
+    "locator": "self-supervised learning",
+    "itemSha256": "f272885af3ed32d4ce078364adcf9e139544b9c7c2306da04c98385fa88ae336"
+  },
+  "GAL-FUN-016": {
+    "source": "glossary",
+    "locator": "reward; policy",
+    "itemSha256": "c3ea55381e1b29371f6ec94d6fdfc8f2b824e071fa0ab1f5100205caa4f06095"
+  },
+  "GAL-FUN-017": {
+    "source": "study",
+    "locator": "p4 structured and unstructured data",
+    "itemSha256": "eb375d099ed8ca36c3d3b0e8e8d8b2bacb81ca44a441b3166299dca5e964de46"
+  },
+  "GAL-FUN-018": {
+    "source": "study",
+    "locator": "p4 data types",
+    "itemSha256": "089e47160867c279cb158f24b4e0ccf1661fa0f8781860d19d02abe80a921dc5"
+  },
+  "GAL-FUN-019": {
+    "source": "glossary",
+    "locator": "categorical data; numerical data",
+    "itemSha256": "8f543bf2e24b3df3c7e4d5ba75215c720db51c851317d0228a9445575544a7d8"
+  },
+  "GAL-FUN-020": {
+    "source": "glossary",
+    "locator": "numerical data: numeric-looking postal codes are categorical",
+    "itemSha256": "1a9398bcca5fbf717227529b65c0124f4d4da0f53f9f4d8f7dc75790ca04f419"
+  },
+  "GAL-FUN-021": {
+    "source": "glossary",
+    "locator": "unlabeled example",
+    "itemSha256": "4b3025ed36bb11a362a786782cfacf4db7c39187d92ffbdc06c031d0afea864d"
+  },
+  "GAL-FUN-022": {
+    "source": "study",
+    "locator": "p4 quality data",
+    "itemSha256": "8b90f2881d209c91e22233c5ccfa8ef83f4acca39b54026f1f35cc69aabda6ca"
+  },
+  "GAL-FUN-023": {
+    "source": "study",
+    "locator": "p4 consistent quality data and preparation",
+    "itemSha256": "20c063d6e093710aab7a89515e5edf0635d962fc612e540241f78c1b8ea5d430"
+  },
+  "GAL-FUN-024": {
+    "source": "study",
+    "locator": "p4 quality data: relevance",
+    "itemSha256": "238b5d7a1bc7e48043bde56da3652f10d1606e12c68329043ef4a1cf42c35103"
+  },
+  "GAL-FUN-025": {
+    "source": "study",
+    "locator": "p4 quality data: accurate and consistent",
+    "itemSha256": "f13884eedaff757d0472b859499a836edf0dc06462d4c40e3dd6b6a4f0a4e7d5"
+  },
+  "GAL-FUN-026": {
+    "source": "study",
+    "locator": "p4 accessible data",
+    "itemSha256": "66ce61be0d1ed4c5cd27c2dd76bca350010e4bf1c7e51087370e732748aefc3e"
+  },
+  "GAL-FUN-027": {
+    "source": "study",
+    "locator": "p4 ML lifecycle",
+    "itemSha256": "4dd34e745d8eb17fcf6d2fe443e7f0c668f8fd3a06bdee9b7a92a4d5723ae4ea"
+  },
+  "GAL-FUN-028": {
+    "source": "study",
+    "locator": "p4 data ingestion and preparation",
+    "itemSha256": "00274f23e37adb127b1b5b40164cbd878e7b45d495f09639d585b480d689c9c3"
+  },
+  "GAL-FUN-029": {
+    "source": "study",
+    "locator": "p4 model training",
+    "itemSha256": "a485e8377acf91426dd3f01c2595db6456553fb1f262b9fa3953172ef61e9f8b"
+  },
+  "GAL-FUN-030": {
+    "source": "study",
+    "locator": "p4 model deployment",
+    "itemSha256": "2e3b9a3f62615deef0ae38a4590d415f1d493d32df94c30ddc47920ff00bf1cf"
+  },
+  "GAL-FUN-031": {
+    "source": "study",
+    "locator": "p4 model management",
+    "itemSha256": "83cf296c112048d5e67995e82864ae91cfac18177666062f69944f3fa8a9e7d4"
+  },
+  "GAL-FUN-032": {
+    "source": "glossary",
+    "locator": "inference; prompt tuning",
+    "itemSha256": "7dc963b9fdec9456e40750fdaaccd2b45c2a74e2e5cac16fb355867e4cfea114"
+  },
+  "GAL-FUN-033": {
+    "source": "glossary",
+    "locator": "batch inference; online inference",
+    "itemSha256": "674d89e8279ee375d24ac116fdfe37f867574ff3541d31d0b1e081ef7d51249a"
+  },
+  "GAL-FUN-034": {
+    "source": "glossary",
+    "locator": "validation set; test set",
+    "itemSha256": "032980df9bc5e4286f9c785a552cac339406a41db1dbed8dbab8db123a3b71bd"
+  },
+  "GAL-FUN-035": {
+    "source": "glossary",
+    "locator": "test set",
+    "itemSha256": "f8cbec18f10a83894a34fab05f0885ecdaca78e1d22a93802eb0ecea23993b5e"
+  },
+  "GAL-FUN-036": {
+    "source": "glossary",
+    "locator": "overfitting",
+    "itemSha256": "6e741cf54dfc378d6d23e2475adacbe270e85fcd5ca0f77559b43b2d42f0823b"
+  },
+  "GAL-FUN-037": {
+    "source": "study",
+    "locator": "p3 foundation models",
+    "itemSha256": "3fe1e3409e3fc1940656d345ab598d9660f2fc74540e84343195575bfdfe1d87"
+  },
+  "GAL-FUN-038": {
+    "source": "study",
+    "locator": "p3 large language models",
+    "itemSha256": "b4e0a06feb250f70d08941a92d4c9bac32f77e1cfe1ea3401b6d4efc7acdc7a2"
+  },
+  "GAL-FUN-039": {
+    "source": "diffusion",
+    "locator": "section2.2 diffusion models: iterative denoising process",
+    "itemSha256": "7fb5eebb7c78ee11806b5c7ded6306b6356921f828ea224ecbcc29739b8c0710"
+  },
+  "GAL-FUN-040": {
+    "source": "glossary",
+    "locator": "prompt tuning",
+    "itemSha256": "05df7a92600e63e9f7498f639b62aa1ce3f2ad1517c67b4d46e84f9853295832"
+  },
+  "GAL-FUN-041": {
+    "source": "study",
+    "locator": "p4 Google model families",
+    "itemSha256": "c82f3083aa54abe2e72d3e1701b615a45cca4a9ccc9096e9d88f15be616b5bd8"
+  },
+  "GAL-FUN-042": {
+    "source": "study",
+    "locator": "p4 Imagen",
+    "itemSha256": "64d27bc21059a548b8aba75980befeed39a4e6f48d683f67e1aa6c52f29a88f5"
+  },
+  "GAL-FUN-043": {
+    "source": "study",
+    "locator": "p4 Veo; p7 Cloud Vision",
+    "itemSha256": "0379a54e4c176265bc5fe7b1269f2afded3ffd428c086f14ad536ac46a7fdf0d"
+  },
+  "GAL-FUN-044": {
+    "source": "study",
+    "locator": "p10 model modality",
+    "itemSha256": "6012bc3338a47dc4b9202a146cfbf183598dc580805ad8b2d349e9738e7c44b4"
+  },
+  "GAL-FUN-045": {
+    "source": "study",
+    "locator": "p10 latency and model performance",
+    "itemSha256": "00d0827f806d6d298d24df8961508df4acce798e03eac6b17eeaa47aceb128f8"
+  },
+  "GAL-FUN-046": {
+    "source": "study",
+    "locator": "p10 performance and cost tradeoffs",
+    "itemSha256": "1b4abfed1c50e7d376d59569cf14258067a7ea54a9955bb6be0961ee6b9e1b67"
+  },
+  "GAL-FUN-047": {
+    "source": "study",
+    "locator": "p10 availability and reliability",
+    "itemSha256": "f90d09df7eb20a2a03253bc4367d9a1f5dfd232439952b537c72f338b6c6b59e"
+  },
+  "GAL-FUN-048": {
+    "source": "ai-operations",
+    "locator": "Design for scalability",
+    "itemSha256": "fe3c974d5ec2e491e41df55bb6e84586971be257313e05d837a04b0c5b213ae0"
+  },
+  "GAL-FUN-049": {
+    "source": "study",
+    "locator": "p4 gen AI landscape",
+    "itemSha256": "6cc7610aa89efe666e400e6f9366eb03e23e6ba2611f21d5b2f5b2e21737bbbe"
+  },
+  "GAL-FUN-050": {
+    "source": "study",
+    "locator": "p4 agent and landscape layers",
+    "itemSha256": "b91607a4cbcd6c3fc195784a78e141b1b00f21c6b49973642fc30ba70a58f2c2"
+  },
+  "GAL-FUN-051": {
+    "source": "study",
+    "locator": "p4 platform layer",
+    "itemSha256": "a2fefac834dce4e5fb1eee88d1022fe4070510d0564395b2554c743ae636208a"
+  },
+  "GAL-FUN-052": {
+    "source": "study",
+    "locator": "p4 model layer",
+    "itemSha256": "4f6dd346401c4f27c5ace25283099f1a250c2e14c400edc068a7478f20b3d2fb"
+  },
+  "GAL-FUN-053": {
+    "source": "study",
+    "locator": "p4 infrastructure layer",
+    "itemSha256": "458bf6923b0f4600eaa09d0b4c6d7ef2a4d62d6859d91c8b6bb627590b76e060"
+  },
+  "GAL-FUN-054": {
+    "source": "study",
+    "locator": "p3 create, discover, summarize, automate",
+    "itemSha256": "1b3e7b4c2cbcc847457a785591c9fe7fd0fc14960c3ce22844333ad24ba5194e"
+  },
+  "GAL-FUN-055": {
+    "source": "study",
+    "locator": "p3 summarize",
+    "itemSha256": "6c0c2e906b260e05904d5e6f70289ffd73272825cefc6e9c8464dd8fcfaaae85"
+  },
+  "GAL-FUN-056": {
+    "source": "study",
+    "locator": "p3 discover",
+    "itemSha256": "7009ebe552755fb5ce80ef0d430d64a1253a9df221737b1bf1e36606321499b0"
+  },
+  "GAL-FUN-057": {
+    "source": "study",
+    "locator": "p3 automate",
+    "itemSha256": "32f58a030b5f8479ccb88458040bf8e20eb121c7ab2d77351252fb78ad38d034"
+  },
+  "GAL-FUN-058": {
+    "source": "glossary",
+    "locator": "pre-training; fine-tuning",
+    "itemSha256": "1d92a52368d8400b26e0ace6438afd7ec86b0c0f5ae715514c09a62aeba8bf24"
+  },
+  "GAL-FUN-059": {
+    "source": "glossary",
+    "locator": "fine-tuning; study9",
+    "itemSha256": "e72b4fb84c871954e0578db96801f87e3388fea6de2ebef7389ab1619901fbb6"
+  },
+  "GAL-FUN-060": {
+    "source": "glossary",
+    "locator": "parameter; hyperparameter",
+    "itemSha256": "53b4b64d085d9665a99fbe066bfeef1beef03a375de3498bf8643027ab9eaa45"
+  },
+  "GAL-APP-001": {
+    "source": "study",
+    "locator": "p5: customer experience products",
+    "itemSha256": "4a7c74836f1a729d824489ff67b1e357c81c3c3cc49ec0f769040437e7c2aec4"
+  },
+  "GAL-APP-002": {
+    "source": "study",
+    "locator": "p5: Gemini Notebook",
+    "itemSha256": "b0e612b1f72d93f1b956b872be881d4f14815eecfb3eb8784c9aa591688686ca"
+  },
+  "GAL-APP-003": {
+    "source": "translate-docs",
+    "locator": "Translate a document from Cloud Storage; Models and glossaries require source language",
+    "itemSha256": "ce9f985ee767b41ac2513d152a6ad6b66063cc2e95ea38a490415ce39cc40196",
+    "supportingSources": [
+      {
+        "source": "translate-text",
+        "locator": "Advanced text translation; target/source languages"
+      },
+      {
+        "source": "translate-docs",
+        "locator": "Introduction: formatting and layout; scanned PDF limitations"
+      }
+    ]
+  },
+  "GAL-PLT-001": {
+    "source": "modelgarden",
+    "locator": "Overview and Advantages; study p9 Model Registry tracks versions",
+    "itemSha256": "fdb30e30cfeab23945853d90e19dd4d3515e7705af2a2cca1ca98780634a3ec5"
+  },
+  "GAL-PLT-002": {
+    "source": "functions",
+    "locator": "Introduction: model outputs structured tool name/parameters; application executes tool.",
+    "itemSha256": "ae7019b0d48952ff2898d54b200b58059da80e01b82c4e2f48587dbf3a96b8a9"
+  },
+  "GAL-PLT-003": {
+    "source": "playbooks",
+    "locator": "Introduction: basic building block; defer conversation handling",
+    "itemSha256": "4679ba78ba064911dba336e57f1de330409e775b9a659ead92877b87be0c668f",
+    "supportingSources": [
+      {
+        "source": "entities",
+        "locator": "Entity types define how parameter data is extracted"
+      }
+    ]
+  },
+  "GAL-PLT-004": {
+    "source": "orgmodels",
+    "locator": "Control access to Model Garden models; vertexai.allowedModels",
+    "itemSha256": "11506225bd91c557722f97e40627853651fd1b0f9d798181e88e2c5abee5e6b5"
+  },
+  "GAL-PRM-001": {
+    "source": "glossary",
+    "locator": "few-shot prompting; context window",
+    "itemSha256": "c9879864e12cf69e2b08a0a85ebee22daffb0c527ab2ec995621e6a704e25a3f"
+  },
+  "GAL-PRM-002": {
+    "source": "parameters",
+    "locator": "Top-P; original illustrative probability values",
+    "itemSha256": "a005d73d59d6169e840d02dfe5fa6d7ffdadd96ab47e0ef0357f07926c522947"
+  },
+  "GAL-QUA-001": {
+    "source": "rag",
+    "locator": "Data indexing: index called corpus structures knowledge base for searching",
+    "itemSha256": "8fdda4106edd91a8360deffe7d2f415df8853915ab92cb21619c359645d001b3"
+  },
+  "GAL-QUA-002": {
+    "source": "glossary",
+    "locator": "groundedness: source support differs from factuality",
+    "itemSha256": "e334363fe0467dfbaa194f623c214e404a0b3c9359b798ea501a66d1c1936f49"
+  },
+  "GAL-BUS-001": {
+    "source": "privacy",
+    "locator": "Introduction: definition and token consistency",
+    "itemSha256": "f82db7f497963282ee7d431bfcc4c65bbbff7d96352404a963530ae96a6326ca",
+    "supportingSources": [
+      {
+        "source": "deidentify",
+        "locator": "Redaction transformation removes detected text"
+      }
+    ]
+  },
+  "GAL-BUS-002": {
+    "source": "iam",
+    "locator": "Access in Google Cloud; Principal, Role, Resource",
+    "itemSha256": "16944d11656fa99434a10f2114145a0c882e34ef7ba987f88f30fbd918027881"
+  },
+  "GAL-BUS-003": {
+    "source": "scc",
+    "locator": "Overview risk management; iam Access in Google Cloud; kms overview; armor overview",
+    "itemSha256": "ac446e46c00a18e4df07e0189483b5be32a509ce808bb49374a03f66dd42aaa3",
+    "supportingSources": [
+      {
+        "source": "iam",
+        "locator": "Access in Google Cloud"
+      },
+      {
+        "source": "kms",
+        "locator": "Overview introduction: creates and manages cryptographic keys"
+      },
+      {
+        "source": "armor",
+        "locator": "Overview and security policies: application protection"
+      }
+    ]
+  }
+}

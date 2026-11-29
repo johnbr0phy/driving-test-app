@@ -11,7 +11,7 @@ test('every DMV page that opens the paywall from its header records a hit', () =
     const src = read(page);
     // Counted under the location the page's checkout uses, so hits and sales line up.
     assert.match(src, new RegExp(`trackPaywallHit\\("${item}", "[^"]+", "${loc}"\\);\\s*trackViewItem\\("${loc}"\\);\\s*setPaywallOpen\\(true\\)`));
-    assert.match(src, new RegExp(`startCheckout\\(\\{ location: "${loc}", itemId: "${item}" \\}\\)`));
+    assert.match(src, new RegExp(`useCheckoutActions\\(\\{ location: "${loc}", itemId: "${item}" \\}\\)`));
   }
 });
 

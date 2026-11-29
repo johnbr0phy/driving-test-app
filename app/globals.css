@@ -8295,9 +8295,24 @@
     --brand-gradient-to: 330 30% 93%;
   }
 
+  /* Singapore Personal General Insurance */
+  [data-theme="sgpgi"] {
+    --brand: 248 85% 40%;
+    --brand-hover: 248 85% 35%;
+    --brand-dark: 248 85% 30%;
+    --brand-darker: 248 85% 25%;
+    --brand-light: 248 40% 96%;
+    --brand-light-hover: 248 40% 92%;
+    --brand-border: 248 40% 78%;
+    --brand-border-light: 248 40% 88%;
+    --brand-gradient-from: 248 40% 96%;
+    --brand-gradient-to: 248 30% 98%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
+
   .dark {
     color-scheme: dark;
     --background: 224 71% 4%;
@@ -15690,4 +15705,16 @@ html.sam-on footer:not(main footer) { position: relative; z-index: 1; }
     --brand-border: 359 10% 34%;
     --brand-dark: 359 15% 65%;
     --brand-darker: 359 20% 78%;
+  }
+
+
+  .dark [data-theme="sgpgi"] {
+    --brand: 248 85% 50%;
+    --brand-hover: 248 85% 42%;
+    --brand-light: 248 40% 13%;
+    --brand-gradient-to: 248 30% 11%;
+    --brand-border-light: 248 35% 24%;
+    --brand-border: 248 40% 34%;
+    --brand-dark: 248 85% 69%;
+    --brand-darker: 248 85% 78%;
   }

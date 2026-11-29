@@ -128,6 +128,7 @@ export function getShareCard(id: string, language = "en"): ShareCard | undefined
 const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
   ukwolvph: { color: "hsl(3, 87%, 48%)", tint: "hsl(3, 40%, 96%)" },
   "schoolbus": { color: "hsl(12, 14%, 46%)", tint: "hsl(12, 14%, 95%)" },
+  "sgpgi": { color: "hsl(248, 85%, 40%)", tint: "hsl(248, 40%, 96%)" },
   "sgm8": { color: "hsl(173, 48%, 30%)", tint: "hsl(173, 40%, 96%)" },
   "flhealth": { color: "hsl(161, 10%, 40%)", tint: "hsl(161, 10%, 96%)" },
   "mtlptv": { color: "hsl(359, 10%, 48%)", tint: "hsl(359, 10%, 95%)" },

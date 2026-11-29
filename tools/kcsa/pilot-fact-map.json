@@ -1,0 +1,142 @@
+[
+  {
+    "questionId": "KCSA-OV-001",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Signing, Trust, and Integrity",
+    "proposition": "Signature verification checks an artifact against a trusted signing identity. Vulnerability scanning instead looks for known weaknesses and does not establish who approved the artifact.",
+    "sha256": "c53aeb593cbfc3e853ac3ae79bb2837869999712982090aed7875750d0cee04b"
+  },
+  {
+    "questionId": "KCSA-OV-002",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Encryption",
+    "proposition": "Image encryption protects the confidentiality of the image contents. Signing and digest checks address authenticity or integrity rather than concealing those contents.",
+    "sha256": "97bcd0f7bf518d30662471daee5db140f4f887184442aebc103722730b6c5731"
+  },
+  {
+    "questionId": "KCSA-OV-003",
+    "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
+    "section": "RuntimeClass",
+    "proposition": "RuntimeClass selects the runtime configuration used for a Pod, which can change host isolation and performance overhead. PriorityClass affects scheduling priority instead.",
+    "sha256": "50c0c408fc10eac2b380622993397995b152058f5ac7a1d8eba366788f9aa64e"
+  },
+  {
+    "questionId": "KCSA-CO-001",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/",
+    "section": "Kubelet authentication",
+    "proposition": "Disabling anonymous authentication makes the kubelet reject unauthenticated requests. Webhook authorization decides what an authenticated identity may do; it does not itself disable anonymous authentication.",
+    "sha256": "71b0dffdd661ee9b62120792a7aff82ba3010e3516294dadcb289a502d09feb5"
+  },
+  {
+    "questionId": "KCSA-CO-002",
+    "source": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+    "section": "Retain",
+    "proposition": "The Retain policy leaves the storage asset and its previous data for manual reclamation. Deleting the claim does not sanitize the data or create a snapshot.",
+    "sha256": "9ed568258f58b340d7814eb37bcd06e4fdadde2bb64fc9c7d7eaf110e1ad01c5"
+  },
+  {
+    "questionId": "KCSA-CO-003",
+    "source": "https://kubernetes.io/docs/tasks/access-application-cluster/configure-access-multiple-clusters/",
+    "section": "Warning about trusted sources",
+    "proposition": "Kubernetes warns that a specially crafted kubeconfig can cause code execution or file exposure on the client. A kubeconfig is client access configuration, not a replacement for server-side role definitions.",
+    "sha256": "9875f9344e45260c746506b309beb178317c72569fd2ef37d91d9eb526f6603b"
+  },
+  {
+    "questionId": "KCSA-CO-004",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/",
+    "section": "Kubelet authorization",
+    "proposition": "Webhook authorization submits a SubjectAccessReview to the API server. TokenReview verifies a bearer token for authentication, which is a different decision.",
+    "sha256": "771c7e1b1f4af608747aded6d2451db660e4f190390c5b44c5881ea031795ff3"
+  },
+  {
+    "questionId": "KCSA-FU-001",
+    "source": "https://kubernetes.io/docs/concepts/security/pod-security-admission/",
+    "section": "Pod Security Admission modes",
+    "proposition": "The warn mode allows the request while returning a user-facing warning. Audit mode records an audit annotation instead of providing that warning.",
+    "sha256": "3c958f65c761b42ab718cf719cf0fd9d9b2f972d28077c50e89011100e005d9c"
+  },
+  {
+    "questionId": "KCSA-FU-002",
+    "source": "https://kubernetes.io/docs/concepts/security/pod-security-admission/",
+    "section": "Per-mode version label",
+    "proposition": "The enforce-version label pins the policy version used for enforcement. The enforce label selects the policy level, while audit-version and warn-version affect other modes.",
+    "sha256": "7791b8623b160c6fe0c7a8e464291cd5a11c4d47e211a074587cef18b0b4bdc9"
+  },
+  {
+    "questionId": "KCSA-FU-003",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "section": "RoleBinding referencing ClusterRole",
+    "proposition": "A RoleBinding grants the referenced permissions within its own namespace, even when it references a ClusterRole. A ClusterRoleBinding would be needed to grant that role across the cluster.",
+    "sha256": "600d08ea3c6a61b14b55442ad43bcfa8a08d3f76f57f6c14ed6a823836119f22"
+  },
+  {
+    "questionId": "KCSA-FU-004",
+    "source": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+    "section": "Both egress and ingress must allow connection",
+    "proposition": "The source Pod must be permitted to send the connection and the destination Pod must be permitted to receive it. NetworkPolicy evaluates those two directions independently.",
+    "sha256": "69ab373ccabdac30ced01df1d2a4e17e7ec65a00e28fe20ab02fe7038acc3a46"
+  },
+  {
+    "questionId": "KCSA-FU-005",
+    "source": "https://kubernetes.io/docs/concepts/configuration/secret/",
+    "section": "Secret as subPath volume mount",
+    "proposition": "A Secret mounted through subPath does not receive automatic updates. Ordinary Secret volume projections use an eventually consistent update mechanism, but that does not apply to subPath mounts.",
+    "sha256": "34eef8107730c24acdffce422a006d09aa22adbed84a4507cec5d2716781d9d0"
+  },
+  {
+    "questionId": "KCSA-TH-001",
+    "source": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+    "section": "Aggregate resource consumption per namespace",
+    "proposition": "ResourceQuota constrains aggregate resource consumption in a namespace, including requested CPU. LimitRange constrains individual objects or supplies defaults rather than setting the namespace total.",
+    "sha256": "17302132be7b1af3f8ab962b013371def8107ef212b11921c06a9330d3460ed8"
+  },
+  {
+    "questionId": "KCSA-TH-002",
+    "source": "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/",
+    "section": "Audit levels",
+    "proposition": "Metadata records attributes such as the requesting user and resource without either body. Request adds the request body, while None omits matching events.",
+    "sha256": "cc69991f27c2f8433b8cba8a5e89a4d06de5f09ba6c7f26d15426da5ecdbbf10"
+  },
+  {
+    "questionId": "KCSA-TH-003",
+    "source": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "section": "allowPrivilegeEscalation",
+    "proposition": "Setting allowPrivilegeEscalation to false controls the no_new_privs behavior. A read-only root filesystem restricts writes, and runAsNonRoot checks the starting user identity instead.",
+    "sha256": "0ae9b8c05c875283007642a69d39499fd7e7eb4fa8cf25e55c4116378c721f18"
+  },
+  {
+    "questionId": "KCSA-PL-001",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "SBOMs",
+    "proposition": "An SBOM inventories software components so they can be correlated with known vulnerabilities. A signature bundle supports integrity and provenance checks but is not a component inventory.",
+    "sha256": "1e9d3ef2cd356097c7f6108d4c1754c07c2eabe556e406265aebf3bcc981692a"
+  },
+  {
+    "questionId": "KCSA-PL-002",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Service Mesh",
+    "proposition": "A service mesh can encrypt communication between workloads. Circuit breaking and retries address resilience rather than confidentiality of traffic.",
+    "sha256": "b316ad35150f9c39c19d77344e94d5ac9b76acc9c35222242dfe16270783d1d7"
+  },
+  {
+    "questionId": "KCSA-PL-003",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Signing, Trust, and Integrity; Deploy",
+    "proposition": "Validation before an artifact is used belongs at deployment admission. Signing earlier in the build process does not replace checking the artifact against deployment policy.",
+    "sha256": "7d3588b5f556774e2a43b6e817cb1707f3abc0035785e4568cc246d48cf10eea"
+  },
+  {
+    "questionId": "KCSA-CF-001",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Threat Identification",
+    "proposition": "Repudiation concerns actions that cannot reliably be attributed or evidenced. Audit records help address it; tampering instead concerns unauthorized changes.",
+    "sha256": "1543740125495f3de7fe62d55e6f0de3323ba99500257c829824d534a1de0ee1"
+  },
+  {
+    "questionId": "KCSA-CF-002",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Regulatory Audits",
+    "proposition": "The CNCF whitepaper recommends evidence showing how applicable requirements are implemented, with automation and non-repudiation where possible. Performance and inventory records may contribute, but do not themselves establish that mapping.",
+    "sha256": "b4029b92045df55f2d42c222b6b4ca68064e6cb75d05e9a6a71ffcdda8f78e33"
+  }
+]

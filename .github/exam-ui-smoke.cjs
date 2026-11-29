@@ -21,6 +21,9 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
  for(const exam of registry){if(!exam)throw Error('Unknown exam');
   for(const theme of ['light','dark']){
    for(const device of ['desktop','mobile']){
+    await restart();
+    await (await fetch(base+exam.slug+'/dashboard')).text();
+    await sleep(3000);
     const ctx=await browser.newContext({viewport:device==='desktop'?{width:1215,height:790}:{width:384,height:640},deviceScaleFactor:device==='mobile'?2:1,colorScheme:theme});
     await ctx.addCookies([{name:'tt-cc',value:'US',url:base},{name:'tt-consent',value:'denied',url:base}]);
     await ctx.addInitScript(t=>localStorage.setItem('tigertest-theme',t),theme);
@@ -28,11 +31,15 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
     for(const route of [exam.landingPath,`${exam.slug}/dashboard`,device==='desktop'?`${exam.slug}/test/1`:`${exam.slug}/practice/1`]){
      const response=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(response.status()!==200)throw Error(route+' returned '+response.status());
      try{await page.waitForFunction(()=>['en','en-US'].includes(document.documentElement.lang),{},{timeout:60000});}catch(e){fs.writeFileSync(path.join(out,'failure.html'),await page.content());await page.screenshot({path:path.join(out,'failure.png')});throw e;} const language=await page.locator('html').getAttribute('lang'); if(!['en','en-US'].includes(language))throw Error('Expected English page '+route+': '+language); report.push({exam:exam.id,theme,device,route,status:response.status(),language});
+     await page.addStyleTag({content:'nextjs-portal{display:none!important}'});
      if(route===exam.landingPath){await page.locator('h1').waitFor();await page.screenshot({path:path.join(out,`${exam.id}-landing-${device}-${theme}.png`)});}
      if(route.endsWith('/dashboard')){
       await page.getByText('0/8',{exact:true}).waitFor({timeout:60000});
       await page.screenshot({path:path.join(out,`${exam.id}-dashboard-${device}-${theme}.png`)});
       report[report.length-1].freshProgress='0/8';
+      const stepCounts={training:await page.locator('[id^="training-"]').count(),tests:await page.locator('[id^="test-"]').count()};
+      if(stepCounts.training!==4||stepCounts.tests!==4)throw Error('Expected four training steps and four tests: '+JSON.stringify(stepCounts));
+      report[report.length-1].stepCounts=stepCounts;
      }
     }
     await page.waitForSelector('text=A)',{timeout:180000});await page.addStyleTag({content:'nextjs-portal{display:none!important}'});await sleep(1200);await page.evaluate(()=>document.activeElement?.blur());

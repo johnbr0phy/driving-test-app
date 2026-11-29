@@ -87,11 +87,11 @@ ROWS = [("Which platform capability coordinates collaboration, monitoring and im
  ('Which evidence shows that a booking tool actually changed the reservation system?',
   ['The model produced a natural-language confirmation',
    'The model selected the booking function and arguments',
-   'The application returned a successful execution result',
+   'The application confirmed that the reservation was created',
    'The function declaration described a booking operation'],
   'A declaration or selected call describes a possible action, and generated text alone is not proof of '
-  'execution. A successful result from the application establishes that the requested booking operation '
-  'ran.',
+  'execution. The application must report the completed reservation rather than merely acknowledge a '
+  'request.',
   'functions',
   'Application executes function; tool result returned to model'),
  ('A support process must follow explicitly defined conversational transitions. Which agent design most '
@@ -153,12 +153,12 @@ ROWS = [("Which platform capability coordinates collaboration, monitoring and im
   'and model parameters have separate roles.',
   'study',
   'p5 tooling: plugins'),
- ('A team needs a managed HTTPS endpoint for its application. Which Cloud Run resource fits?',
+ ('A team needs an autoscaling HTTPS endpoint for its application. Which Cloud Run resource fits?',
   ['Job', 'Worker pool', 'Instance', 'Service'],
-  'A Cloud Run service provides a reliable HTTPS endpoint. Jobs run work to completion, and worker '
-  'pools support background processing.',
+  'A Cloud Run service provides a reliable HTTPS endpoint with request-driven scaling. A Cloud Run '
+  'instance is a singleton runtime rather than a horizontally scaling service.',
   'cloudrun',
-  'Cloud Run services'),
+  'Services versus instances; autoscaling'),
  ('Which Google service supports functions triggered by Cloud Storage changes or Pub/Sub messages?',
   ['Cloud Run', 'Cloud SQL', 'Model Registry', 'Agent Search'],
   'Cloud Run functions can respond to asynchronous events including Cloud Storage changes and Pub/Sub '
@@ -275,12 +275,12 @@ ROWS = [("Which platform capability coordinates collaboration, monitoring and im
   'concerns deploying models without a managed API.',
   'orgmodels',
   'Model actions: predict, deploy, tune'),
- ('Who provides support for model-specific issues with a self-deployed partner model?',
-  ['The Cloud Marketplace billing team',
-   'The Cloud infrastructure operations team',
-   "The organization's Workspace administrator",
-   'The model partner'],
-  'Google directs model-specific support issues to the model partner, whose contact details appear in '
-  'the Model Garden card. Infrastructure or billing support has a different responsibility.',
+ ("Where does Google direct support requests about a self-deployed third-party model's own behavior?",
+  ['Google Cloud platform support',
+   'Cloud Marketplace support',
+   'The Model Garden community forum',
+   'The publisher listed on its model card'],
+  'For model-specific issues, Google directs customers to the partner and provides its support contact '
+  'information in the Model Garden card. This differs from platform or purchasing support.',
   'open-models',
   'Considerations: support provided directly by partner')]

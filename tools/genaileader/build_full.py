@@ -24,6 +24,11 @@ pilot_facts=json.loads((HERE/'fact-map.json').read_text())
 for qid,f in pilot_facts.items():
  assert facts[qid]['itemSha256']==f['itemSha256'],qid
  if 'supportingSources'in f:facts[qid]['supportingSources']=f['supportingSources']
+supplemental=HERE/'additional-sources.json'
+if supplemental.exists():
+ for qid,refs in json.loads(supplemental.read_text()).items():
+  assert qid in facts,qid
+  facts[qid]['supportingSources']=refs
 output=ROOT/'data/genaileader-questions.json' if args.release else HERE/'draft-bank.json'
 output.parent.mkdir(exist_ok=True)
 output.write_text(json.dumps(bank,indent=2,ensure_ascii=False)+'\n')

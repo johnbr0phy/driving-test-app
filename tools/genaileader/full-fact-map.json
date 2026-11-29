@@ -283,7 +283,7 @@
   "GAL-FUN-056": {
     "source": "search-details",
     "locator": "Personalized browse",
-    "itemSha256": "c6eb089be022540291d1f5d8d1e0f651224f3a9c5e57efc56ad3b238f65c7001"
+    "itemSha256": "79f85476f51950e1a81b600805d1343799e958a952dd2edfe4c4e91875926970"
   },
   "GAL-FUN-057": {
     "source": "study",
@@ -514,7 +514,13 @@
   "GAL-PLT-007": {
     "source": "study",
     "locator": "p6 Model Builder: fully custom with ML framework",
-    "itemSha256": "14ee0c003254e5dd82db93f6ff3816409412a146175bbd57924127e5b37a5173"
+    "itemSha256": "14ee0c003254e5dd82db93f6ff3816409412a146175bbd57924127e5b37a5173",
+    "supportingSources": [
+      {
+        "source": "tuning-api",
+        "locator": "Tuning API: submit dataset and tuning configuration; no custom training framework"
+      }
+    ]
   },
   "GAL-PLT-008": {
     "source": "gemma-card",
@@ -554,7 +560,7 @@
   "GAL-PLT-015": {
     "source": "functions",
     "locator": "Application executes function; tool result returned to model",
-    "itemSha256": "7e3ce9d2c700d02c34ab74b86e5fa3ecbedf057c553140d4acb88ba64361d697"
+    "itemSha256": "b49c03b40a028384be3409070c79d7a36e0cec78dad9d0577427c5c16366a19f"
   },
   "GAL-PLT-016": {
     "source": "study",
@@ -598,8 +604,8 @@
   },
   "GAL-PLT-024": {
     "source": "cloudrun",
-    "locator": "Cloud Run services",
-    "itemSha256": "b1d77bece73c7630fd7d319f28e8792ec185fe59973da69b85c25717e3e8c202"
+    "locator": "Services versus instances; autoscaling",
+    "itemSha256": "a4679fd153aea99d27804c14cefd6581d96102376cb0a75b6867f570024c50f8"
   },
   "GAL-PLT-025": {
     "source": "cloudrun",
@@ -679,7 +685,7 @@
   "GAL-PLT-040": {
     "source": "open-models",
     "locator": "Considerations: support provided directly by partner",
-    "itemSha256": "2ee5dde6f66166969e9541152aa7549b08bc5133a2fe40e1b6f61c502e0635bc"
+    "itemSha256": "334613e53b364fafae7f32d3b78d1a12f102182d0df0c758304fdb3954095d88"
   },
   "GAL-PRM-001": {
     "source": "glossary",
@@ -734,7 +740,7 @@
   "GAL-PRM-011": {
     "source": "prompting",
     "locator": "Structure: ordering, labeling and delimiters",
-    "itemSha256": "9aff8e82ecb466797c90a139c6305e0dbda12dc3a4ddd5e09be70e9d01c227dc"
+    "itemSha256": "156e69970711ee7f42c331a49e4137395ebc924b6ffdd4d3c9adf00be314b8e9"
   },
   "GAL-PRM-012": {
     "source": "prompting",
@@ -779,7 +785,7 @@
   "GAL-PRM-020": {
     "source": "prompting",
     "locator": "Sample prompt template",
-    "itemSha256": "01a58499148a0312f999645d48334562b8c02840ea8e1774179b3ee03e3d0683"
+    "itemSha256": "e255e4b7e6b690320e0376b934243cfa770ccc7ad47005d20bb95559545b7307"
   },
   "GAL-QUA-001": {
     "source": "rag",
@@ -793,13 +799,13 @@
   },
   "GAL-QUA-003": {
     "source": "grounding",
-    "locator": "Grounding with Agent Search and RAG Engine",
-    "itemSha256": "0d81aa141629f4eadb70206786bd8c5c45a8b165776bec0fdbc337462bf6c7ec"
+    "locator": "Grounding with Agent Search",
+    "itemSha256": "cd39281883c2b989990f41274b1c439bc4eb464296487bbb948d2d7592b27930"
   },
   "GAL-QUA-004": {
     "source": "grounding",
     "locator": "Grounding with Google Search",
-    "itemSha256": "332a59d615490424208cdb2bc39c7b4799bfe07919cff4c233fddcf3c9c730ef"
+    "itemSha256": "dff67c3e3a288cfef0d8bde3db415aecb1737316d69a8baf1e75cc0c370c4f97"
   },
   "GAL-QUA-005": {
     "source": "rag",
@@ -813,8 +819,8 @@
   },
   "GAL-QUA-007": {
     "source": "rag",
-    "locator": "Data transformation; embedding; retrieval",
-    "itemSha256": "edb42f8c447aceb59e02cebb5dd0b6636ebc0a389edd88b45ef572da1f2d5970"
+    "locator": "Data transformation: chunking",
+    "itemSha256": "bfcd8d9c7cd6b98d55cba76cbcec83a9650c1ef869075705e7c8a2447cba4453"
   },
   "GAL-QUA-008": {
     "source": "glossary",
@@ -824,27 +830,27 @@
   "GAL-QUA-009": {
     "source": "study",
     "locator": "p9 knowledge cutoff",
-    "itemSha256": "87955eefab4871f3be624e62322fcf1191220126f98e7c50d1adef4dfd6b81a1"
+    "itemSha256": "59304337d09971c753cdf54bea5fe1693f490f8d115bc0ffc4e8a697d2a5c540"
   },
   "GAL-QUA-010": {
     "source": "study",
     "locator": "p9 hallucinations",
-    "itemSha256": "2ee198434a7021ea4d2abaf6370f44d9e1885b65efa62283c1b0f805626b847b"
+    "itemSha256": "239322d254ba96c4fb158c0ce5d21fb24d1a91f94a6aa32160f7f1796b3dcbf3"
   },
   "GAL-QUA-011": {
     "source": "study",
     "locator": "p9 edge cases",
-    "itemSha256": "295443b0c5e50565de2d1f12cdcdc9c2f822b57892cfc3bb005c249c05f078e1"
+    "itemSha256": "c5ce8075856fc06bd6582f74aa09507b5528d941ac1122a1454ef835dccb344f"
   },
   "GAL-QUA-012": {
     "source": "study",
-    "locator": "p9 sensitive applications and high-risk decisions",
-    "itemSha256": "94a77f37b165ff4ec88b256a9c935b3e39d97db7bb4c23271bcdaee505f89677"
+    "locator": "p9 Humans in the loop; high-risk decisions",
+    "itemSha256": "9d7a6f852c90ea3aaf1e2ff8eb414169f36efe098b0e1170030cdd8b10eed62d"
   },
   "GAL-QUA-013": {
     "source": "study",
-    "locator": "p9 pre-generation and post-generation review",
-    "itemSha256": "7aac02830818e573ddec105f7e30e10601deee8113a7e79ee2027783b6650349"
+    "locator": "p9 post-generation review",
+    "itemSha256": "d5ed77b3f96c27b4774ace7f14255aeda784950dfb139b173eea3a911e46b133"
   },
   "GAL-QUA-014": {
     "source": "eval-metrics",
@@ -858,13 +864,13 @@
   },
   "GAL-QUA-016": {
     "source": "eval-metrics",
-    "locator": "Static rubrics",
-    "itemSha256": "c44f5062d9eacc6f3c941aad946e3f7d0a6a582343e043b525501eecc5991272"
+    "locator": "Static rubrics; adaptive rubrics",
+    "itemSha256": "2d2fe5ff35f3c3e4aa6c9d4b5b2794b19cd5cfca62563dd70dbebdebc63ac6de"
   },
   "GAL-QUA-017": {
     "source": "evaluation",
     "locator": "Custom functions",
-    "itemSha256": "b8e04ccd0575ef8acc09ebe4b1e6056d8156afd1de55e197a22bd8903a96333f"
+    "itemSha256": "0db24581e21ac3a89025671b084e10795894f5bfa236fc63ace635af5f6afa56"
   },
   "GAL-QUA-018": {
     "source": "evaluation",
@@ -873,13 +879,13 @@
   },
   "GAL-QUA-019": {
     "source": "study",
-    "locator": "p9 drift monitoring",
-    "itemSha256": "9e225108713ed02ee451a8b5c6c374bc81d99a0732ab34ef209bd25276ed6925"
+    "locator": "p9 Drift monitoring",
+    "itemSha256": "a8956dec7a12a486139f0b9952ee2361595f75345baa2ee08afa63d8af067876"
   },
   "GAL-QUA-020": {
     "source": "evaluation",
-    "locator": "Use cases: compare models on specific tasks and criteria",
-    "itemSha256": "a6ca3842abacc70c3f5da3b4ca8b9d38031b67450e14d65306c8f6dcce86a8e5"
+    "locator": "Evaluation dataset generation: production logs",
+    "itemSha256": "37d98962ab7ff7590b1d6c3963755c38f299a497b4209e351f22840873c56897"
   },
   "GAL-BUS-001": {
     "source": "privacy",
@@ -919,17 +925,17 @@
   "GAL-BUS-004": {
     "source": "study",
     "locator": "p10 top-down and bottom-up strategy",
-    "itemSha256": "34396f8b03127266fa5bb0932bb605189a8d13135ef2137d62b0328dd5e114dc"
+    "itemSha256": "d0ae727d4609ff9835e52a57c547e04f2cc1f1cad9ea6de167dea037a75ba772"
   },
   "GAL-BUS-005": {
     "source": "business-usecase",
-    "locator": "Business goal and success criteria",
-    "itemSha256": "3bfc22a79299e15ecdf60ccddf77221b2b8e38c11193d94fc3d0db2532eedc0a"
+    "locator": "Business goal and success criteria: direct financial gains",
+    "itemSha256": "711de22b7cafcbd5433ae80e645378109415fbac4bfbfdfd2ef3c5b455bab12d"
   },
   "GAL-BUS-006": {
-    "source": "study",
-    "locator": "p10 needs: scale",
-    "itemSha256": "bbf6aa9c178492c27b9089520c6a135fdedc6f1fc5bc1605a734db33c06e7f6f"
+    "source": "business-usecase",
+    "locator": "Type of AI/ML: determine whether AI is required",
+    "itemSha256": "ee1810ebdba754e4a9fd709224d72577f4350527078fe625606be3b392e219f4"
   },
   "GAL-BUS-007": {
     "source": "study",
@@ -958,13 +964,13 @@
   },
   "GAL-BUS-012": {
     "source": "business-usecase",
-    "locator": "Success criteria: employee efficiency and operational metrics",
-    "itemSha256": "29acdf042a19a1d64d909453ead0336f041109ef67075aa40260323455cf1968"
+    "locator": "Operational efficiency; employee working hours",
+    "itemSha256": "01a7d5f4d6ba2ffdbd6ae8f2cc9eb7f6e60de54f44f55ddcffd288d80c2fb7ff"
   },
   "GAL-BUS-013": {
     "source": "business-strategy",
-    "locator": "Baseline of current metrics before release",
-    "itemSha256": "7237957f2f73d016bbeb47d7c155f26b37b39ee24549ac3a9c2121e646661a86"
+    "locator": "Baseline current metrics before release",
+    "itemSha256": "b9773b055085635c0cb2cb3cedba5ca1da96d68d883e927222a9d1d1170a7b32"
   },
   "GAL-BUS-014": {
     "source": "business-usecase",
@@ -978,8 +984,8 @@
   },
   "GAL-BUS-016": {
     "source": "study",
-    "locator": "p10 responsible AI throughout the lifecycle",
-    "itemSha256": "be93de07f39561acbcfafa81af84a6be22e7c4d7a27a9323e0afe267c776e448"
+    "locator": "p10 Responsible AI and Secure AI; p9 Fairness",
+    "itemSha256": "e81143b3fbcd3e4b15b7b127a3f7f04ccb23f3c94560f82ae7bbbf0d25ea7e23"
   },
   "GAL-BUS-017": {
     "source": "ai-governance",
@@ -998,8 +1004,8 @@
   },
   "GAL-BUS-020": {
     "source": "privacy",
-    "locator": "One-way and two-way tokens",
-    "itemSha256": "847d5ac33200d97ddce024a7193e17be466fff5e3d900f223b5f18d83b3e470b"
+    "locator": "Supported cryptographic methods: deterministic encryption",
+    "itemSha256": "415a3d071e4e91f34645e3482578ffdb5556e61d7295e1c14656e72353809ef2"
   },
   "GAL-BUS-021": {
     "source": "privacy",
@@ -1008,13 +1014,13 @@
   },
   "GAL-BUS-022": {
     "source": "iam-secure",
-    "locator": "Least privilege",
-    "itemSha256": "582b16ad7b150fa23c490b51bb1416e62a28ff6009c7d1412d1a94f331b13283"
+    "locator": "Use limited predefined or custom roles; custom roles",
+    "itemSha256": "5666afafb0807a498b899d38bffb8849181d82f7b31a96ff859c5edd47cf27a9"
   },
   "GAL-BUS-023": {
     "source": "iam",
-    "locator": "Principals: workloads and human users",
-    "itemSha256": "2b388f069c2f0a23bbd2c61baae94ae63fff74d6403dc129ef1358f0a03aa059"
+    "locator": "Principals: human users and workloads",
+    "itemSha256": "c637959225ee0b1fef9fc140d0bab489bc139f0b26099eaa30824c61923177b5"
   },
   "GAL-BUS-024": {
     "source": "iam",
@@ -1023,8 +1029,8 @@
   },
   "GAL-BUS-025": {
     "source": "saif",
-    "locator": "Expand strong security foundations to the AI ecosystem",
-    "itemSha256": "288564f71312c13ccdadb4e82c3e02c47e67c697843d1978a4e21fe86d9cc0b6"
+    "locator": "Harmonize platform-level controls",
+    "itemSha256": "522ea9d645431e83db6ef24dda39d888e4ba7a12bb001faa5b846ce89945f3de"
   },
   "GAL-BUS-026": {
     "source": "saif",
@@ -1033,8 +1039,8 @@
   },
   "GAL-BUS-027": {
     "source": "saif",
-    "locator": "Adapt controls to adjust mitigations and create faster feedback loops",
-    "itemSha256": "024a2d5a52c4253d0eb6438ed2f8059f2b4191aa09ddf2ccdc8a5338168aef6b"
+    "locator": "Contextualize AI system risks in surrounding business processes",
+    "itemSha256": "4760586bc68c8fd326586f3e45754e422ce1a0b41c73f84e7df0d83ff8fe026b"
   },
   "GAL-BUS-028": {
     "source": "glossary",

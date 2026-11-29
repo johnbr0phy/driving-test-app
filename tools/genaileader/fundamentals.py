@@ -1,11 +1,11 @@
-"""Original fundamentals rows repaired against independent exact-item findings."""
+"""Original fundamentals with independently reviewed repairs."""
 ROWS = [('Which relationship between artificial intelligence and machine learning is correct?',
   ['AI is a subset of machine learning',
    'AI and machine learning are disjoint fields',
    'Machine learning is a subset of AI',
    'Machine learning and AI have identical scope'],
-  'Machine learning is one approach within the broader AI field. AI also encompasses approaches that do not '
-  'learn their behavior from training examples.',
+  'Machine learning is one approach within the broader AI field. AI also encompasses approaches that do '
+  'not learn their behavior from training examples.',
   'study',
   'p3 AI and machine learning'),
  ('Which architectural feature makes a neural network a deep-learning model?',
@@ -13,8 +13,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'A continuously refreshed source database',
    'A mixture of text and image inputs',
    'Multiple layers learning representations'],
-  'Deep learning uses neural networks with many layers. Dataset freshness, input modalities and the number '
-  'of labels do not by themselves establish this architecture.',
+  'Deep learning uses neural networks with many layers. Dataset freshness, input modalities and the '
+  'number of labels do not by themselves establish this architecture.',
   'study',
   'p3 deep learning'),
  ('Which task can a discriminative model perform even when its target is not a category?',
@@ -31,8 +31,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    "Determining a request's intended meaning",
    'Writing a summary of a meeting',
    'Composing a new product description'],
-  'Natural language understanding determines the intent of spoken or written language. Drafting, composing '
-  'and summarizing produce language instead of identifying that intent.',
+  'Natural language understanding determines the intent of spoken or written language. Drafting, '
+  'composing and summarizing produce language instead of identifying that intent.',
   'glossary',
   'natural language processing; natural language understanding'),
  ('Which training arrangement is supervised learning?',
@@ -49,8 +49,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    "The model's overall evaluation accuracy",
    'The number of classes in the training set',
    'A probability used in the class decision'],
-  'Logistic regression generates a probability between zero and one that a system typically maps to a class '
-  "prediction. One prediction probability is not the model's aggregate accuracy.",
+  'Logistic regression generates a probability between zero and one that a system typically maps to a '
+  "class prediction. One prediction probability is not the model's aggregate accuracy.",
   'glossary',
   'regression model: logistic regression probability'),
  ('A support model assigns requests to billing, delivery or returns. What is its predicted output type?',
@@ -73,8 +73,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'A business taxonomy applied by annotators',
    'Structure already present in unlabeled examples',
    'Final outcomes collected after model deployment'],
-  'Self-supervised methods create surrogate labels from unlabeled examples. This distinguishes the approach '
-  'from requiring a person to supply each training label.',
+  'Self-supervised methods create surrogate labels from unlabeled examples. This distinguishes the '
+  'approach from requiring a person to supply each training label.',
   'glossary',
   'self-supervised learning'),
  ("A simulation scores how well an agent's action serves its objective. What is this numerical feedback "
@@ -89,17 +89,18 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'A scanned image of each handwritten receipt',
    'An audio explanation of each transaction',
    'A paragraph describing each customer visit'],
-  'Structured data follows an organized representation such as fields in a relational table. The subject '
-  'matter being sales does not make a recording or narrative structured.',
+  'Structured data follows an organized representation such as fields in a relational table. The '
+  'subject matter being sales does not make a recording or narrative structured.',
   'study',
   'p4 structured and unstructured data'),
- ('Which part of a support archive remains unstructured even when its file names follow a fixed convention?',
+ ('Which part of a support archive remains unstructured even when its file names follow a fixed '
+  'convention?',
   ['A table of message arrival timestamps',
    'The free-form content of voice recordings',
    'A column of customer account identifiers',
    'The enumerated status field for each case'],
-  'A regular file-naming scheme does not impose a relational structure on the recorded speech itself. The '
-  'voice content remains unstructured data.',
+  'A regular file-naming scheme does not impose a relational structure on the recorded speech itself. '
+  'The voice content remains unstructured data.',
   'study',
   'p4 data types'),
  ('Which field represents a category rather than a measured numerical quantity?',
@@ -107,39 +108,39 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Trip duration in minutes',
    'Delivery service tier',
    'Invoice value in dollars'],
-  'A service tier is a named class. Mass, duration and monetary value describe quantities whose numerical '
-  'relationships have meaning.',
+  'A service tier is a named class. Mass, duration and monetary value describe quantities whose '
+  'numerical relationships have meaning.',
   'glossary',
   'categorical data; numerical data'),
- ('A customer identifier contains digits. Which test determines whether it should be treated as numerical '
-  'data?',
+ ('A customer identifier contains digits. Which test determines whether it should be treated as '
+  'numerical data?',
   ['Whether its characters can be parsed as digits',
    'Whether its distinct values fit in a database',
    'Whether it can be sorted into ascending order',
    'Whether arithmetic differences express a quantity'],
-  'Numeric-looking identifiers can be categorical. Numerical data has meaningful quantitative relationships; '
-  'parsing or sorting digit strings does not establish that meaning.',
+  'Numeric-looking identifiers can be categorical. Numerical data has meaningful quantitative '
+  'relationships; parsing or sorting digit strings does not establish that meaning.',
   'glossary',
   'numerical data: numeric-looking categorical identifiers'),
- ('A classifier produces predictions for unlabeled cases. What additional information is needed to measure '
-  'their accuracy?',
+ ('A classifier produces predictions for unlabeled cases. What additional information is needed to '
+  'measure their accuracy?',
   ['The actual outcomes for those cases',
    'The confidence attached to each prediction',
    'The average prediction response time',
    'The frequency of each predicted category'],
-  'Accuracy compares predictions with actual outcomes. Confidence scores and predicted category frequencies '
-  'do not supply the missing ground truth for unlabeled cases.',
+  'Accuracy compares predictions with actual outcomes. Confidence scores and predicted category '
+  'frequencies do not supply the missing ground truth for unlabeled cases.',
   'glossary',
   'unlabeled example; accuracy; ground truth'),
  ('Required delivery dates are blank in many otherwise correct records. Which data-quality dimension is '
   'affected most directly?',
   ['Consistency', 'Completeness', 'Relevance', 'Accuracy'],
-  'Completeness concerns whether needed information is present. A missing date is a completeness problem '
-  'even when the values that are present are accurate.',
+  'Completeness concerns whether needed information is present. A missing date is a completeness '
+  'problem even when the values that are present are accurate.',
   'study',
   'p4 quality data'),
- ('Weight records use kilograms and pounds. Which transformation produces consistent measurements before '
-  'combining them?',
+ ('Weight records use kilograms and pounds. Which transformation produces consistent measurements '
+  'before combining them?',
   ['Rename both unit labels without changing values',
    'Round all values to the same decimal precision',
    'Convert values and record one shared unit',
@@ -148,24 +149,25 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
   'rounding or sorting alone does not reconcile kilograms and pounds.',
   'study',
   'p4 consistent data and preparation'),
- ('A model for current online support uses complete, accurate records from an unrelated sales process. Which '
-  'dimension needs attention?',
+ ('A model for current online support uses complete, accurate records from an unrelated sales process. '
+  'Which dimension needs attention?',
   ['Completeness', 'Consistency', 'Accessibility', 'Relevance'],
-  'Quality data must fit the intended purpose. Completeness and accuracy do not establish that records from '
-  'a different process are relevant to the target use.',
+  'Quality data must fit the intended purpose. Completeness and accuracy do not establish that records '
+  'from a different process are relevant to the target use.',
   'study',
   'p4 quality data: relevant'),
- ('A supplier ledger records a verified price incorrectly in every system. Which quality problem remains?',
+ ('A supplier ledger records a verified price incorrectly in every system. Which quality problem '
+  'remains?',
   ['Accuracy', 'Accessibility', 'Consistency', 'Completeness'],
-  'A consistently repeated incorrect value is still inaccurate. Agreement between systems does not establish '
-  'that the recorded value matches reality.',
+  'A consistently repeated incorrect value is still inaccurate. Agreement between systems does not '
+  'establish that the recorded value matches reality.',
   'study',
   'p4 quality data: accurate and consistent'),
  ('A dataset is complete and correct, but the team cannot obtain it in a usable format. Which quality '
   'dimension is missing?',
   ['Consistency', 'Accessibility', 'Relevance', 'Accuracy'],
-  'Accessibility includes availability and usability in an appropriate format. A dataset can be correct and '
-  'complete yet remain inaccessible for the intended workflow.',
+  'Accessibility includes availability and usability in an appropriate format. A dataset can be correct '
+  'and complete yet remain inaccessible for the intended workflow.',
   'study',
   'p4 accessible data'),
  ('Which activity is data ingestion in an ML pipeline?',
@@ -180,8 +182,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
  ('A team standardizes date formats and removes duplicate records. Which ML lifecycle activity is it '
   'performing?',
   ['Model deployment', 'Model evaluation', 'Model training', 'Data preparation'],
-  'Preparation cleans and transforms collected records into a usable representation. These changes concern '
-  'data rather than learning weights or serving predictions.',
+  'Preparation cleans and transforms collected records into a usable representation. These changes '
+  'concern data rather than learning weights or serving predictions.',
   'study',
   'p4 data preparation'),
  ('During supervised model training, what does loss measure?',
@@ -189,8 +191,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'How many parameters the model contains',
    'How long an inference request takes',
    'How many examples are stored in the dataset'],
-  'Loss measures the discrepancy between a prediction and its target label during supervised training. Model '
-  'size, latency and dataset count describe different quantities.',
+  'Loss measures the discrepancy between a prediction and its target label during supervised training. '
+  'Model size, latency and dataset count describe different quantities.',
   'glossary',
   'loss'),
  ('What is the purpose of model deployment?',
@@ -198,8 +200,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Make a trained model available for use',
    'Measure error on a validation sample',
    'Transform raw records into features'],
-  'Deployment makes the trained model usable by its intended application or users. Training, evaluation and '
-  'data preparation have different lifecycle purposes.',
+  'Deployment makes the trained model usable by its intended application or users. Training, evaluation '
+  'and data preparation have different lifecycle purposes.',
   'study',
   'p4 model deployment'),
  ('Which responsibility falls within model management?',
@@ -207,14 +209,14 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Transform raw records into training features',
    'Monitor performance and manage model revisions',
    "Calculate a candidate model's validation score"],
-  'Model management maintains models across their operational life. Ingestion, preparation and evaluation '
-  'have distinct roles in the lifecycle.',
+  'Model management maintains models across their operational life. Ingestion, preparation and '
+  'evaluation have distinct roles in the lifecycle.',
   'study',
   'p4 model management; p9 performance tracking and versioning'),
  ('A deployed model assigns a category to a new request. What is this operation called?',
   ['Fine-tuning', 'Pretraining', 'Validation', 'Inference'],
-  'Inference applies a trained model to an input to produce a prediction. Fine-tuning and pretraining change '
-  'learned behavior; validation evaluates a candidate model.',
+  'Inference applies a trained model to an input to produce a prediction. Fine-tuning and pretraining '
+  'change learned behavior; validation evaluates a candidate model.',
   'glossary',
   'inference'),
  ('Which workload is a suitable example of offline inference?',
@@ -222,8 +224,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Selecting a response to a live chat message',
    'Scoring a purchase before its checkout completes',
    'Producing captions during a live conversation'],
-  'Offline inference computes predictions in advance and stores them for later use. A request that needs a '
-  'new result during the interaction instead calls for online inference.',
+  'Offline inference computes predictions in advance and stores them for later use. A request that '
+  'needs a new result during the interaction instead calls for online inference.',
   'glossary',
   'offline inference; static inference; online inference'),
  ('A team repeatedly compares model versions before final testing. Which dataset should support that '
@@ -232,8 +234,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'A separate validation set',
    'The eventual production request log',
    'A combined training and test set'],
-  'The validation set supports initial and repeated evaluation while selecting a model. The final test set '
-  'should remain separate so it can provide a less biased final assessment.',
+  'The validation set supports initial and repeated evaluation while selecting a model. The final test '
+  'set should remain separate so it can provide a less biased final assessment.',
   'glossary',
   'validation set; test set'),
  ('Why keep final test examples out of both training and model-selection decisions?',
@@ -241,8 +243,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'To make the examples independent of the task',
    'To preserve a less biased final evaluation',
    'To replace the need for a validation set'],
-  'The test set is only indirectly associated with training and provides a less biased evaluation. Reusing '
-  'it to train or choose the model undermines that separation.',
+  'The test set is only indirectly associated with training and provides a less biased evaluation. '
+  'Reusing it to train or choose the model undermines that separation.',
   'glossary',
   'test set'),
  ('Which evaluation pattern is evidence of overfitting?',
@@ -250,9 +252,9 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Similar low error on training and unseen examples',
    'Low validation error but slow prediction responses',
    'Low training error but high error on unseen examples'],
-  'Overfitting means fitting training patterns that do not generalize well. The gap between strong training '
-  'performance and poor unseen performance is the relevant evidence, rather than latency or uniformly poor '
-  'learning.',
+  'Overfitting means fitting training patterns that do not generalize well. The gap between strong '
+  'training performance and poor unseen performance is the relevant evidence, rather than latency or '
+  'uniformly poor learning.',
   'glossary',
   'overfitting'),
  ('Which characteristic particularly distinguishes a foundation model from a model built for one narrow '
@@ -270,8 +272,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'They are a language-focused type of foundation model',
    'They are deployment services that host foundation models',
    'They are retrieval indexes used by foundation models'],
-  'An LLM is a type of foundation model focused on language. A deployment service or retrieval index may '
-  'support an application but is not that learned model category.',
+  'An LLM is a type of foundation model focused on language. A deployment service or retrieval index '
+  'may support an application but is not that learned model category.',
   'study',
   'p3 LLM and foundation models'),
  ('Which process is characteristic of diffusion-based image generation?',
@@ -279,8 +281,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Decode a compressed representation in one pass',
    'Progressively denoise a sampled representation',
    'Compose an image from retrieved reference patches'],
-  'Diffusion generation progressively denoises a starting representation. The alternatives describe other '
-  'possible generation approaches rather than the defining diffusion mechanism.',
+  'Diffusion generation progressively denoises a starting representation. The alternatives describe '
+  'other possible generation approaches rather than the defining diffusion mechanism.',
   'diffusion',
   'section2.2 diffusion models'),
  ('What does prompt tuning learn while the underlying model parameters remain frozen?',
@@ -292,10 +294,11 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
   'manually editing text instructions or updating the underlying model weights.',
   'glossary',
   'prompt tuning'),
- ('Which Google model family is positioned for conversational assistance and multimodal question answering?',
+ ('Which Google model family is positioned for conversational assistance and multimodal question '
+  'answering?',
   ['Gemini', 'Imagen', 'Veo', 'Cloud Translation'],
-  'Gemini supports multimodal understanding, conversation, content creation and question answering. Imagen '
-  'and Veo focus on image and video generation respectively.',
+  'Gemini supports multimodal understanding, conversation, content creation and question answering. '
+  'Imagen and Veo focus on image and video generation respectively.',
   'study',
   'p4 Google model families'),
  ("Which requested deliverable matches Imagen's core generative capability?",
@@ -303,14 +306,14 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'An illustration based on a written brief',
    'A video sequence continuing a still image',
    'A structured extraction of invoice fields'],
-  'Imagen generates images from text descriptions. Speech synthesis, video generation and document field '
-  'extraction are different capabilities.',
+  'Imagen generates images from text descriptions. Speech synthesis, video generation and document '
+  'field extraction are different capabilities.',
   'study',
   'p4 Imagen'),
  ('A team has a still image and wants to generate moving content from it. Which family fits?',
   ['Gemma', 'Imagen', 'Veo', 'Cloud Vision'],
-  'Veo supports video generation from text descriptions or still images. Cloud Vision analyzes images rather '
-  'than generating the requested video.',
+  'Veo supports video generation from text descriptions or still images. Cloud Vision analyzes images '
+  'rather than generating the requested video.',
   'study',
   'p4 Veo; p7 Cloud Vision'),
  ('A service accepts photographs and produces captions. Which pairing correctly describes its input and '
@@ -319,31 +322,33 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Image input and image output',
    'Text input and text output',
    'Image input and text output'],
-  'A photograph is an image input and a caption is text output. Input modality and output modality must be '
-  'assessed separately when selecting a model.',
+  'A photograph is an image input and a caption is text output. Input modality and output modality must '
+  'be assessed separately when selecting a model.',
   'study',
   'p10 modality'),
  ('Which model-performance measure captures the delay a user experiences before receiving a response?',
   ['Latency', 'Throughput', 'Availability', 'Accuracy'],
-  'Latency measures response delay. Throughput concerns the volume handled, availability concerns whether '
-  'the service can be used, and accuracy concerns the correctness of outputs.',
+  'Latency measures response delay. Throughput concerns the volume handled, availability concerns '
+  'whether the service can be used, and accuracy concerns the correctness of outputs.',
   'study',
   'p10 latency and performance'),
- ("Two models meet the task's quality and speed requirements. Which measure helps compare their operating "
-  'efficiency?',
+ ("Two models meet the task's quality and speed requirements. Which measure helps compare their "
+  'operating efficiency?',
   ['Total parameter count alone',
    'Cost of serving the expected workload',
    'Number of original training documents',
    'Maximum context-window capacity'],
-  'Cost must be assessed against the actual workload after required performance is established. Size and '
-  'context capacity can influence selection but are not themselves the cost of operating that workload.',
+  'Cost must be assessed against the actual workload after required performance is established. Size '
+  'and context capacity can influence selection but are not themselves the cost of operating that '
+  'workload.',
   'study',
   'p10 performance and cost'),
- ('During demand peaks, a model service stops accepting requests. Which selection criterion was inadequately '
-  'verified?',
+ ('During demand peaks, a model service stops accepting requests. Which selection criterion was '
+  'inadequately verified?',
   ['Output accuracy', 'Context capacity', 'Availability under load', 'Input modality'],
-  "Availability and reliability concern dependable operation, including under the expected load. A model's "
-  'content quality or supported input types cannot establish whether the service remains reachable.',
+  'Availability and reliability concern dependable operation, including under the expected load. A '
+  "model's content quality or supported input types cannot establish whether the service remains "
+  'reachable.',
   'study',
   'p10 availability and reliability'),
  ('Which change primarily tests the scalability of an AI deployment?',
@@ -367,12 +372,12 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Observe results and choose further actions toward a goal',
    'Rank a proposed answer against a reference response',
    'Generate several independent drafts of the same text'],
-  'An agent can observe, reason and act repeatedly toward a goal. Producing or rating isolated responses '
-  'does not by itself establish that ongoing control loop.',
+  'An agent can observe, reason and act repeatedly toward a goal. Producing or rating isolated '
+  'responses does not by itself establish that ongoing control loop.',
   'study',
   'p6 agent and reasoning loop'),
- ('Which layer supplies deployment tools and data-management APIs that connect models with applications and '
-  'agents?',
+ ('Which layer supplies deployment tools and data-management APIs that connect models with applications '
+  'and agents?',
   ['Physical infrastructure', 'User-facing application', 'AI platform', 'Training dataset'],
   'The platform layer supplies APIs, data management and deployment tooling, bridging models and agents '
   'while simplifying infrastructure complexity.',
@@ -380,7 +385,10 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
   'p4 platform layer'),
  ('An AI application calls a learned algorithm to produce responses. Which landscape component is that '
   'algorithm?',
-  ['The user interface', 'The storage infrastructure', 'The deployment platform', 'The generative model'],
+  ['The user interface',
+   'The storage infrastructure',
+   'The deployment platform',
+   'The generative model'],
   'The model is the trained algorithm that learns patterns and generates responses. The application and '
   'platform call or manage it rather than being that learned component.',
   'study',
@@ -390,8 +398,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'A customer-facing chat screen',
    'A reusable meeting-summary template',
    'A generated product description'],
-  'Infrastructure supplies core compute and storage resources for models and training data. User interfaces '
-  'and generated content belong to different parts of the system.',
+  'Infrastructure supplies core compute and storage resources for models and training data. User '
+  'interfaces and generated content belong to different parts of the system.',
   'study',
   'p4 infrastructure layer'),
  ('Which output demonstrates a generative capability beyond assigning a predefined class?',
@@ -399,21 +407,22 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'A new description tailored to product details',
    'A risk category selected from three levels',
    'A language label assigned to a document'],
-  'A generative model can produce new content rather than only assigning a predefined category. Classifying '
-  'tickets, risks or languages selects labels instead of composing the requested description.',
+  'A generative model can produce new content rather than only assigning a predefined category. '
+  'Classifying tickets, risks or languages selects labels instead of composing the requested '
+  'description.',
   'study',
   'p3 create new content'),
  ('A summary restates source ideas in newly composed sentences. Which summarization method is this?',
   ['Extractive summarization', 'Keyword extraction', 'Abstractive summarization', 'Document indexing'],
-  'Abstractive summarization generates new sentences expressing the main points. Extractive summarization '
-  'selects important source sentences rather than composing the summary in new wording.',
+  'Abstractive summarization generates new sentences expressing the main points. Extractive '
+  'summarization selects important source sentences rather than composing the summary in new wording.',
   'summarization',
   'How it works: extractive and abstractive summarization'),
- ('A discovery feed recommends content before the user enters a search query. Which capability supports this '
-  'experience?',
-  ['Exact-title matching', 'Query spelling correction', 'Search-result summarization', 'Personalized browse'],
-  'Personalized browse provides relevant results without a specific search query, using context and '
-  'navigation patterns. The other capabilities act on a query or its search results.',
+ ("Which content-discovery capability uses a visitor's context and navigation patterns to tailor a "
+  'feed?',
+  ['Chronological sorting', 'Global popularity ranking', 'Editorial curation', 'Personalized browse'],
+  'Personalized browse uses context and navigation patterns to present relevant content. Chronology, '
+  'overall popularity and editorial choices are different ways to organize a feed.',
   'search-details',
   'Personalized browse'),
  ('Which part of a routine request workflow is automation, rather than an advisory output?',
@@ -421,8 +430,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Drafting a possible response for a person to consider',
    'Suggesting a sequence of follow-up tasks',
    'Explaining the reason for the recommended handoff'],
-  'Automation performs a task in the workflow. A draft, suggestion or explanation can support the person '
-  'without itself executing the next process step.',
+  'Automation performs a task in the workflow. A draft, suggestion or explanation can support the '
+  'person without itself executing the next process step.',
   'study',
   'p3 automate; functions taking action'),
  ('Which dataset best matches the initial pretraining stage of a general-purpose foundation model?',
@@ -430,8 +439,9 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'A large corpus covering varied subjects',
    'A small set of corrected application replies',
    'A narrow collection of domain demonstrations'],
-  'Initial pretraining uses broad data to establish general capability. Domain demonstrations and corrected '
-  'application replies instead suit narrower adaptation, while held-out data is reserved for evaluation.',
+  'Initial pretraining uses broad data to establish general capability. Domain demonstrations and '
+  'corrected application replies instead suit narrower adaptation, while held-out data is reserved for '
+  'evaluation.',
   'glossary',
   'pre-training; fine-tuning'),
  ('Which adaptation performs additional training on a pretrained model for a specialized task?',
@@ -440,8 +450,8 @@ ROWS = [('Which relationship between artificial intelligence and machine learnin
    'Fine-tuning the model on task data',
    'Changing the maximum response-token setting'],
   'Fine-tuning is further task-specific training of a pretrained model. Runtime retrieval, in-context '
-  'demonstrations and output limits change the request or generation controls without themselves performing '
-  'this training.',
+  'demonstrations and output limits change the request or generation controls without themselves '
+  'performing this training.',
   'glossary',
   'fine-tuning'),
  ('Which value is normally learned during model training rather than chosen as a training setting?',

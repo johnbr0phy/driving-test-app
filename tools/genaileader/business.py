@@ -1,39 +1,43 @@
-"""Original business and responsible-AI items; no operational attack content."""
-ROWS = [('How does a combined top-down and bottom-up AI strategy allocate contributions?',
-  ['Employees set corporate strategy; leaders supply task examples',
-   'Vendors set corporate strategy; customers set internal procedures',
-   'Leaders supply task examples; vendors choose internal priorities',
-   'Leaders set direction; employees identify practical applications'],
-  'The study guide pairs leadership vision and strategy with employee discovery of practical uses and '
-  'feedback. These complementary contributions connect organizational priorities to real work.',
+"""Original benign business and responsible-AI study items."""
+ROWS = [('Which approach combines top-down and bottom-up contributions to an AI adoption strategy?',
+  ['Executives choose use cases; staff implement approved specifications',
+   'Teams run pilots independently; leaders approve each tool purchase',
+   'Staff nominate models; executives standardize one model for all work',
+   'Leaders set priorities; staff propose applications from work experience'],
+  'The study guide combines leadership vision and strategy with employees identifying practical '
+  'applications and providing feedback. It does not reduce participation to implementation or '
+  'purchasing approval.',
   'study',
   'p10 top-down and bottom-up strategy'),
- ('What should anchor the selection of an AI use case?',
-  ['A measurable business goal',
-   'The newest model release date',
-   'The largest available parameter count',
-   'The number of technologies demonstrated'],
-  'Use cases should support specific, measurable business needs. Model novelty, size and a broad technology '
-  'demonstration are not themselves evidence of business value.',
+ ('Which measure describes a business outcome rather than a model or service characteristic?',
+  ['Reduction in customer support costs',
+   'Response tokens generated per second',
+   'Accuracy on a classification dataset',
+   'Percentage of requests served successfully'],
+  'Reduced support costs are a direct business outcome. Model accuracy, generation speed and service '
+  'availability are technical measures that may contribute to that outcome.',
   'business-usecase',
-  'Business goal and success criteria'),
- ('Which planning input most directly determines the scale of an intended AI service?',
-  ['The preferred writing style',
-   'The expected user population',
-   'The sensitivity of each record',
-   'The specialization of its terminology'],
-  'The expected number of users informs required scale. Style, privacy and specialization also matter, but '
-  'answer different planning questions.',
-  'study',
-  'p10 needs: scale'),
- ('Private employee records will be inputs to a new assistant. Which planning requirement does this data '
-  'sensitivity determine?',
+  'Business goal and success criteria: direct financial gains'),
+ ('A workflow routes records using a complete, fixed lookup table. Which starting approach best fits '
+  'that requirement?',
+  ['Train a classifier on previous routing decisions',
+   'Implement the specified lookup rules',
+   'Generate routing decisions with a language model',
+   'Cluster records before choosing their destinations'],
+  'The business-use-case guide asks whether a goal requires generative AI, traditional AI or no AI. An '
+  'exact, complete lookup rule can be implemented directly without learning or generating the routing '
+  'decision.',
+  'business-usecase',
+  'Type of AI/ML: determine whether AI is required'),
+ ('Private employee records will be inputs to a new assistant. Which planning requirement does this '
+  'data sensitivity determine?',
   ['Response latency', 'Serving capacity', 'Privacy safeguards', 'Output modality'],
-  'The sensitivity of data informs privacy requirements. Latency, capacity and modality are separate needs '
-  'that must also be assessed.',
+  'The sensitivity of data informs privacy requirements. Latency, capacity and modality are separate '
+  'needs that must also be assessed.',
   'study',
   'p10 needs: privacy'),
- ('A field application must work where internet access is unreliable. Which planning constraint is raised?',
+ ('A field application must work where internet access is unreliable. Which planning constraint is '
+  'raised?',
   ['Scale', 'Customization', 'Data sensitivity', 'Connectivity'],
   'Connectivity concerns the network access available to the solution. Unreliable access can constrain '
   'service interactions and deployment choices.',
@@ -48,10 +52,11 @@ ROWS = [('How does a combined top-down and bottom-up AI strategy allocate contri
   'objective. Communication and presentation decisions have different roles.',
   'business-usecase',
   'Analyze existing business offerings and capabilities'),
- ('An operations team schedules recurring training as AI tools evolve. Which practice does this implement?',
+ ('An operations team schedules recurring training as AI tools evolve. Which practice does this '
+  'implement?',
   ['Incident escalation', 'Continuous learning', 'Capacity forecasting', 'Release versioning'],
-  'Ongoing skill development supports a culture of operational excellence. It is distinct from responding to '
-  'a particular incident, forecasting capacity or recording versions.',
+  'Ongoing skill development supports a culture of operational excellence. It is distinct from '
+  'responding to a particular incident, forecasting capacity or recording versions.',
   'ai-operations',
   'Foster a culture of operational excellence: continuous learning'),
  ('Which group captures the implementation resources highlighted in the study guide?',
@@ -59,63 +64,65 @@ ROWS = [('How does a combined top-down and bottom-up AI strategy allocate contri
    'Accuracy, fluency and groundedness',
    'People, budget and time',
    'Input, context and response'],
-  'The guide identifies people with relevant expertise, available money and project timelines as resource '
-  'considerations. The other groups describe requirements or model behavior.',
+  'The guide identifies people with relevant expertise, available money and project timelines as '
+  'resource considerations. The other groups describe requirements or model behavior.',
   'study',
   'p10 resources'),
- ('An assistant aims to reduce staff time spent preparing routine replies. Which metric most directly tests '
-  'that goal?',
-  ['Customer renewal rate',
-   'Average sales value per account',
-   'Number of new support requests',
-   'Staff preparation minutes per reply'],
-  'Time spent preparing each reply directly measures the stated efficiency goal. Customer retention, sales '
-  'value and request volume may matter to the business but do not directly measure that task effort.',
+ ('Which metric best captures staff effort for an AI-assisted writing workflow that includes mandatory '
+  'review?',
+  ['Model response time per generation',
+   'Drafting time before the review starts',
+   'Review time after the draft is generated',
+   'Total preparation and review time per completed document'],
+  'Employee efficiency should reflect the work needed to finish the task, including required review. A '
+  'generation-only or review-only measure captures part of that effort.',
   'business-usecase',
-  'Success criteria: employee efficiency and operational metrics'),
- ('What role does measuring the current business process play in an AI adoption plan?',
-  ['It supplies a baseline for outcome comparison',
-   "It supplies the model's final output schema",
-   'It supplies the target vocabulary for every response',
-   'It supplies the access roles for each employee'],
-  'Current process metrics establish a reference for later measurement. Comparing outcomes still requires '
-  'care about other changes; the baseline alone does not prove causation.',
+  'Operational efficiency; employee working hours'),
+ ('What does measuring the current business process provide before an AI rollout?',
+  ['An observed baseline for later comparison',
+   "A forecast of the rollout's eventual return",
+   'A target representing the desired improvement',
+   'A benchmark of competing organizations'],
+  'Current process measurements establish the observed starting point. They are not themselves a '
+  'prediction, desired target or external benchmark, and a before-after comparison alone does not prove '
+  'causation.',
   'business-strategy',
-  'Baseline of current metrics before release'),
+  'Baseline current metrics before release'),
  ('What should a business-process-change assessment examine when adopting an AI assistant?',
   ['The expected financial return on the investment',
    'Changes to employee interactions and handoffs',
    'The inventory of existing technical capabilities',
    'The criteria used to compare model accuracy'],
-  'Adoption can change user interactions and backend workflows. A process-change assessment identifies how '
-  'those workflows need to adapt.',
+  'Adoption can change user interactions and backend workflows. A process-change assessment identifies '
+  'how those workflows need to adapt.',
   'business-usecase',
   'Business process change'),
  ('A team revises its AI service using feedback and measured results. Which strategic practice is this?',
   ['Initial resource allocation', 'Use-case exploration', 'Continuous improvement', 'Model pretraining'],
-  'Continuous improvement refines solutions using feedback and operational data. It differs from initial '
-  'planning, searching for new uses or pretraining a model.',
+  'Continuous improvement refines solutions using feedback and operational data. It differs from '
+  'initial planning, searching for new uses or pretraining a model.',
   'study',
   'p10 continuous improvement'),
- ('When should responsible-AI considerations apply?',
-  ['Only when the model is first selected',
-   'Only after the first customer complaint',
-   'Only during the final release approval',
-   'Throughout the AI lifecycle'],
-  'Responsible AI applies across the lifecycle, from data preparation through deployment and use. A single '
-  'review stage cannot substitute for that continuing consideration.',
+ ('Which concern is specifically about responsible use of AI rather than protecting AI assets from '
+  'unauthorized activity?',
+  ['Access to stored model artifacts',
+   'Integrity of the deployment pipeline',
+   'Permissions on the source database',
+   'Fair treatment of people affected by outputs'],
+  'Responsible AI addresses ethical use and avoiding harmful outcomes, including fairness. Secure AI '
+  'protects systems and assets; the two goals complement each other.',
   'study',
-  'p10 responsible AI throughout the lifecycle'),
+  'p10 Responsible AI and Secure AI; p9 Fairness'),
  ('Which concept concerns helping people understand how a model arrives at its outputs?',
   ['Explainability', 'Scalability', 'Availability', 'Pseudonymization'],
-  'Explainability helps people understand model decisions, including relevant influences. It differs from '
-  'scaling capacity, maintaining service access or transforming identifiers.',
+  'Explainability helps people understand model decisions, including relevant influences. It differs '
+  'from scaling capacity, maintaining service access or transforming identifiers.',
   'ai-governance',
   'Use explainable AI'),
  ('Clear ownership of AI development, deployment and outcomes implements which governance principle?',
   ['Fairness', 'Accountability', 'Transparency', 'Privacy'],
-  'Accountability establishes who is responsible for the system and its outcomes. Fairness, transparency and '
-  'privacy address other responsible-AI concerns.',
+  'Accountability establishes who is responsible for the system and its outcomes. Fairness, '
+  'transparency and privacy address other responsible-AI concerns.',
   'ai-governance',
   'Establish accountability'),
  ('Which information belongs in a data-lineage record?',
@@ -123,87 +130,80 @@ ROWS = [('How does a combined top-down and bottom-up AI strategy allocate contri
    'Current access roles for each employee',
    'Data origins and transformation history',
    'Monthly charges for each cloud resource'],
-  'Data lineage traces data origins, movement and transformation. Evaluation results, access policies and '
-  'billing records describe different aspects of the system.',
+  'Data lineage traces data origins, movement and transformation. Evaluation results, access policies '
+  'and billing records describe different aspects of the system.',
   'ai-governance',
   'Track data lineage'),
- ('A workflow must allow authorized recovery of a protected identifier later. Which transformation supports '
-  'that requirement?',
-  ['Permanent removal of the identifier',
-   'A constant replacement string for every record',
-   'An irreversible one-way token',
-   'A reversible two-way token'],
-  'Two-way pseudonymization can support controlled reversal using the appropriate cryptographic key. '
-  'Redaction and irreversible tokenization do not provide that recovery mechanism.',
+ ('Which Sensitive Data Protection method can support authorized re-identification of protected values?',
+  ['Character masking', 'Cryptographic hashing', 'Redaction', 'AES-SIV encryption'],
+  'AES-SIV-encrypted values can be re-identified with the original cryptographic key and required '
+  'output information. Hashing, masking and redaction do not provide that decryption mechanism.',
   'privacy',
-  'One-way and two-way tokens'),
+  'Supported cryptographic methods: deterministic encryption'),
  ('What distinguishes format-preserving encryption from a transformation that changes the input format?',
   ['Retention of the input character set and length',
    'Existence of a cryptographic key',
    'Support for controlled reversal',
    'Replacement of the original sensitive value'],
-  'Format-preserving encryption specifically retains the character set and length of the input value. Key '
-  'use, reversibility and substitution are not unique to this form of transformation.',
+  'Format-preserving encryption specifically retains the character set and length of the input value. '
+  'Key use, reversibility and substitution are not unique to this form of transformation.',
   'privacy',
   'Supported cryptographic methods: format preserving encryption'),
- ('A production workload needs a limited set of permissions. Which IAM role selection follows least '
-  'privilege?',
-  ['A broad basic role for every workload',
-   "The narrowest role meeting the workload's needs",
-   'The same administrator role used by its developer',
-   'Every role used elsewhere in the project'],
-  'IAM guidance recommends the most limited predefined or custom roles that meet the task. Broad basic roles '
-  'contain many permissions that a specific workload may not need.',
+ ('An organization needs a role with its own selected permissions. Which IAM construct defines that '
+  'set?',
+  ['A basic role', 'A custom role', 'A service account', 'A Google group'],
+  'A custom role can contain the permissions the organization needs. Service accounts and groups '
+  'identify principals; they do not themselves define a permission set.',
   'iam-secure',
-  'Least privilege'),
- ('Which IAM principal type can represent an application workload rather than a human employee?',
-  ['A Google group of employees',
-   'A personal Google Account',
-   'A service account',
-   'A workforce user identity'],
-  'Service accounts represent workloads. Google Accounts, groups and workforce identities are used for human '
-  'access in the documented distinction.',
+  'Use limited predefined or custom roles; custom roles'),
+ ('Which IAM principal type represents an application workload?',
+  ['Google group', 'Google Account', 'Service account', 'Workforce identity'],
+  'Service accounts represent workloads in IAM. Google Accounts, groups and workforce identities '
+  'support human access.',
   'iam',
-  'Principals: workloads and human users'),
+  'Principals: human users and workloads'),
  ('Which relationship is recorded by an IAM allow-policy binding?',
   ['A permission grouped inside a role definition',
    'A workload represented by a service identity',
    'A project contained within an organization',
    'Principals granted a role on a resource'],
-  'An allow-policy binding associates principals with a role at a resource. Role contents, workload identity '
-  'and resource hierarchy are related concepts but are not the binding itself.',
+  'An allow-policy binding associates principals with a role at a resource. Role contents, workload '
+  'identity and resource hierarchy are related concepts but are not the binding itself.',
   'iam',
   'Allow policies and role bindings'),
- ("How does Google's Secure AI Framework treat established security foundations?",
-  ['It extends them to the AI ecosystem',
-   'It replaces them with model accuracy testing',
-   'It confines them to non-AI applications',
-   'It substitutes content tone checks for them'],
-  'SAIF builds on strong existing security foundations and extends them to AI. Model quality and '
-  'writing-style checks do not replace security controls.',
+ ('Teams operate several AI platforms with different security settings. Which SAIF element addresses '
+  'consistent organizational protection?',
+  ['Harmonize platform-level controls',
+   'Extend detection and response',
+   'Automate defenses',
+   'Contextualize AI system risks'],
+  'Harmonizing platform-level controls addresses consistent security across the organization. '
+  'Monitoring incidents, automating defenses and assessing business context are complementary SAIF '
+  'elements.',
   'saif',
-  'Expand strong security foundations to the AI ecosystem'),
- ('An organization adds AI-service alerts to its incident workflow. Which SAIF principle does that apply?',
+  'Harmonize platform-level controls'),
+ ('An organization adds AI-service alerts to its incident workflow. Which SAIF principle does that '
+  'apply?',
   ['Contextualize AI risks in business processes',
    'Extend detection and response to AI',
    'Harmonize platform-level controls',
    'Expand existing security foundations'],
-  'Bringing AI events into ongoing incident operations extends detection and response. Business-risk context '
-  'and consistent platform controls complement that work but describe different principles.',
+  'Bringing AI events into ongoing incident operations extends detection and response. Business-risk '
+  'context and consistent platform controls complement that work but describe different principles.',
   'saif',
   'Extend detection and response'),
- ('Deployment feedback leads a team to revise its AI safeguards. Which SAIF principle is most directly '
-  'illustrated?',
-  ['Automate defensive operations',
+ ("A risk review examines how failures of an AI assistant would affect the company's approval workflow. "
+  'Which SAIF element fits?',
+  ['Automate defenses',
    'Harmonize platform-level controls',
-   'Adapt controls through feedback loops',
-   'Expand strong security foundations'],
-  'Adapting mitigations from deployment feedback is the SAIF control-adaptation principle. Automation, '
-  'harmonization and foundational security are related but distinct activities.',
+   'Contextualize AI system risks',
+   'Extend detection and response'],
+  'Contextualizing AI risks considers the surrounding business process and consequences. Automation, '
+  'control consistency and incident response have different immediate purposes.',
   'saif',
-  'Adapt controls to adjust mitigations and create faster feedback loops'),
- ('An evaluation sample comes from one city although the service targets all locations. Which bias concern '
-  'is raised?',
+  'Contextualize AI system risks in surrounding business processes'),
+ ('An evaluation sample comes from one city although the service targets all locations. Which bias '
+  'concern is raised?',
   ['Automation bias', 'Confirmation bias', 'Label bias', 'Selection bias'],
   'Selection bias concerns differences between the sampled and intended populations. A geographically '
   'restricted sample may not represent all intended users.',

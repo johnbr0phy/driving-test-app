@@ -1,0 +1,92 @@
+[
+  {
+    "questionId": "S95-DEV-001",
+    "category": "s95Devices",
+    "question": "A conventional fusible-element heat detector operates during a fire. What does it normally need afterward?",
+    "options": [
+      "Replacement by a technician",
+      "Reset through its local lever",
+      "Recalibration at the panel",
+      "Restoration after cooling"
+    ],
+    "explanation": "The FDNY S-95 study material explains that conventional fixed-temperature detectors normally require replacement after activation. Rate-of-rise detectors normally restore without replacement.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 20-21, 25",
+      "fetched": "2026-11-29",
+      "fact": "Most fixed-temperature heat detectors require replacement by a qualified service technician after activation; the fusible element melts at a preset temperature."
+    }
+  },
+  {
+    "questionId": "S95-DEV-002",
+    "category": "s95Devices",
+    "question": "What does the paddle in a sprinkler waterflow alarm device do when water moves?",
+    "options": [
+      "Operates an electrical switch",
+      "Opens the supply control valve",
+      "Starts the sprinkler discharge",
+      "Regulates the delivery pressure"
+    ],
+    "explanation": "The FDNY S-95 study material describes water movement pushing a vane or paddle to trigger a switch and send an alarm signal. This device does not turn the water on or off.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 26",
+      "fetched": "2026-11-29",
+      "fact": "Flow moves the vane or paddle to trigger a switch; the waterflow alarm device does not turn water on or off."
+    }
+  },
+  {
+    "questionId": "S95-DEV-003",
+    "category": "s95Devices",
+    "question": "FDNY authorizes a panel reset after a pull-station alarm. What must be restored first?",
+    "options": [
+      "Activated station handle",
+      "Panel silence switch",
+      "Zone isolation switch",
+      "Annunciator acknowledge button"
+    ],
+    "explanation": "The FDNY S-95 study material requires the activated manual station to be restored before the main panel is reset. Silencing the panel does not return the station to its normal position.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 28-29",
+      "fetched": "2026-11-29",
+      "fact": "The manual pull station must be reset to normal before the main FACP is reset, at Fire Department direction."
+    }
+  },
+  {
+    "questionId": "S95-DEV-004",
+    "category": "s95Devices",
+    "question": "Dust-producing construction stops for the day. When should the temporary smoke-detector covers be removed?",
+    "options": [
+      "At the end of that shift",
+      "At the next weekly inspection",
+      "After the entire project ends",
+      "Before the annual detector test"
+    ],
+    "explanation": "The FDNY S-95 study material says construction covers should be removed when work stops or at the end of each shift. Leaving them in place until the project finishes extends the period without normal detection.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 24",
+      "fetched": "2026-11-29",
+      "fact": "Only cover during active dust-generating work; remove covers at end of each shift or when work stops."
+    }
+  },
+  {
+    "questionId": "S95-DEV-005",
+    "category": "s95Devices",
+    "question": "What information does a remote annunciator provide to firefighters when a building alarm activates?",
+    "options": [
+      "Initiating device's zone",
+      "Estimated smoke concentration",
+      "Available sprinkler flow rate",
+      "Time until backup power fails"
+    ],
+    "explanation": "The FDNY S-95 study material says the remote annunciator indicates the zone or location of the activated fire alarm device. It is a status display, not a measurement of smoke concentration.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 33",
+      "fetched": "2026-11-29",
+      "fact": "A remote annunciator indicates the zone and/or location of the fire alarm device that activated."
+    }
+  }
+]

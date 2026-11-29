@@ -1,0 +1,92 @@
+[
+  {
+    "questionId": "S95-SAF-001",
+    "category": "s95FireSafety",
+    "question": "Which fire classification applies while burning electrical equipment remains connected to an energized supply?",
+    "options": [
+      "Class C",
+      "Class A",
+      "Class B",
+      "Class D"
+    ],
+    "explanation": "The FDNY S-95 study material classifies fires involving energized electrical equipment as Class C. Class B covers flammable liquids and gases, rather than the electrical hazard.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 45",
+      "fetched": "2026-11-29",
+      "fact": "Class C fires involve energized electrical equipment."
+    }
+  },
+  {
+    "questionId": "S95-SAF-002",
+    "category": "s95FireSafety",
+    "question": "What is part of the monthly quick check of an installed portable fire extinguisher?",
+    "options": [
+      "Checking for physical damage",
+      "Replacing the service tag",
+      "Performing an internal teardown",
+      "Discharging a measured sample"
+    ],
+    "explanation": "The FDNY S-95 study material includes checking for obvious physical damage in the monthly quick check. Replacement of the service tag follows the annual inspection by a qualified W-96 holder.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 47-48",
+      "fetched": "2026-11-29",
+      "fact": "Monthly quick check includes charge, location, tampering and physical damage; annual service includes replacing the tag."
+    }
+  },
+  {
+    "questionId": "S95-SAF-003",
+    "category": "s95FireSafety",
+    "question": "Why must a lithium-ion battery use a charger compatible with its management system?",
+    "options": [
+      "To preserve overcharge cutoff",
+      "To increase rated capacity",
+      "To speed charging",
+      "To lower its storage temperature"
+    ],
+    "explanation": "The FDNY S-95 study material explains that an incompatible charger may prevent the battery management system from cutting off charge at full capacity. Compatibility is a safety requirement, not a way to increase the battery rating.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 50",
+      "fetched": "2026-11-29",
+      "fact": "OEM charger works with the battery management system; wrong combinations may defeat 100 percent cutoff and cause overcharging."
+    }
+  },
+  {
+    "questionId": "S95-SAF-004",
+    "category": "s95FireSafety",
+    "question": "Why can a lithium-ion battery reignite after all visible flames have been extinguished?",
+    "options": [
+      "Continued internal heat generation",
+      "Delayed operation of the charger",
+      "Residual heat in external cables",
+      "Renewed current from a wall outlet"
+    ],
+    "explanation": "The FDNY S-95 study material warns that batteries may continue generating heat with no visible fire. This continuing self-heating can cause unexpected reignition minutes, hours or days later.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 51",
+      "fetched": "2026-11-29",
+      "fact": "Lithium-ion cells can enter uncontrollable self-heating and generate heat without visible fire, leading to reignition."
+    }
+  },
+  {
+    "questionId": "S95-SAF-005",
+    "category": "s95FireSafety",
+    "question": "Which power connection does FDNY recommend when charging a device with a lithium-ion battery?",
+    "options": [
+      "Direct wall outlet connection",
+      "Surge-protected power strip",
+      "Heavy-duty extension reel",
+      "Multi-outlet plug adapter"
+    ],
+    "explanation": "The FDNY S-95 study material recommends plugging directly into a wall outlet for charging. It specifically warns against power strips and overloaded outlets.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 49",
+      "fetched": "2026-11-29",
+      "fact": "Plug directly into a wall electrical outlet for charging; never use a power strip or overload an outlet."
+    }
+  }
+]

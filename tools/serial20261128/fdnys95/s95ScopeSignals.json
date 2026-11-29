@@ -1,0 +1,92 @@
+[
+  {
+    "questionId": "S95-SIG-001",
+    "category": "s95ScopeSignals",
+    "question": "Which task may a holder perform with an S-95 certificate alone at the premises?",
+    "options": [
+      "Visually examine detectors",
+      "Clean a dirty detector",
+      "Test detector sensitivity",
+      "Replace a faulty detector"
+    ],
+    "explanation": "The FDNY S-95 study material permits visual inspection of smoke detectors. Cleaning, sensitivity testing and replacement require additional qualifications.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 15",
+      "fetched": "2026-11-29",
+      "fact": "S-95 permits visual inspection of smoke detectors but not cleaning, testing or maintenance."
+    }
+  },
+  {
+    "questionId": "S95-SIG-002",
+    "category": "s95ScopeSignals",
+    "question": "Which condition normally generates a trouble indication at the fire alarm control panel?",
+    "options": [
+      "Open circuit in detection wiring",
+      "Low level in a sprinkler tank",
+      "Water moving through a sprinkler",
+      "Smoke entering a lobby detector"
+    ],
+    "explanation": "The FDNY S-95 study material identifies an open circuit as a trouble condition. A low sprinkler-tank level generates a supervisory signal, while waterflow and smoke detection generate fire alarm signals.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 17-18",
+      "fetched": "2026-11-29",
+      "fact": "Open or short circuits are trouble conditions; low water level is supervisory; waterflow and smoke are fire signals."
+    }
+  },
+  {
+    "questionId": "S95-SIG-003",
+    "category": "s95ScopeSignals",
+    "question": "Several signals await processing at the monitoring facility. Which one must take priority?",
+    "options": [
+      "Fire alarm from a pull station",
+      "Supervisory alarm from a valve",
+      "Trouble alarm from a battery",
+      "Fault alarm from a phone line"
+    ],
+    "explanation": "The FDNY S-95 study material requires central stations to process fire alarm signals before other signals, regardless of arrival order. A valve supervisory signal does not take precedence over a fire alarm.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 17",
+      "fetched": "2026-11-29",
+      "fact": "Central station operators must monitor and process all fire alarm signals before any other signals regardless of receipt order."
+    }
+  },
+  {
+    "questionId": "S95-SIG-004",
+    "category": "s95ScopeSignals",
+    "question": "A control panel malfunction causes dispatch despite no fire. How is that alarm classified?",
+    "options": [
+      "Unwarranted alarm",
+      "Unnecessary alarm",
+      "Supervisory condition",
+      "Restoration signal"
+    ],
+    "explanation": "The FDNY S-95 study material calls an alarm caused by a control panel malfunction unwarranted. An unnecessary alarm comes from a system that functioned as designed.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 14",
+      "fetched": "2026-11-29",
+      "fact": "An unwarranted alarm results from failure to function as designed, including control-panel malfunction."
+    }
+  },
+  {
+    "questionId": "S95-SIG-005",
+    "category": "s95ScopeSignals",
+    "question": "Which document establishes that FDNY has accepted the installed fire alarm system for use?",
+    "options": [
+      "Letter of Approval",
+      "Annual service invoice",
+      "Building evacuation plan",
+      "Central station contract"
+    ],
+    "explanation": "The FDNY S-95 study material directs certificate holders to ensure that the premises has a fire alarm system approved by an FDNY Letter of Approval. A service invoice does not establish that approval.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 11",
+      "fetched": "2026-11-29",
+      "fact": "COF holders should ensure their premises have fire alarm systems approved by an FDNY letter of approval."
+    }
+  }
+]

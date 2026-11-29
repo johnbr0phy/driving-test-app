@@ -1,0 +1,92 @@
+[
+  {
+    "questionId": "S95-INS-001",
+    "category": "s95Inspection",
+    "question": "How long must an alarm log book be retained after its final entry?",
+    "options": [
+      "Three years",
+      "One year",
+      "Two years",
+      "Five years"
+    ],
+    "explanation": "The FDNY S-95 study material requires retention for three years from the last entry. Keeping a separate book for each calendar year does not reduce that retention period.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 36",
+      "fetched": "2026-11-29",
+      "fact": "Log books must be retained for three years from the date of the last entry."
+    }
+  },
+  {
+    "questionId": "S95-INS-002",
+    "category": "s95Inspection",
+    "question": "Which planned activity is exempt from the stated requirement to take the alarm system off-line?",
+    "options": [
+      "Speaker audibility testing",
+      "Manual pull-station testing",
+      "Drill activation of detectors",
+      "Inspection activating alarms"
+    ],
+    "explanation": "The FDNY S-95 study material expressly exempts speaker audibility tests from taking the system off-line. Tests, inspections and drills that activate the fire alarm otherwise require advance central station notification.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 42",
+      "fetched": "2026-11-29",
+      "fact": "System must be taken off-line before alarm activation during tests, inspections or drills; speaker audibility tests do not require this."
+    }
+  },
+  {
+    "questionId": "S95-INS-003",
+    "category": "s95Inspection",
+    "question": "An intelligent smoke detector indicates that cleaning is needed. What is the cleaning deadline?",
+    "options": [
+      "Within one week",
+      "Within one day",
+      "Within one month",
+      "Within six months"
+    ],
+    "explanation": "The FDNY S-95 study material requires an analog or intelligent detector to be cleaned within one week of its maintenance indication. The six-month interval applies to other smoke detectors, not this indicated need.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 41",
+      "fetched": "2026-11-29",
+      "fact": "Analog intelligent smoke detectors must be cleaned no later than one week after indication of need."
+    }
+  },
+  {
+    "questionId": "S95-INS-004",
+    "category": "s95Inspection",
+    "question": "Who must record the log entry for a completed fire alarm system visual inspection?",
+    "options": [
+      "Person who performed it",
+      "Central station operator",
+      "Person supervising the shift",
+      "Installing contractor"
+    ],
+    "explanation": "The FDNY S-95 study material requires the person who physically performed the inspection to record the entry. General supervision of the log book does not transfer that duty to a dispatcher or installer.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 35",
+      "fetched": "2026-11-29",
+      "fact": "Entries must be made by the person who physically performed the test or visual inspection."
+    }
+  },
+  {
+    "questionId": "S95-INS-005",
+    "category": "s95Inspection",
+    "question": "An alarm system returns from a planned off-line period. What time must the log record?",
+    "options": [
+      "Time service was restored",
+      "Time the next drill begins",
+      "Time the next shift begins",
+      "Time the invoice is issued"
+    ],
+    "explanation": "The FDNY S-95 study material requires off-line entries to include the date and time the system was restored to service. A shift change or billing event does not document the end of the interruption.",
+    "source": {
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s95-noe-study-materials.pdf",
+      "locator": "October 2026 edition, physical page(s) 38, 43",
+      "fetched": "2026-11-29",
+      "fact": "Off-line entries include date and time taken off-line and date and time restored to service."
+    }
+  }
+]

@@ -69,7 +69,7 @@ async function restart(){if(server.exitCode===null){const exited=new Promise(res
    }
   }
   const ctx=await browser.newContext(),page=await ctx.newPage();
-  for(const route of [exam.landingPath,`/og/${exam.id}`,'/tests','/sitemaps/exams']){if(route==='/tests'||route==='/sitemaps/exams'){await page.goto('about:blank');await restart();}const r=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(r.status()!==200)throw Error(route+' returned '+r.status());report.push({exam:exam.id,route,status:r.status()});}
+  for(const route of [exam.landingPath,`/og/${exam.id}`,'/tests','/sitemaps/exams']){if(route==='/tests'||route==='/sitemaps/exams'){await page.goto('about:blank');await restart();}const r=await page.goto(base+route,{waitUntil:'load',timeout:180000});if(r.status()!==200)throw Error(route+' returned '+r.status());const body=await r.text();if((route==='/tests'||route==='/sitemaps/exams')&&!body.includes(exam.landingPath))throw Error('New exam missing from '+route);report.push({exam:exam.id,route,status:r.status(),catalogPresence:route==='/tests'||route==='/sitemaps/exams'?true:undefined});}
   await ctx.close();
  }
  fs.writeFileSync(path.join(out,'routes.json'),JSON.stringify({candidate:request.commit,tree:request.tree,routes:report},null,2));

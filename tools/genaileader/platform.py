@@ -229,13 +229,16 @@ ROWS = [("Which platform capability coordinates collaboration, monitoring and im
   'advertised capacity.',
   'hypercomputer',
   'System architecture; Benefits: High performance and goodput'),
- ('Which AI Hypercomputer capability provisions an entire interconnected node block for large-scale '
-  'training?',
-  ['Model Registry', 'Agent Search', 'Dynamic Workload Scheduler', 'Cloud SQL'],
-  'Dynamic Workload Scheduler provides atomic provisioning of whole interconnected node blocks for '
-  'large-scale training. The other services manage model versions, retrieval or relational data.',
-  'hypercomputer',
-  'Consumption options: Dynamic Workload Scheduler'),
+ ('When using a supported Cloud Run source deployment, what happens to the submitted application code?',
+  ['A virtual machine image is built for the deployment',
+   'A function definition replaces every application endpoint',
+   'A container image is built for the deployment',
+   'A Kubernetes cluster is provisioned for the application'],
+  'Cloud Run can build a container image from source code in supported languages and deploy it. Source '
+  'deployment removes the requirement to supply a prebuilt container image; it does not convert the '
+  'application into a virtual machine or require provisioning a Kubernetes cluster.',
+  'cloudrun',
+  'What is Cloud Run? source-based deployment'),
  ('Which responsibility primarily moves to the provider when a team uses cloud infrastructure?',
   ["Choosing the model's business objective",
    'Reviewing the quality of generated answers',

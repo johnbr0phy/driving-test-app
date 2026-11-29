@@ -1,13 +1,13 @@
 """Original items with source-backed review repairs."""
-ROWS = [('Which preparation step creates augmented training examples rather than only cleaning existing records?',
-  ['Removing repeated records from a table',
-   'Standardizing inconsistent date formats',
-   'Adding rotated versions of training images',
-   'Correcting mislabeled source records'],
-  'Data augmentation transforms existing examples to expand the training set, such as creating rotated image '
-  'variants. Removing duplicates, standardizing formats and correcting labels clean existing data instead.',
+ROWS = [('Which image-processing operation is an example of data augmentation?',
+  ['Scaling pixel values to a standard range',
+   'Separating images into training and test sets',
+   'Creating rotated copies of labeled images',
+   'Removing repeated images from a dataset'],
+  'Data augmentation expands training data using transformed examples, such as rotated images. Normalizing '
+  'values, splitting datasets and removing duplicates serve different data-preparation purposes.',
   'glossary',
-  'data augmentation; feature engineering'),
+  'data augmentation'),
  ('Which architectural feature makes a neural network a deep-learning model?',
   ['A large vocabulary of output labels',
    'A continuously refreshed source database',
@@ -131,12 +131,14 @@ ROWS = [('Which preparation step creates augmented training examples rather than
   'do not supply the missing ground truth for unlabeled cases.',
   'glossary',
   'unlabeled example; accuracy; ground truth'),
- ('Of 240 records, 36 lack a required field. What percentage contain that field?',
-  ['15%', '85%', '64%', '90%'],
-  'The field is present in 240 minus 36, or 204 records. Dividing 204 by 240 gives 85%. This measures '
-  'observed field completeness, not whether the recorded values are accurate.',
-  'study',
-  'p4 Quality data: completeness; original arithmetic example'),
+ ('A team estimates missing feature values instead of discarding incomplete examples. Which technique is '
+  'this?',
+  ['Feature scaling', 'Value imputation', 'Label encoding', 'Random sampling'],
+  'Value imputation replaces a missing value with an acceptable substitute, allowing an example to be '
+  'retained. Scaling changes numerical ranges, encoding represents categories, and sampling selects '
+  'examples.',
+  'glossary',
+  'value imputation'),
  ('Weight records use kilograms and pounds. Which transformation produces consistent measurements before '
   'combining them?',
   ['Rename both unit labels without changing values',
@@ -244,24 +246,26 @@ ROWS = [('Which preparation step creates augmented training examples rather than
   'it to train or choose the model undermines that separation.',
   'glossary',
   'test set'),
- ('In early stopping, which trend calls for ending training even as training loss continues falling?',
-  ['Validation loss keeps falling',
-   'Training throughput rises',
-   'Prediction latency falls',
-   'Validation loss begins rising'],
-  'Early stopping ends training when validation loss starts increasing despite falling training loss. This '
-  'limits further fitting to training examples as generalization worsens.',
+ ('Which loss pattern signals that early stopping may help prevent further overfitting?',
+  ['Training loss rises while validation loss falls',
+   'Training and validation losses both keep falling',
+   'Training and validation losses both stay high',
+   'Training loss falls while validation loss rises'],
+  'Falling training loss with rising validation loss indicates improving fit to training examples while '
+  'performance on unseen validation examples worsens. Early stopping limits this deterioration; it does not '
+  'solve every cause of poor learning.',
   'glossary',
   'early stopping'),
- ('What tradeoff commonly accompanies distilling a large model into a smaller student?',
-  ['Faster inference with some predictive quality loss',
-   'Slower inference with broader learned knowledge',
-   'More memory use with less training data needed',
-   'Unchanged resource use with higher quality'],
-  'Distillation can reduce inference time, memory and energy use. The student typically does not match the '
-  "teacher's prediction quality, so the resource benefit is not a guarantee of equal accuracy.",
+ ('What tradeoff can arise when distilling a large teacher model into a smaller student?',
+  ['Faster inference with some reduction in prediction quality',
+   'Lower memory use with a larger parameter count',
+   'Faster inference with a larger runtime memory footprint',
+   'Lower runtime energy use with identical predictions guaranteed'],
+  'Distillation transfers knowledge from a teacher to a smaller student. The student can use less memory and '
+  'energy and run inference faster, but its predictions are typically somewhat less accurate; identical '
+  'results are not guaranteed.',
   'glossary',
-  'distillation: benefits and student prediction quality'),
+  'distillation'),
  ('How do large language models relate to foundation models?',
   ['They form a broader category containing foundation models',
    'They are a language-focused type of foundation model',
@@ -391,15 +395,16 @@ ROWS = [('Which preparation step creates augmented training examples rather than
   'and generated content belong to different parts of the system.',
   'study',
   'p4 infrastructure layer'),
- ('How are the values in an embedding vector typically determined?',
-  ['Assigned from alphabetical positions',
-   'Learned during model training',
-   'Copied from document byte offsets',
-   'Set from token occurrence dates'],
-  'An embedding layer learns numerical representations through training. The resulting vector is not simply '
-  'an index based on spelling, file location or occurrence time.',
+ ('What does the dimensionality of an embedding vector describe?',
+  ['Number of source documents used for training',
+   'Number of numerical coordinates representing an item',
+   'Number of words allowed in a model response',
+   'Number of items stored in a search index'],
+  'An embedding represents an item using numerical coordinates in an embedding space. Its dimensionality is '
+  'the number of coordinates in that vector, rather than the number of training documents, output words or '
+  'indexed items.',
   'glossary',
-  'embedding vector'),
+  'embedding layer; embedding space; embedding vector'),
  ('A summary restates source ideas in newly composed sentences. Which summarization method is this?',
   ['Extractive summarization', 'Keyword extraction', 'Abstractive summarization', 'Document indexing'],
   'Abstractive summarization generates new sentences expressing the main points. Extractive summarization '

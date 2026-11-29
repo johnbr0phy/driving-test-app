@@ -744,9 +744,9 @@
     "category": "hutMechanics",
     "question": "Mikor szabad a Scania EG mellékhajtást be- vagy kikapcsolni a kezelési útmutató szerint?",
     "options": [
-      "Névleges munkaterhelés mellett",
-      "Megszorult munkagéppel",
-      "Terhelési csúcs elérésekor",
+      "Egyenletes részterhelés mellett",
+      "Állandó névleges terhelés mellett",
+      "Fokozatosan csökkenő terhelésnél",
       "Tehermentesített állapotban"
     ],
     "correct": 3,
@@ -1005,17 +1005,17 @@
     "question": "Mi vezérli a bimetállal működtetett viszkókuplungos hűtőventilátort az ilyen rendszerű járműben?",
     "options": [
       "Hűtőből kilépő levegő hőmérséklete",
-      "Üzemanyagtartály töltöttségi szintje",
-      "Sebességváltó kimenő tengelye",
-      "Rögzítőfék tárolónyomása"
+      "Hűtőbe belépő levegő hőmérséklete",
+      "Motorból kilépő hűtőfolyadék hőmérséklete",
+      "Olajteknőben mért kenőolaj-hőmérséklet"
     ],
     "correct": 0,
-    "explanation": "Ennél a ventilátorkapcsolónál a hűtőből kilépő levegő hőmérséklete a vezérlő jellemző. Az elektronikus ventilátorvezérlés más érzékelőket is felhasználhat.",
+    "explanation": "A bimetálos ventilátorkapcsoló a hűtőn már átáramlott levegő hőmérsékletére reagál. Nem a hűtő előtti levegőt vagy közvetlenül a motor folyadékait méri; az elektronikus vezérlés ettől eltérő érzékelőadatokat is használhat.",
     "source": {
       "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
       "title": "ZF Aftermarket: Clutch Systems for trucks, trailers and buses",
-      "locator": "Viscous coupling systems: Bimetal activated viscous clutch for CV",
-      "fact": "Bimetal fan clutch responds to the outgoing air temperature behind the radiator.",
+      "locator": "Viscous coupling systems: Bimetal activated viscous clutch for CV; adjacent Electronically controlled cooling fan clutch for CV",
+      "fact": "A bimetálos ventilátorkapcsolót a hűtő mögötti, onnan kilépő levegő hőmérséklete vezérli. A szomszédos leírás az elektronikus változatnál motorérzékelőket és hűtőegységek hőmérsékleteit sorolja fel.",
       "readDate": "2026-11-28"
     }
   },

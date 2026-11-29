@@ -373,8 +373,8 @@
   "HUTR-DRV-006": {
     "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
     "title": "Scania driver manual extracts",
-    "locator": "Automatic Emergency Braking: Different traffic conditions, Lane change",
-    "fact": "A Scania AEB a közvetlenül elé sávot váltó járművet csak az azonosítási zónába érkezése után tudja felismerni.",
+    "locator": "Automatic Emergency Braking: Activation and availability",
+    "fact": "AEB is activated automatically when the voltage is switched on. The separate availability threshold is vehicle speed exceeding 15 km/h.",
     "readDate": "2026-11-28"
   },
   "HUTR-DRV-007": {
@@ -464,15 +464,15 @@
   "HUTR-DRV-019": {
     "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
     "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
-    "locator": "27. § (1)",
-    "fact": "A követési távolságnak elegendőnek kell lennie az elöl haladó mögötti megállásra annak hirtelen fékezésekor is.",
+    "locator": "27. § (1)-(2), (2) a) első kivétel",
+    "fact": "A 3500 kg feletti vagy 7 méternél hosszabb jármű külön, személygépkocsi besorolását biztosító követési távolsága nem szükséges, ha a vezető előzésre készül fel. A 27. § (1) általános megállási követelménye változatlanul érvényes.",
     "readDate": "2026-11-28"
   },
   "HUTR-DRV-020": {
     "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
     "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
-    "locator": "33. § (3)",
-    "fact": "A hátramenetet segítő irányítónak folyamatosan látnia kell a jármű mögötti területet és kapcsolatban kell lennie a vezetővel.",
+    "locator": "33. § (1)-(2)",
+    "fact": "Egyirányú forgalmú úton tilos hátramenetet végezni, kivéve az úttest széléhez, illetve várakozóhelyre beálláshoz szükséges hátramenetet.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-001": {
@@ -828,8 +828,8 @@
   "HUTR-MEC-051": {
     "url": "https://media-aftermarket.zf.com/us/aftermarket-portal/our-portfolio/trucks-trailers-buses/products/clutches/",
     "title": "ZF Aftermarket: Clutch Systems for trucks, trailers and buses",
-    "locator": "Viscous coupling systems: Bimetal activated viscous clutch for CV",
-    "fact": "Bimetal fan clutch responds to the outgoing air temperature behind the radiator.",
+    "locator": "Viscous coupling systems: Bimetal activated viscous clutch for CV; adjacent Electronically controlled cooling fan clutch for CV",
+    "fact": "A bimetálos ventilátorkapcsolót a hűtő mögötti, onnan kilépő levegő hőmérséklete vezérli. A szomszédos leírás az elektronikus változatnál motorérzékelőket és hűtőegységek hőmérsékleteit sorolja fel.",
     "readDate": "2026-11-28"
   },
   "HUTR-MEC-052": {
@@ -976,7 +976,7 @@
     "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
     "title": "1993. évi XCIII. törvény a munkavédelemről",
     "locator": "2. § (4)",
-    "fact": "A munkáltató minden munkavállalónak az általa értett nyelven biztosítja a munkavédelmi szabályok megismerését.",
+    "fact": "A munkáltató felel azért, hogy minden munkavállaló az általa értett nyelven ismerhesse meg a rá vonatkozó munkavédelmi szabályokat.",
     "readDate": "2026-11-28"
   },
   "HUTR-SAF-005": {
@@ -1101,8 +1101,8 @@
   "HUTR-SAF-022": {
     "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
     "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
-    "locator": "94. oldal, Risk of accident due to lubricated wheel nuts or wheel studs",
-    "fact": "A MAN tiltja a kerékanyák, kerékcsavarok és kerékcsavarmenetek olajozását vagy zsírozását.",
+    "locator": "94. és 98. oldal, Wheel changing; Checking the wheel hub, wheel studs and wheel nuts",
+    "fact": "A MAN tiltja a kerékrögzítő menetek olajozását és zsírozását; a 98. oldali eljárás tiszta, száraz menetet ír elő. Szükség esetén egy csepp olajat enged meg az anya és nyomólap közti súrlódó felületen, nem a meneten.",
     "readDate": "2026-11-28"
   },
   "HUTR-SAF-023": {
@@ -1309,10 +1309,10 @@
     "readDate": "2026-11-28"
   },
   "HUTR-CAR-020": {
-    "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
-    "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
-    "locator": "47. § (2) c)",
-    "fact": "A rakomány egyenletesen és úgy legyen elhelyezve, hogy a jármű stabilitását számottevően ne rontsa.",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2011-261-20-22",
+    "title": "261/2011. (XII. 7.) Korm. rendelet",
+    "locator": "22. § (2a)",
+    "fact": "A konténer vagy cserefelépítmény fuvarozása a tömeget és fontosabb jellemzőket tanúsító bizonylat feladó általi átadását követően kezdhető meg. A fuvarozó az iratot a járműben tartja.",
     "readDate": "2026-11-28"
   },
   "HUTR-CAR-021": {
@@ -1330,10 +1330,10 @@
     "readDate": "2026-11-28"
   },
   "HUTR-CAR-023": {
-    "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
-    "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
-    "locator": "47. § (2) b)",
-    "fact": "A rakomány nem gátolhatja a jármű ajtajainak, illetve a rakfelület oldalfalainak lezárását.",
+    "url": "https://njt.jog.gov.hu/jogszabaly/2011-261-20-22",
+    "title": "261/2011. (XII. 7.) Korm. rendelet",
+    "locator": "22. § (4), (6)",
+    "fact": "A fuvarlevél szigorú számadású okmány. A felhasznált vagy rontott fuvarleveleket sorszám szerint, hiánytalanul, a bizonylatokra vonatkozó szabályok szerint kell megőrizni.",
     "readDate": "2026-11-28"
   },
   "HUTR-CAR-024": {

@@ -282,15 +282,15 @@
   {
     "sourceId": "HUTR-TRA-015",
     "category": "hutTraffic",
-    "question": "Irányonként kétsávos autópályán 12 tonnás megengedett legnagyobb össztömegű tehergépkocsik haladnak 10 órakor. Melyik jármű besorolásához hagyjanak helyet?",
+    "question": "Irányonként kétsávos autópályán 10 órakor 12 tonna megengedett össztömegű tehergépkocsik haladnak. Legalább milyen jármű besorolásához kell helyet hagyniuk?",
     "options": [
-      "Egy kétkerekű motorkerékpárnak",
-      "Egy rövid személygépkocsinak",
-      "Egy tilalom alá eső szerelvénynek",
-      "Egy pótkocsi nélküli autóbusznak"
+      "12 tonnás tehergépkocsinak pótkocsi nélkül",
+      "12 tonnás autóbusznak pótkocsival",
+      "8 tonnás tehergépkocsinak pótkocsival",
+      "3,5 tonnás személygépkocsinak pótkocsival"
     ],
     "correct": 2,
-    "explanation": "A nehéz tehergépkocsik nappali előzési tilalma idején a tilalom alá tartozók között legalább egy ugyancsak érintett járműszerelvény biztonságos besorolását kell lehetővé tenni.",
+    "explanation": "Az irányonként kétsávos autópályán 6 és 22 óra között a nehéz tehergépkocsiknak legalább egy szintén tilalom alá tartozó szerelvény besorolására kell helyet hagyniuk. A példában a 8 tonnás tehergépkocsiból és pótkocsiból álló szerelvény ilyen; a tömegadatok megengedett legnagyobb össztömeget jelentenek.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
@@ -1062,20 +1062,20 @@
   {
     "sourceId": "HUTR-DRV-006",
     "category": "hutDriving",
-    "question": "Egy autó közvetlenül a Scania elé sorol. Melyik feltételhez köti a kézikönyv az AEB általi felismerését?",
+    "question": "Melyik esemény aktiválja automatikusan a Scania AEB rendszerét a kezelési útmutató szerint?",
     "options": [
-      "Besorolás előtti irányjelzéshez",
-      "Belépéshez az azonosítási zónába",
-      "Azonos menetsebesség eléréséhez",
-      "Féklámpájának felvillanásához"
+      "15 km/h sebesség túllépése",
+      "Tápfeszültség bekapcsolása",
+      "Adaptív tempomat bekapcsolása",
+      "Fékpedál első lenyomása"
     ],
     "correct": 1,
-    "explanation": "A Scania szerint a közvetlenül besoroló jármű csak az azonosítási zónába érkezve ismerhető fel. A rendszer nem az irányjelző vagy a féklámpa jelzésére alapozza ezt a feltételt.",
+    "explanation": "Az AEB automatikusan aktiválódik a tápfeszültség bekapcsolásakor. Ettől külön feltétel, hogy a leírt rendszer 15 km/h felett áll rendelkezésre; az adaptív tempomat bekapcsolása nem az aktiválás feltétele.",
     "source": {
       "url": "https://bodybuilder.scania.com/trucks/en/instructions/drivers-manual.html",
       "title": "Scania driver manual extracts",
-      "locator": "Automatic Emergency Braking: Different traffic conditions, Lane change",
-      "fact": "A Scania AEB a közvetlenül elé sávot váltó járművet csak az azonosítási zónába érkezése után tudja felismerni.",
+      "locator": "Automatic Emergency Braking: Activation and availability",
+      "fact": "AEB is activated automatically when the voltage is switched on. The separate availability threshold is vehicle speed exceeding 15 km/h.",
       "readDate": "2026-11-28"
     }
   },
@@ -1322,40 +1322,40 @@
   {
     "sourceId": "HUTR-DRV-019",
     "category": "hutDriving",
-    "question": "Az elöl haladó tehergépkocsi hirtelen fékezhet. Melyik helyzetre kell elegendőnek lennie a tartott követési távolságnak?",
+    "question": "Lakott területen kívül 12 tonnás tehergépkocsival halad. Mikor mellőzhető a személygépkocsi besorolására hagyott külön követési távolság?",
     "options": [
-      "A fékezés megkezdéséig való felzárkózásra",
-      "A bal oldali sávba való áthúzódásra",
-      "A jármű mögötti teljes megállásra",
-      "A vezető hangjelzéssel figyelmeztetésére"
+      "Emelkedő megkezdése előtt",
+      "Jobbra bekanyarodásra készülve",
+      "Előzésre felkészüléskor",
+      "Hosszú kanyarban haladva"
     ],
     "correct": 2,
-    "explanation": "A követési távolságnak akkor is elegendőnek kell lennie a megálláshoz, ha az elöl haladó hirtelen fékez. Nem elég, ha csak a fékezés megkezdésére marad hely.",
+    "explanation": "A KRESZ a külön besorolási távolság alól kivételt ad az előzésre felkészüléskor. A hirtelen fékező elöl haladó mögötti megálláshoz szükséges távolságot ekkor is meg kell tartani.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
-      "locator": "27. § (1)",
-      "fact": "A követési távolságnak elegendőnek kell lennie az elöl haladó mögötti megállásra annak hirtelen fékezésekor is.",
+      "locator": "27. § (1)-(2), (2) a) első kivétel",
+      "fact": "A 3500 kg feletti vagy 7 méternél hosszabb jármű külön, személygépkocsi besorolását biztosító követési távolsága nem szükséges, ha a vezető előzésre készül fel. A 27. § (1) általános megállási követelménye változatlanul érvényes.",
       "readDate": "2026-11-28"
     }
   },
   {
     "sourceId": "HUTR-DRV-020",
     "category": "hutDriving",
-    "question": "Hátramenethez irányító személy segítségét veszi igénybe. Melyik elhelyezkedés felel meg a KRESZ követelményének a manőver alatt?",
+    "question": "Egyirányú forgalmú úton melyik célból engedi meg a KRESZ a tehergépkocsival végzett hátramenetet?",
     "options": [
-      "A célhelyet látja, kapcsolat nincs",
-      "Elölre rálát, a vezetővel beszélhet",
-      "Hátrafelé rálát, kapcsolat nincs",
-      "Hátrafelé rálát, kapcsolatot tart"
+      "Téves behajtás korrigálásához",
+      "Elmulasztott kanyarodás pótlásához",
+      "Korábbi kijárat eléréséhez torlódásban",
+      "Várakozóhelyre beálláshoz"
     ],
     "correct": 3,
-    "explanation": "Az irányító személynek folyamatosan látnia kell a jármű mögötti területet, és kapcsolatban kell lennie a vezetővel. A célhely puszta megfigyelése vagy a tolatásjelző hangjára hagyatkozás ezt nem teljesíti.",
+    "explanation": "Egyirányú úton a hátramenet tilalma alól kivétel az úttest széléhez vagy várakozóhelyre beálláshoz szükséges tolatás. Az általános biztonsági és forgalomakadályozási feltételeket ekkor is meg kell tartani.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
       "title": "1/1975. (II. 5.) KPM-BM együttes rendelet a közúti közlekedés szabályairól",
-      "locator": "33. § (3)",
-      "fact": "A hátramenetet segítő irányítónak folyamatosan látnia kell a jármű mögötti területet és kapcsolatban kell lennie a vezetővel.",
+      "locator": "33. § (1)-(2)",
+      "fact": "Egyirányú forgalmú úton tilos hátramenetet végezni, kivéve az úttest széléhez, illetve várakozóhelyre beálláshoz szükséges hátramenetet.",
       "readDate": "2026-11-28"
     }
   }

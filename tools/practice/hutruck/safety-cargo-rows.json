@@ -62,20 +62,20 @@
   {
     "sourceId": "HUTR-SAF-004",
     "category": "hutSafety",
-    "question": "Milyen nyelven kell megismerhetővé tenni a munkavédelmi szabályokat a külföldről érkezett tehergépkocsi-vezető számára?",
+    "question": "Ki felel azért, hogy a külföldi gépkocsivezető az általa értett nyelven ismerhesse meg a munkavédelmi szabályokat?",
     "options": [
-      "Vállalat székhelyének nyelvén",
-      "Számára érthető nyelven",
-      "Munkaszerződés eredeti nyelvén",
-      "Vezetői engedély nyelvén"
+      "Munkavédelmi képviselő",
+      "Munkáltató",
+      "Foglalkozás-egészségügyi orvos",
+      "Munkaközvetítő"
     ],
     "correct": 1,
-    "explanation": "A munkáltató azért felel, hogy minden dolgozó az általa értett nyelven ismerhesse meg a rá vonatkozó munkavédelmi szabályokat. A külföldi okmány nyelve önmagában nem döntő.",
+    "explanation": "A munkavédelmi törvény ezt a felelősséget a munkáltatóra telepíti. A munkavédelmi képviselő vagy a munkaközvetítő közreműködése nem változtatja meg a felelős személyét.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
       "title": "1993. évi XCIII. törvény a munkavédelemről",
       "locator": "2. § (4)",
-      "fact": "A munkáltató minden munkavállalónak az általa értett nyelven biztosítja a munkavédelmi szabályok megismerését.",
+      "fact": "A munkáltató felel azért, hogy minden munkavállaló az általa értett nyelven ismerhesse meg a rá vonatkozó munkavédelmi szabályokat.",
       "readDate": "2026-11-28"
     }
   },
@@ -224,13 +224,13 @@
     "category": "hutSafety",
     "question": "Új rakodóeszköz üzembe helyezése miatt oktatás szükséges. Milyen időkeretben kell megtartani a munkavédelmi törvény szerint?",
     "options": [
-      "Műszak előtti fizetetlen időben",
+      "Elrendelt, fizetett túlórában",
       "Rendes munkaidőben",
-      "Munkaközi szünet idején",
-      "Heti pihenőnapon, szabadidőben"
+      "Külön tanulmányi szabadság alatt",
+      "Fizetett készenléti időben"
     ],
     "correct": 1,
-    "explanation": "Új munkaeszköz üzembe helyezésekor a szükséges ismeretek elsajátítását oktatással kell biztosítani. A munkavédelmi törvény szerint az oktatást rendes munkaidőben kell megtartani.",
+    "explanation": "A munkavédelmi törvény az új munkaeszközhöz szükséges oktatást rendes munkaidőre írja elő. A díjazott túlóra vagy a készenlét más időkeret, ezért a fizetés ténye önmagában nem teljesíti ezt a követelményt.",
     "source": {
       "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
       "title": "1993. évi XCIII. törvény a munkavédelemről",
@@ -422,20 +422,20 @@
   {
     "sourceId": "HUTR-SAF-022",
     "category": "hutSafety",
-    "question": "Milyen felületkezelést ír elő a MAN TG3 a kerékanyák és kerékcsavarmenetek számára kerékcserénél?",
+    "question": "Hogyan kell előkészíteni a MAN TG3 kerékcsavarjainak és kerékanyáinak menetét kerékcserénél a gyártó előírása szerint?",
     "options": [
-      "Vékony motorolajréteg felvitelét",
-      "Rézpaszta felvitelét a menetre",
-      "Vízálló zsír vékony felvitelét",
-      "Olaj és zsír nélkül hagyást"
+      "Tisztítva, vékony motorolajréteggel",
+      "Tisztítva, kevés rézpasztával",
+      "Tisztítva, vékony zsírréteggel",
+      "Tisztítva, szárazon, kenőanyag nélkül"
     ],
     "correct": 3,
-    "explanation": "A MAN tiltja a kerékanyák, kerékcsavarok és meneteik olajozását vagy zsírozását. A kenés miatt a kötés fellazulhat, és a csavar vagy a menet megsérülhet.",
+    "explanation": "A MAN a kerékcsavarok és kerékanyák menetének tisztítását és szárítását írja elő. A szükség esetén megengedett egy csepp olaj az anya és a nyomólap közötti súrlódó felületre vonatkozik, nem a menetre.",
     "source": {
       "url": "https://public.man.eu/media/service/asp/media/en/899275.pdf?filename=Breakdown+assistance%2C+recovery%2C+towing+TG3",
       "title": "MAN Truck & Bus: Breakdown assistance, recovery, towing TG3, 04/2026",
-      "locator": "94. oldal, Risk of accident due to lubricated wheel nuts or wheel studs",
-      "fact": "A MAN tiltja a kerékanyák, kerékcsavarok és kerékcsavarmenetek olajozását vagy zsírozását.",
+      "locator": "94. és 98. oldal, Wheel changing; Checking the wheel hub, wheel studs and wheel nuts",
+      "fact": "A MAN tiltja a kerékrögzítő menetek olajozását és zsírozását; a 98. oldali eljárás tiszta, száraz menetet ír elő. Szükség esetén egy csepp olajat enged meg az anya és nyomólap közti súrlódó felületen, nem a meneten.",
       "readDate": "2026-11-28"
     }
   },
@@ -1002,12 +1002,12 @@
   {
     "sourceId": "HUTR-CAR-019",
     "category": "hutCargo",
-    "question": "Mikor hagyható el az oldalra túlnyúló rakomány külön lámpája és fényvisszaverője a KRESZ szerint?",
+    "question": "Legfeljebb mekkora vízszintes távolságnál mellőzhető az oldalra túlnyúló rakomány külön lámpája az azonos oldali helyzetjelzőhöz képest?",
     "options": [
-      "Ha a rakomány fél méternél rövidebb",
-      "Ha az útvonal teljesen megvilágított",
-      "Ha széle a helyzetjelzőtől legfeljebb 40 cm",
-      "Ha a jármű lassabban halad 40 km/h-nál"
+      "20 cm",
+      "30 cm",
+      "40 cm",
+      "50 cm"
     ],
     "correct": 2,
     "explanation": "A külön lámpa és fényvisszaverő mellőzhető, ha a rakomány legszélső pontja az azonos oldali helyzetjelzőtől vízszintesen legfeljebb 40 cm-re van. A zászló vagy tábla előírása ettől nem szűnik meg.",
@@ -1022,20 +1022,20 @@
   {
     "sourceId": "HUTR-CAR-020",
     "category": "hutCargo",
-    "question": "Melyik a rakomány elhelyezésének általános KRESZ-követelménye a tömeg- és mérethatárok betartása mellett?",
+    "question": "Ki köteles átadni a fuvarozónak a konténer tömegét és fontosabb jellemzőit tanúsító bizonylatot a fuvarozás megkezdéséhez?",
     "options": [
-      "Két tengelyen azonos terhelés",
-      "Legnehezebb darabok hátul elhelyezése",
-      "Rakfelület minden pontján azonos magasság",
-      "Egyenletes elosztás, megtartott stabilitás"
+      "Címzett",
+      "Konténer gyártója",
+      "Közlekedési hatóság",
+      "Feladó"
     ],
     "correct": 3,
-    "explanation": "A rakományt egyenletesen és úgy kell elhelyezni, hogy a jármű stabilitását számottevően ne rontsa. Ez nem jelent automatikusan azonos tengelyterhelést vagy mindenütt azonos rakománymagasságot.",
+    "explanation": "A rendelet szerint a feladónak kell átadnia a bizonylatot a fuvarozónak, mielőtt megkezdik a konténer fuvarozását. Az iratot árukísérő okmányként a járműben kell tartani.",
     "source": {
-      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
-      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
-      "locator": "47. § (2) c)",
-      "fact": "A rakomány egyenletesen és úgy legyen elhelyezve, hogy a jármű stabilitását számottevően ne rontsa.",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-261-20-22",
+      "title": "261/2011. (XII. 7.) Korm. rendelet",
+      "locator": "22. § (2a)",
+      "fact": "A konténer vagy cserefelépítmény fuvarozása a tömeget és fontosabb jellemzőket tanúsító bizonylat feladó általi átadását követően kezdhető meg. A fuvarozó az iratot a járműben tartja.",
       "readDate": "2026-11-28"
     }
   },
@@ -1082,20 +1082,20 @@
   {
     "sourceId": "HUTR-CAR-023",
     "category": "hutCargo",
-    "question": "Mikor szabályos a rakomány helyzete a raktérajtók és a plató oldalfalai szempontjából a KRESZ szerint?",
+    "question": "Milyen rendezési szempontot ír elő a rendelet a felhasznált vagy rontott fuvarlevelek hiánytalan megőrzéséhez?",
     "options": [
-      "Ha az ajtót kötéllel kitámasztják",
-      "Ha az oldalfalat zászló jelöli",
-      "Ha nem gátolja a lezárásukat",
-      "Ha a nyitott ajtó nem leng"
+      "Kiállításuk dátuma szerinti rendet",
+      "Járműrendszám szerinti csoportosítást",
+      "Sorszámuk szerinti rendet",
+      "Fuvaroztató szerinti csoportosítást"
     ],
     "correct": 2,
-    "explanation": "A rakomány nem gátolhatja a jármű ajtóinak és a rakfelület oldalfalainak lezárását. A nyitott ajtó megtámasztása ezt nem teljesíti.",
+    "explanation": "A felhasznált és a rontott fuvarleveleket is sorszám szerint, hiánytalanul kell megőrizni a bizonylatokra vonatkozó szabályok szerint. A rendelet ehhez a sorszámot nevezi meg rendezési szempontként.",
     "source": {
-      "url": "https://njt.jog.gov.hu/jogszabaly/1975-1-20-24",
-      "title": "1/1975. (II. 5.) KPM-BM együttes rendelet (KRESZ)",
-      "locator": "47. § (2) b)",
-      "fact": "A rakomány nem gátolhatja a jármű ajtajainak, illetve a rakfelület oldalfalainak lezárását.",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2011-261-20-22",
+      "title": "261/2011. (XII. 7.) Korm. rendelet",
+      "locator": "22. § (4), (6)",
+      "fact": "A fuvarlevél szigorú számadású okmány. A felhasznált vagy rontott fuvarleveleket sorszám szerint, hiánytalanul, a bizonylatokra vonatkozó szabályok szerint kell megőrizni.",
       "readDate": "2026-11-28"
     }
   },

@@ -190,3 +190,21 @@ test('after a timeout, Try again waits longer than the first read', async (t) =>
   assert.equal(useStore.getState().training.correctCount, 21, 'a slow read past 10 s still loads');
   assert.equal(notice(), null);
 });
+
+test('a stalled guest-conflict check settles as unknown instead of hanging sign-in', async (t) => {
+  setup(t, 'stalled-check');
+  read = () => new Promise(() => {});
+  const checking = useStore.getState().checkUserHasData('stalled-check');
+  // Earlier tests timed out, so this read has the longer retry deadline.
+  t.mock.timers.tick(ACCOUNT_LOAD_RETRY_TIMEOUT_MS);
+  assert.equal(await checking, null, 'Unknown, so the guest state is never pushed over the account');
+  read = async () => ({ exists: () => true, data: () => ({ completedTests: [{ testId: 1 }] }) });
+  assert.equal(await useStore.getState().checkUserHasData('stalled-check'), true);
+});
+
+test('AuthProvider loads the account, never converts the guest, when the check is unknown', () => {
+  const source = require('node:fs').readFileSync(require('node:path').join(__dirname, '../contexts/AuthContext.tsx'), 'utf8');
+  const unknown = source.slice(source.indexOf('if (hasExistingData === null)'), source.indexOf('} else if (hasExistingData)'));
+  assert.match(unknown, /await loadUserData\(user\.uid\)/);
+  assert.doesNotMatch(unknown, /convertGuestToUser/);
+});

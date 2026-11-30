@@ -230,7 +230,8 @@ interface AppState {
   setPhotoURL: (photoURL: string | null) => void;
   setEmailConsent: (consent: boolean) => void;
   loadUserData: (userId: string) => Promise<void>;
-  checkUserHasData: (userId: string) => Promise<boolean>;
+  /** null: the account could not be read in time, so it is unknown whether it holds progress. */
+  checkUserHasData: (userId: string) => Promise<boolean | null>;
   saveToFirestore: () => Promise<void>;
   /** The write behind saveToFirestore. Call saveToFirestore, which queues it. */
   writeSnapshot: (snapshot: AppState, seq: number) => Promise<void>;
@@ -1162,7 +1163,9 @@ export const useStore = create<AppState>()(
 
       checkUserHasData: async (userId: string) => {
         try {
-          const userDoc = await getDoc(doc(db, 'users', userId));
+          // Timed like loadUserData: a stalled read here left Google sign-in
+          // stuck on /login with the avatar showing (Nov 30 2026).
+          const userDoc = await readAccount(userId);
           if (userDoc.exists()) {
             const data = userDoc.data();
             // An account a guest checkout made ("gc_") starts with nothing but
@@ -1176,7 +1179,9 @@ export const useStore = create<AppState>()(
           return false;
         } catch (error) {
           console.error('Error checking user data:', error);
-          return false;
+          // Unknown, not empty: false would push the guest's state over an
+          // account that may hold progress.
+          return null;
         }
       },
 

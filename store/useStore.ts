@@ -4,6 +4,7 @@ import { persist, createJSONStorage } from 'zustand/middleware';
 import { Question, TestSession, UserAnswer, TestAttemptStats, QuestionPerformance, Subscription } from '@/types';
 import { doc, getDoc, updateDoc, runTransaction } from 'firebase/firestore';
 import { compactCompletedTests, expandCompletedTests } from '@/lib/testHistoryCompact';
+import { fitUserDocPayload } from '@/lib/userDocBudget';
 import { isMcpProgressConflict } from '@/lib/mcpProgressGuard';
 import { createSaveQueue } from '@/lib/saveQueue';
 import { readAccount } from '@/lib/accountLoad';
@@ -1301,14 +1302,24 @@ export const useStore = create<AppState>()(
               superAmazingEligible: samEligible,
             },
           };
+          // Past Firestore's 1 MiB limit every save is refused, so the stored
+          // copy drops its oldest detail first (lib/userDocBudget.ts).
+          const fitted = fitUserDocPayload(payload);
+          if (fitted.testsTrimmed || fitted.historyDropped) {
+            console.warn(
+              `Progress document trimmed to fit Firestore's limit: ${fitted.before} -> ${fitted.after} bytes, ` +
+                `${fitted.testsTrimmed} old tests without question text, ${fitted.historyDropped} oldest training answers dropped.`,
+            );
+          }
+          const toWrite = fitted.payload;
           await runTransaction(db, async (transaction) => {
             const remote = await transaction.get(userRef);
             assertMcpProgressRevision(userId, 'catalog', remote.data());
             // A newer snapshot from this page is already on the account: this
             // one is older and must not replace it.
             if (seq < savedSeq) return;
-            if (remote.exists()) transaction.update(userRef, payload);
-            else transaction.set(userRef, { ...payload, createdAt: new Date().toISOString() }, { merge: true });
+            if (remote.exists()) transaction.update(userRef, toWrite);
+            else transaction.set(userRef, { ...toWrite, createdAt: new Date().toISOString() }, { merge: true });
           });
           savedSeq = Math.max(savedSeq, seq);
           if (get().userId === userId && get().syncFailures !== 0) set({ syncFailures: 0 });

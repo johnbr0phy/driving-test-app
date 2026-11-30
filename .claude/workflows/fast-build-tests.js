@@ -1,0 +1,121 @@
+export const meta = {
+  name: 'fast-build-tests',
+  description: 'Fast build: research and write v1 banks in parallel, blind-review on Fable, options-only on Sonnet, fix, then wire each exam with the scaffolder',
+  whenToUse: 'The /fast-build skill runs this with args {ids, branch}. A leaner sibling of /build-tests for v1 exams; /build-tests is unchanged.',
+  phases: [
+    { title: 'Build', detail: 'one builder per exam: research, spec, questions, checks (tools/fastbuild/BUILDER.md)' },
+    { title: 'Review', detail: 'keyless blind answers on Fable, options-only pass on Sonnet' },
+    { title: 'Fix', detail: 'settle every disagreement and surface hit against sources.md' },
+    { title: 'Integrate', detail: 'scaffolder wires each exam, screenshots, checks, one commit per exam' },
+  ],
+}
+
+const A = args || {}
+const IDS = A.ids || []
+const BRANCH = A.branch
+// Models (John, 2026-11-27: a 50-test run on the session's own model used most of a week's
+// allowance). Never leave an agent's model unset: unset inherits the coordinator's.
+// Fable has its own weekly allowance; Sonnet does the surface-cue and script-running steps.
+const BUILD_MODEL = A.buildModel || 'fable'
+const BLIND_MODEL = A.blindModel || 'fable' // must know the subject
+const SURFACE_MODEL = A.surfaceModel || 'sonnet' // options-only, confirm, scoring
+if (!IDS.length || !BRANCH) throw new Error('args: {ids: ["bcba", ...], branch: "claude/..."}')
+if (IDS.length > 16) throw new Error('at most 16 exams per run')
+
+const REPO = '/home/user/driving-test-app'
+const COMMON = `Repo ${REPO}, branch ${BRANCH}. Several agents work in this checkout at once, each on its own exam.`
+
+const BUILT = {
+  type: 'object',
+  properties: {
+    id: { type: 'string' },
+    status: { type: 'string', enum: ['built', 'failed'] },
+    reason: { type: 'string', description: 'why it failed, empty when built' },
+    bankFile: { type: 'string' },
+    blindDir: { type: 'string' },
+    optsDir: { type: 'string' },
+  },
+  required: ['id', 'status', 'reason'],
+}
+const SCORE = {
+  type: 'object',
+  properties: {
+    blindAgreement: { type: 'string' },
+    disagreements: { type: 'array', items: { type: 'string' }, description: 'questionIds where the blind reviewer differed from the key' },
+    surfaceHits: { type: 'array', items: { type: 'string' }, description: 'questionIds of S-tagged picks that found the key' },
+    optionsOnlyVerdict: { type: 'string' },
+  },
+  required: ['disagreements', 'surfaceHits'],
+}
+const FIXED = {
+  type: 'object',
+  properties: {
+    id: { type: 'string' },
+    status: { type: 'string', enum: ['ready', 'failed'] },
+    findings: { type: 'integer', description: 'items changed after review' },
+    notes: { type: 'string' },
+  },
+  required: ['id', 'status', 'findings', 'notes'],
+}
+
+function buildPrompt(id) {
+  return `${COMMON}
+Build the practice exam with id "${id}". Its entry (name, owner, region, siblings) is in tools/queue/backlog.json.
+Follow tools/fastbuild/BUILDER.md exactly; it is your whole brief. Read tools/fastbuild/SPEC.md and tools/fastbuild/example.spec.json for the spec format, and one nearby exam's docs/exams/<id>.md for tone. Do not read tools/next100/BRIEF.md or the exam-bank skill.
+Write the review dirs as /tmp/fastbuild/${id}/blind and /tmp/fastbuild/${id}/opts.
+Return status "failed" with the reason if the stop rule applies.`
+}
+
+const results = await pipeline(
+  IDS,
+  // Build
+  (id) => agent(buildPrompt(id), { label: `build:${id}`, phase: 'Build', schema: BUILT, model: BUILD_MODEL }),
+  // Review: two fresh readers (blind on Fable, options-only on Sonnet), then a scorer, then a confirmer for surface hits
+  async (b, id) => {
+    if (!b || b.status !== 'built') return { build: b || { id, status: 'failed', reason: 'builder died' } }
+    const [blind, opts] = await parallel([
+      () => agent(`Answer a multiple-choice exam. Read ONLY ${b.blindDir}/rev/questions.json; open no other file in the repo or in ${b.blindDir}. For each item pick the best option from subject knowledge and write ${b.blindDir}/rev/answers.json as {"Q001": {"pick": "B", "conf": "high|med|low", "note": "why, if the item looks flawed or has two defensible answers"}}. Recompute every number. Return "done".`,
+        { label: `blind:${id}`, phase: 'Review', model: BLIND_MODEL }),
+      () => agent(`Options-only review. Read ONLY ${b.optsDir}/blind.json (never private-key.json or any other file). For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${b.optsDir}/answers.json as {"X001": {"pick": "C", "why": "K"}}. Return "done".`,
+        { label: `opts:${id}`, phase: 'Review', model: SURFACE_MODEL }),
+    ])
+    const score = await agent(`${COMMON} Run, from ${REPO}: python3 -I tools/blind_answers.py score ${b.blindDir} and python3 -I tools/options_only.py score ${b.optsDir}. Map each anonymous id back to the bank questionId using the private keys. Report the disagreements and the S-tagged hits that found the key.`,
+      { label: `score:${id}`, phase: 'Review', schema: SCORE, effort: 'low', model: SURFACE_MODEL })
+    let confirm = ''
+    if (score && score.surfaceHits.length) {
+      confirm = await agent(`${COMMON} In ${b.bankFile}, read these whole questions (stem and options): ${score.surfaceHits.join(', ')}. For each, would a candidate with no subject knowledge find the key from the options' form alone (length, tone, echo, the only safe-sounding one)? Answer per id: "gives away" or "needs knowledge", one line each with the reason.`,
+        { label: `confirm:${id}`, phase: 'Review', model: SURFACE_MODEL })
+    }
+    return { build: b, score, confirm }
+  },
+  // Fix
+  async (r, id) => {
+    if (r.build.status !== 'built') return { id, status: 'failed', findings: 0, notes: r.build.reason }
+    return agent(`${COMMON}
+Settle the review of exam "${id}" (sources and q files in tools/next100/${id}/, bank ${r.build.bankFile}).
+Blind review disagreements: ${JSON.stringify(r.score?.disagreements || [])} (full detail: python3 -I tools/blind_answers.py score ${r.build.blindDir}).
+Surface hits confirmed as giveaways: ${r.confirm || 'none'}.
+For each disagreement decide against sources.md: fix the item in its q_<segment>.py (wrong key, two defensible answers, factual error) or keep it. Rewrite every confirmed giveaway with parallel wrong options. Keep questionIds stable. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} must print ALL PASS. Follow tools/fastbuild/BUILDER.md for style. Edit only that exam's files.
+Return status "failed" only if the bank cannot be made to pass.`,
+      { label: `fix:${id}`, phase: 'Fix', schema: FIXED, model: BUILD_MODEL })
+  },
+)
+
+const ready = results.filter((r) => r && r.status === 'ready')
+const failed = IDS.map((id, i) => results[i] || { id, status: 'failed', notes: 'dropped' }).filter((r) => r.status !== 'ready')
+log(`${ready.length} ready, ${failed.length} failed`)
+if (!ready.length) return { ready, failed }
+
+// Integrate: one agent, one exam at a time, scripts do the wiring.
+phase('Integrate')
+const integration = await agent(`${COMMON} You are the only agent touching shared files now.
+For each of these exams in order: ${ready.map((r) => r.id).join(', ')}
+1. npx tsx tools/fastbuild/scaffold.ts tools/next100/<id>/spec.json   (fix the spec and rerun if it reports a problem; never hand-wire what it writes)
+2. Landing screenshots, light and dark (scripts/shoot_landing.js, as the exam-bank skill describes).
+3. Record the review in tools/queue/reviews.json: "<id>": [{"date": "<today>", "kind": "blind review at build", "pr": null, "findings": <n>}] with n from: ${JSON.stringify(ready.map((r) => ({ id: r.id, findings: r.findings })))}
+4. git add the exam's files and commit "<id>: fast build (bank, review fixes, scaffolded wiring)". Then npx tsx scripts/build-landing-dates.ts and commit lib/landingDates.json and lib/examLaunchDates.json.
+After all exams: npx tsc --noEmit, npm run lint, npm test, bash scripts/automerge-checks.sh. Fix what fails, commit, and git push -u origin ${BRANCH}. Do not open a PR.
+Return a short table: exam, route, bank size, pass mark, findings fixed, and every check run with its result.`,
+  { label: 'integrate', phase: 'Integrate', model: BUILD_MODEL })
+
+return { ready, failed, integration }

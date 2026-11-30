@@ -1,0 +1,55 @@
+---
+name: fast-build
+description: Leaner, script-heavy way to build Tigertest v1 practice tests. Builders get a short card instead of the full briefs, write a spec plus question files, check every category as they go; reviews run on Fable and Sonnet; a scaffolder script does all app wiring. Use when John says "fast build", "/fast-build", or asks to build tests the fast or cheap way. /build-tests is unchanged and stays the default.
+---
+
+# Fast build
+
+A sibling of `/build-tests` with the same quality bar and fewer tokens. Nothing in the original
+flow changes; the two can be used side by side. v1 exams only: a pick that needs v2 goes to
+`/build-tests`.
+
+What is different:
+- Builders read `tools/fastbuild/BUILDER.md` (about 6 KB) instead of the exam-bank skill,
+  wiring.md and `tools/next100/BRIEF.md` (about 130 KB).
+- Builders write `spec.json` and `q_<segment>.py` files only. `tools/fastbuild/build_bank.py`
+  makes the bank (no per-exam build.py), `tools/fastbuild/check_bank.py` runs every check with
+  quiet output, per category while writing.
+- Models follow `/build-tests` (John, 2026-11-27): builders, fixers, integration and the blind
+  reviewer run on Fable; the options-only reviewer, scorer and confirm step on Sonnet. No agent
+  runs with its model unset. If the Fable allowance runs out, stop starting builds and tell John.
+- Same review method: fresh reviewers, keyless files, same scoring and confirm step.
+- The scaffolder refuses a spec whose dashboard has fewer than eight steps (sets plus 4 tests).
+- `tools/fastbuild/scaffold.ts` writes all wiring from the spec (about 30 files: config,
+  unions, dictionaries, both themes, catalog, region, facts, wrappers, landing, docs, search tests,
+  SEO dates, generated JSON). idBase is assigned at integration, so builders never collide.
+
+## Run
+
+1. **Picks.** Same as `/build-tests` step 1: ids from John, or the ranking where the key exists.
+   Skip ids already in `lib/testCatalog.ts`. At most 16.
+2. **Branch.** `git fetch origin` and branch from `origin/main` as `claude/fast-build-<date>`
+   (or the session's assigned branch).
+3. **Workflow.** Run the saved workflow `fast-build-tests` with
+   `args: {ids: [...], branch: "<branch>"}`. Builders run in parallel, then review, fix and a
+   single integration agent that scaffolds, screenshots, commits and pushes.
+4. **PR.** As `/build-tests` step 4: one PR "N new tests: A, B, C" with the same table, the review
+   findings, what is not modelled, failed ids with reasons. New tests wait for John.
+5. **Sheet and report.** As `/build-tests` steps 5 and 6.
+
+Without the Workflow tool, do the same by hand: one Agent per pick with the prompt in
+`buildPrompt()` of `.claude/workflows/fast-build-tests.js`, then the review and fix prompts from
+the same file, then the integration steps yourself.
+
+## Scaffolder by itself
+
+Useful for any v1 exam whose bank and sources are done:
+
+```bash
+npx tsx tools/fastbuild/scaffold.ts tools/next100/<id>/spec.json --dry-run
+npx tsx tools/fastbuild/scaffold.ts tools/next100/<id>/spec.json
+```
+
+It validates the spec first (pools sum to 50, every category in one set, hub group exists, icon
+exists, hue clash, white-text contrast, Free wording, no em dashes, bank matches pools) and
+writes nothing on error. Reruns skip what is already wired.

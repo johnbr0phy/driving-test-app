@@ -21,7 +21,7 @@ const TEACHER_LED = new Set([
   "cslblaw",
   "fdnyf03",
   "ukwolvph",
-  "ccnpencor", "pspo", "pmiacp", "safe", "hvacjourney", "waterop", "wastewaterop", "ukcemap2",
+  "ccnpencor", "pspo", "pmiacp", "safe", "hvacjourney", "plumberjourney", "waterop", "wastewaterop", "ukcemap2",
   "dispatcher",
   "realestatebroker",
   "frcivique",

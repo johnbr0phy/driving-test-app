@@ -6832,6 +6832,19 @@
     --brand-border-light: 202 20% 89%;
     --brand-gradient-to: 212 20% 96%;
   }
+  /* Journeyman plumber (IPC) theme: copper pipe */
+  [data-theme="plumberjourney"] {
+    --brand: 18 75% 40%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 70% 96%;
+    --brand-hover: 18 75% 35%;
+    --brand-dark: 18 75% 30%;
+    --brand-darker: 18 75% 22%;
+    --brand-muted: 18 35% 65%;
+    --brand-border: 18 40% 78%;
+    --brand-border-light: 18 40% 89%;
+    --brand-gradient-to: 28 50% 96%;
+  }
   /* R-410A safety certification theme: gauge violet */
   [data-theme="r410a"] {
     --brand: 287 75% 40%;
@@ -15047,6 +15060,17 @@
     --brand-muted: 202 20% 45%;
     --brand-dark: 202 30% 65%;
     --brand-darker: 202 30% 78%;
+  }
+  .dark [data-theme="plumberjourney"] {
+    --brand: 18 75% 44.5%;
+    --brand-hover: 18 75% 36.5%;
+    --brand-light: 18 45% 13%;
+    --brand-gradient-to: 28 40% 11%;
+    --brand-border-light: 18 35% 24%;
+    --brand-border: 18 40% 34%;
+    --brand-muted: 18 35% 45%;
+    --brand-dark: 18 75% 65%;
+    --brand-darker: 18 75% 78%;
   }
 
   .dark [data-theme="pmiacp"] {

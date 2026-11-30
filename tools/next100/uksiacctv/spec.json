@@ -1,0 +1,257 @@
+{
+  "id": "uksiacctv",
+  "stateCode": "UKSIACCTV",
+  "idBase": "auto",
+  "slug": "/sia-cctv-operator",
+  "landingPath": "/sia-cctv-operator-practice-test",
+  "bankFile": "data/sia-cctv-operator-questions.json",
+  "sourcesDir": "tools/next100/uksiacctv",
+  "name": "SIA CCTV Operator Practice Test",
+  "shortName": "SIA CCTV Operator",
+  "examLabel": "SIA CCTV operator exams",
+  "fullName": "Level 2 Award for CCTV Operators (Public Space Surveillance) in the Private Security Industry",
+  "questionIdPrefix": "UKCCTV-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "SIA knowledge and skills specifications for common security industry knowledge and public space surveillance (CCTV) (February 2021, in force 1 April 2021) and the Pearson BTEC Level 2 Award for CCTV Operators (Public Space Surveillance) specification, Issue 1, April 2021 (checked 2026-11-30). Two multiple-choice unit exams: Unit 1 Principles of Working in the Private Security Industry 72 questions, Unit 2 Principles and Practices of Working as a CCTV Operator 40, each passed at 70%. Scaled to 50 by largest remainder: Unit 1 32, Unit 2 18. No weights are published inside a unit, so Unit 1 is split 10/9/7/6 and Unit 2 3/6/3/3/3 by the number of assessment criteria in each learning outcome (Unit 2 knowledge outcomes 1 to 7; outcomes 8 and 9 are practical).",
+  "categories": [
+    {
+      "key": "siaCctvIndustryLaw",
+      "label": "The Industry, Law & Arrest",
+      "perTest": 10,
+      "segment": "LAW"
+    },
+    {
+      "key": "siaCctvSafetyFire",
+      "label": "Health & Safety, Fire & Emergencies",
+      "perTest": 9,
+      "segment": "SAF"
+    },
+    {
+      "key": "siaCctvCommsRecords",
+      "label": "Communication, Records & Post-Incident",
+      "perTest": 7,
+      "segment": "COM"
+    },
+    {
+      "key": "siaCctvTerrorVulnerable",
+      "label": "Terror Threats & Vulnerable People",
+      "perTest": 6,
+      "segment": "TER"
+    },
+    {
+      "key": "siaCctvRoles",
+      "label": "CCTV Purposes, Roles & Stakeholders",
+      "perTest": 3,
+      "segment": "ROL"
+    },
+    {
+      "key": "siaCctvLegislation",
+      "label": "CCTV Legislation & Codes of Practice",
+      "perTest": 6,
+      "segment": "LEG"
+    },
+    {
+      "key": "siaCctvProcedures",
+      "label": "Operational Procedures & Audit Trail",
+      "perTest": 3,
+      "segment": "OPS"
+    },
+    {
+      "key": "siaCctvEquipment",
+      "label": "Equipment & Surveillance Techniques",
+      "perTest": 3,
+      "segment": "EQP"
+    },
+    {
+      "key": "siaCctvIncidents",
+      "label": "Incidents & Control Room Safety",
+      "perTest": 3,
+      "segment": "INC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Industry, Law & Arrest",
+      "categories": [
+        "siaCctvIndustryLaw"
+      ]
+    },
+    {
+      "name": "Health & Safety, Fire & Emergencies",
+      "categories": [
+        "siaCctvSafetyFire"
+      ]
+    },
+    {
+      "name": "Communication, Terror Threats & Vulnerable People",
+      "categories": [
+        "siaCctvCommsRecords",
+        "siaCctvTerrorVulnerable"
+      ]
+    },
+    {
+      "name": "CCTV Roles & Legislation",
+      "categories": [
+        "siaCctvRoles",
+        "siaCctvLegislation"
+      ]
+    },
+    {
+      "name": "Procedures, Equipment & Incidents",
+      "categories": [
+        "siaCctvProcedures",
+        "siaCctvEquipment",
+        "siaCctvIncidents"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your SIA CCTV Operator progress and track every question you miss",
+    "trainingSub": "Five sets that follow the two units of the CCTV operator qualification, from the law and fire safety to surveillance legislation, control room procedures and evidential images. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the proportions of the two unit exams, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Industry, Law & Arrest.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your course exams."
+    ],
+    "sourceLine": "Based on the SIA knowledge and skills specifications for public space surveillance (CCTV) and the awarding body unit content. Original questions; England and Wales law, and control room procedures vary with each system."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 208,
+    "saturation": 25,
+    "lightness": 10,
+    "comment": "SIA CCTV operator theme (UK): dark control-room slate, hue 208"
+  },
+  "mascot": "uksia",
+  "catalog": {
+    "blurb": "Practice for the SIA CCTV operator licence-linked exams: the private security industry and the law, fire and emergencies, terror threat awareness, data protection and human rights, covert surveillance rules, control room procedures, evidential image sizes and incident response, weighted like the two unit exams with their 70% pass mark.",
+    "org": "Security Industry Authority (SIA) · Level 2 Award for CCTV Operators (Public Space Surveillance) in the Private Security Industry",
+    "group": "UK workplace and trade certificates",
+    "aliases": "sia cctv sia cctv operator cctv licence test public space surveillance licence pss cctv sia cctv mock exam level 2 award for cctv operators public space surveillance in the private security industry cctv operator course exam uk cctv control room operator sia cctv badge principles and practices of working as a cctv operator video surveillance operator",
+    "searchCases": [
+      [
+        "sia cctv",
+        "UK"
+      ],
+      [
+        "cctv operator licence",
+        "UK"
+      ],
+      [
+        "public space surveillance",
+        "UK"
+      ]
+    ]
+  },
+  "teacherLed": "an SIA CCTV operator licence-linked course",
+  "facts": {
+    "answer": "To apply for an SIA public space surveillance (CCTV) licence you first pass the Level 2 Award for CCTV Operators (Public Space Surveillance) in the Private Security Industry. Pearson's specification sets two multiple-choice exams: 72 questions in 110 minutes on the private security industry and 40 questions in 60 minutes on working as a CCTV operator. Each needs 70%, and the course also has practical assessments.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "72 + 40 multiple choice, in two unit exams"
+      },
+      {
+        "label": "Time",
+        "value": "110 and 60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% in each exam, plus the practical assessments"
+      },
+      {
+        "label": "Guided learning",
+        "value": "30 hours"
+      }
+    ],
+    "basedOn": "the SIA knowledge and skills specifications (February 2021) and the Pearson BTEC Level 2 Award for CCTV Operators (Public Space Surveillance) specification, Issue 1 (April 2021), checked November 2026",
+    "source": {
+      "name": "SIA: specifications for licence-linked training",
+      "url": "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training"
+    }
+  },
+  "landing": {
+    "title": "Free SIA CCTV Operator Practice Test 2026 - CCTV Licence Mock Exam",
+    "metaDescription": "SIA CCTV operator practice: 200 original questions on the law, data protection, covert surveillance, control room procedures and evidential images. Start free.",
+    "description": "Practice for the SIA CCTV operator licence-linked qualification, the Level 2 Award for CCTV Operators (Public Space Surveillance) in the Private Security Industry: 200 original questions on the industry and the law, citizen's arrest, health and safety, fire and emergencies, terror threat awareness, vulnerable people, data protection, human rights, covert surveillance, codes of practice, control room procedures, the audit trail, equipment, surveillance techniques, evidential image sizes and incident response. Four 50-question tests in the proportions of the two unit exams, with the 70% pass mark and an explanation on every question.",
+    "keywords": "SIA CCTV practice test, SIA CCTV mock exam, CCTV operator licence test, public space surveillance practice questions, level 2 award for CCTV operators, CCTV operator course exam UK, SIA CCTV test 2026",
+    "currency": "GBP",
+    "subtitle": "200 CCTV operator questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 SIA CCTV operator practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like the two unit exams",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Industry, Law & Arrest to Procedures, Equipment & Incidents. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix the two units in the proportions of the real exams, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the SIA Public Space Surveillance Specification",
+    "blueprintIntro": "The SIA sets what every CCTV operator course must teach, and the awarding bodies test it in two multiple-choice exams. Pearson's specification gives 72 questions on the private security industry and 40 on working as a CCTV operator. The practice tests here keep that split in 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Unit 1: Principles of Working in the Private Security Industry",
+        "weight": "72 questions"
+      },
+      {
+        "name": "Unit 2: Principles and Practices of Working as a CCTV Operator",
+        "weight": "40 questions"
+      }
+    ],
+    "studyHeading": "How to Pass the SIA CCTV Operator Exams",
+    "studyTips": [
+      {
+        "title": "Match each Act to what it controls",
+        "body": "The CCTV unit names several Acts and they are easy to mix up. Link data protection to how footage is stored and shared, freedom of information to requests made to public bodies, the Protection of Freedoms Act to the Surveillance Camera Code, human rights to privacy, and RIPA to covert surveillance and who authorises it."
+      },
+      {
+        "title": "Learn the image sizes as a ladder",
+        "body": "The unit content sets how much of the screen a person should fill for each purpose: 10% to detect, 25% to observe, 50% to recognise and 100% to identify. Learn them in order so the neighbouring figure does not catch you out."
+      },
+      {
+        "title": "Do not neglect the common unit",
+        "body": "The larger exam is the one every security operative sits, on the industry, the law, arrest, fire, emergencies, terror threats and vulnerable people. It carries almost two thirds of the questions, so give it the same share of your revision."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before your course exams, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "SIA CCTV Operator Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are in the SIA CCTV operator exams?",
+        "a": "Pearson's specification for the Level 2 Award for CCTV Operators (Public Space Surveillance) sets two multiple-choice exams: 72 questions in 110 minutes on Principles of Working in the Private Security Industry, and 40 questions in 60 minutes on Principles and Practices of Working as a CCTV Operator. Other awarding bodies deliver the same SIA content and may lay their papers out differently, so check with your training provider."
+      },
+      {
+        "q": "What is the pass mark?",
+        "a": "70 percent in each multiple-choice exam, which is 50 of 72 and 28 of 40 in Pearson's specification. The qualification also has assessments that are not multiple choice: an evidential statement in the first unit, and in the CCTV unit a practical scenario in a control room with a portfolio, plus a workbook. The practice tests here cover the multiple-choice knowledge only."
+      },
+      {
+        "q": "What do the exams cover?",
+        "a": "The first unit is common to SIA front line courses: the private security industry, civil and criminal law, arrest, health and safety, fire, emergencies, communication, record keeping, terror threats, vulnerable people and post-incident management. The CCTV unit covers the purpose of surveillance systems and the control room team, data protection, freedom of information, the Protection of Freedoms Act, human rights, covert surveillance under RIPA, voyeurism, codes of practice, operational procedures, the audit trail, equipment, surveillance techniques, evidential image sizes, incidents and control room health and safety."
+      },
+      {
+        "q": "Who needs an SIA CCTV licence?",
+        "a": "The SIA says you need a public space surveillance (CCTV) licence if, under a contract for services, you use CCTV to identify people or watch their activities, to guard premises against disorder or damage or to guard people against assault or injury. That includes viewing recorded footage. A door supervisor or security guard licence only allows CCTV use to guard against unauthorised access, damage to property and theft. You must be 18 or over to hold a licence."
+      },
+      {
+        "q": "Is the CCTV qualification changing?",
+        "a": "The SIA began a review of all licence-linked qualifications in November 2025 and published a draft public space surveillance specification in August 2026. Until new specifications are in force, courses follow the February 2021 specification that these questions are built on. Ask your training provider which version your course uses."
+      },
+      {
+        "q": "Are these the real exam questions?",
+        "a": "No. Exam papers are confidential. Every question here is written by Tigertest from the SIA specifications, the published unit content and the legislation it names, so it covers the same learning outcomes without copying any paper or sample assessment. Tigertest is not affiliated with the SIA or any awarding body. Law questions follow England and Wales; arrest law differs in Scotland and Northern Ireland."
+      }
+    ],
+    "ctaHeading": "Ready for Your CCTV Operator Course?",
+    "ctaText": "Start for free. No account required. 200 questions across both units.",
+    "teachClass": "an SIA CCTV operator course",
+    "teachWhat": "units"
+  }
+}

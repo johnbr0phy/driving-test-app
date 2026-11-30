@@ -1,0 +1,269 @@
+{
+  "id": "bloodborne",
+  "stateCode": "BBP",
+  "idBase": "auto",
+  "slug": "/bloodborne-pathogens",
+  "landingPath": "/bloodborne-pathogens-practice-test",
+  "bankFile": "data/bloodborne-pathogens-questions.json",
+  "sourcesDir": "tools/next100/bloodborne",
+  "name": "Bloodborne Pathogens Practice Test",
+  "shortName": "Bloodborne Pathogens",
+  "examLabel": "bloodborne pathogens training test",
+  "fullName": "Bloodborne pathogens training test (OSHA 29 CFR 1910.1030)",
+  "questionIdPrefix": "BBP-",
+  "icon": "syringe",
+  "passPct": 70,
+  "blueprintComment": "OSHA 29 CFR 1910.1030(g)(2)(vii) training elements A to N (standard as revised January 18, 2001 under the Needlestick Safety and Prevention Act; checked 2026-11-30). OSHA sets no exam and publishes no weights, so the split is Tigertest's: diseases and transmission 7, scope, definitions and exposure control plan 8, universal precautions and controls 8, PPE 6, housekeeping, waste and laundry 6, hepatitis B vaccination 4, exposure incidents and follow-up 6, labels, training and records 5. The 70% pass line is Tigertest's own; employers and training providers set any real test.",
+  "categories": [
+    {
+      "key": "bbpDisease",
+      "label": "Bloodborne Diseases & Transmission",
+      "perTest": 7,
+      "segment": "DIS"
+    },
+    {
+      "key": "bbpScope",
+      "label": "The Standard, Definitions & Exposure Control Plan",
+      "perTest": 8,
+      "segment": "SCP"
+    },
+    {
+      "key": "bbpControls",
+      "label": "Universal Precautions & Work Controls",
+      "perTest": 8,
+      "segment": "CTL"
+    },
+    {
+      "key": "bbpPpe",
+      "label": "Personal Protective Equipment",
+      "perTest": 6,
+      "segment": "PPE"
+    },
+    {
+      "key": "bbpHousekeeping",
+      "label": "Housekeeping, Regulated Waste & Laundry",
+      "perTest": 6,
+      "segment": "HSK"
+    },
+    {
+      "key": "bbpVaccine",
+      "label": "Hepatitis B Vaccination",
+      "perTest": 4,
+      "segment": "VAC"
+    },
+    {
+      "key": "bbpPostExposure",
+      "label": "Exposure Incidents & Follow-up",
+      "perTest": 6,
+      "segment": "PEX"
+    },
+    {
+      "key": "bbpLabels",
+      "label": "Labels, Training & Records",
+      "perTest": 5,
+      "segment": "LBL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Diseases & the OSHA Standard",
+      "categories": [
+        "bbpDisease",
+        "bbpScope"
+      ]
+    },
+    {
+      "name": "Precautions, Controls & PPE",
+      "categories": [
+        "bbpControls",
+        "bbpPpe"
+      ]
+    },
+    {
+      "name": "Housekeeping, Waste & Labels",
+      "categories": [
+        "bbpHousekeeping",
+        "bbpLabels"
+      ]
+    },
+    {
+      "name": "Vaccination & Exposure Follow-up",
+      "categories": [
+        "bbpVaccine",
+        "bbpPostExposure"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your bloodborne pathogens progress and track every question you miss",
+    "trainingSub": "Four sets that follow the training topics in OSHA's bloodborne pathogens standard, from how the diseases spread to what happens after an exposure. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across every training topic in the standard, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Diseases & the OSHA Standard.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Go take your bloodborne pathogens training test."
+    ],
+    "sourceLine": "Based on OSHA's Bloodborne Pathogens standard, 29 CFR 1910.1030, OSHA's interpretations and CDC and NIOSH guidance. Original questions; your employer's exposure control plan and state rules also apply."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 3,
+    "saturation": 88,
+    "lightness": 48,
+    "comment": "Bloodborne pathogens theme: biohazard red"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for your annual bloodborne pathogens training test under OSHA 29 CFR 1910.1030: HIV, hepatitis B and C, the exposure control plan, universal precautions, sharps and work practice controls, PPE, regulated waste, hepatitis B vaccination, what to do after an exposure, labels and records.",
+    "org": "OSHA · Bloodborne Pathogens standard, 29 CFR 1910.1030",
+    "group": "Workplace & job certifications",
+    "aliases": "bloodborne pathogens bbp test bloodborne pathogens training bloodborne pathogens quiz bloodborne pathogens certification osha bloodborne pathogens 1910.1030 bbp certification bbp training quiz blood borne pathogens needlestick sharps safety exposure control plan universal precautions tattoo bloodborne pathogens healthcare annual training",
+    "searchCases": [
+      [
+        "bloodborne pathogens",
+        "US"
+      ],
+      [
+        "bbp test",
+        "US"
+      ],
+      [
+        "blood borne pathogens quiz",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a bloodborne pathogens training course",
+  "facts": {
+    "answer": "Bloodborne pathogens training is required by OSHA's standard 29 CFR 1910.1030 for every employee with occupational exposure to blood or other potentially infectious materials. It is given at initial assignment and at least once a year, during working hours and at no cost. OSHA sets no exam, question count or pass mark; any test is set by the employer or the training provider.",
+    "rows": [
+      {
+        "label": "Required by",
+        "value": "OSHA 29 CFR 1910.1030"
+      },
+      {
+        "label": "When",
+        "value": "At initial assignment, then at least annually"
+      },
+      {
+        "label": "Test and pass mark",
+        "value": "Set by the employer or training provider, not by OSHA"
+      },
+      {
+        "label": "Training records",
+        "value": "Kept by the employer for 3 years"
+      }
+    ],
+    "basedOn": "the text of OSHA's Bloodborne Pathogens standard, 29 CFR 1910.1030, checked November 2026",
+    "source": {
+      "name": "OSHA: 29 CFR 1910.1030 Bloodborne pathogens",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030"
+    }
+  },
+  "landing": {
+    "title": "Free Bloodborne Pathogens Practice Test 2026 - OSHA BBP Training Quiz",
+    "metaDescription": "Bloodborne pathogens practice test: 200 original questions on OSHA 1910.1030, universal precautions, sharps, PPE, hepatitis B vaccine and exposure follow-up. Start free.",
+    "description": "Practice for your bloodborne pathogens training test: 200 original questions on OSHA's standard 29 CFR 1910.1030, covering HIV, hepatitis B and hepatitis C, the exposure control plan, universal precautions, sharps and work practice controls, PPE, housekeeping and regulated waste, hepatitis B vaccination, what to do after an exposure incident, labels, training and records. Four 50-question tests with an explanation on every question.",
+    "keywords": "bloodborne pathogens practice test, bloodborne pathogens quiz, BBP test questions, OSHA bloodborne pathogens training test, 1910.1030 quiz, bloodborne pathogens test answers explained, BBP certification practice 2026",
+    "currency": "USD",
+    "subtitle": "200 bloodborne pathogens questions built on OSHA's standard, with an explanation on every one. Free to start, no account needed.",
+    "featureList": [
+      "200 bloodborne pathogens practice questions",
+      "4 practice tests of 50 questions",
+      "Every training topic in OSHA 29 CFR 1910.1030",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Diseases & the OSHA Standard to Vaccination & Exposure Follow-up. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every training topic in the standard, with a 70% line to aim for and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on OSHA's Bloodborne Pathogens Standard",
+    "blueprintIntro": "OSHA's standard lists what bloodborne pathogens training must cover but sets no exam and no topic weights, so the split below is Tigertest's own. Each practice test draws questions from all eight areas, with the most on the rules workers use every day: the exposure control plan, universal precautions and safe handling of sharps.",
+    "contentAreas": [
+      {
+        "name": "Bloodborne Diseases & Transmission",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "The Standard, Definitions & Exposure Control Plan",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Universal Precautions & Work Controls",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Personal Protective Equipment",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Housekeeping, Regulated Waste & Laundry",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Hepatitis B Vaccination",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Exposure Incidents & Follow-up",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Labels, Training & Records",
+        "weight": "5 of 50"
+      }
+    ],
+    "studyHeading": "How to Prepare for a Bloodborne Pathogens Test",
+    "studyTips": [
+      {
+        "title": "Learn the standard's own words",
+        "body": "Most test questions turn on a definition: occupational exposure, exposure incident, regulated waste, engineering control, work practice control. Know what each one covers and where it stops, for example that blood on intact skin is not an exposure incident."
+      },
+      {
+        "title": "Keep the time limits straight",
+        "body": "A handful of numbers come up again and again: the vaccine offer within 10 working days, the written opinion within 15 days, a blood sample held 90 days, training records kept 3 years and medical records for employment plus 30 years."
+      },
+      {
+        "title": "Know the order after an exposure",
+        "body": "First aid comes first: wash the wound with soap and water or flush the eyes, nose or mouth. Then report it right away so the confidential medical evaluation can begin. Questions often test which step comes before which."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest topic, then read your own workplace's exposure control plan, which your real training is built around."
+      }
+    ],
+    "faqHeading": "Bloodborne Pathogens Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there an official OSHA bloodborne pathogens test?",
+        "a": "No. OSHA's standard, 29 CFR 1910.1030, requires training but sets no exam, question count, time limit or pass mark. Employers and training providers write their own quizzes, so the length and the score needed vary. The practice tests here use 50 questions and a 70 percent line of Tigertest's own choosing."
+      },
+      {
+        "q": "Who needs bloodborne pathogens training?",
+        "a": "Every employee with occupational exposure, which the standard defines as reasonably anticipated contact with blood or other potentially infectious materials while doing the job. That includes many health care, dental, laboratory, emergency response and custodial jobs. Part-time and temporary employees are covered. Some states add their own rules for jobs such as tattooing and body art, so check with your state."
+      },
+      {
+        "q": "How often is bloodborne pathogens training required?",
+        "a": "At the time of initial assignment to tasks with exposure, and at least annually after that, within one year of the previous session. Extra training is required when tasks or procedures change in a way that affects exposure. The employer must give it during working hours and at no cost to the employee."
+      },
+      {
+        "q": "What does the training have to cover?",
+        "a": "The standard lists the elements: an explanation of the standard itself, the diseases and how they spread, the employer's exposure control plan, how to recognize risky tasks, engineering controls, work practices and PPE, the hepatitis B vaccine, what to do in an emergency and after an exposure incident, the medical follow-up the employer must provide, and labels, signs and color coding. There must also be a chance to ask the trainer questions."
+      },
+      {
+        "q": "Does Tigertest give me a bloodborne pathogens certificate?",
+        "a": "No. Tigertest is a practice site and is not affiliated with OSHA. Your employer must provide the required training, including the details of your own workplace's exposure control plan and a chance to question the trainer, and must keep the training record. Use these questions to prepare for the quiz at the end of that training or to refresh what you learned."
+      },
+      {
+        "q": "Are these the questions from my real training quiz?",
+        "a": "No. Every question here is written by Tigertest from the text of the OSHA standard, OSHA's published interpretations and CDC and NIOSH guidance. They cover the same rules a provider's quiz draws on without copying any provider's questions."
+      }
+    ],
+    "ctaHeading": "Ready for Your Bloodborne Pathogens Test?",
+    "ctaText": "Start for free. No account required. 200 questions across every training topic in the standard.",
+    "teachClass": "a bloodborne pathogens training class",
+    "teachWhat": "topics"
+  }
+}

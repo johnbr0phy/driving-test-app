@@ -1,0 +1,268 @@
+{
+  "id": "uksiaguard",
+  "stateCode": "UKSIAGUARD",
+  "idBase": "auto",
+  "slug": "/sia-security-officer",
+  "landingPath": "/sia-security-officer-practice-test",
+  "bankFile": "data/sia-security-officer-questions.json",
+  "sourcesDir": "tools/next100/uksiaguard",
+  "name": "SIA Security Officer Practice Test",
+  "shortName": "SIA Security Officer",
+  "examLabel": "SIA security officer exams",
+  "fullName": "Level 2 Award for Security Officers in the Private Security Industry (SIA security guarding licence)",
+  "questionIdPrefix": "UKSG-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "SIA knowledge and skills specifications for common security industry knowledge, security guarding and conflict management (February 2021, in force 1 April 2021) and the Pearson BTEC Level 2 Award for Security Officers specification, Issue 2, September 2023 (checked 2026-11-30). Three multiple-choice unit exams: Unit 1 Principles of Working in the Private Security Industry 72 questions, Unit 2 Principles of Working as a Security Officer 60, Unit 3 Application of Conflict Management 20, each passed at 70%. Scaled to 50 by largest remainder: Unit 1 24, Unit 2 20, Unit 3 6. No weights are published inside a unit, so Unit 1 is split 7/6/4/7 and Unit 2 4/3/4/5/4 by the number of assessment criteria in each learning outcome.",
+  "categories": [
+    {
+      "key": "siaSoIndustryLaw",
+      "label": "The Industry, Law & Arrest",
+      "perTest": 7,
+      "segment": "LAW"
+    },
+    {
+      "key": "siaSoSafetyFire",
+      "label": "Health & Safety, Fire & Emergencies",
+      "perTest": 6,
+      "segment": "SAF"
+    },
+    {
+      "key": "siaSoCommsRecords",
+      "label": "Communication, Records & Post-Incident",
+      "perTest": 4,
+      "segment": "COM"
+    },
+    {
+      "key": "siaSoTerrorVulnerable",
+      "label": "Terror Threats & Vulnerable People",
+      "perTest": 7,
+      "segment": "TER"
+    },
+    {
+      "key": "siaSoRolesAccess",
+      "label": "Officer Roles & Access Control",
+      "perTest": 4,
+      "segment": "ACC"
+    },
+    {
+      "key": "siaSoSystems",
+      "label": "Protection Systems & Alarms",
+      "perTest": 3,
+      "segment": "SYS"
+    },
+    {
+      "key": "siaSoPersonalSafety",
+      "label": "Personal Safety & Drugs Awareness",
+      "perTest": 4,
+      "segment": "PSD"
+    },
+    {
+      "key": "siaSoSearching",
+      "label": "Searching",
+      "perTest": 5,
+      "segment": "SEA"
+    },
+    {
+      "key": "siaSoPatrolling",
+      "label": "Patrolling & Incident Response",
+      "perTest": 4,
+      "segment": "PAT"
+    },
+    {
+      "key": "siaSoConflict",
+      "label": "Conflict Management",
+      "perTest": 6,
+      "segment": "CON"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Industry, Law & Safety",
+      "categories": [
+        "siaSoIndustryLaw",
+        "siaSoSafetyFire"
+      ]
+    },
+    {
+      "name": "Communication, Terror Threats & Vulnerable People",
+      "categories": [
+        "siaSoCommsRecords",
+        "siaSoTerrorVulnerable"
+      ]
+    },
+    {
+      "name": "Officer Roles, Systems & Personal Safety",
+      "categories": [
+        "siaSoRolesAccess",
+        "siaSoSystems",
+        "siaSoPersonalSafety"
+      ]
+    },
+    {
+      "name": "Searching & Patrolling",
+      "categories": [
+        "siaSoSearching",
+        "siaSoPatrolling"
+      ]
+    },
+    {
+      "name": "Conflict Management",
+      "categories": [
+        "siaSoConflict"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your SIA Security Officer progress and track every question you miss",
+    "trainingSub": "Five sets that follow the three units of the security officer qualification, from the law and fire safety to searching, patrolling and conflict management. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the proportions of the three unit exams, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Industry, Law & Safety.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your course exams."
+    ],
+    "sourceLine": "Based on the SIA knowledge and skills specifications for security guarding and the awarding body unit content. Original questions; England and Wales law, and site rules vary with each assignment."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 130,
+    "saturation": 25,
+    "lightness": 13,
+    "comment": "SIA security officer theme (UK): dark patrol-jacket green, hue 130"
+  },
+  "mascot": "uksia",
+  "catalog": {
+    "blurb": "Practice for the SIA security officer licence-linked exams: the private security industry and the law, citizen's arrest, fire and emergencies, terror threat awareness, access control, alarm and protection systems, searching, patrolling and conflict management, weighted like the three unit exams with their 70% pass mark.",
+    "org": "Security Industry Authority (SIA) · Level 2 Award for Security Officers in the Private Security Industry",
+    "group": "UK workplace and trade certificates",
+    "aliases": "sia security guard sia security officer security guarding licence sia licence test sia guard mock exam level 2 award for security officers in the private security industry security guard course exam uk sia security guarding badge principles of working as a security officer sia mock test static guard retail security officer",
+    "searchCases": [
+      [
+        "sia security guard",
+        "UK"
+      ],
+      [
+        "sia security officer",
+        "UK"
+      ],
+      [
+        "sia security guarding licence",
+        "UK"
+      ]
+    ]
+  },
+  "teacherLed": "an SIA security officer licence-linked course",
+  "facts": {
+    "answer": "To apply for an SIA security guarding licence you first pass the Level 2 Award for Security Officers in the Private Security Industry. Pearson's specification sets three multiple-choice exams: 72 questions in 110 minutes on the private security industry, 60 questions in 90 minutes on working as a security officer, and 20 questions in 30 minutes on conflict management. Each needs 70%, and each unit also has a practical assessment.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "72 + 60 + 20 multiple choice, in three unit exams"
+      },
+      {
+        "label": "Time",
+        "value": "110, 90 and 30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% in each exam, plus the practical assessments"
+      },
+      {
+        "label": "Before the course",
+        "value": "A valid first aid or emergency first aid certificate"
+      }
+    ],
+    "basedOn": "the SIA knowledge and skills specifications (February 2021) and the Pearson BTEC Level 2 Award for Security Officers specification, Issue 2 (September 2023), checked November 2026",
+    "source": {
+      "name": "SIA: specifications for licence-linked training",
+      "url": "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training"
+    }
+  },
+  "landing": {
+    "title": "Free SIA Security Officer Practice Test 2026 - Security Guard Licence Mock",
+    "metaDescription": "SIA security officer practice: 200 original questions on the law, arrest, fire, terror threats, access control, searching, patrolling and conflict. Start free.",
+    "description": "Practice for the SIA security officer licence-linked qualification, the Level 2 Award for Security Officers in the Private Security Industry: 200 original questions on the industry and the law, citizen's arrest, health and safety, fire and emergencies, terror threat awareness, vulnerable people, access and egress control, protection systems and alarms, personal safety, drugs awareness, searching, patrolling and conflict management. Four 50-question tests in the proportions of the three unit exams, with the 70% pass mark and an explanation on every question.",
+    "keywords": "SIA security officer practice test, SIA security guard mock exam, security guarding licence test, SIA licence practice questions, level 2 award for security officers, security guard course exam UK, SIA security guard test 2026",
+    "currency": "GBP",
+    "subtitle": "200 security officer questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 SIA security officer practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like the three unit exams",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Industry, Law & Safety to Conflict Management. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix the three units in the proportions of the real exams, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the SIA Security Guarding Specification",
+    "blueprintIntro": "The SIA sets what every security officer course must teach, and the awarding bodies test it in three multiple-choice exams. Pearson's specification gives 72 questions on the private security industry, 60 on working as a security officer and 20 on conflict management. The practice tests here keep that split in 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Unit 1. Principles of Working in the Private Security Industry",
+        "weight": "72 questions"
+      },
+      {
+        "name": "Unit 2. Principles of Working as a Security Officer",
+        "weight": "60 questions"
+      },
+      {
+        "name": "Unit 3. Application of Conflict Management",
+        "weight": "20 questions"
+      }
+    ],
+    "studyHeading": "How to Pass the SIA Security Officer Exams",
+    "studyTips": [
+      {
+        "title": "Learn the limits of your powers",
+        "body": "A security officer has no more power of arrest than any other member of the public. Know when an arrest is allowed, why it is a last resort, what reasonable and necessary force mean, and that a search needs the person's permission."
+      },
+      {
+        "title": "Follow the assignment instructions",
+        "body": "Many questions ask what to do on site: an alarm sounds, a search is refused, a trespasser will not leave. Learn the order of the steps the unit content gives, such as checking the panel, telling control and only investigating in person if it is safe."
+      },
+      {
+        "title": "Fix the lists in your memory",
+        "body": "Fire classes and extinguishers, the threat levels, the HOT principles and the four Cs, the types of patrol and search, and the stages of conflict escalation are all short lists. Short daily practice makes them stick."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "SIA Security Officer Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are in the SIA security officer exams?",
+        "a": "There are three multiple-choice exams. Pearson's specification gives 72 questions in 110 minutes for Principles of Working in the Private Security Industry, 60 questions in 90 minutes for Principles of Working as a Security Officer, and 20 questions in 30 minutes for Application of Conflict Management. Other awarding bodies deliver the same SIA content, so check the exact format with your training provider."
+      },
+      {
+        "q": "What is the pass mark for the SIA security officer exams?",
+        "a": "You need 70 percent in each multiple-choice exam: 50 of 72, 42 of 60 and 14 of 20 in Pearson's specification. Each unit also has a practical assessment that must be passed in full: an evidential statement, a search and use of communication devices, and a conflict management scenario."
+      },
+      {
+        "q": "What does the security officer course cover?",
+        "a": "The SIA specifications cover the private security industry and the law, citizen's arrest, health and safety, fire, emergencies, communication, record keeping, terror threat awareness, protecting vulnerable people, security officer roles, access and egress control, electronic and physical protection systems, personal safety, drugs awareness, searching, patrolling and conflict management."
+      },
+      {
+        "q": "Do I need first aid training before the course?",
+        "a": "Yes. Since 1 April 2021 learners must show a current and valid first aid or emergency first aid certificate before they start security officer training. Your training provider will tell you which certificates it accepts."
+      },
+      {
+        "q": "Is a security officer licence the same as a door supervisor licence?",
+        "a": "No. The security guarding qualification has no physical intervention unit, and the SIA lists the two licences separately. Tigertest has a separate SIA Door Supervisor practice test. Check the SIA guidance on which activities each licence covers before you book a course."
+      },
+      {
+        "q": "Are these the real SIA exam questions?",
+        "a": "No. The exam questions belong to the awarding bodies and are not published. Every question here is written by Tigertest from the SIA knowledge and skills specifications and the published unit content, so it covers the same learning outcomes without copying any exam or sample paper. Tigertest is not affiliated with the Security Industry Authority. The law questions follow England and Wales; your course covers the differences in Scotland and Northern Ireland."
+      }
+    ],
+    "ctaHeading": "Ready for Your Security Officer Course?",
+    "ctaText": "Start for free. No account required. 200 questions across all three units.",
+    "teachClass": "an SIA security officer course",
+    "teachWhat": "units"
+  }
+}

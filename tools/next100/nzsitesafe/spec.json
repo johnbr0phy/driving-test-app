@@ -1,0 +1,270 @@
+{
+  "id": "nzsitesafe",
+  "stateCode": "NZSITESAFE",
+  "idBase": "auto",
+  "slug": "/nz-site-safe",
+  "landingPath": "/nz-site-safe-passport-practice-test",
+  "bankFile": "data/nz-site-safe-questions.json",
+  "sourcesDir": "tools/next100/nzsitesafe",
+  "name": "NZ Site Safe Foundation Passport Practice Test",
+  "shortName": "NZ Site Safe Passport",
+  "examLabel": "Site Safe Foundation Passport review",
+  "fullName": "Site Safe Foundation Passport - Building Construction (New Zealand site safety course and its Review of Understanding)",
+  "questionIdPrefix": "NZSS-",
+  "icon": "hardhat",
+  "passPct": 80,
+  "blueprintComment": "Site Safe New Zealand, Foundation Passport - Building Construction course page (sitesafe.org.nz, read 2026-11-30): a half-day course ending in a multiple-choice Review of Understanding; Site Safe publishes eight learning outcomes and no weights, question count or pass mark. The split is Tigertest's, one category per outcome: keep yourself healthy and safe 7, hazards, risks and controls 9, legal responsibilities 9, mental health 5, safe practices and self-inspections 6, risk-taking and injuries 4, noise and manual handling 5, mobile plant and equipment 5 (50). The 80% line is Tigertest's readiness target, not Site Safe's.",
+  "categories": [
+    {
+      "key": "ssPersonal",
+      "label": "Keeping Yourself Healthy & Safe",
+      "perTest": 7,
+      "segment": "PER"
+    },
+    {
+      "key": "ssHazards",
+      "label": "Hazards, Risks & Controls",
+      "perTest": 9,
+      "segment": "HAZ"
+    },
+    {
+      "key": "ssLegal",
+      "label": "Legal Responsibilities",
+      "perTest": 9,
+      "segment": "LAW"
+    },
+    {
+      "key": "ssMental",
+      "label": "Mental Health & Fatigue",
+      "perTest": 5,
+      "segment": "MEN"
+    },
+    {
+      "key": "ssPractice",
+      "label": "Safe Practices & Self-Inspections",
+      "perTest": 6,
+      "segment": "PRA"
+    },
+    {
+      "key": "ssRiskTaking",
+      "label": "Risk-Taking & Injuries",
+      "perTest": 4,
+      "segment": "RSK"
+    },
+    {
+      "key": "ssNoiseHandling",
+      "label": "Noise & Manual Handling",
+      "perTest": 5,
+      "segment": "NMH"
+    },
+    {
+      "key": "ssPlant",
+      "label": "Mobile Plant & Equipment",
+      "perTest": 5,
+      "segment": "PLT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Staying Healthy, Safe & Well",
+      "categories": [
+        "ssPersonal",
+        "ssMental"
+      ]
+    },
+    {
+      "name": "Hazards, Risks & Controls",
+      "categories": [
+        "ssHazards"
+      ]
+    },
+    {
+      "name": "Legal Responsibilities",
+      "categories": [
+        "ssLegal"
+      ]
+    },
+    {
+      "name": "Safe Practices & Risk-Taking",
+      "categories": [
+        "ssPractice",
+        "ssRiskTaking"
+      ]
+    },
+    {
+      "name": "Noise, Manual Handling & Mobile Plant",
+      "categories": [
+        "ssNoiseHandling",
+        "ssPlant"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Site Safe Passport progress and track every question you miss",
+    "trainingSub": "Five sets that follow the learning outcomes of the Foundation Passport - Building Construction course, from keeping yourself safe and controlling hazards to legal duties, manual handling and mobile plant. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the eight course outcomes, 80% readiness line",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Staying Healthy, Safe & Well.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test under 80%.",
+      "All done. You are ready for your Foundation Passport course."
+    ],
+    "sourceLine": "Based on the learning outcomes of Site Safe's Foundation Passport - Building Construction course and Site Safe's published safety guides. Original questions; Tigertest is not affiliated with Site Safe, and site rules vary."
+  },
+  "region": "NZ",
+  "nonDriving": true,
+  "theme": {
+    "hue": 136,
+    "saturation": 60,
+    "lightness": 12,
+    "comment": "NZ Site Safe Foundation Passport theme: deep site-card green"
+  },
+  "mascot": "cscs",
+  "catalog": {
+    "blurb": "Practice for the Site Safe Foundation Passport - Building Construction course in New Zealand: keeping yourself safe on site, hazards and the hierarchy of controls, duties under the Health and Safety at Work Act 2015, notifiable events, mental health and fatigue, ladders and power tools, noise, manual handling and mobile plant, with an explanation on every question.",
+    "org": "Site Safe New Zealand · Foundation Passport - Building Construction",
+    "group": "New Zealand licences",
+    "aliases": "site safe passport site safe foundation passport site safety card nz construction site safety card green card building construction passport site safe test site safe review of understanding site safe course questions site safe nz construction induction new zealand health and safety at work act construction passport renewal",
+    "searchCases": [
+      [
+        "site safe",
+        "NZ"
+      ],
+      [
+        "site safe passport",
+        "NZ"
+      ],
+      [
+        "site safety card",
+        "NZ"
+      ]
+    ]
+  },
+  "teacherLed": "a construction site safety induction course",
+  "facts": {
+    "answer": "The Site Safe Foundation Passport - Building Construction is a half-day health and safety course for people new to New Zealand construction sites. It ends with a short multiple-choice Review of Understanding, and people who complete it receive a Site Safety Card with the green foundation indicator, valid for two years. Site Safe publishes no question count or pass mark for the review.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "Half-day course with a multiple-choice Review of Understanding"
+      },
+      {
+        "label": "Delivery",
+        "value": "Classroom, online or VR"
+      },
+      {
+        "label": "Card",
+        "value": "Site Safety Card (green foundation indicator), valid 2 years"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Not published by Site Safe; the 80% line here is Tigertest's target"
+      }
+    ],
+    "basedOn": "Site Safe's Foundation Passport - Building Construction course page, checked November 2026",
+    "source": {
+      "name": "Site Safe: Foundation Passport - Building Construction",
+      "url": "https://www.sitesafe.org.nz/training/course/passport-building-construction/"
+    }
+  },
+  "landing": {
+    "title": "Free NZ Site Safe Foundation Passport Practice Test 2026 - Site Safety Card Prep",
+    "metaDescription": "Site Safe Foundation Passport practice: 200 original questions on site hazards, controls, legal duties, manual handling and mobile plant in New Zealand. Start free.",
+    "description": "Practice for the Site Safe Foundation Passport - Building Construction course in New Zealand: 200 original questions across the eight learning outcomes of the course, from keeping yourself healthy and safe on site, hazards and the hierarchy of controls and duties under the Health and Safety at Work Act 2015 to mental health, ladders and power tools, noise, manual handling and mobile plant. Four 50-question tests with an 80% readiness line and an explanation on every question.",
+    "keywords": "Site Safe practice test, Site Safe Foundation Passport questions, Site Safe passport test NZ, site safety card practice questions, Site Safe review of understanding, NZ construction health and safety test, Site Safe passport 2026",
+    "currency": "NZD",
+    "subtitle": "200 site safety questions on the Foundation Passport course outcomes. Free to start, no account needed.",
+    "featureList": [
+      "200 Site Safe Foundation Passport practice questions",
+      "4 practice tests of 50 questions with an 80% readiness line",
+      "Every course learning outcome covered",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Staying Healthy, Safe & Well to Noise, Manual Handling & Mobile Plant. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that cover all eight course outcomes, with an 80% readiness line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Foundation Passport Learning Outcomes",
+    "blueprintIntro": "Site Safe lists eight things you learn on the Foundation Passport - Building Construction course and does not publish how its Review of Understanding weights them. The practice tests here cover all eight in every test, with more questions on hazards and controls and on legal responsibilities, where there is the most to know. The split is Tigertest's own.",
+    "contentAreas": [
+      {
+        "name": "Keep yourself healthy and safe onsite",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Identify and apply controls for hazards and risks",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Understand your legal responsibilities",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Promote good mental health",
+        "weight": "5 of 50 here"
+      },
+      {
+        "name": "Conduct safe practices and safety self-inspections",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "Learn impacts of risk-taking and injuries",
+        "weight": "4 of 50 here"
+      },
+      {
+        "name": "Work safely with noise and manual handling",
+        "weight": "5 of 50 here"
+      },
+      {
+        "name": "Work safely with mobile plant and equipment",
+        "weight": "5 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Site Safe Foundation Passport",
+    "studyTips": [
+      {
+        "title": "Learn the hierarchy of controls",
+        "body": "Eliminate first, then substitute, isolate or engineer, then administrative controls, with PPE last. For each hazard you study, ask which level a control sits at and why something higher up would be better."
+      },
+      {
+        "title": "Know who owes which duty",
+        "body": "The Health and Safety at Work Act 2015 gives duties to PCBUs, officers, workers and other people at a workplace. Learn what each must do, what reasonably practicable means, and which deaths, injuries, illnesses and incidents must be notified to WorkSafe."
+      },
+      {
+        "title": "Remember the working figures",
+        "body": "Site Safe's guides use a handful of numbers again and again: the ladder angle, how far a ladder extends above a platform, the clearance from overhead lines, test and tag intervals and the fire watch after hot works. A few minutes on these pays off."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before your course. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Site Safe Foundation Passport Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the Site Safe Foundation Passport?",
+        "a": "It is Site Safe New Zealand's entry-level health and safety course for construction. The Building Construction version is a half-day course for people who are new to the New Zealand construction industry or have not done a Site Safety Passport course before. Site Safe offers it in a classroom, online and in VR."
+      },
+      {
+        "q": "Is there a test at the end of the Site Safe Foundation Passport?",
+        "a": "Yes. Site Safe says the course ends with a quick Review of Understanding, a set of multiple-choice questions that check your understanding of the key concepts from the course. Site Safe does not publish the number of questions or a pass mark, so the 80% line on the practice tests here is Tigertest's own target."
+      },
+      {
+        "q": "What does the Foundation Passport course cover?",
+        "a": "Site Safe lists eight outcomes: keeping yourself healthy and safe onsite, identifying and applying controls for hazards and risks, understanding your legal responsibilities, promoting good mental health, safe practices and safety self-inspections, the impacts of risk-taking and injuries, working safely with noise and manual handling, and working safely with mobile plant and equipment. The practice tests here cover all eight."
+      },
+      {
+        "q": "How long does a Site Safety Card last?",
+        "a": "Completing the Foundation Passport earns a Site Safety Card with the green foundation indicator, valid for two years. Site Safe says you need to complete another Site Safe course every two years to keep the card current."
+      },
+      {
+        "q": "Are these the real Site Safe questions?",
+        "a": "No. Every question here is written by Tigertest from the published course outcomes and Site Safe's public safety guides and toolbox talks, so it covers the same ground without copying the course or its review. Tigertest is not affiliated with Site Safe New Zealand, and this practice does not replace the course or earn a Site Safety Card. Rules on your own site may be stricter, so follow your site induction."
+      }
+    ],
+    "ctaHeading": "Ready for Your Site Safe Passport?",
+    "ctaText": "Start for free. No account required. 200 questions across all eight course outcomes.",
+    "teachClass": "a construction safety induction class",
+    "teachWhat": "site hazards"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "id": "armedguard",
+  "stateCode": "ARMEDGUARD",
+  "idBase": "auto",
+  "slug": "/armed-guard",
+  "landingPath": "/armed-security-guard-practice-test",
+  "bankFile": "data/armed-guard-questions.json",
+  "sourcesDir": "tools/next100/armedguard",
+  "name": "Armed Security Guard Practice Test",
+  "shortName": "Armed Security Guard",
+  "examLabel": "armed security guard written exam",
+  "fullName": "Armed security guard firearms permit written exam (state firearms course test)",
+  "questionIdPrefix": "ARMG-",
+  "icon": "shield",
+  "passPct": 85,
+  "blueprintComment": "No national exam: each state sets its own armed guard course and test. Weighted on the one published timed outline, California's Course of Firearm Training (16 CCR 635, reprinted in the BSIS Firearms Training Manual, July 2023; read 2026-11-30). Testable hours: permit and carry law 1, shooting incidents and effects of firearm use 1, nomenclature 1, safety and maintenance 1, use of force 3.5, handling and shooting fundamentals 1, range preparation 1 (9.5 in all; the half hour of enrollment is left out). Scaled to 50 by largest remainder: 5, 5, 5, 6, 19, 5, 5. The 19 use of force questions are split by this bank over the block's headings: law and deadly force 6, force options 4, de-escalation 3, bias, disability and mental health 4, active shooter 2. Pass mark 85%, California's written exam mark.",
+  "categories": [
+    {
+      "key": "agPermit",
+      "label": "Permits & Carrying Law",
+      "perTest": 5,
+      "segment": "PRM"
+    },
+    {
+      "key": "agIncident",
+      "label": "Shooting Incidents & Liability",
+      "perTest": 5,
+      "segment": "INC"
+    },
+    {
+      "key": "agNomenclature",
+      "label": "Handgun Parts & Ammunition",
+      "perTest": 5,
+      "segment": "NOM"
+    },
+    {
+      "key": "agSafety",
+      "label": "Firearm Safety, Storage & Care",
+      "perTest": 6,
+      "segment": "SAF"
+    },
+    {
+      "key": "agForceLaw",
+      "label": "Use of Force Law & Deadly Force",
+      "perTest": 6,
+      "segment": "LEG"
+    },
+    {
+      "key": "agForceOptions",
+      "label": "Force Options & Restraint",
+      "perTest": 4,
+      "segment": "OPT"
+    },
+    {
+      "key": "agDeescalation",
+      "label": "De-escalation & Communication",
+      "perTest": 3,
+      "segment": "DEE"
+    },
+    {
+      "key": "agBias",
+      "label": "Bias, Disability & Mental Health",
+      "perTest": 4,
+      "segment": "BIA"
+    },
+    {
+      "key": "agActiveShooter",
+      "label": "Active Shooter & Emergencies",
+      "perTest": 2,
+      "segment": "ACT"
+    },
+    {
+      "key": "agHandling",
+      "label": "Handling & Marksmanship",
+      "perTest": 5,
+      "segment": "HND"
+    },
+    {
+      "key": "agRange",
+      "label": "Range Rules & Qualification",
+      "perTest": 5,
+      "segment": "RNG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Permits, Carry Law & Shooting Incidents",
+      "categories": [
+        "agPermit",
+        "agIncident"
+      ]
+    },
+    {
+      "name": "Handgun Parts, Safety & Care",
+      "categories": [
+        "agNomenclature",
+        "agSafety"
+      ]
+    },
+    {
+      "name": "Use of Force Law & Force Options",
+      "categories": [
+        "agForceLaw",
+        "agForceOptions"
+      ]
+    },
+    {
+      "name": "Marksmanship & the Range",
+      "categories": [
+        "agHandling",
+        "agRange"
+      ]
+    },
+    {
+      "name": "De-escalation, Bias & Active Shooter",
+      "categories": [
+        "agDeescalation",
+        "agBias",
+        "agActiveShooter"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your armed guard progress and track every question you miss",
+    "trainingSub": "Five sets that follow a state armed guard firearms course, from permits and liability to handgun safety, use of force, marksmanship and de-escalation. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions weighted like a state firearms course, 85% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Permits, Carry Law & Shooting Incidents.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your firearms course exam."
+    ],
+    "sourceLine": "Based on California's Course of Firearm Training outline and the BSIS Firearms Training Manual, with North Carolina's armed security firearms manual. Original questions; permit rules, hours and courses of fire vary by state."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 66,
+    "saturation": 14,
+    "lightness": 14,
+    "comment": "Armed Security Guard theme (US): dark gunmetal olive"
+  },
+  "mascot": "security",
+  "catalog": {
+    "blurb": "Practice for the written test in a state armed security guard firearms course: when a guard may carry, liability after a shooting, handgun parts and safety, use of force and deadly force, de-escalation, active shooter response, marksmanship and range rules, weighted like California's published firearms course outline.",
+    "org": "State licensing boards · armed guard firearms permit course",
+    "group": "Workplace & job certifications",
+    "aliases": "armed guard test armed security guard exam armed security officer firearms permit test bsis firearms permit exam exposed firearm permit class g license test level 3 security commissioned security officer armed guard license written test guard card firearms armed security training test",
+    "searchCases": [
+      [
+        "armed guard",
+        "US"
+      ],
+      [
+        "armed security guard test",
+        "US"
+      ],
+      [
+        "firearms permit exam security",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "an armed security guard firearms course",
+  "facts": {
+    "answer": "There is no single national armed security guard exam. Each state's licensing board sets its own firearms course, written test and range qualification. In California, the Bureau of Security and Investigative Services requires classroom training, a written examination passed at 85 percent and a 50-round range qualification passed at 80 percent before it issues a firearms permit.",
+    "rows": [
+      {
+        "label": "Who sets it",
+        "value": "Each state's security licensing board"
+      },
+      {
+        "label": "California written exam",
+        "value": "85 percent to pass, given at the end of classroom training"
+      },
+      {
+        "label": "California range qualification",
+        "value": "50 scored rounds, 200 of 250 points (80%)"
+      },
+      {
+        "label": "Other states",
+        "value": "Own courses and tests, so confirm with your board or instructor"
+      }
+    ],
+    "basedOn": "the California BSIS Firearms Training Manual (July 2023), which reprints the state's Course of Firearm Training regulation, checked November 2026",
+    "source": {
+      "name": "California BSIS: Firearms Training Manual",
+      "url": "https://www.bsis.ca.gov/forms_pubs/firearms_manual.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Armed Security Guard Practice Test 2026 - Firearms Permit Exam Prep",
+    "metaDescription": "Armed security guard practice test: 200 original questions on carry law, handgun safety, use of force, de-escalation and range rules. Start free.",
+    "description": "Practice for the written test in a state armed security guard firearms course: 200 original questions on permits and carrying law, liability after a shooting, handgun parts and ammunition, firearm safety and storage, use of force and deadly force, force options, de-escalation, bias and mental health, active shooter response, marksmanship and range rules. Four 50-question tests weighted like California's published firearms course outline, with an explanation on every question.",
+    "keywords": "armed security guard practice test, armed guard exam questions, firearms permit written test, BSIS firearms permit practice test, armed security officer test, Class G license practice test, Level 3 security practice test, armed guard license exam 2026",
+    "currency": "USD",
+    "subtitle": "200 armed guard questions on carry law, handgun safety and use of force. Free to start, no account needed.",
+    "featureList": [
+      "200 armed security guard practice questions",
+      "4 practice tests of 50 questions with an 85% pass mark",
+      "Tests weighted like a state firearms course outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Permits, Carry Law & Shooting Incidents to De-escalation, Bias & Active Shooter. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like California's firearms course outline, with an 85% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on a Published State Firearms Course Outline",
+    "blueprintIntro": "States do not publish how their armed guard tests are weighted, but California's Course of Firearm Training regulation sets the minimum time for every subject. The practice tests here follow those hours, so use of force carries the most questions, with safety, handgun parts, carry law, liability, marksmanship and range rules sharing the rest. Your state's course may weigh subjects differently.",
+    "contentAreas": [
+      {
+        "name": "Appropriate Use of Force (law, force options, de-escalation, bias and mental health, active shooter)",
+        "weight": "3.5 classroom hours"
+      },
+      {
+        "name": "Laws on Firearms Permits, Possession and Carrying",
+        "weight": "1 hour"
+      },
+      {
+        "name": "Shooting Incidents and Effects of Firearms Use",
+        "weight": "1 hour"
+      },
+      {
+        "name": "Revolver, Semi-Automatic, Ammunition and Parts",
+        "weight": "1 hour"
+      },
+      {
+        "name": "Firearms Safety, Storage, Transport and Maintenance",
+        "weight": "1 hour"
+      },
+      {
+        "name": "Weapon Handling and Shooting Fundamentals",
+        "weight": "1 hour"
+      },
+      {
+        "name": "Range Preparation",
+        "weight": "1 hour"
+      }
+    ],
+    "studyHeading": "How to Pass the Armed Guard Written Exam",
+    "studyTips": [
+      {
+        "title": "Learn the deadly force standard cold",
+        "body": "Most of the course is about when force is lawful. Know what makes a threat imminent, why fear alone is not enough, why property is not worth a life, and what a reasonable person on the scene would have believed."
+      },
+      {
+        "title": "Know your handgun by name",
+        "body": "Be able to name the parts of a revolver and a semi-automatic, the four parts of a cartridge, and the order of steps to unload and check each type. Removing the magazine does not empty the chamber."
+      },
+      {
+        "title": "Treat the safety rules as exam content",
+        "body": "The range rules are tested as written: wait for the command, keep the muzzle downrange, finger off the trigger, and what to do after a misfire or malfunction. Read each rule until you can explain why it exists."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim to clear the 85% line on all four practice tests with room to spare, then drill the questions you missed. Check your own state's permit rules with your instructor, because they differ from state to state."
+      }
+    ],
+    "faqHeading": "Armed Security Guard Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there one national armed security guard exam?",
+        "a": "No. Each state's licensing board sets its own firearms course, written test and range qualification for armed guards, and the permit goes by different names, such as a firearms permit in California or a Class G license in Florida. This practice test covers the core those courses share. Hours, permit terms, calibers and the course of fire are set by your state, so confirm them with your board or instructor."
+      },
+      {
+        "q": "What score do you need on the written test?",
+        "a": "It depends on the state. In California the Bureau of Security and Investigative Services manual says the written examination must be passed at 85 percent, and a student who fails repeats the classroom instruction before trying again. The practice tests here use that 85 percent mark. Ask your instructor for your own state's mark."
+      },
+      {
+        "q": "What does the armed guard course cover?",
+        "a": "California's Course of Firearm Training lists the laws on firearms permits and carrying, shooting incidents and the effects of firearms use, revolver and semi-automatic parts and ammunition, firearms safety, storage and maintenance, three and a half hours on the appropriate use of force including de-escalation, bias, mental health and active shooter situations, then weapon handling, shooting fundamentals and range preparation. Other states teach the same core in their own order."
+      },
+      {
+        "q": "Is there a shooting test as well?",
+        "a": "Yes. Armed guard permits require a range qualification with live ammunition as well as the written test. In California it is 50 scored rounds on a silhouette target and you need 200 of 250 points, which is 80 percent. Other states set their own course of fire and score. Tigertest covers the written knowledge only."
+      },
+      {
+        "q": "Are these the real exam questions?",
+        "a": "No. Every question here is written by Tigertest from published state training manuals, statutes and court decisions, so it covers the same subjects without copying any state's test. Tigertest is not affiliated with any licensing board. Use of force law and permit rules differ by state, so follow your own state's law and your employer's policy."
+      }
+    ],
+    "ctaHeading": "Ready for Your Firearms Course Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across every subject of the course.",
+    "teachClass": "an armed guard firearms class",
+    "teachWhat": "course subjects"
+  }
+}

@@ -44,6 +44,90 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nzsitesafe: {
+    answer:
+      "The Site Safe Foundation Passport - Building Construction is a half-day health and safety course for people new to New Zealand construction sites. It ends with a short multiple-choice Review of Understanding, and people who complete it receive a Site Safety Card with the green foundation indicator, valid for two years. Site Safe publishes no question count or pass mark for the review.",
+    rows: [
+      { label: "Format", value: "Half-day course with a multiple-choice Review of Understanding" },
+      { label: "Delivery", value: "Classroom, online or VR" },
+      { label: "Card", value: "Site Safety Card (green foundation indicator), valid 2 years" },
+      { label: "Pass mark", value: "Not published by Site Safe; the 80% line here is Tigertest's target" },
+    ],
+    basedOn: "Site Safe's Foundation Passport - Building Construction course page, checked November 2026",
+    source: { name: "Site Safe: Foundation Passport - Building Construction", url: "https://www.sitesafe.org.nz/training/course/passport-building-construction/" },
+  },
+  bloodborne: {
+    answer:
+      "Bloodborne pathogens training is required by OSHA's standard 29 CFR 1910.1030 for every employee with occupational exposure to blood or other potentially infectious materials. It is given at initial assignment and at least once a year, during working hours and at no cost. OSHA sets no exam, question count or pass mark; any test is set by the employer or the training provider.",
+    rows: [
+      { label: "Required by", value: "OSHA 29 CFR 1910.1030" },
+      { label: "When", value: "At initial assignment, then at least annually" },
+      { label: "Test and pass mark", value: "Set by the employer or training provider, not by OSHA" },
+      { label: "Training records", value: "Kept by the employer for 3 years" },
+    ],
+    basedOn: "the text of OSHA's Bloodborne Pathogens standard, 29 CFR 1910.1030, checked November 2026",
+    source: { name: "OSHA: 29 CFR 1910.1030 Bloodborne pathogens", url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030" },
+  },
+  uksiacctv: {
+    answer:
+      "To apply for an SIA public space surveillance (CCTV) licence you first pass the Level 2 Award for CCTV Operators (Public Space Surveillance) in the Private Security Industry. Pearson's specification sets two multiple-choice exams: 72 questions in 110 minutes on the private security industry and 40 questions in 60 minutes on working as a CCTV operator. Each needs 70%, and the course also has practical assessments.",
+    rows: [
+      { label: "Questions", value: "72 + 40 multiple choice, in two unit exams" },
+      { label: "Time", value: "110 and 60 minutes" },
+      { label: "Pass mark", value: "70% in each exam, plus the practical assessments" },
+      { label: "Guided learning", value: "30 hours" },
+    ],
+    basedOn: "the SIA knowledge and skills specifications (February 2021) and the Pearson BTEC Level 2 Award for CCTV Operators (Public Space Surveillance) specification, Issue 1 (April 2021), checked November 2026",
+    source: { name: "SIA: specifications for licence-linked training", url: "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training" },
+  },
+  uksiaguard: {
+    answer:
+      "To apply for an SIA security guarding licence you first pass the Level 2 Award for Security Officers in the Private Security Industry. Pearson's specification sets three multiple-choice exams: 72 questions in 110 minutes on the private security industry, 60 questions in 90 minutes on working as a security officer, and 20 questions in 30 minutes on conflict management. Each needs 70%, and each unit also has a practical assessment.",
+    rows: [
+      { label: "Questions", value: "72 + 60 + 20 multiple choice, in three unit exams" },
+      { label: "Time", value: "110, 90 and 30 minutes" },
+      { label: "Pass mark", value: "70% in each exam, plus the practical assessments" },
+      { label: "Before the course", value: "A valid first aid or emergency first aid certificate" },
+    ],
+    basedOn: "the SIA knowledge and skills specifications (February 2021) and the Pearson BTEC Level 2 Award for Security Officers specification, Issue 2 (September 2023), checked November 2026",
+    source: { name: "SIA: specifications for licence-linked training", url: "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training" },
+  },
+  armedguard: {
+    answer:
+      "There is no single national armed security guard exam. Each state's licensing board sets its own firearms course, written test and range qualification. In California, the Bureau of Security and Investigative Services requires classroom training, a written examination passed at 85 percent and a 50-round range qualification passed at 80 percent before it issues a firearms permit.",
+    rows: [
+      { label: "Who sets it", value: "Each state's security licensing board" },
+      { label: "California written exam", value: "85 percent to pass, given at the end of classroom training" },
+      { label: "California range qualification", value: "50 scored rounds, 200 of 250 points (80%)" },
+      { label: "Other states", value: "Own courses and tests, so confirm with your board or instructor" },
+    ],
+    basedOn: "the California BSIS Firearms Training Manual (July 2023), which reprints the state's Course of Firearm Training regulation, checked November 2026",
+    source: { name: "California BSIS: Firearms Training Manual", url: "https://www.bsis.ca.gov/forms_pubs/firearms_manual.pdf" },
+  },
+  otr: {
+    answer:
+      "The NBCOT OTR exam is the national certification exam for occupational therapists in the United States, run by the National Board for Certification in Occupational Therapy. It has 180 items, single-response multiple-choice questions with three or four options plus six-option multi-select scenario sets, taken in four hours. Scores are reported on a scale of 300 to 600 and 450 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "180 items: 3- and 4-option multiple choice plus 6-option multi-select scenario sets" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "Scaled score of 450 on a 300 to 600 scale" },
+      { label: "Content", value: "4 domains: 23%, 23%, 38% and 16%" },
+    ],
+    basedOn: "NBCOT's Certification Exam Handbook, Foundations of the NBCOT Certification Examinations page and 2022 OTR Examination Content Outline, checked November 2026",
+    source: { name: "NBCOT: Foundations of the NBCOT Certification Examinations", url: "https://www.nbcot.org/exam-info/foundations" },
+  },
+  cota: {
+    answer:
+      "The NBCOT COTA exam is the national certification exam for occupational therapy assistants in the United States. It has 190 items, a mix of three- and four-option multiple-choice questions and six-option multi-select items, with four hours of exam time at a Pearson test center. Scores are reported on a scale of 300 to 600 and 450 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "190 items: multiple choice and six-option multi-select" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "Scaled score of 450 (scale 300 to 600)" },
+      { label: "Delivery", value: "Computer-based at Pearson test centers" },
+    ],
+    basedOn: "NBCOT's Certification Examination Handbook, its Foundations of the NBCOT Certification Examinations page and the 2022 COTA Examination Content Outline, checked November 2026",
+    source: { name: "NBCOT: Foundations of the NBCOT Certification Examinations", url: "https://www.nbcot.org/exam-info/foundations" },
+  },
   ukcitbmap: {
     answer:
       "The CITB Health, Safety and Environment (HS&E) test for Managers and Professionals is the version of the CITB test taken by construction managers and professionals, usually for a CSCS card. It has 50 questions in 45 minutes and the pass mark is 90%, which is 45 correct.",

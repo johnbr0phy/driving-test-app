@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -13494,6 +13494,504 @@ const ukcitbmap: ExamConfig = {
   },
 };
 // IDs: tests 59301-59304, sets 59301-59305 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const cota: ExamConfig = {
+  id: "cota",
+  stateCode: "COTA",
+  idBase: 59400,
+  slug: "/cota",
+  landingPath: "/nbcot-cota-practice-test",
+  name: "NBCOT COTA Practice Test",
+  shortName: "NBCOT COTA",
+  examLabel: "NBCOT COTA exam",
+  fullName: "NBCOT Certified Occupational Therapy Assistant (COTA) certification examination",
+  questionIdPrefix: "COTA-",
+  icon: "activity",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NBCOT 2022 COTA Examination Content Outline (from the 2022 practice analysis, used for exams
+  // from January 2024; checked 2026-11-30): Domain 1 Collaborate and Gather Information 27%, Domain
+  // 2 Select and Implement Interventions 55%, Domain 3 Uphold Professional Standards and
+  // Responsibilities 18%. Scaled to 50: 13.5 / 27.5 / 9, the tied half going to the heavier domain,
+  // so 13 / 28 / 9. NBCOT publishes no task weights; each domain is split over its tasks by
+  // judgement (Domain 1: 4, 4, 5; Domain 2: 4, 10, 5, 3, 6; Domain 3: 5, 4). The real standard is a
+  // scaled 450 on a 300 to 600 scale; 70% here is a practice target.
+  blueprint: {
+    cotaConditions: 4,
+    cotaProfile: 4,
+    cotaCollab: 5,
+    cotaPrep: 4,
+    cotaOccupation: 10,
+    cotaMotor: 5,
+    cotaOrthotics: 3,
+    cotaAssistive: 6,
+    cotaSafety: 5,
+    cotaLaws: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59401, name: "Gather Information & Collaborate", categories: ["cotaConditions", "cotaProfile", "cotaCollab"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 59402, name: "Occupation-Based Interventions", categories: ["cotaOccupation"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 59403, name: "Preparatory Methods & Motor Recovery", categories: ["cotaPrep", "cotaMotor"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 59404, name: "Orthoses, Equipment & Environment", categories: ["cotaOrthotics", "cotaAssistive"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 59405, name: "Professional Standards & Safety", categories: ["cotaSafety", "cotaLaws"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cotaConditions: "Development, Conditions & Body Functions",
+    cotaProfile: "Occupational Profile & Activity Analysis",
+    cotaCollab: "Collaboration & Monitoring the Plan",
+    cotaPrep: "Preparatory Methods, Wounds & Modalities",
+    cotaOccupation: "Occupation-Based Interventions",
+    cotaMotor: "Motor, Sensory & Physiological Interventions",
+    cotaOrthotics: "Orthoses & Prostheses",
+    cotaAssistive: "Assistive Technology, Mobility & Environment",
+    cotaSafety: "Evidence, Quality & Risk Management",
+    cotaLaws: "Laws, Reimbursement & Professional Conduct",
+  },
+  copy: {
+    guestPrompt: "to save your COTA progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the three domains of NBCOT's COTA content outline, from gathering information and collaborating with the OTR to interventions, equipment and professional standards. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the NBCOT outline's proportions, 70% practice target",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Gather Information & Collaborate.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your COTA exam.",
+    ],
+    sourceLine: "Based on NBCOT's 2022 COTA Examination Content Outline. Original questions; supervision rules and practice acts vary by state.",
+    analyticsKey: "cota",
+  },
+};
+// IDs: tests 59401-59404, sets 59401-59405 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const otr: ExamConfig = {
+  id: "otr",
+  stateCode: "OTR",
+  idBase: 59500,
+  slug: "/otr",
+  landingPath: "/nbcot-otr-practice-test",
+  name: "NBCOT OTR Practice Test",
+  shortName: "NBCOT OTR",
+  examLabel: "NBCOT OTR exam",
+  fullName: "NBCOT Occupational Therapist Registered (OTR) certification exam",
+  questionIdPrefix: "OTR-",
+  icon: "activity",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NBCOT 2022 OTR Examination Content Outline (ID 82, rev 01/29/25; the blueprint for exams from
+  // January 2024, confirmed in the Certification Exam Handbook ID 40 rev 09/25/26; fetched
+  // 2026-11-30): Domain 1 Evaluation and Assessment 23%, Domain 2 Analysis, Interpretation and
+  // Planning 23%, Domain 3 Select and Manage Interventions 38%, Domain 4 Competency and Practice
+  // Management 16%. Scaled to 50: 11.5, 11.5, 19, 8; the tied half question goes to Domain 1 by
+  // outline order, so 12, 11, 19, 8. NBCOT publishes no task weights, so the split inside a domain
+  // is ours: Domain 1 as 6 + 6 (task 1; tasks 2 and 3), Domain 2 as 6 + 5 (tasks 1 and 2; task 3),
+  // Domain 3 as 7 + 6 + 6 (task 2; tasks 1 and 3; tasks 4 to 6). The real exam has 180 items and is
+  // scored on a 300 to 600 scale with 450 to pass; 70% here is a practice mark, not NBCOT's
+  // standard.
+  blueprint: {
+    otrDevelopment: 6,
+    otrAssessment: 6,
+    otrPlanning: 6,
+    otrMonitoring: 5,
+    otrOccupation: 7,
+    otrSensorimotor: 6,
+    otrDevices: 6,
+    otrPractice: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59501, name: "Evaluation & Assessment", categories: ["otrDevelopment", "otrAssessment"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 59502, name: "Analysis, Interpretation & Planning", categories: ["otrPlanning", "otrMonitoring"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 59503, name: "Occupation-Based & Sensorimotor Interventions", categories: ["otrOccupation", "otrSensorimotor"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 59504, name: "Devices, Environment & Practice Management", categories: ["otrDevices", "otrPractice"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    otrDevelopment: "Development, Conditions & Client Factors",
+    otrAssessment: "Assessment Tools & Activity Analysis",
+    otrPlanning: "Interpreting Results & Team Planning",
+    otrMonitoring: "Monitoring, Precautions & Plan Changes",
+    otrOccupation: "Occupation-Based Interventions",
+    otrSensorimotor: "Preparatory Methods & Sensorimotor Interventions",
+    otrDevices: "Orthoses, Assistive Technology & Environment",
+    otrPractice: "Competency & Practice Management",
+  },
+  copy: {
+    guestPrompt: "to save your NBCOT OTR progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the four domains of NBCOT's OTR Examination Content Outline, from evaluation and intervention planning to orthoses, assistive technology and practice management. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the NBCOT outline's proportions, 70% practice mark",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Evaluation & Assessment.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the OTR exam.",
+    ],
+    sourceLine: "Based on NBCOT's 2022 OTR Examination Content Outline and Certification Exam Handbook. Original questions; state practice acts and facility protocols vary.",
+    analyticsKey: "otr",
+  },
+};
+// IDs: tests 59501-59504, sets 59501-59504 (fast build 2026-11-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const armedguard: ExamConfig = {
+  id: "armedguard",
+  stateCode: "ARMEDGUARD",
+  idBase: 59600,
+  slug: "/armed-guard",
+  landingPath: "/armed-security-guard-practice-test",
+  name: "Armed Security Guard Practice Test",
+  shortName: "Armed Security Guard",
+  examLabel: "armed security guard written exam",
+  fullName: "Armed security guard firearms permit written exam (state firearms course test)",
+  questionIdPrefix: "ARMG-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 85,
+  // No national exam: each state sets its own armed guard course and test. Weighted on the one
+  // published timed outline, California's Course of Firearm Training (16 CCR 635, reprinted in the
+  // BSIS Firearms Training Manual, July 2023; read 2026-11-30). Testable hours: permit and carry law
+  // 1, shooting incidents and effects of firearm use 1, nomenclature 1, safety and maintenance 1,
+  // use of force 3.5, handling and shooting fundamentals 1, range preparation 1 (9.5 in all; the
+  // half hour of enrollment is left out). Scaled to 50 by largest remainder: 5, 5, 5, 6, 19, 5, 5.
+  // The 19 use of force questions are split by this bank over the block's headings: law and deadly
+  // force 6, force options 4, de-escalation 3, bias, disability and mental health 4, active shooter
+  // 2. Pass mark 85%, California's written exam mark.
+  blueprint: {
+    agPermit: 5,
+    agIncident: 5,
+    agNomenclature: 5,
+    agSafety: 6,
+    agForceLaw: 6,
+    agForceOptions: 4,
+    agDeescalation: 3,
+    agBias: 4,
+    agActiveShooter: 2,
+    agHandling: 5,
+    agRange: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59601, name: "Permits, Carry Law & Shooting Incidents", categories: ["agPermit", "agIncident"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 59602, name: "Handgun Parts, Safety & Care", categories: ["agNomenclature", "agSafety"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 59603, name: "Use of Force Law & Force Options", categories: ["agForceLaw", "agForceOptions"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 59604, name: "Marksmanship & the Range", categories: ["agHandling", "agRange"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 59605, name: "De-escalation, Bias & Active Shooter", categories: ["agDeescalation", "agBias", "agActiveShooter"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    agPermit: "Permits & Carrying Law",
+    agIncident: "Shooting Incidents & Liability",
+    agNomenclature: "Handgun Parts & Ammunition",
+    agSafety: "Firearm Safety, Storage & Care",
+    agForceLaw: "Use of Force Law & Deadly Force",
+    agForceOptions: "Force Options & Restraint",
+    agDeescalation: "De-escalation & Communication",
+    agBias: "Bias, Disability & Mental Health",
+    agActiveShooter: "Active Shooter & Emergencies",
+    agHandling: "Handling & Marksmanship",
+    agRange: "Range Rules & Qualification",
+  },
+  copy: {
+    guestPrompt: "to save your armed guard progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow a state armed guard firearms course, from permits and liability to handgun safety, use of force, marksmanship and de-escalation. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like a state firearms course, 85% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Permits, Carry Law & Shooting Incidents.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your firearms course exam.",
+    ],
+    sourceLine: "Based on California's Course of Firearm Training outline and the BSIS Firearms Training Manual, with North Carolina's armed security firearms manual. Original questions; permit rules, hours and courses of fire vary by state.",
+    analyticsKey: "armedguard",
+  },
+};
+// IDs: tests 59601-59604, sets 59601-59605 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const uksiaguard: ExamConfig = {
+  id: "uksiaguard",
+  stateCode: "UKSIAGUARD",
+  idBase: 59700,
+  slug: "/sia-security-officer",
+  landingPath: "/sia-security-officer-practice-test",
+  name: "SIA Security Officer Practice Test",
+  shortName: "SIA Security Officer",
+  examLabel: "SIA security officer exams",
+  fullName: "Level 2 Award for Security Officers in the Private Security Industry (SIA security guarding licence)",
+  questionIdPrefix: "UKSG-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // SIA knowledge and skills specifications for common security industry knowledge, security
+  // guarding and conflict management (February 2021, in force 1 April 2021) and the Pearson BTEC
+  // Level 2 Award for Security Officers specification, Issue 2, September 2023 (checked 2026-11-30).
+  // Three multiple-choice unit exams: Unit 1 Principles of Working in the Private Security Industry
+  // 72 questions, Unit 2 Principles of Working as a Security Officer 60, Unit 3 Application of
+  // Conflict Management 20, each passed at 70%. Scaled to 50 by largest remainder: Unit 1 24, Unit 2
+  // 20, Unit 3 6. No weights are published inside a unit, so Unit 1 is split 7/6/4/7 and Unit 2
+  // 4/3/4/5/4 by the number of assessment criteria in each learning outcome.
+  blueprint: {
+    siaSoIndustryLaw: 7,
+    siaSoSafetyFire: 6,
+    siaSoCommsRecords: 4,
+    siaSoTerrorVulnerable: 7,
+    siaSoRolesAccess: 4,
+    siaSoSystems: 3,
+    siaSoPersonalSafety: 4,
+    siaSoSearching: 5,
+    siaSoPatrolling: 4,
+    siaSoConflict: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59701, name: "Industry, Law & Safety", categories: ["siaSoIndustryLaw", "siaSoSafetyFire"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 59702, name: "Communication, Terror Threats & Vulnerable People", categories: ["siaSoCommsRecords", "siaSoTerrorVulnerable"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 59703, name: "Officer Roles, Systems & Personal Safety", categories: ["siaSoRolesAccess", "siaSoSystems", "siaSoPersonalSafety"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 59704, name: "Searching & Patrolling", categories: ["siaSoSearching", "siaSoPatrolling"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 59705, name: "Conflict Management", categories: ["siaSoConflict"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    siaSoIndustryLaw: "The Industry, Law & Arrest",
+    siaSoSafetyFire: "Health & Safety, Fire & Emergencies",
+    siaSoCommsRecords: "Communication, Records & Post-Incident",
+    siaSoTerrorVulnerable: "Terror Threats & Vulnerable People",
+    siaSoRolesAccess: "Officer Roles & Access Control",
+    siaSoSystems: "Protection Systems & Alarms",
+    siaSoPersonalSafety: "Personal Safety & Drugs Awareness",
+    siaSoSearching: "Searching",
+    siaSoPatrolling: "Patrolling & Incident Response",
+    siaSoConflict: "Conflict Management",
+  },
+  copy: {
+    guestPrompt: "to save your SIA Security Officer progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the three units of the security officer qualification, from the law and fire safety to searching, patrolling and conflict management. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the proportions of the three unit exams, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Industry, Law & Safety.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your course exams.",
+    ],
+    sourceLine: "Based on the SIA knowledge and skills specifications for security guarding and the awarding body unit content. Original questions; England and Wales law, and site rules vary with each assignment.",
+    analyticsKey: "uksiaguard",
+  },
+};
+// IDs: tests 59701-59704, sets 59701-59705 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const uksiacctv: ExamConfig = {
+  id: "uksiacctv",
+  stateCode: "UKSIACCTV",
+  idBase: 59800,
+  slug: "/sia-cctv-operator",
+  landingPath: "/sia-cctv-operator-practice-test",
+  name: "SIA CCTV Operator Practice Test",
+  shortName: "SIA CCTV Operator",
+  examLabel: "SIA CCTV operator exams",
+  fullName: "Level 2 Award for CCTV Operators (Public Space Surveillance) in the Private Security Industry",
+  questionIdPrefix: "UKCCTV-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // SIA knowledge and skills specifications for common security industry knowledge and public space
+  // surveillance (CCTV) (February 2021, in force 1 April 2021) and the Pearson BTEC Level 2 Award
+  // for CCTV Operators (Public Space Surveillance) specification, Issue 1, April 2021 (checked
+  // 2026-11-30). Two multiple-choice unit exams: Unit 1 Principles of Working in the Private
+  // Security Industry 72 questions, Unit 2 Principles and Practices of Working as a CCTV Operator
+  // 40, each passed at 70%. Scaled to 50 by largest remainder: Unit 1 32, Unit 2 18. No weights are
+  // published inside a unit, so Unit 1 is split 10/9/7/6 and Unit 2 3/6/3/3/3 by the number of
+  // assessment criteria in each learning outcome (Unit 2 knowledge outcomes 1 to 7; outcomes 8 and 9
+  // are practical).
+  blueprint: {
+    siaCctvIndustryLaw: 10,
+    siaCctvSafetyFire: 9,
+    siaCctvCommsRecords: 7,
+    siaCctvTerrorVulnerable: 6,
+    siaCctvRoles: 3,
+    siaCctvLegislation: 6,
+    siaCctvProcedures: 3,
+    siaCctvEquipment: 3,
+    siaCctvIncidents: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59801, name: "Industry, Law & Arrest", categories: ["siaCctvIndustryLaw"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 59802, name: "Health & Safety, Fire & Emergencies", categories: ["siaCctvSafetyFire"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 59803, name: "Communication, Terror Threats & Vulnerable People", categories: ["siaCctvCommsRecords", "siaCctvTerrorVulnerable"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 59804, name: "CCTV Roles & Legislation", categories: ["siaCctvRoles", "siaCctvLegislation"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 59805, name: "Procedures, Equipment & Incidents", categories: ["siaCctvProcedures", "siaCctvEquipment", "siaCctvIncidents"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    siaCctvIndustryLaw: "The Industry, Law & Arrest",
+    siaCctvSafetyFire: "Health & Safety, Fire & Emergencies",
+    siaCctvCommsRecords: "Communication, Records & Post-Incident",
+    siaCctvTerrorVulnerable: "Terror Threats & Vulnerable People",
+    siaCctvRoles: "CCTV Purposes, Roles & Stakeholders",
+    siaCctvLegislation: "CCTV Legislation & Codes of Practice",
+    siaCctvProcedures: "Operational Procedures & Audit Trail",
+    siaCctvEquipment: "Equipment & Surveillance Techniques",
+    siaCctvIncidents: "Incidents & Control Room Safety",
+  },
+  copy: {
+    guestPrompt: "to save your SIA CCTV Operator progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the two units of the CCTV operator qualification, from the law and fire safety to surveillance legislation, control room procedures and evidential images. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the proportions of the two unit exams, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Industry, Law & Arrest.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your course exams.",
+    ],
+    sourceLine: "Based on the SIA knowledge and skills specifications for public space surveillance (CCTV) and the awarding body unit content. Original questions; England and Wales law, and control room procedures vary with each system.",
+    analyticsKey: "uksiacctv",
+  },
+};
+// IDs: tests 59801-59804, sets 59801-59805 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const bloodborne: ExamConfig = {
+  id: "bloodborne",
+  stateCode: "BBP",
+  idBase: 59900,
+  slug: "/bloodborne-pathogens",
+  landingPath: "/bloodborne-pathogens-practice-test",
+  name: "Bloodborne Pathogens Practice Test",
+  shortName: "Bloodborne Pathogens",
+  examLabel: "bloodborne pathogens training test",
+  fullName: "Bloodborne pathogens training test (OSHA 29 CFR 1910.1030)",
+  questionIdPrefix: "BBP-",
+  icon: "syringe",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // OSHA 29 CFR 1910.1030(g)(2)(vii) training elements A to N (standard as revised January 18, 2001
+  // under the Needlestick Safety and Prevention Act; checked 2026-11-30). OSHA sets no exam and
+  // publishes no weights, so the split is Tigertest's: diseases and transmission 7, scope,
+  // definitions and exposure control plan 8, universal precautions and controls 8, PPE 6,
+  // housekeeping, waste and laundry 6, hepatitis B vaccination 4, exposure incidents and follow-up
+  // 6, labels, training and records 5. The 70% pass line is Tigertest's own; employers and training
+  // providers set any real test.
+  blueprint: {
+    bbpDisease: 7,
+    bbpScope: 8,
+    bbpControls: 8,
+    bbpPpe: 6,
+    bbpHousekeeping: 6,
+    bbpVaccine: 4,
+    bbpPostExposure: 6,
+    bbpLabels: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59901, name: "Diseases & the OSHA Standard", categories: ["bbpDisease", "bbpScope"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 59902, name: "Precautions, Controls & PPE", categories: ["bbpControls", "bbpPpe"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 59903, name: "Housekeeping, Waste & Labels", categories: ["bbpHousekeeping", "bbpLabels"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 59904, name: "Vaccination & Exposure Follow-up", categories: ["bbpVaccine", "bbpPostExposure"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    bbpDisease: "Bloodborne Diseases & Transmission",
+    bbpScope: "The Standard, Definitions & Exposure Control Plan",
+    bbpControls: "Universal Precautions & Work Controls",
+    bbpPpe: "Personal Protective Equipment",
+    bbpHousekeeping: "Housekeeping, Regulated Waste & Laundry",
+    bbpVaccine: "Hepatitis B Vaccination",
+    bbpPostExposure: "Exposure Incidents & Follow-up",
+    bbpLabels: "Labels, Training & Records",
+  },
+  copy: {
+    guestPrompt: "to save your bloodborne pathogens progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the training topics in OSHA's bloodborne pathogens standard, from how the diseases spread to what happens after an exposure. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across every training topic in the standard, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Diseases & the OSHA Standard.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Go take your bloodborne pathogens training test.",
+    ],
+    sourceLine: "Based on OSHA's Bloodborne Pathogens standard, 29 CFR 1910.1030, OSHA's interpretations and CDC and NIOSH guidance. Original questions; your employer's exposure control plan and state rules also apply.",
+    analyticsKey: "bloodborne",
+  },
+};
+// IDs: tests 59901-59904, sets 59901-59904 (fast build 2026-11-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nzsitesafe: ExamConfig = {
+  id: "nzsitesafe",
+  stateCode: "NZSITESAFE",
+  idBase: 60000,
+  slug: "/nz-site-safe",
+  landingPath: "/nz-site-safe-passport-practice-test",
+  name: "NZ Site Safe Foundation Passport Practice Test",
+  shortName: "NZ Site Safe Passport",
+  examLabel: "Site Safe Foundation Passport review",
+  fullName: "Site Safe Foundation Passport - Building Construction (New Zealand site safety course and its Review of Understanding)",
+  questionIdPrefix: "NZSS-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // Site Safe New Zealand, Foundation Passport - Building Construction course page (sitesafe.org.nz,
+  // read 2026-11-30): a half-day course ending in a multiple-choice Review of Understanding; Site
+  // Safe publishes eight learning outcomes and no weights, question count or pass mark. The split is
+  // Tigertest's, one category per outcome: keep yourself healthy and safe 7, hazards, risks and
+  // controls 9, legal responsibilities 9, mental health 5, safe practices and self-inspections 6,
+  // risk-taking and injuries 4, noise and manual handling 5, mobile plant and equipment 5 (50). The
+  // 80% line is Tigertest's readiness target, not Site Safe's.
+  blueprint: {
+    ssPersonal: 7,
+    ssHazards: 9,
+    ssLegal: 9,
+    ssMental: 5,
+    ssPractice: 6,
+    ssRiskTaking: 4,
+    ssNoiseHandling: 5,
+    ssPlant: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60001, name: "Staying Healthy, Safe & Well", categories: ["ssPersonal", "ssMental"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 60002, name: "Hazards, Risks & Controls", categories: ["ssHazards"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 60003, name: "Legal Responsibilities", categories: ["ssLegal"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 60004, name: "Safe Practices & Risk-Taking", categories: ["ssPractice", "ssRiskTaking"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 60005, name: "Noise, Manual Handling & Mobile Plant", categories: ["ssNoiseHandling", "ssPlant"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ssPersonal: "Keeping Yourself Healthy & Safe",
+    ssHazards: "Hazards, Risks & Controls",
+    ssLegal: "Legal Responsibilities",
+    ssMental: "Mental Health & Fatigue",
+    ssPractice: "Safe Practices & Self-Inspections",
+    ssRiskTaking: "Risk-Taking & Injuries",
+    ssNoiseHandling: "Noise & Manual Handling",
+    ssPlant: "Mobile Plant & Equipment",
+  },
+  copy: {
+    guestPrompt: "to save your Site Safe Passport progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the learning outcomes of the Foundation Passport - Building Construction course, from keeping yourself safe and controlling hazards to legal duties, manual handling and mobile plant. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the eight course outcomes, 80% readiness line",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Staying Healthy, Safe & Well.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test under 80%.",
+      "All done. You are ready for your Foundation Passport course.",
+    ],
+    sourceLine: "Based on the learning outcomes of Site Safe's Foundation Passport - Building Construction course and Site Safe's published safety guides. Original questions; Tigertest is not affiliated with Site Safe, and site rules vary.",
+    analyticsKey: "nzsitesafe",
+  },
+};
+// IDs: tests 60001-60004, sets 60001-60005 (fast build 2026-11-30).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
@@ -32948,7 +33446,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

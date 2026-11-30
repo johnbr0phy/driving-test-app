@@ -8517,6 +8517,104 @@
     --brand-gradient-to: 36 40% 96%;
   }
 
+  /* NBCOT COTA theme (US occupational therapy assistant): deep therapy-garden olive */
+  [data-theme="cota"] {
+    --brand: 91 27% 17%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 91 40% 96%;
+    --brand-hover: 91 27% 13%;
+    --brand-dark: 91 27% 11%;
+    --brand-darker: 91 22% 8%;
+    --brand-muted: 91 30% 68%;
+    --brand-border: 91 30% 80%;
+    --brand-border-light: 91 25% 90%;
+    --brand-gradient-to: 81 40% 96%;
+  }
+
+  /* NBCOT OTR theme (US occupational therapy): deep fern green */
+  [data-theme="otr"] {
+    --brand: 146 45% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 146 40% 96%;
+    --brand-hover: 146 45% 6%;
+    --brand-dark: 146 45% 5%;
+    --brand-darker: 146 40% 4%;
+    --brand-muted: 146 30% 68%;
+    --brand-border: 146 30% 80%;
+    --brand-border-light: 146 25% 90%;
+    --brand-gradient-to: 136 40% 96%;
+  }
+
+  /* Armed Security Guard theme (US): dark gunmetal olive */
+  [data-theme="armedguard"] {
+    --brand: 66 14% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 66 40% 96%;
+    --brand-hover: 66 14% 10%;
+    --brand-dark: 66 14% 8%;
+    --brand-darker: 66 9% 5%;
+    --brand-muted: 66 30% 68%;
+    --brand-border: 66 30% 80%;
+    --brand-border-light: 66 25% 90%;
+    --brand-gradient-to: 56 40% 96%;
+  }
+
+  /* SIA security officer theme (UK): dark patrol-jacket green, hue 130 */
+  [data-theme="uksiaguard"] {
+    --brand: 130 25% 13%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 130 40% 96%;
+    --brand-hover: 130 25% 9%;
+    --brand-dark: 130 25% 7%;
+    --brand-darker: 130 20% 4%;
+    --brand-muted: 130 30% 68%;
+    --brand-border: 130 30% 80%;
+    --brand-border-light: 130 25% 90%;
+    --brand-gradient-to: 120 40% 96%;
+  }
+
+  /* SIA CCTV operator theme (UK): dark control-room slate, hue 208 */
+  [data-theme="uksiacctv"] {
+    --brand: 208 25% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 208 40% 96%;
+    --brand-hover: 208 25% 6%;
+    --brand-dark: 208 25% 5%;
+    --brand-darker: 208 20% 4%;
+    --brand-muted: 208 30% 68%;
+    --brand-border: 208 30% 80%;
+    --brand-border-light: 208 25% 90%;
+    --brand-gradient-to: 198 40% 96%;
+  }
+
+  /* Bloodborne pathogens theme: biohazard red */
+  [data-theme="bloodborne"] {
+    --brand: 3 88% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 3 40% 96%;
+    --brand-hover: 3 88% 44%;
+    --brand-dark: 3 88% 42%;
+    --brand-darker: 3 83% 39%;
+    --brand-muted: 3 30% 68%;
+    --brand-border: 3 30% 80%;
+    --brand-border-light: 3 25% 90%;
+    --brand-gradient-to: 353 40% 96%;
+  }
+
+  /* NZ Site Safe Foundation Passport theme: deep site-card green */
+  [data-theme="nzsitesafe"] {
+    --brand: 136 60% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 136 40% 96%;
+    --brand-hover: 136 60% 8%;
+    --brand-dark: 136 60% 6%;
+    --brand-darker: 136 55% 4%;
+    --brand-muted: 136 30% 68%;
+    --brand-border: 136 30% 80%;
+    --brand-border-light: 136 25% 90%;
+    --brand-gradient-to: 126 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8563,6 +8661,90 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nzsitesafe"] {
+    --brand: 136 60% 32.9%;
+    --brand-hover: 136 60% 24.9%;
+    --brand-light: 136 40% 13%;
+    --brand-gradient-to: 126 40% 11%;
+    --brand-border-light: 136 25% 24%;
+    --brand-border: 136 30% 34%;
+    --brand-muted: 136 30% 45%;
+    --brand-dark: 136 60% 65%;
+    --brand-darker: 136 55% 78%;
+  }
+
+  .dark [data-theme="bloodborne"] {
+    --brand: 3 88% 48.2%;
+    --brand-hover: 3 88% 44%;
+    --brand-light: 3 40% 13%;
+    --brand-gradient-to: 353 40% 11%;
+    --brand-border-light: 3 25% 24%;
+    --brand-border: 3 30% 34%;
+    --brand-muted: 3 30% 45%;
+    --brand-dark: 3 88% 65%;
+    --brand-darker: 3 83% 78%;
+  }
+
+  .dark [data-theme="uksiacctv"] {
+    --brand: 208 25% 46.4%;
+    --brand-hover: 208 25% 38.4%;
+    --brand-light: 208 40% 13%;
+    --brand-gradient-to: 198 40% 11%;
+    --brand-border-light: 208 25% 24%;
+    --brand-border: 208 30% 34%;
+    --brand-muted: 208 30% 45%;
+    --brand-dark: 208 25% 65%;
+    --brand-darker: 208 20% 78%;
+  }
+
+  .dark [data-theme="uksiaguard"] {
+    --brand: 130 25% 40.3%;
+    --brand-hover: 130 25% 32.3%;
+    --brand-light: 130 40% 13%;
+    --brand-gradient-to: 120 40% 11%;
+    --brand-border-light: 130 25% 24%;
+    --brand-border: 130 30% 34%;
+    --brand-muted: 130 30% 45%;
+    --brand-dark: 130 25% 65%;
+    --brand-darker: 130 20% 78%;
+  }
+
+  .dark [data-theme="armedguard"] {
+    --brand: 66 14% 41.1%;
+    --brand-hover: 66 14% 33.1%;
+    --brand-light: 66 40% 13%;
+    --brand-gradient-to: 56 40% 11%;
+    --brand-border-light: 66 25% 24%;
+    --brand-border: 66 30% 34%;
+    --brand-muted: 66 30% 45%;
+    --brand-dark: 66 14% 65%;
+    --brand-darker: 66 9% 78%;
+  }
+
+  .dark [data-theme="otr"] {
+    --brand: 146 45% 35.6%;
+    --brand-hover: 146 45% 27.6%;
+    --brand-light: 146 40% 13%;
+    --brand-gradient-to: 136 40% 11%;
+    --brand-border-light: 146 25% 24%;
+    --brand-border: 146 30% 34%;
+    --brand-muted: 146 30% 45%;
+    --brand-dark: 146 45% 65%;
+    --brand-darker: 146 40% 78%;
+  }
+
+  .dark [data-theme="cota"] {
+    --brand: 91 27% 38.7%;
+    --brand-hover: 91 27% 30.7%;
+    --brand-light: 91 40% 13%;
+    --brand-gradient-to: 81 40% 11%;
+    --brand-border-light: 91 25% 24%;
+    --brand-border: 91 30% 34%;
+    --brand-muted: 91 30% 45%;
+    --brand-dark: 91 27% 65%;
+    --brand-darker: 91 22% 78%;
   }
 
   .dark [data-theme="ukcitbmap"] {

@@ -215,7 +215,9 @@ test('catalog snapshot writes use an atomic revision check and load the account 
   assert.match(save, /completedTests: storedCompletedTests\(completedTests\)/);
   assert.match(source, /function storedCompletedTests[\s\S]{0,900}compactCompletedTests\(/);
   assert.match(save, /runTransaction\(db, async \(transaction\)/);
-  assert.ok(save.indexOf("assertMcpProgressRevision(userId, 'catalog', remote.data())") < save.indexOf('transaction.update(userRef, payload)'));
+  assert.ok(save.indexOf("assertMcpProgressRevision(userId, 'catalog', remote.data())") < save.indexOf('transaction.update(userRef, toWrite)'));
+  // The write goes through the 1 MiB guard (lib/userDocBudget.ts).
+  assert.match(save, /const fitted = fitUserDocPayload\(payload\)[\s\S]*const toWrite = fitted.payload/);
   assert.doesNotMatch(save, /await updateDoc\(userRef, payload\)|await setDoc/);
   const load = source.slice(source.indexOf('loadUserData: async'), source.indexOf('checkUserHasData: async'));
   assert.match(load, /captureMcpProgressRevision\(userId, 'catalog', userDoc.data\(\)\)/);

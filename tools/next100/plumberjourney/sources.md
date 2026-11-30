@@ -59,6 +59,27 @@ numbers and phrases were then matched against the North Carolina document.
   the building drain and sewer junction) and 1002.1 (fixture traps) differ in Colorado and were
   taken where Virginia and North Carolina agree.
 
+## Second review, 2026-11-30
+
+A reviewer who had not seen the keys answered all 200 questions and differed on nine:
+PLUMBJ-VNT-004, VNT-005, VNT-007, VNT-008, TRP-002, TRP-011, TRP-012, STM-001 and STM-002. The
+North Carolina adoption document above was fetched again on 2026-11-30 and each key was read
+against the model code text in it: the sidewall vent terminal rule (10 feet from the lot line),
+904.2 (five branch intervals), 905.4 (6 inches above the flood level rim), 906.2 (one-half the
+drain diameter, 1 1/4 inches least), 1002.3 (bell traps prohibited), 1003.4.2.2 (6 cubic feet
+plus 1 per further 100 square feet), 1003.3.3 (only microbe dispensing systems; emulsifiers,
+chemicals and enzymes prohibited), the storm chapter's floor drain rule (shown struck through
+as North Carolina's change) and 1106.4 (one-half of the wall area). All nine keys stand. The
+thirteen items the reviewer answered as keyed but noted (301.7, 305.6, 303.2, 402.4, 401.2,
+421.4.1, 708.1.2, 708.1.10, 708.1.11, the roof deck and
+window vent terminal rules, the gravity grease interceptor sizing rule and 1110.4) were read
+the same way and stand.
+
+Seven items whose options gave the key away without the code were rewritten from the same
+sections: PLUMBJ-DEF-008 and DEF-013 (Chapter 2 definitions of developed length, access and
+ready access), GEN-011 (306.2), GEN-016 (307.4), MAT-003 (303.2), WH-005 (503.1) and WH-010
+(504.6, the discharge pipe is not smaller than the outlet of the valve served).
+
 ## Not confirmed, and how the copy words it
 
 - No single national licence exists. ICC's exam is one of several a board may use; many states

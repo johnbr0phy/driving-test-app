@@ -1,0 +1,269 @@
+{
+  "id": "ukcitbmap",
+  "stateCode": "UKMAP",
+  "idBase": "auto",
+  "slug": "/citb-managers-professionals",
+  "landingPath": "/citb-managers-and-professionals-practice-test",
+  "bankFile": "data/citb-managers-professionals-questions.json",
+  "sourcesDir": "tools/next100/ukcitbmap",
+  "name": "CITB Managers and Professionals HS&E Practice Test",
+  "shortName": "CITB Managers and Professionals",
+  "examLabel": "CITB HS&E test for Managers and Professionals",
+  "fullName": "CITB Health, Safety and Environment (HS&E) test for Managers and Professionals",
+  "questionIdPrefix": "UKMAP-",
+  "icon": "hardhat",
+  "passPct": 90,
+  "blueprintComment": "CITB Managers and Professionals test page (citb.co.uk, checked 2026-11-30; test updated June 2023): 50 questions, 45 minutes, 90% to pass. Five sections, A Legal and management, B Occupational health, wellbeing and welfare, C General safety, D High risk activities, E Environment. CITB publishes no question count per section, so the split is ours: A 12, B 10, C 11, D 11, E 6, each of A to D divided into two categories for training.",
+  "categories": [
+    {
+      "key": "mapLaw",
+      "label": "Law, Duties & Enforcement",
+      "perTest": 6,
+      "segment": "LAW"
+    },
+    {
+      "key": "mapCdm",
+      "label": "CDM & Project Management",
+      "perTest": 6,
+      "segment": "CDM"
+    },
+    {
+      "key": "mapOccHealth",
+      "label": "Occupational Health",
+      "perTest": 6,
+      "segment": "OCH"
+    },
+    {
+      "key": "mapWelfare",
+      "label": "Wellbeing & Welfare",
+      "perTest": 4,
+      "segment": "WEL"
+    },
+    {
+      "key": "mapSiteSafety",
+      "label": "Fire, Electricity & Site Traffic",
+      "perTest": 6,
+      "segment": "SAF"
+    },
+    {
+      "key": "mapEquipment",
+      "label": "Plant, Lifting & PPE",
+      "perTest": 5,
+      "segment": "EQP"
+    },
+    {
+      "key": "mapHeight",
+      "label": "Working at Height",
+      "perTest": 6,
+      "segment": "HGT"
+    },
+    {
+      "key": "mapExcavation",
+      "label": "Excavations, Confined Spaces & Demolition",
+      "perTest": 5,
+      "segment": "EXC"
+    },
+    {
+      "key": "mapEnvironment",
+      "label": "Environment",
+      "perTest": 6,
+      "segment": "ENV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Legal & Management",
+      "categories": [
+        "mapLaw",
+        "mapCdm"
+      ]
+    },
+    {
+      "name": "Health, Wellbeing & Welfare",
+      "categories": [
+        "mapOccHealth",
+        "mapWelfare"
+      ]
+    },
+    {
+      "name": "General Safety",
+      "categories": [
+        "mapSiteSafety",
+        "mapEquipment"
+      ]
+    },
+    {
+      "name": "High Risk Activities",
+      "categories": [
+        "mapHeight",
+        "mapExcavation"
+      ]
+    },
+    {
+      "name": "Environment",
+      "categories": [
+        "mapEnvironment"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CITB Managers and Professionals progress and track every question you miss",
+    "trainingSub": "Five sets that follow the five sections of the CITB test, from legal and management to the environment. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the five CITB sections, 90% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Legal & Management.",
+      "Master each section, then test yourself.",
+      "Keep going. Every section you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CITB test."
+    ],
+    "sourceLine": "Based on CITB's five test sections and on Great Britain health, safety and environmental law and HSE guidance. Original questions, not the CITB question bank."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 46,
+    "saturation": 60,
+    "lightness": 12,
+    "comment": "CITB Managers and Professionals theme (UK): dark site-office amber"
+  },
+  "mascot": "cscs",
+  "catalog": {
+    "blurb": "Practice for the CITB Health, Safety and Environment test for Managers and Professionals: CDM 2015 duties, health and safety law and enforcement, occupational health and welfare, general site safety, work at height, excavations and confined spaces, and environmental rules, with 50-question tests and the real 90% pass mark.",
+    "org": "CITB · Health, Safety and Environment (HS&E) test",
+    "group": "UK workplace and trade certificates",
+    "aliases": "citb managers and professionals test map test hs&e managers professionals cscs managers test cscs black card test cscs academically qualified card test professionally qualified person card health safety environment test managers citb map mock test gt200 smsts site manager safety test",
+    "searchCases": [
+      [
+        "citb managers",
+        "UK"
+      ],
+      [
+        "managers and professionals test",
+        "UK"
+      ],
+      [
+        "citb map test",
+        "UK"
+      ]
+    ]
+  },
+  "teacherLed": "a construction management or site safety course",
+  "facts": {
+    "answer": "The CITB Health, Safety and Environment (HS&E) test for Managers and Professionals is the version of the CITB test taken by construction managers and professionals, usually for a CSCS card. It has 50 questions in 45 minutes and the pass mark is 90%, which is 45 correct.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50"
+      },
+      {
+        "label": "Time",
+        "value": "45 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "90% (45 of 50)"
+      },
+      {
+        "label": "Sections",
+        "value": "Legal and management; health, wellbeing and welfare; general safety; high risk activities; environment"
+      }
+    ],
+    "basedOn": "CITB's Managers and Professionals test page and its HS&E revision materials page, checked November 2026",
+    "source": {
+      "name": "CITB: Managers and Professionals test",
+      "url": "https://www.citb.co.uk/courses-tests/health-safety-and-environment-hse-test/managers-and-professionals-test"
+    }
+  },
+  "landing": {
+    "title": "Free CITB Managers and Professionals HS&E Practice Test 2026 - MAP Test Prep",
+    "metaDescription": "CITB Managers and Professionals test practice: 200 original questions on CDM 2015, health and safety law, work at height and the environment. Start free.",
+    "description": "Practice for the CITB Health, Safety and Environment test for Managers and Professionals: 200 original questions across the five sections of the test, from CDM 2015 duties, enforcement and RIDDOR to occupational health, welfare, fire, electricity, lifting, work at height, excavations, confined spaces and environmental rules. Four 50-question tests with the real 90% pass mark and an explanation on every question.",
+    "keywords": "CITB managers and professionals test, CITB MAP test practice, HS&E test for managers and professionals, CSCS managers test, CITB managers mock test 2026, health safety and environment test managers, CSCS black card test questions",
+    "currency": "GBP",
+    "subtitle": "200 Managers and Professionals questions with the real 90% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 CITB Managers and Professionals practice questions",
+      "4 practice tests of 50 questions with the 90% pass mark",
+      "Questions across all five CITB test sections",
+      "5 training sets by section",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets, one for each section of the test, from Legal & Management to Environment. Master a section, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests drawn from all five sections, with the same 90% pass mark as the real test and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Five CITB Test Sections",
+    "blueprintIntro": "CITB sets out five sections for the Managers and Professionals test, updated in June 2023, and does not publish how many questions come from each. The practice tests here draw on all five, with the most questions on legal and management, general safety and high risk activities.",
+    "contentAreas": [
+      {
+        "name": "A. Legal and management",
+        "weight": "12 of 50 here"
+      },
+      {
+        "name": "B. Occupational health, wellbeing and welfare",
+        "weight": "10 of 50 here"
+      },
+      {
+        "name": "C. General safety",
+        "weight": "11 of 50 here"
+      },
+      {
+        "name": "D. High risk activities",
+        "weight": "11 of 50 here"
+      },
+      {
+        "name": "E. Environment",
+        "weight": "6 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the CITB Managers and Professionals Test",
+    "studyTips": [
+      {
+        "title": "Know who does what under CDM 2015",
+        "body": "Clients, principal designers, principal contractors, designers and contractors each have their own duties. Learn who appoints whom, who prepares the construction phase plan and the health and safety file, and when a project must be notified."
+      },
+      {
+        "title": "Learn the numbers that carry duties",
+        "body": "Noise and vibration action values, inspection intervals for scaffolds and excavations, thorough examination periods for lifting equipment and RIDDOR reporting deadlines are easy marks once you have them straight, and easy to mix up if you have not."
+      },
+      {
+        "title": "Think in hierarchies",
+        "body": "Much of the law follows an order: avoid, then prevent, then reduce. It applies to work at height, manual handling, hazardous substances and waste. When two answers both sound sensible, the one higher up the hierarchy is usually right."
+      },
+      {
+        "title": "Leave no room for slips",
+        "body": "With a 90% pass mark you can miss only five questions. Tigertest tracks your accuracy by section, so drill the questions you missed and retrain your weakest section until your practice scores sit comfortably above the line."
+      }
+    ],
+    "faqHeading": "CITB Managers and Professionals Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the CITB Managers and Professionals test?",
+        "a": "CITB gives the pass mark as 90 percent. The test has 50 questions and lasts 45 minutes, so you need at least 45 correct answers."
+      },
+      {
+        "q": "What does the CITB Managers and Professionals test cover?",
+        "a": "CITB lists five sections: A legal and management, B occupational health, wellbeing and welfare, C general safety, D high risk activities, and E environment. CITB updated the test in June 2023 to reflect changes to legislation, working practices and new technology, and says the content is not role specific."
+      },
+      {
+        "q": "How do I book the CITB Managers and Professionals test?",
+        "a": "CITB tests are booked online or by phone and taken at a Pearson VUE test centre or an approved Internet Test Centre. Check CITB's website for the current booking steps, fee and what identification to bring."
+      },
+      {
+        "q": "Who needs the Managers and Professionals test instead of the Operatives test?",
+        "a": "It depends on the CSCS card you are applying for. Manager and professionally qualified cards generally ask for the Managers and Professionals test, while labourer and skilled worker cards ask for the Operatives test. CITB suggests using the CSCS card finder to check which test your card needs."
+      },
+      {
+        "q": "Are these the real CITB test questions?",
+        "a": "No. Every question here is written by Tigertest from the five sections CITB publishes and from health, safety and environmental law and HSE guidance for Great Britain. They are not taken from CITB's revision materials or question bank, and Tigertest is not affiliated with CITB or CSCS. Use them alongside CITB's own revision materials."
+      },
+      {
+        "q": "Does the practice follow the law for the whole UK?",
+        "a": "The questions follow the law and guidance for Great Britain, such as the Health and Safety at Work etc. Act 1974 and the CDM Regulations 2015, with Health and Safety Executive guidance. Environmental questions use the rules for England, and Scotland, Wales and Northern Ireland have their own regulators and some different rules."
+      }
+    ],
+    "ctaHeading": "Ready for Your CITB Managers and Professionals Test?",
+    "ctaText": "Start for free. No account required. 200 questions across all five sections of the test.",
+    "teachClass": "a construction management or site safety class",
+    "teachWhat": "site management duties"
+  }
+}

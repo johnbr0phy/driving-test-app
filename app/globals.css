@@ -8503,6 +8503,20 @@
     --brand-gradient-to: 173 40% 96%;
   }
 
+  /* CITB Managers and Professionals theme (UK): dark site-office amber */
+  [data-theme="ukcitbmap"] {
+    --brand: 46 60% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 46 40% 96%;
+    --brand-hover: 46 60% 8%;
+    --brand-dark: 46 60% 6%;
+    --brand-darker: 46 55% 4%;
+    --brand-muted: 46 30% 68%;
+    --brand-border: 46 30% 80%;
+    --brand-border-light: 46 25% 90%;
+    --brand-gradient-to: 36 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8549,6 +8563,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ukcitbmap"] {
+    --brand: 46 60% 34%;
+    --brand-hover: 46 60% 26%;
+    --brand-light: 46 40% 13%;
+    --brand-gradient-to: 36 40% 11%;
+    --brand-border-light: 46 25% 24%;
+    --brand-border: 46 30% 34%;
+    --brand-muted: 46 30% 45%;
+    --brand-dark: 46 60% 65%;
+    --brand-darker: 46 55% 78%;
   }
 
   .dark [data-theme="tsc"] {

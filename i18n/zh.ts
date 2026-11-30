@@ -241,6 +241,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mapLaw: "Law, Duties & Enforcement",
+    mapCdm: "CDM & Project Management",
+    mapOccHealth: "Occupational Health",
+    mapWelfare: "Wellbeing & Welfare",
+    mapSiteSafety: "Fire, Electricity & Site Traffic",
+    mapEquipment: "Plant, Lifting & PPE",
+    mapHeight: "Working at Height",
+    mapExcavation: "Excavations, Confined Spaces & Demolition",
+    mapEnvironment: "Environment",
     tscBasicScience: "Basic Science",
     tscSterility: "Integrity & Sterility of Items",
     tscEnvSafety: "Environmental Safety",

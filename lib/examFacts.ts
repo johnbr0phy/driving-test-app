@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukcitbmap: {
+    answer:
+      "The CITB Health, Safety and Environment (HS&E) test for Managers and Professionals is the version of the CITB test taken by construction managers and professionals, usually for a CSCS card. It has 50 questions in 45 minutes and the pass mark is 90%, which is 45 correct.",
+    rows: [
+      { label: "Questions", value: "50" },
+      { label: "Time", value: "45 minutes" },
+      { label: "Pass mark", value: "90% (45 of 50)" },
+      { label: "Sections", value: "Legal and management; health, wellbeing and welfare; general safety; high risk activities; environment" },
+    ],
+    basedOn: "CITB's Managers and Professionals test page and its HS&E revision materials page, checked November 2026",
+    source: { name: "CITB: Managers and Professionals test", url: "https://www.citb.co.uk/courses-tests/health-safety-and-environment-hse-test/managers-and-professionals-test" },
+  },
   tsc: {
     answer:
       "The Tech in Surgery - Certified exam, TS-C (NCCT), is the National Center for Competency Testing's certification exam for surgical technologists. NCCT's detailed test plan, effective January 2024, gives it 150 scored questions plus 25 unscored pretest questions, with four hours to finish; about 92% are four-option multiple choice and 8% are alternative items such as drag and drop, multi-select and hotspot. Scores run from 200 to 720 and a scaled 575 passes, which is not a fixed percentage. The plan has four content categories: Perioperative Care and Preparation 41 items, Preoperative Care and Preparation 48, Intraoperative Care and Preparation 37, and End of Procedure Tasks and Postoperative Care 24.",

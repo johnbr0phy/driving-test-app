@@ -7,6 +7,12 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["foundations of reading", "US", "foundreading"],
+  ["mtel 190", "US", "foundreading"],
+  ["wisconsin fort", "US", "foundreading"],
+  ["mpre", "US", "mpre"],
+  ["multistate professional responsibility", "US", "mpre"],
+  ["legal ethics exam", "US", "mpre"],
   ["cmfas m8", "SG", "sgm8"],
   ["module 8 collective investment schemes", "SG", "sgm8"],
   ["seru", "UK", "ukseru"],
@@ -498,6 +504,9 @@ const CASES = [
   ["massage and bodywork licensing examination", "US", "mblex"],
   ["ase", "US", "ase"],
   ["hvac journeyman", "US", "hvacjourney"],
+  ["journeyman plumber", "US", "plumberjourney"],
+  ["plumber", "US", "plumberjourney"],
+  ["international plumbing code", "US", "plumberjourney"],
   ["journeyman mechanical exam", "US", "hvacjourney"],
   ["international mechanical code", "US", "hvacjourney"],
   ["ase a5", "US", "ase"],

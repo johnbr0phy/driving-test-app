@@ -1,0 +1,151 @@
+{
+  "id": "foundreading",
+  "stateCode": "FOR190",
+  "idBase": "auto",
+  "slug": "/foundations-of-reading",
+  "landingPath": "/foundations-of-reading-practice-test",
+  "bankFile": "data/foundations-of-reading-questions.json",
+  "sourcesDir": "tools/next100/foundreading",
+  "name": "Foundations of Reading Practice Test",
+  "shortName": "Foundations of Reading",
+  "examLabel": "Foundations of Reading test",
+  "fullName": "Foundations of Reading test (Pearson field 190, listed as 890 in some states)",
+  "questionIdPrefix": "FOR190-",
+  "icon": "book",
+  "passPct": 70,
+  "blueprintComment": "Pearson Foundations of Reading test framework (MTEL field 190, copyright 2021; the same 11-objective framework is published as field 890, copyright 2024; both read 2026-11-30): 100 multiple-choice questions and 2 open-response items in 4 hours. Subarea I Foundations of Reading Development 35% (objectives 0001 to 0004, 43 to 45 questions), II Development of Reading Comprehension 27% (0005 to 0007, 33 to 35), III Reading Assessment and Instruction 18% (0008 and 0009, 21 to 23), IV open response 20% (not modelled). The multiple-choice 35/27/18 scaled to 50 by largest remainder: I 22, II 17, III 11, split across each subarea's objectives as 6/6/5/5, 6/5/6 and 6/5. The real test is scored on a 100 to 300 scale (240 to pass in Massachusetts; each state sets its own), so the 70% line here is a practice target, not the official pass mark.",
+  "categories": [
+    { "key": "forEmergent", "label": "Emergent Literacy & Phonemic Awareness", "perTest": 6, "segment": "EML" },
+    { "key": "forPhonics", "label": "Phonics, High-Frequency Words & Spelling", "perTest": 6, "segment": "PHO" },
+    { "key": "forWordAnalysis", "label": "Word Analysis: Syllables & Morphemes", "perTest": 5, "segment": "WRD" },
+    { "key": "forFluency", "label": "Reading Fluency", "perTest": 5, "segment": "FLU" },
+    { "key": "forVocabulary", "label": "Academic Language & Vocabulary", "perTest": 6, "segment": "VOC" },
+    { "key": "forLiterary", "label": "Literary Text Comprehension", "perTest": 5, "segment": "LIT" },
+    { "key": "forInformational", "label": "Informational Text Comprehension", "perTest": 6, "segment": "INF" },
+    { "key": "forAssessment", "label": "Assessing Reading Development", "perTest": 6, "segment": "ASM" },
+    { "key": "forInstruction", "label": "Reading Instruction Best Practices", "perTest": 5, "segment": "INS" }
+  ],
+  "trainingSets": [
+    { "name": "Emergent Literacy & Phonics", "categories": ["forEmergent", "forPhonics"] },
+    { "name": "Word Analysis & Fluency", "categories": ["forWordAnalysis", "forFluency"] },
+    { "name": "Vocabulary & Literary Texts", "categories": ["forVocabulary", "forLiterary"] },
+    { "name": "Assessment & Instruction", "categories": ["forAssessment", "forInstruction"] },
+    { "name": "Informational Texts", "categories": ["forInformational"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Foundations of Reading progress and track every question you miss",
+    "trainingSub": "Five sets that follow the objectives of the Foundations of Reading test framework, from phonemic awareness and phonics to comprehension, assessment and instruction. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the framework's multiple-choice proportions, 70% practice target",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Emergent Literacy & Phonics.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Foundations of Reading test."
+    ],
+    "sourceLine": "Based on Pearson's published Foundations of Reading test framework (field 190). Original questions; passing scores are set by each state."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 311,
+    "saturation": 41,
+    "lightness": 48,
+    "comment": "Foundations of Reading theme (US teacher licensure): storybook orchid"
+  },
+  "mascot": "praxis",
+  "catalog": {
+    "blurb": "Practice for the Foundations of Reading test (Pearson field 190, MTEL 190, also listed as 890): phonemic awareness, concepts of print, phonics and spelling, syllables and morphemes, fluency, vocabulary, literary and informational text comprehension, reading assessment and instruction, in four 50-question tests weighted like the multiple-choice section of the real test.",
+    "org": "Pearson Evaluation Systems · Foundations of Reading test framework",
+    "group": "US teacher certification exams",
+    "aliases": "foundations of reading foundations of reading 190 foundations of reading 890 for 190 fort fort test fort exam mtel 190 mtel foundations of reading nes foundations of reading foundations of reading test wisconsin fort reading licensure test science of reading teacher test elementary reading teacher exam pearson foundations of reading",
+    "searchCases": [
+      ["foundations of reading", "US"],
+      ["mtel 190", "US"],
+      ["wisconsin fort", "US"]
+    ]
+  },
+  "facts": {
+    "answer": "The Foundations of Reading test is Pearson's teacher licensure exam on reading development and instruction, used by Massachusetts as MTEL 190 and by other states under field 190 or 890. It has 100 multiple-choice questions and 2 open-response items, with 4 hours of testing time, and is taken on computer at a test center or with online proctoring.",
+    "rows": [
+      { "label": "Questions", "value": "100 multiple choice plus 2 open-response items" },
+      { "label": "Time", "value": "4 hours, plus a 15-minute tutorial" },
+      { "label": "Scoring", "value": "Multiple choice 80%, open response 20%" },
+      { "label": "Passing score", "value": "Set by each state (240 scaled for MTEL)" }
+    ],
+    "basedOn": "Pearson's Foundations of Reading test design and framework pages for fields 190 and 890, checked November 2026",
+    "source": {
+      "name": "MTEL: Foundations of Reading (190) test objectives",
+      "url": "https://www.mtel.nesinc.com/Content/StudyGuide/MA_SG_OBJ_190.htm"
+    }
+  },
+  "landing": {
+    "title": "Free Foundations of Reading Practice Test 2026 - 190 and MTEL Prep",
+    "metaDescription": "Foundations of Reading (190) practice: 200 original questions on phonemic awareness, phonics, fluency, vocabulary, comprehension and assessment. Start free.",
+    "description": "Practice for the Foundations of Reading test (Pearson field 190, MTEL 190, listed as 890 in some states): 200 original questions across the nine multiple-choice objectives of the published framework, from phonemic awareness, concepts of print, phonics and spelling to word analysis, fluency, vocabulary, literary and informational text comprehension, reading assessment and instruction. Four 50-question tests in the framework's proportions with an explanation on every question.",
+    "keywords": "Foundations of Reading practice test, Foundations of Reading 190 practice test, MTEL 190 practice test, Foundations of Reading 890, FORT practice test, MTEL Foundations of Reading questions, Foundations of Reading test prep 2026",
+    "currency": "USD",
+    "subtitle": "200 Foundations of Reading questions on the nine multiple-choice objectives. Free to start, no account needed.",
+    "featureList": [
+      "200 Foundations of Reading practice questions",
+      "4 practice tests of 50 questions each",
+      "Tests weighted like the framework's multiple-choice subareas",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Emergent Literacy & Phonics to Informational Texts. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the multiple-choice subareas of the Foundations of Reading framework, with a 70% practice target and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Foundations of Reading Test Framework",
+    "blueprintIntro": "Pearson publishes how the test is weighted across four subareas and eleven objectives. The first three subareas are multiple choice and make up 80% of the score; the practice tests here keep their 35, 27 and 18 split in 50 questions. Subarea IV is two written open-response items worth 20%, which a multiple-choice practice test cannot model.",
+    "contentAreas": [
+      { "name": "I. Foundations of Reading Development", "weight": "35%" },
+      { "name": "II. Development of Reading Comprehension", "weight": "27%" },
+      { "name": "III. Reading Assessment and Instruction", "weight": "18%" },
+      { "name": "IV. Integration of Knowledge and Understanding (open response)", "weight": "20%" }
+    ],
+    "studyHeading": "How to Prepare for the Foundations of Reading Test",
+    "studyTips": [
+      {
+        "title": "Get the sound terms exact",
+        "body": "Subarea I is the largest. Know the difference between phonological and phonemic awareness, between a blend and a digraph, and between phonemic awareness and phonics. Many questions turn on whether a task is done with spoken sounds only or with print."
+      },
+      {
+        "title": "Read student work like a teacher",
+        "body": "Questions often show what a student said, read or spelled and ask what it reveals. Practise naming the skill the student has, the skill that is missing, and the next teaching step that builds on what the student can already do."
+      },
+      {
+        "title": "Match the assessment to its purpose",
+        "body": "Screening, diagnostic, progress-monitoring and summative assessments answer different questions. Learn what each is for, what validity and reliability mean, and how norm-referenced and criterion-referenced scores differ."
+      },
+      {
+        "title": "Practise the open responses separately",
+        "body": "The two written items are 20% of the score and are not covered here. Use the multiple-choice practice to build the knowledge, then write out analyses of a student's foundational skills and comprehension from sample data, citing evidence for each strength and need."
+      }
+    ],
+    "faqHeading": "Foundations of Reading Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Foundations of Reading test?",
+        "a": "Pearson's test design lists 100 multiple-choice questions and 2 open-response items, with 4 hours of testing time plus 15 minutes for the computer tutorial. The multiple-choice questions count for 80% of the score and the two open-response items for 10% each."
+      },
+      {
+        "q": "What is the passing score for the Foundations of Reading test?",
+        "a": "Each state sets its own passing score. Massachusetts lists 240 on the MTEL scaled score for field 190. Other states that use the test publish their own requirement, so check with your state education agency or its Pearson testing site before you register."
+      },
+      {
+        "q": "What does the Foundations of Reading test cover?",
+        "a": "The framework has four subareas. Foundations of Reading Development is 35%: emergent literacy and phonemic awareness, phonics and spelling, word analysis and fluency. Development of Reading Comprehension is 27%: vocabulary and academic language, literary texts and informational texts. Reading Assessment and Instruction is 18%. The last 20% is two open-response items in which you analyze a student's foundational reading skills and reading comprehension."
+      },
+      {
+        "q": "Is test 190 the same as test 890?",
+        "a": "Pearson publishes the same four subareas and eleven objectives under both field numbers. Massachusetts lists the test as MTEL Foundations of Reading (190), and some state sites list Foundations of Reading as field 890. Use the code your own state's testing site gives when you register."
+      },
+      {
+        "q": "Are these the real Foundations of Reading questions?",
+        "a": "No. Every question here is written by Tigertest from the published test framework and from public reading research, such as the National Reading Panel report and the Institute of Education Sciences practice guide on foundational reading skills. Tigertest is not affiliated with Pearson or any state education agency, and the practice tests do not include the written open-response items."
+      }
+    ],
+    "ctaHeading": "Ready for the Foundations of Reading Test?",
+    "ctaText": "Start for free. No account required. 200 questions across the nine multiple-choice objectives."
+  }
+}

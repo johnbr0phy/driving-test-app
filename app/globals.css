@@ -698,6 +698,34 @@
     --brand-gradient-to: 231 50% 98%;
   }
 
+  /* Claims adjuster (multi-state) borrows the P&C tiger. */
+  [data-theme="adjuster"] {
+    --brand: 308 14% 43%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 308 20% 96%;
+    --brand-hover: 308 14% 37%;
+    --brand-dark: 308 16% 28%;
+    --brand-darker: 308 16% 18%;
+    --brand-muted: 308 16% 74%;
+    --brand-border: 308 16% 80%;
+    --brand-border-light: 308 16% 89%;
+    --brand-gradient-to: 328 20% 96%;
+  }
+
+  /* RIBO Level 1 borrows the property and casualty tiger. */
+  [data-theme="caribo"] {
+    --brand: 241 72% 45%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 241 60% 96%;
+    --brand-hover: 241 72% 39%;
+    --brand-dark: 241 65% 32%;
+    --brand-darker: 241 65% 22%;
+    --brand-muted: 241 40% 75%;
+    --brand-border: 241 40% 82%;
+    --brand-border-light: 241 45% 91%;
+    --brand-gradient-to: 261 60% 96%;
+  }
+
   /* KCSA reuses the existing security tiger. */
   [data-theme="kcsa"] {
     --brand: 49 5% 30%;
@@ -6818,6 +6846,19 @@
     --brand-border-light: 202 20% 89%;
     --brand-gradient-to: 212 20% 96%;
   }
+  /* Journeyman plumber (IPC) theme: copper pipe */
+  [data-theme="plumberjourney"] {
+    --brand: 18 75% 40%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 70% 96%;
+    --brand-hover: 18 75% 35%;
+    --brand-dark: 18 75% 30%;
+    --brand-darker: 18 75% 22%;
+    --brand-muted: 18 35% 65%;
+    --brand-border: 18 40% 78%;
+    --brand-border-light: 18 40% 89%;
+    --brand-gradient-to: 28 50% 96%;
+  }
   /* R-410A safety certification theme: gauge violet */
   [data-theme="r410a"] {
     --brand: 287 75% 40%;
@@ -8364,6 +8405,34 @@
     --brand-gradient-to: 248 50% 98%;
   }
 
+  /* MPRE theme (US legal ethics): deep robe aubergine */
+  [data-theme="mpre"] {
+    --brand: 309 52% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 309 40% 96%;
+    --brand-hover: 309 52% 8%;
+    --brand-dark: 309 52% 6%;
+    --brand-darker: 309 47% 4%;
+    --brand-muted: 309 30% 68%;
+    --brand-border: 309 30% 80%;
+    --brand-border-light: 309 25% 90%;
+    --brand-gradient-to: 299 40% 96%;
+  }
+
+  /* Foundations of Reading theme (US teacher licensure): storybook orchid */
+  [data-theme="foundreading"] {
+    --brand: 311 41% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 311 40% 96%;
+    --brand-hover: 311 41% 44%;
+    --brand-dark: 311 41% 42%;
+    --brand-darker: 311 36% 39%;
+    --brand-muted: 311 30% 68%;
+    --brand-border: 311 30% 80%;
+    --brand-border-light: 311 25% 90%;
+    --brand-gradient-to: 301 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8410,6 +8479,30 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="foundreading"] {
+    --brand: 311 41% 50%;
+    --brand-hover: 311 41% 44%;
+    --brand-light: 311 40% 13%;
+    --brand-gradient-to: 301 40% 11%;
+    --brand-border-light: 311 25% 24%;
+    --brand-border: 311 30% 34%;
+    --brand-muted: 311 30% 45%;
+    --brand-dark: 311 41% 65%;
+    --brand-darker: 311 36% 78%;
+  }
+
+  .dark [data-theme="mpre"] {
+    --brand: 309 52% 49.9%;
+    --brand-hover: 309 52% 41.9%;
+    --brand-light: 309 40% 13%;
+    --brand-gradient-to: 299 40% 11%;
+    --brand-border-light: 309 25% 24%;
+    --brand-border: 309 30% 34%;
+    --brand-muted: 309 30% 45%;
+    --brand-dark: 309 52% 65%;
+    --brand-darker: 309 47% 78%;
   }
 
   .dark [data-theme="esccse"] {
@@ -9038,6 +9131,30 @@
     --brand-muted: 176 40% 45%;
     --brand-dark: 176 60% 65%;
     --brand-darker: 176 50% 78%;
+  }
+
+  .dark [data-theme="adjuster"] {
+    --brand: 308 14% 48.4%;
+    --brand-hover: 308 14% 40.4%;
+    --brand-light: 308 20% 13%;
+    --brand-gradient-to: 328 20% 11%;
+    --brand-border-light: 308 16% 24%;
+    --brand-border: 308 16% 34%;
+    --brand-muted: 308 16% 45%;
+    --brand-dark: 308 16% 65%;
+    --brand-darker: 308 16% 78%;
+  }
+
+  .dark [data-theme="caribo"] {
+    --brand: 241 72% 50%;
+    --brand-hover: 241 72% 42%;
+    --brand-light: 241 45% 13%;
+    --brand-gradient-to: 261 40% 11%;
+    --brand-border-light: 241 35% 24%;
+    --brand-border: 241 40% 34%;
+    --brand-muted: 241 40% 45%;
+    --brand-dark: 241 65% 67%;
+    --brand-darker: 241 65% 78%;
   }
 
   .dark [data-theme="kcsa"] {
@@ -14969,6 +15086,17 @@
     --brand-muted: 202 20% 45%;
     --brand-dark: 202 30% 65%;
     --brand-darker: 202 30% 78%;
+  }
+  .dark [data-theme="plumberjourney"] {
+    --brand: 18 75% 44.5%;
+    --brand-hover: 18 75% 36.5%;
+    --brand-light: 18 45% 13%;
+    --brand-gradient-to: 28 40% 11%;
+    --brand-border-light: 18 35% 24%;
+    --brand-border: 18 40% 34%;
+    --brand-muted: 18 35% 45%;
+    --brand-dark: 18 75% 65%;
+    --brand-darker: 18 75% 78%;
   }
 
   .dark [data-theme="pmiacp"] {

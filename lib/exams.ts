@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -12764,6 +12764,295 @@ const kcsa: ExamConfig = {
     "sourceLine": "Current CNCF KCSA curriculum: 14/22/22/16/16/10 percent across six domains. Original 50-question practice blocks; the real exam has 60 questions in 90 minutes.",
     "analyticsKey": "kcsa"
   }
+};
+
+const mpre: ExamConfig = {
+  id: "mpre",
+  stateCode: "MPRE",
+  idBase: 58100,
+  slug: "/mpre",
+  landingPath: "/mpre-practice-test",
+  name: "MPRE Practice Test",
+  shortName: "MPRE",
+  examLabel: "MPRE",
+  fullName: "Multistate Professional Responsibility Examination (MPRE)",
+  questionIdPrefix: "MPRE-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NCBE MPRE Subject Matter Outline (ncbex.org, copyright 2013, still the outline linked from
+  // NCBE's Preparing for the MPRE page; checked 2026-11-30): twelve areas given as approximate
+  // ranges. Midpoints I 9, II 13, III 9, IV 15, V 9, VI 13, VII 5, VIII 7, IX 5, X 7, XI 3, XII 5
+  // (sum 100). Halved for 50 questions every area ends in .5, so the six largest areas round up: I
+  // 5, II 7, III 5, IV 8, V 5, VI 7, VII 2, VIII 3, IX 2, X 3, XI 1, XII 2. The real MPRE has 60
+  // questions (50 scored) and a scaled score of 50 to 150 with a passing score set by each
+  // jurisdiction; NCBE publishes no percent pass mark, so 70% here is a practice mark only.
+  blueprint: {
+    mpreRegulation: 5,
+    mpreClientLawyer: 7,
+    mpreConfidentiality: 5,
+    mpreConflicts: 8,
+    mpreCompetence: 5,
+    mpreLitigation: 7,
+    mpreThirdPersons: 2,
+    mpreRoles: 3,
+    mpreSafekeeping: 2,
+    mpreAdvertising: 3,
+    mprePublicDuties: 1,
+    mpreJudicial: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 58101, name: "Regulation & the Client-Lawyer Relationship", categories: ["mpreRegulation", "mpreClientLawyer"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 58102, name: "Confidentiality & Conflicts of Interest", categories: ["mpreConfidentiality", "mpreConflicts"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 58103, name: "Competence, Malpractice & Litigation", categories: ["mpreCompetence", "mpreLitigation"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 58104, name: "Other Roles, Client Funds, Advertising & Judges", categories: ["mpreThirdPersons", "mpreRoles", "mpreSafekeeping", "mpreAdvertising", "mprePublicDuties", "mpreJudicial"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    mpreRegulation: "Regulation of the Legal Profession",
+    mpreClientLawyer: "The Client-Lawyer Relationship",
+    mpreConfidentiality: "Client Confidentiality",
+    mpreConflicts: "Conflicts of Interest",
+    mpreCompetence: "Competence, Malpractice & Civil Liability",
+    mpreLitigation: "Litigation & Other Advocacy",
+    mpreThirdPersons: "Transactions with Persons Other Than Clients",
+    mpreRoles: "Different Roles of the Lawyer",
+    mpreSafekeeping: "Safekeeping Funds & Property",
+    mpreAdvertising: "Communications About Legal Services",
+    mprePublicDuties: "Duties to the Public & Legal System",
+    mpreJudicial: "Judicial Conduct",
+  },
+  copy: {
+    guestPrompt: "to save your MPRE progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the twelve areas of NCBE's MPRE Subject Matter Outline, from regulation of the profession and conflicts of interest to client funds, advertising and judicial conduct. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the MPRE outline's proportions, 70% practice mark",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Regulation & the Client-Lawyer Relationship.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the MPRE.",
+    ],
+    sourceLine: "Based on NCBE's MPRE Subject Matter Outline, the ABA Model Rules of Professional Conduct and the ABA Model Code of Judicial Conduct. Original questions; your state's own rules may differ.",
+    analyticsKey: "mpre",
+  },
+};
+// IDs: tests 58101-58104, sets 58101-58104 (fast build 2026-11-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const foundreading: ExamConfig = {
+  id: "foundreading",
+  stateCode: "FOR190",
+  idBase: 58000,
+  slug: "/foundations-of-reading",
+  landingPath: "/foundations-of-reading-practice-test",
+  name: "Foundations of Reading Practice Test",
+  shortName: "Foundations of Reading",
+  examLabel: "Foundations of Reading test",
+  fullName: "Foundations of Reading test (Pearson field 190, listed as 890 in some states)",
+  questionIdPrefix: "FOR190-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Pearson Foundations of Reading test framework (MTEL field 190, copyright 2021; the same
+  // 11-objective framework is published as field 890, copyright 2024; both read 2026-11-30): 100
+  // multiple-choice questions and 2 open-response items in 4 hours. Subarea I Foundations of Reading
+  // Development 35% (objectives 0001 to 0004, 43 to 45 questions), II Development of Reading
+  // Comprehension 27% (0005 to 0007, 33 to 35), III Reading Assessment and Instruction 18% (0008 and
+  // 0009, 21 to 23), IV open response 20% (not modelled). The multiple-choice 35/27/18 scaled to 50
+  // by largest remainder: I 22, II 17, III 11, split across each subarea's objectives as 6/6/5/5,
+  // 6/5/6 and 6/5. The real test is scored on a 100 to 300 scale (240 to pass in Massachusetts; each
+  // state sets its own), so the 70% line here is a practice target, not the official pass mark.
+  blueprint: {
+    forEmergent: 6,
+    forPhonics: 6,
+    forWordAnalysis: 5,
+    forFluency: 5,
+    forVocabulary: 6,
+    forLiterary: 5,
+    forInformational: 6,
+    forAssessment: 6,
+    forInstruction: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 58001, name: "Emergent Literacy & Phonics", categories: ["forEmergent", "forPhonics"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 58002, name: "Word Analysis & Fluency", categories: ["forWordAnalysis", "forFluency"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 58003, name: "Vocabulary & Literary Texts", categories: ["forVocabulary", "forLiterary"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 58004, name: "Assessment & Instruction", categories: ["forAssessment", "forInstruction"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 58005, name: "Informational Texts", categories: ["forInformational"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    forEmergent: "Emergent Literacy & Phonemic Awareness",
+    forPhonics: "Phonics, High-Frequency Words & Spelling",
+    forWordAnalysis: "Word Analysis: Syllables & Morphemes",
+    forFluency: "Reading Fluency",
+    forVocabulary: "Academic Language & Vocabulary",
+    forLiterary: "Literary Text Comprehension",
+    forInformational: "Informational Text Comprehension",
+    forAssessment: "Assessing Reading Development",
+    forInstruction: "Reading Instruction Best Practices",
+  },
+  copy: {
+    guestPrompt: "to save your Foundations of Reading progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the objectives of the Foundations of Reading test framework, from phonemic awareness and phonics to comprehension, assessment and instruction. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the framework's multiple-choice proportions, 70% practice target",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Emergent Literacy & Phonics.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Foundations of Reading test.",
+    ],
+    sourceLine: "Based on Pearson's published Foundations of Reading test framework (field 190). Original questions; passing scores are set by each state.",
+    analyticsKey: "foundreading",
+  },
+};
+// IDs: tests 58001-58004, sets 58001-58005 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+const adjuster: ExamConfig = {
+  id: "adjuster",
+  stateCode: "ADJUSTER",
+  idBase: 58500,
+  slug: "/adjuster",
+  landingPath: "/claims-adjuster-practice-test",
+  name: "Claims Adjuster Practice Test",
+  shortName: "Claims Adjuster",
+  examLabel: "adjuster license exam",
+  fullName: "All-Lines Claims Adjuster license exam",
+  questionIdPrefix: "ADJ-",
+  icon: "umbrella",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // No national adjuster exam exists; each licensing state sets its own. The blueprint is the
+  // shared all-lines core of three Pearson VUE state outlines read November 30, 2026: Indiana
+  // Independent Adjuster (#121501, effective November 26, 2025; 100 scored questions), Georgia
+  // Adjuster (#121102, effective October 22, 2024) and North Carolina Adjuster (#123415,
+  // effective March 2, 2026). Each state's own statute share is replaced by the NAIC model
+  // claims act, model regulation and adjuster licensing guideline. Indiana's 100 scaled to 50:
+  // terms, contracts and provisions 13, dwelling and homeowners 8, personal auto 4, commercial
+  // package 6, liability 5, commercial auto and workers' comp 3, adjusting losses and
+  // construction 6, licensing and claims regulation 5. Indiana, Georgia and North Carolina all
+  // pass at 70. All items original; no state statute, fee or deadline is asserted.
+  blueprint: {
+    adjConcepts: 7,
+    adjContracts: 6,
+    adjHomeowners: 8,
+    adjPersonalAuto: 4,
+    adjCommProperty: 6,
+    adjLiability: 5,
+    adjCommAutoWc: 3,
+    adjPractice: 6,
+    adjRegulation: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 58501, name: "Insurance Terms & Policy Provisions", categories: ["adjConcepts", "adjContracts"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 58502, name: "Homeowners & Personal Auto", categories: ["adjHomeowners", "adjPersonalAuto"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 58503, name: "Commercial Lines & Workers' Comp", categories: ["adjCommProperty", "adjLiability", "adjCommAutoWc"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 4, id: 58504, name: "Adjusting Practice & Regulation", categories: ["adjPractice", "adjRegulation"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    adjConcepts: "Insurance Terms & Concepts",
+    adjContracts: "Contract Law & Policy Provisions",
+    adjHomeowners: "Homeowners, Dwelling, Fire & Flood",
+    adjPersonalAuto: "Personal Auto",
+    adjCommProperty: "Commercial Property, Marine, Crime & Farm",
+    adjLiability: "General & Professional Liability",
+    adjCommAutoWc: "Commercial Auto & Workers' Compensation",
+    adjPractice: "Adjusting Losses & Claim Reports",
+    adjRegulation: "Licensing & Fair Claims Regulation",
+  },
+  copy: {
+    guestPrompt: "to save your adjuster exam progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets on the all-lines core that state adjuster exams share. Instant feedback, and missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like a state all-lines adjuster exam, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Insurance Terms & Policy Provisions.",
+      "Master each set, then take a practice test.",
+      "Keep going. Take a practice test to see where you stand.",
+      "Review your mistakes, then retake any practice test you haven't passed.",
+      "All done. Check your own state's outline, then book your adjuster exam.",
+    ],
+    sourceLine: "Based on the Pearson VUE adjuster content outlines for Indiana, Georgia and North Carolina and the NAIC model claims laws. Original questions; 50 per test. State laws differ, so check your own state's outline. Not affiliated with any insurance department, the NAIC or Pearson VUE.",
+    analyticsKey: "adjuster",
+  },
+};
+
+const caribo: ExamConfig = {
+  id: "caribo",
+  stateCode: "CARIBO",
+  idBase: 58600,
+  slug: "/ribo",
+  landingPath: "/ribo-practice-test",
+  name: "RIBO Level 1 Practice Test",
+  shortName: "RIBO Level 1",
+  examLabel: "RIBO Level 1 exam",
+  fullName: "RIBO Level 1 Entry-Level Broker Exam (Ontario)",
+  questionIdPrefix: "CARIBO-",
+  icon: "umbrella",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // RIBO Level 1 Examination Blueprint in the Entry Level Broker Competency Profile, effective
+  // January 1, 2025 (ribo.com, read November 30, 2026): General Insurance and Industry Knowledge
+  // 25%, Personal Lines Automobile 25%, Personal Lines Habitational 25%, Commercial Lines 20%,
+  // Travel 5%. The real exam is 100 multiple-choice questions in three hours, 75% to pass; a
+  // 50-question test takes 13 / 12 / 12 / 10 / 3. Automobile items follow the OAP 1 wording in
+  // RIBO's Consolidated Examinee Resource (2026 wording: standard and optional accident benefits
+  // from July 1, 2026, DCPD election). All items original; RIBO's retired sample questions unused.
+  blueprint: {
+    riboRegulation: 5,
+    riboConduct: 4,
+    riboPrinciples: 4,
+    riboAutoPolicy: 4,
+    riboAutoBenefits: 4,
+    riboAutoDamage: 4,
+    riboHomeForms: 4,
+    riboHomeTerms: 4,
+    riboHomeSpecial: 4,
+    riboComProperty: 5,
+    riboComLiability: 5,
+    riboTravel: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 58601, name: "General Insurance & Industry Knowledge", categories: ["riboRegulation", "riboConduct", "riboPrinciples"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 58602, name: "Personal Lines Automobile", categories: ["riboAutoPolicy", "riboAutoBenefits", "riboAutoDamage"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 58603, name: "Personal Lines Habitational", categories: ["riboHomeForms", "riboHomeTerms", "riboHomeSpecial"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 58604, name: "Commercial Lines & Travel", categories: ["riboComProperty", "riboComLiability", "riboTravel"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    riboRegulation: "RIB Act, Regulation 991 & Regulators",
+    riboConduct: "Conduct, Disclosure & Privacy",
+    riboPrinciples: "Insurance Principles & the Industry",
+    riboAutoPolicy: "OAP 1: Policy, Liability & Cancellation",
+    riboAutoBenefits: "Accident Benefits, Uninsured & DCPD",
+    riboAutoDamage: "Loss or Damage, Claims & Market Rules",
+    riboHomeForms: "Home Policy Forms, Coverages & Perils",
+    riboHomeTerms: "Statutory Conditions, Valuation & Claims",
+    riboHomeSpecial: "Condo, Tenant, Water & Special Risks",
+    riboComProperty: "Commercial Property & Business Interruption",
+    riboComLiability: "Commercial Liability, Cyber & Auto",
+    riboTravel: "Travel Insurance",
+  },
+  copy: {
+    guestPrompt: "to save your RIBO Level 1 progress and track every question you miss",
+    trainingHeading: "Train by content domain",
+    trainingSub: "Four sets in the order of RIBO's blueprint: general insurance, automobile, habitational, then commercial lines with travel. Instant feedback, and missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the blueprint's mix, 75% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with General Insurance & Industry Knowledge.",
+      "Master each topic set, then take a practice test.",
+      "Keep going. Take a practice test to see where you stand.",
+      "Review your mistakes, then retake any test under 75%.",
+      "All done. Book your RIBO Level 1 exam with an approved provider.",
+    ],
+    sourceLine: "Based on RIBO's Level 1 Competency Profile and Blueprint (effective January 2025), the Ontario Automobile Policy, the Registered Insurance Brokers Act and Ontario insurance law as of November 2026. Original questions; 50 per test in the blueprint's proportions. Not affiliated with RIBO.",
+    analyticsKey: "caribo",
+  },
 };
 
 const htl: ExamConfig = {
@@ -32008,6 +32297,78 @@ const hvacjourney: ExamConfig = {
     analyticsKey: "hvacjourney",
   },
 };
+const plumberjourney: ExamConfig = {
+  id: "plumberjourney",
+  stateCode: "PLUMBJ",
+  idBase: 58700,
+  slug: "/journeyman-plumber",
+  landingPath: "/journeyman-plumber-practice-test",
+  name: "Journeyman Plumber Practice Test",
+  shortName: "Journeyman Plumber",
+  examLabel: "journeyman plumber exam",
+  fullName: "Journeyman plumber license exam (2021 International Plumbing Code)",
+  questionIdPrefix: "PLUMBJ-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ICC "2021 National Contractor/Trades Examination Information Bulletin" (published October
+  // 12, 2026), exam T25 National Journeyman Plumber: 70 questions, 4 hours, open book on the 2021
+  // International Plumbing Code. Outline: Administration General Regulations 40% (general
+  // installation, definitions, plan reading, testing, materials, water heaters), Plumbing
+  // Fixtures 17%, Water Supply and Distribution 14%, Sanitary Drainage 13%, Plumbing Vent
+  // Requirements 7%, Traps, Interceptors, and Separators 7%, Storm Drainage 2%. Scaled to 50:
+  // 20 (split 6/4/3/4/3 over its five written topics), 8, 7, 7, 4, 3, 1. ICC sells the exam in a
+  // 70% and a 75% pass mark suite from December 1, 2026; the jurisdiction picks. All items
+  // original, written from the 2021 IPC text as two states publish it.
+  blueprint: {
+    pjGeneral: 6,
+    pjDefinitions: 4,
+    pjTesting: 3,
+    pjMaterials: 4,
+    pjWaterHeaters: 3,
+    pjFixtures: 8,
+    pjWaterSupply: 7,
+    pjDrainage: 7,
+    pjVents: 4,
+    pjTraps: 3,
+    pjStorm: 1,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 58701, name: "General Regulations & Testing", categories: ["pjGeneral", "pjDefinitions", "pjTesting"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 58702, name: "Materials, Water Heaters & Fixtures", categories: ["pjMaterials", "pjWaterHeaters", "pjFixtures"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 58703, name: "Water Supply & Sanitary Drainage", categories: ["pjWaterSupply", "pjDrainage"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 4, id: 58704, name: "Vents, Traps & Storm Drainage", categories: ["pjVents", "pjTraps", "pjStorm"], size: 32, weightLabel: "8 of 50 test questions" },
+  ],
+  categoryLabels: {
+    pjGeneral: "General Installation Requirements",
+    pjDefinitions: "Code Definitions & Terms",
+    pjTesting: "Tests & Inspections",
+    pjMaterials: "Materials & Joints",
+    pjWaterHeaters: "Water Heaters",
+    pjFixtures: "Plumbing Fixtures",
+    pjWaterSupply: "Water Supply & Distribution",
+    pjDrainage: "Sanitary Drainage & Indirect Waste",
+    pjVents: "Plumbing Vents",
+    pjTraps: "Traps, Interceptors & Separators",
+    pjStorm: "Storm Drainage",
+  },
+  copy: {
+    guestPrompt: "to save your journeyman plumber progress and track every question you miss",
+    trainingHeading: "Train by code topic",
+    trainingSub: "Four sets following the Plumbing Code: general regulations and testing, materials and fixtures, water supply and drainage, then vents, traps and storm drainage. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the code, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with General Regulations & Testing.",
+      "Master each set, then take a practice test.",
+      "Keep going. Take a practice test to see where you stand.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your journeyman plumber exam.",
+    ],
+    sourceLine: "Based on ICC's National Journeyman Plumber content outline and the 2021 International Plumbing Code. Original questions. Your state or city may test another edition, its own amendments or a different code. Not affiliated with the International Code Council (ICC).",
+    analyticsKey: "plumberjourney",
+  },
+};
 const contractorlaw: ExamConfig = {
   id: "contractorlaw",
   stateCode: "CONTRLAW",
@@ -32146,14 +32507,16 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [
+export const EXAMS: ExamConfig[] = [foundreading, mpre, 
+  adjuster,
+  caribo,
   kcsa,
   genaileader,
   kcna,
   fdnyf03,
   sgpgi,
   ukwolvph,
-  nyctlc, fllifeonly, cslblaw, mtlptv, flhealth, sgm8, nocarb,schoolbus, txlifeonly, ccht, txpersonal, faaama, hklesfi8, hklesfi7, ukif1, ukr01, carstruck, nscacpt, dispatcher, corrections, esccse, deeinb, frcivique, epa609, realestatebroker, frvtc, cdm, zafirearm, appraiser, nccco, cdl, cdlx, moto, civics, part107, ham, hamgeneral, hamextra, grol, epa608, waterop, wastewaterop, r410a, backflow, pesticide, natecore, hvacjourney, jelec, masterelec, contractorlaw, ase, aseg1, nhie, cna, ptcb, excpt, phleb, ccma, cma, rma, cen, cet, cct, crat, cnor, danb, danbrhs, danbice, nbdhe, foodmgr, realestate, insurance, notary, sie, series6, series24, series7, series63, series65, series66, nmls, cpafar, cpareg, cpaaud, accafa, aatl2, cemap, ukcemap2, cfal1, frm1, foodhandler, boating, pcoc, hunter, bowhunter, trapper, atvsafety, cpr, ffi, osha, osha30, forklift, alcohol, security, police, lifeguard, pnc, txadjuster, fladjuster, llqp, cosmetology, barber, vtne, nasm, acecpt, rbt, cpc, coc, cca, ccs, rhit, rhia, ccaf, sfadmin, phr, shrmcp, aphr, cisa, fortigate, cssgb, cssyb, aswb, titleagent, fpc, aswbbach, aswbclin, ncmhce, eppp, nce, arrt, arrtct, arrtmri, lmrt, nptepta, nptept, rdexam, ccrn, ukcar, ukmoto, uklgv, ukpcv, ukadi, iedtt, iedttcv, iesafepass, iespsv, ieqfa, iepsa, ieplumbt2, cpb, cbcs, hha, crc, caon, caqc, cabc, caab, camb, cask, cans, aunsw, auvic, auqld, auwa, ausa, uksia, uk18ed, ukgas, ukbregs, ukrbi, ukplumb, ukg3, ukwater, cscs, ukseru, ukfood, ukfood3, ukaplh, ukfaw, ukcare, capal, caelec, capsw, casfa, cawhmis, caguard, caauto, caplumb, cacarp, caweld, auwhite, aursa, aurcg, aufss, aufirstaid, ausecurity, auforklift, auwah, nzroad, nzmoto, nzheavy, nzfirearms, nzboat, nzlcq, nzsfe, nzfirstaid, nzforklift, phlto, zak53, zak53c3, zak53moto, zare5, zasaps, zapsira, sgbtt, sgftt, sgrtt, sgres, sgm5, sgm9, sgm9a, sgvl, aerta, samuroor, aesira, ngfrsc, kentsa, kenck, mykpp, mypce, hkdrive, hkiiqe1, hklesfi1, pkdrive, ppsc, punjabpolice, pakarmy, pkpaf, pknle, pkpnmc, esdgt, ptimt, ptmoto, ptcam, pttvde, ptvigil, bedriving, bemoto, bevracht, dkteori, dkmoto, dktruck, setrafik, semoto, fitheory, fimoto, fitruck, fihygiene, fihunt, grdriving, grmoto, rodrpciv, rocpi, rotaxi, roadmed, rorezid, hukresz, hukreszmoto, hugki, huelsoseg, hubizt, mttheory, mtmoto, mtcpc, mttaxi, mtguard, detheorie, demotorrad, deaevo, de34a, deheilpr, dejagd, betoelating, befsmavz, sejakt, dkjagt, escapcond, espolicia, esguardia, esvigilante, phlet, phnle, phmedtech, phpharm, phmidwife, phpsychom, phnat, phnapolcom, afpsat, phcle, phinsurance, phrebroker, texesppr, praxisplt, praxis5001, aafcs, ngpolice, cdcfib, ngarmy, ngcustoms, trcnpqe, uklitu, cacit, aucit, grcitizen, grinsure, grsecurity, semedb, dkindfoed, dkmedborger, itpatente, itnautica, frcode, frmoto, frcaces, plteoria, plcpc, plaplik, pllek, plbron, nltheorie, nlbrom, nlmoto, nlvca, nlwft, gulfrn, aedhapharm, gulfmd, inrto, mblex, aufirearmsqld, bcba, bcaba, hspacer, hspachl, rpt, ascppbt, crfsc, ukdrone, uksqe1, nzdrone, cadc, nzham, auham, aufirearmsnsw, ascpmlt, ascpmls, ascpht, cbspd, cmaa, aufirearmsvic, ncma, mace, hspacis, aufirearmswa, aufatas, aufasa, cpatcp, pance, cpcta, cehrs, cpabar, cpaisc, ea1, cfp, sgsnb, oacp, acls, pals, cagas3, htl, cst, crcst, iehcap, ukdsc1, hknurse, bcrealestate, aerera, nzrealestate, cacore, chtheory, qabaabat, nzsecurity, ncpt, smartserve, proserve, cahunteron, inbde, cabcguard, caabguard, caairbrake, nailtech, esthetician, carscook, carshair, carsrefrig, cadronebasic, cadroneadv, cahambasic, ea2, ea3, afsp, ctec, cafsc, servingitright, ukhs2];
+  nyctlc, fllifeonly, cslblaw, mtlptv, flhealth, sgm8, nocarb,schoolbus, txlifeonly, ccht, txpersonal, faaama, hklesfi8, hklesfi7, ukif1, ukr01, carstruck, nscacpt, dispatcher, corrections, esccse, deeinb, frcivique, epa609, realestatebroker, frvtc, cdm, zafirearm, appraiser, nccco, cdl, cdlx, moto, civics, part107, ham, hamgeneral, hamextra, grol, epa608, waterop, wastewaterop, r410a, backflow, pesticide, natecore, hvacjourney, plumberjourney, jelec, masterelec, contractorlaw, ase, aseg1, nhie, cna, ptcb, excpt, phleb, ccma, cma, rma, cen, cet, cct, crat, cnor, danb, danbrhs, danbice, nbdhe, foodmgr, realestate, insurance, notary, sie, series6, series24, series7, series63, series65, series66, nmls, cpafar, cpareg, cpaaud, accafa, aatl2, cemap, ukcemap2, cfal1, frm1, foodhandler, boating, pcoc, hunter, bowhunter, trapper, atvsafety, cpr, ffi, osha, osha30, forklift, alcohol, security, police, lifeguard, pnc, txadjuster, fladjuster, llqp, cosmetology, barber, vtne, nasm, acecpt, rbt, cpc, coc, cca, ccs, rhit, rhia, ccaf, sfadmin, phr, shrmcp, aphr, cisa, fortigate, cssgb, cssyb, aswb, titleagent, fpc, aswbbach, aswbclin, ncmhce, eppp, nce, arrt, arrtct, arrtmri, lmrt, nptepta, nptept, rdexam, ccrn, ukcar, ukmoto, uklgv, ukpcv, ukadi, iedtt, iedttcv, iesafepass, iespsv, ieqfa, iepsa, ieplumbt2, cpb, cbcs, hha, crc, caon, caqc, cabc, caab, camb, cask, cans, aunsw, auvic, auqld, auwa, ausa, uksia, uk18ed, ukgas, ukbregs, ukrbi, ukplumb, ukg3, ukwater, cscs, ukseru, ukfood, ukfood3, ukaplh, ukfaw, ukcare, capal, caelec, capsw, casfa, cawhmis, caguard, caauto, caplumb, cacarp, caweld, auwhite, aursa, aurcg, aufss, aufirstaid, ausecurity, auforklift, auwah, nzroad, nzmoto, nzheavy, nzfirearms, nzboat, nzlcq, nzsfe, nzfirstaid, nzforklift, phlto, zak53, zak53c3, zak53moto, zare5, zasaps, zapsira, sgbtt, sgftt, sgrtt, sgres, sgm5, sgm9, sgm9a, sgvl, aerta, samuroor, aesira, ngfrsc, kentsa, kenck, mykpp, mypce, hkdrive, hkiiqe1, hklesfi1, pkdrive, ppsc, punjabpolice, pakarmy, pkpaf, pknle, pkpnmc, esdgt, ptimt, ptmoto, ptcam, pttvde, ptvigil, bedriving, bemoto, bevracht, dkteori, dkmoto, dktruck, setrafik, semoto, fitheory, fimoto, fitruck, fihygiene, fihunt, grdriving, grmoto, rodrpciv, rocpi, rotaxi, roadmed, rorezid, hukresz, hukreszmoto, hugki, huelsoseg, hubizt, mttheory, mtmoto, mtcpc, mttaxi, mtguard, detheorie, demotorrad, deaevo, de34a, deheilpr, dejagd, betoelating, befsmavz, sejakt, dkjagt, escapcond, espolicia, esguardia, esvigilante, phlet, phnle, phmedtech, phpharm, phmidwife, phpsychom, phnat, phnapolcom, afpsat, phcle, phinsurance, phrebroker, texesppr, praxisplt, praxis5001, aafcs, ngpolice, cdcfib, ngarmy, ngcustoms, trcnpqe, uklitu, cacit, aucit, grcitizen, grinsure, grsecurity, semedb, dkindfoed, dkmedborger, itpatente, itnautica, frcode, frmoto, frcaces, plteoria, plcpc, plaplik, pllek, plbron, nltheorie, nlbrom, nlmoto, nlvca, nlwft, gulfrn, aedhapharm, gulfmd, inrto, mblex, aufirearmsqld, bcba, bcaba, hspacer, hspachl, rpt, ascppbt, crfsc, ukdrone, uksqe1, nzdrone, cadc, nzham, auham, aufirearmsnsw, ascpmlt, ascpmls, ascpht, cbspd, cmaa, aufirearmsvic, ncma, mace, hspacis, aufirearmswa, aufatas, aufasa, cpatcp, pance, cpcta, cehrs, cpabar, cpaisc, ea1, cfp, sgsnb, oacp, acls, pals, cagas3, htl, cst, crcst, iehcap, ukdsc1, hknurse, bcrealestate, aerera, nzrealestate, cacore, chtheory, qabaabat, nzsecurity, ncpt, smartserve, proserve, cahunteron, inbde, cabcguard, caabguard, caairbrake, nailtech, esthetician, carscook, carshair, carsrefrig, cadronebasic, cadroneadv, cahambasic, ea2, ea3, afsp, ctec, cafsc, servingitright, ukhs2];
 
 
 /** State variants (see realestateCA). Not in EXAMS: one catalog entry per family. */

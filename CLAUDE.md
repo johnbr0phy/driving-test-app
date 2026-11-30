@@ -109,7 +109,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 - **A v1 exam**: follow the `exam-bank` skill (`.claude/skills/exam-bank/references/wiring.md` is the full checklist) and `docs/claude/v1-engine.md`.
 - **A v2 exam**: `docs/claude/v2-engine.md` ("To add a v2 exam") and the same skill.
 - **Either**: write `docs/exams/<examId>.md` (what the exam is, official format and pass mark, pools and per-test blueprint, IDs, state code, prefix, sources path, build command, theme, mascot, region and hub group, what is not modelled), add `lib/examFacts.ts`, the catalog entry, theme, sitemap and llms.txt lines, and bump `lib/landingDates.json` via `scripts/build-landing-dates.ts`.
-- **Running many builds**: `/build-tests` (`.claude/skills/build-tests/SKILL.md`).
+- **Running many builds**: `/build-tests` (`.claude/skills/build-tests/SKILL.md`). A leaner v1-only sibling, `/fast-build`, wires exams from a spec with `tools/fastbuild/scaffold.ts` (`tools/fastbuild/README.md`); not yet used on a real build.
 
 ## Mobile apps
 

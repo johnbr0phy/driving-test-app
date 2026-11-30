@@ -70,8 +70,12 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  * Remove an entry once that exam has its own eight expressions.
  */
 const BORROWED_SETS: Record<string, string> = {
+  foundreading: "praxis",
+  mpre: "lsat",
   kcna: "aws",
+  caribo: "pnc",
   kcsa: "secplus",
+  adjuster: "pnc",
   nyctlc: "driving",
   ukwolvph: "driving",
   nccptcpt: "nasm",
@@ -120,6 +124,7 @@ const BORROWED_SETS: Record<string, string> = {
   natecore: "epa608",
   osha30: "osha",
   hvacjourney: "epa608",
+  plumberjourney: "caplumb",
   wastewaterop: "waterop",
   r410a: "epa608",
   backflow: "caplumb",

@@ -410,6 +410,7 @@ import "./danbice";
 import "./contractorlaw";
 import "./natecore";
 import "./hvacjourney";
+import "./plumberjourney";
 import "./waterop";
 import "./wastewaterop";
 import "./r410a";
@@ -441,3 +442,8 @@ import "./fdnyf03";
 import "./genaileader";
 
 import "./kcsa";
+import "./mpre";
+import "./foundreading";
+
+import "./adjuster";
+import "./caribo";

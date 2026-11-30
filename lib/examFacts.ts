@@ -44,6 +44,59 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  foundreading: {
+    answer:
+      "The Foundations of Reading test is Pearson's teacher licensure exam on reading development and instruction, used by Massachusetts as MTEL 190 and by other states under field 190 or 890. It has 100 multiple-choice questions and 2 open-response items, with 4 hours of testing time, and is taken on computer at a test center or with online proctoring.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice plus 2 open-response items" },
+      { label: "Time", value: "4 hours, plus a 15-minute tutorial" },
+      { label: "Scoring", value: "Multiple choice 80%, open response 20%" },
+      { label: "Passing score", value: "Set by each state (240 scaled for MTEL)" },
+    ],
+    basedOn: "Pearson's Foundations of Reading test design and framework pages for fields 190 and 890, checked November 2026",
+    source: { name: "MTEL: Foundations of Reading (190) test objectives", url: "https://www.mtel.nesinc.com/Content/StudyGuide/MA_SG_OBJ_190.htm" },
+  },
+  mpre: {
+    answer:
+      "The MPRE (Multistate Professional Responsibility Examination) is NCBE's two-hour, 60-question multiple-choice exam on the rules of professional conduct for lawyers and judges. Fifty questions are scored and ten are unscored pretest questions. Scores are reported on a scale of 50 to 150, and each jurisdiction sets its own passing score.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice (50 scored, 10 unscored pretest), 4 options each" },
+      { label: "Time", value: "2 hours" },
+      { label: "Score", value: "Scaled 50 to 150; each jurisdiction sets its passing score" },
+      { label: "Delivery", value: "On computer at Pearson VUE test centers, three times a year" },
+    ],
+    basedOn: "NCBE's About the MPRE, Preparing for the MPRE and MPRE Scores pages and the MPRE Subject Matter Outline, checked November 2026",
+    source: { name: "NCBE: Preparing for the MPRE", url: "https://www.ncbex.org/exams/mpre/preparing-mpre" },
+  },
+  adjuster: {
+    answer:
+      "There is no single national claims adjuster exam. Each state that licenses adjusters sets its own, and an adjuster whose home state issues no license can pass another state's exam and name it the designated home state. Indiana's Independent Adjuster exam, given by Pearson VUE, has 100 scored questions plus 5 unscored ones in 105 minutes and needs a scaled score of 70. Georgia's Adjuster exam has 100 scored questions plus 5 unscored ones in 2 hours and needs 70% correct. The shared core is insurance terms and policy provisions, homeowners and auto, commercial lines, workers' compensation and adjusting practice, plus each state's own laws.",
+    rows: [
+      { label: "Who sets the exam", value: "Each licensing state; there is no national exam" },
+      { label: "Indiana Independent Adjuster", value: "100 scored + 5 unscored, 105 minutes, scaled 70" },
+      { label: "Georgia Adjuster", value: "100 scored + 5 unscored, 2 hours, 70% correct" },
+      { label: "North Carolina Adjuster", value: "One part, 2 hours 15 minutes, scaled 70" },
+      { label: "Tigertest practice", value: "200 original questions, four 50-question tests" },
+      { label: "Access", value: "Free to start; Premium adds two training sets and two tests" },
+    ],
+    basedOn: "Pearson VUE candidate handbooks and adjuster content outlines for Indiana, Georgia and North Carolina, checked November 30, 2026",
+    source: { name: "Pearson VUE: Indiana Insurance", url: "https://www.pearsonvue.com/us/en/in/insurance.html" },
+  },
+  caribo: {
+    answer:
+      "The RIBO Level 1 Entry-Level Broker Exam is the first step to a general insurance broker licence in Ontario. The Registered Insurance Brokers of Ontario states that it runs three hours and has 100 multiple-choice questions: general insurance and industry knowledge 25, personal lines automobile 25, personal lines habitational 25, commercial lines 20 and travel health 5. A passing grade requires at least 75%.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice; RIBO adds that 15 piloted questions do not count" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "At least 75%" },
+      { label: "Content", value: "General 25, Automobile 25, Habitational 25, Commercial 20, Travel 5" },
+      { label: "Exam providers", value: "Insurance Brokers Association of Ontario; Insurance Institute of Ontario" },
+      { label: "Retakes", value: "Two attempts per provider, then an 8-month wait" },
+      { label: "Access", value: "Free to start; Premium adds the other two training sets and two practice tests" },
+    ],
+    basedOn: "RIBO's Level 1 Entry-Level Broker Exam page and its Level 1 Competency Profile and Blueprint (effective January 1, 2025), checked November 30, 2026",
+    source: { name: "RIBO: Level 1 Entry-Level Broker Exam", url: "https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/" },
+  },
   kcsa: {
   "answer": "The Kubernetes and Cloud Native Security Associate (KCSA) exam has 60 multiple-choice questions in 90 minutes, with a 75% passing score. Its six domains cover cloud native security, cluster components, security fundamentals, threat modeling, platform security and compliance. Tigertest provides 200 original questions in four shorter nonoverlapping 50-question practice blocks, plus four topic training sets.",
   "rows": [
@@ -794,6 +847,21 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     ],
     basedOn: "The 2024 IMC and IFGC on ICC's free public-access site and Maryland's PSI HVACR candidate bulletin (updated 9/1/2024), checked November 2026",
     source: { name: "Maryland HVACR candidate information bulletin (PSI)", url: "https://dllr.state.md.us/LICENSE/hvacr/hvacrcandidateinfobulletin.pdf" },
+  },
+  plumberjourney: {
+    answer:
+      "The journeyman plumber exam is the written exam a state, county or city requires before it licenses a journeyman plumber, who then works under a master plumber or licensed contractor. There is no national license: each jurisdiction picks its exam. Many that have adopted the International Plumbing Code accept the International Code Council's National Journeyman Plumber exam, given by Pearson VUE: 70 multiple-choice questions in 4 hours, open book on the 2021 IPC, with general regulations 40%, fixtures 17%, water supply 14%, sanitary drainage 13%, vents 7%, traps and interceptors 7% and storm drainage 2%. From December 1, 2026 ICC offers it with a 70% or a 75% passing score and the jurisdiction says which it requires. Other states write their own exam, and some test the Uniform Plumbing Code instead.",
+    rows: [
+      { label: "Questions", value: "70 multiple choice (ICC National Journeyman Plumber)" },
+      { label: "Time", value: "4 hours" },
+      { label: "Passing score", value: "70% or 75%, set by the jurisdiction" },
+      { label: "Format", value: "Open book, on computer at Pearson VUE" },
+      { label: "Reference", value: "2021 International Plumbing Code (2015 and 2018 versions also offered)" },
+      { label: "Retake", value: "10-day wait after a failed attempt" },
+      { label: "Given by", value: "International Code Council via Pearson VUE, for the jurisdictions that accept it" },
+    ],
+    basedOn: "ICC's 2021 National Contractor/Trades Examination Information Bulletin (published October 12, 2026), checked November 2026",
+    source: { name: "ICC National Contractor/Trades Examination Information Bulletin (2021 codes)", url: "https://www.iccsafe.org/wp-content/uploads/2021-National_Contractor_Bulletin.pdf" },
   },
   contractorlaw: {
     answer:

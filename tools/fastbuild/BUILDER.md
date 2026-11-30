@@ -1,0 +1,83 @@
+# Fast builder card: one v1 exam
+
+You build ONE exam's research, bank and spec. Scripts do the wiring; you write no app code.
+This card replaces reading the exam-bank skill, wiring.md and tools/next100/BRIEF.md: the rules
+below are the ones that need judgement, and the checks enforce the rest.
+
+## You write ONLY these files
+- `tools/next100/<id>/sources.md`
+- `tools/next100/<id>/spec.json` (fields: `tools/fastbuild/SPEC.md`; copy the shape of `tools/fastbuild/example.spec.json`)
+- `tools/next100/<id>/q_<segment>.py`, one per category
+- the bank file named in the spec (written by `build_bank.py`, never by hand)
+
+Never edit shared files, never run git, npm install, next build or the scaffolder.
+
+## 1. Research (stop rule)
+- Fetch the exam owner's own documents: current outline or blueprint with weights and revision
+  date, candidate handbook (questions, time, pass mark), the law, standard or manual it points to.
+  Check the owner's news page for a newer outline.
+- Every fact in a question traces to a primary source you read. Prep sites, forums and AI answers
+  never confirm a fact. Never use official sample, past or commercial questions, even reworded.
+- Skip what changes often or is disputed (fees, fines, indexed amounts, office-holders, pending
+  reforms). State or provincial rules are "varies by state" in stem and key, never one state's.
+- `sources.md`: a line that every question is original; sections for outline, format, law or
+  standards; each source as title, full https URL, "fetched YYYY-MM-DD", what it gave; what could
+  not be confirmed; what was left out.
+- **If no official outline, handbook or primary law can be fetched, stop and return
+  `failed: <why>`.** A bank from guides is worse than no bank.
+
+## 2. Spec
+Categories from the official outline, per-test counts scaled to 50 (largest remainder), pool 4x.
+Format facts (count, time, pass mark, booking, retakes) go in `facts`, `landing` and FAQs, never
+in questions. Landing copy: say what Tigertest adds; never claim everything is free, never
+guarantee a pass, never state a fee or figure not from the owner.
+
+## 3. Questions: `q_<segment>.py`
+```python
+Q = [
+    ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Why the key is right. Why the tempting wrong one is wrong."),
+]
+CHECKS = [(24 / 6, 4)]  # optional: recompute every calculated key
+```
+The builder puts the key in slot i % 4, so letters balance themselves. Write the key FIRST, short,
+then three wrong options of the same shape and length.
+
+- **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
+- **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
+  quarter may start with The/A/An.
+- **Key never stands out**: not the longest in more than a quarter of items, and do not trim it
+  to just under one distractor (no length rank over 40%). A qualifier on the key means a qualifier
+  on a distractor.
+- **Key never echoes the stem**: if a stem word appears in the key, reword, or use it in wrong
+  options too.
+- **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
+  step at the wrong time. No strawmen, no "All/None of the above", no "Both A and B".
+- **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,
+  make the safe move wrong in at least a third of items that offer it, and give a wrong option the
+  same move with wrong timing, person or scope. Never reuse a key word for word in a category.
+- **Every question its own options.** No option set shared between questions (no "families").
+- **Never point at options by position** ("the second", "the last one", "Choice B"): the app
+  shuffles them. Name the option by what it says.
+- **Never ask about the test itself** (question count, pass mark, time, booking, retakes).
+- No near-duplicate stems; no question twice. Explanations 1 to 3 sentences, cite standards by
+  name, not paragraph number, unless checked.
+
+## 4. Check as you go
+After each category:
+```bash
+python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
+```
+WARN lines are bank-wide statistics, noisy on one category: fix them if cheap. When all
+categories are written:
+```bash
+python3 -I tools/fastbuild/check_bank.py tools/next100/<id>
+```
+Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors. Then make
+the reviewer files (the reviewers never see the bank):
+```bash
+python3 -I tools/blind_answers.py make <bankFile> /tmp/fastbuild/<id>/blind
+python3 -I tools/options_only.py make <bankFile> /tmp/fastbuild/<id>/opts
+```
+
+## Return
+`built: <id>` with the bank path, ALL PASS, and the two review dirs; or `failed: <id>: <why>`.

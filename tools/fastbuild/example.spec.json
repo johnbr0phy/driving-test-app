@@ -1,0 +1,300 @@
+{
+  "id": "carstruck",
+  "stateCode": "CATTM",
+  "idBase": 51700,
+  "slug": "/red-seal-truck-transport",
+  "landingPath": "/red-seal-truck-transport-mechanic-practice-test",
+  "bankFile": "data/red-seal-truck-transport-questions.json",
+  "sourcesDir": "tools/next100/carstruck",
+  "name": "Red Seal Truck and Transport Mechanic Practice Test",
+  "shortName": "Red Seal Truck and Transport",
+  "examLabel": "Red Seal Truck and Transport Mechanic exam",
+  "fullName": "Red Seal Truck and Transport Mechanic interprovincial exam (310T in Ontario)",
+  "questionIdPrefix": "CATTM-",
+  "icon": "truck",
+  "passPct": 70,
+  "blueprintComment": "Red Seal exam information for Truck and Transport Mechanic (red-seal.ca, task numbering of the 2022 RSOS; checked 2026-11-23): 135 four-option questions, 70% to pass, four hours. Blocks A 8, B 21, C 17, D 22, E 17, F 18, G 5, H 8, I 7, J 8, K 4. Scaled to 50 by largest remainder: A 3, B 8, C 6, D 8, E 6, F 7, G 2, H 3, I 3, J 3, K 1.",
+  "categories": [
+    {
+      "key": "rsttmCommon",
+      "label": "Common Occupational Skills",
+      "perTest": 3,
+      "segment": "COM"
+    },
+    {
+      "key": "rsttmEngine",
+      "label": "Engines & Supporting Systems",
+      "perTest": 8,
+      "segment": "ENG"
+    },
+    {
+      "key": "rsttmAirBrake",
+      "label": "Air Systems & Brakes",
+      "perTest": 6,
+      "segment": "AIR"
+    },
+    {
+      "key": "rsttmElectrical",
+      "label": "Electrical & Electronic Systems",
+      "perTest": 8,
+      "segment": "ELE"
+    },
+    {
+      "key": "rsttmDrivetrain",
+      "label": "Drive Trains",
+      "perTest": 6,
+      "segment": "DRV"
+    },
+    {
+      "key": "rsttmChassis",
+      "label": "Steering, Frames, Suspension & Wheels",
+      "perTest": 7,
+      "segment": "CHS"
+    },
+    {
+      "key": "rsttmCab",
+      "label": "Cabs",
+      "perTest": 2,
+      "segment": "CAB"
+    },
+    {
+      "key": "rsttmTrailer",
+      "label": "Trailers",
+      "perTest": 3,
+      "segment": "TRL"
+    },
+    {
+      "key": "rsttmClimate",
+      "label": "Climate Control",
+      "perTest": 3,
+      "segment": "HVC"
+    },
+    {
+      "key": "rsttmHydraulic",
+      "label": "Hydraulic Systems",
+      "perTest": 3,
+      "segment": "HYD"
+    },
+    {
+      "key": "rsttmHybridEv",
+      "label": "Hybrid & Electric Vehicles",
+      "perTest": 1,
+      "segment": "HEV"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Common Skills & Engines",
+      "categories": [
+        "rsttmCommon",
+        "rsttmEngine"
+      ]
+    },
+    {
+      "name": "Air Brakes, Steering & Suspension",
+      "categories": [
+        "rsttmAirBrake",
+        "rsttmChassis"
+      ]
+    },
+    {
+      "name": "Electrical, Electronics & EVs",
+      "categories": [
+        "rsttmElectrical",
+        "rsttmHybridEv"
+      ]
+    },
+    {
+      "name": "Drive Trains & Hydraulics",
+      "categories": [
+        "rsttmDrivetrain",
+        "rsttmHydraulic"
+      ]
+    },
+    {
+      "name": "Cabs, Trailers & Climate Control",
+      "categories": [
+        "rsttmCab",
+        "rsttmTrailer",
+        "rsttmClimate"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Red Seal Truck and Transport progress and track every question you miss",
+    "trainingSub": "Five sets that follow the blocks of the Red Seal Occupational Standard for Truck and Transport Mechanic, from engines and air brakes to trailers and climate control. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Red Seal exam's proportions, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Common Skills & Engines.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Red Seal exam."
+    ],
+    "sourceLine": "Based on the Red Seal exam breakdown and Occupational Standard for Truck and Transport Mechanic. Original questions; manufacturer specifications and provincial rules vary."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 26,
+    "saturation": 85,
+    "lightness": 12,
+    "comment": "Red Seal Truck and Transport Mechanic theme (Canada): deep diesel rust"
+  },
+  "mascot": "caauto",
+  "catalog": {
+    "blurb": "Practice for the Red Seal Truck and Transport Mechanic exam (310T): diesel engines and aftertreatment, air systems and brakes, electrical and J1939 networks, drive trains, steering and suspension, trailers, climate control, hydraulics and hybrid and electric trucks, weighted like the real 135-question exam with its 70% pass mark.",
+    "org": "Red Seal interprovincial exam · Occupational Standard for Truck and Transport Mechanic",
+    "group": "Canada trades and workplace certificates",
+    "aliases": "red seal truck and transport mechanic 310t truck and coach technician heavy duty truck mechanic heavy truck mechanic transport mechanic diesel mechanic truck mechanic exam heavy equipment technician truck and transport journeyperson interprovincial certificate of qualification canada mecanicien de camions et transport",
+    "searchCases": [
+      [
+        "red seal truck and transport",
+        "CA"
+      ],
+      [
+        "310t",
+        "CA"
+      ],
+      [
+        "truck and coach technician",
+        "CA"
+      ]
+    ]
+  },
+  "teacherLed": "a truck and transport mechanic apprenticeship program",
+  "facts": {
+    "answer": "The Red Seal Truck and Transport Mechanic exam is the interprovincial certificate of qualification exam for the trade in Canada (Truck and Coach Technician, trade code 310T, in Ontario). It has 135 multiple-choice questions with four options each, a pass mark of 70%, and four hours to write it.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "135 multiple choice, 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "4 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "the Red Seal exam information page for Truck and Transport Mechanic and the Red Seal Exam Preparation Guide, checked November 2026",
+    "source": {
+      "name": "Red Seal: Truck and Transport Mechanic exam information",
+      "url": "https://red-seal.ca/eng/trades/trucktranspmech/exam-information.shtml"
+    }
+  },
+  "landing": {
+    "title": "Free Red Seal Truck and Transport Mechanic Practice Test 2026 - 310T Prep",
+    "metaDescription": "Red Seal Truck and Transport Mechanic practice: 200 original questions on diesel engines, air brakes, electrical, drive trains, trailers and hydraulics. Start free.",
+    "description": "Practice for the Red Seal Truck and Transport Mechanic interprovincial exam (Truck and Coach Technician, 310T, in Ontario): 200 original questions across the 11 blocks of the Red Seal Occupational Standard, from diesel engines, aftertreatment, air systems and brakes to electrical and J1939 networks, drive trains, steering and suspension, trailers, climate control, hydraulics and hybrid and electric trucks. Four 50-question tests in the real exam's proportions with the 70% pass mark and an explanation on every question.",
+    "keywords": "Red Seal truck and transport mechanic practice test, 310T practice exam, truck and coach technician exam questions, heavy duty truck mechanic exam, Red Seal truck mechanic 2026, truck and transport certificate of qualification, diesel mechanic exam Canada",
+    "currency": "CAD",
+    "subtitle": "200 Truck and Transport Mechanic questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Red Seal Truck and Transport Mechanic practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like the Red Seal exam breakdown by block",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Common Skills & Engines to Cabs, Trailers & Climate Control. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Red Seal exam breakdown, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Red Seal Exam Breakdown",
+    "blueprintIntro": "Red Seal publishes how many of the 135 questions come from each of the 11 blocks in the Occupational Standard for Truck and Transport Mechanic, and the practice tests here keep that split in 50 questions. Electrical and electronic systems and engines carry the most questions, with steering, chassis and wheels, air brakes and drive trains close behind.",
+    "contentAreas": [
+      {
+        "name": "A. Common Occupational Skills",
+        "weight": "8 of 135"
+      },
+      {
+        "name": "B. Engines & Supporting Systems",
+        "weight": "21 of 135"
+      },
+      {
+        "name": "C. Air Systems & Brakes",
+        "weight": "17 of 135"
+      },
+      {
+        "name": "D. Electrical & Electronic Systems",
+        "weight": "22 of 135"
+      },
+      {
+        "name": "E. Drive Trains",
+        "weight": "17 of 135"
+      },
+      {
+        "name": "F. Steering, Frames, Suspension & Wheels",
+        "weight": "18 of 135"
+      },
+      {
+        "name": "G. Cabs",
+        "weight": "5 of 135"
+      },
+      {
+        "name": "H. Trailers",
+        "weight": "8 of 135"
+      },
+      {
+        "name": "I. Climate Control",
+        "weight": "7 of 135"
+      },
+      {
+        "name": "J. Hydraulic Systems",
+        "weight": "8 of 135"
+      },
+      {
+        "name": "K. Hybrid & Electric Vehicles",
+        "weight": "4 of 135"
+      }
+    ],
+    "studyHeading": "How to Pass the Red Seal Truck and Transport Exam",
+    "studyTips": [
+      {
+        "title": "Think like a diagnostician",
+        "body": "Most questions give a symptom or a reading and ask for the cause or the next step. For each system, learn the order a good technician checks things in: the simple, cheap and likely causes first, a test that proves the fault, then the repair."
+      },
+      {
+        "title": "Know the air system end to end",
+        "body": "Compressor, governor, dryer, tanks, check valves, relay and quick-release valves, spring brakes, slack adjusters and the tractor protection system all link together. Trace what each one does when it fails, and how stored air and spring energy are made safe before you work."
+      },
+      {
+        "title": "Get comfortable with electrical and networks",
+        "body": "Electrical and electronic systems are the largest block. Practise voltage drop, Ohm's law and watts, reading fault codes with their failure mode identifiers, and checking a J1939 backbone and its terminators."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Red Seal Truck and Transport Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the Red Seal Truck and Transport Mechanic exam?",
+        "a": "You need 70 percent. The exam has 135 multiple-choice questions, each with four options and one correct answer, and the Red Seal exam preparation guide gives four hours to write it. A calculator is provided if you need one, and the formulas and acronyms used on the exam are given to you at the sitting. Red Seal's exam weightings page still lists 150 questions, while its exam information page and Saskatchewan's 2025 exam sheet give 135, so confirm the count with your apprenticeship authority."
+      },
+      {
+        "q": "What does the Red Seal Truck and Transport Mechanic exam cover?",
+        "a": "Red Seal's exam breakdown spreads the 135 questions over 11 blocks of the Occupational Standard: electrical and electronic systems 22, engines and supporting systems 21, steering, frames, suspensions, tires, wheels and hubs 18, air systems and brakes 17, drive trains 17, common occupational skills 8, trailers 8, hydraulic systems 8, climate control 7, cabs 5, and hybrid and electric vehicles 4. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "What kinds of questions are on the exam?",
+        "a": "All of them are multiple choice, but most are not simple recall. Red Seal says fewer than 10% test knowledge and recall, 50 to 60% test procedures and how you apply them, and 35 to 45% are critical thinking questions that give you a symptom or a reading and ask for the cause or the next step."
+      },
+      {
+        "q": "Is 310T the same as the Red Seal exam?",
+        "a": "310T is the Ontario trade code for Truck and Coach Technician, Ontario's name for the trade. Alberta and Nunavut call it Heavy Equipment Technician, Truck and Transport Mechanic. Candidates who pass the interprovincial exam earn the Red Seal endorsement, the same exam written across Canada. Eligibility, booking, fees and retake rules are set by each province or territory, so check with yours before you apply."
+      },
+      {
+        "q": "Are these the real Red Seal exam questions?",
+        "a": "No. Red Seal exam questions are confidential. Every question here is written by Tigertest from the published exam breakdown and the Red Seal Occupational Standard for Truck and Transport Mechanic, so it covers the same tasks without copying the exam. Tigertest is not affiliated with the Red Seal Program. Specifications differ between manufacturers, so follow the service information for the truck in front of you."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your Red Seal?",
+    "ctaText": "Start for free. No account required. 200 questions across all 11 blocks of the standard.",
+    "teachClass": "a truck and transport apprenticeship class",
+    "teachWhat": "work activities"
+  },
+  "buildCommand": "python3 tools/next100/carstruck/build.py"
+}

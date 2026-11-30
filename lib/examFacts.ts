@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  bloodborne: {
+    answer:
+      "Bloodborne pathogens training is required by OSHA's standard 29 CFR 1910.1030 for every employee with occupational exposure to blood or other potentially infectious materials. It is given at initial assignment and at least once a year, during working hours and at no cost. OSHA sets no exam, question count or pass mark; any test is set by the employer or the training provider.",
+    rows: [
+      { label: "Required by", value: "OSHA 29 CFR 1910.1030" },
+      { label: "When", value: "At initial assignment, then at least annually" },
+      { label: "Test and pass mark", value: "Set by the employer or training provider, not by OSHA" },
+      { label: "Training records", value: "Kept by the employer for 3 years" },
+    ],
+    basedOn: "the text of OSHA's Bloodborne Pathogens standard, 29 CFR 1910.1030, checked November 2026",
+    source: { name: "OSHA: 29 CFR 1910.1030 Bloodborne pathogens", url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030" },
+  },
   uksiacctv: {
     answer:
       "To apply for an SIA public space surveillance (CCTV) licence you first pass the Level 2 Award for CCTV Operators (Public Space Surveillance) in the Private Security Industry. Pearson's specification sets two multiple-choice exams: 72 questions in 110 minutes on the private security industry and 40 questions in 60 minutes on working as a CCTV operator. Each needs 70%, and the course also has practical assessments.",

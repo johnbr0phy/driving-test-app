@@ -8587,6 +8587,20 @@
     --brand-gradient-to: 198 40% 96%;
   }
 
+  /* Bloodborne pathogens theme: biohazard red */
+  [data-theme="bloodborne"] {
+    --brand: 3 88% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 3 40% 96%;
+    --brand-hover: 3 88% 44%;
+    --brand-dark: 3 88% 42%;
+    --brand-darker: 3 83% 39%;
+    --brand-muted: 3 30% 68%;
+    --brand-border: 3 30% 80%;
+    --brand-border-light: 3 25% 90%;
+    --brand-gradient-to: 353 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8633,6 +8647,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="bloodborne"] {
+    --brand: 3 88% 48.2%;
+    --brand-hover: 3 88% 44%;
+    --brand-light: 3 40% 13%;
+    --brand-gradient-to: 353 40% 11%;
+    --brand-border-light: 3 25% 24%;
+    --brand-border: 3 30% 34%;
+    --brand-muted: 3 30% 45%;
+    --brand-dark: 3 88% 65%;
+    --brand-darker: 3 83% 78%;
   }
 
   .dark [data-theme="uksiacctv"] {

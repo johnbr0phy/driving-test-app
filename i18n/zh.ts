@@ -241,6 +241,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    bbpDisease: "Bloodborne Diseases & Transmission",
+    bbpScope: "The Standard, Definitions & Exposure Control Plan",
+    bbpControls: "Universal Precautions & Work Controls",
+    bbpPpe: "Personal Protective Equipment",
+    bbpHousekeeping: "Housekeeping, Regulated Waste & Laundry",
+    bbpVaccine: "Hepatitis B Vaccination",
+    bbpPostExposure: "Exposure Incidents & Follow-up",
+    bbpLabels: "Labels, Training & Records",
     siaCctvIndustryLaw: "The Industry, Law & Arrest",
     siaCctvSafetyFire: "Health & Safety, Fire & Emergencies",
     siaCctvCommsRecords: "Communication, Records & Post-Incident",

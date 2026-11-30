@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cota: {
+    answer:
+      "The NBCOT COTA exam is the national certification exam for occupational therapy assistants in the United States. It has 190 items, a mix of three- and four-option multiple-choice questions and six-option multi-select items, with four hours of exam time at a Pearson test center. Scores are reported on a scale of 300 to 600 and 450 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "190 items: multiple choice and six-option multi-select" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "Scaled score of 450 (scale 300 to 600)" },
+      { label: "Delivery", value: "Computer-based at Pearson test centers" },
+    ],
+    basedOn: "NBCOT's Certification Examination Handbook, its Foundations of the NBCOT Certification Examinations page and the 2022 COTA Examination Content Outline, checked November 2026",
+    source: { name: "NBCOT: Foundations of the NBCOT Certification Examinations", url: "https://www.nbcot.org/exam-info/foundations" },
+  },
   ukcitbmap: {
     answer:
       "The CITB Health, Safety and Environment (HS&E) test for Managers and Professionals is the version of the CITB test taken by construction managers and professionals, usually for a CSCS card. It has 50 questions in 45 minutes and the pass mark is 90%, which is 45 correct.",

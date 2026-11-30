@@ -453,3 +453,4 @@ import "./sphr";
 import "./cmsrn";
 import "./tsc";
 import "./ukcitbmap";
+import "./cota";

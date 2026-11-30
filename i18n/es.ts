@@ -239,6 +239,16 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cotaConditions: "Development, Conditions & Body Functions",
+    cotaProfile: "Occupational Profile & Activity Analysis",
+    cotaCollab: "Collaboration & Monitoring the Plan",
+    cotaPrep: "Preparatory Methods, Wounds & Modalities",
+    cotaOccupation: "Occupation-Based Interventions",
+    cotaMotor: "Motor, Sensory & Physiological Interventions",
+    cotaOrthotics: "Orthoses & Prostheses",
+    cotaAssistive: "Assistive Technology, Mobility & Environment",
+    cotaSafety: "Evidence, Quality & Risk Management",
+    cotaLaws: "Laws, Reimbursement & Professional Conduct",
     mapLaw: "Law, Duties & Enforcement",
     mapCdm: "CDM & Project Management",
     mapOccHealth: "Occupational Health",

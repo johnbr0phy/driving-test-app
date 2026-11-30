@@ -8517,6 +8517,20 @@
     --brand-gradient-to: 36 40% 96%;
   }
 
+  /* NBCOT COTA theme (US occupational therapy assistant): deep therapy-garden olive */
+  [data-theme="cota"] {
+    --brand: 91 27% 17%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 91 40% 96%;
+    --brand-hover: 91 27% 13%;
+    --brand-dark: 91 27% 11%;
+    --brand-darker: 91 22% 8%;
+    --brand-muted: 91 30% 68%;
+    --brand-border: 91 30% 80%;
+    --brand-border-light: 91 25% 90%;
+    --brand-gradient-to: 81 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8563,6 +8577,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cota"] {
+    --brand: 91 27% 38.7%;
+    --brand-hover: 91 27% 30.7%;
+    --brand-light: 91 40% 13%;
+    --brand-gradient-to: 81 40% 11%;
+    --brand-border-light: 91 25% 24%;
+    --brand-border: 91 30% 34%;
+    --brand-muted: 91 30% 45%;
+    --brand-dark: 91 27% 65%;
+    --brand-darker: 91 22% 78%;
   }
 
   .dark [data-theme="ukcitbmap"] {

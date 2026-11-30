@@ -274,7 +274,7 @@ export const hu: TranslationKeys = {
     debriefFailSubImproved: "{{imp}} ponttal jobb, mint az első próbálkozásod. Csak így tovább.",
     debriefFailSubGeneric: "Minden lenti hibát azonnal kijavíthatsz. Ez a leggyorsabb út felfelé.",
     debriefPassCoach: "Sikerült: a zöld zónában vagy.",
-    debriefPerfectCoach: "Maximális pontszám. Készen állsz az igazi vizsgára.",
+    debriefPerfectCoach: "Maximális pontszám. Minden kérdésre helyesen válaszoltál.",
     debriefPassSubWeak: "Már csak a(z) {{cat}} a gyenge pontod. Tedd azt is bombabiztossá.",
     debriefPassSubClean: "Tiszta kör. Gyakorolj tovább, hogy a vizsgáig megmaradjon.",
     meterBuilding: "Alakul",

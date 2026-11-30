@@ -1,0 +1,1617 @@
+{
+  "bankSha256": "ac757c871b6b0796b0e03064a9fa9f14a324cff19da188a0ce35243269c47e84",
+  "items": [
+    {
+      "questionId": "KCSA-OV-001",
+      "sha256": "4396fecadefe23e293a41c889304bc56a67cdec620c3bf07a50076ee00bca658",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-002",
+      "sha256": "97bcd0f7bf518d30662471daee5db140f4f887184442aebc103722730b6c5731",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-003",
+      "sha256": "50c0c408fc10eac2b380622993397995b152058f5ac7a1d8eba366788f9aa64e",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-004",
+      "sha256": "3dc0bffcc4e0edbe858065ca2edeae8042a18e432bbe15b1a933fb95db08c031",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-005",
+      "sha256": "d05bd7076ac6badd625546381a35719cca23f5286549e7ad8922a9f5f640803f",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-006",
+      "sha256": "ae6976140a0b25e7af8017b6c6daaa3ef2166f1c4ad660d5050734a2cff36a21",
+      "reviewVersion": "full-v3",
+      "blindAgreement": false,
+      "optionsOnlyHit": false,
+      "context": "PASS",
+      "sourceResolution": {
+        "disposition": "KEEP_AUTHOR_KEY",
+        "sourceURL": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+        "sourceSection": "Roles and Responsibilities",
+        "resolution": "The actual stem explicitly asks CNCF role guidance. The reviewer substituted a broader contemporary DevOps practice; the primary text directly answers the specified source scope. Retain implementation but not policy setting and preserve the incorrect blind selection."
+      }
+    },
+    {
+      "questionId": "KCSA-OV-007",
+      "sha256": "86a3bd6068b6dfc29506d6b9286f21fe18d9805f5830fcd594c8808aa29ff970",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-008",
+      "sha256": "32e11adb0ceba214a407261d3c476a7dab21397ac2da195a6e85a88cc9503c96",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-009",
+      "sha256": "ef656b138340326daf9b1082595eba721edf35b63e0fd660b624443b1581f42f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-010",
+      "sha256": "334b62156164ce5e5c63159aa7f1d65c1e88fb04cb9312febef3910d3d46cc90",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-011",
+      "sha256": "7358b018069a7377a83252708ad537ecd9b25141b049f02d4fb74d7b8663983e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-012",
+      "sha256": "859e8802e40c91ebc05e2249094b61c819d9d3a937c9152ef4356e79f8ea71e3",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-013",
+      "sha256": "ba93bfd6ea9be39e76dd80d44cd46f1beb7727a4e8257bdde970add5280ce4c8",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-014",
+      "sha256": "888584309f0aaf214920fda70cee02afba0f3413447731756c087f9895cffd95",
+      "reviewVersion": "full-v2",
+      "blindAgreement": false,
+      "optionsOnlyHit": false,
+      "context": "PASS",
+      "sourceResolution": {
+        "disposition": "KEEP_AUTHOR_KEY",
+        "sourceURL": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+        "sourceSection": "Testing",
+        "resolution": "Source explicitly classifies unit testing of IaC as preventative and immediately contrasts security testing of built infrastructure as detective. The actual stem asks the CNCF classification, so retain Preventive; do not rewrite or rerun to manufacture100% agreement."
+      }
+    },
+    {
+      "questionId": "KCSA-OV-015",
+      "sha256": "ee3541e190d719fd733e6ba8fafd78840b18c785bebb73b86ede3dd4c2bd9939",
+      "reviewVersion": "full-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-016",
+      "sha256": "c9c31e5cbdf4e22695e77498de4af23c489ec168f1b0cc15f0e44be6732ba778",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-017",
+      "sha256": "3be81b98474ba2f23b44e78e525aafb242588b3828a700f603045b20b8058981",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-018",
+      "sha256": "c9a9aba3714d35c2bae6b1361fba39d74500a8572261aa13436d515f30236654",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-019",
+      "sha256": "9f08d0271513330ca5c24a2470f84e80b7622a1ae0e2c65b57a2bd42e859a555",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-020",
+      "sha256": "41769f5560835ffc32a2deb49d07f738eb01b82fe96103573afec3ceba54fec9",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-021",
+      "sha256": "6c080439dab3a4920e777878e16f48f5bcb1645c84e69aea5a02f419153bd4f0",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-022",
+      "sha256": "6a447d8b5ac57de0107d7cad1dde3b625a5c78a54a8cd7937560d01f163d3c2b",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-023",
+      "sha256": "c67f9410fb14f612078439c11fd37e1f2fb422f7afbdcc4c30621b8197997765",
+      "reviewVersion": "full-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-024",
+      "sha256": "7ab6a561fa7937b3874465b9d26cec7f4a27703f94bfd4c9feb88d6ab02d59ec",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-025",
+      "sha256": "50e2a846ff06ff4aabf8f9be9bf0d3fa60cbf28abc5709809eeb445e8ea5a6a6",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-026",
+      "sha256": "58ecec8be29c20d5f5fedef027b98271d9d421475f37ac9123c9f55dd9ca324b",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-027",
+      "sha256": "eb7fa52c075ae279f86a31383e2e4e69c685dd260b2252d3985f38177a3c09aa",
+      "reviewVersion": "full-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-OV-028",
+      "sha256": "f8a1d23d122393e319062b5942df960048df4c75a440947a90ce396dff0236f8",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-001",
+      "sha256": "71b0dffdd661ee9b62120792a7aff82ba3010e3516294dadcb289a502d09feb5",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-002",
+      "sha256": "07c6dcde47d43c248a4b13b6e9aa93daaf955ce9897e380233205ecd4c3e0f2a",
+      "reviewVersion": "pilot-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-003",
+      "sha256": "1ae6f96cee4f9373c80cb1666a9bfe82cda6187373409d62d7b7605af90c682b",
+      "reviewVersion": "pilot-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-004",
+      "sha256": "771c7e1b1f4af608747aded6d2451db660e4f190390c5b44c5881ea031795ff3",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-005",
+      "sha256": "7945e0bd25d0b62c8b0c75e35e91942af8bdd4a37d29b3583c4a8ecc82211d81",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-006",
+      "sha256": "7ad5b54c17304315f78e84f458e828692ba97a3095392c1f48e46387c8b1a303",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-007",
+      "sha256": "082faffb4c13e6cf858968b9000d268dee959432d3105a5392df37ab8537aba9",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-008",
+      "sha256": "48bd1ca79902ae76d701137e24ae15b8e4bbd65d245ed1340839922d627b0d14",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-009",
+      "sha256": "1ecd3f5243ae6c19336619da7fe611c43efe8cdad6bbf1d4ff4eef2526c0ae9b",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-010",
+      "sha256": "e33c1a2e59256fc1a12e4c029416ec17f417d3bd09a6121085c97941fe50598b",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-011",
+      "sha256": "97ff41685e35392c83a982595fbe0e0870052a305cac569bfa9bc8aaba338649",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-012",
+      "sha256": "9dd6588810ebcd41026614e541e8482fb213b9c1830b94a335e223b6ce683962",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-013",
+      "sha256": "3ebc9de3af21f263794595c7a2fce3cb1b1ed309126de5fb474fe4a6071d33f7",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-014",
+      "sha256": "b4c14b7bafb9d9c6e0f3c20d9cbe8d47d81eb47aa8c027f4e67b78045ea642e5",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-015",
+      "sha256": "2bcfb285ec615f032c335e557a898b68275e4a5da527fd8329d52e6a1e59ba13",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-016",
+      "sha256": "1594b7f9d2a2343da89c164e4218096873f612fe1fe72dc51c3dbd8af5504218",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-017",
+      "sha256": "16a4321b8af35a66d8d6c4d816e28ce90268813c87ccafd22be2d21f5beb12c8",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-018",
+      "sha256": "768d1f99339da8f17c31e88d8d71bae7d4cb35605d3f963406afc4fbb2ed1fb6",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-019",
+      "sha256": "e6e324a1ee4a3eb7784cc8f0270d83ad441439350be8a3473d935fd0ec32f59f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-020",
+      "sha256": "3600c3a2d5bd86d8362996c5d84d028f0f2b0bb0e44af163e619fc6495cb2278",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-021",
+      "sha256": "0ff016740c2b5edc333ecbffbe0d55dd613a49daf969228fd3355d5829125331",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-022",
+      "sha256": "178312ea94bab5c0be34740d8574f4fbd384ea7c110eb722a6342a062585aeb1",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-023",
+      "sha256": "f31e7d1ca32dd69f6d7b6755a8f494afb22ac39b4e864b4b124411fdcb9993ee",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-024",
+      "sha256": "b2f5d10ce9c488f0cf9f63cf8681e444fabccb0c6207823f938ed0388534478f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-025",
+      "sha256": "6723992cb2ad644370527030c5d4da0fe49e6d06048b729db3568ca3543937fa",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-026",
+      "sha256": "afd99120d7dad61ea629237bfcbf6ad7bf5ade439da79e82f46d26afdb000c48",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-027",
+      "sha256": "6716bb78ea98c67341d99e037e504d2f52589334bb79097bfad8951cd9b99347",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-028",
+      "sha256": "c2c41dd86db4e1ef9257b17b6159e3b958072972ad8974ddf238f28187ceab15",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-029",
+      "sha256": "52761b0a19a68906058d6002802dc061c3c69cb4d0ef5e50bffeb75b24065ada",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-030",
+      "sha256": "4e599e8f6be8c97f0e7f80a82542d0e4bb988554535013067421d97287a11e6f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-031",
+      "sha256": "d9935eff19e8ef5f1a109105591ca56cfe31b0ee4c0a0ac5217847e175407cb5",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-032",
+      "sha256": "5171ead57214e4b763920f743880e4889ed32cd31bb403c1ac662937ef0b27cd",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-033",
+      "sha256": "691b5a4bce2bbf9932d1711cbe3c2daea5c870af9f8e645eb242650fbcf3d1c6",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-034",
+      "sha256": "5acb4364f989a9f43a3dd93de5e74e681280166a35dfabe373b60a1a99b6ddcc",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-035",
+      "sha256": "2b51bc075721f03cb7714aec68dd91a95ef4523e42b23c5e60d7dd5ab33fb6f2",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-036",
+      "sha256": "bccf3c50de043a1be2902799291e9fba9bad270f635a6ac166d6c9f31c392f34",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-037",
+      "sha256": "1ab3e1347e5081adc2e51845a519367b08c78e10899a75a3588bf1b4e5562f9e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-038",
+      "sha256": "ce5bbdfc1a4c1651a85e7fb242dfeaaa1b6eb7c399c31c5f514ea0ed3528709d",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-039",
+      "sha256": "3f0861ae2cab1424deb0ae158a0dd97bdd8572df6da631ff9f7639391a90f4e6",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-040",
+      "sha256": "620a814c7f50ecae1cf1578eab9df1b0908c6f56c71df603a7a8d7e4e94f01a8",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-041",
+      "sha256": "fad2bffaedca22346f1a8a657e19af06edb0727642e9991226c0e52c3dd60acd",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-042",
+      "sha256": "692f2e7032d23808e35b75d775b55e38ac3fbee96109ff2f2877d10b94bd0b96",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-043",
+      "sha256": "b47a331a89b5e9f8d904fe854aeac7960cdb90d10866a3a36988b86c56fd56c1",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CO-044",
+      "sha256": "6bbfd19734e5f67809f6251892999353d54e2824b4baacd805f2700f113b8d50",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-001",
+      "sha256": "3c958f65c761b42ab718cf719cf0fd9d9b2f972d28077c50e89011100e005d9c",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-002",
+      "sha256": "7791b8623b160c6fe0c7a8e464291cd5a11c4d47e211a074587cef18b0b4bdc9",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-003",
+      "sha256": "cb893863fa07aecbc30620b0674453517a5204b6ad612fc6d58be0a0778ee158",
+      "reviewVersion": "pilot-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-004",
+      "sha256": "e0269c1b9702ec6d028a9fe96166db93d650da252234d1f3a8837b11d87fcd33",
+      "reviewVersion": "pilot-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-005",
+      "sha256": "7b885720fb672ce828b4f8b6494ffe4c5d0a4cd04e336c78e20e531ac1150931",
+      "reviewVersion": "pilot-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-006",
+      "sha256": "0499ad8b1ab3ecfca7d7a74a0a3708ae735834c22910e7a3fbf81c8d657344f1",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-007",
+      "sha256": "3a257ee3956dca0fabf7422f4fce1f14e8c476fe8d66392b0eeacb67d9a11d7e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-008",
+      "sha256": "a520c228d549a84813f2d1a0391f382b4174bc3e31ab18a6e34854e90e68f593",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-009",
+      "sha256": "f0265805fa4788d0251556576e486273a12a2fc27c405d486c9990241fb9c136",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-010",
+      "sha256": "cdf3130d9efeace9047a71a84e0565dafc29465ace013a792950d61bffa50863",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-011",
+      "sha256": "3390d0650e33c3e53edf1cb6226eff133ba05da3fb7cedd5deeeda4999db1cbc",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-012",
+      "sha256": "65a3129e4d31e7f88d9c4b62f4a3ee52a5f00b14fe189e225b879eaae6c80094",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-013",
+      "sha256": "3631b278368eb3b42faedd3da088301c4064f15bae83dc6be09250d1951d7047",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-014",
+      "sha256": "36f61fc6fb6f85cd618fb6450f8b500619d982e29606b1b549da8cbb3853ade7",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-015",
+      "sha256": "2eb4bccf24ac25eaabdc88332315b799f2785aacd24e07a542a68af0b3e6f1eb",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-016",
+      "sha256": "aaf298b0fd2a6f50f6de8b6984b013f2ad70abbeb48bb9f34f5db0b3b3cf366d",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-017",
+      "sha256": "44c5cfed5d196e3cbb176313f91b610fa076474bca90a75a793564174ac47028",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-018",
+      "sha256": "d01a060505e87626d113884a4254b6ba71de368982c897f1ca0723536d4b6d0e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-019",
+      "sha256": "44cb2c96e09a269bc6768d00c37a642cf7fff499d58d4653cc58932989bb13c4",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-020",
+      "sha256": "a542659cb8d1c1afe578cd8032ef776ef8a3585964d264cf56817c65674ff361",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-021",
+      "sha256": "03fa303d813882831c39bcd6216324724172c5b3382cfb1cd6158af736a7d5be",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-022",
+      "sha256": "fe5431e3c9f7970befce8a9baafbcd5c7e0f184a042f97325d4c916b243fa674",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-023",
+      "sha256": "2ecf02e4cf544d7af16a3f3ef40319de04297902c0839cc87473469a0cb55f38",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-024",
+      "sha256": "14d32239ef235780cbdd5ff981584d20b5cf546fc03195ccb9e56c0302de3814",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-025",
+      "sha256": "314ef55be16279db135ce642f0a7180df2749277b91b956e3b48270fa0bf0faa",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-026",
+      "sha256": "dc1d8a30ac4887f720ee8a92b85d26b63e847d6fa430e79c19c01829a1d81d06",
+      "reviewVersion": "full-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-027",
+      "sha256": "2e00313b50cfc78a3b91cd1a5477bd70737792cab8e7d1541c3b73f8ceb794a5",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-028",
+      "sha256": "3783763f3cd1e3b60cd793b47cf29735bf7f055c31371dd1443b4e53c766c157",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-029",
+      "sha256": "4b3dc6d1607e6fc21c2891564200a60aeaa613f0aebf357178ad5982e16435b6",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-030",
+      "sha256": "afa23cef0eaa4721bcce1a08a62a449896d932274e8da3fb310001102760960d",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-031",
+      "sha256": "a4f609cb79849c3747932ac53232c5ca2b1a11147ac6835654cd06c1d632450e",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-032",
+      "sha256": "62ec6d9da9f8f78a6ec1467854b5ff0587e3d1fd9e938457c01e6e008bb78151",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-033",
+      "sha256": "3cd47cbf85d091cc6a40acbeeecf4b2f2813c0d5d1d797421b36d75593cd93db",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-034",
+      "sha256": "9f3555bf05a681d8dbc2950f6420216199b86410a59c512a906217e575bd6fbd",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-035",
+      "sha256": "5f105f641a4ac0854322e5646dde7ab91e3b16fbdc0b0db82b77b20bbac4512e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-036",
+      "sha256": "bfc52951df096307ce4c18dd6b32c7a0b802aa3bf9b5aaa43b507c57db0097be",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-037",
+      "sha256": "864da94a2d5efcf77e74fba5e21d0d379a4a19ab2df48fceafe7058309b89cf4",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-038",
+      "sha256": "13d84074d5acc53492573aae42c33630b750a8774224d2d02dd831a1074c2a10",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-039",
+      "sha256": "779ad198be1efb8f0037ce1ba6e63e4cf09137b08cc3b42404a42ed530c98ff9",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-040",
+      "sha256": "d61ed293c88031330f4939faf48cec244ca7d88cdf4d6935cbf7536f0657fce2",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-041",
+      "sha256": "53fc74aa2ae19c2d1bb4009fb642ea3aaa4e83536e0809d4c4db8cc67b434bce",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-042",
+      "sha256": "f83e2173c1d365e15c77eee29cdef9520cd92ac07db844c6ab6962d7428158db",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-043",
+      "sha256": "7d5262b96d454a4fbec8c9e9189f657605b14d94c02ffdbdc44b03a49b613645",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-FU-044",
+      "sha256": "ba4aba4ffeae16e702c7a87a87986b78a8776d1f3204cd4e99ed66f512a3eaaf",
+      "reviewVersion": "full-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-001",
+      "sha256": "c68fb638d5186dc1df0094068c63536b9bf7341c6508519fb47e1800d6b2cf1c",
+      "reviewVersion": "pilot-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-002",
+      "sha256": "cc69991f27c2f8433b8cba8a5e89a4d06de5f09ba6c7f26d15426da5ecdbbf10",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-003",
+      "sha256": "c5f710bf1a7547a869b4909a9e6fbcb1418a8ba1c0d18231c6e7f6b0d6b603cf",
+      "reviewVersion": "pilot-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-004",
+      "sha256": "baae903f7cfc055ff3dfe386bf3647977ef42845bdc8fc3acea5e37d22423a27",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-005",
+      "sha256": "fa9cd4aa2470af4a40ff0ed5caa4b5279d114798bc37b9504619c2d42a0653e9",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-006",
+      "sha256": "f5ce90e60d4bfe7a53a58bcdeb30b708193b1b5f28bb2dc5903810471f7ce009",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-007",
+      "sha256": "5052cc2a11815fa214bf8e86d97d65560cafd4cf4bf95880e971d42d8674d302",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-008",
+      "sha256": "d1555091b49d8aa114927ea84f56ab384f26dcf84eb74e2bc1cd584609d3648d",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-009",
+      "sha256": "ee0a2a30730b92e613545325a1003726594517d7ed5db4d765a60f7176751e44",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-010",
+      "sha256": "90b4f8f4fe6c3b33d1129c8904dcdf32254926913b3a464976b7054605668e4d",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-011",
+      "sha256": "c4a74fe806c3f8eaf3513b14bc667db76860f1cfb9f483fa9aa0fe9763b41266",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-012",
+      "sha256": "4d6c30336d162fe4572640f5b5133a5c8fac4e3005d1aa05cbec47a2cc86514f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-013",
+      "sha256": "39f9da501a5a0bddae0c5730fb10acf66c305ea1cf0c3809a7061f733a8c380f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-014",
+      "sha256": "d05bd5adf2a969c58475ef9c68e70fa6a588ac9ab42184f42c0bdebf213bf68a",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-015",
+      "sha256": "4afdddbec30e001712146837c578ca8e40aa573c48db83ff5dd9144b89536c0f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-016",
+      "sha256": "a61888b197b5bbd6d53bcfcbbb2f2cba2b8e985049d51723817023da4fc3207e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-017",
+      "sha256": "ff206031d09f458e9dcf70f4403dbcbed13b08778ed0113f98b49c6100cc04bb",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-018",
+      "sha256": "8271343eed30fe82aca83746ce67b547c71106584285c65b763bcb50856b7c40",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-019",
+      "sha256": "4d59200838db5cfbef7d40b6a4fcb81782f2ed1f44945835b0d7c1f905de71cc",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-020",
+      "sha256": "1731e48f69440eb018f8139e8dde76e5878680a962769f7990277fd8473097d7",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-021",
+      "sha256": "07a00e0e05585146745c7544b6f1bbb20af5d9386d7a6b6c032313971ac32af4",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-022",
+      "sha256": "92e199d8e410cc10ccfcd1621423d806ec25db060fda16c2747217ca11d3189e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-023",
+      "sha256": "534c7b7004bfecad3df4038be5cf5a61ddb96942e749e76a1af2eb67b5853d9e",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-024",
+      "sha256": "8b6a0670ea88677a740f2f09ceb6ea49e48a949ff99c7a23e3bfefeb675e918c",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-025",
+      "sha256": "421fec573414a106420e2a61a051d926886694a3ccf5a995173bcb53707b79a5",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-026",
+      "sha256": "b0ef7307b98101d13e4122470f3415ea653707ae2f34e4798cfaeca112f07824",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-027",
+      "sha256": "8358a717ae0320a30e25030ae587ad8a106039b6ee11005d29ce8d17414a8033",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-028",
+      "sha256": "df48645050591217dbe0d21ad606935fe84a206426a17804bd4c4fd8ec8d45cb",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-029",
+      "sha256": "267ac617b99a79209c54ba38f0aa937a0be02f90f7e1006a703eb6c0ed9d5d3f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-030",
+      "sha256": "5276a8274d1eb85bb661efa8ccd6a39fb123cf8ceaf4b802c6a4b754485d41a9",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-031",
+      "sha256": "2cae9c9900bb1d3998abdf966023373e850e78b0bc456e761ebd8d45a570e05c",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-TH-032",
+      "sha256": "79825e186cb9797c92faae331abbc9630ba45da0d723ff8a5707576791431017",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-001",
+      "sha256": "1e9d3ef2cd356097c7f6108d4c1754c07c2eabe556e406265aebf3bcc981692a",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-002",
+      "sha256": "a3332a00aefc439961ab87add3026ffc20e5e57b4ef7ad0e2415248d7fbb3a81",
+      "reviewVersion": "pilot-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-003",
+      "sha256": "a5d3481a0916df3b8050a586fef772e23636b844f30d37360b0b3417df6c67b6",
+      "reviewVersion": "pilot-v5",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-004",
+      "sha256": "8eee7987ae1a0bb869789ed1df2302380723d822f52fa60470d17f9d9f2ae147",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-005",
+      "sha256": "0e8f0f6ab415ae0b823ca6aa5cf1ca3f693d3391824f868d14fbbf415e66a9d6",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-006",
+      "sha256": "3691c2a14038b2850ba6ab0342253a6de055cac9d1203a8d578c450e11f4fcba",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-007",
+      "sha256": "f5df3fbc00a6fd21fc9ad353549f70ece1fffbdd38d8910724e896f6db55ff3f",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-008",
+      "sha256": "b1d62dc6aabd186696c8783f6799abfd8f451f8878d44739a3c0183d1176a221",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-009",
+      "sha256": "7d837879ab66d512fd0f461244a6659dddeba2e3674ca7953809cd95e419271b",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-010",
+      "sha256": "dc8df31ae7ee127dcfd3c2525a768c19785a02f6322389c6be00bc2fe8262411",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-011",
+      "sha256": "0549e11c5415418fb92ebd70248596f854f2e7c68d377743008fea695461c028",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-012",
+      "sha256": "f0a0a24e51bc53afb47ffe27c0606264e02d6fe914a66626d94d0ae752be2670",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-013",
+      "sha256": "25bd29b5fa2dbc656fffc1c3f1541c105b5b716d7918dc61f46c89b72b0d678d",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-014",
+      "sha256": "9525105b7738fa189e7db62bdc8849a3f74429897852e2490bb7c30f02b9f12d",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-015",
+      "sha256": "f903d2cb2478032416592b8a60ddc6dbac1e43ec7b6f76fa22f178678e49532e",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-016",
+      "sha256": "0c544cfea5809ff9c8c4b47684558aa5518586105968f90d30f0208a25e90330",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-017",
+      "sha256": "77b238c345d505ca47f87511f88fa7cd1ae8596fc03b06064ad17b73bb1576d8",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-018",
+      "sha256": "24be0924a64b02136eff652a19f4d2a0b0bb4acd19065ee1a6f8a3a8dda0fafb",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-019",
+      "sha256": "5335a76e9510e97fa1372afacb6ec7ae634e155de27d01f03badd87fe1fb7a33",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-020",
+      "sha256": "1a97bcc3b817ac3996d50b8b74e5ee91ca200021b9e1c1f7b374758bca7e34c9",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-021",
+      "sha256": "c7243a1cb69bc9b269f0296f590d919053de578047d353fcb4b7f64c6e1b5d3a",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-022",
+      "sha256": "0804d43afc7a84298441e1b4965fa24e30c0380eac21cf22d733fbf2a6f1cbbf",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-023",
+      "sha256": "f96025dc276f256336958871afc812774fce9e3523390be78e41dc288d98f614",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-024",
+      "sha256": "9edd4c943b82790ca543d100e5d813843a568e2fa3b6794a50c126372b79a459",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-025",
+      "sha256": "dc009daee48c9264297e0d3de9801d84b311d1f587d625d39943f9424f96be0f",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-026",
+      "sha256": "c621353d14f401bcbdc9a0f7217d53844c0c0e96c8e05d93b7a938e9807db7e0",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-027",
+      "sha256": "45d8d1ad5d833be9b7df34753364e9239b893fb9146b53ae1e11a6e1c7dd6cbe",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-028",
+      "sha256": "7e95f4317ef811f8cbcbb8ab3d31e62ef555a0d5400ddf0cf9cd36b75fd75c2e",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-029",
+      "sha256": "da2e7a9d3a1a5fb7a85bbe248bf09c0791b3fe4a0dfde7b55a4ab5a380b20f1c",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-030",
+      "sha256": "7966ad1532d84aee8835dce74c3d2820a04bd376f7e575e4679609c79bce448c",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-031",
+      "sha256": "9763691be3d0ef0ae6d8448ff38f0222f1317d4a5f3d660cfa3cb8df9122fb7b",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-PL-032",
+      "sha256": "8a6f9b789d94a97d5f56dec95ff8c5a7fb778e16b7c93cc91afc859b324d1020",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-001",
+      "sha256": "1543740125495f3de7fe62d55e6f0de3323ba99500257c829824d534a1de0ee1",
+      "reviewVersion": "pilot-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-002",
+      "sha256": "680a8b1d580eac9b7f1848c2f034ce518395c0c676d171885229243876fd8eae",
+      "reviewVersion": "pilot-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-003",
+      "sha256": "1a8cda8a9fc8d96331d603d280d55af56a400137116160b65e5d4d4e8dde07a9",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-004",
+      "sha256": "fd40f1c03ef6e6c0068b21acd02d2f73a48ded1d485bc047f78d8800068c50f6",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-005",
+      "sha256": "01f32bb3443478281f1d04bb95d6cb955b614a36b72130cc9efe635bf67f8242",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-006",
+      "sha256": "0d7cc146a881a86044864340344846661b625728ad898da8cc730f9788546873",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-007",
+      "sha256": "da2b527bdb61f5e97b293816ac2c0b8f9fe1db58b6d0f9623916bbc6d49425bf",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-008",
+      "sha256": "5e19e5d0e66bb6c485c3f98984383bfd1d18a6172b1fc447860eb0175d067087",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-009",
+      "sha256": "7f36f3b2e81ef77cf487598363c484d882124b7afaeb6a427a42a7d5b95ae748",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-010",
+      "sha256": "13d3528ccf27daefde7d11586666813233e2a18b474d90381cafddbebb7e1fcb",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-011",
+      "sha256": "f206394234415a11445cb07a94b8f0ea6ca1e3c5a7982a88a1a503f712f4c2ba",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": false,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-012",
+      "sha256": "9aed0b3c34c69b7a2544f348a0bdcf28d2470dada0180f83cdf2a36bb1bf53a1",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-013",
+      "sha256": "d0b90c69f90819093912b749e2ee0f6f9e46d80850caf3b5241f17706e04bea8",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-014",
+      "sha256": "8a16f0b775729ed00949549a01f0e8665df289e385e473870e4afcc5f9be8e79",
+      "reviewVersion": "full-v3",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-015",
+      "sha256": "4c027dbeb34f005e1a228743e724965b6f7d19cd7c6cfc8e65c85a0680f5d364",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-016",
+      "sha256": "4069f8f3382f5cc386a6fbc34b579f86ef2b7ee0244377d6a386876551569656",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-017",
+      "sha256": "c814a0abd09c1d2b47ca461cc8e99b3b05b9bf019db9c3cfa17ae390dc16c0df",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-018",
+      "sha256": "d7dff51383eb6133941527ec57c262ecf115180f6f28394bac46b42d77713123",
+      "reviewVersion": "full-v2",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-019",
+      "sha256": "0a5060b2ed663e20287ab40512569d2f4eee581810f7203538687d3c97c66970",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    },
+    {
+      "questionId": "KCSA-CF-020",
+      "sha256": "b37b0576b1e4b6d86a79970390eb21f87b2cb3b2f2a33dcfb4bbe37d1c5efcd5",
+      "reviewVersion": "full-v1",
+      "blindAgreement": true,
+      "optionsOnlyHit": true,
+      "context": "PASS"
+    }
+  ]
+}

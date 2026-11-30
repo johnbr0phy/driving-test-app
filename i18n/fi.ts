@@ -274,7 +274,7 @@ export const fi: TranslationKeys = {
     debriefFailSubImproved: "{{imp}} pistettä parempi kuin ensimmäisellä yrityksellä. Jatka samaan malliin.",
     debriefFailSubGeneric: "Jokaisen alla olevan virheen voi korjata heti. Se on nopein tie ylöspäin.",
     debriefPassCoach: "Läpi: olet turvallisella alueella.",
-    debriefPerfectCoach: "Täydet pisteet. Olet valmis oikeaan kokeeseen.",
+    debriefPerfectCoach: "Täydet pisteet. Vastasit kaikkiin kysymyksiin oikein.",
     debriefPassSubWeak: "{{cat}} on enää ainoa heikko kohtasi. Hio se kuntoon.",
     debriefPassSubClean: "Puhdas suoritus. Jatka harjoittelua, niin osaaminen pysyy kokeeseen asti.",
     meterBuilding: "Kehittymässä",

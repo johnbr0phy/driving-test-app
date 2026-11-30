@@ -274,7 +274,7 @@ export const da: TranslationKeys = {
     debriefFailSubImproved: "{{imp}} point bedre end dit første forsøg. Bliv ved.",
     debriefFailSubGeneric: "Hver fejl nedenfor kan rettes med det samme. Det er den hurtigste vej op.",
     debriefPassCoach: "Bestået: Du er i den grønne zone.",
-    debriefPerfectCoach: "Fuld score. Du er klar til den rigtige prøve.",
+    debriefPerfectCoach: "Fuldt pointtal. Du svarede rigtigt på alle spørgsmål.",
     debriefPassSubWeak: "{{cat}} er stadig dit eneste svage punkt. Få det helt på plads.",
     debriefPassSubClean: "Flot gennemløb. Bliv ved med at øve, så det sidder på prøvedagen.",
     meterBuilding: "Under opbygning",

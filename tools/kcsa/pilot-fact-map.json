@@ -1,0 +1,142 @@
+[
+  {
+    "questionId": "KCSA-OV-001",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Signing, Trust, and Integrity",
+    "proposition": "The CNCF whitepaper describes container image signing as signing the container image manifest. It separately describes configuration-file and package signing; those are not the stated target of its container-image signing process.",
+    "sha256": "4396fecadefe23e293a41c889304bc56a67cdec620c3bf07a50076ee00bca658"
+  },
+  {
+    "questionId": "KCSA-OV-002",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Encryption",
+    "proposition": "Image encryption protects the confidentiality of the image contents. Signing and digest checks address authenticity or integrity rather than concealing those contents.",
+    "sha256": "97bcd0f7bf518d30662471daee5db140f4f887184442aebc103722730b6c5731"
+  },
+  {
+    "questionId": "KCSA-OV-003",
+    "source": "https://kubernetes.io/docs/concepts/security/security-checklist/",
+    "section": "RuntimeClass",
+    "proposition": "RuntimeClass selects the runtime configuration used for a Pod, which can change host isolation and performance overhead. PriorityClass affects scheduling priority instead.",
+    "sha256": "50c0c408fc10eac2b380622993397995b152058f5ac7a1d8eba366788f9aa64e"
+  },
+  {
+    "questionId": "KCSA-CO-001",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/",
+    "section": "Kubelet authentication",
+    "proposition": "Disabling anonymous authentication makes the kubelet reject unauthenticated requests. Webhook authorization decides what an authenticated identity may do; it does not itself disable anonymous authentication.",
+    "sha256": "71b0dffdd661ee9b62120792a7aff82ba3010e3516294dadcb289a502d09feb5"
+  },
+  {
+    "questionId": "KCSA-CO-002",
+    "source": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "section": "Delegating volume permission and ownership change to CSI driver",
+    "proposition": "When a CSI driver supports VOLUME_MOUNT_GROUP, ownership handling is delegated to that driver. Kubernetes does not perform its usual ownership changes, so fsGroupChangePolicy does not take effect.",
+    "sha256": "07c6dcde47d43c248a4b13b6e9aa93daaf955ce9897e380233205ecd4c3e0f2a"
+  },
+  {
+    "questionId": "KCSA-CO-003",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/authentication/",
+    "section": "client-go credential plugins; Configuration",
+    "proposition": "The exec entry configures an external program that returns client credentials. Token and certificate entries supply credentials without that executable mechanism, which is why kubeconfig provenance matters.",
+    "sha256": "1ae6f96cee4f9373c80cb1666a9bfe82cda6187373409d62d7b7605af90c682b"
+  },
+  {
+    "questionId": "KCSA-CO-004",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/",
+    "section": "Kubelet authorization",
+    "proposition": "Webhook authorization submits a SubjectAccessReview to the API server. TokenReview verifies a bearer token for authentication, which is a different decision.",
+    "sha256": "771c7e1b1f4af608747aded6d2451db660e4f190390c5b44c5881ea031795ff3"
+  },
+  {
+    "questionId": "KCSA-FU-001",
+    "source": "https://kubernetes.io/docs/concepts/security/pod-security-admission/",
+    "section": "Pod Security Admission modes",
+    "proposition": "The warn mode allows the request while returning a user-facing warning. Audit mode records an audit annotation instead of providing that warning.",
+    "sha256": "3c958f65c761b42ab718cf719cf0fd9d9b2f972d28077c50e89011100e005d9c"
+  },
+  {
+    "questionId": "KCSA-FU-002",
+    "source": "https://kubernetes.io/docs/concepts/security/pod-security-admission/",
+    "section": "Per-mode version label",
+    "proposition": "The enforce-version label pins the policy version used for enforcement. The enforce label selects the policy level, while audit-version and warn-version affect other modes.",
+    "sha256": "7791b8623b160c6fe0c7a8e464291cd5a11c4d47e211a074587cef18b0b4bdc9"
+  },
+  {
+    "questionId": "KCSA-FU-003",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/",
+    "section": "Auto-reconciliation",
+    "proposition": "By default, API-server startup restores missing permissions in default ClusterRoles through auto-reconciliation. Label aggregation instead combines rules into configured aggregate roles.",
+    "sha256": "cb893863fa07aecbc30620b0674453517a5204b6ad612fc6d58be0a0778ee158"
+  },
+  {
+    "questionId": "KCSA-FU-004",
+    "source": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+    "section": "The two sorts of pod isolation",
+    "proposition": "Reply traffic for an allowed connection is implicitly allowed. It does not require an independent reverse-direction allowance as though it were a new connection.",
+    "sha256": "e0269c1b9702ec6d028a9fe96166db93d650da252234d1f3a8837b11d87fcd33"
+  },
+  {
+    "questionId": "KCSA-FU-005",
+    "source": "https://kubernetes.io/docs/concepts/configuration/secret/",
+    "section": "Using Secrets as files from a Pod",
+    "proposition": "A Secret used through a subPath mount does not receive automatic updates. Ordinary Secret volumes can be read-only and still receive eventually consistent projections of changes.",
+    "sha256": "7b885720fb672ce828b4f8b6494ffe4c5d0a4cd04e336c78e20e531ac1150931"
+  },
+  {
+    "questionId": "KCSA-TH-001",
+    "source": "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+    "section": "Resource quotas; Caution",
+    "proposition": "Changing quota does not retroactively affect already-created resources. The quota can reject subsequent requests that would violate its limits, but it does not evict existing Pods to enforce the new total.",
+    "sha256": "c68fb638d5186dc1df0094068c63536b9bf7341c6508519fb47e1800d6b2cf1c"
+  },
+  {
+    "questionId": "KCSA-TH-002",
+    "source": "https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/",
+    "section": "Audit levels",
+    "proposition": "Metadata records attributes such as the requesting user and resource without either body. Request adds the request body, while None omits matching events.",
+    "sha256": "cc69991f27c2f8433b8cba8a5e89a4d06de5f09ba6c7f26d15426da5ecdbbf10"
+  },
+  {
+    "questionId": "KCSA-TH-003",
+    "source": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+    "section": "allowPrivilegeEscalation",
+    "proposition": "Setting allowPrivilegeEscalation to false enables the no_new_privs behavior. Starting as a non-root user or making the root filesystem read-only does not provide that same control.",
+    "sha256": "c5f710bf1a7547a869b4909a9e6fbcb1418a8ba1c0d18231c6e7f6b0d6b603cf"
+  },
+  {
+    "questionId": "KCSA-PL-001",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "SBOMs",
+    "proposition": "An SBOM inventories software components so they can be correlated with known vulnerabilities. A signature bundle supports integrity and provenance checks but is not a component inventory.",
+    "sha256": "1e9d3ef2cd356097c7f6108d4c1754c07c2eabe556e406265aebf3bcc981692a"
+  },
+  {
+    "questionId": "KCSA-PL-002",
+    "source": "https://istio.io/latest/docs/concepts/security/",
+    "section": "Permissive mode",
+    "proposition": "Istio permissive mode accepts both plaintext and mutual TLS traffic to support gradual migration. It does not require all clients to use mutual TLS.",
+    "sha256": "a3332a00aefc439961ab87add3026ffc20e5e57b4ef7ad0e2415248d7fbb3a81"
+  },
+  {
+    "questionId": "KCSA-PL-003",
+    "source": "https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/",
+    "section": "What is Validating Admission Policy?",
+    "proposition": "ValidatingAdmissionPolicy provides declarative in-process validation using CEL. Validating admission webhooks instead involve an external webhook service.",
+    "sha256": "a5d3481a0916df3b8050a586fef772e23636b844f30d37360b0b3417df6c67b6"
+  },
+  {
+    "questionId": "KCSA-CF-001",
+    "source": "https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/",
+    "section": "Threat Identification",
+    "proposition": "Repudiation concerns actions that cannot reliably be attributed or evidenced. Audit records help address it; tampering instead concerns unauthorized changes.",
+    "sha256": "1543740125495f3de7fe62d55e6f0de3323ba99500257c829824d534a1de0ee1"
+  },
+  {
+    "questionId": "KCSA-CF-002",
+    "source": "https://pages.nist.gov/OSCAL/",
+    "section": "Providing control-related information in machine-readable formats",
+    "proposition": "OSCAL provides machine-readable formats for security controls, their implementation and assessment. SPDX is commonly used for software bills of materials, a different kind of record.",
+    "sha256": "680a8b1d580eac9b7f1848c2f034ce518395c0c676d171885229243876fd8eae"
+  }
+]

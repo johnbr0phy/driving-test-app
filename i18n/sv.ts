@@ -274,7 +274,7 @@ export const sv: TranslationKeys = {
     debriefFailSubImproved: "{{imp}} poäng bättre än första försöket. Fortsätt så.",
     debriefFailSubGeneric: "Varje fel nedan går att rätta direkt. Det är snabbaste vägen uppåt.",
     debriefPassCoach: "Godkänt: du är på den gröna sidan.",
-    debriefPerfectCoach: "Full pott. Du är redo för det riktiga provet.",
+    debriefPerfectCoach: "Full pott. Du svarade rätt på alla frågor.",
     debriefPassSubWeak: "{{cat}} är din enda svaga punkt. Gör den vattentät.",
     debriefPassSubClean: "Rent genomförande. Fortsätt öva så att det sitter till provdagen.",
     meterBuilding: "På gång",

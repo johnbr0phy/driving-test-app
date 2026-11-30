@@ -131,7 +131,7 @@ export function ResultsHeroDebrief({
     coachLine = completedLabel;
     coachSub = rawScoreLabel;
   } else if (passed) {
-    coachLine = percentage >= 100 ? t("results.debriefPerfectCoach") : t("results.debriefPassCoach");
+    coachLine = score === totalQuestions ? t("results.debriefPerfectCoach") : t("results.debriefPassCoach");
     coachSub =
       missCount > 0 && weakCategories[0]
         ? t("results.debriefPassSubWeak").replace("{{cat}}", categoryLabels?.[weakCategories[0].category] ?? t(`categories.${weakCategories[0].category}`))

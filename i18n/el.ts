@@ -274,7 +274,7 @@ export const el: TranslationKeys = {
     debriefFailSubImproved: "{{imp}} μονάδες καλύτερα από την πρώτη προσπάθεια. Συνέχισε έτσι.",
     debriefFailSubGeneric: "Κάθε λάθος παρακάτω διορθώνεται αμέσως. Είναι ο πιο γρήγορος δρόμος προς τα πάνω.",
     debriefPassCoach: "Πέρασες: είσαι στην πράσινη ζώνη.",
-    debriefPerfectCoach: "Τέλειο σκορ. Είσαι έτοιμος/η για την πραγματική εξέταση.",
+    debriefPerfectCoach: "Άριστα. Απάντησες σωστά σε όλες τις ερωτήσεις.",
     debriefPassSubWeak: "Το {{cat}} είναι το μόνο αδύναμο σημείο σου. Κλείδωσέ το.",
     debriefPassSubClean: "Καθαρή προσπάθεια. Συνέχισε την εξάσκηση για να μείνει μέχρι την εξέταση.",
     meterBuilding: "Σε εξέλιξη",

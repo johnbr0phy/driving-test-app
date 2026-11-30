@@ -1,0 +1,157 @@
+{
+  "categories": [
+    {
+      "key": "kcsaOverview",
+      "label": "Cloud Native Security Overview",
+      "count": 7
+    },
+    {
+      "key": "kcsaComponents",
+      "label": "Kubernetes Cluster Components",
+      "count": 11
+    },
+    {
+      "key": "kcsaFundamentals",
+      "label": "Kubernetes Security Fundamentals",
+      "count": 11
+    },
+    {
+      "key": "kcsaThreats",
+      "label": "Kubernetes Threat Model",
+      "count": 8
+    },
+    {
+      "key": "kcsaPlatform",
+      "label": "Platform Security",
+      "count": 8
+    },
+    {
+      "key": "kcsaCompliance",
+      "label": "Compliance and Security Frameworks",
+      "count": 5
+    }
+  ],
+  "training": [
+    {
+      "name": "Security Overview & Threat Model",
+      "categories": [
+        "kcsaOverview",
+        "kcsaThreats"
+      ],
+      "size": 60
+    },
+    {
+      "name": "Cluster Component Security",
+      "categories": [
+        "kcsaComponents"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Security Fundamentals",
+      "categories": [
+        "kcsaFundamentals"
+      ],
+      "size": 44
+    },
+    {
+      "name": "Platform Security & Compliance",
+      "categories": [
+        "kcsaPlatform",
+        "kcsaCompliance"
+      ],
+      "size": 52
+    }
+  ],
+  "config": {
+    "id": "kcsa",
+    "stateCode": "KCSA",
+    "idBase": 57900,
+    "slug": "/kcsa",
+    "landingPath": "/kcsa-practice-test",
+    "name": "KCSA Practice Test",
+    "shortName": "KCSA",
+    "examLabel": "CNCF KCSA",
+    "fullName": "Kubernetes and Cloud Native Security Associate (KCSA)",
+    "questionIdPrefix": "KCSA-",
+    "icon": "shield",
+    "testCount": 4,
+    "questionsPerTest": 50,
+    "passPct": 75,
+    "blueprint": {
+      "kcsaOverview": 7,
+      "kcsaComponents": 11,
+      "kcsaFundamentals": 11,
+      "kcsaThreats": 8,
+      "kcsaPlatform": 8,
+      "kcsaCompliance": 5
+    },
+    "trainingSets": [
+      {
+        "setNumber": 1,
+        "id": 57901,
+        "name": "Security Overview & Threat Model",
+        "categories": [
+          "kcsaOverview",
+          "kcsaThreats"
+        ],
+        "size": 60,
+        "weightLabel": "15 of 50 practice questions"
+      },
+      {
+        "setNumber": 2,
+        "id": 57902,
+        "name": "Cluster Component Security",
+        "categories": [
+          "kcsaComponents"
+        ],
+        "size": 44,
+        "weightLabel": "11 of 50 practice questions"
+      },
+      {
+        "setNumber": 3,
+        "id": 57903,
+        "name": "Security Fundamentals",
+        "categories": [
+          "kcsaFundamentals"
+        ],
+        "size": 44,
+        "weightLabel": "11 of 50 practice questions"
+      },
+      {
+        "setNumber": 4,
+        "id": 57904,
+        "name": "Platform Security & Compliance",
+        "categories": [
+          "kcsaPlatform",
+          "kcsaCompliance"
+        ],
+        "size": 52,
+        "weightLabel": "13 of 50 practice questions"
+      }
+    ],
+    "categoryLabels": {
+      "kcsaOverview": "Cloud Native Security Overview",
+      "kcsaComponents": "Kubernetes Cluster Components",
+      "kcsaFundamentals": "Kubernetes Security Fundamentals",
+      "kcsaThreats": "Kubernetes Threat Model",
+      "kcsaPlatform": "Platform Security",
+      "kcsaCompliance": "Compliance and Security Frameworks"
+    },
+    "copy": {
+      "guestPrompt": "to save your KCSA progress and revisit missed questions",
+      "trainingHeading": "Train by topic",
+      "trainingSub": "Four topic sets covering cloud native security, Kubernetes controls, threat modeling and compliance.",
+      "testsHeading": "Practice tests: 50 questions each",
+      "heroSubs": [
+        "Four training sets, four practice tests. Start with Security Overview & Threat Model.",
+        "Master each topic, then test yourself.",
+        "Keep going. Every topic you master shows up on the tests.",
+        "Review your mistakes, then revisit your weakest topics.",
+        "All eight steps complete. Review your results and the official exam guidance."
+      ],
+      "sourceLine": "Current CNCF KCSA curriculum: 14/22/22/16/16/10 percent across six domains. Original 50-question practice blocks; the real exam has 60 questions in 90 minutes.",
+      "analyticsKey": "kcsa"
+    }
+  }
+}

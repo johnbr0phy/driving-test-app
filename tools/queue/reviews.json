@@ -2101,6 +2101,15 @@
         "findings": 67,
         "notes": "200 exact current items independently answered from shuffled keyless packets; 200/200 agreed with keys. Retained fresh options-only146/200 (73%). Primary-source and full-context coverage200/200; one final surface tag independently resolved as knowledge, no confirmed remaining cues. Semantic review replaced one duplicated objective; shared foundational facts with sibling certifications documented. See tools/kcna/REVIEW.md."
       }
+    ],
+    "kcsa": [
+      {
+        "date": "2026-11-29",
+        "kind": "blind review at build",
+        "findings": 63,
+        "status": "content reviewed; hosted release checks pending",
+        "note": "Exact200: blind198/200,2 disagreements resolved against explicit primary text; options160/200(80%); source/context200/200;0confirmedremainingcues. Changed items independently re-reviewed. See tools/kcsa/REVIEW.md and review-ledger.json."
+      }
     ]
   },
   "pendingReviews": {

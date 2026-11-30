@@ -44,6 +44,36 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  kcsa: {
+  "answer": "The Kubernetes and Cloud Native Security Associate (KCSA) exam has 60 multiple-choice questions in 90 minutes, with a 75% passing score. Its six domains cover cloud native security, cluster components, security fundamentals, threat modeling, platform security and compliance. Tigertest provides 200 original questions in four shorter nonoverlapping 50-question practice blocks, plus four topic training sets.",
+  "rows": [
+    {
+      "label": "Real exam",
+      "value": "60 questions, 90 minutes"
+    },
+    {
+      "label": "Official pass mark",
+      "value": "75%"
+    },
+    {
+      "label": "Practice bank",
+      "value": "200 original questions"
+    },
+    {
+      "label": "Practice tests",
+      "value": "4 nonoverlapping blocks of 50"
+    },
+    {
+      "label": "Training",
+      "value": "4 topic sets; saved progress"
+    }
+  ],
+  "basedOn": "the current CNCF KCSA curriculum and Linux Foundation exam instructions, checked November 29, 2026",
+  "source": {
+    "name": "Linux Foundation / CNCF",
+    "url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/"
+  }
+},
   kcna: {
   "answer": "The Kubernetes and Cloud Native Associate (KCNA) is a CNCF and Linux Foundation certification covering Kubernetes fundamentals, container orchestration, cloud native application delivery and architecture. The real online proctored exam has 60 multiple-choice questions in 90 minutes, with a 75% passing score.",
   "rows": [

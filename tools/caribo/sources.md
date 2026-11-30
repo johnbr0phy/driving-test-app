@@ -99,3 +99,23 @@ All pages fetched 2026-11-30.
 - Insurer-specific limits, sublimits and deductibles in home and commercial wordings.
 - Anything about the exam itself (format facts live in lib/examFacts.ts and the landing only).
 - Life insurance, which the RIB Act excludes.
+
+## Second review, 2026-11-30
+A blind reviewer answered all 200 questions without the key (198 agreed). The two disagreements
+and thirteen noted items were checked against the texts below, re-read 2026-11-30. No key and no
+fact changed.
+- RIB Act s. 18 (7), in the Consolidated Examinee Resource (URL above, fetched 2026-11-30): a
+  Discipline Committee revocation, suspension or restriction "on the grounds of misconduct or
+  incompetence" takes effect immediately even though an appeal is taken, unless the court orders
+  otherwise. One rule for both grounds, so CARIBO-REG-010 stays as keyed.
+- OAP 1 s. 7.4.4, same resource: loss of use due to theft is not covered "until 72 hours after
+  the theft has been reported to us or to the police" (CARIBO-ADM-007 stays).
+- OAP 1 s. 7.3 (no deductible for fire or lightning only; deductibles shared by fault), s. 7.4.3
+  (difference between the two deductibles), s. 1.7.3 (two earlier non-payment notices), s. 3.3.5
+  order for rented automobiles, s. 6 election; Regulation 991 s. 15 para. 12 (referral fees) and
+  s. 16 (8) (trust accounts); RIB Act s. 2 (2) (f) (clerical exemption); Insurance Act s. 149;
+  Guidance 002 and 004; IBC home coverage page and glossary; travel.gc.ca. All as keyed.
+- CARIBO-APO-009 was reworded so the count asked is plainly the notices already given (two).
+- Eleven items had their options rewritten so the key no longer stands out by tone, length or an
+  echo of the stem (REG-005, REG-014, ADM-016, HFO-003, HFO-016, HTE-010, HTE-014, HSP-006,
+  CLI-014, TRV-002, TRV-010). Same facts, same sources.

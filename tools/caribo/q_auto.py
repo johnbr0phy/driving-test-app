@@ -38,10 +38,10 @@ APO = [
      "30 days",
      ["5 days", "10 days", "15 days"],
      "Non-payment notice is 30 days by registered mail, or 10 days if delivered personally, by prepaid courier or electronically with consent. The 15 and 5 day periods apply to other reasons."),
-    ("After how many non-payment notices in one policy term may an insurer cancel without another chance to pay the arrears?",
+    ("An insurer may cancel with no further chance to pay the arrears once it has already given how many non-payment notices in the policy term?",
      "Two",
      ["One", "Three", "Four"],
-     "If two notices of non-payment were already given during the term and a non-payment occurs again, the insurer may cancel on the shorter notice and need not accept late payment."),
+     "If two notices of non-payment were already given during the term and a non-payment occurs again, the insurer need not give another such notice. It may cancel on the shorter notice and need not accept late payment."),
     ("Which activity is not treated as carrying paying passengers under OAP 1?",
      "Sharing the cost of an occasional trip",
      ["Driving for a ride-hailing service", "Operating as a taxicab", "Running sightseeing tours"],
@@ -201,9 +201,9 @@ ADM = [
      ["Past driving convictions", "At-fault accident claims", "A current licence suspension"],
      "O. Reg. 664 bars insurers from considering matters such as credit history, income, occupation, home ownership and not-at-fault claims when issuing, renewing or terminating auto insurance."),
     ("Under the Take-All-Comers Rule, a broker quoting auto insurance must tell the client about the:",
-     "Lowest rate available from its markets",
-     ["Rate of the brokerage's largest market", "Highest-commission option", "Average of all quotes received"],
-     "RIBO Guidance 004 requires brokers to obtain quotes from all available auto markets and disclose the lowest rate available, even when recommending another product."),
+     "Lowest rate among its markets",
+     ["Lowest rate in all of Ontario", "Average rate among its markets", "Average rate in all of Ontario"],
+     "RIBO Guidance 004 requires brokers to obtain quotes from all of their available auto markets and disclose the lowest rate available, even when recommending another product. It does not reach insurers the brokerage does not represent."),
 ]
 
 SECTIONS = [

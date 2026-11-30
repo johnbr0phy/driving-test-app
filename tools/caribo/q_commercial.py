@@ -142,7 +142,7 @@ CLI = [
      "A certificate is a written document stating that insurance is in effect, with a general statement of coverage. It does not change the policy or add insureds."),
     ("Compared with an additional insured, an additional named insured has:",
      "More rights and more responsibilities",
-     ["Fewer rights and no duties", "Coverage for one location only", "Protection only after a claim"],
+     ["More rights and fewer responsibilities", "Fewer rights and more responsibilities", "Fewer rights and fewer responsibilities"],
      "An additional named insured is identified in the declarations and has more rights under the policy than an additional insured, but also more responsibilities."),
     ("Employees use their own cars for company errands. Which policy protects the employer against third-party claims?",
      "Non-owned automobile",

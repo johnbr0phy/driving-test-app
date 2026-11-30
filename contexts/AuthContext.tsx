@@ -191,21 +191,30 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
             const fromGuestPurchase = takeGuestPurchaseSignIn(user.uid);
             const hasExistingData = !fromGuestPurchase && await checkUserHasData(user.uid);
 
-            if (hasExistingData) {
+            if (hasExistingData === null) {
+              // The account could not be read: load it the normal way. The
+              // account wins and is never overwritten; if this read fails
+              // too, the account load notice offers a retry.
+              useStore.setState({ isGuest: false });
+              await loadUserData(user.uid);
+              if (user.photoURL && !useStore.getState().photoURL) {
+                setPhotoURL(user.photoURL);
+              }
+            } else if (hasExistingData) {
               // Show conflict dialog - don't proceed until user chooses
               setAccountConflict({ user, wasGuest });
               return; // Don't set loading to false yet
-            }
+            } else {
+              // No existing data - safe to convert guest to user
+              await convertGuestToUser(user.uid);
 
-            // No existing data - safe to convert guest to user
-            await convertGuestToUser(user.uid);
-
-            // If user has a Google photo and no custom photo is set, use Google photo.
-            // Read from the store, not a render-time copy: the copy was still empty
-            // right after the account loaded (so a custom photo was replaced), and
-            // having it in the deps re-ran this listener and the account load.
-            if (user.photoURL && !useStore.getState().photoURL) {
-              setPhotoURL(user.photoURL);
+              // If user has a Google photo and no custom photo is set, use Google photo.
+              // Read from the store, not a render-time copy: the copy was still empty
+              // right after the account loaded (so a custom photo was replaced), and
+              // having it in the deps re-ran this listener and the account load.
+              if (user.photoURL && !useStore.getState().photoURL) {
+                setPhotoURL(user.photoURL);
+              }
             }
           } else {
             // Load user data from Firestore (normal login)

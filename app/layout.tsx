@@ -14,6 +14,7 @@ import { Providers } from "@/components/Providers";
 import { SuperAmazingFireworks } from "@/components/SuperAmazingFireworks";
 import { NativeAppShell } from "@/components/NativeAppShell";
 import { THEME_INIT_SCRIPT } from "@/contexts/ThemeContext";
+import { STALE_DEPLOY_RELOAD_SCRIPT } from "@/lib/staleDeployReload";
 import { SITE_JSON_LD } from "@/lib/siteSchema";
 import { SITE_URL } from "@/lib/siteUrl";
 import { URL_LANG_INIT_SCRIPT } from "@/lib/urlLanguage";
@@ -107,6 +108,10 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Reloads once when a tab left open across a deploy fails to load
+            an old code chunk (lib/staleDeployReload.ts). First, so it is
+            listening before any chunk loads. */}
+        <script dangerouslySetInnerHTML={{ __html: STALE_DEPLOY_RELOAD_SCRIPT }} />
         {/* Applies the saved colour scheme before first paint so dark-mode
             readers never see a white flash. See contexts/ThemeContext.tsx. */}
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />

@@ -106,15 +106,27 @@ for (const exam of EXAMS_V2) {
   sources[exam.id] = [...landingFile(exam.landingPath), ...dataImports(`lib/v2/banks/${exam.id}.ts`).values()];
 }
 
+// A shallow clone (cloud sessions, CI checkouts) only holds recent history, so
+// git would date every older exam to the clone's oldest commit. There, keep the
+// committed dates and only add exams the file does not have yet.
+const shallow =
+  execFileSync("git", ["rev-parse", "--is-shallow-repository"], { cwd: ROOT, encoding: "utf8" }).trim() === "true";
+const committed: Record<string, string> = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : {};
+if (shallow) console.warn("Shallow clone: keeping every existing landing date, adding only new exams.");
+
 const dates: Record<string, string> = {};
 const missing: string[] = [];
 for (const id of Object.keys(sources).sort()) {
-  const date = lastCommitDate(sources[id]);
+  const date = shallow && committed[id] ? committed[id] : lastCommitDate(sources[id]);
   if (date) dates[id] = date;
   else missing.push(id);
 }
 
-const json = `${JSON.stringify(dates, null, 2)}\n`;
+// In a shallow clone keep the file's own order too, so the diff is only the new exams.
+const ordered = shallow
+  ? Object.fromEntries([...Object.keys(committed).filter((id) => id in dates), ...Object.keys(dates).filter((id) => !(id in committed))].map((id) => [id, dates[id]]))
+  : dates;
+const json = `${JSON.stringify(ordered, null, 2)}\n`;
 
 // Launch dates: existing entries are kept; state variants count in their family.
 const launches: Record<string, string> = existsSync(LAUNCH_OUT) ? JSON.parse(readFileSync(LAUNCH_OUT, "utf8")) : {};
@@ -124,7 +136,7 @@ for (const id of Object.keys(sources)) {
   if (variantIds.has(id) || launches[id]) continue;
   launches[id] = firstAddDate(sources[id]) ?? today;
 }
-const launchJson = `${JSON.stringify(Object.fromEntries(Object.entries(launches).sort(([a], [b]) => a.localeCompare(b))), null, 2)}\n`;
+const launchJson = `${JSON.stringify(shallow ? launches : Object.fromEntries(Object.entries(launches).sort(([a], [b]) => a.localeCompare(b))), null, 2)}\n`;
 if (missing.length) console.warn(`No committed files found for: ${missing.join(", ")} (they fall back to EXAM_LANDINGS_UPDATED_AT)`);
 
 if (process.argv.includes("--check")) {

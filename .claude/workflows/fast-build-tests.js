@@ -113,7 +113,7 @@ For each of these exams in order: ${ready.map((r) => r.id).join(', ')}
 1. npx tsx tools/fastbuild/scaffold.ts tools/next100/<id>/spec.json   (fix the spec and rerun if it reports a problem; never hand-wire what it writes)
 2. Landing screenshots, light and dark (scripts/shoot_landing.js, as the exam-bank skill describes).
 3. Record the review in tools/queue/reviews.json: "<id>": [{"date": "<today>", "kind": "blind review at build", "pr": null, "findings": <n>}] with n from: ${JSON.stringify(ready.map((r) => ({ id: r.id, findings: r.findings })))}
-4. git add the exam's files and commit "<id>: fast build (bank, review fixes, scaffolded wiring)". Then npx tsx scripts/build-landing-dates.ts and commit lib/landingDates.json and lib/examLaunchDates.json.
+4. git add the exam's files and commit "<id>: fast build (bank, review fixes, scaffolded wiring)". Then npx tsx scripts/build-landing-dates.ts and commit lib/landingDates.json and lib/examLaunchDates.json. git diff on those two files must show only the new exams' lines; if it moves other exams' dates, git checkout both files and add the new lines by hand.
 After all exams: npx tsc --noEmit, npm run lint, npm test, bash scripts/automerge-checks.sh. Fix what fails, commit, and git push -u origin ${BRANCH}. Do not open a PR.
 Return a short table: exam, route, bank size, pass mark, findings fixed, and every check run with its result.`,
   { label: 'integrate', phase: 'Integrate', model: BUILD_MODEL })

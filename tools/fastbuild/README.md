@@ -18,4 +18,11 @@ the same wrappers, an equivalent landing and every shared-file entry; `tsc`, lin
 tests passed (the launch-date test after the usual `build-landing-dates.ts` commit), a rerun
 changed nothing, and `build_bank.py` rebuilt the bank byte for byte.
 
+First real run, 2026-11-30 (PR #1112): `mpre` and `foundreading` by fast build beside `adjuster`,
+`caribo` and `plumberjourney` by `/build-tests`. About 22M to 24M tokens processed per test against
+44M to 77M, with the same reviews. Fixed after it: `idBase: "auto"` missed quoted keys (gave a taken
+block); `build-landing-dates.ts` rewrote every exam's date in a shallow clone (it now keeps existing
+dates there); exam notes named a `build.py` that the fast build does not make; BUILDER.md now
+lists the giveaway shapes behind MPRE's 22 rewrites.
+
 Not covered yet: v2 exams, state variants and translated banks (those keep their own tools).

@@ -68,6 +68,20 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "NCBE's About the MPRE, Preparing for the MPRE and MPRE Scores pages and the MPRE Subject Matter Outline, checked November 2026",
     source: { name: "NCBE: Preparing for the MPRE", url: "https://www.ncbex.org/exams/mpre/preparing-mpre" },
   },
+  adjuster: {
+    answer:
+      "There is no single national claims adjuster exam. Each state that licenses adjusters sets its own, and an adjuster whose home state issues no license can pass another state's exam and name it the designated home state. Indiana's Independent Adjuster exam, given by Pearson VUE, has 100 scored questions plus 5 unscored ones in 105 minutes and needs a scaled score of 70. Georgia's Adjuster exam has 100 scored questions plus 5 unscored ones in 2 hours and needs 70% correct. The shared core is insurance terms and policy provisions, homeowners and auto, commercial lines, workers' compensation and adjusting practice, plus each state's own laws.",
+    rows: [
+      { label: "Who sets the exam", value: "Each licensing state; there is no national exam" },
+      { label: "Indiana Independent Adjuster", value: "100 scored + 5 unscored, 105 minutes, scaled 70" },
+      { label: "Georgia Adjuster", value: "100 scored + 5 unscored, 2 hours, 70% correct" },
+      { label: "North Carolina Adjuster", value: "One part, 2 hours 15 minutes, scaled 70" },
+      { label: "Tigertest practice", value: "200 original questions, four 50-question tests" },
+      { label: "Access", value: "Free to start; Premium adds two training sets and two tests" },
+    ],
+    basedOn: "Pearson VUE candidate handbooks and adjuster content outlines for Indiana, Georgia and North Carolina, checked November 30, 2026",
+    source: { name: "Pearson VUE: Indiana Insurance", url: "https://www.pearsonvue.com/us/en/in/insurance.html" },
+  },
   kcsa: {
   "answer": "The Kubernetes and Cloud Native Security Associate (KCSA) exam has 60 multiple-choice questions in 90 minutes, with a 75% passing score. Its six domains cover cloud native security, cluster components, security fundamentals, threat modeling, platform security and compliance. Tigertest provides 200 original questions in four shorter nonoverlapping 50-question practice blocks, plus four topic training sets.",
   "rows": [

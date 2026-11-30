@@ -698,6 +698,20 @@
     --brand-gradient-to: 231 50% 98%;
   }
 
+  /* Claims adjuster (multi-state) borrows the P&C tiger. */
+  [data-theme="adjuster"] {
+    --brand: 308 14% 43%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 308 20% 96%;
+    --brand-hover: 308 14% 37%;
+    --brand-dark: 308 16% 28%;
+    --brand-darker: 308 16% 18%;
+    --brand-muted: 308 16% 74%;
+    --brand-border: 308 16% 80%;
+    --brand-border-light: 308 16% 89%;
+    --brand-gradient-to: 328 20% 96%;
+  }
+
   /* KCSA reuses the existing security tiger. */
   [data-theme="kcsa"] {
     --brand: 49 5% 30%;
@@ -9090,6 +9104,18 @@
     --brand-muted: 176 40% 45%;
     --brand-dark: 176 60% 65%;
     --brand-darker: 176 50% 78%;
+  }
+
+  .dark [data-theme="adjuster"] {
+    --brand: 308 14% 48.4%;
+    --brand-hover: 308 14% 40.4%;
+    --brand-light: 308 20% 13%;
+    --brand-gradient-to: 328 20% 11%;
+    --brand-border-light: 308 16% 24%;
+    --brand-border: 308 16% 34%;
+    --brand-muted: 308 16% 45%;
+    --brand-dark: 308 16% 65%;
+    --brand-darker: 308 16% 78%;
   }
 
   .dark [data-theme="kcsa"] {

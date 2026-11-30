@@ -74,6 +74,7 @@ const BORROWED_SETS: Record<string, string> = {
   mpre: "lsat",
   kcna: "aws",
   kcsa: "secplus",
+  adjuster: "pnc",
   nyctlc: "driving",
   ukwolvph: "driving",
   nccptcpt: "nasm",

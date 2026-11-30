@@ -450,3 +450,4 @@ import "./caribo";
 import "./cia1";
 import "./cfe";
 import "./sphr";
+import "./cmsrn";

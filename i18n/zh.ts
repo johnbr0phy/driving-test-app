@@ -241,6 +241,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cmsrnSafety: "Patient Safety & Infection Prevention",
+    cmsrnMeds: "Medications, Pain, Procedures & Nutrition",
+    cmsrnHolistic: "Holistic Patient Care",
+    cmsrnInterpro: "Elements of Interprofessional Care",
+    cmsrnProfessional: "Professional Concepts",
+    cmsrnTeamwork: "Nursing Teamwork & Collaboration",
     sphrStrategy: "Strategy & HR Planning",
     sphrMetrics: "Business Metrics, Evidence & Risk",
     sphrCulture: "Culture, Change & Federal Law",

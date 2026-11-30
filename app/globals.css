@@ -8475,6 +8475,20 @@
     --brand-gradient-to: 223 40% 96%;
   }
 
+  /* CMSRN Medical-Surgical Nurse theme (US): deep ward teal */
+  [data-theme="cmsrn"] {
+    --brand: 177 65% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 177 40% 96%;
+    --brand-hover: 177 65% 10%;
+    --brand-dark: 177 65% 8%;
+    --brand-darker: 177 60% 5%;
+    --brand-muted: 177 30% 68%;
+    --brand-border: 177 30% 80%;
+    --brand-border-light: 177 25% 90%;
+    --brand-gradient-to: 167 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8521,6 +8535,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cmsrn"] {
+    --brand: 177 65% 31%;
+    --brand-hover: 177 65% 23%;
+    --brand-light: 177 40% 13%;
+    --brand-gradient-to: 167 40% 11%;
+    --brand-border-light: 177 25% 24%;
+    --brand-border: 177 30% 34%;
+    --brand-muted: 177 30% 45%;
+    --brand-dark: 177 65% 65%;
+    --brand-darker: 177 60% 78%;
   }
 
   .dark [data-theme="sphr"] {

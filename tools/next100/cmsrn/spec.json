@@ -1,0 +1,154 @@
+{
+  "id": "cmsrn",
+  "stateCode": "CMSRN",
+  "idBase": "auto",
+  "slug": "/cmsrn",
+  "landingPath": "/cmsrn-practice-test",
+  "bankFile": "data/cmsrn-questions.json",
+  "sourcesDir": "tools/next100/cmsrn",
+  "name": "CMSRN Practice Test",
+  "shortName": "CMSRN",
+  "examLabel": "CMSRN exam",
+  "fullName": "Certified Medical-Surgical Registered Nurse (CMSRN) exam",
+  "questionIdPrefix": "CMSRN-",
+  "icon": "stethoscope",
+  "passPct": 71,
+  "blueprintComment": "MSNCB 2023 CMSRN Exam Blueprint (in use since May 15, 2023; checked 2026-11-30): 125 scored items, Patient/Care Management 40 (32%), Holistic Patient Care 19 (15%), Elements of Interprofessional Care 21 (17%), Professional Concepts 19 (15%), Nursing Teamwork and Collaboration 26 (21%). Scaled to 50 by largest remainder on the item counts: 16, 8, 8, 8, 10. Patient/Care Management is split into two categories by its subdomains (patient safety and infection prevention 9; medication, pain, procedures and nutrition 7). Pass mark is MSNCB's standard score of 95, about 71% correct.",
+  "categories": [
+    { "key": "cmsrnSafety", "label": "Patient Safety & Infection Prevention", "perTest": 9, "segment": "SAF" },
+    { "key": "cmsrnMeds", "label": "Medications, Pain, Procedures & Nutrition", "perTest": 7, "segment": "MED" },
+    { "key": "cmsrnHolistic", "label": "Holistic Patient Care", "perTest": 8, "segment": "HOL" },
+    { "key": "cmsrnInterpro", "label": "Elements of Interprofessional Care", "perTest": 8, "segment": "INT" },
+    { "key": "cmsrnProfessional", "label": "Professional Concepts", "perTest": 8, "segment": "PRO" },
+    { "key": "cmsrnTeamwork", "label": "Nursing Teamwork & Collaboration", "perTest": 10, "segment": "TEA" }
+  ],
+  "trainingSets": [
+    { "name": "Patient Safety & Infection Prevention", "categories": ["cmsrnSafety"] },
+    { "name": "Medications, Pain, Procedures & Nutrition", "categories": ["cmsrnMeds"] },
+    { "name": "Holistic Patient Care", "categories": ["cmsrnHolistic"] },
+    { "name": "Interprofessional Care", "categories": ["cmsrnInterpro"] },
+    { "name": "Professional Concepts", "categories": ["cmsrnProfessional"] },
+    { "name": "Teamwork & Collaboration", "categories": ["cmsrnTeamwork"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CMSRN progress and track every question you miss",
+    "trainingSub": "Six sets that follow the domains of the MSNCB CMSRN exam blueprint, from patient safety and infection prevention to delegation, leadership and disaster planning. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the CMSRN blueprint's proportions, 71% to pass",
+    "heroSubs": [
+      "Six training sets, four practice tests. Start with Patient Safety & Infection Prevention.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CMSRN exam."
+    ],
+    "sourceLine": "Based on the MSNCB 2023 CMSRN Exam Blueprint, CDC guidance, CMS patient rights rules and AHRQ patient safety references. Original questions; follow your facility's policy and your state's nurse practice act."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 177,
+    "saturation": 65,
+    "lightness": 14,
+    "comment": "CMSRN Medical-Surgical Nurse theme (US): deep ward teal"
+  },
+  "mascot": "nclex",
+  "catalog": {
+    "blurb": "Practice for the MSNCB CMSRN medical-surgical nursing certification on the 2023 exam blueprint: patient safety, infection prevention, medication and pain management, holistic care, interprofessional care, professional concepts, delegation and leadership, weighted like the real exam.",
+    "org": "MSNCB · Certified Medical-Surgical Registered Nurse",
+    "group": "Healthcare certification exams",
+    "aliases": "cmsrn certified medical surgical registered nurse med surg certification med-surg nurse exam msncb amsn medical surgical nursing certification medsurg cmsrn practice questions cmsrn review med surg rn certification",
+    "searchCases": [
+      ["cmsrn", "US"],
+      ["med surg certification", "US"],
+      ["medical surgical nurse exam", "US"]
+    ]
+  },
+  "teacherLed": "a CMSRN review course",
+  "facts": {
+    "answer": "The CMSRN exam is the Medical-Surgical Nursing Certification Board (MSNCB) certification exam for registered nurses in medical-surgical practice. It has 150 multiple-choice questions, 125 scored and 25 unscored, with three hours to finish. The passing standard score is 95, which MSNCB says is about 71% correct.",
+    "rows": [
+      { "label": "Questions", "value": "150 multiple choice (125 scored, 25 unscored)" },
+      { "label": "Time", "value": "3 hours" },
+      { "label": "Pass mark", "value": "Standard score of 95, about 71% correct" },
+      { "label": "Delivery", "value": "Pearson VUE test center or OnVUE remote proctoring" },
+      { "label": "Eligibility", "value": "Unencumbered RN license and 2,000 med-surg practice hours in the past 3 years" }
+    ],
+    "basedOn": "the MSNCB CMSRN Certification Handbook (last updated July 2025) and the 2023 CMSRN Exam Blueprint, checked November 2026",
+    "source": {
+      "name": "MSNCB: CMSRN Certification",
+      "url": "https://www.msncb.org/CMSRN/Certification"
+    }
+  },
+  "landing": {
+    "title": "Free CMSRN Practice Test 2026 - Med-Surg Nurse Certification Prep",
+    "metaDescription": "CMSRN practice: 200 original questions on patient safety, infection prevention, medications, holistic care, delegation and leadership. Start free.",
+    "description": "Practice for the MSNCB Certified Medical-Surgical Registered Nurse (CMSRN) exam: 200 original questions across the five domains of the 2023 CMSRN Exam Blueprint, from patient safety, infection prevention, medication and pain management to holistic care, interprofessional care, professional concepts, delegation, leadership and disaster planning. Four 50-question tests in the blueprint's proportions with a 71% pass mark and an explanation on every question.",
+    "keywords": "CMSRN practice test, CMSRN practice questions, med surg certification practice exam, medical surgical nurse certification, MSNCB CMSRN exam prep, CMSRN exam 2026, med-surg nursing certification questions",
+    "currency": "USD",
+    "subtitle": "200 CMSRN questions on the 2023 MSNCB blueprint with a 71% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 CMSRN medical-surgical nursing practice questions",
+      "4 practice tests of 50 questions with a 71% pass mark",
+      "Tests weighted like the MSNCB 2023 CMSRN Exam Blueprint",
+      "6 training sets by blueprint domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Six training sets by blueprint domain, from Patient Safety & Infection Prevention to Teamwork & Collaboration. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the CMSRN blueprint, with a 71% pass mark to match MSNCB's passing standard and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the MSNCB CMSRN Exam Blueprint",
+    "blueprintIntro": "MSNCB publishes how many of the 125 scored questions come from each of five domains of medical-surgical nursing practice, and the practice tests here keep that split in 50 questions. The blueprint is organized by what nurses do, not by body system: patient and care management carries the most questions, followed by teamwork and collaboration.",
+    "contentAreas": [
+      { "name": "Patient/Care Management", "weight": "32% (40 items)" },
+      { "name": "Holistic Patient Care", "weight": "15% (19 items)" },
+      { "name": "Elements of Interprofessional Care", "weight": "17% (21 items)" },
+      { "name": "Professional Concepts", "weight": "15% (19 items)" },
+      { "name": "Nursing Teamwork and Collaboration", "weight": "21% (26 items)" }
+    ],
+    "studyHeading": "How to Pass the CMSRN Exam",
+    "studyTips": [
+      {
+        "title": "Study the blueprint, not the body systems",
+        "body": "The 2023 blueprint asks about patient safety, infection prevention, medication management, care coordination, communication, ethics, delegation and leadership. Read every task statement in Appendix A of the MSNCB handbook and make sure you can explain each one."
+      },
+      {
+        "title": "Know the safety vocabulary",
+        "body": "Root cause analysis, failure mode and effects analysis, just culture, near miss, care bundle, SBAR and medication reconciliation all appear by name in the blueprint. Learn what each one is, when it is used and how it differs from its neighbor."
+      },
+      {
+        "title": "Get delegation exactly right",
+        "body": "Teamwork and collaboration is the second largest domain. Learn the five rights of delegation, what a licensed nurse can never hand off, and who stays accountable. Delegation law differs by state, so know that your nurse practice act has the last word."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you book, so you have room above the passing standard. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "CMSRN Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CMSRN exam and what is the passing score?",
+        "a": "The CMSRN exam has 150 multiple-choice questions. 125 are scored and 25 are unscored questions being tried out for future forms, and you will not know which are which. You have three hours. MSNCB converts your raw score to a standard score, and a standard score of 95, about 71% correct, is required to pass."
+      },
+      {
+        "q": "What does the CMSRN exam cover?",
+        "a": "The 2023 CMSRN Exam Blueprint has five domains: Patient/Care Management 32% (40 scored items), Nursing Teamwork and Collaboration 21% (26), Elements of Interprofessional Care 17% (21), Holistic Patient Care 15% (19) and Professional Concepts 15% (19). The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Who can take the CMSRN exam?",
+        "a": "MSNCB requires a current, unencumbered RN license in the United States, its territories or Canada, and 2,000 hours of practice in a medical-surgical setting within the past three years, as a clinical nurse, manager or educator. International nurses have a separate pathway. Check the MSNCB handbook for the current rules before you apply."
+      },
+      {
+        "q": "Where do I take the CMSRN exam?",
+        "a": "The exam is delivered on computer by Pearson VUE, at a test center or at home through OnVUE remote proctoring. Once your application is approved you have a 90-day test period to schedule and sit the exam. Fees and discounts are set by MSNCB, so check its site for the current amounts."
+      },
+      {
+        "q": "Are these the real CMSRN exam questions?",
+        "a": "No. CMSRN test questions are confidential. Every question here is written by Tigertest from the published 2023 exam blueprint and from primary sources such as CDC infection control guidance, CMS patient rights regulations, the NCSBN and ANA delegation guidelines and AHRQ patient safety references. Tigertest is not affiliated with MSNCB or AMSN. Always follow your own facility's policy and your state's nurse practice act."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your CMSRN?",
+    "ctaText": "Start for free. No account required. 200 questions across all five domains of the blueprint.",
+    "teachClass": "a CMSRN review class",
+    "teachWhat": "nursing practice domains"
+  }
+}

@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cmsrn: {
+    answer:
+      "The CMSRN exam is the Medical-Surgical Nursing Certification Board (MSNCB) certification exam for registered nurses in medical-surgical practice. It has 150 multiple-choice questions, 125 scored and 25 unscored, with three hours to finish. The passing standard score is 95, which MSNCB says is about 71% correct.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice (125 scored, 25 unscored)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "Standard score of 95, about 71% correct" },
+      { label: "Delivery", value: "Pearson VUE test center or OnVUE remote proctoring" },
+      { label: "Eligibility", value: "Unencumbered RN license and 2,000 med-surg practice hours in the past 3 years" },
+    ],
+    basedOn: "the MSNCB CMSRN Certification Handbook (last updated July 2025) and the 2023 CMSRN Exam Blueprint, checked November 2026",
+    source: { name: "MSNCB: CMSRN Certification", url: "https://www.msncb.org/CMSRN/Certification" },
+  },
   sphr: {
     answer:
       "The SPHR (Senior Professional in Human Resources) is HRCI's certification for senior HR leaders who plan strategy and policy under US law. The exam has 115 scored questions plus 25 unscored pretest questions and allows 2 hours and 30 minutes, at a Pearson VUE test center or online through OnVUE. HRCI reports a scaled score, and 500 is needed to pass.",

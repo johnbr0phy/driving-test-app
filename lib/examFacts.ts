@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nzsitesafe: {
+    answer:
+      "The Site Safe Foundation Passport - Building Construction is a half-day health and safety course for people new to New Zealand construction sites. It ends with a short multiple-choice Review of Understanding, and people who complete it receive a Site Safety Card with the green foundation indicator, valid for two years. Site Safe publishes no question count or pass mark for the review.",
+    rows: [
+      { label: "Format", value: "Half-day course with a multiple-choice Review of Understanding" },
+      { label: "Delivery", value: "Classroom, online or VR" },
+      { label: "Card", value: "Site Safety Card (green foundation indicator), valid 2 years" },
+      { label: "Pass mark", value: "Not published by Site Safe; the 80% line here is Tigertest's target" },
+    ],
+    basedOn: "Site Safe's Foundation Passport - Building Construction course page, checked November 2026",
+    source: { name: "Site Safe: Foundation Passport - Building Construction", url: "https://www.sitesafe.org.nz/training/course/passport-building-construction/" },
+  },
   bloodborne: {
     answer:
       "Bloodborne pathogens training is required by OSHA's standard 29 CFR 1910.1030 for every employee with occupational exposure to blood or other potentially infectious materials. It is given at initial assignment and at least once a year, during working hours and at no cost. OSHA sets no exam, question count or pass mark; any test is set by the employer or the training provider.",

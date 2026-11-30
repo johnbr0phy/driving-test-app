@@ -241,6 +241,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ssPersonal: "Keeping Yourself Healthy & Safe",
+    ssHazards: "Hazards, Risks & Controls",
+    ssLegal: "Legal Responsibilities",
+    ssMental: "Mental Health & Fatigue",
+    ssPractice: "Safe Practices & Self-Inspections",
+    ssRiskTaking: "Risk-Taking & Injuries",
+    ssNoiseHandling: "Noise & Manual Handling",
+    ssPlant: "Mobile Plant & Equipment",
     bbpDisease: "Bloodborne Diseases & Transmission",
     bbpScope: "The Standard, Definitions & Exposure Control Plan",
     bbpControls: "Universal Precautions & Work Controls",

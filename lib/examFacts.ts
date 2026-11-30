@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caribo: {
+    answer:
+      "The RIBO Level 1 Entry-Level Broker Exam is the first step to a general insurance broker licence in Ontario. The Registered Insurance Brokers of Ontario states that it runs three hours and has 100 multiple-choice questions: general insurance and industry knowledge 25, personal lines automobile 25, personal lines habitational 25, commercial lines 20 and travel health 5. A passing grade requires at least 75%.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice; RIBO adds that 15 piloted questions do not count" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "At least 75%" },
+      { label: "Content", value: "General 25, Automobile 25, Habitational 25, Commercial 20, Travel 5" },
+      { label: "Exam providers", value: "Insurance Brokers Association of Ontario; Insurance Institute of Ontario" },
+      { label: "Retakes", value: "Two attempts per provider, then an 8-month wait" },
+      { label: "Access", value: "Free to start; Premium adds the other two training sets and two practice tests" },
+    ],
+    basedOn: "RIBO's Level 1 Entry-Level Broker Exam page and its Level 1 Competency Profile and Blueprint (effective January 1, 2025), checked November 30, 2026",
+    source: { name: "RIBO: Level 1 Entry-Level Broker Exam", url: "https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/" },
+  },
   kcsa: {
   "answer": "The Kubernetes and Cloud Native Security Associate (KCSA) exam has 60 multiple-choice questions in 90 minutes, with a 75% passing score. Its six domains cover cloud native security, cluster components, security fundamentals, threat modeling, platform security and compliance. Tigertest provides 200 original questions in four shorter nonoverlapping 50-question practice blocks, plus four topic training sets.",
   "rows": [

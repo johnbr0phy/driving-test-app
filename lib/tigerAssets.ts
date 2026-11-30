@@ -71,6 +71,7 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  */
 const BORROWED_SETS: Record<string, string> = {
   kcna: "aws",
+  caribo: "pnc",
   kcsa: "secplus",
   nyctlc: "driving",
   ukwolvph: "driving",

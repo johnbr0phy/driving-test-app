@@ -10,7 +10,7 @@ Q = [
  "Pure risk", ["Speculative risk", "Market risk", "Wagering risk"],
  "A pure risk has only two outcomes, loss or no loss. Speculative risk carries a chance of gain, so insurers do not cover it."),
 ("Who has an insurable interest in a financed office building?",
- "Both owner and mortgagee", ["Owner only", "Mortgagee only", "Any adjoining landowner"],
+ "Owner and mortgagee", ["Owner and adjoining landowners", "Mortgagee and its appraiser", "Owner alone, until default"],
  "Anyone who would suffer a financial loss if the property were damaged has an insurable interest, so the owner and the lender each have one, to the extent of their stake."),
 ("Hail breaks a store's skylight, and rain then ruins stock before repairs. The store's lost sales while closed are:",
  "An indirect loss", ["A direct loss", "A liability loss", "A speculative loss"],

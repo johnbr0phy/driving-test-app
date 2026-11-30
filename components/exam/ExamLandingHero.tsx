@@ -14,6 +14,7 @@ export { ExamLandingCTA } from "@/components/exam/ExamLandingHeroClient";
 // SampleQuestionsV2, which every v2 landing renders.
 export function ExamLandingHero({
   tryQuestion = true,
+  tryFrom,
   ...props
 }: {
   dashboardHref: string;
@@ -23,8 +24,10 @@ export function ExamLandingHero({
   lang?: Language;
   /** False where set 1 is not the right place to land (state versions). */
   tryQuestion?: boolean;
+  /** A state version: its exam id (its URL resolves to the family) and its state, so the try card asks about that state's law. */
+  tryFrom?: { examId: string; mention: string };
 }) {
-  const q = tryQuestion ? pickLandingTryQuestion(props.dashboardHref, props.lang) : null;
+  const q = tryQuestion ? pickLandingTryQuestion(props.dashboardHref, props.lang, tryFrom) : null;
   const rich: TryRichNodes | undefined = q?.rich
     ? {
         stem: <RichTextStatic text={q.stem} />,

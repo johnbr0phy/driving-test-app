@@ -176,12 +176,13 @@ const COPY = {
 };
 type CopyLang = keyof typeof COPY;
 
-function useStartCta(dashboardHref: string, lang?: Language) {
+// `examId`: the exact exam where the URL resolves to a family (a state version).
+function useStartCta(dashboardHref: string, lang?: Language, examId?: string) {
   const { user, loading } = useAuth();
   const { setLanguage } = useTranslation();
   const isGuest = useStore((state) => state.isGuest);
   const startGuestSession = useStore((state) => state.startGuestSession);
-  const started = useExamStarted(getExamByPath(dashboardHref)?.id ?? "");
+  const started = useExamStarted(examId ?? getExamByPath(dashboardHref)?.id ?? "");
   const hasSession = (!!user || isGuest) && started;
   const onStart = () => {
     if (lang) setLanguage(lang);
@@ -212,7 +213,7 @@ export function ExamLandingHeroClient({
   /** Server-drawn rich text for a v2 question with markup or KaTeX. */
   tryRich?: TryRichNodes;
 }) {
-  const { hasSession, user, loading, onStart, copy } = useStartCta(dashboardHref, lang);
+  const { hasSession, user, loading, onStart, copy } = useStartCta(dashboardHref, lang, tryQuestion?.examId);
   // Answering the try card starts a guest session, which would turn
   // "Start practicing" into "Go to Dashboard" and shift the page while the
   // visitor reads. Hold the label it had when they answered.
@@ -224,7 +225,7 @@ export function ExamLandingHeroClient({
   const markExamStarted = useStore((state) => state.markExamStarted);
   const hold = () => {
     setHeldLabel((h) => h ?? label);
-    const id = getExamByPath(dashboardHref)?.id;
+    const id = tryQuestion?.examId ?? getExamByPath(dashboardHref)?.id;
     if (id) markExamStarted(id);
   };
   const startPill = (offerResume = false) => (

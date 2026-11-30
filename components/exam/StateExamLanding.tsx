@@ -139,7 +139,8 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             shortName={variant.shortName}
             subtitle={`${variant.questionsPerTest} questions checked against ${state} law and weighted like the state exam. Free to start, no account needed.`}
             shots={shots}
-            tryQuestion={false}
+            // A question on this state's own law, from the state version's free sets.
+            tryFrom={{ examId: variant.id, mention: state }}
           />
         </div>
       </div>

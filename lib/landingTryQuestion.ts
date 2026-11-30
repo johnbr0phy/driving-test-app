@@ -1,5 +1,5 @@
 import { getExamTrainingSetQuestions } from "@/lib/examTestGenerator";
-import { examBaseLanguage, examSetId, getExamByPath, localizeExam, trainingParts } from "@/lib/exams";
+import { examBaseLanguage, examSetId, getExamById, getExamByPath, localizeExam, trainingParts } from "@/lib/exams";
 import { getExamRoutes } from "@/lib/examRoutes";
 import { getSignIdForQuestion } from "@/lib/signImages";
 import { lockedTrainingParts } from "@/lib/examLocks";
@@ -180,8 +180,15 @@ const TRICKY_STEM = /\b(not|except|least|never|false|incorrect|untrue)\b/i;
 /** How many characters of length trick wording costs a candidate. */
 const TRICKY_PENALTY = 150;
 
-export function pickLandingTryQuestion(dashboardHref: string, lang?: Language): LandingTryQuestion | null {
-  const base = getExamByPath(dashboardHref);
+/**
+ * `opts.examId`: the exact exam, for a state version, whose URL resolves to
+ * its family. `opts.mention`: prefer questions whose stem names this (a state
+ * landing passes the state, so the card asks about that state's own law);
+ * falls back to any question when none in the free sets does.
+ */
+export function pickLandingTryQuestion(dashboardHref: string, lang?: Language, opts: { examId?: string; mention?: string } = {}): LandingTryQuestion | null {
+  const { mention } = opts;
+  const base = (opts.examId ? getExamById(opts.examId) : undefined) ?? getExamByPath(dashboardHref);
   if (!base) return pickV2(dashboardHref, lang);
   const language = lang ?? examBaseLanguage(base);
   const exam = localizeExam(base, language);
@@ -209,6 +216,7 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: Language): 
       if (!pool.length && def === sets[0] && part.part === 1) return null;
       for (const x of pool) {
         if (getSignIdForQuestion(x.questionId) || hasPositionDependentAnswers(x) || !x.explanation || !x.optionD) continue;
+        if (mention && !x.question.includes(mention)) continue;
         const len = x.question.length + x.optionA.length + x.optionB.length + x.optionC.length + x.optionD.length;
         const score = len + (PASSAGE_STEM.test(x.question) ? 100_000 : 0) + (TRICKY_STEM.test(x.question) ? TRICKY_PENALTY : 0);
         if (!best || score < best.score) best = { q: x, setNumber: def.setNumber, part: partNo, score, len };
@@ -216,7 +224,7 @@ export function pickLandingTryQuestion(dashboardHref: string, lang?: Language): 
     }
     if (best && best.score <= TRY_FITS_CHARS) break;
   }
-  if (!best) return null;
+  if (!best) return mention ? pickLandingTryQuestion(dashboardHref, lang, { examId: opts.examId }) : null;
   const { q, setNumber, part } = best;
   const bank = [q.optionA, q.optionB, q.optionC, q.optionD];
   const key = Math.max(0, LETTERS.indexOf(q.correctAnswer as (typeof LETTERS)[number]));

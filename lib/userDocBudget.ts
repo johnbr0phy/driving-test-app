@@ -21,7 +21,7 @@
 export const FIRESTORE_DOC_LIMIT = 1_048_576;
 // Room for the fields this write does not carry (subscription, createdAt,
 // unsubscribed and other server-owned fields) and for estimate error.
-export const USER_DOC_BUDGET = 900_000;
+export const USER_DOC_BUDGET = 700_000;
 
 /** Firestore's own size rules: string = UTF-8 bytes + 1, number = 8,
  *  boolean and null = 1, map = sum of (key bytes + 1 + value), array = sum. */

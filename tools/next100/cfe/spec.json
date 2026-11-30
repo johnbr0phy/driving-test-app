@@ -1,0 +1,322 @@
+{
+  "id": "cfe",
+  "stateCode": "CFE",
+  "idBase": "auto",
+  "slug": "/cfe",
+  "landingPath": "/cfe-practice-test",
+  "bankFile": "data/cfe-questions.json",
+  "sourcesDir": "tools/next100/cfe",
+  "name": "CFE Practice Test",
+  "shortName": "CFE",
+  "examLabel": "CFE Exam",
+  "fullName": "Certified Fraud Examiner (CFE) Exam",
+  "questionIdPrefix": "CFE-",
+  "icon": "shield",
+  "passPct": 75,
+  "blueprintComment": "ACFE CFE Exam Content Outline, last updated May 2026 (acfe.com; checked 2026-11-30): three sections with a question count per domain, 310 questions in all (Fraud Schemes and Financial Crimes 120, Fraud Investigations and Legal Issues 120, Fraud Prevention and Deterrence 70). The 44 domains are grouped into 17 categories by adjacent domains: accounting and financial statement fraud 12, asset misappropriation 24, corruption, procurement and public sector 20, data theft, identity, payment and cyberfraud 24, financial institution, money laundering and securities 18, insurance, health care, consumer, bankruptcy and tax 22, planning and investigation law 17, fraud law and evidence principles 16, collecting evidence and data analysis 19, sources and tracing 13, interviews, covert operations and reports 28, legal system, prosecutions, non-criminal actions and testifying 27, financial crime and governance 13, management and auditors 12, prevention programs 11, risk assessment and management 24, ethics 10. Scaled from 310 to 50 by largest remainder: 2, 4, 3, 4, 3, 3, 3, 3, 3, 2, 4, 4, 2, 2, 2, 4, 2. The real exam is three separately timed sections, each needing 75%; the practice tests mix all three.",
+  "categories": [
+    {
+      "key": "cfeAccounting",
+      "label": "Accounting & Financial Statement Fraud",
+      "perTest": 2,
+      "segment": "ACC"
+    },
+    {
+      "key": "cfeAssetMisapp",
+      "label": "Asset Misappropriation",
+      "perTest": 4,
+      "segment": "AST"
+    },
+    {
+      "key": "cfeCorruption",
+      "label": "Corruption, Procurement & Public Sector Fraud",
+      "perTest": 3,
+      "segment": "COR"
+    },
+    {
+      "key": "cfeCyber",
+      "label": "Data Theft, Identity, Payment & Cyberfraud",
+      "perTest": 4,
+      "segment": "CYB"
+    },
+    {
+      "key": "cfeFinancial",
+      "label": "Bank Fraud, Money Laundering & Securities",
+      "perTest": 3,
+      "segment": "FIN"
+    },
+    {
+      "key": "cfeConsumer",
+      "label": "Insurance, Health Care, Consumer, Bankruptcy & Tax Fraud",
+      "perTest": 3,
+      "segment": "CON"
+    },
+    {
+      "key": "cfePlanning",
+      "label": "Planning an Examination & Investigation Law",
+      "perTest": 3,
+      "segment": "PLN"
+    },
+    {
+      "key": "cfeLawEvidence",
+      "label": "Fraud Law & Principles of Evidence",
+      "perTest": 3,
+      "segment": "LAW"
+    },
+    {
+      "key": "cfeEvidence",
+      "label": "Collecting Evidence & Data Analysis",
+      "perTest": 3,
+      "segment": "EVD"
+    },
+    {
+      "key": "cfeTracing",
+      "label": "Sources of Information & Tracing Assets",
+      "perTest": 2,
+      "segment": "TRC"
+    },
+    {
+      "key": "cfeInterview",
+      "label": "Interviews, Covert Operations & Reports",
+      "perTest": 4,
+      "segment": "INT"
+    },
+    {
+      "key": "cfeLegal",
+      "label": "Legal System, Prosecutions, Civil Actions & Testifying",
+      "perTest": 4,
+      "segment": "LEG"
+    },
+    {
+      "key": "cfeCrime",
+      "label": "Understanding Financial Crime & Corporate Governance",
+      "perTest": 2,
+      "segment": "CRM"
+    },
+    {
+      "key": "cfeAudit",
+      "label": "Management & Auditor Responsibilities",
+      "perTest": 2,
+      "segment": "AUD"
+    },
+    {
+      "key": "cfePrevention",
+      "label": "Fraud Prevention Programs",
+      "perTest": 2,
+      "segment": "PRV"
+    },
+    {
+      "key": "cfeRisk",
+      "label": "Fraud Risk Assessment & Management",
+      "perTest": 4,
+      "segment": "RSK"
+    },
+    {
+      "key": "cfeEthics",
+      "label": "Ethics for Fraud Examiners",
+      "perTest": 2,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Accounting, Asset Theft & Corruption",
+      "categories": [
+        "cfeAccounting",
+        "cfeAssetMisapp",
+        "cfeCorruption"
+      ]
+    },
+    {
+      "name": "Cyber, Financial & Consumer Fraud",
+      "categories": [
+        "cfeCyber",
+        "cfeFinancial",
+        "cfeConsumer"
+      ]
+    },
+    {
+      "name": "Planning, Law & Evidence",
+      "categories": [
+        "cfePlanning",
+        "cfeLawEvidence",
+        "cfeEvidence"
+      ]
+    },
+    {
+      "name": "Tracing, Interviews & Legal Proceedings",
+      "categories": [
+        "cfeTracing",
+        "cfeInterview",
+        "cfeLegal"
+      ]
+    },
+    {
+      "name": "Fraud Prevention & Deterrence",
+      "categories": [
+        "cfeCrime",
+        "cfeAudit",
+        "cfePrevention",
+        "cfeRisk",
+        "cfeEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CFE Exam progress and track every question you miss",
+    "trainingSub": "Five sets that follow the three sections of the ACFE's CFE Exam Content Outline, from fraud schemes and financial crimes through investigations and legal issues to fraud prevention and ethics. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the CFE outline's proportions, 75% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Accounting, Asset Theft & Corruption.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the CFE Exam."
+    ],
+    "sourceLine": "Based on the ACFE's CFE Exam Content Outline (May 2026), the ACFE Code of Professional Ethics and CFE Code of Professional Standards, the COSO/ACFE Fraud Risk Management Guide and the laws the outline names. Original questions; laws differ by country."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 164,
+    "saturation": 83,
+    "lightness": 10,
+    "comment": "CFE Certified Fraud Examiner theme (global): deep ledger green"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "Practice for the ACFE's Certified Fraud Examiner exam: asset misappropriation, corruption, money laundering and cyberfraud schemes, evidence, interviews and legal proceedings, fraud risk assessment and the ACFE ethics code, weighted like the three sections of the CFE Exam Content Outline with the 75% pass mark.",
+    "org": "ACFE · Certified Fraud Examiner Exam",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "cfe certified fraud examiner exam acfe cfe exam fraud examiner certification fraud examination test forensic accounting certification fraud investigator exam anti-fraud certification cfe exam questions fraud schemes and financial crimes fraud investigations and legal issues fraud prevention and deterrence association of certified fraud examiners",
+    "searchCases": [
+      [
+        "cfe",
+        "GLOBAL"
+      ],
+      [
+        "fraud examiner",
+        "GLOBAL"
+      ],
+      [
+        "certified fraud examiner",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The CFE Exam is the Association of Certified Fraud Examiners' test for the Certified Fraud Examiner credential. It has three separately timed multiple-choice sections: Fraud Schemes and Financial Crimes (120 questions, 2.5 hours), Fraud Investigations and Legal Issues (120 questions, 2.5 hours) and Fraud Prevention and Deterrence (70 questions, 1.5 hours). You must answer at least 75% of the questions in each section correctly.",
+    "rows": [
+      {
+        "label": "Sections",
+        "value": "3, each a separate timed exam"
+      },
+      {
+        "label": "Questions",
+        "value": "120 + 120 + 70 multiple choice (310 in all)"
+      },
+      {
+        "label": "Time",
+        "value": "2.5 hours, 2.5 hours and 1.5 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75% in each section"
+      },
+      {
+        "label": "Delivery",
+        "value": "On computer, live-proctored by Prometric, remotely or at a test center"
+      },
+      {
+        "label": "Attempts",
+        "value": "Up to 5 per section"
+      }
+    ],
+    "basedOn": "the ACFE's CFE Credential Exam Candidate Handbook (June 2026) and CFE Exam Content Outline (May 2026), checked November 2026",
+    "source": {
+      "name": "ACFE: CFE Exam Content Outline",
+      "url": "https://www.acfe.com/cfe-credential/about-the-cfe-exam/exam-blueprint"
+    }
+  },
+  "landing": {
+    "title": "Free CFE Practice Test 2026 - Certified Fraud Examiner Exam Prep",
+    "metaDescription": "CFE Exam practice: 200 original questions on fraud schemes, investigations, legal issues, fraud prevention and ethics, weighted like the ACFE outline. Start free.",
+    "description": "Practice for the ACFE's Certified Fraud Examiner (CFE) Exam: 200 original questions across the three sections of the May 2026 CFE Exam Content Outline, from asset misappropriation, corruption, money laundering and cyberfraud to evidence, interviews, legal proceedings, fraud risk assessment and the ACFE Code of Professional Ethics. Four 50-question tests in the outline's proportions with the 75% pass mark and an explanation on every question.",
+    "keywords": "CFE practice test, CFE exam questions, certified fraud examiner practice exam, ACFE CFE exam prep, fraud examiner exam 2026, CFE exam practice questions, fraud schemes and financial crimes, fraud prevention and deterrence",
+    "currency": "USD",
+    "subtitle": "200 fraud examination questions weighted like the ACFE outline, with the real 75% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 original CFE Exam practice questions",
+      "4 practice tests of 50 questions with the 75% pass mark",
+      "Tests weighted like the ACFE's CFE Exam Content Outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Accounting, Asset Theft & Corruption to Fraud Prevention & Deterrence. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the ACFE's outline across all three sections, with the same 75% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CFE Exam Content Outline",
+    "blueprintIntro": "The ACFE publishes how many questions come from each domain of the three exam sections, 310 in all, and the practice tests here keep that split in 50 questions. The two 120-question sections on fraud schemes and on investigations and legal issues carry the most weight, and fraud risk assessment is the largest single domain of the third.",
+    "contentAreas": [
+      {
+        "name": "Section 1. Fraud Schemes and Financial Crimes (20 domains)",
+        "weight": "120 of 310"
+      },
+      {
+        "name": "Section 2. Fraud Investigations and Legal Issues (16 domains)",
+        "weight": "120 of 310"
+      },
+      {
+        "name": "Section 3. Fraud Prevention and Deterrence (8 domains)",
+        "weight": "70 of 310"
+      }
+    ],
+    "studyHeading": "How to Pass the CFE Exam",
+    "studyTips": [
+      {
+        "title": "Learn the scheme, the control and the red flag together",
+        "body": "The outline asks you to describe each scheme and to recognize how it is prevented and detected. For skimming, billing, payroll, corruption and procurement schemes, pair every scheme with the control that stops it and the test that finds it."
+      },
+      {
+        "title": "Keep criminal and civil procedure apart",
+        "body": "Know which standard of proof applies where, what happens at each stage of a prosecution and a lawsuit, and how privileges, chain of custody and authentication decide whether evidence is admitted. The outline covers both common law and civil law systems, so learn the idea before any one country's detail."
+      },
+      {
+        "title": "Know the interview in order",
+        "body": "Planning, rapport, informational questions, assessing behavior against a baseline, then the steps of an admission-seeking interview and the signed statement. Many questions ask which step comes next or which type of question fits."
+      },
+      {
+        "title": "Treat each section as its own exam",
+        "body": "You need 75% in every section, so a strong section cannot carry a weak one. Tigertest tracks your accuracy by topic: drill the questions you missed and retrain your weakest set before you sit that section."
+      }
+    ],
+    "faqHeading": "CFE Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the CFE Exam?",
+        "a": "The ACFE's candidate handbook says you must correctly answer at least 75 percent of the questions in each section. The three sections are scored separately, so you need 75 percent in each one, not on average. The practice tests here use the same 75 percent line."
+      },
+      {
+        "q": "How many questions are on the CFE Exam?",
+        "a": "The exam has three sections, each a separate timed multiple-choice exam: Fraud Schemes and Financial Crimes with 120 questions in 2.5 hours, Fraud Investigations and Legal Issues with 120 questions in 2.5 hours, and Fraud Prevention and Deterrence with 70 questions in 1.5 hours. It is taken without reference materials, on computer, live-proctored by Prometric either remotely or at a test center."
+      },
+      {
+        "q": "Did the CFE Exam change from four sections to three?",
+        "a": "Yes. Older ACFE pages and study materials describe four sections (Financial Transactions and Fraud Schemes, Law, Investigation, and Fraud Prevention and Deterrence). The current handbook and the content outline updated in May 2026 have three, with law and investigation combined into Fraud Investigations and Legal Issues. These practice questions follow the current three-section outline."
+      },
+      {
+        "q": "What does the CFE Exam cover?",
+        "a": "Section 1 covers accounting concepts and schemes from asset misappropriation, corruption and financial statement fraud to money laundering, cyberfraud, securities, insurance, health care, bankruptcy, tax and procurement fraud. Section 2 covers planning an examination, evidence, digital forensics, data analysis, tracing assets, interviews, report writing and criminal and civil proceedings. Section 3 covers why fraud happens, corporate governance, management and auditor responsibilities, prevention programs, fraud risk assessment and management, and ethics."
+      },
+      {
+        "q": "How many times can I take a section of the CFE Exam?",
+        "a": "The handbook allows up to five attempts at each section, with a 30-day wait after the third attempt. Fees, eligibility points and deadlines are set by the ACFE and change, so check the current candidate handbook before you apply."
+      },
+      {
+        "q": "Are these the real CFE Exam questions?",
+        "a": "No. Every question here is written by Tigertest from the ACFE's published content outline, its ethics code and professional standards, the Fraud Risk Management Guide and the laws and standards the outline names. The ACFE says all exam content originates from its Fraud Examiners Manual, so use these questions beside the manual, not instead of it. Tigertest is not affiliated with the ACFE."
+      }
+    ],
+    "ctaHeading": "Ready to Practice for the CFE Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across all three sections of the outline."
+  }
+}

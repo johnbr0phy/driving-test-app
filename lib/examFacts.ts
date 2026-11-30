@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cfe: {
+    answer:
+      "The CFE Exam is the Association of Certified Fraud Examiners' test for the Certified Fraud Examiner credential. It has three separately timed multiple-choice sections: Fraud Schemes and Financial Crimes (120 questions, 2.5 hours), Fraud Investigations and Legal Issues (120 questions, 2.5 hours) and Fraud Prevention and Deterrence (70 questions, 1.5 hours). You must answer at least 75% of the questions in each section correctly.",
+    rows: [
+      { label: "Sections", value: "3, each a separate timed exam" },
+      { label: "Questions", value: "120 + 120 + 70 multiple choice (310 in all)" },
+      { label: "Time", value: "2.5 hours, 2.5 hours and 1.5 hours" },
+      { label: "Pass mark", value: "75% in each section" },
+      { label: "Delivery", value: "On computer, live-proctored by Prometric, remotely or at a test center" },
+      { label: "Attempts", value: "Up to 5 per section" },
+    ],
+    basedOn: "the ACFE's CFE Credential Exam Candidate Handbook (June 2026) and CFE Exam Content Outline (May 2026), checked November 2026",
+    source: { name: "ACFE: CFE Exam Content Outline", url: "https://www.acfe.com/cfe-credential/about-the-cfe-exam/exam-blueprint" },
+  },
   cia1: {
     answer:
       "CIA Part 1, Internal Audit Fundamentals, is the first of the three parts of The IIA's Certified Internal Auditor exam. It has 125 questions and a time limit of 150 minutes, and is taken on computer at a Pearson VUE test center. Scores are reported on a scale of 250 to 750 and 600 or higher is a pass.",

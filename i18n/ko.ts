@@ -241,6 +241,23 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cfeAccounting: "Accounting & Financial Statement Fraud",
+    cfeAssetMisapp: "Asset Misappropriation",
+    cfeCorruption: "Corruption, Procurement & Public Sector Fraud",
+    cfeCyber: "Data Theft, Identity, Payment & Cyberfraud",
+    cfeFinancial: "Bank Fraud, Money Laundering & Securities",
+    cfeConsumer: "Insurance, Health Care, Consumer, Bankruptcy & Tax Fraud",
+    cfePlanning: "Planning an Examination & Investigation Law",
+    cfeLawEvidence: "Fraud Law & Principles of Evidence",
+    cfeEvidence: "Collecting Evidence & Data Analysis",
+    cfeTracing: "Sources of Information & Tracing Assets",
+    cfeInterview: "Interviews, Covert Operations & Reports",
+    cfeLegal: "Legal System, Prosecutions, Civil Actions & Testifying",
+    cfeCrime: "Understanding Financial Crime & Corporate Governance",
+    cfeAudit: "Management & Auditor Responsibilities",
+    cfePrevention: "Fraud Prevention Programs",
+    cfeRisk: "Fraud Risk Assessment & Management",
+    cfeEthics: "Ethics for Fraud Examiners",
     cia1Foundations: "Purpose, Mandate & Charter",
     cia1Services: "Services, Independence & Three Lines",
     cia1Integrity: "Integrity & Objectivity",

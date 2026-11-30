@@ -8447,6 +8447,20 @@
     --brand-gradient-to: 146 40% 96%;
   }
 
+  /* CFE Certified Fraud Examiner theme (global): deep ledger green */
+  [data-theme="cfe"] {
+    --brand: 164 83% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 164 40% 96%;
+    --brand-hover: 164 83% 6%;
+    --brand-dark: 164 83% 5%;
+    --brand-darker: 164 78% 4%;
+    --brand-muted: 164 30% 68%;
+    --brand-border: 164 30% 80%;
+    --brand-border-light: 164 25% 90%;
+    --brand-gradient-to: 154 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8493,6 +8507,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cfe"] {
+    --brand: 164 83% 28.5%;
+    --brand-hover: 164 83% 20.5%;
+    --brand-light: 164 40% 13%;
+    --brand-gradient-to: 154 40% 11%;
+    --brand-border-light: 164 25% 24%;
+    --brand-border: 164 30% 34%;
+    --brand-muted: 164 30% 45%;
+    --brand-dark: 164 83% 65%;
+    --brand-darker: 164 78% 78%;
   }
 
   .dark [data-theme="cia1"] {

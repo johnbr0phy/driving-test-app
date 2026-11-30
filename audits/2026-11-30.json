@@ -1,0 +1,459 @@
+{
+ "runId": "2026-11-30-76b13a",
+ "at": "2026-11-30T19:26:56.431Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 86
+ },
+ "checked": 43,
+ "blindChecked": 43,
+ "disagreements": 13,
+ "adjudicated": 43,
+ "findings": [
+  {
+   "examId": "afpsat",
+   "questionId": "AFPSAT-GRM-011",
+   "file": "data/afpsat-questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 153 answers, 34% correct; option A (bank order) is the most picked wrong answer at 30%. Flags: splitAnswer. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "C"
+   ],
+   "blind": {
+    "answer": [
+     "C"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": ""
+   },
+   "disagreed": false,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [
+     "A",
+     "C"
+    ],
+    "reason": "C is the usual choice in modern English: when ‘to’ is a preposition after ‘accustomed,’ it can take an -ing form. But the less common infinitive construction is also attested, especially in older or formal English, as in ‘He was accustomed to rise early.’ That makes A defensible and the explanation too absolute.",
+    "fix": "Replace A) ‘to wake’ with A) ‘wake’ and keep C as the key. Replace the explanation with: ‘In “accustomed to waking early,” “to” is a preposition, and “waking early” is its complement.’"
+   },
+   "signalExamId": "afpsat",
+   "n": 153
+  },
+  {
+   "examId": "afpsat",
+   "questionId": "AFPSAT-GRM-024",
+   "file": "data/afpsat-questions.json",
+   "trigger": [
+    "stats"
+   ],
+   "notes": [
+    "Answer statistics: 127 answers, 36% correct, 100% among strong students; option A (bank order) is the most picked wrong answer at 37%. Flags: splitAnswer. A hard question also looks like this, so the statistics alone do not show the key is wrong."
+   ],
+   "key": [
+    "D"
+   ],
+   "blind": {
+    "answer": [
+     "D"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [
+     "A"
+    ],
+    "problem": "D is the expected textbook answer. A is also grammatical if the report is made on the same day and the briefing is still in the future. The question does not specify when the report is made."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [
+     "A",
+     "D"
+    ],
+    "reason": "D uses the standard reported-speech backshift from “will” to “would” and refers to the day after the captain spoke as “the next day.” But backshift is not obligatory when the event is still in the future, and “tomorrow” can stay unchanged if the report is made on the same day. The stem does not specify when the report is made, so A is also defensible.",
+    "fix": "Replace the stem with: “On Monday, the captain said, ‘I will brief the team tomorrow.’ You are reporting his words on Wednesday. Which sentence correctly reports what he said?” Keep D as the key. Replace the explanation with: “The captain’s ‘I’ becomes ‘he.’ The briefing was future when the captain spoke, so the report uses ‘would.’ ‘The next day’ refers to Tuesday, the day after he spoke; ‘tomorrow’ in a Wednesday report would mean Thursday.”"
+   },
+   "signalExamId": "afpsat",
+   "n": 127
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-RUL-009",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "A"
+    ],
+    "confidence": "medium",
+    "defensibleOthers": [],
+    "problem": "A is the intended answer if the front and back panels leave no hunter orange visible from the sides. Ontario requires at least 400 square inches of solid hunter orange above the waist, visible from all sides. Panel placement alone does not establish side visibility, and stripes, a pack, or a logo matter only if they reduce the visible orange enough to violate the rule."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [],
+    "reason": "O. Reg. 665/98, s. 26 requires at least 400 square inches of solid hunter orange above the waist, with hunter orange visible from all sides. Front and back panels can still be visible from the sides, and the other options do not specify how much orange remains visible or from which angles. The January 2027 amendments do not change this requirement.",
+    "fix": "Replace the question and options with:\nWhen Ontario’s hunter-orange rule applies, which garment fails the above-the-waist requirement as worn? Assume each hunter wears a compliant head covering.\nA) A vest with 450 square inches of solid hunter orange above the waist that is visible from the front and back but not from either side\nB) A vest with 400 square inches of solid hunter orange above the waist that is visible from all sides\nC) A vest worn under a small pack, with 450 square inches of solid hunter orange still exposed above the waist and orange visible from all sides\nD) A solid hunter-orange jacket with 500 square inches of orange above the waist that is visible from all sides\nKey: A\nExplanation: Ontario requires at least 400 square inches of solid hunter orange above the waist and visibility from all sides. Option A meets the area requirement but fails the visibility requirement."
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-LND-005",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": "The question does not identify the jurisdiction or the legal basis for entering the land. Even one person may be prohibited from entering with a firearm, so none of the listed limits, including 'No limit,' can be inferred from the facts given."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [
+     "A"
+    ],
+    "reason": "Section 10 of Ontario’s Fish and Wildlife Conservation Act, 1997 requires the occupier’s express permission for a party of more than 12 if any member possesses a firearm or other hunting device. That rule does not authorize entry by smaller parties; the stem needs to specify that entry is otherwise lawful. The January 2027 amendments to O. Reg. 665/98 do not change this statutory threshold.",
+    "fix": "Replace the stem with: “Assume the party can otherwise lawfully enter the private land. Under section 10 of Ontario’s Fish and Wildlife Conservation Act, 1997, what is the largest party that may enter without the occupier’s express permission if at least one member possesses a firearm or other hunting device?” Keep A as the key."
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-LND-011",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "C"
+   ],
+   "blind": {
+    "answer": [],
+    "confidence": "low",
+    "defensibleOthers": [],
+    "problem": "The question does not identify the Act or the jurisdiction. Without that context, no option can be reliably selected."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [
+     "C"
+    ],
+    "reason": "The standalone stem does not identify which Act governs. Section 10 of Ontario’s Fish and Wildlife Conservation Act, 1997 bars an occupier of railway land from prohibiting hunting or fishing there, except in prescribed circumstances, so C is correct under the intended statute. The January 2027 amendments to O. Reg. 665/98 do not change this rule.",
+    "fix": "Replace the stem with: “Unless a prescribed exception applies, which of the following does Ontario’s Fish and Wildlife Conservation Act, 1997 prohibit an occupier of railway land from doing?” Keep the options and key C."
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-ETH-008",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "D"
+   ],
+   "blind": {
+    "answer": [
+     "D"
+    ],
+    "confidence": "medium",
+    "defensibleOthers": [],
+    "problem": "D is the likely intended answer, but the question does not name the Act or identify the jurisdiction, so the applicable law cannot be confirmed."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "high",
+    "correctAnswer": [
+     "D"
+    ],
+    "reason": "Section 11 of Ontario’s Fish and Wildlife Conservation Act, 1997 prohibits paying or accepting a bounty without the Minister’s authorization. D is the intended answer, but the stem does not say whether the Minister authorized the payment, and D states the ban without qualification. The January 2027 regulatory changes and the FishHuntON launch do not affect this rule.",
+    "fix": "Replace the stem with: “An Ontario hunter wants to pay a local trapper a bounty for every wolf taken. The Minister has not authorized the payment. What does Ontario’s Fish and Wildlife Conservation Act, 1997 say?” Replace D with: “Paying the bounty is prohibited without the Minister’s authorization.” Keep D as the key. Replace the explanation with: “Section 11 prohibits paying or accepting a bounty without the Minister’s authorization. The trapper’s status does not authorize the hunter to pay a bounty.”"
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-LIC-024",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "D"
+   ],
+   "blind": {
+    "answer": [
+     "D"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": ""
+   },
+   "disagreed": false,
+   "verdict": {
+    "verdict": "unclear",
+    "confidence": "high",
+    "correctAnswer": [
+     "D"
+    ],
+    "reason": "Section 12 of O. Reg. 665/98 accepts an Ontario hunting licence issued to the hunter after January 1, 1968. D is the only option that names a qualifying document, but “any Ontario hunting licence since 1968” can be read to include a licence issued on January 1 itself and does not specify whose licence qualifies. The FishHuntON change affects how proof can be submitted, not this eligibility rule.",
+    "fix": "Replace option D with: “An Ontario hunting licence issued to that hunter after January 1, 1968.” Replace the explanation with: “Under section 12 of O. Reg. 665/98 (Hunting), an Ontario hunting licence issued to the hunter after January 1, 1968 can serve as proof of hunter accreditation.”"
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-EQP-005",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "A"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": "Ontario’s rule limits a shotgun used for hunting to three shells total in the chamber and magazine combined. A plug is needed only if the shotgun would otherwise exceed that capacity."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "unclear",
+    "confidence": "high",
+    "correctAnswer": [
+     "A"
+    ],
+    "reason": "Section 19 of Ontario’s Fish and Wildlife Conservation Act, 1997 limits any shotgun used for hunting to three shells in the chamber and magazine combined. The stem and explanation confuse that capacity limit with a requirement to install a plug: a shotgun that already meets the limit does not need to be plugged or altered.",
+    "fix": "Replace the stem with: “Under Ontario’s Fish and Wildlife Conservation Act, 1997, which shotguns are subject to the three-shell capacity limit?” Keep the options and key A. Replace the explanation with: “Section 19 prohibits hunting with a shotgun capable of holding more than three shells in the chamber and magazine combined. A shotgun that already meets this limit does not need a plug.”"
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-EQP-016",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "D"
+   ],
+   "blind": {
+    "answer": [
+     "D"
+    ],
+    "confidence": "medium",
+    "defensibleOthers": [],
+    "problem": "The jurisdiction is missing. BBB is the intended answer under Ontario's hunting regulations; the limit is not universal."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "unclear",
+    "confidence": "high",
+    "correctAnswer": [
+     "D"
+    ],
+    "reason": "BBB is the correct steel-shot limit under Ontario’s O. Reg. 665/98 for the deer gun season described. The explanation says “during a big game season,” which is too broad: the restriction at issue depends on an open gun season in the area where the hunter is hunting. The cited 2027 amendments do not change this limit.",
+    "fix": "Keep key D. Replace the stem with: “In Ontario, a grouse hunter without a deer licence is hunting in an area where a deer gun season is open. What is the largest steel shot size allowed?” Replace the explanation with: “Under O. Reg. 665/98, in an area with an open deer gun season, a grouse hunter without a valid deer licence may use steel shot up to BBB or bismuth shot up to BB as exceptions to the No. 2 shot limit.”"
+   }
+  },
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-LND-007",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "C"
+   ],
+   "blind": {
+    "answer": [
+     "C"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": "The jurisdiction is not stated. Assuming Ontario, C is the intended answer, but it describes the general rule: lawful exceptions to the firearm prohibition can apply."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "unclear",
+    "confidence": "high",
+    "correctAnswer": [
+     "C"
+    ],
+    "reason": "Section 9 of Ontario’s Fish and Wildlife Conservation Act, 1997 prohibits hunting and trapping in Crown game preserves and restricts firearm possession there, subject to exceptions. C is the only intended answer, but “firearms are banned” can mislead a candidate who knows those exceptions. The FishHuntON launch and the January 2027 amendments do not change this rule.",
+    "fix": "Replace the stem with “Which statement is true about Ontario’s Crown game preserves?” Replace option C with “Hunting is prohibited, and possessing a firearm is prohibited unless a legal exception applies.” Keep C as the key."
+   }
+  },
+  {
+   "examId": "dmv",
+   "questionId": "NY-019",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "Under New York Vehicle and Traffic Law § 1192-a, 0.02% is the minimum BAC at which the Zero Tolerance Law applies to drivers under 21. C states that threshold, while D names the policy and is defensible because the stem does not explicitly ask for a percentage. The explanation should call 0.02% an enforcement threshold, not a permitted BAC.",
+   "fix": "Replace the stem with: “What is the minimum BAC at which New York’s Zero Tolerance Law applies to drivers under 21?” Keep the options and key C. Replace the explanation with: “Under New York Vehicle and Traffic Law § 1192-a, the minimum BAC for a Zero Tolerance Law violation is 0.02%.”",
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "dmv",
+   "runId": "2026-11-29-e21d93",
+   "status": "open",
+   "createdAt": "2026-11-29T13:50:14.279Z",
+   "attempts": 1,
+   "id": "dmv__NY-019",
+   "file": "data/questions.json",
+   "question": "Question: What is the legal BAC limit for drivers under 21 in New York?\nA) 0.08%\nB) 0.04%\nC) 0.02%\nD) Zero tolerance\n\nAnswer key: C\nExplanation: The legal BAC limit for drivers under 21 is 0.02%.",
+   "carried": true
+  },
+  {
+   "examId": "huelsoseg",
+   "questionId": "HUELS-GYE-013",
+   "verdict": "unclear",
+   "confidence": "high",
+   "reason": "Az ERC 2025 gyermek-alapszintű újraélesztési algoritmusa öt kezdeti befúvást ír elő a mellkasi kompressziók előtt, ezért az A kulcs helyes. A magyarázatban a „mindig” túl kategorikus: ha a segélynyújtó nem tud vagy nem hajlandó befúvást végezni, csak mellkasi kompressziókkal végezzen újraélesztést.",
+   "fix": "A kulcs marad A. Új kérdésszöveg: „Egy gyermek nem reagál és nem lélegzik normálisan. Ha tud befúvást végezni, mivel kezdi az újraélesztést az ERC 2025 gyermek-alapszintű algoritmusa szerint?” Új magyarázat: „Gyermekeknél a keringésmegállás gyakran légzési eredetű, ezért az ERC 2025 gyermek-alapszintű algoritmusa szerint öt kezdeti befúvást adunk a mellkasi kompressziók előtt. Ha a segélynyújtó nem tud vagy nem hajlandó befúvást végezni, csak mellkasi kompressziókkal végezzen újraélesztést.”",
+   "modelAnswer": "A",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "huelsoseg",
+   "runId": "2026-11-28-28cabf",
+   "status": "open",
+   "createdAt": "2026-11-28T13:41:11.113Z",
+   "attempts": 2,
+   "id": "huelsoseg__HUELS-GYE-013",
+   "file": "data/hungary-first-aid-questions.json",
+   "question": "Question: Egy gyermek nem reagál és nem lélegzik. Mivel kezdi az újraélesztést?\nA) 5 befúvással\nB) 30 kompresszióval\nC) 2 befúvással\nD) 15 kompresszióval\n\nAnswer key: A\nExplanation: Gyermeknél a keringésmegállás oka többnyire légzési eredetű, ezért az ERC 2025 szerint mindig 5 befúvással kell kezdeni.",
+   "carried": true
+  },
+  {
+   "examId": "huelsoseg",
+   "questionId": "HUELS-VER-010",
+   "verdict": "unclear",
+   "confidence": "high",
+   "reason": "A B válasz helyes: az NHS orrvérzésről szóló útmutatója az orr puha részének 10–15 percig tartó, megszakítás nélküli összeszorítását javasolja. A megadott ERC-összefoglaló a seb közvetlen nyomását tárgyalja, de nem támasztja alá sem az orrvérzésre megadott időtartamot, sem a 20 perces küszöböt.",
+   "fix": "A B kulcs marad. A magyarázat helyére: „Orrvérzéskor üljön le, hajoljon előre, és az orr puha részét szorítsa össze 10–15 percig megszakítás nélkül. Ha a vérzés ezután sem áll el, kérjen sürgős orvosi segítséget. Forrás: NHS, Nosebleed (https://www.nhs.uk/conditions/nosebleed/).”",
+   "modelAnswer": "B",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "huelsoseg",
+   "runId": "2026-11-29-e21d93",
+   "status": "open",
+   "createdAt": "2026-11-29T13:50:14.279Z",
+   "attempts": 1,
+   "id": "huelsoseg__HUELS-VER-010",
+   "file": "data/hungary-first-aid-questions.json",
+   "question": "Question: Meddig nyomja folyamatosan a vérző orrot?\nA) Kb. 1 percig\nB) Kb. 10–15 percig\nC) Kb. 30 másodpercig\nD) Egy teljes órán át\n\nAnswer key: B\nExplanation: Az ERC elsősegély-irányelve legalább 10–15 perc folyamatos nyomást javasol. Ha a vérzés 20 perc után sem áll el, orvoshoz kell fordulni.",
+   "carried": true
+  },
+  {
+   "examId": "jnvst",
+   "questionId": "JNVST-T2-004",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "On a standard clock with hands, a mirror directly in front reflects the hand positions left to right, so 12:00 − 4:30 = 7:30 and B is correct. The stem does not specify that the clock has hands; a digital clock would show mirrored digits, not 7:30.",
+   "fix": "Replace the stem with: “A clock with hour and minute hands shows 4:30. What time do the hands appear to show in a mirror held directly in front of the clock?”",
+   "modelAnswer": "B",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "jnvst",
+   "runId": "2026-11-28-28cabf",
+   "status": "open",
+   "createdAt": "2026-11-28T13:41:11.113Z",
+   "attempts": 2,
+   "id": "jnvst__JNVST-T2-004",
+   "file": "data/v2/jnvst/questions.json",
+   "question": "Question: A clock shows 4:30. What time does the clock seem to show when you look at it in a mirror?\nA) 8:30\nB) 7:30\nC) 4:30\nD) 6:30\n\nAnswer key: B\nExplanation: For a mirror clock, take the time away from 12:00. 12:00 - 4:30 = 7:30. Check: 4:30 + 7:30 = 12:00.",
+   "carried": true
+  },
+  {
+   "examId": "phlto",
+   "questionId": "PHLTO-SPD-003",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "RA 4136 § 35(b)(3) sets a 30 km/h maximum for passenger cars on city and municipal streets with light traffic when those streets are not designated as through streets. The explanation includes that condition, but the stem omits it. Section 35(b)(2) sets a separate 40 km/h maximum for designated through streets or boulevards that are clear of traffic and have no blind corners.",
+   "fix": "Replace the stem with: “Under RA 4136, what is the maximum speed for passenger cars on city and municipal streets with light traffic that are not designated as through streets?” Keep C (30 km/h) as the key.",
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "phlto",
+   "runId": "2026-11-28-28cabf",
+   "status": "open",
+   "createdAt": "2026-11-28T13:41:11.113Z",
+   "attempts": 2,
+   "id": "phlto__PHLTO-SPD-003",
+   "file": "data/philippines-lto-questions.json",
+   "question": "Question: What is the RA 4136 speed limit for cars on city and municipal streets with light traffic?\nA) 20 km/h\nB) 40 km/h\nC) 30 km/h\nD) 50 km/h\n\nAnswer key: C\nExplanation: City and municipal streets with light traffic, not designated as through streets, allow 30 km/h.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 19
+}

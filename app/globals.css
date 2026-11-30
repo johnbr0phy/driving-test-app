@@ -8433,6 +8433,90 @@
     --brand-gradient-to: 301 40% 96%;
   }
 
+  /* CIA Part 1 theme (internal audit): deep ledger green */
+  [data-theme="cia1"] {
+    --brand: 156 31% 11%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 156 40% 96%;
+    --brand-hover: 156 31% 7%;
+    --brand-dark: 156 31% 5%;
+    --brand-darker: 156 26% 4%;
+    --brand-muted: 156 30% 68%;
+    --brand-border: 156 30% 80%;
+    --brand-border-light: 156 25% 90%;
+    --brand-gradient-to: 146 40% 96%;
+  }
+
+  /* CFE Certified Fraud Examiner theme (global): deep ledger green */
+  [data-theme="cfe"] {
+    --brand: 164 83% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 164 40% 96%;
+    --brand-hover: 164 83% 6%;
+    --brand-dark: 164 83% 5%;
+    --brand-darker: 164 78% 4%;
+    --brand-muted: 164 30% 68%;
+    --brand-border: 164 30% 80%;
+    --brand-border-light: 164 25% 90%;
+    --brand-gradient-to: 154 40% 96%;
+  }
+
+  /* SPHR theme (HRCI senior HR certification): deep boardroom navy */
+  [data-theme="sphr"] {
+    --brand: 233 77% 11%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 233 40% 96%;
+    --brand-hover: 233 77% 7%;
+    --brand-dark: 233 77% 5%;
+    --brand-darker: 233 72% 4%;
+    --brand-muted: 233 30% 68%;
+    --brand-border: 233 30% 80%;
+    --brand-border-light: 233 25% 90%;
+    --brand-gradient-to: 223 40% 96%;
+  }
+
+  /* CMSRN Medical-Surgical Nurse theme (US): deep ward teal */
+  [data-theme="cmsrn"] {
+    --brand: 177 65% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 177 40% 96%;
+    --brand-hover: 177 65% 10%;
+    --brand-dark: 177 65% 8%;
+    --brand-darker: 177 60% 5%;
+    --brand-muted: 177 30% 68%;
+    --brand-border: 177 30% 80%;
+    --brand-border-light: 177 25% 90%;
+    --brand-gradient-to: 167 40% 96%;
+  }
+
+  /* NCCT TS-C theme (US): deep scrub-suit teal slate */
+  [data-theme="tsc"] {
+    --brand: 183 20% 13%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 183 40% 96%;
+    --brand-hover: 183 20% 9%;
+    --brand-dark: 183 20% 7%;
+    --brand-darker: 183 15% 4%;
+    --brand-muted: 183 30% 68%;
+    --brand-border: 183 30% 80%;
+    --brand-border-light: 183 25% 90%;
+    --brand-gradient-to: 173 40% 96%;
+  }
+
+  /* CITB Managers and Professionals theme (UK): dark site-office amber */
+  [data-theme="ukcitbmap"] {
+    --brand: 46 60% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 46 40% 96%;
+    --brand-hover: 46 60% 8%;
+    --brand-dark: 46 60% 6%;
+    --brand-darker: 46 55% 4%;
+    --brand-muted: 46 30% 68%;
+    --brand-border: 46 30% 80%;
+    --brand-border-light: 46 25% 90%;
+    --brand-gradient-to: 36 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8479,6 +8563,78 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ukcitbmap"] {
+    --brand: 46 60% 34%;
+    --brand-hover: 46 60% 26%;
+    --brand-light: 46 40% 13%;
+    --brand-gradient-to: 36 40% 11%;
+    --brand-border-light: 46 25% 24%;
+    --brand-border: 46 30% 34%;
+    --brand-muted: 46 30% 45%;
+    --brand-dark: 46 60% 65%;
+    --brand-darker: 46 55% 78%;
+  }
+
+  .dark [data-theme="tsc"] {
+    --brand: 183 20% 41.2%;
+    --brand-hover: 183 20% 33.2%;
+    --brand-light: 183 40% 13%;
+    --brand-gradient-to: 173 40% 11%;
+    --brand-border-light: 183 25% 24%;
+    --brand-border: 183 30% 34%;
+    --brand-muted: 183 30% 45%;
+    --brand-dark: 183 20% 65%;
+    --brand-darker: 183 15% 78%;
+  }
+
+  .dark [data-theme="cmsrn"] {
+    --brand: 177 65% 31%;
+    --brand-hover: 177 65% 23%;
+    --brand-light: 177 40% 13%;
+    --brand-gradient-to: 167 40% 11%;
+    --brand-border-light: 177 25% 24%;
+    --brand-border: 177 30% 34%;
+    --brand-muted: 177 30% 45%;
+    --brand-dark: 177 65% 65%;
+    --brand-darker: 177 60% 78%;
+  }
+
+  .dark [data-theme="sphr"] {
+    --brand: 233 77% 50%;
+    --brand-hover: 233 77% 42%;
+    --brand-light: 233 40% 13%;
+    --brand-gradient-to: 223 40% 11%;
+    --brand-border-light: 233 25% 24%;
+    --brand-border: 233 30% 34%;
+    --brand-muted: 233 30% 45%;
+    --brand-dark: 233 77% 67%;
+    --brand-darker: 233 72% 78%;
+  }
+
+  .dark [data-theme="cfe"] {
+    --brand: 164 83% 28.5%;
+    --brand-hover: 164 83% 20.5%;
+    --brand-light: 164 40% 13%;
+    --brand-gradient-to: 154 40% 11%;
+    --brand-border-light: 164 25% 24%;
+    --brand-border: 164 30% 34%;
+    --brand-muted: 164 30% 45%;
+    --brand-dark: 164 83% 65%;
+    --brand-darker: 164 78% 78%;
+  }
+
+  .dark [data-theme="cia1"] {
+    --brand: 156 31% 38.5%;
+    --brand-hover: 156 31% 30.5%;
+    --brand-light: 156 40% 13%;
+    --brand-gradient-to: 146 40% 11%;
+    --brand-border-light: 156 25% 24%;
+    --brand-border: 156 30% 34%;
+    --brand-muted: 156 30% 45%;
+    --brand-dark: 156 31% 65%;
+    --brand-darker: 156 26% 78%;
   }
 
   .dark [data-theme="foundreading"] {

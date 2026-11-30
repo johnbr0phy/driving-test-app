@@ -55,6 +55,17 @@ then three wrong options of the same shape and length.
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,
   make the safe move wrong in at least a third of items that offer it, and give a wrong option the
   same move with wrong timing, person or scope. Never reuse a key word for word in a category.
+- **Giveaway shapes to avoid** (the first fast-build run rewrote 22 MPRE items for these; they
+  hit ethics, conduct and judgement exams hardest):
+  - the key is the only professional, ethical or sensible-sounding move ("explain the limit",
+    "consult the client") while the others are rude, careless or illegal;
+  - the key is the only hedged option ("only what is necessary", "yes, if fully informed")
+    against flat extremes ("never", "always", "without any explanation");
+  - the key is the odd one out by kind (the one person among organizations, the one routine
+    item among big decisions, the one narrow source among broad ones);
+  - a distractor is a joke or plainly absurd ("nothing at all", "the client pays extra").
+  Make at least two wrong options as reasonable-sounding as the key: a defensible but wrong
+  rule, the right move with the wrong condition, a hedge with the wrong scope.
 - **Every question its own options.** No option set shared between questions (no "families").
 - **Never point at options by position** ("the second", "the last one", "Choice B"): the app
   shuffles them. Name the option by what it says.
@@ -63,7 +74,9 @@ then three wrong options of the same shape and length.
   name, not paragraph number, unless checked.
 
 ## 4. Check as you go
-After each category:
+After writing each category, reread only its option lists, stems covered. Any item where you
+can still spot the key (one of the giveaway shapes above) gets rewritten before you move on.
+Then run:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
 ```

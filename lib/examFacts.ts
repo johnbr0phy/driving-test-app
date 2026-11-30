@@ -44,6 +44,85 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukcitbmap: {
+    answer:
+      "The CITB Health, Safety and Environment (HS&E) test for Managers and Professionals is the version of the CITB test taken by construction managers and professionals, usually for a CSCS card. It has 50 questions in 45 minutes and the pass mark is 90%, which is 45 correct.",
+    rows: [
+      { label: "Questions", value: "50" },
+      { label: "Time", value: "45 minutes" },
+      { label: "Pass mark", value: "90% (45 of 50)" },
+      { label: "Sections", value: "Legal and management; health, wellbeing and welfare; general safety; high risk activities; environment" },
+    ],
+    basedOn: "CITB's Managers and Professionals test page and its HS&E revision materials page, checked November 2026",
+    source: { name: "CITB: Managers and Professionals test", url: "https://www.citb.co.uk/courses-tests/health-safety-and-environment-hse-test/managers-and-professionals-test" },
+  },
+  tsc: {
+    answer:
+      "The Tech in Surgery - Certified exam, TS-C (NCCT), is the National Center for Competency Testing's certification exam for surgical technologists. NCCT's detailed test plan, effective January 2024, gives it 150 scored questions plus 25 unscored pretest questions, with four hours to finish; about 92% are four-option multiple choice and 8% are alternative items such as drag and drop, multi-select and hotspot. Scores run from 200 to 720 and a scaled 575 passes, which is not a fixed percentage. The plan has four content categories: Perioperative Care and Preparation 41 items, Preoperative Care and Preparation 48, Intraoperative Care and Preparation 37, and End of Procedure Tasks and Postoperative Care 24.",
+    rows: [
+      { label: "Questions", value: "175 (150 scored, 25 pretest)" },
+      { label: "Time", value: "4 hours" },
+      { label: "Passing score", value: "575 on a 200 to 720 scale" },
+      { label: "Largest areas", value: "Surgeon Support 26, Sterile Technique 18, Surgical Procedure Set-Up 16" },
+      { label: "Eligibility", value: "NCCT-authorized Tech in Surgery program (student or graduate within 5 years), 3 years of full-time work as a tech in surgery within the past 5 years, or military training" },
+      { label: "Where", value: "Computer based, at a test site or by remote proctoring; English only" },
+      { label: "Retakes", value: "After 30 days for a 2nd and 3rd try, 90 days for a 4th" },
+      { label: "Given by", value: "NCCT" },
+    ],
+    basedOn: "NCCT's TS-C Detailed Test Plan (effective January 2024), Tech in Surgery eligibility criteria and Candidate Handbook (revised January 2026), checked November 2026",
+    source: { name: "NCCT: TS-C Detailed Test Plan", url: "https://www.ncctinc.com/Documents/24%20TS-C%20DTP.pdf" },
+  },
+  cmsrn: {
+    answer:
+      "The CMSRN exam is the Medical-Surgical Nursing Certification Board (MSNCB) certification exam for registered nurses in medical-surgical practice. It has 150 multiple-choice questions, 125 scored and 25 unscored, with three hours to finish. The passing standard score is 95, which MSNCB says is about 71% correct.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice (125 scored, 25 unscored)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "Standard score of 95, about 71% correct" },
+      { label: "Delivery", value: "Pearson VUE test center or OnVUE remote proctoring" },
+      { label: "Eligibility", value: "Unencumbered RN license and 2,000 med-surg practice hours in the past 3 years" },
+    ],
+    basedOn: "the MSNCB CMSRN Certification Handbook (last updated July 2025) and the 2023 CMSRN Exam Blueprint, checked November 2026",
+    source: { name: "MSNCB: CMSRN Certification", url: "https://www.msncb.org/CMSRN/Certification" },
+  },
+  sphr: {
+    answer:
+      "The SPHR (Senior Professional in Human Resources) is HRCI's certification for senior HR leaders who plan strategy and policy under US law. The exam has 115 scored questions plus 25 unscored pretest questions and allows 2 hours and 30 minutes, at a Pearson VUE test center or online through OnVUE. HRCI reports a scaled score, and 500 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "115 scored plus 25 pretest, mostly multiple choice" },
+      { label: "Time", value: "2 hours 30 minutes, plus 30 minutes of administration time" },
+      { label: "Pass mark", value: "Scaled score of 500 (HRCI publishes no percentage)" },
+      { label: "Delivery", value: "Pearson VUE test center or OnVUE online proctoring" },
+    ],
+    basedOn: "HRCI's SPHR certification page, SPHR Exam Content Outline and Certification Policies and Procedures Handbook (revised October 2026), checked November 2026",
+    source: { name: "HRCI: SPHR certification", url: "https://www.hrci.org/our-programs/our-certifications/sphr" },
+  },
+  cfe: {
+    answer:
+      "The CFE Exam is the Association of Certified Fraud Examiners' test for the Certified Fraud Examiner credential. It has three separately timed multiple-choice sections: Fraud Schemes and Financial Crimes (120 questions, 2.5 hours), Fraud Investigations and Legal Issues (120 questions, 2.5 hours) and Fraud Prevention and Deterrence (70 questions, 1.5 hours). You must answer at least 75% of the questions in each section correctly.",
+    rows: [
+      { label: "Sections", value: "3, each a separate timed exam" },
+      { label: "Questions", value: "120 + 120 + 70 multiple choice (310 in all)" },
+      { label: "Time", value: "2.5 hours, 2.5 hours and 1.5 hours" },
+      { label: "Pass mark", value: "75% in each section" },
+      { label: "Delivery", value: "On computer, live-proctored by Prometric, remotely or at a test center" },
+      { label: "Attempts", value: "Up to 5 per section" },
+    ],
+    basedOn: "the ACFE's CFE Credential Exam Candidate Handbook (June 2026) and CFE Exam Content Outline (May 2026), checked November 2026",
+    source: { name: "ACFE: CFE Exam Content Outline", url: "https://www.acfe.com/cfe-credential/about-the-cfe-exam/exam-blueprint" },
+  },
+  cia1: {
+    answer:
+      "CIA Part 1, Internal Audit Fundamentals, is the first of the three parts of The IIA's Certified Internal Auditor exam. It has 125 questions and a time limit of 150 minutes, and is taken on computer at a Pearson VUE test center. Scores are reported on a scale of 250 to 750 and 600 or higher is a pass.",
+    rows: [
+      { label: "Questions", value: "125" },
+      { label: "Time", value: "150 minutes (2.5 hours)" },
+      { label: "Pass mark", value: "600 on a scale of 250 to 750" },
+      { label: "Delivery", value: "On computer at Pearson VUE test centers" },
+    ],
+    basedOn: "The IIA's Certified Internal Auditor page, Certification Candidate Handbook and CIA Part 1 syllabus, checked November 2026",
+    source: { name: "The IIA: Certified Internal Auditor (CIA)", url: "https://www.theiia.org/en/certifications/cia/" },
+  },
   foundreading: {
     answer:
       "The Foundations of Reading test is Pearson's teacher licensure exam on reading development and instruction, used by Massachusetts as MTEL 190 and by other states under field 190 or 890. It has 100 multiple-choice questions and 2 open-response items, with 4 hours of testing time, and is taken on computer at a test center or with online proctoring.",

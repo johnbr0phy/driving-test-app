@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -13054,6 +13054,447 @@ const caribo: ExamConfig = {
     analyticsKey: "caribo",
   },
 };
+
+const cia1: ExamConfig = {
+  id: "cia1",
+  stateCode: "CIA1",
+  idBase: 58800,
+  slug: "/cia-part-1",
+  landingPath: "/cia-part-1-practice-test",
+  name: "CIA Part 1 Practice Test",
+  shortName: "CIA Part 1",
+  examLabel: "CIA Part 1 exam",
+  fullName: "Certified Internal Auditor (CIA) exam, Part 1: Internal Audit Fundamentals",
+  questionIdPrefix: "CIA1-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // The IIA's CIA Part 1 Expanded Test Specifications (Internal Audit Fundamentals, V2.09.2024;
+  // checked 2026-11-30): 125 questions in 150 minutes, scaled 250 to 750 with 600 to pass (no
+  // percentage is published; 70% here is Tigertest's practice mark). Sections A Foundations of
+  // Internal Auditing 35%, B Ethics and Professionalism 20%, C Governance, Risk Management and
+  // Control 30%, D Fraud Risks 15%. Scaled to 50: A 17.5, B 10, C 15, D 7.5; the tie for the last
+  // question goes to A, the heavier section: A 18, B 10, C 15, D 7. A is split into two categories
+  // of 9 (topics 1 to 4 and 5 to 8), B into two of 5 (topics 1 to 3 and 4 to 6), C into three of 5
+  // (topics 1 to 3, 4 to 6, 7 to 8).
+  blueprint: {
+    cia1Foundations: 9,
+    cia1Services: 9,
+    cia1Integrity: 5,
+    cia1Proficiency: 5,
+    cia1Governance: 5,
+    cia1Risk: 5,
+    cia1Control: 5,
+    cia1Fraud: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 58801, name: "Purpose, Mandate & Charter", categories: ["cia1Foundations"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 58802, name: "Services, Independence & Three Lines", categories: ["cia1Services"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 58803, name: "Ethics & Professionalism", categories: ["cia1Integrity", "cia1Proficiency"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 58804, name: "Governance & Risk Management", categories: ["cia1Governance", "cia1Risk"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 58805, name: "Internal Control & Fraud Risks", categories: ["cia1Control", "cia1Fraud"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cia1Foundations: "Purpose, Mandate & Charter",
+    cia1Services: "Services, Independence & Three Lines",
+    cia1Integrity: "Integrity & Objectivity",
+    cia1Proficiency: "Competency, Due Care & Confidentiality",
+    cia1Governance: "Governance, Culture & Ethics",
+    cia1Risk: "Risk Management",
+    cia1Control: "Internal Control",
+    cia1Fraud: "Fraud Risks",
+  },
+  copy: {
+    guestPrompt: "to save your CIA Part 1 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the four sections of The IIA's Part 1 syllabus, from the purpose, mandate and charter of internal auditing to ethics, governance, risk, control and fraud. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the Part 1 syllabus proportions, 70% practice mark",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Purpose, Mandate & Charter.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on CIA Part 1.",
+    ],
+    sourceLine: "Based on The IIA's CIA Part 1 syllabus, the Global Internal Audit Standards, the Three Lines Model and the COSO frameworks. Original questions; not affiliated with The IIA.",
+    analyticsKey: "cia1",
+  },
+};
+// IDs: tests 58801-58804, sets 58801-58805 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const cfe: ExamConfig = {
+  id: "cfe",
+  stateCode: "CFE",
+  idBase: 58900,
+  slug: "/cfe",
+  landingPath: "/cfe-practice-test",
+  name: "CFE Practice Test",
+  shortName: "CFE",
+  examLabel: "CFE Exam",
+  fullName: "Certified Fraud Examiner (CFE) Exam",
+  questionIdPrefix: "CFE-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // ACFE CFE Exam Content Outline, last updated May 2026 (acfe.com; checked 2026-11-30): three
+  // sections with a question count per domain, 310 questions in all (Fraud Schemes and Financial
+  // Crimes 120, Fraud Investigations and Legal Issues 120, Fraud Prevention and Deterrence 70). The
+  // 44 domains are grouped into 17 categories by adjacent domains: accounting and financial
+  // statement fraud 12, asset misappropriation 24, corruption, procurement and public sector 20,
+  // data theft, identity, payment and cyberfraud 24, financial institution, money laundering and
+  // securities 18, insurance, health care, consumer, bankruptcy and tax 22, planning and
+  // investigation law 17, fraud law and evidence principles 16, collecting evidence and data
+  // analysis 19, sources and tracing 13, interviews, covert operations and reports 28, legal system,
+  // prosecutions, non-criminal actions and testifying 27, financial crime and governance 13,
+  // management and auditors 12, prevention programs 11, risk assessment and management 24, ethics
+  // 10. Scaled from 310 to 50 by largest remainder: 2, 4, 3, 4, 3, 3, 3, 3, 3, 2, 4, 4, 2, 2, 2, 4,
+  // 2. The real exam is three separately timed sections, each needing 75%; the practice tests mix
+  // all three.
+  blueprint: {
+    cfeAccounting: 2,
+    cfeAssetMisapp: 4,
+    cfeCorruption: 3,
+    cfeCyber: 4,
+    cfeFinancial: 3,
+    cfeConsumer: 3,
+    cfePlanning: 3,
+    cfeLawEvidence: 3,
+    cfeEvidence: 3,
+    cfeTracing: 2,
+    cfeInterview: 4,
+    cfeLegal: 4,
+    cfeCrime: 2,
+    cfeAudit: 2,
+    cfePrevention: 2,
+    cfeRisk: 4,
+    cfeEthics: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 58901, name: "Accounting, Asset Theft & Corruption", categories: ["cfeAccounting", "cfeAssetMisapp", "cfeCorruption"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 58902, name: "Cyber, Financial & Consumer Fraud", categories: ["cfeCyber", "cfeFinancial", "cfeConsumer"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 58903, name: "Planning, Law & Evidence", categories: ["cfePlanning", "cfeLawEvidence", "cfeEvidence"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 58904, name: "Tracing, Interviews & Legal Proceedings", categories: ["cfeTracing", "cfeInterview", "cfeLegal"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 58905, name: "Fraud Prevention & Deterrence", categories: ["cfeCrime", "cfeAudit", "cfePrevention", "cfeRisk", "cfeEthics"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cfeAccounting: "Accounting & Financial Statement Fraud",
+    cfeAssetMisapp: "Asset Misappropriation",
+    cfeCorruption: "Corruption, Procurement & Public Sector Fraud",
+    cfeCyber: "Data Theft, Identity, Payment & Cyberfraud",
+    cfeFinancial: "Bank Fraud, Money Laundering & Securities",
+    cfeConsumer: "Insurance, Health Care, Consumer, Bankruptcy & Tax Fraud",
+    cfePlanning: "Planning an Examination & Investigation Law",
+    cfeLawEvidence: "Fraud Law & Principles of Evidence",
+    cfeEvidence: "Collecting Evidence & Data Analysis",
+    cfeTracing: "Sources of Information & Tracing Assets",
+    cfeInterview: "Interviews, Covert Operations & Reports",
+    cfeLegal: "Legal System, Prosecutions, Civil Actions & Testifying",
+    cfeCrime: "Understanding Financial Crime & Corporate Governance",
+    cfeAudit: "Management & Auditor Responsibilities",
+    cfePrevention: "Fraud Prevention Programs",
+    cfeRisk: "Fraud Risk Assessment & Management",
+    cfeEthics: "Ethics for Fraud Examiners",
+  },
+  copy: {
+    guestPrompt: "to save your CFE Exam progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the three sections of the ACFE's CFE Exam Content Outline, from fraud schemes and financial crimes through investigations and legal issues to fraud prevention and ethics. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CFE outline's proportions, 75% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Accounting, Asset Theft & Corruption.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the CFE Exam.",
+    ],
+    sourceLine: "Based on the ACFE's CFE Exam Content Outline (May 2026), the ACFE Code of Professional Ethics and CFE Code of Professional Standards, the COSO/ACFE Fraud Risk Management Guide and the laws the outline names. Original questions; laws differ by country.",
+    analyticsKey: "cfe",
+  },
+};
+// IDs: tests 58901-58904, sets 58901-58905 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const sphr: ExamConfig = {
+  id: "sphr",
+  stateCode: "SPHR",
+  idBase: 59000,
+  slug: "/sphr",
+  landingPath: "/sphr-practice-test",
+  name: "SPHR Practice Test",
+  shortName: "SPHR",
+  examLabel: "SPHR exam",
+  fullName: "HRCI Senior Professional in Human Resources (SPHR) exam",
+  questionIdPrefix: "SPHR-",
+  icon: "building",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // HRCI SPHR Exam Content Outline (took effect in 2024; current PDF copyright 2026, checked
+  // 2026-11-30): Leadership and Strategy 33%, Workforce Planning and Talent Acquisition 17%, Talent
+  // Management 23%, Total Rewards 17%, HR Information Management, Safety, and Security 10%. Scaled
+  // to 50: 16.5, 8.5, 11.5, 8.5, 5; the three half remainders tie, and the two largest areas take
+  // the extra question: 17, 8, 12, 8, 5. Leadership and Strategy is split 6/6/5 (strategy and HR
+  // planning; metrics, evidence and risk; culture, change and federal law) and Talent Management 6/6
+  // (development, performance and careers; engagement, labor and offboarding). HRCI reports a scaled
+  // score with 500 to pass and publishes no percentage; 70% is Tigertest's practice line.
+  blueprint: {
+    sphrStrategy: 6,
+    sphrMetrics: 6,
+    sphrCulture: 5,
+    sphrWorkforce: 8,
+    sphrDevelop: 6,
+    sphrLabor: 6,
+    sphrRewards: 8,
+    sphrInfoSafety: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59001, name: "Strategy, Metrics & Risk", categories: ["sphrStrategy", "sphrMetrics"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 59002, name: "Culture, Change & Workforce Planning", categories: ["sphrCulture", "sphrWorkforce"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 59003, name: "Talent Management", categories: ["sphrDevelop", "sphrLabor"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 59004, name: "Total Rewards, HR Technology & Safety", categories: ["sphrRewards", "sphrInfoSafety"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    sphrStrategy: "Strategy & HR Planning",
+    sphrMetrics: "Business Metrics, Evidence & Risk",
+    sphrCulture: "Culture, Change & Federal Law",
+    sphrWorkforce: "Workforce Planning & Talent Acquisition",
+    sphrDevelop: "Development, Performance & Careers",
+    sphrLabor: "Engagement, Labor & Offboarding",
+    sphrRewards: "Total Rewards",
+    sphrInfoSafety: "HR Information, Safety & Security",
+  },
+  copy: {
+    guestPrompt: "to save your SPHR progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the five functional areas of HRCI's SPHR Exam Content Outline, from leadership and strategy to total rewards, HR technology and safety. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the SPHR outline's proportions",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Strategy, Metrics & Risk.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your SPHR exam.",
+    ],
+    sourceLine: "Based on HRCI's SPHR Exam Content Outline and US federal employment law as published by the agencies that enforce it. Original questions; state rules vary. Not affiliated with HRCI.",
+    analyticsKey: "sphr",
+  },
+};
+// IDs: tests 59001-59004, sets 59001-59004 (fast build 2026-11-30).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cmsrn: ExamConfig = {
+  id: "cmsrn",
+  stateCode: "CMSRN",
+  idBase: 59100,
+  slug: "/cmsrn",
+  landingPath: "/cmsrn-practice-test",
+  name: "CMSRN Practice Test",
+  shortName: "CMSRN",
+  examLabel: "CMSRN exam",
+  fullName: "Certified Medical-Surgical Registered Nurse (CMSRN) exam",
+  questionIdPrefix: "CMSRN-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 71,
+  // MSNCB 2023 CMSRN Exam Blueprint (in use since May 15, 2023; checked 2026-11-30): 125 scored
+  // items, Patient/Care Management 40 (32%), Holistic Patient Care 19 (15%), Elements of
+  // Interprofessional Care 21 (17%), Professional Concepts 19 (15%), Nursing Teamwork and
+  // Collaboration 26 (21%). Scaled to 50 by largest remainder on the item counts: 16, 8, 8, 8, 10.
+  // Patient/Care Management is split into two categories by its subdomains (patient safety and
+  // infection prevention 9; medication, pain, procedures and nutrition 7). Pass mark is MSNCB's
+  // standard score of 95, about 71% correct.
+  blueprint: {
+    cmsrnSafety: 9,
+    cmsrnMeds: 7,
+    cmsrnHolistic: 8,
+    cmsrnInterpro: 8,
+    cmsrnProfessional: 8,
+    cmsrnTeamwork: 10,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59101, name: "Patient Safety & Infection Prevention", categories: ["cmsrnSafety"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 59102, name: "Medications, Pain, Procedures & Nutrition", categories: ["cmsrnMeds"], size: 28, weightLabel: "7 of 50 test questions" },
+    { setNumber: 3, id: 59103, name: "Holistic Patient Care", categories: ["cmsrnHolistic"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 59104, name: "Interprofessional Care", categories: ["cmsrnInterpro"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 5, id: 59105, name: "Professional Concepts", categories: ["cmsrnProfessional"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 6, id: 59106, name: "Teamwork & Collaboration", categories: ["cmsrnTeamwork"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cmsrnSafety: "Patient Safety & Infection Prevention",
+    cmsrnMeds: "Medications, Pain, Procedures & Nutrition",
+    cmsrnHolistic: "Holistic Patient Care",
+    cmsrnInterpro: "Elements of Interprofessional Care",
+    cmsrnProfessional: "Professional Concepts",
+    cmsrnTeamwork: "Nursing Teamwork & Collaboration",
+  },
+  copy: {
+    guestPrompt: "to save your CMSRN progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Six sets that follow the domains of the MSNCB CMSRN exam blueprint, from patient safety and infection prevention to delegation, leadership and disaster planning. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CMSRN blueprint's proportions, 71% to pass",
+    heroSubs: [
+      "Six training sets, four practice tests. Start with Patient Safety & Infection Prevention.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CMSRN exam.",
+    ],
+    sourceLine: "Based on the MSNCB 2023 CMSRN Exam Blueprint, CDC guidance, CMS patient rights rules and AHRQ patient safety references. Original questions; follow your facility's policy and your state's nurse practice act.",
+    analyticsKey: "cmsrn",
+  },
+};
+// IDs: tests 59101-59104, sets 59101-59106 (fast build 2026-11-30).
+// Dashboard: 6 sets + 4 tests = 10 steps.
+
+const tsc: ExamConfig = {
+  id: "tsc",
+  stateCode: "TSC",
+  idBase: 59200,
+  slug: "/ts-c",
+  landingPath: "/ts-c-practice-test",
+  name: "NCCT TS-C Practice Test",
+  shortName: "NCCT TS-C",
+  examLabel: "NCCT TS-C exam",
+  fullName: "NCCT Tech in Surgery - Certified, TS-C (NCCT), exam",
+  questionIdPrefix: "TSC-",
+  icon: "scissors",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NCCT Tech in Surgery-Certified Detailed Test Plan, effective January 2024 (EX-0504; the plan
+  // NCCT links on its forms page, checked 2026-11-30): 150 scored items plus 25 unscored pretest
+  // items, four hours. Scored items: 1 Perioperative Care and Preparation 41 (A Basic Science 9, B
+  // Integrity and Sterility of Items 12, C Environmental Safety 11, D Communication and Reporting
+  // 9); 2 Preoperative Care and Preparation 48 (A Surgical Procedure Set-Up 16, B Patient Safety 14,
+  // C Sterile Technique 18); 3 Intraoperative Care and Preparation 37 (A Preparation of Supplies 11,
+  // B Surgeon Support 26); 4 End of Procedure Tasks and Postoperative Care 24 (A End of Procedure
+  // Tasks 12, B Postoperative Tasks 12). Scaled to 50 by largest remainder in two steps, first the
+  // four categories (14, 16, 12, 8), then the subcategories inside each: 3, 4, 4, 3; 5, 5, 6; 4, 8;
+  // 4, 4. The real exam is scored 200 to 720 with a scaled 575 to pass, not a percentage; 70% here
+  // is a practice line only.
+  blueprint: {
+    tscBasicScience: 3,
+    tscSterility: 4,
+    tscEnvSafety: 4,
+    tscCommunication: 3,
+    tscSetup: 5,
+    tscPatientSafety: 5,
+    tscSterileTech: 6,
+    tscSupplies: 4,
+    tscSurgeonSupport: 8,
+    tscEndProcedure: 4,
+    tscPostop: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59201, name: "Basic Science, Sterility & Safety", categories: ["tscBasicScience", "tscSterility", "tscEnvSafety"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 59202, name: "Communication, Set-Up & Patient Safety", categories: ["tscCommunication", "tscSetup", "tscPatientSafety"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 59203, name: "Sterile Technique & Supplies", categories: ["tscSterileTech", "tscSupplies"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 59204, name: "Surgeon Support", categories: ["tscSurgeonSupport"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 5, id: 59205, name: "End of Procedure & Postoperative Tasks", categories: ["tscEndProcedure", "tscPostop"], size: 32, weightLabel: "8 of 50 test questions" },
+  ],
+  categoryLabels: {
+    tscBasicScience: "Basic Science",
+    tscSterility: "Integrity & Sterility of Items",
+    tscEnvSafety: "Environmental Safety",
+    tscCommunication: "Communication & Reporting",
+    tscSetup: "Surgical Procedure Set-Up",
+    tscPatientSafety: "Patient Safety",
+    tscSterileTech: "Sterile Technique",
+    tscSupplies: "Preparation of Supplies",
+    tscSurgeonSupport: "Surgeon Support",
+    tscEndProcedure: "End of Procedure Tasks",
+    tscPostop: "Postoperative Tasks",
+  },
+  copy: {
+    guestPrompt: "to save your TS-C progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow NCCT's Tech in Surgery-Certified test plan, from sterilization and environmental safety to sterile technique, surgeon support and room turnover. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the TS-C test plan's proportions",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Basic Science, Sterility & Safety.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your TS-C exam.",
+    ],
+    sourceLine: "Based on NCCT's Tech in Surgery-Certified Detailed Test Plan (effective January 2024). Original questions; facility policy and manufacturer instructions vary.",
+    analyticsKey: "tsc",
+  },
+};
+// IDs: tests 59201-59204, sets 59201-59205 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ukcitbmap: ExamConfig = {
+  id: "ukcitbmap",
+  stateCode: "UKMAP",
+  idBase: 59300,
+  slug: "/citb-managers-professionals",
+  landingPath: "/citb-managers-and-professionals-practice-test",
+  name: "CITB Managers and Professionals HS&E Practice Test",
+  shortName: "CITB Managers and Professionals",
+  examLabel: "CITB HS&E test for Managers and Professionals",
+  fullName: "CITB Health, Safety and Environment (HS&E) test for Managers and Professionals",
+  questionIdPrefix: "UKMAP-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 90,
+  // CITB Managers and Professionals test page (citb.co.uk, checked 2026-11-30; test updated June
+  // 2023): 50 questions, 45 minutes, 90% to pass. Five sections, A Legal and management, B
+  // Occupational health, wellbeing and welfare, C General safety, D High risk activities, E
+  // Environment. CITB publishes no question count per section, so the split is ours: A 12, B 10, C
+  // 11, D 11, E 6, each of A to D divided into two categories for training.
+  blueprint: {
+    mapLaw: 6,
+    mapCdm: 6,
+    mapOccHealth: 6,
+    mapWelfare: 4,
+    mapSiteSafety: 6,
+    mapEquipment: 5,
+    mapHeight: 6,
+    mapExcavation: 5,
+    mapEnvironment: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 59301, name: "Legal & Management", categories: ["mapLaw", "mapCdm"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 59302, name: "Health, Wellbeing & Welfare", categories: ["mapOccHealth", "mapWelfare"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 59303, name: "General Safety", categories: ["mapSiteSafety", "mapEquipment"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 59304, name: "High Risk Activities", categories: ["mapHeight", "mapExcavation"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 59305, name: "Environment", categories: ["mapEnvironment"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    mapLaw: "Law, Duties & Enforcement",
+    mapCdm: "CDM & Project Management",
+    mapOccHealth: "Occupational Health",
+    mapWelfare: "Wellbeing & Welfare",
+    mapSiteSafety: "Fire, Electricity & Site Traffic",
+    mapEquipment: "Plant, Lifting & PPE",
+    mapHeight: "Working at Height",
+    mapExcavation: "Excavations, Confined Spaces & Demolition",
+    mapEnvironment: "Environment",
+  },
+  copy: {
+    guestPrompt: "to save your CITB Managers and Professionals progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the five sections of the CITB test, from legal and management to the environment. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the five CITB sections, 90% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Legal & Management.",
+      "Master each section, then test yourself.",
+      "Keep going. Every section you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CITB test.",
+    ],
+    sourceLine: "Based on CITB's five test sections and on Great Britain health, safety and environmental law and HSE guidance. Original questions, not the CITB question bank.",
+    analyticsKey: "ukcitbmap",
+  },
+};
+// IDs: tests 59301-59304, sets 59301-59305 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
   id: "htl",
@@ -32507,7 +32948,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

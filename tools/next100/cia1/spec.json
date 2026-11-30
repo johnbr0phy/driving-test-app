@@ -1,0 +1,251 @@
+{
+  "id": "cia1",
+  "stateCode": "CIA1",
+  "idBase": "auto",
+  "slug": "/cia-part-1",
+  "landingPath": "/cia-part-1-practice-test",
+  "bankFile": "data/cia-part-1-questions.json",
+  "sourcesDir": "tools/next100/cia1",
+  "name": "CIA Part 1 Practice Test",
+  "shortName": "CIA Part 1",
+  "examLabel": "CIA Part 1 exam",
+  "fullName": "Certified Internal Auditor (CIA) exam, Part 1: Internal Audit Fundamentals",
+  "questionIdPrefix": "CIA1-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "The IIA's CIA Part 1 Expanded Test Specifications (Internal Audit Fundamentals, V2.09.2024; checked 2026-11-30): 125 questions in 150 minutes, scaled 250 to 750 with 600 to pass (no percentage is published; 70% here is Tigertest's practice mark). Sections A Foundations of Internal Auditing 35%, B Ethics and Professionalism 20%, C Governance, Risk Management and Control 30%, D Fraud Risks 15%. Scaled to 50: A 17.5, B 10, C 15, D 7.5; the tie for the last question goes to A, the heavier section: A 18, B 10, C 15, D 7. A is split into two categories of 9 (topics 1 to 4 and 5 to 8), B into two of 5 (topics 1 to 3 and 4 to 6), C into three of 5 (topics 1 to 3, 4 to 6, 7 to 8).",
+  "categories": [
+    {
+      "key": "cia1Foundations",
+      "label": "Purpose, Mandate & Charter",
+      "perTest": 9,
+      "segment": "FND"
+    },
+    {
+      "key": "cia1Services",
+      "label": "Services, Independence & Three Lines",
+      "perTest": 9,
+      "segment": "SVC"
+    },
+    {
+      "key": "cia1Integrity",
+      "label": "Integrity & Objectivity",
+      "perTest": 5,
+      "segment": "INT"
+    },
+    {
+      "key": "cia1Proficiency",
+      "label": "Competency, Due Care & Confidentiality",
+      "perTest": 5,
+      "segment": "PRO"
+    },
+    {
+      "key": "cia1Governance",
+      "label": "Governance, Culture & Ethics",
+      "perTest": 5,
+      "segment": "GOV"
+    },
+    {
+      "key": "cia1Risk",
+      "label": "Risk Management",
+      "perTest": 5,
+      "segment": "RSK"
+    },
+    {
+      "key": "cia1Control",
+      "label": "Internal Control",
+      "perTest": 5,
+      "segment": "CTL"
+    },
+    {
+      "key": "cia1Fraud",
+      "label": "Fraud Risks",
+      "perTest": 7,
+      "segment": "FRD"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Purpose, Mandate & Charter",
+      "categories": [
+        "cia1Foundations"
+      ]
+    },
+    {
+      "name": "Services, Independence & Three Lines",
+      "categories": [
+        "cia1Services"
+      ]
+    },
+    {
+      "name": "Ethics & Professionalism",
+      "categories": [
+        "cia1Integrity",
+        "cia1Proficiency"
+      ]
+    },
+    {
+      "name": "Governance & Risk Management",
+      "categories": [
+        "cia1Governance",
+        "cia1Risk"
+      ]
+    },
+    {
+      "name": "Internal Control & Fraud Risks",
+      "categories": [
+        "cia1Control",
+        "cia1Fraud"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CIA Part 1 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the four sections of The IIA's Part 1 syllabus, from the purpose, mandate and charter of internal auditing to ethics, governance, risk, control and fraud. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Part 1 syllabus proportions, 70% practice mark",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Purpose, Mandate & Charter.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on CIA Part 1."
+    ],
+    "sourceLine": "Based on The IIA's CIA Part 1 syllabus, the Global Internal Audit Standards, the Three Lines Model and the COSO frameworks. Original questions; not affiliated with The IIA."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 156,
+    "saturation": 31,
+    "lightness": 11,
+    "comment": "CIA Part 1 theme (internal audit): deep ledger green"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "Practice for Part 1 of the Certified Internal Auditor exam, Internal Audit Fundamentals: the purpose, mandate and charter of internal auditing, assurance and advisory services, independence and the Three Lines Model, ethics and professionalism, governance, risk management, internal control and fraud risks, weighted like The IIA's Part 1 syllabus.",
+    "org": "The IIA · Certified Internal Auditor exam, Part 1",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "cia part 1 cia exam part 1 certified internal auditor internal auditor exam internal audit fundamentals iia cia cia part one cia p1 internal audit certification global internal audit standards cia practice questions internal audit practitioner iap cia 2025 syllabus",
+    "searchCases": [
+      [
+        "cia part 1",
+        "US"
+      ],
+      [
+        "certified internal auditor",
+        "US"
+      ],
+      [
+        "internal audit fundamentals",
+        "GB"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "CIA Part 1, Internal Audit Fundamentals, is the first of the three parts of The IIA's Certified Internal Auditor exam. It has 125 questions and a time limit of 150 minutes, and is taken on computer at a Pearson VUE test center. Scores are reported on a scale of 250 to 750 and 600 or higher is a pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "125"
+      },
+      {
+        "label": "Time",
+        "value": "150 minutes (2.5 hours)"
+      },
+      {
+        "label": "Pass mark",
+        "value": "600 on a scale of 250 to 750"
+      },
+      {
+        "label": "Delivery",
+        "value": "On computer at Pearson VUE test centers"
+      }
+    ],
+    "basedOn": "The IIA's Certified Internal Auditor page, Certification Candidate Handbook and CIA Part 1 syllabus, checked November 2026",
+    "source": {
+      "name": "The IIA: Certified Internal Auditor (CIA)",
+      "url": "https://www.theiia.org/en/certifications/cia/"
+    }
+  },
+  "landing": {
+    "title": "Free CIA Part 1 Practice Test 2026 - 200 Internal Audit Questions",
+    "metaDescription": "CIA Part 1 practice: 200 original questions on the Global Internal Audit Standards, ethics, governance, risk, control and fraud. Start for free.",
+    "description": "Practice for Part 1 of the Certified Internal Auditor exam, Internal Audit Fundamentals: 200 original questions across the four sections of The IIA's syllabus, from the purpose, mandate and charter of internal auditing, assurance and advisory services, independence and the Three Lines Model to ethics and professionalism, governance, risk management, internal control and fraud risks. Four 50-question tests in the syllabus proportions with an explanation on every question.",
+    "keywords": "CIA Part 1 practice test, CIA exam practice questions, certified internal auditor practice exam, internal audit fundamentals questions, CIA Part 1 2026, Global Internal Audit Standards quiz, IIA CIA exam prep, internal auditor exam questions",
+    "currency": "USD",
+    "subtitle": "200 internal audit questions weighted like The IIA's Part 1 syllabus. Free to start, no account needed.",
+    "featureList": [
+      "200 original CIA Part 1 practice questions",
+      "4 practice tests of 50 questions in the syllabus proportions",
+      "Written to the 2024 Global Internal Audit Standards",
+      "5 training sets by topic",
+      "Instant feedback with explanations that name the standard"
+    ],
+    "howTrain": "Five training sets by topic, from Purpose, Mandate & Charter to Internal Control & Fraud Risks. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Part 1 syllabus, with a 70% practice mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on The IIA's Part 1 Syllabus",
+    "blueprintIntro": "The IIA publishes the weight of each of the four sections of CIA Part 1, and the practice tests here keep that split in 50 questions: 18 on foundations, 10 on ethics and professionalism, 15 on governance, risk management and control, and 7 on fraud risks. The syllabus is aligned with the Global Internal Audit Standards issued in 2024, and so is every question.",
+    "contentAreas": [
+      {
+        "name": "A. Foundations of Internal Auditing",
+        "weight": "35%"
+      },
+      {
+        "name": "B. Ethics and Professionalism",
+        "weight": "20%"
+      },
+      {
+        "name": "C. Governance, Risk Management, and Control",
+        "weight": "30%"
+      },
+      {
+        "name": "D. Fraud Risks",
+        "weight": "15%"
+      }
+    ],
+    "studyHeading": "How to Prepare for CIA Part 1",
+    "studyTips": [
+      {
+        "title": "Learn who does what",
+        "body": "Many Part 1 questions turn on whether a job belongs to the board, senior management, the chief audit executive or the individual internal auditor. For each standard on the mandate, charter, independence and quality, note which of them approves, which discusses and which only gives input."
+      },
+      {
+        "title": "Read the Standards themselves",
+        "body": "The Global Internal Audit Standards are free from The IIA and replaced the old Code of Ethics and Standards. Read the purpose statement, the glossary and the Ethics and Professionalism and Governing domains, and notice the difference between a requirement (must) and a consideration (should or may)."
+      },
+      {
+        "title": "Sort risks and controls quickly",
+        "body": "Practise naming the risk type, telling inherent from residual risk, appetite from tolerance, and a preventive control from a detective or corrective one. Then go one step further and pick the control that fits a given risk."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest set before you take the next one."
+      }
+    ],
+    "faqHeading": "CIA Part 1 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on CIA Part 1 and how long is it?",
+        "a": "The IIA lists 125 questions and 150 minutes (2.5 hours) for Part 1, Internal Audit Fundamentals. Parts 2 and 3 have 100 questions and 120 minutes each. The candidate handbook says there is no penalty for incorrect responses and no scheduled break, so any break you take counts against your time."
+      },
+      {
+        "q": "What score do I need to pass CIA Part 1?",
+        "a": "The IIA converts your raw score to a scale of 250 to 750, and 600 or higher is a pass. The IIA does not publish a percentage. If you pass, your score report says only that you passed; a failing report shows a numeric score and the syllabus areas to improve. The 70% mark on the practice tests here is Tigertest's own practice line, not an IIA figure."
+      },
+      {
+        "q": "What does CIA Part 1 cover?",
+        "a": "The IIA's Part 1 syllabus has four sections: Foundations of Internal Auditing 35%, Ethics and Professionalism 20%, Governance, Risk Management, and Control 30%, and Fraud Risks 15%. It is built around the Global Internal Audit Standards, including the purpose of internal auditing, the mandate and charter, assurance and advisory services, independence and objectivity, and the Three Lines Model."
+      },
+      {
+        "q": "Where do I take the exam, and can I retake it?",
+        "a": "CIA exams are taken on computer at authorized Pearson VUE test centers; The IIA ended online testing in May 2025. The candidate handbook says a failed exam can be retaken 30 days after your last attempt, with a new registration, up to eight attempts in your program window. Eligibility and fees are set by The IIA, so check its site before you apply."
+      },
+      {
+        "q": "Are these real CIA exam questions?",
+        "a": "No. CIA exam questions are confidential. Every question here is written by Tigertest from The IIA's published Part 1 syllabus, the Global Internal Audit Standards, the Three Lines Model and the COSO frameworks, so it covers the same topics without copying the exam. Tigertest is not affiliated with The IIA."
+      }
+    ],
+    "ctaHeading": "Ready to Start CIA Part 1?",
+    "ctaText": "Start for free. No account required. 200 questions across all four sections of the syllabus."
+  }
+}

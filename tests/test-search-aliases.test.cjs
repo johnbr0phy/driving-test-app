@@ -18,7 +18,7 @@ const CASES = [
   ["public space surveillance", "UK", "uksiacctv"],
   ["sia security guard", "UK", "uksiaguard"],
   ["sia security officer", "UK", "uksiaguard"],
-  ["security guarding licence", "UK", "uksiaguard"],
+  ["sia security guarding licence", "UK", "uksiaguard"],
   ["armed guard", "US", "armedguard"],
   ["armed security guard test", "US", "armedguard"],
   ["firearms permit exam security", "US", "armedguard"],

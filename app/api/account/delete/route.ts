@@ -72,6 +72,8 @@ export async function POST(request: NextRequest) {
     await deleteWhere(db, "quizzes", "ownerUid", uid, true);
     await deleteWhere(db, "classes", "teacherUid", uid, true);
     await deleteWhere(db, "enrollments", "uid", uid);
+    // Progress load and save error tally (app/api/sync-error).
+    await db.collection("syncErrors").doc(uid).delete().catch(() => {});
     await deleteWhere(db, "tigerTimeWinners", "uid", uid);
     // Engagement shares the short-lived rank day; anonymous daily totals remain.
     const rankDays = await db.collection("dailyRank").listDocuments();

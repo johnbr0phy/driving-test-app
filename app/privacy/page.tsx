@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "November 29, 2026";
+const UPDATED = "November 30, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -106,6 +106,10 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <strong>Email:</strong> which of our emails we sent you and whether you clicked them.
+              </li>
+              <li>
+                <strong>Errors saving your progress:</strong> if your progress fails to load or save, the error, the page,
+                your browser type and the size of your saved progress, so we can fix it.
               </li>
             </ul>
           </section>
@@ -218,6 +222,7 @@ export default function PrivacyPage() {
               <li>Payment records: as long as tax law requires (normally up to seven years), even after an account is deleted.</li>
               <li>Search terms and anonymous totals: kept, but not linked to you.</li>
               <li>Daily rank answers: deleted after three days.</li>
+              <li>Progress save errors: until you delete your account.</li>
               <li>Google Analytics data: kept by Google for no more than 14 months.</li>
             </ul>
           </section>

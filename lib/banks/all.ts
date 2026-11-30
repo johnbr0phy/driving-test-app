@@ -451,3 +451,4 @@ import "./cia1";
 import "./cfe";
 import "./sphr";
 import "./cmsrn";
+import "./tsc";

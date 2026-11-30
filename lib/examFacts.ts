@@ -44,6 +44,22 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  tsc: {
+    answer:
+      "The Tech in Surgery - Certified exam, TS-C (NCCT), is the National Center for Competency Testing's certification exam for surgical technologists. NCCT's detailed test plan, effective January 2024, gives it 150 scored questions plus 25 unscored pretest questions, with four hours to finish; about 92% are four-option multiple choice and 8% are alternative items such as drag and drop, multi-select and hotspot. Scores run from 200 to 720 and a scaled 575 passes, which is not a fixed percentage. The plan has four content categories: Perioperative Care and Preparation 41 items, Preoperative Care and Preparation 48, Intraoperative Care and Preparation 37, and End of Procedure Tasks and Postoperative Care 24.",
+    rows: [
+      { label: "Questions", value: "175 (150 scored, 25 pretest)" },
+      { label: "Time", value: "4 hours" },
+      { label: "Passing score", value: "575 on a 200 to 720 scale" },
+      { label: "Largest areas", value: "Surgeon Support 26, Sterile Technique 18, Surgical Procedure Set-Up 16" },
+      { label: "Eligibility", value: "NCCT-authorized Tech in Surgery program (student or graduate within 5 years), 3 years of full-time work as a tech in surgery within the past 5 years, or military training" },
+      { label: "Where", value: "Computer based, at a test site or by remote proctoring; English only" },
+      { label: "Retakes", value: "After 30 days for a 2nd and 3rd try, 90 days for a 4th" },
+      { label: "Given by", value: "NCCT" },
+    ],
+    basedOn: "NCCT's TS-C Detailed Test Plan (effective January 2024), Tech in Surgery eligibility criteria and Candidate Handbook (revised January 2026), checked November 2026",
+    source: { name: "NCCT: TS-C Detailed Test Plan", url: "https://www.ncctinc.com/Documents/24%20TS-C%20DTP.pdf" },
+  },
   cmsrn: {
     answer:
       "The CMSRN exam is the Medical-Surgical Nursing Certification Board (MSNCB) certification exam for registered nurses in medical-surgical practice. It has 150 multiple-choice questions, 125 scored and 25 unscored, with three hours to finish. The passing standard score is 95, which MSNCB says is about 71% correct.",

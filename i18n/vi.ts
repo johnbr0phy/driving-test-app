@@ -239,6 +239,17 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    tscBasicScience: "Basic Science",
+    tscSterility: "Integrity & Sterility of Items",
+    tscEnvSafety: "Environmental Safety",
+    tscCommunication: "Communication & Reporting",
+    tscSetup: "Surgical Procedure Set-Up",
+    tscPatientSafety: "Patient Safety",
+    tscSterileTech: "Sterile Technique",
+    tscSupplies: "Preparation of Supplies",
+    tscSurgeonSupport: "Surgeon Support",
+    tscEndProcedure: "End of Procedure Tasks",
+    tscPostop: "Postoperative Tasks",
     cmsrnSafety: "Patient Safety & Infection Prevention",
     cmsrnMeds: "Medications, Pain, Procedures & Nutrition",
     cmsrnHolistic: "Holistic Patient Care",

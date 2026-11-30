@@ -52,7 +52,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   lang?: Language;
   /** "Keep going" switches the visitor to `lang` (a landing in its URL's language). */
   switchLanguage?: boolean;
-  onAnswer?: () => void;
+  /** Runs before the answer is recorded; returning false shows the result without recording it. */
+  onAnswer?: () => boolean | void;
 }) {
   const { user, loading } = useAuth();
   const { setLanguage } = useTranslation();
@@ -62,6 +63,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   const answerDrill = useV2Store((s) => s.answerDrill);
   const { playCorrectSound, playIncorrectSound } = useSound();
   const [picked, setPicked] = useState<number | null>(null);
+  // False when onAnswer declined to record it: then the card does not say it was counted.
+  const [recorded, setRecorded] = useState(true);
   const copy = COPY[lang ?? "en"] ?? COPY.en!;
   const answered = picked !== null;
   const correct = picked === q.correctIndex;
@@ -126,7 +129,10 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
     if (ok) playCorrectSound();
     else playIncorrectSound();
     // Lets the hero hold its Start button text, so nothing above the card moves.
-    onAnswer?.();
+    if (onAnswer?.() === false) {
+      setRecorded(false);
+      return;
+    }
     if (q.v2) {
       const carry = q.v2.carryOver;
       const base = carry && inheritedDrillState(useV2Store.getState().drills[carry.legacyKey], new Set(carry.questionIds));
@@ -230,7 +236,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
             >
               {copy.next}
             </Link>
-            <span className="text-xs text-gray-500 dark:text-gray-400">{copy.saved}</span>
+            {recorded && <span className="text-xs text-gray-500 dark:text-gray-400">{copy.saved}</span>}
           </div>
         </div>
       )}

@@ -24,6 +24,9 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
 import { DmvSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { stateMostMissed } from "@/lib/server/stateMostMissed";
+import { dmvStateTryQuestion } from "@/lib/dmvLandingTryQuestion";
+import { DmvStateTry } from "@/components/DmvStateTry";
+import { DMV_FREE_COUNTS } from "@/lib/examFreeCounts";
 import dmvQuestions from "@/data/questions.json";
 import type { Question } from "@/types";
 
@@ -136,7 +139,9 @@ export default async function StateDMVPracticeTestPage({
     notFound();
   }
 
-  const stateQuestions = (dmvQuestions as Question[]).filter((q) => q.state === state.code);
+  const tryQuestion = dmvStateTryQuestion(state.code);
+  // The try card in the hero asks one of these; the sample block below shows others.
+  const stateQuestions = (dmvQuestions as Question[]).filter((q) => q.state === state.code && q.questionId !== tryQuestion?.questionId);
   const missed = await stateMostMissed(stateQuestions.map((q) => q.questionId), 6);
 
   const rawPassing = state.passCount;
@@ -385,9 +390,9 @@ export default async function StateDMVPracticeTestPage({
             <strong>{state.writtenTestQuestions} multiple-choice questions</strong>{" "}
             and requires a <strong>{state.passingScore}% score</strong> ({rawPassing}{" "}
             correct) to pass. Applicants must be at least{" "}
-            <strong>{permitAgeText(state.minPermitAge, "en")}</strong>. Tigertest offers 200
-            free practice questions drawn from the official{" "}
-            {landingInfo.handbookName} so you pass on your first try.
+            <strong>{permitAgeText(state.minPermitAge, "en")}</strong>. Tigertest has 200 practice
+            questions written from the official {landingInfo.handbookName}: {DMV_FREE_COUNTS.freeQuestions} questions
+            and {DMV_FREE_COUNTS.freeTests} practice tests are free, with no account needed.
           </p>
           <Button asChild
               size="lg"
@@ -397,6 +402,7 @@ export default async function StateDMVPracticeTestPage({
               Start Practicing Free
             </Link>
           </Button>
+          {tryQuestion && <DmvStateTry q={tryQuestion} stateCode={state.code} />}
         </div>
 
         {/* State Stats Cards */}

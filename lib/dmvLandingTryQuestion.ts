@@ -4,6 +4,7 @@ import { hasPositionDependentAnswers } from "@/lib/shuffleOptions";
 import { DMV_ROUTES } from "@/lib/examRoutes";
 import type { LandingTryQuestion } from "@/lib/landingTryQuestion";
 import type { Language } from "@/i18n";
+import type { Question } from "@/types";
 
 const LANGUAGES = ["en", "es", "vi", "ko", "zh"] as const;
 const LETTERS = ["A", "B", "C", "D"] as const;
@@ -39,4 +40,29 @@ export function dmvLandingTryQuestions(): Partial<Record<Language, LandingTryQue
       explanation: q.explanation, practiceHref: DMV_ROUTES.dashboard,
     }];
   }));
+}
+
+/**
+ * The try card on a DMV state landing (app/[slug]/page.tsx): one of that
+ * state's own Set 1 questions, so each state page asks about its own laws.
+ * The shortest suitable one, stable between builds. English only, like the
+ * state pages. Answers are recorded only for a visitor on this state or with
+ * no state yet (components/DmvStateTry.tsx).
+ */
+export function dmvStateTryQuestion(stateCode: string): LandingTryQuestion | null {
+  const size = (q: Question) => q.question.length + q.optionA.length + q.optionB.length + q.optionC.length + q.optionD.length;
+  const q = getTrainingSetQuestions(1, stateCode, "en")
+    .filter((x) => x.type === "State-Specific" && x.state === stateCode && !getSignIdForQuestion(x.questionId) && x.explanation && x.optionD && !hasPositionDependentAnswers(x))
+    .sort((a, b) => size(a) + (/\b(not|except|least|never|false)\b/i.test(a.question) ? 150 : 0) - size(b) - (/\b(not|except|least|never|false)\b/i.test(b.question) ? 150 : 0) || a.questionId.localeCompare(b.questionId))[0];
+  if (!q) return null;
+  const rotation = [...q.questionId].reduce((n, c) => n + c.charCodeAt(0), 0) % 4;
+  const order = [0, 1, 2, 3].map((i) => (i + rotation) % 4);
+  const options = [q.optionA, q.optionB, q.optionC, q.optionD];
+  return {
+    examId: "dmv", setId: 1, questionId: q.questionId, category: q.category,
+    stem: q.question, options: order.map((i) => options[i]),
+    correctIndex: order.indexOf(LETTERS.findIndex((letter) => letter === q.correctAnswer)),
+    optionOrder: order.map((i) => LETTERS[i]).join(""),
+    explanation: q.explanation, practiceHref: `${DMV_ROUTES.dashboard}?state=${stateCode}`,
+  };
 }

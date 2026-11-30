@@ -5,6 +5,7 @@ import { Sparkles, ChevronDown, CheckCircle2, AlertTriangle, XCircle, DollarSign
 import type { OpportunitiesPayload } from "@/lib/server/opportunities";
 import type { DailyBrief } from "@/lib/server/dailyBrief";
 import { MENTIONS_SINCE } from "@/lib/webMentionsSince";
+import { cleanMentionSummary, isSpamMention } from "@/lib/webMentionFilter";
 import { CARD, ROW, STICKY_COL, ShowAllButton, TOP_N, TabHeader, TableScroll, fmtUpdated, useTopN } from "@/components/admin/AdminTabParts";
 
 // The Opportunities tab body on /admin, given the API payload. Kept apart
@@ -195,7 +196,8 @@ function RateCell({ value }: { value: number | null }) {
 function Mentions({ brief }: { brief: DailyBrief }) {
   // Updates written before the search existed have no list.
   if (!brief.mentions && !brief.mentionsError) return null;
-  const mentions = brief.mentions ?? [];
+  // Hide spam saved before the filter existed (parasite SEO PDFs redirect to scams).
+  const mentions = (brief.mentions ?? []).filter((m) => !isSpamMention(m.url));
   const since = new Date(`${MENTIONS_SINCE}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric" });
   return (
     <div className="mt-4 pt-3 border-t border-gray-200 dark:border-gray-800">
@@ -204,12 +206,12 @@ function Mentions({ brief }: { brief: DailyBrief }) {
         <ul className="space-y-2">
           {mentions.map((m) => (
             <li key={m.url} className="text-sm leading-snug">
-              <a href={m.url} target="_blank" rel="noopener noreferrer" className="font-medium text-gray-900 dark:text-gray-50 underline underline-offset-2 break-words">
+              <a href={m.url} target="_blank" rel="noopener noreferrer nofollow" className="font-medium text-gray-900 dark:text-gray-50 underline underline-offset-2 break-words">
                 {m.site}
               </a>
               {m.isNew && <span className="ml-1.5 rounded bg-green-50 dark:bg-green-950 px-1.5 py-0.5 text-[10px] font-semibold text-green-700 dark:text-green-300">NEW</span>}
               {m.date && <span className="ml-1.5 text-xs text-gray-500 dark:text-gray-400">{m.date}</span>}
-              <span className="block text-gray-600 dark:text-gray-300">{m.summary}</span>
+              <span className="block text-gray-600 dark:text-gray-300">{cleanMentionSummary(m.summary)}</span>
             </li>
           ))}
         </ul>

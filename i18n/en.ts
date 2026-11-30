@@ -239,6 +239,17 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    agPermit: "Permits & Carrying Law",
+    agIncident: "Shooting Incidents & Liability",
+    agNomenclature: "Handgun Parts & Ammunition",
+    agSafety: "Firearm Safety, Storage & Care",
+    agForceLaw: "Use of Force Law & Deadly Force",
+    agForceOptions: "Force Options & Restraint",
+    agDeescalation: "De-escalation & Communication",
+    agBias: "Bias, Disability & Mental Health",
+    agActiveShooter: "Active Shooter & Emergencies",
+    agHandling: "Handling & Marksmanship",
+    agRange: "Range Rules & Qualification",
     otrDevelopment: "Development, Conditions & Client Factors",
     otrAssessment: "Assessment Tools & Activity Analysis",
     otrPlanning: "Interpreting Results & Team Planning",

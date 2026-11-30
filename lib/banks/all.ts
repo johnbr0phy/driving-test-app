@@ -455,3 +455,4 @@ import "./tsc";
 import "./ukcitbmap";
 import "./cota";
 import "./otr";
+import "./armedguard";

@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  armedguard: {
+    answer:
+      "There is no single national armed security guard exam. Each state's licensing board sets its own firearms course, written test and range qualification. In California, the Bureau of Security and Investigative Services requires classroom training, a written examination passed at 85 percent and a 50-round range qualification passed at 80 percent before it issues a firearms permit.",
+    rows: [
+      { label: "Who sets it", value: "Each state's security licensing board" },
+      { label: "California written exam", value: "85 percent to pass, given at the end of classroom training" },
+      { label: "California range qualification", value: "50 scored rounds, 200 of 250 points (80%)" },
+      { label: "Other states", value: "Own courses and tests, so confirm with your board or instructor" },
+    ],
+    basedOn: "the California BSIS Firearms Training Manual (July 2023), which reprints the state's Course of Firearm Training regulation, checked November 2026",
+    source: { name: "California BSIS: Firearms Training Manual", url: "https://www.bsis.ca.gov/forms_pubs/firearms_manual.pdf" },
+  },
   otr: {
     answer:
       "The NBCOT OTR exam is the national certification exam for occupational therapists in the United States, run by the National Board for Certification in Occupational Therapy. It has 180 items, single-response multiple-choice questions with three or four options plus six-option multi-select scenario sets, taken in four hours. Scores are reported on a scale of 300 to 600 and 450 is needed to pass.",

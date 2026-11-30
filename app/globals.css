@@ -8545,6 +8545,20 @@
     --brand-gradient-to: 136 40% 96%;
   }
 
+  /* Armed Security Guard theme (US): dark gunmetal olive */
+  [data-theme="armedguard"] {
+    --brand: 66 14% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 66 40% 96%;
+    --brand-hover: 66 14% 10%;
+    --brand-dark: 66 14% 8%;
+    --brand-darker: 66 9% 5%;
+    --brand-muted: 66 30% 68%;
+    --brand-border: 66 30% 80%;
+    --brand-border-light: 66 25% 90%;
+    --brand-gradient-to: 56 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8591,6 +8605,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="armedguard"] {
+    --brand: 66 14% 41.1%;
+    --brand-hover: 66 14% 33.1%;
+    --brand-light: 66 40% 13%;
+    --brand-gradient-to: 56 40% 11%;
+    --brand-border-light: 66 25% 24%;
+    --brand-border: 66 30% 34%;
+    --brand-muted: 66 30% 45%;
+    --brand-dark: 66 14% 65%;
+    --brand-darker: 66 9% 78%;
   }
 
   .dark [data-theme="otr"] {

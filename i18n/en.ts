@@ -239,6 +239,15 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    siaCctvIndustryLaw: "The Industry, Law & Arrest",
+    siaCctvSafetyFire: "Health & Safety, Fire & Emergencies",
+    siaCctvCommsRecords: "Communication, Records & Post-Incident",
+    siaCctvTerrorVulnerable: "Terror Threats & Vulnerable People",
+    siaCctvRoles: "CCTV Purposes, Roles & Stakeholders",
+    siaCctvLegislation: "CCTV Legislation & Codes of Practice",
+    siaCctvProcedures: "Operational Procedures & Audit Trail",
+    siaCctvEquipment: "Equipment & Surveillance Techniques",
+    siaCctvIncidents: "Incidents & Control Room Safety",
     siaSoIndustryLaw: "The Industry, Law & Arrest",
     siaSoSafetyFire: "Health & Safety, Fire & Emergencies",
     siaSoCommsRecords: "Communication, Records & Post-Incident",

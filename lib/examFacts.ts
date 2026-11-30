@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  otr: {
+    answer:
+      "The NBCOT OTR exam is the national certification exam for occupational therapists in the United States, run by the National Board for Certification in Occupational Therapy. It has 180 items, single-response multiple-choice questions with three or four options plus six-option multi-select scenario sets, taken in four hours. Scores are reported on a scale of 300 to 600 and 450 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "180 items: 3- and 4-option multiple choice plus 6-option multi-select scenario sets" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "Scaled score of 450 on a 300 to 600 scale" },
+      { label: "Content", value: "4 domains: 23%, 23%, 38% and 16%" },
+    ],
+    basedOn: "NBCOT's Certification Exam Handbook, Foundations of the NBCOT Certification Examinations page and 2022 OTR Examination Content Outline, checked November 2026",
+    source: { name: "NBCOT: Foundations of the NBCOT Certification Examinations", url: "https://www.nbcot.org/exam-info/foundations" },
+  },
   cota: {
     answer:
       "The NBCOT COTA exam is the national certification exam for occupational therapy assistants in the United States. It has 190 items, a mix of three- and four-option multiple-choice questions and six-option multi-select items, with four hours of exam time at a Pearson test center. Scores are reported on a scale of 300 to 600 and 450 is needed to pass.",

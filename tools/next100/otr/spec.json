@@ -1,0 +1,253 @@
+{
+  "id": "otr",
+  "stateCode": "OTR",
+  "idBase": "auto",
+  "slug": "/otr",
+  "landingPath": "/nbcot-otr-practice-test",
+  "bankFile": "data/otr-questions.json",
+  "sourcesDir": "tools/next100/otr",
+  "name": "NBCOT OTR Practice Test",
+  "shortName": "NBCOT OTR",
+  "examLabel": "NBCOT OTR exam",
+  "fullName": "NBCOT Occupational Therapist Registered (OTR) certification exam",
+  "questionIdPrefix": "OTR-",
+  "icon": "activity",
+  "passPct": 70,
+  "blueprintComment": "NBCOT 2022 OTR Examination Content Outline (ID 82, rev 01/29/25; the blueprint for exams from January 2024, confirmed in the Certification Exam Handbook ID 40 rev 09/25/26; fetched 2026-11-30): Domain 1 Evaluation and Assessment 23%, Domain 2 Analysis, Interpretation and Planning 23%, Domain 3 Select and Manage Interventions 38%, Domain 4 Competency and Practice Management 16%. Scaled to 50: 11.5, 11.5, 19, 8; the tied half question goes to Domain 1 by outline order, so 12, 11, 19, 8. NBCOT publishes no task weights, so the split inside a domain is ours: Domain 1 as 6 + 6 (task 1; tasks 2 and 3), Domain 2 as 6 + 5 (tasks 1 and 2; task 3), Domain 3 as 7 + 6 + 6 (task 2; tasks 1 and 3; tasks 4 to 6). The real exam has 180 items and is scored on a 300 to 600 scale with 450 to pass; 70% here is a practice mark, not NBCOT's standard.",
+  "categories": [
+    {
+      "key": "otrDevelopment",
+      "label": "Development, Conditions & Client Factors",
+      "perTest": 6,
+      "segment": "DEV"
+    },
+    {
+      "key": "otrAssessment",
+      "label": "Assessment Tools & Activity Analysis",
+      "perTest": 6,
+      "segment": "ASM"
+    },
+    {
+      "key": "otrPlanning",
+      "label": "Interpreting Results & Team Planning",
+      "perTest": 6,
+      "segment": "PLN"
+    },
+    {
+      "key": "otrMonitoring",
+      "label": "Monitoring, Precautions & Plan Changes",
+      "perTest": 5,
+      "segment": "MON"
+    },
+    {
+      "key": "otrOccupation",
+      "label": "Occupation-Based Interventions",
+      "perTest": 7,
+      "segment": "OCC"
+    },
+    {
+      "key": "otrSensorimotor",
+      "label": "Preparatory Methods & Sensorimotor Interventions",
+      "perTest": 6,
+      "segment": "SEN"
+    },
+    {
+      "key": "otrDevices",
+      "label": "Orthoses, Assistive Technology & Environment",
+      "perTest": 6,
+      "segment": "DVC"
+    },
+    {
+      "key": "otrPractice",
+      "label": "Competency & Practice Management",
+      "perTest": 8,
+      "segment": "PRA"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Evaluation & Assessment",
+      "categories": [
+        "otrDevelopment",
+        "otrAssessment"
+      ]
+    },
+    {
+      "name": "Analysis, Interpretation & Planning",
+      "categories": [
+        "otrPlanning",
+        "otrMonitoring"
+      ]
+    },
+    {
+      "name": "Occupation-Based & Sensorimotor Interventions",
+      "categories": [
+        "otrOccupation",
+        "otrSensorimotor"
+      ]
+    },
+    {
+      "name": "Devices, Environment & Practice Management",
+      "categories": [
+        "otrDevices",
+        "otrPractice"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NBCOT OTR progress and track every question you miss",
+    "trainingSub": "Four sets that follow the four domains of NBCOT's OTR Examination Content Outline, from evaluation and intervention planning to orthoses, assistive technology and practice management. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the NBCOT outline's proportions, 70% practice mark",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Evaluation & Assessment.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the OTR exam."
+    ],
+    "sourceLine": "Based on NBCOT's 2022 OTR Examination Content Outline and Certification Exam Handbook. Original questions; state practice acts and facility protocols vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 146,
+    "saturation": 45,
+    "lightness": 10,
+    "comment": "NBCOT OTR theme (US occupational therapy): deep fern green"
+  },
+  "mascot": "nptepta",
+  "catalog": {
+    "blurb": "Practice for the NBCOT OTR exam on the 2022 content outline: evaluation and assessment, interpreting results and planning, occupation-based and sensorimotor interventions, orthoses, assistive technology and accessibility, infection control, documentation and professional conduct.",
+    "org": "NBCOT · Occupational Therapist Registered (OTR)",
+    "group": "Healthcare certification exams",
+    "aliases": "otr nbcot nbcot exam nbcot otr otr exam occupational therapist registered occupational therapy board exam ot boards ot board exam occupational therapist certification otr/l ot licensure exam national board for certification in occupational therapy",
+    "searchCases": [
+      [
+        "nbcot",
+        "US"
+      ],
+      [
+        "otr exam",
+        "US"
+      ],
+      [
+        "occupational therapy board exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "an occupational therapy program",
+  "facts": {
+    "answer": "The NBCOT OTR exam is the national certification exam for occupational therapists in the United States, run by the National Board for Certification in Occupational Therapy. It has 180 items, single-response multiple-choice questions with three or four options plus six-option multi-select scenario sets, taken in four hours. Scores are reported on a scale of 300 to 600 and 450 is needed to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "180 items: 3- and 4-option multiple choice plus 6-option multi-select scenario sets"
+      },
+      {
+        "label": "Time",
+        "value": "4 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Scaled score of 450 on a 300 to 600 scale"
+      },
+      {
+        "label": "Content",
+        "value": "4 domains: 23%, 23%, 38% and 16%"
+      }
+    ],
+    "basedOn": "NBCOT's Certification Exam Handbook, Foundations of the NBCOT Certification Examinations page and 2022 OTR Examination Content Outline, checked November 2026",
+    "source": {
+      "name": "NBCOT: Foundations of the NBCOT Certification Examinations",
+      "url": "https://www.nbcot.org/exam-info/foundations"
+    }
+  },
+  "landing": {
+    "title": "Free NBCOT OTR Practice Test 2026 - Occupational Therapy Exam Prep",
+    "metaDescription": "NBCOT OTR practice: 200 original questions on evaluation, planning, interventions, orthoses, accessibility and practice management, with explanations. Start free.",
+    "description": "Practice for the NBCOT Occupational Therapist Registered (OTR) certification exam: 200 original questions across the four domains of NBCOT's 2022 OTR Examination Content Outline, from development, conditions and assessment tools to intervention planning, occupation-based and sensorimotor interventions, orthoses, assistive technology, accessibility standards, infection control, documentation and professional conduct. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "NBCOT OTR practice test, NBCOT practice exam, OTR exam questions, occupational therapy board exam practice, NBCOT exam prep 2026, OT boards practice questions, occupational therapist certification exam",
+    "currency": "USD",
+    "subtitle": "200 occupational therapy questions weighted like the NBCOT OTR outline. Free to start, no account needed.",
+    "featureList": [
+      "200 NBCOT OTR practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the NBCOT OTR content outline",
+      "4 training sets by domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by domain, from Evaluation & Assessment to Devices, Environment & Practice Management. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the four domains of the NBCOT OTR outline, with a 70% practice mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NBCOT OTR Content Outline",
+    "blueprintIntro": "NBCOT publishes the share of the OTR exam that comes from each of four domains in its 2022 OTR Examination Content Outline, the blueprint for exams since January 2024. The practice tests here keep that split in 50 questions. Selecting and managing interventions carries the most weight, with evaluation and planning close behind.",
+    "contentAreas": [
+      {
+        "name": "Domain 1. Evaluation and Assessment",
+        "weight": "23%"
+      },
+      {
+        "name": "Domain 2. Analysis, Interpretation, and Planning",
+        "weight": "23%"
+      },
+      {
+        "name": "Domain 3. Select and Manage Interventions",
+        "weight": "38%"
+      },
+      {
+        "name": "Domain 4. Competency and Practice Management",
+        "weight": "16%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the NBCOT OTR Exam",
+    "studyTips": [
+      {
+        "title": "Study by domain, not by diagnosis",
+        "body": "NBCOT classifies every item by a domain, task and knowledge statement. Read the content outline, then check that you can evaluate, plan, intervene and manage practice for each population, instead of only reviewing conditions one by one."
+      },
+      {
+        "title": "Put safety and precautions first",
+        "body": "Many questions turn on a precaution: hip and sternal precautions, autonomic dysreflexia, orthostatic hypotension, seizure first aid, isolation precautions. Know the signs and the first action for each."
+      },
+      {
+        "title": "Know the numbers that are fixed",
+        "body": "Some facts do not bend: the 2010 ADA Standards for ramps, doors and grab bars, muscle grades, pressure injury stages and developmental milestones. Learn them as a set so the near-miss options stand out."
+      },
+      {
+        "title": "Practice the multi-select format too",
+        "body": "The real exam mixes single-response questions with scenario sets where you pick three of six options. Tigertest questions are single-response, so also work through NBCOT's own sample scenario sets and exam tutorial."
+      }
+    ],
+    "faqHeading": "NBCOT OTR Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the NBCOT OTR exam?",
+        "a": "NBCOT's Certification Exam Handbook says the OTR exam has 180 items: a mix of three- and four-option single-response multiple-choice items and six-option multi-select scenario sets. Each scenario set opens with a practice situation followed by four related items, and you pick the three best options of six. You have four hours of exam time."
+      },
+      {
+        "q": "What score do I need to pass the NBCOT OTR exam?",
+        "a": "NBCOT reports results on a scale of 300 to 600, and a total scaled score of at least 450 is required to pass. That is a scaled score, not a percentage of questions. Tigertest practice tests use a 70% practice mark, which is our own marker and not NBCOT's standard."
+      },
+      {
+        "q": "What does the NBCOT OTR exam cover?",
+        "a": "The 2022 OTR Examination Content Outline has four domains: Evaluation and Assessment 23%, Analysis, Interpretation, and Planning 23%, Select and Manage Interventions 38%, and Competency and Practice Management 16%. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Is there a penalty for wrong answers?",
+        "a": "No. NBCOT says candidates receive credit for each correct response and no points are deducted for selecting incorrect options, on both the single-response items and the multi-select scenario sets. Answer every item."
+      },
+      {
+        "q": "Are these the real NBCOT exam questions?",
+        "a": "No. NBCOT exam content is confidential, and its Code of Conduct bars sharing it. Every question here is written by Tigertest from the published content outline and public primary sources such as the 2010 ADA Standards, CDC guidance and federal regulations. Tigertest is not affiliated with NBCOT. State practice acts and facility protocols vary, so follow the rules where you practice."
+      },
+      {
+        "q": "Does Tigertest include the multi-select scenario sets?",
+        "a": "Not yet. All 200 questions are four-option single-response questions, the format that makes up most of the exam. For the scenario sets, use the sample sets and tutorial NBCOT links from its handbook."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your OTR?",
+    "ctaText": "Start for free. No account required. 200 questions across all four domains of the outline.",
+    "teachClass": "an occupational therapy class",
+    "teachWhat": "case discussions"
+  }
+}

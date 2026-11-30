@@ -239,6 +239,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    otrDevelopment: "Development, Conditions & Client Factors",
+    otrAssessment: "Assessment Tools & Activity Analysis",
+    otrPlanning: "Interpreting Results & Team Planning",
+    otrMonitoring: "Monitoring, Precautions & Plan Changes",
+    otrOccupation: "Occupation-Based Interventions",
+    otrSensorimotor: "Preparatory Methods & Sensorimotor Interventions",
+    otrDevices: "Orthoses, Assistive Technology & Environment",
+    otrPractice: "Competency & Practice Management",
     cotaConditions: "Development, Conditions & Body Functions",
     cotaProfile: "Occupational Profile & Activity Analysis",
     cotaCollab: "Collaboration & Monitoring the Plan",

@@ -42,7 +42,7 @@ try {
   ({ ProgressSyncConflictNotice } = require('../components/ProgressSyncConflictNotice.tsx'));
 } finally { Module._load = originalLoad; }
 
-const { ACCOUNT_LOAD_TIMEOUT_MS } = require('../lib/accountLoad.ts');
+const { ACCOUNT_LOAD_TIMEOUT_MS, ACCOUNT_LOAD_RETRY_TIMEOUT_MS } = require('../lib/accountLoad.ts');
 const guard = require('../lib/mcpProgressGuard.ts');
 const snapshot = (count) => ({
   exists: () => true,
@@ -76,7 +76,10 @@ test('a stalled initial read settles, preserves local progress and cannot author
   setup(t, 'stalled-load');
   read = () => new Promise(() => {});
   const loading = useStore.getState().loadUserData(authState.user.uid);
-  t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
+  t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS - 1);
+  await settle();
+  assert.equal(useStore.getState().firestoreLoaded, false, 'still waiting just before the deadline');
+  t.mock.timers.tick(1);
   await loading;
   authState.loading = false; // AuthProvider resumes after awaiting loadUserData.
   assert.equal(useStore.getState().firestoreLoaded, true);
@@ -93,7 +96,7 @@ test('retry loads fresh progress on the same page; a late timed-out response can
   let resolveOld;
   read = () => new Promise((resolve) => { resolveOld = resolve; });
   const loading = useStore.getState().loadUserData(authState.user.uid);
-  t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
+  t.mock.timers.tick(ACCOUNT_LOAD_RETRY_TIMEOUT_MS);
   await loading;
   authState.loading = false;
   const retry = tryAgain();
@@ -115,7 +118,7 @@ test('a failed retry re-enables Try again and leaves the notice visible', async 
   read = () => new Promise(() => {});
   const retry = tryAgain().props.onClick();
   assert.equal(tryAgain().props.disabled, true);
-  t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
+  t.mock.timers.tick(ACCOUNT_LOAD_RETRY_TIMEOUT_MS);
   await retry;
   assert.equal(tryAgain().props.disabled, false);
   assert.equal(notice().type, AccountLoadNotice);
@@ -143,7 +146,7 @@ test('normal loads and immediate failures settle without waiting for the deadlin
   authState.loading = false;
   assert.equal(page(), 'practice page');
   assert.equal(notice(), null);
-  t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
+  t.mock.timers.tick(ACCOUNT_LOAD_RETRY_TIMEOUT_MS);
   assert.equal(useStore.getState().training.correctCount, 15);
 
   useStore.setState({ loadedUid: null });
@@ -174,11 +177,26 @@ test('Refresh page requests a full reload immediately and keeps the stale-save g
   } finally { global.window = previousWindow; }
 });
 
+test('after a timeout, Try again waits longer than the first read', async (t) => {
+  setup(t, 'slow-retry');
+  useStore.setState({ firestoreLoaded: true });
+  authState.loading = false;
+  let resolve;
+  read = () => new Promise((r) => { resolve = r; });
+  const retry = tryAgain().props.onClick();
+  t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS + 1);
+  resolve(snapshot(21));
+  await retry;
+  assert.equal(useStore.getState().training.correctCount, 21, 'a slow read past 10 s still loads');
+  assert.equal(notice(), null);
+});
+
 test('a stalled guest-conflict check settles as unknown instead of hanging sign-in', async (t) => {
   setup(t, 'stalled-check');
   read = () => new Promise(() => {});
   const checking = useStore.getState().checkUserHasData('stalled-check');
-  t.mock.timers.tick(ACCOUNT_LOAD_TIMEOUT_MS);
+  // Earlier tests timed out, so this read has the longer retry deadline.
+  t.mock.timers.tick(ACCOUNT_LOAD_RETRY_TIMEOUT_MS);
   assert.equal(await checking, null, 'Unknown, so the guest state is never pushed over the account');
   read = async () => ({ exists: () => true, data: () => ({ completedTests: [{ testId: 1 }] }) });
   assert.equal(await useStore.getState().checkUserHasData('stalled-check'), true);

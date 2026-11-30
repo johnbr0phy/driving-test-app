@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  mpre: {
+    answer:
+      "The MPRE (Multistate Professional Responsibility Examination) is NCBE's two-hour, 60-question multiple-choice exam on the rules of professional conduct for lawyers and judges. Fifty questions are scored and ten are unscored pretest questions. Scores are reported on a scale of 50 to 150, and each jurisdiction sets its own passing score.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice (50 scored, 10 unscored pretest), 4 options each" },
+      { label: "Time", value: "2 hours" },
+      { label: "Score", value: "Scaled 50 to 150; each jurisdiction sets its passing score" },
+      { label: "Delivery", value: "On computer at Pearson VUE test centers, three times a year" },
+    ],
+    basedOn: "NCBE's About the MPRE, Preparing for the MPRE and MPRE Scores pages and the MPRE Subject Matter Outline, checked November 2026",
+    source: { name: "NCBE: Preparing for the MPRE", url: "https://www.ncbex.org/exams/mpre/preparing-mpre" },
+  },
   kcsa: {
   "answer": "The Kubernetes and Cloud Native Security Associate (KCSA) exam has 60 multiple-choice questions in 90 minutes, with a 75% passing score. Its six domains cover cloud native security, cluster components, security fundamentals, threat modeling, platform security and compliance. Tigertest provides 200 original questions in four shorter nonoverlapping 50-question practice blocks, plus four topic training sets.",
   "rows": [

@@ -239,6 +239,18 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mpreRegulation: "Regulation of the Legal Profession",
+    mpreClientLawyer: "The Client-Lawyer Relationship",
+    mpreConfidentiality: "Client Confidentiality",
+    mpreConflicts: "Conflicts of Interest",
+    mpreCompetence: "Competence, Malpractice & Civil Liability",
+    mpreLitigation: "Litigation & Other Advocacy",
+    mpreThirdPersons: "Transactions with Persons Other Than Clients",
+    mpreRoles: "Different Roles of the Lawyer",
+    mpreSafekeeping: "Safekeeping Funds & Property",
+    mpreAdvertising: "Communications About Legal Services",
+    mprePublicDuties: "Duties to the Public & Legal System",
+    mpreJudicial: "Judicial Conduct",
     nycLicensing: "Licensing and Driver Duties",
     nycVehicle: "Vehicle and Equipment",
     nycOperations: "Passenger Service and Operations",

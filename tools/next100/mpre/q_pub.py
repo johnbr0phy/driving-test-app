@@ -1,0 +1,18 @@
+Q = [
+    ("How many hours of pro bono legal service a year should a lawyer aspire to render under ABA Model Rule 6.1?",
+     "At least 50",
+     ["At least 20", "At least 100", "At least 200"],
+     "Model Rule 6.1 says a lawyer should aspire to render at least 50 hours of pro bono publico legal services per year. It is an aspiration, not an enforceable duty, and states may set a different figure."),
+    ("Which reason is good cause for a lawyer to seek to avoid a court appointment?",
+     "An unreasonable burden",
+     ["The client's unpopularity", "A preference for other work", "A heavy social calendar"],
+     "Model Rule 6.2 lists as good cause a likely rule violation, an unreasonable financial burden, or a client or cause so repugnant that the representation would be impaired."),
+    ("A lawyer makes political contributions in order to win a government legal contract. What does Model Rule 7.6 forbid?",
+     "Accepting the resulting work",
+     ["Contributing to any campaign", "Bidding for any public work", "Keeping the donation private"],
+     "Model Rule 7.6 forbids accepting a government legal engagement or judicial appointment if the lawyer made or solicited political contributions for the purpose of obtaining it."),
+    ("What state of mind makes a lawyer's false statement about a judge's integrity a violation?",
+     "Knowledge or recklessness",
+     ["Negligence in checking facts", "Any strong disagreement", "Intent to win a pending case"],
+     "Model Rule 8.2 bars a statement about a judge's qualifications or integrity that the lawyer knows to be false or makes with reckless disregard as to its truth or falsity."),
+]

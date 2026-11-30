@@ -1,0 +1,313 @@
+{
+  "id": "mpre",
+  "stateCode": "MPRE",
+  "idBase": "auto",
+  "slug": "/mpre",
+  "landingPath": "/mpre-practice-test",
+  "bankFile": "data/mpre-questions.json",
+  "sourcesDir": "tools/next100/mpre",
+  "name": "MPRE Practice Test",
+  "shortName": "MPRE",
+  "examLabel": "MPRE",
+  "fullName": "Multistate Professional Responsibility Examination (MPRE)",
+  "questionIdPrefix": "MPRE-",
+  "icon": "book",
+  "passPct": 70,
+  "blueprintComment": "NCBE MPRE Subject Matter Outline (ncbex.org, copyright 2013, still the outline linked from NCBE's Preparing for the MPRE page; checked 2026-11-30): twelve areas given as approximate ranges. Midpoints I 9, II 13, III 9, IV 15, V 9, VI 13, VII 5, VIII 7, IX 5, X 7, XI 3, XII 5 (sum 100). Halved for 50 questions every area ends in .5, so the six largest areas round up: I 5, II 7, III 5, IV 8, V 5, VI 7, VII 2, VIII 3, IX 2, X 3, XI 1, XII 2. The real MPRE has 60 questions (50 scored) and a scaled score of 50 to 150 with a passing score set by each jurisdiction; NCBE publishes no percent pass mark, so 70% here is a practice mark only.",
+  "categories": [
+    {
+      "key": "mpreRegulation",
+      "label": "Regulation of the Legal Profession",
+      "perTest": 5,
+      "segment": "REG"
+    },
+    {
+      "key": "mpreClientLawyer",
+      "label": "The Client-Lawyer Relationship",
+      "perTest": 7,
+      "segment": "CLR"
+    },
+    {
+      "key": "mpreConfidentiality",
+      "label": "Client Confidentiality",
+      "perTest": 5,
+      "segment": "CON"
+    },
+    {
+      "key": "mpreConflicts",
+      "label": "Conflicts of Interest",
+      "perTest": 8,
+      "segment": "COI"
+    },
+    {
+      "key": "mpreCompetence",
+      "label": "Competence, Malpractice & Civil Liability",
+      "perTest": 5,
+      "segment": "CMP"
+    },
+    {
+      "key": "mpreLitigation",
+      "label": "Litigation & Other Advocacy",
+      "perTest": 7,
+      "segment": "LIT"
+    },
+    {
+      "key": "mpreThirdPersons",
+      "label": "Transactions with Persons Other Than Clients",
+      "perTest": 2,
+      "segment": "TRN"
+    },
+    {
+      "key": "mpreRoles",
+      "label": "Different Roles of the Lawyer",
+      "perTest": 3,
+      "segment": "ROL"
+    },
+    {
+      "key": "mpreSafekeeping",
+      "label": "Safekeeping Funds & Property",
+      "perTest": 2,
+      "segment": "SAF"
+    },
+    {
+      "key": "mpreAdvertising",
+      "label": "Communications About Legal Services",
+      "perTest": 3,
+      "segment": "ADV"
+    },
+    {
+      "key": "mprePublicDuties",
+      "label": "Duties to the Public & Legal System",
+      "perTest": 1,
+      "segment": "PUB"
+    },
+    {
+      "key": "mpreJudicial",
+      "label": "Judicial Conduct",
+      "perTest": 2,
+      "segment": "JUD"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Regulation & the Client-Lawyer Relationship",
+      "categories": [
+        "mpreRegulation",
+        "mpreClientLawyer"
+      ]
+    },
+    {
+      "name": "Confidentiality & Conflicts of Interest",
+      "categories": [
+        "mpreConfidentiality",
+        "mpreConflicts"
+      ]
+    },
+    {
+      "name": "Competence, Malpractice & Litigation",
+      "categories": [
+        "mpreCompetence",
+        "mpreLitigation"
+      ]
+    },
+    {
+      "name": "Other Roles, Client Funds, Advertising & Judges",
+      "categories": [
+        "mpreThirdPersons",
+        "mpreRoles",
+        "mpreSafekeeping",
+        "mpreAdvertising",
+        "mprePublicDuties",
+        "mpreJudicial"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your MPRE progress and track every question you miss",
+    "trainingSub": "Four sets that follow the twelve areas of NCBE's MPRE Subject Matter Outline, from regulation of the profession and conflicts of interest to client funds, advertising and judicial conduct. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the MPRE outline's proportions, 70% practice mark",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Regulation & the Client-Lawyer Relationship.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the MPRE."
+    ],
+    "sourceLine": "Based on NCBE's MPRE Subject Matter Outline, the ABA Model Rules of Professional Conduct and the ABA Model Code of Judicial Conduct. Original questions; your state's own rules may differ."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 309,
+    "saturation": 52,
+    "lightness": 12,
+    "comment": "MPRE theme (US legal ethics): deep robe aubergine"
+  },
+  "mascot": "lsat",
+  "catalog": {
+    "blurb": "Practice for the MPRE, the legal ethics exam required for bar admission in almost every US jurisdiction: conflicts of interest, the client-lawyer relationship, confidentiality, litigation ethics, client funds, advertising and judicial conduct, weighted like NCBE's subject matter outline.",
+    "org": "NCBE · Multistate Professional Responsibility Examination",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "mpre multistate professional responsibility examination exam legal ethics exam professional responsibility test ncbe mpre bar exam ethics model rules of professional conduct law student ethics exam bar admission ethics test mpre questions",
+    "searchCases": [
+      [
+        "mpre",
+        "US"
+      ],
+      [
+        "multistate professional responsibility",
+        "US"
+      ],
+      [
+        "legal ethics exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a professional responsibility course",
+  "facts": {
+    "answer": "The MPRE (Multistate Professional Responsibility Examination) is NCBE's two-hour, 60-question multiple-choice exam on the rules of professional conduct for lawyers and judges. Fifty questions are scored and ten are unscored pretest questions. Scores are reported on a scale of 50 to 150, and each jurisdiction sets its own passing score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "60 multiple choice (50 scored, 10 unscored pretest), 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Score",
+        "value": "Scaled 50 to 150; each jurisdiction sets its passing score"
+      },
+      {
+        "label": "Delivery",
+        "value": "On computer at Pearson VUE test centers, three times a year"
+      }
+    ],
+    "basedOn": "NCBE's About the MPRE, Preparing for the MPRE and MPRE Scores pages and the MPRE Subject Matter Outline, checked November 2026",
+    "source": {
+      "name": "NCBE: Preparing for the MPRE",
+      "url": "https://www.ncbex.org/exams/mpre/preparing-mpre"
+    }
+  },
+  "landing": {
+    "title": "Free MPRE Practice Test 2026 - 200 Legal Ethics Questions",
+    "metaDescription": "MPRE practice: 200 original questions on conflicts, confidentiality, client funds, litigation ethics and judicial conduct, weighted like the NCBE outline. Start free.",
+    "description": "Practice for the Multistate Professional Responsibility Examination: 200 original questions across the twelve areas of NCBE's MPRE Subject Matter Outline, from regulation of the legal profession, the client-lawyer relationship, confidentiality and conflicts of interest to litigation ethics, client trust accounts, advertising and judicial conduct. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "MPRE practice test, MPRE practice questions, multistate professional responsibility exam practice, legal ethics practice test, MPRE 2026, model rules of professional conduct questions, MPRE prep free",
+    "currency": "USD",
+    "subtitle": "200 legal ethics questions weighted like the NCBE outline. Free to start, no account needed.",
+    "featureList": [
+      "200 original MPRE practice questions",
+      "4 practice tests of 50 questions, the number of scored questions on the MPRE",
+      "Tests weighted like NCBE's MPRE Subject Matter Outline",
+      "4 training sets by topic",
+      "Instant feedback with explanations that name the rule"
+    ],
+    "howTrain": "Four training sets by topic, from Regulation & the Client-Lawyer Relationship to Other Roles, Client Funds, Advertising & Judges. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like NCBE's outline, with an explanation of the right answer on every question. The real MPRE reports a scaled score, so the 70% line here is a practice mark, not the exam's passing score.",
+    "blueprintHeading": "Built on the MPRE Subject Matter Outline",
+    "blueprintIntro": "NCBE publishes the approximate share of MPRE questions that comes from each of twelve areas, and the practice tests here follow the midpoint of each range. Conflicts of interest is the largest area, followed by the client-lawyer relationship and litigation and other forms of advocacy.",
+    "contentAreas": [
+      {
+        "name": "I. Regulation of the Legal Profession",
+        "weight": "6 to 12%"
+      },
+      {
+        "name": "II. The Client-Lawyer Relationship",
+        "weight": "10 to 16%"
+      },
+      {
+        "name": "III. Client Confidentiality",
+        "weight": "6 to 12%"
+      },
+      {
+        "name": "IV. Conflicts of Interest",
+        "weight": "12 to 18%"
+      },
+      {
+        "name": "V. Competence, Malpractice & Civil Liability",
+        "weight": "6 to 12%"
+      },
+      {
+        "name": "VI. Litigation & Other Advocacy",
+        "weight": "10 to 16%"
+      },
+      {
+        "name": "VII. Transactions with Persons Other Than Clients",
+        "weight": "2 to 8%"
+      },
+      {
+        "name": "VIII. Different Roles of the Lawyer",
+        "weight": "4 to 10%"
+      },
+      {
+        "name": "IX. Safekeeping Funds & Property",
+        "weight": "2 to 8%"
+      },
+      {
+        "name": "X. Communications About Legal Services",
+        "weight": "4 to 10%"
+      },
+      {
+        "name": "XI. Duties to the Public & Legal System",
+        "weight": "2 to 4%"
+      },
+      {
+        "name": "XII. Judicial Conduct",
+        "weight": "2 to 8%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the MPRE",
+    "studyTips": [
+      {
+        "title": "Learn the words that decide the answer",
+        "body": "The Model Rules turn on a few defined terms: informed consent, confirmed in writing, a writing signed by the client, knows, reasonably believes, screened. Many questions come down to which of these a rule requires, so learn the exact standard for each rule rather than its general idea."
+      },
+      {
+        "title": "Separate must, may and must not",
+        "body": "For every rule, sort conduct into what a lawyer is required to do, what is left to the lawyer's judgment, and what is forbidden. Confidentiality exceptions are mostly permissive, candor to the tribunal is mandatory, and mixing them up is the most common mistake."
+      },
+      {
+        "title": "Give conflicts the most time",
+        "body": "Conflicts of interest is the largest area of the outline. Work through current client, former client, prospective client, government lawyer and former judge conflicts one at a time, and for each learn who must consent, in what form, and whether screening cures imputation to the firm."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest area before you sit another test. NCBE tests the ABA Model Rules, not your state's version, so study the model text."
+      }
+    ],
+    "faqHeading": "MPRE Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the MPRE and how long is it?",
+        "a": "NCBE says the MPRE has 60 multiple-choice questions, each with four answer choices, and lasts two hours. Fifty questions are scored and ten are unscored pretest questions that look the same, so answer every question. There is no penalty for a wrong answer. The exam is given on computer at Pearson VUE test centers three times a year."
+      },
+      {
+        "q": "What is a passing MPRE score?",
+        "a": "There is no single passing score. NCBE reports MPRE scores on a scale from 50 to 150, and each jurisdiction sets its own passing score, so check the bar admission agency where you plan to be admitted. Because scores are scaled by equating, NCBE says the number of correct answers needed for a given scaled score cannot be known in advance. The 70% line on the practice tests here is a practice mark only."
+      },
+      {
+        "q": "What does the MPRE cover?",
+        "a": "NCBE's subject matter outline lists twelve areas with approximate weights: conflicts of interest 12 to 18%, the client-lawyer relationship 10 to 16%, litigation and other forms of advocacy 10 to 16%, regulation of the legal profession, client confidentiality and competence and malpractice 6 to 12% each, different roles of the lawyer and communications about legal services 4 to 10% each, transactions with persons other than clients, safekeeping funds and judicial conduct 2 to 8% each, and lawyers' duties to the public 2 to 4%."
+      },
+      {
+        "q": "Which rules does the MPRE test?",
+        "a": "NCBE says the MPRE is based on the law governing the conduct and discipline of lawyers and judges, including the ABA Model Rules of Professional Conduct, the ABA Model Code of Judicial Conduct, controlling constitutional decisions and generally accepted principles from leading cases and procedural and evidentiary rules. It does not test your state's local rules, and amendments to the ABA rules are tested no earlier than one year after the ABA approves them."
+      },
+      {
+        "q": "Who has to take the MPRE?",
+        "a": "NCBE says the MPRE is required for admission to the bar in all US jurisdictions except Wisconsin and Puerto Rico, and that Connecticut and New Jersey accept a law school course on professional responsibility in place of a passing score. Each jurisdiction decides when you may take it and how long a score stays valid, so check with yours."
+      },
+      {
+        "q": "Are these real MPRE questions?",
+        "a": "No. Every question here is written by Tigertest from NCBE's published outline and the text of the ABA model rules, and none is copied from an NCBE sample or past question. The questions are shorter than the fact patterns on the real exam and focus on the rule each one turns on. Tigertest is not affiliated with NCBE or the American Bar Association."
+      }
+    ],
+    "ctaHeading": "Ready to Practice for the MPRE?",
+    "ctaText": "Start for free. No account required. 200 questions across all twelve areas of the outline.",
+    "teachClass": "a professional responsibility class",
+    "teachWhat": "legal ethics rules"
+  }
+}

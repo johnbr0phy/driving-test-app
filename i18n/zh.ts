@@ -241,6 +241,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    forEmergent: "Emergent Literacy & Phonemic Awareness",
+    forPhonics: "Phonics, High-Frequency Words & Spelling",
+    forWordAnalysis: "Word Analysis: Syllables & Morphemes",
+    forFluency: "Reading Fluency",
+    forVocabulary: "Academic Language & Vocabulary",
+    forLiterary: "Literary Text Comprehension",
+    forInformational: "Informational Text Comprehension",
+    forAssessment: "Assessing Reading Development",
+    forInstruction: "Reading Instruction Best Practices",
     mpreRegulation: "Regulation of the Legal Profession",
     mpreClientLawyer: "The Client-Lawyer Relationship",
     mpreConfidentiality: "Client Confidentiality",

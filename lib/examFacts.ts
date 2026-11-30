@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  foundreading: {
+    answer:
+      "The Foundations of Reading test is Pearson's teacher licensure exam on reading development and instruction, used by Massachusetts as MTEL 190 and by other states under field 190 or 890. It has 100 multiple-choice questions and 2 open-response items, with 4 hours of testing time, and is taken on computer at a test center or with online proctoring.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice plus 2 open-response items" },
+      { label: "Time", value: "4 hours, plus a 15-minute tutorial" },
+      { label: "Scoring", value: "Multiple choice 80%, open response 20%" },
+      { label: "Passing score", value: "Set by each state (240 scaled for MTEL)" },
+    ],
+    basedOn: "Pearson's Foundations of Reading test design and framework pages for fields 190 and 890, checked November 2026",
+    source: { name: "MTEL: Foundations of Reading (190) test objectives", url: "https://www.mtel.nesinc.com/Content/StudyGuide/MA_SG_OBJ_190.htm" },
+  },
   mpre: {
     answer:
       "The MPRE (Multistate Professional Responsibility Examination) is NCBE's two-hour, 60-question multiple-choice exam on the rules of professional conduct for lawyers and judges. Fifty questions are scored and ten are unscored pretest questions. Scores are reported on a scale of 50 to 150, and each jurisdiction sets its own passing score.",

@@ -239,6 +239,14 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sphrStrategy: "Strategy & HR Planning",
+    sphrMetrics: "Business Metrics, Evidence & Risk",
+    sphrCulture: "Culture, Change & Federal Law",
+    sphrWorkforce: "Workforce Planning & Talent Acquisition",
+    sphrDevelop: "Development, Performance & Careers",
+    sphrLabor: "Engagement, Labor & Offboarding",
+    sphrRewards: "Total Rewards",
+    sphrInfoSafety: "HR Information, Safety & Security",
     cfeAccounting: "Accounting & Financial Statement Fraud",
     cfeAssetMisapp: "Asset Misappropriation",
     cfeCorruption: "Corruption, Procurement & Public Sector Fraud",

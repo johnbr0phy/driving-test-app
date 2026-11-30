@@ -8461,6 +8461,20 @@
     --brand-gradient-to: 154 40% 96%;
   }
 
+  /* SPHR theme (HRCI senior HR certification): deep boardroom navy */
+  [data-theme="sphr"] {
+    --brand: 233 77% 11%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 233 40% 96%;
+    --brand-hover: 233 77% 7%;
+    --brand-dark: 233 77% 5%;
+    --brand-darker: 233 72% 4%;
+    --brand-muted: 233 30% 68%;
+    --brand-border: 233 30% 80%;
+    --brand-border-light: 233 25% 90%;
+    --brand-gradient-to: 223 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8507,6 +8521,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="sphr"] {
+    --brand: 233 77% 50%;
+    --brand-hover: 233 77% 42%;
+    --brand-light: 233 40% 13%;
+    --brand-gradient-to: 223 40% 11%;
+    --brand-border-light: 233 25% 24%;
+    --brand-border: 233 30% 34%;
+    --brand-muted: 233 30% 45%;
+    --brand-dark: 233 77% 67%;
+    --brand-darker: 233 72% 78%;
   }
 
   .dark [data-theme="cfe"] {

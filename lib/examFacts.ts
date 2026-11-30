@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sphr: {
+    answer:
+      "The SPHR (Senior Professional in Human Resources) is HRCI's certification for senior HR leaders who plan strategy and policy under US law. The exam has 115 scored questions plus 25 unscored pretest questions and allows 2 hours and 30 minutes, at a Pearson VUE test center or online through OnVUE. HRCI reports a scaled score, and 500 is needed to pass.",
+    rows: [
+      { label: "Questions", value: "115 scored plus 25 pretest, mostly multiple choice" },
+      { label: "Time", value: "2 hours 30 minutes, plus 30 minutes of administration time" },
+      { label: "Pass mark", value: "Scaled score of 500 (HRCI publishes no percentage)" },
+      { label: "Delivery", value: "Pearson VUE test center or OnVUE online proctoring" },
+    ],
+    basedOn: "HRCI's SPHR certification page, SPHR Exam Content Outline and Certification Policies and Procedures Handbook (revised October 2026), checked November 2026",
+    source: { name: "HRCI: SPHR certification", url: "https://www.hrci.org/our-programs/our-certifications/sphr" },
+  },
   cfe: {
     answer:
       "The CFE Exam is the Association of Certified Fraud Examiners' test for the Certified Fraud Examiner credential. It has three separately timed multiple-choice sections: Fraud Schemes and Financial Crimes (120 questions, 2.5 hours), Fraud Investigations and Legal Issues (120 questions, 2.5 hours) and Fraud Prevention and Deterrence (70 questions, 1.5 hours). You must answer at least 75% of the questions in each section correctly.",

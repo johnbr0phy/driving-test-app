@@ -1,0 +1,257 @@
+{
+  "id": "sphr",
+  "stateCode": "SPHR",
+  "idBase": "auto",
+  "slug": "/sphr",
+  "landingPath": "/sphr-practice-test",
+  "bankFile": "data/sphr-questions.json",
+  "sourcesDir": "tools/next100/sphr",
+  "name": "SPHR Practice Test",
+  "shortName": "SPHR",
+  "examLabel": "SPHR exam",
+  "fullName": "HRCI Senior Professional in Human Resources (SPHR) exam",
+  "questionIdPrefix": "SPHR-",
+  "icon": "building",
+  "passPct": 70,
+  "blueprintComment": "HRCI SPHR Exam Content Outline (took effect in 2024; current PDF copyright 2026, checked 2026-11-30): Leadership and Strategy 33%, Workforce Planning and Talent Acquisition 17%, Talent Management 23%, Total Rewards 17%, HR Information Management, Safety, and Security 10%. Scaled to 50: 16.5, 8.5, 11.5, 8.5, 5; the three half remainders tie, and the two largest areas take the extra question: 17, 8, 12, 8, 5. Leadership and Strategy is split 6/6/5 (strategy and HR planning; metrics, evidence and risk; culture, change and federal law) and Talent Management 6/6 (development, performance and careers; engagement, labor and offboarding). HRCI reports a scaled score with 500 to pass and publishes no percentage; 70% is Tigertest's practice line.",
+  "categories": [
+    {
+      "key": "sphrStrategy",
+      "label": "Strategy & HR Planning",
+      "perTest": 6,
+      "segment": "STR"
+    },
+    {
+      "key": "sphrMetrics",
+      "label": "Business Metrics, Evidence & Risk",
+      "perTest": 6,
+      "segment": "MET"
+    },
+    {
+      "key": "sphrCulture",
+      "label": "Culture, Change & Federal Law",
+      "perTest": 5,
+      "segment": "CUL"
+    },
+    {
+      "key": "sphrWorkforce",
+      "label": "Workforce Planning & Talent Acquisition",
+      "perTest": 8,
+      "segment": "WFP"
+    },
+    {
+      "key": "sphrDevelop",
+      "label": "Development, Performance & Careers",
+      "perTest": 6,
+      "segment": "DEV"
+    },
+    {
+      "key": "sphrLabor",
+      "label": "Engagement, Labor & Offboarding",
+      "perTest": 6,
+      "segment": "LAB"
+    },
+    {
+      "key": "sphrRewards",
+      "label": "Total Rewards",
+      "perTest": 8,
+      "segment": "REW"
+    },
+    {
+      "key": "sphrInfoSafety",
+      "label": "HR Information, Safety & Security",
+      "perTest": 5,
+      "segment": "INF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Strategy, Metrics & Risk",
+      "categories": [
+        "sphrStrategy",
+        "sphrMetrics"
+      ]
+    },
+    {
+      "name": "Culture, Change & Workforce Planning",
+      "categories": [
+        "sphrCulture",
+        "sphrWorkforce"
+      ]
+    },
+    {
+      "name": "Talent Management",
+      "categories": [
+        "sphrDevelop",
+        "sphrLabor"
+      ]
+    },
+    {
+      "name": "Total Rewards, HR Technology & Safety",
+      "categories": [
+        "sphrRewards",
+        "sphrInfoSafety"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your SPHR progress and track every question you miss",
+    "trainingSub": "Four sets that follow the five functional areas of HRCI's SPHR Exam Content Outline, from leadership and strategy to total rewards, HR technology and safety. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the SPHR outline's proportions",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Strategy, Metrics & Risk.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your SPHR exam."
+    ],
+    "sourceLine": "Based on HRCI's SPHR Exam Content Outline and US federal employment law as published by the agencies that enforce it. Original questions; state rules vary. Not affiliated with HRCI."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 233,
+    "saturation": 77,
+    "lightness": 11,
+    "comment": "SPHR theme (HRCI senior HR certification): deep boardroom navy"
+  },
+  "mascot": "phr",
+  "catalog": {
+    "blurb": "Practice for HRCI's Senior Professional in Human Resources exam: leadership and strategy, workforce planning and talent acquisition, talent management, total rewards, and HR information, safety and security, weighted like the SPHR Exam Content Outline.",
+    "org": "HRCI · Senior Professional in Human Resources",
+    "group": "Human resources exams",
+    "aliases": "sphr senior professional in human resources hrci sphr exam sphr certification senior hr certification hr director exam strategic hr hr leadership exam sphr practice questions sphr test prep human resources senior exam",
+    "searchCases": [
+      [
+        "sphr",
+        "US"
+      ],
+      [
+        "senior professional in human resources",
+        "US"
+      ],
+      [
+        "sphr exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "an SPHR exam prep program",
+  "facts": {
+    "answer": "The SPHR (Senior Professional in Human Resources) is HRCI's certification for senior HR leaders who plan strategy and policy under US law. The exam has 115 scored questions plus 25 unscored pretest questions and allows 2 hours and 30 minutes, at a Pearson VUE test center or online through OnVUE. HRCI reports a scaled score, and 500 is needed to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "115 scored plus 25 pretest, mostly multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours 30 minutes, plus 30 minutes of administration time"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Scaled score of 500 (HRCI publishes no percentage)"
+      },
+      {
+        "label": "Delivery",
+        "value": "Pearson VUE test center or OnVUE online proctoring"
+      }
+    ],
+    "basedOn": "HRCI's SPHR certification page, SPHR Exam Content Outline and Certification Policies and Procedures Handbook (revised October 2026), checked November 2026",
+    "source": {
+      "name": "HRCI: SPHR certification",
+      "url": "https://www.hrci.org/our-programs/our-certifications/sphr"
+    }
+  },
+  "landing": {
+    "title": "Free SPHR Practice Test 2026 - Senior Professional in Human Resources",
+    "metaDescription": "SPHR practice test: 200 original questions on HR strategy, workforce planning, talent management, total rewards and HR technology, weighted like HRCI's outline. Start free.",
+    "description": "Practice for HRCI's Senior Professional in Human Resources (SPHR) exam: 200 original questions across the five functional areas of the SPHR Exam Content Outline, from leadership and strategy, business metrics and change to workforce planning, talent management, labor strategy, total rewards and HR information, safety and security. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "SPHR practice test, SPHR exam questions, Senior Professional in Human Resources practice exam, HRCI SPHR prep, SPHR 2026, SPHR certification practice, senior HR certification exam",
+    "currency": "USD",
+    "subtitle": "200 SPHR questions weighted like HRCI's exam content outline. Free to start, no account needed.",
+    "featureList": [
+      "200 original SPHR practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like HRCI's SPHR Exam Content Outline",
+      "4 training sets by functional area",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by functional area, from Strategy, Metrics & Risk to Total Rewards, HR Technology & Safety. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like HRCI's SPHR Exam Content Outline, with an explanation of the right answer on every question. Tigertest uses 70% as its practice line; HRCI itself reports a scaled score.",
+    "blueprintHeading": "Built on the SPHR Exam Content Outline",
+    "blueprintIntro": "HRCI publishes the share of the SPHR exam that comes from each of five functional areas, and the practice tests here keep that split in 50 questions. Leadership and Strategy is a third of the exam, so it gets 17 of every 50 questions, followed by Talent Management with 12.",
+    "contentAreas": [
+      {
+        "name": "Leadership and Strategy",
+        "weight": "33%"
+      },
+      {
+        "name": "Workforce Planning and Talent Acquisition",
+        "weight": "17%"
+      },
+      {
+        "name": "Talent Management",
+        "weight": "23%"
+      },
+      {
+        "name": "Total Rewards",
+        "weight": "17%"
+      },
+      {
+        "name": "HR Information Management, Safety, and Security",
+        "weight": "10%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the SPHR Exam",
+    "studyTips": [
+      {
+        "title": "Think like the head of HR",
+        "body": "The SPHR is written for people who set policy and strategy. For each topic, ask what the organization is trying to achieve, what the risk is, and what you would recommend to the executive team, not only what the rule says."
+      },
+      {
+        "title": "Get fluent in business numbers",
+        "body": "Leadership and Strategy is a third of the exam. Practise reading an income statement and a balance sheet, and work turnover, cost per hire, ROI, compa-ratio and yield ratios by hand until the formulas are automatic."
+      },
+      {
+        "title": "Know the federal law behind big decisions",
+        "body": "HRCI holds you responsible for the law in effect on exam day. Restructurings, layoffs, mergers, union campaigns and executive pay each bring their own federal rules, so study the law by the business decision it affects."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by functional area. After each test, drill the questions you missed and retrain your weakest area before taking the next one."
+      }
+    ],
+    "faqHeading": "SPHR Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the SPHR exam?",
+        "a": "HRCI lists 115 scored questions plus 25 pretest questions, with 2 hours and 30 minutes to answer them and another 30 minutes of administration time. Pretest questions are mixed in with the rest, are not marked as such and do not count toward your score. Most questions are multiple choice; HRCI's handbook also describes multiple-response, fill-in-the-blank, drag-and-drop and scenario items."
+      },
+      {
+        "q": "What is the passing score for the SPHR?",
+        "a": "HRCI reports a scaled score and a scaled score of at least 500 is needed to pass. The cut score is set by subject-matter experts using the modified Angoff method, and HRCI does not publish a percentage. The 70% line on Tigertest's practice tests is our own practice target, not an HRCI figure."
+      },
+      {
+        "q": "What does the SPHR exam cover?",
+        "a": "The SPHR Exam Content Outline that took effect in 2024 has five functional areas: Leadership and Strategy 33%, Workforce Planning and Talent Acquisition 17%, Talent Management 23%, Total Rewards 17%, and HR Information Management, Safety, and Security 10%. The practice tests here keep those proportions in 50 questions. HRCI says candidates are responsible for the HR laws and regulations in effect at the time of their exam."
+      },
+      {
+        "q": "Who can take the SPHR?",
+        "a": "HRCI requires professional-level HR experience: four years with a master's degree or higher, five years with a bachelor's degree, or seven years without a degree requirement. Check HRCI's SPHR page for the current rules before you apply."
+      },
+      {
+        "q": "How is the SPHR different from the PHR?",
+        "a": "Both are HRCI certifications based on US law. The PHR focuses on carrying out HR programs and day-to-day operations, while the SPHR is aimed at senior practitioners who design strategy and policy, so a third of the SPHR is Leadership and Strategy. Tigertest has a separate PHR practice test."
+      },
+      {
+        "q": "Are these real SPHR exam questions?",
+        "a": "No. HRCI exam questions are confidential. Every question here is written by Tigertest from the published SPHR Exam Content Outline and from federal law as published by the agencies that enforce it. Tigertest is not affiliated with HRCI, and the real exam includes item types that are written here as single-answer questions."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your SPHR?",
+    "ctaText": "Start for free. No account required. 200 questions across all five functional areas.",
+    "teachClass": "an SPHR prep class",
+    "teachWhat": "HR topics"
+  }
+}

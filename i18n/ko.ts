@@ -241,6 +241,14 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cia1Foundations: "Purpose, Mandate & Charter",
+    cia1Services: "Services, Independence & Three Lines",
+    cia1Integrity: "Integrity & Objectivity",
+    cia1Proficiency: "Competency, Due Care & Confidentiality",
+    cia1Governance: "Governance, Culture & Ethics",
+    cia1Risk: "Risk Management",
+    cia1Control: "Internal Control",
+    cia1Fraud: "Fraud Risks",
     forEmergent: "Emergent Literacy & Phonemic Awareness",
     forPhonics: "Phonics, High-Frequency Words & Spelling",
     forWordAnalysis: "Word Analysis: Syllables & Morphemes",

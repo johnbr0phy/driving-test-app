@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cia1: {
+    answer:
+      "CIA Part 1, Internal Audit Fundamentals, is the first of the three parts of The IIA's Certified Internal Auditor exam. It has 125 questions and a time limit of 150 minutes, and is taken on computer at a Pearson VUE test center. Scores are reported on a scale of 250 to 750 and 600 or higher is a pass.",
+    rows: [
+      { label: "Questions", value: "125" },
+      { label: "Time", value: "150 minutes (2.5 hours)" },
+      { label: "Pass mark", value: "600 on a scale of 250 to 750" },
+      { label: "Delivery", value: "On computer at Pearson VUE test centers" },
+    ],
+    basedOn: "The IIA's Certified Internal Auditor page, Certification Candidate Handbook and CIA Part 1 syllabus, checked November 2026",
+    source: { name: "The IIA: Certified Internal Auditor (CIA)", url: "https://www.theiia.org/en/certifications/cia/" },
+  },
   foundreading: {
     answer:
       "The Foundations of Reading test is Pearson's teacher licensure exam on reading development and instruction, used by Massachusetts as MTEL 190 and by other states under field 190 or 890. It has 100 multiple-choice questions and 2 open-response items, with 4 hours of testing time, and is taken on computer at a test center or with online proctoring.",

@@ -795,6 +795,21 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "The 2024 IMC and IFGC on ICC's free public-access site and Maryland's PSI HVACR candidate bulletin (updated 9/1/2024), checked November 2026",
     source: { name: "Maryland HVACR candidate information bulletin (PSI)", url: "https://dllr.state.md.us/LICENSE/hvacr/hvacrcandidateinfobulletin.pdf" },
   },
+  plumberjourney: {
+    answer:
+      "The journeyman plumber exam is the written exam a state, county or city requires before it licenses a journeyman plumber, who then works under a master plumber or licensed contractor. There is no national license: each jurisdiction picks its exam. Many that have adopted the International Plumbing Code accept the International Code Council's National Journeyman Plumber exam, given by Pearson VUE: 70 multiple-choice questions in 4 hours, open book on the 2021 IPC, with general regulations 40%, fixtures 17%, water supply 14%, sanitary drainage 13%, vents 7%, traps and interceptors 7% and storm drainage 2%. From December 1, 2026 ICC offers it with a 70% or a 75% passing score and the jurisdiction says which it requires. Other states write their own exam, and some test the Uniform Plumbing Code instead.",
+    rows: [
+      { label: "Questions", value: "70 multiple choice (ICC National Journeyman Plumber)" },
+      { label: "Time", value: "4 hours" },
+      { label: "Passing score", value: "70% or 75%, set by the jurisdiction" },
+      { label: "Format", value: "Open book, on computer at Pearson VUE" },
+      { label: "Reference", value: "2021 International Plumbing Code (2015 and 2018 versions also offered)" },
+      { label: "Retake", value: "10-day wait after a failed attempt" },
+      { label: "Given by", value: "International Code Council via Pearson VUE, for the jurisdictions that accept it" },
+    ],
+    basedOn: "ICC's 2021 National Contractor/Trades Examination Information Bulletin (published October 12, 2026), checked November 2026",
+    source: { name: "ICC National Contractor/Trades Examination Information Bulletin (2021 codes)", url: "https://www.iccsafe.org/wp-content/uploads/2021-National_Contractor_Bulletin.pdf" },
+  },
   contractorlaw: {
     answer:
       "The contractor Business and Law exam is the business part of the licensing exam that many state contractor boards require, often next to a trade exam. Each state writes and runs its own, usually through PSI or Prometric, and many base it on a state edition of the NASCLA Contractors Guide to Business, Law and Project Management. Georgia's is 50 questions in 120 minutes with 70 percent to pass and open book; Hawaii's is 80 questions in 180 minutes with 75 percent to pass, closed book. Topics include licensing, estimating and bidding, financial management, tax and labor law, contracts, project management and liens, risk management and safety.",

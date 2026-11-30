@@ -120,6 +120,7 @@ const BORROWED_SETS: Record<string, string> = {
   natecore: "epa608",
   osha30: "osha",
   hvacjourney: "epa608",
+  plumberjourney: "caplumb",
   wastewaterop: "waterop",
   r410a: "epa608",
   backflow: "caplumb",

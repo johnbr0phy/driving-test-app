@@ -148,10 +148,27 @@ export function formatPrice(price: PremiumPrice): string {
 }
 
 /**
+ * Rough US dollars per whole unit of each non-dollar currency. Used only to
+ * estimate a payment that has no settled dollar amount, so a cheaper-market
+ * sale is never counted at the US $9.99. Rounded; real settled amounts win.
+ */
+const APPROX_USD_PER_UNIT: Record<string, number> = {
+  gbp: 1.27, eur: 1.08, cad: 0.73, aud: 0.65, nzd: 0.6, chf: 1.12, sek: 0.095, nok: 0.093,
+  dkk: 0.145, pln: 0.25, czk: 0.043, huf: 0.0027, ron: 0.22, jpy: 0.0065, krw: 0.00072,
+  sgd: 0.74, hkd: 0.128, twd: 0.031, aed: 0.272, sar: 0.267, qar: 0.275, ils: 0.27,
+  mxn: 0.054, brl: 0.18, inr: 0.011, php: 0.017, myr: 0.21, zar: 0.054, ngn: 0.00065,
+  kes: 0.0077, pkr: 0.0036, idr: 0.000062, thb: 0.028, vnd: 0.00004, egp: 0.02, bdt: 0.0084,
+  lkr: 0.0033, try: 0.025, cop: 0.00025, clp: 0.00105, pen: 0.265, dop: 0.0165, jmd: 0.0064,
+  ttd: 0.147, npr: 0.0075, kzt: 0.002, uah: 0.024, rsd: 0.0092, gel: 0.37, mad: 0.1, tzs: 0.00038,
+};
+
+/**
  * A payment's net revenue in US cents for /admin. Non-dollar payments carry
  * `amountUsdCents` (what Stripe settled in dollars, stored by the webhook);
  * a refund is taken off in the same proportion. A non-dollar payment without
- * it (should not happen) counts at the US list price.
+ * it (failed lookup, older record) is estimated from its own amount at a rough
+ * exchange rate, never at the US list price, which would overstate cheaper
+ * markets. A currency with no rate counts as 0 rather than a guess.
  */
 export function paymentNetUsdCents(
   p: { amount?: unknown; currency?: unknown; amountUsdCents?: unknown },
@@ -161,6 +178,10 @@ export function paymentNetUsdCents(
   const currency = typeof p.currency === "string" ? p.currency.toLowerCase() : "usd";
   const net = Math.max(0, amount - refundedInCurrency);
   if (currency === "usd") return net;
-  const usd = typeof p.amountUsdCents === "number" ? p.amountUsdCents : stripeUnitAmount(USD_PRICE);
-  return amount > 0 ? Math.round((usd * net) / amount) : 0;
+  if (amount <= 0) return 0;
+  if (typeof p.amountUsdCents === "number") return Math.round((p.amountUsdCents * net) / amount);
+  const rate = APPROX_USD_PER_UNIT[currency];
+  if (rate === undefined) return 0;
+  const wholeUnits = ZERO_DECIMAL.has(currency) ? net : net / 100;
+  return Math.round(wholeUnits * rate * 100);
 }

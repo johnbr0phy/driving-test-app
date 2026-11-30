@@ -33,7 +33,7 @@ Q = [
 ("One earring of a matched pair is stolen. Under a pair and set clause the insurer may pay:",
  "The difference in value of the set", ["The value of the whole pair", "Half the pair's value, always", "Nothing until both are lost"],
  "The pair or set clause lets the insurer restore the set or pay the difference between its value before and after the loss. Losing one piece is not a total loss of the set."),
-("A tenant moves out and leaves furniture behind while away for the season. The home is:",
+("A family locks up its furnished home and spends the winter abroad. For that season the home is:",
  "Unoccupied", ["Vacant", "Abandoned", "Uninsurable"],
  "Unoccupied means no people are present but contents remain. Vacant means both people and contents are gone, and vacancy is what most policy restrictions target."),
 ("After a covered total loss is paid, the insurer's right to take and sell the damaged property is:",

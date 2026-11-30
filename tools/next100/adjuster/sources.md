@@ -148,3 +148,26 @@ in each bank with different wording.
   https://www.law.cornell.edu/uscode/text/7/1508 (fetched 2026-11-30). The Corporation "may
   insure, or provide reinsurance for insurers of, producers" for losses from natural causes.
   Used for CPR-024.
+
+## Second review, 2026-11-30
+A blind keyless review agreed with all 200 keys and an options-only read confirmed twelve surface
+cues. Fifteen items were reworded; no key fact changed. Texts re-read on 2026-11-30 for the
+rewording, all from the sources listed above:
+- Model #902 Section 3 D ("Days" means calendar days) and Section 6 A (acknowledge within fifteen
+  days): REG-005 now says the model counts calendar days, since state rules differ and some count
+  working days. Section 7 A (written denial refers to the provision): REG-009. Section 8 F
+  (deductions itemized and specified as to dollar amount): REG-014.
+- Model #900 Section 4 E (compelling insureds to institute suits): REG-003.
+- Guideline #1224 Section 15 C (no legal advice) and F (salvage only with written authority from
+  the principal): ADJ-004, REG-018.
+- HO 00 03 04 91, Coverage A and B exclusion for animals owned or kept by an insured: HOM-014 now
+  has the dog damage the dwelling, because Coverage C is named perils and the exclusion sits in the
+  dwelling coverage. Section II business exclusion applies to Coverages E and F: HOM-021.
+- CP 00 10 10 00 Coinsurance condition (value at the time of loss): CPR-006. CP 10 30 09 17
+  exclusions for explosion of steam boilers and artificially generated electrical energy, with fire
+  and furnace gas explosion paid: CPR-022.
+- CG 00 01 exclusion a., reasonable force exception: LIA-011.
+- New York Insurance Law 3404 perils (fire, lightning, removal): HOM-026 now asks which peril is
+  outside the form.
+- CON-012 no longer says the occupant "moves out", which read as vacancy; ADJ-012 and LIA-017 are
+  option rewrites only.

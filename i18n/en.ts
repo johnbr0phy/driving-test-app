@@ -239,6 +239,16 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    siaSoIndustryLaw: "The Industry, Law & Arrest",
+    siaSoSafetyFire: "Health & Safety, Fire & Emergencies",
+    siaSoCommsRecords: "Communication, Records & Post-Incident",
+    siaSoTerrorVulnerable: "Terror Threats & Vulnerable People",
+    siaSoRolesAccess: "Officer Roles & Access Control",
+    siaSoSystems: "Protection Systems & Alarms",
+    siaSoPersonalSafety: "Personal Safety & Drugs Awareness",
+    siaSoSearching: "Searching",
+    siaSoPatrolling: "Patrolling & Incident Response",
+    siaSoConflict: "Conflict Management",
     agPermit: "Permits & Carrying Law",
     agIncident: "Shooting Incidents & Liability",
     agNomenclature: "Handgun Parts & Ammunition",

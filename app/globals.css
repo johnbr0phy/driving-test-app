@@ -8559,6 +8559,20 @@
     --brand-gradient-to: 56 40% 96%;
   }
 
+  /* SIA security officer theme (UK): dark patrol-jacket green, hue 130 */
+  [data-theme="uksiaguard"] {
+    --brand: 130 25% 13%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 130 40% 96%;
+    --brand-hover: 130 25% 9%;
+    --brand-dark: 130 25% 7%;
+    --brand-darker: 130 20% 4%;
+    --brand-muted: 130 30% 68%;
+    --brand-border: 130 30% 80%;
+    --brand-border-light: 130 25% 90%;
+    --brand-gradient-to: 120 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8605,6 +8619,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="uksiaguard"] {
+    --brand: 130 25% 40.3%;
+    --brand-hover: 130 25% 32.3%;
+    --brand-light: 130 40% 13%;
+    --brand-gradient-to: 120 40% 11%;
+    --brand-border-light: 130 25% 24%;
+    --brand-border: 130 30% 34%;
+    --brand-muted: 130 30% 45%;
+    --brand-dark: 130 25% 65%;
+    --brand-darker: 130 20% 78%;
   }
 
   .dark [data-theme="armedguard"] {

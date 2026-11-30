@@ -456,3 +456,4 @@ import "./ukcitbmap";
 import "./cota";
 import "./otr";
 import "./armedguard";
+import "./uksiaguard";

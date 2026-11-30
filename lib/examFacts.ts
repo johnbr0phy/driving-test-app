@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  uksiaguard: {
+    answer:
+      "To apply for an SIA security guarding licence you first pass the Level 2 Award for Security Officers in the Private Security Industry. Pearson's specification sets three multiple-choice exams: 72 questions in 110 minutes on the private security industry, 60 questions in 90 minutes on working as a security officer, and 20 questions in 30 minutes on conflict management. Each needs 70%, and each unit also has a practical assessment.",
+    rows: [
+      { label: "Questions", value: "72 + 60 + 20 multiple choice, in three unit exams" },
+      { label: "Time", value: "110, 90 and 30 minutes" },
+      { label: "Pass mark", value: "70% in each exam, plus the practical assessments" },
+      { label: "Before the course", value: "A valid first aid or emergency first aid certificate" },
+    ],
+    basedOn: "the SIA knowledge and skills specifications (February 2021) and the Pearson BTEC Level 2 Award for Security Officers specification, Issue 2 (September 2023), checked November 2026",
+    source: { name: "SIA: specifications for licence-linked training", url: "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training" },
+  },
   armedguard: {
     answer:
       "There is no single national armed security guard exam. Each state's licensing board sets its own firearms course, written test and range qualification. In California, the Bureau of Security and Investigative Services requires classroom training, a written examination passed at 85 percent and a 50-round range qualification passed at 80 percent before it issues a firearms permit.",

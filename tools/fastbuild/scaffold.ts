@@ -654,7 +654,7 @@ function docsNote(idBase: number): string {
 validate();
 let idBase: number;
 if (spec.idBase === "auto") {
-  const max = Math.max(...[...read("lib/exams.ts").matchAll(/idBase: (\d+),/g)].map((m) => +m[1]));
+  const max = Math.max(...[...read("lib/exams.ts").matchAll(/"?idBase"?: (\d+),/g)].map((m) => +m[1]));
   const existing = new RegExp(`const ${id}: ExamConfig = \\{[\\s\\S]*?idBase: (\\d+),`).exec(read("lib/exams.ts"));
   idBase = existing ? +existing[1] : Math.floor(max / 100) * 100 + 100;
 } else idBase = spec.idBase;

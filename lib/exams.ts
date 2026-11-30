@@ -12769,7 +12769,7 @@ const kcsa: ExamConfig = {
 const mpre: ExamConfig = {
   id: "mpre",
   stateCode: "MPRE",
-  idBase: 57900,
+  idBase: 58100,
   slug: "/mpre",
   landingPath: "/mpre-practice-test",
   name: "MPRE Practice Test",
@@ -12803,10 +12803,10 @@ const mpre: ExamConfig = {
     mpreJudicial: 2,
   },
   trainingSets: [
-    { setNumber: 1, id: 57901, name: "Regulation & the Client-Lawyer Relationship", categories: ["mpreRegulation", "mpreClientLawyer"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 2, id: 57902, name: "Confidentiality & Conflicts of Interest", categories: ["mpreConfidentiality", "mpreConflicts"], size: 52, weightLabel: "13 of 50 test questions" },
-    { setNumber: 3, id: 57903, name: "Competence, Malpractice & Litigation", categories: ["mpreCompetence", "mpreLitigation"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 4, id: 57904, name: "Other Roles, Client Funds, Advertising & Judges", categories: ["mpreThirdPersons", "mpreRoles", "mpreSafekeeping", "mpreAdvertising", "mprePublicDuties", "mpreJudicial"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 1, id: 58101, name: "Regulation & the Client-Lawyer Relationship", categories: ["mpreRegulation", "mpreClientLawyer"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 58102, name: "Confidentiality & Conflicts of Interest", categories: ["mpreConfidentiality", "mpreConflicts"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 58103, name: "Competence, Malpractice & Litigation", categories: ["mpreCompetence", "mpreLitigation"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 58104, name: "Other Roles, Client Funds, Advertising & Judges", categories: ["mpreThirdPersons", "mpreRoles", "mpreSafekeeping", "mpreAdvertising", "mprePublicDuties", "mpreJudicial"], size: 52, weightLabel: "13 of 50 test questions" },
   ],
   categoryLabels: {
     mpreRegulation: "Regulation of the Legal Profession",
@@ -12838,7 +12838,7 @@ const mpre: ExamConfig = {
     analyticsKey: "mpre",
   },
 };
-// IDs: tests 57901-57904, sets 57901-57904 (fast build 2026-11-30).
+// IDs: tests 58101-58104, sets 58101-58104 (fast build 2026-11-30).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const foundreading: ExamConfig = {

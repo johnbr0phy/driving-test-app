@@ -9,7 +9,7 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 const CASES = [
   ["foundations of reading", "US", "foundreading"],
   ["mtel 190", "US", "foundreading"],
-  ["fort test", "US", "foundreading"],
+  ["wisconsin fort", "US", "foundreading"],
   ["mpre", "US", "mpre"],
   ["multistate professional responsibility", "US", "mpre"],
   ["legal ethics exam", "US", "mpre"],

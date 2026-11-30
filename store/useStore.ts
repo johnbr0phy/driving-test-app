@@ -5,6 +5,7 @@ import { Question, TestSession, UserAnswer, TestAttemptStats, QuestionPerformanc
 import { doc, getDoc, updateDoc, runTransaction } from 'firebase/firestore';
 import { compactCompletedTests, expandCompletedTests } from '@/lib/testHistoryCompact';
 import { fitUserDocPayload } from '@/lib/userDocBudget';
+import { reportSyncError } from '@/lib/syncErrorReport';
 import { isMcpProgressConflict } from '@/lib/mcpProgressGuard';
 import { createSaveQueue } from '@/lib/saveQueue';
 import { readAccount } from '@/lib/accountLoad';
@@ -1053,6 +1054,7 @@ export const useStore = create<AppState>()(
       // Firebase sync functions
       loadUserData: async (userId: string) => {
         let movedLegacyIds = false;
+        const loadStarted = Date.now();
         try {
           const userDoc = await readAccount(userId);
           captureMcpProgressRevision(userId, 'catalog', userDoc.data());
@@ -1152,6 +1154,7 @@ export const useStore = create<AppState>()(
           if (movedLegacyIds) get().saveToFirestore();
         } catch (error) {
           console.error('Error loading user data:', error);
+          reportSyncError('load', userId, error, { seconds: Math.round((Date.now() - loadStarted) / 100) / 10 });
           // Mark as loaded even on failure so gated UI doesn't hang forever
           set({ firestoreLoaded: true });
         }
@@ -1195,6 +1198,7 @@ export const useStore = create<AppState>()(
         const { userId, selectedState, currentTests, completedTests, testAttempts, training, trainingSets, trainingAnswerHistory, activeDates, photoURL, language, languageChosen, testLanguages, emailConsent, superAmazing, superAmazingUnlockedAt, superAmazingUnlocks, primaryExam, primaryExamAt, region, regionAt, examStates, startedExams } = snapshot;
         if (!userId) return;
 
+        let sizes: Record<string, number> = {};
         try {
           throwIfMcpProgressConflict(userId, 'catalog');
           // Convert currentTests dates to timestamps for Firestore
@@ -1312,6 +1316,7 @@ export const useStore = create<AppState>()(
             );
           }
           const toWrite = fitted.payload;
+          sizes = { payloadBytes: fitted.before, writtenBytes: fitted.after, testsTrimmed: fitted.testsTrimmed, historyDropped: fitted.historyDropped };
           await runTransaction(db, async (transaction) => {
             const remote = await transaction.get(userRef);
             assertMcpProgressRevision(userId, 'catalog', remote.data());
@@ -1329,6 +1334,7 @@ export const useStore = create<AppState>()(
           // Count it so the person is told (an assistant-reset conflict has
           // its own handling and is not a failure to report).
           if (!isMcpProgressConflict(error) && get().userId === userId) set({ syncFailures: get().syncFailures + 1 });
+          reportSyncError('save', userId, error, { ...sizes, conflict: isMcpProgressConflict(error), failuresInARow: get().syncFailures });
         }
       },
 

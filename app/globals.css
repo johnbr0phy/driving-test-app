@@ -712,6 +712,20 @@
     --brand-gradient-to: 328 20% 96%;
   }
 
+  /* RIBO Level 1 borrows the property and casualty tiger. */
+  [data-theme="caribo"] {
+    --brand: 241 72% 45%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 241 60% 96%;
+    --brand-hover: 241 72% 39%;
+    --brand-dark: 241 65% 32%;
+    --brand-darker: 241 65% 22%;
+    --brand-muted: 241 40% 75%;
+    --brand-border: 241 40% 82%;
+    --brand-border-light: 241 45% 91%;
+    --brand-gradient-to: 261 60% 96%;
+  }
+
   /* KCSA reuses the existing security tiger. */
   [data-theme="kcsa"] {
     --brand: 49 5% 30%;
@@ -9129,6 +9143,18 @@
     --brand-muted: 308 16% 45%;
     --brand-dark: 308 16% 65%;
     --brand-darker: 308 16% 78%;
+  }
+
+  .dark [data-theme="caribo"] {
+    --brand: 241 72% 50%;
+    --brand-hover: 241 72% 42%;
+    --brand-light: 241 45% 13%;
+    --brand-gradient-to: 261 40% 11%;
+    --brand-border-light: 241 35% 24%;
+    --brand-border: 241 40% 34%;
+    --brand-muted: 241 40% 45%;
+    --brand-dark: 241 65% 67%;
+    --brand-darker: 241 65% 78%;
   }
 
   .dark [data-theme="kcsa"] {

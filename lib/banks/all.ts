@@ -446,3 +446,4 @@ import "./mpre";
 import "./foundreading";
 
 import "./adjuster";
+import "./caribo";

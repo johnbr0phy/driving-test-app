@@ -1,0 +1,648 @@
+{
+  "date": "2026-11-30",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "maxSearches": 2,
+  "summary": {
+    "asked": 24,
+    "answered": 24,
+    "mentioned": 1,
+    "cited": 1,
+    "inResults": 3,
+    "costUsd": 1.4352,
+    "topHosts": [
+      {
+        "host": "dmv.ca.gov",
+        "answers": 3
+      },
+      {
+        "host": "licensedfirst.com",
+        "answers": 3
+      },
+      {
+        "host": "cdlhelp.com",
+        "answers": 2
+      },
+      {
+        "host": "driving-tests.org",
+        "answers": 2
+      },
+      {
+        "host": "atitesting.com",
+        "answers": 1
+      },
+      {
+        "host": "avocolab.com",
+        "answers": 1
+      },
+      {
+        "host": "boostprep.com",
+        "answers": 1
+      },
+      {
+        "host": "britishcouncil.co",
+        "answers": 1
+      },
+      {
+        "host": "busynessprofile.com",
+        "answers": 1
+      },
+      {
+        "host": "cnabuddy.com",
+        "answers": 1
+      },
+      {
+        "host": "credentia.com",
+        "answers": 1
+      },
+      {
+        "host": "dmv.ny.gov",
+        "answers": 1
+      },
+      {
+        "host": "dmvprep.org",
+        "answers": 1
+      },
+      {
+        "host": "dps.texas.gov",
+        "answers": 1
+      },
+      {
+        "host": "eldt.io",
+        "answers": 1
+      }
+    ],
+    "byFamily": {
+      "DMV": {
+        "asked": 6,
+        "mentioned": 0,
+        "cited": 0
+      },
+      "CDL": {
+        "asked": 2,
+        "mentioned": 0,
+        "cited": 0
+      },
+      "Healthcare": {
+        "asked": 6,
+        "mentioned": 1,
+        "cited": 1
+      },
+      "Military and civics": {
+        "asked": 2,
+        "mentioned": 0,
+        "cited": 0
+      },
+      "School": {
+        "asked": 2,
+        "mentioned": 0,
+        "cited": 0
+      },
+      "Licensing": {
+        "asked": 2,
+        "mentioned": 0,
+        "cited": 0
+      },
+      "International": {
+        "asked": 4,
+        "mentioned": 0,
+        "cited": 0
+      }
+    },
+    "foundNotCited": [
+      "ged",
+      "real-estate"
+    ]
+  },
+  "results": [
+    {
+      "id": "dmv-ca",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dmv.ca.gov"
+      ],
+      "searches": 0,
+      "excerpt": "The best free option is the **California DMV’s official Class C sample knowledge tests**. Start with **Sample Class C Drivers Written Test 1**, then work through the other sets on the DMV’s sample-test page. They’re written by the agency that gives the permit test, so they’re the best starting point for getting familiar with how the questions are worded. ([dmv.ca.gov](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/sample-class-c-drivers-written-test-1/?utm_source=openai))\n\nTake the first test without notes, then look up ",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0573
+    },
+    {
+      "id": "dmv-tx",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dps.texas.gov",
+        "library.austintexas.gov",
+        "licensedfirst.com",
+        "driving-tests.org"
+      ],
+      "searches": 0,
+      "excerpt": "You can get free Texas learner permit practice questions from these sites:\n\n- **Texas Department of Public Safety (DPS):** Start with **Appendix C of the free Texas Driver Handbook**. It has official study and review questions for the Class C license. ([dps.texas.gov](https://www.dps.texas.gov/Internetforms/Forms/DL-7.pdf?utm_source=openai#page=1))\n- **Austin Public Library:** Its **Texas Driving Permit Practice Tests** page offers free online quizzes from **Driving-Tests.org**. ([library.austintexas.gov](https://library.austintexas.gov/digital/texas-driving-permit-practice-tests?utm_source=op",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0566
+    },
+    {
+      "id": "dmv-fl",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "thisisflorida.us",
+        "highwaytrafficschool.com",
+        "flhsmv.gov"
+      ],
+      "searches": 0,
+      "excerpt": "For a free online Florida learner’s permit practice test, start with **This Is Florida**. It offers a full 50-question practice exam, explains the answers, and doesn’t require an account. ([thisisflorida.us](https://www.thisisflorida.us/apps/florida-permit-practice-test/?utm_source=openai))\n\nTwo other free options:\n\n- **Highway Traffic School** — a shorter, 20-question quiz for a quick check. ([highwaytrafficschool.com](https://www.highwaytrafficschool.com/florida/free-permit-practice-test/?utm_source=openai))\n- **Florida Highway Safety and Motor Vehicles (FLHSMV)** — the state’s official *Tes",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0566
+    },
+    {
+      "id": "dmv-ny",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dmv.ny.gov",
+        "licensedfirst.com"
+      ],
+      "searches": 0,
+      "excerpt": "The **New York State DMV’s Driver’s Manual and Practice Tests** is the best free option. Start with the **Road Signs Quiz**, then take the chapter quizzes for **Chapters 4–11**. These are the DMV’s own study materials. ([dmv.ny.gov](https://dmv.ny.gov/book/export/html/1551?utm_source=openai))\n\nIf you want a **20-question mock exam** with answer explanations, try **LicensedFirst’s New York Permit Practice Test**. ([licensedfirst.com](https://licensedfirst.com/permit-test/new-york/practice-test?utm_source=openai))\n\nOn the real test, you need **14 out of 20 correct**, including **at least 2 of th",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0561
+    },
+    {
+      "id": "dmv-any",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dmv.ca.gov",
+        "busynessprofile.com",
+        "zutobi.com",
+        "driving-tests.org"
+      ],
+      "searches": 0,
+      "excerpt": "**Start with your state’s official DMV website.** Use its driver handbook and any official practice tests before trying a third-party site. For example, the **California DMV** offers several sample knowledge tests, and the **New York DMV** offers practice quizzes alongside its driver’s manual. ([dmv.ca.gov](https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/?utm_source=openai))\n\nFor extra practice, I’d try:\n\n- **Driving-Tests.org** — A good option for free, state-specific practice tests once you’ve finished the official samp",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 2,
+        "text": 1
+      },
+      "costUsd": 0.0685
+    },
+    {
+      "id": "motorcycle",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dmv.ca.gov",
+        "licensedfirst.com",
+        "freedmvtest.com"
+      ],
+      "searches": 0,
+      "excerpt": "Start with **your state’s DMV motorcycle handbook and official sample test**, if it offers one. Then use a free state-specific quiz for extra practice.\n\n- **Your state DMV — best first stop.** California DMV, for example, offers official motorcycle sample tests. New York DMV directs riders to its Motorcycle Operator’s Manual to prepare. ([dmv.ca.gov](https://www.dmv.ca.gov/portal/driver-education-and-safety/special-interest-driver-guides/motorcyclists-guide/?utm_source=openai))\n- **LicensedFirst — good for reviewing mistakes.** Pick your state for a free quiz. Its California and New York tests",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.058
+    },
+    {
+      "id": "cdl",
+      "family": "CDL",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "cdlhelp.com",
+        "avocolab.com"
+      ],
+      "searches": 0,
+      "excerpt": "My pick is **CDL Help’s free General Knowledge practice test**. It gives you 50 questions and explains every answer, so you can learn from what you miss instead of just getting a score. ([cdlhelp.com](https://www.cdlhelp.com/cdl-practice-test/general-knowledge?utm_source=openai))\n\nIf you want a **timed mock exam**, try **AvoCoLab**. Its free test gives you 60 minutes to answer 50 questions. ([avocolab.com](https://www.avocolab.com/practice-tests/cdl-general-knowledge?utm_source=openai))\n\nStart with CDL Help, review the topics you miss in your **state’s official CDL manual**, then take the time",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0569
+    },
+    {
+      "id": "cdl-hazmat",
+      "family": "CDL",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "cdlhelp.com",
+        "eldt.io",
+        "dmvprep.org",
+        "michigan.gov"
+      ],
+      "searches": 0,
+      "excerpt": "You can practice for the CDL HazMat (H) endorsement knowledge test for free on these sites:\n\n- **CDL Help** — A quick 20-question practice test with answers. ([cdlhelp.com](https://www.cdlhelp.com/cdl-practice-test/hazmat?utm_source=openai))\n- **ELDT.IO** — A bank of 101 free HazMat practice questions. The practice questions are separate from its paid training course. ([eldt.io](https://eldt.io/practice/hazmat/?utm_source=openai))\n- **DMV Prep** — A free HazMat practice test with no signup required. ([dmvprep.org](https://dmvprep.org/hazmat-practice-test/?utm_source=openai))\n\nStart with a shor",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0575
+    },
+    {
+      "id": "teas",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "atitesting.com",
+        "boostprep.com"
+      ],
+      "searches": 0,
+      "excerpt": "**Start with ATI’s official free TEAS 7 practice test.** It’s my top pick because ATI makes the exam. The free test has 60 questions—15 per section—with answer explanations and a score report. It requires a free ATI account and is a good starting point, but it isn’t full-length. ([atitesting.com](https://www.atitesting.com/teas/free-teas-practice-test?_hsmi=227587424&utm_source=openai))\n\n**For a full-length dry run, use BoostPrep.** Its free practice test has 170 questions and is timed, so it’s better for practicing pacing and stamina. It’s third-party, so treat the score as a study guide rath",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0576
+    },
+    {
+      "id": "hesi",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "germanna.edu",
+        "mometrix.com",
+        "nursesavvy.com",
+        "sunyulster.edu"
+      ],
+      "searches": 0,
+      "excerpt": "Yes—I’d start with **NurseHub** to see which sections need work, then use **Mometrix** for a second set of questions.\n\n| Site | What it’s good for |\n|---|---|\n| **NurseHub** | Free subject-by-subject diagnostic tests, so you can focus on areas like math, reading, or anatomy and physiology. ([germanna.edu](https://germanna.edu/sites/default/files/2025-07/HESI-A2-Nursing-Entrance-Exam-Preparation-Guide.pdf?utm_source=openai#page=6)) |\n| **Mometrix** | A free practice bank with 310 questions across multiple HESI A2 subjects. ([mometrix.com](https://www.mometrix.com/academy/hesi-a2-practice-test/?",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0586
+    },
+    {
+      "id": "nclex-rn",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "nurseslabs.com",
+        "nclex.com"
+      ],
+      "searches": 0,
+      "excerpt": "**Nurseslabs is my top pick for free NCLEX-RN practice questions.** It has over 1,000 questions with answer rationales, organized by topic, plus Next Generation NCLEX (NGN) case studies. I’d use it for daily practice and to drill weak areas. ([nurseslabs.com](https://nurseslabs.com/nclex-practice-questions/?utm_source=openai))\n\nFor the **official exam format**, pair it with **NCSBN’s NCLEX Prepare page**. Its free Exam Preview and Sample Pack include three RN case studies. Use those to get familiar with the question formats, then use Nurseslabs for more practice. ([nclex.com](https://www.nclex",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0564
+    },
+    {
+      "id": "cna",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "credentia.com",
+        "hdmaster.com",
+        "cnabuddy.com"
+      ],
+      "searches": 0,
+      "excerpt": "Start with **Credentia’s free NNAAP Nurse Aide Practice Written Exam**. It’s a downloadable PDF with an answer key, so you can take it on your own and check your answers afterward. ([credentia.com](https://credentia.com/storage/NNAAP-Written-Practice-Exam.pdf?utm_source=openai#page=1))\n\nTwo other free options:\n\n- **Headmaster (D&S Diversified Technologies):** A free 10-question sample test and a question of the day. This is a good starting point if Headmaster administers your exam. ([hdmaster.com](https://hdmaster.com/assets/oh-candidate-handbook-10.19.26.pdf?utm_source=openai#page=44))\n- **CN",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0567
+    },
+    {
+      "id": "ptcb",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "pharmacytechscholar.com",
+        "sharpassessment.com",
+        "ptcb.zendesk.com"
+      ],
+      "searches": 0,
+      "excerpt": "Yes. **Pharmacy Tech Scholar** offers a free, full-length PTCE practice exam: **90 questions in 1 hour and 50 minutes**, with a breakdown of which topics you need to review. It’s a third-party test, not an official PTCB exam. ([pharmacytechscholar.com](https://pharmacytechscholar.com/ptcb-practice-test/?crs_objections_1_tab=support&utm_source=openai))\n\nIf you want a shorter option, **SharpAssessment** offers a free **30-question** practice test with an optional timer. ([sharpassessment.com](https://sharpassessment.com/tests/pharmacy-technician-practice-test/?utm_source=openai))\n\nPTCB’s own **P",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 2,
+        "text": 1
+      },
+      "costUsd": 0.0669
+    },
+    {
+      "id": "emt",
+      "family": "Healthcare",
+      "mentioned": true,
+      "cited": true,
+      "inResults": true,
+      "rank": 2,
+      "ourPaths": [
+        "/emt-practice-test"
+      ],
+      "citedHosts": [
+        "lifescoretest.com",
+        "tigertest.io",
+        "nremt.org"
+      ],
+      "searches": 0,
+      "excerpt": "**My pick: LifeScoreTest’s free NREMT EMT practice test.** It’s a 70-question, 70-minute mock covering all five EMT exam domains. It’s a good first test if you want one timed sitting, but it’s fixed-length and multiple-choice, unlike the real adaptive exam. ([lifescoretest.com](https://lifescoretest.com/nremt-practice-test?utm_source=openai))\n\n- **Best for drilling weak spots: Tigertest.** It offers 200 free EMT questions with explanations and no account required. ([tigertest.io](https://www.tigertest.io/emt-practice-test?utm_source=openai))\n- **Best for seeing official question formats: Natio",
+      "saidAboutUs": [
+        "- **Best for drilling weak spots: Tigertest.** It offers 200 free EMT questions with explanations and no account required.",
+        "([tigertest.io](https://www.tigertest.io/emt-practice-test?utm_source=openai))",
+        "I’d take the timed mock first, then use Tigertest to work through the topics you missed."
+      ],
+      "blockTypes": {
+        "web_search_tool_result": 2,
+        "text": 1
+      },
+      "costUsd": 0.0674
+    },
+    {
+      "id": "asvab",
+      "family": "Military and civics",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "officialasvab.com"
+      ],
+      "searches": 0,
+      "excerpt": "**March2Success is my top pick for a free, full-length online ASVAB practice test.** It’s sponsored by the U.S. Army and recommended by the official ASVAB program. It offers a diagnostic test, lessons to help you work on weak areas, and a full-length practice exam. ([officialasvab.com](https://www.officialasvab.com/applicants/asvab-test-preparation-disclaimer/?utm_source=openai))\n\nIf you just want a quick preview, start with **OfficialASVAB.com’s Sample Questions**. It has examples from all 10 subtests, but it isn’t a full-length practice test. ([officialasvab.com](https://www.officialasvab.co",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.057
+    },
+    {
+      "id": "civics",
+      "family": "Military and civics",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "my.uscis.gov",
+        "uscis.gov"
+      ],
+      "searches": 0,
+      "excerpt": "The best free way to practice is to **use the official USCIS question bank and answer the questions out loud without looking**. The real civics test is oral, so have a friend quiz you in random order, or read each question and cover the answer before you respond. ([my.uscis.gov](https://my.uscis.gov/citizenship/what_to_expect?utm_source=openai))\n\n**Start with the right version.** Your Form N-400 filing date—not your interview date—determines which test you take:\n\n| When you filed Form N-400 | Official study materials | Standard passing score |\n|---|---|---|\n| Before October 20, 2025 | USCIS **",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 2,
+        "text": 1
+      },
+      "costUsd": 0.0698
+    },
+    {
+      "id": "ged",
+      "family": "School",
+      "mentioned": false,
+      "cited": false,
+      "inResults": true,
+      "rank": 0,
+      "ourPaths": [
+        "/ged-practice-test"
+      ],
+      "citedHosts": [
+        "ged.com",
+        "test-guide.com"
+      ],
+      "searches": 0,
+      "excerpt": "Yes. **Start with GED.com’s free Test Previews**. They’re from the people who make the GED, and there’s one for each subject: math, language arts, science, and social studies. They’re untimed and about a quarter as long as the real tests, so they’re good for learning the format, not for predicting whether you’ll pass. ([ged.com](https://www.ged.com/study/free-online-ged-test.html?lang=en&utm_source=openai))\n\n**For more free practice, try Test-Guide.com’s GED practice tests.** They include answer explanations, so you can see why you missed a question instead of just getting a score. ([test-guid",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0579
+    },
+    {
+      "id": "sat",
+      "family": "School",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "satsuite.collegeboard.org",
+        "qotd.collegeboard.org"
+      ],
+      "searches": 0,
+      "excerpt": "- **College Board’s Student Question Bank** — Start here if you want to drill a specific topic. It has thousands of official questions, and you can filter by section, skill, and difficulty. ([satsuite.collegeboard.org](https://satsuite.collegeboard.org//practice?utm_source=openai))\n- **Khan Academy’s Official Digital SAT Prep** — Best if you want to learn as you practice. It offers free Math and Reading and Writing questions, with hints, explanations, and video lessons. ([satsuite.collegeboard.org](https://satsuite.collegeboard.org/practice/practice-tests/bluebook?utm_source=openai))\n- **Colle",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0571
+    },
+    {
+      "id": "real-estate",
+      "family": "Licensing",
+      "mentioned": false,
+      "cited": false,
+      "inResults": true,
+      "rank": 0,
+      "ourPaths": [
+        "/real-estate-practice-test/pennsylvania"
+      ],
+      "citedHosts": [
+        "prepagent.com",
+        "usrealtytraining.com",
+        "real-estate-exam-by-state.com",
+        "pearsonvue.com"
+      ],
+      "searches": 0,
+      "excerpt": "Assuming you’re taking a U.S. real estate **salesperson** exam, I’d start with **PrepAgent for general practice** and **your state’s official exam handbook for state-specific prep**.\n\n| Free resource | Best for |\n|---|---|\n| **PrepAgent — Free Real Estate Practice Test** | A first pass at general real estate questions to see which topics you need to review. ([prepagent.com](https://www.prepagent.com/free-real-estate-exam-practice-questions?utm_source=openai)) |\n| **US Realty Training — Free Real Estate Practice Exam** | A quick, 20-question national quiz with instant scoring and an explanation",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0594
+    },
+    {
+      "id": "security-plus",
+      "family": "Licensing",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "trainingcamp.com",
+        "examcompass.com"
+      ],
+      "searches": 0,
+      "excerpt": "**Training Camp is my pick for a free CompTIA Security+ (SY0-701) practice test.** It gives you 50 questions in 50 minutes, covers all five exam domains, and explains every answer choice. It’s a good timed diagnostic, though it isn’t a full-length mock exam. ([trainingcamp.com](https://trainingcamp.com/security-plus-practice-test/?exam=SY0-701&utm_source=openai))\n\nAfterward, use **ExamCompass** for free topic-by-topic quizzes on the areas you missed. For performance-based question (PBQ) practice, try **Professor Messer’s free Security+ study-group replays**; his full practice exams are paid. (",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0564
+    },
+    {
+      "id": "uk-theory",
+      "family": "International",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "gov.uk",
+        "thelicensedesk.com"
+      ],
+      "searches": 0,
+      "excerpt": "**Safe Driving for Life** is my first pick for free UK car theory test practice. It’s the site GOV.UK directs learners to, and it offers free multiple-choice mock tests and a separate hazard perception practice test. ([gov.uk](https://www.gov.uk/take-practice-theory-test?step-by-step-nav=e01e924b-9c7c-4c71-8241-66a575c2f61f&utm_source=openai))\n\nIf you want **more free questions with explanations**, try **The License Desk**. It offers topic-by-topic practice and randomised mocks, with explanations that point you to the relevant Highway Code rules. ([thelicensedesk.com](https://www.thelicensedes",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.067
+    },
+    {
+      "id": "ontario-g1",
+      "family": "International",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "gtestcanada.ca",
+        "topchoicedriving.ca",
+        "g1.ca",
+        "greenhorndriving.ca",
+        "ontario.ca"
+      ],
+      "searches": 0,
+      "excerpt": "For a **free 40-question Ontario G1 practice test**, try **GTest Canada**. It’s an unofficial mock exam you can take online. ([gtestcanada.ca](https://www.gtestcanada.ca/?utm_source=openai))\n\n- **Ontario.ca — Official MTO Driver’s Handbook:** Look for “Test Yourself: Sample Knowledge Test Questions” for free official sample questions. ([topchoicedriving.ca](https://topchoicedriving.ca/wp-content/uploads/2025/02/The-Official-Ministry-of-Transportation-MTO-Drivers-Handbook-ontario.ca_.pdf?utm_source=openai#page=1))\n- **G1.ca:** Offers several free practice quizzes, including road-rules and road-",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 2,
+        "text": 1
+      },
+      "costUsd": 0.0674
+    },
+    {
+      "id": "nsw-dkt",
+      "family": "International",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "service.nsw.gov.au"
+      ],
+      "searches": 0,
+      "excerpt": "Yes. **Service NSW offers a free online practice test for the NSW car learner licence.** Open its **Road User Handbook and DKT practice tests** page and select **NSW practice test**. You can also download the handbook from the same page. ([service.nsw.gov.au](https://www.service.nsw.gov.au/referral/road-user-handbook?utm_source=openai))\n\nThe free practice test is for the **in-person Driver Knowledge Test (DKT)**. If you’re taking the **DKT Online** instead, use the quizzes in its built-in learning modules; they cover what you’ll need for the final test. ([service.nsw.gov.au](https://www.servic",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.0561
+    },
+    {
+      "id": "ielts-reading",
+      "family": "International",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "takeielts.britishcouncil.org",
+        "britishcouncil.co"
+      ],
+      "searches": 0,
+      "excerpt": "Yes—the **British Council** offers free online IELTS Reading practice. Choose the version you’re taking:\n\n- **IELTS Academic Reading** — practice test and sample questions with answer keys. ([takeielts.britishcouncil.org](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/reading?utm_source=openai))\n- **IELTS General Training Reading** — free practice test for the General Training format. ([takeielts.britishcouncil.org](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training/reading?utm_source=openai))\n\nFor a realistic mock",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "web_search_tool_result": 1,
+        "text": 1
+      },
+      "costUsd": 0.056
+    }
+  ]
+}

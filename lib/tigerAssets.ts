@@ -70,6 +70,14 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  * Remove an entry once that exam has its own eight expressions.
  */
 const BORROWED_SETS: Record<string, string> = {
+  hkeaqe: "sgres",
+  hkiiqe3: "hkiiqe1",
+  sghi: "sgm9",
+  series3: "series7",
+  series79: "series7",
+  nscacscs: "nasm",
+  rncob: "nclex",
+  ardmsspi: "arrt",
   nzsitesafe: "cscs",
   bloodborne: "osha",
   uksiacctv: "uksia",

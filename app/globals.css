@@ -8615,6 +8615,118 @@
     --brand-gradient-to: 126 40% 96%;
   }
 
+  /* ARDMS SPI theme: deep sonar navy */
+  [data-theme="ardmsspi"] {
+    --brand: 212 85% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 212 40% 96%;
+    --brand-hover: 212 85% 8%;
+    --brand-dark: 212 85% 6%;
+    --brand-darker: 212 80% 4%;
+    --brand-muted: 212 30% 68%;
+    --brand-border: 212 30% 80%;
+    --brand-border-light: 212 25% 90%;
+    --brand-gradient-to: 202 40% 96%;
+  }
+
+  /* RNC-OB theme: deep orchid plum for inpatient obstetric nursing */
+  [data-theme="rncob"] {
+    --brand: 311 67% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 311 40% 96%;
+    --brand-hover: 311 67% 10%;
+    --brand-dark: 311 67% 8%;
+    --brand-darker: 311 62% 5%;
+    --brand-muted: 311 30% 68%;
+    --brand-border: 311 30% 80%;
+    --brand-border-light: 311 25% 90%;
+    --brand-gradient-to: 301 40% 96%;
+  }
+
+  /* NSCA CSCS theme: deep forest green */
+  [data-theme="nscacscs"] {
+    --brand: 116 55% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 116 40% 96%;
+    --brand-hover: 116 55% 10%;
+    --brand-dark: 116 55% 8%;
+    --brand-darker: 116 50% 5%;
+    --brand-muted: 116 30% 68%;
+    --brand-border: 116 30% 80%;
+    --brand-border-light: 116 25% 90%;
+    --brand-gradient-to: 106 40% 96%;
+  }
+
+  /* Series 79 Investment Banking Representative theme: deep plum, a free hue slot among the FINRA exams */
+  [data-theme="series79"] {
+    --brand: 300 55% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 300 40% 96%;
+    --brand-hover: 300 55% 10%;
+    --brand-dark: 300 55% 8%;
+    --brand-darker: 300 50% 5%;
+    --brand-muted: 300 30% 68%;
+    --brand-border: 300 30% 80%;
+    --brand-border-light: 300 25% 90%;
+    --brand-gradient-to: 290 40% 96%;
+  }
+
+  /* Series 3 National Commodity Futures theme: deep violet, a free hue slot among the securities and futures exams */
+  [data-theme="series3"] {
+    --brand: 268 50% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 268 40% 96%;
+    --brand-hover: 268 50% 6%;
+    --brand-dark: 268 50% 5%;
+    --brand-darker: 268 45% 4%;
+    --brand-muted: 268 30% 68%;
+    --brand-border: 268 30% 80%;
+    --brand-border-light: 268 25% 90%;
+    --brand-gradient-to: 258 40% 96%;
+  }
+
+  /* CMFAS Health Insurance (HI) theme: deep olive green, a free hue slot among the Singapore licensing exams */
+  [data-theme="sghi"] {
+    --brand: 77 70% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 77 40% 96%;
+    --brand-hover: 77 70% 6%;
+    --brand-dark: 77 70% 5%;
+    --brand-darker: 77 65% 4%;
+    --brand-muted: 77 30% 68%;
+    --brand-border: 77 30% 80%;
+    --brand-border-light: 77 25% 90%;
+    --brand-gradient-to: 67 40% 96%;
+  }
+
+  /* IIQE Paper 3 theme (Hong Kong): deep plum for long term life insurance */
+  [data-theme="hkiiqe3"] {
+    --brand: 330 45% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 330 40% 96%;
+    --brand-hover: 330 45% 10%;
+    --brand-dark: 330 45% 8%;
+    --brand-darker: 330 40% 5%;
+    --brand-muted: 330 30% 68%;
+    --brand-border: 330 30% 80%;
+    --brand-border-light: 330 25% 90%;
+    --brand-gradient-to: 320 40% 96%;
+  }
+
+  /* Hong Kong estate agent exam theme: property green */
+  [data-theme="hkeaqe"] {
+    --brand: 115 85% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 115 40% 96%;
+    --brand-hover: 115 85% 6%;
+    --brand-dark: 115 85% 5%;
+    --brand-darker: 115 80% 4%;
+    --brand-muted: 115 30% 68%;
+    --brand-border: 115 30% 80%;
+    --brand-border-light: 115 25% 90%;
+    --brand-gradient-to: 105 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8661,6 +8773,102 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="hkeaqe"] {
+    --brand: 115 85% 28.8%;
+    --brand-hover: 115 85% 20.8%;
+    --brand-light: 115 40% 13%;
+    --brand-gradient-to: 105 40% 11%;
+    --brand-border-light: 115 25% 24%;
+    --brand-border: 115 30% 34%;
+    --brand-muted: 115 30% 45%;
+    --brand-dark: 115 85% 65%;
+    --brand-darker: 115 80% 78%;
+  }
+
+  .dark [data-theme="hkiiqe3"] {
+    --brand: 330 45% 50%;
+    --brand-hover: 330 45% 42%;
+    --brand-light: 330 40% 13%;
+    --brand-gradient-to: 320 40% 11%;
+    --brand-border-light: 330 25% 24%;
+    --brand-border: 330 30% 34%;
+    --brand-muted: 330 30% 45%;
+    --brand-dark: 330 45% 65%;
+    --brand-darker: 330 40% 78%;
+  }
+
+  .dark [data-theme="sghi"] {
+    --brand: 77 70% 29.3%;
+    --brand-hover: 77 70% 21.3%;
+    --brand-light: 77 40% 13%;
+    --brand-gradient-to: 67 40% 11%;
+    --brand-border-light: 77 25% 24%;
+    --brand-border: 77 30% 34%;
+    --brand-muted: 77 30% 45%;
+    --brand-dark: 77 70% 65%;
+    --brand-darker: 77 65% 78%;
+  }
+
+  .dark [data-theme="series3"] {
+    --brand: 268 50% 50%;
+    --brand-hover: 268 50% 42%;
+    --brand-light: 268 40% 13%;
+    --brand-gradient-to: 258 40% 11%;
+    --brand-border-light: 268 25% 24%;
+    --brand-border: 268 30% 34%;
+    --brand-muted: 268 30% 45%;
+    --brand-dark: 268 50% 65%;
+    --brand-darker: 268 45% 78%;
+  }
+
+  .dark [data-theme="series79"] {
+    --brand: 300 55% 48.5%;
+    --brand-hover: 300 55% 40.5%;
+    --brand-light: 300 40% 13%;
+    --brand-gradient-to: 290 40% 11%;
+    --brand-border-light: 300 25% 24%;
+    --brand-border: 300 30% 34%;
+    --brand-muted: 300 30% 45%;
+    --brand-dark: 300 55% 65%;
+    --brand-darker: 300 50% 78%;
+  }
+
+  .dark [data-theme="nscacscs"] {
+    --brand: 116 55% 33.9%;
+    --brand-hover: 116 55% 25.9%;
+    --brand-light: 116 40% 13%;
+    --brand-gradient-to: 106 40% 11%;
+    --brand-border-light: 116 25% 24%;
+    --brand-border: 116 30% 34%;
+    --brand-muted: 116 30% 45%;
+    --brand-dark: 116 55% 65%;
+    --brand-darker: 116 50% 78%;
+  }
+
+  .dark [data-theme="rncob"] {
+    --brand: 311 67% 48.3%;
+    --brand-hover: 311 67% 40.3%;
+    --brand-light: 311 40% 13%;
+    --brand-gradient-to: 301 40% 11%;
+    --brand-border-light: 311 25% 24%;
+    --brand-border: 311 30% 34%;
+    --brand-muted: 311 30% 45%;
+    --brand-dark: 311 67% 65%;
+    --brand-darker: 311 62% 78%;
+  }
+
+  .dark [data-theme="ardmsspi"] {
+    --brand: 212 85% 47.7%;
+    --brand-hover: 212 85% 39.7%;
+    --brand-light: 212 40% 13%;
+    --brand-gradient-to: 202 40% 11%;
+    --brand-border-light: 212 25% 24%;
+    --brand-border: 212 30% 34%;
+    --brand-muted: 212 30% 45%;
+    --brand-dark: 212 85% 65%;
+    --brand-darker: 212 80% 78%;
   }
 
   .dark [data-theme="nzsitesafe"] {

@@ -1,0 +1,235 @@
+{
+  "id": "ardmsspi",
+  "stateCode": "ARDMSSPI",
+  "idBase": "auto",
+  "slug": "/ardms-spi",
+  "landingPath": "/ardms-spi-practice-test",
+  "bankFile": "data/ardms-spi-questions.json",
+  "sourcesDir": "tools/next100/ardmsspi",
+  "name": "ARDMS SPI Practice Test",
+  "shortName": "ARDMS SPI",
+  "examLabel": "ARDMS SPI exam",
+  "fullName": "ARDMS Sonography Principles and Instrumentation (SPI) exam",
+  "questionIdPrefix": "SPI-",
+  "icon": "activity",
+  "passPct": 70,
+  "blueprintComment": "Inteleos SPI Examination Content Outline version 24.1 (inteleos.org, checked 2026-12-01): Perform Ultrasound Examinations 23%, Manage Ultrasound Transducers 7%, Optimize Sonographic Images 26%, Apply Doppler Concepts 34%, Provide Clinical Safety and Quality Assurance 10%. Scaled to 50 by largest remainder (the half-way tie went to the larger domain): 12, 3, 13, 17, 5. The Doppler domain is split into two categories (principles and spectral 9, color and flow 8) so no training set passes 60 questions. The real exam is scored 300 to 700 with 555 passing; the 70% practice mark is a Tigertest study target, not an official percentage.",
+  "categories": [
+    {
+      "key": "spiExam",
+      "label": "Perform Ultrasound Examinations",
+      "perTest": 12,
+      "segment": "EXA"
+    },
+    {
+      "key": "spiTransducer",
+      "label": "Manage Ultrasound Transducers",
+      "perTest": 3,
+      "segment": "TRN"
+    },
+    {
+      "key": "spiImage",
+      "label": "Optimize Sonographic Images",
+      "perTest": 13,
+      "segment": "IMG"
+    },
+    {
+      "key": "spiDopplerPrinciples",
+      "label": "Doppler Principles & Spectral Analysis",
+      "perTest": 9,
+      "segment": "DPA"
+    },
+    {
+      "key": "spiDopplerFlow",
+      "label": "Color, Power Doppler & Hemodynamics",
+      "perTest": 8,
+      "segment": "DPB"
+    },
+    {
+      "key": "spiSafetyQa",
+      "label": "Clinical Safety & Quality Assurance",
+      "perTest": 5,
+      "segment": "QAS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Examinations & Transducers",
+      "categories": [
+        "spiExam",
+        "spiTransducer"
+      ]
+    },
+    {
+      "name": "Image Optimization",
+      "categories": [
+        "spiImage"
+      ]
+    },
+    {
+      "name": "Doppler Principles & Spectral Analysis",
+      "categories": [
+        "spiDopplerPrinciples"
+      ]
+    },
+    {
+      "name": "Color Doppler, Safety & Quality Assurance",
+      "categories": [
+        "spiDopplerFlow",
+        "spiSafetyQa"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ARDMS SPI progress and track every question you miss",
+    "trainingSub": "Four sets that follow the five domains of the SPI content outline, from sound and artifacts to image optimization, Doppler, safety and quality assurance. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the SPI outline's proportions, 70% practice target",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Examinations & Transducers.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your SPI exam."
+    ],
+    "sourceLine": "Based on the Inteleos Sonography Principles and Instrumentation content outline (version 24.1). Original questions; not affiliated with ARDMS or Inteleos."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 212,
+    "saturation": 85,
+    "lightness": 12,
+    "comment": "ARDMS SPI theme: deep sonar navy"
+  },
+  "mascot": "arrt",
+  "catalog": {
+    "blurb": "Practice for the ARDMS Sonography Principles and Instrumentation (SPI) exam: sound and artifacts, transducers, image optimization, Doppler, bioeffects, infection control and quality assurance, weighted like the five domains of the Inteleos content outline.",
+    "org": "ARDMS · Inteleos SPI content outline",
+    "group": "Healthcare certification exams",
+    "aliases": "ardms spi sonography principles and instrumentation spi exam ultrasound physics exam sonography physics ardms physics ultrasound registry physics rdms physics rvt physics rdcs physics sonographer exam spi test inteleos ardms",
+    "searchCases": [
+      [
+        "ardms spi",
+        "US"
+      ],
+      [
+        "sonography principles and instrumentation",
+        "US"
+      ],
+      [
+        "ultrasound physics exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a diagnostic medical sonography program",
+  "facts": {
+    "answer": "The ARDMS Sonography Principles and Instrumentation (SPI) exam is the ultrasound physics exam that sonographers pass as part of ARDMS credentials. It has about 110 multiple-choice questions, two hours to finish, and is scored on a scale of 300 to 700 where 555 or better passes.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "About 110 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "Two hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "555 on a 300 to 700 scale"
+      }
+    ],
+    "basedOn": "the Inteleos SPI exam page and Sonography Principles and Instrumentation content outline version 24.1, checked December 2026",
+    "source": {
+      "name": "Inteleos: Sonography Principles and Instrumentation exam",
+      "url": "https://www.inteleos.org/exam/sonography-principles-and-instrumentation/"
+    }
+  },
+  "landing": {
+    "title": "Free ARDMS SPI Practice Test 2026 - Sonography Physics Prep",
+    "metaDescription": "ARDMS SPI practice: 200 original questions on ultrasound physics, transducers, image optimization, Doppler, bioeffects and quality assurance. Start free.",
+    "description": "Practice for the ARDMS Sonography Principles and Instrumentation (SPI) exam: 200 original questions across the five domains of the Inteleos content outline, from sound and artifacts, transducers and image optimization to Doppler, safety and quality assurance. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "ARDMS SPI practice test, SPI exam questions, sonography principles and instrumentation practice, ultrasound physics practice test, ARDMS physics exam, SPI exam prep 2026, sonography physics questions",
+    "currency": "USD",
+    "subtitle": "200 SPI questions weighted like the real content outline. Free to start, no account needed.",
+    "featureList": [
+      "200 ARDMS SPI practice questions",
+      "4 practice tests of 50 questions weighted by the SPI content outline",
+      "Doppler questions at the outline's largest weight",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Examinations & Transducers to Color Doppler, Safety & Quality Assurance. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the five domains of the SPI content outline, with a 70% practice target and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the SPI Content Outline",
+    "blueprintIntro": "Inteleos publishes the share of the SPI exam that comes from each of five domains, and the practice tests here keep that split in 50 questions. Doppler concepts carry the most weight, followed by image optimization and performing examinations.",
+    "contentAreas": [
+      {
+        "name": "1. Perform Ultrasound Examinations",
+        "weight": "23%"
+      },
+      {
+        "name": "2. Manage Ultrasound Transducers",
+        "weight": "7%"
+      },
+      {
+        "name": "3. Optimize Sonographic Images",
+        "weight": "26%"
+      },
+      {
+        "name": "4. Apply Doppler Concepts",
+        "weight": "34%"
+      },
+      {
+        "name": "5. Provide Clinical Safety & Quality Assurance",
+        "weight": "10%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the ARDMS SPI Exam",
+    "studyTips": [
+      {
+        "title": "Learn the relationships, not just the terms",
+        "body": "Most physics questions ask what happens to one quantity when another changes. Practise how frequency, wavelength, spatial pulse length, depth and pulse repetition frequency affect resolution, penetration and frame rate."
+      },
+      {
+        "title": "Give Doppler the most time",
+        "body": "Doppler is the largest domain. Work through the Doppler shift and its angle dependence, pulsed and continuous wave modes, aliasing and what fixes it, wall filters, spectral broadening, and how color and power Doppler differ."
+      },
+      {
+        "title": "Know each artifact's cause and cure",
+        "body": "For reverberation, mirror image, side lobes, refraction, shadowing, enhancement and range ambiguity, learn what physics assumption is broken and which scanning change reduces it."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Drill the questions you missed, retrain your weakest topic, and retake each test until your results are steady above the 70% practice target."
+      }
+    ],
+    "faqHeading": "ARDMS SPI Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How is the ARDMS SPI exam scored?",
+        "a": "The exam is scored on a scale of 300 to 700, and 555 or better passes. The scores are not a percentage of questions correct. Inteleos lists about 110 multiple-choice questions and two hours to finish. The 70% target on the practice tests here is a study marker, not an official percentage."
+      },
+      {
+        "q": "What does the SPI exam cover?",
+        "a": "The Inteleos content outline version 24.1 has five domains: Apply Doppler Concepts 34%, Optimize Sonographic Images 26%, Perform Ultrasound Examinations 23%, Provide Clinical Safety and Quality Assurance 10%, and Manage Ultrasound Transducers 7%. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Is the SPI exam the same as the specialty exams?",
+        "a": "No. SPI covers ultrasound physics and instrumentation. ARDMS credentials also need a specialty exam, and eligibility, applications, fees and scheduling are set by Inteleos, so check their current pages before you apply."
+      },
+      {
+        "q": "Are these the real SPI exam questions?",
+        "a": "No. Every question here is written by Tigertest from the published content outline and the primary documents listed in its sources, so it covers the same topics without copying the exam. Tigertest is not affiliated with ARDMS or Inteleos."
+      },
+      {
+        "q": "How should I use the training sets and tests?",
+        "a": "Start with a training set, master its questions, then take a 50-question test. Missed questions return until you have answered them correctly, and each test follows the outline's weighting so Doppler gets the most practice."
+      }
+    ],
+    "ctaHeading": "Ready to Prepare for the SPI Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across all five domains of the content outline.",
+    "teachClass": "a sonography program class",
+    "teachWhat": "ultrasound physics topics"
+  }
+}

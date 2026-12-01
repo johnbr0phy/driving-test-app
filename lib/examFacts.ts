@@ -44,6 +44,105 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hkeaqe: {
+    answer:
+      "The Hong Kong Estate Agents Qualifying Examination (EAQE) and Salespersons Qualifying Examination (SQE) are multiple-choice exams set by the Estate Agents Authority and run by the VTC PEAK Exam Centre. Each has 50 questions in two parts, and you must score at least 60% in both parts to pass. The EAQE gives 3 hours and leads to an estate agent or salesperson licence, the SQE gives 2 hours 30 minutes and leads to a salesperson licence.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice (EAQE: 30 + 20 case-study; SQE: 40 + 10 case-study)" },
+      { label: "Time", value: "EAQE 3 hours, SQE 2 hours 30 minutes" },
+      { label: "Pass mark", value: "60%, in both Part I and Part II" },
+      { label: "Languages", value: "English or Traditional Chinese" },
+    ],
+    basedOn: "the Estate Agents Authority Examination Handbook (August 2026) and its examination arrangements page, checked December 2026",
+    source: { name: "Estate Agents Authority: Examination Arrangements", url: "https://www.eaa.org.hk/en-us/Examination/Exam" },
+  },
+  hkiiqe3: {
+    answer:
+      "IIQE Paper III, Long Term Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Result", value: "PASS or FAIL, score not disclosed" },
+    ],
+    basedOn: "the PEAK Exam Centre IIQE handbook effective 1 September 2026 and the Insurance Authority Study Notes (2022 Edition), checked December 2026",
+    source: { name: "PEAK Exam Centre: Handbook for the Insurance Intermediaries Qualifying Examination", url: "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf" },
+  },
+  sghi: {
+    answer:
+      "The CMFAS Health Insurance (HI) module is the Singapore College of Insurance exam that MAS Notice 117 requires of insurance agents, brokers and financial adviser representatives who advise on or arrange health insurance products. It has 50 multiple-choice questions, a 70% pass mark and 1 hour 15 minutes, and it is a closed-book computer screen exam in English.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "Closed-book computer screen exam, English" },
+      { label: "Run by", value: "Singapore College of Insurance (SCI)" },
+      { label: "Resits", value: "No limit on the number of attempts" },
+    ],
+    basedOn: "SCI's Health Insurance (HI) module exam details page and MAS Notice 117, checked December 2026",
+    source: { name: "SCI: Health Insurance (HI) module exam details", url: "https://www.scicollege.org.sg/Exam/ExamDetails/HI" },
+  },
+  series3: {
+    answer:
+      "The Series 3 is the National Commodity Futures Examination (NCFE), an NFA proficiency exam administered by FINRA. It has 120 scored true/false and multiple-choice questions, plus 5 unscored experimental questions, in 2 hours 30 minutes. A candidate must score 70% on both parts, market knowledge and regulations, to pass.",
+    rows: [
+      { label: "Questions", value: "120 scored, plus 5 experimental" },
+      { label: "Time", value: "2 hours 30 minutes" },
+      { label: "Pass mark", value: "70% on each of two parts" },
+      { label: "Parts", value: "Market knowledge and U.S. regulations" },
+      { label: "Who needs it", value: "Most futures associated persons" },
+    ],
+    basedOn: "the NFA study outlines page for proficiency exams and the FINRA Series 3 exam page, checked December 2026",
+    source: { name: "NFA: Study Outlines for Industry Examinations", url: "https://www.nfa.futures.org/registration-membership/study-outlines/index.html" },
+  },
+  series79: {
+    answer:
+      "The Series 79 is FINRA's Investment Banking Representative exam. It has 75 scored multiple-choice questions, plus 5 unscored pretest questions, in 2 hours 30 minutes, with a passing score of 73. Together with the Securities Industry Essentials (SIE) exam, a corequisite, it qualifies a person to advise on or facilitate debt or equity offerings and mergers and acquisitions. Candidates must be sponsored by a FINRA member firm, and almost half of the questions cover the collection, analysis and evaluation of data.",
+    rows: [
+      { label: "Questions", value: "75 scored, plus 5 unscored" },
+      { label: "Time", value: "2 hours 30 minutes" },
+      { label: "Passing score", value: "73" },
+      { label: "Corequisite", value: "SIE exam" },
+      { label: "Eligibility", value: "Sponsored by a FINRA member firm" },
+      { label: "Largest function", value: "Data collection, analysis and evaluation, 49%" },
+      { label: "Run by", value: "FINRA" },
+    ],
+    basedOn: "FINRA's Series 79 exam page and content outline, checked December 2026",
+    source: { name: "FINRA: Series 79 Exam", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series79" },
+  },
+  nscacscs: {
+    answer:
+      "The NSCA CSCS exam has two sections. Scientific Foundations has 80 scored and 15 non-scored multiple-choice questions. Practical/Applied has 110 scored and 15 non-scored questions, 30 to 40 of them video or image based. You pass each section with a scaled score of 70 or higher.",
+    rows: [
+      { label: "Scientific Foundations", value: "80 scored and 15 non-scored questions" },
+      { label: "Practical/Applied", value: "110 scored and 15 non-scored questions, 30 to 40 with video or images" },
+      { label: "Passing score", value: "Scaled score of 70 or higher on each section" },
+    ],
+    basedOn: "the NSCA Certification Handbook effective July 1, 2026, checked December 2026",
+    source: { name: "NSCA: How to Achieve an NSCA Certification (Certification Handbook)", url: "https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf" },
+  },
+  rncob: {
+    answer:
+      "The RNC-OB exam is NCC's Inpatient Obstetric Nursing certification for registered nurses. It has 175 questions, of which 150 are scored, and three hours are allowed. Each real question has three answer options. NCC scores it against a fixed standard rather than a set percentage.",
+    rows: [
+      { label: "Questions", value: "175 (150 scored, rest pretest)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Scoring", value: "Criterion-referenced, no set percentage" },
+    ],
+    basedOn: "NCC's 2026 Candidate Guide for Inpatient Obstetric Nursing, checked December 2026",
+    source: { name: "NCC: Inpatient Obstetric Nursing exam details and candidate guide", url: "https://www.nccwebsite.org/certification-exams/details/2" },
+  },
+  ardmsspi: {
+    answer:
+      "The ARDMS Sonography Principles and Instrumentation (SPI) exam is the ultrasound physics exam that sonographers pass as part of ARDMS credentials. It has about 110 multiple-choice questions, two hours to finish, and is scored on a scale of 300 to 700 where 555 or better passes.",
+    rows: [
+      { label: "Questions", value: "About 110 multiple choice" },
+      { label: "Time", value: "Two hours" },
+      { label: "Passing score", value: "555 on a 300 to 700 scale" },
+    ],
+    basedOn: "the Inteleos SPI exam page and Sonography Principles and Instrumentation content outline version 24.1, checked December 2026",
+    source: { name: "Inteleos: Sonography Principles and Instrumentation exam", url: "https://www.inteleos.org/exam/sonography-principles-and-instrumentation/" },
+  },
   nzsitesafe: {
     answer:
       "The Site Safe Foundation Passport - Building Construction is a half-day health and safety course for people new to New Zealand construction sites. It ends with a short multiple-choice Review of Understanding, and people who complete it receive a Site Safety Card with the green foundation indicator, valid for two years. Site Safe publishes no question count or pass mark for the review.",

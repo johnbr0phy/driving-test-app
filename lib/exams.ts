@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -13992,6 +13992,555 @@ const nzsitesafe: ExamConfig = {
   },
 };
 // IDs: tests 60001-60004, sets 60001-60005 (fast build 2026-11-30).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ardmsspi: ExamConfig = {
+  id: "ardmsspi",
+  stateCode: "ARDMSSPI",
+  idBase: 60100,
+  slug: "/ardms-spi",
+  landingPath: "/ardms-spi-practice-test",
+  name: "ARDMS SPI Practice Test",
+  shortName: "ARDMS SPI",
+  examLabel: "ARDMS SPI exam",
+  fullName: "ARDMS Sonography Principles and Instrumentation (SPI) exam",
+  questionIdPrefix: "SPI-",
+  icon: "activity",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Inteleos SPI Examination Content Outline version 24.1 (inteleos.org, checked 2026-12-01):
+  // Perform Ultrasound Examinations 23%, Manage Ultrasound Transducers 7%, Optimize Sonographic
+  // Images 26%, Apply Doppler Concepts 34%, Provide Clinical Safety and Quality Assurance 10%.
+  // Scaled to 50 by largest remainder (the half-way tie went to the larger domain): 12, 3, 13, 17,
+  // 5. The Doppler domain is split into two categories (principles and spectral 9, color and flow 8)
+  // so no training set passes 60 questions. The real exam is scored 300 to 700 with 555 passing; the
+  // 70% practice mark is a Tigertest study target, not an official percentage.
+  blueprint: {
+    spiExam: 12,
+    spiTransducer: 3,
+    spiImage: 13,
+    spiDopplerPrinciples: 9,
+    spiDopplerFlow: 8,
+    spiSafetyQa: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60101, name: "Examinations & Transducers", categories: ["spiExam", "spiTransducer"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 60102, name: "Image Optimization", categories: ["spiImage"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 60103, name: "Doppler Principles & Spectral Analysis", categories: ["spiDopplerPrinciples"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 60104, name: "Color Doppler, Safety & Quality Assurance", categories: ["spiDopplerFlow", "spiSafetyQa"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    spiExam: "Perform Ultrasound Examinations",
+    spiTransducer: "Manage Ultrasound Transducers",
+    spiImage: "Optimize Sonographic Images",
+    spiDopplerPrinciples: "Doppler Principles & Spectral Analysis",
+    spiDopplerFlow: "Color, Power Doppler & Hemodynamics",
+    spiSafetyQa: "Clinical Safety & Quality Assurance",
+  },
+  copy: {
+    guestPrompt: "to save your ARDMS SPI progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the five domains of the SPI content outline, from sound and artifacts to image optimization, Doppler, safety and quality assurance. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the SPI outline's proportions, 70% practice target",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Examinations & Transducers.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your SPI exam.",
+    ],
+    sourceLine: "Based on the Inteleos Sonography Principles and Instrumentation content outline (version 24.1). Original questions; not affiliated with ARDMS or Inteleos.",
+    analyticsKey: "ardmsspi",
+  },
+};
+// IDs: tests 60101-60104, sets 60101-60104 (fast build 2026-12-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const rncob: ExamConfig = {
+  id: "rncob",
+  stateCode: "RNCOB",
+  idBase: 60200,
+  slug: "/rnc-ob-inpatient-obstetric-nursing",
+  landingPath: "/rnc-ob-inpatient-obstetric-nursing-practice-test",
+  name: "RNC-OB Inpatient Obstetric Nursing Practice Test",
+  shortName: "RNC-OB Inpatient Obstetric Nursing",
+  examLabel: "RNC-OB Inpatient Obstetric Nursing exam",
+  fullName: "NCC Inpatient Obstetric Nursing (RNC-OB) certification exam",
+  questionIdPrefix: "RNCOB-",
+  icon: "heart",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NCC 2026 Candidate Guide for Inpatient Obstetric Nursing (RNC-OB), fetched 2026-12-01: 175
+  // questions (150 scored), three hours, content areas Pregnancy Complications, Treatment, and
+  // Management 28%, Fetal Assessment 17%, Labor and Birth 36%, Recovery, Postpartum and Newborn Care
+  // 16%, Professional Practice Issues 3%. NCC sets no fixed percentage to pass; 70 is Tigertest's
+  // practice marker. Scaled to 50 by largest remainder (14, 8.5, 18, 8, 1.5 with the two half ties
+  // resolved toward professional practice 2 and fetal assessment 8): complications 14 split 7
+  // medical, 3 infection and psychosocial, 4 preterm, multiples and placenta; fetal assessment 8
+  // split 3 antenatal testing and 5 EFM; labor 18 split 6 each; recovery, postpartum and newborn 8
+  // split 3, 2, 3; professional 2.
+  blueprint: {
+    rncobHyper: 7,
+    rncobInfect: 3,
+    rncobPlacenta: 4,
+    rncobAntenatal: 3,
+    rncobEfm: 5,
+    rncobLabor: 6,
+    rncobProcedures: 6,
+    rncobComplications: 6,
+    rncobPostpartum: 3,
+    rncobLactation: 2,
+    rncobNewborn: 3,
+    rncobProf: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60201, name: "Pregnancy Complications", categories: ["rncobHyper", "rncobInfect", "rncobPlacenta"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 60202, name: "Fetal Assessment & Labor Basics", categories: ["rncobAntenatal", "rncobEfm", "rncobLabor"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 60203, name: "Procedures & Labor Complications", categories: ["rncobProcedures", "rncobComplications"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 60204, name: "Postpartum, Newborn & Practice", categories: ["rncobPostpartum", "rncobLactation", "rncobNewborn", "rncobProf"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    rncobHyper: "Hypertension, Diabetes & Medical Disorders",
+    rncobInfect: "Infections, Substance Use & Psychosocial",
+    rncobPlacenta: "Preterm Labor, Multiples & Placenta",
+    rncobAntenatal: "Antenatal Testing & Acid-Base",
+    rncobEfm: "Electronic Fetal Monitoring",
+    rncobLabor: "Labor Physiology & Induction",
+    rncobProcedures: "Procedures, Anesthesia & Pain",
+    rncobComplications: "Labor & Obstetric Complications",
+    rncobPostpartum: "Postpartum Care & Hemorrhage",
+    rncobLactation: "Lactation, Family & Discharge",
+    rncobNewborn: "Newborn Care & Complications",
+    rncobProf: "Professional Practice",
+  },
+  copy: {
+    guestPrompt: "to save your RNC-OB progress and track every obstetric question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow NCC's RNC-OB content outline, from pregnancy complications and fetal monitoring to labor, postpartum and newborn care. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like the NCC content outline",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Pregnancy Complications.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your RNC-OB exam with NCC.",
+    ],
+    sourceLine: "Based on NCC's 2026 RNC-OB Candidate Guide content outline. Original questions; unit policies and state practice vary.",
+    analyticsKey: "rncob",
+  },
+};
+// IDs: tests 60201-60204, sets 60201-60204 (fast build 2026-12-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nscacscs: ExamConfig = {
+  id: "nscacscs",
+  stateCode: "NSCACS",
+  idBase: 60300,
+  slug: "/nsca-cscs",
+  landingPath: "/nsca-cscs-practice-test",
+  name: "NSCA CSCS Practice Test",
+  shortName: "NSCA CSCS",
+  examLabel: "NSCA CSCS exam",
+  fullName: "NSCA Certified Strength and Conditioning Specialist (CSCS) exam",
+  questionIdPrefix: "NSCACS-",
+  icon: "medal",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NSCA Certification Handbook effective July 1, 2026, Appendix F (CSCS detailed content outline;
+  // checked 2026-12-01). Scientific Foundations (80 scored items): Exercise Sciences 48, Sport
+  // Psychology 20, Nutrition 12. Practical/Applied (110 scored items): Program Design 44, Exercise
+  // Technique 28, Program Implementation 22, Organization and Administration 16. Total 190 scored
+  // items. Scaled to 50 by largest remainder: 13 / 5 / 3 / 12 / 7 / 6 / 4.
+  blueprint: {
+    nscsExercise: 13,
+    nscsPsych: 5,
+    nscsNutrition: 3,
+    nscsDesign: 12,
+    nscsTechnique: 7,
+    nscsImplement: 6,
+    nscsAdmin: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60301, name: "Exercise Sciences", categories: ["nscsExercise"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 60302, name: "Program Design", categories: ["nscsDesign"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 60303, name: "Technique & Implementation", categories: ["nscsTechnique", "nscsImplement"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 60304, name: "Psychology, Nutrition & Administration", categories: ["nscsPsych", "nscsNutrition", "nscsAdmin"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nscsExercise: "Exercise Sciences",
+    nscsPsych: "Sport Psychology",
+    nscsNutrition: "Nutrition",
+    nscsDesign: "Program Design",
+    nscsTechnique: "Exercise Technique",
+    nscsImplement: "Program Implementation",
+    nscsAdmin: "Organization & Administration",
+  },
+  copy: {
+    guestPrompt: "to save your NSCA CSCS progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the content outline of the NSCA CSCS exam, from muscle and bone science to program design, technique, coaching and professional practice. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CSCS outline's proportions, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Exercise Sciences.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your NSCA CSCS exam.",
+    ],
+    sourceLine: "Based on the NSCA CSCS detailed content outline in the NSCA Certification Handbook. Original questions; not affiliated with the NSCA.",
+    analyticsKey: "nscacscs",
+  },
+};
+// IDs: tests 60301-60304, sets 60301-60304 (fast build 2026-12-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const series79: ExamConfig = {
+  id: "series79",
+  stateCode: "SERIES79",
+  idBase: 60400,
+  slug: "/series-79",
+  landingPath: "/series-79-practice-test",
+  name: "Series 79 Investment Banking Representative Practice Test",
+  shortName: "Series 79",
+  examLabel: "Series 79 exam",
+  fullName: "FINRA Series 79 Investment Banking Representative exam",
+  questionIdPrefix: "SERIES79-",
+  icon: "building",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 73,
+  // FINRA Series 79 Content Outline (2025 edition, checked 2026-12-01): 75 scored four-option items,
+  // 73 to pass, 2 hours 30 minutes. Function 1 Collection, Analysis and Evaluation of Data 37 items
+  // (49%), Function 2 Underwriting, Types of Offerings and Registration 20 (27%), Function 3 Mergers
+  // and Acquisitions, Tender Offers and Financial Restructuring 18 (24%). Scaled to 50 by largest
+  // remainder: F1 25, F2 13, F3 12. The outline does not weight its sub-sections, so the split
+  // inside each function is Tigertest's own: F1 data 5, financial analysis and valuation 14, due
+  // diligence 6; F2 public offerings 5, syndicate and distribution 5, exempt offerings 3; F3 M&A and
+  // fairness opinions 7, tender offers 3, restructuring 2.
+  blueprint: {
+    s79Data: 5,
+    s79Fin: 14,
+    s79Dd: 6,
+    s79Public: 5,
+    s79Synd: 5,
+    s79Exempt: 3,
+    s79Ma: 7,
+    s79Tender: 3,
+    s79Restr: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60401, name: "Data Collection & Due Diligence", categories: ["s79Data", "s79Dd"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 60402, name: "Financial Analysis & Valuation", categories: ["s79Fin"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 60403, name: "Public Offerings & Syndicates", categories: ["s79Public", "s79Synd"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 60404, name: "Private Placements, M&A & Restructuring", categories: ["s79Exempt", "s79Ma", "s79Tender", "s79Restr"], size: 60, weightLabel: "15 of 50 test questions" },
+  ],
+  categoryLabels: {
+    s79Data: "Collection of Data and Research Rules",
+    s79Fin: "Financial Analysis & Valuation",
+    s79Dd: "Due Diligence & Liability",
+    s79Public: "Public Offerings & Registration",
+    s79Synd: "Syndicate, Regulation M & Distribution",
+    s79Exempt: "Exempt Offerings & Private Placements",
+    s79Ma: "M&A and Fairness Opinions",
+    s79Tender: "Tender Offers",
+    s79Restr: "Restructuring & Bankruptcy",
+  },
+  copy: {
+    guestPrompt: "to save your Series 79 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the three functions of the FINRA Series 79 outline, from data and due diligence to financial analysis, offerings, syndicates and mergers. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the Series 79 outline's proportions, 73 to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Data Collection & Due Diligence.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your Series 79 exam.",
+    ],
+    sourceLine: "Based on the FINRA Series 79 content outline, the Securities Act and Exchange Act rules, Regulation M and FINRA rules it lists. Original questions; rules change, so check current text before you rely on a figure.",
+    analyticsKey: "series79",
+  },
+};
+// IDs: tests 60401-60404, sets 60401-60404 (fast build 2026-12-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const series3: ExamConfig = {
+  id: "series3",
+  stateCode: "SERIES3",
+  idBase: 60500,
+  slug: "/series-3",
+  landingPath: "/series-3-practice-test",
+  name: "Series 3 National Commodity Futures Practice Test",
+  shortName: "Series 3",
+  examLabel: "Series 3 exam",
+  fullName: "NFA Series 3 National Commodity Futures Examination",
+  questionIdPrefix: "SERIES3-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NFA Series 3 study outline (nfa.futures.org study outlines page, checked 2026-12-01): 120 scored
+  // true/false and multiple-choice questions plus 5 unscored experimental ones, 2 hours 30 minutes,
+  // 70% required on both parts (Part 1 market knowledge, Part 2 U.S. regulations). NFA does not
+  // publish a count per topic, so the split is Tigertest's own, set from the depth of the outline.
+  // Market knowledge 30 of 50: futures terminology 4, margin, limits and delivery 5, orders and
+  // price analysis 4, hedging and basis 5, spreads 3, speculating calculations 3, options 6.
+  // Regulations 20 of 50: registration and discipline 4, customer accounts and AML 4, FCM and IB
+  // rules 5, CPO and CTA rules 4, promotional material 3.
+  blueprint: {
+    s3Fut: 4,
+    s3Mar: 5,
+    s3Ord: 4,
+    s3Hed: 5,
+    s3Spr: 3,
+    s3Spc: 3,
+    s3Opt: 6,
+    s3Reg: 4,
+    s3Acc: 4,
+    s3Fcm: 5,
+    s3Cpo: 4,
+    s3Pro: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60501, name: "Futures Basics & Margin", categories: ["s3Fut", "s3Mar"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 60502, name: "Orders, Analysis & Hedging", categories: ["s3Ord", "s3Hed"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 60503, name: "Spreads, Speculation & Options", categories: ["s3Spr", "s3Spc", "s3Opt"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 60504, name: "Registration, Accounts & Promotion", categories: ["s3Reg", "s3Acc", "s3Pro"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 60505, name: "FCM, IB, CPO & CTA Rules", categories: ["s3Fcm", "s3Cpo"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    s3Fut: "Futures Contracts & Terminology",
+    s3Mar: "Margin, Limits & Delivery",
+    s3Ord: "Orders & Price Analysis",
+    s3Hed: "Hedging & Basis",
+    s3Spr: "Spreads",
+    s3Spc: "Speculating & Profit Calculations",
+    s3Opt: "Options Strategies",
+    s3Reg: "Registration, NFA & Discipline",
+    s3Acc: "Customer Accounts & AML",
+    s3Fcm: "FCM & IB Rules",
+    s3Cpo: "CPO & CTA Rules",
+    s3Pro: "Promotional Material",
+  },
+  copy: {
+    guestPrompt: "to save your Series 3 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the NFA Series 3 study outline, from futures terminology, margin and hedging to options, registration, account rules and promotional material. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the Series 3 outline, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Futures Basics & Margin.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your Series 3 exam.",
+    ],
+    sourceLine: "Based on the NFA Series 3 study outline, NFA regulatory guides, CFTC regulations and the CFTC glossary. Original questions; rules change, so check current text before you rely on a figure.",
+    analyticsKey: "series3",
+  },
+};
+// IDs: tests 60501-60504, sets 60501-60505 (fast build 2026-12-01).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const sghi: ExamConfig = {
+  id: "sghi",
+  stateCode: "SGHI",
+  idBase: 60600,
+  slug: "/cmfas-hi",
+  landingPath: "/cmfas-hi-practice-test",
+  name: "CMFAS Health Insurance (HI) Practice Test",
+  shortName: "CMFAS HI",
+  examLabel: "CMFAS Health Insurance (HI) exam",
+  fullName: "SCI Health Insurance (HI) module (MAS Notice 117)",
+  questionIdPrefix: "SGHI-",
+  icon: "heart",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // SCI exam details page for the Health Insurance (HI) module (scicollege.org.sg, checked
+  // 2026-12-01): 50 multiple-choice questions, 1 hour 15 minutes, 70% to pass, 15 chapters, none
+  // weighted. The split by area is Tigertest's own and follows the chapters the primary documents
+  // cover: healthcare environment and financing (chapters 1 and 9) 6, MediShield Life (chapter 2) 7,
+  // Integrated Shield Plans (chapters 2 and 10 to 12) 7, long-term care and disability (chapters 4
+  // and 5) 7, disclosure to policy owners (chapters 10 and 13) 9, advice, needs analysis and
+  // switching (chapters 13 and 14) 8, marketing rules and representative requirements (chapters 13
+  // and MAS Notice 117) 6. Total 50.
+  blueprint: {
+    sghiFinancing: 6,
+    sghiMsl: 7,
+    sghiIsp: 7,
+    sghiLtc: 7,
+    sghiDisc: 9,
+    sghiAdv: 8,
+    sghiReg: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60601, name: "Healthcare Financing & MediShield Life", categories: ["sghiFinancing", "sghiMsl"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 60602, name: "Shield Plans & Long-Term Care", categories: ["sghiIsp", "sghiLtc"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 60603, name: "Disclosure to Policy Owners", categories: ["sghiDisc"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 60604, name: "Advice, Marketing & Representatives", categories: ["sghiAdv", "sghiReg"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    sghiFinancing: "Healthcare Financing & Subsidies",
+    sghiMsl: "MediShield Life",
+    sghiIsp: "Integrated Shield Plans",
+    sghiLtc: "CareShield Life & ElderShield",
+    sghiDisc: "Disclosure to Policy Owners",
+    sghiAdv: "Advice, Needs Analysis & Switching",
+    sghiReg: "Marketing Rules & Representative Requirements",
+  },
+  copy: {
+    guestPrompt: "to save your CMFAS HI progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the Health Insurance module, from MediSave and MediShield Life to Integrated Shield Plans, long-term care, MAS Notice 120 disclosure and the advice process. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions at the real HI pace, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Healthcare Financing & MediShield Life.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Health Insurance exam with SCI.",
+    ],
+    sourceLine: "Based on SCI's Health Insurance (HI) module outline, MAS Notices 117 and 120, and MOH and CPF Board pages on MediSave, MediShield Life, Integrated Shield Plans, CareShield Life and ElderShield. Original questions; rules and amounts change, so check the current text.",
+    analyticsKey: "sghi",
+  },
+};
+// IDs: tests 60601-60604, sets 60601-60604 (fast build 2026-12-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const hkiiqe3: ExamConfig = {
+  id: "hkiiqe3",
+  stateCode: "HKIIQE3",
+  idBase: 60700,
+  slug: "/iiqe-paper-3",
+  landingPath: "/iiqe-paper-3-practice-test",
+  name: "IIQE Paper 3 Practice Test",
+  shortName: "IIQE Paper 3",
+  examLabel: "IIQE Paper 3",
+  fullName: "IIQE Paper III: Long Term Insurance",
+  questionIdPrefix: "HKIIQE3-",
+  icon: "umbrella",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Insurance Authority Study Notes for the Long Term Insurance Examination, 2022 Edition (PEAK
+  // copy, checked 2026-12-01): chapter weights 1 Introduction to Life Insurance 10%, 2 Types of Life
+  // Insurance and Annuity 20%, 3 Benefit Riders and Other Products 24%, 4 Explaining the Life
+  // Insurance Policy 24%, 5 Life Insurance Procedures 22%. Scaled to 50 by largest remainder: 5, 10,
+  // 12, 12, 11. Chapter 3 is split 6 and 6, Chapter 5 is split 7 and 4.
+  blueprint: {
+    iiqe3Intro: 5,
+    iiqe3Types: 10,
+    iiqe3Riders: 6,
+    iiqe3Medical: 6,
+    iiqe3Policy: 12,
+    iiqe3Application: 7,
+    iiqe3Underwriting: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60701, name: "Life Insurance Basics & Plans", categories: ["iiqe3Intro", "iiqe3Types"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 60702, name: "Riders & Medical Benefits", categories: ["iiqe3Riders", "iiqe3Medical"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 60703, name: "Policy Provisions", categories: ["iiqe3Policy"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 60704, name: "Sales Process, Underwriting & Claims", categories: ["iiqe3Application", "iiqe3Underwriting"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    iiqe3Intro: "Introduction to Life Insurance",
+    iiqe3Types: "Types of Life Insurance and Annuity",
+    iiqe3Riders: "Disability, Accident and Accelerated Benefits",
+    iiqe3Medical: "Medical, Insurability and COLA Benefits",
+    iiqe3Policy: "Explaining the Life Insurance Policy",
+    iiqe3Application: "Application, Disclosure and Conduct Guidelines",
+    iiqe3Underwriting: "Underwriting, Service and Claims",
+  },
+  copy: {
+    guestPrompt: "to save your IIQE Paper 3 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the five chapters of the Insurance Authority Study Notes for Long Term Insurance, from term, endowment and annuities to riders, policy provisions and claims. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the Study Notes' chapter proportions, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Life Insurance Basics & Plans.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your IIQE Paper III sitting.",
+    ],
+    sourceLine: "Based on the Insurance Authority Study Notes for the Long Term Insurance Examination (2022 Edition) and the PEAK Paper III syllabus. Original questions; the real paper is in English and Chinese.",
+    analyticsKey: "hkiiqe3",
+  },
+};
+// IDs: tests 60701-60704, sets 60701-60704 (fast build 2026-12-01).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const hkeaqe: ExamConfig = {
+  id: "hkeaqe",
+  stateCode: "HKEAQE",
+  idBase: 60800,
+  slug: "/hk-eaqe-sqe",
+  landingPath: "/hk-eaqe-sqe-practice-test",
+  name: "Hong Kong EAQE and SQE Practice Test",
+  shortName: "HK EAQE and SQE",
+  examLabel: "Hong Kong estate agent qualifying exam",
+  fullName: "Estate Agents Qualifying Examination (EAQE) and Salespersons Qualifying Examination (SQE), Estate Agents Authority, Hong Kong",
+  questionIdPrefix: "HKEAQE-",
+  icon: "house",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 60,
+  // Estate Agents Authority Examination Handbook (August 2026) and the EAQE syllabus (Parts 1 to 8,
+  // levels of expectation): both exams are 50 multiple-choice questions, 60% to pass, a pass needed
+  // in both parts. The Authority publishes no per-part question weights, so the split follows the
+  // syllabus levels of expectation (Level 4 for the Ordinance and practice, land search 4.1 to 4.3,
+  // tenancy and management; Level 2 for the trade and general law; Level 1 for buildings and
+  // valuation), scaled to 50: trade 3, Ordinance and licensing 8, Code and practice 10, general law
+  // and conveyancing 8, land search 5, buildings 3, valuation 2, tenancy 6, management 5.
+  blueprint: {
+    eaqTrade: 3,
+    eaqOrdinance: 8,
+    eaqPractice: 10,
+    eaqLaw: 8,
+    eaqSearch: 5,
+    eaqBuilding: 3,
+    eaqValuation: 2,
+    eaqTenancy: 6,
+    eaqManage: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60801, name: "The Trade & the Ordinance", categories: ["eaqTrade", "eaqOrdinance"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 60802, name: "Code of Ethics & Practice Rules", categories: ["eaqPractice"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 60803, name: "Law, Conveyancing & Land Searches", categories: ["eaqLaw", "eaqSearch"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 60804, name: "Buildings, Valuation & Tenancy", categories: ["eaqBuilding", "eaqValuation", "eaqTenancy"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 60805, name: "Management & Compliance", categories: ["eaqManage"], size: 20, weightLabel: "5 of 50 test questions" },
+  ],
+  categoryLabels: {
+    eaqTrade: "The Hong Kong Estate Agency Trade",
+    eaqOrdinance: "Estate Agents Ordinance & Licensing",
+    eaqPractice: "Code of Ethics, Practice Regulation & First Sales",
+    eaqLaw: "Agency, Contract, Conveyancing & Mortgages",
+    eaqSearch: "Land Registration & Land Searches",
+    eaqBuilding: "Buildings, Planning & Government Leases",
+    eaqValuation: "Property Valuation & Market Basics",
+    eaqTenancy: "Leasing & Tenancy",
+    eaqManage: "Agency Management & Compliance",
+  },
+  copy: {
+    guestPrompt: "to save your Hong Kong EAQE and SQE progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the Estate Agents Authority syllabus, from the Estate Agents Ordinance and the Code of Ethics to conveyancing, land searches, tenancy and agency management. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the proportions of the EAQE syllabus, 60% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with The Trade & the Ordinance.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your qualifying examination.",
+    ],
+    sourceLine: "Based on the Estate Agents Authority Examination Handbook, the EAQE syllabus and A Study Guide to Estate Agency Law and Practice. Original questions; the law changes, so check the current Ordinance and circulars.",
+    analyticsKey: "hkeaqe",
+  },
+};
+// IDs: tests 60801-60804, sets 60801-60805 (fast build 2026-12-01).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
@@ -33446,7 +33995,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

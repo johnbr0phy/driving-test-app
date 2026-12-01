@@ -1,0 +1,262 @@
+{
+  "id": "series79",
+  "stateCode": "SERIES79",
+  "idBase": "auto",
+  "slug": "/series-79",
+  "landingPath": "/series-79-practice-test",
+  "bankFile": "data/series-79-questions.json",
+  "sourcesDir": "tools/next100/series79",
+  "name": "Series 79 Investment Banking Representative Practice Test",
+  "shortName": "Series 79",
+  "examLabel": "Series 79 exam",
+  "fullName": "FINRA Series 79 Investment Banking Representative exam",
+  "questionIdPrefix": "SERIES79-",
+  "icon": "building",
+  "passPct": 73,
+  "blueprintComment": "FINRA Series 79 Content Outline (2025 edition, checked 2026-12-01): 75 scored four-option items, 73 to pass, 2 hours 30 minutes. Function 1 Collection, Analysis and Evaluation of Data 37 items (49%), Function 2 Underwriting, Types of Offerings and Registration 20 (27%), Function 3 Mergers and Acquisitions, Tender Offers and Financial Restructuring 18 (24%). Scaled to 50 by largest remainder: F1 25, F2 13, F3 12. The outline does not weight its sub-sections, so the split inside each function is Tigertest's own: F1 data 5, financial analysis and valuation 14, due diligence 6; F2 public offerings 5, syndicate and distribution 5, exempt offerings 3; F3 M&A and fairness opinions 7, tender offers 3, restructuring 2.",
+  "categories": [
+    {
+      "key": "s79Data",
+      "label": "Collection of Data and Research Rules",
+      "perTest": 5,
+      "segment": "DAT"
+    },
+    {
+      "key": "s79Fin",
+      "label": "Financial Analysis & Valuation",
+      "perTest": 14,
+      "segment": "FIN"
+    },
+    {
+      "key": "s79Dd",
+      "label": "Due Diligence & Liability",
+      "perTest": 6,
+      "segment": "DDG"
+    },
+    {
+      "key": "s79Public",
+      "label": "Public Offerings & Registration",
+      "perTest": 5,
+      "segment": "PUB"
+    },
+    {
+      "key": "s79Synd",
+      "label": "Syndicate, Regulation M & Distribution",
+      "perTest": 5,
+      "segment": "SYN"
+    },
+    {
+      "key": "s79Exempt",
+      "label": "Exempt Offerings & Private Placements",
+      "perTest": 3,
+      "segment": "EXM"
+    },
+    {
+      "key": "s79Ma",
+      "label": "M&A and Fairness Opinions",
+      "perTest": 7,
+      "segment": "MNA"
+    },
+    {
+      "key": "s79Tender",
+      "label": "Tender Offers",
+      "perTest": 3,
+      "segment": "TND"
+    },
+    {
+      "key": "s79Restr",
+      "label": "Restructuring & Bankruptcy",
+      "perTest": 2,
+      "segment": "RST"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Data Collection & Due Diligence",
+      "categories": [
+        "s79Data",
+        "s79Dd"
+      ]
+    },
+    {
+      "name": "Financial Analysis & Valuation",
+      "categories": [
+        "s79Fin"
+      ]
+    },
+    {
+      "name": "Public Offerings & Syndicates",
+      "categories": [
+        "s79Public",
+        "s79Synd"
+      ]
+    },
+    {
+      "name": "Private Placements, M&A & Restructuring",
+      "categories": [
+        "s79Exempt",
+        "s79Ma",
+        "s79Tender",
+        "s79Restr"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Series 79 progress and track every question you miss",
+    "trainingSub": "Four sets that follow the three functions of the FINRA Series 79 outline, from data and due diligence to financial analysis, offerings, syndicates and mergers. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests \u00b7 50 questions in the Series 79 outline's proportions, 73 to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Data Collection & Due Diligence.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your Series 79 exam."
+    ],
+    "sourceLine": "Based on the FINRA Series 79 content outline, the Securities Act and Exchange Act rules, Regulation M and FINRA rules it lists. Original questions; rules change, so check current text before you rely on a figure."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 300,
+    "saturation": 55,
+    "lightness": 14,
+    "comment": "Series 79 Investment Banking Representative theme: deep plum, a free hue slot among the FINRA exams"
+  },
+  "mascot": "series7",
+  "catalog": {
+    "blurb": "Practice for the FINRA Series 79 Investment Banking Representative exam: financial statements, ratios and valuation, due diligence and Section 11 liability, registration and communications rules, syndicates and Regulation M, private placements, M&A, fairness opinions, tender offers and bankruptcy, weighted like the real 75-question exam with its 73% passing score.",
+    "org": "FINRA \u00b7 Investment Banking Representative qualification exam",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "series 79 exam investment banking representative finra series 79 ibr finra investment banking license investment banker exam sie series 79 limited representative investment banking series 79 study guide ib exam",
+    "searchCases": [
+      [
+        "series 79",
+        "US"
+      ],
+      [
+        "investment banking representative",
+        "US"
+      ],
+      [
+        "finra investment banking exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Series 79 is FINRA's Investment Banking Representative exam. It has 75 scored multiple-choice questions, plus 5 unscored pretest questions, in 2 hours 30 minutes, with a passing score of 73. Together with the Securities Industry Essentials (SIE) exam, a corequisite, it qualifies a person to advise on or facilitate debt or equity offerings and mergers and acquisitions. Candidates must be sponsored by a FINRA member firm, and almost half of the questions cover the collection, analysis and evaluation of data.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "75 scored, plus 5 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours 30 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "73"
+      },
+      {
+        "label": "Corequisite",
+        "value": "SIE exam"
+      },
+      {
+        "label": "Eligibility",
+        "value": "Sponsored by a FINRA member firm"
+      },
+      {
+        "label": "Largest function",
+        "value": "Data collection, analysis and evaluation, 49%"
+      },
+      {
+        "label": "Run by",
+        "value": "FINRA"
+      }
+    ],
+    "basedOn": "FINRA's Series 79 exam page and content outline, checked December 2026",
+    "source": {
+      "name": "FINRA: Series 79 Exam",
+      "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series79"
+    }
+  },
+  "landing": {
+    "title": "Free Series 79 Investment Banking Representative Practice Test 2026 - FINRA Prep",
+    "metaDescription": "Series 79 practice: 200 original questions on financial analysis, valuation, due diligence, offerings, syndicates, M&A and tender offers. Start free.",
+    "description": "Practice for the FINRA Series 79 Investment Banking Representative exam: 200 original questions across the three functions of the FINRA content outline, from financial statements, ratios and valuation to due diligence, registration and communications rules, syndicate activities and Regulation M, private placements, mergers and acquisitions, fairness opinions, tender offers and bankruptcy. Four 50-question tests in the real exam's proportions with the 73% passing score and an explanation on every question.",
+    "keywords": "Series 79 practice test, Series 79 exam questions, FINRA investment banking representative exam, series 79 study, investment banking license exam, series 79 practice exam 2026, SIE and Series 79",
+    "currency": "USD",
+    "subtitle": "200 Series 79 questions with the real 73% passing score. Free to start, no account needed.",
+    "featureList": [
+      "200 Series 79 practice questions",
+      "4 practice tests of 50 questions with the 73% passing score",
+      "Tests weighted like the FINRA content outline by function",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Data Collection & Due Diligence to Private Placements, M&A & Restructuring. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the FINRA Series 79 content outline, with the same 73% passing score and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the FINRA Series 79 Content Outline",
+    "blueprintIntro": "FINRA publishes how many of the 75 scored items come from each of the three functions of the investment banking representative job, and the practice tests here keep that split in 50 questions. Collecting, analyzing and evaluating data carries almost half of the exam, with underwriting and offerings next and mergers, tender offers and restructurings close behind.",
+    "contentAreas": [
+      {
+        "name": "Function 1. Collection, Analysis and Evaluation of Data",
+        "weight": "37 of 75"
+      },
+      {
+        "name": "Function 2. Underwriting, Types of Offerings and Registration of Securities",
+        "weight": "20 of 75"
+      },
+      {
+        "name": "Function 3. Mergers and Acquisitions, Tender Offers and Financial Restructuring",
+        "weight": "18 of 75"
+      }
+    ],
+    "studyHeading": "How to Pass the Series 79 Exam",
+    "studyTips": [
+      {
+        "title": "Know the numbers cold",
+        "body": "Almost half the exam sits in the data function, so be fast with margins, leverage and coverage ratios, enterprise value, multiples, accretion and dilution, and the discount rate. Work each formula by hand until a calculation takes under a minute."
+      },
+      {
+        "title": "Learn the offering timeline",
+        "body": "Section 5 sets different rules before filing, between filing and effectiveness, and after effectiveness. Link each communication rule and each document, from the preliminary prospectus to free writing prospectuses and the final prospectus, to the stage where it is allowed."
+      },
+      {
+        "title": "Match each exemption to its limits",
+        "body": "Regulation D, Rule 144, Rule 144A, Regulation S and Regulation A each have their own conditions on purchasers, solicitation and resale. Build a one-page table of who may buy, how you may offer and how long a holder must wait."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the passing line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Series 79 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the Series 79 exam?",
+        "a": "FINRA lists a passing score of 73. The exam has 75 scored multiple-choice items with four answer choices each, plus 5 unscored pretest items, and candidates have 2 hours and 30 minutes. There is no penalty for guessing, so answer every item. Scores are equated, which adjusts for small differences in difficulty between sets of items."
+      },
+      {
+        "q": "What does the Series 79 exam cover?",
+        "a": "FINRA's content outline splits the 75 scored items into three functions: collection, analysis and evaluation of data 37, underwriting, types of offerings and registration of securities 20, and mergers and acquisitions, tender offers and financial restructuring 18. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Do I need the SIE exam as well?",
+        "a": "Yes. FINRA treats the Securities Industry Essentials (SIE) exam as a corequisite, and candidates must pass both the SIE and the Series 79 to earn the Investment Banking Representative registration. Candidates must also be associated with and sponsored by a FINRA member firm to take the representative-level exam."
+      },
+      {
+        "q": "What activities does the Series 79 registration cover?",
+        "a": "FINRA says covered activities include advising on or facilitating debt and equity offerings, whether private placements or public offerings, as well as mergers and acquisitions, tender offers, financial restructurings, asset sales, divestitures and other business combination transactions. People who actively market an offering to investors, for example on a road show, need a different registration such as the Series 7 as well."
+      },
+      {
+        "q": "Are these the real Series 79 exam questions?",
+        "a": "No. FINRA exam questions are confidential. Every question here is written by Tigertest from the published content outline and the primary rules it lists, so it covers the same topics without copying the exam. Tigertest is not affiliated with FINRA. Rules and thresholds change, so check current rule text before you rely on any figure."
+      }
+    ],
+    "ctaHeading": "Ready to Pass the Series 79?",
+    "ctaText": "Start for free. No account required. 200 questions across all three functions of the outline."
+  },
+  "buildCommand": "python3 tools/fastbuild/build_bank.py tools/next100/series79"
+}

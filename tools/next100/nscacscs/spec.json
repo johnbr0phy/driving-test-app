@@ -1,0 +1,250 @@
+{
+  "id": "nscacscs",
+  "stateCode": "NSCACS",
+  "idBase": "auto",
+  "slug": "/nsca-cscs",
+  "landingPath": "/nsca-cscs-practice-test",
+  "bankFile": "data/nsca-cscs-questions.json",
+  "sourcesDir": "tools/next100/nscacscs",
+  "name": "NSCA CSCS Practice Test",
+  "shortName": "NSCA CSCS",
+  "examLabel": "NSCA CSCS exam",
+  "fullName": "NSCA Certified Strength and Conditioning Specialist (CSCS) exam",
+  "questionIdPrefix": "NSCACS-",
+  "icon": "medal",
+  "passPct": 70,
+  "blueprintComment": "NSCA Certification Handbook effective July 1, 2026, Appendix F (CSCS detailed content outline; checked 2026-12-01). Scientific Foundations (80 scored items): Exercise Sciences 48, Sport Psychology 20, Nutrition 12. Practical/Applied (110 scored items): Program Design 44, Exercise Technique 28, Program Implementation 22, Organization and Administration 16. Total 190 scored items. Scaled to 50 by largest remainder: 13 / 5 / 3 / 12 / 7 / 6 / 4.",
+  "categories": [
+    {
+      "key": "nscsExercise",
+      "label": "Exercise Sciences",
+      "perTest": 13,
+      "segment": "EXS"
+    },
+    {
+      "key": "nscsPsych",
+      "label": "Sport Psychology",
+      "perTest": 5,
+      "segment": "PSY"
+    },
+    {
+      "key": "nscsNutrition",
+      "label": "Nutrition",
+      "perTest": 3,
+      "segment": "NUT"
+    },
+    {
+      "key": "nscsDesign",
+      "label": "Program Design",
+      "perTest": 12,
+      "segment": "PRD"
+    },
+    {
+      "key": "nscsTechnique",
+      "label": "Exercise Technique",
+      "perTest": 7,
+      "segment": "TEC"
+    },
+    {
+      "key": "nscsImplement",
+      "label": "Program Implementation",
+      "perTest": 6,
+      "segment": "IMP"
+    },
+    {
+      "key": "nscsAdmin",
+      "label": "Organization & Administration",
+      "perTest": 4,
+      "segment": "ORG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Exercise Sciences",
+      "categories": [
+        "nscsExercise"
+      ]
+    },
+    {
+      "name": "Program Design",
+      "categories": [
+        "nscsDesign"
+      ]
+    },
+    {
+      "name": "Technique & Implementation",
+      "categories": [
+        "nscsTechnique",
+        "nscsImplement"
+      ]
+    },
+    {
+      "name": "Psychology, Nutrition & Administration",
+      "categories": [
+        "nscsPsych",
+        "nscsNutrition",
+        "nscsAdmin"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NSCA CSCS progress and track every question you miss",
+    "trainingSub": "Four sets that follow the content outline of the NSCA CSCS exam, from muscle and bone science to program design, technique, coaching and professional practice. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the CSCS outline's proportions, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Exercise Sciences.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your NSCA CSCS exam."
+    ],
+    "sourceLine": "Based on the NSCA CSCS detailed content outline in the NSCA Certification Handbook. Original questions; not affiliated with the NSCA."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 116,
+    "saturation": 55,
+    "lightness": 14,
+    "comment": "NSCA CSCS theme: deep forest green"
+  },
+  "mascot": "nasm",
+  "catalog": {
+    "blurb": "Practice for the NSCA Certified Strength and Conditioning Specialist exam: muscle and bone science, bioenergetics, sport psychology, nutrition, program design, exercise technique, coaching and professional practice, weighted like the real two-section exam with a 70% practice pass line.",
+    "org": "National Strength and Conditioning Association · CSCS detailed content outline",
+    "group": "Workplace & job certifications",
+    "aliases": "nsca cscs certified strength and conditioning specialist strength and conditioning coach exam strength coach certification nsca strength and conditioning cscs scientific foundations practical applied cscs exam sport performance coach",
+    "searchCases": [
+      [
+        "nsca cscs",
+        "US"
+      ],
+      [
+        "certified strength and conditioning specialist",
+        "US"
+      ],
+      [
+        "strength and conditioning coach exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The NSCA CSCS exam has two sections. Scientific Foundations has 80 scored and 15 non-scored multiple-choice questions. Practical/Applied has 110 scored and 15 non-scored questions, 30 to 40 of them video or image based. You pass each section with a scaled score of 70 or higher.",
+    "rows": [
+      {
+        "label": "Scientific Foundations",
+        "value": "80 scored and 15 non-scored questions"
+      },
+      {
+        "label": "Practical/Applied",
+        "value": "110 scored and 15 non-scored questions, 30 to 40 with video or images"
+      },
+      {
+        "label": "Passing score",
+        "value": "Scaled score of 70 or higher on each section"
+      }
+    ],
+    "basedOn": "the NSCA Certification Handbook effective July 1, 2026, checked December 2026",
+    "source": {
+      "name": "NSCA: How to Achieve an NSCA Certification (Certification Handbook)",
+      "url": "https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free NSCA CSCS Practice Test 2026 - Strength and Conditioning Specialist Prep",
+    "metaDescription": "NSCA CSCS practice test: 200 original questions on exercise science, program design, technique, coaching and professional practice. Start free.",
+    "description": "Practice for the NSCA Certified Strength and Conditioning Specialist exam: 200 original questions across the seven content domains of the CSCS detailed content outline, from muscle and bone science, bioenergetics and endocrine responses to sport psychology, nutrition, program design, exercise technique, coaching and facility safety. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "NSCA CSCS practice test, CSCS practice exam, certified strength and conditioning specialist exam questions, CSCS scientific foundations, CSCS practical applied, NSCA CSCS 2026, strength and conditioning coach certification",
+    "currency": "USD",
+    "subtitle": "200 CSCS questions in the real outline's proportions. Free to start, no account needed.",
+    "featureList": [
+      "200 NSCA CSCS practice questions",
+      "4 practice tests of 50 questions with a 70% pass line",
+      "Tests weighted like the CSCS content outline",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Exercise Sciences to Psychology, Nutrition & Administration. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the CSCS content outline across both exam sections, with a 70% practice pass line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NSCA CSCS Content Outline",
+    "blueprintIntro": "The NSCA publishes how many scored questions come from each domain of the CSCS detailed content outline: three in the Scientific Foundations section and four in the Practical/Applied section. The practice tests here keep that split in 50 questions. Exercise sciences and program design carry the most weight.",
+    "contentAreas": [
+      {
+        "name": "Exercise Sciences (Scientific Foundations)",
+        "weight": "48 of 80"
+      },
+      {
+        "name": "Sport Psychology (Scientific Foundations)",
+        "weight": "20 of 80"
+      },
+      {
+        "name": "Nutrition (Scientific Foundations)",
+        "weight": "12 of 80"
+      },
+      {
+        "name": "Program Design (Practical/Applied)",
+        "weight": "44 of 110"
+      },
+      {
+        "name": "Exercise Technique (Practical/Applied)",
+        "weight": "28 of 110"
+      },
+      {
+        "name": "Program Implementation (Practical/Applied)",
+        "weight": "22 of 110"
+      },
+      {
+        "name": "Organization and Administration (Practical/Applied)",
+        "weight": "16 of 110"
+      }
+    ],
+    "studyHeading": "How to Pass the NSCA CSCS Exam",
+    "studyTips": [
+      {
+        "title": "Learn the outline first",
+        "body": "The NSCA states that concepts not listed in the content outline are not on the exam. Read each domain and task, then study only what it names. The Scientific Foundations section and the Practical/Applied section are scored separately."
+      },
+      {
+        "title": "Practise application, not just recall",
+        "body": "Most items ask you to apply a rule to a case or analyse several pieces of information. For loads, volumes, rest periods and heart rates, work the numbers, then explain why the other options fail."
+      },
+      {
+        "title": "Connect science to the program",
+        "body": "Muscle fibers, energy systems, hormones and bone adaptation explain why a program is built the way it is. When you study a training variable, link it to the adaptation it targets and the athlete it suits."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "NSCA CSCS Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score on the NSCA CSCS exam?",
+        "a": "To pass an NSCA exam you must earn a scaled score of 70 or higher. The NSCA says a scaled score is not a percentage and that a raw score cannot be converted directly to it, so the 70% line in these practice tests is a study target, not the real conversion. You must pass both sections of the CSCS exam."
+      },
+      {
+        "q": "How is the CSCS exam structured?",
+        "a": "It has two sections. Scientific Foundations has 80 scored and 15 non-scored multiple-choice questions. Practical/Applied has 110 scored and 15 non-scored questions, and 30 to 40 of them use video or images. First-time candidates sit both sections, and a candidate who fails one section only has to retake that section within one year of the first exam date."
+      },
+      {
+        "q": "What does the CSCS exam cover?",
+        "a": "Scientific Foundations covers exercise sciences, sport psychology and nutrition. Practical/Applied covers program design, exercise technique, program implementation, and organization and administration. The NSCA content outline lists 48, 20 and 12 scored items for the first three domains and 44, 28, 22 and 16 for the last four. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Who can earn the CSCS credential?",
+        "a": "The NSCA handbook requires a bachelor's degree or higher from an accredited institution (or a degree in physical therapy or chiropractic medicine), current CPR/AED certification, and a passing score on both sections within one year for each section. Check the current handbook for dates and any change to the degree requirement before you register."
+      },
+      {
+        "q": "Are these the real CSCS exam questions?",
+        "a": "No. Every question here is written by Tigertest from the published NSCA content outline and standard references, so it covers the same topics without copying the exam. The NSCA also prohibits sharing real exam content. Tigertest is not affiliated with the NSCA."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your CSCS?",
+    "ctaText": "Start for free. No account required. 200 questions across all seven domains of the outline.",
+    "teachClass": "a strength and conditioning class",
+    "teachWhat": "coaching topics"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/nscacscs"
+}

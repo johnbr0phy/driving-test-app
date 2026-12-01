@@ -52,7 +52,7 @@ Q = [
  "Each CTA that directs trading in commodity interest accounts must report quarterly, within 45 days after the quarter end.",
  "S3 Reporting for Commodity Trading Advisors"),
 ("Before agreeing to direct a prospective client's account, what must a CTA receive?",
- "A signed acknowledgment of the Document", ["A notarized power of attorney form", "A written trading plan for the account", "A copy of the client's recent tax return"],
+ "Signed acknowledgment of the Document", ["Notarized power of attorney form", "Written trading plan for the account", "Copy of the client's recent tax return"],
  "A CTA may not enter an agreement unless it first receives a signed and dated acknowledgment that the client received the Disclosure Document.",
  "S7 17 CFR 4.31(b)"),
 ("NFA Compliance Rule 2-35 expects a pool Disclosure Document to be written in what style?",
@@ -60,7 +60,7 @@ Q = [
  "The Rule calls for plain English principles, including active voice, short sentences, concrete words and no legal jargon or multiple negatives.",
  "S5 General Disclosure Document Guidelines"),
 ("Which figure must the forepart of a pool Disclosure Document state per unit of initial investment?",
- "The break-even point", ["The expected profit", "The CTA's return", "The clearing fee"],
+ "Break-even point", ["Expected profit", "CTA's return", "Clearing fee"],
  "The forepart must include the break-even point per unit of initial investment, expressed as a dollar amount and as a percentage of the minimum unit.",
  "S5 Introduction"),
 ]

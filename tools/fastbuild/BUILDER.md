@@ -35,16 +35,28 @@ guarantee a pass, never state a fee or figure not from the owner.
 ## 3. Questions: `q_<segment>.py`
 ```python
 Q = [
-    ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Why the key is right. Why the tempting wrong one is wrong."),
+    ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Why the key is right. Why the tempting wrong one is wrong.", "HSE L74 para 81"),
 ]
 CHECKS = [(24 / 6, 4)]  # optional: recompute every calculated key
 ```
+The fifth field is the source tag: the sources.md section, document and paragraph the key rests on.
+A key you cannot tag from a document you read does not go in the bank: drop it or read the source.
+Never answer from memory (a bake-off Sonnet build keyed medial and lateral backwards from memory).
 The builder puts the key in slot i % 4, so letters balance themselves. Write the key FIRST, short,
 then three wrong options of the same shape and length.
 
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
 - **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
   quarter may start with The/A/An.
+- **Key length spread**: over the whole bank the key is the longest, second, third and shortest
+  option each 15% to 35% of the time (check_bank enforces it). Do not trim keys short or pad
+  them; write each distractor to a random length near the key's.
+- **Applied stems**: at least 15% of stems are a short case, a calculation, or a NOT/EXCEPT/first-step
+  item; the real exams test application, not definitions. Keep them under 18 words.
+- **No repeats**: each concept at most twice in the bank, never the same key text more than 3 times,
+  and no near-duplicate stems. List the concepts per category in your head before writing.
+- **Scope**: only test what sources.md says is in scope; do not drift into a neighbouring syllabus.
+- **When sources disagree** on a point, leave the point out.
 - **Key never stands out**: not the longest in more than a quarter of items, and do not trim it
   to just under one distractor (no length rank over 40%). A qualifier on the key means a qualifier
   on a distractor.

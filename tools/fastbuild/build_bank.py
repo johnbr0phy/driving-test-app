@@ -4,11 +4,13 @@
 order. Each q file defines
 
     Q = [
-        ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Explanation."),
+        ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Explanation.", "source tag"),
         ...
     ]
 
-and optionally CHECKS = [(expression_value, expected), ...] for computed keys. The key goes in
+The fifth field names where the key comes from: a section of sources.md or a URL fragment, at
+least 6 characters ("HSE L74 para 81"). A missing or vague tag fails the build, so every key
+is traceable. Tags are written to <dir>/keysources.json, not to the bank. Optionally CHECKS = [(expression_value, expected), ...] for computed keys. The key goes in
 slot i % 4, so every letter is keyed 25% of the time with no shuffle. Writes spec["bankFile"]
 (the questionId is <prefix><SEGMENT>-NNN). Replaces a per-exam build.py.
 """
@@ -21,7 +23,7 @@ if len(sys.argv) != 2:
     sys.exit(__doc__)
 d = sys.argv[1]
 spec = json.load(open(os.path.join(d, "spec.json"), encoding="utf-8"))
-rows, errors = [], []
+rows, errors, tags = [], [], {}
 for cat in spec["categories"]:
     seg = cat.get("segment")
     if not seg:
@@ -41,7 +43,13 @@ for cat in spec["categories"]:
     if len(mod.Q) != want:
         errors.append(f"{path}: {len(mod.Q)} items, needs {want}")
     for i, item in enumerate(mod.Q):
-        q, key, wrong, expl = item
+        if len(item) != 5:
+            errors.append(f"{path} item {i + 1}: needs 5 fields (stem, key, wrong, explanation, source tag)")
+            continue
+        q, key, wrong, expl, src = item
+        if not isinstance(src, str) or len(src.strip()) < 6:
+            errors.append(f"{path} item {i + 1}: source tag missing or too short")
+            continue
         if len(wrong) != 3 or key in wrong or len(set(wrong)) != 3:
             errors.append(f"{path} item {i + 1}: needs one key and three distinct wrong options")
             continue
@@ -55,9 +63,11 @@ for cat in spec["categories"]:
             "optionA": opts[0], "optionB": opts[1], "optionC": opts[2], "optionD": opts[3],
             "correctAnswer": "ABCD"[k], "correctIndex": k, "explanation": expl,
         })
+        tags[rows[-1]["questionId"]] = src.strip()
 if errors:
     sys.exit("FAIL\n" + "\n".join("  " + e for e in errors))
 with open(spec["bankFile"], "w", encoding="utf-8") as f:
     json.dump(rows, f, ensure_ascii=False, indent=2)
     f.write("\n")
+json.dump(tags, open(os.path.join(d, "keysources.json"), "w"), indent=1)
 print(f"{len(rows)} rows -> {spec['bankFile']}")

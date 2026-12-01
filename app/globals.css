@@ -8643,6 +8643,20 @@
     --brand-gradient-to: 301 40% 96%;
   }
 
+  /* NSCA CSCS theme: deep forest green */
+  [data-theme="nscacscs"] {
+    --brand: 116 55% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 116 40% 96%;
+    --brand-hover: 116 55% 10%;
+    --brand-dark: 116 55% 8%;
+    --brand-darker: 116 50% 5%;
+    --brand-muted: 116 30% 68%;
+    --brand-border: 116 30% 80%;
+    --brand-border-light: 116 25% 90%;
+    --brand-gradient-to: 106 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8689,6 +8703,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nscacscs"] {
+    --brand: 116 55% 33.9%;
+    --brand-hover: 116 55% 25.9%;
+    --brand-light: 116 40% 13%;
+    --brand-gradient-to: 106 40% 11%;
+    --brand-border-light: 116 25% 24%;
+    --brand-border: 116 30% 34%;
+    --brand-muted: 116 30% 45%;
+    --brand-dark: 116 55% 65%;
+    --brand-darker: 116 50% 78%;
   }
 
   .dark [data-theme="rncob"] {

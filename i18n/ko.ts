@@ -241,6 +241,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nscsExercise: "Exercise Sciences",
+    nscsPsych: "Sport Psychology",
+    nscsNutrition: "Nutrition",
+    nscsDesign: "Program Design",
+    nscsTechnique: "Exercise Technique",
+    nscsImplement: "Program Implementation",
+    nscsAdmin: "Organization & Administration",
     rncobHyper: "Hypertension, Diabetes & Medical Disorders",
     rncobInfect: "Infections, Substance Use & Psychosocial",
     rncobPlacenta: "Preterm Labor, Multiples & Placenta",

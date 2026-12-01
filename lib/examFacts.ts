@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nscacscs: {
+    answer:
+      "The NSCA CSCS exam has two sections. Scientific Foundations has 80 scored and 15 non-scored multiple-choice questions. Practical/Applied has 110 scored and 15 non-scored questions, 30 to 40 of them video or image based. You pass each section with a scaled score of 70 or higher.",
+    rows: [
+      { label: "Scientific Foundations", value: "80 scored and 15 non-scored questions" },
+      { label: "Practical/Applied", value: "110 scored and 15 non-scored questions, 30 to 40 with video or images" },
+      { label: "Passing score", value: "Scaled score of 70 or higher on each section" },
+    ],
+    basedOn: "the NSCA Certification Handbook effective July 1, 2026, checked December 2026",
+    source: { name: "NSCA: How to Achieve an NSCA Certification (Certification Handbook)", url: "https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf" },
+  },
   rncob: {
     answer:
       "The RNC-OB exam is NCC's Inpatient Obstetric Nursing certification for registered nurses. It has 175 questions, of which 150 are scored, and three hours are allowed. Each real question has three answer options. NCC scores it against a fixed standard rather than a set percentage.",

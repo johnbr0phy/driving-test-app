@@ -134,3 +134,12 @@ tag (S1 to S9) names the section here; the rest is the paragraph or page used.
   IP rider rules from 1 April 2026 beyond the fact that riders reduce co-payment, office-holders and any
   pending reforms.
 - Whether a particular insurer's integrated shield plan covers a given benefit: varies by insurer.
+
+## Review settlement, 2026-12-01
+- Re-fetched the CPF CareShield Life page (2026-12-01): those born in 1980 or later are covered "once you
+  turn 30, or from 1 October 2020, whichever is later". SGHI-LTC-002 used a person born in 1985, who turned
+  30 in 2015 and so was covered from 1 October 2020, not at 30. Changed the birth year to 1995 (turns 30 in
+  2025) so the key "Automatically once they turn 30" is correct, and the explanation now works the dates.
+- Re-fetched MOH MediShield Life Benefits (2026-12-01): "Optional items which are outside the scope of
+  treatment" and "Private nursing charges" are separate exclusions. SGHI-MSL-014's stem filed private nursing
+  under optional items; reworded to "Which of these costs is excluded from MediShield Life?". Key unchanged.

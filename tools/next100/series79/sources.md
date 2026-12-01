@@ -99,3 +99,22 @@ Fetched 2026-12-01.
 ## Left out on purpose
 - Fees, thresholds that are indexed or change often (emerging growth company revenue cap, filing fee
   rates), the filing fee and cost of the exam, pending rule changes, and state blue-sky rules.
+
+## Review settlement, 2026-12-01
+Re-read on 2026-12-01: 15 U.S.C. 77k (govinfo, 2023 edition; subsections (e) and (f)), 15 U.S.C. 77l(a)(2),
+15 U.S.C. 77d(a)(3), 17 CFR 242.100 (restricted period definition), 242.101(c)(1) (actively-traded
+securities), 242.104(f)(1), 230.405 (well-known seasoned issuer) and 230.174(d) (eCFR renderer text).
+All eight reviewer findings were confirmed and fixed in the q_*.py sources; IDs, keys and order unchanged.
+- DDG-001: distractors no longer share an "X only, not Y" tail; each now names a group with non-liable members.
+- DDG-008: option "Capped at the amount underwritten" (a real 11(e) cap on each underwriter) replaced with
+  "Pro rata by number of signers"; the explanation now notes the 11(e) underwriter cap.
+- DDG-009: "only" distractors replaced with parallel two-item Exchange Act forms (10-K/10-Q, 8-K/13D, 3/4).
+- SYN-001: stem no longer says "actively traded" (a Rule 101(c)(1) term for excepted securities); it states
+  the Rule 100 one-day thresholds ($100,000 ADTV, $25 million public float).
+- SYN-007: key now reads "the principal market's stabilizing bid", matching Rule 104(f)(1).
+- PUB-010: explanation now gives the Rule 405 alternative test as $1 billion of non-convertible securities
+  other than common equity in registered primary offerings for cash, with the register-only-such limit.
+- PUB-019: stem reworded to an issuer with no earlier effective registration statement and a security not
+  listed or quoted (so Rule 174(d) does not apply); key stays 90 days under Section 4(a)(3).
+- MNA-028 and MNA-003: stems no longer repeat the key's "confidential" wording (now "NDAs" and
+  "offering memorandum").

@@ -1,7 +1,7 @@
 Q = [
-("For an actively traded security, how long before pricing does the Regulation M Rule 101 restricted period begin?",
+("For a security with ADTV of at least $100,000 whose issuer has a public float of at least $25 million, how long before pricing does the Rule 101 restricted period begin?",
  "One business day", ["Five business days", "Ten calendar days", "Thirty calendar days"],
- "For a security with ADTV of at least $100,000 whose issuer has a public float of at least $25 million, the period starts one business day before pricing.",
+ "Rule 100 starts the restricted period for such a security one business day before the offering price is set, or when the firm becomes a distribution participant if that is later.",
  "S6 17 CFR 242.100 restricted period"),
 ("For a thinly traded security, how long before pricing does the Rule 101 restricted period begin?",
  "Five business days", ["One business day", "Three calendar days", "Twenty business days"],
@@ -24,7 +24,7 @@ Q = [
  "Rule 104(b) prohibits stabilizing except to prevent or retard a decline in the market price of the security.",
  "S6 17 CFR 242.104(b)"),
 ("A stabilizing bid generally may not exceed which price?",
- "The lower of the offering price or the market bid", ["The previous day's closing price in any market", "A 5% premium to the offering price", "The syndicate's average cost of its shares"],
+ "The lower of the offering price or the principal market's stabilizing bid", ["The previous day's closing price in any market", "A 5% premium to the offering price", "The syndicate's average cost of its shares"],
  "Rule 104(f)(1) caps stabilizing at the lower of the offering price or the stabilizing bid for the security in the principal market.",
  "S6 17 CFR 242.104(f)(1)"),
 ("A stabilizer must give priority to which bid?",

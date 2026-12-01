@@ -31,7 +31,7 @@ Q = [
   'Stop it and seek specialist advice', ['Double the dose to protect the fetus', 'Continue it unchanged until term', 'Switch to lithium at once'],
   'Valproate carries a risk of fetal malformations and neurodevelopmental harm and is stopped if pregnancy occurs.', 'CG192 recommendations (valproate)'),
  ('First-trimester lithium exposure carries a risk of which fetal problem?',
-  'Heart malformations', ['Neural tube defects', 'Cleft hearing loss', 'Limb reduction only'],
+  'Heart malformations', ['Neural tube defects', 'Cleft lip and palate', 'Limb reduction only'],
   'Women should know first-trimester lithium carries a risk of fetal heart malformations, size uncertain.', 'CG192 rec on lithium'),
  ('Which tool is a validated self-report questionnaire for monitoring perinatal depression?',
   'Edinburgh Postnatal Depression Scale', ['Apgar scale', 'Bishop score', 'Braden scale'],

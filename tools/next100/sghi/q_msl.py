@@ -51,7 +51,7 @@ Q = [
  "Does not cover the surgery", ["Covers it at private hospital rates", "Covers it if the insurer approved it first", "Covers it up to the local ward limit"],
  "Overseas medical treatment is an excluded item.",
  "S3 MOH MediShield Life Benefits, Exclusions"),
-("Which cost is among the optional items MediShield Life does not pay for?",
+("Which of these costs is excluded from MediShield Life?",
  "Private nursing charges", ["Normal ward charges", "Surgical procedure fees", "Intensive care unit charges"],
  "Private nursing charges are excluded, while ward, surgery and intensive care charges have claim limits.",
  "S3 MOH MediShield Life Benefits, Exclusions"),

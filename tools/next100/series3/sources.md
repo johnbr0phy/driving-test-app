@@ -110,3 +110,24 @@ Fetched 2026-12-01.
   glossary entry the method rests on (Basis, Selling Hedge, Buying Hedge, Hedging, Spread, Premium, Time
   Value, Intrinsic Value, Bull Spread, Bear Spread, Round Turn, Leverage), re-read 2026-12-01. The S1 outline
   is kept in the tag as the scope reference.
+
+## Review settlement, 2026-12-01 (second blind review)
+Re-read 2026-12-01: S2 CFTC glossary (Warehouse Receipt, Cash Settlement, Final Settlement Price, Crop Year,
+Stop Order), S3 NFA guide (Basic Records, Margins), and S7 17 CFR 1.31 and 1.55(b) from the eCFR versioner
+for 2026-11-20. All nine findings were confirmed and fixed; none rejected.
+- SERIES3-FCM-002 and FCM-003 (outdated): current 1.31(b)(4) keeps the two-year "readily accessible" rule
+  only for records kept exclusively on paper; electronic regulatory records must stay readily accessible for
+  the whole retention period, and 1.31(c) no longer has a hard-copy rule for trading cards or order tickets.
+  The S3 guide's hard-copy and two-year wording is dated, so FCM-002 now asks about paper-only records (key
+  "At least two years") and FCM-003 now asks how long electronic records stay readily accessible (key "For
+  the whole retention period"), both tagged S7 17 CFR 1.31(b)(4). The hard-copy claim is dropped.
+- SERIES3-FUT-016 (premise): now asks how an index future with no physical delivery is fulfilled; key "Cash
+  payment at the final settlement price" (S2 Cash Settlement, Final Settlement Price). No claim about which
+  side pays the full value of the underlying.
+- SERIES3-HED-019 (ambiguous stem): asks for the expected net selling price; explanation now uses futures
+  sale price plus basis (5.80 - 0.15 = 5.65) with no unstated "no futures move" assumption.
+- Giveaways fixed: FUT-015 (key "Warehouse receipt", stem no longer repeats "licensed warehouse"), SPC-008
+  (parallel loss options, key "More than the funds deposited", S7 1.55(b)), SPC-010 (four options of one
+  "Buy/Sell futures, stop" shape), ORD-015 (key "September 1 to August 31" to match the other options) and
+  FCM-018 (parallel options, key "The exchange's rules", the "even if not an exchange member" cue moved to the
+  explanation).

@@ -1070,9 +1070,9 @@
     "category": "s79Dd",
     "question": "Which group is liable under Securities Act Section 11 when part of a registration statement misstates a material fact?",
     "optionA": "Signers, directors and every underwriter",
-    "optionB": "The issuer and its auditors only, not the banks",
-    "optionC": "The lead underwriter alone, not the syndicate",
-    "optionD": "Selling group dealers alone, not the issuer's officers",
+    "optionB": "The issuer, its transfer agent and the listing exchange",
+    "optionC": "Directors, the indenture trustee and the paying agent",
+    "optionD": "Signers, the escrow agent and the lead underwriter",
     "correctAnswer": "A",
     "correctIndex": 0,
     "explanation": "Section 11(a) lets a purchaser sue every signer, each director, named experts for their parts and every underwriter of the security."
@@ -1169,11 +1169,11 @@
     "question": "Generally, how is liability shared among persons liable under Section 11?",
     "optionA": "Severally by share of fault",
     "optionB": "Capped at fees received",
-    "optionC": "Capped at the amount underwritten",
+    "optionC": "Pro rata by number of signers",
     "optionD": "Jointly and severally",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Section 11(f)(1) makes the persons liable jointly and severally, with contribution rights, subject to the outside director rule."
+    "explanation": "Section 11(f)(1) makes the persons liable jointly and severally, with contribution rights, subject to the outside director rule. Separately, 11(e) caps each underwriter's damages at the public offering price of the securities it underwrote."
   },
   {
     "type": "SERIES79",
@@ -1182,9 +1182,9 @@
     "category": "s79Dd",
     "question": "Under Section 12(a)(2), a seller is liable for a misstatement made by which means?",
     "optionA": "A prospectus or oral communication",
-    "optionB": "A registration statement filed with the SEC only",
-    "optionC": "A Form 8-K only",
-    "optionD": "A filed press release only",
+    "optionB": "A Form 10-K or Form 10-Q",
+    "optionC": "A Form 8-K or Schedule 13D",
+    "optionD": "A Form 3 or Form 4",
     "correctAnswer": "A",
     "correctIndex": 0,
     "explanation": "Section 12(a)(2) reaches offers or sales by means of a prospectus or oral communication that includes an untrue statement of material fact."
@@ -1537,7 +1537,7 @@
     "optionD": "$1 billion",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Rule 405 defines a well-known seasoned issuer by $700 million or more of non-affiliate common equity within 60 days of the determination date, or $1 billion of registered non-convertible debt in three years."
+    "explanation": "Rule 405 defines a well-known seasoned issuer by $700 million or more of non-affiliate common equity within 60 days of the determination date, or $1 billion of non-convertible securities other than common equity issued in registered primary offerings for cash in the last three years (an issuer qualifying that way generally may register only such securities)."
   },
   {
     "type": "SERIES79",
@@ -1656,7 +1656,7 @@
     "state": "ALL",
     "questionId": "SERIES79-PUB-019",
     "category": "s79Public",
-    "question": "An issuer of a first registered security is not listed. Statutorily, how long must dealers deliver a prospectus?",
+    "question": "An issuer with no earlier effective registration statement sells a security that is not listed or quoted. Under Section 4(a)(3), how long must dealers deliver a prospectus?",
     "optionA": "25 days",
     "optionB": "40 days",
     "optionC": "90 days",
@@ -1684,14 +1684,14 @@
     "state": "ALL",
     "questionId": "SERIES79-SYN-001",
     "category": "s79Synd",
-    "question": "For an actively traded security, how long before pricing does the Regulation M Rule 101 restricted period begin?",
+    "question": "For a security with ADTV of at least $100,000 whose issuer has a public float of at least $25 million, how long before pricing does the Rule 101 restricted period begin?",
     "optionA": "One business day",
     "optionB": "Five business days",
     "optionC": "Ten calendar days",
     "optionD": "Thirty calendar days",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "For a security with ADTV of at least $100,000 whose issuer has a public float of at least $25 million, the period starts one business day before pricing."
+    "explanation": "Rule 100 starts the restricted period for such a security one business day before the offering price is set, or when the firm becomes a distribution participant if that is later."
   },
   {
     "type": "SERIES79",
@@ -1771,7 +1771,7 @@
     "question": "A stabilizing bid generally may not exceed which price?",
     "optionA": "The previous day's closing price in any market",
     "optionB": "A 5% premium to the offering price",
-    "optionC": "The lower of the offering price or the market bid",
+    "optionC": "The lower of the offering price or the principal market's stabilizing bid",
     "optionD": "The syndicate's average cost of its shares",
     "correctAnswer": "C",
     "correctIndex": 2,
@@ -2160,7 +2160,7 @@
     "state": "ALL",
     "questionId": "SERIES79-MNA-003",
     "category": "s79Ma",
-    "question": "What does a potential buyer typically sign before receiving the confidential offering document?",
+    "question": "What does a potential buyer typically sign before receiving the offering memorandum?",
     "optionA": "A definitive purchase agreement",
     "optionB": "A fairness opinion letter",
     "optionC": "A confidentiality agreement",
@@ -2510,7 +2510,7 @@
     "state": "ALL",
     "questionId": "SERIES79-MNA-028",
     "category": "s79Ma",
-    "question": "Which document presents the seller to buyers after they sign confidentiality agreements?",
+    "question": "Which document presents the seller to buyers after they sign NDAs?",
     "optionA": "A proxy statement",
     "optionB": "A prospectus supplement",
     "optionC": "A Schedule TO",

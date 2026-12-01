@@ -27,7 +27,7 @@ Q = [
  ('Before cesarean with ruptured membranes, which vaginal preparation reduces endometritis?',
   'Aqueous povidone-iodine', ['Alcohol-based chlorhexidine', 'Saline irrigation', 'Hydrogen peroxide'],
   'Aqueous povidone-iodine vaginal preparation lowers endometritis risk when membranes have ruptured.', 'NG192 rec on vaginal preparation'),
- ('External cephalic version is offered for uncomplicated singleton breech after:',
+ ('Per NICE, external cephalic version is offered for uncomplicated singleton breech after:',
   '36 weeks', ['28 weeks', '32 weeks', '40 weeks'],
   'ECV is offered after 36+0 weeks unless contraindicated, such as with severe hypertension.', 'NG192 rec on breech presentation'),
  ('Which finding contraindicates external cephalic version?',

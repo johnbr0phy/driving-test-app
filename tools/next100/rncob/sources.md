@@ -41,3 +41,11 @@ All 200 questions are original, written for Tigertest from NCC's own content out
 - Anything from NCC's sample questions or the textbooks listed in the study resources (not read).
 - US vs UK practice differences (diabetes glucose units and targets, delay-in-labor criteria, tocolytic choices beyond the FDA terbutaline warning) are not tested where sources disagree.
 - Official-sample, past-paper or commercial items: none used.
+
+## Review settlement, 2026-12-01
+
+Re-read on 2026-12-01: MedlinePlus Amniocentesis (003921), NICE NG192 rec 1.2.2, NICE NG235 recs 1.8.17 and 1.8.18, NICE CG192 lithium recommendations. All four reviewer findings were confirmed and fixed.
+- RNCOB-INF-011: CG192 confirms the first-trimester lithium risk is fetal heart malformations. Distractor "Cleft hearing loss" (not a real entity) replaced with "Cleft lip and palate".
+- RNCOB-ANT-002: MedlinePlus lists later uses as diagnosing infection, checking lung readiness and removing excess fluid. Fetal lung maturity testing is now rarely used in US practice, so the stem now asks what late amniocentesis can diagnose, keyed to intra-amniotic infection; the lung maturity claim was dropped.
+- RNCOB-PRC-010: NG192 1.2.2 says "after 36+0 weeks"; this is a NICE threshold and US practice differs, so the stem now opens "Per NICE,".
+- RNCOB-LAB-024: NG235 1.8.18 (light diet in established labour unless opioids were given or caesarean risk factors develop) confirmed. Key no longer echoes the stem ("No food for now") and distractors are parallel food options.

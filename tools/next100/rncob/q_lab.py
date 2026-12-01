@@ -70,6 +70,6 @@ Q = [
   'A low-lying placenta', ['A cephalic lie at term', 'A posterior placenta', 'A fundal fibroid scar'],
   'Check previous scans for a low-lying placenta before sweeping or inducing labor.', 'NG207 rec on low-lying placenta'),
  ('Per NICE, a woman in established labor has had opioids and asks to eat. What is advised?',
-  'Hold food, as opioids were given', ['Offer a full meal', 'Give a high-fat meal', 'No restriction applies'],
-  'A light diet is allowed unless opioids were given or risk factors make cesarean more likely.', 'NG235 recommendations'),
+  'No food for now', ['A light diet if she wishes', 'Only high-energy snacks', 'Any food she chooses'],
+  'A light diet is allowed in established labor unless she has received opioids or risk factors make cesarean more likely.', 'NG235 rec 1.8.18'),
 ]

@@ -54,3 +54,24 @@ commercial questions were used, even reworded.
 - Combination-of-statements items in the Study Notes' Type B examples are not copied. All questions are single answer.
 - The appendices (GL29 statements, GL28 full tables, GL16 full text, FNA template, GL25 annex) are not tested
   beyond the points summarised in the body chapters of the Study Notes.
+
+## Review settlement (2026-12-01)
+Re-read the 2022 Study Notes (PEAK copy, https://www.peak.edu.hk/exam/doc/SN_P3_eng_2022.pdf, fetched
+2026-12-01) at 3.1.2(d), 3.4.1(a), 4.1, 4.5(b) and Note, and 5.3.1(a)(ii), against six reviewer findings.
+All six were accepted.
+- HKIIQE3-RID-011: SN 3.1.2(d) says the face amount of the basic policy is payable "in addition to any income
+  benefits paid or payable". The key now reads "Full face amount, on top of income benefits", so it no longer
+  treats income already paid as part of the sum payable. The explanation quotes the Study Notes wording.
+- HKIIQE3-MED-005: SN 3.4.1(a) names the Food and Health Bureau. That bureau's later reorganisation could not
+  be confirmed from an official page in this run (vhis.gov.hk did not give a readable answer), so the bureau
+  name was removed and the explanation now says only that VHIS is a Government policy initiative with
+  Certified Plans. The key did not change.
+- HKIIQE3-POL-048: SN 4.1 places "lasting many years" and the need to present the original policy side by side
+  and does not say one causes the other. The stem now asks what applies to the policy document at claim,
+  compared with most other classes of business, and the key is "The original must be presented".
+- HKIIQE3-POL-016 and HKIIQE3-POL-019: the keys were longer than the distractors, which gave them away. They
+  were trimmed to "Reduced paid-up insurance" and "Extended term insurance". The facts still match SN 4.5(b)(ii)
+  and (iii) and the Note.
+- HKIIQE3-UND-002: the key was trimmed to "Moral hazard" so it is the same length as the other labels
+  (SN 5.3.1(a)(ii)).
+check_bank.py: ALL PASS.

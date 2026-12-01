@@ -41,7 +41,7 @@ Q = [
      'SG Part 8 para 15'),
     ('A client asks the agency for the personal data it holds on him. Which principle gives that right?',
      'Principle 6',
-     ['Principle 1 on collection of data', 'Principle 3 on use of data', 'Principle 4 on data security'],
+     ['Principle 1', 'Principle 3', 'Principle 4'],
      'Principle 6 lets a data subject ask whether a data user holds personal data, request access and ask for correction.',
      'SG Part 8 para 16'),
     ('A licensee acts for both parties and holds confidential facts from the vendor that affect the buyer. What should he do?',

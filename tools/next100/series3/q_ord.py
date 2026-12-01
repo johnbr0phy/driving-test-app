@@ -56,7 +56,7 @@ Q = [
  "Fundamental analysis is the study of basic, underlying factors that affect the supply and demand of the commodity being traded.",
  "S2 CFTC glossary: Fundamental Analysis"),
 ("A soybean crop year starts and ends on which dates?",
- "September 1 through August 31", ["July 1 to June 30", "January 1 to December 31", "October 1 to September 30"],
+ "September 1 to August 31", ["July 1 to June 30", "January 1 to December 31", "October 1 to September 30"],
  "A crop year runs from one harvest to the next. It is September 1 to August 31 for soybeans and July 1 to June 30 for wheat.",
  "S2 CFTC glossary: Crop Year"),
 ("Long-term rates are higher than short-term rates. How is the yield curve described?",

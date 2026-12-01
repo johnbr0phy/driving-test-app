@@ -95,7 +95,7 @@
     "optionD": "The receive gain",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "At a specular boundary the reflection coefficient is proportional to the difference in acoustic impedance between the two tissues."
+    "explanation": "Echoes form where two tissues have different acoustic impedances, and the greater the impedance mismatch, the stronger the echo. Pulse rate, aperture and gain do not change the share reflected."
   },
   {
     "type": "ARDMSSPI",
@@ -312,14 +312,14 @@
     "state": "ALL",
     "questionId": "SPI-EXA-023",
     "category": "spiExam",
-    "question": "Sound in fat is about 5% slower than in soft tissue. How large does a true 5 cm dermoid measure?",
+    "question": "A fat-filled dermoid is truly 5 cm deep along the beam, and sound in fat is about 5% slower than the assumed speed. About what axial size is displayed?",
     "optionA": "4.75 cm",
     "optionB": "5.05 cm",
     "optionC": "5.25 cm",
     "optionD": "5.5 cm",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The slower speed lengthens echo delay, so the axial size is overestimated by about 5%: 5 cm x 1.05 = 5.25 cm."
+    "explanation": "The slower speed lengthens echo delay, so the axial size is overestimated by about 5%: 5 cm x 1.05 gives about 5.25 cm. Lateral size is not changed by this error."
   },
   {
     "type": "ARDMSSPI",
@@ -2342,14 +2342,14 @@
     "state": "ALL",
     "questionId": "SPI-DPB-020",
     "category": "spiDopplerFlow",
-    "question": "Which waveform best describes normal venous flow?",
-    "optionA": "Triphasic with reversal",
-    "optionB": "Biphasic with high peaks",
-    "optionC": "To-and-fro pulsation",
-    "optionD": "Monophasic with slow flow",
+    "question": "Which Doppler pattern fits venous rather than arterial flow?",
+    "optionA": "Fast flow with reversal",
+    "optionB": "High peaks in systole",
+    "optionC": "Brisk to-and-fro pulsation",
+    "optionD": "Slow flow toward the heart",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The article describes a monophasic, slow centripetal velocity curve as venous flow."
+    "explanation": "Veins carry slow, low-velocity flow toward the heart (centripetal), without the sharp systolic peaks and flow reversal of arterial signals."
   },
   {
     "type": "ARDMSSPI",
@@ -2455,13 +2455,13 @@
     "questionId": "SPI-DPB-028",
     "category": "spiDopplerFlow",
     "question": "Which flow appears whiter on a velocity color map?",
-    "optionA": "Lower flow rates",
+    "optionA": "Lower velocities",
     "optionB": "Reversed flow",
     "optionC": "Perpendicular flow",
-    "optionD": "Higher flow rates",
+    "optionD": "Higher velocities",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Lighter shades indicate higher speeds, so higher flow rates appear whiter than lower flow rates."
+    "explanation": "Lighter shades indicate higher velocities, that is larger Doppler frequency shifts. Color shows mean velocity, not volume flow rate."
   },
   {
     "type": "ARDMSSPI",

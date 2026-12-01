@@ -987,11 +987,11 @@
     "question": "A policyowner dies while receiving disability income. What is payable on the basic policy?",
     "optionA": "The face amount less the income paid",
     "optionB": "Only the cash value of the policy",
-    "optionC": "The full face amount plus income paid",
+    "optionC": "Full face amount, on top of income benefits",
     "optionD": "Nothing, because cover has already ended",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Disability income is not a loan or advance. The basic policy stays in full force, so the face amount is payable as well as income benefits."
+    "explanation": "Disability income is not a loan or advance. The basic policy stays in full force, so its face amount is payable in addition to any income benefits paid or payable."
   },
   {
     "type": "HKIIQE3",
@@ -1243,7 +1243,7 @@
     "optionD": "Outpatient plans for clinic visits",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "VHIS is a Food and Health Bureau initiative regulating individual indemnity hospital insurance plans certified by the FHB."
+    "explanation": "VHIS is a Government policy initiative regulating individual indemnity hospital insurance plans. Insurers offer Certified Plans that consumers buy voluntarily."
   },
   {
     "type": "HKIIQE3",
@@ -1730,7 +1730,7 @@
     "optionA": "Lump-sum settlement of proceeds",
     "optionB": "Fixed period payout of proceeds",
     "optionC": "Cooling-off refund of premium",
-    "optionD": "Reduced paid-up insurance on the same plan",
+    "optionD": "Reduced paid-up insurance",
     "correctAnswer": "D",
     "correctIndex": 3,
     "explanation": "The options are cash surrender value, reduced paid-up insurance and extended term insurance. Lump-sum and fixed period are settlement options."
@@ -1771,7 +1771,7 @@
     "question": "No option is chosen and premiums merely stop. Policies with no automatic premium loan clause often apply:",
     "optionA": "Cash surrender of the policy",
     "optionB": "Reduced paid-up cover only",
-    "optionC": "Extended term insurance at the original amount",
+    "optionC": "Extended term insurance",
     "optionD": "Lump-sum refund of premiums",
     "correctAnswer": "C",
     "correctIndex": 2,
@@ -2174,14 +2174,14 @@
     "state": "ALL",
     "questionId": "HKIIQE3-POL-048",
     "category": "iiqe3Policy",
-    "question": "Why must the original policy document normally be shown when a long term claim is made?",
-    "optionA": "The insurer lost its own copy",
-    "optionB": "The law bans electronic records",
-    "optionC": "The claim form is invalid without it",
-    "optionD": "The contract lasts many years",
+    "question": "Compared with most other classes of business, what applies to a life policy document when a claim is made?",
+    "optionA": "A certified copy is enough",
+    "optionB": "It need not be produced at all",
+    "optionC": "Only the schedule page is needed",
+    "optionD": "The original must be presented",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A life policy is a most important long term document, unlike most other classes of business, so the original must be presented at claim."
+    "explanation": "A life policy is a most important document and the contract lasts many years. Unlike with most other classes of business, it is essential that the original policy document be presented when a claim is made."
   },
   {
     "type": "HKIIQE3",
@@ -2596,7 +2596,7 @@
     "category": "iiqe3Underwriting",
     "question": "An applicant deliberately hides important information to obtain cover. This is a:",
     "optionA": "Physical hazard",
-    "optionB": "Moral hazard of the applicant",
+    "optionB": "Moral hazard",
     "optionC": "Financial hazard",
     "optionD": "Preferred risk",
     "correctAnswer": "B",

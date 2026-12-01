@@ -98,3 +98,23 @@ Fetched 2026-12-01.
   options rewritten to one parallel shape.
 - SPI-EXA-009: S3 could not be re-opened on 2026-12-01 (publisher blocks automated fetches), so
   the water figure was taken out of the explanation. Key unchanged.
+
+## Review settlement, 2026-12-01 (second pass)
+- SPI-EXA-007: S3 still blocked (pubs.rsna.org 403 on 2026-12-01). S4 re-read 2026-12-01 ("The
+  greater the differences in impedance between two different tissues, the stronger the echo
+  produced"). The explanation wrongly said the reflection coefficient is proportional to the
+  impedance difference; it now says a larger mismatch gives a stronger echo, with no formula
+  (no readable source gives it). Key kept, source tag now S4.
+- SPI-EXA-023: S3 could not be re-read, so nothing new is taken from it. Stem now says the dermoid
+  is fat-filled and the size is measured along the beam, and the explanation says "about 5.25 cm"
+  (5/0.95 is 5.26). The arithmetic follows from the stem's own premise and the 1540 m/s
+  assumption already in S4. Key kept.
+- SPI-DPB-020: S6 re-read 2026-12-01 ("a monophasic, slow centripetal velocity curve depicts the
+  vein blood flow"), but S6 is about dialysis access and "monophasic" as a normal venous finding
+  conflicts with standard venous duplex teaching. The word is dropped: the item now asks which
+  pattern fits venous rather than arterial flow, keyed "Slow flow toward the heart", which S6
+  supports. Distractors rewritten to one parallel shape.
+- SPI-DPB-028: S6 re-read ("Higher flow rates appear whiter than lower flow rates") and S5
+  re-read ("The brightness of each color corresponds to the magnitude of the Doppler frequency
+  shift, and thus to higher flow velocities"). Color maps show velocity, not volume flow rate, so
+  the key is now "Higher velocities" and the source tag adds S5.

@@ -101,3 +101,22 @@ Written after `nscacpt` (NSCA-CPT) and keeps clear of its facts where the outlin
 - NSCACS-ORG-013 and ORG-014 now both rest on Code principle 3.2 (qualified through education or
   experience; allowed by practice acts and other pertinent regulations). Principle 3.3 is no longer
   used.
+
+## Second review settled 2026-12-01
+Re-read on 2026-12-01: ISSN protein position stand (PMC5477153), ACSM 2009 resistance training
+position stand (sfu.ca PDF), NSCA Strength and Conditioning Professional Standards and Guidelines
+(2017/2018 PDF), OpenStax A&P 2e 9.5. Eight findings, all confirmed and fixed:
+- NSCACS-NUT-003: the stem now names leucine (ISSN: acute doses should contain 700 to 3000 mg of
+  leucine). The old "10 to 15 g" option sat close to ISSN's 10 to 12 g of EAAs per dose; the
+  distractors are now 50 to 100 mg, 5 to 8 g and 15 to 20 g, none of which ISSN gives for leucine.
+- NSCACS-EXS-021: the side lateral raise is one of the handbook sample-question facts this file says
+  are not reused. The item now asks the plane of a side lunge without naming the movement (OpenStax
+  9.5: abduction moves the limb laterally away from the midline, in the coronal plane).
+- NSCACS-NUT-001, PRD-006, PRD-014: options now share one form (all "g per kg per day"; no hedges;
+  load ranges with no rep counts).
+- NSCACS-PRD-034: the worked example (4 sets of 6 is 24) was removed from the explanation so it no
+  longer answers PRD-035.
+- NSCACS-ORG-005 and ORG-015: distractors replaced with credible professional choices. The keys rest
+  on Standard 4.4 (legal advisors or risk managers before service, repair or destruction) and
+  Guideline 7.1 (illegal conduct reported immediately to a supervisor, compliance department and/or
+  general counsel), both re-read word for word.

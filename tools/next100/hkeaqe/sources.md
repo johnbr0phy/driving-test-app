@@ -29,3 +29,14 @@ short names in brackets.
 - Mandatory continuing professional development details, held out because the guide pre-dates the scheme.
 - Official sample questions in the Handbook (Appendix 3) and on the Authority site were not used.
 - Questions about the test itself (count, time, pass mark, registration).
+
+## Review settlement, 2026-12-01
+
+Re-fetched the Study Guide Parts 1, 2, 3, 7 and 8 PDFs (URLs above) and the Rating and Valuation Department page on Part IVA of the Landlord and Tenant (Consolidation) Ordinance, https://www.rvd.gov.hk/en/our_services/part_iva.html, fetched 2026-12-01 (Part IVA in force 22 January 2022; a first-term tenant of a regulated subdivided-unit tenancy is entitled to a second term) [RVD Part IVA]. All 18 reviewer findings were confirmed and fixed; none rejected.
+
+- HKEAQE-LAW-010: SG Part 3 para 21 says a deposit over 10% is likely a penalty and the vendor cannot keep any of it. Key reworded to "none of it can be forfeited"; explanation adds the claim for actual loss.
+- HKEAQE-LAW-017: SG Part 3 paras 40 to 43 set priority among registered instruments only; unregistered ones have no effect against a later bona fide purchaser. Stem now says both deeds are registered.
+- HKEAQE-PRC-032: SG Part 2 para 101(2) says the licensee should stop marketing and is not obliged to disclose further offers, which does not forbid reporting them. Stem now asks what section 13 requires; key shortened to "Stop marketing the flat"; the "report offers" distractor replaced.
+- HKEAQE-TEN-008: SG Part 7 para 41 states the 2013 law; Part IVA (RVD page) now gives subdivided-unit tenants a second term. Stem narrowed to ordinary domestic or commercial tenancies outside Part IVA; explanation notes Part IVA.
+- HKEAQE-TRD-005: SG Part 1 para 16 says only that licensees attend to stamping of those documents; the explanation no longer says the Stamp Office "only" stamps them.
+- Form and length giveaways made parallel, keys unchanged in substance: HKEAQE-EAO-003 (SG Part 2 para 4, "not more than 18"), EAO-019 and EAO-020 (para 56, bare form numbers), EAO-031 (para 68, "five years beginning on the date of conviction"), TRD-004 (SG Part 1 para 14, plain department names), PRC-012 (para 90), PRC-016 (para 94), PRC-023 (para 98), PRC-033 (para 102, distractors are now payments), PRC-039 (para 110(14)), PRC-040 (para 109), LAW-024 (chapter numbers removed from all options), MGT-009 (SG Part 8 para 16, bare principle numbers).

@@ -1,194 +1,184 @@
 # Original source rows. Rebuild with python3 tools/genaileader/build.py.
 ROWS = [('FUN',
-  'What does membership in the same customer cluster establish about those customers?',
-  ['Similarity on selected features',
-   'Equality of future purchase totals',
-   'Membership in a preset risk grade',
-   'Equality of lifetime profitability'],
+  'What do customers in the same cluster have in common?',
+  ['Alike on the chosen features',
+   'Equal spending next year',
+   'Same preset risk grade',
+   'Equal profit over their lifetime'],
   0,
-  'Clustering groups related examples according to their measured features. Membership does not itself '
-  'establish identical future outcomes or a predefined business label. Analysts may interpret the resulting '
-  'groups.',
+  'Clustering groups examples that look alike on the features measured. Being in one cluster does not mean '
+  'the customers will spend or earn the same, and it does not give them a preset label.',
   'glossary',
   'clustering'),
  ('FUN',
-  'A reinforcement-learning agent changes its probabilities of actions in a given state. What has changed?',
+  'A reinforcement learning agent changes how likely it is to pick each action in a state. What changed?',
   ['Reward signal', 'Policy', 'State observation', 'Action result'],
   1,
-  'A policy maps states to probabilities of actions. A reward is instead the numerical result of taking an '
-  'action in a state, so changing action-selection probabilities changes the policy.',
+  'A policy sets how likely the agent is to pick each action in each state. A reward is the score the agent '
+  'gets after acting, so changing the action odds changes the policy.',
   'glossary',
   'policy; reward'),
  ('FUN',
-  'A model predicts when invoices will be settled. Which historical field should serve as its target label?',
+  'A model predicts when invoices will be paid. Which past field should be its label?',
   ['Invoice issue date', 'Contractual due date', 'Actual payment date', 'Purchase order date'],
   2,
-  'A supervised target label is the outcome the model is trained to predict. Issue and due dates may be '
-  'useful inputs, but actual payment timing supplies the observed outcome.',
+  'The label is the outcome the model learns to predict. Issue and due dates can be useful inputs, but the '
+  'actual payment date is the real outcome.',
   'glossary',
   'label; labeled example'),
  ('FUN',
-  "Which measurement checks a document against a language model's context capacity?",
-  ['Word count', 'Character count', 'File size in bytes', 'Model token count'],
+  "How do you check whether a document fits in a model's context window?",
+  ['Count its words', 'Count its characters', 'Check its file size', 'Count its tokens'],
   3,
-  'The context window is measured in tokens. Tokenization may split a word into multiple units, so word '
-  "count, character count and file size are not interchangeable with the model's token count.",
+  'The context window is measured in tokens. A word can split into several tokens, so word count, character '
+  'count and file size do not tell you the token count.',
   'glossary',
   'context window; token'),
  ('FUN',
-  'What distinguishes multimodal capability from multilingual capability in a generative model?',
-  ['Processing different data types',
-   'Selecting between separate models',
-   'Serving several tasks concurrently',
-   'Supporting several human languages'],
+  'How is a multimodal model different from a multilingual one?',
+  ['Works with text, images and audio',
+   'Switches between separate models',
+   'Runs several tasks at once',
+   'Understands several human languages'],
   0,
-  'Multimodal capability concerns different data types, such as text, images and audio. Multilingual '
-  'capability concerns human languages. Supporting several tasks or choosing among models is a different '
-  'characteristic.',
+  'Multimodal means the model works with different data types, such as text, images and audio. Multilingual '
+  'means it works in several human languages; running many tasks or switching models is something else.',
   'overview',
   'overview multiple modalities; gemma-card Description explicitly contrasts multimodal inputs and '
   'multilingual languages'),
  ('FUN',
-  'A team needs customizable model weights for deployment on its own hardware. Which Google family fits?',
+  'A team wants model weights it can customize and run on its own hardware. Which Google family fits?',
   ['Imagen', 'Gemma', 'Veo', 'Gemini API'],
   1,
-  'Gemma provides open models that developers can customize and deploy themselves. An API service provides '
-  'model access without supplying its weights.',
+  'Gemma is a family of open models that developers can customize and deploy themselves. An API service gives '
+  'you access to a model but not its weights.',
   'study',
   'p4: Gemma local deployments; glossary Gemma confirms open models'),
  ('APP',
-  'A contact center wants suggestions for human representatives during ongoing conversations. Which offering '
-  'fits best?',
+  'A contact center wants live tips for its staff during customer calls. Which product fits best?',
   ['Customer Experience Insights', 'Cloud Text-to-Speech', 'Agent Assist', 'Document Translation'],
   2,
-  'Agent Assist supports human contact-center representatives. Customer Experience Insights instead analyzes '
-  'conversations for broader insights.',
+  'Agent Assist gives live help to human contact-center staff. Customer Experience Insights analyzes '
+  'conversations to find broader insights.',
   'study',
   'p5: customer experience products'),
  ('APP',
-  'A researcher wants answers grounded in uploaded project documents. Which Google application addresses '
-  'this workflow?',
+  'A researcher wants answers based on documents they upload. Which Google app fits?',
   ['Gemini Code Assist', 'Google AI Studio', 'Cloud Vision', 'Gemini Notebook'],
   3,
-  'Gemini Notebook supports research using supplied source material. Google AI Studio is primarily for '
-  'prototyping with models rather than a document-research workspace.',
+  'Gemini Notebook helps you research using sources you supply. Google AI Studio is mainly for prototyping '
+  'with models, not a workspace for researching documents.',
   'study',
   'p5: Gemini Notebook'),
  ('APP',
-  'Without a glossary or specified model, how does Document Translation handle an omitted source-language '
-  'code?',
-  ['Source language is detected',
-   'Project locale supplies the language',
-   'English becomes the source language',
-   'Target language supplies the source'],
+  'Document Translation gets no source language code, glossary or chosen model. What happens?',
+  ['It detects the source language',
+   'It falls back to the project locale',
+   'It assumes English',
+   'It copies the target language'],
   0,
-  'For an ordinary request without a glossary or specified model, Document Translation detects the source '
-  'language. Requests specifying a glossary or model require the source language code. The project locale '
-  'and target language do not supply a default.',
+  'With no glossary or chosen model, Document Translation detects the source language itself. Requests that '
+  'name a glossary or model must include the source language code, and the project locale and target '
+  'language are never used as a default.',
   'translate-docs',
   'Translate a document from Cloud Storage; Models and glossaries require source language'),
  ('PLT',
-  'A team wants to compare supported models from Google and partners. Where should it begin?',
+  'A team wants to compare models from Google and its partners. Where should it start?',
   ['Model Registry', 'Model Garden', 'Feature Store', 'Cloud Monitoring'],
   1,
-  'Model Garden provides a library for discovering, testing and deploying models. Model Registry tracks '
-  'model versions rather than serving as the discovery catalog.',
+  'Model Garden is a library for finding, testing and deploying models. Model Registry tracks model versions; '
+  'it is not the place to discover models.',
   'modelgarden',
   'Overview and Advantages; study p9 Model Registry tracks versions'),
  ('PLT',
-  'What does a model return when it requests an external tool through function calling?',
-  ['Function implementation source',
-   'Remote service response body',
+  'With function calling, what does the model return when it wants to use a tool?',
+  ['Source code for the function',
+   'Response from the remote service',
    'Function name and arguments',
-   'Completed execution trace'],
+   "Full log of the tool's run"],
   2,
-  'Function calling returns structured data identifying a tool and its arguments. The application executes '
-  'that tool and provides the result to the model; the model does not itself return the completed external '
-  'execution.',
+  'The model returns structured data naming the tool and its arguments. Your app runs the tool and sends the '
+  'result back; the model does not run it or return its output itself.',
   'functions',
   'Introduction: model outputs structured tool name/parameters; application executes tool.'),
  ('PLT',
-  'In Conversational Agents, what supplies task instructions to an LLM and can delegate conversation '
-  'handling?',
+  'In Conversational Agents, what gives an LLM its task instructions and can hand off the conversation?',
   ['Intent definition', 'Entity schema', 'Session parameter', 'Playbook'],
   3,
-  'A playbook provides task information to the LLM and can defer handling to a flow or another playbook. '
-  'Entity schemas instead describe information to recognize.',
+  'A playbook gives the LLM task instructions and can hand the conversation to a flow or another playbook. '
+  'An entity schema describes information to recognize, not what to do.',
   'playbooks',
   'Introduction: basic building block; defer conversation handling'),
  ('PLT',
-  'An administrator must deny access to unapproved Model Garden models across projects. Which policy fits?',
-  ['Allowed-models constraint',
-   'Project-wide viewer role binding',
-   'Endpoint-specific invoker permission',
+  'An admin must block unapproved Model Garden models in every project. Which policy fits?',
+  ['Allowed-models org constraint',
+   'Viewer role on each project',
+   'Invoker permission on an endpoint',
    'Network service perimeter'],
   0,
-  'The allowed-models organization constraint can allow or deny specific models. An endpoint invocation '
-  'permission controls access to an endpoint rather than defining the approved model catalog.',
+  'The allowed-models organization policy constraint can allow or deny specific models. An endpoint invoker '
+  'permission controls who can call one endpoint, not which models are approved.',
   'orgmodels',
   'Control access to Model Garden models; vertexai.allowedModels'),
  ('PRM',
-  'Where are task demonstrations supplied when a team uses few-shot prompting?',
-  ['Model weight parameters', 'Model input context', 'Model training dataset', 'Model output settings'],
+  'In few-shot prompting, where do the examples go?',
+  ["In the model's weights", 'In the prompt you send', 'In the training data', 'In the output settings'],
   1,
-  'Few-shot demonstrations are included in the input supplied to the model. They do not themselves update '
-  'stored model parameters or become a training dataset, unlike model training.',
+  'Few-shot examples are written into the prompt you send to the model. They do not change the model\'s '
+  'weights or become training data.',
   'glossary',
   'few-shot prompting; context window'),
  ('PRM',
-  'Token probabilities are 0.45, 0.30, 0.15 and 0.10. With top-p 0.90, how many remain eligible?',
+  'Token probabilities are 0.45, 0.30, 0.15 and 0.10. With top-p at 0.90, how many tokens can be picked?',
   ['One token', 'Two tokens', 'Three tokens', 'Four tokens'],
   2,
-  'Top-p retains tokens in descending probability order up to the cumulative cutoff. Here 0.45 + 0.30 + 0.15 '
-  'reaches 0.90, so three tokens remain eligible; top-p does not specify a fixed count.',
+  'Top-p keeps the most likely tokens until their probabilities add up to the cutoff. Here 0.45 + 0.30 + 0.15 '
+  '= 0.90, so three tokens stay in; top-p does not set a fixed number.',
   'parameters',
   'Top-P; original illustrative probability values'),
  ('QUA',
-  'In RAG Engine, what is the purpose of a corpus?',
+  'In RAG Engine, what is a corpus for?',
   ['Storing updated model weights',
-   'Recording response evaluation ratings',
-   'Setting model safety thresholds',
-   'Organizing knowledge for searching'],
+   'Saving evaluation scores',
+   'Setting safety thresholds',
+   'Organizing data for search'],
   3,
-  'RAG Engine creates an index called a corpus that organizes the knowledge base for searching. Model '
-  'weights, evaluation results and generation safety settings serve different purposes.',
+  'RAG Engine builds an index called a corpus that organizes your knowledge base so it can be searched. Model '
+  'weights, evaluation results and safety settings are separate things.',
   'rag',
   'Data indexing: index called corpus structures knowledge base for searching'),
  ('QUA',
-  'An evaluator checks whether generated claims are supported by retrieved passages. Which quality is being '
-  'assessed?',
-  ['Groundedness', 'Response fluency', 'Lexical diversity', 'Generation latency'],
+  'A reviewer checks if generated claims are backed by the retrieved passages. What is being checked?',
+  ['Groundedness', 'Response fluency', 'Word variety', 'Response speed'],
   0,
-  'Groundedness concerns support in the supplied source material. Fluent language can still contain claims '
-  'unsupported by those sources.',
+  'Groundedness means the answer is supported by the source material provided. A fluent answer can still '
+  'make claims the sources do not back.',
   'glossary',
   'groundedness: source support differs from factuality'),
  ('BUS',
-  'An analytics team replaces email addresses with consistent cryptographically generated tokens. Which '
-  'privacy technique is used?',
+  'A team replaces each email address with the same cryptographic token every time. Which privacy technique is this?',
   ['Aggregation', 'Pseudonymization', 'Generalization', 'Redaction'],
   1,
-  'Pseudonymization substitutes cryptographically generated tokens for sensitive values. Redaction removes '
-  'the values instead of retaining consistent replacement tokens.',
+  'Pseudonymization swaps sensitive values for cryptographically generated tokens that stay consistent. '
+  'Redaction removes the values instead of replacing them.',
   'privacy',
   'Introduction: definition and token consistency'),
  ('BUS',
-  'In Google Cloud IAM, what groups the permissions granted to a principal on a resource?',
+  'In Google Cloud IAM, what is a set of permissions you grant to a principal?',
   ['Organization', 'Service account', 'Role', 'Access token'],
   2,
-  'An IAM role is a collection of permissions. A service account is a principal that can receive roles, not '
-  'the collection of permissions itself.',
+  'An IAM role is a set of permissions. A service account is a principal that can be given roles, not the '
+  'set of permissions itself.',
   'iam',
   'Access in Google Cloud; Principal, Role, Resource'),
  ('BUS',
-  'For Security Command Center and IAM respectively, which pairing matches their primary roles?',
-  ['Key rotation; network inspection',
-   'Permission grants; risk detection',
-   'Network filtering; key storage',
-   'Risk findings; access control'],
+  'What does Security Command Center do, and what does IAM do?',
+  ['Rotating keys; inspecting traffic',
+   'Granting access; finding risks',
+   'Filtering traffic; storing keys',
+   'Finding risks; managing access'],
   3,
-  'Security Command Center provides findings about cloud security risks. IAM controls access by granting '
-  'permissions through roles. Cloud KMS manages encryption keys, while Cloud Armor provides application '
-  'traffic protection.',
+  'Security Command Center reports findings about cloud security risks, and IAM controls access by granting '
+  'roles. Cloud KMS manages encryption keys, and Cloud Armor protects application traffic.',
   'scc',
   'Overview risk management; iam Access in Google Cloud; kms overview; armor overview')]

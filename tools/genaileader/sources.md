@@ -415,3 +415,7 @@ Fetched 2026-11-29. Official conceptual definitions of extractive and abstractiv
 - `hitl`: https://cloud.google.com/discover/human-in-the-loop (retrieved 2026-11-29T20:34:27.104712+00:00; payload SHA256 d3d78834e71f7040663fc66e4449dd9729c110b21c30649988817358d0fab188).
 
 - `speech-adaptation`: https://docs.cloud.google.com/speech-to-text/docs/adaptation-model (retrieved 2026-11-29T20:40:55.676008+00:00; payload SHA256 1f790767f081e4206dae8403c56fdf8630eac4de9e2e68fe7005d53f33c1ec6a).
+
+## Plain-language rewrite
+
+2026-12-01: every stem, option and explanation reworded in plain language after learners found the wording abstract. Same concepts, keys, key slots and source locators (`full-fact-map.json`); no fact added or changed. Facts are those approved against the sources above on 2026-11-29; a keyless blind review of the reworded bank checked every key on 2026-12-01.

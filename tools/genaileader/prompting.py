@@ -1,142 +1,133 @@
 """Original items with source-backed review repairs."""
-ROWS = [('Which prompt component tells the model the work it should perform?',
-  ['Background context', 'A worked example', 'Task instructions', 'A model version name'],
-  'Task instructions specify what the model should do and how to approach it. Background information and '
-  'examples can help, but serve distinct prompt roles.',
+ROWS = [('Which part of a prompt tells the model what job to do?',
+  ['Background context', 'Worked example', 'Task instructions', 'Model version name'],
+  'Task instructions say what the model should do and how to go about it. Context and examples help too, '
+  'but they play other roles in the prompt.',
   'prompting',
   'Components of a prompt: instructions'),
- ("A prompt includes the company's return policy before asking for a reply. What role does that policy play?",
-  ['A target output format', 'A worked response example', 'A sampling parameter', 'Task-relevant context'],
-  'The policy supplies background information needed for the task. It is neither an example reply nor a '
-  'control over sampling or response structure.',
+ ("A prompt includes the company's return policy before asking for a reply. What role does the policy play?",
+  ['Required output format', 'Example of a good reply', 'Sampling setting', 'Context for the task'],
+  'The policy gives the model background it needs for the task. It is not an example reply, a format rule '
+  'or a sampling setting.',
   'prompting',
   'Components of a prompt: contextual information'),
- ('Which prompt component specifies JSON, a table or a bulleted list for the answer?',
+ ('Which part of a prompt asks for the answer as JSON, a table or a bullet list?',
   ['Response format', 'Task objective', 'Persona', 'Context'],
-  'The response-format component specifies the presentation structure. Objectives state goals, personas '
-  'identify a role, and context supplies information for the task.',
+  'The response format says how the answer should be laid out. The objective states the goal, a persona '
+  'sets a role, and context gives background.',
   'prompting',
   'Components of a prompt: response format'),
- ('What does role prompting primarily guide?',
-  ["The response's machine-readable schema",
-   "The response's tone and perspective",
-   'The sampling probability distribution',
-   "The retrieved passages' relevance ranking"],
-  'Assigning a role guides style, tone and focus. Response schemas, sampling controls and retrieval ranking '
-  'are distinct ways of influencing an AI workflow.',
+ ('What does role prompting mainly shape?',
+  ['JSON schema of the answer',
+   'Tone and point of view',
+   'Randomness of word choice',
+   'Ranking of retrieved passages'],
+  'Giving the model a role shapes its style, tone and focus. Output schemas, sampling settings and '
+  'retrieval ranking are controlled in other ways.',
   'study',
   'p8 role prompting'),
- ('A prompt gives instructions and source material but no demonstrations. Which prompting approach does it '
-  'use?',
+ ('A prompt gives instructions and source material but no examples. Which kind of prompting is this?',
   ['One-shot prompting', 'Few-shot prompting', 'Zero-shot prompting', 'Fine-tuning'],
-  'Zero-shot prompting supplies no task demonstrations. Instructions and context do not themselves make the '
-  'prompt one-shot or few-shot.',
+  'Zero-shot prompting gives no worked examples. Instructions and context alone do not make a prompt '
+  'one-shot or few-shot.',
   'study',
   'p8 zero-shot prompting'),
- ('Which prompt mechanism sets behavioral directives across a set of tasks in many model APIs?',
-  ['Retrieved passages', 'Task-specific examples', 'Output token limits', 'System instructions'],
-  'System instructions supply technical or environmental directives that can control behavior across tasks, '
-  'often through a dedicated API parameter. Retrieved context and demonstrations provide task material, '
-  'while output limits constrain length.',
+ ("In many model APIs, what sets rules for the model's behavior across all tasks?",
+  ['Retrieved passages', 'Task examples', 'Output token limits', 'System instructions'],
+  'System instructions set directives that apply across tasks, often through their own API parameter. '
+  'Retrieved passages and examples give task material, and token limits only cap length.',
   'prompting',
   'Components of a prompt: System instructions'),
- ('Which material constitutes a few-shot demonstration for a classification task?',
-  ['An example input paired with its expected category',
-   'A category list accompanied by definitions',
-   'A list of document titles from the target domain',
-   'A paragraph describing the intended audience'],
-  'A few-shot demonstration shows an example input and the desired output. Category definitions and domain '
-  'context can also help but do not alone demonstrate an input-output mapping.',
+ ('What counts as a few-shot example for a classification task?',
+  ['Sample input with its correct label',
+   'List of categories with definitions',
+   'List of document titles from the domain',
+   'Paragraph describing the audience'],
+  'A few-shot example shows a sample input and the output you want. Category definitions and background '
+  'help, but they do not show the input-to-output pattern.',
   'prompting',
   'Few-shot examples: input and corresponding output'),
- ('A prompt requests numeric ratings, but its demonstrations use text labels. Which prompt defect is '
-  'present?',
-  ['Redundant examples',
-   'Conflicting instructions and examples',
-   'Undefined domain terminology',
-   'Irrelevant background context'],
-  'The requested and demonstrated output conventions conflict. This differs from repeating an example, '
-  'leaving terminology undefined or including off-task background.',
+ ('A prompt asks for number ratings, but its examples use text labels. What is wrong with the prompt?',
+  ['Same example repeated too often',
+   'Examples clash with the request',
+   'Key terms never defined',
+   'Background unrelated to the task'],
+  'The instructions ask for numbers but the examples show text labels, so they conflict. Repeated '
+  'examples, undefined terms and off-topic background are different problems.',
   'prompting',
   'Conflicting instructions and examples'),
- ('What purpose do section labels and delimiters serve in a prompt?',
-  ['Setting the authority order of instructions',
-   "Specifying the response's output schema",
-   'Marking the boundaries and roles of supplied material',
-   'Defining the sequence of requested task steps'],
-  'Labels and delimiters organize the supplied information so its sections can be parsed. Task sequencing, '
-  'requested response structure and instruction authority are separate prompt-design concerns.',
+ ('What are section labels and delimiters for in a prompt?',
+  ['Deciding which instruction wins',
+   "Setting the answer's data schema",
+   'Separating parts of the input',
+   'Listing the task steps in order'],
+  'Labels and delimiters separate the pieces of supplied material so the model can tell them apart. Step '
+  'order, answer structure and instruction priority are separate design choices.',
   'prompting',
   'Structure: ordering, labeling and delimiters'),
- ('A prompt attempts several distinct cognitive operations in one pass. Which redesign does Google recommend '
-  'testing?',
-  ['Assign a more specialized persona',
-   'Add demonstrations of the final output',
-   'Specify a more compact answer format',
-   'Separate the operations into individual prompts'],
-  'Google identifies too many distinct cognitive actions in a single pass as a prompt-design issue and '
-  'recommends separate prompts. Roles, examples and output formats may help other issues but do not '
-  'themselves reduce the operations per request.',
+ ('One prompt asks the model to do many different thinking tasks at once. What does Google suggest?',
+  ['Give it a more specialized persona',
+   'Add examples of the final output',
+   'Ask for a shorter answer format',
+   'Break it into several prompts'],
+  'Google flags too many separate thinking tasks in one pass as a design problem and suggests separate '
+  'prompts. A persona, examples or a format change do not reduce the work per request.',
   'prompting',
   'Prompt and system design issues: too many tasks'),
- ('Which workflow is prompt chaining?',
-  ['Using one response as input to a later prompt',
-   'Sending the same prompt to unrelated models',
-   'Adding several examples to a single prompt',
-   'Adjusting weights with a training dataset'],
-  'Prompt chaining connects prompts by passing information from one response into a subsequent prompt. '
-  'Multiple examples in one request are not a chain.',
+ ('What is prompt chaining?',
+  ['Passing one answer to a later prompt',
+   'Sending one prompt to several models',
+   'Putting several examples in one prompt',
+   'Retraining weights on a dataset'],
+  'Prompt chaining passes information from one response into a later prompt. Several examples in a single '
+  'request are not a chain.',
   'glossary',
   'prompt chaining'),
- ('Which approach combines intermediate reasoning with actions that obtain information through tools?',
+ ('Which approach mixes step-by-step reasoning with actions that fetch information through tools?',
   ['Zero-shot classification', 'ReAct', 'Role prompting alone', 'Output-format prompting'],
-  'ReAct combines reasoning and action, allowing interaction with tools as part of solving a task. Assigning '
-  'a role or specifying a format alone does not create that loop.',
+  'ReAct combines reasoning with actions, so the model can call tools while it works on a task. A role or '
+  'an output format alone does not create that loop.',
   'study',
   'p8 ReAct'),
- ('A demonstration includes intermediate reasoning before its conclusion. Which prompting technique does '
-  'this illustrate?',
+ ('An example shows its reasoning steps before the final answer. Which prompting technique is this?',
   ['Role prompting', 'Zero-shot prompting', 'Chain-of-thought prompting', 'Prompt tuning'],
-  'Worked intermediate reasoning illustrates chain-of-thought prompting. A role assignment, absence of '
-  'demonstrations or learned prompt parameters is a different technique. The demonstration does not '
-  'guarantee correctness.',
+  'Showing the reasoning steps is chain-of-thought prompting. It can help, but it does not guarantee a '
+  'correct answer.',
   'study',
   'p8 chain-of-thought'),
- ('On a model that supports it, which parameter primarily adjusts randomness during token sampling?',
-  ['Output-token limit', 'Context-window capacity', 'Number of input examples', 'Temperature'],
-  'Temperature influences randomness in token selection where the model supports this setting. It does not '
-  'control context capacity or guarantee factual correctness. Some current models ignore custom sampling '
-  'settings.',
+ ('On models that support it, which setting mainly controls how random the word choice is?',
+  ['Output token limit', 'Context window size', 'Number of examples', 'Temperature'],
+  'Temperature changes how random token choice is, where the model supports it. It does not set context '
+  'size or make answers more factual, and some current models ignore custom sampling settings.',
   'parameters',
   'Temperature; model support caveat'),
- ('An application must limit how much text a model can generate per response. Which control caps that '
-  'length?',
-  ['Maximum output tokens', 'Input context capacity', 'Sampling temperature', 'Source-document count'],
-  'The maximum output-token setting limits generated length. Context capacity concerns accepted input and '
-  'other context use; temperature concerns sampling behavior.',
+ ('An app must cap how much text the model writes in each reply. Which setting does that?',
+  ['Maximum output tokens', 'Input context size', 'Temperature', 'Number of source documents'],
+  'Maximum output tokens limits how long a reply can be. Context size is about the input, and temperature '
+  'is about randomness.',
   'parameters',
   'Maximum output tokens'),
- ('Which output property do configured safety filters primarily assess?',
-  ['Support for factual claims in cited sources',
-   'Potentially harmful content categories',
-   'Compliance with a requested JSON structure',
-   'Fluency and grammatical accuracy'],
-  'Safety filters screen potentially harmful content under configured categories. Factual grounding, output '
-  'structure and language quality require different checks.',
+ ("What do safety filters mainly check in a model's output?",
+  ['Claims backed by cited sources',
+   'Possibly harmful content',
+   'Valid JSON structure',
+   'Fluent, correct grammar'],
+  'Safety filters screen output for harmful content in the categories you configure. Factual support, '
+  'structure and grammar need other checks.',
   'study',
   'p8 safety settings; p9 model limitations'),
- ('Which prompt component briefly restates key constraints and response requirements near the end?',
+ ('Which part of a prompt repeats the key rules and format near the end?',
   ['Persona', 'Context', 'Recap', 'Few-shot examples'],
-  'A recap re-emphasizes key prompt requirements, especially constraints and output format. It differs from '
-  'assigning a role, supplying background or showing completed examples.',
+  'A recap restates the key constraints and output format. A persona sets a role, context gives '
+  'background, and examples show finished work.',
   'prompting',
   'Components of a prompt: recap'),
- ('Which artifact is a prompt template?',
-  ['An example request paired with an approved response',
-   'A scoring guide paired with reference answers',
-   'A source passage paired with a document citation',
-   'An instruction pattern with slots for request-specific values'],
-  'A prompt template supplies reusable structure with placeholders for changing values. A worked '
-  'input-output example, evaluation guide or cited passage has a different role.',
+ ('What is a prompt template?',
+  ['Sample request with an approved reply',
+   'Scoring guide with model answers',
+   'Source passage with a citation',
+   'Reusable text with blanks to fill'],
+  'A prompt template is a reusable structure with placeholders for values that change. A worked example, '
+  'scoring guide or cited passage plays a different role.',
   'prompting',
   'Sample prompt template')]

@@ -45,6 +45,12 @@ Never answer from memory (a bake-off Sonnet build keyed medial and lateral backw
 The builder puts the key in slot i % 4, so letters balance themselves. Write the key FIRST, short,
 then three wrong options of the same shape and length.
 
+- **Plain words**: a learner gets every stem and option on the first read. Ask directly ("What
+  does loss measure?"), never by category label ("Which landscape component is that algorithm?",
+  "What distinguishes X?"). Options name a thing or action, not a nominalised category
+  ("Whether arithmetic differences express a quantity" is the failure). Keep exam terms, cut
+  filler. Fix a cue or echo by changing distractors, never by making wording more abstract.
+  `.claude/skills/exam-bank/references/plain-language.md` has examples.
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
 - **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
   quarter may start with The/A/An.

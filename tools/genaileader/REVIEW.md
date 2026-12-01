@@ -13,3 +13,7 @@ Semantic comparison considered all401 items in the Google Cloud Digital Leader a
 Representative practice allocation is60/32/40/20/20/28 across fundamentals, applications, platforms, prompting, quality and business. Four nonoverlapping50-question tests use15/8/10/5/5/7. This rounds the owner's approximate30/35/20/15 distribution to30/36/20/14. It does not reproduce an official exam form or invent a passing threshold.
 
 Mechanical checks: schema and answer balance pass; repeated option sets2%; echo gain1.5 marks per50; maximum answer-length rank39%, below40%. Full hosted checks and browser evidence are reported separately in the PR for its exact candidate commit.
+
+## Plain-language rewrite (2026-12-01)
+
+Every stem, option and explanation was reworded in plain language with the same concepts, keys and key slots (bank SHA256 `08576668292fa078bb58627d9ce7fae1671bf1ce01263a8b9f548f3e8230ccaa`). A fresh keyless blind review of all 200 reworded items agreed with every key (200/200, no confident disagreement) and tagged 6 items for a reread; those 6 were reworded again. All CI bank checks pass. Grade level fell from 10.7 to 7.3 and abstract filler from 1.22 to 0.22 per 100 words (`tools/check_plain_language.py`).

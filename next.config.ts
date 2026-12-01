@@ -57,6 +57,9 @@ const nextConfig: NextConfig = {
   },
   images: {
     formats: ["image/avif", "image/webp"],
+    // Optimized images inherit max-age=0 from public/ files otherwise, so
+    // phones re-fetch the header and dashboard tigers on every page.
+    minimumCacheTTL: 86400,
     remotePatterns: [
       {
         protocol: "https",
@@ -171,6 +174,16 @@ const nextConfig: NextConfig = {
     ];
 
     return [
+      {
+        // Tiger art is unhashed, so a day plus a week of background refresh,
+        // not immutable.
+        source: "/:file(tiger[^/]*\\.(?:png|webp))",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+      {
+        source: "/tigers/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
       {
         source: "/(.*)",
         headers: [

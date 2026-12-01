@@ -436,6 +436,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               width={48}
               height={48}
               className="w-12 h-12 flex-shrink-0"
+              priority
             />
             <div className="flex-1 min-w-0">
               <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{ui.heroTitle(completedSteps, totalSteps)}</h1>

@@ -12,7 +12,7 @@ export function BrandLockup() {
   const { isPremium } = useIsPremium();
   return (
     <Link href="/" aria-label="Tigertest home" className="flex flex-shrink-0 items-center hover:opacity-80 transition-opacity">
-      <Image src={isPremium ? "/tiger-premium-header.webp" : "/tiger.png"} alt="" width={40} height={40} className="h-10 w-10" />
+      <Image src={isPremium ? "/tiger-premium-header.webp" : "/tiger-header.webp"} alt="" width={40} height={40} className="h-10 w-10" priority />
     </Link>
   );
 }

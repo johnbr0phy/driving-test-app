@@ -8699,6 +8699,20 @@
     --brand-gradient-to: 67 40% 96%;
   }
 
+  /* IIQE Paper 3 theme (Hong Kong): deep plum for long term life insurance */
+  [data-theme="hkiiqe3"] {
+    --brand: 330 45% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 330 40% 96%;
+    --brand-hover: 330 45% 10%;
+    --brand-dark: 330 45% 8%;
+    --brand-darker: 330 40% 5%;
+    --brand-muted: 330 30% 68%;
+    --brand-border: 330 30% 80%;
+    --brand-border-light: 330 25% 90%;
+    --brand-gradient-to: 320 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8745,6 +8759,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="hkiiqe3"] {
+    --brand: 330 45% 50%;
+    --brand-hover: 330 45% 42%;
+    --brand-light: 330 40% 13%;
+    --brand-gradient-to: 320 40% 11%;
+    --brand-border-light: 330 25% 24%;
+    --brand-border: 330 30% 34%;
+    --brand-muted: 330 30% 45%;
+    --brand-dark: 330 45% 65%;
+    --brand-darker: 330 40% 78%;
   }
 
   .dark [data-theme="sghi"] {

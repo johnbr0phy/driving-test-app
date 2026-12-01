@@ -241,6 +241,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    iiqe3Intro: "Introduction to Life Insurance",
+    iiqe3Types: "Types of Life Insurance and Annuity",
+    iiqe3Riders: "Disability, Accident and Accelerated Benefits",
+    iiqe3Medical: "Medical, Insurability and COLA Benefits",
+    iiqe3Policy: "Explaining the Life Insurance Policy",
+    iiqe3Application: "Application, Disclosure and Conduct Guidelines",
+    iiqe3Underwriting: "Underwriting, Service and Claims",
     sghiFinancing: "Healthcare Financing & Subsidies",
     sghiMsl: "MediShield Life",
     sghiIsp: "Integrated Shield Plans",

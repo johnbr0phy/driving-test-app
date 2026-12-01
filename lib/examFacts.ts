@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hkiiqe3: {
+    answer:
+      "IIQE Paper III, Long Term Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Result", value: "PASS or FAIL, score not disclosed" },
+    ],
+    basedOn: "the PEAK Exam Centre IIQE handbook effective 1 September 2026 and the Insurance Authority Study Notes (2022 Edition), checked December 2026",
+    source: { name: "PEAK Exam Centre: Handbook for the Insurance Intermediaries Qualifying Examination", url: "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf" },
+  },
   sghi: {
     answer:
       "The CMFAS Health Insurance (HI) module is the Singapore College of Insurance exam that MAS Notice 117 requires of insurance agents, brokers and financial adviser representatives who advise on or arrange health insurance products. It has 50 multiple-choice questions, a 70% pass mark and 1 hour 15 minutes, and it is a closed-book computer screen exam in English.",

@@ -466,3 +466,4 @@ import "./nscacscs";
 import "./series79";
 import "./series3";
 import "./sghi";
+import "./hkiiqe3";

@@ -1,0 +1,247 @@
+{
+  "id": "hkiiqe3",
+  "stateCode": "HKIIQE3",
+  "idBase": "auto",
+  "slug": "/iiqe-paper-3",
+  "landingPath": "/iiqe-paper-3-practice-test",
+  "bankFile": "data/hkiiqe3-questions.json",
+  "sourcesDir": "tools/next100/hkiiqe3",
+  "name": "IIQE Paper 3 Practice Test",
+  "shortName": "IIQE Paper 3",
+  "examLabel": "IIQE Paper 3",
+  "fullName": "IIQE Paper III: Long Term Insurance",
+  "questionIdPrefix": "HKIIQE3-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "blueprintComment": "Insurance Authority Study Notes for the Long Term Insurance Examination, 2022 Edition (PEAK copy, checked 2026-12-01): chapter weights 1 Introduction to Life Insurance 10%, 2 Types of Life Insurance and Annuity 20%, 3 Benefit Riders and Other Products 24%, 4 Explaining the Life Insurance Policy 24%, 5 Life Insurance Procedures 22%. Scaled to 50 by largest remainder: 5, 10, 12, 12, 11. Chapter 3 is split 6 and 6, Chapter 5 is split 7 and 4.",
+  "categories": [
+    {
+      "key": "iiqe3Intro",
+      "label": "Introduction to Life Insurance",
+      "perTest": 5,
+      "segment": "INT"
+    },
+    {
+      "key": "iiqe3Types",
+      "label": "Types of Life Insurance and Annuity",
+      "perTest": 10,
+      "segment": "TYP"
+    },
+    {
+      "key": "iiqe3Riders",
+      "label": "Disability, Accident and Accelerated Benefits",
+      "perTest": 6,
+      "segment": "RID"
+    },
+    {
+      "key": "iiqe3Medical",
+      "label": "Medical, Insurability and COLA Benefits",
+      "perTest": 6,
+      "segment": "MED"
+    },
+    {
+      "key": "iiqe3Policy",
+      "label": "Explaining the Life Insurance Policy",
+      "perTest": 12,
+      "segment": "POL"
+    },
+    {
+      "key": "iiqe3Application",
+      "label": "Application, Disclosure and Conduct Guidelines",
+      "perTest": 7,
+      "segment": "APP"
+    },
+    {
+      "key": "iiqe3Underwriting",
+      "label": "Underwriting, Service and Claims",
+      "perTest": 4,
+      "segment": "UND"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Life Insurance Basics & Plans",
+      "categories": [
+        "iiqe3Intro",
+        "iiqe3Types"
+      ]
+    },
+    {
+      "name": "Riders & Medical Benefits",
+      "categories": [
+        "iiqe3Riders",
+        "iiqe3Medical"
+      ]
+    },
+    {
+      "name": "Policy Provisions",
+      "categories": [
+        "iiqe3Policy"
+      ]
+    },
+    {
+      "name": "Sales Process, Underwriting & Claims",
+      "categories": [
+        "iiqe3Application",
+        "iiqe3Underwriting"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your IIQE Paper 3 progress and track every question you miss",
+    "trainingSub": "Four sets that follow the five chapters of the Insurance Authority Study Notes for Long Term Insurance, from term, endowment and annuities to riders, policy provisions and claims. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Study Notes' chapter proportions, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Life Insurance Basics & Plans.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your IIQE Paper III sitting."
+    ],
+    "sourceLine": "Based on the Insurance Authority Study Notes for the Long Term Insurance Examination (2022 Edition) and the PEAK Paper III syllabus. Original questions; the real paper is in English and Chinese."
+  },
+  "region": "HK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 330,
+    "saturation": 45,
+    "lightness": 14,
+    "comment": "IIQE Paper 3 theme (Hong Kong): deep plum for long term life insurance"
+  },
+  "mascot": "hkiiqe1",
+  "catalog": {
+    "blurb": "IIQE Paper 3 practice for a Hong Kong long term insurance licence: term, endowment, whole life and annuities, riders and medical benefits, policy provisions, application and cooling-off rules, underwriting and claims, in four 50-question mock tests weighted like the Study Notes.",
+    "org": "PEAK Exam Centre for the Insurance Authority · Paper III Long Term Insurance",
+    "group": "Hong Kong insurance and securities exams",
+    "aliases": "iiqe paper 3 iiqe paper iii hong kong long term insurance exam insurance intermediaries qualifying examination paper 3 life insurance exam hong kong long term insurance paper life insurance agent exam hk peak long term insurance ia long term insurance exam",
+    "searchCases": [
+      [
+        "iiqe paper 3",
+        "HK"
+      ],
+      [
+        "iiqe long term insurance",
+        "HK"
+      ],
+      [
+        "hong kong life insurance exam",
+        "HK"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "IIQE Paper III, Long Term Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour 15 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Result",
+        "value": "PASS or FAIL, score not disclosed"
+      }
+    ],
+    "basedOn": "the PEAK Exam Centre IIQE handbook effective 1 September 2026 and the Insurance Authority Study Notes (2022 Edition), checked December 2026",
+    "source": {
+      "name": "PEAK Exam Centre: Handbook for the Insurance Intermediaries Qualifying Examination",
+      "url": "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free IIQE Paper 3 Practice Test 2026 - Long Term Insurance Prep",
+    "metaDescription": "IIQE Paper 3 practice: 200 original questions on term, endowment and whole life, annuities, riders, policy provisions, cooling-off, underwriting and claims. Start free.",
+    "description": "Practice for IIQE Paper III, the Long Term Insurance paper of the Hong Kong Insurance Intermediaries Qualifying Examination: 200 original questions across the five chapters of the Insurance Authority Study Notes, from life insurance principles and premium rating to term, endowment, whole life, universal life and annuities, benefit riders and the Voluntary Health Insurance Scheme, policy provisions such as incontestability and nonforfeiture, and the application, cooling-off, replacement and claims procedures. Four 50-question tests follow the Study Notes' chapter weights, with a 70% pass mark and an explanation on every answer.",
+    "keywords": "IIQE Paper 3 practice test, IIQE Paper III long term insurance, Hong Kong long term insurance exam, IIQE life insurance questions, insurance intermediaries qualifying examination paper 3, PEAK Paper 3 practice, Hong Kong life insurance licence exam",
+    "currency": "HKD",
+    "subtitle": "200 Long Term Insurance questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 IIQE Paper 3 Long Term Insurance practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like the Study Notes chapters",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Life Insurance Basics & Plans to Sales Process, Underwriting & Claims. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Study Notes chapters, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Study Notes Chapter Weights",
+    "blueprintIntro": "The Insurance Authority Study Notes for Long Term Insurance publish a relative weight for each of the five chapters, and the practice tests here keep that split in 50 questions. Policy provisions and benefit riders carry the most weight, with life insurance procedures and types of insurance close behind.",
+    "contentAreas": [
+      {
+        "name": "1. Introduction to Life Insurance",
+        "weight": "10%"
+      },
+      {
+        "name": "2. Types of Life Insurance and Annuity",
+        "weight": "20%"
+      },
+      {
+        "name": "3. Benefit Riders and Other Products",
+        "weight": "24%"
+      },
+      {
+        "name": "4. Explaining the Life Insurance Policy",
+        "weight": "24%"
+      },
+      {
+        "name": "5. Life Insurance Procedures",
+        "weight": "22%"
+      }
+    ],
+    "studyHeading": "How to Pass IIQE Paper 3",
+    "studyTips": [
+      {
+        "title": "Match each plan to its purpose",
+        "body": "Know what each plan does and when it pays: term, decreasing term, endowment, whole life, universal life and the annuity types. Many questions give a client need and ask which plan or feature fits."
+      },
+      {
+        "title": "Learn the policy provisions as a set",
+        "body": "Grace period, incontestability, nonforfeiture options, policy loan, reinstatement, assignment, dividend and settlement options and the suicide exclusion each have typical terms. Learn what the provision does and what it does not do."
+      },
+      {
+        "title": "Know the guidelines by number and purpose",
+        "body": "GL16, GL19, GL25, GL27, GL28, GL29, GL30 and GL31 each cover a specific topic. Link the number to the topic, then to the main rule a licensed intermediary must follow."
+      },
+      {
+        "title": "Separate riders from the basic plan",
+        "body": "Waiver of premium, disability income, accidental death, critical illness and long-term care riders each have their own trigger, waiting period and exclusions. Note how each differs from the death benefit of the basic policy."
+      }
+    ],
+    "faqHeading": "IIQE Paper 3 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for IIQE Paper 3?",
+        "a": "A minimum score of 70 percent is needed to pass each IIQE paper. Paper III, Long Term Insurance, has 50 multiple-choice questions and lasts 1 hour 15 minutes, according to the PEAK Exam Centre handbook effective 1 September 2026. Results are given as PASS or FAIL and the exact score is not disclosed."
+      },
+      {
+        "q": "What does IIQE Paper 3 cover?",
+        "a": "The Insurance Authority Study Notes for the Long Term Insurance Examination have five chapters: introduction to life insurance, types of life insurance and annuity, benefit riders and other products, explaining the life insurance policy, and life insurance procedures. The notes weight them 10, 20, 24, 24 and 22 percent, and the practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Do I need Paper 3 to sell life insurance in Hong Kong?",
+        "a": "Paper I is compulsory for every individual licensee. Papers II, III and V are optional by line of business, and the handbook table shows Paper III is the long term insurance paper for those who aim to engage in long term insurance excluding linked long term business. Check the handbook and your employer for what applies to your role."
+      },
+      {
+        "q": "Is the real Paper 3 in English or Chinese?",
+        "a": "Each IIQE paper is presented in both English and Chinese, according to the PEAK handbook. The questions on Tigertest are written in English."
+      },
+      {
+        "q": "Are these the real IIQE Paper 3 questions?",
+        "a": "No. Every question here is original, written from the Insurance Authority Study Notes, and none is copied from an official, past or commercial paper. The tests are practice for the topics and the style of the paper, not a prediction of any question."
+      },
+      {
+        "q": "How does Tigertest help me prepare for Paper 3?",
+        "a": "Tigertest adds four 50-question mock tests weighted like the Study Notes, four training sets by topic, an explanation on every answer and a queue that brings back questions you missed. You can start for free with no account, and your progress is saved if you sign up."
+      }
+    ],
+    "ctaHeading": "Ready to Pass IIQE Paper 3?",
+    "ctaText": "Start for free. No account required. 200 questions across all five chapters of the Study Notes."
+  }
+}

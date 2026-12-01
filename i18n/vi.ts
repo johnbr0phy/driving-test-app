@@ -239,6 +239,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    eaqTrade: "The Hong Kong Estate Agency Trade",
+    eaqOrdinance: "Estate Agents Ordinance & Licensing",
+    eaqPractice: "Code of Ethics, Practice Regulation & First Sales",
+    eaqLaw: "Agency, Contract, Conveyancing & Mortgages",
+    eaqSearch: "Land Registration & Land Searches",
+    eaqBuilding: "Buildings, Planning & Government Leases",
+    eaqValuation: "Property Valuation & Market Basics",
+    eaqTenancy: "Leasing & Tenancy",
+    eaqManage: "Agency Management & Compliance",
     iiqe3Intro: "Introduction to Life Insurance",
     iiqe3Types: "Types of Life Insurance and Annuity",
     iiqe3Riders: "Disability, Accident and Accelerated Benefits",

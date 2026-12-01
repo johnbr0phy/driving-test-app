@@ -1,0 +1,276 @@
+{
+  "id": "hkeaqe",
+  "stateCode": "HKEAQE",
+  "idBase": "auto",
+  "slug": "/hk-eaqe-sqe",
+  "landingPath": "/hk-eaqe-sqe-practice-test",
+  "bankFile": "data/hk-eaqe-sqe-questions.json",
+  "sourcesDir": "tools/next100/hkeaqe",
+  "name": "Hong Kong EAQE and SQE Practice Test",
+  "shortName": "HK EAQE and SQE",
+  "examLabel": "Hong Kong estate agent qualifying exam",
+  "fullName": "Estate Agents Qualifying Examination (EAQE) and Salespersons Qualifying Examination (SQE), Estate Agents Authority, Hong Kong",
+  "questionIdPrefix": "HKEAQE-",
+  "icon": "house",
+  "passPct": 60,
+  "blueprintComment": "Estate Agents Authority Examination Handbook (August 2026) and the EAQE syllabus (Parts 1 to 8, levels of expectation): both exams are 50 multiple-choice questions, 60% to pass, a pass needed in both parts. The Authority publishes no per-part question weights, so the split follows the syllabus levels of expectation (Level 4 for the Ordinance and practice, land search 4.1 to 4.3, tenancy and management; Level 2 for the trade and general law; Level 1 for buildings and valuation), scaled to 50: trade 3, Ordinance and licensing 8, Code and practice 10, general law and conveyancing 8, land search 5, buildings 3, valuation 2, tenancy 6, management 5.",
+  "categories": [
+    {
+      "key": "eaqTrade",
+      "label": "The Hong Kong Estate Agency Trade",
+      "perTest": 3,
+      "segment": "TRD"
+    },
+    {
+      "key": "eaqOrdinance",
+      "label": "Estate Agents Ordinance & Licensing",
+      "perTest": 8,
+      "segment": "EAO"
+    },
+    {
+      "key": "eaqPractice",
+      "label": "Code of Ethics, Practice Regulation & First Sales",
+      "perTest": 10,
+      "segment": "PRC"
+    },
+    {
+      "key": "eaqLaw",
+      "label": "Agency, Contract, Conveyancing & Mortgages",
+      "perTest": 8,
+      "segment": "LAW"
+    },
+    {
+      "key": "eaqSearch",
+      "label": "Land Registration & Land Searches",
+      "perTest": 5,
+      "segment": "SRC"
+    },
+    {
+      "key": "eaqBuilding",
+      "label": "Buildings, Planning & Government Leases",
+      "perTest": 3,
+      "segment": "BLD"
+    },
+    {
+      "key": "eaqValuation",
+      "label": "Property Valuation & Market Basics",
+      "perTest": 2,
+      "segment": "VAL"
+    },
+    {
+      "key": "eaqTenancy",
+      "label": "Leasing & Tenancy",
+      "perTest": 6,
+      "segment": "TEN"
+    },
+    {
+      "key": "eaqManage",
+      "label": "Agency Management & Compliance",
+      "perTest": 5,
+      "segment": "MGT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "The Trade & the Ordinance",
+      "categories": [
+        "eaqTrade",
+        "eaqOrdinance"
+      ]
+    },
+    {
+      "name": "Code of Ethics & Practice Rules",
+      "categories": [
+        "eaqPractice"
+      ]
+    },
+    {
+      "name": "Law, Conveyancing & Land Searches",
+      "categories": [
+        "eaqLaw",
+        "eaqSearch"
+      ]
+    },
+    {
+      "name": "Buildings, Valuation & Tenancy",
+      "categories": [
+        "eaqBuilding",
+        "eaqValuation",
+        "eaqTenancy"
+      ]
+    },
+    {
+      "name": "Management & Compliance",
+      "categories": [
+        "eaqManage"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Hong Kong EAQE and SQE progress and track every question you miss",
+    "trainingSub": "Five sets that follow the Estate Agents Authority syllabus, from the Estate Agents Ordinance and the Code of Ethics to conveyancing, land searches, tenancy and agency management. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the proportions of the EAQE syllabus, 60% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with The Trade & the Ordinance.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your qualifying examination."
+    ],
+    "sourceLine": "Based on the Estate Agents Authority Examination Handbook, the EAQE syllabus and A Study Guide to Estate Agency Law and Practice. Original questions; the law changes, so check the current Ordinance and circulars."
+  },
+  "region": "HK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 115,
+    "saturation": 85,
+    "lightness": 10,
+    "comment": "Hong Kong estate agent exam theme: property green"
+  },
+  "mascot": "sgres",
+  "catalog": {
+    "blurb": "Practice for the Hong Kong Estate Agents Qualifying Examination and Salespersons Qualifying Examination: the Estate Agents Ordinance, licensing, the Code of Ethics, the Practice Regulation, first-hand sales, agency and contract law, conveyancing, land searches, buildings, valuation and tenancy, in four 50-question tests with the 60% pass mark.",
+    "org": "Estate Agents Authority (EAA) · Qualifying Examinations run by the VTC PEAK Exam Centre",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "eaqe sqe hong kong estate agent exam estate agents qualifying examination salespersons qualifying examination eaa hong kong estate agent licence property agent exam hk salesperson licence estate agents authority exam peak exam centre vtc estate agent",
+    "searchCases": [
+      [
+        "eaqe",
+        "HK"
+      ],
+      [
+        "sqe estate",
+        "HK"
+      ],
+      [
+        "hong kong estate agent exam",
+        "HK"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Hong Kong Estate Agents Qualifying Examination (EAQE) and Salespersons Qualifying Examination (SQE) are multiple-choice exams set by the Estate Agents Authority and run by the VTC PEAK Exam Centre. Each has 50 questions in two parts, and you must score at least 60% in both parts to pass. The EAQE gives 3 hours and leads to an estate agent or salesperson licence, the SQE gives 2 hours 30 minutes and leads to a salesperson licence.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice (EAQE: 30 + 20 case-study; SQE: 40 + 10 case-study)"
+      },
+      {
+        "label": "Time",
+        "value": "EAQE 3 hours, SQE 2 hours 30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "60%, in both Part I and Part II"
+      },
+      {
+        "label": "Languages",
+        "value": "English or Traditional Chinese"
+      }
+    ],
+    "basedOn": "the Estate Agents Authority Examination Handbook (August 2026) and its examination arrangements page, checked December 2026",
+    "source": {
+      "name": "Estate Agents Authority: Examination Arrangements",
+      "url": "https://www.eaa.org.hk/en-us/Examination/Exam"
+    }
+  },
+  "landing": {
+    "title": "Free Hong Kong EAQE and SQE Practice Test 2026 - Estate Agent Exam Prep",
+    "metaDescription": "Hong Kong EAQE and SQE practice: 200 original questions on the Estate Agents Ordinance, Code of Ethics, conveyancing, land search and tenancy. Start free.",
+    "description": "Practice for the Hong Kong Estate Agents Qualifying Examination and Salespersons Qualifying Examination set by the Estate Agents Authority: 200 original questions across the eight parts of the EAQE syllabus, from the Estate Agents Ordinance, licensing, the Code of Ethics and the Practice Regulation to agency and contract law, conveyancing, land searches, buildings, valuation, tenancy and agency management. Four 50-question tests with the 60% pass mark and an explanation on every question.",
+    "keywords": "Hong Kong EAQE practice test, SQE estate agent practice exam, Hong Kong estate agent qualifying exam questions, Hong Kong salesperson licence exam, EAA qualifying examination, Estate Agents Ordinance practice questions, Hong Kong property agent exam 2026",
+    "currency": "HKD",
+    "subtitle": "200 EAQE and SQE questions with the real 60% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Hong Kong EAQE and SQE practice questions",
+      "4 practice tests of 50 questions with the 60% pass mark",
+      "Tests weighted by the EAQE syllabus levels of expectation",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets that follow the EAQE syllabus, from The Trade & the Ordinance to Management & Compliance. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted by the syllabus levels of expectation, with the same 60% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the EAQE Syllabus",
+    "blueprintIntro": "The Estate Agents Authority publishes the eight parts of the EAQE syllabus with a level of expectation for each, but no question counts per part. The practice tests here give more questions to the parts marked for understanding and application, such as the Ordinance, the Code of Ethics and practice rules, tenancy and agency management, and fewer to the parts marked awareness, such as buildings and valuation. The SQE covers the same material except valuation and agency management.",
+    "contentAreas": [
+      {
+        "name": "Part 1. The estate agency trade",
+        "weight": "Level 2, 3 of 50 practice questions"
+      },
+      {
+        "name": "Part 2. Ordinance, licensing, Code and practice",
+        "weight": "Level 4, 18 of 50 practice questions"
+      },
+      {
+        "name": "Part 3. Agency, contract, conveyancing and mortgages",
+        "weight": "Level 2, 8 of 50 practice questions"
+      },
+      {
+        "name": "Part 4. Land registration and land search",
+        "weight": "Levels 2 to 4, 5 of 50 practice questions"
+      },
+      {
+        "name": "Part 5. Buildings, planning and leases",
+        "weight": "Level 1, 3 of 50 practice questions"
+      },
+      {
+        "name": "Part 6. Property valuation",
+        "weight": "Level 1, 2 of 50 practice questions"
+      },
+      {
+        "name": "Part 7. Leasing and tenancy",
+        "weight": "Level 4, 6 of 50 practice questions"
+      },
+      {
+        "name": "Part 8. Agency management and compliance",
+        "weight": "Level 4, 5 of 50 practice questions"
+      }
+    ],
+    "studyHeading": "How to Pass the Hong Kong EAQE and SQE",
+    "studyTips": [
+      {
+        "title": "Know the Ordinance and the forms",
+        "body": "The Estate Agents Ordinance, the Practice Regulation and the prescribed Forms 1 to 6 sit at the heart of the exam. Learn what each form is for, who signs it and what must happen before and after, such as when the estate agency agreement must be made."
+      },
+      {
+        "title": "Learn the Code through cases",
+        "body": "The Code of Ethics is easiest to remember through situations: dual agency, a property you own, blank agreements, negative equity and misleading information. Ask what duty is at stake and what the licensee should have done."
+      },
+      {
+        "title": "Follow a deal from listing to completion",
+        "body": "Walk through listing, estate agency agreement, preliminary agreement, formal agreement, land search, mortgage and completion. Questions often ask what comes first, who prepares which document, or what a land search entry means."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 60% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Hong Kong EAQE and SQE Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the Hong Kong EAQE and SQE?",
+        "a": "The pass mark is 60%, and you must pass both Part I and Part II in the same sitting. The EAQE needs at least 36 of 60 marks in Part I and 24 of 40 in Part II. The SQE needs at least 48 of 80 marks in Part I and 12 of 20 in Part II. The Authority may review the pass mark, so check the Examination Handbook before you sit."
+      },
+      {
+        "q": "What is the difference between the EAQE and the SQE?",
+        "a": "Passing the EAQE lets you apply for either an estate agent's licence (individual) or a salesperson's licence. Passing the SQE lets you apply for a salesperson's licence only. Both are multiple choice, with 50 questions in two parts. The EAQE has 30 stand-alone questions and 20 case-study questions in 3 hours, and the SQE has 40 stand-alone and 10 case-study questions in 2 hours 30 minutes."
+      },
+      {
+        "q": "What does the EAQE cover?",
+        "a": "The syllabus has eight parts: the estate agency trade, the Estate Agents Ordinance and practice, other laws and conveyancing, land registration and searches, buildings and property management, valuation, leasing and tenancy, and agency management and supervision. The Authority gives each part a level of expectation but no question counts, so these tests weight the parts by those levels."
+      },
+      {
+        "q": "Are these the real EAQE and SQE questions?",
+        "a": "No. Every question here is written by Tigertest from the Authority's syllabus and its published guidance, including A Study Guide to Estate Agency Law and Practice, which states the law as at 1 August 2013. The law and the Authority's circulars change, so check the current Ordinance and practice circulars. Tigertest is not affiliated with the Estate Agents Authority or the VTC."
+      },
+      {
+        "q": "How do I get a Hong Kong estate agent or salesperson licence?",
+        "a": "An applicant must be at least 18, have completed a Form 5 level of education or equivalent, have passed the relevant qualifying examination in the 12 months before applying, and be a fit and proper person. Registration for the examinations is made to the PEAK Exam Centre. Check the Authority's website for current dates, fees and the mandatory learning requirement for new licensees."
+      }
+    ],
+    "ctaHeading": "Ready to Pass the EAQE or SQE?",
+    "ctaText": "Start for free. No account required. 200 questions across the whole EAQE syllabus."
+  },
+  "teacherLed": "an estate agency licensing program",
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/hkeaqe"
+}

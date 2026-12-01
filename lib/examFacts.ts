@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hkeaqe: {
+    answer:
+      "The Hong Kong Estate Agents Qualifying Examination (EAQE) and Salespersons Qualifying Examination (SQE) are multiple-choice exams set by the Estate Agents Authority and run by the VTC PEAK Exam Centre. Each has 50 questions in two parts, and you must score at least 60% in both parts to pass. The EAQE gives 3 hours and leads to an estate agent or salesperson licence, the SQE gives 2 hours 30 minutes and leads to a salesperson licence.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice (EAQE: 30 + 20 case-study; SQE: 40 + 10 case-study)" },
+      { label: "Time", value: "EAQE 3 hours, SQE 2 hours 30 minutes" },
+      { label: "Pass mark", value: "60%, in both Part I and Part II" },
+      { label: "Languages", value: "English or Traditional Chinese" },
+    ],
+    basedOn: "the Estate Agents Authority Examination Handbook (August 2026) and its examination arrangements page, checked December 2026",
+    source: { name: "Estate Agents Authority: Examination Arrangements", url: "https://www.eaa.org.hk/en-us/Examination/Exam" },
+  },
   hkiiqe3: {
     answer:
       "IIQE Paper III, Long Term Insurance, is an optional paper of the Hong Kong Insurance Intermediaries Qualifying Examination run by the PEAK Exam Centre for the Insurance Authority. It has 50 multiple-choice questions, lasts 1 hour 15 minutes, needs a minimum score of 70% to pass, and is set in English and Chinese.",

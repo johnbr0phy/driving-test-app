@@ -8713,6 +8713,20 @@
     --brand-gradient-to: 320 40% 96%;
   }
 
+  /* Hong Kong estate agent exam theme: property green */
+  [data-theme="hkeaqe"] {
+    --brand: 115 85% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 115 40% 96%;
+    --brand-hover: 115 85% 6%;
+    --brand-dark: 115 85% 5%;
+    --brand-darker: 115 80% 4%;
+    --brand-muted: 115 30% 68%;
+    --brand-border: 115 30% 80%;
+    --brand-border-light: 115 25% 90%;
+    --brand-gradient-to: 105 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8759,6 +8773,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="hkeaqe"] {
+    --brand: 115 85% 28.8%;
+    --brand-hover: 115 85% 20.8%;
+    --brand-light: 115 40% 13%;
+    --brand-gradient-to: 105 40% 11%;
+    --brand-border-light: 115 25% 24%;
+    --brand-border: 115 30% 34%;
+    --brand-muted: 115 30% 45%;
+    --brand-dark: 115 85% 65%;
+    --brand-darker: 115 80% 78%;
   }
 
   .dark [data-theme="hkiiqe3"] {

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { useStore } from '@/store/useStore';
 
@@ -26,6 +26,28 @@ export function AccountLoadBoundary({ children }: { children: React.ReactNode })
   );
 }
 
+// A failed read is often momentary (a dropped connection, a slow phone). Try
+// again by itself when the browser comes back online and after 15 seconds, up
+// to three times; the button stays for anyone who wants to retry sooner. It
+// unmounts with the notice as soon as a read succeeds.
+function AutoRetry({ uid }: { uid: string }) {
+  useEffect(() => {
+    let autoTries = 0;
+    const retry = () => { void useStore.getState().loadUserData(uid); };
+    const timer = setInterval(() => {
+      if (autoTries >= 3) return clearInterval(timer);
+      autoTries++;
+      retry();
+    }, 15_000);
+    window.addEventListener('online', retry);
+    return () => {
+      clearInterval(timer);
+      window.removeEventListener('online', retry);
+    };
+  }, [uid]);
+  return null;
+}
+
 export function AccountLoadNotice({ uid }: { uid: string }) {
   const { logout } = useAuth();
   const [busy, setBusy] = useState(false);
@@ -35,6 +57,7 @@ export function AccountLoadNotice({ uid }: { uid: string }) {
       role="status"
       className="fixed top-4 left-4 right-4 z-50 mx-auto flex max-w-md flex-wrap items-center gap-3 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900 shadow-lg dark:border-amber-700 dark:bg-amber-950 dark:text-amber-100"
     >
+      <AutoRetry uid={uid} />
       <p className="min-w-0 flex-1">We couldn&apos;t load your saved progress. Saving to your account is paused.</p>
       <div className="flex shrink-0 gap-2">
         <button

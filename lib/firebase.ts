@@ -1,6 +1,6 @@
 import { initializeApp, getApps } from "firebase/app";
 import { getAuth } from "firebase/auth";
-import { getFirestore } from "firebase/firestore";
+import { getFirestore, initializeFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 // Our own domain (not the default *.firebaseapp.com) so the Google
@@ -36,7 +36,19 @@ const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApps()[0
 
 // Initialize services
 export const auth = getAuth(app);
-export const db = getFirestore(app);
+// Phones and some networks (content blockers, proxies, Safari) break Firestore's
+// streaming connection: reads then fail with "client is offline" or hang until
+// our 10 second deadline while navigator.onLine is true (seen Dec 1, 2026).
+// Auto-detecting long polling makes the SDK fall back to plain HTTP requests.
+// initializeFirestore throws if Firestore already started (dev hot reload).
+function createDb() {
+  try {
+    return initializeFirestore(app, { experimentalAutoDetectLongPolling: true });
+  } catch {
+    return getFirestore(app);
+  }
+}
+export const db = createDb();
 export const storage = getStorage(app);
 
 export default app;

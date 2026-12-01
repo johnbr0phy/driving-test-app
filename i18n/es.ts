@@ -239,6 +239,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    spiExam: "Perform Ultrasound Examinations",
+    spiTransducer: "Manage Ultrasound Transducers",
+    spiImage: "Optimize Sonographic Images",
+    spiDopplerPrinciples: "Doppler Principles & Spectral Analysis",
+    spiDopplerFlow: "Color, Power Doppler & Hemodynamics",
+    spiSafetyQa: "Clinical Safety & Quality Assurance",
     ssPersonal: "Keeping Yourself Healthy & Safe",
     ssHazards: "Hazards, Risks & Controls",
     ssLegal: "Legal Responsibilities",

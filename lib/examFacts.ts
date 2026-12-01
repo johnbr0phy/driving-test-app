@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ardmsspi: {
+    answer:
+      "The ARDMS Sonography Principles and Instrumentation (SPI) exam is the ultrasound physics exam that sonographers pass as part of ARDMS credentials. It has about 110 multiple-choice questions, two hours to finish, and is scored on a scale of 300 to 700 where 555 or better passes.",
+    rows: [
+      { label: "Questions", value: "About 110 multiple choice" },
+      { label: "Time", value: "Two hours" },
+      { label: "Passing score", value: "555 on a 300 to 700 scale" },
+    ],
+    basedOn: "the Inteleos SPI exam page and Sonography Principles and Instrumentation content outline version 24.1, checked December 2026",
+    source: { name: "Inteleos: Sonography Principles and Instrumentation exam", url: "https://www.inteleos.org/exam/sonography-principles-and-instrumentation/" },
+  },
   nzsitesafe: {
     answer:
       "The Site Safe Foundation Passport - Building Construction is a half-day health and safety course for people new to New Zealand construction sites. It ends with a short multiple-choice Review of Understanding, and people who complete it receive a Site Safety Card with the green foundation indicator, valid for two years. Site Safe publishes no question count or pass mark for the review.",

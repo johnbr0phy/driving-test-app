@@ -8615,6 +8615,20 @@
     --brand-gradient-to: 126 40% 96%;
   }
 
+  /* ARDMS SPI theme: deep sonar navy */
+  [data-theme="ardmsspi"] {
+    --brand: 212 85% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 212 40% 96%;
+    --brand-hover: 212 85% 8%;
+    --brand-dark: 212 85% 6%;
+    --brand-darker: 212 80% 4%;
+    --brand-muted: 212 30% 68%;
+    --brand-border: 212 30% 80%;
+    --brand-border-light: 212 25% 90%;
+    --brand-gradient-to: 202 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8661,6 +8675,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ardmsspi"] {
+    --brand: 212 85% 47.7%;
+    --brand-hover: 212 85% 39.7%;
+    --brand-light: 212 40% 13%;
+    --brand-gradient-to: 202 40% 11%;
+    --brand-border-light: 212 25% 24%;
+    --brand-border: 212 30% 34%;
+    --brand-muted: 212 30% 45%;
+    --brand-dark: 212 85% 65%;
+    --brand-darker: 212 80% 78%;
   }
 
   .dark [data-theme="nzsitesafe"] {

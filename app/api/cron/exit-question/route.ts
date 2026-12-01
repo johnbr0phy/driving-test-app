@@ -37,6 +37,7 @@ import { ALL_EXAMS, getExamByStateCode } from "@/lib/exams";
 import { states as STATES } from "@/data/states";
 import { COMMUNITY_DMV_KEY } from "@/lib/communityStats";
 import { classQuestionLookup } from "@/lib/server/classQuestions";
+import "@/lib/server/classBanksAll"; // cron path: needs every bank
 import { isInternalEmail } from "@/lib/internal";
 import { eventTime } from "@/lib/email-lifecycle";
 

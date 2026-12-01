@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireClassOwner } from "@/lib/server/classAuth";
+import { loadClassBank } from "@/lib/server/classQuestions";
 import { buildClassReport, type MemberDoc } from "@/lib/server/classReport";
 import { isClassCode, normalizeClassCode } from "@/lib/classes";
 
@@ -13,9 +14,10 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
   if (!owner.ok) return owner.response;
   const classRef = getAdminDb().collection("classes").doc(code);
   // How often the teacher comes back to look, for the /admin Teachers tab. A site admin's look doesn't count.
-  if (!owner.admin) {
-    await classRef.update({ teacherViews: FieldValue.increment(1), teacherLastViewedAt: new Date().toISOString() }).catch(() => {});
-  }
-  const snap = await classRef.collection("members").get();
+  // Run alongside the member read and the bank load rather than before them.
+  const viewed = owner.admin
+    ? Promise.resolve()
+    : classRef.update({ teacherViews: FieldValue.increment(1), teacherLastViewedAt: new Date().toISOString() }).then(() => undefined, () => undefined);
+  const [snap] = await Promise.all([classRef.collection("members").get(), loadClassBank(owner.classData.examId), viewed]);
   return NextResponse.json(buildClassReport(code, owner.classData, snap.docs.map((d) => d.data() as MemberDoc)));
 }

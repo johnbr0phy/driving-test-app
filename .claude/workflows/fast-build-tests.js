@@ -43,6 +43,7 @@ const SCORE = {
     blindAgreement: { type: 'string' },
     disagreements: { type: 'array', items: { type: 'string' }, description: 'questionIds where the blind reviewer differed from the key' },
     surfaceHits: { type: 'array', items: { type: 'string' }, description: 'questionIds of S-tagged picks that found the key' },
+    reread: { type: 'array', items: { type: 'string' }, description: 'questionIds the blind reviewer tagged read: reread' },
     optionsOnlyVerdict: { type: 'string' },
   },
   required: ['disagreements', 'surfaceHits'],
@@ -74,12 +75,12 @@ const results = await pipeline(
   async (b, id) => {
     if (!b || b.status !== 'built') return { build: b || { id, status: 'failed', reason: 'builder died' } }
     const [blind, opts] = await parallel([
-      () => agent(`Answer a multiple-choice exam. Read ONLY ${b.blindDir}/rev/questions.json; open no other file in the repo or in ${b.blindDir}. For each item pick the best option from subject knowledge and write ${b.blindDir}/rev/answers.json as {"Q001": {"pick": "B", "conf": "high|med|low", "note": "why, if the item looks flawed or has two defensible answers"}}. Recompute every number. Return "done".`,
+      () => agent(`Answer a multiple-choice exam. Read ONLY ${b.blindDir}/rev/questions.json; open no other file in the repo or in ${b.blindDir}. For each item pick the best option from subject knowledge and write ${b.blindDir}/rev/answers.json as {"Q001": {"pick": "B", "conf": "high|med|low", "read": "ok|reread", "note": "why, if the item looks flawed, has two defensible answers or needed a reread"}}. Recompute every number. Set read to "reread" when the stem or an option made you read it twice: abstract or category-label wording ("Which landscape component is that algorithm?", "Whether arithmetic differences express a quantity"). Exam jargon the candidate must know is fine; judge the wording, not the difficulty. Return "done".`,
         { label: `blind:${id}`, phase: 'Review', model: BLIND_MODEL }),
       () => agent(`Options-only review. Read ONLY ${b.optsDir}/blind.json (never private-key.json or any other file). For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${b.optsDir}/answers.json as {"X001": {"pick": "C", "why": "K"}}. Return "done".`,
         { label: `opts:${id}`, phase: 'Review', model: SURFACE_MODEL }),
     ])
-    const score = await agent(`${COMMON} Run, from ${REPO}: python3 -I tools/blind_answers.py score ${b.blindDir} and python3 -I tools/options_only.py score ${b.optsDir}. Map each anonymous id back to the bank questionId using the private keys. Report the disagreements and the S-tagged hits that found the key.`,
+    const score = await agent(`${COMMON} Run, from ${REPO}: python3 -I tools/blind_answers.py score ${b.blindDir} and python3 -I tools/options_only.py score ${b.optsDir}. Map each anonymous id back to the bank questionId using the private keys. Report the disagreements, the reread items and the S-tagged hits that found the key.`,
       { label: `score:${id}`, phase: 'Review', schema: SCORE, effort: 'low', model: SURFACE_MODEL })
     let confirm = ''
     if (score && score.surfaceHits.length) {
@@ -95,7 +96,8 @@ const results = await pipeline(
 Settle the review of exam "${id}" (sources and q files in tools/next100/${id}/, bank ${r.build.bankFile}).
 Blind review disagreements: ${JSON.stringify(r.score?.disagreements || [])} (full detail: python3 -I tools/blind_answers.py score ${r.build.blindDir}).
 Surface hits confirmed as giveaways: ${r.confirm || 'none'}.
-For each disagreement decide against sources.md: fix the item in its q_<segment>.py (wrong key, two defensible answers, factual error) or keep it. Rewrite every confirmed giveaway with parallel wrong options. Keep questionIds stable. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} must print ALL PASS. Follow tools/fastbuild/BUILDER.md for style. Edit only that exam's files.
+Items the blind reviewer had to reread: ${JSON.stringify(r.score?.reread || [])}. Rewrite each in plain words (.claude/skills/exam-bank/references/plain-language.md), same concept and key.
+For each disagreement decide against sources.md: fix the item in its q_<segment>.py (wrong key, two defensible answers, factual error) or keep it. Rewrite every confirmed giveaway with parallel wrong options. Fix a giveaway by changing the wrong options, never by making the wording more abstract. Keep questionIds stable. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} must print ALL PASS. Follow tools/fastbuild/BUILDER.md for style. Edit only that exam's files.
 Return status "failed" only if the bank cannot be made to pass.`,
       { label: `fix:${id}`, phase: 'Fix', schema: FIXED, model: BUILD_MODEL })
   },

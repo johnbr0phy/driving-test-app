@@ -1,282 +1,258 @@
 """Original items with source-backed review repairs."""
-ROWS = [("Which platform capability coordinates collaboration, monitoring and improvement across a model's "
-  'operational lifecycle?',
+ROWS = [('Which platform tools help teams work together, monitor and improve models after launch?',
   ['MLOps tooling', 'Model Garden catalog', 'Feature Store', 'Agent Search'],
-  'MLOps tooling supports collaboration and ongoing monitoring and improvement. A model catalog, feature '
-  'service or search application serves a narrower purpose within an AI system.',
+  'MLOps tools support teamwork plus ongoing monitoring and improvement. A model catalog, feature service or '
+  'search app each does a narrower job.',
   'study',
   'p6 MLOps tools'),
- ('A team has labeled data but limited experience implementing training algorithms. Which option reduces '
-  'custom model-building effort?',
-  ['Custom training with a selected framework',
-   'AutoML model training',
-   'Manual editing of model weights',
-   'Self-managed training infrastructure'],
-  'AutoML helps teams create and train models with less technical effort. Custom training provides '
-  'flexibility but requires the team to supply more of the training implementation.',
+ ('A team has labeled data but little experience writing training code. Which option takes the least '
+  'model-building effort?',
+  ['Custom training in a chosen framework',
+   'AutoML training',
+   'Hand-editing model weights',
+   'Running its own training servers'],
+  'AutoML lets teams build and train models with less technical work. Custom training is more flexible, but '
+  'the team must write more of the training code.',
   'study',
   'p6 AutoML and custom training'),
- ('Which model-building path lets a team supply its own training code and ML framework?',
+ ('Which way of building a model lets a team bring its own training code and ML framework?',
   ['AutoML training', 'Supervised API tuning', 'Custom training', 'Prompt optimization'],
-  'Custom training allows teams to train models using an ML framework and their own implementation. AutoML '
-  'and managed tuning provide more predefined training paths, while prompt optimization changes inputs.',
+  'Custom training runs your own code in the ML framework you choose. AutoML and managed tuning follow set '
+  'paths, and prompt optimization only changes the input.',
   'study',
   'p6 Model Builder: fully custom with ML framework'),
- ('Before choosing Gemma, a team wants its documented intended uses and limitations. Which resource directly '
-  'addresses these?',
-  ['The billing summary', 'The deployment activity log', 'The inference request schema', 'The model card'],
-  'The Gemma model card contains intended usage and limitations. Request schemas describe API inputs, while '
-  'billing and activity records concern resource use.',
+ ('Before choosing Gemma, a team wants its intended uses and limits. Where should it look?',
+  ['Billing summary', 'Deployment activity log', 'API request schema', 'Model card'],
+  'The Gemma model card lists intended uses and limitations. Request schemas describe API inputs, and '
+  'billing and activity logs track resource use.',
   'gemma-card',
   'Usage and limitations'),
- ("A team requires control over a model's deployment environment within its own Google Cloud project. Which "
-  'approach fits?',
+ ('A team wants to control where a model runs, inside its own Google Cloud project. Which approach fits?',
   ['Self-deploying the model',
-   'Using a serverless model-as-a-service API',
-   'Using a browser-only assistant',
-   'Using a managed translation API'],
-  "Self-deployed models run within the customer's Google Cloud project and VPC network. Model-as-a-service "
-  'offerings avoid manual deployment and use a different operating model.',
+   'Serverless model-as-a-service API',
+   'Browser-only assistant',
+   'Managed translation API'],
+  'Self-deployed models run in your own Google Cloud project and VPC network. Model-as-a-service APIs skip '
+  'manual deployment and work in a different way.',
   'open-models',
   'Overview of self-deployed models'),
- ("An open model's weights are downloadable. What should a team check before publishing commercial outputs?",
-  ['Whether cloud hosting makes the outputs unrestricted',
-   'Whether the model license permits the planned use',
-   'Whether weight access includes ownership of the training data',
-   'Whether attribution replaces the license conditions'],
-  'Downloadable weights do not remove model licensing conditions. Google permits publishing open-model '
-  'outputs subject to the applicable terms; hosting or attribution does not substitute for checking those '
-  'terms.',
+ ("An open model's weights can be downloaded. What must be true before a team publishes its outputs "
+  'commercially?',
+  ['Cloud hosting removes all limits',
+   'License allows the planned use',
+   'Weights come with data ownership',
+   'Credit line replaces the license'],
+  'Downloadable weights do not remove the license terms; Google lets you publish open-model outputs subject '
+  'to those terms. Hosting or attribution does not replace them.',
   'open-models',
   'Self-deploy open models: publish outputs subject to licensing terms'),
- ('A developer wants to experiment quickly with Gemini prompts before planning production deployment. Which '
-  'tool is positioned for this?',
+ ('A developer wants to try Gemini prompts quickly before planning production. Which tool fits?',
   ['Model Registry', 'Cloud SQL', 'Google AI Studio', 'Cloud Storage'],
-  'Google AI Studio is positioned for quick prototyping with the Gemini API. Model Registry manages '
-  'versions, while the storage services do not provide this prompt-prototyping environment.',
+  'Google AI Studio is for quick prototyping with the Gemini API. Model Registry manages versions, and the '
+  'storage services offer no prompt workspace.',
   'study',
   'p5 Google AI Studio'),
- ('Which studio does the study guide position for building and deploying production AI applications at '
-  'scale?',
+ ('Which studio does the study guide suggest for building and deploying production AI apps at scale?',
   ['Google AI Studio', 'Looker Studio', 'Android Studio', 'Agent Studio'],
-  'The guide positions Agent Studio for production-oriented application development and Google AI Studio for '
-  'rapid prototyping.',
+  'The guide points to Agent Studio for production apps and to Google AI Studio for quick prototypes.',
   'study',
   'p5 Agent Studio'),
- ('A tool returns the current stock count to an agent. What is this within the reasoning loop?',
-  ['An observation', 'An action selection', 'A goal definition', 'A proposed plan'],
-  'The returned count is observed information that can inform the next reasoning step. Selecting or planning '
-  "an action occurs separately from receiving the tool's result.",
+ ('A tool tells an agent the current stock count. What is that step in the reasoning loop?',
+  ['Observation', 'Action selection', 'Goal definition', 'Proposed plan'],
+  'The returned count is an observation the agent uses in its next reasoning step. Choosing or planning an '
+  'action happens separately from getting the tool result.',
   'study',
   'p6 reasoning loop: observes, interprets, reasons, acts'),
- ('An agent must choose its next step from available tools. Which component supplies the learned '
-  'decision-making capability?',
-  ['The document storage bucket',
-   'The model',
-   'The API transport connection',
-   'The application activity log'],
-  'The model supplies learned reasoning and generation capabilities. Tools provide interactions with '
-  'external systems, while storage and logs support the system without deciding how to pursue its goal.',
+ ('An agent must pick its next step from the tools it has. Which part makes that decision?',
+  ['Document storage bucket', 'Model', 'API transport connection', 'Application activity log'],
+  'The model does the learned reasoning and picks the next step. Tools reach outside systems, while storage '
+  'and logs support the agent without deciding anything.',
   'study',
   'p6 agent components: model and tools'),
- ('Which evidence shows that a booking tool actually changed the reservation system?',
-  ['The model produced a natural-language confirmation',
-   'The model selected the booking function and arguments',
-   'The application confirmed that the reservation was created',
-   'The function declaration described a booking operation'],
-  'A declaration or selected call describes a possible action, and generated text alone is not proof of '
-  'execution. The application must report the completed reservation rather than merely acknowledge a '
-  'request.',
+ ('How can you tell a booking tool really made the reservation?',
+  ['Model wrote a confirmation message',
+   'Model picked the booking function',
+   'App confirms the booking went through',
+   'Declaration describes a booking action'],
+  "A declaration or chosen call only describes an action, and model text is not proof it ran. Only the app's "
+  'report that the booking was made shows the change happened.',
   'functions',
   'Application executes function; tool result returned to model'),
- ('A support process must follow explicitly defined conversational transitions. Which agent design most '
-  'directly represents that requirement?',
-  ['An unconstrained generative conversation',
-   'A document-only retrieval assistant',
-   'A single free-form instruction',
-   'A deterministic flow'],
-  'Deterministic agents follow predefined paths and actions. Explicit transitions provide the specified '
-  'control over conversation structure.',
+ ('A support process must follow fixed, predefined conversation steps. Which agent design fits best?',
+  ['Open-ended generative chat',
+   'Document-only retrieval assistant',
+   'Single free-form instruction',
+   'Deterministic flow'],
+  'Deterministic agents follow set paths and actions, so each step happens as defined. Open-ended or '
+  'free-form designs do not give that control.',
   'study',
   'p6 deterministic agents'),
- ('Which agent type uses both predefined conversation paths and LLM-directed responses?',
+ ('Which agent type uses both fixed conversation paths and LLM-written replies?',
   ['Hybrid agent', 'Deterministic agent', 'Generative agent', 'Retrieval-only agent'],
-  'Hybrid agents combine deterministic paths and generative capabilities. A purely deterministic or '
-  'generative design does not itself provide that combination.',
+  'Hybrid agents mix deterministic paths with generative replies. A purely deterministic or purely '
+  'generative agent has only one of the two.',
   'study',
   'p6 Types of agents'),
- ('Which playbook component contains sample conversations that demonstrate desired interactions?',
+ ('Which part of a playbook holds sample conversations that show how it should respond?',
   ['Goals', 'Examples', 'Instructions', 'Tools'],
-  'Examples demonstrate interactions through sample conversations. Goals describe intent, instructions give '
-  'process steps, and tools connect the playbook to capabilities.',
+  'Examples show the desired behavior through sample conversations. Goals state the aim, instructions give '
+  'the steps, and tools connect to other capabilities.',
   'playbooks',
   'Playbook data: Goals, Instructions, Examples'),
- ('Which tooling resource provides a collection of business documents for an agent to retrieve from?',
-  ['A function declaration', 'A playbook example', 'A data store', 'A model checkpoint'],
-  'A data store supplies reference information. Function declarations describe operations, examples '
-  'demonstrate interactions, and checkpoints hold model parameters.',
+ ('Which tool resource gives an agent a set of business documents to search?',
+  ['Function declaration', 'Playbook example', 'Data store', 'Model checkpoint'],
+  'A data store gives the agent reference information to retrieve from. Function declarations describe '
+  'operations, examples show interactions, and checkpoints hold model parameters.',
   'study',
   'p5 Tooling: Data stores provide access to information'),
- ('What does a function declaration describe for the model?',
-  ['The selected function with concrete argument values',
-   'The returned data from an executed operation',
-   "The user's requested business outcome",
-   'The available operation and its parameter schema'],
-  'The declaration describes an available function and accepted parameters. A model-generated call specifies '
-  'concrete arguments; a function response contains execution results.',
+ ('What does a function declaration tell the model?',
+  ['Chosen function with real argument values',
+   'Data returned by a finished call',
+   "User's desired business result",
+   'Available function and its parameters'],
+  "A declaration describes a function the model can call and the parameters it accepts. The model's call "
+  'fills in real arguments, and the function response holds the results.',
   'functions',
   'Function declarations and function calls'),
- ('A release manager needs to distinguish successive versions of a model. Which named service supports that '
-  'record?',
+ ('A release manager needs to keep track of each version of a model. Which service does this?',
   ['Model Registry', 'Model Monitoring', 'Agent Search', 'Feature Store'],
-  'Model Registry tracks model versions. Monitoring follows performance, search retrieves information, and '
-  'Feature Store manages features rather than the version record itself.',
+  'Model Registry tracks model versions. Monitoring watches performance, Agent Search finds information, and '
+  'Feature Store manages features.',
   'study',
   'p9 versioning with Model Registry'),
- ('Which tooling concept connects an agent to an external service through an API?',
-  ['A model weight', 'An extension', 'A context window', 'A training label'],
-  'Extensions connect to external services through APIs. Weights, context windows and labels are model or '
-  'data concepts rather than service integrations.',
+ ('Which tool type connects an agent to an outside service through an API?',
+  ['Model weight', 'Extension', 'Context window', 'Training label'],
+  'Extensions connect agents to outside services through APIs. Weights, context windows and labels are model '
+  'or data ideas, not service connections.',
   'study',
   'p5 tooling: extensions'),
- ("In the study guide's tooling taxonomy, what is the role of a plugin?",
-  ['Holding examples for final model evaluation',
-   'Controlling the number of input tokens',
-   'Adding a skill or integration',
-   'Storing learned model parameters'],
-  'The guide describes plugins as adding skills and integrations. Evaluation datasets, context limits and '
-  'model parameters have separate roles.',
+ ("In the study guide's list of tool types, what does a plugin do?",
+  ['Holds examples for final testing',
+   'Limits the number of input tokens',
+   'Adds a skill or integration',
+   'Stores learned model parameters'],
+  'The guide says plugins add skills and integrations. Test examples, token limits and model parameters are '
+  'handled elsewhere.',
   'study',
   'p5 tooling: plugins'),
- ('A team needs an autoscaling HTTPS endpoint for its application. Which Cloud Run resource fits?',
+ ('A team needs an autoscaling HTTPS endpoint for its app. Which Cloud Run resource fits?',
   ['Job', 'Worker pool', 'Instance', 'Service'],
-  'A Cloud Run service provides a reliable HTTPS endpoint with request-driven scaling. A Cloud Run instance '
-  'is a singleton runtime rather than a horizontally scaling service.',
+  'A Cloud Run service gives an HTTPS endpoint that scales with requests. An instance is a single running '
+  'copy, not a scaling service.',
   'cloudrun',
   'Services versus instances; autoscaling'),
- ('A scheduled Cloud Run workload must process a file batch and then exit. Which resource fits?',
+ ('A scheduled Cloud Run task must process a batch of files and then stop. Which resource fits?',
   ['Job', 'Service', 'Worker pool', 'Instance'],
-  'Cloud Run jobs execute work and finish when that work is complete. A job can be scheduled and can divide '
-  'independent work into tasks; request-serving and continuously running resources address different '
-  'execution patterns.',
+  'Cloud Run jobs run work and stop when it is done, and they can run on a schedule. Services and worker '
+  'pools keep running to serve or process work.',
   'cloudrun',
   'Cloud Run jobs; When to use Cloud Run jobs'),
- ('A developer wants JavaScript automation using built-in Gmail and Calendar libraries. Which tool is '
-  'designed for that workflow?',
+ ('A developer wants to automate Gmail and Calendar with JavaScript and built-in libraries. Which tool fits?',
   ['AppSheet', 'Apps Script', 'Model Registry', 'Cloud SQL'],
-  'Apps Script provides JavaScript and built-in libraries for Workspace services. AppSheet is a no-code '
-  'application tool, while the other services manage models or relational data.',
+  'Apps Script uses JavaScript with built-in libraries for Workspace apps. AppSheet is a no-code app '
+  'builder, and the others manage models or databases.',
   'appscript',
   'Apps Script overview'),
- ('A business team wants forms and workflow logic without writing application code. Which tool is the '
-  'closest fit?',
+ ('A business team wants forms and workflows without writing code. Which tool fits best?',
   ['Apps Script', 'Cloud Run', 'AppSheet', 'Custom training'],
-  'AppSheet supports no-code applications and automations, including forms and workflow logic. Apps Script '
-  'and Cloud Run are code-oriented tools.',
+  'AppSheet builds no-code apps and automations, including forms and workflow logic. Apps Script and Cloud '
+  'Run need code.',
   'appsheet',
   'No-code applications; capture data; workflow logic'),
- ('A retrieval pipeline needs a bucket of original PDF files. Which storage product directly supplies that '
-  'object store?',
+ ('A retrieval pipeline needs a bucket to hold the original PDF files. Which product fits?',
   ['Cloud SQL', 'Model Registry', 'Feature Store', 'Cloud Storage'],
-  'Cloud Storage stores objects in buckets and can hold source documents. Relational databases, model '
-  'registries and feature services organize different kinds of resources.',
+  'Cloud Storage keeps files as objects in buckets, so it can hold source documents. Cloud SQL holds tables, '
+  'and the others manage models or features.',
   'storage',
   'Objects stored in buckets'),
- ('An application needs managed PostgreSQL tables for business records. Which Google Cloud service fits this '
-  'relational requirement?',
+ ('An app needs managed PostgreSQL tables for business records. Which Google Cloud service fits?',
   ['Cloud SQL', 'Cloud Storage', 'Model Garden', 'Cloud Text-to-Speech'],
-  'Cloud SQL is a managed relational database service supporting PostgreSQL, MySQL and SQL Server. Cloud '
-  'Storage is an object store rather than a managed PostgreSQL database.',
+  'Cloud SQL is a managed database for PostgreSQL, MySQL and SQL Server. Cloud Storage holds files as '
+  'objects, not database tables.',
   'cloudsql',
   'Cloud SQL overview'),
- ('A factory runs visual inspection on a server beside its production line. Which deployment pattern is '
-  'illustrated?',
+ ('A factory runs visual inspection on a server next to its production line. What kind of deployment is '
+  'this?',
   ['Hybrid-cloud deployment', 'Edge deployment', 'Multicloud deployment', 'Serverless deployment'],
-  'Edge deployment places processing close to where activity and data originate. The location described '
-  'establishes an edge pattern; it does not establish multiple clouds or provider-managed serverless '
-  'execution.',
+  'Edge deployment runs processing close to where the data is made. A server beside the line does not mean '
+  'multiple clouds or provider-run serverless code.',
   'study',
   'p6 AI on the edge'),
- ("Which Google model is designed for local generative-AI capabilities through Android's AICore service?",
+ ('Which Google model runs generative AI on Android devices through the AICore service?',
   ['Gemini Pro', 'Imagen', 'Gemini Nano', 'Veo'],
-  'Gemini Nano runs through AICore for on-device capabilities. This local operating model is the relevant '
-  'distinction from cloud-oriented image, video or larger model offerings.',
+  'Gemini Nano runs on the device through AICore. Imagen, Veo and Gemini Pro are cloud image, video and '
+  'larger model offerings.',
   'nano',
   'Gemini Nano and Android AICore'),
- ('A team has a compatible model and needs an efficient runtime across mobile and edge devices. Which tool '
-  'fits?',
+ ('A team has a compatible model and needs a fast runtime on mobile and edge devices. Which tool fits?',
   ['Model Registry', 'Agent Search', 'Cloud SQL', 'LiteRT'],
-  'LiteRT supports conversion, optimization and runtime execution for on-device AI across edge platforms. '
-  'The other products do not provide that local model runtime.',
+  'LiteRT converts, optimizes and runs models on-device across edge platforms. The other products do not run '
+  'models locally.',
   'litert',
   'Efficient conversion, runtime and optimization; cross-platform deployment'),
- ('Which type of computation is TPU hardware specifically designed to accelerate?',
+ ('What kind of math are TPUs built to speed up?',
   ['Large matrix operations',
    'Network packet forwarding',
-   'Relational index lookups',
-   'General-purpose file compression'],
-  'TPUs are designed for large matrix operations central to machine learning. Other compute-intensive '
-  'operations do not define this accelerator specialization.',
+   'Database index lookups',
+   'General file compression'],
+  'TPUs are built for the large matrix operations at the heart of machine learning. Other heavy tasks are '
+  'not what they were designed for.',
   'hypercomputer',
   'Performance-optimized infrastructure: TPUs'),
  ('What does AI Hypercomputer goodput measure?',
-  ['Peak advertised accelerator capacity',
-   'Actual productive machine-learning work',
-   'Total provisioned storage capacity',
-   'Time spent on system overhead'],
-  'Goodput concerns actual machine-learning productivity. Scheduling and runtime improvements aim to spend '
-  'more accelerator time on useful computation and less on overhead, rather than merely maximizing '
-  'advertised capacity.',
+  ['Peak advertised accelerator speed',
+   'Useful ML work actually done',
+   'Total storage provisioned',
+   'Time lost to system overhead'],
+  'Goodput is the useful machine-learning work actually done. Better scheduling and runtimes aim to spend '
+  'more accelerator time on real work and less on overhead.',
   'hypercomputer',
   'System architecture; Benefits: High performance and goodput'),
- ('When using a supported Cloud Run source deployment, what happens to the submitted application code?',
-  ['A virtual machine image is built for the deployment',
-   'A function definition replaces every application endpoint',
-   'A container image is built for the deployment',
-   'A Kubernetes cluster is provisioned for the application'],
-  'Cloud Run can build a container image from source code in supported languages and deploy it. Source '
-  'deployment removes the requirement to supply a prebuilt container image; it does not convert the '
-  'application into a virtual machine or require provisioning a Kubernetes cluster.',
+ ('With Cloud Run source deployment, what happens to the code you submit?',
+  ['It is built into a VM image',
+   'Each endpoint becomes a function',
+   'It is built into a container image',
+   'Kubernetes cluster is set up for it'],
+  'For supported languages, Cloud Run builds a container image from your source and deploys it, so you need '
+  'no prebuilt image. It does not make a VM or need a Kubernetes cluster.',
   'cloudrun',
   'What is Cloud Run? source-based deployment'),
- ('Which responsibility primarily moves to the provider when a team uses cloud infrastructure?',
-  ["Choosing the model's business objective",
-   'Reviewing the quality of generated answers',
-   'Deciding which staff may access application data',
-   'Operating the underlying physical hardware'],
-  'The cloud provider operates physical infrastructure. The application team retains responsibility for its '
-  'objectives, output quality and access decisions.',
+ ('Which job mostly shifts to the provider when a team uses cloud infrastructure?',
+  ["Setting the model's business goal",
+   'Checking the quality of answers',
+   'Deciding who can access app data',
+   'Running the physical hardware'],
+  'The cloud provider runs the physical hardware. The team still owns its goals, output quality and access '
+  'decisions.',
   'cloud-benefits',
   'On-demand infrastructure and physical hardware maintenance'),
- ('An organization denies access to a model; its project defines no local model policy. What applies?',
-  ["The organization's denial remains effective",
-   'The project allows access under its default',
-   'The denial applies only to organization-level users',
-   'The project must repeat the denial to activate it'],
-  'An organization policy can apply through the resource hierarchy. The allow-all default applies only when '
-  'no policy is set or inherited, so an inherited denial remains relevant.',
+ ('An organization blocks a model, and its project has no model policy of its own. What applies?',
+  ["Organization's block still applies",
+   'Project allows it by default',
+   'Block covers only organization users',
+   'Project must repeat the block'],
+  'Organization policies pass down the resource hierarchy. The allow-all default applies only when no policy '
+  'is set or inherited, so the inherited block still applies.',
   'orgmodels',
   'Policy evaluations; default when no policy set or inherited'),
- ('A team repeats the same multi-step ML workflow for each release. Which platform capability automates that '
-  'sequence?',
+ ('A team runs the same multi-step ML workflow for every release. Which platform feature automates it?',
   ['Model Registry', 'Agent Platform Pipelines', 'Agent Search', 'Cloud Translation'],
-  'Agent Platform Pipelines automate ML tasks and workflows. Registry versioning records artifacts, while '
-  'search and translation address different functions.',
+  'Agent Platform Pipelines automate ML tasks and workflows. Model Registry records versions, and search and '
+  'translation do other jobs.',
   'study',
   'p9 automate with Agent Platform Pipelines'),
- ('A model policy permits prediction but must restrict further training. Which model action should it '
-  'control?',
+ ('A model policy must allow predictions but block more training. Which action should it block?',
   ['predict', 'deploy', 'tune', 'search'],
-  'The tune action controls whether users can tune a model. Predict controls inference, and deploy concerns '
+  'The tune action controls whether users can tune a model. Predict covers inference, and deploy covers '
   'deploying models without a managed API.',
   'orgmodels',
   'Model actions: predict, deploy, tune'),
- ('Who handles model-specific support for a self-deployed offering licensed through Cloud Marketplace?',
+ ('Who gives model-specific support for a self-deployed model licensed through Cloud Marketplace?',
   ['Google Cloud platform support',
    'Cloud Marketplace support',
-   'The Model Garden community forum',
-   'The publisher listed on its model card'],
-  'For model-specific issues, Google directs customers to the partner and provides its support contact '
-  'information in the Model Garden card. This differs from platform or purchasing support.',
+   'Model Garden community forum',
+   'Publisher named on its model card'],
+  'For model-specific issues, Google sends customers to the partner, whose support contact is on the Model '
+  'Garden card. Platform and purchase support cover other issues.',
   'open-models',
   'Considerations: support provided directly by partner')]

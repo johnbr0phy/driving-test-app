@@ -11,7 +11,13 @@ sees the key on the same line as the options, and "I answered before looking"
 cannot be checked (in Nov 2026 every such review reported 200 of 200).
 
 The reviewer writes <outdir>/rev/answers.json:
-    {"Q001": {"pick": "B", "conf": "high|med|low", "note": "why, if the item looks flawed"}}
+    {"Q001": {"pick": "B", "conf": "high|med|low", "read": "ok|reread",
+              "note": "why, if the item looks flawed or needed a reread"}}
+
+`read` is "reread" when the stem or an option needed a second read to understand:
+abstract or category-label wording ("Which landscape component is that algorithm?").
+Every reread item is rewritten in plain words before the bank ships, like a
+disagreement (.claude/skills/exam-bank/references/plain-language.md).
 
 `score` prints the agreement and every disagreement with the full item, the key and
 the reviewer's note. Each disagreement is settled against the exam's sources.md:
@@ -64,6 +70,9 @@ def score(out):
     flagged = [i for i in key if i in ans and ans[i].get("note") and i not in wrong]
     if flagged:
         print(f"\nnotes on items answered as keyed: {', '.join(key[i]['qid'] for i in flagged)}")
+    reread = [i for i in key if i in ans and ans[i].get("read") == "reread"]
+    print(f"\nreread (rewrite in plain words): {len(reread)}"
+          + (": " + ", ".join(key[i]["qid"] for i in reread) if reread else ""))
     return 0
 
 

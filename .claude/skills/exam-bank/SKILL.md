@@ -116,6 +116,16 @@ nearest existing banks before you finish (`python3 -I tools/check_stem_length.py
 Nov 2026 batch ran 20 to 26 words, 40% over its peers, and read as wordy. CI fails a new bank
 whose median is over 20 words (`--all --baseline tools/stem_length_baseline.json`).
 
+**Plain words.** A learner understands every stem and option on the first read. Ask directly
+("What does loss measure?"), not by category label ("Which landscape component is that
+algorithm?", "What distinguishes X?", "Which pairing best matches?"). Options name a thing or an
+action, not a nominalised category ("Rotated copies of photos", not "Creation of transformed image
+variants"; never "Whether arithmetic differences express a quantity"). Keep the exam's own terms;
+cut the abstract filler around them. When a cue, echo or length check fails, fix it by changing the
+distractors, never by making the wording more abstract: that is how the genaileader bank passed
+every check and still read like riddles (Dec 2026). Full rules and examples:
+`references/plain-language.md`; `python3 -I tools/check_plain_language.py <bank>` warns.
+
 Spread key lengths over all four ranks. Trimming the key just under one distractor to pass the
 key-longest rule only moves the tell: "pick the second-longest option" scored 50% on PALS and
 SHRM-CP in Nov 2026. `python3 -I tools/check_length_rank.py <bank>` must show no rank over 40%
@@ -297,6 +307,10 @@ problems: spawn a reviewer agent with the bank and the source outline and ask fo
 do the read yourself in a separate step after a break from writing, recomputing every number and
 asking of each item "could a well-prepared candidate defend a different option?". Apply the fixes
 and validate again.
+
+The blind reviewer also tags each item `read: ok|reread` (see the `tools/blind_answers.py`
+docstring): "reread" when the stem or an option needed a second read. `score` lists them, and
+every reread item is rewritten in plain words before the bank ships, like a disagreement.
 
 Ask the reviewer for an **options-only pass** too, with `tools/options_only.py`: `make` writes a
 blind file (stems, keys and categories removed, items and options shuffled with a fresh seed,

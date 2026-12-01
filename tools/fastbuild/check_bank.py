@@ -125,6 +125,7 @@ if ok:
     ok &= run("validate", py + [".claude/skills/exam-bank/scripts/validate_bank.py", bank] + pools)
     ok &= run("length rank", py + ["tools/check_length_rank.py", bank])
     ok &= run("stem length", py + ["tools/check_stem_length.py", bank])
+    run("plain language (warning)", py + ["tools/check_plain_language.py", bank])
     ok &= run("sources", py + ["tools/check_sources.py", spec["id"]])
     ok &= spread_check(bank)
     ok &= repeat_check(bank)

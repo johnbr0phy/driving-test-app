@@ -239,6 +239,13 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sghiFinancing: "Healthcare Financing & Subsidies",
+    sghiMsl: "MediShield Life",
+    sghiIsp: "Integrated Shield Plans",
+    sghiLtc: "CareShield Life & ElderShield",
+    sghiDisc: "Disclosure to Policy Owners",
+    sghiAdv: "Advice, Needs Analysis & Switching",
+    sghiReg: "Marketing Rules & Representative Requirements",
     s3Fut: "Futures Contracts & Terminology",
     s3Mar: "Margin, Limits & Delivery",
     s3Ord: "Orders & Price Analysis",

@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sghi: {
+    answer:
+      "The CMFAS Health Insurance (HI) module is the Singapore College of Insurance exam that MAS Notice 117 requires of insurance agents, brokers and financial adviser representatives who advise on or arrange health insurance products. It has 50 multiple-choice questions, a 70% pass mark and 1 hour 15 minutes, and it is a closed-book computer screen exam in English.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "Closed-book computer screen exam, English" },
+      { label: "Run by", value: "Singapore College of Insurance (SCI)" },
+      { label: "Resits", value: "No limit on the number of attempts" },
+    ],
+    basedOn: "SCI's Health Insurance (HI) module exam details page and MAS Notice 117, checked December 2026",
+    source: { name: "SCI: Health Insurance (HI) module exam details", url: "https://www.scicollege.org.sg/Exam/ExamDetails/HI" },
+  },
   series3: {
     answer:
       "The Series 3 is the National Commodity Futures Examination (NCFE), an NFA proficiency exam administered by FINRA. It has 120 scored true/false and multiple-choice questions, plus 5 unscored experimental questions, in 2 hours 30 minutes. A candidate must score 70% on both parts, market knowledge and regulations, to pass.",

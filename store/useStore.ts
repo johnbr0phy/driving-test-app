@@ -1322,15 +1322,29 @@ export const useStore = create<AppState>()(
           }
           const toWrite = fitted.payload;
           sizes = { payloadBytes: fitted.before, writtenBytes: fitted.after, testsTrimmed: fitted.testsTrimmed, historyDropped: fitted.historyDropped };
-          await runTransaction(db, async (transaction) => {
-            const remote = await transaction.get(userRef);
-            assertMcpProgressRevision(userId, 'catalog', remote.data());
-            // A newer snapshot from this page is already on the account: this
-            // one is older and must not replace it.
-            if (seq < savedSeq) return;
-            if (remote.exists()) transaction.update(userRef, toWrite);
-            else transaction.set(userRef, { ...toWrite, createdAt: new Date().toISOString() }, { merge: true });
-          });
+          // The SDK already retries a transaction a few times; when something
+          // else (another tab or device, a server write) keeps changing the
+          // document the whole save can still fail with failed-precondition or
+          // aborted (Dec 1, 2026). Those are momentary: try again after a pause
+          // before counting it as a failed save. Other errors are not retried.
+          for (let attempt = 1; ; attempt++) {
+            try {
+              await runTransaction(db, async (transaction) => {
+                const remote = await transaction.get(userRef);
+                assertMcpProgressRevision(userId, 'catalog', remote.data());
+                // A newer snapshot from this page is already on the account: this
+                // one is older and must not replace it.
+                if (seq < savedSeq) return;
+                if (remote.exists()) transaction.update(userRef, toWrite);
+                else transaction.set(userRef, { ...toWrite, createdAt: new Date().toISOString() }, { merge: true });
+              });
+              break;
+            } catch (error) {
+              const code = (error as { code?: unknown } | null)?.code;
+              if (attempt >= 3 || (code !== 'failed-precondition' && code !== 'aborted')) throw error;
+              await new Promise((resolve) => setTimeout(resolve, attempt * 700));
+            }
+          }
           savedSeq = Math.max(savedSeq, seq);
           if (get().userId === userId && get().syncFailures !== 0) set({ syncFailures: 0 });
         } catch (error) {

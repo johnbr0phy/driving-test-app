@@ -18,6 +18,7 @@ try {
     };
     if (request === '@/lib/testGenerator') return { getQuestionsData:()=>[1,2,3].map(n=>({questionId:`U-${n}`})) };
     if (request === '@/lib/server/classQuestions') return { classQuestionLookup:()=>()=>({question:'Question?',options:['Yes','No'],answer:'Yes',explanation:'Because.'}) };
+    if (request === '@/lib/server/classBanksAll') return {};
     return original.call(this,request,parent,main);
   };
   ({ GET }=require('../app/api/cron/exit-question/route.ts'));

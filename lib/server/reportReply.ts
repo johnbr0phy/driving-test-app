@@ -5,6 +5,7 @@ import { reportReplyEmail, reportReplySubject } from "@/lib/email-templates";
 import { voiceFor } from "@/lib/email-voice";
 import { reportReplyCopy } from "@/lib/reportReplyCopy";
 import { classQuestionLookup } from "@/lib/server/classQuestions";
+import "@/lib/server/classBanksAll"; // cron path: needs every bank
 
 // Emails the student who reported a question once it is settled, either way
 // ("fixed" or the key is "right"). Sent by /api/cron/report-replies after the

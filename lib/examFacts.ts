@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  series3: {
+    answer:
+      "The Series 3 is the National Commodity Futures Examination (NCFE), an NFA proficiency exam administered by FINRA. It has 120 scored true/false and multiple-choice questions, plus 5 unscored experimental questions, in 2 hours 30 minutes. A candidate must score 70% on both parts, market knowledge and regulations, to pass.",
+    rows: [
+      { label: "Questions", value: "120 scored, plus 5 experimental" },
+      { label: "Time", value: "2 hours 30 minutes" },
+      { label: "Pass mark", value: "70% on each of two parts" },
+      { label: "Parts", value: "Market knowledge and U.S. regulations" },
+      { label: "Who needs it", value: "Most futures associated persons" },
+    ],
+    basedOn: "the NFA study outlines page for proficiency exams and the FINRA Series 3 exam page, checked December 2026",
+    source: { name: "NFA: Study Outlines for Industry Examinations", url: "https://www.nfa.futures.org/registration-membership/study-outlines/index.html" },
+  },
   series79: {
     answer:
       "The Series 79 is FINRA's Investment Banking Representative exam. It has 75 scored multiple-choice questions, plus 5 unscored pretest questions, in 2 hours 30 minutes, with a passing score of 73. Together with the Securities Industry Essentials (SIE) exam, a corequisite, it qualifies a person to advise on or facilitate debt or equity offerings and mergers and acquisitions. Candidates must be sponsored by a FINRA member firm, and almost half of the questions cover the collection, analysis and evaluation of data.",

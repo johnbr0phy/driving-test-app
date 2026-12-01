@@ -1,0 +1,297 @@
+{
+  "id": "series3",
+  "stateCode": "SERIES3",
+  "idBase": "auto",
+  "slug": "/series-3",
+  "landingPath": "/series-3-practice-test",
+  "bankFile": "data/series-3-questions.json",
+  "sourcesDir": "tools/next100/series3",
+  "name": "Series 3 National Commodity Futures Practice Test",
+  "shortName": "Series 3",
+  "examLabel": "Series 3 exam",
+  "fullName": "NFA Series 3 National Commodity Futures Examination",
+  "questionIdPrefix": "SERIES3-",
+  "icon": "calculator",
+  "passPct": 70,
+  "blueprintComment": "NFA Series 3 study outline (nfa.futures.org study outlines page, checked 2026-12-01): 120 scored true/false and multiple-choice questions plus 5 unscored experimental ones, 2 hours 30 minutes, 70% required on both parts (Part 1 market knowledge, Part 2 U.S. regulations). NFA does not publish a count per topic, so the split is Tigertest's own, set from the depth of the outline. Market knowledge 30 of 50: futures terminology 4, margin, limits and delivery 5, orders and price analysis 4, hedging and basis 5, spreads 3, speculating calculations 3, options 6. Regulations 20 of 50: registration and discipline 4, customer accounts and AML 4, FCM and IB rules 5, CPO and CTA rules 4, promotional material 3.",
+  "categories": [
+    {
+      "key": "s3Fut",
+      "label": "Futures Contracts & Terminology",
+      "perTest": 4,
+      "segment": "FUT"
+    },
+    {
+      "key": "s3Mar",
+      "label": "Margin, Limits & Delivery",
+      "perTest": 5,
+      "segment": "MAR"
+    },
+    {
+      "key": "s3Ord",
+      "label": "Orders & Price Analysis",
+      "perTest": 4,
+      "segment": "ORD"
+    },
+    {
+      "key": "s3Hed",
+      "label": "Hedging & Basis",
+      "perTest": 5,
+      "segment": "HED"
+    },
+    {
+      "key": "s3Spr",
+      "label": "Spreads",
+      "perTest": 3,
+      "segment": "SPR"
+    },
+    {
+      "key": "s3Spc",
+      "label": "Speculating & Profit Calculations",
+      "perTest": 3,
+      "segment": "SPC"
+    },
+    {
+      "key": "s3Opt",
+      "label": "Options Strategies",
+      "perTest": 6,
+      "segment": "OPT"
+    },
+    {
+      "key": "s3Reg",
+      "label": "Registration, NFA & Discipline",
+      "perTest": 4,
+      "segment": "REG"
+    },
+    {
+      "key": "s3Acc",
+      "label": "Customer Accounts & AML",
+      "perTest": 4,
+      "segment": "ACC"
+    },
+    {
+      "key": "s3Fcm",
+      "label": "FCM & IB Rules",
+      "perTest": 5,
+      "segment": "FCM"
+    },
+    {
+      "key": "s3Cpo",
+      "label": "CPO & CTA Rules",
+      "perTest": 4,
+      "segment": "CPO"
+    },
+    {
+      "key": "s3Pro",
+      "label": "Promotional Material",
+      "perTest": 3,
+      "segment": "PRO"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Futures Basics & Margin",
+      "categories": [
+        "s3Fut",
+        "s3Mar"
+      ]
+    },
+    {
+      "name": "Orders, Analysis & Hedging",
+      "categories": [
+        "s3Ord",
+        "s3Hed"
+      ]
+    },
+    {
+      "name": "Spreads, Speculation & Options",
+      "categories": [
+        "s3Spr",
+        "s3Spc",
+        "s3Opt"
+      ]
+    },
+    {
+      "name": "Registration, Accounts & Promotion",
+      "categories": [
+        "s3Reg",
+        "s3Acc",
+        "s3Pro"
+      ]
+    },
+    {
+      "name": "FCM, IB, CPO & CTA Rules",
+      "categories": [
+        "s3Fcm",
+        "s3Cpo"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Series 3 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the NFA Series 3 study outline, from futures terminology, margin and hedging to options, registration, account rules and promotional material. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the Series 3 outline, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Futures Basics & Margin.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your Series 3 exam."
+    ],
+    "sourceLine": "Based on the NFA Series 3 study outline, NFA regulatory guides, CFTC regulations and the CFTC glossary. Original questions; rules change, so check current text before you rely on a figure."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 268,
+    "saturation": 50,
+    "lightness": 10,
+    "comment": "Series 3 National Commodity Futures theme: deep violet, a free hue slot among the securities and futures exams"
+  },
+  "mascot": "series7",
+  "catalog": {
+    "blurb": "Practice for the NFA Series 3 National Commodity Futures exam: futures terminology, margin and settlement, orders, hedging and basis math, spreads, options strategies, registration, customer account rules, FCM and IB duties, CPO and CTA disclosure and promotional material, with the 70% pass mark.",
+    "org": "NFA · National Commodity Futures Examination",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "series 3 exam national commodity futures examination ncfe nfa series 3 commodity futures license futures broker exam commodities license futures associated person exam nfa proficiency exam commodity trading exam series 3 study guide futures ap exam",
+    "searchCases": [
+      [
+        "series 3",
+        "US"
+      ],
+      [
+        "national commodity futures exam",
+        "US"
+      ],
+      [
+        "nfa series 3",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": null,
+  "facts": {
+    "answer": "The Series 3 is the National Commodity Futures Examination (NCFE), an NFA proficiency exam administered by FINRA. It has 120 scored true/false and multiple-choice questions, plus 5 unscored experimental questions, in 2 hours 30 minutes. A candidate must score 70% on both parts, market knowledge and regulations, to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "120 scored, plus 5 experimental"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours 30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% on each of two parts"
+      },
+      {
+        "label": "Parts",
+        "value": "Market knowledge and U.S. regulations"
+      },
+      {
+        "label": "Who needs it",
+        "value": "Most futures associated persons"
+      }
+    ],
+    "basedOn": "the NFA study outlines page for proficiency exams and the FINRA Series 3 exam page, checked December 2026",
+    "source": {
+      "name": "NFA: Study Outlines for Industry Examinations",
+      "url": "https://www.nfa.futures.org/registration-membership/study-outlines/index.html"
+    }
+  },
+  "landing": {
+    "title": "Free Series 3 National Commodity Futures Practice Test 2026 - NFA Prep",
+    "metaDescription": "Series 3 practice: 200 original questions on futures markets, margin, hedging, options, NFA rules, CPO and CTA disclosure and promotional material. Start free.",
+    "description": "Practice for the NFA Series 3 National Commodity Futures Examination: 200 original questions across the NFA study outline, from futures terminology, margin, price limits and delivery to orders, hedging and basis calculations, spreads and options strategies, then registration, customer account and discretionary rules, FCM and IB duties, CPO and CTA disclosure and promotional material. Four 50-question tests with the 70% pass mark and an explanation on every question.",
+    "keywords": "Series 3 practice test, Series 3 exam questions, National Commodity Futures Examination, NFA Series 3 study guide, futures license exam, commodity futures practice exam 2026, NCFE practice test",
+    "currency": "USD",
+    "subtitle": "200 Series 3 questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Series 3 practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Covers market knowledge and U.S. regulations",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Futures Basics & Margin to FCM, IB, CPO & CTA Rules. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that cover the NFA Series 3 study outline, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NFA Series 3 Study Outline",
+    "blueprintIntro": "NFA publishes the major subject areas of the Series 3 in two parts, market knowledge and regulations, but not a count of questions for each topic. The practice tests here cover every area in the outline and give the market side, with its hedging, basis and options arithmetic, the larger share.",
+    "contentAreas": [
+      {
+        "name": "Futures trading theory and terminology",
+        "weight": "Part 1"
+      },
+      {
+        "name": "Futures margins, price limits, settlement and delivery",
+        "weight": "Part 1"
+      },
+      {
+        "name": "Types of orders, customer accounts and price analysis",
+        "weight": "Part 1"
+      },
+      {
+        "name": "Hedging and basis calculations",
+        "weight": "Part 1"
+      },
+      {
+        "name": "Spreading and speculating in futures",
+        "weight": "Part 1"
+      },
+      {
+        "name": "Option hedging, speculating and spreading",
+        "weight": "Part 1"
+      },
+      {
+        "name": "Regulations: registration, accounts, FCM and IB, CPO and CTA, promotion, discipline",
+        "weight": "Part 2"
+      }
+    ],
+    "studyHeading": "How to Pass the Series 3 Exam",
+    "studyTips": [
+      {
+        "title": "Practise the arithmetic",
+        "body": "Basis, net hedge price, spread results, margin calls and option breakevens all appear as short calculations. Work each by hand until the steps are automatic, and keep the sign of the basis straight: cash minus futures."
+      },
+      {
+        "title": "Know the registration categories",
+        "body": "Be able to tell an FCM, IB, CPO, CTA, floor broker and associated person apart by what each does with orders, customer money and advice. Many regulation questions turn on which category a rule applies to."
+      },
+      {
+        "title": "Learn the numbers the rules fix",
+        "body": "Record retention, report deadlines, notice periods and disclosure document timing are fixed figures. Build a one-page list of each period and who it applies to, then test yourself on it."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Because the real exam needs 70% on both parts, aim for 80% or better on market knowledge and on regulations separately before you book."
+      }
+    ],
+    "faqHeading": "Series 3 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the Series 3 exam?",
+        "a": "NFA requires 70 percent on both parts of the exam, market knowledge and regulations, so a strong score on one part cannot make up for a weak score on the other. The exam has 120 scored questions plus 5 unscored experimental ones, mixing true/false and multiple choice, and candidates have 2 hours 30 minutes. Tigertest practice questions are all multiple choice."
+      },
+      {
+        "q": "What does the Series 3 cover?",
+        "a": "NFA's study outline lists futures theory and terminology, margins, price limits, settlement and delivery, types of orders and price analysis, hedging and basis calculations, spreading, speculating and option strategies in Part 1, then registration, account opening, FCM and IB rules, CPO and CTA rules, promotional material and NFA discipline in Part 2. NFA says the outline is a general listing, not every possible question."
+      },
+      {
+        "q": "Who has to take the Series 3?",
+        "a": "NFA Registration Rule 401 requires most individuals applying for NFA membership or registration as an associated person of a futures commission merchant, introducing broker, commodity pool operator or commodity trading advisor to pass it, unless an exception applies, such as a recent pass or a floor broker registration. NFA lists alternatives such as the Series 31 for some securities representatives, so check which applies to you."
+      },
+      {
+        "q": "Are these the real Series 3 questions?",
+        "a": "No. Every question here is written by Tigertest from the published NFA study outline, NFA regulatory guides, CFTC regulations and the CFTC glossary, so it covers the same topics without copying the exam. Tigertest is not affiliated with NFA, FINRA or the CFTC. Rules and guides change, so check current NFA and CFTC text before you rely on a figure."
+      },
+      {
+        "q": "Is the Series 3 taken at a test center?",
+        "a": "FINRA's Series 3 page says NFA exams must be taken in a test center, with remote testing considered only for people who live more than 150 miles from a center or who face certain health risks. Enrollment, scheduling and the exam fee are handled through FINRA, and waiting periods apply after a failed attempt, so confirm the current details on the NFA and FINRA pages."
+      }
+    ],
+    "ctaHeading": "Ready to Pass the Series 3?",
+    "ctaText": "Start for free. No account required. 200 questions across market knowledge and regulations."
+  },
+  "buildCommand": "python3 tools/fastbuild/build_bank.py tools/next100/series3"
+}

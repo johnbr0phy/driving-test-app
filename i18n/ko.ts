@@ -241,6 +241,18 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    s3Fut: "Futures Contracts & Terminology",
+    s3Mar: "Margin, Limits & Delivery",
+    s3Ord: "Orders & Price Analysis",
+    s3Hed: "Hedging & Basis",
+    s3Spr: "Spreads",
+    s3Spc: "Speculating & Profit Calculations",
+    s3Opt: "Options Strategies",
+    s3Reg: "Registration, NFA & Discipline",
+    s3Acc: "Customer Accounts & AML",
+    s3Fcm: "FCM & IB Rules",
+    s3Cpo: "CPO & CTA Rules",
+    s3Pro: "Promotional Material",
     s79Data: "Collection of Data and Research Rules",
     s79Fin: "Financial Analysis & Valuation",
     s79Dd: "Due Diligence & Liability",

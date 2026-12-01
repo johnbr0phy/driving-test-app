@@ -464,3 +464,4 @@ import "./ardmsspi";
 import "./rncob";
 import "./nscacscs";
 import "./series79";
+import "./series3";

@@ -463,3 +463,4 @@ import "./nzsitesafe";
 import "./ardmsspi";
 import "./rncob";
 import "./nscacscs";
+import "./series79";

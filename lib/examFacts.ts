@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  series79: {
+    answer:
+      "The Series 79 is FINRA's Investment Banking Representative exam. It has 75 scored multiple-choice questions, plus 5 unscored pretest questions, in 2 hours 30 minutes, with a passing score of 73. Together with the Securities Industry Essentials (SIE) exam, a corequisite, it qualifies a person to advise on or facilitate debt or equity offerings and mergers and acquisitions. Candidates must be sponsored by a FINRA member firm, and almost half of the questions cover the collection, analysis and evaluation of data.",
+    rows: [
+      { label: "Questions", value: "75 scored, plus 5 unscored" },
+      { label: "Time", value: "2 hours 30 minutes" },
+      { label: "Passing score", value: "73" },
+      { label: "Corequisite", value: "SIE exam" },
+      { label: "Eligibility", value: "Sponsored by a FINRA member firm" },
+      { label: "Largest function", value: "Data collection, analysis and evaluation, 49%" },
+      { label: "Run by", value: "FINRA" },
+    ],
+    basedOn: "FINRA's Series 79 exam page and content outline, checked December 2026",
+    source: { name: "FINRA: Series 79 Exam", url: "https://www.finra.org/registration-exams-ce/qualification-exams/series79" },
+  },
   nscacscs: {
     answer:
       "The NSCA CSCS exam has two sections. Scientific Foundations has 80 scored and 15 non-scored multiple-choice questions. Practical/Applied has 110 scored and 15 non-scored questions, 30 to 40 of them video or image based. You pass each section with a scaled score of 70 or higher.",

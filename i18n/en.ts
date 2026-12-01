@@ -239,6 +239,15 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    s79Data: "Collection of Data and Research Rules",
+    s79Fin: "Financial Analysis & Valuation",
+    s79Dd: "Due Diligence & Liability",
+    s79Public: "Public Offerings & Registration",
+    s79Synd: "Syndicate, Regulation M & Distribution",
+    s79Exempt: "Exempt Offerings & Private Placements",
+    s79Ma: "M&A and Fairness Opinions",
+    s79Tender: "Tender Offers",
+    s79Restr: "Restructuring & Bankruptcy",
     nscsExercise: "Exercise Sciences",
     nscsPsych: "Sport Psychology",
     nscsNutrition: "Nutrition",

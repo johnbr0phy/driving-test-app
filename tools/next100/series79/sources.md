@@ -1,0 +1,101 @@
+# Series 79 (FINRA Investment Banking Representative) bank sources
+
+All 200 questions are original, written by Tigertest from the published content outline and the
+primary law and rules below. No official, sample, past or commercial questions were read or reworded.
+Section tags (S1 to S10) are the first token of the tag in the fifth field of each question.
+
+Fetched 2026-12-01.
+
+## S1. Content outline (owner: FINRA)
+- FINRA, Investment Banking Representative Qualification Exam (Series 79) Content Outline, (c) 2025 FINRA.
+  https://www.finra.org/sites/default/files/2025-10/Series_79_Content_Outline.pdf
+  fetched 2026-12-01. Three functions: F1 Collection, Analysis and Evaluation of Data 49% (37 of 75 items),
+  F2 Underwriting/New Financing Transactions, Types of Offerings and Registration of Securities 27% (20),
+  F3 Mergers and Acquisitions, Tender Offers and Financial Restructuring Transactions 24% (18). Task lists
+  1.1 to 1.3, 2.1 to 2.6 and 3.1 to 3.6 and the rule lists under each are the scope of the bank. The outline
+  does not weight the sub-sections, so the split inside each function is Tigertest's own.
+
+## S2. Exam format (owner page)
+- FINRA, Series 79 Investment Banking Representative Exam page.
+  https://www.finra.org/registration-exams-ce/qualification-exams/series79
+  fetched 2026-12-01. "At a glance": 75 multiple-choice items (plus 5 unscored pretest items), 2 hours 30
+  minutes, passing score 73, corequisite SIE, effective 11/2009 to present. The page lists the cost as
+  $395, which is not used in any copy. Format facts go in the facts, landing and FAQ copy only, never in
+  questions. The page announces shorter retake waiting periods from January 19, 2027, which copy does not
+  state.
+
+## S3. Securities Act of 1933 (statute, govinfo.gov U.S. Code 2023 edition)
+- Sections 2(a)(11) (underwriter) and 2(a)(19) (emerging growth company): 15 U.S.C. 77b.
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77b.htm
+- Section 4 (exempted transactions, including dealer delivery periods of 40 and 90 days): 15 U.S.C. 77d.
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77d.htm
+- Section 5 (prohibitions, including 5(d) emerging growth company communications): 15 U.S.C. 77e.
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77e.htm
+- Section 11 (civil liabilities on a false registration statement): 15 U.S.C. 77k.
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77k.htm
+- Section 12 (civil liabilities arising in connection with prospectuses): 15 U.S.C. 77l.
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2A-subchapI-sec77l.htm
+- Section 18 (state preemption, covered securities): 15 U.S.C. 77r (read for scope only).
+  All fetched 2026-12-01.
+
+## S4. Securities Act rules (eCFR, 17 CFR Part 230, current text, fetched 2026-12-01)
+- Rules 134, 135, 144, 144A, 145, 147, 147A, 163, 163A, 164, 165, 172, 174, 176, 251, 405, 415, 424, 425, 430A,
+  433, 460, 501, 502, 503, 504, 506, 901 to 904 (Regulation S).
+  https://www.ecfr.gov/current/title-17/part-230 (each section read through the eCFR renderer API
+  https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-17?part=230&section=230.<n>).
+  Used for the Regulation D conditions, accredited investor definition, resale rules, Regulation S
+  distribution compliance periods, Regulation A tier limit, free writing prospectus rules, shelf and
+  prospectus filing timing, WKSI and ineligible issuer definitions.
+
+## S5. Exchange Act rules (eCFR, 17 CFR Part 240, fetched 2026-12-01)
+- Rules 10b-9, 13a-11, 13a-13, 13d-1, 13e-3, 13e-4, 14a-6, 14d-1, 14d-9, 14d-10, 14e-1, 14e-2, 14e-3, 14e-4,
+  14e-5, 15c2-4, 15c2-8, 16a-1, 17a-4 (same renderer API with part=240). Used for periodic and current report
+  forms, beneficial ownership schedules, insider threshold, proxy filing, tender offer timing and conduct,
+  money held in best-efforts offerings, preliminary prospectus delivery and record retention.
+- Section 12(g) registration thresholds: 15 U.S.C. 78l.
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap2B-sec78l.htm
+
+## S6. Regulation M and Regulation FD (eCFR, fetched 2026-12-01)
+- 17 CFR 242.100 to 242.105 (Regulation M, same renderer API with part=242) and 17 CFR 243.100 (Regulation FD,
+  part=243). Used for restricted periods, stabilizing, short selling before pricing and selective disclosure.
+
+## S7. FINRA rules (finra.org rulebook pages, fetched 2026-12-01)
+- Rules 2060, 2241, 2262, 2269, 4511, 5110, 5121, 5122, 5130, 5141, 5150, 5160, 5190, 6130, 11880.
+  https://www.finra.org/rules-guidance/rulebooks/finra-rules/<number>
+  Used for research and banking separation, quiet periods, new issue restrictions, underwriting
+  compensation lock-up and overallotment limit, fairness opinions, notices to FINRA, syndicate settlement.
+
+## S8. Financial statements (eCFR)
+- 17 CFR 210.5-02 (Regulation S-X, balance sheet captions) and 17 CFR 229.10(e) (Regulation S-K, non-GAAP
+  measures), fetched 2026-12-01. Used for current asset and liability captions and the rules on presenting
+  non-GAAP measures with GAAP measures and on items called nonrecurring.
+- Ratio and valuation formulas named in the outline (current ratio, margins, EPS, EBITDA, EV, multiples,
+  WACC, CAGR, accretion/dilution and so on) are arithmetic definitions. They are tagged "S1 outline 1.2"
+  and every number is recomputed in CHECKS. Where analysts define a term differently (EBITDA add-backs,
+  free cash flow, enterprise value components) the stem states the formula or the question is left out.
+
+## S9. Hart-Scott-Rodino Act
+- 15 U.S.C. 18a (govinfo.gov, 2023 edition).
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap1-sec18a.htm
+  fetched 2026-12-01. Waiting period of 30 days (15 days for cash tender offers) and the extension
+  rules; filings go to the FTC and the Assistant Attorney General. Filing fee thresholds are not used.
+
+## S10. Bankruptcy Code
+- 11 U.S.C. 363 (use, sale or lease of property) and 11 U.S.C. 1129 (confirmation of plan, including the
+  cram down standard in 1129(b)), govinfo.gov 2023 edition, fetched 2026-12-01.
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title11/html/USCODE-2023-title11-chap3-subchapIV-sec363.htm
+  https://www.govinfo.gov/content/pkg/USCODE-2023-title11/html/USCODE-2023-title11-chap11-subchapII-sec1129.htm
+  The order of claims by class (senior secured, junior secured, unsecured, mezzanine, preferred, common) is
+  the order the outline lists in 3.6.
+
+## Could not confirm from an official document
+- Form 8-K and 10-Q filing deadlines in days (only the rules naming the forms were read, not the forms).
+- Bring-down due diligence, stapled financing, spin-off versus split-off, IRS 338(h)(10) and 280G detail,
+  debtor in possession financing terms (outline names them; no primary text read), so no question rests
+  on their detail.
+- Sarbanes-Oxley text (the govinfo pages did not return the sections); only the section titles in the
+  outline are used.
+
+## Left out on purpose
+- Fees, thresholds that are indexed or change often (emerging growth company revenue cap, filing fee
+  rates), the filing fee and cost of the exam, pending rule changes, and state blue-sky rules.

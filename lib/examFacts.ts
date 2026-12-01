@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  rncob: {
+    answer:
+      "The RNC-OB exam is NCC's Inpatient Obstetric Nursing certification for registered nurses. It has 175 questions, of which 150 are scored, and three hours are allowed. Each real question has three answer options. NCC scores it against a fixed standard rather than a set percentage.",
+    rows: [
+      { label: "Questions", value: "175 (150 scored, rest pretest)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Scoring", value: "Criterion-referenced, no set percentage" },
+    ],
+    basedOn: "NCC's 2026 Candidate Guide for Inpatient Obstetric Nursing, checked December 2026",
+    source: { name: "NCC: Inpatient Obstetric Nursing exam details and candidate guide", url: "https://www.nccwebsite.org/certification-exams/details/2" },
+  },
   ardmsspi: {
     answer:
       "The ARDMS Sonography Principles and Instrumentation (SPI) exam is the ultrasound physics exam that sonographers pass as part of ARDMS credentials. It has about 110 multiple-choice questions, two hours to finish, and is scored on a scale of 300 to 700 where 555 or better passes.",

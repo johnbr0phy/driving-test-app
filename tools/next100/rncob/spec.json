@@ -1,0 +1,274 @@
+{
+ "id": "rncob",
+ "stateCode": "RNCOB",
+ "idBase": "auto",
+ "slug": "/rnc-ob-inpatient-obstetric-nursing",
+ "landingPath": "/rnc-ob-inpatient-obstetric-nursing-practice-test",
+ "bankFile": "data/rnc-ob-inpatient-obstetric-nursing-questions.json",
+ "sourcesDir": "tools/next100/rncob",
+ "name": "RNC-OB Inpatient Obstetric Nursing Practice Test",
+ "shortName": "RNC-OB Inpatient Obstetric Nursing",
+ "examLabel": "RNC-OB Inpatient Obstetric Nursing exam",
+ "fullName": "NCC Inpatient Obstetric Nursing (RNC-OB) certification exam",
+ "questionIdPrefix": "RNCOB-",
+ "icon": "heart",
+ "passPct": 70,
+ "blueprintComment": "NCC 2026 Candidate Guide for Inpatient Obstetric Nursing (RNC-OB), fetched 2026-12-01: 175 questions (150 scored), three hours, content areas Pregnancy Complications, Treatment, and Management 28%, Fetal Assessment 17%, Labor and Birth 36%, Recovery, Postpartum and Newborn Care 16%, Professional Practice Issues 3%. NCC sets no fixed percentage to pass; 70 is Tigertest's practice marker. Scaled to 50 by largest remainder (14, 8.5, 18, 8, 1.5 with the two half ties resolved toward professional practice 2 and fetal assessment 8): complications 14 split 7 medical, 3 infection and psychosocial, 4 preterm, multiples and placenta; fetal assessment 8 split 3 antenatal testing and 5 EFM; labor 18 split 6 each; recovery, postpartum and newborn 8 split 3, 2, 3; professional 2.",
+ "categories": [
+  {
+   "key": "rncobHyper",
+   "label": "Hypertension, Diabetes & Medical Disorders",
+   "perTest": 7,
+   "segment": "HYP"
+  },
+  {
+   "key": "rncobInfect",
+   "label": "Infections, Substance Use & Psychosocial",
+   "perTest": 3,
+   "segment": "INF"
+  },
+  {
+   "key": "rncobPlacenta",
+   "label": "Preterm Labor, Multiples & Placenta",
+   "perTest": 4,
+   "segment": "PLC"
+  },
+  {
+   "key": "rncobAntenatal",
+   "label": "Antenatal Testing & Acid-Base",
+   "perTest": 3,
+   "segment": "ANT"
+  },
+  {
+   "key": "rncobEfm",
+   "label": "Electronic Fetal Monitoring",
+   "perTest": 5,
+   "segment": "EFM"
+  },
+  {
+   "key": "rncobLabor",
+   "label": "Labor Physiology & Induction",
+   "perTest": 6,
+   "segment": "LAB"
+  },
+  {
+   "key": "rncobProcedures",
+   "label": "Procedures, Anesthesia & Pain",
+   "perTest": 6,
+   "segment": "PRC"
+  },
+  {
+   "key": "rncobComplications",
+   "label": "Labor & Obstetric Complications",
+   "perTest": 6,
+   "segment": "COM"
+  },
+  {
+   "key": "rncobPostpartum",
+   "label": "Postpartum Care & Hemorrhage",
+   "perTest": 3,
+   "segment": "PPC"
+  },
+  {
+   "key": "rncobLactation",
+   "label": "Lactation, Family & Discharge",
+   "perTest": 2,
+   "segment": "LAC"
+  },
+  {
+   "key": "rncobNewborn",
+   "label": "Newborn Care & Complications",
+   "perTest": 3,
+   "segment": "NEO"
+  },
+  {
+   "key": "rncobProf",
+   "label": "Professional Practice",
+   "perTest": 2,
+   "segment": "PRO"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Pregnancy Complications",
+   "categories": [
+    "rncobHyper",
+    "rncobInfect",
+    "rncobPlacenta"
+   ]
+  },
+  {
+   "name": "Fetal Assessment & Labor Basics",
+   "categories": [
+    "rncobAntenatal",
+    "rncobEfm",
+    "rncobLabor"
+   ]
+  },
+  {
+   "name": "Procedures & Labor Complications",
+   "categories": [
+    "rncobProcedures",
+    "rncobComplications"
+   ]
+  },
+  {
+   "name": "Postpartum, Newborn & Practice",
+   "categories": [
+    "rncobPostpartum",
+    "rncobLactation",
+    "rncobNewborn",
+    "rncobProf"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your RNC-OB progress and track every obstetric question you miss",
+  "trainingSub": "Four sets that follow NCC's RNC-OB content outline, from pregnancy complications and fetal monitoring to labor, postpartum and newborn care. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests \u00b7 50 questions weighted like the NCC content outline",
+  "heroSubs": [
+   "Four training sets, four practice tests. Start with Pregnancy Complications.",
+   "Master each topic, then test yourself.",
+   "Keep going. Every topic you master shows up on the tests.",
+   "Review your mistakes, then retake any test you haven't passed.",
+   "All done. Schedule your RNC-OB exam with NCC."
+  ],
+  "sourceLine": "Based on NCC's 2026 RNC-OB Candidate Guide content outline. Original questions; unit policies and state practice vary."
+ },
+ "region": "US",
+ "nonDriving": true,
+ "theme": {
+  "hue": 311,
+  "saturation": 67,
+  "lightness": 14,
+  "comment": "RNC-OB theme: deep orchid plum for inpatient obstetric nursing"
+ },
+ "mascot": "nclex",
+ "catalog": {
+  "blurb": "Practice for the NCC RNC-OB Inpatient Obstetric Nursing certification: hypertensive disorders, fetal monitoring with NICHD terms, labor and birth, postpartum hemorrhage and newborn care, weighted like NCC's content outline.",
+  "org": "NCC Inpatient Obstetric Nursing exam \u00b7 2026 Candidate Guide content outline",
+  "group": "Healthcare certification exams",
+  "aliases": "rnc-ob rnc ob rncob inpatient obstetric nursing ncc obstetric nurse certification labor and delivery nurse certification l&d nurse certification ncc inpatient obstetric exam national certification corporation obstetric nursing perinatal nurse certification fetal monitoring nichd categories",
+  "searchCases": [
+   [
+    "rnc-ob",
+    "US"
+   ],
+   [
+    "inpatient obstetric nursing",
+    "US"
+   ],
+   [
+    "labor and delivery nurse certification",
+    "US"
+   ]
+  ]
+ },
+ "facts": {
+  "answer": "The RNC-OB exam is NCC's Inpatient Obstetric Nursing certification for registered nurses. It has 175 questions, of which 150 are scored, and three hours are allowed. Each real question has three answer options. NCC scores it against a fixed standard rather than a set percentage.",
+  "rows": [
+   {
+    "label": "Questions",
+    "value": "175 (150 scored, rest pretest)"
+   },
+   {
+    "label": "Time",
+    "value": "3 hours"
+   },
+   {
+    "label": "Scoring",
+    "value": "Criterion-referenced, no set percentage"
+   }
+  ],
+  "basedOn": "NCC's 2026 Candidate Guide for Inpatient Obstetric Nursing, checked December 2026",
+  "source": {
+   "name": "NCC: Inpatient Obstetric Nursing exam details and candidate guide",
+   "url": "https://www.nccwebsite.org/certification-exams/details/2"
+  }
+ },
+ "landing": {
+  "title": "Free RNC-OB Inpatient Obstetric Nursing Practice Test 2026 - NCC Exam Prep",
+  "metaDescription": "RNC-OB practice: 200 original questions on pregnancy complications, fetal monitoring, labor and birth, postpartum and newborn care. Start free.",
+  "description": "Practice for NCC's RNC-OB Inpatient Obstetric Nursing certification exam: 200 original questions across the five areas of NCC's content outline, from hypertensive disorders, fetal heart rate categories and induction to shoulder dystocia, postpartum hemorrhage and newborn care. Four 50-question tests follow the outline's proportions, with an explanation on every question.",
+  "keywords": "RNC-OB practice test, RNC-OB exam questions, inpatient obstetric nursing certification, NCC obstetric nurse exam, labor and delivery nurse certification, RNC-OB study guide 2026, NICHD fetal monitoring practice questions",
+  "currency": "USD",
+  "subtitle": "200 inpatient obstetric nursing questions weighted like NCC's outline. Free to start, no account needed.",
+  "featureList": [
+   "200 RNC-OB practice questions",
+   "4 practice tests of 50 questions",
+   "Tests weighted like NCC's content outline",
+   "4 training sets by topic",
+   "Instant feedback with explanations"
+  ],
+  "howTrain": "Four training sets by topic, from Pregnancy Complications to Postpartum, Newborn & Practice. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests weighted like NCC's published content outline, with an explanation of the right answer on every question.",
+  "blueprintHeading": "Built on NCC's RNC-OB Content Outline",
+  "blueprintIntro": "NCC publishes the share of questions in each content area of the Inpatient Obstetric Nursing exam, and the practice tests here keep that split in 50 questions. Labor and birth carries the most weight, followed by pregnancy complications and fetal assessment.",
+  "contentAreas": [
+   {
+    "name": "Pregnancy Complications, Treatment, and Management",
+    "weight": "28%"
+   },
+   {
+    "name": "Fetal Assessment",
+    "weight": "17%"
+   },
+   {
+    "name": "Labor and Birth",
+    "weight": "36%"
+   },
+   {
+    "name": "Recovery, Postpartum, and Newborn Care",
+    "weight": "16%"
+   },
+   {
+    "name": "Professional Practice Issues",
+    "weight": "3%"
+   }
+  ],
+  "studyHeading": "How to Prepare for the RNC-OB Exam",
+  "studyTips": [
+   {
+    "title": "Master the NICHD terms",
+    "body": "NCC states that the exam reflects NICHD terminology for electronic fetal monitoring. Learn the definitions of baseline, variability, accelerations and the three deceleration types, then practice sorting a tracing into Category I, II or III."
+   },
+   {
+    "title": "Know the drugs and their warnings",
+    "body": "Learn what magnesium sulfate, oxytocin, labetalol, methylergonovine, carboprost and prostaglandins are for, the signs of toxicity or overstimulation, and the conditions where each is contraindicated."
+   },
+   {
+    "title": "Think in emergencies",
+    "body": "Shoulder dystocia, cord prolapse, amniotic fluid embolism and postpartum hemorrhage each have a first move. Practice the order of steps until it is automatic."
+   },
+   {
+    "title": "Cover mother and baby",
+    "body": "The outline runs from 20 weeks through discharge and includes the normal newborn. Review Apgar scoring, transition, common newborn complications and lactation as well as maternal care."
+   }
+  ],
+  "faqHeading": "RNC-OB Exam Frequently Asked Questions",
+  "faqs": [
+   {
+    "q": "How many questions are on the RNC-OB exam?",
+    "a": "NCC's 2026 candidate guide says the Inpatient Obstetric Nursing exam has 175 questions. 150 are scored and the rest are unscored pretest items that are mixed in. You have three hours."
+   },
+   {
+    "q": "What score do you need to pass the RNC-OB?",
+    "a": "NCC does not use a set percentage. The exam is criterion-referenced, and each candidate gets an ability level that is compared with a fixed pass standard, so a harder form needs fewer correct answers. The 70 percent on Tigertest is only a practice marker."
+   },
+   {
+    "q": "What does the RNC-OB exam cover?",
+    "a": "NCC's outline weights five areas: pregnancy complications, treatment and management 28 percent, fetal assessment 17 percent, labor and birth 36 percent, recovery, postpartum and newborn care 16 percent, and professional practice issues 3 percent. The practice tests keep those proportions."
+   },
+   {
+    "q": "How are the real exam questions written?",
+    "a": "Every NCC question has a stem and three answer options, two distractors and one correct answer, and options are alphabetized by first word. The practice questions here use four options, so they are slightly harder to guess."
+   },
+   {
+    "q": "Can you retake the RNC-OB if you do not pass?",
+    "a": "Yes. The candidate guide says retest candidates wait 45 days before applying again, and the same certification exam can be taken only twice in a calendar year. Check NCC's current policies before you apply."
+   }
+  ],
+  "ctaHeading": "Ready to Prepare for the RNC-OB?",
+  "ctaText": "Start for free. No account required. 200 questions across all five areas of the NCC outline."
+ }
+}

@@ -241,6 +241,18 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    rncobHyper: "Hypertension, Diabetes & Medical Disorders",
+    rncobInfect: "Infections, Substance Use & Psychosocial",
+    rncobPlacenta: "Preterm Labor, Multiples & Placenta",
+    rncobAntenatal: "Antenatal Testing & Acid-Base",
+    rncobEfm: "Electronic Fetal Monitoring",
+    rncobLabor: "Labor Physiology & Induction",
+    rncobProcedures: "Procedures, Anesthesia & Pain",
+    rncobComplications: "Labor & Obstetric Complications",
+    rncobPostpartum: "Postpartum Care & Hemorrhage",
+    rncobLactation: "Lactation, Family & Discharge",
+    rncobNewborn: "Newborn Care & Complications",
+    rncobProf: "Professional Practice",
     spiExam: "Perform Ultrasound Examinations",
     spiTransducer: "Manage Ultrasound Transducers",
     spiImage: "Optimize Sonographic Images",

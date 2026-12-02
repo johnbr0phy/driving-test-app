@@ -1489,15 +1489,19 @@ export const useStore = create<AppState>()(
         set({ userId, isGuest: false, firestoreLoaded: true, loadedUid: userId });
         // The account may already hold a purchase (a guest checkout, or bought
         // before practising): show it. Saves never write subscription.
+        // Timed like every account read: an untimed read here, or waiting on
+        // the save below, kept Google sign-in stuck on /login with the avatar
+        // showing (Dec 2 2026), since auth loading waits for this function.
         try {
-          const snap = await getDoc(doc(db, 'users', userId));
+          const snap = await readAccount(userId);
           const sub = snap.data()?.subscription;
           if (sub?.isPremium === true) set({ subscription: sub });
         } catch (error) {
           console.error('Reading the account\'s purchase failed:', error);
         }
-        // Save all existing guest progress to Firestore
-        await get().saveToFirestore();
+        // Save all existing guest progress to Firestore. Not awaited: the save
+        // queue carries it, and logout flushes pending saves first.
+        void get().saveToFirestore();
       },
 
       // Premium access check

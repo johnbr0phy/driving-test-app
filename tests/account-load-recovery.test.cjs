@@ -208,3 +208,22 @@ test('AuthProvider loads the account, never converts the guest, when the check i
   assert.match(unknown, /await loadUserData\(user\.uid\)/);
   assert.doesNotMatch(unknown, /convertGuestToUser/);
 });
+
+test('a stalled read while converting a guest still finishes sign-in', async (t) => {
+  setup(t, null);
+  useStore.setState({ userId: null, isGuest: true });
+  read = () => new Promise(() => {});
+  const converting = useStore.getState().convertGuestToUser('stalled-convert');
+  t.mock.timers.tick(ACCOUNT_LOAD_RETRY_TIMEOUT_MS);
+  await converting;
+  const s = useStore.getState();
+  assert.equal(s.loadedUid, 'stalled-convert');
+  assert.equal(s.isGuest, false);
+});
+
+test('converting a guest does not wait for the save to finish', () => {
+  const source = require('node:fs').readFileSync(require('node:path').join(__dirname, '../store/useStore.ts'), 'utf8');
+  const body = source.slice(source.indexOf('convertGuestToUser: async'), source.indexOf('// Premium access check'));
+  assert.match(body, /await readAccount\(userId\)/);
+  assert.doesNotMatch(body, /await get\(\)\.saveToFirestore\(\)/);
+});

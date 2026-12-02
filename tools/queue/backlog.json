@@ -5207,6 +5207,186 @@
         "tlc practice test",
         "tlc driver license"
       ]
+    },
+    {
+      "id": "ahip",
+      "name": "AHIP Medicare + Fraud, Waste and Abuse certification",
+      "owner": "AHIP, under CMS annual agent and broker training and testing guidelines",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "insurance",
+        "fllifeonly",
+        "txlifeonly"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ahip",
+        "ahip certification",
+        "ahip medicare test",
+        "medicare agent certification"
+      ],
+      "note": "Annual certification for Medicare Advantage and Part D agents. Write from CMS sources (Medicare Managed Care Manual ch. 3 marketing rules, Medicare Communications and Marketing Guidelines, Medicare & You, CMS agent training guidelines); AHIP's own course is paid, so model topics on the CMS guidelines' required content. Never copy AHIP module questions."
+    },
+    {
+      "id": "txltc",
+      "name": "Texas License to Carry (LTC) written exam",
+      "owner": "Texas Department of Public Safety",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "hunter",
+        "cafsc",
+        "armedguard"
+      ],
+      "sells": 1.0,
+      "search": [
+        "texas ltc test",
+        "texas license to carry exam",
+        "texas chl test"
+      ],
+      "note": "Written exam taken after the DPS-approved LTC classroom course (Gov. Code 411.188). Sources: Gov. Code ch. 411 subch. H, Penal Code ch. 9 and 46, DPS LTC course outline. Safety, law and use-of-force topics only."
+    },
+    {
+      "id": "flrealestate",
+      "name": "Florida Real Estate Sales Associate exam",
+      "owner": "Florida DBPR / FREC, administered by Pearson VUE",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "realestate",
+        "realestatebroker"
+      ],
+      "sells": 1.0,
+      "search": [
+        "florida real estate exam",
+        "florida sales associate exam",
+        "florida real estate practice test"
+      ],
+      "note": "Single state exam, 100 questions, 75 to pass. Blueprint in Fla. Admin. Code 61J2-2.029 and the Pearson VUE candidate info bulletin. Florida law (ch. 475) and FREC rules."
+    },
+    {
+      "id": "carealestate",
+      "name": "California Real Estate Salesperson exam",
+      "owner": "California Department of Real Estate (DRE)",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "realestate",
+        "realestatebroker"
+      ],
+      "sells": 1.0,
+      "search": [
+        "california real estate exam",
+        "ca real estate salesperson exam",
+        "dre exam"
+      ],
+      "note": "State exam by DRE, 150 questions, 70% to pass; DRE publishes the examination content outline with weights. California law (Bus. & Prof. Code, Commissioner's Regulations)."
+    },
+    {
+      "id": "txrealestate",
+      "name": "Texas Real Estate Sales Agent exam",
+      "owner": "Texas Real Estate Commission (TREC), administered by Pearson VUE",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "realestate",
+        "realestatebroker"
+      ],
+      "sells": 1.0,
+      "search": [
+        "texas real estate exam",
+        "texas sales agent exam",
+        "trec exam"
+      ],
+      "note": "National portion plus a Texas state portion; TREC/Pearson VUE content outline. Focus the bank on the state portion plus the most tested national topics with Texas law (Occupations Code ch. 1101, TREC rules, TREC forms), and say which in the notes."
+    },
+    {
+      "id": "nyrealestate",
+      "name": "New York Real Estate Salesperson exam",
+      "owner": "New York Department of State, Division of Licensing Services",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "realestate",
+        "realestatebroker"
+      ],
+      "sells": 1.0,
+      "search": [
+        "new york real estate exam",
+        "ny real estate salesperson exam"
+      ],
+      "note": "State exam after the 77-hour course; DOS publishes the course syllabus and license exam content. NY Real Property Law art. 12-A, 19 NYCRR."
+    },
+    {
+      "id": "nyboating",
+      "name": "New York boating safety certificate exam",
+      "owner": "New York State Office of Parks, Recreation and Historic Preservation",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "boating",
+        "pcoc"
+      ],
+      "sells": 1.0,
+      "search": [
+        "new york boating license test",
+        "ny boating safety course test",
+        "brianna's law test"
+      ],
+      "note": "Required for every motorized boat operator since Jan 1, 2025 (Brianna's Law). Sources: NY Navigation Law, NYS Boater's Guide from State Parks, USCG federal requirements. NY-specific rules beyond the generic boating bank."
+    },
+    {
+      "id": "califeah",
+      "name": "California Life-Only and Accident and Health agent exam",
+      "owner": "California Department of Insurance, administered by PSI",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "insurance",
+        "fllifeonly",
+        "txlifeonly",
+        "flhealth"
+      ],
+      "sells": 1.0,
+      "search": [
+        "california life insurance exam",
+        "california life and health exam",
+        "ca accident and health exam"
+      ],
+      "note": "CDI publishes the exam content outlines for Life-Only and Accident and Health. Model the combined life plus A&H content with California Insurance Code rules; say in notes how the two licence exams map to the sets."
+    },
+    {
+      "id": "canotary",
+      "name": "California Notary Public exam",
+      "owner": "California Secretary of State, administered by CPS HR Consulting",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "notary"
+      ],
+      "sells": 1.0,
+      "search": [
+        "california notary exam",
+        "ca notary practice test"
+      ],
+      "note": "45 items, scaled 70 to pass. Source: the California Notary Public Handbook and Gov. Code 8200 et seq."
+    },
+    {
+      "id": "nynotary",
+      "name": "New York Notary Public exam",
+      "owner": "New York Department of State, Division of Licensing Services",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "notary"
+      ],
+      "sells": 1.0,
+      "search": [
+        "new york notary exam",
+        "ny notary practice test"
+      ],
+      "note": "40 questions, 70% to pass. Source: DOS 'Notary Public License Law' booklet, Executive Law art. 6, and the electronic notarization rules."
     }
   ]
 }

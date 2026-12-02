@@ -1,0 +1,251 @@
+{
+  "id": "txltc",
+  "stateCode": "TXLTC",
+  "idBase": "auto",
+  "slug": "/texas-ltc",
+  "landingPath": "/texas-license-to-carry-practice-test",
+  "bankFile": "data/texas-ltc-questions.json",
+  "sourcesDir": "tools/next100/txltc",
+  "name": "Texas License to Carry Practice Test",
+  "shortName": "Texas License to Carry",
+  "examLabel": "Texas LTC written exam",
+  "fullName": "Texas License to Carry a Handgun (LTC) written proficiency exam",
+  "questionIdPrefix": "TXLTC-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "Texas Government Code 411.188(b) and (d)(1) (read 2026-12-02): the written section covers four subjects, weapons and deadly force law, handgun use and safety including restraint holsters, nonviolent dispute resolution, and safe storage with an emphasis on children. DPS publishes no weights and its course outline PDF is locked, so the split is this bank's: the law subject is divided into license rules 9, carrying and prohibited places 13 and use of force 12; nonviolent dispute resolution 3; handgun use, safety and holsters 6; safe storage and children 7. Pass mark 70% from 37 TAC 6.14(b).",
+  "categories": [
+    {
+      "key": "txltcCarry",
+      "label": "Carrying a Handgun & Prohibited Places",
+      "perTest": 13,
+      "segment": "CAR"
+    },
+    {
+      "key": "txltcForce",
+      "label": "Use of Force & Deadly Force",
+      "perTest": 12,
+      "segment": "FRC"
+    },
+    {
+      "key": "txltcDispute",
+      "label": "Nonviolent Dispute Resolution",
+      "perTest": 3,
+      "segment": "DIS"
+    },
+    {
+      "key": "txltcSafety",
+      "label": "Handgun Use, Safety & Holsters",
+      "perTest": 6,
+      "segment": "SAF"
+    },
+    {
+      "key": "txltcStorage",
+      "label": "Safe Storage & Children",
+      "perTest": 7,
+      "segment": "STO"
+    },
+    {
+      "key": "txltcLicense",
+      "label": "License Rules & Duties",
+      "perTest": 9,
+      "segment": "LIC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Carrying & Prohibited Places",
+      "categories": [
+        "txltcCarry"
+      ]
+    },
+    {
+      "name": "Use of Force & Dispute Resolution",
+      "categories": [
+        "txltcForce",
+        "txltcDispute"
+      ]
+    },
+    {
+      "name": "Handgun Safety, Holsters & Storage",
+      "categories": [
+        "txltcSafety",
+        "txltcStorage"
+      ]
+    },
+    {
+      "name": "License Rules & Duties",
+      "categories": [
+        "txltcLicense"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Texas LTC progress and track every question you miss",
+    "trainingSub": "Four sets that follow the subjects Texas law sets for the License to Carry class: where you may carry, when force is justified, handgun safety and storage, and the rules of the license itself. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the four LTC class subjects, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Carrying & Prohibited Places.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your License to Carry class."
+    ],
+    "sourceLine": "Based on Texas Government Code Chapter 411, Penal Code Chapters 9, 30 and 46, and Texas DPS holster and safe storage material. Original questions; this is study help, not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 18,
+    "saturation": 22,
+    "lightness": 13,
+    "comment": "Texas License to Carry theme (US): dark saddle leather brown"
+  },
+  "mascot": "security",
+  "catalog": {
+    "blurb": "Practice for the written exam at the end of the Texas License to Carry class: where a license holder may and may not carry, the 30.06, 30.07 and 51 percent signs, self-defense and deadly force under Penal Code Chapter 9, handgun safety and holsters, nonviolent dispute resolution, safe storage around children and the rules of the license itself.",
+    "org": "Texas Department of Public Safety · License to Carry a Handgun",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "texas ltc test texas license to carry exam texas chl test concealed handgun license texas ltc class written test texas concealed carry test ltc proficiency exam texas handgun license test dps ltc exam texas gun license test 30.06 30.07 signs texas ltc practice questions",
+    "searchCases": [
+      [
+        "texas ltc test",
+        "US"
+      ],
+      [
+        "texas license to carry exam",
+        "US"
+      ],
+      [
+        "texas chl test",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a Texas License to Carry class",
+  "facts": {
+    "answer": "The Texas License to Carry written exam is the written section of the handgun proficiency examination that every LTC applicant takes after the four to six hour classroom course, given by a DPS-certified instructor or an approved online course provider. Texas law sets four subjects: weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, and safe storage. An applicant needs at least 70 percent on both the written exam and the shooting demonstration.",
+    "rows": [
+      {
+        "label": "Who gives it",
+        "value": "A DPS-certified LTC instructor or approved online course provider"
+      },
+      {
+        "label": "Subjects",
+        "value": "Weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, safe storage"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70% on the written exam and 70% on the shooting demonstration"
+      },
+      {
+        "label": "Attempts",
+        "value": "Three opportunities to pass within a 12-month period"
+      },
+      {
+        "label": "Classroom course",
+        "value": "4 to 6 hours, plus range instruction with a certified instructor"
+      }
+    ],
+    "basedOn": "Texas Government Code 411.188, 37 Texas Administrative Code 6.14 and the Texas DPS training requirements page, checked December 2026",
+    "source": {
+      "name": "Texas DPS: License to Carry training requirements",
+      "url": "https://www.dps.texas.gov/section/handgun-licensing/faq/training-requirements"
+    }
+  },
+  "landing": {
+    "title": "Free Texas License to Carry Practice Test 2026 - LTC Written Exam Prep",
+    "metaDescription": "Texas LTC practice test: 200 original questions on where you can carry, 30.06 and 30.07 signs, deadly force law, handgun safety and safe storage. Start free.",
+    "description": "Practice for the written exam at the end of the Texas License to Carry (LTC) class: 200 original questions on the four subjects Texas law sets for the course, covering where a license holder may carry, the 30.06, 30.07 and 51 percent signs, self-defense and deadly force under Penal Code Chapter 9, handgun safety and holsters, nonviolent dispute resolution, safe storage around children and the rules of the license. Four 50-question tests with the 70% pass mark and an explanation on every question.",
+    "keywords": "Texas LTC practice test, Texas license to carry test, Texas LTC written exam, Texas CHL test questions, Texas concealed carry test, LTC class test Texas 2026, Texas handgun license exam, 30.06 30.07 sign questions",
+    "currency": "USD",
+    "subtitle": "200 Texas LTC questions on carry law, deadly force, safety and storage. Free to start, no account needed.",
+    "featureList": [
+      "200 Texas License to Carry practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "All four subjects Texas law sets for the LTC class",
+      "4 training sets by topic",
+      "Instant feedback with the statute behind each answer"
+    ],
+    "howTrain": "Four training sets by topic, from Carrying & Prohibited Places to License Rules & Duties. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix all four LTC class subjects, with the same 70% pass mark as the real written exam and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Four Subjects in Texas Law",
+    "blueprintIntro": "Government Code 411.188 lists the four subjects every License to Carry class must teach and the written exam must cover. Texas DPS does not publish how many questions come from each one, so the practice tests here give the most room to the law, where the detail is: where you may carry, when force is justified and the rules of the license.",
+    "contentAreas": [
+      {
+        "name": "Laws on weapons and deadly force: carrying and prohibited places",
+        "weight": "13 of 50 here"
+      },
+      {
+        "name": "Laws on weapons and deadly force: use of force",
+        "weight": "12 of 50 here"
+      },
+      {
+        "name": "Laws on weapons and deadly force: license rules and duties",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Handgun use and safety, including restraint holsters",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "Nonviolent dispute resolution",
+        "weight": "3 of 50 here"
+      },
+      {
+        "name": "Safe storage, with an emphasis on children",
+        "weight": "7 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the Texas LTC Written Exam",
+    "studyTips": [
+      {
+        "title": "Learn the three signs",
+        "body": "A 30.06 sign bars concealed carry by a license holder, a 30.07 sign bars open carry, and the red 51 marks a bar where carrying is an offense even with a license. Know what each sign must say, how big the letters are and what happens if you are told in person to leave."
+      },
+      {
+        "title": "Separate force from deadly force",
+        "body": "Chapter 9 of the Penal Code asks two questions: was force justified, and was deadly force justified. Learn the test for each, the crimes that can justify deadly force, and the limits, such as words alone never justifying force."
+      },
+      {
+        "title": "Know the places a license does not cover",
+        "body": "Schools, polling places, courts, racetracks, the secured area of an airport and bars that earn 51 percent of income from alcohol are off limits. Note which ones turn on a posted sign for license holders, such as hospitals and amusement parks."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest topic, so you walk into class with room above the 70 percent line."
+      }
+    ],
+    "faqHeading": "Texas License to Carry Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What score do I need to pass the Texas LTC written exam?",
+        "a": "At least 70 percent. Texas Administrative Code rule 6.14 requires 70 percent on the written exam and 70 percent on the shooting demonstration, and gives an applicant three opportunities to pass both within a 12-month period."
+      },
+      {
+        "q": "What is on the Texas LTC written exam?",
+        "a": "Government Code 411.188 sets four subjects for the class and its written exam: the laws that relate to weapons and the use of deadly force, handgun use and safety including restraint holsters, nonviolent dispute resolution, and proper storage practices with an emphasis on keeping handguns from children."
+      },
+      {
+        "q": "Who gives the written exam?",
+        "a": "A DPS-certified License to Carry instructor gives it at the end of the classroom course, or an approved online course provider gives it through a secure portal if you take the classroom part online. The range instruction and shooting demonstration must be done in person with a certified instructor."
+      },
+      {
+        "q": "How long is the Texas LTC class?",
+        "a": "The classroom part is not less than four and not more than six hours. Texas DPS says the range instruction and shooting demonstration take about one to two more hours, and they do not count toward the classroom time."
+      },
+      {
+        "q": "Are these the real Texas LTC exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Texas statutes and Texas DPS training material, so it covers the same subjects without copying the exam. Tigertest is not affiliated with the Texas Department of Public Safety, and this practice is study help, not legal advice."
+      },
+      {
+        "q": "Do I need to finish the class before I practice?",
+        "a": "No. You can practice before, during or after the class. The questions explain the statute behind each answer, which makes the classroom hours easier to follow."
+      }
+    ],
+    "ctaHeading": "Ready for Your License to Carry Class?",
+    "ctaText": "Start for free. No account required. 200 questions across all four LTC class subjects.",
+    "teachClass": "a License to Carry class",
+    "teachWhat": "course subjects"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "id": "txrealestate",
+  "stateCode": "TXRE",
+  "idBase": "auto",
+  "slug": "/texas-real-estate",
+  "landingPath": "/texas-real-estate-sales-agent-practice-test",
+  "bankFile": "data/texas-real-estate-sales-agent-questions.json",
+  "sourcesDir": "tools/next100/txrealestate",
+  "name": "Texas Real Estate Sales Agent Practice Test",
+  "shortName": "Texas Real Estate",
+  "examLabel": "Texas Real Estate Sales Agent Exam",
+  "fullName": "Texas Real Estate Sales Agent Exam (State Law Portion)",
+  "questionIdPrefix": "TXRE-",
+  "icon": "house",
+  "passPct": 70,
+  "blueprintComment": "Pearson VUE Texas Sales Agent State Law outline (effective January 1, 2026): 40 scored items, I 3, II 3, III 9, IV 11, V 9, VI 5, scaled to 50 by largest remainder (4, 4, 11, 14, 11, 6). III is split 6 + 5, IV 8 + 6, V 7 + 4.",
+  "categories": [
+    {
+      "key": "txreCommission",
+      "label": "Commission Duties & Powers",
+      "perTest": 4,
+      "segment": "COM"
+    },
+    {
+      "key": "txreLicensing",
+      "label": "Licensing",
+      "perTest": 4,
+      "segment": "LIC"
+    },
+    {
+      "key": "txreConduct",
+      "label": "Ethics, Discipline & Practice of Law",
+      "perTest": 6,
+      "segment": "ETH"
+    },
+    {
+      "key": "txreMoney",
+      "label": "Trust Money, Fees, Rebates & Advertising",
+      "perTest": 5,
+      "segment": "TRU"
+    },
+    {
+      "key": "txreAgency",
+      "label": "Agency Disclosure, Intermediary & Client Duties",
+      "perTest": 8,
+      "segment": "AGY"
+    },
+    {
+      "key": "txreBroker",
+      "label": "Broker-Agent Relationships & Assistants",
+      "perTest": 6,
+      "segment": "BRK"
+    },
+    {
+      "key": "txreForms",
+      "label": "Promulgated Contracts & Addenda",
+      "perTest": 7,
+      "segment": "FRM"
+    },
+    {
+      "key": "txreDisclosure",
+      "label": "Statute of Frauds & Seller Disclosure",
+      "perTest": 4,
+      "segment": "SOF"
+    },
+    {
+      "key": "txreSpecial",
+      "label": "Special Topics",
+      "perTest": 6,
+      "segment": "SPC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Commission, Licensing & Ethics",
+      "categories": [
+        "txreCommission",
+        "txreLicensing",
+        "txreConduct"
+      ]
+    },
+    {
+      "name": "Trust Money, Advertising & Agency Disclosure",
+      "categories": [
+        "txreMoney",
+        "txreAgency"
+      ]
+    },
+    {
+      "name": "Broker Supervision & Promulgated Contracts",
+      "categories": [
+        "txreBroker",
+        "txreForms"
+      ]
+    },
+    {
+      "name": "Seller Disclosure & Special Topics",
+      "categories": [
+        "txreDisclosure",
+        "txreSpecial"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "Create a free account to save your Texas real estate progress on any device.",
+    "trainingSub": "Work through Texas license law by topic, with an explanation after every answer.",
+    "testsHeading": "Texas State Law Practice Tests",
+    "heroSubs": [
+      "Practice the Texas state law portion of the sales agent exam.",
+      "License Act, TREC rules and promulgated forms, one question at a time.",
+      "Intermediary, IABS, trust money and advertising rules, explained.",
+      "Know the resale contract paragraph by paragraph before test day.",
+      "50-question tests weighted like the Texas state outline."
+    ],
+    "sourceLine": "Based on the Pearson VUE Texas Sales Agent State Law outline, the Real Estate License Act, TREC rules and TREC forms."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 253,
+    "saturation": 100,
+    "lightness": 14,
+    "comment": "Texas Real Estate: deep bluebonnet indigo"
+  },
+  "mascot": "realestate",
+  "catalog": {
+    "blurb": "Texas state law portion of the sales agent exam: License Act, TREC rules, intermediary, promulgated contracts.",
+    "org": "TREC / Pearson VUE",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": [
+      "texas real estate exam",
+      "texas real estate license",
+      "trec exam",
+      "texas sales agent exam",
+      "texas realtor exam",
+      "tx real estate",
+      "texas real estate state exam",
+      "trec practice test"
+    ],
+    "searchCases": [
+      "texas real estate",
+      "trec exam",
+      "texas sales agent",
+      "texas real estate license test"
+    ]
+  },
+  "facts": {
+    "answer": "The Texas Real Estate Sales Agent exam is given by Pearson VUE for the Texas Real Estate Commission. It has a national portion of 85 questions (80 scored) and a Texas state law portion of 50 questions (40 scored), with 240 minutes for both. You need 56 of 80 national and 28 of 40 state, which is 70% on each. This practice test covers the state law portion.",
+    "rows": [
+      {
+        "label": "Given by",
+        "value": "Pearson VUE for the Texas Real Estate Commission (TREC)"
+      },
+      {
+        "label": "National portion",
+        "value": "85 questions (80 scored, 5 pretest), 150 minutes"
+      },
+      {
+        "label": "Texas state portion",
+        "value": "50 questions (40 scored, 10 pretest), 90 minutes"
+      },
+      {
+        "label": "Both portions together",
+        "value": "125 questions, 240 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "56 of 80 national and 28 of 40 state (70% on each)"
+      },
+      {
+        "label": "Retakes",
+        "value": "Retake only the portion you failed; after three failed attempts TREC requires more education"
+      },
+      {
+        "label": "Time limit to pass",
+        "value": "One year from the date the license application is filed"
+      },
+      {
+        "label": "This practice test",
+        "value": "The Texas state law portion, 50 questions per test"
+      }
+    ],
+    "basedOn": "Pearson VUE Texas Sales Agent State Law content outline (effective January 1, 2026), the Texas Real Estate License Act, TREC rules and TREC promulgated forms.",
+    "source": {
+      "name": "Pearson VUE, Texas Real Estate Candidate Handbook and Content Outlines",
+      "url": "https://www.pearsonvue.com/us/en/tx/realestate.html"
+    }
+  },
+  "landing": {
+    "title": "Free Texas Real Estate Sales Agent Practice Test 2026",
+    "metaDescription": "Practice the Texas state law portion of the real estate sales agent exam: License Act, TREC rules, intermediary, IABS, trust money and promulgated contracts. Free to start.",
+    "description": "Original practice questions for the Texas state law portion of the real estate sales agent exam, weighted like the Pearson VUE outline and sourced to the License Act, TREC rules and TREC forms.",
+    "keywords": [
+      "texas real estate practice test",
+      "texas real estate exam",
+      "trec exam practice",
+      "texas sales agent exam",
+      "texas real estate license test",
+      "texas real estate state exam questions",
+      "pearson vue texas real estate"
+    ],
+    "currency": "USD",
+    "subtitle": "Texas license law, TREC rules and promulgated contracts, with an explanation for every answer. Free to start, no account needed.",
+    "featureList": [
+      "200 original Texas state law questions",
+      "Tests weighted like the Pearson VUE state outline",
+      "Every answer explained with its section of law or form paragraph",
+      "Training sets by topic with a wrong-answer queue",
+      "Covers the 2026 resale contract and buyer agreement rules"
+    ],
+    "howTrain": "Training sets group the state outline into four topics. Each question shows the rule behind the answer, and the ones you miss come back until you get them right.",
+    "howTest": "Each practice test has 50 questions spread across the six state outline areas in the same proportions as the real exam, with a 70% pass line.",
+    "blueprintHeading": "What the Texas state portion covers",
+    "blueprintIntro": "Pearson VUE's Texas Sales Agent State Law outline has 40 scored questions in six areas. Each practice test scales that mix to 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Commission Duties and Powers",
+        "weight": "3 of 40"
+      },
+      {
+        "name": "Licensing",
+        "weight": "3 of 40"
+      },
+      {
+        "name": "Standards of Conduct",
+        "weight": "9 of 40"
+      },
+      {
+        "name": "Agency and Brokerage",
+        "weight": "11 of 40"
+      },
+      {
+        "name": "Contracts",
+        "weight": "9 of 40"
+      },
+      {
+        "name": "Special Topics",
+        "weight": "5 of 40"
+      }
+    ],
+    "studyHeading": "How to study for the Texas state portion",
+    "studyTips": [
+      {
+        "title": "Start with agency",
+        "body": "Agency and brokerage is the largest area. Learn when the IABS notice is due, how intermediary and appointments work, and what a broker may not reveal."
+      },
+      {
+        "title": "Read the resale contract",
+        "body": "Go through TREC form 20-19 paragraph by paragraph. Questions ask about deadlines, the option fee, title objections and default."
+      },
+      {
+        "title": "Learn the trust money clock",
+        "body": "Know when an agent must hand money to the broker, when the broker must deposit it, and what counts as commingling."
+      },
+      {
+        "title": "Cover the national portion too",
+        "body": "This test is Texas law only. Use the national Real Estate practice test on Tigertest for the 80 scored national questions."
+      }
+    ],
+    "faqHeading": "Texas Real Estate Sales Agent exam FAQ",
+    "faqs": [
+      {
+        "q": "How many questions are on the Texas real estate sales agent exam?",
+        "a": "The national portion has 85 questions, 80 scored and 5 pretest. The Texas state portion has 50 questions, 40 scored and 10 pretest. Candidates taking both get 240 minutes."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "You need 56 of the 80 scored national questions and 28 of the 40 scored state questions, which is 70% on each portion. Each portion is passed separately."
+      },
+      {
+        "q": "What does this practice test cover?",
+        "a": "It covers the Texas state law portion: commission powers, licensing, standards of conduct, agency and brokerage, promulgated contracts and Texas special topics. The national portion is covered by the separate Real Estate practice test."
+      },
+      {
+        "q": "What happens if I fail one portion?",
+        "a": "You retake only the portion you failed. After three failed attempts, TREC requires 30 more hours of qualifying education if you failed one portion, or 60 hours if you failed both."
+      },
+      {
+        "q": "How long do I have to pass the exam?",
+        "a": "You must pass within one year from the date your license application is filed with TREC. After that you need to file a new application."
+      },
+      {
+        "q": "Is this practice test free?",
+        "a": "It is free to start with no account. The first half of the steps, including Test 1, is open to everyone, and Premium adds the remaining training sets and tests and full stats."
+      },
+      {
+        "q": "Are these the real exam questions?",
+        "a": "No. Every question is original and written from the Texas Real Estate License Act, TREC rules, TREC forms and other Texas statutes named in the state outline."
+      }
+    ],
+    "ctaHeading": "Start with Texas state law",
+    "ctaText": "Take a 50-question practice test or train one topic at a time."
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "carealestate",
+  "stateCode": "CADRE",
+  "idBase": "auto",
+  "slug": "/california-real-estate",
+  "landingPath": "/california-real-estate-salesperson-practice-test",
+  "bankFile": "data/california-real-estate-questions.json",
+  "sourcesDir": "tools/next100/carealestate",
+  "name": "California Real Estate Salesperson Practice Test",
+  "shortName": "California Real Estate",
+  "examLabel": "California real estate salesperson exam",
+  "fullName": "California Real Estate Salesperson Examination (Department of Real Estate)",
+  "questionIdPrefix": "CADRE-",
+  "icon": "house",
+  "passPct": 70,
+  "blueprintComment": "DRE Salesperson Examination Content page (dre.ca.gov/Examinees/SalesExamContent.html, read 2026-12-02): 150 four-option questions in 3 hours, 70% to pass. Seven areas, approximate weights: Property Ownership and Land Use Controls and Regulations 15%, Laws of Agency and Fiduciary Duties 17%, Property Valuation and Financial Analysis 14%, Financing 9%, Transfer of Property 8%, Practice of Real Estate and Disclosures 25%, Contracts 12%. Scaled to 50: 7.5, 8.5, 7, 4.5, 4, 12.5, 6. Three areas tie on a remainder of 0.5 for two places; the two largest areas (Practice, Agency) take them: 7, 9, 7, 4, 4, 13, 6.",
+  "categories": [
+    {
+      "key": "careProperty",
+      "label": "Property Ownership & Land Use Controls",
+      "perTest": 7,
+      "segment": "PRP"
+    },
+    {
+      "key": "careAgency",
+      "label": "Laws of Agency & Fiduciary Duties",
+      "perTest": 9,
+      "segment": "AGY"
+    },
+    {
+      "key": "careValuation",
+      "label": "Property Valuation & Financial Analysis",
+      "perTest": 7,
+      "segment": "VAL"
+    },
+    {
+      "key": "careFinancing",
+      "label": "Financing",
+      "perTest": 4,
+      "segment": "FIN"
+    },
+    {
+      "key": "careTransfer",
+      "label": "Transfer of Property",
+      "perTest": 4,
+      "segment": "TRN"
+    },
+    {
+      "key": "carePractice",
+      "label": "Practice of Real Estate & Disclosures",
+      "perTest": 13,
+      "segment": "PRA"
+    },
+    {
+      "key": "careContracts",
+      "label": "Contracts",
+      "perTest": 6,
+      "segment": "CON"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Property Ownership & Transfer",
+      "categories": [
+        "careProperty",
+        "careTransfer"
+      ]
+    },
+    {
+      "name": "Agency & Fiduciary Duties",
+      "categories": [
+        "careAgency"
+      ]
+    },
+    {
+      "name": "Valuation & Financing",
+      "categories": [
+        "careValuation",
+        "careFinancing"
+      ]
+    },
+    {
+      "name": "Practice & Disclosures",
+      "categories": [
+        "carePractice"
+      ]
+    },
+    {
+      "name": "Contracts",
+      "categories": [
+        "careContracts"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your California real estate progress and track every question you miss",
+    "trainingSub": "Five sets that follow the seven areas of the DRE salesperson exam outline, from property ownership and agency to disclosures, trust funds and contracts. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the DRE outline's proportions, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Property Ownership & Transfer.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your DRE salesperson exam."
+    ],
+    "sourceLine": "Based on the DRE Salesperson Examination Content outline, the Real Estate Law and Commissioner's Regulations in effect January 1, 2026, and the DRE Reference Book. Original questions; laws change, so check current text before you rely on a rule."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 36,
+    "saturation": 80,
+    "lightness": 12,
+    "comment": "California Real Estate Salesperson theme: deep golden bronze, a free slot beside the other real estate exams"
+  },
+  "mascot": "realestate",
+  "catalog": {
+    "blurb": "Practice for the California real estate salesperson exam given by the Department of Real Estate: property ownership and land use, agency and fiduciary duties, valuation, financing, transfer of property, trust funds, fair housing, disclosures and contracts under California law, weighted like the real 150-question exam with its 70% pass mark.",
+    "org": "California Department of Real Estate (DRE) · Salesperson license examination",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "california real estate exam ca real estate salesperson exam dre exam california real estate license test california salesperson license exam dre salesperson exam california realtor exam california real estate agent test ca dre practice california real estate principles exam",
+    "searchCases": [
+      [
+        "california real estate exam",
+        "US"
+      ],
+      [
+        "dre exam",
+        "US"
+      ],
+      [
+        "ca real estate salesperson exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a California real estate principles course",
+  "facts": {
+    "answer": "The California real estate salesperson exam is the state licensing exam given by the Department of Real Estate (DRE). It has 150 multiple-choice questions with four choices each, a 3-hour time limit, and a pass mark of 70%. It is given on a computer at DRE exam centers in Fresno, La Palma, Oakland, Sacramento and San Diego. To qualify you must complete three college-level courses (Real Estate Principles, Real Estate Practice and one elective), and you must be 18 or older to be issued a license.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "150 multiple choice, 4 choices each"
+      },
+      {
+        "label": "Time",
+        "value": "3 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Largest area",
+        "value": "Practice of Real Estate and Disclosures, about 25%"
+      },
+      {
+        "label": "Courses required",
+        "value": "Real Estate Principles, Real Estate Practice and one elective"
+      },
+      {
+        "label": "Exam centers",
+        "value": "Fresno, La Palma, Oakland, Sacramento, San Diego"
+      },
+      {
+        "label": "Run by",
+        "value": "California Department of Real Estate"
+      }
+    ],
+    "basedOn": "the DRE Salesperson Examination Content, Taking the Exam and salesperson license requirements pages, checked December 2026",
+    "source": {
+      "name": "California DRE: Salesperson Examination Content",
+      "url": "https://www.dre.ca.gov/Examinees/SalesExamContent.html"
+    }
+  },
+  "landing": {
+    "title": "Free California Real Estate Salesperson Practice Test 2026 - DRE Exam Prep",
+    "metaDescription": "California real estate salesperson exam practice: 200 original questions on agency, disclosures, trust funds, valuation, financing and contracts. Start free.",
+    "description": "Practice for the California Department of Real Estate salesperson exam: 200 original questions across the seven areas of the DRE outline, from property ownership, land use controls and agency law to valuation, financing, transfer of property, trust funds, fair housing, disclosures and contracts. Four 50-question tests in the real exam's proportions with the 70% pass mark and an explanation on every question.",
+    "keywords": "California real estate practice test, California real estate salesperson exam, DRE exam practice questions, CA real estate license exam 2026, California real estate exam prep, DRE salesperson exam questions, California real estate agent test",
+    "currency": "USD",
+    "subtitle": "200 California real estate questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 California real estate salesperson practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like the DRE salesperson exam outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Property Ownership & Transfer to Contracts. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the DRE salesperson exam outline, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the DRE Salesperson Exam Outline",
+    "blueprintIntro": "The Department of Real Estate publishes seven subject areas for the salesperson exam with the approximate share of questions in each, and the practice tests here keep that split in 50 questions. Practice of Real Estate and Disclosures is the largest area at about a quarter of the exam, followed by agency law and property ownership.",
+    "contentAreas": [
+      {
+        "name": "Property Ownership and Land Use Controls and Regulations",
+        "weight": "about 15%"
+      },
+      {
+        "name": "Laws of Agency & Fiduciary Duties",
+        "weight": "about 17%"
+      },
+      {
+        "name": "Property Valuation & Financial Analysis",
+        "weight": "about 14%"
+      },
+      {
+        "name": "Financing",
+        "weight": "about 9%"
+      },
+      {
+        "name": "Transfer of Property",
+        "weight": "about 8%"
+      },
+      {
+        "name": "Practice of Real Estate & Disclosures",
+        "weight": "about 25%"
+      },
+      {
+        "name": "Contracts",
+        "weight": "about 12%"
+      }
+    ],
+    "studyHeading": "How to Pass the California Real Estate Salesperson Exam",
+    "studyTips": [
+      {
+        "title": "Start with practice and disclosures",
+        "body": "About a quarter of the exam covers trust funds, fair housing, advertising, licensing rules and the disclosures a California sale needs. Learn who owes each disclosure, to whom, and what happens when it arrives late."
+      },
+      {
+        "title": "Know agency cold",
+        "body": "Agency law is the second largest area. Be sure of how an agency is created and ended, what a seller's agent, buyer's agent and dual agent each owe, and when the agency disclosure form and confirmation are due."
+      },
+      {
+        "title": "Practise the math without a calculator of your own",
+        "body": "DRE does not let you bring a calculator into the exam room, so keep the arithmetic simple: capitalization, gross rent multipliers, loan-to-value, commissions, prorations and acres in a section."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you sit the exam, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "California Real Estate Salesperson Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the California real estate salesperson exam?",
+        "a": "The salesperson exam has 150 multiple-choice questions, each with four choices, and you have 3 hours. The broker exam is longer, with 200 questions in 4 hours. DRE gives the exams on a computer at its centers in Fresno, La Palma, Oakland, Sacramento and San Diego."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "You must answer at least 70 percent of the questions correctly to pass the salesperson exam and become eligible for a license. The practice tests here use the same 70 percent line."
+      },
+      {
+        "q": "What does the exam cover?",
+        "a": "DRE lists seven areas with approximate weights: Practice of Real Estate and Disclosures about 25%, Laws of Agency and Fiduciary Duties about 17%, Property Ownership and Land Use Controls and Regulations about 15%, Property Valuation and Financial Analysis about 14%, Contracts about 12%, Financing about 9%, and Transfer of Property about 8%. DRE notes that a single test samples these areas and may not touch every topic listed."
+      },
+      {
+        "q": "What do I need before I can take the exam?",
+        "a": "You must complete three college-level courses: Real Estate Principles, Real Estate Practice, and one elective from a DRE list that includes Real Estate Finance, Appraisal, Property Management, Legal Aspects of Real Estate and Escrows. Since January 1, 2024 the Real Estate Practice course must include implicit bias and fair housing components. You must be 18 or older to be issued a license, and members of the California State Bar are exempt from the course requirement."
+      },
+      {
+        "q": "What can I bring into the exam room?",
+        "a": "Very little. You need a valid photo ID such as a current state driver's license or ID card, a passport or a US military ID. DRE does not allow cell phones, calculators, watches, study materials, purses, wallets, food or drink in the exam room."
+      },
+      {
+        "q": "Are these the real DRE exam questions?",
+        "a": "No. DRE exam questions are confidential and it is a crime to copy or share them. Every question here is written by Tigertest from the published exam outline, the California Real Estate Law, the Commissioner's Regulations and the DRE Reference Book, so it covers the same subjects without copying the exam. Tigertest is not affiliated with the Department of Real Estate."
+      }
+    ],
+    "ctaHeading": "Ready for Your California Real Estate License?",
+    "ctaText": "Start for free. No account required. 200 questions across all seven areas of the DRE outline.",
+    "teachClass": "a California real estate principles class",
+    "teachWhat": "topics"
+  }
+}

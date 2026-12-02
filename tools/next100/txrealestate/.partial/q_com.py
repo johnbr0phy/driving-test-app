@@ -1,0 +1,1 @@
+/home/user/driving-test-app/tools/next100/txrealestate/q_com.py

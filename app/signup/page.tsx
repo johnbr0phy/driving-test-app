@@ -20,6 +20,7 @@ import { useAccountNavigation } from "@/hooks/useAccountNavigation";
 import { safeAuthDestination } from "@/lib/authDestination";
 import { AccountLoadRetry } from "@/components/AccountLoadRetry";
 import { auth, db } from "@/lib/firebase";
+import { getAccountDoc } from "@/lib/accountLoad";
 import { doc, getDoc, setDoc, serverTimestamp } from "firebase/firestore";
 
 // Marks a Google signup that continues via the mobile full-page redirect
@@ -112,7 +113,7 @@ function SignupPageContent() {
    * the account existed and was handled as a login.
    */
   const handleExistingGoogleAccount = async (uid: string, userEmail: string) => {
-    if (!(await getDoc(doc(db, "users", uid))).exists()) return false;
+    if (!(await getAccountDoc(uid)).exists()) return false;
     // A guest gets AuthContext's keep-which-progress dialog; never save over it here.
     if (!useStore.getState().isGuest) await useStore.getState().loadUserData(uid);
     await handlePostSignup(uid, userEmail);

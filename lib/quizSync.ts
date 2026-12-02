@@ -1,4 +1,5 @@
-import { doc, getDoc, runTransaction } from "firebase/firestore";
+import { doc, runTransaction } from "firebase/firestore";
+import { getAccountDoc } from "@/lib/accountLoad";
 import { db } from "@/lib/firebase";
 import { EMPTY_CODE_PROGRESS, EMPTY_QUIZ_DATA, type QuizCodeProgress, type QuizData } from "@/store/useQuizStore";
 import { assertMcpProgressRevision, captureMcpProgressRevision, throwIfMcpProgressConflict } from "@/lib/mcpProgressGuard";
@@ -15,7 +16,7 @@ const MAX_CODES = 100;
 
 export async function loadQuizData(uid: string): Promise<QuizData | null> {
   throwIfMcpProgressConflict(uid, 'quiz');
-  const snap = await getDoc(doc(db, "users", uid));
+  const snap = await getAccountDoc(uid);
   captureMcpProgressRevision(uid, 'quiz', snap.data());
   const data = snap.exists() ? (snap.data().quizProgress as Partial<QuizData> | undefined) : undefined;
   if (!data) return null;

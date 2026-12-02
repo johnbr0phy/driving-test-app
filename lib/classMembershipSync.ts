@@ -1,4 +1,5 @@
-import { doc, getDoc, runTransaction } from "firebase/firestore";
+import { doc, runTransaction } from "firebase/firestore";
+import { getAccountDoc } from "@/lib/accountLoad";
 import { auth, db } from "@/lib/firebase";
 import type { ClassMembership } from "@/lib/classProgress";
 
@@ -41,7 +42,7 @@ export function setSyncedUid(uid: string | null) {
 }
 
 export async function loadAccountMemberships(uid: string): Promise<ClassMembership[]> {
-  const snap = await getDoc(doc(db, "users", uid));
+  const snap = await getAccountDoc(uid);
   const list = snap.exists() ? snap.data().classMemberships : undefined;
   return Array.isArray(list) ? list.filter(isMembership) : [];
 }

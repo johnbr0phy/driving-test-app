@@ -44,7 +44,7 @@ const fakeFirestore = {
 
 const realLoad = Module._load;
 Module._load = function (request, parent, ...rest) {
-  if (request === 'firebase/firestore') return fakeFirestore;
+  if (request === 'firebase/firestore' || request === 'firebase/firestore/lite') return fakeFirestore;
   if (request === '@/lib/firebase' || /lib[\\/]firebase(\.ts)?$/.test(request)) return { db: {}, auth: {}, default: {} };
   return realLoad.call(this, request, parent, ...rest);
 };

@@ -239,6 +239,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    canotAdmin: "Administrative Procedures",
+    canotActs: "Notarial Acts & Documentation",
+    canotIdentity: "Identification & Subscribing Witnesses",
+    canotImmigration: "Immigration & Foreign Language",
+    canotMisconduct: "Misconduct & Penalties",
+    canotFees: "Fees & Conflicts of Interest",
     calahGeneral: "General Insurance & California Law",
     calahLifeBasics: "Life Basics, Underwriting & Group Life",
     calahLifeContract: "The Life Contract & Taxation",

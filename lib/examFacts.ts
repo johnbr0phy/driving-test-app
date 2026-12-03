@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  canotary: {
+    answer:
+      "The California Notary Public exam is the written test every applicant and every reappointing notary must pass for a commission from the Secretary of State. CPS HR Consulting gives it: 45 multiple-choice items in one hour, closed book, with 40 scored items and a scaled score of at least 70 to pass.",
+    rows: [
+      { label: "Questions", value: "45 multiple choice (40 scored, 5 unscored)" },
+      { label: "Time", value: "1 hour, closed book" },
+      { label: "Pass mark", value: "Scaled score of 70 on a 0 to 100 scale" },
+      { label: "Before the exam", value: "Approved six-hour course (three-hour refresher for some reappointments)" },
+    ],
+    basedOn: "the CPS HR Consulting Notary Exam Information page and the California Secretary of State's 2026 Notary Public Handbook, checked December 2026",
+    source: { name: "CPS HR Consulting: Notary Exam Information", url: "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/" },
+  },
   califeah: {
     answer:
       "California's Life-Only and Accident and Health or Sickness agent exams are set by the California Department of Insurance and given by PSI. Each has 75 multiple-choice questions in 90 minutes; the combined Life, Accident and Health or Sickness exam has 150 questions in 3 hours. The pass mark is 60%.",

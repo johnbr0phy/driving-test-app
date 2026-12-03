@@ -36,6 +36,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { REGIONS, regionHomePath } from "@/lib/region";
 import { landingUpdatedAt, latestLandingUpdate } from "@/lib/landingDates";
 import { allStateLandings } from "./stateLandings";
+import { EXAM_HUBS } from "./examHubs";
 import { teachPagePath, teachPageTests } from "./teachPages";
 import { STATE_EXAM_LANDINGS_UPDATED_AT, TOPIC_PAGES_UPDATED_AT } from "./seoDates";
 import { examTopics, mostMissedPath, topicExams, topicPath } from "./topicPages";
@@ -124,6 +125,8 @@ export async function buildSegment(segment: SitemapSegment): Promise<SitemapEntr
         ...REGIONS.filter((r) => r.code !== "US").map((r) => ({ url: `${SITE_URL}${regionHomePath(r.code)}`, lastModified: HUB_PAGES_UPDATED_AT, changeFrequency: "daily" as const, priority: 0.9 })),
         { url: `${SITE_URL}/teach`, lastModified: HUB_PAGES_UPDATED_AT, changeFrequency: "monthly", priority: 0.7 },
         { url: `${SITE_URL}/about`, lastModified: ABOUT_PAGE_UPDATED_AT, changeFrequency: "monthly", priority: 0.4 },
+        // Hub landings over a group of exams (/concealed-carry-practice-test).
+        ...EXAM_HUBS.map((hub) => ({ url: `${SITE_URL}${hub.path}`, lastModified: hub.updatedAt, changeFrequency: "monthly" as const, priority: 0.8 })),
         // Each landing's own last change (lib/landingDates.ts), not one date for all.
         ...EXAMS_V2.map((exam) => ({
           url: `${SITE_URL}${exam.landingPath}`,
@@ -251,6 +254,7 @@ export function renderIndex(): string {
     latestLandingUpdate(),
     HUB_PAGES_UPDATED_AT,
     QUIZZES_PAGES_UPDATED_AT,
+    ...EXAM_HUBS.map((hub) => hub.updatedAt),
   ].sort().at(-1);
   const body = SITEMAP_SEGMENTS.map(
     (segment) =>

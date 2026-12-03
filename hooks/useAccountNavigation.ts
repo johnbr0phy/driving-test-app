@@ -9,5 +9,6 @@ export function useAccountNavigation() {
   const hydrated = useHydration();
   const loadedUid = useStore(state => state.loadedUid);
   const firestoreLoaded = useStore(state => state.firestoreLoaded);
-  return { user, ...accountNavigationState({ hydrated, authLoading, uid: user?.uid ?? null, loadedUid, firestoreLoaded }) };
+  const loadRetrying = useStore(state => state.loadRetrying);
+  return { user, ...accountNavigationState({ hydrated, authLoading, uid: user?.uid ?? null, loadedUid, firestoreLoaded, loadRetrying }) };
 }

@@ -8,9 +8,9 @@ import { fitUserDocPayload } from '@/lib/userDocBudget';
 import { reportSyncError } from '@/lib/syncErrorReport';
 import { isMcpProgressConflict } from '@/lib/mcpProgressGuard';
 import { createSaveQueue } from '@/lib/saveQueue';
-import { getAccountDoc, readAccount } from '@/lib/accountLoad';
+import { getAccountDoc, readAccount, QUIET_RETRY_DELAY_MS, QUIET_RETRY_TIMEOUT_MS } from '@/lib/accountLoad';
 import { Region, isRegion } from "@/lib/region";
-import { db } from '@/lib/firebase';
+import { auth, db } from '@/lib/firebase';
 import { trackQuestionsAnswered } from '@/lib/analytics';
 import { splitLegacySets } from '@/lib/legacySetSplits';
 import { applyLegacyIdMoves } from '@/lib/legacyIdMoves';
@@ -229,7 +229,8 @@ interface AppState {
   setUserId: (userId: string | null) => void;
   setPhotoURL: (photoURL: string | null) => void;
   setEmailConsent: (consent: boolean) => void;
-  loadUserData: (userId: string) => Promise<void>;
+  // quiet: the store's own one retry after a failed first read (see loadRetrying).
+  loadUserData: (userId: string, quiet?: boolean) => Promise<void>;
   /** null: the account could not be read in time, so it is unknown whether it holds progress. */
   checkUserHasData: (userId: string) => Promise<boolean | null>;
   saveToFirestore: () => Promise<void>;
@@ -289,6 +290,10 @@ interface AppState {
   // Saves to the account that failed in a row (0 after one that worked). Never
   // stored: components/SyncNotice.tsx tells the person once it reaches 3.
   syncFailures: number;
+  // True while the store retries a failed first account read by itself.
+  // Nothing says the load failed until that retry has failed too, so a
+  // momentary failure is never shown. Never stored.
+  loadRetrying: boolean;
   markAccountLoaded: (userId: string) => void;
 }
 
@@ -331,6 +336,29 @@ function storedCompletedTests(completedTests: TestSession[]): unknown[] {
 interface NumberedSnapshot { state: AppState; seq: number }
 let snapshotSeq = 0;
 let savedSeq = 0;
+// Accounts whose failed first read this page has already retried quietly.
+const quietRetried = new Set<string>();
+// After a failed save, the store saves again by itself (scheduleResave).
+let resaveTimer: ReturnType<typeof setTimeout> | null = null;
+
+/**
+ * A failed save is progress that is only on this device until the next save
+ * works, and the next save used to wait for the next answer. Save again by
+ * itself: when the browser comes back online, or after 10 s, 20 s, 40 s ...
+ * (at most 5 minutes) while saves keep failing. One pending retry at a time;
+ * a save that works resets syncFailures, which ends the chain.
+ */
+function scheduleResave(failuresInARow: number, save: () => Promise<void>): void {
+  if (typeof window === 'undefined' || resaveTimer) return;
+  const run = () => {
+    if (resaveTimer) clearTimeout(resaveTimer);
+    resaveTimer = null;
+    window.removeEventListener('online', run);
+    void save();
+  };
+  resaveTimer = setTimeout(run, Math.min(10_000 * 2 ** Math.max(0, failuresInARow - 1), 300_000));
+  window.addEventListener('online', run);
+}
 let writeAccount: (snapshot: AppState, seq: number) => Promise<void> = async () => {};
 const saveQueue = createSaveQueue<NumberedSnapshot>(({ state, seq }) => writeAccount(state, seq));
 
@@ -399,6 +427,7 @@ export const useStore = create<AppState>()(
       firestoreLoaded: false,
       loadedUid: null,
       syncFailures: 0,
+      loadRetrying: false,
 
       // Actions
       setLanguage: (lang: Language) => {
@@ -1053,11 +1082,11 @@ export const useStore = create<AppState>()(
       },
 
       // Firebase sync functions
-      loadUserData: async (userId: string) => {
+      loadUserData: async (userId: string, quiet = false) => {
         let movedLegacyIds = false;
         const loadStarted = Date.now();
         try {
-          const userDoc = await readAccount(userId);
+          const userDoc = await readAccount(userId, quiet ? QUIET_RETRY_TIMEOUT_MS : undefined);
           captureMcpProgressRevision(userId, 'catalog', userDoc.data());
           if (userDoc.exists()) {
             // Old ids of exams that moved (ASWB Clinical shared K53 Code 3's block).
@@ -1155,7 +1184,20 @@ export const useStore = create<AppState>()(
           if (movedLegacyIds) get().saveToFirestore();
         } catch (error) {
           console.error('Error loading user data:', error);
-          reportSyncError('load', userId, error, { seconds: Math.round((Date.now() - loadStarted) / 100) / 10 });
+          // The first failure on a page is retried once, quietly: the page
+          // keeps working and saves stay paused (loadedUid is unset), and only
+          // a second failure shows the load notice and is reported. Only for
+          // the account that is signed in, and never twice on one page.
+          if (!quiet && !quietRetried.has(userId) && auth?.currentUser?.uid === userId) {
+            quietRetried.add(userId);
+            set({ firestoreLoaded: true, loadRetrying: true });
+            setTimeout(() => {
+              const retry = auth?.currentUser?.uid === userId ? get().loadUserData(userId, true) : Promise.resolve();
+              void retry.finally(() => set({ loadRetrying: false }));
+            }, QUIET_RETRY_DELAY_MS);
+            return;
+          }
+          reportSyncError('load', userId, error, { seconds: Math.round((Date.now() - loadStarted) / 100) / 10, quietRetry: quiet });
           // Mark as loaded even on failure so gated UI doesn't hang forever
           set({ firestoreLoaded: true });
         }
@@ -1341,8 +1383,11 @@ export const useStore = create<AppState>()(
               break;
             } catch (error) {
               const code = (error as { code?: unknown } | null)?.code;
-              if (attempt >= 3 || (code !== 'failed-precondition' && code !== 'aborted')) throw error;
-              await new Promise((resolve) => setTimeout(resolve, attempt * 700));
+              // unavailable ("Connection failed") and deadline-exceeded are a
+              // dropped or slow connection (Dec 3, 2026): worth a longer pause.
+              const connection = code === 'unavailable' || code === 'deadline-exceeded';
+              if (attempt >= 3 || (code !== 'failed-precondition' && code !== 'aborted' && !connection)) throw error;
+              await new Promise((resolve) => setTimeout(resolve, attempt * (connection ? 2_000 : 700)));
             }
           }
           savedSeq = Math.max(savedSeq, seq);
@@ -1352,7 +1397,10 @@ export const useStore = create<AppState>()(
           // A save that fails is progress that exists on this device only.
           // Count it so the person is told (an assistant-reset conflict has
           // its own handling and is not a failure to report).
-          if (!isMcpProgressConflict(error) && get().userId === userId) set({ syncFailures: get().syncFailures + 1 });
+          if (!isMcpProgressConflict(error) && get().userId === userId) {
+            set({ syncFailures: get().syncFailures + 1 });
+            scheduleResave(get().syncFailures, () => get().saveToFirestore());
+          }
           reportSyncError('save', userId, error, { ...sizes, conflict: isMcpProgressConflict(error), failuresInARow: get().syncFailures });
         }
       },
@@ -1539,7 +1587,7 @@ export const useStore = create<AppState>()(
       name: 'driving-test-storage',
       version: DATA_VERSION,
       // loadedUid must come from this page load's own read of the account.
-      partialize: ({ loadedUid: _loadedUid, syncFailures: _syncFailures, ...rest }) => rest,
+      partialize: ({ loadedUid: _loadedUid, syncFailures: _syncFailures, loadRetrying: _loadRetrying, ...rest }) => rest,
       storage: createJSONStorage(() => {
         // Only use localStorage on the client side
         if (typeof window !== 'undefined') {

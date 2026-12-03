@@ -8,6 +8,8 @@ global.React = React;
 let read;
 class MainTimestamp { constructor(seconds, nanoseconds) { this.seconds = seconds; this.nanoseconds = nanoseconds; } }
 let authState;
+// Firebase auth as the store sees it; only the quiet-retry tests sign anyone in.
+const firebaseMock = { db: {}, auth: undefined };
 let buttonBusy = false;
 let writes = 0;
 let useStore;
@@ -22,7 +24,7 @@ try {
       updateDoc: async () => { writes++; },
       runTransaction: async () => { writes++; },
     };
-    if (request === '@/lib/firebase') return { db: {} };
+    if (request === '@/lib/firebase') return firebaseMock;
     return originalLoad.call(this, request, parent, ...rest);
   };
   ({ useStore } = require('../store/useStore.ts'));
@@ -44,7 +46,7 @@ try {
   ({ ProgressSyncConflictNotice } = require('../components/ProgressSyncConflictNotice.tsx'));
 } finally { Module._load = originalLoad; }
 
-const { ACCOUNT_LOAD_TIMEOUT_MS, ACCOUNT_LOAD_RETRY_TIMEOUT_MS } = require('../lib/accountLoad.ts');
+const { ACCOUNT_LOAD_TIMEOUT_MS, ACCOUNT_LOAD_RETRY_TIMEOUT_MS, QUIET_RETRY_DELAY_MS, QUIET_RETRY_TIMEOUT_MS } = require('../lib/accountLoad.ts');
 const guard = require('../lib/mcpProgressGuard.ts');
 const snapshot = (count) => ({
   exists: () => true,
@@ -65,8 +67,9 @@ function setup(t, uid) {
   t.mock.timers.enable({ apis: ['setTimeout'] });
   t.mock.method(console, 'error', () => {});
   t.mock.method(console, 'warn', () => {});
+  firebaseMock.auth = undefined;
   useStore.setState({
-    userId: uid, isGuest: false, loadedUid: null, firestoreLoaded: false,
+    userId: uid, isGuest: false, loadedUid: null, firestoreLoaded: false, loadRetrying: false,
     primaryExam: null, region: null, training: { ...useStore.getState().training, correctCount: 7 },
   });
   authState = { user: { uid }, loading: true };
@@ -265,4 +268,65 @@ test('a Lite SDK timestamp is handed on as the main SDK kind; plain data is unto
   assert.ok(stamped.createdAt instanceof MainTimestamp);
   assert.ok(stamped.nested[0].at instanceof MainTimestamp);
   assert.equal(stamped.createdAt.seconds, 5);
+});
+
+test('a failed first read is retried quietly: no notice when the retry works', async (t) => {
+  setup(t, 'quiet-ok');
+  firebaseMock.auth = { currentUser: { uid: 'quiet-ok' } };
+  read = async () => { throw Object.assign(new Error('Failed to get document because the client is offline.'), { code: 'internal' }); };
+  await useStore.getState().loadUserData('quiet-ok');
+  authState.loading = false;
+  assert.equal(useStore.getState().loadRetrying, true);
+  assert.equal(notice(), null, 'nothing is shown while the store retries by itself');
+  await useStore.getState().saveToFirestore();
+  assert.equal(writes, 0, 'saves stay paused until the account has loaded');
+  read = async () => snapshot(21);
+  t.mock.timers.tick(QUIET_RETRY_DELAY_MS);
+  await settle(); await settle();
+  assert.equal(useStore.getState().loadedUid, 'quiet-ok');
+  assert.equal(useStore.getState().training.correctCount, 21);
+  assert.equal(useStore.getState().loadRetrying, false);
+  assert.equal(notice(), null);
+});
+
+test('the notice shows only after the quiet retry fails too, and only once a page retries quietly', async (t) => {
+  setup(t, 'quiet-fails');
+  firebaseMock.auth = { currentUser: { uid: 'quiet-fails' } };
+  read = () => new Promise(() => {});
+  const first = useStore.getState().loadUserData('quiet-fails');
+  t.mock.timers.tick(ACCOUNT_LOAD_RETRY_TIMEOUT_MS);
+  await first;
+  authState.loading = false;
+  assert.equal(notice(), null);
+  t.mock.timers.tick(QUIET_RETRY_DELAY_MS);
+  await settle();
+  t.mock.timers.tick(QUIET_RETRY_TIMEOUT_MS);
+  await settle(); await settle();
+  assert.equal(useStore.getState().loadRetrying, false);
+  assert.equal(notice().type, AccountLoadNotice);
+  // Try again fails at once: no second quiet phase hides the notice.
+  read = async () => { throw Object.assign(new Error('down'), { code: 'internal' }); };
+  await tryAgain().props.onClick();
+  assert.equal(useStore.getState().loadRetrying, false);
+  assert.equal(notice().type, AccountLoadNotice);
+});
+
+test('no quiet retry for an account that is no longer signed in', async (t) => {
+  setup(t, 'quiet-signed-out');
+  firebaseMock.auth = { currentUser: { uid: 'quiet-signed-out' } };
+  let reads = 0;
+  read = async () => { reads++; throw Object.assign(new Error('down'), { code: 'internal' }); };
+  await useStore.getState().loadUserData('quiet-signed-out');
+  firebaseMock.auth = { currentUser: null };
+  t.mock.timers.tick(QUIET_RETRY_DELAY_MS);
+  await settle();
+  assert.equal(reads, 1);
+  assert.equal(useStore.getState().loadRetrying, false);
+});
+
+test('the inline retry screens wait for the quiet retry too', () => {
+  const { accountNavigationState } = require('../lib/authDestination.ts');
+  const base = { hydrated: true, authLoading: false, uid: 'u', loadedUid: null, firestoreLoaded: true };
+  assert.equal(accountNavigationState(base).loadFailed, true);
+  assert.equal(accountNavigationState({ ...base, loadRetrying: true }).loadFailed, false);
 });

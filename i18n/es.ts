@@ -239,6 +239,13 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    caccwSafety: "Firearm Safety, Handling & Shooting",
+    caccwStorage: "Safe Storage & Children",
+    caccwTransport: "Transport & Firearms in Vehicles",
+    caccwPlaces: "Where You May Carry",
+    caccwLicense: "License Conditions & Carry Law",
+    caccwForce: "Use of a Firearm & Lethal Force",
+    caccwMental: "Mental Health & Resources",
     txltcCarry: "Carrying a Handgun & Prohibited Places",
     txltcForce: "Use of Force & Deadly Force",
     txltcDispute: "Nonviolent Dispute Resolution",

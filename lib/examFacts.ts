@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  caccw: {
+    answer:
+      "The California CCW course written exam is the test every applicant for a license to carry a concealed firearm takes during the required course of training, given by a DOJ certified CCW instructor. Penal Code 26165 sets a course of at least 16 hours for new applicants and at least 8 hours for renewals, lists the topics, and requires a written examination and live-fire exercises. California sets no statewide question count or pass mark, so each course writes its own exam.",
+    rows: [
+      { label: "Who gives it", value: "A DOJ certified CCW instructor, in a course accepted by your sheriff or police chief" },
+      { label: "Topics", value: "Safety, handling, shooting, storage, transport, where you may carry, use of a firearm and lethal force, mental health" },
+      { label: "Course length", value: "At least 16 hours for a new license, at least 8 hours for a renewal" },
+      { label: "Pass mark", value: "Not set statewide; your course sets it" },
+      { label: "Also required", value: "Live-fire exercises with each firearm to be listed on the license" },
+    ],
+    basedOn: "California Penal Code 26165 and the California DOJ CCW regulations (Title 11, sections 4400 to 4440), checked December 2026",
+    source: { name: "California DOJ: CCW Program DOJ Certified Instructor information", url: "https://oag.ca.gov/firearms/ccwcert" },
+  },
   txltc: {
     answer:
       "The Texas License to Carry written exam is the written section of the handgun proficiency examination that every LTC applicant takes after the four to six hour classroom course, given by a DPS-certified instructor or an approved online course provider. Texas law sets four subjects: weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, and safe storage. An applicant needs at least 70 percent on both the written exam and the shooting demonstration.",

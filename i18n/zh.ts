@@ -241,6 +241,16 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    flreLicense: "License Law, Licensure & the Commission",
+    flreRelations: "Brokerage Relationships & Disclosures",
+    flreBrokerage: "Brokerage Activities & Escrow",
+    flreViolations: "Violations, Fair Housing & Landlord-Tenant Law",
+    flreProperty: "Property Rights, Estates & Condominiums",
+    flreTitles: "Titles, Deeds & Legal Descriptions",
+    flreContracts: "Real Estate Contracts & Disclosures",
+    flreMortgages: "Mortgages & Sources of Financing",
+    flreClosingTax: "Computations, Closings & Taxes",
+    flreAppraisal: "Appraisal, Markets, Investment & Planning",
     txltcCarry: "Carrying a Handgun & Prohibited Places",
     txltcForce: "Use of Force & Deadly Force",
     txltcDispute: "Nonviolent Dispute Resolution",

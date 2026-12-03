@@ -8755,6 +8755,20 @@
     --brand-gradient-to: 8 40% 96%;
   }
 
+  /* Florida Real Estate Sales Associate theme (US): deep Gulf sunset red */
+  [data-theme="flrealestate"] {
+    --brand: 9 100% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 9 40% 96%;
+    --brand-hover: 9 100% 10%;
+    --brand-dark: 9 100% 8%;
+    --brand-darker: 9 95% 5%;
+    --brand-muted: 9 30% 68%;
+    --brand-border: 9 30% 80%;
+    --brand-border-light: 9 25% 90%;
+    --brand-gradient-to: 359 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8801,6 +8815,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="flrealestate"] {
+    --brand: 9 100% 44.9%;
+    --brand-hover: 9 100% 36.9%;
+    --brand-light: 9 40% 13%;
+    --brand-gradient-to: 359 40% 11%;
+    --brand-border-light: 9 25% 24%;
+    --brand-border: 9 30% 34%;
+    --brand-muted: 9 30% 45%;
+    --brand-dark: 9 100% 65%;
+    --brand-darker: 9 95% 78%;
   }
 
   .dark [data-theme="txltc"] {

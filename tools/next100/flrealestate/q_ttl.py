@@ -36,7 +36,7 @@ Q = [
      "Law: s. 689.01(1), F.S."),
     ("What does the habendum clause of a deed do?",
      "Defines the ownership interest conveyed",
-     ["States the price paid", "Names the grantor and grantee", "Gives the legal description"],
+     ["Gives the words that transfer the title", "Promises the grantor holds good title", "Lists the limits the title is subject to"],
      "The FREC Course I syllabus: the habendum clause defines the quality of the ownership interest being conveyed. The granting clause holds the words of conveyance.",
      "Syllabus: FREC Course I, Section 9, VI.B-C"),
     ("A grantor wants to pass along whatever interest he may have and promise nothing about title. Which deed fits?",

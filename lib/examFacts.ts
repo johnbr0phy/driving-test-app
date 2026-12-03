@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  flrealestate: {
+    answer:
+      "The Florida Real Estate Sales Associate Examination is the state licensing exam of the Department of Business and Professional Regulation (DBPR) and the Florida Real Estate Commission, given on computer at Pearson VUE test centers. It has 100 multiple-choice questions, a time limit of three and a half hours, and a pass mark of 75 points out of 100. It is closed book.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "3 hours 30 minutes" },
+      { label: "Pass mark", value: "75 points out of 100" },
+      { label: "Format", value: "Closed book, on computer at Pearson VUE" },
+    ],
+    basedOn: "the DBPR Candidate Information Booklet for the Real Estate Sales Associate Examination (effective January 2025), checked December 2026",
+    source: { name: "DBPR: Candidate Information Booklet, Real Estate Sales Associate Examination", url: "https://www2.myfloridalicense.com/servop/testing/documents/RE%5Fsales%5Fcibs.pdf" },
+  },
   txltc: {
     answer:
       "The Texas License to Carry written exam is the written section of the handgun proficiency examination that every LTC applicant takes after the four to six hour classroom course, given by a DPS-certified instructor or an approved online course provider. Texas law sets four subjects: weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, and safe storage. An applicant needs at least 70 percent on both the written exam and the shooting demonstration.",

@@ -49,7 +49,8 @@ test("a specific life agent search excludes the combined life and health exam", 
 });
 
 test("state variants stay scoped to the named state and are not duplicated", () => {
-  assert.deepEqual(hrefs("california life"), ["/life-health-insurance/ca/dashboard"]);
+  // California also has its own Life and Health agent exam in the catalog.
+  assert.deepEqual(hrefs("california life"), ["/life-health-insurance/ca/dashboard", "/california-life-health-agent/dashboard"]);
   const texas = hrefs("texas");
   assert.equal(texas.length, new Set(texas).size);
   assert.ok(!hrefs("life").includes("/life-health-insurance/tx/dashboard"));

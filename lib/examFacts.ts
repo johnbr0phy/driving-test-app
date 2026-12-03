@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ahip: {
+    answer:
+      "The AHIP Medicare + Fraud, Waste and Abuse (MFWA) course is the annual online training that most Medicare Advantage and Part D plans accept to meet the CMS rule that agents and brokers be trained and tested every year. AHIP's FAQ says the final exam has 50 questions drawn at random from the five Medicare modules, needs 90% to pass, is not open book, and is submitted automatically at the two-hour mark.",
+    rows: [
+      { label: "Questions", value: "50, drawn from five Medicare modules" },
+      { label: "Time", value: "2 hours per attempt" },
+      { label: "Pass mark", value: "90%" },
+      { label: "Renewal", value: "Every year, before selling for the new plan year" },
+    ],
+    basedOn: "AHIP's Medicare training FAQ and user guide and the CMS 2027 Agent and Broker Training and Testing Guidelines, checked December 2026",
+    source: { name: "AHIP Medicare + Fraud, Waste, and Abuse online course", url: "https://www.ahipmedicaretraining.com/" },
+  },
   hkeaqe: {
     answer:
       "The Hong Kong Estate Agents Qualifying Examination (EAQE) and Salespersons Qualifying Examination (SQE) are multiple-choice exams set by the Estate Agents Authority and run by the VTC PEAK Exam Centre. Each has 50 questions in two parts, and you must score at least 60% in both parts to pass. The EAQE gives 3 hours and leads to an estate agent or salesperson licence, the SQE gives 2 hours 30 minutes and leads to a salesperson licence.",

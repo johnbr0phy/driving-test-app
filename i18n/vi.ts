@@ -239,6 +239,13 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ahipBasics: "Medicare Basics & Medigap",
+    ahipAdvantage: "Medicare Advantage Plans",
+    ahipPartD: "Part D Drug Coverage",
+    ahipEnrollment: "Enrollment & Disenrollment",
+    ahipMarketing: "Marketing & Communications",
+    ahipAgent: "Agent Oversight & Compensation",
+    ahipFraud: "Fraud, Waste & Abuse",
     eaqTrade: "The Hong Kong Estate Agency Trade",
     eaqOrdinance: "Estate Agents Ordinance & Licensing",
     eaqPractice: "Code of Ethics, Practice Regulation & First Sales",

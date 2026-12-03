@@ -8797,6 +8797,20 @@
     --brand-gradient-to: 38 40% 96%;
   }
 
+  /* Massachusetts LTC safety course theme (US): deep cranberry */
+  [data-theme="maltc"] {
+    --brand: 354 44% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 354 40% 96%;
+    --brand-hover: 354 44% 8%;
+    --brand-dark: 354 44% 6%;
+    --brand-darker: 354 39% 4%;
+    --brand-muted: 354 30% 68%;
+    --brand-border: 354 30% 80%;
+    --brand-border-light: 354 25% 90%;
+    --brand-gradient-to: 344 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8843,6 +8857,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="maltc"] {
+    --brand: 354 44% 50%;
+    --brand-hover: 354 44% 42%;
+    --brand-light: 354 40% 13%;
+    --brand-gradient-to: 344 40% 11%;
+    --brand-border-light: 354 25% 24%;
+    --brand-border: 354 30% 34%;
+    --brand-muted: 354 30% 45%;
+    --brand-dark: 354 44% 65%;
+    --brand-darker: 354 39% 78%;
   }
 
   .dark [data-theme="njcarry"] {

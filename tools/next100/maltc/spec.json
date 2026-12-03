@@ -1,0 +1,278 @@
+{
+  "id": "maltc",
+  "stateCode": "MALTC",
+  "idBase": "auto",
+  "slug": "/massachusetts-ltc",
+  "landingPath": "/massachusetts-ltc-practice-test",
+  "bankFile": "data/massachusetts-ltc-questions.json",
+  "sourcesDir": "tools/next100/maltc",
+  "name": "Massachusetts LTC Firearms Safety Course Practice Test",
+  "shortName": "Massachusetts LTC Safety Course",
+  "examLabel": "Massachusetts Basic Firearms Safety course exam",
+  "fullName": "Massachusetts Basic Firearms Safety (BFS) course written examination for a License to Carry",
+  "questionIdPrefix": "MALTC-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "M.G.L. c. 140 s. 131P(b)(ii) as amended by St. 2024 c. 135 (read 2026-12-03) lists the eight topics every Basic Firearms Safety course must teach, in force for courses from April 2, 2026 (State Police notice of February 24, 2026). The written exam covers the seven classroom topics; live fire is shot, not written. The State Police publish no weights, so the split is this bank's, with the most room for the law: safe handling 7, operation 5, securing and childproofing 6, injury and suicide prevention 5, possession and license law 9, carrying, transport and prohibited areas 9, use of force 7, disengagement 2 (50 per test, pools four times that). Pass mark 70 from the State Police's proposed 515 CMR 3.03(3), which also sets at least 25 multiple-choice questions.",
+  "categories": [
+    {
+      "key": "maltcSafety",
+      "label": "Safe Handling & Use",
+      "perTest": 7,
+      "segment": "SAF"
+    },
+    {
+      "key": "maltcOperation",
+      "label": "How Firearms Work",
+      "perTest": 5,
+      "segment": "OPR"
+    },
+    {
+      "key": "maltcStorage",
+      "label": "Secure Storage & Childproofing",
+      "perTest": 6,
+      "segment": "STO"
+    },
+    {
+      "key": "maltcSuicide",
+      "label": "Injury & Suicide Prevention",
+      "perTest": 5,
+      "segment": "SUI"
+    },
+    {
+      "key": "maltcLicense",
+      "label": "Licenses, Registration & Transfers",
+      "perTest": 9,
+      "segment": "LIC"
+    },
+    {
+      "key": "maltcCarry",
+      "label": "Carrying, Transport & Prohibited Areas",
+      "perTest": 9,
+      "segment": "CAR"
+    },
+    {
+      "key": "maltcForce",
+      "label": "Use of Force Law",
+      "perTest": 7,
+      "segment": "FRC"
+    },
+    {
+      "key": "maltcDisengage",
+      "label": "Disengagement & Avoiding Conflict",
+      "perTest": 2,
+      "segment": "DIS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Safe Handling & How Firearms Work",
+      "categories": [
+        "maltcSafety",
+        "maltcOperation"
+      ]
+    },
+    {
+      "name": "Storage, Childproofing & Suicide Prevention",
+      "categories": [
+        "maltcStorage",
+        "maltcSuicide"
+      ]
+    },
+    {
+      "name": "Licenses, Registration & Transfers",
+      "categories": [
+        "maltcLicense"
+      ]
+    },
+    {
+      "name": "Carrying, Transport & Prohibited Areas",
+      "categories": [
+        "maltcCarry"
+      ]
+    },
+    {
+      "name": "Use of Force & Disengagement",
+      "categories": [
+        "maltcForce",
+        "maltcDisengage"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Massachusetts LTC course progress and track every question you miss",
+    "trainingSub": "Five sets that follow the topics Massachusetts law sets for the Basic Firearms Safety course: safe handling, storage and suicide prevention, license and registration rules, carrying and transport, and use of force. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the Basic Firearms Safety course topics, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Safe Handling & How Firearms Work.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your Basic Firearms Safety course."
+    ],
+    "sourceLine": "Based on M.G.L. chapter 140 sections 121 to 131Y, chapter 269, the Massachusetts self-defense jury instructions and State Police course material. Original questions; this is study help, not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 354,
+    "saturation": 44,
+    "lightness": 12,
+    "comment": "Massachusetts LTC safety course theme (US): deep cranberry"
+  },
+  "mascot": "security",
+  "catalog": {
+    "blurb": "Practice for the written exam at the end of the Massachusetts Basic Firearms Safety course, the class every new License to Carry applicant needs: safe handling, how handguns work, locked storage and childproofing, suicide prevention, license, registration and transfer rules, carrying and transport, prohibited areas, self-defense law and the duty to avoid a fight.",
+    "org": "Massachusetts State Police · Basic Firearms Safety course",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "massachusetts ltc test ma ltc class test massachusetts license to carry test basic firearms safety course test bfs course exam massachusetts gun license test ma fid card test mass ltc practice questions ma gun safety course test chapter 135 firearms course",
+    "searchCases": [
+      [
+        "massachusetts ltc test",
+        "US"
+      ],
+      [
+        "ma basic firearms safety course test",
+        "US"
+      ],
+      [
+        "massachusetts license to carry exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a Massachusetts Basic Firearms Safety course",
+  "facts": {
+    "answer": "The Massachusetts Basic Firearms Safety (BFS) course exam is the written test at the end of the safety course that every new License to Carry or Firearm Identification Card applicant must complete under M.G.L. chapter 140 section 131P. A State Police certified instructor gives it. The State Police told instructors in February 2026 to use a 25-question multiple-choice exam covering each course topic, and its proposed regulation sets a passing score of 70.",
+    "rows": [
+      {
+        "label": "Who gives it",
+        "value": "A State Police certified Basic Firearms Safety instructor"
+      },
+      {
+        "label": "Questions",
+        "value": "At least 25 multiple choice (State Police notice, February 2026; proposed 515 CMR 3.03)"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70 or higher (proposed 515 CMR 3.03)"
+      },
+      {
+        "label": "Topics",
+        "value": "Safe handling and storage, childproofing, firearms law, operation, suicide prevention, use of force, disengagement"
+      },
+      {
+        "label": "Also required",
+        "value": "Live firearms training, once the State Police regulation is in force"
+      }
+    ],
+    "basedOn": "M.G.L. chapter 140 section 131P, the State Police Basic Firearms Safety curriculum notice of February 24, 2026 and the proposed 515 CMR 3.00, checked December 2026",
+    "source": {
+      "name": "Mass.gov: Firearms Safety Instructors Certification Program",
+      "url": "https://www.mass.gov/info-details/firearms-safety-instructors-certification-program"
+    }
+  },
+  "landing": {
+    "title": "Free Massachusetts LTC Practice Test 2026 - Firearms Safety Course Exam Prep",
+    "metaDescription": "Massachusetts LTC practice test: 200 original questions on safe handling, storage, license and carry law, prohibited areas and self-defense. Start free.",
+    "description": "Practice for the written exam at the end of the Massachusetts Basic Firearms Safety course, required for a License to Carry: 200 original questions on the topics state law sets for the course, covering safe handling, how handguns work, locked storage and childproofing, suicide prevention, license, registration and transfer rules, carrying in a vehicle, prohibited areas, self-defense law and the duty to avoid a fight. Four 50-question tests with a 70% pass mark and an explanation on every question.",
+    "keywords": "Massachusetts LTC practice test, Massachusetts license to carry test, MA basic firearms safety course test, BFS course exam questions, Massachusetts gun license test 2026, MA LTC class test, Massachusetts FID card test, Massachusetts firearms safety certificate",
+    "currency": "USD",
+    "subtitle": "200 Massachusetts firearms safety course questions on handling, storage, carry law and self-defense. Free to start, no account needed.",
+    "featureList": [
+      "200 Massachusetts Basic Firearms Safety course practice questions",
+      "4 practice tests of 50 questions with a 70% pass mark",
+      "All seven classroom topics in the state course law",
+      "5 training sets by topic",
+      "Instant feedback with the law behind each answer"
+    ],
+    "howTrain": "Five training sets by topic, from Safe Handling & How Firearms Work to Use of Force & Disengagement. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every classroom topic of the course, with a 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Topics in Massachusetts Law",
+    "blueprintIntro": "Chapter 140 section 131P lists what every Basic Firearms Safety course must teach, and the State Police require the written exam to address each classroom topic. The State Police do not publish how many questions come from each one, so the practice tests here give the most room to the law, where the detail is: licenses and registration, carrying and transport, and use of force.",
+    "contentAreas": [
+      {
+        "name": "Safe use and handling of firearms",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Operation, potential dangers and basic competency",
+        "weight": "5 of 50 here"
+      },
+      {
+        "name": "Securing and childproofing firearms",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "Injury and suicide prevention and harm reduction",
+        "weight": "5 of 50 here"
+      },
+      {
+        "name": "Laws on possession: licenses, registration and transfers",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Laws on transportation and carrying, including prohibited areas",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Laws on the use of force",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Disengagement tactics",
+        "weight": "2 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the Massachusetts Firearms Safety Course Exam",
+    "studyTips": [
+      {
+        "title": "Learn the storage rule word for word",
+        "body": "A firearm that is not carried by or under the control of its owner must be in a locked container or fitted with an engaged tamper-resistant lock. Know what counts as a locked container, how the rule changes in a vehicle, and why access by anyone under 18 raises the stakes."
+      },
+      {
+        "title": "Sort out what each license covers",
+        "body": "A Firearm Identification Card covers rifles and shotguns that are not large capacity or semiautomatic. A License to Carry covers handguns and more. Learn the ages, how long each lasts, and the deadlines for registering a firearm and reporting a sale, loss, theft or change of address."
+      },
+      {
+        "title": "Know when force is lawful",
+        "body": "Massachusetts expects you to use every reasonable way to avoid a fight before using force, with one exception inside your own dwelling. Learn the difference between deadly and non-deadly force, why deadly force can never protect property alone, and when the right to self-defense ends."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest topic, so you walk into class with room above the 70 percent line."
+      }
+    ],
+    "faqHeading": "Massachusetts LTC Safety Course Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there a written test to get a Massachusetts LTC?",
+        "a": "Yes. Chapter 140 section 131P requires every new License to Carry or Firearm Identification Card applicant to hold a Basic Firearms Safety certificate, and an instructor may not issue one to a student who has not passed the written examination set under the State Police colonel's rules. The exam comes at the end of the course."
+      },
+      {
+        "q": "How many questions are on the exam and what score passes?",
+        "a": "The State Police told instructors in February 2026 to submit a written exam of 25 multiple-choice questions addressing each topic of instruction. The proposed State Police regulation, 515 CMR 3.03, sets a minimum of 25 multiple-choice questions and a passing score of 70 or higher. That regulation was still a proposal when this page was checked, so ask your instructor how your course scores its exam."
+      },
+      {
+        "q": "What does the Basic Firearms Safety course cover?",
+        "a": "Section 131P lists eight topics: safe use, handling and storage; securing and childproofing; the laws on possession, transportation and storage; operation, potential dangers and basic competency; injury and suicide prevention and harm reduction; the laws on use of force; disengagement tactics; and live firearms training. The written exam covers the first seven."
+      },
+      {
+        "q": "Do I have to shoot a gun to pass the course?",
+        "a": "The law adds live firearms training to the course. The Executive Office of Public Safety and Security said in March 2026 that live fire does not need to be included until the regulation on its content is in force. Check the current rule with your instructor or the State Police Firearms Compliance Unit."
+      },
+      {
+        "q": "Are these the real course exam questions?",
+        "a": "No. Each approved course uses its own State Police approved exam. Every question here is written by Tigertest from the Massachusetts statutes, the state's self-defense jury instructions and State Police course material, so it covers the same topics without copying any exam. Tigertest is not affiliated with the Massachusetts State Police, and this practice is study help, not legal advice."
+      },
+      {
+        "q": "Can I practice before I take the class?",
+        "a": "Yes. You can practice before, during or after the course. Each question explains the law or safety rule behind the answer, which makes the classroom hours easier to follow."
+      }
+    ],
+    "ctaHeading": "Ready for Your Firearms Safety Course?",
+    "ctaText": "Start for free. No account required. 200 questions across every classroom topic of the course.",
+    "teachClass": "a Basic Firearms Safety class",
+    "teachWhat": "course topics"
+  }
+}

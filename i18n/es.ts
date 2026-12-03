@@ -239,6 +239,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    maltcSafety: "Safe Handling & Use",
+    maltcOperation: "How Firearms Work",
+    maltcStorage: "Secure Storage & Childproofing",
+    maltcSuicide: "Injury & Suicide Prevention",
+    maltcLicense: "Licenses, Registration & Transfers",
+    maltcCarry: "Carrying, Transport & Prohibited Areas",
+    maltcForce: "Use of Force Law",
+    maltcDisengage: "Disengagement & Avoiding Conflict",
     njcSafety: "Safety Rules & Handgun Basics",
     njcStorage: "Safe Storage & Transport",
     njcForce: "Use of Force Principles & Force Options",

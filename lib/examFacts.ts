@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  maltc: {
+    answer:
+      "The Massachusetts Basic Firearms Safety (BFS) course exam is the written test at the end of the safety course that every new License to Carry or Firearm Identification Card applicant must complete under M.G.L. chapter 140 section 131P. A State Police certified instructor gives it. The State Police told instructors in February 2026 to use a 25-question multiple-choice exam covering each course topic, and its proposed regulation sets a passing score of 70.",
+    rows: [
+      { label: "Who gives it", value: "A State Police certified Basic Firearms Safety instructor" },
+      { label: "Questions", value: "At least 25 multiple choice (State Police notice, February 2026; proposed 515 CMR 3.03)" },
+      { label: "Pass mark", value: "70 or higher (proposed 515 CMR 3.03)" },
+      { label: "Topics", value: "Safe handling and storage, childproofing, firearms law, operation, suicide prevention, use of force, disengagement" },
+      { label: "Also required", value: "Live firearms training, once the State Police regulation is in force" },
+    ],
+    basedOn: "M.G.L. chapter 140 section 131P, the State Police Basic Firearms Safety curriculum notice of February 24, 2026 and the proposed 515 CMR 3.00, checked December 2026",
+    source: { name: "Mass.gov: Firearms Safety Instructors Certification Program", url: "https://www.mass.gov/info-details/firearms-safety-instructors-certification-program" },
+  },
   njcarry: {
     answer:
       "New Jersey requires training before it issues a Permit to Carry a Handgun: an online review of the State Police Firearms Safety and Awareness material, classroom instruction on the use of force from a certified firearms instructor, and the CCARE range qualification. The State sets no written exam. The scored part is the range: 50 rounds at an FBI type Q target from 3, 5, 7, 10 and 15 yards, with at least 40 hits, which is 80 percent.",

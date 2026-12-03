@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  txltc: {
+    answer:
+      "The Texas License to Carry written exam is the written section of the handgun proficiency examination that every LTC applicant takes after the four to six hour classroom course, given by a DPS-certified instructor or an approved online course provider. Texas law sets four subjects: weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, and safe storage. An applicant needs at least 70 percent on both the written exam and the shooting demonstration.",
+    rows: [
+      { label: "Who gives it", value: "A DPS-certified LTC instructor or approved online course provider" },
+      { label: "Subjects", value: "Weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, safe storage" },
+      { label: "Pass mark", value: "70% on the written exam and 70% on the shooting demonstration" },
+      { label: "Attempts", value: "Three opportunities to pass within a 12-month period" },
+      { label: "Classroom course", value: "4 to 6 hours, plus range instruction with a certified instructor" },
+    ],
+    basedOn: "Texas Government Code 411.188, 37 Texas Administrative Code 6.14 and the Texas DPS training requirements page, checked December 2026",
+    source: { name: "Texas DPS: License to Carry training requirements", url: "https://www.dps.texas.gov/section/handgun-licensing/faq/training-requirements" },
+  },
   ahip: {
     answer:
       "The AHIP Medicare + Fraud, Waste and Abuse (MFWA) course is the annual online training that most Medicare Advantage and Part D plans accept to meet the CMS rule that agents and brokers be trained and tested every year. AHIP's FAQ says the final exam has 50 questions drawn at random from the five Medicare modules, needs 90% to pass, is not open book, and is submitted automatically at the two-hour mark.",

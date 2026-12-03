@@ -241,6 +241,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    txltcCarry: "Carrying a Handgun & Prohibited Places",
+    txltcForce: "Use of Force & Deadly Force",
+    txltcDispute: "Nonviolent Dispute Resolution",
+    txltcSafety: "Handgun Use, Safety & Holsters",
+    txltcStorage: "Safe Storage & Children",
+    txltcLicense: "License Rules & Duties",
     ahipBasics: "Medicare Basics & Medigap",
     ahipAdvantage: "Medicare Advantage Plans",
     ahipPartD: "Part D Drug Coverage",

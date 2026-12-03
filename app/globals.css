@@ -8741,6 +8741,20 @@
     --brand-gradient-to: 194 40% 96%;
   }
 
+  /* Texas License to Carry theme (US): dark saddle leather brown */
+  [data-theme="txltc"] {
+    --brand: 18 22% 13%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 40% 96%;
+    --brand-hover: 18 22% 9%;
+    --brand-dark: 18 22% 7%;
+    --brand-darker: 18 17% 4%;
+    --brand-muted: 18 30% 68%;
+    --brand-border: 18 30% 80%;
+    --brand-border-light: 18 25% 90%;
+    --brand-gradient-to: 8 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8787,6 +8801,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="txltc"] {
+    --brand: 18 22% 46.8%;
+    --brand-hover: 18 22% 38.8%;
+    --brand-light: 18 40% 13%;
+    --brand-gradient-to: 8 40% 11%;
+    --brand-border-light: 18 25% 24%;
+    --brand-border: 18 30% 34%;
+    --brand-muted: 18 30% 45%;
+    --brand-dark: 18 22% 65%;
+    --brand-darker: 18 17% 78%;
   }
 
   .dark [data-theme="ahip"] {

@@ -239,6 +239,19 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nyreLicense: "License Law & Regulations",
+    nyreAgency: "Law of Agency",
+    nyreLegal: "Estates, Liens, Deeds & Closing",
+    nyreContracts: "Contracts, Leases & Property Management",
+    nyreFinance: "Real Estate Finance & Mortgage Brokerage",
+    nyreLandUse: "Land Use & Municipal Agencies",
+    nyreConstruction: "Construction & Environmental Issues",
+    nyreValuation: "Valuation, Pricing & Math",
+    nyreFairHousing: "Human Rights & Fair Housing",
+    nyreTaxes: "Taxes, Assessments & Income Tax",
+    nyreCondoCoop: "Condominiums & Cooperatives",
+    nyreCommercial: "Commercial & Investment Properties",
+    nyreInsurance: "Property Insurance & Licensee Safety",
     txreCommission: "Commission Duties & Powers",
     txreLicensing: "Licensing",
     txreConduct: "Ethics, Discipline & Practice of Law",

@@ -14,9 +14,9 @@ Q = [
      ["Dwelling coverage", "Personal property coverage", "Flood coverage"],
      "Standard home coverage includes liability for someone injured on the property because of the owner's negligence.",
      "Syllabus: Subject 12, standard coverage on a home"),
-    ("Which step does the syllabus list first for reducing safety risks to licensees?",
+    ("What should a brokerage put in place first to lower the risk of harm to its agents?",
      "An office safety policy",
-     ["A larger errors policy", "A ban on open houses", "A licensed security guard"],
+     ["A safety app on every phone", "A buddy rule for showings", "A sign-in log for visitors"],
      "Under risk reduction, the licensee safety subject begins with establishing and implementing an office policy.",
      "Syllabus: Subject 13, risk reduction"),
 ]

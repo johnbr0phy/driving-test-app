@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nyrealestate: {
+    answer:
+      "The New York real estate salesperson exam is the state licensing exam of the Department of State, Division of Licensing Services. It is a multiple-choice written exam based on the 77-hour salesperson qualifying course, and candidates get one and a half hours to finish. Results are reported only as passed or failed, and a passed result is valid for two years.",
+    rows: [
+      { label: "Format", value: "Multiple choice, based on the 77-hour course" },
+      { label: "Time", value: "1 hour 30 minutes" },
+      { label: "Result", value: "Passed or failed, no numerical score" },
+      { label: "Booking", value: "Online through an eAccessNY account" },
+    ],
+    basedOn: "the Department of State's real estate salesperson page and its 2022 Real Estate Salesperson Syllabus, checked December 2026",
+    source: { name: "New York Department of State: Real Estate Salesperson", url: "https://dos.ny.gov/real-estate-agent" },
+  },
   txrealestate: {
     answer:
       "The Texas Real Estate Sales Agent exam is given by Pearson VUE for the Texas Real Estate Commission. It has a national portion of 85 questions (80 scored) and a Texas state law portion of 50 questions (40 scored), with 240 minutes for both. You need 56 of 80 national and 28 of 40 state, which is 70% on each. This practice test covers the state law portion.",

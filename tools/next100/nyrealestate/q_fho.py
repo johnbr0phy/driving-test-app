@@ -29,7 +29,7 @@ Q = [
      ["It is covered in full", "Only race rules apply", "Only age rules apply"],
      "Executive Law 296(5) does not apply to the rental of a unit in a building for not more than two families if the owner lives in one of the units.",
      "Law: Executive Law 296(5)(a), owner-occupied two-family exemption"),
-    ("Housing limited to people 62 and older is exempt from the state rules on age and which other class?",
+    ("Housing for people 62 and older is exempt from the age rule. Which other protected class is it exempt from?",
      "Familial status",
      ["Disability", "Marital status", "Military status"],
      "The senior housing exemption applies solely with respect to age and familial status. Every other protected class still applies.",

@@ -12,13 +12,13 @@ const { TEST_REQUEST_PICKS } = require('../lib/test-requests.ts');
 const ids = [...new Set(['dmv', ...ALL_EXAMS.map(e => e.id), ...EXAMS_V2.map(e => e.id), 'unknown'])];
 const hrefs = html => [...html.matchAll(/href="([^"]+)"/g)].map(m => new URL(m[1].replaceAll('&amp;', '&')));
 
-// Check actual app files, including the three registered state-family routes.
+// Check actual app files, including the registered state-family routes.
 // This deliberately does not GET unsubscribe, feedback or tracked-click URLs:
 // those endpoints can mutate data, even if they are links in an email.
 function routeFile(pathname) {
   const exact = path.join('app', pathname, pathname.startsWith('/api/') ? 'route.ts' : 'page.tsx');
   if (fs.existsSync(exact)) return exact;
-  const variant = /^\/(real-estate|life-health-insurance|property-casualty-insurance)\/[a-z]{2}\/(dashboard|stats)$/.exec(pathname);
+  const variant = /^\/(real-estate|life-health-insurance|property-casualty-insurance|notary)\/[a-z]{2}\/(dashboard|stats)$/.exec(pathname);
   if (variant) {
     const file = `app/${variant[1]}/[state]/${variant[2]}/page.tsx`;
     if (fs.existsSync(file)) return file;
@@ -42,6 +42,7 @@ test('every exam email dashboard and stats URL has a real destination with intac
   }
   assert.equal(voiceFor('realestate-ca').statsPath, '/real-estate/ca/stats');
   assert.equal(voiceFor('insurance-nj').dashboardPath, '/life-health-insurance/nj/dashboard');
+  assert.equal(voiceFor('notary-ca').dashboardPath, '/notary/ca/dashboard');
   assert.equal(voiceFor('unknown').dashboardPath, '/tests');
 });
 

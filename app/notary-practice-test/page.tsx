@@ -79,7 +79,7 @@ const jsonLd = {
           name: "Does this cover my state's exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It covers the principles every state tests and flags where states differ. Study it first, then read your state's notary handbook for its specific numbers. No question here states one state's rule as if it applied everywhere.",
+            text: "California and New York have their own versions here, each written only from that state's own notary law and official study booklet: choose your state on the dashboard. For every other state, this bank covers the principles every state tests and flags where states differ. Study it first, then read your state's notary handbook for its specific numbers. No question in the general bank states one state's rule as if it applied everywhere.",
           },
         },
         {
@@ -277,7 +277,7 @@ export default function NotaryLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does this cover my state&apos;s exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It covers the principles every state tests and flags where states differ. Study it first, then read your state&apos;s notary handbook for its specific numbers. No question here states one state&apos;s rule as if it applied everywhere.
+              California and New York have their own versions here, each written only from that state&apos;s own notary law and official study booklet: choose your state on the dashboard. For every other state, this bank covers the principles every state tests and flags where states differ. Study it first, then read your state&apos;s notary handbook for its specific numbers. No question in the general bank states one state&apos;s rule as if it applied everywhere.
             </p>
           </div>
           <div>

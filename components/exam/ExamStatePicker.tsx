@@ -1,7 +1,8 @@
 "use client";
 
 // State choice for exam families with state variants (real estate in 15
-// states, life & health and P&C insurance in 13; see EXAM_VARIANTS; every
+// states, life & health and P&C insurance in 13, notary in CA and NY, whose
+// versions are all state law with no national items; see EXAM_VARIANTS; every
 // other state uses the family's national bank). Same "I'm taking the exam in
 // [State]" sentence as DMV onboarding, but the dropdown lists only states with
 // a variant plus "Other state", so it never implies coverage we don't have.
@@ -130,7 +131,9 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
       <span className="text-gray-500 dark:text-gray-400 min-w-0">
         <span className="font-semibold text-gray-800 dark:text-gray-100">{name}</span>
         {exam.jurisdiction
-          ? ` · ${exam.questionsPerTest} questions including ${name} law`
+          ? exam.statePracticeCount
+            ? ` · ${exam.questionsPerTest} questions including ${name} law`
+            : ` · every question written from ${name} law`
           : " · national topics only, state law not covered yet"}
       </span>
       <StateSelect

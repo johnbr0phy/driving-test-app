@@ -1,15 +1,19 @@
 // State landings of real estate and insurance (lib/stateLandings.ts): every
-// state version has one indexable page under its family landing.
+// state version of those families has one indexable page under its family landing.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 require('tsx/cjs');
 
 const { EXAM_VARIANTS } = require('../lib/exams.ts');
-const { allStateLandings, stateVariantBySlug, stateExamFacts } = require('../lib/stateLandings.ts');
+const { STATE_FAMILIES, allStateLandings, stateVariantBySlug, stateExamFacts } = require('../lib/stateLandings.ts');
+
+// Notary states (CA, NY) have no state landing: the family landing serves them.
+const LANDED = EXAM_VARIANTS.filter((e) => STATE_FAMILIES.includes(e.variantOf));
 
 test('every state version has a unique landing that resolves back to it', () => {
   const pages = allStateLandings();
-  assert.equal(pages.length, EXAM_VARIANTS.length);
+  assert.equal(pages.length, LANDED.length);
+  assert.deepEqual(EXAM_VARIANTS.filter((e) => !LANDED.includes(e)).map((e) => e.id).sort(), ['notary-ca', 'notary-ny']);
   assert.equal(new Set(pages.map((p) => p.path)).size, pages.length);
   for (const { variant, path } of pages) {
     assert.match(path, /^\/[a-z-]+-practice-test\/[a-z-]+$/);

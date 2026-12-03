@@ -1,0 +1,88 @@
+# California Notary Public exam (notary-ca): sources
+
+State version `notary-ca` of the Notary family (`/notary/ca/*`). This is a copy of `tools/next100/canotary/sources.md`, which sits beside the question files and is the working copy: record any dated source read or question change there first, then copy it here.
+
+All 200 questions are original, written for Tigertest from the documents below. No official,
+sample, past or commercial prep question was read or used, reworded or otherwise. Every key
+traces to the 2026 Notary Public Handbook (its General Information chapter or a statute it
+reprints) or to a Secretary of State page listed here; the tag on each question in the
+`q_*.py` files names the handbook section or code section.
+
+## Outline (content areas and weights)
+
+- CPS HR Consulting, "Notary Exam Information",
+  https://cpshr.us/services/california-notary-exam-2/notary-exam-information/ , fetched 2026-12-02.
+  CPS HR Consulting is the only organization contracted by the Secretary of State to give the
+  exam. Gave the content areas and scored item counts: Administrative Procedures 5, Notarial
+  Acts/Documentation 12, Identification/Subscribing Witness Notarizations 4,
+  Immigration/Foreign Language 4, Misconduct/Fees 15 (40 scored items) plus 5 non-scored items;
+  "All of the material in the California Notary Public Handbook (including updates, if any) is
+  subject to examination". No revision date is printed on the page.
+- CPS HR Consulting, "California Notary Exam" home page, https://notary.cpshr.us/ (redirects to
+  https://cpshr.us/services/california-notary-exam-2/ ), fetched 2026-12-02. Checked as the
+  owner's news page: it shows the November 2026 to February 2027 schedule and no notice of a
+  new outline.
+
+## Format (facts, landing and FAQ only, never in questions)
+
+- Same CPS HR "Notary Exam Information" page: 45 multiple-choice items, one hour, closed book,
+  proctored; scaled score 0 to 100 with at least 70 to pass (a scaled score is not a percent);
+  one sitting per calendar month; results in about 15 to 20 business days.
+- CPS HR Consulting, "Frequently Asked Questions",
+  https://cpshr.us/services/california-notary-exam-2/ca-notary-exam-faq/ , fetched 2026-12-02.
+  Confirmed 45 items in 60 minutes, the five content areas and the scaled score of 70.
+- California Secretary of State, "Take the Exam", https://www.sos.ca.gov/notary/checklist/take-exam ,
+  fetched 2026-12-02. What to bring, a score of 70 or more to pass, once per calendar month.
+- California Secretary of State, "Complete Approved Education",
+  https://www.sos.ca.gov/notary/checklist/complete-approved-education , fetched 2026-12-02.
+  Six-hour course, three-hour refresher, Proof of Completion valid two years.
+- California Secretary of State, "Notary Public Check List", https://www.sos.ca.gov/notary/checklist ,
+  and "Notary FAQs", https://www.sos.ca.gov/notary/faqs , fetched 2026-12-02. The steps to a
+  commission and the late oath-and-bond answer.
+
+## Law and standards
+
+- California Secretary of State, "Notary Public Handbook 2026" (dated January 2026, 60 pages),
+  https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf , linked from
+  https://www.sos.ca.gov/notary/handbook , fetched 2026-12-02 and read in full. The handbook
+  calls itself "the official source of laws related to notaries in California" and Government
+  Code section 8201(a)(4) says all exam questions are based on it. Tags used in the q files:
+  - "HB General Information: <heading>" for the plain-language chapter (pages 7 to 27):
+    Appointment and Qualifications, Convictions, Notary Public Education, Requirements and Time
+    Limit for Qualifying, Notary Public Bond, Geographic Jurisdiction, Acts Constituting the
+    Practice of Law, Notary Public Seal, Identification, Notary Public Journal, Conflict of
+    Interest, Acknowledgment, Jurat, Proof of Execution by a Subscribing Witness, Signature by
+    Mark, Powers of Attorney, Tangible Copy Certification, Notarization of Incomplete Documents,
+    Correcting a Notarial Act, Illegal Advertising, Immigration Documents, Confidential Marriage
+    Licenses, Grounds for Denial, Disciplinary Guidelines, Fees, Change of Address, Foreign
+    Language, Electronic Notarizations, Common Questions and Answers.
+  - "Gov Code 82xx" for the Government Code sections reprinted on pages 28 to 45 (8200 to
+    8231, 6100 to 6203, 27201.1, 27287, 66436), "Civ Code" for Civil Code 14, 1181 to 1197 and
+    1633.11, "CCP" for Code of Civil Procedure 1935 and 2093, "Elec Code 8080", "Prob Code
+    4307", "Penal Code" for 17, 115.5, 118, 126, 470, 473 and 830.3, and "B&P 22449".
+
+## Could not be confirmed
+
+- The outline page gives item counts per content area but no list of which handbook headings
+  sit in which area. The split used here: appointment, education, oath and bond, address and
+  name changes, resignation and military or public-employee notaries under Administrative
+  Procedures; certificates, journal and seal under Notarial Acts/Documentation.
+- The outline gives one count (15) for Misconduct/Fees. The practice bank splits it into
+  "Misconduct & Penalties" and "Fees & Conflicts of Interest" so no training set is oversized;
+  the two together keep the official share.
+- Whether the five non-scored items follow the same content split.
+
+## Left out
+
+- The exam itself (item count, time, score, registration, exam and application fees, result
+  dates, how long results last): format facts only.
+- Remote online notarization duties under the Online Notarization Act (Gov Code 8231 onward):
+  not yet operative; the handbook reprints only section 8231 and says California notaries may
+  not perform it under current law. Only that present-day rule is tested.
+- Live Scan and county recording fees, processing times, office addresses and phone numbers,
+  office-holders: they change. The statutory maximum notary fees and civil penalty ceilings
+  are tested as printed in the 2026 handbook because they are fixed by statute and are a named
+  exam area; a change in the handbook means a rebuild.
+- The long reprint of Code of Civil Procedure 2093 on retired judges and shorthand reporters,
+  Gov Code 8216 (release of surety) and 8222 (injunctions): outside a notary's own duties.
+- Details in the Disciplinary Guidelines booklet (not reprinted in the handbook).

@@ -50,7 +50,8 @@ test('a longer exam locks more: CDL locks its last ten steps', () => {
 
 test('state exams preserve the full form URL and keep both it and the first practice test free', () => {
   const { getExamRoutes, testIdFromParam } = require('../lib/examRoutes.ts');
-  for (const exam of EXAM_VARIANTS) {
+  // Notary states are four plain tests with no full-length form (next test).
+  for (const exam of EXAM_VARIANTS.filter((e) => e.statePracticeCount)) {
     const routes = getExamRoutes(exam.id);
     const [full, first, second, third] = routes.testIds;
     assert.deepEqual(routes.dashboardTestIds, [first, second, third, full], exam.id);
@@ -65,6 +66,24 @@ test('state exams preserve the full form URL and keep both it and the first prac
     assert.deepEqual(steps.filter(s => s.kind === 'test').map(s => s.testId), routes.dashboardTestIds, exam.id);
     const lockedTests = lockedTestIds(exam);
     assert.ok(!lockedTests.includes(full) && !lockedTests.includes(first), exam.id);
+    const locked = lockedStepNumbers(exam);
+    assert.ok(!locked.includes(1), exam.id);
+    assert.equal(locked.length, lockedStepCount(steps.length), exam.id);
+  }
+});
+
+test('a state version without a full-length form is a plain exam: tests in order, Test 1 free, half locked', () => {
+  const { getExamRoutes } = require('../lib/examRoutes.ts');
+  const plain = EXAM_VARIANTS.filter((e) => !e.statePracticeCount);
+  assert.deepEqual(plain.map((e) => e.id).sort(), ['notary-ca', 'notary-ny']);
+  for (const exam of plain) {
+    const routes = getExamRoutes(exam.id);
+    assert.deepEqual(routes.dashboardTestIds, routes.testIds, exam.id);
+    assert.equal(routes.testIds.length, 4, exam.id);
+    assert.equal(routes.test(routes.testIds[0]), `${exam.slug}/test/1`, exam.id);
+    const steps = examSteps(exam);
+    assert.ok(steps.length >= 8, `${exam.id}: ${steps.length} steps`);
+    assert.ok(!lockedTestIds(exam).includes(routes.testIds[0]), exam.id);
     const locked = lockedStepNumbers(exam);
     assert.ok(!locked.includes(1), exam.id);
     assert.equal(locked.length, lockedStepCount(steps.length), exam.id);

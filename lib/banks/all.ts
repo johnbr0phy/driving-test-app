@@ -27,6 +27,7 @@ import "./lifeHealthStates";
 import "./lifeguard";
 import "./moto";
 import "./notary";
+import "./notaryStates";
 import "./osha";
 import "./osha30";
 import "./part107";

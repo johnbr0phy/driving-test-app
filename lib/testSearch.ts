@@ -297,7 +297,9 @@ const STATE_FAMILIES: { id: string; pattern: RegExp }[] = [
   { id: "realestate", pattern: /\breal ?est\w*|\brealtor\b/ },
   { id: "insurance", pattern: /\binsurance\b|\blife (and |& )?health\b/ },
   { id: "pnc", pattern: /\bproperty\b.*\bcasualty\b|\bp ?& ?c\b|\bcasualty\b|\binsurance\b/ },
+  { id: "notary", pattern: /\bnotar\w*/ },
 ];
+const INSURANCE_FAMILIES = new Set(["insurance", "pnc"]);
 
 /** Which state-sold families the query is about, however long the sentence around it. */
 function familiesIn(q: string): TestCatalogEntry[] {
@@ -305,7 +307,7 @@ function familiesIn(q: string): TestCatalogEntry[] {
   if (/\bpersonal lines?\b/.test(q) && /\b(texas|tx)\b/.test(q)) return [];
   // "insurance" alone means both lines; "life" or "home" picks one.
   const line = /\b(life|health)\b/.test(q) ? "insurance" : /\b(property|casualty|p ?& ?c|auto|home)\b/.test(q) ? "pnc" : null;
-  return STATE_FAMILIES.filter((f) => f.pattern.test(q) && (!line || f.id === line || f.id === "realestate"))
+  return STATE_FAMILIES.filter((f) => f.pattern.test(q) && (!line || f.id === line || !INSURANCE_FAMILIES.has(f.id)))
     .map((f) => TEST_CATALOG.find((t) => t.id === f.id))
     .filter((t): t is TestCatalogEntry => Boolean(t));
 }
@@ -320,10 +322,13 @@ function familyState(q: string, family: RegExp): { code: string; name: string } 
     .sort((a, b) => b.name.length - a.name.length)
     .find((s) => new RegExp(`\\b${s.name.toLowerCase()}\\b`).test(q));
   if (named) return { code: named.code, name: named.name };
-  const rest = words(q.replace(family, " ")).filter((t) => !GENERIC.has(t) && !/^(life|health|insurance|property|casualty|and|p|c)$/.test(t));
+  const rest = words(q.replace(family, " ")).filter((t) => !GENERIC.has(t) && !/^(life|health|insurance|property|casualty|and|p|c|public)$/.test(t));
+  if (rest.length !== 1) return null;
+  // "nys notary public exam": New York State's own short name.
+  const code = rest[0] === "nys" ? "ny" : rest[0];
   // "real estate in" is someone still typing, not Indiana.
-  if (rest.length !== 1 || rest[0].length !== 2 || rest[0] === "in") return null;
-  const coded = states.find((s) => s.code.toLowerCase() === rest[0]);
+  if (code.length !== 2 || code === "in") return null;
+  const coded = states.find((s) => s.code.toLowerCase() === code);
   return coded ? { code: coded.code, name: coded.name } : null;
 }
 

@@ -330,3 +330,32 @@ test('the inline retry screens wait for the quiet retry too', () => {
   assert.equal(accountNavigationState(base).loadFailed, true);
   assert.equal(accountNavigationState({ ...base, loadRetrying: true }).loadFailed, false);
 });
+
+test('a request that never reached the server is tried again inside the read', async (t) => {
+  setup(t, 'network-blip');
+  let reads = 0;
+  read = async () => {
+    reads++;
+    if (reads === 1) throw new TypeError('Load failed');
+    return snapshot(33);
+  };
+  const loading = useStore.getState().loadUserData('network-blip');
+  await settle();
+  t.mock.timers.tick(1_500);
+  await loading;
+  authState.loading = false;
+  assert.equal(reads, 2);
+  assert.equal(useStore.getState().loadedUid, 'network-blip');
+  assert.equal(useStore.getState().training.correctCount, 33);
+  assert.equal(notice(), null);
+});
+
+test('network errors are told apart from real failures', () => {
+  const { isNetworkError } = require('../lib/accountLoad.ts');
+  assert.equal(isNetworkError(new TypeError('Load failed')), true);
+  assert.equal(isNetworkError(new TypeError('Failed to fetch')), true);
+  assert.equal(isNetworkError(new TypeError('NetworkError when attempting to fetch resource.')), true);
+  assert.equal(isNetworkError(Object.assign(new Error('Firebase: Error (auth/network-request-failed).'), { code: 'auth/network-request-failed' })), true);
+  assert.equal(isNetworkError(new TypeError('Cannot read properties of undefined')), false);
+  assert.equal(isNetworkError(Object.assign(new Error('no'), { code: 'invalid-argument' })), false);
+});

@@ -52,17 +52,27 @@ export async function getAccountDoc(userId: string): Promise<AccountSnapshot> {
   };
 }
 
-// One read with a single quick second try for the two errors that are often
+// A request that never reached the server: the ID token refresh failing
+// (auth/network-request-failed) or fetch itself throwing a TypeError ("Load
+// failed" on Safari and iOS Chrome, "Failed to fetch" on Chrome, "NetworkError
+// ..." on Firefox). Seen in 0 seconds on phones that were online, Dec 3, 2026.
+export function isNetworkError(error: unknown): boolean {
+  if (codeOf(error) === 'auth/network-request-failed') return true;
+  const e = error as { name?: unknown; message?: unknown } | null;
+  return e?.name === 'TypeError' && typeof e.message === 'string' && /load failed|failed to fetch|networkerror|network request failed/i.test(e.message);
+}
+
+// One read with a single quick second try for the errors that are often
 // momentary (Dec 1, 2026): permission-denied right after sign-in, when the
 // first request can leave before the new session's token is attached (a
-// refreshed token fixes it), and unavailable, when the connection was not up
-// yet. Anything else, or a second failure, is reported as before.
+// refreshed token fixes it), and unavailable or a network error, when the
+// connection was not up yet. Anything else, or a second failure, is reported as before.
 async function readOnce(userId: string) {
   try {
     return await getAccountDoc(userId);
   } catch (error) {
     const code = codeOf(error);
-    if (code !== 'permission-denied' && code !== 'unavailable') throw error;
+    if (code !== 'permission-denied' && code !== 'unavailable' && !isNetworkError(error)) throw error;
     if (code === 'permission-denied') {
       // Only the account that is signed in can be read; never retry for another uid.
       if (auth?.currentUser?.uid !== userId) throw error;

@@ -17,7 +17,7 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = "/california-life-health-insurance-practice-test";
 
-const title = "Free California Life-Only and A&H Agent Practice Test 2026 - Life and Health Insurance Exam";
+const title = "Free California Life-Only and Accident & Health Insurance Agent Practice Test 2026";
 const metaDescription =
   "California life and health insurance exam practice: 200 original questions on the Insurance Code, life policies, annuities, medical plans, Medicare and long-term care. Start free.";
 const description =
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title,
     description: metaDescription,
     url: `${siteUrl}${path}`,
-    images: [{ url: shareImageUrl("califeah"), width: 1200, height: 630, alt: "Tigertest California Life-Only and A&H Agent practice test" }],
+    images: [{ url: shareImageUrl("califeah"), width: 1200, height: 630, alt: "Tigertest California Life-Only and Accident & Health Insurance Agent practice test" }],
     siteName: "Tigertest",
     type: "website",
   },
@@ -52,7 +52,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebApplication",
-      name: "Tigertest - California Life-Only and A&H Agent Practice Test",
+      name: "Tigertest - California Life-Only and Accident & Health Insurance Agent Practice Test",
       description,
       url: `${siteUrl}${path}`,
       applicationCategory: "EducationalApplication",
@@ -147,7 +147,7 @@ export default function CalifeahLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free California Life-Only and A&H Agent Practice Test 2026
+            Free California Life-Only and Accident & Health Insurance Agent Practice Test 2026
           </h1>
           <ExamLandingHero
             dashboardHref="/california-life-health-agent/dashboard"

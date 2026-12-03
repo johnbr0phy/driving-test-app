@@ -15040,7 +15040,7 @@ const califeah: ExamConfig = {
   idBase: 61600,
   slug: "/california-life-health-agent",
   landingPath: "/california-life-health-insurance-practice-test",
-  name: "California Life-Only and A&H Agent Practice Test",
+  name: "California Life-Only and Accident & Health Insurance Agent Practice Test",
   shortName: "California Life-Only & A&H",
   examLabel: "California Life, Accident and Health agent exam",
   fullName: "California Life-Only and Accident and Health or Sickness agent license examinations",

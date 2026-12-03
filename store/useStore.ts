@@ -2,13 +2,13 @@ import { captureMcpProgressRevision, assertMcpProgressRevision, throwIfMcpProgre
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import { Question, TestSession, UserAnswer, TestAttemptStats, QuestionPerformance, Subscription } from '@/types';
-import { doc, getDoc, updateDoc, runTransaction } from 'firebase/firestore';
+import { doc, updateDoc, runTransaction } from 'firebase/firestore';
 import { compactCompletedTests, expandCompletedTests } from '@/lib/testHistoryCompact';
 import { fitUserDocPayload } from '@/lib/userDocBudget';
 import { reportSyncError } from '@/lib/syncErrorReport';
 import { isMcpProgressConflict } from '@/lib/mcpProgressGuard';
 import { createSaveQueue } from '@/lib/saveQueue';
-import { readAccount } from '@/lib/accountLoad';
+import { getAccountDoc, readAccount } from '@/lib/accountLoad';
 import { Region, isRegion } from "@/lib/region";
 import { db } from '@/lib/firebase';
 import { trackQuestionsAnswered } from '@/lib/analytics';
@@ -1624,7 +1624,7 @@ async function refreshAccountIfChangedElsewhere(): Promise<void> {
     await saveQueue.idle();
     if (snapshotSeq !== savedSeq) return; // a save failed or is still running: unsaved work
     const seq = snapshotSeq;
-    const snap = await getDoc(doc(db, 'users', userId));
+    const snap = await getAccountDoc(userId);
     if (!mcpProgressRevisionChanged(userId, 'catalog', snap.data())) return;
     // An answer given while reading would be replaced by the load: leave it to the guard.
     if (snapshotSeq !== seq || useStore.getState().userId !== userId) return;

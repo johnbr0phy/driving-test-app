@@ -1,7 +1,7 @@
 "use client";
 
-import { doc, getDoc } from "firebase/firestore";
-import { auth, db } from "@/lib/firebase";
+import { auth } from "@/lib/firebase";
+import { getAccountDoc } from "@/lib/accountLoad";
 import { checkoutContext, trackCheckoutStep } from "@/lib/analytics";
 import { checkoutHttpFailure, type CheckoutBuyer, type CheckoutFailure } from "@/lib/checkoutSteps";
 import { checkoutAttribution } from "@/lib/funnel";
@@ -58,7 +58,7 @@ const PREMIUM_CHECK_MS = 2500;
 async function accountHasPremium(uid: string): Promise<boolean> {
   let timer: ReturnType<typeof setTimeout> | undefined;
   try {
-    const read = getDoc(doc(db, "users", uid)).then(snap => snap.data()?.subscription?.isPremium === true);
+    const read = getAccountDoc(uid).then(snap => snap.data()?.subscription?.isPremium === true);
     const timeout = new Promise<boolean>(resolve => { timer = setTimeout(() => resolve(false), PREMIUM_CHECK_MS); });
     return await Promise.race([read, timeout]);
   } catch {

@@ -6,6 +6,7 @@ const React = require('react');
 global.React = React;
 
 let read;
+class MainTimestamp { constructor(seconds, nanoseconds) { this.seconds = seconds; this.nanoseconds = nanoseconds; } }
 let authState;
 let buttonBusy = false;
 let writes = 0;
@@ -14,8 +15,9 @@ const originalLoad = Module._load;
 let AccountLoadBoundary, AccountLoadNotice, AccountLoadRetry, ProgressSyncConflictNotice;
 try {
   Module._load = function(request, parent, ...rest) {
-    if (request === 'firebase/firestore') return {
+    if (request === 'firebase/firestore' || request === 'firebase/firestore/lite') return {
       doc: (_db, ...parts) => parts.join('/'),
+      Timestamp: MainTimestamp,
       getDoc: (ref) => read(ref),
       updateDoc: async () => { writes++; },
       runTransaction: async () => { writes++; },
@@ -226,4 +228,41 @@ test('converting a guest does not wait for the save to finish', () => {
   const body = source.slice(source.indexOf('convertGuestToUser: async'), source.indexOf('// Premium access check'));
   assert.match(body, /await readAccount\(userId\)/);
   assert.doesNotMatch(body, /await get\(\)\.saveToFirestore\(\)/);
+});
+
+// Dec 2, 2026: reads over the main SDK's streaming connection hung on phones
+// while plain requests worked. Every one-off read of users/{uid} must use
+// getAccountDoc (the Lite SDK, one HTTPS request), never the main SDK's getDoc.
+test('account reads use the plain-request helper, not the streaming SDK', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const read = (file) => fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+  const helper = read('lib/accountLoad.ts');
+  assert.match(helper, /from 'firebase\/firestore\/lite'/);
+  assert.match(helper, /getDoc\(doc\(restDb, 'users', userId\)\)/);
+  for (const file of ['store/useStore.ts', 'lib/v2/sync.ts', 'lib/quizSync.ts', 'lib/classMembershipSync.ts', 'lib/startCheckout.ts', 'components/v2/V2Sync.tsx']) {
+    const source = read(file);
+    assert.doesNotMatch(source, /\bgetDoc\(/, `${file} reads the account through getAccountDoc`);
+    assert.match(source, /getAccountDoc\(/, file);
+  }
+});
+
+test('a Lite SDK timestamp is handed on as the main SDK kind; plain data is untouched', async () => {
+  const { getAccountDoc } = require('../lib/accountLoad.ts');
+  class LiteTimestamp {
+    constructor() { this.seconds = 5; this.nanoseconds = 0; }
+    toMillis() { return 5000; }
+  }
+  const plain = { training: { correctCount: 3 }, list: [1, { a: null }] };
+  read = async () => ({ exists: () => true, data: () => plain });
+  assert.deepEqual((await getAccountDoc('plain')).data(), plain);
+  read = async () => ({ exists: () => false, data: () => undefined });
+  const missing = await getAccountDoc('missing');
+  assert.equal(missing.exists(), false);
+  assert.equal(missing.data(), undefined);
+  read = async () => ({ exists: () => true, data: () => ({ createdAt: new LiteTimestamp(), nested: [{ at: new LiteTimestamp() }] }) });
+  const stamped = (await getAccountDoc('stamped')).data();
+  assert.ok(stamped.createdAt instanceof MainTimestamp);
+  assert.ok(stamped.nested[0].at instanceof MainTimestamp);
+  assert.equal(stamped.createdAt.seconds, 5);
 });

@@ -1,5 +1,6 @@
-import { doc, getDoc } from 'firebase/firestore';
-import { auth, db } from '@/lib/firebase';
+import { Timestamp, type DocumentData } from 'firebase/firestore';
+import { doc, getDoc } from 'firebase/firestore/lite';
+import { auth, restDb } from '@/lib/firebase';
 
 export const ACCOUNT_LOAD_TIMEOUT_MS = 10_000;
 // After a read on this page has timed out, later reads (Try again) wait longer.
@@ -12,6 +13,45 @@ let timedOut = false;
 const codeOf = (error: unknown) => (error as { code?: unknown } | null)?.code;
 const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
+export interface AccountSnapshot {
+  exists: () => boolean;
+  // Typed like the SDK's own snapshot: callers check exists() first.
+  data: () => DocumentData;
+}
+
+// The Lite SDK has its own Timestamp class, which the main SDK refuses to
+// write. Hand callers the main SDK's, so a loaded value can be saved back.
+function toMainSdkValues(value: unknown): unknown {
+  if (!value || typeof value !== 'object') return value;
+  if (Array.isArray(value)) return value.map(toMainSdkValues);
+  const proto = Object.getPrototypeOf(value);
+  if (proto === Object.prototype || proto === null) {
+    const out: Record<string, unknown> = {};
+    for (const [key, v] of Object.entries(value)) out[key] = toMainSdkValues(v);
+    return out;
+  }
+  const t = value as { seconds?: unknown; nanoseconds?: unknown; toMillis?: unknown };
+  if (typeof t.seconds === 'number' && typeof t.nanoseconds === 'number' && typeof t.toMillis === 'function') {
+    return new Timestamp(t.seconds, t.nanoseconds);
+  }
+  return value;
+}
+
+/**
+ * Reads users/{uid} with one HTTPS request. Every one-off account read goes
+ * through here, never the main SDK's getDoc: that waits for a streaming
+ * connection which often never opens on phones ("Account load timed out" and
+ * "client is offline" with the browser online, Dec 2026), while a plain
+ * request works wherever the site itself loads. Security rules apply the same.
+ */
+export async function getAccountDoc(userId: string): Promise<AccountSnapshot> {
+  const snap = await getDoc(doc(restDb, 'users', userId));
+  return {
+    exists: () => snap.exists(),
+    data: () => toMainSdkValues(snap.data()) as DocumentData,
+  };
+}
+
 // One read with a single quick second try for the two errors that are often
 // momentary (Dec 1, 2026): permission-denied right after sign-in, when the
 // first request can leave before the new session's token is attached (a
@@ -19,7 +59,7 @@ const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 // yet. Anything else, or a second failure, is reported as before.
 async function readOnce(userId: string) {
   try {
-    return await getDoc(doc(db, 'users', userId));
+    return await getAccountDoc(userId);
   } catch (error) {
     const code = codeOf(error);
     if (code !== 'permission-denied' && code !== 'unavailable') throw error;
@@ -30,7 +70,7 @@ async function readOnce(userId: string) {
     } else {
       await wait(1_500);
     }
-    return await getDoc(doc(db, 'users', userId));
+    return await getAccountDoc(userId);
   }
 }
 

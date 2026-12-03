@@ -21,7 +21,7 @@ let quizSync;
 let v2Sync;
 try {
   Module._load = function(request, parent, isMain) {
-    if (request === 'firebase/firestore') return firebaseStub;
+    if (request === 'firebase/firestore' || request === 'firebase/firestore/lite') return firebaseStub;
     if (request === '@/lib/firebase') return { db: {} };
     if (request === '@/store/useQuizStore') return { EMPTY_CODE_PROGRESS: emptyCode, EMPTY_QUIZ_DATA: emptyQuiz };
     if (request === '@/store/useV2Store') return { EMPTY_V2: emptyV2, useV2Store: { getState: () => { throw new Error('Unexpected store mutation'); } } };

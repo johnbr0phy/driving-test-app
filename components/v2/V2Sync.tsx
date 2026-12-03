@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { doc, getDoc } from "firebase/firestore";
-import { db } from "@/lib/firebase";
+import { getAccountDoc } from "@/lib/accountLoad";
 import { useAuth } from "@/contexts/AuthContext";
 import { useV2Store, EMPTY_V2, V2Data } from "@/store/useV2Store";
 import { loadV2, mergeV2, saveV2 } from "@/lib/v2/sync";
@@ -106,7 +105,7 @@ export function V2Sync() {
       if (document.visibilityState !== "visible" || ready.current !== uid || unsaved() || Date.now() - lastCheck < 10_000) return;
       lastCheck = Date.now();
       try {
-        const snap = await getDoc(doc(db, "users", uid));
+        const snap = await getAccountDoc(uid);
         if (cancelled || unsaved() || !mcpProgressRevisionChanged(uid, "v2", snap.data())) return;
         if (rebaseMcpProgress(uid, "v2")) setEpoch((n) => n + 1);
       } catch (e) {

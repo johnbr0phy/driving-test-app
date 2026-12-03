@@ -26,7 +26,7 @@ try {
     if (request === 'react') return hooks;
     if (request === '@/contexts/AuthContext') return auth;
     // V2Sync re-reads the account on focus; these tests never fire focus.
-    if (request === 'firebase/firestore') return { doc: () => ({}), getDoc: async () => { throw new Error('Unexpected account read'); } };
+    if (request === 'firebase/firestore' || request === 'firebase/firestore/lite') return { doc: () => ({}), getDoc: async () => { throw new Error('Unexpected account read'); } };
     if (request === '@/lib/firebase') return { db: {} };
     if (request === '@/store/useQuizStore') return quizStore;
     if (request === '@/store/useV2Store') return v2Store;

@@ -1,4 +1,5 @@
-import { doc, getDoc, runTransaction } from "firebase/firestore";
+import { doc, runTransaction } from "firebase/firestore";
+import { getAccountDoc } from "@/lib/accountLoad";
 import { db } from "@/lib/firebase";
 import { EMPTY_V2, V2Data, useV2Store } from "@/store/useV2Store";
 import { mergeV2, withoutExamV2 } from "./merge";
@@ -22,7 +23,7 @@ const MAX_RESULTS = 40;
 
 export async function loadV2(uid: string): Promise<V2Data | null> {
   throwIfMcpProgressConflict(uid, 'v2');
-  const snap = await getDoc(doc(db, "users", uid));
+  const snap = await getAccountDoc(uid);
   captureMcpProgressRevision(uid, 'v2', snap.data());
   const v2 = snap.exists() ? (snap.data().v2 as Partial<V2Data> | undefined) : undefined;
   if (!v2) return null;

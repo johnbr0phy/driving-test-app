@@ -1,6 +1,7 @@
 import { initializeApp, getApps } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore, initializeFirestore } from "firebase/firestore";
+import { getFirestore as getRestFirestore } from "firebase/firestore/lite";
 import { getStorage } from "firebase/storage";
 
 // Our own domain (not the default *.firebaseapp.com) so the Google
@@ -49,6 +50,11 @@ function createDb() {
   }
 }
 export const db = createDb();
+// The same database over plain HTTPS requests (the Firestore Lite SDK), with
+// no streaming connection. One-off account reads use it (lib/accountLoad.ts):
+// on phones the streaming connection often never opened, so a read hung until
+// its deadline while saves, which are plain requests, went through.
+export const restDb = getRestFirestore(app);
 export const storage = getStorage(app);
 
 export default app;

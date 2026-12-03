@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nynotary: {
+    answer:
+      "The New York Notary Public exam is the written test most applicants must pass before the Secretary of State will commission them. The Department of State's Division of Licensing Services gives it: a multiple-choice test with 1 hour allowed, drawn from the Notary Public License Law booklet and reported only as passed or failed.",
+    rows: [
+      { label: "Format", value: "Multiple choice, on paper" },
+      { label: "Time", value: "1 hour" },
+      { label: "Result", value: "Passed or failed, no numerical score; valid for 2 years" },
+      { label: "Exempt", value: "New York attorneys and certain Unified Court System court clerks" },
+    ],
+    basedOn: "the New York Department of State's July to December 2026 notary exam information sheet and its Notary Public License Law booklet (September 2026), checked December 2026",
+    source: { name: "New York Department of State: Become a Notary Public", url: "https://dos.ny.gov/become-notary-public" },
+  },
   canotary: {
     answer:
       "The California Notary Public exam is the written test every applicant and every reappointing notary must pass for a commission from the Secretary of State. CPS HR Consulting gives it: 45 multiple-choice items in one hour, closed book, with 40 scored items and a scaled score of at least 70 to pass.",

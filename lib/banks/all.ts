@@ -477,3 +477,4 @@ import "./nyrealestate";
 import "./nyboating";
 import "./califeah";
 import "./canotary";
+import "./nynotary";

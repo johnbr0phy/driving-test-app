@@ -1,0 +1,249 @@
+{
+  "id": "nynotary",
+  "stateCode": "NYNOTARY",
+  "idBase": "auto",
+  "slug": "/new-york-notary",
+  "landingPath": "/new-york-notary-practice-test",
+  "bankFile": "data/new-york-notary-questions.json",
+  "sourcesDir": "tools/next100/nynotary",
+  "name": "New York Notary Practice Test",
+  "shortName": "New York Notary",
+  "examLabel": "New York Notary Public exam",
+  "fullName": "New York State Notary Public examination (Department of State, Division of Licensing Services)",
+  "questionIdPrefix": "NYNOT-",
+  "icon": "stamp",
+  "passPct": 70,
+  "blueprintComment": "New York Department of State exam information sheet (July to December 2026, updated 11/24/26; checked 2026-12-02): multiple choice, 1 hour, reported pass or fail, topics are the license law, general terms and the duties of a notary as set out in the Notary Public License Law booklet (September 2026). The Department publishes no category weights, question count or pass mark, so the split follows how much of the booklet each part takes: Appointment 9, Powers and Certificates 10, Oaths and Acknowledgments 9, Restrictions and Fees 9, Identification, Records and Electronic 7, Legal Terms 6 per 50. The 70% pass line is a practice target, not a published figure.",
+  "categories": [
+    {
+      "key": "nynAppointment",
+      "label": "Appointment & Qualifications",
+      "perTest": 9,
+      "segment": "APT"
+    },
+    {
+      "key": "nynPowers",
+      "label": "Powers, Duties & Certificates",
+      "perTest": 10,
+      "segment": "POW"
+    },
+    {
+      "key": "nynOaths",
+      "label": "Oaths, Affidavits & Acknowledgments",
+      "perTest": 9,
+      "segment": "OAT"
+    },
+    {
+      "key": "nynViolations",
+      "label": "Restrictions, Violations & Fees",
+      "perTest": 9,
+      "segment": "VIO"
+    },
+    {
+      "key": "nynIdRecords",
+      "label": "Identification, Records & Electronic Notarization",
+      "perTest": 7,
+      "segment": "IDR"
+    },
+    {
+      "key": "nynTerms",
+      "label": "Legal Terms",
+      "perTest": 6,
+      "segment": "TRM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Appointment & Qualifications",
+      "categories": [
+        "nynAppointment"
+      ]
+    },
+    {
+      "name": "Powers, Duties & Certificates",
+      "categories": [
+        "nynPowers"
+      ]
+    },
+    {
+      "name": "Oaths, Affidavits & Acknowledgments",
+      "categories": [
+        "nynOaths"
+      ]
+    },
+    {
+      "name": "Electronic Notarization & Legal Terms",
+      "categories": [
+        "nynIdRecords",
+        "nynTerms"
+      ]
+    },
+    {
+      "name": "Restrictions, Violations & Fees",
+      "categories": [
+        "nynViolations"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your New York Notary progress and track every question you miss",
+    "trainingSub": "Five sets that follow the Department of State's Notary Public License Law booklet, from appointment and powers to oaths, electronic notarization, legal terms and violations. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the license law booklet, 70% target",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Appointment & Qualifications.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Pick an exam date from the Department of State schedule."
+    ],
+    "sourceLine": "Based on the New York Department of State's Notary Public License Law booklet (September 2026). Original questions; the law can change, so check the current booklet."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 250,
+    "saturation": 30,
+    "lightness": 12,
+    "comment": "New York Notary Public exam theme: deep indigo slate"
+  },
+  "mascot": "notary",
+  "catalog": {
+    "blurb": "Practice for the New York Notary Public exam: appointment and the four-year commission, powers and certificates, oaths, affidavits and acknowledgments, the practice-of-law limits, statutory fees and penalties, electronic notarization and the legal terms in the Department of State's Notary Public License Law booklet.",
+    "org": "New York Department of State · Division of Licensing Services",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "new york notary exam ny notary practice test nys notary public exam new york notary public test notary license law booklet new york state notary exam questions become a notary in new york nyc notary exam department of state notary test electronic notary new york",
+    "searchCases": [
+      [
+        "new york notary exam",
+        "US"
+      ],
+      [
+        "ny notary practice test",
+        "US"
+      ],
+      [
+        "nys notary public exam",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The New York Notary Public exam is the written test most applicants must pass before the Secretary of State will commission them. The Department of State's Division of Licensing Services gives it: a multiple-choice test with 1 hour allowed, drawn from the Notary Public License Law booklet and reported only as passed or failed.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "Multiple choice, on paper"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour"
+      },
+      {
+        "label": "Result",
+        "value": "Passed or failed, no numerical score; valid for 2 years"
+      },
+      {
+        "label": "Exempt",
+        "value": "New York attorneys and certain Unified Court System court clerks"
+      }
+    ],
+    "basedOn": "the New York Department of State's July to December 2026 notary exam information sheet and its Notary Public License Law booklet (September 2026), checked December 2026",
+    "source": {
+      "name": "New York Department of State: Become a Notary Public",
+      "url": "https://dos.ny.gov/become-notary-public"
+    }
+  },
+  "landing": {
+    "title": "Free New York Notary Practice Test 2026 - NYS Notary Public Exam Prep",
+    "metaDescription": "New York Notary Public exam practice: 200 original questions on appointment, powers, oaths, acknowledgments, fees, penalties and electronic notarization. Start free.",
+    "description": "Practice for the New York State Notary Public exam given by the Department of State's Division of Licensing Services: 200 original questions written from the September 2026 Notary Public License Law booklet, covering appointment and qualifications, powers and certificates, oaths, affidavits and acknowledgments, restrictions, violations and fees, identification, records and electronic notarization, and legal terms. Four 50-question tests with an explanation on every question.",
+    "keywords": "New York notary practice test, NY notary exam questions, NYS notary public exam 2026, New York notary public practice exam, notary license law New York questions, NYC notary exam prep, New York notary test",
+    "currency": "USD",
+    "subtitle": "200 New York notary questions from the 2026 license law booklet. Free to start, no account needed.",
+    "featureList": [
+      "200 New York Notary Public practice questions",
+      "4 practice tests of 50 questions with a 70% target",
+      "Every question written from the Notary Public License Law booklet",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Appointment & Qualifications to Restrictions, Violations & Fees. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that spread across the whole license law booklet, with a 70% target and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Notary Public License Law Booklet",
+    "blueprintIntro": "The Department of State says the exam covers the license law, general terms and the duties and functions of a notary public as outlined in its Notary Public License Law booklet. It publishes no weights for each part, so the practice tests here follow how much of the booklet each part takes. The shares below are Tigertest's split of each 50-question test, not official figures.",
+    "contentAreas": [
+      {
+        "name": "Appointment & Qualifications",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Powers, Duties & Certificates",
+        "weight": "10 of 50 here"
+      },
+      {
+        "name": "Oaths, Affidavits & Acknowledgments",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Restrictions, Violations & Fees",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Identification, Records & Electronic Notarization",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Legal Terms",
+        "weight": "6 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the New York Notary Exam",
+    "studyTips": [
+      {
+        "title": "Read the booklet itself",
+        "body": "Every exam topic comes from the Notary Public License Law booklet, which is free on the Department of State website. Read it once straight through, then use the practice questions to find the sections you only half remember."
+      },
+      {
+        "title": "Keep the similar acts apart",
+        "body": "An acknowledgment certifies identity and execution; an affidavit needs an oath and a jurat; a proof of execution rests on a subscribing witness. Many questions turn on telling these apart, and on telling a certificate of official character from a county clerk's authentication."
+      },
+      {
+        "title": "Learn the numbers and the penalties",
+        "body": "Terms, time limits and the fees a notary may charge are easy marks if you know them cold. So are the classes of crime: which acts are misdemeanors, which are felonies, and which lead to removal by the Secretary of State."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest set. The real exam is reported only as passed or failed, so aim well above the 70% target here before you sit it."
+      }
+    ],
+    "faqHeading": "New York Notary Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is on the New York Notary Public exam?",
+        "a": "The Department of State says the topics are the license law, general terms and information related to the duties and functions of a notary public, as outlined in its Notary Public License Law booklet. That booklet reprints the Executive Law sections on notaries, related parts of the Real Property, Judiciary, Public Officers and Penal Laws, the electronic notarization rules in 19 NYCRR Part 182, and a glossary of legal terms."
+      },
+      {
+        "q": "How long is the New York notary exam and what is the format?",
+        "a": "It is a multiple-choice exam and you are allowed 1 hour, which starts when the instructions end. Results are reported only as passed or failed, with no numerical score, and are mailed to you. The Department of State's current exam sheet does not publish the number of questions or a pass mark, so the practice tests here use 50 questions and a plain 70% target."
+      },
+      {
+        "q": "Who does not have to take the New York notary exam?",
+        "a": "A member of the New York State Bar, and a court clerk of the Unified Court System who was appointed after a Civil Service promotional examination in the court clerk series, may be appointed without the examination. Everyone else must pass it before applying for a commission."
+      },
+      {
+        "q": "How long are New York notary exam results valid?",
+        "a": "Two years. If you pass, you apply for your commission online through NY Business Express within that time. If you fail, you may retake the exam on another date."
+      },
+      {
+        "q": "Do I need to register in advance for the exam?",
+        "a": "Outside New York City the Department of State runs walk-in exams with no pre-registration; seats are first come, first served and late arrivals are not admitted. New York City candidates must pre-register. Check the Department's current schedule before you travel, because dates and sites change."
+      },
+      {
+        "q": "Are these the real New York notary exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Notary Public License Law booklet (September 2026), so it covers the same law without copying the exam. Tigertest is not affiliated with the New York Department of State. The law can change, so check the current booklet before your exam."
+      }
+    ],
+    "ctaHeading": "Ready for Your New York Notary Commission?",
+    "ctaText": "Start for free. No account required. 200 questions across the whole license law booklet."
+  }
+}

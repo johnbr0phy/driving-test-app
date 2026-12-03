@@ -8853,6 +8853,20 @@
     --brand-gradient-to: 37 40% 96%;
   }
 
+  /* New York Notary Public exam theme: deep indigo slate */
+  [data-theme="nynotary"] {
+    --brand: 250 30% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 250 40% 96%;
+    --brand-hover: 250 30% 8%;
+    --brand-dark: 250 30% 6%;
+    --brand-darker: 250 25% 4%;
+    --brand-muted: 250 30% 68%;
+    --brand-border: 250 30% 80%;
+    --brand-border-light: 250 25% 90%;
+    --brand-gradient-to: 240 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8899,6 +8913,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nynotary"] {
+    --brand: 250 30% 50%;
+    --brand-hover: 250 30% 42%;
+    --brand-light: 250 40% 13%;
+    --brand-gradient-to: 240 40% 11%;
+    --brand-border-light: 250 25% 24%;
+    --brand-border: 250 30% 34%;
+    --brand-muted: 250 30% 45%;
+    --brand-dark: 250 30% 65%;
+    --brand-darker: 250 25% 78%;
   }
 
   .dark [data-theme="canotary"] {

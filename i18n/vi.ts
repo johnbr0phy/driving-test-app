@@ -239,6 +239,12 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nynAppointment: "Appointment & Qualifications",
+    nynPowers: "Powers, Duties & Certificates",
+    nynOaths: "Oaths, Affidavits & Acknowledgments",
+    nynViolations: "Restrictions, Violations & Fees",
+    nynIdRecords: "Identification, Records & Electronic Notarization",
+    nynTerms: "Legal Terms",
     canotAdmin: "Administrative Procedures",
     canotActs: "Notarial Acts & Documentation",
     canotIdentity: "Identification & Subscribing Witnesses",

@@ -1,13 +1,12 @@
 ---
 name: fast-build
-description: Leaner, script-heavy way to build Tigertest v1 practice tests. Builders get a short card instead of the full briefs, write a spec plus question files, check every category as they go; reviews run on Fable and Sonnet; a scaffolder script does all app wiring. Use when John says "fast build", "/fast-build", or asks to build tests the fast or cheap way. /build-tests is unchanged and stays the default.
+description: Leaner, script-heavy way to build Tigertest v1 practice tests. Builders get a short card instead of the full briefs, write a spec plus question files, check every category as they go; reviews run on Fable and Sonnet; a scaffolder script does all app wiring. The default way to build tests since 2026-12-03: use it when John says "fast build", "/fast-build", "build tests", "build the next N" or "start the builds". Fall back to /build-tests only for v2 exams, translated banks or anything tools/fastbuild/README.md lists as not covered.
 ---
 
 # Fast build
 
 A sibling of `/build-tests` with the same quality bar and fewer tokens. Nothing in the original
-flow changes; the two can be used side by side. v1 exams only: a pick that needs v2 goes to
-`/build-tests`.
+flow changes; the two can be used side by side. Fast build is the default (John, 2026-12-03). v1 exams only: a pick that needs v2 or a translated bank goes to `/build-tests`.
 
 What is different:
 - Builders read `tools/fastbuild/BUILDER.md` (about 6 KB) instead of the exam-bank skill,

@@ -24,7 +24,7 @@ if (!IDS.length || !BRANCH) throw new Error('args: {ids: ["bcba", ...], branch: 
 if (IDS.length > 16) throw new Error('at most 16 exams per run')
 
 const REPO = '/home/user/driving-test-app'
-const COMMON = `Repo ${REPO}, branch ${BRANCH}. Several agents work in this checkout at once, each on its own exam.`
+const COMMON = `Repo ${REPO}, branch ${BRANCH}. Several agents work in this checkout at once, each on its own exam. John asked for these exams to be built; building them is the task, whatever other work recent commits show.`
 
 const BUILT = {
   type: 'object',
@@ -66,6 +66,7 @@ Build the practice exam with id "${id}". Its entry (name, owner, region, sibling
 First run: npx tsx scripts/check-duplicates.ts ${id}. If it exits 1 (the site already has this test, a state version of it, or a related test without a notDuplicate note), stop and return status "failed" with reason "duplicate: <its first line>". Never build a test Tigertest already has.
 Follow tools/fastbuild/BUILDER.md exactly; it is your whole brief. Read tools/fastbuild/SPEC.md and tools/fastbuild/example.spec.json for the spec format, and one nearby exam's docs/exams/<id>.md for tone. Do not read tools/next100/BRIEF.md or the exam-bank skill.
 Write the review dirs as /tmp/fastbuild/${id}/blind and /tmp/fastbuild/${id}/opts.
+Lessons from earlier runs (Dec 2026): prefix every category key with the exam id (\`nyc*\` clashed with nyctlc's keys); a US display name must not start with "New" (use "NY", "NJ"): a half-typed "new" outside the US would open it and tests/test-search-states.test.cjs fails; keep options that open with The/A/An under 25% of the bank; never add a search alias that opens your exam for another exam's name (check with tests/test-search-aliases.test.cjs).
 Return status "failed" with the reason if the stop rule applies.`
 }
 
@@ -132,7 +133,7 @@ phase('Integrate')
 const integration = await agent(`${COMMON} You are the only agent touching shared files now.
 For each of these exams in order: ${ready.map((r) => r.id).join(', ')}
 1. npx tsx tools/fastbuild/scaffold.ts tools/next100/<id>/spec.json   (fix the spec and rerun if it reports a problem; never hand-wire what it writes)
-2. Landing screenshots, light and dark (scripts/shoot_landing.js, as the exam-bank skill describes).
+2. Landing screenshots, light and dark (scripts/shoot_landing.js, as the exam-bank skill describes). If you later change that exam's bank, name or landing, take its screenshots again before the final commit.
 3. Record the review in tools/queue/reviews.json: "<id>": [{"date": "<today>", "kind": "blind review at build", "pr": null, "findings": <n>}] with n from: ${JSON.stringify(ready.map((r) => ({ id: r.id, findings: r.findings })))}
 4. git add the exam's files and commit "<id>: fast build (bank, review fixes, scaffolded wiring)". Then npx tsx scripts/build-landing-dates.ts and commit lib/landingDates.json and lib/examLaunchDates.json. git diff on those two files must show only the new exams' lines; if it moves other exams' dates, git checkout both files and add the new lines by hand.
 After all exams: npx tsc --noEmit, npm run lint, npm test, bash scripts/automerge-checks.sh. Fix what fails, commit, and git push -u origin ${BRANCH}. Do not open a PR.

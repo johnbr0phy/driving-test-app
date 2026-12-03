@@ -105,7 +105,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 
 ## Adding things
 
-- **Never build a test the site already has.** Before suggesting, queuing or building any test, run `npx tsx scripts/check-duplicates.ts` (`lib/duplicateCheck.ts`: every v1 and v2 exam, every state version, the catalog and the site search). `BLOCK` is never built; `REVIEW` needs a `notDuplicate` note in the backlog. A state's version of a family with a state picker (Real Estate, Life & Health, P&C) is a new state version (`variantOf` + `jurisdiction`), not a standalone exam.
+- **Never build a test the site already has.** Before suggesting, queuing or building any test, run `npx tsx scripts/check-duplicates.ts` (`lib/duplicateCheck.ts`: every v1 and v2 exam, every state version, the catalog and the site search). `BLOCK` is never built; `REVIEW` needs a `notDuplicate` note in the backlog. A state's version of a family with a state picker (Real Estate, Life & Health, P&C, Notary) is a new state version (`variantOf` + `jurisdiction`), not a standalone exam.
 
 - **Which engine**: v1 by default. Use v2 only when the real exam needs what v1 cannot model: passages beside the question, select-all, typed numeric, ordering/matrix/cloze/bowtie items, adaptive modules or scaled scores. A clock alone is not a reason. Do not move v1 exams to v2 (an internal Nov 2026 comparison favoured v1).
 - **A v1 exam**: follow the `exam-bank` skill (`.claude/skills/exam-bank/references/wiring.md` is the full checklist) and `docs/claude/v1-engine.md`.

@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "nynotary" | "canotary" | "califeah" | "nyboating" | "nyrealestate" | "txrealestate" | "carealestate" | "flrealestate" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -14541,6 +14541,696 @@ const hkeaqe: ExamConfig = {
   },
 };
 // IDs: tests 60801-60804, sets 60801-60805 (fast build 2026-12-01).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const ahip: ExamConfig = {
+  id: "ahip",
+  stateCode: "AHIP",
+  idBase: 60900,
+  slug: "/ahip-medicare",
+  landingPath: "/ahip-medicare-certification-practice-test",
+  name: "AHIP Medicare Certification Practice Test",
+  shortName: "AHIP Medicare",
+  examLabel: "AHIP Medicare certification exam",
+  fullName: "AHIP Medicare + Fraud, Waste and Abuse (MFWA) annual agent and broker certification",
+  questionIdPrefix: "AHIP-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 90,
+  // CMS 2027 Agent and Broker Training and Testing Guidelines (cms.gov, read 2026-12-02): four topic
+  // sections with no published weights (1 Medicare basics and plan types, 2 enrollment and
+  // disenrollment, 3 marketing, communications and compensation, 4 pre-enrollment discussion items).
+  // AHIP's FAQ gives a 50-question final exam drawn from five modules and a 90% pass mark, also
+  // without weights. Tigertest's own even split: basics and Medigap 9, Medicare Advantage 9, Part D
+  // 9, enrollment 9, marketing 9, agent oversight and compensation 2, fraud, waste and abuse 3.
+  blueprint: {
+    ahipBasics: 9,
+    ahipAdvantage: 9,
+    ahipPartD: 9,
+    ahipEnrollment: 9,
+    ahipMarketing: 9,
+    ahipAgent: 2,
+    ahipFraud: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 60901, name: "Medicare Basics & Medigap", categories: ["ahipBasics"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 60902, name: "Medicare Advantage Plans", categories: ["ahipAdvantage"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 60903, name: "Part D Drug Coverage", categories: ["ahipPartD"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 60904, name: "Enrollment & Disenrollment", categories: ["ahipEnrollment"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 60905, name: "Marketing & Communications", categories: ["ahipMarketing"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 6, id: 60906, name: "Agent Rules & Fraud, Waste and Abuse", categories: ["ahipAgent", "ahipFraud"], size: 20, weightLabel: "5 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ahipBasics: "Medicare Basics & Medigap",
+    ahipAdvantage: "Medicare Advantage Plans",
+    ahipPartD: "Part D Drug Coverage",
+    ahipEnrollment: "Enrollment & Disenrollment",
+    ahipMarketing: "Marketing & Communications",
+    ahipAgent: "Agent Oversight & Compensation",
+    ahipFraud: "Fraud, Waste & Abuse",
+  },
+  copy: {
+    guestPrompt: "to save your AHIP Medicare progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Six sets that follow the topics CMS tells plans to train and test agents on each year, from Medicare basics and plan types to enrollment periods, marketing rules and fraud, waste and abuse. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the CMS agent training topics, 90% to pass",
+    heroSubs: [
+      "Six training sets, four practice tests. Start with Medicare Basics & Medigap.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your AHIP final exam.",
+    ],
+    sourceLine: "Based on the CMS Agent and Broker Training and Testing Guidelines, 42 CFR Parts 422 and 423, Medicare & You and CMS fraud and abuse guidance. Original questions; dollar amounts change yearly and are left out. Not affiliated with AHIP or CMS.",
+    analyticsKey: "ahip",
+  },
+};
+// IDs: tests 60901-60904, sets 60901-60906 (fast build 2026-12-03).
+// Dashboard: 6 sets + 4 tests = 10 steps.
+
+const txltc: ExamConfig = {
+  id: "txltc",
+  stateCode: "TXLTC",
+  idBase: 61000,
+  slug: "/texas-ltc",
+  landingPath: "/texas-license-to-carry-practice-test",
+  name: "Texas License to Carry Practice Test",
+  shortName: "Texas License to Carry",
+  examLabel: "Texas LTC written exam",
+  fullName: "Texas License to Carry a Handgun (LTC) written proficiency exam",
+  questionIdPrefix: "TXLTC-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Texas Government Code 411.188(b) and (d)(1) (read 2026-12-02): the written section covers four
+  // subjects, weapons and deadly force law, handgun use and safety including restraint holsters,
+  // nonviolent dispute resolution, and safe storage with an emphasis on children. DPS publishes no
+  // weights and its course outline PDF is locked, so the split is this bank's: the law subject is
+  // divided into license rules 9, carrying and prohibited places 13 and use of force 12; nonviolent
+  // dispute resolution 3; handgun use, safety and holsters 6; safe storage and children 7. Pass mark
+  // 70% from 37 TAC 6.14(b).
+  blueprint: {
+    txltcCarry: 13,
+    txltcForce: 12,
+    txltcDispute: 3,
+    txltcSafety: 6,
+    txltcStorage: 7,
+    txltcLicense: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61001, name: "Carrying & Prohibited Places", categories: ["txltcCarry"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 61002, name: "Use of Force & Dispute Resolution", categories: ["txltcForce", "txltcDispute"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 61003, name: "Handgun Safety, Holsters & Storage", categories: ["txltcSafety", "txltcStorage"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 61004, name: "License Rules & Duties", categories: ["txltcLicense"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    txltcCarry: "Carrying a Handgun & Prohibited Places",
+    txltcForce: "Use of Force & Deadly Force",
+    txltcDispute: "Nonviolent Dispute Resolution",
+    txltcSafety: "Handgun Use, Safety & Holsters",
+    txltcStorage: "Safe Storage & Children",
+    txltcLicense: "License Rules & Duties",
+  },
+  copy: {
+    guestPrompt: "to save your Texas LTC progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the subjects Texas law sets for the License to Carry class: where you may carry, when force is justified, handgun safety and storage, and the rules of the license itself. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the four LTC class subjects, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Carrying & Prohibited Places.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your License to Carry class.",
+    ],
+    sourceLine: "Based on Texas Government Code Chapter 411, Penal Code Chapters 9, 30 and 46, and Texas DPS holster and safe storage material. Original questions; this is study help, not legal advice.",
+    analyticsKey: "txltc",
+  },
+};
+// IDs: tests 61001-61004, sets 61001-61004 (fast build 2026-12-03).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const flrealestate: ExamConfig = {
+  id: "flrealestate",
+  stateCode: "FLRESA",
+  idBase: 61100,
+  slug: "/florida-real-estate",
+  landingPath: "/florida-real-estate-sales-associate-practice-test",
+  name: "Florida Real Estate Sales Associate Practice Test",
+  shortName: "Florida Real Estate",
+  examLabel: "Florida real estate sales associate exam",
+  fullName: "Florida Real Estate Sales Associate Examination (DBPR and the Florida Real Estate Commission, given by Pearson VUE)",
+  questionIdPrefix: "FLRESA-",
+  icon: "house",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // DBPR Candidate Information Booklet, Real Estate Sales Associate Examination, effective January
+  // 2025 (read 2026-12-02): 100 multiple-choice questions, three and a half hours, 75 points to
+  // pass, 19 content areas weighted I 1, II 6, III 2, IV 7, V 12, VI 3, VII 3, VIII 8, IX 7, X 5, XI
+  // 12, XII 9, XIII 4, XIV 6, XV 1, XVI 8, XVII 2, XVIII 3, XIX 1 percent. Neighbouring areas are
+  // grouped into ten categories: I to III 9, IV 7, V 12, VI and VII 6, VIII 8, IX and X 12, XI 12,
+  // XII and XIII 13, XIV and XVIII 9, XV to XVII and XIX 12. Halved to 50 by largest remainder: 5,
+  // 3, 6, 3, 4, 6, 6, 7, 4, 6 (four groups tie at a half; the two extra questions go to mortgages,
+  // the largest group, and to license law).
+  blueprint: {
+    flreLicense: 5,
+    flreRelations: 3,
+    flreBrokerage: 6,
+    flreViolations: 3,
+    flreProperty: 4,
+    flreTitles: 6,
+    flreContracts: 6,
+    flreMortgages: 7,
+    flreClosingTax: 4,
+    flreAppraisal: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61101, name: "License Law, Relationships & Violations", categories: ["flreLicense", "flreRelations", "flreViolations"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 61102, name: "Brokerage Activities & Contracts", categories: ["flreBrokerage", "flreContracts"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 61103, name: "Property Rights, Titles & Legal Descriptions", categories: ["flreProperty", "flreTitles"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 61104, name: "Mortgages, Closings & Taxes", categories: ["flreMortgages", "flreClosingTax"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 61105, name: "Appraisal, Investment & Planning", categories: ["flreAppraisal"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    flreLicense: "License Law, Licensure & the Commission",
+    flreRelations: "Brokerage Relationships & Disclosures",
+    flreBrokerage: "Brokerage Activities & Escrow",
+    flreViolations: "Violations, Fair Housing & Landlord-Tenant Law",
+    flreProperty: "Property Rights, Estates & Condominiums",
+    flreTitles: "Titles, Deeds & Legal Descriptions",
+    flreContracts: "Real Estate Contracts & Disclosures",
+    flreMortgages: "Mortgages & Sources of Financing",
+    flreClosingTax: "Computations, Closings & Taxes",
+    flreAppraisal: "Appraisal, Markets, Investment & Planning",
+  },
+  copy: {
+    guestPrompt: "to save your Florida real estate progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the 19 content areas of the Florida sales associate exam, from license law and brokerage relationships to contracts, mortgages, closings and appraisal. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the Florida exam's proportions, 75% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with License Law, Relationships & Violations.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your Florida sales associate exam.",
+    ],
+    sourceLine: "Based on the DBPR Candidate Information Booklet, Chapter 475 Part I of the Florida Statutes, Chapter 61J2 of the Florida Administrative Code and the FREC Course I syllabus. Original questions; this is study help, not legal advice.",
+    analyticsKey: "flrealestate",
+  },
+};
+// IDs: tests 61101-61104, sets 61101-61105 (fast build 2026-12-03).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const carealestate: ExamConfig = {
+  id: "carealestate",
+  stateCode: "CADRE",
+  idBase: 61200,
+  slug: "/california-real-estate",
+  landingPath: "/california-real-estate-salesperson-practice-test",
+  name: "California Real Estate Salesperson Practice Test",
+  shortName: "California Real Estate",
+  examLabel: "California real estate salesperson exam",
+  fullName: "California Real Estate Salesperson Examination (Department of Real Estate)",
+  questionIdPrefix: "CADRE-",
+  icon: "house",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // DRE Salesperson Examination Content page (dre.ca.gov/Examinees/SalesExamContent.html, read
+  // 2026-12-02): 150 four-option questions in 3 hours, 70% to pass. Seven areas, approximate
+  // weights: Property Ownership and Land Use Controls and Regulations 15%, Laws of Agency and
+  // Fiduciary Duties 17%, Property Valuation and Financial Analysis 14%, Financing 9%, Transfer of
+  // Property 8%, Practice of Real Estate and Disclosures 25%, Contracts 12%. Scaled to 50: 7.5, 8.5,
+  // 7, 4.5, 4, 12.5, 6. Three areas tie on a remainder of 0.5 for two places; the two largest areas
+  // (Practice, Agency) take them: 7, 9, 7, 4, 4, 13, 6.
+  blueprint: {
+    careProperty: 7,
+    careAgency: 9,
+    careValuation: 7,
+    careFinancing: 4,
+    careTransfer: 4,
+    carePractice: 13,
+    careContracts: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61201, name: "Property Ownership & Transfer", categories: ["careProperty", "careTransfer"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 61202, name: "Agency & Fiduciary Duties", categories: ["careAgency"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 61203, name: "Valuation & Financing", categories: ["careValuation", "careFinancing"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 61204, name: "Practice & Disclosures", categories: ["carePractice"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 5, id: 61205, name: "Contracts", categories: ["careContracts"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    careProperty: "Property Ownership & Land Use Controls",
+    careAgency: "Laws of Agency & Fiduciary Duties",
+    careValuation: "Property Valuation & Financial Analysis",
+    careFinancing: "Financing",
+    careTransfer: "Transfer of Property",
+    carePractice: "Practice of Real Estate & Disclosures",
+    careContracts: "Contracts",
+  },
+  copy: {
+    guestPrompt: "to save your California real estate progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the seven areas of the DRE salesperson exam outline, from property ownership and agency to disclosures, trust funds and contracts. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the DRE outline's proportions, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Property Ownership & Transfer.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your DRE salesperson exam.",
+    ],
+    sourceLine: "Based on the DRE Salesperson Examination Content outline, the Real Estate Law and Commissioner's Regulations in effect January 1, 2026, and the DRE Reference Book. Original questions; laws change, so check current text before you rely on a rule.",
+    analyticsKey: "carealestate",
+  },
+};
+// IDs: tests 61201-61204, sets 61201-61205 (fast build 2026-12-03).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const txrealestate: ExamConfig = {
+  id: "txrealestate",
+  stateCode: "TXRE",
+  idBase: 61300,
+  slug: "/texas-real-estate",
+  landingPath: "/texas-real-estate-sales-agent-practice-test",
+  name: "Texas Real Estate Sales Agent Practice Test",
+  shortName: "Texas Real Estate",
+  examLabel: "Texas Real Estate Sales Agent Exam",
+  fullName: "Texas Real Estate Sales Agent Exam (State Law Portion)",
+  questionIdPrefix: "TXRE-",
+  icon: "house",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Pearson VUE Texas Sales Agent State Law outline (effective January 1, 2026): 40 scored items, I
+  // 3, II 3, III 9, IV 11, V 9, VI 5, scaled to 50 by largest remainder (4, 4, 11, 14, 11, 6). III
+  // is split 6 + 5, IV 8 + 6, V 7 + 4.
+  blueprint: {
+    txreCommission: 4,
+    txreLicensing: 4,
+    txreConduct: 6,
+    txreMoney: 5,
+    txreAgency: 8,
+    txreBroker: 6,
+    txreForms: 7,
+    txreDisclosure: 4,
+    txreSpecial: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61301, name: "Commission, Licensing & Ethics", categories: ["txreCommission", "txreLicensing", "txreConduct"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 61302, name: "Trust Money, Advertising & Agency Disclosure", categories: ["txreMoney", "txreAgency"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 61303, name: "Broker Supervision & Promulgated Contracts", categories: ["txreBroker", "txreForms"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 61304, name: "Seller Disclosure & Special Topics", categories: ["txreDisclosure", "txreSpecial"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    txreCommission: "Commission Duties & Powers",
+    txreLicensing: "Licensing",
+    txreConduct: "Ethics, Discipline & Practice of Law",
+    txreMoney: "Trust Money, Fees, Rebates & Advertising",
+    txreAgency: "Agency Disclosure, Intermediary & Client Duties",
+    txreBroker: "Broker-Agent Relationships & Assistants",
+    txreForms: "Promulgated Contracts & Addenda",
+    txreDisclosure: "Statute of Frauds & Seller Disclosure",
+    txreSpecial: "Special Topics",
+  },
+  copy: {
+    guestPrompt: "Create a free account to save your Texas real estate progress on any device.",
+    trainingHeading: "Train by topic",
+    trainingSub: "Work through Texas license law by topic, with an explanation after every answer.",
+    testsHeading: "Texas State Law Practice Tests",
+    heroSubs: [
+      "Practice the Texas state law portion of the sales agent exam.",
+      "License Act, TREC rules and promulgated forms, one question at a time.",
+      "Intermediary, IABS, trust money and advertising rules, explained.",
+      "Know the resale contract paragraph by paragraph before test day.",
+      "50-question tests weighted like the Texas state outline.",
+    ],
+    sourceLine: "Based on the Pearson VUE Texas Sales Agent State Law outline, the Real Estate License Act, TREC rules and TREC forms.",
+    analyticsKey: "txrealestate",
+  },
+};
+// IDs: tests 61301-61304, sets 61301-61304 (fast build 2026-12-03).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nyrealestate: ExamConfig = {
+  id: "nyrealestate",
+  stateCode: "NYRES",
+  idBase: 61400,
+  slug: "/ny-real-estate",
+  landingPath: "/new-york-real-estate-salesperson-practice-test",
+  name: "New York Real Estate Salesperson Practice Test",
+  shortName: "NY Real Estate Salesperson",
+  examLabel: "New York real estate salesperson exam",
+  fullName: "New York State Real Estate Salesperson Examination (Department of State, Division of Licensing Services)",
+  questionIdPrefix: "NYRES-",
+  icon: "house",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // New York Department of State Real Estate Salesperson Syllabus (2022, the 77-hour curriculum in
+  // effect from December 21, 2022; read 2026-12-02). The Department says the written exam is
+  // multiple choice and based on the 77-hour curriculum, and publishes no per-topic exam weights, so
+  // the tests follow the syllabus hours: License Law 3, Agency 11, Legal Issues 10, Contracts and
+  // Leases 3, Finance 5, Land Use 3, Construction and Environmental 5, Valuation 3, Fair Housing 6,
+  // Math 1, Municipal Agencies 2, Insurance 1, Licensee Safety 1, Taxes and Assessments 3, Condos
+  // and Co-ops 4, Commercial and Investment 10, Income Tax 3, Mortgage Brokerage 1, Property
+  // Management 2. Small subjects are grouped with a related one into 13 categories (hours 3, 11, 10,
+  // 5, 6, 5, 5, 4, 6, 6, 4, 10, 2 of 77) and scaled to 50 by largest remainder: 2, 7, 7, 3, 4, 3, 3,
+  // 3, 4, 4, 3, 6, 1 (Legal Issues and Commercial tie on the last question; it goes to Legal Issues,
+  // the earlier subject). The 70% pass line is Tigertest's: the Department reports results only as
+  // passed or failed.
+  blueprint: {
+    nyreLicense: 2,
+    nyreAgency: 7,
+    nyreLegal: 7,
+    nyreContracts: 3,
+    nyreFinance: 4,
+    nyreLandUse: 3,
+    nyreConstruction: 3,
+    nyreValuation: 3,
+    nyreFairHousing: 4,
+    nyreTaxes: 4,
+    nyreCondoCoop: 3,
+    nyreCommercial: 6,
+    nyreInsurance: 1,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61401, name: "License Law & Agency", categories: ["nyreLicense", "nyreAgency"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 61402, name: "Legal Issues, Contracts & Leases", categories: ["nyreLegal", "nyreContracts"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 61403, name: "Finance, Valuation & Taxes", categories: ["nyreFinance", "nyreValuation", "nyreTaxes"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 61404, name: "Land Use, Construction & Fair Housing", categories: ["nyreLandUse", "nyreConstruction", "nyreFairHousing"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 61405, name: "Condos, Co-ops, Commercial & Insurance", categories: ["nyreCondoCoop", "nyreCommercial", "nyreInsurance"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nyreLicense: "License Law & Regulations",
+    nyreAgency: "Law of Agency",
+    nyreLegal: "Estates, Liens, Deeds & Closing",
+    nyreContracts: "Contracts, Leases & Property Management",
+    nyreFinance: "Real Estate Finance & Mortgage Brokerage",
+    nyreLandUse: "Land Use & Municipal Agencies",
+    nyreConstruction: "Construction & Environmental Issues",
+    nyreValuation: "Valuation, Pricing & Math",
+    nyreFairHousing: "Human Rights & Fair Housing",
+    nyreTaxes: "Taxes, Assessments & Income Tax",
+    nyreCondoCoop: "Condominiums & Cooperatives",
+    nyreCommercial: "Commercial & Investment Properties",
+    nyreInsurance: "Property Insurance & Licensee Safety",
+  },
+  copy: {
+    guestPrompt: "to save your New York real estate progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the 19 subjects of the Department of State's 77-hour salesperson syllabus, from license law and agency to fair housing, co-ops and commercial property. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted by the 77-hour syllabus, 70% to pass here",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with License Law & Agency.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your state exam on eAccessNY.",
+    ],
+    sourceLine: "Based on the New York Department of State salesperson syllabus and Real Estate License Law booklet. Original questions; check current law and fees with the Department.",
+    analyticsKey: "nyrealestate",
+  },
+};
+// IDs: tests 61401-61404, sets 61401-61405 (fast build 2026-12-03).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const nyboating: ExamConfig = {
+  id: "nyboating",
+  stateCode: "NYBOAT",
+  idBase: 61500,
+  slug: "/ny-boating",
+  landingPath: "/new-york-boating-safety-certificate-practice-test",
+  name: "New York Boating Safety Certificate Practice Test",
+  shortName: "NY Boating Safety",
+  examLabel: "New York Safe Boating Course exam",
+  fullName: "New York Safe Boating Course final exam for the boating safety certificate (Brianna's Law)",
+  questionIdPrefix: "NYBOAT-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 76,
+  // New York Safe Boating Course Lesson Plan (NYS Parks Marine Services Bureau, parks.ny.gov, read
+  // 2026-12-02): 15 chapters with minutes allotted, 360 in all: Ch1 25, Ch2 20, Ch3 20, Ch4 40, Ch5
+  // 15, Ch6 15, Ch7 30, Ch8 15, Ch9 50, Ch10 15, Ch11 20, Ch12 15, Ch13 30, Ch14 20, Ch15 30. Scaled
+  // to 50 by largest remainder: 3, 3, 3, 6, 2, 2, 4, 2, 7, 2, 3, 2, 4, 3, 4. Chapters 1 and 3, 5 and
+  // 6, and 10 and 11 are merged into one category each (6, 4 and 5 per test). The final exam is the
+  // State Parks standardized exam: 76% to pass, 12 questions can be missed.
+  blueprint: {
+    nybCertReg: 6,
+    nybBoats: 3,
+    nybEquip: 6,
+    nybFuelLoad: 4,
+    nybUnderway: 4,
+    nybEnviron: 2,
+    nybRules: 7,
+    nybOperate: 5,
+    nybNavAids: 2,
+    nybPwc: 4,
+    nybActivities: 3,
+    nybEmerg: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61501, name: "Certificates, Registration & Boats", categories: ["nybCertReg", "nybBoats"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 61502, name: "Equipment, Fueling & Loading", categories: ["nybEquip", "nybFuelLoad"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 61503, name: "Getting Underway & Rules of the Road", categories: ["nybUnderway", "nybEnviron", "nybRules"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 61504, name: "Operation, Buoys & Personal Watercraft", categories: ["nybOperate", "nybNavAids", "nybPwc"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 61505, name: "Activities & Emergencies", categories: ["nybActivities", "nybEmerg"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nybCertReg: "Certificates & Registration",
+    nybBoats: "Boats & Motors",
+    nybEquip: "Required Equipment",
+    nybFuelLoad: "Fueling, Ventilation & Loading",
+    nybUnderway: "Getting Underway",
+    nybEnviron: "Marine Environment",
+    nybRules: "Rules of the Road",
+    nybOperate: "Boat Operation & Seamanship",
+    nybNavAids: "Charts & Buoys",
+    nybPwc: "Personal Watercraft",
+    nybActivities: "Towing, Diving & Paddling",
+    nybEmerg: "Accidents & Emergencies",
+  },
+  copy: {
+    guestPrompt: "to save your New York boating safety progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the 15 chapters of the New York Safe Boating Course, from certificates and registration to rules of the road, personal watercraft and emergencies. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted by the course's chapter time, 76% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Certificates, Registration & Boats.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your New York Safe Boating Course exam.",
+    ],
+    sourceLine: "Based on the New York State Parks Safe Boating Course lesson plan, the New York State Boater's Guide and the Navigation Law. Original questions; local waters can have stricter rules.",
+    analyticsKey: "nyboating",
+  },
+};
+// IDs: tests 61501-61504, sets 61501-61505 (fast build 2026-12-03).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const califeah: ExamConfig = {
+  id: "califeah",
+  stateCode: "CALIFEAH",
+  idBase: 61600,
+  slug: "/california-life-health-agent",
+  landingPath: "/california-life-health-insurance-practice-test",
+  name: "California Life-Only and Accident & Health Insurance Agent Practice Test",
+  shortName: "California Life-Only & A&H",
+  examLabel: "California Life, Accident and Health agent exam",
+  fullName: "California Life-Only and Accident and Health or Sickness agent license examinations",
+  questionIdPrefix: "CALAH-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 60,
+  // CDI Life Agent and Accident and Health or Sickness License Examination Objectives (2025 files,
+  // checked 2026-12-02): each exam is 75 questions in 90 minutes, the combined exam 150 in 3 hours,
+  // 60% to pass. Raw counts over the 150 combined questions: general insurance 40 (22 Life + 18
+  // A&H), life basics, underwriting, group life and Social Security 14, individual life contract and
+  // taxation 13, types of life policies and riders 14, annuities and replacement 12, medical and
+  // disability concepts plus individual medical 18, disability income and long-term care 8, group
+  // medical and PPACA 16, senior health products 15. Scaled to 50 by largest remainder: 13, 5, 4, 5,
+  // 4, 6, 3, 5, 5.
+  blueprint: {
+    calahGeneral: 13,
+    calahLifeBasics: 5,
+    calahLifeContract: 4,
+    calahLifeTypes: 5,
+    calahAnnuities: 4,
+    calahMedical: 6,
+    calahDisabilityLtc: 3,
+    calahGroupAca: 5,
+    calahSenior: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61601, name: "General Insurance & California Law", categories: ["calahGeneral"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 61602, name: "Life Basics & the Life Contract", categories: ["calahLifeBasics", "calahLifeContract"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 61603, name: "Policy Types, Riders & Annuities", categories: ["calahLifeTypes", "calahAnnuities"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 61604, name: "Medical, Disability & Long-Term Care", categories: ["calahMedical", "calahDisabilityLtc"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 61605, name: "Group Health, the ACA & Medicare", categories: ["calahGroupAca", "calahSenior"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    calahGeneral: "General Insurance & California Law",
+    calahLifeBasics: "Life Basics, Underwriting & Group Life",
+    calahLifeContract: "The Life Contract & Taxation",
+    calahLifeTypes: "Life Policy Types & Riders",
+    calahAnnuities: "Annuities & Policy Replacement",
+    calahMedical: "Medical Expense & Health Concepts",
+    calahDisabilityLtc: "Disability Income & Long-Term Care",
+    calahGroupAca: "Group Health & the Affordable Care Act",
+    calahSenior: "Medicare & Senior Health Products",
+  },
+  copy: {
+    guestPrompt: "to save your California Life and Health progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the California Department of Insurance exam objectives: general insurance and the Insurance Code, the life sets for the Life exam, and the health sets for the Accident and Health exam. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the combined exam's proportions, 60% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with General Insurance & California Law.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your California license exam with PSI.",
+    ],
+    sourceLine: "Based on the California Department of Insurance Life and Accident and Health or Sickness License Examination Objectives and the California Insurance Code. Original questions; not affiliated with CDI or PSI.",
+    analyticsKey: "califeah",
+  },
+};
+// IDs: tests 61601-61604, sets 61601-61605 (fast build 2026-12-03).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const canotary: ExamConfig = {
+  id: "canotary",
+  stateCode: "CANOTARY",
+  idBase: 61700,
+  slug: "/california-notary",
+  landingPath: "/california-notary-practice-test",
+  name: "California Notary Practice Test",
+  shortName: "California Notary",
+  examLabel: "California Notary Public exam",
+  fullName: "California Notary Public examination (Secretary of State, given by CPS HR Consulting)",
+  questionIdPrefix: "CANOT-",
+  icon: "stamp",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // CPS HR Consulting Notary Exam Information page (cpshr.us, no revision date; checked 2026-12-02):
+  // 45 items in one hour, 40 scored plus 5 non-scored, scaled score of 70 to pass. Scored items:
+  // Administrative Procedures 5, Notarial Acts/Documentation 12, Identification/Subscribing Witness
+  // Notarizations 4, Immigration/Foreign Language 4, Misconduct/Fees 15. Scaled to 50 by largest
+  // remainder: 6, 15, 5, 5, 19. Misconduct/Fees is split here into Misconduct & Penalties 11 and
+  // Fees & Conflicts of Interest 8 so no training set is oversized. The real pass mark is a scaled
+  // 70, not 70 percent; the practice tests use 70% as the nearest plain target.
+  blueprint: {
+    canotAdmin: 6,
+    canotActs: 15,
+    canotIdentity: 5,
+    canotImmigration: 5,
+    canotMisconduct: 11,
+    canotFees: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61701, name: "Commission, Identification & Witnesses", categories: ["canotAdmin", "canotIdentity"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 61702, name: "Notarial Acts, Journal & Seal", categories: ["canotActs"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 61703, name: "Fees, Conflicts & Immigration", categories: ["canotImmigration", "canotFees"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 61704, name: "Misconduct & Penalties", categories: ["canotMisconduct"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    canotAdmin: "Administrative Procedures",
+    canotActs: "Notarial Acts & Documentation",
+    canotIdentity: "Identification & Subscribing Witnesses",
+    canotImmigration: "Immigration & Foreign Language",
+    canotMisconduct: "Misconduct & Penalties",
+    canotFees: "Fees & Conflicts of Interest",
+  },
+  copy: {
+    guestPrompt: "to save your California Notary progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the content areas of the California Notary Public exam, from the commission and identification rules to certificates, the journal and seal, fees and penalties. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the California exam's proportions, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Commission, Identification & Witnesses.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your handbook knowledge to the exam site.",
+    ],
+    sourceLine: "Based on the California Secretary of State's 2026 Notary Public Handbook and the exam content areas published by CPS HR Consulting. Original questions; the law can change, so check the current handbook.",
+    analyticsKey: "canotary",
+  },
+};
+// IDs: tests 61701-61704, sets 61701-61704 (fast build 2026-12-03).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nynotary: ExamConfig = {
+  id: "nynotary",
+  stateCode: "NYNOTARY",
+  idBase: 61800,
+  slug: "/new-york-notary",
+  landingPath: "/new-york-notary-practice-test",
+  name: "New York Notary Practice Test",
+  shortName: "New York Notary",
+  examLabel: "New York Notary Public exam",
+  fullName: "New York State Notary Public examination (Department of State, Division of Licensing Services)",
+  questionIdPrefix: "NYNOT-",
+  icon: "stamp",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // New York Department of State exam information sheet (July to December 2026, updated 11/24/26;
+  // checked 2026-12-02): multiple choice, 1 hour, reported pass or fail, topics are the license law,
+  // general terms and the duties of a notary as set out in the Notary Public License Law booklet
+  // (September 2026). The Department publishes no category weights, question count or pass mark, so
+  // the split follows how much of the booklet each part takes: Appointment 9, Powers and
+  // Certificates 10, Oaths and Acknowledgments 9, Restrictions and Fees 9, Identification, Records
+  // and Electronic 7, Legal Terms 6 per 50. The 70% pass line is a practice target, not a published
+  // figure.
+  blueprint: {
+    nynAppointment: 9,
+    nynPowers: 10,
+    nynOaths: 9,
+    nynViolations: 9,
+    nynIdRecords: 7,
+    nynTerms: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61801, name: "Appointment & Qualifications", categories: ["nynAppointment"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 61802, name: "Powers, Duties & Certificates", categories: ["nynPowers"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 61803, name: "Oaths, Affidavits & Acknowledgments", categories: ["nynOaths"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 61804, name: "Electronic Notarization & Legal Terms", categories: ["nynIdRecords", "nynTerms"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 5, id: 61805, name: "Restrictions, Violations & Fees", categories: ["nynViolations"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nynAppointment: "Appointment & Qualifications",
+    nynPowers: "Powers, Duties & Certificates",
+    nynOaths: "Oaths, Affidavits & Acknowledgments",
+    nynViolations: "Restrictions, Violations & Fees",
+    nynIdRecords: "Identification, Records & Electronic Notarization",
+    nynTerms: "Legal Terms",
+  },
+  copy: {
+    guestPrompt: "to save your New York Notary progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the Department of State's Notary Public License Law booklet, from appointment and powers to oaths, electronic notarization, legal terms and violations. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the license law booklet, 70% target",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Appointment & Qualifications.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Pick an exam date from the Department of State schedule.",
+    ],
+    sourceLine: "Based on the New York Department of State's Notary Public License Law booklet (September 2026). Original questions; the law can change, so check the current booklet.",
+    analyticsKey: "nynotary",
+  },
+};
+// IDs: tests 61801-61804, sets 61801-61805 (fast build 2026-12-03).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
@@ -33995,7 +34685,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [nynotary, canotary, califeah, nyboating, nyrealestate, txrealestate, carealestate, flrealestate, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

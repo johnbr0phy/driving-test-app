@@ -1,0 +1,173 @@
+{
+  "id": "nyboating",
+  "stateCode": "NYBOAT",
+  "idBase": "auto",
+  "slug": "/ny-boating",
+  "landingPath": "/new-york-boating-safety-certificate-practice-test",
+  "bankFile": "data/new-york-boating-safety-questions.json",
+  "sourcesDir": "tools/next100/nyboating",
+  "name": "New York Boating Safety Certificate Practice Test",
+  "shortName": "NY Boating Safety",
+  "examLabel": "New York Safe Boating Course exam",
+  "fullName": "New York Safe Boating Course final exam for the boating safety certificate (Brianna's Law)",
+  "questionIdPrefix": "NYBOAT-",
+  "icon": "sailboat",
+  "passPct": 76,
+  "blueprintComment": "New York Safe Boating Course Lesson Plan (NYS Parks Marine Services Bureau, parks.ny.gov, read 2026-12-02): 15 chapters with minutes allotted, 360 in all: Ch1 25, Ch2 20, Ch3 20, Ch4 40, Ch5 15, Ch6 15, Ch7 30, Ch8 15, Ch9 50, Ch10 15, Ch11 20, Ch12 15, Ch13 30, Ch14 20, Ch15 30. Scaled to 50 by largest remainder: 3, 3, 3, 6, 2, 2, 4, 2, 7, 2, 3, 2, 4, 3, 4. Chapters 1 and 3, 5 and 6, and 10 and 11 are merged into one category each (6, 4 and 5 per test). The final exam is the State Parks standardized exam: 76% to pass, 12 questions can be missed.",
+  "categories": [
+    { "key": "nybCertReg", "label": "Certificates & Registration", "perTest": 6, "segment": "CRT" },
+    { "key": "nybBoats", "label": "Boats & Motors", "perTest": 3, "segment": "BTM" },
+    { "key": "nybEquip", "label": "Required Equipment", "perTest": 6, "segment": "EQP" },
+    { "key": "nybFuelLoad", "label": "Fueling, Ventilation & Loading", "perTest": 4, "segment": "FUL" },
+    { "key": "nybUnderway", "label": "Getting Underway", "perTest": 4, "segment": "UND" },
+    { "key": "nybEnviron", "label": "Marine Environment", "perTest": 2, "segment": "ENV" },
+    { "key": "nybRules", "label": "Rules of the Road", "perTest": 7, "segment": "ROR" },
+    { "key": "nybOperate", "label": "Boat Operation & Seamanship", "perTest": 5, "segment": "OPS" },
+    { "key": "nybNavAids", "label": "Charts & Buoys", "perTest": 2, "segment": "NAV" },
+    { "key": "nybPwc", "label": "Personal Watercraft", "perTest": 4, "segment": "PWC" },
+    { "key": "nybActivities", "label": "Towing, Diving & Paddling", "perTest": 3, "segment": "ACT" },
+    { "key": "nybEmerg", "label": "Accidents & Emergencies", "perTest": 4, "segment": "EMG" }
+  ],
+  "trainingSets": [
+    { "name": "Certificates, Registration & Boats", "categories": ["nybCertReg", "nybBoats"] },
+    { "name": "Equipment, Fueling & Loading", "categories": ["nybEquip", "nybFuelLoad"] },
+    { "name": "Getting Underway & Rules of the Road", "categories": ["nybUnderway", "nybEnviron", "nybRules"] },
+    { "name": "Operation, Buoys & Personal Watercraft", "categories": ["nybOperate", "nybNavAids", "nybPwc"] },
+    { "name": "Activities & Emergencies", "categories": ["nybActivities", "nybEmerg"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your New York boating safety progress and track every question you miss",
+    "trainingSub": "Five sets that follow the 15 chapters of the New York Safe Boating Course, from certificates and registration to rules of the road, personal watercraft and emergencies. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions weighted by the course's chapter time, 76% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Certificates, Registration & Boats.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your New York Safe Boating Course exam."
+    ],
+    "sourceLine": "Based on the New York State Parks Safe Boating Course lesson plan, the New York State Boater's Guide and the Navigation Law. Original questions; local waters can have stricter rules."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 204,
+    "saturation": 40,
+    "lightness": 10,
+    "comment": "New York Boating Safety Certificate theme (US): deep Hudson night navy"
+  },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Practice for the New York Safe Boating Course exam behind the boating safety certificate every motorboat operator needs under Brianna's Law: certificates and registration, life jackets and required equipment, fueling, rules of the road, buoys, personal watercraft, towing and emergencies, weighted by the state course's chapter time with its 76% pass mark.",
+    "org": "New York State Office of Parks, Recreation and Historic Preservation · Marine Services Bureau",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "new york boating license test ny boating license ny boating safety course test new york safe boating course exam brianna's law test briannas law boating certificate nys boating safety certificate new york boater safety card ny boating test ny jet ski license test pwc certificate new york nys parks safe boating exam new york boating exam",
+    "searchCases": [
+      ["new york boating license test", "US"],
+      ["ny boating safety course test", "US"],
+      ["brianna's law test", "US"]
+    ]
+  },
+  "teacherLed": "a New York Safe Boating Course",
+  "facts": {
+    "answer": "The New York boating safety certificate is earned by finishing a state-approved safe boating course and passing its final exam. Under Brianna's Law every operator of a motorized vessel in New York, including personal watercraft, needs one. The classroom course runs at least 8 hours, students must be at least 10, and the State Parks final exam is closed book with a 76% pass mark.",
+    "rows": [
+      { "label": "Who needs it", "value": "Every operator of a motorized vessel, including personal watercraft" },
+      { "label": "Course", "value": "State-approved, classroom (at least 8 hours) or online" },
+      { "label": "Pass mark", "value": "76% on the closed-book final exam" },
+      { "label": "Minimum age", "value": "10 to take the course, 14 to operate a personal watercraft" },
+      { "label": "Certificate", "value": "Valid for life; carry the original when operating" }
+    ],
+    "basedOn": "the New York State Parks boating education page, the Safe Boating Course lesson plan and instructor guide, and 9 NYCRR Part 451, checked December 2026",
+    "source": {
+      "name": "New York State Parks: Boating Education",
+      "url": "https://parks.ny.gov/activities/boating/boating-education"
+    }
+  },
+  "landing": {
+    "title": "Free New York Boating Safety Certificate Practice Test 2026 - NY Safe Boating Exam",
+    "metaDescription": "New York boating safety practice: 200 original questions on life jackets, equipment, rules of the road, buoys, PWC rules and emergencies. Start free.",
+    "description": "Practice for the New York Safe Boating Course final exam, the test behind the boating safety certificate every motorboat and personal watercraft operator needs under Brianna's Law: 200 original questions across the 15 chapters of the State Parks course, from certificates, registration and required equipment to fueling, rules of the road, buoys, personal watercraft, towed sports and emergencies. Four 50-question tests weighted by the course's chapter time with the 76% pass mark and an explanation on every question.",
+    "keywords": "New York boating license test, NY boating safety course test, Brianna's Law test, New York safe boating course exam, NY boating safety certificate practice test, New York boater safety practice questions, NY PWC certificate test 2026",
+    "currency": "USD",
+    "subtitle": "200 New York boating safety questions with the course's 76% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 New York boating safety practice questions",
+      "4 practice tests of 50 questions with the 76% pass mark",
+      "Tests weighted by the state course's chapter time",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Certificates, Registration & Boats to Activities & Emergencies. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the New York Safe Boating Course, with the same 76% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the New York Safe Boating Course",
+    "blueprintIntro": "State Parks publishes the lesson plan its instructors teach from: 15 chapters with the minutes given to each, and a final exam drawn from the chapter objectives. The practice tests here split 50 questions by that chapter time. Rules of the road and required equipment get the most time, followed by legal requirements, getting underway, personal watercraft and emergencies.",
+    "contentAreas": [
+      { "name": "1. Course Introduction & Legal Requirements", "weight": "25 of 360 minutes" },
+      { "name": "2. Boats & Motors", "weight": "20 of 360 minutes" },
+      { "name": "3. Registration of Boats", "weight": "20 of 360 minutes" },
+      { "name": "4. Equipment", "weight": "40 of 360 minutes" },
+      { "name": "5. Fueling & Ventilation", "weight": "15 of 360 minutes" },
+      { "name": "6. Safe Loading & Powering", "weight": "15 of 360 minutes" },
+      { "name": "7. Preparation for Getting Underway", "weight": "30 of 360 minutes" },
+      { "name": "8. The Marine Environment", "weight": "15 of 360 minutes" },
+      { "name": "9. Rules of the Road", "weight": "50 of 360 minutes" },
+      { "name": "10. Boat Operations", "weight": "15 of 360 minutes" },
+      { "name": "11. Seamanship", "weight": "20 of 360 minutes" },
+      { "name": "12. Navigation", "weight": "15 of 360 minutes" },
+      { "name": "13. Personal Watercraft", "weight": "30 of 360 minutes" },
+      { "name": "14. Boating Related Activities", "weight": "20 of 360 minutes" },
+      { "name": "15. Accidents & Emergencies", "weight": "30 of 360 minutes" }
+    ],
+    "studyHeading": "How to Pass the New York Safe Boating Exam",
+    "studyTips": [
+      {
+        "title": "Learn the New York numbers",
+        "body": "The state rules are short and exact: 5 mph within 100 feet of shore, docks and anchored boats, life jackets worn by children under 12 and by everyone on small boats from November 1 to May 1, personal watercraft only between sunrise and sunset. Make a one-page list and drill it."
+      },
+      {
+        "title": "Picture each crossing",
+        "body": "For meeting, crossing and overtaking, sketch the two boats and name the give-way and stand-on boat before you look at the answers. Then add the sound signal and the lights each operator would see at night."
+      },
+      {
+        "title": "Know the equipment by boat",
+        "body": "Required equipment changes with length and type. Compare a personal watercraft, a motorboat under 16 feet, a motorboat from 16 to under 26 feet, and a canoe or kayak, and note what each must carry and what must be worn."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 85% or better on all four practice tests so you have room above the 76% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "New York Boating Safety Certificate Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Who needs a boating safety certificate in New York?",
+        "a": "Under Brianna's Law, everyone who operates a motorized vessel in New York needs one, whatever their age. That includes personal watercraft such as Jet Skis, and sailboats, canoes or kayaks with any motor fitted. The law phased in by birth year from 2020 and has covered all operators since January 1, 2025. Operators of boats with no motor are encouraged, not required, to take the course."
+      },
+      {
+        "q": "What is the pass mark on the New York Safe Boating Course exam?",
+        "a": "You need at least 76 percent on the final exam. State Parks rules in 9 NYCRR Part 451 set that score, and the instructor guide describes the classroom final as a closed-book, standardized State Parks exam. The lesson plan tells instructors that 12 questions can be missed, which works out to 50 questions. Approved online courses give their own chapter and final exams, so check your provider's format."
+      },
+      {
+        "q": "How old do I have to be?",
+        "a": "You must be at least 10 to take the course and to operate a motorboat with a certificate. You must be at least 14 to operate a personal watercraft. Adults 18 and older may rent a motorboat from a livery without a certificate after the livery gives instruction, but renters under 18 need a certificate."
+      },
+      {
+        "q": "How do I get the certificate, and does it expire?",
+        "a": "Take a State Parks classroom course, which runs at least 8 hours, or one of the online courses State Parks lists as approved, and pass the final exam. You get a temporary certificate that is valid for 90 days while the permanent one is issued. The permanent certificate is good for life, and you must carry the original when you operate a motorized boat. You can also have an anchor icon added to a New York driver license as proof inside the state."
+      },
+      {
+        "q": "What does the exam cover?",
+        "a": "The State Parks course has 15 chapters: legal requirements, boats and motors, registration, equipment, fueling and ventilation, loading, getting underway, the marine environment, rules of the road, boat operations, seamanship, navigation, personal watercraft, boating activities, and accidents and emergencies. The final exam questions are drawn from the objectives of those chapters, and the practice tests here follow the time the course gives each one."
+      },
+      {
+        "q": "Are these the real New York exam questions?",
+        "a": "No. The State Parks exam is not published and instructors may not share it. Every question here is written by Tigertest from the State Parks lesson plan, the New York State Boater's Guide and the Navigation Law, so it covers the same objectives without copying the exam. Tigertest is not affiliated with New York State Parks, and practice here does not replace the required course. Local waters can have stricter rules, so check them before you launch."
+      }
+    ],
+    "ctaHeading": "Ready for Your New York Boating Certificate?",
+    "ctaText": "Start for free. No account required. 200 questions across all 15 chapters of the course.",
+    "teachClass": "a New York Safe Boating Course class",
+    "teachWhat": "boating safety topics"
+  }
+}

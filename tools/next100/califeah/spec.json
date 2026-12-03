@@ -1,0 +1,277 @@
+{
+  "id": "califeah",
+  "stateCode": "CALIFEAH",
+  "idBase": "auto",
+  "slug": "/california-life-health-agent",
+  "landingPath": "/california-life-health-insurance-practice-test",
+  "bankFile": "data/california-life-health-questions.json",
+  "sourcesDir": "tools/next100/califeah",
+  "name": "California Life-Only and Accident & Health Insurance Agent Practice Test",
+  "shortName": "California Life-Only & A&H",
+  "examLabel": "California Life, Accident and Health agent exam",
+  "fullName": "California Life-Only and Accident and Health or Sickness agent license examinations",
+  "questionIdPrefix": "CALAH-",
+  "icon": "shield",
+  "passPct": 60,
+  "blueprintComment": "CDI Life Agent and Accident and Health or Sickness License Examination Objectives (2025 files, checked 2026-12-02): each exam is 75 questions in 90 minutes, the combined exam 150 in 3 hours, 60% to pass. Raw counts over the 150 combined questions: general insurance 40 (22 Life + 18 A&H), life basics, underwriting, group life and Social Security 14, individual life contract and taxation 13, types of life policies and riders 14, annuities and replacement 12, medical and disability concepts plus individual medical 18, disability income and long-term care 8, group medical and PPACA 16, senior health products 15. Scaled to 50 by largest remainder: 13, 5, 4, 5, 4, 6, 3, 5, 5.",
+  "categories": [
+    {
+      "key": "calahGeneral",
+      "label": "General Insurance & California Law",
+      "perTest": 13,
+      "segment": "GEN"
+    },
+    {
+      "key": "calahLifeBasics",
+      "label": "Life Basics, Underwriting & Group Life",
+      "perTest": 5,
+      "segment": "LBA"
+    },
+    {
+      "key": "calahLifeContract",
+      "label": "The Life Contract & Taxation",
+      "perTest": 4,
+      "segment": "LCO"
+    },
+    {
+      "key": "calahLifeTypes",
+      "label": "Life Policy Types & Riders",
+      "perTest": 5,
+      "segment": "LTY"
+    },
+    {
+      "key": "calahAnnuities",
+      "label": "Annuities & Policy Replacement",
+      "perTest": 4,
+      "segment": "ANN"
+    },
+    {
+      "key": "calahMedical",
+      "label": "Medical Expense & Health Concepts",
+      "perTest": 6,
+      "segment": "MED"
+    },
+    {
+      "key": "calahDisabilityLtc",
+      "label": "Disability Income & Long-Term Care",
+      "perTest": 3,
+      "segment": "DLT"
+    },
+    {
+      "key": "calahGroupAca",
+      "label": "Group Health & the Affordable Care Act",
+      "perTest": 5,
+      "segment": "GRP"
+    },
+    {
+      "key": "calahSenior",
+      "label": "Medicare & Senior Health Products",
+      "perTest": 5,
+      "segment": "SEN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "General Insurance & California Law",
+      "categories": [
+        "calahGeneral"
+      ]
+    },
+    {
+      "name": "Life Basics & the Life Contract",
+      "categories": [
+        "calahLifeBasics",
+        "calahLifeContract"
+      ]
+    },
+    {
+      "name": "Policy Types, Riders & Annuities",
+      "categories": [
+        "calahLifeTypes",
+        "calahAnnuities"
+      ]
+    },
+    {
+      "name": "Medical, Disability & Long-Term Care",
+      "categories": [
+        "calahMedical",
+        "calahDisabilityLtc"
+      ]
+    },
+    {
+      "name": "Group Health, the ACA & Medicare",
+      "categories": [
+        "calahGroupAca",
+        "calahSenior"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your California Life and Health progress and track every question you miss",
+    "trainingSub": "Five sets that follow the California Department of Insurance exam objectives: general insurance and the Insurance Code, the life sets for the Life exam, and the health sets for the Accident and Health exam. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the combined exam's proportions, 60% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with General Insurance & California Law.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your California license exam with PSI."
+    ],
+    "sourceLine": "Based on the California Department of Insurance Life and Accident and Health or Sickness License Examination Objectives and the California Insurance Code. Original questions; not affiliated with CDI or PSI."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 184,
+    "saturation": 5,
+    "lightness": 32,
+    "comment": "California Life and Health agent theme: Pacific fog slate"
+  },
+  "mascot": "insurance",
+  "catalog": {
+    "blurb": "Practice for the California Life-Only and Accident and Health or Sickness agent license exams: the Insurance Code, life policies, annuities and replacement rules, medical plans, the Affordable Care Act, Medicare, disability income and long-term care, weighted like the combined 150-question exam with its 60% pass mark.",
+    "org": "California Department of Insurance · exams administered by PSI",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "california life insurance exam california life and health exam ca accident and health exam california life agent license california life only exam california accident and health or sickness agent cdi life agent exam psi california insurance exam california health insurance license ca life and health license california insurance license exam life accident and health agent",
+    "searchCases": [
+      [
+        "california life insurance exam",
+        "US"
+      ],
+      [
+        "california life and health exam",
+        "US"
+      ],
+      [
+        "ca accident and health exam",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a California life and health prelicensing program",
+  "facts": {
+    "answer": "California's Life-Only and Accident and Health or Sickness agent exams are set by the California Department of Insurance and given by PSI. Each has 75 multiple-choice questions in 90 minutes; the combined Life, Accident and Health or Sickness exam has 150 questions in 3 hours. The pass mark is 60%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "75 per exam, 150 for the combined exam"
+      },
+      {
+        "label": "Time",
+        "value": "90 minutes per exam, 3 hours combined"
+      },
+      {
+        "label": "Pass mark",
+        "value": "60%"
+      },
+      {
+        "label": "Given by",
+        "value": "PSI for the California Department of Insurance"
+      }
+    ],
+    "basedOn": "the California Department of Insurance examination time and question chart and its 2025 Life and Accident and Health or Sickness License Examination Objectives, checked December 2026",
+    "source": {
+      "name": "California Department of Insurance: Examinations, Time Limit and Number of Questions",
+      "url": "https://www.insurance.ca.gov/0200-industry/0010-producer-online-services/0200-exam-info/ExamTimesandQuestion.cfm"
+    }
+  },
+  "landing": {
+    "title": "Free California Life-Only and Accident & Health Insurance Agent Practice Test 2026",
+    "metaDescription": "California life and health insurance exam practice: 200 original questions on the Insurance Code, life policies, annuities, medical plans, Medicare and long-term care. Start free.",
+    "description": "Practice for the California Life-Only and Accident and Health or Sickness agent license exams: 200 original questions written from the California Department of Insurance examination objectives and the California Insurance Code. Covers general insurance and state law, life policies, riders, annuities and replacement rules, medical expense plans, the Affordable Care Act, Medicare and Medicare supplements, disability income and long-term care. Four 50-question tests in the combined exam's proportions with the 60% pass mark and an explanation on every question.",
+    "keywords": "California life insurance exam practice test, California life and health exam, California accident and health exam, California life agent license exam, CDI life only exam questions, PSI California insurance exam practice, California life and health license 2026",
+    "currency": "USD",
+    "subtitle": "200 life, accident and health questions with California's 60% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions written from the California Department of Insurance exam objectives",
+      "Four 50-question practice tests weighted like the combined Life, Accident and Health exam",
+      "Five training sets: study only the life sets or only the health sets if you sit one exam",
+      "California Insurance Code rules on replacement, free look, seniors, Medicare supplements and long-term care",
+      "An explanation on every question, and missed questions come back until you master them"
+    ],
+    "howTrain": "Five training sets by topic, from General Insurance & California Law to Group Health, the ACA & Medicare. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the combined California exam, with the same 60% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the California Department of Insurance Exam Objectives",
+    "blueprintIntro": "The California Department of Insurance publishes how many questions each exam draws from every part of its objectives. The Life exam and the Accident and Health or Sickness exam have 75 questions each and share the general insurance part; the combined exam has all 150. The practice tests here keep the combined split in 50 questions. If you sit only one exam, use the training sets for that licence.",
+    "contentAreas": [
+      {
+        "name": "General insurance, contract law and the marketplace (both exams)",
+        "weight": "22 of 75 Life, 18 of 75 A&H"
+      },
+      {
+        "name": "Life insurance: basics, policy types, annuities, replacement, the contract, taxation, group life, underwriting",
+        "weight": "49 of 75 Life"
+      },
+      {
+        "name": "Life policy riders",
+        "weight": "4 of 75 Life"
+      },
+      {
+        "name": "General concepts of medical and disability insurance",
+        "weight": "4 of 75 A&H"
+      },
+      {
+        "name": "Medical expense insurance: individual, group, PPACA, senior health products",
+        "weight": "45 of 75 A&H"
+      },
+      {
+        "name": "Disability income insurance",
+        "weight": "4 of 75 A&H"
+      },
+      {
+        "name": "Long-term care insurance",
+        "weight": "4 of 75 A&H"
+      }
+    ],
+    "studyHeading": "How to Pass the California Life and Health Exam",
+    "studyTips": [
+      {
+        "title": "Learn the California numbers",
+        "body": "The exam objectives cite Insurance Code sections by number, and many questions turn on a California rule: the free look for buyers aged 60 and over, the replacement notice, the grace period, training hours for annuities and long-term care. Learn each rule with the situation it applies to."
+      },
+      {
+        "title": "Know who the question is about",
+        "body": "Owner, insured, beneficiary, annuitant, agent, broker and insurer have different rights and duties. Before you answer, work out which party the question asks about and what that party can do."
+      },
+      {
+        "title": "Give senior products real time",
+        "body": "Senior health products are the largest single block of the Accident and Health exam. Be clear on Medicare Parts A to D, the enrolment periods and penalties, what a Medicare supplement does, and how Medicare Advantage differs."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim well above the 60% line on all four practice tests before you book, so you have room to spare. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "California Life and Health Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the California life and health insurance exam?",
+        "a": "The California Department of Insurance lists 75 multiple-choice questions and 1.5 hours for the Life exam, the same for the Accident and Health or Sickness exam, and 150 questions in 3 hours for the combined Life, Accident and Health or Sickness exam. All producer licence exams need a score of 60 percent to pass. PSI gives the exams at its California test centres, at the Department's Los Angeles site and by online remote proctoring."
+      },
+      {
+        "q": "What is the difference between the Life-Only and the Accident and Health licences?",
+        "a": "A Life licence lets an agent transact insurance on human lives, including endowments and annuities, and may include accidental death and disability income benefits. An Accident and Health or Sickness licence covers insurance for sickness, bodily injury or accidental death, including medical plans, senior health products, disability income and long-term care. Accident and health agents cannot transact life insurance or annuities. Many people hold both."
+      },
+      {
+        "q": "What does the California exam cover?",
+        "a": "Both exams share a general part on insurance concepts, contract law and the California marketplace. The Life exam then covers life basics, policy types, annuities, replacement and cancellation, the individual contract, taxation, group life, Social Security and underwriting, plus riders. The Accident and Health exam covers medical and disability concepts, individual and group medical insurance, the Affordable Care Act, senior health products, disability income and long-term care."
+      },
+      {
+        "q": "How do the practice sets map to the two exams?",
+        "a": "Set 1, General Insurance & California Law, is for both exams. Sets 2 and 3 cover the Life exam: basics, the contract, policy types, riders and annuities. Sets 4 and 5 cover the Accident and Health exam: medical plans, disability income, long-term care, group health, the Affordable Care Act and Medicare. The four practice tests mix all of it in the proportions of the combined 150-question exam."
+      },
+      {
+        "q": "Are these the real California exam questions?",
+        "a": "No. The real questions are confidential. Every question here is written by Tigertest from the published California Department of Insurance examination objectives, the California Insurance Code and official federal sources such as Medicare.gov, so it covers the same topics without copying the exam. Tigertest is not affiliated with the California Department of Insurance or PSI, and practice here does not replace the required prelicensing education."
+      },
+      {
+        "q": "Is the practice test free?",
+        "a": "It is free to start with no account, and Test 1 is always free. One Premium purchase opens the locked sets and tests and full statistics."
+      }
+    ],
+    "ctaHeading": "Ready for Your California Insurance License?",
+    "ctaText": "Start for free. No account required. 200 questions across the Life and the Accident and Health exam objectives.",
+    "teachClass": "a California life and health prelicensing class",
+    "teachWhat": "licensing topics"
+  }
+}

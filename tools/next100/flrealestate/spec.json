@@ -1,0 +1,332 @@
+{
+  "id": "flrealestate",
+  "stateCode": "FLRESA",
+  "idBase": "auto",
+  "slug": "/florida-real-estate",
+  "landingPath": "/florida-real-estate-sales-associate-practice-test",
+  "bankFile": "data/florida-real-estate-sales-associate-questions.json",
+  "sourcesDir": "tools/next100/flrealestate",
+  "name": "Florida Real Estate Sales Associate Practice Test",
+  "shortName": "Florida Real Estate",
+  "examLabel": "Florida real estate sales associate exam",
+  "fullName": "Florida Real Estate Sales Associate Examination (DBPR and the Florida Real Estate Commission, given by Pearson VUE)",
+  "questionIdPrefix": "FLRESA-",
+  "icon": "house",
+  "passPct": 75,
+  "blueprintComment": "DBPR Candidate Information Booklet, Real Estate Sales Associate Examination, effective January 2025 (read 2026-12-02): 100 multiple-choice questions, three and a half hours, 75 points to pass, 19 content areas weighted I 1, II 6, III 2, IV 7, V 12, VI 3, VII 3, VIII 8, IX 7, X 5, XI 12, XII 9, XIII 4, XIV 6, XV 1, XVI 8, XVII 2, XVIII 3, XIX 1 percent. Neighbouring areas are grouped into ten categories: I to III 9, IV 7, V 12, VI and VII 6, VIII 8, IX and X 12, XI 12, XII and XIII 13, XIV and XVIII 9, XV to XVII and XIX 12. Halved to 50 by largest remainder: 5, 3, 6, 3, 4, 6, 6, 7, 4, 6 (four groups tie at a half; the two extra questions go to mortgages, the largest group, and to license law).",
+  "categories": [
+    {
+      "key": "flreLicense",
+      "label": "License Law, Licensure & the Commission",
+      "perTest": 5,
+      "segment": "LIC"
+    },
+    {
+      "key": "flreRelations",
+      "label": "Brokerage Relationships & Disclosures",
+      "perTest": 3,
+      "segment": "REL"
+    },
+    {
+      "key": "flreBrokerage",
+      "label": "Brokerage Activities & Escrow",
+      "perTest": 6,
+      "segment": "BRK"
+    },
+    {
+      "key": "flreViolations",
+      "label": "Violations, Fair Housing & Landlord-Tenant Law",
+      "perTest": 3,
+      "segment": "VIO"
+    },
+    {
+      "key": "flreProperty",
+      "label": "Property Rights, Estates & Condominiums",
+      "perTest": 4,
+      "segment": "PRP"
+    },
+    {
+      "key": "flreTitles",
+      "label": "Titles, Deeds & Legal Descriptions",
+      "perTest": 6,
+      "segment": "TTL"
+    },
+    {
+      "key": "flreContracts",
+      "label": "Real Estate Contracts & Disclosures",
+      "perTest": 6,
+      "segment": "CON"
+    },
+    {
+      "key": "flreMortgages",
+      "label": "Mortgages & Sources of Financing",
+      "perTest": 7,
+      "segment": "MTG"
+    },
+    {
+      "key": "flreClosingTax",
+      "label": "Computations, Closings & Taxes",
+      "perTest": 4,
+      "segment": "CLT"
+    },
+    {
+      "key": "flreAppraisal",
+      "label": "Appraisal, Markets, Investment & Planning",
+      "perTest": 6,
+      "segment": "APR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "License Law, Relationships & Violations",
+      "categories": [
+        "flreLicense",
+        "flreRelations",
+        "flreViolations"
+      ]
+    },
+    {
+      "name": "Brokerage Activities & Contracts",
+      "categories": [
+        "flreBrokerage",
+        "flreContracts"
+      ]
+    },
+    {
+      "name": "Property Rights, Titles & Legal Descriptions",
+      "categories": [
+        "flreProperty",
+        "flreTitles"
+      ]
+    },
+    {
+      "name": "Mortgages, Closings & Taxes",
+      "categories": [
+        "flreMortgages",
+        "flreClosingTax"
+      ]
+    },
+    {
+      "name": "Appraisal, Investment & Planning",
+      "categories": [
+        "flreAppraisal"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Florida real estate progress and track every question you miss",
+    "trainingSub": "Five sets that follow the 19 content areas of the Florida sales associate exam, from license law and brokerage relationships to contracts, mortgages, closings and appraisal. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Florida exam's proportions, 75% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with License Law, Relationships & Violations.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your Florida sales associate exam."
+    ],
+    "sourceLine": "Based on the DBPR Candidate Information Booklet, Chapter 475 Part I of the Florida Statutes, Chapter 61J2 of the Florida Administrative Code and the FREC Course I syllabus. Original questions; this is study help, not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 9,
+    "saturation": 100,
+    "lightness": 14,
+    "comment": "Florida Real Estate Sales Associate theme (US): deep Gulf sunset red"
+  },
+  "mascot": "realestate",
+  "catalog": {
+    "blurb": "Practice for the Florida real estate sales associate exam: Chapter 475 license law, FREC rules, brokerage relationships, escrow, contracts and required disclosures, mortgages, closing math, appraisal and Florida property taxes, weighted like the real 100-question state exam with its 75-point pass mark.",
+    "org": "Florida DBPR · Florida Real Estate Commission (FREC) · Pearson VUE",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "florida real estate exam florida sales associate exam florida real estate practice test florida real estate license exam frec exam florida real estate state exam dbpr real estate exam florida realtor exam florida real estate salesperson exam chapter 475 61j2 pearson vue florida real estate frec course i 63 hour course florida real estate test questions",
+    "searchCases": [
+      [
+        "florida real estate exam",
+        "US"
+      ],
+      [
+        "florida sales associate exam",
+        "US"
+      ],
+      [
+        "florida real estate practice test",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a Florida sales associate prelicense course",
+  "facts": {
+    "answer": "The Florida Real Estate Sales Associate Examination is the state licensing exam of the Department of Business and Professional Regulation (DBPR) and the Florida Real Estate Commission, given on computer at Pearson VUE test centers. It has 100 multiple-choice questions, a time limit of three and a half hours, and a pass mark of 75 points out of 100. It is closed book.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "3 hours 30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75 points out of 100"
+      },
+      {
+        "label": "Format",
+        "value": "Closed book, on computer at Pearson VUE"
+      }
+    ],
+    "basedOn": "the DBPR Candidate Information Booklet for the Real Estate Sales Associate Examination (effective January 2025), checked December 2026",
+    "source": {
+      "name": "DBPR: Candidate Information Booklet, Real Estate Sales Associate Examination",
+      "url": "https://www2.myfloridalicense.com/servop/testing/documents/RE%5Fsales%5Fcibs.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Florida Real Estate Practice Test 2026 - Sales Associate Exam Prep",
+    "metaDescription": "Florida real estate sales associate practice: 200 original questions on license law, brokerage relationships, escrow, contracts, mortgages and closing math. Start free.",
+    "description": "Practice for the Florida Real Estate Sales Associate Examination: 200 original questions across the 19 content areas in the DBPR Candidate Information Booklet, from Chapter 475 license law, FREC rules and brokerage relationships to escrow, contracts and required disclosures, mortgages, closing computations, appraisal, Florida property taxes and planning. Four 50-question tests in the real exam's proportions with the 75% pass mark and an explanation on every question.",
+    "keywords": "Florida real estate practice test, Florida sales associate exam, Florida real estate exam questions, Florida real estate license exam, FREC exam practice, Florida real estate state exam 2026, Pearson VUE Florida real estate",
+    "currency": "USD",
+    "subtitle": "200 Florida sales associate questions with the real 75% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Florida real estate sales associate practice questions",
+      "4 practice tests of 50 questions with the 75% pass mark",
+      "Tests weighted like the DBPR content outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from License Law, Relationships & Violations to Appraisal, Investment & Planning. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the DBPR content outline, with the same 75% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the DBPR Content Outline",
+    "blueprintIntro": "The DBPR Candidate Information Booklet lists 19 content areas and the percentage of the 100 questions that comes from each, and the practice tests here keep that split in 50 questions. Brokerage activities and real estate contracts carry the most weight at 12% each, followed by residential mortgages, property rights and appraisal.",
+    "contentAreas": [
+      {
+        "name": "The Real Estate Business",
+        "weight": "1%"
+      },
+      {
+        "name": "License Law and Qualifications for Licensure",
+        "weight": "6%"
+      },
+      {
+        "name": "Real Estate License Law and Commission Rules",
+        "weight": "2%"
+      },
+      {
+        "name": "Authorized Relationships, Duties and Disclosures",
+        "weight": "7%"
+      },
+      {
+        "name": "Real Estate Brokerage Activities and Procedures",
+        "weight": "12%"
+      },
+      {
+        "name": "Violations of License Law, Penalties and Procedures",
+        "weight": "3%"
+      },
+      {
+        "name": "Federal and State Laws Pertaining to Real Estate",
+        "weight": "3%"
+      },
+      {
+        "name": "Property Rights: Estates, Tenancies, Condominiums, HOAs and Time-Sharing",
+        "weight": "8%"
+      },
+      {
+        "name": "Titles, Deeds and Ownership Restrictions",
+        "weight": "7%"
+      },
+      {
+        "name": "Legal Descriptions",
+        "weight": "5%"
+      },
+      {
+        "name": "Real Estate Contracts",
+        "weight": "12%"
+      },
+      {
+        "name": "Residential Mortgages",
+        "weight": "9%"
+      },
+      {
+        "name": "Types of Mortgages and Sources of Financing",
+        "weight": "4%"
+      },
+      {
+        "name": "Real Estate Related Computations and Closing of Transactions",
+        "weight": "6%"
+      },
+      {
+        "name": "Real Estate Markets and Analysis",
+        "weight": "1%"
+      },
+      {
+        "name": "Real Estate Appraisal",
+        "weight": "8%"
+      },
+      {
+        "name": "Real Estate Investments and Business Opportunity Brokerage",
+        "weight": "2%"
+      },
+      {
+        "name": "Taxes Affecting Real Estate",
+        "weight": "3%"
+      },
+      {
+        "name": "Planning and Zoning",
+        "weight": "1%"
+      }
+    ],
+    "studyHeading": "How to Pass the Florida Sales Associate Exam",
+    "studyTips": [
+      {
+        "title": "Learn the license law numbers",
+        "body": "Chapter 475 and the FREC rules are full of exact figures: days to report a change of employer, when a deposit must reach the broker and the bank, how long records are kept, how much the Recovery Fund pays. Make a one-page list and drill it until each number is automatic."
+      },
+      {
+        "title": "Keep the three relationships apart",
+        "body": "Florida presumes a transaction broker unless a single agent or no brokerage relationship is set up in writing. Learn which duties each one owes, which notice goes with it and when the notice must be given, because the exam asks about the differences."
+      },
+      {
+        "title": "Practise the math by type",
+        "body": "Commission splits, documentary stamp tax on deeds and notes, intangible tax on new mortgages, prorations, loan-to-value, capitalization and property tax with the homestead exemption all appear. Work each type until you can set it up without looking at a worked example."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 85% or better on all four practice tests before you book, so you have room above the 75-point line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Florida Real Estate Sales Associate Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Florida real estate sales associate exam?",
+        "a": "The DBPR Candidate Information Booklet says the exam has 100 multiple-choice questions and gives three and a half hours to finish. It may also include a small number of unscored pilot questions that are not identified, with extra time allowed for them. The exam is closed book and is taken on computer at a Pearson VUE test center."
+      },
+      {
+        "q": "What score do I need to pass the Florida sales associate exam?",
+        "a": "You need 75 points out of 100. The practice tests here use the same 75% line on 50 questions."
+      },
+      {
+        "q": "What does the Florida sales associate exam cover?",
+        "a": "The booklet lists 19 content areas with their weights: brokerage activities and procedures 12%, real estate contracts 12%, residential mortgages 9%, property rights 8%, appraisal 8%, authorized relationships and disclosures 7%, titles and deeds 7%, license law and qualifications 6%, computations and closings 6%, legal descriptions 5%, types of mortgages and financing 4%, violations and penalties 3%, federal and state laws 3%, taxes 3%, commission rules 2%, investments and business brokerage 2%, and 1% each for the real estate business, markets and planning and zoning. It is based on Chapter 475 Part I of the Florida Statutes and Chapter 61J2 of the Florida Administrative Code."
+      },
+      {
+        "q": "Is there math on the Florida real estate exam?",
+        "a": "Yes. The content outline names math in several areas: commissions, legal descriptions, finance, closing computations and property taxes. The booklet allows a silent, hand-held, battery-operated calculator at the test center, so check its calculator rules before test day."
+      },
+      {
+        "q": "Do I need a course before I take the exam?",
+        "a": "Florida law requires most applicants to complete the Commission's sales associate prelicense course, known as FREC Course I, and to bring the course completion certificate to the test center. Application, fingerprinting, fees and scheduling are handled by DBPR and Pearson VUE, so follow the current instructions on their sites."
+      },
+      {
+        "q": "Are these the real Florida exam questions?",
+        "a": "No. The state exam questions are confidential. Every question here is written by Tigertest from the DBPR content outline, the Florida Statutes, the FREC rules and the FREC Course I syllabus, so it covers the same topics without copying the exam. Tigertest is not affiliated with DBPR, the Florida Real Estate Commission or Pearson VUE, and nothing here is legal advice."
+      }
+    ],
+    "ctaHeading": "Ready for Your Florida Real Estate License?",
+    "ctaText": "Start for free. No account required. 200 questions across all 19 content areas of the state exam.",
+    "teachClass": "a Florida real estate prelicense class",
+    "teachWhat": "license law topics"
+  }
+}

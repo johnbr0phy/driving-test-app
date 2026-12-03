@@ -44,6 +44,135 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nynotary: {
+    answer:
+      "The New York Notary Public exam is the written test most applicants must pass before the Secretary of State will commission them. The Department of State's Division of Licensing Services gives it: a multiple-choice test with 1 hour allowed, drawn from the Notary Public License Law booklet and reported only as passed or failed.",
+    rows: [
+      { label: "Format", value: "Multiple choice, on paper" },
+      { label: "Time", value: "1 hour" },
+      { label: "Result", value: "Passed or failed, no numerical score; valid for 2 years" },
+      { label: "Exempt", value: "New York attorneys and certain Unified Court System court clerks" },
+    ],
+    basedOn: "the New York Department of State's July to December 2026 notary exam information sheet and its Notary Public License Law booklet (September 2026), checked December 2026",
+    source: { name: "New York Department of State: Become a Notary Public", url: "https://dos.ny.gov/become-notary-public" },
+  },
+  canotary: {
+    answer:
+      "The California Notary Public exam is the written test every applicant and every reappointing notary must pass for a commission from the Secretary of State. CPS HR Consulting gives it: 45 multiple-choice items in one hour, closed book, with 40 scored items and a scaled score of at least 70 to pass.",
+    rows: [
+      { label: "Questions", value: "45 multiple choice (40 scored, 5 unscored)" },
+      { label: "Time", value: "1 hour, closed book" },
+      { label: "Pass mark", value: "Scaled score of 70 on a 0 to 100 scale" },
+      { label: "Before the exam", value: "Approved six-hour course (three-hour refresher for some reappointments)" },
+    ],
+    basedOn: "the CPS HR Consulting Notary Exam Information page and the California Secretary of State's 2026 Notary Public Handbook, checked December 2026",
+    source: { name: "CPS HR Consulting: Notary Exam Information", url: "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/" },
+  },
+  califeah: {
+    answer:
+      "California's Life-Only and Accident and Health or Sickness agent exams are set by the California Department of Insurance and given by PSI. Each has 75 multiple-choice questions in 90 minutes; the combined Life, Accident and Health or Sickness exam has 150 questions in 3 hours. The pass mark is 60%.",
+    rows: [
+      { label: "Questions", value: "75 per exam, 150 for the combined exam" },
+      { label: "Time", value: "90 minutes per exam, 3 hours combined" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Given by", value: "PSI for the California Department of Insurance" },
+    ],
+    basedOn: "the California Department of Insurance examination time and question chart and its 2025 Life and Accident and Health or Sickness License Examination Objectives, checked December 2026",
+    source: { name: "California Department of Insurance: Examinations, Time Limit and Number of Questions", url: "https://www.insurance.ca.gov/0200-industry/0010-producer-online-services/0200-exam-info/ExamTimesandQuestion.cfm" },
+  },
+  nyboating: {
+    answer:
+      "The New York boating safety certificate is earned by finishing a state-approved safe boating course and passing its final exam. Under Brianna's Law every operator of a motorized vessel in New York, including personal watercraft, needs one. The classroom course runs at least 8 hours, students must be at least 10, and the State Parks final exam is closed book with a 76% pass mark.",
+    rows: [
+      { label: "Who needs it", value: "Every operator of a motorized vessel, including personal watercraft" },
+      { label: "Course", value: "State-approved, classroom (at least 8 hours) or online" },
+      { label: "Pass mark", value: "76% on the closed-book final exam" },
+      { label: "Minimum age", value: "10 to take the course, 14 to operate a personal watercraft" },
+      { label: "Certificate", value: "Valid for life; carry the original when operating" },
+    ],
+    basedOn: "the New York State Parks boating education page, the Safe Boating Course lesson plan and instructor guide, and 9 NYCRR Part 451, checked December 2026",
+    source: { name: "New York State Parks: Boating Education", url: "https://parks.ny.gov/activities/boating/boating-education" },
+  },
+  nyrealestate: {
+    answer:
+      "The New York real estate salesperson exam is the state licensing exam of the Department of State, Division of Licensing Services. It is a multiple-choice written exam based on the 77-hour salesperson qualifying course, and candidates get one and a half hours to finish. Results are reported only as passed or failed, and a passed result is valid for two years.",
+    rows: [
+      { label: "Format", value: "Multiple choice, based on the 77-hour course" },
+      { label: "Time", value: "1 hour 30 minutes" },
+      { label: "Result", value: "Passed or failed, no numerical score" },
+      { label: "Booking", value: "Online through an eAccessNY account" },
+    ],
+    basedOn: "the Department of State's real estate salesperson page and its 2022 Real Estate Salesperson Syllabus, checked December 2026",
+    source: { name: "New York Department of State: Real Estate Salesperson", url: "https://dos.ny.gov/real-estate-agent" },
+  },
+  txrealestate: {
+    answer:
+      "The Texas Real Estate Sales Agent exam is given by Pearson VUE for the Texas Real Estate Commission. It has a national portion of 85 questions (80 scored) and a Texas state law portion of 50 questions (40 scored), with 240 minutes for both. You need 56 of 80 national and 28 of 40 state, which is 70% on each. This practice test covers the state law portion.",
+    rows: [
+      { label: "Given by", value: "Pearson VUE for the Texas Real Estate Commission (TREC)" },
+      { label: "National portion", value: "85 questions (80 scored, 5 pretest), 150 minutes" },
+      { label: "Texas state portion", value: "50 questions (40 scored, 10 pretest), 90 minutes" },
+      { label: "Both portions together", value: "125 questions, 240 minutes" },
+      { label: "Pass mark", value: "56 of 80 national and 28 of 40 state (70% on each)" },
+      { label: "Retakes", value: "Retake only the portion you failed; after three failed attempts TREC requires more education" },
+      { label: "Time limit to pass", value: "One year from the date the license application is filed" },
+      { label: "This practice test", value: "The Texas state law portion, 50 questions per test" },
+    ],
+    basedOn: "Pearson VUE Texas Sales Agent State Law content outline (effective January 1, 2026), the Texas Real Estate License Act, TREC rules and TREC promulgated forms.",
+    source: { name: "Pearson VUE, Texas Real Estate Candidate Handbook and Content Outlines", url: "https://www.pearsonvue.com/us/en/tx/realestate.html" },
+  },
+  carealestate: {
+    answer:
+      "The California real estate salesperson exam is the state licensing exam given by the Department of Real Estate (DRE). It has 150 multiple-choice questions with four choices each, a 3-hour time limit, and a pass mark of 70%. It is given on a computer at DRE exam centers in Fresno, La Palma, Oakland, Sacramento and San Diego. To qualify you must complete three college-level courses (Real Estate Principles, Real Estate Practice and one elective), and you must be 18 or older to be issued a license.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice, 4 choices each" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Largest area", value: "Practice of Real Estate and Disclosures, about 25%" },
+      { label: "Courses required", value: "Real Estate Principles, Real Estate Practice and one elective" },
+      { label: "Exam centers", value: "Fresno, La Palma, Oakland, Sacramento, San Diego" },
+      { label: "Run by", value: "California Department of Real Estate" },
+    ],
+    basedOn: "the DRE Salesperson Examination Content, Taking the Exam and salesperson license requirements pages, checked December 2026",
+    source: { name: "California DRE: Salesperson Examination Content", url: "https://www.dre.ca.gov/Examinees/SalesExamContent.html" },
+  },
+  flrealestate: {
+    answer:
+      "The Florida Real Estate Sales Associate Examination is the state licensing exam of the Department of Business and Professional Regulation (DBPR) and the Florida Real Estate Commission, given on computer at Pearson VUE test centers. It has 100 multiple-choice questions, a time limit of three and a half hours, and a pass mark of 75 points out of 100. It is closed book.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "3 hours 30 minutes" },
+      { label: "Pass mark", value: "75 points out of 100" },
+      { label: "Format", value: "Closed book, on computer at Pearson VUE" },
+    ],
+    basedOn: "the DBPR Candidate Information Booklet for the Real Estate Sales Associate Examination (effective January 2025), checked December 2026",
+    source: { name: "DBPR: Candidate Information Booklet, Real Estate Sales Associate Examination", url: "https://www2.myfloridalicense.com/servop/testing/documents/RE%5Fsales%5Fcibs.pdf" },
+  },
+  txltc: {
+    answer:
+      "The Texas License to Carry written exam is the written section of the handgun proficiency examination that every LTC applicant takes after the four to six hour classroom course, given by a DPS-certified instructor or an approved online course provider. Texas law sets four subjects: weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, and safe storage. An applicant needs at least 70 percent on both the written exam and the shooting demonstration.",
+    rows: [
+      { label: "Who gives it", value: "A DPS-certified LTC instructor or approved online course provider" },
+      { label: "Subjects", value: "Weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, safe storage" },
+      { label: "Pass mark", value: "70% on the written exam and 70% on the shooting demonstration" },
+      { label: "Attempts", value: "Three opportunities to pass within a 12-month period" },
+      { label: "Classroom course", value: "4 to 6 hours, plus range instruction with a certified instructor" },
+    ],
+    basedOn: "Texas Government Code 411.188, 37 Texas Administrative Code 6.14 and the Texas DPS training requirements page, checked December 2026",
+    source: { name: "Texas DPS: License to Carry training requirements", url: "https://www.dps.texas.gov/section/handgun-licensing/faq/training-requirements" },
+  },
+  ahip: {
+    answer:
+      "The AHIP Medicare + Fraud, Waste and Abuse (MFWA) course is the annual online training that most Medicare Advantage and Part D plans accept to meet the CMS rule that agents and brokers be trained and tested every year. AHIP's FAQ says the final exam has 50 questions drawn at random from the five Medicare modules, needs 90% to pass, is not open book, and is submitted automatically at the two-hour mark.",
+    rows: [
+      { label: "Questions", value: "50, drawn from five Medicare modules" },
+      { label: "Time", value: "2 hours per attempt" },
+      { label: "Pass mark", value: "90%" },
+      { label: "Renewal", value: "Every year, before selling for the new plan year" },
+    ],
+    basedOn: "AHIP's Medicare training FAQ and user guide and the CMS 2027 Agent and Broker Training and Testing Guidelines, checked December 2026",
+    source: { name: "AHIP Medicare + Fraud, Waste, and Abuse online course", url: "https://www.ahipmedicaretraining.com/" },
+  },
   hkeaqe: {
     answer:
       "The Hong Kong Estate Agents Qualifying Examination (EAQE) and Salespersons Qualifying Examination (SQE) are multiple-choice exams set by the Estate Agents Authority and run by the VTC PEAK Exam Centre. Each has 50 questions in two parts, and you must score at least 60% in both parts to pass. The EAQE gives 3 hours and leads to an estate agent or salesperson licence, the SQE gives 2 hours 30 minutes and leads to a salesperson licence.",

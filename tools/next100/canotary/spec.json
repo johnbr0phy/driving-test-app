@@ -1,0 +1,155 @@
+{
+  "id": "canotary",
+  "stateCode": "CANOTARY",
+  "idBase": "auto",
+  "slug": "/california-notary",
+  "landingPath": "/california-notary-practice-test",
+  "bankFile": "data/california-notary-questions.json",
+  "sourcesDir": "tools/next100/canotary",
+  "name": "California Notary Practice Test",
+  "shortName": "California Notary",
+  "examLabel": "California Notary Public exam",
+  "fullName": "California Notary Public examination (Secretary of State, given by CPS HR Consulting)",
+  "questionIdPrefix": "CANOT-",
+  "icon": "stamp",
+  "passPct": 70,
+  "blueprintComment": "CPS HR Consulting Notary Exam Information page (cpshr.us, no revision date; checked 2026-12-02): 45 items in one hour, 40 scored plus 5 non-scored, scaled score of 70 to pass. Scored items: Administrative Procedures 5, Notarial Acts/Documentation 12, Identification/Subscribing Witness Notarizations 4, Immigration/Foreign Language 4, Misconduct/Fees 15. Scaled to 50 by largest remainder: 6, 15, 5, 5, 19. Misconduct/Fees is split here into Misconduct & Penalties 11 and Fees & Conflicts of Interest 8 so no training set is oversized. The real pass mark is a scaled 70, not 70 percent; the practice tests use 70% as the nearest plain target.",
+  "categories": [
+    { "key": "canotAdmin", "label": "Administrative Procedures", "perTest": 6, "segment": "ADM" },
+    { "key": "canotActs", "label": "Notarial Acts & Documentation", "perTest": 15, "segment": "ACT" },
+    { "key": "canotIdentity", "label": "Identification & Subscribing Witnesses", "perTest": 5, "segment": "IDN" },
+    { "key": "canotImmigration", "label": "Immigration & Foreign Language", "perTest": 5, "segment": "IMM" },
+    { "key": "canotMisconduct", "label": "Misconduct & Penalties", "perTest": 11, "segment": "MIS" },
+    { "key": "canotFees", "label": "Fees & Conflicts of Interest", "perTest": 8, "segment": "FEE" }
+  ],
+  "trainingSets": [
+    { "name": "Commission, Identification & Witnesses", "categories": ["canotAdmin", "canotIdentity"] },
+    { "name": "Notarial Acts, Journal & Seal", "categories": ["canotActs"] },
+    { "name": "Fees, Conflicts & Immigration", "categories": ["canotImmigration", "canotFees"] },
+    { "name": "Misconduct & Penalties", "categories": ["canotMisconduct"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your California Notary progress and track every question you miss",
+    "trainingSub": "Four sets that follow the content areas of the California Notary Public exam, from the commission and identification rules to certificates, the journal and seal, fees and penalties. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the California exam's proportions, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Commission, Identification & Witnesses.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your handbook knowledge to the exam site."
+    ],
+    "sourceLine": "Based on the California Secretary of State's 2026 Notary Public Handbook and the exam content areas published by CPS HR Consulting. Original questions; the law can change, so check the current handbook."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 47,
+    "saturation": 22,
+    "lightness": 14,
+    "comment": "California Notary Public exam theme: dark bear-flag bronze"
+  },
+  "mascot": "notary",
+  "catalog": {
+    "blurb": "Practice for the California Notary Public exam: acknowledgments, jurats and proofs of execution, satisfactory evidence of identity, the journal and seal, immigration and foreign-language rules, maximum fees and the penalties for misconduct, weighted like the real 45-item exam from the Secretary of State's handbook.",
+    "org": "California Secretary of State · exam given by CPS HR Consulting",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "california notary exam ca notary practice test california notary public exam notary test california cps hr notary exam california notary handbook quiz notary public commission california state notary exam become a notary in california notary exam questions california",
+    "searchCases": [
+      ["california notary exam", "US"],
+      ["ca notary practice test", "US"],
+      ["california notary public test", "US"]
+    ]
+  },
+  "teacherLed": "a California notary public education course",
+  "facts": {
+    "answer": "The California Notary Public exam is the written test every applicant and every reappointing notary must pass for a commission from the Secretary of State. CPS HR Consulting gives it: 45 multiple-choice items in one hour, closed book, with 40 scored items and a scaled score of at least 70 to pass.",
+    "rows": [
+      { "label": "Questions", "value": "45 multiple choice (40 scored, 5 unscored)" },
+      { "label": "Time", "value": "1 hour, closed book" },
+      { "label": "Pass mark", "value": "Scaled score of 70 on a 0 to 100 scale" },
+      { "label": "Before the exam", "value": "Approved six-hour course (three-hour refresher for some reappointments)" }
+    ],
+    "basedOn": "the CPS HR Consulting Notary Exam Information page and the California Secretary of State's 2026 Notary Public Handbook, checked December 2026",
+    "source": {
+      "name": "CPS HR Consulting: Notary Exam Information",
+      "url": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/"
+    }
+  },
+  "landing": {
+    "title": "Free California Notary Practice Test 2026 - Notary Public Exam Prep",
+    "metaDescription": "California Notary Public exam practice: 200 original questions on acknowledgments, jurats, identification, the journal and seal, fees and penalties. Start free.",
+    "description": "Practice for the California Notary Public exam given by CPS HR Consulting for the Secretary of State: 200 original questions written from the 2026 Notary Public Handbook, covering administrative procedures, notarial acts and documentation, identification and subscribing witnesses, immigration and foreign-language rules, and misconduct and fees. Four 50-question tests in the real exam's proportions with an explanation on every question.",
+    "keywords": "California notary practice test, California notary exam questions, CA notary public exam 2026, notary exam California practice, CPS HR notary exam, California notary handbook questions, notary public test California",
+    "currency": "USD",
+    "subtitle": "200 California notary questions from the 2026 handbook, weighted like the real exam. Free to start, no account needed.",
+    "featureList": [
+      "200 California Notary Public practice questions",
+      "4 practice tests of 50 questions with a 70% target",
+      "Tests weighted like the exam's published content areas",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Commission, Identification & Witnesses to Misconduct & Penalties. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the exam's content areas, with a 70% target and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Exam's Published Content Areas",
+    "blueprintIntro": "CPS HR Consulting, which gives the exam for the Secretary of State, publishes how many of the 40 scored items come from each content area, and the practice tests here keep that split in 50 questions. Misconduct and fees and notarial acts carry about two thirds of the exam, so the penalty ceilings, the fee schedule and the certificate rules repay the most study.",
+    "contentAreas": [
+      { "name": "Administrative Procedures", "weight": "5 of 40" },
+      { "name": "Notarial Acts/Documentation", "weight": "12 of 40" },
+      { "name": "Identification/Subscribing Witness Notarizations", "weight": "4 of 40" },
+      { "name": "Immigration/Foreign Language", "weight": "4 of 40" },
+      { "name": "Misconduct/Fees", "weight": "15 of 40" }
+    ],
+    "studyHeading": "How to Pass the California Notary Exam",
+    "studyTips": [
+      {
+        "title": "Study the handbook, not a summary",
+        "body": "State law says every exam question is based on the Secretary of State's Notary Public Handbook, and the exam is closed book. Read the General Information chapter first, then the Government Code and Civil Code sections it reprints."
+      },
+      {
+        "title": "Sort the numbers into groups",
+        "body": "The handbook is full of deadlines and ceilings that are easy to swap: 30 days for the oath and bond and for address changes, 10 days after a journal is seized, 15 business days for a journal copy, and civil penalties at several levels. Make one list per number and learn what belongs on it."
+      },
+      {
+        "title": "Know each certificate by what it certifies",
+        "body": "An acknowledgment, a jurat and a proof of execution each certify different things and have different rules about who appears and when the document is signed. Practise deciding which act a situation calls for and what goes in the journal."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests so you have room to spare on exam day. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "California Notary Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the California Notary Public exam?",
+        "a": "CPS HR Consulting, which gives the exam for the Secretary of State, lists 45 multiple-choice items with a one-hour time limit. Forty items are scored and five are unscored items being tried out for future exams. The exam is closed book and given by proctors."
+      },
+      {
+        "q": "What score do you need to pass the California notary exam?",
+        "a": "You need a scaled score of at least 70 on a scale of 0 to 100. A scaled score is not a percentage: CPS HR Consulting converts your raw score so that different versions of the exam are compared fairly. The practice tests here use 70% as a plain target, so aim well above it."
+      },
+      {
+        "q": "What does the California notary exam cover?",
+        "a": "The 40 scored items come from five content areas: Misconduct/Fees 15, Notarial Acts/Documentation 12, Administrative Procedures 5, Identification/Subscribing Witness Notarizations 4 and Immigration/Foreign Language 4. All of the material in the California Notary Public Handbook can be examined."
+      },
+      {
+        "q": "Do I need to take a course before the exam?",
+        "a": "Yes. The Secretary of State requires an approved six-hour course of study before appointment. A notary who holds a current commission, has completed the six-hour course at least once and applies before that commission expires may take an approved three-hour refresher course instead. You bring the Proof of Completion certificate to the exam with your application."
+      },
+      {
+        "q": "How often can I take the California notary exam?",
+        "a": "The Secretary of State and CPS HR Consulting say you may take the exam again if you do not reach 70, but not more than once in the same calendar month. Results are sent about 15 to 20 business days after the exam."
+      },
+      {
+        "q": "Are these the real California notary exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Secretary of State's 2026 Notary Public Handbook and the content areas CPS HR Consulting publishes, so it covers the same law without copying the exam. Tigertest is not affiliated with the Secretary of State or CPS HR Consulting. The law can change, so check the current handbook before your exam."
+      }
+    ],
+    "ctaHeading": "Ready for Your California Notary Commission?",
+    "ctaText": "Start for free. No account required. 200 questions across all five content areas of the exam.",
+    "teachClass": "a notary public education class",
+    "teachWhat": "notarial acts"
+  }
+}

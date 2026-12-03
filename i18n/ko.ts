@@ -241,6 +241,15 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nyccwSafety: "Firearm Safety, Handling & Holsters",
+    nyccwStorage: "Safe Storage & Transport",
+    nyccwMarks: "Marksmanship Basics",
+    nyccwLaws: "State & Federal Gun Laws",
+    nyccwPolice: "Police Encounters",
+    nyccwPlaces: "Sensitive & Restricted Places",
+    nyccwAware: "Awareness, De-escalation & Alcohol",
+    nyccwSuicide: "Suicide Prevention",
+    nyccwForce: "Use of Deadly Physical Force",
     maltcSafety: "Safe Handling & Use",
     maltcOperation: "How Firearms Work",
     maltcStorage: "Secure Storage & Childproofing",

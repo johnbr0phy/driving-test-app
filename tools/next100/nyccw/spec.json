@@ -1,0 +1,289 @@
+{
+  "id": "nyccw",
+  "stateCode": "NYCCW",
+  "idBase": "auto",
+  "slug": "/new-york-concealed-carry",
+  "landingPath": "/new-york-concealed-carry-practice-test",
+  "bankFile": "data/new-york-concealed-carry-questions.json",
+  "sourcesDir": "tools/next100/nyccw",
+  "name": "NY Concealed Carry Practice Test",
+  "shortName": "NY Concealed Carry",
+  "examLabel": "New York concealed carry course written test",
+  "fullName": "New York State concealed carry firearm safety training course written proficiency test (Penal Law 400.00(19))",
+  "questionIdPrefix": "NYCCW-",
+  "icon": "shield",
+  "passPct": 80,
+  "blueprintComment": "Minimum Standards for New York State Concealed Carry Firearm Safety Training (Division of Criminal Justice Services and State Police, issued August 23, 2022; read 2026-12-03), under Penal Law 400.00(19): 16 hours of classroom instruction on 12 listed topics, then a written test with a minimum score of 80% that covers each topic. The standards set minimum hours for four topics (general firearm safety 2, safe storage 1, state and federal gun laws 2, marksmanship 1) and no question weights, and each instructor writes the test, so the split is this bank's: firearm safety, handling and holsters 6, safe storage and transport 4, marksmanship basics 3, state and federal gun laws 7, police encounters 3, sensitive and restricted places 9, situational awareness, de-escalation, conflict management and alcohol and drugs 6, suicide prevention 3, use of deadly physical force 9. Sensitive places and deadly force get the most room because they are the two statutes the standards name (Penal Law 265.01-e and 265.01-d, and 35.15(2)).",
+  "categories": [
+    {
+      "key": "nyccwSafety",
+      "label": "Firearm Safety, Handling & Holsters",
+      "perTest": 6,
+      "segment": "SAF"
+    },
+    {
+      "key": "nyccwStorage",
+      "label": "Safe Storage & Transport",
+      "perTest": 4,
+      "segment": "STO"
+    },
+    {
+      "key": "nyccwMarks",
+      "label": "Marksmanship Basics",
+      "perTest": 3,
+      "segment": "MRK"
+    },
+    {
+      "key": "nyccwLaws",
+      "label": "State & Federal Gun Laws",
+      "perTest": 7,
+      "segment": "LAW"
+    },
+    {
+      "key": "nyccwPolice",
+      "label": "Police Encounters",
+      "perTest": 3,
+      "segment": "POL"
+    },
+    {
+      "key": "nyccwPlaces",
+      "label": "Sensitive & Restricted Places",
+      "perTest": 9,
+      "segment": "PLC"
+    },
+    {
+      "key": "nyccwAware",
+      "label": "Awareness, De-escalation & Alcohol",
+      "perTest": 6,
+      "segment": "AWR"
+    },
+    {
+      "key": "nyccwSuicide",
+      "label": "Suicide Prevention",
+      "perTest": 3,
+      "segment": "SUI"
+    },
+    {
+      "key": "nyccwForce",
+      "label": "Use of Deadly Physical Force",
+      "perTest": 9,
+      "segment": "FRC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Firearm Safety, Storage & Marksmanship",
+      "categories": [
+        "nyccwSafety",
+        "nyccwStorage",
+        "nyccwMarks"
+      ]
+    },
+    {
+      "name": "Gun Laws & Police Encounters",
+      "categories": [
+        "nyccwLaws",
+        "nyccwPolice"
+      ]
+    },
+    {
+      "name": "Sensitive & Restricted Places",
+      "categories": [
+        "nyccwPlaces"
+      ]
+    },
+    {
+      "name": "Awareness, De-escalation & Suicide Prevention",
+      "categories": [
+        "nyccwAware",
+        "nyccwSuicide"
+      ]
+    },
+    {
+      "name": "Use of Deadly Physical Force",
+      "categories": [
+        "nyccwForce"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your New York concealed carry progress and track every question you miss",
+    "trainingSub": "Five sets that follow the topics New York sets for the 16-hour concealed carry course: firearm safety, storage and marksmanship, the gun laws and police encounters, sensitive and restricted places, de-escalation and suicide prevention, and when deadly physical force is justified. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the New York course topics, 80% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Firearm Safety, Storage & Marksmanship.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your concealed carry course."
+    ],
+    "sourceLine": "Based on the DCJS and State Police Minimum Standards for New York State Concealed Carry Firearm Safety Training and Penal Law Articles 35, 265 and 400. Original questions; parts of the 2022 law are still in court, so check gunsafety.ny.gov for the current rules. Not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 227,
+    "saturation": 40,
+    "lightness": 10,
+    "comment": "New York concealed carry course theme (US): midnight navy"
+  },
+  "mascot": "security",
+  "catalog": {
+    "blurb": "Practice for the written test at the end of New York's 16-hour concealed carry course: firearm safety and safe storage, the license rules in Penal Law 400.00, sensitive and restricted places, police encounters, de-escalation, suicide prevention and when deadly physical force is justified under Penal Law 35.15, with the 80% pass mark the State sets.",
+    "org": "New York State Division of Criminal Justice Services · New York State Police",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "new york ccw test ny concealed carry class test ccia 16 hour course test new york concealed carry written test ny pistol permit class test nys concealed carry course exam 16 hour pistol class test ny ccw practice questions concealed carry improvement act test nys pistol permit test 18 hour concealed carry class new york sensitive places new york penal law 35.15 nyc concealed carry class test",
+    "searchCases": [
+      [
+        "new york ccw test",
+        "US"
+      ],
+      [
+        "ny concealed carry class test",
+        "US"
+      ],
+      [
+        "ccia 16 hour course test",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a New York concealed carry course",
+  "facts": {
+    "answer": "The New York concealed carry course written test is the proficiency test at the end of the 16-hour classroom course that Penal Law 400.00(19) requires before a concealed carry license is issued. Each duly authorized instructor writes or chooses the test, it must cover every topic in the State's minimum standards, and the State sets a minimum score of 80%. A 2-hour live-fire course with its own assessment follows.",
+    "rows": [
+      {
+        "label": "Classroom course",
+        "value": "16 hours, in person, with a duly authorized instructor"
+      },
+      {
+        "label": "Written test",
+        "value": "Written or chosen by the instructor; covers each of the 12 course topics"
+      },
+      {
+        "label": "Pass mark",
+        "value": "80% correct"
+      },
+      {
+        "label": "Live fire",
+        "value": "2 hours of range training, then 5 rounds from 4 yards with at least 4 on target"
+      },
+      {
+        "label": "Who must take it",
+        "value": "Applicants for a concealed carry license, and renewals in New York City, Nassau, Suffolk and Westchester"
+      }
+    ],
+    "basedOn": "Penal Law 400.00(19), the Minimum Standards for New York State Concealed Carry Firearm Safety Training issued August 23, 2022 and the State's concealed carry law FAQ, checked December 2026",
+    "source": {
+      "name": "New York State: Minimum Standards for Concealed Carry Firearm Safety Training",
+      "url": "https://gunsafety.ny.gov/firearm-safety-training-standards"
+    }
+  },
+  "landing": {
+    "title": "Free New York Concealed Carry Practice Test 2026 - NY CCW Course Prep",
+    "metaDescription": "New York concealed carry practice test: 200 original questions on sensitive places, deadly force, gun laws, safe storage and firearm safety. Start free.",
+    "description": "Practice for the written test at the end of New York's 16-hour concealed carry firearm safety course: 200 original questions on the 12 topics in the State's minimum standards, from firearm safety, safe storage and marksmanship to the license rules, sensitive and restricted places, police encounters, de-escalation, suicide prevention and the use of deadly physical force. Four 50-question tests with the State's 80% pass mark and an explanation on every question.",
+    "keywords": "New York concealed carry practice test, NY CCW test, NY concealed carry class test, CCIA 16 hour course test, New York pistol permit class test, NY sensitive places, Penal Law 35.15 duty to retreat, New York concealed carry course 2026",
+    "currency": "USD",
+    "subtitle": "200 New York concealed carry questions on sensitive places, deadly force, gun laws and firearm safety. Free to start, no account needed.",
+    "featureList": [
+      "200 New York concealed carry practice questions",
+      "4 practice tests of 50 questions with the 80% pass mark",
+      "Sensitive places, deadly force and the license rules",
+      "5 training sets by topic",
+      "Instant feedback with the statute or official source behind each answer"
+    ],
+    "howTrain": "Five training sets by topic, from Firearm Safety, Storage & Marksmanship to Use of Deadly Physical Force. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every course topic, with the same 80% pass mark the State sets for the course test and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on New York's Minimum Standards for the Course",
+    "blueprintIntro": "The Division of Criminal Justice Services and the State Police list 12 classroom topics every concealed carry course must teach and say the written test must check each one. The State sets minimum hours for four topics and no question weights, so the practice tests here give the most room to the two subjects the standards tie to a statute: sensitive and restricted places, and the use of deadly physical force.",
+    "contentAreas": [
+      {
+        "name": "General firearm safety, handling and holsters",
+        "weight": "2 hours minimum · 6 of 50 here"
+      },
+      {
+        "name": "Safe storage and transport",
+        "weight": "1 hour minimum · 4 of 50 here"
+      },
+      {
+        "name": "Basic principles of marksmanship",
+        "weight": "1 hour minimum · 3 of 50 here"
+      },
+      {
+        "name": "State and federal gun laws",
+        "weight": "2 hours minimum · 7 of 50 here"
+      },
+      {
+        "name": "Encounters with law enforcement",
+        "weight": "3 of 50 here"
+      },
+      {
+        "name": "Sensitive places and restricted places",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Situational awareness, de-escalation, conflict management, alcohol and drugs",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "Suicide prevention",
+        "weight": "3 of 50 here"
+      },
+      {
+        "name": "Use of deadly physical force and the duty to retreat",
+        "weight": "9 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Prepare for the New York Concealed Carry Test",
+    "studyTips": [
+      {
+        "title": "Learn the sensitive places as a list",
+        "body": "Penal Law 265.01-e names the places where even a license holder may not have a gun: government buildings, health care sites, schools, public transit, parks, bars, theaters, polling places and more. Know who is exempt, and that leaving the gun in your car has its own storage rule."
+      },
+      {
+        "title": "Work through Penal Law 35.15 step by step",
+        "body": "Deadly physical force has more conditions than ordinary force. Practise the order: was deadly force being used or about to be used against you, could you retreat in complete safety, and were you in your own dwelling. Then learn the listed crimes that change the answer."
+      },
+      {
+        "title": "Know the license upkeep rules",
+        "body": "Recertifying, reporting a change of address, reporting a lost or stolen gun, selling a gun through a dealer and carrying your license all have set rules in Penal Law 400.00 and related laws. They are easy marks once you have read them."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim above 80% on all four practice tests, drill the questions you missed, and reread the statute behind any answer that surprised you before your course."
+      }
+    ],
+    "faqHeading": "New York Concealed Carry Course Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there a written test in the New York concealed carry course?",
+        "a": "Yes. Penal Law 400.00(19) requires a written test on the classroom curriculum, and the State's minimum standards say you must score at least 80% correct. Each duly authorized instructor writes or chooses the test, so the number of questions and the time allowed differ from course to course."
+      },
+      {
+        "q": "What does the 16-hour course cover?",
+        "a": "The State's minimum standards list 12 topics: general firearm safety, safe storage, state and federal gun laws, situational awareness, conflict de-escalation, the effects of alcohol and drugs, encounters with law enforcement, sensitive and restricted places, conflict management, the use of deadly physical force, suicide prevention and the basic principles of marksmanship. The written test must check each one."
+      },
+      {
+        "q": "Is there a shooting test too?",
+        "a": "Yes. After the classroom course there are 2 hours of live-fire training and a live-fire assessment. The standards say you show the gun is safe and empty, draw and re-holster without ammunition, load five rounds, and fire them standing from 4 yards at a 25.5 by 11 inch target with at least four on target. These practice tests cover the classroom side only."
+      },
+      {
+        "q": "Who has to take the course?",
+        "a": "Anyone applying for a concealed carry license for a pistol or revolver, and people renewing a concealed carry license in New York City or Nassau, Suffolk or Westchester County. The State's FAQ says a premises license does not need it, and that recertifying an existing license with the State Police does not need it. A licensing officer may give credit for a firearm safety course taken in the previous five years."
+      },
+      {
+        "q": "Are the sensitive places rules settled?",
+        "a": "Mostly, but not fully. The 2022 law has been challenged in federal court, and the State says the State Police are not enforcing the restricted location rule on private property that is held open to the public. The questions here keep to the parts of the law that are in force and stay away from the points still in dispute. Check gunsafety.ny.gov for the current position."
+      },
+      {
+        "q": "Are these the questions my instructor will ask?",
+        "a": "No. Every instructor writes or chooses their own test. Every question here is written by Tigertest from the State's minimum standards, the Penal Law and official safety guidance, so it covers the same topics without copying any course. Tigertest is not affiliated with New York State, and nothing here is legal advice."
+      }
+    ],
+    "ctaHeading": "Ready for Your New York Concealed Carry Course?",
+    "ctaText": "Start for free. No account required. 200 questions on safety, gun laws, sensitive places and deadly force.",
+    "teachClass": "a New York concealed carry course",
+    "teachWhat": "course topics"
+  }
+}

@@ -8811,6 +8811,20 @@
     --brand-gradient-to: 344 40% 96%;
   }
 
+  /* New York concealed carry course theme (US): midnight navy */
+  [data-theme="nyccw"] {
+    --brand: 227 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 227 40% 96%;
+    --brand-hover: 227 40% 6%;
+    --brand-dark: 227 40% 5%;
+    --brand-darker: 227 35% 4%;
+    --brand-muted: 227 30% 68%;
+    --brand-border: 227 30% 80%;
+    --brand-border-light: 227 25% 90%;
+    --brand-gradient-to: 217 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8857,6 +8871,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nyccw"] {
+    --brand: 227 40% 50%;
+    --brand-hover: 227 40% 42%;
+    --brand-light: 227 40% 13%;
+    --brand-gradient-to: 217 40% 11%;
+    --brand-border-light: 227 25% 24%;
+    --brand-border: 227 30% 34%;
+    --brand-muted: 227 30% 45%;
+    --brand-dark: 227 40% 65%;
+    --brand-darker: 227 35% 78%;
   }
 
   .dark [data-theme="maltc"] {

@@ -239,6 +239,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    calahGeneral: "General Insurance & California Law",
+    calahLifeBasics: "Life Basics, Underwriting & Group Life",
+    calahLifeContract: "The Life Contract & Taxation",
+    calahLifeTypes: "Life Policy Types & Riders",
+    calahAnnuities: "Annuities & Policy Replacement",
+    calahMedical: "Medical Expense & Health Concepts",
+    calahDisabilityLtc: "Disability Income & Long-Term Care",
+    calahGroupAca: "Group Health & the Affordable Care Act",
+    calahSenior: "Medicare & Senior Health Products",
     nybCertReg: "Certificates & Registration",
     nybBoats: "Boats & Motors",
     nybEquip: "Required Equipment",

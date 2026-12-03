@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  califeah: {
+    answer:
+      "California's Life-Only and Accident and Health or Sickness agent exams are set by the California Department of Insurance and given by PSI. Each has 75 multiple-choice questions in 90 minutes; the combined Life, Accident and Health or Sickness exam has 150 questions in 3 hours. The pass mark is 60%.",
+    rows: [
+      { label: "Questions", value: "75 per exam, 150 for the combined exam" },
+      { label: "Time", value: "90 minutes per exam, 3 hours combined" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Given by", value: "PSI for the California Department of Insurance" },
+    ],
+    basedOn: "the California Department of Insurance examination time and question chart and its 2025 Life and Accident and Health or Sickness License Examination Objectives, checked December 2026",
+    source: { name: "California Department of Insurance: Examinations, Time Limit and Number of Questions", url: "https://www.insurance.ca.gov/0200-industry/0010-producer-online-services/0200-exam-info/ExamTimesandQuestion.cfm" },
+  },
   nyboating: {
     answer:
       "The New York boating safety certificate is earned by finishing a state-approved safe boating course and passing its final exam. Under Brianna's Law every operator of a motorized vessel in New York, including personal watercraft, needs one. The classroom course runs at least 8 hours, students must be at least 10, and the State Parks final exam is closed book with a 76% pass mark.",

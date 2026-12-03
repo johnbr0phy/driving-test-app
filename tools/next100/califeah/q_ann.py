@@ -25,7 +25,7 @@ Q = [
      "For a variable annuity the agent should have an insurance licence and a registration with FINRA, because variable products are considered securities. A prospectus is given.", "CDI Life guide: Agents"),
     ("An annuitant chooses 'life annuity with 10-year period certain' and dies after four years. What happens?",
      "Payments continue to the survivor for six more years",
-     ["Payments stop and nothing more is owed to anyone", "The survivor receives payments for the survivor's life", "The remaining premium is refunded with no interest"],
+     ["Payments continue to the survivor for ten more years", "Payments continue to the survivor for four more years", "Payments continue for the rest of the survivor's life"],
      "A life annuity with period certain pays for life, but if the annuitant dies before the period ends, income is paid to a designated survivor until the end of that period.", "CDI Life guide: Annuities, payout options"),
     ("A couple wants income that continues at a reduced level for whichever spouse lives longer. Which payout option fits?",
      "Joint and survivor annuity",

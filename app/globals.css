@@ -8825,6 +8825,20 @@
     --brand-gradient-to: 194 40% 96%;
   }
 
+  /* California Life and Health agent theme: Pacific fog slate */
+  [data-theme="califeah"] {
+    --brand: 184 5% 32%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 184 40% 96%;
+    --brand-hover: 184 5% 28%;
+    --brand-dark: 184 5% 26%;
+    --brand-darker: 184 0% 23%;
+    --brand-muted: 184 30% 68%;
+    --brand-border: 184 30% 80%;
+    --brand-border-light: 184 25% 90%;
+    --brand-gradient-to: 174 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8871,6 +8885,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="califeah"] {
+    --brand: 184 5% 44.8%;
+    --brand-hover: 184 5% 36.8%;
+    --brand-light: 184 40% 13%;
+    --brand-gradient-to: 174 40% 11%;
+    --brand-border-light: 184 25% 24%;
+    --brand-border: 184 30% 34%;
+    --brand-muted: 184 30% 45%;
+    --brand-dark: 184 5% 65%;
+    --brand-darker: 184 0% 78%;
   }
 
   .dark [data-theme="nyboating"] {

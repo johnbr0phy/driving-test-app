@@ -1,7 +1,7 @@
 Q = [
     ("A retiree pays an insurer one lump sum and income payments start right away. What has she bought?",
-     "An immediate annuity",
-     ["A deferred annuity", "A variable life policy", "A period certain endowment"],
+     "Immediate annuity",
+     ["Deferred annuity", "Variable life policy", "Period certain endowment"],
      "With an immediate annuity you pay a lump sum and the insurer pays it out right away in periodic instalments. A deferred annuity accumulates first.", "CDI Life guide: Annuities"),
     ("Per the CDI objectives, how soon must the first payment from a single premium immediate annuity be made?",
      "Within 12 months of the contract date",

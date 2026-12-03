@@ -110,5 +110,34 @@ python3 -I tools/blind_answers.py make <bankFile> /tmp/fastbuild/<id>/blind
 python3 -I tools/options_only.py make <bankFile> /tmp/fastbuild/<id>/opts
 ```
 
+## Native-language exam (the spec has `language`)
+The exam is taken in another language (German, French, Polish...), so the bank is written in
+that language from the start. It is not a translation of an English bank.
+- **Sources**: read the official documents in their own language (the law, the exam regulation,
+  the authority's handbook) and quote titles and section numbers as they are written there.
+  `sources.md` itself stays in English. An English summary of a foreign rule never confirms a key.
+- **Questions**: stems, options and explanations all in the exam's language, in the wording the
+  real exam and its law use (the statutory term, not a calque from English). Address the reader
+  the way the real paper does (German "Sie"), with correct spelling: umlauts, ß, accents and the
+  language's own quotation and decimal style ("6,5 mm", "1.000 J"). The q files are UTF-8; type
+  the characters, never escape or strip them.
+- **Every rule in section 3 still holds** in that language: key first and short, no "all of the
+  above" in any language ("Alle Antworten sind richtig", "toutes les réponses"), no option that
+  points at another by letter or position, no answer patterns, plain words a learner there reads
+  at once. The validator scales length limits per language (German options may run about 30%
+  longer than the English range).
+- **Applied stems** count as a number, a case sentence before the question, or a negative or
+  first-step item in that language ("nicht", "zuerst").
+- **Spec**: `language`, `locale` and `english` (English name, short name and full name ending
+  "..., in German"); `name`, labels, set names, all of `copy` and all of `landing` in the exam's
+  language; each category also gets `english`. `catalog`, `facts`, `shareCard` and
+  `blueprintComment` stay English. Fields: `tools/fastbuild/SPEC.md`, "Native-language exams";
+  copy the shape of `tools/fastbuild/example.native.spec.json`.
+- The landing follows the house rules in that language: free to start (never "everything is
+  free"), no pass guarantee, no fee or figure that is not from the owner, brand written
+  "Tigertest".
+- `check_bank.py` reads `language` from the spec and checks the bank in that language; nothing
+  else changes in section 4.
+
 ## Return
 `built: <id>` with the bank path, ALL PASS, and the two review dirs; or `failed: <id>: <why>`.

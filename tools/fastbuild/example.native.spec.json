@@ -1,0 +1,322 @@
+{
+  "id": "dejagd",
+  "stateCode": "DEJAGD",
+  "idBase": 47400,
+  "slug": "/jaegerpruefung",
+  "landingPath": "/de/jaegerpruefung-test",
+  "bankFile": "data/de-jaegerpruefung-questions.json",
+  "sourcesDir": "tools/next100/dejagd",
+  "name": "Jägerprüfung",
+  "shortName": "Jägerprüfung",
+  "examLabel": "Jägerprüfung, schriftlicher Teil",
+  "fullName": "Jägerprüfung (Jagdschein): der schriftliche Teil nach bayerischer Prüfungsordnung",
+  "questionIdPrefix": "DEJGD-",
+  "icon": "target",
+  "testCount": 2,
+  "questionsPerTest": 100,
+  "passPct": 75,
+  "language": "de",
+  "locale": "de-DE",
+  "english": {
+    "name": "German Hunting Licence Exam (Jägerprüfung)",
+    "shortName": "German hunting exam",
+    "fullName": "German hunting licence exam (Jägerprüfung, Jagdschein), written part, Bavarian format, in German"
+  },
+  "blueprintComment": "Real exam (Bavaria, Jäger- und Falknerprüfungsordnung JFPO §§ 10 to 12, text in force 2026, checked 2026-11-22): written part 100 multiple-choice questions in 100 minutes, 16 each from Sachgebiete 1 to 5 and 20 from Sachgebiet 6, failed with more than 25 wrong or unanswered; then oral and practical parts. Run by the Landesamt für Maß und Gewicht. The Bavarian split is used exactly; two real-length tests, pools exactly 2x (200, all original, written in German). Federal law for legal items; Bavarian rules labelled in the stem.",
+  "categories": [
+    {
+      "key": "dejgWaffen",
+      "label": "Jagdwaffen, Jagd- und Fanggeräte",
+      "english": "Hunting Weapons & Traps",
+      "perTest": 16,
+      "segment": "WAF"
+    },
+    {
+      "key": "dejgBiologie",
+      "label": "Biologie der Wildarten",
+      "english": "Game Biology",
+      "perTest": 16,
+      "segment": "BIO"
+    },
+    {
+      "key": "dejgRecht",
+      "label": "Rechtliche Vorschriften",
+      "english": "Hunting & Weapons Law",
+      "perTest": 16,
+      "segment": "REC"
+    },
+    {
+      "key": "dejgHege",
+      "label": "Wildhege, Jagdbetrieb und jagdliche Praxis",
+      "english": "Game Management & Hunting Practice",
+      "perTest": 16,
+      "segment": "HEG"
+    },
+    {
+      "key": "dejgHunde",
+      "label": "Jagdhundewesen",
+      "english": "Hunting Dogs",
+      "perTest": 16,
+      "segment": "HUN"
+    },
+    {
+      "key": "dejgNatur",
+      "label": "Naturschutz, Landbau, Forstwesen, Wildschadensverhütung",
+      "english": "Conservation, Farming & Forestry",
+      "perTest": 20,
+      "segment": "NAT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Jagdwaffen und Fanggeräte",
+      "categories": [
+        "dejgWaffen"
+      ]
+    },
+    {
+      "name": "Biologie der Wildarten",
+      "categories": [
+        "dejgBiologie"
+      ]
+    },
+    {
+      "name": "Rechtliche Vorschriften",
+      "categories": [
+        "dejgRecht"
+      ]
+    },
+    {
+      "name": "Wildhege und Jagdpraxis",
+      "categories": [
+        "dejgHege"
+      ]
+    },
+    {
+      "name": "Naturschutz, Land- und Forstwirtschaft",
+      "categories": [
+        "dejgNatur"
+      ]
+    },
+    {
+      "name": "Jagdhundewesen",
+      "categories": [
+        "dejgHunde"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "um deinen Fortschritt für die Jägerprüfung zu speichern und jede falsche Antwort im Blick zu behalten",
+    "trainingHeading": "Übungssets",
+    "trainingSub": "Jedes Übungsset deckt ein Sachgebiet der schriftlichen Jägerprüfung ab. Du bekommst sofort Rückmeldung, und falsch beantwortete Fragen kommen wieder, bis du sie sicher kannst.",
+    "testsHeading": "Probeprüfungen · 100 Fragen, höchstens 25 Fehler",
+    "heroSubs": [
+      "Sechs Übungssets, zwei Probeprüfungen mit 100 Fragen. Fang mit Jagdwaffen und Fanggeräten an.",
+      "Erst die Sets meistern, dann die Probeprüfung.",
+      "Weiter so. Mach eine Probeprüfung und sieh, in welchem Sachgebiet du Fehler machst.",
+      "Fehler wiederholen, dann noch einmal testen.",
+      "Alles grün in allen sechs Sachgebieten."
+    ],
+    "sourceLine": "Eigene Fragen nach Bundesjagdgesetz, Waffenrecht, Tierschutz- und Naturschutzrecht und der bayerischen Prüfungsordnung, Stand November 2026. Nicht aus dem amtlichen Fragenkatalog.",
+    "weightLabel": "{n} von {total} Fragen je Probeprüfung"
+  },
+  "region": "DE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 100,
+    "saturation": 20,
+    "lightness": 18,
+    "comment": "German hunting licence exam (Jägerprüfung) theme"
+  },
+  "mascot": "hunter",
+  "catalog": {
+    "blurb": "Two 100-question mock tests in German for the written part of the German hunting licence exam (Jägerprüfung, Jagdschein) in the Bavarian format: hunting weapons and traps, game biology, hunting and weapons law, game management and hunting practice, hunting dogs, and conservation, farming and forestry, written from the Bundesjagdgesetz and German weapons, animal welfare and nature conservation law as of November 2026.",
+    "org": "Länder hunting authorities (Bavaria: Landesamt für Maß und Gewicht) · Jägerprüfung, in German",
+    "group": "Germany professional and licensing exams",
+    "aliases": "jägerprüfung jaegerpruefung jagerprufung jägerprüfung bayern jägerprüfung fragen jägerprüfung test jägerprüfung fragenkatalog jagdschein jagdscheinprüfung jagdschein prüfung jagdschein fragen jagdschein test jägerkurs schriftliche jägerprüfung jagdprüfung jäger prüfung german hunting licence germany hunting exam german hunting test jagdschein germany bundesjagdgesetz wildbiologie jagdhunde",
+    "searchCases": [
+      [
+        "jägerprüfung",
+        "DE"
+      ],
+      [
+        "jagdschein prüfung",
+        "DE"
+      ],
+      [
+        "german hunting licence exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "dkjagt",
+      "sejakt",
+      "fihunt",
+      "hunter"
+    ]
+  },
+  "shareCard": {
+    "title": "German Hunting Licence Exam",
+    "description": "Practise hunting weapons, game biology, hunting law, dogs and conservation in German for the written Jägerprüfung."
+  },
+  "teacherLed": "a Jägerkurs (hunting licence course)",
+  "facts": {
+    "answer": "A first German hunting licence (Jagdschein) needs a passed Jägerprüfung under § 15 of the Federal Hunting Act. It has a written, an oral and a practical part, and each state (Land) sets the details. In Bavaria, whose format Tigertest follows, the written part is 100 multiple-choice questions in 100 minutes: 16 each from hunting weapons and traps, game biology, law, game management and hunting practice, and hunting dogs, and 20 from conservation, farming, forestry and damage prevention. A candidate fails with more than 25 questions wrong, incomplete or unanswered; a question can have more than one correct answer. Then come an oral exam in all six subject areas and a practical part with weapon handling and rifle shooting (four shots at a roe buck target at 100 m, at least three hits). Bavaria's Landesamt für Maß und Gewicht runs the exam four times a year; the minimum age is 15 and candidates must prove theoretical and practical training. A licence from any state is valid throughout Germany.",
+    "rows": [
+      {
+        "label": "Run by",
+        "value": "Each Land; in Bavaria the Landesamt für Maß und Gewicht"
+      },
+      {
+        "label": "Written part (Bavaria)",
+        "value": "100 multiple-choice questions in 100 minutes"
+      },
+      {
+        "label": "Pass mark (Bavaria)",
+        "value": "At most 25 wrong, incomplete or unanswered"
+      },
+      {
+        "label": "Subject areas",
+        "value": "Six, 16 questions each, conservation 20"
+      },
+      {
+        "label": "Then",
+        "value": "Oral exam and practical part with rifle shooting"
+      },
+      {
+        "label": "Language",
+        "value": "German"
+      },
+      {
+        "label": "Tigertest mock tests",
+        "value": "2 x 100 questions in German, 75 to pass"
+      }
+    ],
+    "basedOn": "Bundesjagdgesetz § 15, the Bavarian Jäger- und Falknerprüfungsordnung (JFPO §§ 10 to 15) and the Bayernportal page on the Jägerprüfung, checked November 2026",
+    "source": {
+      "name": "BAYERN.RECHT: Jäger- und Falknerprüfungsordnung (JFPO, in German)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayJFPO/true"
+    }
+  },
+  "landing": {
+    "metaTitle": "Jägerprüfung Test 2026 - Kostenlos üben",
+    "metaDescription": "Kostenlos für den schriftlichen Teil der Jägerprüfung üben: 200 eigene Fragen auf Deutsch zu Jagdwaffen, Wildbiologie, Jagd- und Waffenrecht, Jagdpraxis, Jagdhunden und Naturschutz, jede Antwort erklärt. Zwei Probeprüfungen mit 100 Fragen wie in Bayern.",
+    "keywords": "Jägerprüfung, Jägerprüfung Fragen, Jägerprüfung Test, Jagdschein Prüfung, Jagdschein Fragen üben, Jägerprüfung Bayern, schriftliche Jägerprüfung, Jägerprüfung Multiple Choice, Jagdschein Test online, Jägerprüfung kostenlos üben",
+    "breadcrumb": {
+      "home": "Start",
+      "allTests": "Alle Tests",
+      "current": "Jägerprüfung Test"
+    },
+    "h1": "Jägerprüfung Test 2026",
+    "subtitle": "200 Übungsfragen zum schriftlichen Teil der Jägerprüfung, erklärt. Zwei Probeprüfungen mit 100 Fragen. Kostenlos starten, ohne Anmeldung.",
+    "facts": {
+      "h2": "Der schriftliche Teil der Jägerprüfung auf einen Blick",
+      "answer": "Wer zum ersten Mal einen Jagdschein haben will, muss nach § 15 Bundesjagdgesetz die Jägerprüfung bestehen. Sie hat einen schriftlichen, einen mündlichen und einen praktischen Teil, und die Einzelheiten regelt jedes Bundesland selbst. In Bayern, nach dessen Prüfungsordnung diese Fragen aufgebaut sind, besteht der schriftliche Teil aus 100 Multiple-Choice-Fragen in 100 Minuten: je 16 aus den Sachgebieten Jagdwaffen, Wildbiologie, Recht, Wildhege und Jagdpraxis sowie Jagdhundewesen und 20 aus Naturschutz, Land- und Forstwirtschaft. Durchgefallen ist, wer mehr als ein Viertel der Fragen falsch, unvollständig oder gar nicht beantwortet. Danach folgen die mündliche Prüfung in allen sechs Sachgebieten und die praktische Prüfung mit Waffenhandhabung und Büchsenschießen. Die Prüfung nimmt in Bayern das Landesamt für Maß und Gewicht viermal im Jahr ab.",
+      "tigertest": "Tigertest hat 200 eigene Übungsfragen auf Deutsch zu allen sechs Sachgebieten. Die Fragen sind selbst geschrieben nach Bundesjagdgesetz, Waffenrecht, Tierschutz-, Naturschutz- und Lebensmittelrecht, nicht aus dem amtlichen Fragenkatalog kopiert. Kostenlos sind die Übungssets zu Jagdwaffen, Wildbiologie und Recht und die erste Probeprüfung; die übrigen drei Sets und die zweite Probeprüfung gehören zu Premium.",
+      "rows": [
+        {
+          "label": "Schriftlich",
+          "value": "100 Fragen in 100 Minuten (Bayern)"
+        },
+        {
+          "label": "Bestanden",
+          "value": "Höchstens 25 Fragen falsch oder offen"
+        },
+        {
+          "label": "Sachgebiete",
+          "value": "Sechs, je 16 Fragen, Naturschutz 20"
+        },
+        {
+          "label": "Danach",
+          "value": "Mündliche und praktische Prüfung mit Büchsenschießen"
+        },
+        {
+          "label": "Prüfstelle",
+          "value": "Bayern: Landesamt für Maß und Gewicht, viermal im Jahr"
+        },
+        {
+          "label": "Andere Länder",
+          "value": "Eigene Prüfungsordnungen; Inhalte nach § 15 BJagdG"
+        }
+      ],
+      "footnote": "Nach § 15 Bundesjagdgesetz und der bayerischen Jäger- und Falknerprüfungsordnung (JFPO §§ 10 bis 14), Stand November 2026. In anderen Bundesländern können Fragenzahl, Zeit und Bestehensgrenze abweichen. Tigertest ist nicht mit einer Jagdbehörde, dem Landesamt für Maß und Gewicht oder einem Jagdverband verbunden. Prüfe die aktuellen Regeln bei",
+      "source": {
+        "name": "BAYERN.RECHT: Jäger- und Falknerprüfungsordnung (JFPO)",
+        "url": "https://www.gesetze-bayern.de/Content/Document/BayJFPO/true"
+      }
+    },
+    "howItWorks": {
+      "h2": "So funktioniert es",
+      "cards": [
+        {
+          "h3": "Erst üben, dann testen",
+          "p": "Sechs Übungssets, eines je Sachgebiet: Jagdwaffen und Fanggeräte, Biologie der Wildarten, rechtliche Vorschriften, Wildhege und Jagdpraxis, Naturschutz mit Land- und Forstwirtschaft und Jagdhundewesen. Du bekommst sofort Rückmeldung, und falsch beantwortete Fragen kommen wieder, bis du sie sicher kannst."
+        },
+        {
+          "h3": "Zwei Probeprüfungen",
+          "p": "Zwei Probeprüfungen mit je 100 Fragen in der bayerischen Verteilung: 16 Fragen aus jedem Sachgebiet und 20 aus Naturschutz, Land- und Forstwirtschaft. Bestanden ist eine Probeprüfung wie im Original mit höchstens 25 Fehlern."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Die sechs Sachgebiete der schriftlichen Prüfung",
+      "p": "Die Sachgebiete legt § 10 JFPO fest, die Inhalte folgen § 15 Abs. 5 Bundesjagdgesetz. Jede Probeprüfung hier enthält Fragen aus allen sechs.",
+      "items": [
+        "Jagdwaffen, Jagd- und Fanggeräte (16 von 100 Fragen)",
+        "Biologie der Wildarten (16 von 100)",
+        "Rechtliche Vorschriften (16 von 100)",
+        "Wildhege, Jagdbetrieb und jagdliche Praxis (16 von 100)",
+        "Jagdhundewesen (16 von 100)",
+        "Naturschutz, Landbau, Forstwesen, Wild- und Jagdschadensverhütung (20 von 100)"
+      ]
+    },
+    "howToPass": {
+      "h2": "So bestehst du den schriftlichen Teil",
+      "steps": [
+        {
+          "h3": "1. Lerne die Zahlen aus § 19 BJagdG",
+          "p": "Mindestenergien und Mindestkaliber für Schalenwild, die Nachtzeit, das Schrotverbot auf Schalenwild und die Patronen im Halbautomaten kommen in den Sachgebieten Waffen und Recht immer wieder vor. Diese Werte sind bundesweit gleich."
+        },
+        {
+          "h3": "2. Sprich das Wild sicher an",
+          "p": "Brunft-, Setz- und Abwurfzeiten, Spiegel, Krucken und Gewaff: Wildbiologie ist das Fundament, auf dem Hege, Jagdpraxis und Recht aufbauen."
+        },
+        {
+          "h3": "3. Lies jede Frage genau",
+          "p": "In der echten Prüfung können bei einer Frage mehrere Antworten richtig sein, und eine unvollständige Antwort zählt als falsch. Hier hat jede Frage genau eine richtige von vier Antworten; achte trotzdem auf Wörter wie nur, immer und höchstens."
+        },
+        {
+          "h3": "4. Wiederhole deine Fehler",
+          "p": "Tigertest merkt sich, welche Fragen du falsch beantwortest, und legt sie dir erneut vor. Mach die Probeprüfung, wenn deine Übungssets grün sind, und übe für die mündliche und praktische Prüfung im Jägerkurs weiter."
+        }
+      ]
+    },
+    "faqTitle": "Häufige Fragen zur Jägerprüfung",
+    "faqs": [
+      {
+        "q": "Wie läuft die Jägerprüfung ab?",
+        "a": "Die Jägerprüfung hat einen schriftlichen, einen mündlichen und einen praktischen Teil. In Bayern werden sie in dieser Reihenfolge abgelegt: erst 100 Multiple-Choice-Fragen in 100 Minuten, dann die mündliche Prüfung in allen sechs Sachgebieten und zuletzt die praktische Prüfung mit Waffenhandhabung und vier Schuss auf die Rehbockscheibe in 100 Metern."
+      },
+      {
+        "q": "Wie viele Fehler darf ich im schriftlichen Teil machen?",
+        "a": "Nach der bayerischen Prüfungsordnung ist durchgefallen, wer mehr als ein Viertel der Fragen falsch, unvollständig oder nicht beantwortet. Bei 100 Fragen darfst du also höchstens 25 Fehler machen. Andere Bundesländer haben eigene Regeln."
+      },
+      {
+        "q": "Gilt ein Jagdschein aus Bayern auch in anderen Bundesländern?",
+        "a": "Ja. Der Jagdschein gilt nach § 15 Bundesjagdgesetz im ganzen Bundesgebiet, und die Jägerprüfung eines Landes wird überall anerkannt. Nur der Ablauf der Prüfung ist Ländersache."
+      },
+      {
+        "q": "Was bildet Tigertest nicht ab?",
+        "a": "Die mündliche und die praktische Prüfung sowie Fragen mit mehreren richtigen Antworten werden nicht nachgebildet. Hier hat jede Frage genau eine richtige von vier Antworten. Die Fragen sind selbst geschrieben und stammen nicht aus dem amtlichen bayerischen Fragenkatalog, den du zusätzlich durcharbeiten solltest."
+      },
+      {
+        "q": "Ist der Jägerprüfung Test bei Tigertest kostenlos?",
+        "a": "Du startest kostenlos und ohne Anmeldung: Die Übungssets zu Jagdwaffen, Wildbiologie und Recht und die erste Probeprüfung sind kostenlos. Die Sets zu Wildhege, Naturschutz und Jagdhundewesen und die zweite Probeprüfung gehören zu Tigertest Premium (einmalige Zahlung, kein Abo). Mit einem kostenlosen Konto speicherst du deinen Fortschritt auf allen Geräten."
+      }
+    ],
+    "finalCta": {
+      "h2": "Jetzt für die Jägerprüfung üben",
+      "p": "Kostenlos starten, ohne Anmeldung. 200 Fragen auf Deutsch zu allen sechs Sachgebieten."
+    }
+  }
+}

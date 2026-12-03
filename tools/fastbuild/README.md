@@ -8,6 +8,7 @@ the `fast-build` skill (`.claude/skills/fast-build/SKILL.md`).
 | `BUILDER.md` | The whole brief for a builder agent (replaces ~130 KB of skill and brief reading) |
 | `SPEC.md` | The `spec.json` fields |
 | `example.spec.json` | A full spec: Red Seal Truck and Transport (`carstruck`) |
+| `example.native.spec.json` | A full native-language spec: the German Jägerprüfung (`dejagd`) |
 | `build_bank.py` | `spec.json` + `q_<segment>.py` files -> the bank JSON (replaces per-exam build.py) |
 | `check_bank.py` | Build + validator + length rank + stem length + sources, quiet on success; `--category` for one category |
 | `scaffold.ts` | `spec.json` -> all app wiring and generated files, idempotent, validates first |
@@ -25,4 +26,18 @@ block); `build-landing-dates.ts` rewrote every exam's date in a shallow clone (i
 dates there); exam notes named a `build.py` that the fast build does not make; BUILDER.md now
 lists the giveaway shapes behind MPRE's 22 rewrites.
 
-Not covered yet: v2 exams, state variants and translated banks (those keep their own tools).
+Native-language exams (a bank written in German, French, Polish and so on) are covered since
+2026-12-03: `language`, `locale` and `english` in the spec (`SPEC.md`, "Native-language exams"),
+the native section of `BUILDER.md`, and `check_bank.py` runs the validator in that language.
+Verified against `dejagd` (Jägerprüfung, German, 2 tests of 100): on the commit before its wiring
+the scaffolder wrote the same ExamConfig fields, the same landing JSON and landing page, and
+every catalog, search, region, mascot, facts and teacher-led entry; `tsc` and all tests passed
+(the launch-date test after the usual `build-landing-dates.ts` commit) and a rerun changed
+nothing. Different by design: theme tints come from the standard formula, the drill page imports
+its bank, and `build_bank.py` does not sort numeric options (191 of 200 rows byte for byte).
+An English spec is wired exactly as before (`caccw` rewired on the commit before it: identical
+tree).
+
+Not covered yet: v2 exams, state variants and translated banks (a second language of an existing
+bank), a language or country the site does not have yet, and dated `lib/examFreshness.json`
+events (those keep their own tools or are added by hand).

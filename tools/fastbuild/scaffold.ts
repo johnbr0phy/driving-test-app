@@ -16,6 +16,11 @@
  * after editing the spec (rerunning does not rewrite inserts already made: undo them first, or
  * edit by hand). The whole spec is validated before any file is touched.
  *
+ * A native-language exam (spec.language, e.g. "de") gets the same wiring with its own-language
+ * ExamConfig (language, locale, english, review), English category names in the dictionaries,
+ * and a landing rendered by TranslatedExamLanding from lib/landings/<id>.<lang>.json. Without
+ * spec.language nothing here differs from an English exam.
+ *
  * v1 exams only. v2 exams still follow docs/claude/v2-engine.md by hand.
  * Spec format: tools/fastbuild/SPEC.md. Example: tools/fastbuild/example.spec.json.
  */
@@ -24,9 +29,48 @@ import { dirname, join } from "node:path";
 import { execSync } from "node:child_process";
 
 // ---------- spec ----------
-interface Category { key: string; label: string; perTest: number }
+interface Category { key: string; label: string; perTest: number; pool?: number; english?: string }
 interface TrainingSet { name: string; categories: string[] }
 interface Faq { q: string; a: string }
+/** A native-language landing: the content of lib/landings/<id>.<lang>.json (TranslatedLandingContent). */
+interface NativeLanding {
+  metaTitle: string;
+  metaDescription: string;
+  keywords: string;
+  breadcrumb: { home: string; allTests: string; current: string };
+  h1: string;
+  subtitle: string;
+  facts: { h2: string; answer: string; tigertest: string; rows: { label: string; value: string }[]; footnote: string; source?: { name: string; url: string } };
+  howItWorks: { h2: string; cards: { h3: string; p: string }[] };
+  topics: { h2: string; p: string; items: string[] };
+  howToPass: { h2: string; steps: { h3: string; p: string }[] };
+  faqTitle: string;
+  faqs: Faq[];
+  finalCta: { h2: string; p: string };
+}
+interface EnglishLanding {
+  title: string;
+  metaDescription: string;
+  description: string;
+  keywords: string;
+  currency: string;
+  subtitle: string;
+  featureList: string[];
+  howTrain: string;
+  howTest: string;
+  blueprintHeading: string;
+  blueprintIntro: string;
+  contentAreas: { name: string; weight: string }[];
+  studyHeading: string;
+  studyTips: { title: string; body: string }[];
+  faqHeading: string;
+  faqs: Faq[];
+  ctaHeading: string;
+  ctaText: string;
+  /** Teacher-led only: "a truck and transport apprenticeship class" and what they see, "work activities". */
+  teachClass?: string;
+  teachWhat?: string;
+}
 interface Spec {
   id: string;
   stateCode: string;
@@ -41,7 +85,17 @@ interface Spec {
   fullName: string;
   questionIdPrefix: string;
   icon: string;
+  /** Optional: default 4 tests of 50. A real-length paper may differ (dejagd: 2 tests of 100). */
+  testCount?: number;
+  questionsPerTest?: number;
   passPct: number;
+  /** Native-language exam: the bank and all copy below are in this language (never "en"). */
+  language?: string;
+  locale?: string;
+  /** English names for the catalog, /tests, llms.txt, admin and emails. */
+  english?: { name: string; shortName: string; fullName: string };
+  /** Review state of the base language; "model" unless a native reviewer has signed off. */
+  review?: "machine" | "model" | "native";
   blueprintComment: string;
   categories: Category[];
   trainingSets: TrainingSet[];
@@ -52,37 +106,20 @@ interface Spec {
     testsHeading: string;
     heroSubs: [string, string, string, string, string];
     sourceLine: string;
+    /** Set weight line with {n} and {total}; default "{n} of {total} test questions". */
+    weightLabel?: string;
   };
   region: string;
   nonDriving: boolean;
   theme: { hue: number; saturation?: number; lightness?: number; comment: string };
   mascot?: string;
-  catalog: { blurb: string; org: string; group: string; aliases: string; searchCases: [string, string][] };
+  catalog: { blurb: string; org: string; group: string; aliases: string; searchCases: [string, string][]; related?: string[] };
+  /** Optional English share-card copy (lib/shareCardCopy.ts). */
+  shareCard?: { title?: string; description: string };
   teacherLed?: string;
   facts: { answer: string; rows: { label: string; value: string }[]; basedOn: string; source?: { name: string; url: string } };
-  landing: {
-    title: string;
-    metaDescription: string;
-    description: string;
-    keywords: string;
-    currency: string;
-    subtitle: string;
-    featureList: string[];
-    howTrain: string;
-    howTest: string;
-    blueprintHeading: string;
-    blueprintIntro: string;
-    contentAreas: { name: string; weight: string }[];
-    studyHeading: string;
-    studyTips: { title: string; body: string }[];
-    faqHeading: string;
-    faqs: Faq[];
-    ctaHeading: string;
-    ctaText: string;
-    /** Teacher-led only: "a truck and transport apprenticeship class" and what they see, "work activities". */
-    teachClass?: string;
-    teachWhat?: string;
-  };
+  /** English exams: the standard template's copy. Native-language exams: a NativeLanding. */
+  landing: EnglishLanding | NativeLanding;
   buildCommand?: string;
 }
 
@@ -96,6 +133,15 @@ if (!specPath) {
 }
 const spec: Spec = JSON.parse(readFileSync(specPath, "utf8"));
 const id = spec.id;
+const NATIVE = spec.language;
+const TESTS = spec.testCount ?? 4;
+const PER_TEST = spec.questionsPerTest ?? 50;
+const pool = (c: Category) => c.pool ?? c.perTest * TESTS;
+const LANGUAGE_NAMES: Record<string, string> = {
+  es: "Spanish", vi: "Vietnamese", ko: "Korean", zh: "Chinese", de: "German", fr: "French", it: "Italian", pl: "Polish", nl: "Dutch",
+  pt: "Portuguese", sv: "Swedish", da: "Danish", nb: "Norwegian", fi: "Finnish", hu: "Hungarian", ro: "Romanian", el: "Greek",
+};
+const langName = NATIVE ? LANGUAGE_NAMES[NATIVE] ?? NATIVE : "English";
 const today = new Date().toISOString().slice(0, 10);
 const year = today.slice(0, 4);
 
@@ -162,36 +208,92 @@ const jsx = (s: string) => {
 };
 const pascal = id.charAt(0).toUpperCase() + id.slice(1);
 
+const poolOf = (key: string) => {
+  const c = spec.categories.find((x) => x.key === key);
+  return c ? pool(c) : 0;
+};
+
 // ---------- validation ----------
+/** The extra rules of a native-language exam (wiring.md, "Native-language exam"). */
+function validateNative() {
+  const lang = NATIVE!;
+  const union = read("i18n/index.ts").split("\n").find((l) => l.startsWith("export type Language")) ?? "";
+  if (lang === "en" || !union.includes(`'${lang}'`)) fail(`language "${lang}" must be a non-English value of Language (i18n/index.ts); leave it out for an English exam`);
+  // The per-language tables a native exam's pages read. A language missing from one is a new
+  // language: add it by hand first (wiring.md), the scaffolder does not invent UI strings.
+  const tables: [string, RegExp, string][] = [
+    ["lib/examUi.ts", new RegExp(`^const EXAM_UI: .*[{ ,]${lang}[,: }]`, "m"), "EXAM_UI"],
+    ["lib/exams.ts", new RegExp(`^  ${lang}: \\(n\\) => `, "m"), "TEST_SET_NAMES"],
+    [".claude/skills/exam-bank/scripts/validate_bank.py", new RegExp(`^    "${lang}": \\(`, "m"), "LANG_RULES"],
+  ];
+  for (const [file, re, what] of tables) if (!re.test(read(file))) fail(`language "${lang}" is not in ${what} (${file}); add the language by hand first`);
+  if (!existsSync(`i18n/${lang}.ts`)) fail(`i18n/${lang}.ts is missing; add the interface language first`);
+  if (!spec.locale || !new RegExp(`^${lang}-[A-Z]{2}$`).test(spec.locale)) fail(`locale must look like "${lang}-XX" (got ${spec.locale})`);
+  const e = spec.english;
+  if (!e?.name || !e.shortName || !e.fullName) fail("english needs name, shortName and fullName (the English names for the catalog, /tests and llms.txt)");
+  for (const c of spec.categories) if (!c.english) fail(`category ${c.key} needs "english": its English name for the i18n dictionaries`);
+  if (!spec.copy.trainingHeading) fail(`copy.trainingHeading is needed in ${langName} (the default is English)`);
+  if (!spec.copy.weightLabel?.includes("{n}")) fail(`copy.weightLabel is needed in ${langName}, with {n} and optionally {total}`);
+  if (spec.review && !["machine", "model", "native"].includes(spec.review)) fail('review is "machine", "model" or "native"');
+  // Landing: /<country or language>/<slug>, under a layout that sets the page language.
+  const seg = spec.landingPath.split("/").filter(Boolean);
+  if (seg.length !== 2) fail(`landingPath of a native exam is /<country>/<slug> (got ${spec.landingPath})`);
+  else if (!existsSync(`app/${seg[0]}/layout.tsx`)) fail(`app/${seg[0]}/layout.tsx is missing: a landing under /${seg[0]} needs a layout that sets the page language`);
+  const L = spec.landing as NativeLanding;
+  const need: [string, unknown][] = [
+    ["metaTitle", L.metaTitle], ["metaDescription", L.metaDescription], ["keywords", L.keywords], ["h1", L.h1], ["subtitle", L.subtitle],
+    ["breadcrumb.home", L.breadcrumb?.home], ["breadcrumb.allTests", L.breadcrumb?.allTests], ["breadcrumb.current", L.breadcrumb?.current],
+    ["facts.h2", L.facts?.h2], ["facts.answer", L.facts?.answer], ["facts.tigertest", L.facts?.tigertest], ["facts.footnote", L.facts?.footnote],
+    ["howItWorks.h2", L.howItWorks?.h2], ["topics.h2", L.topics?.h2], ["topics.p", L.topics?.p], ["howToPass.h2", L.howToPass?.h2],
+    ["faqTitle", L.faqTitle], ["finalCta.h2", L.finalCta?.h2], ["finalCta.p", L.finalCta?.p],
+  ];
+  for (const [k, v] of need) if (typeof v !== "string" || !v.trim()) fail(`landing.${k} is missing (native landing: the fields of lib/landings/<id>.<lang>.json)`);
+  if (typeof L.metaTitle === "string" && !L.metaTitle.includes(year)) fail(`landing.metaTitle has ${year}`);
+  if (!(L.facts?.rows?.length >= 3)) fail("landing.facts.rows needs at least 3");
+  if (L.facts?.source && !/^https:\/\//.test(L.facts.source.url ?? "")) fail("landing.facts.source.url is a full https URL");
+  if (L.howItWorks?.cards?.length !== 2) fail("landing.howItWorks.cards needs 2 (training, tests)");
+  if (!(L.topics?.items?.length >= 1)) fail("landing.topics.items lists the official content areas");
+  if (!(L.howToPass?.steps?.length >= 3)) fail("landing.howToPass.steps needs at least 3");
+  if (!(L.faqs?.length >= 5)) fail("landing.faqs needs at least 5");
+  for (const k of ["title", "description", "featureList", "contentAreas", "studyTips"])
+    if (k in (spec.landing as object)) fail(`landing.${k} belongs to the English template; a native landing uses the lib/landings fields (SPEC.md)`);
+}
+
 function validate() {
   if (!/^[a-z][a-z0-9]{2,15}$/.test(id)) fail(`id "${id}" must be lowercase letters and digits`);
   if (!/^[A-Z0-9]{2,14}$/.test(spec.stateCode)) fail(`stateCode "${spec.stateCode}" must be upper case`);
   if (!spec.slug.startsWith("/") || !spec.landingPath.startsWith("/")) fail("slug and landingPath start with /");
-  if (!spec.landingPath.endsWith("-practice-test")) fail("landingPath ends with -practice-test");
+  if (!NATIVE && !spec.landingPath.endsWith("-practice-test")) fail("landingPath ends with -practice-test");
   if (!spec.questionIdPrefix.endsWith("-")) fail("questionIdPrefix ends with -");
   const keys = spec.categories.map((c) => c.key);
   if (new Set(keys).size !== keys.length) fail("duplicate category keys");
   const perTest = spec.categories.reduce((n, c) => n + c.perTest, 0);
-  if (perTest !== 50) fail(`category perTest counts sum to ${perTest}, not 50`);
+  if (perTest !== PER_TEST) fail(`category perTest counts sum to ${perTest}, not ${PER_TEST}`);
   const inSets = spec.trainingSets.flatMap((t) => t.categories);
   for (const k of keys) if (inSets.filter((x) => x === k).length !== 1) fail(`category ${k} must be in exactly one training set`);
   for (const k of inSets) if (!keys.includes(k)) fail(`training set names unknown category ${k}`);
   // Every dashboard needs at least eight completable steps (CLAUDE.md): sets plus the 4 tests.
-  if (spec.trainingSets.length + 4 < 8)
-    fail(`dashboard has ${spec.trainingSets.length + 4} steps (${spec.trainingSets.length} sets + 4 tests); it needs at least 8`);
+  if (spec.trainingSets.length + TESTS < 8)
+    fail(`dashboard has ${spec.trainingSets.length + TESTS} steps (${spec.trainingSets.length} sets + ${TESTS} tests); it needs at least 8`);
   for (const t of spec.trainingSets) {
-    const size = t.categories.reduce((n, k) => n + 4 * (spec.categories.find((c) => c.key === k)?.perTest ?? 0), 0);
+    const size = t.categories.reduce((n, k) => n + poolOf(k), 0);
     if (size < 20 || size > 60) log.push(`warn  training set "${t.name}" has ${size} questions (aim for 35 to 60)`);
   }
   if (spec.copy.heroSubs.length !== 5) fail("copy.heroSubs needs 5 lines");
-  const L = spec.landing;
-  if (!L.subtitle.endsWith("Free to start, no account needed.")) fail('landing.subtitle must end "Free to start, no account needed."');
-  if (!/^Free .* Practice Test/.test(L.title) || !L.title.includes(year)) fail(`landing.title starts "Free ... Practice Test" and has ${year}`);
-  if (L.faqs.length < 5) fail("landing.faqs needs at least 5");
-  if (L.studyTips.length !== 4) fail("landing.studyTips needs 4");
+  if (NATIVE) validateNative();
+  else {
+    const L = spec.landing as EnglishLanding;
+    if (!L.subtitle.endsWith("Free to start, no account needed.")) fail('landing.subtitle must end "Free to start, no account needed."');
+    if (!/^Free .* Practice Test/.test(L.title) || !L.title.includes(year)) fail(`landing.title starts "Free ... Practice Test" and has ${year}`);
+    if (L.faqs.length < 5) fail("landing.faqs needs at least 5");
+    if (L.studyTips.length !== 4) fail("landing.studyTips needs 4");
+    for (const k of ["language", "locale", "english", "review"] as const)
+      if (spec[k] !== undefined) fail(`${k} is only for a native-language exam: set language too`);
+  }
   const all = JSON.stringify(spec);
   if (all.includes("\u2014")) fail("em dash in spec");
-  if (/TigerTest|tigertest(?!\.io)/.test(all.replace(/tigertest\.io/g, ""))) fail('write the brand as "Tigertest"');
+  // (a native landing's facts.tigertest is a field name, not copy)
+  if (/TigerTest|tigertest(?!\.io)/.test(all.replace(/tigertest\.io/g, "").replace(/"tigertest":/g, ""))) fail('write the brand as "Tigertest"');
   if (/\b(guaranteed|you will pass)\b/i.test(all)) fail("no pass guarantees in copy");
 
   // Repo checks
@@ -214,7 +316,7 @@ function validate() {
     const bank = JSON.parse(readFileSync(spec.bankFile, "utf8")) as { category: string; type: string }[];
     for (const c of spec.categories) {
       const n = bank.filter((x) => x.category === c.key).length;
-      if (n !== c.perTest * 4) fail(`bank has ${n} ${c.key} questions, spec needs ${c.perTest * 4}`);
+      if (n !== pool(c)) fail(`bank has ${n} ${c.key} questions, spec needs ${pool(c)}`);
     }
     if (bank.some((x) => x.type !== spec.stateCode)) fail(`every bank row needs type ${spec.stateCode}`);
   }
@@ -272,12 +374,24 @@ function themeBlock(): string {
 
 // ---------- pieces ----------
 function examConfig(idBase: number): string {
-  const pool = (k: string) => 4 * spec.categories.find((c) => c.key === k)!.perTest;
+  const weight = spec.copy.weightLabel ?? "{n} of {total} test questions";
   const sets = spec.trainingSets.map((t, i) => {
-    const size = t.categories.reduce((n, k) => n + pool(k), 0);
-    const per = size / 4;
-    return `    { setNumber: ${i + 1}, id: ${idBase + i + 1}, name: ${q(t.name)}, categories: [${t.categories.map(q).join(", ")}], size: ${size}, weightLabel: "${per} of 50 test questions" },`;
+    const size = t.categories.reduce((n, k) => n + poolOf(k), 0);
+    const per = t.categories.reduce((n, k) => n + spec.categories.find((c) => c.key === k)!.perTest, 0);
+    const label = weight.replace("{n}", String(per)).replace("{total}", String(PER_TEST));
+    return `    { setNumber: ${i + 1}, id: ${idBase + i + 1}, name: ${q(t.name)}, categories: [${t.categories.map(q).join(", ")}], size: ${size}, weightLabel: ${q(label)} },`;
   });
+  const native = NATIVE
+    ? `  language: ${q(NATIVE)},
+  locale: ${q(spec.locale!)},
+  english: {
+    name: ${q(spec.english!.name)},
+    shortName: ${q(spec.english!.shortName)},
+    fullName: ${q(spec.english!.fullName)},
+  },
+  review: { ${NATIVE}: ${q(spec.review ?? "model")} },
+`
+    : "";
   const comment = spec.blueprintComment.match(/.{1,96}(\s|$)/g)!.map((l) => `  // ${l.trim()}`).join("\n");
   return `const ${id}: ExamConfig = {
   id: ${q(id)},
@@ -291,10 +405,10 @@ function examConfig(idBase: number): string {
   fullName: ${q(spec.fullName)},
   questionIdPrefix: ${q(spec.questionIdPrefix)},
   icon: ${q(spec.icon)},
-  testCount: 4,
-  questionsPerTest: 50,
+  testCount: ${TESTS},
+  questionsPerTest: ${PER_TEST},
   passPct: ${spec.passPct},
-${comment}
+${native}${comment}
   blueprint: {
 ${spec.categories.map((c) => `    ${c.key}: ${c.perTest},`).join("\n")}
   },
@@ -316,14 +430,31 @@ ${spec.copy.heroSubs.map((s) => `      ${q(s)},`).join("\n")}
     analyticsKey: ${q(id)},
   },
 };
-// IDs: tests ${idBase + 1}-${idBase + 4}, sets ${idBase + 1}-${idBase + spec.trainingSets.length} (fast build ${today}).
-// Dashboard: ${spec.trainingSets.length} sets + 4 tests = ${spec.trainingSets.length + 4} steps.
+// IDs: tests ${idBase + 1}-${idBase + TESTS}, sets ${idBase + 1}-${idBase + spec.trainingSets.length} (fast build ${today}).
+// Dashboard: ${spec.trainingSets.length} sets + ${TESTS} tests = ${spec.trainingSets.length + TESTS} steps.
 
 `;
 }
 
+/** A native-language landing: the three-line TranslatedExamLanding page over lib/landings/<id>.<lang>.json. */
+function nativeLanding(): string {
+  return `import "@/lib/banks/${id}";
+import type { Metadata } from "next";
+import content from "@/lib/landings/${id}.${NATIVE}.json";
+import { TranslatedExamLanding, translatedLandingMetadata, type TranslatedLandingContent } from "@/components/exam/TranslatedExamLanding";
+
+const c = content as TranslatedLandingContent;
+
+export const metadata: Metadata = translatedLandingMetadata("${id}", "${NATIVE}", c);
+
+export default function Page() {
+  return <TranslatedExamLanding examId="${id}" lang="${NATIVE}" content={c} samples related />;
+}
+`;
+}
+
 function landing(): string {
-  const L = spec.landing;
+  const L = spec.landing as EnglishLanding;
   const dash = `${spec.slug}/dashboard`;
   const faqLd = L.faqs
     .map(
@@ -645,9 +776,16 @@ ${F.source ? `    source: { name: ${q(F.source.name)}, url: ${q(F.source.url)} }
 }
 
 function docsNote(idBase: number): string {
-  const pools = spec.categories.map((c) => `${c.label.toLowerCase()} ${c.perTest * 4}`).join(", ");
+  const pools = spec.categories.map((c) => `${c.label.toLowerCase()} ${pool(c)}`).join(", ");
   const per = spec.categories.map((c) => `${c.key} ${c.perTest}`).join(", ");
-  return `- **${spec.name.replace(/ Practice Test$/, "")}** (\`${id}\`, ${spec.region}, \`${spec.slug}/*\`, landing \`${spec.landingPath}\`): \`${spec.bankFile}\` (200 original questions: ${pools}). Tests ${idBase + 1}-${idBase + 4}, sets ${idBase + 1}-${idBase + spec.trainingSets.length} (${spec.trainingSets.map((t) => t.name).join("; ")}). State code \`${spec.stateCode}\`, prefix \`${spec.questionIdPrefix}\`, pass ${spec.passPct}%. Per test: ${per}. Blueprint: ${spec.blueprintComment} Sources: \`${spec.sourcesDir}/sources.md\`. Build: \`${spec.buildCommand ?? `python3 -I tools/fastbuild/build_bank.py ${spec.sourcesDir}`}\`. Hub group "${spec.catalog.group}". Theme \`[data-theme="${id}"]\` hue ${spec.theme.hue}${spec.mascot ? `, mascot borrowed from \`${spec.mascot}\`` : ""}. Wired with tools/fastbuild/scaffold.ts on ${today}.\n`;
+  const total = spec.categories.reduce((n, c) => n + pool(c), 0);
+  const native = NATIVE
+    ? `${spec.english!.name}, native ${langName} exam, \`language: "${NATIVE}"\`, \`locale: "${spec.locale}"\`, English names in \`english\`, \`review: { ${NATIVE}: "${spec.review ?? "model"}" }\`, `
+    : "";
+  const landingFrom = NATIVE ? ` from \`lib/landings/${id}.${NATIVE}.json\`` : "";
+  const written = NATIVE ? ` written in ${langName}` : "";
+  const tests = TESTS === 4 && PER_TEST === 50 ? "" : ` (${TESTS} of ${PER_TEST} questions)`;
+  return `- **${spec.name.replace(/ Practice Test$/, "")}** (\`${id}\`, ${native}${spec.region}, \`${spec.slug}/*\`, landing \`${spec.landingPath}\`${landingFrom}): \`${spec.bankFile}\` (${total} original questions${written}: ${pools}). Tests ${idBase + 1}-${idBase + TESTS}${tests}, sets ${idBase + 1}-${idBase + spec.trainingSets.length} (${spec.trainingSets.map((t) => t.name).join("; ")}). State code \`${spec.stateCode}\`, prefix \`${spec.questionIdPrefix}\`, pass ${spec.passPct}%. Per test: ${per}. Blueprint: ${spec.blueprintComment} Sources: \`${spec.sourcesDir}/sources.md\`. Build: \`${spec.buildCommand ?? `python3 -I tools/fastbuild/build_bank.py ${spec.sourcesDir}`}\`. Hub group "${spec.catalog.group}". Theme \`[data-theme="${id}"]\` hue ${spec.theme.hue}${spec.mascot ? `, mascot borrowed from \`${spec.mascot}\`` : ""}. Wired with tools/fastbuild/scaffold.ts on ${today}.\n`;
 }
 
 // ---------- run ----------
@@ -659,7 +797,7 @@ if (spec.idBase === "auto") {
   idBase = existing ? +existing[1] : Math.floor(max / 100) * 100 + 100;
 } else idBase = spec.idBase;
 const theme = themeBlock();
-const landingSrc = landing();
+const landingSrc = NATIVE ? nativeLanding() : landing();
 
 if (errors.length) {
   console.error("Spec failed, nothing written:\n" + errors.map((e) => "  - " + e).join("\n"));
@@ -697,7 +835,7 @@ replaceOnce("types/index.ts", /^export type QuestionType = /m, (m) => `${m[0]}"$
 insertAfter(
   "types/index.ts",
   /^export type QuestionCategory =\n/m,
-  `  // ${spec.shortName} (${id})\n` + spec.categories.map((c) => `  | "${c.key}"\n`).join(""),
+  `  // ${NATIVE ? spec.english!.name : spec.shortName} (${id})\n` + spec.categories.map((c) => `  | "${c.key}"\n`).join(""),
   new RegExp(`\\| "${spec.categories[0].key}"`),
   "QuestionCategory",
 );
@@ -705,7 +843,7 @@ for (const lang of ["en", "es", "ko", "vi", "zh"]) {
   insertAfter(
     `i18n/${lang}.ts`,
     /^  categories: \{\n/m,
-    spec.categories.map((c) => `    ${c.key}: ${q(c.label)},\n`).join(""),
+    spec.categories.map((c) => `    ${c.key}: ${q(c.english ?? c.label)},\n`).join(""),
     new RegExp(`^    ${spec.categories[0].key}: `, "m"),
     "category labels",
   );
@@ -740,6 +878,17 @@ insertAfter(
   "search test cases",
 );
 
+if (spec.catalog.related?.length)
+  insertAfter("lib/testCatalog.ts", /^const RELATED_OVERRIDES: Record<string, string\[\]> = \{\n/m, `  ${id}: [${spec.catalog.related.map(q).join(", ")}],\n`, new RegExp(`^  ${id}: \\["`, "m"), "related tests");
+if (spec.shareCard)
+  insertAfter(
+    "lib/shareCardCopy.ts",
+    /^export const EXAM_SHARE_COPY: [^\n]* = \{\n/m,
+    `  ${id}: { ${spec.shareCard.title ? `title: ${q(spec.shareCard.title)}, ` : ""}description: ${q(spec.shareCard.description)} },\n`,
+    new RegExp(`^  ${id}: \\{`, "m"),
+    "share card copy",
+  );
+
 // region
 insertAfter("lib/region.ts", /^const TEST_REGIONS: Record<string, TestRegion> = \{\n/m, `  ${id}: ${q(spec.region)},\n`, new RegExp(`[\\s{,]${id}: "`), "region");
 if (spec.nonDriving)
@@ -756,14 +905,14 @@ if (spec.teacherLed) {
 
 // SEO dates
 for (const [name, label] of [
-  ["EXAM_LANDINGS_UPDATED_AT", `${spec.shortName} (${id})`],
-  ["HUB_PAGES_UPDATED_AT", `${spec.shortName} (${id}) in ${spec.catalog.group}`],
+  ["EXAM_LANDINGS_UPDATED_AT", NATIVE ? `${spec.english!.name} (${id}, in ${langName})` : `${spec.shortName} (${id})`],
+  ["HUB_PAGES_UPDATED_AT", `${NATIVE ? spec.english!.shortName : spec.shortName} (${id}) in ${spec.catalog.group}`],
 ] as const) {
   replaceOnce(
     "lib/seoDates.ts",
     new RegExp(`^export const ${name} = "[^"]*"; // `, "m"),
     () => `export const ${name} = "${today}"; // ${label}; before that `,
-    new RegExp(`^export const ${name} = .*\\(${id}\\)`, "m"),
+    new RegExp(`^export const ${name} = .*\\(${id}[,)]`, "m"),
     name,
   );
 }
@@ -771,6 +920,26 @@ for (const [name, label] of [
 // pages and notes
 wrappers();
 newFile(`app${spec.landingPath}/page.tsx`, landingSrc);
+if (NATIVE) {
+  // The landing content, and its registration for the country homepage that quotes it.
+  newFile(`lib/landings/${id}.${NATIVE}.json`, JSON.stringify(spec.landing, null, 2) + "\n");
+  const p = "lib/landingContent.ts";
+  const name = `${id}${NATIVE.charAt(0).toUpperCase()}${NATIVE.slice(1)}`;
+  const s = read(p);
+  if (s.includes(`"${id}.${NATIVE}":`)) log.push(`skip  ${p}: landing already registered`);
+  else {
+    const lastImport = s.lastIndexOf('from "@/lib/landings/');
+    const table = /^const LANDINGS: Record<string, TranslatedLandingContent> = \{\n/m.exec(s);
+    const end = table ? s.indexOf("\n};", table.index) : -1;
+    if (lastImport < 0 || end < 0) fail(`${p}: imports or LANDINGS table not found`);
+    else {
+      const at = s.indexOf("\n", lastImport) + 1;
+      const withEntry = s.slice(0, end + 1) + `  "${id}.${NATIVE}": ${name} as TranslatedLandingContent,\n` + s.slice(end + 1);
+      write(p, withEntry.slice(0, at) + `import ${name} from "@/lib/landings/${id}.${NATIVE}.json";\n` + withEntry.slice(at));
+      log.push(`edit  ${p}: landing content`);
+    }
+  }
+}
 newFile(`docs/exams/${id}.md`, docsNote(idBase));
 
 if (errors.length) {
@@ -801,6 +970,6 @@ if (!NO_GEN) {
 }
 console.log(`
 Left for you:
-  - landing screenshots: node scripts/shoot_landing.js (see the exam-bank skill)
+  - landing screenshots: node scripts/shoot_landing.js (see the exam-bank skill)${NATIVE ? `, saved as public/landing/${id}-{mobile,desktop}-${NATIVE}.png` : ""}
   - after committing: npx tsx scripts/build-landing-dates.ts, commit lib/landingDates.json and lib/examLaunchDates.json
   - npx tsc --noEmit && npm run lint && npm test`);

@@ -8,6 +8,11 @@ sources check. Prints one line per passing check and the failing output only, so
 fix loop costs little context. With --category it builds and checks just that category's
 file (the validator in --rows mode), for the write-then-check loop per category.
 Exit 0 only when everything passes.
+
+A native-language bank (spec "language": "de", "fr", ...) is checked in its language: the
+validator runs with --lang (that language's banned phrases, option references and length
+scale), the English plain-language report is skipped, and the applied-stem and repeat checks
+read accented and non-Latin text.
 """
 import json
 import os
@@ -22,6 +27,16 @@ only = args[args.index("--category") + 1] if "--category" in args else None
 spec = json.load(open(os.path.join(d, "spec.json"), encoding="utf-8"))
 bank = spec["bankFile"]
 py = [sys.executable, "-I"]
+LANG = spec.get("language") or "en"
+lang_args = ["--lang", LANG] if LANG != "en" else []
+# Bank text may hold any script; never let a C locale turn a failing row into a crash.
+for stream in (sys.stdout, sys.stderr):
+    stream.reconfigure(encoding="utf-8", errors="replace")
+
+
+def pool(cat):
+    """Questions a category needs: 4 tests' worth unless the spec says otherwise."""
+    return cat.get("pool", cat["perTest"] * spec.get("testCount", 4))
 
 
 # Bank-wide statistics that are noise on one 12 to 40 item category: warn, fix if cheap.
@@ -29,7 +44,7 @@ STATISTICAL = ("stem echo", "marks per 50", "letters", "key-longest", "key>1.2x"
 
 
 def run(name, cmd, tail=40, soft_stats=False):
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     out = (r.stdout + r.stderr).strip().splitlines()
     if r.returncode == 0:
         print(f"PASS {name}")
@@ -69,7 +84,8 @@ def repeat_check(bank):
     rows = json.load(open(bank, encoding="utf-8"))
     rows = rows if isinstance(rows, list) else rows["questions"]
     keys = Counter(str(r["option" + r["correctAnswer"]]).strip().lower() for r in rows)
-    stems = Counter(frozenset(re.findall(r"[a-z0-9]{4,}", r["question"].lower())) for r in rows)
+    # Letters and digits of any script ("jägerprüfung" is one word, not "j", "gerpr", "fung").
+    stems = Counter(frozenset(re.findall(r"[^\W_]{4,}", r["question"].lower())) for r in rows)
     dup = [k for k, n in keys.items() if n > 3 and len(k) > 12]
     dups = sum(1 for k, n in stems.items() if n > 1)
     if dup or dups:
@@ -79,12 +95,42 @@ def repeat_check(bank):
     return True
 
 
+# Applied stems outside English. A number or a case sentence before the question counts in
+# every language; the words below add the NOT/EXCEPT, first-step and most-likely items.
+APPLIED_WORDS = {
+    "de": r"nicht|kein|keine|keinen|keinem|keiner|außer|ausgenommen|zuerst|zunächst|als erstes|als nächstes|am ehesten|am wenigsten",
+    "fr": r"ne|n'est|sauf|excepté|hormis|d'abord|en premier|ensuite|le plus probable|le moins",
+    "es": r"no|excepto|salvo|primero|en primer lugar|a continuación|más probable|menos",
+    "it": r"non|eccetto|tranne|salvo|per prima cosa|prima di tutto|successivamente|più probabile|meno",
+    "nl": r"niet|geen|behalve|uitgezonderd|eerst|als eerste|daarna|meest waarschijnlijk|minst",
+    "pl": r"nie|oprócz|z wyjątkiem|najpierw|w pierwszej kolejności|następnie|najbardziej prawdopodobn\w+|najmniej",
+    "pt": r"não|exceto|salvo|primeiro|em primeiro lugar|a seguir|mais provável|menos",
+    "sv": r"inte|ej|utom|förutom|först|därefter|mest sannolikt|minst",
+    "da": r"ikke|undtagen|bortset fra|først|derefter|mest sandsynligt|mindst",
+    "nb": r"ikke|unntatt|bortsett fra|først|deretter|mest sannsynlig|minst",
+    "fi": r"ei|eivät|paitsi|lukuun ottamatta|ensin|ensimmäiseksi|seuraavaksi|todennäköisimmin|vähiten",
+    "hu": r"nem|kivéve|először|elsőként|ezután|legvalószínűbb\w*|legkevésbé",
+    "ro": r"nu|cu excepția|în afară de|mai întâi|în primul rând|apoi|cel mai probabil|cel mai puțin",
+    "el": r"δεν|όχι|εκτός|πρώτα|αρχικά|στη συνέχεια|πιθανότερ\w+|λιγότερο",
+}
+
+
+def applied_pattern(lang):
+    """What counts as an applied stem: a case, a calculation or an exception item."""
+    import re
+    if lang == "en":
+        return re.compile(r"\b(a|an|the) (new |senior |junior |client|customer|employee|patient|technologist|officer|guard|operator|worker|student|driver|manager|payroll|candidate|supervisor|first aider|casualty)\b|\d|\b(NOT|EXCEPT|least|most likely|first|next)\b|\b(should|would|must)\b.*\bwhen\b")
+    # A case: a full sentence (or clause ending in a colon) of five or more words before the question itself.
+    case = r"^(\S+\s+){4,}\S+[.!:;]\s+\S"
+    words = APPLIED_WORDS.get(lang)
+    return re.compile(r"\d|" + case + (r"|(?<!\w)(" + words + r")(?!\w)" if words else ""), re.IGNORECASE)
+
+
 def scenario_check(bank):
     """At least 12% of stems must be applied (a case, a calculation or an exception), not one-line recall."""
-    import re
     rows = json.load(open(bank, encoding="utf-8"))
     rows = rows if isinstance(rows, list) else rows["questions"]
-    pat = re.compile(r"\b(a|an|the) (new |senior |junior |client|customer|employee|patient|technologist|officer|guard|operator|worker|student|driver|manager|payroll|candidate|supervisor|first aider|casualty)\b|\d|\b(NOT|EXCEPT|least|most likely|first|next)\b|\b(should|would|must)\b.*\bwhen\b")
+    pat = applied_pattern(LANG)
     n = sum(1 for r in rows if pat.search(r["question"]))
     share = n / max(len(rows), 1)
     if share >= 0.12:
@@ -113,19 +159,22 @@ if only:
     os.symlink(os.path.abspath(src), dst)
     ok &= run("build", py + ["tools/fastbuild/build_bank.py", pdir])
     if ok:
-        n = part["categories"][0]["perTest"] * 4
-        ok &= run("validate", py + [".claude/skills/exam-bank/scripts/validate_bank.py", tmp, "--rows", str(n), "--pool", f"{only}={n}"], soft_stats=True)
+        n = pool(part["categories"][0])
+        ok &= run("validate", py + [".claude/skills/exam-bank/scripts/validate_bank.py", tmp, "--rows", str(n), "--pool", f"{only}={n}"] + lang_args, soft_stats=True)
         ok &= run("length rank", py + ["tools/check_length_rank.py", tmp], soft_stats=True)
         ok &= run("stem length", py + ["tools/check_stem_length.py", tmp])
     sys.exit(0 if ok else 1)
 
 ok &= run("build", py + ["tools/fastbuild/build_bank.py", d])
 if ok:
-    pools = [a for c in spec["categories"] for a in ("--pool", f"{c['key']}={c['perTest'] * 4}")]
-    ok &= run("validate", py + [".claude/skills/exam-bank/scripts/validate_bank.py", bank] + pools)
+    pools = [a for c in spec["categories"] for a in ("--pool", f"{c['key']}={pool(c)}")]
+    total = sum(pool(c) for c in spec["categories"])
+    rows_arg = ["--rows", str(total)] if total != 200 else []
+    ok &= run("validate", py + [".claude/skills/exam-bank/scripts/validate_bank.py", bank] + pools + rows_arg + lang_args)
     ok &= run("length rank", py + ["tools/check_length_rank.py", bank])
     ok &= run("stem length", py + ["tools/check_stem_length.py", bank])
-    run("plain language (warning)", py + ["tools/check_plain_language.py", bank])
+    if LANG == "en":  # the report compares against the site's English vocabulary
+        run("plain language (warning)", py + ["tools/check_plain_language.py", bank])
     ok &= run("sources", py + ["tools/check_sources.py", spec["id"]])
     ok &= spread_check(bank)
     ok &= repeat_check(bank)

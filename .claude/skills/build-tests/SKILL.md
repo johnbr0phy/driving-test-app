@@ -1,9 +1,13 @@
 ---
 name: build-tests
-description: Start a run that builds the next Tigertest practice tests toward the 1,000-test goal. Picks the top candidates from live data, builds each one end to end with the exam-bank skill, has a second reviewer check every question, opens one PR, and updates the progress sheet. Use when John says "start the builds", "build tests", "build the next N tests" or types /build-tests, with an optional number (default 6) and optional test ids.
+description: Fallback to /fast-build for v2 exams and translated banks. Starts a run that builds the next Tigertest practice tests toward the 1,000-test goal. Picks the top candidates from live data, builds each one end to end with the exam-bank skill, has a second reviewer check every question, opens one PR, and updates the progress sheet. Use when John types /build-tests or a pick needs v2 or a translated bank (otherwise use fast-build), with an optional number (default 6) and optional test ids.
 ---
 
 # Build tests
+
+**`/fast-build` is the default** (John, 2026-12-03). When John asks to build tests, use the
+`fast-build` skill. Use this skill only for picks the fast build does not cover: v2 exams,
+translated banks, or anything `tools/fastbuild/README.md` lists as not covered yet.
 
 John starts this by hand, from his phone or desktop, and stops it by saying stop. There is no
 schedule. `/build-tests` builds 6 tests; `/build-tests 10` builds 10; `/build-tests cphq,ptcb2`

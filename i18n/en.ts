@@ -239,6 +239,11 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    defischFischkunde: "Fish Biology & Species",
+    defischGewaesser: "Freshwater Ecology",
+    defischHege: "Fish Stock Care & Water Protection",
+    defischGeraet: "Tackle, Practice & Handling the Catch",
+    defischRecht: "Fishing, Animal Welfare & Nature Law",
     nyccwSafety: "Firearm Safety, Handling & Holsters",
     nyccwStorage: "Safe Storage & Transport",
     nyccwMarks: "Marksmanship Basics",

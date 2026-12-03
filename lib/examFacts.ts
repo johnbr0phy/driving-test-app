@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  defisch: {
+    answer:
+      "Fishing law in Germany is state (Land) law, so each Land runs its own Fischerprüfung. In Bavaria, whose format Tigertest follows, the Staatliche Fischerprüfung is an online exam taken at a PC in an exam venue: 60 multiple-choice questions in 60 minutes, 12 from each of five subject areas. It is passed with at least 45 correct answers and no more than 6 errors in any one area. A preparatory course of at least 30 hours is required first. Tigertest has four 50-question mock tests in German with 10 questions per area.",
+    rows: [
+      { label: "Run by", value: "Each Land; in Bavaria the LfL Institut für Fischerei" },
+      { label: "Format (Bavaria)", value: "60 multiple-choice questions in 60 minutes, at a PC" },
+      { label: "Pass mark (Bavaria)", value: "45 of 60 correct, at most 6 errors per subject area" },
+      { label: "Subject areas", value: "Five, 12 questions each" },
+      { label: "Before the exam", value: "Preparatory course of at least 30 hours" },
+      { label: "Language", value: "German" },
+      { label: "Tigertest mock tests", value: "4 x 50 questions in German, 75% to pass" },
+    ],
+    basedOn: "Bayerisches Fischereigesetz Art. 47 and 48, AVBayFiG § 4, § 6 and § 8, and the LfL pages on the Staatliche Fischerprüfung, checked December 2026",
+    source: { name: "LfL Bayern: Staatliche Fischerprüfung (in German)", url: "https://www.lfl.bayern.de/ifi/fischerpruefung/index.php" },
+  },
   nyccw: {
     answer:
       "The New York concealed carry course written test is the proficiency test at the end of the 16-hour classroom course that Penal Law 400.00(19) requires before a concealed carry license is issued. Each duly authorized instructor writes or chooses the test, it must cover every topic in the State's minimum standards, and the State sets a minimum score of 80%. A 2-hour live-fire course with its own assessment follows.",

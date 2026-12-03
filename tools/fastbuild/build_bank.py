@@ -13,6 +13,10 @@ least 6 characters ("HSE L74 para 81"). A missing or vague tag fails the build, 
 is traceable. Tags are written to <dir>/keysources.json, not to the bank. Optionally CHECKS = [(expression_value, expected), ...] for computed keys. The key goes in
 slot i % 4, so every letter is keyed 25% of the time with no shuffle. Writes spec["bankFile"]
 (the questionId is <prefix><SEGMENT>-NNN). Replaces a per-exam build.py.
+
+A native-language bank (spec "language") is built the same way: the q files are UTF-8 Python
+source, so stems, options and explanations go in as written (umlauts, accents, ß, non-Latin
+scripts) and the bank JSON keeps them unescaped.
 """
 import importlib.util
 import json
@@ -39,7 +43,8 @@ for cat in spec["categories"]:
     for got, want in getattr(mod, "CHECKS", []):
         if got != want:
             errors.append(f"{path}: computed check {got!r} != {want!r}")
-    want = cat["perTest"] * 4
+    # Pool per category: 4 tests' worth unless the spec has another testCount (or its own pool).
+    want = cat.get("pool", cat["perTest"] * spec.get("testCount", 4))
     if len(mod.Q) != want:
         errors.append(f"{path}: {len(mod.Q)} items, needs {want}")
     for i, item in enumerate(mod.Q):
@@ -69,5 +74,5 @@ if errors:
 with open(spec["bankFile"], "w", encoding="utf-8") as f:
     json.dump(rows, f, ensure_ascii=False, indent=2)
     f.write("\n")
-json.dump(tags, open(os.path.join(d, "keysources.json"), "w"), indent=1)
+json.dump(tags, open(os.path.join(d, "keysources.json"), "w", encoding="utf-8"), indent=1)
 print(f"{len(rows)} rows -> {spec['bankFile']}")

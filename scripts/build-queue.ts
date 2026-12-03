@@ -15,7 +15,9 @@
  * site for it and found nothing. So families that get use and sales get more
  * siblings, and families that do not, stop.
  *
- * Left out of the picks: anything already in the catalog, anything with an open
+ * Left out of the picks: anything already in the catalog or that
+ * lib/duplicateCheck.ts finds already covered (a state version, the same exam
+ * under another name, or a search hit without a `notDuplicate` note), anything with an open
  * PR (`buildQueue/{id}.status == "pr"`, for 21 days), anything that failed in
  * the last 14 days, and anything that failed twice or was marked skipped.
  *
@@ -33,6 +35,7 @@ import { getAdminDb } from "@/lib/firebase-admin";
 import { ALL_EXAMS } from "@/lib/exams";
 import { TEST_CATALOG, TEST_GROUPS } from "@/lib/testCatalog";
 import { regionOfTest } from "@/lib/region";
+import { checkDuplicate } from "@/lib/duplicateCheck";
 import { isInternalEmail } from "@/lib/internal";
 import { buildSearchGroups } from "@/lib/server/searchGroups";
 import { WEIGHTS, liveScore, purchaseWeight, purchaseWindowStart, trendsBoost } from "@/lib/buildQueueScore";
@@ -56,6 +59,8 @@ interface Candidate {
   trendsTerm?: string;
   /** Id of the candidate that replaced this one (the real exam was retired); never picked. */
   supersededBy?: string;
+  /** Why the real exam differs from the related tests lib/duplicateCheck.ts finds (needed to build a "review" candidate). */
+  notDuplicate?: string;
   note?: string;
 }
 
@@ -184,6 +189,11 @@ async function main() {
     else if (s?.status === "skipped") held = "skipped";
     else if (s?.status === "pr" && age(s) < 21) held = "PR open";
     else if (s?.status === "failed" && ((s.attempts ?? 1) >= 2 || age(s) < 14)) held = "failed";
+    if (!held) {
+      // Never rebuild a test the site already has, state versions included.
+      const dup = checkDuplicate(c);
+      if (!dup.buildable) held = `duplicate (${dup.verdict}): ${dup.reasons[0]}`;
+    }
     return { ...c, score, siblingScore: Math.round(base), searched, held };
   }).sort((a, b) => b.score - a.score);
 

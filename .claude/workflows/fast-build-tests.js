@@ -3,6 +3,7 @@ export const meta = {
   description: 'Fast build: research and write v1 banks in parallel, blind-review on Fable, options-only on Sonnet, fix, then wire each exam with the scaffolder',
   whenToUse: 'The /fast-build skill runs this with args {ids, branch}. A leaner sibling of /build-tests for v1 exams; /build-tests is unchanged.',
   phases: [
+    { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included)' },
     { title: 'Build', detail: 'one builder per exam: research, spec, questions, checks (tools/fastbuild/BUILDER.md)' },
     { title: 'Review', detail: 'keyless blind answers on Fable, options-only pass on Sonnet' },
     { title: 'Fix', detail: 'settle every disagreement and surface hit against sources.md' },
@@ -62,13 +63,31 @@ const FIXED = {
 function buildPrompt(id) {
   return `${COMMON}
 Build the practice exam with id "${id}". Its entry (name, owner, region, siblings) is in tools/queue/backlog.json.
+First run: npx tsx scripts/check-duplicates.ts ${id}. If it exits 1 (the site already has this test, a state version of it, or a related test without a notDuplicate note), stop and return status "failed" with reason "duplicate: <its first line>". Never build a test Tigertest already has.
 Follow tools/fastbuild/BUILDER.md exactly; it is your whole brief. Read tools/fastbuild/SPEC.md and tools/fastbuild/example.spec.json for the spec format, and one nearby exam's docs/exams/<id>.md for tone. Do not read tools/next100/BRIEF.md or the exam-bank skill.
 Write the review dirs as /tmp/fastbuild/${id}/blind and /tmp/fastbuild/${id}/opts.
 Return status "failed" with the reason if the stop rule applies.`
 }
 
+// Duplicate check (John, 2026-12-03: five tests were rebuilt that state versions already covered).
+const GATE = {
+  type: 'object',
+  properties: {
+    buildable: { type: 'array', items: { type: 'string' } },
+    dropped: { type: 'array', items: { type: 'object', properties: { id: { type: 'string' }, reason: { type: 'string' } }, required: ['id', 'reason'] } },
+  },
+  required: ['buildable', 'dropped'],
+}
+phase('Duplicate check')
+const gate = await agent(`${COMMON} Run from ${REPO}: npx tsx scripts/check-duplicates.ts ${IDS.join(',')}. Return as buildable the ids it prints as CLEAR or "REVIEW (notDuplicate given)", and as dropped every other id with its first reason line. Change no files.`,
+  { label: 'duplicate-check', phase: 'Duplicate check', schema: GATE, effort: 'low', model: SURFACE_MODEL })
+const BUILD_IDS = IDS.filter((id) => gate && gate.buildable.includes(id))
+const DROPPED = IDS.filter((id) => !BUILD_IDS.includes(id)).map((id) => ({ id, status: 'failed', notes: (gate?.dropped || []).find((d) => d.id === id)?.reason || 'duplicate check did not clear it' }))
+log(`duplicate check: ${BUILD_IDS.length} buildable, ${DROPPED.length} dropped`)
+if (!BUILD_IDS.length) return { ready: [], failed: DROPPED }
+
 const results = await pipeline(
-  IDS,
+  BUILD_IDS,
   // Build
   (id) => agent(buildPrompt(id), { label: `build:${id}`, phase: 'Build', schema: BUILT, model: BUILD_MODEL }),
   // Review: two fresh readers (blind on Fable, options-only on Sonnet), then a scorer, then a confirmer for surface hits
@@ -104,7 +123,7 @@ Return status "failed" only if the bank cannot be made to pass.`,
 )
 
 const ready = results.filter((r) => r && r.status === 'ready')
-const failed = IDS.map((id, i) => results[i] || { id, status: 'failed', notes: 'dropped' }).filter((r) => r.status !== 'ready')
+const failed = [...DROPPED, ...BUILD_IDS.map((id, i) => results[i] || { id, status: 'failed', notes: 'dropped' }).filter((r) => r.status !== 'ready')]
 log(`${ready.length} ready, ${failed.length} failed`)
 if (!ready.length) return { ready, failed }
 

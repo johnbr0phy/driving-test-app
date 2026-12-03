@@ -327,35 +327,18 @@ function familyState(q: string, family: RegExp): { code: string; name: string } 
   return coded ? { code: coded.code, name: coded.name } : null;
 }
 
-/** Words of a license search that a dedicated state exam's title need not carry ("texas real estate license test"). */
-const LICENSE_WORD = /^(license|licence|licensing|state)$/;
-
 /** "louisiana real estate" opens that state's version; a state we lack still reaches the national test. */
-function familySearch(q: string, families: TestCatalogEntry[], terms: string[]): SearchResult | null {
+function familySearch(q: string, families: TestCatalogEntry[]): SearchResult | null {
   const pattern = new RegExp(STATE_FAMILIES.filter((f) => families.some((t) => t.id === f.id)).map((f) => f.pattern.source).join("|"), "g");
   const state = familyState(q, pattern);
   if (!state) return null;
-  // A state with its own exam in the catalog ("florida real estate" has the
-  // Florida Sales Associate exam): that exam leads, the state's version of the
-  // national test follows. Only when its title names the state and every word.
-  const stateWords = words(state.name.toLowerCase());
-  const code = state.code.toLowerCase();
-  const own: SearchHit[] = candidates()
-    .filter(
-      (c) =>
-        !STATE_FAMILIES.some((f) => f.id === c.test.id) &&
-        nameRun(c.titleWords, stateWords)?.[2] === true &&
-        terms.every((t) => t === code || LICENSE_WORD.test(t) || termIn(t, c.title, c.titleWords)),
-    )
-    .map((c) => testHit(c.test));
-  const versions: SearchHit[] = families.flatMap((test) => {
+  const hits: SearchHit[] = families.flatMap((test) => {
     const version = EXAM_VARIANTS.find((v) => v.variantOf === test.id && v.jurisdiction?.code === state.code);
     return version
       ? [{ key: version.id, test, title: version.name, subtitle: test.org, href: `${version.slug}/dashboard`, region: regionOfTest(test.id) }]
       : [];
   });
-  const hits = [...own, ...versions];
-  if (hits.length > 0) return { hits: hits.slice(0, MAX_HITS), fuzzy: false };
+  if (hits.length > 0) return { hits, fuzzy: false };
   return { hits: families.map(testHit), fuzzy: true, partial: true };
 }
 
@@ -382,7 +365,7 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
 
   const families = familiesIn(q);
   if (families.length > 0) {
-    const found = familySearch(q, families, terms);
+    const found = familySearch(q, families);
     if (found) return found;
   }
 
@@ -421,15 +404,11 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
   // its blurb is noise; with only a few name matches, blurb matches still help
   // ("nursing" finds NCLEX, "citizenship" finds Life in the UK).
   // A short term is usually an acronym (SAT, ACT, CNA): any name match beats the blurbs.
-  const stateMatches = stateHits(allTerms);
-  // Outside the US a half-typed state name ("new") is not yet a US search: a US
-  // test named after the state ("New York Notary") must not hide local tests
-  // that only mention the word.
-  const typedAbroad = region !== "US" && stateMatches.some((m) => m.typed);
-  const nameHits = exact.filter((x) => x.score > 0 && !(typedAbroad && regionOfTest(x.c.test.id) === "US")).length;
+  const nameHits = exact.filter((x) => x.score > 0).length;
   const acronym = terms.some((t) => t.length <= 3);
   if (nameHits >= 4 || (acronym && nameHits > 0)) exact = exact.filter((x) => x.score > 0);
 
+  const stateMatches = stateHits(allTerms);
   const stateKeys = new Set(stateMatches.map((m) => m.hit.key));
   for (const hit of variantTitleHits(terms)) {
     if (!stateKeys.has(hit.key)) stateMatches.push({ hit, bareCode: false });
@@ -440,12 +419,10 @@ function searchAllTestsRanked(query: string, region: Region, popularity: Record<
     const named = exact.filter((x) => x.score >= 3 * terms.length);
     const lead = stateMatches.some((m) => m.bareCode) ? rank(named).filter(drop) : [];
     const leadKeys = new Set(lead.map((h) => h.key));
-    const ranked = rank(exact).filter((h) => drop(h) && !leadKeys.has(h.key));
+    const tests = rank(exact).filter((h) => drop(h) && !leadKeys.has(h.key));
     // Outside the US a half-typed state name ("nor", "new") is more likely the
-    // start of a local test's name: those tests go first, ahead of US tests
-    // named after the state ("New York Notary") and the state's own tests.
+    // start of a local test's name: those tests go first.
     const later = region === "US" ? [] : stateMatches.filter((m) => m.typed).map((m) => m.hit);
-    const tests = later.length > 0 ? [...ranked.filter((h) => h.region !== "US"), ...ranked.filter((h) => h.region === "US")] : ranked;
     const states = stateMatches.filter((m) => !later.includes(m.hit)).map((m) => m.hit);
     return { hits: [...lead, ...states, ...tests, ...later].slice(0, MAX_HITS), fuzzy: false };
   }

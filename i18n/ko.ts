@@ -241,6 +241,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    njcSafety: "Safety Rules & Handgun Basics",
+    njcStorage: "Safe Storage & Transport",
+    njcForce: "Use of Force Principles & Force Options",
+    njcDefense: "Self-Defense, Others & Property",
+    njcCarry: "Carry Rules & the Permit",
+    njcPolice: "Police Encounters & After an Incident",
+    njcPlaces: "Sensitive Places",
     ilcclSafety: "Firearm Safety & Storage",
     ilcclMarks: "Marksmanship Basics",
     ilcclCare: "Handgun Care, Loading & Ammunition",

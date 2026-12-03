@@ -8783,6 +8783,20 @@
     --brand-gradient-to: 208 40% 96%;
   }
 
+  /* New Jersey Permit to Carry theme (US): dark holster brass */
+  [data-theme="njcarry"] {
+    --brand: 48 45% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 48 40% 96%;
+    --brand-hover: 48 45% 6%;
+    --brand-dark: 48 45% 5%;
+    --brand-darker: 48 40% 4%;
+    --brand-muted: 48 30% 68%;
+    --brand-border: 48 30% 80%;
+    --brand-border-light: 48 25% 90%;
+    --brand-gradient-to: 38 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8829,6 +8843,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="njcarry"] {
+    --brand: 48 45% 35.9%;
+    --brand-hover: 48 45% 27.9%;
+    --brand-light: 48 40% 13%;
+    --brand-gradient-to: 38 40% 11%;
+    --brand-border-light: 48 25% 24%;
+    --brand-border: 48 30% 34%;
+    --brand-muted: 48 30% 45%;
+    --brand-dark: 48 45% 65%;
+    --brand-darker: 48 40% 78%;
   }
 
   .dark [data-theme="ilccl"] {

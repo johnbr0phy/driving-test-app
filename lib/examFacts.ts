@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  njcarry: {
+    answer:
+      "New Jersey requires training before it issues a Permit to Carry a Handgun: an online review of the State Police Firearms Safety and Awareness material, classroom instruction on the use of force from a certified firearms instructor, and the CCARE range qualification. The State sets no written exam. The scored part is the range: 50 rounds at an FBI type Q target from 3, 5, 7, 10 and 15 yards, with at least 40 hits, which is 80 percent.",
+    rows: [
+      { label: "Training parts", value: "Online course, in-person classroom instruction and target training" },
+      { label: "Classroom topic", value: "Use of force and justification for deadly force under State law" },
+      { label: "Written test", value: "None set by the State; instructors may give their own" },
+      { label: "Range qualification", value: "CCARE: 50 rounds at an FBI type Q target from 3, 5, 7, 10 and 15 yards" },
+      { label: "Range pass mark", value: "80%: at least 40 of 50 shots inside the silhouette, with safe handling throughout" },
+      { label: "Permit term", value: "2 years" },
+    ],
+    basedOn: "N.J.S.A. 2C:58-4 as amended by P.L.2022, c.131, the State Police CCARE protocol of September 2023 and the State Police Concealed Carry Facts and FAQs, checked December 2026",
+    source: { name: "New Jersey State Police: Apply for a Concealed Carry Permit / Forms", url: "https://njsp.njoag.gov/concealed-carry-permit/" },
+  },
   ilccl: {
     answer:
       "An Illinois Concealed Carry License needs 16 hours of training from an instructor approved by the Illinois State Police, covering firearm safety, marksmanship, handgun care, State and federal law and weapons handling. Illinois law sets no statewide written exam: the State's required test is a 30-round live-fire exercise at 5, 7 and 10 yards with at least 70 percent hits, and any written test is the instructor's own.",

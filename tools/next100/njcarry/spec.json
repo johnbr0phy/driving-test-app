@@ -1,0 +1,271 @@
+{
+  "id": "njcarry",
+  "stateCode": "NJCARRY",
+  "idBase": "auto",
+  "slug": "/new-jersey-carry-permit",
+  "landingPath": "/new-jersey-permit-to-carry-practice-test",
+  "bankFile": "data/new-jersey-carry-permit-questions.json",
+  "sourcesDir": "tools/next100/njcarry",
+  "name": "NJ Permit to Carry Practice Test",
+  "shortName": "NJ Permit to Carry",
+  "examLabel": "New Jersey permit to carry training",
+  "fullName": "New Jersey Permit to Carry a Handgun training: firearms safety, use of force and carry law",
+  "questionIdPrefix": "NJCARRY-",
+  "icon": "shield",
+  "passPct": 80,
+  "blueprintComment": "N.J.S.A. 2C:58-4(g) as amended by P.L.2022, c.131 (read on pub.njleg.gov 2026-12-03) requires an online course, in-person classroom instruction and target training, including training on justification in the use of deadly force developed with the Police Training Commission. The State Police publish the interim curriculum as three documents: the Firearms Safety and Awareness slides, the Use of Force Interim Training for Private Citizen Concealed Carry (revised 9/15/23) and the CCARE range protocol (9/15/23). New Jersey sets no written exam and publishes no weights, so the split is this bank's: safety rules and handgun basics 8, safe storage and transport 4, use of force principles and force options 9, self-defense, defense of others and property 9, carry rules and the permit 8, police encounters and after an incident 3, sensitive places 9. Use of force gets the most room because it is the classroom block the statute names. The 80% pass mark mirrors the CCARE range standard of 40 hits in 50 rounds.",
+  "categories": [
+    {
+      "key": "njcSafety",
+      "label": "Safety Rules & Handgun Basics",
+      "perTest": 8,
+      "segment": "SAF"
+    },
+    {
+      "key": "njcStorage",
+      "label": "Safe Storage & Transport",
+      "perTest": 4,
+      "segment": "STO"
+    },
+    {
+      "key": "njcForce",
+      "label": "Use of Force Principles & Force Options",
+      "perTest": 9,
+      "segment": "FRC"
+    },
+    {
+      "key": "njcDefense",
+      "label": "Self-Defense, Others & Property",
+      "perTest": 9,
+      "segment": "DEF"
+    },
+    {
+      "key": "njcCarry",
+      "label": "Carry Rules & the Permit",
+      "perTest": 8,
+      "segment": "CRY"
+    },
+    {
+      "key": "njcPolice",
+      "label": "Police Encounters & After an Incident",
+      "perTest": 3,
+      "segment": "POL"
+    },
+    {
+      "key": "njcPlaces",
+      "label": "Sensitive Places",
+      "perTest": 9,
+      "segment": "SEN"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Firearm Safety, Handguns & Storage",
+      "categories": [
+        "njcSafety",
+        "njcStorage"
+      ]
+    },
+    {
+      "name": "Use of Force Principles",
+      "categories": [
+        "njcForce"
+      ]
+    },
+    {
+      "name": "Self-Defense, Others & Property",
+      "categories": [
+        "njcDefense"
+      ]
+    },
+    {
+      "name": "Carry Rules, Permit & Police Stops",
+      "categories": [
+        "njcCarry",
+        "njcPolice"
+      ]
+    },
+    {
+      "name": "Sensitive Places",
+      "categories": [
+        "njcPlaces"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your New Jersey permit to carry progress and track every question you miss",
+    "trainingSub": "Five sets that follow the training New Jersey requires for a permit to carry a handgun: firearm safety and storage, when force is justified, the safe carry rules, police stops and the places a permit does not cover. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the New Jersey carry training topics, 80% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Firearm Safety, Handguns & Storage.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck with your carry training and range day."
+    ],
+    "sourceLine": "Based on N.J.S.A. 2C:58-4 to 2C:58-4.6 and the New Jersey State Police Firearms Safety and Awareness, Use of Force and CCARE training documents. Original questions; parts of the sensitive places law are in court, so check the State Police page for the current list. Not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 48,
+    "saturation": 45,
+    "lightness": 10,
+    "comment": "New Jersey Permit to Carry theme (US): dark holster brass"
+  },
+  "mascot": "security",
+  "catalog": {
+    "blurb": "Practice for the classroom side of New Jersey permit to carry training: the four firearm safety rules, making a handgun safe, safe storage, when force and deadly force are justified under Chapter 3 of the Criminal Code, the duty to retreat, the holster and safe carry rules, what to do when police stop you and the sensitive places where a permit does not apply.",
+    "org": "New Jersey State Police · Permit to Carry a Handgun training",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "nj carry permit test new jersey permit to carry training nj concealed carry test nj ccw test new jersey concealed carry class nj ptc test nj permit to carry a handgun use of force training ccare qualification nj concealed carry practice questions nj sensitive places nj handgun carry permit class njsp carry permit training new jersey ccw permit test",
+    "searchCases": [
+      [
+        "nj carry permit test",
+        "US"
+      ],
+      [
+        "new jersey permit to carry training",
+        "US"
+      ],
+      [
+        "nj concealed carry test",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "a New Jersey permit to carry class",
+  "facts": {
+    "answer": "New Jersey requires training before it issues a Permit to Carry a Handgun: an online review of the State Police Firearms Safety and Awareness material, classroom instruction on the use of force from a certified firearms instructor, and the CCARE range qualification. The State sets no written exam. The scored part is the range: 50 rounds at an FBI type Q target from 3, 5, 7, 10 and 15 yards, with at least 40 hits, which is 80 percent.",
+    "rows": [
+      {
+        "label": "Training parts",
+        "value": "Online course, in-person classroom instruction and target training"
+      },
+      {
+        "label": "Classroom topic",
+        "value": "Use of force and justification for deadly force under State law"
+      },
+      {
+        "label": "Written test",
+        "value": "None set by the State; instructors may give their own"
+      },
+      {
+        "label": "Range qualification",
+        "value": "CCARE: 50 rounds at an FBI type Q target from 3, 5, 7, 10 and 15 yards"
+      },
+      {
+        "label": "Range pass mark",
+        "value": "80%: at least 40 of 50 shots inside the silhouette, with safe handling throughout"
+      },
+      {
+        "label": "Permit term",
+        "value": "2 years"
+      }
+    ],
+    "basedOn": "N.J.S.A. 2C:58-4 as amended by P.L.2022, c.131, the State Police CCARE protocol of September 2023 and the State Police Concealed Carry Facts and FAQs, checked December 2026",
+    "source": {
+      "name": "New Jersey State Police: Apply for a Concealed Carry Permit / Forms",
+      "url": "https://njsp.njoag.gov/concealed-carry-permit/"
+    }
+  },
+  "landing": {
+    "title": "Free New Jersey Permit to Carry Practice Test 2026 - NJ Carry Class Prep",
+    "metaDescription": "NJ permit to carry practice test: 200 original questions on use of force, the duty to retreat, safe carry rules, sensitive places and firearm safety. Start free.",
+    "description": "Practice for the classroom side of New Jersey permit to carry training: 200 original questions on the State Police Firearms Safety and Awareness material, the Use of Force training for private citizens, the safe carry rules of N.J.S.A. 2C:58-4.4, what to do when police stop you and the sensitive places of N.J.S.A. 2C:58-4.6. Four 50-question tests with an explanation on every question.",
+    "keywords": "NJ carry permit test, New Jersey permit to carry training, NJ concealed carry test, NJ CCW practice test, New Jersey use of force training, NJ sensitive places, CCARE qualification, NJ permit to carry a handgun 2026",
+    "currency": "USD",
+    "subtitle": "200 New Jersey carry questions on use of force, safe carry rules, sensitive places and firearm safety. Free to start, no account needed.",
+    "featureList": [
+      "200 New Jersey permit to carry practice questions",
+      "4 practice tests of 50 questions with an 80% pass mark",
+      "Use of force, safe carry rules and sensitive places",
+      "5 training sets by topic",
+      "Instant feedback with the statute or State Police document behind each answer"
+    ],
+    "howTrain": "Five training sets by topic, from Firearm Safety, Handguns & Storage to Sensitive Places. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every training topic, with an 80% pass mark that mirrors the CCARE range standard and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on New Jersey's Required Carry Training",
+    "blueprintIntro": "N.J.S.A. 2C:58-4 requires an online course, classroom instruction and target training, and names one classroom subject: justification in the use of deadly force. The State Police publish the material instructors teach from, and the State sets no weights, so the practice tests here give the most room to use of force and to the carry rules and sensitive places that decide whether a permit holder stays within the law.",
+    "contentAreas": [
+      {
+        "name": "Firearms safety rules and handgun basics",
+        "weight": "8 of 50 here"
+      },
+      {
+        "name": "Safe storage at home and in a vehicle",
+        "weight": "4 of 50 here"
+      },
+      {
+        "name": "Use of force: reasonable belief, imminent danger and force options",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Self-defense, defense of others, property and crime prevention",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Safe carry rules, holsters and the permit",
+        "weight": "8 of 50 here"
+      },
+      {
+        "name": "Police encounters and reporting",
+        "weight": "3 of 50 here"
+      },
+      {
+        "name": "Sensitive places where carrying is prohibited",
+        "weight": "9 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Prepare for New Jersey Carry Training",
+    "studyTips": [
+      {
+        "title": "Learn the use of force rules as a chain",
+        "body": "Reasonable belief, imminent danger, then the least force that works. The State Police training calls deadly force the absolute last resort, and it adds a duty to retreat when you know you can do so in complete safety. Work through each link until you can explain it in your own words."
+      },
+      {
+        "title": "Know the safe carry rules cold",
+        "body": "N.J.S.A. 2C:58-4.4 is short: no alcohol, cannabis or controlled substances, a holster that covers the trigger, no more than two firearms, no unjustified display, and tell an officer at once when you are stopped. Each one is a crime to break, so learn the list rather than the gist."
+      },
+      {
+        "title": "Treat sensitive places as a list",
+        "body": "Section 2C:58-4.6 names the places a permit does not cover, from schools and courthouses to bars, casinos and health care facilities, and it covers their grounds and parking areas too. Learn the list and the parking lot rules, then check the State Police page, because parts of this law are still in court."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest topic before you sit in class or head to the range."
+      }
+    ],
+    "faqHeading": "New Jersey Permit to Carry Training Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there a written test for a New Jersey permit to carry?",
+        "a": "New Jersey law does not set one. N.J.S.A. 2C:58-4 requires an online course, in-person classroom instruction and target training with a certified firearms instructor. The scored part is the CCARE range qualification. Many instructors add their own written quiz on the classroom material, which is what these questions prepare you for."
+      },
+      {
+        "q": "What is the CCARE qualification?",
+        "a": "CCARE is the Civilian Carry Assessment and Range Evaluation, the range protocol the Attorney General and State Police issued on September 15, 2023. You fire 50 rounds at an FBI type Q target, drawing from a concealed holster, in strings of five rounds from 3, 5, 7, 10 and 15 yards. Passing takes at least 40 shots inside the silhouette, which is 80 percent, and safe handling throughout."
+      },
+      {
+        "q": "What does the classroom training cover?",
+        "a": "The State Police Use of Force Interim Training for Private Citizen Concealed Carry: reasonable belief, imminent danger, the force options, self-defense and the duty to retreat, defense of others, defense of property, what to do when police arrive and reporting the use of deadly force. Applicants also review the Firearms Safety and Awareness material, which covers the safety rules, handgun basics, home storage and the main carry statutes."
+      },
+      {
+        "q": "How long does the training stay valid?",
+        "a": "The State Police say a qualification can be used for two consecutive permits, one application and one renewal, with no gap between them. A permit lasts two years, and a renewal can be filed up to four months before it expires."
+      },
+      {
+        "q": "Are the sensitive places rules settled?",
+        "a": "Not fully. N.J.S.A. 2C:58-4.6 has been challenged in federal court since 2023, and the State Police page marks the parts that are not being enforced. The questions here cover only the listed places the State Police show as enforceable as of December 2025, and leave out the parts in dispute. Check the State Police concealed carry page before you carry anywhere new."
+      },
+      {
+        "q": "Are these the questions my instructor will ask?",
+        "a": "No. Every question here is written by Tigertest from the statutes and the State Police training documents, so it covers the same material without copying any instructor's quiz. Tigertest is not affiliated with the New Jersey State Police, and nothing here is legal advice."
+      }
+    ],
+    "ctaHeading": "Ready for Your New Jersey Carry Class?",
+    "ctaText": "Start for free. No account required. 200 questions on safety, use of force, carry rules and sensitive places.",
+    "teachClass": "a New Jersey permit to carry class",
+    "teachWhat": "class topics"
+  }
+}

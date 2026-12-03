@@ -1,0 +1,277 @@
+{
+  "id": "ilccl",
+  "stateCode": "ILCCL",
+  "idBase": "auto",
+  "slug": "/illinois-ccl",
+  "landingPath": "/illinois-concealed-carry-practice-test",
+  "bankFile": "data/illinois-ccl-questions.json",
+  "sourcesDir": "tools/next100/ilccl",
+  "name": "Illinois Concealed Carry Practice Test",
+  "shortName": "Illinois Concealed Carry",
+  "examLabel": "Illinois concealed carry course test",
+  "fullName": "Illinois Concealed Carry License (CCL) 16-hour course knowledge test",
+  "questionIdPrefix": "ILCCL-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "Firearm Concealed Carry Act, 430 ILCS 66/75(b), and 20 Ill. Adm. Code 1231.10 and 1231.40(d) (read on ilga.gov 2026-12-03): the 16-hour course covers five blocks, firearms safety, basic principles of marksmanship, care, cleaning, loading and unloading, State and federal law with lawful interaction with law enforcement, and weapons handling. The rule's minimum hours are 1, 1, 1, 2 and 1, to be adjusted upward by the instructor, while the State Police FAQ lists 2, 3, 3, 4 and 4, so no fixed weights exist and the split is this bank's: safety 8, marksmanship 6, care and loading 7, weapons handling 6, and the law block 23, divided into carrying and prohibited areas 9, use of force 6, license, FOID and transport rules 5 and interaction with law enforcement 3. The law block gets the most room because Section 75 makes it and the range the two parts no prior training can replace. Illinois sets no written exam or written pass mark; 70% mirrors the live-fire standard in Section 75(e).",
+  "categories": [
+    {
+      "key": "ilcclSafety",
+      "label": "Firearm Safety & Storage",
+      "perTest": 8,
+      "segment": "SAF"
+    },
+    {
+      "key": "ilcclMarks",
+      "label": "Marksmanship Basics",
+      "perTest": 6,
+      "segment": "MRK"
+    },
+    {
+      "key": "ilcclCare",
+      "label": "Handgun Care, Loading & Ammunition",
+      "perTest": 7,
+      "segment": "CAR"
+    },
+    {
+      "key": "ilcclCarry",
+      "label": "Carrying & Prohibited Areas",
+      "perTest": 9,
+      "segment": "CRY"
+    },
+    {
+      "key": "ilcclForce",
+      "label": "Use of Force",
+      "perTest": 6,
+      "segment": "FRC"
+    },
+    {
+      "key": "ilcclLicense",
+      "label": "License, FOID & Transport Rules",
+      "perTest": 5,
+      "segment": "LIC"
+    },
+    {
+      "key": "ilcclPolice",
+      "label": "Interaction with Law Enforcement",
+      "perTest": 3,
+      "segment": "POL"
+    },
+    {
+      "key": "ilcclHandling",
+      "label": "Weapons Handling & Concealment",
+      "perTest": 6,
+      "segment": "HND"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Firearm Safety & Handgun Care",
+      "categories": [
+        "ilcclSafety",
+        "ilcclCare"
+      ]
+    },
+    {
+      "name": "Marksmanship & Weapons Handling",
+      "categories": [
+        "ilcclMarks",
+        "ilcclHandling"
+      ]
+    },
+    {
+      "name": "Carrying, Prohibited Areas & Police Stops",
+      "categories": [
+        "ilcclCarry",
+        "ilcclPolice"
+      ]
+    },
+    {
+      "name": "Use of Force & License Rules",
+      "categories": [
+        "ilcclForce",
+        "ilcclLicense"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Illinois concealed carry progress and track every question you miss",
+    "trainingSub": "Four sets that follow the five blocks Illinois sets for the 16-hour concealed carry course: firearm safety, marksmanship, handgun care, weapons handling and the law, from prohibited areas to use of force. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the five course blocks, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Firearm Safety & Handgun Care.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your concealed carry class."
+    ],
+    "sourceLine": "Based on the Illinois Firearm Concealed Carry Act, 20 Ill. Adm. Code 1231, Criminal Code Articles 7 and 24, and government handgun safety manuals. Original questions; this is study help, not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 218,
+    "saturation": 35,
+    "lightness": 10,
+    "comment": "Illinois Concealed Carry theme (US): deep trooper navy"
+  },
+  "mascot": "security",
+  "catalog": {
+    "blurb": "Practice for the classroom side of the Illinois 16-hour concealed carry course: the four safety rules and safe storage, marksmanship basics, handgun care and loading, holsters and concealment, the prohibited areas in Section 65, the parking lot rule, use of force under Criminal Code Article 7, what to do in a traffic stop and the rules of the license and FOID card.",
+    "org": "Illinois State Police · Firearm Concealed Carry Act",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "illinois ccl test illinois concealed carry class test illinois concealed carry license test illinois ccw test illinois ccl practice questions 16 hour concealed carry class illinois ccl written test illinois concealed carry exam isp ccl training illinois ccl renewal class 430 ilcs 66 prohibited areas illinois foid and ccl",
+    "searchCases": [
+      [
+        "illinois ccl test",
+        "US"
+      ],
+      [
+        "illinois concealed carry class test",
+        "US"
+      ],
+      [
+        "illinois ccw test",
+        "US"
+      ]
+    ]
+  },
+  "teacherLed": "an Illinois concealed carry class",
+  "facts": {
+    "answer": "An Illinois Concealed Carry License needs 16 hours of training from an instructor approved by the Illinois State Police, covering firearm safety, marksmanship, handgun care, State and federal law and weapons handling. Illinois law sets no statewide written exam: the State's required test is a 30-round live-fire exercise at 5, 7 and 10 yards with at least 70 percent hits, and any written test is the instructor's own.",
+    "rows": [
+      {
+        "label": "Training",
+        "value": "16 hours, classroom and range, with an approved instructor"
+      },
+      {
+        "label": "Course blocks",
+        "value": "Firearm safety, marksmanship, care and loading, State and federal law, weapons handling"
+      },
+      {
+        "label": "Written test",
+        "value": "None set by the State; instructors may give their own"
+      },
+      {
+        "label": "Live fire",
+        "value": "30 rounds at a B-27 target: 10 each from 5, 7 and 10 yards"
+      },
+      {
+        "label": "Live-fire pass mark",
+        "value": "70% of rounds on target"
+      },
+      {
+        "label": "Renewal training",
+        "value": "3 hours"
+      }
+    ],
+    "basedOn": "Section 75 of the Firearm Concealed Carry Act (430 ILCS 66/75), 20 Ill. Adm. Code 1231.40 and the Illinois State Police CCL FAQ, checked December 2026",
+    "source": {
+      "name": "Illinois State Police: Concealed Carry License FAQ",
+      "url": "https://isp.illinois.gov/Foid/CclFaq"
+    }
+  },
+  "landing": {
+    "title": "Free Illinois Concealed Carry Practice Test 2026 - CCL Class Prep",
+    "metaDescription": "Illinois CCL practice test: 200 original questions on prohibited areas, use of force, traffic stops, firearm safety, handgun care and marksmanship. Start free.",
+    "description": "Practice for the classroom side of the Illinois 16-hour concealed carry course: 200 original questions on the five blocks Illinois sets for Concealed Carry License training, covering the four basic safety rules and safe storage, marksmanship basics, handgun care, loading and ammunition, holsters and concealment, the prohibited areas of Section 65 and the parking lot rule, use of force under Criminal Code Article 7, interaction with law enforcement and the rules of the license and FOID card. Four 50-question tests with an explanation on every question.",
+    "keywords": "Illinois CCL practice test, Illinois concealed carry test, Illinois concealed carry class test, Illinois CCW test questions, Illinois CCL written test, 16 hour concealed carry class Illinois, Illinois prohibited areas concealed carry, Illinois CCL 2026",
+    "currency": "USD",
+    "subtitle": "200 Illinois concealed carry questions on carry law, use of force, safety and handgun basics. Free to start, no account needed.",
+    "featureList": [
+      "200 Illinois concealed carry practice questions",
+      "4 practice tests of 50 questions with a 70% pass mark",
+      "All five blocks Illinois sets for the 16-hour course",
+      "4 training sets by topic",
+      "Instant feedback with the statute or manual behind each answer"
+    ],
+    "howTrain": "Four training sets by topic, from Firearm Safety & Handgun Care to Use of Force & License Rules. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix all five course blocks, with a 70% pass mark that mirrors the State's live-fire standard and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Five Blocks of the Illinois Course",
+    "blueprintIntro": "Section 75 of the Firearm Concealed Carry Act and the State Police rules list what every 16-hour course must teach. The rules set only minimum hours for each block, and instructors add time where a class needs it, so the practice tests here give the most room to the law: where you may not carry, when force is justified, what to do in a traffic stop and the rules of the license.",
+    "contentAreas": [
+      {
+        "name": "Firearms safety: the four basic rules and home, vehicle and public storage",
+        "weight": "8 of 50 here"
+      },
+      {
+        "name": "Basic principles of marksmanship",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "Care, cleaning, loading and unloading of a concealable firearm",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "State and federal law: carrying and prohibited areas",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "State and federal law: use of force",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "State and federal law: license, FOID and transport rules",
+        "weight": "5 of 50 here"
+      },
+      {
+        "name": "Lawful interaction with law enforcement",
+        "weight": "3 of 50 here"
+      },
+      {
+        "name": "Weapons handling: handgun fundamentals and concealment",
+        "weight": "6 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Illinois Concealed Carry Course",
+    "studyTips": [
+      {
+        "title": "Learn the prohibited areas as a list",
+        "body": "Section 65 names the places a license does not cover: schools, government buildings, public transit, hospitals, parks, colleges, stadiums, libraries, airports and more. Learn the list, then learn its exceptions, such as the parking lot rule and walking through a permitted event to reach your car."
+      },
+      {
+        "title": "Separate ordinary force from deadly force",
+        "body": "Article 7 of the Criminal Code allows ordinary force against imminent unlawful force, but deadly force only to prevent imminent death, great bodily harm or a forcible felony. Notice how the rule changes for a dwelling and for other property, and what a person who started the fight gives up."
+      },
+      {
+        "title": "Know what the law asks in a traffic stop",
+        "body": "Illinois ties your duties to the officer's request: disclose that you are carrying or hand over the license, say where the firearm is, and let the officer secure it for the stop. Passengers with a license have the same duties."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest topic before you sit in class. The range still needs live practice with an instructor, which no question bank replaces."
+      }
+    ],
+    "faqHeading": "Illinois Concealed Carry Course Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there a written test for the Illinois Concealed Carry License?",
+        "a": "Illinois law does not set one. Section 75 of the Firearm Concealed Carry Act requires 16 hours of approved training and a live-fire exercise, and a certificate is refused to a student who ignores the instructor's orders, handles a firearm dangerously or hits the target with fewer than 70 percent of the rounds. Many instructors add their own written quiz on the classroom material, which is what these questions prepare you for."
+      },
+      {
+        "q": "What does the 16-hour Illinois concealed carry course cover?",
+        "a": "Five blocks: firearms safety, the basic principles of marksmanship, care, cleaning, loading and unloading of a concealable firearm, all applicable State and federal laws on owning, storing, carrying and transporting a firearm with lawful interaction with law enforcement, and weapons handling. The State Police rules add detail, such as the four basic handling safety rules and instruction on the whole Act with emphasis on Sections 10(h) and 65."
+      },
+      {
+        "q": "What is the Illinois live-fire qualification?",
+        "a": "A minimum of 30 rounds with a concealable firearm at a B-27 silhouette target: 10 rounds from 5 yards, 10 from 7 yards and 10 from 10 yards. A student must hit the scoring area with at least 70 percent of the rounds fired, and the instructor certifies the result."
+      },
+      {
+        "q": "Can I get credit for earlier training?",
+        "a": "Yes, up to 8 of the 16 hours. Active, retired and honorably discharged members of the United States Armed Forces are credited with 8 hours, and the State Police keep a list of other approved courses. The remaining hours must still cover the law block and the range qualification."
+      },
+      {
+        "q": "How much training do I need to renew?",
+        "a": "Three hours. The State Police rules call for two hours on updates to the law and lawful interaction with law enforcement and one hour that includes the same 30-round live-fire qualification."
+      },
+      {
+        "q": "Are these the questions my instructor will ask?",
+        "a": "No. Every question here is written by Tigertest from the Firearm Concealed Carry Act, the State Police rules, the Criminal Code and government handgun safety manuals. Each instructor writes any classroom quiz, so wording and emphasis will differ. Tigertest is not affiliated with the Illinois State Police, and this is study help, not legal advice."
+      }
+    ],
+    "ctaHeading": "Ready for Your Concealed Carry Class?",
+    "ctaText": "Start for free. No account required. 200 questions across all five blocks of the Illinois course.",
+    "teachClass": "a concealed carry class",
+    "teachWhat": "course blocks"
+  }
+}

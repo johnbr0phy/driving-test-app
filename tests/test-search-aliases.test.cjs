@@ -7,6 +7,18 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["massachusetts ltc test", "US", "maltc"],
+  ["ma basic firearms safety course test", "US", "maltc"],
+  ["massachusetts license to carry exam", "US", "maltc"],
+  ["nj carry permit test", "US", "njcarry"],
+  ["new jersey permit to carry training", "US", "njcarry"],
+  ["nj concealed carry test", "US", "njcarry"],
+  ["illinois ccl test", "US", "ilccl"],
+  ["illinois concealed carry class test", "US", "ilccl"],
+  ["illinois ccw test", "US", "ilccl"],
+  ["california ccw test", "US", "caccw"],
+  ["ccw class written test california", "US", "caccw"],
+  ["california concealed carry exam", "US", "caccw"],
   ["texas ltc test", "US", "txltc"],
   ["texas license to carry exam", "US", "txltc"],
   ["texas chl test", "US", "txltc"],

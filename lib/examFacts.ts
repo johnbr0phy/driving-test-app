@@ -44,6 +44,60 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  maltc: {
+    answer:
+      "The Massachusetts Basic Firearms Safety (BFS) course exam is the written test at the end of the safety course that every new License to Carry or Firearm Identification Card applicant must complete under M.G.L. chapter 140 section 131P. A State Police certified instructor gives it. The State Police told instructors in February 2026 to use a 25-question multiple-choice exam covering each course topic, and its proposed regulation sets a passing score of 70.",
+    rows: [
+      { label: "Who gives it", value: "A State Police certified Basic Firearms Safety instructor" },
+      { label: "Questions", value: "At least 25 multiple choice (State Police notice, February 2026; proposed 515 CMR 3.03)" },
+      { label: "Pass mark", value: "70 or higher (proposed 515 CMR 3.03)" },
+      { label: "Topics", value: "Safe handling and storage, childproofing, firearms law, operation, suicide prevention, use of force, disengagement" },
+      { label: "Also required", value: "Live firearms training, once the State Police regulation is in force" },
+    ],
+    basedOn: "M.G.L. chapter 140 section 131P, the State Police Basic Firearms Safety curriculum notice of February 24, 2026 and the proposed 515 CMR 3.00, checked December 2026",
+    source: { name: "Mass.gov: Firearms Safety Instructors Certification Program", url: "https://www.mass.gov/info-details/firearms-safety-instructors-certification-program" },
+  },
+  njcarry: {
+    answer:
+      "New Jersey requires training before it issues a Permit to Carry a Handgun: an online review of the State Police Firearms Safety and Awareness material, classroom instruction on the use of force from a certified firearms instructor, and the CCARE range qualification. The State sets no written exam. The scored part is the range: 50 rounds at an FBI type Q target from 3, 5, 7, 10 and 15 yards, with at least 40 hits, which is 80 percent.",
+    rows: [
+      { label: "Training parts", value: "Online course, in-person classroom instruction and target training" },
+      { label: "Classroom topic", value: "Use of force and justification for deadly force under State law" },
+      { label: "Written test", value: "None set by the State; instructors may give their own" },
+      { label: "Range qualification", value: "CCARE: 50 rounds at an FBI type Q target from 3, 5, 7, 10 and 15 yards" },
+      { label: "Range pass mark", value: "80%: at least 40 of 50 shots inside the silhouette, with safe handling throughout" },
+      { label: "Permit term", value: "2 years" },
+    ],
+    basedOn: "N.J.S.A. 2C:58-4 as amended by P.L.2022, c.131, the State Police CCARE protocol of September 2023 and the State Police Concealed Carry Facts and FAQs, checked December 2026",
+    source: { name: "New Jersey State Police: Apply for a Concealed Carry Permit / Forms", url: "https://njsp.njoag.gov/concealed-carry-permit/" },
+  },
+  ilccl: {
+    answer:
+      "An Illinois Concealed Carry License needs 16 hours of training from an instructor approved by the Illinois State Police, covering firearm safety, marksmanship, handgun care, State and federal law and weapons handling. Illinois law sets no statewide written exam: the State's required test is a 30-round live-fire exercise at 5, 7 and 10 yards with at least 70 percent hits, and any written test is the instructor's own.",
+    rows: [
+      { label: "Training", value: "16 hours, classroom and range, with an approved instructor" },
+      { label: "Course blocks", value: "Firearm safety, marksmanship, care and loading, State and federal law, weapons handling" },
+      { label: "Written test", value: "None set by the State; instructors may give their own" },
+      { label: "Live fire", value: "30 rounds at a B-27 target: 10 each from 5, 7 and 10 yards" },
+      { label: "Live-fire pass mark", value: "70% of rounds on target" },
+      { label: "Renewal training", value: "3 hours" },
+    ],
+    basedOn: "Section 75 of the Firearm Concealed Carry Act (430 ILCS 66/75), 20 Ill. Adm. Code 1231.40 and the Illinois State Police CCL FAQ, checked December 2026",
+    source: { name: "Illinois State Police: Concealed Carry License FAQ", url: "https://isp.illinois.gov/Foid/CclFaq" },
+  },
+  caccw: {
+    answer:
+      "The California CCW course written exam is the test every applicant for a license to carry a concealed firearm takes during the required course of training, given by a DOJ certified CCW instructor. Penal Code 26165 sets a course of at least 16 hours for new applicants and at least 8 hours for renewals, lists the topics, and requires a written examination and live-fire exercises. California sets no statewide question count or pass mark, so each course writes its own exam.",
+    rows: [
+      { label: "Who gives it", value: "A DOJ certified CCW instructor, in a course accepted by your sheriff or police chief" },
+      { label: "Topics", value: "Safety, handling, shooting, storage, transport, where you may carry, use of a firearm and lethal force, mental health" },
+      { label: "Course length", value: "At least 16 hours for a new license, at least 8 hours for a renewal" },
+      { label: "Pass mark", value: "Not set statewide; your course sets it" },
+      { label: "Also required", value: "Live-fire exercises with each firearm to be listed on the license" },
+    ],
+    basedOn: "California Penal Code 26165 and the California DOJ CCW regulations (Title 11, sections 4400 to 4440), checked December 2026",
+    source: { name: "California DOJ: CCW Program DOJ Certified Instructor information", url: "https://oag.ca.gov/firearms/ccwcert" },
+  },
   txltc: {
     answer:
       "The Texas License to Carry written exam is the written section of the handgun proficiency examination that every LTC applicant takes after the four to six hour classroom course, given by a DPS-certified instructor or an approved online course provider. Texas law sets four subjects: weapons and deadly force law, handgun use and safety, nonviolent dispute resolution, and safe storage. An applicant needs at least 70 percent on both the written exam and the shooting demonstration.",

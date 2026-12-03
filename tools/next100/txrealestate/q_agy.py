@@ -57,7 +57,7 @@ Q = [
  "No, the Act excepts that meeting", ["Yes, at the first meeting", "Yes, unless the other broker waives it", "No, if she mails it within 3 days"],
  "The notice is not required when the license holder meets with a party she knows is represented by another license holder.", ACT + "1101.558(c)(2)"),
 ("What must a listing broker do, at a minimum, for a seller client under the License Act?",
- "Answer questions and present any offer", ["Hold open houses and advertise", "Attend the closing and inspection", "Advise on title and deed wording"],
+ "Answer questions and present any offer", ["Return calls and report each showing", "Suggest a price and review any offer", "Send updates and attend the closing"],
  "A broker who represents a party must at least answer the party's questions and present any offer to or from the party, and pass on material information.", ACT + "1101.557(b)"),
 ("A buyer's agent wants to deliver an offer straight to a seller who has an exclusive listing broker. What makes that lawful?",
  "The listing broker's consent", ["The seller asks for it by phone", "The listing has under 30 days left", "The buyer's agent discloses her role"],

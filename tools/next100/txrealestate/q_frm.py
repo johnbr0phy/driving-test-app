@@ -74,7 +74,7 @@ Q = [
  "Prorated through the closing date", ["Paid in full by the seller", "Paid in full by the buyer", "Prorated through the Effective Date"],
  "Taxes for the current year, interest, rents and regular association dues are prorated through the Closing Date.", F + "13"),
 ("A buyer's loan is denied and she terminates under the Third Party Financing Addendum. What must her notice include?",
- "The lender's stated reasons", ["A second lender's denial letter", "Her last two pay stubs", "A new offer at a lower price"],
+ "The lender's stated reasons", ["The lender's credit report on her", "A copy of her loan application", "Her sworn statement of the denial"],
  "A buyer who terminates for lack of buyer approval must deliver a copy of the lender's written statement setting out the reasons for the determination.", "Forms: TREC 40-11 Third Party Financing Addendum para. 2A"),
 ("Under the back-up contract addendum, when does the back-up contract's Effective Date change?",
  "On notice that the first contract ended", ["When the back-up buyer pays the option fee", "When both back-up parties initial it", "On the first contract's closing date"],

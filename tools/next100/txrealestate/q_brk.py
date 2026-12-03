@@ -28,7 +28,7 @@ Q = [
  "The first three times a sales agent performs a type of brokerage activity, the broker must require coaching and assistance from an experienced, competent license holder.", RULE + "535.2(i)(5)"),
 ("A sponsored sales agent emails her broker a question about a contract. How soon must the broker or delegated supervisor respond?",
  "Within two calendar days", ["Within one working day", "Within three calendar days", "Before the next closing"],
- "A broker or delegated supervisor must respond to sponsored sales agents within two calendar days.", RULE + "535.2(j)"),
+ "A broker or delegated supervisor must respond to sponsored sales agents within two calendar days. Three calendar days is the limit for passing on mail from the commission.", RULE + "535.2(j)"),
 ("TREC mails a notice for a sales agent to her sponsoring broker. How soon must the broker deliver it to her?",
  "Within three calendar days", ["Within one calendar day", "Within ten calendar days", "By the agent's renewal date"],
  "A sponsoring broker or delegated supervisor must deliver TREC mail to sponsored sales agents within three calendar days after receipt.", RULE + "535.2(k), 535.21(b)"),

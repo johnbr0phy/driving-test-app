@@ -44,6 +44,22 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  txrealestate: {
+    answer:
+      "The Texas Real Estate Sales Agent exam is given by Pearson VUE for the Texas Real Estate Commission. It has a national portion of 85 questions (80 scored) and a Texas state law portion of 50 questions (40 scored), with 240 minutes for both. You need 56 of 80 national and 28 of 40 state, which is 70% on each. This practice test covers the state law portion.",
+    rows: [
+      { label: "Given by", value: "Pearson VUE for the Texas Real Estate Commission (TREC)" },
+      { label: "National portion", value: "85 questions (80 scored, 5 pretest), 150 minutes" },
+      { label: "Texas state portion", value: "50 questions (40 scored, 10 pretest), 90 minutes" },
+      { label: "Both portions together", value: "125 questions, 240 minutes" },
+      { label: "Pass mark", value: "56 of 80 national and 28 of 40 state (70% on each)" },
+      { label: "Retakes", value: "Retake only the portion you failed; after three failed attempts TREC requires more education" },
+      { label: "Time limit to pass", value: "One year from the date the license application is filed" },
+      { label: "This practice test", value: "The Texas state law portion, 50 questions per test" },
+    ],
+    basedOn: "Pearson VUE Texas Sales Agent State Law content outline (effective January 1, 2026), the Texas Real Estate License Act, TREC rules and TREC promulgated forms.",
+    source: { name: "Pearson VUE, Texas Real Estate Candidate Handbook and Content Outlines", url: "https://www.pearsonvue.com/us/en/tx/realestate.html" },
+  },
   carealestate: {
     answer:
       "The California real estate salesperson exam is the state licensing exam given by the Department of Real Estate (DRE). It has 150 multiple-choice questions with four choices each, a 3-hour time limit, and a pass mark of 70%. It is given on a computer at DRE exam centers in Fresno, La Palma, Oakland, Sacramento and San Diego. To qualify you must complete three college-level courses (Real Estate Principles, Real Estate Practice and one elective), and you must be 18 or older to be issued a license.",

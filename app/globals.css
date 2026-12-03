@@ -8783,6 +8783,20 @@
     --brand-gradient-to: 26 40% 96%;
   }
 
+  /* Texas Real Estate: deep bluebonnet indigo */
+  [data-theme="txrealestate"] {
+    --brand: 253 100% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 253 40% 96%;
+    --brand-hover: 253 100% 10%;
+    --brand-dark: 253 100% 8%;
+    --brand-darker: 253 95% 5%;
+    --brand-muted: 253 30% 68%;
+    --brand-border: 253 30% 80%;
+    --brand-border-light: 253 25% 90%;
+    --brand-gradient-to: 243 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8829,6 +8843,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="txrealestate"] {
+    --brand: 253 100% 50%;
+    --brand-hover: 253 100% 42%;
+    --brand-light: 253 40% 13%;
+    --brand-gradient-to: 243 40% 11%;
+    --brand-border-light: 253 25% 24%;
+    --brand-border: 253 30% 34%;
+    --brand-muted: 253 30% 45%;
+    --brand-dark: 253 100% 70%;
+    --brand-darker: 253 95% 78%;
   }
 
   .dark [data-theme="carealestate"] {

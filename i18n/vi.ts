@@ -239,6 +239,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    txreCommission: "Commission Duties & Powers",
+    txreLicensing: "Licensing",
+    txreConduct: "Ethics, Discipline & Practice of Law",
+    txreMoney: "Trust Money, Fees, Rebates & Advertising",
+    txreAgency: "Agency Disclosure, Intermediary & Client Duties",
+    txreBroker: "Broker-Agent Relationships & Assistants",
+    txreForms: "Promulgated Contracts & Addenda",
+    txreDisclosure: "Statute of Frauds & Seller Disclosure",
+    txreSpecial: "Special Topics",
     careProperty: "Property Ownership & Land Use Controls",
     careAgency: "Laws of Agency & Fiduciary Duties",
     careValuation: "Property Valuation & Financial Analysis",

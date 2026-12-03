@@ -11,7 +11,7 @@ Q = [
  "Name a designated broker", ["License every owner as a sales agent", "Post a surety bond with the commission", "Keep a trust account in a Texas bank"],
  "The entity must designate one of its managing officers as its broker, and that person must be an active individual broker in good standing.", ACT + "1101.355(a), (b)"),
 ("An LLC only receives one sales agent's commissions and is registered with TREC. What ownership lets it go without a broker license?",
- "At least 51% by that agent", ["100% by that agent", "At least 10% by the sponsoring broker", "Any share, if the broker consents"],
+ "At least 51% by that agent", ["At least 25% by that agent", "At least 10% by that agent", "At least 51% by the sponsoring broker"],
  "A registered LLC or S corporation that only receives a license holder's compensation needs no license if that license holder owns at least 51% of it.", ACT + "1101.355(d); " + RULE + "535.5(h)"),
 ("Besides brokers and sales agents, which license holders does TREC regulate under Occupations Code Chapter 1102?",
  "Real estate inspectors", ["Real estate appraisers", "Residential mortgage loan originators", "Title insurance escrow officers"],

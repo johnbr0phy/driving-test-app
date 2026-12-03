@@ -7,13 +7,15 @@ require('tsx/cjs');
 const { EXAM_VARIANTS } = require('../lib/exams.ts');
 const { STATE_FAMILIES, allStateLandings, stateVariantBySlug, stateExamFacts } = require('../lib/stateLandings.ts');
 
-// Notary states (CA, NY) have no state landing: the family landing serves them.
+// Every state version of a family has a landing, notary included (Dec 2026).
 const LANDED = EXAM_VARIANTS.filter((e) => STATE_FAMILIES.includes(e.variantOf));
 
 test('every state version has a unique landing that resolves back to it', () => {
   const pages = allStateLandings();
   assert.equal(pages.length, LANDED.length);
-  assert.deepEqual(EXAM_VARIANTS.filter((e) => !LANDED.includes(e)).map((e) => e.id).sort(), ['notary-ca', 'notary-ny']);
+  assert.deepEqual(EXAM_VARIANTS.filter((e) => !LANDED.includes(e)).map((e) => e.id), []);
+  assert.ok(pages.some((p) => p.path === '/notary-practice-test/california'));
+  assert.ok(pages.some((p) => p.path === '/notary-practice-test/new-york'));
   assert.equal(new Set(pages.map((p) => p.path)).size, pages.length);
   for (const { variant, path } of pages) {
     assert.match(path, /^\/[a-z-]+-practice-test\/[a-z-]+$/);
@@ -29,4 +31,6 @@ test('state facts are short rows keyed by a real state version', () => {
     assert.ok(f.rows.length > 0 && f.rows.every((r) => r.label && r.value.length <= 200), id);
   }
   assert.ok(stateExamFacts('realestate-tx').rows.length > 3);
+  assert.ok(stateExamFacts('notary-ca').rows.length > 3);
+  assert.ok(stateExamFacts('notary-ny').rows.length > 3);
 });

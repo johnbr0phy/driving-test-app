@@ -9,6 +9,7 @@ require('tsx/cjs');
 require('../lib/banks/realEstateStates.ts');
 require('../lib/banks/lifeHealthStates.ts');
 require('../lib/banks/propertyCasualtyStates.ts');
+require('../lib/banks/notaryStates.ts');
 const { EXAM_VARIANTS: ALL_VARIANTS } = require('../lib/exams.ts');
 const { STATE_FAMILIES } = require('../lib/stateLandings.ts');
 // Only families with state landings (notary states use the family landing).

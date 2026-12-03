@@ -12,6 +12,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 import {
   FAMILY_TERMS,
   STATE_FAMILIES,
+  STATE_ONLY_FAMILIES,
   StateFamily,
   stateExamFacts,
   stateLandingPath,
@@ -35,8 +36,36 @@ function pageCopy(variant: ExamConfig) {
   const title = `${state} ${terms.title} ${YEAR}`;
   const lengths = Array.from({ length: variant.statePracticeCount ?? 0 }, (_, i) => String(examTestLength(variant, i + 2)));
   const sizes = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(lengths);
-  const description = `${variant.questionsPerTest} ${state} ${terms.exam} practice questions with explanations, checked against ${state} law and weighted like the state exam. Free to start, no account needed.`;
-  const faqs = [
+  const stateOnly = STATE_ONLY_FAMILIES.has(family);
+  const bankSize = variant.testCount * variant.questionsPerTest;
+  const description = stateOnly
+    ? `${bankSize} ${state} ${terms.exam} practice questions with explanations, written from ${state}'s own notary law and weighted like the state exam. Free to start, no account needed.`
+    : `${variant.questionsPerTest} ${state} ${terms.exam} practice questions with explanations, checked against ${state} law and weighted like the state exam. Free to start, no account needed.`;
+  const familyName = getExamById(family)!.name;
+  const faqs = stateOnly
+    ? [
+        {
+          q: `How many questions are in the ${state} ${terms.exam} practice?`,
+          a: `${bankSize} original questions in ${variant.trainingSets.length} topic sets and ${variant.testCount} practice tests of ${variant.questionsPerTest} questions, each weighted like the ${state} exam's content areas.`,
+        },
+        {
+          q: `What score do I need on the ${state} practice test?`,
+          a: `Each practice test passes at ${variant.passPct} percent, the line Tigertest uses for ${state}. A practice score does not predict your result on the real exam, so use it to find the topics to drill.`,
+        },
+        {
+          q: `Does this cover ${state} notary law?`,
+          a: `Yes. Every question was written from ${state}'s own notary law and official study material. ${variant.copy.sourceLine}`,
+        },
+        {
+          q: `Is the ${state} ${terms.exam} practice free?`,
+          a: `It is free to start with no account. Test 1 and the first topic sets are free. Tigertest Premium opens the remaining locked tests and training steps with one payment.`,
+        },
+        {
+          q: `I am applying in another state. What should I use?`,
+          a: `Tigertest has ${stateVariants(family).length} state versions of the notary exam. For any other state, use the general ${familyName}, which covers the notary duties every state tests, then read your state's official handbook for its own figures.`,
+        },
+      ]
+    : [
     {
       q: `How many questions are in the ${state} practice exam?`,
       a: `The full-length exam has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. Each mixes national topics with ${state} law.`,
@@ -58,7 +87,7 @@ function pageCopy(variant: ExamConfig) {
       a: `Tigertest has ${stateVariants(family).length} state versions of this exam. For any other state, use the national practice, which covers the general portion that is the same wherever you test.`,
     },
   ];
-  return { family, terms, state, title, description, faqs };
+  return { family, terms, state, title, description, faqs, stateOnly, bankSize };
 }
 
 export function stateLandingMetadata(variant: ExamConfig): Metadata {
@@ -76,7 +105,7 @@ export function stateLandingMetadata(variant: ExamConfig): Metadata {
 }
 
 export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shots: { mobile: string; desktop: string } }) {
-  const { family, terms, state, title, description, faqs } = pageCopy(variant);
+  const { family, terms, state, title, description, faqs, stateOnly, bankSize } = pageCopy(variant);
   const familyExam = getExamById(family)!;
   const path = stateLandingPath(variant);
   const url = `${SITE_URL}${path}`;
@@ -137,7 +166,11 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
           <ExamLandingHero
             dashboardHref={dashboardHref}
             shortName={variant.shortName}
-            subtitle={`${variant.questionsPerTest} questions checked against ${state} law and weighted like the state exam. Free to start, no account needed.`}
+            subtitle={
+              stateOnly
+                ? `${bankSize} questions written from ${state} notary law and weighted like the state exam. Free to start, no account needed.`
+                : `${variant.questionsPerTest} questions checked against ${state} law and weighted like the state exam. Free to start, no account needed.`
+            }
             shots={shots}
             // A question on this state's own law, from the state version's free sets.
             tryFrom={{ examId: variant.id, mention: state }}
@@ -152,7 +185,9 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             The {state} {terms.exam} at a glance
           </h2>
           <p className="text-lg text-gray-700 dark:text-gray-200 mb-6">
-            Study national topics and {state} law in {variant.trainingSets.length} topic sets, then test yourself with the same questions.
+            {stateOnly
+              ? `Study ${state} notary law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`
+              : `Study national topics and ${state} law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`}
           </p>
           {facts && (
             <dl className="border-t border-gray-200 dark:border-gray-800">
@@ -200,7 +235,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
         </div>
         <div className="mt-6 bg-gray-50 dark:bg-gray-950 rounded-2xl p-6 border border-gray-200 dark:border-gray-800">
           <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">
-            Full-length practice exam: {variant.questionsPerTest} questions, {variant.passPct}% to pass
+            {stateOnly ? `Each of the ${variant.testCount} practice tests` : "Full-length practice exam"}: {variant.questionsPerTest} questions, {variant.passPct}% to pass
           </h3>
           <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-1 text-gray-600 dark:text-gray-300">
             {blueprint.map((b) => (
@@ -236,11 +271,13 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
       {/* Other states and the national practice */}
       <div className="bg-gray-50 dark:bg-gray-950 py-16">
         <div className="max-w-5xl mx-auto px-6">
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-50 mb-6">Other states and the national practice</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-50 mb-6">
+            {stateOnly ? "Other states and the general practice" : "Other states and the national practice"}
+          </h2>
           <ul className="flex flex-wrap gap-x-5 gap-y-2 text-brand-dark">
             <li>
               <Link href={familyExam.landingPath!} className="underline underline-offset-2 font-semibold">
-                {familyExam.name} (national)
+                {familyExam.name} ({stateOnly ? "general" : "national"})
               </Link>
             </li>
             {sameState.map((e) => (
@@ -259,8 +296,9 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             ))}
           </ul>
           <p className="text-sm text-gray-500 dark:text-gray-400 mt-6">
-            Practice only. Not affiliated with any state regulator, PSI, Pearson VUE or Prometric, and a practice score does
-            not predict your exam result.
+            Practice only. Not affiliated with{" "}
+            {stateOnly ? "any state agency or exam provider" : "any state regulator, PSI, Pearson VUE or Prometric"}, and a
+            practice score does not predict your exam result.
           </p>
         </div>
       </div>
@@ -272,7 +310,8 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             Ready for the {state} {terms.exam}?
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">
-            Start for free. No account required. {variant.questionsPerTest} questions checked against {state} law.
+            Start for free. No account required. {stateOnly ? bankSize : variant.questionsPerTest} questions{" "}
+            {stateOnly ? `written from ${state} notary law` : `checked against ${state} law`}.
           </p>
           <ExamLandingCTA dashboardHref={dashboardHref} />
         </div>

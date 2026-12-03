@@ -476,3 +476,4 @@ import "./ilccl";
 import "./njcarry";
 import "./maltc";
 import "./nyccw";
+import "./defisch";

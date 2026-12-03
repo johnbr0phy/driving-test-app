@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ilccl: {
+    answer:
+      "An Illinois Concealed Carry License needs 16 hours of training from an instructor approved by the Illinois State Police, covering firearm safety, marksmanship, handgun care, State and federal law and weapons handling. Illinois law sets no statewide written exam: the State's required test is a 30-round live-fire exercise at 5, 7 and 10 yards with at least 70 percent hits, and any written test is the instructor's own.",
+    rows: [
+      { label: "Training", value: "16 hours, classroom and range, with an approved instructor" },
+      { label: "Course blocks", value: "Firearm safety, marksmanship, care and loading, State and federal law, weapons handling" },
+      { label: "Written test", value: "None set by the State; instructors may give their own" },
+      { label: "Live fire", value: "30 rounds at a B-27 target: 10 each from 5, 7 and 10 yards" },
+      { label: "Live-fire pass mark", value: "70% of rounds on target" },
+      { label: "Renewal training", value: "3 hours" },
+    ],
+    basedOn: "Section 75 of the Firearm Concealed Carry Act (430 ILCS 66/75), 20 Ill. Adm. Code 1231.40 and the Illinois State Police CCL FAQ, checked December 2026",
+    source: { name: "Illinois State Police: Concealed Carry License FAQ", url: "https://isp.illinois.gov/Foid/CclFaq" },
+  },
   caccw: {
     answer:
       "The California CCW course written exam is the test every applicant for a license to carry a concealed firearm takes during the required course of training, given by a DOJ certified CCW instructor. Penal Code 26165 sets a course of at least 16 hours for new applicants and at least 8 hours for renewals, lists the topics, and requires a written examination and live-fire exercises. California sets no statewide question count or pass mark, so each course writes its own exam.",

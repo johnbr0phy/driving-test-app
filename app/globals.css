@@ -8769,6 +8769,20 @@
     --brand-gradient-to: 22 40% 96%;
   }
 
+  /* Illinois Concealed Carry theme (US): deep trooper navy */
+  [data-theme="ilccl"] {
+    --brand: 218 35% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 218 40% 96%;
+    --brand-hover: 218 35% 6%;
+    --brand-dark: 218 35% 5%;
+    --brand-darker: 218 30% 4%;
+    --brand-muted: 218 30% 68%;
+    --brand-border: 218 30% 80%;
+    --brand-border-light: 218 25% 90%;
+    --brand-gradient-to: 208 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8815,6 +8829,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ilccl"] {
+    --brand: 218 35% 50%;
+    --brand-hover: 218 35% 42%;
+    --brand-light: 218 40% 13%;
+    --brand-gradient-to: 208 40% 11%;
+    --brand-border-light: 218 25% 24%;
+    --brand-border: 218 30% 34%;
+    --brand-muted: 218 30% 45%;
+    --brand-dark: 218 35% 65%;
+    --brand-darker: 218 30% 78%;
   }
 
   .dark [data-theme="caccw"] {

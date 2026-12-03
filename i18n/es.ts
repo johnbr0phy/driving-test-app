@@ -239,6 +239,14 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ilcclSafety: "Firearm Safety & Storage",
+    ilcclMarks: "Marksmanship Basics",
+    ilcclCare: "Handgun Care, Loading & Ammunition",
+    ilcclCarry: "Carrying & Prohibited Areas",
+    ilcclForce: "Use of Force",
+    ilcclLicense: "License, FOID & Transport Rules",
+    ilcclPolice: "Interaction with Law Enforcement",
+    ilcclHandling: "Weapons Handling & Concealment",
     caccwSafety: "Firearm Safety, Handling & Shooting",
     caccwStorage: "Safe Storage & Children",
     caccwTransport: "Transport & Firearms in Vehicles",

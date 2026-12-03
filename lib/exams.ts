@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -2056,6 +2056,141 @@ const notary: ExamConfig = {
     analyticsKey: "notary",
   },
 };
+
+// Notary state versions (Dec 2026). California and New York test only their own
+// notary law, so each version is its own 200-question state bank with four
+// 50-question tests and topic sets (no national items, no full-length form:
+// statePracticeCount stays unset). Sources: tools/next100/canotary and
+// tools/next100/nynotary; docs/notary-state-sources/.
+const notaryCA: ExamConfig = {
+  id: "notary-ca",
+  variantOf: "notary",
+  jurisdiction: { code: "CA", name: "California" },
+  stateCode: "NOTARY_CA",
+  idBase: 61900,
+  slug: "/notary/ca",
+  landingPath: "/notary-practice-test",
+  name: "California Notary Practice Test",
+  shortName: "California Notary",
+  examLabel: "California Notary Public exam",
+  fullName: "California Notary Public examination (Secretary of State, given by CPS HR Consulting)",
+  questionIdPrefix: "CANOT-",
+  icon: "stamp",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // CPS HR Consulting Notary Exam Information page (cpshr.us, no revision date; checked 2026-12-02):
+  // 45 items in one hour, 40 scored plus 5 non-scored, scaled score of 70 to pass. Scored items:
+  // Administrative Procedures 5, Notarial Acts/Documentation 12, Identification/Subscribing Witness
+  // Notarizations 4, Immigration/Foreign Language 4, Misconduct/Fees 15. Scaled to 50 by largest
+  // remainder: 6, 15, 5, 5, 19. Misconduct/Fees is split here into Misconduct & Penalties 11 and
+  // Fees & Conflicts of Interest 8 so no training set is oversized. The real pass mark is a scaled
+  // 70, not 70 percent; the practice tests use 70% as the nearest plain target.
+  blueprint: {
+    canotAdmin: 6,
+    canotActs: 15,
+    canotIdentity: 5,
+    canotImmigration: 5,
+    canotMisconduct: 11,
+    canotFees: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61901, name: "Commission, Identification & Witnesses", categories: ["canotAdmin", "canotIdentity"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 61902, name: "Notarial Acts, Journal & Seal", categories: ["canotActs"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 61903, name: "Fees, Conflicts & Immigration", categories: ["canotImmigration", "canotFees"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 61904, name: "Misconduct & Penalties", categories: ["canotMisconduct"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    canotAdmin: "Administrative Procedures",
+    canotActs: "Notarial Acts & Documentation",
+    canotIdentity: "Identification & Subscribing Witnesses",
+    canotImmigration: "Immigration & Foreign Language",
+    canotMisconduct: "Misconduct & Penalties",
+    canotFees: "Fees & Conflicts of Interest",
+  },
+  copy: {
+    guestPrompt: "to save your California Notary progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the content areas of the California Notary Public exam, from the commission and identification rules to certificates, the journal and seal, fees and penalties. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the California exam's proportions, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Commission, Identification & Witnesses.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your handbook knowledge to the exam site.",
+    ],
+    sourceLine: "Based on the California Secretary of State's 2026 Notary Public Handbook and the exam content areas published by CPS HR Consulting. Original questions; the law can change, so check the current handbook.",
+    analyticsKey: "notary",
+  },
+};
+// IDs: tests 61901-61904, sets 61901-61904. Dashboard: 4 sets + 4 tests = 8 steps.
+
+const notaryNY: ExamConfig = {
+  id: "notary-ny",
+  variantOf: "notary",
+  jurisdiction: { code: "NY", name: "New York" },
+  stateCode: "NOTARY_NY",
+  idBase: 62000,
+  slug: "/notary/ny",
+  landingPath: "/notary-practice-test",
+  name: "New York Notary Practice Test",
+  shortName: "New York Notary",
+  examLabel: "New York Notary Public exam",
+  fullName: "New York State Notary Public examination (Department of State, Division of Licensing Services)",
+  questionIdPrefix: "NYNOT-",
+  icon: "stamp",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // New York Department of State exam information sheet (July to December 2026, updated 11/24/26;
+  // checked 2026-12-02): multiple choice, 1 hour, reported pass or fail, topics are the license law,
+  // general terms and the duties of a notary as set out in the Notary Public License Law booklet
+  // (September 2026). The Department publishes no category weights, question count or pass mark, so
+  // the split follows how much of the booklet each part takes: Appointment 9, Powers and
+  // Certificates 10, Oaths and Acknowledgments 9, Restrictions and Fees 9, Identification, Records
+  // and Electronic 7, Legal Terms 6 per 50. The 70% pass line is a practice target, not a published
+  // figure.
+  blueprint: {
+    nynAppointment: 9,
+    nynPowers: 10,
+    nynOaths: 9,
+    nynViolations: 9,
+    nynIdRecords: 7,
+    nynTerms: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62001, name: "Appointment & Qualifications", categories: ["nynAppointment"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 62002, name: "Powers, Duties & Certificates", categories: ["nynPowers"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 62003, name: "Oaths, Affidavits & Acknowledgments", categories: ["nynOaths"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 62004, name: "Electronic Notarization & Legal Terms", categories: ["nynIdRecords", "nynTerms"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 5, id: 62005, name: "Restrictions, Violations & Fees", categories: ["nynViolations"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nynAppointment: "Appointment & Qualifications",
+    nynPowers: "Powers, Duties & Certificates",
+    nynOaths: "Oaths, Affidavits & Acknowledgments",
+    nynViolations: "Restrictions, Violations & Fees",
+    nynIdRecords: "Identification, Records & Electronic Notarization",
+    nynTerms: "Legal Terms",
+  },
+  copy: {
+    guestPrompt: "to save your New York Notary progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the Department of State's Notary Public License Law booklet, from appointment and powers to oaths, electronic notarization, legal terms and violations. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the license law booklet, 70% target",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Appointment & Qualifications.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Pick an exam date from the Department of State schedule.",
+    ],
+    sourceLine: "Based on the New York Department of State's Notary Public License Law booklet (September 2026). Original questions; the law can change, so check the current booklet.",
+    analyticsKey: "notary",
+  },
+};
+// IDs: tests 62001-62004, sets 62001-62005. Dashboard: 5 sets + 4 tests = 9 steps.
 
 
 const foodhandler: ExamConfig = {
@@ -14949,6 +15084,81 @@ const maltc: ExamConfig = {
   },
 };
 // IDs: tests 61401-61404, sets 61401-61405 (fast build 2026-12-03).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const nyccw: ExamConfig = {
+  id: "nyccw",
+  stateCode: "NYCCW",
+  idBase: 61500,
+  slug: "/new-york-concealed-carry",
+  landingPath: "/new-york-concealed-carry-practice-test",
+  name: "NY Concealed Carry Practice Test",
+  shortName: "NY Concealed Carry",
+  examLabel: "New York concealed carry course written test",
+  fullName: "New York State concealed carry firearm safety training course written proficiency test (Penal Law 400.00(19))",
+  questionIdPrefix: "NYCCW-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // Minimum Standards for New York State Concealed Carry Firearm Safety Training (Division of
+  // Criminal Justice Services and State Police, issued August 23, 2022; read 2026-12-03), under
+  // Penal Law 400.00(19): 16 hours of classroom instruction on 12 listed topics, then a written test
+  // with a minimum score of 80% that covers each topic. The standards set minimum hours for four
+  // topics (general firearm safety 2, safe storage 1, state and federal gun laws 2, marksmanship 1)
+  // and no question weights, and each instructor writes the test, so the split is this bank's:
+  // firearm safety, handling and holsters 6, safe storage and transport 4, marksmanship basics 3,
+  // state and federal gun laws 7, police encounters 3, sensitive and restricted places 9,
+  // situational awareness, de-escalation, conflict management and alcohol and drugs 6, suicide
+  // prevention 3, use of deadly physical force 9. Sensitive places and deadly force get the most
+  // room because they are the two statutes the standards name (Penal Law 265.01-e and 265.01-d, and
+  // 35.15(2)).
+  blueprint: {
+    nyccwSafety: 6,
+    nyccwStorage: 4,
+    nyccwMarks: 3,
+    nyccwLaws: 7,
+    nyccwPolice: 3,
+    nyccwPlaces: 9,
+    nyccwAware: 6,
+    nyccwSuicide: 3,
+    nyccwForce: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 61501, name: "Firearm Safety, Storage & Marksmanship", categories: ["nyccwSafety", "nyccwStorage", "nyccwMarks"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 61502, name: "Gun Laws & Police Encounters", categories: ["nyccwLaws", "nyccwPolice"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 61503, name: "Sensitive & Restricted Places", categories: ["nyccwPlaces"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 61504, name: "Awareness, De-escalation & Suicide Prevention", categories: ["nyccwAware", "nyccwSuicide"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 61505, name: "Use of Deadly Physical Force", categories: ["nyccwForce"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nyccwSafety: "Firearm Safety, Handling & Holsters",
+    nyccwStorage: "Safe Storage & Transport",
+    nyccwMarks: "Marksmanship Basics",
+    nyccwLaws: "State & Federal Gun Laws",
+    nyccwPolice: "Police Encounters",
+    nyccwPlaces: "Sensitive & Restricted Places",
+    nyccwAware: "Awareness, De-escalation & Alcohol",
+    nyccwSuicide: "Suicide Prevention",
+    nyccwForce: "Use of Deadly Physical Force",
+  },
+  copy: {
+    guestPrompt: "to save your New York concealed carry progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the topics New York sets for the 16-hour concealed carry course: firearm safety, storage and marksmanship, the gun laws and police encounters, sensitive and restricted places, de-escalation and suicide prevention, and when deadly physical force is justified. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the New York course topics, 80% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Firearm Safety, Storage & Marksmanship.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your concealed carry course.",
+    ],
+    sourceLine: "Based on the DCJS and State Police Minimum Standards for New York State Concealed Carry Firearm Safety Training and Penal Law Articles 35, 265 and 400. Original questions; parts of the 2022 law are still in court, so check gunsafety.ny.gov for the current rules. Not legal advice.",
+    analyticsKey: "nyccw",
+  },
+};
+// IDs: tests 61501-61504, sets 61501-61505 (fast build 2026-12-03).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
@@ -34403,7 +34613,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,
@@ -34416,7 +34626,7 @@ export const EXAMS: ExamConfig[] = [maltc, njcarry, ilccl, caccw, txltc, ahip, h
 
 
 /** State variants (see realestateCA). Not in EXAMS: one catalog entry per family. */
-export const EXAM_VARIANTS: ExamConfig[] = [realestateCA, realestateNJ, realestateTX, realestateFL, realestateNY, insuranceTX, insuranceFL, insuranceCA, pncTX, pncFL, pncCA, realestatePA, realestateIL, realestateOH, realestateGA, realestateNC, realestateMI, realestateVA, realestateWA, realestateAZ, realestateTN, realestateLA, realestateCO, realestateMD, realestateMA, realestateMO, insuranceNY, insurancePA, insuranceIL, insuranceOH, insuranceGA, insuranceNC, insuranceMI, insuranceNJ, insuranceVA, insuranceWA, pncNY, pncPA, pncIL, pncOH, pncGA, pncNC, pncMI, pncNJ, pncVA, pncWA];
+export const EXAM_VARIANTS: ExamConfig[] = [realestateCA, realestateNJ, realestateTX, realestateFL, realestateNY, insuranceTX, insuranceFL, insuranceCA, pncTX, pncFL, pncCA, realestatePA, realestateIL, realestateOH, realestateGA, realestateNC, realestateMI, realestateVA, realestateWA, realestateAZ, realestateTN, realestateLA, realestateCO, realestateMD, realestateMA, realestateMO, insuranceNY, insurancePA, insuranceIL, insuranceOH, insuranceGA, insuranceNC, insuranceMI, insuranceNJ, insuranceVA, insuranceWA, pncNY, pncPA, pncIL, pncOH, pncGA, pncNC, pncMI, pncNJ, pncVA, pncWA, notaryCA, notaryNY];
 /** Every exam the store and app routes resolve, variants first. */
 export const ALL_EXAMS: ExamConfig[] = [...EXAM_VARIANTS, ...EXAMS];
 

@@ -171,6 +171,8 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   "insurance-tx": { title: "Texas Life & Health Insurance", description: "Review life and health policies, annuities, insurance principles and Texas rules." },
   "insurance-fl": { title: "Florida Life & Health Insurance", description: "Review life and health policies, annuities, insurance principles and Florida rules." },
   "insurance-ca": { title: "California Life & Health Insurance", description: "Review life and health policies, annuities, insurance principles and California rules." },
+  "notary-ca": { title: "California Notary Public", description: "Review notarial acts, identification, the journal and seal, fees and penalties under California law." },
+  "notary-ny": { title: "New York Notary Public", description: "Review appointment, powers, oaths and acknowledgments, fees and legal terms under New York law." },
   "pnc-tx": { title: "Texas Property & Casualty Insurance", description: "Review home, auto and commercial coverage, policy provisions and Texas insurance rules." },
   "pnc-fl": { title: "Florida Property & Casualty Insurance", description: "Review home, auto and commercial coverage, policy provisions and Florida insurance rules." },
   "pnc-ca": { title: "California Property & Casualty Insurance", description: "Review home, auto and commercial coverage, policy provisions and California insurance rules." },

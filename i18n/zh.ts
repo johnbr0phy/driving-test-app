@@ -241,6 +241,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nyccwSafety: "Firearm Safety, Handling & Holsters",
+    nyccwStorage: "Safe Storage & Transport",
+    nyccwMarks: "Marksmanship Basics",
+    nyccwLaws: "State & Federal Gun Laws",
+    nyccwPolice: "Police Encounters",
+    nyccwPlaces: "Sensitive & Restricted Places",
+    nyccwAware: "Awareness, De-escalation & Alcohol",
+    nyccwSuicide: "Suicide Prevention",
+    nyccwForce: "Use of Deadly Physical Force",
     maltcSafety: "Safe Handling & Use",
     maltcOperation: "How Firearms Work",
     maltcStorage: "Secure Storage & Childproofing",
@@ -714,6 +723,19 @@ export const zh: TranslationKeys = {
     journalSealRecords: "Journal, Seal & Records",
     ethicsProhibitedActs: "Ethics & Prohibited Acts",
     commissionLiability: "Commission & Liability",
+    // Notary state versions: California (notary-ca), New York (notary-ny)
+    canotAdmin: "Administrative Procedures",
+    canotActs: "Notarial Acts & Documentation",
+    canotIdentity: "Identification & Subscribing Witnesses",
+    canotImmigration: "Immigration & Foreign Language",
+    canotMisconduct: "Misconduct & Penalties",
+    canotFees: "Fees & Conflicts of Interest",
+    nynAppointment: "Appointment & Qualifications",
+    nynPowers: "Powers, Duties & Certificates",
+    nynOaths: "Oaths, Affidavits & Acknowledgments",
+    nynViolations: "Restrictions, Violations & Fees",
+    nynIdRecords: "Identification, Records & Electronic Notarization",
+    nynTerms: "Legal Terms",
     // ATI TEAS 7 sections
     teasReading: "Reading",
     teasMath: "Mathematics",

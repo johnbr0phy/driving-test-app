@@ -22,6 +22,24 @@ test("a family search still opens the state's version", () => {
   assert.deepEqual(hrefs("louisiana real estate"), ["/real-estate/la/dashboard"]);
 });
 
+test("a notary search naming California or New York opens that state's version", () => {
+  for (const q of ["california notary exam", "ca notary practice test", "california notary public test", "become a notary in california"]) {
+    assert.deepEqual(hrefs(q), ["/notary/ca/dashboard"], q);
+  }
+  for (const q of ["new york notary exam", "ny notary practice test", "nys notary public exam", "new york notary public"]) {
+    assert.deepEqual(hrefs(q), ["/notary/ny/dashboard"], q);
+  }
+  for (const q of ["california notary exam", "new york notary exam"]) {
+    const result = searchAllTests(q, "US");
+    assert.ok(!result.fuzzy && !result.partial, q);
+  }
+  // No state, or a state without its own version, stays on the national test.
+  assert.equal(hrefs("notary exam")[0], "/notary/dashboard");
+  assert.deepEqual(hrefs("texas notary exam"), ["/notary/dashboard"]);
+  assert.ok(hrefs("california").includes("/notary/ca/dashboard"));
+  assert.ok(!hrefs("notary").some((h) => h.startsWith("/notary/ca") || h.startsWith("/notary/ny")));
+});
+
 test("Texas personal lines searches open the dedicated license exam", () => {
   for (const query of ["Texas personal lines insurance", "TX personal lines agent", "Texas personal lines property and casualty"]) {
     assert.equal(hrefs(query)[0], "/txpersonal/dashboard");
@@ -76,7 +94,7 @@ test("a half-typed state name never adds that state's versions above exact match
     const found = searchAllTests("new", region).hits;
     assert.ok(found.length > 0, region);
     assert.notEqual(found[0].region, "US", `${region}: ${found.map((h) => h.key).join(", ")}`);
-    assert.ok(!found.some((h) => /^(realestate|insurance|pnc)-/.test(h.key)), region);
+    assert.ok(!found.some((h) => /^(realestate|insurance|pnc|notary)-/.test(h.key)), region);
   }
   const mic = keys("mic", "US");
   assert.ok(mic.includes("az104"), mic.join(", "));

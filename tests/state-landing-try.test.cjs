@@ -9,7 +9,10 @@ require('tsx/cjs');
 require('../lib/banks/realEstateStates.ts');
 require('../lib/banks/lifeHealthStates.ts');
 require('../lib/banks/propertyCasualtyStates.ts');
-const { EXAM_VARIANTS } = require('../lib/exams.ts');
+const { EXAM_VARIANTS: ALL_VARIANTS } = require('../lib/exams.ts');
+const { STATE_FAMILIES } = require('../lib/stateLandings.ts');
+// Only families with state landings (notary states use the family landing).
+const EXAM_VARIANTS = ALL_VARIANTS.filter((v) => STATE_FAMILIES.includes(v.variantOf));
 const { getExamRoutes } = require('../lib/examRoutes.ts');
 const { pickLandingTryQuestion } = require('../lib/landingTryQuestion.ts');
 

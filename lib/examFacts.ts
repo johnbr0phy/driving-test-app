@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nyccw: {
+    answer:
+      "The New York concealed carry course written test is the proficiency test at the end of the 16-hour classroom course that Penal Law 400.00(19) requires before a concealed carry license is issued. Each duly authorized instructor writes or chooses the test, it must cover every topic in the State's minimum standards, and the State sets a minimum score of 80%. A 2-hour live-fire course with its own assessment follows.",
+    rows: [
+      { label: "Classroom course", value: "16 hours, in person, with a duly authorized instructor" },
+      { label: "Written test", value: "Written or chosen by the instructor; covers each of the 12 course topics" },
+      { label: "Pass mark", value: "80% correct" },
+      { label: "Live fire", value: "2 hours of range training, then 5 rounds from 4 yards with at least 4 on target" },
+      { label: "Who must take it", value: "Applicants for a concealed carry license, and renewals in New York City, Nassau, Suffolk and Westchester" },
+    ],
+    basedOn: "Penal Law 400.00(19), the Minimum Standards for New York State Concealed Carry Firearm Safety Training issued August 23, 2022 and the State's concealed carry law FAQ, checked December 2026",
+    source: { name: "New York State: Minimum Standards for Concealed Carry Firearm Safety Training", url: "https://gunsafety.ny.gov/firearm-safety-training-standards" },
+  },
   maltc: {
     answer:
       "The Massachusetts Basic Firearms Safety (BFS) course exam is the written test at the end of the safety course that every new License to Carry or Firearm Identification Card applicant must complete under M.G.L. chapter 140 section 131P. A State Police certified instructor gives it. The State Police told instructors in February 2026 to use a 25-question multiple-choice exam covering each course topic, and its proposed regulation sets a passing score of 70.",

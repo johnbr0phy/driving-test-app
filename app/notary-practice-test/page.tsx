@@ -10,6 +10,14 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { stateLandingPath, stateVariants } from "@/lib/stateLandings";
+
+// Each notary state version has its own landing (lib/stateLandings.ts).
+const statePractice = stateVariants("notary").map((exam) => ({
+  name: exam.jurisdiction!.name,
+  href: stateLandingPath(exam),
+  body: `${exam.testCount * exam.questionsPerTest} questions written only from ${exam.jurisdiction!.name}'s own notary law, in ${exam.testCount} practice tests weighted like the state exam.`,
+}));
 
 const siteUrl = SITE_URL;
 
@@ -144,6 +152,29 @@ export default function NotaryLandingPage() {
       </div>
 
       <ExamFacts examId="notary" />
+
+      {/* State practice */}
+      <div className="max-w-5xl mx-auto px-6 pt-8 md:pt-12">
+        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 text-center mb-4">
+          State Notary Exams: {statePractice.length} States
+        </h2>
+        <p className="text-lg text-gray-600 dark:text-gray-300 text-center max-w-2xl mx-auto mb-10">
+          Taking the notary exam in one of these states? Practice with questions written from that state&apos;s own notary law. Progress is saved separately for each state.
+        </p>
+        <div className="grid md:grid-cols-2 gap-6">
+          {statePractice.map((s) => (
+            <a
+              key={s.href}
+              href={s.href}
+              className="block bg-gray-50 dark:bg-gray-950 rounded-2xl p-6 border border-gray-200 dark:border-gray-800 hover:border-brand transition-colors"
+            >
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-2">{s.name}</h3>
+              <p className="text-gray-600 dark:text-gray-300 mb-3">{s.body}</p>
+              <span className="text-brand-dark font-semibold">{s.name} notary practice test &rarr;</span>
+            </a>
+          ))}
+        </div>
+      </div>
 
       {/* How it works */}
       <div id="how-it-works" className="max-w-5xl mx-auto px-6 pt-8 pb-16 md:pt-12 md:pb-24">

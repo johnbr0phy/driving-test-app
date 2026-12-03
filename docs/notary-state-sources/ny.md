@@ -8,6 +8,22 @@ traces to the Department of State's "Notary Public License Law" booklet (Septemb
 statute or rule it reprints, or its own notes and definitions. The tag on each question in the
 `q_*.py` files names the booklet section.
 
+## Official exam facts
+
+From the official pages below, read 2026-12-02. These rows feed the state landing (`/notary-practice-test/new-york`) through `tools/build_state_exam_facts.py`.
+
+| Fact | Value | Source |
+|---|---|---|
+| Exam owner | New York Department of State, Division of Licensing Services | DOS exam information sheet, https://dos.ny.gov/system/files/documents/2026/11/updated-july-dec-2026-notary-written-exam-info-and-schedule_0.pdf |
+| Format | Multiple choice, one hour | DOS exam information sheet |
+| Content | License law, general terms and the duties of a notary, as in the Notary Public License Law booklet | DOS exam information sheet |
+| Results | Pass or fail only, no numerical score, sent by mail | DOS exam information sheet |
+| Retakes | A failed candidate may retake on another date | DOS exam information sheet |
+| Result validity | Two years | DOS exam information sheet; DOS Notary FAQ, https://dos.ny.gov/notary-public-frequently-asked-questions |
+| Registration | Walk-in outside New York City; New York City candidates pre-register | DOS exam information sheets |
+| Languages | Spanish, Haitian-Creole, Italian, Korean, Russian and Chinese on request | DOS exam information sheet |
+| Exempt | New York attorneys and certain Unified Court System court clerks | DOS Notary FAQ |
+
 ## Outline (what the exam covers)
 
 - New York Department of State, Division of Licensing Services, "July - December 2026 Notary

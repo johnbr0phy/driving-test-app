@@ -17,6 +17,7 @@ const CASES = [
   ["massachusetts ltc test", "US", "maltc"],
   ["ma basic firearms safety course test", "US", "maltc"],
   ["massachusetts license to carry exam", "US", "maltc"],
+  ["massachusetts concealed carry test", "US", "maltc"],
   ["nj carry permit test", "US", "njcarry"],
   ["new jersey permit to carry training", "US", "njcarry"],
   ["nj concealed carry test", "US", "njcarry"],

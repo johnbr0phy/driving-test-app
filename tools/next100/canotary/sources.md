@@ -6,6 +6,21 @@ traces to the 2026 Notary Public Handbook (its General Information chapter or a 
 reprints) or to a Secretary of State page listed here; the tag on each question in the
 `q_*.py` files names the handbook section or code section.
 
+## Official exam facts
+
+From the official pages below, read 2026-12-02. These rows feed the state landing (`/notary-practice-test/california`) through `tools/build_state_exam_facts.py`.
+
+| Fact | Value | Source |
+|---|---|---|
+| Exam provider | CPS HR Consulting, the only organization contracted by the Secretary of State | CPS HR "Notary Exam Information", https://cpshr.us/services/california-notary-exam-2/notary-exam-information/ |
+| Format | 45 multiple-choice items (40 scored, 5 not scored), one hour, closed book, proctored | CPS HR "Notary Exam Information" and FAQ |
+| Content areas | Misconduct and fees 15, notarial acts and documentation 12, administrative procedures 5, identification and subscribing witnesses 4, immigration and foreign language 4 (scored items) | CPS HR "Notary Exam Information" |
+| Pass score | Scaled score of 70 or more out of 100 (a scaled score, not a percent) | CPS HR "Notary Exam Information"; Secretary of State "Take the Exam", https://www.sos.ca.gov/notary/checklist/take-exam |
+| Retakes | Once per calendar month | Secretary of State "Take the Exam" |
+| Results | About 15 to 20 business days | CPS HR "Notary Exam Information" |
+| Required course | Six-hour approved course (three-hour refresher for renewals); proof of completion valid two years | Secretary of State "Complete Approved Education", https://www.sos.ca.gov/notary/checklist/complete-approved-education |
+| Study source | All questions are based on the Notary Public Handbook (Government Code 8201(a)(4)) | Secretary of State "Notary Public Handbook 2026", https://www.sos.ca.gov/notary/handbook |
+
 ## Outline (content areas and weights)
 
 - CPS HR Consulting, "Notary Exam Information",

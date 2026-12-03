@@ -7,6 +7,7 @@ import { NON_DRIVING_TESTS, REGIONS, regionHomePath, regionOfTest } from "./regi
 import { SITE_URL } from "@/lib/siteUrl";
 import { FAMILY_TERMS, STATE_FAMILIES, stateLandingPath, stateVariants } from "./stateLandings";
 import { examTopics, topicExams, topicPath } from "./topicPages";
+import { CONCEALED_CARRY_HUB } from "./examHubs";
 import { examTopicsV2, topicExamsV2, topicPathV2 } from "./v2/topicPages";
 
 // /llms.txt and /llms-full.txt (https://llmstxt.org), built from the test
@@ -128,6 +129,23 @@ const QUIZ_SECTION = `## Quizzes: a practice test from your own material
 - Public quizzes that enough people have played are listed at ${siteUrl}/quizzes.
 - Free accounts keep 3 quizzes of up to 50 questions; Premium ($9.99 one time) allows 100 quizzes of up to 200 questions.`;
 
+/** Concealed carry hub (lib/examHubs.ts): which states set a written test, with each state's facts and landing. */
+function carryHubSection(): string {
+  const hub = CONCEALED_CARRY_HUB;
+  const lines = hub.rows.map((r) => {
+    const t = getCatalogEntry(r.examId);
+    const facts = [
+      `written test: ${r.written}`,
+      r.questions ? `questions: ${r.questions}` : null,
+      r.course ? `course: ${r.course}` : null,
+      r.writtenPass ? `written pass mark: ${r.writtenPass}` : null,
+      r.range ? `shooting test: ${r.range}` : null,
+    ].filter(Boolean).join("; ");
+    return `- ${r.state}, ${r.permit}: ${facts}. Practice: ${t ? `[${t.name}](${siteUrl}${t.href})` : ""}`;
+  });
+  return `## Concealed carry practice tests by state\n\nOverview: ${siteUrl}${hub.path}\n\nA written test is required for a concealed carry permit only in some states. Facts from each state's official sources, checked ${hub.checked}; rules change, so confirm on the state's official site. Not legal advice.\n\n${lines.join("\n")}`;
+}
+
 /** State versions of the real estate and insurance exams, one landing each. */
 function stateExamSection(): string {
   const blocks = STATE_FAMILIES.map((family) => {
@@ -162,6 +180,7 @@ export function renderLlmsTxt(): string {
     indexSection(),
     countrySection(),
     `## Other practice tests\n\nAll tests: ${siteUrl}/tests\n\n${groups}`,
+    carryHubSection(),
     stateExamSection(),
     topicSection(),
     translatedSection(),
@@ -212,6 +231,7 @@ export function renderLlmsFullTxt(): string {
     DMV_SECTION,
     `### DMV written test by state\n\nFormat of each state's written knowledge (permit) test. "Online test" is whether the state lets you take it online. Confirm with your state's agency before test day.\n\n${stateTable()}`,
     exams,
+    carryHubSection(),
     stateExamSection(),
     topicSection(),
     translatedSection(),

@@ -8,6 +8,7 @@ import { examBaseLanguage, getExamById } from "@/lib/exams";
 import { TOPIC_ALSO, examTopics, hasTopicPages, topicPath } from "@/lib/topicPages";
 import { examTopicsV2, topicExamV2, topicPathV2 } from "@/lib/v2/topicPages";
 import { COUNTRY_NAMES } from "@/components/home/homeCopy";
+import { hubOfExam } from "@/lib/examHubs";
 
 const RELATED_COPY: Partial<Record<Language, { title: string; sub: string; country: (name: string) => string; all: (n: number) => string }>> = {
   en: {
@@ -207,6 +208,8 @@ export function ExamRelatedTests({ examId, lang = "en" }: { examId: string; lang
   // hub that collects its tests, so the country page earns links from them.
   const region = regionOfTest(examId);
   const country = region === "US" || region === "GLOBAL" ? null : regionInfo(region);
+  // An exam in a hub (lib/examHubs.ts: the concealed carry tests) links up to the hub landing.
+  const hub = lang === "en" ? hubOfExam(examId) : undefined;
   if (tests.length === 0) return <><ExamTopicLinks examId={examId} lang={lang} /><CommunityUpsell examId={examId} /></>;
 
   return (
@@ -233,6 +236,11 @@ export function ExamRelatedTests({ examId, lang = "en" }: { examId: string; lang
         ))}
       </ul>
       <p className="text-center mt-8 flex flex-col sm:flex-row items-center justify-center gap-x-6 gap-y-2">
+        {hub && (
+          <Link href={hub.path} className="text-brand-dark font-medium hover:underline">
+            {hub.linkText}
+          </Link>
+        )}
         {country && (
           <Link href={regionHomePath(country.code)} className="text-brand-dark font-medium hover:underline">
             {copy.country(lang === "en" ? country.inName : COUNTRY_NAMES[lang]?.[country.code] ?? country.name)}

@@ -13,7 +13,8 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { examLandingPath, getExamByPath } from "@/lib/exams";
 import { isTestPagePath } from "@/lib/pageLanguage";
-import { relatedTests } from "@/lib/testCatalog";
+import { getCatalogEntry, relatedTests } from "@/lib/testCatalog";
+import { hubByPath, hubOfExam } from "@/lib/examHubs";
 import { getExamV2ByPath } from "@/lib/v2/registry";
 
 
@@ -64,6 +65,9 @@ export function Footer() {
       (pathname === examLandingPath(v1Exam) || Object.values(v1Exam.translations ?? {}).some((tr) => tr?.landingPath === pathname))) ||
     (!!v2Exam && pathname === v2Exam.landingPath);
   const onDmvLanding = isHomepage || !!isSeoPage;
+  // A hub landing (lib/examHubs.ts) lists its member tests; a member's landing adds the hub.
+  const onHub = hubByPath(pathname);
+  const examHub = onExamLanding && exam ? hubOfExam(exam.id) : undefined;
 
   // The picker sets the person's own language (lib/language.ts), which every
   // page follows except landings whose URL is in a language (they have their
@@ -120,6 +124,24 @@ export function Footer() {
                 {test.shortName}
               </Link>
             ))}
+            {examHub && (
+              <Link href={examHub.path} className={link}>
+                {examHub.linkText}
+              </Link>
+            )}
+          </nav>
+        )}
+        {onHub && (
+          <nav aria-label={t("footer.practiceTests")} className="flex flex-wrap justify-center md:justify-start items-center gap-x-3 gap-y-1">
+            <span className="font-medium text-gray-700 dark:text-gray-200">{t("footer.practiceTests")}:</span>
+            {onHub.rows.map((row) => {
+              const test = getCatalogEntry(row.examId);
+              return test ? (
+                <Link key={test.id} href={test.href} className={link}>
+                  {test.shortName}
+                </Link>
+              ) : null;
+            })}
           </nav>
         )}
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2">

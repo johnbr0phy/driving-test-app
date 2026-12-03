@@ -38,7 +38,7 @@ Q = [
  "A deed need not be acknowledged to be valid between the parties, but many instruments are not entitled to be recorded unless acknowledged.",
  RB7 + ", Acknowledgment"),
 ("What are the two essential elements of a valid sale escrow?",
- "A binding contract and conditional delivery", ["A recorded deed and a title policy", "A loan approval and a deposit", "A listing and a signed offer"],
+ "A binding contract and conditional delivery", ["A binding contract and a recorded deed", "A loan approval and conditional delivery", "A signed listing and a neutral holder"],
  "A valid sale escrow needs a binding contract between buyer and seller and conditional delivery of something of value to a neutral third party.",
  RB8 + ", essential elements of escrow"),
 ("Buyer and seller give an escrow holder conflicting demands for the deposit. What court action may the escrow holder file?",

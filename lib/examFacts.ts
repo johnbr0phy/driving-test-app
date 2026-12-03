@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  carealestate: {
+    answer:
+      "The California real estate salesperson exam is the state licensing exam given by the Department of Real Estate (DRE). It has 150 multiple-choice questions with four choices each, a 3-hour time limit, and a pass mark of 70%. It is given on a computer at DRE exam centers in Fresno, La Palma, Oakland, Sacramento and San Diego. To qualify you must complete three college-level courses (Real Estate Principles, Real Estate Practice and one elective), and you must be 18 or older to be issued a license.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice, 4 choices each" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Largest area", value: "Practice of Real Estate and Disclosures, about 25%" },
+      { label: "Courses required", value: "Real Estate Principles, Real Estate Practice and one elective" },
+      { label: "Exam centers", value: "Fresno, La Palma, Oakland, Sacramento, San Diego" },
+      { label: "Run by", value: "California Department of Real Estate" },
+    ],
+    basedOn: "the DRE Salesperson Examination Content, Taking the Exam and salesperson license requirements pages, checked December 2026",
+    source: { name: "California DRE: Salesperson Examination Content", url: "https://www.dre.ca.gov/Examinees/SalesExamContent.html" },
+  },
   flrealestate: {
     answer:
       "The Florida Real Estate Sales Associate Examination is the state licensing exam of the Department of Business and Professional Regulation (DBPR) and the Florida Real Estate Commission, given on computer at Pearson VUE test centers. It has 100 multiple-choice questions, a time limit of three and a half hours, and a pass mark of 75 points out of 100. It is closed book.",

@@ -47,7 +47,7 @@ Q = [
  "Advance fees are trust funds, not the agent's funds, and must be deposited in a trust account and withdrawn only as allowed.",
  BP + " 10146"),
 ("In whose name must a broker's trust account be held?",
- "The broker as trustee", ["The client as owner", "The salesperson as agent", "The escrow holder"],
+ "The broker as trustee", ["The broker as owner", "The client as beneficiary", "The salesperson as trustee"],
  "The trust account is in the name of the broker, or the broker's licensed fictitious name, as trustee.",
  RG + " 2832(a)"),
 # Fair housing and diverse populations
@@ -72,7 +72,7 @@ Q = [
  "The Unruh Act entitles all persons to full and equal accommodations and services in all business establishments of every kind, which includes real estate offices.",
  CC + " 51"),
 ("Which duty about discrimination laws does the supervision regulation place on a responsible broker?",
- "Teaching them to salespersons", ["Filing a yearly report with HUD", "Testing each buyer's finances", "Posting them in every listing"],
+ "Familiarizing salespersons with them", ["Testing salespersons on them yearly", "Reporting salespersons who break them", "Posting them in each branch office"],
  "Reasonable supervision includes systems to familiarize salespersons with federal and state laws on the prohibition of discrimination.",
  RG + " 2725(f)"),
 # Advertising
@@ -170,8 +170,8 @@ Q = [
  "Repay the account in full, with interest", ["Repay half and post a surety bond", "Obtain a discharge in bankruptcy", "Wait four years and retake the exam"],
  "No reinstatement is granted until the licensee has repaid in full, plus interest, the amount paid from the account. A bankruptcy discharge does not relieve the licensee.",
  BP + " 10475"),
-("A real estate licensee pressures an appraiser by threatening to send no more business unless the value comes in higher. How does the regulation treat this?",
- "As improper influence", ["As lawful price negotiation", "As puffing by the licensee", "As a matter for the lender only"],
+("A licensee tells an appraiser she will send no more business unless the value comes in higher. What does the regulation call this?",
+ "Improper influence", ["An unlawful referral", "A secret profit", "Negligent supervision"],
  "Threatening to withhold future business from an appraiser is improper influence on an appraisal sought for a mortgage loan.",
  RG + " 2785(a)(2)"),
 # Property management and specialty
@@ -217,7 +217,7 @@ Q = [
  "The seller of target housing must offer the buyer ten days to inspect for lead-based paint hazards. The period can be changed or waived in writing.",
  RB + " ch. 20, Disclosure Regarding Lead-Based Paint Hazards"),
 ("A developer has divided land into 12 lots for sale. What must each buyer receive before signing a binding contract?",
- "A copy of the public report", ["A copy of the tentative map", "A natural hazard report", "A preliminary title report"],
+ "A copy of the public report", ["A copy of the recorded final map", "A copy of the preliminary title report", "A copy of the county map approval"],
  "A copy of the Commissioner's public report must be given to the prospective purchaser before a binding contract for a subdivision lot is executed.",
  BP + " 11018.1(a)"),
 ]

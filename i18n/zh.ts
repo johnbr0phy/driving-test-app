@@ -241,6 +241,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    careProperty: "Property Ownership & Land Use Controls",
+    careAgency: "Laws of Agency & Fiduciary Duties",
+    careValuation: "Property Valuation & Financial Analysis",
+    careFinancing: "Financing",
+    careTransfer: "Transfer of Property",
+    carePractice: "Practice of Real Estate & Disclosures",
+    careContracts: "Contracts",
     flreLicense: "License Law, Licensure & the Commission",
     flreRelations: "Brokerage Relationships & Disclosures",
     flreBrokerage: "Brokerage Activities & Escrow",

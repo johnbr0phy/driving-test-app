@@ -8769,6 +8769,20 @@
     --brand-gradient-to: 359 40% 96%;
   }
 
+  /* California Real Estate Salesperson theme: deep golden bronze, a free slot beside the other real estate exams */
+  [data-theme="carealestate"] {
+    --brand: 36 80% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 36 40% 96%;
+    --brand-hover: 36 80% 8%;
+    --brand-dark: 36 80% 6%;
+    --brand-darker: 36 75% 4%;
+    --brand-muted: 36 30% 68%;
+    --brand-border: 36 30% 80%;
+    --brand-border-light: 36 25% 90%;
+    --brand-gradient-to: 26 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8815,6 +8829,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="carealestate"] {
+    --brand: 36 80% 35.4%;
+    --brand-hover: 36 80% 27.4%;
+    --brand-light: 36 40% 13%;
+    --brand-gradient-to: 26 40% 11%;
+    --brand-border-light: 36 25% 24%;
+    --brand-border: 36 30% 34%;
+    --brand-muted: 36 30% 45%;
+    --brand-dark: 36 80% 65%;
+    --brand-darker: 36 75% 78%;
   }
 
   .dark [data-theme="flrealestate"] {

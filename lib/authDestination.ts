@@ -20,8 +20,10 @@ export function signupForDestination(path: string, query = ''): string {
 }
 export function accountNavigationState(input: {
   hydrated: boolean; authLoading: boolean; uid: string | null; loadedUid: string | null; firestoreLoaded: boolean;
+  // The store is retrying a failed read by itself: not failed yet.
+  loadRetrying?: boolean;
 }): { ready: boolean; loadFailed: boolean } {
   const settled = input.hydrated && !input.authLoading;
   const accountLoaded = !input.uid || input.loadedUid === input.uid;
-  return { ready: settled && accountLoaded, loadFailed: settled && !!input.uid && input.firestoreLoaded && !accountLoaded };
+  return { ready: settled && accountLoaded, loadFailed: settled && !!input.uid && input.firestoreLoaded && !input.loadRetrying && !accountLoaded };
 }

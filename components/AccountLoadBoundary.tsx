@@ -16,7 +16,10 @@ export function AccountLoadBoundary({ children }: { children: React.ReactNode })
   const { user, loading } = useAuth();
   const loadedUid = useStore((state) => state.loadedUid);
   const firestoreLoaded = useStore((state) => state.firestoreLoaded);
-  const failed = !!user && !loading && firestoreLoaded && loadedUid !== user.uid;
+  // The store retries a failed first read once by itself; say nothing until
+  // that has failed too.
+  const loadRetrying = useStore((state) => state.loadRetrying);
+  const failed = !!user && !loading && firestoreLoaded && !loadRetrying && loadedUid !== user.uid;
 
   return (
     <>

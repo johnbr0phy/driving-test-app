@@ -10,6 +10,8 @@ const Module = require('node:module');
 const docs = new Map();
 let writes = 0;
 let failNext = 0;
+// Throw this many Firestore 'unavailable' errors (a dropped connection) first.
+let unavailableNext = 0;
 const clone = (v) => JSON.parse(JSON.stringify(v));
 const noUndefined = (v, path = '') => {
   if (v === undefined) throw new Error(`Unsupported field value: undefined (${path})`);
@@ -32,6 +34,7 @@ const fakeFirestore = {
   setDoc: async (ref, data) => { noUndefined(data); docs.set(ref.path, { ...(docs.get(ref.path) ?? {}), ...clone(data) }); writes++; },
   runTransaction: async (_db, fn) => {
     if (failNext > 0) { failNext--; throw new Error('unavailable'); }
+    if (unavailableNext > 0) { unavailableNext--; throw Object.assign(new Error('Connection failed.'), { code: 'unavailable' }); }
     await new Promise((r) => setTimeout(r, 5)); // a round trip
     return fn({
       get: async (ref) => snap(ref.path),
@@ -204,4 +207,19 @@ test('an older save that lands late never replaces a newer one', async () => {
   await useStore.getState().writeSnapshot(newer, 1_000_002);
   await useStore.getState().writeSnapshot(older, 1_000_001);
   assert.deepEqual(docs.get(PATH).currentTests['1'].answers, { 0: 'A', 1: 'B' });
+});
+
+test('a dropped connection during a save is retried inside the save, so it never counts as failed', async () => {
+  docs.clear();
+  docs.set(PATH, { selectedState: 'CA', completedTests: [] });
+  const { useStore, flushPendingSaves } = await signIn();
+  await flushPendingSaves(10000);
+  unavailableNext = 1;
+  const questions = universal.slice(0, 50).map(shuffleQuestionOptions);
+  useStore.getState().startTest(1, questions);
+  useStore.getState().setAnswer(1, 0, 'B');
+  await flushPendingSaves(10000);
+  assert.equal(unavailableNext, 0);
+  assert.equal(useStore.getState().syncFailures, 0);
+  assert.deepEqual(docs.get(PATH).currentTests['1'].answers, { 0: 'B' });
 });

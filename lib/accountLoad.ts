@@ -75,9 +75,9 @@ async function readOnce(userId: string) {
 }
 
 /** A stalled read must not keep auth and practice screens waiting forever. */
-export async function readAccount(userId: string) {
+export async function readAccount(userId: string, timeoutMs?: number) {
   let timer: ReturnType<typeof setTimeout> | undefined;
-  const ms = timedOut ? ACCOUNT_LOAD_RETRY_TIMEOUT_MS : ACCOUNT_LOAD_TIMEOUT_MS;
+  const ms = timeoutMs ?? (timedOut ? ACCOUNT_LOAD_RETRY_TIMEOUT_MS : ACCOUNT_LOAD_TIMEOUT_MS);
   try {
     return await Promise.race([
       readOnce(userId),
@@ -92,3 +92,9 @@ export async function readAccount(userId: string) {
     clearTimeout(timer);
   }
 }
+
+// When a page's first read of the account fails, the store tries once more by
+// itself after this pause, with this deadline, before anything is shown
+// (store/useStore.ts, loadUserData). Most failures are momentary (Dec 3, 2026).
+export const QUIET_RETRY_DELAY_MS = 3_000;
+export const QUIET_RETRY_TIMEOUT_MS = 20_000;

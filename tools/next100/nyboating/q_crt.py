@@ -45,7 +45,7 @@ Q = [
      "Holders of a valid U.S. or Canadian Coast Guard operator license are exempt. The old 120-day exemption for a newly bought boat is no longer in effect.",
      "LP ch 1 Exemptions; NAV 49 subd 1"),
     ("A paddler adds a small electric motor to a kayak. What does New York now require?",
-     "Registration and a boating safety certificate", ["Only a white light at night", "Only a hull identification number", "Nothing more, since it can still be paddled"],
+     "Registration and a safety certificate", ["Registration but no safety certificate", "A safety certificate but no registration", "Neither, while it can still be paddled"],
      "Any motor, however small, makes the kayak a mechanically propelled boat. It must be registered with the DMV and its operator needs a certificate.",
      "State Parks Paddlecraft and Sailboats FAQ"),
     ("Which agency registers motorboats in New York?",

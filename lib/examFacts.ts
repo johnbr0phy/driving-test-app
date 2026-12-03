@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nyboating: {
+    answer:
+      "The New York boating safety certificate is earned by finishing a state-approved safe boating course and passing its final exam. Under Brianna's Law every operator of a motorized vessel in New York, including personal watercraft, needs one. The classroom course runs at least 8 hours, students must be at least 10, and the State Parks final exam is closed book with a 76% pass mark.",
+    rows: [
+      { label: "Who needs it", value: "Every operator of a motorized vessel, including personal watercraft" },
+      { label: "Course", value: "State-approved, classroom (at least 8 hours) or online" },
+      { label: "Pass mark", value: "76% on the closed-book final exam" },
+      { label: "Minimum age", value: "10 to take the course, 14 to operate a personal watercraft" },
+      { label: "Certificate", value: "Valid for life; carry the original when operating" },
+    ],
+    basedOn: "the New York State Parks boating education page, the Safe Boating Course lesson plan and instructor guide, and 9 NYCRR Part 451, checked December 2026",
+    source: { name: "New York State Parks: Boating Education", url: "https://parks.ny.gov/activities/boating/boating-education" },
+  },
   nyrealestate: {
     answer:
       "The New York real estate salesperson exam is the state licensing exam of the Department of State, Division of Licensing Services. It is a multiple-choice written exam based on the 77-hour salesperson qualifying course, and candidates get one and a half hours to finish. Results are reported only as passed or failed, and a passed result is valid for two years.",

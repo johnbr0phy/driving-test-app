@@ -25,7 +25,7 @@ Q = [
      "The rescue sequence is reach, throw, row, go. Reaching with a pole, ladder or stick comes first because the rescuer stays out of the water.",
      "LP ch 15 Rescue Sequence"),
     ("Who should enter the water to rescue a drowning person?",
-     "A trained rescuer", ["The strongest swimmer present", "Whoever is closest", "Any adult in a life jacket"],
+     "Someone trained in water rescue", ["A strong swimmer tied to a line", "The operator, wearing a life jacket", "Any adult wearing a life jacket"],
      "Going in is the last step of the rescue sequence and only for people trained in water rescue or lifesaving.",
      "LP ch 15 Rescue Sequence, GO"),
     ("Which class of fire involves energized electrical wiring?",

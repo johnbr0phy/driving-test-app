@@ -9,6 +9,7 @@ import { teachPathFor } from "@/lib/teachPages";
 // page's FAQPage graph; keep the two in step.
 
 export const TEACHES: Record<string, string> = {
+  nyboating: "a New York Safe Boating Course",
   nyrealestate: "a New York 77-hour salesperson qualifying course",
   carealestate: "a California real estate principles course",
   flrealestate: "a Florida sales associate prelicense course",

@@ -239,6 +239,18 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nybCertReg: "Certificates & Registration",
+    nybBoats: "Boats & Motors",
+    nybEquip: "Required Equipment",
+    nybFuelLoad: "Fueling, Ventilation & Loading",
+    nybUnderway: "Getting Underway",
+    nybEnviron: "Marine Environment",
+    nybRules: "Rules of the Road",
+    nybOperate: "Boat Operation & Seamanship",
+    nybNavAids: "Charts & Buoys",
+    nybPwc: "Personal Watercraft",
+    nybActivities: "Towing, Diving & Paddling",
+    nybEmerg: "Accidents & Emergencies",
     nyreLicense: "License Law & Regulations",
     nyreAgency: "Law of Agency",
     nyreLegal: "Estates, Liens, Deeds & Closing",

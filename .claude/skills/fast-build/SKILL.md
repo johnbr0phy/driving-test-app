@@ -27,7 +27,8 @@ What is different:
 ## Run
 
 1. **Picks.** Same as `/build-tests` step 1: ids from John, or the ranking where the key exists.
-   Skip ids already in `lib/testCatalog.ts`. At most 16.
+   Run `npx tsx scripts/check-duplicates.ts <ids>` first and drop every id it does not clear
+   (the workflow runs the same check again before any builder starts). At most 16.
 2. **Branch.** `git fetch origin` and branch from `origin/main` as `claude/fast-build-<date>`
    (or the session's assigned branch).
 3. **Workflow.** Run the saved workflow `fast-build-tests` with

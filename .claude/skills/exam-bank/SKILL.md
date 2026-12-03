@@ -21,6 +21,10 @@ Work in this order. Do not skip the validator between steps.
 
 ## 0. Research the exam before the spec
 
+First make sure the site does not already have it: `npx tsx scripts/check-duplicates.ts --name
+"<exam>" --search "<terms>"`. A `BLOCK` (same exam, or a state version of an existing family) is
+never built; a US state's version of a family with a state picker is added as a state version.
+
 A bank is only as good as what it was written from. Do this before step 1, and stop if it fails.
 
 1. **Find the exam owner's own documents.** The body that sets or runs the exam (the certifying

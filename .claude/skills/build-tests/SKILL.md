@@ -25,13 +25,31 @@ Rules that hold for the whole run:
 
 ## 1. Pick
 
+**Never build a test Tigertest already has** (John, 2026-12-03: five tests were rebuilt that the
+state versions of Real Estate and Life & Health Insurance already covered, and NY Boating and the
+CA and NY Notary tests should have been state versions of Boating and Notary). Before telling
+John the picks, and before suggesting what to build next, run:
+
+```bash
+npx tsx scripts/check-duplicates.ts <id,id,...>     # exits 1 if any pick is already covered
+npx tsx scripts/check-duplicates.ts --name "<exam>" --search "<terms>"   # for an idea not in the backlog
+```
+
+It checks every v1 and v2 exam, every state version (`EXAM_VARIANTS`), the catalog, `docs/exams/`
+and what the site search returns (`lib/duplicateCheck.ts`). `BLOCK` is never built. `REVIEW` is
+built only when its backlog entry has a `notDuplicate` sentence saying why the real exam is a
+different test from each hit. A state's version of a family the site already has (real estate,
+insurance, boating, notary, any test with a state picker) is a new state version through
+`variantOf` + `jurisdiction`, never a standalone exam.
+
 **The database key is never put in a cloud session, on purpose** (John, 2026-11-15: a session that
 reads outside websites should not hold a key to the live database). So there are two ways to pick:
 
 - **Ids given** (`/build-tests bcba,rpt`, the normal way from a phone): John got the list from a
   desktop session that ran the ranking. Do not run `scripts/build-queue.ts`. Read each id's entry
   in `tools/queue/backlog.json` (name, owner, region, engine, siblings). An id that is not in the
-  backlog, or is already in `lib/testCatalog.ts`, is skipped with a line saying why. For each v1
+  backlog, is already in `lib/testCatalog.ts`, or does not pass `scripts/check-duplicates.ts`, is
+  skipped with a line saying why. For each v1
   pick choose a free 100-wide `idBase`: the next unused hundred above the highest `idBase` in
   `lib/exams.ts`, one block per pick.
 - **A number or nothing** (`/build-tests 6`): this needs the ranking, which needs

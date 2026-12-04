@@ -51,7 +51,7 @@ export const TIGER_EXAM_IDS = [
   "cpafar", "cpareg", "nmls", "series63", "series65",
   "aswb", "arrt", "nce", "texesppr", "praxisplt",
   // Reviewed next-20 batch B roles without a close existing family mascot.
-  "nhie", "nptepta",
+  "nhie", "nptepta", "otr",
   // Reviewed next-20 batch C dietitian and human resources role mascots.
   "rdexam", "phr",
   // Italian language and citizenship study: complete eight-expression set.
@@ -100,8 +100,8 @@ const BORROWED_SETS: Record<string, string> = {
   uksiacctv: "uksia",
   uksiaguard: "uksia",
   armedguard: "security",
-  otr: "nptepta",
-  cota: "nptepta",
+  // The OTR and COTA exams share the occupational therapy mascot.
+  cota: "otr",
   ukcitbmap: "cscs",
   tsc: "cst",
   cmsrn: "nclex",

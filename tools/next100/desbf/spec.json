@@ -1,0 +1,198 @@
+{
+  "id": "desbf",
+  "stateCode": "DESBF",
+  "idBase": 62600,
+  "slug": "/sportbootfuehrerschein",
+  "landingPath": "/de/sportbootfuehrerschein-test",
+  "bankFile": "data/de-sportbootfuehrerschein-questions.json",
+  "sourcesDir": "tools/next100/desbf",
+  "name": "Sportbootführerschein See und Binnen",
+  "shortName": "Sportbootführerschein",
+  "examLabel": "Sportbootführerschein",
+  "fullName": "Sportbootführerschein See und Binnen: die theoretische Prüfung nach der Sportbootführerscheinverordnung",
+  "questionIdPrefix": "DESBF-",
+  "icon": "sailboat",
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "passPct": 77,
+  "language": "de",
+  "locale": "de-DE",
+  "english": {
+    "name": "German Boating Licence Exam (Sportbootführerschein See and Binnen)",
+    "shortName": "German boating licence",
+    "fullName": "German recreational boating licence theory exam (Sportbootführerschein See and Binnen), in German"
+  },
+  "blueprintComment": "Real exam (ELWIS Bewertungsschlüssel, Stand 31.10.2022, checked 2026-12-04): SBF Binnen with engine 30 questions in 45 minutes (7 Basis, pass 5; 23 specific, pass 18); SBF See 30 multiple-choice questions plus a Navigationsaufgabe in 60 minutes (7 Basis, pass 5; 23 specific, pass 18; chart task 9 points, pass 7). Taken on the same day, the Basis questions are asked once: 7 Basis + 23 See + 23 Binnen = 53. Scaled to 50 by largest remainder: Basis 6, See 22, Binnen 22, split within See and Binnen by SpFV Anlage 3 topics. Pass 77% (23 of 30). The chart task, separate grading of each part, the sailing supplement and the practical exam are not modelled.",
+  "categories": [
+    { "key": "desbfBasis", "label": "Basiswissen", "english": "Basic Knowledge", "perTest": 6, "segment": "BAS" },
+    { "key": "desbfSeeRecht", "label": "Verkehrsregeln See (KVR, SeeSchStrO)", "english": "Sea Rules of the Road", "perTest": 8, "segment": "SVR" },
+    { "key": "desbfSeeZeichen", "label": "Lichter, Schallsignale und Betonnung See", "english": "Sea Lights, Sound Signals & Buoyage", "perTest": 7, "segment": "SZE" },
+    { "key": "desbfSeeNav", "label": "Wetter, Gezeiten und Seemannschaft See", "english": "Sea Weather, Tides & Seamanship", "perTest": 7, "segment": "SNA" },
+    { "key": "desbfBinRecht", "label": "Verkehrsregeln Binnen (BinSchStrO)", "english": "Inland Rules of the Road", "perTest": 11, "segment": "BVR" },
+    { "key": "desbfBinZeichen", "label": "Lichter, Schallzeichen und Schifffahrtszeichen Binnen", "english": "Inland Lights, Sound Signals & Signs", "perTest": 11, "segment": "BZE" }
+  ],
+  "trainingSets": [
+    { "name": "Basiswissen und Verkehrsregeln See", "categories": ["desbfBasis", "desbfSeeRecht"] },
+    { "name": "Lichter, Betonnung und Wetter See", "categories": ["desbfSeeZeichen", "desbfSeeNav"] },
+    { "name": "Verkehrsregeln Binnen", "categories": ["desbfBinRecht"] },
+    { "name": "Lichter und Zeichen Binnen", "categories": ["desbfBinZeichen"] }
+  ],
+  "copy": {
+    "guestPrompt": "um deinen Fortschritt für den Sportbootführerschein zu speichern und jede falsche Antwort im Blick zu behalten",
+    "trainingHeading": "Übungssets",
+    "trainingSub": "Jedes Übungsset deckt einen Teil der Theorieprüfung für den Sportbootführerschein ab. Du bekommst sofort Rückmeldung, und falsch beantwortete Fragen kommen wieder, bis du sie sicher kannst.",
+    "testsHeading": "Probeprüfungen · 50 Fragen, 77 % zum Bestehen",
+    "heroSubs": [
+      "Vier Übungssets, vier Probeprüfungen mit 50 Fragen. Fang mit Basiswissen und Verkehrsregeln See an.",
+      "Erst die Sets meistern, dann die Probeprüfung.",
+      "Weiter so. Mach eine Probeprüfung und sieh, ob dir See oder Binnen mehr Fehler bringt.",
+      "Fehler wiederholen, dann noch einmal testen.",
+      "Alles grün für See und Binnen."
+    ],
+    "sourceLine": "Eigene Fragen nach Sportbootführerscheinverordnung, KVR, Seeschifffahrtsstraßen-Ordnung und Binnenschifffahrtsstraßen-Ordnung, Stand Dezember 2026. Nicht aus dem amtlichen Fragenkatalog.",
+    "weightLabel": "{n} von {total} Fragen je Probeprüfung"
+  },
+  "region": "DE",
+  "nonDriving": true,
+  "theme": { "hue": 206, "saturation": 40, "lightness": 10, "comment": "German boating licence exam (Sportbootführerschein) theme, deep North Sea navy" },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Four 50-question mock tests in German for the German recreational boating licence theory exam (Sportbootführerschein See and Binnen): basic knowledge, collision rules and SeeSchStrO, sea lights and buoyage, weather and tides, and the inland rules of the BinSchStrO.",
+    "org": "ELWIS / Wasserstraßen- und Schifffahrtsverwaltung des Bundes · Sportbootführerschein, in German",
+    "group": "Germany professional and licensing exams",
+    "aliases": "sportbootführerschein sportbootfuehrerschein sportbootfuhrerschein sportbootführerschein see sportbootführerschein binnen sportbootführerschein fragen sportbootführerschein test sportbootführerschein prüfung sbf see sbf binnen sbf see prüfung sbf binnen prüfung sbf fragen bootsführerschein bootsfuehrerschein bootsfuhrerschein bootsführerschein prüfung bootsführerschein fragen bootsführerschein test motorbootführerschein motorbootfuehrerschein bootsschein german sportbootführerschein german sportbootfuehrerschein",
+    "searchCases": [
+      ["sportbootführerschein", "DE"],
+      ["sbf binnen", "DE"],
+      ["bootsführerschein", "DE"],
+      ["german sportbootführerschein", "US"]
+    ],
+    "related": ["boating", "pcoc", "nzboat"]
+  },
+  "shareCard": {
+    "title": "German Boating Licence Exam",
+    "description": "Practise collision rules, lights, buoyage, weather and inland waterway rules in German for the Sportbootführerschein See and Binnen."
+  },
+  "teacherLed": "a Sportbootführerschein course (Bootsschule)",
+  "facts": {
+    "answer": "Germany has two recreational boating licences under the Sportbootführerscheinverordnung (SpFV): the Sportbootführerschein See for the sea waterways and the Sportbootführerschein Binnen for the inland federal waterways. Each has a theory and a practical exam. The theory paper uses multiple choice with four options and one correct answer. SBF Binnen with engine: 30 questions in 45 minutes, 7 basic (at least 5 correct) and 23 specific (at least 18). SBF See: 7 basic and 23 specific questions plus a chart task, 60 minutes. Taken on the same day, the basic questions are asked once. A licence is needed from 11.03 kW for combustion engines and 7.5 kW for electric motors. Tigertest has four 50-question mock tests in German covering both papers.",
+    "rows": [
+      { "label": "Run by", "value": "DMYV and DSV, commissioned by the federal transport ministry (BMDV)" },
+      { "label": "SBF Binnen theory", "value": "30 questions in 45 minutes: 7 basic (5 to pass), 23 specific (18 to pass)" },
+      { "label": "SBF See theory", "value": "7 basic and 23 specific questions plus a chart task (9 points, 7 to pass), 60 minutes" },
+      { "label": "Format", "value": "Multiple choice, four options, one correct" },
+      { "label": "Minimum age", "value": "16 for boats with an engine" },
+      { "label": "Licence needed from", "value": "11.03 kW combustion engine, 7.5 kW electric motor" },
+      { "label": "Language", "value": "German" },
+      { "label": "Tigertest mock tests", "value": "4 x 50 questions in German, 77% to pass" }
+    ],
+    "basedOn": "Sportbootführerscheinverordnung (SpFV) §§ 5, 6, 8 and Anlage 3 and the ELWIS Bewertungsschlüssel (Stand 31.10.2022), checked December 2026",
+    "source": {
+      "name": "ELWIS: Sportbootführerscheine (in German)",
+      "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node"
+    }
+  },
+  "landing": {
+    "metaTitle": "Sportbootführerschein Test 2026 - SBF See und Binnen üben",
+    "metaDescription": "Für den Sportbootführerschein See und Binnen üben: 200 eigene Fragen auf Deutsch zu Basiswissen, KVR, SeeSchStrO, Lichtern, Betonnung, Wetter und BinSchStrO, jede Antwort erklärt. Vier Probeprüfungen mit 50 Fragen.",
+    "keywords": "Sportbootführerschein, Sportbootführerschein See, Sportbootführerschein Binnen, SBF See Fragen, SBF Binnen Fragen, Bootsführerschein Prüfung, Bootsführerschein Fragen üben, Sportbootführerschein Theorie, Sportbootführerschein online üben, Motorbootführerschein",
+    "breadcrumb": { "home": "Start", "allTests": "Alle Tests", "current": "Sportbootführerschein Test" },
+    "h1": "Sportbootführerschein Test 2026: See und Binnen",
+    "subtitle": "200 Übungsfragen zum Sportbootführerschein See und Binnen, erklärt. Vier Probeprüfungen mit 50 Fragen. Kostenlos starten, ohne Anmeldung.",
+    "facts": {
+      "h2": "Die Theorieprüfung auf einen Blick",
+      "answer": "In Deutschland gibt es zwei Sportbootführerscheine nach der Sportbootführerscheinverordnung: den Sportbootführerschein See für die Seeschifffahrtsstraßen und den Sportbootführerschein Binnen für die Binnenschifffahrtsstraßen. Beide haben eine theoretische und eine praktische Prüfung. Die Theorie ist ein Fragebogen mit vier Antworten, von denen eine richtig ist. Für den SBF Binnen mit Antriebsmaschine sind es 30 Fragen in 45 Minuten, davon 7 Basisfragen (mindestens 5 richtig) und 23 spezifische Fragen (mindestens 18 richtig). Zum SBF See gehören 7 Basisfragen, 23 spezifische Fragen und eine Navigationsaufgabe, Prüfungszeit 60 Minuten. Wer beide Scheine am selben Tag macht, beantwortet die Basisfragen nur einmal.",
+      "tigertest": "Tigertest hat 200 eigene Übungsfragen auf Deutsch zu Basiswissen, See und Binnen. Die Fragen sind selbst geschrieben nach der Sportbootführerscheinverordnung, den Kollisionsverhütungsregeln, der Seeschifffahrtsstraßen-Ordnung und der Binnenschifffahrtsstraßen-Ordnung, nicht aus dem amtlichen Fragenkatalog. Jede Antwort wird erklärt.",
+      "rows": [
+        { "label": "SBF Binnen", "value": "30 Fragen in 45 Minuten: 7 Basisfragen, 23 spezifische Fragen" },
+        { "label": "SBF See", "value": "7 Basisfragen, 23 spezifische Fragen und Navigationsaufgabe, 60 Minuten" },
+        { "label": "Bestanden", "value": "Mindestens 5 von 7 Basisfragen und 18 von 23 spezifischen Fragen" },
+        { "label": "Antworten", "value": "Vier Antworten, eine davon richtig" },
+        { "label": "Mindestalter", "value": "16 Jahre für Sportboote mit Antriebsmaschine" },
+        { "label": "Führerscheinpflicht", "value": "Ab 11,03 kW Verbrennungsmotor oder 7,5 kW Elektromotor" }
+      ],
+      "footnote": "Nach §§ 5, 6 und 8 und Anlage 3 der Sportbootführerscheinverordnung und dem Bewertungsschlüssel auf ELWIS, Stand 31.10.2022, geprüft im Dezember 2026. Tigertest ist nicht mit ELWIS, der WSV, dem DMYV oder dem DSV verbunden.",
+      "source": {
+        "name": "ELWIS: Sportbootführerscheine",
+        "url": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node"
+      }
+    },
+    "howItWorks": {
+      "h2": "So funktioniert es",
+      "cards": [
+        {
+          "h3": "Erst üben, dann testen",
+          "p": "Vier Übungssets: Basiswissen und Verkehrsregeln See, Lichter, Betonnung und Wetter See, Verkehrsregeln Binnen sowie Lichter und Zeichen Binnen. Du bekommst sofort Rückmeldung, und falsch beantwortete Fragen kommen wieder, bis sie sitzen."
+        },
+        {
+          "h3": "Vier Probeprüfungen",
+          "p": "Vier Probeprüfungen mit je 50 Fragen, verteilt wie die Theorie für See und Binnen am selben Tag: 6 Basisfragen, 22 Fragen See und 22 Fragen Binnen. Bestanden ist eine Probeprüfung mit 77 % richtigen Antworten, das entspricht 23 von 30."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Die Prüfungsgebiete",
+      "p": "Die Inhalte legt Anlage 3 der Sportbootführerscheinverordnung fest. Jede Probeprüfung hier enthält Fragen aus allen sechs Gebieten.",
+      "items": [
+        "Basiswissen: Grundbegriffe, Fahrerlaubnis, allgemeine Ausweichregeln, Schallzeichen, Notzeichen (6 von 50 Fragen)",
+        "Verkehrsregeln See nach KVR und SeeSchStrO (8 von 50)",
+        "Lichter, Schallsignale und Betonnung See (7 von 50)",
+        "Wetter, Gezeiten und Seemannschaft See (7 von 50)",
+        "Verkehrsregeln Binnen nach BinSchStrO (11 von 50)",
+        "Lichter, Schallzeichen und Schifffahrtszeichen Binnen (11 von 50)"
+      ]
+    },
+    "howToPass": {
+      "h2": "So bereitest du dich auf die Theorie vor",
+      "steps": [
+        {
+          "h3": "1. Lerne die Ausweichregeln sicher",
+          "p": "Wer weicht wem aus: Maschinenfahrzeug, Segelfahrzeug, manövrierbehindertes Fahrzeug, Kleinfahrzeug. Auf See gelten die KVR, im Fahrwasser die SeeSchStrO, Binnen die BinSchStrO. Lerne, wo sich die Regeln unterscheiden."
+        },
+        {
+          "h3": "2. Präge dir Lichter und Tonnen ein",
+          "p": "Lichterführung, Kardinaltonnen und die Farben der Fahrwasserseiten werden gern gefragt. Achtung: Binnen sind die Seiten auf die Talfahrt bezogen, auf See auf das Einlaufen von See her."
+        },
+        {
+          "h3": "3. Übe die Schallzeichen",
+          "p": "Ein kurzer Ton, zwei kurze Töne, ein langer und zwei kurze: Viele Zeichen sehen ähnlich aus, haben aber auf See und Binnen eigene Bedeutungen."
+        },
+        {
+          "h3": "4. Achte auf beide Teile",
+          "p": "Basisfragen und spezifische Fragen werden in der echten Prüfung getrennt bewertet. Die Statistik zeigt dir, in welchem Gebiet du noch Fehler machst."
+        }
+      ]
+    },
+    "faqTitle": "Häufige Fragen zum Sportbootführerschein",
+    "faqs": [
+      {
+        "q": "Wie läuft die Theorieprüfung für den Sportbootführerschein ab?",
+        "a": "Du beantwortest einen Fragebogen mit vier Antworten je Frage, von denen eine richtig ist. Beim SBF Binnen mit Antriebsmaschine sind es 30 Fragen in 45 Minuten, beim SBF See 30 Fragen und eine Navigationsaufgabe in 60 Minuten. Basisfragen und spezifische Fragen werden getrennt bewertet. Danach folgt eine praktische Prüfung auf dem Boot."
+      },
+      {
+        "q": "Wie viele Fehler darf ich machen?",
+        "a": "Nach dem Bewertungsschlüssel auf ELWIS musst du mindestens 5 der 7 Basisfragen und mindestens 18 der 23 spezifischen Fragen richtig beantworten. Beim SBF See brauchst du in der Navigationsaufgabe zusätzlich mindestens 7 von 9 Punkten."
+      },
+      {
+        "q": "Ab wann brauche ich einen Sportbootführerschein?",
+        "a": "Nach § 5 der Sportbootführerscheinverordnung brauchst du keinen Führerschein für ein Sportboot mit Verbrennungsmotor bis 11,03 kW oder Elektromotor bis 7,5 kW. Darüber ist er auf See und Binnen Pflicht. Für Segelboote ist der SBF Binnen nur auf bestimmten Gewässern nötig."
+      },
+      {
+        "q": "Kann ich See und Binnen am selben Tag machen?",
+        "a": "Ja. Dann beantwortest du die Basisfragen nur einmal und dazu die spezifischen Fragen für See und Binnen. Die Probeprüfungen hier sind genau so aufgebaut: 6 Basisfragen, 22 Fragen See und 22 Fragen Binnen."
+      },
+      {
+        "q": "Was bildet Tigertest nicht ab?",
+        "a": "Die Navigationsaufgabe mit Seekarte, die getrennte Bewertung von Basis- und spezifischem Teil, die Zusatzfragen Segeln Binnen und die praktische Prüfung. Die Fragen sind selbst geschrieben und stammen nicht aus dem amtlichen Fragenkatalog, den du zusätzlich durcharbeiten solltest."
+      },
+      {
+        "q": "Ist der Sportbootführerschein Test bei Tigertest kostenlos?",
+        "a": "Du startest kostenlos und ohne Anmeldung: Die beiden Übungssets zum Teil See und die Probeprüfungen 1 und 2 sind kostenlos. Die Übungssets zum Teil Binnen und die Probeprüfungen 3 und 4 gehören zu Tigertest Premium (einmalige Zahlung, kein Abo). Mit einem kostenlosen Konto speicherst du deinen Fortschritt auf allen Geräten."
+      }
+    ],
+    "finalCta": {
+      "h2": "Jetzt für den Sportbootführerschein üben",
+      "p": "Kostenlos starten, ohne Anmeldung. 200 Fragen auf Deutsch für See und Binnen."
+    }
+  }
+}

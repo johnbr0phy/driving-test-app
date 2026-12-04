@@ -106,6 +106,70 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the ACAMS CAMS factsheet (2026), checked December 2026",
     source: { name: "ACAMS: CAMS Certified Anti-Money Laundering Specialist factsheet", url: "https://cdn.mediavalet.com/usva/acams/zeiaDohEe0K737_36hk31A/je-4hDbxGkG0SPoHsHswmQ/Original/EN_CAMS7_Factsheet.pdf" },
   },
+  desbf: {
+    answer:
+      "Germany has two recreational boating licences under the Sportbootführerscheinverordnung (SpFV): the Sportbootführerschein See for the sea waterways and the Sportbootführerschein Binnen for the inland federal waterways. Each has a theory and a practical exam. The theory paper uses multiple choice with four options and one correct answer. SBF Binnen with engine: 30 questions in 45 minutes, 7 basic (at least 5 correct) and 23 specific (at least 18). SBF See: 7 basic and 23 specific questions plus a chart task, 60 minutes. Taken on the same day, the basic questions are asked once. A licence is needed from 11.03 kW for combustion engines and 7.5 kW for electric motors. Tigertest has four 50-question mock tests in German covering both papers.",
+    rows: [
+      { label: "Run by", value: "DMYV and DSV, commissioned by the federal transport ministry (BMDV)" },
+      { label: "SBF Binnen theory", value: "30 questions in 45 minutes: 7 basic (5 to pass), 23 specific (18 to pass)" },
+      { label: "SBF See theory", value: "7 basic and 23 specific questions plus a chart task (9 points, 7 to pass), 60 minutes" },
+      { label: "Format", value: "Multiple choice, four options, one correct" },
+      { label: "Minimum age", value: "16 for boats with an engine" },
+      { label: "Licence needed from", value: "11.03 kW combustion engine, 7.5 kW electric motor" },
+      { label: "Language", value: "German" },
+      { label: "Tigertest mock tests", value: "4 x 50 questions in German, 77% to pass" },
+    ],
+    basedOn: "Sportbootführerscheinverordnung (SpFV) §§ 5, 6, 8 and Anlage 3 and the ELWIS Bewertungsschlüssel (Stand 31.10.2022), checked December 2026",
+    source: { name: "ELWIS: Sportbootführerscheine (in German)", url: "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node" },
+  },
+  rydayskip: {
+    answer:
+      "The RYA Day Skipper theory course prepares skippers to take a yacht or motor cruiser on short coastal passages by day. The RYA lists 40 hours of teaching plus exam time, covering seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing, plotting a course to steer, weather, tides and the collision regulations. The exam is set and marked by the RYA training centre that runs the course; the RYA does not publish a question count or pass mark.",
+    rows: [
+      { label: "Course length", value: "40 hours plus exam time" },
+      { label: "Format", value: "Classroom, online or distance learning" },
+      { label: "Experience needed", value: "Some practical experience desirable; no minimum age" },
+      { label: "Assessment", value: "Exam at the end of the course, set by the training centre" },
+    ],
+    basedOn: "the RYA Day Skipper Theory course pages, checked December 2026",
+    source: { name: "RYA: Day Skipper Theory course", url: "https://www.rya.org.uk/course-finder/day-skipper-theory-course/" },
+  },
+  asa101: {
+    answer:
+      "ASA 101 Keelboat Sailing 1 is the American Sailing Association's entry-level sailing certification. It has no prerequisites. You earn it at an ASA affiliate school by showing the required sailing skills on the water and passing a written exam on the ASA 101 knowledge standard. A certified sailor can skipper a sloop-rigged keelboat of about 20 to 27 feet in daylight, in light to moderate conditions with winds up to 15 knots.",
+    rows: [
+      { label: "Prerequisites", value: "None" },
+      { label: "Certification", value: "Written exam plus an on-the-water skills check" },
+      { label: "Boat", value: "Sloop-rigged keelboat, about 20 to 27 feet" },
+      { label: "Conditions", value: "Daylight, winds up to 15 knots" },
+    ],
+    basedOn: "the ASA 101 Keelboat Sailing 1 certification standard and ASA's certification pages, checked December 2026",
+    source: { name: "American Sailing: ASA 101 Keelboat Sailing 1 standard", url: "https://americansailing.com/wp-content/uploads/2025/01/Certification-ASA-101-Standards.pdf" },
+  },
+  wset3: {
+    answer:
+      "The WSET Level 3 Award in Wines is assessed by a closed-book theory exam and a blind tasting. The theory exam has two parts taken in two hours: 50 multiple-choice questions and four short written answer questions of 25 marks each. You need 55% in each part, and 55% in the tasting of two wines.",
+    rows: [
+      { label: "Multiple choice", value: "50 questions, 1 mark each" },
+      { label: "Written answers", value: "4 questions of 25 marks" },
+      { label: "Time", value: "2 hours for the theory paper" },
+      { label: "Pass mark", value: "55% in each part" },
+    ],
+    basedOn: "the WSET Level 3 Award in Wines Specification, Issue 2 (2022), checked December 2026",
+    source: { name: "WSET: Level 3 Award in Wines", url: "https://www.wsetglobal.com/qualifications/wset-level-3-award-in-wines/" },
+  },
+  uscgoupv: {
+    answer:
+      "The OUPV, or Six-Pack, license is the US Coast Guard credential to operate a vessel of less than 100 gross register tons carrying six or fewer passengers for hire. A near-coastal OUPV endorsement covers domestic waters up to 100 miles offshore, the Great Lakes and inland waters. The exam subjects are set out in 46 CFR 11.910, including the Navigation Rules, chart navigation, seamanship, safety and emergency procedures.",
+    rows: [
+      { label: "Vessels", value: "Under 100 GRT, six or fewer passengers for hire" },
+      { label: "Near-coastal route", value: "Up to 100 miles offshore, plus Great Lakes and inland" },
+      { label: "Experience", value: "12 months, with 3 months on ocean or near-coastal waters" },
+      { label: "Exam subjects", value: "46 CFR 11.910, Table 2" },
+    ],
+    basedOn: "46 CFR 11.467, 10.107 and 11.910 on eCFR, checked December 2026",
+    source: { name: "eCFR: 46 CFR 11.467, OUPV endorsement requirements", url: "https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11/subpart-D/section-11.467" },
+  },
   defisch: {
     answer:
       "Fishing law in Germany is state (Land) law, so each Land runs its own Fischerprüfung. In Bavaria, whose format Tigertest follows, the Staatliche Fischerprüfung is an online exam taken at a PC in an exam venue: 60 multiple-choice questions in 60 minutes, 12 from each of five subject areas. It is passed with at least 45 correct answers and no more than 6 errors in any one area. A preparatory course of at least 30 hours is required first. Tigertest has four 50-question mock tests in German with 10 questions per area.",

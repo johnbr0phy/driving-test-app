@@ -28,7 +28,7 @@ test("blocks an id that is already built", () => {
 });
 
 test("clears a test the site does not have", () => {
-  const r = checkDuplicate({ id: "candidate", name: "USCG OUPV Six-Pack captain license exam", region: "US", search: ["oupv test"] });
+  const r = checkDuplicate({ id: "candidate", name: "Certified Arborist exam", region: "US", search: ["isa arborist test"] });
   assert.equal(r.verdict, "clear", r.reasons.join("; "));
   assert.equal(r.buildable, true);
 });

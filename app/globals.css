@@ -8909,6 +8909,76 @@
     --brand-gradient-to: 2 40% 96%;
   }
 
+  /* USCG OUPV Six-Pack captain theme (US): deep offshore blue */
+  [data-theme="uscgoupv"] {
+    --brand: 202 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 202 40% 96%;
+    --brand-hover: 202 100% 6%;
+    --brand-dark: 202 100% 5%;
+    --brand-darker: 202 95% 4%;
+    --brand-muted: 202 30% 68%;
+    --brand-border: 202 30% 80%;
+    --brand-border-light: 202 25% 90%;
+    --brand-gradient-to: 192 40% 96%;
+  }
+
+  /* WSET Level 3 Award in Wines theme (global): deep claret */
+  [data-theme="wset3"] {
+    --brand: 345 90% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 90% 8%;
+    --brand-dark: 345 90% 6%;
+    --brand-darker: 345 85% 4%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
+  /* ASA 101 Keelboat Sailing theme (US): deep harbor teal */
+  [data-theme="asa101"] {
+    --brand: 181 97% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 181 40% 96%;
+    --brand-hover: 181 97% 6%;
+    --brand-dark: 181 97% 5%;
+    --brand-darker: 181 92% 4%;
+    --brand-muted: 181 30% 68%;
+    --brand-border: 181 30% 80%;
+    --brand-border-light: 181 25% 90%;
+    --brand-gradient-to: 171 40% 96%;
+  }
+
+  /* RYA Day Skipper theme (UK): deep night-sea teal, hue 196 */
+  [data-theme="rydayskip"] {
+    --brand: 196 50% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 196 40% 96%;
+    --brand-hover: 196 50% 6%;
+    --brand-dark: 196 50% 5%;
+    --brand-darker: 196 45% 4%;
+    --brand-muted: 196 30% 68%;
+    --brand-border: 196 30% 80%;
+    --brand-border-light: 196 25% 90%;
+    --brand-gradient-to: 186 40% 96%;
+  }
+
+  /* German boating licence exam (Sportbootführerschein) theme, deep North Sea navy */
+  [data-theme="desbf"] {
+    --brand: 206 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 206 40% 96%;
+    --brand-hover: 206 40% 6%;
+    --brand-dark: 206 40% 5%;
+    --brand-darker: 206 35% 4%;
+    --brand-muted: 206 30% 68%;
+    --brand-border: 206 30% 80%;
+    --brand-border-light: 206 25% 90%;
+    --brand-gradient-to: 196 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9015,6 +9085,66 @@
     --brand-muted: 132 30% 45%;
     --brand-dark: 132 40% 65%;
     --brand-darker: 132 35% 78%;
+  }
+
+  .dark [data-theme="desbf"] {
+    --brand: 206 40% 45.4%;
+    --brand-hover: 206 40% 37.4%;
+    --brand-light: 206 40% 13%;
+    --brand-gradient-to: 196 40% 11%;
+    --brand-border-light: 206 25% 24%;
+    --brand-border: 206 30% 34%;
+    --brand-muted: 206 30% 45%;
+    --brand-dark: 206 40% 65%;
+    --brand-darker: 206 35% 78%;
+  }
+
+  .dark [data-theme="rydayskip"] {
+    --brand: 196 50% 39.9%;
+    --brand-hover: 196 50% 31.9%;
+    --brand-light: 196 40% 13%;
+    --brand-gradient-to: 186 40% 11%;
+    --brand-border-light: 196 25% 24%;
+    --brand-border: 196 30% 34%;
+    --brand-muted: 196 30% 45%;
+    --brand-dark: 196 50% 65%;
+    --brand-darker: 196 45% 78%;
+  }
+
+  .dark [data-theme="asa101"] {
+    --brand: 181 97% 26.4%;
+    --brand-hover: 181 97% 18.4%;
+    --brand-light: 181 40% 13%;
+    --brand-gradient-to: 171 40% 11%;
+    --brand-border-light: 181 25% 24%;
+    --brand-border: 181 30% 34%;
+    --brand-muted: 181 30% 45%;
+    --brand-dark: 181 97% 65%;
+    --brand-darker: 181 92% 78%;
+  }
+
+  .dark [data-theme="wset3"] {
+    --brand: 345 90% 47.8%;
+    --brand-hover: 345 90% 39.8%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 90% 65%;
+    --brand-darker: 345 85% 78%;
+  }
+
+  .dark [data-theme="uscgoupv"] {
+    --brand: 202 100% 37.8%;
+    --brand-hover: 202 100% 29.8%;
+    --brand-light: 202 40% 13%;
+    --brand-gradient-to: 192 40% 11%;
+    --brand-border-light: 202 25% 24%;
+    --brand-border: 202 30% 34%;
+    --brand-muted: 202 30% 45%;
+    --brand-dark: 202 100% 65%;
+    --brand-darker: 202 95% 78%;
   }
 
   .dark [data-theme="defisch"] {

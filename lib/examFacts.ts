@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  wset3: {
+    answer:
+      "The WSET Level 3 Award in Wines is assessed by a closed-book theory exam and a blind tasting. The theory exam has two parts taken in two hours: 50 multiple-choice questions and four short written answer questions of 25 marks each. You need 55% in each part, and 55% in the tasting of two wines.",
+    rows: [
+      { label: "Multiple choice", value: "50 questions, 1 mark each" },
+      { label: "Written answers", value: "4 questions of 25 marks" },
+      { label: "Time", value: "2 hours for the theory paper" },
+      { label: "Pass mark", value: "55% in each part" },
+    ],
+    basedOn: "the WSET Level 3 Award in Wines Specification, Issue 2 (2022), checked December 2026",
+    source: { name: "WSET: Level 3 Award in Wines", url: "https://www.wsetglobal.com/qualifications/wset-level-3-award-in-wines/" },
+  },
   uscgoupv: {
     answer:
       "The OUPV, or Six-Pack, license is the US Coast Guard credential to operate a vessel of less than 100 gross register tons carrying six or fewer passengers for hire. A near-coastal OUPV endorsement covers domestic waters up to 100 miles offshore, the Great Lakes and inland waters. The exam subjects are set out in 46 CFR 11.910, including the Navigation Rules, chart navigation, seamanship, safety and emergency procedures.",

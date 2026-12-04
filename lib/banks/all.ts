@@ -478,3 +478,4 @@ import "./maltc";
 import "./nyccw";
 import "./defisch";
 import "./uscgoupv";
+import "./wset3";

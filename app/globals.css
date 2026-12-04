@@ -8853,6 +8853,20 @@
     --brand-gradient-to: 192 40% 96%;
   }
 
+  /* WSET Level 3 Award in Wines theme (global): deep claret */
+  [data-theme="wset3"] {
+    --brand: 345 90% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 90% 8%;
+    --brand-dark: 345 90% 6%;
+    --brand-darker: 345 85% 4%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8899,6 +8913,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="wset3"] {
+    --brand: 345 90% 47.8%;
+    --brand-hover: 345 90% 39.8%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 90% 65%;
+    --brand-darker: 345 85% 78%;
   }
 
   .dark [data-theme="uscgoupv"] {

@@ -239,6 +239,17 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    wset3Vineyard: "Vineyard: Natural & Human Factors",
+    wset3Winery: "Winemaking & Maturation",
+    wset3France: "France: Still Wines",
+    wset3Central: "Germany, Austria, Hungary & Greece",
+    wset3Italy: "Italy: Still Wines",
+    wset3Iberia: "Spain & Portugal: Still Wines",
+    wset3NorthAm: "USA & Canada",
+    wset3South: "Chile, Argentina, South Africa, Australia & NZ",
+    wset3Sparkling: "Sparkling Wines",
+    wset3Fortified: "Fortified Wines",
+    wset3Service: "Service, Faults & Food Pairing",
     uscgoupvRules: "Rules of the Road",
     uscgoupvNav: "Chart Navigation & Compass",
     uscgoupvWeather: "Tides, Currents & Weather",

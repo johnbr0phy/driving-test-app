@@ -1579,6 +1579,10 @@ export const SEARCH_LEADS: Record<string, string> = {
   "licensing medical saudi": "gulfmd",
   "licensure medical saudi": "gulfmd",
   "examination licensure medical saudi": "gulfmd",
+  // The NALA paralegal exam also covers legal ethics, and the CPP also says "payroll certification":
+  // these searches keep opening the MPRE and the FPC.
+  "ethics legal": "mpre",
+  "certification payroll": "fpc",
 };
 
 /** Everything a test can be found by (names, org, blurb, aliases), lowercased. */

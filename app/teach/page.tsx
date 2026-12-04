@@ -152,6 +152,14 @@ export default function TeachPage() {
                         )}
                       </p>
                       <p className="text-sm text-gray-600 dark:text-gray-300 truncate">{[cl.examName, cl.school, c.classCode(cl.code)].filter(Boolean).join(" · ")}</p>
+                      {cl.role === "owner" && (cl.ownerName || cl.pendingInvites) && (
+                        <p className="text-sm text-gray-700 dark:text-gray-200 truncate">
+                          {cl.ownerName && c.taughtBy(cl.teacherName)}
+                          {cl.pendingInvites ? (
+                            <span className={`${cl.ownerName ? "ml-2 " : ""}rounded-sm bg-amber-100 dark:bg-amber-900/50 px-1.5 py-0.5 text-[11px] font-medium text-amber-900 dark:text-amber-100`}>{c.invitePending}</span>
+                          ) : null}
+                        </p>
+                      )}
                       {facts.length > 0 && <p className="text-xs text-gray-500 dark:text-gray-400 truncate mt-0.5">{facts.join(" · ")}</p>}
                     </div>
                     <span className="text-sm text-gray-600 dark:text-gray-300 flex-shrink-0">

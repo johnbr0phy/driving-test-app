@@ -265,6 +265,8 @@ export const vi: TeachCopy = {
   correctPct: (pct) => `${pct}% đúng`,
   weakestTopic: (topic) => `Yếu nhất: ${topic}`,
   coTeaching: "Đồng giảng dạy",
+  taughtBy: (name) => `Giáo viên: ${name}`,
+  invitePending: "Lời mời đang chờ",
   copyAllLinks: "Sao chép tất cả link lớp",
   copiedAllLinks: "Đã sao chép tất cả link",
 

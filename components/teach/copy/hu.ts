@@ -266,6 +266,8 @@ export const hu: TeachCopy = {
   correctPct: (pct) => `${pct}% helyes`,
   weakestTopic: (topic) => `Leggyengébb téma: ${topic}`,
   coTeaching: "Társtanár",
+  taughtBy: (name) => `Tanár: ${name}`,
+  invitePending: "Meghívás függőben",
   copyAllLinks: "Az összes osztálylink másolása",
   copiedAllLinks: "Minden link másolva",
 

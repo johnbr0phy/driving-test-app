@@ -267,6 +267,8 @@ export const de: TeachCopy = {
   correctPct: (pct) => `${pct} % richtig`,
   weakestTopic: (topic) => `Schwächstes Thema: ${topic}`,
   coTeaching: "Co-Lehrkraft",
+  taughtBy: (name) => `Lehrkraft: ${name}`,
+  invitePending: "Einladung ausstehend",
   copyAllLinks: "Alle Klassenlinks kopieren",
   copiedAllLinks: "Alle Links kopiert",
 

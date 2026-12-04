@@ -82,3 +82,12 @@ test('a class taught by someone else shows their name to students and keeps the 
   assert.match(route, /createClassInvite\(/);
   assert.match(fs.readFileSync('app/api/classes/[code]/teachers/route.ts', 'utf8'), /name: classOwnerName\(c\)/);
 });
+
+test('/teach cards say who teaches a class made for someone else and flag pending invites', () => {
+  const route = fs.readFileSync('app/api/classes/route.ts', 'utf8');
+  assert.match(route, /where\("invitedBy", "==", caller\.uid\)/);
+  assert.match(route, /!i\.acceptedBy && i\.expiresAt > now/);
+  const page = fs.readFileSync('app/teach/page.tsx', 'utf8');
+  assert.match(page, /c\.taughtBy\(cl\.teacherName\)/);
+  assert.match(page, /c\.invitePending/);
+});

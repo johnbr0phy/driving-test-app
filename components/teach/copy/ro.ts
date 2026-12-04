@@ -269,6 +269,8 @@ export const ro: TeachCopy = {
   correctPct: (pct) => `${pct}% corect`,
   weakestTopic: (topic) => `Cea mai slabă temă: ${topic}`,
   coTeaching: "Co-profesor",
+  taughtBy: (name) => `Profesor: ${name}`,
+  invitePending: "Invitație în așteptare",
   copyAllLinks: "Copiază linkurile tuturor claselor",
   copiedAllLinks: "Toate linkurile au fost copiate",
 

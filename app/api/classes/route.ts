@@ -130,7 +130,17 @@ export async function POST(request: NextRequest) {
 export async function GET(request: NextRequest) {
   const caller = await requireCaller(request);
   if (!caller.ok) return caller.response;
-  const docs = await listTeacherClassDocs(caller.uid);
+  const now = new Date().toISOString();
+  const [docs, invites] = await Promise.all([
+    listTeacherClassDocs(caller.uid),
+    getAdminDb().collection("classInvites").where("invitedBy", "==", caller.uid).get(),
+  ]);
+  // Invites still waiting on an answer, per class, for the "Invite pending" tag.
+  const pending: Record<string, number> = {};
+  for (const d of invites.docs) {
+    const i = d.data();
+    if (!i.acceptedBy && i.expiresAt > now) pending[i.code] = (pending[i.code] ?? 0) + 1;
+  }
   const classes: ClassSummary[] = docs
     .map(({ data: c, role }) => ({
       code: c.code,
@@ -143,6 +153,8 @@ export async function GET(request: NextRequest) {
       createdAt: c.createdAt,
       memberCount: c.memberCount ?? 0,
       role,
+      ...(c.ownerName ? { ownerName: c.ownerName } : {}),
+      ...(role === "owner" && pending[c.code] ? { pendingInvites: pending[c.code] } : {}),
     }))
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
   return NextResponse.json({ classes });

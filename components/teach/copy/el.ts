@@ -267,6 +267,8 @@ export const el: TeachCopy = {
   correctPct: (pct) => `${pct}% σωστές`,
   weakestTopic: (topic) => `Πιο αδύναμη ενότητα: ${topic}`,
   coTeaching: "Συνδιδασκαλία",
+  taughtBy: (name) => `Εκπαιδευτικός: ${name}`,
+  invitePending: "Εκκρεμεί πρόσκληση",
   copyAllLinks: "Αντιγραφή όλων των συνδέσμων τάξεων",
   copiedAllLinks: "Αντιγράφηκαν όλοι οι σύνδεσμοι",
 

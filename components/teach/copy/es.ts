@@ -267,6 +267,8 @@ export const es: TeachCopy = {
   correctPct: (pct) => `${pct} % de aciertos`,
   weakestTopic: (topic) => `Tema más flojo: ${topic}`,
   coTeaching: "Co-docente",
+  taughtBy: (name) => `Docente: ${name}`,
+  invitePending: "Invitación pendiente",
   copyAllLinks: "Copiar todos los enlaces de clase",
   copiedAllLinks: "Todos los enlaces copiados",
 

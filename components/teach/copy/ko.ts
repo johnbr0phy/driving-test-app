@@ -265,6 +265,8 @@ export const ko: TeachCopy = {
   correctPct: (pct) => `정답률 ${pct}%`,
   weakestTopic: (topic) => `가장 약한 주제: ${topic}`,
   coTeaching: "공동 지도",
+  taughtBy: (name) => `강사: ${name}`,
+  invitePending: "초대 대기 중",
   copyAllLinks: "모든 반 링크 복사",
   copiedAllLinks: "모든 링크 복사됨",
 

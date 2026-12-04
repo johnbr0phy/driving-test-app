@@ -167,6 +167,10 @@ export interface ClassSummary extends ClassPublicInfo {
   memberCount: number;
   /** "owner" made the class; "coteacher" was invited to it. */
   role: "owner" | "coteacher";
+  /** Set when the owner made the class for another instructor (teacherName is theirs). */
+  ownerName?: string;
+  /** Unaccepted, unexpired co-teacher invites (owner's view only). */
+  pendingInvites?: number;
 }
 
 /** The /teach overview's numbers for one class (GET /api/classes/overview). */

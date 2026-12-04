@@ -245,6 +245,8 @@ export const nb: TeachCopy = {
   correctPct: (pct) => `${pct} % riktige`,
   weakestTopic: (topic) => `Svakeste tema: ${topic}`,
   coTeaching: "Medlærer",
+  taughtBy: (name) => `Lærer: ${name}`,
+  invitePending: "Invitasjon venter",
   copyAllLinks: "Kopier alle klasselenker",
   copiedAllLinks: "Alle lenker kopiert",
 

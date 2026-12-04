@@ -267,6 +267,8 @@ export const da: TeachCopy = {
   correctPct: (pct) => `${pct} % rigtige`,
   weakestTopic: (topic) => `Svageste emne: ${topic}`,
   coTeaching: "Medlærer",
+  taughtBy: (name) => `Underviser: ${name}`,
+  invitePending: "Invitation afventer",
   copyAllLinks: "Kopiér alle klasselinks",
   copiedAllLinks: "Alle links kopieret",
 

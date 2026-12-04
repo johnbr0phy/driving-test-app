@@ -268,6 +268,8 @@ export const fi: TeachCopy = {
   correctPct: (pct) => `${pct} % oikein`,
   weakestTopic: (topic) => `Heikoin aihe: ${topic}`,
   coTeaching: "Toisena opettajana",
+  taughtBy: (name) => `Opettaja: ${name}`,
+  invitePending: "Kutsu odottaa",
   copyAllLinks: "Kopioi kaikkien luokkien linkit",
   copiedAllLinks: "Kaikki linkit kopioitu",
 

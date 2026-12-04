@@ -273,6 +273,8 @@ export const pl: TeachCopy = {
   correctPct: (pct) => `${pct}% poprawnych`,
   weakestTopic: (topic) => `Najsłabszy temat: ${topic}`,
   coTeaching: "Współprowadzenie",
+  taughtBy: (name) => `Prowadzący: ${name}`,
+  invitePending: "Zaproszenie oczekuje",
   copyAllLinks: "Kopiuj linki wszystkich klas",
   copiedAllLinks: "Skopiowano wszystkie linki",
 

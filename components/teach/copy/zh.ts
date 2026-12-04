@@ -265,6 +265,8 @@ export const zh: TeachCopy = {
   correctPct: (pct) => `正确率 ${pct}%`,
   weakestTopic: (topic) => `最弱主题：${topic}`,
   coTeaching: "协同教学",
+  taughtBy: (name) => `授课老师：${name}`,
+  invitePending: "邀请待接受",
   copyAllLinks: "复制所有班级链接",
   copiedAllLinks: "已复制所有链接",
 

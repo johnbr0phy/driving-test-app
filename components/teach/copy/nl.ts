@@ -267,6 +267,8 @@ export const nl: TeachCopy = {
   correctPct: (pct) => `${pct}% goed`,
   weakestTopic: (topic) => `Zwakste onderwerp: ${topic}`,
   coTeaching: "Co-docent",
+  taughtBy: (name) => `Docent: ${name}`,
+  invitePending: "Uitnodiging in afwachting",
   copyAllLinks: "Alle klaslinks kopiëren",
   copiedAllLinks: "Alle links gekopieerd",
 

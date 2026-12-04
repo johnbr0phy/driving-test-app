@@ -267,6 +267,8 @@ export const sv: TeachCopy = {
   correctPct: (pct) => `${pct} % rätt`,
   weakestTopic: (topic) => `Svagaste område: ${topic}`,
   coTeaching: "Medlärare",
+  taughtBy: (name) => `Lärare: ${name}`,
+  invitePending: "Inbjudan väntar",
   copyAllLinks: "Kopiera alla klasslänkar",
   copiedAllLinks: "Alla länkar kopierade",
 

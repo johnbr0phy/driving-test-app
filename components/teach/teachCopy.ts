@@ -251,6 +251,8 @@ export interface TeachCopy {
   correctPct: (pct: number) => string;
   weakestTopic: (topic: string) => string;
   coTeaching: string;
+  taughtBy: (name: string) => string;
+  invitePending: string;
   copyAllLinks: string;
   copiedAllLinks: string;
 
@@ -549,6 +551,8 @@ export const teachEn: TeachCopy = {
   correctPct: (pct) => `${pct}% correct`,
   weakestTopic: (topic) => `Weakest: ${topic}`,
   coTeaching: "Co-teaching",
+  taughtBy: (name) => `Taught by ${name}`,
+  invitePending: "Invite pending",
   copyAllLinks: "Copy all class links",
   copiedAllLinks: "Copied all links",
 

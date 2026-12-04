@@ -1579,6 +1579,11 @@ export const SEARCH_LEADS: Record<string, string> = {
   "licensing medical saudi": "gulfmd",
   "licensure medical saudi": "gulfmd",
   "examination licensure medical saudi": "gulfmd",
+  // A bare "Führerschein" is the car licence; the boating licence's name only holds it inside
+  // "Sportbootführerschein".
+  führerschein: "detheorie",
+  fuehrerschein: "detheorie",
+  fuhrerschein: "detheorie",
 };
 
 /** Everything a test can be found by (names, org, blurb, aliases), lowercased. */

@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  uscgoupv: {
+    answer:
+      "The OUPV, or Six-Pack, license is the US Coast Guard credential to operate a vessel of less than 100 gross register tons carrying six or fewer passengers for hire. A near-coastal OUPV endorsement covers domestic waters up to 100 miles offshore, the Great Lakes and inland waters. The exam subjects are set out in 46 CFR 11.910, including the Navigation Rules, chart navigation, seamanship, safety and emergency procedures.",
+    rows: [
+      { label: "Vessels", value: "Under 100 GRT, six or fewer passengers for hire" },
+      { label: "Near-coastal route", value: "Up to 100 miles offshore, plus Great Lakes and inland" },
+      { label: "Experience", value: "12 months, with 3 months on ocean or near-coastal waters" },
+      { label: "Exam subjects", value: "46 CFR 11.910, Table 2" },
+    ],
+    basedOn: "46 CFR 11.467, 10.107 and 11.910 on eCFR, checked December 2026",
+    source: { name: "eCFR: 46 CFR 11.467, OUPV endorsement requirements", url: "https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11/subpart-D/section-11.467" },
+  },
   defisch: {
     answer:
       "Fishing law in Germany is state (Land) law, so each Land runs its own Fischerprüfung. In Bavaria, whose format Tigertest follows, the Staatliche Fischerprüfung is an online exam taken at a PC in an exam venue: 60 multiple-choice questions in 60 minutes, 12 from each of five subject areas. It is passed with at least 45 correct answers and no more than 6 errors in any one area. A preparatory course of at least 30 hours is required first. Tigertest has four 50-question mock tests in German with 10 questions per area.",

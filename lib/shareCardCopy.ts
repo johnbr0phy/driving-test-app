@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  uscgoupv: { description: "Practice for the Coast Guard OUPV Six-Pack captain's license exam: Navigation Rules, chart plotting, tides and weather, boat handling and emergencies." },
   defisch: { title: "German Fishing Licence Exam", description: "Practise fish species, freshwater ecology, stock care, tackle and fishing law in German for the Fischerprüfung." },
   ukwolvph: { title: "Free Wolverhampton Private Hire Practice Test", description: "200 original study questions on licensing, safeguarding, disability, privacy and road safety. Free to start." },
   bcrealestate: { title: "Free BC Real Estate Exam Practice Test", description: "200 original questions for the British Columbia real estate trading services exam: the Real Estate Services Act, agency, contracts, land title, strata, mortgage math and valuation." },

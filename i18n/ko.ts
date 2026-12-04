@@ -241,6 +241,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    uscgoupvRules: "Rules of the Road",
+    uscgoupvNav: "Chart Navigation & Compass",
+    uscgoupvWeather: "Tides, Currents & Weather",
+    uscgoupvHandling: "Boat Handling & Seamanship",
+    uscgoupvSafety: "Safety & Emergencies",
+    uscgoupvRegs: "Credentials & Vessel Regulations",
     defischFischkunde: "Fish Biology & Species",
     defischGewaesser: "Freshwater Ecology",
     defischHege: "Fish Stock Care & Water Protection",

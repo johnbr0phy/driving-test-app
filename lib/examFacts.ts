@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cacsc1: {
+    answer:
+      "Exam 1 of the Canadian Securities Course (CSC) from the Canadian Securities Institute is a proctored, multiple-choice exam of 100 questions in 2 hours, written remotely or at a test centre. You need 60% to pass, and each of the two CSC exams allows 3 attempts.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Attempts", value: "3 per exam" },
+    ],
+    basedOn: "the CSI Canadian Securities Course exam and credits page and the new CSC FAQs, checked December 2026",
+    source: { name: "CSI: Canadian Securities Course exam and credits", url: "https://www.csi.ca/en/learning/courses/csc/exam-credits" },
+  },
   cams: {
     answer:
       "CAMS is the Certified Anti-Money Laundering Specialist credential from ACAMS. The exam is computer-based and proctored, online or at a testing center, with 120 multiple-choice questions, both knowledge and scenario based, in 3.5 hours. It covers four domains: risks and methods of financial crime, global AFC frameworks, governance and regulation, building an AFC compliance program, and tools and technologies to fight financial crime.",

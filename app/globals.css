@@ -8853,6 +8853,20 @@
     --brand-gradient-to: 122 40% 96%;
   }
 
+  /* Canadian Securities Course Exam 1 theme (Canada): deep maple burgundy */
+  [data-theme="cacsc1"] {
+    --brand: 346 90% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 346 40% 96%;
+    --brand-hover: 346 90% 8%;
+    --brand-dark: 346 90% 6%;
+    --brand-darker: 346 85% 4%;
+    --brand-muted: 346 30% 68%;
+    --brand-border: 346 30% 80%;
+    --brand-border-light: 346 25% 90%;
+    --brand-gradient-to: 336 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8899,6 +8913,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cacsc1"] {
+    --brand: 346 90% 47.9%;
+    --brand-hover: 346 90% 39.9%;
+    --brand-light: 346 40% 13%;
+    --brand-gradient-to: 336 40% 11%;
+    --brand-border-light: 346 25% 24%;
+    --brand-border: 346 30% 34%;
+    --brand-muted: 346 30% 45%;
+    --brand-dark: 346 90% 65%;
+    --brand-darker: 346 85% 78%;
   }
 
   .dark [data-theme="cams"] {

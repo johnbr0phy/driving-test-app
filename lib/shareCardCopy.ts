@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  cacsc1: { description: "Original practice questions on every Exam 1 topic of the Canadian Securities Course, with explanations." },
   cams: { description: "Original CAMS practice questions on money laundering methods, FATF Standards, compliance programs and screening tools." },
   defisch: { title: "German Fishing Licence Exam", description: "Practise fish species, freshwater ecology, stock care, tackle and fishing law in German for the Fischerprüfung." },
   ukwolvph: { title: "Free Wolverhampton Private Hire Practice Test", description: "200 original study questions on licensing, safeguarding, disability, privacy and road safety. Free to start." },

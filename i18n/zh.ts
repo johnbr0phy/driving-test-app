@@ -241,6 +241,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cacsc1Marketplace: "The Canadian Investment Marketplace",
+    cacsc1Economy: "The Economy",
+    cacsc1FixedTypes: "Fixed-Income Features & Types",
+    cacsc1FixedPricing: "Fixed-Income Pricing & Trading",
+    cacsc1Shares: "Common & Preferred Shares",
+    cacsc1EquityTrades: "Equity Transactions",
+    cacsc1Derivatives: "Derivatives",
+    cacsc1Corporations: "Corporations & Financial Statements",
+    cacsc1Financing: "Financing & Listing Securities",
     camsRisks: "Risks & Methods of Financial Crime",
     camsFrameworks: "Global AFC Frameworks & Regulation",
     camsProgram: "Building an AFC Compliance Program",

@@ -479,3 +479,4 @@ import "./nyccw";
 import "./defisch";
 import "./uscgoupv";
 import "./wset3";
+import "./asa101";

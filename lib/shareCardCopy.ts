@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  asa101: { description: "Practice for the ASA 101 Keelboat Sailing 1 written exam: sailboat parts, sail trim, points of sail, navigation rules, buoys, safety gear and knots." },
   wset3: { description: "Practice the WSET Level 3 Award in Wines multiple-choice paper: 200 original questions on viticulture, winemaking, the wines of the world, sparkling and fortified wines and service." },
   uscgoupv: { description: "Practice for the Coast Guard OUPV Six-Pack captain's license exam: Navigation Rules, chart plotting, tides and weather, boat handling and emergencies." },
   defisch: { title: "German Fishing Licence Exam", description: "Practise fish species, freshwater ecology, stock care, tackle and fishing law in German for the Fischerprüfung." },

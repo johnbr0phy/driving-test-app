@@ -8867,6 +8867,20 @@
     --brand-gradient-to: 335 40% 96%;
   }
 
+  /* ASA 101 Keelboat Sailing theme (US): deep harbor teal */
+  [data-theme="asa101"] {
+    --brand: 181 97% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 181 40% 96%;
+    --brand-hover: 181 97% 6%;
+    --brand-dark: 181 97% 5%;
+    --brand-darker: 181 92% 4%;
+    --brand-muted: 181 30% 68%;
+    --brand-border: 181 30% 80%;
+    --brand-border-light: 181 25% 90%;
+    --brand-gradient-to: 171 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8913,6 +8927,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="asa101"] {
+    --brand: 181 97% 26.4%;
+    --brand-hover: 181 97% 18.4%;
+    --brand-light: 181 40% 13%;
+    --brand-gradient-to: 171 40% 11%;
+    --brand-border-light: 181 25% 24%;
+    --brand-border: 181 30% 34%;
+    --brand-muted: 181 30% 45%;
+    --brand-dark: 181 97% 65%;
+    --brand-darker: 181 92% 78%;
   }
 
   .dark [data-theme="wset3"] {

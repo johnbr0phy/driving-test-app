@@ -241,6 +241,14 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    asa101Parts: "Boat Parts & Rigging",
+    asa101Sails: "Sails & Sail Controls",
+    asa101Terms: "Sailing Terms",
+    asa101Points: "Points of Sail & Maneuvers",
+    asa101Rules: "Navigation Rules",
+    asa101Aids: "Aids to Navigation",
+    asa101Safety: "Safety Gear, Lights & Reporting",
+    asa101Seaman: "Knots, Docking & Man Overboard",
     wset3Vineyard: "Vineyard: Natural & Human Factors",
     wset3Winery: "Winemaking & Maturation",
     wset3France: "France: Still Wines",

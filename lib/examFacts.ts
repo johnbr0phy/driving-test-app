@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  asa101: {
+    answer:
+      "ASA 101 Keelboat Sailing 1 is the American Sailing Association's entry-level sailing certification. It has no prerequisites. You earn it at an ASA affiliate school by showing the required sailing skills on the water and passing a written exam on the ASA 101 knowledge standard. A certified sailor can skipper a sloop-rigged keelboat of about 20 to 27 feet in daylight, in light to moderate conditions with winds up to 15 knots.",
+    rows: [
+      { label: "Prerequisites", value: "None" },
+      { label: "Certification", value: "Written exam plus an on-the-water skills check" },
+      { label: "Boat", value: "Sloop-rigged keelboat, about 20 to 27 feet" },
+      { label: "Conditions", value: "Daylight, winds up to 15 knots" },
+    ],
+    basedOn: "the ASA 101 Keelboat Sailing 1 certification standard and ASA's certification pages, checked December 2026",
+    source: { name: "American Sailing: ASA 101 Keelboat Sailing 1 standard", url: "https://americansailing.com/wp-content/uploads/2025/01/Certification-ASA-101-Standards.pdf" },
+  },
   wset3: {
     answer:
       "The WSET Level 3 Award in Wines is assessed by a closed-book theory exam and a blind tasting. The theory exam has two parts taken in two hours: 50 multiple-choice questions and four short written answer questions of 25 marks each. You need 55% in each part, and 55% in the tasting of two wines.",

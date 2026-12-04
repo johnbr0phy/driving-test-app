@@ -480,3 +480,4 @@ import "./defisch";
 import "./cams";
 import "./cacsc1";
 import "./cpp";
+import "./faafoi";

@@ -239,6 +239,14 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    foiBehavior: "Human Behavior & Communication",
+    foiLearnTheory: "Learning Theory, Perception & Laws of Learning",
+    foiSkills: "Skills, Errors, Memory & Transfer",
+    foiPlanning: "Objectives & Lesson Planning",
+    foiMethods: "Teaching Methods & Instructional Aids",
+    foiAssess: "Assessment, Critique & Questioning",
+    foiProfessional: "Instructor Responsibilities & Professionalism",
+    foiRisk: "Risk Management & Accident Prevention",
     cppStatusFlsa: "Worker Status & FLSA",
     cppTaxBenefits: "Taxes, Benefits, Forms & Pay Methods",
     cppCompliance: "Compliance, Global & Multistate",

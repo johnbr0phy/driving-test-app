@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faafoi: {
+    answer:
+      "The FAA Fundamentals of Instructing (FOI) knowledge test is the teaching-theory test flight instructor applicants pass before their practical test, unless 14 CFR 61.183(e) exempts them. It has 50 multiple-choice questions with three answer choices, 1.5 hours to answer them, a 70% passing score and a minimum age of 16, and it draws on the Fundamentals of Instructing area of the Flight Instructor ACS and the Aviation Instructor's Handbook.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice, 3 options each" },
+      { label: "Time", value: "1.5 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Minimum age", value: "16" },
+    ],
+    basedOn: "the knowledge test table in the Flight Instructor for Airplane ACS (FAA-S-ACS-25) and the FAA FOI sample question page, checked December 2026",
+    source: { name: "FAA: Flight Instructor for Airplane Category ACS (FAA-S-ACS-25)", url: "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf" },
+  },
   cpp: {
     answer:
       "The CPP (Certified Payroll Professional) is PayrollOrg's advanced payroll certification. The exam has 190 multiple-choice questions, 165 scored and 25 unscored pre-test items, each with four options, and you have 4 hours. Exams from September 5, 2026 to September 3, 2027 test federal law in effect January 1, 2026. PayrollOrg reports a scaled score, with 300 needed to pass, and publishes no percentage.",

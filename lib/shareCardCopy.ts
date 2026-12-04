@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  faafoi: { title: "FAA FOI Practice Test", description: "Practice the FAA Fundamentals of Instructing knowledge test: how people learn, teaching methods, assessment and risk management." },
   cpp: { description: "Original CPP practice questions on the 2026 PayrollOrg outline: FLSA, taxes, fringe benefits, global payroll, systems, audits and accounting." },
   cacsc1: { description: "Original practice questions on every Exam 1 topic of the Canadian Securities Course, with explanations." },
   cams: { description: "Original CAMS practice questions on money laundering methods, FATF Standards, compliance programs and screening tools." },

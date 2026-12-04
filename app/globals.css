@@ -8881,6 +8881,20 @@
     --brand-gradient-to: 132 40% 96%;
   }
 
+  /* FAA Fundamentals of Instructing theme (US): chalkboard green */
+  [data-theme="faafoi"] {
+    --brand: 142 25% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 142 40% 96%;
+    --brand-hover: 142 25% 10%;
+    --brand-dark: 142 25% 8%;
+    --brand-darker: 142 20% 5%;
+    --brand-muted: 142 30% 68%;
+    --brand-border: 142 30% 80%;
+    --brand-border-light: 142 25% 90%;
+    --brand-gradient-to: 132 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8927,6 +8941,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="faafoi"] {
+    --brand: 142 25% 40.1%;
+    --brand-hover: 142 25% 32.1%;
+    --brand-light: 142 40% 13%;
+    --brand-gradient-to: 132 40% 11%;
+    --brand-border-light: 142 25% 24%;
+    --brand-border: 142 30% 34%;
+    --brand-muted: 142 30% 45%;
+    --brand-dark: 142 25% 65%;
+    --brand-darker: 142 20% 78%;
   }
 
   .dark [data-theme="cpp"] {

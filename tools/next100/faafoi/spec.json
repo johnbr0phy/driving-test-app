@@ -1,0 +1,266 @@
+{
+  "id": "faafoi",
+  "stateCode": "FAAFOI",
+  "idBase": 63000,
+  "slug": "/faa-fundamentals-of-instructing",
+  "landingPath": "/faa-fundamentals-of-instructing-practice-test",
+  "bankFile": "data/faa-foi-questions.json",
+  "sourcesDir": "tools/next100/faafoi",
+  "name": "FAA Fundamentals of Instructing Practice Test",
+  "shortName": "FAA FOI",
+  "examLabel": "FOI knowledge test",
+  "fullName": "FAA Fundamentals of Instructing (FOI) knowledge test",
+  "questionIdPrefix": "FAAFOI-",
+  "icon": "plane",
+  "passPct": 70,
+  "blueprintComment": "FAA-S-ACS-25 Flight Instructor for Airplane ACS (November 2023; checked 2026-12-04), Area of Operation I, Fundamentals of Instructing, Tasks A to F. The FOI knowledge test (50 questions, 1.5 hours, 70% to pass, from the ACS knowledge test table) has no published weights, so each part is weighted by its share of the 92 leaf knowledge elements: A human behavior and communication 14, B1 learning theory, perception, laws and domains (K1 to K8) 11, B2 skills, errors, memory and transfer (K9 to K16) 14, C1 teaching process, objectives and lesson planning (K1 to K4, K10) 11, C2 delivery methods, e-learning, aids and integrated instruction (K5 to K9) 13, D assessment 11, E professionalism 9, F risk management 9. Scaled to 50 by largest remainder (tie between A and B2 to A): 8, 6, 7, 6, 7, 6, 5, 5.",
+  "categories": [
+    {
+      "key": "foiBehavior",
+      "label": "Human Behavior & Communication",
+      "perTest": 8,
+      "segment": "BEH"
+    },
+    {
+      "key": "foiLearnTheory",
+      "label": "Learning Theory, Perception & Laws of Learning",
+      "perTest": 6,
+      "segment": "LTH"
+    },
+    {
+      "key": "foiSkills",
+      "label": "Skills, Errors, Memory & Transfer",
+      "perTest": 7,
+      "segment": "SKL"
+    },
+    {
+      "key": "foiPlanning",
+      "label": "Objectives & Lesson Planning",
+      "perTest": 6,
+      "segment": "PLN"
+    },
+    {
+      "key": "foiMethods",
+      "label": "Teaching Methods & Instructional Aids",
+      "perTest": 7,
+      "segment": "MTH"
+    },
+    {
+      "key": "foiAssess",
+      "label": "Assessment, Critique & Questioning",
+      "perTest": 6,
+      "segment": "ASM"
+    },
+    {
+      "key": "foiProfessional",
+      "label": "Instructor Responsibilities & Professionalism",
+      "perTest": 5,
+      "segment": "PRO"
+    },
+    {
+      "key": "foiRisk",
+      "label": "Risk Management & Accident Prevention",
+      "perTest": 5,
+      "segment": "RSK"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Human Behavior & Learning Theory",
+      "categories": [
+        "foiBehavior",
+        "foiLearnTheory"
+      ]
+    },
+    {
+      "name": "Skills, Memory & Lesson Planning",
+      "categories": [
+        "foiSkills",
+        "foiPlanning"
+      ]
+    },
+    {
+      "name": "Teaching Methods & Assessment",
+      "categories": [
+        "foiMethods",
+        "foiAssess"
+      ]
+    },
+    {
+      "name": "Professionalism & Risk Management",
+      "categories": [
+        "foiProfessional",
+        "foiRisk"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FAA Fundamentals of Instructing progress and track every question you miss",
+    "trainingSub": "Four sets that follow the six Fundamentals of Instructing tasks in the Flight Instructor ACS, from human behavior and how people learn to teaching methods, assessment, professionalism and risk management. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions like the FOI knowledge test, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Human Behavior & Learning Theory.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your FOI knowledge test."
+    ],
+    "sourceLine": "Based on Area of Operation I of the FAA Flight Instructor ACS and the Aviation Instructor's Handbook (FAA-H-8083-9B). Original questions, not FAA test items."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 142,
+    "saturation": 25,
+    "lightness": 14,
+    "comment": "FAA Fundamentals of Instructing theme (US): chalkboard green"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practice for the FAA Fundamentals of Instructing (FOI) knowledge test that flight instructor applicants take: human behavior and communication, the learning process, lesson planning and teaching methods, assessment and critique, instructor professionalism and teaching risk management, in 50-question tests with the 70% pass mark.",
+    "org": "FAA · Flight Instructor ACS (FAA-S-ACS-25) and Aviation Instructor's Handbook",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "faa fundamentals of instructing foi foi test foi knowledge test foi exam fundamentals of instructing knowledge test cfi foi foi written aviation instructors handbook faa-h-8083-9",
+    "searchCases": [
+      [
+        "fundamentals of instructing",
+        "US"
+      ],
+      [
+        "foi test",
+        "US"
+      ],
+      [
+        "faa foi",
+        "US"
+      ]
+    ],
+    "related": [
+      "faapvt",
+      "faaifr",
+      "faacax"
+    ]
+  },
+  "shareCard": {
+    "title": "FAA FOI Practice Test",
+    "description": "Practice the FAA Fundamentals of Instructing knowledge test: how people learn, teaching methods, assessment and risk management."
+  },
+  "teacherLed": "a flight instructor or ground instructor course",
+  "facts": {
+    "answer": "The FAA Fundamentals of Instructing (FOI) knowledge test is the teaching-theory test flight instructor applicants pass before their practical test, unless 14 CFR 61.183(e) exempts them. It has 50 multiple-choice questions with three answer choices, 1.5 hours to answer them, a 70% passing score and a minimum age of 16, and it draws on the Fundamentals of Instructing area of the Flight Instructor ACS and the Aviation Instructor's Handbook.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice, 3 options each"
+      },
+      {
+        "label": "Time",
+        "value": "1.5 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "70%"
+      },
+      {
+        "label": "Minimum age",
+        "value": "16"
+      }
+    ],
+    "basedOn": "the knowledge test table in the Flight Instructor for Airplane ACS (FAA-S-ACS-25) and the FAA FOI sample question page, checked December 2026",
+    "source": {
+      "name": "FAA: Flight Instructor for Airplane Category ACS (FAA-S-ACS-25)",
+      "url": "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FAA Fundamentals of Instructing Practice Test 2026 - FOI Prep",
+    "metaDescription": "FAA FOI practice: 200 original questions on human behavior, the learning process, lesson planning, teaching methods, assessment and risk management. Start free.",
+    "description": "Practice for the FAA Fundamentals of Instructing (FOI) knowledge test: 200 original questions across the six Fundamentals of Instructing tasks of the Flight Instructor ACS, from human behavior, defense mechanisms and effective communication to learning theory, the laws of learning, memory, lesson plans, teaching methods, assessment, instructor professionalism and teaching risk management. Four 50-question tests with the 70% passing score and an explanation on every question.",
+    "keywords": "FAA FOI practice test, fundamentals of instructing practice test, FOI knowledge test questions, CFI FOI exam, FOI written test, Aviation Instructor's Handbook questions, FOI test 2026",
+    "currency": "USD",
+    "subtitle": "200 Fundamentals of Instructing questions with the real 70% passing score. Free to start, no account needed.",
+    "featureList": [
+      "200 FAA Fundamentals of Instructing practice questions",
+      "4 practice tests of 50 questions with the 70% passing score",
+      "Tests spread across all six FOI tasks of the Flight Instructor ACS",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Human Behavior & Learning Theory to Professionalism & Risk Management. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests spread across the six Fundamentals of Instructing tasks, with the same 70% passing score and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Flight Instructor ACS",
+    "blueprintIntro": "The FOI knowledge test covers Area of Operation I of the Flight Instructor ACS, Fundamentals of Instructing, which has six tasks. The FAA does not publish how many questions come from each task, so the practice tests here weight each task by how many knowledge elements the ACS lists for it. The learning process and course development carry the most elements.",
+    "contentAreas": [
+      {
+        "name": "A. Effects of Human Behavior and Communication on the Learning Process",
+        "weight": "14 of 92 elements"
+      },
+      {
+        "name": "B. Learning Process",
+        "weight": "25 of 92 elements"
+      },
+      {
+        "name": "C. Course Development, Lesson Plans, and Classroom Training Techniques",
+        "weight": "24 of 92 elements"
+      },
+      {
+        "name": "D. Student Evaluation, Assessment, and Testing",
+        "weight": "11 of 92 elements"
+      },
+      {
+        "name": "E. Elements of Effective Teaching in a Professional Environment",
+        "weight": "9 of 92 elements"
+      },
+      {
+        "name": "F. Elements of Effective Teaching that Include Risk Management and Accident Prevention",
+        "weight": "9 of 92 elements"
+      }
+    ],
+    "studyHeading": "How to Pass the FAA FOI Knowledge Test",
+    "studyTips": [
+      {
+        "title": "Learn the lists and what they are for",
+        "body": "The FOI rests on named lists: the laws of learning, the levels of learning, the defense mechanisms, the barriers to communication, the steps of the teaching process and the phases of demonstration-performance. Know each item well enough to spot it in a short example, not just recite it."
+      },
+      {
+        "title": "Read the Aviation Instructor's Handbook",
+        "body": "The FOI tasks in the ACS all point to the Aviation Instructor's Handbook (FAA-H-8083-9B). Read it chapter by chapter, then use the training sets here to check each chapter before you move on."
+      },
+      {
+        "title": "Think about real teaching moments",
+        "body": "Many questions describe a learner's behavior or an instructor's choice and ask what it shows. Picture yourself teaching a lesson: which law of learning, assessment type or teaching method fits what is happening?"
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "FAA Fundamentals of Instructing Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the FAA FOI knowledge test?",
+        "a": "The Flight Instructor ACS lists 50 questions for the Fundamentals of Instructing test, with 1.5 hours to answer them, a passing score of 70 and a minimum age of 16. The FAA sample question page shows three answer choices per question. The practice tests here use 50 questions and the same 70% passing score."
+      },
+      {
+        "q": "Who has to take the Fundamentals of Instructing test?",
+        "a": "Flight instructor applicants take it before their practical test. The Flight Instructor ACS notes that the FOI test applies unless the applicant meets the criteria in 14 CFR 61.183(e), so check that rule and ask your instructor or the FAA whether it applies to you."
+      },
+      {
+        "q": "What does the FOI test cover?",
+        "a": "It covers Area of Operation I of the Flight Instructor ACS: human behavior and communication, the learning process, course development and lesson plans, assessment and testing, instructor professionalism, and teaching risk management and accident prevention. The main reference is the Aviation Instructor's Handbook (FAA-H-8083-9B)."
+      },
+      {
+        "q": "Are these the real FAA test questions?",
+        "a": "No. Every question here is written by Tigertest from the Flight Instructor ACS and the Aviation Instructor's Handbook, so it covers the same knowledge without copying the FAA question bank. Tigertest is not affiliated with the FAA."
+      },
+      {
+        "q": "Why do the practice questions have four choices when the FAA test has three?",
+        "a": "Tigertest uses four choices on every practice test. A fourth option makes guessing harder, so if you can pick the right answer from four you will find three-choice questions easier, not harder."
+      }
+    ],
+    "ctaHeading": "Ready to Become an Instructor?",
+    "ctaText": "Start for free. No account required. 200 questions across all six Fundamentals of Instructing tasks.",
+    "teachClass": "a flight or ground instructor class",
+    "teachWhat": "instructing topics"
+  }
+}

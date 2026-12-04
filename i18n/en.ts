@@ -239,6 +239,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    desbfBasis: "Basic Knowledge",
+    desbfSeeRecht: "Sea Rules of the Road",
+    desbfSeeZeichen: "Sea Lights, Sound Signals & Buoyage",
+    desbfSeeNav: "Sea Weather, Tides & Seamanship",
+    desbfBinRecht: "Inland Rules of the Road",
+    desbfBinZeichen: "Inland Lights, Sound Signals & Signs",
     rydayskipSeamanship: "Seamanship, Safety & Radio",
     rydayskipCharts: "Charts, Datum & Compass",
     rydayskipPosition: "Position Fixing & Course to Steer",

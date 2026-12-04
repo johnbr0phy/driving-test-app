@@ -94,6 +94,7 @@ import roadmedRo from "@/lib/landings/roadmed.ro.json";
 import rorezidRo from "@/lib/landings/rorezid.ro.json";
 import sehpSv from "@/lib/landings/sehp.sv.json";
 import defischDe from "@/lib/landings/defisch.de.json";
+import desbfDe from "@/lib/landings/desbf.de.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nocarb.nb": nocarbNb as TranslatedLandingContent,
@@ -160,6 +161,7 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "rorezid.ro": rorezidRo as TranslatedLandingContent,
   "sehp.sv": sehpSv as TranslatedLandingContent,
   "defisch.de": defischDe as TranslatedLandingContent,
+  "desbf.de": desbfDe as TranslatedLandingContent,
 };
 
 /** The landing content of `examId` in `lang`, if one is registered. */

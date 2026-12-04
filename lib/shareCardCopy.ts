@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  desbf: { title: "German Boating Licence Exam", description: "Practise collision rules, lights, buoyage, weather and inland waterway rules in German for the Sportbootführerschein See and Binnen." },
   rydayskip: { title: "RYA Day Skipper Theory Practice Test", description: "200 original Day Skipper questions on seamanship, charts, buoyage, tides, weather and the collision regulations." },
   asa101: { description: "Practice for the ASA 101 Keelboat Sailing 1 written exam: sailboat parts, sail trim, points of sail, navigation rules, buoys, safety gear and knots." },
   wset3: { description: "Practice the WSET Level 3 Award in Wines multiple-choice paper: 200 original questions on viticulture, winemaking, the wines of the world, sparkling and fortified wines and service." },

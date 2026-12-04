@@ -8895,6 +8895,20 @@
     --brand-gradient-to: 186 40% 96%;
   }
 
+  /* German boating licence exam (Sportbootführerschein) theme, deep North Sea navy */
+  [data-theme="desbf"] {
+    --brand: 206 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 206 40% 96%;
+    --brand-hover: 206 40% 6%;
+    --brand-dark: 206 40% 5%;
+    --brand-darker: 206 35% 4%;
+    --brand-muted: 206 30% 68%;
+    --brand-border: 206 30% 80%;
+    --brand-border-light: 206 25% 90%;
+    --brand-gradient-to: 196 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8941,6 +8955,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="desbf"] {
+    --brand: 206 40% 45.4%;
+    --brand-hover: 206 40% 37.4%;
+    --brand-light: 206 40% 13%;
+    --brand-gradient-to: 196 40% 11%;
+    --brand-border-light: 206 25% 24%;
+    --brand-border: 206 30% 34%;
+    --brand-muted: 206 30% 45%;
+    --brand-dark: 206 40% 65%;
+    --brand-darker: 206 35% 78%;
   }
 
   .dark [data-theme="rydayskip"] {

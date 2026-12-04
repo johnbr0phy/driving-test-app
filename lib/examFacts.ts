@@ -44,6 +44,22 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  desbf: {
+    answer:
+      "Germany has two recreational boating licences under the Sportbootführerscheinverordnung (SpFV): the Sportbootführerschein See for the sea waterways and the Sportbootführerschein Binnen for the inland federal waterways. Each has a theory and a practical exam. The theory paper uses multiple choice with four options and one correct answer. SBF Binnen with engine: 30 questions in 45 minutes, 7 basic (at least 5 correct) and 23 specific (at least 18). SBF See: 7 basic and 23 specific questions plus a chart task, 60 minutes. Taken on the same day, the basic questions are asked once. A licence is needed from 11.03 kW for combustion engines and 7.5 kW for electric motors. Tigertest has four 50-question mock tests in German covering both papers.",
+    rows: [
+      { label: "Run by", value: "DMYV and DSV, commissioned by the federal transport ministry (BMDV)" },
+      { label: "SBF Binnen theory", value: "30 questions in 45 minutes: 7 basic (5 to pass), 23 specific (18 to pass)" },
+      { label: "SBF See theory", value: "7 basic and 23 specific questions plus a chart task (9 points, 7 to pass), 60 minutes" },
+      { label: "Format", value: "Multiple choice, four options, one correct" },
+      { label: "Minimum age", value: "16 for boats with an engine" },
+      { label: "Licence needed from", value: "11.03 kW combustion engine, 7.5 kW electric motor" },
+      { label: "Language", value: "German" },
+      { label: "Tigertest mock tests", value: "4 x 50 questions in German, 77% to pass" },
+    ],
+    basedOn: "Sportbootführerscheinverordnung (SpFV) §§ 5, 6, 8 and Anlage 3 and the ELWIS Bewertungsschlüssel (Stand 31.10.2022), checked December 2026",
+    source: { name: "ELWIS: Sportbootführerscheine (in German)", url: "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node" },
+  },
   rydayskip: {
     answer:
       "The RYA Day Skipper theory course prepares skippers to take a yacht or motor cruiser on short coastal passages by day. The RYA lists 40 hours of teaching plus exam time, covering seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing, plotting a course to steer, weather, tides and the collision regulations. The exam is set and marked by the RYA training centre that runs the course; the RYA does not publish a question count or pass mark.",

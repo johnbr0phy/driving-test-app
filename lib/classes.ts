@@ -15,7 +15,9 @@ import { en } from "@/i18n/en";
 // spaces never overlap. Practice pages report under the same ids.
 //
 // Firestore: classes/{code} = { code, name, examId, state?, teacherUid,
-// teacherName, school, createdAt, memberCount }, and
+// teacherName, school, createdAt, memberCount, coTeacherUids?, coTeachers? },
+// classInvites/{token} = { code, email, invitedBy, invitedByName, createdAt,
+// expiresAt, acceptedBy? } (one-use co-teacher invites), and
 // classes/{code}/members/{memberId} = { name, joinedAt, lastActive, answered,
 // correct, byCategory, missed, seen, tests }. memberId is a random id the
 // student's browser keeps; it doubles as the secret that lets only that
@@ -26,6 +28,10 @@ export const CLASS_CODE_LENGTH = 5;
 export const CLASS_CODE_ALPHABET = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
 export const MAX_CLASS_MEMBERS = 200;
 export const MAX_CLASSES_PER_TEACHER = 30;
+/** Classes one /teach/new submit can make. */
+export const MAX_CLASSES_PER_CREATE = 10;
+export const MAX_CO_TEACHERS = 10;
+export const CLASS_INVITE_DAYS = 14;
 export const MAX_NAME_LENGTH = 40;
 export const DMV_EXAM_ID = "dmv";
 
@@ -113,6 +119,8 @@ export interface ClassExamChoice {
   /** Catalog id: "dmv", "cst", "sat", "realestate"... */
   id: string;
   name: string;
+  /** The catalog's short name ("CompTIA A+"), the default class name. */
+  shortName: string;
   org: string;
   /** DMV needs a state; real estate and insurance offer state versions. */
   states?: { id: string; code: string; name: string }[];
@@ -125,12 +133,13 @@ export function classExamGroups(): { title: string; exams: ClassExamChoice[] }[]
     title: g.title,
     exams: g.tests.map((t) => {
       if (t.id === DMV_EXAM_ID) {
-        return { id: t.id, name: t.name, org: t.org, stateRequired: true, states: states.map((s) => ({ id: DMV_EXAM_ID, code: s.code, name: s.name })) };
+        return { id: t.id, name: t.name, shortName: t.shortName, org: t.org, stateRequired: true, states: states.map((s) => ({ id: DMV_EXAM_ID, code: s.code, name: s.name })) };
       }
       const variants = EXAM_VARIANTS.filter((v) => v.variantOf === t.id && v.jurisdiction);
       return {
         id: t.id,
         name: t.name,
+        shortName: t.shortName,
         org: t.org,
         ...(variants.length
           ? { states: variants.map((v) => ({ id: v.id, code: v.jurisdiction!.code, name: v.jurisdiction!.name })).sort((a, b) => a.name.localeCompare(b.name)) }
@@ -156,6 +165,63 @@ export interface ClassPublicInfo {
 export interface ClassSummary extends ClassPublicInfo {
   createdAt: string;
   memberCount: number;
+  /** "owner" made the class; "coteacher" was invited to it. */
+  role: "owner" | "coteacher";
+  /** Set when the owner made the class for another instructor (teacherName is theirs). */
+  ownerName?: string;
+  /** Unaccepted, unexpired co-teacher invites (owner's view only). */
+  pendingInvites?: number;
+}
+
+/** The /teach overview's numbers for one class (GET /api/classes/overview). */
+export interface ClassOverviewStats {
+  code: string;
+  memberCount: number;
+  activeThisWeek: number;
+  answered: number;
+  correct: number;
+  /** The class's weakest topic with enough answers to judge, or null. */
+  weakestTopic: string | null;
+}
+
+export interface ClassTeacher {
+  uid: string;
+  name: string;
+  email: string | null;
+  role: "owner" | "coteacher";
+}
+
+export interface ClassInviteSummary {
+  token: string;
+  email: string;
+  createdAt: string;
+}
+
+/** GET /api/classes/[code]/teachers. */
+export interface ClassTeachersInfo {
+  teachers: ClassTeacher[];
+  /** Pending invites; only the owner sees them. */
+  invites: ClassInviteSummary[];
+  you: "owner" | "coteacher" | "admin";
+}
+
+/** What /teach/invite/<token> shows before accepting. */
+export interface ClassInvitePreview {
+  className: string;
+  examName: string;
+  inviterName: string;
+  school: string;
+}
+
+/** A plausible email address, lowercased, or "". */
+export function cleanEmail(email: unknown): string {
+  if (typeof email !== "string") return "";
+  const e = email.trim().toLowerCase();
+  return e.length <= 254 && /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(e) ? e : "";
+}
+
+export function isInviteToken(token: unknown): token is string {
+  return typeof token === "string" && /^[a-f0-9]{32}$/.test(token);
 }
 
 export interface ClassStudentRow {
@@ -208,7 +274,9 @@ export interface ClassQuestionRow {
   picks: number[];
 }
 
-export interface ClassReport extends ClassSummary {
+export interface ClassReport extends Omit<ClassSummary, "role"> {
+  /** The caller's access, set by the class report route (not on quiz reports). */
+  role?: "owner" | "coteacher" | "admin";
   passPct: number | null;
   answered: number;
   correct: number;

@@ -730,3 +730,37 @@ export function checkoutRecoveryEmail(v: EmailVoice, recoveryUrl: string): strin
     ].join("\n"),
   });
 }
+
+// ── Co-teacher invite (app/api/classes/[code]/teachers) ─────────────────────
+// A class owner invited this address to co-teach. Transactional: no unsubscribe link.
+
+export interface ClassInviteContent {
+  inviterName: string;
+  className: string;
+  examName: string;
+  school: string;
+  /** https://www.tigertest.io/teach/invite/<token> */
+  url: string;
+}
+
+export function classInviteSubject(c: Pick<ClassInviteContent, "inviterName" | "className">): string {
+  return `${c.inviterName} invited you to co-teach ${c.className} on Tigertest`;
+}
+
+export function classInviteEmail(c: ClassInviteContent): string {
+  const where = [c.examName, c.school].filter(Boolean).map(esc).join(", ");
+  return emailShell({
+    eyebrow: "CO-TEACHER INVITE",
+    title: classInviteSubject(c),
+    preheader: `See who practiced, their scores and what the class keeps missing.`,
+    heading: `Co-teach ${esc(c.className)}`,
+    unsubscribe: false,
+    body: [
+      p(`${esc(c.inviterName)} added you as a co-teacher of <strong style="font-weight: 700;">${esc(c.className)}</strong>${where ? ` (${where})` : ""} on Tigertest.`),
+      p(`As a co-teacher you see the class page: who practiced, their practice test scores, the topics the class is weakest on and every question they missed. It's free.`),
+      cta(`${c.url}?${utm("class_invite")}`, "Join as co-teacher"),
+      p(`The link works once and expires in 14 days. If you weren't expecting this, you can ignore it.`),
+      signoff("Thanks,"),
+    ].join("\n"),
+  });
+}

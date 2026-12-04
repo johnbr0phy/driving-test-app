@@ -71,6 +71,14 @@ export async function POST(request: NextRequest) {
 
     await deleteWhere(db, "quizzes", "ownerUid", uid, true);
     await deleteWhere(db, "classes", "teacherUid", uid, true);
+    // Classes they co-taught stay with their owners; only this account leaves.
+    const coTaught = await db.collection("classes").where("coTeacherUids", "array-contains", uid).get();
+    for (const d of coTaught.docs) {
+      await d.ref.update({ coTeacherUids: FieldValue.arrayRemove(uid), [`coTeachers.${uid}`]: FieldValue.delete() });
+    }
+    // Co-teacher invites they sent or accepted.
+    await deleteWhere(db, "classInvites", "invitedBy", uid);
+    await deleteWhere(db, "classInvites", "acceptedBy", uid);
     await deleteWhere(db, "enrollments", "uid", uid);
     // Progress load and save error tally (app/api/sync-error).
     await db.collection("syncErrors").doc(uid).delete().catch(() => {});

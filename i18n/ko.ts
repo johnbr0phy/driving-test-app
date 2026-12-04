@@ -241,6 +241,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    camsRisks: "Risks & Methods of Financial Crime",
+    camsFrameworks: "Global AFC Frameworks & Regulation",
+    camsProgram: "Building an AFC Compliance Program",
+    camsTools: "Tools & Technologies",
     defischFischkunde: "Fish Biology & Species",
     defischGewaesser: "Freshwater Ecology",
     defischHege: "Fish Stock Care & Water Protection",

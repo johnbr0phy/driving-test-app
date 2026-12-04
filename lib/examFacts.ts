@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cams: {
+    answer:
+      "CAMS is the Certified Anti-Money Laundering Specialist credential from ACAMS. The exam is computer-based and proctored, online or at a testing center, with 120 multiple-choice questions, both knowledge and scenario based, in 3.5 hours. It covers four domains: risks and methods of financial crime, global AFC frameworks, governance and regulation, building an AFC compliance program, and tools and technologies to fight financial crime.",
+    rows: [
+      { label: "Questions", value: "120 multiple choice, knowledge and scenario based" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Delivery", value: "Computer-based and proctored, online or at a testing center" },
+      { label: "Domains", value: "4: risks and methods, frameworks, compliance program, tools and technologies" },
+      { label: "Eligibility", value: "Active ACAMS membership and 40 eligibility credits" },
+    ],
+    basedOn: "the ACAMS CAMS factsheet (2026), checked December 2026",
+    source: { name: "ACAMS: CAMS Certified Anti-Money Laundering Specialist factsheet", url: "https://cdn.mediavalet.com/usva/acams/zeiaDohEe0K737_36hk31A/je-4hDbxGkG0SPoHsHswmQ/Original/EN_CAMS7_Factsheet.pdf" },
+  },
   defisch: {
     answer:
       "Fishing law in Germany is state (Land) law, so each Land runs its own Fischerprüfung. In Bavaria, whose format Tigertest follows, the Staatliche Fischerprüfung is an online exam taken at a PC in an exam venue: 60 multiple-choice questions in 60 minutes, 12 from each of five subject areas. It is passed with at least 45 correct answers and no more than 6 errors in any one area. A preparatory course of at least 30 hours is required first. Tigertest has four 50-question mock tests in German with 10 questions per area.",

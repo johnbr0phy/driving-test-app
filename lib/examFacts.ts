@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  rydayskip: {
+    answer:
+      "The RYA Day Skipper theory course prepares skippers to take a yacht or motor cruiser on short coastal passages by day. The RYA lists 40 hours of teaching plus exam time, covering seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing, plotting a course to steer, weather, tides and the collision regulations. The exam is set and marked by the RYA training centre that runs the course; the RYA does not publish a question count or pass mark.",
+    rows: [
+      { label: "Course length", value: "40 hours plus exam time" },
+      { label: "Format", value: "Classroom, online or distance learning" },
+      { label: "Experience needed", value: "Some practical experience desirable; no minimum age" },
+      { label: "Assessment", value: "Exam at the end of the course, set by the training centre" },
+    ],
+    basedOn: "the RYA Day Skipper Theory course pages, checked December 2026",
+    source: { name: "RYA: Day Skipper Theory course", url: "https://www.rya.org.uk/course-finder/day-skipper-theory-course/" },
+  },
   asa101: {
     answer:
       "ASA 101 Keelboat Sailing 1 is the American Sailing Association's entry-level sailing certification. It has no prerequisites. You earn it at an ASA affiliate school by showing the required sailing skills on the water and passing a written exam on the ASA 101 knowledge standard. A certified sailor can skipper a sloop-rigged keelboat of about 20 to 27 feet in daylight, in light to moderate conditions with winds up to 15 knots.",

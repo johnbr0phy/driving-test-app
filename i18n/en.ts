@@ -239,6 +239,15 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    rydayskipSeamanship: "Seamanship, Safety & Radio",
+    rydayskipCharts: "Charts, Datum & Compass",
+    rydayskipPosition: "Position Fixing & Course to Steer",
+    rydayskipElectronic: "Electronic Charts & Navigation Aids",
+    rydayskipBuoyage: "Buoyage & Pilotage",
+    rydayskipTides: "Tides & Tidal Streams",
+    rydayskipWeather: "Weather & Forecasts",
+    rydayskipColregs: "Collision Regulations",
+    rydayskipLights: "Lights, Shapes & Sound Signals",
     asa101Parts: "Boat Parts & Rigging",
     asa101Sails: "Sails & Sail Controls",
     asa101Terms: "Sailing Terms",

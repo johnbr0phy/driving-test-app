@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  rydayskip: { title: "RYA Day Skipper Theory Practice Test", description: "200 original Day Skipper questions on seamanship, charts, buoyage, tides, weather and the collision regulations." },
   asa101: { description: "Practice for the ASA 101 Keelboat Sailing 1 written exam: sailboat parts, sail trim, points of sail, navigation rules, buoys, safety gear and knots." },
   wset3: { description: "Practice the WSET Level 3 Award in Wines multiple-choice paper: 200 original questions on viticulture, winemaking, the wines of the world, sparkling and fortified wines and service." },
   uscgoupv: { description: "Practice for the Coast Guard OUPV Six-Pack captain's license exam: Navigation Rules, chart plotting, tides and weather, boat handling and emergencies." },

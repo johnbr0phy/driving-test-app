@@ -8881,6 +8881,20 @@
     --brand-gradient-to: 171 40% 96%;
   }
 
+  /* RYA Day Skipper theme (UK): deep night-sea teal, hue 196 */
+  [data-theme="rydayskip"] {
+    --brand: 196 50% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 196 40% 96%;
+    --brand-hover: 196 50% 6%;
+    --brand-dark: 196 50% 5%;
+    --brand-darker: 196 45% 4%;
+    --brand-muted: 196 30% 68%;
+    --brand-border: 196 30% 80%;
+    --brand-border-light: 196 25% 90%;
+    --brand-gradient-to: 186 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8927,6 +8941,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="rydayskip"] {
+    --brand: 196 50% 39.9%;
+    --brand-hover: 196 50% 31.9%;
+    --brand-light: 196 40% 13%;
+    --brand-gradient-to: 186 40% 11%;
+    --brand-border-light: 196 25% 24%;
+    --brand-border: 196 30% 34%;
+    --brand-muted: 196 30% 45%;
+    --brand-dark: 196 50% 65%;
+    --brand-darker: 196 45% 78%;
   }
 
   .dark [data-theme="asa101"] {

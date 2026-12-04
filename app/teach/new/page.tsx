@@ -1,8 +1,9 @@
 "use client";
 
-// Make a class: pick any test on the site (a state for DMV; a state version
-// for real estate and insurance, or national), name the class, and say how
-// students know you. ?exam=<catalog id> preselects a test (from /teach).
+// Make a class, or several at once: pick any tests on the site (a state for
+// DMV; a state version for real estate and insurance, or national), name each
+// class, and say how students know you. ?exam=<catalog id> preselects a test
+// (from /teach). One test opens its class page; several go back to /teach.
 // Signed-out teachers fill the form first; sign-in is asked for only when they
 // press Create (Nov 2026: bouncing them to /login on open lost 7 in 8). The
 // draft is kept in localStorage so a Google redirect or the email signup page
@@ -11,7 +12,7 @@
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
-import { Check, Search } from "lucide-react";
+import { Check, Plus, Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useAuth } from "@/contexts/AuthContext";
@@ -22,11 +23,20 @@ import { teachFetch } from "@/lib/teachClient";
 import { markTeacher } from "@/components/TeachLink";
 import { trackTeachStep } from "@/lib/teachTracking";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
-import { DMV_EXAM_ID, classExamGroups, type ClassExamChoice } from "@/lib/classes";
+import { DMV_EXAM_ID, MAX_CLASSES_PER_CREATE, classExamGroups, type ClassExamChoice } from "@/lib/classes";
 
 const DRAFT_KEY = "tigertest-teach-draft";
 
+/** One class to make: its test, state choice and name. */
+interface Item {
+  exam: string;
+  stateKey: string;
+  name: string;
+}
+
 interface Draft {
+  items?: Item[];
+  /** Drafts from before several classes at once (one test). */
   exam?: string;
   stateKey?: string;
   name?: string;
@@ -63,9 +73,10 @@ function NewClassForm() {
   const groups = useMemo(() => classExamGroups(), []);
   const all = useMemo(() => groups.flatMap((g) => g.exams), [groups]);
   const [query, setQuery] = useState("");
-  const [choice, setChoice] = useState<ClassExamChoice | null>(() => all.find((e) => e.id === params.get("exam")) ?? null);
-  const [stateKey, setStateKey] = useState(""); // "<exam id>|<state code>"
-  const [name, setName] = useState("");
+  const byId = useMemo(() => new Map(all.map((e) => [e.id, e])), [all]);
+  const preset = byId.get(params.get("exam") ?? "");
+  const [items, setItems] = useState<Item[]>(() => (preset ? [{ exam: preset.id, stateKey: "", name: "" }] : []));
+  const [picking, setPicking] = useState(() => !preset);
   const [teacherName, setTeacherName] = useState("");
   const [school, setSchool] = useState("");
   const [error, setError] = useState("");
@@ -84,13 +95,15 @@ function NewClassForm() {
   // Bring back a draft left before a sign-in detour (or a reload).
   useEffect(() => {
     const d = readDraft();
-    if (d.exam && !params.get("exam")) setChoice((c) => c ?? all.find((e) => e.id === d.exam) ?? null);
-    if (d.stateKey) setStateKey(d.stateKey);
-    if (d.name) setName(d.name);
+    const saved = (d.items ?? (d.exam ? [{ exam: d.exam, stateKey: d.stateKey ?? "", name: d.name ?? "" }] : [])).filter((i) => byId.has(i.exam));
+    if (saved.length && !params.get("exam")) {
+      setItems((cur) => (cur.length ? cur : saved));
+      setPicking(false);
+    }
     if (d.teacherName) setTeacherName(d.teacherName);
     if (d.school) setSchool(d.school);
     setRestored(true);
-  }, [all, params]);
+  }, [byId, params]);
 
   useEffect(() => {
     if (user?.displayName) setTeacherName((t) => t || user.displayName!);
@@ -100,8 +113,8 @@ function NewClassForm() {
   useEffect(() => {
     if (!restored || user) return;
     const prev = readDraft();
-    writeDraft({ exam: choice?.id, stateKey, name, teacherName, school, pending: prev.pending });
-  }, [restored, user, choice, stateKey, name, teacherName, school]);
+    writeDraft({ items, teacherName, school, pending: prev.pending });
+  }, [restored, user, items, teacherName, school]);
 
   const here = `/teach/new${params.get("exam") ? `?exam=${params.get("exam")}` : ""}`;
 
@@ -112,30 +125,56 @@ function NewClassForm() {
 
   const matchCount = filtered.reduce((n, g) => n + g.exams.length, 0);
 
-  // The control that had focus goes away on pick (the list) and on Change (the
-  // card), so focus moves to what replaced it.
-  const changeRef = useRef<HTMLButtonElement | null>(null);
+  // The picker closes on pick, so focus moves to the new class's name; it
+  // opens on "Add another test", so focus moves to its search box.
+  const nameRefs = useRef<Map<number, HTMLInputElement>>(new Map());
   const searchRef = useRef<HTMLInputElement | null>(null);
-  const [focusTo, setFocusTo] = useState<"change" | "search" | null>(null);
+  const [focusTo, setFocusTo] = useState<number | "search" | null>(null);
   useEffect(() => {
-    if (focusTo === "change") changeRef.current?.focus();
     if (focusTo === "search") searchRef.current?.focus();
-    if (focusTo) setFocusTo(null);
+    else if (typeof focusTo === "number") nameRefs.current.get(focusTo)?.focus();
+    if (focusTo !== null) setFocusTo(null);
   }, [focusTo]);
 
   const pick = (e: ClassExamChoice) => {
-    setChoice(e);
-    setStateKey("");
+    // A lone class is named by hand; once there are several, each starts with
+    // its test's short name so a program can be set up in one go.
+    setItems((cur) => [
+      ...cur.map((it) => (it.name.trim() ? it : { ...it, name: byId.get(it.exam)?.shortName ?? "" })),
+      { exam: e.id, stateKey: "", name: cur.length ? e.shortName : "" },
+    ]);
+    setPicking(false);
+    setQuery("");
     setError("");
-    setFocusTo("change");
+    setFocusTo(items.length);
+  };
+  const update = (i: number, patch: Partial<Item>) => setItems((cur) => cur.map((it, j) => (j === i ? { ...it, ...patch } : it)));
+  const remove = (i: number) => {
+    setItems((cur) => cur.filter((_, j) => j !== i));
+    if (items.length === 1) {
+      setPicking(true);
+      setFocusTo("search");
+    }
+  };
+  const openPicker = () => {
+    setPicking(true);
+    setFocusTo("search");
   };
 
+  const multi = items.length > 1;
   const validate = (): string => {
-    if (!choice) return c.errPickTest;
-    if (choice.stateRequired && !stateKey) return c.errPickState;
-    if (!name.trim()) return c.errNameClass;
+    if (!items.length) return c.errPickTest;
+    if (items.some((it) => byId.get(it.exam)?.stateRequired && !it.stateKey)) return c.errPickState;
+    if (items.some((it) => !it.name.trim())) return multi ? c.errNameEach : c.errNameClass;
     if (!teacherName.trim()) return c.errTeacherName;
     return "";
+  };
+
+  // DMV keeps examId "dmv" and sends the state; a state version is its own exam id.
+  const toClass = (it: Item) => {
+    const [stateExamId, stateCode] = it.stateKey.split("|");
+    const dmv = it.exam === DMV_EXAM_ID;
+    return { name: it.name, examId: dmv ? DMV_EXAM_ID : stateExamId || it.exam, ...(dmv ? { state: stateCode } : {}) };
   };
 
   const submit = async (e?: React.FormEvent) => {
@@ -144,26 +183,31 @@ function NewClassForm() {
     if (problem) return setError(problem);
     trackTeachStep("new_submit");
     if (!user) {
-      writeDraft({ exam: choice?.id, stateKey, name, teacherName, school, pending: true });
+      writeDraft({ items, teacherName, school, pending: true });
       setError("");
       setAskSignIn(true);
       return;
     }
-    if (!choice) return;
-    // DMV keeps examId "dmv" and sends the state; a state version is its own exam id.
-    const [stateExamId, stateCode] = stateKey.split("|");
-    const examId = choice.id === DMV_EXAM_ID ? DMV_EXAM_ID : stateExamId || choice.id;
-    const state = choice.id === DMV_EXAM_ID ? stateCode : undefined;
     setBusy(true);
     setError("");
     try {
-      const { code } = await teachFetch<{ code: string }>(user, "/api/classes", {
-        method: "POST",
-        body: JSON.stringify({ name, examId, state, teacherName, school }),
-      });
-      markTeacher(user.uid, true);
-      writeDraft(null);
-      router.push(`/teach/classes/${code}`);
+      if (items.length === 1) {
+        const { code } = await teachFetch<{ code: string }>(user, "/api/classes", {
+          method: "POST",
+          body: JSON.stringify({ ...toClass(items[0]), teacherName, school }),
+        });
+        markTeacher(user.uid, true);
+        writeDraft(null);
+        router.push(`/teach/classes/${code}`);
+      } else {
+        const { codes } = await teachFetch<{ codes: string[] }>(user, "/api/classes", {
+          method: "POST",
+          body: JSON.stringify({ classes: items.map(toClass), teacherName, school }),
+        });
+        markTeacher(user.uid, true);
+        writeDraft(null);
+        router.push(`/teach?created=${codes.length}`);
+      }
     } catch (err) {
       setError(err instanceof Error ? err.message : c.errCreate);
       setBusy(false);
@@ -180,11 +224,9 @@ function NewClassForm() {
     setAskSignIn(false);
     void submit();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [user, restored, choice, stateKey, name, teacherName]);
+  }, [user, restored, items, teacherName]);
 
   if (loading) return <div className="flex-1 bg-gray-50 dark:bg-gray-950" />;
-
-  const stateOptions = choice?.states ?? [];
 
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
@@ -192,31 +234,64 @@ function NewClassForm() {
         <Link href="/teach" className="text-sm text-gray-600 dark:text-gray-300 underline">{user ? c.yourClasses : c.back}</Link>
         <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mt-3 mb-6">{c.newClassTitle}</h1>
         <form onSubmit={submit} className="space-y-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-6">
-          <div>
+          <div className="space-y-3">
             <p className={fieldClass}>{c.test}</p>
             <p className="sr-only" aria-live="polite">
-              {!choice && q ? c.testsMatch(matchCount) : ""}
+              {picking && q ? c.testsMatch(matchCount) : ""}
             </p>
-            {choice ? (
-              <div className="flex items-center justify-between gap-3 rounded-xl border-2 border-gray-900 dark:border-gray-50 px-4 py-3">
-                <div className="min-w-0">
-                  <p className="font-semibold text-gray-900 dark:text-gray-50">{choice.name}</p>
-                  <p className="text-xs text-gray-500 dark:text-gray-400">{choice.org}</p>
+            {items.map((it, i) => {
+              const choice = byId.get(it.exam)!;
+              const stateOptions = choice.states ?? [];
+              return (
+                <div key={`${it.exam}-${i}`} className="rounded-xl border-2 border-gray-900 dark:border-gray-50 px-4 py-3 space-y-3">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="font-semibold text-gray-900 dark:text-gray-50">{choice.name}</p>
+                      <p className="text-xs text-gray-500 dark:text-gray-400">{choice.org}</p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => remove(i)}
+                      aria-label={multi ? c.removeTestAria(choice.name) : c.changeTestAria(choice.name)}
+                      className="-my-1 py-1 text-sm underline text-gray-700 dark:text-gray-200 flex-shrink-0 inline-flex items-center gap-1"
+                    >
+                      {multi ? <X className="w-4 h-4" aria-hidden="true" /> : c.change}
+                    </button>
+                  </div>
+                  {stateOptions.length > 0 && (
+                    <div>
+                      <label htmlFor={`class-state-${i}`} className={fieldClass}>
+                        {c.state} {!choice.stateRequired && <span className="font-normal text-gray-500 dark:text-gray-400">{c.optional}</span>}
+                      </label>
+                      <select
+                        id={`class-state-${i}`}
+                        value={it.stateKey}
+                        onChange={(e) => update(i, { stateKey: e.target.value })}
+                        className="w-full h-10 rounded-md border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-50 px-3 text-base md:text-sm"
+                      >
+                        <option value="">{choice.stateRequired ? c.chooseState : c.nationalNoState}</option>
+                        {stateOptions.map((st) => (
+                          <option key={st.code} value={`${st.id}|${st.code}`}>{st.name}</option>
+                        ))}
+                      </select>
+                    </div>
+                  )}
+                  <div>
+                    <label htmlFor={`class-name-${i}`} className={fieldClass}>{c.className}</label>
+                    <Input
+                      id={`class-name-${i}`}
+                      ref={(el) => { if (el) nameRefs.current.set(i, el); else nameRefs.current.delete(i); }}
+                      value={it.name}
+                      onChange={(e) => update(i, { name: e.target.value })}
+                      placeholder={c.classNamePlaceholder}
+                      aria-label={multi ? c.classNameFor(choice.name) : undefined}
+                      maxLength={40}
+                    />
+                  </div>
                 </div>
-                <button
-                  ref={changeRef}
-                  type="button"
-                  onClick={() => {
-                    setChoice(null);
-                    setFocusTo("search");
-                  }}
-                  aria-label={c.changeTestAria(choice.name)}
-                  className="-my-1 py-1 text-sm underline text-gray-700 dark:text-gray-200 flex-shrink-0"
-                >
-                  {c.change}
-                </button>
-              </div>
-            ) : (
+              );
+            })}
+            {picking ? (
               <div className="rounded-xl border border-gray-200 dark:border-gray-800 has-[input:focus]:border-[#1d4ed8] has-[input:focus]:ring-1 has-[input:focus]:ring-[#1d4ed8] dark:has-[input:focus]:border-[#93c5fd] dark:has-[input:focus]:ring-[#93c5fd]">
                 <div className="relative border-b border-gray-200 dark:border-gray-800">
                   <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" aria-hidden="true" />
@@ -226,8 +301,13 @@ function NewClassForm() {
                     onChange={(e) => setQuery(e.target.value)}
                     placeholder={c.searchPlaceholder}
                     aria-label={c.searchAria}
-                    className="w-full bg-transparent pl-9 pr-3 py-3 text-base md:text-sm text-gray-900 dark:text-gray-50 outline-none focus-in-parent"
+                    className="w-full bg-transparent pl-9 pr-10 py-3 text-base md:text-sm text-gray-900 dark:text-gray-50 outline-none focus-in-parent"
                   />
+                  {items.length > 0 && (
+                    <button type="button" onClick={() => { setPicking(false); setQuery(""); }} aria-label={c.close} className="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-50">
+                      <X className="w-4 h-4" aria-hidden="true" />
+                    </button>
+                  )}
                 </div>
                 <div className="max-h-80 overflow-y-auto p-2">
                   {filtered.length === 0 && <p className="text-sm text-gray-500 dark:text-gray-400 p-3">{c.noTestMatches(query)}</p>}
@@ -249,32 +329,22 @@ function NewClassForm() {
                   ))}
                 </div>
               </div>
+            ) : items.length < MAX_CLASSES_PER_CREATE ? (
+              <div>
+                <button
+                  type="button"
+                  onClick={openPicker}
+                  className="inline-flex items-center gap-1.5 rounded-md border border-dashed border-gray-400 dark:border-gray-600 px-3 py-2 text-sm font-medium text-gray-800 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800"
+                >
+                  <Plus className="w-4 h-4" aria-hidden="true" /> {c.addAnotherTest}
+                </button>
+                {items.length === 1 && <p className="text-xs text-gray-500 dark:text-gray-400 mt-1.5">{c.multiHint}</p>}
+              </div>
+            ) : (
+              <p className="text-xs text-gray-500 dark:text-gray-400">{c.maxTests(MAX_CLASSES_PER_CREATE)}</p>
             )}
           </div>
 
-          {stateOptions.length > 0 && (
-            <div>
-              <label htmlFor="class-state" className={fieldClass}>
-                {c.state} {!choice?.stateRequired && <span className="font-normal text-gray-500 dark:text-gray-400">{c.optional}</span>}
-              </label>
-              <select
-                id="class-state"
-                value={stateKey}
-                onChange={(e) => setStateKey(e.target.value)}
-                className="w-full h-10 rounded-md border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-50 px-3 text-base md:text-sm"
-              >
-                <option value="">{choice?.stateRequired ? c.chooseState : c.nationalNoState}</option>
-                {stateOptions.map((s) => (
-                  <option key={s.code} value={`${s.id}|${s.code}`}>{s.name}</option>
-                ))}
-              </select>
-            </div>
-          )}
-
-          <div>
-            <label htmlFor="class-name" className={fieldClass}>{c.className}</label>
-            <Input id="class-name" value={name} onChange={(e) => setName(e.target.value)} placeholder={c.classNamePlaceholder} maxLength={40} />
-          </div>
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
               <label htmlFor="teacher-name" className={fieldClass}>{c.yourName}</label>
@@ -306,7 +376,7 @@ function NewClassForm() {
             </div>
           ) : (
           <Button type="submit" disabled={busy} className="w-full bg-black dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200">
-            {busy ? c.creating : (<><Check className="w-4 h-4 mr-1.5" aria-hidden="true" /> {c.createClass}</>)}
+            {busy ? c.creating : (<><Check className="w-4 h-4 mr-1.5" aria-hidden="true" /> {multi ? c.createClasses(items.length) : c.createClass}</>)}
           </Button>
           )}
           {!user && !askSignIn && <p className="text-xs text-gray-500 dark:text-gray-400">{c.freeSaveNote}</p>}

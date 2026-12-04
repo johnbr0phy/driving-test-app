@@ -2,9 +2,11 @@ import { NextRequest, NextResponse } from "next/server";
 import { randomInt } from "crypto";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireCaller } from "@/lib/server/classAuth";
+import { listTeacherClassDocs } from "@/lib/server/teacherClasses";
 import {
   CLASS_CODE_ALPHABET,
   CLASS_CODE_LENGTH,
+  MAX_CLASSES_PER_CREATE,
   MAX_CLASSES_PER_TEACHER,
   DMV_EXAM_ID,
   cleanName,
@@ -14,8 +16,9 @@ import {
   type ClassSummary,
 } from "@/lib/classes";
 
-// Instructor classes (lib/classes.ts). POST makes a class for the signed-in
-// teacher; GET lists theirs.
+// Instructor classes (lib/classes.ts). POST makes one class, or several at
+// once (`classes: [{ name, examId, state? }]` sharing teacherName and school),
+// for the signed-in teacher; GET lists the classes they own and co-teach.
 
 function newCode(): string {
   let code = "";
@@ -23,57 +26,89 @@ function newCode(): string {
   return code;
 }
 
+interface ClassInput {
+  name: string;
+  examId: string;
+  state: string | null;
+}
+
+function parseClass(raw: unknown): ClassInput | string {
+  const body = (raw ?? {}) as Record<string, unknown>;
+  const name = cleanName(body.name);
+  if (!name) return "Give each class a name";
+  if (!isClassExamId(body.examId)) return "Pick an exam";
+  const state = body.examId === DMV_EXAM_ID ? body.state : null;
+  if (body.examId === DMV_EXAM_ID && !isDmvState(state)) return "Pick your state";
+  return { name, examId: body.examId, state: (state as string | null) ?? null };
+}
+
 export async function POST(request: NextRequest) {
   const caller = await requireCaller(request);
   if (!caller.ok) return caller.response;
 
   const body = await request.json().catch(() => ({}));
-  const name = cleanName(body.name);
   const teacherName = cleanName(body.teacherName);
   const school = cleanName(body.school);
-  if (!name) return NextResponse.json({ error: "Give the class a name" }, { status: 400 });
+  const batch = Array.isArray(body.classes);
+  const raw: unknown[] = batch ? body.classes : [body];
+  if (!raw.length) return NextResponse.json({ error: "Pick an exam" }, { status: 400 });
+  if (raw.length > MAX_CLASSES_PER_CREATE) {
+    return NextResponse.json({ error: `Up to ${MAX_CLASSES_PER_CREATE} classes at a time` }, { status: 400 });
+  }
+  const inputs: ClassInput[] = [];
+  for (const r of raw) {
+    const parsed = parseClass(r);
+    if (typeof parsed === "string") {
+      return NextResponse.json({ error: !batch && parsed.startsWith("Give each") ? "Give the class a name" : parsed }, { status: 400 });
+    }
+    inputs.push(parsed);
+  }
   if (!teacherName) return NextResponse.json({ error: "Add the name your students know you by" }, { status: 400 });
-  if (!isClassExamId(body.examId)) return NextResponse.json({ error: "Pick an exam" }, { status: 400 });
-  const state = body.examId === DMV_EXAM_ID ? body.state : null;
-  if (body.examId === DMV_EXAM_ID && !isDmvState(state)) return NextResponse.json({ error: "Pick your state" }, { status: 400 });
 
   const db = getAdminDb();
   const mine = await db.collection("classes").where("teacherUid", "==", caller.uid).count().get();
-  if (mine.data().count >= MAX_CLASSES_PER_TEACHER) {
+  if (mine.data().count + inputs.length > MAX_CLASSES_PER_TEACHER) {
     return NextResponse.json({ error: `You can have up to ${MAX_CLASSES_PER_TEACHER} classes` }, { status: 400 });
   }
 
-  // A code is 31^5 (28M) wide; retry the rare collision.
-  for (let attempt = 0; attempt < 5; attempt++) {
-    const code = newCode();
-    try {
-      await db.collection("classes").doc(code).create({
-        code,
-        name,
-        examId: body.examId,
-        state,
-        teacherUid: caller.uid,
-        teacherEmail: caller.email ?? null,
-        teacherName,
-        school,
-        createdAt: new Date().toISOString(),
-        memberCount: 0,
-      });
-      return NextResponse.json({ code });
-    } catch (error: unknown) {
-      if ((error as { code?: number }).code !== 6) throw error; // 6 = ALREADY_EXISTS
+  const codes: string[] = [];
+  for (const input of inputs) {
+    let made = false;
+    // A code is 31^5 (28M) wide; retry the rare collision.
+    for (let attempt = 0; attempt < 5 && !made; attempt++) {
+      const code = newCode();
+      try {
+        await db.collection("classes").doc(code).create({
+          code,
+          name: input.name,
+          examId: input.examId,
+          state: input.state,
+          teacherUid: caller.uid,
+          teacherEmail: caller.email ?? null,
+          teacherName,
+          school,
+          createdAt: new Date().toISOString(),
+          memberCount: 0,
+        });
+        codes.push(code);
+        made = true;
+      } catch (error: unknown) {
+        if ((error as { code?: number }).code !== 6) throw error; // 6 = ALREADY_EXISTS
+      }
+    }
+    if (!made) {
+      return NextResponse.json({ error: "Couldn't make a class code. Try again.", codes }, { status: 500 });
     }
   }
-  return NextResponse.json({ error: "Couldn't make a class code. Try again." }, { status: 500 });
+  return NextResponse.json(batch ? { codes } : { code: codes[0] });
 }
 
 export async function GET(request: NextRequest) {
   const caller = await requireCaller(request);
   if (!caller.ok) return caller.response;
-  const snap = await getAdminDb().collection("classes").where("teacherUid", "==", caller.uid).get();
-  const classes: ClassSummary[] = snap.docs
-    .map((d) => d.data())
-    .map((c) => ({
+  const docs = await listTeacherClassDocs(caller.uid);
+  const classes: ClassSummary[] = docs
+    .map(({ data: c, role }) => ({
       code: c.code,
       name: c.name,
       examId: c.examId,
@@ -83,6 +118,7 @@ export async function GET(request: NextRequest) {
       school: c.school ?? "",
       createdAt: c.createdAt,
       memberCount: c.memberCount ?? 0,
+      role,
     }))
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
   return NextResponse.json({ classes });

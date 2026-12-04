@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "November 30, 2026";
+const UPDATED = "December 4, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -54,7 +54,8 @@ export default function PrivacyPage() {
               <li>
                 <strong>Classes and quizzes:</strong> if you join a teacher&apos;s class or play a quiz under a name, the name
                 you type and your answers and scores on that class&apos;s test or that quiz. If you teach a class or make a
-                quiz, its name, questions and settings.
+                quiz, its name, questions and settings. If you invite a co-teacher, the email address you type, which we
+                use only to send them the invite; when they accept, their name and email are shown to the class&apos;s other teachers.
               </li>
               <li>
                 <strong>Question reports:</strong> if you report a question, the reason you pick, anything you write, the
@@ -154,8 +155,8 @@ export default function PrivacyPage() {
               <li><strong>Anthropic or OpenAI</strong>: writes our internal daily summary from site-wide totals, and checks our questions and answer keys. Question reports are sent without any personal information; no other personal information is sent.</li>
             </ul>
             <p className={`${p} mt-3`}>
-              Other people see your information only where the feature is built for it: a teacher sees the name and
-              results of each student in their class; a quiz maker sees the name, answers and scores of each person who
+              Other people see your information only where the feature is built for it: a teacher (and any
+              co-teacher they invite) sees the name and results of each student in their class; a quiz maker sees the name, answers and scores of each person who
               plays their quiz under a name; anyone with a quiz&apos;s link sees the quiz. An AI assistant you connect
               sees what you ask it to fetch. We may also disclose information if the law requires it.
             </p>

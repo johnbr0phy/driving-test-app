@@ -1,0 +1,165 @@
+{
+  "id": "cpp",
+  "stateCode": "CPP",
+  "idBase": 62900,
+  "slug": "/cpp",
+  "landingPath": "/cpp-practice-test",
+  "bankFile": "data/cpp-questions.json",
+  "sourcesDir": "tools/next100/cpp",
+  "name": "CPP Certified Payroll Professional Practice Test",
+  "shortName": "CPP",
+  "examLabel": "CPP exam",
+  "fullName": "PayrollOrg Certified Payroll Professional (CPP) exam",
+  "questionIdPrefix": "CPP-",
+  "icon": "calculator",
+  "passPct": 70,
+  "blueprintComment": "PayrollOrg CPP Exam Content Outline and KSAs effective September 5, 2026 (fetched 2026-12-04), testing federal law in effect January 1, 2026: I Core Payroll Concepts 24%, II Compliance/Research and Resources 14%, III Calculation of the Paycheck 22%, IV Payroll Process and Supporting Systems and Administration 14%, V Payroll Administration and Management 10%, VI Audits 8%, VII Accounting 8%. Scaled to 50: 12, 7, 11, 7, 5, 4, 4 (exact). Core is split 6/6 into worker status and FLSA, and taxes, benefits, forms and payment; Calculation 6/5 into gross pay and fringe benefits, and deductions, employer taxes and net pay. PayrollOrg publishes no percentage pass mark (scaled 300, Bookmark method); 70% is Tigertest's readiness line.",
+  "categories": [
+    { "key": "cppStatusFlsa", "label": "Worker Status & FLSA", "perTest": 6, "segment": "FLS" },
+    { "key": "cppTaxBenefits", "label": "Taxes, Benefits, Forms & Pay Methods", "perTest": 6, "segment": "TAX" },
+    { "key": "cppCompliance", "label": "Compliance, Global & Multistate", "perTest": 7, "segment": "CMP" },
+    { "key": "cppGrossPay", "label": "Gross Pay & Fringe Benefits", "perTest": 6, "segment": "GRS" },
+    { "key": "cppNetPay", "label": "Deductions, Employer Taxes & Net Pay", "perTest": 5, "segment": "NET" },
+    { "key": "cppSystems", "label": "Payroll Systems & Projects", "perTest": 7, "segment": "SYS" },
+    { "key": "cppManagement", "label": "Payroll Administration & Management", "perTest": 5, "segment": "MGT" },
+    { "key": "cppAudits", "label": "Audits & Controls", "perTest": 4, "segment": "AUD" },
+    { "key": "cppAccounting", "label": "Payroll Accounting", "perTest": 4, "segment": "ACC" }
+  ],
+  "trainingSets": [
+    { "name": "Core Payroll Concepts", "categories": ["cppStatusFlsa", "cppTaxBenefits"] },
+    { "name": "Compliance & Gross Pay", "categories": ["cppCompliance", "cppGrossPay"] },
+    { "name": "Net Pay & Payroll Systems", "categories": ["cppNetPay", "cppSystems"] },
+    { "name": "Management, Audits & Accounting", "categories": ["cppManagement", "cppAudits", "cppAccounting"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CPP progress and track every question you miss",
+    "trainingSub": "Four sets that follow the seven domains of the PayrollOrg CPP outline, from worker status and the FLSA to global payroll, systems projects, audits and payroll accounting. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the CPP outline's proportions",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Core Payroll Concepts.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CPP exam."
+    ],
+    "sourceLine": "Based on the PayrollOrg CPP content outline and KSAs effective September 2026 and federal law in effect January 1, 2026. Original questions; state rules vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 142,
+    "saturation": 90,
+    "lightness": 10,
+    "comment": "CPP Certified Payroll Professional theme (US): deep ledger green"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "PayrollOrg CPP (Certified Payroll Professional) practice on the outline effective September 2026 and 2026 federal law: statutory employees and prevailing wage acts, supplemental wages and fringe benefits, garnishments and levies, global and multistate payroll, systems projects, management, audits and payroll accounting.",
+    "org": "PayrollOrg (formerly the American Payroll Association) · CPP Exam Content Outline",
+    "group": "Human resources exams",
+    "aliases": "cpp certified payroll professional payroll professional exam payrollorg cpp american payroll association cpp cpp exam cpp certification payroll manager certification advanced payroll certification",
+    "searchCases": [
+      ["certified payroll professional", "US"],
+      ["cpp exam", "US"],
+      ["payrollorg cpp", "US"]
+    ],
+    "related": ["fpc", "phr"]
+  },
+  "shareCard": {
+    "description": "Original CPP practice questions on the 2026 PayrollOrg outline: FLSA, taxes, fringe benefits, global payroll, systems, audits and accounting."
+  },
+  "teacherLed": "a payroll certification course",
+  "facts": {
+    "answer": "The CPP (Certified Payroll Professional) is PayrollOrg's advanced payroll certification. The exam has 190 multiple-choice questions, 165 scored and 25 unscored pre-test items, each with four options, and you have 4 hours. Exams from September 5, 2026 to September 3, 2027 test federal law in effect January 1, 2026. PayrollOrg reports a scaled score, with 300 needed to pass, and publishes no percentage.",
+    "rows": [
+      { "label": "Questions", "value": "190 multiple choice (165 scored, 25 pre-test)" },
+      { "label": "Time", "value": "4 hours" },
+      { "label": "Passing score", "value": "Scaled score of 300" },
+      { "label": "Law tested", "value": "Federal law in effect January 1, 2026" },
+      { "label": "Eligibility", "value": "18 months to 3 years of payroll practice, by path" }
+    ],
+    "basedOn": "PayrollOrg's CPP page, the CPP Exam Content Outline and KSAs effective September 5, 2026, and the 2026-2027 CPP Candidate Handbook, checked December 2026",
+    "source": {
+      "name": "PayrollOrg: Certified Payroll Professional (CPP)",
+      "url": "https://payroll.org/certification/certified-payroll-professional-(cpp)"
+    }
+  },
+  "landing": {
+    "title": "Free CPP Practice Test 2026 - Certified Payroll Professional Exam Prep",
+    "metaDescription": "CPP practice test: 200 original Certified Payroll Professional questions on the 2026 PayrollOrg outline, from FLSA and fringe benefits to audits. Start free.",
+    "description": "Practice for the PayrollOrg Certified Payroll Professional (CPP) exam: 200 original questions across the seven domains of the CPP outline effective September 5, 2026, on federal law in effect January 1, 2026. Statutory employees, public sector and prevailing wage rules, supplemental wages, fringe benefits and stock awards, levies and garnishments, global and multistate payroll, tips and Form 8027, successor employers, systems projects, management, audits and payroll accounting. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "CPP practice test, Certified Payroll Professional practice exam, CPP exam questions, PayrollOrg CPP, CPP certification 2026, payroll certification practice test, CPP exam prep",
+    "currency": "USD",
+    "subtitle": "200 Certified Payroll Professional questions on the 2026 CPP outline. Free to start, no account needed.",
+    "featureList": [
+      "200 CPP practice questions on the 2026 outline",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the seven CPP domains",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Core Payroll Concepts to Management, Audits & Accounting. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the CPP content outline, with a 70% readiness line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CPP Exam Content Outline",
+    "blueprintIntro": "PayrollOrg weights the CPP exam across seven domains in the outline effective September 5, 2026, and the practice tests here keep that split in 50 questions. Core payroll concepts and calculation of the paycheck carry almost half of the exam, with compliance and payroll systems next.",
+    "contentAreas": [
+      { "name": "I. Core Payroll Concepts", "weight": "24%" },
+      { "name": "II. Compliance / Research and Resources", "weight": "14%" },
+      { "name": "III. Calculation of the Paycheck", "weight": "22%" },
+      { "name": "IV. Payroll Process and Supporting Systems and Administration", "weight": "14%" },
+      { "name": "V. Payroll Administration and Management", "weight": "10%" },
+      { "name": "VI. Audits", "weight": "8%" },
+      { "name": "VII. Accounting", "weight": "8%" }
+    ],
+    "studyHeading": "How to Pass the CPP Exam",
+    "studyTips": [
+      {
+        "title": "Study the right law year",
+        "body": "Exams from September 2026 to September 2027 test federal law in effect on January 1, 2026. Learn the 2026 figures, such as the $184,500 social security wage base, and do not mix in changes made later in the year."
+      },
+      {
+        "title": "Work the math by hand",
+        "body": "Calculation of the paycheck is 22% of the exam. Practise regular rate and overtime with bonuses, gross-ups, group-term life, disposable earnings and garnishment limits, and net pay until each takes you a minute or two."
+      },
+      {
+        "title": "Go beyond the FPC topics",
+        "body": "The CPP adds statutory employees, public sector rules, prevailing wage acts, global payroll, tips and Form 8027, successor employers, systems projects, management, audits and accounting. Give the newer and smaller domains real study time."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest domain before you book your exam window."
+      }
+    ],
+    "faqHeading": "CPP Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CPP exam?",
+        "a": "The CPP exam has 190 multiple-choice questions with four options each. 165 are scored and 25 are unscored pre-test questions mixed in among them, so you cannot tell which is which. You have 4 hours, and an electronic supplement gives you the withholding and levy tables, the Uniform Premium Table and the Annual Lease Value Table."
+      },
+      {
+        "q": "What score do you need to pass the CPP?",
+        "a": "PayrollOrg reports a scaled score and you need 300 to pass. The raw passing score is set by a panel using the Bookmark method and equated across forms, so PayrollOrg does not publish a percentage. The practice tests here use 70% as a readiness line."
+      },
+      {
+        "q": "What does the CPP exam cover?",
+        "a": "The outline effective September 5, 2026 has seven domains: Core Payroll Concepts 24%, Compliance/Research and Resources 14%, Calculation of the Paycheck 22%, Payroll Process and Supporting Systems and Administration 14%, Payroll Administration and Management 10%, Audits 8% and Accounting 8%. Exams through September 3, 2027 test federal law in effect January 1, 2026."
+      },
+      {
+        "q": "Who can take the CPP exam?",
+        "a": "PayrollOrg sets three eligibility paths: three of the last five years practicing payroll; the last two years practicing payroll plus a PayrollOrg training path; or the last 18 months practicing payroll plus the FPC and a training path. Your application must be approved before you register. Check PayrollOrg for current windows and fees."
+      },
+      {
+        "q": "How is the CPP different from the FPC?",
+        "a": "The FPC is PayrollOrg's entry-level certification with no experience requirement. The CPP needs payroll experience and goes further: statutory employees and public sector rules, global and multistate payroll, complex reporting, systems and projects, management, audits and accounting. Tigertest has a separate FPC practice test."
+      },
+      {
+        "q": "Are these the real CPP exam questions?",
+        "a": "No. Every question here is written by Tigertest from the published CPP outline and KSAs and from IRS and Department of Labor sources, so it covers the same knowledge without copying the exam. Tigertest is not affiliated with PayrollOrg. State rules vary, so questions on state law stay general."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your CPP?",
+    "ctaText": "Start for free. No account required. 200 questions across all seven CPP domains.",
+    "teachClass": "a CPP study group",
+    "teachWhat": "KSAs"
+  }
+}

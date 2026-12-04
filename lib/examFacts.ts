@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cpp: {
+    answer:
+      "The CPP (Certified Payroll Professional) is PayrollOrg's advanced payroll certification. The exam has 190 multiple-choice questions, 165 scored and 25 unscored pre-test items, each with four options, and you have 4 hours. Exams from September 5, 2026 to September 3, 2027 test federal law in effect January 1, 2026. PayrollOrg reports a scaled score, with 300 needed to pass, and publishes no percentage.",
+    rows: [
+      { label: "Questions", value: "190 multiple choice (165 scored, 25 pre-test)" },
+      { label: "Time", value: "4 hours" },
+      { label: "Passing score", value: "Scaled score of 300" },
+      { label: "Law tested", value: "Federal law in effect January 1, 2026" },
+      { label: "Eligibility", value: "18 months to 3 years of payroll practice, by path" },
+    ],
+    basedOn: "PayrollOrg's CPP page, the CPP Exam Content Outline and KSAs effective September 5, 2026, and the 2026-2027 CPP Candidate Handbook, checked December 2026",
+    source: { name: "PayrollOrg: Certified Payroll Professional (CPP)", url: "https://payroll.org/certification/certified-payroll-professional-(cpp)" },
+  },
   cacsc1: {
     answer:
       "Exam 1 of the Canadian Securities Course (CSC) from the Canadian Securities Institute is a proctored, multiple-choice exam of 100 questions in 2 hours, written remotely or at a test centre. You need 60% to pass, and each of the two CSC exams allows 3 attempts.",

@@ -241,6 +241,15 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cppStatusFlsa: "Worker Status & FLSA",
+    cppTaxBenefits: "Taxes, Benefits, Forms & Pay Methods",
+    cppCompliance: "Compliance, Global & Multistate",
+    cppGrossPay: "Gross Pay & Fringe Benefits",
+    cppNetPay: "Deductions, Employer Taxes & Net Pay",
+    cppSystems: "Payroll Systems & Projects",
+    cppManagement: "Payroll Administration & Management",
+    cppAudits: "Audits & Controls",
+    cppAccounting: "Payroll Accounting",
     cacsc1Marketplace: "The Canadian Investment Marketplace",
     cacsc1Economy: "The Economy",
     cacsc1FixedTypes: "Fixed-Income Features & Types",

@@ -70,6 +70,15 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  * Remove an entry once that exam has its own eight expressions.
  */
 const BORROWED_SETS: Record<string, string> = {
+  nalacp: "lsat",
+  faafoi: "faapvt",
+  cpp: "cpafar",
+  cacsc1: "sie",
+  cams: "cfe",
+  desbf: "boating",
+  rydayskip: "boating",
+  asa101: "boating",
+  uscgoupv: "boating",
   defisch: "boating",
   nyccw: "security",
   maltc: "security",

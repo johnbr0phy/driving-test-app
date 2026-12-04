@@ -44,6 +44,132 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nalacp: {
+    answer:
+      "The NALA Certified Paralegal (CP) Exam has two parts taken in order: a Knowledge Exam and a Skills Exam. The Knowledge Exam has 120 multiple-choice questions (100 scored and 20 unscored pretest questions) across ten areas of law and three hours to finish, taken on demand at Prometric centers or online. NALA sets the passing score by the Angoff method and reports results as pass or fail without publishing the cut score. Candidates who pass go on to the Skills Exam, a two-hour written assignment.",
+    rows: [
+      { label: "Questions", value: "120 multiple choice (100 scored, 20 pretest)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "Set by the Angoff method, not published" },
+      { label: "Second part", value: "Skills Exam, one written assignment in 2 hours" },
+    ],
+    basedOn: "NALA's 2026 CP Program Handbook and Certified Paralegal Exam Specifications (effective 2024), checked December 2026",
+    source: { name: "NALA: About the CP Exam", url: "https://nala.org/about-the-cp-exam/" },
+  },
+  faafoi: {
+    answer:
+      "The FAA Fundamentals of Instructing (FOI) knowledge test is the teaching-theory test flight instructor applicants pass before their practical test, unless 14 CFR 61.183(e) exempts them. It has 50 multiple-choice questions with three answer choices, 1.5 hours to answer them, a 70% passing score and a minimum age of 16, and it draws on the Fundamentals of Instructing area of the Flight Instructor ACS and the Aviation Instructor's Handbook.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice, 3 options each" },
+      { label: "Time", value: "1.5 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Minimum age", value: "16" },
+    ],
+    basedOn: "the knowledge test table in the Flight Instructor for Airplane ACS (FAA-S-ACS-25) and the FAA FOI sample question page, checked December 2026",
+    source: { name: "FAA: Flight Instructor for Airplane Category ACS (FAA-S-ACS-25)", url: "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf" },
+  },
+  cpp: {
+    answer:
+      "The CPP (Certified Payroll Professional) is PayrollOrg's advanced payroll certification. The exam has 190 multiple-choice questions, 165 scored and 25 unscored pre-test items, each with four options, and you have 4 hours. Exams from September 5, 2026 to September 3, 2027 test federal law in effect January 1, 2026. PayrollOrg reports a scaled score, with 300 needed to pass, and publishes no percentage.",
+    rows: [
+      { label: "Questions", value: "190 multiple choice (165 scored, 25 pre-test)" },
+      { label: "Time", value: "4 hours" },
+      { label: "Passing score", value: "Scaled score of 300" },
+      { label: "Law tested", value: "Federal law in effect January 1, 2026" },
+      { label: "Eligibility", value: "18 months to 3 years of payroll practice, by path" },
+    ],
+    basedOn: "PayrollOrg's CPP page, the CPP Exam Content Outline and KSAs effective September 5, 2026, and the 2026-2027 CPP Candidate Handbook, checked December 2026",
+    source: { name: "PayrollOrg: Certified Payroll Professional (CPP)", url: "https://payroll.org/certification/certified-payroll-professional-(cpp)" },
+  },
+  cacsc1: {
+    answer:
+      "Exam 1 of the Canadian Securities Course (CSC) from the Canadian Securities Institute is a proctored, multiple-choice exam of 100 questions in 2 hours, written remotely or at a test centre. You need 60% to pass, and each of the two CSC exams allows 3 attempts.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "60%" },
+      { label: "Attempts", value: "3 per exam" },
+    ],
+    basedOn: "the CSI Canadian Securities Course exam and credits page and the new CSC FAQs, checked December 2026",
+    source: { name: "CSI: Canadian Securities Course exam and credits", url: "https://www.csi.ca/en/learning/courses/csc/exam-credits" },
+  },
+  cams: {
+    answer:
+      "CAMS is the Certified Anti-Money Laundering Specialist credential from ACAMS. The exam is computer-based and proctored, online or at a testing center, with 120 multiple-choice questions, both knowledge and scenario based, in 3.5 hours. It covers four domains: risks and methods of financial crime, global AFC frameworks, governance and regulation, building an AFC compliance program, and tools and technologies to fight financial crime.",
+    rows: [
+      { label: "Questions", value: "120 multiple choice, knowledge and scenario based" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Delivery", value: "Computer-based and proctored, online or at a testing center" },
+      { label: "Domains", value: "4: risks and methods, frameworks, compliance program, tools and technologies" },
+      { label: "Eligibility", value: "Active ACAMS membership and 40 eligibility credits" },
+    ],
+    basedOn: "the ACAMS CAMS factsheet (2026), checked December 2026",
+    source: { name: "ACAMS: CAMS Certified Anti-Money Laundering Specialist factsheet", url: "https://cdn.mediavalet.com/usva/acams/zeiaDohEe0K737_36hk31A/je-4hDbxGkG0SPoHsHswmQ/Original/EN_CAMS7_Factsheet.pdf" },
+  },
+  desbf: {
+    answer:
+      "Germany has two recreational boating licences under the Sportbootführerscheinverordnung (SpFV): the Sportbootführerschein See for the sea waterways and the Sportbootführerschein Binnen for the inland federal waterways. Each has a theory and a practical exam. The theory paper uses multiple choice with four options and one correct answer. SBF Binnen with engine: 30 questions in 45 minutes, 7 basic (at least 5 correct) and 23 specific (at least 18). SBF See: 7 basic and 23 specific questions plus a chart task, 60 minutes. Taken on the same day, the basic questions are asked once. A licence is needed from 11.03 kW for combustion engines and 7.5 kW for electric motors. Tigertest has four 50-question mock tests in German covering both papers.",
+    rows: [
+      { label: "Run by", value: "DMYV and DSV, commissioned by the federal transport ministry (BMDV)" },
+      { label: "SBF Binnen theory", value: "30 questions in 45 minutes: 7 basic (5 to pass), 23 specific (18 to pass)" },
+      { label: "SBF See theory", value: "7 basic and 23 specific questions plus a chart task (9 points, 7 to pass), 60 minutes" },
+      { label: "Format", value: "Multiple choice, four options, one correct" },
+      { label: "Minimum age", value: "16 for boats with an engine" },
+      { label: "Licence needed from", value: "11.03 kW combustion engine, 7.5 kW electric motor" },
+      { label: "Language", value: "German" },
+      { label: "Tigertest mock tests", value: "4 x 50 questions in German, 77% to pass" },
+    ],
+    basedOn: "Sportbootführerscheinverordnung (SpFV) §§ 5, 6, 8 and Anlage 3 and the ELWIS Bewertungsschlüssel (Stand 31.10.2022), checked December 2026",
+    source: { name: "ELWIS: Sportbootführerscheine (in German)", url: "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node" },
+  },
+  rydayskip: {
+    answer:
+      "The RYA Day Skipper theory course prepares skippers to take a yacht or motor cruiser on short coastal passages by day. The RYA lists 40 hours of teaching plus exam time, covering seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing, plotting a course to steer, weather, tides and the collision regulations. The exam is set and marked by the RYA training centre that runs the course; the RYA does not publish a question count or pass mark.",
+    rows: [
+      { label: "Course length", value: "40 hours plus exam time" },
+      { label: "Format", value: "Classroom, online or distance learning" },
+      { label: "Experience needed", value: "Some practical experience desirable; no minimum age" },
+      { label: "Assessment", value: "Exam at the end of the course, set by the training centre" },
+    ],
+    basedOn: "the RYA Day Skipper Theory course pages, checked December 2026",
+    source: { name: "RYA: Day Skipper Theory course", url: "https://www.rya.org.uk/course-finder/day-skipper-theory-course/" },
+  },
+  asa101: {
+    answer:
+      "ASA 101 Keelboat Sailing 1 is the American Sailing Association's entry-level sailing certification. It has no prerequisites. You earn it at an ASA affiliate school by showing the required sailing skills on the water and passing a written exam on the ASA 101 knowledge standard. A certified sailor can skipper a sloop-rigged keelboat of about 20 to 27 feet in daylight, in light to moderate conditions with winds up to 15 knots.",
+    rows: [
+      { label: "Prerequisites", value: "None" },
+      { label: "Certification", value: "Written exam plus an on-the-water skills check" },
+      { label: "Boat", value: "Sloop-rigged keelboat, about 20 to 27 feet" },
+      { label: "Conditions", value: "Daylight, winds up to 15 knots" },
+    ],
+    basedOn: "the ASA 101 Keelboat Sailing 1 certification standard and ASA's certification pages, checked December 2026",
+    source: { name: "American Sailing: ASA 101 Keelboat Sailing 1 standard", url: "https://americansailing.com/wp-content/uploads/2025/01/Certification-ASA-101-Standards.pdf" },
+  },
+  wset3: {
+    answer:
+      "The WSET Level 3 Award in Wines is assessed by a closed-book theory exam and a blind tasting. The theory exam has two parts taken in two hours: 50 multiple-choice questions and four short written answer questions of 25 marks each. You need 55% in each part, and 55% in the tasting of two wines.",
+    rows: [
+      { label: "Multiple choice", value: "50 questions, 1 mark each" },
+      { label: "Written answers", value: "4 questions of 25 marks" },
+      { label: "Time", value: "2 hours for the theory paper" },
+      { label: "Pass mark", value: "55% in each part" },
+    ],
+    basedOn: "the WSET Level 3 Award in Wines Specification, Issue 2 (2022), checked December 2026",
+    source: { name: "WSET: Level 3 Award in Wines", url: "https://www.wsetglobal.com/qualifications/wset-level-3-award-in-wines/" },
+  },
+  uscgoupv: {
+    answer:
+      "The OUPV, or Six-Pack, license is the US Coast Guard credential to operate a vessel of less than 100 gross register tons carrying six or fewer passengers for hire. A near-coastal OUPV endorsement covers domestic waters up to 100 miles offshore, the Great Lakes and inland waters. The exam subjects are set out in 46 CFR 11.910, including the Navigation Rules, chart navigation, seamanship, safety and emergency procedures.",
+    rows: [
+      { label: "Vessels", value: "Under 100 GRT, six or fewer passengers for hire" },
+      { label: "Near-coastal route", value: "Up to 100 miles offshore, plus Great Lakes and inland" },
+      { label: "Experience", value: "12 months, with 3 months on ocean or near-coastal waters" },
+      { label: "Exam subjects", value: "46 CFR 11.910, Table 2" },
+    ],
+    basedOn: "46 CFR 11.467, 10.107 and 11.910 on eCFR, checked December 2026",
+    source: { name: "eCFR: 46 CFR 11.467, OUPV endorsement requirements", url: "https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11/subpart-D/section-11.467" },
+  },
   defisch: {
     answer:
       "Fishing law in Germany is state (Land) law, so each Land runs its own Fischerprüfung. In Bavaria, whose format Tigertest follows, the Staatliche Fischerprüfung is an online exam taken at a PC in an exam venue: 60 multiple-choice questions in 60 minutes, 12 from each of five subject areas. It is passed with at least 45 correct answers and no more than 6 errors in any one area. A preparatory course of at least 30 hours is required first. Tigertest has four 50-question mock tests in German with 10 questions per area.",

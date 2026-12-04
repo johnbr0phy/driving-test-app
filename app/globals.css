@@ -8839,6 +8839,146 @@
     --brand-gradient-to: 172 40% 96%;
   }
 
+  /* CAMS anti-money laundering theme (global): deep banknote green */
+  [data-theme="cams"] {
+    --brand: 132 40% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 132 40% 96%;
+    --brand-hover: 132 40% 10%;
+    --brand-dark: 132 40% 8%;
+    --brand-darker: 132 35% 5%;
+    --brand-muted: 132 30% 68%;
+    --brand-border: 132 30% 80%;
+    --brand-border-light: 132 25% 90%;
+    --brand-gradient-to: 122 40% 96%;
+  }
+
+  /* Canadian Securities Course Exam 1 theme (Canada): deep maple burgundy */
+  [data-theme="cacsc1"] {
+    --brand: 346 90% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 346 40% 96%;
+    --brand-hover: 346 90% 8%;
+    --brand-dark: 346 90% 6%;
+    --brand-darker: 346 85% 4%;
+    --brand-muted: 346 30% 68%;
+    --brand-border: 346 30% 80%;
+    --brand-border-light: 346 25% 90%;
+    --brand-gradient-to: 336 40% 96%;
+  }
+
+  /* CPP Certified Payroll Professional theme (US): deep ledger green */
+  [data-theme="cpp"] {
+    --brand: 142 90% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 142 40% 96%;
+    --brand-hover: 142 90% 6%;
+    --brand-dark: 142 90% 5%;
+    --brand-darker: 142 85% 4%;
+    --brand-muted: 142 30% 68%;
+    --brand-border: 142 30% 80%;
+    --brand-border-light: 142 25% 90%;
+    --brand-gradient-to: 132 40% 96%;
+  }
+
+  /* FAA Fundamentals of Instructing theme (US): chalkboard green */
+  [data-theme="faafoi"] {
+    --brand: 142 25% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 142 40% 96%;
+    --brand-hover: 142 25% 10%;
+    --brand-dark: 142 25% 8%;
+    --brand-darker: 142 20% 5%;
+    --brand-muted: 142 30% 68%;
+    --brand-border: 142 30% 80%;
+    --brand-border-light: 142 25% 90%;
+    --brand-gradient-to: 132 40% 96%;
+  }
+
+  /* NALA Certified Paralegal theme (US legal): law-book oxblood */
+  [data-theme="nalacp"] {
+    --brand: 12 50% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 12 40% 96%;
+    --brand-hover: 12 50% 6%;
+    --brand-dark: 12 50% 5%;
+    --brand-darker: 12 45% 4%;
+    --brand-muted: 12 30% 68%;
+    --brand-border: 12 30% 80%;
+    --brand-border-light: 12 25% 90%;
+    --brand-gradient-to: 2 40% 96%;
+  }
+
+  /* USCG OUPV Six-Pack captain theme (US): deep offshore blue */
+  [data-theme="uscgoupv"] {
+    --brand: 202 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 202 40% 96%;
+    --brand-hover: 202 100% 6%;
+    --brand-dark: 202 100% 5%;
+    --brand-darker: 202 95% 4%;
+    --brand-muted: 202 30% 68%;
+    --brand-border: 202 30% 80%;
+    --brand-border-light: 202 25% 90%;
+    --brand-gradient-to: 192 40% 96%;
+  }
+
+  /* WSET Level 3 Award in Wines theme (global): deep claret */
+  [data-theme="wset3"] {
+    --brand: 345 90% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 345 40% 96%;
+    --brand-hover: 345 90% 8%;
+    --brand-dark: 345 90% 6%;
+    --brand-darker: 345 85% 4%;
+    --brand-muted: 345 30% 68%;
+    --brand-border: 345 30% 80%;
+    --brand-border-light: 345 25% 90%;
+    --brand-gradient-to: 335 40% 96%;
+  }
+
+  /* ASA 101 Keelboat Sailing theme (US): deep harbor teal */
+  [data-theme="asa101"] {
+    --brand: 181 97% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 181 40% 96%;
+    --brand-hover: 181 97% 6%;
+    --brand-dark: 181 97% 5%;
+    --brand-darker: 181 92% 4%;
+    --brand-muted: 181 30% 68%;
+    --brand-border: 181 30% 80%;
+    --brand-border-light: 181 25% 90%;
+    --brand-gradient-to: 171 40% 96%;
+  }
+
+  /* RYA Day Skipper theme (UK): deep night-sea teal, hue 196 */
+  [data-theme="rydayskip"] {
+    --brand: 196 50% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 196 40% 96%;
+    --brand-hover: 196 50% 6%;
+    --brand-dark: 196 50% 5%;
+    --brand-darker: 196 45% 4%;
+    --brand-muted: 196 30% 68%;
+    --brand-border: 196 30% 80%;
+    --brand-border-light: 196 25% 90%;
+    --brand-gradient-to: 186 40% 96%;
+  }
+
+  /* German boating licence exam (Sportbootführerschein) theme, deep North Sea navy */
+  [data-theme="desbf"] {
+    --brand: 206 40% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 206 40% 96%;
+    --brand-hover: 206 40% 6%;
+    --brand-dark: 206 40% 5%;
+    --brand-darker: 206 35% 4%;
+    --brand-muted: 206 30% 68%;
+    --brand-border: 206 30% 80%;
+    --brand-border-light: 206 25% 90%;
+    --brand-gradient-to: 196 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8885,6 +9025,126 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nalacp"] {
+    --brand: 12 50% 48.9%;
+    --brand-hover: 12 50% 40.9%;
+    --brand-light: 12 40% 13%;
+    --brand-gradient-to: 2 40% 11%;
+    --brand-border-light: 12 25% 24%;
+    --brand-border: 12 30% 34%;
+    --brand-muted: 12 30% 45%;
+    --brand-dark: 12 50% 65%;
+    --brand-darker: 12 45% 78%;
+  }
+
+  .dark [data-theme="faafoi"] {
+    --brand: 142 25% 40.1%;
+    --brand-hover: 142 25% 32.1%;
+    --brand-light: 142 40% 13%;
+    --brand-gradient-to: 132 40% 11%;
+    --brand-border-light: 142 25% 24%;
+    --brand-border: 142 30% 34%;
+    --brand-muted: 142 30% 45%;
+    --brand-dark: 142 25% 65%;
+    --brand-darker: 142 20% 78%;
+  }
+
+  .dark [data-theme="cpp"] {
+    --brand: 142 90% 27.9%;
+    --brand-hover: 142 90% 19.9%;
+    --brand-light: 142 40% 13%;
+    --brand-gradient-to: 132 40% 11%;
+    --brand-border-light: 142 25% 24%;
+    --brand-border: 142 30% 34%;
+    --brand-muted: 142 30% 45%;
+    --brand-dark: 142 90% 65%;
+    --brand-darker: 142 85% 78%;
+  }
+
+  .dark [data-theme="cacsc1"] {
+    --brand: 346 90% 47.9%;
+    --brand-hover: 346 90% 39.9%;
+    --brand-light: 346 40% 13%;
+    --brand-gradient-to: 336 40% 11%;
+    --brand-border-light: 346 25% 24%;
+    --brand-border: 346 30% 34%;
+    --brand-muted: 346 30% 45%;
+    --brand-dark: 346 90% 65%;
+    --brand-darker: 346 85% 78%;
+  }
+
+  .dark [data-theme="cams"] {
+    --brand: 132 40% 36.9%;
+    --brand-hover: 132 40% 28.9%;
+    --brand-light: 132 40% 13%;
+    --brand-gradient-to: 122 40% 11%;
+    --brand-border-light: 132 25% 24%;
+    --brand-border: 132 30% 34%;
+    --brand-muted: 132 30% 45%;
+    --brand-dark: 132 40% 65%;
+    --brand-darker: 132 35% 78%;
+  }
+
+  .dark [data-theme="desbf"] {
+    --brand: 206 40% 45.4%;
+    --brand-hover: 206 40% 37.4%;
+    --brand-light: 206 40% 13%;
+    --brand-gradient-to: 196 40% 11%;
+    --brand-border-light: 206 25% 24%;
+    --brand-border: 206 30% 34%;
+    --brand-muted: 206 30% 45%;
+    --brand-dark: 206 40% 65%;
+    --brand-darker: 206 35% 78%;
+  }
+
+  .dark [data-theme="rydayskip"] {
+    --brand: 196 50% 39.9%;
+    --brand-hover: 196 50% 31.9%;
+    --brand-light: 196 40% 13%;
+    --brand-gradient-to: 186 40% 11%;
+    --brand-border-light: 196 25% 24%;
+    --brand-border: 196 30% 34%;
+    --brand-muted: 196 30% 45%;
+    --brand-dark: 196 50% 65%;
+    --brand-darker: 196 45% 78%;
+  }
+
+  .dark [data-theme="asa101"] {
+    --brand: 181 97% 26.4%;
+    --brand-hover: 181 97% 18.4%;
+    --brand-light: 181 40% 13%;
+    --brand-gradient-to: 171 40% 11%;
+    --brand-border-light: 181 25% 24%;
+    --brand-border: 181 30% 34%;
+    --brand-muted: 181 30% 45%;
+    --brand-dark: 181 97% 65%;
+    --brand-darker: 181 92% 78%;
+  }
+
+  .dark [data-theme="wset3"] {
+    --brand: 345 90% 47.8%;
+    --brand-hover: 345 90% 39.8%;
+    --brand-light: 345 40% 13%;
+    --brand-gradient-to: 335 40% 11%;
+    --brand-border-light: 345 25% 24%;
+    --brand-border: 345 30% 34%;
+    --brand-muted: 345 30% 45%;
+    --brand-dark: 345 90% 65%;
+    --brand-darker: 345 85% 78%;
+  }
+
+  .dark [data-theme="uscgoupv"] {
+    --brand: 202 100% 37.8%;
+    --brand-hover: 202 100% 29.8%;
+    --brand-light: 202 40% 13%;
+    --brand-gradient-to: 192 40% 11%;
+    --brand-border-light: 202 25% 24%;
+    --brand-border: 202 30% 34%;
+    --brand-muted: 202 30% 45%;
+    --brand-dark: 202 100% 65%;
+    --brand-darker: 202 95% 78%;
   }
 
   .dark [data-theme="defisch"] {

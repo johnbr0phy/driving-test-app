@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -15228,6 +15228,691 @@ const defisch: ExamConfig = {
 };
 // IDs: tests 62101-62104, sets 62101-62105 (fast build 2026-12-03).
 // Dashboard: 5 sets + 4 tests = 9 steps.
+
+const cams: ExamConfig = {
+  id: "cams",
+  stateCode: "CAMS",
+  idBase: 62700,
+  slug: "/cams",
+  landingPath: "/cams-practice-test",
+  name: "CAMS Practice Test",
+  shortName: "CAMS",
+  examLabel: "CAMS exam",
+  fullName: "ACAMS Certified Anti-Money Laundering Specialist (CAMS)",
+  questionIdPrefix: "CAMS-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ACAMS CAMS factsheet (EN_CAMS7, (c) 2026, checked 2026-12-03): four core competency areas, 120
+  // multiple-choice questions in 3.5 hours. ACAMS publishes no weights in the factsheet and the
+  // handbook could not be fetched, so the four domains share each 50-question test about equally:
+  // risks and methods 13, frameworks and regulation 12, compliance program 13, tools and
+  // technologies 12. Pools 52/48/52/48. 70% is Tigertest's readiness line, not an ACAMS pass mark.
+  blueprint: {
+    camsRisks: 13,
+    camsFrameworks: 12,
+    camsProgram: 13,
+    camsTools: 12,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62701, name: "Risks & Methods of Financial Crime", categories: ["camsRisks"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 62702, name: "Global Frameworks & Regulation", categories: ["camsFrameworks"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 62703, name: "Building a Compliance Program", categories: ["camsProgram"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 62704, name: "Screening, Monitoring & Technology", categories: ["camsTools"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    camsRisks: "Risks & Methods of Financial Crime",
+    camsFrameworks: "Global AFC Frameworks & Regulation",
+    camsProgram: "Building an AFC Compliance Program",
+    camsTools: "Tools & Technologies",
+  },
+  copy: {
+    guestPrompt: "to save your CAMS progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the four CAMS domains, from money laundering methods and the FATF Standards to building a compliance program and the screening and monitoring tools behind it. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across all four CAMS domains, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Risks & Methods of Financial Crime.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the CAMS exam.",
+    ],
+    sourceLine: "Based on the four CAMS domains in the ACAMS factsheet, the FATF Recommendations (October 2025), Wolfsberg Group guidance, FATF/Egmont and US Treasury typologies and US BSA rules. Original questions; national rules vary.",
+    analyticsKey: "cams",
+  },
+};
+// IDs: tests 62701-62704, sets 62701-62704 (fast build 2026-12-04).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cacsc1: ExamConfig = {
+  id: "cacsc1",
+  stateCode: "CACSC1",
+  idBase: 62800,
+  slug: "/canadian-securities-course-exam-1",
+  landingPath: "/canadian-securities-course-exam-1-practice-test",
+  name: "Canadian Securities Course Exam 1 Practice Test",
+  shortName: "CSC Exam 1",
+  examLabel: "Canadian Securities Course Exam 1",
+  fullName: "Canadian Securities Course (CSC) Exam 1, Canadian Securities Institute",
+  questionIdPrefix: "CACSC1-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 60,
+  // CSI Canadian Securities Course, Exam & Credits tab (csi.ca, checked 2026-12-03): Exam 1 is 100
+  // multiple-choice questions in 2 hours, 60% to pass. Exam One weightings: Canadian Investment
+  // Marketplace 15%, Economy 13%, Features and Types of Fixed-Income Securities 12%, Pricing and
+  // Trading of Fixed-Income Securities 11%, Common and Preferred Shares 13%, Equity Transactions
+  // 10%, Derivatives 10%, Corporations and their Financial Statements 8%, Financing and Listing
+  // Securities 8%. Scaled to 50 by largest remainder (ties in outline order): 8, 7, 6, 5, 6, 5, 5,
+  // 4, 4.
+  blueprint: {
+    cacsc1Marketplace: 8,
+    cacsc1Economy: 7,
+    cacsc1FixedTypes: 6,
+    cacsc1FixedPricing: 5,
+    cacsc1Shares: 6,
+    cacsc1EquityTrades: 5,
+    cacsc1Derivatives: 5,
+    cacsc1Corporations: 4,
+    cacsc1Financing: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62801, name: "Marketplace, Regulation & Economy", categories: ["cacsc1Marketplace", "cacsc1Economy"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 2, id: 62802, name: "Fixed-Income Securities", categories: ["cacsc1FixedTypes", "cacsc1FixedPricing"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 62803, name: "Shares & Equity Transactions", categories: ["cacsc1Shares", "cacsc1EquityTrades"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 62804, name: "Derivatives, Corporations & Financing", categories: ["cacsc1Derivatives", "cacsc1Corporations", "cacsc1Financing"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cacsc1Marketplace: "The Canadian Investment Marketplace",
+    cacsc1Economy: "The Economy",
+    cacsc1FixedTypes: "Fixed-Income Features & Types",
+    cacsc1FixedPricing: "Fixed-Income Pricing & Trading",
+    cacsc1Shares: "Common & Preferred Shares",
+    cacsc1EquityTrades: "Equity Transactions",
+    cacsc1Derivatives: "Derivatives",
+    cacsc1Corporations: "Corporations & Financial Statements",
+    cacsc1Financing: "Financing & Listing Securities",
+  },
+  copy: {
+    guestPrompt: "to save your CSC Exam 1 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the Exam 1 topics of the Canadian Securities Course, from regulators and the economy to bonds, shares, derivatives and new issues. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CSC Exam 1 weightings, 60% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Marketplace, Regulation & Economy.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CSC Exam 1.",
+    ],
+    sourceLine: "Based on the CSI Exam 1 weightings and Canadian securities law, Bank of Canada and Montreal Exchange documents. Original questions; not affiliated with CSI.",
+    analyticsKey: "cacsc1",
+  },
+};
+// IDs: tests 62801-62804, sets 62801-62804 (fast build 2026-12-04).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cpp: ExamConfig = {
+  id: "cpp",
+  stateCode: "CPP",
+  idBase: 62900,
+  slug: "/cpp",
+  landingPath: "/cpp-practice-test",
+  name: "CPP Certified Payroll Professional Practice Test",
+  shortName: "CPP",
+  examLabel: "CPP exam",
+  fullName: "PayrollOrg Certified Payroll Professional (CPP) exam",
+  questionIdPrefix: "CPP-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // PayrollOrg CPP Exam Content Outline and KSAs effective September 5, 2026 (fetched 2026-12-04),
+  // testing federal law in effect January 1, 2026: I Core Payroll Concepts 24%, II
+  // Compliance/Research and Resources 14%, III Calculation of the Paycheck 22%, IV Payroll Process
+  // and Supporting Systems and Administration 14%, V Payroll Administration and Management 10%, VI
+  // Audits 8%, VII Accounting 8%. Scaled to 50: 12, 7, 11, 7, 5, 4, 4 (exact). Core is split 6/6
+  // into worker status and FLSA, and taxes, benefits, forms and payment; Calculation 6/5 into gross
+  // pay and fringe benefits, and deductions, employer taxes and net pay. PayrollOrg publishes no
+  // percentage pass mark (scaled 300, Bookmark method); 70% is Tigertest's readiness line.
+  blueprint: {
+    cppStatusFlsa: 6,
+    cppTaxBenefits: 6,
+    cppCompliance: 7,
+    cppGrossPay: 6,
+    cppNetPay: 5,
+    cppSystems: 7,
+    cppManagement: 5,
+    cppAudits: 4,
+    cppAccounting: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62901, name: "Core Payroll Concepts", categories: ["cppStatusFlsa", "cppTaxBenefits"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 62902, name: "Compliance & Gross Pay", categories: ["cppCompliance", "cppGrossPay"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 62903, name: "Net Pay & Payroll Systems", categories: ["cppNetPay", "cppSystems"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 62904, name: "Management, Audits & Accounting", categories: ["cppManagement", "cppAudits", "cppAccounting"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cppStatusFlsa: "Worker Status & FLSA",
+    cppTaxBenefits: "Taxes, Benefits, Forms & Pay Methods",
+    cppCompliance: "Compliance, Global & Multistate",
+    cppGrossPay: "Gross Pay & Fringe Benefits",
+    cppNetPay: "Deductions, Employer Taxes & Net Pay",
+    cppSystems: "Payroll Systems & Projects",
+    cppManagement: "Payroll Administration & Management",
+    cppAudits: "Audits & Controls",
+    cppAccounting: "Payroll Accounting",
+  },
+  copy: {
+    guestPrompt: "to save your CPP progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the seven domains of the PayrollOrg CPP outline, from worker status and the FLSA to global payroll, systems projects, audits and payroll accounting. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CPP outline's proportions",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Core Payroll Concepts.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CPP exam.",
+    ],
+    sourceLine: "Based on the PayrollOrg CPP content outline and KSAs effective September 2026 and federal law in effect January 1, 2026. Original questions; state rules vary.",
+    analyticsKey: "cpp",
+  },
+};
+// IDs: tests 62901-62904, sets 62901-62904 (fast build 2026-12-04).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const faafoi: ExamConfig = {
+  id: "faafoi",
+  stateCode: "FAAFOI",
+  idBase: 63000,
+  slug: "/faa-fundamentals-of-instructing",
+  landingPath: "/faa-fundamentals-of-instructing-practice-test",
+  name: "FAA Fundamentals of Instructing Practice Test",
+  shortName: "FAA FOI",
+  examLabel: "FOI knowledge test",
+  fullName: "FAA Fundamentals of Instructing (FOI) knowledge test",
+  questionIdPrefix: "FAAFOI-",
+  icon: "plane",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // FAA-S-ACS-25 Flight Instructor for Airplane ACS (November 2023; checked 2026-12-04), Area of
+  // Operation I, Fundamentals of Instructing, Tasks A to F. The FOI knowledge test (50 questions,
+  // 1.5 hours, 70% to pass, from the ACS knowledge test table) has no published weights, so each
+  // part is weighted by its share of the 92 leaf knowledge elements: A human behavior and
+  // communication 14, B1 learning theory, perception, laws and domains (K1 to K8) 11, B2 skills,
+  // errors, memory and transfer (K9 to K16) 14, C1 teaching process, objectives and lesson planning
+  // (K1 to K4, K10) 11, C2 delivery methods, e-learning, aids and integrated instruction (K5 to K9)
+  // 13, D assessment 11, E professionalism 9, F risk management 9. Scaled to 50 by largest remainder
+  // (tie between A and B2 to A): 8, 6, 7, 6, 7, 6, 5, 5.
+  blueprint: {
+    foiBehavior: 8,
+    foiLearnTheory: 6,
+    foiSkills: 7,
+    foiPlanning: 6,
+    foiMethods: 7,
+    foiAssess: 6,
+    foiProfessional: 5,
+    foiRisk: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63001, name: "Human Behavior & Learning Theory", categories: ["foiBehavior", "foiLearnTheory"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 63002, name: "Skills, Memory & Lesson Planning", categories: ["foiSkills", "foiPlanning"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 63003, name: "Teaching Methods & Assessment", categories: ["foiMethods", "foiAssess"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 63004, name: "Professionalism & Risk Management", categories: ["foiProfessional", "foiRisk"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    foiBehavior: "Human Behavior & Communication",
+    foiLearnTheory: "Learning Theory, Perception & Laws of Learning",
+    foiSkills: "Skills, Errors, Memory & Transfer",
+    foiPlanning: "Objectives & Lesson Planning",
+    foiMethods: "Teaching Methods & Instructional Aids",
+    foiAssess: "Assessment, Critique & Questioning",
+    foiProfessional: "Instructor Responsibilities & Professionalism",
+    foiRisk: "Risk Management & Accident Prevention",
+  },
+  copy: {
+    guestPrompt: "to save your FAA Fundamentals of Instructing progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the six Fundamentals of Instructing tasks in the Flight Instructor ACS, from human behavior and how people learn to teaching methods, assessment, professionalism and risk management. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions like the FOI knowledge test, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Human Behavior & Learning Theory.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your FOI knowledge test.",
+    ],
+    sourceLine: "Based on Area of Operation I of the FAA Flight Instructor ACS and the Aviation Instructor's Handbook (FAA-H-8083-9B). Original questions, not FAA test items.",
+    analyticsKey: "faafoi",
+  },
+};
+// IDs: tests 63001-63004, sets 63001-63004 (fast build 2026-12-04).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nalacp: ExamConfig = {
+  id: "nalacp",
+  stateCode: "NALACP",
+  idBase: 63100,
+  slug: "/nala-certified-paralegal",
+  landingPath: "/nala-certified-paralegal-practice-test",
+  name: "NALA Certified Paralegal Practice Test",
+  shortName: "NALA Certified Paralegal",
+  examLabel: "NALA Certified Paralegal Knowledge Exam",
+  fullName: "NALA Certified Paralegal (CP) Exam, Knowledge Exam",
+  questionIdPrefix: "NALACP-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NALA Certified Paralegal Exam Specifications, Effective 2024 (2026 CP Program Handbook and the
+  // 2023-2024 specifications sheet, nala.org, checked 2026-12-04): Knowledge Exam of 120
+  // multiple-choice questions, 100 scored and 20 pretest, three hours; the cut score is set by the
+  // Angoff method and not published, so 70% here is Tigertest's practice mark. Points: 1 US Legal
+  // System 15, 2 Civil Litigation 15, 3 Contracts 10, 4 Corporate/Commercial Law 10, 5 Criminal Law
+  // and Procedure 7, 6 Estate Planning and Probate 7, 7 Real Estate and Property 8, 8 Torts 10, 9
+  // Professional and Ethical Responsibility 12, 10 Debtor/Creditor and Bankruptcy 6. Halved for 50:
+  // 7.5, 7.5, 5, 5, 3.5, 3.5, 4, 5, 6, 3; the two spare questions go to the two heaviest areas tied
+  // at .5 (1 and 2): 8, 8, 5, 5, 3, 3, 4, 5, 6, 3. The Skills Exam (a written essay) is not
+  // modelled.
+  blueprint: {
+    nalacpLegalSystem: 8,
+    nalacpCivilLitigation: 8,
+    nalacpContracts: 5,
+    nalacpCorporate: 5,
+    nalacpCriminal: 3,
+    nalacpEstates: 3,
+    nalacpProperty: 4,
+    nalacpTorts: 5,
+    nalacpEthics: 6,
+    nalacpBankruptcy: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63101, name: "Legal System & Criminal Law", categories: ["nalacpLegalSystem", "nalacpCriminal"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 63102, name: "Civil Litigation & Bankruptcy", categories: ["nalacpCivilLitigation", "nalacpBankruptcy"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 63103, name: "Contracts & Business Law", categories: ["nalacpContracts", "nalacpCorporate"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 63104, name: "Torts & Real Property", categories: ["nalacpTorts", "nalacpProperty"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 63105, name: "Ethics, Estates & Probate", categories: ["nalacpEthics", "nalacpEstates"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nalacpLegalSystem: "United States Legal System",
+    nalacpCivilLitigation: "Civil Litigation",
+    nalacpContracts: "Contracts",
+    nalacpCorporate: "Corporate & Commercial Law",
+    nalacpCriminal: "Criminal Law & Procedure",
+    nalacpEstates: "Estate Planning & Probate",
+    nalacpProperty: "Real Estate & Property",
+    nalacpTorts: "Torts",
+    nalacpEthics: "Professional & Ethical Responsibility",
+    nalacpBankruptcy: "Debtor/Creditor & Bankruptcy",
+  },
+  copy: {
+    guestPrompt: "to save your Certified Paralegal progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that cover the ten areas of NALA's Knowledge Exam specifications, from the US legal system and civil litigation to contracts, torts, property, estates, ethics and bankruptcy. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the Knowledge Exam's proportions, 70% practice mark",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Legal System & Criminal Law.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on the Knowledge Exam.",
+    ],
+    sourceLine: "Based on NALA's Certified Paralegal Exam Specifications (effective 2024), federal rules and statutes, and the NALA Code of Ethics. Original questions; not affiliated with NALA.",
+    analyticsKey: "nalacp",
+  },
+};
+// IDs: tests 63101-63104, sets 63101-63105 (fast build 2026-12-04).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const uscgoupv: ExamConfig = {
+  id: "uscgoupv",
+  stateCode: "USCGOUPV",
+  idBase: 62200,
+  slug: "/uscg-oupv",
+  landingPath: "/oupv-six-pack-captain-license-practice-test",
+  name: "USCG OUPV Six-Pack Captain Practice Test",
+  shortName: "USCG OUPV (Six-Pack)",
+  examLabel: "USCG OUPV captain's license exam",
+  fullName: "US Coast Guard Operator of Uninspected Passenger Vessels (OUPV, Six-Pack) license exam",
+  questionIdPrefix: "OUPV-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // 46 CFR 11.910 Table 2, column 5 (OUPV near-coastal; eCFR, checked 2026-12-03) lists the exam
+  // topics but gives no weights. NMC grades Rules of the Road and the deck modules separately; its
+  // module pages could not be fetched. Weights are Tigertest's estimate from the number of Table 2
+  // topics in each area, with Rules of the Road weighted as a full module: Rules of the Road 14,
+  // Chart Navigation and Compass 12, Tides, Currents and Weather 5, Boat Handling and Seamanship 8,
+  // Safety and Emergencies 9, Credentials and Vessel Regulations 2 (50).
+  blueprint: {
+    uscgoupvRules: 14,
+    uscgoupvNav: 12,
+    uscgoupvWeather: 5,
+    uscgoupvHandling: 8,
+    uscgoupvSafety: 9,
+    uscgoupvRegs: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62201, name: "Rules of the Road", categories: ["uscgoupvRules"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 62202, name: "Chart Navigation & Compass", categories: ["uscgoupvNav"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 62203, name: "Tides, Weather & Boat Handling", categories: ["uscgoupvWeather", "uscgoupvHandling"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 62204, name: "Safety, Emergencies & Regulations", categories: ["uscgoupvSafety", "uscgoupvRegs"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    uscgoupvRules: "Rules of the Road",
+    uscgoupvNav: "Chart Navigation & Compass",
+    uscgoupvWeather: "Tides, Currents & Weather",
+    uscgoupvHandling: "Boat Handling & Seamanship",
+    uscgoupvSafety: "Safety & Emergencies",
+    uscgoupvRegs: "Credentials & Vessel Regulations",
+  },
+  copy: {
+    guestPrompt: "to save your OUPV captain's license progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the OUPV exam topics in 46 CFR 11.910, from the Rules of the Road and chart work to boat handling, emergencies and regulations. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the OUPV exam topics, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Rules of the Road.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Time to book your Coast Guard exam.",
+    ],
+    sourceLine: "Based on the OUPV exam subjects in 46 CFR 11.910, the Navigation Rules (COLREGS and 33 CFR 83 to 88) and Coast Guard and NGA references. Original questions; check local rules for your waters.",
+    analyticsKey: "uscgoupv",
+  },
+};
+// IDs: tests 62201-62204, sets 62201-62204 (fast build 2026-12-04).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const wset3: ExamConfig = {
+  id: "wset3",
+  stateCode: "WSET3",
+  idBase: 62300,
+  slug: "/wset-level-3",
+  landingPath: "/wset-level-3-wines-practice-test",
+  name: "WSET Level 3 Award in Wines Practice Test",
+  shortName: "WSET Level 3 Wines",
+  examLabel: "WSET Level 3 Award in Wines theory exam",
+  fullName: "WSET Level 3 Award in Wines, Unit 1 theory examination (multiple-choice part)",
+  questionIdPrefix: "WSET3-",
+  icon: "wine",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 55,
+  // WSET Level 3 Award in Wines Specification, Issue 2 (2022), Examination Guidance (wsetglobal.com,
+  // checked 2026-12-03): Unit 1 multiple-choice part of 50 questions, 55% to pass. Weighting by
+  // learning outcome: LO1 vineyard and winery 8, LO2 still wines of the world 28, LO3 sparkling 5,
+  // LO4 fortified 5, LO5 advice, service, faults and pairing 4, already 50. LO1 is split 4 vineyard
+  // and 4 winery; LO2 is split by the specification's region list into France 10, Germany, Austria,
+  // Hungary and Greece 3, Italy 5, Spain and Portugal 4, USA and Canada 2, southern hemisphere 4
+  // (Tigertest's split; WSET gives no per-country weights).
+  blueprint: {
+    wset3Vineyard: 4,
+    wset3Winery: 4,
+    wset3France: 10,
+    wset3Central: 3,
+    wset3Italy: 5,
+    wset3Iberia: 4,
+    wset3NorthAm: 2,
+    wset3South: 4,
+    wset3Sparkling: 5,
+    wset3Fortified: 5,
+    wset3Service: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62301, name: "Vineyard & Winemaking", categories: ["wset3Vineyard", "wset3Winery"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 2, id: 62302, name: "France", categories: ["wset3France"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 62303, name: "Italy, Spain & Portugal", categories: ["wset3Italy", "wset3Iberia"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 62304, name: "Germany, Austria & the New World", categories: ["wset3Central", "wset3NorthAm", "wset3South"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 62305, name: "Sparkling, Fortified & Service", categories: ["wset3Sparkling", "wset3Fortified", "wset3Service"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    wset3Vineyard: "Vineyard: Natural & Human Factors",
+    wset3Winery: "Winemaking & Maturation",
+    wset3France: "France: Still Wines",
+    wset3Central: "Germany, Austria, Hungary & Greece",
+    wset3Italy: "Italy: Still Wines",
+    wset3Iberia: "Spain & Portugal: Still Wines",
+    wset3NorthAm: "USA & Canada",
+    wset3South: "Chile, Argentina, South Africa, Australia & NZ",
+    wset3Sparkling: "Sparkling Wines",
+    wset3Fortified: "Fortified Wines",
+    wset3Service: "Service, Faults & Food Pairing",
+  },
+  copy: {
+    guestPrompt: "to save your WSET Level 3 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the learning outcomes of the WSET Level 3 specification, from the vineyard and winery through the still wines of the world to sparkling, fortified wines and service. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like the WSET Level 3 multiple-choice paper, 55% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Vineyard & Winemaking.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your WSET Level 3 exam.",
+    ],
+    sourceLine: "Based on the WSET Level 3 Award in Wines specification and the wine laws and appellation rules it covers. Original questions; not affiliated with WSET.",
+    analyticsKey: "wset3",
+  },
+};
+// IDs: tests 62301-62304, sets 62301-62305 (fast build 2026-12-04).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const asa101: ExamConfig = {
+  id: "asa101",
+  stateCode: "ASA101",
+  idBase: 62400,
+  slug: "/asa-101",
+  landingPath: "/asa-101-keelboat-sailing-practice-test",
+  name: "ASA 101 Keelboat Sailing Practice Test",
+  shortName: "ASA 101 Keelboat Sailing",
+  examLabel: "ASA 101 written exam",
+  fullName: "ASA 101 Keelboat Sailing 1 (Basic Keelboat Sailing) written exam",
+  questionIdPrefix: "ASA101-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // ASA 101 Keelboat Sailing 1 certification standard (americansailing.com PDF, checked 2026-12-04):
+  // 20 knowledge items and skills items 21 to 40. ASA publishes no question count, weights or pass
+  // mark; 80% is Tigertest's readiness line. Tigertest's split of 50 by the knowledge items and the
+  // knots, man overboard and return skills: boat parts and rigging 7, sails and sail controls 7,
+  // terms 5, points of sail and maneuvers 8, navigation rules 8, aids to navigation 5, required
+  // equipment, lights and reporting 6, knots and seamanship 4.
+  blueprint: {
+    asa101Parts: 7,
+    asa101Sails: 7,
+    asa101Terms: 5,
+    asa101Points: 8,
+    asa101Rules: 8,
+    asa101Aids: 5,
+    asa101Safety: 6,
+    asa101Seaman: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62401, name: "Boat Parts & Sailing Terms", categories: ["asa101Parts", "asa101Terms"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 62402, name: "Sails, Points of Sail & Maneuvers", categories: ["asa101Sails", "asa101Points"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 62403, name: "Navigation Rules & Aids", categories: ["asa101Rules", "asa101Aids"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 62404, name: "Safety Gear, Knots & Docking", categories: ["asa101Safety", "asa101Seaman"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    asa101Parts: "Boat Parts & Rigging",
+    asa101Sails: "Sails & Sail Controls",
+    asa101Terms: "Sailing Terms",
+    asa101Points: "Points of Sail & Maneuvers",
+    asa101Rules: "Navigation Rules",
+    asa101Aids: "Aids to Navigation",
+    asa101Safety: "Safety Gear, Lights & Reporting",
+    asa101Seaman: "Knots, Docking & Man Overboard",
+  },
+  copy: {
+    guestPrompt: "to save your ASA 101 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the knowledge items of the ASA 101 Keelboat Sailing 1 standard, from boat parts and sail trim to the navigation rules, buoys, safety gear and knots. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the ASA 101 standard, 80% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Boat Parts & Sailing Terms.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your ASA 101 written exam with your school.",
+    ],
+    sourceLine: "Based on the ASA 101 Keelboat Sailing 1 standard, the USCG Navigation Rules and the federal equipment rules. Original questions; state boating rules may add to the federal ones.",
+    analyticsKey: "asa101",
+  },
+};
+// IDs: tests 62401-62404, sets 62401-62404 (fast build 2026-12-04).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const rydayskip: ExamConfig = {
+  id: "rydayskip",
+  stateCode: "RYDAYSKIP",
+  idBase: 62500,
+  slug: "/rya-day-skipper",
+  landingPath: "/rya-day-skipper-theory-practice-test",
+  name: "RYA Day Skipper Theory Practice Test",
+  shortName: "RYA Day Skipper",
+  examLabel: "RYA Day Skipper theory exam",
+  fullName: "RYA Day Skipper theory course exam (sail and motor)",
+  questionIdPrefix: "RYDS-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // RYA Day Skipper Theory course content (rya.org.uk course finder, checked 2026-12-04):
+  // seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing,
+  // plotting a course to steer, weather forecasting and meteorology, tides, collision regulations.
+  // The RYA publishes no topic weights, question count or pass mark (the training centre sets the
+  // exam), so the 50 questions follow course hours as Tigertest's own split: seamanship and safety
+  // 9, charts and compass 5, position fixing and course to steer 5, electronic charts 3, buoyage and
+  // pilotage 6, tides 6, weather 6, collision rules 6, lights, shapes and sound signals 4. 80% is
+  // Tigertest's target line, not an RYA pass mark.
+  blueprint: {
+    rydayskipSeamanship: 9,
+    rydayskipCharts: 5,
+    rydayskipPosition: 5,
+    rydayskipElectronic: 3,
+    rydayskipBuoyage: 6,
+    rydayskipTides: 6,
+    rydayskipWeather: 6,
+    rydayskipColregs: 6,
+    rydayskipLights: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62501, name: "Seamanship, Safety & Radio", categories: ["rydayskipSeamanship"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 62502, name: "Charts, Position Fixing & Electronic Charts", categories: ["rydayskipCharts", "rydayskipPosition", "rydayskipElectronic"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 62503, name: "Buoyage, Pilotage & Tides", categories: ["rydayskipBuoyage", "rydayskipTides"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 62504, name: "Collision Regulations, Lights & Sound", categories: ["rydayskipColregs", "rydayskipLights"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 62505, name: "Weather & Forecasts", categories: ["rydayskipWeather"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    rydayskipSeamanship: "Seamanship, Safety & Radio",
+    rydayskipCharts: "Charts, Datum & Compass",
+    rydayskipPosition: "Position Fixing & Course to Steer",
+    rydayskipElectronic: "Electronic Charts & Navigation Aids",
+    rydayskipBuoyage: "Buoyage & Pilotage",
+    rydayskipTides: "Tides & Tidal Streams",
+    rydayskipWeather: "Weather & Forecasts",
+    rydayskipColregs: "Collision Regulations",
+    rydayskipLights: "Lights, Shapes & Sound Signals",
+  },
+  copy: {
+    guestPrompt: "to save your Day Skipper progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the RYA Day Skipper theory course, from seamanship, safety and radio to charts, buoyage, tides, the collision regulations and weather. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the Day Skipper syllabus, 80% target",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Seamanship, Safety & Radio.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You're ready for your Day Skipper theory exam.",
+    ],
+    sourceLine: "Based on the RYA Day Skipper theory course content, the collision regulations (MSN 1781), IALA buoyage and UKHO, Met Office and MCA guidance. Original questions; not affiliated with the RYA.",
+    analyticsKey: "rydayskip",
+  },
+};
+// IDs: tests 62501-62504, sets 62501-62505 (fast build 2026-12-04).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const desbf: ExamConfig = {
+  id: "desbf",
+  stateCode: "DESBF",
+  idBase: 62600,
+  slug: "/sportbootfuehrerschein",
+  landingPath: "/de/sportbootfuehrerschein-test",
+  name: "Sportbootführerschein See und Binnen",
+  shortName: "Sportbootführerschein",
+  examLabel: "Sportbootführerschein",
+  fullName: "Sportbootführerschein See und Binnen: die theoretische Prüfung nach der Sportbootführerscheinverordnung",
+  questionIdPrefix: "DESBF-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 77,
+  language: "de",
+  locale: "de-DE",
+  english: {
+    name: "German Boating Licence Exam (Sportbootführerschein See and Binnen)",
+    shortName: "German boating licence",
+    fullName: "German recreational boating licence theory exam (Sportbootführerschein See and Binnen), in German",
+  },
+  review: { de: "model" },
+  // Real exam (ELWIS Bewertungsschlüssel, Stand 31.10.2022, checked 2026-12-04): SBF Binnen with
+  // engine 30 questions in 45 minutes (7 Basis, pass 5; 23 specific, pass 18); SBF See 30
+  // multiple-choice questions plus a Navigationsaufgabe in 60 minutes (7 Basis, pass 5; 23 specific,
+  // pass 18; chart task 9 points, pass 7). Taken on the same day, the Basis questions are asked
+  // once: 7 Basis + 23 See + 23 Binnen = 53. Scaled to 50 by largest remainder: Basis 6, See 22,
+  // Binnen 22, split within See and Binnen by SpFV Anlage 3 topics. Pass 77% (23 of 30). The chart
+  // task, separate grading of each part, the sailing supplement and the practical exam are not
+  // modelled.
+  blueprint: {
+    desbfBasis: 6,
+    desbfSeeRecht: 8,
+    desbfSeeZeichen: 7,
+    desbfSeeNav: 7,
+    desbfBinRecht: 11,
+    desbfBinZeichen: 11,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 62601, name: "Basiswissen und Verkehrsregeln See", categories: ["desbfBasis", "desbfSeeRecht"], size: 56, weightLabel: "14 von 50 Fragen je Probeprüfung" },
+    { setNumber: 2, id: 62602, name: "Lichter, Betonnung und Wetter See", categories: ["desbfSeeZeichen", "desbfSeeNav"], size: 56, weightLabel: "14 von 50 Fragen je Probeprüfung" },
+    { setNumber: 3, id: 62603, name: "Verkehrsregeln Binnen", categories: ["desbfBinRecht"], size: 44, weightLabel: "11 von 50 Fragen je Probeprüfung" },
+    { setNumber: 4, id: 62604, name: "Lichter und Zeichen Binnen", categories: ["desbfBinZeichen"], size: 44, weightLabel: "11 von 50 Fragen je Probeprüfung" },
+  ],
+  categoryLabels: {
+    desbfBasis: "Basiswissen",
+    desbfSeeRecht: "Verkehrsregeln See (KVR, SeeSchStrO)",
+    desbfSeeZeichen: "Lichter, Schallsignale und Betonnung See",
+    desbfSeeNav: "Wetter, Gezeiten und Seemannschaft See",
+    desbfBinRecht: "Verkehrsregeln Binnen (BinSchStrO)",
+    desbfBinZeichen: "Lichter, Schallzeichen und Schifffahrtszeichen Binnen",
+  },
+  copy: {
+    guestPrompt: "um deinen Fortschritt für den Sportbootführerschein zu speichern und jede falsche Antwort im Blick zu behalten",
+    trainingHeading: "Übungssets",
+    trainingSub: "Jedes Übungsset deckt einen Teil der Theorieprüfung für den Sportbootführerschein ab. Du bekommst sofort Rückmeldung, und falsch beantwortete Fragen kommen wieder, bis du sie sicher kannst.",
+    testsHeading: "Probeprüfungen · 50 Fragen, 77 % zum Bestehen",
+    heroSubs: [
+      "Vier Übungssets, vier Probeprüfungen mit 50 Fragen. Fang mit Basiswissen und Verkehrsregeln See an.",
+      "Erst die Sets meistern, dann die Probeprüfung.",
+      "Weiter so. Mach eine Probeprüfung und sieh, ob dir See oder Binnen mehr Fehler bringt.",
+      "Fehler wiederholen, dann noch einmal testen.",
+      "Alles grün für See und Binnen.",
+    ],
+    sourceLine: "Eigene Fragen nach Sportbootführerscheinverordnung, KVR, Seeschifffahrtsstraßen-Ordnung und Binnenschifffahrtsstraßen-Ordnung, Stand Dezember 2026. Nicht aus dem amtlichen Fragenkatalog.",
+    analyticsKey: "desbf",
+  },
+};
+// IDs: tests 62601-62604, sets 62601-62604 (fast build 2026-12-04).
+// Dashboard: 4 sets + 4 tests = 8 steps.
 
 const htl: ExamConfig = {
   id: "htl",
@@ -34681,7 +35366,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

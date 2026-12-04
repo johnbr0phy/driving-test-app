@@ -1,0 +1,289 @@
+{
+  "id": "rydayskip",
+  "stateCode": "RYDAYSKIP",
+  "idBase": 62500,
+  "slug": "/rya-day-skipper",
+  "landingPath": "/rya-day-skipper-theory-practice-test",
+  "bankFile": "data/rya-day-skipper-questions.json",
+  "sourcesDir": "tools/next100/rydayskip",
+  "name": "RYA Day Skipper Theory Practice Test",
+  "shortName": "RYA Day Skipper",
+  "examLabel": "RYA Day Skipper theory exam",
+  "fullName": "RYA Day Skipper theory course exam (sail and motor)",
+  "questionIdPrefix": "RYDS-",
+  "icon": "sailboat",
+  "passPct": 80,
+  "blueprintComment": "RYA Day Skipper Theory course content (rya.org.uk course finder, checked 2026-12-04): seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing, plotting a course to steer, weather forecasting and meteorology, tides, collision regulations. The RYA publishes no topic weights, question count or pass mark (the training centre sets the exam), so the 50 questions follow course hours as Tigertest's own split: seamanship and safety 9, charts and compass 5, position fixing and course to steer 5, electronic charts 3, buoyage and pilotage 6, tides 6, weather 6, collision rules 6, lights, shapes and sound signals 4. 80% is Tigertest's target line, not an RYA pass mark.",
+  "categories": [
+    {
+      "key": "rydayskipSeamanship",
+      "label": "Seamanship, Safety & Radio",
+      "perTest": 9,
+      "segment": "SEA"
+    },
+    {
+      "key": "rydayskipCharts",
+      "label": "Charts, Datum & Compass",
+      "perTest": 5,
+      "segment": "CHT"
+    },
+    {
+      "key": "rydayskipPosition",
+      "label": "Position Fixing & Course to Steer",
+      "perTest": 5,
+      "segment": "POS"
+    },
+    {
+      "key": "rydayskipElectronic",
+      "label": "Electronic Charts & Navigation Aids",
+      "perTest": 3,
+      "segment": "ELC"
+    },
+    {
+      "key": "rydayskipBuoyage",
+      "label": "Buoyage & Pilotage",
+      "perTest": 6,
+      "segment": "BUO"
+    },
+    {
+      "key": "rydayskipTides",
+      "label": "Tides & Tidal Streams",
+      "perTest": 6,
+      "segment": "TID"
+    },
+    {
+      "key": "rydayskipWeather",
+      "label": "Weather & Forecasts",
+      "perTest": 6,
+      "segment": "WXR"
+    },
+    {
+      "key": "rydayskipColregs",
+      "label": "Collision Regulations",
+      "perTest": 6,
+      "segment": "COL"
+    },
+    {
+      "key": "rydayskipLights",
+      "label": "Lights, Shapes & Sound Signals",
+      "perTest": 4,
+      "segment": "LTS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Seamanship, Safety & Radio",
+      "categories": [
+        "rydayskipSeamanship"
+      ]
+    },
+    {
+      "name": "Charts, Position Fixing & Electronic Charts",
+      "categories": [
+        "rydayskipCharts",
+        "rydayskipPosition",
+        "rydayskipElectronic"
+      ]
+    },
+    {
+      "name": "Buoyage, Pilotage & Tides",
+      "categories": [
+        "rydayskipBuoyage",
+        "rydayskipTides"
+      ]
+    },
+    {
+      "name": "Collision Regulations, Lights & Sound",
+      "categories": [
+        "rydayskipColregs",
+        "rydayskipLights"
+      ]
+    },
+    {
+      "name": "Weather & Forecasts",
+      "categories": [
+        "rydayskipWeather"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Day Skipper progress and track every question you miss",
+    "trainingSub": "Five sets that follow the RYA Day Skipper theory course, from seamanship, safety and radio to charts, buoyage, tides, the collision regulations and weather. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the Day Skipper syllabus, 80% target",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Seamanship, Safety & Radio.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You're ready for your Day Skipper theory exam."
+    ],
+    "sourceLine": "Based on the RYA Day Skipper theory course content, the collision regulations (MSN 1781), IALA buoyage and UKHO, Met Office and MCA guidance. Original questions; not affiliated with the RYA."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 196,
+    "saturation": 50,
+    "lightness": 10,
+    "comment": "RYA Day Skipper theme (UK): deep night-sea teal, hue 196"
+  },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Practice for the RYA Day Skipper theory exam: seamanship, safety and VHF radio, charts and chart datum, position fixing and course to steer, electronic charts, IALA buoyage, tides, weather and shipping forecasts, and the collision regulations with lights, shapes and sound signals.",
+    "org": "Royal Yachting Association (RYA) · Day Skipper Theory course",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "rya day skipper day skipper theory day skipper shorebased day skipper exam rya day skipper theory course day skipper navigation exam day skipper chartwork day skipper colregs rya theory course skipper",
+    "searchCases": [
+      [
+        "day skipper theory",
+        "UK"
+      ],
+      [
+        "rya day skipper exam",
+        "UK"
+      ],
+      [
+        "rya day skipper",
+        "UK"
+      ]
+    ],
+    "related": [
+      "boating",
+      "nzboat"
+    ]
+  },
+  "shareCard": {
+    "title": "RYA Day Skipper Theory Practice Test",
+    "description": "200 original Day Skipper questions on seamanship, charts, buoyage, tides, weather and the collision regulations."
+  },
+  "teacherLed": "an RYA Day Skipper theory course",
+  "facts": {
+    "answer": "The RYA Day Skipper theory course prepares skippers to take a yacht or motor cruiser on short coastal passages by day. The RYA lists 40 hours of teaching plus exam time, covering seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing, plotting a course to steer, weather, tides and the collision regulations. The exam is set and marked by the RYA training centre that runs the course; the RYA does not publish a question count or pass mark.",
+    "rows": [
+      {
+        "label": "Course length",
+        "value": "40 hours plus exam time"
+      },
+      {
+        "label": "Format",
+        "value": "Classroom, online or distance learning"
+      },
+      {
+        "label": "Experience needed",
+        "value": "Some practical experience desirable; no minimum age"
+      },
+      {
+        "label": "Assessment",
+        "value": "Exam at the end of the course, set by the training centre"
+      }
+    ],
+    "basedOn": "the RYA Day Skipper Theory course pages, checked December 2026",
+    "source": {
+      "name": "RYA: Day Skipper Theory course",
+      "url": "https://www.rya.org.uk/course-finder/day-skipper-theory-course/"
+    }
+  },
+  "landing": {
+    "title": "Free RYA Day Skipper Theory Practice Test 2026 - Exam Questions",
+    "metaDescription": "RYA Day Skipper theory practice: 200 original questions on seamanship, chartwork, buoyage, tides, weather and the collision regulations. Start free.",
+    "description": "Practice for the RYA Day Skipper theory exam: 200 original questions across the nine topics of the RYA Day Skipper Theory course, from seamanship, safety and VHF radio to chart datum and the compass, position fixing and course to steer, electronic charts, IALA buoyage, tides and tidal streams, Met Office forecasts, and the collision regulations with their lights, shapes and sound signals. Four 50-question tests across the whole syllabus with an explanation on every question.",
+    "keywords": "RYA Day Skipper theory practice test, Day Skipper exam questions, Day Skipper theory mock exam, RYA Day Skipper 2026, Day Skipper shorebased questions, colregs practice questions UK, IALA buoyage quiz, Day Skipper tides questions",
+    "currency": "GBP",
+    "subtitle": "200 Day Skipper theory questions across the whole RYA syllabus. Free to start, no account needed.",
+    "featureList": [
+      "200 RYA Day Skipper theory practice questions",
+      "4 practice tests of 50 questions across all nine topics",
+      "Worked tidal height, distance and compass questions",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Seamanship, Safety & Radio to Weather & Forecasts. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that cover all nine topics of the Day Skipper theory course, with an 80% target line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the RYA Day Skipper Theory Course",
+    "blueprintIntro": "The RYA lists nine topics for the Day Skipper theory course but publishes no topic weights or pass mark; the exam is set by the training centre. The practice tests here spread 50 questions across all nine topics, with the most on seamanship and safety, and use 80% as Tigertest's target line.",
+    "contentAreas": [
+      {
+        "name": "Seamanship, safety and radio",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Charts, chart datum and the compass",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Position fixing and course to steer",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Electronic charts and navigation aids",
+        "weight": "3 of 50"
+      },
+      {
+        "name": "Buoyage and pilotage",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Tides and tidal streams",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Weather and forecasts",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Collision regulations",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Lights, shapes and sound signals",
+        "weight": "4 of 50"
+      }
+    ],
+    "studyHeading": "How to Pass the RYA Day Skipper Theory Exam",
+    "studyTips": [
+      {
+        "title": "Learn the collision rules word for word",
+        "body": "The steering and sailing rules decide who gives way: overtaking from more than 22.5 degrees abaft the beam, head-on, crossing, and the order between power, sail, fishing, restricted and not under command vessels. Learn them with the lights and shapes each vessel shows, so you can name a vessel from what you see at night."
+      },
+      {
+        "title": "Do the tidal sums until they are routine",
+        "body": "Depths on the chart and heights in the tide tables are both measured from chart datum. Add the height of tide to a charted depth, take away a drying height, and check your answer still leaves water under the keel. Practise distance, speed and time and magnetic variation the same way."
+      },
+      {
+        "title": "Picture the buoyage",
+        "body": "In IALA Region A, red cans are left to port and green cones to starboard going with the direction of buoyage. Cardinal marks are black and yellow with cone topmarks pointing to the black bands, and their quick white lights follow a clock face: 3, 6 plus a long flash, and 9."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests, drill the questions you missed and retrain your weakest topic before the exam on your course."
+      }
+    ],
+    "faqHeading": "RYA Day Skipper Theory Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What does the RYA Day Skipper theory course cover?",
+        "a": "The RYA lists seamanship, coastal navigation and pilotage, chartwork, electronic charts, position fixing, plotting a course to steer, weather forecasting and meteorology, tides and the collision regulations. The course runs for 40 hours plus exam time, in a classroom, online or by distance learning."
+      },
+      {
+        "q": "What is the pass mark for the Day Skipper theory exam?",
+        "a": "The RYA does not publish a question count or pass mark for the Day Skipper theory exam; it is set and marked by the RYA training centre that runs your course, so ask your instructor how it works there. The practice tests here use 80% as a target line."
+      },
+      {
+        "q": "Do I need sailing experience before the course?",
+        "a": "The RYA says some practical experience is desirable but not required, and there is no minimum age. The theory course is for both sail and motor cruising, and pairs with the practical Day Skipper course afloat."
+      },
+      {
+        "q": "Are these the real Day Skipper exam questions?",
+        "a": "No. Every question here is written by Tigertest from the RYA's published course content and the official sources behind it: the collision regulations in MSN 1781, the IALA buoyage system, UKHO tidal guidance, Met Office marine forecast terms and MCA safety and radio guidance. Tigertest is not affiliated with the Royal Yachting Association."
+      },
+      {
+        "q": "Does the practice test include chartwork and tidal calculations?",
+        "a": "It includes worked questions on depth over soundings and drying heights, distance, speed and time, and magnetic variation that you can do with pencil and paper. Full chart plotting, secondary port corrections and tidal curves need a chart and an almanac, so practise those with the materials from your course."
+      }
+    ],
+    "ctaHeading": "Ready for Your Day Skipper Theory Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across the whole Day Skipper theory syllabus.",
+    "teachClass": "a Day Skipper theory class",
+    "teachWhat": "topics"
+  }
+}

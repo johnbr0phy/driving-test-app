@@ -1,0 +1,133 @@
+{
+  "id": "asa101",
+  "stateCode": "ASA101",
+  "idBase": 62400,
+  "slug": "/asa-101",
+  "landingPath": "/asa-101-keelboat-sailing-practice-test",
+  "bankFile": "data/asa-101-keelboat-sailing-questions.json",
+  "sourcesDir": "tools/next100/asa101",
+  "name": "ASA 101 Keelboat Sailing Practice Test",
+  "shortName": "ASA 101 Keelboat Sailing",
+  "examLabel": "ASA 101 written exam",
+  "fullName": "ASA 101 Keelboat Sailing 1 (Basic Keelboat Sailing) written exam",
+  "questionIdPrefix": "ASA101-",
+  "icon": "sailboat",
+  "passPct": 80,
+  "blueprintComment": "ASA 101 Keelboat Sailing 1 certification standard (americansailing.com PDF, checked 2026-12-04): 20 knowledge items and skills items 21 to 40. ASA publishes no question count, weights or pass mark; 80% is Tigertest's readiness line. Tigertest's split of 50 by the knowledge items and the knots, man overboard and return skills: boat parts and rigging 7, sails and sail controls 7, terms 5, points of sail and maneuvers 8, navigation rules 8, aids to navigation 5, required equipment, lights and reporting 6, knots and seamanship 4.",
+  "categories": [
+    {"key": "asa101Parts", "label": "Boat Parts & Rigging", "perTest": 7, "segment": "PRT"},
+    {"key": "asa101Sails", "label": "Sails & Sail Controls", "perTest": 7, "segment": "SAI"},
+    {"key": "asa101Terms", "label": "Sailing Terms", "perTest": 5, "segment": "TRM"},
+    {"key": "asa101Points", "label": "Points of Sail & Maneuvers", "perTest": 8, "segment": "PTS"},
+    {"key": "asa101Rules", "label": "Navigation Rules", "perTest": 8, "segment": "RUL"},
+    {"key": "asa101Aids", "label": "Aids to Navigation", "perTest": 5, "segment": "AID"},
+    {"key": "asa101Safety", "label": "Safety Gear, Lights & Reporting", "perTest": 6, "segment": "SAF"},
+    {"key": "asa101Seaman", "label": "Knots, Docking & Man Overboard", "perTest": 4, "segment": "SEA"}
+  ],
+  "trainingSets": [
+    {"name": "Boat Parts & Sailing Terms", "categories": ["asa101Parts", "asa101Terms"]},
+    {"name": "Sails, Points of Sail & Maneuvers", "categories": ["asa101Sails", "asa101Points"]},
+    {"name": "Navigation Rules & Aids", "categories": ["asa101Rules", "asa101Aids"]},
+    {"name": "Safety Gear, Knots & Docking", "categories": ["asa101Safety", "asa101Seaman"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your ASA 101 progress and track every question you miss",
+    "trainingSub": "Four sets that follow the knowledge items of the ASA 101 Keelboat Sailing 1 standard, from boat parts and sail trim to the navigation rules, buoys, safety gear and knots. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the ASA 101 standard, 80% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Boat Parts & Sailing Terms.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Take your ASA 101 written exam with your school."
+    ],
+    "sourceLine": "Based on the ASA 101 Keelboat Sailing 1 standard, the USCG Navigation Rules and the federal equipment rules. Original questions; state boating rules may add to the federal ones."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 181,
+    "saturation": 97,
+    "lightness": 10,
+    "comment": "ASA 101 Keelboat Sailing theme (US): deep harbor teal"
+  },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Practice for the ASA 101 Keelboat Sailing 1 written exam from the American Sailing Association: sailboat parts and rigging, sails and trim, points of sail, tacking and jibing, the navigation rules, buoys, required safety gear, navigation lights and knots, with Tigertest's 80% readiness line.",
+    "org": "American Sailing Association · ASA 101 Keelboat Sailing 1 standard",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "asa 101 asa101 asa 101 written exam asa 101 test basic keelboat sailing basic keelboat test keelboat sailing 1 american sailing association learn to sail sailing certification sailing written test sailboat test points of sail sailing knots",
+    "searchCases": [
+      ["asa 101", "US"],
+      ["asa 101 written exam", "US"],
+      ["basic keelboat sailing test", "US"]
+    ],
+    "related": ["boating", "nyboating"]
+  },
+  "shareCard": {
+    "description": "Practice for the ASA 101 Keelboat Sailing 1 written exam: sailboat parts, sail trim, points of sail, navigation rules, buoys, safety gear and knots."
+  },
+  "teacherLed": "an ASA 101 sailing course",
+  "facts": {
+    "answer": "ASA 101 Keelboat Sailing 1 is the American Sailing Association's entry-level sailing certification. It has no prerequisites. You earn it at an ASA affiliate school by showing the required sailing skills on the water and passing a written exam on the ASA 101 knowledge standard. A certified sailor can skipper a sloop-rigged keelboat of about 20 to 27 feet in daylight, in light to moderate conditions with winds up to 15 knots.",
+    "rows": [
+      {"label": "Prerequisites", "value": "None"},
+      {"label": "Certification", "value": "Written exam plus an on-the-water skills check"},
+      {"label": "Boat", "value": "Sloop-rigged keelboat, about 20 to 27 feet"},
+      {"label": "Conditions", "value": "Daylight, winds up to 15 knots"}
+    ],
+    "basedOn": "the ASA 101 Keelboat Sailing 1 certification standard and ASA's certification pages, checked December 2026",
+    "source": {
+      "name": "American Sailing: ASA 101 Keelboat Sailing 1 standard",
+      "url": "https://americansailing.com/wp-content/uploads/2025/01/Certification-ASA-101-Standards.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free ASA 101 Practice Test 2026 - Basic Keelboat Sailing Exam Prep",
+    "metaDescription": "ASA 101 Keelboat Sailing practice: 200 original questions on sailboat parts, sail trim, points of sail, navigation rules, buoys, safety gear and knots. Start free.",
+    "description": "Practice for the ASA 101 Keelboat Sailing 1 (Basic Keelboat Sailing) written exam from the American Sailing Association: 200 original questions across the knowledge items of the ASA 101 standard, from sailboat parts, rigging and sail controls to points of sail, tacking and jibing, the USCG navigation rules, aids to navigation, federally required equipment, navigation lights, float plans, accident reports and the six knots. Four 50-question tests with Tigertest's 80% readiness line and an explanation on every question.",
+    "keywords": "ASA 101 practice test, ASA 101 written exam, basic keelboat sailing test, ASA 101 test questions, keelboat sailing 1 exam, American Sailing Association test, learn to sail quiz, points of sail quiz, sailing navigation rules test 2026",
+    "currency": "USD",
+    "subtitle": "200 ASA 101 Keelboat Sailing questions with an 80% readiness line. Free to start, no account needed.",
+    "featureList": [
+      "200 ASA 101 Keelboat Sailing practice questions",
+      "4 practice tests of 50 questions with an 80% readiness line",
+      "Tests spread across every knowledge item of the ASA 101 standard",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Boat Parts & Sailing Terms to Safety Gear, Knots & Docking. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that cover every knowledge item of the ASA 101 standard, with an 80% readiness line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the ASA 101 Standard",
+    "blueprintIntro": "The ASA 101 Keelboat Sailing 1 standard lists 20 knowledge items, from sailboat parts and sail controls to the navigation rules, buoys and federal safety requirements, plus skills such as man overboard recovery and six knots. ASA does not publish how many written exam questions come from each item, so the practice tests here spread 50 questions across them by Tigertest's own split.",
+    "contentAreas": [
+      {"name": "Sailboat parts and rigging (item 1)", "weight": "7 of 50 (Tigertest split)"},
+      {"name": "Sails, sail parts and sail controls (item 2)", "weight": "7 of 50 (Tigertest split)"},
+      {"name": "Sailing terms (item 3)", "weight": "5 of 50 (Tigertest split)"},
+      {"name": "Points of sail, maneuvers and helm commands (items 4 and 5)", "weight": "8 of 50 (Tigertest split)"},
+      {"name": "Navigation rules (items 6 to 13)", "weight": "8 of 50 (Tigertest split)"},
+      {"name": "Aids to navigation (items 14 and 15)", "weight": "5 of 50 (Tigertest split)"},
+      {"name": "Required equipment, lights, float plan, accidents and BAC (items 16 to 21)", "weight": "6 of 50 (Tigertest split)"},
+      {"name": "Knots, return and secure, man overboard (skills items)", "weight": "4 of 50 (Tigertest split)"}
+    ],
+    "studyHeading": "How to Pass the ASA 101 Written Exam",
+    "studyTips": [
+      {"title": "Draw the points of sail", "body": "Sketch the wind at the top of a page and a boat at each angle: head to wind and the no-sail zone, close-hauled, close reach, beam reach, broad reach and run. Mark where the boom is and which tack the boat is on. Many questions are this diagram in words."},
+      {"title": "Learn the sailing rules as pairs", "body": "Port tack gives way to starboard tack, windward gives way to leeward, the overtaking boat keeps clear, and a sailboat under engine is a power-driven vessel. For each pair, say which boat is stand-on and what the give-way boat should do."},
+      {"title": "Know the federal minimums for a 25-foot boat", "body": "Wearable life jackets for everyone plus a throwable, visual distress signals on coastal waters, a sound signal, navigation lights from sunset to sunrise, and when a fire extinguisher is needed. Add the float plan, the accident report rules and the .08 BAC limit."},
+      {"title": "Fix your misses, then retest", "body": "Tigertest tracks your accuracy by topic. Aim for 90% or better on all four practice tests so you have room above the 80% line. After each test, drill the questions you missed and retrain your weakest topic."}
+    ],
+    "faqHeading": "ASA 101 Keelboat Sailing Frequently Asked Questions",
+    "faqs": [
+      {"q": "What is on the ASA 101 written exam?", "a": "The written exam checks the knowledge part of the ASA 101 Keelboat Sailing 1 standard: sailboat parts and their functions, sails and sail controls, sailing terms, points of sail and maneuvers, helm commands, the navigation rules for a small sailboat, aids to navigation, federally required equipment, navigation lights, float plans, accident reporting and the federal BAC limit. The practice tests here cover all of these."},
+      {"q": "What score do I need to pass ASA 101?", "a": "ASA does not publish a pass mark for the ASA 101 written exam on its certification pages, and the exam is given by your ASA school. Tigertest uses 80% as its readiness line. Ask your instructor how your school's exam is scored."},
+      {"q": "Are there prerequisites for ASA 101?", "a": "No. ASA 101 Keelboat Sailing 1 has no prerequisites and is designed for complete beginners. Certification needs both the written exam and the on-the-water skills, which your instructor signs off in your ASA logbook."},
+      {"q": "What can I do once I am ASA 101 certified?", "a": "ASA's standard says a certified sailor can skipper a sloop-rigged keelboat of about 20 to 27 feet in daylight, in light to moderate conditions with winds up to 15 knots. Coastal cruising and bareboat chartering are later ASA courses."},
+      {"q": "Are these the real ASA 101 exam questions?", "a": "No. Every question here is written by Tigertest from the public ASA 101 standard, the U.S. Coast Guard Navigation Rules, federal boating regulations and public seamanship manuals. Nothing is copied from the ASA textbook or its quizzes, and Tigertest is not affiliated with the American Sailing Association."}
+    ],
+    "ctaHeading": "Ready for Your ASA 101 Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across the whole ASA 101 standard.",
+    "teachClass": "an ASA 101 sailing class",
+    "teachWhat": "knowledge items"
+  }
+}

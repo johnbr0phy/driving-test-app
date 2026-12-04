@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nalacp: {
+    answer:
+      "The NALA Certified Paralegal (CP) Exam has two parts taken in order: a Knowledge Exam and a Skills Exam. The Knowledge Exam has 120 multiple-choice questions (100 scored and 20 unscored pretest questions) across ten areas of law and three hours to finish, taken on demand at Prometric centers or online. NALA sets the passing score by the Angoff method and reports results as pass or fail without publishing the cut score. Candidates who pass go on to the Skills Exam, a two-hour written assignment.",
+    rows: [
+      { label: "Questions", value: "120 multiple choice (100 scored, 20 pretest)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "Set by the Angoff method, not published" },
+      { label: "Second part", value: "Skills Exam, one written assignment in 2 hours" },
+    ],
+    basedOn: "NALA's 2026 CP Program Handbook and Certified Paralegal Exam Specifications (effective 2024), checked December 2026",
+    source: { name: "NALA: About the CP Exam", url: "https://nala.org/about-the-cp-exam/" },
+  },
   faafoi: {
     answer:
       "The FAA Fundamentals of Instructing (FOI) knowledge test is the teaching-theory test flight instructor applicants pass before their practical test, unless 14 CFR 61.183(e) exempts them. It has 50 multiple-choice questions with three answer choices, 1.5 hours to answer them, a 70% passing score and a minimum age of 16, and it draws on the Fundamentals of Instructing area of the Flight Instructor ACS and the Aviation Instructor's Handbook.",

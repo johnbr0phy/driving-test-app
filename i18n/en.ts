@@ -239,6 +239,16 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nalacpLegalSystem: "United States Legal System",
+    nalacpCivilLitigation: "Civil Litigation",
+    nalacpContracts: "Contracts",
+    nalacpCorporate: "Corporate & Commercial Law",
+    nalacpCriminal: "Criminal Law & Procedure",
+    nalacpEstates: "Estate Planning & Probate",
+    nalacpProperty: "Real Estate & Property",
+    nalacpTorts: "Torts",
+    nalacpEthics: "Professional & Ethical Responsibility",
+    nalacpBankruptcy: "Debtor/Creditor & Bankruptcy",
     foiBehavior: "Human Behavior & Communication",
     foiLearnTheory: "Learning Theory, Perception & Laws of Learning",
     foiSkills: "Skills, Errors, Memory & Transfer",

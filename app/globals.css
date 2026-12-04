@@ -8895,6 +8895,20 @@
     --brand-gradient-to: 132 40% 96%;
   }
 
+  /* NALA Certified Paralegal theme (US legal): law-book oxblood */
+  [data-theme="nalacp"] {
+    --brand: 12 50% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 12 40% 96%;
+    --brand-hover: 12 50% 6%;
+    --brand-dark: 12 50% 5%;
+    --brand-darker: 12 45% 4%;
+    --brand-muted: 12 30% 68%;
+    --brand-border: 12 30% 80%;
+    --brand-border-light: 12 25% 90%;
+    --brand-gradient-to: 2 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -8941,6 +8955,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nalacp"] {
+    --brand: 12 50% 48.9%;
+    --brand-hover: 12 50% 40.9%;
+    --brand-light: 12 40% 13%;
+    --brand-gradient-to: 2 40% 11%;
+    --brand-border-light: 12 25% 24%;
+    --brand-border: 12 30% 34%;
+    --brand-muted: 12 30% 45%;
+    --brand-dark: 12 50% 65%;
+    --brand-darker: 12 45% 78%;
   }
 
   .dark [data-theme="faafoi"] {

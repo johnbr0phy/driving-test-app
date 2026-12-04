@@ -253,6 +253,12 @@ export const sv: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Skapa klass" : `Skapa ${n} klasser`),
   errNameEach: "Ge varje klass ett namn",
   maxTests: (n) => `Upp till ${n} prov åt gången.`,
+  taughtBySomeoneElse: "Undervisar någon annan?",
+  classTeacher: "Lärare, som eleverna känner hen",
+  classTeacherEmail: "Lärarens e-postadress",
+  classTeacherEmailHint: "Vi bjuder in hen som medlärare så att hen kan se klassens sida.",
+  errTeacherEmail: "Kontrollera lärarens e-postadress",
+  invitesSent: (n) => `${n1(n, "inbjudan till medlärare skickad", "inbjudningar till medlärare skickade")}.`,
 
   createdClasses: (n) => `${n1(n, "klass skapad", "klasser skapade")}. Öppna var och en för att dela länken med eleverna.`,
   statClasses: "Klasser",

@@ -251,6 +251,12 @@ export const ko: TeachCopy = {
   createClasses: (n) => (n === 1 ? "반 만들기" : `반 ${n}개 만들기`),
   errNameEach: "반마다 이름을 입력하세요",
   maxTests: (n) => `한 번에 시험 ${n}개까지 가능해요.`,
+  taughtBySomeoneElse: "다른 선생님이 가르치나요?",
+  classTeacher: "학생들이 아는 선생님 이름",
+  classTeacherEmail: "선생님 이메일",
+  classTeacherEmailHint: "공동 선생님으로 초대해 이 반 페이지를 볼 수 있게 해 드려요.",
+  errTeacherEmail: "선생님 이메일 주소를 확인하세요",
+  invitesSent: (n) => `공동 선생님 초대 ${n}개를 보냈어요.`,
 
   createdClasses: (n) => `반 ${n}개를 만들었어요. 각 반을 열어 학생들에게 링크를 공유하세요.`,
   statClasses: "반",

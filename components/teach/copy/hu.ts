@@ -252,6 +252,12 @@ export const hu: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Osztály létrehozása" : `${n} osztály létrehozása`),
   errNameEach: "Adj nevet minden osztálynak",
   maxTests: (n) => `Egyszerre legfeljebb ${n} teszt.`,
+  taughtBySomeoneElse: "Más tanítja?",
+  classTeacher: "Tanár, ahogy a tanulók ismerik",
+  classTeacherEmail: "Az e-mail-címe",
+  classTeacherEmailHint: "Társtanárként meghívjuk, így látni fogja az osztály oldalát.",
+  errTeacherEmail: "Ellenőrizd a tanár e-mail-címét",
+  invitesSent: (n) => `${n} társtanári meghívó elküldve.`,
 
   createdClasses: (n) => `${n} osztály létrehozva. Nyisd meg mindegyiket, és oszd meg a linkjét a tanulókkal.`,
   statClasses: "Osztályok",

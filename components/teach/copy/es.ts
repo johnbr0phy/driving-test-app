@@ -253,6 +253,12 @@ export const es: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Crear clase" : `Crear ${n} clases`),
   errNameEach: "Ponle un nombre a cada clase",
   maxTests: (n) => `Hasta ${n} tests a la vez.`,
+  taughtBySomeoneElse: "¿Lo imparte otra persona?",
+  classTeacher: "Docente, como lo conocen los alumnos",
+  classTeacherEmail: "Su correo electrónico",
+  classTeacherEmailHint: "Le invitaremos como co-docente para que pueda ver la página de esta clase.",
+  errTeacherEmail: "Revisa el correo electrónico del docente",
+  invitesSent: (n) => `${n1(n, "invitación de co-docente enviada", "invitaciones de co-docente enviadas")}.`,
 
   createdClasses: (n) => `${n1(n, "clase creada", "clases creadas")}. Abre cada una para compartir su enlace con tus alumnos.`,
   statClasses: "Clases",

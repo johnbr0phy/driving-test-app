@@ -1,15 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { randomBytes } from "crypto";
 import { FieldValue } from "firebase-admin/firestore";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireClassTeacher } from "@/lib/server/classAuth";
-import { sendEmail } from "@/lib/resend";
-import { classInviteEmail, classInviteSubject } from "@/lib/email-templates";
-import { SITE_URL } from "@/lib/siteUrl";
+import { classOwnerName, createClassInvite } from "@/lib/server/classInvites";
 import {
-  CLASS_INVITE_DAYS,
-  MAX_CO_TEACHERS,
-  classExamNameById,
   cleanEmail,
   isClassCode,
   isInviteToken,
@@ -24,16 +18,9 @@ import {
 // link, emailed and returned to copy); DELETE removes a co-teacher or cancels
 // an invite (owner), or lets a co-teacher leave ({ uid: their own }).
 
-/** Invites one class may send in a day, so the form can't be used to spam. */
-const INVITES_PER_DAY = 20;
-
 async function codeOf(params: Promise<{ code: string }>) {
   const code = normalizeClassCode((await params).code);
   return isClassCode(code) ? code : null;
-}
-
-function inviteUrl(token: string) {
-  return `${SITE_URL}/teach/invite/${token}`;
 }
 
 export async function GET(request: NextRequest, { params }: { params: Promise<{ code: string }> }) {
@@ -44,7 +31,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
   const c = teacher.classData;
   const coTeachers = (c.coTeachers ?? {}) as Record<string, { name?: string; email?: string | null }>;
   const teachers: ClassTeacher[] = [
-    { uid: c.teacherUid, name: c.teacherName, email: c.teacherEmail ?? null, role: "owner" },
+    { uid: c.teacherUid, name: classOwnerName(c), email: c.teacherEmail ?? null, role: "owner" },
     ...((c.coTeacherUids ?? []) as string[]).map((uid) => ({
       uid,
       name: coTeachers[uid]?.name || coTeachers[uid]?.email || "Co-teacher",
@@ -75,44 +62,16 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
   const email = cleanEmail(body.email);
   if (!email) return NextResponse.json({ error: "Enter their email address" }, { status: 400 });
   const c = owner.classData;
-  if (email === String(c.teacherEmail ?? "").toLowerCase()) {
-    return NextResponse.json({ error: "That's the class owner's own email" }, { status: 400 });
-  }
-  if (((c.coTeacherUids ?? []) as string[]).length >= MAX_CO_TEACHERS) {
-    return NextResponse.json({ error: `A class can have up to ${MAX_CO_TEACHERS} co-teachers` }, { status: 400 });
-  }
-  const db = getAdminDb();
-  const dayAgo = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
-  const recent = (await db.collection("classInvites").where("code", "==", code).get()).docs.filter((d) => d.data().createdAt > dayAgo);
-  if (recent.length >= INVITES_PER_DAY) {
-    return NextResponse.json({ error: "Too many invites today. Try again tomorrow." }, { status: 429 });
-  }
-
-  const token = randomBytes(16).toString("hex");
-  const now = new Date();
-  const inviterName = c.teacherName || owner.name || "Your colleague";
-  await db.collection("classInvites").doc(token).create({
-    token,
+  const result = await createClassInvite({
     code,
+    classData: c,
     email,
-    invitedBy: owner.uid,
-    invitedByName: inviterName,
-    createdAt: now.toISOString(),
-    expiresAt: new Date(now.getTime() + CLASS_INVITE_DAYS * 24 * 60 * 60 * 1000).toISOString(),
-  });
-
-  const url = inviteUrl(token);
-  const content = { inviterName, className: c.name, examName: classExamNameById(c.examId, c.state), school: c.school ?? "", url };
-  const sent = await sendEmail({
-    to: email,
-    subject: classInviteSubject(content),
-    html: classInviteEmail(content),
+    inviterUid: owner.uid,
+    inviterName: classOwnerName(c) || owner.name || "",
     replyTo: owner.email ?? undefined,
-    idempotencyKey: `class-invite-${token}`,
-    kind: "transactional",
   });
-  if (!sent.ok) console.error("[class-invite] email not sent:", sent.error);
-  return NextResponse.json({ token, url, emailed: sent.ok });
+  if (!result.ok) return NextResponse.json({ error: result.error }, { status: result.status });
+  return NextResponse.json({ token: result.token, url: result.url, emailed: result.emailed });
 }
 
 export async function DELETE(request: NextRequest, { params }: { params: Promise<{ code: string }> }) {

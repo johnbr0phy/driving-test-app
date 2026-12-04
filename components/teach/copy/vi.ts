@@ -251,6 +251,12 @@ export const vi: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Tạo lớp" : `Tạo ${n} lớp`),
   errNameEach: "Đặt tên cho từng lớp",
   maxTests: (n) => `Tối đa ${n} bài thi mỗi lần.`,
+  taughtBySomeoneElse: "Do người khác giảng dạy?",
+  classTeacher: "Giáo viên, theo cách học viên gọi",
+  classTeacherEmail: "Email của họ",
+  classTeacherEmailHint: "Chúng tôi sẽ mời họ làm giáo viên đồng giảng dạy để họ xem được trang của lớp này.",
+  errTeacherEmail: "Kiểm tra lại địa chỉ email của giáo viên",
+  invitesSent: (n) => `Đã gửi ${n} lời mời giáo viên đồng giảng dạy.`,
 
   createdClasses: (n) => `Đã tạo ${n} lớp. Mở từng lớp để chia sẻ link với học viên.`,
   statClasses: "Lớp",

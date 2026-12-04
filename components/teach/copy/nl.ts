@@ -253,6 +253,12 @@ export const nl: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Klas maken" : `${n} klassen maken`),
   errNameEach: "Geef elke klas een naam",
   maxTests: (n) => `Maximaal ${n} toetsen tegelijk.`,
+  taughtBySomeoneElse: "Gegeven door iemand anders?",
+  classTeacher: "Docent, zoals de leerlingen hem of haar kennen",
+  classTeacherEmail: "Hun e-mailadres",
+  classTeacherEmailHint: "We nodigen hen uit als co-docent, zodat ze de pagina van deze klas kunnen zien.",
+  errTeacherEmail: "Controleer het e-mailadres van de docent",
+  invitesSent: (n) => `${n1(n, "uitnodiging", "uitnodigingen")} voor co-docenten verstuurd.`,
 
   createdClasses: (n) => `${n1(n, "klas", "klassen")} gemaakt. Open ze een voor een om de link met je leerlingen te delen.`,
   statClasses: "Klassen",

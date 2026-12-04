@@ -23,7 +23,7 @@ import { teachFetch } from "@/lib/teachClient";
 import { markTeacher } from "@/components/TeachLink";
 import { trackTeachStep } from "@/lib/teachTracking";
 import { useTeachCopy } from "@/components/teach/useTeachCopy";
-import { DMV_EXAM_ID, MAX_CLASSES_PER_CREATE, classExamGroups, type ClassExamChoice } from "@/lib/classes";
+import { DMV_EXAM_ID, MAX_CLASSES_PER_CREATE, classExamGroups, cleanEmail, type ClassExamChoice } from "@/lib/classes";
 
 const DRAFT_KEY = "tigertest-teach-draft";
 
@@ -32,6 +32,10 @@ interface Item {
   exam: string;
   stateKey: string;
   name: string;
+  /** "Taught by someone else?" opened: this class's instructor and their email. */
+  other?: boolean;
+  teacherName?: string;
+  inviteEmail?: string;
 }
 
 interface Draft {
@@ -167,6 +171,7 @@ function NewClassForm() {
     if (items.some((it) => byId.get(it.exam)?.stateRequired && !it.stateKey)) return c.errPickState;
     if (items.some((it) => !it.name.trim())) return multi ? c.errNameEach : c.errNameClass;
     if (!teacherName.trim()) return c.errTeacherName;
+    if (items.some((it) => it.other && it.inviteEmail?.trim() && !cleanEmail(it.inviteEmail))) return c.errTeacherEmail;
     return "";
   };
 
@@ -174,7 +179,13 @@ function NewClassForm() {
   const toClass = (it: Item) => {
     const [stateExamId, stateCode] = it.stateKey.split("|");
     const dmv = it.exam === DMV_EXAM_ID;
-    return { name: it.name, examId: dmv ? DMV_EXAM_ID : stateExamId || it.exam, ...(dmv ? { state: stateCode } : {}) };
+    return {
+      name: it.name,
+      examId: dmv ? DMV_EXAM_ID : stateExamId || it.exam,
+      ...(dmv ? { state: stateCode } : {}),
+      ...(it.other && it.teacherName?.trim() ? { teacherName: it.teacherName } : {}),
+      ...(it.other && it.inviteEmail?.trim() ? { inviteEmail: it.inviteEmail } : {}),
+    };
   };
 
   const submit = async (e?: React.FormEvent) => {
@@ -191,7 +202,9 @@ function NewClassForm() {
     setBusy(true);
     setError("");
     try {
-      if (items.length === 1) {
+      // One class taught by you keeps the original single-class call; anything
+      // else goes as a batch (it can carry each class's own teacher and invite).
+      if (items.length === 1 && !items[0].other) {
         const { code } = await teachFetch<{ code: string }>(user, "/api/classes", {
           method: "POST",
           body: JSON.stringify({ ...toClass(items[0]), teacherName, school }),
@@ -200,13 +213,13 @@ function NewClassForm() {
         writeDraft(null);
         router.push(`/teach/classes/${code}`);
       } else {
-        const { codes } = await teachFetch<{ codes: string[] }>(user, "/api/classes", {
+        const { codes, invites } = await teachFetch<{ codes: string[]; invites: unknown[] }>(user, "/api/classes", {
           method: "POST",
           body: JSON.stringify({ classes: items.map(toClass), teacherName, school }),
         });
         markTeacher(user.uid, true);
         writeDraft(null);
-        router.push(`/teach?created=${codes.length}`);
+        router.push(codes.length === 1 ? `/teach/classes/${codes[0]}` : `/teach?created=${codes.length}&invited=${invites.length}`);
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : c.errCreate);
@@ -288,6 +301,25 @@ function NewClassForm() {
                       maxLength={40}
                     />
                   </div>
+                  {it.other ? (
+                    <div className="grid sm:grid-cols-2 gap-3">
+                      <div>
+                        <label htmlFor={`class-teacher-${i}`} className={fieldClass}>{c.classTeacher}</label>
+                        <Input id={`class-teacher-${i}`} value={it.teacherName ?? ""} onChange={(e) => update(i, { teacherName: e.target.value })} placeholder={c.teacherPlaceholder} maxLength={40} />
+                      </div>
+                      <div>
+                        <label htmlFor={`class-teacher-email-${i}`} className={fieldClass}>
+                          {c.classTeacherEmail} <span className="font-normal text-gray-500 dark:text-gray-400">{c.optional}</span>
+                        </label>
+                        <Input id={`class-teacher-email-${i}`} type="email" autoComplete="off" value={it.inviteEmail ?? ""} onChange={(e) => update(i, { inviteEmail: e.target.value })} placeholder={c.invitePlaceholder} maxLength={254} />
+                      </div>
+                      <p className="sm:col-span-2 text-xs text-gray-500 dark:text-gray-400 -mt-1">{c.classTeacherEmailHint}</p>
+                    </div>
+                  ) : (
+                    <button type="button" onClick={() => update(i, { other: true })} className="text-sm underline text-gray-700 dark:text-gray-200">
+                      {c.taughtBySomeoneElse}
+                    </button>
+                  )}
                 </div>
               );
             })}

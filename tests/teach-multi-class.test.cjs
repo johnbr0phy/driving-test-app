@@ -71,3 +71,14 @@ test('the invite email links to the full www invite URL and escapes names', () =
   assert.ok(!html.includes('—'));
   assert.equal(classInviteSubject({ inviterName: 'Doug', className: 'A+' }), 'Doug invited you to co-teach A+ on Tigertest');
 });
+
+test('a class taught by someone else shows their name to students and keeps the creator as owner', () => {
+  const { classOwnerName } = require('../lib/server/classInvites.ts');
+  assert.equal(classOwnerName({ teacherName: 'Ms. Rivera' }), 'Ms. Rivera');
+  assert.equal(classOwnerName({ teacherName: 'Mr. Chen', ownerName: 'Doug Jones' }), 'Doug Jones');
+  const route = fs.readFileSync('app/api/classes/route.ts', 'utf8');
+  assert.match(route, /teacherName: input\.teacherName \|\| teacherName/);
+  assert.match(route, /ownerName: teacherName/);
+  assert.match(route, /createClassInvite\(/);
+  assert.match(fs.readFileSync('app/api/classes/[code]/teachers/route.ts', 'utf8'), /name: classOwnerName\(c\)/);
+});

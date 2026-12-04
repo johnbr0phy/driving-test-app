@@ -259,6 +259,12 @@ export const pl: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Utwórz klasę" : `Utwórz klasy (${n})`),
   errNameEach: "Nadaj nazwę każdej klasie",
   maxTests: (n) => `Maksymalna liczba testów naraz: ${n}.`,
+  taughtBySomeoneElse: "Uczy ktoś inny?",
+  classTeacher: "Nauczyciel, jak znają go uczniowie",
+  classTeacherEmail: "Adres e-mail nauczyciela",
+  classTeacherEmailHint: "Zaprosimy tę osobę jako współprowadzącego, aby widziała stronę tej klasy.",
+  errTeacherEmail: "Sprawdź adres e-mail nauczyciela",
+  invitesSent: (n) => `Wysłano ${pl3(n, "zaproszenie dla współprowadzącego", "zaproszenia dla współprowadzących", "zaproszeń dla współprowadzących")}.`,
 
   createdClasses: (n) => `Utworzono ${pl3(n, "klasę", "klasy", "klas")}. Otwórz każdą, aby udostępnić uczniom jej link.`,
   statClasses: "Klasy",

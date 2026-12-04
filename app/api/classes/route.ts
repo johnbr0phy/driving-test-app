@@ -3,12 +3,14 @@ import { randomInt } from "crypto";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireCaller } from "@/lib/server/classAuth";
 import { listTeacherClassDocs } from "@/lib/server/teacherClasses";
+import { createClassInvite } from "@/lib/server/classInvites";
 import {
   CLASS_CODE_ALPHABET,
   CLASS_CODE_LENGTH,
   MAX_CLASSES_PER_CREATE,
   MAX_CLASSES_PER_TEACHER,
   DMV_EXAM_ID,
+  cleanEmail,
   cleanName,
   isDmvState,
   classExamNameById,
@@ -17,8 +19,11 @@ import {
 } from "@/lib/classes";
 
 // Instructor classes (lib/classes.ts). POST makes one class, or several at
-// once (`classes: [{ name, examId, state? }]` sharing teacherName and school),
-// for the signed-in teacher; GET lists the classes they own and co-teach.
+// once (`classes: [{ name, examId, state?, teacherName?, inviteEmail? }]`
+// sharing teacherName and school), for the signed-in teacher. A class's own
+// teacherName is the instructor students see when someone else teaches it
+// (the creator's name is kept as ownerName), and inviteEmail invites that
+// instructor as a co-teacher. GET lists the classes they own and co-teach.
 
 function newCode(): string {
   let code = "";
@@ -30,6 +35,9 @@ interface ClassInput {
   name: string;
   examId: string;
   state: string | null;
+  /** Who teaches it, when not the creator. */
+  teacherName: string;
+  inviteEmail: string;
 }
 
 function parseClass(raw: unknown): ClassInput | string {
@@ -39,7 +47,9 @@ function parseClass(raw: unknown): ClassInput | string {
   if (!isClassExamId(body.examId)) return "Pick an exam";
   const state = body.examId === DMV_EXAM_ID ? body.state : null;
   if (body.examId === DMV_EXAM_ID && !isDmvState(state)) return "Pick your state";
-  return { name, examId: body.examId, state: (state as string | null) ?? null };
+  const inviteEmail = body.inviteEmail ? cleanEmail(body.inviteEmail) : "";
+  if (body.inviteEmail && !inviteEmail) return "Check the teacher's email address";
+  return { name, examId: body.examId, state: (state as string | null) ?? null, teacherName: cleanName(body.teacherName), inviteEmail };
 }
 
 export async function POST(request: NextRequest) {
@@ -72,26 +82,40 @@ export async function POST(request: NextRequest) {
   }
 
   const codes: string[] = [];
+  const invites: { code: string; email: string; url: string; emailed: boolean }[] = [];
   for (const input of inputs) {
     let made = false;
     // A code is 31^5 (28M) wide; retry the rare collision.
     for (let attempt = 0; attempt < 5 && !made; attempt++) {
       const code = newCode();
       try {
-        await db.collection("classes").doc(code).create({
+        const doc = {
           code,
           name: input.name,
           examId: input.examId,
           state: input.state,
           teacherUid: caller.uid,
           teacherEmail: caller.email ?? null,
-          teacherName,
+          teacherName: input.teacherName || teacherName,
+          ...(input.teacherName && input.teacherName !== teacherName ? { ownerName: teacherName } : {}),
           school,
           createdAt: new Date().toISOString(),
           memberCount: 0,
-        });
+        };
+        await db.collection("classes").doc(code).create(doc);
         codes.push(code);
         made = true;
+        if (input.inviteEmail) {
+          const invite = await createClassInvite({
+            code,
+            classData: doc,
+            email: input.inviteEmail,
+            inviterUid: caller.uid,
+            inviterName: teacherName,
+            replyTo: caller.email ?? undefined,
+          });
+          if (invite.ok) invites.push({ code, email: input.inviteEmail, url: invite.url, emailed: invite.emailed });
+        }
       } catch (error: unknown) {
         if ((error as { code?: number }).code !== 6) throw error; // 6 = ALREADY_EXISTS
       }
@@ -100,7 +124,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "Couldn't make a class code. Try again.", codes }, { status: 500 });
     }
   }
-  return NextResponse.json(batch ? { codes } : { code: codes[0] });
+  return NextResponse.json(batch ? { codes, invites } : { code: codes[0] });
 }
 
 export async function GET(request: NextRequest) {

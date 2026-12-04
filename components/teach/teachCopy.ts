@@ -236,6 +236,12 @@ export interface TeachCopy {
   createClasses: (n: number) => string;
   errNameEach: string;
   maxTests: (n: number) => string;
+  taughtBySomeoneElse: string;
+  classTeacher: string;
+  classTeacherEmail: string;
+  classTeacherEmailHint: string;
+  errTeacherEmail: string;
+  invitesSent: (n: number) => string;
 
   // All your classes (/teach)
   createdClasses: (n: number) => string;
@@ -529,6 +535,12 @@ export const teachEn: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Create class" : `Create ${n} classes`),
   errNameEach: "Give each class a name",
   maxTests: (n) => `Up to ${n} tests at a time.`,
+  taughtBySomeoneElse: "Taught by someone else?",
+  classTeacher: "Teacher, as students know them",
+  classTeacherEmail: "Their email",
+  classTeacherEmailHint: "We'll invite them as a co-teacher so they can see this class's page.",
+  errTeacherEmail: "Check the teacher's email address",
+  invitesSent: (n) => `${plural(n, "co-teacher invite", "co-teacher invites")} sent.`,
 
   createdClasses: (n) => `${plural(n, "class", "classes")} created. Open each one to share its link with students.`,
   statClasses: "Classes",

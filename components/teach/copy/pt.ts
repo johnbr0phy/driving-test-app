@@ -255,6 +255,12 @@ export const pt: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Criar turma" : `Criar ${n} turmas`),
   errNameEach: "Dê um nome a cada turma",
   maxTests: (n) => `Até ${n} testes de cada vez.`,
+  taughtBySomeoneElse: "Lecionada por outra pessoa?",
+  classTeacher: "Professor, como os alunos o conhecem",
+  classTeacherEmail: "O email dessa pessoa",
+  classTeacherEmailHint: "Vamos convidá-la como coprofessor para que possa ver a página desta turma.",
+  errTeacherEmail: "Verifique o email do professor",
+  invitesSent: (n) => `${n1(n, "convite de coprofessor enviado", "convites de coprofessor enviados")}.`,
 
   createdClasses: (n) => `${n1(n, "turma criada", "turmas criadas")}. Abra cada uma para partilhar o link com os alunos.`,
   statClasses: "Turmas",

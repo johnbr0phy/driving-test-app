@@ -253,6 +253,12 @@ export const da: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Opret klasse" : `Opret ${n} klasser`),
   errNameEach: "Giv hver klasse et navn",
   maxTests: (n) => `Op til ${n} prøver ad gangen.`,
+  taughtBySomeoneElse: "Underviser en anden?",
+  classTeacher: "Lærer, som eleverne kender vedkommende",
+  classTeacherEmail: "Lærerens mailadresse",
+  classTeacherEmailHint: "Vi inviterer vedkommende som medlærer, så de kan se klassens side.",
+  errTeacherEmail: "Tjek lærerens mailadresse",
+  invitesSent: (n) => `${n1(n, "invitation til medlærer sendt", "invitationer til medlærere sendt")}.`,
 
   createdClasses: (n) => `${n1(n, "klasse oprettet", "klasser oprettet")}. Åbn hver enkelt for at dele linket med eleverne.`,
   statClasses: "Klasser",

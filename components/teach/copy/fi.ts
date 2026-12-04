@@ -254,6 +254,12 @@ export const fi: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Luo luokka" : `Luo ${n} luokkaa`),
   errNameEach: "Anna jokaiselle luokalle nimi",
   maxTests: (n) => `Kokeita enintään ${n} kerralla.`,
+  taughtBySomeoneElse: "Opettaako joku muu?",
+  classTeacher: "Opettaja, nimellä jolla opiskelijat tuntevat hänet",
+  classTeacherEmail: "Hänen sähköpostiosoitteensa",
+  classTeacherEmailHint: "Kutsumme hänet toiseksi opettajaksi, jotta hän näkee tämän luokan sivun.",
+  errTeacherEmail: "Tarkista opettajan sähköpostiosoite",
+  invitesSent: (n) => `${n1(n, "opettajakutsu lähetetty", "opettajakutsua lähetetty")}.`,
 
   createdClasses: (n) => `${n1(n, "luokka luotu", "luokkaa luotu")}. Avaa jokainen ja jaa sen linkki opiskelijoille.`,
   statClasses: "Luokat",

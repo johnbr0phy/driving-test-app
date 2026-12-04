@@ -251,6 +251,12 @@ export const zh: TeachCopy = {
   createClasses: (n) => (n === 1 ? "创建班级" : `创建 ${n} 个班级`),
   errNameEach: "请给每个班级起个名字",
   maxTests: (n) => `一次最多 ${n} 个测试。`,
+  taughtBySomeoneElse: "由其他人授课？",
+  classTeacher: "教师姓名（学生对其的称呼）",
+  classTeacherEmail: "对方的邮箱",
+  classTeacherEmailHint: "我们会邀请对方成为协同教师，以便查看此班级的页面。",
+  errTeacherEmail: "请检查教师的邮箱地址",
+  invitesSent: (n) => `已发送 ${n} 个协同教师邀请。`,
 
   createdClasses: (n) => `已创建 ${n} 个班级。打开每个班级，把链接分享给学生。`,
   statClasses: "班级",

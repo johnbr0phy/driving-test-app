@@ -255,6 +255,12 @@ export const ro: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Creează clasa" : `Creează ${ro2(n, "clasă", "clase")}`),
   errNameEach: "Dă un nume fiecărei clase",
   maxTests: (n) => `Cel mult ${ro2(n, "test", "teste")} odată.`,
+  taughtBySomeoneElse: "Predă altcineva?",
+  classTeacher: "Profesorul, cum îl știu elevii",
+  classTeacherEmail: "Adresa lui de e-mail",
+  classTeacherEmailHint: "Îl vom invita ca co-profesor ca să poată vedea pagina acestei clase.",
+  errTeacherEmail: "Verifică adresa de e-mail a profesorului",
+  invitesSent: (n) => `${ro2(n, "invitație de co-profesor trimisă", "invitații de co-profesor trimise")}.`,
 
   createdClasses: (n) => `${ro2(n, "clasă creată", "clase create")}. Deschide-le pe rând ca să le trimiți elevilor linkul.`,
   statClasses: "Clase",

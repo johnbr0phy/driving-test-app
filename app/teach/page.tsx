@@ -24,11 +24,15 @@ export default function TeachPage() {
   const [quizzes, setQuizzes] = useState<QuizSummary[] | null>(null);
   const [stats, setStats] = useState<Record<string, ClassOverviewStats>>({});
   const [created, setCreated] = useState(0);
+  const [invited, setInvited] = useState(0);
   const [copiedAll, setCopiedAll] = useState(false);
-  // ?created=N after making several classes at once on /teach/new.
+  // ?created=N&invited=M after making several classes at once on /teach/new.
   useEffect(() => {
-    const n = Number(new URLSearchParams(window.location.search).get("created"));
+    const q = new URLSearchParams(window.location.search);
+    const n = Number(q.get("created"));
     if (n > 0) setCreated(n);
+    const i = Number(q.get("invited"));
+    if (i > 0) setInvited(i);
   }, []);
   // Set before first paint, so a teacher opening /teach never sees the landing
   // flash up while sign-in settles on a fresh load (the server render is
@@ -110,7 +114,7 @@ export default function TeachPage() {
           </div>
           {created > 0 && (
             <p role="status" className="mb-4 rounded-lg border border-green-300 dark:border-green-800 bg-green-50 dark:bg-green-950/40 px-4 py-3 text-sm text-green-900 dark:text-green-100">
-              {c.createdClasses(created)}
+              {c.createdClasses(created)}{invited > 0 ? ` ${c.invitesSent(invited)}` : ""}
             </p>
           )}
           {classes.length > 1 && (

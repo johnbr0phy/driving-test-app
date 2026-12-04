@@ -231,6 +231,12 @@ export const nb: TeachCopy = {
   createClasses: (n) => (n === 1 ? "Opprett klasse" : `Opprett ${n} klasser`),
   errNameEach: "Gi hver klasse et navn",
   maxTests: (n) => `Opptil ${n} prøver om gangen.`,
+  taughtBySomeoneElse: "Underviser noen andre?",
+  classTeacher: "Lærer, slik elevene kjenner vedkommende",
+  classTeacherEmail: "Lærerens e-postadresse",
+  classTeacherEmailHint: "Vi inviterer vedkommende som medlærer, slik at de kan se klassens side.",
+  errTeacherEmail: "Sjekk lærerens e-postadresse",
+  invitesSent: (n) => `${n} ${n === 1 ? "invitasjon" : "invitasjoner"} til medlærer sendt.`,
 
   createdClasses: (n) => `${n} ${n === 1 ? "klasse" : "klasser"} opprettet. Åpne hver klasse for å dele lenken med elevene.`,
   statClasses: "Klasser",

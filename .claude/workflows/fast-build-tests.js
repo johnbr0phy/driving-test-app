@@ -134,7 +134,20 @@ Return status "failed" only if the bank cannot be made to pass.`,
         { label: `recheck:${id}`, phase: 'Fix', model: SURFACE_MODEL })
       const verdict = await agent(`${COMMON} Run python3 -I tools/options_only.py score ${re} and return its last line exactly.`,
         { label: `rescore:${id}`, phase: 'Fix', effort: 'low', model: SURFACE_MODEL })
-      if (typeof verdict === 'string' && verdict.includes('PASS')) return fixed
+      if (typeof verdict === 'string' && verdict.includes('PASS')) {
+        if (round === 1) return fixed
+        // A replace pass writes new questions, so their keys get a fresh blind review too
+        // (Dec 4 2026: autraffic replaced 130 items that no blind reader had answered).
+        const b2 = `/tmp/fastbuild/${id}/blind-recheck`
+        await agent(`${COMMON} Run: rm -rf ${b2} && python3 -I tools/blind_answers.py make ${r.build.bankFile} ${b2}. Return "done".`,
+          { label: `reblind-make:${id}`, phase: 'Fix', effort: 'low', model: SURFACE_MODEL })
+        await agent(`Answer a multiple-choice exam. Read ONLY ${b2}/rev/questions.json; open no other file. For each item pick the best option from subject knowledge and write ${b2}/rev/answers.json as {"Q001": {"pick": "B", "conf": "high|med|low", "read": "ok|reread", "note": "why, if flawed or two defensible answers"}}. Recompute every number. Return "done".`,
+          { label: `reblind:${id}`, phase: 'Fix', model: BLIND_MODEL })
+        await agent(`${COMMON}
+Run python3 -I tools/blind_answers.py score ${b2}. For each disagreement and each item flagged as flawed or with two defensible answers, check sources.md and fix the item in tools/next100/${id}/ (wrong key, ambiguity, unsourced fact) or keep it. Keep questionIds stable. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} must print ALL PASS. Edit only that exam's files. Return a one-line count of items changed.`,
+          { label: `reblind-fix:${id}`, phase: 'Fix', model: BUILD_MODEL })
+        return fixed
+      }
       if (round === 2) return { ...fixed, status: 'failed', notes: `${fixed.notes} Options-only still failing after two rechecks: ${verdict}` }
       await agent(`${COMMON}
 Exam "${id}" still fails the options-only review: ${verdict} (detail: python3 -I tools/options_only.py score ${re}; picks in ${re}/answers.json mapped by private-key.json).

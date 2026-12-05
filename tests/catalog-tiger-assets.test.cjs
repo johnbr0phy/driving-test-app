@@ -65,3 +65,13 @@ test("real estate families use the correct suit and share card without changing 
   assert.equal(getTigerAsset("nmls"), "/tigers/nmls/tiger_face_03.png");
   assert.doesNotMatch(shareImageUrl("nmls"), /realestate-lean/);
 });
+
+test("perfect scores use the Premium crown and lower scores use their own faces", () => {
+  const { getTigerFace } = require("../lib/resultsCopy.ts");
+  const scores = [[100, 1], [99, 2], [85, 2], [84, 3], [70, 3], [69, 4], [55, 4], [54, 5], [40, 5], [39, 6], [25, 6], [24, 7], [10, 7], [9, 8], [0, 8]];
+  for (const id of ["realestate-ca", "hkeaqe", "realestatebroker", "aerera", "phrebroker", "cams", "hkiiqe3", "sghi"]) {
+    assert.equal(getTigerFace(100, id), getTigerAsset(id, 1), id);
+    assert.equal(getTigerAsset(id), getTigerAsset(id, 3), id);
+    for (const [score, face] of scores) assert.equal(getTigerFace(score, id), getTigerAsset(id, face), `${id} at ${score}%`);
+  }
+});

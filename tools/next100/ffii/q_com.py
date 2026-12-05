@@ -100,7 +100,7 @@ Q = [
      "FEMA ICS Review Document, Accountability"),
     ("Which item is NOT one of the 14 NIMS management characteristics?",
      "Rank-based command",
-     ["Modular organization", "Integrated communications", "Comprehensive resource management"],
-     "The 14 characteristics include modular organization, integrated communications and resource management. Rank-based command is not on the list.",
+     ["Chain of command", "Common terminology", "Unified command"],
+     "The 14 characteristics include common terminology, unified command and chain of command with unity of command. Rank-based command is not on the list.",
      "FEMA ICS Review Document, 14 NIMS characteristics"),
 ]

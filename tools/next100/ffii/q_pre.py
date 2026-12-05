@@ -5,7 +5,7 @@ CAT = "ffiiPreplan"; SEG = "PRE"
 Q = [
     ("What is the first step in preparing a pre-incident survey of a business?",
      "Arrange it with the occupant",
-     ["Draw the plot plan", "Send the finished plan to dispatch", "Inspect the building unannounced"],
+     ["Draw the plot plan on site", "Check the hydrants nearby", "Walk the building's exterior"],
      "The skill sheet starts with notifying the occupant and arranging the field survey, then identifying systems, sketching and noting hazards.",
      "WSP FF II skill sheet 17"),
     ("What does a plan view drawing of a building show?",

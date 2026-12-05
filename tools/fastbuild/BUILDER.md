@@ -90,7 +90,10 @@ then three wrong options of the same shape and length.
   possible", "follow workplace policy", "adjust to site requirements", "call for help"), the item
   tests nothing: replace it with a specific fact from the source (a number, a distance, a time,
   the order of steps, who does what, which rule applies to which case). Safety, first aid and
-  awareness-course exams need this most.
+  awareness-course exams need this most. The specific fact must be one the worker uses on the
+  job. A regulation, clause or part number, a unit or course code, or an accreditation date is
+  trivia, not a replacement (Dec 4 2026: the auasbestos second pass swapped platitudes for
+  regulation numbers and course codes).
 - **Facts that change** (cloud limits, product defaults, service names): check each against the
   current official doc page and date it in sources.md; do not key what you remember (Dec 4 2026:
   regional NAT gateways and gp3 IOPS had moved on).

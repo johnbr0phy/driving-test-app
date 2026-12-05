@@ -132,8 +132,17 @@ Return status "failed" only if the bank cannot be made to pass.`,
         { label: `remake:${id}`, phase: 'Fix', effort: 'low', model: SURFACE_MODEL })
       await agent(`Options-only review. Read ONLY ${re}/blind.json (never private-key.json or any other file). For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${re}/answers.json as {"X001": {"pick": "C", "why": "K"}}. Return "done".`,
         { label: `recheck:${id}`, phase: 'Fix', model: SURFACE_MODEL })
-      const verdict = await agent(`${COMMON} Run python3 -I tools/options_only.py score ${re} and return its last line exactly.`,
+      let verdict = await agent(`${COMMON} Run python3 -I tools/options_only.py score ${re} and return its last line exactly.`,
         { label: `rescore:${id}`, phase: 'Fix', effort: 'low', model: SURFACE_MODEL })
+      // Surface-cue tags are noisy: on Dec 4 2026 one reader flagged 10 ukpts items, fixing 7
+      // changed little, and the next reader flagged 29 mostly different ones. So a surface-only
+      // failure always goes through the second-reader confirm before anything is rewritten.
+      if (typeof verdict === 'string' && verdict.includes('surface-cue') && !verdict.includes('ceiling')) {
+        await agent(`${COMMON} Run python3 -I tools/options_only.py score ${re} to get the surface-cue hit ids. In ${r.build.bankFile}, read each of those whole questions. For each, would a candidate with no subject knowledge find the key from the options' form alone? Write ${re}/confirm.json as {"<questionId>": {"cue": true|false, "why": "one line"}} for every hit. Return "done".`,
+          { label: `reconfirm:${id}`, phase: 'Fix', model: SURFACE_MODEL })
+        verdict = await agent(`${COMMON} Run python3 -I tools/options_only.py score ${re} and return its last line exactly.`,
+          { label: `rescore2:${id}`, phase: 'Fix', effort: 'low', model: SURFACE_MODEL })
+      }
       if (typeof verdict === 'string' && verdict.includes('PASS')) {
         if (round === 1) return fixed
         // A replace pass writes new questions, so their keys get a fresh blind review too

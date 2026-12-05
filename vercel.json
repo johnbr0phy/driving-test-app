@@ -84,6 +84,10 @@
     {
       "path": "/api/cron/report-replies",
       "schedule": "20 14 * * *"
+    },
+    {
+      "path": "/api/cron/teacher-emails",
+      "schedule": "40 13 * * *"
     }
   ]
 }

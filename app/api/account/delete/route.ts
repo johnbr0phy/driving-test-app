@@ -79,6 +79,8 @@ export async function POST(request: NextRequest) {
     // Co-teacher invites they sent or accepted.
     await deleteWhere(db, "classInvites", "invitedBy", uid);
     await deleteWhere(db, "classInvites", "acceptedBy", uid);
+    // When the weekly class summary was last sent (app/api/cron/teacher-emails).
+    await db.collection("teacherEmails").doc(uid).delete().catch(() => {});
     await deleteWhere(db, "enrollments", "uid", uid);
     // Progress load and save error tally (app/api/sync-error).
     await db.collection("syncErrors").doc(uid).delete().catch(() => {});

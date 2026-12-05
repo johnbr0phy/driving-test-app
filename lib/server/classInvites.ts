@@ -54,7 +54,14 @@ export async function createClassInvite(opts: {
   });
 
   const url = `${SITE_URL}/teach/invite/${token}`;
-  const content = { inviterName, className: c.name, examName: classExamNameById(c.examId, c.state), school: c.school ?? "", url };
+  const content = {
+    inviterName,
+    className: c.name,
+    examName: classExamNameById(c.examId, c.state),
+    school: c.school ?? "",
+    url,
+    classUrl: `${SITE_URL}/c/${code}`,
+  };
   const sent = await sendEmail({
     to: email,
     subject: classInviteSubject(content),

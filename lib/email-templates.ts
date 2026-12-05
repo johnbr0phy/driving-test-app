@@ -109,7 +109,7 @@ ${banner
 ${themedBody}
 </td></tr></table>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width: 540px;"><tr><td style="text-align: center; padding: 22px 14px 10px; font-size: 11px; line-height: 1.75; color: #64777b;">
-${unsubscribe ? "You receive study emails because you chose to hear from Tigertest." : esc(footerNote ?? "This is an account or service message.")}<br>
+${unsubscribe && !footerNote ? "You receive study emails because you chose to hear from Tigertest." : esc(footerNote ?? "This is an account or service message.")}<br>
 ${footerLinks}${postalFooterLine()}
 </td></tr></table>
 </td></tr></table></body></html>`;
@@ -741,6 +741,13 @@ export interface ClassInviteContent {
   school: string;
   /** https://www.tigertest.io/teach/invite/<token> */
   url: string;
+  /** https://www.tigertest.io/c/<code>: the link students join with. */
+  classUrl: string;
+}
+
+/** A quoted block of text to copy, in house style. */
+function quoteBlock(html: string): string {
+  return `              <p style="margin: 0 0 17px; padding: 14px 16px; background-color: #f5f7f7; border-radius: 10px; color: #1a1a1a; font-size: 15px; line-height: 1.6;">${html}</p>`;
 }
 
 export function classInviteSubject(c: Pick<ClassInviteContent, "inviterName" | "className">): string {
@@ -760,6 +767,105 @@ export function classInviteEmail(c: ClassInviteContent): string {
       p(`As a co-teacher you see the class page: who practiced, their practice test scores, the topics the class is weakest on and every question they missed. It's free.`),
       cta(`${c.url}?${utm("class_invite")}`, "Join as co-teacher"),
       p(`The link works once and expires in 14 days. If you weren't expecting this, you can ignore it.`),
+      p(`<strong style="font-weight: 700;">Ready for your students now?</strong> You don't need to join first. Post this in your LMS, Teams or an email:`),
+      quoteBlock(`Practice for your ${esc(c.examName)} here: <a href="${c.classUrl}" style="color: #1a1a1a;">${c.classUrl}</a><br>Type your name as I know it and you're in. It's free and you don't need an account.`),
+      signoff("Thanks,"),
+    ].join("\n"),
+  });
+}
+
+// ── Teacher emails (app/api/cron/teacher-emails, lib/teacherEmails.ts) ──────
+// About the teacher's own classes. Sent as service mail, but each carries the
+// unsubscribe link and headers, and opted-out teachers are skipped.
+
+export interface TeacherWeeklyClass {
+  code: string;
+  name: string;
+  examName: string;
+  students: number;
+  activeThisWeek: number;
+  accuracy: number | null;
+  weakestTopic: string | null;
+  idleNames: string[];
+  idleCount: number;
+}
+
+export interface TeacherWeeklyContent {
+  firstName: string | null;
+  classes: TeacherWeeklyClass[];
+  emptyClasses: { code: string; name: string }[];
+}
+
+export function teacherWeeklySubject(c: TeacherWeeklyContent): string {
+  const active = c.classes.reduce((n, x) => n + x.activeThisWeek, 0);
+  const students = c.classes.reduce((n, x) => n + x.students, 0);
+  return c.classes.length === 1
+    ? `${c.classes[0].name}: ${active} of ${students} students practiced this week`
+    : `Your classes this week: ${active} of ${students} students practiced`;
+}
+
+function classBlock(x: TeacherWeeklyClass): string {
+  const facts = [
+    `${x.activeThisWeek} of ${x.students} active this week`,
+    x.accuracy === null ? null : `${x.accuracy}% correct`,
+    x.weakestTopic ? `weakest: ${esc(x.weakestTopic)}` : null,
+  ].filter(Boolean).join(" · ");
+  const idle = x.idleCount
+    ? `<br><span style="color: #64777b;">Not practiced in a week: ${x.idleNames.map(esc).join(", ")}${x.idleCount > x.idleNames.length ? ` and ${x.idleCount - x.idleNames.length} more` : ""}</span>`
+    : "";
+  return `              <p style="margin: 0 0 14px; padding: 14px 16px; background-color: #f5f7f7; border-radius: 10px; color: #1a1a1a; font-size: 15px; line-height: 1.6;">
+                <a href="${SITE}/teach/classes/${x.code}?${utm("teacher_weekly")}" style="color: #1a1a1a; font-weight: 700;">${esc(x.name)}</a> <span style="color: #64777b;">${esc(x.examName)}</span><br>${facts}${idle}
+              </p>`;
+}
+
+export function teacherWeeklyEmail(c: TeacherWeeklyContent): string {
+  const empty = c.emptyClasses.length
+    ? p(`Still waiting for students: ${c.emptyClasses.map((e) => `<a href="${SITE}/teach/classes/${e.code}?${utm("teacher_weekly")}" style="color: #1a1a1a;">${esc(e.name)}</a>`).join(", ")}. Open a class to copy its link or show its QR code.`)
+    : "";
+  return emailShell({
+    eyebrow: "YOUR CLASSES THIS WEEK",
+    footerNote: "You get this because you teach a class on Tigertest.",
+    title: teacherWeeklySubject(c),
+    preheader: "Who practiced, how they did and what to go over next.",
+    heading: c.classes.length === 1 ? "Your class this week" : "Your classes this week",
+    body: [
+      p(esc(c.firstName ? `Hi ${c.firstName},` : "Hi,")),
+      p("Here's how your students practiced over the last seven days."),
+      ...c.classes.map(classBlock),
+      empty,
+      cta(`${SITE}/teach?${utm("teacher_weekly")}`, "Open your classes"),
+      p(`You get this on Mondays while your students are practicing. Reply if anything would make it more useful.`),
+      signoff("Thanks,"),
+    ].filter(Boolean).join("\n"),
+  });
+}
+
+export interface EmptyClassContent {
+  firstName: string | null;
+  className: string;
+  examName: string;
+  code: string;
+}
+
+export function emptyClassSubject(c: Pick<EmptyClassContent, "className">): string {
+  return `No students in ${c.className} yet: here's the link to share`;
+}
+
+export function emptyClassEmail(c: EmptyClassContent): string {
+  const classUrl = `${SITE}/c/${c.code}`;
+  return emailShell({
+    eyebrow: "GET YOUR CLASS STARTED",
+    footerNote: "You get this because you teach a class on Tigertest.",
+    title: emptyClassSubject(c),
+    preheader: "Paste one message and your students can start practicing.",
+    heading: `Nobody has joined ${esc(c.className)} yet`,
+    body: [
+      p(esc(c.firstName ? `Hi ${c.firstName},` : "Hi,")),
+      p(`Your ${esc(c.examName)} class is set up, but no students have joined. Students can start as soon as the link is posted. Paste this into your LMS, Teams or an email:`),
+      quoteBlock(`Practice for your ${esc(c.examName)} here: <a href="${classUrl}" style="color: #1a1a1a;">${classUrl}</a><br>Type your name as I know it and you're in. It's free and you don't need an account.`),
+      p(`Or show the QR code in class: it's on the class page.`),
+      cta(`${SITE}/teach/classes/${c.code}?${utm("empty_class")}`, "Open the class page"),
+      p(`This is the only reminder we'll send about this class.`),
       signoff("Thanks,"),
     ].join("\n"),
   });

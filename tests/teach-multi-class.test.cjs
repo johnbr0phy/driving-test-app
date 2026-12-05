@@ -64,7 +64,11 @@ test('the invite email links to the full www invite URL and escapes names', () =
     examName: 'CompTIA A+',
     school: 'Blue Ridge',
     url: 'https://www.tigertest.io/teach/invite/0123456789abcdef0123456789abcdef',
+    classUrl: 'https://www.tigertest.io/c/K7M2P',
   });
+  // The instructor can post the student link before accepting.
+  assert.match(html, /href="https:\/\/www\.tigertest\.io\/c\/K7M2P"/);
+  assert.match(html, /Practice for your CompTIA A\+ here/);
   assert.match(html, /href="https:\/\/www\.tigertest\.io\/teach\/invite\/0123456789abcdef0123456789abcdef\?utm_/);
   assert.doesNotMatch(html, /<b>/);
   assert.doesNotMatch(html, /unsubscribe\?token/);

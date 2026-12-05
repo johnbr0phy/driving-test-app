@@ -2,6 +2,7 @@ import type { Firestore } from "firebase-admin/firestore";
 import type { DigestPr, HandledWeek, JobHeartbeat, JobProblem, WatchdogState } from "@/lib/ownerWatch";
 import FRESHNESS from "@/lib/examFreshness.json";
 import REVIEWS from "@/lib/examReviews.json";
+import { TEACHER_EMAILS_HEARTBEAT } from "@/lib/teacherEmails";
 
 // Firestore and GitHub reads for the watchdog and the weekly owner digest
 // (lib/ownerWatch.ts has the rules).
@@ -16,7 +17,7 @@ const iso = (v: unknown): string | null => (typeof v === "string" && v ? v : nul
  * for a broken job.
  */
 export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> {
-  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger] = await Promise.all([
+  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, teacherEmails] = await Promise.all([
     db.doc("globalStats/studyTimes").get(),
     db.doc("globalStats/questionFlags").get(),
     db.collection("sourceWatch").orderBy("checkedAt", "desc").limit(1).get(),
@@ -25,6 +26,7 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
     db.collection("aiAnswerChecks").orderBy("date", "desc").limit(1).get(),
     db.collection("gscReports").orderBy("date", "desc").limit(1).get(),
     db.doc("globalStats/tigerTime").get(),
+    db.doc(TEACHER_EMAILS_HEARTBEAT).get(),
   ]);
   const jobs: JobHeartbeat[] = [
     {
@@ -33,6 +35,13 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
       lastAt: iso(tiger.data()?.updatedAt),
       maxAgeHours: 36,
       hint: "Check /api/cron/tiger-time in the Vercel logs.",
+    },
+    {
+      id: "teacher-emails",
+      title: "Teacher emails (weekly class summary, no-students reminder)",
+      lastAt: iso(teacherEmails.data()?.updatedAt),
+      maxAgeHours: 36,
+      hint: "Check /api/cron/teacher-emails in the Vercel logs.",
     },
     {
       id: "aggregate-stats",

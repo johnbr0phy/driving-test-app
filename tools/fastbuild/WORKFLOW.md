@@ -48,7 +48,8 @@ every gate reach Integrate.
 
 ### 1. Duplicate check
 The script matches names, state versions and site searches. It does not know when two
-licences share one official paper. The builder checks that in step 2.
+licences share one official paper. The builder checks that in step 2. The same step runs one
+search per exam for a retirement notice on the owner's own pages and drops retired exams.
 
 ### 2. Research and the fact sheet
 The builder reads the exam owner's own documents and records each one, dated, in `sources.md`.
@@ -74,7 +75,9 @@ when it is:
 4. One study's result.
 5. Unstable, or source-dependent with no source named.
 
-The builder replaces the cut facts. After two failed rounds, the exam is deferred.
+The builder replaces the cut facts. A second round reads only the facts the builder added; when
+the fix only removed facts, there is no second round. After two failed rounds, the exam is
+deferred.
 
 ### 4. Write
 The builder writes every question from an approved fact. Each source tag starts with its fact
@@ -105,8 +108,8 @@ the results:
   ambiguous item single-answer. Keep a key the source confirms: a reader who does not know a
   specific rule is not a reason to change it.
 - **Rereads:** rewrite in plain words, same fact and key.
-- **Items that now test a different fact:** run one more options-only round and one more blind
-  read.
+- **Changed items:** run one more options-only read and one more blind read on those items only.
+  A confirmed giveaway or a new disagreement gets one more fix.
 
 If agreement is under the floor, the exam is deferred.
 
@@ -161,6 +164,8 @@ was deferred. Each row is a failure from that run and the step that now prevents
 | Mixed jurisdictions | autraffic mixed WA and QLD figures in a national course | One jurisdiction at a time; a state figure only with the state named |
 | Reviewer model changed the scale | an Opus reader recognised more first-aid facts than the Sonnet-calibrated ceiling expects | Reviewer models are fixed by default; overrides are called out |
 | The workflow had a fixed repo path | the Dec 4 run could not use it in a cloud session | `args.repo` sets the checkout path |
+| A retired exam reached research | az204 (retired by Microsoft on 2026-07-31) cost one research run | The duplicate step searches for a retirement notice first |
+| Re-checks re-read the whole bank | one changed fact would have cost two full 200-item reads | Post-fix re-checks read only the changed items |
 
 ## Running it by hand
 
@@ -187,7 +192,15 @@ The scaffolder has no remove mode yet. By hand:
 5. Run `automerge-checks.sh`.
 6. Keep `tools/next100/<id>/` for the rebuild.
 
-## Cost per exam (Dec 4 2026, old flow, for comparison)
+## Cost per exam
+
+First run of the new flow (ai200, Dec 4 2026): about 1.2M tokens for the exam itself. The biggest
+parts were research and the fact sheet (about 360k) and writing (about 230k). Every gate passed in
+its first round, so there was one fix pass instead of two to four. Cost per exam is about the same
+as the old flow's best case, without the old flow's rework, rebuilds and deferrals. The cheapest
+next saving is in research: 156 tool calls, mostly page fetches.
+
+Old flow (Dec 4 2026, for comparison):
 
 | Stage | Tokens per exam |
 |---|---|
@@ -213,3 +226,4 @@ Check this against the first run's numbers and record them in the run log.
 | Date | Exams | Ready | Deferred | Main fault |
 |---|---|---|---|---|
 | 2026-12-04 | awssoa, ccsp, ukpts, autraffic, ukefaw, auasbestos, acsmcpt, ffii (old flow, PR #1146) | 7 | autraffic | Common-sense keys, then trivia and planner figures from improvised fixes; fixes not re-checked. This rebuild followed. |
+| 2026-12-04 | ai200 (first run of the new flow; az204 dropped as retired) | 1 | none | Fact gate cut 16 of 227 facts (mostly common sense). Options-only passed in round 1 at 66% with 6 confirmed cues; blind 199/200; one fix pass. About 1.3M tokens in total (research 360k, write 230k, reviews and fixes about 600k, the retired az204 research 120k). Builders ran on Opus while Fable was at its limit; readers on Sonnet. |

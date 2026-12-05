@@ -3,7 +3,7 @@ export const meta = {
   description: 'Fast build: research and an approved fact sheet first, questions only from the facts, an options-only gate with confirmed cues, one blind review, then the scaffolder wires every exam that passed',
   whenToUse: 'The /fast-build skill runs this with args {ids, branch}. A leaner sibling of /build-tests for v1 exams; /build-tests is unchanged. Documented in tools/fastbuild/WORKFLOW.md.',
   phases: [
-    { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included)' },
+    { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included), and one search drops exams the owner has retired' },
     { title: 'Research', detail: 'one builder per exam: official sources and a fact sheet (facts.py), no questions yet' },
     { title: 'Fact gate', detail: 'a fresh reader cuts facts that are common sense, trivia, planner-level, single-study or unstable' },
     { title: 'Write', detail: 'the builder writes every question from approved facts; check_bank --require-facts' },
@@ -105,7 +105,9 @@ const GATEDUP = {
   required: ['buildable', 'dropped'],
 }
 phase('Duplicate check')
-const dup = await agent(`${COMMON} Run from ${REPO}: npx tsx scripts/check-duplicates.ts ${IDS.join(',')}. Return as buildable the ids it prints as CLEAR or "REVIEW (notDuplicate given)", and as dropped every other id with its first reason line. Change no files.`,
+// The same agent checks that each exam is still offered: Dec 4 2026, az204 cost a full research
+// run before the builder found Microsoft had retired it in July.
+const dup = await agent(`${COMMON} Run from ${REPO}: npx tsx scripts/check-duplicates.ts ${IDS.join(',')}. Return as buildable the ids it prints as CLEAR or "REVIEW (notDuplicate given)", and as dropped every other id with its first reason line. Then, for each buildable id, run one WebSearch for the exam's name plus "retired" and look only at the exam owner's own pages in the results: if the owner says the exam is retired or no longer offered, move it to dropped with reason "retired: <date> <replacement, if any>". ${FETCH} Change no files.`,
   { label: 'duplicate-check', phase: 'Duplicate check', schema: GATEDUP, effort: 'low', model: SURFACE_MODEL })
 const BUILD_IDS = IDS.filter((id) => dup && dup.buildable.includes(id))
 const DROPPED = IDS.filter((id) => !BUILD_IDS.includes(id)).map((id) => ({ id, status: 'failed', notes: (dup?.dropped || []).find((d) => d.id === id)?.reason || 'duplicate check did not clear it' }))

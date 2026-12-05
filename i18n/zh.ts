@@ -241,6 +241,17 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ffiiCommand: "Incident Command & Transfer of Command",
+    ffiiReports: "Incident Reports & Radio Requests",
+    ffiiFoam: "Foam & Ignitable Liquid Fires",
+    ffiiGas: "Flammable Gas Cylinder Fires",
+    ffiiAttack: "Coordinating an Interior Attack",
+    ffiiThermal: "Thermal Imaging",
+    ffiiOrigin: "Fire Cause & Evidence",
+    ffiiRescue: "Vehicle Extrication & Rescue Support",
+    ffiiPrevention: "Fire Safety Surveys & Public Education",
+    ffiiPreplan: "Pre-Incident Surveys & Fire Protection Systems",
+    ffiiMaintenance: "Power Equipment & Hose Testing",
     acsmcptScreening: "Health Screening & Client Intake",
     acsmcptAssessment: "Exercise Science & Fitness Assessment",
     acsmcptCardio: "Cardiorespiratory Exercise Prescription",

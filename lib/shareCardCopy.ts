@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ffii: { description: "Firefighter II written exam practice on the NFPA 1010 job performance requirements, with an explanation on every question." },
   acsmcpt: { description: "Free ACSM CPT practice: original questions on screening, FITT programming, behavior change and safety, weighted like the real exam." },
   auasbestos: { description: "Practice questions for the Australian asbestos awareness course: health risks, where asbestos hides, duties, safe work methods, respirators and waste." },
   ukefaw: { title: "UK Emergency First Aid at Work", description: "Review the primary survey, CPR and AEDs, choking, bleeding, shock and minor injuries for the one-day EFAW course." },

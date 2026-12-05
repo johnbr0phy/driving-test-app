@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ffii: {
+    answer:
+      "The Firefighter II written exam is the knowledge test for Firefighter II certification, set by each state fire academy or certifying agency on the NFPA 1010 (formerly NFPA 1001) Firefighter II job performance requirements, with a separate practical skills test. Pennsylvania and Utah give 100 multiple-choice questions and Kansas gives 50, and these agencies set 70% to pass.",
+    rows: [
+      { label: "Questions", value: "Set by each agency (100 in Pennsylvania and Utah, 50 in Kansas)" },
+      { label: "Time", value: "Set by each agency (2 hours in Pennsylvania)" },
+      { label: "Pass mark", value: "70% in Pennsylvania, Utah and Kansas" },
+      { label: "Standard", value: "NFPA 1010 (2024), Chapter 7" },
+    ],
+    basedOn: "the Pennsylvania OSFC Firefighter II Candidate Handbook (December 2025), the Utah Firefighter I and II certification standard (October 2025), the Kansas FFII certification guide and the Oregon DPSST NFPA 1010 Firefighter II Task Book, checked December 2026",
+    source: { name: "Pennsylvania OSFC: Firefighter II Candidate Handbook", url: "https://www.pa.gov/content/dam/copapwp-pagov/en/osfc/documents/certification-document-library/1010%20firefighter%202%20candidate%20handbook.pdf" },
+  },
   acsmcpt: {
     answer:
       "The ACSM Certified Personal Trainer (ACSM-CPT) exam has 135 multiple-choice items, of which 120 are scored and 15 are unscored pretest items, with 150 minutes of seat time. ACSM reports a scaled score from 200 to 800, and the passing standard is 550.",

@@ -124,3 +124,26 @@ spinal, chest injuries, major burns, eye injuries, poisoning, anaphylaxis, major
   "position appropriately"): neither is keyed.
 - All FAW-only units (fractures, spinal, chest, eye, poisoning, anaphylaxis, asthma, heart attack,
   stroke, diabetes), RIDDOR reporting duties, oxygen, children and infants, fees, course prices.
+
+## Review fixes (2026-12-04)
+
+Wrong options were rewritten after the blind and options-only reviews; no key changed. The facts
+behind changed items were reread on these pages:
+
+- Resuscitation Council UK, 2025 Adult Basic Life Support guidelines:
+  https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines ,
+  fetched 2026-12-04. Confirmed: do not move a person from a bed to the floor, start CPR on the bed
+  and compress deeper if needed (the page does not mention backboards, so a board option was
+  removed from UKEFAW-CPR-010); bra kept on if pads can be placed quickly, removed only if it
+  interferes; depth 5 to 6 cm, rate 100 to 120 a minute; call handlers give compression-only
+  instructions; risk of harm from CPR is low.
+- NHS, Cuts and grazes: https://www.nhs.uk/conditions/cuts-and-grazes , fetched 2026-12-04.
+  Confirmed: urgent GP or NHS 111 for bites from a person or wild or stray animal, wounds still
+  dirty after cleaning, signs of infection and cuts about 5 cm or longer; 999 or A&E for bleeding
+  that will not stop, bright red spurting blood, a bad cut on the face or palm, and objects stuck
+  in the cut; circulation checked every 10 minutes, colour back within 2 seconds.
+- HSE, First aid FAQs: https://www.hse.gov.uk/firstaid/faqs.htm , fetched 2026-12-04. Confirmed:
+  record book usually kept by the first-aider or appointed person and not the same as the
+  accident book, though the two may be combined; sterile water or saline is for eye irrigation
+  where tap water is not readily available (UKEFAW-ROL-019 stem corrected from "cleaning wounds"
+  to "washing out eyes"); box items replaced by their dates; BS 8599 not required.

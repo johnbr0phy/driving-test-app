@@ -1175,7 +1175,7 @@ const SEARCH_ALIASES: Record<string, string> = {
   cdlx: "hazmat hazardous materials air brakes combination tanker passenger endorsement",
   moto: "motorbike m endorsement",
   civics: "citizenship naturalization immigration n-400 uscis green card",
-  part107: "drone uas uav remote pilot faa",
+  part107: "part107 part-107 part 107 drone uas uav remote pilot faa",
   ham: "amateur radio fcc technician callsign",
   hamgeneral: "ham general general class general license amateur radio general fcc general element 3 general exam general ticket hf license upgrade to general ham radio upgrade",
   hamextra: "ham extra ham radio extra amateur extra extra class element 4 element four amateur extra class license extra class exam extra class question pool ncvec extra pool fcc extra upgrade to extra ham radio upgrade",

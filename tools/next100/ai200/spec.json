@@ -1,0 +1,264 @@
+{
+  "id": "ai200",
+  "stateCode": "AI200",
+  "idBase": "auto",
+  "slug": "/ai-200",
+  "landingPath": "/ai-200-practice-test",
+  "bankFile": "data/ai-200-questions.json",
+  "sourcesDir": "tools/next100/ai200",
+  "name": "AI-200 Azure AI Cloud Developer Associate Practice Test",
+  "shortName": "AI-200",
+  "examLabel": "Microsoft AI-200 exam",
+  "fullName": "Microsoft Exam AI-200: Developing AI Cloud Solutions on Azure (Microsoft Certified: Azure AI Cloud Developer Associate)",
+  "questionIdPrefix": "AI200-",
+  "icon": "cloud",
+  "passPct": 70,
+  "blueprintComment": "Microsoft study guide for Exam AI-200 (learn.microsoft.com, last updated 2026-10-30, no skills-measured-as-of date and no beta label; checked 2026-12-04): 120 minutes, 700 or greater to pass (shown as 70%). Domains: Develop containerized solutions on Azure 20-25%; Develop AI solutions by using Azure data management services 25-30%; Connect to and consume Azure services 20-25%; Secure, monitor, and troubleshoot Azure solutions 20-25%. Midpoints 22.5, 27.5, 22.5, 22.5 scaled to 50 by largest remainder: 12, 14, 12, 12. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets: containers 12 = hosting with ACR and App Service 5 (3 bullets) + Container Apps and AKS 7 (4); data 14 = Cosmos DB 5 (4 bullets) + PostgreSQL 7 (6) + Managed Redis 2 (2); connect 12 = messaging 6 + Functions 6; secure 12 = Key Vault and App Configuration 6 + OpenTelemetry and KQL 6.",
+  "categories": [
+    {
+      "key": "ai200Registry",
+      "label": "Container Registry & App Service",
+      "perTest": 5,
+      "segment": "CON"
+    },
+    {
+      "key": "ai200Orchestration",
+      "label": "Container Apps & AKS",
+      "perTest": 7,
+      "segment": "ORC"
+    },
+    {
+      "key": "ai200Cosmos",
+      "label": "Cosmos DB for NoSQL",
+      "perTest": 5,
+      "segment": "COS"
+    },
+    {
+      "key": "ai200Postgres",
+      "label": "PostgreSQL & pgvector",
+      "perTest": 7,
+      "segment": "PGS"
+    },
+    {
+      "key": "ai200Redis",
+      "label": "Azure Managed Redis",
+      "perTest": 2,
+      "segment": "RED"
+    },
+    {
+      "key": "ai200Messaging",
+      "label": "Service Bus & Event Grid",
+      "perTest": 6,
+      "segment": "MSG"
+    },
+    {
+      "key": "ai200Functions",
+      "label": "Azure Functions",
+      "perTest": 6,
+      "segment": "FUN"
+    },
+    {
+      "key": "ai200Secure",
+      "label": "Key Vault & App Configuration",
+      "perTest": 6,
+      "segment": "SEC"
+    },
+    {
+      "key": "ai200Monitor",
+      "label": "OpenTelemetry & KQL",
+      "perTest": 6,
+      "segment": "MON"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Containers: ACR, Container Apps & AKS",
+      "categories": [
+        "ai200Registry",
+        "ai200Orchestration"
+      ]
+    },
+    {
+      "name": "Data: Cosmos DB, PostgreSQL & Redis",
+      "categories": [
+        "ai200Cosmos",
+        "ai200Postgres",
+        "ai200Redis"
+      ]
+    },
+    {
+      "name": "Messaging & Azure Functions",
+      "categories": [
+        "ai200Messaging",
+        "ai200Functions"
+      ]
+    },
+    {
+      "name": "Security, Configuration & Monitoring",
+      "categories": [
+        "ai200Secure",
+        "ai200Monitor"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AI-200 progress and track every question you miss",
+    "trainingSub": "Four sets that follow the four skill areas of the AI-200 study guide, from Container Registry, Container Apps and AKS to Cosmos DB vector search, pgvector, Redis, Service Bus, Event Grid, Functions, Key Vault and OpenTelemetry. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the AI-200 skill weights, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Containers: ACR, Container Apps & AKS.",
+      "Master each skill area, then test yourself.",
+      "Keep going. Every skill area you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AI-200 exam."
+    ],
+    "sourceLine": "Based on the Microsoft AI-200 study guide and Microsoft Learn documentation. Original questions; Azure limits and defaults change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 263,
+    "saturation": 80,
+    "lightness": 12,
+    "comment": "AI-200 Azure AI Cloud Developer theme (global): deep indigo violet"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for Microsoft Exam AI-200 (Azure AI Cloud Developer Associate), the developer exam that followed the retired AZ-204: Container Registry, App Service containers, Container Apps and AKS, Cosmos DB vector search and change feed, PostgreSQL with pgvector, Azure Managed Redis, Service Bus, Event Grid, Azure Functions, Key Vault, App Configuration, OpenTelemetry and KQL, weighted like the four skill areas.",
+    "org": "Microsoft · AI-200 study guide",
+    "group": "IT certifications",
+    "aliases": "ai-200 ai 200 ai200 azure ai cloud developer associate azure ai cloud developer developing ai cloud solutions on azure microsoft azure developer exam azure developer associate az-204 az 204 az204 replacement azure developer certification microsoft developer certification azure cosmos db vector search exam azure functions exam",
+    "searchCases": [
+      [
+        "ai-200",
+        "GLOBAL"
+      ],
+      [
+        "azure ai cloud developer",
+        "US"
+      ],
+      [
+        "az-204",
+        "GLOBAL"
+      ]
+    ],
+    "related": [
+      "az104",
+      "az900",
+      "ai901"
+    ]
+  },
+  "shareCard": {
+    "description": "Original AI-200 practice questions on Container Apps, AKS, Cosmos DB vector search, pgvector, Redis, Service Bus, Event Grid, Functions, Key Vault and OpenTelemetry, weighted like the four skill areas."
+  },
+  "teacherLed": "an Azure developer training program",
+  "facts": {
+    "answer": "Microsoft Exam AI-200, Developing AI Cloud Solutions on Azure, earns the Microsoft Certified: Azure AI Cloud Developer Associate certification. It is a proctored exam of 120 minutes that may include interactive components, and you need a score of 700 or greater to pass. It covers containerized solutions, Azure data services for AI, messaging and Azure Functions, and security and monitoring. Microsoft retired the earlier developer exam, AZ-204, on July 31, 2026.",
+    "rows": [
+      {
+        "label": "Time",
+        "value": "120 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 or greater"
+      },
+      {
+        "label": "Delivery",
+        "value": "Proctored; may include interactive components"
+      },
+      {
+        "label": "Languages",
+        "value": "13, including English, Japanese, Chinese, German, French, Spanish and Portuguese (Brazil)"
+      }
+    ],
+    "basedOn": "the Microsoft AI-200 study guide (updated October 30, 2026) and the AI-200 exam and certification pages, checked December 2026",
+    "source": {
+      "name": "Microsoft Learn: Study guide for Exam AI-200",
+      "url": "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-200"
+    }
+  },
+  "landing": {
+    "title": "Free AI-200 Practice Test 2026 - Azure AI Cloud Developer Associate Prep",
+    "metaDescription": "AI-200 Azure AI Cloud Developer practice: 200 original questions on Container Apps, AKS, Cosmos DB, pgvector, Redis, Service Bus, Functions and Key Vault. Start free.",
+    "description": "Practice for Microsoft Exam AI-200, Developing AI Cloud Solutions on Azure, for the Azure AI Cloud Developer Associate certification: 200 original questions across the four skill areas of the study guide, from Azure Container Registry, ACR Tasks, App Service containers, Container Apps revisions and KEDA scaling and AKS manifests to Cosmos DB indexing, consistency and vector search, the change feed processor, PostgreSQL with pgvector and DiskANN, Azure Managed Redis caching and vectors, Service Bus, Event Grid, Azure Functions, Key Vault, App Configuration, OpenTelemetry and KQL. Four 50-question tests in the exam's skill weights with a 70% pass line and an explanation on every question.",
+    "keywords": "AI-200 practice test, AI-200 practice exam, Azure AI Cloud Developer Associate practice questions, Developing AI Cloud Solutions on Azure exam, AZ-204 replacement exam, Azure developer certification 2026, Cosmos DB vector search exam questions, Azure Functions exam questions",
+    "currency": "USD",
+    "subtitle": "200 AI-200 questions in the exam's four skill weights. Free to start, no account needed.",
+    "featureList": [
+      "200 AI-200 Azure AI Cloud Developer practice questions",
+      "4 practice tests of 50 questions with a 70% pass line",
+      "Tests weighted like the four AI-200 skill areas",
+      "4 training sets by skill area",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by skill area, from Containers: ACR, Container Apps & AKS to Security, Configuration & Monitoring. Master a skill area, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the AI-200 study guide, with a 70% pass line to match the real 700 out of 1,000, and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the AI-200 Study Guide",
+    "blueprintIntro": "Microsoft publishes a weight range for each of the four skill areas in the AI-200 study guide, and the practice tests here keep that split in 50 questions. Azure data services for AI carry the most, with containers, messaging and Functions, and security and monitoring close behind.",
+    "contentAreas": [
+      {
+        "name": "Develop containerized solutions on Azure",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Develop AI solutions by using Azure data management services",
+        "weight": "25-30%"
+      },
+      {
+        "name": "Connect to and consume Azure services",
+        "weight": "20-25%"
+      },
+      {
+        "name": "Secure, monitor, and troubleshoot Azure solutions",
+        "weight": "20-25%"
+      }
+    ],
+    "studyHeading": "How to Pass the AI-200 Exam",
+    "studyTips": [
+      {
+        "title": "Learn the defaults and limits that change a design",
+        "body": "Many questions turn on a default or a limit: the Container Apps replica defaults, the Service Bus lock and delivery count, Event Grid retries, the Functions HTTP timeout, Cosmos DB vector index dimensions. Learn what each one forces you to do, and check the current Microsoft Learn page, because Azure changes them."
+      },
+      {
+        "title": "Know your vector search options",
+        "body": "The data area is the largest. Compare vector search in Cosmos DB, PostgreSQL with pgvector or DiskANN, and Azure Managed Redis: how you store embeddings, which index fits which size and dimension count, and which setting trades recall for speed."
+      },
+      {
+        "title": "Practise reading the logs",
+        "body": "Troubleshooting questions give a symptom and ask where to look. Know Container Apps console and system logs, kubectl events and pod states, OpenTelemetry spans in Application Insights, and enough KQL to filter, summarize and bin a table."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by skill area. Aim for 80% or better on all four practice tests before you book, so you have room above the pass line. After each test, drill the questions you missed and retrain your weakest area."
+      }
+    ],
+    "faqHeading": "AI-200 Azure AI Cloud Developer Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the AI-200 exam?",
+        "a": "Microsoft's study guide says a score of 700 or greater is required to pass. The exam lasts 120 minutes, is proctored and may include interactive components. The practice tests here use 70% as the pass line to match. Microsoft does not publish the number of questions for AI-200."
+      },
+      {
+        "q": "Did AI-200 replace AZ-204?",
+        "a": "Microsoft retired Exam AZ-204, Developing Solutions for Microsoft Azure, on July 31, 2026, and the Azure Developer Associate certification with it. AI-200 is the current associate exam for Azure developers. It keeps containers, Functions, messaging, Key Vault and monitoring, and adds vector search, PostgreSQL with pgvector, Azure Managed Redis and OpenTelemetry."
+      },
+      {
+        "q": "What does the AI-200 exam cover?",
+        "a": "The study guide has four skill areas: develop containerized solutions on Azure (20 to 25%), develop AI solutions by using Azure data management services (25 to 30%), connect to and consume Azure services (20 to 25%), and secure, monitor, and troubleshoot Azure solutions (20 to 25%). Microsoft expects candidates to know Python, Azure SDKs, vector databases, messaging and containers."
+      },
+      {
+        "q": "Is AI-200 still in beta?",
+        "a": "AI-200 launched in beta in May 2026, and Microsoft said general availability would follow in July 2026. The study guide and exam pages, last updated in October 2026, no longer show a beta label. Check the exam page before you book for the current status and languages."
+      },
+      {
+        "q": "Are these the real Microsoft exam questions?",
+        "a": "No. Every question here is written by Tigertest from the public AI-200 study guide and Microsoft Learn documentation, so it covers the same skills without copying the exam or Microsoft's practice assessment. Tigertest is not affiliated with Microsoft. Azure limits and defaults change, so check the current documentation."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your Azure AI Cloud Developer Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all four AI-200 skill areas.",
+    "teachClass": "an Azure developer class",
+    "teachWhat": "skill areas"
+  }
+}

@@ -34,7 +34,7 @@ Q = [
      "Control monitoring is mandatory for all friable asbestos removal.",
      RM + " s 3.11"),
     ("If it is unclear whether the exposure limit will be exceeded, who does air monitoring?",
-     "Licensed asbestos assessor",
+     "Licensed assessor",
      ["Class B removal supervisor", "Any trained site worker", "The site's HSR"],
      "The code says air monitoring by a licensed assessor is needed where it is uncertain whether the limit will be exceeded.",
      "Outline: ACT code s 5.4"),

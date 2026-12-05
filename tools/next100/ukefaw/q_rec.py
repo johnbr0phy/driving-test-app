@@ -1,5 +1,5 @@
 Q = [
-("Which casualty do the 2025 UK guidelines say should NOT go in the recovery position?",
+("Under the 2025 UK guidelines, who must NOT be put on their side in the recovery position?",
  "One making agonal gasps", ["One breathing normally", "One who has just fainted", "One recovering from a seizure"],
  "The recovery position is for reduced responsiveness without the need for CPR. Agonal gasping is a sign of cardiac arrest, so CPR is needed instead.",
  "Clinical: RCUK 2025 first aid, recovery position"),
@@ -47,7 +47,7 @@ Q = [
  "Straighten them", ["Cross them over", "Raise them on a chair", "Bend both knees up"],
  "Kneel beside the casualty and straighten their legs, then position the near arm.",
  "Clinical: SJA recovery position"),
-("How should you protect the head of someone having a seizure on the floor?",
+("A colleague fitting on the floor could bang their head. How should you protect it?",
  "Cushion it with something soft", ["Hold it firmly so it stays still", "Lift it up onto your lap", "Turn it to one side by force"],
  "The NHS says to cushion the head if they are on the ground. Holding or moving the head forcibly can cause injury.",
  "Clinical: NHS seizure"),

@@ -1,0 +1,84 @@
+// Gift Premium (lib/gift.ts): the form rules, delivery timing and the claim
+// link, plus the wiring a gift needs (webhook branch, hourly cron, watchdog).
+require("tsx/cjs");
+const test = require("node:test");
+const assert = require("node:assert");
+const fs = require("node:fs");
+const path = require("node:path");
+const { parseGiftRequest, giftDue, giftClaimUrl, parseGiftHash, normalizeGiftCode, formatGiftCode, GIFT_CODE_ALPHABET, localSendAt, cleanGiftText, GIFT_MESSAGE_MAX } = require("../lib/gift.ts");
+
+const NOW = Date.parse("2026-12-05T15:00:00Z");
+const DAY = 86_400_000;
+const base = { recipientEmail: " Sam@Example.com ", fromName: "Mum", message: "Good luck!" };
+
+test("a valid gift is cleaned and sends now by default", () => {
+  const r = parseGiftRequest(base, NOW);
+  assert.ok(r.ok);
+  assert.strictEqual(r.gift.recipientEmail, "sam@example.com");
+  assert.strictEqual(r.gift.sendNow, true);
+  assert.strictEqual(r.gift.sendAt, new Date(NOW).toISOString());
+});
+
+test("the form needs an email and the buyer's name", () => {
+  assert.strictEqual(parseGiftRequest({ ...base, recipientEmail: "nope" }, NOW).ok, false);
+  assert.strictEqual(parseGiftRequest({ ...base, fromName: "  " }, NOW).ok, false);
+});
+
+test("a picked date is kept, too far ahead is refused, the past sends now", () => {
+  const xmas = new Date(NOW + 20 * DAY).toISOString();
+  const r = parseGiftRequest({ ...base, sendNow: false, sendAt: xmas }, NOW);
+  assert.ok(r.ok && r.gift.sendAt === xmas && r.gift.sendNow === false);
+  assert.strictEqual(parseGiftRequest({ ...base, sendNow: false, sendAt: new Date(NOW + 200 * DAY).toISOString() }, NOW).ok, false);
+  const past = parseGiftRequest({ ...base, sendNow: false, sendAt: new Date(NOW - DAY).toISOString() }, NOW);
+  assert.ok(past.ok && past.gift.sendAt === new Date(NOW).toISOString());
+  assert.strictEqual(parseGiftRequest({ ...base, sendNow: false, sendAt: "soon" }, NOW).ok, false);
+});
+
+test("buyer text loses markup and is capped", () => {
+  assert.strictEqual(cleanGiftText("<b>Hi</b>\u0007 there", 60), "bHi/b there");
+  assert.strictEqual(cleanGiftText("a\n\n\n\nb", 60, true), "a\n\nb");
+  assert.strictEqual(cleanGiftText("x".repeat(500), GIFT_MESSAGE_MAX, true).length, GIFT_MESSAGE_MAX);
+});
+
+test("a gift is due only when paid, unsent and its time has come", () => {
+  const at = new Date(NOW - 1000).toISOString();
+  assert.strictEqual(giftDue({ status: "paid", sendAt: at, deliveredAt: null }, NOW), true);
+  assert.strictEqual(giftDue({ status: "paid", sendAt: new Date(NOW + 1000).toISOString(), deliveredAt: null }, NOW), false);
+  assert.strictEqual(giftDue({ status: "pending", sendAt: at }, NOW), false);
+  assert.strictEqual(giftDue({ status: "claimed", sendAt: at }, NOW), false);
+  assert.strictEqual(giftDue({ status: "paid", sendAt: at, deliveredAt: at }, NOW), false);
+});
+
+test("the claim link is short, carries the code in the fragment and round-trips", () => {
+  const url = giftClaimUrl("https://www.tigertest.io", "K7QM9XPDRT3W");
+  assert.strictEqual(url, "https://www.tigertest.io/g#K7QM-9XPD-RT3W");
+  assert.strictEqual(parseGiftHash(new URL(url).hash), "K7QM9XPDRT3W");
+});
+
+test("a typed code is forgiving about case, spaces and dashes, strict about the rest", () => {
+  assert.strictEqual(normalizeGiftCode(" k7qm 9xpd-rt3w "), "K7QM9XPDRT3W");
+  assert.strictEqual(formatGiftCode("K7QM9XPDRT3W"), "K7QM-9XPD-RT3W");
+  assert.strictEqual(normalizeGiftCode("K7QM-9XPD-RT3"), null); // too short
+  assert.strictEqual(normalizeGiftCode("K7QM-9XPD-RT3O"), null); // O is never in a code
+  assert.ok(!/[01OIL]/.test(GIFT_CODE_ALPHABET));
+});
+
+test("a picked day is sent at 8am local time", () => {
+  const iso = localSendAt("2026-12-25");
+  const d = new Date(iso);
+  assert.strictEqual(d.getHours(), 8);
+  assert.strictEqual(d.getDate(), 25);
+  assert.strictEqual(localSendAt("25/12/2026"), null);
+});
+
+test("gifts are wired into the webhook, the hourly cron and the watchdog", () => {
+  const read = (p) => fs.readFileSync(path.join(__dirname, "..", p), "utf8");
+  const webhook = read("app/api/stripe/webhook/route.ts");
+  // The gift branch runs before any Premium is granted to the buyer.
+  assert.ok(webhook.indexOf("isGiftSession(session)") < webhook.indexOf("resolveGuestBuyer(session)"));
+  const vercel = JSON.parse(read("vercel.json"));
+  assert.ok(vercel.crons.some((c) => c.path === "/api/cron/gift-delivery"));
+  assert.match(read("lib/server/ownerWatch.ts"), /globalStats\/giftDelivery/);
+  assert.match(read("app/api/cron/gift-delivery/route.ts"), /globalStats\/giftDelivery/);
+  assert.match(read("app/privacy/page.tsx"), /<strong>Gifts\.<\/strong>/);
+});

@@ -69,6 +69,10 @@
       "schedule": "10 4 * * *"
     },
     {
+      "path": "/api/cron/gift-delivery",
+      "schedule": "5 * * * *"
+    },
+    {
       "path": "/api/cron/welcome-backstop",
       "schedule": "25 * * * *"
     },

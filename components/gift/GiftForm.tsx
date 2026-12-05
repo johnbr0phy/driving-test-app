@@ -1,0 +1,167 @@
+"use client";
+
+// The /gift form: who it is for, who it is from, a note, when to send it.
+// Posts to /api/gift/checkout and goes to Stripe. Back from Stripe with
+// ?sent=1 it shows the thank-you instead.
+
+import { useEffect, useMemo, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
+import { auth } from "@/lib/firebase";
+import { usePremiumPrice } from "@/hooks/usePremiumPrice";
+import { getSiteTigerAsset } from "@/lib/tigerAssets";
+import { GIFT_MAX_DAYS_AHEAD, GIFT_MESSAGE_MAX, GIFT_NAME_MAX, isGiftEmail, localSendAt } from "@/lib/gift";
+
+const field = "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2.5 text-base text-gray-900 dark:text-gray-50 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400";
+const label = "block text-sm font-semibold text-gray-800 dark:text-gray-100 mb-1.5";
+
+const isoDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+/** Christmas Day, while it is still ahead this year; else nothing preset. */
+function holidayDefault(now: Date): string | null {
+  const xmas = new Date(now.getFullYear(), 11, 25);
+  return now < xmas ? isoDay(xmas) : null;
+}
+
+export function GiftForm() {
+  const params = useSearchParams();
+  const price = usePremiumPrice();
+  const now = useMemo(() => new Date(), []);
+  const minDay = isoDay(now);
+  const maxDay = isoDay(new Date(now.getTime() + GIFT_MAX_DAYS_AHEAD * 86400000));
+  const xmas = holidayDefault(now);
+
+  const [recipientEmail, setRecipientEmail] = useState("");
+  const [recipientName, setRecipientName] = useState("");
+  const [fromName, setFromName] = useState("");
+  const [message, setMessage] = useState("");
+  const [when, setWhen] = useState<"now" | "date">(xmas ? "date" : "now");
+  const [day, setDay] = useState(xmas ?? minDay);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (params.get("canceled")) setError("Checkout was canceled. Nothing was charged.");
+  }, [params]);
+
+  if (params.get("sent")) {
+    return (
+      <div className="text-center">
+        <Image src={getSiteTigerAsset(2)} alt="Happy Tigertest tiger" width={112} height={112} className="mx-auto" priority />
+        <h1 className="mt-4 text-3xl font-bold text-gray-900 dark:text-gray-50">Thank you! Your gift is paid for.</h1>
+        <p className="mt-4 text-gray-700 dark:text-gray-200 leading-relaxed">
+          {params.get("sent") === "now"
+            ? "We're emailing the gift to them now, with your note and a button to claim it."
+            : "We'll email the gift to them at about 8am on the day you picked, with your note and a button to claim it."}{" "}
+          We&apos;ve also emailed you a receipt with a copy of the gift link, in case you&apos;d rather hand it over yourself.
+        </p>
+        <Link href="/" className="mt-6 inline-block font-semibold text-orange-600 dark:text-orange-400 hover:underline">
+          Back to Tigertest
+        </Link>
+      </div>
+    );
+  }
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    setError(null);
+    if (!isGiftEmail(recipientEmail)) return setError("Enter the email address the gift should go to.");
+    if (!fromName.trim()) return setError("Add your name so they know who it is from.");
+    const sendAt = when === "date" ? localSendAt(day) : null;
+    if (when === "date" && !sendAt) return setError("Pick a delivery date.");
+    setBusy(true);
+    try {
+      await auth.authStateReady();
+      const token = auth.currentUser ? await auth.currentUser.getIdToken() : null;
+      const res = await fetch("/api/gift/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
+        body: JSON.stringify({
+          recipientEmail, recipientName, fromName, message,
+          sendNow: when === "now", sendAt,
+          timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || typeof data.checkoutUrl !== "string") {
+        setError(data.error || "Could not start checkout. Please try again.");
+        setBusy(false);
+        return;
+      }
+      window.location.href = data.checkoutUrl;
+    } catch {
+      setError("Could not start checkout. Please check your connection and try again.");
+      setBusy(false);
+    }
+  }
+
+  return (
+    <>
+      <div className="text-center">
+        <Image src={getSiteTigerAsset(1)} alt="Tigertest tiger" width={96} height={96} className="mx-auto" priority />
+        <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-50">Give Tigertest Premium</h1>
+        <p className="mt-3 text-gray-700 dark:text-gray-200 leading-relaxed">
+          Studying for a permit test, a license or a certification? Premium adds the extra practice tests, training sets and full stats on
+          every test on Tigertest. One-time, no subscription.
+        </p>
+      </div>
+
+      <form onSubmit={submit} className="mt-8 space-y-5" noValidate>
+        <div>
+          <label htmlFor="gift-to" className={label}>Their email</label>
+          <input id="gift-to" type="email" autoComplete="off" inputMode="email" className={field} value={recipientEmail}
+            onChange={(e) => setRecipientEmail(e.target.value)} placeholder="name@example.com" required />
+        </div>
+        <div className="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label htmlFor="gift-name" className={label}>Their name <span className="font-normal text-gray-500">(optional)</span></label>
+            <input id="gift-name" className={field} maxLength={GIFT_NAME_MAX} value={recipientName} onChange={(e) => setRecipientName(e.target.value)} />
+          </div>
+          <div>
+            <label htmlFor="gift-from" className={label}>From</label>
+            <input id="gift-from" autoComplete="name" className={field} maxLength={GIFT_NAME_MAX} value={fromName}
+              onChange={(e) => setFromName(e.target.value)} placeholder="Your name" required />
+          </div>
+        </div>
+        <div>
+          <label htmlFor="gift-note" className={label}>A note <span className="font-normal text-gray-500">(optional)</span></label>
+          <textarea id="gift-note" rows={3} className={field} maxLength={GIFT_MESSAGE_MAX} value={message}
+            onChange={(e) => setMessage(e.target.value)} placeholder="Good luck on your test!" />
+          <p className="mt-1 text-right text-xs text-gray-500">{message.length}/{GIFT_MESSAGE_MAX}</p>
+        </div>
+
+        <fieldset>
+          <legend className={label}>When should we email it?</legend>
+          <div className="grid gap-2 sm:grid-cols-2">
+            <label className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2.5 ${when === "date" ? "border-orange-400 bg-orange-50 dark:bg-orange-950/40" : "border-gray-300 dark:border-gray-700"}`}>
+              <input type="radio" name="when" checked={when === "date"} onChange={() => setWhen("date")} className="accent-orange-500" />
+              <span className="text-gray-900 dark:text-gray-50">On a date</span>
+            </label>
+            <label className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2.5 ${when === "now" ? "border-orange-400 bg-orange-50 dark:bg-orange-950/40" : "border-gray-300 dark:border-gray-700"}`}>
+              <input type="radio" name="when" checked={when === "now"} onChange={() => setWhen("now")} className="accent-orange-500" />
+              <span className="text-gray-900 dark:text-gray-50">Right after I pay</span>
+            </label>
+          </div>
+          {when === "date" && (
+            <div className="mt-3">
+              <input type="date" aria-label="Delivery date" className={field} min={minDay} max={maxDay} value={day} onChange={(e) => setDay(e.target.value)} />
+              <p className="mt-1 text-xs text-gray-500">It arrives at about 8am your time on that day.</p>
+            </div>
+          )}
+        </fieldset>
+
+        {error && <p role="alert" className="rounded-lg bg-red-50 dark:bg-red-950/40 px-3 py-2 text-sm text-red-700 dark:text-red-300">{error}</p>}
+
+        <button type="submit" disabled={busy}
+          className="w-full rounded-full bg-orange-500 hover:bg-orange-600 disabled:opacity-60 px-6 py-3.5 text-lg font-bold text-white shadow-sm transition-colors">
+          {busy ? "Opening checkout…" : `Buy the gift · ${price}`}
+        </button>
+        <p className="text-center text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
+          Secure checkout with Stripe. You don&apos;t need an account. We email you a receipt with a copy of the gift link.
+          If they already have Premium, they can turn it down and we refund you.
+        </p>
+      </form>
+    </>
+  );
+}

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "December 4, 2026";
+const UPDATED = "December 5, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -100,6 +100,13 @@ export default function PrivacyPage() {
                 When comparing Premium offers, we use a random code in your browser to remember the version
                 you saw, show a returning visitor the next message, and count whether you continued free practice, opened checkout or bought Premium
                 within seven days. We keep this code at Tigertest.
+              </li>
+              <li>
+                <strong>Gifts.</strong> If you buy Premium as a gift, we keep the recipient&apos;s email address and
+                name, your name, your note, the delivery date and your time zone so we can email them the gift on
+                that day, and your email (from Stripe) for your receipt. We use the recipient&apos;s address only for
+                the gift email, never for marketing. When the recipient claims the gift we record which account it
+                went to. If you received a gift and don&apos;t want it, ignore the email or ask us to delete it.
               </li>
               <li>
                 <strong>AI assistants:</strong> if you connect Claude, ChatGPT or another assistant, the sign-in link

@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  acsmcpt: {
+    answer:
+      "The ACSM Certified Personal Trainer (ACSM-CPT) exam has 135 multiple-choice items, of which 120 are scored and 15 are unscored pretest items, with 150 minutes of seat time. ACSM reports a scaled score from 200 to 800, and the passing standard is 550.",
+    rows: [
+      { label: "Questions", value: "135 (120 scored, 15 pretest)" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Pass mark", value: "Scaled score of 550 (200 to 800 scale)" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctoring" },
+    ],
+    basedOn: "the ACSM-CPT exam content outline (effective July 10, 2025), the ACSM Candidate Handbook and ACSM's certification FAQs, checked December 2026",
+    source: { name: "ACSM: Certified Personal Trainer exam content outline", url: "https://acsm.org/acsm-certified-personal-trainer-exam-content-outline" },
+  },
   auasbestos: {
     answer:
       "The Course in Asbestos Awareness (now 11084NAT, earlier 10314NAT and 10675NAT) is a short nationally accredited course owned by WorkSafe ACT. The Canberra Institute of Technology runs it as four hours face to face. It is competency-based: the RTO's trainer assesses you, and no national question count or pass mark is published. The ACT requires it for declared trades; elsewhere the model WHS Regulations require training for workers who may do asbestos-related work.",

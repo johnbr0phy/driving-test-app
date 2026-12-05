@@ -239,6 +239,14 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    acsmcptScreening: "Health Screening & Client Intake",
+    acsmcptAssessment: "Exercise Science & Fitness Assessment",
+    acsmcptCardio: "Cardiorespiratory Exercise Prescription",
+    acsmcptResistance: "Resistance, Flexibility & Neuromotor Training",
+    acsmcptSpecial: "Special Populations & Exercise Safety",
+    acsmcptBehavior: "Exercise Leadership & Behavior Change",
+    acsmcptNutrition: "Nutrition, Weight & Wellness Education",
+    acsmcptLegal: "Legal & Professional Responsibilities",
     auasbestosHealth: "Asbestos & Your Health",
     auasbestosPresence: "Types, Uses & Where Asbestos Is Found",
     auasbestosDuties: "WHS Duties, Training & Licences",

@@ -105,7 +105,9 @@ export async function readWatchdogState(db: Firestore): Promise<WatchdogState & 
 export async function readOpenPrs(): Promise<DigestPr[] | null> {
   const owner = process.env.VERCEL_GIT_REPO_OWNER;
   const repo = process.env.VERCEL_GIT_REPO_SLUG;
-  const slug = process.env.GITHUB_REPOSITORY || (owner && repo ? `${owner}/${repo}` : "");
+  // Deploys built on GitHub Actions (Dec 2026) may not carry Vercel's Git
+  // variables at runtime, so fall back to the public repository's name.
+  const slug = process.env.GITHUB_REPOSITORY || (owner && repo ? `${owner}/${repo}` : "johnbr0phy/driving-test-app");
   if (!slug) return null;
   try {
     const res = await fetch(`https://api.github.com/repos/${slug}/pulls?state=open&per_page=50`, {

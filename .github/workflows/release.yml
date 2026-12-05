@@ -4,8 +4,9 @@ name: Release to production
 # merges to main no longer each cost a build (Nov 2026: about 19 builds a day
 # were most of the Vercel bill). This job moves `production` to the newest main
 # commit whose checks passed, three times a day. Run it by hand to ship a fix
-# now. scripts/vercel-ignore-build.sh still skips the build when nothing the
-# site uses changed.
+# now. Since Dec 2026 the build runs here on GitHub, not on Vercel: when this
+# job moves `production` it calls deploy-production.yml, which builds on a free
+# runner and uploads the result, and skips when nothing the site uses changed.
 #
 # GitHub runs scheduled jobs late or drops them when it is busy (Dec 1 2026:
 # two slots never ran and a sign-in fix sat on main overnight). The hourly
@@ -31,12 +32,15 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
+    outputs:
+      moved: ${{ steps.move.outputs.moved }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
       - name: Move production to the newest green main commit
+        id: move
         env:
           GH_TOKEN: ${{ github.token }}
           CATCH_UP: ${{ github.event.schedule == '37 * * * *' }}
@@ -58,4 +62,13 @@ jobs:
             fi
           fi
           git push origin "$SHA:refs/heads/production"
+          echo "moved=true" >> "$GITHUB_OUTPUT"
           echo "production -> $SHA ($(git log -1 --format=%s "$SHA"))"
+
+  # A push made with the workflow token starts no other workflow, so call the
+  # deploy directly. It builds whatever `production` points at.
+  deploy:
+    needs: release
+    if: needs.release.outputs.moved == 'true'
+    uses: ./.github/workflows/deploy-production.yml
+    secrets: inherit

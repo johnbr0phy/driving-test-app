@@ -152,7 +152,10 @@ landing, data file with per-category pools, test and set IDs, state code, pass p
 per-test counts, source outline, build command, hub group, theme and mascot. Never add exam
 details to CLAUDE.md.
 
-## 11. Screenshots
+## 11. Screenshots (only for a landing with no try card)
+Skip this step for a normal exam (John, 2026-12-04). A landing that imports its bank shows the
+playable "Try one now" card, and `ExamLandingHeroClient` hides the screenshots whenever that card
+shows. Take them only for a landing with `tryQuestion={false}` or no bank import:
 ```bash
 npm run build && PORT=3123 npm start &
 node .claude/skills/exam-bank/scripts/shoot_landing.js http://localhost:3123 public/landing <id>:<slug>:<idBase+1>

@@ -80,7 +80,7 @@ Q = [
      "NHTSA DOT HS 811 575"),
     ("Why do crews approach a crashed electric car from its sides?",
      "Out of its travel path",
-     ["Its doors open by themselves", "Its sides hold no battery", "Its lights blind"],
+     ["Its doors open by themselves", "Its sides hold no battery", "Its lights may blind"],
      "NHTSA says to approach from the sides and stay out of the vehicle's potential travel path.",
      "NHTSA DOT HS 811 575"),
     ("After turning off a crashed electric car, how far away should the key fob be moved?",

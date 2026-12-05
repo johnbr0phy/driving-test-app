@@ -149,6 +149,19 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   failures: https://stacks.cdc.gov/view/cdc/11415 (fetched 2026-12-04). Time to truss failure is
   unpredictable; steel trusses also fail; open concealed spaces quickly; track burn time;
   continuous feedback to the IC; defensive strategy once truss burning is identified.
+- NIOSH update, Preventing injuries and deaths of fire fighters from structural collapse (1999):
+  https://archive.cdc.gov/www_cdc_gov/niosh/updates/strucoll.html (fetched 2026-12-04). Zone off
+  areas around parapet walls; inside and outside teams in radio contact; prearranged evacuation
+  signal or tone; ongoing collapse risk assessment.
+- UL FSRI, Understanding and Fighting Basement Fires:
+  https://fsri.org/research/understanding-and-fighting-basement-fires (fetched 2026-12-04). Stay
+  out of the stairway exhaust; exterior water through windows and doors may be most effective;
+  floor sounding of little value with lightweight floors; venting without water grows the fire.
+- UL FSRI, Study of Coordinated Fire Attack Utilizing Acquired Structures:
+  https://fsri.org/research/study-coordinated-fire-attack-utilizing-acquired-structures
+  (fetched 2026-12-04). Venting timed with the start of suppression; opening the apartment door
+  sends heat and CO into the stairwell; door control, PPV and hydraulic ventilation limit
+  stairwell flow.
 - Fire protection glossary hosted by the Nevada State Fire Marshal:
   https://fire.nv.gov/uploadedFiles/firenvgov/content/bureaus/FST/Glossary.pdf (fetched
   2026-12-04). Construction Types I to V; point and area of origin; wet, dry, deluge and

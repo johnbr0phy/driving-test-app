@@ -1,11 +1,16 @@
 # Fast builder card: one v1 exam
 
-You build ONE exam's research, bank and spec. Scripts do the wiring; you write no app code.
+You build ONE exam's research, fact sheet, bank and spec. Scripts do the wiring; you write no app
+code. The order is fixed: research, then the fact sheet, then (after the fact gate) the questions.
+Questions are written only from approved facts. That one rule removes the failures that cost the
+Dec 4 2026 run three fix passes per bank (see `tools/fastbuild/WORKFLOW.md`, "Why it is built
+this way").
 This card replaces reading the exam-bank skill, wiring.md and tools/next100/BRIEF.md: the rules
 below are the ones that need judgement, and the checks enforce the rest.
 
 ## You write ONLY these files
 - `tools/next100/<id>/sources.md`
+- `tools/next100/<id>/facts.py` (the fact sheet, section 2)
 - `tools/next100/<id>/spec.json` (fields: `tools/fastbuild/SPEC.md`; copy the shape of `tools/fastbuild/example.spec.json`)
 - `tools/next100/<id>/q_<segment>.py`, one per category
 - the bank file named in the spec (written by `build_bank.py`, never by hand)
@@ -25,21 +30,66 @@ Never edit shared files, never run git, npm install, next build or the scaffolde
   not be confirmed; what was left out.
 - **If no official outline, handbook or primary law can be fetched, stop and return
   `failed: <why>`.** A bank from guides is worse than no bank.
+- **Same exam under another name.** Before writing anything, check whether the owner's exam for
+  this licence or category is the same paper as an exam Tigertest already has (the same question
+  list, as Italy's patente A and B share one list). If it is, stop and return
+  `failed: duplicate: <existing id>`. The duplicate script only matches names and searches.
+- **Copies of official documents** (a handbook hosted by a training provider) count only when
+  they are the owner's document word for word; record the owner, issue and date beside the URL.
+- **One jurisdiction at a time.** A national course with state rules tests the national content.
+  A state figure goes in only with the state named in the stem, and only when that state's
+  course teaches it.
 
-## 2. Spec
+## 2. Fact sheet: `facts.py` (before any question)
+```python
+FACTS = [
+    ("F001", "CPR", "number", "Adult chest compressions are 5 to 6 cm deep.", "RCUK 2025 adult BLS"),
+]
+```
+Fields: id, the category's segment, type (number, sequence, role, rule, condition, sign,
+definition), the fact as one plain sentence, and its source tag. Write at least 60% as many facts
+per category as the category's pool (each fact carries at most two questions). Definitions are
+at most 30%: test what people do, not what words mean. Mix the types.
+
+**The level test.** Every fact must pass all five, or it is not on the sheet:
+1. **A trained candidate knows it and an untrained adult would get it wrong.** If the sensible,
+   safe or compliant answer is the fact ("they must be trained", "as soon as possible", "follow
+   workplace policy", "call for help"), it tests nothing. Look for the number, the distance, the
+   time, the order of steps, who does what, which rule fits which case.
+2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
+   unit number, a course code, an accreditation date or a document's history.
+3. **It is at the candidate's level.** A course for workers tests what the worker does, not
+   figures for planners, designers or approvers (notice periods, traffic-volume thresholds,
+   approval lead times, equipment specs).
+4. **It is the field's settled rule, not one study's result** (which room saw no regrowth, what
+   share of patients were tradespeople).
+5. **It is stable and single-valued.** Facts that change (cloud limits, product defaults) are
+   checked against the current official page and dated. Facts that vary by maker, state or
+   source are left out or carry the source in the fact ("NHTSA: up to 5 minutes").
+
+Then run `python3 -I tools/fastbuild/check_facts.py tools/next100/<id>` until it passes, and stop.
+The workflow's fact gate (a fresh reader) checks the sheet against the level test and returns the
+facts to cut or replace. Write questions only after the gate passes. Running without the
+workflow, read your sheet once against the level test with each fact's subject covered: any fact
+you could guess from common sense goes.
+
+## 3. Spec
 Categories from the official outline, per-test counts scaled to 50 (largest remainder), pool 4x.
 Format facts (count, time, pass mark, booking, retakes) go in `facts`, `landing` and FAQs, never
 in questions. Landing copy: say what Tigertest adds; never claim everything is free, never
 guarantee a pass, never state a fee or figure not from the owner.
 
-## 3. Questions: `q_<segment>.py`
+## 4. Questions: `q_<segment>.py`, from the fact sheet only
 ```python
 Q = [
-    ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Why the key is right. Why the tempting wrong one is wrong.", "HSE L74 para 81"),
+    ("Stem ending in a question mark?", "key", ["wrong 1", "wrong 2", "wrong 3"], "Why the key is right. Why the tempting wrong one is wrong.", "F012 HSE L74 para 81"),
 ]
 CHECKS = [(24 / 6, 4)]  # optional: recompute every calculated key
 ```
-The fifth field is the source tag: the sources.md section, document and paragraph the key rests on.
+The fifth field is the source tag: the fact id first, then the sources.md section, document and
+paragraph the key rests on. Every key is one approved fact; a question with no fact behind it
+does not go in. The wrong options come from the same sheet where possible: the neighbouring
+number, the step before or after, the rule for the other case, the other role's duty.
 A key you cannot tag from a document you read does not go in the bank: drop it or read the source.
 Never answer from memory (a bake-off Sonnet build keyed medial and lateral backwards from memory).
 The builder puts the key in slot i % 4, so letters balance themselves. Write the key FIRST, short,
@@ -84,27 +134,10 @@ then three wrong options of the same shape and length.
   - a distractor is a joke or plainly absurd ("nothing at all", "the client pays extra").
   Make at least two wrong options as reasonable-sounding as the key: a defensible but wrong
   rule, the right move with the wrong condition, a hedge with the wrong scope.
-- **No common-sense keys** (Dec 4 2026: autraffic, auasbestos and ukefaw failed the options-only
-  review twice; rewriting wrong options alone did not fix it). If an untrained adult would pick
-  the key as the sensible, safe or compliant answer ("they must be trained", "as soon as
-  possible", "follow workplace policy", "adjust to site requirements", "call for help"), the item
-  tests nothing: replace it with a specific fact from the source (a number, a distance, a time,
-  the order of steps, who does what, which rule applies to which case). Safety, first aid and
-  awareness-course exams need this most. The specific fact must be one the worker uses on the
-  job. A regulation, clause or part number, a unit or course code, or an accreditation date is
-  trivia, not a replacement (Dec 4 2026: the auasbestos second pass swapped platitudes for
-  regulation numbers and course codes). It must also be at the candidate's level: a course for
-  workers tests what the worker does, not figures for planners, designers or approvers (notice
-  periods, traffic-volume thresholds, approval lead times, equipment specs). The autraffic second
-  pass swapped platitudes for WA and Queensland planner figures, and a blind reader then agreed
-  on only 157 of 200 (Dec 4 2026). Results from one research study (which room saw no
-  regrowth, what share of patients were tradespeople) are trivia too (ffii and auasbestos,
-  Dec 4 2026).
-- **Facts that change** (cloud limits, product defaults, service names): check each against the
-  current official doc page and date it in sources.md; do not key what you remember (Dec 4 2026:
-  regional NAT gateways and gp3 IOPS had moved on).
-- **Facts that vary** by maker, state or provider: leave them out, or name the source in the stem
-  ("According to NHTSA..."). Same when sources give different years or numbers.
+- **No common-sense keys, no trivia**: the fact sheet's level test (section 2) already removed
+  them. When you fix or replace an item later, the replacement comes from the approved sheet,
+  never from a new fact you made up at fix time (Dec 4 2026: improvised replacements turned
+  common-sense keys into regulation numbers and planner figures).
 - **Stem and options ask for the same kind of thing**: a stem asking for a job gets jobs as
   options, not objects; "per session" stems do not get "a day" options.
 - **Every question its own options.** No option set shared between questions (no "families").
@@ -114,7 +147,7 @@ then three wrong options of the same shape and length.
 - No near-duplicate stems; no question twice. Explanations 1 to 3 sentences, cite standards by
   name, not paragraph number, unless checked.
 
-## 4. Check as you go
+## 5. Check as you go
 After writing each category, reread only its option lists, stems covered. Any item where you
 can still spot the key (one of the giveaway shapes above) gets rewritten before you move on.
 Then run:
@@ -124,15 +157,14 @@ python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
 WARN lines are bank-wide statistics, noisy on one category: fix them if cheap. When all
 categories are written:
 ```bash
-python3 -I tools/fastbuild/check_bank.py tools/next100/<id>
+python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts
 ```
 Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors.
 
 Before handing off, read each category's options with the stems covered. If you can pick the key
 from the options alone (it is the only true-sounding, safe, professional or complete one) in more
-than 3 items of 5, rewrite that category's wrong options as plausible errors. On the Dec 4 2026 run
-four of eight banks failed the options-only review this way, and the fix pass rewrote 72 to 158
-items per bank (John, 2026-12-04). Then make the reviewer files (the reviewers never see the bank):
+than 3 items of 5, rewrite that category's wrong options as plausible errors. Then make the
+reviewer files (the reviewers never see the bank):
 ```bash
 python3 -I tools/blind_answers.py make <bankFile> /tmp/fastbuild/<id>/blind
 python3 -I tools/options_only.py make <bankFile> /tmp/fastbuild/<id>/opts
@@ -149,7 +181,7 @@ that language from the start. It is not a translation of an English bank.
   the way the real paper does (German "Sie"), with correct spelling: umlauts, ß, accents and the
   language's own quotation and decimal style ("6,5 mm", "1.000 J"). The q files are UTF-8; type
   the characters, never escape or strip them.
-- **Every rule in section 3 still holds** in that language: key first and short, no "all of the
+- **Every rule in sections 2 and 4 still holds** in that language: key first and short, no "all of the
   above" in any language ("Alle Antworten sind richtig", "toutes les réponses"), no option that
   points at another by letter or position, no answer patterns, plain words a learner there reads
   at once. The validator scales length limits per language (German options may run about 30%
@@ -165,7 +197,11 @@ that language from the start. It is not a translation of an English bank.
   free"), no pass guarantee, no fee or figure that is not from the owner, brand written
   "Tigertest".
 - `check_bank.py` reads `language` from the spec and checks the bank in that language; nothing
-  else changes in section 4.
+  else changes in section 5.
 
 ## Return
-`built: <id>` with the bank path, ALL PASS, and the two review dirs; or `failed: <id>: <why>`.
+Two stops, because the fact gate sits between them:
+- After section 2: `facts: <id>` with the fact count per category and check_facts PASS; or
+  `failed: <id>: <why>` (no official source, duplicate).
+- After section 5: `built: <id>` with the bank path, ALL PASS (with `--require-facts`) and the
+  two review dirs; or `failed: <id>: <why>`.

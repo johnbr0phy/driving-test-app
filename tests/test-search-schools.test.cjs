@@ -8,7 +8,7 @@ const { HSPT_SCHOOLS } = require("../lib/hsptSchools.ts");
 
 // Schools that use the HSPT: typing one finds the HSPT (tools/hspt-schools).
 test("a school that uses the HSPT leads with the HSPT", () => {
-  for (const q of ["bishop gorman", "Bishop Gorman High School", "bishop gorm", "st ignatius", "saint ignatius college prep", "st marys high school phoenix"]) {
+  for (const q of ["bishop gorman", "Bishop Gorman High School", "bishop gorm", "st ignatius", "saint ignatius college prep", "st marys high school phoenix", "loyola academy", "st xavier cincinnati", "archbishop moeller"]) {
     const top = searchAllTests(q, "US").hits[0];
     assert.equal(top?.test.id, "hspt", q);
     assert.match(top.title, /^HSPT for /, q);

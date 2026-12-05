@@ -359,10 +359,10 @@ function familySearch(q: string, families: TestCatalogEntry[]): SearchResult | n
 // be half typed) and every other word is in its name, city or state.
 const SCHOOL_STOP = new Set([
   "high", "school", "hs", "catholic", "the", "of", "and", "secondary", "college", "preparatory", "prep", "academy", "institute",
-  "memorial", "hspt", "placement", "entrance", "admission", "admissions", "test", "tests", "exam", "exams", "practice", "for",
+  "memorial", "archbishop", "bishop", "cardinal", "father", "hspt", "placement", "entrance", "admission", "admissions", "test", "tests", "exam", "exams", "practice", "for",
 ]);
 /** Words that say the visitor means a school, so even a one-word school name ("cathedral") leads. */
-const SCHOOL_WORDS = new Set(["high", "school", "hs", "catholic", "hspt", "placement", "entrance", "admission", "admissions", "prep", "academy"]);
+const SCHOOL_WORDS = new Set(["high", "school", "hs", "catholic", "archbishop", "bishop", "cardinal", "father", "hspt", "placement", "entrance", "admission", "admissions", "prep", "academy"]);
 
 // "Mary's", "marys" and "mary" are one word here: a final s is dropped from both sides.
 const schoolWords = (s: string) =>

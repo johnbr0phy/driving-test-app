@@ -58,6 +58,8 @@ export const TIGER_EXAM_IDS = [
   "itlanguage",
   // Reviewed EU citizenship and practitioner mascots: five complete sets for six exams.
   "semedb", "dkindfoed", "grcitizen", "rorezid", "deheilpr",
+  // Dedicated compliance, Hong Kong property and life insurance, and Singapore health insurance.
+  "cams", "hkeaqe", "hkiiqe3", "sghi",
 ] as const;
 
 export type TigerExpression = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
@@ -85,7 +87,6 @@ const BORROWED_SETS: Record<string, string> = {
   faafoi: "faapvt",
   cpp: "cpafar",
   cacsc1: "sie",
-  cams: "cpafar",
   desbf: "boating",
   rydayskip: "boating",
   asa101: "boating",
@@ -98,9 +99,6 @@ const BORROWED_SETS: Record<string, string> = {
   caccw: "security",
   txltc: "security",
   ahip: "insurance",
-  hkeaqe: "realestate",
-  hkiiqe3: "insurance",
-  sghi: "insurance",
   series3: "series7",
   series79: "series7",
   nscacscs: "nasm",

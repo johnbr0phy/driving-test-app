@@ -9049,6 +9049,20 @@
     --brand-gradient-to: 108 40% 96%;
   }
 
+  /* Asbestos awareness theme (Australia): dark hazard-tape olive, hue 57 */
+  [data-theme="auasbestos"] {
+    --brand: 57 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 57 40% 96%;
+    --brand-hover: 57 55% 6%;
+    --brand-dark: 57 55% 5%;
+    --brand-darker: 57 50% 4%;
+    --brand-muted: 57 30% 68%;
+    --brand-border: 57 30% 80%;
+    --brand-border-light: 57 25% 90%;
+    --brand-gradient-to: 47 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9095,6 +9109,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="auasbestos"] {
+    --brand: 57 55% 31.4%;
+    --brand-hover: 57 55% 23.4%;
+    --brand-light: 57 40% 13%;
+    --brand-gradient-to: 47 40% 11%;
+    --brand-border-light: 57 25% 24%;
+    --brand-border: 57 30% 34%;
+    --brand-muted: 57 30% 45%;
+    --brand-dark: 57 55% 65%;
+    --brand-darker: 57 50% 78%;
   }
 
   .dark [data-theme="ukefaw"] {

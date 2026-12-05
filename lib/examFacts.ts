@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  auasbestos: {
+    answer:
+      "The Course in Asbestos Awareness (now 11084NAT, earlier 10314NAT and 10675NAT) is a short nationally accredited course owned by WorkSafe ACT. The Canberra Institute of Technology runs it as four hours face to face. It is competency-based: the RTO's trainer assesses you, and no national question count or pass mark is published. The ACT requires it for declared trades; elsewhere the model WHS Regulations require training for workers who may do asbestos-related work.",
+    rows: [
+      { label: "Course code", value: "11084NAT (replaced 10675NAT and 10314NAT)" },
+      { label: "Length", value: "About 4 hours face to face (CIT)" },
+      { label: "Assessment", value: "Competency-based, set by the RTO" },
+      { label: "Evidence", value: "Statement of attainment" },
+    ],
+    basedOn: "WorkSafe ACT asbestos awareness training page, CIT course SA-TS90 and the Safe Work Australia asbestos codes of practice, checked December 2026",
+    source: { name: "WorkSafe ACT: asbestos awareness training", url: "https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/dangerous-goods-and-hazardous-substances/asbestos/asbestos-awareness-training" },
+  },
   ukefaw: {
     answer:
       "Emergency First Aid at Work (EFAW) is the one-day workplace first aid course set out in HSE's guidance L74, usually certified as the Level 3 Award in Emergency First Aid at Work. HSE says EFAW courses involve at least six hours of training over a minimum of one day, and the certificate lasts three years. Candidates pass observed practical tasks and a short multiple-choice theory paper set by their awarding body.",

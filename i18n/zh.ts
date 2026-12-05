@@ -241,6 +241,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    auasbestosHealth: "Asbestos & Your Health",
+    auasbestosPresence: "Types, Uses & Where Asbestos Is Found",
+    auasbestosDuties: "WHS Duties, Training & Licences",
+    auasbestosRegister: "Asbestos Register, Plan & Labels",
+    auasbestosSafeWork: "Control Measures & Safe Work Methods",
+    auasbestosPpe: "PPE, Respirators & Decontamination",
+    auasbestosMonitoring: "Exposure Limits & Health Monitoring",
+    auasbestosRelease: "Accidental Release, Waste & Clearance",
     ukefawRole: "The First Aider's Role",
     ukefawAssess: "Assessing an Incident",
     ukefawCpr: "CPR & AED",

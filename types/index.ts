@@ -4627,6 +4627,9 @@ export interface Question {
   questionId: string;
   /** Original source ID retained when a state bank imports or adapts a question. */
   sourceQuestionId?: string;
+  /** State variant pool item: used by the short tests and training, never on
+   *  the full-length form (test 1). See tools/build_state_variant.py. */
+  practiceOnly?: boolean;
   category: QuestionCategory;
   question: string;
   optionA: string;

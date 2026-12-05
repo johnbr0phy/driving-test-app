@@ -15,9 +15,9 @@ function shuffle<T>(array: T[]): T[] {
 }
 
 /** Questions for one category, sorted by questionId for determinism. */
-function getCategoryQuestions(exam: ExamConfig, category: string, language?: Language): Question[] {
+function getCategoryQuestions(exam: ExamConfig, category: string, language?: Language, formOnly = false): Question[] {
   return getExamQuestions(exam.id, language)
-    .filter((q) => q.category === category)
+    .filter((q) => q.category === category && !(formOnly && q.practiceOnly))
     .sort((a, b) => a.questionId.localeCompare(b.questionId));
 }
 
@@ -37,7 +37,8 @@ function stateLawQuestion(q: Question): boolean {
   return q.sourceQuestionId === q.questionId || !!q.sourceQuestionId?.startsWith(`RE-${q.state}-`);
 }
 
-/** Deal each source and topic across the short forms. Keeping the deal
+/** Deal each source and topic of the state's whole pool (the full-length
+ * form plus any practiceOnly items) across the short forms. Keeping the deal
  * running across groups balances each form's length and share of state law. */
 function statePracticeQuestions(exam: ExamConfig, index: number, count: number, language?: Language): Question[] {
   const bank = [...getExamQuestions(exam.id, language)].sort((a, b) =>
@@ -57,9 +58,11 @@ export function examTestQuestions(exam: ExamConfig, testNumber: number, language
     return statePracticeQuestions(exam, testNumber - exam.testCount - 1, exam.statePracticeCount, language);
   }
   if (isMockTest(exam, testNumber)) return mockQuestions(exam, testNumber - exam.testCount, language);
+  // A state's full-length form leaves out its practice-only pool items.
+  const formOnly = !!exam.statePracticeCount;
   const questions: Question[] = [];
   for (const [category, perTest] of Object.entries(exam.blueprint)) {
-    const pool = getCategoryQuestions(exam, category, language);
+    const pool = getCategoryQuestions(exam, category, language, formOnly);
     const start = (testNumber - 1) * perTest;
     questions.push(...pool.slice(start, start + perTest));
   }

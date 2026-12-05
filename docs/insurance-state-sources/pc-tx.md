@@ -96,3 +96,27 @@ Auto financial responsibility minimums (30/60/25, Transportation Code 601.072) w
 | PCTX-TXMKT-002 | TIC 462.004(5), 462.201, 462.251; 981.101(b) |
 
 No fact rests on a secondary source.
+
+## Practice pool (2026-12-05)
+
+The bank is now the full-length form above plus 83 practice-only national items (`pool` in pc-tx-national.json, built with "practiceOnly": true by tools/build_state_variant.py). They are dealt across the short tests and appear in training, never on the full-length form. Every national item not already on the form or excluded was checked against Texas law on 2026-12-05; sources read that day:
+
+- https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124401.pdf
+- https://tcss.legis.texas.gov/resources/IN/htm/IN.1952.htm
+- https://tcss.legis.texas.gov/resources/IN/htm/IN.1954.htm
+- https://www.tdi.texas.gov/Bulletins/2005/b-0005-05.html
+
+Excluded at this check:
+
+- PC-AUTO-012: ISO PAP three-year Part B medical payments window; Texas personal auto policies are individually filed insurer forms (TDI B-0005-05) and TIC 1952.161 leaves medical payments as prescribed by the commissioner, so the figure is unverified for Texas.
+- PC-AUTO-013: Part B pedestrian coverage is a form-specific ISO PAP detail; Texas Part B combines medical payments and PIP on individually filed forms (TDI B-0005-05), so unverified for Texas.
+- PC-AUTO-028: ISO PAP policy territory (no Mexico); Texas personal auto forms are individually filed (TDI B-0005-05) and Mexico coverage terms vary, so unverified for Texas.
+- PC-AUTO-032: ISO 10,000 lb GVW PAP eligibility rule; Texas eligibility follows each insurer's filed rules and forms (TDI B-0005-05), unverified for Texas.
+- PC-COM-028: Filed versus nonfiled inland marine classes are a national ISO/AAIS filing concept; Texas filing treatment of inland marine classes was not verified, unverified for Texas.
+- PC-HO-025: Stem is not framed as ISO and the one-to-four-family eligibility rule is an ISO manual rule; Texas insurers file their own homeowners forms and rules, unverified for Texas.
+- PC-LIA-017: The 100/500/100 employers liability basic limits are an NCCI manual figure; the Texas workers compensation manual limits were not verified, unverified for Texas.
+
+Reworded for Texas (key unchanged):
+
+- PC-AUTO-016: optionA, explanation (https://tcss.legis.texas.gov/resources/IN/htm/IN.1952.htm)
+- PC-AUTO-035: explanation (https://tcss.legis.texas.gov/resources/IN/htm/IN.1954.htm)

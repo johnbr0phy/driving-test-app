@@ -95,3 +95,21 @@ URL pattern: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Stat
 
 ## Facts resting on secondary sources
 None of the item keys. The only secondary source is the Insurance Journal article confirming the 2026 PIP repeal bills failed.
+
+## Practice pool (2026-12-05)
+
+The bank is now the full-length form above plus 99 practice-only national items (`pool` in pc-fl-national.json, built with "practiceOnly": true by tools/build_state_variant.py). They are dealt across the short tests and appear in training, never on the full-length form. Every national item not already on the form or excluded was checked against Florida law on 2026-12-05; sources read that day:
+
+- http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.701.html
+- http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.7011.html
+- http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.706.html
+- http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.748.html
+
+Excluded at this check:
+
+- PC-HO-027: Keys an ISO 80 percent insurance-to-value calculation paying $37,500; Florida s. 627.7011(3)(a) requires homeowners insurers to pay at least actual cash value first and the rest as repairs are done, and s. 627.701(1) allows coinsurance-type provisions only with a stamped coinsurance contract, so the keyed payout is unverified for Florida.
+
+Reworded for Florida (key unchanged):
+
+- PC-HO-028: explanation (http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.7011.html)
+- PC-HO-033: explanation (http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.706.html)

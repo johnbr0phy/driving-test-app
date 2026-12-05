@@ -17,6 +17,7 @@
  */
 
 import TRAINING_PARTS from "./trainingParts.json";
+import EXAM_BANK_SIZES from "./examBankSizes.json";
 import type { Language } from "@/i18n";
 import foodhandlerEs from "./examTranslations/foodhandler.es.json";
 import foodhandlerVi from "./examTranslations/foodhandler.vi.json";
@@ -100,7 +101,8 @@ export interface ExamConfig {
   /** Icon key for the catalog, menus and TestIcon. */
   icon: "truck" | "bike" | "flag" | "plane" | "radio" | "thermometer" | "heart" | "pill" | "syringe" | "stethoscope" | "activity" | "tooth" | "siren" | "utensils" | "house" | "umbrella" | "stamp" | "graduation" | "cloud" | "cpu" | "chef" | "sailboat" | "target" | "lock" | "book" | "medal" | "bandage" | "hardhat" | "forklift" | "wine" | "pencil" | "badge" | "lifebuoy" | "building" | "microscope" | "scissors" | "shield" | "sparkles" | "paw" | "calculator" | "car" | "bus";
   testCount: number;
-  /** Short mixed forms sharing the reviewed state bank with its original full-length test. */
+  /** Short mixed forms dealing the state's whole bank (its original
+   *  full-length form plus any `practiceOnly` pool items) after test 1. */
   statePracticeCount?: number;
   /** Premium as a block of content instead of the last half of the
    *  dashboard (lib/examLocks.ts): practice tests from `test` on, training
@@ -16816,7 +16818,7 @@ const insuranceCA: ExamConfig = {
 const pncTX: ExamConfig = {
   id: "pnc-tx",
   variantOf: "pnc",
-  statePracticeCount: 3,
+  statePracticeCount: 4,
   jurisdiction: { code: "TX", name: "Texas" },
   stateCode: "PNC_TX",
   idBase: 4300,
@@ -16832,7 +16834,9 @@ const pncTX: ExamConfig = {
   questionsPerTest: 130,
   passPct: 70,
   // 100 general and 30 Texas items, the scored counts in the Pearson VUE
-  // Texas content outline (#124401, effective Sept 1, 2026).
+  // Texas content outline (#124401, effective Sept 1, 2026). The bank adds 83
+  // practice-only national items vetted for Texas (213 in all), dealt across
+  // the four short tests; the blueprint is the full-length form only.
   blueprint: {
     pcGeneral: 44,
     pcPolicy: 26,
@@ -16843,16 +16847,16 @@ const pncTX: ExamConfig = {
     pcOther: 7,
   },
   trainingSets: [
-    { setNumber: 1, id: 4301, name: "Basics, Underwriting & Policy Provisions", categories: ["pcGeneral", "pcPolicy"], size: 70, weightLabel: "54% of the practice exam", partNames: ["Risk, Contracts & Agency Basics", "Texas Law & Policy Provisions"] },
-    { setNumber: 2, id: 4302, name: "Dwelling & Homeowners", categories: ["pcHomeowners"], size: 18, weightLabel: "14% of the practice exam" },
-    { setNumber: 3, id: 4303, name: "Personal Auto", categories: ["pcAuto"], size: 14, weightLabel: "11% of the practice exam" },
-    { setNumber: 4, id: 4304, name: "Commercial Lines & Other Coverages", categories: ["pcCommercial", "pcLiability", "pcOther"], size: 28, weightLabel: "22% of the practice exam" },
+    { setNumber: 1, id: 4301, name: "Basics, Underwriting & Policy Provisions", categories: ["pcGeneral", "pcPolicy"], size: 72, weightLabel: "54% of the practice exam", partNames: ["Risk, Contracts & Agency Basics", "Texas Law & Policy Provisions"] },
+    { setNumber: 2, id: 4302, name: "Dwelling & Homeowners", categories: ["pcHomeowners"], size: 39, weightLabel: "14% of the practice exam" },
+    { setNumber: 3, id: 4303, name: "Personal Auto", categories: ["pcAuto"], size: 29, weightLabel: "11% of the practice exam" },
+    { setNumber: 4, id: 4304, name: "Commercial Lines & Other Coverages", categories: ["pcCommercial", "pcLiability", "pcOther"], size: 73, weightLabel: "22% of the practice exam", partNames: ["Commercial Property & BOP", "Liability, Workers Comp & Other Coverages"] },
   ],
   categoryLabels: pnc.categoryLabels,
   copy: {
     guestPrompt: "to save your Texas property & casualty progress and track every question you miss",
     trainingHeading: "Train by content area",
-    trainingSub: "Four sets with 130 source-checked questions for Texas, general topics and Texas law. Missed questions come back until you master them.",
+    trainingSub: "Four sets with 213 source-checked questions for Texas, general topics and Texas law. Missed questions come back until you master them.",
     testsHeading: "Full-length practice exam \u00b7 130 questions, 100 general and 30 Texas",
     heroSubs: [
       "General topics plus Texas rules.",
@@ -16869,7 +16873,7 @@ const pncTX: ExamConfig = {
 const pncFL: ExamConfig = {
   id: "pnc-fl",
   variantOf: "pnc",
-  statePracticeCount: 3,
+  statePracticeCount: 5,
   jurisdiction: { code: "FL", name: "Florida" },
   stateCode: "PNC_FL",
   idBase: 4350,
@@ -16886,6 +16890,8 @@ const pncFL: ExamConfig = {
   passPct: 70,
   // 150 items (the real 2-20 has 160 scored): 96 general knowledge and 54
   // Florida law, weighted to the Pearson VUE Florida outline (Jan 1, 2026).
+  // The bank adds 99 practice-only national items vetted for Florida (249 in
+  // all), dealt across the five short tests; the blueprint is the full form only.
   blueprint: {
     pcGeneral: 47,
     pcPolicy: 22,
@@ -16896,16 +16902,16 @@ const pncFL: ExamConfig = {
     pcOther: 17,
   },
   trainingSets: [
-    { setNumber: 1, id: 4351, name: "Basics, Underwriting & Policy Provisions", categories: ["pcGeneral", "pcPolicy"], size: 69, weightLabel: "46% of the practice exam", partNames: ["Florida Law & Risk Basics", "Contracts, Agency & Policy Provisions"] },
-    { setNumber: 2, id: 4352, name: "Dwelling & Homeowners", categories: ["pcHomeowners"], size: 19, weightLabel: "13% of the practice exam" },
-    { setNumber: 3, id: 4353, name: "Personal Auto", categories: ["pcAuto"], size: 23, weightLabel: "15% of the practice exam" },
-    { setNumber: 4, id: 4354, name: "Commercial Lines & Other Coverages", categories: ["pcCommercial", "pcLiability", "pcOther"], size: 39, weightLabel: "26% of the practice exam" },
+    { setNumber: 1, id: 4351, name: "Basics, Underwriting & Policy Provisions", categories: ["pcGeneral", "pcPolicy"], size: 84, weightLabel: "46% of the practice exam", partNames: ["Florida Law & Risk Basics", "Policy Provisions & Conditions"] },
+    { setNumber: 2, id: 4352, name: "Dwelling & Homeowners", categories: ["pcHomeowners"], size: 41, weightLabel: "13% of the practice exam" },
+    { setNumber: 3, id: 4353, name: "Personal Auto", categories: ["pcAuto"], size: 40, weightLabel: "15% of the practice exam" },
+    { setNumber: 4, id: 4354, name: "Commercial Lines & Other Coverages", categories: ["pcCommercial", "pcLiability", "pcOther"], size: 84, weightLabel: "26% of the practice exam", partNames: ["Commercial Property & Health Provisions", "Liability, Workers Comp & Other Coverages"] },
   ],
   categoryLabels: pnc.categoryLabels,
   copy: {
     guestPrompt: "to save your Florida property & casualty progress and track every question you miss",
     trainingHeading: "Train by content area",
-    trainingSub: "Four sets with 150 source-checked questions for Florida, general topics and Florida law. Missed questions come back until you master them.",
+    trainingSub: "Four sets with 249 source-checked questions for Florida, general topics and Florida law. Missed questions come back until you master them.",
     testsHeading: "Full-length practice exam \u00b7 150 questions weighted to the 2-20 outline",
     heroSubs: [
       "General topics plus Florida law.",
@@ -35957,11 +35963,16 @@ export function examDashboardTestIds(exam: ExamConfig): number[] {
 export const isMockTest = (exam: ExamConfig, testNumber: number) =>
   !!exam.mockExams && testNumber > exam.testCount && testNumber <= examTestTotal(exam);
 
+/** Questions in a state version's whole bank: its full-length form plus any
+ * practice-only pool items (lib/examBankSizes.json, built from the banks). */
+export const statePoolSize = (exam: ExamConfig): number =>
+  (EXAM_BANK_SIZES as Record<string, number>)[exam.id] ?? exam.questionsPerTest;
+
 /** Questions in the full-length form, short state form, or mock at this URL. */
 export function examTestLength(exam: ExamConfig, testNumber: number): number {
   if (exam.statePracticeCount && testNumber > exam.testCount) {
     const index = testNumber - exam.testCount - 1;
-    return Math.floor((exam.questionsPerTest + exam.statePracticeCount - 1 - index) / exam.statePracticeCount);
+    return Math.floor((statePoolSize(exam) + exam.statePracticeCount - 1 - index) / exam.statePracticeCount);
   }
   if (isMockTest(exam, testNumber)) return Object.values(exam.mockExams!.blueprint).reduce((a, b) => a + b, 0);
   return exam.questionsPerTest;

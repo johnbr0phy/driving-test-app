@@ -20,7 +20,7 @@ import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useAuth } from "@/contexts/AuthContext";
 import { useSuggestedState } from "@/components/dashboard/DmvStatePicker";
-import { ExamConfig, examFamilyId, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
+import { ExamConfig, examFamilyId, getExamById, getExamVariant, getExamVariants, statePoolSize } from "@/lib/exams";
 
 /** Stored for any state without its own variant; it stays on the national bank. */
 const OTHER_STATE = "OTHER";
@@ -132,7 +132,7 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
         <span className="font-semibold text-gray-800 dark:text-gray-100">{name}</span>
         {exam.jurisdiction
           ? exam.statePracticeCount
-            ? ` · ${exam.questionsPerTest} questions including ${name} law`
+            ? ` · ${statePoolSize(exam)} questions including ${name} law`
             : ` · every question written from ${name} law`
           : " · national topics only, state law not covered yet"}
       </span>

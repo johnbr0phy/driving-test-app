@@ -53,8 +53,10 @@ test('state exams preserve the full form URL and keep both it and the first prac
   // Notary states are four plain tests with no full-length form (next test).
   for (const exam of EXAM_VARIANTS.filter((e) => e.statePracticeCount)) {
     const routes = getExamRoutes(exam.id);
-    const [full, first, second, third] = routes.testIds;
-    assert.deepEqual(routes.dashboardTestIds, [first, second, third, full], exam.id);
+    // Short tests (3 to 5, more where the state has a practice pool), then the full form.
+    const [full, first, ...rest] = routes.testIds;
+    assert.equal(rest.length + 1, exam.statePracticeCount, exam.id);
+    assert.deepEqual(routes.dashboardTestIds, [first, ...rest, full], exam.id);
     assert.equal(testIdFromParam(routes, '1'), full, exam.id);
     assert.equal(testIdFromParam(routes, full), full, exam.id);
     assert.equal(routes.results(full), `${exam.slug}/test/1/results`, exam.id);

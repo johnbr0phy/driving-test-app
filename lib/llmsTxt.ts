@@ -1,7 +1,7 @@
 import { states } from "@/data/states";
 import { getStateLandingInfo } from "@/data/stateLandingData";
 import { EXAM_COSTS_CHECKED, EXAM_FACTS, examCostRows } from "./examFacts";
-import { EXAMS } from "./exams";
+import { EXAMS, statePoolSize } from "./exams";
 import { TEST_CATALOG, TEST_GROUPS, getCatalogEntry, type TestCatalogEntry } from "./testCatalog";
 import { NON_DRIVING_TESTS, REGIONS, regionHomePath, regionOfTest } from "./region";
 import { SITE_URL } from "@/lib/siteUrl";
@@ -150,7 +150,7 @@ function carryHubSection(): string {
 function stateExamSection(): string {
   const blocks = STATE_FAMILIES.map((family) => {
     const lines = stateVariants(family).map(
-      (v) => `- [${v.jurisdiction!.name} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)}): ${v.questionsPerTest} questions checked against ${v.jurisdiction!.name} law, ${v.statePracticeCount} shorter mixed tests and a full-length practice exam at ${v.passPct}% to pass.`
+      (v) => `- [${v.jurisdiction!.name} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)}): ${statePoolSize(v)} questions checked against ${v.jurisdiction!.name} law, ${v.statePracticeCount} shorter mixed tests and a full-length practice exam of ${v.questionsPerTest} at ${v.passPct}% to pass.`
     );
     return `### ${FAMILY_TERMS[family].title} by state\n\n${lines.join("\n")}`;
   });

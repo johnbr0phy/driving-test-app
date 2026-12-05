@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { ExamConfig, examTestLength, getExamById } from "@/lib/exams";
+import { ExamConfig, examTestLength, getExamById, statePoolSize } from "@/lib/exams";
 import { examOffers } from "@/lib/examSeo";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
 import { STATE_EXAM_LANDINGS_UPDATED_AT } from "@/lib/seoDates";
@@ -38,9 +38,12 @@ function pageCopy(variant: ExamConfig) {
   const sizes = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(lengths);
   const stateOnly = STATE_ONLY_FAMILIES.has(family);
   const bankSize = variant.testCount * variant.questionsPerTest;
+  // Practice questions in the state's whole pool: the full-length form plus
+  // any national items vetted for the state's short tests and training.
+  const poolSize = statePoolSize(variant);
   const description = stateOnly
     ? `${bankSize} ${state} ${terms.exam} practice questions with explanations, written from ${state}'s own notary law and weighted like the state exam. Free to start, no account needed.`
-    : `${variant.questionsPerTest} ${state} ${terms.exam} practice questions with explanations, checked against ${state} law and weighted like the state exam. Free to start, no account needed.`;
+    : `${poolSize} ${state} ${terms.exam} practice questions with explanations, checked against ${state} law and weighted like the state exam. Free to start, no account needed.`;
   const familyName = getExamById(family)!.name;
   const faqs = stateOnly
     ? [
@@ -68,7 +71,9 @@ function pageCopy(variant: ExamConfig) {
     : [
     {
       q: `How many questions are in the ${state} practice exam?`,
-      a: `The full-length exam has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. Each mixes national topics with ${state} law.`,
+      a: poolSize > variant.questionsPerTest
+        ? `${poolSize} questions in all. The ${lengths.length} shorter practice tests use every one of them, in groups of ${sizes}, each mixing national topics with ${state} law. The full-length exam then has ${variant.questionsPerTest} questions in the state exam's proportions.`
+        : `The full-length exam has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. Each mixes national topics with ${state} law.`,
     },
     {
       q: `What score do I need on the ${state} practice exam?`,
@@ -87,7 +92,7 @@ function pageCopy(variant: ExamConfig) {
       a: `Tigertest has ${stateVariants(family).length} state versions of this exam. For any other state, use the national practice, which covers the general portion that is the same wherever you test.`,
     },
   ];
-  return { family, terms, state, title, description, faqs, stateOnly, bankSize };
+  return { family, terms, state, title, description, faqs, stateOnly, bankSize, poolSize };
 }
 
 export function stateLandingMetadata(variant: ExamConfig): Metadata {
@@ -105,7 +110,7 @@ export function stateLandingMetadata(variant: ExamConfig): Metadata {
 }
 
 export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shots: { mobile: string; desktop: string } }) {
-  const { family, terms, state, title, description, faqs, stateOnly, bankSize } = pageCopy(variant);
+  const { family, terms, state, title, description, faqs, stateOnly, bankSize, poolSize } = pageCopy(variant);
   const familyExam = getExamById(family)!;
   const path = stateLandingPath(variant);
   const url = `${SITE_URL}${path}`;
@@ -169,7 +174,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             subtitle={
               stateOnly
                 ? `${bankSize} questions written from ${state} notary law and weighted like the state exam. Free to start, no account needed.`
-                : `${variant.questionsPerTest} questions checked against ${state} law and weighted like the state exam. Free to start, no account needed.`
+                : `${poolSize} questions checked against ${state} law and weighted like the state exam. Free to start, no account needed.`
             }
             shots={shots}
             // A question on this state's own law, from the state version's free sets.
@@ -310,7 +315,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             Ready for the {state} {terms.exam}?
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">
-            Start for free. No account required. {stateOnly ? bankSize : variant.questionsPerTest} questions{" "}
+            Start for free. No account required. {stateOnly ? bankSize : poolSize} questions{" "}
             {stateOnly ? `written from ${state} notary law` : `checked against ${state} law`}.
           </p>
           <ExamLandingCTA dashboardHref={dashboardHref} />

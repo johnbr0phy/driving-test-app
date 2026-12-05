@@ -18,12 +18,12 @@ const statePractice = [
   {
     name: "Texas",
     href: "/property-casualty-insurance-practice-test/texas",
-    body: "130 source-checked questions on the Pearson VUE Texas outline: 100 general and 30 Texas questions, including TWIA, the FAIR Plan and PIP.",
+    body: "213 source-checked questions on the Pearson VUE Texas outline, in four shorter tests and a 130-question full-length exam (100 general, 30 Texas), including TWIA, the FAIR Plan and PIP.",
   },
   {
     name: "Florida",
     href: "/property-casualty-insurance-practice-test/florida",
-    body: "150 questions weighted to the 2-20 general lines outline: general knowledge plus Florida law, PIP, hurricane rules and Citizens.",
+    body: "249 questions on the 2-20 general lines outline, in five shorter tests and a 150-question full-length exam: general knowledge plus Florida law, PIP, hurricane rules and Citizens.",
   },
   {
     name: "California",
@@ -150,7 +150,7 @@ const jsonLd = {
           name: "Does this cover my state's exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Three shorter tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every state's exam; the state portion (license law, cancellation notice periods, minimum auto limits, financial responsibility rules) is separate.",
+            text: "Shorter mixed tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every state's exam; the state portion (license law, cancellation notice periods, minimum auto limits, financial responsibility rules) is separate.",
           },
         },
         {
@@ -256,7 +256,7 @@ export default function PncLandingPage() {
           State Practice: 13 States
         </h2>
         <p className="text-lg text-gray-600 dark:text-gray-300 text-center max-w-2xl mx-auto mb-10">
-          In each state, three shorter tests and a full-length exam cover national topics and state insurance law. Progress is saved separately for each state.
+          In each state, shorter mixed tests and a full-length exam cover national topics and state insurance law. Progress is saved separately for each state.
         </p>
         <div className="grid md:grid-cols-3 gap-6">
           {statePractice.map((s) => (
@@ -377,7 +377,7 @@ export default function PncLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does this cover my state&apos;s exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Three shorter tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every state&apos;s exam; the state portion (license law, cancellation notice periods, minimum auto limits, financial responsibility rules) is separate.
+              Shorter mixed tests and a full-length exam cover national topics and state law in these states: California, Florida, Georgia, Illinois, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas, Virginia and Washington. For other states, the 200-question bank covers the general portion shared by every state&apos;s exam; the state portion (license law, cancellation notice periods, minimum auto limits, financial responsibility rules) is separate.
             </p>
           </div>
           <div>

@@ -59,7 +59,7 @@ Q = [
      "NIST thermal imaging project page"),
     ("At a gas cylinder or foam station, when is the thermal imager used?",
      "Before the team advances",
-     ["After the valve is shut", "Once the fire is knocked down", "After the first water hits"],
+     ["After the valve is shut", "Once it is knocked down", "After water first hits"],
      "The PA stations have the crew identify a safe haven and use the imager to check heat before advancing.",
      "PA stations B and C"),
 ]

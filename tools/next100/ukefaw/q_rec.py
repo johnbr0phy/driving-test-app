@@ -92,7 +92,7 @@ Q = [
  "The NHS says to call 999 if the person has several seizures without regaining consciousness between them.",
  "Clinical: NHS seizure"),
 ("A casualty in the recovery position stops breathing normally. What should you do?",
- "Turn onto back, start CPR", ["Roll onto the other side", "Tilt the head back further", "Sit them up and recheck"],
+ "Turn onto back, start CPR", ["Roll onto the other side", "Reopen the airway and wait", "Sit them up and recheck"],
  "Breathing is monitored so that abnormal breathing is spotted at once. A casualty who is no longer breathing normally needs CPR on their back.",
  "Outline: Qualifi LO3.1 and LO3.5; SJA AED"),
 ]

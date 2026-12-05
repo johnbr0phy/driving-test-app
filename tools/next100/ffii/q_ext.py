@@ -15,7 +15,7 @@ Q = [
      "WSP FF II skill sheet 10"),
     ("Where should the hydraulic pump for a spreader or cutter be placed?",
      "Outside the work area",
-     ["Inside the work area", "Beside the tool operator", "Next to the patient's door"],
+     ["Inside the work area", "Beside the operator", "Near the patient"],
      "The pump goes outside the work area but within reach of the tool hoses.",
      "WSP FF II skill sheet 11"),
     ("A hydraulic spreader has finished its cut. How is it left before being put down?",

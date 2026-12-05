@@ -79,7 +79,7 @@ Q = [
      "NIOSH FACE 98-14, recommendation 1"),
     ("The cylinder valve is closed and the flame is out. What does the team do next?",
      "Cool it from a safe distance",
-     ["Shut the line down and back out", "Move in close to check the valve", "Cool only the relief valve"],
+     ["Back out and shut down", "Move in to check the valve", "Cool only the relief valve"],
      "After the valve is closed, the team retreats facing the hazard and keeps cooling the container from a distance with a straight stream.",
      "WSP FF II skill sheet 8"),
 ]

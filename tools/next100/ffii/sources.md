@@ -120,15 +120,18 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   cooling); causes of poor foam (throttled nozzle, back pressure, restricted pickup tube,
   clogged metering); nozzle flow matched to the eductor; hydrocarbon examples; 3% for
   hydrocarbons and 6% for polar solvents with AR-AFFF; application rate 0.1 gpm per sq ft for
-  hydrocarbons and 0.2 for polar solvents over 15 minutes, with worked examples (1,100 sq ft
+  hydrocarbons and 0.2 for polar solvents over 15 minutes; foam types (Class A for wildland,
+  Class A/B and AFFF/ATC for polar solvents, AR-AFFF 3% hydrocarbons and 6% polar); cooling the
+  fuel is a secondary effect on low-flash-point liquids such as gasoline, with worked examples (1,100 sq ft
   of diesel: 110 gpm solution, 3.3 gpm concentrate); straight stream gives reach, fog a thicker
   blanket.
 - Montgomery County (MD) Fire and Rescue, "Module 5: Foam Operations", rev. 3/22/19:
   https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/Driver/20150325/UnitKBEngines/Engine_Manual/Training%20Supplements%20Spring%202019/Module%205%20-%20Foam%20Operations.pdf
   (fetched 2026-12-04). In-line eductor needs 200 psi at the inlet; nozzle fully open or fully
   closed; nozzle gpm matched; pickup lift under 6 ft; never mix brands or classes of
-  concentrate; no Class A foam on polar solvents; contaminated blanket can candle; flush with
-  plain water.
+  concentrate; no Class A foam on polar solvents; polar solvent examples (ketones, esters,
+  ethanol, amine, MTBE, acetone); Class B foam resists fuel pickup, and a contaminated blanket
+  can candle (small flames on the blanket); flush with plain water.
 
 ### Gas cylinders and BLEVE
 - NIOSH FACE 98-14, two volunteer fire fighters killed in a propane tank BLEVE, Iowa, 1998:
@@ -159,7 +162,8 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   floor sounding of little value with lightweight floors; venting without water grows the fire.
 - UL FSRI, Study of Coordinated Fire Attack Utilizing Acquired Structures:
   https://fsri.org/research/study-coordinated-fire-attack-utilizing-acquired-structures
-  (fetched 2026-12-04). Venting timed with the start of suppression; opening the apartment door
+  (fetched 2026-12-04). Venting just before or just after suppression began gave no meaningful temperature rise
+  outside fire rooms; delayed suppression after venting raised temperatures through the apartment; opening the apartment door
   sends heat and CO into the stairwell; door control, PPV and hydraulic ventilation limit
   stairwell flow.
 - Fire protection glossary hosted by the Nevada State Fire Marshal:
@@ -179,7 +183,9 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   NFPA 1801 Standard on Thermal Imagers; uses for size-up and victim search.
 - NSW Rural Fire Service, "Thermal Imaging Cameras" (training liftout):
   https://www.rfs.nsw.gov.au/__data/assets/pdf_file/0014/33125/Vol-37-No-2-Liftout-Thermal-Imaging-cameras-for-website.pdf
-  (fetched 2026-12-04). Cannot see through walls; low-emissivity glass reads unreliably; limited
+  (fetched 2026-12-04). Cannot see through walls; glass gives inaccurate readings because of its reflective nature
+  (the liftout also calls glass low-emissivity; that label is disputed, so no question rests on
+  it); limited
   depth perception; door heat before entry; neutral plane; never rely solely on the TIC; tunnel
   vision can miss a lowering neutral plane; overhaul with less exploratory damage.
 
@@ -198,8 +204,8 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   Batteries (DOT HS 811 575), 2014:
   https://www.nhtsa.gov/sites/nhtsa.gov/files/811575-interimguidehev-hv-batt_lawenforce-ems-firedept-v2.pdf
   (fetched 2026-12-04). Assume HV battery energized; approach from the sides; chock, park,
-  brake; keys at least 16 ft away; disconnect 12-volt battery, systems may stay live up to
-  5 minutes; large sustained water; never penetrate the battery case; reignition; store damaged
+  brake; keys at least 16 ft away; disconnect 12-volt battery, after which restraints, airbags
+  and other safety systems may stay active for up to 5 minutes (no maker variation given); large sustained water; never penetrate the battery case; reignition; store damaged
   vehicle 50 ft from structures.
 - OSHA Hazard Information Bulletin, Automobile Air Bag Safety, 1990-08-30:
   https://www.osha.gov/publications/hib19900830 (fetched 2026-12-04). Do not place yourself or

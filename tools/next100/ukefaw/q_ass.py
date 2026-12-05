@@ -1,6 +1,6 @@
 Q = [
 ("During a scene survey, what should the first aider check before going near the casualty?",
- "Whether it is safe to approach", ["Whether they are breathing", "Whether they respond to you", "What their injuries are"],
+ "Whether it is safe to approach", ["Whether they are breathing", "Whether they respond to you", "Whether their airway is clear"],
  "The scene survey starts by checking for further danger. HSE's first priority is not to put yourself in danger; response, breathing and injuries are checked once it is safe.",
  "Outline: Qualifi LO2.1; HSE INDG347 priorities"),
 ("Apart from danger, what else does a scene survey find out?",
@@ -92,7 +92,7 @@ Q = [
  "St John Ambulance says the circulation step checks for severe bleeding, which is treated with direct pressure.",
  "Clinical: SJA primary survey"),
 ("An unresponsive casualty is breathing normally and not bleeding. What should you do next?",
- "Recovery position, call 999", ["Start chest compressions", "Leave on back, call 999", "Sit them up, call 999"],
+ "Recovery position, call 999", ["Open airway, then wait", "Leave on back, call 999", "Sit them up, call 999"],
  "St John Ambulance says an unresponsive casualty who is breathing normally with no bleeding goes into the recovery position, and 999 is called.",
  "Clinical: SJA primary survey"),
 ("Why should the first aider delegate tasks at a busy incident?",

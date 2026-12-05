@@ -22,7 +22,11 @@ Nov to Dec 2026, Vercel build machines were about 61% of the bill (~$170 to $185
 
 ## Memory
 
-A standard runner has 4 CPUs, 16 GB of RAM and, as set up here, 16 GB of swap. The Vercel build peaked just over 13.6 GB, so it fits in RAM only barely; swap turns a near miss into a slower build rather than an out-of-memory kill. The run summary records the peak. The biggest single cause is about 1,800 tiny per-exam `"use client"` wrapper pages (dashboard, stats, drill) whose client manifests total ~1.6 GB; merging them into shared `app/[slug]/...` routes lowers the peak and is the fix if builds get slow or fail here.
+A standard runner has 4 CPUs, 16 GB of RAM and, as set up here, 16 GB of swap. The Vercel build peaked just over 13.6 GB, so it fits in RAM only barely; swap turns a near miss into a slower build rather than an out-of-memory kill. The run summary records the peak. First measured run (Dec 5 2026, build_only, commit 7a23fbf): build succeeded in 23 minutes, peak 25.7 GB of RAM plus swap (about 10 GB in swap), `.next` 12 GB, `.vercel/output` 552 MB. So it fits only because of the swap file; do not shrink it. The biggest single cause is about 1,800 tiny per-exam `"use client"` wrapper pages (dashboard, stats, drill) whose client manifests total ~1.6 GB; merging them into shared `app/[slug]/...` routes lowers the peak and is the fix if builds get slow or fail here.
+
+## Env file quirk
+
+`vercel pull` writes the production env to a dotenv file, and its loader turns the escaped newlines in `FIREBASE_SERVICE_ACCOUNT_KEY` into real ones, which broke `JSON.parse` during the build (pages that read Firestore at build time fell back to fixed data). `lib/firebase-admin.ts` re-escapes and parses again.
 
 ## When a build fails
 

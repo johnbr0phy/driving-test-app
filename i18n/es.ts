@@ -239,6 +239,15 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ai200Registry: "Container Registry & App Service",
+    ai200Orchestration: "Container Apps & AKS",
+    ai200Cosmos: "Cosmos DB for NoSQL",
+    ai200Postgres: "PostgreSQL & pgvector",
+    ai200Redis: "Azure Managed Redis",
+    ai200Messaging: "Service Bus & Event Grid",
+    ai200Functions: "Azure Functions",
+    ai200Secure: "Key Vault & App Configuration",
+    ai200Monitor: "OpenTelemetry & KQL",
     ffiiCommand: "Incident Command & Transfer of Command",
     ffiiReports: "Incident Reports & Radio Requests",
     ffiiFoam: "Foam & Ignitable Liquid Fires",

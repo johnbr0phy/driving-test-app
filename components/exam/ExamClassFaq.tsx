@@ -13,7 +13,6 @@ export const TEACHES: Record<string, string> = {
   acsmcpt: "a personal trainer certification course",
   auasbestos: "an asbestos awareness course",
   ukefaw: "an Emergency First Aid at Work course",
-  autraffic: "a traffic controller course",
   ukpts: "a rail track safety or railway engineering course",
   nalacp: "a paralegal studies program",
   faafoi: "a flight instructor or ground instructor course",

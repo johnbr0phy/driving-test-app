@@ -73,7 +73,6 @@ const BORROWED_SETS: Record<string, string> = {
   ffii: "ffi",
   auasbestos: "auwhite",
   ukefaw: "ukfaw",
-  autraffic: "auwhite",
   ukpts: "cscs",
   awssoa: "aws",
   nalacp: "lsat",

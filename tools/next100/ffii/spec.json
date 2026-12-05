@@ -1,0 +1,167 @@
+{
+  "id": "ffii",
+  "stateCode": "FFII",
+  "idBase": "auto",
+  "slug": "/firefighter-2",
+  "landingPath": "/firefighter-2-practice-test",
+  "bankFile": "data/firefighter-2-questions.json",
+  "sourcesDir": "tools/next100/ffii",
+  "name": "Firefighter II Practice Test",
+  "shortName": "Firefighter II",
+  "examLabel": "Firefighter II written exam",
+  "fullName": "Firefighter II written certification exam (NFPA 1010 Chapter 7, IFSAC and Pro Board)",
+  "questionIdPrefix": "FFII-",
+  "icon": "siren",
+  "passPct": 70,
+  "blueprintComment": "No certifying agency publishes Firefighter II item weights. Categories follow the NFPA 1010 (2024) Chapter 7 JPR groups as listed in the Oregon DPSST Firefighter II Task Book (rev. May 2025), checked 2026-12-04; Pennsylvania's December 2025 handbook (100 questions, 2 hours, 70%) and Utah's October 2025 standard (100 questions, 70%) set the format. Per 50: command 5 (7.1), reports and radio 4 (7.2.1-7.2.2), foam 7 (7.3.1), interior attack 7 (7.3.2), thermal imager 3 (7.3.3), gas cylinder fires 4 (7.3.4), fire cause and evidence 4 (7.3.5), extrication and rescue support 7 (7.4.1-7.4.2), prevention and public education 3 (7.5.1-7.5.2), pre-incident survey 3 (7.5.3), equipment and hose testing 3 (7.5.4-7.5.5). Weights are Tigertest's, one share per JPR group with more for fireground and rescue.",
+  "categories": [
+    { "key": "ffiiCommand", "label": "Incident Command & Transfer of Command", "perTest": 5, "segment": "COM" },
+    { "key": "ffiiReports", "label": "Incident Reports & Radio Requests", "perTest": 4, "segment": "RPT" },
+    { "key": "ffiiFoam", "label": "Foam & Ignitable Liquid Fires", "perTest": 7, "segment": "FOM" },
+    { "key": "ffiiGas", "label": "Flammable Gas Cylinder Fires", "perTest": 4, "segment": "GAS" },
+    { "key": "ffiiAttack", "label": "Coordinating an Interior Attack", "perTest": 7, "segment": "ATK" },
+    { "key": "ffiiThermal", "label": "Thermal Imaging", "perTest": 3, "segment": "TIC" },
+    { "key": "ffiiOrigin", "label": "Fire Cause & Evidence", "perTest": 4, "segment": "ORG" },
+    { "key": "ffiiRescue", "label": "Vehicle Extrication & Rescue Support", "perTest": 7, "segment": "EXT" },
+    { "key": "ffiiPrevention", "label": "Fire Safety Surveys & Public Education", "perTest": 3, "segment": "PRV" },
+    { "key": "ffiiPreplan", "label": "Pre-Incident Surveys & Fire Protection Systems", "perTest": 3, "segment": "PRE" },
+    { "key": "ffiiMaintenance", "label": "Power Equipment & Hose Testing", "perTest": 3, "segment": "MNT" }
+  ],
+  "trainingSets": [
+    { "name": "Command & Incident Reports", "categories": ["ffiiCommand", "ffiiReports"] },
+    { "name": "Foam & Gas Cylinder Fires", "categories": ["ffiiFoam", "ffiiGas"] },
+    { "name": "Interior Attack & Thermal Imaging", "categories": ["ffiiAttack", "ffiiThermal"] },
+    { "name": "Fire Cause, Extrication & Rescue", "categories": ["ffiiOrigin", "ffiiRescue"] },
+    { "name": "Prevention, Preplans & Equipment", "categories": ["ffiiPrevention", "ffiiPreplan", "ffiiMaintenance"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Firefighter II progress and track every question you miss",
+    "trainingSub": "Five sets that follow the Firefighter II job performance requirements in NFPA 1010 Chapter 7, from command and incident reports to foam, gas cylinder fires, interior attack, extrication and preplans. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across every Firefighter II JPR, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Command & Incident Reports.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your Firefighter II written exam."
+    ],
+    "sourceLine": "Based on the NFPA 1010 Firefighter II job performance requirements as set out in state task books, candidate handbooks and skill sheets, with USFA, NIOSH, NIST, NHTSA and OSHA guidance. Original questions; exam length and local procedures vary by certifying agency."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 9,
+    "saturation": 100,
+    "lightness": 14,
+    "comment": "Firefighter II theme (US): deep ember red"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the Firefighter II written certification exam on the NFPA 1010 Chapter 7 job performance requirements: assuming and transferring command, incident reports, foam on ignitable liquid fires, gas cylinder fires, coordinating an interior attack, thermal imagers, protecting fire cause evidence, vehicle extrication and rescue support, fire safety surveys, preplans and hose service testing.",
+    "org": "State fire academies and certification agencies · NFPA 1010 Firefighter II (IFSAC and Pro Board)",
+    "group": "Emergency services",
+    "aliases": "firefighter 2 firefighter ii ff2 ffii fire fighter 2 fire fighter ii firefighter two firefighter level 2 firefighter ii certification exam firefighter ii written test nfpa 1010 chapter 7 ifsac firefighter ii pro board firefighter ii",
+    "searchCases": [
+      ["firefighter 2", "US"],
+      ["firefighter ii", "US"],
+      ["ff2 test", "US"]
+    ],
+    "related": ["ffi", "emt", "dispatcher"]
+  },
+  "shareCard": {
+    "description": "Firefighter II written exam practice on the NFPA 1010 job performance requirements, with an explanation on every question."
+  },
+  "teacherLed": "a Firefighter II academy program",
+  "facts": {
+    "answer": "The Firefighter II written exam is the knowledge test for Firefighter II certification, set by each state fire academy or certifying agency on the NFPA 1010 (formerly NFPA 1001) Firefighter II job performance requirements, with a separate practical skills test. Pennsylvania and Utah give 100 multiple-choice questions and Kansas gives 50, and these agencies set 70% to pass.",
+    "rows": [
+      { "label": "Questions", "value": "Set by each agency (100 in Pennsylvania and Utah, 50 in Kansas)" },
+      { "label": "Time", "value": "Set by each agency (2 hours in Pennsylvania)" },
+      { "label": "Pass mark", "value": "70% in Pennsylvania, Utah and Kansas" },
+      { "label": "Standard", "value": "NFPA 1010 (2024), Chapter 7" }
+    ],
+    "basedOn": "the Pennsylvania OSFC Firefighter II Candidate Handbook (December 2025), the Utah Firefighter I and II certification standard (October 2025), the Kansas FFII certification guide and the Oregon DPSST NFPA 1010 Firefighter II Task Book, checked December 2026",
+    "source": {
+      "name": "Pennsylvania OSFC: Firefighter II Candidate Handbook",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/osfc/documents/certification-document-library/1010%20firefighter%202%20candidate%20handbook.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Firefighter II Practice Test 2026 - NFPA 1010 FF2 Exam Prep",
+    "metaDescription": "Firefighter II practice test: 200 original questions on command, incident reports, foam, gas cylinder fires, interior attack, extrication and preplans. Start free.",
+    "description": "Practice for the Firefighter II written certification exam: 200 original questions on the NFPA 1010 Chapter 7 job performance requirements, from assuming and transferring command, incident reports and radio requests to foam on ignitable liquid fires, flammable gas cylinder fires, coordinating an interior attack line, thermal imagers, protecting fire cause evidence, vehicle extrication, assisting rescue teams, fire safety surveys, pre-incident surveys and the annual hose service test. Four 50-question tests with a 70% pass mark and an explanation on every question.",
+    "keywords": "Firefighter II practice test, firefighter 2 practice exam, FF2 written test, NFPA 1010 firefighter II, firefighter II certification exam questions, IFSAC firefighter II, Pro Board firefighter II, firefighter II study guide 2026",
+    "currency": "USD",
+    "subtitle": "200 Firefighter II questions on every Chapter 7 JPR, with a 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Firefighter II practice questions",
+      "4 practice tests of 50 questions with a 70% pass mark",
+      "Every NFPA 1010 Firefighter II JPR group covered",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Command & Incident Reports to Prevention, Preplans & Equipment. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that cover every Firefighter II JPR group, with a 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NFPA 1010 Firefighter II JPRs",
+    "blueprintIntro": "Firefighter II is Chapter 7 of NFPA 1010, which in 2024 replaced NFPA 1001. Certifying agencies do not publish how many questions come from each requirement, so each practice test here gives every JPR group a share, with more questions on the fireground and rescue requirements.",
+    "contentAreas": [
+      { "name": "7.1 Command within an incident management system", "weight": "5 of 50 here" },
+      { "name": "7.2 Incident reports and requesting assistance", "weight": "4 of 50 here" },
+      { "name": "7.3.1 Ignitable liquid fires with foam", "weight": "7 of 50 here" },
+      { "name": "7.3.2 Coordinating an interior attack line", "weight": "7 of 50 here" },
+      { "name": "7.3.3 Thermal imager", "weight": "3 of 50 here" },
+      { "name": "7.3.4 Flammable gas cylinder fires", "weight": "4 of 50 here" },
+      { "name": "7.3.5 Fire cause and origin evidence", "weight": "4 of 50 here" },
+      { "name": "7.4 Vehicle extrication and assisting rescue teams", "weight": "7 of 50 here" },
+      { "name": "7.5.1-7.5.2 Fire safety surveys and presentations", "weight": "3 of 50 here" },
+      { "name": "7.5.3 Pre-incident surveys", "weight": "3 of 50 here" },
+      { "name": "7.5.4-7.5.5 Power equipment and hose service testing", "weight": "3 of 50 here" }
+    ],
+    "studyHeading": "How to Pass the Firefighter II Written Exam",
+    "studyTips": [
+      {
+        "title": "Study the job, not just the words",
+        "body": "Every Firefighter II question goes back to a job performance requirement: take command until relieved, write the report, lead the attack line, control the gas fire, free the patient. For each one, learn the steps in order and why each step comes where it does."
+      },
+      {
+        "title": "Know your numbers and limits",
+        "body": "Some answers are numbers: foam application rates and percentages, eductor pressure, hose test pressures and hold times, high-voltage vehicle precautions and trench depths. Work the foam calculations until they are quick."
+      },
+      {
+        "title": "Think safety officer",
+        "body": "Gas cylinders, trusses, airbags and electric vehicles all hide energy that can hurt a crew. Learn the warning signs, such as a rising relief valve sound or sagging roof, and what the crew does next."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim well above 70% on all four practice tests before your exam date. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Firefighter II Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Firefighter II written exam?",
+        "a": "It depends on the agency that certifies you. Pennsylvania's December 2025 handbook gives 100 randomly generated questions in two hours, Utah's standard gives 100 questions, and Kansas gives 50 questions in one hour. All three need 70% to pass. Check your own state fire academy's candidate handbook for the count, time limit and retest rules."
+      },
+      {
+        "q": "What does the Firefighter II exam cover?",
+        "a": "It covers the Firefighter II job performance requirements in NFPA 1010 Chapter 7: command within an incident management system, incident reports and radio requests for help, foam on ignitable liquid fires, coordinating an interior attack line, thermal imagers, flammable gas cylinder fires, protecting fire cause evidence, vehicle extrication, assisting rescue teams, fire safety surveys and presentations, pre-incident surveys, power plant and lighting maintenance, and the annual hose service test."
+      },
+      {
+        "q": "What is the difference between Firefighter I and Firefighter II?",
+        "a": "Firefighter I covers working under direct supervision as part of a team: PPE and SCBA, ladders, hose, forcible entry, search and ventilation. Firefighter II builds on it: a Firefighter II may lead a team under general supervision, assume command until relieved, write incident reports, and handle foam, gas cylinder fires, extrication and preplans. Tigertest has a separate Firefighter I practice test."
+      },
+      {
+        "q": "Is NFPA 1010 the same as NFPA 1001?",
+        "a": "NFPA 1010 (2024 edition) combined NFPA 1001 with the driver/operator, airport and marine firefighter standards. Firefighter II moved from Chapter 6 of NFPA 1001 (2019) to Chapter 7 of NFPA 1010 with much the same job performance requirements. Some states still certify to NFPA 1001, so check which edition your agency uses."
+      },
+      {
+        "q": "Are these the real Firefighter II exam questions?",
+        "a": "No. Certifying agencies keep their test banks confidential. Every question here is written by Tigertest from the NFPA 1010 job performance requirements as published in state task books, handbooks and skill sheets, and from USFA, NIOSH, NIST, NHTSA and OSHA guidance. Tigertest is not affiliated with NFPA, IFSAC, the Pro Board or any state fire academy. Follow your department's procedures where they differ."
+      }
+    ],
+    "ctaHeading": "Ready for Your Firefighter II Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across every Firefighter II JPR group.",
+    "teachClass": "a Firefighter II academy class",
+    "teachWhat": "job performance requirements"
+  }
+}

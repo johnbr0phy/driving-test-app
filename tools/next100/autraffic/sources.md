@@ -156,6 +156,79 @@ evidence of the units.
 - Wrong options across the bank were rewritten as plausible errors (adjacent numbers, other steps
   of the same unit, other roles' rules). Keys did not change.
 
+## Fix pass 2 (2026-12-04): sources read for the replaced items
+
+An options-only review found that many keys were the only sensible option. Those items were
+replaced with items on specific on-site facts (distances, speeds, counts, times, step order,
+who does what) from the documents below, all read in this pass. No item asks for a unit code,
+standard part number, clause number or accreditation date.
+
+- Main Roads WA, Traffic Management for Works on Roads Code of Practice, full text via the
+  asset link the code's page redirects to:
+  https://assets.mainroads.wa.gov.au/download/assets/Traffic+Management+for+Works+on+Roads+Code+of+Practice.pdf/6dcf91026bc611f1bc8c665be2408147
+  fetched 2026-12-04 (all three parts). Gave: sign tolerances (4.2.6); rail crossing notification
+  distances 150/200/300 m, two weeks' notice, daily advice, flag person at stop line or 3 m from
+  the rail (4.4.1); children's crossings and the Police Children's Crossing Unit; Transperth
+  5 business days and 3.2 m lane; notification form 7 days, 4 hours and 10 minutes; TMP review
+  about 15 business days; records, video drive-through 3 fps kept 7 days, TMP review every
+  12 months (5.2); REDUCE SPEED (6.1.2); advance sign moves and buffer midpoint (6.1.9);
+  Worker sign 6 m (6.1.13); lane status signs (6.1.14); MMS rules, DRIVE SLOWLY 60 km/h,
+  regulatory panel closest to traffic, UHF channels 5 and 35 emergency, 31 to 38 not shown
+  (6.2.4, Appendix 5); sandbags Table 5, permanent posts after 14 days (6.3.1); cones 6 kg
+  (6.3.2); no black plastic covers (6.4); speed buffers Table 6, long-term speeds Table 7, never
+  more than 20 km/h below, 60 or 40 km/h within 3 m (6.5); barrier edge clearance Table 8 and
+  delineation 12 m (6.6); lane widths Table 9 (6.7); no traffic control on 90 km/h roads with
+  20,000 vpd, warning sign distances Table 10, STOP HERE 6 m, shared MMS panel at 60 km/h or
+  less (6.8, 6.8.1); queue method, 2.5 s, vehicle lengths Table 11, 3 m gaps, round up,
+  end-of-queue spacing Tables 12 and 13 (6.8.2); bat time limits Table 14, PTCD thresholds,
+  controllers 3 m from the lane (6.8.3); one approach per controller (6.8.4, 6.8.9); 600 mm
+  B size bat, 450 mm in wind (6.8.5); boom barriers 75 m (6.8.6); shuttle table measured
+  between STOP HERE signs (6.8.7); pilot vehicles: 60 m delineation, over 500 m and 500 AADT,
+  FOLLOW ME sign, arrow board bar or corners only, radio contact (6.8.8); side road within
+  30 m (6.8.9); traffic volume reductions Table 19 (6.11); shadow vehicle 20 to 40 m (6.13);
+  crossing on foot 15,000 and night 2,000 AADT (6.14.2); speed feedback signs (6.16); tapers
+  Table 24 (6.17); arrow board sizes Table 18 (6.10); accreditation, BWTM on site, 12 months
+  and 50 km/h supervised signing, Table 27 roles, 3 year validity, digital ID (8.2 to 8.9);
+  definitions of direct supervision, high speed road, long-term works (Appendix 1); risk
+  ratings and likelihood bands (Appendix 2); signal interference 3 weeks, oversize 2 weeks
+  (Appendix 4).
+- Queensland TMR, QGTTM Part 7 Traffic Controllers:
+  https://www.tmr.qld.gov.au/_/media/busind/techstdpubs/traffic-management/qgttm/qgttm-part-7.pdf
+  fetched 2026-12-04. Trainee supervisor within 3 m (2.2.4); eyesight 150 m, 6/12, Ishihara
+  (2.3.2); 14 day written notice of a disqualifying charge (2.3.6); relief after 2 hours for at
+  least 15 minutes, also when seated at a PTCD (2.4.7); controller garments when supervising a
+  trainee (2.5); PREPARE TO STOP 600 x 600 closest to the travel way (2.6.3); lightning:
+  suspend works first, no work with lightning nearby, wand upright for STOP and swept for SLOW,
+  weatherproof and non-conductive (2.6.9); station sign list, erected each shift, PTCDs out
+  briefly on green with booms up, four cones 4 m apart, KEEP LEFT or hazard marker at the
+  start (2.7.3); unattended PTSS sight distance 150 m (2.7.4); RIM switches signals, written
+  approval to cover signs (2.8.4); 50 to 100 m from signals (2.9.8).
+- Queensland TMR, QGTTM Part 8 Processes and Procedures:
+  https://www.tmr.qld.gov.au/_/media/busind/techstdpubs/traffic-management/qgttm/qgttm-part-8.pdf
+  fetched 2026-12-04. Category 1 AADT limits (2.2); WPT Part 2 selects generic Part 5 TGSs
+  (3.2); TMD approves generic TGS changes (3.5); Table A7 duties: TMI supervision, covering
+  signs at shift start or end, TGS change only for initial emergency response; event traffic
+  marshals engaged by the organiser; pilot vehicles only with controllers present.
+- Austroads, Practical Training Requirements factsheet (March 2026):
+  https://austroads.gov.au/__data/assets/pdf_file/0031/571594/Practical-Training-Requirements_03.26.pdf
+  fetched 2026-12-04. Theory, then logged practice, then final practical assessment; direct and
+  close supervision of trainees.
+- Austroads, Traffic Controller factsheet (re-read):
+  https://austroads.gov.au/__data/assets/pdf_file/0033/723876/Traffic-Controller_03.26.pdf
+  fetched 2026-12-04.
+- Transport for NSW, Safe stopping distance:
+  https://www.nsw.gov.au/driving-boating-and-transport/driving-nsw/roads-safety-and-rules/safe-driving/safe-stopping-distance
+  fetched 2026-12-04. Reaction about 1.5 s rising to about 2.5 s at higher speeds; 3 second
+  gap, 4 or more in poor conditions; long vehicles over 7.5 m stay 60 m behind other long
+  vehicles.
+- Queensland Government, Stopping distances (re-read):
+  https://www.qld.gov.au/transport/safety/road-safety/driving-safely/stopping-distances
+  fetched 2026-12-04. 1.5 s reaction, 7 m/s2 braking, friction about 1 dry and 0.7 wet.
+- SafeWork NSW traffic control training pages (re-read 2026-12-04): card classes and the
+  exemption list; these facts are no longer asked as questions.
+
+State figures (WA, Queensland, NSW) are asked only with the state named in the stem.
+
 ## Could not be confirmed
 
 - The full text of AGTTM Part 7 (bat size and face details, hand signal wording, sight distance

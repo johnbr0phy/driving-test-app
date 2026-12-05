@@ -88,7 +88,7 @@ Q = [
  "The NHS says a cut about 5 cm (2 inches) or longer needs urgent GP or NHS 111 advice.",
  "Clinical: NHS cuts and grazes"),
 ("A colleague's bite from a stray dog has broken the skin. What does the NHS advise?",
- "Urgent GP or NHS 111 advice", ["Go to A&E straight away", "Call 999 for an ambulance", "Book a routine GP visit"],
+ "Urgent GP or NHS 111 advice", ["A&E or a 999 ambulance", "Pharmacist or self-care at home", "Routine GP visit in a week"],
  "The NHS lists a bite from a person or a wild or stray animal under urgent GP or NHS 111 advice, not 999 or A&E.",
  "Clinical: NHS cuts and grazes"),
 ("When checking circulation beyond a bandage, within how long should colour return?",

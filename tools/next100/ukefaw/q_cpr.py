@@ -76,7 +76,7 @@ Q = [
  "With more than one rescuer, continue CPR while the pads are attached to keep pauses short.",
  "Clinical: RCUK 2025 adult BLS AED"),
 ("When should a casualty's bra be removed so AED pads can be fitted?",
- "Only if it blocks the pads", ["Only if it has an underwire", "Only after the first shock", "Always, before switching on"],
+ "Only if it blocks the pads", ["Only if it has metal near the pads", "Always, before the pads go on", "Only after the pads give a shock"],
  "The 2025 UK guidelines say a bra can stay on if the pads can be placed quickly, and should be removed only if it prevents correct pad placement.",
  "Clinical: RCUK 2025 adult BLS AED"),
 ("An AED is about to deliver a shock. What must you make sure of first?",

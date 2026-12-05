@@ -97,7 +97,9 @@ then three wrong options of the same shape and length.
   workers tests what the worker does, not figures for planners, designers or approvers (notice
   periods, traffic-volume thresholds, approval lead times, equipment specs). The autraffic second
   pass swapped platitudes for WA and Queensland planner figures, and a blind reader then agreed
-  on only 157 of 200 (Dec 4 2026).
+  on only 157 of 200 (Dec 4 2026). Results from one research study (which room saw no
+  regrowth, what share of patients were tradespeople) are trivia too (ffii and auasbestos,
+  Dec 4 2026).
 - **Facts that change** (cloud limits, product defaults, service names): check each against the
   current official doc page and date it in sources.md; do not key what you remember (Dec 4 2026:
   regional NAT gateways and gp3 IOPS had moved on).

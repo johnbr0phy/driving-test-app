@@ -26,9 +26,9 @@ test("exams without assigned artwork can still render the original site tiger", 
 });
 
 
-test("the four previously generic exams each use a complete distinct tiger set", () => {
+test("the new exam and real estate mascot sets contain eight distinct sprites each", () => {
   const hashes = new Set();
-  for (const id of ["cams", "hkeaqe", "hkiiqe3", "sghi"]) {
+  for (const id of ["cams", "hkiiqe3", "sghi", "realestate-lean", "broker-lean"]) {
     assert.equal(hasTigerSet(id), true, id);
     assert.equal(getTigerAsset(id), `/tigers/${id}/tiger_face_03.png`);
     for (let expression = 1; expression <= 8; expression++) {
@@ -44,4 +44,24 @@ test("the four previously generic exams each use a complete distinct tiger set",
       hashes.add(hash);
     }
   }
+});
+
+test("real estate families use the correct suit and share card without changing related exams", () => {
+  const { ALL_EXAMS } = require("../lib/exams.ts");
+  const { shareImageUrl } = require("../lib/shareImageUrl.ts");
+  const states = ALL_EXAMS.filter(exam => exam.id.startsWith("realestate-")).map(exam => exam.id);
+  assert.ok(states.length > 0);
+  const blue = ["realestate", "appraiser", "titleagent", "bcrealestate", "nzrealestate", "sgres", "hkeaqe", ...states];
+  const green = ["realestatebroker", "aerera", "phrebroker"];
+  for (const [ids, set] of [[blue, "realestate-lean"], [green, "broker-lean"]]) {
+    for (const id of ids) {
+      assert.equal(hasTigerSet(id), true, id);
+      for (let i = 1; i <= 8; i++) {
+        assert.equal(getTigerAsset(id, i), `/tigers/${set}/tiger_face_0${i}.png`, id);
+      }
+      assert.equal(shareImageUrl(id), `/og/${id}?v=realestate-lean-1`, id);
+    }
+  }
+  assert.equal(getTigerAsset("nmls"), "/tigers/nmls/tiger_face_03.png");
+  assert.doesNotMatch(shareImageUrl("nmls"), /realestate-lean/);
 });

@@ -10,7 +10,9 @@ the `fast-build` skill (`.claude/skills/fast-build/SKILL.md`).
 | `example.spec.json` | A full spec: Red Seal Truck and Transport (`carstruck`) |
 | `example.native.spec.json` | A full native-language spec: the German Jägerprüfung (`dejagd`) |
 | `build_bank.py` | `spec.json` + `q_<segment>.py` files -> the bank JSON (replaces per-exam build.py) |
-| `check_bank.py` | Build + validator + length rank + stem length + sources, quiet on success; `--category` for one category |
+| `check_facts.py` | The fact sheet check (`facts.py`): format, counts per category, definitions share, trivia patterns; with `--used`, every question's tag points at a fact |
+| `WORKFLOW.md` | The whole flow, its gates, why each step exists, and the run log |
+| `check_bank.py` | Build + validator (+ fact sheet with `--require-facts`) + length rank + stem length + sources, quiet on success; `--category` for one category |
 | `scaffold.ts` | `spec.json` -> all app wiring and generated files, idempotent, validates first |
 | `../../.claude/workflows/fast-build-tests.js` | Build -> review (cheaper model) -> fix -> integrate |
 

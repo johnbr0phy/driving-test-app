@@ -147,3 +147,30 @@ behind changed items were reread on these pages:
   accident book, though the two may be combined; sterile water or saline is for eye irrigation
   where tap water is not readily available (UKEFAW-ROL-019 stem corrected from "cleaning wounds"
   to "washing out eyes"); box items replaced by their dates; BS 8599 not required.
+
+## Second review fix (2026-12-04)
+
+After a second options-only review, 54 items were replaced or had their wrong options rewritten so
+that every option is the same kind of thing as the key: the next step of the primary survey, the
+recovery position or the choking sequence, an EFAW time, count or number, a destination (999, A&E,
+NHS 111, GP), or a condition that fits the signs. Calculated keys (compressions in 2 minutes at 100
+to 120 a minute, time for 30 compressions, breaths in five cycles of 30:2, back blows plus thrusts
+in a round) are worked from the rates and counts above. No new source was needed: every new key
+rests on a fact already listed in the sections above (RCUK 2025 adult BLS and first aid, SJA
+primary survey, recovery position, AED and shock pages, NHS seizure, burns, nosebleed and cuts
+pages, HSE L74, INDG347, the HSE first aid training page and FAQs, Qualifi and 1st4sport criteria).
+
+## Final review fix (2026-12-04)
+
+- Resuscitation Council UK, 2025 Adult Basic Life Support guidelines:
+  https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines ,
+  fetched 2026-12-04. Reread and confirmed: alone with no phone, shout for help and keep assessing
+  breathing, then leave to call 999 only if nobody comes (UKEFAW-ASS-016, "Run to call 999" option
+  removed); "just enough air to make the chest start to rise" (UKEFAW-CPR-012); do not move a person
+  from a bed to the floor, start CPR on the bed and compress deeper if needed (UKEFAW-CPR-010, stem
+  now names the 2025 UK guidelines).
+- Bruise compress time varies between manuals, so UKEFAW-MIN-004 now names its source in the stem
+  (Qualifi EFAW criteria: cold compress up to 20 minutes).
+- Wrong options of UKEFAW-ASS-006, BLD-015, CHO-009, REC-019 and SHK-008 rewritten to the key's shape
+  (CHO-009 now asks why the check is needed: thrusts can cause internal injury, RCUK 2025 first aid).
+  No key changed.

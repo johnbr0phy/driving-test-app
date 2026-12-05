@@ -40,6 +40,14 @@ own document number, issue and date printed on it; nothing from the provider was
   Sponsors; card photo updated after ten years; green square, red triangle and blue circle symbols;
   blue or white helmet in the all-orange minimum; tools left on the ground 2 m from the line.
 
+- Options review fix, RT3170 Issue 11 (tectraining.co.uk copy above, fetched 2026-12-04):
+  reconfirmed fence, gate and barrier problems go to Operations Control; a large animal within the
+  railway boundary needs an emergency call to the Signaller; used track circuit operating clips are
+  single use and go to your supervisor; the site warden shouts "get back!" when someone strays
+  towards an open line; when the safe system changes the COSS first stops the work and puts you in
+  a position of safety, then makes sure you understand the new arrangements; sidings, depots and
+  yards are not running lines; four-foot, six-foot and ten-foot are terms, not measurements.
+
 ## Format (used only in the spec facts, landing and FAQ, never in a question)
 - Network Rail Training catalogue (above): eLearning plus a one-day practical day, written and
   practical assessments, statement of achievement on completion.
@@ -86,3 +94,21 @@ own document number, issue and date printed on it; nothing from the provider was
 - COSS, IWA, lookout, site warden, PICOP and ES duties beyond what a PTS holder must know.
 - PTS AC and DCCR add-on detail beyond RT3170 section 1.4 and section 8.4.
 - Local instructions and lines above 125 mph, which RT3170 says it does not cover.
+
+- Form cue fix, RT3170 Issue 11 (tectraining.co.uk copy above, read 2026-12-04): reconfirmed
+  dipped headlights for road vehicles in darkness or poor visibility; seeing the driver's window
+  near stationary trains in sidings; hold the transmit button until you finish speaking; 'Repeat
+  back' asks for the whole message; PTS DCCR needed near conductor rails; OLE may carry up to 750 V
+  DC where trams or metro trains use the line; damage to OLE or conductor rails goes to the ECO;
+  track circuit operating clips cannot be used in four-rail DC areas; at a junction three detonators
+  go before the points; stay in position until relieved or the line is protected another way; a red
+  triangle on a Sentinel card means the holder must be accompanied; the card photo is updated
+  sooner if your appearance changes significantly; a new sponsor needs a copy of your medical
+  certificate.
+
+- Blind recheck fix, RT3170 Issue 11 (tectraining.co.uk copy above, read 2026-12-05): reconfirmed
+  W is 'whisky' in the phonetic alphabet; full-length trousers are the one compulsory workwear item
+  (no sleeve rule); OLE carries 25,000 volts AC or, where trams or metro trains use the line, up to
+  750 volts DC; red triangle means the holder must be accompanied on the infrastructure; if you do
+  not know which direction trains run, find an alternative route; if you do not move back after a
+  site warden's 'get back!', the warden gives a series of short blasts on a whistle or horn.

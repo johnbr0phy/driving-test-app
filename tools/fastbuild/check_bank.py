@@ -1,6 +1,6 @@
 """Every bank check in one command, quiet on success. Usage:
 
-    python3 -I tools/fastbuild/check_bank.py <dir> [--category <key>]
+    python3 -I tools/fastbuild/check_bank.py <dir> [--category <key>] [--require-facts]
 
 <dir> holds spec.json. Runs the build, then the validator with the spec's pools (it includes
 answer patterns, option reuse and option references), length rank, stem length and the
@@ -176,6 +176,8 @@ if ok:
     if LANG == "en":  # the report compares against the site's English vocabulary
         run("plain language (warning)", py + ["tools/check_plain_language.py", bank])
     ok &= run("sources", py + ["tools/check_sources.py", spec["id"]])
+    if "--require-facts" in args:
+        ok &= run("facts", py + ["tools/fastbuild/check_facts.py", d, "--used"])
     ok &= spread_check(bank)
     ok &= repeat_check(bank)
     ok &= scenario_check(bank)

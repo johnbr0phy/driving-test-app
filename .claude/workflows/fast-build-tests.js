@@ -6,7 +6,7 @@ export const meta = {
     { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included)' },
     { title: 'Build', detail: 'one builder per exam: research, spec, questions, checks (tools/fastbuild/BUILDER.md)' },
     { title: 'Review', detail: 'keyless blind answers on Fable, options-only pass on Sonnet' },
-    { title: 'Fix', detail: 'settle every disagreement and surface hit against sources.md' },
+    { title: 'Fix', detail: 'settle every disagreement, surface hit and options-only failure against sources.md, then re-check options-only until it passes' },
     { title: 'Integrate', detail: 'scaffolder wires each exam, checks, one commit per exam' },
   ],
 }
@@ -112,14 +112,36 @@ const results = await pipeline(
   // Fix
   async (r, id) => {
     if (r.build.status !== 'built') return { id, status: 'failed', findings: 0, notes: r.build.reason }
-    return agent(`${COMMON}
+    // The options-only verdict goes to the fixer too (Dec 4 2026: banks over the 82% ceiling were
+    // passed on with only their surface hits, and the fix never touched the real problem).
+    const fixed = await agent(`${COMMON}
 Settle the review of exam "${id}" (sources and q files in tools/next100/${id}/, bank ${r.build.bankFile}).
 Blind review disagreements: ${JSON.stringify(r.score?.disagreements || [])} (full detail: python3 -I tools/blind_answers.py score ${r.build.blindDir}).
 Surface hits confirmed as giveaways: ${r.confirm || 'none'}.
+Options-only verdict: ${r.score?.optionsOnlyVerdict || 'see score'} (full detail: python3 -I tools/options_only.py score ${r.build.optsDir}). If accuracy is over the ceiling, the K-tagged items the reviewer got right are the problem: replace every item whose key is the common-sense, safe or compliant answer with a specific fact from sources.md (BUILDER.md, "No common-sense keys"); rewriting only the wrong options does not fix it.
 Items the blind reviewer had to reread: ${JSON.stringify(r.score?.reread || [])}. Rewrite each in plain words (.claude/skills/exam-bank/references/plain-language.md), same concept and key.
 For each disagreement decide against sources.md: fix the item in its q_<segment>.py (wrong key, two defensible answers, factual error) or keep it. Rewrite every confirmed giveaway with parallel wrong options. Fix a giveaway by changing the wrong options, never by making the wording more abstract. Keep questionIds stable. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} must print ALL PASS. Follow tools/fastbuild/BUILDER.md for style. Edit only that exam's files.
 Return status "failed" only if the bank cannot be made to pass.`,
       { label: `fix:${id}`, phase: 'Fix', schema: FIXED, model: BUILD_MODEL })
+    if (!fixed || fixed.status !== 'ready') return fixed
+    // Re-review: a fix is not done until a fresh options-only reader passes it (Dec 4 2026: three
+    // banks still failed after their fix pass, which nobody had re-checked).
+    const re = `/tmp/fastbuild/${id}/opts-recheck`
+    for (let round = 1; round <= 2; round++) {
+      await agent(`${COMMON} Run: rm -rf ${re} && python3 -I tools/options_only.py make ${r.build.bankFile} ${re}. Return "done".`,
+        { label: `remake:${id}`, phase: 'Fix', effort: 'low', model: SURFACE_MODEL })
+      await agent(`Options-only review. Read ONLY ${re}/blind.json (never private-key.json or any other file). For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${re}/answers.json as {"X001": {"pick": "C", "why": "K"}}. Return "done".`,
+        { label: `recheck:${id}`, phase: 'Fix', model: SURFACE_MODEL })
+      const verdict = await agent(`${COMMON} Run python3 -I tools/options_only.py score ${re} and return its last line exactly.`,
+        { label: `rescore:${id}`, phase: 'Fix', effort: 'low', model: SURFACE_MODEL })
+      if (typeof verdict === 'string' && verdict.includes('PASS')) return fixed
+      if (round === 2) return { ...fixed, status: 'failed', notes: `${fixed.notes} Options-only still failing after two rechecks: ${verdict}` }
+      await agent(`${COMMON}
+Exam "${id}" still fails the options-only review: ${verdict} (detail: python3 -I tools/options_only.py score ${re}; picks in ${re}/answers.json mapped by private-key.json).
+For every item the reader got right, decide whether its key is the common-sense, safe or compliant answer. If so, REPLACE the item (same questionId and category) with a specific, checkable fact from sources.md, wrong options the adjacent number or the rule for a different case. Otherwise make its wrong options the same kind of thing as the key. Keep every key sourced, pools unchanged. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} must print ALL PASS. Edit only that exam's files.`,
+        { label: `replace:${id}`, phase: 'Fix', model: BUILD_MODEL })
+    }
+    return fixed
   },
 )
 

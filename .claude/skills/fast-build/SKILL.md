@@ -41,6 +41,17 @@ Without the Workflow tool, do the same by hand: one Agent per pick with the prom
 `buildPrompt()` of `.claude/workflows/fast-build-tests.js`, then the review and fix prompts from
 the same file, then the integration steps yourself.
 
+## Learn from every review (John, 2026-12-04)
+
+Every time a reviewer catches something, change the first pass so the next build does not make the
+same mistake. Before opening the PR, read the review findings across the run and, for each kind of
+fault that came up (not each item), add or sharpen a rule in `tools/fastbuild/BUILDER.md` and, when
+the fix is a step rather than a rule, in `.claude/workflows/fast-build-tests.js`. Date each new
+rule and name the exams that hit it. Commit these changes in the same PR as the tests, and list
+them under "Pipeline changes" in the PR body. A fix pass is not done until a fresh options-only
+reader passes the bank: the workflow re-checks after the fix and runs a replace pass if it still
+fails.
+
 ## Scaffolder by itself
 
 Useful for any v1 exam whose bank and sources are done:

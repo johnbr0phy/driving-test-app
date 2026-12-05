@@ -84,6 +84,20 @@ then three wrong options of the same shape and length.
   - a distractor is a joke or plainly absurd ("nothing at all", "the client pays extra").
   Make at least two wrong options as reasonable-sounding as the key: a defensible but wrong
   rule, the right move with the wrong condition, a hedge with the wrong scope.
+- **No common-sense keys** (Dec 4 2026: autraffic, auasbestos and ukefaw failed the options-only
+  review twice; rewriting wrong options alone did not fix it). If an untrained adult would pick
+  the key as the sensible, safe or compliant answer ("they must be trained", "as soon as
+  possible", "follow workplace policy", "adjust to site requirements", "call for help"), the item
+  tests nothing: replace it with a specific fact from the source (a number, a distance, a time,
+  the order of steps, who does what, which rule applies to which case). Safety, first aid and
+  awareness-course exams need this most.
+- **Facts that change** (cloud limits, product defaults, service names): check each against the
+  current official doc page and date it in sources.md; do not key what you remember (Dec 4 2026:
+  regional NAT gateways and gp3 IOPS had moved on).
+- **Facts that vary** by maker, state or provider: leave them out, or name the source in the stem
+  ("According to NHTSA..."). Same when sources give different years or numbers.
+- **Stem and options ask for the same kind of thing**: a stem asking for a job gets jobs as
+  options, not objects; "per session" stems do not get "a day" options.
 - **Every question its own options.** No option set shared between questions (no "families").
 - **Never point at options by position** ("the second", "the last one", "Choice B"): the app
   shuffles them. Name the option by what it says.

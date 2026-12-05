@@ -13,6 +13,22 @@ let firebaseAdminApp: App | null = null;
 let firestoreDb: Firestore | null = null;
 let adminAuth: Auth | null = null;
 
+/**
+ * The key is one line of JSON whose private_key holds escaped newlines. When
+ * the env comes from a dotenv file (`vercel pull` before the GitHub Actions
+ * production build, docs/claude/deploys.md), the loader turns those escapes
+ * into real newlines inside the string, which JSON.parse rejects. Escape them
+ * back and parse again.
+ */
+function parseServiceAccount(raw: string) {
+  try {
+    return JSON.parse(raw);
+  } catch (error) {
+    if (!/[\r\n]/.test(raw)) throw error;
+    return JSON.parse(raw.replace(/\r?\n/g, "\\n"));
+  }
+}
+
 function initializeFirebaseAdmin(): App {
   if (getApps().length > 0) {
     return getApps()[0];
@@ -23,7 +39,7 @@ function initializeFirebaseAdmin(): App {
 
   if (serviceAccount) {
     try {
-      const parsed = JSON.parse(serviceAccount);
+      const parsed = parseServiceAccount(serviceAccount);
       console.log('Firebase Admin: Using service account for project:', parsed.project_id);
       return initializeApp({
         credential: cert(parsed),

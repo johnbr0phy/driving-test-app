@@ -151,18 +151,24 @@ Finish when python3 -I tools/fastbuild/check_facts.py tools/next100/${id} prints
     { label: `research:${id}`, phase: 'Research', schema: STEP, model: BUILD_MODEL })
   if (!r || r.status !== 'ok') return fail(r?.reason || 'research died')
 
-  // Fact gate: a fresh reader applies the level test before any question exists.
+  // Fact gate: a fresh reader applies the level test before any question exists. A second round
+  // reads only the facts the fix added; when the fix only removed facts, there is nothing new to
+  // gate (Dec 4 2026, ai200: 16 cuts, no segment short, so the second read was skipped).
+  let newFacts = null
   for (let round = 1; ; round++) {
-    const g = await agent(`${COMMON} Change no files. Read tools/fastbuild/BUILDER.md section 2 ("The level test"), then tools/next100/${id}/spec.json (categories only), tools/next100/${id}/sources.md and tools/next100/${id}/facts.py. For each fact decide whether it fails any of the five tests: common sense (an untrained adult would get it right), not used on the job or in the real exam (document numbers, codes, dates of courses), above the candidate's level (planner, designer or approver figures), one study's result, or unstable or source-dependent without the source named. Return every failing fact id with the test it fails, and the segments that would be left with fewer good facts than check_facts requires.`,
+    const scope = newFacts ? `Read ONLY these fact ids: ${JSON.stringify(newFacts)}; every other fact already passed.` : 'Read every fact.'
+    const g = await agent(`${COMMON} Change no files. Read tools/fastbuild/BUILDER.md section 2 ("The level test"), then tools/next100/${id}/spec.json (categories only), tools/next100/${id}/sources.md and tools/next100/${id}/facts.py. ${scope} For each fact decide whether it fails any of the five tests: common sense (an untrained adult would get it right), not used on the job or in the real exam (document numbers, codes, dates of courses), above the candidate's level (planner, designer or approver figures), one study's result, or unstable or source-dependent without the source named. Return every failing fact id with the test it fails, and the segments that would be left with fewer good facts than check_facts requires.`,
       { label: `fact-gate:${id}:${round}`, phase: 'Fact gate', schema: FACTGATE, model: BLIND_MODEL })
     if (g && !g.cut.length && !g.short.length) break
     if (round >= GATE.factRounds) return fail(`fact gate: ${g?.cut.length ?? '?'} facts still failing after ${round} rounds`, ['fact sheet'])
     kinds.push(...(g?.cut || []).map((c) => `fact cut: ${c.why}`))
     const fx = await agent(`${COMMON} ${ONLY(id)} ${FETCH}
 The fact gate cut these facts from tools/next100/${id}/facts.py: ${JSON.stringify(g.cut)}. Short segments: ${JSON.stringify(g.short)}.
-Remove each cut fact and, where a segment needs more, add facts that pass the level test in tools/fastbuild/BUILDER.md section 2, each from an official source recorded (dated) in sources.md. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS.`,
+Remove each cut fact and, where a segment needs more, add facts that pass the level test in tools/fastbuild/BUILDER.md section 2, each from an official source recorded (dated) in sources.md. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS. In notes, list the ids of the facts you added, comma-separated, or "none".`,
       { label: `fact-fix:${id}:${round}`, phase: 'Fact gate', schema: STEP, model: BUILD_MODEL })
     if (!fx || fx.status !== 'ok') return fail(fx?.reason || 'fact fix died')
+    newFacts = (fx.notes || '').match(/F\d{3,}/g) || []
+    if (!newFacts.length) break
   }
 
   // Questions from approved facts only.

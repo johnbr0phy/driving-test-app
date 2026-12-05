@@ -105,3 +105,10 @@ own document number, issue and date printed on it; nothing from the provider was
   triangle on a Sentinel card means the holder must be accompanied; the card photo is updated
   sooner if your appearance changes significantly; a new sponsor needs a copy of your medical
   certificate.
+
+- Blind recheck fix, RT3170 Issue 11 (tectraining.co.uk copy above, read 2026-12-05): reconfirmed
+  W is 'whisky' in the phonetic alphabet; full-length trousers are the one compulsory workwear item
+  (no sleeve rule); OLE carries 25,000 volts AC or, where trams or metro trains use the line, up to
+  750 volts DC; red triangle means the holder must be accompanied on the infrastructure; if you do
+  not know which direction trains run, find an alternative route; if you do not move back after a
+  site warden's 'get back!', the warden gives a series of short blasts on a whistle or horn.

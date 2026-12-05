@@ -634,14 +634,14 @@
     "state": "ALL",
     "questionId": "UKPTS-ELE-014",
     "category": "ptsElectrified",
-    "question": "OLE on a line also used by trams or metro trains may carry what voltage?",
-    "optionA": "Up to 1,500 volts DC",
+    "question": "Per RT3170, OLE on a line that trams or metro trains also use may carry up to what?",
+    "optionA": "Up to 25,000 volts DC",
     "optionB": "Up to 750 volts DC",
     "optionC": "Up to 3,000 volts DC",
     "optionD": "Up to 11,000 volts AC",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "RT3170 says OLE normally carries 25,000 volts AC, but may carry up to 750 volts DC where trams or metro trains use the line."
+    "explanation": "RT3170 says OLE provides trains with 25,000 volts AC or, where trams or metro trains use the line, up to 750 volts DC."
   },
   {
     "type": "UKPTS",
@@ -844,14 +844,14 @@
     "state": "ALL",
     "questionId": "UKPTS-FIT-005",
     "category": "ptsFitness",
-    "question": "What does a red triangle on a Sentinel card show?",
-    "optionA": "Must be accompanied",
+    "question": "RT3170 lists symbols on a Sentinel card. What does the red triangle mean?",
+    "optionA": "Must be accompanied on track",
     "optionB": "Newly qualified in PTS",
-    "optionC": "Colour vision defect",
-    "optionD": "Medical due to expire",
+    "optionC": "Has a colour vision defect",
+    "optionD": "Medical is due to expire",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "RT3170 says a red triangle shows the holder must be accompanied. A green square is newly qualified and a blue circle a colour vision defect."
+    "explanation": "RT3170 says a red triangle means you must be accompanied when on the infrastructure. A green square means newly qualified in PTS and a blue circle a colour vision defect."
   },
   {
     "type": "UKPTS",
@@ -1224,12 +1224,12 @@
     "category": "ptsAccess",
     "question": "Which workwear does RT3170 make compulsory on the track?",
     "optionA": "Knee-length shorts",
-    "optionB": "Long-sleeved shirts",
+    "optionB": "Short-sleeved shirts",
     "optionC": "Steel-capped wellingtons",
     "optionD": "Full-length trousers",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "RT3170 says workwear should suit the work and conditions, and full-length trousers are compulsory."
+    "explanation": "RT3170 says workwear should suit the work and conditions. The one item it makes compulsory is full-length trousers, to protect you from lineside vegetation, slips, trips and falls."
   },
   {
     "type": "UKPTS",
@@ -1390,14 +1390,14 @@
     "state": "ALL",
     "questionId": "UKPTS-ACC-020",
     "category": "ptsAccess",
-    "question": "Walking alone, you are unsure which way trains run. What should you do?",
-    "optionA": "Walk in the cess, looking back often",
+    "question": "Walking alone, you do not know which direction trains run. What does RT3170 say to do?",
+    "optionA": "Walk in the four-foot facing ahead",
     "optionB": "Walk in the six-foot instead",
     "optionC": "Ask the Signaller, then walk on",
-    "optionD": "Find a different walking route",
+    "optionD": "Find an alternative route",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "RT3170 says avoid having your back to trains, and if you are unsure which direction trains run, find an alternative route."
+    "explanation": "RT3170 says avoid having your back to trains. If you do not know which direction trains run, find an alternative route."
   },
   {
     "type": "UKPTS",
@@ -1936,14 +1936,14 @@
     "state": "ALL",
     "questionId": "UKPTS-GRP-023",
     "category": "ptsGroupWork",
-    "question": "You ignore a site warden's first warning. What warning follows?",
+    "question": "A site warden shouts 'get back!' and you do not move back at once. What does RT3170 say the warden does next?",
     "optionA": "One long blast on the horn",
     "optionB": "Red flag waved at the whole group",
     "optionC": "Series of short whistle blasts",
-    "optionD": "Tap on the shoulder",
+    "optionD": "Hands you a written warning",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "If you do not move back, the site warden gives an urgent warning: a series of short blasts on a whistle or horn."
+    "explanation": "RT3170 says the site warden shouts 'get back!' if you stray towards an open line. If you do not move back straight away, the warden gives a series of short blasts on a whistle or horn."
   },
   {
     "type": "UKPTS",
@@ -2441,13 +2441,13 @@
     "questionId": "UKPTS-COM-019",
     "category": "ptsComms",
     "question": "In the railway phonetic alphabet, which word stands for the letter W?",
-    "optionA": "Whiskey",
+    "optionA": "Victor",
     "optionB": "Water",
     "optionC": "Whisky",
     "optionD": "Western",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "HB1 gives the phonetic alphabet with W as 'whisky'."
+    "explanation": "HB1 and RT3170 give the phonetic alphabet with W as 'whisky'. Victor stands for V."
   },
   {
     "type": "UKPTS",

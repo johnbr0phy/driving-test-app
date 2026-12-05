@@ -56,7 +56,7 @@ Q = [
  "The NHS says to check the circulation every 10 minutes by pressing the skin beyond the bandage and watching the colour return.",
  "Clinical: NHS cuts and grazes"),
 ("On a deep wound, where can you press to stop the bleeding?",
- "Onto or into it", ["Only round its edges", "On the pulse above it", "Only on top of it"],
+ "Onto or into it", ["Around or beside it", "Above or below it", "Behind or under it"],
  "The EFAW criteria describe applying direct pressure onto or into the wound, with wound packing for life-threatening bleeding.",
  "Outline: 1st4sport 5.2"),
 ("Which bleeding wound needs a 999 call, according to the NHS?",

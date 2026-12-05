@@ -93,7 +93,11 @@ then three wrong options of the same shape and length.
   awareness-course exams need this most. The specific fact must be one the worker uses on the
   job. A regulation, clause or part number, a unit or course code, or an accreditation date is
   trivia, not a replacement (Dec 4 2026: the auasbestos second pass swapped platitudes for
-  regulation numbers and course codes).
+  regulation numbers and course codes). It must also be at the candidate's level: a course for
+  workers tests what the worker does, not figures for planners, designers or approvers (notice
+  periods, traffic-volume thresholds, approval lead times, equipment specs). The autraffic second
+  pass swapped platitudes for WA and Queensland planner figures, and a blind reader then agreed
+  on only 157 of 200 (Dec 4 2026).
 - **Facts that change** (cloud limits, product defaults, service names): check each against the
   current official doc page and date it in sources.md; do not key what you remember (Dec 4 2026:
   regional NAT gateways and gp3 IOPS had moved on).

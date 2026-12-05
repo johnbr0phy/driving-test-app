@@ -89,6 +89,11 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 - Every new admin list uses `useTopN` + `ShowAllButton`; every admin GET route uses `requireAdmin()` and `cachedAdminPayload()`.
 - Claude API spend is capped at $200 a month. OpenAI fallback is limited to a verified, unexpired promotional grant of at most $200, with no automatic renewal assumption or paid top-ups. Text callers use `lib/server/ai.ts`, including maintenance agents via `scripts/ai-cli.ts`. Every job that calls the API checks and records its share through `lib/apiBudget.ts` (`docs/claude/question-quality.md`, "API budget"); a new job gets a share in `JOB_BUDGETS_USD`.
 
+**Protect search traffic** (John, 2026-12-05; details in `docs/claude/seo.md`, "Protect search traffic")
+- Pages that get Google clicks are hands-off without John's explicit OK: no change to their URL, title, description, h1, canonical, hreflang, redirects, robots or noindex rules, and no retiring them. Self-merging bots never touch these.
+- A removed or renamed indexable URL always gets a permanent (301) redirect to its replacement in the same PR.
+- One SEO change to ranking pages at a time; wait for the next weekly Search Console report before the next one.
+
 **URLs and email**
 - Build absolute URLs on `SITE_URL` from `lib/siteUrl.ts` (www host). Emails always use full `https://www.tigertest.io/<path>` links. Never put a link in a Gmail draft made through the Gmail connector (it rewrites links); give John paste-ready text instead.
 - Adding a campaign cron: bump `CAMPAIGN_CRON_COUNT` (`lib/email-quota.ts`). Every scheduled job leaves a heartbeat the watchdog can read.

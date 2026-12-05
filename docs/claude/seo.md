@@ -2,6 +2,16 @@
 
 Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code changes.
 
+### Protect search traffic (Dec 5 2026)
+
+Google sends most of the site's traffic, so changes that can move rankings are slow and deliberate. John asked for these rules after a review of the Search Console indexing emails.
+
+- **Which pages count:** `/`, the DMV hub and its 51 state pages, and every page with clicks in the latest Search Console report (`reports/<date>.md` on the `gsc-data` branch). Check the report before changing a page; when it is not available, treat the page as ranking.
+- **Hands-off without John's OK:** URL, title, description, h1, canonical, hreflang, redirects, `app/robots.ts` rules, noindex, sitemap removal, or retiring the page. Body copy, sample questions and the try card may change as usual. Self-merging bots (source triage, question audit, exam upkeep, search gaps) never touch these fields on any indexable page.
+- **Every removed or renamed indexable URL gets a 301** to its closest replacement in the same PR (`next.config.ts` `redirects()`). A 404 for a page that never shipped, or for a non-page path such as `/_next/static/`, needs nothing.
+- **One change at a time:** ship one SEO change to ranking pages, then wait for the next Monday Search Console report (`gsc-report.yml`) before the next, so a drop traces to one cause. A family falling 30%+ after a change is reverted first and investigated after.
+- **Search Console emails** about noindex, robots-blocked, page-with-redirect and alternate-canonical pages are expected for app routes, the apex host and old URLs. Act only when an affected URL is a sitemap page.
+
 ### SEO conventions
 
 - **Audit (Nov 21 2026).** `npm run seo:audit` (`scripts/seo-audit.ts`) crawls every sitemap URL on the live site in about a minute and checks these conventions: status, redirects, noindex, canonical, title, description, one h1, Content-Language, hreflang (absolute, in the sitemap, reciprocal, x-default), JSON-LD (valid, FAQ text visible, no entities, `#organization`, dateModified), OG images, broken internal links and orphans, plus robots.txt, crawler user agents, sitemaps, llms.txt, the IndexNow key, host redirects and soft 404s. Errors exit 1; warnings never fail. `.github/workflows/seo-audit.yml` runs it every Monday (job summary plus an artifact), and the `seo-audit` skill runs it, fixes, and adds the judgement checks. Nov 23 2026 warnings: `fewContextLinks` (a landing under 3 links from other pages' `<main>`), `factMismatch` (FAQ count or pass mark not in the ExamFacts answer), `faqBoilerplate` (a page family whose FAQ is mostly shared answers) and `aiCrawlerContent` (40 landings fetched as GPTBot and ClaudeBot must get the same text, h1 and ExamFacts answer). Add a rule there with each new convention. Page-level `openGraph` replaces the root one entirely, so set `images` (`shareImageUrl()`) on every indexable page that sets `openGraph`.

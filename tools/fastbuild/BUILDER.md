@@ -103,8 +103,13 @@ categories are written:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id>
 ```
-Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors. Then make
-the reviewer files (the reviewers never see the bank):
+Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors.
+
+Before handing off, read each category's options with the stems covered. If you can pick the key
+from the options alone (it is the only true-sounding, safe, professional or complete one) in more
+than 3 items of 5, rewrite that category's wrong options as plausible errors. On the Dec 4 2026 run
+four of eight banks failed the options-only review this way, and the fix pass rewrote 72 to 158
+items per bank (John, 2026-12-04). Then make the reviewer files (the reviewers never see the bank):
 ```bash
 python3 -I tools/blind_answers.py make <bankFile> /tmp/fastbuild/<id>/blind
 python3 -I tools/options_only.py make <bankFile> /tmp/fastbuild/<id>/opts

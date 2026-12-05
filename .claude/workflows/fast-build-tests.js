@@ -3,7 +3,7 @@ export const meta = {
   description: 'Fast build: research and an approved fact sheet first, questions only from the facts, an options-only gate with confirmed cues, one blind review, then the scaffolder wires every exam that passed',
   whenToUse: 'The /fast-build skill runs this with args {ids, branch}. A leaner sibling of /build-tests for v1 exams; /build-tests is unchanged. Documented in tools/fastbuild/WORKFLOW.md.',
   phases: [
-    { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included)' },
+    { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included), and one search drops exams the owner has retired' },
     { title: 'Research', detail: 'one builder per exam: official sources and a fact sheet (facts.py), no questions yet' },
     { title: 'Fact gate', detail: 'a fresh reader cuts facts that are common sense, trivia, planner-level, single-study or unstable' },
     { title: 'Write', detail: 'the builder writes every question from approved facts; check_bank --require-facts' },
@@ -88,6 +88,7 @@ const FIXED = {
     status: { type: 'string', enum: ['ok', 'failed'] },
     changed: { type: 'integer' },
     replaced: { type: 'array', items: { type: 'string' }, description: 'questionIds now asking about a different fact' },
+    changedIds: { type: 'array', items: { type: 'string' }, description: 'every questionId whose stem, options or key changed' },
     kinds: { type: 'array', items: { type: 'string' }, description: 'kinds of fault fixed, a few words each, for the Learn phase' },
     notes: { type: 'string' },
   },
@@ -104,7 +105,9 @@ const GATEDUP = {
   required: ['buildable', 'dropped'],
 }
 phase('Duplicate check')
-const dup = await agent(`${COMMON} Run from ${REPO}: npx tsx scripts/check-duplicates.ts ${IDS.join(',')}. Return as buildable the ids it prints as CLEAR or "REVIEW (notDuplicate given)", and as dropped every other id with its first reason line. Change no files.`,
+// The same agent checks that each exam is still offered: Dec 4 2026, az204 cost a full research
+// run before the builder found Microsoft had retired it in July.
+const dup = await agent(`${COMMON} Run from ${REPO}: npx tsx scripts/check-duplicates.ts ${IDS.join(',')}. Return as buildable the ids it prints as CLEAR or "REVIEW (notDuplicate given)", and as dropped every other id with its first reason line. Then, for each buildable id, run one WebSearch for the exam's name plus "retired" and look only at the exam owner's own pages in the results: if the owner says the exam is retired or no longer offered, move it to dropped with reason "retired: <date> <replacement, if any>". ${FETCH} Change no files.`,
   { label: 'duplicate-check', phase: 'Duplicate check', schema: GATEDUP, effort: 'low', model: SURFACE_MODEL })
 const BUILD_IDS = IDS.filter((id) => dup && dup.buildable.includes(id))
 const DROPPED = IDS.filter((id) => !BUILD_IDS.includes(id)).map((id) => ({ id, status: 'failed', notes: (dup?.dropped || []).find((d) => d.id === id)?.reason || 'duplicate check did not clear it' }))
@@ -151,18 +154,24 @@ Finish when python3 -I tools/fastbuild/check_facts.py tools/next100/${id} prints
     { label: `research:${id}`, phase: 'Research', schema: STEP, model: BUILD_MODEL })
   if (!r || r.status !== 'ok') return fail(r?.reason || 'research died')
 
-  // Fact gate: a fresh reader applies the level test before any question exists.
+  // Fact gate: a fresh reader applies the level test before any question exists. A second round
+  // reads only the facts the fix added; when the fix only removed facts, there is nothing new to
+  // gate (Dec 4 2026, ai200: 16 cuts, no segment short, so the second read was skipped).
+  let newFacts = null
   for (let round = 1; ; round++) {
-    const g = await agent(`${COMMON} Change no files. Read tools/fastbuild/BUILDER.md section 2 ("The level test"), then tools/next100/${id}/spec.json (categories only), tools/next100/${id}/sources.md and tools/next100/${id}/facts.py. For each fact decide whether it fails any of the five tests: common sense (an untrained adult would get it right), not used on the job or in the real exam (document numbers, codes, dates of courses), above the candidate's level (planner, designer or approver figures), one study's result, or unstable or source-dependent without the source named. Return every failing fact id with the test it fails, and the segments that would be left with fewer good facts than check_facts requires.`,
+    const scope = newFacts ? `Read ONLY these fact ids: ${JSON.stringify(newFacts)}; every other fact already passed.` : 'Read every fact.'
+    const g = await agent(`${COMMON} Change no files. Read tools/fastbuild/BUILDER.md section 2 ("The level test"), then tools/next100/${id}/spec.json (categories only), tools/next100/${id}/sources.md and tools/next100/${id}/facts.py. ${scope} For each fact decide whether it fails any of the five tests: common sense (an untrained adult would get it right), not used on the job or in the real exam (document numbers, codes, dates of courses), above the candidate's level (planner, designer or approver figures), one study's result, or unstable or source-dependent without the source named. Return every failing fact id with the test it fails, and the segments that would be left with fewer good facts than check_facts requires.`,
       { label: `fact-gate:${id}:${round}`, phase: 'Fact gate', schema: FACTGATE, model: BLIND_MODEL })
     if (g && !g.cut.length && !g.short.length) break
     if (round >= GATE.factRounds) return fail(`fact gate: ${g?.cut.length ?? '?'} facts still failing after ${round} rounds`, ['fact sheet'])
     kinds.push(...(g?.cut || []).map((c) => `fact cut: ${c.why}`))
     const fx = await agent(`${COMMON} ${ONLY(id)} ${FETCH}
 The fact gate cut these facts from tools/next100/${id}/facts.py: ${JSON.stringify(g.cut)}. Short segments: ${JSON.stringify(g.short)}.
-Remove each cut fact and, where a segment needs more, add facts that pass the level test in tools/fastbuild/BUILDER.md section 2, each from an official source recorded (dated) in sources.md. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS.`,
+Remove each cut fact and, where a segment needs more, add facts that pass the level test in tools/fastbuild/BUILDER.md section 2, each from an official source recorded (dated) in sources.md. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS. In notes, list the ids of the facts you added, comma-separated, or "none".`,
       { label: `fact-fix:${id}:${round}`, phase: 'Fact gate', schema: STEP, model: BUILD_MODEL })
     if (!fx || fx.status !== 'ok') return fail(fx?.reason || 'fact fix died')
+    newFacts = (fx.notes || '').match(/F\d{3,}/g) || []
+    if (!newFacts.length) break
   }
 
   // Questions from approved facts only.
@@ -201,15 +210,28 @@ New facts are allowed only if the sheet has run out in a category; each must pas
 Settle the blind review of exam "${id}" (python3 -I tools/blind_answers.py score ${blind.dir}). Agreement ${blind.agreement}.
 Disagreements and items flagged as flawed or with two defensible answers: ${JSON.stringify(toSettle)}. For each, check the fact and its source in sources.md: fix a wrong key, make an item single-answer, name the source in the stem where sources vary, or change the item to another approved fact. Keep a key the source confirms; a reader who does not know a specific rule is not a reason to change it.
 Items the reader had to reread: ${JSON.stringify(blind.reread || [])}. Rewrite each in plain words (.claude/skills/exam-bank/references/plain-language.md), same fact and key.
-Keep questionIds. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts must print ALL PASS. Return changed, the questionIds now testing a different fact, and the kinds of fault you fixed.`,
+Keep questionIds. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts must print ALL PASS. Return changed, every questionId you changed (changedIds), the questionIds now testing a different fact, and the kinds of fault you fixed.`,
       { label: `blind-fix:${id}`, phase: 'Blind review', schema: FIXED, model: BUILD_MODEL })
     if (!fx || fx.status !== 'ok') return fail(fx?.notes || 'blind fix died', kinds)
     kinds.push(...(fx.kinds || []))
-    // Items that now test a different fact get one more read by both readers.
-    if ((fx.replaced || []).length) {
-      const o2 = await optionsOnly(id, bankFile, 'final')
-      if (!o2.pass) return fail(`options-only failed after blind fixes: ${o2.verdict}`, kinds)
-      blind = await blindReview(id, bankFile, 2)
+    // Changed items get one more read by both readers, on those items only (Dec 4 2026, ai200:
+    // 12 changed items were re-read in about a tenth of a full bank's cost).
+    const changedIds = fx.changedIds || fx.replaced || []
+    if (changedIds.length) {
+      const sub = `/tmp/fastbuild/${id}/changed.json`
+      await agent(`${COMMON} Write ${sub}: the rows of ${bankFile} whose questionId is in ${JSON.stringify(changedIds)}, as a JSON list (python3 -I -c with json). Return "done".`,
+        { label: `changed-make:${id}`, phase: 'Blind review', effort: 'low', model: SURFACE_MODEL })
+      const o2 = await optionsOnly(id, sub, 'final')
+      // On a small set the bank-wide ratios mean little: count confirmed cues and recognised keys.
+      if ((o2.confirmedCues || []).length) return fail(`confirmed giveaways after blind fixes: ${o2.confirmedCues.join(', ')}`, kinds)
+      const b2 = await blindReview(id, sub, 'final')
+      const bad = [...(b2.disagreements || []), ...(b2.flagged || [])]
+      if (bad.length) {
+        const fx2 = await agent(`${COMMON} ${ONLY(id)} ${FETCH}
+After the blind fixes of exam "${id}", a fresh blind reader still disagrees with or flags: ${JSON.stringify(bad)} (detail: python3 -I tools/blind_answers.py score ${b2.dir}). Settle each against sources.md as before. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts must print ALL PASS.`,
+          { label: `blind-fix2:${id}`, phase: 'Blind review', schema: FIXED, model: BUILD_MODEL })
+        if (!fx2 || fx2.status !== 'ok') return fail(fx2?.notes || 'second blind fix died', kinds)
+      }
     }
   }
   if (blind.agreement < GATE.blindFloor) return fail(`blind agreement ${blind.agreement} is under ${GATE.blindFloor}: the bank is off level or off source`, kinds)

@@ -1233,7 +1233,9 @@
       "sells": 1.0,
       "search": [
         "az-204"
-      ]
+      ],
+      "supersededBy": "ai200",
+      "note": "Retired by Microsoft on 2026-07-31 (study guide banner and the retired-exams list, fetched 2026-12-04). Replaced by AI-200."
     },
     {
       "id": "az500",
@@ -5416,6 +5418,26 @@
         "ma basic firearms safety course test"
       ],
       "note": "Required basic firearms safety course for an LTC (M.G.L. c. 140 s. 131P, as amended by Chapter 135 of 2024). Sources: M.G.L. c. 140 ss. 121-131Q, 501 CMR, EOPSS/MSP course requirements. Stop if the state curriculum or test standard cannot be read."
+    },
+    {
+      "id": "ai200",
+      "name": "Microsoft Azure AI Cloud Developer Associate AI-200",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "az900",
+        "az104",
+        "awssaa"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ai-200",
+        "ai 200",
+        "azure ai cloud developer",
+        "az-204"
+      ],
+      "notDuplicate": "Microsoft Azure developer exam; genaileader is a Google Cloud business exam, matched only on the word AI."
     }
   ]
 }

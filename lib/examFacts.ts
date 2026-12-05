@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ai200: {
+    answer:
+      "Microsoft Exam AI-200, Developing AI Cloud Solutions on Azure, earns the Microsoft Certified: Azure AI Cloud Developer Associate certification. It is a proctored exam of 120 minutes that may include interactive components, and you need a score of 700 or greater to pass. It covers containerized solutions, Azure data services for AI, messaging and Azure Functions, and security and monitoring. Microsoft retired the earlier developer exam, AZ-204, on July 31, 2026.",
+    rows: [
+      { label: "Time", value: "120 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Delivery", value: "Proctored; may include interactive components" },
+      { label: "Languages", value: "13, including English, Japanese, Chinese, German, French, Spanish and Portuguese (Brazil)" },
+    ],
+    basedOn: "the Microsoft AI-200 study guide (updated October 30, 2026) and the AI-200 exam and certification pages, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam AI-200", url: "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-200" },
+  },
   ffii: {
     answer:
       "The Firefighter II written exam is the knowledge test for Firefighter II certification, set by each state fire academy or certifying agency on the NFPA 1010 (formerly NFPA 1001) Firefighter II job performance requirements, with a separate practical skills test. Pennsylvania and Utah give 100 multiple-choice questions and Kansas gives 50, and these agencies set 70% to pass.",

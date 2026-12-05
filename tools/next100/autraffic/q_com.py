@@ -63,7 +63,7 @@ Q = [
      "Operating procedures and protocols", ["Radio repair and soldering work", "Frequency licensing law and its fees", "Antenna design and tower mast heights"],
      "The knowledge evidence lists radio operations procedures and protocols.", P + " AR knowledge evidence"),
     ("Which document must a trainee locate and complete at least once during RIIWHS205E assessment?",
-     "Incident report", ["Payroll claim form", "Tax return", "Fuel docket"],
+     "Incident report", ["Plant pre-start form", "Daily timesheet", "Site visitor log"],
      "The performance evidence includes locating and completing at least one incident report.", "RIIWHS205E AR performance evidence"),
     ("Before work starts, what must everyone on a RIIWHS302E job understand?",
      "Roles, tasks, safety and reporting", ["Each other's pay and leave balances", "The client's full contract price", "How the TGS design software works"],

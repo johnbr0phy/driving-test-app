@@ -69,7 +69,7 @@ Q = [
      "USFA NFIRS Basic Module, purpose"),
     ("What is the last step before you route or file a completed incident report?",
      "Proofread it for accuracy",
-     ["Delete all the draft copies", "Read it aloud over the radio", "Have the property owner sign it"],
+     ["Delete the drafts", "Read it aloud over the radio", "Have the property owner sign it"],
      "The skill sheet steps end with proofreading for accuracy and completeness, then routing, filing or forwarding by local criteria.",
      "WSP FF II skill sheet 2"),
     ("A team leader radios command for help. Which three things should the report cover?",
@@ -79,7 +79,7 @@ Q = [
      "WSP FF II skill sheet 3"),
     ("Your crew will run low on air before the task is done. Whom do you ask for a relief crew?",
      "Your assigned supervisor",
-     ["The dispatch center directly", "The nearest engine company", "The Public Information Officer"],
+     ["The dispatch center directly", "The nearest engine", "The Public Information Officer"],
      "Team needs are communicated to the supervisor through the chain of command, using department radio procedures, so the assignment is finished safely.",
      "Oregon FF II Task Book 7.2.2"),
 ]

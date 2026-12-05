@@ -72,7 +72,7 @@ Q = [
      "Temporary safety barrier", ["Written safe work procedure", "Crew training session on site", "Site induction for all visitors"],
      "Procedures, training and inductions are administrative. A temporary safety barrier physically separates people from traffic, which is isolation.", A),
     ("Which factor does WorkSafe ACT list for a temporary traffic management risk assessment?",
-     "Pedestrian movement", ["Workers' home suburbs", "Colour of the signs", "Brand of the radios"],
+     "Pedestrian movement", ["Workers' pay rates", "Age of the work vehicles", "Brand of the radios"],
      "Listed factors include scope and duration, site layout, traffic density and speed, time of day, site hazards, pedestrian movement, wet conditions, plant and worker experience.", "WorkSafe ACT TTM hazards"),
     ("Which step of risk management checks that controls work as planned?",
      "Reviewing", ["Identifying hazards", "Assessing the risk", "Choosing the controls"],

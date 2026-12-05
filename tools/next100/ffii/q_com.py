@@ -30,7 +30,7 @@ Q = [
      "FEMA ICS Review Document, Command Staff"),
     ("Representatives from the gas utility and the Red Cross arrive at a fire. Which command staff member is their contact?",
      "Liaison Officer",
-     ["Public Information Officer", "Operations Section Chief", "Incident Safety Officer"],
+     ["Public Information Officer", "Operations Section Chief", "Safety Officer"],
      "The Liaison Officer is the point of contact for agency representatives and tracks assisting and cooperating agencies.",
      "FEMA ICS Review Document, Command Staff"),
     ("Which ICS section directs all tactical work such as fire attack and search?",

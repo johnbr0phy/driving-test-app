@@ -24,7 +24,7 @@ Q = [
      "NSW RFS thermal imaging liftout"),
     ("Which use of a thermal imager does the Firefighter II JPR list?",
      "Liquid levels in tanks",
-     ["Measuring the oxygen level", "Reading flammable gas levels", "Checking for carbon monoxide"],
+     ["Oxygen levels", "Reading flammable gas levels", "Checking for carbon monoxide"],
      "The JPR covers locating victims, hot spots and liquid levels in containers. The imager cannot measure gases such as oxygen or CO.",
      "Oregon task book 7.3.3; NIST TN 1499 Table 4-3"),
     ("During overhaul, how does a thermal imager help the crew?",

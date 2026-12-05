@@ -35,7 +35,7 @@ Q = [
      "NWCG Foam vs Fire, drain time"),
     ("Gasoline has spilled from a wrecked car but has not ignited. Why cover it with foam?",
      "To hold down the vapors",
-     ["To cool the steel in the car", "To dilute it until it is safe", "To wash it into the drain"],
+     ["To cool the steel in the car", "To dilute it until it is safe", "To wash it away"],
      "Foam suppresses vapor release from the fuel surface, which can stop a spill from igniting.",
      "Tennessee QS Foam, how foam extinguishes"),
     ("How does a foam blanket stop flames from reaching a burning liquid's surface?",

@@ -41,7 +41,7 @@ Q = [
      "In line with the TGS", ["In any order that is quick", "Nearest the crew first", "All at once by one person"],
      "Criterion 3.1 is to confirm devices and signs are removed according to the traffic guidance scheme.", S6 + " 3.1"),
     ("What happens to signs and devices after removal under RIIWHS206?",
-     "Cleaned, checked and stored", ["Left at the roadside for pickup", "Thrown in the site skip", "Sold on to the client"],
+     "Cleaned, checked and stored", ["Left stacked on the verge", "Stored as they came off", "Handed to the council"],
      "Devices, signs, tools and equipment are cleaned, checked, maintained and stored according to workplace policies.", S6 + " 3.2"),
     ("WorkSafe ACT says a site logbook should record what about signs?",
      "When and where each went up or down", ["Brand and purchase cost of each sign", "Who painted each of the sign faces", "How often each one was cleaned"],

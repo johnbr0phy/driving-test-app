@@ -774,11 +774,15 @@ export interface GiftEmailContent {
   recipientName: string;
   recipientEmail: string;
   message: string;
-  /** /gift/claim#g=..&t=.. */
+  /** https://www.tigertest.io/g#K7QM-9XPD-RT3W */
   claimUrl: string;
+  /** The bare code, K7QM9XPDRT3W. */
+  code: string;
   /** "Thursday, December 25", or null when it goes out now. */
   sendDateLabel: string | null;
 }
+
+const giftCodeLabel = (code: string) => esc(code.match(/.{1,4}/g)?.join("-") ?? code);
 
 function giftNote(c: Pick<GiftEmailContent, "message" | "fromName">): string {
   if (!c.message) return "";
@@ -805,7 +809,7 @@ export function giftRecipientEmail(c: GiftEmailContent): string {
       giftNote(c),
       p("Premium adds the extra training sets and practice tests, timed mock exams where a test has them, and your full stats, on the DMV permit test and hundreds of other exams."),
       cta(`${c.claimUrl.replace("#", `?${utm("gift")}#`)}`, "Claim your gift"),
-      p("Tap the button, then sign in or make a free account. Premium goes on that account, on every device you sign in on. The gift does not expire."),
+      p(`Tap the button, then sign in or make a free account. Premium goes on that account, on every device you sign in on. The gift does not expire. Your gift code is <strong style="font-weight: 700; letter-spacing: 1px;">${giftCodeLabel(c.code)}</strong>, if you ever need to type it in at tigertest.io/g.`),
       signoff("Happy studying,"),
     ].filter(Boolean).join("\n"),
   });
@@ -829,8 +833,8 @@ export function giftReceiptEmail(c: GiftEmailContent): string {
         ? `We'll email it to them on <strong style="font-weight: 600;">${esc(c.sendDateLabel)}</strong> at about 8am your time, with your note and a button to claim it.`
         : "We've just emailed it to them, with your note and a button to claim it."),
       giftNote(c),
-      p("Want to hand it over yourself, in a card or a message? Here is the gift link. Anyone with it can claim the gift once, so keep it to the two of you."),
-      p(`<a href="${esc(c.claimUrl)}" style="color: #FF6B35; word-break: break-all;">${esc(c.claimUrl)}</a>`),
+      p("Want to hand it over yourself, in a card or a message? Here is the gift link and its code. Anyone with them can claim the gift once, so keep them to the two of you."),
+      p(`<a href="${esc(c.claimUrl)}" style="color: #FF6B35; word-break: break-all;">${esc(c.claimUrl.replace(/^https:\/\/www\./, ""))}</a><br>Gift code: <strong style="font-weight: 700; letter-spacing: 1px;">${giftCodeLabel(c.code)}</strong> (they can type it in at tigertest.io/g)`),
       p("If they already have Premium, they can turn the gift down when they open it and we'll refund you. Reply to this email if anything looks wrong and a human will read it."),
       signoff("Thanks,"),
     ].filter(Boolean).join("\n"),

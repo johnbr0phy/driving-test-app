@@ -2,13 +2,13 @@
 // read and written only here, through the admin SDK), the emails, claiming
 // and refunding. The rules and the flow are described in lib/gift.ts.
 
-import { randomBytes, timingSafeEqual } from 'crypto';
+import { randomBytes, randomInt } from 'crypto';
 import type Stripe from 'stripe';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { getStripe } from '@/lib/stripe';
 import { sendEmail } from '@/lib/resend';
 import { SITE_URL } from '@/lib/siteUrl';
-import { giftClaimUrl, giftDateLabel, giftDue, type GiftRequest, type GiftStatus } from '@/lib/gift';
+import { GIFT_CODE_ALPHABET, GIFT_CODE_LENGTH, giftClaimUrl, giftDateLabel, giftDue, normalizeGiftCode, type GiftRequest, type GiftStatus } from '@/lib/gift';
 import {
   giftReceiptEmail, giftReceiptSubject, giftRecipientEmail, giftRecipientSubject,
   giftRefundedEmail, giftRefundedSubject, type GiftEmailContent,
@@ -18,7 +18,8 @@ export const GIFTS = 'gifts';
 
 export interface GiftRecord extends GiftRequest {
   status: GiftStatus;
-  token: string;
+  /** The gift code (lib/gift.ts): the only thing needed to claim it. */
+  code: string;
   /** The buyer's IANA time zone, for the date in their receipt. */
   timeZone: string | null;
   /** Signed in when buying (optional). */
@@ -39,8 +40,10 @@ export function newGiftId(): string {
   return randomBytes(12).toString('hex');
 }
 
-export function newGiftToken(): string {
-  return randomBytes(24).toString('base64url');
+export function newGiftCode(): string {
+  let code = '';
+  for (let i = 0; i < GIFT_CODE_LENGTH; i++) code += GIFT_CODE_ALPHABET[randomInt(GIFT_CODE_ALPHABET.length)];
+  return code;
 }
 
 export function validTimeZone(tz: unknown): string | null {
@@ -57,13 +60,14 @@ export function isGiftSession(session: Stripe.Checkout.Session): boolean {
   return session.metadata?.gift === '1' && typeof session.metadata?.giftId === 'string';
 }
 
-function emailContent(g: GiftRecord, id: string): GiftEmailContent {
+function emailContent(g: GiftRecord): GiftEmailContent {
   return {
     fromName: g.fromName,
     recipientName: g.recipientName,
     recipientEmail: g.recipientEmail,
     message: g.message,
-    claimUrl: giftClaimUrl(SITE_URL, id, g.token),
+    claimUrl: giftClaimUrl(SITE_URL, g.code),
+    code: g.code,
     sendDateLabel: g.sendNow ? null : giftDateLabel(g.sendAt, g.timeZone ?? undefined),
   };
 }
@@ -117,7 +121,7 @@ export async function fulfillGift(session: Stripe.Checkout.Session, amountUsdCen
 
   const g = (await ref.get()).data() as GiftRecord;
   if (!g.receiptSentAt && g.buyerEmail) {
-    const c = emailContent(g, giftId);
+    const c = emailContent(g);
     const r = await sendEmail({
       to: g.buyerEmail, subject: giftReceiptSubject(c), html: giftReceiptEmail(c), replyTo: REPLY_TO,
       kind: 'transactional', idempotencyKey: `gift-receipt-${giftId}`,
@@ -133,7 +137,7 @@ export async function deliverGift(giftId: string): Promise<'sent' | 'not_due' | 
   const ref = getAdminDb().collection(GIFTS).doc(giftId);
   const g = (await ref.get()).data() as GiftRecord | undefined;
   if (!g || !giftDue(g)) return 'not_due';
-  const c = emailContent(g, giftId);
+  const c = emailContent(g);
   const r = await sendEmail({
     to: g.recipientEmail, subject: giftRecipientSubject(c), html: giftRecipientEmail(c), replyTo: REPLY_TO,
     kind: 'transactional', idempotencyKey: `gift-recipient-${giftId}`,
@@ -157,20 +161,19 @@ export async function dueGiftIds(limit = 200): Promise<string[]> {
     .map((d) => d.id);
 }
 
-async function readGift(giftId: string, token: string): Promise<{ ref: FirebaseFirestore.DocumentReference; gift: GiftRecord } | null> {
-  if (!/^[a-f0-9]{24}$/.test(giftId)) return null;
-  const ref = getAdminDb().collection(GIFTS).doc(giftId);
-  const gift = (await ref.get()).data() as GiftRecord | undefined;
-  if (!gift || gift.status === 'pending' || typeof gift.token !== 'string') return null;
-  const a = Buffer.from(gift.token);
-  const b = Buffer.from(token);
-  if (a.length !== b.length || !timingSafeEqual(a, b)) return null;
-  return { ref, gift };
+async function readGift(rawCode: string): Promise<{ ref: FirebaseFirestore.DocumentReference; gift: GiftRecord } | null> {
+  const code = normalizeGiftCode(rawCode);
+  if (!code) return null;
+  const snap = await getAdminDb().collection(GIFTS).where('code', '==', code).limit(1).get();
+  const doc = snap.docs[0];
+  const gift = doc?.data() as GiftRecord | undefined;
+  if (!doc || !gift || gift.status === 'pending') return null;
+  return { ref: doc.ref, gift };
 }
 
 /** What the claim page shows before anyone signs in. */
-export async function giftPreview(giftId: string, token: string) {
-  const found = await readGift(giftId, token);
+export async function giftPreview(code: string) {
+  const found = await readGift(code);
   if (!found) return null;
   const { gift } = found;
   return {
@@ -184,8 +187,8 @@ export async function giftPreview(giftId: string, token: string) {
 export type ClaimOutcome = 'claimed' | 'already_yours' | 'already_premium' | 'claimed_by_other' | 'refunded' | 'not_found';
 
 /** Puts Premium on the signed-in account, once per gift. */
-export async function claimGift(uid: string, giftId: string, token: string): Promise<ClaimOutcome> {
-  const found = await readGift(giftId, token);
+export async function claimGift(uid: string, code: string): Promise<ClaimOutcome> {
+  const found = await readGift(code);
   if (!found) return 'not_found';
   const db = getAdminDb();
   const userRef = db.collection('users').doc(uid);
@@ -196,7 +199,7 @@ export async function claimGift(uid: string, giftId: string, token: string): Pro
     if (g.status === 'claimed') return g.claimedBy === uid ? 'already_yours' : 'claimed_by_other';
     if (user.data()?.subscription?.isPremium === true) return 'already_premium';
     const now = new Date().toISOString();
-    tx.set(userRef, { subscription: { isPremium: true, purchasedAt: now, giftId } }, { merge: true });
+    tx.set(userRef, { subscription: { isPremium: true, purchasedAt: now, giftId: found.ref.id } }, { merge: true });
     // A recipient who opened the buyer's copy before the email went out has
     // what they need: the scheduled email is no longer sent.
     tx.set(found.ref, { status: 'claimed', claimedBy: uid, claimedAt: now, deliveredAt: g.deliveredAt ?? now }, { merge: true });
@@ -209,9 +212,10 @@ export async function claimGift(uid: string, giftId: string, token: string): Pro
  * buyer in full and tell them. Only someone signed in to a Premium account
  * with the link can do this, and only before the gift is claimed.
  */
-export async function refundGift(uid: string, giftId: string, token: string): Promise<'refunded' | 'not_premium' | 'claimed' | 'not_found'> {
-  const found = await readGift(giftId, token);
+export async function refundGift(uid: string, code: string): Promise<'refunded' | 'not_premium' | 'claimed' | 'not_found'> {
+  const found = await readGift(code);
   if (!found) return 'not_found';
+  const giftId = found.ref.id;
   const db = getAdminDb();
   const user = (await db.collection('users').doc(uid).get()).data();
   if (user?.subscription?.isPremium !== true) return 'not_premium';
@@ -251,7 +255,7 @@ export async function createGiftDraft(req: GiftRequest, opts: { timeZone: string
   const record: GiftRecord = {
     ...req,
     status: 'pending',
-    token: newGiftToken(),
+    code: newGiftCode(),
     timeZone: opts.timeZone,
     buyerUid: opts.buyerUid,
     buyerEmail: null,

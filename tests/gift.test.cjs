@@ -5,7 +5,7 @@ const test = require("node:test");
 const assert = require("node:assert");
 const fs = require("node:fs");
 const path = require("node:path");
-const { parseGiftRequest, giftDue, giftClaimUrl, parseGiftFragment, localSendAt, cleanGiftText, GIFT_MESSAGE_MAX } = require("../lib/gift.ts");
+const { parseGiftRequest, giftDue, giftClaimUrl, parseGiftHash, normalizeGiftCode, formatGiftCode, GIFT_CODE_ALPHABET, localSendAt, cleanGiftText, GIFT_MESSAGE_MAX } = require("../lib/gift.ts");
 
 const NOW = Date.parse("2026-12-05T15:00:00Z");
 const DAY = 86_400_000;
@@ -49,11 +49,18 @@ test("a gift is due only when paid, unsent and its time has come", () => {
   assert.strictEqual(giftDue({ status: "paid", sendAt: at, deliveredAt: at }, NOW), false);
 });
 
-test("the claim link carries the id and token in the fragment and round-trips", () => {
-  const url = giftClaimUrl("https://www.tigertest.io", "0123456789abcdef01234567", "tok_abcdefghijklmnopqrstuv");
-  assert.ok(url.startsWith("https://www.tigertest.io/gift/claim#"));
-  assert.deepStrictEqual(parseGiftFragment(new URL(url).hash), { giftId: "0123456789abcdef01234567", token: "tok_abcdefghijklmnopqrstuv" });
-  assert.strictEqual(parseGiftFragment("#g=../x&t=abc"), null);
+test("the claim link is short, carries the code in the fragment and round-trips", () => {
+  const url = giftClaimUrl("https://www.tigertest.io", "K7QM9XPDRT3W");
+  assert.strictEqual(url, "https://www.tigertest.io/g#K7QM-9XPD-RT3W");
+  assert.strictEqual(parseGiftHash(new URL(url).hash), "K7QM9XPDRT3W");
+});
+
+test("a typed code is forgiving about case, spaces and dashes, strict about the rest", () => {
+  assert.strictEqual(normalizeGiftCode(" k7qm 9xpd-rt3w "), "K7QM9XPDRT3W");
+  assert.strictEqual(formatGiftCode("K7QM9XPDRT3W"), "K7QM-9XPD-RT3W");
+  assert.strictEqual(normalizeGiftCode("K7QM-9XPD-RT3"), null); // too short
+  assert.strictEqual(normalizeGiftCode("K7QM-9XPD-RT3O"), null); // O is never in a code
+  assert.ok(!/[01OIL]/.test(GIFT_CODE_ALPHABET));
 });
 
 test("a picked day is sent at 8am local time", () => {

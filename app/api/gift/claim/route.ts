@@ -1,4 +1,4 @@
-// POST /api/gift/claim { giftId, token, action?: "refund" } with the
+// POST /api/gift/claim { code, action?: "refund" } with the
 // recipient's Firebase ID token: claims the gift onto that account, or, for
 // an account that already has Premium, refunds the buyer instead.
 
@@ -16,15 +16,15 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'sign_in' }, { status: 401 });
   }
   const body = await request.json().catch(() => ({}));
-  const { giftId, token, action } = body as { giftId?: unknown; token?: unknown; action?: unknown };
-  if (typeof giftId !== 'string' || typeof token !== 'string') {
+  const { code, action } = body as { code?: unknown; action?: unknown };
+  if (typeof code !== 'string') {
     return NextResponse.json({ outcome: 'not_found' }, { status: 404 });
   }
   try {
-    const outcome = action === 'refund' ? await refundGift(uid, giftId, token) : await claimGift(uid, giftId, token);
+    const outcome = action === 'refund' ? await refundGift(uid, code) : await claimGift(uid, code);
     return NextResponse.json({ outcome }, { status: outcome === 'not_found' ? 404 : 200, headers: { 'Cache-Control': 'no-store' } });
   } catch (err) {
-    console.error(`[gift] ${action === 'refund' ? 'refund' : 'claim'} ${giftId} failed:`, err);
+    console.error(`[gift] ${action === 'refund' ? 'refund' : 'claim'} failed:`, err);
     return NextResponse.json({ outcome: 'error' }, { status: 500 });
   }
 }

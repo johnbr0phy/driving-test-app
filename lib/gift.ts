@@ -7,7 +7,7 @@
 // Stripe. The webhook marks the gift paid and emails the buyer a receipt with
 // a copy of the claim link. The recipient's email goes out at once, or at
 // 8am on the chosen date in the buyer's time zone (/api/cron/gift-delivery).
-// The recipient opens /gift/claim, signs in or makes a free account and
+// The recipient opens /g (the link, or the code typed in), signs in or makes a free account and
 // claims Premium onto it. Someone who already has Premium can refund the
 // gift instead of claiming it.
 
@@ -89,19 +89,43 @@ export function localSendAt(day: string): string | null {
 }
 
 /**
- * The claim link. The id and token ride in the fragment, so they never reach
- * a server log or analytics; the claim page posts them to the API.
+ * Gift codes: 12 characters from an alphabet with no look-alikes (no 0/O,
+ * 1/I/L), shown as K7QM-9XPD-RT3W, about 59 bits: unguessable, short enough
+ * to print in a card or type by hand. The code alone claims the gift.
  */
-export function giftClaimUrl(site: string, giftId: string, token: string): string {
-  return `${site}/gift/claim#g=${encodeURIComponent(giftId)}&t=${encodeURIComponent(token)}`;
+export const GIFT_CODE_ALPHABET = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
+export const GIFT_CODE_LENGTH = 12;
+
+/** Upper case, spaces and dashes dropped; null when not a code. */
+export function normalizeGiftCode(raw: unknown): string | null {
+  if (typeof raw !== "string") return null;
+  const s = raw.toUpperCase().replace(/[\s-]/g, "");
+  if (s.length !== GIFT_CODE_LENGTH) return null;
+  for (const ch of s) if (!GIFT_CODE_ALPHABET.includes(ch)) return null;
+  return s;
 }
 
-export function parseGiftFragment(hash: string): { giftId: string; token: string } | null {
-  const params = new URLSearchParams(hash.replace(/^#/, ""));
-  const giftId = params.get("g");
-  const token = params.get("t");
-  if (!giftId || !token || !/^[a-f0-9]{24}$/.test(giftId) || !/^[A-Za-z0-9_-]{20,80}$/.test(token)) return null;
-  return { giftId, token };
+/** K7QM9XPDRT3W -> K7QM-9XPD-RT3W */
+export function formatGiftCode(code: string): string {
+  return code.match(/.{1,4}/g)?.join("-") ?? code;
+}
+
+/**
+ * The claim link: https://www.tigertest.io/g#K7QM-9XPD-RT3W. The code rides
+ * in the fragment, so it never reaches a server log or analytics.
+ */
+export function giftClaimUrl(site: string, code: string): string {
+  return `${site}/g#${formatGiftCode(code)}`;
+}
+
+export function parseGiftHash(hash: string): string | null {
+  let raw = hash.replace(/^#/, "");
+  try {
+    raw = decodeURIComponent(raw);
+  } catch {
+    return null;
+  }
+  return normalizeGiftCode(raw);
 }
 
 /** Whether a paid gift's recipient email is due. */

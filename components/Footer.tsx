@@ -171,6 +171,9 @@ export function Footer() {
             <Link href="/teach" className={link}>
               {t("footer.forTeachers")}
             </Link>
+            <Link href="/gift" className={link}>
+              {t("footer.sendAGift")}
+            </Link>
             <Link href="/about" className={link}>
               {t("footer.about")}
             </Link>

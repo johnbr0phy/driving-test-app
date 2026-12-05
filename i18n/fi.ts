@@ -56,6 +56,7 @@ export const fi: TranslationKeys = {
     quoteIfPass: "lainaus etusivulle, kun pääset läpi!",
     makeAQuiz: "Tee visa",
     forTeachers: "Opettajille",
+    sendAGift: "Lähetä lahja",
     privacyPolicy: "Tietosuojaseloste",
     about: "Tietoa meistä",
   },

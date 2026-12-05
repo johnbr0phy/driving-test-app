@@ -56,6 +56,7 @@ export const de: TranslationKeys = {
     quoteIfPass: "ein Zitat für die Startseite, wenn du bestehst!",
     makeAQuiz: "Quiz erstellen",
     forTeachers: "Für Lehrkräfte",
+    sendAGift: "Geschenk senden",
     privacyPolicy: "Datenschutzerklärung",
     about: "Über uns",
   },

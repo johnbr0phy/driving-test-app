@@ -54,6 +54,7 @@ export const zh: TranslationKeys = {
     quoteIfPass: "欢迎发一句感言给我放在首页！",
     makeAQuiz: "制作测验",
     forTeachers: "教师专区",
+    sendAGift: "赠送礼物",
     privacyPolicy: "隐私政策",
     about: "关于我们",
   },

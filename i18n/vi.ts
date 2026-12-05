@@ -52,6 +52,7 @@ export const vi: TranslationKeys = {
     quoteIfPass: "một lời nhận xét cho trang chủ nếu bạn thi đậu!",
     makeAQuiz: "Tạo bài kiểm tra",
     forTeachers: "Dành cho giáo viên",
+    sendAGift: "Gửi quà tặng",
     privacyPolicy: "Chính sách quyền riêng tư",
     about: "Giới thiệu",
   },

@@ -13,7 +13,7 @@ export const TIGER_EXAM_IDS = [
   "driving", // Car-test mascot; original site branding remains at the public root.
   "cdl", "cdlx", "moto", "civics", "part107", "ham", "epa608",
   "cna", "ccht", "ptcb", "phleb", "cet", "htl", "cst", "crcst",
-  "ccma", "danb", "emt", "foodmgr", "realestate", "insurance", "notary",
+  "ccma", "danb", "emt", "foodmgr", "realestate-lean", "broker-lean", "insurance", "notary",
   "teas", "aws", "aplus", "foodhandler", "boating", "hunter", "secplus", "hesi",
   "asvab", "cpr", "osha", "forklift", "alcohol", "accuplacer",
   "security", "lifeguard", "pnc", "sat", "act", "nclex",
@@ -58,6 +58,8 @@ export const TIGER_EXAM_IDS = [
   "itlanguage",
   // Reviewed EU citizenship and practitioner mascots: five complete sets for six exams.
   "semedb", "dkindfoed", "grcitizen", "rorezid", "deheilpr",
+  // Dedicated compliance, Hong Kong life insurance, and Singapore health insurance.
+  "cams", "hkiiqe3", "sghi",
 ] as const;
 
 export type TigerExpression = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
@@ -71,6 +73,11 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  */
 const BORROWED_SETS: Record<string, string> = {
   ai200: "aws",
+  acsmcpt: "nasm",
+  ccsp: "cissp",
+  wset3: "alcohol",
+  "notary-ca": "notary",
+  "notary-ny": "notary",
   ffii: "ffi",
   auasbestos: "auwhite",
   ukefaw: "ukfaw",
@@ -80,7 +87,6 @@ const BORROWED_SETS: Record<string, string> = {
   faafoi: "faapvt",
   cpp: "cpafar",
   cacsc1: "sie",
-  cams: "cfe",
   desbf: "boating",
   rydayskip: "boating",
   asa101: "boating",
@@ -93,9 +99,6 @@ const BORROWED_SETS: Record<string, string> = {
   caccw: "security",
   txltc: "security",
   ahip: "insurance",
-  hkeaqe: "sgres",
-  hkiiqe3: "hkiiqe1",
-  sghi: "sgm9",
   series3: "series7",
   series79: "series7",
   nscacscs: "nasm",
@@ -143,12 +146,9 @@ const BORROWED_SETS: Record<string, string> = {
   ukcabseru: "ukseru",
   frvtc: "driving",
   zafirearm: "capal",
-  realestatebroker: "realestate",
-  appraiser: "realestate",
   nccco: "osha",
   prince2: "pmp",
   hknurse: "nclex",
-  bcrealestate: "realestate",
   cacore: "hunter",
   cahunteron: "hunter",
   cabcguard: "caguard",
@@ -335,7 +335,7 @@ const BORROWED_SETS: Record<string, string> = {
   cpaaud: "cpafar", accafa: "cpafar", aatl2: "cpafar",
   // Next-20 batch C reuses the reviewed social-work, cybersecurity, project-management, coding,
   // teaching, insurance and mortgage families. Dietitian and HR exams have their own sets above.
-  fpc: "cpafar", titleagent: "realestate", aswbbach: "aswb", aswbclin: "aswb", cisa: "cissp", fortigate: "secplus", cssgb: "pmp", cssyb: "pmp", cfp: "series7", ccs: "cpc", praxis5001: "praxis",
+  fpc: "cpafar", aswbbach: "aswb", aswbclin: "aswb", cisa: "cissp", fortigate: "secplus", cssgb: "pmp", cssyb: "pmp", cfp: "series7", ccs: "cpc", praxis5001: "praxis",
   faaama: "faapvt",
   ukr01: "nmls",
   ukif1: "insurance",
@@ -356,10 +356,10 @@ const BORROWED_SETS: Record<string, string> = {
   cen: "nclex",
   // International batch 1 reuses the car, CDL, real estate, insurance, Series 7, hunter, personal
   // licence, security guard and NCLEX families.
-  sgftt: "driving", iedttcv: "cdl", sgres: "realestate", hkiiqe1: "insurance", hklesfi1: "series7", series6: "series7", series24: "series7",
-  nzfirearms: "hunter", nzlcq: "ukaplh", aesira: "security", aerera: "realestate", mypce: "insurance", kenck: "nclex",
+  sgftt: "driving", iedttcv: "cdl", hkiiqe1: "insurance", hklesfi1: "series7", series6: "series7", series24: "series7",
+  nzfirearms: "hunter", nzlcq: "ukaplh", aesira: "security", mypce: "insurance", kenck: "nclex",
   // NZ real estate salesperson borrows the real estate tiger.
-  nzrealestate: "realestate", nzsecurity: "security",
+  nzsecurity: "security",
   ppsc: "phcse", punjabpolice: "police", pakarmy: "asvab", pkpaf: "asvab", pknle: "nclex", pkpnmc: "nclex",
   zak53moto: "moto", zare5: "insurance", zasaps: "police", zapsira: "security",
   // International batch 4 reuses the construction, car, insurance, security, motorcycle, CDL, NCLEX
@@ -381,11 +381,20 @@ const BORROWED_SETS: Record<string, string> = {
   // International batch 2 (Philippines) reuses the nursing, lab, pharmacy, psychology, police, military,
   // insurance and real estate families.
   phnle: "nclex", phmidwife: "nclex", phmedtech: "htl", phpharm: "ptcb", phpsychom: "appsych", eppp: "appsych",
-  ccat: "wonderlic", phnapolcom: "police", phcle: "police", afpsat: "asvab", phnat: "nclex", phinsurance: "insurance", phrebroker: "realestate",
+  ccat: "wonderlic", phnapolcom: "police", phcle: "police", afpsat: "asvab", phnat: "nclex", phinsurance: "insurance",
 };
 
+// Use the same portrait pose in the blue general and green broker suits.
+const REAL_ESTATE_BROKER_IDS = new Set(["realestatebroker", "aerera", "phrebroker"]);
+const REAL_ESTATE_IDS = new Set(["realestate", "appraiser", "titleagent", "bcrealestate", "nzrealestate", "sgres", "hkeaqe"]);
+
+export function getRealEstateTigerSet(examId: string): string | undefined {
+  if (REAL_ESTATE_BROKER_IDS.has(examId)) return "broker-lean";
+  if (REAL_ESTATE_IDS.has(examId) || /^realestate-[a-z]{2}$/.test(examId)) return "realestate-lean";
+}
+
 export function hasTigerSet(examId: string): boolean {
-  return examId === "dmv" || completedSets.has(examId) || examId in BORROWED_SETS;
+  return examId === "dmv" || Boolean(getRealEstateTigerSet(examId)) || completedSets.has(examId) || examId in BORROWED_SETS;
 }
 
 /** The original site mascot, distinct from any test-specific character. */
@@ -397,7 +406,7 @@ export function getSiteTigerAsset(expression?: TigerExpression): string {
 
 /** Unfinished and unknown exams retain the original site artwork. */
 export function getTigerAsset(examId = "dmv", expression?: TigerExpression): string {
-  examId = BORROWED_SETS[examId] ?? examId;
+  examId = getRealEstateTigerSet(examId) ?? BORROWED_SETS[examId] ?? examId;
   if (completedSets.has(examId)) {
     return `/tigers/${examId}/tiger_face_${String(expression ?? 3).padStart(2, "0")}.png`;
   }

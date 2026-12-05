@@ -21,7 +21,7 @@ test('exam and state-family tigers exist, unknown identity uses site artwork', (
     assert.ok(fs.existsSync('public' + asset), asset);
   }
   assert.match(emailBrand('dmv').tiger, /tigers\/driving\//);
-  assert.match(emailBrand('realestate-ca').tiger, /tigers\/realestate\//);
+  assert.equal(new URL(emailBrand('realestate-ca').tiger).pathname, '/tigers/realestate-lean/tiger_face_03.png');
   assert.equal(emailBrand('unknown').tiger, 'https://www.tigertest.io/tiger_face_03.png');
 });
 

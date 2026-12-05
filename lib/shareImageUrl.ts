@@ -1,3 +1,5 @@
+import { getRealEstateTigerSet } from "./tigerAssets";
+
 // Refresh only the exams whose role or family mascot changed.
 const OPERATOR_AND_REMAP_MASCOT_IDS = new Set(["waterop", "wastewaterop", "pesticide", "ccst", "acecpt", "rhia", "series66", "cnor"]);
 
@@ -56,6 +58,7 @@ export function shareImageUrl(id: string, language = "en"): string {
   if (id === "esthetician") query.set("v", "esthetics-mascot-1");
   if (id === "ccht") query.set("v", "dialysis-mascot-1");
   if (id === "otr" || id === "cota") query.set("v", "occupational-therapy-mascot-1");
+  if (getRealEstateTigerSet(id)) query.set("v", "realestate-lean-1");
   if (OPERATOR_AND_REMAP_MASCOT_IDS.has(id)) query.set("v", "operator-and-remap-mascots-1");
   if (language !== "en") query.set("lang", language);
   return `/og/${encodeURIComponent(id)}?${query.toString()}`;

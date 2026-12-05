@@ -1077,7 +1077,8 @@
         "acsm"
       ],
       "trends": 15,
-      "trendsTerm": "acsm cpt"
+      "trendsTerm": "acsm cpt",
+      "notDuplicate": "ACSM fitness certification; ukaplh is the alcohol personal licence, matched only on the word personal."
     },
     {
       "id": "issacpt",
@@ -1465,7 +1466,7 @@
       "name": "ISC2 CCSP Cloud Security Professional",
       "owner": "ISC2",
       "region": "GLOBAL",
-      "engine": "v2",
+      "engine": "v1",
       "siblings": [
         "cissp"
       ],
@@ -1474,7 +1475,8 @@
         "ccsp"
       ],
       "trends": 15,
-      "trendsTerm": "ccsp exam"
+      "trendsTerm": "ccsp exam",
+      "notDuplicate": "ISC2 cloud security certification; ausecurity is an Australian guard licence, matched only on the word security."
     },
     {
       "id": "sscp",
@@ -1530,7 +1532,7 @@
       "name": "AWS Certified CloudOps Engineer Associate",
       "owner": "AWS",
       "region": "GLOBAL",
-      "engine": "v2",
+      "engine": "v1",
       "siblings": [
         "awssaa",
         "aws"
@@ -4042,7 +4044,8 @@
         "efaw"
       ],
       "trends": 47,
-      "trendsTerm": "emergency first aid at work"
+      "trendsTerm": "emergency first aid at work",
+      "notDuplicate": "EFAW is its own one-day HSE-approved qualification with its own syllabus; ukfaw is the three-day FAW. Bank keeps to EFAW units only."
     },
     {
       "id": "ukcpc2",
@@ -4077,7 +4080,8 @@
         "pts"
       ],
       "trends": 33,
-      "trendsTerm": "pts course"
+      "trendsTerm": "pts course",
+      "notDuplicate": "Network Rail track safety card; ukaplh is the alcohol personal licence, matched only on the word personal."
     },
     {
       "id": "ukcemap2",

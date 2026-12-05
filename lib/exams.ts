@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "autraffic" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -15913,6 +15913,545 @@ const desbf: ExamConfig = {
 };
 // IDs: tests 62601-62604, sets 62601-62604 (fast build 2026-12-04).
 // Dashboard: 4 sets + 4 tests = 8 steps.
+
+const awssoa: ExamConfig = {
+  id: "awssoa",
+  stateCode: "AWSSOA",
+  idBase: 63200,
+  slug: "/aws-cloudops-engineer",
+  landingPath: "/aws-cloudops-engineer-associate-practice-test",
+  name: "AWS CloudOps Engineer Associate Practice Test",
+  shortName: "AWS CloudOps Engineer",
+  examLabel: "AWS Certified CloudOps Engineer - Associate exam",
+  fullName: "AWS Certified CloudOps Engineer - Associate (SOA-C03), formerly SysOps Administrator - Associate",
+  questionIdPrefix: "SOA-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 72,
+  // AWS Certified CloudOps Engineer - Associate (SOA-C03) exam guide, version 1.2 of 2026-10-29
+  // (checked 2026-12-04): 50 scored and 15 unscored questions, scaled 100 to 1,000, 720 to pass
+  // (shown as 72%). Domains: 1 Monitoring, Logging, Analysis, Remediation, and Performance
+  // Optimization 22%; 2 Reliability and Business Continuity 22%; 3 Deployment, Provisioning, and
+  // Automation 22%; 4 Security and Compliance 16%; 5 Networking and Content Delivery 18%. Scaled to
+  // 50: 11, 11, 11, 8, 9. Domain 4 split by task statement (4.1 access and compliance 4, 4.2 data
+  // and infrastructure protection 4) so training sets stay 35 to 60 questions.
+  blueprint: {
+    awssoaMonitor: 11,
+    awssoaReliability: 11,
+    awssoaDeploy: 11,
+    awssoaAccess: 4,
+    awssoaProtect: 4,
+    awssoaNetwork: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63201, name: "Monitoring & Performance", categories: ["awssoaMonitor"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 63202, name: "Reliability & Backup", categories: ["awssoaReliability"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 63203, name: "Deployment, Automation & Access", categories: ["awssoaDeploy", "awssoaAccess"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 63204, name: "Data Protection & Networking", categories: ["awssoaProtect", "awssoaNetwork"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    awssoaMonitor: "Monitoring, Remediation & Performance",
+    awssoaReliability: "Reliability & Business Continuity",
+    awssoaDeploy: "Deployment, Provisioning & Automation",
+    awssoaAccess: "Identity, Access & Compliance",
+    awssoaProtect: "Data & Infrastructure Protection",
+    awssoaNetwork: "Networking & Content Delivery",
+  },
+  copy: {
+    guestPrompt: "to save your AWS CloudOps Engineer progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the five domains of the SOA-C03 exam guide, from CloudWatch alarms and Auto Scaling to CloudFormation, IAM, KMS and VPC troubleshooting. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the SOA-C03 domain weights, 72% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Monitoring & Performance.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AWS CloudOps Engineer exam.",
+    ],
+    sourceLine: "Based on the AWS Certified CloudOps Engineer - Associate (SOA-C03) exam guide and AWS documentation. Original questions; AWS features and limits change, so check the current docs.",
+    analyticsKey: "awssoa",
+  },
+};
+// IDs: tests 63201-63204, sets 63201-63204 (fast build 2026-12-05).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ccsp: ExamConfig = {
+  id: "ccsp",
+  stateCode: "CCSP",
+  idBase: 63300,
+  slug: "/ccsp",
+  landingPath: "/ccsp-practice-test",
+  name: "CCSP Practice Test",
+  shortName: "CCSP",
+  examLabel: "CCSP exam",
+  fullName: "ISC2 Certified Cloud Security Professional (CCSP)",
+  questionIdPrefix: "CCSP-",
+  icon: "cloud",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ISC2 CCSP Certification Exam Outline effective August 1, 2026 (isc2.org, checked 2026-12-04):
+  // 100 to 150 items in 3 hours, 700 of 1000 scaled points to pass. Average weights: 1 Cloud
+  // Concepts, Architecture and Design 17%, 2 Cloud Data Security 20%, 3 Cloud Platform and
+  // Infrastructure Security 17%, 4 Cloud Application Security 16%, 5 Cloud Security Operations 17%,
+  // 6 Legal, Risk and Compliance 13%. Scaled to 50 by largest remainder (8.5, 10, 8.5, 8, 8.5, 6.5;
+  // the four .5 ties broken in outline order to domains 1 and 3): 9, 10, 9, 8, 8, 6. passPct 70
+  // stands in for the scaled 700 of 1000.
+  blueprint: {
+    ccspConcepts: 9,
+    ccspData: 10,
+    ccspPlatform: 9,
+    ccspApp: 8,
+    ccspOps: 8,
+    ccspLegal: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63301, name: "Cloud Concepts & Architecture", categories: ["ccspConcepts"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 63302, name: "Cloud Data Security", categories: ["ccspData"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 63303, name: "Platform & Infrastructure", categories: ["ccspPlatform"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 63304, name: "Application Security & IAM", categories: ["ccspApp"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 5, id: 63305, name: "Security Operations", categories: ["ccspOps"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 6, id: 63306, name: "Legal, Risk & Compliance", categories: ["ccspLegal"], size: 24, weightLabel: "6 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ccspConcepts: "Cloud Concepts, Architecture & Design",
+    ccspData: "Cloud Data Security",
+    ccspPlatform: "Cloud Platform & Infrastructure Security",
+    ccspApp: "Cloud Application Security",
+    ccspOps: "Cloud Security Operations",
+    ccspLegal: "Legal, Risk & Compliance",
+  },
+  copy: {
+    guestPrompt: "to save your CCSP progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Six sets that follow the six domains of the ISC2 CCSP exam outline, from cloud concepts and data security to operations and legal, risk and compliance. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CCSP outline's proportions, 70% to pass",
+    heroSubs: [
+      "Six training sets, four practice tests. Start with Cloud Concepts & Architecture.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your CCSP exam.",
+    ],
+    sourceLine: "Based on the ISC2 CCSP Certification Exam Outline effective August 1, 2026, with NIST, ISO, OWASP and GDPR sources. Original questions; not affiliated with ISC2.",
+    analyticsKey: "ccsp",
+  },
+};
+// IDs: tests 63301-63304, sets 63301-63306 (fast build 2026-12-05).
+// Dashboard: 6 sets + 4 tests = 10 steps.
+
+const ukpts: ExamConfig = {
+  id: "ukpts",
+  stateCode: "UKPTS",
+  idBase: 63400,
+  slug: "/network-rail-pts",
+  landingPath: "/network-rail-pts-practice-test",
+  name: "Network Rail PTS Practice Test",
+  shortName: "Network Rail PTS",
+  examLabel: "Network Rail Personal Track Safety (PTS) assessment",
+  fullName: "Network Rail Personal Track Safety (PTS)",
+  questionIdPrefix: "UKPTS-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // Network Rail RT3170 Guide to Personal Track Safety, Issue 11 2024 (checked 2026-12-04), with
+  // Rule Book HB1 Issue 9 (in force 6 December 2025). Network Rail publishes the nine handbook
+  // sections but no question count, weights or pass mark for the PTS assessment, so the split of 50
+  // is Tigertest's, weighted to the safe system of work and getting onto the railway: infrastructure
+  // 8, electrified lines 6, fitness and Sentinel 6, getting onto the railway 9, working in a group
+  // 10, communications 5, emergencies and reporting 6. 80% is Tigertest's readiness line.
+  blueprint: {
+    ptsInfrastructure: 8,
+    ptsElectrified: 6,
+    ptsFitness: 6,
+    ptsAccess: 9,
+    ptsGroupWork: 10,
+    ptsComms: 5,
+    ptsEmergency: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63401, name: "The Infrastructure", categories: ["ptsInfrastructure", "ptsElectrified"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 63402, name: "Fit, Carded & On the Line", categories: ["ptsFitness", "ptsAccess"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 63403, name: "Communication & Emergencies", categories: ["ptsComms", "ptsEmergency"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 63404, name: "Working in a Group", categories: ["ptsGroupWork"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ptsInfrastructure: "Track, Signals & Signs",
+    ptsElectrified: "Electrified Lines",
+    ptsFitness: "Fitness for Work & Sentinel",
+    ptsAccess: "Getting onto the Railway",
+    ptsGroupWork: "COSS & Safe Systems of Work",
+    ptsComms: "Safety Critical Communication",
+    ptsEmergency: "Emergencies & Reporting",
+  },
+  copy: {
+    guestPrompt: "to save your Network Rail PTS progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow Network Rail's Guide to Personal Track Safety, from the track and electrified lines to the COSS and safe systems of work. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the whole PTS handbook, 80% readiness line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with The Infrastructure.",
+      "Master each set, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You're ready for your PTS course assessment.",
+    ],
+    sourceLine: "Based on Network Rail's Guide to Personal Track Safety (RT3170), Rule Book Handbook 1 and the Sentinel scheme rules. Original questions, not the Network Rail assessment.",
+    analyticsKey: "ukpts",
+  },
+};
+// IDs: tests 63401-63404, sets 63401-63404 (fast build 2026-12-05).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const autraffic: ExamConfig = {
+  id: "autraffic",
+  stateCode: "AUTRAFFIC",
+  idBase: 63500,
+  slug: "/traffic-controller",
+  landingPath: "/traffic-controller-practice-test",
+  name: "Australia Traffic Controller Practice Test",
+  shortName: "Traffic Controller (AU)",
+  examLabel: "traffic controller course assessment",
+  fullName: "Australian traffic controller course (RIIWHS205E Control traffic with stop-slow bat and related traffic control units)",
+  questionIdPrefix: "AUTC-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // Units of competency on training.gov.au (read 2026-12-04): RIIWHS205E Control traffic with
+  // stop-slow bat (R1 and R2), RIIWHS206 Control traffic with portable traffic control devices and
+  // temporary traffic signs, RIIWHS201E, RIICOM201E (the RIISS00058 Traffic Controller skill set)
+  // and RIIWHS302E Implement traffic management plans. Competency based: RTOs set their own
+  // knowledge test, no official question count, weights or pass mark. The split is Tigertest's, one
+  // category per group of elements and knowledge evidence: WHS duties and fitness 7, risk management
+  // 7, preparing to control traffic 6, stop-slow bat and station operation 7, radios and
+  // communication 6, road users and stopping distance 5, signs and devices 6, implementing TMPs and
+  // close-down 6 (50). The 80% line is Tigertest's readiness target.
+  blueprint: {
+    autrafficWhs: 7,
+    autrafficRisk: 7,
+    autrafficPrep: 6,
+    autrafficBat: 7,
+    autrafficComms: 6,
+    autrafficRoadUsers: 5,
+    autrafficDevices: 6,
+    autrafficPlans: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63501, name: "Working Safely & Managing Risk", categories: ["autrafficWhs", "autrafficRisk"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 63502, name: "Preparing & Communicating", categories: ["autrafficPrep", "autrafficComms"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 63503, name: "Stop-Slow Bat & Road Users", categories: ["autrafficBat", "autrafficRoadUsers"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 63504, name: "Signs, Devices & Traffic Plans", categories: ["autrafficDevices", "autrafficPlans"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    autrafficWhs: "WHS Duties, PPE & Fitness for Duty",
+    autrafficRisk: "Risk Management & Hierarchy of Control",
+    autrafficPrep: "Preparing to Control Traffic",
+    autrafficBat: "Stop-Slow Bat & Station Operation",
+    autrafficComms: "Radios, Communication & Reporting",
+    autrafficRoadUsers: "Pedestrians, Cyclists & Stopping Distance",
+    autrafficDevices: "Signs, Devices & Work Zones",
+    autrafficPlans: "Implementing TMPs & Close-Down",
+  },
+  copy: {
+    guestPrompt: "to save your traffic controller progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the traffic control units of competency, from WHS duties and risk control to the stop-slow bat, radios, signs and traffic management plans. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the traffic control units, 80% readiness line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Working Safely & Managing Risk.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test under 80%.",
+      "All done. You are ready for your traffic controller course.",
+    ],
+    sourceLine: "Based on the RIIWHS205E, RIIWHS206 and RIIWHS302E units on training.gov.au, Austroads and state road authority guidance and Safe Work Australia codes. Original questions; state rules vary.",
+    analyticsKey: "autraffic",
+  },
+};
+// IDs: tests 63501-63504, sets 63501-63504 (fast build 2026-12-05).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ukefaw: ExamConfig = {
+  id: "ukefaw",
+  stateCode: "UKEFAW",
+  idBase: 63600,
+  slug: "/emergency-first-aid-at-work",
+  landingPath: "/emergency-first-aid-at-work-practice-test",
+  name: "Emergency First Aid at Work Practice Test",
+  shortName: "Emergency First Aid at Work",
+  examLabel: "Emergency First Aid at Work (EFAW) theory paper",
+  fullName: "Level 3 Award in Emergency First Aid at Work (EFAW) theory assessment",
+  questionIdPrefix: "UKEFAW-",
+  icon: "bandage",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // HSE L74 (2024 reissue) Appendix 6 EFAW content and the single EFAW unit of the Level 3 Award in
+  // Emergency First Aid at Work (Qualifi specification January 2026, LO1 to LO7; 1st4sport
+  // L3AEFAWR). Theory is a short awarding-body MCQ paper (Qualifi: 16 questions, 75%) plus observed
+  // practical tasks. No body publishes topic weights, so counts are ours in learning outcome order:
+  // role 7, assessing an incident 7, CPR and AED 10, recovery position and seizures 6, choking 5,
+  // bleeding 6, shock 3, minor injuries 6.
+  blueprint: {
+    ukefawRole: 7,
+    ukefawAssess: 7,
+    ukefawCpr: 10,
+    ukefawRecovery: 6,
+    ukefawChoking: 5,
+    ukefawBleed: 6,
+    ukefawShock: 3,
+    ukefawMinor: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63601, name: "Role & Assessing an Incident", categories: ["ukefawRole", "ukefawAssess"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 63602, name: "CPR & AED", categories: ["ukefawCpr"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 3, id: 63603, name: "Recovery Position, Seizures & Choking", categories: ["ukefawRecovery", "ukefawChoking"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 63604, name: "Bleeding, Shock & Minor Injuries", categories: ["ukefawBleed", "ukefawShock", "ukefawMinor"], size: 60, weightLabel: "15 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ukefawRole: "The First Aider's Role",
+    ukefawAssess: "Assessing an Incident",
+    ukefawCpr: "CPR & AED",
+    ukefawRecovery: "Recovery Position & Seizures",
+    ukefawChoking: "Choking",
+    ukefawBleed: "Wounds & Bleeding",
+    ukefawShock: "Shock",
+    ukefawMinor: "Minor Injuries, Burns & Scalds",
+  },
+  copy: {
+    guestPrompt: "to save your Emergency First Aid at Work progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the EFAW syllabus, from the first aider's role and the primary survey to CPR, choking, bleeding and minor injuries. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the EFAW syllabus, 75% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Role & Assessing an Incident.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Practise the hands-on skills on your course.",
+    ],
+    sourceLine: "Based on HSE's EFAW syllabus (L74 Appendix 6), the Level 3 EFAW qualification and the Resuscitation Council UK 2025 guidelines. Original questions; awarding bodies set their own theory papers.",
+    analyticsKey: "ukefaw",
+  },
+};
+// IDs: tests 63601-63604, sets 63601-63604 (fast build 2026-12-05).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const auasbestos: ExamConfig = {
+  id: "auasbestos",
+  stateCode: "AUASB",
+  idBase: 63700,
+  slug: "/asbestos-awareness",
+  landingPath: "/asbestos-awareness-course-practice-test",
+  name: "Asbestos Awareness Practice Test",
+  shortName: "Asbestos Awareness",
+  examLabel: "asbestos awareness course assessment",
+  fullName: "Course in Asbestos Awareness (11084NAT, formerly 10314NAT and 10675NAT) and WHS asbestos duties",
+  questionIdPrefix: "AUASB-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  // No official weights or pass mark: 11084NAT is competency-based and assessed by the RTO.
+  // Categories follow the training topics in the How to Manage and Control Asbestos in the Workplace
+  // Code of Practice, section 6.3 (ACT edition December 2022, from the Safe Work Australia model
+  // code), and model WHS Regulations Part 8 as quoted in the model codes (checked 2026-12-04). Split
+  // of 50 is Tigertest's: health risks 6, types and presence 7, duties and licences 7, register and
+  // management plan 6, safe work methods 8, PPE and decontamination 6, exposure and health
+  // monitoring 5, release, waste and clearance 5. 80% is a readiness line, as on the White Card
+  // test.
+  blueprint: {
+    auasbestosHealth: 6,
+    auasbestosPresence: 7,
+    auasbestosDuties: 7,
+    auasbestosRegister: 6,
+    auasbestosSafeWork: 8,
+    auasbestosPpe: 6,
+    auasbestosMonitoring: 5,
+    auasbestosRelease: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63701, name: "Health Risks & Where Asbestos Is Found", categories: ["auasbestosHealth", "auasbestosPresence"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 63702, name: "Duties, Register & Management Plan", categories: ["auasbestosDuties", "auasbestosRegister"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 63703, name: "Control Measures & Safe Work Methods", categories: ["auasbestosSafeWork"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 63704, name: "PPE, Respirators & Monitoring", categories: ["auasbestosPpe", "auasbestosMonitoring"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 63705, name: "Accidental Release, Waste & Clearance", categories: ["auasbestosRelease"], size: 20, weightLabel: "5 of 50 test questions" },
+  ],
+  categoryLabels: {
+    auasbestosHealth: "Asbestos & Your Health",
+    auasbestosPresence: "Types, Uses & Where Asbestos Is Found",
+    auasbestosDuties: "WHS Duties, Training & Licences",
+    auasbestosRegister: "Asbestos Register, Plan & Labels",
+    auasbestosSafeWork: "Control Measures & Safe Work Methods",
+    auasbestosPpe: "PPE, Respirators & Decontamination",
+    auasbestosMonitoring: "Exposure Limits & Health Monitoring",
+    auasbestosRelease: "Accidental Release, Waste & Clearance",
+  },
+  copy: {
+    guestPrompt: "to save your asbestos awareness progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the training topics in the asbestos codes of practice, from health risks and where asbestos hides to safe work methods, respirators, waste and clearance. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across every awareness topic, 80% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Health Risks & Where Asbestos Is Found.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your asbestos awareness course.",
+    ],
+    sourceLine: "Based on the Safe Work Australia asbestos codes of practice and the model WHS Regulations. Original questions; some asbestos rules vary by state or territory.",
+    analyticsKey: "auasbestos",
+  },
+};
+// IDs: tests 63701-63704, sets 63701-63705 (fast build 2026-12-05).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const acsmcpt: ExamConfig = {
+  id: "acsmcpt",
+  stateCode: "ACSMCPT",
+  idBase: 63800,
+  slug: "/acsm-cpt",
+  landingPath: "/acsm-cpt-practice-test",
+  name: "ACSM CPT Practice Test",
+  shortName: "ACSM CPT",
+  examLabel: "ACSM CPT exam",
+  fullName: "ACSM Certified Personal Trainer (ACSM-CPT) Exam",
+  questionIdPrefix: "ACSM-",
+  icon: "activity",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ACSM-CPT exam content outline (2024 job task analysis, effective July 10, 2025; checked
+  // 2026-12-04): 135 items (120 scored), 150 minutes, scaled score of 550 on a 200 to 800 scale to
+  // pass. Domains I 25%, II 43%, III 22%, IV 10%. Scaled to 50 by largest remainder: I 12, II 22,
+  // III 11, IV 5 (the two .5 remainders go to Domain II, the larger, and Domain I loses the tie).
+  // Domain I splits 5 screening and 7 assessment and science; Domain II 7 cardio, 8 resistance and
+  // flexibility, 7 special populations and safety; Domain III 6 behavior and 5 nutrition. ACSM
+  // publishes no percentage pass mark; 70% is a practice line. All items original.
+  blueprint: {
+    acsmcptScreening: 5,
+    acsmcptAssessment: 7,
+    acsmcptCardio: 7,
+    acsmcptResistance: 8,
+    acsmcptSpecial: 7,
+    acsmcptBehavior: 6,
+    acsmcptNutrition: 5,
+    acsmcptLegal: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63801, name: "Screening, Assessment & Exercise Science", categories: ["acsmcptScreening", "acsmcptAssessment"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 63802, name: "Cardio & Resistance Programming", categories: ["acsmcptCardio", "acsmcptResistance"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 63803, name: "Special Populations & Behavior Change", categories: ["acsmcptSpecial", "acsmcptBehavior"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 63804, name: "Nutrition, Safety & Professional Practice", categories: ["acsmcptNutrition", "acsmcptLegal"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    acsmcptScreening: "Health Screening & Client Intake",
+    acsmcptAssessment: "Exercise Science & Fitness Assessment",
+    acsmcptCardio: "Cardiorespiratory Exercise Prescription",
+    acsmcptResistance: "Resistance, Flexibility & Neuromotor Training",
+    acsmcptSpecial: "Special Populations & Exercise Safety",
+    acsmcptBehavior: "Exercise Leadership & Behavior Change",
+    acsmcptNutrition: "Nutrition, Weight & Wellness Education",
+    acsmcptLegal: "Legal & Professional Responsibilities",
+  },
+  copy: {
+    guestPrompt: "to save your ACSM CPT progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the four domains of the ACSM-CPT exam content outline, from preparticipation screening and exercise science to FITT programming, behavior change and legal responsibilities. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the ACSM-CPT outline's proportions, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Screening, Assessment & Exercise Science.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ACSM CPT exam.",
+    ],
+    sourceLine: "Based on the ACSM-CPT exam content outline (effective July 2025), ACSM position stands and the HHS Physical Activity Guidelines. Original questions; not affiliated with ACSM.",
+    analyticsKey: "acsmcpt",
+  },
+};
+// IDs: tests 63801-63804, sets 63801-63804 (fast build 2026-12-05).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ffii: ExamConfig = {
+  id: "ffii",
+  stateCode: "FFII",
+  idBase: 63900,
+  slug: "/firefighter-2",
+  landingPath: "/firefighter-2-practice-test",
+  name: "Firefighter II Practice Test",
+  shortName: "Firefighter II",
+  examLabel: "Firefighter II written exam",
+  fullName: "Firefighter II written certification exam (NFPA 1010 Chapter 7, IFSAC and Pro Board)",
+  questionIdPrefix: "FFII-",
+  icon: "siren",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // No certifying agency publishes Firefighter II item weights. Categories follow the NFPA 1010
+  // (2024) Chapter 7 JPR groups as listed in the Oregon DPSST Firefighter II Task Book (rev. May
+  // 2025), checked 2026-12-04; Pennsylvania's December 2025 handbook (100 questions, 2 hours, 70%)
+  // and Utah's October 2025 standard (100 questions, 70%) set the format. Per 50: command 5 (7.1),
+  // reports and radio 4 (7.2.1-7.2.2), foam 7 (7.3.1), interior attack 7 (7.3.2), thermal imager 3
+  // (7.3.3), gas cylinder fires 4 (7.3.4), fire cause and evidence 4 (7.3.5), extrication and rescue
+  // support 7 (7.4.1-7.4.2), prevention and public education 3 (7.5.1-7.5.2), pre-incident survey 3
+  // (7.5.3), equipment and hose testing 3 (7.5.4-7.5.5). Weights are Tigertest's, one share per JPR
+  // group with more for fireground and rescue.
+  blueprint: {
+    ffiiCommand: 5,
+    ffiiReports: 4,
+    ffiiFoam: 7,
+    ffiiGas: 4,
+    ffiiAttack: 7,
+    ffiiThermal: 3,
+    ffiiOrigin: 4,
+    ffiiRescue: 7,
+    ffiiPrevention: 3,
+    ffiiPreplan: 3,
+    ffiiMaintenance: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 63901, name: "Command & Incident Reports", categories: ["ffiiCommand", "ffiiReports"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 63902, name: "Foam & Gas Cylinder Fires", categories: ["ffiiFoam", "ffiiGas"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 63903, name: "Interior Attack & Thermal Imaging", categories: ["ffiiAttack", "ffiiThermal"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 63904, name: "Fire Cause, Extrication & Rescue", categories: ["ffiiOrigin", "ffiiRescue"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 5, id: 63905, name: "Prevention, Preplans & Equipment", categories: ["ffiiPrevention", "ffiiPreplan", "ffiiMaintenance"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ffiiCommand: "Incident Command & Transfer of Command",
+    ffiiReports: "Incident Reports & Radio Requests",
+    ffiiFoam: "Foam & Ignitable Liquid Fires",
+    ffiiGas: "Flammable Gas Cylinder Fires",
+    ffiiAttack: "Coordinating an Interior Attack",
+    ffiiThermal: "Thermal Imaging",
+    ffiiOrigin: "Fire Cause & Evidence",
+    ffiiRescue: "Vehicle Extrication & Rescue Support",
+    ffiiPrevention: "Fire Safety Surveys & Public Education",
+    ffiiPreplan: "Pre-Incident Surveys & Fire Protection Systems",
+    ffiiMaintenance: "Power Equipment & Hose Testing",
+  },
+  copy: {
+    guestPrompt: "to save your Firefighter II progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the Firefighter II job performance requirements in NFPA 1010 Chapter 7, from command and incident reports to foam, gas cylinder fires, interior attack, extrication and preplans. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across every Firefighter II JPR, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Command & Incident Reports.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck on your Firefighter II written exam.",
+    ],
+    sourceLine: "Based on the NFPA 1010 Firefighter II job performance requirements as set out in state task books, candidate handbooks and skill sheets, with USFA, NIOSH, NIST, NHTSA and OSHA guidance. Original questions; exam length and local procedures vary by certifying agency.",
+    analyticsKey: "ffii",
+  },
+};
+// IDs: tests 63901-63904, sets 63901-63905 (fast build 2026-12-05).
+// Dashboard: 5 sets + 4 tests = 9 steps.
 
 const htl: ExamConfig = {
   id: "htl",
@@ -35366,7 +35905,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [ffii, acsmcpt, auasbestos, ukefaw, autraffic, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

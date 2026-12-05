@@ -1,4 +1,10 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ffii: { description: "Firefighter II written exam practice on the NFPA 1010 job performance requirements, with an explanation on every question." },
+  acsmcpt: { description: "Free ACSM CPT practice: original questions on screening, FITT programming, behavior change and safety, weighted like the real exam." },
+  auasbestos: { description: "Practice questions for the Australian asbestos awareness course: health risks, where asbestos hides, duties, safe work methods, respirators and waste." },
+  ukefaw: { title: "UK Emergency First Aid at Work", description: "Review the primary survey, CPR and AEDs, choking, bleeding, shock and minor injuries for the one-day EFAW course." },
+  ccsp: { description: "Original CCSP practice questions across all six domains of the ISC2 exam outline, with an explanation on every answer." },
+  awssoa: { description: "Original SOA-C03 practice questions on CloudWatch, Systems Manager, Auto Scaling, CloudFormation, IAM, KMS and VPC troubleshooting, weighted like the five exam domains." },
   nalacp: { description: "Practice questions for the NALA Certified Paralegal Knowledge Exam, weighted like the 2024 exam specifications." },
   faafoi: { title: "FAA FOI Practice Test", description: "Practice the FAA Fundamentals of Instructing knowledge test: how people learn, teaching methods, assessment and risk management." },
   cpp: { description: "Original CPP practice questions on the 2026 PayrollOrg outline: FLSA, taxes, fringe benefits, global payroll, systems, audits and accounting." },

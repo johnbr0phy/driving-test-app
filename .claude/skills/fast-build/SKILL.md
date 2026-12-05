@@ -32,7 +32,7 @@ What is different:
    (or the session's assigned branch).
 3. **Workflow.** Run the saved workflow `fast-build-tests` with
    `args: {ids: [...], branch: "<branch>"}`. Builders run in parallel, then review, fix and a
-   single integration agent that scaffolds, screenshots, commits and pushes.
+   single integration agent that scaffolds, commits and pushes (no screenshots: the try card replaces them).
 4. **PR.** As `/build-tests` step 4: one PR "N new tests: A, B, C" with the same table, the review
    findings, what is not modelled, failed ids with reasons. New tests wait for John.
 5. **Sheet and report.** As `/build-tests` steps 5 and 6.

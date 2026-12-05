@@ -44,6 +44,104 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ffii: {
+    answer:
+      "The Firefighter II written exam is the knowledge test for Firefighter II certification, set by each state fire academy or certifying agency on the NFPA 1010 (formerly NFPA 1001) Firefighter II job performance requirements, with a separate practical skills test. Pennsylvania and Utah give 100 multiple-choice questions and Kansas gives 50, and these agencies set 70% to pass.",
+    rows: [
+      { label: "Questions", value: "Set by each agency (100 in Pennsylvania and Utah, 50 in Kansas)" },
+      { label: "Time", value: "Set by each agency (2 hours in Pennsylvania)" },
+      { label: "Pass mark", value: "70% in Pennsylvania, Utah and Kansas" },
+      { label: "Standard", value: "NFPA 1010 (2024), Chapter 7" },
+    ],
+    basedOn: "the Pennsylvania OSFC Firefighter II Candidate Handbook (December 2025), the Utah Firefighter I and II certification standard (October 2025), the Kansas FFII certification guide and the Oregon DPSST NFPA 1010 Firefighter II Task Book, checked December 2026",
+    source: { name: "Pennsylvania OSFC: Firefighter II Candidate Handbook", url: "https://www.pa.gov/content/dam/copapwp-pagov/en/osfc/documents/certification-document-library/1010%20firefighter%202%20candidate%20handbook.pdf" },
+  },
+  acsmcpt: {
+    answer:
+      "The ACSM Certified Personal Trainer (ACSM-CPT) exam has 135 multiple-choice items, of which 120 are scored and 15 are unscored pretest items, with 150 minutes of seat time. ACSM reports a scaled score from 200 to 800, and the passing standard is 550.",
+    rows: [
+      { label: "Questions", value: "135 (120 scored, 15 pretest)" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Pass mark", value: "Scaled score of 550 (200 to 800 scale)" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctoring" },
+    ],
+    basedOn: "the ACSM-CPT exam content outline (effective July 10, 2025), the ACSM Candidate Handbook and ACSM's certification FAQs, checked December 2026",
+    source: { name: "ACSM: Certified Personal Trainer exam content outline", url: "https://acsm.org/acsm-certified-personal-trainer-exam-content-outline" },
+  },
+  auasbestos: {
+    answer:
+      "The Course in Asbestos Awareness (now 11084NAT, earlier 10314NAT and 10675NAT) is a short nationally accredited course owned by WorkSafe ACT. The Canberra Institute of Technology runs it as four hours face to face. It is competency-based: the RTO's trainer assesses you, and no national question count or pass mark is published. The ACT requires it for declared trades; elsewhere the model WHS Regulations require training for workers who may do asbestos-related work.",
+    rows: [
+      { label: "Course code", value: "11084NAT (replaced 10675NAT and 10314NAT)" },
+      { label: "Length", value: "About 4 hours face to face (CIT)" },
+      { label: "Assessment", value: "Competency-based, set by the RTO" },
+      { label: "Evidence", value: "Statement of attainment" },
+    ],
+    basedOn: "WorkSafe ACT asbestos awareness training page, CIT course SA-TS90 and the Safe Work Australia asbestos codes of practice, checked December 2026",
+    source: { name: "WorkSafe ACT: asbestos awareness training", url: "https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/dangerous-goods-and-hazardous-substances/asbestos/asbestos-awareness-training" },
+  },
+  ukefaw: {
+    answer:
+      "Emergency First Aid at Work (EFAW) is the one-day workplace first aid course set out in HSE's guidance L74, usually certified as the Level 3 Award in Emergency First Aid at Work. HSE says EFAW courses involve at least six hours of training over a minimum of one day, and the certificate lasts three years. Candidates pass observed practical tasks and a short multiple-choice theory paper set by their awarding body.",
+    rows: [
+      { label: "Course length", value: "At least 6 hours, minimum of 1 day" },
+      { label: "Assessment", value: "Observed practical tasks plus a multiple-choice theory paper" },
+      { label: "Theory paper", value: "Set by each awarding body (for example 16 questions, 75% to pass)" },
+      { label: "Certificate", value: "Valid for 3 years" },
+    ],
+    basedOn: "HSE's first aid training page and L74 guidance, and a published Level 3 EFAW qualification specification, checked December 2026",
+    source: { name: "HSE: First aid training and qualifications", url: "https://www.hse.gov.uk/firstaid/first-aid-training.htm" },
+  },
+  autraffic: {
+    answer:
+      "Traffic controllers in Australia are trained in nationally recognised units of competency, chiefly RIIWHS205E Control traffic with stop-slow bat, delivered by a registered training organisation. Assessment is competency based: the trainer checks knowledge and practical skill in live traffic, so there is no national question count or pass mark. Card and licence rules are set by each state and territory.",
+    rows: [
+      { label: "Core unit", value: "RIIWHS205E Control traffic with stop-slow bat" },
+      { label: "Skill set", value: "RIISS00058 Traffic Controller (RIIWHS201E, RIICOM201E, RIIWHS205E, RIIWHS206)" },
+      { label: "Assessment", value: "Competency based, by the RTO, including practical work in live traffic" },
+      { label: "Pass mark", value: "None published nationally; the 80% line here is Tigertest's target" },
+      { label: "Licensing", value: "Varies by state and territory (for example the SafeWork NSW TCWT card)" },
+    ],
+    basedOn: "training.gov.au unit records and the Austroads Traffic Controller factsheet, checked December 2026",
+    source: { name: "Austroads: Factsheet, Traffic Controller", url: "https://austroads.gov.au/__data/assets/pdf_file/0033/723876/Traffic-Controller_03.26.pdf" },
+  },
+  ukpts: {
+    answer:
+      "Personal Track Safety (PTS) is the Network Rail competence that anyone needs before going on or near the line on Network Rail managed infrastructure, recorded on their Sentinel card. The course is an eLearning module followed by a one-day practical day, and Network Rail Training lists written and practical assessments. Network Rail does not publish a question count or pass mark for the written part.",
+    rows: [
+      { label: "Course", value: "PTS eLearning, then a one-day practical day" },
+      { label: "Assessment", value: "Written and practical" },
+      { label: "Handbook", value: "RT3170 Guide to Personal Track Safety" },
+      { label: "Recorded on", value: "Sentinel card" },
+    ],
+    basedOn: "Network Rail Training's track safety course catalogue and the RT3170 Guide to Personal Track Safety, checked December 2026",
+    source: { name: "Network Rail Training: track safety courses", url: "https://www.networkrail-training.co.uk/courses/track-safety/lookout/?p=13" },
+  },
+  ccsp: {
+    answer:
+      "The CCSP (Certified Cloud Security Professional) is ISC2's cloud security certification. On the outline effective August 1, 2026, the exam has 100 to 150 items, multiple choice and advanced item types, in 3 hours, and you need 700 out of 1000 points to pass. It covers six domains, led by Cloud Data Security at 20%.",
+    rows: [
+      { label: "Questions", value: "100 to 150 items, multiple choice and advanced types" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "700 out of 1000 points" },
+      { label: "Domains", value: "6, weighted 13% to 20%" },
+    ],
+    basedOn: "the ISC2 CCSP Certification Exam Outline effective August 1, 2026, checked December 2026",
+    source: { name: "ISC2: CCSP Certification Exam Outline", url: "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline" },
+  },
+  awssoa: {
+    answer:
+      "The AWS Certified CloudOps Engineer - Associate exam (SOA-C03) is the operations certification that replaced the SysOps Administrator - Associate name. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",
+    rows: [
+      { label: "Questions", value: "65 (50 scored, 15 unscored), multiple choice or multiple response" },
+      { label: "Time", value: "130 minutes" },
+      { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctored" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS SOA-C03 exam guide (version 1.2, October 2026) and the AWS certification page, checked December 2026",
+    source: { name: "AWS: AWS Certified CloudOps Engineer - Associate", url: "https://aws.amazon.com/certification/certified-cloudops-engineer-associate" },
+  },
   nalacp: {
     answer:
       "The NALA Certified Paralegal (CP) Exam has two parts taken in order: a Knowledge Exam and a Skills Exam. The Knowledge Exam has 120 multiple-choice questions (100 scored and 20 unscored pretest questions) across ten areas of law and three hours to finish, taken on demand at Prometric centers or online. NALA sets the passing score by the Angoff method and reports results as pass or fail without publishing the cut score. Candidates who pass go on to the Skills Exam, a two-hour written assignment.",

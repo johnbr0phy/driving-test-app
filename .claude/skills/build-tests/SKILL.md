@@ -130,8 +130,8 @@ bash scripts/automerge-checks.sh
 
 Plus, per test: `tools/check_sources.py`, `validate_bank.py` (v1) or `validate_v2_bank.py` (v2).
 The production build is checked with a Vercel preview of the branch (push, wait for READY), not a
-local build. Curl the preview for each landing, `/og/<id>`, the dashboard and `/tests`, and take
-the landing screenshots against it.
+local build. Curl the preview for each landing, `/og/<id>`, the dashboard and `/tests`. No landing
+screenshots: the try card replaces them (see exam-bank wiring.md section 11).
 
 Open one PR titled "N new tests: A, B, C" with the table the earlier batches used (exam, route,
 engine, bank size, pass mark as the owner states it, price), the review findings per test, what

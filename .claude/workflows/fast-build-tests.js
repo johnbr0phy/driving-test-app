@@ -7,7 +7,7 @@ export const meta = {
     { title: 'Build', detail: 'one builder per exam: research, spec, questions, checks (tools/fastbuild/BUILDER.md)' },
     { title: 'Review', detail: 'keyless blind answers on Fable, options-only pass on Sonnet' },
     { title: 'Fix', detail: 'settle every disagreement and surface hit against sources.md' },
-    { title: 'Integrate', detail: 'scaffolder wires each exam, screenshots, checks, one commit per exam' },
+    { title: 'Integrate', detail: 'scaffolder wires each exam, checks, one commit per exam' },
   ],
 }
 
@@ -133,7 +133,7 @@ phase('Integrate')
 const integration = await agent(`${COMMON} You are the only agent touching shared files now.
 For each of these exams in order: ${ready.map((r) => r.id).join(', ')}
 1. npx tsx tools/fastbuild/scaffold.ts tools/next100/<id>/spec.json   (fix the spec and rerun if it reports a problem; never hand-wire what it writes)
-2. Landing screenshots, light and dark (scripts/shoot_landing.js, as the exam-bank skill describes). If you later change that exam's bank, name or landing, take its screenshots again before the final commit.
+2. No landing screenshots: a landing that imports its bank shows the playable try card in their place (John, 2026-12-04).
 3. Record the review in tools/queue/reviews.json: "<id>": [{"date": "<today>", "kind": "blind review at build", "pr": null, "findings": <n>}] with n from: ${JSON.stringify(ready.map((r) => ({ id: r.id, findings: r.findings })))}
 4. git add the exam's files and commit "<id>: fast build (bank, review fixes, scaffolded wiring)". Then npx tsx scripts/build-landing-dates.ts and commit lib/landingDates.json and lib/examLaunchDates.json. git diff on those two files must show only the new exams' lines; if it moves other exams' dates, git checkout both files and add the new lines by hand.
 After all exams: npx tsc --noEmit, npm run lint, npm test, bash scripts/automerge-checks.sh. Fix what fails, commit, and git push -u origin ${BRANCH}. Do not open a PR.

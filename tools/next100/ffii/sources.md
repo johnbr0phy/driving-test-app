@@ -165,10 +165,16 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   (fetched 2026-12-04). Venting just before or just after suppression began gave no meaningful temperature rise
   outside fire rooms; delayed suppression after venting raised temperatures through the apartment; opening the apartment door
   sends heat and CO into the stairwell; door control, PPV and hydraulic ventilation limit
-  stairwell flow.
+  stairwell flow. Single-family homes: exterior water on first-floor kitchen fires wet the fuel
+  and gave no regrowth before interior suppression, while second-floor bedroom fires regrew;
+  conditions improved fastest nearest the flow path inlet between the front door and the fire
+  room. Strip malls: suppression together with horizontal and vertical venting gave no measured
+  rise in unit temperature or pressure (rechecked 2026-12-04).
 - Fire protection glossary hosted by the Nevada State Fire Marshal:
   https://fire.nv.gov/uploadedFiles/firenvgov/content/bureaus/FST/Glossary.pdf (fetched
-  2026-12-04). Construction Types I to V; point and area of origin; wet, dry, deluge and
+  2026-12-04). Construction Types I to V (Type III, ordinary construction: noncombustible
+  exterior walls, interior members wholly or partly wood); point and area of origin (area of
+  origin: the localized area where a fire originated); wet, dry, deluge and
   pre-action sprinkler systems; standpipe; plan view; preincident plan.
 
 ### Thermal imaging
@@ -197,7 +203,8 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   origin, overhaul, salvage, foot traffic, moving switches); flag, cover and isolate; record
   positions of switches and valves and changes made; ignitable liquid samples in clean unused
   metal cans, glass jars or approved nylon or polyester bags; chain of custody; leave bodies
-  undisturbed; accidental scenes released to owner, criminal ones to law enforcement.
+  undisturbed; accidental scenes released to owner, criminal ones to law enforcement; use clean
+  tools for items from different locations and avoid fuel-powered tools (rechecked 2026-12-04).
 
 ### Extrication and technical rescue
 - NHTSA, Interim Guidance for Electric and Hybrid-Electric Vehicles Equipped With High-Voltage
@@ -227,7 +234,8 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/ (fetched
   2026-12-04). Inside and outside sleeping areas and on every level; test monthly; replace
   alarms 10 years from manufacture; interconnected alarms; both sensor types or dual-sensor;
-  never remove the battery for cooking; strobe or vibrating alarms; under 2 minutes to escape.
+  never remove the battery for cooking; strobe or vibrating alarms; less than 2 minutes to get
+  everyone out; replace 9-volt batteries at least once a year (rechecked 2026-12-04).
 - New York State DHSES, Emergency escape planning for families:
   https://www.dhses.ny.gov/emergency-escape-planning-families (fetched 2026-12-04). Two exits
   from each room, outside meeting place, practise at least twice a year, check windows open.

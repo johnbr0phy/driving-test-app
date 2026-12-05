@@ -88,6 +88,7 @@ All 200 questions are original, written by Tigertest from the public AWS SOA-C03
 - [IAM-AA] IAM Access Analyzer, https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html, fetched 2026-12-04.
 - [IAM-SIM] IAM policy simulator, https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_testing-policies.html, fetched 2026-12-04.
 - [ORG-SCP] Service control policies, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html, fetched 2026-12-04.
+- [ORG-SCP-EVAL] SCP evaluation, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps_evaluation.html, fetched 2026-12-04. Deny-by-default model; if FullAWSAccess is removed and not replaced at any level, all OUs and accounts under that level are blocked from taking any actions.
 - [IDC-PS] IAM Identity Center permission sets, https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html, fetched 2026-12-04.
 - [CFG-CP] AWS Config conformance packs, https://docs.aws.amazon.com/config/latest/developerguide/conformance-packs.html, fetched 2026-12-04.
 - [CFG-REM] AWS Config remediation, https://docs.aws.amazon.com/config/latest/developerguide/remediation.html, fetched 2026-12-04.
@@ -110,11 +111,13 @@ All 200 questions are original, written by Tigertest from the public AWS SOA-C03
 - [VPC-SG] Security groups, https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html, fetched 2026-12-04.
 - [VPC-NACL] Network ACLs, https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html, fetched 2026-12-04.
 - [VPC-NAT] NAT gateways, https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html, fetched 2026-12-04.
+- [VPC-NAT-REGIONAL] Regional NAT gateways, https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.md, fetched 2026-12-04. Standard NAT gateways are now called zonal; a regional NAT gateway needs no public subnet and manages IP addresses automatically in automatic mode. Public NAT items therefore name the zonal type.
 - [EIGW] Egress-only internet gateway, https://docs.aws.amazon.com/vpc/latest/userguide/egress-only-internet-gateway.html, fetched 2026-12-04.
 - [VPC-GWE] Gateway endpoints, https://docs.aws.amazon.com/vpc/latest/privatelink/vpce-gateway.html, fetched 2026-12-04.
 - [VPC-IFE] Interface endpoints, https://docs.aws.amazon.com/vpc/latest/privatelink/vpce-interface.html, fetched 2026-12-04.
 - [VPC-PEER] VPC peering basics, https://docs.aws.amazon.com/vpc/latest/peering/vpc-peering-basics.html, fetched 2026-12-04.
 - [TGW] How transit gateways work, https://docs.aws.amazon.com/vpc/latest/tgw/how-transit-gateways-work.html, fetched 2026-12-04.
+- [TGW-PEER] Transit gateway peering attachments, https://docs.aws.amazon.com/vpc/latest/tgw/tgw-peering.md, fetched 2026-12-04. Intra-Region and inter-Region peering; to route traffic, add a static route that points to the peering attachment; unique ASNs recommended only for future route propagation.
 - [VPN-TUN] Site-to-Site VPN tunnels, https://docs.aws.amazon.com/vpn/latest/s2svpn/VPNTunnels.html, fetched 2026-12-04.
 - [VPC-FLOW] Flow logs basics, https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs-basics.html, fetched 2026-12-04.
 - [REACH] How Reachability Analyzer works, https://docs.aws.amazon.com/vpc/latest/reachability/how-reachability-analyzer-works.html, fetched 2026-12-04.
@@ -141,3 +144,18 @@ All 200 questions are original, written by Tigertest from the public AWS SOA-C03
 - New 2026 services named in the guide whose docs were not read here (AWS DevOps Agent, AWS Security Agent, Kiro, S3 Files): no items until their documentation is read.
 - Out-of-scope tasks in the guide (architecture design, CI/CD pipeline design, billing, TCO) and out-of-scope services (for example AppConfig, CloudHSM, Lightsail, WorkSpaces).
 - Prices and quotas that change often.
+
+## Review log (2026-12-04)
+Blind review: 191/200 agreement, 9 confident disagreements. Each key was checked against the current AWS page fetched on 2026-12-04:
+- SOA-REL-035 (on-demand is default): DynamoDB throughput capacity, https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/capacity-mode.md, fetched 2026-12-04: "On-demand mode is the default and recommended throughput option for most DynamoDB workloads." Key stands; the reviewer's provisioned answer is the pre-2024 default.
+- SOA-REL-036 (new table): Restore a table in DynamoDB, https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/pointintimerecovery_restores.html, fetched 2026-12-04: "The recovery process restores to a new DynamoDB table." Key stands.
+- SOA-REL-043 and SOA-REL-044 (pilot light; multi-site active/active): DR whitepaper, https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html, fetched 2026-12-04. Pilot light keeps databases and object storage on while application servers are switched off; warm standby is a scaled-down but running copy; multi-site active/active gives near-zero RTO and is the most costly. Keys stand.
+- SOA-DEP-001 (nothing until executed): Update stacks using change sets, https://docs.aws.amazon.com/us_en/AWSCloudFormation/latest/UserGuide/using-cfn-updating-stacks-changesets.html, fetched 2026-12-04: CloudFormation "doesn't make changes to your stack at this point." Key stands.
+- SOA-IAM-008 (all actions blocked): [ORG-SCP-EVAL]. Key stands; stem now names the OU so the scope is clear.
+- SOA-NET-006 (Elastic IP in a public subnet): NAT gateways, https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html, fetched 2026-12-04: "You create a public NAT gateway in a public subnet and must associate an Elastic IP address with the NAT gateway at creation." Stale-fact risk: regional NAT gateways need no public subnet ([VPC-NAT-REGIONAL]), so the stem now says zonal.
+- SOA-NET-019 (static routes): [TGW-PEER]. Key stands; stem now asks how to route traffic, and the options are actions.
+- SOA-NET-020 (redundancy): Tunnel options, https://docs.aws.amazon.com/vpn/latest/s2svpn/VPNTunnels.html, fetched 2026-12-04: "When one tunnel becomes unavailable ... network traffic is automatically routed to the available tunnel." Key stands.
+Other reviewer flags:
+- SOA-DEP-022 (AMI copy): [AMI-COPY] refetched 2026-12-04. Launch permissions and S3 bucket permissions are never copied; user-defined tags are copied only if you choose Copy tags, and ec2:SharedTag/ tags are always copied. The "User-defined tags" distractor (two defensible answers) was replaced with "ec2:SharedTag/ tags".
+- gp3 and /28: [EBS-TYPES] refetched 2026-12-04, https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html (gp3 80,000 IOPS, io2 256,000 on Nitro); [VPC-SUBNET] refetched 2026-12-04 (five reserved addresses, so a /28 has 11 usable). SOA-MON and SOA-DEP items on these already agree.
+- Plain-language rereads rewritten, same concept and key: SOA-REL-002, SOA-REL-017, SOA-REL-041, SOA-DEP-022, SOA-IAM-014.

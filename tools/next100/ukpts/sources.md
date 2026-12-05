@@ -32,6 +32,14 @@ own document number, issue and date printed on it; nothing from the provider was
   assessments; PTS AC and PTS DCCR are separate add-on courses. No weights, question count or pass
   mark are published, so the 50-question split and the 80% line are Tigertest's.
 
+- Review recheck: Network Rail RT3170 Issue 11, copy at
+  https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf (fetched
+  2026-12-04): reconfirmed road vehicles 2 m from any line, hazard lights on, red lights off when
+  parked, back of the vehicle furthest from the line when turning; authorised walking routes in the
+  National Hazard Directory; metal objects 0.3 m from an axle counter head; up to two Secondary
+  Sponsors; card photo updated after ten years; green square, red triangle and blue circle symbols;
+  blue or white helmet in the all-orange minimum; tools left on the ground 2 m from the line.
+
 ## Format (used only in the spec facts, landing and FAQ, never in a question)
 - Network Rail Training catalogue (above): eLearning plus a one-day practical day, written and
   practical assessments, statement of achievement on completion.

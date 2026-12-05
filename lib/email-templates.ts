@@ -764,3 +764,94 @@ export function classInviteEmail(c: ClassInviteContent): string {
     ].join("\n"),
   });
 }
+
+// ── Gift Premium (lib/gift.ts, lib/server/gifts.ts) ─────────────────────────
+// Service mail about a gift someone paid for: no unsubscribe link. Buyer text
+// (names, the note) is escaped; the note keeps its line breaks.
+
+export interface GiftEmailContent {
+  fromName: string;
+  recipientName: string;
+  recipientEmail: string;
+  message: string;
+  /** /gift/claim#g=..&t=.. */
+  claimUrl: string;
+  /** "Thursday, December 25", or null when it goes out now. */
+  sendDateLabel: string | null;
+}
+
+function giftNote(c: Pick<GiftEmailContent, "message" | "fromName">): string {
+  if (!c.message) return "";
+  return `              <table role="presentation" style="margin: 4px 0 22px; border-collapse: collapse; width: 100%;"><tr><td style="border-left: 4px solid #FF6B35; padding: 4px 0 4px 16px; color: #3d5155; font-size: 17px; line-height: 1.6; font-style: italic;">
+                ${esc(c.message).replace(/\n/g, "<br>")}<br><span style="font-style: normal; font-size: 14px; color: #64777b;">${esc(c.fromName)}</span>
+              </td></tr></table>`;
+}
+
+export function giftRecipientSubject(c: Pick<GiftEmailContent, "fromName">): string {
+  return `${c.fromName} gave you Tigertest Premium 🎁`;
+}
+
+export function giftRecipientEmail(c: GiftEmailContent): string {
+  return emailShell({
+    eyebrow: "A GIFT FOR YOU",
+    expression: 1,
+    title: giftRecipientSubject(c),
+    preheader: `Practice tests, extra training sets and full stats on every test on Tigertest.`,
+    heading: c.recipientName ? `${c.recipientName}, you've got a gift.` : "You've got a gift.",
+    unsubscribe: false,
+    footerNote: `You got this email because ${c.fromName} bought you a Tigertest Premium gift.`,
+    body: [
+      p(`<strong style="font-weight: 700;">${esc(c.fromName)}</strong> gave you Tigertest Premium: a one-time unlock, no subscription, on every practice test on Tigertest.`),
+      giftNote(c),
+      p("Premium adds the extra training sets and practice tests, timed mock exams where a test has them, and your full stats, on the DMV permit test and hundreds of other exams."),
+      cta(`${c.claimUrl.replace("#", `?${utm("gift")}#`)}`, "Claim your gift"),
+      p("Tap the button, then sign in or make a free account. Premium goes on that account, on every device you sign in on. The gift does not expire."),
+      signoff("Happy studying,"),
+    ].filter(Boolean).join("\n"),
+  });
+}
+
+export function giftReceiptSubject(c: Pick<GiftEmailContent, "recipientEmail">): string {
+  return `Your Tigertest Premium gift for ${c.recipientEmail}`;
+}
+
+export function giftReceiptEmail(c: GiftEmailContent): string {
+  return emailShell({
+    eyebrow: "GIFT CONFIRMATION",
+    expression: 1,
+    title: giftReceiptSubject(c),
+    preheader: c.sendDateLabel ? `We'll email it on ${c.sendDateLabel}.` : "We've emailed it to them.",
+    heading: "Your gift is on its way.",
+    unsubscribe: false,
+    body: [
+      p(`Thank you! Your Tigertest Premium gift for <strong style="font-weight: 600;">${esc(c.recipientEmail)}</strong> is paid for.`),
+      p(c.sendDateLabel
+        ? `We'll email it to them on <strong style="font-weight: 600;">${esc(c.sendDateLabel)}</strong> at about 8am your time, with your note and a button to claim it.`
+        : "We've just emailed it to them, with your note and a button to claim it."),
+      giftNote(c),
+      p("Want to hand it over yourself, in a card or a message? Here is the gift link. Anyone with it can claim the gift once, so keep it to the two of you."),
+      p(`<a href="${esc(c.claimUrl)}" style="color: #FF6B35; word-break: break-all;">${esc(c.claimUrl)}</a>`),
+      p("If they already have Premium, they can turn the gift down when they open it and we'll refund you. Reply to this email if anything looks wrong and a human will read it."),
+      signoff("Thanks,"),
+    ].filter(Boolean).join("\n"),
+  });
+}
+
+export function giftRefundedSubject(): string {
+  return "Your Tigertest gift was refunded";
+}
+
+export function giftRefundedEmail(c: Pick<GiftEmailContent, "recipientEmail">): string {
+  return emailShell({
+    eyebrow: "GIFT REFUNDED",
+    title: giftRefundedSubject(),
+    preheader: "They already had Premium, so we refunded you.",
+    heading: "We refunded your gift.",
+    unsubscribe: false,
+    body: [
+      p(`The Tigertest Premium gift you sent to <strong style="font-weight: 600;">${esc(c.recipientEmail)}</strong> went to someone who already has Premium, so they turned it down and we refunded you in full.`),
+      p("The refund goes back to the card you paid with and usually shows on your statement within 5 to 10 business days. It was a lovely thought all the same."),
+      signoff("Thanks,"),
+    ].join("\n"),
+  });
+}

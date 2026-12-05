@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ccsp: {
+    answer:
+      "The CCSP (Certified Cloud Security Professional) is ISC2's cloud security certification. On the outline effective August 1, 2026, the exam has 100 to 150 items, multiple choice and advanced item types, in 3 hours, and you need 700 out of 1000 points to pass. It covers six domains, led by Cloud Data Security at 20%.",
+    rows: [
+      { label: "Questions", value: "100 to 150 items, multiple choice and advanced types" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "700 out of 1000 points" },
+      { label: "Domains", value: "6, weighted 13% to 20%" },
+    ],
+    basedOn: "the ISC2 CCSP Certification Exam Outline effective August 1, 2026, checked December 2026",
+    source: { name: "ISC2: CCSP Certification Exam Outline", url: "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline" },
+  },
   awssoa: {
     answer:
       "The AWS Certified CloudOps Engineer - Associate exam (SOA-C03) is the operations certification that replaced the SysOps Administrator - Associate name. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",

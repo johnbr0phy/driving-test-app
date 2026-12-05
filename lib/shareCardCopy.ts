@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ccsp: { description: "Original CCSP practice questions across all six domains of the ISC2 exam outline, with an explanation on every answer." },
   awssoa: { description: "Original SOA-C03 practice questions on CloudWatch, Systems Manager, Auto Scaling, CloudFormation, IAM, KMS and VPC troubleshooting, weighted like the five exam domains." },
   nalacp: { description: "Practice questions for the NALA Certified Paralegal Knowledge Exam, weighted like the 2024 exam specifications." },
   faafoi: { title: "FAA FOI Practice Test", description: "Practice the FAA Fundamentals of Instructing knowledge test: how people learn, teaching methods, assessment and risk management." },

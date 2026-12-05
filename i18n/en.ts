@@ -239,6 +239,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ccspConcepts: "Cloud Concepts, Architecture & Design",
+    ccspData: "Cloud Data Security",
+    ccspPlatform: "Cloud Platform & Infrastructure Security",
+    ccspApp: "Cloud Application Security",
+    ccspOps: "Cloud Security Operations",
+    ccspLegal: "Legal, Risk & Compliance",
     awssoaMonitor: "Monitoring, Remediation & Performance",
     awssoaReliability: "Reliability & Business Continuity",
     awssoaDeploy: "Deployment, Provisioning & Automation",

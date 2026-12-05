@@ -147,3 +147,15 @@ behind changed items were reread on these pages:
   accident book, though the two may be combined; sterile water or saline is for eye irrigation
   where tap water is not readily available (UKEFAW-ROL-019 stem corrected from "cleaning wounds"
   to "washing out eyes"); box items replaced by their dates; BS 8599 not required.
+
+## Second review fix (2026-12-04)
+
+After a second options-only review, 54 items were replaced or had their wrong options rewritten so
+that every option is the same kind of thing as the key: the next step of the primary survey, the
+recovery position or the choking sequence, an EFAW time, count or number, a destination (999, A&E,
+NHS 111, GP), or a condition that fits the signs. Calculated keys (compressions in 2 minutes at 100
+to 120 a minute, time for 30 compressions, breaths in five cycles of 30:2, back blows plus thrusts
+in a round) are worked from the rates and counts above. No new source was needed: every new key
+rests on a fact already listed in the sections above (RCUK 2025 adult BLS and first aid, SJA
+primary survey, recovery position, AED and shock pages, NHS seizure, burns, nosebleed and cuts
+pages, HSE L74, INDG347, the HSE first aid training page and FAQs, Qualifi and 1st4sport criteria).

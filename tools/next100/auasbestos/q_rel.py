@@ -34,7 +34,7 @@ Q = [
      W),
     ("How should asbestos cement sheets be wrapped for disposal?",
      "Double wrapped in new plastic",
-     ["Single wrapped in used plastic", "Stacked unwrapped in a skip", "Covered with a canvas tarp"],
+     ["Wrapped once in used plastic", "Stacked unwrapped in a skip", "Covered with a canvas tarp"],
      "Sheeting is double wrapped in new, not recycled, 200 micron polyethylene with every overlap taped, then labelled.",
      W),
     ("When may non-friable waste go straight into a lined skip?",

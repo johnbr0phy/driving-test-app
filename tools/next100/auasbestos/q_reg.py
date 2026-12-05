@@ -29,7 +29,7 @@ Q = [
      MG + " reg 426"),
     ("Who must have ready access to the asbestos register?",
      "Workers, HSRs and contractors",
-     ["Only the owner of the building", "Only the WHS regulator", "Only licensed removalists"],
+     ["Only the building owner", "Only the WHS regulator", "Only licensed removalists"],
      "Regulation 427 requires ready access for workers, health and safety representatives and PCBUs who do or commission work at the workplace.",
      MG + " reg 427"),
     ("Control of a workplace passes to someone new. What must be handed over?",

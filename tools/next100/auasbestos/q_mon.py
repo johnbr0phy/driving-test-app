@@ -100,7 +100,7 @@ Q = [
      ACT),
     ("Before asbestos-related work, what must workers be told?",
      "Health risks and monitoring needs",
-     ["Cost of an asbestos removal licence", "Sale price of the building", "Who wrote the asbestos register"],
+     ["Cost of a removal licence", "Sale price of the building", "Who wrote the asbestos register"],
      "Workers doing asbestos-related work must be told of the health risks and that they will need health monitoring.",
      "Outline: ACT code s 5.4"),
 ]

@@ -94,3 +94,14 @@ own document number, issue and date printed on it; nothing from the provider was
 - COSS, IWA, lookout, site warden, PICOP and ES duties beyond what a PTS holder must know.
 - PTS AC and DCCR add-on detail beyond RT3170 section 1.4 and section 8.4.
 - Local instructions and lines above 125 mph, which RT3170 says it does not cover.
+
+- Form cue fix, RT3170 Issue 11 (tectraining.co.uk copy above, read 2026-12-04): reconfirmed
+  dipped headlights for road vehicles in darkness or poor visibility; seeing the driver's window
+  near stationary trains in sidings; hold the transmit button until you finish speaking; 'Repeat
+  back' asks for the whole message; PTS DCCR needed near conductor rails; OLE may carry up to 750 V
+  DC where trams or metro trains use the line; damage to OLE or conductor rails goes to the ECO;
+  track circuit operating clips cannot be used in four-rail DC areas; at a junction three detonators
+  go before the points; stay in position until relieved or the line is protected another way; a red
+  triangle on a Sentinel card means the holder must be accompanied; the card photo is updated
+  sooner if your appearance changes significantly; a new sponsor needs a copy of your medical
+  certificate.

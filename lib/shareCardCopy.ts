@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ai200: { description: "Original AI-200 practice questions on Container Apps, AKS, Cosmos DB vector search, pgvector, Redis, Service Bus, Event Grid, Functions, Key Vault and OpenTelemetry, weighted like the four skill areas." },
   ffii: { description: "Firefighter II written exam practice on the NFPA 1010 job performance requirements, with an explanation on every question." },
   acsmcpt: { description: "Free ACSM CPT practice: original questions on screening, FITT programming, behavior change and safety, weighted like the real exam." },
   auasbestos: { description: "Practice questions for the Australian asbestos awareness course: health risks, where asbestos hides, duties, safe work methods, respirators and waste." },

@@ -1,0 +1,7 @@
+import { Question } from "@/types";
+import ai200Questions from "@/data/ai-200-questions.json";
+import { registerExamBanks } from "@/lib/examData";
+
+// The AI-200 bank. Imported for its side effect by this exam's app pages only,
+// so no other exam's pages bundle it.
+registerExamBanks({ ai200: ai200Questions as Question[] });

@@ -2,6 +2,7 @@ import { SEARCH_LEADS, TEST_CATALOG, TestCatalogEntry, haystack, searchAliases }
 import { EXAM_VARIANTS } from "./exams";
 import { regionOfTest, Region, TestRegion } from "./region";
 import { states } from "@/data/states";
+import { HSPT_SCHOOLS } from "./hsptSchools";
 
 // The search behind the Google-style homepage (/, SearchHome). Pure, so it runs on
 // the client on every keystroke. A result is either a catalog test or a DMV
@@ -352,7 +353,80 @@ function familySearch(q: string, families: TestCatalogEntry[]): SearchResult | n
  * test's name, then the visitor's own country, then worldwide tests, then
  * this week's popularity (`popularity`, test id to answers).
  */
+// Schools that use the HSPT ("bishop gorman", "st ignatius college prep"): the
+// search shows the HSPT for them, one row per school naming it. A school
+// matches when every distinctive word of its name is typed (the last one may
+// be half typed) and every other word is in its name, city or state.
+const SCHOOL_STOP = new Set([
+  "high", "school", "hs", "catholic", "the", "of", "and", "secondary", "college", "preparatory", "prep", "academy", "institute",
+  "memorial", "hspt", "placement", "entrance", "admission", "admissions", "test", "tests", "exam", "exams", "practice", "for",
+]);
+/** Words that say the visitor means a school, so even a one-word school name ("cathedral") leads. */
+const SCHOOL_WORDS = new Set(["high", "school", "hs", "catholic", "hspt", "placement", "entrance", "admission", "admissions", "prep", "academy"]);
+
+// "Mary's", "marys" and "mary" are one word here: a final s is dropped from both sides.
+const schoolWords = (s: string) =>
+  words(s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/'s\b/g, "").replace(/\bsaint\b/g, "st"))
+    .map((w) => (w.length > 3 && w.endsWith("s") ? w.slice(0, -1) : w));
+
+interface School { name: string; city: string; state: string; nameWords: Set<string>; key: string[]; place: Set<string> }
+let SCHOOLS: School[] | null = null;
+function schools(): School[] {
+  if (!SCHOOLS) {
+    SCHOOLS = HSPT_SCHOOLS.map(([name, city, state]) => {
+      const nameWords = schoolWords(name);
+      const st = states.find((x) => x.code === state);
+      return {
+        name, city, state,
+        nameWords: new Set(nameWords),
+        key: nameWords.filter((w) => !SCHOOL_STOP.has(w)),
+        place: new Set([...schoolWords(city), state.toLowerCase(), ...(st ? schoolWords(st.name) : [])]),
+      };
+    });
+  }
+  return SCHOOLS;
+}
+
+const MAX_SCHOOL_HITS = 3;
+
+function schoolHits(query: string): { hits: SearchHit[]; lead: boolean } {
+  const all = schoolWords(normalizeQuery(query));
+  const terms = all.filter((t) => !SCHOOL_STOP.has(t) && !GENERIC.has(t));
+  if (terms.length === 0) return { hits: [], lead: false };
+  const last = terms[terms.length - 1];
+  const found = schools().filter((s) => {
+    if (s.key.length === 0) return false;
+    const typed = (w: string) => terms.includes(w) || (w === s.key[s.key.length - 1] && last.length >= 3 && w.startsWith(last));
+    if (!s.key.every(typed)) return false;
+    return terms.every((t) => s.nameWords.has(t) || s.place.has(t) || (t === last && s.key.some((w) => w.startsWith(t))));
+  });
+  if (found.length === 0) return { hits: [], lead: false };
+  const hspt = TEST_CATALOG.find((t) => t.id === "hspt");
+  if (!hspt) return { hits: [], lead: false };
+  const lead = found.some((s) => s.key.length >= 2) || all.some((t) => SCHOOL_WORDS.has(t)) || terms.some((t) => found.some((s) => s.place.has(t)));
+  const hits = found.slice(0, MAX_SCHOOL_HITS).map((s) => ({
+    key: `school:${s.state}:${s.city}:${s.name}`,
+    test: hspt,
+    title: `HSPT for ${s.name}`,
+    subtitle: `${s.city}, ${s.state} · this school uses the HSPT`,
+    href: hspt.dashboardHref,
+    region: "US" as TestRegion,
+  }));
+  return { hits, lead };
+}
+
 export function searchAllTests(query: string, region: Region, popularity: Record<string, number> = {}): SearchResult {
+  const ranked = searchAllTestsLed(query, region, popularity);
+  const school = schoolHits(query);
+  if (school.hits.length === 0) return ranked;
+  const found = ranked.partial || ranked.fuzzy ? [] : ranked.hits;
+  if (found.length === 0) return { hits: school.hits, fuzzy: false };
+  const rest = found.filter((h) => !(school.lead && h.key === "hspt"));
+  const hits = school.lead ? [...school.hits, ...rest] : [...rest, ...school.hits];
+  return { hits: hits.slice(0, MAX_HITS), fuzzy: false };
+}
+
+function searchAllTestsLed(query: string, region: Region, popularity: Record<string, number> = {}): SearchResult {
   const result = searchAllTestsRanked(query, region, popularity);
   const lead = SEARCH_LEADS[searchIntentKey(query)];
   const at = lead ? result.hits.findIndex((h) => h.key === lead) : -1;

@@ -25,9 +25,6 @@ on:
       build_only:
         type: boolean
         default: false
-      ref:
-        type: string
-        default: production
   workflow_dispatch:
     inputs:
       force:
@@ -64,7 +61,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.ref || 'production' }}
+          ref: production
           fetch-depth: 0
 
       - name: Skip if nothing the site uses changed
@@ -119,16 +116,9 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Restore the Next.js build cache
-        if: steps.decide.outputs.build == 'true'
-        uses: actions/cache@v4
-        with:
-          path: .next/cache
-          key: nextjs-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-${{ steps.decide.outputs.sha }}
-          restore-keys: |
-            nextjs-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-
-            nextjs-${{ runner.os }}-
-
+      # No .next/cache restore: caching output built from a ref other than the
+      # one that started the run is flagged by code scanning as cache poisoning
+      # (actions/cache-poisoning/direct-cache), and the runner's minutes are free.
       - name: Install
         if: steps.decide.outputs.build == 'true'
         run: |

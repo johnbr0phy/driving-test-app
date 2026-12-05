@@ -9,7 +9,7 @@ How a merge to main reaches www.tigertest.io, and how to undo the Dec 2026 move 
 3. **Deploy** (`.github/workflows/deploy-production.yml`). When the release moved `production` it calls this workflow (a push made with the workflow token starts no other workflow, so `on: push` would never see it). It also runs on a hand push to `production` and by hand. It:
    - checks out `production`;
    - asks the Vercel API for the commit of the newest ready production deploy (`meta.deployedSha`, which this workflow sets, or `meta.githubCommitSha` on older Git deploys) and skips when `scripts/site-files-changed.sh` lists nothing between the two (docs, tests, tools, bots, `.github`, mobile and `*.md` don't count). The same script backs `scripts/vercel-ignore-build.sh`;
-   - makes room on the runner (16 GB swap file, removes unused SDKs), restores `.next/cache`, runs `vercel pull --environment=production`, then `vercel build --prod` with `NODE_OPTIONS=--max-old-space-size=12288`, logging build minutes and peak memory (RAM plus swap) in the run summary;
+   - makes room on the runner (16 GB swap file, removes unused SDKs), runs `vercel pull --environment=production`, then `vercel build --prod` with `NODE_OPTIONS=--max-old-space-size=12288`, logging build minutes and peak memory (RAM plus swap) in the run summary;
    - uploads with `vercel deploy --prebuilt --prod --archive=tgz`.
 
    "Run workflow" inputs: **force** builds even when nothing changed (for example after a failed deploy, or to pick up a changed Vercel env var); **build_only** builds without deploying, to measure a build.
@@ -39,3 +39,7 @@ Reverting only `vercel.json` while keeping the `deploy` job would build every re
 ## Secrets
 
 `VERCEL_TOKEN` (scoped to the driving-test-app project, expires 2027-12-06), `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID` are repository secrets. When the token expires, deploys fail at `vercel pull`: make a new token in Vercel (Account Settings, Tokens) and replace the secret.
+
+## No build cache
+
+The workflow does not restore `.next/cache`. It checks out `production` rather than the ref that started the run, and code scanning flags caching in that shape as cache poisoning (`actions/cache-poisoning/direct-cache`, high). Runner minutes are free, so a cold build costs time only.

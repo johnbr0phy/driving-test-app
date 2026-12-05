@@ -239,6 +239,14 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    autrafficWhs: "WHS Duties, PPE & Fitness for Duty",
+    autrafficRisk: "Risk Management & Hierarchy of Control",
+    autrafficPrep: "Preparing to Control Traffic",
+    autrafficBat: "Stop-Slow Bat & Station Operation",
+    autrafficComms: "Radios, Communication & Reporting",
+    autrafficRoadUsers: "Pedestrians, Cyclists & Stopping Distance",
+    autrafficDevices: "Signs, Devices & Work Zones",
+    autrafficPlans: "Implementing TMPs & Close-Down",
     ptsInfrastructure: "Track, Signals & Signs",
     ptsElectrified: "Electrified Lines",
     ptsFitness: "Fitness for Work & Sentinel",

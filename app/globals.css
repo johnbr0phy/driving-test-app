@@ -9021,6 +9021,20 @@
     --brand-gradient-to: 13 40% 96%;
   }
 
+  /* Australia traffic controller theme: deep stop-slow bat orange */
+  [data-theme="autraffic"] {
+    --brand: 35 85% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 35 40% 96%;
+    --brand-hover: 35 85% 8%;
+    --brand-dark: 35 85% 6%;
+    --brand-darker: 35 80% 4%;
+    --brand-muted: 35 30% 68%;
+    --brand-border: 35 30% 80%;
+    --brand-border-light: 35 25% 90%;
+    --brand-gradient-to: 25 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9067,6 +9081,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="autraffic"] {
+    --brand: 35 85% 35.2%;
+    --brand-hover: 35 85% 27.2%;
+    --brand-light: 35 40% 13%;
+    --brand-gradient-to: 25 40% 11%;
+    --brand-border-light: 35 25% 24%;
+    --brand-border: 35 30% 34%;
+    --brand-muted: 35 30% 45%;
+    --brand-dark: 35 85% 65%;
+    --brand-darker: 35 80% 78%;
   }
 
   .dark [data-theme="ukpts"] {

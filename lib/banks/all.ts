@@ -490,3 +490,4 @@ import "./desbf";
 import "./awssoa";
 import "./ccsp";
 import "./ukpts";
+import "./autraffic";

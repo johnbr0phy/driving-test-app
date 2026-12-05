@@ -347,12 +347,12 @@ Follow `references/wiring.md` exactly. In short: `ExamConfig` in `lib/exams.ts` 
 and icon unions), a bank module `lib/banks/<id>.ts` and its line in `lib/banks/all.ts`, category
 keys in `types/index.ts` and all five `i18n/*.ts`, a `[data-theme]` block in `app/globals.css`,
 catalog blurb, org line, hub group and search aliases in `lib/testCatalog.ts`, the icon in
-`components/CDLHeader.tsx` and `components/TestIcon.tsx`, eight wrappers under `app/<slug>/`
-copied from the newest exam, `scripts/build-training-parts.ts`, the landing page with its
+`components/CDLHeader.tsx` and `components/TestIcon.tsx` (no `app/<slug>/` folder: the shared
+`app/[slug]` routes serve its app pages), `scripts/build-training-parts.ts`, the landing page with its
 `lib/examFacts.ts` entry and `lib/seoDates.ts` bump, the teacher-led lists when it is taught in a
 class, and a `docs/exams/<id>.md` notes file. No landing screenshots for a landing that shows the try card (wiring.md section 11).
 
-The wrappers only point at shared components, so a new exam gets every dashboard, results,
+The shared routes only point at shared components, so a new exam gets every dashboard, results,
 landing, header and footer change already made to the others. Keep it that way: when an exam
 needs something different, change the shared component or add an `ExamConfig` field, never a
 copy in the exam's folder. Write the brand as "Tigertest".

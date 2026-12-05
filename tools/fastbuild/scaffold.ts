@@ -7,8 +7,8 @@
  *
  * It does by script what references/wiring.md in the exam-bank skill does by hand: ExamConfig,
  * unions, bank module, category labels in five dictionaries, light and dark theme, catalog
- * blurb, org, hub group, search aliases, region, mascot, facts, teacher-led lists, five app
- * wrappers, the landing (from the standard template), the docs/exams notes file, the search
+ * blurb, org, hub group, search aliases, region, mascot, facts, teacher-led lists, the landing
+ * (from the standard template; no app/<slug>/ wrappers, the shared app/[slug] routes serve them), the docs/exams notes file, the search
  * test cases and the SEO dates. Then it runs the generators (training parts and bank sizes,
  * exam sources, email palette).
  *
@@ -721,46 +721,9 @@ ${faqJsx}
 `;
 }
 
-function wrappers() {
-  const dir = `app${spec.slug}`;
-  newFile(`${dir}/layout.tsx`, `import type { Metadata } from "next";
-import { examAppMetadata } from "@/lib/examSeo";
-
-export const metadata: Metadata = examAppMetadata("${id}");
-
-export default function ${pascal}Layout({ children }: { children: React.ReactNode }) {
-  return <div data-theme="${id}" className="flex-1 flex flex-col">{children}</div>;
-}
-`);
-  newFile(`${dir}/page.tsx`, `import { permanentRedirect } from "next/navigation";
-
-export default function RootRedirect() {
-  permanentRedirect("${spec.slug}/dashboard");
-}
-`);
-  newFile(`${dir}/dashboard/page.tsx`, `"use client";
-
-import { ExamDashboard } from "@/components/exam/ExamDashboard";
-import { getExamById } from "@/lib/exams";
-
-export default function ${pascal}DashboardPage() {
-  return <ExamDashboard exam={getExamById("${id}")!} />;
-}
-`);
-  for (const [sub, comp] of [["drill", "ExamDrillPage"], ["stats", "ExamStatsPage"]] as const) {
-    const Name = sub === "drill" ? "Drill" : "Stats";
-    newFile(`${dir}/${sub}/page.tsx`, `"use client";
-
-import "@/lib/banks/${id}";
-import { ${comp} } from "@/components/exam/${comp}";
-import { getExamById } from "@/lib/exams";
-
-export default function ${pascal}${Name}Page() {
-  return <${comp} exam={getExamById("${id}")!} />;
-}
-`);
-  }
-}
+// No app/<slug>/ folder: the shared app/[slug] routes serve every exam's
+// /<slug> redirect, dashboard, stats, drill, test, results and practice pages
+// (lib/examAppRoute.ts), found by the config's slug.
 
 function factsEntry(): string {
   const F = spec.facts;
@@ -918,7 +881,6 @@ for (const [name, label] of [
 }
 
 // pages and notes
-wrappers();
 newFile(`app${spec.landingPath}/page.tsx`, landingSrc);
 if (NATIVE) {
   // The landing content, and its registration for the country homepage that quotes it.

@@ -8,6 +8,7 @@ const { EXAMS_V2 } = require('../lib/v2/registry.ts');
 const { EMAIL_TEMPLATES, exitQuestionEmail } = require('../lib/email-templates.ts');
 const { voiceFor, dashboardUrl, statsUrl } = require('../lib/email-voice.ts');
 const { TEST_REQUEST_PICKS } = require('../lib/test-requests.ts');
+const { examForAppSlug, examRedirectTarget } = require('../lib/examAppRoute.ts');
 
 const ids = [...new Set(['dmv', ...ALL_EXAMS.map(e => e.id), ...EXAMS_V2.map(e => e.id), 'unknown'])];
 const hrefs = html => [...html.matchAll(/href="([^"]+)"/g)].map(m => new URL(m[1].replaceAll('&amp;', '&')));
@@ -18,6 +19,10 @@ const hrefs = html => [...html.matchAll(/href="([^"]+)"/g)].map(m => new URL(m[1
 function routeFile(pathname) {
   const exact = path.join('app', pathname, pathname.startsWith('/api/') ? 'route.ts' : 'page.tsx');
   if (fs.existsSync(exact)) return exact;
+  // Every v1 and v2 exam's dashboard, stats and drill are the shared app/[slug] routes.
+  const shared = /^\/([^/]+)\/(dashboard|stats|drill)$/.exec(pathname);
+  if (shared && examForAppSlug(shared[1])) return `app/[slug]/${shared[2]}/page.tsx`;
+  if (examRedirectTarget(pathname.slice(1))) return 'app/[slug]/page.tsx';
   const variant = /^\/(real-estate|life-health-insurance|property-casualty-insurance|notary)\/[a-z]{2}\/(dashboard|stats)$/.exec(pathname);
   if (variant) {
     const file = `app/${variant[1]}/[state]/${variant[2]}/page.tsx`;

@@ -11,8 +11,8 @@
  *   VTNE  6100s (tests 6101-6104, sets 6101-6104)
  *
  * Adding an exam = one entry here, a question bank in data/, a bank module
- * lib/banks/<examId>.ts imported by its test, training and stats pages, a
- * theme block in globals.css, and app/<slug>/ wrappers.
+ * lib/banks/<examId>.ts (the shared app/[slug] pages load it on demand), a
+ * theme block in globals.css, and a landing; no app/<slug>/ folder.
  * This file must stay free of question-data imports (the store imports it).
  */
 

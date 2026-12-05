@@ -56,7 +56,7 @@ Shared mechanics: answer options are shuffled every time a question is shown (`l
 
 ### URLs
 
-One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/test/<n>`, `/<exam>/test/<n>/results` (numbered from 1, never the store ID), plus `/<exam>/stats`. URLs come only from `getExamRoutes()` / `DMV_ROUTES` (`lib/examRoutes.ts`) and `v2Routes()` (`lib/v2/registry.ts`). Test, results and practice pages for every v1 and v2 exam are the shared `app/[slug]/...` routes: **never add `test/[id]`, `test/[id]/results` or `practice/[n]` under an exam's own folder** (Vercel's 2,048-route limit; `tests/route-budget.test.cjs`). Landings (`app/<x>-practice-test/`) are the only exam URLs meant to rank; app routes export `examAppMetadata(id)` (noindex, follow).
+One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/test/<n>`, `/<exam>/test/<n>/results` (numbered from 1, never the store ID), plus `/<exam>/stats`. URLs come only from `getExamRoutes()` / `DMV_ROUTES` (`lib/examRoutes.ts`) and `v2Routes()` (`lib/v2/registry.ts`). Every app page of every v1 and v2 exam (the `/<exam>` redirect, dashboard, stats, drill, test, results, practice) is a shared `app/[slug]/...` route: **never add an `app/<exam>/` folder** (Vercel's 2,048-route limit and build memory; only the state families keep one; `tests/route-budget.test.cjs`). Landings (`app/<x>-practice-test/`) are the only exam URLs meant to rank; app routes export `examAppMetadata(id)` (noindex, follow).
 
 ## Rules that apply everywhere
 
@@ -95,7 +95,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 - Adding a campaign cron: bump `CAMPAIGN_CRON_COUNT` (`lib/email-quota.ts`). Every scheduled job leaves a heartbeat the watchdog can read.
 
 **Components and themes**
-- Wrappers stay thin: a change one exam needs goes in the shared `components/exam/*` or `components/v2/*` piece or a config field, so every exam keeps the same dashboard, results and landing. Quiz dashboards have their own hero (`QuizHome`); mirror dashboard hero changes there.
+- Exam pages stay shared: a change one exam needs goes in the shared `components/exam/*` or `components/v2/*` piece or a config field, so every exam keeps the same dashboard, results and landing. Quiz dashboards have their own hero (`QuizHome`); mirror dashboard hero changes there.
 - New `[data-theme]` blocks: within 8 degrees of another hue, differ by 15+ points of saturation or 8+ of lightness, and pass white-text contrast. Re-run `tools/gen_dark_brand_css.py` after adding one; run `tools/add_dark_variants.py` after adding pages with hardcoded palette classes.
 - Interface language is the person's; a test's own pages run in the test's language (`docs/claude/ui.md`). Never machine-translate a bank just to offer a language.
 

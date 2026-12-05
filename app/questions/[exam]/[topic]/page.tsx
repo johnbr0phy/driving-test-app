@@ -5,7 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { SampleQuestionCards, quizJsonLd, spreadSampleKeys } from "@/components/exam/ExamSampleQuestions";
-import { loadExamBank } from "@/lib/examAppRoute";
+import { loadExamBank } from "@/lib/examBankLoader";
 import { getExamQuestions } from "@/lib/examData";
 import { ExamConfig, examLandingPath } from "@/lib/exams";
 import { TOPIC_PAGES_UPDATED_AT } from "@/lib/seoDates";

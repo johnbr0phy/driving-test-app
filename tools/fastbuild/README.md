@@ -17,7 +17,8 @@ the `fast-build` skill (`.claude/skills/fast-build/SKILL.md`).
 | `../../.claude/workflows/fast-build-tests.js` | Build -> review (cheaper model) -> fix -> integrate |
 
 Verified on 2026-11-24 against `carstruck`: on the commit before its wiring, the scaffolder wrote
-the same wrappers, an equivalent landing and every shared-file entry; `tsc`, lint and all 1,492
+the same wrappers (since Dec 2026 it writes none: the shared app/[slug] routes serve every
+exam), an equivalent landing and every shared-file entry; `tsc`, lint and all 1,492
 tests passed (the launch-date test after the usual `build-landing-dates.ts` commit), a rerun
 changed nothing, and `build_bank.py` rebuilt the bank byte for byte.
 

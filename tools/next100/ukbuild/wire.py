@@ -209,36 +209,8 @@ registerExamBanks({{ {eid}: {imp.lower()[0] + imp[1:]} as Question[] }});
 '''
     once("lib/examFacts.ts", f"\n  {eid}: {{", "\n  uk18ed: {\n", "\n" + entry + "  uk18ed: {\n")
 
-    # ---- app wrappers
-    P = pascal(eid)
-    d = "app" + slug
-    wr(f"{d}/layout.tsx", f'''import type {{ Metadata }} from "next";
-import {{ examAppMetadata }} from "@/lib/examSeo";
-
-export const metadata: Metadata = examAppMetadata("{eid}");
-
-export default function {P}Layout({{ children }}: {{ children: React.ReactNode }}) {{
-  return <div data-theme="{eid}" className="flex-1 flex flex-col">{{children}}</div>;
-}}
-''')
-    wr(f"{d}/page.tsx", f'''import {{ permanentRedirect }} from "next/navigation";
-
-export default function RootRedirect() {{
-  permanentRedirect("{slug}/dashboard");
-}}
-''')
-    for sub, comp in [("dashboard", "ExamDashboard"), ("drill", "ExamDrillPage"), ("stats", "ExamStatsPage")]:
-        bank_imp = f'import "@/lib/banks/{eid}";\n' if sub == "stats" else ""
-        prop = "exam"
-        wr(f"{d}/{sub}/page.tsx", f'''"use client";
-
-{bank_imp}import {{ {comp} }} from "@/components/exam/{comp}";
-import {{ getExamById }} from "@/lib/exams";
-
-export default function {P}{pascal(sub)}Page() {{
-  return <{comp} {prop}={{getExamById("{eid}")!}} />;
-}}
-''')
+    # ---- app wrappers: none since Dec 2026; the shared app/[slug] routes
+    # (lib/examAppRoute.ts) serve every exam's redirect, dashboard, drill and stats.
 
     # ---- landing
     wr(f"app{land}/page.tsx", landing(eid, spec, w, cats, land, slug))

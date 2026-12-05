@@ -184,7 +184,7 @@ file is not a pass.
 The scaffolder has no remove mode yet. By hand:
 
 1. Run `git show <the exam's scaffold commit> --stat` to list every file it touched.
-2. Delete the exam's own files: `app/<slug>-practice-test/`, `app/<slug>/`,
+2. Delete the exam's own files: `app/<slug>-practice-test/` (exams wired before Dec 2026 also had `app/<slug>/`),
    `lib/banks/<id>.ts`, `docs/exams/<id>.md` and the bank.
 3. Remove only that exam's entries from the shared files. Restore punctuation where its line was
    last in a list.

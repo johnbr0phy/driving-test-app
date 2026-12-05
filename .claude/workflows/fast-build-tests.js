@@ -88,6 +88,7 @@ const FIXED = {
     status: { type: 'string', enum: ['ok', 'failed'] },
     changed: { type: 'integer' },
     replaced: { type: 'array', items: { type: 'string' }, description: 'questionIds now asking about a different fact' },
+    changedIds: { type: 'array', items: { type: 'string' }, description: 'every questionId whose stem, options or key changed' },
     kinds: { type: 'array', items: { type: 'string' }, description: 'kinds of fault fixed, a few words each, for the Learn phase' },
     notes: { type: 'string' },
   },
@@ -207,15 +208,28 @@ New facts are allowed only if the sheet has run out in a category; each must pas
 Settle the blind review of exam "${id}" (python3 -I tools/blind_answers.py score ${blind.dir}). Agreement ${blind.agreement}.
 Disagreements and items flagged as flawed or with two defensible answers: ${JSON.stringify(toSettle)}. For each, check the fact and its source in sources.md: fix a wrong key, make an item single-answer, name the source in the stem where sources vary, or change the item to another approved fact. Keep a key the source confirms; a reader who does not know a specific rule is not a reason to change it.
 Items the reader had to reread: ${JSON.stringify(blind.reread || [])}. Rewrite each in plain words (.claude/skills/exam-bank/references/plain-language.md), same fact and key.
-Keep questionIds. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts must print ALL PASS. Return changed, the questionIds now testing a different fact, and the kinds of fault you fixed.`,
+Keep questionIds. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts must print ALL PASS. Return changed, every questionId you changed (changedIds), the questionIds now testing a different fact, and the kinds of fault you fixed.`,
       { label: `blind-fix:${id}`, phase: 'Blind review', schema: FIXED, model: BUILD_MODEL })
     if (!fx || fx.status !== 'ok') return fail(fx?.notes || 'blind fix died', kinds)
     kinds.push(...(fx.kinds || []))
-    // Items that now test a different fact get one more read by both readers.
-    if ((fx.replaced || []).length) {
-      const o2 = await optionsOnly(id, bankFile, 'final')
-      if (!o2.pass) return fail(`options-only failed after blind fixes: ${o2.verdict}`, kinds)
-      blind = await blindReview(id, bankFile, 2)
+    // Changed items get one more read by both readers, on those items only (Dec 4 2026, ai200:
+    // 12 changed items were re-read in about a tenth of a full bank's cost).
+    const changedIds = fx.changedIds || fx.replaced || []
+    if (changedIds.length) {
+      const sub = `/tmp/fastbuild/${id}/changed.json`
+      await agent(`${COMMON} Write ${sub}: the rows of ${bankFile} whose questionId is in ${JSON.stringify(changedIds)}, as a JSON list (python3 -I -c with json). Return "done".`,
+        { label: `changed-make:${id}`, phase: 'Blind review', effort: 'low', model: SURFACE_MODEL })
+      const o2 = await optionsOnly(id, sub, 'final')
+      // On a small set the bank-wide ratios mean little: count confirmed cues and recognised keys.
+      if ((o2.confirmedCues || []).length) return fail(`confirmed giveaways after blind fixes: ${o2.confirmedCues.join(', ')}`, kinds)
+      const b2 = await blindReview(id, sub, 'final')
+      const bad = [...(b2.disagreements || []), ...(b2.flagged || [])]
+      if (bad.length) {
+        const fx2 = await agent(`${COMMON} ${ONLY(id)} ${FETCH}
+After the blind fixes of exam "${id}", a fresh blind reader still disagrees with or flags: ${JSON.stringify(bad)} (detail: python3 -I tools/blind_answers.py score ${b2.dir}). Settle each against sources.md as before. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts must print ALL PASS.`,
+          { label: `blind-fix2:${id}`, phase: 'Blind review', schema: FIXED, model: BUILD_MODEL })
+        if (!fx2 || fx2.status !== 'ok') return fail(fx2?.notes || 'second blind fix died', kinds)
+      }
     }
   }
   if (blind.agreement < GATE.blindFloor) return fail(`blind agreement ${blind.agreement} is under ${GATE.blindFloor}: the bank is off level or off source`, kinds)

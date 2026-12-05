@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukpts: {
+    answer:
+      "Personal Track Safety (PTS) is the Network Rail competence that anyone needs before going on or near the line on Network Rail managed infrastructure, recorded on their Sentinel card. The course is an eLearning module followed by a one-day practical day, and Network Rail Training lists written and practical assessments. Network Rail does not publish a question count or pass mark for the written part.",
+    rows: [
+      { label: "Course", value: "PTS eLearning, then a one-day practical day" },
+      { label: "Assessment", value: "Written and practical" },
+      { label: "Handbook", value: "RT3170 Guide to Personal Track Safety" },
+      { label: "Recorded on", value: "Sentinel card" },
+    ],
+    basedOn: "Network Rail Training's track safety course catalogue and the RT3170 Guide to Personal Track Safety, checked December 2026",
+    source: { name: "Network Rail Training: track safety courses", url: "https://www.networkrail-training.co.uk/courses/track-safety/lookout/?p=13" },
+  },
   ccsp: {
     answer:
       "The CCSP (Certified Cloud Security Professional) is ISC2's cloud security certification. On the outline effective August 1, 2026, the exam has 100 to 150 items, multiple choice and advanced item types, in 3 hours, and you need 700 out of 1000 points to pass. It covers six domains, led by Cloud Data Security at 20%.",

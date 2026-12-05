@@ -9007,6 +9007,20 @@
     --brand-gradient-to: 222 40% 96%;
   }
 
+  /* Network Rail PTS theme (UK): dark rusted-rail brown, hue 23 */
+  [data-theme="ukpts"] {
+    --brand: 23 55% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 23 40% 96%;
+    --brand-hover: 23 55% 10%;
+    --brand-dark: 23 55% 8%;
+    --brand-darker: 23 50% 5%;
+    --brand-muted: 23 30% 68%;
+    --brand-border: 23 30% 80%;
+    --brand-border-light: 23 25% 90%;
+    --brand-gradient-to: 13 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9053,6 +9067,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ukpts"] {
+    --brand: 23 55% 43.8%;
+    --brand-hover: 23 55% 35.8%;
+    --brand-light: 23 40% 13%;
+    --brand-gradient-to: 13 40% 11%;
+    --brand-border-light: 23 25% 24%;
+    --brand-border: 23 30% 34%;
+    --brand-muted: 23 30% 45%;
+    --brand-dark: 23 55% 65%;
+    --brand-darker: 23 50% 78%;
   }
 
   .dark [data-theme="ccsp"] {

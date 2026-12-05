@@ -241,6 +241,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ptsInfrastructure: "Track, Signals & Signs",
+    ptsElectrified: "Electrified Lines",
+    ptsFitness: "Fitness for Work & Sentinel",
+    ptsAccess: "Getting onto the Railway",
+    ptsGroupWork: "COSS & Safe Systems of Work",
+    ptsComms: "Safety Critical Communication",
+    ptsEmergency: "Emergencies & Reporting",
     ccspConcepts: "Cloud Concepts, Architecture & Design",
     ccspData: "Cloud Data Security",
     ccspPlatform: "Cloud Platform & Infrastructure Security",

@@ -239,5 +239,5 @@ State figures (WA, Queensland, NSW) are asked only with the state named in the s
 ## Left out
 
 - Fees, fines, state card colours and renewal periods; any single state's figures (bat size,
-  sign distances, PTCD mandates, break lengths) except where a question says the rule varies.
+  sign distances, PTCD mandates, break lengths) except where the stem names the state (fix pass 2).
 - Traffic management design (RIIRIS402E and PWZ) beyond what an implementer must know.

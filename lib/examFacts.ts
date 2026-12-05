@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  awssoa: {
+    answer:
+      "The AWS Certified CloudOps Engineer - Associate exam (SOA-C03) is the operations certification that replaced the SysOps Administrator - Associate name. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",
+    rows: [
+      { label: "Questions", value: "65 (50 scored, 15 unscored), multiple choice or multiple response" },
+      { label: "Time", value: "130 minutes" },
+      { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctored" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS SOA-C03 exam guide (version 1.2, October 2026) and the AWS certification page, checked December 2026",
+    source: { name: "AWS: AWS Certified CloudOps Engineer - Associate", url: "https://aws.amazon.com/certification/certified-cloudops-engineer-associate" },
+  },
   nalacp: {
     answer:
       "The NALA Certified Paralegal (CP) Exam has two parts taken in order: a Knowledge Exam and a Skills Exam. The Knowledge Exam has 120 multiple-choice questions (100 scored and 20 unscored pretest questions) across ten areas of law and three hours to finish, taken on demand at Prometric centers or online. NALA sets the passing score by the Angoff method and reports results as pass or fail without publishing the cut score. Candidates who pass go on to the Skills Exam, a two-hour written assignment.",

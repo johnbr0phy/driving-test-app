@@ -241,6 +241,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    awssoaMonitor: "Monitoring, Remediation & Performance",
+    awssoaReliability: "Reliability & Business Continuity",
+    awssoaDeploy: "Deployment, Provisioning & Automation",
+    awssoaAccess: "Identity, Access & Compliance",
+    awssoaProtect: "Data & Infrastructure Protection",
+    awssoaNetwork: "Networking & Content Delivery",
     nalacpLegalSystem: "United States Legal System",
     nalacpCivilLitigation: "Civil Litigation",
     nalacpContracts: "Contracts",

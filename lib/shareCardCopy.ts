@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  awssoa: { description: "Original SOA-C03 practice questions on CloudWatch, Systems Manager, Auto Scaling, CloudFormation, IAM, KMS and VPC troubleshooting, weighted like the five exam domains." },
   nalacp: { description: "Practice questions for the NALA Certified Paralegal Knowledge Exam, weighted like the 2024 exam specifications." },
   faafoi: { title: "FAA FOI Practice Test", description: "Practice the FAA Fundamentals of Instructing knowledge test: how people learn, teaching methods, assessment and risk management." },
   cpp: { description: "Original CPP practice questions on the 2026 PayrollOrg outline: FLSA, taxes, fringe benefits, global payroll, systems, audits and accounting." },

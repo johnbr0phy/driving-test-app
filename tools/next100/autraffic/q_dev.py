@@ -2,7 +2,7 @@ S6 = "RIIWHS206 PC"
 WA = "MRWA CoP 6.8"
 Q = [
     ("Ahead of a controller with a bat, which sign is the PREPARE TO STOP sign used with?",
-     "Traffic Controller symbol sign", ["Signals Ahead sign", "Workers symbol sign", "Road Work Ahead sign"],
+     "Traffic Controller symbol sign", ["Signals Ahead sign", "Workers on the road symbol sign", "Road Work Ahead sign"],
      "PREPARE TO STOP must be used with the Traffic Controller (symbolic), Signals Ahead or Boom Barrier sign, matching how traffic is controlled. Signals Ahead is for portable signals, not a bat.", WA + ".1 advance warning signs"),
     ("With portable traffic signals in use, PREPARE TO STOP goes with which sign?",
      "Signals Ahead", ["Road Work Ahead", "Worker symbol", "End Road Work"],
@@ -67,7 +67,7 @@ Q = [
     ("Where practicable, how far from the edge of the traffic path should plant be stored?",
      "At least 3 m", ["At least 1 m", "At least 50 cm", "At least 10 m"],
      "Plant and equipment should be stored no less than 3 m from the edge of the traffic path where possible.", "ATS 1210 cl 11.5"),
-    ("Traffic control has ended, but some signs must stay on site. What does RIIWHS205E say to do with them?",
+    ("Control has ended but some signs stay on site. What does RIIWHS205E say to do?",
      "Cover them", ["Leave them showing", "Lay them face down", "Turn them side-on"],
      "Criterion 3.1 is to confirm and remove signs and devices as the job requires, and cover them as required, so drivers do not see a warning that no longer applies.", "RIIWHS205E PC 3.1"),
     ("Which of these is a portable traffic control device (PTCD)?",

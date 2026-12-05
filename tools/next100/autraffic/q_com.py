@@ -3,7 +3,7 @@ C = "RIICOM201E AR"
 P = "RIIWHS302E"
 Q = [
     ("Which communication devices does RIIWHS205E name for relaying messages on site?",
-     "Hand-held radio or telephone", ["Flashing beacon or horn", "Hand signals between ends", "Notes passed by the crew"],
+     "Hand-held radio or telephone", ["Flashing beacon or horn", "Hand signals between the two ends", "Notes passed by the crew"],
      "The performance evidence names approved communication devices such as a hand-held radio or telephone, used to relay messages and report offenders.", "RIIWHS205E AR performance evidence"),
     ("At the start of a shift, what does RIIWHS205E say to do with communication devices?",
      "Adjust them to site requirements", ["Keep them on factory settings", "Leave them off until needed", "Set them to full volume"],

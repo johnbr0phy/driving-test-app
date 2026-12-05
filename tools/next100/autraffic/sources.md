@@ -58,19 +58,29 @@ evidence of the units.
 - Austroads, Factsheet: Traffic Controller (March 2026):
   https://austroads.gov.au/__data/assets/pdf_file/0033/723876/Traffic-Controller_03.26.pdf
   fetched 2026-12-04. Traffic Controller 1 (RIISS00058, category 1 roads) needs CPCWHS1001 first;
-  Traffic Controller 2 (RIISS00059, high volume category 2 roads) needs TC1 plus 40 hours as TC1.
+  Traffic Controller 2 (RIISS00059, high volume category 2 roads) needs TC1 plus 40 hours of work experience as TC1 in a category 1 environment (re-read at review).
   Duties: direct vehicles, pedestrians, cyclists, mobility aids; two-way radio; bat and hand signals.
 - Austroads, Guide to Temporary Traffic Management Part 7: Traffic Controllers (AGTTM07-26,
   Edition 1.2, May 2026): https://austroads.gov.au/publications/temporary-traffic-management/agttm07
   fetched 2026-12-04. Contents only (authority, fitness for duty, clothing, equipment, station
   operation, incidents). The guide text itself could not be downloaded.
 - Austroads, Guide and Standard page: https://austroads.gov.au/network-operations/temporary-traffic-management/guide
-  fetched 2026-12-04. AGTTM has ten parts; agencies adopt it at their own pace.
+  fetched 2026-12-04. AGTTM has ten parts; agencies adopt it at their own pace. Part titles:
+  1 Introduction, 2 Traffic Management Planning, 3 Static Worksites, 4 Mobile Works, 5 Short Term
+  Low Impact Worksites, 6 Field Staff - Implementation and Operation, 7 Traffic Controllers,
+  8 Temporary Traffic Management Categories and the National Training Framework, 9 Sample Layouts,
+  10 Supporting Guidance. Re-read 2026-12-04 at review to settle the Part 6 versus Part 7 question.
+- Austroads, AGTTM Part 6 Field Staff - Implementation and Operation page:
+  https://austroads.gov.au/publications/temporary-traffic-management/agttm06 fetched 2026-12-04.
+  Sets out field staff duties in installing, monitoring and dismantling traffic management; has a
+  Traffic Controller role heading under Roles and Responsibilities, but Part 7 is the part titled
+  Traffic Controllers.
 - Queensland TMR, QGTTM Part 7 Traffic Controllers (November 2025, supplements AGTTM07-21):
   https://www.tmr.qld.gov.au/_/media/busind/techstdpubs/traffic-management/qgttm/qgttm-part-7.pdf
-  fetched 2026-12-04. Relief after no more than 2 hours (AGTTM: 2 hours continuous at a station);
-  four centreline cones from STOP HERE; move to stay visible once traffic stops; PREPARE TO STOP
-  closest to the travel way; do not direct traffic through a STOP or GIVE WAY sign unless covered,
+  fetched 2026-12-04 (re-read at review). Relief after no more than 2 hours (s2.4.7) (AGTTM: 2 hours continuous at a station);
+  four centreline cones spaced 4 m apart from the STOP HERE sign unless the TGS says otherwise
+  after a site risk assessment (s2.7.3); move to stay visible once traffic stops; PREPARE TO STOP
+  panel mandatory closest to the travel way (s2.6.3); do not direct traffic through a STOP or GIVE WAY sign unless covered,
   or against operating signals; single controller on a multilane road needs a single lane;
   reverse face of the bat at intersections; lightning: suspend works first; hand signals with an
   illuminated wand (upright for STOP, sideways sweep for SLOW); signs removed or covered when no
@@ -133,6 +143,18 @@ evidence of the units.
   https://www.waverley.nsw.gov.au/__data/assets/pdf_file/0006/190860/Small_community_events_involving_road_closures_-_guidelines_for_traffic_controllers.pdf
   fetched 2026-12-04. Used only where it matches the road authority documents: stay out of the
   vehicle path, plan an escape path, do not hide signs, stay until relieved, do not be provoked.
+
+## Review checks (2026-12-04)
+
+- RIIWHS205E R2 re-read: PC 1.1 select and wear PPE, 1.2 work instructions, 1.3 policies and
+  jurisdictional safety and environmental requirements, 1.4 emergency procedures, 1.5 tools and
+  equipment. The first-step item now offers only these element 1 tasks.
+- WorkSafe ACT page re-read: road closure is its elimination example, programming work for a lower
+  risk time is substitution, barriers are isolation, directional signage is engineering. The road
+  closure item now names WorkSafe ACT and leaves isolation out of the options.
+- AGTTM part item now asks which part is titled Traffic Controllers (Part 7), with Part 6 offered.
+- Wrong options across the bank were rewritten as plausible errors (adjacent numbers, other steps
+  of the same unit, other roles' rules). Keys did not change.
 
 ## Could not be confirmed
 

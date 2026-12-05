@@ -63,7 +63,11 @@ NCCPT banks on this site were not reused. Fetched 2026-12-04.
   https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf
   (fetched 2026-12-04). Key guidelines by age group, pregnancy, chronic conditions; MET bands;
   0 to 10 scale; talk test; examples; safe activity and gradual increase; injury rates; protective
-  gear; heat. Tag "HHS PAG 2018".
+  gear; heat. Tag "HHS PAG 2018". Same document re-read from the NIDDK copy
+  https://www.niddk.nih.gov/-/media/Files/Diet-Nutrition/Physical_Activity_Guidelines_2nd_edition.pdf
+  (fetched 2026-12-04): chapter 7 says older adults appear to require more time to adapt to a new
+  level of activity, in the range of 2 to 4 weeks, while younger people can probably add small
+  amounts every week or two.
 - ACSM Expert Consensus Statement on Exertional Heat Illness (2023):
   https://khsaa.org/common_documents/Sports Medicine/EHIPositionStatement//B-ACSM EHI Consensus Statement 2023.pdf
   (fetched 2026-12-04). EHS and EHE definitions, cold water immersion, cool on site then
@@ -96,7 +100,8 @@ NCCPT banks on this site were not reused. Fetched 2026-12-04.
   over 35 in (women) or 40 in (men). Tag "NHLBI waist".
 - American Heart Association, Understanding Blood Pressure Readings:
   https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings?appName=WebApp
-  (fetched 2026-12-04). Categories and the 180/120 with symptoms rule. Tag "AHA BP".
+  (fetched 2026-12-04). Categories and the 180/120 with symptoms rule: recheck; with symptoms call
+  911; without symptoms contact a health care professional. Tag "AHA BP".
 - CDC, Treatment of Low Blood Sugar:
   https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html (fetched
   2026-12-04). Below 70 mg/dL; 15 g carbohydrate, recheck after 15 minutes. Tag "CDC hypoglycemia".

@@ -170,6 +170,13 @@ one share per JPR group, weighted toward the fireground and rescue JPRs.
   conditions improved fastest nearest the flow path inlet between the front door and the fire
   room. Strip malls: suppression together with horizontal and vertical venting gave no measured
   rise in unit temperature or pressure (rechecked 2026-12-04).
+- UL FSRI, Study of the Impact of Fire Attack Utilizing Interior and Exterior Streams on
+  Firefighter Safety and Occupant Survival, Part III full-scale experiments:
+  https://fsri.org/research-update/part-iii-fire-attack-study-released-full-scale-experiments
+  (fetched 2026-12-04). Tactical considerations: closed doors significantly increase occupant
+  survivability (search consideration); suppression operations, both interior and transitional,
+  did not increase potential burn injuries to occupants. Used for FFII-ATK-007 and FFII-ATK-008
+  (replaced 2026-12-04; the earlier items asked for study-specific results).
 - Fire protection glossary hosted by the Nevada State Fire Marshal:
   https://fire.nv.gov/uploadedFiles/firenvgov/content/bureaus/FST/Glossary.pdf (fetched
   2026-12-04). Construction Types I to V (Type III, ordinary construction: noncombustible

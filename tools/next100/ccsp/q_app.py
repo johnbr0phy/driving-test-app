@@ -9,7 +9,7 @@ Q = [
      ["Vulnerable and Outdated Components", "Authentication Failures", "Server-Side Request Forgery"],
      "A03:2025 is Software Supply Chain Failures. Insecure Design is A06 and Authentication Failures is A07.",
      "OWASP Top 10:2025"),
-    ("Which category is ranked A10 in the OWASP Top 10:2025?",
+    ("Which OWASP Top 10:2025 category holds the last place, A10?",
      "Mishandling of Exceptional Conditions",
      ["Server-Side Request Forgery", "Security Logging and Alerting Failures", "Vulnerable and Outdated Components"],
      "A10:2025 is Mishandling of Exceptional Conditions. Security Logging and Alerting Failures is A09.",

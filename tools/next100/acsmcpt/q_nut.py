@@ -76,7 +76,7 @@ Q = [
      "ACSM Triad 2007 abstract"),
     ("Must an athlete show all three Triad conditions at once to be affected?",
      "No, they may not all appear together",
-     ["Yes, all three must be present together", "Yes, but only after age 25", "No, only bone loss counts"],
+     ["Yes, all three must be present together", "Yes, but only after the age of 25 years", "No, only low bone density really counts"],
      "The position stand notes that athletes at the pathological end may not exhibit all the clinical conditions at the same time.",
      "ACSM Triad 2007 abstract"),
     ("A client's BMI is 27. Which CDC category applies?",
@@ -96,7 +96,7 @@ Q = [
      "NHLBI waist"),
     ("How does the CDC describe the role of BMI for an individual?",
      "Screening measure, not a diagnosis",
-     ["Direct and exact measure of body fat", "Full test of heart health", "Final verdict on fitness"],
+     ["Direct and exact measure of body fat", "Full test of a person's heart health", "Final verdict on a client's fitness"],
      "The CDC calls BMI a screening measure that should be considered with other factors when assessing an individual's health.",
      "CDC BMI categories"),
 ]

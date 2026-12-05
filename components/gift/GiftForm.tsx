@@ -18,26 +18,44 @@ const label = "block text-sm font-semibold text-gray-800 dark:text-gray-100 mb-1
 
 const isoDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
-/** Christmas Day, while it is still ahead this year; else nothing preset. */
-function holidayDefault(now: Date): string | null {
-  const xmas = new Date(now.getFullYear(), 11, 25);
-  return now < xmas ? isoDay(xmas) : null;
+export interface OccasionOption {
+  id: string;
+  name: string;
+  /** Next date (YYYY-MM-DD) for a dated occasion, else null. */
+  date: string | null;
 }
 
-export function GiftForm() {
+export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }: {
+  occasions: OccasionOption[];
+  initialOccasion: string | null;
+  initialDay: string | null;
+  /** "for Diwali": the headline's ending when an occasion is suggested. */
+  headlineFor: string | null;
+}) {
   const params = useSearchParams();
   const price = usePremiumPrice();
   const now = useMemo(() => new Date(), []);
   const minDay = isoDay(now);
   const maxDay = isoDay(new Date(now.getTime() + GIFT_MAX_DAYS_AHEAD * 86400000));
-  const xmas = holidayDefault(now);
+  const preset = initialDay && initialDay >= minDay && initialDay <= maxDay ? initialDay : null;
 
   const [recipientEmail, setRecipientEmail] = useState("");
   const [recipientName, setRecipientName] = useState("");
   const [fromName, setFromName] = useState("");
   const [message, setMessage] = useState("");
-  const [when, setWhen] = useState<"now" | "date">(xmas ? "date" : "now");
-  const [day, setDay] = useState(xmas ?? minDay);
+  const [occasion, setOccasion] = useState<string>(initialOccasion ?? "");
+  const [when, setWhen] = useState<"now" | "date">(preset ? "date" : "now");
+  const [day, setDay] = useState(preset ?? minDay);
+
+  // Picking a dated occasion moves the delivery day to it.
+  const pickOccasion = (id: string) => {
+    setOccasion(id);
+    const d = occasions.find((o) => o.id === id)?.date;
+    if (d && d >= minDay && d <= maxDay) {
+      setDay(d);
+      setWhen("date");
+    }
+  };
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -78,7 +96,7 @@ export function GiftForm() {
         method: "POST",
         headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
         body: JSON.stringify({
-          recipientEmail, recipientName, fromName, message,
+          occasion: occasion || null, recipientEmail, recipientName, fromName, message,
           sendNow: when === "now", sendAt,
           timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
         }),
@@ -100,7 +118,9 @@ export function GiftForm() {
     <>
       <div className="text-center">
         <Image src={getSiteTigerAsset(1)} alt="Tigertest tiger" width={96} height={96} className="mx-auto" priority />
-        <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-50">Give Tigertest Premium</h1>
+        <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-50">
+          Give Tigertest Premium{headlineFor ? ` ${headlineFor}` : ""}
+        </h1>
         <p className="mt-3 text-gray-700 dark:text-gray-200 leading-relaxed">
           Studying for a permit test, a license or a certification? Premium adds the extra practice tests, training sets and full stats on
           every test on Tigertest. One-time, no subscription.
@@ -123,6 +143,15 @@ export function GiftForm() {
             <input id="gift-from" autoComplete="name" className={field} maxLength={GIFT_NAME_MAX} value={fromName}
               onChange={(e) => setFromName(e.target.value)} placeholder="Your name" required />
           </div>
+        </div>
+        <div>
+          <label htmlFor="gift-occasion" className={label}>Occasion <span className="font-normal text-gray-500">(optional)</span></label>
+          <select id="gift-occasion" className={field} value={occasion} onChange={(e) => pickOccasion(e.target.value)}>
+            <option value="">No particular occasion</option>
+            {occasions.map((o) => (
+              <option key={o.id} value={o.id}>{o.name}</option>
+            ))}
+          </select>
         </div>
         <div>
           <label htmlFor="gift-note" className={label}>A note <span className="font-normal text-gray-500">(optional)</span></label>

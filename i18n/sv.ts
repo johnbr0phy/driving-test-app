@@ -56,6 +56,7 @@ export const sv: TranslationKeys = {
     quoteIfPass: "ett citat till startsidan när du klarar provet!",
     makeAQuiz: "Gör ett quiz",
     forTeachers: "För lärare",
+    sendAGift: "Skicka en present",
     privacyPolicy: "Integritetspolicy",
     about: "Om oss",
   },

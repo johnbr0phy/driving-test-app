@@ -69,6 +69,10 @@
       "schedule": "10 4 * * *"
     },
     {
+      "path": "/api/cron/gift-occasions",
+      "schedule": "30 15 * * *"
+    },
+    {
       "path": "/api/cron/gift-delivery",
       "schedule": "5 * * * *"
     },

@@ -1,0 +1,126 @@
+// Gift occasions (Dec 2026): what a Premium gift can be for, and when each
+// market's gift-giving season is. Used by the /gift page (which occasion to
+// suggest and which day to preset), the gift emails (the greeting) and the
+// seasonal campaign (/api/cron/gift-occasions: who hears about gifts, when).
+//
+// Dated occasions move each year for the lunar and Islamic calendars. Add
+// next year's dates every autumn; a market with no date ahead simply gets no
+// campaign and no preset. Moon-sighted dates (Eid, Hari Raya) are the
+// expected day; a day either side changes nothing here.
+//
+// Sources, checked Dec 5 2026: Lunar New Year 2027 is Feb 6; Eid al-Fitr 2027
+// is expected Mar 9 (The National, Mar 9 to 11 on sighting); Diwali 2027
+// (Lakshmi Puja) is Oct 29 (Drik Panchang).
+
+import type { Region } from "@/lib/region";
+
+export interface GiftOccasion {
+  id: string;
+  /** "Christmas" */
+  name: string;
+  /** "for Christmas", "for your birthday" */
+  forLabel: string;
+  /** "Merry Christmas" */
+  greeting: string | null;
+  /** Markets whose gift season this is. Empty: offered everywhere, no campaign. */
+  markets: Region[];
+  /** Fixed month and day, every year. */
+  yearly?: { month: number; day: number };
+  /** Moving dates, YYYY-MM-DD. */
+  dates?: string[];
+}
+
+const ALL: Region[] = [
+  "US", "CA", "UK", "IE", "AU", "NZ", "IN", "PH", "MY", "SG", "HK", "AE", "ZA", "NG", "KE", "PK", "SA",
+  "ES", "PT", "RO", "SE", "GR", "DK", "NO", "HU", "BE", "FI", "MT", "DE", "IT", "FR", "CH", "PL", "NL",
+];
+/** December is not the main gift season here (decided Dec 5 2026). */
+const NOT_CHRISTMAS: Region[] = ["IN", "MY", "AE", "SA", "PK", "ES"];
+
+export const GIFT_OCCASIONS: GiftOccasion[] = [
+  {
+    id: "christmas", name: "Christmas", forLabel: "for Christmas", greeting: "Merry Christmas",
+    markets: ALL.filter((r) => !NOT_CHRISTMAS.includes(r)), yearly: { month: 12, day: 25 },
+  },
+  {
+    // Spain gives the main presents on Three Kings' Day.
+    id: "reyes", name: "Three Kings' Day", forLabel: "for Three Kings' Day", greeting: "Happy Three Kings' Day",
+    markets: ["ES"], yearly: { month: 1, day: 6 },
+  },
+  {
+    id: "lunar-new-year", name: "Lunar New Year", forLabel: "for Lunar New Year", greeting: "Happy Lunar New Year",
+    markets: ["SG", "HK", "MY"], dates: ["2027-02-06"],
+  },
+  {
+    id: "eid", name: "Eid al-Fitr", forLabel: "for Eid", greeting: "Eid Mubarak",
+    markets: ["AE", "SA", "PK"], dates: ["2027-03-09"],
+  },
+  {
+    id: "hari-raya", name: "Hari Raya Aidilfitri", forLabel: "for Hari Raya", greeting: "Selamat Hari Raya",
+    markets: ["MY"], dates: ["2027-03-09"],
+  },
+  {
+    id: "diwali", name: "Diwali", forLabel: "for Diwali", greeting: "Happy Diwali",
+    markets: ["IN"], dates: ["2027-10-29"],
+  },
+  // Any time of year, anywhere: offered on the form, never a campaign.
+  { id: "birthday", name: "A birthday", forLabel: "for your birthday", greeting: "Happy birthday", markets: [] },
+  { id: "graduation", name: "Graduation", forLabel: "for graduating", greeting: "Congratulations", markets: [] },
+  { id: "good-luck", name: "Good luck on a test", forLabel: "for your test", greeting: "Good luck", markets: [] },
+];
+
+export function giftOccasion(id: unknown): GiftOccasion | null {
+  return typeof id === "string" ? GIFT_OCCASIONS.find((o) => o.id === id) ?? null : null;
+}
+
+const day = (y: number, m: number, d: number) => `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+
+/** The occasion's next date on or after `today` (YYYY-MM-DD), or null. */
+export function nextOccasionDate(o: GiftOccasion, today: string): string | null {
+  if (o.yearly) {
+    const y = Number(today.slice(0, 4));
+    const thisYear = day(y, o.yearly.month, o.yearly.day);
+    return thisYear >= today ? thisYear : day(y + 1, o.yearly.month, o.yearly.day);
+  }
+  return o.dates?.filter((d) => d >= today).sort()[0] ?? null;
+}
+
+export function daysBetween(from: string, to: string): number {
+  return Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86_400_000);
+}
+
+/** The market's next dated occasion within `withinDays`, for the /gift preset. */
+export function upcomingOccasion(region: Region | null, today: string, withinDays = 45): { occasion: GiftOccasion; date: string } | null {
+  if (!region) return null;
+  let best: { occasion: GiftOccasion; date: string } | null = null;
+  for (const o of GIFT_OCCASIONS) {
+    if (!o.markets.includes(region)) continue;
+    const date = nextOccasionDate(o, today);
+    if (!date || daysBetween(today, date) > withinDays) continue;
+    if (!best || date < best.date) best = { occasion: o, date };
+  }
+  return best;
+}
+
+/** The campaign emails a market from this many days before the day... */
+export const CAMPAIGN_OPENS_DAYS = 14;
+/** ...until this many days before, so a gift can still be set up for the day. */
+export const CAMPAIGN_CLOSES_DAYS = 4;
+
+/** Occasions whose campaign window is open today, with the day they fall on. */
+export function openCampaigns(today: string): { occasion: GiftOccasion; date: string }[] {
+  const out: { occasion: GiftOccasion; date: string }[] = [];
+  for (const o of GIFT_OCCASIONS) {
+    if (!o.markets.length) continue;
+    const date = nextOccasionDate(o, today);
+    if (!date) continue;
+    const left = daysBetween(today, date);
+    if (left <= CAMPAIGN_OPENS_DAYS && left >= CAMPAIGN_CLOSES_DAYS) out.push({ occasion: o, date });
+  }
+  return out;
+}
+
+/** The once-only key a campaign writes to users/{uid}.emailsSent. */
+export function giftCampaignKey(occasionId: string, date: string): string {
+  return `giftOccasion_${occasionId}_${date.slice(0, 4)}`;
+}

@@ -54,6 +54,7 @@ export const ko: TranslationKeys = {
     quoteIfPass: "홈페이지에 실을 후기를 보내주세요!",
     makeAQuiz: "퀴즈 만들기",
     forTeachers: "교사용",
+    sendAGift: "선물하기",
     privacyPolicy: "개인정보 처리방침",
     about: "소개",
   },

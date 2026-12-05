@@ -11,6 +11,8 @@
 // claims Premium onto it. Someone who already has Premium can refund the
 // gift instead of claiming it.
 
+import { giftOccasion } from "@/lib/giftOccasions";
+
 /** The longest note a buyer can write. */
 export const GIFT_MESSAGE_MAX = 300;
 /** Names: the buyer's own (shown as "from"), the recipient's (optional greeting). */
@@ -25,6 +27,8 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 export type GiftStatus = "pending" | "paid" | "claimed" | "refunded";
 
 export interface GiftRequest {
+  /** lib/giftOccasions.ts id, or null for no particular occasion. */
+  occasion: string | null;
   recipientEmail: string;
   recipientName: string;
   fromName: string;
@@ -76,7 +80,7 @@ export function parseGiftRequest(body: unknown, now = Date.now()): { ok: true; g
   }
   return {
     ok: true,
-    gift: { recipientEmail: (b.recipientEmail as string).trim().toLowerCase(), recipientName, fromName, message, sendAt, sendNow },
+    gift: { occasion: giftOccasion(b.occasion)?.id ?? null, recipientEmail: (b.recipientEmail as string).trim().toLowerCase(), recipientName, fromName, message, sendAt, sendNow },
   };
 }
 

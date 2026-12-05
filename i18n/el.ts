@@ -56,6 +56,7 @@ export const el: TranslationKeys = {
     quoteIfPass: "ένα σχόλιο για την αρχική σελίδα όταν περάσεις!",
     makeAQuiz: "Φτιάξε ένα κουίζ",
     forTeachers: "Για εκπαιδευτικούς",
+    sendAGift: "Στείλτε ένα δώρο",
     privacyPolicy: "Πολιτική απορρήτου",
     about: "Σχετικά με εμάς",
   },

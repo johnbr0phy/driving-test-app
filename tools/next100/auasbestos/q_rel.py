@@ -95,7 +95,7 @@ Q = [
      ['Within 24 hours of removal', 'At the end of each week', 'Once the skip is half full'],
      'Waste must be taken to an authorised disposal site as soon as is reasonably practicable, not stored on site.',
      'Law: SWA How to safely remove asbestos s 3.9'),
-    ('Which situation is an example of an asbestos emergency under regulation 454?',
+    ('Which situation does the code give as an asbestos emergency?',
      'Imminent collapse of a structure',
      ['Planned demolition next week', 'Friable lagging found in a riser', 'Crumbling AC sheet in a yard'],
      'The code gives a structurally unsound building or imminent collapse as an emergency. The PCBU then needs an emergency procedure and must notify the regulator.',

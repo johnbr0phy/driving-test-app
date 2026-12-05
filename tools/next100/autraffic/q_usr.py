@@ -60,7 +60,13 @@ Q = [
     ("Which road users does RIIWHS205E assessment require directing besides pedestrians?",
      "Cyclists", ["Tram drivers", "Horse riders", "Train crews"],
      "The performance evidence asks for directing pedestrians including at least one of people with mobility issues, people with prams, or cyclists.", "RIIWHS205E AR performance evidence"),
-    ("Speed rises from 40 to 80 km/h, with 1.5 s reaction and 7 m/s squared braking. Stopping distance becomes about what?",
-     "About 2.7 times longer", ["About 2 times longer", "About 4 times longer", "About 3.5 times longer"],
+    ("Using 1.5 s reaction and 7 m/s squared braking, how much further does a car need to stop at 80 than 40 km/h?",
+     "About 2.7 times as far", ["About 2 times as far", "About 4 times as far", "About 3.5 times as far"],
      "At 40 km/h: 16.7 m reaction plus 8.8 m braking is about 25.5 m. At 80 km/h: 33.3 m plus 35.3 m is about 68.6 m, about 2.7 times as far.", "QLD Govt stopping distances assumptions"),
+]
+CHECKS = [
+    (round(60 / 3.6 * 1.5), 25),
+    (round(100 / 3.6 * 1.5), 42),
+    (round((60 / 3.6) ** 2 / 14), 20),
+    (round(((80 / 3.6) * 1.5 + (80 / 3.6) ** 2 / 14) / ((40 / 3.6) * 1.5 + (40 / 3.6) ** 2 / 14), 1), 2.7),
 ]

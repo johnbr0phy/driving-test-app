@@ -1,0 +1,50 @@
+{
+ "runId": "2026-12-05-d17814",
+ "at": "2026-12-05T13:49:55.430Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 20
+ },
+ "checked": 10,
+ "blindChecked": 10,
+ "disagreements": 8,
+ "adjudicated": 10,
+ "findings": [
+  {
+   "examId": "dmv",
+   "questionId": "U-056",
+   "file": "data/questions.json",
+   "trigger": [
+    "report"
+   ],
+   "notes": [
+    "A student reported: two_answers"
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "A"
+    ],
+    "confidence": "high",
+    "defensibleOthers": [],
+    "problem": "The question does not name a jurisdiction. In US MUTCD practice a solid yellow center line means no passing across that line for traffic in your direction, so A is correct there. Other countries differ in colors and meanings, which is a minor ambiguity worth noting but not a real error for a US-style test. Option C is a generic description rather than a clear wrong answer in some contexts, but A is the best answer."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "medium",
+    "correctAnswer": [
+     "A"
+    ],
+    "reason": "Option A is the intended answer: a solid yellow center line on your side means you may not pass. Option C is also literally true, though. Under MUTCD Section 3A.05, yellow center line markings separate traffic moving in opposite directions, and state handbooks say the same, so a well-prepared candidate could defend 'Two-way traffic,' which supports the student's two-answers report.",
+    "fix": "Replace option C with: \"C) Traffic flows in one direction only\". Change the stem to: \"On a two-lane road, what does a solid yellow center line on your side of the road mean?\" Update the explanation to: \"Yellow center lines separate traffic moving in opposite directions. When the yellow line on your side is solid, passing is not permitted; a broken yellow line on your side means you may pass when it is safe.\""
+   },
+   "signalExamId": "dmv",
+   "n": 0
+  }
+ ],
+ "signalsCleared": 9
+}

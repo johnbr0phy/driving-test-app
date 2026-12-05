@@ -229,6 +229,71 @@ standard part number, clause number or accreditation date.
 
 State figures (WA, Queensland, NSW) are asked only with the state named in the stem.
 
+## Fix pass 3 (2026-12-04): controller-level facts
+
+A blind review found many keys were figures for planners, designers and approvers (traffic
+volumes, notice periods, lane widths, sign and device specs, review times). Those items were
+replaced with what a controller does on shift. Each URL below came from a web search in this pass
+and was read in this pass.
+
+- Queensland TMR, Traffic Controller Accreditation Scheme Approved Procedure:
+  https://www.tmr.qld.gov.au/-/media/busind/accreditations/Trafficcontaccredscheme/Traffic_controller_accreditation_scheme_approved_procedure.pdf?la=en
+  fetched 2026-12-04. The operating procedure Queensland controllers are trained and accredited
+  to. Gave: STOP/SLOW only where approach speed is 60 km/h or less (2.3, 5.8.3); no mobile phones
+  to control traffic (2.5, 5.7); zero blood alcohol on duty (2.6); employer monitors stations and
+  breaks, no STOP/SLOW near hot asphalt (2.8); 2 hours then at least 15 minutes rest or other
+  duties (2.9); trainee under direct close supervision (2.10); hot-day garments lightweight with
+  maximum airflow (4.2); manual PTCD no further than 1 m from the travelled path (5.3); stand
+  clear, escape path, identify the last vehicle and its rego before STOP (5.4); bat at least
+  1.8 m from ground to sign underside, held in the hand closest to traffic (5.5, 5.12); radio:
+  site and back-up channels, speak clearly and slowly, standard phrases agreed at pre-start
+  (5.7); pre-start meeting organised by the supervisor and/or TM company, set up PREPARE TO STOP
+  and Traffic Controller signs, check signs when taking over mid-shift (5.8); escape route to a
+  closed or non-trafficked area (5.8.3); watch approaching traffic (5.10); SLOW to STOP and STOP
+  to SLOW steps in order, stay until directed or relieved (5.11); two to three vehicles stop, then
+  stand about 6 m in front; free arm up and down below shoulder to slow (5.13); one controller
+  per open lane, no work without an escape route (5.14); extra controllers when queues near a
+  crest or blind corner (5.15); queue problems to the site supervisor, intermediate controller
+  when ends cannot signal each other (5.16); red or red/orange wand at night (5.18); incidents
+  include near misses, personal safety and escape route first, 000 or 112 from mobiles (6.1,
+  6.2); serious incidents reported immediately, others before the end of the shift (6.3).
+- Queensland TMR, Guideline Traffic Management at Works on Roads, chapter 5:
+  https://www.tmr.qld.gov.au/-/media/busind/techstdpubs/Traffic-management/Guidelines/Guideline-Traffic-Management-at-Works-on-Roads.pdf?la=en
+  fetched 2026-12-04 (both halves). Gave: signal or boom failure, closed side stopped first with
+  a bat, PREPARE TO STOP and TC sign may be missing briefly, faulty devices removed or fixed after
+  bat control starts (1.2); PTCD operator position: escape path, drivers cue from the PTCD not the
+  controller, last vehicle, close enough to take over with a bat, single operator of two PTCDs at
+  the closed-section end and within remote range, front face or rear indicator light visible,
+  elevated location, behind barrier clear of deflection zone, shade, may be seated for fatigue
+  (2.3); one controller may run up to two boom barriers with one remote (2.4); one controller,
+  one remote, one PTSU on each intersection approach (2.5.3.1); paired Type-1 PTSS limited to
+  shuttle flow, second controller monitors and reports, each controller has a radio (2.5.3.2);
+  controllers and bats available if a Type-1 PTSS fails (2.8.1); second controller may move the
+  PREPARE TO STOP sign, 60 km/h zone extended to a SLOW bat position (cl 2.3).
+- Queensland TMR, QGTTM Part 7 (re-read 2026-12-04, same URL as above): PTSS paired with a single
+  remote where suitable, operator not next to the PTCD (2.6.2); cones or bollards may go on the
+  edge line, signs removed or covered with no controller on duty (2.7.3); bat sight distance from
+  Table 2.3, 150 m for PTSS (2.7.4); cover a STOP or GIVE WAY sign before directing through it
+  (2.8.4); never direct traffic contrary to an operating signal, manage the reverse face of the
+  bat at intersections (2.9.8).
+- Main Roads WA code of practice, section 6.8 (re-read 2026-12-04 via the asset link above):
+  temporary STOP line and swept paths of large vehicles at the control position (6.8.1); four
+  centreline cones may be omitted with a site-specific risk assessment (6.8.1); queue method,
+  3 m between vehicles, decimals rounded up (6.8.2); back-up controllers safe but prominent
+  (6.8.3); STOP sign on boom barriers (6.8.6); pilot vehicle turns only when traffic is held both
+  ways (6.8.8); stopped vehicles must not queue over a rail level crossing (4.4.1).
+- Waverley Council guidelines for traffic controllers (re-read 2026-12-04, same URL as above):
+  slow signal arm up and down below shoulder (item 9), stay until directed or relieved (item 12),
+  tell drivers the reason briefly (item 14).
+- Austroads factsheets (re-read, same URLs as above): TC1 for category 1 roads, TC2 adds high
+  volume category 2 roads after 40 hours as TC1; mobility aid users among those directed; training
+  order theory, logged practice, final assessment.
+
+Queue item fixed: six cars at 5.5 m with five 3 m gaps is 48 m (the earlier key of 51 m counted
+six gaps). The WA planner items (traffic volume thresholds, notice periods, approval and review
+times, video records, lane and barrier widths, sign, cone and arrow board specs, speed buffers,
+accreditation experience limits) are no longer asked.
+
 ## Could not be confirmed
 
 - The full text of AGTTM Part 7 (bat size and face details, hand signal wording, sight distance

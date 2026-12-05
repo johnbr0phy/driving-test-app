@@ -1026,7 +1026,7 @@
     "state": "ALL",
     "questionId": "AI200-PGS-006",
     "category": "ai200Postgres",
-    "question": "A table has 500,000 rows. Its IVFFlat index has lists set to 500. What value should ivfflat.probes start at?",
+    "question": "Per Azure PostgreSQL guidance, a table has lists set to 500. What should ivfflat.probes start at?",
     "optionA": "1",
     "optionB": "50",
     "optionC": "5",

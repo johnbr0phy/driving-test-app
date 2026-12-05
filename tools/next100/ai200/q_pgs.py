@@ -19,7 +19,7 @@ Q = [
      "500", ["707", "50", "5,000"],
      "Up to 1 million rows, lists is rows divided by 1,000: 500,000 / 1,000 = 500. The square root rule (707) is for tables above 1 million rows.",
      "F096 PG pgvector perf 2026-07-10"),
-    ("A table has 500,000 rows. Its IVFFlat index has lists set to 500. What value should ivfflat.probes start at?",
+    ("Per Azure PostgreSQL guidance, a table has lists set to 500. What should ivfflat.probes start at?",
      "50", ["1", "5", "500"],
      "For tables up to 1 million rows, start probes at lists divided by 10, so 500 / 10 = 50. The default of one probe gives poor recall.",
      "F097 PG pgvector perf 2026-07-10"),

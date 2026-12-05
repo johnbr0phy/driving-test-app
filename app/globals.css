@@ -9035,6 +9035,20 @@
     --brand-gradient-to: 25 40% 96%;
   }
 
+  /* Emergency First Aid at Work theme (UK): deep first-aid-box green */
+  [data-theme="ukefaw"] {
+    --brand: 118 40% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 118 40% 96%;
+    --brand-hover: 118 40% 10%;
+    --brand-dark: 118 40% 8%;
+    --brand-darker: 118 35% 5%;
+    --brand-muted: 118 30% 68%;
+    --brand-border: 118 30% 80%;
+    --brand-border-light: 118 25% 90%;
+    --brand-gradient-to: 108 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9081,6 +9095,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ukefaw"] {
+    --brand: 118 40% 37%;
+    --brand-hover: 118 40% 29%;
+    --brand-light: 118 40% 13%;
+    --brand-gradient-to: 108 40% 11%;
+    --brand-border-light: 118 25% 24%;
+    --brand-border: 118 30% 34%;
+    --brand-muted: 118 30% 45%;
+    --brand-dark: 118 40% 65%;
+    --brand-darker: 118 35% 78%;
   }
 
   .dark [data-theme="autraffic"] {

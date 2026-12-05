@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ukefaw: {
+    answer:
+      "Emergency First Aid at Work (EFAW) is the one-day workplace first aid course set out in HSE's guidance L74, usually certified as the Level 3 Award in Emergency First Aid at Work. HSE says EFAW courses involve at least six hours of training over a minimum of one day, and the certificate lasts three years. Candidates pass observed practical tasks and a short multiple-choice theory paper set by their awarding body.",
+    rows: [
+      { label: "Course length", value: "At least 6 hours, minimum of 1 day" },
+      { label: "Assessment", value: "Observed practical tasks plus a multiple-choice theory paper" },
+      { label: "Theory paper", value: "Set by each awarding body (for example 16 questions, 75% to pass)" },
+      { label: "Certificate", value: "Valid for 3 years" },
+    ],
+    basedOn: "HSE's first aid training page and L74 guidance, and a published Level 3 EFAW qualification specification, checked December 2026",
+    source: { name: "HSE: First aid training and qualifications", url: "https://www.hse.gov.uk/firstaid/first-aid-training.htm" },
+  },
   autraffic: {
     answer:
       "Traffic controllers in Australia are trained in nationally recognised units of competency, chiefly RIIWHS205E Control traffic with stop-slow bat, delivered by a registered training organisation. Assessment is competency based: the trainer checks knowledge and practical skill in live traffic, so there is no national question count or pass mark. Card and licence rules are set by each state and territory.",

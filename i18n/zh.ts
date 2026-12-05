@@ -241,6 +241,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ukefawRole: "The First Aider's Role",
+    ukefawAssess: "Assessing an Incident",
+    ukefawCpr: "CPR & AED",
+    ukefawRecovery: "Recovery Position & Seizures",
+    ukefawChoking: "Choking",
+    ukefawBleed: "Wounds & Bleeding",
+    ukefawShock: "Shock",
+    ukefawMinor: "Minor Injuries, Burns & Scalds",
     autrafficWhs: "WHS Duties, PPE & Fitness for Duty",
     autrafficRisk: "Risk Management & Hierarchy of Control",
     autrafficPrep: "Preparing to Control Traffic",

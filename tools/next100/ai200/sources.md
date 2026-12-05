@@ -272,6 +272,27 @@ When a limit or default changes, fix the fact here first, then the questions tag
 - String operators. https://learn.microsoft.com/kusto/query/datatypes-string-operators
   fetched 2026-12-04 (last updated 2025-03-10). Tag `KQL strings`.
 
+## Review recheck, 2026-12-04
+
+Pages read again on 2026-12-04 after the blind review:
+
+- F005 (AI200-CON-005): the ACR Tasks overview trigger table (last updated 2024-09-19) lists
+  Commit "Yes" and Pull request "No" under "Enabled by default"; the az acr task CLI reference
+  gives --commit-trigger-enabled default True and --pull-request-trigger-enabled default False
+  ("The trigger is disabled by default."). Key kept; the stem now says no trigger options are set.
+- F043 (AI200-ORC-016): Set scaling rules in Azure Container Apps (last updated 2026-05-20):
+  "Maximum replicas configurable are 1,000", default 10. Key kept; the old 300 limit is no longer
+  an option.
+- F097 (AI200-PGS-006): pgvector performance page (last updated 2026-07-10): probes start at
+  lists / 10 for tables up to 1 million rows, sqrt(lists) above. The case moved to 500,000 rows,
+  off the 1 million boundary.
+- F171 (AI200-MSG-020): Event Grid endpoint validation page (last updated 2026-03-27): "The
+  provided URL is valid for 10 minutes." Key kept.
+- F246: the azure-monitor-opentelemetry README (1.8.12, 2026-11-06) says sampling environment
+  variables take precedence over distro options, but its usage intro says pass-in parameters take
+  priority over related environment variables. AI200-MON-007 now tests F264 instead; no question
+  rests on F246.
+
 ## Could not be confirmed (left out)
 
 - A Cosmos DB 429 status and retry header, autoscale range, and the change feed processor's

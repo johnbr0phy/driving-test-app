@@ -40,7 +40,7 @@ Q = [
      "Routes start with /api by default. extensions.http.routePrefix in host.json changes it, and an empty value removes it.",
      "F188 Functions HTTP 2026-09-18"),
     ("An HTTP function runs 5 minutes on a plan with a 30-minute timeout. What does the client get?",
-     "HTTP 502 after 230 seconds", ["HTTP 200 after 5 minutes", "HTTP 504 after 30 minutes", "HTTP 408 after 60 seconds"],
+     "HTTP 502 after 230 seconds", ["HTTP 200 after 300 seconds", "HTTP 504 after 120 seconds", "HTTP 503 after 1,800 seconds"],
      "An HTTP function has 230 seconds to respond before the load balancer returns 502, whatever the function timeout. Long work should run asynchronously.",
      "F189 Functions hosting 2026-11-17"),
     ("What are the default and maximum function timeouts on the Flex Consumption plan?",

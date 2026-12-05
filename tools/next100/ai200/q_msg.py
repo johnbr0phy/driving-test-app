@@ -8,7 +8,7 @@ Q = [
      "The max delivery count defaults to 10. 30 is the Event Grid retry limit.",
      "F151 SB DLQ 2026-07-22"),
     ("How long do messages stay in a Service Bus dead-letter queue?",
-     "Until received and completed", ["Until TTL ends", "For 7 days", "For 14 days"],
+     "Until a receiver completes them", ["Until their time-to-live ends", "Until 14 days have passed", "Until 7 days have passed"],
      "Dead-lettered messages never expire and are not cleaned up. A receiver must read and complete them.",
      "F152 SB DLQ 2026-07-22"),
     ("Expired Service Bus messages vanish instead of reaching the dead-letter queue. Which setting is off?",

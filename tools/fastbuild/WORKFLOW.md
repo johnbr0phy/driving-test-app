@@ -1,0 +1,215 @@
+# Fast build workflow
+
+How Tigertest builds new v1 practice tests. This is the reference for running, reviewing and
+changing the pipeline.
+
+- Entry point: the `fast-build` skill (`.claude/skills/fast-build/SKILL.md`).
+- Engine: the saved workflow `.claude/workflows/fast-build-tests.js`.
+- Builder brief: `tools/fastbuild/BUILDER.md`.
+- Rebuilt on Dec 4 2026, after a run that needed three fix passes per bank. The section "Why it is
+  built this way" lists each failure and the step that now prevents it.
+
+## The flow
+
+```mermaid
+flowchart TD
+  P[Picks] --> D[Duplicate check]
+  D --> R[Research: sources.md + facts.py]
+  R --> FG{Fact gate}
+  FG -- cut facts --> RF[Replace facts] --> FG
+  FG -- pass --> W[Write questions from approved facts]
+  W --> OO{Options-only gate}
+  OO -- fail --> OF[Fix from the fact sheet] --> OO
+  OO -- pass --> BR{Blind review}
+  BR -- disagreements --> BF[Settle against sources] --> BR
+  BR -- pass --> I[Integrate: scaffold, checks, commit]
+  OO -- 3 rounds failed --> X[Defer: keep research]
+  FG -- 2 rounds failed --> X
+  BR -- under floor --> X
+  I --> L[Learn: new rules]
+  X --> L
+```
+
+Each exam runs through the steps on its own, in parallel with the others. Only exams that pass
+every gate reach Integrate.
+
+## Steps
+
+| # | Step | Who (model) | Writes | Done when |
+|---|---|---|---|---|
+| 1 | Duplicate check | script runner (Sonnet) | nothing | `check-duplicates.ts` clears the id |
+| 2 | Research | builder (Fable) | `sources.md`, `facts.py`, `spec.json` | `check_facts.py` PASS |
+| 3 | Fact gate | fresh reader (Fable) | nothing | no fact fails the level test |
+| 4 | Write | builder (Fable) | `q_<segment>.py`, the bank | `check_bank.py --require-facts` ALL PASS |
+| 5 | Options-only gate | reader, confirmer, scorer (Sonnet); fixer (Fable) | fixes only | `options_only.py score` PASS |
+| 6 | Blind review | blind reader (Fable); fixer (Fable) | fixes only | disagreements settled, agreement at or above the floor |
+| 7 | Integrate | one agent (Fable) | wiring, commits | `automerge-checks.sh` PASS, pushed |
+| 8 | Learn | one agent (Fable) | `BUILDER.md`, this file | rules committed, run logged |
+
+### 1. Duplicate check
+The script matches names, state versions and site searches. It does not know when two
+licences share one official paper. The builder checks that in step 2.
+
+### 2. Research and the fact sheet
+The builder reads the exam owner's own documents and records each one, dated, in `sources.md`.
+It then writes `facts.py`: one plain sentence per fact, with a type and a source tag. It writes
+no questions yet.
+
+- At least 60% as many facts per category as the category's pool. A fact carries at most two
+  questions.
+- Definitions at most 30% of the sheet.
+- `check_facts.py` rejects trivia patterns: document numbers, course codes, accreditation dates
+  and single-study statistics.
+
+The builder stops if it finds no official source, or if the exam is the same paper as an exam
+Tigertest already has.
+
+### 3. Fact gate
+A fresh reader applies the level test from `BUILDER.md` section 2 to every fact. A fact fails
+when it is:
+
+1. Common sense. An untrained adult would get it right.
+2. Not used on the job or in the real exam. Examples: regulation numbers, codes, course history.
+3. Above the candidate's level. Examples: planner, designer or approver figures.
+4. One study's result.
+5. Unstable, or source-dependent with no source named.
+
+The builder replaces the cut facts. After two failed rounds, the exam is deferred.
+
+### 4. Write
+The builder writes every question from an approved fact. Each source tag starts with its fact
+id (`"F012 HSE L74 para 81"`). Wrong options come from the same sheet: the neighbouring number,
+the step before or after, the rule for the other case. The builder covers the stems and rereads
+the options before handing off.
+
+### 5. Options-only gate
+A reader sees only the options and picks the answer a test-wise guesser would pick. Each round
+has four parts:
+
+1. **Read.** The reader tags each pick K (recognises a true fact), S (surface cue) or G (guess).
+2. **Confirm.** A second reader judges each S flag on the whole question. Only confirmed cues
+   count, because S flags vary a lot between readers.
+3. **Score.** `options_only.py score` with the confirmations in place.
+4. **Fix.** The fixer acts on the score:
+   - Over the ceiling: items the reader recognised get a different approved fact. Rewriting only
+     the wrong options does not fix this.
+   - Confirmed cues: all four options get one shape.
+
+After three failed rounds, the exam is deferred.
+
+### 6. Blind review
+A blind reader answers the final bank from subject knowledge alone. The fixer then works through
+the results:
+
+- **Disagreements and flagged items:** check each against the source. Fix a wrong key or make an
+  ambiguous item single-answer. Keep a key the source confirms: a reader who does not know a
+  specific rule is not a reason to change it.
+- **Rereads:** rewrite in plain words, same fact and key.
+- **Items that now test a different fact:** run one more options-only round and one more blind
+  read.
+
+If agreement is under the floor, the exam is deferred.
+
+### 7. Integrate
+One agent scaffolds each passed exam, records its review, and commits it alone. It rebuilds the
+generated files and runs `scripts/automerge-checks.sh`, then pushes. No landing screenshots: the
+try card replaces them.
+
+### 8. Learn
+One agent reads every fault the gates caught. A fault that came up in two or more exams, or that
+cost a deferral, gets one of these:
+- a dated rule in `BUILDER.md`, or
+- a sharper version of an existing rule, or
+- a described step under "Open changes" below, when the fix is a missing step.
+
+It adds one line to the run log at the end of this file.
+
+## Gates
+
+| Gate | Pass | Rounds before deferral | Where it is set |
+|---|---|---|---|
+| Fact sheet format | `check_facts.py` PASS | builder fixes | `check_facts.py` |
+| Fact level | no fact fails the level test | 2 | `GATE.factRounds` |
+| Bank checks | `check_bank.py --require-facts` ALL PASS | builder fixes | `check_bank.py` |
+| Options-only overall | at or under the live-bank ceiling (82%); aim for 75% or lower | 3 | `tools/options_only.py` |
+| Confirmed surface cues | at most 3% of items | (same rounds) | `tools/options_only.py` |
+| Blind agreement | at or above 0.90, every disagreement settled against sources | 1 fix, then re-read if items changed fact | `GATE.blindFloor` |
+| Site checks | `automerge-checks.sh` PASS | integration fixes | `scripts/automerge-checks.sh` |
+
+The reviewer models set the scale. The 82% ceiling was calibrated on Sonnet options-only
+readers. A stronger reader recognises more true facts from the options alone. Keep
+`surfaceModel` at its default unless you mean to change the scale, and say so in the PR.
+
+## Why it is built this way
+
+The Dec 4 2026 run built 8 exams the old way. Every bank needed one to four fix passes, and one
+was deferred. Each row is a failure from that run and the step that now prevents it.
+
+| What went wrong | Example | Prevention |
+|---|---|---|
+| Keys were common sense, so the options gave the answer away | ukefaw, auasbestos and autraffic scored 86 to 90% options-only | Fact sheet with a level test (step 2) and a fact gate (step 3), before any question exists |
+| Rewriting only the wrong options did not fix it | autraffic went from 86% to 80% but gained 109 surface cues | The fixer is told: over the ceiling means change the fact, not the options (step 5) |
+| Fixes improvised trivia | regulation numbers, course codes, study results | Replacements come from the approved sheet; `check_facts.py` rejects trivia patterns |
+| Fixes overcorrected to planner figures | autraffic blind agreement fell to 157/200 on WA and QLD traffic-volume thresholds | Level test point 3; blind floor of 0.90 defers a bank that is off level |
+| The fixer never saw the options-only failure | three banks passed into integration while over the ceiling | The fixer gets the full options-only verdict (step 5) |
+| Nobody re-checked a fix | ukpts, ffii and ccsp still failed when re-checked hours later | Every fix is followed by a fresh round; a bank passes only on a fresh read |
+| Replaced items had no blind review | autraffic replaced 130 items no blind reader had answered | Options-only runs first; blind review runs once on the final bank; changed facts get a re-read |
+| Surface flags were noise | ukpts: 10 flags, then 29 mostly different flags on a near-identical bank | Every surface flag needs a second reader's confirmation |
+| A failing exam was already wired in | removing autraffic took hand edits in 26 shared files | Integrate only exams that passed every gate |
+| Duplicates under another name | itmoto shares Italy's one A and B quiz list with itpatente | Builder checks "same official paper" in research |
+| Copies of official documents | ukpts used RT3170 from a training provider's site | Allowed only word for word, with owner, issue and date recorded |
+| Mixed jurisdictions | autraffic mixed WA and QLD figures in a national course | One jurisdiction at a time; a state figure only with the state named |
+| Reviewer model changed the scale | an Opus reader recognised more first-aid facts than the Sonnet-calibrated ceiling expects | Reviewer models are fixed by default; overrides are called out |
+| The workflow had a fixed repo path | the Dec 4 run could not use it in a cloud session | `args.repo` sets the checkout path |
+
+## Running it by hand
+
+Without the Workflow tool, run the same prompts from `fast-build-tests.js` in the same order,
+with the same models. Three rules hold:
+
+1. Never write questions before the fact gate passes.
+2. Never run the blind review before the options-only gate passes.
+3. Never integrate an exam that has not passed both.
+
+Make each review file fresh (`make` again) after any change to the bank. A score from an old
+file is not a pass.
+
+## Taking out an exam that was already wired
+
+The scaffolder has no remove mode yet. By hand:
+
+1. Run `git show <the exam's scaffold commit> --stat` to list every file it touched.
+2. Delete the exam's own files: `app/<slug>-practice-test/`, `app/<slug>/`,
+   `lib/banks/<id>.ts`, `docs/exams/<id>.md` and the bank.
+3. Remove only that exam's entries from the shared files. Restore punctuation where its line was
+   last in a list.
+4. Run `scripts/build-training-parts.ts` and `tools/build_exam_sources.py`.
+5. Run `automerge-checks.sh`.
+6. Keep `tools/next100/<id>/` for the rebuild.
+
+## Cost per exam (Dec 4 2026, old flow, for comparison)
+
+| Stage | Tokens per exam |
+|---|---|
+| Build (research and questions) | about 250k to 370k |
+| Each reviewer read | about 100k |
+| Each fix pass | about 100k to 240k |
+| Total with three fix rounds | about 1.0M to 1.5M |
+
+The new flow adds one fact gate read (about 50k to 100k). It is meant to remove most fix rounds.
+Check this against the first run's numbers and record them in the run log.
+
+## Open changes
+
+- A `--remove <id>` mode for `scaffold.ts`. It would replace the hand steps above.
+- Two independent options-only readers per round, counting only items both get right. This
+  would cut noise further than the confirm step alone. Try it if confirmed cues still vary a lot
+  between rounds.
+- Record the review models per exam in a local, uncommitted log. The repo bans model names in
+  pushed files.
+
+## Run log
+
+| Date | Exams | Ready | Deferred | Main fault |
+|---|---|---|---|---|
+| 2026-12-04 | awssoa, ccsp, ukpts, autraffic, ukefaw, auasbestos, acsmcpt, ffii (old flow, PR #1146) | 7 | autraffic | Common-sense keys, then trivia and planner figures from improvised fixes; fixes not re-checked. This rebuild followed. |

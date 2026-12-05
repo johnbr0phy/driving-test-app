@@ -92,19 +92,6 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "HSE's first aid training page and L74 guidance, and a published Level 3 EFAW qualification specification, checked December 2026",
     source: { name: "HSE: First aid training and qualifications", url: "https://www.hse.gov.uk/firstaid/first-aid-training.htm" },
   },
-  autraffic: {
-    answer:
-      "Traffic controllers in Australia are trained in nationally recognised units of competency, chiefly RIIWHS205E Control traffic with stop-slow bat, delivered by a registered training organisation. Assessment is competency based: the trainer checks knowledge and practical skill in live traffic, so there is no national question count or pass mark. Card and licence rules are set by each state and territory.",
-    rows: [
-      { label: "Core unit", value: "RIIWHS205E Control traffic with stop-slow bat" },
-      { label: "Skill set", value: "RIISS00058 Traffic Controller (RIIWHS201E, RIICOM201E, RIIWHS205E, RIIWHS206)" },
-      { label: "Assessment", value: "Competency based, by the RTO, including practical work in live traffic" },
-      { label: "Pass mark", value: "None published nationally; the 80% line here is Tigertest's target" },
-      { label: "Licensing", value: "Varies by state and territory (for example the SafeWork NSW TCWT card)" },
-    ],
-    basedOn: "training.gov.au unit records and the Austroads Traffic Controller factsheet, checked December 2026",
-    source: { name: "Austroads: Factsheet, Traffic Controller", url: "https://austroads.gov.au/__data/assets/pdf_file/0033/723876/Traffic-Controller_03.26.pdf" },
-  },
   ukpts: {
     answer:
       "Personal Track Safety (PTS) is the Network Rail competence that anyone needs before going on or near the line on Network Rail managed infrastructure, recorded on their Sentinel card. The course is an eLearning module followed by a one-day practical day, and Network Rail Training lists written and practical assessments. Network Rail does not publish a question count or pass mark for the written part.",

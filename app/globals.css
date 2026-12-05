@@ -9021,20 +9021,6 @@
     --brand-gradient-to: 13 40% 96%;
   }
 
-  /* Australia traffic controller theme: deep stop-slow bat orange */
-  [data-theme="autraffic"] {
-    --brand: 35 85% 12%;
-    --brand-foreground: 0 0% 100%;
-    --brand-light: 35 40% 96%;
-    --brand-hover: 35 85% 8%;
-    --brand-dark: 35 85% 6%;
-    --brand-darker: 35 80% 4%;
-    --brand-muted: 35 30% 68%;
-    --brand-border: 35 30% 80%;
-    --brand-border-light: 35 25% 90%;
-    --brand-gradient-to: 25 40% 96%;
-  }
-
   /* Emergency First Aid at Work theme (UK): deep first-aid-box green */
   [data-theme="ukefaw"] {
     --brand: 118 40% 14%;
@@ -9185,18 +9171,6 @@
     --brand-muted: 118 30% 45%;
     --brand-dark: 118 40% 65%;
     --brand-darker: 118 35% 78%;
-  }
-
-  .dark [data-theme="autraffic"] {
-    --brand: 35 85% 35.2%;
-    --brand-hover: 35 85% 27.2%;
-    --brand-light: 35 40% 13%;
-    --brand-gradient-to: 25 40% 11%;
-    --brand-border-light: 35 25% 24%;
-    --brand-border: 35 30% 34%;
-    --brand-muted: 35 30% 45%;
-    --brand-dark: 35 85% 65%;
-    --brand-darker: 35 80% 78%;
   }
 
   .dark [data-theme="ukpts"] {

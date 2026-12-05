@@ -107,6 +107,30 @@ in questions.
   years; smoking multiplies lung cancer death risk by 10 for asbestos workers; pleural plaques
   often the earliest sign.
 
+## Final fix pass re-reads, 2026-12-04
+- SWA How to safely remove asbestos (November 2026, URL above), re-read 2026-12-04: s 4.7 "A
+  minimum P1 respiratory protection must be worn while unloading clothes into the washing
+  machine"; Class B supervisor example "contactable by phone and able to arrive at the
+  workplace within 20 minutes"; reg 467 at residential premises: tell the occupier, the owner
+  and people in the immediate vicinity before the work starts; s 5.2 stop work above 0.02
+  fibres/mL (control monitoring).
+- SWA How to manage and control asbestos (2018, URL above), re-read 2026-12-04: post-2003
+  brick, metal or concrete building may be assumed asbestos-free but "flooring (vinyl tiles),
+  switchboards and under-eaves lining should also be considered"; inaccessible area examples
+  include enclosed riser shafts, while locked rooms, crawl spaces, storage and ceiling spaces
+  are not inaccessible; health monitoring "at least once every two years"; s 6.1 stop and
+  investigate at half the exposure standard (0.05 fibres/mL).
+- ASSEA How can asbestos affect your health (URL above), re-read 2026-12-04: "There is no safe
+  level of exposure"; people at greatest risk are those doing repairs, maintenance and
+  renovation of older buildings; smoking significantly increases lung cancer risk in exposed
+  people.
+- NT WorkSafe health effects (URL above), re-read 2026-12-04: smoking "multiplies by 10 the
+  risk of death due to lung cancer for asbestos workers" (taken as against non-smoking asbestos
+  workers); diseases usually at least 10 years, up to 50; mesothelioma 20 to 50 years, highest
+  risk at 30 to 35 years.
+- Removed in this pass: the ASSEA discussion paper tradespeople percentage and the NT count of
+  diseases (statistic and list-count trivia).
+
 ## Could not be confirmed
 - The 11084NAT course document (training.gov.au not readable), so course units, hours and the
   assessment method are not stated beyond CIT's four hours.

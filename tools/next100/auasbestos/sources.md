@@ -52,7 +52,9 @@ in questions.
   454 (emergency notice), residential premises (no homeowner duties, no register at homes),
   health monitoring (Part 8.5: before licensed work, at least every 2 years, records 40 years),
   hierarchy of control (2.1), minor work examples (5.3), vacuums, sealing as interim control,
-  P1 or P2 half-face respirator adequate for drilling ACM.
+  P1 or P2 half-face respirator adequate for drilling ACM. Re-read 2026-12-04 in review:
+  section 6.1 says it is good practice to stop work and investigate if breathing-zone
+  respirable fibres reach half the exposure standard (half of 0.1, so 0.05 fibres/mL).
 - Safe Work Australia, Model Code of Practice: How to safely remove asbestos (November 2026):
   https://www.safeworkaustralia.gov.au/sites/default/files/2026-11/mcop_how_to_safely_remove_asbestos.pdf
   fetched 2026-12-04. Class A and Class B licence scope (Table 1); up to 10 m2 of non-friable
@@ -62,7 +64,10 @@ in questions.
   access limits (reg 470); signs and barricades; air monitoring control levels (Table 2: below
   0.01, 0.01 to 0.02, above 0.02 fibres/mL); clearance certificate before re-occupation,
   independent licensed assessor for Class A; wet method preferred; waste (4.8): 200 micron
-  bags, 1200 x 900 mm, half full, goose-necking, double bagging, drum labels; decontamination
+  bags, 1200 x 900 mm, half full, goose-necking, double bagging ("double bagged outside the
+  asbestos removal area immediately following the decontamination process", re-read
+  2026-12-04 in review), drum labels; Class B supervisor example "contactable by phone and
+  able to arrive at the workplace within 20 minutes" (s 3.1); decontamination
   (4.6), laundering (4.7), coveralls type 5 category 3, RPE classes (Table 5), fit testing and
   fit checks, clean-shaven seal, glossary definitions (friable, non-friable, ACM, ACD,
   respirable fibre, competent person, exposure limit 0.1 fibres/mL 8 hour TWA).

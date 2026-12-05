@@ -284,28 +284,28 @@
     "state": "ALL",
     "questionId": "CCSP-CON-021",
     "category": "ccspConcepts",
-    "question": "In NIST SP 500-292, which layer is hidden from both SaaS and PaaS consumers?",
+    "question": "In NIST SP 500-292, which layer can neither SaaS nor PaaS consumers control?",
     "optionA": "OS layer",
     "optionB": "Middleware layer",
     "optionC": "Application layer",
-    "optionD": "Presentation layer",
+    "optionD": "App user settings",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The OS layer is hidden from SaaS and PaaS consumers; IaaS consumers manage guest OSs. PaaS consumers use the middleware layer."
+    "explanation": "Only IaaS consumers control the OS layer, as guest operating systems. PaaS consumers control their applications and use the middleware, and SaaS consumers can change some user settings in the application."
   },
   {
     "type": "CCSP",
     "state": "ALL",
     "questionId": "CCSP-CON-022",
     "category": "ccspConcepts",
-    "question": "A process has a maximum tolerable downtime of 8 hours. What must its RTO normally be?",
+    "question": "A process has an MTD of 8 hours and needs time to reprocess work after recovery. What must its RTO be?",
     "optionA": "Exactly 8 hours",
     "optionB": "Shorter than 8 hours",
-    "optionC": "Longer than the 8 hours",
+    "optionC": "Longer than 8 hours",
     "optionD": "Equal to the RPO value",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "NIST SP 800-34 says the RTO must normally be shorter than the MTD, leaving time to reprocess work. The RPO measures data loss, not downtime."
+    "explanation": "NIST SP 800-34 says the RTO must ensure the MTD is not exceeded, so time spent reprocessing work after recovery must fit inside the MTD. The RPO measures data loss, not downtime."
   },
   {
     "type": "CCSP",
@@ -414,7 +414,7 @@
     "optionA": "Govern",
     "optionB": "Detect",
     "optionC": "Map",
-    "optionD": "Measure",
+    "optionD": "Manage",
     "correctAnswer": "B",
     "correctIndex": 1,
     "explanation": "The AI RMF core functions are Govern, Map, Measure and Manage. Detect is a NIST Cybersecurity Framework function."
@@ -566,9 +566,9 @@
     "category": "ccspData",
     "question": "According to Data Security Lifecycle 2.0, in which phases can data move between locations?",
     "optionA": "Any phase",
-    "optionB": "Only Share",
-    "optionC": "Only Archive",
-    "optionD": "Store and Use only",
+    "optionB": "Use phase",
+    "optionC": "Share phase",
+    "optionD": "Archive phase",
     "correctAnswer": "A",
     "correctIndex": 0,
     "explanation": "Data can move between internal, external, public, private or hybrid locations at any phase, so each location needs its own controls."
@@ -648,14 +648,14 @@
     "state": "ALL",
     "questionId": "CCSP-DAT-011",
     "category": "ccspData",
-    "question": "What is a key backup for, under NIST SP 800-57?",
-    "optionA": "Extending the cryptoperiod",
-    "optionB": "Replacing key rotation",
+    "question": "Under NIST SP 800-57, why do you keep a backup copy of a key?",
+    "optionA": "Making the key valid longer",
+    "optionB": "Skipping regular key changes",
     "optionC": "Recovering keys in use",
-    "optionD": "Sharing keys with auditors",
+    "optionD": "Giving auditors a key copy",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A backup is a copy of key information used to recover keys during their cryptoperiod."
+    "explanation": "A backup is a copy of key information kept so a lost key can be recovered while it is still in its cryptoperiod. A backup does not extend the cryptoperiod or replace key changes."
   },
   {
     "type": "CCSP",
@@ -1097,10 +1097,10 @@
     "questionId": "CCSP-PLT-003",
     "category": "ccspPlatform",
     "question": "A Tier II site has redundant power and cooling parts. What can still disrupt its IT operations?",
-    "optionA": "Swapping out a UPS module",
-    "optionB": "Routine generator servicing",
+    "optionA": "A planned UPS module swap",
+    "optionB": "A scheduled generator service",
     "optionC": "An unplanned shutdown",
-    "optionD": "Replacing one chiller pump",
+    "optionD": "A planned chiller pump repair",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Tier II components can be removed for service without a shutdown, but an unexpected shutdown still affects operations."
@@ -1111,27 +1111,27 @@
     "questionId": "CCSP-PLT-004",
     "category": "ccspPlatform",
     "question": "What does a Tier I site need for maintenance and repairs, per the Uptime Institute?",
-    "optionA": "Swap to a redundant path",
-    "optionB": "Switch to a second UPS",
-    "optionC": "Isolate one cooling loop",
+    "optionA": "Rerouting to a backup path",
+    "optionB": "Cutover to a spare UPS",
+    "optionC": "Shutdown of one cooling loop",
     "optionD": "Full facility shutdown",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Tier I has basic capacity only, so the facility must shut down for maintenance and repairs."
+    "explanation": "Tier I has basic capacity only, with no spare paths, UPS units or cooling loops, so the facility must shut down for maintenance and repairs."
   },
   {
     "type": "CCSP",
     "state": "ALL",
     "questionId": "CCSP-PLT-005",
     "category": "ccspPlatform",
-    "question": "What does Tier IV add beyond the redundant distribution paths of Tier III?",
+    "question": "What does an Uptime Tier IV site have that a Tier III site does not?",
     "optionA": "Isolated systems",
-    "optionB": "Redundant capacity parts",
+    "optionB": "Spare power and cooling parts",
     "optionC": "A dedicated IT space",
     "optionD": "An engine generator",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Tier IV uses several independent, physically isolated systems so one event cannot compromise both paths."
+    "explanation": "Tier IV uses several independent, physically isolated systems so one event cannot take out both paths. Spare parts, a dedicated IT space and a generator already exist at lower tiers."
   },
   {
     "type": "CCSP",
@@ -1518,12 +1518,12 @@
     "category": "ccspPlatform",
     "question": "Which channel must not be used for out-of-band authentication under NIST SP 800-63B Rev. 4?",
     "optionA": "Email",
-    "optionB": "SMS",
-    "optionC": "Voice call",
-    "optionD": "Push app",
+    "optionB": "SMS text",
+    "optionC": "Landline call",
+    "optionD": "Phone app",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Email must not be used for out-of-band authentication. SMS and voice are restricted but allowed."
+    "explanation": "Email must not be used for out-of-band authentication. SMS and voice calls over the phone network are restricted but allowed, and a phone app is a normal out-of-band device."
   },
   {
     "type": "CCSP",
@@ -1533,11 +1533,11 @@
     "question": "Under NIST SP 800-63B Rev. 4, how may biometrics be used?",
     "optionA": "As a single factor at AAL1",
     "optionB": "With a physical authenticator",
-    "optionC": "As a password replacement alone",
-    "optionD": "Only for account recovery",
+    "optionC": "With a password as second factor",
+    "optionD": "With a security question",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Biometrics alone are not an authenticator; they may be used only in MFA with a physical authenticator."
+    "explanation": "Biometrics alone are not an authenticator; they may be used only in MFA with a physical authenticator, not with a password or a question."
   },
   {
     "type": "CCSP",
@@ -1545,13 +1545,13 @@
     "questionId": "CCSP-PLT-035",
     "category": "ccspPlatform",
     "question": "Which of these is NOT a NIST risk response option for a negative risk?",
-    "optionA": "Transfer",
-    "optionB": "Mitigate",
+    "optionA": "Accept",
+    "optionB": "Share",
     "optionC": "Enhance",
     "optionD": "Avoid",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "For negative risks the options are accept, transfer, mitigate or avoid. Enhance is an option for positive risks in NISTIR 8286."
+    "explanation": "For negative risks the options are accept, avoid, mitigate, share or transfer. Enhance is an option for positive risks in NISTIR 8286."
   },
   {
     "type": "CCSP",
@@ -1867,13 +1867,13 @@
     "questionId": "CCSP-APP-022",
     "category": "ccspApp",
     "question": "What does NISTIR 8397 suggest for finding hardcoded passwords and keys?",
-    "optionA": "Penetration testing only",
+    "optionA": "Fuzz testing harnesses",
     "optionB": "Heuristic scanners",
     "optionC": "Load testing tools",
-    "optionD": "Manual QA sign-off",
+    "optionD": "Code coverage reports",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Heuristic tools scan code for hardcoded secrets and flag suspicious sections for manual review."
+    "explanation": "Heuristic tools scan code for hardcoded secrets and flag suspicious sections for manual review. Fuzzing, load tests and coverage reports look at behavior or test reach, not secrets in code."
   },
   {
     "type": "CCSP",
@@ -2273,10 +2273,10 @@
     "questionId": "CCSP-OPS-019",
     "category": "ccspOps",
     "question": "The Rev. 2 Preparation phase maps to which CSF 2.0 functions in Rev. 3?",
-    "optionA": "Detect and Respond",
-    "optionB": "Respond and Recover",
+    "optionA": "Identify, Detect, Respond",
+    "optionB": "Detect, Respond, Recover",
     "optionC": "Govern, Identify, Protect",
-    "optionD": "Identify and Detect",
+    "optionD": "Protect, Detect, Respond",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Rev. 3 maps Preparation to Govern, Identify and Protect, which support incident response without being part of it."
@@ -2398,14 +2398,14 @@
     "state": "ALL",
     "questionId": "CCSP-OPS-028",
     "category": "ccspOps",
-    "question": "In NIST SP 800-92, what is the job of the log monitoring tier?",
-    "optionA": "Hosts that create logs",
-    "optionB": "Servers that store logs",
-    "optionC": "Agents that compress logs",
+    "question": "In NIST SP 800-92, what does the log monitoring tier do?",
+    "optionA": "Generation and transfer",
+    "optionB": "Analysis and storage",
+    "optionC": "Rotation and disposal",
     "optionD": "Review and reporting",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The infrastructure has log generation, log analysis and storage, and log monitoring, where consoles are used for review and reporting."
+    "explanation": "The infrastructure has log generation, log analysis and storage, and log monitoring, where consoles are used for review and reporting. Hosts generate logs, and log servers analyze and store them."
   },
   {
     "type": "CCSP",
@@ -2426,14 +2426,14 @@
     "state": "ALL",
     "questionId": "CCSP-OPS-030",
     "category": "ccspOps",
-    "question": "Which of these can be a configuration item under NIST SP 800-128?",
-    "optionA": "Only physical servers",
+    "question": "Under NIST SP 800-128, which non-component objects can be configuration items?",
+    "optionA": "Servers or routers",
     "optionB": "Firmware or documentation",
-    "optionC": "Only installed software",
-    "optionD": "Only network devices",
+    "optionC": "Groups of workstations",
+    "optionD": "The whole system",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A configuration item can be a component, a group of components, a non-component object such as firmware or documentation, or a whole system."
+    "explanation": "NIST SP 800-128 gives firmware and documentation as non-component objects. Servers and routers are components, a group of workstations is a group of components, and the whole system is its own case."
   },
   {
     "type": "CCSP",
@@ -2444,7 +2444,7 @@
     "optionA": "Yes, the CSF 2.0 cycle",
     "optionB": "Yes, the four Rev. 2 phases",
     "optionC": "No, any suitable model",
-    "optionD": "Yes, an ISO 27035 cycle",
+    "optionD": "No, but only NIST models",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Rev. 3 says organizations may use whichever life cycle model suits them best."

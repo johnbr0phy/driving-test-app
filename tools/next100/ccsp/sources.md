@@ -130,11 +130,19 @@ Checked 2026-12-04.
 - NIST SP 800-63B-4, https://pages.nist.gov/800-63-4/sp800-63b.html (fetched 2026-12-04): AALs,
   phishing resistance at AAL3, restricted PSTN, no email OOB, 15 and 8 character minimums, no periodic
   change, biometrics only with a physical authenticator. Tag: "NIST SP 800-63B-4".
+  Rechecked at review: https://pages.nist.gov/800-63-4/sp800-63b/authenticators and
+  https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf (fetched 2026-12-04):
+  sec. 3.1.3.1 "Email SHALL NOT be used for out-of-band authentication"; PSTN (SMS or voice) is the one
+  restricted authenticator; smartphone apps are out-of-band devices. The final text does not bar VoIP by
+  name, so the email item offers no VoIP option and stays single-answer.
 
 ## Operations and continuity
 - NIST SP 800-34 Rev. 1, Contingency Planning Guide,
   https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf (fetched 2026-12-04):
   BIA steps, MTD, RTO, RPO, alternate sites, seven-step process, BCP, COOP, DRP, ISCP. Tag: "NIST SP 800-34".
+  Rechecked at review (fetched 2026-12-04): "Because the RTO must ensure that the MTD is not exceeded,
+  the RTO must normally be shorter than the MTD." The RTO item states that work must be reprocessed after
+  recovery, so a shorter RTO is the only answer.
 - NIST SP 800-61 Rev. 3 (April 2025), https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf
   and https://csrc.nist.gov/pubs/sp/800/61/r3/final (fetched 2026-12-04): CSF 2.0 functions as the
   incident response model, Rev. 2 phase mapping, ID.IM improvement. Tag: "NIST SP 800-61r3".

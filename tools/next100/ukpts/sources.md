@@ -40,6 +40,14 @@ own document number, issue and date printed on it; nothing from the provider was
   Sponsors; card photo updated after ten years; green square, red triangle and blue circle symbols;
   blue or white helmet in the all-orange minimum; tools left on the ground 2 m from the line.
 
+- Options review fix, RT3170 Issue 11 (tectraining.co.uk copy above, fetched 2026-12-04):
+  reconfirmed fence, gate and barrier problems go to Operations Control; a large animal within the
+  railway boundary needs an emergency call to the Signaller; used track circuit operating clips are
+  single use and go to your supervisor; the site warden shouts "get back!" when someone strays
+  towards an open line; when the safe system changes the COSS first stops the work and puts you in
+  a position of safety, then makes sure you understand the new arrangements; sidings, depots and
+  yards are not running lines; four-foot, six-foot and ten-foot are terms, not measurements.
+
 ## Format (used only in the spec facts, landing and FAQ, never in a question)
 - Network Rail Training catalogue (above): eLearning plus a one-day practical day, written and
   practical assessments, statement of achievement on completion.

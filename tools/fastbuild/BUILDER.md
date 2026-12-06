@@ -5,8 +5,7 @@ code. The order is fixed: research, then the fact sheet, then (after the fact ga
 Questions are written only from approved facts. That one rule removes the failures that cost the
 Dec 4 2026 run three fix passes per bank (see `tools/fastbuild/WORKFLOW.md`, "Why it is built
 this way").
-This card replaces reading the exam-bank skill, wiring.md and tools/next100/BRIEF.md: the rules
-below are the ones that need judgement, and the checks enforce the rest.
+This card replaces the exam-bank skill, wiring.md and tools/next100/BRIEF.md.
 
 ## You write ONLY these files
 - `tools/next100/<id>/sources.md`
@@ -79,6 +78,12 @@ facts to cut or replace. Write questions only after the gate passes. Running wit
 workflow, read your sheet once against the level test with each fact's subject covered: any fact
 you could guess from common sense goes.
 
+**Topic plan** (Dec 6 2026, fnp: every gate passed on a bank with no asthma, COPD, pneumonia or
+UTI question). When the outline lists tasks or domains, not subject matter, write `topics.json`
+before researching (`tools/next100/fnp/topics.json` is the model): the topics the job covers, with
+questions per topic, and `TOPICS` in `facts.py`. A common topic whose first source will not open
+gets another official source, never a silent drop; if none opens, return failed.
+
 **Replacing cut facts** (Dec 6 2026: parapro, cda, ftcegk and sgbcp were deferred when their
 replacements failed the second read): drop a cut fact rather than replace it while the category
 still meets the 60% count. A replacement is a number, order, role or case rule from a source
@@ -115,13 +120,15 @@ then three wrong options of the same shape and length.
   no telegraphic stems or options with articles and verbs dropped (Dec 6 2026: fnp, ukaat3 and
   faaamp all needed rewrites).
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
+  When the real exam is built on cases (clinical exams), 60% or more are short cases whose details
+  decide the answer, median 16 to 20 words; set `caseShareMin` in `topics.json`.
 - **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
   quarter may start with The/A/An.
 - **Key length spread**: over the whole bank the key is the longest, second, third and shortest
   option each 15% to 35% of the time (check_bank enforces it). Do not trim keys short or pad
   them; write each distractor to a random length near the key's.
 - **Applied stems**: at least 15% of stems are a short case, a calculation, or a NOT/EXCEPT/first-step
-  item; the real exams test application, not definitions. Keep them under 18 words.
+  item; the real exams test application, not definitions.
 - **No repeats**: each concept at most twice in the bank, never the same key text more than 3 times,
   and no near-duplicate stems. List the concepts per category in your head before writing.
 - **Scope**: only test what sources.md says is in scope; do not drift into a neighbouring syllabus.

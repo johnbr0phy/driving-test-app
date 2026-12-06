@@ -1,0 +1,363 @@
+{
+ "_": "Topic plan for the FNP bank (2026-12-06). NPCB's blueprint is organized by task and age and lists no conditions, so this plan is Tigertest's own spread of family practice. tools/fastbuild/check_facts.py --used enforces min and max questions per topic, and caseShareMin.",
+ "caseShareMin": 0.6,
+ "topics": [
+  {
+   "name": "hypertension",
+   "group": 1,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "lipids and ASCVD risk",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "heart failure",
+   "group": 1,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "atrial fibrillation and anticoagulation",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "angina and acute coronary syndrome",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "DVT, PE and peripheral artery disease",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "murmurs and valve disease",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "asthma",
+   "group": 1,
+   "target": 6,
+   "min": 5,
+   "max": 7
+  },
+  {
+   "name": "COPD",
+   "group": 1,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "pneumonia",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "bronchitis, pertussis, bronchiolitis and croup",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "anemia",
+   "group": 1,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "HIV, hepatitis, TB, Lyme and other infections",
+   "group": 1,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "otitis media and externa",
+   "group": 2,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "pharyngitis and mononucleosis",
+   "group": 2,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "rhinitis and sinusitis",
+   "group": 2,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "eye disorders",
+   "group": 2,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "milestones and well-child care",
+   "group": 2,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "childhood rashes and fevers",
+   "group": 2,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "newborn problems",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "acne, eczema, psoriasis and rosacea",
+   "group": 2,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "skin cancer and lesions",
+   "group": 2,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "skin infections and infestations",
+   "group": 2,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "depression and suicide risk",
+   "group": 2,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "anxiety and bipolar disorder",
+   "group": 2,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "ADHD, alcohol, tobacco and other substance use",
+   "group": 2,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "diabetes",
+   "group": 3,
+   "target": 9,
+   "min": 8,
+   "max": 10
+  },
+  {
+   "name": "thyroid disease",
+   "group": 3,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "osteoporosis",
+   "group": 3,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "GERD, peptic ulcer and H. pylori",
+   "group": 3,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "gallbladder, pancreas and liver",
+   "group": 3,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "appendicitis, diverticulitis and acute abdomen",
+   "group": 3,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "IBS, IBD, celiac disease and colorectal cancer",
+   "group": 3,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "UTI and pyelonephritis",
+   "group": 3,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "chronic kidney disease",
+   "group": 3,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "kidney stones and hematuria",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "prostate and male genital problems",
+   "group": 3,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "falls, polypharmacy and care of older adults",
+   "group": 3,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "contraception",
+   "group": 4,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "pregnancy and postpartum",
+   "group": 4,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "menopause and abnormal bleeding",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "breast and cervical screening and findings",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "sexually transmitted infections",
+   "group": 4,
+   "target": 7,
+   "min": 6,
+   "max": 8
+  },
+  {
+   "name": "low back pain",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "osteoarthritis, rheumatoid arthritis and gout",
+   "group": 4,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "shoulder, knee, ankle and wrist injuries",
+   "group": 4,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "children's hips and knees",
+   "group": 4,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "headache",
+   "group": 4,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "stroke and TIA",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "dementia, delirium and Parkinson disease",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "Bell palsy, vertigo, neuropathy and seizures",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  }
+ ]
+}

@@ -57,3 +57,26 @@ test('too few facts, too many definitions and trivia fail', () => {
   assert.match(out, /single-study statistic/);
   assert.match(out, /document reference/);
 });
+
+// Dec 6 2026: an FNP bank passed every gate with no question on asthma, COPD, pneumonia or UTI.
+test('a topic plan is enforced: every topic covered, none overloaded, and enough case stems', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'facts-'));
+  const plan = { caseShareMin: 0.5, topics: [{ name: 'asthma', min: 1, max: 2 }, { name: 'knee', min: 1, max: 1 }] };
+  const tags = { a: 'F001 x', b: 'F002 x' };
+  const bank = path.join(dir, 'bank.json');
+  const build = (topicOf, keysources, stems) => {
+    sheet(dir, good(12), keysources);
+    const spec = JSON.parse(fs.readFileSync(path.join(dir, 'spec.json'), 'utf8'));
+    fs.writeFileSync(path.join(dir, 'spec.json'), JSON.stringify({ ...spec, bankFile: bank }));
+    fs.appendFileSync(path.join(dir, 'facts.py'), `TOPICS = ${JSON.stringify(Object.fromEntries(good(12).map((f, i) => [f[0], topicOf(i)])))}\n`);
+    fs.writeFileSync(path.join(dir, 'topics.json'), JSON.stringify(plan));
+    fs.writeFileSync(bank, JSON.stringify(stems.map(question => ({ question }))));
+    return run(dir, '--used');
+  };
+  const cases = ['A 40-year-old wheezes at night. What is next?', 'What does a spacer do?'];
+  const ok = build(i => (i % 2 ? 'knee' : 'asthma'), tags, cases);
+  assert.equal(ok.status, 0, ok.stdout + ok.stderr);
+  assert.match(build(() => 'knee', tags, cases).stdout, /topic 'asthma': no fact/);
+  assert.match(build(i => (i % 2 ? 'knee' : 'asthma'), { a: 'F002 x', b: 'F004 x' }, cases).stdout, /'asthma': 0 questions/);
+  assert.match(build(i => (i % 2 ? 'knee' : 'asthma'), tags, ['What is a?', 'What is b?']).stdout, /case stems are 0%/);
+});

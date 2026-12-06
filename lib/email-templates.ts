@@ -82,7 +82,7 @@ function emailShell({
 }: ShellOptions): string {
   const brand = emailBrand(voice?.id, expression);
   // A gift tiger means a gift email, not one about the reader's own test.
-  const label = brand.known && voice && !tiger ? `TIGERTEST · ${esc(voice.shortName.toUpperCase())} PRACTICE` : "TIGERTEST";
+  const label = tiger ? "Tigertest.io" : brand.known && voice ? `TIGERTEST · ${esc(voice.shortName.toUpperCase())} PRACTICE` : "TIGERTEST";
   const footerLinks = unsubscribe
     ? `<a href="https://www.tigertest.io/unsubscribe?token={{unsubscribeToken}}" style="color: #64777b;">Unsubscribe</a> · <a href="https://www.tigertest.io/privacy" style="color: #64777b;">Privacy Policy</a>`
     : `<a href="https://www.tigertest.io/privacy" style="color: #64777b;">${esc(privacyLabel)}</a>`;

@@ -36,7 +36,7 @@ export default async function GiftPage({ searchParams }: { searchParams: Promise
   // The visitor's own seasons first, then the ones for any time of year.
   const options = GIFT_OCCASIONS.filter((o) => !o.markets.length || (region && o.markets.includes(region)) || o.id === linked?.id)
     .map((o) => ({ id: o.id, name: o.name, date: nextOccasionDate(o, today) }));
-  const headlineFor = suggestion ? occasionWording(suggestion.occasion, region).forLabel : null;
+  const headlineFor = suggestion ? occasionWording(suggestion.occasion).forLabel : null;
   return (
     <main className="mx-auto w-full max-w-xl px-4 py-8 sm:py-12">
       <Suspense>

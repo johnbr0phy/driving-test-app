@@ -15,6 +15,7 @@ import { EXAMS_V2 } from "@/lib/v2/registry";
 import { reportReplyCopy } from "@/lib/reportReplyCopy";
 import { tigerTimeEmailCopy } from "@/lib/tigerTimeEmailCopy";
 import { giftOccasion, giftTigerEmailPath } from "@/lib/giftOccasions";
+import { GIFT_PITCH, GIFT_UNLOCKS } from "@/lib/gift";
 
 interface ShellOptions {
   /** <title>, used by some clients as the preview label. */
@@ -881,7 +882,15 @@ export function giftRefundedEmail(c: Pick<GiftEmailContent, "recipientEmail">): 
 // Before a market's gift season (lib/giftOccasions.ts): Premium can be given
 // to someone else. Marketing mail: consent, unsubscribe link, from John.
 
-/** forLabel: "for Christmas", or "this holiday season" in the US. */
+/** The /gift "What Premium unlocks" list, as email (accent ticks follow the exam theme). */
+function giftUnlocks(): string {
+  const rows = GIFT_UNLOCKS.map((u) =>
+    `<tr><td style="width: 26px; vertical-align: top; padding: 4px 0; color: #FF6B35; font-weight: 700; font-size: 16px;">&#10003;</td><td style="padding: 4px 0; color: #3d5155; font-size: 15px; line-height: 1.5;">${esc(u)}</td></tr>`).join("");
+  return `              <p style="margin: 6px 0 8px; font-size: 11px; letter-spacing: 1.4px; font-weight: 700; color: #FF6B35;">WHAT PREMIUM UNLOCKS</p>
+              <table role="presentation" style="border-collapse: collapse; margin: 0 0 8px;">${rows}</table>`;
+}
+
+/** forLabel: "this holiday season", "for Diwali". */
 export function giftSeasonSubject(forLabel: string): string {
   return `Give Tigertest Premium ${forLabel} 🎁`;
 }
@@ -898,8 +907,8 @@ export function giftSeasonEmail(v: EmailVoice, o: { id: string; name: string; fo
     preheader: "Know someone studying for a test? Send them Premium, on the day.",
     heading: "Know someone studying for a test?",
     body: [
-      p(`You can now give Tigertest Premium as a gift ${esc(o.forLabel)}${o.holidays ? "" : ` (${esc(o.dateLabel)})`}. It adds the extra practice tests, training sets and full stats on every test on Tigertest, one-time, no subscription.`),
-      p("Add a note and pick the day, and we'll email it to them that morning with a button to claim it. They don't need an account first, and you don't either."),
+      p(esc(GIFT_PITCH)),
+      giftUnlocks(),
       cta(gift, "Send a gift"),
       p("Thanks for studying with Tigertest. If you are still preparing yourself, your practice is right where you left it."),
       signoff(`${esc(o.greeting ?? "Happy holidays")},`),

@@ -144,18 +144,22 @@ test("every occasion has its tiger on the site and in email", () => {
   assert.strictEqual(occ.giftTigerEmailPath("nope"), "/email/gift/general.png");
 });
 
-test("US readers get the holiday season, everyone else Christmas", () => {
+test("the December gift season is worded as the holidays, never Christmas", () => {
   const xmas = occ.giftOccasion("christmas");
-  assert.strictEqual(occ.occasionWording(xmas, "US").forLabel, "this holiday season");
-  assert.strictEqual(occ.occasionWording(xmas, "UK").forLabel, "for Christmas");
-  assert.strictEqual(occ.occasionWording(occ.giftOccasion("diwali"), "US").forLabel, "for Diwali");
-  const { giftSeasonSubject, giftSeasonEmail } = require("../lib/email-templates.ts");
-  assert.strictEqual(giftSeasonSubject(occ.occasionWording(xmas, "US").forLabel), "Give Tigertest Premium this holiday season 🎁");
-  const html = giftSeasonEmail({ id: "dmv", shortName: "DMV" }, { id: "christmas", dateLabel: "Friday, December 25", ...occ.occasionWording(xmas, "US") });
-  assert.match(html, /HOLIDAY GIFTS/);
-  assert.match(html, /as a gift this holiday season\./);
-  assert.match(html, /Happy holidays,/);
-  assert.doesNotMatch(html, /Christmas/);
+  assert.strictEqual(occ.occasionWording(xmas).forLabel, "this holiday season");
+  assert.strictEqual(occ.occasionWording(occ.giftOccasion("diwali")).forLabel, "for Diwali");
+  const t = require("../lib/email-templates.ts");
+  assert.strictEqual(t.giftSeasonSubject(occ.occasionWording(xmas).forLabel), "Give Tigertest Premium this holiday season 🎁");
+  const season = t.giftSeasonEmail({ id: "dmv", shortName: "DMV" }, { id: "christmas", dateLabel: "Friday, December 25", ...occ.occasionWording(xmas) });
+  assert.match(season, /HOLIDAY GIFTS/);
+  // The season email uses the /gift pitch and unlocks list (lib/gift.ts).
+  const { GIFT_PITCH, GIFT_UNLOCKS } = require("../lib/gift.ts");
+  assert.ok(season.includes(GIFT_PITCH), "season email opens with the /gift pitch");
+  for (const u of GIFT_UNLOCKS) assert.ok(season.includes(u), `season email lists: ${u}`);
+  assert.match(season, /Happy holidays,/);
+  const gift = { occasion: "christmas", fromName: "Mum", recipientName: "Sam", recipientEmail: "sam@example.com", message: "", claimUrl: "https://www.tigertest.io/g#K7QM-9XPD-RT3W", code: "K7QM9XPDRT3W", sendDateLabel: null };
+  assert.strictEqual(t.giftRecipientSubject(gift), "Mum gave you Tigertest Premium for the holidays 🎁");
+  for (const html of [season, t.giftRecipientEmail(gift), t.giftReceiptEmail(gift)]) assert.doesNotMatch(html, /Christmas/);
 });
 
 test("the homepage tiger links to /gift only in a market's gift season", () => {

@@ -12,22 +12,12 @@ import { useSearchParams } from "next/navigation";
 import { auth } from "@/lib/firebase";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { giftTigerSrc } from "@/lib/giftOccasions";
-import { GIFT_MAX_DAYS_AHEAD, GIFT_MESSAGE_MAX, GIFT_NAME_MAX, isGiftEmail, localSendAt } from "@/lib/gift";
+import { GIFT_PITCH, GIFT_UNLOCKS, GIFT_MAX_DAYS_AHEAD, GIFT_MESSAGE_MAX, GIFT_NAME_MAX, isGiftEmail, localSendAt } from "@/lib/gift";
 
 const field = "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2.5 text-base text-gray-900 dark:text-gray-50 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400";
 const label = "block text-sm font-semibold text-gray-800 dark:text-gray-100 mb-1.5";
 
 const isoDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-
-// What a Premium gift opens, in the paywall's terms (lib/examPaywallCopy.ts,
-// docs/claude/premium.md). Update both together.
-const GIFT_UNLOCKS = [
-  "The later training sets and practice tests on every exam",
-  "Timed mock exams, where a test has them",
-  "Full stats: accuracy on every question and what they keep getting wrong",
-  "Full access to all exams (600+), from permit tests to licenses and certifications",
-  "One payment, theirs to keep. No subscription.",
-];
 
 export interface OccasionOption {
   id: string;
@@ -133,7 +123,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
           Give Tigertest Premium{headlineFor ? ` ${headlineFor}` : ""}
         </h1>
         <p className="mt-3 text-gray-700 dark:text-gray-200 leading-relaxed">
-          Give someone you care about extra help getting ready for the exam they&apos;re studying for.
+          {GIFT_PITCH}
         </p>
       </div>
 

@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("A firm collects customers' dates of birth but never uses them. Which data protection principle is breached?",
+ "Data minimisation",
+ ["Storage limitation", "Purpose limitation", "Accuracy"],
+ "Data minimisation means holding only personal data that is adequate, relevant and limited to what the purpose needs.", T("F197")),
+("Old customer records are kept for years after they stop being needed. Which principle is breached?",
+ "Storage limitation",
+ ["Data minimisation", "Purpose limitation", "Accountability"],
+ "Storage limitation means identifiable personal data is kept no longer than its purpose requires.", T("F198")),
+("Payroll data is reused to target staff with marketing offers. Which principle is breached?",
+ "Purpose limitation",
+ ["Storage limitation", "Data minimisation", "Lawfulness and fairness"],
+ "Purpose limitation stops personal data collected for one stated purpose being reused for an incompatible new one.", T("F199")),
+("In the five Vs of big data, what does veracity mean?",
+ "How accurate and trustworthy data is",
+ ["How fast new data is created", "How many data types there are", "How much data is held"],
+ "Veracity is the accuracy and trustworthiness of data. Velocity is speed, variety is types and volume is amount.", T("F201")),
+("Which of these is one of the five Vs of big data?",
+ "Velocity",
+ ["Validity", "Visibility", "Volatility"],
+ "The five Vs are volume, velocity, variety, veracity and value.", T("F201")),
+("Which of these is a security control rather than a data integrity control?",
+ "Firewall",
+ ["Input validation check", "Batch control totals", "Output reconciliation"],
+ "Input, processing and output controls protect integrity. A firewall protects the system's security.", T("F202")),
+("A UK firm moves its own payroll team to its office in Poland. What is this called?",
+ "Offshoring",
+ ["Outsourcing", "Insourcing", "Downsizing"],
+ "Moving work to another country is offshoring. Handing it to a third party would be outsourcing.", T("F203")),
+("A firm hands its payroll work to a specialist UK bureau. What is this called?",
+ "Outsourcing",
+ ["Offshoring", "Insourcing", "Delayering"],
+ "Outsourcing hands work to a third party. The bureau is in the UK, so it is not offshoring.", T("F203")),
+]

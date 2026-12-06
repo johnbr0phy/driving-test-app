@@ -1,0 +1,167 @@
+{
+  "id": "ukaat3",
+  "stateCode": "UKAAT3",
+  "idBase": "auto",
+  "slug": "/aat-level-3",
+  "landingPath": "/aat-level-3-practice-test",
+  "bankFile": "data/aat-level-3-questions.json",
+  "sourcesDir": "tools/next100/ukaat3",
+  "name": "AAT Level 3 Practice Test",
+  "shortName": "AAT Level 3",
+  "examLabel": "AAT Level 3 Diploma in Accounting",
+  "fullName": "AAT Level 3 Diploma in Accounting (Q2022, formerly the Advanced Diploma in Accounting)",
+  "questionIdPrefix": "UKAAT3-",
+  "icon": "calculator",
+  "passPct": 70,
+  "blueprintComment": "AAT Level 3 Diploma in Accounting (Q2022, 603/6337/X) qualification specification v5.13, 23 September 2026 (checked 2026-12-06). Four computer-based unit assessments, 70% pass mark on each. Unit weights in the grade: Business Awareness 15%, Financial Accounting: Preparing Financial Statements 40%, Management Accounting Techniques 30%, Tax Processes for Businesses 15%, so 7.5, 20, 15 and 7.5 of 50; the half-question tie went to Tax Processes (fully computer marked, all of it fits four-option items) over Business Awareness (part written answers): 7, 20, 15, 8. Within units by learning outcome weight: FAPS LO1+LO2 15% = 3, LO3+LO4 20% = 4, LO5 10% = 2, LO6+LO7 35% = 7, LO8+LO9 20% = 4; MATS LO1+LO2 25% = 4, LO3 20% = 3, LO4 15% = 2, LO5 15% = 2, LO6+LO7 25% = 4; TPFB LO1 25% = 2, LO2+LO3 50% = 4, LO4+LO5 25% = 2; BA LO1 25% = 2, LO2 20% = 1, LO3 20% = 2, LO4+LO5 35% = 2. Pools 4x per test. AAT does not publish question counts per assessment.",
+  "categories": [
+    { "key": "ukaat3Principles", "label": "Accounting Principles & Double Entry", "perTest": 3, "segment": "PRI" },
+    { "key": "ukaat3NonCurrent", "label": "Non-current Assets & Depreciation", "perTest": 4, "segment": "NCA" },
+    { "key": "ukaat3Adjustments", "label": "Period-end Adjustments", "perTest": 2, "segment": "ADJ" },
+    { "key": "ukaat3FinalAccounts", "label": "Trial Balance & Final Accounts", "perTest": 7, "segment": "FST" },
+    { "key": "ukaat3Incomplete", "label": "Ratios & Incomplete Records", "perTest": 4, "segment": "INC" },
+    { "key": "ukaat3Costing", "label": "Costing Methods & Inventory Control", "perTest": 4, "segment": "CST" },
+    { "key": "ukaat3Overheads", "label": "Overheads & Activity-based Costing", "perTest": 3, "segment": "OVH" },
+    { "key": "ukaat3Variances", "label": "Budgets & Variances", "perTest": 2, "segment": "VAR" },
+    { "key": "ukaat3Spreadsheets", "label": "Spreadsheet Techniques", "perTest": 2, "segment": "SPR" },
+    { "key": "ukaat3Decisions", "label": "Break-even, Decisions & Cash", "perTest": 4, "segment": "DEC" },
+    { "key": "ukaat3VatRules", "label": "VAT Registration, Schemes & Penalties", "perTest": 2, "segment": "VRG" },
+    { "key": "ukaat3VatCalc", "label": "VAT Calculations & Returns", "perTest": 4, "segment": "VCA" },
+    { "key": "ukaat3Payroll", "label": "Payroll & Reporting", "perTest": 2, "segment": "PAY" },
+    { "key": "ukaat3Business", "label": "Business Types, Governance & Risk", "perTest": 2, "segment": "BUS" },
+    { "key": "ukaat3Environment", "label": "Business Environment & Sustainability", "perTest": 1, "segment": "ENV" },
+    { "key": "ukaat3Ethics", "label": "Ethics & Money Laundering", "perTest": 2, "segment": "ETH" },
+    { "key": "ukaat3Technology", "label": "Technology, Data & Communication", "perTest": 2, "segment": "TEC" }
+  ],
+  "trainingSets": [
+    { "name": "Principles, Assets & Adjustments", "categories": ["ukaat3Principles", "ukaat3NonCurrent", "ukaat3Adjustments"] },
+    { "name": "Final Accounts & Incomplete Records", "categories": ["ukaat3FinalAccounts", "ukaat3Incomplete"] },
+    { "name": "Costing, Overheads & Variances", "categories": ["ukaat3Costing", "ukaat3Overheads", "ukaat3Variances"] },
+    { "name": "Spreadsheets, Break-even & Cash", "categories": ["ukaat3Spreadsheets", "ukaat3Decisions"] },
+    { "name": "VAT & Payroll", "categories": ["ukaat3VatRules", "ukaat3VatCalc", "ukaat3Payroll"] },
+    { "name": "Business Awareness", "categories": ["ukaat3Business", "ukaat3Environment", "ukaat3Ethics", "ukaat3Technology"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AAT Level 3 progress and track every question you miss",
+    "trainingSub": "Six sets that follow the four AAT Level 3 units, from final accounts and partnerships to costing, VAT, payroll and business ethics. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions weighted like the four units, 70% to pass",
+    "heroSubs": [
+      "Six training sets, four practice tests. Start with Principles, Assets & Adjustments.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AAT Level 3 assessments."
+    ],
+    "sourceLine": "Based on AAT's Level 3 Diploma in Accounting qualification specification and current HMRC VAT and payroll guidance. Original questions; not affiliated with AAT."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 174,
+    "saturation": 25,
+    "lightness": 14,
+    "comment": "AAT Level 3 Diploma in Accounting theme (UK): deep ledger teal"
+  },
+  "mascot": "aatl2",
+  "catalog": {
+    "blurb": "AAT Level 3 Diploma in Accounting practice across all four units: final accounts for sole traders and partnerships, depreciation and period-end adjustments, costing, overheads, variances and break-even, VAT and payroll, and business awareness and ethics.",
+    "org": "AAT · Level 3 Diploma in Accounting (Q2022) qualification specification",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "aat level 3 aat l3 aat diploma in accounting aat advanced diploma aat advanced level aat q2022 level 3 financial accounting preparing financial statements faps management accounting techniques mats tax processes for businesses tpfb business awareness aat bookkeeping diploma accounting technician uk",
+    "searchCases": [
+      ["aat level 3", "UK"],
+      ["aat diploma in accounting", "UK"],
+      ["aat advanced diploma", "UK"]
+    ],
+    "related": ["aatl2", "accafa"]
+  },
+  "shareCard": {
+    "description": "Practice for the AAT Level 3 Diploma in Accounting: final accounts, costing, VAT, payroll and ethics, weighted like the four units."
+  },
+  "teacherLed": "an AAT Level 3 accounting course",
+  "facts": {
+    "answer": "The AAT Level 3 Diploma in Accounting is assessed by four computer-based unit assessments set and marked by AAT: Financial Accounting: Preparing Financial Statements (40% of the grade, 2 hours 30 minutes), Management Accounting Techniques (30%, 2 hours 30 minutes), Business Awareness (15%, 2 hours 30 minutes) and Tax Processes for Businesses (15%, 1 hour 30 minutes). The pass mark is 70% on every assessment.",
+    "rows": [
+      { "label": "Assessments", "value": "4 computer-based unit assessments" },
+      { "label": "Time", "value": "2 h 30 min each, Tax Processes 1 h 30 min" },
+      { "label": "Pass mark", "value": "70% on each assessment" }
+    ],
+    "basedOn": "AAT's Level 3 Diploma in Accounting qualification specification (version 5.13, September 2026), checked December 2026",
+    "source": {
+      "name": "AAT: Level 3 Diploma in Accounting qualification specification",
+      "url": "https://aat.org.uk/files/AAT-Level-3-Diploma-in-Accounting-qualification-specification.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free AAT Level 3 Practice Test 2026 - Diploma in Accounting Prep",
+    "metaDescription": "AAT Level 3 practice: 200 original questions on final accounts, partnerships, costing, variances, VAT, payroll and ethics, weighted like the four units. Start free.",
+    "description": "Practice for the AAT Level 3 Diploma in Accounting: 200 original questions across all four units, from depreciation, accruals, the extended trial balance and partnership accounts to marginal and absorption costing, overheads, variances, break-even and cash, VAT schemes, tax points, returns and payroll, and business awareness, ethics and money laundering. Four 50-question tests weighted like AAT's unit grade weights, with the 70% pass mark and an explanation on every question.",
+    "keywords": "AAT Level 3 practice test, AAT Level 3 Diploma in Accounting questions, AAT FAPS practice, AAT Management Accounting Techniques practice, AAT Tax Processes for Businesses practice, AAT Business Awareness practice, AAT advanced diploma mock",
+    "currency": "GBP",
+    "subtitle": "200 AAT Level 3 questions across all four units with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 AAT Level 3 Diploma in Accounting practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like AAT's unit grade weights",
+      "6 training sets by unit and topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Six training sets by unit and topic, from Principles, Assets & Adjustments to Business Awareness. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the four AAT Level 3 units, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the AAT Level 3 Qualification Specification",
+    "blueprintIntro": "AAT weights the four Level 3 units in the overall grade, and splits each unit's assessment by learning outcome. The practice tests here keep the unit weights in 50 questions: Financial Accounting: Preparing Financial Statements carries the most, followed by Management Accounting Techniques.",
+    "contentAreas": [
+      { "name": "Financial Accounting: Preparing Financial Statements", "weight": "40% of the grade" },
+      { "name": "Management Accounting Techniques", "weight": "30% of the grade" },
+      { "name": "Business Awareness", "weight": "15% of the grade" },
+      { "name": "Tax Processes for Businesses", "weight": "15% of the grade" }
+    ],
+    "studyHeading": "How to Pass the AAT Level 3 Diploma",
+    "studyTips": [
+      {
+        "title": "Drill the double entry behind every adjustment",
+        "body": "Accruals, prepayments, depreciation, disposals, irrecoverable debts and closing inventory all come back in the extended trial balance. For each one, know the debit, the credit and whether it touches profit, so the ETB balances first time."
+      },
+      {
+        "title": "Learn the formulas AAT names",
+        "body": "The specification gives the formulas it tests: ROCE, margins, mark-up, re-order level, EOQ, inventory, receivables and payables days and the working capital cycle. Practise each with numbers until the method is automatic, then add break-even, margin of safety and the profit-volume ratio."
+      },
+      {
+        "title": "Keep your VAT and payroll rules current",
+        "body": "Tax Processes for Businesses follows the Finance Act in force for your sitting, so check which version applies. Learn the registration tests, the scheme limits, tax points, error correction limits and the RTI and payment deadlines from HMRC's own guidance."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "AAT Level 3 Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for AAT Level 3?",
+        "a": "AAT keeps a pass mark of 70% on every assessment. You must pass all four unit assessments to get the qualification. Your overall grade is the unit marks weighted by each unit's share: 90% and above is a Distinction, 80 to 89% a Merit and 70 to 79% a Pass."
+      },
+      {
+        "q": "What are the four AAT Level 3 units?",
+        "a": "Financial Accounting: Preparing Financial Statements (40% of the grade), Management Accounting Techniques (30%), Business Awareness (15%) and Tax Processes for Businesses (15%). Each one is a separate computer-based assessment set and marked by AAT, taken at an approved training provider or assessment venue."
+      },
+      {
+        "q": "How long are the AAT Level 3 assessments?",
+        "a": "Financial Accounting: Preparing Financial Statements, Management Accounting Techniques and Business Awareness are 2 hours 30 minutes each. Tax Processes for Businesses is 1 hour 30 minutes. Business Awareness and Management Accounting Techniques are partly human marked, and Business Awareness includes some written answers."
+      },
+      {
+        "q": "Which Finance Act does Tax Processes for Businesses use?",
+        "a": "AAT updates the unit for each Finance Act. The specification has a Finance Act 2025 version and a Finance Act 2026 version for assessments from 25 January 2027. The questions here use the UK VAT and payroll rules current in December 2026, and Northern Ireland rules are not covered, as in the real unit."
+      },
+      {
+        "q": "Are these the real AAT assessment questions?",
+        "a": "No. Every question is written by Tigertest from AAT's qualification specification and HMRC's published guidance, so it covers the same topics without copying AAT's sample or live assessments. Tigertest is not affiliated with AAT. The practice tests are four-option questions, so they do not reproduce the extended trial balance, spreadsheet or written tasks in the real assessments."
+      }
+    ],
+    "ctaHeading": "Ready for Your AAT Level 3 Assessments?",
+    "ctaText": "Start for free. No account required. 200 questions across all four units.",
+    "teachClass": "an AAT Level 3 class",
+    "teachWhat": "units"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/ukaat3"
+}

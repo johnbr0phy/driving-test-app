@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("Which of these business owners are NOT personally liable for the business's debts?",
+ "LLP members",
+ ["Sole traders", "General partners", "Ordinary partnership partners"],
+ "Members of a limited liability partnership are not personally liable for its debts. Sole traders and partners in a general partnership are.", T("F172")),
+("Which business structure leaves its owners personally liable for all of its debts?",
+ "General partnership",
+ ["Limited liability partnership", "Private limited company", "Public limited company"],
+ "Partners in a general partnership are personally liable for the business's debts, just as sole traders are.", T("F172")),
+("In a limited partnership, who is liable for all of the partnership's debts?",
+ "General partner",
+ ["Limited partners", "All partners equally", "No partner personally"],
+ "The general partner is liable for the debts. Limited partners are liable only up to what they contributed.", T("F173")),
+("A limited partner contributed £20,000. How far are they liable for the partnership's debts?",
+ "Up to the amount contributed",
+ ["Without limit, like a general partner", "Only for profits already drawn", "Equally with every other partner"],
+ "A limited partner's liability is capped at the amount they contributed. The general partner carries unlimited liability.", T("F173")),
+("An organisation has a wide span of control. What structure does this give it?",
+ "Flat, with few levels",
+ ["Tall, with many levels", "Matrix, with dual reporting", "Tall, with few staff each"],
+ "A wide span means each manager has many staff, so fewer levels are needed and the structure is flat.", T("F174")),
+("A firm buys insurance against fire damage. Which risk response is this?",
+ "Transfer",
+ ["Reduce", "Avoid", "Accept"],
+ "Insurance passes the financial effect of the risk to the insurer, which is risk transfer.", T("F175")),
+("A firm cannot estimate the possible outcomes of a decision or their likelihood. What does this describe?",
+ "Uncertainty",
+ ["Risk", "Volatility", "Hazard"],
+ "Risk is where outcomes and their likelihood can be estimated. Where they cannot, it is uncertainty.", T("F176")),
+("Staff report to both a functional manager and a project manager. What structure is this?",
+ "Matrix",
+ ["Flat", "Tall", "Divisional"],
+ "In a matrix structure staff have dual reporting lines, to a functional manager and to a project or product manager.", T("F177")),
+]

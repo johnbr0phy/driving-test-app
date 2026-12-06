@@ -1,0 +1,293 @@
+{
+  "id": "sgbcp",
+  "stateCode": "SGBCP",
+  "idBase": "auto",
+  "slug": "/singapore-bcp",
+  "landingPath": "/singapore-bcp-practice-test",
+  "bankFile": "data/sgbcp-questions.json",
+  "sourcesDir": "tools/next100/sgbcp",
+  "name": "Singapore BCP Practice Test",
+  "shortName": "Singapore BCP",
+  "examLabel": "BCP exam",
+  "fullName": "SCI Basic Insurance Concepts and Principles (BCP) module, Certification in General Insurance",
+  "questionIdPrefix": "SGBCP-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "SCI Certification in General Insurance exam details page for BCP (scicollege.org.sg, checked 2026-12-06): 40 multiple-choice questions, 45 minutes, 70% to pass, nine chapters, none weighted. The split of 50 is Tigertest's own, set by how much of each chapter the primary sources support: market 5, regulatory landscape 7, risks and insurance 4, principles of insurance 10, contract and agency 6, insurance documents 5, claims 5, reinsurance 4, ethics, data protection and cyber hygiene 4. Total 50; pools are 4 times each.",
+  "categories": [
+    {
+      "key": "sgbcpMarket",
+      "label": "Insurance & Reinsurance Market",
+      "perTest": 5,
+      "segment": "MKT"
+    },
+    {
+      "key": "sgbcpRegulation",
+      "label": "Regulation & Industry Frameworks",
+      "perTest": 7,
+      "segment": "REG"
+    },
+    {
+      "key": "sgbcpRisk",
+      "label": "Risks & Insurance",
+      "perTest": 4,
+      "segment": "RSK"
+    },
+    {
+      "key": "sgbcpPrinciples",
+      "label": "Principles of Insurance",
+      "perTest": 10,
+      "segment": "PRN"
+    },
+    {
+      "key": "sgbcpLaw",
+      "label": "Law of Contract & Agency",
+      "perTest": 6,
+      "segment": "LAW"
+    },
+    {
+      "key": "sgbcpDocuments",
+      "label": "Insurance Documents",
+      "perTest": 5,
+      "segment": "DOC"
+    },
+    {
+      "key": "sgbcpClaims",
+      "label": "Claims",
+      "perTest": 5,
+      "segment": "CLM"
+    },
+    {
+      "key": "sgbcpReinsurance",
+      "label": "Reinsurance",
+      "perTest": 4,
+      "segment": "REI"
+    },
+    {
+      "key": "sgbcpEthics",
+      "label": "Ethics, Data Protection & Cyber Hygiene",
+      "perTest": 4,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Market & Regulation",
+      "categories": [
+        "sgbcpMarket",
+        "sgbcpRegulation"
+      ]
+    },
+    {
+      "name": "Risk & Principles of Insurance",
+      "categories": [
+        "sgbcpRisk",
+        "sgbcpPrinciples"
+      ]
+    },
+    {
+      "name": "Contract, Agency & Documents",
+      "categories": [
+        "sgbcpLaw",
+        "sgbcpDocuments"
+      ]
+    },
+    {
+      "name": "Claims, Reinsurance & Ethics",
+      "categories": [
+        "sgbcpClaims",
+        "sgbcpReinsurance",
+        "sgbcpEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your BCP progress and track every question you miss",
+    "trainingSub": "Four sets that follow the BCP chapters, from the Singapore insurance market and its rules to utmost good faith, indemnity, contract and agency law, policy documents, claims, reinsurance and data protection. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across all nine BCP chapters, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Market & Regulation.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your BCP exam with SCI."
+    ],
+    "sourceLine": "Based on SCI's BCP chapter list, the Marine Insurance Act 1906, MAS and MoneySense pages, the GIA agents' rules and Premium Payment Framework, and PDPC guidance. Original questions; rules change, so check the current text."
+  },
+  "region": "SG",
+  "nonDriving": true,
+  "theme": {
+    "hue": 3,
+    "saturation": 55,
+    "lightness": 12,
+    "comment": "Singapore BCP theme: deep oxblood, a free hue slot among the Singapore licensing exams"
+  },
+  "mascot": "sgpgi",
+  "catalog": {
+    "blurb": "Practice for the Singapore BCP module (Basic Insurance Concepts and Principles), the first paper of SCI's Certification in General Insurance: the insurance market, MAS and GIA rules, utmost good faith, insurable interest, indemnity, subrogation and contribution, contract and agency law, policy documents, claims, reinsurance and data protection, with the real 70% pass mark.",
+    "org": "Singapore College of Insurance · Certification in General Insurance (BCP, PGI, ComGI)",
+    "group": "Singapore licensing exams",
+    "aliases": "bcp basic insurance concepts and principles bcp exam bcp module sci bcp singapore bcp general insurance exam singapore certification in general insurance cgi general insurance agent exam singapore gia agent exam bcp pgi bcp comgi insurance principles exam singapore",
+    "searchCases": [
+      [
+        "bcp",
+        "SG"
+      ],
+      [
+        "basic insurance concepts and principles",
+        "SG"
+      ],
+      [
+        "general insurance agent exam singapore",
+        "SG"
+      ]
+    ],
+    "related": [
+      "sgpgi",
+      "sghi",
+      "sgm9"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice the Singapore BCP general insurance exam: insurance principles, contract law, claims and reinsurance, 70% to pass."
+  },
+  "teacherLed": "a general insurance agent licensing course",
+  "facts": {
+    "answer": "BCP (Basic Insurance Concepts and Principles) is the Singapore College of Insurance module common to its Personal and Commercial General Insurance Certifications, which MAS requires of people who sell, advise on or handle claims for general insurance. It has 40 multiple-choice questions, a 70% pass mark and 45 minutes, and it is a closed-book computer screen exam in English.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "40 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "45 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Format",
+        "value": "Closed-book computer screen exam, English"
+      },
+      {
+        "label": "Run by",
+        "value": "Singapore College of Insurance (SCI)"
+      },
+      {
+        "label": "Resits",
+        "value": "No limit on the number of attempts"
+      }
+    ],
+    "basedOn": "SCI's Certification in General Insurance exam details page and its study text notice, checked December 2026",
+    "source": {
+      "name": "SCI: Certification in General Insurance (BCP, PGI, ComGI)",
+      "url": "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM"
+    }
+  },
+  "landing": {
+    "title": "Free Singapore BCP Practice Test 2026 - Basic Insurance Concepts and Principles Prep",
+    "metaDescription": "Singapore BCP practice: 200 original questions on insurance principles, MAS and GIA rules, contract and agency law, claims and reinsurance. Start free.",
+    "description": "Practice for the Singapore College of Insurance BCP module (Basic Insurance Concepts and Principles), the paper shared by the Personal and Commercial General Insurance Certifications: 200 original questions on the Singapore insurance market, MAS, SDIC and GIA rules, risk and pooling, utmost good faith, insurable interest, indemnity, proximate cause, subrogation and contribution, contract and agency law, warranties and premium payment rules, claims, reinsurance, fair dealing and data protection. Four 50-question tests with the real 70% pass mark and an explanation on every question.",
+    "keywords": "BCP practice test, Basic Insurance Concepts and Principles exam, SCI BCP exam questions, Singapore general insurance exam, Certification in General Insurance, GIA agent exam Singapore, BCP mock exam 2026, BCP PGI ComGI",
+    "currency": "SGD",
+    "subtitle": "200 BCP questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Singapore BCP practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Covers all nine BCP chapters, from the market to data protection",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Market & Regulation to Claims, Reinsurance & Ethics. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across all nine BCP chapters, with the same 70% pass mark as the real exam and an explanation of the right answer on every question.",
+    "blueprintHeading": "How the Practice Tests Cover the BCP Module",
+    "blueprintIntro": "SCI lists nine chapters for BCP but does not publish how many questions come from each. The practice tests here split their 50 questions across the same nine chapters, with the most weight on the principles of insurance and on the regulatory landscape.",
+    "contentAreas": [
+      {
+        "name": "The Insurance and Reinsurance Market",
+        "weight": "5 of 50 test questions"
+      },
+      {
+        "name": "The Regulatory Landscape and Industry Frameworks",
+        "weight": "7 of 50 test questions"
+      },
+      {
+        "name": "Risks and Insurance",
+        "weight": "4 of 50 test questions"
+      },
+      {
+        "name": "Principles of Insurance",
+        "weight": "10 of 50 test questions"
+      },
+      {
+        "name": "Law of Contract and Agency",
+        "weight": "6 of 50 test questions"
+      },
+      {
+        "name": "Insurance Documents",
+        "weight": "5 of 50 test questions"
+      },
+      {
+        "name": "Claims",
+        "weight": "5 of 50 test questions"
+      },
+      {
+        "name": "Reinsurance",
+        "weight": "4 of 50 test questions"
+      },
+      {
+        "name": "Ethics, Professionalism, Data Protection and Cyber Hygiene",
+        "weight": "4 of 50 test questions"
+      }
+    ],
+    "studyHeading": "How to Pass the Singapore BCP Exam",
+    "studyTips": [
+      {
+        "title": "Know the principles cold",
+        "body": "Utmost good faith, insurable interest, indemnity, proximate cause, subrogation and contribution run through every chapter. For each one, learn what it requires, when it applies and what happens when it is broken."
+      },
+      {
+        "title": "Work the numbers",
+        "body": "Practise the sums that come up again and again: average on an under-insured claim, contribution between two insurers, and how quota share, surplus and excess of loss split a claim between insurer and reinsurer."
+      },
+      {
+        "title": "Learn the agent's rules",
+        "body": "The GIA agents' rules and the Premium Payment Framework set deadlines that matter on the job: when premium must be paid, when a claim must reach the insurer and how fast a complaint gets an answer. Make a short table of them."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Singapore BCP Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the BCP exam?",
+        "a": "You need 70 percent. SCI lists 40 multiple-choice questions and 45 minutes, with one mark for each correct answer and no mark deducted for a wrong or blank answer. BCP is a closed-book computer screen exam in English, there is no limit on the number of attempts, and only a result slip is issued."
+      },
+      {
+        "q": "Who has to pass BCP?",
+        "a": "BCP is the common module of SCI's Certification in General Insurance. SCI says MAS requires anyone who sells, gives sales advice on, handles or advises on claims for general insurance to pass the relevant certification, and GIA and SIBA require it of their front-end staff. BCP plus PGI makes the Personal General Insurance Certification, and BCP plus ComGI the Commercial one."
+      },
+      {
+        "q": "What does BCP cover?",
+        "a": "SCI lists nine chapters: the insurance and reinsurance market, the regulatory landscape and industry frameworks, risks and insurance, principles of insurance, law of contract and agency, insurance documents, claims, reinsurance and co-insurance, and ethics, professionalism, data protection and cyber hygiene. SCI does not publish a weighting for each chapter."
+      },
+      {
+        "q": "Should I take BCP before PGI or ComGI?",
+        "a": "SCI recommends taking BCP first, because the principles it teaches underpin both the Personal General Insurance and the Commercial General Insurance modules. Passing BCP also earns 0.75 CPD hours."
+      },
+      {
+        "q": "Are these the real SCI exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Marine Insurance Act, MAS, MoneySense and PDPC pages and the GIA agents' rules, so it covers the same ground without copying any SCI question or the SCI study text. Tigertest is not affiliated with SCI, MAS or GIA. Rules change, so check the current text before you advise a client."
+      }
+    ],
+    "ctaHeading": "Ready to Pass BCP?",
+    "ctaText": "Start for free. No account required. 200 questions across all nine BCP chapters.",
+    "teachClass": "a general insurance licensing class",
+    "teachWhat": "assignments"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/sgbcp"
+}

@@ -5,8 +5,7 @@ code. The order is fixed: research, then the fact sheet, then (after the fact ga
 Questions are written only from approved facts. That one rule removes the failures that cost the
 Dec 4 2026 run three fix passes per bank (see `tools/fastbuild/WORKFLOW.md`, "Why it is built
 this way").
-This card replaces reading the exam-bank skill, wiring.md and tools/next100/BRIEF.md: the rules
-below are the ones that need judgement, and the checks enforce the rest.
+This card replaces the exam-bank skill, wiring.md and tools/next100/BRIEF.md.
 
 ## You write ONLY these files
 - `tools/next100/<id>/sources.md`
@@ -55,23 +54,40 @@ at most 30%: test what people do, not what words mean. Mix the types.
 1. **A trained candidate knows it and an untrained adult would get it wrong.** If the sensible,
    safe or compliant answer is the fact ("they must be trained", "as soon as possible", "follow
    workplace policy", "call for help"), it tests nothing. Look for the number, the distance, the
-   time, the order of steps, who does what, which rule fits which case.
+   time, the order of steps, who does what, which rule fits which case. Shapes cut most on
+   Dec 6 2026 (ukaat3, faaamp, fnp): arithmetic where the fact gives every number (test the
+   rate, not 5% of 800); a meaning the name gives away (DAYS function, "annual" inspection, red
+   line means danger); the compliant answer (report to HMRC, offer PrEP).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an accreditation date or a document's history.
 3. **It is at the candidate's level.** A course for workers tests what the worker does, not
    figures for planners, designers or approvers (notice periods, traffic-volume thresholds,
    approval lead times, equipment specs).
 4. **It is the field's settled rule, not one study's result** (which room saw no regrowth, what
-   share of patients were tradespeople).
+   share of patients were tradespeople), and no claimed share or percentage, even from a review
+   ("up to 80% of wear", "about half of patients"; Dec 6 2026, fnp, faaamp).
 5. **It is stable and single-valued.** Facts that change (cloud limits, product defaults) are
    checked against the current official page and dated. Facts that vary by maker, state or
-   source are left out or carry the source in the fact ("NHTSA: up to 5 minutes").
+   source are left out or carry the source in the fact ("NHTSA: up to 5 minutes"). When two
+   official sources disagree, leave it out; a maker's limit is never a universal rule (Dec 6
+   2026: fnp doxycycline and the pill, faaamp starter cranking limits).
 
 Then run `python3 -I tools/fastbuild/check_facts.py tools/next100/<id>` until it passes, and stop.
 The workflow's fact gate (a fresh reader) checks the sheet against the level test and returns the
 facts to cut or replace. Write questions only after the gate passes. Running without the
 workflow, read your sheet once against the level test with each fact's subject covered: any fact
 you could guess from common sense goes.
+
+**Topic plan** (Dec 6 2026, fnp: every gate passed on a bank with no asthma, COPD, pneumonia or
+UTI question). When the outline lists tasks or domains, not subject matter, write `topics.json`
+before researching (`tools/next100/fnp/topics.json` is the model): the topics the job covers, with
+questions per topic, and `TOPICS` in `facts.py`. A common topic whose first source will not open
+gets another official source, never a silent drop; if none opens, return failed.
+
+**Replacing cut facts** (Dec 6 2026: parapro, cda, ftcegk and sgbcp were deferred when their
+replacements failed the second read): drop a cut fact rather than replace it while the category
+still meets the 60% count. A replacement is a number, order, role or case rule from a source
+already read, checked against all five tests with its subject covered.
 
 ## 3. Spec
 Categories from the official outline, per-test counts scaled to 50 (largest remainder), pool 4x.
@@ -100,15 +116,19 @@ then three wrong options of the same shape and length.
   "What distinguishes X?"). Options name a thing or action, not a nominalised category
   ("Whether arithmetic differences express a quantity" is the failure). Keep exam terms, cut
   filler. Fix a cue or echo by changing distractors, never by making wording more abstract.
-  `.claude/skills/exam-bank/references/plain-language.md` has examples.
+  `.claude/skills/exam-bank/references/plain-language.md` has examples. Write whole sentences:
+  no telegraphic stems or options with articles and verbs dropped (Dec 6 2026: fnp, ukaat3 and
+  faaamp all needed rewrites).
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
+  When the real exam is built on cases (clinical exams), 60% or more are short cases whose details
+  decide the answer, median 16 to 20 words; set `caseShareMin` in `topics.json`.
 - **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
   quarter may start with The/A/An.
 - **Key length spread**: over the whole bank the key is the longest, second, third and shortest
   option each 15% to 35% of the time (check_bank enforces it). Do not trim keys short or pad
   them; write each distractor to a random length near the key's.
 - **Applied stems**: at least 15% of stems are a short case, a calculation, or a NOT/EXCEPT/first-step
-  item; the real exams test application, not definitions. Keep them under 18 words.
+  item; the real exams test application, not definitions.
 - **No repeats**: each concept at most twice in the bank, never the same key text more than 3 times,
   and no near-duplicate stems. List the concepts per category in your head before writing.
 - **Scope**: only test what sources.md says is in scope; do not drift into a neighbouring syllabus.
@@ -118,6 +138,10 @@ then three wrong options of the same shape and length.
   on a distractor.
 - **Key never echoes the stem**: if a stem word appears in the key, reword, or use it in wrong
   options too.
+- **Exactly one defensible answer** (Dec 6 2026: fnp, ukaat3, faaamp): a numeric distractor never
+  overlaps the key's range or sits within rounding of it; no two options a source could both
+  support (two near-identical VAT box wordings); for "first step" or "which source" items, name
+  the source in the stem.
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
   step at the wrong time. No strawmen, no "All/None of the above", no "Both A and B".
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,

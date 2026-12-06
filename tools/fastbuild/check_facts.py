@@ -22,6 +22,11 @@ point is a document number or a study result is not a candidate-level fact.
 With --used it also reads keysources.json (written by build_bank.py) and checks that every
 question's source tag starts with a fact id from the sheet and that no fact carries more than
 two questions. check_bank.py runs it that way when called with --require-facts.
+
+When <dir> has a topics.json (exams whose blueprint lists tasks, not subject matter), facts.py
+also defines TOPICS = {"F001": "asthma"}: every fact belongs to a planned topic, every topic has a
+fact, and with --used every topic has between its min and max questions and at least
+caseShareMin of the stems are cases (a person or situation before the question).
 Exit 0 only when everything passes.
 """
 import importlib.util
@@ -52,6 +57,44 @@ def load(path, name):
     return mod
 
 
+# A case: a person in the stem, then the question ("A 62-year-old has ... What is next?").
+CASE = re.compile(r"\b(\d+-(year|month|week|day)-old|patient|woman|man|boy|girl|child|teen\w*|infant|newborn|toddler|parent|adult|student|athlete)\b", re.I)
+
+
+def check_topics(d, mod, ids, counts, used, errors, bank):
+    """Coverage of topics.json (Dec 6 2026: an FNP bank passed every gate with no asthma, COPD,
+    pneumonia or UTI question, because the gates read items one at a time)."""
+    path = os.path.join(d, "topics.json")
+    if not os.path.exists(path):
+        return
+    plan = json.load(open(path, encoding="utf-8"))
+    topics = {t["name"]: t for t in plan["topics"]}
+    of = getattr(mod, "TOPICS", None)
+    if not isinstance(of, dict):
+        errors.append("topics.json exists, so facts.py must define TOPICS = {fact id: topic name}")
+        return
+    for fid in sorted(ids):
+        if of.get(fid) not in topics:
+            errors.append(f"{fid}: topic {of.get(fid)!r} is not in topics.json")
+    have = {of[f] for f in ids if f in of}
+    errors.extend(f"topic '{n}': no fact" for n in topics if n not in have)
+    if not used:
+        return
+    n_q = {n: 0 for n in topics}
+    for fid, n in counts.items():
+        if of.get(fid) in n_q:
+            n_q[of[fid]] += n
+    for name, t in topics.items():
+        if not t["min"] <= n_q[name] <= t["max"]:
+            errors.append(f"topic '{name}': {n_q[name]} questions, plan is {t['min']} to {t['max']}")
+    want = plan.get("caseShareMin", 0)
+    if want and os.path.exists(bank):
+        rows = json.load(open(bank, encoding="utf-8"))
+        share = sum(1 for r in rows if CASE.search(r["question"]) and re.search(r"[.!;:]\s+\S|\d+-(year|month|week|day)-old", r["question"])) / max(len(rows), 1)
+        if share < want:
+            errors.append(f"case stems are {share:.0%} of the bank (topics.json wants {want:.0%})")
+
+
 def main():
     args = sys.argv[1:]
     if not args:
@@ -63,7 +106,8 @@ def main():
     if not os.path.exists(path):
         print("FAIL facts: no facts.py (write the fact sheet before any question)")
         sys.exit(1)
-    facts = getattr(load(path, "facts"), "FACTS", None)
+    mod = load(path, "facts")
+    facts = getattr(mod, "FACTS", None)
     if not isinstance(facts, list) or not facts:
         print("FAIL facts: facts.py must define a non-empty FACTS list")
         sys.exit(1)
@@ -107,12 +151,12 @@ def main():
     if defs > 0.3 * len(facts):
         errors.append(f"definitions are {defs} of {len(facts)} facts (at most 30%): test what people do, not what words mean")
 
+    counts = {}
     if used:
         ks = os.path.join(d, "keysources.json")
         if not os.path.exists(ks):
             errors.append("no keysources.json: run build_bank.py first")
         else:
-            counts = {}
             for qid, tag in json.load(open(ks, encoding="utf-8")).items():
                 m = re.match(r"(F\d{3,})\b", tag.strip())
                 if not m:
@@ -124,6 +168,8 @@ def main():
             for fid, n in sorted(counts.items()):
                 if n > 2:
                     errors.append(f"{fid}: carries {n} questions (at most 2)")
+
+    check_topics(d, mod, ids, counts, used, errors, spec.get("bankFile", ""))
 
     if errors:
         print("FAIL facts:")

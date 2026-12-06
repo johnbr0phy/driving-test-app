@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("When must an employer send a Full Payment Submission to HMRC?",
+ "On or before each payday",
+ ["By the 19th of the next tax month", "By the 22nd of the next tax month", "Within 30 days of each payday"],
+ "An FPS is sent on or before each payday. The 19th and 22nd are deadlines for the EPS and for payment.", T("F161")),
+("When is an Employer Payment Summary sent instead of a Full Payment Submission?",
+ "For a tax month with no pay",
+ ["When payday falls at a weekend", "When an employee leaves", "For the first month of the year"],
+ "An EPS is sent instead of an FPS when no employees were paid in a tax month. It is due by the 19th of the following tax month.", T("F162")),
+("PAYE for the tax month ending 5 May is paid electronically. By what date must it reach HMRC?",
+ "22 May",
+ ["19 May", "5 June", "31 May"],
+ "Electronic payments must reach HMRC by the 22nd of the next tax month. Postal payments are due by the 19th.", T("F163")),
+("Which dates does a tax month run between?",
+ "6th to the 5th of the next month",
+ ["1st to the last day of the month", "19th to the 18th of the next month", "22nd to the 21st of the next month"],
+ "A tax month runs from the 6th of one month to the 5th of the next, matching the tax year starting on 6 April.", T("F164")),
+("By what date must employees be given their P60 for the tax year?",
+ "31 May",
+ ["6 July", "19 April", "5 April"],
+ "Employers must give P60s by 31 May. Expenses and benefits must be reported to HMRC by 6 July.", T("F165")),
+("How long must an employer keep payroll records?",
+ "3 years after the tax year end",
+ ["6 years after the tax year end", "1 year after the tax year end", "Until the employee leaves"],
+ "Payroll records must be kept for 3 years from the end of the tax year they relate to.", T("F166")),
+("PAYE is £300, employee NIC £150 and employer NIC £250. How much is due to HMRC?",
+ "£700",
+ ["£450", "£550", "£400"],
+ "All three are paid to HMRC: £300 plus £150 plus £250.", T("F169")),
+("How is employer National Insurance treated in the payroll?",
+ "Extra cost borne by the employer",
+ ["Deducted from the employee's gross pay", "Deducted from net pay after tax", "Shared equally with the employee"],
+ "Employer NIC is a cost to the employer on top of gross pay. It is never deducted from the employee's pay.", T("F170")),
+]

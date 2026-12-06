@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("Above what level of taxable turnover must a UK business register for VAT in 2026-27?",
+ "£90,000",
+ ["£85,000", "£88,000", "£95,000"],
+ "The registration threshold is taxable turnover over £90,000. £88,000 is the deregistration threshold.", T("F124")),
+("Rolling 12-month turnover passes the VAT threshold at the end of May. By when must HMRC be told?",
+ "30 June",
+ ["31 May", "1 July", "31 July"],
+ "Under the historic test, HMRC must be told within 30 days of the end of the month the threshold was passed. Registration then takes effect from 1 July.", T("F125")),
+("What is the turnover limit for joining the VAT cash accounting scheme?",
+ "£1.35 million or less",
+ ["£1.6 million or less", "£150,000 or less", "£230,000 or less"],
+ "A business can join cash accounting with turnover of £1.35 million or less and must leave above £1.6 million.", T("F127")),
+("Which pair of VAT schemes cannot be used at the same time?",
+ "Cash accounting and flat rate",
+ ["Annual accounting and flat rate", "Annual and cash accounting", "Cash accounting and monthly returns"],
+ "A business on the flat rate scheme cannot also use the cash accounting scheme. Annual accounting can be combined with either.", T("F128")),
+("Last year's VAT was £24,000. Under annual accounting, what is each of the nine interim payments?",
+ "£2,400",
+ ["£2,000", "£2,667", "£6,000"],
+ "The nine monthly interim payments are each 10% of last year's VAT liability, which is £2,400.", T("F129")),
+("Under the flat rate scheme, at what VAT-inclusive income must a business leave?",
+ "Over £230,000",
+ ["Over £150,000", "Over £90,000", "Over £1.6 million"],
+ "A business must leave the flat rate scheme when VAT-inclusive income passes £230,000. £150,000 is the joining limit, excluding VAT.", T("F130")),
+("Under the flat rate scheme, which turnover figure is the flat rate percentage applied to?",
+ "VAT-inclusive turnover",
+ ["Turnover excluding VAT", "Standard-rated turnover only", "Turnover less purchases"],
+ "The flat rate is applied to turnover including VAT, and input VAT is generally not reclaimed.", T("F131")),
+("A quarterly VAT filer collects penalty points for late returns. At how many points is a penalty charged?",
+ "4 points",
+ ["2 points", "5 points", "3 points"],
+ "The penalty threshold is 4 points for quarterly filers, 2 for annual filers and 5 for monthly filers.", T("F136")),
+]

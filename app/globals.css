@@ -9105,6 +9105,48 @@
     --brand-gradient-to: 253 40% 96%;
   }
 
+  /* FNP Family Nurse Practitioner theme (US): deep primary-care plum */
+  [data-theme="fnp"] {
+    --brand: 290 50% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 290 40% 96%;
+    --brand-hover: 290 50% 10%;
+    --brand-dark: 290 50% 8%;
+    --brand-darker: 290 45% 5%;
+    --brand-muted: 290 30% 68%;
+    --brand-border: 290 30% 80%;
+    --brand-border-light: 290 25% 90%;
+    --brand-gradient-to: 280 40% 96%;
+  }
+
+  /* AAT Level 3 Diploma in Accounting theme (UK): deep ledger teal */
+  [data-theme="ukaat3"] {
+    --brand: 174 25% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 174 40% 96%;
+    --brand-hover: 174 25% 10%;
+    --brand-dark: 174 25% 8%;
+    --brand-darker: 174 20% 5%;
+    --brand-muted: 174 30% 68%;
+    --brand-border: 174 30% 80%;
+    --brand-border-light: 174 25% 90%;
+    --brand-gradient-to: 164 40% 96%;
+  }
+
+  /* FAA Aviation Mechanic Powerplant theme (US): warm hangar grey (copper and teal slots were all taken) */
+  [data-theme="faaamp"] {
+    --brand: 18 5% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 40% 96%;
+    --brand-hover: 18 5% 20%;
+    --brand-dark: 18 5% 18%;
+    --brand-darker: 18 0% 15%;
+    --brand-muted: 18 30% 68%;
+    --brand-border: 18 30% 80%;
+    --brand-border-light: 18 25% 90%;
+    --brand-gradient-to: 8 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9151,6 +9193,42 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="faaamp"] {
+    --brand: 18 5% 46.2%;
+    --brand-hover: 18 5% 38.2%;
+    --brand-light: 18 40% 13%;
+    --brand-gradient-to: 8 40% 11%;
+    --brand-border-light: 18 25% 24%;
+    --brand-border: 18 30% 34%;
+    --brand-muted: 18 30% 45%;
+    --brand-dark: 18 5% 65%;
+    --brand-darker: 18 0% 78%;
+  }
+
+  .dark [data-theme="ukaat3"] {
+    --brand: 174 25% 39.5%;
+    --brand-hover: 174 25% 31.5%;
+    --brand-light: 174 40% 13%;
+    --brand-gradient-to: 164 40% 11%;
+    --brand-border-light: 174 25% 24%;
+    --brand-border: 174 30% 34%;
+    --brand-muted: 174 30% 45%;
+    --brand-dark: 174 25% 65%;
+    --brand-darker: 174 20% 78%;
+  }
+
+  .dark [data-theme="fnp"] {
+    --brand: 290 50% 50%;
+    --brand-hover: 290 50% 42%;
+    --brand-light: 290 40% 13%;
+    --brand-gradient-to: 280 40% 11%;
+    --brand-border-light: 290 25% 24%;
+    --brand-border: 290 30% 34%;
+    --brand-muted: 290 30% 45%;
+    --brand-dark: 290 50% 65%;
+    --brand-darker: 290 45% 78%;
   }
 
   .dark [data-theme="ai200"] {

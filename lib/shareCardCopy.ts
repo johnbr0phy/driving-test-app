@@ -1,4 +1,7 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  faaamp: { description: "Practice for the FAA Aviation Mechanic Powerplant knowledge test with original questions across all 13 Powerplant subject areas." },
+  ukaat3: { description: "Practice for the AAT Level 3 Diploma in Accounting: final accounts, costing, VAT, payroll and ethics, weighted like the four units." },
+  fnp: { description: "Practice for the FNP certification exam: assessment, diagnosis, prescribing and follow-up across the lifespan, in the blueprint's proportions." },
   ai200: { description: "Original AI-200 practice questions on Container Apps, AKS, Cosmos DB vector search, pgvector, Redis, Service Bus, Event Grid, Functions, Key Vault and OpenTelemetry, weighted like the four skill areas." },
   ffii: { description: "Firefighter II written exam practice on the NFPA 1010 job performance requirements, with an explanation on every question." },
   acsmcpt: { description: "Free ACSM CPT practice: original questions on screening, FITT programming, behavior change and safety, weighted like the real exam." },

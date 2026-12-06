@@ -1,0 +1,170 @@
+{
+  "id": "faaamp",
+  "stateCode": "FAAAMP",
+  "idBase": "auto",
+  "slug": "/faa-mechanic-powerplant",
+  "landingPath": "/faa-mechanic-powerplant-practice-test",
+  "bankFile": "data/faaamp-questions.json",
+  "sourcesDir": "tools/next100/faaamp",
+  "name": "FAA Aviation Mechanic Powerplant Practice Test",
+  "shortName": "FAA Powerplant",
+  "examLabel": "AMP knowledge test",
+  "fullName": "FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test",
+  "questionIdPrefix": "FAAAMP-",
+  "icon": "plane",
+  "passPct": 70,
+  "blueprintComment": "FAA-G-ACS-1 companion guide (Change 1, January 2023), Chapter 3 Powerplant 100-question test blueprint, checked 2026-12-06: Reciprocating Engines 5-15%, Engine Electrical Systems 5-15%, the other 11 knowledge areas 5-10% each. Midpoints (10, 10, 7.5 x 11) scaled to 50 by largest remainder: Reciprocating 5, Electrical 5, then 4 or 3 each; ties among the 7.5% areas broken by the number of FAA-S-ACS-1 Area III knowledge elements (Fuel 16, Turbine 11, Instruments 11, Induction 10, Propellers 10, Ignition 9, Inspection 8 get 4; Turbine Air 8, Lubrication 7, Fire 5, Exhaust 4 get 3).",
+  "categories": [
+    {"key": "faaampRecip", "label": "Reciprocating Engines", "perTest": 5, "segment": "REC"},
+    {"key": "faaampTurbine", "label": "Turbine Engines", "perTest": 4, "segment": "TRB"},
+    {"key": "faaampInspection", "label": "Engine Inspection", "perTest": 4, "segment": "INS"},
+    {"key": "faaampInstruments", "label": "Engine Instrument Systems", "perTest": 4, "segment": "IST"},
+    {"key": "faaampFire", "label": "Engine Fire Protection Systems", "perTest": 3, "segment": "FIR"},
+    {"key": "faaampElectrical", "label": "Engine Electrical Systems", "perTest": 5, "segment": "ELC"},
+    {"key": "faaampLube", "label": "Engine Lubrication Systems", "perTest": 3, "segment": "LUB"},
+    {"key": "faaampIgnition", "label": "Ignition and Starting Systems", "perTest": 4, "segment": "IGN"},
+    {"key": "faaampFuel", "label": "Engine Fuel and Fuel Metering", "perTest": 4, "segment": "FUL"},
+    {"key": "faaampInduction", "label": "Induction and Cooling Systems", "perTest": 4, "segment": "IND"},
+    {"key": "faaampTurbineAir", "label": "Turbine Engine Air Systems", "perTest": 3, "segment": "TAS"},
+    {"key": "faaampExhaust", "label": "Exhaust and Reverser Systems", "perTest": 3, "segment": "EXH"},
+    {"key": "faaampProp", "label": "Propellers", "perTest": 4, "segment": "PRP"}
+  ],
+  "trainingSets": [
+    {"name": "Piston & Turbine Engines, Inspection", "categories": ["faaampRecip", "faaampTurbine", "faaampInspection"]},
+    {"name": "Instruments, Fire Protection & Electrical", "categories": ["faaampInstruments", "faaampFire", "faaampElectrical"]},
+    {"name": "Lubrication, Ignition & Fuel", "categories": ["faaampLube", "faaampIgnition", "faaampFuel"]},
+    {"name": "Air Systems, Exhaust & Propellers", "categories": ["faaampInduction", "faaampTurbineAir", "faaampExhaust", "faaampProp"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your FAA Powerplant progress and track every question you miss",
+    "trainingSub": "Four sets that follow the 13 Powerplant subject areas of the FAA mechanic ACS, from piston and turbine engines and inspections to fuel metering, ignition, exhaust and propellers. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the AMP blueprint's proportions, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Piston & Turbine Engines, Inspection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your FAA Powerplant knowledge test."
+    ],
+    "sourceLine": "Based on the FAA mechanic ACS (FAA-S-ACS-1), its companion guide and the Aviation Maintenance Technician Handbook - Powerplant. Original questions; always follow the manufacturer's data for the engine in front of you."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 18,
+    "saturation": 5,
+    "lightness": 24,
+    "comment": "FAA Aviation Mechanic Powerplant theme (US): warm hangar grey (copper and teal slots were all taken)"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practice for the FAA Aviation Mechanic Powerplant (AMP) knowledge test: reciprocating and turbine engines, engine inspection, instruments, fire protection, electrical, lubrication, ignition and starting, fuel metering, induction and cooling, turbine air systems, exhaust and reversers, and propellers, weighted like the FAA blueprint with the 70% passing score.",
+    "org": "FAA · Aviation Mechanic ACS (FAA-S-ACS-1) and AMT Handbook - Powerplant",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "faa powerplant amp amp test amp knowledge test powerplant written a&p powerplant a and p powerplant aviation mechanic powerplant aviation maintenance technician powerplant amt powerplant powerplant mechanic test faa mechanic powerplant 8083-32 faa-h-8083-32b",
+    "searchCases": [
+      ["faa powerplant", "US"],
+      ["a&p powerplant", "US"],
+      ["amp knowledge test", "US"]
+    ],
+    "related": ["faaama", "faapvt", "faaifr"]
+  },
+  "shareCard": {
+    "description": "Practice for the FAA Aviation Mechanic Powerplant knowledge test with original questions across all 13 Powerplant subject areas."
+  },
+  "teacherLed": "an aviation maintenance technician (part 147) school",
+  "facts": {
+    "answer": "The FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test is the Powerplant written test for the FAA mechanic certificate. It has 100 multiple-choice questions, two hours to answer them and a 70% passing score, and it covers the 13 Powerplant subject areas of the Aviation Mechanic ACS. After passing the written tests, applicants take an oral and a practical test.",
+    "rows": [
+      {"label": "Questions", "value": "100 multiple choice"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Passing score", "value": "70%"}
+    ],
+    "basedOn": "the FAA companion guide to the Aviation Mechanic ACS (FAA-G-ACS-1, Change 1) and FAA-S-ACS-1, checked December 2026",
+    "source": {
+      "name": "FAA: Companion Guide to the Aviation Mechanic General, Airframe, and Powerplant ACS",
+      "url": "https://www.faa.gov/sites/faa.gov/files/Amt_acs_companion_guide.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FAA Aviation Mechanic Powerplant Practice Test 2026 - AMP Prep",
+    "metaDescription": "FAA Powerplant (AMP) practice: 200 original questions on piston and turbine engines, ignition, fuel metering, lubrication, exhaust and propellers. Start free.",
+    "description": "Practice for the FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test: 200 original questions across the 13 Powerplant subject areas of the Aviation Mechanic ACS, from reciprocating and turbine engines, engine inspection and instruments to fire protection, electrical systems, lubrication, ignition and starting, fuel metering, induction and cooling, turbine air systems, exhaust and thrust reversers, and propellers. Four 50-question tests weighted like the FAA blueprint, with the 70% passing score and an explanation on every question.",
+    "keywords": "FAA powerplant practice test, AMP knowledge test, A&P powerplant written test, aviation mechanic powerplant exam, powerplant test questions, FAA mechanic powerplant 2026, AMT powerplant practice",
+    "currency": "USD",
+    "subtitle": "200 Powerplant questions with the real 70% passing score. Free to start, no account needed.",
+    "featureList": [
+      "200 FAA Aviation Mechanic Powerplant practice questions",
+      "4 practice tests of 50 questions with the 70% passing score",
+      "Tests weighted like the FAA Powerplant blueprint",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Piston & Turbine Engines, Inspection to Air Systems, Exhaust & Propellers. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the FAA Powerplant blueprint, with the same 70% passing score and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the FAA Powerplant Blueprint",
+    "blueprintIntro": "The FAA companion guide to the mechanic ACS gives a percentage range for each of the 13 Powerplant knowledge areas on the 100-question AMP test. Reciprocating engines and engine electrical systems may each make up 5 to 15% of the test, and every other area 5 to 10%. The practice tests here keep that balance in 50 questions.",
+    "contentAreas": [
+      {"name": "A. Reciprocating Engines", "weight": "5 to 15%"},
+      {"name": "B. Turbine Engines", "weight": "5 to 10%"},
+      {"name": "C. Engine Inspection", "weight": "5 to 10%"},
+      {"name": "D. Engine Instrument Systems", "weight": "5 to 10%"},
+      {"name": "E. Engine Fire Protection Systems", "weight": "5 to 10%"},
+      {"name": "F. Engine Electrical Systems", "weight": "5 to 15%"},
+      {"name": "G. Engine Lubrication Systems", "weight": "5 to 10%"},
+      {"name": "H. Ignition and Starting Systems", "weight": "5 to 10%"},
+      {"name": "I. Engine Fuel and Fuel Metering Systems", "weight": "5 to 10%"},
+      {"name": "J. Reciprocating Engine Induction and Cooling Systems", "weight": "5 to 10%"},
+      {"name": "K. Turbine Engine Air Systems", "weight": "5 to 10%"},
+      {"name": "L. Engine Exhaust and Reverser Systems", "weight": "5 to 10%"},
+      {"name": "M. Propellers", "weight": "5 to 10%"}
+    ],
+    "studyHeading": "How to Pass the FAA Powerplant Test",
+    "studyTips": [
+      {
+        "title": "Learn the handbook, not just the answers",
+        "body": "The Powerplant subject areas follow the Aviation Maintenance Technician Handbook - Powerplant. Work through each chapter and make sure you can explain why each system works the way it does, from magneto circuits to fuel control trimming."
+      },
+      {
+        "title": "Know the numbers that matter",
+        "body": "Some figures come up again and again: the 12 calendar months and 100 hours for inspections, the 15:1 chemically correct mixture, starter limits, and what red, yellow and green markings mean. Learn the rule behind each number so you can apply it."
+      },
+      {
+        "title": "Trace faults to their cause",
+        "body": "Many questions describe a symptom, such as a hung start, a high magneto drop or an overboost, and ask what causes it or what to do next. For each system, learn the common faults and the check that proves them."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "FAA Powerplant Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the FAA Powerplant knowledge test?",
+        "a": "The Aviation Mechanic Powerplant (AMP) test has 100 multiple-choice questions, and you have two hours to answer them. The passing score is 70 percent, the same as for the General and Airframe tests. The FAA companion guide to the mechanic ACS lists these figures in its written test table."
+      },
+      {
+        "q": "What does the Powerplant test cover?",
+        "a": "It covers the 13 Powerplant subject areas of the Aviation Mechanic ACS: reciprocating engines, turbine engines, engine inspection, engine instruments, engine fire protection, engine electrical systems, lubrication, ignition and starting, fuel and fuel metering, reciprocating engine induction and cooling, turbine engine air systems, exhaust and reversers, and propellers. Reciprocating engines and engine electrical systems may each be 5 to 15 percent of the test, and every other area 5 to 10 percent."
+      },
+      {
+        "q": "What happens if I fail the Powerplant knowledge test?",
+        "a": "Under 14 CFR 65.19 you can retest after 30 days, or sooner if you present a signed statement from a certificated mechanic with the rating you are seeking saying they gave you additional instruction in each subject you failed and consider you ready to retest. The deficient areas on your test report are also retested during the oral portion of your practical test."
+      },
+      {
+        "q": "Do I need to pass the General test too?",
+        "a": "Yes. A mechanic certificate with a powerplant rating needs the General and the Powerplant written tests, followed by the oral and practical test. Authorization to take the written tests comes from a part 147 maintenance school, an FAA Form 8610-2 signed by an FAA inspector for practical experience, or a qualifying military certificate. Tigertest also has an Airframe practice test for the airframe rating."
+      },
+      {
+        "q": "Are these the real FAA test questions?",
+        "a": "No. Every question here is written by Tigertest from the Aviation Mechanic ACS, its companion guide, the Aviation Maintenance Technician Handbook - Powerplant and the federal aviation regulations, so it covers the same knowledge without copying the FAA test bank. Tigertest is not affiliated with the FAA. Limits and procedures differ between engines, so always follow the manufacturer's data for the engine you are working on."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your Powerplant Rating?",
+    "ctaText": "Start for free. No account required. 200 questions across all 13 Powerplant subject areas.",
+    "teachClass": "an aviation maintenance technician class",
+    "teachWhat": "subject areas"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/faaamp"
+}

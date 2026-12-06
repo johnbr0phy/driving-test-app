@@ -495,3 +495,6 @@ import "./auasbestos";
 import "./acsmcpt";
 import "./ffii";
 import "./ai200";
+import "./fnp";
+import "./ukaat3";
+import "./faaamp";

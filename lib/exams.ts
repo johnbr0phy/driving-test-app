@@ -40,7 +40,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -16454,6 +16454,243 @@ const ai200: ExamConfig = {
   },
 };
 // IDs: tests 64001-64004, sets 64001-64004 (fast build 2026-12-05).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const fnp: ExamConfig = {
+  id: "fnp",
+  stateCode: "FNP",
+  idBase: 64100,
+  slug: "/fnp",
+  landingPath: "/fnp-practice-test",
+  name: "FNP Family Nurse Practitioner Practice Test",
+  shortName: "FNP",
+  examLabel: "FNP certification exam",
+  fullName: "NPCB Family Nurse Practitioner (FNP-C) certification exam",
+  questionIdPrefix: "FNP-",
+  icon: "stethoscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NPCB (formerly AANPCB) Family Nurse Practitioner Candidate Handbook, updated 06/2026, Appendix A
+  // FNP Examination Blueprint (fetched 2026-12-06): 150 multiple-choice questions, 135 scored and 15
+  // pretest, 3 hours. Domain I Practice: Assess 43, Diagnose 36, Plan 36, Evaluate 20 of 135. Scaled
+  // to 50 by largest remainder (15.93, 13.33, 13.33, 7.41): Assess 16, Diagnose 13, Plan 13,
+  // Evaluate 8. Assess is split by its three task statements into history and developmental
+  // assessment 5, physical examination 5 and screening and diagnostic tests 6; Diagnose into adults
+  // 8 and children 5 (Domain II puts 18 of 135 items on newborn to child and 12 on adolescents);
+  // Plan into prescribing and treatment 8 and education, prevention and referral 5; Evaluate 8. NPCB
+  // reports scaled pass/fail with no percentage; 70 is Tigertest's practice marker.
+  blueprint: {
+    fnpHistory: 5,
+    fnpExam: 5,
+    fnpTests: 6,
+    fnpDxAdult: 8,
+    fnpDxChild: 5,
+    fnpRx: 8,
+    fnpEducation: 5,
+    fnpEvaluate: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64101, name: "History & Physical Exam", categories: ["fnpHistory", "fnpExam"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 64102, name: "Diagnostic Tests & Adult Diagnosis", categories: ["fnpTests", "fnpDxAdult"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 64103, name: "Pediatric Diagnosis & Prescribing", categories: ["fnpDxChild", "fnpRx"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 4, id: 64104, name: "Education & Evaluation", categories: ["fnpEducation", "fnpEvaluate"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    fnpHistory: "History & Developmental Assessment",
+    fnpExam: "Physical Examination",
+    fnpTests: "Screening & Diagnostic Tests",
+    fnpDxAdult: "Diagnosis in Adults",
+    fnpDxChild: "Diagnosis in Children",
+    fnpRx: "Prescribing & Treatment",
+    fnpEducation: "Education, Prevention & Referral",
+    fnpEvaluate: "Evaluation & Follow-up",
+  },
+  copy: {
+    guestPrompt: "to save your FNP progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the four practice domains of the NPCB FNP blueprint, Assess, Diagnose, Plan and Evaluate, across every age from newborn to older adult. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the FNP blueprint's proportions, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with History & Physical Exam.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your FNP certification exam.",
+    ],
+    sourceLine: "Based on the NPCB FNP Examination Blueprint, USPSTF, CDC, ADA and ACC/AHA guidance. Original questions; follow current guidelines and your state's scope of practice.",
+    analyticsKey: "fnp",
+  },
+};
+// IDs: tests 64101-64104, sets 64101-64104 (fast build 2026-12-06).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ukaat3: ExamConfig = {
+  id: "ukaat3",
+  stateCode: "UKAAT3",
+  idBase: 64200,
+  slug: "/aat-level-3",
+  landingPath: "/aat-level-3-practice-test",
+  name: "AAT Level 3 Practice Test",
+  shortName: "AAT Level 3",
+  examLabel: "AAT Level 3 Diploma in Accounting",
+  fullName: "AAT Level 3 Diploma in Accounting (Q2022, formerly the Advanced Diploma in Accounting)",
+  questionIdPrefix: "UKAAT3-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // AAT Level 3 Diploma in Accounting (Q2022, 603/6337/X) qualification specification v5.13, 23
+  // September 2026 (checked 2026-12-06). Four computer-based unit assessments, 70% pass mark on
+  // each. Unit weights in the grade: Business Awareness 15%, Financial Accounting: Preparing
+  // Financial Statements 40%, Management Accounting Techniques 30%, Tax Processes for Businesses
+  // 15%, so 7.5, 20, 15 and 7.5 of 50; the half-question tie went to Tax Processes (fully computer
+  // marked, all of it fits four-option items) over Business Awareness (part written answers): 7, 20,
+  // 15, 8. Within units by learning outcome weight: FAPS LO1+LO2 15% = 3, LO3+LO4 20% = 4, LO5 10% =
+  // 2, LO6+LO7 35% = 7, LO8+LO9 20% = 4; MATS LO1+LO2 25% = 4, LO3 20% = 3, LO4 15% = 2, LO5 15% =
+  // 2, LO6+LO7 25% = 4; TPFB LO1 25% = 2, LO2+LO3 50% = 4, LO4+LO5 25% = 2; BA LO1 25% = 2, LO2 20%
+  // = 1, LO3 20% = 2, LO4+LO5 35% = 2. Pools 4x per test. AAT does not publish question counts per
+  // assessment.
+  blueprint: {
+    ukaat3Principles: 3,
+    ukaat3NonCurrent: 4,
+    ukaat3Adjustments: 2,
+    ukaat3FinalAccounts: 7,
+    ukaat3Incomplete: 4,
+    ukaat3Costing: 4,
+    ukaat3Overheads: 3,
+    ukaat3Variances: 2,
+    ukaat3Spreadsheets: 2,
+    ukaat3Decisions: 4,
+    ukaat3VatRules: 2,
+    ukaat3VatCalc: 4,
+    ukaat3Payroll: 2,
+    ukaat3Business: 2,
+    ukaat3Environment: 1,
+    ukaat3Ethics: 2,
+    ukaat3Technology: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64201, name: "Principles, Assets & Adjustments", categories: ["ukaat3Principles", "ukaat3NonCurrent", "ukaat3Adjustments"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 64202, name: "Final Accounts & Incomplete Records", categories: ["ukaat3FinalAccounts", "ukaat3Incomplete"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 64203, name: "Costing, Overheads & Variances", categories: ["ukaat3Costing", "ukaat3Overheads", "ukaat3Variances"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 64204, name: "Spreadsheets, Break-even & Cash", categories: ["ukaat3Spreadsheets", "ukaat3Decisions"], size: 24, weightLabel: "6 of 50 test questions" },
+    { setNumber: 5, id: 64205, name: "VAT & Payroll", categories: ["ukaat3VatRules", "ukaat3VatCalc", "ukaat3Payroll"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 6, id: 64206, name: "Business Awareness", categories: ["ukaat3Business", "ukaat3Environment", "ukaat3Ethics", "ukaat3Technology"], size: 28, weightLabel: "7 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ukaat3Principles: "Accounting Principles & Double Entry",
+    ukaat3NonCurrent: "Non-current Assets & Depreciation",
+    ukaat3Adjustments: "Period-end Adjustments",
+    ukaat3FinalAccounts: "Trial Balance & Final Accounts",
+    ukaat3Incomplete: "Ratios & Incomplete Records",
+    ukaat3Costing: "Costing Methods & Inventory Control",
+    ukaat3Overheads: "Overheads & Activity-based Costing",
+    ukaat3Variances: "Budgets & Variances",
+    ukaat3Spreadsheets: "Spreadsheet Techniques",
+    ukaat3Decisions: "Break-even, Decisions & Cash",
+    ukaat3VatRules: "VAT Registration, Schemes & Penalties",
+    ukaat3VatCalc: "VAT Calculations & Returns",
+    ukaat3Payroll: "Payroll & Reporting",
+    ukaat3Business: "Business Types, Governance & Risk",
+    ukaat3Environment: "Business Environment & Sustainability",
+    ukaat3Ethics: "Ethics & Money Laundering",
+    ukaat3Technology: "Technology, Data & Communication",
+  },
+  copy: {
+    guestPrompt: "to save your AAT Level 3 progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Six sets that follow the four AAT Level 3 units, from final accounts and partnerships to costing, VAT, payroll and business ethics. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions weighted like the four units, 70% to pass",
+    heroSubs: [
+      "Six training sets, four practice tests. Start with Principles, Assets & Adjustments.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your AAT Level 3 assessments.",
+    ],
+    sourceLine: "Based on AAT's Level 3 Diploma in Accounting qualification specification and current HMRC VAT and payroll guidance. Original questions; not affiliated with AAT.",
+    analyticsKey: "ukaat3",
+  },
+};
+// IDs: tests 64201-64204, sets 64201-64206 (fast build 2026-12-06).
+// Dashboard: 6 sets + 4 tests = 10 steps.
+
+const faaamp: ExamConfig = {
+  id: "faaamp",
+  stateCode: "FAAAMP",
+  idBase: 64300,
+  slug: "/faa-mechanic-powerplant",
+  landingPath: "/faa-mechanic-powerplant-practice-test",
+  name: "FAA Aviation Mechanic Powerplant Practice Test",
+  shortName: "FAA Powerplant",
+  examLabel: "AMP knowledge test",
+  fullName: "FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test",
+  questionIdPrefix: "FAAAMP-",
+  icon: "plane",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // FAA-G-ACS-1 companion guide (Change 1, January 2023), Chapter 3 Powerplant 100-question test
+  // blueprint, checked 2026-12-06: Reciprocating Engines 5-15%, Engine Electrical Systems 5-15%, the
+  // other 11 knowledge areas 5-10% each. Midpoints (10, 10, 7.5 x 11) scaled to 50 by largest
+  // remainder: Reciprocating 5, Electrical 5, then 4 or 3 each; ties among the 7.5% areas broken by
+  // the number of FAA-S-ACS-1 Area III knowledge elements (Fuel 16, Turbine 11, Instruments 11,
+  // Induction 10, Propellers 10, Ignition 9, Inspection 8 get 4; Turbine Air 8, Lubrication 7, Fire
+  // 5, Exhaust 4 get 3).
+  blueprint: {
+    faaampRecip: 5,
+    faaampTurbine: 4,
+    faaampInspection: 4,
+    faaampInstruments: 4,
+    faaampFire: 3,
+    faaampElectrical: 5,
+    faaampLube: 3,
+    faaampIgnition: 4,
+    faaampFuel: 4,
+    faaampInduction: 4,
+    faaampTurbineAir: 3,
+    faaampExhaust: 3,
+    faaampProp: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64301, name: "Piston & Turbine Engines, Inspection", categories: ["faaampRecip", "faaampTurbine", "faaampInspection"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 64302, name: "Instruments, Fire Protection & Electrical", categories: ["faaampInstruments", "faaampFire", "faaampElectrical"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 64303, name: "Lubrication, Ignition & Fuel", categories: ["faaampLube", "faaampIgnition", "faaampFuel"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 64304, name: "Air Systems, Exhaust & Propellers", categories: ["faaampInduction", "faaampTurbineAir", "faaampExhaust", "faaampProp"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    faaampRecip: "Reciprocating Engines",
+    faaampTurbine: "Turbine Engines",
+    faaampInspection: "Engine Inspection",
+    faaampInstruments: "Engine Instrument Systems",
+    faaampFire: "Engine Fire Protection Systems",
+    faaampElectrical: "Engine Electrical Systems",
+    faaampLube: "Engine Lubrication Systems",
+    faaampIgnition: "Ignition and Starting Systems",
+    faaampFuel: "Engine Fuel and Fuel Metering",
+    faaampInduction: "Induction and Cooling Systems",
+    faaampTurbineAir: "Turbine Engine Air Systems",
+    faaampExhaust: "Exhaust and Reverser Systems",
+    faaampProp: "Propellers",
+  },
+  copy: {
+    guestPrompt: "to save your FAA Powerplant progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the 13 Powerplant subject areas of the FAA mechanic ACS, from piston and turbine engines and inspections to fuel metering, ignition, exhaust and propellers. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the AMP blueprint's proportions, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Piston & Turbine Engines, Inspection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your FAA Powerplant knowledge test.",
+    ],
+    sourceLine: "Based on the FAA mechanic ACS (FAA-S-ACS-1), its companion guide and the Aviation Maintenance Technician Handbook - Powerplant. Original questions; always follow the manufacturer's data for the engine in front of you.",
+    analyticsKey: "faaamp",
+  },
+};
+// IDs: tests 64301-64304, sets 64301-64304 (fast build 2026-12-06).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const htl: ExamConfig = {
@@ -35908,7 +36145,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

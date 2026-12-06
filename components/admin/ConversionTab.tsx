@@ -5,6 +5,7 @@ import {
   CARD, ROW, STICKY_COL, ShowAllButton, TabError, TabHeader, TabLoading, TableScroll, fmtUpdated, useAdminFetch, useTopN,
 } from "@/components/admin/AdminTabParts";
 import { PeriodBarsCard, signupBars, type SignupUnit } from "@/components/admin/PeriodBars";
+import { GiftsCard } from "@/components/admin/GiftsCard";
 import type { ConversionPayload } from "@/lib/server/conversion";
 
 // The Conversion tab on /admin, from /api/admin/conversion
@@ -321,6 +322,7 @@ export function ConversionView({ data, onRefresh, refreshing, updating }: {
         </p>
       </div>
 
+      <GiftsCard />
     </>
   );
 }

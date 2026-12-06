@@ -28,6 +28,7 @@ const FEATURE_LABELS: Record<string, string> = {
   results_page: "Results page",
   test_hub: "Test hub",
   drill: "Missed-question drill",
+  gift: "Gift purchase (/gift)",
 };
 
 /** A readable name for a checkout location. */

@@ -24,7 +24,9 @@ test('creation offers only the two assistant setup paths and keeps owner editing
   assert.match(edit, /<QuizEditor/);
   assert.match(edit, /mode="edit"/);
   const footer = readFileSync('components/Footer.tsx', 'utf8');
-  assert.match(footer, /<Link href="\/create"[^>]*>\s*\{t\("footer\.makeAQuiz"\)\}/);
+  // Dec 2026: "Send a gift" took the footer slot of "Make a quiz" (John).
+  assert.match(footer, /<Link href="\/gift"[^>]*>\s*\{t\("footer\.sendAGift"\)\}/);
+  assert.doesNotMatch(footer, /footer\.makeAQuiz/);
 });
 
 test('product help and email no longer offer the assistant copy/paste round trip', () => {

@@ -106,7 +106,7 @@ export default function PrivacyPage() {
                 name, your name, your note, the delivery date and your time zone so we can email them the gift on
                 that day, and your email (from Stripe) for your receipt. We use the recipient&apos;s address only for
                 the gift email, never for marketing. When the recipient claims the gift we record which account it
-                went to. If you received a gift and don&apos;t want it, ignore the email or ask us to delete it.
+                went to. If you received a gift and don&apos;t want it, ignore the email or ask us to delete it. If you agreed to emails from Tigertest, we may tell you before a gift season in your country (Christmas, Diwali, Eid and others) that you can send Premium as a gift; we use the country you picked on Tigertest, or the country of the test you study, to choose which.
               </li>
               <li>
                 <strong>AI assistants:</strong> if you connect Claude, ChatGPT or another assistant, the sign-in link

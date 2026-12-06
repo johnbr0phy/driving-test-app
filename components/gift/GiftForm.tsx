@@ -7,10 +7,11 @@
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { Check, ChevronDown } from "lucide-react";
 import { useSearchParams } from "next/navigation";
 import { auth } from "@/lib/firebase";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
-import { getSiteTigerAsset } from "@/lib/tigerAssets";
+import { giftTigerSrc } from "@/lib/giftOccasions";
 import { GIFT_MAX_DAYS_AHEAD, GIFT_MESSAGE_MAX, GIFT_NAME_MAX, isGiftEmail, localSendAt } from "@/lib/gift";
 
 const field = "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2.5 text-base text-gray-900 dark:text-gray-50 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400";
@@ -18,26 +19,54 @@ const label = "block text-sm font-semibold text-gray-800 dark:text-gray-100 mb-1
 
 const isoDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
-/** Christmas Day, while it is still ahead this year; else nothing preset. */
-function holidayDefault(now: Date): string | null {
-  const xmas = new Date(now.getFullYear(), 11, 25);
-  return now < xmas ? isoDay(xmas) : null;
+// What a Premium gift opens, in the paywall's terms (lib/examPaywallCopy.ts,
+// docs/claude/premium.md). Update both together.
+const GIFT_UNLOCKS = [
+  "The later training sets and practice tests on every exam",
+  "Timed mock exams, where a test has them",
+  "Full stats: accuracy on every question and what they keep getting wrong",
+  "Full access to all exams (600+), from permit tests to licenses and certifications",
+  "One payment, theirs to keep. No subscription.",
+];
+
+export interface OccasionOption {
+  id: string;
+  name: string;
+  /** Next date (YYYY-MM-DD) for a dated occasion, else null. */
+  date: string | null;
 }
 
-export function GiftForm() {
+export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }: {
+  occasions: OccasionOption[];
+  initialOccasion: string | null;
+  initialDay: string | null;
+  /** "for Diwali": the headline's ending when an occasion is suggested. */
+  headlineFor: string | null;
+}) {
   const params = useSearchParams();
   const price = usePremiumPrice();
   const now = useMemo(() => new Date(), []);
   const minDay = isoDay(now);
   const maxDay = isoDay(new Date(now.getTime() + GIFT_MAX_DAYS_AHEAD * 86400000));
-  const xmas = holidayDefault(now);
+  const preset = initialDay && initialDay >= minDay && initialDay <= maxDay ? initialDay : null;
 
   const [recipientEmail, setRecipientEmail] = useState("");
   const [recipientName, setRecipientName] = useState("");
   const [fromName, setFromName] = useState("");
   const [message, setMessage] = useState("");
-  const [when, setWhen] = useState<"now" | "date">(xmas ? "date" : "now");
-  const [day, setDay] = useState(xmas ?? minDay);
+  const [occasion, setOccasion] = useState<string>(initialOccasion ?? "");
+  const [when, setWhen] = useState<"now" | "date">(preset ? "date" : "now");
+  const [day, setDay] = useState(preset ?? minDay);
+
+  // Picking a dated occasion moves the delivery day to it.
+  const pickOccasion = (id: string) => {
+    setOccasion(id);
+    const d = occasions.find((o) => o.id === id)?.date;
+    if (d && d >= minDay && d <= maxDay) {
+      setDay(d);
+      setWhen("date");
+    }
+  };
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -48,13 +77,13 @@ export function GiftForm() {
   if (params.get("sent")) {
     return (
       <div className="text-center">
-        <Image src={getSiteTigerAsset(2)} alt="Happy Tigertest tiger" width={112} height={112} className="mx-auto" priority />
+        <Image src={giftTigerSrc(params.get("occasion"))} alt="Tigertest tiger holding a gift" width={160} height={160} className="mx-auto" priority />
         <h1 className="mt-4 text-3xl font-bold text-gray-900 dark:text-gray-50">Thank you! Your gift is paid for.</h1>
         <p className="mt-4 text-gray-700 dark:text-gray-200 leading-relaxed">
           {params.get("sent") === "now"
             ? "We're emailing the gift to them now, with your note and a button to claim it."
             : "We'll email the gift to them at about 8am on the day you picked, with your note and a button to claim it."}{" "}
-          We&apos;ve also emailed you a receipt with a copy of the gift link, in case you&apos;d rather hand it over yourself.
+          We&apos;ve also emailed you a receipt with the gift code, in case you&apos;d rather hand it over yourself.
         </p>
         <Link href="/" className="mt-6 inline-block font-semibold text-orange-600 dark:text-orange-400 hover:underline">
           Back to Tigertest
@@ -78,7 +107,7 @@ export function GiftForm() {
         method: "POST",
         headers: { "Content-Type": "application/json", ...(token && { Authorization: `Bearer ${token}` }) },
         body: JSON.stringify({
-          recipientEmail, recipientName, fromName, message,
+          occasion: occasion || null, recipientEmail, recipientName, fromName, message,
           sendNow: when === "now", sendAt,
           timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
         }),
@@ -99,12 +128,25 @@ export function GiftForm() {
   return (
     <>
       <div className="text-center">
-        <Image src={getSiteTigerAsset(1)} alt="Tigertest tiger" width={96} height={96} className="mx-auto" priority />
-        <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-50">Give Tigertest Premium</h1>
+        <Image src={giftTigerSrc(occasion)} alt="Tigertest tiger holding a gift" width={160} height={160} className="mx-auto" priority />
+        <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-50">
+          Give Tigertest Premium{headlineFor ? ` ${headlineFor}` : ""}
+        </h1>
         <p className="mt-3 text-gray-700 dark:text-gray-200 leading-relaxed">
-          Studying for a permit test, a license or a certification? Premium adds the extra practice tests, training sets and full stats on
-          every test on Tigertest. One-time, no subscription.
+          Give someone you care about extra help getting ready for the exam they&apos;re studying for.
         </p>
+      </div>
+
+      <div className="mt-6 rounded-xl border border-orange-200 dark:border-orange-900/60 bg-orange-50/60 dark:bg-orange-950/20 px-5 py-4">
+        <h2 className="text-sm font-bold uppercase tracking-wide text-orange-700 dark:text-orange-300">What Premium unlocks</h2>
+        <ul className="mt-3 space-y-2">
+          {GIFT_UNLOCKS.map((u) => (
+            <li key={u} className="flex gap-2.5 text-gray-800 dark:text-gray-100">
+              <Check aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-orange-500" />
+              <span>{u}</span>
+            </li>
+          ))}
+        </ul>
       </div>
 
       <form onSubmit={submit} className="mt-8 space-y-5" noValidate>
@@ -122,6 +164,18 @@ export function GiftForm() {
             <label htmlFor="gift-from" className={label}>From</label>
             <input id="gift-from" autoComplete="name" className={field} maxLength={GIFT_NAME_MAX} value={fromName}
               onChange={(e) => setFromName(e.target.value)} placeholder="Your name" required />
+          </div>
+        </div>
+        <div>
+          <label htmlFor="gift-occasion" className={label}>Occasion <span className="font-normal text-gray-500">(optional)</span></label>
+          <div className="relative">
+            <select id="gift-occasion" className={`${field} appearance-none pr-10`} value={occasion} onChange={(e) => pickOccasion(e.target.value)}>
+              <option value="">No particular occasion</option>
+              {occasions.map((o) => (
+                <option key={o.id} value={o.id}>{o.name}</option>
+              ))}
+            </select>
+            <ChevronDown aria-hidden className="pointer-events-none absolute right-3 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-500 dark:text-gray-400" />
           </div>
         </div>
         <div>
@@ -158,7 +212,7 @@ export function GiftForm() {
           {busy ? "Opening checkout…" : `Buy the gift · ${price}`}
         </button>
         <p className="text-center text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-          Secure checkout with Stripe. You don&apos;t need an account. We email you a receipt with a copy of the gift link.
+          Secure checkout with Stripe. You don&apos;t need an account. We email you a receipt with the gift code.
           If they already have Premium, they can turn it down and we refund you.
         </p>
       </form>

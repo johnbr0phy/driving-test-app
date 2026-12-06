@@ -55,6 +55,7 @@ export const pl: TranslationKeys = {
     quoteIfPass: "cytat na stronę główną, gdy zdasz!",
     makeAQuiz: "Utwórz quiz",
     forTeachers: "Dla nauczycieli",
+    sendAGift: "Wyślij prezent",
     privacyPolicy: "Polityka prywatności",
     about: "O nas",
   },

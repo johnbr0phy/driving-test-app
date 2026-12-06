@@ -56,6 +56,7 @@ export const ro: TranslationKeys = {
     quoteIfPass: "un citat pentru prima pagină dacă iei examenul!",
     makeAQuiz: "Creează un quiz",
     forTeachers: "Pentru profesori",
+    sendAGift: "Trimite un cadou",
     privacyPolicy: "Politica de confidențialitate",
     about: "Despre noi",
   },

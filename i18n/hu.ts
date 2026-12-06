@@ -56,6 +56,7 @@ export const hu: TranslationKeys = {
     quoteIfPass: "egy idézetet a kezdőlapra, ha sikerül a vizsgád!",
     makeAQuiz: "Kvíz készítése",
     forTeachers: "Tanároknak",
+    sendAGift: "Ajándék küldése",
     privacyPolicy: "Adatvédelmi tájékoztató",
     about: "Rólunk",
   },

@@ -49,6 +49,7 @@ export const nb: TranslationKeys = {
     quoteIfPass: "et sitat til forsiden hvis du består!",
     makeAQuiz: "Lag en quiz",
     forTeachers: "For lærere",
+    sendAGift: "Send en gave",
     privacyPolicy: "Personvern",
     about: "Om oss",
   },

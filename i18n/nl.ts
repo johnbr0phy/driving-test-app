@@ -55,6 +55,7 @@ export const nl: TranslationKeys = {
     quoteIfPass: "een quote voor de homepage als je slaagt!",
     makeAQuiz: "Maak een quiz",
     forTeachers: "Voor docenten",
+    sendAGift: "Stuur een cadeau",
     privacyPolicy: "Privacybeleid",
     about: "Over ons",
   },

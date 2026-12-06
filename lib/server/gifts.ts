@@ -66,6 +66,7 @@ function emailContent(g: GiftRecord): GiftEmailContent {
     recipientName: g.recipientName,
     recipientEmail: g.recipientEmail,
     message: g.message,
+    occasion: g.occasion ?? null,
     claimUrl: giftClaimUrl(SITE_URL, g.code),
     code: g.code,
     sendDateLabel: g.sendNow ? null : giftDateLabel(g.sendAt, g.timeZone ?? undefined),
@@ -181,6 +182,7 @@ export async function giftPreview(code: string) {
     fromName: gift.fromName,
     recipientName: gift.recipientName,
     message: gift.message,
+    occasion: gift.occasion ?? null,
   };
 }
 

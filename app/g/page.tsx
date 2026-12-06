@@ -13,13 +13,14 @@ import { useAuth } from "@/contexts/AuthContext";
 import { auth } from "@/lib/firebase";
 import { getSiteTigerAsset } from "@/lib/tigerAssets";
 import { formatGiftCode, normalizeGiftCode, parseGiftHash } from "@/lib/gift";
+import { giftOccasion, giftTigerSrc } from "@/lib/giftOccasions";
 
 const STORE_KEY = "tt-gift-claim";
 const btn = "inline-flex w-full items-center justify-center rounded-full px-6 py-3.5 text-lg font-bold transition-colors disabled:opacity-60";
 const primary = `${btn} bg-orange-500 hover:bg-orange-600 text-white shadow-sm`;
 const secondary = `${btn} border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-gray-50 hover:bg-gray-50 dark:hover:bg-gray-800`;
 
-type Preview = { status: string; fromName: string; recipientName: string; message: string };
+type Preview = { status: string; fromName: string; recipientName: string; message: string; occasion: string | null };
 type Outcome = "claimed" | "already_yours" | "already_premium" | "claimed_by_other" | "refunded" | "not_found" | "error";
 
 function readCode(): string | null {
@@ -105,7 +106,11 @@ export default function ClaimGiftPage() {
   const from = preview?.fromName ?? "Someone";
   const shell = (body: React.ReactNode, expression: 1 | 2 | 4 = 1) => (
     <main className="mx-auto w-full max-w-md px-4 py-10 sm:py-14 text-center">
-      <Image src={getSiteTigerAsset(expression)} alt="Tigertest tiger" width={104} height={104} className="mx-auto" priority />
+      {preview && expression === 1 ? (
+        <Image src={giftTigerSrc(preview.occasion)} alt="Tigertest tiger holding a gift" width={160} height={160} className="mx-auto" priority />
+      ) : (
+        <Image src={getSiteTigerAsset(expression)} alt="Tigertest tiger" width={104} height={104} className="mx-auto" priority />
+      )}
       {body}
     </main>
   );
@@ -182,9 +187,11 @@ export default function ClaimGiftPage() {
   }
 
   return shell(<>
-    <h1 className={h1}>{preview.recipientName ? `${preview.recipientName}, you've got a gift!` : "You've got a gift!"}</h1>
+    <h1 className={h1}>{giftOccasion(preview.occasion)?.greeting
+      ? `${giftOccasion(preview.occasion)!.greeting}${preview.recipientName ? `, ${preview.recipientName}` : ""}!`
+      : preview.recipientName ? `${preview.recipientName}, you've got a gift!` : "You've got a gift!"}</h1>
     <p className={para}>
-      <strong>{from}</strong> gave you Tigertest Premium: extra practice tests, training sets and full stats on every test on Tigertest. One-time, no subscription.
+      <strong>{from}</strong> gave you Tigertest Premium{giftOccasion(preview.occasion) ? ` ${giftOccasion(preview.occasion)!.forLabel}` : ""}: extra practice tests, training sets and full stats on every test on Tigertest. One-time, no subscription.
     </p>
     {preview.message && (
       <blockquote className="mt-5 rounded-xl border-l-4 border-orange-400 bg-orange-50 dark:bg-orange-950/40 px-4 py-3 text-left italic text-gray-800 dark:text-gray-100 whitespace-pre-line">

@@ -52,6 +52,7 @@ export const en = {
     quoteIfPass: "a quote for the homepage if you pass!",
     makeAQuiz: "Make a quiz",
     forTeachers: "For Teachers",
+    sendAGift: "Send a gift",
     privacyPolicy: "Privacy Policy",
     about: "About",
   },

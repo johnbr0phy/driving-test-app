@@ -165,8 +165,8 @@ export function Footer() {
             <CountrySwitcher />
             {showLanguageToggle && <LanguageSwitcher />}
             <ThemeToggle className="h-7 w-7" />
-            <Link href="/create" className={link}>
-              {t("footer.makeAQuiz")}
+            <Link href="/gift" className={link}>
+              {t("footer.sendAGift")}
             </Link>
             <Link href="/teach" className={link}>
               {t("footer.forTeachers")}

@@ -1,0 +1,58 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s)
+_s.loader.exec_module(_m)
+T = _m.T
+
+Q = [
+("A systematic sample of 50 from 2,000 numbered invoices starts with number 17. Which invoice is next?",
+ "Invoice 57", ["Invoice 67", "Invoice 34", "Invoice 42"],
+ "The interval is 2,000 / 50 = 40, so the next invoice is 17 + 40 = 57. Invoice 67 comes from using the sample size as the interval.", T("F022")),
+("A firm has 600 office and 400 factory staff. How many factory staff belong in a stratified sample of 80?",
+ "32", ["40", "48", "20"],
+ "Factory staff are 400 / 1,000 = 40% of the population, so they supply 40% x 80 = 32 people. A split of 40 each would ignore the size of the groups.", T("F023")),
+("Six of 90 shops are picked at random and every employee in them is surveyed. Which sampling method is this?",
+ "Cluster sampling", ["Stratified sampling", "Systematic sampling", "Quota sampling"],
+ "Whole groups are chosen at random and everyone in them is included. Stratified sampling would take some employees from all 90 shops.", T("F024")),
+("Why can the sampling error of a quota sample not be estimated?",
+ "Interviewers choose who is included", ["The sample size is set in advance", "Every group is sampled in proportion", "Its starting point is picked at random"],
+ "The interviewer's choice means the sample is not random, and sampling error can be estimated only for random samples.", T("F025")),
+("Every seventh day is sampled from a list of a year's daily sales. Why may the sample be biased?",
+ "It contains only one weekday", ["It has no sampling frame", "It leaves the choice to interviewers", "It takes whole weeks at a time"],
+ "The list repeats every seven days, which matches the sampling interval, so the same weekday is picked each time. There is a sampling frame: the list of dates.", T("F027")),
+("Which of these is ordinal data?",
+ "Service rated poor, fair or good", ["Payment methods used by customers", "Number of invoices sent each day", "Time taken to serve each customer"],
+ "Ratings are categories with a natural order. Payment methods have no order, so they are nominal data.", T("F030")),
+("A call centre records four figures. Which one is continuous data?",
+ "Length of each call", ["Calls answered each hour", "Staff working on each shift", "Complaints made each week"],
+ "Time is measured and can take any value, so it is continuous. Calls, staff and complaints are counted, so they are discrete.", T("F031")),
+("Weekly sales of product A have a mean of 400 and a standard deviation of 60. For product B the figures are 900 and 108. Which product's sales vary more, relative to the mean?",
+ "A, because 15% is more than 12%", ["B, because 108 is more than 60", "B, because 12% is less than 15%", "A, because 60 is less than 108"],
+ "The coefficient of variation is 60 / 400 = 15% for A and 108 / 900 = 12% for B. Comparing the standard deviations alone ignores the different means.", T("F032")),
+("The squared differences from the mean of 10 values add up to 360. What is their standard deviation?",
+ "6.0", ["36.0", "19.0", "3.6"],
+ "The variance is 360 / 10 = 36 and the standard deviation is its square root, 6. The 36 is the variance.", T("F033")),
+("A project has a 0.5 chance of a $20,000 profit, a 0.3 chance of a $12,000 profit and a 0.2 chance of a $5,000 loss. What is the expected value?",
+ "$12,600 profit", ["$14,600 profit", "$13,600 profit", "$9,000 profit"],
+ "0.5 x $20,000 + 0.3 x $12,000 - 0.2 x $5,000 = $12,600. Adding the loss instead of deducting it gives $14,600.", T("F034")),
+("A one-off contract has equal chances of a $100,000 profit and a $20,000 loss. What does its expected value of $40,000 show?",
+ "Average profit over many repeats", ["Most likely profit on the contract", "Lowest profit the contract can make", "Profit that will be made half the time"],
+ "An expected value is a long-run average. This contract can only make $100,000 or lose $20,000, so $40,000 will never actually occur.", T("F035")),
+("A normal distribution has a mean of 70. What are its median and mode?",
+ "Median 70 and mode 70", ["Median 70 and mode below 70", "Median above 70 and mode 70", "Median and mode both above 70"],
+ "A normal distribution is symmetrical, so the mean, median and mode are equal. They differ only in a skewed distribution.", T("F036")),
+("Delivery times are normally distributed with a mean of 30 minutes and a standard deviation of 4. About what share take between 26 and 34 minutes?",
+ "68%", ["95%", "50%", "34%"],
+ "26 and 34 are one standard deviation each side of the mean, which covers about 68% of values. About 95% lie within two, from 22 to 38 minutes.", T("F037")),
+("Weekly sales are normally distributed with a mean of 500 units and a standard deviation of 40. What is the z-score for sales of 450 units?",
+ "-1.25", ["+1.25", "-0.80", "-0.10"],
+ "The z-score is (450 - 500) / 40 = -1.25. It is negative because the value is below the mean.", T("F038")),
+("Spreadsheet cell C2 holds =B2*$F$1 and is copied down to C3. What formula does C3 hold?",
+ "=B3*$F$1", ["=B2*$F$1", "=B3*$F$2", "=B2*$F$2"],
+ "The relative reference B2 moves down a row to B3. The dollar signs make $F$1 absolute, so it does not change.", T("F039")),
+("Spreadsheet cell D5 holds =B$4. What does it become when copied one column to the right and one row down?",
+ "=C$4", ["=B$5", "=C$5", "=B$4"],
+ "In B$4 the dollar sign fixes the row only. The column moves from B to C and the row stays at 4.", T("F040")),
+]
+CHECKS = [(17 + 2000 // 50, 57), (80 * 400 / 1000, 32), (60 / 400, 0.15), (108 / 900, 0.12), ((360 / 10) ** 0.5, 6), (round(0.5 * 20000 + 0.3 * 12000 - 0.2 * 5000), 12600), ((450 - 500) / 40, -1.25)]

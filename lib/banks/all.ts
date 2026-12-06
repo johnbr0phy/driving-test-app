@@ -498,3 +498,4 @@ import "./ai200";
 import "./fnp";
 import "./ukaat3";
 import "./faaamp";
+import "./accama";

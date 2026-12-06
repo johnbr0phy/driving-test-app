@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  accama: {
+    answer:
+      "ACCA Management Accounting (MA) is a two-hour computer-based exam at the Applied Knowledge level of the ACCA Qualification, and the same paper is called FMA in Foundations in Accountancy. Section A has 35 objective test questions worth two marks each, Section B has three multi-task questions worth ten marks each, and the pass mark is 50%.",
+    rows: [
+      { label: "Section A", value: "35 objective test questions, 2 marks each" },
+      { label: "Section B", value: "3 multi-task questions, 10 marks each" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50%" },
+    ],
+    basedOn: "ACCA's MA/FMA syllabus and study guide for September 2026 to June 2027, checked December 2026",
+    source: { name: "ACCA: Management Accounting (MA/FMA) syllabus and study guide", url: "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma_fma_s26_j27_syllabus_and_study_guide.pdf" },
+  },
   faaamp: {
     answer:
       "The FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test is the Powerplant written test for the FAA mechanic certificate. It has 100 multiple-choice questions, two hours to answer them and a 70% passing score, and it covers the 13 Powerplant subject areas of the Aviation Mechanic ACS. After passing the written tests, applicants take an oral and a practical test.",

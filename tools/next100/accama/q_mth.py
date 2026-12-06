@@ -1,0 +1,58 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s)
+_s.loader.exec_module(_m)
+T = _m.T
+
+Q = [
+("A process costs $9,400 for an input of 1,000 kg. Normal loss is 10% and is sold as scrap for $4 a kg. What is the cost per kg of good output?",
+ "$10.00", ["$9.00", "$9.40", "$10.44"],
+ "Deduct the scrap value and divide by expected output: ($9,400 - $400) / 900 = $10. Forgetting the scrap value gives $10.44.", T("F104")),
+("Normal loss is 50 kg. Scrap sells for $2 a kg and good output costs $9 a kg. What is credited to the process account for the normal loss?",
+ "$100", ["$350", "$450", "Nil"],
+ "Normal loss is credited at scrap value only: 50 x $2 = $100. It carries no share of process cost.", T("F105")),
+("Input is 2,000 litres, normal loss is 5% and actual output is 1,850 litres. Good output costs $6 a litre and scrap sells for $1. At what value is the abnormal loss taken out of the process account?",
+ "$300", ["$50", "$250", "$900"],
+ "Expected output is 1,900 litres, so the abnormal loss is 50 litres, valued like good output at $6. The scrap value is dealt with later in the abnormal loss account.", T("F106")),
+("Process input is 500 kg, normal loss is 8% and actual output is 470 kg. What has arisen?",
+ "Abnormal gain of 10 kg", ["Abnormal loss of 10 kg", "Abnormal loss of 30 kg", "Abnormal gain of 30 kg"],
+ "Normal loss is 40 kg and the actual loss is only 30 kg, so there is an abnormal gain of 10 kg.", T("F107")),
+("Joint costs are $60,000. Output is 3,000 kg of X selling at $10 a kg and 2,000 kg of Y selling at $30 a kg. What is X's share by sales value?",
+ "$20,000", ["$15,000", "$30,000", "$36,000"],
+ "Sales values are $30,000 for X and $60,000 for Y, so X takes one third of $60,000. Sharing by weight would give X $36,000.", T("F108")),
+("Joint costs are shared by sales value at split-off. Which figure is then the same for every joint product?",
+ "Gross margin percentage", ["Cost per kilogram", "Gross profit per kilogram", "Total share of joint costs"],
+ "Each product's cost is the same proportion of its sales value, so the margins match. Sharing by weight gives every product the same cost per kilogram.", T("F109")),
+("A joint product sells for $25 a kg after further processing at $7 a kg. Its share of joint cost is $9 a kg. What is the net realisable value of 400 kg at split-off?",
+ "$7,200", ["$3,600", "$6,400", "$10,000"],
+ "Net realisable value is final sales value less further processing cost: 400 x ($25 - $7) = $7,200. Joint cost is not deducted.", T("F110")),
+("A joint product sells for $8 a kg at split-off, or $13 after processing that costs $4. Its joint cost is $6 a kg. How does further processing change profit?",
+ "It rises by $1 a kg", ["It falls by $5 a kg", "It rises by $3 a kg", "It falls by $1 a kg"],
+ "Extra revenue of $5 less extra cost of $4 gives a gain of $1 a kg. The joint cost is incurred either way, so it is ignored.", T("F111")),
+("Joint process costs are $50,000 and by-product income is $2,000. The two main products share joint costs 3:1 by weight. What is the larger share?",
+ "$36,000", ["$35,500", "$37,500", "$39,000"],
+ "By-product income is deducted before the costs are shared: ($50,000 - $2,000) x 3/4 = $36,000. Ignoring the income gives $37,500.", T("F112")),
+("Joint product B shows a loss of $5,000 after being charged $12,000 of joint costs. Total joint costs would not change. What happens to total profit if B is dropped?",
+ "It falls by $7,000", ["It rises by $5,000", "It falls by $12,000", "It rises by $7,000"],
+ "Before joint costs B earns $12,000 - $5,000 = $7,000, and this is lost. Its $12,000 of joint costs would be borne by the other products.", T("F113")),
+("A 50-seat bus carries an average of 30 passengers over 400 km for $2,400. What is the cost per passenger-kilometre?",
+ "$0.20", ["$0.12", "$6.00", "$80.00"],
+ "Passenger-kilometres are 30 x 400 = 12,000, so the cost is $2,400 / 12,000 = $0.20. Using the 50 seats gives $0.12.", T("F115")),
+("In activity-based costing, overheads have just been grouped into cost pools. What is the next step?",
+ "Find what drives each pool's cost", ["Work out a cost per driver unit", "Charge products for the drivers used", "Set one absorption rate per department"],
+ "A cost driver is identified for each pool, then a cost per driver unit is worked out and products are charged. One rate per department is traditional absorption costing.", T("F116")),
+("A factory moves from absorption costing to activity-based costing. Which products are most likely to show a higher unit cost?",
+ "Complex products made in low volumes", ["Simple products made in high volumes", "Products that use the most labour hours", "Products that use the most machine hours"],
+ "Traditional costing tends to undercharge complex low-volume products, because it spreads overhead on volume. Simple high-volume products usually become cheaper.", T("F117")),
+("Which cost driver would activity-based costing use for machine set-up costs?",
+ "Number of production runs", ["Number of labour hours", "Number of units made", "Number of hours machines run"],
+ "Each run needs a set-up, so the number of runs causes the cost. Labour or machine hours are the traditional absorption bases.", T("F118")),
+("Customers will pay $80 for a new product, and the company requires a profit of 25% of the price. Its estimated cost is $66. What is the target cost?",
+ "$60.00", ["$64.00", "$66.00", "$82.50"],
+ "Target cost is the price less the required profit: $80 - $20 = $60. The estimated cost must therefore be cut by $6.", T("F119")),
+("Which cost does life-cycle costing include in product cost, although conventional costing normally leaves it out?",
+ "Development before launch", ["Depreciation of factory plant", "Wages of assembly workers", "Components bought from suppliers"],
+ "Life-cycle costing adds design, development and end-of-life costs. The other three are production costs that conventional costing already includes.", T("F120")),
+]
+CHECKS = [((9400 - 400) / 900, 10), (round(9400 / 900, 2), 10.44), (50 * 2, 100), ((1900 - 1850) * 6, 300), (500 * 8 / 100 - 30, 10), (60000 * 30000 / 90000, 20000), (400 * (25 - 7), 7200), (13 - 8 - 4, 1), ((50000 - 2000) * 3 / 4, 36000), (12000 - 5000, 7000), (2400 / 12000, 0.2), (80 - 20, 60)]

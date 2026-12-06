@@ -242,6 +242,16 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    accamaInformation: "Management Information & Cost Classification",
+    accamaData: "Sampling, Data & Statistics",
+    accamaForecasting: "Forecasting, Regression & Index Numbers",
+    accamaMaterialsLabour: "Materials & Labour",
+    accamaOverheads: "Overheads, Absorption & Marginal Costing",
+    accamaMethods: "Costing Methods & ABC",
+    accamaBudgeting: "Budgeting & Budgetary Control",
+    accamaInvestment: "Investment Appraisal",
+    accamaVariances: "Standard Costing & Variances",
+    accamaPerformance: "Performance Measurement",
     faaampRecip: "Reciprocating Engines",
     faaampTurbine: "Turbine Engines",
     faaampInspection: "Engine Inspection",

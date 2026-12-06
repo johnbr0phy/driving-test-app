@@ -1,0 +1,58 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s)
+_s.loader.exec_module(_m)
+T = _m.T
+
+Q = [
+("$5,000 is invested for three years at 6% a year compound. What is its final value, to the nearest dollar?",
+ "$5,955", ["$5,618", "$5,900", "$6,312"],
+ "$5,000 x 1.06 to the power of 3 = $5,955. Simple interest would give $5,900.", T("F137")),
+("A credit card charges 2% interest a quarter. What is the effective annual rate?",
+ "8.24%", ["6.12%", "8.00%", "8.16%"],
+ "1.02 to the power of 4, minus 1, is 8.24%. Multiplying 2% by 4 gives the nominal rate of 8%, which ignores compounding.", T("F138")),
+("A conventional project's internal rate of return is 12%. What is its net present value at a discount rate of 9%?",
+ "Above zero", ["Below zero", "Exactly zero", "Equal to the outlay"],
+ "Net present value is zero at 12% and higher at any lower rate, so it is positive at 9% and the project is accepted.", T("F149")),
+("At a discount rate of 8%, what is the present value of $4,000 a year for ever, starting in one year?",
+ "$50,000", ["$32,000", "$46,296", "$54,000"],
+ "A perpetuity is worth the annual cash flow divided by the rate: $4,000 / 0.08 = $50,000. It would be $54,000 only if a payment were also made today.", T("F140")),
+("A $20,000 machine will bring in $6,000 a year for five years, starting in one year. The five-year annuity factor at 10% is 3.791. What is the net present value?",
+ "$2,746", ["$10,000", "$22,746", "-$1,370"],
+ "The inflows are worth $6,000 x 3.791 = $22,746, less the $20,000 outlay. Ignoring the time value of money gives $10,000.", T("F141")),
+("Four annual payments of $1,000 start today. Annuity factors at 10% are 2.487 for three years and 3.170 for four. What is the present value?",
+ "$3,487", ["$2,487", "$3,170", "$4,170"],
+ "The payment made today is worth $1,000 and the other three are worth $2,487. The four-year factor of 3.170 assumes that the first payment comes in one year.", T("F142")),
+("A project's annual profit is $18,000 after $7,000 of depreciation. Which annual cash flow is used in its net present value?",
+ "$25,000", ["$7,000", "$11,000", "$18,000"],
+ "Depreciation is not a cash flow, so it is added back: $18,000 + $7,000 = $25,000.", T("F143")),
+("A project needs a $70,000 machine and $8,000 of advertising now. $12,000 has already been spent on market research. Inflows have a present value of $95,000. What is the net present value?",
+ "$17,000", ["$5,000", "$13,000", "$25,000"],
+ "$95,000 - $70,000 - $8,000 = $17,000. The market research is a sunk cost, and deducting it would wrongly give $5,000.", T("F144")),
+("A project would be charged $15,000 a year of head office overheads. Total head office overheads would rise by only $4,000. Which amount goes into the project's cash flows?",
+ "$4,000", ["$11,000", "$15,000", "$19,000"],
+ "Only the increase caused by the project is relevant. The other $11,000 is an apportionment of costs that will be paid anyway.", T("F145")),
+("Why is interest on the loan that funds a project left out of its cash flows?",
+ "The discount rate already covers it", ["The interest is not paid in cash", "The interest is a sunk cost", "The loan is repaid after the project"],
+ "Discounting already allows for the cost of finance, so including the interest would count it twice. Interest is a cash payment, and it has not yet been spent.", T("F146")),
+("An unused machine cost $20,000, has a book value of $9,000 and could be sold for $5,000. It has no other use. What is the relevant cost of using it in a project?",
+ "$5,000", ["$4,000", "$9,000", "$20,000"],
+ "The cost is the sale proceeds given up. The original cost is sunk, and book value is an accounting figure, not a cash flow.", T("F147")),
+("A project's net present value is exactly zero at the 10% cost of capital. What does this mean?",
+ "It earns 10% and is acceptable", ["It earns nothing and is rejected", "It earns under 10% and is rejected", "It earns over 10% and is acceptable"],
+ "A net present value of zero means that the project earns exactly the required rate of return, so it is acceptable.", T("F148")),
+("A project's net present value is $6,000 at 10% and -$4,000 at 15%. What is its estimated internal rate of return?",
+ "13.0%", ["12.0%", "12.5%", "11.7%"],
+ "10% + $6,000 / ($6,000 + $4,000) x 5% = 13%. The midpoint of 12.5% ignores the size of the two values.", T("F150")),
+("Projects P and Q are mutually exclusive. P has an NPV of $40,000 and an IRR of 16%; Q has $52,000 and 14%. The cost of capital is 10%. Which is chosen?",
+ "Q, because its NPV is higher", ["P, because its IRR is higher", "Q, because its IRR is nearer to 10%", "Both, because both NPVs are positive"],
+ "When the two methods rank projects differently, the higher net present value is chosen. Only one of two mutually exclusive projects can go ahead.", T("F151")),
+("What weakness do simple payback and discounted payback share?",
+ "Both ignore later cash flows", ["Both ignore the time value of money", "Both use profit instead of cash", "Both ignore the size of the outlay"],
+ "Neither method counts cash flows after the payback point. Discounted payback does allow for the time value of money.", T("F152")),
+("An $8,000 outlay brings in $4,000 at the end of each of four years. Discount factors are 0.909, 0.826, 0.751 and 0.683. When does discounted payback occur?",
+ "During year 3", ["At the end of year 2", "During year 4", "Not within four years"],
+ "Discounted inflows total $6,940 after two years and $9,944 after three, so $8,000 is reached in year 3. Simple payback is two years.", T("F153")),
+]
+CHECKS = [(round(5000 * 1.06 ** 3), 5955), (round((1.02 ** 4 - 1) * 100, 2), 8.24), (round(4000 / 0.08), 50000), (round(6000 * 3.791 - 20000), 2746), (round(1000 + 2487), 3487), (95000 - 70000 - 8000, 17000), (10 + 6000 / 10000 * 5, 13), (round(4000 * (0.909 + 0.826)), 6940), (round(4000 * (0.909 + 0.826 + 0.751)), 9944)]

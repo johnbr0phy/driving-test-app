@@ -36,6 +36,10 @@ export default async function GiftPage({ searchParams }: { searchParams: Promise
   // The visitor's own seasons first, then the ones for any time of year.
   const options = GIFT_OCCASIONS.filter((o) => !o.markets.length || (region && o.markets.includes(region)) || o.id === linked?.id)
     .map((o) => ({ id: o.id, name: o.name, date: nextOccasionDate(o, today) }));
+  // In the US the season is "the holidays" more than Christmas (John, Dec 6 2026).
+  const headlineFor = suggestion?.occasion.id === "christmas" && region === "US"
+    ? "this holiday season"
+    : suggestion?.occasion.forLabel ?? null;
   return (
     <main className="mx-auto w-full max-w-xl px-4 py-8 sm:py-12">
       <Suspense>
@@ -43,7 +47,7 @@ export default async function GiftPage({ searchParams }: { searchParams: Promise
           occasions={options}
           initialOccasion={suggestion?.occasion.id ?? null}
           initialDay={suggestion?.date ?? null}
-          headlineFor={suggestion?.occasion.forLabel ?? null}
+          headlineFor={headlineFor}
         />
       </Suspense>
     </main>

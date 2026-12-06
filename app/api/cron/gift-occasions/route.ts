@@ -2,7 +2,7 @@
  * Cron: gift season campaign ("Give Tigertest Premium for Diwali")
  * Schedule: daily at 15:30 UTC (vercel.json)
  *
- * Before each market's gift season (lib/giftOccasions.ts: Christmas, Three
+ * Before each market's gift season (lib/giftOccasions.ts: the December holidays, Three
  * Kings' Day in Spain, Lunar New Year, Eid, Hari Raya, Diwali), tells people
  * in that market they can give Premium as a gift (/gift). The window opens
  * 14 days before the day and closes 4 days before it. Each person gets it
@@ -88,9 +88,8 @@ export async function GET(req: NextRequest) {
       const result = await processBatch({
         label: `gift-occasions:${occasion.id}`,
         emailKey: key,
-        // US readers get "this holiday season" for Christmas (occasionWording).
-        subject: (u) => giftSeasonSubject(occasionWording(occasion, marketOf(u)).forLabel),
-        template: (u) => giftSeasonEmail(u.voice, { id: occasion.id, dateLabel, ...occasionWording(occasion, marketOf(u)) }),
+        subject: giftSeasonSubject(occasionWording(occasion).forLabel),
+        template: (u) => giftSeasonEmail(u.voice, { id: occasion.id, dateLabel, ...occasionWording(occasion) }),
         users: audience.slice(0, budget),
         retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: Date.parse(`${date}T00:00:00Z`), campaignGate: "GIFT_CAMPAIGN" }),
         sender: JOHN_SENDER,

@@ -16,11 +16,11 @@ import type { Region } from "@/lib/region";
 
 export interface GiftOccasion {
   id: string;
-  /** "Christmas" */
+  /** "The holidays", "Diwali" */
   name: string;
-  /** "for Christmas", "for your birthday" */
+  /** "for the holidays", "for your birthday" */
   forLabel: string;
-  /** "Merry Christmas" */
+  /** "Happy holidays" */
   greeting: string | null;
   /** Markets whose gift season this is. Empty: offered everywhere, no campaign. */
   markets: Region[];
@@ -39,7 +39,10 @@ const NOT_CHRISTMAS: Region[] = ["IN", "MY", "AE", "SA", "PK", "ES"];
 
 export const GIFT_OCCASIONS: GiftOccasion[] = [
   {
-    id: "christmas", name: "Christmas", forLabel: "for Christmas", greeting: "Merry Christmas",
+    // Worded as "the holidays", not Christmas, in every market (John, Dec 6
+    // 2026): not everyone who gives a December gift celebrates Christmas.
+    // The id, dates, tiger and campaign key stay "christmas".
+    id: "christmas", name: "The holidays", forLabel: "for the holidays", greeting: "Happy holidays",
     markets: ALL.filter((r) => !NOT_CHRISTMAS.includes(r)), yearly: { month: 12, day: 25 },
   },
   {
@@ -138,13 +141,12 @@ export const giftTigerSrc = (id: unknown) => `/tigers/gift/${giftTigerId(id)}.we
 export const giftTigerEmailPath = (id: unknown) => `/email/gift/${giftTigerId(id)}.png`;
 
 /**
- * How an occasion is worded for a market. In the US the December season is
- * "the holidays" more than Christmas (John, Dec 6 2026): the /gift headline
- * and the season email say "this holiday season" there. The occasion itself,
- * its tiger and the gift a buyer sends stay Christmas.
+ * How an occasion is worded in the season email and the /gift headline: the
+ * December holidays read "this holiday season" with no date and a "HOLIDAY
+ * GIFTS" label; every other occasion uses its own name.
  */
-export function occasionWording(o: GiftOccasion, region: Region | null): { name: string; forLabel: string; greeting: string | null; holidays: boolean } {
-  if (o.id === "christmas" && region === "US") {
+export function occasionWording(o: GiftOccasion): { name: string; forLabel: string; greeting: string | null; holidays: boolean } {
+  if (o.id === "christmas") {
     return { name: "Holiday", forLabel: "this holiday season", greeting: "Happy holidays", holidays: true };
   }
   return { name: o.name, forLabel: o.forLabel, greeting: o.greeting, holidays: false };

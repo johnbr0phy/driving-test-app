@@ -881,7 +881,7 @@ export function giftRefundedEmail(c: Pick<GiftEmailContent, "recipientEmail">): 
 // Before a market's gift season (lib/giftOccasions.ts): Premium can be given
 // to someone else. Marketing mail: consent, unsubscribe link, from John.
 
-/** forLabel: "for Christmas", or "this holiday season" in the US. */
+/** forLabel: "this holiday season", "for Diwali". */
 export function giftSeasonSubject(forLabel: string): string {
   return `Give Tigertest Premium ${forLabel} 🎁`;
 }

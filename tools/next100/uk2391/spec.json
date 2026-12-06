@@ -1,0 +1,245 @@
+{
+  "id": "uk2391",
+  "stateCode": "UK2391",
+  "idBase": "auto",
+  "slug": "/inspection-and-testing-2391",
+  "landingPath": "/inspection-and-testing-2391-practice-test",
+  "bankFile": "data/uk-2391-inspection-testing-questions.json",
+  "sourcesDir": "tools/next100/uk2391",
+  "name": "City & Guilds 2391 Inspection and Testing Practice Test",
+  "shortName": "2391 Inspection and Testing",
+  "examLabel": "City & Guilds 2391-52 online test",
+  "fullName": "City & Guilds Level 3 Award in Initial and Periodic Inspection and Testing of Electrical Installations (2391-52)",
+  "questionIdPrefix": "UK2391-",
+  "icon": "hardhat",
+  "passPct": 75,
+  "blueprintComment": "City & Guilds 2391-52 Qualification Handbook v2.4 (April 2026), test specification for online test 2391-052 (fetched 2026-12-06): 60 questions, 120 minutes, open book, pass mark approximately 75%. Unit 502 outcomes: LO1 requirements 13, LO2 safety management 3, LO3 inspection 11, LO4 testing 33, LO5 practical 0. Scaled to 50 by largest remainder: LO1 10.83 to 11, LO2 2.5 to 3, LO3 9.17 to 9, LO4 27.5 to 27 (the 0.5 tie between LO2 and LO4 goes to LO2 so safe isolation is not a two-question topic). LO4 split by test group: instruments, safety of testing and test sequence 5, dead tests (continuity, insulation resistance, polarity) 8, earth fault loop impedance, prospective fault current and earth electrodes 7, RCDs and functional tests 7.",
+  "categories": [
+    {
+      "key": "uk2391Requirements",
+      "label": "Requirements, Certificates & Reports",
+      "perTest": 11,
+      "segment": "REQ"
+    },
+    {
+      "key": "uk2391Safety",
+      "label": "Safety & Safe Isolation",
+      "perTest": 3,
+      "segment": "SAF"
+    },
+    {
+      "key": "uk2391Inspection",
+      "label": "Inspection & Classification Codes",
+      "perTest": 9,
+      "segment": "INS"
+    },
+    {
+      "key": "uk2391Instruments",
+      "label": "Test Instruments & Test Sequence",
+      "perTest": 5,
+      "segment": "INT"
+    },
+    {
+      "key": "uk2391DeadTests",
+      "label": "Continuity, Insulation Resistance & Polarity",
+      "perTest": 8,
+      "segment": "DED"
+    },
+    {
+      "key": "uk2391LoopFault",
+      "label": "Loop Impedance, Fault Current & Earth Electrodes",
+      "perTest": 7,
+      "segment": "EFL"
+    },
+    {
+      "key": "uk2391RcdFunctional",
+      "label": "RCD & Functional Testing",
+      "perTest": 7,
+      "segment": "RCD"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Certificates, Reports & Safe Isolation",
+      "categories": [
+        "uk2391Requirements",
+        "uk2391Safety"
+      ]
+    },
+    {
+      "name": "Inspection & Classification Codes",
+      "categories": [
+        "uk2391Inspection"
+      ]
+    },
+    {
+      "name": "Instruments & Dead Tests",
+      "categories": [
+        "uk2391Instruments",
+        "uk2391DeadTests"
+      ]
+    },
+    {
+      "name": "Live Tests: Loop, Fault Current & RCDs",
+      "categories": [
+        "uk2391LoopFault",
+        "uk2391RcdFunctional"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your 2391 Inspection and Testing progress and track every question you miss",
+    "trainingSub": "Four sets that follow the City & Guilds 2391-52 unit: certificates and reports, safe isolation, inspection and coding, then the dead and live tests. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the 2391-052 test's proportions, about 75% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Certificates, Reports & Safe Isolation.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your 2391 online test."
+    ],
+    "sourceLine": "Based on the City & Guilds 2391-52 handbook test specification, BS 7671:2018+A4:2026 model forms, HSE GS38 and Electrical Safety First Best Practice Guides. Original questions."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 253,
+    "saturation": 100,
+    "lightness": 14,
+    "comment": "City & Guilds 2391 Inspection and Testing theme (UK): deep electric indigo, hue 253 (one of the few free slots on 2026-12-06)"
+  },
+  "mascot": "uk18ed",
+  "catalog": {
+    "blurb": "Practice for the City & Guilds 2391-52 online test on BS 7671:2018+A4:2026: EIC, MEIWC and EICR paperwork, safe isolation, C1, C2, C3 and FI coding, GS38 test equipment, continuity, insulation resistance, polarity, loop impedance, fault current, earth electrodes and RCD testing, weighted like the real 60-question open-book paper.",
+    "org": "City & Guilds 2391-52 · Unit 502 Initial and Periodic Inspection and Testing",
+    "group": "UK workplace and trade certificates",
+    "aliases": "2391 2391-52 2391-50 2391-51 2391-052 city and guilds 2391 c&g 2391 inspection and testing inspection & testing initial verification periodic inspection eicr electrical installation condition report electrical installation certificate minor works certificate i&t course electrician testing exam bs 7671 inspection testing guidance note 3 gn3 level 3 award inspection testing electrical installations uk",
+    "searchCases": [
+      [
+        "2391",
+        "UK"
+      ],
+      [
+        "inspection and testing",
+        "UK"
+      ],
+      [
+        "city and guilds 2391",
+        "UK"
+      ]
+    ],
+    "related": [
+      "uk18ed"
+    ]
+  },
+  "teacherLed": "a City & Guilds 2391 inspection and testing course",
+  "facts": {
+    "answer": "The City & Guilds 2391-52 Level 3 Award in Initial and Periodic Inspection and Testing of Electrical Installations is assessed by a practical assignment and an online multiple-choice test, 2391-052. The online test has 60 questions in 120 minutes, is open book and invigilated, and its pass mark is set at approximately 75%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "60 multiple choice (online test 2391-052)"
+      },
+      {
+        "label": "Time",
+        "value": "120 minutes, open book"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Approximately 75%"
+      },
+      {
+        "label": "Also required",
+        "value": "Practical assignment 2391-502"
+      }
+    ],
+    "basedOn": "the City & Guilds 2391-52 Qualification Handbook, version 2.4 (April 2026), checked December 2026",
+    "source": {
+      "name": "City & Guilds: Initial and Periodic Electrical Inspection and Testing (2391)",
+      "url": "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/electrical-installation/2391-initial-and-periodic-electrical-inspection-and-testing"
+    }
+  },
+  "landing": {
+    "title": "Free 2391 Inspection and Testing Practice Test 2026 - City & Guilds 2391-52",
+    "metaDescription": "City & Guilds 2391-52 practice: 200 original questions on EICR coding, safe isolation, continuity, insulation resistance, Zs, fault current and RCD tests. Start free.",
+    "description": "Practice for the City & Guilds 2391-52 online test: 200 original questions on BS 7671:2018+A4:2026 inspection and testing, from certificates, condition reports and C1 to FI coding to safe isolation, GS38 test equipment, continuity, insulation resistance, polarity, earth fault loop impedance, prospective fault current, earth electrodes and RCD testing.",
+    "keywords": "2391 practice test, 2391-52 mock exam, city and guilds 2391 questions, inspection and testing exam, eicr coding quiz, initial verification test, periodic inspection practice, 2391-052 online test",
+    "currency": "GBP",
+    "subtitle": "200 original questions on initial verification and periodic inspection to BS 7671:2018+A4:2026, weighted like the City & Guilds 2391-052 online test. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions across all four outcomes of unit 502",
+      "Four 50-question practice tests in the real paper's proportions",
+      "Training sets by topic with a wrong-answer queue",
+      "Explanations based on BS 7671:2018+A4:2026, GS38 and Best Practice Guides",
+      "Track your accuracy by topic before you book"
+    ],
+    "howTrain": "Work through four training sets that follow the 2391-52 unit: certificates and reports with safe isolation, inspection and classification codes, instruments and the dead tests, then the live tests. Questions you miss come back until you get them right.",
+    "howTest": "Each practice test has 50 questions spread like the 60-question 2391-052 paper: about a fifth on requirements and paperwork, a sixth on inspection and coding, and over half on testing. Aim well above 75% before you book.",
+    "blueprintHeading": "What the 2391-052 Online Test Covers",
+    "blueprintIntro": "The City & Guilds handbook for 2391-52 sets out the 60 questions of the online test by learning outcome of unit 502. The practical outcome is assessed by the assignment, not the online test.",
+    "contentAreas": [
+      {
+        "name": "Requirements for inspection and testing",
+        "weight": "13 of 60"
+      },
+      {
+        "name": "Safety management procedures",
+        "weight": "3 of 60"
+      },
+      {
+        "name": "Requirements for inspection",
+        "weight": "11 of 60"
+      },
+      {
+        "name": "Requirements for testing",
+        "weight": "33 of 60"
+      }
+    ],
+    "studyHeading": "How to Pass the 2391 Inspection and Testing Exam",
+    "studyTips": [
+      {
+        "title": "Know which form fits which job",
+        "body": "Be clear on when an Electrical Installation Certificate, a Minor Works Certificate or a Condition Report is issued, who signs each one, who gets the original and what goes in the extent and limitations section."
+      },
+      {
+        "title": "Learn the codes from the examples",
+        "body": "C1, C2, C3 and FI decide whether a report is satisfactory. Since Amendment 4, C3 and FI are advisory and only C1 and C2 make a report unsatisfactory. Work through real examples until you can code each one without looking."
+      },
+      {
+        "title": "Drill the numbers behind each test",
+        "body": "Insulation resistance test voltages and minimum values, the 0.8 rule for measured Zs, RCD operating times, typical Ze values and what a ring final circuit reading should look like all come up. The test is open book, so practise finding them fast."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Over half the paper is on testing, so retrain your weakest test group and aim for well above 75% on all four practice tests before you book."
+      }
+    ],
+    "faqHeading": "2391 Inspection and Testing Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the City & Guilds 2391-52 online test?",
+        "a": "The 2391-52 handbook says the pass mark for the online multiple-choice test 2391-052 is set at approximately 75%, and City & Guilds may adjust it to keep results consistent across cohorts. The test has 60 questions in 120 minutes and is open book and invigilated. You also have to pass the practical assignment, 2391-502."
+      },
+      {
+        "q": "What does the 2391-052 online test cover?",
+        "a": "The handbook spreads the 60 questions over four learning outcomes of unit 502: requirements for inspection and testing 13, safety management procedures 3, requirements for inspection 11, and requirements for testing 33. The fifth outcome, performing inspection and testing, is assessed by the practical assignment."
+      },
+      {
+        "q": "What is the difference between 2391-50, 2391-51 and 2391-52?",
+        "a": "City & Guilds offers three options. 2391-50 covers initial verification of new work, 2391-51 covers periodic inspection and testing, and 2391-52 combines both. City & Guilds lists 31 August 2028 as the last registration date for all three."
+      },
+      {
+        "q": "Which edition of BS 7671 do these questions follow?",
+        "a": "BS 7671:2018+A4:2026, issued on 15 April 2026. The previous edition with Amendments 2 and 3 was withdrawn on 15 October 2026. Amendment 4 changed condition reporting so that C3 and FI observations no longer make a report unsatisfactory, and FI now reads further investigation is advised."
+      },
+      {
+        "q": "Are these the real City & Guilds 2391 questions?",
+        "a": "No. Every question here is written by Tigertest from the published test specification, the IET model forms, HSE GS38 and Electrical Safety First Best Practice Guides. Tigertest is not affiliated with City & Guilds or the IET. Passing the 2391 is not on its own proof of competence to carry out condition reports."
+      }
+    ],
+    "ctaHeading": "Ready for Your 2391 Online Test?",
+    "ctaText": "Start for free. No account required. 200 questions across every outcome of the online test.",
+    "teachClass": "a 2391 inspection and testing class",
+    "teachWhat": "inspection and testing topics"
+  }
+}

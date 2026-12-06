@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  uk2391: {
+    answer:
+      "The City & Guilds 2391-52 Level 3 Award in Initial and Periodic Inspection and Testing of Electrical Installations is assessed by a practical assignment and an online multiple-choice test, 2391-052. The online test has 60 questions in 120 minutes, is open book and invigilated, and its pass mark is set at approximately 75%.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice (online test 2391-052)" },
+      { label: "Time", value: "120 minutes, open book" },
+      { label: "Pass mark", value: "Approximately 75%" },
+      { label: "Also required", value: "Practical assignment 2391-502" },
+    ],
+    basedOn: "the City & Guilds 2391-52 Qualification Handbook, version 2.4 (April 2026), checked December 2026",
+    source: { name: "City & Guilds: Initial and Periodic Electrical Inspection and Testing (2391)", url: "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/electrical-installation/2391-initial-and-periodic-electrical-inspection-and-testing" },
+  },
   faaamp: {
     answer:
       "The FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test is the Powerplant written test for the FAA mechanic certificate. It has 100 multiple-choice questions, two hours to answer them and a 70% passing score, and it covers the 13 Powerplant subject areas of the Aviation Mechanic ACS. After passing the written tests, applicants take an oral and a practical test.",

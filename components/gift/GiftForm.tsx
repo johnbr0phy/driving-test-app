@@ -123,8 +123,8 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
           Give Tigertest Premium{headlineFor ? ` ${headlineFor}` : ""}
         </h1>
         <p className="mt-3 text-gray-700 dark:text-gray-200 leading-relaxed">
-          Studying for a permit test, a license or a certification? Premium adds the extra practice tests, training sets and full stats on
-          every test on Tigertest. One-time, no subscription.
+          Give someone studying for a test the gift of extra practice tests, training sets and full stats on over 600 exams.
+          One-time, no subscription.
         </p>
       </div>
 

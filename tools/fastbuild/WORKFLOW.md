@@ -218,6 +218,11 @@ Check this against the first run's numbers and record them in the run log.
 - Two independent options-only readers per round, counting only items both get right. This
   would cut noise further than the confirm step alone. Try it if confirmed cues still vary a lot
   between rounds.
+- Fact gate round 2 should drop the facts that still fail and go on when no segment is short,
+  instead of deferring the exam. On Dec 6 2026 four exams (parapro, cda, ftcegk, sgbcp) were
+  deferred over 1 to 4 replacement facts each, with their research already done. Only a short
+  segment should defer. The deferral should also record each failing fact and the test it
+  fails (today it records only "fact sheet"), so the Learn step can write a specific rule.
 - Record the review models per exam in a local, uncommitted log. The repo bans model names in
   pushed files.
 
@@ -227,3 +232,4 @@ Check this against the first run's numbers and record them in the run log.
 |---|---|---|---|---|
 | 2026-12-04 | awssoa, ccsp, ukpts, autraffic, ukefaw, auasbestos, acsmcpt, ffii (old flow, PR #1146) | 7 | autraffic | Common-sense keys, then trivia and planner figures from improvised fixes; fixes not re-checked. This rebuild followed. |
 | 2026-12-04 | ai200 (first run of the new flow; az204 dropped as retired) | 1 | none | Fact gate cut 16 of 227 facts (mostly common sense). Options-only passed in round 1 at 66% with 6 confirmed cues; blind 199/200; one fix pass. About 1.3M tokens in total (research 360k, write 230k, reviews and fixes about 600k, the retired az204 research 120k). Builders ran on Opus while Fable was at its limit; readers on Sonnet. |
+| 2026-12-06 | parapro, cda, fnp, ftcegk, ukaat3, faaamp, sgbcp | 3 (fnp, ukaat3, faaamp) | parapro, cda, ftcegk, sgbcp (fact gate, 1 to 4 replacement facts still failing after 2 rounds) | Common-sense facts (plain arithmetic, names that give the meaning away, compliant answers); in questions, a second defensible answer (near-miss ranges, near-identical options). Options-only 49 to 63%, blind 0.99+. |

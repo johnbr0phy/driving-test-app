@@ -22,7 +22,7 @@ export const AWSSAP: ExamV2Config = {
   name: "AWS Solutions Architect Professional Practice Test",
   shortName: "AWS SAP",
   fullName: "AWS Certified Solutions Architect - Professional (SAP-C03) exam",
-  tagline: "75 scenario questions in 180 minutes with choose-two items, weighted to SAP-C03.",
+  tagline: "75 scenario questions in 180 minutes with multiple-response items, weighted to SAP-C03.",
   icon: "cloud",
   theme: { brand: "230 70% 54%", brandDark: "230 70% 40%", brandLight: "230 60% 96%" },
   breakSeconds: 0,

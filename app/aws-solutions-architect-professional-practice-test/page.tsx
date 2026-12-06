@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     "q": "Is this practice test the same format as the real exam?",
-    "a": "Each practice test has 75 questions in 180 minutes with flagging and review, mixing single-answer items with choose-two items, weighted to the five SAP-C03 domains. These are original practice questions, not real exam questions. Scores here are percent correct; the real exam reports a scaled score from 100 to 1000, with 750 to pass."
+    "a": "Each practice test has 75 questions in 180 minutes with flagging and review, mixing single-answer items with choose-two and choose-three items, weighted to the five SAP-C03 domains. These are original practice questions, not real exam questions. Scores here are percent correct; the real exam reports a scaled score from 100 to 1000, with 750 to pass."
   },
   {
     "q": "Is the AWS Solutions Architect Professional practice free?",
@@ -81,7 +81,7 @@ const jsonLd = {
         "200 original SAP-C03 practice questions",
         "2 full 75-question practice tests in 180 minutes",
         "8 drills across the five SAP-C03 domains",
-        "Choose-two multiple-response items",
+        "Choose-two and choose-three items",
         "Practice Test 2 held out of the drills",
         "Feedback with explanations and saved progress",
       ],
@@ -159,7 +159,7 @@ export default function AwsSapLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Two full 75-question tests in 180 minutes each, like the real exam, with flagging and review. Each mixes single-answer and choose-two items across the five SAP-C03 domains. Practice scores are percentages; AWS reports a scaled score with 750 to pass.
+                Two full 75-question tests in 180 minutes each, like the real exam, with flagging and review. Each mixes single-answer, choose-two and choose-three items across the five SAP-C03 domains. Practice scores are percentages; AWS reports a scaled score with 750 to pass.
               </p>
             </div>
           </div>

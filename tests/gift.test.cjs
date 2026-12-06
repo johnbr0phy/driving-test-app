@@ -158,12 +158,14 @@ test("US readers get the holiday season, everyone else Christmas", () => {
   assert.doesNotMatch(html, /Christmas/);
 });
 
-test("the homepage tiger wears Christmas in Christmas markets for 30 days", () => {
-  const xmas = "/tigers/gift/christmas.webp";
-  assert.strictEqual(occ.homeSeasonTiger("US", "2026-11-24"), null);
-  assert.strictEqual(occ.homeSeasonTiger("US", "2026-11-25"), xmas);
-  assert.strictEqual(occ.homeSeasonTiger("UK", "2026-12-25"), xmas);
-  assert.strictEqual(occ.homeSeasonTiger("US", "2026-12-26"), null);
-  assert.strictEqual(occ.homeSeasonTiger("IN", "2026-12-10"), null);
-  assert.strictEqual(occ.homeSeasonTiger("ES", "2026-12-10"), null);
+test("the homepage tiger links to /gift only in a market's gift season", () => {
+  const at = (r, d) => occ.homeSeasonTiger(r, d);
+  assert.strictEqual(at("US", "2026-11-24"), null);
+  assert.deepStrictEqual(at("US", "2026-11-25"), { src: "/tigers/gift/christmas.webp", href: "/gift?occasion=christmas", occasion: "christmas" });
+  assert.strictEqual(at("UK", "2026-12-25").occasion, "christmas");
+  assert.strictEqual(at("US", "2026-12-26"), null);
+  assert.strictEqual(at("ES", "2026-12-26").occasion, "reyes");
+  assert.strictEqual(at("SG", "2027-01-20").occasion, "lunar-new-year");
+  assert.strictEqual(at("IN", "2027-10-10").occasion, "diwali");
+  assert.strictEqual(at("IN", "2026-12-10"), null);
 });

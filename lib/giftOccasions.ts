@@ -150,13 +150,18 @@ export function occasionWording(o: GiftOccasion, region: Region | null): { name:
   return { name: o.name, forLabel: o.forLabel, greeting: o.greeting, holidays: false };
 }
 
+/** Days before a market's gift day that the homepage tiger links to /gift. */
+export const HOME_SEASON_DAYS = 30;
+
 /**
- * The homepage tiger's look (components/home/SearchHome.tsx): the Christmas
- * gift tiger in a Christmas market from 30 days before the day through the
- * day itself, else null for the usual tiger. `today` is a UTC YYYY-MM-DD, so
+ * The homepage tiger in a gift season (components/home/SearchHome.tsx): from
+ * HOME_SEASON_DAYS before a market's dated occasion through the day, that
+ * occasion's tiger, linking to /gift with it picked. Null out of season: the
+ * usual tiger, no link (John, Dec 6 2026). `today` is a UTC YYYY-MM-DD, so
  * the server render and the browser agree.
  */
-export function homeSeasonTiger(region: Region | null, today: string): string | null {
-  const next = upcomingOccasion(region, today, 30);
-  return next?.occasion.id === "christmas" ? giftTigerSrc("christmas") : null;
+export function homeSeasonTiger(region: Region | null, today: string): { src: string; href: string; occasion: string } | null {
+  const next = upcomingOccasion(region, today, HOME_SEASON_DAYS);
+  if (!next) return null;
+  return { src: giftTigerSrc(next.occasion.id), href: `/gift?occasion=${next.occasion.id}`, occasion: next.occasion.id };
 }

@@ -1,10 +1,8 @@
 # Fast builder card: one v1 exam
 
 You build ONE exam's research, fact sheet, bank and spec. Scripts do the wiring; you write no app
-code. The order is fixed: research, then the fact sheet, then (after the fact gate) the questions.
-Questions are written only from approved facts. That one rule removes the failures that cost the
-Dec 4 2026 run three fix passes per bank (see `tools/fastbuild/WORKFLOW.md`, "Why it is built
-this way").
+code. The order is fixed: research, then the fact sheet, then (after the fact gate) the questions,
+written only from approved facts (why: `tools/fastbuild/WORKFLOW.md`).
 This card replaces the exam-bank skill, wiring.md and tools/next100/BRIEF.md.
 
 ## You write ONLY these files
@@ -46,8 +44,9 @@ FACTS = [
 ]
 ```
 Fields: id, the category's segment, type (number, sequence, role, rule, condition, sign,
-definition), the fact as one plain sentence, and its source tag. Write at least 60% as many facts
-per category as the category's pool (each fact carries at most two questions). Definitions are
+definition), the fact as one plain sentence, and its source tag. Each fact carries at most two
+questions, so `check_facts.py` needs 60% as many facts per category as its pool. Write 75%, so cuts
+need no replacements (Dec 6 2026: sgbcp, cosmoinstructor and carssteam fell short). Definitions are
 at most 30%: test what people do, not what words mean. Mix the types.
 
 **The level test.** Every fact must pass all five, or it is not on the sheet:
@@ -55,9 +54,12 @@ at most 30%: test what people do, not what words mean. Mix the types.
    safe or compliant answer is the fact ("they must be trained", "as soon as possible", "follow
    workplace policy", "call for help"), it tests nothing. Look for the number, the distance, the
    time, the order of steps, who does what, which rule fits which case. Shapes cut most on
-   Dec 6 2026 (ukaat3, faaamp, fnp): arithmetic where the fact gives every number (test the
-   rate, not 5% of 800); a meaning the name gives away (DAYS function, "annual" inspection, red
-   line means danger); the compliant answer (report to HMRC, offer PrEP).
+   Dec 6 2026 (ukaat3, faaamp, fnp, accama, carssteam, cosmoinstructor, sgbcp): arithmetic where
+   the fact gives every number (test the rate, not 5% of 800); a meaning the name gives away
+   ("annual" inspection, double block and bleed, test-retest, batch cost); the only sensible
+   order (order, goods, invoice); a fact that states its own reason; the compliant or fair
+   answer (report to HMRC, disclose the charge). Keep a named term only when its everyday
+   meaning would mislead.
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an accreditation date or a document's history.
 3. **It is at the candidate's level.** A course for workers tests what the worker does, not
@@ -68,26 +70,32 @@ at most 30%: test what people do, not what words mean. Mix the types.
    ("up to 80% of wear", "about half of patients"; Dec 6 2026, fnp, faaamp).
 5. **It is stable and single-valued.** Facts that change (cloud limits, product defaults) are
    checked against the current official page and dated. Facts that vary by maker, state or
-   source are left out or carry the source in the fact ("NHTSA: up to 5 minutes"). When two
-   official sources disagree, leave it out; a maker's limit is never a universal rule (Dec 6
-   2026: fnp doxycycline and the pill, faaamp starter cranking limits).
+   source are left out or carry the source in the fact ("NHTSA: up to 5 minutes"); the tag field
+   alone does not count. When two official sources disagree, leave it out. Never a universal rule
+   (Dec 6 2026: faaamp, accama, carssteam, cosmoinstructor, sgbcp): a maker's limit, one manual's
+   label, classification or rule of thumb, one contract's specification, or another country's
+   glossary term. Ask whether a candidate taught from another standard text could dispute it.
 
-Then run `python3 -I tools/fastbuild/check_facts.py tools/next100/<id>` until it passes, and stop.
+Then read the sheet once with each fact's subject covered: any fact you could guess goes. Run
+`python3 -I tools/fastbuild/check_facts.py tools/next100/<id>` until it passes, and stop.
 The workflow's fact gate (a fresh reader) checks the sheet against the level test and returns the
-facts to cut or replace. Write questions only after the gate passes. Running without the
-workflow, read your sheet once against the level test with each fact's subject covered: any fact
-you could guess from common sense goes.
-
+facts to cut or replace. Write questions only after the gate passes.
 **Topic plan** (Dec 6 2026, fnp: every gate passed on a bank with no asthma, COPD, pneumonia or
 UTI question). When the outline lists tasks or domains, not subject matter, write `topics.json`
 before researching (`tools/next100/fnp/topics.json` is the model): the topics the job covers, with
 questions per topic, and `TOPICS` in `facts.py`. A common topic whose first source will not open
 gets another official source, never a silent drop; if none opens, return failed.
 
-**Replacing cut facts** (Dec 6 2026: parapro, cda, ftcegk and sgbcp were deferred when their
-replacements failed the second read): drop a cut fact rather than replace it while the category
-still meets the 60% count. A replacement is a number, order, role or case rule from a source
-already read, checked against all five tests with its subject covered.
+**Soft subjects** (Dec 6 2026, cosmoinstructor: 52 facts cut, then 6 replacements). Teaching,
+communication and room or stock management are mostly common sense or one manual's model. Draft
+these categories first, from the text the exam owner names. Use settled distinctions people mix up
+(reliability or validity) and case rules. If one cannot reach its count, return failed early; never
+fill it from a neighbouring trade (warehouse stock classes).
+
+**Replacing cut facts** (Dec 6 2026: parapro, cda, ftcegk, cosmoinstructor and sgbcp, twice, were
+deferred when replacements failed the second read): drop a cut fact rather than replace it while
+the category still meets the 60% count. A replacement is a number, role or case rule from a source
+already read, never a new definition or theory, checked against all five tests.
 
 ## 3. Spec
 Categories from the official outline, per-test counts scaled to 50 (largest remainder), pool 4x.
@@ -103,11 +111,11 @@ Q = [
 CHECKS = [(24 / 6, 4)]  # optional: recompute every calculated key
 ```
 The fifth field is the source tag: the fact id first, then the sources.md section, document and
-paragraph the key rests on. Every key is one approved fact; a question with no fact behind it
-does not go in. The wrong options come from the same sheet where possible: the neighbouring
+paragraph the key rests on. Every key is one approved fact. The wrong options come
+from the same sheet where possible: the neighbouring
 number, the step before or after, the rule for the other case, the other role's duty.
-A key you cannot tag from a document you read does not go in the bank: drop it or read the source.
-Never answer from memory (a bake-off Sonnet build keyed medial and lateral backwards from memory).
+A key you cannot tag from a document you read does not go in: never answer from memory (one build
+keyed medial and lateral backwards).
 The builder puts the key in slot i % 4, so letters balance themselves. Write the key FIRST, short,
 then three wrong options of the same shape and length.
 
@@ -117,25 +125,23 @@ then three wrong options of the same shape and length.
   ("Whether arithmetic differences express a quantity" is the failure). Keep exam terms, cut
   filler. Fix a cue or echo by changing distractors, never by making wording more abstract.
   `.claude/skills/exam-bank/references/plain-language.md` has examples. Write whole sentences:
-  no telegraphic stems or options with articles and verbs dropped (Dec 6 2026: fnp, ukaat3 and
-  faaamp all needed rewrites).
+  no telegraphic stems or options with articles and verbs dropped (Dec 6 2026: fnp, ukaat3, faaamp).
+- **One reading per stem** (Dec 6 2026: accama, carssteam): the stem names what it asks about, never
+  "the two" things only the options name. Give each quantity its own clause ("enough labour for X
+  units and Y kg" was misread). Cut any qualifier that needs a second read.
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
   When the real exam is built on cases (clinical exams), 60% or more are short cases whose details
   decide the answer, median 16 to 20 words; set `caseShareMin` in `topics.json`.
 - **Options** are bare noun or verb phrases (20 to 35 chars average; facts 1 to 3 words). Under a
   quarter may start with The/A/An.
 - **Key length spread**: over the whole bank the key is the longest, second, third and shortest
-  option each 15% to 35% of the time (check_bank enforces it). Do not trim keys short or pad
-  them; write each distractor to a random length near the key's.
+  option each 15% to 35% of the time (check_bank enforces it). Write each distractor to a random
+  length near the key's. A qualifier on the key means a qualifier on a distractor.
 - **Applied stems**: at least 15% of stems are a short case, a calculation, or a NOT/EXCEPT/first-step
   item; the real exams test application, not definitions.
 - **No repeats**: each concept at most twice in the bank, never the same key text more than 3 times,
-  and no near-duplicate stems. List the concepts per category in your head before writing.
+  and no near-duplicate stems.
 - **Scope**: only test what sources.md says is in scope; do not drift into a neighbouring syllabus.
-- **When sources disagree** on a point, leave the point out.
-- **Key never stands out**: not the longest in more than a quarter of items, and do not trim it
-  to just under one distractor (no length rank over 40%). A qualifier on the key means a qualifier
-  on a distractor.
 - **Key never echoes the stem**: if a stem word appears in the key, reword, or use it in wrong
   options too.
 - **Exactly one defensible answer** (Dec 6 2026: fnp, ukaat3, faaamp): a numeric distractor never
@@ -147,8 +153,7 @@ then three wrong options of the same shape and length.
 - **No answer patterns**: for "report / tell the supervisor / stop / call 911" type principles,
   make the safe move wrong in at least a third of items that offer it, and give a wrong option the
   same move with wrong timing, person or scope. Never reuse a key word for word in a category.
-- **Giveaway shapes to avoid** (the first fast-build run rewrote 22 MPRE items for these; they
-  hit ethics, conduct and judgement exams hardest):
+- **Giveaway shapes to avoid** (they hit ethics, conduct and judgement exams hardest):
   - the key is the only professional, ethical or sensible-sounding move ("explain the limit",
     "consult the client") while the others are rude, careless or illegal;
   - the key is the only hedged option ("only what is necessary", "yes, if fully informed")
@@ -158,17 +163,15 @@ then three wrong options of the same shape and length.
   - a distractor is a joke or plainly absurd ("nothing at all", "the client pays extra").
   Make at least two wrong options as reasonable-sounding as the key: a defensible but wrong
   rule, the right move with the wrong condition, a hedge with the wrong scope.
-- **No common-sense keys, no trivia**: the fact sheet's level test (section 2) already removed
-  them. When you fix or replace an item later, the replacement comes from the approved sheet,
-  never from a new fact you made up at fix time (Dec 4 2026: improvised replacements turned
-  common-sense keys into regulation numbers and planner figures).
+- **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
+  at fix time (Dec 4 2026: those became regulation numbers and planner figures).
 - **Stem and options ask for the same kind of thing**: a stem asking for a job gets jobs as
   options, not objects; "per session" stems do not get "a day" options.
 - **Every question its own options.** No option set shared between questions (no "families").
 - **Never point at options by position** ("the second", "the last one", "Choice B"): the app
   shuffles them. Name the option by what it says.
 - **Never ask about the test itself** (question count, pass mark, time, booking, retakes).
-- No near-duplicate stems; no question twice. Explanations 1 to 3 sentences, cite standards by
+- Explanations 1 to 3 sentences, cite standards by
   name, not paragraph number, unless checked.
 
 ## 5. Check as you go
@@ -185,10 +188,7 @@ python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts
 ```
 Fix until it prints `ALL PASS`. Fix keys by shortening, never by padding distractors.
 
-Before handing off, read each category's options with the stems covered. If you can pick the key
-from the options alone (it is the only true-sounding, safe, professional or complete one) in more
-than 3 items of 5, rewrite that category's wrong options as plausible errors. Then make the
-reviewer files (the reviewers never see the bank):
+Then make the reviewer files (the reviewers never see the bank):
 ```bash
 python3 -I tools/blind_answers.py make <bankFile> /tmp/fastbuild/<id>/blind
 python3 -I tools/options_only.py make <bankFile> /tmp/fastbuild/<id>/opts
@@ -208,8 +208,7 @@ that language from the start. It is not a translation of an English bank.
 - **Every rule in sections 2 and 4 still holds** in that language: key first and short, no "all of the
   above" in any language ("Alle Antworten sind richtig", "toutes les réponses"), no option that
   points at another by letter or position, no answer patterns, plain words a learner there reads
-  at once. The validator scales length limits per language (German options may run about 30%
-  longer than the English range).
+  at once. The validator scales length limits per language.
 - **Applied stems** count as a number, a case sentence before the question, or a negative or
   first-step item in that language ("nicht", "zuerst").
 - **Spec**: `language`, `locale` and `english` (English name, short name and full name ending
@@ -220,8 +219,7 @@ that language from the start. It is not a translation of an English bank.
 - The landing follows the house rules in that language: free to start (never "everything is
   free"), no pass guarantee, no fee or figure that is not from the owner, brand written
   "Tigertest".
-- `check_bank.py` reads `language` from the spec and checks the bank in that language; nothing
-  else changes in section 5.
+- `check_bank.py` reads `language` from the spec; nothing else changes in section 5.
 
 ## Return
 Two stops, because the fact gate sits between them:

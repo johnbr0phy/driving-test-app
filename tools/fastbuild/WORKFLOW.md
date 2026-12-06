@@ -56,8 +56,8 @@ The builder reads the exam owner's own documents and records each one, dated, in
 It then writes `facts.py`: one plain sentence per fact, with a type and a source tag. It writes
 no questions yet.
 
-- At least 60% as many facts per category as the category's pool. A fact carries at most two
-  questions.
+- At least 60% as many facts per category as the category's pool; aim for 75%, so cuts need no
+  replacements. A fact carries at most two questions.
 - Definitions at most 30% of the sheet.
 - `check_facts.py` rejects trivia patterns: document numbers, course codes, accreditation dates
   and single-study statistics.
@@ -219,11 +219,18 @@ Check this against the first run's numbers and record them in the run log.
 - Two independent options-only readers per round, counting only items both get right. This
   would cut noise further than the confirm step alone. Try it if confirmed cues still vary a lot
   between rounds.
-- Fact gate round 2 should drop the facts that still fail and go on when no segment is short,
-  instead of deferring the exam. On Dec 6 2026 four exams (parapro, cda, ftcegk, sgbcp) were
-  deferred over 1 to 4 replacement facts each, with their research already done. Only a short
-  segment should defer. The deferral should also record each failing fact and the test it
-  fails (today it records only "fact sheet"), so the Learn step can write a specific rule.
+- **First priority: fact gate round 2 should drop the facts that still fail and go on when no
+  segment is short**, instead of deferring the exam. In `fast-build-tests.js`, when the last round
+  returns cuts and an empty `short` list, remove the cut facts, run `check_facts.py`, and continue
+  to Write on PASS. On Dec 6 2026 this deferred parapro, cda, ftcegk and sgbcp over 1 to 4
+  replacement facts each, then sgbcp again over one fact (F068) with no segment short.
+- A deferral should record each failing fact and the test it fails. Today the last round returns
+  before its cuts are added to `kinds`, so the Learn step sees only "fact sheet".
+- A sample gate before the full sheet: the builder writes about 5 facts per category, a fresh
+  reader applies the level test, and only then does the builder write the rest. If most of a
+  category's sample fails, the builder changes source or the exam is deferred there. On Dec 6 2026
+  cosmoinstructor had 52 facts cut in round 1, six segments short, and was deferred in round 2
+  with two segments (ROM, COM) still short, after a full research run.
 - Record the review models per exam in a local, uncommitted log. The repo bans model names in
   pushed files.
 
@@ -240,3 +247,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-04 | ai200 (first run of the new flow; az204 dropped as retired) | 1 | none | Fact gate cut 16 of 227 facts (mostly common sense). Options-only passed in round 1 at 66% with 6 confirmed cues; blind 199/200; one fix pass. About 1.3M tokens in total (research 360k, write 230k, reviews and fixes about 600k, the retired az204 research 120k). Builders ran on Opus while Fable was at its limit; readers on Sonnet. |
 | 2026-12-06 | parapro, cda, fnp, ftcegk, ukaat3, faaamp, sgbcp | 3 (fnp, ukaat3, faaamp) | parapro, cda, ftcegk, sgbcp (fact gate, 1 to 4 replacement facts still failing after 2 rounds) | Common-sense facts (plain arithmetic, names that give the meaning away, compliant answers); in questions, a second defensible answer (near-miss ranges, near-identical options). Options-only 49 to 63%, blind 0.99+. |
 | 2026-12-06 | fnp (rebuilt before merge) | 1 | none | The first bank passed the gates with large topic gaps and recall stems. Rebuilt from a topic plan in four parts of 50. Options-only 62%, blind 200/200; a clinical review opened the source of every key and found no wrong key and five items to tighten. |
+| 2026-12-06 | cosmoinstructor, sgbcp, accama, carssteam | 2 passed every gate (accama, carssteam) | cosmoinstructor (6 replacement facts, two segments short), sgbcp (1 replacement fact, no segment short) | Common-sense facts again (names and orders that give the answer away), then one source's rule stated as universal. Options-only 42% (accama) and 54% (carssteam). In questions, stems that needed a second read. |

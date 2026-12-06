@@ -1,0 +1,163 @@
+{
+  "id": "cda",
+  "stateCode": "CDAEX",
+  "idBase": "auto",
+  "slug": "/cda",
+  "landingPath": "/cda-practice-test",
+  "bankFile": "data/cda-questions.json",
+  "sourcesDir": "tools/next100/cda",
+  "name": "CDA Exam Practice Test",
+  "shortName": "CDA Exam",
+  "examLabel": "CDA Exam",
+  "fullName": "Child Development Associate (CDA) Exam, Council for Professional Recognition",
+  "questionIdPrefix": "CDAEX-",
+  "icon": "pencil",
+  "passPct": 70,
+  "blueprintComment": "Council for Professional Recognition: the CDA Exam has 65 multiple-choice questions (60 standard, 5 scenario items with a photo) in up to 1 hour 45 minutes, based on the CDA Competency Standards: 6 Competency Goals and 13 Functional Areas (Competency Standards At-a-Glance 2023 and Cascading Chart 08/2023, checked 2026-12-06). The Council publishes no per-area weights and no pass mark (the qualifying level is proprietary), so each Functional Area gets an equal share of 50: 4 questions each, 3 for Creative and Professionalism (11 x 4 + 2 x 3 = 50). 70% is a Tigertest practice line, not an official cut score.",
+  "categories": [
+    { "key": "cdaSafe", "label": "Safe", "perTest": 4, "segment": "SAF" },
+    { "key": "cdaHealthy", "label": "Healthy", "perTest": 4, "segment": "HEA" },
+    { "key": "cdaEnvironment", "label": "Learning Environment", "perTest": 4, "segment": "ENV" },
+    { "key": "cdaPhysical", "label": "Physical", "perTest": 4, "segment": "PHY" },
+    { "key": "cdaCognitive", "label": "Cognitive", "perTest": 4, "segment": "COG" },
+    { "key": "cdaCommunication", "label": "Communication", "perTest": 4, "segment": "COM" },
+    { "key": "cdaCreative", "label": "Creative", "perTest": 3, "segment": "CRE" },
+    { "key": "cdaSelf", "label": "Self", "perTest": 4, "segment": "SLF" },
+    { "key": "cdaSocial", "label": "Social", "perTest": 4, "segment": "SOC" },
+    { "key": "cdaGuidance", "label": "Guidance", "perTest": 4, "segment": "GDN" },
+    { "key": "cdaFamilies", "label": "Families", "perTest": 4, "segment": "FAM" },
+    { "key": "cdaProgram", "label": "Program Management", "perTest": 4, "segment": "PRG" },
+    { "key": "cdaProfessional", "label": "Professionalism", "perTest": 3, "segment": "PRO" }
+  ],
+  "trainingSets": [
+    { "name": "Safe, Healthy Learning Environments", "categories": ["cdaSafe", "cdaHealthy", "cdaEnvironment"] },
+    { "name": "Physical, Cognitive, Communication & Creative", "categories": ["cdaPhysical", "cdaCognitive", "cdaCommunication", "cdaCreative"] },
+    { "name": "Self, Social & Guidance", "categories": ["cdaSelf", "cdaSocial", "cdaGuidance"] },
+    { "name": "Families, Program & Professionalism", "categories": ["cdaFamilies", "cdaProgram", "cdaProfessional"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CDA Exam progress and track every question you miss",
+    "trainingSub": "Four sets that follow the six CDA Competency Goals and all 13 Functional Areas, from safe, healthy learning environments to families, program management and professionalism. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across all 13 Functional Areas, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Safe, Healthy Learning Environments.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every Functional Area you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CDA Exam with confidence."
+    ],
+    "sourceLine": "Based on the CDA Competency Standards (6 Competency Goals, 13 Functional Areas) and national health, safety and child development guidance from the CDC, AAP and Caring for Our Children. Original questions; state licensing rules vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 81,
+    "saturation": 55,
+    "lightness": 28,
+    "comment": "CDA Exam theme (US): deep sprout green"
+  },
+  "mascot": "praxis5001",
+  "catalog": {
+    "blurb": "Practice for the CDA Exam from the Council for Professional Recognition: safe sleep, health and nutrition, learning environments, child development milestones, early literacy and math, creative play, guidance, families, observation and professionalism, across all 13 CDA Functional Areas.",
+    "org": "Council for Professional Recognition · CDA Competency Standards",
+    "group": "US teacher certification exams",
+    "aliases": "cda cda exam child development associate cda credential cda test council for professional recognition early childhood credential preschool teacher credential infant toddler cda family child care cda home visitor cda cda practice test early childhood educator exam daycare teacher certification",
+    "searchCases": [
+      ["cda exam", "US"],
+      ["child development associate", "US"],
+      ["cda credential test", "US"]
+    ],
+    "related": ["praxis5001"]
+  },
+  "shareCard": {
+    "description": "Practice for the Child Development Associate (CDA) Exam across all 13 Functional Areas."
+  },
+  "teacherLed": "a CDA training program",
+  "facts": {
+    "answer": "The CDA Exam is the knowledge test of the Child Development Associate credential from the Council for Professional Recognition. It has 65 multiple-choice questions, 60 standard questions and 5 scenario questions with a short story and a photo, and you have up to 1 hour and 45 minutes at a Pearson VUE test center. Questions are based on the CDA Competency Standards: 6 Competency Goals and 13 Functional Areas.",
+    "rows": [
+      { "label": "Questions", "value": "65 multiple choice (60 standard, 5 scenario)" },
+      { "label": "Time", "value": "Up to 1 hour 45 minutes" },
+      { "label": "Where", "value": "Pearson VUE test center" },
+      { "label": "Pass mark", "value": "Not published by the Council" }
+    ],
+    "basedOn": "the Council for Professional Recognition CDA FAQs, CDA Exam prep guide and CDA Competency Standards, checked December 2026",
+    "source": {
+      "name": "Council for Professional Recognition: CDA FAQs",
+      "url": "https://www.cdacouncil.org/faqs/"
+    }
+  },
+  "landing": {
+    "title": "Free CDA Exam Practice Test 2026 - Child Development Associate Prep",
+    "metaDescription": "CDA Exam practice: 200 original questions across all 13 CDA Functional Areas, from safe sleep and nutrition to milestones, literacy, guidance and families. Start free.",
+    "description": "Practice for the Child Development Associate (CDA) Exam from the Council for Professional Recognition: 200 original questions across the 6 CDA Competency Goals and all 13 Functional Areas, from safe sleep, handwashing, diapering and infant feeding to milestones, early literacy and math, creative play, positive guidance, working with families, observation and professionalism. Four 50-question tests with an explanation on every question.",
+    "keywords": "CDA practice test, CDA exam questions, child development associate practice test, CDA credential exam, CDA test 2026, CDA functional areas, CDA competency standards, preschool CDA, infant toddler CDA",
+    "currency": "USD",
+    "subtitle": "200 CDA questions across all 13 Functional Areas. Free to start, no account needed.",
+    "featureList": [
+      "200 CDA Exam practice questions",
+      "4 practice tests of 50 questions",
+      "Every test covers all 13 CDA Functional Areas",
+      "4 training sets by Competency Goal",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets that follow the six CDA Competency Goals, from Safe, Healthy Learning Environments to Families, Program & Professionalism. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that cover all 13 Functional Areas, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CDA Competency Standards",
+    "blueprintIntro": "The Council for Professional Recognition bases the CDA Exam on the CDA Competency Standards: six Competency Goals broken into 13 Functional Areas. The Council does not publish how many questions come from each area, so the practice tests here give every Functional Area an equal share.",
+    "contentAreas": [
+      { "name": "Goal I: Safe, Healthy, Learning Environment", "weight": "Functional Areas 1 to 3" },
+      { "name": "Goal II: Physical, Cognitive, Communication, Creative", "weight": "Functional Areas 4 to 7" },
+      { "name": "Goal III: Self, Social, Guidance", "weight": "Functional Areas 8 to 10" },
+      { "name": "Goal IV: Families", "weight": "Functional Area 11" },
+      { "name": "Goal V: Program Management", "weight": "Functional Area 12" },
+      { "name": "Goal VI: Professionalism", "weight": "Functional Area 13" }
+    ],
+    "studyHeading": "How to Pass the CDA Exam",
+    "studyTips": [
+      {
+        "title": "Know the health and safety numbers",
+        "body": "Many questions turn on a specific practice: how long to scrub hands, the order of diapering steps, how long thawed breast milk keeps, which foods are choking hazards for children under 4, and how infants are placed to sleep. Learn the reason behind each one so you can apply it to a new situation."
+      },
+      {
+        "title": "Learn milestones by age",
+        "body": "Know roughly when children roll, sit, walk, put two words together, play beside and then with other children, and draw a circle or a person. Questions often ask what is typical for an age, or which behavior is a reason to talk with a family about screening."
+      },
+      {
+        "title": "Think about the why behind guidance",
+        "body": "Positive guidance questions reward prevention: clear routines, a posted picture schedule, a few positively stated rules, labeled praise and planned transitions. Practise choosing the response that teaches a skill rather than one that only stops the behavior."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by Functional Area. Aim for 80% or better on all four practice tests before your exam date. After each test, drill the questions you missed and retrain your weakest area."
+      }
+    ],
+    "faqHeading": "CDA Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CDA Exam?",
+        "a": "The CDA Exam has 65 multiple-choice questions: 60 standard questions and 5 scenario questions, each with a short story and a photo. You have up to 1 hour and 45 minutes, and you take it on a computer at a Pearson VUE test center after the Council sends your Ready to Schedule notice."
+      },
+      {
+        "q": "What is the passing score for the CDA Exam?",
+        "a": "The Council for Professional Recognition does not publish a pass mark. Since 2025 the Council has said that candidates who reach a qualifying level on the exam may not need a verification visit, but the criteria are part of its own credentialing framework. The 70% line in these practice tests is a study target, not an official cut score."
+      },
+      {
+        "q": "What does the CDA Exam cover?",
+        "a": "Questions are based on the CDA Competency Standards: six Competency Goals and 13 Functional Areas. They are Safe, Healthy, Learning Environment, Physical, Cognitive, Communication, Creative, Self, Social, Guidance, Families, Program Management and Professionalism. Every practice test here covers all 13."
+      },
+      {
+        "q": "Do I take the exam before the verification visit?",
+        "a": "Yes. Since August 1, 2025, candidates take the CDA Exam first. Once the exam score reaches the Council, candidates who still need a verification visit are told to schedule it with their Professional Development Specialist. Check your own notices from the Council for your deadlines."
+      },
+      {
+        "q": "Are these the real CDA Exam questions?",
+        "a": "No. CDA Exam questions are confidential. Every question here is written by Tigertest from the CDA Competency Standards and from national guidance by the CDC, the American Academy of Pediatrics and Caring for Our Children, so it covers the same practices without copying the exam. Tigertest is not affiliated with the Council for Professional Recognition. Licensing rules such as ratios vary by state, so follow your state's rules and your program's policies."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your CDA?",
+    "ctaText": "Start for free. No account required. 200 questions across all 13 CDA Functional Areas.",
+    "teachClass": "a CDA training class",
+    "teachWhat": "Functional Areas"
+  }
+}

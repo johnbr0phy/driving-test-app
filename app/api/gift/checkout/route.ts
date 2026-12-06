@@ -64,7 +64,7 @@ export async function POST(request: NextRequest) {
       }],
       payment_intent_data: { description: `Tigertest Premium gift for ${parsed.gift.recipientEmail}` },
       custom_text: { submit: { message: `A Tigertest Premium gift for ${parsed.gift.recipientEmail}. We email them a link to claim it.` } },
-      success_url: `${origin}/gift?sent=${parsed.gift.sendNow ? "now" : "date"}`,
+      success_url: `${origin}/gift?sent=${parsed.gift.sendNow ? "now" : "date"}${parsed.gift.occasion ? `&occasion=${parsed.gift.occasion}` : ""}`,
       cancel_url: `${origin}/gift?canceled=1`,
       metadata: { gift: '1', giftId, ...(country && { country }), ...(buyerUid && { giftBuyerUid: buyerUid }) },
     });

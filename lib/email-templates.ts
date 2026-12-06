@@ -14,7 +14,7 @@ import type { TigerExpression } from "@/lib/tigerAssets";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 import { reportReplyCopy } from "@/lib/reportReplyCopy";
 import { tigerTimeEmailCopy } from "@/lib/tigerTimeEmailCopy";
-import { giftOccasion } from "@/lib/giftOccasions";
+import { giftOccasion, giftTigerEmailPath } from "@/lib/giftOccasions";
 
 interface ShellOptions {
   /** <title>, used by some clients as the preview label. */
@@ -39,6 +39,8 @@ interface ShellOptions {
   privacyLabel?: string;
   /** Full-width image across the top of the card, in place of the tiger and label. */
   banner?: { src: string; alt: string; width: number; height: number };
+  /** A one-off tiger (absolute URL) in place of the exam tiger, shown at 120px. */
+  tiger?: { src: string; alt: string };
 }
 
 /** Body paragraph in house style. */
@@ -76,7 +78,7 @@ export function signoff(lead = "Good luck,"): string {
 
 function emailShell({
   title, preheader, heading, body, voice, expression = 3,
-  eyebrow = "YOUR NEXT STUDY STEP", unsubscribe = true, lang = "en", footerNote, privacyLabel = "Privacy Policy", banner,
+  eyebrow = "YOUR NEXT STUDY STEP", unsubscribe = true, lang = "en", footerNote, privacyLabel = "Privacy Policy", banner, tiger,
 }: ShellOptions): string {
   const brand = emailBrand(voice?.id, expression);
   const label = brand.known && voice ? `TIGERTEST · ${esc(voice.shortName.toUpperCase())} PRACTICE` : "TIGERTEST";
@@ -101,7 +103,9 @@ ${banner
 <img src="${banner.src}" width="${banner.width}" height="${banner.height}" alt="${esc(banner.alt)}" style="width: 100%; max-width: ${banner.width}px; height: auto; display: block; border: 0;">
 </td></tr>`
   : `<tr><td align="center" style="padding: 28px 28px 12px;">
-<img src="${brand.tiger}" width="100" height="100" alt="${brand.known && voice ? esc(voice.shortName) + ' practice tiger' : 'Tigertest tiger'}" style="width: 100px; height: 100px; display: block; border: 0;">
+${tiger
+  ? `<img src="${tiger.src}" width="120" height="120" alt="${esc(tiger.alt)}" style="width: 120px; height: 120px; display: block; border: 0;">`
+  : `<img src="${brand.tiger}" width="100" height="100" alt="${brand.known && voice ? esc(voice.shortName) + ' practice tiger' : 'Tigertest tiger'}" style="width: 100px; height: 100px; display: block; border: 0;">`}
 <p style="font-size: 12px; letter-spacing: 2px; font-weight: 700; color: ${brand.accent}; margin: 13px 0 0;">${label}</p>
 </td></tr>`}
 <tr><td class="email-body" style="padding: 25px 32px 30px;">
@@ -807,6 +811,7 @@ export function giftRecipientSubject(c: Pick<GiftEmailContent, "fromName" | "occ
 
 export function giftRecipientEmail(c: GiftEmailContent): string {
   return emailShell({
+    tiger: { src: `${SITE}${giftTigerEmailPath(c.occasion)}`, alt: "Tigertest tiger holding a gift" },
     eyebrow: "A GIFT FOR YOU",
     expression: 1,
     title: giftRecipientSubject(c),
@@ -831,6 +836,7 @@ export function giftReceiptSubject(c: Pick<GiftEmailContent, "recipientEmail">):
 
 export function giftReceiptEmail(c: GiftEmailContent): string {
   return emailShell({
+    tiger: { src: `${SITE}${giftTigerEmailPath(c.occasion)}`, alt: "Tigertest tiger holding a gift" },
     eyebrow: "GIFT CONFIRMATION",
     expression: 1,
     title: giftReceiptSubject(c),
@@ -883,6 +889,7 @@ export function giftSeasonEmail(v: EmailVoice, o: { id: string; name: string; fo
   const gift = `${SITE}/gift?occasion=${encodeURIComponent(o.id)}&${utm(campaign)}`;
   return emailShell({
     eyebrow: `${o.name.toUpperCase()} GIFTS`,
+    tiger: { src: `${SITE}${giftTigerEmailPath(o.id)}`, alt: "Tigertest tiger holding a gift" },
     expression: 1,
     voice: v,
     title: giftSeasonSubject(o.name),

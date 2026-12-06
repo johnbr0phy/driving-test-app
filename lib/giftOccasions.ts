@@ -124,3 +124,15 @@ export function openCampaigns(today: string): { occasion: GiftOccasion; date: st
 export function giftCampaignKey(occasionId: string, date: string): string {
   return `giftOccasion_${occasionId}_${date.slice(0, 4)}`;
 }
+
+/**
+ * The occasion's tiger (Dec 2026 art): public/tigers/gift/<id>.webp on the
+ * site, public/email/gift/<id>.png (240px, PNG for mail clients) in email.
+ * No occasion, or one without art, gets the general gift tiger.
+ */
+export function giftTigerId(id: unknown): string {
+  return giftOccasion(id)?.id ?? "general";
+}
+
+export const giftTigerSrc = (id: unknown) => `/tigers/gift/${giftTigerId(id)}.webp`;
+export const giftTigerEmailPath = (id: unknown) => `/email/gift/${giftTigerId(id)}.png`;

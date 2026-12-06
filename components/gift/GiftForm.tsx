@@ -10,7 +10,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { auth } from "@/lib/firebase";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
-import { getSiteTigerAsset } from "@/lib/tigerAssets";
+import { giftTigerSrc } from "@/lib/giftOccasions";
 import { GIFT_MAX_DAYS_AHEAD, GIFT_MESSAGE_MAX, GIFT_NAME_MAX, isGiftEmail, localSendAt } from "@/lib/gift";
 
 const field = "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2.5 text-base text-gray-900 dark:text-gray-50 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400";
@@ -66,7 +66,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
   if (params.get("sent")) {
     return (
       <div className="text-center">
-        <Image src={getSiteTigerAsset(2)} alt="Happy Tigertest tiger" width={112} height={112} className="mx-auto" priority />
+        <Image src={giftTigerSrc(params.get("occasion"))} alt="Tigertest tiger holding a gift" width={160} height={160} className="mx-auto" priority />
         <h1 className="mt-4 text-3xl font-bold text-gray-900 dark:text-gray-50">Thank you! Your gift is paid for.</h1>
         <p className="mt-4 text-gray-700 dark:text-gray-200 leading-relaxed">
           {params.get("sent") === "now"
@@ -117,7 +117,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
   return (
     <>
       <div className="text-center">
-        <Image src={getSiteTigerAsset(1)} alt="Tigertest tiger" width={96} height={96} className="mx-auto" priority />
+        <Image src={giftTigerSrc(occasion)} alt="Tigertest tiger holding a gift" width={160} height={160} className="mx-auto" priority />
         <h1 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 dark:text-gray-50">
           Give Tigertest Premium{headlineFor ? ` ${headlineFor}` : ""}
         </h1>

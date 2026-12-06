@@ -133,3 +133,13 @@ test("the season campaign is a gated, counted campaign cron", () => {
   assert.match(route, /isChildPath/);
   assert.match(read("lib/email-quota.ts"), /CAMPAIGN_CRON_COUNT = 11/);
 });
+
+test("every occasion has its tiger on the site and in email", () => {
+  for (const id of [...occ.GIFT_OCCASIONS.map((o) => o.id), "general"]) {
+    for (const p of [occ.giftTigerSrc(id), occ.giftTigerEmailPath(id)]) {
+      assert.ok(fs.existsSync(path.join(__dirname, "..", "public", p)), `missing public${p}`);
+    }
+  }
+  assert.strictEqual(occ.giftTigerSrc(null), "/tigers/gift/general.webp");
+  assert.strictEqual(occ.giftTigerEmailPath("nope"), "/email/gift/general.png");
+});

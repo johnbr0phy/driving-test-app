@@ -13,7 +13,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { auth } from "@/lib/firebase";
 import { getSiteTigerAsset } from "@/lib/tigerAssets";
 import { formatGiftCode, normalizeGiftCode, parseGiftHash } from "@/lib/gift";
-import { giftOccasion } from "@/lib/giftOccasions";
+import { giftOccasion, giftTigerSrc } from "@/lib/giftOccasions";
 
 const STORE_KEY = "tt-gift-claim";
 const btn = "inline-flex w-full items-center justify-center rounded-full px-6 py-3.5 text-lg font-bold transition-colors disabled:opacity-60";
@@ -106,7 +106,11 @@ export default function ClaimGiftPage() {
   const from = preview?.fromName ?? "Someone";
   const shell = (body: React.ReactNode, expression: 1 | 2 | 4 = 1) => (
     <main className="mx-auto w-full max-w-md px-4 py-10 sm:py-14 text-center">
-      <Image src={getSiteTigerAsset(expression)} alt="Tigertest tiger" width={104} height={104} className="mx-auto" priority />
+      {preview && expression === 1 ? (
+        <Image src={giftTigerSrc(preview.occasion)} alt="Tigertest tiger holding a gift" width={160} height={160} className="mx-auto" priority />
+      ) : (
+        <Image src={getSiteTigerAsset(expression)} alt="Tigertest tiger" width={104} height={104} className="mx-auto" priority />
+      )}
       {body}
     </main>
   );

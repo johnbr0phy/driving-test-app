@@ -235,6 +235,7 @@ export const EXAM_SHARE_COPY: Record<string, { title?: string; description: stri
   gulfrn: { title: "Gulf Nursing Licensing Exam", description: "Review fundamentals, adult, maternal and child nursing, dosage and leadership for Gulf RN exams." },
   inrto: { title: "RTO Learner's Licence Test", description: "Review Indian road signs, hand signals, rules of the road, helmets, seat belts and documents." },
   awssaa: { title: "AWS Solutions Architect Associate SAA-C03", description: "Practise secure, resilient, high-performing and cost-optimized architecture scenarios." },
+  awssap: { title: "AWS Solutions Architect Professional SAP-C03", description: "Practise cloud-native, security, cost, resilience and automation scenarios." },
   az900: { title: "Microsoft Azure Fundamentals AZ-900", description: "Review cloud concepts, Azure services, identity, governance and cost management." },
   ccna: { title: "Cisco CCNA 200-301", description: "Practise subnetting, VLANs, OSPF, IP services, security and automation with router output." },
   ukcabseru: { title: "London Black Cab SERU", description: "Practise fares, ranks, passenger assistance and licensing for the TfL taxi driver assessment." },

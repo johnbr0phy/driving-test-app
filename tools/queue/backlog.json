@@ -1594,7 +1594,7 @@
     },
     {
       "id": "awssap",
-      "name": "AWS Certified Solutions Architect Professional",
+      "name": "AWS Certified Solutions Architect - Professional (SAP-C03)",
       "owner": "AWS",
       "region": "GLOBAL",
       "engine": "v2",
@@ -1603,6 +1603,7 @@
       ],
       "sells": 1.0,
       "search": [
+        "sap-c03",
         "sap-c02"
       ]
     },
@@ -1963,7 +1964,8 @@
     },
     {
       "id": "togaf",
-      "name": "TOGAF Foundation",
+      "name": "TOGAF Enterprise Architecture Part 1",
+      "note": "Not buildable without a source (2026-12-06): The Open Group's exam sheet gives the Part 1 format (OGEA-101, 40 questions, 60 minutes, 24/40, closed book), but the Level 1 learning outcomes (X2202) and the TOGAF Standard 10th Edition text both need an Open Group login, and the standard's licence forbids using it with AI tools.",
       "owner": "The Open Group",
       "region": "GLOBAL",
       "engine": "v2",

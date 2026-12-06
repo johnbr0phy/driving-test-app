@@ -4599,6 +4599,22 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the AWS Certified Developer - Associate (DVA-C03) exam guide and the AWS certification page, checked November 2026",
     source: { name: "AWS: DVA-C03 exam guide", url: "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html" },
   },
+  awssap: {
+    answer:
+      "The AWS Certified Solutions Architect - Professional exam (SAP-C03, in use since November 17, 2026) has 75 questions in 180 minutes, 65 of them scored, as multiple choice and multiple response. It is scored 100 to 1000 and 750 passes. It covers Architecture Design and Implementation Built for the Cloud 25%, Security, Compliance, and Governance 25%, Cost-Optimized Architecture Design 15%, Resilience, Migration, and Business Continuity 15%, and Operational Excellence and Automation 20%.",
+    rows: [
+      { label: "Exam code", value: "SAP-C03 (replaced SAP-C02 on November 17, 2026)" },
+      { label: "Questions", value: "75 (65 scored)" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Passing score", value: "750 on a 100 to 1000 scale" },
+      { label: "Fee", value: "300 USD" },
+      { label: "Languages", value: "English, Japanese, Korean, Portuguese (Brazil), Simplified Chinese, Spanish (Latin America)" },
+      { label: "Given by", value: "AWS, at Pearson VUE or online" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS SAP-C03 exam guide and the AWS certification page, checked December 2026",
+    source: { name: "AWS: SAP-C03 exam guide", url: "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html" },
+  },
   awssaa: {
     answer:
       "The AWS Certified Solutions Architect - Associate exam (SAA-C03) has 65 questions in 130 minutes, 50 of them scored. It is scored 100 to 1000 and 720 passes. It covers Design Secure Architectures 30%, Design Resilient Architectures 26%, Design High-Performing Architectures 24%, and Design Cost-Optimized Architectures 20%, mostly as scenario questions.",

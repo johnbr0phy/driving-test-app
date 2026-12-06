@@ -1,0 +1,124 @@
+"use client";
+
+import { CARD, ROW, STICKY_COL, ShowAllButton, TableScroll, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
+import { formatPrice, priceFromStripe } from "@/lib/pricing";
+import { GIFT_STAGE_LABELS, type GiftAdminPayload, type GiftStage } from "@/lib/giftAdmin";
+
+// Gift Premium sales (/api/admin/gifts, lib/giftAdmin.ts), on the Conversion
+// tab: totals, where paid gifts are now, sales by occasion and every gift,
+// newest first. Gift revenue is also in the tab's revenue tiles.
+
+const H2 = "text-base font-semibold text-gray-900 dark:text-gray-50";
+const SUB = "mt-1 text-sm text-gray-500 dark:text-gray-400";
+const TH = "text-right font-medium pb-2 pl-4 whitespace-nowrap";
+const THL = "text-left font-medium pb-2 pl-4 whitespace-nowrap";
+const TD = "py-2 pl-4 text-right tabular-nums whitespace-nowrap";
+const TDL = "py-2 pl-4 whitespace-nowrap";
+
+const fmtInt = (n: number) => n.toLocaleString("en-US");
+const fmtUsd = (cents: number) => `$${(cents / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const fmtPaid = (amount: number, currency: string) => formatPrice(priceFromStripe(currency, amount));
+const fmtDay = (iso: string | null) =>
+  iso ? new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "";
+const STAGE_COLOR: Record<GiftStage, string> = {
+  scheduled: "text-blue-700 dark:text-blue-300",
+  unclaimed: "text-amber-700 dark:text-amber-300",
+  claimed: "text-green-700 dark:text-green-300",
+  refunded: "text-red-700 dark:text-red-300",
+};
+const STAGES: GiftStage[] = ["scheduled", "unclaimed", "claimed", "refunded"];
+
+export function GiftsCard() {
+  const { data, error, loading } = useAdminFetch<GiftAdminPayload>("/api/admin/gifts");
+  const rows = useTopN(data?.recent ?? []);
+  if (loading) return <div className={`${CARD} mt-4 text-sm text-gray-500`}>Loading gift sales...</div>;
+  if (error || !data || !data.stages) return null;
+  return (
+    <div className={`${CARD} mt-4`}>
+      <h2 className={H2}>Gift sales</h2>
+      <p className={SUB}>
+        Premium bought as a gift at /gift. Revenue is net of refunds, in US dollars, and is already in the revenue tiles above. Internal accounts are
+        left out{data.internal > 0 ? ` (${data.internal} gifts)` : ""}.
+      </p>
+      {data.sold === 0 ? (
+        <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
+          No gifts sold yet{data.abandoned > 0 ? ` (${fmtInt(data.abandoned)} checkouts opened but not paid)` : ""}.
+        </p>
+      ) : (
+        <>
+          <p className="mt-3 text-sm text-gray-900 dark:text-gray-50">
+            <span className="font-semibold tabular-nums">{fmtInt(data.sold)}</span> sold for{" "}
+            <span className="font-semibold tabular-nums">{fmtUsd(data.revenueCents)}</span>;{" "}
+            <span className="tabular-nums">{fmtInt(data.sold30d)}</span> in the last 30 days ({fmtUsd(data.revenue30dCents)}).{" "}
+            <span className="text-gray-500 dark:text-gray-400">{fmtInt(data.abandoned)} checkouts opened but not paid.</span>
+          </p>
+          <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-2">
+            {STAGES.map((s) => (
+              <div key={s} className="rounded-lg border border-gray-200/80 dark:border-gray-800/80 px-3 py-2">
+                <p className="text-xs text-gray-500 dark:text-gray-400">{GIFT_STAGE_LABELS[s]}</p>
+                <p className={`text-xl font-semibold tabular-nums ${STAGE_COLOR[s]}`}>{fmtInt(data.stages[s])}</p>
+              </div>
+            ))}
+          </div>
+
+          <h3 className="mt-5 text-sm font-semibold text-gray-900 dark:text-gray-50">By occasion</h3>
+          <TableScroll className="mt-2">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="text-xs text-gray-500 dark:text-gray-400">
+                  <th className={`text-left font-medium pb-2 ${STICKY_COL}`}>Occasion</th>
+                  <th className={TH}>Sold</th>
+                  <th className={TH}>Claimed</th>
+                  <th className={TH}>Revenue</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
+                {data.byOccasion.map((o) => (
+                  <tr key={o.occasion} className={`${ROW} text-gray-900 dark:text-gray-50`}>
+                    <td className={`py-2 pr-2 whitespace-nowrap ${STICKY_COL}`}>{o.occasion}</td>
+                    <td className={TD}>{fmtInt(o.sold)}</td>
+                    <td className={TD}>{fmtInt(o.claimed)}</td>
+                    <td className={TD}>{fmtUsd(o.revenueCents)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </TableScroll>
+
+          <h3 className="mt-5 text-sm font-semibold text-gray-900 dark:text-gray-50">Every gift, newest first</h3>
+          <TableScroll className="mt-2">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="text-xs text-gray-500 dark:text-gray-400">
+                  <th className={`text-left font-medium pb-2 ${STICKY_COL}`}>Paid</th>
+                  <th className={THL}>Occasion</th>
+                  <th className={THL}>Status</th>
+                  <th className={THL}>Sends</th>
+                  <th className={THL}>Claimed</th>
+                  <th className={TH}>Paid</th>
+                  <th className={TH}>USD net</th>
+                  <th className={THL}>Country</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
+                {rows.shown.map((g) => (
+                  <tr key={g.id} className={`${ROW} text-gray-900 dark:text-gray-50`}>
+                    <td className={`py-2 pr-2 whitespace-nowrap ${STICKY_COL}`}>{fmtDay(g.paidAt)}</td>
+                    <td className={TDL}>{g.occasion}</td>
+                    <td className={`${TDL} ${STAGE_COLOR[g.stage]}`}>{GIFT_STAGE_LABELS[g.stage]}</td>
+                    <td className={TDL}>{g.sendNow ? "At once" : fmtDay(g.sendAt)}</td>
+                    <td className={TDL}>{fmtDay(g.claimedAt)}</td>
+                    <td className={TD}>{fmtPaid(g.amount, g.currency)}</td>
+                    <td className={TD}>{fmtUsd(g.netUsdCents)}</td>
+                    <td className={TDL}>{g.country ?? ""}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </TableScroll>
+          <ShowAllButton hidden={rows.hidden} all={rows.all} onToggle={rows.toggle} noun="more gifts" />
+        </>
+      )}
+    </div>
+  );
+}

@@ -127,9 +127,12 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
         </p>
       </div>
 
-      <div className="mt-6 rounded-xl border border-orange-200 dark:border-orange-900/60 bg-orange-50/60 dark:bg-orange-950/20 px-5 py-4">
-        <h2 className="text-sm font-bold uppercase tracking-wide text-orange-700 dark:text-orange-300">What Premium unlocks</h2>
-        <ul className="mt-3 space-y-2">
+      <details className="group mt-6 rounded-xl border border-orange-200 dark:border-orange-900/60 bg-orange-50/60 dark:bg-orange-950/20 px-5 py-3">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-2 py-1 [&::-webkit-details-marker]:hidden">
+          <h2 className="text-sm font-bold uppercase tracking-wide text-orange-700 dark:text-orange-300">What Premium unlocks</h2>
+          <ChevronDown aria-hidden className="h-5 w-5 shrink-0 text-orange-600 transition-transform group-open:rotate-180 dark:text-orange-300" />
+        </summary>
+        <ul className="mt-3 mb-1 space-y-2">
           {GIFT_UNLOCKS.map((u) => (
             <li key={u} className="flex gap-2.5 text-gray-800 dark:text-gray-100">
               <Check aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-orange-500" />
@@ -137,7 +140,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
             </li>
           ))}
         </ul>
-      </div>
+      </details>
 
       <form onSubmit={submit} className="mt-8 space-y-5" noValidate>
         <div>

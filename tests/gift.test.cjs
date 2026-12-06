@@ -152,7 +152,10 @@ test("the December gift season is worded as the holidays, never Christmas", () =
   assert.strictEqual(t.giftSeasonSubject(occ.occasionWording(xmas).forLabel), "Give Tigertest Premium this holiday season 🎁");
   const season = t.giftSeasonEmail({ id: "dmv", shortName: "DMV" }, { id: "christmas", dateLabel: "Friday, December 25", ...occ.occasionWording(xmas) });
   assert.match(season, /HOLIDAY GIFTS/);
-  assert.match(season, /as a gift this holiday season\./);
+  // The season email uses the /gift pitch and unlocks list (lib/gift.ts).
+  const { GIFT_PITCH, GIFT_UNLOCKS } = require("../lib/gift.ts");
+  assert.ok(season.includes(GIFT_PITCH), "season email opens with the /gift pitch");
+  for (const u of GIFT_UNLOCKS) assert.ok(season.includes(u), `season email lists: ${u}`);
   assert.match(season, /Happy holidays,/);
   const gift = { occasion: "christmas", fromName: "Mum", recipientName: "Sam", recipientEmail: "sam@example.com", message: "", claimUrl: "https://www.tigertest.io/g#K7QM-9XPD-RT3W", code: "K7QM9XPDRT3W", sendDateLabel: null };
   assert.strictEqual(t.giftRecipientSubject(gift), "Mum gave you Tigertest Premium for the holidays 🎁");

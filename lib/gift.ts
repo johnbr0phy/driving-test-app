@@ -13,6 +13,21 @@
 
 import { giftOccasion } from "@/lib/giftOccasions";
 
+/** The /gift intro, also the season email's opening line. */
+export const GIFT_PITCH = "Give someone you care about extra help getting ready for the exam they're studying for.";
+
+/**
+ * What a Premium gift opens, in the paywall's terms (lib/examPaywallCopy.ts,
+ * docs/claude/premium.md), on /gift and in the season email. Update together.
+ */
+export const GIFT_UNLOCKS = [
+  "The later training sets and practice tests on every exam",
+  "Timed mock exams, where a test has them",
+  "Full stats: accuracy on every question and what they keep getting wrong",
+  "Full access to all exams (600+), from permit tests to licenses and certifications",
+  "One payment, theirs to keep. No subscription.",
+];
+
 /** The longest note a buyer can write. */
 export const GIFT_MESSAGE_MAX = 300;
 /** Names: the buyer's own (shown as "from"), the recipient's (optional greeting). */

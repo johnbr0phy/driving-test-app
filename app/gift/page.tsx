@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { SITE_URL } from "@/lib/siteUrl";
-import { shareImageUrl } from "@/lib/shareImageUrl";
 import { cookies, headers } from "next/headers";
 import { GiftForm } from "@/components/gift/GiftForm";
 import { isRegion, REGION_COOKIE, regionFromCountry, type Region } from "@/lib/region";
@@ -17,12 +16,19 @@ const title = "Give Tigertest Premium as a Gift";
 const description =
   "Give someone Tigertest Premium: extra practice tests, training sets and full stats on over 600 exams. One-time, no subscription. Pick a day and we'll email it to them.";
 
-export const metadata: Metadata = {
-  title: { absolute: title },
-  description,
-  alternates: { canonical: `${SITE_URL}/gift` },
-  openGraph: { title, description, url: `${SITE_URL}/gift`, siteName: "Tigertest", type: "website", images: [{ url: shareImageUrl("home"), width: 1200, height: 630, alt: "Tigertest" }] },
-};
+// The share card follows ?occasion= (app/og/gift), so a holiday link shows the holiday tiger.
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ occasion?: string }> }): Promise<Metadata> {
+  const occasion = giftOccasion((await searchParams).occasion);
+  const image = `/og/gift?${new URLSearchParams({ ...(occasion ? { occasion: occasion.id } : {}), v: "gift-card-1" })}`;
+  const images = [{ url: image, width: 1200, height: 630, alt: "Give Tigertest Premium as a gift" }];
+  return {
+    title: { absolute: title },
+    description,
+    alternates: { canonical: `${SITE_URL}/gift` },
+    openGraph: { title, description, url: `${SITE_URL}/gift`, siteName: "Tigertest", type: "website", images },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
+  };
+}
 
 export default async function GiftPage({ searchParams }: { searchParams: Promise<{ occasion?: string }> }) {
   const { occasion: asked } = await searchParams;

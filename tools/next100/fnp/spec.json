@@ -1,0 +1,162 @@
+{
+  "id": "fnp",
+  "stateCode": "FNP",
+  "idBase": "auto",
+  "slug": "/fnp",
+  "landingPath": "/fnp-practice-test",
+  "bankFile": "data/fnp-questions.json",
+  "sourcesDir": "tools/next100/fnp",
+  "name": "FNP Family Nurse Practitioner Practice Test",
+  "shortName": "FNP",
+  "examLabel": "FNP certification exam",
+  "fullName": "NPCB Family Nurse Practitioner (FNP-C) certification exam",
+  "questionIdPrefix": "FNP-",
+  "icon": "stethoscope",
+  "passPct": 70,
+  "blueprintComment": "NPCB (formerly AANPCB) Family Nurse Practitioner Candidate Handbook, updated 06/2026, Appendix A FNP Examination Blueprint (fetched 2026-12-06): 150 multiple-choice questions, 135 scored and 15 pretest, 3 hours. Domain I Practice: Assess 43, Diagnose 36, Plan 36, Evaluate 20 of 135. Scaled to 50 by largest remainder (15.93, 13.33, 13.33, 7.41): Assess 16, Diagnose 13, Plan 13, Evaluate 8. Assess is split by its three task statements into history and developmental assessment 5, physical examination 5 and screening and diagnostic tests 6; Diagnose into adults 8 and children 5 (Domain II puts 18 of 135 items on newborn to child and 12 on adolescents); Plan into prescribing and treatment 8 and education, prevention and referral 5; Evaluate 8. NPCB reports scaled pass/fail with no percentage; 70 is Tigertest's practice marker.",
+  "categories": [
+    { "key": "fnpHistory", "label": "History & Developmental Assessment", "perTest": 5, "segment": "HIS" },
+    { "key": "fnpExam", "label": "Physical Examination", "perTest": 5, "segment": "PEX" },
+    { "key": "fnpTests", "label": "Screening & Diagnostic Tests", "perTest": 6, "segment": "SDT" },
+    { "key": "fnpDxAdult", "label": "Diagnosis in Adults", "perTest": 8, "segment": "DXA" },
+    { "key": "fnpDxChild", "label": "Diagnosis in Children", "perTest": 5, "segment": "DXP" },
+    { "key": "fnpRx", "label": "Prescribing & Treatment", "perTest": 8, "segment": "RXT" },
+    { "key": "fnpEducation", "label": "Education, Prevention & Referral", "perTest": 5, "segment": "EDU" },
+    { "key": "fnpEvaluate", "label": "Evaluation & Follow-up", "perTest": 8, "segment": "EVL" }
+  ],
+  "trainingSets": [
+    { "name": "History & Physical Exam", "categories": ["fnpHistory", "fnpExam"] },
+    { "name": "Diagnostic Tests & Adult Diagnosis", "categories": ["fnpTests", "fnpDxAdult"] },
+    { "name": "Pediatric Diagnosis & Prescribing", "categories": ["fnpDxChild", "fnpRx"] },
+    { "name": "Education & Evaluation", "categories": ["fnpEducation", "fnpEvaluate"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FNP progress and track every question you miss",
+    "trainingSub": "Four sets that follow the four practice domains of the NPCB FNP blueprint, Assess, Diagnose, Plan and Evaluate, across every age from newborn to older adult. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the FNP blueprint's proportions, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with History & Physical Exam.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your FNP certification exam."
+    ],
+    "sourceLine": "Based on the NPCB FNP Examination Blueprint, USPSTF, CDC, ADA and ACC/AHA guidance. Original questions; follow current guidelines and your state's scope of practice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 290,
+    "saturation": 50,
+    "lightness": 14,
+    "comment": "FNP Family Nurse Practitioner theme (US): deep primary-care plum"
+  },
+  "mascot": "nclex",
+  "catalog": {
+    "blurb": "Practice for the NPCB Family Nurse Practitioner (FNP-C) certification exam: history and developmental assessment, physical examination, screening and diagnostic tests, diagnosis in adults and children, prescribing, health promotion and follow-up, weighted like the four domains of the real 150-question exam.",
+    "org": "NPCB (formerly AANPCB) · Family Nurse Practitioner certification",
+    "group": "Healthcare certification exams",
+    "aliases": "fnp family nurse practitioner fnp-c aanp aanpcb npcb nurse practitioner certification board fnp boards np boards aanp fnp exam family np exam nurse practitioner exam fnp certification aprn fnp-bc",
+    "searchCases": [
+      ["fnp", "US"],
+      ["family nurse practitioner", "US"],
+      ["aanp", "US"],
+      ["fnp-c", "US"]
+    ],
+    "related": ["nclex", "cmsrn"]
+  },
+  "shareCard": {
+    "description": "Practice for the FNP certification exam: assessment, diagnosis, prescribing and follow-up across the lifespan, in the blueprint's proportions."
+  },
+  "teacherLed": "a family nurse practitioner program",
+  "facts": {
+    "answer": "The FNP-C exam is the Nurse Practitioner Certification Board (NPCB, formerly AANPCB) certification exam for family nurse practitioners. It has 150 multiple-choice questions, 135 scored and 15 unscored pretest questions, with 3 hours to finish. NPCB sets the passing score by a standard-setting method and does not report it as a percentage.",
+    "rows": [
+      { "label": "Questions", "value": "150 multiple choice (135 scored, 15 pretest)" },
+      { "label": "Time", "value": "3 hours" },
+      { "label": "Pass mark", "value": "Set by standard setting, not a percentage" },
+      { "label": "Domains", "value": "Assess 32%, Diagnose 27%, Plan 27%, Evaluate 15%" },
+      { "label": "Retakes", "value": "Up to 3 attempts per calendar year" }
+    ],
+    "basedOn": "the NPCB Family Nurse Practitioner Candidate Handbook (updated June 2026) and its FNP Examination Blueprint, checked December 2026",
+    "source": {
+      "name": "NPCB: Family Nurse Practitioner Candidate Handbook",
+      "url": "https://www.aanpcert.org/wp-content/uploads/FNP-Candidate-Handbook-06-04-2026.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FNP Practice Test 2026 - Family Nurse Practitioner Exam Prep",
+    "metaDescription": "FNP practice: 200 original questions on assessment, diagnosis, prescribing, health promotion and follow-up across the lifespan, on the NPCB FNP-C blueprint. Start free.",
+    "description": "Practice for the NPCB Family Nurse Practitioner (FNP-C) certification exam: 200 original questions across the four practice domains of the FNP Examination Blueprint, from history, developmental milestones, physical examination and screening to diagnosis in adults and children, prescribing, health promotion, referral and follow-up. Four 50-question tests in the blueprint's proportions with a 70% practice pass mark and an explanation on every question.",
+    "keywords": "FNP practice test, FNP practice questions, AANP FNP exam, FNP-C practice exam, family nurse practitioner certification exam, NPCB FNP exam 2026, nurse practitioner board exam questions",
+    "currency": "USD",
+    "subtitle": "200 FNP questions on the NPCB blueprint, newborn to older adult. Free to start, no account needed.",
+    "featureList": [
+      "200 family nurse practitioner practice questions",
+      "4 practice tests of 50 questions with a 70% practice pass mark",
+      "Tests weighted like the NPCB FNP Examination Blueprint",
+      "4 training sets by practice domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by practice domain, from History & Physical Exam to Education & Evaluation. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the FNP blueprint, with a 70% practice pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NPCB FNP Examination Blueprint",
+    "blueprintIntro": "NPCB publishes how many of the 135 scored questions come from each of four practice domains, and the practice tests here keep that split in 50 questions. The blueprint is organized by what a nurse practitioner does, not by body system, and a second dimension spreads questions across ages: older adults carry the most, and newborns to children together about one in eight.",
+    "contentAreas": [
+      { "name": "Assess", "weight": "32% (43 items)" },
+      { "name": "Diagnose", "weight": "27% (36 items)" },
+      { "name": "Plan", "weight": "27% (36 items)" },
+      { "name": "Evaluate", "weight": "15% (20 items)" }
+    ],
+    "studyHeading": "How to Pass the FNP Certification Exam",
+    "studyTips": [
+      {
+        "title": "Know the screening ages cold",
+        "body": "Assessment is the largest domain. Learn the USPSTF ages and intervals for blood pressure, colorectal, lung, cervical, breast, AAA, osteoporosis, hepatitis C and HIV screening, and the developmental milestones and screening visits for young children."
+      },
+      {
+        "title": "Learn the cut points",
+        "body": "Many questions turn on a number: blood pressure stages, A1C and glucose thresholds for diabetes and prediabetes, TSH patterns, hypoglycemia levels. Know where each category starts and what the next step is."
+      },
+      {
+        "title": "Practise first-line treatment and its follow-up",
+        "body": "For each common condition, know the first-line drug and dose, the main warning for that drug, and when to recheck: TSH after a levothyroxine change, A1C after a treatment change, rescreening three months after an STI."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. Aim for 80% or better on all four practice tests before you book, so you have room to spare. After each test, drill the questions you missed and retrain your weakest domain."
+      }
+    ],
+    "faqHeading": "FNP Certification Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the FNP exam?",
+        "a": "The NPCB FNP certification exam has 150 multiple-choice questions. 135 are scored and 15 are unscored pretest questions, and you have 3 hours. You get a preliminary pass or fail result at the test center, and NPCB releases the official result after it has reviewed all your eligibility documents."
+      },
+      {
+        "q": "What is the passing score for the FNP exam?",
+        "a": "NPCB sets the passing score with a recognized standard-setting method and does not report scores as a percentage of correct answers. The 70% on Tigertest's practice tests is a practice marker, not NPCB's standard, so aim well above it."
+      },
+      {
+        "q": "What does the FNP exam cover?",
+        "a": "The blueprint in NPCB's June 2026 handbook spreads the 135 scored questions over four practice domains: Assess 43, Diagnose 36, Plan 36 and Evaluate 20. A second dimension spreads them across ages: newborn 3, infant 4, toddler 5, child 6, adolescent 12, young adult 30, middle adult 35 and older adult 40."
+      },
+      {
+        "q": "Is this the AANP or the ANCC exam?",
+        "a": "These tests model the NPCB FNP exam, the board formerly called the AANP Certification Board, which awards the FNP-C credential. The ANCC Family Nurse Practitioner exam (FNP-BC) is a different exam with its own blueprint and format and is not modelled here, although most of the clinical content overlaps."
+      },
+      {
+        "q": "How many times can I take the FNP exam?",
+        "a": "NPCB allows family nurse practitioner candidates up to three attempts per calendar year. To retake the exam you submit a re-examination application and payment after you receive your official score notification, and the eligibility rules in effect at that time apply."
+      },
+      {
+        "q": "Are these the real FNP exam questions?",
+        "a": "No. NPCB exam questions are confidential. Every question here is written by Tigertest from the published blueprint and from US clinical guidance such as USPSTF, CDC, ADA and ACC/AHA recommendations. Tigertest is not affiliated with NPCB, AANP or ANCC."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your FNP Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all four practice domains.",
+    "teachClass": "a family nurse practitioner class",
+    "teachWhat": "practice domains"
+  }
+}

@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("Where does an accrued expense appear in the statement of financial position?",
+ "Current liability",
+ ["Current asset", "Non-current liability", "Deduction from capital"],
+ "An accrual is an expense incurred but not yet paid, so it is owed at the year end and shown as a current liability. It also increases the expense for the period.", T("F026")),
+("Rent of £12,000 for the next 12 months is paid on 1 October. What is the prepayment at 31 December?",
+ "£9,000",
+ ["£3,000", "£12,000", "£6,000"],
+ "Three months belong to this year and nine months to next year, so 9/12 of £12,000 is prepaid.", T("F027")),
+("How is last year's accrued expense dealt with at the start of the new period?",
+ "Reversed by crediting the expense",
+ ["Reversed by debiting the expense", "Kept as a liability until paid", "Transferred to opening capital"],
+ "The opening accrual is reversed with a credit to the expense account, which reduces the new period's charge when the bill is paid.", T("F028")),
+("Commission income earned but not yet received at the year end is shown as what?",
+ "Current asset",
+ ["Current liability", "Deferred income", "Reduction in revenue"],
+ "Income earned but not received is accrued income, a current asset. Income received in advance would be a liability.", T("F029")),
+("Which journal writes off an irrecoverable debt?",
+ "Dr irrecoverable debts, Cr receivables control",
+ ["Dr receivables control, Cr irrecoverable debts", "Dr irrecoverable debts, Cr allowance account", "Dr allowance account, Cr sales revenue"],
+ "The expense is debited and the debt is removed by crediting the receivables ledger control account. The allowance for doubtful receivables is a separate estimate.", T("F030")),
+("The allowance for doubtful receivables rises from £2,000 to £2,600. What is charged to profit or loss?",
+ "£600",
+ ["£2,600", "£2,000", "£4,600"],
+ "Only the change in the allowance is charged. The increase of £600 is the expense for the year.", T("F031")),
+("Item X cost £50 with NRV £40; item Y cost £30 with NRV £45. What is closing inventory?",
+ "£70",
+ ["£80", "£85", "£95"],
+ "Each item is valued at the lower of cost and NRV: £40 for X and £30 for Y. Comparing the totals of £80 and £85 would be wrong.", T("F033")),
+("Closing inventory is overstated by £2,000. What is the effect on profit for the year?",
+ "Overstated by £2,000",
+ ["Understated by £2,000", "No effect on profit", "Overstated by £4,000"],
+ "Higher closing inventory lowers cost of sales by £2,000, so profit is overstated by the same amount.", T("F036")),
+]

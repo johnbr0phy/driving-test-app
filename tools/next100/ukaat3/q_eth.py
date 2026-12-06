@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("Which of these is one of the five fundamental principles of professional ethics?",
+ "Objectivity",
+ ["Independence", "Transparency", "Loyalty"],
+ "The five fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour.", T("F185")),
+("An accountant prepares the accounts of her brother's business. Which threat does this create?",
+ "Familiarity",
+ ["Self-review", "Advocacy", "Intimidation"],
+ "A close family relationship with the client creates a familiarity threat to objectivity.", T("F186")),
+("An accountant is asked to check a budget she prepared herself last year. Which threat is this?",
+ "Self-review",
+ ["Familiarity", "Self-interest", "Advocacy"],
+ "Reviewing or relying on your own earlier work is a self-review threat.", T("F187")),
+("A manager threatens dismissal unless reported figures are changed. Which threat is this?",
+ "Intimidation",
+ ["Self-interest", "Familiarity", "Advocacy"],
+ "Actual or perceived pressure such as a threat of dismissal is an intimidation threat.", T("F189")),
+("An accountant's bonus depends on the profit figure she prepares. Which threat does this create?",
+ "Self-interest",
+ ["Intimidation", "Self-review", "Familiarity"],
+ "A bonus linked to reported profit gives the accountant a personal interest in the figures, a self-interest threat.", T("F190")),
+("In what order do the three stages of money laundering happen?",
+ "Placement, layering, integration",
+ ["Layering, placement, integration", "Placement, integration, layering", "Integration, layering, placement"],
+ "Criminal money is first placed into the financial system, then layered to hide its source, then integrated into the legitimate economy.", T("F192")),
+("After a money laundering report, an accountant warns the client it was made. What offence is this?",
+ "Tipping off",
+ ["Failure to report", "Concealing criminal property", "Breach of confidentiality"],
+ "Telling someone that a report has been made, where this is likely to prejudice an investigation, is tipping off.", T("F193")),
+("Who decides whether a suspicious activity report is sent to the NCA?",
+ "Nominated officer",
+ ["Employee who spotted it", "Finance director", "Firm's external auditor"],
+ "Employees report suspicions to the nominated officer, who decides whether to submit a suspicious activity report to the NCA.", T("F194")),
+]

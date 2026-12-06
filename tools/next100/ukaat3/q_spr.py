@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("A range holds 6 numbers, 2 text labels and 2 blank cells. What does COUNT return?",
+ "6 cells",
+ ["8 cells", "10 cells", "2 cells"],
+ "COUNT counts only cells holding numbers. COUNTA would return 8, counting the labels too.", T("F105")),
+("Cells A1:A10 hold 6 numbers, 2 text labels and 2 blanks. What does =COUNTA(A1:A10) return?",
+ "8 cells",
+ ["6 cells", "10 cells", "4 cells"],
+ "COUNTA counts every cell that is not empty, so the 6 numbers and 2 labels give 8.", T("F105")),
+("A sheet lists sales by region. What does SUMIF do with that range?",
+ "Adds the cells meeting a condition",
+ ["Counts the cells meeting a condition", "Adds every number in the range", "Returns the value in a matching row"],
+ "SUMIF adds the cells that meet a condition. COUNTIF counts them instead of adding them.", T("F106")),
+("What does =ROUNDUP(2.341,1) return?",
+ "2.4",
+ ["2.3", "2.34", "3"],
+ "ROUNDUP always rounds away from zero, here to one decimal place.", T("F107")),
+("What does =ROUNDDOWN(-3.78,0) return?",
+ "-3",
+ ["-4", "-3.8", "-3.7"],
+ "ROUNDDOWN always rounds toward zero, so -3.78 to no decimal places becomes -3.", T("F107")),
+("How does VLOOKUP find the value it returns?",
+ "Searches the first column, returns from that row",
+ ["Searches the top row, returns from that column", "Searches the last column, returns from that row", "Searches every cell, returns the first match"],
+ "VLOOKUP looks down the first column. HLOOKUP searches across the top row instead.", T("F108")),
+("Which formula auditing tool shows the cells that a selected formula uses?",
+ "Trace Precedents",
+ ["Trace Dependents", "Show Formulas", "Error Checking"],
+ "Trace Precedents draws arrows from the cells a formula uses. Trace Dependents shows formulas that use the selected cell.", T("F109")),
+("Which function returns a future value along a straight-line trend from existing values?",
+ "FORECAST",
+ ["GROWTH", "AVERAGEIF", "SUMPRODUCT"],
+ "FORECAST predicts a value on a linear trend. GROWTH fits an exponential curve, and the others summarise existing data.", T("F111")),
+]

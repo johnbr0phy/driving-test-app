@@ -44,6 +44,41 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faaamp: {
+    answer:
+      "The FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test is the Powerplant written test for the FAA mechanic certificate. It has 100 multiple-choice questions, two hours to answer them and a 70% passing score, and it covers the 13 Powerplant subject areas of the Aviation Mechanic ACS. After passing the written tests, applicants take an oral and a practical test.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA companion guide to the Aviation Mechanic ACS (FAA-G-ACS-1, Change 1) and FAA-S-ACS-1, checked December 2026",
+    source: { name: "FAA: Companion Guide to the Aviation Mechanic General, Airframe, and Powerplant ACS", url: "https://www.faa.gov/sites/faa.gov/files/Amt_acs_companion_guide.pdf" },
+  },
+  ukaat3: {
+    answer:
+      "The AAT Level 3 Diploma in Accounting is assessed by four computer-based unit assessments set and marked by AAT: Financial Accounting: Preparing Financial Statements (40% of the grade, 2 hours 30 minutes), Management Accounting Techniques (30%, 2 hours 30 minutes), Business Awareness (15%, 2 hours 30 minutes) and Tax Processes for Businesses (15%, 1 hour 30 minutes). The pass mark is 70% on every assessment.",
+    rows: [
+      { label: "Assessments", value: "4 computer-based unit assessments" },
+      { label: "Time", value: "2 h 30 min each, Tax Processes 1 h 30 min" },
+      { label: "Pass mark", value: "70% on each assessment" },
+    ],
+    basedOn: "AAT's Level 3 Diploma in Accounting qualification specification (version 5.13, September 2026), checked December 2026",
+    source: { name: "AAT: Level 3 Diploma in Accounting qualification specification", url: "https://aat.org.uk/files/AAT-Level-3-Diploma-in-Accounting-qualification-specification.pdf" },
+  },
+  fnp: {
+    answer:
+      "The FNP-C exam is the Nurse Practitioner Certification Board (NPCB, formerly AANPCB) certification exam for family nurse practitioners. It has 150 multiple-choice questions, 135 scored and 15 unscored pretest questions, with 3 hours to finish. NPCB sets the passing score by a standard-setting method and does not report it as a percentage.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice (135 scored, 15 pretest)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "Set by standard setting, not a percentage" },
+      { label: "Domains", value: "Assess 32%, Diagnose 27%, Plan 27%, Evaluate 15%" },
+      { label: "Retakes", value: "Up to 3 attempts per calendar year" },
+    ],
+    basedOn: "the NPCB Family Nurse Practitioner Candidate Handbook (updated June 2026) and its FNP Examination Blueprint, checked December 2026",
+    source: { name: "NPCB: Family Nurse Practitioner Candidate Handbook", url: "https://www.aanpcert.org/wp-content/uploads/FNP-Candidate-Handbook-06-04-2026.pdf" },
+  },
   ai200: {
     answer:
       "Microsoft Exam AI-200, Developing AI Cloud Solutions on Azure, earns the Microsoft Certified: Azure AI Cloud Developer Associate certification. It is a proctored exam of 120 minutes that may include interactive components, and you need a score of 700 or greater to pass. It covers containerized solutions, Azure data services for AI, messaging and Azure Functions, and security and monitoring. Microsoft retired the earlier developer exam, AZ-204, on July 31, 2026.",

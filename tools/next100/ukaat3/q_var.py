@@ -1,0 +1,38 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m); T = _m.T
+Q = [
+("When a budget is flexed to the actual volume, which costs stay at the original budget?",
+ "Fixed costs",
+ ["Variable costs", "Direct materials", "Direct labour paid per unit"],
+ "A flexed budget restates revenue and variable costs for actual volume. Fixed costs stay at the original budget.", T("F098")),
+("Budgeted revenue is £50,000 for 5,000 units. Actual volume is 6,000 units. What is the flexed revenue?",
+ "£60,000",
+ ["£55,000", "£41,667", "£66,000"],
+ "Revenue is variable, so it is flexed at £10 a unit for 6,000 units.", T("F098")),
+("Why are actual results compared with a flexed budget instead of the original fixed budget?",
+ "So variances are not caused just by a different output level",
+ ["So variances measure how much the output change moved profit", "So the original plan stays as the target", "So variances leave out any change in prices"],
+ "Comparing with a flexed budget means the variances show price and efficiency, not just a change in volume.", T("F100")),
+("Which budget is updated by adding a new period as each period ends?",
+ "Rolling budget",
+ ["Flexed budget", "Fixed budget", "Zero-based budget"],
+ "A rolling budget is continuously updated by adding a new period when one ends.", T("F101")),
+("The materials budget is £30,000 for 10,000 units. Actual output of 12,000 units cost £37,500. What is the variance?",
+ "£1,500 adverse",
+ ["£7,500 adverse", "£1,500 favourable", "£7,500 favourable"],
+ "Flexed to 12,000 units the budget is £36,000. Actual cost of £37,500 is £1,500 more, so the variance is adverse.", T("F102")),
+("Budgeted materials are £20,000 for 4,000 units. Producing 5,000 units used materials costing £24,000. What is the variance?",
+ "£1,000 favourable",
+ ["£4,000 adverse", "£1,000 adverse", "£4,000 favourable"],
+ "The flexed budget is £5 x 5,000, which is £25,000. Actual cost of £24,000 is £1,000 less.", T("F102")),
+("A cost is £10,000 fixed plus £2 a unit, budgeted at 5,000 units. What is the flexed cost at 6,000 units?",
+ "£22,000",
+ ["£12,000", "£24,000", "£20,000"],
+ "Only the variable part flexes: £10,000 plus £2 x 6,000. Scaling the whole £20,000 by 6/5 would wrongly give £24,000.", T("F103")),
+("A firm switches to cheaper, lower-grade material. Which pair of variances is most likely?",
+ "Materials favourable, labour adverse",
+ ["Materials adverse, labour favourable", "Materials favourable, labour favourable", "Materials adverse, labour adverse"],
+ "Cheaper material saves on price, but lower grade can cause more waste and handling, so labour costs rise.", T("F104")),
+]

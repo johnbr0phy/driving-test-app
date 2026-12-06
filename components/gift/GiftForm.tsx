@@ -192,7 +192,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
           </div>
           {when === "date" && (
             <div className="mt-3">
-              <input type="date" aria-label="Delivery date" className={field} min={minDay} max={maxDay} value={day} onChange={(e) => setDay(e.target.value)} />
+              <input type="date" aria-label="Delivery date" className={`${field} block min-w-0 max-w-full appearance-none min-h-[2.875rem] text-left [&::-webkit-date-and-time-value]:text-left`} min={minDay} max={maxDay} value={day} onChange={(e) => setDay(e.target.value)} />
               <p className="mt-1 text-xs text-gray-500">It arrives at about 8am your time on that day.</p>
             </div>
           )}

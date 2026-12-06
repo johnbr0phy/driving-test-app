@@ -3,12 +3,12 @@
 ITEMS = [
 # ---- Test 1 (11) ----
 Q(1, 2, "Discovery and wave planning",
-  "A company new to AWS must inventory its on-premises servers, map dependencies and group them into waves. Which service fits?",
+  "A company must inventory its on-premises servers, map their dependencies and plan prioritized migration waves in one service. Which fits?",
   ["AWS Transform",
-   "Systems Manager Inventory",
-   "AWS Resilience Hub",
-   "AWS Elastic Disaster Recovery"],
-  "AWS Transform collects on-premises server inventory, finds dependencies and builds prioritized migration waves. Systems Manager Inventory only collects metadata from managed nodes, and Application Discovery Service and Migration Hub are closed to new customers, with AWS pointing them to AWS Transform."),
+   "AWS Transform MGN",
+   "Migration Evaluator",
+   "Systems Manager Inventory"],
+  "AWS Transform discovers on-premises inventory, maps dependencies and builds prioritized migration waves. Migration Evaluator builds a cost business case and can show server dependencies but does not plan waves, and AWS Transform MGN replicates and cuts over servers grouped into waves rather than discovering them."),
 Q(1, 2, "Rehost at scale",
   "Hundreds of VMware servers must move to EC2 unchanged, with cutover windows of minutes. Which approach fits?",
   ["Rehost with AWS Transform MGN",

@@ -53,17 +53,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Discovery and wave planning",
-    "stem": "A company new to AWS must inventory its on-premises servers, map dependencies and group them into waves. Which service fits?",
+    "stem": "A company must inventory its on-premises servers, map their dependencies and plan prioritized migration waves in one service. Which fits?",
     "options": [
-      "Systems Manager Inventory",
-      "AWS Resilience Hub",
-      "AWS Elastic Disaster Recovery",
-      "AWS Transform"
+      "AWS Transform",
+      "Migration Evaluator",
+      "AWS Transform MGN",
+      "Systems Manager Inventory"
     ],
     "correct": [
-      3
+      0
     ],
-    "explanation": "AWS Transform collects on-premises server inventory, finds dependencies and builds prioritized migration waves. Systems Manager Inventory only collects metadata from managed nodes, and Application Discovery Service and Migration Hub are closed to new customers, with AWS pointing them to AWS Transform."
+    "explanation": "AWS Transform discovers on-premises inventory, maps dependencies and builds prioritized migration waves. Migration Evaluator builds a cost business case and can show server dependencies but does not plan waves, and AWS Transform MGN replicates and cuts over servers grouped into waves rather than discovering them."
   },
   {
     "id": "SAP-T1-004",
@@ -437,17 +437,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Third-party role assumption",
-    "stem": "A monitoring vendor assumes a role in thousands of customer accounts. What stops another customer tricking the vendor into using your role?",
+    "stem": "A vendor assumes roles in thousands of customer accounts. Which trust condition stops one customer steering the vendor into another's account?",
     "options": [
-      "Permissions boundary on the role",
-      "Short role session duration",
-      "Require MFA in the trust policy",
-      "sts:ExternalId condition in trust"
+      "One external ID shared by all customers",
+      "Principal limited to the vendor role ARN",
+      "Vendor-issued external ID per customer",
+      "Customer-chosen ID the vendor sends"
     ],
     "correct": [
-      3
+      2
     ],
-    "explanation": "Requiring a vendor-issued, customer-unique external ID in the trust policy prevents the confused deputy problem, because another customer cannot control the ID the vendor sends. A boundary or short session limits what the role does, not who can make the vendor assume it."
+    "explanation": "The external ID must be unique among the vendor's customers and controlled by the vendor, so another customer cannot change the ID the vendor sends. A customer-chosen or shared ID can be copied, and narrowing the principal to the vendor role does not help because that role is the deputy."
   },
   {
     "id": "SAP-T1-022",
@@ -584,17 +584,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Continuous image scanning",
-    "stem": "Container images must be rescanned as new CVEs appear, including flaws in language packages. Which ECR setting fits?",
+    "stem": "Images run in production for months and must be rescanned whenever a relevant CVE is published, covering language packages. Which ECR setup fits?",
     "options": [
-      "Basic scans run by hand weekly",
-      "Image tag immutability on",
-      "Basic scanning on every push",
-      "Enhanced scanning with Inspector"
+      "Enhanced scanning, continuous",
+      "Enhanced scanning, on push only",
+      "Basic scans rerun every night",
+      "Basic scanning on every push"
     ],
     "correct": [
-      3
+      0
     ],
-    "explanation": "ECR enhanced scanning uses Amazon Inspector to scan OS and programming language packages on push and continuously as new vulnerabilities appear. Basic scanning checks OS packages only, on push or manually."
+    "explanation": "Enhanced continuous scanning uses Amazon Inspector to scan OS and language packages and rescans an image in use whenever a relevant new CVE is added. Enhanced on push scans only when an image is pushed, and basic scanning covers OS packages only, so scheduled reruns still miss language flaws."
   },
   {
     "id": "SAP-T1-029",
@@ -710,17 +710,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Evaluating a RAG app",
-    "stem": "A team wants another model to score a RAG app's answers and explain each score. What should it use?",
+    "stem": "A team must score thousands of RAG answers for correctness, with a written reason for each score and no staff reviewers. What should it use?",
     "options": [
-      "CloudWatch anomaly detection",
-      "Guardrails content filters",
       "Bedrock LLM-as-a-judge evaluation",
-      "Human worker evaluation job"
+      "CloudWatch anomaly detection",
+      "Human worker evaluation job",
+      "Programmatic model evaluation job"
     ],
     "correct": [
-      2
+      0
     ],
-    "explanation": "Amazon Bedrock Evaluations offers LLM-as-a-judge, where a second model scores responses and explains each score, and it supports RAG evaluation for Knowledge Bases. A human job uses your own staff instead of a model."
+    "explanation": "Amazon Bedrock Evaluations offers LLM-as-a-judge, where a second model scores each response and explains the score, and it supports RAG evaluation for knowledge bases. A programmatic job computes metrics without per-answer reasons, and a human worker job needs your own staff."
   },
   {
     "id": "SAP-T1-035",
@@ -880,15 +880,15 @@
     "skill": "Real user experience",
     "stem": "Real visitors report slow pages on some networks. The team needs per-session load times and errors linked to backend traces. What fits?",
     "options": [
-      "CloudWatch Internet Monitor",
+      "Synthetics canaries with X-Ray tracing",
       "CloudWatch RUM with X-Ray tracing on",
-      "X-Ray active tracing on the API",
-      "Synthetics canaries in each Region"
+      "Application Signals with X-Ray traces",
+      "Internet Monitor with X-Ray tracing on"
     ],
     "correct": [
       1
     ],
-    "explanation": "CloudWatch RUM collects page load times and client errors from real user sessions, and with X-Ray active tracing turned on its page requests connect to backend traces. Internet Monitor reports network health by location and ISP from AWS traffic data, not browser sessions, and canaries measure scripted robots, not visitors."
+    "explanation": "CloudWatch RUM collects page load times and client errors from real user sessions, and with X-Ray tracing on its page requests connect to backend traces. Canaries with tracing measure scripted robots, Application Signals reports service-side metrics and traces, and Internet Monitor reports network health by location and ISP, not browser sessions."
   },
   {
     "id": "SAP-T1-043",
@@ -2609,17 +2609,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Standard instrumentation",
-    "stem": "Teams want one open, vendor-neutral SDK for traces and metrics sent to X-Ray and CloudWatch. What should they adopt?",
+    "stem": "Teams want to instrument code once for traces and metrics sent to X-Ray and CloudWatch, and keep that code if the back end changes. What fits?",
     "options": [
       "X-Ray SDK in each service",
+      "X-Ray SDK plus PutMetricData calls",
       "AWS Distro for OpenTelemetry",
-      "CloudWatch agent, logs only",
-      "CloudTrail data events"
+      "CloudWatch agent, logs only"
     ],
     "correct": [
-      1
+      2
     ],
-    "explanation": "ADOT is the AWS-supported distribution of OpenTelemetry, with SDKs, agents and collectors that send traces and metrics to X-Ray, CloudWatch and other back ends. The X-Ray SDK ties code to one tracing service."
+    "explanation": "ADOT is the AWS-supported distribution of OpenTelemetry, with SDKs, agents and collectors that send traces and metrics to X-Ray, CloudWatch and other back ends. The X-Ray SDK with PutMetricData covers both signals but ties the code to AWS-specific APIs."
   },
   {
     "id": "SAP-T2-049",
@@ -2714,17 +2714,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Quota warnings",
-    "stem": "Operators want a warning before EC2 usage reaches an account limit. What should they set up?",
+    "stem": "Teams want a warning at 80 percent of each account's EC2 vCPU quota that stays correct after quota increases. What should they build?",
     "options": [
-      "Auto Scaling maximum capacity",
-      "Config rule on instance count",
-      "Budgets alert on monthly spend",
-      "Service Quotas CloudWatch alarm"
+      "Budgets usage alert near the quota",
+      "Auto Scaling max set below the quota",
+      "Alarm at a fixed count under the quota",
+      "Alarm on usage / SERVICE_QUOTA"
     ],
     "correct": [
       3
     ],
-    "explanation": "In the Service Quotas console you can create a CloudWatch alarm on a quota's utilization with your own threshold. Budgets track spend, not quota use."
+    "explanation": "The SERVICE_QUOTA metric math function returns the quota for a usage metric, so an alarm on usage divided by it tracks the applied value after an increase. A fixed alarm count, an Auto Scaling maximum or a Budgets threshold must be edited by hand each time the quota changes."
   },
   {
     "id": "SAP-T2-054",
@@ -3413,17 +3413,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Testing with no users",
-    "stem": "A checkout flow must be tested every minute, even at night when no customers visit. Which feature fits?",
+    "stem": "A five-step checkout must be exercised every minute, even overnight with no visitors, alerting if any step fails. What fits?",
     "options": [
-      "X-Ray sampling rule",
       "CloudWatch Synthetics canary",
-      "Container Insights logs",
-      "CloudWatch RUM app monitor"
+      "Route 53 health check on the URL",
+      "CloudWatch RUM app monitor",
+      "Application Signals SLO on checkout"
     ],
     "correct": [
-      1
+      0
     ],
-    "explanation": "Synthetics canaries are scripts that run on a schedule, as often as once a minute, and can drive a headless browser through a flow. RUM needs real visitors to produce data."
+    "explanation": "Synthetics canaries are scripts that run on a schedule, as often as once a minute, and can drive a headless browser through every step. A Route 53 health check requests one endpoint and checks the status or a string, and Application Signals SLOs and RUM need real traffic to produce data."
   },
   {
     "id": "SAP-D-011",
@@ -3791,17 +3791,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Encrypting Direct Connect",
-    "stem": "A company has a 100 Gbps dedicated Direct Connect connection and must encrypt traffic at Layer 2 to AWS. What fits?",
+    "stem": "A 100 Gbps dedicated Direct Connect link must be encrypted hop by hop between the customer router and the AWS device. What fits?",
     "options": [
-      "TLS between every app and AWS",
-      "MACsec on that connection",
+      "Site-to-Site VPN on a public VIF",
       "IPsec VPN on a transit VIF",
-      "Site-to-Site VPN over the connection"
+      "MACsec on the dedicated port",
+      "TLS from each app to AWS"
     ],
     "correct": [
-      1
+      2
     ],
-    "explanation": "MACsec gives Layer 2 point-to-point encryption between the customer router and the Direct Connect device, and it is supported on 10, 100 and 400 Gbps dedicated connections. Both VPN options build IPsec tunnels at the IP layer, and TLS protects single app sessions, not the link."
+    "explanation": "MACsec gives Layer 2 point-to-point encryption between the customer router and the Direct Connect device, and it is supported on 10, 100 and 400 Gbps dedicated connections. Both VPN options build IPsec tunnels at the IP layer between tunnel endpoints, and TLS protects single app sessions, not the link."
   },
   {
     "id": "SAP-D-029",
@@ -3854,17 +3854,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "File storage tiers",
-    "stem": "EFS files are rarely read after 60 days, but an old file must be fast again once someone opens it. What costs least?",
+    "stem": "EFS files go cold after 60 days, but some later become busy again and are read many times a day. Which automatic setup costs least?",
     "options": [
-      "Copy old files to S3 Glacier, restore when asked",
-      "Lifecycle policy to IA, then Standard on first access",
-      "AWS Backup cold storage, restore files on request",
-      "One Zone storage class for every file in the system"
+      "Archive at 60 days, stays there on read",
+      "IA at 60 days, file stays in IA on read",
+      "IA at 60 days, Standard on first access",
+      "Backups moved to cold tier at 60 days"
     ],
     "correct": [
-      1
+      2
     ],
-    "explanation": "An EFS lifecycle policy moves files to Infrequent Access after a set number of days without access, and can move them back to Standard on first access. Replication and backups add copies rather than tiering live files."
+    "explanation": "An EFS lifecycle policy can move files to Infrequent Access after days without access and move them back to Standard on first access, so busy files stop paying IA per-read charges and get Standard latency. By default files stay in IA or Archive when read, and backup tiering adds copies while live files stay in Standard."
   },
   {
     "id": "SAP-D-032",

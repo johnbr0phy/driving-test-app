@@ -281,6 +281,7 @@ writer could not confirm on a fetched AWS page (listed per domain below).
 - RDS reserved DB instances, https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithReservedDBInstances.html, fetched 2026-12-06: size flexibility engines, not SQL Server or Oracle License Included.
 - AWS Backup plan options, https://docs.aws.amazon.com/aws-backup/latest/devguide/plan-options-and-configuration.html, fetched 2026-12-06: 90 days minimum in cold storage; retention at least 90 days past the transition.
 - Data Lifecycle Manager, https://docs.aws.amazon.com/ebs/latest/userguide/snapshot-lifecycle.html, fetched 2026-12-06: background (no item keyed).
+- EFS lifecycle (recheck), https://docs.aws.amazon.com/efs/latest/ug/lifecycle-management-efs.html, fetched 2026-12-06: transition into IA and into Archive; by default files stay in IA or Archive when accessed; On first access back to Standard advised for fastest latency.
 - CloudWatch Logs log classes, https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CloudWatch_Logs_Log_Classes.html, fetched 2026-12-06: Essentials has lower ingestion price, keeps Insights, drops metric and subscription filters; class fixed at creation.
 
 ## Not confirmed, left out
@@ -324,6 +325,7 @@ writer could not confirm on a fetched AWS page (listed per domain below).
 - S3 Multi-Region Access Point failover controls, https://docs.aws.amazon.com/AmazonS3/latest/userguide/MrapFailover.html, fetched 2026-12-06: active-passive routing, GET and PUT shift to the active bucket, two-way CRR keeps buckets in sync.
 - CloudFront origin failover, https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/high_availability_origin_failover.html, fetched 2026-12-06: fails over only for GET, HEAD and OPTIONS.
 - Strangler fig pattern, https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/strangler-fig.html, fetched 2026-12-06: proxy layer such as API Gateway routes calls to monolith or new service by API URL; big bang is risky.
+- Migration Evaluator, https://aws.amazon.com/migration-evaluator/, fetched 2026-12-06: data-driven business case with projected costs, right-sizing and licensing options; footprint snapshot can show server dependencies; no wave planning mentioned.
 
 Not confirmed, left out: multi-cluster EKS specifics (no EKS multi-cluster page fetched; the one container item uses only Global Accelerator and Route 53 facts); Elastic Disaster Recovery RPO/RTO figures; Resilience Hub CI/CD integration details; AWS Backup restore testing feature.
 
@@ -376,5 +378,12 @@ Not confirmed, left out: multi-cluster EKS specifics (no EKS multi-cluster page 
 - Termination protection, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-protect-stacks.html, fetched 2026-12-06: applies only to attempts to delete stacks.
 - Import resources into a stack, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/resource-import.html and https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/import-resources-manually.html, fetched 2026-12-06: import existing resources without delete and recreate via a change set; each imported resource needs a DeletionPolicy; import creates no new resources.
 - Circuit breaker pattern, https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/circuit-breaker.html, fetched 2026-12-06: open circuit returns immediate failure; retries during long failures consume threads and add load; expiry then test.
+- Metric math functions, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/using-metric-math.html, fetched 2026-12-06: SERVICE_QUOTA returns the service quota for a usage metric, used to alarm as usage approaches the quota.
+- Scanning ECR images with Inspector, https://docs.aws.amazon.com/inspector/latest/user/scanning-ecr.html, fetched 2026-12-06: enhanced scanning covers OS and language packages; continuous scanning rescans on push and when a relevant new CVE is added, for images pushed or in use within the re-scan duration; on push scans only at push.
+- Canaries and X-Ray tracing, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries_tracing.html, fetched 2026-12-06: active X-Ray tracing for Puppeteer and Java canaries; canary appears as a client node on the trace map.
+- Route 53 health check status, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-determining-health-of-endpoints.html, fetched 2026-12-06: requests to one endpoint every 10 or 30 seconds; status code and optional string match in the response body.
+- Application Signals, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Application-Monitoring-Sections.html, fetched 2026-12-06: collects metrics and traces from instrumented services on EC2, ECS, EKS, Lambda; SLOs; works with RUM and Synthetics but does not replace them.
+- Evaluate Bedrock resources (recheck), https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation.html, fetched 2026-12-06: programmatic jobs compute metrics; judge model scores and explains each response; human worker jobs use your own staff.
+- The confused deputy problem (recheck, used by sapIdentity.py), https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html, fetched 2026-12-06: external ID must be unique among the vendor's customers and controlled by the vendor, not its customers.
 
 Not confirmed, left out: CodeCommit open-to-new-customers status (page did not say; no CodeCommit item written); Systems Manager Automation rate controls (page returned empty); exact CloudFormation Hook invocation points; EventBridge cross-account delivery; jitter specifics (pattern page links out); Config conformance packs and retry settings.

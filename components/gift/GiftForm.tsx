@@ -25,7 +25,7 @@ const GIFT_UNLOCKS = [
   "The later training sets and practice tests on every exam",
   "Timed mock exams, where a test has them",
   "Full stats: accuracy on every question and what they keep getting wrong",
-  "Over 600 exams, from permit tests to licenses and certifications",
+  "Full access to all exams (600+), from permit tests to licenses and certifications",
   "One payment, theirs to keep. No subscription.",
 ];
 

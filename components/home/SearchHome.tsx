@@ -13,6 +13,7 @@ import { useSearchTracking } from "@/hooks/useSearchTracking";
 import { Region, TestRegion, regionInfo, regionOfTest } from "@/lib/region";
 import { normalizeQuery, searchAllTests, SearchHit, SearchResult } from "@/lib/testSearch";
 import { TEST_CATALOG } from "@/lib/testCatalog";
+import { homeSeasonTiger } from "@/lib/giftOccasions";
 import { asNotifyEmail } from "@/lib/test-requests";
 import { searchCopy, type SearchCopy } from "./searchCopy";
 
@@ -165,13 +166,17 @@ export function SearchHome({
   }
 
   const started = useTestsInProgress();
+  const seasonTiger = useMemo(() => homeSeasonTiger(region, new Date().toISOString().slice(0, 10)), [region]);
 
   return (
     <section aria-label={l.findYourTest} data-search-home data-searching={showResults || undefined} className="bg-white dark:bg-gray-950">
       <div className="mx-auto w-full max-w-2xl px-4">
         {/* The wordmark. Shrinks to one line while searching so results stay above a phone keyboard. */}
         <div className={`flex items-center justify-center ${showResults ? "gap-2 pt-3 pb-4" : "gap-3 pt-10 pb-3 sm:pt-[12vh] sm:pb-4"}`}>
-          <Image src="/tiger.png" alt="" width={96} height={96} priority className={showResults ? "w-8 h-8" : "w-16 h-16 sm:w-24 sm:h-24"} />
+          {/* The tiger opens /gift; in a Christmas market's season it is the Christmas gift tiger. */}
+          <Link href="/gift" aria-label="Give Tigertest Premium as a gift" className="shrink-0 rounded-full transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+            <Image src={seasonTiger ?? "/tiger.png"} alt="" width={96} height={96} priority className={showResults ? "w-8 h-8" : "w-16 h-16 sm:w-24 sm:h-24"} />
+          </Link>
           {headline ? (
             <p className={`font-extrabold tracking-tight text-gray-900 dark:text-gray-50 ${showResults ? "text-2xl" : "text-5xl sm:text-7xl"}`}>Tigertest</p>
           ) : (

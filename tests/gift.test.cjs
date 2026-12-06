@@ -157,3 +157,13 @@ test("US readers get the holiday season, everyone else Christmas", () => {
   assert.match(html, /Happy holidays,/);
   assert.doesNotMatch(html, /Christmas/);
 });
+
+test("the homepage tiger wears Christmas in Christmas markets for 30 days", () => {
+  const xmas = "/tigers/gift/christmas.webp";
+  assert.strictEqual(occ.homeSeasonTiger("US", "2026-11-24"), null);
+  assert.strictEqual(occ.homeSeasonTiger("US", "2026-11-25"), xmas);
+  assert.strictEqual(occ.homeSeasonTiger("UK", "2026-12-25"), xmas);
+  assert.strictEqual(occ.homeSeasonTiger("US", "2026-12-26"), null);
+  assert.strictEqual(occ.homeSeasonTiger("IN", "2026-12-10"), null);
+  assert.strictEqual(occ.homeSeasonTiger("ES", "2026-12-10"), null);
+});

@@ -149,3 +149,14 @@ export function occasionWording(o: GiftOccasion, region: Region | null): { name:
   }
   return { name: o.name, forLabel: o.forLabel, greeting: o.greeting, holidays: false };
 }
+
+/**
+ * The homepage tiger's look (components/home/SearchHome.tsx): the Christmas
+ * gift tiger in a Christmas market from 30 days before the day through the
+ * day itself, else null for the usual tiger. `today` is a UTC YYYY-MM-DD, so
+ * the server render and the browser agree.
+ */
+export function homeSeasonTiger(region: Region | null, today: string): string | null {
+  const next = upcomingOccasion(region, today, 30);
+  return next?.occasion.id === "christmas" ? giftTigerSrc("christmas") : null;
+}

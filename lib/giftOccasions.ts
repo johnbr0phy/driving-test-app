@@ -136,3 +136,16 @@ export function giftTigerId(id: unknown): string {
 
 export const giftTigerSrc = (id: unknown) => `/tigers/gift/${giftTigerId(id)}.webp`;
 export const giftTigerEmailPath = (id: unknown) => `/email/gift/${giftTigerId(id)}.png`;
+
+/**
+ * How an occasion is worded for a market. In the US the December season is
+ * "the holidays" more than Christmas (John, Dec 6 2026): the /gift headline
+ * and the season email say "this holiday season" there. The occasion itself,
+ * its tiger and the gift a buyer sends stay Christmas.
+ */
+export function occasionWording(o: GiftOccasion, region: Region | null): { name: string; forLabel: string; greeting: string | null; holidays: boolean } {
+  if (o.id === "christmas" && region === "US") {
+    return { name: "Holiday", forLabel: "this holiday season", greeting: "Happy holidays", holidays: true };
+  }
+  return { name: o.name, forLabel: o.forLabel, greeting: o.greeting, holidays: false };
+}

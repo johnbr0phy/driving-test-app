@@ -29,7 +29,7 @@ import {
   DAY_MS, JOHN_SENDER, MAX_BATCH, type UserDoc,
 } from "@/lib/cron-email";
 import { giftSeasonEmail, giftSeasonSubject } from "@/lib/email-templates";
-import { giftCampaignKey, openCampaigns } from "@/lib/giftOccasions";
+import { giftCampaignKey, occasionWording, openCampaigns } from "@/lib/giftOccasions";
 import { giftDateLabel } from "@/lib/gift";
 import { isRegion, regionOfTest, type Region } from "@/lib/region";
 import { isChildPath } from "@/lib/privacyRegion";
@@ -88,8 +88,9 @@ export async function GET(req: NextRequest) {
       const result = await processBatch({
         label: `gift-occasions:${occasion.id}`,
         emailKey: key,
-        subject: giftSeasonSubject(occasion.name),
-        template: (u) => giftSeasonEmail(u.voice, { id: occasion.id, name: occasion.name, forLabel: occasion.forLabel, dateLabel, greeting: occasion.greeting }),
+        // US readers get "this holiday season" for Christmas (occasionWording).
+        subject: (u) => giftSeasonSubject(occasionWording(occasion, marketOf(u)).forLabel),
+        template: (u) => giftSeasonEmail(u.voice, { id: occasion.id, dateLabel, ...occasionWording(occasion, marketOf(u)) }),
         users: audience.slice(0, budget),
         retryPolicy: (u) => makeSnapshotRetryPolicy(u.raw, { expiresAt: Date.parse(`${date}T00:00:00Z`), campaignGate: "GIFT_CAMPAIGN" }),
         sender: JOHN_SENDER,

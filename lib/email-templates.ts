@@ -881,11 +881,12 @@ export function giftRefundedEmail(c: Pick<GiftEmailContent, "recipientEmail">): 
 // Before a market's gift season (lib/giftOccasions.ts): Premium can be given
 // to someone else. Marketing mail: consent, unsubscribe link, from John.
 
-export function giftSeasonSubject(occasionName: string): string {
-  return `Give Tigertest Premium for ${occasionName} 🎁`;
+/** forLabel: "for Christmas", or "this holiday season" in the US. */
+export function giftSeasonSubject(forLabel: string): string {
+  return `Give Tigertest Premium ${forLabel} 🎁`;
 }
 
-export function giftSeasonEmail(v: EmailVoice, o: { id: string; name: string; forLabel: string; dateLabel: string; greeting: string | null }): string {
+export function giftSeasonEmail(v: EmailVoice, o: { id: string; name: string; forLabel: string; dateLabel: string; greeting: string | null; holidays?: boolean }): string {
   const campaign = `gift_${o.id.replace(/-/g, "_")}`;
   const gift = `${SITE}/gift?occasion=${encodeURIComponent(o.id)}&${utm(campaign)}`;
   return emailShell({
@@ -893,11 +894,11 @@ export function giftSeasonEmail(v: EmailVoice, o: { id: string; name: string; fo
     tiger: { src: `${SITE}${giftTigerEmailPath(o.id)}`, alt: "Tigertest tiger holding a gift" },
     expression: 1,
     voice: v,
-    title: giftSeasonSubject(o.name),
+    title: giftSeasonSubject(o.forLabel),
     preheader: "Know someone studying for a test? Send them Premium, on the day.",
     heading: "Know someone studying for a test?",
     body: [
-      p(`You can now give Tigertest Premium as a gift ${esc(o.forLabel)} (${esc(o.dateLabel)}). It adds the extra practice tests, training sets and full stats on every test on Tigertest, one-time, no subscription.`),
+      p(`You can now give Tigertest Premium as a gift ${esc(o.forLabel)}${o.holidays ? "" : ` (${esc(o.dateLabel)})`}. It adds the extra practice tests, training sets and full stats on every test on Tigertest, one-time, no subscription.`),
       p("Add a note and pick the day, and we'll email it to them that morning with a button to claim it. They don't need an account first, and you don't either."),
       cta(gift, "Send a gift"),
       p("Thanks for studying with Tigertest. If you are still preparing yourself, your practice is right where you left it."),

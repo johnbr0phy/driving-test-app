@@ -143,3 +143,17 @@ test("every occasion has its tiger on the site and in email", () => {
   assert.strictEqual(occ.giftTigerSrc(null), "/tigers/gift/general.webp");
   assert.strictEqual(occ.giftTigerEmailPath("nope"), "/email/gift/general.png");
 });
+
+test("US readers get the holiday season, everyone else Christmas", () => {
+  const xmas = occ.giftOccasion("christmas");
+  assert.strictEqual(occ.occasionWording(xmas, "US").forLabel, "this holiday season");
+  assert.strictEqual(occ.occasionWording(xmas, "UK").forLabel, "for Christmas");
+  assert.strictEqual(occ.occasionWording(occ.giftOccasion("diwali"), "US").forLabel, "for Diwali");
+  const { giftSeasonSubject, giftSeasonEmail } = require("../lib/email-templates.ts");
+  assert.strictEqual(giftSeasonSubject(occ.occasionWording(xmas, "US").forLabel), "Give Tigertest Premium this holiday season 🎁");
+  const html = giftSeasonEmail({ id: "dmv", shortName: "DMV" }, { id: "christmas", dateLabel: "Friday, December 25", ...occ.occasionWording(xmas, "US") });
+  assert.match(html, /HOLIDAY GIFTS/);
+  assert.match(html, /as a gift this holiday season\./);
+  assert.match(html, /Happy holidays,/);
+  assert.doesNotMatch(html, /Christmas/);
+});

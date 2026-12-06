@@ -823,7 +823,7 @@ export function giftRecipientEmail(c: GiftEmailContent): string {
     body: [
       p(`<strong style="font-weight: 700;">${esc(c.fromName)}</strong> gave you Tigertest Premium${giftOccasion(c.occasion) ? ` ${esc(giftOccasion(c.occasion)!.forLabel)}` : ""}: a one-time unlock, no subscription, on every practice test on Tigertest.`),
       giftNote(c),
-      p("Premium adds the extra training sets and practice tests, timed mock exams where a test has them, and your full stats, on the DMV permit test and hundreds of other exams."),
+      p("Premium adds the extra training sets and practice tests, timed mock exams where a test has them, and your full stats, on over 600 exams."),
       cta(`${c.claimUrl.replace("#", `?${utm("gift")}#`)}`, "Claim your gift"),
       p(`Tap the button, then sign in or make a free account. Premium goes on that account, on every device you sign in on. The gift does not expire. Your gift code is <strong style="font-weight: 700; letter-spacing: 1px;">${giftCodeLabel(c.code)}</strong>, if you ever need to type it in at tigertest.io/g.`),
       signoff("Happy studying,"),

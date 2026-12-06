@@ -15,7 +15,7 @@ import { GIFT_OCCASIONS, giftOccasion, nextOccasionDate, upcomingOccasion } from
 const title = "Give Tigertest Premium as a Gift";
 
 const description =
-  "Give someone Tigertest Premium: extra practice tests, training sets and full stats on the DMV permit test and hundreds of other exams. One-time, no subscription. Pick a day and we'll email it to them.";
+  "Give someone Tigertest Premium: extra practice tests, training sets and full stats on over 600 exams. One-time, no subscription. Pick a day and we'll email it to them.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

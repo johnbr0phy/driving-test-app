@@ -16,7 +16,7 @@ or exam dumps were used, not even reworded.
 
 Per 75-item test: sapCloudNative 7 (task 1.1), sapAiHybrid 6 (1.2 to 1.3), sapNetworkData 6 (1.4 to 1.5),
 sapIdentity 10 (2.1 to 2.2), sapGovernance 9 (2.3 to 2.5), sapCost 11 (domain 3), sapResilience 11
-(domain 4), sapOps 15 (domain 5) = D1 19, D2 19, D3 11, D4 11, D5 15. 10 choose-two items per test.
+(domain 4), sapOps 15 (domain 5) = D1 19, D2 19, D3 11, D4 11, D5 15. 8 choose-two and 2 choose-three items per test.
 Drill-only items: 50. Not modelled: the 10 unscored items, the scaled score, the exam's short-name
 help list, the unscored "emerging topics" pretest items.
 
@@ -113,6 +113,7 @@ writer could not confirm on a fetched AWS page (listed per domain below).
 
 ### Sources for sapNetworkData.py (SAP-C03 tasks 1.4 and 1.5)
 
+- DNS64 and NAT64, https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-nat64-dns64.html, fetched 2026-12-06: a NAT gateway translates IPv6 to IPv4 (NAT64).
 - AWS SAP-C03 exam guide, Domain 1, https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03-domain1.md, fetched 2026-12-06: task 1.4 skills 1.4.1 to 1.4.5 and task 1.5 skills 1.5.1 to 1.5.7.
 - Share your services through AWS PrivateLink, https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-share-your-services.html, fetched 2026-12-06: endpoint service fronted by a Network Load Balancer, consumers create interface endpoints, permissions per principal.
 - What is AWS PrivateLink?, https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html, fetched 2026-12-06: private connection to services without internet gateway, NAT, VPN or Direct Connect.
@@ -282,6 +283,8 @@ writer could not confirm on a fetched AWS page (listed per domain below).
 - AWS Backup plan options, https://docs.aws.amazon.com/aws-backup/latest/devguide/plan-options-and-configuration.html, fetched 2026-12-06: 90 days minimum in cold storage; retention at least 90 days past the transition.
 - Data Lifecycle Manager, https://docs.aws.amazon.com/ebs/latest/userguide/snapshot-lifecycle.html, fetched 2026-12-06: background (no item keyed).
 - EFS lifecycle (recheck), https://docs.aws.amazon.com/efs/latest/ug/lifecycle-management-efs.html, fetched 2026-12-06: transition into IA and into Archive; by default files stay in IA or Archive when accessed; On first access back to Standard advised for fastest latency.
+- Amazon EFS pricing, https://aws.amazon.com/efs/pricing/, fetched 2026-12-06: Infrequent Access reads carry an incremental charge per GB on top of the normal read charge.
+- Transit Gateway pricing, https://aws.amazon.com/transit-gateway/pricing/, fetched 2026-12-06: data processing is charged to the VPC owner who sends the traffic to the gateway.
 - CloudWatch Logs log classes, https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CloudWatch_Logs_Log_Classes.html, fetched 2026-12-06: Essentials has lower ingestion price, keeps Insights, drops metric and subscription filters; class fixed at creation.
 
 ## Not confirmed, left out
@@ -387,3 +390,201 @@ Not confirmed, left out: multi-cluster EKS specifics (no EKS multi-cluster page 
 - The confused deputy problem (recheck, used by sapIdentity.py), https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html, fetched 2026-12-06: external ID must be unique among the vendor's customers and controlled by the vendor, not its customers.
 
 Not confirmed, left out: CodeCommit open-to-new-customers status (page did not say; no CodeCommit item written); Systems Manager Automation rate controls (page returned empty); exact CloudFormation Hook invocation points; EventBridge cross-account delivery; jitter specifics (pattern page links out); Config conformance packs and retry settings.
+
+### Rewrites after the owner asked for a harder bank (fetched 2026-12-06)
+
+#### sapCloudNative
+- Restrict access with VPC origins, https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html, fetched 2026-12-06: CloudFront reaches ALBs, NLBs and EC2 instances in private subnets over a private connection, with no public access to the origin.
+- Decide to use signed URLs or signed cookies, https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-choosing-signed-urls-cookies.html, fetched 2026-12-06: signed cookies suit many restricted files (such as HLS) and unchanged URLs; signed URLs suit individual files.
+- Restrict access to Application Load Balancers, https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/restrict-access-to-load-balancer.html, fetched 2026-12-06: the managed prefix list and custom header protect an internet-facing ALB.
+- Secure VPC connections in AWS Global Accelerator, https://docs.aws.amazon.com/global-accelerator/latest/dg/secure-vpc-connections.html, fetched 2026-12-06: an internal ALB can be an endpoint with no public IP address.
+- AWS Global Accelerator FAQs, https://aws.amazon.com/global-accelerator/faqs/, fetched 2026-12-06: CloudFront handles cacheable content; Global Accelerator proxies packets to applications in Regions.
+- Route application and HTTP traffic with Application Load Balancers, https://docs.aws.amazon.com/eks/latest/userguide/alb-ingress.html, fetched 2026-12-06: an ingress group merges Ingress rules onto one ALB, needs one trust boundary; instance targets register nodes; Fargate pods need IP targets.
+- Simplify compute management with AWS Fargate, https://docs.aws.amazon.com/eks/latest/userguide/fargate.html, fetched 2026-12-06: load balancers work with Fargate pods through IP targets only.
+
+#### sapAiHybrid
+- What are Amazon Route 53 Profiles?, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/profiles.html, fetched 2026-12-06: a Profile holds private hosted zones, Resolver rules and DNS Firewall groups, is shared with AWS RAM and applies to associated VPCs.
+- Resolving DNS queries between VPCs and your network, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-overview-DSN-queries-to-vpc.html, fetched 2026-12-06: inbound endpoints take queries from the network; outbound endpoints forward queries to it.
+- Managing forwarding rules, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-rules-managing.html, fetched 2026-12-06: Resolver rules are shared with AWS RAM and then associated with VPCs.
+- Associating a VPC and a private hosted zone in different accounts, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zone-private-associate-vpcs-different-accounts.html, fetched 2026-12-06: each cross-account zone association is authorized and made separately.
+- Scale an endpoint to zero instances, https://docs.aws.amazon.com/sagemaker/latest/dg/endpoint-auto-scaling-zero-instances.html, fetched 2026-12-06: only endpoints that host inference components scale to zero, MinInstanceCount must be 0, and calls fail until an instance is provisioned.
+- Deploy models for real-time inference, https://docs.aws.amazon.com/sagemaker/latest/dg/realtime-endpoints-deploy-models.html, fetched 2026-12-06: inference components share instances and accelerators, and each model is scaled independently.
+- Multi-model endpoints, https://docs.aws.amazon.com/sagemaker/latest/dg/multi-model-endpoints.html, fetched 2026-12-06: models share one fleet and serving container, on CPU or GPU.
+- Serverless Inference, https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html, fetched 2026-12-06: GPUs are not supported.
+- Asynchronous inference, https://docs.aws.amazon.com/sagemaker/latest/dg/async-inference.html, fetched 2026-12-06: requests are queued and results are written to S3.
+
+#### sapNetworkData
+- Geolocation routing, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-geo.html, fetched 2026-12-06: records by continent, country or US state, plus a default record.
+- Latency-based routing, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-latency.html, fetched 2026-12-06: answers with the Region that has the lowest latency among the records.
+- Geoproximity routing, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-geoproximity.html, fetched 2026-12-06: bias expands or shrinks the area served by a resource.
+- How health checks work in complex configurations, https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-complex-configs.html, fetched 2026-12-06: alias records combine routing policies into a decision tree (its example is latency alias over weighted).
+- Aurora zero-ETL integrations, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.html, fetched 2026-12-06: fully managed, near real-time Aurora data in Redshift.
+- Zero-ETL integrations in Redshift, https://docs.aws.amazon.com/redshift/latest/mgmt/zero-etl-using.html, fetched 2026-12-06: target is a provisioned cluster or a Serverless workgroup.
+- Data sharing in Amazon Redshift, https://docs.aws.amazon.com/redshift/latest/dg/datashare-overview.html, fetched 2026-12-06: live data across accounts, provisioned and serverless, without copying; workload chargeback.
+- Sharing data across AWS accounts, https://docs.aws.amazon.com/redshift/latest/dg/across-account.html, fetched 2026-12-06: the producer authorizes and the consumer account associates the datashare.
+- What is Amazon Redshift Serverless?, https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-whatis.html, fetched 2026-12-06: pay only when the data warehouse is in use.
+- Amazon Redshift snapshots, https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-snapshots.html, fetched 2026-12-06: a restore creates a new cluster and loads the data into it.
+- Concurrency scaling, https://docs.aws.amazon.com/redshift/latest/dg/concurrency-scaling.html, fetched 2026-12-06: adds capacity to the cluster for its queued queries.
+- AWS WAF Fraud Control account takeover prevention, https://docs.aws.amazon.com/waf/latest/developerguide/waf-atp.html, fetched 2026-12-06: checks login attempts against a stolen credential database.
+- SecurityServicePolicyData, https://docs.aws.amazon.com/fms/2018-01-01/APIReference/API_SecurityServicePolicyData.html, fetched 2026-12-06: a Firewall Manager WAF policy can use AWSManagedRulesATPRuleSet.
+- Using AWS WAF policies with Firewall Manager, https://docs.aws.amazon.com/waf/latest/developerguide/waf-policies.html, fetched 2026-12-06: accounts can manage their own rules in the managed web ACLs.
+- AWS Firewall Manager, https://docs.aws.amazon.com/waf/latest/developerguide/fms-chapter.html, fetched 2026-12-06: protection is applied automatically to new accounts and resources.
+- Rate-based rule statements, https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-type-rate-based.html, fetched 2026-12-06: limits a source only when requests come too fast.
+- AWS Shield Advanced overview, https://docs.aws.amazon.com/waf/latest/developerguide/ddos-advanced-summary.html, fetched 2026-12-06: expanded DDoS protection.
+- Automatic deployments for StackSets, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-orgs-manage-auto-deployment.html, fetched 2026-12-06: triggered when accounts are added, removed or moved.
+- What is AWS Cloud WAN?, https://docs.aws.amazon.com/network-manager/latest/cloudwan/what-is-cloudwan.html, fetched 2026-12-06: segments are routing domains consistent across Regions, attachments map by tag, segment actions share routes, the core network is shared with RAM.
+- Cloud WAN attachment policies, https://docs.aws.amazon.com/network-manager/latest/cloudwan/cloudwan-policy-attachments.html, fetched 2026-12-06: rules match attachment tags to segments.
+- Transit gateway peering attachments, https://docs.aws.amazon.com/vpc/latest/tgw/tgw-peering.html, fetched 2026-12-06: routing between peered transit gateways uses static routes.
+
+#### sapIdentity
+- Multi-tenancy considerations, Verified Permissions, https://docs.aws.amazon.com/verifiedpermissions/latest/userguide/design-multi-tenancy-considerations.html, fetched 2026-12-06: per-tenant stores isolate policies and are deleted at off-boarding; a shared store needs one schema for all and tenant policies found and deleted.
+- Verified Permissions policy stores, https://docs.aws.amazon.com/verifiedpermissions/latest/userguide/policy-stores.html, fetched 2026-12-06: each store has its own policies and schema; one per tenant is recommended for multi-tenant applications.
+- What is Amazon Verified Permissions?, https://docs.aws.amazon.com/verifiedpermissions/latest/userguide/what-is-avp.html, fetched 2026-12-06: fine-grained permissions kept outside the application code.
+- Adding groups to a user pool, https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-user-groups.html, fetched 2026-12-06: groups represent types of users and appear in the cognito:groups claim.
+- Importing users with a user migration Lambda trigger, https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-import-using-lambda.html, fetched 2026-12-06: verifies the password in the old directory at first sign-in, creates the profile and keeps the password.
+- Importing users from a CSV file, https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-using-import-tool.html, fetched 2026-12-06: users must reset passwords unless password hashes are imported.
+- User pool sign-in with third party identity providers, https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-identity-federation.html, fetched 2026-12-06: the external IdP authenticates federated users.
+- Developer-authenticated identities, https://docs.aws.amazon.com/cognito/latest/developerguide/developer-authenticated-identities.html, fetched 2026-12-06: the developer's own authentication process signs users in.
+
+#### sapGovernance
+- AI services opt-out policies, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_ai-opt-out.html, fetched 2026-12-06: AWS AI services may store and use content for service improvement, and an Organizations policy opts accounts out.
+- AI services opt-out policy syntax and examples, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_ai-opt-out_syntax.html, fetched 2026-12-06: Transcribe and Comprehend are supported; a root policy sets the default; operators_allowed_for_child_policies set to none stops child policies changing it, and without it they can override.
+- Declarative policies in AWS Organizations, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_declarative_policies.html, fetched 2026-12-06: AI opt-out is a declarative policy type, accounts that join inherit attached policies, and declarative policies enforce service configuration such as blocking public internet access to VPCs.
+- Resource control policies, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html, fetched 2026-12-06: RCPs limit external principals on member account resources even if a resource policy allows everyone, support S3, and have no effect on management account resources.
+- Service control policies, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html, fetched 2026-12-06: SCPs do not affect users or roles from accounts outside the organization.
+- Establish permissions guardrails using data perimeters, https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_data-perimeters.html, fetched 2026-12-06: RCPs with aws:PrincipalOrgID and aws:PrincipalIsAWSService let trusted identities and AWS service principals through.
+- AWS global condition context keys, https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html, fetched 2026-12-06: CloudTrail writes logs to S3 with its service principal, for which aws:PrincipalIsAWSService is true.
+- Register an existing organizational unit with AWS Control Tower, https://docs.aws.amazon.com/controltower/latest/userguide/importing-existing.html, fetched 2026-12-06: registering an OU enrolls its member accounts; a landing zone must exist first.
+- Extend governance to an existing organization, https://docs.aws.amazon.com/controltower/latest/userguide/about-extending-governance.html, fetched 2026-12-06: a landing zone can be set up in an existing organization with its current management account.
+- Overview of Account Factory for Terraform, https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html, fetched 2026-12-06: account request files and a git push start account creation in a GitOps model.
+- Provision and manage accounts with Account Factory, https://docs.aws.amazon.com/controltower/latest/userguide/account-factory.html, fetched 2026-12-06: Account Factory lets administrators and Identity Center users provision accounts.
+- Block public access to VPCs and subnets, https://docs.aws.amazon.com/vpc/latest/userguide/security-vpc-bpa.html, fetched 2026-12-06: bidirectional mode blocks all traffic to and from internet gateways.
+- VPC BPA basics, https://docs.aws.amazon.com/vpc/latest/userguide/security-vpc-bpa-basics.html, fetched 2026-12-06: a declarative policy can enforce VPC BPA across the organization, and the setting then cannot be modified at the account level.
+
+#### sapCost
+- Reserved Instances and Savings Plans discount sharing, https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ri-turn-off.html, fetched 2026-12-06: how open, prioritized and restricted sharing apply, that groups come from a cost category using only the Accounts dimension, and that sharing can be deactivated per account.
+- Understanding how Savings Plans apply to your usage, https://docs.aws.amazon.com/savingsplans/latest/userguide/sp-applying.html, fetched 2026-12-06: plans apply to the owner account first, then by sharing preference; each hour's commitment cannot be carried over.
+- Centralized access to VPC private endpoints, https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/centralized-access-to-vpc-private-endpoints.html, fetched 2026-12-06: interface endpoints cost per hour, can be shared from one VPC over Transit Gateway, the private DNS option works only in the endpoint's VPC so private hosted zones are associated with the others, and gateway endpoints serve S3 and DynamoDB.
+- Splitting charges within cost categories, https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/splitcharge-cost-categories.html, fetched 2026-12-06: the proportional, fixed and even split methods.
+- Understanding split cost allocation data, https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html, fetched 2026-12-06: it covers ECS, EKS and PCS containers, supported networking charges and S3 prefixes.
+- What is AWS Billing Conductor, https://docs.aws.amazon.com/billingconductor/latest/userguide/what-is-billingconductor.html, fetched 2026-12-06: billing groups produce pro forma costs with markups or discounts.
+- Savings Plans types, https://docs.aws.amazon.com/savingsplans/latest/userguide/plan-types.html, fetched 2026-12-06: Compute Savings Plans apply to any instance family; EC2 Instance Savings Plans commit to one family in a Region.
+- Spot Instances, https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html, fetched 2026-12-06: EC2 can interrupt Spot Instances when it needs the capacity back.
+- Scheduled scaling for Amazon EC2 Auto Scaling, https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html, fetched 2026-12-06: scheduled actions change desired capacity at set times.
+
+#### sapResilience
+- Migrating to FSx for ONTAP using NetApp SnapMirror, https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/migrating-fsx-ontap-snapmirror.html, fetched 2026-12-06: block-level replication, source snapshots preserved, scheduled updates, then a final transfer and break at cutover.
+- Filtering data transferred by DataSync, https://docs.aws.amazon.com/datasync/latest/userguide/filtering.html, fetched 2026-12-06: DataSync ignores paths ending with .snapshot.
+- What is Amazon FSx for OpenZFS, https://docs.aws.amazon.com/fsx/latest/OpenZFSGuide/what-is-fsx.html, fetched 2026-12-06: access is through NFS.
+- Using Babelfish for Aurora PostgreSQL, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/babelfish.html, fetched 2026-12-06: accepts SQL Server client connections and T-SQL with few code changes and no driver change.
+- Using a PostgreSQL database as a target for AWS DMS, https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Target.PostgreSQL.html, fetched 2026-12-06: DMS migrates SQL Server to Babelfish, including ongoing replication; Babelfish has no additional cost.
+- Creating tasks for ongoing replication using AWS DMS, https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Task.CDC.html, fetched 2026-12-06: full load plus CDC copies existing data and then applies ongoing changes.
+- Licensing Microsoft SQL Server on Amazon RDS, https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.Licensing.html, fetched 2026-12-06: License Included pricing contains the SQL Server license; the other model is Bring Your Own Media.
+- Creating a headless Aurora DB cluster in a secondary Region, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-attach.console.headless.html, fetched 2026-12-06: no DB instance means storage charges only, and the volume stays in sync.
+- Using switchover or failover in Aurora Global Database, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html, fetched 2026-12-06: RPO is typically seconds, and a DB instance must be added to a headless cluster before failover.
+- Installing the Agent on a secured network, https://docs.aws.amazon.com/mgn/latest/ug/installing-agent-blocked.html, fetched 2026-12-06: the installer needs MGN and S3, reachable over Direct Connect through interface endpoints, with private IP set in the replication settings.
+- Replication template reference, https://docs.aws.amazon.com/mgn/latest/ug/replication-server-settings.html, fetched 2026-12-06: the private IP option and the per-server bandwidth throttle.
+- Gateway endpoints for Amazon S3, https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html, fetched 2026-12-06: gateway endpoints do not allow access from on-premises networks.
+- Continuous backups and point-in-time recovery, https://docs.aws.amazon.com/aws-backup/latest/devguide/point-in-time-recovery.html, fetched 2026-12-06: one-second precision, 35-day maximum, snapshots up to 100 years, AWS recommends both, RDS DB instances supported.
+- Backup policy syntax and examples, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_backup_syntax.html, fetched 2026-12-06: enable_continuous_backup can be set in an Organizations backup policy rule.
+
+#### sapOps
+- Running automations in multiple AWS Regions and accounts, https://docs.aws.amazon.com/systems-manager/latest/userguide/running-automations-multiple-accounts-regions.html, fetched 2026-12-06: run from a central account across accounts or OUs; execution role in each target account; an applied CloudWatch alarm in ALARM state cancels the automation.
+- TargetLocation, https://docs.aws.amazon.com/systems-manager/latest/APIReference/API_TargetLocation.html, fetched 2026-12-06: limits on accounts and Regions running at once, error limits, per-location alarm configuration.
+- Control automations at scale, https://docs.aws.amazon.com/systems-manager/latest/userguide/running-automations-scale-controls.html, fetched 2026-12-06: error threshold counts failed automations.
+- aws:approve, https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-action-approve.html, fetched 2026-12-06: pauses a runbook for approval; not supported in multi-account and Region automations.
+- aws:executeAutomation, https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-action-executeAutomation.html, fetched 2026-12-06: a runbook can start a second runbook with TargetLocations.
+- Run automations based on EventBridge events, https://docs.aws.amazon.com/systems-manager/latest/userguide/running-automations-event-bridge.html, fetched 2026-12-06: a runbook can be a rule target.
+- State Manager associations, https://docs.aws.amazon.com/systems-manager/latest/userguide/state-manager-associations-creating.html, fetched 2026-12-06: rate controls and an optional alarm on an association.
+- AWS Config SsmControls, https://docs.aws.amazon.com/config/latest/APIReference/API_SsmControls.html, fetched 2026-12-06: concurrency and error percentages apply to the noncompliant resources of one rule.
+- Alarm events and EventBridge, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-and-eventbridge.html, fetched 2026-12-06: alarm state changes are sent to EventBridge.
+- EventBridge cross-account events, https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-cross-account.html, fetched 2026-12-06: receiver bus policy can allow an organization; sender needs a rule and an IAM role.
+- StackSets automatic deployments, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacksets-orgs-manage-auto-deployment.html, fetched 2026-12-06: service-managed StackSets deploy to accounts added to target OUs.
+- CloudWatch cross-account observability, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Unified-Cross-Account.html, fetched 2026-12-06: shared telemetry types (metrics, logs, traces and others), no alarm state events.
+- How do stage conditions work?, https://docs.aws.amazon.com/codepipeline/latest/userguide/concepts-how-it-works-conditions.html, fetched 2026-12-06: entry results are fail or skip; on-success results are rollback or fail, checked before proceeding.
+- CloudWatchAlarm rule, https://docs.aws.amazon.com/codepipeline/latest/userguide/rule-reference-CloudWatchAlarm.html, fetched 2026-12-06: alarm rule with a wait time in minutes.
+- Automatic stage rollback, https://docs.aws.amazon.com/codepipeline/latest/userguide/stage-rollback-auto.html, fetched 2026-12-06: rolls back to the latest successful execution when the stage fails.
+- Model Registry, https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html, fetched 2026-12-06: versions, lineage, approval status, CI/CD deployment.
+- Model Registry approval status, https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry-approve.html, fetched 2026-12-06: setting Approved can initiate CI/CD deployment.
+- Deploy a model from the registry, https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry-deploy.html, fetched 2026-12-06: resource policies (model group, ECR, S3) let another account deploy a version.
+- ADOT advanced sampling, https://aws.amazon.com/about-aws/whats-new/2023/05/aws-distro-opentelemetry-advanced-sampling/, fetched 2026-12-06: collector tail sampling decides after all spans complete; example keeps 100% of errors and a small share of successes.
+- ADOT and X-Ray, https://docs.aws.amazon.com/xray/latest/devguide/xray-services-adot.html, fetched 2026-12-06: instrument once, send to X-Ray, OpenSearch Service and others.
+- X-Ray adaptive sampling, https://docs.aws.amazon.com/xray/latest/devguide/xray-adaptive-sampling.html, fetched 2026-12-06: sampling boost is head-based and may not capture every anomaly trace.
+- Service Quotas request templates, https://docs.aws.amazon.com/servicequotas/latest/userguide/organization-templates.html, fetched 2026-12-06: requests increases for new organization accounts by Region; not for existing accounts or opt-in Regions.
+- Service Quotas Automatic Management, https://docs.aws.amazon.com/servicequotas/latest/userguide/automatic-management.html, fetched 2026-12-06: auto-adjust requests increases after usage passes a threshold.
+- Instance maintenance policy, https://docs.aws.amazon.com/autoscaling/ec2/userguide/instance-maintenance-policy-overview-and-considerations.html, fetched 2026-12-06: covers health check, maximum lifetime, refresh and rebalancing replacements; launch before terminating; warmup counts.
+- Instance refresh defaults, https://docs.aws.amazon.com/autoscaling/ec2/userguide/understand-instance-refresh-default-values.html, fetched 2026-12-06: minimum healthy percentage is a setting of the refresh.
+- Auto Scaling lifecycle hooks, https://docs.aws.amazon.com/autoscaling/ec2/userguide/lifecycle-hooks.html, fetched 2026-12-06: launch hook holds the new instance in a wait state.
+- SQS event source scaling, https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-scaling.html, fetched 2026-12-06: maximum concurrency caps concurrent instances per event source.
+- SQS event source configuration, https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-configure.html, fetched 2026-12-06: dead-letter queue through the source queue's redrive policy.
+- Dead-letter queue redrive, https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html, fetched 2026-12-06: moves messages back to the source queue.
+- Lambda best practices, https://docs.aws.amazon.com/lambda/latest/dg/best-practices.html, fetched 2026-12-06: event source mappings deliver at least once; write idempotent code.
+- Lambda async error handling, https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html and https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-configuring.html, fetched 2026-12-06: events that expire or exhaust retries are discarded; maximum age 6 hours, at most 2 retries.
+- SQS exactly-once processing, https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html, fetched 2026-12-06: deduplication covers repeated sends within the deduplication interval.
+- Running a canary on a VPC, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries_VPC.html, fetched 2026-12-06: CloudWatch and S3 endpoints keep the VPC private; a NAT gateway is the internet route.
+- Synthetic monitoring (canaries), https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Synthetics_Canaries.html, fetched 2026-12-06: scheduled scripts that follow user journeys without customer traffic.
+- CloudWatch RUM, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-RUM.html, fetched 2026-12-06: data comes from actual user sessions.
+- Stack refactoring, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stack-refactoring.html, fetched 2026-12-06: moves resources between stacks, keeps properties and data, previews actions; some resource types not supported.
+- Moving resources between stacks by import, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/refactor-stacks.html, fetched 2026-12-06: retain, remove from source stack, then import into the target.
+- Nested stacks, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-nested-stacks.html, fetched 2026-12-06: updates should start from the root stack.
+- ECS task scale-in protection, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-scale-in-protection.html, fetched 2026-12-06: protects tasks from service auto scaling and deployments; set and cleared from inside the task.
+- ECS task definition parameters for Fargate, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_definition_parameters.html, fetched 2026-12-06: stopTimeout maximum is 120 seconds.
+- ECS DeploymentConfiguration, https://docs.aws.amazon.com/AmazonECS/latest/APIReference/API_DeploymentConfiguration.html, fetched 2026-12-06: minimum healthy percent is a count of running tasks; bake time; canary strategy.
+- ECS blue/green workflow, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/blue-green-deployment-how-it-works.html, fetched 2026-12-06: test traffic stage before production shift; both revisions run in bake time; alarms trigger rollback.
+- ECS pause hooks, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/pause-lifecycle-hooks.html, fetched 2026-12-06: deployment waits until continued or rolled back.
+- AWS Signer revocation, https://docs.aws.amazon.com/signer/latest/developerguide/revocation.html, fetched 2026-12-06: revoking a container image signature makes validation fail at deployment.
+- Validate image signatures in EKS, https://docs.aws.amazon.com/eks/latest/userguide/image-verification.html, fetched 2026-12-06: admission controllers with a Signer plugin verify images at deployment.
+- AWS Signer overview, https://docs.aws.amazon.com/signer/latest/developerguide/Welcome.html, fetched 2026-12-06: signatures verify authenticity and integrity of images.
+- ECR tag immutability, https://docs.aws.amazon.com/AmazonECR/latest/userguide/image-tag-mutability.html, fetched 2026-12-06: stops tags being overwritten in a repository.
+- Service control policies, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html, fetched 2026-12-06: SCPs limit permissions of IAM users and roles in member accounts.
+
+### Independent fact check of all 200 keys and explanations (fetched 2026-12-06)
+
+Five reviewers who did not write the bank compared every key and the main explanation claims with AWS pages. Pages behind the corrections:
+
+- SAP-D-044, https://docs.aws.amazon.com/sagemaker/latest/dg/async-inference-autoscale.html, fetched 2026-12-06: Says Asynchronous Inference endpoints can be scaled down to zero instances (MinCapacity 0 on the variant). The real-time page (endpoint-auto-scaling-zero-instances) requires inference components and ManagedInstanceScaling MinInstanceCount 0, so a multi-model endpoint without them cannot reach zero.
+- SAP-T1-068, https://docs.aws.amazon.com/bedrock/latest/userguide/kb-direct-ingestion.html, fetched 2026-12-06: For S3 and custom data sources, files can be added, updated or deleted directly and are available without the need to sync. The sync page still says you must sync after changing files in the source.
+- SAP-T1-036, https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-custom-bus-what-is.html, fetched 2026-12-06: The new Custom Event Bus is shared through AWS RAM and consumer accounts create their own subscribers. The third-account forwarding limit is on eb-cross-account, in the "default and Classic" chapter.
+- SAP-D-003, https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-custom-bus-replay.html, fetched 2026-12-06: On the Custom Event Bus there is no separate replay API and replayed events carry SystemMetadata aws:DeliveryType = REPLAY. replay-name is documented on eb-archive for archive replays.
+- SAP-T2-061, https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-overview.html, fetched 2026-12-06: $connect is called when a persistent connection is being initiated; $default is called when no route matches a message.
+- SAP-D-005, https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_oidc_secure-by-default.html, fetched 2026-12-06: For recognized shared OIDC IdPs, IAM requires evaluation of specific claims in role trust policies; without them role creation or update fails.
+- SAP-T2-024, https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-iam-principal-tracking.html, fetched 2026-12-06: Bedrock captures the calling IAM user or role for every inference request and passes it to Cost Explorer and CUR 2.0, with optional principal tags. The cost-management overview lists IAM principal attribution as the method for 'Per-user or per-team dollars on your bill', and application inference profiles for per-application dollars.
+- SAP-T1-062, https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-enforcements.html, fetched 2026-12-06: Account-level enforcement: designate a guardrail version within an account for all Bedrock model invocations from that account (PutEnforcedGuardrailConfiguration, per Region).
+- SAP-T1-016, https://aws.amazon.com/savingsplans/faqs/, fetched 2026-12-06: 'Database Savings Plans offer coverage for Generation 7 and newer instances across all eligible services. Coverage is limited to Valkey instances for ElastiCache'; commitment is over a 1-year term.
+- SAP-T2-022, https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-setup-prereqs.html, fetched 2026-12-06: With both enabled, CSPM creates the service-linked configuration recorder and you don't need to enable Config manually. With CSPM enabled without Security Hub, you must manually enable Config and resource recording.
+- SAP-D-007, https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-route-53-profiles-vpc-endpoints/, fetched 2026-12-06: Profiles can create, manage and share private hosted zones for interface VPC endpoints across VPCs and accounts, removing the manual creation and association of zones.
+- SAP-D-006, https://docs.aws.amazon.com/AmazonS3/latest/userguide/BucketRestrictions.html, fetched 2026-12-06: 'Bucket ownership is not transferable to another account.'
+- SAP-T1-005, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_ec2_syntax.html, fetched 2026-12-06: exclusions_allowed 'enabled': exclusions can be created by the account; 'disabled': they cannot.
+- SAP-D-030, https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html, fetched 2026-12-06: Logging is only supported for calls through the bedrock-runtime endpoint; calls through other endpoints such as bedrock-mantle are not currently captured.
+- SAP-D-023, https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html, fetched 2026-12-06: Covers ECS, EKS and AWS PCS jobs, supported networking charges, and S3 prefixes.
+- SAP-D-032, https://docs.aws.amazon.com/r53recovery/latest/dg/arc-readiness-availability-change.html, fetched 2026-12-06: Readiness check is no longer open to new customers; AWS recommends ARC Region switch, whose plan evaluation regularly monitors the plan for readiness. Routing control, zonal shift, autoshift and Region switch are unchanged.
+- SAP-T2-066, https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html, fetched 2026-12-06: Retention can be fixed or variable. With variable retention you defer the retain-until-date: the object stays protected while the event hold is on, and the date is set to release time plus duration when you release it. Legal hold is still what AWS suggests when you are unsure how long objects must stay immutable, and it has no duration after removal.
+- SAP-T1-003, https://aws.amazon.com/migration-evaluator/faqs/, fetched 2026-12-06: FAQ "Does the solution do application dependency mapping?" answers No and points to AWS Migration Hub. The features page also places dependency visualization in Migration Hub, and the AWS maintenance list (https://docs.aws.amazon.com/general/latest/gr/maintenance_services.html) includes Migration Hub (November 7, 2025).
+- SAP-T1-066, https://docs.aws.amazon.com/r53recovery/latest/dg/recovery-readiness.html, fetched 2026-12-06: Readiness check is no longer open to new customers.
+- SAP-T1-001, https://docs.aws.amazon.com/AmazonS3/latest/userguide/default-encryption-faq.html, fetched 2026-12-06: SSE-S3 is automatically applied to all new buckets (since January 5, 2023). Config managed-rules-by-evaluation-mode page: proactive rules evaluate resources not yet deployed but do not prevent them from being deployed.
+- SAP-T1-042, https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-RUM-modify-snippet.html, fetched 2026-12-06: 'By default, these client-side traces are not connected to downstream server-side traces.' Set addXRayTraceIdHeader to true in the web client to connect them.
+- SAP-T2-018, https://docs.aws.amazon.com/AmazonECS/latest/developerguide/canary-deployment-implementation.html, fetched 2026-12-06: ECS native canary prerequisites: service uses an Application Load Balancer, Network Load Balancer, Service Connect or VPC Lattice. CodeDeploy type page (deployment-type-bluegreen): with an NLB only CodeDeployDefault.ECSAllAtOnce is supported.
+- SAP-T2-001, https://docs.aws.amazon.com/config/latest/developerguide/managed-rules-by-evaluation-mode.html, fetched 2026-12-06: Proactive rules support evaluation of 'resources that have not been deployed', but do not prevent them from being deployed. (The managed s3-bucket-versioning-enabled rule is listed as detective only.)
+- SAP-T1-009, https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/dynamic-references.html, fetched 2026-12-06: 'CloudFormation may use the actual plaintext value in the primary resource identifier.' The no-API-return sentence is on dynamic-references-ssm-secure-strings; security-best-practices says CloudFormation 'never stores the actual reference value'.
+- Region switch plan evaluation, https://docs.aws.amazon.com/r53recovery/latest/dg/working-with-rs-plan-evaluation.html, fetched 2026-12-06: plans are evaluated automatically several times an hour for resource access, permissions and capacity.
+
+### Questions changed so that the less obvious option is right (fetched 2026-12-06)
+
+- EKS Pod Identity, https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html, fetched 2026-12-06: only pods on Linux EC2 instances; Fargate is not supported.
+- EKS on Fargate considerations, https://docs.aws.amazon.com/eks/latest/userguide/fargate.html, fetched 2026-12-06: pods on Fargate that need IAM credentials use IAM roles for service accounts.
+- Savings Plans types, https://docs.aws.amazon.com/savingsplans/latest/userguide/plan-types.html, fetched 2026-12-06: EC2 Instance plans save more than Compute plans in exchange for one instance family in one Region.
+- S3 Object Lock, https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html, fetched 2026-12-06: governance mode lets chosen users delete or change retention; compliance mode lets nobody.
+- Zonal shift, https://docs.aws.amazon.com/r53recovery/latest/dg/arc-zonal-shift.html, fetched 2026-12-06: you start it and set an expiry of one minute to three days; traffic then returns.
+- ALB ingress groups, https://docs.aws.amazon.com/eks/latest/userguide/alb-ingress.html, fetched 2026-12-06: use a group only when everyone who can edit Ingresses is inside one trust boundary.
+- Systems Manager TargetLocation, https://docs.aws.amazon.com/systems-manager/latest/APIReference/API_TargetLocation.html, fetched 2026-12-06: location concurrency and location maximum errors.
+- Aurora global database recovery, https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html, fetched 2026-12-06: managed failover for outages keeps the topology; switchover waits for full synchronization.
+- AI services opt-out policy syntax, https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_ai-opt-out_syntax.html, fetched 2026-12-06: child policies may override unless the parent blocks child operators.
+- Split charge rules, https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/splitcharge-cost-categories.html, fetched 2026-12-06: proportional, fixed and even methods.
+- Service Quotas Automatic Management, https://docs.aws.amazon.com/servicequotas/latest/userguide/automatic-management.html, fetched 2026-12-06: Notify and Auto-Adjust mode requests increases from usage.
+- Cross-Region inference, https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html, fetched 2026-12-06: geographic profiles stay in one geography; global profiles use commercial Regions worldwide.
+- Capacity Reservations, https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html, fetched 2026-12-06: immediate reservations have no term commitment and can be canceled any time.
+- DMS CDC tasks, https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Task.CDC.html, fetched 2026-12-06: CDC-only tasks apply changes after the target holds the data and can start from a chosen point.
+- DMS SQL Server CDC, https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Source.SQLServer.CDC.html, fetched 2026-12-06: ongoing replication relies on MS-Replication or MS-CDC on the source.
+- Step Functions workflow types, https://docs.aws.amazon.com/step-functions/latest/dg/choosing-workflow-type.html, fetched 2026-12-06: asynchronous Express returns only a start confirmation; synchronous waits.
+- OU Region deny control, https://docs.aws.amazon.com/controltower/latest/controlreference/ou-region-deny.html, fetched 2026-12-06: allowed Regions (any governed subset with the home Region) and optional exempted principals, per OU.
+- Landing zone Region deny control, https://docs.aws.amazon.com/controltower/latest/userguide/region-deny.html, fetched 2026-12-06: applies to the landing zone as a whole and cannot be configured for individual OUs.

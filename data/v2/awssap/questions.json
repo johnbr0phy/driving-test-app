@@ -8,17 +8,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Proactive policy as code",
-    "stem": "A platform team must block any stack that would create an unencrypted S3 bucket before provisioning starts. What fits?",
+    "stem": "A platform team must block any stack that would create an S3 bucket without SSE-KMS default encryption, before provisioning starts. What fits?",
     "options": [
-      "CDK aspect in one team's app",
+      "CloudFormation Hook with Guard rules",
       "Drift detection after each deploy",
-      "AWS Config rule with auto remediation",
-      "CloudFormation Hook with Guard rules"
+      "CDK aspect in one team's app",
+      "AWS Config rule with auto remediation"
     ],
     "correct": [
-      3
+      0
     ],
-    "explanation": "CloudFormation Hooks inspect resource, stack and change set configuration before provisioning and can fail the operation; Guard rules are one way to write them. A Config rule finds the bucket only after it exists, and a CDK aspect covers only the app that adds it."
+    "explanation": "CloudFormation Hooks inspect resource, stack and change set configuration before provisioning and can fail the operation; Guard rules are one way to write them. Config remediation acts only after the bucket exists, and a CDK aspect covers only the app that adds it."
   },
   {
     "id": "SAP-T1-002",
@@ -63,7 +63,7 @@
     "correct": [
       0
     ],
-    "explanation": "AWS Transform discovers on-premises inventory, maps dependencies and builds prioritized migration waves. Migration Evaluator builds a cost business case and can show server dependencies but does not plan waves, and AWS Transform MGN replicates and cuts over servers grouped into waves rather than discovering them."
+    "explanation": "AWS Transform discovers on-premises inventory, maps dependencies and builds prioritized migration waves. Migration Evaluator builds a cost business case and does not map application dependencies or plan waves, and AWS Transform MGN replicates and cuts over servers grouped into waves rather than discovering them."
   },
   {
     "id": "SAP-T1-004",
@@ -94,21 +94,23 @@
     "domain": "sapGovernance",
     "difficulty": 3,
     "format": "multi",
-    "skill": "SCP scope",
-    "select": 2,
-    "stem": "An SCP attached to the organization root denies several actions. Which two principals can still perform them? (Choose two.)",
+    "skill": "Landing zone for existing accounts",
+    "select": 3,
+    "stem": "A company wants AWS Control Tower to govern 120 existing accounts in one OU, with no workload moves. Their internet gateways must stop passing traffic, and local admins must not undo this. New accounts must start from reviewed Git commits. Which three steps fit? (Choose three.)",
     "options": [
-      "Roles in a delegated admin account",
-      "Roles in the management account",
-      "Root users of member accounts",
-      "Member users with AdministratorAccess",
-      "Service-linked roles in member accounts"
+      "Create new Account Factory accounts and migrate each workload",
+      "Set up a landing zone and register the existing OU",
+      "Give team leads the Account Factory form in the console",
+      "Attach a declarative policy for VPC Block Public Access",
+      "Attach an SCP that denies creating or attaching internet gateways",
+      "Deploy Account Factory for Terraform for account requests"
     ],
     "correct": [
       1,
-      4
+      3,
+      5
     ],
-    "explanation": "SCPs never affect users or roles in the management account, and they cannot restrict service-linked roles. They do apply to member account root users and to delegated administrator accounts, and an AdministratorAccess policy cannot go past what the SCP allows."
+    "explanation": "Registering an OU enrolls the accounts already in it, so no workload has to move. A declarative policy can turn on VPC Block Public Access in bidirectional mode, which blocks traffic through existing internet gateways, and accounts cannot change a setting managed that way, or exempt a VPC when the policy does not allow exclusions; an SCP on gateway creation leaves gateways already in place working. Account Factory for Terraform creates accounts from request files pushed to Git, which the console form does not do."
   },
   {
     "id": "SAP-T1-006",
@@ -140,17 +142,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Cross-Region inference and residency",
-    "stem": "An EU bank needs extra Bedrock throughput for bursts, and all processing must stay in the EU. What fits?",
+    "stem": "A game studio needs the most extra Bedrock throughput it can get for worldwide traffic bursts. Its prompts hold no personal data, and no rule limits where they are processed. What fits?",
     "options": [
+      "On-demand calls to one US Region",
       "Global cross-Region inference profile",
-      "On-demand calls to one EU Region only",
-      "EU geographic inference profile",
-      "Provisioned Throughput in a US Region"
+      "US geographic inference profile",
+      "Fine-tuned model in one US Region"
     ],
     "correct": [
-      2
+      1
     ],
-    "explanation": "A geographic cross-Region inference profile spreads requests across Regions within that geography, adding burst capacity while keeping processing in the EU. A global profile can route requests to any supported commercial Region worldwide."
+    "explanation": "A global cross-Region inference profile can route requests to supported commercial Regions worldwide, so it draws on more capacity than a profile limited to one geography. A geographic profile suits companies whose data must be processed within that geography, which is not a limit here, and calls to one Region get no extra capacity from others."
   },
   {
     "id": "SAP-T1-008",
@@ -182,17 +184,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Secrets in templates",
-    "stem": "A template must set an RDS master password without the value appearing in the template or any API output. What should it use?",
+    "stem": "A template must set an RDS master password that is encrypted where it is kept, and the value must not appear in the template or be stored by CloudFormation. What should it use?",
     "options": [
-      "Value kept in Mappings",
       "NoEcho parameter with a default",
-      "Secrets Manager dynamic reference",
-      "Plaintext ssm dynamic reference"
+      "Value kept in Mappings",
+      "Plaintext ssm dynamic reference",
+      "Secrets Manager dynamic reference"
     ],
     "correct": [
-      2
+      3
     ],
-    "explanation": "A resolve:secretsmanager dynamic reference stores only the reference, and CloudFormation never returns the secret value in any API call. A default value or a mapping puts the password in the template itself."
+    "explanation": "A resolve:secretsmanager dynamic reference keeps only the reference in the template, and CloudFormation never stores the resolved password. An ssm reference reads a String parameter, which Parameter Store keeps unencrypted, and a default value or a mapping puts the password in the template itself."
   },
   {
     "id": "SAP-T1-010",
@@ -204,19 +206,19 @@
     "format": "multi",
     "skill": "NAT data charges",
     "select": 2,
-    "stem": "Servers in three AZs reach S3 and DynamoDB via one NAT gateway in one AZ. Which two changes cut data charges? (Choose two.)",
+    "stem": "Servers in three AZs reach S3, DynamoDB and busy internet APIs through one NAT gateway in one AZ. Which two changes cut data charges? (Choose two.)",
     "options": [
-      "NAT gateway in each Availability Zone",
+      "Shared egress VPC via Transit Gateway",
       "Gateway endpoints for S3 and DynamoDB",
-      "Second NAT gateway in the same AZ",
       "Flow logs on the NAT gateway ENI",
-      "Shared egress VPC via Transit Gateway"
+      "NAT gateway in each Availability Zone",
+      "Second NAT gateway in the same AZ"
     ],
     "correct": [
-      0,
-      1
+      1,
+      3
     ],
-    "explanation": "Gateway endpoints carry S3 and DynamoDB traffic with no charge, so it skips NAT processing. A NAT gateway per AZ removes cross-AZ transfer from the other two AZs. A shared egress VPC adds Transit Gateway processing charges on top of NAT charges."
+    "explanation": "Gateway endpoints carry S3 and DynamoDB traffic with no charge, so it skips NAT processing. The internet API traffic still needs NAT, and a gateway per AZ removes its cross-AZ transfer from the other two AZs. A shared egress VPC adds Transit Gateway processing charges on top of NAT charges."
   },
   {
     "id": "SAP-T1-011",
@@ -245,20 +247,20 @@
     "test": 1,
     "module": 1,
     "domain": "sapIdentity",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Temporary credentials for app users",
-    "stem": "Signed-in mobile app users must upload photos to their own S3 prefix. What gives them temporary AWS credentials?",
+    "skill": "Multi-tenant app authorization",
+    "stem": "A SaaS firm's business customers share individual records among their staff. Each customer writes its own access rules and schema, live without an app release. A departing customer's rules must be removed in one action. Which design fits?",
     "options": [
-      "Cognito user pool ID and access tokens",
-      "Cognito identity pool with IAM roles",
-      "Long-term keys stored in the app",
-      "API Gateway Lambda authorizer"
+      "Separate Verified Permissions policy store per customer",
+      "One Verified Permissions policy store, with customer IDs checked in policies",
+      "Cognito user pool groups, with customer claims checked at the API",
+      "Lambda authorizer for the API, with customer rules checked in its code"
     ],
     "correct": [
-      1
+      0
     ],
-    "explanation": "A Cognito identity pool exchanges tokens from an IdP, such as a user pool, for temporary AWS credentials scoped by IAM roles, and session tags can narrow access per user. User pool tokens prove identity to the app but are not AWS credentials for signing S3 requests."
+    "explanation": "Verified Permissions keeps fine-grained policies outside the application code, and a store per customer isolates its policies and schema and is simply deleted when the customer leaves. A shared store must make one schema work for everyone, and a departing customer's policies have to be found and deleted. Cognito groups describe types of users rather than access to single records, and rules packaged in a function need a release to change."
   },
   {
     "id": "SAP-T1-013",
@@ -332,17 +334,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Database commitments",
-    "stem": "A firm runs Aurora, DynamoDB and ElastiCache and may switch engines within three years. Which commitment covers all three?",
+    "stem": "A firm runs Aurora, DynamoDB and ElastiCache for Valkey on current-generation instances and may change database engines this year. Which commitment covers all three?",
     "options": [
       "RDS reserved DB instances",
+      "EC2 Instance Savings Plans",
       "Compute Savings Plans",
-      "Database Savings Plans",
-      "EC2 Instance Savings Plans"
+      "Database Savings Plans"
     ],
     "correct": [
-      2
+      3
     ],
-    "explanation": "Database Savings Plans apply across Aurora, RDS, DynamoDB, ElastiCache and other database services, regardless of engine, family, size or Region. Reserved DB instances cover only RDS and Aurora, and Compute Savings Plans cover EC2, Fargate and Lambda."
+    "explanation": "Database Savings Plans cover Aurora, RDS, DynamoDB, ElastiCache for Valkey and other database services under one hourly commitment for a one-year term, on generation 7 and newer instances. Reserved DB instances cover only RDS and Aurora, and Compute Savings Plans cover EC2, Fargate and Lambda."
   },
   {
     "id": "SAP-T1-017",
@@ -353,17 +355,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Database migration with live writes",
-    "stem": "An Oracle database moving to Aurora PostgreSQL keeps taking writes until a short cutover. Which DMS task fits?",
+    "stem": "An Oracle database is moving to Aurora PostgreSQL. Another tool has already loaded all rows as of a known point in the source's change log. Only later changes must be applied until a short cutover. Which DMS task fits?",
     "options": [
       "Full load plus CDC",
-      "Full load, then switch",
       "Full load with views",
-      "CDC only from day one"
+      "CDC only, from a start point",
+      "Full load, then switch"
     ],
     "correct": [
-      0
+      2
     ],
-    "explanation": "A full load plus CDC task copies existing data, then applies ongoing changes read from the source transaction logs until cutover. A CDC-only task assumes the target already holds the data, and views can be migrated only by full-load-only tasks."
+    "explanation": "A CDC-only task migrates ongoing changes after the target already holds the data, and it can start from a chosen point in the source's change log. A full load plus CDC task would copy all existing rows again, and a full-load-only task applies no later changes."
   },
   {
     "id": "SAP-T1-018",
@@ -500,17 +502,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Workflow billing",
-    "stem": "IoT events start 50,000 short, idempotent workflows a second, each under a minute. Which Step Functions type costs least?",
+    "stem": "IoT events start 50,000 short, idempotent workflows a second, each under a minute. The sender must get only a confirmation that a workflow started, not wait for it to finish. Which Step Functions type fits at the lowest cost?",
     "options": [
-      "Standard with a Map state",
-      "Standard with callback tasks",
-      "Standard workflows",
-      "Express workflows"
+      "Asynchronous Express workflows",
+      "Standard workflows with a Map state",
+      "Synchronous Express workflows",
+      "Standard workflows"
     ],
     "correct": [
-      3
+      0
     ],
-    "explanation": "Express workflows bill by execution count, duration and memory and suit high-volume event processing that runs up to five minutes. Standard workflows bill per state transition, which grows quickly at this volume."
+    "explanation": "Express workflows bill by execution count, duration and memory and suit high-volume event processing that runs up to five minutes. The asynchronous kind confirms only that the workflow started, which fits a sender that does not wait; the synchronous kind holds the caller until the workflow ends. Standard workflows bill per state transition, which grows quickly at this volume."
   },
   {
     "id": "SAP-T1-025",
@@ -581,20 +583,20 @@
     "test": 1,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Continuous image scanning",
-    "stem": "Images run in production for months and must be rescanned whenever a relevant CVE is published, covering language packages. Which ECR setup fits?",
+    "skill": "Trusted images across clusters",
+    "stem": "EKS clusters in 30 accounts must run only images a central team approved. Local teams can pull from any registry. Altered or unapproved images must be refused at deployment, and approval of an image must be revocable. What fits?",
     "options": [
-      "Enhanced scanning, continuous",
-      "Enhanced scanning, on push only",
-      "Basic scans rerun every night",
-      "Basic scanning on every push"
+      "Enhanced scanning in every account, with pipelines that stop on severe findings",
+      "Immutable tags in a central registry, with replication to every account",
+      "SCP on all the accounts, with image pushes allowed only for the central build role",
+      "AWS Signer profile in a central account, with checks at pod admission"
     ],
     "correct": [
-      0
+      3
     ],
-    "explanation": "Enhanced continuous scanning uses Amazon Inspector to scan OS and language packages and rescans an image in use whenever a relevant new CVE is added. Enhanced on push scans only when an image is pushed, and basic scanning covers OS packages only, so scheduled reruns still miss language flaws."
+    "explanation": "Signatures from a central AWS Signer profile let an admission controller check each image's origin and integrity at deployment, and revoking a signature makes later validation fail. Scanning looks for vulnerabilities, not approval. Immutable tags stop a tag being overwritten in that repository, and an SCP on pushes limits IAM permissions, so neither stops a cluster running an image from another registry."
   },
   {
     "id": "SAP-T1-029",
@@ -731,17 +733,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Per-workload pod permissions",
-    "stem": "Pods in several EKS clusters need distinct AWS permissions per service account, without an OIDC provider per cluster. What fits?",
+    "stem": "Pods in an EKS cluster run only on Fargate and need distinct AWS permissions per service account, with no long-term keys. What fits?",
     "options": [
-      "IAM roles for service accounts",
+      "One shared pod execution role",
       "Access keys in Kubernetes secrets",
-      "EKS Pod Identity associations",
-      "EKS node role with broad access"
+      "IAM roles for service accounts",
+      "EKS Pod Identity associations"
     ],
     "correct": [
       2
     ],
-    "explanation": "EKS Pod Identity maps an IAM role to a Kubernetes service account, uses no OIDC identity provider, and lets the same role trust the pods.eks.amazonaws.com principal across clusters. IAM roles for service accounts work too but need an OIDC provider for each cluster."
+    "explanation": "IAM roles for service accounts use the cluster's OIDC provider to give each Kubernetes service account its own role and temporary credentials, and they work for pods on Fargate. EKS Pod Identity needs no OIDC provider, but it supports only pods on Linux EC2 instances. A shared pod execution role does not separate permissions by service account."
   },
   {
     "id": "SAP-T1-036",
@@ -762,7 +764,7 @@
     "correct": [
       0
     ],
-    "explanation": "EventBridge does not deliver events that a receiving account forwards on to a third account, so Account A must send to C's bus directly. C's bus policy only grants permission and cannot make B's forwarding work."
+    "explanation": "Rules on default and Classic event buses do not deliver events that a receiving account forwards on to a third account, so Account A must send to C's bus directly. C's bus policy only grants permission and cannot make B's forwarding work."
   },
   {
     "id": "SAP-T1-037",
@@ -881,14 +883,14 @@
     "stem": "Real visitors report slow pages on some networks. The team needs per-session load times and errors linked to backend traces. What fits?",
     "options": [
       "Synthetics canaries with X-Ray tracing",
-      "CloudWatch RUM with X-Ray tracing on",
-      "Application Signals with X-Ray traces",
-      "Internet Monitor with X-Ray tracing on"
+      "CloudWatch RUM with X-Ray trace headers",
+      "Internet Monitor with X-Ray tracing on",
+      "Application Signals with X-Ray traces"
     ],
     "correct": [
       1
     ],
-    "explanation": "CloudWatch RUM collects page load times and client errors from real user sessions, and with X-Ray tracing on its page requests connect to backend traces. Canaries with tracing measure scripted robots, Application Signals reports service-side metrics and traces, and Internet Monitor reports network health by location and ISP, not browser sessions."
+    "explanation": "CloudWatch RUM collects page load times and client errors from real user sessions, and with X-Ray tracing on and the web client adding the trace header, its requests connect to backend traces. Canaries with tracing measure scripted robots, Application Signals reports service-side metrics and traces, and Internet Monitor reports network health by location and ISP, not browser sessions."
   },
   {
     "id": "SAP-T1-043",
@@ -1130,17 +1132,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "WORM audit logs",
-    "stem": "Audit logs in S3 must be undeletable by anyone, including the root user, for seven years. What fits?",
+    "stem": "Audit logs in S3 must be protected from deletion for seven years, yet two named compliance officers must be able to delete a log early if a court orders it. What fits?",
     "options": [
       "Object Lock compliance mode",
       "Object Lock governance mode",
-      "MFA Delete on the log bucket",
-      "Legal hold on every object"
+      "Glacier Vault Lock policy",
+      "MFA Delete on the log bucket"
     ],
     "correct": [
-      0
+      1
     ],
-    "explanation": "In compliance mode no user, including the root user, can overwrite or delete a locked object version or shorten its retention. Governance mode can be bypassed by users with s3:BypassGovernanceRetention, and any user with s3:PutObjectLegalHold can remove a legal hold."
+    "explanation": "Governance mode stops most users from deleting a locked object version or changing its retention, while users granted s3:BypassGovernanceRetention can do so when necessary. In compliance mode no user, including the root user, can delete the version before its retention ends, so a court order could not be met."
   },
   {
     "id": "SAP-T1-055",
@@ -1148,20 +1150,20 @@
     "test": 1,
     "module": 1,
     "domain": "sapAiHybrid",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Hybrid DNS resolution",
-    "stem": "EC2 instances must resolve names in the on-premises zone corp.example over Direct Connect. What should the architect create?",
+    "skill": "Hybrid DNS across accounts",
+    "stem": "Eighty VPCs in 30 accounts connect to a data center over Direct Connect. Workloads in AWS must resolve data center names, and no one on premises looks up AWS names. New VPCs must get every private zone and forwarding rule through one association, at the lowest cost. Which design fits?",
     "options": [
-      "Inbound endpoint in the VPC",
-      "Private hosted zone for corp.example",
-      "Outbound endpoint, forwarding rule",
-      "Public hosted zone for corp.example"
+      "Shared Route 53 Profile, central outbound endpoints only",
+      "RAM-shared Resolver rules, central inbound and outbound endpoints",
+      "Shared Route 53 Profile, central inbound and outbound endpoints",
+      "RAM-shared Resolver rules, central outbound endpoints only"
     ],
     "correct": [
-      2
+      0
     ],
-    "explanation": "Queries from a VPC to an on-premises DNS server leave through a Resolver outbound endpoint, steered by a forwarding rule for the domain. An inbound endpoint serves the opposite direction, letting on-premises clients resolve names in AWS."
+    "explanation": "A Route 53 Profile holds private hosted zones and Resolver rules, can be shared across accounts with AWS RAM, and applies them all when it is associated with a VPC. An outbound endpoint forwards queries to the data center. An inbound endpoint takes queries coming from the data center, which nobody needs here, so it only adds cost. Shared rules alone leave each private hosted zone to be associated with each VPC separately."
   },
   {
     "id": "SAP-T1-056",
@@ -1308,7 +1310,7 @@
     "correct": [
       1
     ],
-    "explanation": "Amazon Bedrock policies in AWS Organizations enforce a chosen guardrail on all Bedrock model invocations in the target accounts or OUs, so applications need no change. A guardrail created in each account still does nothing until every app names it, and a proxy means rewriting every client."
+    "explanation": "Amazon Bedrock policies in AWS Organizations enforce a chosen guardrail on all Bedrock model invocations in the target accounts or OUs, so applications need no change. Creating a guardrail in each account does not enforce it: every account would also need its own enforcement setting, and there would be many copies rather than one. A proxy means changing every client."
   },
   {
     "id": "SAP-T1-063",
@@ -1387,7 +1389,7 @@
       "Resilience Hub assessment only",
       "Route 53 health check on each AZ endpoint",
       "FIS scenario with alarm stop condition",
-      "ARC readiness checks in each zone"
+      "ARC routing controls for each zone"
     ],
     "correct": [
       2
@@ -1402,21 +1404,23 @@
     "domain": "sapOps",
     "difficulty": 3,
     "format": "multi",
-    "skill": "Reducing alarm noise",
-    "select": 2,
-    "stem": "A service has dozens of CloudWatch alarms that page on-call staff. Which two features cut false or duplicate pages? (Choose two.)",
+    "skill": "Central response to alarms",
+    "select": 3,
+    "stem": "Existing CloudWatch alarms in 90 member accounts must trigger one central response. On-call staff must authorize each fix before it runs in the affected account. Accounts added later must join with no manual step. Which three steps form the solution? (Choose three.)",
     "options": [
-      "High-resolution metrics on every alarm",
-      "Anomaly detection bands on seasonal metrics",
-      "Composite alarms over child alarm states",
-      "Shorter evaluation periods on all alarms",
-      "Separate SNS topic for every metric"
+      "Operations rule that starts a runbook with approval before the cross-account fix",
+      "Multi-account automation whose approval step runs inside each target account",
+      "Service-managed StackSet that deploys alarm forwarding rules and the needed roles",
+      "Observability links that share each account's metrics with the operations account",
+      "Self-managed StackSet that deploys alarm forwarding rules and the needed roles",
+      "Operations event bus whose policy admits the whole organization"
     ],
     "correct": [
-      1,
-      2
+      0,
+      2,
+      5
     ],
-    "explanation": "Composite alarms act only when a rule over several child alarm states is true, so one page replaces many. Anomaly detection models hourly, daily and weekly patterns, so normal seasonal peaks do not trip a static threshold."
+    "explanation": "Forwarding needs a rule and role in each sending account, which service-managed StackSets can deploy automatically to accounts added later, and a central bus that accepts events from the organization. A runbook in the operations account can pause for approval and then run a second automation in the affected account, because the approval action does not support multi-account automations. Observability links share metrics, logs and traces for viewing; they do not forward the state changes of existing alarms."
   },
   {
     "id": "SAP-T1-068",
@@ -1440,7 +1444,7 @@
       1,
       3
     ],
-    "explanation": "Metadata filters on Retrieve or RetrieveAndGenerate limit results to chunks whose metadata matches, such as a department attribute. Each add, edit or delete in the data source needs a sync, which is incremental, before it shows up in results."
+    "explanation": "Metadata filters on Retrieve or RetrieveAndGenerate limit results to chunks whose metadata matches, such as a department attribute. After files change in the data source, an incremental sync indexes the edits again so that results reflect them."
   },
   {
     "id": "SAP-T1-069",
@@ -1464,7 +1468,7 @@
       2,
       4
     ],
-    "explanation": "Adding IPv6 starts with associating an IPv6 CIDR block with the VPC and a /64 with each subnet, and private subnets then route ::/0 to an egress-only internet gateway, which allows outbound IPv6 and blocks inbound connections. NAT gateways do not support IPv6, IPv4 support cannot be removed from a VPC, and an egress-only gateway takes no security group."
+    "explanation": "Adding IPv6 starts with associating an IPv6 CIDR block with the VPC and a /64 with each subnet, and private subnets then route ::/0 to an egress-only internet gateway, which allows outbound IPv6 and blocks inbound connections. A NAT gateway's IPv6 support is NAT64, which lets IPv6 clients reach IPv4 destinations rather than IPv6 ones, IPv4 support cannot be removed from a VPC, and an egress-only gateway takes no security group."
   },
   {
     "id": "SAP-T1-070",
@@ -1474,21 +1478,21 @@
     "domain": "sapCloudNative",
     "difficulty": 3,
     "format": "multi",
-    "skill": "Lambda@Edge vs CloudFront Functions",
+    "skill": "Private origins and paid video",
     "select": 2,
-    "stem": "Which two needs call for Lambda@Edge instead of CloudFront Functions? (Choose two.)",
+    "stem": "Only paying subscribers may stream films split into hundreds of files. The load balancers must have no public addresses, files must be cached near viewers, and existing file URLs cannot change. Which two choices fit? (Choose two.)",
     "options": [
-      "Running on origin response events",
-      "Rewriting the URL path",
-      "Adding a header to responses",
-      "Normalizing the cache key",
-      "Reading the HTTP request body"
+      "Global Accelerator endpoint pointing to an internal load balancer",
+      "CloudFront signed URLs generated for every file in a film",
+      "CloudFront signed cookies issued after the subscriber signs in",
+      "Internet-facing load balancer limited to the CloudFront managed prefix list",
+      "CloudFront VPC origin pointing to an internal load balancer"
     ],
     "correct": [
-      0,
+      2,
       4
     ],
-    "explanation": "Only Lambda@Edge can read the request body and run on origin request and origin response events. URL rewrites, header changes and cache key normalization are standard CloudFront Functions jobs."
+    "explanation": "A VPC origin lets CloudFront reach a load balancer in a private subnet, and signed cookies open many restricted files without changing their URLs. A prefix list limits who can connect but still needs an internet-facing load balancer, and signed URLs change the links. Global Accelerator can reach an internal load balancer, but it proxies packets to the application instead of caching files."
   },
   {
     "id": "SAP-T1-071",
@@ -1498,18 +1502,18 @@
     "domain": "sapGovernance",
     "difficulty": 3,
     "format": "single",
-    "skill": "Human approval step",
-    "stem": "An AI agent's large refunds must wait for a manager's approval, which can take days. Which design fits?",
+    "skill": "AI data use opt-out",
+    "stem": "Fifty accounts send customer calls to Amazon Transcribe and Comprehend. By default AWS must not store that content to improve its services, including in future accounts. A research unit must be able to reverse this for its own OU. What fits?",
     "options": [
-      "Standard workflow with task token",
-      "Lambda function that sleeps and polls",
-      "SQS delay queue before refunds",
-      "Express workflow with task token"
+      "AI services opt-out policy on each account, child changes allowed",
+      "AI services opt-out policy at the root, child changes allowed",
+      "AI services opt-out policy on each account, child changes blocked",
+      "AI services opt-out policy at the root, child changes blocked"
     ],
     "correct": [
-      0
+      1
     ],
-    "explanation": "The callback pattern (.waitForTaskToken) pauses a task until SendTaskSuccess or SendTaskFailure returns the token, which suits human approvals. Only Standard workflows support it and they can run up to one year; Express workflows allow only Request Response and run for at most five minutes."
+    "explanation": "An AI services opt-out policy at the organization root is inherited by every account, including ones that join later. Leaving child policies free to change the setting lets the research unit opt back in with a policy on its own OU; blocking child changes would lock the root setting for everyone. A policy attached to each current account misses future accounts."
   },
   {
     "id": "SAP-T1-072",
@@ -1615,15 +1619,15 @@
     "skill": "Validation in CDK",
     "stem": "A CDK team wants synthesis to fail when any S3 bucket in the app lacks versioning. What should it add?",
     "options": [
-      "CloudFormation drift detection",
+      "Aspect that adds a tag to each bucket",
       "Aspect that adds an error annotation",
-      "AWS Config rule with auto remediation",
-      "Stack policy on the bucket"
+      "CloudFormation Guard hook on the stack",
+      "AWS Config rule with auto remediation"
     ],
     "correct": [
       1
     ],
-    "explanation": "A CDK aspect visits every construct in a scope during synthesis, and calling Annotations.of(node).addError stops synthesis so nothing deploys. Config rules and drift detection only find problems after deployment."
+    "explanation": "A CDK aspect visits every construct in a scope during synthesis, and calling Annotations.of(node).addError stops synthesis so nothing deploys. Adding a tag does not stop synthesis, a CloudFormation hook checks later, when the stack is deployed, and Config remediation acts on deployed resources."
   },
   {
     "id": "SAP-T2-002",
@@ -1655,20 +1659,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapResilience",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "File data migration",
-    "stem": "A 500 TB NFS share must move to EFS with integrity checks and nightly incremental runs. What fits?",
+    "skill": "Storage array migration",
+    "stem": "An on-premises NetApp ONTAP array serves 200 TB over NFS and SMB. A 1 Gbps link connects it to AWS. Users need the array's existing snapshots after the move, and writes may stop for only one hour. Which approach fits?",
     "options": [
-      "Elastic Disaster Recovery",
-      "AWS DMS full load plus CDC",
-      "AWS Transform MGN replication",
-      "AWS DataSync scheduled task"
+      "FSx for OpenZFS, scheduled DataSync runs before a short final sync",
+      "FSx for ONTAP, scheduled DataSync runs before a short final sync",
+      "FSx for ONTAP, SnapMirror updates before a short final sync",
+      "FSx for ONTAP, one full SnapMirror transfer during the write freeze"
     ],
     "correct": [
-      3
+      2
     ],
-    "explanation": "DataSync moves file and object data from NFS, SMB, HDFS and object storage into S3, EFS and FSx, with encryption and data integrity validation. MGN and Elastic Disaster Recovery replicate whole servers, and DMS moves databases."
+    "explanation": "SnapMirror replicates blocks between ONTAP systems and preserves the snapshots on the source volumes. Scheduled updates run while users keep working, so only a final transfer happens during the write freeze. DataSync ignores .snapshot paths, so the old snapshots are lost, and FSx for OpenZFS serves NFS but not SMB. At 1 Gbps a full 200 TB copy takes weeks, not one hour."
   },
   {
     "id": "SAP-T2-004",
@@ -1763,20 +1767,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapNetworkData",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Country-restricted content",
-    "stem": "Licensing lets a video service stream only to viewers in certain countries. Which Route 53 routing policy fits?",
+    "skill": "Layered global DNS routing",
+    "stem": "One hostname serves two European and three other Regions. Queries from Europe must get only European endpoints, whichever has lower latency. All other users must get the lowest latency among all five Regions. Which Route 53 design fits?",
     "options": [
-      "Geolocation routing records",
-      "Weighted routing by Region",
-      "Latency-based routing records",
-      "Geoproximity routing with bias"
+      "Geolocation records for Europe and default, each aliasing its own latency records",
+      "Latency records for all five Regions, each aliasing its own geolocation records",
+      "Latency records for all five Regions, with a health check on each",
+      "Geoproximity records for all five Regions, with a positive bias on Europe"
     ],
     "correct": [
       0
     ],
-    "explanation": "Geolocation routing answers by where the DNS query comes from (continent, country or US state) and can limit content to locations where you hold distribution rights. Latency routing sends users to the fastest Region whatever their country."
+    "explanation": "Alias records let Route 53 policies be nested, so a Europe geolocation record can lead to latency records for the two European Regions while the default record leads to latency records for all five. Latency records alone, or latency records read first, can send a European query outside Europe, and a geoproximity bias only grows or shrinks the area a Region serves."
   },
   {
     "id": "SAP-T2-009",
@@ -1805,23 +1809,23 @@
     "test": 2,
     "module": 1,
     "domain": "sapCost",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "multi",
-    "skill": "Compute Savings Plans scope",
+    "skill": "Sharing commitment discounts",
     "select": 2,
-    "stem": "Which two can a Compute Savings Plan cover? (Choose two.)",
+    "stem": "Each business unit buys Savings Plans with client money, and its accounts share one organization. A unit's discount must be shared among its own accounts. Contracts forbid it from ever lowering another unit's bill, even if some commitment is wasted. Which two steps fit? (Choose two.)",
     "options": [
-      "AWS Lambda functions",
-      "Amazon RDS DB instances",
-      "Amazon DynamoDB tables",
-      "SageMaker AI endpoints",
-      "ECS tasks on AWS Fargate"
+      "Build a cost category that groups resources by a unit tag",
+      "Choose restricted group sharing in billing preferences",
+      "Deactivate discount sharing for every business unit account",
+      "Build a cost category that groups accounts by business unit",
+      "Choose prioritized group sharing in billing preferences"
     ],
     "correct": [
-      0,
-      4
+      1,
+      3
     ],
-    "explanation": "Compute Savings Plans apply to EC2 in any family, size, Region, OS or tenancy, plus Fargate and Lambda. Database services use Database Savings Plans, and SageMaker AI has its own Savings Plan."
+    "explanation": "Restricted group sharing keeps a commitment inside the owning group, so unused commitment never reaches another unit. The groups come from a cost category, and only the accounts dimension can be used in its rules, so a tag-based category does not work. Prioritized sharing passes leftover commitment to other accounts in the organization, and deactivating sharing keeps the discount in the account that bought it."
   },
   {
     "id": "SAP-T2-011",
@@ -1829,20 +1833,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapResilience",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Replatform to managed services",
-    "stem": "After rehosting self-managed MySQL on EC2, a team wants less patching and backup work without code changes. Next step?",
+    "skill": "Leaving a commercial database",
+    "stem": "A company must stop paying for SQL Server licenses. Its .NET app has thousands of T-SQL calls that passed a Babelfish compatibility check, with no budget to rewrite them. Administrators refuse any replication setup on the source, and a weekend outage is approved. Which migration fits?",
     "options": [
-      "Refactor the data into DynamoDB",
-      "Keep EC2 and script the backups",
-      "Rehost again on bigger instances",
-      "Replatform to Amazon RDS"
+      "Babelfish for Aurora PostgreSQL, DMS full load at cutover",
+      "Aurora PostgreSQL with a converted schema, DMS full load at cutover",
+      "Aurora PostgreSQL with a converted schema, DMS full load plus CDC",
+      "Babelfish for Aurora PostgreSQL, DMS full load plus CDC"
     ],
     "correct": [
-      3
+      0
     ],
-    "explanation": "Replatforming to a managed engine such as Amazon RDS removes patching and backup work while the app keeps the same MySQL interface. Moving to DynamoDB is a refactor that needs code changes."
+    "explanation": "Babelfish lets Aurora PostgreSQL accept SQL Server client connections and T-SQL with few code changes and the same drivers. A full load at cutover copies the data during the approved outage and needs no change capture. Ongoing replication from SQL Server relies on MS-Replication or MS-CDC being set up on the source, which the administrators refuse. Converting the schema alone still leaves the app's T-SQL calls and SQL Server drivers to be changed."
   },
   {
     "id": "SAP-T2-012",
@@ -1850,20 +1854,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapIdentity",
-    "difficulty": 1,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Customer sign-up and sign-in",
-    "stem": "A consumer web app needs sign-up, Google or Apple sign-in, and MFA, without building its own pages. What fits?",
+    "skill": "Moving customers to Cognito",
+    "stem": "A retailer is moving shoppers from an old directory to Cognito. The directory can verify passwords but cannot export them or their hashes. Active shoppers must keep their passwords, and the directory closes in a year. What fits?",
     "options": [
-      "IAM OIDC identity provider for Google",
-      "Cognito user pool, managed login",
-      "IAM Identity Center access portal",
-      "Cognito identity pool alone"
+      "User pool loaded with all shoppers by a CSV import job",
+      "Identity pool that uses the old directory for developer authenticated identities",
+      "User pool with a Lambda trigger that migrates shoppers at sign-in",
+      "User pool that federates sign-in to the old directory over OIDC"
     ],
     "correct": [
-      1
+      2
     ],
-    "explanation": "A Cognito user pool is a user directory with sign-up, social sign-in with Google and Apple, MFA, and managed login pages. An identity pool hands out AWS credentials but is not a user directory."
+    "explanation": "The migrate user trigger checks a shopper's password against the old directory at first sign-in and creates the user pool profile, so the password carries over and the directory is no longer needed for that shopper. A CSV import without password hashes leaves users having to reset their passwords. Federation and developer authenticated identities keep relying on the old directory for sign-in."
   },
   {
     "id": "SAP-T2-013",
@@ -1892,20 +1896,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Fixing noncompliant resources",
-    "stem": "Resources that AWS Config marks noncompliant must be fixed with no human step. What does Config run to fix them?",
+    "skill": "Limits on a cross-account fix",
+    "stem": "An operations account must run one repair runbook on EC2 instances in 60 accounts. Only a few accounts may change at once, and no new account may start once the repair has failed in two. The servers have no health metrics. What fits?",
     "options": [
-      "SSM Automation runbook",
-      "CloudFormation Hook handler",
-      "Lambda@Edge function",
-      "Amazon Inspector finding rule"
+      "State Manager association in each account with concurrency and a CloudWatch alarm",
+      "Multi-account automation with location concurrency and a CloudWatch alarm",
+      "Multi-account automation with location concurrency and an error threshold",
+      "State Manager association in each account with concurrency and an error threshold"
     ],
     "correct": [
-      0
+      2
     ],
-    "explanation": "AWS Config remediation runs Systems Manager Automation documents, managed or custom, against noncompliant resources, manually or automatically. Hooks run before provisioning, not after a Config finding."
+    "explanation": "A multi-account automation can cap how many accounts and Regions run at once, and its location error threshold stops further ones from starting after a set number of errors. A CloudWatch alarm can also cancel an automation, but it needs a metric to watch. An association created in each account does not cap how many accounts change together or count failures across them."
   },
   {
     "id": "SAP-T2-015",
@@ -1915,18 +1919,18 @@
     "domain": "sapCloudNative",
     "difficulty": 3,
     "format": "single",
-    "skill": "Kubernetes ingress choice",
-    "stem": "With the AWS Load Balancer Controller installed, a team creates a Kubernetes Service of type LoadBalancer. What gets created?",
+    "skill": "Shared ingress for EKS teams",
+    "stem": "Twenty teams that do not trust each other run web services on EKS with Fargate. No team may be able to overwrite another team's routing rules, and each team may create Ingress resources. What should the platform team standardize?",
     "options": [
-      "Gateway Load Balancer",
-      "Network Load Balancer",
-      "Application Load Balancer",
-      "Classic Load Balancer"
+      "Team-owned Ingresses in one ingress group, using instance targets",
+      "Team-owned Ingresses without an ingress group, using IP targets",
+      "Team-owned Ingresses without an ingress group, using instance targets",
+      "Team-owned Ingresses in one ingress group, using IP targets"
     ],
     "correct": [
       1
     ],
-    "explanation": "The controller creates an NLB for a Service of type LoadBalancer and an ALB for an Ingress or Gateway resource. Classic Load Balancers come only from the legacy cloud provider when the controller is not in place."
+    "explanation": "Ingresses that share an ingress group are merged onto one ALB, and AWS warns that anyone who can create Ingresses could then overwrite existing rules, so a group suits only teams within one trust boundary. Without a group each Ingress keeps its own load balancer, at higher cost. Pods on Fargate require IP targets, because instance targets register cluster nodes."
   },
   {
     "id": "SAP-T2-016",
@@ -1989,7 +1993,7 @@
     "correct": [
       3
     ],
-    "explanation": "With a Network Load Balancer, CodeDeploy supports only CodeDeployDefault.ECSAllAtOnce for ECS. Canary and linear shifts need an Application Load Balancer."
+    "explanation": "With a Network Load Balancer, CodeDeploy supports only CodeDeployDefault.ECSAllAtOnce for ECS. In CodeDeploy, canary and linear shifts need an Application Load Balancer; the deployment strategies built into ECS can also use them with a Network Load Balancer."
   },
   {
     "id": "SAP-T2-019",
@@ -2063,17 +2067,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "CSPM prerequisites",
-    "stem": "Security Hub CSPM is on in a new account, but most control checks produce no findings. What is missing?",
+    "stem": "A new account uses Security Hub CSPM but has not turned on the newer Security Hub. Most control checks produce no findings. What is missing?",
     "options": [
       "GuardDuty in the account",
       "Org-wide CloudTrail trail",
-      "AWS Config resource recording",
-      "Inspector EC2 scanning"
+      "Inspector EC2 scanning",
+      "AWS Config resource recording"
     ],
     "correct": [
-      2
+      3
     ],
-    "explanation": "Security Hub CSPM runs most control checks through service-linked AWS Config rules, so Config must be enabled and recording resources. GuardDuty and Inspector send their own findings but do not drive control checks."
+    "explanation": "Security Hub CSPM runs most control checks through service-linked AWS Config rules, so Config must be enabled and recording resources; the recorder is created for you only when Security Hub is on as well. GuardDuty and Inspector send their own findings but do not drive control checks."
   },
   {
     "id": "SAP-T2-023",
@@ -2107,15 +2111,15 @@
     "skill": "AI cost per team",
     "stem": "Three teams call the same Bedrock model. Finance needs each team's spend in billing reports. What fits?",
     "options": [
-      "Provisioned Throughput per team",
       "Cost Anomaly monitor per team",
+      "CloudWatch token metrics per model",
       "Application inference profile tags",
-      "IAM role for each team"
+      "Model invocation logging to S3"
     ],
     "correct": [
       2
     ],
-    "explanation": "An application inference profile can carry cost allocation tags, so calls made through each team's profile show up by tag in billing tools. IAM roles control access but do not label charges."
+    "explanation": "An application inference profile can carry cost allocation tags, so calls made through each team's profile show up by tag in billing tools. Invocation logs and token metrics show usage rather than billed cost by team, and an anomaly monitor flags unusual spend."
   },
   {
     "id": "SAP-T2-025",
@@ -2123,20 +2127,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapResilience",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Pilot light",
-    "stem": "Data must replicate continuously to a DR Region, but app servers should not run there until failover. Which strategy fits?",
+    "skill": "Low-cost Regional recovery",
+    "stem": "An app on stateless EC2 servers and Aurora MySQL must survive the loss of its Region. It may lose one minute of data and be down for two hours. Idle recovery cost must be as low as possible. Which second-Region design fits?",
     "options": [
-      "Pilot light",
-      "Hot standby",
-      "Backup and restore",
-      "Warm standby"
+      "Aurora global database with one DB instance there, EC2 at zero",
+      "Aurora global database with one DB instance there, small EC2 fleet",
+      "Aurora snapshots copied there every hour, EC2 at zero",
+      "Aurora global database with no DB instance there, EC2 at zero"
     ],
     "correct": [
-      0
+      3
     ],
-    "explanation": "Pilot light keeps data stores live and replicating while application servers are switched off until failover. Warm standby runs a scaled-down working copy, and backup and restore keeps no live replica."
+    "explanation": "A headless secondary cluster has no DB instance, so you pay for storage but not compute, while Aurora keeps its volume in sync with a lag typically measured in seconds. In a disaster you must add a DB instance before failing over and then start the servers, which the two-hour target leaves time for. Keeping a DB instance or servers running in the second Region costs more than these targets need, and hourly snapshots can lose far more than a minute of data."
   },
   {
     "id": "SAP-T2-026",
@@ -2186,20 +2190,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Rollback on a threshold",
-    "stem": "A CodeDeploy release must roll back automatically if a monitoring threshold is breached. Where is this configured?",
+    "skill": "Late faults in a Region rollout",
+    "stem": "One CodePipeline pipeline releases to four Regions in turn. Faults often appear 20 minutes after a deploy stage succeeds. The next Region must then be blocked and the faulty one restored, with nobody on duty. What fits?",
     "options": [
-      "Deployment group rollback settings",
-      "Stack termination protection",
-      "Pipeline manual approval stage",
-      "Buildspec post_build phase commands"
+      "Manual approval before the next stage that someone gives after checking alarms",
+      "On-success condition on each stage that watches the alarm and rolls back",
+      "Failure rollback on each stage that restores the last good version",
+      "Entry condition on the next stage that checks the alarm and fails it"
     ],
     "correct": [
-      0
+      1
     ],
-    "explanation": "Automatic rollback is set on the deployment group or per deployment and fires on failure or when a set monitoring threshold is met. It redeploys the last known good revision as a new deployment."
+    "explanation": "An on-success condition runs after the stage succeeds and before the pipeline proceeds, its CloudWatchAlarm rule can include a wait time, and its result can be a rollback. An entry condition can only fail or skip the next stage, so the faulty Region stays as it is. Rollback on stage failure does not act here because the stage succeeded, and a manual approval needs a person."
   },
   {
     "id": "SAP-T2-029",
@@ -2252,17 +2256,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Planned Region change",
-    "stem": "An Aurora global database must move its primary Region for planned maintenance with zero data loss. Which action fits?",
+    "stem": "The primary Region of an Aurora global database is unavailable. Writes must resume in minutes in the secondary Region, the global topology should be kept, and losing a few seconds of data is accepted. Which action fits?",
     "options": [
-      "Failover with allow data loss",
-      "Restore a snapshot in the new Region",
       "Switchover to the secondary cluster",
-      "Detach and promote the secondary"
+      "Detach and promote the secondary",
+      "Restore of the latest snapshot there",
+      "Managed failover, allowing data loss"
     ],
     "correct": [
-      2
+      3
     ],
-    "explanation": "A switchover waits for the secondary to be fully in sync before promoting it, so RPO is 0. A failover, managed or manual, does not wait for sync and can lose writes that had not replicated yet."
+    "explanation": "A managed failover is meant for an unplanned outage: it promotes the secondary without waiting for it to be fully in sync, so recent writes can be lost, and it keeps the global database's topology. A switchover waits for the Regions to be synchronized, so it needs a healthy primary. Detaching the secondary creates a standalone cluster, and a snapshot restore loses more data and takes longer."
   },
   {
     "id": "SAP-T2-032",
@@ -2299,7 +2303,7 @@
       "ElastiCache with cache-aside code",
       "DynamoDB global table replica",
       "Higher read capacity on the table",
-      "DynamoDB Accelerator cluster"
+      "DynamoDB Accelerator (DAX)"
     ],
     "correct": [
       3
@@ -2312,20 +2316,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Expert review of outputs",
-    "stem": "A team needs subject-matter experts to rate a model's answers for brand tone. Which Bedrock evaluation type fits?",
+    "skill": "Model promotion across accounts",
+    "stem": "Data scientists train models in one account. Staging and production accounts must deploy from a single catalog, only after a version is signed off, with its training lineage visible. Versions may not be registered again elsewhere. What fits?",
     "options": [
-      "Programmatic evaluation",
-      "LLM-as-a-judge evaluation",
-      "Human worker evaluation",
-      "RAG retrieval evaluation"
+      "Model Registry group shared across accounts, with deployment on approval",
+      "Model Registry group in each account, with deployment on registration",
+      "Model Registry group shared across accounts, with deployment on registration",
+      "Model Registry group in each account, with deployment on approval"
     ],
     "correct": [
-      2
+      0
     ],
-    "explanation": "Bedrock human evaluation jobs use your own staff or subject-matter experts to rate responses. LLM-as-a-judge uses a second model, which is not what the requirement asks for."
+    "explanation": "SageMaker Model Registry keeps versions, lineage and approval status in one model group, resource policies let other accounts deploy from it, and a change to Approved can start the deployment pipeline. Deploying on registration skips the sign-off. A group in each account means registering versions again."
   },
   {
     "id": "SAP-T2-035",
@@ -2606,20 +2610,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Standard instrumentation",
-    "stem": "Teams want to instrument code once for traces and metrics sent to X-Ray and CloudWatch, and keep that code if the back end changes. What fits?",
+    "skill": "Trace sampling for two back ends",
+    "stem": "Services must be instrumented once and send traces to both X-Ray and OpenSearch Service. Auditors want the trace of every failed request, but the budget covers only a small share of successful ones. What fits?",
     "options": [
-      "X-Ray SDK in each service",
-      "X-Ray SDK plus PutMetricData calls",
-      "AWS Distro for OpenTelemetry",
-      "CloudWatch agent, logs only"
+      "OpenTelemetry SDKs, with every trace sent to both stores",
+      "OpenTelemetry SDKs, with tail sampling in a collector tier",
+      "OpenTelemetry SDKs, with X-Ray sampling rules that boost on errors",
+      "X-Ray SDKs, with a second instrumentation library for OpenSearch Service"
     ],
     "correct": [
-      2
+      1
     ],
-    "explanation": "ADOT is the AWS-supported distribution of OpenTelemetry, with SDKs, agents and collectors that send traces and metrics to X-Ray, CloudWatch and other back ends. The X-Ray SDK with PutMetricData covers both signals but ties the code to AWS-specific APIs."
+    "explanation": "Tail sampling decides after all of a trace's spans are complete, so a policy can keep every error and a small percentage of successes, and the AWS Distro for OpenTelemetry sends to X-Ray and OpenSearch Service from one instrumentation. X-Ray sampling boost still decides at the start of a request, and AWS says it may not capture every anomaly trace. Forwarding every trace breaks the budget."
   },
   {
     "id": "SAP-T2-049",
@@ -2711,20 +2715,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Quota warnings",
-    "stem": "Teams want a warning at 80 percent of each account's EC2 vCPU quota that stays correct after quota increases. What should they build?",
+    "skill": "Quotas for new accounts",
+    "stem": "Existing accounts grow at very different speeds and sometimes hit Service Quotas limits. An increase must be requested without staff only when usage in that account nears the limit, and the platform team will not maintain code. What fits?",
     "options": [
-      "Budgets usage alert near the quota",
-      "Auto Scaling max set below the quota",
-      "Alarm at a fixed count under the quota",
-      "Alarm on usage / SERVICE_QUOTA"
+      "EventBridge rule on usage events that invokes a quota script",
+      "Automatic Management in Notify and Auto-Adjust mode",
+      "CloudWatch alarms on quota usage, deployed by StackSets",
+      "Quota request template associated with the organization"
     ],
     "correct": [
-      3
+      1
     ],
-    "explanation": "The SERVICE_QUOTA metric math function returns the quota for a usage metric, so an alarm on usage divided by it tracks the applied value after an increase. A fixed alarm count, an Auto Scaling maximum or a Budgets threshold must be edited by hand each time the quota changes."
+    "explanation": "Service Quotas Automatic Management watches usage against supported quotas and, in Notify and Auto-Adjust mode, requests the increase on your behalf. A quota request template asks for set values when the organization creates an account, so it does nothing for existing accounts. Alarms only tell someone, and a script is code to maintain."
   },
   {
     "id": "SAP-T2-054",
@@ -2818,18 +2822,18 @@
     "domain": "sapOps",
     "difficulty": 3,
     "format": "single",
-    "skill": "Replacing broken instances",
-    "stem": "EC2 instances pass status checks but the app on them returns errors. How can Auto Scaling replace them automatically?",
+    "skill": "Capacity during replacement",
+    "stem": "An Auto Scaling group drops below its desired size when it replaces servers for failed health checks, maximum lifetime or image refreshes. New servers need 12 minutes to warm up. Capacity must hold without permanent extra servers. What fits?",
     "options": [
-      "Turn on ELB health checks",
-      "Lengthen the grace period",
-      "Switch to scheduled scaling",
-      "Alarm on EC2 status checks"
+      "Launch lifecycle hook that keeps every new server waiting until it has warmed up",
+      "Maintenance policy that launches before terminating, with an instance warmup",
+      "Higher desired capacity that always covers the servers being replaced",
+      "Instance refresh preferences with minimum healthy at 100 percent and a warmup"
     ],
     "correct": [
-      0
+      1
     ],
-    "explanation": "EC2 status checks see only instance health; adding Elastic Load Balancing health checks lets Auto Scaling mark instances unhealthy when the app fails and replace them. A longer grace period only delays checks."
+    "explanation": "An instance maintenance policy covers health check, maximum lifetime and instance refresh replacements, and launching first keeps the old server until the new one is healthy and its warmup has passed. Refresh preferences govern instance refreshes only. A launch hook delays the new server but not the termination of the old one, and a higher desired capacity pays for extra servers all the time."
   },
   {
     "id": "SAP-T2-059",
@@ -2837,20 +2841,20 @@
     "test": 2,
     "module": 1,
     "domain": "sapCost",
-    "difficulty": 1,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Predictable load",
-    "stem": "An internal app is used only on weekday office hours. Which Auto Scaling feature removes the night fleet?",
+    "skill": "Commitment against peak load",
+    "stem": "A settlement system runs 10 EC2 servers around the clock. Scheduled scaling adds 200 more for four fixed hours each weekday. Vendor rules fix the instance family and Region for the three-year plan. Which commitment gives the lowest total cost?",
     "options": [
-      "Spot with capacity-optimized",
-      "Weekday Capacity Reservation",
-      "Warm pool of stopped EC2 hosts",
-      "Scheduled scaling actions"
+      "Compute Savings Plan sized for 210 servers",
+      "EC2 Instance Savings Plan sized for 10 servers",
+      "EC2 Instance Savings Plan sized for 210 servers",
+      "Compute Savings Plan sized for 10 servers"
     ],
     "correct": [
-      3
+      1
     ],
-    "explanation": "Scheduled scaling changes desired, minimum and maximum capacity at set times, which fits load that follows a known daily pattern. A Capacity Reservation charges whether or not instances run."
+    "explanation": "A Savings Plan is an hourly commitment, and commitment not used in an hour cannot be carried over, so covering 200 servers that run 20 hours a week would waste most of it. Paying On-Demand rates for that short peak costs less. An EC2 Instance Savings Plan offers deeper savings than a Compute Savings Plan in return for staying with one instance family in one Region, which the vendor rules already require."
   },
   {
     "id": "SAP-T2-060",
@@ -2861,17 +2865,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Automatic zone evacuation",
-    "stem": "A team wants AWS to move traffic off an impaired Availability Zone without an operator. What should it enable?",
+    "stem": "Operators want to decide for themselves when to move a load balancer's traffic off one Availability Zone for a few hours, with it returning afterward without another step. What should they use?",
     "options": [
-      "ARC zonal shift",
-      "ARC routing control",
       "ARC zonal autoshift",
-      "Route 53 latency routing"
+      "Route 53 failover routing",
+      "ARC routing control",
+      "ARC zonal shift"
     ],
     "correct": [
-      2
+      3
     ],
-    "explanation": "With zonal autoshift, AWS shifts traffic for supported resources away from an impaired AZ based on its own telemetry, then shifts it back. A zonal shift is started by you, and routing control handles failover between Regions."
+    "explanation": "You start a zonal shift yourself for a supported resource and set when it expires, from one minute up to three days, after which traffic returns to the zone. Zonal autoshift lets AWS start the shift based on its own telemetry. Routing control and failover records steer traffic between endpoints such as Regions, not away from one zone of a load balancer."
   },
   {
     "id": "SAP-T2-061",
@@ -2892,7 +2896,7 @@
     "correct": [
       0
     ],
-    "explanation": "Backends push data to a connected client by sending a POST request to the @connections API with that client's connection ID. The \\$connect and \\$default routes handle messages arriving from clients, not later pushes."
+    "explanation": "Backends push data to a connected client by sending a POST request to the @connections API with that client's connection ID. The \\$connect route runs when a client opens the connection and \\$default handles client messages that match no other route, so neither sends later pushes."
   },
   {
     "id": "SAP-T2-062",
@@ -2987,17 +2991,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Hold with unknown end date",
-    "stem": "Audit logs in S3 must stay immutable until an investigation ends, and nobody knows when that will be. What fits?",
+    "stem": "Audit logs in S3 must stay immutable until an investigation ends, then be deletable at once. Nobody knows the end date. What fits?",
     "options": [
-      "Lifecycle rule to Deep Archive",
       "Object Lock legal hold",
-      "Governance-mode retention period",
-      "Compliance-mode retention period"
+      "Governance mode, fixed retention date",
+      "Lifecycle rule to Deep Archive",
+      "Compliance mode, fixed retention date"
     ],
     "correct": [
-      1
+      0
     ],
-    "explanation": "A legal hold protects an object version with no expiry until an authorized user removes it, which AWS suggests when the duration is unknown. A retention period needs a retain-until date, and compliance-mode retention cannot be shortened."
+    "explanation": "A legal hold protects an object version with no expiry until an authorized user removes it, which AWS suggests when the duration is unknown. A fixed retention date has to be chosen up front, so it may end too early or, in compliance mode, keep the logs locked after the case closes."
   },
   {
     "id": "SAP-T2-067",
@@ -3053,23 +3057,25 @@
     "test": 2,
     "module": 1,
     "domain": "sapNetworkData",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "multi",
-    "skill": "RDS availability and read scaling",
-    "select": 2,
-    "stem": "RDS for PostgreSQL needs automatic failover to another AZ and must offload reporting queries. Which two features fit? (Choose two.)",
+    "skill": "Cross-account analytics platform",
+    "select": 3,
+    "stem": "Aurora order data must reach analysts in three accounts in near real time, with no pipelines to maintain. Each account must pay for its own occasional queries and must not store another copy. Which three steps fit? (Choose three.)",
     "options": [
-      "RDS Proxy in front of the database",
-      "Aurora Global Database secondary",
-      "Point-in-time restore to a new AZ",
-      "One or more read replicas",
-      "Multi-AZ DB instance deployment"
+      "Concurrency scaling on the central warehouse for all analyst queries",
+      "Redshift datashares from the central warehouse to each analyst account",
+      "Scheduled Glue jobs that load Aurora changes into a central Redshift warehouse",
+      "Nightly warehouse snapshots restored to a cluster in each analyst account",
+      "Redshift Serverless workgroup in each analyst account",
+      "Zero-ETL integration from Aurora to a central Redshift warehouse"
     ],
     "correct": [
-      3,
-      4
+      1,
+      4,
+      5
     ],
-    "explanation": "A Multi-AZ DB instance deployment keeps a synchronous standby for failover, but the standby does not serve reads, so a read replica, updated asynchronously, takes the reporting queries. Aurora Global Database does not apply to RDS for PostgreSQL, and a point-in-time restore is a manual recovery, not failover."
+    "explanation": "A zero-ETL integration is fully managed and makes Aurora data available in Redshift in near real time, data sharing gives other accounts live access without copying it, and a Redshift Serverless workgroup in each account is paid for only while in use. Restoring a snapshot creates a new cluster and loads the data into it. Concurrency scaling adds capacity to the central cluster, so the analyst accounts would not run or pay for their own compute."
   },
   {
     "id": "SAP-T2-070",
@@ -3191,23 +3197,25 @@
     "test": 2,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "multi",
-    "skill": "Capturing failed async events",
-    "select": 2,
-    "stem": "Which two features keep asynchronous Lambda events that failed or were discarded after retries? (Choose two.)",
+    "skill": "Resilient partner calls",
+    "select": 3,
+    "stem": "Order events asynchronously invoke a Lambda function that calls a partner API. The partner allows 20 parallel calls and can be down for a day. No order may be lost or charged twice, and malformed orders need review. Which three changes fit? (Choose three.)",
     "options": [
-      "Reserved concurrency",
-      "On-failure destination",
-      "Provisioned concurrency",
-      "Dead-letter queue",
-      "Function URL"
+      "Reserved concurrency of 20 on the function, with asynchronous invocation kept",
+      "Idempotency record for each order that the function checks first",
+      "Dead-letter queue on the source queue, with redrive when ready",
+      "Asynchronous retry attempts and event age both raised to their maximum",
+      "SQS queue as the event source, with maximum concurrency of 20",
+      "FIFO queue deduplication in place of any duplicate check in the function"
     ],
     "correct": [
       1,
-      3
+      2,
+      4
     ],
-    "explanation": "Lambda retries async errors, then discards events that run out of retries or age out. A dead-letter queue captures discarded events and an on-failure destination captures failed invocations."
+    "explanation": "An SQS queue holds orders while the partner is down, and maximum concurrency on the event source caps parallel calls. A dead-letter queue sets aside orders that keep failing so they can be reviewed and redriven, and because event source mappings deliver at least once, the function needs its own idempotency check. With direct asynchronous invocation, events that run out of retries or age out are discarded, and FIFO deduplication only covers repeat sends within a short interval."
   },
   {
     "id": "SAP-D-001",
@@ -3260,17 +3268,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Event replay",
-    "stem": "During an EventBridge replay, a billing rule must skip replayed events. How can its pattern exclude them?",
+    "stem": "During a replay from an EventBridge archive, a billing rule must skip the replayed events. How can its pattern exclude them?",
     "options": [
-      "Match only on the original source field",
-      "Add the account field with the bus owner",
       "Require that replay-name does not exist",
-      "Filter on the replay's time window"
+      "Match only on the original source field",
+      "Match only on the original detail-type field",
+      "Add the account field with the bus owner"
     ],
     "correct": [
-      2
+      0
     ],
-    "explanation": "EventBridge adds a replay-name field to every replayed event, so a rule pattern requiring that field to be absent ignores replays. Source and account fields are the same on replayed events as on the originals."
+    "explanation": "EventBridge adds a replay-name field to events replayed from an archive, so a rule pattern requiring that field to be absent ignores replays. The source, detail-type and account fields describe the event itself, so they do not tell a replayed event from its original."
   },
   {
     "id": "SAP-D-004",
@@ -3312,7 +3320,7 @@
     "correct": [
       3
     ],
-    "explanation": "An IAM OIDC identity provider plus a role whose trust policy checks the token's audience claim lets each job call AssumeRoleWithWebIdentity for temporary credentials. Roles Anywhere needs X.509 certificates, not OIDC tokens."
+    "explanation": "An IAM OIDC identity provider plus a role whose trust policy checks the token's audience and subject claims lets each job call AssumeRoleWithWebIdentity for temporary credentials. Roles Anywhere needs X.509 certificates, not OIDC tokens, and a Cognito user pool issues its own tokens rather than AWS credentials."
   },
   {
     "id": "SAP-D-006",
@@ -3320,23 +3328,23 @@
     "test": 0,
     "module": 1,
     "domain": "sapGovernance",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "multi",
-    "skill": "Callback tasks",
+    "skill": "Blocking outside principals",
     "select": 2,
-    "stem": "A callback task in a Standard workflow waits for a task token. Which two calls end the wait? (Choose two.)",
+    "stem": "Customer data sits in S3 buckets in a management account and 200 member accounts. Whatever bucket policies say, callers outside the organization must be refused, while CloudTrail keeps delivering logs to a member account's bucket. Which two steps fit? (Choose two.)",
     "options": [
-      "DescribeExecution",
-      "SendTaskSuccess",
-      "SendTaskHeartbeat",
-      "SendTaskFailure",
-      "StartExecution"
+      "Root RCP denying non-organization callers except AWS services",
+      "Move the management account's data into member account buckets",
+      "Root RCP denying every caller without the organization's ID",
+      "Root SCP denying S3 access to callers outside the organization",
+      "Access Analyzer with the organization as its zone of trust"
     ],
     "correct": [
-      1,
-      3
+      0,
+      1
     ],
-    "explanation": "SendTaskSuccess and SendTaskFailure return the token with a result and let the workflow move on. SendTaskHeartbeat only reports that the work is still running so a heartbeat timeout does not fire."
+    "explanation": "An RCP limits who can reach resources in member accounts even when a bucket policy allows everyone, but it has no effect on resources in the management account, and a bucket cannot change owner, so that data has to move to a bucket in a member account. CloudTrail writes logs as an AWS service principal, so the deny needs the aws:PrincipalIsAWSService exception. An SCP does not affect principals from accounts outside the organization, and Access Analyzer reports external access rather than blocking it."
   },
   {
     "id": "SAP-D-007",
@@ -3344,23 +3352,23 @@
     "test": 0,
     "module": 1,
     "domain": "sapCost",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "multi",
-    "skill": "Database Savings Plans scope",
+    "skill": "Centralized interface endpoints",
     "select": 2,
-    "stem": "Which two services can a Database Savings Plan cover? (Choose two.)",
+    "stem": "Sixty VPCs on one transit gateway each run interface endpoints for the same eight AWS services. Traffic is light. It must use private addresses only, and apps must keep calling the default service names. Which two steps cut cost? (Choose two.)",
     "options": [
-      "Amazon Redshift",
-      "Amazon Neptune",
-      "AWS Glue",
-      "Amazon EMR",
-      "Amazon OpenSearch Service"
+      "Host one shared set of interface endpoints in a central VPC",
+      "Associate a private hosted zone per service with every VPC",
+      "Rely only on the private DNS option of the central endpoints",
+      "Replace the interface endpoints with gateway endpoints in each VPC",
+      "Route service calls through a NAT gateway in a central VPC"
     ],
     "correct": [
-      1,
-      4
+      0,
+      1
     ],
-    "explanation": "Database Savings Plans cover Aurora, RDS, DynamoDB, ElastiCache, DocumentDB, Neptune, Keyspaces, Timestream, DMS and OpenSearch Service. Redshift, EMR and Glue are not on the list."
+    "explanation": "Each interface endpoint is billed for every hour it runs, so one central set reached through the transit gateway removes most of the cost when traffic is light. By itself the private DNS option resolves the service name only in the endpoint's own VPC, so each VPC needs an association with a private hosted zone for the service name, which a Route 53 Profile can also share. Gateway endpoints exist only for S3 and DynamoDB, and calls through a NAT gateway go to public service addresses."
   },
   {
     "id": "SAP-D-008",
@@ -3389,20 +3397,20 @@
     "test": 0,
     "module": 1,
     "domain": "sapNetworkData",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Request floods",
-    "stem": "A public API behind an ALB gets request floods from a shifting set of IP addresses. What limits each source automatically?",
+    "skill": "Organization-wide login protection",
+    "stem": "Bots try leaked passwords from thousands of addresses, a few attempts each, on the same login form in 40 accounts. New load balancers must be covered automatically, and app teams must keep adding their own web rules. What fits?",
     "options": [
-      "Security group with source limits",
-      "Route 53 health check on the ALB",
-      "Network ACL deny rules per IP",
-      "WAF rate-based rule on the ALB"
+      "Firewall Manager WAF policy with the account takeover prevention rule group",
+      "Firewall Manager WAF policy with a rate-based rule for each source address",
+      "StackSets web ACL with a rate-based rule for each source address",
+      "StackSets web ACL with the account takeover prevention rule group"
     ],
     "correct": [
-      3
+      0
     ],
-    "explanation": "An AWS WAF rate-based rule counts requests per aggregation key, such as the source IP, and rate limits any key that sends too fast. Network ACL entries would need manual updates every time the attacking addresses change."
+    "explanation": "Account takeover prevention checks login attempts against a database of stolen credentials, and Firewall Manager applies the policy to new resources while each account can still add its own rules. Addresses that send only a few requests stay under a rate limit. StackSets automatic deployment is triggered when accounts join or move, not when a team creates a load balancer."
   },
   {
     "id": "SAP-D-010",
@@ -3410,20 +3418,20 @@
     "test": 0,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Testing with no users",
-    "stem": "A five-step checkout must be exercised every minute, even overnight with no visitors, alerting if any step fails. What fits?",
+    "skill": "Journey tests in a private network",
+    "stem": "A claims portal is reachable only inside a VPC, and policy forbids any internet path from that VPC. Its five-step journey must be tested every few minutes, even overnight when nobody uses it. What fits?",
     "options": [
-      "CloudWatch Synthetics canary",
-      "Route 53 health check on the URL",
-      "CloudWatch RUM app monitor",
-      "Application Signals SLO on checkout"
+      "CloudWatch RUM in the portal, with CloudWatch and S3 endpoints",
+      "Synthetics canary in the VPC, with CloudWatch and S3 endpoints",
+      "Synthetics canary in the VPC, with a NAT gateway for uploads",
+      "CloudWatch RUM in the portal, with a NAT gateway for uploads"
     ],
     "correct": [
-      0
+      1
     ],
-    "explanation": "Synthetics canaries are scripts that run on a schedule, as often as once a minute, and can drive a headless browser through every step. A Route 53 health check requests one endpoint and checks the status or a string, and Application Signals SLOs and RUM need real traffic to produce data."
+    "explanation": "A canary attached to the VPC can reach the portal and run the scripted steps on a schedule, and VPC endpoints for CloudWatch and S3 let it deliver metrics and artifacts privately. A NAT gateway would also let it upload, but that is an internet path. RUM collects data from actual user sessions, so it is silent overnight."
   },
   {
     "id": "SAP-D-011",
@@ -3536,20 +3544,20 @@
     "test": 0,
     "module": 1,
     "domain": "sapResilience",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Testing before cutover",
-    "stem": "After MGN replication is healthy, how should a team verify a server works in AWS before cutover?",
+    "skill": "Replicating a wave privately",
+    "stem": "Eighty servers will be rehosted with AWS Transform MGN. The data center has no internet access, only a Direct Connect private link to the staging VPC. That link was bought for this move, and initial replication must finish as soon as possible. How should the replication agents reach AWS?",
     "options": [
-      "Finalize the cutover first",
-      "Launch the cutover instance",
-      "Stop the replication agent",
-      "Launch a test instance"
+      "Interface endpoint for MGN, gateway endpoint for S3, bandwidth unthrottled",
+      "Interface endpoints for MGN and S3, bandwidth unthrottled",
+      "Interface endpoints for MGN and S3, bandwidth throttled",
+      "Interface endpoint for MGN, gateway endpoint for S3, bandwidth throttled"
     ],
     "correct": [
-      3
+      1
     ],
-    "explanation": "A test instance reflects the latest replicated state and each new test replaces the last one, while replication continues. Finalizing cutover stops replication and removes the replication resources."
+    "explanation": "The replication agent installer must reach both MGN and Amazon S3, and over Direct Connect it can do so through interface endpoints in the staging VPC, with the private IP option set for replication data. A gateway endpoint for S3 does not allow access from on-premises networks. The bandwidth throttle protects other traffic on a shared link; here nothing else uses the link, so a limit only slows the first sync."
   },
   {
     "id": "SAP-D-017",
@@ -3665,17 +3673,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Region deny exemptions",
-    "stem": "With Control Tower's landing zone Region deny control on, which service still works in a denied Region?",
+    "stem": "Control Tower governs five Regions for every OU. One OU holds German records and must work in only two of them, with no exceptions even for its administrators. Other OUs must keep all five. What fits?",
     "options": [
-      "AWS Lambda",
-      "Amazon DynamoDB",
-      "Amazon EC2",
-      "AWS IAM"
+      "OU Region deny control, administrators exempted",
+      "OU Region deny control, no exempted principals",
+      "Landing zone Region deny control, two Regions governed",
+      "Landing zone Region deny control, five Regions governed"
     ],
     "correct": [
-      3
+      1
     ],
-    "explanation": "The Region deny control exempts certain global services, such as IAM and AWS Organizations, and you cannot deny the home Region. Regional services like EC2, Lambda and DynamoDB are blocked in denied Regions."
+    "explanation": "The Region deny control for an OU takes a list of allowed Regions, which can be any subset of the governed Regions that includes the home Region, so one OU can be held to two. Its exempted principals setting is optional and would let the administrators out. The landing zone version applies to the whole landing zone and cannot be configured for individual OUs."
   },
   {
     "id": "SAP-D-023",
@@ -3683,20 +3691,20 @@
     "test": 0,
     "module": 1,
     "domain": "sapCost",
-    "difficulty": 1,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Tag activation",
-    "stem": "A new CostCenter tag is on resources but missing from Cost Explorer. Which step was skipped?",
+    "skill": "Allocating shared costs",
+    "stem": "Three business units own separate accounts. A contract sets each unit's share of a shared security account's bill at 50, 30 and 20 percent for the year, whatever each unit spends. Finance wants no custom queries. What fits?",
     "options": [
-      "Enforce the key with an org tag policy",
-      "Activate it in the management account",
-      "Turn on split cost allocation",
-      "Add it to a cost category rule"
+      "Cost category with a fixed split charge rule",
+      "Split cost allocation data in a billing data export",
+      "Cost category with an even split charge rule",
+      "Cost category with a proportional split charge rule"
     ],
     "correct": [
-      1
+      0
     ],
-    "explanation": "User-defined tags must be activated as cost allocation tags in the management account before billing tools show them, and activation can take up to 24 hours. A tag policy enforces tag values but does not activate tags."
+    "explanation": "A cost category can treat the shared account as a split charge source, and the fixed method allocates its cost by percentages you define. The proportional method follows each unit's own cost and the even method gives equal shares, so neither matches the contract. Split cost allocation data divides shared resources such as container hosts, not a whole account's bill."
   },
   {
     "id": "SAP-D-024",
@@ -3725,20 +3733,20 @@
     "test": 0,
     "module": 1,
     "domain": "sapNetworkData",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Many VPCs and sites",
-    "stem": "Thirty VPCs and two on-premises sites must all reach each other, and full-mesh peering is unmanageable. What fits?",
+    "skill": "Global network segmentation",
+    "stem": "Production and development VPCs span 40 accounts and six Regions. They must stay isolated from each other, yet both need common services. New VPCs must join by tag, with no static routes to maintain. What fits?",
     "options": [
-      "Transit gateway with attachments",
-      "PrivateLink endpoint in each VPC",
-      "One VPN from each VPC to on-prem",
-      "Transitive routing over peering"
+      "Cloud WAN with production, development and shared segments",
+      "Peered transit gateways with one route table per Region for all VPCs",
+      "Cloud WAN with one segment per Region for all VPCs",
+      "Peered transit gateways with a route table for each environment"
     ],
     "correct": [
       0
     ],
-    "explanation": "A transit gateway is a Regional hub that connects VPCs and on-premises networks through VPC, VPN and Direct Connect gateway attachments. VPC peering is one-to-one and does not support transitive routing."
+    "explanation": "Cloud WAN segments are routing domains that stay consistent across Regions, attachment policies place VPCs in a segment by tag, and segment actions share the common services routes. One segment per Region would let production and development VPCs in that Region communicate. Transit gateway peering needs static routes between Regions."
   },
   {
     "id": "SAP-D-026",
@@ -3746,20 +3754,20 @@
     "test": 0,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Target tracking alarms",
-    "stem": "An engineer wants to tune the CloudWatch alarms that a target tracking policy created. What is AWS guidance?",
+    "skill": "Splitting a live stack",
+    "stem": "Three teams share one CloudFormation stack and block each other's releases. Each team must update its own resources independently. Live databases cannot be recreated, and no resource may leave CloudFormation management, even briefly. What fits?",
     "options": [
-      "Edit them to slow scale-in",
-      "Replace them with step alarms",
-      "Leave those alarms unedited",
-      "Copy them to a new namespace"
+      "New stack for each team, with retained resources removed and then imported",
+      "Stack refactor that moves resources into team-owned stacks",
+      "New stack for each team, with data copied from the old stack",
+      "Nested stack for each team, under the existing root stack"
     ],
     "correct": [
-      2
+      1
     ],
-    "explanation": "Auto Scaling creates and manages target tracking alarms and AWS says not to edit or delete them. Change the policy's target value or metric instead."
+    "explanation": "Stack refactoring moves existing resources between stacks while preserving their properties and data, and shows a preview before it runs. Removing retained resources and importing them also keeps the databases, but they belong to no stack between the two steps. Nested stacks should be updated from the root stack, so the teams stay coupled, and new stacks would recreate the databases."
   },
   {
     "id": "SAP-D-027",
@@ -3833,15 +3841,15 @@
     "difficulty": 2,
     "format": "single",
     "skill": "AI audit trail",
-    "stem": "A regulator wants every Bedrock prompt and model response kept. CloudTrail is already on. What else is needed?",
+    "stem": "An app calls Bedrock with the Converse API on the bedrock-runtime endpoint. A regulator wants every prompt and response kept. CloudTrail is already on. What else is needed?",
     "options": [
-      "AWS Config recording",
       "CloudWatch metrics per model",
-      "CloudTrail Insights events",
-      "Model invocation logging to S3"
+      "Model invocation logging to S3",
+      "AWS Config recording",
+      "CloudTrail Insights events"
     ],
     "correct": [
-      3
+      1
     ],
     "explanation": "Model invocation logging, off by default, records full request data, response data and metadata to CloudWatch Logs or S3 in the same account and Region. CloudTrail records the API calls, not the prompt and response bodies."
   },
@@ -3854,17 +3862,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "File storage tiers",
-    "stem": "EFS files go cold after 60 days, but some later become busy again and are read many times a day. Which automatic setup costs least?",
+    "stem": "EFS files are busy for 60 days. After that, each one is read about once a year, and millisecond latency is fine. Which automatic setup has the lowest storage cost for those old files?",
     "options": [
       "Archive at 60 days, stays there on read",
+      "Backups moved to cold tier at 60 days",
       "IA at 60 days, file stays in IA on read",
-      "IA at 60 days, Standard on first access",
-      "Backups moved to cold tier at 60 days"
+      "IA at 60 days, Standard on first access"
     ],
     "correct": [
-      2
+      0
     ],
-    "explanation": "An EFS lifecycle policy can move files to Infrequent Access after days without access and move them back to Standard on first access, so busy files stop paying IA per-read charges and get Standard latency. By default files stay in IA or Archive when read, and backup tiering adds copies while live files stay in Standard."
+    "explanation": "EFS Archive is built for long-lived data read a few times a year or less, with latency in milliseconds, and by default files stay in Archive when they are read. Infrequent Access is meant for data read a few times a quarter, moving files back to Standard puts them in the most expensive class after one read, and backup tiering leaves the live files in Standard."
   },
   {
     "id": "SAP-D-032",
@@ -3875,17 +3883,17 @@
     "difficulty": 2,
     "format": "single",
     "skill": "Failover readiness",
-    "stem": "Which ARC feature checks that a standby's quotas and capacity match production, but is not for the failover path?",
+    "stem": "Which ARC feature keeps checking, between disasters, that a Region recovery plan still has working access, permissions and enough capacity?",
     "options": [
-      "Routing control",
-      "Readiness check",
-      "Zonal autoshift",
-      "Safety rules on controls"
+      "Safety rules on routing controls",
+      "Routing control health checks",
+      "Region switch plan evaluation",
+      "Zonal autoshift practice runs"
     ],
     "correct": [
-      1
+      2
     ],
-    "explanation": "ARC readiness checks monitor resource quotas, capacity and routing policies so a replica stays ready, and AWS says not to use them in the failover path. Routing controls perform the failover itself."
+    "explanation": "ARC Region switch evaluates a plan automatically several times an hour and warns about problems such as missing IAM permissions, resources it cannot reach or capacity limits in the target Region. Routing controls redirect traffic, safety rules guard changes to them, and zonal autoshift practice runs test moving away from one Availability Zone."
   },
   {
     "id": "SAP-D-033",
@@ -4022,17 +4030,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Capacity plus discount",
-    "stem": "A launch event needs EC2 capacity held in one AZ, billed at a discount. What fits?",
+    "stem": "A two-day launch event needs EC2 capacity guaranteed in one AZ. After the event the company will run nothing on AWS. What fits?",
     "options": [
+      "Spot Fleet across many types",
       "Capacity Reservation alone",
-      "Regional Reserved Instance alone",
       "Capacity Reservation plus Savings Plan",
-      "Spot Fleet across many types"
+      "Regional Reserved Instance alone"
     ],
     "correct": [
-      2
+      1
     ],
-    "explanation": "On-Demand Capacity Reservations hold capacity in an AZ but give no billing discount on their own; pairing them with Savings Plans or Regional Reserved Instances adds the discount. A Regional RI alone does not reserve capacity."
+    "explanation": "An On-Demand Capacity Reservation for immediate use holds capacity in an AZ with no term commitment and can be canceled at any time, so charges stop after the event. A Savings Plan or Reserved Instance would add a discount, but its term of a year or more outlasts a two-day need. A Regional Reserved Instance does not reserve capacity, and Spot capacity is not guaranteed."
   },
   {
     "id": "SAP-D-040",
@@ -4042,18 +4050,18 @@
     "domain": "sapResilience",
     "difficulty": 3,
     "format": "single",
-    "skill": "Changing a compliance lock",
-    "stem": "A compliance-mode Vault Lock was set with the wrong maximum retention. When can its configuration still be changed?",
+    "skill": "Mixed backup retention",
+    "stem": "Eighty accounts run RDS DB instances. Staff must be able to rewind any database to a chosen second in the last 30 days, and to restore any month end for seven years. One Organizations backup policy must control everything. Which rules fit?",
     "options": [
-      "By AWS Support on request",
-      "Any time by the root user",
-      "By users with bypass permission",
-      "Only during the grace time"
+      "Hourly snapshot kept 35 days, monthly snapshot kept seven years",
+      "Hourly snapshot kept seven years, monthly snapshot kept 35 days",
+      "Continuous backup kept 35 days, monthly snapshot kept seven years",
+      "Continuous backup kept seven years, monthly snapshot kept 35 days"
     ],
     "correct": [
-      3
+      2
     ],
-    "explanation": "During grace time a compliance-mode lock can be changed or removed. After it ends the lock is immutable and cannot be changed by any user or by AWS."
+    "explanation": "AWS Backup continuous backups restore to within one second but go back at most 35 days, while snapshot backups can be kept for many years, so AWS recommends using both kinds of rule. Hourly snapshots can return only to the moment each was taken."
   },
   {
     "id": "SAP-D-041",
@@ -4082,20 +4090,20 @@
     "test": 0,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "single",
-    "skill": "Self-healing ECS service",
-    "stem": "A task in an ECS service fails its load balancer health check. What does the service scheduler do?",
+    "skill": "Long jobs on ECS",
+    "stem": "An ECS service on Fargate runs queue jobs that last up to three hours. Falling demand and new releases stop tasks midway, and rerunning jobs is costly. Idle tasks must still be removed automatically. What fits?",
     "options": [
-      "Starts a replacement",
-      "Waits for an operator",
-      "Stops the whole service",
-      "Sets desired count to zero"
+      "Scale-in protection that each task turns on while it works",
+      "Minimum healthy percent of 100 for all deployments",
+      "Target tracking policy with scale-in turned off for the service",
+      "Stop timeout raised to its maximum in each container definition"
     ],
     "correct": [
       0
     ],
-    "explanation": "The ECS service scheduler keeps the desired count, replacing tasks that stop or that container or target group health checks mark unhealthy. It starts the replacement first when maximumPercent allows."
+    "explanation": "A task can turn on its own scale-in protection when it takes a job and clear it afterward, which blocks termination by service auto scaling and by deployments while idle tasks stay removable. The Fargate stop timeout allows minutes, not hours. Turning off scale-in keeps idle tasks and does not cover releases, and minimum healthy percent protects the number of running tasks, not a particular busy one."
   },
   {
     "id": "SAP-D-043",
@@ -4127,23 +4135,23 @@
     "test": 0,
     "module": 1,
     "domain": "sapAiHybrid",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "multi",
-    "skill": "SageMaker AI async inference",
+    "skill": "GPU model hosting trade-offs",
     "select": 2,
-    "stem": "Which two traits make SageMaker AI Asynchronous Inference a good fit? (Choose two.)",
+    "stem": "Five language models need GPUs, and callers wait for each reply. Models must share instances but scale separately. No instance may run overnight, and failed calls during morning startup can be retried. Which two SageMaker AI choices fit? (Choose two.)",
     "options": [
-      "Only for GPU-backed models",
-      "Instance count can scale to zero",
-      "Large payloads and long run times",
-      "Input sent without using Amazon S3",
-      "Results returned in the same call"
+      "Set managed instance scaling to a minimum of zero",
+      "Send requests to one Asynchronous Inference endpoint for all models",
+      "Host each model as an inference component on one endpoint",
+      "Put each model behind its own Serverless Inference endpoint",
+      "Load all five models through one multi-model endpoint"
     ],
     "correct": [
-      1,
+      0,
       2
     ],
-    "explanation": "Asynchronous Inference queues requests and suits large payloads and long processing times, and it can scale instances to zero when idle. Inputs are placed in S3, and results are written to S3 with optional SNS notifications."
+    "explanation": "Inference components let models share an endpoint's instances while each scales on its own, and among real-time endpoints only those that host them can scale in to zero instances, with the managed scaling minimum set to 0. Calls fail until an instance is provisioned again, which the retries cover. Serverless Inference does not support GPUs, a multi-model endpoint cannot scale to zero instances, and Asynchronous Inference queues requests and writes results to S3."
   },
   {
     "id": "SAP-D-045",
@@ -4181,9 +4189,9 @@
     "stem": "A team wants guided help writing what-can-go-wrong statements for a design, saved as a machine-readable model. Which tool fits?",
     "options": [
       "Threat Composer",
-      "Amazon Inspector",
-      "AWS Audit Manager",
-      "AWS Trusted Advisor"
+      "Trusted Advisor",
+      "Well-Architected Tool",
+      "Audit Manager"
     ],
     "correct": [
       0
@@ -4199,17 +4207,17 @@
     "difficulty": 3,
     "format": "single",
     "skill": "Transit Gateway billing",
-    "stem": "Spoke VPCs in several accounts send data through a shared transit gateway. Who pays data processing?",
+    "stem": "Spoke VPCs in several accounts send data through a shared transit gateway. By default, who pays data processing?",
     "options": [
-      "Owner of the receiving VPC",
-      "Account that owns the transit gateway",
+      "Owner of the sending attachment",
       "Management account of the org",
-      "Owner of the sending attachment"
+      "Account that owns the transit gateway",
+      "Owner of the receiving VPC"
     ],
     "correct": [
-      3
+      0
     ],
-    "explanation": "Transit Gateway data processing is charged to the owner of the attachment that sends the traffic into the gateway."
+    "explanation": "By default, Transit Gateway data processing is charged to the owner of the attachment that sends the traffic into the gateway, not to the gateway's owner."
   },
   {
     "id": "SAP-D-048",
@@ -4265,22 +4273,22 @@
     "test": 0,
     "module": 1,
     "domain": "sapOps",
-    "difficulty": 2,
+    "difficulty": 3,
     "format": "multi",
-    "skill": "EC2 deployment configurations",
+    "skill": "ECS release with fast return",
     "select": 2,
-    "stem": "Which two predefined CodeDeploy configurations apply to EC2 in-place deployments? (Choose two.)",
+    "stem": "Engineers must try each ECS release on production infrastructure before customers reach it. Customers must then all switch together. If alarms fire within an hour of cutover, customers must return to the old version without waiting for tasks to start. Which two settings fit? (Choose two.)",
     "options": [
-      "CodeDeployDefault.LambdaAllAtOnce",
-      "CodeDeployDefault.ECSAllAtOnce",
-      "CodeDeployDefault.HalfAtATime",
-      "CodeDeployDefault.OneAtATime",
-      "CodeDeployDefault.ECSLinear10PercentEvery3Minutes"
+      "One-hour bake time after the traffic shift, with rollback alarms",
+      "Alarm-based rollback that redeploys the previous task definition on demand",
+      "Rolling strategy with a circuit breaker and automatic rollback",
+      "Blue/green strategy with test traffic routing and a pause hook",
+      "Canary strategy that sends a small customer share to the release first"
     ],
     "correct": [
-      2,
+      0,
       3
     ],
-    "explanation": "EC2/on-premises configurations are based on minimum healthy hosts: AllAtOnce, HalfAtATime and OneAtATime, the default. The Lambda and ECS names shift traffic instead and apply only to those platforms."
+    "explanation": "With ECS blue/green, test traffic reaches the new revision while customers stay on the old one, and a pause hook holds the deployment until the engineers continue it. During the bake time after the shift both revisions keep running, so an alarm can send customers back to tasks that are already up. A canary release moves a small share of customers first rather than all together, a rolling release replaces tasks gradually, and redeploying the old task definition means waiting for tasks."
   }
 ]

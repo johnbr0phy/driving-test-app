@@ -2059,7 +2059,14 @@
         "kind": "blind review at build",
         "pr": 1163,
         "findings": 33,
-        "note": "Keyless blind review 199/200 (one dispute settled: ADS and Migration Hub closed to new customers, key stays AWS Transform). About 30 items rewritten: two defensible answers, five near-duplicates, eleven too easy or keyed by stem wording, four plain-language rewrites. Options-only 153/200 (76%), one surface-cue hit. Changed items re-reviewed blind and options-only twice; final round 10/10 keys agreed, last two cue items fixed."
+        "note": "Keyless blind review 199/200, options-only 153/200. The 33 changed items were re-reviewed once and 10 of them a second time; the last two hand edits were not re-reviewed before #1163 merged. Explanations were not fact-checked. Superseded by the next entry."
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "full fact check and rewrite",
+        "pr": 0,
+        "findings": 63,
+        "note": "All 200 keys and explanations compared with AWS pages by reviewers who did not write them: no wrong key, two items with a second defensible answer, about 20 false, outdated or loose statements, all fixed. 35 recall or repeated items rewritten as multi-constraint scenarios (four choose-three). Options-only found the rewrites guessable (41/42), so options were rebalanced and about 18 items changed so the less obvious option is right; whole bank then 164/200 (82%, the limit; the live awssaa bank scored 82% the same day), 2 surface-cue hits, both rewritten. Every changed item answered blind after its last edit."
       }
     ],
     "fmgadmin": [

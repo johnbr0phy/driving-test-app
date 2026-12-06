@@ -7,6 +7,7 @@ Sources are Python data files, one per domain, in tools/awssap/<domain>.py.
 Each holds ITEMS, a list built with two helpers this script provides:
   Q(test, difficulty, skill, stem, options, explanation)   single answer
   M(test, difficulty, skill, stem, options, explanation)   "Choose two"
+  M3(test, difficulty, skill, stem, options, explanation)  "Choose three" (6 options, three keys first)
 test is 1, 2 or 0 (drill only). Authoring convention: the correct option(s)
 come first (one for Q, two for M). The build shuffles options with a seed
 taken from the stem, so key positions are spread out and stable between
@@ -40,6 +41,11 @@ def M(test, difficulty, skill, stem, options, explanation):
             "stem": stem, "options": options, "correct": [0, 1], "explanation": explanation}
 
 
+def M3(test, difficulty, skill, stem, options, explanation):
+    return {"test": test, "difficulty": difficulty, "skill": skill, "format": "multi", "select": 3,
+            "stem": stem, "options": options, "correct": [0, 1, 2], "explanation": explanation}
+
+
 def shuffled(q):
     seed = int(hashlib.sha256(q["stem"].encode()).hexdigest()[:12], 16)
     order = list(range(len(q["options"])))
@@ -59,8 +65,10 @@ def lint(q, where):
         warn.append("all/none of the above")
     if q["format"] == "single" and len(q["options"]) != 4:
         warn.append(f"{len(q['options'])} options")
-    if q["format"] == "multi" and (len(q["options"]) != 5 or "(Choose two.)" not in q["stem"]):
-        warn.append("multi needs 5 options and '(Choose two.)'")
+    if q["format"] == "multi":
+        size, word = {2: (5, "two"), 3: (6, "three")}[q["select"]]
+        if len(q["options"]) != size or f"(Choose {word}.)" not in q["stem"]:
+            warn.append(f"choose {word} needs {size} options and '(Choose {word}.)'")
     if len(set(q["options"])) != len(q["options"]):
         warn.append("duplicate option")
     return [f"{where}: {w}" for w in warn]
@@ -74,7 +82,7 @@ def build():
             print(f"  (missing {d}.py, skipped)")
             items[d] = []
             continue
-        src = runpy.run_path(os.path.join(HERE, f"{d}.py"), init_globals={"Q": Q, "M": M})["ITEMS"]
+        src = runpy.run_path(os.path.join(HERE, f"{d}.py"), init_globals={"Q": Q, "M": M, "M3": M3})["ITEMS"]
         for i, q in enumerate(src):
             q["domain"] = d
             stems[q["stem"]] += 1

@@ -166,7 +166,8 @@ export function SearchHome({
   }
 
   const started = useTestsInProgress();
-  const season = useMemo(() => homeSeasonTiger(region, new Date().toISOString().slice(0, 10)), [region]);
+  // The page's own country (/in is India's gift season), so the server render and the browser agree.
+  const season = useMemo(() => homeSeasonTiger(initialRegion, new Date().toISOString().slice(0, 10)), [initialRegion]);
 
   return (
     <section aria-label={l.findYourTest} data-search-home data-searching={showResults || undefined} className="bg-white dark:bg-gray-950">

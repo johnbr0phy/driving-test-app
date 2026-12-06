@@ -72,7 +72,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
           {params.get("sent") === "now"
             ? "We're emailing the gift to them now, with your note and a button to claim it."
             : "We'll email the gift to them at about 8am on the day you picked, with your note and a button to claim it."}{" "}
-          We&apos;ve also emailed you a receipt with a copy of the gift link, in case you&apos;d rather hand it over yourself.
+          We&apos;ve also emailed you a receipt with the gift code, in case you&apos;d rather hand it over yourself.
         </p>
         <Link href="/" className="mt-6 inline-block font-semibold text-orange-600 dark:text-orange-400 hover:underline">
           Back to Tigertest
@@ -187,7 +187,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
           {busy ? "Opening checkout…" : `Buy the gift · ${price}`}
         </button>
         <p className="text-center text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-          Secure checkout with Stripe. You don&apos;t need an account. We email you a receipt with a copy of the gift link.
+          Secure checkout with Stripe. You don&apos;t need an account. We email you a receipt with the gift code.
           If they already have Premium, they can turn it down and we refund you.
         </p>
       </form>

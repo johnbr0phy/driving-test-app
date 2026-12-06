@@ -849,8 +849,8 @@ export function giftReceiptEmail(c: GiftEmailContent): string {
         ? `We'll email it to them on <strong style="font-weight: 600;">${esc(c.sendDateLabel)}</strong> at about 8am your time, with your note and a button to claim it.`
         : "We've just emailed it to them, with your note and a button to claim it."),
       giftNote(c),
-      p("Want to hand it over yourself, in a card or a message? Here is the gift link and its code. Anyone with them can claim the gift once, so keep them to the two of you."),
-      p(`<a href="${esc(c.claimUrl)}" style="color: #FF6B35; word-break: break-all;">${esc(c.claimUrl.replace(/^https:\/\/www\./, ""))}</a><br>Gift code: <strong style="font-weight: 700; letter-spacing: 1px;">${giftCodeLabel(c.code)}</strong> (they can type it in at tigertest.io/g)`),
+      p("Want to hand it over yourself, in a card or a message? Here is the gift code. Anyone with it can claim the gift once, so keep it to the two of you."),
+      p(`Gift code: <strong style="font-weight: 700; letter-spacing: 1px;">${giftCodeLabel(c.code)}</strong> (they can type it in at tigertest.io/g)`),
       p("If they already have Premium, they can turn the gift down when they open it and we'll refund you. Reply to this email if anything looks wrong and a human will read it."),
       signoff("Thanks,"),
     ].filter(Boolean).join("\n"),

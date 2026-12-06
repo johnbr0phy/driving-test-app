@@ -5,7 +5,7 @@
 // Flow: the buyer fills in /gift (recipient email, their own name, a short
 // note, send now or on a date) and pays the normal Premium price through
 // Stripe. The webhook marks the gift paid and emails the buyer a receipt with
-// a copy of the claim link. The recipient's email goes out at once, or at
+// the gift code. The recipient's email goes out at once, or at
 // 8am on the chosen date in the buyer's time zone (/api/cron/gift-delivery).
 // The recipient opens /g (the link, or the code typed in), signs in or makes a free account and
 // claims Premium onto it. Someone who already has Premium can refund the

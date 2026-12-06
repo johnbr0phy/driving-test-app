@@ -226,6 +226,7 @@ export const TEACHES: Record<string, string> = {
   aplus: "a CompTIA A+ course",
   aws: "a cloud computing course",
   awssaa: "a cloud architecture course",
+  awssap: "an advanced cloud architecture course",
   az900: "a cloud computing course",
   ai901: "an introduction to AI or Azure AI course",
   awsaif: "an AI or AWS cloud course",

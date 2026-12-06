@@ -22,6 +22,7 @@ Facts F101 to F199 are written in our own words from the pages below. AAFP means
 - AAFP, Hypertension in Adults: Initial Evaluation and Management, 2023. https://www.aafp.org/pubs/afp/issues/2023/1000/hypertension-adults.html fetched 2026-12-06. Cuff size, adverse effects, pregnancy, follow-up intervals.
 - KDIGO, 2024 CKD Guideline: Summary of Recommendation Statements and Practice Points (text of the PDF read, see g3-sources.md). https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf fetched 2026-12-06. Practice point 3.6.2: creatinine and potassium 2 to 4 weeks after an ACE inhibitor or ARB (F186).
 - American Geriatrics Society, 2023 Updated AGS Beers Criteria (text of the PDF read, see g3-sources.md). https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf fetched 2026-12-06. NSAIDs, diltiazem, verapamil and pioglitazone in heart failure (F100, F155), direct oral anticoagulants for VTE in older adults (F135), digoxin not first line (F196).
+- American Heart Association, Resistant Hypertension: Detection, Evaluation, and Management (scientific statement), 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/ fetched 2026-12-06. The definition: adherence confirmed and white coat effect excluded (F130).
 - AAFP, Resistant Hypertension in Adults, 2026 (summary page). https://www.aafp.org/afp/2026/0100/resistant-hypertension-adults fetched 2026-12-06. Definition, what to rule out, spironolactone as the fourth drug (F143).
 - AAFP, High Blood Pressure in Children and Adolescents, 2018 (AAP 2017 guideline). https://www.aafp.org/pubs/afp/issues/2018/1015/p486.html fetched 2026-12-06. Age 13 values, coarctation.
 - AHA newsroom, ACC/AHA Issue Updated Guideline for Managing Lipids, Cholesterol, 2026. https://newsroom.heart.org/news/accaha-issue-updated-guideline-for-managing-lipids-cholesterol fetched 2026-12-06. LDL goals, Lp(a), nonstatin drugs.
@@ -388,6 +389,10 @@ The web search limit was already used up, so no new address was opened: every pa
 
 ### Left out because bodies or editions disagree
 - Treating male partners of women with bacterial vaginosis, the starting age for HPV-based screening by body other than USPSTF, the exact days for postpartum blood pressure checks, the hCG discriminatory level, and the direction of nystagmus in vestibular neuritis.
+
+## Keratitis in contact lens wearers (clinical review, F203)
+
+- CMAJ case report on a contact lens wearer's red eye. https://pmc.ncbi.nlm.nih.gov/articles/PMC5770254 fetched 2026-12-06. Consider keratitis, urgent ophthalmology review, stop lens wear during treatment.
 
 ## Not modelled, or left out on purpose
 

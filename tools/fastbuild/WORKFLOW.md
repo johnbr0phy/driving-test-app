@@ -165,6 +165,7 @@ was deferred. Each row is a failure from that run and the step that now prevents
 | Reviewer model changed the scale | an Opus reader recognised more first-aid facts than the Sonnet-calibrated ceiling expects | Reviewer models are fixed by default; overrides are called out |
 | The workflow had a fixed repo path | the Dec 4 run could not use it in a cloud session | `args.repo` sets the checkout path |
 | A retired exam reached research | az204 (retired by Microsoft on 2026-07-31) cost one research run | The duplicate step searches for a retirement notice first |
+| A bank passed every gate but missed most of the subject | fnp: no asthma, COPD, pneumonia or UTI question, 25 on knees and hips; the blueprint lists tasks, and sources that would not open were dropped | `topics.json` with questions per topic and a minimum share of cases, enforced by `check_facts.py` |
 | Re-checks re-read the whole bank | one changed fact would have cost two full 200-item reads | Post-fix re-checks read only the changed items |
 
 ## Running it by hand
@@ -226,6 +227,11 @@ Check this against the first run's numbers and record them in the run log.
 - Record the review models per exam in a local, uncommitted log. The repo bans model names in
   pushed files.
 
+- Clinical exams: add the source review used for the fnp rebuild (one reviewer per 50 questions
+  opens each cited source and asks whether a second option is defensible) as a workflow step.
+- Before the integrate step, a reader should read the whole bank and say what the exam covers
+  that the bank does not. No gate does that for exams without a `topics.json`.
+
 ## Run log
 
 | Date | Exams | Ready | Deferred | Main fault |
@@ -233,3 +239,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-04 | awssoa, ccsp, ukpts, autraffic, ukefaw, auasbestos, acsmcpt, ffii (old flow, PR #1146) | 7 | autraffic | Common-sense keys, then trivia and planner figures from improvised fixes; fixes not re-checked. This rebuild followed. |
 | 2026-12-04 | ai200 (first run of the new flow; az204 dropped as retired) | 1 | none | Fact gate cut 16 of 227 facts (mostly common sense). Options-only passed in round 1 at 66% with 6 confirmed cues; blind 199/200; one fix pass. About 1.3M tokens in total (research 360k, write 230k, reviews and fixes about 600k, the retired az204 research 120k). Builders ran on Opus while Fable was at its limit; readers on Sonnet. |
 | 2026-12-06 | parapro, cda, fnp, ftcegk, ukaat3, faaamp, sgbcp | 3 (fnp, ukaat3, faaamp) | parapro, cda, ftcegk, sgbcp (fact gate, 1 to 4 replacement facts still failing after 2 rounds) | Common-sense facts (plain arithmetic, names that give the meaning away, compliant answers); in questions, a second defensible answer (near-miss ranges, near-identical options). Options-only 49 to 63%, blind 0.99+. |
+| 2026-12-06 | fnp (rebuilt before merge) | 1 | none | The first bank passed the gates with large topic gaps and recall stems. Rebuilt from a topic plan in four parts of 50. Options-only 62%, blind 200/200; a clinical review opened the source of every key and found no wrong key and five items to tighten. |

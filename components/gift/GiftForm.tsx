@@ -7,7 +7,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronDown } from "lucide-react";
+import { Check, ChevronDown } from "lucide-react";
 import { useSearchParams } from "next/navigation";
 import { auth } from "@/lib/firebase";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
@@ -18,6 +18,16 @@ const field = "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-
 const label = "block text-sm font-semibold text-gray-800 dark:text-gray-100 mb-1.5";
 
 const isoDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+// What a Premium gift opens, in the paywall's terms (lib/examPaywallCopy.ts,
+// docs/claude/premium.md). Update both together.
+const GIFT_UNLOCKS = [
+  "The later training sets and practice tests on every exam",
+  "Timed mock exams, where a test has them",
+  "Full stats: accuracy on every question and what they keep getting wrong",
+  "Over 600 exams, from permit tests to licenses and certifications",
+  "One payment, theirs to keep. No subscription.",
+];
 
 export interface OccasionOption {
   id: string;
@@ -123,9 +133,20 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
           Give Tigertest Premium{headlineFor ? ` ${headlineFor}` : ""}
         </h1>
         <p className="mt-3 text-gray-700 dark:text-gray-200 leading-relaxed">
-          Give someone studying for a test the gift of extra practice tests, training sets and full stats on over 600 exams.
-          One-time, no subscription.
+          Give someone you care about extra help getting ready for the exam they&apos;re studying for.
         </p>
+      </div>
+
+      <div className="mt-6 rounded-xl border border-orange-200 dark:border-orange-900/60 bg-orange-50/60 dark:bg-orange-950/20 px-5 py-4">
+        <h2 className="text-sm font-bold uppercase tracking-wide text-orange-700 dark:text-orange-300">What Premium unlocks</h2>
+        <ul className="mt-3 space-y-2">
+          {GIFT_UNLOCKS.map((u) => (
+            <li key={u} className="flex gap-2.5 text-gray-800 dark:text-gray-100">
+              <Check aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-orange-500" />
+              <span>{u}</span>
+            </li>
+          ))}
+        </ul>
       </div>
 
       <form onSubmit={submit} className="mt-8 space-y-5" noValidate>

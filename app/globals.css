@@ -2216,6 +2216,20 @@
     --brand-gradient-to: 241 50% 98%;
   }
 
+  /* AWS Solutions Architect Professional theme: cobalt blue (v2 exam; matches lib/v2/exams/awssap.ts theme) */
+  [data-theme="awssap"] {
+    --brand: 230 70% 54%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 230 60% 96%;
+    --brand-hover: 230 70% 48%;
+    --brand-dark: 230 70% 40%;
+    --brand-darker: 230 70% 30%;
+    --brand-muted: 230 40% 70%;
+    --brand-border: 230 40% 80%;
+    --brand-border-light: 230 35% 89%;
+    --brand-gradient-to: 230 50% 98%;
+  }
+
   /* NCCPT personal trainer theme, matched to the v2 shell. */
   [data-theme="nccptcpt"] {
     --brand: 71 10% 30%;
@@ -8979,6 +8993,160 @@
     --brand-gradient-to: 196 40% 96%;
   }
 
+  /* AWS CloudOps Engineer Associate theme (global): deep slate teal */
+  [data-theme="awssoa"] {
+    --brand: 194 35% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 194 40% 96%;
+    --brand-hover: 194 35% 6%;
+    --brand-dark: 194 35% 5%;
+    --brand-darker: 194 30% 4%;
+    --brand-muted: 194 30% 68%;
+    --brand-border: 194 30% 80%;
+    --brand-border-light: 194 25% 90%;
+    --brand-gradient-to: 184 40% 96%;
+  }
+
+  /* CCSP theme: midnight cloud navy */
+  [data-theme="ccsp"] {
+    --brand: 232 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 232 40% 96%;
+    --brand-hover: 232 55% 6%;
+    --brand-dark: 232 55% 5%;
+    --brand-darker: 232 50% 4%;
+    --brand-muted: 232 30% 68%;
+    --brand-border: 232 30% 80%;
+    --brand-border-light: 232 25% 90%;
+    --brand-gradient-to: 222 40% 96%;
+  }
+
+  /* Network Rail PTS theme (UK): dark rusted-rail brown, hue 23 */
+  [data-theme="ukpts"] {
+    --brand: 23 55% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 23 40% 96%;
+    --brand-hover: 23 55% 10%;
+    --brand-dark: 23 55% 8%;
+    --brand-darker: 23 50% 5%;
+    --brand-muted: 23 30% 68%;
+    --brand-border: 23 30% 80%;
+    --brand-border-light: 23 25% 90%;
+    --brand-gradient-to: 13 40% 96%;
+  }
+
+  /* Emergency First Aid at Work theme (UK): deep first-aid-box green */
+  [data-theme="ukefaw"] {
+    --brand: 118 40% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 118 40% 96%;
+    --brand-hover: 118 40% 10%;
+    --brand-dark: 118 40% 8%;
+    --brand-darker: 118 35% 5%;
+    --brand-muted: 118 30% 68%;
+    --brand-border: 118 30% 80%;
+    --brand-border-light: 118 25% 90%;
+    --brand-gradient-to: 108 40% 96%;
+  }
+
+  /* Asbestos awareness theme (Australia): dark hazard-tape olive, hue 57 */
+  [data-theme="auasbestos"] {
+    --brand: 57 55% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 57 40% 96%;
+    --brand-hover: 57 55% 6%;
+    --brand-dark: 57 55% 5%;
+    --brand-darker: 57 50% 4%;
+    --brand-muted: 57 30% 68%;
+    --brand-border: 57 30% 80%;
+    --brand-border-light: 57 25% 90%;
+    --brand-gradient-to: 47 40% 96%;
+  }
+
+  /* ACSM Certified Personal Trainer theme (US): deep navy */
+  [data-theme="acsmcpt"] {
+    --brand: 224 100% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 224 40% 96%;
+    --brand-hover: 224 100% 6%;
+    --brand-dark: 224 100% 5%;
+    --brand-darker: 224 95% 4%;
+    --brand-muted: 224 30% 68%;
+    --brand-border: 224 30% 80%;
+    --brand-border-light: 224 25% 90%;
+    --brand-gradient-to: 214 40% 96%;
+  }
+
+  /* Firefighter II theme (US): deep ember red */
+  [data-theme="ffii"] {
+    --brand: 9 100% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 9 40% 96%;
+    --brand-hover: 9 100% 10%;
+    --brand-dark: 9 100% 8%;
+    --brand-darker: 9 95% 5%;
+    --brand-muted: 9 30% 68%;
+    --brand-border: 9 30% 80%;
+    --brand-border-light: 9 25% 90%;
+    --brand-gradient-to: 359 40% 96%;
+  }
+
+  /* AI-200 Azure AI Cloud Developer theme (global): deep indigo violet */
+  [data-theme="ai200"] {
+    --brand: 263 80% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 263 40% 96%;
+    --brand-hover: 263 80% 8%;
+    --brand-dark: 263 80% 6%;
+    --brand-darker: 263 75% 4%;
+    --brand-muted: 263 30% 68%;
+    --brand-border: 263 30% 80%;
+    --brand-border-light: 263 25% 90%;
+    --brand-gradient-to: 253 40% 96%;
+  }
+
+  /* FNP Family Nurse Practitioner theme (US): deep primary-care plum */
+  [data-theme="fnp"] {
+    --brand: 290 50% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 290 40% 96%;
+    --brand-hover: 290 50% 10%;
+    --brand-dark: 290 50% 8%;
+    --brand-darker: 290 45% 5%;
+    --brand-muted: 290 30% 68%;
+    --brand-border: 290 30% 80%;
+    --brand-border-light: 290 25% 90%;
+    --brand-gradient-to: 280 40% 96%;
+  }
+
+  /* AAT Level 3 Diploma in Accounting theme (UK): deep ledger teal */
+  [data-theme="ukaat3"] {
+    --brand: 174 25% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 174 40% 96%;
+    --brand-hover: 174 25% 10%;
+    --brand-dark: 174 25% 8%;
+    --brand-darker: 174 20% 5%;
+    --brand-muted: 174 30% 68%;
+    --brand-border: 174 30% 80%;
+    --brand-border-light: 174 25% 90%;
+    --brand-gradient-to: 164 40% 96%;
+  }
+
+  /* FAA Aviation Mechanic Powerplant theme (US): warm hangar grey (copper and teal slots were all taken) */
+  [data-theme="faaamp"] {
+    --brand: 18 5% 24%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 18 40% 96%;
+    --brand-hover: 18 5% 20%;
+    --brand-dark: 18 5% 18%;
+    --brand-darker: 18 0% 15%;
+    --brand-muted: 18 30% 68%;
+    --brand-border: 18 30% 80%;
+    --brand-border-light: 18 25% 90%;
+    --brand-gradient-to: 8 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9025,6 +9193,138 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="faaamp"] {
+    --brand: 18 5% 46.2%;
+    --brand-hover: 18 5% 38.2%;
+    --brand-light: 18 40% 13%;
+    --brand-gradient-to: 8 40% 11%;
+    --brand-border-light: 18 25% 24%;
+    --brand-border: 18 30% 34%;
+    --brand-muted: 18 30% 45%;
+    --brand-dark: 18 5% 65%;
+    --brand-darker: 18 0% 78%;
+  }
+
+  .dark [data-theme="ukaat3"] {
+    --brand: 174 25% 39.5%;
+    --brand-hover: 174 25% 31.5%;
+    --brand-light: 174 40% 13%;
+    --brand-gradient-to: 164 40% 11%;
+    --brand-border-light: 174 25% 24%;
+    --brand-border: 174 30% 34%;
+    --brand-muted: 174 30% 45%;
+    --brand-dark: 174 25% 65%;
+    --brand-darker: 174 20% 78%;
+  }
+
+  .dark [data-theme="fnp"] {
+    --brand: 290 50% 50%;
+    --brand-hover: 290 50% 42%;
+    --brand-light: 290 40% 13%;
+    --brand-gradient-to: 280 40% 11%;
+    --brand-border-light: 290 25% 24%;
+    --brand-border: 290 30% 34%;
+    --brand-muted: 290 30% 45%;
+    --brand-dark: 290 50% 65%;
+    --brand-darker: 290 45% 78%;
+  }
+
+  .dark [data-theme="ai200"] {
+    --brand: 263 80% 50%;
+    --brand-hover: 263 80% 42%;
+    --brand-light: 263 40% 13%;
+    --brand-gradient-to: 253 40% 11%;
+    --brand-border-light: 263 25% 24%;
+    --brand-border: 263 30% 34%;
+    --brand-muted: 263 30% 45%;
+    --brand-dark: 263 80% 66%;
+    --brand-darker: 263 75% 78%;
+  }
+
+  .dark [data-theme="ffii"] {
+    --brand: 9 100% 44.9%;
+    --brand-hover: 9 100% 36.9%;
+    --brand-light: 9 40% 13%;
+    --brand-gradient-to: 359 40% 11%;
+    --brand-border-light: 9 25% 24%;
+    --brand-border: 9 30% 34%;
+    --brand-muted: 9 30% 45%;
+    --brand-dark: 9 100% 65%;
+    --brand-darker: 9 95% 78%;
+  }
+
+  .dark [data-theme="acsmcpt"] {
+    --brand: 224 100% 50%;
+    --brand-hover: 224 100% 42%;
+    --brand-light: 224 40% 13%;
+    --brand-gradient-to: 214 40% 11%;
+    --brand-border-light: 224 25% 24%;
+    --brand-border: 224 30% 34%;
+    --brand-muted: 224 30% 45%;
+    --brand-dark: 224 100% 65%;
+    --brand-darker: 224 95% 78%;
+  }
+
+  .dark [data-theme="auasbestos"] {
+    --brand: 57 55% 31.4%;
+    --brand-hover: 57 55% 23.4%;
+    --brand-light: 57 40% 13%;
+    --brand-gradient-to: 47 40% 11%;
+    --brand-border-light: 57 25% 24%;
+    --brand-border: 57 30% 34%;
+    --brand-muted: 57 30% 45%;
+    --brand-dark: 57 55% 65%;
+    --brand-darker: 57 50% 78%;
+  }
+
+  .dark [data-theme="ukefaw"] {
+    --brand: 118 40% 37%;
+    --brand-hover: 118 40% 29%;
+    --brand-light: 118 40% 13%;
+    --brand-gradient-to: 108 40% 11%;
+    --brand-border-light: 118 25% 24%;
+    --brand-border: 118 30% 34%;
+    --brand-muted: 118 30% 45%;
+    --brand-dark: 118 40% 65%;
+    --brand-darker: 118 35% 78%;
+  }
+
+  .dark [data-theme="ukpts"] {
+    --brand: 23 55% 43.8%;
+    --brand-hover: 23 55% 35.8%;
+    --brand-light: 23 40% 13%;
+    --brand-gradient-to: 13 40% 11%;
+    --brand-border-light: 23 25% 24%;
+    --brand-border: 23 30% 34%;
+    --brand-muted: 23 30% 45%;
+    --brand-dark: 23 55% 65%;
+    --brand-darker: 23 50% 78%;
+  }
+
+  .dark [data-theme="ccsp"] {
+    --brand: 232 55% 50%;
+    --brand-hover: 232 55% 42%;
+    --brand-light: 232 40% 13%;
+    --brand-gradient-to: 222 40% 11%;
+    --brand-border-light: 232 25% 24%;
+    --brand-border: 232 30% 34%;
+    --brand-muted: 232 30% 45%;
+    --brand-dark: 232 55% 65%;
+    --brand-darker: 232 50% 78%;
+  }
+
+  .dark [data-theme="awssoa"] {
+    --brand: 194 35% 41.2%;
+    --brand-hover: 194 35% 33.2%;
+    --brand-light: 194 40% 13%;
+    --brand-gradient-to: 184 40% 11%;
+    --brand-border-light: 194 25% 24%;
+    --brand-border: 194 30% 34%;
+    --brand-muted: 194 30% 45%;
+    --brand-dark: 194 35% 65%;
+    --brand-darker: 194 30% 78%;
   }
 
   .dark [data-theme="nalacp"] {
@@ -11451,6 +11751,15 @@
     --brand-muted: 241 40% 45%;
     --brand-dark: 241 70% 72%;
     --brand-darker: 241 70% 82%;
+  }
+  .dark [data-theme="awssap"] {
+    --brand-light: 230 45% 13%;
+    --brand-gradient-to: 230 40% 11%;
+    --brand-border-light: 230 35% 24%;
+    --brand-border: 230 40% 34%;
+    --brand-muted: 230 40% 45%;
+    --brand-dark: 230 70% 69%;
+    --brand-darker: 230 70% 79%;
   }
 
   .dark [data-theme="nccptcpt"] {

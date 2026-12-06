@@ -227,6 +227,62 @@ export interface TeachCopy {
   unlisted: (n: number, name: string) => string;
   practiceTests: string;
   testBest: (n: number, best: number, attempts: number) => string;
+
+  // Several classes at once (/teach/new)
+  addAnotherTest: string;
+  multiHint: string;
+  removeTestAria: (testName: string) => string;
+  classNameFor: (testName: string) => string;
+  createClasses: (n: number) => string;
+  errNameEach: string;
+  maxTests: (n: number) => string;
+  taughtBySomeoneElse: string;
+  classTeacher: string;
+  classTeacherEmail: string;
+  classTeacherEmailHint: string;
+  errTeacherEmail: string;
+  invitesSent: (n: number) => string;
+
+  // All your classes (/teach)
+  createdClasses: (n: number) => string;
+  statClasses: string;
+  statStudents: string;
+  activeCount: (n: number) => string;
+  correctPct: (pct: number) => string;
+  weakestTopic: (topic: string) => string;
+  coTeaching: string;
+  taughtBy: (name: string) => string;
+  invitePending: string;
+  copyAllLinks: string;
+  copiedAllLinks: string;
+
+  // Co-teachers (class page)
+  teachersTitle: string;
+  teachersHint: string;
+  ownerLabel: string;
+  youLabel: string;
+  inviteLabel: string;
+  invitePlaceholder: string;
+  sendInvite: string;
+  sendingInvite: string;
+  inviteSent: (email: string) => string;
+  inviteNotEmailed: string;
+  copyInviteLink: string;
+  invitedLabel: string;
+  cancelInvite: string;
+  removeTeacher: string;
+  removeTeacherConfirm: (name: string) => string;
+  leaveTeaching: string;
+  leaveTeachingConfirm: string;
+  errInviteEmail: string;
+
+  // Accepting a co-teacher invite (/teach/invite/<token>)
+  inviteTitle: (inviter: string, className: string) => string;
+  inviteBody: string;
+  acceptInvite: string;
+  accepting: string;
+  inviteSignIn: string;
+  inviteInvalid: string;
 }
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
@@ -473,6 +529,58 @@ export const teachEn: TeachCopy = {
     `${n} ${n === 1 ? "miss isn't" : "misses aren't"} listed: a bug before Oct 19 dropped them. They come back the next time ${name} opens this test on the device they joined on.`,
   practiceTests: "Practice tests",
   testBest: (n, best, attempts) => `Test ${n} · best ${best}%${attempts > 1 ? ` · ${attempts} tries` : ""}`,
+
+  addAnotherTest: "Add another test",
+  multiHint: "Teach more than one course? Add each test and we'll make a class for each one, all at once.",
+  removeTestAria: (testName) => `Remove ${testName}`,
+  classNameFor: (testName) => `Class name for ${testName}`,
+  createClasses: (n) => (n === 1 ? "Create class" : `Create ${n} classes`),
+  errNameEach: "Give each class a name",
+  maxTests: (n) => `Up to ${n} tests at a time.`,
+  taughtBySomeoneElse: "Taught by someone else?",
+  classTeacher: "Teacher, as students know them",
+  classTeacherEmail: "Their email",
+  classTeacherEmailHint: "We'll invite them as a co-teacher so they can see this class's page.",
+  errTeacherEmail: "Check the teacher's email address",
+  invitesSent: (n) => `${plural(n, "co-teacher invite", "co-teacher invites")} sent.`,
+
+  createdClasses: (n) => `${plural(n, "class", "classes")} created. Open each one to share its link with students.`,
+  statClasses: "Classes",
+  statStudents: "Students",
+  activeCount: (n) => `${n} active this week`,
+  correctPct: (pct) => `${pct}% correct`,
+  weakestTopic: (topic) => `Weakest: ${topic}`,
+  coTeaching: "Co-teaching",
+  taughtBy: (name) => `Taught by ${name}`,
+  invitePending: "Invite pending",
+  copyAllLinks: "Copy all class links",
+  copiedAllLinks: "Copied all links",
+
+  teachersTitle: "Teachers",
+  teachersHint: "Co-teachers see this page, share the class link and edit its details. Only the owner can invite, remove or delete.",
+  ownerLabel: "Owner",
+  youLabel: "you",
+  inviteLabel: "Invite a co-teacher",
+  invitePlaceholder: "Their email address",
+  sendInvite: "Send invite",
+  sendingInvite: "Sending...",
+  inviteSent: (email) => `Invite sent to ${email}. You can also send them this link:`,
+  inviteNotEmailed: "We couldn't email it. Send them this link instead:",
+  copyInviteLink: "Copy invite link",
+  invitedLabel: "Invited",
+  cancelInvite: "Cancel invite",
+  removeTeacher: "Remove",
+  removeTeacherConfirm: (name) => `Remove ${name} from this class? They will no longer see its page.`,
+  leaveTeaching: "Stop co-teaching this class",
+  leaveTeachingConfirm: "Stop co-teaching this class? You will no longer see its page.",
+  errInviteEmail: "Enter their email address",
+
+  inviteTitle: (inviter, className) => `${inviter} invited you to co-teach ${className}`,
+  inviteBody: "You'll see the class page: who practiced, their scores, and the topics and questions the class keeps missing. Free.",
+  acceptInvite: "Join as co-teacher",
+  accepting: "Joining...",
+  inviteSignIn: "Sign in or make a free account to join.",
+  inviteInvalid: "This invite has expired or was already used. Ask the class owner for a new one.",
 };
 
 export const teachEnGB: TeachCopy = {
@@ -506,6 +614,7 @@ export const teachEnGB: TeachCopy = {
         : f,
   ),
   finalTitle: "Your class could be practising tonight",
+  inviteBody: "You'll see the class page: who practised, their scores, and the topics and questions the class keeps missing. Free.",
   demoClassName: "Surgical Technology, Autumn",
   noStudentsBody: "Paste this message into Teams, Google Classroom or an email, or put the QR code on the board in your next lesson. Students type their name and start practising; nothing to install, no account. Each one shows up here as soon as they join.",
   studentMessage: (examName, url) => `Practise for your ${examName} here: ${url}\nType your name as I know it and you're in. It's free and you don't need an account.`,

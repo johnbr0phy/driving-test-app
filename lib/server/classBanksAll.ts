@@ -7,6 +7,7 @@ import "@/lib/v2/banks/aplus";
 import "@/lib/v2/banks/asvab";
 import "@/lib/v2/banks/aws";
 import "@/lib/v2/banks/awssaa";
+import "@/lib/v2/banks/awssap";
 import "@/lib/v2/banks/az900";
 import "@/lib/v2/banks/ccna";
 import "@/lib/v2/banks/uknmc";

@@ -56,6 +56,11 @@ const hubs: Record<string, ShareCard> = {
   it: { title: "Test di pratica gratuiti per l'Italia", lines: ["Test di pratica", "gratuiti per", "l'Italia"], description: "Quiz patente B e certificazioni di italiano B1. Ogni risposta spiegata.", footer: "Trova il tuo test su tigertest.io/it", color: "#00703C", tint: "#EDF8F2", mascots: ["dmv", "sat", "aws"] },
   fr: { title: "Tests d'entraînement gratuits pour la France", lines: ["Tests d'entraînement", "gratuits pour", "la France"], description: "Le code de la route pour le permis B. Chaque réponse expliquée.", footer: "Trouve ton test sur tigertest.io/fr", color: "#00136F", tint: "#EDEFFD", mascots: ["dmv", "sat", "aws"] },
   ch: { title: "Free practice tests for Switzerland", lines: ["Free practice tests", "for Switzerland"], description: "The Swiss basic theory test for a car licence, in English.", footer: "Find your test at tigertest.io/ch", color: "#700006", tint: "#FDEDED", mascots: ["dmv", "sat", "aws"] },
+  // Country homepages added after the first hub set (Nov 2026); without a card /og/<code> returned 404.
+  sa: { title: "Saudi driving theory practice tests", lines: ["Saudi driving", "theory practice"], description: "The theory test at your driving school: Traffic Law, road signs and signals. Free to start.", footer: "Find your test at tigertest.io/sa", color: "#00573A", tint: "#E6F3EC", mascots: ["dmv", "sat", "aws"] },
+  no: { title: "Øvingsprøver i Norge", lines: ["Øvingsprøver", "i Norge"], description: "Teoriprøve klasse B på bokmål. Start gratis, alle svar forklart.", footer: "Finn prøven din på tigertest.io/no", color: "#A50E2D", tint: "#FCECEF", mascots: ["dmv", "sat", "aws"] },
+  pl: { title: "Testy próbne dla Polski", lines: ["Testy próbne", "dla Polski"], description: "Prawo jazdy kat. B i egzaminy zawodowe. Zacznij za darmo, każda odpowiedź wyjaśniona.", footer: "Znajdź swój test na tigertest.io/pl", color: "#B0102A", tint: "#FDEDEF", mascots: ["dmv", "sat", "aws"] },
+  nl: { title: "Oefenexamens voor Nederland", lines: ["Oefenexamens", "voor Nederland"], description: "CBR theorie-examen auto, motor en bromfiets. Gratis beginnen, elk antwoord uitgelegd.", footer: "Vind je examen op tigertest.io/nl", color: "#1E4785", tint: "#ECF1FA", mascots: ["dmv", "sat", "aws"] },
   // Hub landing /concealed-carry-practice-test (lib/examHubs.ts).
   "concealed-carry": { title: "Free concealed carry practice tests", lines: ["Free concealed carry", "practice tests"], description: "Texas, California, Illinois, New Jersey, Massachusetts and New York. Every answer explained.", footer: "Pick your state at tigertest.io", color: "#3F2A22", tint: "#FAF1EE", mascots: ["security"] },
   mt: { title: "Free practice tests for Malta", lines: ["Free practice tests", "for Malta"], description: "Transport Malta theory test, college entrance and IT certifications.", footer: "Find your test at tigertest.io/mt", color: "#C00C0C", tint: "#FDEDED", mascots: ["dmv", "sat", "aws"] },
@@ -606,6 +611,10 @@ const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
   "awssaa": {
     "color": "hsl(235, 30%, 32%)",
     "tint": "hsl(235, 70%, 96%)"
+  },
+  "awssap": {
+    "color": "hsl(230, 70%, 54%)",
+    "tint": "hsl(230, 60%, 96%)"
   },
   "az900": {
     "color": "hsl(248, 90%, 32%)",

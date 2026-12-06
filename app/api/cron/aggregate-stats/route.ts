@@ -47,13 +47,16 @@ import {
 // the docs kept the day before's numbers. The cron (GET) now lists accounts
 // once, sends each slice of the uid space to its own call of this route
 // (POST, lib/server/aggregateStats.ts), adds the slices up and writes the docs.
-// Each slice is about an eighth of the reading, so the run takes well under a
-// minute and has room to grow.
-export const maxDuration = 300;
+// Each slice is about an eighth of the reading. By Dec 2026
+// one slice took 12 s while the others took 240 to 305 s, most likely because
+// slices running at the same time share a server, so a 280 s cap failed the
+// whole run on Dec 5 and Dec 6. Both the cron and its slices now get 800 s,
+// the most a Pro function can run.
+export const maxDuration = 800;
 
 /** Slices of the uid space, each scanned by its own POST call. */
 const PARTS = 8;
-const PART_TIMEOUT_MS = 280_000;
+const PART_TIMEOUT_MS = 760_000;
 /** Past this, a failed part leaves too little time to scan in one call. */
 const FALLBACK_WITHIN_MS = 30_000;
 

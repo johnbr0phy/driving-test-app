@@ -54,7 +54,7 @@ export function useTestsInProgress(): TestInProgress[] {
     let live = true;
     for (const { exam, totals } of drillTotals) {
       if (totals) continue;
-      import("@/lib/examAppRoute").then(({ loadExamBank }) => loadExamBank({ kind: "v2", exam })).then(() => {
+      import("@/lib/examBankLoader").then(({ loadExamBank }) => loadExamBank({ kind: "v2", exam })).then(() => {
         if (live) setSplitBanks(banks => ({ ...banks, [exam.id]: getBank(exam.id).questions }));
       }).catch(() => { /* Keep the started exam visible if its bank is offline. */ });
     }

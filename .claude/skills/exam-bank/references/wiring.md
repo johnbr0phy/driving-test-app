@@ -16,8 +16,8 @@ test, so their drills had 12 to 20 questions against tests of 60 to 100
 Every exam and state version must offer at least eight steps in its progress counter. On v1 count training parts and tests. On v2 count drills, their available Basics lessons (one step per group), and full tests. Check both registries with `node --test tests/dashboard-minimum-steps.test.cjs`.
 
 ## 0. Inherit the site, never fork it
-A new exam looks and behaves like every other exam because its pages are thin wrappers around
-shared components. Never copy a shared component into an exam folder to change it; change the
+A new exam looks and behaves like every other exam because its pages are the shared
+`app/[slug]` routes around shared components. Never copy a shared component into an exam folder to change it; change the
 shared one (and check the other exams) or add a field to `ExamConfig`. The shared pieces:
 - Dashboard, practice sets, tests, results, drill, stats: `components/exam/*` (`ExamDashboard`,
   `ExamTrainingPage`, `ExamTestPage`, `ExamResultsPage`, `ExamDrillPage`, `ExamStatsPage`) and
@@ -92,20 +92,23 @@ shared one (and check the other exams) or add a field to `ExamConfig`. The share
 - `components/CDLHeader.tsx` and `components/TestIcon.tsx`: import the lucide icon and add the
   `if (icon === "<key>")` line. Check the icon exists: `node -e "console.log(typeof require('lucide-react').<Name>)"`.
 
-## 8. `app/<slug>/` wrappers (five files)
-Copy `app/vtne/` and replace `vtne` with `<id>` (in `getExamById`, `examAppMetadata`,
-`data-theme`, the `@/lib/banks/<id>` import and the redirect) and `Vtne` with the exam's
-PascalCase name in component names: `layout.tsx`, `page.tsx` (redirects to the dashboard),
-`dashboard/page.tsx`, `drill/page.tsx`, `stats/page.tsx`. Each is a few lines around a shared
-component; if a wrapper needs more than that, the change belongs in the shared component.
-Only `stats/page.tsx` imports `@/lib/banks/<id>`: the drill page reads saved sessions, never the
-bank, so a bank import there only adds the questions to its bundle.
+## 8. No `app/<slug>/` folder
+Do **not** create `app/<slug>/` at all. Every v1 and v2 exam's app pages are shared routes that
+find the exam by its `slug` (`lib/examAppRoute.ts`): `/<slug>` (a 308 to the dashboard, from
+`app/[slug]/page.tsx`), `/<slug>/dashboard`, `/<slug>/stats` and `/<slug>/drill`
+(`app/[slug]/dashboard|stats|drill`), and the test, results and practice pages
+(`app/[slug]/test/[id]`, `app/[slug]/test/[id]/results`, `app/[slug]/practice/[n]`). Their layouts
+give each page the exam's metadata (`examAppMetadata`, noindex) and theme (`data-theme` for v1,
+`V2Shell` for v2), and the pages load `lib/banks/<id>.ts` on demand when they need it, so the
+bank file name must be the exam id.
 
-Do **not** add `test/[id]`, `test/[id]/results` or `practice/[n]` folders. Every exam's test,
-results and practice pages are the shared `app/[slug]/...` routes (`lib/examAppRoute.ts`), which
-find the exam by its `slug` and load `lib/banks/<id>.ts` on demand. Per-exam copies were about
-650 dynamic routes and broke production deploys on Vercel's 2,048-route limit (Nov 2026); each
-new copy adds about ten routes back. The bank file name must be the exam id.
+Why: per-exam test and practice copies were about 650 dynamic routes and broke production deploys
+on Vercel's 2,048-route limit (Nov 2026), and about 1,800 per-exam dashboard, stats and drill
+wrappers took the production build past 13 GB of memory (Dec 2026: Next writes a client manifest
+for every page). A static `app/<slug>/` folder would win over the shared routes and bring that
+cost back; `tests/route-budget.test.cjs` fails if one exists. The only exception is a family with
+state versions (real estate, insurance, notary), whose `app/<slug>/[state]/` routes need the
+family's own folder.
 
 Then run `npx tsx scripts/build-training-parts.ts` (it writes the exam's practice-set split to
 `lib/trainingParts.json`).
@@ -152,7 +155,10 @@ landing, data file with per-category pools, test and set IDs, state code, pass p
 per-test counts, source outline, build command, hub group, theme and mascot. Never add exam
 details to CLAUDE.md.
 
-## 11. Screenshots
+## 11. Screenshots (only for a landing with no try card)
+Skip this step for a normal exam (John, 2026-12-04). A landing that imports its bank shows the
+playable "Try one now" card, and `ExamLandingHeroClient` hides the screenshots whenever that card
+shows. Take them only for a landing with `tryQuestion={false}` or no bank import:
 ```bash
 npm run build && PORT=3123 npm start &
 node .claude/skills/exam-bank/scripts/shoot_landing.js http://localhost:3123 public/landing <id>:<slug>:<idBase+1>

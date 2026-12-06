@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "November 30, 2026";
+const UPDATED = "December 5, 2026";
 const CONTACT = "john@johnbrophy.net";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
@@ -54,7 +54,8 @@ export default function PrivacyPage() {
               <li>
                 <strong>Classes and quizzes:</strong> if you join a teacher&apos;s class or play a quiz under a name, the name
                 you type and your answers and scores on that class&apos;s test or that quiz. If you teach a class or make a
-                quiz, its name, questions and settings.
+                quiz, its name, questions and settings. If you invite a co-teacher, the email address you type, which we
+                use only to send them the invite; when they accept, their name and email are shown to the class&apos;s other teachers.
               </li>
               <li>
                 <strong>Question reports:</strong> if you report a question, the reason you pick, anything you write, the
@@ -99,6 +100,13 @@ export default function PrivacyPage() {
                 When comparing Premium offers, we use a random code in your browser to remember the version
                 you saw, show a returning visitor the next message, and count whether you continued free practice, opened checkout or bought Premium
                 within seven days. We keep this code at Tigertest.
+              </li>
+              <li>
+                <strong>Gifts.</strong> If you buy Premium as a gift, we keep the recipient&apos;s email address and
+                name, your name, your note, the delivery date and your time zone so we can email them the gift on
+                that day, and your email (from Stripe) for your receipt. We use the recipient&apos;s address only for
+                the gift email, never for marketing. When the recipient claims the gift we record which account it
+                went to. If you received a gift and don&apos;t want it, ignore the email or ask us to delete it. If you agreed to emails from Tigertest, we may tell you before a gift season in your country (Christmas, Diwali, Eid and others) that you can send Premium as a gift; we use the country you picked on Tigertest, or the country of the test you study, to choose which.
               </li>
               <li>
                 <strong>AI assistants:</strong> if you connect Claude, ChatGPT or another assistant, the sign-in link
@@ -154,8 +162,8 @@ export default function PrivacyPage() {
               <li><strong>Anthropic or OpenAI</strong>: writes our internal daily summary from site-wide totals, and checks our questions and answer keys. Question reports are sent without any personal information; no other personal information is sent.</li>
             </ul>
             <p className={`${p} mt-3`}>
-              Other people see your information only where the feature is built for it: a teacher sees the name and
-              results of each student in their class; a quiz maker sees the name, answers and scores of each person who
+              Other people see your information only where the feature is built for it: a teacher (and any
+              co-teacher they invite) sees the name and results of each student in their class; a quiz maker sees the name, answers and scores of each person who
               plays their quiz under a name; anyone with a quiz&apos;s link sees the quiz. An AI assistant you connect
               sees what you ask it to fetch. We may also disclose information if the law requires it.
             </p>

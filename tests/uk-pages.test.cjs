@@ -7,7 +7,7 @@ const { manifest } = require("../scripts/uk-pages-manifest.cjs");
 const { EXAMS } = require("../lib/exams.ts");
 const { EXAMS_V2 } = require("../lib/v2/registry.ts");
 const { regionOfTest } = require("../lib/region.ts");
-const { examForAppSlug } = require("../lib/examAppRoute.ts");
+const { examForAppSlug, examRedirectTarget } = require("../lib/examAppRoute.ts");
 const m = manifest();
 test("UK page inventory includes every UK exam from both registries", () => {
   const expected = [...EXAMS, ...EXAMS_V2]
@@ -15,7 +15,7 @@ test("UK page inventory includes every UK exam from both registries", () => {
     .map((e) => e.id)
     .sort();
   assert.deepEqual(m.exams.map((e) => e.id).sort(), expected);
-  assert.equal(m.exams.length, 45);
+  assert.equal(m.exams.length, 48);
   assert.equal(new Set(m.routes.map((r) => r.path)).size, m.routes.length);
 });
 test("every UK exam has a landing, root, dashboard, stats, practice, test and results route", () => {
@@ -38,6 +38,9 @@ test("every UK route maps to an existing app page or shared dynamic handler", ()
   for (const r of m.routes) {
     const p = r.path.split("?")[0];
     let source = path.join(__dirname, "../app", p, "page.tsx");
+    const hub = p.match(/^\/([^/]+)\/(dashboard|stats|drill)$/);
+    if (!fs.existsSync(source) && hub && examForAppSlug(hub[1])) source = path.join(__dirname, "../app/[slug]", hub[2], "page.tsx");
+    if (!fs.existsSync(source) && examRedirectTarget(p.slice(1))) source = path.join(__dirname, "../app/[slug]/page.tsx");
     if (!fs.existsSync(source)) {
       const match = p.match(/^\/[^/]+\/(practice|test)\/\d+(\/results)?$/);
       assert.ok(match, `No static page or recognised dynamic route: ${p}`);

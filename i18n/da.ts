@@ -56,6 +56,7 @@ export const da: TranslationKeys = {
     quoteIfPass: "et citat til forsiden, når du består!",
     makeAQuiz: "Lav en quiz",
     forTeachers: "Til lærere",
+    sendAGift: "Send en gave",
     privacyPolicy: "Privatlivspolitik",
     about: "Om os",
   },

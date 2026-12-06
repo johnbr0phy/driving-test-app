@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
-# Vercel "Ignored Build Step" (vercel.json ignoreCommand).
+# Vercel "Ignored Build Step" (vercel.json ignoreCommand). Since Dec 2026
+# production is built on GitHub Actions (.github/workflows/deploy-production.yml)
+# and vercel.json turns Vercel's Git deploys off, so this runs only if they are
+# turned back on (the rollback).
 # Exit 0 skips the build, exit 1 builds. Build minutes were most of the Vercel
 # bill in Nov 2026 (about 19 builds a day), so builds run only when:
 #   1. the deploy is Production. Previews never build. Production tracks the
@@ -27,11 +30,7 @@ if ! git cat-file -e "$PREV^{commit}" 2>/dev/null; then
   exit 1
 fi
 
-CHANGED=$(git diff --name-only "$PREV" "$CUR" -- . \
-  ':(exclude)docs/**' ':(exclude)tests/**' ':(exclude)tools/**' \
-  ':(exclude).github/**' ':(exclude).claude/**' ':(exclude)agentic-rewrite/**' \
-  ':(exclude)mobile/**' ':(exclude)audits/**' ':(exclude)ralph-loop/**' \
-  ':(exclude)functions/**' ':(exclude)*.md' ':(exclude)playwright.config.ts')
+CHANGED=$(bash scripts/site-files-changed.sh "$PREV" "$CUR")
 
 if [ -z "$CHANGED" ]; then
   echo "Skip: nothing the site uses changed since $PREV."

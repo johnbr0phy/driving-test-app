@@ -13,6 +13,7 @@ import { isInternalEmail } from '@/lib/internal';
 import { isCohortPaywallTest } from '@/lib/paywallPreviewTestIds';
 import { paywallPurchaseFields } from '@/lib/server/paywallExperiment';
 import { purchaseExam } from '@/lib/purchaseAttribution';
+import { fulfillGift, isGiftSession } from '@/lib/server/gifts';
 import { guestSignInLink, isGuestSession, resolveGuestBuyer, type GuestBuyer } from '@/lib/server/guestCheckout';
 import { SITE_URL } from '@/lib/siteUrl';
 import { checkoutRecoveryEmail } from '@/lib/email-templates';
@@ -55,6 +56,27 @@ export async function POST(request: NextRequest) {
       const session = event.data.object as Stripe.Checkout.Session;
 
       if (session.payment_status !== 'paid') return NextResponse.json({ received: true, skipped: 'unpaid' });
+
+      // A gift (lib/gift.ts): Premium goes to whoever claims it, not the buyer.
+      if (isGiftSession(session)) {
+        let giftUsdCents: number | null = session.currency === 'usd' ? session.amount_total : null;
+        if (giftUsdCents === null && typeof session.payment_intent === 'string') {
+          try {
+            const pi = await stripe.paymentIntents.retrieve(session.payment_intent, { expand: ['latest_charge.balance_transaction'] });
+            const tx = (pi.latest_charge as Stripe.Charge | null)?.balance_transaction as Stripe.BalanceTransaction | null;
+            if (tx && tx.currency === 'usd') giftUsdCents = tx.amount;
+          } catch (err) {
+            console.error(`[webhook] no settled amount for gift ${session.payment_intent}:`, err);
+          }
+        }
+        try {
+          await fulfillGift(session, giftUsdCents);
+        } catch (err) {
+          console.error(`[webhook] gift ${session.metadata?.giftId} pending:`, err);
+          return NextResponse.json({ error: 'Gift pending; retry required' }, { status: 503 });
+        }
+        return NextResponse.json({ received: true, gift: true });
+      }
 
       // The buyer's account: in the metadata when they were signed in, or
       // found or made from the email they typed into Stripe as a guest.

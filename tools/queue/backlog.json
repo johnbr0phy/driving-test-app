@@ -1077,7 +1077,8 @@
         "acsm"
       ],
       "trends": 15,
-      "trendsTerm": "acsm cpt"
+      "trendsTerm": "acsm cpt",
+      "notDuplicate": "ACSM fitness certification; ukaplh is the alcohol personal licence, matched only on the word personal."
     },
     {
       "id": "issacpt",
@@ -1232,7 +1233,9 @@
       "sells": 1.0,
       "search": [
         "az-204"
-      ]
+      ],
+      "supersededBy": "ai200",
+      "note": "Retired by Microsoft on 2026-07-31 (study guide banner and the retired-exams list, fetched 2026-12-04). Replaced by AI-200."
     },
     {
       "id": "az500",
@@ -1465,7 +1468,7 @@
       "name": "ISC2 CCSP Cloud Security Professional",
       "owner": "ISC2",
       "region": "GLOBAL",
-      "engine": "v2",
+      "engine": "v1",
       "siblings": [
         "cissp"
       ],
@@ -1474,7 +1477,8 @@
         "ccsp"
       ],
       "trends": 15,
-      "trendsTerm": "ccsp exam"
+      "trendsTerm": "ccsp exam",
+      "notDuplicate": "ISC2 cloud security certification; ausecurity is an Australian guard licence, matched only on the word security."
     },
     {
       "id": "sscp",
@@ -1530,7 +1534,7 @@
       "name": "AWS Certified CloudOps Engineer Associate",
       "owner": "AWS",
       "region": "GLOBAL",
-      "engine": "v2",
+      "engine": "v1",
       "siblings": [
         "awssaa",
         "aws"
@@ -1590,7 +1594,7 @@
     },
     {
       "id": "awssap",
-      "name": "AWS Certified Solutions Architect Professional",
+      "name": "AWS Certified Solutions Architect - Professional (SAP-C03)",
       "owner": "AWS",
       "region": "GLOBAL",
       "engine": "v2",
@@ -1599,6 +1603,7 @@
       ],
       "sells": 1.0,
       "search": [
+        "sap-c03",
         "sap-c02"
       ]
     },
@@ -1959,7 +1964,8 @@
     },
     {
       "id": "togaf",
-      "name": "TOGAF Foundation",
+      "name": "TOGAF Enterprise Architecture Part 1",
+      "note": "Not buildable without a source (2026-12-06): The Open Group's exam sheet gives the Part 1 format (OGEA-101, 40 questions, 60 minutes, 24/40, closed book), but the Level 1 learning outcomes (X2202) and the TOGAF Standard 10th Edition text both need an Open Group login, and the standard's licence forbids using it with AI tools.",
       "owner": "The Open Group",
       "region": "GLOBAL",
       "engine": "v2",
@@ -3084,7 +3090,8 @@
       "sells": 1.0,
       "search": [
         "ftce"
-      ]
+      ],
+      "notes": "Checked on fldoe.org 2026-12-06: the General Knowledge test is still a certification requirement (fldoe.org/teaching/certification/general-cert-requirements/general-knowledge.stml), with alternatives such as qualifying GRE, SAT, ACT or CLT scores. Model the multiple-choice subtests (English Language Skills, Reading, Mathematics) from the current Competencies and Skills edition; the essay subtest is not modelled."
     },
     {
       "id": "cbest",
@@ -4042,7 +4049,8 @@
         "efaw"
       ],
       "trends": 47,
-      "trendsTerm": "emergency first aid at work"
+      "trendsTerm": "emergency first aid at work",
+      "notDuplicate": "EFAW is its own one-day HSE-approved qualification with its own syllabus; ukfaw is the three-day FAW. Bank keeps to EFAW units only."
     },
     {
       "id": "ukcpc2",
@@ -4077,7 +4085,8 @@
         "pts"
       ],
       "trends": 33,
-      "trendsTerm": "pts course"
+      "trendsTerm": "pts course",
+      "notDuplicate": "Network Rail track safety card; ukaplh is the alcohol personal licence, matched only on the word personal."
     },
     {
       "id": "ukcemap2",
@@ -5412,6 +5421,46 @@
         "ma basic firearms safety course test"
       ],
       "note": "Required basic firearms safety course for an LTC (M.G.L. c. 140 s. 131P, as amended by Chapter 135 of 2024). Sources: M.G.L. c. 140 ss. 121-131Q, 501 CMR, EOPSS/MSP course requirements. Stop if the state curriculum or test standard cannot be read."
+    },
+    {
+      "id": "ai200",
+      "name": "Microsoft Azure AI Cloud Developer Associate AI-200",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "az900",
+        "az104",
+        "awssaa"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ai-200",
+        "ai 200",
+        "azure ai cloud developer",
+        "az-204"
+      ],
+      "notDuplicate": "Microsoft Azure developer exam; genaileader is a Google Cloud business exam, matched only on the word AI."
+    },
+    {
+      "id": "fnp",
+      "name": "FNP Family Nurse Practitioner certification (AANP FNP-C / ANCC FNP-BC)",
+      "owner": "AANP Certification Board / ANCC",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "nclex",
+        "nclexpn"
+      ],
+      "sells": 1,
+      "search": [
+        "fnp",
+        "family nurse practitioner",
+        "aanp",
+        "fnp-c",
+        "fnp-bc"
+      ],
+      "notes": "Model on the AANP Certification Board FNP-C blueprint (its candidate handbook: domains, item count, pass score). The ANCC FNP-BC uses a different format: name it as not modelled. Career exam, so the usual Premium lock."
     },
     {
       "id": "aucapstone",

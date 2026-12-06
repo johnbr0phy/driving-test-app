@@ -1,0 +1,254 @@
+{
+  "id": "ukpts",
+  "stateCode": "UKPTS",
+  "idBase": "auto",
+  "slug": "/network-rail-pts",
+  "landingPath": "/network-rail-pts-practice-test",
+  "bankFile": "data/network-rail-pts-questions.json",
+  "sourcesDir": "tools/next100/ukpts",
+  "name": "Network Rail PTS Practice Test",
+  "shortName": "Network Rail PTS",
+  "examLabel": "Network Rail Personal Track Safety (PTS) assessment",
+  "fullName": "Network Rail Personal Track Safety (PTS)",
+  "questionIdPrefix": "UKPTS-",
+  "icon": "hardhat",
+  "passPct": 80,
+  "blueprintComment": "Network Rail RT3170 Guide to Personal Track Safety, Issue 11 2024 (checked 2026-12-04), with Rule Book HB1 Issue 9 (in force 6 December 2025). Network Rail publishes the nine handbook sections but no question count, weights or pass mark for the PTS assessment, so the split of 50 is Tigertest's, weighted to the safe system of work and getting onto the railway: infrastructure 8, electrified lines 6, fitness and Sentinel 6, getting onto the railway 9, working in a group 10, communications 5, emergencies and reporting 6. 80% is Tigertest's readiness line.",
+  "categories": [
+    {
+      "key": "ptsInfrastructure",
+      "label": "Track, Signals & Signs",
+      "perTest": 8,
+      "segment": "INF"
+    },
+    {
+      "key": "ptsElectrified",
+      "label": "Electrified Lines",
+      "perTest": 6,
+      "segment": "ELE"
+    },
+    {
+      "key": "ptsFitness",
+      "label": "Fitness for Work & Sentinel",
+      "perTest": 6,
+      "segment": "FIT"
+    },
+    {
+      "key": "ptsAccess",
+      "label": "Getting onto the Railway",
+      "perTest": 9,
+      "segment": "ACC"
+    },
+    {
+      "key": "ptsGroupWork",
+      "label": "COSS & Safe Systems of Work",
+      "perTest": 10,
+      "segment": "GRP"
+    },
+    {
+      "key": "ptsComms",
+      "label": "Safety Critical Communication",
+      "perTest": 5,
+      "segment": "COM"
+    },
+    {
+      "key": "ptsEmergency",
+      "label": "Emergencies & Reporting",
+      "perTest": 6,
+      "segment": "EMG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "The Infrastructure",
+      "categories": [
+        "ptsInfrastructure",
+        "ptsElectrified"
+      ]
+    },
+    {
+      "name": "Fit, Carded & On the Line",
+      "categories": [
+        "ptsFitness",
+        "ptsAccess"
+      ]
+    },
+    {
+      "name": "Communication & Emergencies",
+      "categories": [
+        "ptsComms",
+        "ptsEmergency"
+      ]
+    },
+    {
+      "name": "Working in a Group",
+      "categories": [
+        "ptsGroupWork"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Network Rail PTS progress and track every question you miss",
+    "trainingSub": "Four sets that follow Network Rail's Guide to Personal Track Safety, from the track and electrified lines to the COSS and safe systems of work. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the whole PTS handbook, 80% readiness line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with The Infrastructure.",
+      "Master each set, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You're ready for your PTS course assessment."
+    ],
+    "sourceLine": "Based on Network Rail's Guide to Personal Track Safety (RT3170), Rule Book Handbook 1 and the Sentinel scheme rules. Original questions, not the Network Rail assessment."
+  },
+  "region": "UK",
+  "nonDriving": true,
+  "theme": {
+    "hue": 23,
+    "saturation": 55,
+    "lightness": 14,
+    "comment": "Network Rail PTS theme (UK): dark rusted-rail brown, hue 23"
+  },
+  "mascot": "cscs",
+  "catalog": {
+    "blurb": "Practice for the Network Rail Personal Track Safety (PTS) course assessment: track layout and terminology, positions of safety, electrified lines, the Sentinel card and fitness for work, walking and crossing the line, the COSS and safe systems of work, safety critical communication and emergency protection, from RT3170 and the Rule Book.",
+    "org": "Network Rail · Personal Track Safety (PTS)",
+    "group": "UK workplace and trade certificates",
+    "aliases": "network rail pts personal track safety pts course pts test pts assessment pts exam pts card pts recert pts recertification track safety test railway track safety rail track safety course trackside safety test network rail track safety",
+    "searchCases": [
+      [
+        "pts",
+        "UK"
+      ],
+      [
+        "personal track safety",
+        "UK"
+      ],
+      [
+        "network rail pts test",
+        "UK"
+      ]
+    ]
+  },
+  "teacherLed": "a rail track safety or railway engineering course",
+  "facts": {
+    "answer": "Personal Track Safety (PTS) is the Network Rail competence that anyone needs before going on or near the line on Network Rail managed infrastructure, recorded on their Sentinel card. The course is an eLearning module followed by a one-day practical day, and Network Rail Training lists written and practical assessments. Network Rail does not publish a question count or pass mark for the written part.",
+    "rows": [
+      {
+        "label": "Course",
+        "value": "PTS eLearning, then a one-day practical day"
+      },
+      {
+        "label": "Assessment",
+        "value": "Written and practical"
+      },
+      {
+        "label": "Handbook",
+        "value": "RT3170 Guide to Personal Track Safety"
+      },
+      {
+        "label": "Recorded on",
+        "value": "Sentinel card"
+      }
+    ],
+    "basedOn": "Network Rail Training's track safety course catalogue and the RT3170 Guide to Personal Track Safety, checked December 2026",
+    "source": {
+      "name": "Network Rail Training: track safety courses",
+      "url": "https://www.networkrail-training.co.uk/courses/track-safety/lookout/?p=13"
+    }
+  },
+  "landing": {
+    "title": "Free Network Rail PTS Practice Test 2026 - Personal Track Safety Questions",
+    "metaDescription": "Network Rail PTS practice test: 200 original Personal Track Safety questions on positions of safety, the COSS, safe systems of work and emergencies. Start free.",
+    "description": "Practice for the Network Rail Personal Track Safety (PTS) course assessment: 200 original questions built on the RT3170 Guide to Personal Track Safety and Rule Book Handbook 1, from track terminology, signals, limited clearances and electrified lines to the Sentinel card, walking and crossing the line, the COSS, fenced and separated sites, safety critical communication and emergency protection. Four 50-question tests and an explanation on every question.",
+    "keywords": "PTS practice test, Network Rail PTS test, personal track safety test questions, PTS course assessment, PTS mock test 2026, Sentinel card PTS, PTS recert questions, track safety test",
+    "currency": "GBP",
+    "subtitle": "200 Personal Track Safety questions built on Network Rail's PTS handbook. Free to start, no account needed.",
+    "featureList": [
+      "200 Network Rail PTS practice questions",
+      "4 practice tests of 50 questions",
+      "Questions across all nine sections of the PTS handbook",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets that follow the PTS handbook, from The Infrastructure to Working in a Group. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests drawn from every section of the handbook, scored against an 80% readiness line, with an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on Network Rail's Guide to Personal Track Safety",
+    "blueprintIntro": "The PTS course follows Network Rail's RT3170 Guide to Personal Track Safety and Rule Book Handbook 1. Network Rail does not publish how many questions come from each topic, so the practice tests here put the most weight on getting onto the railway and working safely in a group, where most track safety rules sit.",
+    "contentAreas": [
+      {
+        "name": "Track, signals, telephones and limited clearances",
+        "weight": "8 of 50 here"
+      },
+      {
+        "name": "Electrified lines",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "Fitness for work and the Sentinel scheme",
+        "weight": "6 of 50 here"
+      },
+      {
+        "name": "Getting onto the railway",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "The COSS and safe systems of work",
+        "weight": "10 of 50 here"
+      },
+      {
+        "name": "Communicating clearly",
+        "weight": "5 of 50 here"
+      },
+      {
+        "name": "Emergencies and reporting concerns",
+        "weight": "6 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass Your PTS Assessment",
+    "studyTips": [
+      {
+        "title": "Get the distances straight",
+        "body": "Most PTS rules hang on a few numbers: 3 metres for on or near the line, 1.25 or 2 metres for a position of safety, 10 seconds before a train, 2.75 metres from live overhead lines, 2 metres for tools and road vehicles. Learn what each one applies to, not just the figure."
+      },
+      {
+        "title": "Know the safe systems in order",
+        "body": "Safeguarded, fenced, separated, track warning systems, then lookouts. Learn when a fence may be at 1.25 metres, when a separated site needs a site warden, and why lookout working needs a company director's approval."
+      },
+      {
+        "title": "Practise the emergency steps",
+        "body": "Stopping a train, using a track circuit operating clip, walking 2 km and placing three detonators 20 metres apart, then standing 30 metres back. Say the steps out loud in order until they come without thinking."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest set until your scores sit comfortably above 80%."
+      }
+    ],
+    "faqHeading": "Network Rail PTS Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the PTS assessment?",
+        "a": "Network Rail does not publish a pass mark or question count for the written part of the PTS assessment, and the course also has a practical assessment. Tigertest uses 80% as its readiness line. Ask your training provider how your assessment is scored."
+      },
+      {
+        "q": "What does the PTS course cover?",
+        "a": "Network Rail's RT3170 Guide to Personal Track Safety has nine sections: getting to know the infrastructure, fitness for work, the Sentinel scheme, getting onto the railway, walking in a group and working, during the work, communicating clearly, emergency situations and reporting your concerns. Rule Book Handbook 1 sets out the same general duties for track workers."
+      },
+      {
+        "q": "How is the PTS course run?",
+        "a": "Network Rail Training lists PTS as an eLearning module followed by a one-day practical day with group and individual activities and a visit to a live rail environment, with written and practical assessments. Training providers book the course, so check dates and requirements with yours."
+      },
+      {
+        "q": "Do I need anything else to work near electrified lines?",
+        "a": "Network Rail Training says people who work in overhead line or third rail areas must also obtain PTS AC, and offers a separate DC conductor rail course. The practice questions here cover the electrified line basics in the PTS handbook."
+      },
+      {
+        "q": "Are these the real PTS assessment questions?",
+        "a": "No. Every question here is written by Tigertest from Network Rail's Guide to Personal Track Safety, Rule Book Handbook 1, the AC electrified lines module and the Sentinel scheme rules. Tigertest is not affiliated with Network Rail or RSSB. Rules change with each Rule Book issue, so follow your current handbook and your COSS's briefing on site."
+      }
+    ],
+    "ctaHeading": "Ready for Your PTS Course?",
+    "ctaText": "Start for free. No account required. 200 questions across the whole PTS handbook.",
+    "teachClass": "a rail track safety class",
+    "teachWhat": "track safety rules"
+  }
+}

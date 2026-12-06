@@ -1,0 +1,252 @@
+{
+  "id": "parapro",
+  "stateCode": "PARAPRO",
+  "idBase": "auto",
+  "slug": "/parapro",
+  "landingPath": "/parapro-practice-test",
+  "bankFile": "data/parapro-questions.json",
+  "sourcesDir": "tools/next100/parapro",
+  "name": "ParaPro Assessment Practice Test",
+  "shortName": "ParaPro",
+  "examLabel": "ParaPro Assessment",
+  "fullName": "ETS ParaPro Assessment (1755) for paraprofessionals",
+  "questionIdPrefix": "PARAPRO-",
+  "icon": "graduation",
+  "passPct": 70,
+  "blueprintComment": "ETS Praxis Study Companion, ParaPro Assessment (1755), copyright 2024, fetched 2026-12-06: 90 selected-response questions in 150 minutes, Reading 30, Mathematics 30, Writing 30, about two-thirds basic skills and one-third classroom application in each subject. ETS sets no pass mark (each state or district sets its own), so 70% is a readiness line. Scaled to 50: Reading 17 (skills 11, classroom foundations 6), Mathematics 17 (split by the outline's NS/BA 14, GM 5, DA 4 topics: 10, 4, 3), Writing 16 (skills 11, process and application 5), largest remainder.",
+  "categories": [
+    {
+      "key": "paraReading",
+      "label": "Reading Comprehension",
+      "perTest": 11,
+      "segment": "RCS"
+    },
+    {
+      "key": "paraPhonics",
+      "label": "Phonics & Word Skills",
+      "perTest": 6,
+      "segment": "RIN"
+    },
+    {
+      "key": "paraNumber",
+      "label": "Number Sense & Basic Algebra",
+      "perTest": 10,
+      "segment": "NUM"
+    },
+    {
+      "key": "paraGeometry",
+      "label": "Geometry & Measurement",
+      "perTest": 4,
+      "segment": "GEO"
+    },
+    {
+      "key": "paraData",
+      "label": "Data Analysis",
+      "perTest": 3,
+      "segment": "DAT"
+    },
+    {
+      "key": "paraGrammar",
+      "label": "Grammar, Usage & Mechanics",
+      "perTest": 11,
+      "segment": "WRS"
+    },
+    {
+      "key": "paraWriting",
+      "label": "The Writing Process",
+      "perTest": 5,
+      "segment": "WRP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Reading Comprehension",
+      "categories": [
+        "paraReading"
+      ]
+    },
+    {
+      "name": "Phonics & Word Skills",
+      "categories": [
+        "paraPhonics"
+      ]
+    },
+    {
+      "name": "Number Sense & Basic Algebra",
+      "categories": [
+        "paraNumber"
+      ]
+    },
+    {
+      "name": "Geometry, Measurement & Data",
+      "categories": [
+        "paraGeometry",
+        "paraData"
+      ]
+    },
+    {
+      "name": "Grammar, Usage & Mechanics",
+      "categories": [
+        "paraGrammar"
+      ]
+    },
+    {
+      "name": "The Writing Process",
+      "categories": [
+        "paraWriting"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ParaPro progress and track every question you miss",
+    "trainingSub": "Six sets that follow the ETS ParaPro content topics in reading, math and writing, from reading comprehension and phonics to fractions, data and grammar. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the ParaPro's reading, math and writing balance",
+    "heroSubs": [
+      "Six training sets, four practice tests. Start with Reading Comprehension.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ParaPro Assessment."
+    ],
+    "sourceLine": "Based on the ETS ParaPro Assessment (1755) Study Companion content topics. Original questions; passing scores are set by each state or district."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 170,
+    "saturation": 25,
+    "lightness": 14,
+    "comment": "ParaPro Assessment theme (US): deep slate teal"
+  },
+  "mascot": "praxis",
+  "catalog": {
+    "blurb": "Practice for the ETS ParaPro Assessment (1755) for teacher aides and paraprofessionals: reading comprehension, phonics and word skills, fractions, percents and basic algebra, measurement and data, grammar and the writing process, balanced like the real 90-question test.",
+    "org": "ETS ParaPro Assessment (1755) · Praxis Study Companion content topics",
+    "group": "US teacher certification exams",
+    "aliases": "parapro parapro assessment paraprofessional test paraprofessional exam para pro ets 1755 praxis parapro teacher aide test teacher assistant exam instructional aide paraeducator test title i paraprofessional",
+    "searchCases": [
+      [
+        "parapro",
+        "US"
+      ],
+      [
+        "paraprofessional test",
+        "US"
+      ],
+      [
+        "teacher aide exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "praxis5001",
+      "praxis"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the ETS ParaPro Assessment: reading, math and writing questions with explanations."
+  },
+  "facts": {
+    "answer": "The ParaPro Assessment (ETS test 1755) is the test many US states and school districts use to qualify paraprofessionals such as teacher aides. It has 90 selected-response questions in 150 minutes: 30 on reading, 30 on mathematics and 30 on writing. About two-thirds of each subject tests basic skills and about one-third tests using them in the classroom. ETS does not set a passing score; each state or district sets its own.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "90 selected response"
+      },
+      {
+        "label": "Time",
+        "value": "150 minutes"
+      },
+      {
+        "label": "Subjects",
+        "value": "Reading 30, Mathematics 30, Writing 30"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Set by each state or district"
+      }
+    ],
+    "basedOn": "the ETS Praxis Study Companion for the ParaPro Assessment (1755) and the ETS ParaPro score requirements page, checked December 2026",
+    "source": {
+      "name": "ETS: ParaPro Assessment (1755) Study Companion",
+      "url": "https://www.ets.org/content/dam/ets-org/pdfs/parapro/1755.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free ParaPro Practice Test 2026 - Paraprofessional Assessment Prep",
+    "metaDescription": "ParaPro practice test: 200 original reading, math and writing questions for the ETS ParaPro Assessment (1755), with explanations. Start free.",
+    "description": "Practice for the ETS ParaPro Assessment (1755), the test many states and school districts use to qualify teacher aides and paraprofessionals: 200 original questions on reading comprehension, phonics and word skills, number sense and basic algebra, geometry, measurement and data, grammar, usage and mechanics, and the writing process. Four 50-question tests in the real test's balance of reading, math and writing, with an explanation on every question.",
+    "keywords": "ParaPro practice test, ParaPro Assessment practice, paraprofessional test practice, ETS 1755 practice test, ParaPro math practice, ParaPro reading and writing, teacher aide test, paraprofessional exam 2026",
+    "currency": "USD",
+    "subtitle": "200 ParaPro questions in reading, math and writing, with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 ParaPro Assessment practice questions",
+      "4 practice tests of 50 questions",
+      "Tests balanced like the real reading, math and writing split",
+      "6 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Six training sets by topic, from Reading Comprehension to The Writing Process. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests with reading, math and writing in the same thirds as the real ParaPro, scored against a 70% readiness line, with an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the ETS ParaPro Content Topics",
+    "blueprintIntro": "ETS splits the 90 ParaPro questions evenly across reading, mathematics and writing. In each subject about two-thirds of the questions test basic skills and knowledge, and about one-third ask you to use them to support classroom instruction, such as helping a student sound out a word or check a math answer.",
+    "contentAreas": [
+      {
+        "name": "I. Reading",
+        "weight": "30 of 90 (33%)"
+      },
+      {
+        "name": "II. Mathematics",
+        "weight": "30 of 90 (33%)"
+      },
+      {
+        "name": "III. Writing",
+        "weight": "30 of 90 (33%)"
+      }
+    ],
+    "studyHeading": "How to Pass the ParaPro Assessment",
+    "studyTips": [
+      {
+        "title": "Practise the math by hand",
+        "body": "Fractions, decimals, percents, place value, order of operations and mean, median and mode come up again and again. Work each step on paper so you can spot where a student, or you, went wrong."
+      },
+      {
+        "title": "Read for the main idea first",
+        "body": "For each passage, say the main idea in one sentence before you look at the choices. Then check every answer against what the passage actually states, not what seems true in real life."
+      },
+      {
+        "title": "Know the phonics words",
+        "body": "Classroom questions use terms like long and short vowels, digraphs, blends, syllables, prefixes and suffixes. Learn what each one means and an example word, so you can pick the right help for a student."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest topic. Your state or district sets the passing score, so check it before you book."
+      }
+    ],
+    "faqHeading": "ParaPro Assessment Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is on the ParaPro Assessment?",
+        "a": "The ParaPro Assessment (ETS test 1755) has 90 selected-response questions in 150 minutes: 30 on reading, 30 on mathematics and 30 on writing. About two-thirds of the questions in each subject test basic skills and knowledge, and about one-third test applying those skills in the classroom. Some questions may be trial questions that do not count toward your score."
+      },
+      {
+        "q": "What score do I need to pass the ParaPro?",
+        "a": "ETS does not set a passing score. Each state or school district that uses the ParaPro sets its own qualifying score, so check with your state education agency or the district that is hiring you. The practice tests here use a 70% readiness line."
+      },
+      {
+        "q": "Who needs to take the ParaPro Assessment?",
+        "a": "Paraprofessionals, such as teacher aides and instructional assistants, are often asked to show reading, writing and math skills before they work with students, and many states and districts use the ParaPro to do that. Requirements differ by state and district, so confirm which test yours accepts."
+      },
+      {
+        "q": "Is the ParaPro the same as ParaPathways?",
+        "a": "No. ParaPathways (5757) is a newer ETS paraeducator assessment with separate Reading and Writing and Mathematics subtests, and some states have adopted it. This practice test follows the ParaPro Assessment (1755). If your state now uses ParaPathways, check its requirements before you book."
+      },
+      {
+        "q": "Are these the real ParaPro questions?",
+        "a": "No. Every question here is written by Tigertest from the ETS ParaPro content topics, so it covers the same skills without copying the test or the ETS sample questions. Tigertest is not affiliated with ETS."
+      }
+    ],
+    "ctaHeading": "Ready for the ParaPro?",
+    "ctaText": "Start for free. No account required. 200 questions across reading, math and writing."
+  }
+}

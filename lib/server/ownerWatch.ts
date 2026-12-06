@@ -16,7 +16,7 @@ const iso = (v: unknown): string | null => (typeof v === "string" && v ? v : nul
  * for a broken job.
  */
 export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> {
-  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger] = await Promise.all([
+  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, gifts] = await Promise.all([
     db.doc("globalStats/studyTimes").get(),
     db.doc("globalStats/questionFlags").get(),
     db.collection("sourceWatch").orderBy("checkedAt", "desc").limit(1).get(),
@@ -25,8 +25,16 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
     db.collection("aiAnswerChecks").orderBy("date", "desc").limit(1).get(),
     db.collection("gscReports").orderBy("date", "desc").limit(1).get(),
     db.doc("globalStats/tigerTime").get(),
+    db.doc("globalStats/giftDelivery").get(),
   ]);
   const jobs: JobHeartbeat[] = [
+    {
+      id: "gift-delivery",
+      title: "Hourly Gift Premium emails (scheduled gifts reach their recipients)",
+      lastAt: iso(gifts.data()?.updatedAt),
+      maxAgeHours: 6,
+      hint: "Check /api/cron/gift-delivery in the Vercel logs.",
+    },
     {
       id: "tiger-time",
       title: "Daily Tiger Time winner",
@@ -105,7 +113,9 @@ export async function readWatchdogState(db: Firestore): Promise<WatchdogState & 
 export async function readOpenPrs(): Promise<DigestPr[] | null> {
   const owner = process.env.VERCEL_GIT_REPO_OWNER;
   const repo = process.env.VERCEL_GIT_REPO_SLUG;
-  const slug = process.env.GITHUB_REPOSITORY || (owner && repo ? `${owner}/${repo}` : "");
+  // Deploys built on GitHub Actions (Dec 2026) may not carry Vercel's Git
+  // variables at runtime, so fall back to the public repository's name.
+  const slug = process.env.GITHUB_REPOSITORY || (owner && repo ? `${owner}/${repo}` : "johnbr0phy/driving-test-app");
   if (!slug) return null;
   try {
     const res = await fetch(`https://api.github.com/repos/${slug}/pulls?state=open&per_page=50`, {

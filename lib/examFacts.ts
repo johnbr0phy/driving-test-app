@@ -44,6 +44,138 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  faaamp: {
+    answer:
+      "The FAA Aviation Maintenance Technician Powerplant (AMP) knowledge test is the Powerplant written test for the FAA mechanic certificate. It has 100 multiple-choice questions, two hours to answer them and a 70% passing score, and it covers the 13 Powerplant subject areas of the Aviation Mechanic ACS. After passing the written tests, applicants take an oral and a practical test.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "70%" },
+    ],
+    basedOn: "the FAA companion guide to the Aviation Mechanic ACS (FAA-G-ACS-1, Change 1) and FAA-S-ACS-1, checked December 2026",
+    source: { name: "FAA: Companion Guide to the Aviation Mechanic General, Airframe, and Powerplant ACS", url: "https://www.faa.gov/sites/faa.gov/files/Amt_acs_companion_guide.pdf" },
+  },
+  ukaat3: {
+    answer:
+      "The AAT Level 3 Diploma in Accounting is assessed by four computer-based unit assessments set and marked by AAT: Financial Accounting: Preparing Financial Statements (40% of the grade, 2 hours 30 minutes), Management Accounting Techniques (30%, 2 hours 30 minutes), Business Awareness (15%, 2 hours 30 minutes) and Tax Processes for Businesses (15%, 1 hour 30 minutes). The pass mark is 70% on every assessment.",
+    rows: [
+      { label: "Assessments", value: "4 computer-based unit assessments" },
+      { label: "Time", value: "2 h 30 min each, Tax Processes 1 h 30 min" },
+      { label: "Pass mark", value: "70% on each assessment" },
+    ],
+    basedOn: "AAT's Level 3 Diploma in Accounting qualification specification (version 5.13, September 2026), checked December 2026",
+    source: { name: "AAT: Level 3 Diploma in Accounting qualification specification", url: "https://aat.org.uk/files/AAT-Level-3-Diploma-in-Accounting-qualification-specification.pdf" },
+  },
+  fnp: {
+    answer:
+      "The FNP-C exam is the Nurse Practitioner Certification Board (NPCB, formerly AANPCB) certification exam for family nurse practitioners. It has 150 multiple-choice questions, 135 scored and 15 unscored pretest questions, with 3 hours to finish. NPCB sets the passing score by a standard-setting method and does not report it as a percentage.",
+    rows: [
+      { label: "Questions", value: "150 multiple choice (135 scored, 15 pretest)" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "Set by standard setting, not a percentage" },
+      { label: "Domains", value: "Assess 32%, Diagnose 27%, Plan 27%, Evaluate 15%" },
+      { label: "Retakes", value: "Up to 3 attempts per calendar year" },
+    ],
+    basedOn: "the NPCB Family Nurse Practitioner Candidate Handbook (updated June 2026) and its FNP Examination Blueprint, checked December 2026",
+    source: { name: "NPCB: Family Nurse Practitioner Candidate Handbook", url: "https://www.aanpcert.org/wp-content/uploads/FNP-Candidate-Handbook-06-04-2026.pdf" },
+  },
+  ai200: {
+    answer:
+      "Microsoft Exam AI-200, Developing AI Cloud Solutions on Azure, earns the Microsoft Certified: Azure AI Cloud Developer Associate certification. It is a proctored exam of 120 minutes that may include interactive components, and you need a score of 700 or greater to pass. It covers containerized solutions, Azure data services for AI, messaging and Azure Functions, and security and monitoring. Microsoft retired the earlier developer exam, AZ-204, on July 31, 2026.",
+    rows: [
+      { label: "Time", value: "120 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Delivery", value: "Proctored; may include interactive components" },
+      { label: "Languages", value: "13, including English, Japanese, Chinese, German, French, Spanish and Portuguese (Brazil)" },
+    ],
+    basedOn: "the Microsoft AI-200 study guide (updated October 30, 2026) and the AI-200 exam and certification pages, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam AI-200", url: "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-200" },
+  },
+  ffii: {
+    answer:
+      "The Firefighter II written exam is the knowledge test for Firefighter II certification, set by each state fire academy or certifying agency on the NFPA 1010 (formerly NFPA 1001) Firefighter II job performance requirements, with a separate practical skills test. Pennsylvania and Utah give 100 multiple-choice questions and Kansas gives 50, and these agencies set 70% to pass.",
+    rows: [
+      { label: "Questions", value: "Set by each agency (100 in Pennsylvania and Utah, 50 in Kansas)" },
+      { label: "Time", value: "Set by each agency (2 hours in Pennsylvania)" },
+      { label: "Pass mark", value: "70% in Pennsylvania, Utah and Kansas" },
+      { label: "Standard", value: "NFPA 1010 (2024), Chapter 7" },
+    ],
+    basedOn: "the Pennsylvania OSFC Firefighter II Candidate Handbook (December 2025), the Utah Firefighter I and II certification standard (October 2025), the Kansas FFII certification guide and the Oregon DPSST NFPA 1010 Firefighter II Task Book, checked December 2026",
+    source: { name: "Pennsylvania OSFC: Firefighter II Candidate Handbook", url: "https://www.pa.gov/content/dam/copapwp-pagov/en/osfc/documents/certification-document-library/1010%20firefighter%202%20candidate%20handbook.pdf" },
+  },
+  acsmcpt: {
+    answer:
+      "The ACSM Certified Personal Trainer (ACSM-CPT) exam has 135 multiple-choice items, of which 120 are scored and 15 are unscored pretest items, with 150 minutes of seat time. ACSM reports a scaled score from 200 to 800, and the passing standard is 550.",
+    rows: [
+      { label: "Questions", value: "135 (120 scored, 15 pretest)" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Pass mark", value: "Scaled score of 550 (200 to 800 scale)" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctoring" },
+    ],
+    basedOn: "the ACSM-CPT exam content outline (effective July 10, 2025), the ACSM Candidate Handbook and ACSM's certification FAQs, checked December 2026",
+    source: { name: "ACSM: Certified Personal Trainer exam content outline", url: "https://acsm.org/acsm-certified-personal-trainer-exam-content-outline" },
+  },
+  auasbestos: {
+    answer:
+      "The Course in Asbestos Awareness (now 11084NAT, earlier 10314NAT and 10675NAT) is a short nationally accredited course owned by WorkSafe ACT. The Canberra Institute of Technology runs it as four hours face to face. It is competency-based: the RTO's trainer assesses you, and no national question count or pass mark is published. The ACT requires it for declared trades; elsewhere the model WHS Regulations require training for workers who may do asbestos-related work.",
+    rows: [
+      { label: "Course code", value: "11084NAT (replaced 10675NAT and 10314NAT)" },
+      { label: "Length", value: "About 4 hours face to face (CIT)" },
+      { label: "Assessment", value: "Competency-based, set by the RTO" },
+      { label: "Evidence", value: "Statement of attainment" },
+    ],
+    basedOn: "WorkSafe ACT asbestos awareness training page, CIT course SA-TS90 and the Safe Work Australia asbestos codes of practice, checked December 2026",
+    source: { name: "WorkSafe ACT: asbestos awareness training", url: "https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/dangerous-goods-and-hazardous-substances/asbestos/asbestos-awareness-training" },
+  },
+  ukefaw: {
+    answer:
+      "Emergency First Aid at Work (EFAW) is the one-day workplace first aid course set out in HSE's guidance L74, usually certified as the Level 3 Award in Emergency First Aid at Work. HSE says EFAW courses involve at least six hours of training over a minimum of one day, and the certificate lasts three years. Candidates pass observed practical tasks and a short multiple-choice theory paper set by their awarding body.",
+    rows: [
+      { label: "Course length", value: "At least 6 hours, minimum of 1 day" },
+      { label: "Assessment", value: "Observed practical tasks plus a multiple-choice theory paper" },
+      { label: "Theory paper", value: "Set by each awarding body (for example 16 questions, 75% to pass)" },
+      { label: "Certificate", value: "Valid for 3 years" },
+    ],
+    basedOn: "HSE's first aid training page and L74 guidance, and a published Level 3 EFAW qualification specification, checked December 2026",
+    source: { name: "HSE: First aid training and qualifications", url: "https://www.hse.gov.uk/firstaid/first-aid-training.htm" },
+  },
+  ukpts: {
+    answer:
+      "Personal Track Safety (PTS) is the Network Rail competence that anyone needs before going on or near the line on Network Rail managed infrastructure, recorded on their Sentinel card. The course is an eLearning module followed by a one-day practical day, and Network Rail Training lists written and practical assessments. Network Rail does not publish a question count or pass mark for the written part.",
+    rows: [
+      { label: "Course", value: "PTS eLearning, then a one-day practical day" },
+      { label: "Assessment", value: "Written and practical" },
+      { label: "Handbook", value: "RT3170 Guide to Personal Track Safety" },
+      { label: "Recorded on", value: "Sentinel card" },
+    ],
+    basedOn: "Network Rail Training's track safety course catalogue and the RT3170 Guide to Personal Track Safety, checked December 2026",
+    source: { name: "Network Rail Training: track safety courses", url: "https://www.networkrail-training.co.uk/courses/track-safety/lookout/?p=13" },
+  },
+  ccsp: {
+    answer:
+      "The CCSP (Certified Cloud Security Professional) is ISC2's cloud security certification. On the outline effective August 1, 2026, the exam has 100 to 150 items, multiple choice and advanced item types, in 3 hours, and you need 700 out of 1000 points to pass. It covers six domains, led by Cloud Data Security at 20%.",
+    rows: [
+      { label: "Questions", value: "100 to 150 items, multiple choice and advanced types" },
+      { label: "Time", value: "3 hours" },
+      { label: "Pass mark", value: "700 out of 1000 points" },
+      { label: "Domains", value: "6, weighted 13% to 20%" },
+    ],
+    basedOn: "the ISC2 CCSP Certification Exam Outline effective August 1, 2026, checked December 2026",
+    source: { name: "ISC2: CCSP Certification Exam Outline", url: "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline" },
+  },
+  awssoa: {
+    answer:
+      "The AWS Certified CloudOps Engineer - Associate exam (SOA-C03) is the operations certification that replaced the SysOps Administrator - Associate name. It has 65 multiple-choice and multiple-response questions in 130 minutes, of which 50 are scored and 15 are unscored. Scores run from 100 to 1,000 and you need 720 to pass.",
+    rows: [
+      { label: "Questions", value: "65 (50 scored, 15 unscored), multiple choice or multiple response" },
+      { label: "Time", value: "130 minutes" },
+      { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
+      { label: "Delivery", value: "Pearson VUE test center or online proctored" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS SOA-C03 exam guide (version 1.2, October 2026) and the AWS certification page, checked December 2026",
+    source: { name: "AWS: AWS Certified CloudOps Engineer - Associate", url: "https://aws.amazon.com/certification/certified-cloudops-engineer-associate" },
+  },
   nalacp: {
     answer:
       "The NALA Certified Paralegal (CP) Exam has two parts taken in order: a Knowledge Exam and a Skills Exam. The Knowledge Exam has 120 multiple-choice questions (100 scored and 20 unscored pretest questions) across ten areas of law and three hours to finish, taken on demand at Prometric centers or online. NALA sets the passing score by the Angoff method and reports results as pass or fail without publishing the cut score. Candidates who pass go on to the Skills Exam, a two-hour written assignment.",
@@ -4501,6 +4633,22 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     ],
     basedOn: "the AWS Certified Developer - Associate (DVA-C03) exam guide and the AWS certification page, checked November 2026",
     source: { name: "AWS: DVA-C03 exam guide", url: "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html" },
+  },
+  awssap: {
+    answer:
+      "The AWS Certified Solutions Architect - Professional exam (SAP-C03, in use since November 17, 2026) has 75 questions in 180 minutes, 65 of them scored, as multiple choice and multiple response. It is scored 100 to 1000 and 750 passes. It covers Architecture Design and Implementation Built for the Cloud 25%, Security, Compliance, and Governance 25%, Cost-Optimized Architecture Design 15%, Resilience, Migration, and Business Continuity 15%, and Operational Excellence and Automation 20%.",
+    rows: [
+      { label: "Exam code", value: "SAP-C03 (replaced SAP-C02 on November 17, 2026)" },
+      { label: "Questions", value: "75 (65 scored)" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Passing score", value: "750 on a 100 to 1000 scale" },
+      { label: "Fee", value: "300 USD" },
+      { label: "Languages", value: "English, Japanese, Korean, Portuguese (Brazil), Simplified Chinese, Spanish (Latin America)" },
+      { label: "Given by", value: "AWS, at Pearson VUE or online" },
+      { label: "Valid for", value: "3 years" },
+    ],
+    basedOn: "the AWS SAP-C03 exam guide and the AWS certification page, checked December 2026",
+    source: { name: "AWS: SAP-C03 exam guide", url: "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html" },
   },
   awssaa: {
     answer:

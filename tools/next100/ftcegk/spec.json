@@ -1,0 +1,162 @@
+{
+  "id": "ftcegk",
+  "stateCode": "FTCEGK",
+  "idBase": "auto",
+  "slug": "/ftce-general-knowledge",
+  "landingPath": "/ftce-general-knowledge-practice-test",
+  "bankFile": "data/ftce-general-knowledge-questions.json",
+  "sourcesDir": "tools/next100/ftcegk",
+  "name": "FTCE General Knowledge Practice Test",
+  "shortName": "FTCE General Knowledge",
+  "examLabel": "FTCE General Knowledge Test",
+  "fullName": "Florida Teacher Certification Examinations General Knowledge Test (082)",
+  "questionIdPrefix": "FTCEGK-",
+  "icon": "graduation",
+  "passPct": 70,
+  "blueprintComment": "FTCE General Knowledge Competencies and Skills, redeveloped edition (fl.nesinc.com FL_SG_obj_GK_redev.htm, checked 2026-12-06; competencies revised by the State Board 2022-10-19, passing scores effective 2025-01-01). Multiple-choice subtests only: English Language Skills about 30 (language structure 33%, vocabulary application 33%, conventions 34%), Reading about 30 (key ideas and details 40%, text structure and meaning 25%, integrating information 35%), Mathematics about 35 (number sense 25%, geometry and measurement 25%, algebra and the coordinate plane 30%, probability and statistics 20%). Raw shares of 95: 9.9, 9.9, 10.2, 12, 7.5, 10.5, 8.75, 8.75, 10.5, 7. Scaled to 50 by largest remainder: 5, 5, 5, 6, 4, 6, 5, 5, 5, 4 (the last tie at .53 went to Reading integrating over Math algebra). The essay subtest is not modelled. Pass is a scaled 200 per subtest with no published raw percent, so 70% is a readiness line.",
+  "categories": [
+    { "key": "ftceLanguageStructure", "label": "ELS: Language Structure", "perTest": 5, "segment": "LST" },
+    { "key": "ftceVocabulary", "label": "ELS: Vocabulary Application", "perTest": 5, "segment": "VOC" },
+    { "key": "ftceConventions", "label": "ELS: Standard English Conventions", "perTest": 5, "segment": "CNV" },
+    { "key": "ftceKeyIdeas", "label": "Reading: Key Ideas & Details", "perTest": 6, "segment": "RKI" },
+    { "key": "ftceTextStructure", "label": "Reading: Text Structure & Meaning", "perTest": 4, "segment": "RTS" },
+    { "key": "ftceIntegrating", "label": "Reading: Integrating Information & Ideas", "perTest": 6, "segment": "RII" },
+    { "key": "ftceNumberSense", "label": "Math: Number Sense & Operations", "perTest": 5, "segment": "NUM" },
+    { "key": "ftceGeometry", "label": "Math: Geometry & Measurement", "perTest": 5, "segment": "GEO" },
+    { "key": "ftceAlgebra", "label": "Math: Algebra & the Coordinate Plane", "perTest": 5, "segment": "ALG" },
+    { "key": "ftceStatistics", "label": "Math: Probability, Statistics & Data", "perTest": 4, "segment": "STA" }
+  ],
+  "trainingSets": [
+    { "name": "English Language Skills", "categories": ["ftceLanguageStructure", "ftceVocabulary", "ftceConventions"] },
+    { "name": "Reading: Key Ideas & Structure", "categories": ["ftceKeyIdeas", "ftceTextStructure"] },
+    { "name": "Number Sense & Geometry", "categories": ["ftceNumberSense", "ftceGeometry"] },
+    { "name": "Algebra, Probability & Statistics", "categories": ["ftceAlgebra", "ftceStatistics"] },
+    { "name": "Reading: Evaluating Arguments", "categories": ["ftceIntegrating"] }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FTCE General Knowledge progress and track every question you miss",
+    "trainingSub": "Five sets that follow the competencies of the three multiple-choice subtests: English Language Skills, Reading and Mathematics. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the GK subtests' proportions, 70% readiness line",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with English Language Skills.",
+      "Master each subtest's topics, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your General Knowledge subtests."
+    ],
+    "sourceLine": "Based on the FTCE General Knowledge Competencies and Skills for the English Language Skills, Reading and Mathematics subtests. Original questions; the essay subtest is not covered."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 38,
+    "saturation": 80,
+    "lightness": 12,
+    "comment": "FTCE General Knowledge theme (Florida): deep orange-grove amber"
+  },
+  "mascot": "praxis",
+  "catalog": {
+    "blurb": "Practice for the FTCE General Knowledge Test (082), Florida's basic skills exam for teacher certification: English Language Skills (sentence structure, word usage, grammar and punctuation), Reading (key ideas, text structure, evaluating arguments) and Mathematics (number sense, geometry and measurement, algebra, probability and statistics), weighted like the three multiple-choice subtests.",
+    "org": "Florida Department of Education · FTCE General Knowledge Competencies and Skills",
+    "group": "US teacher certification exams",
+    "aliases": "ftce gk ftce general knowledge florida general knowledge test florida teacher certification exam ftce 082 gk test florida teacher test general knowledge math subtest english language skills subtest ftce reading subtest florida teaching certificate basic skills",
+    "searchCases": [
+      ["ftce general knowledge", "US"],
+      ["ftce gk", "US"],
+      ["florida general knowledge test", "US"]
+    ],
+    "related": ["praxis5001", "texesppr", "cbest"]
+  },
+  "teacherLed": "a Florida educator preparation program",
+  "facts": {
+    "answer": "The FTCE General Knowledge Test (082) is one of the Florida Teacher Certification Examinations. It has four subtests: an essay and three multiple-choice subtests, English Language Skills (about 30 questions in 40 minutes), Reading (about 30 questions in 55 minutes) and Mathematics (about 35 questions in 1 hour 40 minutes, with an on-screen four-function calculator and a reference sheet). Each multiple-choice subtest is passed with a scaled score of at least 200, and all four subtests must be passed.",
+    "rows": [
+      { "label": "Subtests", "value": "Essay, English Language Skills, Reading, Mathematics" },
+      { "label": "Questions", "value": "About 30 ELS, 30 Reading, 35 Mathematics, plus 1 essay" },
+      { "label": "Time", "value": "40 min ELS, 55 min Reading, 1 h 40 min Mathematics, 50 min essay" },
+      { "label": "Passing score", "value": "Scaled 200 on each multiple-choice subtest" }
+    ],
+    "basedOn": "the FTCE General Knowledge test page and the redeveloped Competencies and Skills on the Florida FTCE/FELE site, checked December 2026",
+    "source": {
+      "name": "FTCE/FELE: General Knowledge Test (GK) (082)",
+      "url": "https://www.fl.nesinc.com/testPage.asp?test=GK"
+    }
+  },
+  "landing": {
+    "title": "Free FTCE General Knowledge Practice Test 2026 - GK Math, Reading & ELS",
+    "metaDescription": "FTCE General Knowledge practice: 200 original questions for the English Language Skills, Reading and Math subtests, weighted like the real GK. Start free.",
+    "description": "Practice for the FTCE General Knowledge Test (082) for Florida teacher certification: 200 original questions across the competencies of the three multiple-choice subtests, from modifiers, parallel structure, word usage, agreement and punctuation to central ideas, author's purpose and evaluating arguments, and from percents and simple interest to geometry, slope, functions and probability. Four 50-question tests in the subtests' proportions with an explanation on every question.",
+    "keywords": "FTCE General Knowledge practice test, FTCE GK practice test, FTCE GK math practice, FTCE reading subtest practice, FTCE English Language Skills practice, Florida General Knowledge test 2026, FTCE 082 practice questions",
+    "currency": "USD",
+    "subtitle": "200 General Knowledge questions for the ELS, Reading and Math subtests. Free to start, no account needed.",
+    "featureList": [
+      "200 FTCE General Knowledge practice questions",
+      "4 practice tests of 50 questions with a 70% readiness line",
+      "Tests weighted like the ELS, Reading and Math competencies",
+      "5 training sets by subtest and topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from English Language Skills to Reading: Evaluating Arguments. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix the three multiple-choice subtests in their real proportions, with an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the FTCE General Knowledge Competencies",
+    "blueprintIntro": "The FTCE guide gives the approximate share of each subtest's questions for every competency. The practice tests here keep those shares across the English Language Skills, Reading and Mathematics subtests, scaled to 50 questions. Algebra carries the most weight in Mathematics and key ideas and details the most in Reading.",
+    "contentAreas": [
+      { "name": "ELS: Knowledge of language structure", "weight": "33% of ELS" },
+      { "name": "ELS: Knowledge of vocabulary application", "weight": "33% of ELS" },
+      { "name": "ELS: Knowledge of standard English conventions", "weight": "34% of ELS" },
+      { "name": "Reading: Knowledge of key ideas and details", "weight": "40% of Reading" },
+      { "name": "Reading: Knowledge of text structure and meaning", "weight": "25% of Reading" },
+      { "name": "Reading: Knowledge of integrating information and ideas", "weight": "35% of Reading" },
+      { "name": "Math: Number sense, concepts and operations", "weight": "25% of Math" },
+      { "name": "Math: Geometry and measurement", "weight": "25% of Math" },
+      { "name": "Math: Algebraic thinking and the coordinate plane", "weight": "30% of Math" },
+      { "name": "Math: Probability, statistics and data interpretation", "weight": "20% of Math" }
+    ],
+    "studyHeading": "How to Pass the FTCE General Knowledge Test",
+    "studyTips": [
+      {
+        "title": "Know the grammar rules behind the errors",
+        "body": "English Language Skills questions ask you to spot and fix errors. Learn the rules that decide them: dangling and misplaced modifiers, parallel structure, subject-verb agreement with or, nor and each, pronoun case, comma splices and fragments, and commonly confused words such as affect and effect."
+      },
+      {
+        "title": "Read for evidence, not memory",
+        "body": "Every Reading question is about a passage. Answer from what the text says or clearly supports, and watch for choices that reuse the passage's words with a different meaning or that go beyond the evidence. Learn the common reasoning flaws, such as hasty generalization and post hoc."
+      },
+      {
+        "title": "Use the calculator and reference sheet well",
+        "body": "Mathematics gives you an on-screen four-function calculator and a reference sheet, so the work is setting problems up: percent change, simple interest, scale and unit conversions, slope and intercepts, and probability from tables. Practise writing the equation before you calculate."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, then drill the questions you missed and retrain your weakest subtest. You can register for one subtest at a time."
+      }
+    ],
+    "faqHeading": "FTCE General Knowledge Test Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is on the FTCE General Knowledge Test?",
+        "a": "The General Knowledge Test (082) has four subtests: an Essay (one essay in 50 minutes), English Language Skills (about 30 multiple-choice questions in 40 minutes), Reading (about 30 passage-based questions in 55 minutes) and Mathematics (about 35 questions in 1 hour 40 minutes). You must pass all four. This practice test covers the three multiple-choice subtests."
+      },
+      {
+        "q": "What score do I need to pass the FTCE General Knowledge Test?",
+        "a": "Each multiple-choice subtest is passed with a scaled score of at least 200, under passing scores that took effect on January 1, 2025. The FTCE does not publish a raw percentage that equals 200, so the 70% line on these practice tests is a readiness target, not the official cut score."
+      },
+      {
+        "q": "Can I use a calculator on the GK Math subtest?",
+        "a": "Yes. An on-screen four-function calculator is provided, and you may not bring your own. A mathematics reference sheet is also provided during the test."
+      },
+      {
+        "q": "Do I have to take the General Knowledge Test?",
+        "a": "Passing the GK is one way to show mastery of general knowledge for Florida educator certification. Florida law also allows other routes, including qualifying GRE, SAT, ACT or Classic Learning Test scores, a standard teaching certificate from another state, and some degrees and teaching experience. Check the Florida Department of Education's General Knowledge page for the current options before you register."
+      },
+      {
+        "q": "Are these the real FTCE questions?",
+        "a": "No. Every question here is written by Tigertest from the published FTCE General Knowledge Competencies and Skills, so it covers the same skills without copying the test or its sample questions. Tigertest is not affiliated with the Florida Department of Education or Pearson. Real Reading items use longer passages than the short excerpts here."
+      }
+    ],
+    "ctaHeading": "Ready to Pass the FTCE General Knowledge Test?",
+    "ctaText": "Start for free. No account required. 200 questions across all three multiple-choice subtests.",
+    "teachClass": "an FTCE General Knowledge prep class",
+    "teachWhat": "competencies"
+  }
+}

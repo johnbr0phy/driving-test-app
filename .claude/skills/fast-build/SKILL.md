@@ -1,6 +1,6 @@
 ---
 name: fast-build
-description: Leaner, script-heavy way to build Tigertest v1 practice tests. Builders get a short card instead of the full briefs, write a spec plus question files, check every category as they go; reviews run on Fable and Sonnet; a scaffolder script does all app wiring. The default way to build tests since 2026-12-03: use it when John says "fast build", "/fast-build", "build tests", "build the next N" or "start the builds". Fall back to /build-tests only for v2 exams, translated banks or anything tools/fastbuild/README.md lists as not covered.
+description: Leaner, script-heavy way to build Tigertest v1 practice tests. Builders research first and write a fact sheet that a fresh reader gates, then write questions only from approved facts; an options-only gate with confirmed cues and one blind review follow; a scaffolder script does all app wiring. The default way to build tests since 2026-12-03: use it when John says "fast build", "/fast-build", "build tests", "build the next N" or "start the builds". Fall back to /build-tests only for v2 exams, translated banks or anything tools/fastbuild/README.md lists as not covered.
 ---
 
 # Fast build
@@ -8,10 +8,18 @@ description: Leaner, script-heavy way to build Tigertest v1 practice tests. Buil
 A sibling of `/build-tests` with the same quality bar and fewer tokens. Nothing in the original
 flow changes; the two can be used side by side. Fast build is the default (John, 2026-12-03). v1 exams only: a pick that needs v2 or a translated bank goes to `/build-tests`.
 
+The whole flow, its gates and why each step exists: `tools/fastbuild/WORKFLOW.md`. Read it
+before running or changing the pipeline.
+
 What is different:
+- **Facts first** (Dec 2026). Research ends in a fact sheet (`facts.py`), a fresh reader cuts
+  facts that are common sense, trivia, planner-level, single-study or unstable, and every
+  question is written from an approved fact (`check_bank.py --require-facts`).
+- **Options-only gate before the blind review**, with every surface flag confirmed by a second
+  reader; the blind review runs once, on the final bank.
 - Builders read `tools/fastbuild/BUILDER.md` (about 6 KB) instead of the exam-bank skill,
   wiring.md and `tools/next100/BRIEF.md` (about 130 KB).
-- Builders write `spec.json` and `q_<segment>.py` files only. `tools/fastbuild/build_bank.py`
+- Builders write `sources.md`, `facts.py`, `spec.json` and `q_<segment>.py` files only. `tools/fastbuild/build_bank.py`
   makes the bank (no per-exam build.py), `tools/fastbuild/check_bank.py` runs every check with
   quiet output, per category while writing.
 - Models follow `/build-tests` (John, 2026-11-27): builders, fixers, integration and the blind
@@ -31,15 +39,31 @@ What is different:
 2. **Branch.** `git fetch origin` and branch from `origin/main` as `claude/fast-build-<date>`
    (or the session's assigned branch).
 3. **Workflow.** Run the saved workflow `fast-build-tests` with
-   `args: {ids: [...], branch: "<branch>"}`. Builders run in parallel, then review, fix and a
-   single integration agent that scaffolds, screenshots, commits and pushes.
+   `args: {ids: [...], branch: "<branch>", repo: "<checkout path>"}`. Per exam: research and
+   fact sheet, fact gate, write, options-only gate, blind review. Then one integration agent
+   wires only the exams that passed every gate (no screenshots: the try card replaces them),
+   and a Learn step turns new kinds of fault into rules. A deferred exam keeps its research.
 4. **PR.** As `/build-tests` step 4: one PR "N new tests: A, B, C" with the same table, the review
    findings, what is not modelled, failed ids with reasons. New tests wait for John.
 5. **Sheet and report.** As `/build-tests` steps 5 and 6.
 
-Without the Workflow tool, do the same by hand: one Agent per pick with the prompt in
-`buildPrompt()` of `.claude/workflows/fast-build-tests.js`, then the review and fix prompts from
-the same file, then the integration steps yourself.
+Without the Workflow tool, do the same by hand, in the same order and with the same models: for
+each pick, the research, fact gate, write, options-only (read, confirm, score, fix) and blind
+prompts from `.claude/workflows/fast-build-tests.js`, then the integration and Learn steps
+yourself. Keep the order: never write questions before the fact gate passes, never run the blind
+review before the options-only gate passes, and never integrate an exam that has not passed
+both (tools/fastbuild/WORKFLOW.md, "Running it by hand").
+
+## Learn from every review (John, 2026-12-04)
+
+Every time a reviewer catches something, change the first pass so the next build does not make the
+same mistake. Before opening the PR, read the review findings across the run and, for each kind of
+fault that came up (not each item), add or sharpen a rule in `tools/fastbuild/BUILDER.md` and, when
+the fix is a step rather than a rule, in `.claude/workflows/fast-build-tests.js`. Date each new
+rule and name the exams that hit it. Commit these changes in the same PR as the tests, and list
+them under "Pipeline changes" in the PR body. A fix pass is not done until a fresh options-only
+reader passes the bank: the workflow re-checks after the fix and runs a replace pass if it still
+fails.
 
 ## Scaffolder by itself
 

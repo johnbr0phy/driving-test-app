@@ -129,6 +129,17 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  faaamp: "US",
+  ukaat3: "UK",
+  fnp: "US",
+  ai200: "GLOBAL",
+  ffii: "US",
+  acsmcpt: "US",
+  auasbestos: "AU",
+  ukefaw: "UK",
+  ukpts: "UK",
+  ccsp: "GLOBAL",
+  awssoa: "GLOBAL",
   nalacp: "US",
   faafoi: "US",
   cpp: "US",
@@ -240,13 +251,24 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   sbiclerk: "IN", sbipo: "IN", ibpsrrb: "IN", biharpolice: "IN", rajpolice: "IN", delhipolice: "IN", mppolice: "IN", jkssbja: "IN", tgsi: "IN",
   upscse: "IN", nda: "IN", agniveer: "IN", agniveervayu: "IN", rrbalp: "IN", inrrn: "IN", rpfconst: "IN", ssccpo: "IN",
   neet: "IN", jeemain: "IN", cuet: "IN", mhtcet: "IN", kcet: "IN", ugcnet: "IN", reet: "IN", uptet: "IN", aissee: "IN", iimcat: "IN",
-  aplus: "GLOBAL", secplus: "GLOBAL", aws: "GLOBAL", awssaa: "GLOBAL", awsaif: "GLOBAL", awsdva: "GLOBAL", snowpro: "GLOBAL", az900: "GLOBAL", az104: "GLOBAL", dp900: "GLOBAL", techplus: "GLOBAL", serverplus: "GLOBAL", projectplus: "GLOBAL", cism: "GLOBAL", crisc: "GLOBAL", ccst: "GLOBAL", dataplus: "GLOBAL", cloudplus: "GLOBAL", sc900: "GLOBAL", sc200: "GLOBAL", ccna: "GLOBAL", ccnpencor: "GLOBAL", pmp: "GLOBAL", gulfrn: "GLOBAL", aedhapharm: "GLOBAL", gulfmd: "GLOBAL", ai901: "GLOBAL", pl900: "GLOBAL", jncia: "GLOBAL",
+  aplus: "GLOBAL", secplus: "GLOBAL", aws: "GLOBAL", awssaa: "GLOBAL", awssap: "GLOBAL", awsaif: "GLOBAL", awsdva: "GLOBAL", snowpro: "GLOBAL", az900: "GLOBAL", az104: "GLOBAL", dp900: "GLOBAL", techplus: "GLOBAL", serverplus: "GLOBAL", projectplus: "GLOBAL", cism: "GLOBAL", crisc: "GLOBAL", ccst: "GLOBAL", dataplus: "GLOBAL", cloudplus: "GLOBAL", sc900: "GLOBAL", sc200: "GLOBAL", ccna: "GLOBAL", ccnpencor: "GLOBAL", pmp: "GLOBAL", gulfrn: "GLOBAL", aedhapharm: "GLOBAL", gulfmd: "GLOBAL", ai901: "GLOBAL", pl900: "GLOBAL", jncia: "GLOBAL",
   netplus: "GLOBAL", linuxplus: "GLOBAL", cysa: "GLOBAL", pentestplus: "GLOBAL", pmiacp: "GLOBAL", safe: "GLOBAL", securityx: "GLOBAL", servicenowcsa: "GLOBAL", sscp: "GLOBAL", fortinse: "GLOBAL", cissp: "GLOBAL", gcdl: "GLOBAL", gcppca: "GLOBAL", gcppde: "GLOBAL", gre: "GLOBAL", gmat: "GLOBAL", qudurat: "SA", ieltsread: "GLOBAL", toeflread: "GLOBAL", toeicread: "GLOBAL", itil: "GLOBAL", istqb: "GLOBAL", prince2: "GLOBAL", psm: "GLOBAL", pspo: "GLOBAL", capm: "GLOBAL", ceh: "GLOBAL", isc2cc: "GLOBAL", cobit: "GLOBAL",
   ccaf: "GLOBAL", sfadmin: "GLOBAL", sfpd1: "GLOBAL", sfappbuilder: "GLOBAL", cfal1: "GLOBAL", frm1: "GLOBAL", accafa: "GLOBAL", cisa: "GLOBAL", fortigate: "GLOBAL", fmgadmin: "GLOBAL", cssgb: "GLOBAL", cssyb: "GLOBAL", genaileader: "GLOBAL", kcna: "GLOBAL",
 };
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "faaamp",
+  "ukaat3",
+  "fnp",
+  "ai200",
+  "ffii",
+  "acsmcpt",
+  "auasbestos",
+  "ukefaw",
+  "ukpts",
+  "ccsp",
+  "awssoa",
   "nalacp",
   "faafoi",
   "cpp",

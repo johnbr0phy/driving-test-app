@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { FieldValue } from "firebase-admin/firestore";
 import { getAdminDb } from "@/lib/firebase-admin";
-import { requireClassOwner } from "@/lib/server/classAuth";
+import { requireClassOwner, requireClassTeacher } from "@/lib/server/classAuth";
 import { classExamNameById, cleanName, isClassCode, normalizeClassCode, type ClassPublicInfo } from "@/lib/classes";
 
 // What the join page shows: the class, its exam and its teacher. Public.
@@ -23,14 +23,14 @@ export async function GET(_request: NextRequest, { params }: { params: Promise<{
   return NextResponse.json(info);
 }
 
-// Edit a class's details (its teacher or a site admin): any of name,
+// Edit a class's details (its owner, a co-teacher or a site admin): any of name,
 // teacherName and school, for a teacher who got one wrong when making it.
 // Class quizzes carry copies of the class and teacher names for their gate,
 // so those change too. The exam is fixed: progress is stored against it.
 export async function PATCH(request: NextRequest, { params }: { params: Promise<{ code: string }> }) {
   const code = normalizeClassCode((await params).code);
   if (!isClassCode(code)) return NextResponse.json({ error: "No such class" }, { status: 404 });
-  const owner = await requireClassOwner(request, code);
+  const owner = await requireClassTeacher(request, code);
   if (!owner.ok) return owner.response;
 
   const body = await request.json().catch(() => ({}));
@@ -63,7 +63,7 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
   return NextResponse.json(update);
 }
 
-// Delete a class (its teacher or a site admin): the class doc and every
+// Delete a class (its owner or a site admin; never a co-teacher): the class doc and every
 // student's member doc. Quizzes set to "My class" become "Only me", so they
 // are kept for the teacher but nobody else can open them. Students' browsers
 // hear 410 on their next progress report and drop the membership.
@@ -87,6 +87,8 @@ export async function DELETE(request: NextRequest, { params }: { params: Promise
     }
     await batch.commit();
   }
+  const invites = await db.collection("classInvites").where("code", "==", code).get();
+  for (const i of invites.docs) await i.ref.delete();
   await db.recursiveDelete(db.collection("classes").doc(code));
   return NextResponse.json({ ok: true, quizzesMadePrivate: quizzes.size });
 }

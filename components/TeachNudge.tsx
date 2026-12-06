@@ -17,6 +17,15 @@ import { trackTeachNudge } from "@/lib/teachTracking";
 
 // Families by id; state versions count as their family (variantOf).
 const TEACHER_LED = new Set([
+  "faaamp",
+  "ukaat3",
+  "fnp",
+  "ai200",
+  "ffii",
+  "acsmcpt",
+  "auasbestos",
+  "ukefaw",
+  "ukpts",
   "nalacp",
   "faafoi",
   "cpp",
@@ -158,7 +167,7 @@ const TEACHER_LED = new Set([
   "aedhapharm",
   "gulfmd",
   // High school, military and college classes
-  "ged", "hiset", "tabe", "cbest", "sat", "act", "asvab", "afoqt", "secplus", "securityx", "servicenowcsa", "sscp", "aplus", "aws", "awssaa", "awsaif", "awsdva", "snowpro", "az900", "ai901", "pl900", "ccna", "jncia", "pmp", "gcsemaths", "osslt", "naplan", "nswsel",
+  "ged", "hiset", "tabe", "cbest", "sat", "act", "asvab", "afoqt", "secplus", "securityx", "servicenowcsa", "sscp", "aplus", "aws", "awssaa", "awssap", "awsaif", "awsdva", "snowpro", "az900", "ai901", "pl900", "ccna", "jncia", "pmp", "gcsemaths", "osslt", "naplan", "nswsel",
   "gcsehigher", "gcsescience", "gcsecs", "fsmaths",
   "eqao9", "staareng1",
   "naplan7", "vicsel", "hscmaths",

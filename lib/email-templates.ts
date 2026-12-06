@@ -14,6 +14,8 @@ import type { TigerExpression } from "@/lib/tigerAssets";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 import { reportReplyCopy } from "@/lib/reportReplyCopy";
 import { tigerTimeEmailCopy } from "@/lib/tigerTimeEmailCopy";
+import { giftOccasion, giftTigerEmailPath } from "@/lib/giftOccasions";
+import { GIFT_PITCH, GIFT_UNLOCKS } from "@/lib/gift";
 
 interface ShellOptions {
   /** <title>, used by some clients as the preview label. */
@@ -38,6 +40,8 @@ interface ShellOptions {
   privacyLabel?: string;
   /** Full-width image across the top of the card, in place of the tiger and label. */
   banner?: { src: string; alt: string; width: number; height: number };
+  /** A one-off tiger (absolute URL) in place of the exam tiger, shown at 120px. */
+  tiger?: { src: string; alt: string };
 }
 
 /** Body paragraph in house style. */
@@ -75,10 +79,11 @@ export function signoff(lead = "Good luck,"): string {
 
 function emailShell({
   title, preheader, heading, body, voice, expression = 3,
-  eyebrow = "YOUR NEXT STUDY STEP", unsubscribe = true, lang = "en", footerNote, privacyLabel = "Privacy Policy", banner,
+  eyebrow = "YOUR NEXT STUDY STEP", unsubscribe = true, lang = "en", footerNote, privacyLabel = "Privacy Policy", banner, tiger,
 }: ShellOptions): string {
   const brand = emailBrand(voice?.id, expression);
-  const label = brand.known && voice ? `TIGERTEST · ${esc(voice.shortName.toUpperCase())} PRACTICE` : "TIGERTEST";
+  // A gift tiger means a gift email, not one about the reader's own test.
+  const label = tiger ? "Tigertest.io" : brand.known && voice ? `TIGERTEST · ${esc(voice.shortName.toUpperCase())} PRACTICE` : "TIGERTEST";
   const footerLinks = unsubscribe
     ? `<a href="https://www.tigertest.io/unsubscribe?token={{unsubscribeToken}}" style="color: #64777b;">Unsubscribe</a> · <a href="https://www.tigertest.io/privacy" style="color: #64777b;">Privacy Policy</a>`
     : `<a href="https://www.tigertest.io/privacy" style="color: #64777b;">${esc(privacyLabel)}</a>`;
@@ -100,7 +105,9 @@ ${banner
 <img src="${banner.src}" width="${banner.width}" height="${banner.height}" alt="${esc(banner.alt)}" style="width: 100%; max-width: ${banner.width}px; height: auto; display: block; border: 0;">
 </td></tr>`
   : `<tr><td align="center" style="padding: 28px 28px 12px;">
-<img src="${brand.tiger}" width="100" height="100" alt="${brand.known && voice ? esc(voice.shortName) + ' practice tiger' : 'Tigertest tiger'}" style="width: 100px; height: 100px; display: block; border: 0;">
+${tiger
+  ? `<img src="${tiger.src}" width="120" height="120" alt="${esc(tiger.alt)}" style="width: 120px; height: 120px; display: block; border: 0;">`
+  : `<img src="${brand.tiger}" width="100" height="100" alt="${brand.known && voice ? esc(voice.shortName) + ' practice tiger' : 'Tigertest tiger'}" style="width: 100px; height: 100px; display: block; border: 0;">`}
 <p style="font-size: 12px; letter-spacing: 2px; font-weight: 700; color: ${brand.accent}; margin: 13px 0 0;">${label}</p>
 </td></tr>`}
 <tr><td class="email-body" style="padding: 25px 32px 30px;">
@@ -727,6 +734,184 @@ export function checkoutRecoveryEmail(v: EmailVoice, recoveryUrl: string): strin
       cta(esc(recoveryUrl), "Finish checking out"),
       p("If something went wrong at checkout, just reply and tell me. It comes straight to me."),
       signoff("Thanks,"),
+    ].join("\n"),
+  });
+}
+
+// ── Co-teacher invite (app/api/classes/[code]/teachers) ─────────────────────
+// A class owner invited this address to co-teach. Transactional: no unsubscribe link.
+
+export interface ClassInviteContent {
+  inviterName: string;
+  className: string;
+  examName: string;
+  school: string;
+  /** https://www.tigertest.io/teach/invite/<token> */
+  url: string;
+}
+
+export function classInviteSubject(c: Pick<ClassInviteContent, "inviterName" | "className">): string {
+  return `${c.inviterName} invited you to co-teach ${c.className} on Tigertest`;
+}
+
+export function classInviteEmail(c: ClassInviteContent): string {
+  const where = [c.examName, c.school].filter(Boolean).map(esc).join(", ");
+  return emailShell({
+    eyebrow: "CO-TEACHER INVITE",
+    title: classInviteSubject(c),
+    preheader: `See who practiced, their scores and what the class keeps missing.`,
+    heading: `Co-teach ${esc(c.className)}`,
+    unsubscribe: false,
+    body: [
+      p(`${esc(c.inviterName)} added you as a co-teacher of <strong style="font-weight: 700;">${esc(c.className)}</strong>${where ? ` (${where})` : ""} on Tigertest.`),
+      p(`As a co-teacher you see the class page: who practiced, their practice test scores, the topics the class is weakest on and every question they missed. It's free.`),
+      cta(`${c.url}?${utm("class_invite")}`, "Join as co-teacher"),
+      p(`The link works once and expires in 14 days. If you weren't expecting this, you can ignore it.`),
+      signoff("Thanks,"),
+    ].join("\n"),
+  });
+}
+
+// ── Gift Premium (lib/gift.ts, lib/server/gifts.ts) ─────────────────────────
+// Service mail about a gift someone paid for: no unsubscribe link. Buyer text
+// (names, the note) is escaped; the note keeps its line breaks.
+
+export interface GiftEmailContent {
+  /** lib/giftOccasions.ts id, or null. */
+  occasion?: string | null;
+  fromName: string;
+  recipientName: string;
+  recipientEmail: string;
+  message: string;
+  /** https://www.tigertest.io/g#K7QM-9XPD-RT3W */
+  claimUrl: string;
+  /** The bare code, K7QM9XPDRT3W. */
+  code: string;
+  /** "Thursday, December 25", or null when it goes out now. */
+  sendDateLabel: string | null;
+}
+
+const giftCodeLabel = (code: string) => esc(code.match(/.{1,4}/g)?.join("-") ?? code);
+
+function giftNote(c: Pick<GiftEmailContent, "message" | "fromName">): string {
+  if (!c.message) return "";
+  return `              <table role="presentation" style="margin: 4px 0 22px; border-collapse: collapse; width: 100%;"><tr><td style="border-left: 4px solid #FF6B35; padding: 4px 0 4px 16px; color: #3d5155; font-size: 17px; line-height: 1.6; font-style: italic;">
+                ${esc(c.message).replace(/\n/g, "<br>")}<br><span style="font-style: normal; font-size: 14px; color: #64777b;">${esc(c.fromName)}</span>
+              </td></tr></table>`;
+}
+
+function giftHeading(c: Pick<GiftEmailContent, "recipientName" | "occasion">): string {
+  const greeting = giftOccasion(c.occasion)?.greeting;
+  if (greeting) return c.recipientName ? `${greeting}, ${c.recipientName}!` : `${greeting}!`;
+  return c.recipientName ? `${c.recipientName}, you've got a gift.` : "You've got a gift.";
+}
+
+export function giftRecipientSubject(c: Pick<GiftEmailContent, "fromName" | "occasion">): string {
+  const o = giftOccasion(c.occasion);
+  return `${c.fromName} gave you Tigertest Premium${o ? ` ${o.forLabel}` : ""} 🎁`;
+}
+
+export function giftRecipientEmail(c: GiftEmailContent): string {
+  return emailShell({
+    tiger: { src: `${SITE}${giftTigerEmailPath(c.occasion)}`, alt: "Tigertest tiger holding a gift" },
+    eyebrow: "A GIFT FOR YOU",
+    expression: 1,
+    title: giftRecipientSubject(c),
+    preheader: `Practice tests, extra training sets and full stats on every test on Tigertest.`,
+    heading: giftHeading(c),
+    unsubscribe: false,
+    footerNote: `You got this email because ${c.fromName} bought you a Tigertest Premium gift.`,
+    body: [
+      p(`<strong style="font-weight: 700;">${esc(c.fromName)}</strong> gave you Tigertest Premium${giftOccasion(c.occasion) ? ` ${esc(giftOccasion(c.occasion)!.forLabel)}` : ""}: a one-time unlock, no subscription, on every practice test on Tigertest.`),
+      giftNote(c),
+      p("Premium adds the extra training sets and practice tests, timed mock exams where a test has them, and your full stats, on over 600 exams."),
+      cta(`${c.claimUrl.replace("#", `?${utm("gift")}#`)}`, "Claim your gift"),
+      p(`Tap the button, then sign in or make a free account. Premium goes on that account, on every device you sign in on. The gift does not expire. Your gift code is <strong style="font-weight: 700; letter-spacing: 1px;">${giftCodeLabel(c.code)}</strong>, if you ever need to type it in at tigertest.io/g.`),
+      signoff("Happy studying,"),
+    ].filter(Boolean).join("\n"),
+  });
+}
+
+export function giftReceiptSubject(c: Pick<GiftEmailContent, "recipientEmail">): string {
+  return `Your Tigertest Premium gift for ${c.recipientEmail}`;
+}
+
+export function giftReceiptEmail(c: GiftEmailContent): string {
+  return emailShell({
+    tiger: { src: `${SITE}${giftTigerEmailPath(c.occasion)}`, alt: "Tigertest tiger holding a gift" },
+    eyebrow: "GIFT CONFIRMATION",
+    expression: 1,
+    title: giftReceiptSubject(c),
+    preheader: c.sendDateLabel ? `We'll email it on ${c.sendDateLabel}.` : "We've emailed it to them.",
+    heading: "Your gift is on its way.",
+    unsubscribe: false,
+    body: [
+      p(`Thank you! Your Tigertest Premium gift for <strong style="font-weight: 600;">${esc(c.recipientEmail)}</strong> is paid for.`),
+      p(c.sendDateLabel
+        ? `We'll email it to them on <strong style="font-weight: 600;">${esc(c.sendDateLabel)}</strong> at about 8am your time, with your note and a button to claim it.`
+        : "We've just emailed it to them, with your note and a button to claim it."),
+      giftNote(c),
+      p("Want to hand it over yourself, in a card or a message? Here is the gift code. Anyone with it can claim the gift once, so keep it to the two of you."),
+      p(`Gift code: <strong style="font-weight: 700; letter-spacing: 1px;">${giftCodeLabel(c.code)}</strong> (they can type it in at tigertest.io/g)`),
+      p("If they already have Premium, they can turn the gift down when they open it and we'll refund you. Reply to this email if anything looks wrong and a human will read it."),
+      signoff("Thanks,"),
+    ].filter(Boolean).join("\n"),
+  });
+}
+
+export function giftRefundedSubject(): string {
+  return "Your Tigertest gift was refunded";
+}
+
+export function giftRefundedEmail(c: Pick<GiftEmailContent, "recipientEmail">): string {
+  return emailShell({
+    eyebrow: "GIFT REFUNDED",
+    title: giftRefundedSubject(),
+    preheader: "They already had Premium, so we refunded you.",
+    heading: "We refunded your gift.",
+    unsubscribe: false,
+    body: [
+      p(`The Tigertest Premium gift you sent to <strong style="font-weight: 600;">${esc(c.recipientEmail)}</strong> went to someone who already has Premium, so they turned it down and we refunded you in full.`),
+      p("The refund goes back to the card you paid with and usually shows on your statement within 5 to 10 business days. It was a lovely thought all the same."),
+      signoff("Thanks,"),
+    ].join("\n"),
+  });
+}
+
+// ── Gift season campaign (/api/cron/gift-occasions) ─────────────────────────
+// Before a market's gift season (lib/giftOccasions.ts): Premium can be given
+// to someone else. Marketing mail: consent, unsubscribe link, from John.
+
+/** The /gift "What Premium unlocks" list, as email (accent ticks follow the exam theme). */
+function giftUnlocks(): string {
+  const rows = GIFT_UNLOCKS.map((u) =>
+    `<tr><td style="width: 26px; vertical-align: top; padding: 4px 0; color: #FF6B35; font-weight: 700; font-size: 16px;">&#10003;</td><td style="padding: 4px 0; color: #3d5155; font-size: 15px; line-height: 1.5;">${esc(u)}</td></tr>`).join("");
+  return `              <p style="margin: 6px 0 8px; font-size: 11px; letter-spacing: 1.4px; font-weight: 700; color: #FF6B35;">WHAT PREMIUM UNLOCKS</p>
+              <table role="presentation" style="border-collapse: collapse; margin: 0 0 8px;">${rows}</table>`;
+}
+
+/** forLabel: "this holiday season", "for Diwali". */
+export function giftSeasonSubject(forLabel: string): string {
+  return `Give Tigertest Premium ${forLabel} 🎁`;
+}
+
+export function giftSeasonEmail(v: EmailVoice, o: { id: string; name: string; forLabel: string; dateLabel: string; greeting: string | null; holidays?: boolean }): string {
+  const campaign = `gift_${o.id.replace(/-/g, "_")}`;
+  const gift = `${SITE}/gift?occasion=${encodeURIComponent(o.id)}&${utm(campaign)}`;
+  return emailShell({
+    eyebrow: `${o.name.toUpperCase()} GIFTS`,
+    tiger: { src: `${SITE}${giftTigerEmailPath(o.id)}`, alt: "Tigertest tiger holding a gift" },
+    expression: 1,
+    voice: v,
+    title: giftSeasonSubject(o.forLabel),
+    preheader: "Know someone studying for a test? Send them Premium, on the day.",
+    heading: "Know someone studying for a test?",
+    body: [
+      p(esc(GIFT_PITCH)),
+      giftUnlocks(),
+      cta(gift, "Send a gift"),
+      p("Thanks for studying with Tigertest. If you are still preparing yourself, your practice is right where you left it."),
+      signoff(`${esc(o.greeting ?? "Happy holidays")},`),
     ].join("\n"),
   });
 }

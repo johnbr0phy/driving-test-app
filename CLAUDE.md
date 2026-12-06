@@ -22,6 +22,7 @@ Keep this file short (under about 40 KB). Add a rule here only if it applies acr
 | `ui.md` | Site header, focus bar, footer, logo, themes, Stageshow demos, interface vs test language, dark mode |
 | `privacy.md` | Consent, GA and Vercel Analytics rules, children's tests, account deletion |
 | `email.md` | Email link rules, Resend, campaigns, crons, opt-out, blocked domains |
+| `deploys.md` | Production release and deploy: release.yml, the GitHub Actions build, skip rules, memory, fallback, rollback to Vercel builds |
 | `daily-rank.md` | Daily rank: first-try correct answers per local day, percentile, header chip, results card, guest merge, its A/B test |
 
 ## Commands
@@ -34,7 +35,7 @@ npm run typecheck # tsc --noEmit
 npm test          # node:test suite, tests/*.test.cjs (uses tsx to load TS)
 ```
 
-`.github/workflows/checks.yml` runs typecheck, lint, `npm test`, `scripts/build-training-parts.ts --check` and `scripts/review-question-banks.py` on every PR and push to main. Vercel builds only production, and production deploys from the `production` branch, not main: `.github/workflows/release.yml` moves `production` to the newest main commit with green checks at 8:07, 14:07 and 20:07 ET, plus an hourly catch-up that ships only when a commit has waited over 6 hours (GitHub drops scheduled runs; run it by hand to ship a fix now). `scripts/vercel-ignore-build.sh` skips previews and any deploy where nothing the site uses changed (docs, tests, tools, bots, mobile). A merge to main is live after the next release run, not at once. The production build is the first build (Vercel keeps the last good deploy if it fails), and it skips typecheck and lint. Build minutes are the biggest Vercel cost, so don't add per-merge deploys. Run `npm test` before pushing. When a test asserts on source text that a deliberate change moved, update the test to the new contract; never delete it. `scripts/automerge-checks.sh` is the one list of checks the self-merging bots run: add to it when adding a blocking check.
+`.github/workflows/checks.yml` runs typecheck, lint, `npm test`, `scripts/build-training-parts.ts --check` and `scripts/review-question-banks.py` on every PR and push to main. Production deploys from the `production` branch, not main: `.github/workflows/release.yml` moves `production` to the newest main commit with green checks at 8:07, 14:07 and 20:07 ET, plus an hourly catch-up that ships only when a commit has waited over 6 hours (GitHub drops scheduled runs; run it by hand to ship a fix now). Vercel does not build: `vercel.json` turns its Git deploys off, and `.github/workflows/deploy-production.yml` (called by the release, or run by hand) builds `production` on a free GitHub runner and uploads it with `vercel deploy --prebuilt --prod`, skipping when nothing the site uses changed (`scripts/site-files-changed.sh`: docs, tests, tools, bots, mobile don't count). If the runner build fails it falls back to a Vercel build and the run fails. A merge to main is live after the next release run, not at once. The production build is the first build (production keeps the last good deploy if it fails), and it skips typecheck and lint. Build minutes cost money even on the fallback, so don't add per-merge deploys. Details and rollback: `docs/claude/deploys.md`. Run `npm test` before pushing. When a test asserts on source text that a deliberate change moved, update the test to the new contract; never delete it. `scripts/automerge-checks.sh` is the one list of checks the self-merging bots run: add to it when adding a blocking check.
 
 ## Product and stack
 
@@ -55,7 +56,7 @@ Shared mechanics: answer options are shuffled every time a question is shown (`l
 
 ### URLs
 
-One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/test/<n>`, `/<exam>/test/<n>/results` (numbered from 1, never the store ID), plus `/<exam>/stats`. URLs come only from `getExamRoutes()` / `DMV_ROUTES` (`lib/examRoutes.ts`) and `v2Routes()` (`lib/v2/registry.ts`). Test, results and practice pages for every v1 and v2 exam are the shared `app/[slug]/...` routes: **never add `test/[id]`, `test/[id]/results` or `practice/[n]` under an exam's own folder** (Vercel's 2,048-route limit; `tests/route-budget.test.cjs`). Landings (`app/<x>-practice-test/`) are the only exam URLs meant to rank; app routes export `examAppMetadata(id)` (noindex, follow).
+One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/test/<n>`, `/<exam>/test/<n>/results` (numbered from 1, never the store ID), plus `/<exam>/stats`. URLs come only from `getExamRoutes()` / `DMV_ROUTES` (`lib/examRoutes.ts`) and `v2Routes()` (`lib/v2/registry.ts`). Every app page of every v1 and v2 exam (the `/<exam>` redirect, dashboard, stats, drill, test, results, practice) is a shared `app/[slug]/...` route: **never add an `app/<exam>/` folder** (Vercel's 2,048-route limit and build memory; only the state families keep one; `tests/route-budget.test.cjs`). Landings (`app/<x>-practice-test/`) are the only exam URLs meant to rank; app routes export `examAppMetadata(id)` (noindex, follow).
 
 ## Rules that apply everywhere
 
@@ -79,7 +80,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 **Premium and money**
 - Premium is one purchase (US $9.99, local prices elsewhere, `lib/pricing.ts`). v1 exams lock the last 50% of dashboard steps, the DMV's shape (`lib/examLocks.ts`, `LOCKED_SHARE`; Test 1 always free); v2 Premium exams lock 50% too (`V2_LOCKED_SHARE`). v2 exams are free unless listed in `PREMIUM_V2_IDS`; never sell school, college-entrance or children's tests. Steps a person already started stay open; class students of that exam are never locked.
 - Any change to what Premium locks or includes updates every place that describes it, in the same PR: the paywall cards (`lib/examPaywallCopy.ts` bullets in every language, `PaywallModal`, v2 `premium.benefits` in `lib/v2/registry.ts` and lock copy in `lib/v2/ui/`), `premiumBenefits` on exams, `lib/examFacts.ts` Access lines, landing FAQ answers, the purchase email and `premium.md`. Grep the old wording before pushing.
-- Email Premium only after an action the person took (paywall follow-up). No unprompted upsells.
+- Email Premium only after an action the person took (paywall follow-up). No unprompted upsells. One exception, John's call on Dec 5 2026: the seasonal gift campaign (`/api/cron/gift-occasions`, `docs/claude/premium.md` "Gift Premium"), which offers Premium as a gift for someone else before each market's gift season.
 - Revenue figures in /admin are always US cents via `paymentNetUsdCents()`.
 
 **Data and analytics**
@@ -94,7 +95,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 - Adding a campaign cron: bump `CAMPAIGN_CRON_COUNT` (`lib/email-quota.ts`). Every scheduled job leaves a heartbeat the watchdog can read.
 
 **Components and themes**
-- Wrappers stay thin: a change one exam needs goes in the shared `components/exam/*` or `components/v2/*` piece or a config field, so every exam keeps the same dashboard, results and landing. Quiz dashboards have their own hero (`QuizHome`); mirror dashboard hero changes there.
+- Exam pages stay shared: a change one exam needs goes in the shared `components/exam/*` or `components/v2/*` piece or a config field, so every exam keeps the same dashboard, results and landing. Quiz dashboards have their own hero (`QuizHome`); mirror dashboard hero changes there.
 - New `[data-theme]` blocks: within 8 degrees of another hue, differ by 15+ points of saturation or 8+ of lightness, and pass white-text contrast. Re-run `tools/gen_dark_brand_css.py` after adding one; run `tools/add_dark_variants.py` after adding pages with hardcoded palette classes.
 - Interface language is the person's; a test's own pages run in the test's language (`docs/claude/ui.md`). Never machine-translate a bank just to offer a language.
 
@@ -111,7 +112,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 - **A v1 exam**: follow the `exam-bank` skill (`.claude/skills/exam-bank/references/wiring.md` is the full checklist) and `docs/claude/v1-engine.md`.
 - **A v2 exam**: `docs/claude/v2-engine.md` ("To add a v2 exam") and the same skill.
 - **Either**: write `docs/exams/<examId>.md` (what the exam is, official format and pass mark, pools and per-test blueprint, IDs, state code, prefix, sources path, build command, theme, mascot, region and hub group, what is not modelled), add `lib/examFacts.ts`, the catalog entry, theme, sitemap and llms.txt lines, and bump `lib/landingDates.json` via `scripts/build-landing-dates.ts`.
-- **Running many builds**: `/fast-build` is the default (John, 2026-12-03, after 15 exams in three runs, PRs #1132, #1134 and #1136): it wires v1 exams from a spec with `tools/fastbuild/scaffold.ts` (`tools/fastbuild/README.md`) at about a third of the tokens. Use `/build-tests` (`.claude/skills/build-tests/SKILL.md`) only for what the fast build does not cover: v2 exams, translated banks, and any kind its README lists as not covered yet. State versions of a family (`variantOf`) are built by hand per `docs/claude/v1-engine.md`.
+- **Running many builds**: `/fast-build` is the default (John, 2026-12-03, after 15 exams in three runs, PRs #1132, #1134 and #1136): it wires v1 exams from a spec with `tools/fastbuild/scaffold.ts` (`tools/fastbuild/README.md`) at about a third of the tokens. Since Dec 4 2026 every question comes from a gated fact sheet; the flow and its gates are in `tools/fastbuild/WORKFLOW.md`. Use `/build-tests` (`.claude/skills/build-tests/SKILL.md`) only for what the fast build does not cover: v2 exams, translated banks, and any kind its README lists as not covered yet. State versions of a family (`variantOf`) are built by hand per `docs/claude/v1-engine.md`.
 
 ## Mobile apps
 

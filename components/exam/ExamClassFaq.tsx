@@ -9,6 +9,15 @@ import { teachPathFor } from "@/lib/teachPages";
 // page's FAQPage graph; keep the two in step.
 
 export const TEACHES: Record<string, string> = {
+  faaamp: "an aviation maintenance technician (part 147) school",
+  ukaat3: "an AAT Level 3 accounting course",
+  fnp: "a family nurse practitioner program",
+  ai200: "an Azure developer training program",
+  ffii: "a Firefighter II academy program",
+  acsmcpt: "a personal trainer certification course",
+  auasbestos: "an asbestos awareness course",
+  ukefaw: "an Emergency First Aid at Work course",
+  ukpts: "a rail track safety or railway engineering course",
   nalacp: "a paralegal studies program",
   faafoi: "a flight instructor or ground instructor course",
   cpp: "a payroll certification course",
@@ -217,6 +226,7 @@ export const TEACHES: Record<string, string> = {
   aplus: "a CompTIA A+ course",
   aws: "a cloud computing course",
   awssaa: "a cloud architecture course",
+  awssap: "an advanced cloud architecture course",
   az900: "a cloud computing course",
   ai901: "an introduction to AI or Azure AI course",
   awsaif: "an AI or AWS cloud course",

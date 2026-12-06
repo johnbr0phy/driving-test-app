@@ -1,9 +1,9 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ChevronRight } from "lucide-react";
 import { landingIn, type TestCatalogEntry } from "@/lib/testCatalog";
-import { TestIcon } from "@/components/TestIcon";
 import { CountUp } from "@/components/CountUp";
-import { hasTigerSet } from "@/lib/tigerAssets";
+import { getTigerAsset } from "@/lib/tigerAssets";
 import { LANGUAGES, type Language } from "@/i18n";
 import { homeCopy } from "@/components/home/homeCopy";
 
@@ -19,7 +19,6 @@ import { homeCopy } from "@/components/home/homeCopy";
  */
 
 export function TestCard({ test, answered, headingLevel = 3, lang = "en" }: { test: TestCatalogEntry; answered?: number | null; headingLevel?: 3 | 4; lang?: Language }) {
-  const tiger = hasTigerSet(test.id);
   const c = homeCopy(lang).card;
   // A native exam shows its own name on a page in its language (the German homepage).
   const name = test.nativeName && test.language === lang ? test.nativeName : test.name;
@@ -33,9 +32,14 @@ export function TestCard({ test, answered, headingLevel = 3, lang = "en" }: { te
       >
         <div className="min-w-0 flex-1">
           <div className="flex items-start gap-3">
-            <div className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl ${tiger ? "" : "bg-brand text-white"}`}>
-              <TestIcon examId={test.id} icon={test.icon} className={tiger ? "h-12 w-12" : "h-6 w-6"} />
-            </div>
+            {/* Use the site tiger for new exams while their own art is pending. */}
+            <Image
+              src={getTigerAsset(test.id)}
+              alt=""
+              width={48}
+              height={48}
+              className="h-12 w-12 shrink-0 object-contain"
+            />
             <div className="min-w-0">
               <Heading className="text-balance text-lg font-semibold leading-snug text-gray-900 dark:text-gray-50">{name}</Heading>
               {/* Two lines tall either way: a long org wraps into the second, a multilingual test puts its flags there. */}

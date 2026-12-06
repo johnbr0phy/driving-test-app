@@ -2053,6 +2053,22 @@
         "note": "All200 current questions match fresh keyless blind packets:200/200 agreement.80 distinct questions revised from first full draft; source changes rebuilt and re-reviewed. Separate options-only packets consolidated by exact current wording score162/200 (81%), K95/101 S5/9 G62/90. Fresh independent contextual reader rejected all five remaining S hits as subject knowledge; one additional distractor finding was revised and rechecked. Zero confirmed cues remain. This is content-bound consolidation, not a single final200-item session. See tools/practice/sgpgi/review.md. Bank SHA256 e60c10cc4eb032ef7c2644a00f667ecfeab7fc901292d01fd138955798986f25."
       }
     ],
+    "awssap": [
+      {
+        "date": "2026-12-06",
+        "kind": "blind review at build",
+        "pr": 1163,
+        "findings": 33,
+        "note": "Keyless blind review 199/200, options-only 153/200. The 33 changed items were re-reviewed once and 10 of them a second time; the last two hand edits were not re-reviewed before #1163 merged. Explanations were not fact-checked. Superseded by the next entry."
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "full fact check and rewrite",
+        "pr": 1167,
+        "findings": 63,
+        "note": "All 200 keys and explanations compared with AWS pages by reviewers who did not write them: no wrong key, two items with a second defensible answer, about 20 false, outdated or loose statements, all fixed. 35 recall or repeated items rewritten as multi-constraint scenarios (four choose-three). Options-only found the rewrites guessable (41/42), so options were rebalanced and about 18 items changed so the less obvious option is right; whole bank then 164/200 (82%, the limit; the live awssaa bank scored 82% the same day), 2 surface-cue hits, both rewritten. Every changed item answered blind after its last edit."
+      }
+    ],
     "fmgadmin": [
       {
         "date": "2026-11-28",
@@ -2461,6 +2477,94 @@
         "kind": "blind review at build",
         "pr": null,
         "findings": 26
+      }
+    ],
+    "awssoa": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 8
+      }
+    ],
+    "ccsp": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 17
+      }
+    ],
+    "ukpts": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 45
+      }
+    ],
+    "ukefaw": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 151
+      }
+    ],
+    "auasbestos": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 114
+      }
+    ],
+    "acsmcpt": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 72
+      }
+    ],
+    "ffii": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 43
+      }
+    ],
+    "ai200": [
+      {
+        "date": "2026-12-04",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 12
+      }
+    ],
+    "fnp": [
+      {
+        "date": "2026-12-06",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 6
+      }
+    ],
+    "ukaat3": [
+      {
+        "date": "2026-12-06",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 21
+      }
+    ],
+    "faaamp": [
+      {
+        "date": "2026-12-06",
+        "kind": "blind review at build",
+        "pr": null,
+        "findings": 21
       }
     ]
   },

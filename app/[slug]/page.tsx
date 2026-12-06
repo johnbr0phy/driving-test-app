@@ -1,6 +1,6 @@
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -29,6 +29,7 @@ import { DmvStateTry } from "@/components/DmvStateTry";
 import { DMV_FREE_COUNTS } from "@/lib/examFreeCounts";
 import dmvQuestions from "@/data/questions.json";
 import type { Question } from "@/types";
+import { examRedirectSlugs, examRedirectTarget } from "@/lib/examAppRoute";
 
 const siteUrl = SITE_URL;
 
@@ -50,16 +51,22 @@ export const dynamicParams = false;
 // follow the nightly stats, the same as the /questions/<exam>/most-missed pages.
 export const revalidate = 86400;
 
+// Also every exam's bare /<exam> (lib/examAppRoute.ts), a 308 to its dashboard,
+// as each exam's own app/<exam>/page.tsx did before Dec 2026.
 export async function generateStaticParams() {
-  return states.map((state) => ({
-    slug: `${state.slug}-dmv-practice-test`,
-  }));
+  return [
+    ...states.map((state) => ({
+      slug: `${state.slug}-dmv-practice-test`,
+    })),
+    ...examRedirectSlugs().map((slug) => ({ slug })),
+  ];
 }
 
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { slug } = await params;
+  if (examRedirectTarget(slug)) return { robots: { index: false, follow: true } };
   const stateSlug = parseStateSlug(slug);
   const state = stateSlug ? getStateBySlug(stateSlug) : undefined;
 
@@ -127,6 +134,8 @@ export default async function StateDMVPracticeTestPage({
   params,
 }: PageProps) {
   const { slug } = await params;
+  const examDashboard = examRedirectTarget(slug);
+  if (examDashboard) permanentRedirect(examDashboard);
   const stateSlug = parseStateSlug(slug);
   const state = stateSlug ? getStateBySlug(stateSlug) : undefined;
 

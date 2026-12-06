@@ -2,10 +2,8 @@
 
 You build ONE exam's research, fact sheet, bank and spec. Scripts do the wiring; you write no app
 code. The order is fixed: research, then the fact sheet, then (after the fact gate) the questions.
-Questions are written only from approved facts. That one rule removes the failures that cost the
-Dec 4 2026 run three fix passes per bank (see `tools/fastbuild/WORKFLOW.md`, "Why it is built
-this way").
-This card replaces the exam-bank skill, wiring.md and tools/next100/BRIEF.md.
+Questions are written only from approved facts (why: `tools/fastbuild/WORKFLOW.md`, "Why it is
+built this way").
 
 ## You write ONLY these files
 - `tools/next100/<id>/sources.md`
@@ -64,7 +62,8 @@ at most 30%: test what people do, not what words mean. Mix the types.
    figures for planners, designers or approvers (notice periods, traffic-volume thresholds,
    approval lead times, equipment specs).
 4. **It is the field's settled rule, not one study's result** (which room saw no regrowth, what
-   share of patients were tradespeople), and no claimed share or percentage, even from a review
+   share of patients were tradespeople, one incident story, one article's data table; Dec 6
+   2026, uk2391), and no claimed share or percentage, even from a review
    ("up to 80% of wear", "about half of patients"; Dec 6 2026, fnp, faaamp).
 5. **It is stable and single-valued.** Facts that change (cloud limits, product defaults) are
    checked against the current official page and dated. Facts that vary by maker, state or
@@ -84,10 +83,11 @@ before researching (`tools/next100/fnp/topics.json` is the model): the topics th
 questions per topic, and `TOPICS` in `facts.py`. A common topic whose first source will not open
 gets another official source, never a silent drop; if none opens, return failed.
 
-**Replacing cut facts** (Dec 6 2026: parapro, cda, ftcegk and sgbcp were deferred when their
-replacements failed the second read): drop a cut fact rather than replace it while the category
-still meets the 60% count. A replacement is a number, order, role or case rule from a source
-already read, checked against all five tests with its subject covered.
+**Replacing cut facts** (Dec 6 2026, two runs: parapro, cda, ftcegk, sgbcp, then aucapstone,
+nzewrb, ieelect2, cswip were deferred on 2 to 4 replacements failing the second read): write
+each category 15% over the 60% count so cuts are dropped, never replaced. A replacement, if
+one is needed, is a number, order, role or case rule from a source already read, checked
+against all five tests with its subject covered.
 
 ## 3. Spec
 Categories from the official outline, per-test counts scaled to 50 (largest remainder), pool 4x.
@@ -107,7 +107,7 @@ paragraph the key rests on. Every key is one approved fact; a question with no f
 does not go in. The wrong options come from the same sheet where possible: the neighbouring
 number, the step before or after, the rule for the other case, the other role's duty.
 A key you cannot tag from a document you read does not go in the bank: drop it or read the source.
-Never answer from memory (a bake-off Sonnet build keyed medial and lateral backwards from memory).
+Never answer from memory (a bake-off build keyed medial and lateral backwards).
 The builder puts the key in slot i % 4, so letters balance themselves. Write the key FIRST, short,
 then three wrong options of the same shape and length.
 

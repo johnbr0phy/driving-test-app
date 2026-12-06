@@ -612,6 +612,10 @@ const SHARE_COLORS: Record<string, { color: string; tint: string }> = {
     "color": "hsl(235, 30%, 32%)",
     "tint": "hsl(235, 70%, 96%)"
   },
+  "awssap": {
+    "color": "hsl(230, 70%, 54%)",
+    "tint": "hsl(230, 60%, 96%)"
+  },
   "az900": {
     "color": "hsl(248, 90%, 32%)",
     "tint": "hsl(248, 70%, 96%)"

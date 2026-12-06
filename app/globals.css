@@ -2216,6 +2216,20 @@
     --brand-gradient-to: 241 50% 98%;
   }
 
+  /* AWS Solutions Architect Professional theme: cobalt blue (v2 exam; matches lib/v2/exams/awssap.ts theme) */
+  [data-theme="awssap"] {
+    --brand: 230 70% 54%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 230 60% 96%;
+    --brand-hover: 230 70% 48%;
+    --brand-dark: 230 70% 40%;
+    --brand-darker: 230 70% 30%;
+    --brand-muted: 230 40% 70%;
+    --brand-border: 230 40% 80%;
+    --brand-border-light: 230 35% 89%;
+    --brand-gradient-to: 230 50% 98%;
+  }
+
   /* NCCPT personal trainer theme, matched to the v2 shell. */
   [data-theme="nccptcpt"] {
     --brand: 71 10% 30%;
@@ -11659,6 +11673,15 @@
     --brand-muted: 241 40% 45%;
     --brand-dark: 241 70% 72%;
     --brand-darker: 241 70% 82%;
+  }
+  .dark [data-theme="awssap"] {
+    --brand-light: 230 45% 13%;
+    --brand-gradient-to: 230 40% 11%;
+    --brand-border-light: 230 35% 24%;
+    --brand-border: 230 40% 34%;
+    --brand-muted: 230 40% 45%;
+    --brand-dark: 230 70% 69%;
+    --brand-darker: 230 70% 79%;
   }
 
   .dark [data-theme="nccptcpt"] {

@@ -1,4 +1,4 @@
-# FNP fact sheet, merged by parts.py. Sources: sources.md. Topic plan: topics.json.
+# FNP fact sheet. Sources: sources.md. Topic plan: topics.json.
 FACTS = [
     ('F100', 'HIS', 'condition', 'NSAIDs can cause fluid retention and make heart failure worse, so over-the-counter use is asked about when a heart failure patient gains weight or swells; they are avoided in symptomatic heart failure.', 'AGS Beers 2023 Table 3'),
     ('F101', 'HIS', 'rule', 'GINA: in asthma, one or two of these in the past 4 weeks mean partly controlled and three or four mean uncontrolled: daytime symptoms more than twice a week, any night waking, SABA reliever use more than twice a week (not counting doses before exercise, and not applied to an ICS-formoterol reliever), any activity limitation.', 'GINA 2026 summary guide Table 2'),

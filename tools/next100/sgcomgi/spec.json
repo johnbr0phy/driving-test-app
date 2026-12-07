@@ -1,0 +1,293 @@
+{
+  "id": "sgcomgi",
+  "stateCode": "SGCOMGI",
+  "idBase": "auto",
+  "slug": "/singapore-comgi",
+  "landingPath": "/singapore-comgi-practice-test",
+  "bankFile": "data/sgcomgi-questions.json",
+  "sourcesDir": "tools/next100/sgcomgi",
+  "name": "Singapore ComGI Practice Test",
+  "shortName": "Singapore ComGI",
+  "examLabel": "ComGI exam",
+  "fullName": "SCI Commercial General Insurance (ComGI) module, Certification in General Insurance",
+  "questionIdPrefix": "SGCG-",
+  "icon": "shield",
+  "passPct": 70,
+  "blueprintComment": "SCI Certification in General Insurance exam details page for ComGI (scicollege.org.sg, checked 2026-12-07): 50 multiple-choice questions, 1 hour 15 minutes, 70% to pass, ten chapters, none weighted. The split of 50 is Tigertest's own: property 7, business interruption 6, liability and contingency parts I and II 9, commercial motor 5, marine and aviation 6, construction, machinery and bonds 5, pecuniary 4, foreign worker 4, group personal accident and corporate travel 4. Total 50; pools are 4 times each.",
+  "categories": [
+    {
+      "key": "sgcomgiProperty",
+      "label": "Property Insurance",
+      "perTest": 7,
+      "segment": "PRO"
+    },
+    {
+      "key": "sgcomgiInterruption",
+      "label": "Business Interruption",
+      "perTest": 6,
+      "segment": "BIN"
+    },
+    {
+      "key": "sgcomgiLiability",
+      "label": "Liability & Work Injury",
+      "perTest": 9,
+      "segment": "LIA"
+    },
+    {
+      "key": "sgcomgiMotor",
+      "label": "Commercial Motor",
+      "perTest": 5,
+      "segment": "MOT"
+    },
+    {
+      "key": "sgcomgiMarine",
+      "label": "Marine & Aviation",
+      "perTest": 6,
+      "segment": "MAR"
+    },
+    {
+      "key": "sgcomgiEngineering",
+      "label": "Construction, Machinery & Bonds",
+      "perTest": 5,
+      "segment": "ENG"
+    },
+    {
+      "key": "sgcomgiPecuniary",
+      "label": "Money & Fidelity Guarantee",
+      "perTest": 4,
+      "segment": "PEC"
+    },
+    {
+      "key": "sgcomgiWorkers",
+      "label": "Foreign Worker Insurance",
+      "perTest": 4,
+      "segment": "FWI"
+    },
+    {
+      "key": "sgcomgiGroup",
+      "label": "Group Accident & Corporate Travel",
+      "perTest": 4,
+      "segment": "GRP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Property & Business Interruption",
+      "categories": [
+        "sgcomgiProperty",
+        "sgcomgiInterruption"
+      ]
+    },
+    {
+      "name": "Liability & Commercial Motor",
+      "categories": [
+        "sgcomgiLiability",
+        "sgcomgiMotor"
+      ]
+    },
+    {
+      "name": "Marine, Aviation, Construction & Bonds",
+      "categories": [
+        "sgcomgiMarine",
+        "sgcomgiEngineering"
+      ]
+    },
+    {
+      "name": "Money, Foreign Workers, Accident & Travel",
+      "categories": [
+        "sgcomgiPecuniary",
+        "sgcomgiWorkers",
+        "sgcomgiGroup"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ComGI progress and track every question you miss",
+    "trainingSub": "Four sets that follow the ComGI chapters, from fire and business interruption to liability, commercial motor, marine cargo, contractors' all risks, bonds, money, foreign worker cover and corporate travel. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the ComGI chapters, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Property & Business Interruption.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ComGI exam with SCI."
+    ],
+    "sourceLine": "Based on SCI's ComGI chapter list, commercial policy wordings used in Singapore, the Institute Cargo Clauses, MOM rules and Singapore court decisions on bonds. Original questions; policy terms differ between insurers, so check the wording in front of you."
+  },
+  "region": "SG",
+  "nonDriving": true,
+  "theme": {
+    "hue": 88,
+    "saturation": 60,
+    "lightness": 20,
+    "comment": "Singapore ComGI theme: deep olive green, apart from the other Singapore insurance exams"
+  },
+  "mascot": "sgpgi",
+  "catalog": {
+    "blurb": "Practice for the Singapore ComGI module (Commercial General Insurance) of SCI's Certification in General Insurance: fire and all risks, business interruption, public, product and professional liability, work injury compensation, commercial motor, marine cargo and aviation, contractors' all risks, bonds, money, foreign worker cover and corporate travel, with the real 70% pass mark.",
+    "org": "Singapore College of Insurance · Certification in General Insurance (BCP, PGI, ComGI)",
+    "group": "Singapore licensing exams",
+    "aliases": "comgi commercial general insurance comgi exam comgi module sci comgi singapore comgi commercial general insurance certification bcp comgi cgi commercial lines exam singapore commercial insurance exam singapore business insurance exam work injury compensation insurance exam",
+    "searchCases": [
+      [
+        "comgi",
+        "SG"
+      ],
+      [
+        "commercial general insurance",
+        "SG"
+      ],
+      [
+        "sci comgi",
+        "SG"
+      ]
+    ],
+    "related": [
+      "sgbcp",
+      "sgpgi",
+      "sghi"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice the Singapore ComGI exam: property, interruption, liability, motor, marine and engineering cover, 70% to pass."
+  },
+  "teacherLed": "a commercial general insurance licensing course",
+  "facts": {
+    "answer": "ComGI (Commercial General Insurance) is the Singapore College of Insurance module that, together with BCP, makes up the Commercial General Insurance Certification, which MAS requires of people who sell, advise on or handle claims for commercial general insurance. It has 50 multiple-choice questions, a 70% pass mark and 1 hour 15 minutes, and it is a closed-book computer screen exam in English.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour 15 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Format",
+        "value": "Closed-book computer screen exam, English"
+      },
+      {
+        "label": "Run by",
+        "value": "Singapore College of Insurance (SCI)"
+      },
+      {
+        "label": "Resits",
+        "value": "No limit on the number of attempts"
+      }
+    ],
+    "basedOn": "SCI's Certification in General Insurance exam details page, checked December 2026",
+    "source": {
+      "name": "SCI: Certification in General Insurance (BCP, PGI, ComGI)",
+      "url": "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM"
+    }
+  },
+  "landing": {
+    "title": "Free Singapore ComGI Practice Test 2026 - Commercial General Insurance Prep",
+    "metaDescription": "Singapore ComGI practice: 200 original questions on property, business interruption, liability, motor, marine, construction and bonds. Start free.",
+    "description": "Practice for the Singapore College of Insurance ComGI module (Commercial General Insurance), which with BCP makes the Commercial General Insurance Certification: 200 original questions on fire and all risks cover, average and reinstatement, business interruption, public, product and professional liability, work injury compensation, commercial motor, the Institute Cargo Clauses, aviation, contractors' all risks, machinery breakdown, performance bonds, money, fidelity guarantee, migrant worker medical insurance, group personal accident and corporate travel. Four 50-question tests with the real 70% pass mark and an explanation on every question.",
+    "keywords": "ComGI practice test, Commercial General Insurance exam Singapore, SCI ComGI exam questions, ComGI mock exam 2026, Certification in General Insurance, Commercial General Insurance Certification, BCP ComGI, commercial insurance exam Singapore",
+    "currency": "SGD",
+    "subtitle": "200 ComGI questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Singapore ComGI practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Covers the ComGI chapters, from property to corporate travel",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Property & Business Interruption to Money, Foreign Workers, Accident & Travel. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests, the same length as the real paper, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "How the Practice Tests Cover the ComGI Module",
+    "blueprintIntro": "SCI lists ten chapters for ComGI but does not publish how many questions come from each. The practice tests here split their 50 questions across the same ground, with the two liability chapters combined and given the most weight, followed by property insurance.",
+    "contentAreas": [
+      {
+        "name": "Property Insurance",
+        "weight": "7 of 50 test questions"
+      },
+      {
+        "name": "Business Interruption Insurance",
+        "weight": "6 of 50 test questions"
+      },
+      {
+        "name": "Liability and Contingency Insurance, Parts I and II",
+        "weight": "9 of 50 test questions"
+      },
+      {
+        "name": "Commercial Motor Insurance",
+        "weight": "5 of 50 test questions"
+      },
+      {
+        "name": "Marine and Aviation Insurance",
+        "weight": "6 of 50 test questions"
+      },
+      {
+        "name": "Construction, Machinery and Bond Insurance",
+        "weight": "5 of 50 test questions"
+      },
+      {
+        "name": "Pecuniary Insurance",
+        "weight": "4 of 50 test questions"
+      },
+      {
+        "name": "Foreign Worker Insurance",
+        "weight": "4 of 50 test questions"
+      },
+      {
+        "name": "Group Personal Accident and Corporate Travel Insurance",
+        "weight": "4 of 50 test questions"
+      }
+    ],
+    "studyHeading": "How to Pass the Singapore ComGI Exam",
+    "studyTips": [
+      {
+        "title": "Learn what each policy leaves out",
+        "body": "Commercial covers are built to fit together. For each class, list the main exclusions and the policy that picks each one up: employees go to work injury compensation, products to product liability, staff theft to fidelity guarantee."
+      },
+      {
+        "title": "Work the claim sums",
+        "body": "Practise average on an under-insured building, the 85% relief clause, gross profit on the difference basis and the cap on increased cost of working. Write each formula out until you can do it without notes."
+      },
+      {
+        "title": "Sort occurrence from claims-made",
+        "body": "Public liability looks at when the injury happened. Professional indemnity and directors' and officers' cover look at when the claim was made and notified. Know what the retroactive date does, and why circumstances are notified before expiry."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Singapore ComGI Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the ComGI exam?",
+        "a": "You need 70 percent. SCI lists 50 multiple-choice questions and 1 hour 15 minutes, with one mark for each correct answer and no mark deducted for a wrong or blank answer. ComGI is a closed-book computer screen exam in English, there is no limit on the number of attempts, and only a result slip is issued."
+      },
+      {
+        "q": "Who has to pass ComGI?",
+        "a": "SCI says MAS requires anyone who sells, gives sales advice on, handles or advises on claims for commercial general insurance to hold the Commercial General Insurance Certification, which is BCP plus ComGI. GIA and SIBA require it of front-end staff."
+      },
+      {
+        "q": "What does ComGI cover?",
+        "a": "SCI lists ten chapters: property insurance, business interruption insurance, liability and contingency insurance in two parts, commercial motor insurance, marine and aviation insurance, construction, machinery and bond insurance, pecuniary insurance, foreign worker insurance, and group personal accident and corporate travel insurance. SCI does not publish a weighting for each chapter."
+      },
+      {
+        "q": "How long should I study for ComGI?",
+        "a": "SCI recommends 40 to 50 hours with its eBook. Use the practice questions here alongside the eBook to find the chapters that need another read. Passing ComGI also earns 1.25 CPD hours."
+      },
+      {
+        "q": "Are these the real SCI exam questions?",
+        "a": "No. Every question here is written by Tigertest from commercial policy wordings, the Institute Cargo Clauses, MOM pages and Singapore court decisions, so it covers the same ground without copying any SCI question or the SCI study text. Tigertest is not affiliated with SCI, MAS or any insurer. Policy terms differ between insurers, so check the actual wording before you advise a client."
+      }
+    ],
+    "ctaHeading": "Ready to Pass ComGI?",
+    "ctaText": "Start for free. No account required. 200 questions across the ComGI chapters.",
+    "teachClass": "a commercial insurance licensing class",
+    "teachWhat": "assignments"
+  },
+  "buildCommand": "python3 -I tools/fastbuild/build_bank.py tools/next100/sgcomgi"
+}

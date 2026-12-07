@@ -242,6 +242,15 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sgcomgiProperty: "Property Insurance",
+    sgcomgiInterruption: "Business Interruption",
+    sgcomgiLiability: "Liability & Work Injury",
+    sgcomgiMotor: "Commercial Motor",
+    sgcomgiMarine: "Marine & Aviation",
+    sgcomgiEngineering: "Construction, Machinery & Bonds",
+    sgcomgiPecuniary: "Money & Fidelity Guarantee",
+    sgcomgiWorkers: "Foreign Worker Insurance",
+    sgcomgiGroup: "Group Accident & Corporate Travel",
     nyfHazards: "Foodborne Hazards & Illness",
     nyfHygiene: "Personal Hygiene",
     nyfReceiving: "Receiving & Storage",

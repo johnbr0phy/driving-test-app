@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sgcomgi: {
+    answer:
+      "ComGI (Commercial General Insurance) is the Singapore College of Insurance module that, together with BCP, makes up the Commercial General Insurance Certification, which MAS requires of people who sell, advise on or handle claims for commercial general insurance. It has 50 multiple-choice questions, a 70% pass mark and 1 hour 15 minutes, and it is a closed-book computer screen exam in English.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour 15 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "Closed-book computer screen exam, English" },
+      { label: "Run by", value: "Singapore College of Insurance (SCI)" },
+      { label: "Resits", value: "No limit on the number of attempts" },
+    ],
+    basedOn: "SCI's Certification in General Insurance exam details page, checked December 2026",
+    source: { name: "SCI: Certification in General Insurance (BCP, PGI, ComGI)", url: "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM" },
+  },
   nycfood: {
     answer:
       "The New York City Food Protection Certificate is the Health Department's qualification for people who supervise food service establishments in the city. The final exam has 50 multiple-choice questions, lasts one hour and needs 70% or more to pass. It is taken in person after the 15-lesson Food Protection Course.",

@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  sgcomgi: { description: "Practice the Singapore ComGI exam: property, interruption, liability, motor, marine and engineering cover, 70% to pass." },
   ncccorigger: { description: "200 original practice questions for the CCO Rigger Level I and Signalperson written exams, weighted like each exam's outline." },
   ihsile: { description: "Practice for the IHS ILE hearing aid specialist exam: assessment, audiograms, device selection, fitting and continuing care, in the outline's proportions." },
   sgbcp: { description: "Practice the Singapore BCP general insurance exam: insurance principles, contract law, claims and reinsurance, 70% to pass." },

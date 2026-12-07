@@ -242,6 +242,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    carssteamCommon: "Safety, Tools & Job Planning",
+    carssteamPiping: "Fabrication, Piping & Valves",
+    carssteamRigging: "Rigging & Lifting",
+    carssteamSteam: "Steam & Condensate Systems",
+    carssteamProcess: "Heating, Cooling & Process Piping",
+    carssteamRenewable: "Renewable Energy & Heat Recovery",
+    carssteamCommission: "Commissioning & Start-Up",
     accamaInformation: "Management Information & Cost Classification",
     accamaData: "Sampling, Data & Statistics",
     accamaForecasting: "Forecasting, Regression & Index Numbers",

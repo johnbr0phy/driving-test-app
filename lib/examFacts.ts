@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  carssteam: {
+    answer:
+      "The Red Seal Steamfitter/Pipefitter exam is the interprovincial exam for the trade in Canada (Steamfitter, trade code 307A, in Ontario). It has 130 multiple-choice questions with four options each, a pass mark of 70%, and four hours to write it.",
+    rows: [
+      { label: "Questions", value: "130 multiple choice, 4 options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the Red Seal exam information page for Steamfitter/Pipefitter and the Red Seal Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal: Steamfitter/Pipefitter exam information", url: "https://red-seal.ca/eng/trades/steamfitpipefit/exam-information.shtml" },
+  },
   accama: {
     answer:
       "ACCA Management Accounting (MA) is a two-hour computer-based exam at the Applied Knowledge level of the ACCA Qualification, and the same paper is called FMA in Foundations in Accountancy. Section A has 35 objective test questions worth two marks each, Section B has three multi-task questions worth ten marks each, and the pass mark is 50%.",

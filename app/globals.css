@@ -9175,6 +9175,20 @@
     --brand-gradient-to: 92 40% 96%;
   }
 
+  /* Red Seal Steamfitter/Pipefitter theme (Canada): deep boiler-room green */
+  [data-theme="carssteam"] {
+    --brand: 104 80% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 104 40% 96%;
+    --brand-hover: 104 80% 8%;
+    --brand-dark: 104 80% 6%;
+    --brand-darker: 104 75% 4%;
+    --brand-muted: 104 30% 68%;
+    --brand-border: 104 30% 80%;
+    --brand-border-light: 104 25% 90%;
+    --brand-gradient-to: 94 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9221,6 +9235,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="carssteam"] {
+    --brand: 104 80% 29.3%;
+    --brand-hover: 104 80% 21.3%;
+    --brand-light: 104 40% 13%;
+    --brand-gradient-to: 94 40% 11%;
+    --brand-border-light: 104 25% 24%;
+    --brand-border: 104 30% 34%;
+    --brand-muted: 104 30% 45%;
+    --brand-dark: 104 80% 65%;
+    --brand-darker: 104 75% 78%;
   }
 
   .dark [data-theme="accama"] {

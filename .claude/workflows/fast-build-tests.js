@@ -240,6 +240,27 @@ Remove each of them and add nothing (also remove their ids from TOPICS, if facts
 The fact gate cut these facts from tools/next100/${id}/facts.py: ${JSON.stringify(g.cut)}. Short segments: ${JSON.stringify(g.short)}.
 Remove each cut fact. Add a fact only where check_facts would otherwise fail the segment's count: drop, do not replace, while the count holds. Each added fact is a number, order, role or case rule from an official source recorded (dated) in sources.md, never a new definition, and passes the level test in tools/fastbuild/BUILDER.md section 2 with its subject covered. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS. In notes, list the ids of the facts you added, comma-separated, or "none".`,
       { label: `fact-fix:${id}:${round}`, phase: 'Fact gate', schema: STEP, model: BUILD_MODEL })
+    if (last && fx && fx.status !== 'ok' && /short/i.test(fx.reason || '')) {
+      // One top-up before deferring (Dec 7 2026: coa was one fact short in one segment and cpo
+      // had one topic left empty, each after a full research run). The new facts get their own
+      // gate read; the ones that fail are dropped, and only a count still short defers.
+      const up = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.factFix)}
+After the fact gate, tools/next100/${id}/facts.py is short: ${fx.reason}. Add only what check_facts needs, plus two spare facts per short category or topic. Each new fact is a number, an order of steps, a role or a case rule at the candidate's working level, from a source already in sources.md (or one more official page, recorded and dated), never a definition, a compliant-sounding answer or a designer's figure, and never a repeat of a fact on the sheet. Read each with its subject covered against the level test in tools/fastbuild/BUILDER.md section 2 before keeping it. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS. In notes, list the ids of the facts you added, comma-separated.`,
+        { label: `fact-topup:${id}`, phase: 'Fact gate', schema: STEP, model: BUILD_MODEL })
+      const added = ((up && up.notes) || '').match(/F\d{3,}/g) || []
+      if (!up || up.status !== 'ok' || !added.length) return fail(`fact gate: ${fx.reason}; top-up failed: ${up?.reason || 'no facts added'}`, kinds)
+      const g2 = await agent(`${COMMON} Change no files. Read tools/fastbuild/BUILDER.md section 2 ("The level test"), then tools/next100/${id}/sources.md and tools/next100/${id}/facts.py. Read ONLY these fact ids: ${JSON.stringify(added)}; every other fact already passed. Return every one that fails any of the five tests, with the test it fails, and leave short empty.`,
+        { label: `fact-gate:${id}:topup`, phase: 'Fact gate', schema: FACTGATE, model: BLIND_MODEL })
+      if (!g2) return fail('fact gate reader died on the top-up', kinds)
+      if (g2.cut.length) {
+        kinds.push(...g2.cut.map((c) => `fact cut ${c.fact}: ${c.why}`))
+        const dr = await agent(`${COMMON} ${ONLY(id)}
+Remove these facts from tools/next100/${id}/facts.py and add nothing (also from TOPICS): ${JSON.stringify(g2.cut)}. Then run python3 -I tools/fastbuild/check_facts.py tools/next100/${id}. PASS: return ok. Otherwise return failed with reason "short: <the check_facts lines>".`,
+          { label: `fact-topup-drop:${id}`, phase: 'Fact gate', schema: STEP, effort: 'low', model: BUILD_MODEL })
+        if (!dr || dr.status !== 'ok') return fail(`fact gate: still short after a top-up: ${dr?.reason || 'drop died'}; failing: ${g2.cut.map((c) => `${c.fact} (${c.why})`).join('; ')}`, kinds)
+      }
+      break
+    }
     if (!fx || fx.status !== 'ok') return fail(`fact gate, round ${round}: ${fx?.reason || 'fact fix died'}; facts still failing: ${g.cut.map((c) => `${c.fact} (${c.why})`).join('; ')}`, kinds)
     if (last) break
     newFacts = (fx.notes || '').match(/F\d{3,}/g) || []

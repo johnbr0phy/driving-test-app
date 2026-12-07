@@ -34,7 +34,6 @@ if ((!IDS.length && !PREBUILT.length) || !BRANCH) throw new Error('args: {ids: [
 // 64 since Dec 7 2026 (John asked for 50 overnight). The runtime runs about ten agents at a time
 // and queues the rest; integration is done eight exams at a time, with a push after each group.
 if (IDS.length > 64) throw new Error('at most 64 exams per run')
-if (IDS.length > SEARCH.maxExams && !A.allowSearchOverrun) throw new Error(`at most ${SEARCH.maxExams} exams per run while web searches are capped at 200 a turn; run the rest as the next batch`)
 
 // Gates, in one place (tools/fastbuild/WORKFLOW.md, "Gates").
 const GATE = {
@@ -56,6 +55,7 @@ const FETCH = 'Only WebFetch URLs that a WebSearch in your own session returned 
 // to under 200. The coordinator starts the next batch in a new turn.
 const SEARCH = { research: 10, factFix: 3, sourceReader: 3, fix: 2, maxExams: 9 }
 const CAP = (n) => `Web searches are scarce: the whole run shares 200. Use at most ${n} WebSearch calls in this task, each for a page you need (the owner's outline, handbook, law or standard), and read on from the pages you fetch. If a search is refused as over budget, stop searching and work from what you have.`
+if (IDS.length > SEARCH.maxExams && !A.allowSearchOverrun) throw new Error(`at most ${SEARCH.maxExams} exams per run while web searches are capped at 200 a turn; run the rest as the next batch`)
 
 const STEP = {
   type: 'object',

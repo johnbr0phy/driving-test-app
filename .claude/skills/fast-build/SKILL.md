@@ -36,10 +36,13 @@ What is different:
 
 1. **Picks.** Same as `/build-tests` step 1: ids from John, or the ranking where the key exists.
    Run `npx tsx scripts/check-duplicates.ts <ids>` first and drop every id it does not clear
-   (the workflow runs the same check again before any builder starts). At most 9 a run: web searches are capped at 200 a turn
-   for every agent together, and on Dec 7 2026 a 31-exam run used them up after seven exams, so
-   23 read no source. For more, run batches of 9 one after another on the same branch, each
-   started in a new turn when the last returns, and open the PR after the last batch.
+   (the workflow runs the same check again before any builder starts). At most 6 a run, and one chunk at a time (John, 2026-12-07):
+   build 6, open the PR, get it merged and released, delete the checkout, then start the next 6
+   from fresh main. Two limits set this. Web searches are capped at 200 a turn for every agent
+   together (a 31-exam run used them up after seven exams, so 23 read no source). And many agents
+   at once push the Mac into swap: nine exams used 9 GB of swap, filled the disk, and a batch
+   stopped with nothing saved. Before each chunk check `df -h ~`: start only with 15 GB free, and
+   tell John if there is less.
 2. **Branch.** `git fetch origin` and branch from `origin/main` as `claude/fast-build-<date>`
    (or the session's assigned branch).
 3. **Workflow.** Run the saved workflow `fast-build-tests` with
@@ -51,12 +54,13 @@ What is different:
    into rules. `prebuilt` lists exams that passed every gate in an earlier run and only need
    wiring. The checkout must be a worktree under the home folder, never /tmp (a wiped /tmp
    worktree lost a whole run on Oct 31 2026).
-4. **PR.** Only after the workflow has returned (Learn included): one PR against main, "N new
+4. **PR.** Only after the workflow has returned (Learn included): one PR per chunk against main, "N new
    tests: A, B, C", with the same table as `/build-tests` step 4, the review findings, what is not
    modelled, failed ids with reasons. Take the review numbers from the workflow's result, never
    from memory, and claim no re-check the result does not show. No model names in the PR text.
    Then write the PR number into the run's `tools/queue/reviews.json` entries. New tests wait for
-   John. Never push to a branch whose PR is merged, never open a second PR for the same branch,
+   John, unless he has said to deploy the chunks as they finish. After the merge, remove the
+   worktree (`git worktree remove`) and `/tmp/fastbuild` before the next chunk. Never push to a branch whose PR is merged, never open a second PR for the same branch,
    and never stack a build branch on another build branch (Dec 4 to 6 2026: #1146 merged with 26
    commits still to come, #1147 targeted a merged branch, #1163 merged mid-work).
 5. **Sheet and report.** As `/build-tests` steps 5 and 6.

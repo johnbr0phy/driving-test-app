@@ -53,7 +53,9 @@ const FETCH = 'Only WebFetch URLs that a WebSearch in your own session returned 
 // 2026 the first seven exams used all 200 and 23 exams read no source at all. Each prompt that
 // may search carries its own cap, and a run is at most SEARCH.maxExams exams, so the caps add up
 // to under 200. The coordinator starts the next batch in a new turn.
-const SEARCH = { research: 10, factFix: 3, sourceReader: 3, fix: 2, maxExams: 9 }
+// Six since Dec 7 2026: nine exams at once pushed the Mac into 9 GB of swap, which filled the disk
+// and stopped a batch with nothing saved.
+const SEARCH = { research: 10, factFix: 3, sourceReader: 3, fix: 2, maxExams: 6 }
 const CAP = (n) => `Web searches are scarce: the whole run shares 200. Use at most ${n} WebSearch calls in this task, each for a page you need (the owner's outline, handbook, law or standard), and read on from the pages you fetch. If a search is refused as over budget, stop searching and work from what you have.`
 if (IDS.length > SEARCH.maxExams && !A.allowSearchOverrun) throw new Error(`at most ${SEARCH.maxExams} exams per run while web searches are capped at 200 a turn; run the rest as the next batch`)
 
@@ -208,6 +210,7 @@ const results = await pipeline(BUILD_IDS, async (id) => {
 
   // Research and the fact sheet. No questions yet.
   const r = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.research)}
+Save as you go: write sources.md as soon as the first source is read and add to it after each one, so a stopped run keeps the research (Dec 7 2026: five exams had read their sources and saved nothing when the disk filled).
 Your first search is for the owner's own page for this exam: if the owner says it is retired, no longer offered, or replaced within three months, stop and return failed with reason "retired: <date> <replacement, if any>" (Dec 4 2026, az204; Dec 7 2026, nbrctmc).
 Build the research and fact sheet for the practice exam with id "${id}". Its entry (name, owner, region, siblings, notes) is in tools/queue/backlog.json.
 If tools/next100/${id}/ already holds sources.md or facts.py from an earlier run (a DEFERRED.md says why it stopped), read them first and build on them: keep sources fetched in the last 30 days, re-check the rest, and fix what the deferral names before anything else.

@@ -21,6 +21,7 @@ import { ZH_STATE_CODES } from "@/data/zhStates";
 import { isViState } from "@/data/viStates";
 import { isKoState } from "@/data/koStates";
 import { SITE_URL } from "@/lib/siteUrl";
+import { DmvStateLandingFacts, dmvStateDescription, dmvStateHeroText } from "@/components/dmv/DmvStateLandingFacts";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
@@ -58,7 +59,7 @@ export async function generateMetadata({
   }
 
   const title = `${state.name} DMV 笔试模拟考试 2026 - 免费 | Tigertest`;
-  const description = `一次通过${state.name}驾照笔试。真实考试共${state.writtenTestQuestions}道题，用根据${state.name}驾驶手册编写的200道免费模拟题做好准备。现在就开始练习吧。`;
+  const description = dmvStateDescription("zh", state);
   const canonicalUrl = `${siteUrl}/zh/${state.slug}-dmv-bishi-lianxi`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
   const esUrl = `${siteUrl}/es/${state.slug}-examen-practica-dmv`;
@@ -274,8 +275,7 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
             {state.name} DMV 笔试免费模拟考试 2026
           </h1>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
-            一次通过{state.name} {state.dmvName}笔试。用根据官方驾驶手册编写的
-            200道{state.name}专属模拟题做好准备。
+            {dmvStateHeroText("zh", state, landingInfo)}
           </p>
           <Button asChild
               size="lg"
@@ -330,141 +330,8 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
           </Card>
         </div>
 
-        {/* State-Specific Content Section */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              {state.name} {state.dmvName}笔试须知
-            </h2>
-
-            <div className="space-y-6">
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  考试形式
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  {state.name} {state.dmvName}的笔试由
-                  <strong>{state.writtenTestQuestions}道选择题</strong>
-                  组成，内容涵盖交通法规、道路标志、安全驾驶知识以及
-                  {state.name}特有的规定。必须达到
-                  <strong>
-                    {state.passingScore}%（答对{rawPassing}道题）
-                  </strong>
-                  或以上才能通过。
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  最低年龄和报考资格
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  在{state.name}申请学习驾照，必须年满
-                  <strong>{permitAgeText(state.minPermitAge, "zh")}</strong>
-                  。领取学习驾照之前，必须通过笔试和视力检查。
-                </p>
-              </div>
-
-              {landingInfo.retakeInfo && (
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  没通过怎么办
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
-              </div>
-              )}
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  {state.name}特有规定
-                </h3>
-                <ul className="space-y-2">
-                  {landingInfo.notableRules.map((rule, index) => (
-                    <li key={index} className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                      <span className="text-gray-600 dark:text-gray-300">{rule}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {landingInfo.examManualChapters && (
-                <div>
-                  <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                    考试涉及的手册章节
-                  </h3>
-                  <p className="text-gray-600 dark:text-gray-300">
-                    {landingInfo.examManualChapters}
-                  </p>
-                </div>
-              )}
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  官方驾驶手册
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 mb-3">
-                  准备笔试，请认真学习
-                  <strong>{landingInfo.handbookName}</strong>
-                  。Tigertest的模拟题也是根据这本手册的内容编写的。
-                </p>
-                <a
-                  href={landingInfo.handbookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-brand-dark hover:text-brand-darker font-medium"
-                >
-                  <BookOpen className="h-4 w-4" />
-                  下载{landingInfo.handbookName}
-                  <ExternalLink className="h-3 w-3" />
-                </a>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-
-        {/* What's Included */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              {state.name}模拟考试包含的内容
-            </h2>
-            <ul className="space-y-4">
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>200道模拟题</strong>：涵盖{state.dmvName}
-                  笔试的所有主题，包括{state.name}特有的法规
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>4套50题模拟考试</strong>：在与真实{state.dmvName}
-                  考试相同的环境下练习
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>学习模式</strong>：每道题都能立即看到对错和详细解析
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>进度追踪</strong>：随时了解哪些主题已经掌握，哪些还需要练习
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>手机友好</strong>：躺在床上、坐在沙发上，随时随地用手机学习
-                </span>
-              </li>
-            </ul>
-          </CardContent>
-        </Card>
+        {/* The real test at a glance and what the practice holds for this state (shared by es, vi, ko, zh). */}
+        <DmvStateLandingFacts lang="zh" state={state} landingInfo={landingInfo} />
 
         {/* CTA Banner */}
         <div className="text-center bg-gradient-to-br from-brand to-brand-hover rounded-2xl p-8 md:p-12 mb-12">

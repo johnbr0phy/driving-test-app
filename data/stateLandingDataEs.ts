@@ -217,6 +217,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Sí. Kansas ofrece un examen escrito por internet en ks.knowtodrive.com. El examen en la oficina sigue disponible."
   },
   KY: {
+    testGivenBy: "Policía Estatal de Kentucky",
     retakeWaitTime: "7 días",
     retakeInfo: "",
     handbookUrl: "https://drive.ky.gov/driver-licensing/Pages/Driver-Manual.aspx",
@@ -230,6 +231,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "La Policía Estatal de Kentucky administra el examen escrito con cita en sus oficinas regionales de exámenes de conducir."
   },
   LA: {
+    testGivenBy: "Tu proveedor de educación vial",
     retakeWaitTime: "1 día",
     retakeInfo: "",
     handbookUrl: "https://www.expresslane.org/Pages/Driver-Guide.aspx",
@@ -317,6 +319,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   MO: {
+    testGivenBy: "Patrulla de Carreteras del Estado de Missouri",
     retakeWaitTime: "1 día",
     retakeInfo: "Puedes tomar un examen escrito de Missouri hasta dos veces al día hasta que lo apruebes.",
     handbookUrl: "https://dor.mo.gov/driver-license/manuals/",
@@ -453,6 +456,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Sí. Puedes tomar el examen de conocimientos a través de los servicios en línea del BMV de Ohio. Los solicitantes de 15 años y medio a 18 años necesitan la presencia de un adulto supervisor, y algunos solicitantes deben examinarse en persona."
   },
   OK: {
+    testGivenBy: "Service Oklahoma",
     retakeWaitTime: "1 día",
     retakeInfo: "Tienes dos intentos en línea y después debes examinarte en persona. Cada intento reprobado añade una tarifa de $4.",
     handbookUrl: "https://oklahoma.gov/dps/obtain-a-driver-license-id-card/handbooks.html",

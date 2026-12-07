@@ -21,6 +21,7 @@ import { isViState } from "@/data/viStates";
 import { isZhState } from "@/data/zhStates";
 import { isKoState } from "@/data/koStates";
 import { SITE_URL } from "@/lib/siteUrl";
+import { DmvStateLandingFacts, dmvStateDescription, dmvStateHeroText } from "@/components/dmv/DmvStateLandingFacts";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
@@ -58,7 +59,7 @@ export async function generateMetadata({
   }
 
   const title = `Examen de Práctica DMV de ${state.name} 2026 - Gratis | Tigertest`;
-  const description = `Practica para tu examen de permiso de ${state.name}. ${state.writtenTestQuestions} preguntas de práctica gratuitas basadas en el manual de conducir de ${state.name}. Empieza a practicar ahora.`;
+  const description = dmvStateDescription("es", state);
   const canonicalUrl = `${siteUrl}/es/${state.slug}-examen-practica-dmv`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
 
@@ -275,9 +276,7 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
             Examen de Práctica DMV Gratis de {state.name} 2026
           </h1>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
-            Aprueba tu examen de permiso del {state.dmvName} de {state.name} en
-            el primer intento. Practica con 200 preguntas específicas de{" "}
-            {state.name} basadas en el manual oficial de conducir.
+            {dmvStateHeroText("es", state, landingInfo)}
           </p>
           <Button asChild
               size="lg"
@@ -332,143 +331,8 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
           </Card>
         </div>
 
-        {/* State-Specific Content Section */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              Examen Escrito del {state.dmvName} de {state.name}: Lo Que
-              Necesitas Saber
-            </h2>
-
-            <div className="space-y-6">
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Formato del Examen
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  El examen escrito de conocimientos del {state.dmvName} de{" "}
-                  {state.name} consiste en{" "}
-                  <strong>
-                    {state.writtenTestQuestions} preguntas de opción múltiple
-                  </strong>{" "}
-                  que cubren leyes de tránsito, señales viales, prácticas de
-                  conducción segura y regulaciones específicas de {state.name}.
-                  Debes obtener al menos{" "}
-                  <strong>
-                    {state.passingScore}% ({rawPassing} respuestas correctas)
-                  </strong>{" "}
-                  para aprobar.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Edad Mínima y Elegibilidad
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  Debes tener al menos{" "}
-                  <strong>{permitAgeText(state.minPermitAge, "es")}</strong> para solicitar un
-                  permiso de aprendiz en {state.name}. Necesitarás aprobar el
-                  examen escrito de conocimientos y un examen de visión antes de
-                  que se emita tu permiso.
-                </p>
-              </div>
-
-              {landingInfo.retakeInfo && (
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Si Repruebas
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
-              </div>
-              )}
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Reglas Específicas de {state.name}
-                </h3>
-                <ul className="space-y-2">
-                  {landingInfo.notableRules.map((rule, index) => (
-                    <li key={index} className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                      <span className="text-gray-600 dark:text-gray-300">{rule}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Manual Oficial del Conductor
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 mb-3">
-                  Estudia el{" "}
-                  <strong>{landingInfo.handbookName}</strong> para prepararte
-                  para el examen escrito. Las preguntas de práctica de Tigertest
-                  están basadas en el material de este manual.
-                </p>
-                <a
-                  href={landingInfo.handbookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-brand-dark hover:text-brand-darker font-medium"
-                >
-                  <BookOpen className="h-4 w-4" />
-                  Descargar el {landingInfo.handbookName}
-                  <ExternalLink className="h-3 w-3" />
-                </a>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-
-        {/* What's Included */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              Qué Incluye Nuestro Examen de Práctica de {state.name}
-            </h2>
-            <ul className="space-y-4">
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>200 preguntas de práctica</strong> que cubren todos los
-                  temas del examen escrito del {state.dmvName}, incluyendo leyes
-                  específicas de {state.name}
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>4 exámenes de práctica completos</strong> con 50
-                  preguntas cada uno, simulando la experiencia real del examen del{" "}
-                  {state.dmvName}
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Modo de entrenamiento</strong> con retroalimentación
-                  instantánea y explicaciones detalladas para cada respuesta
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Seguimiento de progreso</strong> para ver qué temas ya
-                  dominas y cuáles te faltan
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Compatible con móviles</strong>: estudia en tu
-                  teléfono en la cama, en el sofá o donde sea
-                </span>
-              </li>
-            </ul>
-          </CardContent>
-        </Card>
+        {/* The real test at a glance and what the practice holds for this state (shared by es, vi, ko, zh). */}
+        <DmvStateLandingFacts lang="es" state={state} landingInfo={landingInfo} />
 
         {/* CTA Banner */}
         <div className="text-center bg-gradient-to-br from-brand to-brand-hover rounded-2xl p-8 md:p-12 mb-12">

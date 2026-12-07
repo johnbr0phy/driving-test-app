@@ -12,7 +12,7 @@ export const HUB_PAGES_UPDATED_AT = "2026-12-06"; // 2391 Inspection and Testing
 export const QUIZZES_PAGES_UPDATED_AT = "2026-10-22"; // /quizzes library and /create
 
 // State landings of real estate and insurance (lib/stateLandings.ts).
-export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-07"; // FAQ leads with the real exam (vendor, questions, pass mark, retakes) from each state's official facts; before that added short state practice tests
+export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-07"; // California and New Jersey real estate now carry official exam facts and the FAQ reads more of each state's fact rows; FAQ leads with the real exam (vendor, questions, pass mark, retakes) from each state's official facts; before that added short state practice tests
 // Topic and most-missed question pages (lib/topicPages.ts).
 export const TOPIC_PAGES_UPDATED_AT = "2026-11-14"; // CCRN (Adult) added; v2 exams (ASVAB subtests and AFQT, TEAS, HESI, GED, SAT, ACT, NCLEX, EMT) added; CDL endorsement titles; first published 2026-11-10
 

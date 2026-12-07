@@ -1,0 +1,242 @@
+"""Fact sheet for the ABO Basic (NOCE) bank. Every fact was read in a source listed in sources.md
+(2026-12-07). Rows are (segment, topic, type, fact, source tag); ids are assigned in order below.
+Do not reorder or delete rows once questions exist: append new rows at the end of the list."""
+
+_ROWS = [
+    # ---------- OPT: Ophthalmic Optics ----------
+    ("OPT", "prescriptions and transposition", "sequence", "To transpose a prescription, add the sphere and cylinder for the new sphere, change the sign of the cylinder, and change the axis by 90 degrees.", "UIowa Optics Review s.19g"),
+    ("OPT", "prescriptions and transposition", "rule", "The spherical equivalent of a prescription is the sphere power plus half the cylinder power.", "UIowa Optics Review s.19f"),
+    ("OPT", "prescriptions and transposition", "rule", "In a spherocylinder prescription the sphere power acts along the cylinder axis, and the sphere plus the cylinder acts 90 degrees away from the axis.", "Opticians' Handbook 2005, The Prescription"),
+    ("OPT", "prescriptions and transposition", "rule", "Axis notation puts zero degrees on the patient's left side, so the 180 meridian is horizontal and the 90 meridian is vertical.", "Opticians' Handbook 2005, Definitions"),
+    ("OPT", "prescriptions and transposition", "rule", "Prescribed horizontal prism is usually base in for both eyes or base out for both eyes, while vertical prism is usually base up in one eye and base down in the other.", "Opticians' Handbook 2005, Prism"),
+    ("OPT", "prescriptions and transposition", "condition", "A minus prescription with its cylinder axis at 90 has its strongest power, and so its thickest edges, along the 180 meridian.", "Opticians' Handbook 2005, Axis and Eyewear Selection"),
+    ("OPT", "prescriptions and transposition", "rule", "Base in prism has its thickest edge toward the patient's nose, and base out prism has its thickest edge toward the temple.", "Opticians' Handbook 2005, Definitions"),
+
+    ("OPT", "lens power and cylinder meridians", "rule", "A cylinder has zero power along its axis and its full power in the meridian 90 degrees from the axis.", "UIowa Optics Review s.19b"),
+    ("OPT", "lens power and cylinder meridians", "rule", "Lens power in diopters is the reciprocal of the focal length in meters, so a lens that focuses at half the distance has twice the power.", "Opticians' Handbook 2005, Near Variable Focus Lenses"),
+    ("OPT", "lens power and cylinder meridians", "rule", "A prism bends light toward its base but does not change vergence, so a prism alone cannot focus light.", "UIowa Optics Review s.17"),
+    ("OPT", "lens power and cylinder meridians", "rule", "A spherical surface has the same power in every meridian, while an aspheric surface changes its radius from the center toward the edge.", "UIowa Optics Review s.19a"),
+
+    ("OPT", "prism and Prentice's rule", "rule", "Prentice's rule gives induced prism in prism diopters as the lens power in diopters times the distance from the optical center in centimeters.", "UIowa Optics Review s.18"),
+    ("OPT", "prism and Prentice's rule", "number", "One prism diopter deviates light by 1 centimeter at a distance of 1 meter.", "UIowa Optics Review s.17"),
+    ("OPT", "prism and Prentice's rule", "rule", "Through a prism, light is bent toward the base and the image appears displaced toward the apex.", "UIowa Optics Review s.17"),
+    ("OPT", "prism and Prentice's rule", "rule", "A plus lens acts like two prisms placed base to base, and a minus lens acts like two prisms placed apex to apex.", "UIowa Optics Review s.18"),
+    ("OPT", "prism and Prentice's rule", "condition", "Looking below the optical center gives base up prism through a plus lens and base down prism through a minus lens.", "UIowa Optics Review s.18"),
+    ("OPT", "prism and Prentice's rule", "condition", "Looking through a plus lens at a point nasal to its optical center gives base out prism.", "UIowa Optics Review s.18"),
+    ("OPT", "prism and Prentice's rule", "rule", "A lens has no prismatic effect at its optical center.", "UIowa Optics Review s.18"),
+    ("OPT", "prism and Prentice's rule", "condition", "Minus lenses set with their optical centers wider than the patient's PD create base in prism, which makes the eyes diverge.", "Opticians' Handbook 2005, The Importance of Good PDs"),
+
+    ("OPT", "vertical imbalance and slab-off", "rule", "At the reading level, vertical prism from a plus lens and a minus lens is in opposite directions, so the imbalance between the two eyes is the two amounts added together.", "UIowa Optics Review s.18"),
+    ("OPT", "vertical imbalance and slab-off", "rule", "When both lenses are plus but unequal, the vertical imbalance at the reading level is the difference between the two induced prisms.", "UIowa Optics Review s.30"),
+    ("OPT", "vertical imbalance and slab-off", "rule", "Conventional slab-off adds base up prism and is placed on the lens with the most minus or least plus power.", "UIowa Optics Review s.30"),
+    ("OPT", "vertical imbalance and slab-off", "rule", "Reverse slab-off on a molded plastic lens adds base down prism and goes on the lens with the most plus or least minus power.", "UIowa Optics Review s.30"),
+    ("OPT", "vertical imbalance and slab-off", "definition", "Slab-off is made by bicentric grinding, which gives one lens two optical centers, one for distance and one for reading.", "UIowa Optics Review s.30"),
+    ("OPT", "vertical imbalance and slab-off", "rule", "Besides slab-off, vertical imbalance at near can be handled with contact lenses, dissimilar bifocal segments or separate reading glasses.", "UIowa Optics Review s.30; Opticians' Handbook 2005"),
+
+    ("OPT", "vertex distance and effective power", "rule", "Moving a minus lens closer to the eye increases its effective minus power, and moving a plus lens away from the eye increases its effective plus power.", "UIowa Optics Review s.8"),
+    ("OPT", "vertex distance and effective power", "rule", "When a correcting lens is moved closer to the eye, plus power must be added, so a myope needs less minus and a hyperope needs more plus at the cornea.", "UIowa Optics Review s.8"),
+    ("OPT", "vertex distance and effective power", "rule", "The power needed at a new lens position is the current power divided by one minus the distance moved in meters times the current power.", "UIowa Optics Review s.8"),
+
+    ("OPT", "index, Abbe value and lens weight", "definition", "The index of refraction is the speed of light in a vacuum divided by its speed in the material, so it is never less than 1.", "UIowa Optics Review s.11"),
+    ("OPT", "index, Abbe value and lens weight", "number", "Of the common lens materials, polycarbonate has a higher index than Trivex (1.53), crown glass (1.523) and CR-39 hard resin.", "UIowa Optics Review s.11; Opticians' Handbook 2005 table"),
+    ("OPT", "index, Abbe value and lens weight", "number", "Polycarbonate has an Abbe value of about 30, the lowest of the common lens materials, while CR-39 hard resin is about 58.", "Opticians' Handbook 2005 material table"),
+    ("OPT", "index, Abbe value and lens weight", "rule", "A higher Abbe value means less chromatic aberration, which shows as colour fringes off axis in strong lenses.", "EyeWiki Lens Materials"),
+    ("OPT", "index, Abbe value and lens weight", "rule", "A plus lens bends blue light more than red light, so blue comes to a focus closer to the lens.", "UIowa Optics Review s.20a"),
+    ("OPT", "index, Abbe value and lens weight", "number", "Trivex has the lowest density of the common lens materials at about 1.11 g/cm3, against about 1.21 for polycarbonate and 1.32 for CR-39.", "Opticians' Handbook 2005 material table"),
+    ("OPT", "index, Abbe value and lens weight", "rule", "High index glass makes a thinner lens than crown glass or plastic but a heavier one, because its specific gravity is higher.", "UIowa Optics Review s.11"),
+    ("OPT", "index, Abbe value and lens weight", "definition", "Specific gravity compares a material's density with that of water, and a lower value means a lighter lens of the same size.", "EyeWiki Lens Materials"),
+
+    ("OPT", "base curve, tilt and aberrations", "rule", "Modern lenses are made in minus cylinder form, with the cylinder ground on the back surface, so makers identify the base curve as the front curve.", "UIowa Optics Review s.19h"),
+    ("OPT", "base curve, tilt and aberrations", "rule", "Minus prescriptions are made on flatter front curves than plus prescriptions.", "Opticians' Handbook 2005, Lens Design"),
+    ("OPT", "base curve, tilt and aberrations", "rule", "An aspheric plus lens gets flatter from the center to the edge, while an aspheric minus lens gets steeper toward the edge.", "Opticians' Handbook 2005, Asphericity"),
+    ("OPT", "base curve, tilt and aberrations", "rule", "Tilting a spherical lens about its horizontal axis induces cylinder of the same sign as the lens with its axis at 180, plus a little extra sphere of the same sign.", "UIowa Optics Review s.19d"),
+    ("OPT", "base curve, tilt and aberrations", "sign", "Plus lenses produce pincushion distortion and minus lenses produce barrel distortion.", "UIowa Optics Review s.20c"),
+    ("OPT", "base curve, tilt and aberrations", "rule", "The base curve varies between lens makers even for the same power range, and for a multifocal it lies on the side that carries the segment.", "UIowa Optics Review s.19h"),
+
+    ("OPT", "magnification and aniseikonia", "rule", "Moving a lens away from the eye increases the magnification of a plus lens and the minification of a minus lens.", "UIowa Optics Review s.29"),
+    ("OPT", "magnification and aniseikonia", "rule", "A lens magnifies more by shape when its front curve is steeper or its center is thicker, so flattening the front curve or thinning the lens reduces magnification.", "UIowa Optics Review s.29"),
+    ("OPT", "magnification and aniseikonia", "definition", "Aniseikonia is a difference in the size or shape of the images seen by the two eyes, most often caused by spectacle correction of anisometropia.", "UIowa Optics Review s.29"),
+    ("OPT", "magnification and aniseikonia", "rule", "For anisometropia, contact lenses change image size less than spectacles do, so they usually give less aniseikonia.", "UIowa Optics Review s.29"),
+
+    ("OPT", "accommodation and range of vision", "rule", "For a corrected eye, the near point in meters is one divided by the amplitude of accommodation, so 10 D of accommodation gives a near point of 10 cm.", "UIowa Optics Review s.26"),
+    ("OPT", "accommodation and range of vision", "condition", "A myope must accommodate more for near work in contact lenses than in spectacles, and a hyperope must accommodate less.", "UIowa Optics Review s.26"),
+    ("OPT", "accommodation and range of vision", "condition", "A myope close to presbyopia may read without an add in spectacles yet need reading glasses over contact lenses.", "UIowa Optics Review s.26"),
+
+    # ---------- ANA: Ocular Anatomy, Physiology, Pathology and Refraction ----------
+    ("ANA", "eye structures and function", "role", "The sphincter muscle of the iris constricts the pupil under parasympathetic control, and the dilator muscle widens it under sympathetic control.", "EyeWiki Histology"),
+    ("ANA", "eye structures and function", "sequence", "To focus at near, the ciliary muscle contracts, the zonules slacken and the crystalline lens thickens.", "EyeWiki Histology; UIowa Optics Review s.25"),
+    ("ANA", "eye structures and function", "role", "Aqueous humor is made by the ciliary processes and drains through the trabecular meshwork into the canal of Schlemm.", "EyeWiki Histology"),
+    ("ANA", "eye structures and function", "role", "The oily outer layer of the tear film comes from the meibomian glands, the watery middle layer from the lacrimal gland, and the inner mucin layer from conjunctival goblet cells.", "EyeWiki Histology"),
+    ("ANA", "eye structures and function", "sequence", "Tears drain through the canaliculi into the lacrimal sac and then down the nasolacrimal duct into the nose.", "EyeWiki Histology"),
+    ("ANA", "eye structures and function", "role", "The corneal endothelium is a single layer of cells that pumps fluid out of the stroma to keep the cornea clear.", "EyeWiki Histology"),
+    ("ANA", "eye structures and function", "sign", "The optic disc has no photoreceptors, which makes it the blind spot of the eye.", "EyeWiki Histology"),
+    ("ANA", "eye structures and function", "role", "Rods work in dim light, cones work in bright light and give colour vision, and the center of the fovea contains cones only.", "EyeWiki Histology"),
+    ("ANA", "eye structures and function", "role", "The orbicularis oculi is the circular muscle that closes the eyelid.", "EyeWiki Histology"),
+
+    ("ANA", "eye conditions", "sign", "A cataract is clouding of the crystalline lens and typically causes glare, halos around lights and poor night vision.", "MedlinePlus Vision problems"),
+    ("ANA", "eye conditions", "sign", "Macular degeneration takes away central vision and can make straight lines look wavy.", "MedlinePlus Vision problems"),
+    ("ANA", "eye conditions", "sign", "Glaucoma damages the optic nerve gradually and is usually painless, with normal vision at first.", "MedlinePlus Vision problems"),
+    ("ANA", "eye conditions", "rule", "Amblyopia is treated by patching, or putting blurring atropine drops in, the stronger eye so that the brain must use the weaker eye.", "NEI Amblyopia"),
+    ("ANA", "eye conditions", "condition", "Amblyopia can follow from uncorrected refractive error, strabismus or a cataract in childhood.", "NEI Amblyopia"),
+    ("ANA", "eye conditions", "definition", "A scotoma is a blind spot, an area within the field of vision where nothing can be seen.", "MedlinePlus Vision problems"),
+
+    ("ANA", "refractive errors and acuity", "condition", "With-the-rule astigmatism, where the cornea is steepest vertically, is corrected by a plus cylinder at axis 90, and against-the-rule astigmatism by a plus cylinder at axis 180.", "UIowa Optics Review s.19c"),
+    ("ANA", "refractive errors and acuity", "condition", "Irregular astigmatism, as in keratoconus or corneal scarring, is corrected best with rigid contact lenses, because cylinder spectacle lenses do little for it.", "UIowa Optics Review s.19c"),
+    ("ANA", "refractive errors and acuity", "number", "Presbyopia usually becomes noticeable in a person's early to mid 40s.", "MedlinePlus Vision problems"),
+    ("ANA", "refractive errors and acuity", "number", "A 20/20 Snellen letter subtends 5 minutes of arc at 20 feet, and each stroke of the letter subtends 1 minute.", "UIowa Optics Review s.31"),
+    ("ANA", "refractive errors and acuity", "rule", "The far point of an emmetropic eye is at infinity, while the far point of an uncorrected myopic eye lies between the cornea and infinity.", "UIowa Optics Review s.24, 26"),
+    ("ANA", "refractive errors and acuity", "condition", "Axial myopia is an eye of normal power that is too long, while refractive myopia is an eye of normal length with too much power.", "UIowa Optics Review s.22"),
+
+    ("ANA", "muscle balance and cover tests", "rule", "Base in prism neutralizes an exo deviation, base out an eso deviation, base down a hyper deviation and base up a hypo deviation.", "EyeWiki Motor Testing"),
+    ("ANA", "muscle balance and cover tests", "rule", "The cover-uncover test detects a manifest deviation (tropia), while the alternate cover test brings out the total deviation, manifest plus latent.", "EyeWiki Motor Testing"),
+    ("ANA", "muscle balance and cover tests", "sign", "In the corneal light reflex test, a reflex displaced toward the nose points to exotropia and one displaced toward the temple points to esotropia.", "EyeWiki Motor Testing"),
+    ("ANA", "muscle balance and cover tests", "sign", "A plus spectacle lens makes a measured eye deviation look smaller and a minus lens makes it look larger.", "UIowa Optics Review s.18"),
+
+    # ---------- PRO: Ophthalmic Products ----------
+    ("PRO", "frame materials", "role", "Monel, an alloy of copper and nickel, is the most used frame metal and is easy to shape.", "Opticians' Handbook 2005 frame materials table"),
+    ("PRO", "frame materials", "role", "Beta titanium is an alloy of titanium and vanadium that contains no nickel and is more flexible than pure titanium.", "Opticians' Handbook 2005 frame materials table"),
+    ("PRO", "frame materials", "condition", "Zyl (cellulose acetate) softens with wear and needs readjusting, can dry out and turn brittle with age, and is dissolved by acetone.", "Opticians' Handbook 2005 frame materials table"),
+    ("PRO", "frame materials", "rule", "A zyl temple needs a metal core wire for rigidity.", "Opticians' Handbook 2005 frame materials table"),
+    ("PRO", "frame materials", "condition", "Cellulose propionate is injection molded and lighter than acetate, bubbles with too much heat, and must not be cleaned with acetone or alcohol.", "Opticians' Handbook 2005 frame materials table"),
+    ("PRO", "frame materials", "role", "Optyl contains no plasticizers to dry out and has a high shape memory.", "Opticians' Handbook 2005 frame materials table"),
+    ("PRO", "frame materials", "condition", "Grilamid frames have no plasticizers and take thin lenses by cold glazing, without heating the frame.", "Opticians' Handbook 2005 frame materials table"),
+    ("PRO", "frame materials", "condition", "Frames of injection-molded plastic are generally made to fit as they are and cannot be adjusted the way acetate and metal temples can.", "20/20 CE Fit Guide"),
+
+    ("PRO", "lens materials and impact", "number", "Polycarbonate's impact strength allows minus lenses with centers as thin as 1.0 mm, against 2.0 mm for hard resin.", "Opticians' Handbook 2005, Thinner and Lighter"),
+    ("PRO", "lens materials and impact", "condition", "Glass lenses must be chemically or heat tempered to be impact resistant, and the highest index glass lenses cannot be tempered.", "EyeWiki Lens Materials"),
+    ("PRO", "lens materials and impact", "condition", "Polycarbonate is the most easily scratched plastic lens material, so it is supplied with a scratch-resistant coating.", "EyeWiki Lens Materials"),
+    ("PRO", "lens materials and impact", "rule", "Polycarbonate is the lens material recommended for children, active wearers and safety eyewear because of its impact resistance.", "EyeWiki Lens Materials"),
+    ("PRO", "lens materials and impact", "condition", "Clear crown glass absorbs the least ultraviolet of the common lens materials, while polycarbonate absorbs it without an added dye.", "Opticians' Handbook 2005, Ultraviolet Absorption"),
+    ("PRO", "lens materials and impact", "condition", "Glass has the most scratch-resistant surface of the lens materials but is the heaviest, and CR-39 weighs about half as much.", "EyeWiki Lens Materials"),
+    ("PRO", "lens materials and impact", "rule", "Higher index materials give thinner edges in minus lenses and thinner centers in plus lenses for the same power.", "Opticians' Handbook 2005, Thinner and Lighter"),
+
+    ("PRO", "multifocal and aspheric designs", "rule", "Image jump happens at the top edge of a bifocal segment and is absent when the segment's optical center sits at the top of the segment.", "UIowa Optics Review s.30"),
+    ("PRO", "multifocal and aspheric designs", "rule", "Image jump is worse with a round top segment than a flat top, because the round segment's optical center lies farther below the segment top.", "UIowa Optics Review s.30"),
+    ("PRO", "multifocal and aspheric designs", "rule", "For a myope, a flat top bifocal is preferred because it keeps both image jump and image displacement small.", "UIowa Optics Review s.30"),
+    ("PRO", "multifocal and aspheric designs", "rule", "For a hyperope, a round top bifocal reduces image displacement at the reading level, because the segment's base down effect offsets the base up prism of the plus lens.", "UIowa Optics Review s.30"),
+    ("PRO", "multifocal and aspheric designs", "condition", "Fused bifocals use a segment of higher index glass set into a crown glass lens, which cannot be done in plastic; plastic bifocals are one piece with two curves.", "UIowa Optics Review s.30"),
+    ("PRO", "multifocal and aspheric designs", "rule", "Aspheric plus lenses use flatter front curves than spherical designs, so they look flatter and magnify the wearer's eyes less.", "Opticians' Handbook 2005, Asphericity"),
+    ("PRO", "multifocal and aspheric designs", "rule", "Frames with a high wrap angle need lenses digitally compensated for the wrap to limit power error and distortion.", "20/20 CE Fit Guide"),
+
+    ("PRO", "tints, polarized and photochromic lenses", "rule", "Glare reflected from flat surfaces such as wet roads or water is horizontally polarized, and a polarized lens absorbs it.", "Opticians' Handbook 2005, Photochromics and Polarized Lenses"),
+    ("PRO", "tints, polarized and photochromic lenses", "condition", "Photochromic lenses are activated by ultraviolet light, so they darken poorly behind a car windshield, which absorbs UV.", "Opticians' Handbook 2005, Photochromics and Polarized Lenses"),
+    ("PRO", "tints, polarized and photochromic lenses", "condition", "Polarized lenses can make liquid crystal instrument displays hard to read.", "Opticians' Handbook 2005, sunwear table"),
+    ("PRO", "tints, polarized and photochromic lenses", "role", "A polarized lens works by a polarizing filter held inside the lens, not by a coating on its surface.", "Opticians' Handbook 2005, Photochromics and Polarized Lenses"),
+    ("PRO", "tints, polarized and photochromic lenses", "rule", "For low light sports, yellow or orange tints are recommended, while gray or brown are the general choices for driving in sun.", "Opticians' Handbook 2005, sunwear table"),
+
+    ("PRO", "glare and anti-reflective lenses", "condition", "Anti-reflective lenses reduce the ghost images and halos seen around lights when driving at night.", "Opticians' Handbook 2005, AR Lenses"),
+
+    ("PRO", "low vision magnifiers", "number", "The rated magnification of a simple magnifier is its power in diopters divided by 4, based on a 25 cm reference distance.", "UIowa Optics Review s.27h"),
+    ("PRO", "low vision magnifiers", "rule", "A stronger reading lens magnifies by making the wearer hold the page closer, and halving the working distance doubles the image size.", "UIowa Optics Review s.27a"),
+    ("PRO", "low vision magnifiers", "definition", "Large print is relative size magnification, while hand magnifiers and telescopes give angular magnification.", "UIowa Optics Review s.27b, 27c"),
+
+    # ---------- INS: Instrumentation ----------
+    ("INS", "lensometer", "sequence", "Before reading any lens on a manual lensometer, the eyepiece is focused for the examiner's own eye, by turning it toward plus and then slowly back until the reticle is sharp.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "sign", "On a manual lensometer, a spherical lens brings both sets of target lines into focus at the same power wheel setting.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "rule", "On a manual lensometer, the cylinder power is the difference between the two power wheel readings at which each set of lines is sharp.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "sequence", "To read a spherocylinder, the sphere lines are focused first with the axis wheel turned to sharpen them, then the power wheel alone is turned until the cylinder lines focus.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "rule", "If the cylinder lines come into focus before the sphere lines, the examiner stops and turns the axis wheel 90 degrees, which brings the sphere lines into focus instead.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "number", "Each concentric ring of the lensometer reticle stands for 1 prism diopter of displacement of the target.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "rule", "In a lensometer the base of the prism lies in the direction the target is displaced: toward the nose is base in, toward the temple base out, up is base up and down is base down.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "rule", "When prism moves the target beyond the reticle rings, a loose prism held with its base opposite, or the prism compensating device, is used to bring the target back to center.", "EyeWiki Lensometry"),
+    ("INS", "lensometer", "rule", "A lensometer normally reads back vertex power, with the back surface of the lens against the lens stop and the temples pointing away from the examiner.", "UIowa Optics Review s.39b; EyeWiki Lensometry"),
+    ("INS", "lensometer", "rule", "A bifocal add is read as front vertex power, with the glasses turned around so the front surface rests against the lens stop.", "UIowa Optics Review s.39b; Opticians' Handbook 2005 checklist"),
+    ("INS", "lensometer", "condition", "A strong add read from the back vertex measures stronger than it really is.", "UIowa Optics Review s.39b"),
+    ("INS", "lensometer", "sequence", "When verifying a pair, the stronger lens is read and dotted first, and the stage is left at the same height for the second lens so that vertical imbalance shows.", "Opticians' Handbook 2005 checklist"),
+    ("INS", "lensometer", "rule", "When verifying glasses, both eyewires rest on the lensometer stage so that the cylinder axis is read correctly.", "Opticians' Handbook 2005 checklist"),
+    ("INS", "lensometer", "rule", "On a progressive lens, the distance power is read in the distance checking circle and prism is read at the prism reference point, not at the fitting cross.", "Opticians' Handbook 2005 checklist"),
+    ("INS", "lensometer", "rule", "The optical center of a lens is found by moving the lens until the target lines cross at the center of the reticle, and it is then marked with the marking pen.", "EyeWiki Lensometry"),
+
+    ("INS", "lens clock", "role", "A lens clock has two fixed outer pins and a spring-loaded center pin, and it measures the sagittal depth of a surface.", "UIowa Optics Review s.39a"),
+    ("INS", "lens clock", "number", "A standard lens clock shows surface power in diopters for a material of index 1.53.", "UIowa Optics Review s.39a"),
+    ("INS", "lens clock", "condition", "On a material with an index above 1.53 a lens clock reads less than the true surface power, and on a lower index material it reads more.", "UIowa Optics Review s.39a"),
+    ("INS", "lens clock", "sign", "A lens clock reads zero on a flat surface, because the center pin is then level with the two outer pins.", "UIowa Optics Review s.39a"),
+    ("INS", "lens clock", "role", "A lens clock is used to find a lens's base curve and to tell whether the cylinder is on the front surface (plus cylinder form) or the back.", "UIowa Optics Review s.39a"),
+
+    ("INS", "PD and vertex instruments", "rule", "A corneal reflex pupillometer is set to infinity for a distance PD and to the working distance, such as 40 cm, for a near PD.", "Opticians' Handbook 2005, Using the Pupillometer"),
+    ("INS", "PD and vertex instruments", "rule", "With a pupillometer, monocular PDs are taken, and an eye is occluded if the patient cannot fix the target with both eyes.", "Opticians' Handbook 2005, Using the Pupillometer"),
+    ("INS", "PD and vertex instruments", "role", "A distometer measures vertex distance, from the back surface of the lens to the apex of the cornea.", "20/20 CE Fit Guide"),
+    ("INS", "PD and vertex instruments", "rule", "With a PD ruler, measuring from the inner pupil edge of one eye to the outer pupil edge of the other gives the same distance as center to center.", "Opticians' Handbook 2005, PD Distance with a Ruler"),
+    ("INS", "PD and vertex instruments", "sequence", "For a ruler PD, the patient looks at the examiner's left eye while the zero is set at the patient's right eye, then at the examiner's right eye while the reading is taken at the patient's left eye.", "Opticians' Handbook 2005, PD Distance with a Ruler"),
+
+    ("INS", "hand tools and progressive markings", "role", "A half-padded plier is used to bend the temple butt end of a metal frame in or out.", "20/20 CE Fit Guide"),
+    ("INS", "hand tools and progressive markings", "role", "Wide angling pliers or parallel jaw pliers are used to raise or lower a temple to change the pantoscopic angle.", "Opticians' Handbook 2005, Basic Adjusting"),
+    ("INS", "hand tools and progressive markings", "number", "A progressive lens carries two engraved alignment marks 34 mm apart, with the prism reference point midway between them.", "20/20 CE Fit Guide"),
+    ("INS", "hand tools and progressive markings", "rule", "On a progressive lens, the add power is engraved under the temporal alignment mark and the maker's design symbol under the nasal mark.", "20/20 CE Fit Guide"),
+    ("INS", "hand tools and progressive markings", "rule", "Progressive lens engravings are found on a plus lens by looking through it across a light and dark border, and on a minus lens by reflecting an overhead light off the front surface.", "Opticians' Handbook 2005, Lens Design"),
+
+    # ---------- DSP: Dispensing Procedures ----------
+    ("DSP", "frame selection and lens thickness", "condition", "A frame that is too wide leaves the eyes sitting toward the bridge, which thickens the temporal edges of minus lenses.", "20/20 CE Fit Guide"),
+    ("DSP", "frame selection and lens thickness", "condition", "Decentering a minus lens thickens the edge opposite the direction of decentration, while decentering a plus lens thickens the edge toward it.", "20/20 CE Fit Guide"),
+    ("DSP", "frame selection and lens thickness", "rule", "The effective diameter of a lens shape is twice its longest radius from the geometric center, and a larger effective diameter gives a thicker finished lens.", "Opticians' Handbook 2005, Lens Formula Tips"),
+    ("DSP", "frame selection and lens thickness", "rule", "The minimum lens blank size for a frame is worked out from the effective diameter together with the decentration.", "20/20 CE Fit Guide; Opticians' Handbook 2005"),
+    ("DSP", "frame selection and lens thickness", "condition", "When the strongest meridian of a prescription lies near 180, decentration adds the most thickness, so a frame that puts the pupils near the lens centers is chosen.", "Opticians' Handbook 2005, Lens Formula Tips"),
+    ("DSP", "frame selection and lens thickness", "condition", "When the strongest meridian lies near 90, or vertical prism is prescribed, a deep frame with a large B measurement is avoided.", "Opticians' Handbook 2005, Lens Formula Tips"),
+    ("DSP", "frame selection and lens thickness", "condition", "Thicker centers in strong plus lenses magnify more, which narrows the wearer's field of view and makes the eyes look larger.", "Opticians' Handbook 2005, Lens Formula Tips"),
+
+    ("DSP", "frame alignment and adjustment", "sign", "A frame in standard alignment, laid upside down on a table, touches at four points and does not rock.", "20/20 CE Fit Guide; Opticians' Handbook 2005"),
+    ("DSP", "frame alignment and adjustment", "number", "A correctly fitted frame touches the wearer at three points only: the bridge of the nose and the side of the head behind each ear.", "20/20 CE Fit Guide"),
+    ("DSP", "frame alignment and adjustment", "rule", "Bending a temple down increases pantoscopic angle, and bending it up decreases it.", "20/20 CE Fit Guide"),
+    ("DSP", "frame alignment and adjustment", "rule", "A lens is pulled closer to the face by bending the temple butt end out, and moved away from the face by bending it in.", "20/20 CE Fit Guide"),
+    ("DSP", "frame alignment and adjustment", "rule", "To raise one side of the frame front on the face, the temple on that same side is bent down.", "Opticians' Handbook 2005, Basic Adjusting"),
+    ("DSP", "frame alignment and adjustment", "rule", "Moving adjustable nose pads closer together raises the frame on the face, and spreading them apart lowers it.", "20/20 CE Fit Guide"),
+    ("DSP", "frame alignment and adjustment", "rule", "Raising the nose pads on their pad arms lowers the frame on the face, and lowering the pads raises it.", "Opticians' Handbook 2005, Adjusting Nose Pads"),
+    ("DSP", "frame alignment and adjustment", "number", "Nose pads should rest about halfway between the crest of the nose and the inner corner of the eye, flat against the nose.", "Opticians' Handbook 2005, Adjusting Nose Pads"),
+    ("DSP", "frame alignment and adjustment", "rule", "The temple bend should start just behind the top of the ear, and the temple should lie along the ear without pressing on the mastoid bone.", "20/20 CE Fit Guide"),
+    ("DSP", "frame alignment and adjustment", "number", "When temple length and bend are right, the temple tip ends half to two thirds of the way down the back of the ear.", "20/20 CE Fit Guide"),
+    ("DSP", "frame alignment and adjustment", "sequence", "A lens is put into a heated zyl eyewire from the front, with the temporal side seated first, then the top, then the nasal side.", "Opticians' Handbook 2005, Inserting Lenses"),
+    ("DSP", "frame alignment and adjustment", "rule", "In standard alignment the open temples are parallel to each other and both eyewires carry the same pantoscopic angle.", "20/20 CE Fit Guide"),
+
+    ("DSP", "PD and centration", "rule", "The frame PD, or distance between centers, is the eye size plus the bridge size.", "Opticians' Handbook 2005, Definitions"),
+    ("DSP", "PD and centration", "definition", "Decentration is the distance the optical center must be moved from the geometric center of the eyewire to line up with the patient's pupil.", "20/20 CE Fit Guide"),
+    ("DSP", "PD and centration", "rule", "Progressive lenses are ordered with monocular distance PDs, while flat top bifocals and trifocals are normally ordered with a binocular near PD.", "Opticians' Handbook 2005, PD, OC and Seg Height Tips"),
+    ("DSP", "PD and centration", "rule", "Lenses are generally decentered inward, because the eyes usually sit closer to the bridge than to the temples.", "20/20 CE Fit Guide"),
+    ("DSP", "PD and centration", "rule", "For a near PD taken with a ruler, the patient looks at the center of the examiner's bridge.", "Opticians' Handbook 2005, Near PD"),
+
+    ("DSP", "segment and fitting heights", "rule", "A progressive fitting height is measured from the pupil center to the deepest part of the eyewire, which may not be directly below the pupil.", "20/20 CE Fit Guide"),
+    ("DSP", "segment and fitting heights", "rule", "As a starting point, the top of a bifocal segment is set at the top of the lower lid and the top of a trifocal segment at the lower edge of the pupil.", "Opticians' Handbook 2005, Segment Fitting Height"),
+    ("DSP", "segment and fitting heights", "rule", "Fitting heights are measured with the dispenser directly in front of the patient at the same eye level, to avoid parallax error.", "20/20 CE Fit Guide; Opticians' Handbook 2005"),
+    ("DSP", "segment and fitting heights", "sequence", "The frame is adjusted to fit the patient before PD and height measurements are taken, not after.", "20/20 CE Fit Guide"),
+    ("DSP", "segment and fitting heights", "rule", "Fitting heights are measured for each eye separately, because one pupil is often higher than the other.", "20/20 CE Fit Guide"),
+    ("DSP", "segment and fitting heights", "condition", "A bifocal worn mostly while standing is set 1 to 2 mm lower than the starting height, and a pair used only for reading is set higher.", "Opticians' Handbook 2005, Segment Fitting Height"),
+    ("DSP", "segment and fitting heights", "rule", "The fitting cross of a progressive lens is placed in front of the center of the pupil.", "Opticians' Handbook 2005; 20/20 CE Fit Guide"),
+
+    ("DSP", "tilt, wrap and vertex as worn", "number", "Martin's rule lowers the optical center 1 mm for every 2 degrees of pantoscopic tilt.", "20/20 CE Fit Guide"),
+    ("DSP", "tilt, wrap and vertex as worn", "number", "Progressive lenses are fitted with about 7 to 10 degrees of pantoscopic tilt.", "Opticians' Handbook 2005; 20/20 CE Fit Guide"),
+    ("DSP", "tilt, wrap and vertex as worn", "rule", "A short vertex distance gives the widest field of view through a progressive lens.", "Opticians' Handbook 2005, Segment Fitting Height"),
+    ("DSP", "tilt, wrap and vertex as worn", "rule", "Pantoscopic tilt means the bottom of the lens sits closer to the face than the top, which widens the near zone of a progressive lens.", "20/20 CE Fit Guide"),
+    ("DSP", "tilt, wrap and vertex as worn", "rule", "Face form is added to a frame when the optical centers are decentered nasally, so that the lens axis lines up with the wearer's line of sight.", "20/20 CE Fit Guide"),
+    ("DSP", "tilt, wrap and vertex as worn", "rule", "For lenses compensated for position of wear, the finished glasses must be adjusted back to the tilt, wrap and vertex values that were sent to the lab.", "20/20 CE Fit Guide"),
+
+    # ---------- LAW: Laws, Regulations and Standards ----------
+    ("LAW", "FDA impact resistance", "rule", "Under the FDA rule, eyeglasses and sunglasses must be fitted with impact-resistant lenses unless a physician or optometrist finds such lenses will not meet the patient's visual needs.", "21 CFR 801.410(c)(1)"),
+    ("LAW", "FDA impact resistance", "rule", "When a prescriber orders lenses that are not impact resistant, the FDA rule requires the order in writing and written notice to the patient.", "21 CFR 801.410(c)(1)"),
+    ("LAW", "FDA impact resistance", "number", "The FDA drop ball test drops a 5/8 inch steel ball weighing about 0.56 ounce from a height of 50 inches onto the lens.", "21 CFR 801.410(d)(2)"),
+    ("LAW", "FDA impact resistance", "rule", "Under the FDA rule finished glass prescription lenses are drop ball tested one by one, apart from the special lens types the rule excuses from the test, while plastic lenses may be tested by a statistical sample of each batch.", "21 CFR 801.410(c)(3)"),
+    ("LAW", "FDA impact resistance", "condition", "Slab-off, prism segment multifocal, lenticular cataract, myodisc and cemented lenses must be impact resistant but are exempt from the drop ball test itself.", "21 CFR 801.410(c)(3)"),
+    ("LAW", "FDA impact resistance", "number", "The FDA rule requires records of impact testing and of the sale or distribution of lenses to be kept for 3 years.", "21 CFR 801.410(e), (f)"),
+    ("LAW", "FDA impact resistance", "sign", "In the FDA drop ball test a lens fails if it cracks through its whole thickness across a complete diameter into two or more pieces, or if material visible to the naked eye comes off the back surface.", "21 CFR 801.410(d)(2)"),
+
+    ("LAW", "ANSI Z80.1 tolerances", "number", "As 20/20 Magazine summarised ANSI Z80.1 in 2019, sphere power on single vision and multifocal lenses up to 6.50 D may vary by 0.13 D, and above 6.50 D by 2 percent of the power.", "20/20 ANSI 2019"),
+    ("LAW", "ANSI Z80.1 tolerances", "number", "As 20/20 Magazine summarised ANSI Z80.1 in 2019, cylinder power up to 2.00 D may vary by 0.13 D, and cylinder above 2.00 D up to 4.50 D by 0.15 D.", "20/20 ANSI 2019"),
+    ("LAW", "ANSI Z80.1 tolerances", "number", "The Opticians' Handbook 2005 gives the generally accepted prism imbalance between a pair of lenses as one third of a prism diopter vertically and two thirds horizontally.", "Opticians' Handbook 2005, Prism Imbalance"),
+
+    ("LAW", "OSHA safety eyewear", "rule", "OSHA requires eye protection with side protection where there is a hazard from flying objects, and accepts clip-on or slide-on side shields that meet the standard.", "29 CFR 1910.133(a)(2)"),
+    ("LAW", "OSHA safety eyewear", "rule", "Under OSHA, a worker who wears prescription lenses must use protection that has the prescription built in or that fits over the glasses without disturbing either set of lenses.", "29 CFR 1910.133(a)(3)"),
+    ("LAW", "OSHA safety eyewear", "rule", "OSHA requires eye and face protection to be distinctly marked so the manufacturer can be identified, and to comply with a listed edition of ANSI Z87.1.", "29 CFR 1910.133(a)(4), (b)(1)"),
+
+    ("LAW", "FTC Eyeglass Rule", "rule", "Under the FTC Eyeglass Rule the prescriber gives the patient a copy of the prescription right after the refraction, without being asked and before anyone in the office offers to sell glasses.", "FTC Eyeglass Rule guide"),
+    ("LAW", "FTC Eyeglass Rule", "rule", "Under the FTC Eyeglass Rule a prescriber may not charge an extra fee for the prescription, require a purchase, or make the patient sign a waiver to get it.", "FTC Eyeglass Rule guide"),
+    ("LAW", "FTC Eyeglass Rule", "number", "A prescriber with a financial interest in selling eyeglasses must get the patient's signed confirmation that the prescription was received and keep it for at least 3 years.", "FTC Eyeglass Rule guide"),
+    ("LAW", "FTC Eyeglass Rule", "condition", "The FTC Eyeglass Rule does not require pupillary distance on a prescription, though some states do.", "FTC Eyeglass Rule guide"),
+    ("LAW", "FTC Eyeglass Rule", "condition", "A prescriber may hold back the prescription until the exam is paid for only if immediate payment is required of every exam patient, and proof of insurance counts as payment.", "FTC Eyeglass Rule guide"),
+    ("LAW", "FTC Eyeglass Rule", "condition", "A prescription may be delivered digitally in place of paper only when the patient has agreed to that specific method and can download and print it.", "FTC Eyeglass Rule guide"),
+
+    ("LAW", "privacy and hand hygiene", "rule", "Under HIPAA a covered entity may use and disclose protected health information for treatment, payment and health care operations without a signed authorization, and asking for consent is optional.", "45 CFR 164.506(a), (b)"),
+    ("LAW", "privacy and hand hygiene", "rule", "Under HIPAA a covered entity may send protected health information to another health care provider for that provider's treatment of the patient.", "45 CFR 164.506(c)(2)"),
+    ("LAW", "privacy and hand hygiene", "condition", "CDC prefers alcohol-based hand sanitizer over soap and water in most clinical situations, unless the hands are visibly soiled.", "CDC Hand Hygiene"),
+    ("LAW", "privacy and hand hygiene", "number", "CDC recommends hand sanitizer with at least 60 percent alcohol, rubbed over all surfaces until dry, which takes about 20 seconds.", "CDC Hand Hygiene"),
+]
+
+FACTS = [("F%03d" % (i + 1), seg, typ, text, tag) for i, (seg, _topic, typ, text, tag) in enumerate(_ROWS)]
+TOPICS = {"F%03d" % (i + 1): topic for i, (_seg, topic, _typ, _text, _tag) in enumerate(_ROWS)}

@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  abo: {
+    answer:
+      "The ABO Basic exam is the National Opticianry Competency Examination (NOCE), the American Board of Opticianry's certification exam for dispensing opticians in the United States. It has 125 multiple-choice questions, some of them unscored pretest items, and a 2-hour limit. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish it as a percentage.",
+    rows: [
+      { label: "Questions", value: "125 multiple choice, 4 options each (some unscored pretest items)" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "Set by a panel (Modified Angoff), not published as a percentage" },
+      { label: "Domains", value: "Optics 25%, Products 20%, Dispensing 20%, Instrumentation 15%, Anatomy 10%, Laws 10%" },
+      { label: "Delivery", value: "Prometric test centre or remote proctoring" },
+      { label: "Retakes", value: "After 14 days; 90-day wait after a third failed attempt" },
+    ],
+    basedOn: "the ABO-NCLE Basic Exam Handbook (February 2025) and its NOCE Basic Test Specifications, checked December 2026",
+    source: { name: "ABO-NCLE: Basic Exam Handbook", url: "https://www.abo-ncle.org/common/Uploaded%20files/Documents/Exam%20Handbooks%20Feb%2025/ABO-NCLE%20Basic%20Exam%20Handbook%20February%202025.pdf" },
+  },
   carssteam: {
     answer:
       "The Red Seal Steamfitter/Pipefitter exam is the interprovincial exam for the trade in Canada (Steamfitter, trade code 307A, in Ontario). It has 130 multiple-choice questions with four options each, a pass mark of 70%, and four hours to write it.",

@@ -242,6 +242,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    aboOptics: "Ophthalmic Optics",
+    aboAnatomy: "Ocular Anatomy, Pathology & Refraction",
+    aboProducts: "Ophthalmic Products",
+    aboInstruments: "Instrumentation",
+    aboDispensing: "Dispensing Procedures",
+    aboLaws: "Laws, Regulations & Standards",
     carssteamCommon: "Safety, Tools & Job Planning",
     carssteamPiping: "Fabrication, Piping & Valves",
     carssteamRigging: "Rigging & Lifting",

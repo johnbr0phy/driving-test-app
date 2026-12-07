@@ -1,0 +1,44 @@
+{
+ "_": "Topic plan for the ABO Basic (NOCE) bank (2026-12-07). Topics follow the sub-items of the NOCE Basic Test Specifications in the ABO-NCLE Basic Exam Handbook (February 2025); group is the domain number. Targets sum to each category's pool (52, 20, 40, 28, 40, 20). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "caseShareMin": 0,
+ "topics": [
+  {"name": "prescriptions and transposition", "group": 1, "target": 7, "min": 5, "max": 9},
+  {"name": "lens power and cylinder meridians", "group": 1, "target": 5, "min": 3, "max": 7},
+  {"name": "prism and Prentice's rule", "group": 1, "target": 8, "min": 6, "max": 10},
+  {"name": "vertical imbalance and slab-off", "group": 1, "target": 5, "min": 3, "max": 7},
+  {"name": "vertex distance and effective power", "group": 1, "target": 5, "min": 3, "max": 7},
+  {"name": "index, Abbe value and lens weight", "group": 1, "target": 7, "min": 5, "max": 9},
+  {"name": "base curve, tilt and aberrations", "group": 1, "target": 6, "min": 4, "max": 8},
+  {"name": "magnification and aniseikonia", "group": 1, "target": 4, "min": 2, "max": 6},
+  {"name": "accommodation and range of vision", "group": 1, "target": 5, "min": 3, "max": 7},
+
+  {"name": "eye structures and function", "group": 2, "target": 8, "min": 6, "max": 10},
+  {"name": "eye conditions", "group": 2, "target": 5, "min": 3, "max": 7},
+  {"name": "refractive errors and acuity", "group": 2, "target": 4, "min": 2, "max": 6},
+  {"name": "muscle balance and cover tests", "group": 2, "target": 3, "min": 2, "max": 5},
+
+  {"name": "frame materials", "group": 3, "target": 10, "min": 8, "max": 12},
+  {"name": "lens materials and impact", "group": 3, "target": 8, "min": 6, "max": 10},
+  {"name": "multifocal and aspheric designs", "group": 3, "target": 8, "min": 6, "max": 10},
+  {"name": "tints, polarized and photochromic lenses", "group": 3, "target": 6, "min": 4, "max": 8},
+  {"name": "glare and anti-reflective lenses", "group": 3, "target": 4, "min": 2, "max": 5},
+  {"name": "low vision magnifiers", "group": 3, "target": 4, "min": 2, "max": 6},
+
+  {"name": "lensometer", "group": 4, "target": 13, "min": 10, "max": 15},
+  {"name": "lens clock", "group": 4, "target": 6, "min": 4, "max": 8},
+  {"name": "PD and vertex instruments", "group": 4, "target": 4, "min": 2, "max": 6},
+  {"name": "hand tools and progressive markings", "group": 4, "target": 5, "min": 3, "max": 7},
+
+  {"name": "frame selection and lens thickness", "group": 5, "target": 8, "min": 6, "max": 10},
+  {"name": "frame alignment and adjustment", "group": 5, "target": 12, "min": 9, "max": 14},
+  {"name": "PD and centration", "group": 5, "target": 7, "min": 5, "max": 9},
+  {"name": "segment and fitting heights", "group": 5, "target": 7, "min": 5, "max": 9},
+  {"name": "tilt, wrap and vertex as worn", "group": 5, "target": 6, "min": 4, "max": 8},
+
+  {"name": "FDA impact resistance", "group": 6, "target": 7, "min": 5, "max": 9},
+  {"name": "ANSI Z80.1 tolerances", "group": 6, "target": 3, "min": 2, "max": 4},
+  {"name": "OSHA safety eyewear", "group": 6, "target": 3, "min": 2, "max": 4},
+  {"name": "FTC Eyeglass Rule", "group": 6, "target": 4, "min": 3, "max": 6},
+  {"name": "privacy and hand hygiene", "group": 6, "target": 3, "min": 2, "max": 5}
+ ]
+}

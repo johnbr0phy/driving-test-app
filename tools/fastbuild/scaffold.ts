@@ -364,12 +364,15 @@ function themeBlock(): string {
     // Lively colours first, at any hue; near-black and grey only when nothing else is free
     // (Dec 7 2026: three of six themes came out at 25% 14% because the spec's hue was tried
     // at every saturation and lightness before a neighbouring hue).
+    // Fine steps since Dec 8 2026: the coarse grid ran out at 676 themes (nycfood). At 677 themes
+    // about 27 lively and 66 slots in all were left; after that the clash rule itself must change.
+    const steps = (from: number, to: number, by: number) => Array.from({ length: Math.floor((to - from) / by) + 1 }, (_, i) => from + i * by);
     const tiers: Array<[number[], number[]]> = [
-      [[s, 70, 55, 85], [l, 30, 26, 34, 22, 38]],
-      [[40, 100, 25], [18, 42, 14, 46]],
+      [[s, 70, 55, 85, ...steps(45, 100, 5)], [l, 30, 26, 34, 22, 38, ...steps(20, 60, 2)]],
+      [steps(20, 100, 5), steps(12, 60, 2)],
     ];
     search: for (const [sats, lights] of tiers) {
-      for (let dh = 0; dh <= 180; dh += 3) {
+      for (let dh = 0; dh <= 180; dh += 1) {
         for (const sign of dh === 0 ? [1] : [1, -1]) {
           const ch = (((h + sign * dh) % 360) + 360) % 360;
           for (const cs of sats) {

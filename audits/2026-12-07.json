@@ -1,0 +1,94 @@
+{
+ "runId": "2026-12-07-dd7989",
+ "at": "2026-12-07T19:45:58.667Z",
+ "model": "claude-opus-5-5",
+ "blindModel": "claude-haiku-5-5",
+ "batchOutcomes": {
+  "succeeded": 86
+ },
+ "checked": 43,
+ "blindChecked": 43,
+ "disagreements": 26,
+ "adjudicated": 43,
+ "findings": [
+  {
+   "examId": "cahunteron",
+   "questionId": "CAHON-RUL-009",
+   "file": "data/ontario-hunter-education-questions.json",
+   "trigger": [
+    "source",
+    "freshness"
+   ],
+   "notes": [
+    "An official source page for this exam changed recently; check the question is still correct.",
+    "Upcoming or past change to the real exam (2027-01-01): O. Reg. 121/26 amendments to O. Reg. 665/98 take effect: digital tags and labels, new tag attachment wording, 15-year-old apprentices in two cases. The FishHuntON licensing system launches December 10, 2026."
+   ],
+   "key": [
+    "A"
+   ],
+   "blind": {
+    "answer": [
+     "C"
+    ],
+    "confidence": "medium",
+    "defensibleOthers": [
+     "B"
+    ],
+    "problem": "The question doesn't state the rule it relies on. Ontario requires at least 400 sq in of solid fluorescent orange visible from all directions, worn above the waist, so the answer depends on that standard. Option B is arguable if the silver stripes are treated as non-orange material that reduces the qualifying area, but the question gives no area figures, so it is ambiguous."
+   },
+   "disagreed": true,
+   "verdict": {
+    "verdict": "ambiguous",
+    "confidence": "medium",
+    "correctAnswer": [
+     "A"
+    ],
+    "reason": "O. Reg. 665/98 s. 26 requires a solid hunter orange garment covering at least 400 sq in above the waist, visible from all sides, plus a hunter orange head cover. The stem gives no areas, so no option clearly fails. The key's own explanation says option A only \"may not qualify\". Option C can also fail if the pack blocks the orange from behind, and B depends on how much orange remains, so more than one option is defensible.",
+    "fix": "Rewrite the stem: \"Ontario requires hunter orange covering at least 400 square inches above the waist and visible from all sides. Which garment fails that rule?\" Options: A) Two unconnected chest and back panels, each 150 sq in, leaving the sides bare (correct); B) A solid orange vest with two thin silver stripes, over 400 sq in of orange remaining; C) A solid orange vest worn under a small pack, with over 400 sq in still visible from all sides; D) A solid orange jacket with a small logo. Explanation: \"Option A has only 300 sq in of orange and is not visible from the sides, so it fails s. 26 of O. Reg. 665/98. The other garments keep at least 400 sq in of orange visible from all sides.\""
+   }
+  },
+  {
+   "examId": "dmv",
+   "questionId": "U-056",
+   "verdict": "ambiguous",
+   "confidence": "medium",
+   "reason": "Option A is the intended answer: a solid yellow center line on your side means you may not pass. Option C is also literally true, though. Under MUTCD Section 3A.05, yellow center line markings separate traffic moving in opposite directions, and state handbooks say the same, so a well-prepared candidate could defend 'Two-way traffic,' which supports the student's two-answers report.",
+   "fix": "Replace option C with: \"C) Traffic flows in one direction only\". Change the stem to: \"On a two-lane road, what does a solid yellow center line on your side of the road mean?\" Update the explanation to: \"Yellow center lines separate traffic moving in opposite directions. When the yellow line on your side is solid, passing is not permitted; a broken yellow line on your side means you may pass when it is safe.\"",
+   "modelAnswer": "A",
+   "trigger": [
+    "report"
+   ],
+   "signalExamId": "dmv",
+   "runId": "2026-12-05-d17814",
+   "status": "open",
+   "createdAt": "2026-12-05T13:49:55.430Z",
+   "attempts": 2,
+   "id": "dmv__U-056",
+   "file": "data/questions.json",
+   "question": "Question: What does a solid yellow center line mean?\nA) No passing\nB) Passing allowed\nC) Two-way traffic\nD) Lane ends\n\nAnswer key: A\nExplanation: A solid yellow line on your side means passing is not permitted.",
+   "carried": true
+  },
+  {
+   "examId": "pmp",
+   "questionId": "PMP-T1-033",
+   "verdict": "ambiguous",
+   "confidence": "medium",
+   "reason": "The formula n(n-1)/2 and the arithmetic (66 - 28 = 38) are correct if the 8 and 12 include the project manager. But \"Your project team\" addresses the candidate as the PM, and PMP prep commonly drills the trap of adding the PM to the headcount. Under that reading the answer is 13x12/2 - 9x8/2 = 78 - 36 = 42, so the stem lacks the fact needed to pick one answer. Strong students scoring no better than the rest (43% vs 45% overall) is consistent with a split between 38 and 42 rather than simple difficulty.",
+   "fix": "Rewrite the stem as: \"Your project team, including you as project manager, is growing from 8 people to 12 people. How many additional communication channels will this create? Type the number only.\" Keep the key 38. Append to the explanation: \"Because the counts already include the project manager, do not add one.\"",
+   "modelAnswer": "",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "pmp",
+   "runId": "2026-12-06-57b5e8",
+   "status": "open",
+   "createdAt": "2026-12-06T14:00:24.773Z",
+   "attempts": 1,
+   "id": "pmp__PMP-T1-033",
+   "file": "data/v2/pmp/questions.json",
+   "question": "Question: Your project team is growing from 8 people to 12 people. How many additional communication channels will this create? Type the number only.\n\nAnswer key: \nExplanation: Channels = n(n - 1) / 2. Eight people have 8 x 7 / 2 = 28 channels; twelve have 12 x 11 / 2 = 66. The increase is 66 - 28 = 38, which is why adding people adds communication effort quickly.",
+   "carried": true
+  }
+ ],
+ "signalsCleared": 22
+}

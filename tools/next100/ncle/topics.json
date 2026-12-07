@@ -1,0 +1,306 @@
+{
+ "_": "Topic plan for the NCLE Basic (CLRE) bank (2026-12-07). Groups 1 to 8 are the eight domains of the CLRE Basic Test Specifications in the ABO-NCLE Basic Exam Handbook (February 2025); the topics inside each are the subject matter the outline lists under that domain. tools/fastbuild/check_facts.py --used enforces min and max questions per topic. The real exam mixes recall with applied items and is not case-based, so caseShareMin is not set.",
+ "topics": [
+  {
+   "name": "cornea structure",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "corneal oxygen and metabolism",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "tear film and glands",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "lids, conjunctiva and nerves",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "keratoconus",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "microbial keratitis",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "tear lens power",
+   "group": 2,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "vertex and radius conversion",
+   "group": 2,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "sagittal depth and cylinder",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "keratometry and topography",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "slit lamp",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "tear tests and dyes",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "fluorescein viewing and lens checks",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "oxygen and material properties",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "GP materials and surface treatments",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "GP design parameters",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "toric and presbyopic designs",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "specialty lenses",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "patient selection and medical uses",
+   "group": 4,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "soft lens fit assessment",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "soft toric rotation",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "GP fluorescein patterns",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "multifocal evaluation",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "scleral lens evaluation",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "orthokeratology evaluation",
+   "group": 5,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "wearing schedules",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "adaptation",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "hydrogen peroxide systems",
+   "group": 6,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "multipurpose, saline and cleaners",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "case care and water",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "hygiene and infection risk",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "specialty lens handling",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "GP surface care",
+   "group": 6,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "corneal infiltrative events",
+   "group": 7,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "hypoxia signs",
+   "group": 7,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "soft lens mechanical findings",
+   "group": 7,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "rigid lens drying",
+   "group": 7,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "papillary conjunctivitis and solution staining",
+   "group": 7,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "GP fit problems",
+   "group": 7,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "follow-up plan",
+   "group": 7,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "prescription release",
+   "group": 8,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "verification and records",
+   "group": 8,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "device status and privacy",
+   "group": 8,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  }
+ ]
+}

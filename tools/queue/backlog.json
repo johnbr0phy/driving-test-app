@@ -5554,6 +5554,681 @@
         "welding inspector"
       ],
       "note": "General theory multiple-choice paper of CSWIP 3.1 Welding Inspector (document CSWIP-WI-6-92): welding processes, defects, NDT, destructive testing, symbols (ISO 2553), metallurgy, inspector duties. Practical plate/pipe and macro assessments not modelled. Must not clash with the US cwi backlog row: search alias 'welding inspector' must not hide cwi later. Stop if the CSWIP document cannot be read."
+    },
+    {
+      "id": "nbrctmc",
+      "name": "NBRC Therapist Multiple-Choice (TMC) exam",
+      "owner": "NBRC",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "crcst",
+        "lmrt",
+        "htl"
+      ],
+      "sells": 1.0,
+      "search": [
+        "tmc exam",
+        "respiratory therapy",
+        "nbrc",
+        "crt exam",
+        "rrt"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "coa",
+      "name": "Certified Ophthalmic Assistant (COA)",
+      "owner": "IJCAHPO",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "ccma",
+        "phleb",
+        "lmrt"
+      ],
+      "sells": 1.0,
+      "search": [
+        "coa exam",
+        "ophthalmic assistant",
+        "jcahpo"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "abo",
+      "name": "ABO Basic optician certification (NOCE)",
+      "owner": "ABO-NCLE",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "lmrt",
+        "phleb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "abo exam",
+        "optician",
+        "noce"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "ncle",
+      "name": "NCLE Basic contact lens certification (CLRE)",
+      "owner": "ABO-NCLE",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "lmrt",
+        "phleb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ncle exam",
+        "contact lens registry",
+        "clre"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "nabnha",
+      "name": "NAB Nursing Home Administrator exam",
+      "owner": "NAB",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "hspachl",
+        "cdm"
+      ],
+      "sells": 1.0,
+      "search": [
+        "nha exam",
+        "nursing home administrator",
+        "nab exam"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "ihsile",
+      "name": "IHS International Licensing Examination for hearing healthcare professionals (ILE)",
+      "owner": "International Hearing Society",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "lmrt",
+        "htl"
+      ],
+      "sells": 1.0,
+      "search": [
+        "hearing aid specialist",
+        "hearing instrument specialist",
+        "ile exam"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "nbefuneral",
+      "name": "National Board Examination for funeral service (Arts and Sciences)",
+      "owner": "The Conference (ICFSEB)",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "cosmetology",
+        "crcst"
+      ],
+      "sells": 1.0,
+      "search": [
+        "funeral director exam",
+        "nbe funeral",
+        "mortuary science",
+        "embalmer"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "ardmsabd",
+      "name": "ARDMS Abdomen (AB) sonography exam",
+      "owner": "ARDMS",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "ardmsspi",
+        "lmrt",
+        "arrt"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ardms abdomen",
+        "rdms abdomen",
+        "sonography abdomen"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "cpo",
+      "name": "Certified Pool and Spa Operator (CPO)",
+      "owner": "PHTA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "foodmgr",
+        "epa608"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cpo certification",
+        "pool operator",
+        "certified pool operator"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "isaarborist",
+      "name": "ISA Certified Arborist exam",
+      "owner": "ISA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "pesticide",
+        "epa608"
+      ],
+      "sells": 1.0,
+      "search": [
+        "arborist",
+        "isa certified arborist",
+        "tree worker"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "nicetfa1",
+      "name": "NICET Fire Alarm Systems Level I",
+      "owner": "NICET",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "jelec",
+        "epa608"
+      ],
+      "sells": 1.0,
+      "search": [
+        "nicet",
+        "fire alarm level 1",
+        "nicet fire alarm"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "ncccorigger",
+      "name": "NCCCO Rigger Level I and Signalperson",
+      "owner": "NCCCO",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "nccco",
+        "forklift"
+      ],
+      "sells": 1.0,
+      "search": [
+        "rigger level 1",
+        "signalperson",
+        "nccco rigger",
+        "rigging"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "hazwoper",
+      "name": "HAZWOPER 40-hour course exam",
+      "owner": "OSHA 29 CFR 1910.120",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "osha",
+        "osha30"
+      ],
+      "sells": 1.0,
+      "search": [
+        "hazwoper",
+        "hazwoper 40",
+        "hazardous waste operations"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "flagger",
+      "name": "Flagger certification test",
+      "owner": "ATSSA and state DOTs (MUTCD Part 6)",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "osha",
+        "forklift"
+      ],
+      "sells": 1.0,
+      "search": [
+        "flagger",
+        "flagger certification",
+        "traffic control flagger"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "eparrp",
+      "name": "EPA Lead Renovator (RRP) certification test",
+      "owner": "US EPA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "epa608",
+        "osha"
+      ],
+      "sells": 1.0,
+      "search": [
+        "rrp",
+        "lead renovator",
+        "lead safe certification",
+        "epa lead"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "waterdist",
+      "name": "Water Distribution Operator Class I",
+      "owner": "ABC / WPI",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "waterop",
+        "wastewaterop"
+      ],
+      "sells": 1.0,
+      "search": [
+        "water distribution operator",
+        "distribution grade 1",
+        "d1 exam"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "iccb1",
+      "name": "ICC Residential Building Inspector (B1)",
+      "owner": "International Code Council",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "nhie",
+        "contractorlaw"
+      ],
+      "sells": 1.0,
+      "search": [
+        "icc b1",
+        "building inspector",
+        "residential building inspector"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
+      "notDuplicate": "The ICC B1 exam tests the US International Residential Code for municipal code inspectors; ukrbi is the UK Building Safety Regulator registration and nhie is the US home inspector exam for pre-purchase inspections, each on different rules."
+    },
+    {
+      "id": "nascla",
+      "name": "NASCLA Accredited Examination for Commercial General Building Contractors",
+      "owner": "NASCLA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "contractorlaw",
+        "cslblaw"
+      ],
+      "sells": 1.0,
+      "search": [
+        "nascla",
+        "general contractor exam",
+        "commercial contractor"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "fdnyf01",
+      "name": "FDNY F-01 Fire Guard for Impairment",
+      "owner": "FDNY",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fdnyf03",
+        "security"
+      ],
+      "sells": 1.0,
+      "search": [
+        "f01",
+        "f-01",
+        "fire guard impairment",
+        "fdny f01"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "flcam",
+      "name": "Florida Community Association Manager (CAM) exam",
+      "owner": "Florida DBPR",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "realestate",
+        "pnc"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cam license",
+        "florida cam",
+        "community association manager"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "series57",
+      "name": "Series 57 Securities Trader Representative",
+      "owner": "FINRA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "series7",
+        "sie"
+      ],
+      "sells": 1.0,
+      "search": [
+        "series 57",
+        "securities trader"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "series99",
+      "name": "Series 99 Operations Professional",
+      "owner": "FINRA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "series7",
+        "sie"
+      ],
+      "sells": 1.0,
+      "search": [
+        "series 99",
+        "operations professional"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
+      "notDuplicate": "FINRA Series 99 is a US securities operations exam; gcppca is a Google Cloud exam matched only on the words operations professional."
+    },
+    {
+      "id": "series26",
+      "name": "Series 26 Investment Company and Variable Contracts Products Principal",
+      "owner": "FINRA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "series6",
+        "series24"
+      ],
+      "sells": 1.0,
+      "search": [
+        "series 26"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "cble",
+      "name": "Customs Broker License Examination",
+      "owner": "US Customs and Border Protection",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "ea1",
+        "pnc"
+      ],
+      "sells": 1.0,
+      "search": [
+        "customs broker",
+        "cble",
+        "customs broker exam"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "nnasigning",
+      "name": "NNA Certified Notary Signing Agent exam",
+      "owner": "National Notary Association",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "notary"
+      ],
+      "sells": 1.0,
+      "search": [
+        "signing agent",
+        "loan signing agent",
+        "nna exam"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
+      "notDuplicate": "The NNA signing agent exam tests loan document packages and closing procedure for notaries who already hold a commission; notary is the state commission exam on notarial acts."
+    },
+    {
+      "id": "fltlsae",
+      "name": "Florida TLSAE drug and alcohol course test",
+      "owner": "Florida DHSMV",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "dmv"
+      ],
+      "sells": 0.5,
+      "search": [
+        "tlsae",
+        "florida drug and alcohol test",
+        "dats course",
+        "first time driver course"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "cacsc2",
+      "name": "Canadian Securities Course Exam 2",
+      "owner": "CSI",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "cacsc1",
+        "llqp"
+      ],
+      "sells": 1.0,
+      "search": [
+        "csc exam 2",
+        "canadian securities course 2"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "onmortgage",
+      "name": "Ontario Mortgage Agent Level 1 exam",
+      "owner": "FSRA-approved course providers",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "llqp",
+        "bcrealestate"
+      ],
+      "sells": 1.0,
+      "search": [
+        "mortgage agent",
+        "ontario mortgage agent",
+        "mortgage agent level 1"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "cawah",
+      "name": "Ontario Working at Heights training test",
+      "owner": "Ontario Ministry of Labour (CPO-approved program)",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "cawhmis",
+        "auwah"
+      ],
+      "sells": 1.0,
+      "search": [
+        "working at heights ontario",
+        "wah training"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
+      "notDuplicate": "Ontario's Working at Heights program follows the Ontario OHSA and O. Reg. 213/91 and the provincial training standard; auwah is the Australian unit RIIWHS204E under Australian WHS law."
+    },
+    {
+      "id": "cahunterab",
+      "name": "Alberta Hunter Education exam",
+      "owner": "AHEIA",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "cahunteron",
+        "cacore",
+        "capal"
+      ],
+      "sells": 1.0,
+      "search": [
+        "alberta hunter education",
+        "aheia",
+        "alberta hunting test"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "nzdg",
+      "name": "NZ Dangerous Goods (D) endorsement course test",
+      "owner": "NZTA",
+      "region": "NZ",
+      "engine": "v1",
+      "siblings": [
+        "nzforklift",
+        "nzheavy"
+      ],
+      "sells": 1.0,
+      "search": [
+        "dangerous goods endorsement",
+        "dg licence nz",
+        "nz d endorsement"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
+      "notDuplicate": "The NZ D endorsement course covers the Land Transport Rule: Dangerous Goods 2005 for NZ drivers; schoolbus is the US CDL school bus endorsement, matched only on the word endorsement."
+    },
+    {
+      "id": "huhorgasz",
+      "name": "Hungary state fishing exam (Állami horgászvizsga)",
+      "owner": "MOHOSZ / NÉBIH",
+      "region": "HU",
+      "engine": "v1",
+      "siblings": [
+        "hukresz",
+        "huelsoseg"
+      ],
+      "sells": 1.0,
+      "search": [
+        "horgászvizsga",
+        "állami horgászvizsga",
+        "horgász teszt"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "huvadasz",
+      "name": "Hungary state hunting exam (Állami vadászvizsga), written part",
+      "owner": "Országos Magyar Vadászkamara",
+      "region": "HU",
+      "engine": "v1",
+      "siblings": [
+        "hukresz",
+        "huelsoseg"
+      ],
+      "sells": 1.0,
+      "search": [
+        "vadászvizsga",
+        "állami vadászvizsga",
+        "vadász teszt"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "huhajo",
+      "name": "Hungary small craft skipper exam (kishajó-vezetői vizsga), theory",
+      "owner": "Építési és Közlekedési Minisztérium hajózási hatóság",
+      "region": "HU",
+      "engine": "v1",
+      "siblings": [
+        "hukresz",
+        "huelsoseg"
+      ],
+      "sells": 1.0,
+      "search": [
+        "hajóvezetői vizsga",
+        "kishajó vizsga",
+        "hajós teszt"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "huallampolg",
+      "name": "Hungary constitutional knowledge exam for citizenship (alkotmányos alapismeretek)",
+      "owner": "Kormányhivatal",
+      "region": "HU",
+      "engine": "v1",
+      "siblings": [
+        "hukresz",
+        "huelsoseg"
+      ],
+      "sells": 0.5,
+      "search": [
+        "alkotmányos alapismeretek",
+        "állampolgársági vizsga"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
+      "notDuplicate": "Hungary's constitutional knowledge exam is taken in Hungarian on Hungarian history, constitution and institutions; civics is the US naturalization test."
+    },
+    {
+      "id": "sgm6",
+      "name": "CMFAS Module 6 Securities Products and Analysis",
+      "owner": "IBF / SCI",
+      "region": "SG",
+      "engine": "v1",
+      "siblings": [
+        "sgm5",
+        "sgm8"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cmfas m6",
+        "module 6",
+        "securities products and analysis"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+    },
+    {
+      "id": "sgfoodsafety",
+      "name": "Singapore WSQ Food Safety Course Level 1 assessment",
+      "owner": "SFA / SkillsFuture Singapore",
+      "region": "SG",
+      "engine": "v1",
+      "siblings": [
+        "sgvl",
+        "sgbtt"
+      ],
+      "sells": 0.5,
+      "search": [
+        "food safety course level 1",
+        "food hygiene course",
+        "wsq food safety"
+      ],
+      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
+      "notDuplicate": "Singapore's Food Safety Course Level 1 follows the SFA rules and the WSQ assessment for Singapore food handlers; ukfood, ukfood3 and foodhandler follow UK and US law."
     }
   ]
 }

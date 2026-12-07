@@ -57,7 +57,8 @@ Act 2015 changes, which is the original wording Singapore keeps.
   writer acts for, signing unread proposals, intermediary duties (24.6.2 to 24.6.12); proximate cause
   (24.9.1 to 24.9.5); measure of loss, valued and unvalued policies, average (24.9.6 to 24.9.11);
   claims and fraud (24.10.1 to 24.10.9); indemnity, subrogation, contribution, assignment (24.11 to
-  24.13).
+  24.13). Read again 2026-12-06 after the fact gate for 24.9.10 (partial loss under a valued policy),
+  24.10.1 (notice clauses and conditions precedent), 24.10.2 (reckless statements) and 24.11.3 (gifts).
 
 ## S4. Contract and agency law (owner: Singapore Academy of Law, Singapore Law Watch)
 - Ch. 08 The Law of Contract (Lee Pey Woan, Pearlie Koh, Tham Chee Ho; updated as at 30 April 2015),
@@ -117,6 +118,18 @@ Act 2015 changes, which is the original wording Singapore keeps.
   4.2.2 reminder two weeks before, 4.3 instalments, 5 broker settlement by the 90th day, 6.1 policy
   documents within 30 days, 6.2 overdue premiums.
 
+- Recheck of 2026-12-06: GIARR 2025 and its Appendix D were read again in full text. GIARR also gave
+  6.3 (banks, finance companies and merchant banks need not register), 9.3(f), 10.2(d) and 10.3(c)
+  (which principal answers for misconduct), 11.1 (at most 3 principals), 12.5 (loss adjuster
+  interests), 13.5 (no principal for 30 days), 13.10(d) (Broker in a name), 13.12 (7 days to ask for
+  reconsideration). Appendix D also gave 3.1(e), 12.1 and 12.3.
+- GIA, GIARR 2025 Appendix C, Guidelines on Continuing Professional Development,
+  https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-C---CPD.pdf, fetched
+  2026-12-06: 2.3, first registration on or after 1 October.
+- GIA, GIARR 2025 Appendix F, ARB Premium Payment Rules,
+  https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-F---ARB-Premium-Payment-Rules-APPR.pdf,
+  fetched 2026-12-06: 3.1 bundled transactions, 5.4 collection by the agent, 5.5 unpaid premium.
+
 ## S7. Data protection and cyber hygiene (owners: PDPC, Cyber Security Agency, MAS)
 - PDPC, Data Protection Obligations under the PDPA (infographic, information correct as of May 2021),
   https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/Data-Protection-Obligations-under-the-PDPA.pdf,
@@ -131,6 +144,13 @@ Act 2015 changes, which is the original wording Singapore keeps.
 - CSA, Enable 2FA and use strong passphrases,
   https://www.csa.gov.sg/our-programmes/cybersecurity-outreach/cybersecurity-campaigns/the-unseen-enemy-campaign/enable-2fa-and-use-strong-passphrases/,
   fetched 2026-12-06: at least 12 characters, 2FA factors, no reuse, never share OTPs.
+- PDPC, Check numbers against the Do Not Call Registry,
+  https://www.pdpc.gov.sg/organisations/e-services/check-numbers-against-do-not-calldnc-registry,
+  fetched 2026-12-06: check results are valid for 21 days. Older PDPC leaflets and the old dnc.gov.sg
+  rules page still say 30 days, the period before the change of February 2021, and are not used for it.
+- PDPC, Do Not Call Registry for Organisations (2017 leaflet),
+  https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/DNC-Rules-for-Organisations-v3.pdf?la=en,
+  fetched 2026-12-06: read for the consent exception, which is not tested.
 - MAS, FAQ on the Notice on Cyber Hygiene, https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-cyber-hygiene/faq---notice-on-cyber-hygiene.pdf,
   fetched 2026-12-06: the notice applies to insurers and insurance agents (FSM-N04) and to registered
   insurance brokers; administrative accounts on a need-to-use basis. Institution-level IT controls are
@@ -142,7 +162,7 @@ depend on any one country's law.
 - HMRC General Insurance Manual (updated 6 October 2023), fetched 2026-12-06:
   GIM1010 (features of insurance) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1010;
   GIM1060 (indemnity) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1060;
-  GIM1100 (risk, peril, hazard, moral hazard, degree and magnitude) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1100;
+  GIM1100 (risk, peril, hazard, moral hazard, degree and magnitude, risk and uncertainty; read again 2026-12-06) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1100;
   GIM1120 (pooling and risk sharing) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1120;
   GIM8020 (facultative, treaty, proportional, non-proportional) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim8020;
   GIM8030 (quota share, surplus, lines) https://gov.uk/hmrc-internal-manuals/general-insurance-manual/gim8030;
@@ -153,7 +173,9 @@ depend on any one country's law.
 - IAIS Glossary (January 2026), https://iais.org/uploads/2026/01/IAIS-Glossary.pdf, fetched
   2026-12-06: facultative reinsurance, reinsurer, retrocession.
 - NAIC Glossary of Insurance Terms, https://content.naic.org/glossary-insurance-terms, fetched
-  2026-12-06: actual cash value, adverse selection, endorsement, named perils and all risks, premium.
+  2026-12-06: adverse selection, endorsement, named perils and all risks, premium,
+  pure risk, self-insurance, moral hazard. Its US wording on actual cash value,
+  replacement cost and claims-made policies is not used.
 
 ## Could not be confirmed, left out
 - Co-insurance (several insurers sharing one risk under a lead insurer), named in chapter 8: no primary
@@ -164,10 +186,69 @@ depend on any one country's law.
 - The Singapore General Insurance Code of Practice claim service times: its text was not found.
 - Morale hazard: NAIC treats carelessness as morale hazard while HMRC folds it into moral hazard, so
   no question asks the difference.
-- Pure and speculative, fundamental and particular risk: only prep sites were found, so these terms
-  are not tested.
+- Speculative, fundamental and particular risk: only prep sites were found, so these terms are not
+  tested. Pure risk is, from the NAIC glossary.
+- Lies told to support a genuine claim: the Singapore Law Watch chapter (24.10.9) says Singapore law on
+  fraudulent claims is uncertain, so the UK Versloot rule is not tested.
 
 ## Left out on purpose
 - Fees, PPF caps and percentages for life policies, the 2011 coverage figures and any dollar limit.
 - Exam format (count, time, pass mark, attempts): facts, landing and FAQ copy only.
 - Clause and section numbers as answers.
+
+## Recheck of 2026-12-07
+- Every source above was fetched on 2026-12-06, so all were kept as read. No new document was read
+  on 2026-12-07 (the run's web search allowance was used up), so no fact was added from memory.
+- Added `topics.json` (24 topics inside the nine chapters) and `TOPICS` in `facts.py`.
+- Still open: co-insurance has no primary source, and the market, risk, principles and claims
+  chapters hold 60% to 70% of their pools in facts, under the 75% the builder card asks for.
+- Fact gate, 2026-12-07: F054, F067 and F068 were cut (each rested on HMRC GIM1100's own framing of
+  risk, which another standard text could dispute). That leaves 8 facts for Risks and Insurance, and
+  the pool of 16 needs 10. No replacement was added: the run's web search allowance was used up, so
+  no official source could be read, and no fact is written from memory.
+
+## Recheck of 2026-12-07 (second run, after the deferral)
+- Owner check: SCI's exam details page (https://www.scicollege.org.sg/Exam/ExamDetails/CGINM), fetched
+  again 2026-12-07, carries no notice that BCP is retired, replaced or changing; chapters and format
+  (40 questions, 45 minutes, 70%) are as recorded in S1. The page lists no sub-topics under any chapter.
+- The deferral named Risks and Insurance (8 facts, 10 needed). Six facts were added (F301 to F306),
+  each from a Singapore source read on 2026-12-07 and each naming that source in the fact:
+  - S3, Singapore Law Watch ch. 24 (URL in S3), fetched again 2026-12-07 for 24.1.1 and 24.1.4: an
+    insurance contract pays on an event that must have some uncertainty about it and be adverse to
+    the interest of the person effecting the insurance (F301).
+  - S5, MoneySense, Health insurance terms: know what you're paying for,
+    https://www.moneysense.gov.sg/health-insurance-terms-know-what-you-re-paying-for/ (last updated
+    4 November 2026), fetched 2026-12-07: a deductible is paid before the insurer pays, usually once in
+    a policy year; lower-premium plans usually have higher deductibles; co-insurance is a percentage of
+    the cost after the deductible (F302, F303, F306). Used only for how deductibles and co-insurance
+    share a loss; waiting periods, riders and MediSave belong to the Health Insurance module.
+  - S6, GIA, Buying a motor insurance policy, https://gia.org.sg/motor/buying-a-motor-insurance-policy/,
+    and its linked answer How is my premium priced?, https://gia.org.sg/motor/how-is-my-premium-priced/
+    (no page date; site dated 2026), fetched 2026-12-07: most Singapore insurers use a risk factor
+    rating system, so premium rests on factors other than the vehicle's value or purchase price
+    (vehicle, insured and driver profiles, use, type of cover, claims history); an impending claim
+    may raise the premium, with a refund possible if the insured is found not liable (F304, F305).
+    No-claim discount rates and cover types belong to the PGI module and are not used.
+- Read and not used: MoneySense Insurance basics and Assessing your insurance needs (nothing a
+  trained candidate would not guess); the IAIS Glossary of January 2026, read again in full text
+  (its risk terms are for supervisors and capital models, above a BCP candidate's level).
+- Not opened: two old GIA URLs (motor consumer guide, consumers page) returned HTTP 404.
+- Still open: co-insurance has no primary source, and SCI publishes no sub-topics for chapter 3, so
+  speculative, fundamental and particular risk and the risk-treatment labels remain untested.
+
+## Source check fixes of 2026-12-07 (third run)
+No page was fetched again in this run and no search was used. Each fix narrows wording to what the
+source recorded above already says; no key changed its fact.
+- F081, SGBCP-PRN-014 (S2, MIA s 5(2), lawplayer copy fetched 2026-12-06): the fact, key and
+  explanation now carry the Act's "legal or equitable relation" to the property, which the earlier
+  wording dropped.
+- F132, SGBCP-LAW-015 (S4, SLW 8.10.6, as read 2026-12-06): the stem, explanation and fact now say
+  the claim is under section 2(1) of the Misrepresentation Act, the only place the burden is reversed.
+- F128, SGBCP-LAW-022 (S4, SLW 15.9.1 and 15.5, as read 2026-12-06): the stem now says the principal
+  does not ratify, and the option about ratification (also true) was replaced.
+- F151, SGBCP-DOC-016 and SGBCP-DOC-018 (S6, Premium Payment Framework 4.2 and 4.2.1(3), read by the
+  source check on 2026-12-07): the 60 days apply where the period of insurance is 60 days or more; a
+  shorter policy must be paid within its period. The condition is now in the fact, the DOC-016 stem
+  (a 12-month policy) and both explanations.
+- F191, SGBCP-REI-004 (S8, HMRC GIM8020): the key now reads "the risks the treaty specifies", so "it"
+  can no longer be read as the cedant.

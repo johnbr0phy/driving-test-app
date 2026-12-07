@@ -1,0 +1,296 @@
+{
+  "id": "hazwoper",
+  "stateCode": "HAZWOPER",
+  "idBase": "auto",
+  "slug": "/hazwoper",
+  "landingPath": "/hazwoper-practice-test",
+  "bankFile": "data/hazwoper-questions.json",
+  "sourcesDir": "tools/next100/hazwoper",
+  "name": "HAZWOPER 40-Hour Practice Test",
+  "shortName": "HAZWOPER 40",
+  "examLabel": "HAZWOPER 40-hour course exam",
+  "fullName": "HAZWOPER 40-hour course final exam (OSHA 29 CFR 1910.120)",
+  "questionIdPrefix": "HZW-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "blueprintComment": "OSHA 29 CFR 1910.120 (HAZWOPER) paragraph (e)(2) training elements and paragraphs (b) to (q), with the standards it points to: 1910.134 respiratory protection, 1910.1200 hazard communication and 1910.146 permit-required confined spaces (all checked 2026-12-07). OSHA sets no exam and publishes no weights for the 40-hour course, so the split is Tigertest's: scope, site program and training 6, hazard recognition, exposure limits and labels 6, site characterization and site control 5, air monitoring and confined spaces 5, drums and containers 4, levels of protection and PPE 5, respirators 6, decontamination and sanitation 4, medical surveillance and heat stress 4, emergency response 5. The 70% pass line is Tigertest's own; training providers set any real final exam.",
+  "categories": [
+    {
+      "key": "hzwRegs",
+      "label": "Scope, Site Program & Training",
+      "perTest": 6,
+      "segment": "REG"
+    },
+    {
+      "key": "hzwHazard",
+      "label": "Hazard Recognition, Exposure Limits & Labels",
+      "perTest": 6,
+      "segment": "HAZ"
+    },
+    {
+      "key": "hzwSite",
+      "label": "Site Characterization & Site Control",
+      "perTest": 5,
+      "segment": "SIT"
+    },
+    {
+      "key": "hzwMonitor",
+      "label": "Air Monitoring & Confined Spaces",
+      "perTest": 5,
+      "segment": "MON"
+    },
+    {
+      "key": "hzwDrums",
+      "label": "Drums & Containers",
+      "perTest": 4,
+      "segment": "DRM"
+    },
+    {
+      "key": "hzwPpe",
+      "label": "Levels of Protection & PPE",
+      "perTest": 5,
+      "segment": "PPE"
+    },
+    {
+      "key": "hzwResp",
+      "label": "Respirators",
+      "perTest": 6,
+      "segment": "RSP"
+    },
+    {
+      "key": "hzwDecon",
+      "label": "Decontamination & Sanitation",
+      "perTest": 4,
+      "segment": "DEC"
+    },
+    {
+      "key": "hzwMedical",
+      "label": "Medical Surveillance & Heat Stress",
+      "perTest": 4,
+      "segment": "MED"
+    },
+    {
+      "key": "hzwEmergency",
+      "label": "Emergency Response",
+      "perTest": 5,
+      "segment": "EMR"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Rules, Training & Hazard Recognition",
+      "categories": [
+        "hzwRegs",
+        "hzwHazard"
+      ]
+    },
+    {
+      "name": "Site Control, Monitoring & Drums",
+      "categories": [
+        "hzwSite",
+        "hzwMonitor",
+        "hzwDrums"
+      ]
+    },
+    {
+      "name": "PPE, Respirators & Decontamination",
+      "categories": [
+        "hzwPpe",
+        "hzwResp",
+        "hzwDecon"
+      ]
+    },
+    {
+      "name": "Medical Surveillance & Emergency Response",
+      "categories": [
+        "hzwMedical",
+        "hzwEmergency"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your HAZWOPER progress and track every question you miss",
+    "trainingSub": "Four sets that follow OSHA's HAZWOPER standard, from training hours and exposure limits to work zones, levels of protection, decontamination and emergency response. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across every part of the HAZWOPER standard, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Rules, Training & Hazard Recognition.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Go take your HAZWOPER course exam."
+    ],
+    "sourceLine": "Based on OSHA's HAZWOPER standard, 29 CFR 1910.120, its Appendix B, OSHA's respiratory protection, hazard communication and confined space standards and the NIOSH Pocket Guide. Original questions; your site safety and health plan and state rules also apply."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 52,
+    "saturation": 90,
+    "lightness": 30,
+    "comment": "HAZWOPER theme: hazmat suit yellow, darkened for white text"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for your HAZWOPER 40-hour course exam under OSHA 29 CFR 1910.120: who needs which training, exposure limits and IDLH, labels and safety data sheets, work zones and the buddy system, air monitoring, confined spaces, drum handling, Levels A to D, respirators and fit testing, decontamination, medical surveillance, heat stress and emergency response.",
+    "org": "OSHA · Hazardous Waste Operations and Emergency Response standard, 29 CFR 1910.120",
+    "group": "Workplace & job certifications",
+    "aliases": "hazwoper hazwoper 40 hazwoper 40 hour hazwoper test hazwoper exam hazwoper final exam hazwoper quiz hazwoper certification hazwoper training hazardous waste operations and emergency response 1910.120 osha hazwoper hazwoper 24 hour hazwoper 8 hour refresher hazmat technician hazardous waste worker superfund site worker hazmat training test",
+    "searchCases": [
+      [
+        "hazwoper",
+        "US"
+      ],
+      [
+        "hazwoper 40",
+        "US"
+      ],
+      [
+        "hazardous waste operations",
+        "US"
+      ]
+    ],
+    "related": [
+      "osha",
+      "osha30",
+      "bloodborne"
+    ]
+  },
+  "teacherLed": "a HAZWOPER 40-hour course",
+  "facts": {
+    "answer": "HAZWOPER is OSHA's Hazardous Waste Operations and Emergency Response standard, 29 CFR 1910.120. General site workers at a hazardous waste cleanup need 40 hours of off-site instruction and at least three days of supervised field experience before they work on site, then 8 hours of refresher training every year. OSHA sets no exam, question count or pass mark for the course; any final exam is set by the training provider.",
+    "rows": [
+      {
+        "label": "Required by",
+        "value": "OSHA 29 CFR 1910.120 (1926.65 in construction)"
+      },
+      {
+        "label": "Initial training",
+        "value": "40 hours off site plus 3 days of supervised field experience"
+      },
+      {
+        "label": "Refresher",
+        "value": "8 hours every year"
+      },
+      {
+        "label": "Exam and pass mark",
+        "value": "Set by the training provider, not by OSHA"
+      }
+    ],
+    "basedOn": "the text of OSHA's HAZWOPER standard, 29 CFR 1910.120, checked December 2026",
+    "source": {
+      "name": "OSHA: 29 CFR 1910.120 Hazardous waste operations and emergency response",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.120"
+    }
+  },
+  "landing": {
+    "title": "Free HAZWOPER 40-Hour Practice Test 2026 - OSHA 1910.120 Exam Prep",
+    "metaDescription": "HAZWOPER 40 practice test: 200 original questions on OSHA 1910.120, work zones, Levels A to D, respirators, decontamination, drums and emergency response. Start free.",
+    "description": "Practice for your HAZWOPER 40-hour course exam: 200 original questions on OSHA's Hazardous Waste Operations and Emergency Response standard, 29 CFR 1910.120, covering training requirements, exposure limits and IDLH, labels and safety data sheets, site characterization and work zones, air monitoring and confined spaces, drum handling, Levels A to D and respirators, decontamination, medical surveillance, heat stress and emergency response. Four 50-question tests with an explanation on every question.",
+    "keywords": "HAZWOPER practice test, HAZWOPER 40 practice exam, HAZWOPER 40 hour test questions, HAZWOPER final exam practice, OSHA 1910.120 quiz, hazardous waste operations practice test, HAZWOPER exam answers explained 2026",
+    "currency": "USD",
+    "subtitle": "200 HAZWOPER questions built on OSHA's standard, with an explanation on every one. Free to start, no account needed.",
+    "featureList": [
+      "200 HAZWOPER 40-hour practice questions",
+      "4 practice tests of 50 questions",
+      "Every part of OSHA 29 CFR 1910.120 a site worker is trained on",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Rules, Training & Hazard Recognition to Medical Surveillance & Emergency Response. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every part of the standard, with a 70% line to aim for and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on OSHA's HAZWOPER Standard",
+    "blueprintIntro": "OSHA's standard lists what a site worker's training must cover but sets no exam and no topic weights, so the split below is Tigertest's own. Each practice test draws questions from all ten areas, with the most on the rules a worker uses on site: training and exposure limits, respirators, work zones, air monitoring and levels of protection.",
+    "contentAreas": [
+      {
+        "name": "Scope, Site Program & Training",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Hazard Recognition, Exposure Limits & Labels",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Site Characterization & Site Control",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Air Monitoring & Confined Spaces",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Drums & Containers",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Levels of Protection & PPE",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "Respirators",
+        "weight": "6 of 50"
+      },
+      {
+        "name": "Decontamination & Sanitation",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Medical Surveillance & Heat Stress",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Emergency Response",
+        "weight": "5 of 50"
+      }
+    ],
+    "studyHeading": "How to Prepare for the HAZWOPER 40-Hour Exam",
+    "studyTips": [
+      {
+        "title": "Get the training numbers straight",
+        "body": "The standard runs on a few figures: 40 hours and three days for general site workers, 24 hours and one day for occasional workers, 8 more hours for supervisors and an 8-hour refresher each year. Know which worker each one belongs to, and what it takes to move from the 24-hour course to the 40-hour one."
+      },
+      {
+        "title": "Tie each level of protection to its conditions",
+        "body": "Levels A and B share the same supplied air and differ in skin protection. Level C swaps in an air-purifying respirator and needs known contaminants at measured concentrations and enough oxygen. Learn the conditions in Appendix B of the standard, not just the equipment lists."
+      },
+      {
+        "title": "Walk the site in your head",
+        "body": "Picture the Exclusion Zone, the Contamination Reduction Zone and the Support Zone, the lines between them and where decontamination happens. Then add the order of air testing in a confined space and the rules for moving and opening drums."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest topic. Your own site safety and health plan sets the rules for the site you will work on, so read it too."
+      }
+    ],
+    "faqHeading": "HAZWOPER 40-Hour Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there an official OSHA HAZWOPER exam?",
+        "a": "No. OSHA's standard, 29 CFR 1910.120, requires the training but sets no exam, question count, time limit or pass mark, and OSHA does not certify or accredit HAZWOPER training programs. Training providers write their own module quizzes and final exams, so the length and the score needed vary. The practice tests here use 50 questions and a 70 percent line of Tigertest's own choosing."
+      },
+      {
+        "q": "Who needs the HAZWOPER 40-hour course?",
+        "a": "General site workers at hazardous waste cleanup operations, such as equipment operators, general laborers and supervisory personnel who remove hazardous substances or may be exposed to them. The standard requires 40 hours of instruction off the site and at least three days of field experience under a trained, experienced supervisor before they work on site."
+      },
+      {
+        "q": "What is the difference between the 40-hour and 24-hour HAZWOPER courses?",
+        "a": "The 24-hour course, with one day of supervised field experience, is for workers who are on site only occasionally for a limited task and are unlikely to be exposed over the limits, and for regular workers in areas that are fully characterized, under the exposure limits and need no respirators. A 24-hour worker who becomes a general site worker or has to wear a respirator needs 16 more hours and two more days of field experience."
+      },
+      {
+        "q": "How often is HAZWOPER refresher training required?",
+        "a": "Site workers and their supervisors need 8 hours of refresher training every year. Supervisors also need at least 8 hours of extra specialized training when they are assigned to the job. This practice bank works for refresher study too, since it covers the same standard."
+      },
+      {
+        "q": "Can I complete HAZWOPER training entirely online?",
+        "a": "OSHA's inspection guidance says computer-based training alone does not meet the intent of HAZWOPER. It can be part of the program, but trainees also need hands-on practice, for example putting on and taking off protective equipment, and a way to ask a qualified trainer questions. The three days of supervised field experience are done on a site. Ask your employer or provider how they cover the hands-on part."
+      },
+      {
+        "q": "Are these the real HAZWOPER exam questions?",
+        "a": "No. Each training provider writes its own exam. Every question here is written by Tigertest from the text of OSHA's standards and NIOSH's Pocket Guide, so it covers the same material without copying any course. Tigertest is not affiliated with OSHA and does not issue a HAZWOPER certificate; your instructor and trained supervisor do that when you finish the course and field experience."
+      }
+    ],
+    "ctaHeading": "Ready for Your HAZWOPER Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across every part of the standard.",
+    "teachClass": "a HAZWOPER 40-hour class",
+    "teachWhat": "topics"
+  }
+}

@@ -44,6 +44,162 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hazwoper: {
+    answer:
+      "HAZWOPER is OSHA's Hazardous Waste Operations and Emergency Response standard, 29 CFR 1910.120. General site workers at a hazardous waste cleanup need 40 hours of off-site instruction and at least three days of supervised field experience before they work on site, then 8 hours of refresher training every year. OSHA sets no exam, question count or pass mark for the course; any final exam is set by the training provider.",
+    rows: [
+      { label: "Required by", value: "OSHA 29 CFR 1910.120 (1926.65 in construction)" },
+      { label: "Initial training", value: "40 hours off site plus 3 days of supervised field experience" },
+      { label: "Refresher", value: "8 hours every year" },
+      { label: "Exam and pass mark", value: "Set by the training provider, not by OSHA" },
+    ],
+    basedOn: "the text of OSHA's HAZWOPER standard, 29 CFR 1910.120, checked December 2026",
+    source: { name: "OSHA: 29 CFR 1910.120 Hazardous waste operations and emergency response", url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.120" },
+  },
+  ncccorigger: {
+    answer:
+      "CCO (the National Commission for the Certification of Crane Operators, NCCCO) certifies Rigger Level I and Signalperson as two separate credentials. Each has its own written exam of 60 multiple-choice questions in 60 minutes, with no calculator permitted, plus a practical exam. Candidates must be at least 18, and each certification is valid for five years.",
+    rows: [
+      { label: "Rigger Level I written", value: "60 multiple choice, 60 minutes, no calculator" },
+      { label: "Signalperson written", value: "60 multiple choice, 60 minutes, no calculator" },
+      { label: "Rigger Level I domains", value: "Scope 15%, Technical knowledge 13%, Inspection 30%, Execution 42% (approximate)" },
+      { label: "Signalperson domains", value: "Hand signals 31%, Voice 17%, Crane operations 24%, Situational awareness 15%, Standards 13% (approximate)" },
+      { label: "Practical exams", value: "Rigger Level I: four tasks in 60 minutes. Signalperson: 30 scenarios, no time limit" },
+      { label: "Time frame", value: "12 months from the first exam passed to pass the other one" },
+      { label: "Valid for", value: "5 years; Rigger recertifies by written exam, Signalperson by practical exam" },
+    ],
+    basedOn: "CCO's Rigger and Signalperson candidate handbooks (rev 01/25) and certification pages on ccocert.org, checked December 2026",
+    source: { name: "CCO: Candidate Handbooks, Applications and Forms", url: "https://ccocert.org/en/handbooks-forms/" },
+  },
+  isaarborist: {
+    answer:
+      "The ISA Certified Arborist exam is the International Society of Arboriculture's credential exam for tree care professionals. It has 200 multiple-choice questions with four options each, of which 20 are unscored pretest questions, a time limit of 3.5 hours, and a passing score of 76 percent.",
+    rows: [
+      { label: "Questions", value: "200 multiple choice, 4 options each (180 scored, 20 unscored pretest)" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Pass mark", value: "76%" },
+      { label: "Delivery", value: "Computer-based at Pearson VUE, or paper-based through ISA partners" },
+    ],
+    basedOn: "the ISA Certified Arborist Program Guide (revised August 2025) and Examination Outline (Job Task Analysis 2022), checked December 2026",
+    source: { name: "ISA Certified Arborist Program Guide", url: "https://www.isa-arbor.com/portals/0/assets/pdf/certification-applications/cert-application-certified-arborist.pdf" },
+  },
+  ihsile: {
+    answer:
+      "The ILE is the International Licensing Examination for Hearing Healthcare Professionals, the written exam of the International Hearing Society that most US states and several Canadian provinces use to license hearing aid specialists. It has 105 multiple-choice questions, 80 scored and 25 unscored pilot items, and a 2-hour limit. IHS recommends a passing score on a raw-score scale and does not publish it as a percentage; each licensing agency decides who passes.",
+    rows: [
+      { label: "Questions", value: "105 multiple choice (80 scored, 25 unscored pilot items)" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "Recommended by IHS (modified Angoff), not published as a percentage; the licensing agency decides" },
+      { label: "Domains", value: "Assessment 21%, Interpreting results 22%, Selecting devices 18%, Fitting 20%, Continuing care 19%" },
+      { label: "Delivery", value: "Test centre with a proctor" },
+      { label: "Results", value: "Pass or fail with domain-level feedback, by email in most jurisdictions" },
+    ],
+    basedOn: "the IHS Competency Model (effective January 1, 2024) and the ILE Study Guide (January 2026), checked December 2026",
+    source: { name: "International Hearing Society: International Licensing Examination (ILE)", url: "https://www.ihsinfo.org/licensing-education/become-a-hearing-aid-specialist/licensing-exams-preparation/international-licensing-examination-for-hearing-healthcare-professionals-ile/" },
+  },
+  sgbcp: {
+    answer:
+      "BCP (Basic Insurance Concepts and Principles) is the Singapore College of Insurance module common to its Personal and Commercial General Insurance Certifications, which MAS requires of people who sell, advise on or handle claims for general insurance. It has 40 multiple-choice questions, a 70% pass mark and 45 minutes, and it is a closed-book computer screen exam in English.",
+    rows: [
+      { label: "Questions", value: "40 multiple choice" },
+      { label: "Time", value: "45 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "Closed-book computer screen exam, English" },
+      { label: "Run by", value: "Singapore College of Insurance (SCI)" },
+      { label: "Resits", value: "No limit on the number of attempts" },
+    ],
+    basedOn: "SCI's Certification in General Insurance exam details page and its study text notice, checked December 2026",
+    source: { name: "SCI: Certification in General Insurance (BCP, PGI, ComGI)", url: "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM" },
+  },
+  nabnha: {
+    answer:
+      "The NAB Nursing Home Administrators Line of Service Exam (NHA) is the national exam, written by the National Association of Long Term Care Administrator Boards, that state boards use to license nursing home administrators. It has 75 multiple-choice questions with four options each, of which 60 are scored and 15 are unscored pretest items, and a seat time of 1 hour 30 minutes. Scores are reported on a scale of 50 to 150, and 113 is the passing score. Candidates must also pass NAB's separate CORE exam.",
+    rows: [
+      { label: "Questions", value: "75 multiple choice (60 scored, 15 pretest), 4 options each" },
+      { label: "Time", value: "1 hour 30 minutes seat time, 1 hour 10 minutes to answer" },
+      { label: "Pass mark", value: "Scaled score of 113 on a 50 to 150 scale" },
+      { label: "Domains", value: "Care, services and supports 45%, Operations 28%, Environment and quality 27%" },
+      { label: "Delivery", value: "Pearson VUE, after the state board approves the application" },
+      { label: "Attempts", value: "No more than 4 per exam cycle (July 1 to June 30); a state may allow fewer" },
+    ],
+    basedOn: "the NAB Exam Candidate Handbook, NAB's exam information page and the NHA Domains of Practice effective with 03.01.2022 exams, checked December 2026",
+    source: { name: "NAB: Exam Information", url: "https://nabweb.org/exam-info" },
+  },
+  nbefuneral: {
+    answer:
+      "The National Board Examination (NBE) is the licensing exam for funeral directors and embalmers written by The International Conference of Funeral Service Examining Boards. It has two sections taken separately, Arts and Sciences. Each has 170 multiple-choice questions, of which 150 are scored, with 170 minutes allowed and a scaled pass score of 75.",
+    rows: [
+      { label: "Sections", value: "NBE Arts and NBE Sciences, taken separately" },
+      { label: "Questions", value: "170 multiple choice per section (150 scored, 20 unscored pretest)" },
+      { label: "Time", value: "170 minutes per section" },
+      { label: "Pass mark", value: "Scaled score of 75 on each section" },
+      { label: "Retake", value: "30-day wait before retaking a failed section" },
+    ],
+    basedOn: "The Conference's 2026 NBE Candidate Handbook, checked December 2026",
+    source: { name: "The Conference: 2026 NBE Candidate Handbook", url: "https://theconferenceonline.org/wp-content/uploads/2026/02/2026-NBE-Candidate-Handbook.pdf" },
+  },
+  arrtmammo: {
+    answer:
+      "The ARRT Mammography exam is the postprimary certification and registration exam for mammographers from the American Registry of Radiologic Technologists. It has 115 scored questions plus unscored pilot questions, 150 minutes of test time, and a scaled score of 75 to pass.",
+    rows: [
+      { label: "Questions", value: "115 scored, plus unscored pilot questions" },
+      { label: "Time", value: "150 minutes of test time" },
+      { label: "Pass mark", value: "Scaled score of 75 (scores run 1 to 99)" },
+      { label: "Attempts", value: "3 within a 3-year period" },
+    ],
+    basedOn: "the ARRT Mammography Examination Content Specifications (implementation date September 1, 2025) and the ARRT 2026 Postprimary Eligibility Pathway Handbook, checked December 2026",
+    source: { name: "ARRT: Mammography Examination Content Specifications", url: "https://www.arrt.org/arrt-reference-documents/by-document-type/examination-content-specifications/" },
+  },
+  ncle: {
+    answer:
+      "The NCLE Basic exam is the Contact Lens Registry Examination (CLRE), the national certification exam for contact lens technicians from the American Board of Opticianry and National Contact Lens Examiners (ABO-NCLE). It has 125 multiple-choice questions, some of them unscored pretest items, and lasts 2 hours. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish a pass percentage.",
+    rows: [
+      { label: "Questions", value: "125 multiple choice (some unscored pretest items)" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "Set by ABO-NCLE (Modified Angoff); no percentage published" },
+      { label: "Delivery", value: "Prometric test center or ProProctor remote proctoring" },
+      { label: "Retakes", value: "After 14 days; 90-day wait after a third unsuccessful attempt" },
+    ],
+    basedOn: "the ABO-NCLE Basic Exam Handbook (February 2025), checked December 2026",
+    source: { name: "ABO-NCLE Basic Exam Handbook", url: "https://www.abo-ncle.org/common/Uploaded%20files/Documents/Exam%20Handbooks%20Feb%2025/ABO-NCLE%20Basic%20Exam%20Handbook%20February%202025.pdf" },
+  },
+  abo: {
+    answer:
+      "The ABO Basic exam is the National Opticianry Competency Examination (NOCE), the American Board of Opticianry's certification exam for dispensing opticians in the United States. It has 125 multiple-choice questions, some of them unscored pretest items, and a 2-hour limit. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish it as a percentage.",
+    rows: [
+      { label: "Questions", value: "125 multiple choice, 4 options each (some unscored pretest items)" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "Set by a panel (Modified Angoff), not published as a percentage" },
+      { label: "Domains", value: "Optics 25%, Products 20%, Dispensing 20%, Instrumentation 15%, Anatomy 10%, Laws 10%" },
+      { label: "Delivery", value: "Prometric test centre or remote proctoring" },
+      { label: "Retakes", value: "After 14 days; 90-day wait after a third failed attempt" },
+    ],
+    basedOn: "the ABO-NCLE Basic Exam Handbook (February 2025) and its NOCE Basic Test Specifications, checked December 2026",
+    source: { name: "ABO-NCLE: Basic Exam Handbook", url: "https://www.abo-ncle.org/common/Uploaded%20files/Documents/Exam%20Handbooks%20Feb%2025/ABO-NCLE%20Basic%20Exam%20Handbook%20February%202025.pdf" },
+  },
+  carssteam: {
+    answer:
+      "The Red Seal Steamfitter/Pipefitter exam is the interprovincial exam for the trade in Canada (Steamfitter, trade code 307A, in Ontario). It has 130 multiple-choice questions with four options each, a pass mark of 70%, and four hours to write it.",
+    rows: [
+      { label: "Questions", value: "130 multiple choice, 4 options each" },
+      { label: "Time", value: "4 hours" },
+      { label: "Pass mark", value: "70%" },
+    ],
+    basedOn: "the Red Seal exam information page for Steamfitter/Pipefitter and the Red Seal Exam Preparation Guide, checked December 2026",
+    source: { name: "Red Seal: Steamfitter/Pipefitter exam information", url: "https://red-seal.ca/eng/trades/steamfitpipefit/exam-information.shtml" },
+  },
+  accama: {
+    answer:
+      "ACCA Management Accounting (MA) is a two-hour computer-based exam at the Applied Knowledge level of the ACCA Qualification, and the same paper is called FMA in Foundations in Accountancy. Section A has 35 objective test questions worth two marks each, Section B has three multi-task questions worth ten marks each, and the pass mark is 50%.",
+    rows: [
+      { label: "Section A", value: "35 objective test questions, 2 marks each" },
+      { label: "Section B", value: "3 multi-task questions, 10 marks each" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50%" },
+    ],
+    basedOn: "ACCA's MA/FMA syllabus and study guide for September 2026 to June 2027, checked December 2026",
+    source: { name: "ACCA: Management Accounting (MA/FMA) syllabus and study guide", url: "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma_fma_s26_j27_syllabus_and_study_guide.pdf" },
+  },
   uk2391: {
     answer:
       "The City & Guilds 2391-52 Level 3 Award in Initial and Periodic Inspection and Testing of Electrical Installations is assessed by a practical assignment and an online multiple-choice test, 2391-052. The online test has 60 questions in 120 minutes, is open book and invigilated, and its pass mark is set at approximately 75%.",

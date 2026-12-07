@@ -1,0 +1,300 @@
+{
+  "id": "nbefuneral",
+  "stateCode": "NBEFS",
+  "idBase": "auto",
+  "slug": "/nbe-funeral",
+  "landingPath": "/nbe-funeral-service-practice-test",
+  "bankFile": "data/nbe-funeral-questions.json",
+  "sourcesDir": "tools/next100/nbefuneral",
+  "name": "National Board Exam (NBE) Funeral Service Practice Test",
+  "shortName": "NBE Funeral Service",
+  "examLabel": "National Board Exam for funeral service",
+  "fullName": "National Board Examination (NBE) for funeral service, Arts and Sciences sections",
+  "questionIdPrefix": "NBEFS-",
+  "icon": "book",
+  "passPct": 75,
+  "blueprintComment": "The Conference (ICFSEB) 2026 NBE Candidate Handbook, content outline in force since January 1, 2023 (2022 job task analysis; read 2026-12-07). Two sections of 150 scored questions each, taken separately, scaled pass score 75 on each. Arts: Funeral Arranging and Directing 51, Marketing/Merchandising 21, Counseling 19, Legal and Regulatory Compliance 35, Cemetery/Crematory/Other Dispositions 24. Sciences: Embalming 62, Restorative Art 34, Other Preparation of the Deceased 28, Funeral Service Sciences 26. The nine domains are scaled together from 300 to 50 by largest remainder: 8.50, 3.50, 3.17, 5.83, 4.00, 10.33, 5.67, 4.67, 4.33 give 9, 3, 3, 6, 4, 10, 6, 5, 4 (the tie at .50 goes to the larger domain, Arranging and Directing). passPct 75 stands for the scaled score of 75, which is not a percentage of questions.",
+  "categories": [
+    {
+      "key": "nbeDirecting",
+      "label": "Funeral Arranging & Directing",
+      "perTest": 9,
+      "segment": "FAD"
+    },
+    {
+      "key": "nbeMerchandising",
+      "label": "Marketing & Merchandising",
+      "perTest": 3,
+      "segment": "MKT"
+    },
+    {
+      "key": "nbeCounseling",
+      "label": "Funeral Service Counseling",
+      "perTest": 3,
+      "segment": "COU"
+    },
+    {
+      "key": "nbeLegal",
+      "label": "Legal & Regulatory Compliance",
+      "perTest": 6,
+      "segment": "LEG"
+    },
+    {
+      "key": "nbeDisposition",
+      "label": "Cemetery, Crematory & Other Dispositions",
+      "perTest": 4,
+      "segment": "CEM"
+    },
+    {
+      "key": "nbeEmbalming",
+      "label": "Embalming",
+      "perTest": 10,
+      "segment": "EMB"
+    },
+    {
+      "key": "nbeRestorative",
+      "label": "Restorative Art",
+      "perTest": 6,
+      "segment": "RES"
+    },
+    {
+      "key": "nbePreparation",
+      "label": "Other Preparation of the Deceased",
+      "perTest": 5,
+      "segment": "PRP"
+    },
+    {
+      "key": "nbeSciences",
+      "label": "Funeral Service Sciences",
+      "perTest": 4,
+      "segment": "SCI"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Funeral Arranging & Directing",
+      "categories": [
+        "nbeDirecting"
+      ]
+    },
+    {
+      "name": "Merchandising, Counseling & Law",
+      "categories": [
+        "nbeMerchandising",
+        "nbeCounseling",
+        "nbeLegal"
+      ]
+    },
+    {
+      "name": "Embalming",
+      "categories": [
+        "nbeEmbalming"
+      ]
+    },
+    {
+      "name": "Restorative Art & Sciences",
+      "categories": [
+        "nbeRestorative",
+        "nbeSciences"
+      ]
+    },
+    {
+      "name": "Dispositions & Other Preparation",
+      "categories": [
+        "nbeDisposition",
+        "nbePreparation"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your National Board Exam progress and track every question you miss",
+    "trainingSub": "Five sets that follow the nine domains of the NBE Arts and Sciences outlines, from arranging and the Funeral Rule to embalming, restorative art and dispositions. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the proportions of the NBE Arts and Sciences outlines",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Funeral Arranging & Directing.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your NBE Arts and Sciences sections."
+    ],
+    "sourceLine": "Based on The Conference's NBE content outline and on the FTC Funeral Rule, OSHA standards, CDC and NCHS guidance. Original questions; state law and funeral home policy vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 272,
+    "saturation": 10,
+    "lightness": 12,
+    "comment": "National Board Exam funeral service theme (US): near-black mourning violet, low saturation"
+  },
+  "catalog": {
+    "blurb": "Practice for the National Board Examination that most states use to license funeral directors and embalmers: arranging and the FTC Funeral Rule, merchandising, grief counseling, legal compliance, cremation and other dispositions, embalming, restorative art, preparation of the deceased and the funeral service sciences, weighted like the Arts and Sciences outlines.",
+    "org": "The Conference (ICFSEB) · National Board Examination, Arts and Sciences",
+    "group": "Workplace & job certifications",
+    "aliases": "nbe national board exam funeral service funeral director exam embalmer exam mortuary science exam nbe arts nbe sciences funeral directing embalming restorative art icfseb the conference funeral service examining boards mortician license exam funeral director license funeral board exam mortuary school board exam",
+    "searchCases": [
+      [
+        "funeral director exam",
+        "US"
+      ],
+      [
+        "nbe funeral",
+        "US"
+      ],
+      [
+        "mortuary science",
+        "US"
+      ],
+      [
+        "embalmer",
+        "US"
+      ]
+    ],
+    "related": [
+      "cosmetology",
+      "crcst",
+      "bloodborne"
+    ]
+  },
+  "shareCard": {
+    "description": "Original practice questions for the National Board Exam for funeral service, weighted like the Arts and Sciences outlines."
+  },
+  "teacherLed": "a mortuary science or funeral service education program",
+  "facts": {
+    "answer": "The National Board Examination (NBE) is the licensing exam for funeral directors and embalmers written by The International Conference of Funeral Service Examining Boards. It has two sections taken separately, Arts and Sciences. Each has 170 multiple-choice questions, of which 150 are scored, with 170 minutes allowed and a scaled pass score of 75.",
+    "rows": [
+      {
+        "label": "Sections",
+        "value": "NBE Arts and NBE Sciences, taken separately"
+      },
+      {
+        "label": "Questions",
+        "value": "170 multiple choice per section (150 scored, 20 unscored pretest)"
+      },
+      {
+        "label": "Time",
+        "value": "170 minutes per section"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Scaled score of 75 on each section"
+      },
+      {
+        "label": "Retake",
+        "value": "30-day wait before retaking a failed section"
+      }
+    ],
+    "basedOn": "The Conference's 2026 NBE Candidate Handbook, checked December 2026",
+    "source": {
+      "name": "The Conference: 2026 NBE Candidate Handbook",
+      "url": "https://theconferenceonline.org/wp-content/uploads/2026/02/2026-NBE-Candidate-Handbook.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free National Board Exam (NBE) Funeral Service Practice Test 2026 - Arts and Sciences",
+    "metaDescription": "NBE funeral service practice: 200 original questions on arranging, the Funeral Rule, cremation, embalming, restorative art and the sciences. Start free.",
+    "description": "Practice for the National Board Examination for funeral service, the Arts and Sciences sections that most states use to license funeral directors and embalmers: 200 original questions across the nine domains of The Conference's outline, from arranging, death certificates, veterans honors and the FTC Funeral Rule to cremation and burial at sea, embalming chemistry and vessels, restorative art, infection control and the funeral service sciences. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "NBE practice test, national board exam funeral service, funeral director exam practice questions, embalmer exam practice test, NBE Arts practice test, NBE Sciences practice test, mortuary science board exam 2026",
+    "currency": "USD",
+    "subtitle": "200 funeral service questions weighted like the NBE Arts and Sciences outlines. Free to start, no account needed.",
+    "featureList": [
+      "200 National Board Exam practice questions for funeral service",
+      "4 practice tests of 50 questions covering both Arts and Sciences",
+      "Tests weighted like The Conference's content outline by domain",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Funeral Arranging & Directing to Dispositions & Other Preparation. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix the Arts and Sciences domains in the proportions of the official outline, with an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NBE Content Outline",
+    "blueprintIntro": "The Conference publishes how many of the 150 scored questions in each section come from each domain, and the practice tests here keep that split across both sections in 50 questions. Embalming and Funeral Arranging and Directing carry the most questions, followed by Legal and Regulatory Compliance and Restorative Art.",
+    "contentAreas": [
+      {
+        "name": "Arts I. Funeral Arranging and Directing",
+        "weight": "51 of 150"
+      },
+      {
+        "name": "Arts II. Funeral Service Marketing/Merchandising",
+        "weight": "21 of 150"
+      },
+      {
+        "name": "Arts III. Funeral Service Counseling",
+        "weight": "19 of 150"
+      },
+      {
+        "name": "Arts IV. Legal and Regulatory Compliance",
+        "weight": "35 of 150"
+      },
+      {
+        "name": "Arts V. Cemetery/Crematory/Other Dispositions",
+        "weight": "24 of 150"
+      },
+      {
+        "name": "Sciences I. Embalming",
+        "weight": "62 of 150"
+      },
+      {
+        "name": "Sciences II. Restorative Art",
+        "weight": "34 of 150"
+      },
+      {
+        "name": "Sciences III. Other Preparation of the Deceased",
+        "weight": "28 of 150"
+      },
+      {
+        "name": "Sciences IV. Funeral Service Sciences",
+        "weight": "26 of 150"
+      }
+    ],
+    "studyHeading": "How to Pass the National Board Exam",
+    "studyTips": [
+      {
+        "title": "Know the Funeral Rule by trigger",
+        "body": "For each price list and disclosure, learn what sets it off: the General Price List when prices or dispositions come up in person, the Casket Price List before caskets are shown, the Statement at the end of arrangements. Questions usually describe a moment and ask what is owed."
+      },
+      {
+        "title": "Trace the vessels",
+        "body": "Follow each artery from the aortic arch to the point where its name changes, and pair it with the vein beside it. The carotid and jugular, the axillary pair and the femoral pair come up again and again in embalming questions."
+      },
+      {
+        "title": "Learn the numbers that have a source",
+        "body": "Formaldehyde limits, the hepatitis B vaccine deadline, record keeping periods and the burial at sea distances are fixed by OSHA, the FTC and the EPA. They are easy marks once learned and easy to confuse with each other."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest domain before you book either section."
+      }
+    ],
+    "faqHeading": "National Board Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the National Board Exam?",
+        "a": "Each section, Arts and Sciences, has 170 multiple-choice questions. 150 are scored and 20 are unscored pretest questions mixed in at random, so you should answer all of them. You have 170 minutes for each section after a short tutorial, and a basic calculator is built into the exam screen."
+      },
+      {
+        "q": "What score do I need to pass the NBE?",
+        "a": "The Conference reports a scaled score, and the passing standard is 75 on each section. A scaled score is not a percentage of questions: the number of correct answers needed can differ slightly from one form of the exam to another. You must pass both Arts and Sciences to pass the NBE, and each state decides how the result is used for licensing."
+      },
+      {
+        "q": "What does the NBE cover?",
+        "a": "The Arts section covers funeral arranging and directing (51 questions), marketing and merchandising (21), counseling (19), legal and regulatory compliance (35) and cemetery, crematory and other dispositions (24). The Sciences section covers embalming (62), restorative art (34), other preparation of the deceased (28) and the funeral service sciences (26). The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Can I retake a section if I fail?",
+        "a": "Yes. The Conference's 2026 candidate handbook says you must wait 30 days before retaking a failed Arts or Sciences section, and a new application and payment are needed each time. A section you have passed cannot be taken again unless a licensing board requires it."
+      },
+      {
+        "q": "Are these the real NBE questions?",
+        "a": "No. NBE questions are confidential. Every question here is written by Tigertest from the published content outline and from public sources such as the FTC Funeral Rule, OSHA standards and CDC guidance, so it covers the same domains without copying the exam. Tigertest is not affiliated with The Conference. Embalming and restorative art technique taught from the standard textbooks is covered less deeply here than on the real exam, so use this alongside your program's texts."
+      },
+      {
+        "q": "Does this cover my state's laws exam?",
+        "a": "No. State laws, rules and regulations exams are separate papers, and licensing rules, preneed rules and cremation waiting periods vary by state. This practice test covers national content only."
+      }
+    ],
+    "ctaHeading": "Ready for the National Board Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across all nine domains of the Arts and Sciences outlines.",
+    "teachClass": "a mortuary science class",
+    "teachWhat": "board exam review"
+  }
+}

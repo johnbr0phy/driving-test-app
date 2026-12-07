@@ -1,0 +1,292 @@
+{
+ "_": "Topic plan for the COA bank (2026-12-07). IJCAHPO publishes 22 content areas with weights; the topics split each area into the subject matter its content breakdown lists for the COA level, limited to what the sources in sources.md cover. Targets add up to 200 questions and follow the category pools (perTest x 4). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "chief complaint and history of present illness",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "review of systems and past, family and social history",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "ocular history and record entries",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "distance acuity testing and recording",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "pinhole and near testing",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "children and patients who cannot read",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "confrontation fields and Amsler grid",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "automated perimetry",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "Goldmann perimetry and the normal field",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "swinging flashlight test and RAPD",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "anisocoria and pupil measurement",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Goldmann applanation technique",
+   "group": 1,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "tonometer disinfection and calibration",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "keratometry",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "lensometry",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "A-scan biometry",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "diagnostic ultrasound",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "tear and supplemental tests",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "infection control",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "cycloplegic and mydriatic drops",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "instilling drops and ointment",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "sterilization and laser safety",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "eye emergencies and first aid",
+   "group": 1,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "patient instruction and urgency",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "lens and prism optics",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "contact lens types and care",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "equipment care",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "scope of practice and ethics",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "eye anatomy and the light path",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "cranial nerves and pupil pathways",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "refractive errors and amblyopia",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "transposition and spherical equivalent",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "refinement tests and vertex distance",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "corneal topography and tomography",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "specular microscopy and anterior segment OCT",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "cover tests",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "extraocular muscles and gaze",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "medication and allergy history",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "surgical hand antisepsis",
+   "group": 1,
+   "target": 1,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "colour vision testing",
+   "group": 1,
+   "target": 1,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "eye disease and injury",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  }
+ ]
+}

@@ -41,7 +41,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -16759,6 +16759,839 @@ const uk2391: ExamConfig = {
   },
 };
 // IDs: tests 64401-64404, sets 64401-64404 (fast build 2026-12-06).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const accama: ExamConfig = {
+  id: "accama",
+  stateCode: "ACCAMA",
+  idBase: 64500,
+  slug: "/acca-ma",
+  landingPath: "/acca-ma-practice-test",
+  name: "ACCA MA Practice Test",
+  shortName: "ACCA MA",
+  examLabel: "ACCA Management Accounting (MA) exam",
+  fullName: "ACCA Applied Knowledge Management Accounting (MA/FMA) exam",
+  questionIdPrefix: "ACCAMA-",
+  icon: "calculator",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 50,
+  // ACCA MA/FMA syllabus and study guide, September 2026 to June 2027 (checked 2026-12-06): two-hour
+  // computer-based exam, Section A 35 two-mark objective test questions on the whole syllabus,
+  // Section B three ten-mark multi-task questions on Budgeting, Standard costing and Performance
+  // measurement, pass mark 50%. ACCA publishes no weighting by syllabus area for Section A, so the
+  // split is Tigertest's: A management information 5; B data analysis 8 (sampling, data and
+  // statistics 4, forecasting 4); C cost accounting 14 (materials and labour 5, overheads and
+  // marginal costing 5, costing methods and ABC 4); D budgeting 9 (budgets 5, investment appraisal
+  // 4); E standard costing 7; F performance measurement 7. D, E and F hold 23 of 50 because each
+  // always has a Section B question. Section B style questions are not modelled.
+  blueprint: {
+    accamaInformation: 5,
+    accamaData: 4,
+    accamaForecasting: 4,
+    accamaMaterialsLabour: 5,
+    accamaOverheads: 5,
+    accamaMethods: 4,
+    accamaBudgeting: 5,
+    accamaInvestment: 4,
+    accamaVariances: 7,
+    accamaPerformance: 7,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64501, name: "Management Information & Data", categories: ["accamaInformation", "accamaData"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 64502, name: "Forecasting, Materials & Labour", categories: ["accamaForecasting", "accamaMaterialsLabour"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 64503, name: "Overheads & Costing Methods", categories: ["accamaOverheads", "accamaMethods"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 64504, name: "Budgeting & Investment Appraisal", categories: ["accamaBudgeting", "accamaInvestment"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 64505, name: "Variances & Performance Measurement", categories: ["accamaVariances", "accamaPerformance"], size: 56, weightLabel: "14 of 50 test questions" },
+  ],
+  categoryLabels: {
+    accamaInformation: "Management Information & Cost Classification",
+    accamaData: "Sampling, Data & Statistics",
+    accamaForecasting: "Forecasting, Regression & Index Numbers",
+    accamaMaterialsLabour: "Materials & Labour",
+    accamaOverheads: "Overheads, Absorption & Marginal Costing",
+    accamaMethods: "Costing Methods & ABC",
+    accamaBudgeting: "Budgeting & Budgetary Control",
+    accamaInvestment: "Investment Appraisal",
+    accamaVariances: "Standard Costing & Variances",
+    accamaPerformance: "Performance Measurement",
+  },
+  copy: {
+    guestPrompt: "to save your ACCA MA progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the ACCA MA study guide, from cost behaviour and forecasting to budgets, variances and performance measurement. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the whole MA syllabus, 50% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Management Information & Data.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ACCA MA exam.",
+    ],
+    sourceLine: "Based on ACCA's MA/FMA syllabus and study guide for September 2026 to June 2027. Original questions; not affiliated with ACCA.",
+    analyticsKey: "accama",
+  },
+};
+// IDs: tests 64501-64504, sets 64501-64505 (fast build 2026-12-07).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const carssteam: ExamConfig = {
+  id: "carssteam",
+  stateCode: "CASFP",
+  idBase: 64600,
+  slug: "/red-seal-steamfitter",
+  landingPath: "/red-seal-steamfitter-pipefitter-practice-test",
+  name: "Red Seal Steamfitter/Pipefitter Practice Test",
+  shortName: "Red Seal Steamfitter",
+  examLabel: "Red Seal Steamfitter/Pipefitter exam",
+  fullName: "Red Seal Steamfitter/Pipefitter interprovincial exam (307A in Ontario)",
+  questionIdPrefix: "CASFP-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // Red Seal exam information for Steamfitter/Pipefitter (red-seal.ca, task numbering of the 2022
+  // RSOS; checked 2026-12-06): 130 four-option questions, 70% to pass, four hours. Major Work
+  // Activities A 16, B 29, C 15, D 24, E 27, F 8, G 11. Scaled to 50 by largest remainder: A 6, B
+  // 11, C 6, D 9, E 11, F 3, G 4. Task E-21 (fire protection) is not common core and has no
+  // questions.
+  blueprint: {
+    carssteamCommon: 6,
+    carssteamPiping: 11,
+    carssteamRigging: 6,
+    carssteamSteam: 9,
+    carssteamProcess: 11,
+    carssteamRenewable: 3,
+    carssteamCommission: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64601, name: "Safety, Tools & Commissioning", categories: ["carssteamCommon", "carssteamCommission"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 64602, name: "Fabrication, Piping & Valves", categories: ["carssteamPiping"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 64603, name: "Rigging, Renewables & Heat Recovery", categories: ["carssteamRigging", "carssteamRenewable"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 64604, name: "Steam & Condensate Systems", categories: ["carssteamSteam"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 64605, name: "Heating, Cooling & Process Piping", categories: ["carssteamProcess"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    carssteamCommon: "Safety, Tools & Job Planning",
+    carssteamPiping: "Fabrication, Piping & Valves",
+    carssteamRigging: "Rigging & Lifting",
+    carssteamSteam: "Steam & Condensate Systems",
+    carssteamProcess: "Heating, Cooling & Process Piping",
+    carssteamRenewable: "Renewable Energy & Heat Recovery",
+    carssteamCommission: "Commissioning & Start-Up",
+  },
+  copy: {
+    guestPrompt: "to save your Red Seal Steamfitter progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the Red Seal Occupational Standard for Steamfitter/Pipefitter, from safety, fabrication and rigging to steam, hydronic and process piping. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the Red Seal exam's proportions, 70% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Safety, Tools & Commissioning.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Red Seal exam.",
+    ],
+    sourceLine: "Based on the Red Seal exam breakdown and Occupational Standard for Steamfitter/Pipefitter. Original questions; project specifications, codes and provincial rules vary.",
+    analyticsKey: "carssteam",
+  },
+};
+// IDs: tests 64601-64604, sets 64601-64605 (fast build 2026-12-07).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const abo: ExamConfig = {
+  id: "abo",
+  stateCode: "ABO",
+  idBase: 64700,
+  slug: "/abo-optician",
+  landingPath: "/abo-optician-practice-test",
+  name: "ABO Optician Practice Test",
+  shortName: "ABO Optician",
+  examLabel: "ABO Basic exam (NOCE)",
+  fullName: "ABO Basic Certification exam, the National Opticianry Competency Examination (NOCE)",
+  questionIdPrefix: "ABO-",
+  icon: "microscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ABO-NCLE Basic Exam Handbook, February 2025, NOCE Basic Test Specifications (fetched 2026-12-07;
+  // identical to the December 2023 handbook; practice analysis 2019): 125 multiple-choice questions
+  // in 2 hours, some unscored pretest items, 100 on the scored outline. Domains: I Ophthalmic Optics
+  // 25, II Ocular Anatomy, Physiology, Pathology and Refraction 10, III Ophthalmic Products 20, IV
+  // Instrumentation 15, V Dispensing Procedures 20, VI Laws, Regulations and Standards 10. Scaled to
+  // 50 by largest remainder (12.5, 5, 10, 7.5, 10, 5; the tied half goes to the larger domain): 13,
+  // 5, 10, 7, 10, 5. ABO-NCLE sets the passing score by the Modified Angoff method and publishes no
+  // percentage; 70% is Tigertest's study line.
+  blueprint: {
+    aboOptics: 13,
+    aboAnatomy: 5,
+    aboProducts: 10,
+    aboInstruments: 7,
+    aboDispensing: 10,
+    aboLaws: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64701, name: "Ophthalmic Optics", categories: ["aboOptics"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 64702, name: "The Eye & Ophthalmic Products", categories: ["aboAnatomy", "aboProducts"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 3, id: 64703, name: "Instruments, Laws & Standards", categories: ["aboInstruments", "aboLaws"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 64704, name: "Dispensing Procedures", categories: ["aboDispensing"], size: 40, weightLabel: "10 of 50 test questions" },
+  ],
+  categoryLabels: {
+    aboOptics: "Ophthalmic Optics",
+    aboAnatomy: "Ocular Anatomy, Pathology & Refraction",
+    aboProducts: "Ophthalmic Products",
+    aboInstruments: "Instrumentation",
+    aboDispensing: "Dispensing Procedures",
+    aboLaws: "Laws, Regulations & Standards",
+  },
+  copy: {
+    guestPrompt: "to save your ABO optician progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the six domains of the NOCE test specifications, from transposition and Prentice's rule to frame adjustment and the FDA drop ball rule. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the NOCE outline's proportions",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Ophthalmic Optics.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ABO Basic exam.",
+    ],
+    sourceLine: "Based on the NOCE Basic Test Specifications in the ABO-NCLE Basic Exam Handbook, with FDA, OSHA and FTC rules. Original questions; state licensing rules vary.",
+    analyticsKey: "abo",
+  },
+};
+// IDs: tests 64701-64704, sets 64701-64704 (fast build 2026-12-07).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ncle: ExamConfig = {
+  id: "ncle",
+  stateCode: "NCLE",
+  idBase: 64800,
+  slug: "/ncle",
+  landingPath: "/ncle-practice-test",
+  name: "NCLE Practice Test",
+  shortName: "NCLE Basic",
+  examLabel: "NCLE Basic exam",
+  fullName: "NCLE Basic Contact Lens Registry Examination (CLRE)",
+  questionIdPrefix: "NCLE-",
+  icon: "microscope",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // ABO-NCLE Basic Exam Handbook, February 2025, CLRE Basic Test Specifications (100 questions;
+  // practice analysis 2019; checked 2026-12-07): I Ocular Anatomy, Physiology and Pathology 12, II
+  // Refractive Errors 5, III Instrumentation 12, IV Prefitting 15, V Diagnostic Fitting 11, VI
+  // Dispensing 20, VII Follow-Up 20, VIII Regulatory and Administrative 5. Scaled to 50 by largest
+  // remainder: 6, 2, 6, 8, 6, 10, 10, 2 (four domains tie at a half question; the two extra
+  // questions go to the larger domains, IV and V). ABO-NCLE publishes no pass percentage (Modified
+  // Angoff, criterion-referenced), so 70% is Tigertest's practice line.
+  blueprint: {
+    ncleAnatomy: 6,
+    ncleRefractive: 2,
+    ncleInstruments: 6,
+    nclePrefitting: 8,
+    ncleDiagnostic: 6,
+    ncleDispensing: 10,
+    ncleFollowUp: 10,
+    ncleRegulatory: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64801, name: "The Eye, Optics & Instruments", categories: ["ncleAnatomy", "ncleRefractive", "ncleInstruments"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 64802, name: "Prefitting & Diagnostic Fitting", categories: ["nclePrefitting", "ncleDiagnostic"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 64803, name: "Dispensing", categories: ["ncleDispensing"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 64804, name: "Follow-Up & Regulations", categories: ["ncleFollowUp", "ncleRegulatory"], size: 48, weightLabel: "12 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ncleAnatomy: "Ocular Anatomy, Physiology & Pathology",
+    ncleRefractive: "Refractive Errors & Optics",
+    ncleInstruments: "Instrumentation",
+    nclePrefitting: "Prefitting",
+    ncleDiagnostic: "Diagnostic Fitting",
+    ncleDispensing: "Dispensing",
+    ncleFollowUp: "Follow-Up",
+    ncleRegulatory: "Regulatory & Administrative",
+  },
+  copy: {
+    guestPrompt: "to save your NCLE progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the eight domains of the Contact Lens Registry Examination, from corneal anatomy and instruments to dispensing, follow-up and the Contact Lens Rule. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the CLRE outline's proportions, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with The Eye, Optics & Instruments.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test below the 70% line.",
+      "All done. Book your NCLE Basic exam.",
+    ],
+    sourceLine: "Based on the CLRE Basic Test Specifications in the ABO-NCLE Basic Exam Handbook (February 2025). Original questions; state licensing rules and manufacturers' fitting guides vary.",
+    analyticsKey: "ncle",
+  },
+};
+// IDs: tests 64801-64804, sets 64801-64804 (fast build 2026-12-07).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const arrtmammo: ExamConfig = {
+  id: "arrtmammo",
+  stateCode: "ARRTMAMMO",
+  idBase: 64900,
+  slug: "/arrt-mammography",
+  landingPath: "/arrt-mammography-practice-test",
+  name: "ARRT Mammography Practice Test",
+  shortName: "ARRT Mammography",
+  examLabel: "ARRT Mammography exam",
+  fullName: "ARRT Mammography certification and registration exam (postprimary pathway)",
+  questionIdPrefix: "ARRTMAMMO-",
+  icon: "activity",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // ARRT Mammography Examination Content Specifications (Board approved July 2024, implementation
+  // September 1, 2025, V.2024.09.09; read 2026-12-07): 115 scored questions. Patient Care 20, Image
+  // Production 30, Anatomy, Physiology and Pathology 26, Mammographic Positioning and Procedures 39.
+  // Scaled to 50 by largest remainder: 9, 13, 11, 17. ARRT gives no weights below section level, so
+  // the splits inside three sections are Tigertest's own: Image Production 6 equipment and technique
+  // plus 7 quality assurance, Anatomy and Pathology 4 plus 7, Positioning and Procedures 12
+  // positioning plus 5 exams and interventional procedures. The real exam passes at a scaled score
+  // of 75, which is not 75 percent; the 75 percent bar here is a practice target.
+  blueprint: {
+    arrtmammoCare: 9,
+    arrtmammoEquip: 6,
+    arrtmammoQuality: 7,
+    arrtmammoAnatomy: 4,
+    arrtmammoPath: 7,
+    arrtmammoPosition: 12,
+    arrtmammoProc: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 64901, name: "Patient Care", categories: ["arrtmammoCare"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 64902, name: "Equipment, Technique & Quality Control", categories: ["arrtmammoEquip", "arrtmammoQuality"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 64903, name: "Anatomy & Pathology", categories: ["arrtmammoAnatomy", "arrtmammoPath"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 64904, name: "Positioning & Views", categories: ["arrtmammoPosition"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 5, id: 64905, name: "Exams & Interventional Procedures", categories: ["arrtmammoProc"], size: 20, weightLabel: "5 of 50 test questions" },
+  ],
+  categoryLabels: {
+    arrtmammoCare: "Patient Care",
+    arrtmammoEquip: "Equipment, Digital Imaging & Technique",
+    arrtmammoQuality: "Quality Assurance & Quality Control",
+    arrtmammoAnatomy: "Anatomy & Localization",
+    arrtmammoPath: "Pathology & BI-RADS",
+    arrtmammoPosition: "Positioning & Views",
+    arrtmammoProc: "Imaging Exams & Interventional Procedures",
+  },
+  copy: {
+    guestPrompt: "to save your ARRT Mammography progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the ARRT Mammography content specifications, from patient care and MQSA quality control to anatomy, pathology, positioning and breast procedures. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the ARRT exam's proportions, 75% practice target",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Patient Care.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ARRT Mammography exam.",
+    ],
+    sourceLine: "Based on the ARRT Mammography content specifications, the MQSA regulations, ACR quality control and BI-RADS documents. Original questions; facility protocols and state rules vary.",
+    analyticsKey: "arrtmammo",
+  },
+};
+// IDs: tests 64901-64904, sets 64901-64905 (fast build 2026-12-07).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const nbefuneral: ExamConfig = {
+  id: "nbefuneral",
+  stateCode: "NBEFS",
+  idBase: 65000,
+  slug: "/nbe-funeral",
+  landingPath: "/nbe-funeral-service-practice-test",
+  name: "National Board Exam (NBE) Funeral Service Practice Test",
+  shortName: "NBE Funeral Service",
+  examLabel: "National Board Exam for funeral service",
+  fullName: "National Board Examination (NBE) for funeral service, Arts and Sciences sections",
+  questionIdPrefix: "NBEFS-",
+  icon: "book",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // The Conference (ICFSEB) 2026 NBE Candidate Handbook, content outline in force since January 1,
+  // 2023 (2022 job task analysis; read 2026-12-07). Two sections of 150 scored questions each, taken
+  // separately, scaled pass score 75 on each. Arts: Funeral Arranging and Directing 51,
+  // Marketing/Merchandising 21, Counseling 19, Legal and Regulatory Compliance 35,
+  // Cemetery/Crematory/Other Dispositions 24. Sciences: Embalming 62, Restorative Art 34, Other
+  // Preparation of the Deceased 28, Funeral Service Sciences 26. The nine domains are scaled
+  // together from 300 to 50 by largest remainder: 8.50, 3.50, 3.17, 5.83, 4.00, 10.33, 5.67, 4.67,
+  // 4.33 give 9, 3, 3, 6, 4, 10, 6, 5, 4 (the tie at .50 goes to the larger domain, Arranging and
+  // Directing). passPct 75 stands for the scaled score of 75, which is not a percentage of
+  // questions.
+  blueprint: {
+    nbeDirecting: 9,
+    nbeMerchandising: 3,
+    nbeCounseling: 3,
+    nbeLegal: 6,
+    nbeDisposition: 4,
+    nbeEmbalming: 10,
+    nbeRestorative: 6,
+    nbePreparation: 5,
+    nbeSciences: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 65001, name: "Funeral Arranging & Directing", categories: ["nbeDirecting"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 2, id: 65002, name: "Merchandising, Counseling & Law", categories: ["nbeMerchandising", "nbeCounseling", "nbeLegal"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 65003, name: "Embalming", categories: ["nbeEmbalming"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 4, id: 65004, name: "Restorative Art & Sciences", categories: ["nbeRestorative", "nbeSciences"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 65005, name: "Dispositions & Other Preparation", categories: ["nbeDisposition", "nbePreparation"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nbeDirecting: "Funeral Arranging & Directing",
+    nbeMerchandising: "Marketing & Merchandising",
+    nbeCounseling: "Funeral Service Counseling",
+    nbeLegal: "Legal & Regulatory Compliance",
+    nbeDisposition: "Cemetery, Crematory & Other Dispositions",
+    nbeEmbalming: "Embalming",
+    nbeRestorative: "Restorative Art",
+    nbePreparation: "Other Preparation of the Deceased",
+    nbeSciences: "Funeral Service Sciences",
+  },
+  copy: {
+    guestPrompt: "to save your National Board Exam progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the nine domains of the NBE Arts and Sciences outlines, from arranging and the Funeral Rule to embalming, restorative art and dispositions. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the proportions of the NBE Arts and Sciences outlines",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Funeral Arranging & Directing.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your NBE Arts and Sciences sections.",
+    ],
+    sourceLine: "Based on The Conference's NBE content outline and on the FTC Funeral Rule, OSHA standards, CDC and NCHS guidance. Original questions; state law and funeral home policy vary.",
+    analyticsKey: "nbefuneral",
+  },
+};
+// IDs: tests 65001-65004, sets 65001-65005 (fast build 2026-12-07).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const nabnha: ExamConfig = {
+  id: "nabnha",
+  stateCode: "NABNHA",
+  idBase: 65100,
+  slug: "/nab-nha",
+  landingPath: "/nab-nha-practice-test",
+  name: "NAB NHA Exam Practice Test",
+  shortName: "NAB NHA",
+  examLabel: "NAB NHA exam",
+  fullName: "NAB Nursing Home Administrators Line of Service Exam (NHA)",
+  questionIdPrefix: "NABNHA-",
+  icon: "building",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // NAB Exam Candidate Handbook (Pearson VUE #619900, PDF dated 2026-09-29; read 2026-12-07),
+  // examination specifications for the NHA line of service exam under the 2022 Domains of Practice
+  // (in use through June 30, 2027 exams): 60 scored and 15 unscored four-option items, 90 minutes
+  // seat time, scaled 50 to 150 with 113 to pass. Domain 1 Care, services and supports 45%, Domain 2
+  // Operations 28%, Domain 3 Environment and quality 27%, Domain 4 Leadership and strategy 0%.
+  // Scaled to 50 by largest remainder (22.5, 14, 13.5; the tie goes to the largest domain): 23, 14,
+  // 13. NAB publishes no weights below the domain, so each domain is split across its subdomains by
+  // the number of NHA knowledge statements in the outline: Domain 1 as 1A Quality of Care 7, 1B
+  // Quality of Life 12 (shown as two categories of 6: rights, safety and advocacy; psychosocial,
+  // dining and activities), 1C Ancillary Services 4; Domain 2 as 2A Financial Management 3, 2B Risk
+  // Management 6, 2C Human Resources 5; Domain 3 as 3A Care Setting 5, 3B Regulatory Compliance 8.
+  // NAB reports a scaled score, not a percentage, so 70% is Tigertest's practice line. The nine
+  // stand-alone 2026 Domains of Practice take effect with July 1, 2027 exams.
+  blueprint: {
+    nabnhaCare: 7,
+    nabnhaRights: 6,
+    nabnhaLife: 6,
+    nabnhaAncillary: 4,
+    nabnhaFinance: 3,
+    nabnhaRisk: 6,
+    nabnhaHr: 5,
+    nabnhaSetting: 5,
+    nabnhaRegulatory: 8,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 65101, name: "Quality of Care & Ancillary Services", categories: ["nabnhaCare", "nabnhaAncillary"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 65102, name: "Quality of Life & Resident Rights", categories: ["nabnhaRights", "nabnhaLife"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 3, id: 65103, name: "Finance, Risk & Human Resources", categories: ["nabnhaFinance", "nabnhaRisk", "nabnhaHr"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 4, id: 65104, name: "Care Setting & Regulatory Compliance", categories: ["nabnhaSetting", "nabnhaRegulatory"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    nabnhaCare: "Quality of Care",
+    nabnhaRights: "Resident Rights, Safety & Advocacy",
+    nabnhaLife: "Psychosocial Needs, Dining & Activities",
+    nabnhaAncillary: "Ancillary Services",
+    nabnhaFinance: "Financial Management",
+    nabnhaRisk: "Risk Management",
+    nabnhaHr: "Human Resources",
+    nabnhaSetting: "Care Setting",
+    nabnhaRegulatory: "Regulatory Compliance",
+  },
+  copy: {
+    guestPrompt: "to save your NAB NHA progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow NAB's NHA Domains of Practice, from resident assessment and care planning to surveys, QAPI and PASARR. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the NHA exam's domain proportions, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Quality of Care & Ancillary Services.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your NHA exam with Pearson VUE.",
+    ],
+    sourceLine: "Based on NAB's NHA Domains of Practice and exam specifications, the federal nursing home requirements in 42 CFR Part 483 and the CMS State Operations Manual. Original questions; state rules vary and are not covered.",
+    analyticsKey: "nabnha",
+  },
+};
+// IDs: tests 65101-65104, sets 65101-65104 (fast build 2026-12-07).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const sgbcp: ExamConfig = {
+  id: "sgbcp",
+  stateCode: "SGBCP",
+  idBase: 65200,
+  slug: "/singapore-bcp",
+  landingPath: "/singapore-bcp-practice-test",
+  name: "Singapore BCP Practice Test",
+  shortName: "Singapore BCP",
+  examLabel: "BCP exam",
+  fullName: "SCI Basic Insurance Concepts and Principles (BCP) module, Certification in General Insurance",
+  questionIdPrefix: "SGBCP-",
+  icon: "shield",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // SCI Certification in General Insurance exam details page for BCP (scicollege.org.sg, checked
+  // 2026-12-06): 40 multiple-choice questions, 45 minutes, 70% to pass, nine chapters, none
+  // weighted. The split of 50 is Tigertest's own, set by how much of each chapter the primary
+  // sources support: market 5, regulatory landscape 7, risks and insurance 4, principles of
+  // insurance 10, contract and agency 6, insurance documents 5, claims 5, reinsurance 4, ethics,
+  // data protection and cyber hygiene 4. Total 50; pools are 4 times each.
+  blueprint: {
+    sgbcpMarket: 5,
+    sgbcpRegulation: 7,
+    sgbcpRisk: 4,
+    sgbcpPrinciples: 10,
+    sgbcpLaw: 6,
+    sgbcpDocuments: 5,
+    sgbcpClaims: 5,
+    sgbcpReinsurance: 4,
+    sgbcpEthics: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 65201, name: "Market & Regulation", categories: ["sgbcpMarket", "sgbcpRegulation"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 65202, name: "Risk & Principles of Insurance", categories: ["sgbcpRisk", "sgbcpPrinciples"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 65203, name: "Contract, Agency & Documents", categories: ["sgbcpLaw", "sgbcpDocuments"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 4, id: 65204, name: "Claims, Reinsurance & Ethics", categories: ["sgbcpClaims", "sgbcpReinsurance", "sgbcpEthics"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    sgbcpMarket: "Insurance & Reinsurance Market",
+    sgbcpRegulation: "Regulation & Industry Frameworks",
+    sgbcpRisk: "Risks & Insurance",
+    sgbcpPrinciples: "Principles of Insurance",
+    sgbcpLaw: "Law of Contract & Agency",
+    sgbcpDocuments: "Insurance Documents",
+    sgbcpClaims: "Claims",
+    sgbcpReinsurance: "Reinsurance",
+    sgbcpEthics: "Ethics, Data Protection & Cyber Hygiene",
+  },
+  copy: {
+    guestPrompt: "to save your BCP progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the BCP chapters, from the Singapore insurance market and its rules to utmost good faith, indemnity, contract and agency law, policy documents, claims, reinsurance and data protection. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across all nine BCP chapters, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Market & Regulation.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your BCP exam with SCI.",
+    ],
+    sourceLine: "Based on SCI's BCP chapter list, the Marine Insurance Act 1906, MAS and MoneySense pages, the GIA agents' rules and Premium Payment Framework, and PDPC guidance. Original questions; rules change, so check the current text.",
+    analyticsKey: "sgbcp",
+  },
+};
+// IDs: tests 65201-65204, sets 65201-65204 (fast build 2026-12-07).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ihsile: ExamConfig = {
+  id: "ihsile",
+  stateCode: "IHSILE",
+  idBase: 65300,
+  slug: "/ihs-ile-hearing-aid-specialist",
+  landingPath: "/hearing-aid-specialist-ile-practice-test",
+  name: "Hearing Aid Specialist (ILE) Practice Test",
+  shortName: "Hearing Aid Specialist ILE",
+  examLabel: "IHS ILE written exam",
+  fullName: "International Licensing Examination for Hearing Healthcare Professionals (ILE) of the International Hearing Society",
+  questionIdPrefix: "ILE-",
+  icon: "activity",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // IHS Competency Model, effective January 1, 2024, and the ILE Study Guide, January 2026 (both
+  // fetched 2026-12-07): 105 multiple-choice questions in 2 hours, 80 scored and 25 unscored pilot
+  // items. Domains: 1 Conduct Patient/Client Assessment 21%, 2 Interpret and Apply Assessment
+  // Results 22%, 3 Select Hearing Devices 18%, 4 Fit and Dispense Hearing Devices 20%, 5 Provide
+  // Continuing Care 19%. Scaled to 50 by largest remainder (10.5, 11, 9, 10, 9.5; the tied half goes
+  // to Domain 1): 11, 11, 9, 10, 9. IHS sets a recommended passing score on a raw-score scale by a
+  // modified Angoff method and publishes no percentage, and each licensing agency decides pass or
+  // fail; 70% is Tigertest's study line.
+  blueprint: {
+    ileAssessment: 11,
+    ileInterpret: 11,
+    ileSelect: 9,
+    ileFit: 10,
+    ileCare: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 65301, name: "Patient Assessment", categories: ["ileAssessment"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 65302, name: "Interpreting Results & Candidacy", categories: ["ileInterpret"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 3, id: 65303, name: "Selecting Hearing Devices", categories: ["ileSelect"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 65304, name: "Fitting, Verification & Validation", categories: ["ileFit"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 5, id: 65305, name: "Continuing Care", categories: ["ileCare"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ileAssessment: "Patient Assessment",
+    ileInterpret: "Interpreting Results & Candidacy",
+    ileSelect: "Selecting Hearing Devices",
+    ileFit: "Fitting, Verification & Validation",
+    ileCare: "Continuing Care",
+  },
+  copy: {
+    guestPrompt: "to save your hearing aid specialist progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the five domains of the IHS Competency Model, from infection control and pure-tone audiometry to real-ear verification and troubleshooting. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the ILE outline's proportions",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Patient Assessment.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ILE written exam.",
+    ],
+    sourceLine: "Based on the IHS Competency Model for the ILE, with ASHA, AAA, FDA and CDC guidance. Original questions; state and provincial licensing rules vary.",
+    analyticsKey: "ihsile",
+  },
+};
+// IDs: tests 65301-65304, sets 65301-65305 (fast build 2026-12-07).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const isaarborist: ExamConfig = {
+  id: "isaarborist",
+  stateCode: "ISAARB",
+  idBase: 65400,
+  slug: "/isa-certified-arborist",
+  landingPath: "/isa-certified-arborist-practice-test",
+  name: "ISA Certified Arborist Practice Test",
+  shortName: "ISA Certified Arborist",
+  examLabel: "ISA Certified Arborist exam",
+  fullName: "ISA Certified Arborist examination (International Society of Arboriculture)",
+  questionIdPrefix: "ISAARB-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 76,
+  // ISA Certified Arborist Examination Outline (Job Task Analysis 2022) and Program Guide revised
+  // August 2025, read 2026-12-07: 200 four-option questions (20 unscored pretest items), 3.5 hours,
+  // 76% to pass. Domain weights in percent: Tree Biology 11, Tree Identification and Selection 9,
+  // Soil Management 7, Installation and Establishment 9, Pruning 14, Diagnosis and Treatment 9,
+  // Trees and Construction 9, Tree Risk 11, Safe Work Practices 15, Urban Forestry 6. Scaled to 50:
+  // exact shares 5.5, 4.5, 3.5, 4.5, 7, 4.5, 4.5, 5.5, 7.5, 3; floors sum to 46 and the seven halves
+  // tie, so the four spare questions go to the larger weights (Safe Work Practices, Tree Biology,
+  // Tree Risk) and the last one to Diagnosis and Treatment: BIO 6, IDS 4, SOI 3, INS 4, PRU 7, DIA
+  // 5, CON 4, RSK 6, SAF 8, URB 3.
+  blueprint: {
+    isaarboristBiology: 6,
+    isaarboristIdentification: 4,
+    isaarboristSoil: 3,
+    isaarboristInstallation: 4,
+    isaarboristPruning: 7,
+    isaarboristDiagnosis: 5,
+    isaarboristConstruction: 4,
+    isaarboristRisk: 6,
+    isaarboristSafety: 8,
+    isaarboristUrbanForestry: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 65401, name: "Tree Biology & Identification", categories: ["isaarboristBiology", "isaarboristIdentification"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 65402, name: "Soil, Planting & Pruning", categories: ["isaarboristSoil", "isaarboristInstallation", "isaarboristPruning"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 65403, name: "Diagnosis, Construction & Tree Risk", categories: ["isaarboristDiagnosis", "isaarboristConstruction", "isaarboristRisk"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 65404, name: "Safe Work Practices & Urban Forestry", categories: ["isaarboristSafety", "isaarboristUrbanForestry"], size: 44, weightLabel: "11 of 50 test questions" },
+  ],
+  categoryLabels: {
+    isaarboristBiology: "Tree Biology",
+    isaarboristIdentification: "Tree Identification & Selection",
+    isaarboristSoil: "Soil Management",
+    isaarboristInstallation: "Installation & Establishment",
+    isaarboristPruning: "Pruning",
+    isaarboristDiagnosis: "Diagnosis & Treatment",
+    isaarboristConstruction: "Trees & Construction",
+    isaarboristRisk: "Tree Risk",
+    isaarboristSafety: "Safe Work Practices",
+    isaarboristUrbanForestry: "Urban Forestry",
+  },
+  copy: {
+    guestPrompt: "to save your ISA Certified Arborist progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow the ten domains of the ISA exam outline, from tree biology and soil to pruning, tree risk and safe work practices. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions in the ISA exam's proportions, 76% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Tree Biology & Identification.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ISA Certified Arborist exam.",
+    ],
+    sourceLine: "Based on the ISA Certified Arborist exam outline and program guide. Original questions; follow current ANSI Z133 and A300 standards, your employer's procedures and local rules on the job.",
+    analyticsKey: "isaarborist",
+  },
+};
+// IDs: tests 65401-65404, sets 65401-65404 (fast build 2026-12-07).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const ncccorigger: ExamConfig = {
+  id: "ncccorigger",
+  stateCode: "NCCCORIG",
+  idBase: 65500,
+  slug: "/nccco-rigger",
+  landingPath: "/nccco-rigger-signalperson-practice-test",
+  name: "CCO Rigger Level I and Signalperson Practice Test",
+  shortName: "CCO Rigger & Signalperson",
+  examLabel: "CCO Rigger Level I and Signalperson written exams",
+  fullName: "NCCCO (CCO) Rigger Level I and Signalperson written certification exams",
+  questionIdPrefix: "NCRIG-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // CCO candidate handbooks, Rigger (RIG CH REV 01/25) and Signalperson (SGP CH REV 01/25), both
+  // listed on ccocert.org as published 15 January 2025 and read 2026-12-07. These are two separate
+  // written exams of 60 multiple-choice questions in 60 minutes each, calculator not permitted. Each
+  // exam gets 25 of the 50 practice questions. Rigger Level I: Scope of the Rigging Activity about
+  // 15%, Technical Knowledge 13%, Inspection 30%, Execution of Rigging Activity 42%. Signalperson:
+  // Hand Signals about 31%, Voice Communication 17%, Basic Knowledge of Crane Operations 24%,
+  // Situational Awareness 15%, Safety Standards and Regulations 13%. Raw shares of 50: 3.75, 3.25,
+  // 7.5, 10.5, 7.75, 4.25, 6, 3.75, 3.25; by largest remainder (the Inspection and Execution tie
+  // goes to Execution, the heavier domain): 4, 3, 7, 11, 8, 4, 6, 4, 3. CCO publishes no percentage
+  // pass mark in the handbooks; 70% is a practice line, not CCO's passing score.
+  blueprint: {
+    ncrigScope: 4,
+    ncrigTechnical: 3,
+    ncrigInspection: 7,
+    ncrigExecution: 11,
+    ncrigHandSignals: 8,
+    ncrigVoice: 4,
+    ncrigCraneOps: 6,
+    ncrigSite: 4,
+    ncrigStandards: 3,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 65501, name: "Rigging Scope & Inspection", categories: ["ncrigScope", "ncrigInspection"], size: 44, weightLabel: "11 of 50 test questions" },
+    { setNumber: 2, id: 65502, name: "Rigging Standards & Execution", categories: ["ncrigTechnical", "ncrigExecution"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 65503, name: "Hand & Voice Signals", categories: ["ncrigHandSignals", "ncrigVoice"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 4, id: 65504, name: "Crane Operations, Site & Regulations", categories: ["ncrigCraneOps", "ncrigSite", "ncrigStandards"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    ncrigScope: "Scope of the Rigging Activity",
+    ncrigTechnical: "Rigging Technical Knowledge",
+    ncrigInspection: "Rigging Inspection",
+    ncrigExecution: "Execution of Rigging Activity",
+    ncrigHandSignals: "Hand Signals",
+    ncrigVoice: "Voice Communication",
+    ncrigCraneOps: "Basic Crane Operations",
+    ncrigSite: "Situational Awareness",
+    ncrigStandards: "Safety Standards & Regulations",
+  },
+  copy: {
+    guestPrompt: "to save your CCO Rigger and Signalperson progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow CCO's Rigger Level I and Signalperson written exam outlines, from sling inspection and hitches to hand signals, voice signals and power line rules. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions, half Rigger Level I and half Signalperson, 70% practice line",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Rigging Scope & Inspection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO written exams.",
+    ],
+    sourceLine: "Based on CCO's Rigger and Signalperson candidate handbooks, the CCO Rigger Reference Manual, OSHA 1910.184, 1926.251 and 1926 Subpart CC, and OSHA's sling guidance. Original questions; not affiliated with CCO, and manufacturer instructions and your site's lift plan come first.",
+    analyticsKey: "ncccorigger",
+  },
+};
+// IDs: tests 65501-65504, sets 65501-65504 (fast build 2026-12-07).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const hazwoper: ExamConfig = {
+  id: "hazwoper",
+  stateCode: "HAZWOPER",
+  idBase: 65600,
+  slug: "/hazwoper",
+  landingPath: "/hazwoper-practice-test",
+  name: "HAZWOPER 40-Hour Practice Test",
+  shortName: "HAZWOPER 40",
+  examLabel: "HAZWOPER 40-hour course exam",
+  fullName: "HAZWOPER 40-hour course final exam (OSHA 29 CFR 1910.120)",
+  questionIdPrefix: "HZW-",
+  icon: "hardhat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 70,
+  // OSHA 29 CFR 1910.120 (HAZWOPER) paragraph (e)(2) training elements and paragraphs (b) to (q),
+  // with the standards it points to: 1910.134 respiratory protection, 1910.1200 hazard communication
+  // and 1910.146 permit-required confined spaces (all checked 2026-12-07). OSHA sets no exam and
+  // publishes no weights for the 40-hour course, so the split is Tigertest's: scope, site program
+  // and training 6, hazard recognition, exposure limits and labels 6, site characterization and site
+  // control 5, air monitoring and confined spaces 5, drums and containers 4, levels of protection
+  // and PPE 5, respirators 6, decontamination and sanitation 4, medical surveillance and heat stress
+  // 4, emergency response 5. The 70% pass line is Tigertest's own; training providers set any real
+  // final exam.
+  blueprint: {
+    hzwRegs: 6,
+    hzwHazard: 6,
+    hzwSite: 5,
+    hzwMonitor: 5,
+    hzwDrums: 4,
+    hzwPpe: 5,
+    hzwResp: 6,
+    hzwDecon: 4,
+    hzwMedical: 4,
+    hzwEmergency: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 65601, name: "Rules, Training & Hazard Recognition", categories: ["hzwRegs", "hzwHazard"], size: 48, weightLabel: "12 of 50 test questions" },
+    { setNumber: 2, id: 65602, name: "Site Control, Monitoring & Drums", categories: ["hzwSite", "hzwMonitor", "hzwDrums"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 3, id: 65603, name: "PPE, Respirators & Decontamination", categories: ["hzwPpe", "hzwResp", "hzwDecon"], size: 60, weightLabel: "15 of 50 test questions" },
+    { setNumber: 4, id: 65604, name: "Medical Surveillance & Emergency Response", categories: ["hzwMedical", "hzwEmergency"], size: 36, weightLabel: "9 of 50 test questions" },
+  ],
+  categoryLabels: {
+    hzwRegs: "Scope, Site Program & Training",
+    hzwHazard: "Hazard Recognition, Exposure Limits & Labels",
+    hzwSite: "Site Characterization & Site Control",
+    hzwMonitor: "Air Monitoring & Confined Spaces",
+    hzwDrums: "Drums & Containers",
+    hzwPpe: "Levels of Protection & PPE",
+    hzwResp: "Respirators",
+    hzwDecon: "Decontamination & Sanitation",
+    hzwMedical: "Medical Surveillance & Heat Stress",
+    hzwEmergency: "Emergency Response",
+  },
+  copy: {
+    guestPrompt: "to save your HAZWOPER progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Four sets that follow OSHA's HAZWOPER standard, from training hours and exposure limits to work zones, levels of protection, decontamination and emergency response. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across every part of the HAZWOPER standard, 70% to pass",
+    heroSubs: [
+      "Four training sets, four practice tests. Start with Rules, Training & Hazard Recognition.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Go take your HAZWOPER course exam.",
+    ],
+    sourceLine: "Based on OSHA's HAZWOPER standard, 29 CFR 1910.120, its Appendix B, OSHA's respiratory protection, hazard communication and confined space standards and the NIOSH Pocket Guide. Original questions; your site safety and health plan and state rules also apply.",
+    analyticsKey: "hazwoper",
+  },
+};
+// IDs: tests 65601-65604, sets 65601-65604 (fast build 2026-12-07).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
 const htl: ExamConfig = {
@@ -36213,7 +37046,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

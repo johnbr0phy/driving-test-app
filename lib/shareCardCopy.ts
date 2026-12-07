@@ -1,4 +1,12 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ncccorigger: { description: "200 original practice questions for the CCO Rigger Level I and Signalperson written exams, weighted like each exam's outline." },
+  ihsile: { description: "Practice for the IHS ILE hearing aid specialist exam: assessment, audiograms, device selection, fitting and continuing care, in the outline's proportions." },
+  sgbcp: { description: "Practice the Singapore BCP general insurance exam: insurance principles, contract law, claims and reinsurance, 70% to pass." },
+  nabnha: { description: "200 original practice questions for the NAB Nursing Home Administrators (NHA) exam, weighted like its three domains." },
+  nbefuneral: { description: "Original practice questions for the National Board Exam for funeral service, weighted like the Arts and Sciences outlines." },
+  ncle: { description: "NCLE Basic practice: original questions on the cornea, fitting, lens care and follow-up, weighted like the Contact Lens Registry Examination. Free to start." },
+  abo: { description: "Practice for the ABO Basic optician exam (NOCE): optics, lenses and frames, instruments, dispensing and regulations, in the outline's proportions." },
+  accama: { description: "200 original ACCA Management Accounting questions on costing, budgets, variances and performance measurement." },
   faaamp: { description: "Practice for the FAA Aviation Mechanic Powerplant knowledge test with original questions across all 13 Powerplant subject areas." },
   ukaat3: { description: "Practice for the AAT Level 3 Diploma in Accounting: final accounts, costing, VAT, payroll and ethics, weighted like the four units." },
   fnp: { description: "Practice for the FNP certification exam: assessment, diagnosis, prescribing and follow-up across the lifespan, in the blueprint's proportions." },

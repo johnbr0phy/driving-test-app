@@ -1,0 +1,162 @@
+{
+  "id": "abo",
+  "stateCode": "ABO",
+  "idBase": "auto",
+  "slug": "/abo-optician",
+  "landingPath": "/abo-optician-practice-test",
+  "bankFile": "data/abo-optician-questions.json",
+  "sourcesDir": "tools/next100/abo",
+  "name": "ABO Optician Practice Test",
+  "shortName": "ABO Optician",
+  "examLabel": "ABO Basic exam (NOCE)",
+  "fullName": "ABO Basic Certification exam, the National Opticianry Competency Examination (NOCE)",
+  "questionIdPrefix": "ABO-",
+  "icon": "microscope",
+  "passPct": 70,
+  "blueprintComment": "ABO-NCLE Basic Exam Handbook, February 2025, NOCE Basic Test Specifications (fetched 2026-12-07; identical to the December 2023 handbook; practice analysis 2019): 125 multiple-choice questions in 2 hours, some unscored pretest items, 100 on the scored outline. Domains: I Ophthalmic Optics 25, II Ocular Anatomy, Physiology, Pathology and Refraction 10, III Ophthalmic Products 20, IV Instrumentation 15, V Dispensing Procedures 20, VI Laws, Regulations and Standards 10. Scaled to 50 by largest remainder (12.5, 5, 10, 7.5, 10, 5; the tied half goes to the larger domain): 13, 5, 10, 7, 10, 5. ABO-NCLE sets the passing score by the Modified Angoff method and publishes no percentage; 70% is Tigertest's study line.",
+  "categories": [
+    {"key": "aboOptics", "label": "Ophthalmic Optics", "perTest": 13, "segment": "OPT"},
+    {"key": "aboAnatomy", "label": "Ocular Anatomy, Pathology & Refraction", "perTest": 5, "segment": "ANA"},
+    {"key": "aboProducts", "label": "Ophthalmic Products", "perTest": 10, "segment": "PRO"},
+    {"key": "aboInstruments", "label": "Instrumentation", "perTest": 7, "segment": "INS"},
+    {"key": "aboDispensing", "label": "Dispensing Procedures", "perTest": 10, "segment": "DSP"},
+    {"key": "aboLaws", "label": "Laws, Regulations & Standards", "perTest": 5, "segment": "LAW"}
+  ],
+  "trainingSets": [
+    {"name": "Ophthalmic Optics", "categories": ["aboOptics"]},
+    {"name": "The Eye & Ophthalmic Products", "categories": ["aboAnatomy", "aboProducts"]},
+    {"name": "Instruments, Laws & Standards", "categories": ["aboInstruments", "aboLaws"]},
+    {"name": "Dispensing Procedures", "categories": ["aboDispensing"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your ABO optician progress and track every question you miss",
+    "trainingSub": "Four sets that follow the six domains of the NOCE test specifications, from transposition and Prentice's rule to frame adjustment and the FDA drop ball rule. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the NOCE outline's proportions",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Ophthalmic Optics.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ABO Basic exam."
+    ],
+    "sourceLine": "Based on the NOCE Basic Test Specifications in the ABO-NCLE Basic Exam Handbook, with FDA, OSHA and FTC rules. Original questions; state licensing rules vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 174,
+    "saturation": 55,
+    "lightness": 22,
+    "comment": "ABO optician (NOCE) theme (US): deep lens-coating teal"
+  },
+  "mascot": "phleb",
+  "catalog": {
+    "blurb": "Practice for the ABO Basic optician certification exam (NOCE): ophthalmic optics and Prentice's rule, eye anatomy and refractive errors, frames and lenses, the lensometer and lens clock, fitting and adjusting eyewear, and FDA, OSHA and FTC rules, weighted like the six domains of the real outline.",
+    "org": "American Board of Opticianry (ABO-NCLE) · National Opticianry Competency Examination",
+    "group": "Healthcare certification exams",
+    "aliases": "abo exam abo basic exam abo certification noce national opticianry competency examination optician certification optician exam abo ncle american board of opticianry certified optician aboc opticianry practice test dispensing optician exam optician license exam abo practice test noce practice exam",
+    "searchCases": [
+      ["abo exam", "US"],
+      ["optician", "US"],
+      ["noce", "US"]
+    ],
+    "related": ["lmrt", "phleb", "ccma"]
+  },
+  "shareCard": {
+    "description": "Practice for the ABO Basic optician exam (NOCE): optics, lenses and frames, instruments, dispensing and regulations, in the outline's proportions."
+  },
+  "teacherLed": "an opticianry program",
+  "facts": {
+    "answer": "The ABO Basic exam is the National Opticianry Competency Examination (NOCE), the American Board of Opticianry's certification exam for dispensing opticians in the United States. It has 125 multiple-choice questions, some of them unscored pretest items, and a 2-hour limit. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish it as a percentage.",
+    "rows": [
+      {"label": "Questions", "value": "125 multiple choice, 4 options each (some unscored pretest items)"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Pass mark", "value": "Set by a panel (Modified Angoff), not published as a percentage"},
+      {"label": "Domains", "value": "Optics 25%, Products 20%, Dispensing 20%, Instrumentation 15%, Anatomy 10%, Laws 10%"},
+      {"label": "Delivery", "value": "Prometric test centre or remote proctoring"},
+      {"label": "Retakes", "value": "After 14 days; 90-day wait after a third failed attempt"}
+    ],
+    "basedOn": "the ABO-NCLE Basic Exam Handbook (February 2025) and its NOCE Basic Test Specifications, checked December 2026",
+    "source": {
+      "name": "ABO-NCLE: Basic Exam Handbook",
+      "url": "https://www.abo-ncle.org/common/Uploaded%20files/Documents/Exam%20Handbooks%20Feb%2025/ABO-NCLE%20Basic%20Exam%20Handbook%20February%202025.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free ABO Optician Practice Test 2026 - NOCE Basic Exam Prep",
+    "metaDescription": "ABO Basic (NOCE) practice: 200 original questions on ophthalmic optics, lenses and frames, the lensometer, dispensing and regulations. Start free.",
+    "description": "Practice for the ABO Basic Certification exam, the National Opticianry Competency Examination (NOCE): 200 original questions across the six domains of the ABO-NCLE test specifications, from transposition, Prentice's rule and vertex distance to lens materials, the lensometer and lens clock, frame fitting and adjustment, and the FDA, OSHA and FTC rules opticians work under. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "ABO practice test, ABO exam practice questions, NOCE practice test, optician certification practice exam, ABO basic exam 2026, National Opticianry Competency Examination, opticianry practice questions, ABO NCLE exam prep",
+    "currency": "USD",
+    "subtitle": "200 optician questions on the six NOCE domains, with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 ABO Basic (NOCE) practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the NOCE test specifications",
+      "4 training sets by domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by domain, from Ophthalmic Optics to Dispensing Procedures. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the NOCE test specifications, with an explanation of the right answer on every question. ABO-NCLE does not publish a percentage pass mark, so the tests use 70% as a study line.",
+    "blueprintHeading": "Built on the NOCE Test Specifications",
+    "blueprintIntro": "ABO-NCLE publishes how many of the 100 scored questions come from each of six domains, and the practice tests here keep that split in 50 questions. Ophthalmic optics carries the most weight, followed by ophthalmic products and dispensing procedures.",
+    "contentAreas": [
+      {"name": "I. Ophthalmic Optics", "weight": "25%"},
+      {"name": "II. Ocular Anatomy, Physiology, Pathology & Refraction", "weight": "10%"},
+      {"name": "III. Ophthalmic Products", "weight": "20%"},
+      {"name": "IV. Instrumentation", "weight": "15%"},
+      {"name": "V. Dispensing Procedures", "weight": "20%"},
+      {"name": "VI. Laws, Regulations & Standards", "weight": "10%"}
+    ],
+    "studyHeading": "How to Pass the ABO Basic Exam",
+    "studyTips": [
+      {
+        "title": "Make the optics automatic",
+        "body": "A quarter of the exam is ophthalmic optics. Practise transposition, spherical equivalent, Prentice's rule and vertex compensation until you can do them without notes, and always decide the base direction before you work out the amount of prism."
+      },
+      {
+        "title": "Learn the instruments by doing",
+        "body": "Read real lenses on a manual lensometer: focus the eyepiece first, find the sphere and cylinder lines, read prism from the rings and turn the glasses around for the add. Know what a lens clock measures and why its reading changes with the lens material."
+      },
+      {
+        "title": "Connect each adjustment to its effect",
+        "body": "For every frame adjustment, know what moves: which way the frame goes when you spread the pads, which temple you bend to raise one side, and what pantoscopic tilt and vertex distance do to the power the wearer gets."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. Work on your weakest domain first, drill the questions you missed, and retake the practice tests until you are comfortably above the 70% study line on all four."
+      }
+    ],
+    "faqHeading": "ABO Basic Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the ABO Basic exam?",
+        "a": "The ABO-NCLE handbook lists 125 multiple-choice questions with four options each and a 2-hour limit. Some of the questions are unscored pretest items being tried out for future exams, and the published test specifications cover 100 scored questions. There is no penalty for guessing, and an on-screen scientific calculator is provided."
+      },
+      {
+        "q": "What does the NOCE cover?",
+        "a": "The NOCE Basic Test Specifications list six domains: Ophthalmic Optics 25 questions, Ophthalmic Products 20, Dispensing Procedures 20, Instrumentation 15, Ocular Anatomy, Physiology, Pathology and Refraction 10, and Laws, Regulations and Standards 10. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "What score do I need to pass the ABO exam?",
+        "a": "ABO-NCLE does not publish a percentage. Its handbook says a panel of subject matter experts sets the minimum passing score for each exam using the Modified Angoff method, and your result is not compared with other candidates. The 70% line on these practice tests is a study target, not the real cut score."
+      },
+      {
+        "q": "Who can take the ABO Basic exam?",
+        "a": "The handbook says a candidate must be at least 18 years old and have a high school diploma or GED. If your state licensing board has different requirements, the state's rules take over, so check with your board. The exam is given at Prometric test centres and by remote proctoring; confirm with your state board that a remotely proctored exam is accepted for licensing before you book one."
+      },
+      {
+        "q": "Can I retake the exam if I do not pass?",
+        "a": "Yes. The handbook says you may retake the exam after waiting 14 days from the date you tested, and that after a third unsuccessful attempt you must wait 90 days. Certification is renewed every three years with continuing education."
+      },
+      {
+        "q": "Are these the real ABO exam questions?",
+        "a": "No. ABO-NCLE exam questions are confidential and copyrighted. Every question here is written by Tigertest from the published test specifications and from optics texts, ABO-approved continuing education and federal rules, so it covers the same topics without copying the exam. Tigertest is not affiliated with ABO-NCLE."
+      }
+    ],
+    "ctaHeading": "Ready to Become a Certified Optician?",
+    "ctaText": "Start for free. No account required. 200 questions across all six NOCE domains.",
+    "teachClass": "an opticianry class",
+    "teachWhat": "domains"
+  }
+}

@@ -1,0 +1,174 @@
+{
+ "_": "Topic plan for the hazwoper bank (2026-12-07). OSHA sets no exam and no weights for the 40-hour course, so this spread is Tigertest's own: the topics are the paragraphs of 29 CFR 1910.120 a general site worker is trained on under (e)(2), with the standards it points to (respiratory protection, hazard communication, permit-required confined spaces). Groups 1 to 10 are the spec's categories in order (REG, HAZ, SIT, MON, DRM, PPE, RSP, DEC, MED, EMR). tools/fastbuild/check_facts.py --used enforces min and max questions per topic. Fast-build note (2026-12-07): the fact gate left 'decontamination' with three facts (F125, F127, F129), and a fact carries at most two questions, so its minimum is 6, not 7; after the blind review the topic's six questions are F125 once, F127 and F129 twice each and F054 once (PPE left in the Contamination Reduction Zone, moved into this topic), because a second question on F125 or F054 only repeated the first.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "training hours and certificates",
+   "group": 1,
+   "target": 16,
+   "min": 12,
+   "max": 20
+  },
+  {
+   "name": "scope and definitions",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "site program and roles",
+   "group": 1,
+   "target": 3,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "exposure limits and IDLH",
+   "group": 2,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "flammability and physical properties",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "labels and safety data sheets",
+   "group": 2,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "site characterization and initial entry",
+   "group": 3,
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "work zones and site control",
+   "group": 3,
+   "target": 13,
+   "min": 9,
+   "max": 17
+  },
+  {
+   "name": "air monitoring",
+   "group": 4,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "confined spaces",
+   "group": 4,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "moving and opening drums",
+   "group": 5,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "special wastes and spills",
+   "group": 5,
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "levels of protection",
+   "group": 6,
+   "target": 14,
+   "min": 10,
+   "max": 18
+  },
+  {
+   "name": "PPE program and controls",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "protection factors and selection",
+   "group": 7,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "fit testing and use",
+   "group": 7,
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "breathing air and SCBA care",
+   "group": 7,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "decontamination",
+   "group": 8,
+   "target": 6,
+   "min": 6,
+   "max": 13
+  },
+  {
+   "name": "showers and sanitation",
+   "group": 8,
+   "target": 9,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "medical surveillance",
+   "group": 9,
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "heat stress",
+   "group": 9,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "responder levels",
+   "group": 10,
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "incident command",
+   "group": 10,
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "emergency plans and alarms",
+   "group": 10,
+   "target": 5,
+   "min": 3,
+   "max": 8
+  }
+ ]
+}

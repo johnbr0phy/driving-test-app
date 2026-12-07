@@ -1,0 +1,272 @@
+{
+ "_": "Topic plan for the cpo bank (2026-12-07). PHTA publishes eight CPO learning objectives and no weights, so this spread is Tigertest's own: the topics come from PHTA's objectives and 'what you'll learn' list and from the essential topics the CDC Model Aquatic Health Code (5th edition, 6.1.2) requires of every pool operator course. Groups 1 to 6 are the spec's categories in order (DIS, BAL, CIR, RWI, SAF, OPS). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "chlorine minimums and limits",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "hypochlorous acid and pH",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "cyanuric acid",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "bromine",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "combined chlorine and breakpoint",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "feeders and interlocks",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "secondary and supplemental treatment",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "germ inactivation and CT",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "pH control",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "total alkalinity",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "calcium hardness and saturation index",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "testing frequency",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "sample collection",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "test interferences",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "algaecides and clarity",
+   "group": 2,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "turnover and flow",
+   "group": 3,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "granular media filters",
+   "group": 3,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "precoat and cartridge filters",
+   "group": 3,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "skimmers, gutters and inlets",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "pumps, piping and meters",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "backwash and water replacement",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "formed stool and vomit",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "diarrheal incident",
+   "group": 4,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "blood and surface cleanup",
+   "group": 4,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "Legionella and spa illness",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "pathogens and plans",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "suction entrapment and the VGB Act",
+   "group": 5,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "electrical safety",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "chemical storage and handling",
+   "group": 5,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "rescue and first aid equipment",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "enclosures and gates",
+   "group": 5,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "signs, markers and decks",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "imminent hazards and closure",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "records and reports",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "daily inspection and upkeep",
+   "group": 6,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "spas and hot tubs",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "operator staffing",
+   "group": 6,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "indoor air and hygiene facilities",
+   "group": 6,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  }
+ ]
+}

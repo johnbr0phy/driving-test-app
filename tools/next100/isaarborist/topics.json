@@ -1,0 +1,59 @@
+{
+ "_": "Topic plan for the ISA Certified Arborist bank (2026-12-07). Groups are the ten domains of ISA's Examination Outline (Job Task Analysis 2022), in outline order; the topics inside each domain are taken from the outline's own knowledge and skill statements. Targets sum to each domain's pool of questions. tools/fastbuild/check_facts.py --used enforces min and max questions per topic. The last Urban Forestry topic was planned as appraisal and tree ordinances and renamed when no free primary source for those was reached (sources.md).",
+ "topics": [
+  {"name": "roots and water movement", "group": 1, "target": 4, "min": 2, "max": 6},
+  {"name": "stems, wood and bark", "group": 1, "target": 5, "min": 3, "max": 7},
+  {"name": "leaves, photosynthesis and energy", "group": 1, "target": 4, "min": 2, "max": 6},
+  {"name": "growth, hormones and phenology", "group": 1, "target": 4, "min": 2, "max": 6},
+  {"name": "CODIT and response growth", "group": 1, "target": 4, "min": 2, "max": 6},
+  {"name": "reproduction and propagation", "group": 1, "target": 3, "min": 1, "max": 5},
+
+  {"name": "classification and scientific names", "group": 2, "target": 4, "min": 2, "max": 6},
+  {"name": "leaf, twig and fruit features", "group": 2, "target": 6, "min": 4, "max": 8},
+  {"name": "matching species to the site", "group": 2, "target": 6, "min": 4, "max": 8},
+
+  {"name": "soil texture, structure and water", "group": 3, "target": 4, "min": 2, "max": 6},
+  {"name": "soil chemistry and biology", "group": 3, "target": 4, "min": 2, "max": 6},
+  {"name": "fertilization, mulch and soil improvement", "group": 3, "target": 4, "min": 2, "max": 6},
+
+  {"name": "nursery stock and handling", "group": 4, "target": 4, "min": 2, "max": 6},
+  {"name": "planting hole, depth and backfill", "group": 4, "target": 5, "min": 3, "max": 7},
+  {"name": "staking, mulch and early care", "group": 4, "target": 4, "min": 2, "max": 6},
+  {"name": "transplanting and establishment", "group": 4, "target": 3, "min": 1, "max": 5},
+
+  {"name": "branch anatomy and where to cut", "group": 5, "target": 7, "min": 5, "max": 9},
+  {"name": "types of pruning cuts and methods", "group": 5, "target": 6, "min": 4, "max": 8},
+  {"name": "pruning objectives, amount and timing", "group": 5, "target": 5, "min": 3, "max": 7},
+  {"name": "structural pruning of young trees", "group": 5, "target": 4, "min": 2, "max": 6},
+  {"name": "harmful pruning practices", "group": 5, "target": 3, "min": 1, "max": 5},
+  {"name": "pruning tools and wound treatment", "group": 5, "target": 3, "min": 1, "max": 5},
+
+  {"name": "diagnosis, signs and symptoms", "group": 6, "target": 5, "min": 3, "max": 7},
+  {"name": "insects and mites", "group": 6, "target": 4, "min": 2, "max": 6},
+  {"name": "diseases", "group": 6, "target": 4, "min": 2, "max": 6},
+  {"name": "abiotic disorders", "group": 6, "target": 3, "min": 1, "max": 5},
+  {"name": "plant health care and IPM", "group": 6, "target": 4, "min": 2, "max": 6},
+
+  {"name": "tree protection zones and barriers", "group": 7, "target": 5, "min": 3, "max": 7},
+  {"name": "grade changes, compaction and trenching", "group": 7, "target": 6, "min": 4, "max": 8},
+  {"name": "construction planning and roles", "group": 7, "target": 2, "min": 1, "max": 4},
+  {"name": "treating construction damage", "group": 7, "target": 3, "min": 1, "max": 5},
+
+  {"name": "levels of risk assessment", "group": 8, "target": 4, "min": 2, "max": 6},
+  {"name": "likelihood, consequences and risk rating", "group": 8, "target": 6, "min": 4, "max": 8},
+  {"name": "structural defects and conditions", "group": 8, "target": 6, "min": 4, "max": 8},
+  {"name": "targets and mitigation", "group": 8, "target": 4, "min": 2, "max": 6},
+  {"name": "roles and reporting in risk assessment", "group": 8, "target": 4, "min": 2, "max": 6},
+
+  {"name": "personal protective equipment", "group": 9, "target": 4, "min": 2, "max": 6},
+  {"name": "electrical hazards", "group": 9, "target": 6, "min": 4, "max": 8},
+  {"name": "chain saws, chippers and stump cutters", "group": 9, "target": 6, "min": 4, "max": 8},
+  {"name": "climbing and ropes", "group": 9, "target": 5, "min": 3, "max": 7},
+  {"name": "rigging and felling", "group": 9, "target": 6, "min": 4, "max": 8},
+  {"name": "job briefing, work zone and emergencies", "group": 9, "target": 5, "min": 3, "max": 7},
+
+  {"name": "benefits of trees", "group": 10, "target": 3, "min": 1, "max": 5},
+  {"name": "inventories, diversity and management plans", "group": 10, "target": 5, "min": 3, "max": 7},
+  {"name": "tree value and community tree programs", "group": 10, "target": 4, "min": 2, "max": 6}
+ ]
+}

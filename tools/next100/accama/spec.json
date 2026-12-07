@@ -1,0 +1,287 @@
+{
+  "id": "accama",
+  "stateCode": "ACCAMA",
+  "idBase": "auto",
+  "slug": "/acca-ma",
+  "landingPath": "/acca-ma-practice-test",
+  "bankFile": "data/acca-ma-questions.json",
+  "sourcesDir": "tools/next100/accama",
+  "name": "ACCA MA Practice Test",
+  "shortName": "ACCA MA",
+  "examLabel": "ACCA Management Accounting (MA) exam",
+  "fullName": "ACCA Applied Knowledge Management Accounting (MA/FMA) exam",
+  "questionIdPrefix": "ACCAMA-",
+  "icon": "calculator",
+  "passPct": 50,
+  "blueprintComment": "ACCA MA/FMA syllabus and study guide, September 2026 to June 2027 (checked 2026-12-06): two-hour computer-based exam, Section A 35 two-mark objective test questions on the whole syllabus, Section B three ten-mark multi-task questions on Budgeting, Standard costing and Performance measurement, pass mark 50%. ACCA publishes no weighting by syllabus area for Section A, so the split is Tigertest's: A management information 5; B data analysis 8 (sampling, data and statistics 4, forecasting 4); C cost accounting 14 (materials and labour 5, overheads and marginal costing 5, costing methods and ABC 4); D budgeting 9 (budgets 5, investment appraisal 4); E standard costing 7; F performance measurement 7. D, E and F hold 23 of 50 because each always has a Section B question. Section B style questions are not modelled.",
+  "categories": [
+    {
+      "key": "accamaInformation",
+      "label": "Management Information & Cost Classification",
+      "perTest": 5,
+      "segment": "MIN"
+    },
+    {
+      "key": "accamaData",
+      "label": "Sampling, Data & Statistics",
+      "perTest": 4,
+      "segment": "DAT"
+    },
+    {
+      "key": "accamaForecasting",
+      "label": "Forecasting, Regression & Index Numbers",
+      "perTest": 4,
+      "segment": "STA"
+    },
+    {
+      "key": "accamaMaterialsLabour",
+      "label": "Materials & Labour",
+      "perTest": 5,
+      "segment": "MLO"
+    },
+    {
+      "key": "accamaOverheads",
+      "label": "Overheads, Absorption & Marginal Costing",
+      "perTest": 5,
+      "segment": "OVH"
+    },
+    {
+      "key": "accamaMethods",
+      "label": "Costing Methods & ABC",
+      "perTest": 4,
+      "segment": "MTH"
+    },
+    {
+      "key": "accamaBudgeting",
+      "label": "Budgeting & Budgetary Control",
+      "perTest": 5,
+      "segment": "BUD"
+    },
+    {
+      "key": "accamaInvestment",
+      "label": "Investment Appraisal",
+      "perTest": 4,
+      "segment": "INV"
+    },
+    {
+      "key": "accamaVariances",
+      "label": "Standard Costing & Variances",
+      "perTest": 7,
+      "segment": "VAR"
+    },
+    {
+      "key": "accamaPerformance",
+      "label": "Performance Measurement",
+      "perTest": 7,
+      "segment": "PER"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Management Information & Data",
+      "categories": [
+        "accamaInformation",
+        "accamaData"
+      ]
+    },
+    {
+      "name": "Forecasting, Materials & Labour",
+      "categories": [
+        "accamaForecasting",
+        "accamaMaterialsLabour"
+      ]
+    },
+    {
+      "name": "Overheads & Costing Methods",
+      "categories": [
+        "accamaOverheads",
+        "accamaMethods"
+      ]
+    },
+    {
+      "name": "Budgeting & Investment Appraisal",
+      "categories": [
+        "accamaBudgeting",
+        "accamaInvestment"
+      ]
+    },
+    {
+      "name": "Variances & Performance Measurement",
+      "categories": [
+        "accamaVariances",
+        "accamaPerformance"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ACCA MA progress and track every question you miss",
+    "trainingSub": "Five sets that follow the ACCA MA study guide, from cost behaviour and forecasting to budgets, variances and performance measurement. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the whole MA syllabus, 50% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Management Information & Data.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ACCA MA exam."
+    ],
+    "sourceLine": "Based on ACCA's MA/FMA syllabus and study guide for September 2026 to June 2027. Original questions; not affiliated with ACCA."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 102,
+    "saturation": 35,
+    "lightness": 14,
+    "comment": "ACCA Management Accounting theme (global): deep olive ledger green"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "ACCA Management Accounting (MA and FMA) objective test practice on the 2026-27 syllabus: cost behaviour, forecasting and statistics, inventory control, overhead absorption, marginal costing, process and joint costs, budgets, NPV and IRR, variances, and performance measurement.",
+    "org": "ACCA · MA/FMA syllabus and study guide 2026-27",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "acca ma fma f2 acca management accounting applied knowledge acca f2 acca f2 mock foundations in accountancy fia fma variance analysis standard costing budgeting marginal costing absorption costing cost accounting acca papers chartered certified accountant",
+    "searchCases": [
+      [
+        "acca ma",
+        "GLOBAL"
+      ],
+      [
+        "acca management accounting",
+        "GLOBAL"
+      ],
+      [
+        "acca f2",
+        "GLOBAL"
+      ]
+    ],
+    "related": [
+      "accafa",
+      "ukaat3"
+    ]
+  },
+  "shareCard": {
+    "description": "200 original ACCA Management Accounting questions on costing, budgets, variances and performance measurement."
+  },
+  "teacherLed": "an ACCA Management Accounting course",
+  "facts": {
+    "answer": "ACCA Management Accounting (MA) is a two-hour computer-based exam at the Applied Knowledge level of the ACCA Qualification, and the same paper is called FMA in Foundations in Accountancy. Section A has 35 objective test questions worth two marks each, Section B has three multi-task questions worth ten marks each, and the pass mark is 50%.",
+    "rows": [
+      {
+        "label": "Section A",
+        "value": "35 objective test questions, 2 marks each"
+      },
+      {
+        "label": "Section B",
+        "value": "3 multi-task questions, 10 marks each"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "50%"
+      }
+    ],
+    "basedOn": "ACCA's MA/FMA syllabus and study guide for September 2026 to June 2027, checked December 2026",
+    "source": {
+      "name": "ACCA: Management Accounting (MA/FMA) syllabus and study guide",
+      "url": "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma_fma_s26_j27_syllabus_and_study_guide.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free ACCA MA Practice Test 2026 - Management Accounting (FMA) Questions",
+    "metaDescription": "ACCA MA practice: 200 original Management Accounting questions on costing, budgets, NPV, variances and performance measurement, with explanations. Start free.",
+    "description": "Practice for the ACCA Management Accounting (MA) exam, also sat as FMA in Foundations in Accountancy: 200 original questions across all six areas of the 2026-27 syllabus, from cost behaviour, sampling and forecasting to inventory control, overheads, marginal costing, process and joint costs, budgets, investment appraisal, variances and performance measurement. Four 50-question tests with the real 50% pass mark and an explanation on every question.",
+    "keywords": "ACCA MA practice test, ACCA management accounting questions, ACCA FMA practice exam, ACCA F2 mock exam, ACCA MA 2026, variance analysis questions, management accounting multiple choice, ACCA Applied Knowledge practice",
+    "currency": "USD",
+    "subtitle": "200 Management Accounting questions with the real 50% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 ACCA Management Accounting practice questions",
+      "4 practice tests of 50 questions with the 50% pass mark",
+      "All six areas of the 2026-27 MA/FMA syllabus",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Management Information & Data to Variances & Performance Measurement. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across the whole MA syllabus, with the same 50% pass mark as the real exam and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the ACCA MA Study Guide",
+    "blueprintIntro": "ACCA examines all six areas of the MA syllabus in Section A and sets one Section B question on each of budgeting, standard costing and performance measurement. ACCA does not publish a percentage for each area, so the split below is the one Tigertest uses in its 50-question practice tests.",
+    "contentAreas": [
+      {
+        "name": "A. The nature, source and purpose of management information",
+        "weight": "5 of 50"
+      },
+      {
+        "name": "B. Data analysis and statistical techniques",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "C. Cost accounting techniques",
+        "weight": "14 of 50"
+      },
+      {
+        "name": "D. Budgeting",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "E. Standard costing",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "F. Performance measurement",
+        "weight": "7 of 50"
+      }
+    ],
+    "studyHeading": "How to Pass the ACCA MA Exam",
+    "studyTips": [
+      {
+        "title": "Split your time between sums and words",
+        "body": "ACCA's examiners say that about half of the questions are calculations and that candidates tend to do slightly better on the written ones. Practise both, and work each calculation through before you look at the options."
+      },
+      {
+        "title": "Make the Section B topics your strongest",
+        "body": "Budgeting, standard costing and performance measurement each have a ten-mark question in Section B. Know how to flex a budget, find an NPV and an IRR, work out each variance and calculate ROI and residual income."
+      },
+      {
+        "title": "Learn what each formula compares",
+        "body": "Most variance and overhead mistakes come from using budgeted output where actual output belongs. For every formula, say in words which two figures it compares and at what price or rate."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim well above the 50% line on all four practice tests, drill the questions you missed, and go back to your weakest topic before you book."
+      }
+    ],
+    "faqHeading": "ACCA MA Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the format of the ACCA MA exam?",
+        "a": "It is a two-hour computer-based exam and every question is compulsory. Section A has 35 objective test questions worth two marks each. Section B has three multi-task questions worth ten marks each, on budgeting, standard costing and performance measurement."
+      },
+      {
+        "q": "What is the pass mark for ACCA MA?",
+        "a": "The pass mark is 50%. There are no negative marks for wrong answers, so ACCA's examiners advise candidates to attempt every question."
+      },
+      {
+        "q": "Is ACCA MA the same as FMA or F2?",
+        "a": "Yes. MA and FMA share one syllabus and study guide. MA is the name in the ACCA Qualification, FMA is the name in Foundations in Accountancy, and F2 is the older name for the same paper."
+      },
+      {
+        "q": "Which syllabus do these questions follow?",
+        "a": "They follow ACCA's MA/FMA syllabus and study guide for September 2026 to June 2027. ACCA made no additions, deletions or amendments to the syllabus for that period. If you plan to sit the exam later, check ACCA's website for the guide that applies to your date."
+      },
+      {
+        "q": "Do the practice tests include Section B questions?",
+        "a": "No. The practice tests use single-answer questions with four options, the style closest to Section A. The real exam also has number entry, multiple response and matching questions, and the Section B multi-task questions, so use ACCA's own practice resources for those formats as well."
+      },
+      {
+        "q": "Are these real ACCA exam questions?",
+        "a": "No. Every question is written by Tigertest from ACCA's published study guide and other published accounting sources. None is copied from an ACCA exam, specimen or practice paper. Tigertest is not affiliated with ACCA."
+      }
+    ],
+    "ctaHeading": "Ready for ACCA Management Accounting?",
+    "ctaText": "Start for free. No account required. 200 questions across all six syllabus areas.",
+    "teachClass": "an ACCA Management Accounting class",
+    "teachWhat": "syllabus areas"
+  }
+}

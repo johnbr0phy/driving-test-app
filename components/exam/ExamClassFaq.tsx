@@ -9,6 +9,18 @@ import { teachPathFor } from "@/lib/teachPages";
 // page's FAQPage graph; keep the two in step.
 
 export const TEACHES: Record<string, string> = {
+  hazwoper: "a HAZWOPER 40-hour course",
+  ncccorigger: "a rigger and signalperson training program",
+  isaarborist: "an arboriculture or urban forestry program",
+  ihsile: "a hearing aid specialist training program",
+  sgbcp: "a general insurance agent licensing course",
+  nabnha: "a nursing home administrator licensure or administrator-in-training program",
+  nbefuneral: "a mortuary science or funeral service education program",
+  arrtmammo: "a mammography training program",
+  ncle: "an opticianry or contact lens technician program",
+  abo: "an opticianry program",
+  carssteam: "a steamfitter/pipefitter apprenticeship program",
+  accama: "an ACCA Management Accounting course",
   uk2391: "a City & Guilds 2391 inspection and testing course",
   faaamp: "an aviation maintenance technician (part 147) school",
   ukaat3: "an AAT Level 3 accounting course",

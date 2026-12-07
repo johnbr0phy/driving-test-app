@@ -1,0 +1,28 @@
+{
+ "_": "Topic plan for the flagger bank (2026-12-07). ATSSA publishes no exam weights for its flagger course, so this spread is Tigertest's own: the topics are the subjects ATSSA lists for its Flagger Handbook (equipment, position, stopping and releasing traffic, one-way and two-way traffic, intersections, pilot car operation, rules of conduct, emergency procedures) and the MUTCD 11th Edition Part 6 sections a flagger works from. Groups 1 to 7 are the spec's categories in order (ROL, EQP, SIG, STA, ONE, DEV, CON). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "caseShareMin": 0,
+ "topics": [
+  {"name": "zone areas and spaces", "group": 1, "target": 11, "min": 8, "max": 14},
+  {"name": "work duration, devices and the flagger's role", "group": 1, "target": 9, "min": 6, "max": 12},
+  {"name": "high-visibility apparel", "group": 2, "target": 9, "min": 6, "max": 12},
+  {"name": "STOP/SLOW paddle", "group": 2, "target": 10, "min": 7, "max": 13},
+  {"name": "flags and flashlight equipment", "group": 2, "target": 9, "min": 6, "max": 12},
+  {"name": "paddle signals", "group": 3, "target": 11, "min": 8, "max": 14},
+  {"name": "flag signals", "group": 3, "target": 6, "min": 4, "max": 8},
+  {"name": "flashlight signals at night", "group": 3, "target": 7, "min": 5, "max": 10},
+  {"name": "AFAD displays and signaling rules", "group": 3, "target": 8, "min": 5, "max": 11},
+  {"name": "where to stand", "group": 4, "target": 11, "min": 8, "max": 14},
+  {"name": "station location and stopping distance", "group": 4, "target": 9, "min": 6, "max": 12},
+  {"name": "night stations and advance warning", "group": 4, "target": 4, "min": 3, "max": 6},
+  {"name": "flagger method and single flagger", "group": 5, "target": 10, "min": 7, "max": 13},
+  {"name": "flag transfer and pilot car", "group": 5, "target": 9, "min": 6, "max": 12},
+  {"name": "AFAD operation", "group": 5, "target": 15, "min": 11, "max": 19},
+  {"name": "tapers and typical layouts", "group": 5, "target": 10, "min": 7, "max": 14},
+  {"name": "signs", "group": 6, "target": 11, "min": 8, "max": 14},
+  {"name": "cones, drums and barricades", "group": 6, "target": 12, "min": 8, "max": 15},
+  {"name": "lights and warning devices", "group": 6, "target": 5, "min": 3, "max": 6},
+  {"name": "station conduct", "group": 7, "target": 7, "min": 5, "max": 10},
+  {"name": "road users and emergency vehicles", "group": 7, "target": 7, "min": 5, "max": 10},
+  {"name": "incidents, grade crossings and blasting", "group": 7, "target": 10, "min": 7, "max": 14}
+ ]
+}

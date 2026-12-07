@@ -1,0 +1,58 @@
+import importlib.util as _u
+import os as _os
+_s = _u.spec_from_file_location("_tag", _os.path.join(_os.path.dirname(_os.path.realpath(__file__)), "_tag.py"))
+_m = _u.module_from_spec(_s)
+_s.loader.exec_module(_m)
+T = _m.T
+
+Q = [
+("Costs were $9,800 for 1,200 units, $9,500 for 1,300, $15,100 for 1,900 and $14,600 for 2,000. Which two outputs does the high-low method use?",
+ "1,200 and 2,000 units", ["1,300 and 1,900 units", "1,200 and 1,900 units", "1,300 and 2,000 units"],
+ "The method picks the highest and lowest activity levels. Outputs of 1,300 and 1,900 have the lowest and highest costs, which is not the test.", T("F041")),
+("Costs were $26,000 at 4,000 units and $35,000 at 7,000 units. What is fixed cost by the high-low method?",
+ "$14,000", ["$9,000", "$12,000", "$5,000"],
+ "Variable cost is $9,000 / 3,000 = $3 a unit. Fixed cost is $26,000 - (4,000 x $3) = $14,000; the $12,000 is the variable cost at 4,000 units.", T("F042")),
+("Costs were $50,000 at 5,000 units and $82,000 at 9,000 units. Fixed costs step up by $8,000 at 7,000 units. What is variable cost per unit by the high-low method?",
+ "$6.00", ["$8.00", "$10.00", "$2.00"],
+ "Take the step out of the high cost first: ($82,000 - $8,000 - $50,000) / 4,000 = $6. Leaving it in gives $8.", T("F043")),
+("What weakness of the high-low method does regression analysis avoid?",
+ "It uses only two observations", ["It assumes a straight-line cost", "It relies on past cost records", "It ignores changes in price levels"],
+ "Regression uses every data point, so one unusual month has less effect. Both methods assume a straight line and rely on past data.", T("F044")),
+("In the equation y = 18,000 + 2.5x, y is total monthly cost in dollars and x is units made. What does 18,000 show?",
+ "Fixed cost for the month", ["Variable cost for the month", "Total cost of each unit", "Units made in the month"],
+ "In y = a + bx, a is the total fixed cost, which is incurred even when x is zero. The 2.5 is the variable cost per unit.", T("F045")),
+("An analyst reports four correlation coefficients. Which one must be a mistake?",
+ "-1.20", ["-1.00", "+0.05", "0.00"],
+ "A correlation coefficient always lies between -1 and +1. A value of -1 is perfect negative correlation, and 0 means no linear correlation.", T("F046")),
+("Which correlation coefficient shows the strongest linear relationship?",
+ "-0.92", ["+0.85", "-0.30", "+0.10"],
+ "Strength depends on closeness to 1 in either direction, so -0.92 is stronger than +0.85. The sign shows only the direction.", T("F047")),
+("The correlation coefficient between advertising and sales is 0.9. What share of the change in sales is explained by the change in advertising?",
+ "81%", ["90%", "95%", "19%"],
+ "The coefficient of determination is 0.9 squared, which is 0.81. The other 19% is due to other factors.", T("F048")),
+("Third-quarter sales were 820 units when the trend was 760. The trend for the next third quarter is 900. What is the additive model's forecast?",
+ "960 units", ["840 units", "900 units", "971 units"],
+ "The seasonal variation is 820 - 760 = +60, so the forecast is 900 + 60 = 960. The figure of 971 comes from the multiplicative model.", T("F050")),
+("In a multiplicative model, three of the average quarterly seasonal variations are 0.85, 1.10 and 1.25. What is the fourth?",
+ "0.80", ["1.00", "1.07", "-3.20"],
+ "Quarterly variations in a multiplicative model add up to 4, so the fourth is 4 - 3.20 = 0.80. They add up to 0 only in the additive model.", T("F051")),
+("Sales are rising, and the seasonal swings grow in proportion to the trend. Which time series model fits best?",
+ "Multiplicative model", ["Additive model", "Linear regression model", "High-low model"],
+ "The multiplicative model expresses seasonal variation as a proportion of the trend. The additive model assumes swings of the same size every year.", T("F052")),
+("Why are adjacent four-quarter moving averages averaged again?",
+ "To match the trend to actual quarters", ["To remove any random variations left", "To make seasonal variations total zero", "To carry the trend into future quarters"],
+ "A four-quarter average falls between two quarters. Averaging each adjacent pair centres the trend on an actual quarter.", T("F053")),
+("Item A rose from $4 to $5 and item B from $10 to $11. Quantities were 100 of A and 50 of B in the base year, and are 80 and 60 now. What is the Laspeyres price index?",
+ "116.7", ["115.2", "117.5", "117.8"],
+ "Laspeyres uses base-year quantities: (100 x $5 + 50 x $11) / (100 x $4 + 50 x $10) = $1,050 / $900 = 116.7. Current quantities give the Paasche index of 115.2.", T("F054")),
+("Buyers switch away from the items whose prices rise most. How does a Laspeyres price index compare with a Paasche one?",
+ "Laspeyres rises more than Paasche", ["Paasche rises more than Laspeyres", "Laspeyres and Paasche rise equally", "Laspeyres falls while Paasche rises"],
+ "Laspeyres keeps the old, larger quantities of the items that have become dear, so it shows a larger increase. Paasche uses the new quantities.", T("F055")),
+("A machine cost $48,000 when the price index was 120. What is this at current prices, with the index at 150?",
+ "$60,000", ["$38,400", "$72,000", "$62,400"],
+ "Multiply by the current index and divide by the old one: $48,000 x 150 / 120 = $60,000. Turning the fraction upside down gives $38,400.", T("F056")),
+("Why does a Paasche price index take more work to keep up than a Laspeyres index?",
+ "It needs new quantities each period", ["It needs new prices each period", "It needs a new base year each period", "It needs base prices restated each period"],
+ "Paasche weights prices with current quantities, so these must be collected every period. Both indices need current prices.", T("F057")),
+]
+CHECKS = [(26000 - 4000 * (35000 - 26000) / (7000 - 4000), 14000), ((82000 - 8000 - 50000) / 4000, 6), (round(0.9 ** 2, 2), 0.81), (900 + 820 - 760, 960), (round(900 * 820 / 760), 971), (round(4 - 0.85 - 1.10 - 1.25, 2), 0.80), (round((500 + 550) / (400 + 500) * 100, 1), 116.7), (round((400 + 660) / (320 + 600) * 100, 1), 115.2), (48000 * 150 / 120, 60000)]

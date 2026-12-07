@@ -1,0 +1,165 @@
+{
+  "id": "ihsile",
+  "stateCode": "IHSILE",
+  "idBase": "auto",
+  "slug": "/ihs-ile-hearing-aid-specialist",
+  "landingPath": "/hearing-aid-specialist-ile-practice-test",
+  "bankFile": "data/ihs-ile-questions.json",
+  "sourcesDir": "tools/next100/ihsile",
+  "name": "Hearing Aid Specialist (ILE) Practice Test",
+  "shortName": "Hearing Aid Specialist ILE",
+  "examLabel": "IHS ILE written exam",
+  "fullName": "International Licensing Examination for Hearing Healthcare Professionals (ILE) of the International Hearing Society",
+  "questionIdPrefix": "ILE-",
+  "icon": "activity",
+  "passPct": 70,
+  "blueprintComment": "IHS Competency Model, effective January 1, 2024, and the ILE Study Guide, January 2026 (both fetched 2026-12-07): 105 multiple-choice questions in 2 hours, 80 scored and 25 unscored pilot items. Domains: 1 Conduct Patient/Client Assessment 21%, 2 Interpret and Apply Assessment Results 22%, 3 Select Hearing Devices 18%, 4 Fit and Dispense Hearing Devices 20%, 5 Provide Continuing Care 19%. Scaled to 50 by largest remainder (10.5, 11, 9, 10, 9.5; the tied half goes to Domain 1): 11, 11, 9, 10, 9. IHS sets a recommended passing score on a raw-score scale by a modified Angoff method and publishes no percentage, and each licensing agency decides pass or fail; 70% is Tigertest's study line.",
+  "categories": [
+    {"key": "ileAssessment", "label": "Patient Assessment", "perTest": 11, "segment": "ASM"},
+    {"key": "ileInterpret", "label": "Interpreting Results & Candidacy", "perTest": 11, "segment": "INT"},
+    {"key": "ileSelect", "label": "Selecting Hearing Devices", "perTest": 9, "segment": "SEL"},
+    {"key": "ileFit", "label": "Fitting, Verification & Validation", "perTest": 10, "segment": "FIT"},
+    {"key": "ileCare", "label": "Continuing Care", "perTest": 9, "segment": "CON"}
+  ],
+  "trainingSets": [
+    {"name": "Patient Assessment", "categories": ["ileAssessment"]},
+    {"name": "Interpreting Results & Candidacy", "categories": ["ileInterpret"]},
+    {"name": "Selecting Hearing Devices", "categories": ["ileSelect"]},
+    {"name": "Fitting, Verification & Validation", "categories": ["ileFit"]},
+    {"name": "Continuing Care", "categories": ["ileCare"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your hearing aid specialist progress and track every question you miss",
+    "trainingSub": "Five sets that follow the five domains of the IHS Competency Model, from infection control and pure-tone audiometry to real-ear verification and troubleshooting. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the ILE outline's proportions",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Patient Assessment.",
+      "Master each domain, then test yourself.",
+      "Keep going. Every domain you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ILE written exam."
+    ],
+    "sourceLine": "Based on the IHS Competency Model for the ILE, with ASHA, AAA, FDA and CDC guidance. Original questions; state and provincial licensing rules vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 262,
+    "saturation": 60,
+    "lightness": 20,
+    "comment": "IHS ILE hearing aid specialist theme (US): deep audiogram violet"
+  },
+  "mascot": "phleb",
+  "catalog": {
+    "blurb": "Practice for the IHS International Licensing Examination (ILE) for hearing aid specialists: infection control, otoscopy and audiometry, reading audiograms and medical referral, choosing devices and earmolds, fitting and real-ear verification, counseling and troubleshooting, weighted like the five domains of the real outline.",
+    "org": "International Hearing Society (IHS) · International Licensing Examination for Hearing Healthcare Professionals",
+    "group": "Healthcare certification exams",
+    "aliases": "ile exam ihs ile international licensing examination hearing aid specialist exam hearing instrument specialist exam hearing aid dispenser exam hearing aid dispenser license his exam has exam international hearing society ihs exam hearing aid license test hearing instrument practitioner hearing aid specialist practice test ile practice test ile written exam",
+    "searchCases": [
+      ["hearing aid specialist", "US"],
+      ["hearing instrument specialist", "US"],
+      ["ile exam", "US"]
+    ],
+    "related": ["abo", "lmrt", "phleb"]
+  },
+  "shareCard": {
+    "description": "Practice for the IHS ILE hearing aid specialist exam: assessment, audiograms, device selection, fitting and continuing care, in the outline's proportions."
+  },
+  "teacherLed": "a hearing aid specialist training program",
+  "facts": {
+    "answer": "The ILE is the International Licensing Examination for Hearing Healthcare Professionals, the written exam of the International Hearing Society that most US states and several Canadian provinces use to license hearing aid specialists. It has 105 multiple-choice questions, 80 scored and 25 unscored pilot items, and a 2-hour limit. IHS recommends a passing score on a raw-score scale and does not publish it as a percentage; each licensing agency decides who passes.",
+    "rows": [
+      {"label": "Questions", "value": "105 multiple choice (80 scored, 25 unscored pilot items)"},
+      {"label": "Time", "value": "2 hours"},
+      {"label": "Pass mark", "value": "Recommended by IHS (modified Angoff), not published as a percentage; the licensing agency decides"},
+      {"label": "Domains", "value": "Assessment 21%, Interpreting results 22%, Selecting devices 18%, Fitting 20%, Continuing care 19%"},
+      {"label": "Delivery", "value": "Test centre with a proctor"},
+      {"label": "Results", "value": "Pass or fail with domain-level feedback, by email in most jurisdictions"}
+    ],
+    "basedOn": "the IHS Competency Model (effective January 1, 2024) and the ILE Study Guide (January 2026), checked December 2026",
+    "source": {
+      "name": "International Hearing Society: International Licensing Examination (ILE)",
+      "url": "https://www.ihsinfo.org/licensing-education/become-a-hearing-aid-specialist/licensing-exams-preparation/international-licensing-examination-for-hearing-healthcare-professionals-ile/"
+    }
+  },
+  "landing": {
+    "title": "Free Hearing Aid Specialist Practice Test 2026 - IHS ILE Exam Prep",
+    "metaDescription": "IHS ILE practice: 200 original questions on audiometry, audiograms, hearing aid selection, fitting, real-ear verification and aftercare. Start free.",
+    "description": "Practice for the International Licensing Examination for Hearing Healthcare Professionals (ILE), the International Hearing Society's written exam for hearing aid specialists: 200 original questions across the five domains of the IHS Competency Model, from infection control, otoscopy and pure-tone and speech audiometry to reading audiograms, medical referral, device and earmold selection, real-ear verification, counseling and troubleshooting. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "hearing aid specialist practice test, ILE practice test, IHS ILE exam questions, hearing instrument specialist exam prep, hearing aid dispenser license practice exam, International Licensing Examination 2026, hearing aid specialist exam questions, ILE written exam prep",
+    "currency": "USD",
+    "subtitle": "200 hearing aid specialist questions on the five ILE domains, with explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 IHS ILE practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the IHS Competency Model",
+      "5 training sets by domain",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by domain, from Patient Assessment to Continuing Care. Master a domain, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the IHS Competency Model, with an explanation of the right answer on every question. IHS does not publish a percentage pass mark, so the tests use 70% as a study line.",
+    "blueprintHeading": "Built on the IHS Competency Model",
+    "blueprintIntro": "IHS publishes the share of the exam that comes from each of five domains, and the practice tests here keep that split in 50 questions. Interpreting assessment results carries the most weight, followed closely by patient assessment and fitting.",
+    "contentAreas": [
+      {"name": "1. Conduct Patient/Client Assessment", "weight": "21%"},
+      {"name": "2. Interpret and Apply Assessment Results", "weight": "22%"},
+      {"name": "3. Select Hearing Devices", "weight": "18%"},
+      {"name": "4. Fit and Dispense Hearing Devices", "weight": "20%"},
+      {"name": "5. Provide Continuing Care", "weight": "19%"}
+    ],
+    "studyHeading": "How to Pass the ILE Written Exam",
+    "studyTips": [
+      {
+        "title": "Know the test procedures step by step",
+        "body": "Audiometric testing is the biggest single objective in the first domain. Learn the order of frequencies, the down 10, up 5 threshold search, when masking is needed for air, bone and speech, and how the speech recognition threshold is found and checked."
+      },
+      {
+        "title": "Read audiograms until it is quick",
+        "body": "Practise naming the degree, type and configuration of a loss from the symbols alone, checking that the speech threshold agrees with the pure-tone average, and spotting the findings that mean a medical referral comes before any fitting."
+      },
+      {
+        "title": "Learn the real-ear terms as a set",
+        "body": "Unaided, occluded, aided, insertion gain, saturation response and real-ear-to-coupler difference are easy to mix up. Know what is in the ear and whether the aid is on for each one, where the probe tube sits, and what each measure is used for."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by domain. Work on your weakest domain first, drill the questions you missed, and retake the practice tests until you are comfortably above the 70% study line on all four."
+      }
+    ],
+    "faqHeading": "ILE Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the ILE?",
+        "a": "The IHS study guide lists 105 multiple-choice questions and a 2-hour limit. Eighty questions are scored and 25 are unscored pilot items being tried out for future exams, and you cannot tell which are which. Each question is marked right or wrong with no partial credit, and some ask you to pick two or three answers."
+      },
+      {
+        "q": "What does the ILE cover?",
+        "a": "The IHS Competency Model lists five domains: Conduct Patient/Client Assessment 21%, Interpret and Apply Assessment Results 22%, Select Hearing Devices 18%, Fit and Dispense Hearing Devices 20%, and Provide Continuing Care 19%. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "What score do I need to pass the ILE?",
+        "a": "IHS does not publish a percentage. Its study guide says IHS recommends a passing score on a raw-score scale, set by subject matter experts with a modified Angoff method, and that the licensing agency for your state or province makes the pass or fail decision. The 70% line on these practice tests is a study target, not the real cut score."
+      },
+      {
+        "q": "Who uses the ILE?",
+        "a": "The IHS study guide says the exam is used by 43 US states and by five Canadian provinces: Alberta, British Columbia, Manitoba, Nova Scotia and Ontario. Your own licensing agency decides whether you are eligible to sit it and what else it requires, such as a practical exam or a law exam, so check with that agency first."
+      },
+      {
+        "q": "When do I get my ILE result?",
+        "a": "The IHS study guide says most candidates receive a pass or fail result with domain-level feedback by email straight after the exam. In a few jurisdictions the licensing agency sends the result instead, so ask your agency how it reports scores."
+      },
+      {
+        "q": "Is the ILE the same as the practical exam?",
+        "a": "No. The ILE is a written multiple-choice exam. IHS also publishes a separate hands-on practical exam that some licensing agencies require, and agencies may add their own law exam. This practice test covers the knowledge side only."
+      },
+      {
+        "q": "Are these the real ILE questions?",
+        "a": "No. ILE questions are confidential and copyrighted. Every question here is written by Tigertest from the published IHS Competency Model and from ASHA, AAA, FDA, CDC and IHS practice documents, so it covers the same topics without copying the exam. Tigertest is not affiliated with the International Hearing Society."
+      }
+    ],
+    "ctaHeading": "Ready to Become a Licensed Hearing Aid Specialist?",
+    "ctaText": "Start for free. No account required. 200 questions across all five ILE domains.",
+    "teachClass": "a hearing aid specialist class",
+    "teachWhat": "domains"
+  }
+}

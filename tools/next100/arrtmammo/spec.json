@@ -1,0 +1,257 @@
+{
+  "id": "arrtmammo",
+  "stateCode": "ARRTMAMMO",
+  "idBase": "auto",
+  "slug": "/arrt-mammography",
+  "landingPath": "/arrt-mammography-practice-test",
+  "bankFile": "data/arrt-mammography-questions.json",
+  "sourcesDir": "tools/next100/arrtmammo",
+  "name": "ARRT Mammography Practice Test",
+  "shortName": "ARRT Mammography",
+  "examLabel": "ARRT Mammography exam",
+  "fullName": "ARRT Mammography certification and registration exam (postprimary pathway)",
+  "questionIdPrefix": "ARRTMAMMO-",
+  "icon": "activity",
+  "passPct": 75,
+  "blueprintComment": "ARRT Mammography Examination Content Specifications (Board approved July 2024, implementation September 1, 2025, V.2024.09.09; read 2026-12-07): 115 scored questions. Patient Care 20, Image Production 30, Anatomy, Physiology and Pathology 26, Mammographic Positioning and Procedures 39. Scaled to 50 by largest remainder: 9, 13, 11, 17. ARRT gives no weights below section level, so the splits inside three sections are Tigertest's own: Image Production 6 equipment and technique plus 7 quality assurance, Anatomy and Pathology 4 plus 7, Positioning and Procedures 12 positioning plus 5 exams and interventional procedures. The real exam passes at a scaled score of 75, which is not 75 percent; the 75 percent bar here is a practice target.",
+  "categories": [
+    {
+      "key": "arrtmammoCare",
+      "label": "Patient Care",
+      "perTest": 9,
+      "segment": "PCR"
+    },
+    {
+      "key": "arrtmammoEquip",
+      "label": "Equipment, Digital Imaging & Technique",
+      "perTest": 6,
+      "segment": "EQP"
+    },
+    {
+      "key": "arrtmammoQuality",
+      "label": "Quality Assurance & Quality Control",
+      "perTest": 7,
+      "segment": "QAC"
+    },
+    {
+      "key": "arrtmammoAnatomy",
+      "label": "Anatomy & Localization",
+      "perTest": 4,
+      "segment": "ANA"
+    },
+    {
+      "key": "arrtmammoPath",
+      "label": "Pathology & BI-RADS",
+      "perTest": 7,
+      "segment": "PTH"
+    },
+    {
+      "key": "arrtmammoPosition",
+      "label": "Positioning & Views",
+      "perTest": 12,
+      "segment": "POS"
+    },
+    {
+      "key": "arrtmammoProc",
+      "label": "Imaging Exams & Interventional Procedures",
+      "perTest": 5,
+      "segment": "PRC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Patient Care",
+      "categories": [
+        "arrtmammoCare"
+      ]
+    },
+    {
+      "name": "Equipment, Technique & Quality Control",
+      "categories": [
+        "arrtmammoEquip",
+        "arrtmammoQuality"
+      ]
+    },
+    {
+      "name": "Anatomy & Pathology",
+      "categories": [
+        "arrtmammoAnatomy",
+        "arrtmammoPath"
+      ]
+    },
+    {
+      "name": "Positioning & Views",
+      "categories": [
+        "arrtmammoPosition"
+      ]
+    },
+    {
+      "name": "Exams & Interventional Procedures",
+      "categories": [
+        "arrtmammoProc"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ARRT Mammography progress and track every question you miss",
+    "trainingSub": "Five sets that follow the ARRT Mammography content specifications, from patient care and MQSA quality control to anatomy, pathology, positioning and breast procedures. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the ARRT exam's proportions, 75% practice target",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Patient Care.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ARRT Mammography exam."
+    ],
+    "sourceLine": "Based on the ARRT Mammography content specifications, the MQSA regulations, ACR quality control and BI-RADS documents. Original questions; facility protocols and state rules vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 334,
+    "saturation": 78,
+    "lightness": 20,
+    "comment": "ARRT Mammography theme (US): deep ribbon magenta"
+  },
+  "mascot": "arrt",
+  "catalog": {
+    "blurb": "Practice for the ARRT Mammography exam: patient care and screening guidance, mammography equipment and tomosynthesis, MQSA rules and technologist quality control, breast anatomy, BI-RADS and pathology, CC and MLO positioning, problem-solving views, implants and breast procedures, weighted like the real 115-question exam.",
+    "org": "American Registry of Radiologic Technologists (ARRT) · Mammography content specifications",
+    "group": "Healthcare certification exams",
+    "aliases": "arrt mammography mammography registry mammography boards mammo registry mammography technologist exam mammographer certification rt m arrt m mammography certification exam breast imaging technologist mqsa mammography postprimary mammo tech exam mammography review",
+    "searchCases": [
+      [
+        "mammography",
+        "US"
+      ],
+      [
+        "arrt mammography",
+        "US"
+      ],
+      [
+        "mammography registry",
+        "US"
+      ]
+    ],
+    "related": [
+      "arrt",
+      "arrtct",
+      "arrtmri"
+    ]
+  },
+  "teacherLed": "a mammography training program",
+  "facts": {
+    "answer": "The ARRT Mammography exam is the postprimary certification and registration exam for mammographers from the American Registry of Radiologic Technologists. It has 115 scored questions plus unscored pilot questions, 150 minutes of test time, and a scaled score of 75 to pass.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "115 scored, plus unscored pilot questions"
+      },
+      {
+        "label": "Time",
+        "value": "150 minutes of test time"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Scaled score of 75 (scores run 1 to 99)"
+      },
+      {
+        "label": "Attempts",
+        "value": "3 within a 3-year period"
+      }
+    ],
+    "basedOn": "the ARRT Mammography Examination Content Specifications (implementation date September 1, 2025) and the ARRT 2026 Postprimary Eligibility Pathway Handbook, checked December 2026",
+    "source": {
+      "name": "ARRT: Mammography Examination Content Specifications",
+      "url": "https://www.arrt.org/arrt-reference-documents/by-document-type/examination-content-specifications/"
+    }
+  },
+  "landing": {
+    "title": "Free ARRT Mammography Practice Test 2026 - Mammography Registry Prep",
+    "metaDescription": "ARRT Mammography practice: 200 original questions on patient care, MQSA quality control, BI-RADS, breast anatomy and CC and MLO positioning. Start free.",
+    "description": "Practice for the ARRT Mammography certification exam: 200 original questions across the four sections of the ARRT content specifications, from patient care, screening guidance and risk factors to mammography equipment, tomosynthesis, MQSA rules and technologist quality control, breast anatomy, BI-RADS and pathology, CC and MLO positioning, problem-solving views, implants and breast procedures. Four 50-question tests in the real exam's proportions with an explanation on every question.",
+    "keywords": "ARRT mammography practice test, mammography registry practice questions, mammography exam prep, mammography boards practice, ARRT mammography exam 2026, mammography technologist certification, MQSA quality control questions, mammography positioning questions",
+    "currency": "USD",
+    "subtitle": "200 mammography questions weighted like the ARRT content specifications. Free to start, no account needed.",
+    "featureList": [
+      "200 ARRT Mammography practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the ARRT content specifications",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Patient Care to Exams & Interventional Procedures. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the ARRT Mammography content specifications, with a 75% practice target and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the ARRT Content Specifications",
+    "blueprintIntro": "ARRT publishes how many of the 115 scored questions come from each section of the Mammography exam, and the practice tests here keep that split in 50 questions. Positioning and procedures carry the most questions, followed by image production, which covers equipment, MQSA and quality control.",
+    "contentAreas": [
+      {
+        "name": "Patient Care",
+        "weight": "20 of 115"
+      },
+      {
+        "name": "Image Production",
+        "weight": "30 of 115"
+      },
+      {
+        "name": "Anatomy, Physiology and Pathology",
+        "weight": "26 of 115"
+      },
+      {
+        "name": "Mammographic Positioning and Procedures",
+        "weight": "39 of 115"
+      }
+    ],
+    "studyHeading": "How to Pass the ARRT Mammography Exam",
+    "studyTips": [
+      {
+        "title": "Judge the image, not just the position",
+        "body": "Positioning is the largest part of the exam. For the CC and the MLO, learn what a good image shows, such as the pectoral muscle, the posterior nipple line, the nipple in profile and an open inframammary fold, and what each positioning error looks like so you can name the fix."
+      },
+      {
+        "title": "Know the technologist QC tests cold",
+        "body": "ARRT expects detailed knowledge of the technologist tests in the ACR Digital Mammography Quality Control Manual: what each one checks, how often it is done, what counts as a pass and how soon a failure must be corrected. Physicist tests need only their purpose and frequency."
+      },
+      {
+        "title": "Match each problem to a view",
+        "body": "Many questions describe a finding seen on one view, tissue that was missed or a patient who is hard to position, and ask which extra view solves it. Practise pairing spot compression, magnification, true lateral, exaggerated, rolled, cleavage and implant displaced views with the job each one does."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "ARRT Mammography Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the ARRT Mammography exam?",
+        "a": "The exam has 115 scored questions. ARRT also adds unscored pilot questions that it is trying out; they are not marked and do not count toward your score. The ARRT handbook allows 150 minutes of test time, inside an appointment that also includes a tutorial, a nondisclosure agreement and a short survey."
+      },
+      {
+        "q": "What score do you need to pass the ARRT Mammography exam?",
+        "a": "You need a scaled score of 75. ARRT reports scores on a scale from 1 to 99, and a scaled score of 75 is not the same as 75 percent of the questions, because the scale adjusts for the difficulty of each exam form. The practice tests here use 75% as a study target."
+      },
+      {
+        "q": "What does the ARRT Mammography exam cover?",
+        "a": "The ARRT content specifications split the 115 scored questions into Patient Care 20, Image Production 30, Anatomy, Physiology and Pathology 26, and Mammographic Positioning and Procedures 39. Image Production covers equipment, digital acquisition and tomosynthesis, MQSA requirements and quality control. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Who can take the ARRT Mammography exam?",
+        "a": "Mammography is a postprimary ARRT credential, so you need to hold a supporting ARRT credential first and meet ARRT's structured education and clinical experience requirements. The ARRT Postprimary Eligibility Pathway Handbook sets out the details, so check the current handbook before you apply."
+      },
+      {
+        "q": "How many times can you take the ARRT Mammography exam?",
+        "a": "The ARRT handbook allows three attempts within a three-year period that starts with your first exam window. Check the current handbook for what happens after that."
+      },
+      {
+        "q": "Are these the real ARRT Mammography questions?",
+        "a": "No. ARRT exam questions are confidential. Every question here is written by Tigertest from the published content specifications, the federal MQSA regulations and published ACR, American Cancer Society and peer-reviewed sources, so it covers the same topics without copying the exam. Tigertest is not affiliated with ARRT. Facility protocols vary, so follow your own facility's procedures in practice."
+      }
+    ],
+    "ctaHeading": "Ready for the Mammography Registry?",
+    "ctaText": "Start for free. No account required. 200 questions across all four sections of the ARRT content specifications.",
+    "teachClass": "a mammography class",
+    "teachWhat": "clinical rotations"
+  },
+  "buildCommand": "python3 tools/next100/arrtmammo/build.py"
+}

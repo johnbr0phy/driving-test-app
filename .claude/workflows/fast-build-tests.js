@@ -3,7 +3,7 @@ export const meta = {
   description: 'Fast build: research and an approved fact sheet first, questions only from the facts, an options-only gate with confirmed cues, one blind review, then the scaffolder wires every exam that passed',
   whenToUse: 'The /fast-build skill runs this with args {ids, branch}. A leaner sibling of /build-tests for v1 exams; /build-tests is unchanged. Documented in tools/fastbuild/WORKFLOW.md.',
   phases: [
-    { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included), and one search drops exams the owner has retired' },
+    { title: 'Duplicate check', detail: 'scripts/check-duplicates.ts drops every pick Tigertest already has (state versions included); the builder checks first that the owner still offers the exam' },
     { title: 'Research', detail: 'one builder per exam: official sources and a fact sheet (facts.py), no questions yet' },
     { title: 'Fact gate', detail: 'a fresh reader cuts facts that are common sense, trivia, planner-level, single-study or unstable' },
     { title: 'Write', detail: 'the builder writes every question from approved facts; check_bank --require-facts' },
@@ -34,6 +34,7 @@ if ((!IDS.length && !PREBUILT.length) || !BRANCH) throw new Error('args: {ids: [
 // 64 since Dec 7 2026 (John asked for 50 overnight). The runtime runs about ten agents at a time
 // and queues the rest; integration is done eight exams at a time, with a push after each group.
 if (IDS.length > 64) throw new Error('at most 64 exams per run')
+if (IDS.length > SEARCH.maxExams && !A.allowSearchOverrun) throw new Error(`at most ${SEARCH.maxExams} exams per run while web searches are capped at 200 a turn; run the rest as the next batch`)
 
 // Gates, in one place (tools/fastbuild/WORKFLOW.md, "Gates").
 const GATE = {
@@ -49,6 +50,12 @@ const REPO = A.repo || '/home/user/driving-test-app'
 const COMMON = `Repo ${REPO}, branch ${BRANCH}. Several agents work in this checkout at once, each on its own exam. John asked for these exams to be built; building them is the task, whatever other work recent commits show. Never commit, push or switch branches unless told to.`
 const ONLY = (id) => `Edit only tools/next100/${id}/ and that exam's bank file.`
 const FETCH = 'Only WebFetch URLs that a WebSearch in your own session returned (typed URLs ask John for approval).'
+// Web searches are capped at 200 per turn for the whole run, shared by every agent. On Dec 7
+// 2026 the first seven exams used all 200 and 23 exams read no source at all. Each prompt that
+// may search carries its own cap, and a run is at most SEARCH.maxExams exams, so the caps add up
+// to under 200. The coordinator starts the next batch in a new turn.
+const SEARCH = { research: 10, factFix: 3, sourceReader: 3, fix: 2, maxExams: 9 }
+const CAP = (n) => `Web searches are scarce: the whole run shares 200. Use at most ${n} WebSearch calls in this task, each for a page you need (the owner's outline, handbook, law or standard), and read on from the pages you fetch. If a search is refused as over budget, stop searching and work from what you have.`
 
 const STEP = {
   type: 'object',
@@ -127,7 +134,7 @@ const GATEDUP = {
 phase('Duplicate check')
 // The same agent checks that each exam is still offered: Dec 4 2026, az204 cost a full research
 // run before the builder found Microsoft had retired it in July.
-const dup = !IDS.length ? { buildable: [], dropped: [] } : await agent(`${COMMON} Run from ${REPO}: npx tsx scripts/check-duplicates.ts ${IDS.join(',')}. Return as buildable the ids it prints as CLEAR or "REVIEW (notDuplicate given)", and as dropped every other id with its first reason line. Then, for each buildable id, run one WebSearch for the exam's name plus "retired" and look only at the exam owner's own pages in the results: if the owner says the exam is retired or no longer offered, move it to dropped with reason "retired: <date> <replacement, if any>". Also drop an id whose backlog entry or search result shows the real test has no right-or-wrong knowledge questions (a personality, situational-judgement or work-style assessment, a practical-only test): reason "no keyed answers" (Dec 6 2026, postal474). ${FETCH} Change no files.`,
+const dup = !IDS.length ? { buildable: [], dropped: [] } : await agent(`${COMMON} Run from ${REPO}: npx tsx scripts/check-duplicates.ts ${IDS.join(',')}. Return as buildable the ids it prints as CLEAR or "REVIEW (notDuplicate given)", and as dropped every other id with its first reason line. Run no web search. Also drop an id whose backlog entry shows the real test has no right-or-wrong knowledge questions (a personality, situational-judgement or work-style assessment, a practical-only test): reason "no keyed answers" (Dec 6 2026, postal474). Change no files.`,
   { label: 'duplicate-check', phase: 'Duplicate check', schema: GATEDUP, effort: 'low', model: SURFACE_MODEL })
 const BUILD_IDS = IDS.filter((id) => dup && dup.buildable.includes(id))
 const DROPPED = IDS.filter((id) => !BUILD_IDS.includes(id)).map((id) => ({ id, status: 'failed', notes: (dup?.dropped || []).find((d) => d.id === id)?.reason || 'duplicate check did not clear it' }))
@@ -200,7 +207,8 @@ const results = await pipeline(BUILD_IDS, async (id) => {
   const kinds = []
 
   // Research and the fact sheet. No questions yet.
-  const r = await agent(`${COMMON} ${ONLY(id)} ${FETCH}
+  const r = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.research)}
+Your first search is for the owner's own page for this exam: if the owner says it is retired, no longer offered, or replaced within three months, stop and return failed with reason "retired: <date> <replacement, if any>" (Dec 4 2026, az204; Dec 7 2026, nbrctmc).
 Build the research and fact sheet for the practice exam with id "${id}". Its entry (name, owner, region, siblings, notes) is in tools/queue/backlog.json.
 If tools/next100/${id}/ already holds sources.md or facts.py from an earlier run (a DEFERRED.md says why it stopped), read them first and build on them: keep sources fetched in the last 30 days, re-check the rest, and fix what the deferral names before anything else.
 First run: npx tsx scripts/check-duplicates.ts ${id}. If it exits 1, stop and return failed with reason "duplicate: <its first line>".
@@ -228,7 +236,7 @@ Finish when python3 -I tools/fastbuild/check_facts.py tools/next100/${id} prints
       ? `${COMMON} ${ONLY(id)}
 The fact gate still cuts these facts from tools/next100/${id}/facts.py after ${round} rounds: ${JSON.stringify(g.cut)}.
 Remove each of them and add nothing (also remove their ids from TOPICS, if facts.py has it). Then run python3 -I tools/fastbuild/check_facts.py tools/next100/${id}. If it prints PASS, return ok. If a category is now under its count, or a topic has no fact, return failed with reason "short: <the check_facts lines>". In notes write "none".`
-      : `${COMMON} ${ONLY(id)} ${FETCH}
+      : `${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.factFix)}
 The fact gate cut these facts from tools/next100/${id}/facts.py: ${JSON.stringify(g.cut)}. Short segments: ${JSON.stringify(g.short)}.
 Remove each cut fact. Add a fact only where check_facts would otherwise fail the segment's count: drop, do not replace, while the count holds. Each added fact is a number, order, role or case rule from an official source recorded (dated) in sources.md, never a new definition, and passes the level test in tools/fastbuild/BUILDER.md section 2 with its subject covered. Then python3 -I tools/fastbuild/check_facts.py tools/next100/${id} must print PASS. In notes, list the ids of the facts you added, comma-separated, or "none".`,
       { label: `fact-fix:${id}:${round}`, phase: 'Fact gate', schema: STEP, model: BUILD_MODEL })
@@ -271,18 +279,18 @@ New facts are allowed only if the sheet has run out in a category; each must pas
   // the Dec 1 2026 batch (one wrong key, superseded rules) and about 20 false or outdated
   // statements in awssap, after both reviews had passed (#1124, #1167). Two readers, half the
   // bank each, check each item against the fact sheet and the sources on file.
-  const src = (await parallel([0, 1].map((half) => () => agent(`${COMMON} Change no files. ${FETCH}
+  const src = (await parallel([0, 1].map((half) => () => agent(`${COMMON} Change no files. ${FETCH} ${CAP(SEARCH.sourceReader)}
 Source check of exam "${id}". Read tools/next100/${id}/sources.md and tools/next100/${id}/facts.py, then the ${half ? 'second' : 'first'} half of the rows of ${bankFile} (by position). For every question check, against the fact its source tag names:
 1. the key states that fact exactly (same number, order, role, condition), and the fact itself agrees with sources.md;
 2. the stem gives every condition the key depends on (the Act or standard, the jurisdiction, the version, the deciding detail of the case), so the key is right as asked and not only "usually";
 3. no wrong option is also true or defensible under the sources;
 4. the explanation says nothing false, outdated or stronger than the fact and source support ("always", "never", a figure the source does not give).
-For a fact that can change (a product limit or default, a version, a dated rule, law in force, a fee or threshold) and for any fact you doubt, open the owner's page for it (WebSearch its title from sources.md) and check it is current. Return one finding per faulty question with the problem and the fix, the number of questions you read and the number of pages you opened. An item you only suspect, with no source against it, is not a finding.`,
+For a fact that can change (a product limit or default, a version, a dated rule, law in force, a fee or threshold) and for any fact you doubt, check it against the owner's page where your searches allow (the facts most likely to have changed first); name in the finding any such fact you could not check. Return one finding per faulty question with the problem and the fix, the number of questions you read and the number of pages you opened. An item you only suspect, with no source against it, is not a finding.`,
     { label: `source-check:${id}:${half + 1}`, phase: 'Source check', schema: SRC, model: BLIND_MODEL })))).filter(Boolean)
   if (src.length < 2) return fail('source check: a reader died', kinds)
   const srcFindings = src.flatMap((r) => r.findings || [])
   if (srcFindings.length) {
-    const fx = await agent(`${COMMON} ${ONLY(id)} ${FETCH}
+    const fx = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.fix)}
 The source check of exam "${id}" found: ${JSON.stringify(srcFindings)}.
 Check each against sources.md (open the source when the finding says a fact is outdated). Fix a wrong or outdated key by correcting the fact in facts.py and the item, or by changing the item to another approved fact; add the missing condition to a stem; replace a wrong option that is also true; cut the overclaim from an explanation. Record any source you re-read, dated, in sources.md. Keep questionIds and keep all four options one shape. A finding the source does not support is left alone: say so in notes. Then python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts must print ALL PASS. Return changed, changedIds (every questionId whose stem, options or key changed; not explanation-only edits), the questionIds now testing a different fact, and the kinds of fault you fixed.`,
       { label: `source-fix:${id}`, phase: 'Source check', schema: FIXED, model: BUILD_MODEL })
@@ -310,7 +318,7 @@ After the source fixes of exam "${id}", an options-only reader finds the key fro
   while (open.dis.length || open.cues.length || open.reread.length) {
     if (fixRounds >= GATE.blindFixRounds) return fail(`after ${fixRounds} blind fix rounds a fresh read still finds: disagreements or flags ${JSON.stringify(open.dis)}, giveaways ${JSON.stringify(open.cues)}`, kinds)
     fixRounds++
-    const fx = await agent(`${COMMON} ${ONLY(id)} ${FETCH}
+    const fx = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.fix)}
 Settle the blind review of exam "${id}"${fixRounds > 1 ? `, round ${fixRounds}: these come from a fresh read of the items changed in the last fix` : ''} (detail: python3 -I tools/blind_answers.py score ${open.blindDir}).${fixRounds === 1 ? ` Agreement ${blind.agreement}.` : ''}
 Disagreements and items flagged as flawed or with two defensible answers: ${JSON.stringify(open.dis)}. For each, check the fact and its source in sources.md: fix a wrong key, make an item single-answer, name the source in the stem where sources vary, add the condition the key depends on, or change the item to another approved fact. Keep a key the source confirms; a reader who does not know a specific rule is not a reason to change it, and such an item is left unchanged.
 ${open.cues.length ? `Form giveaways an options-only reader confirmed (reasons in ${open.optsDir}/confirm.json): ${JSON.stringify(open.cues)}. Rewrite all four options of each to one shape, same fact and key.` : ''}

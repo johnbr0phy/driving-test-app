@@ -361,14 +361,23 @@ function themeBlock(): string {
     const wanted = `${h} ${s}% ${l}%`;
     const hit = clash(h, s, l)?.[0] ?? "white-text contrast";
     let found: HSL | null = null;
-    search: for (let dh = 0; dh <= 180; dh += 3) {
-      for (const sign of dh === 0 ? [1] : [1, -1]) {
-        const ch = (((h + sign * dh) % 360) + 360) % 360;
-        for (const cs of [s, 70, 55, 85, 40, 100, 25]) {
-          for (const cl of [l, 30, 22, 38, 26, 34, 18, 42, 14, 46]) {
-            if (ok(ch, cs, cl)) {
-              found = [ch, cs, cl];
-              break search;
+    // Lively colours first, at any hue; near-black and grey only when nothing else is free
+    // (Dec 7 2026: three of six themes came out at 25% 14% because the spec's hue was tried
+    // at every saturation and lightness before a neighbouring hue).
+    const tiers: Array<[number[], number[]]> = [
+      [[s, 70, 55, 85], [l, 30, 26, 34, 22, 38]],
+      [[40, 100, 25], [18, 42, 14, 46]],
+    ];
+    search: for (const [sats, lights] of tiers) {
+      for (let dh = 0; dh <= 180; dh += 3) {
+        for (const sign of dh === 0 ? [1] : [1, -1]) {
+          const ch = (((h + sign * dh) % 360) + 360) % 360;
+          for (const cs of sats) {
+            for (const cl of lights) {
+              if (ok(ch, cs, cl)) {
+                found = [ch, cs, cl];
+                break search;
+              }
             }
           }
         }

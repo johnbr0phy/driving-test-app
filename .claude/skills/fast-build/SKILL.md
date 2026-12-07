@@ -36,8 +36,10 @@ What is different:
 
 1. **Picks.** Same as `/build-tests` step 1: ids from John, or the ranking where the key exists.
    Run `npx tsx scripts/check-duplicates.ts <ids>` first and drop every id it does not clear
-   (the workflow runs the same check again before any builder starts). At most 64 a run (16 until
-   Dec 7 2026); the runtime runs about ten agents at once and queues the rest.
+   (the workflow runs the same check again before any builder starts). At most 9 a run: web searches are capped at 200 a turn
+   for every agent together, and on Dec 7 2026 a 31-exam run used them up after seven exams, so
+   23 read no source. For more, run batches of 9 one after another on the same branch, each
+   started in a new turn when the last returns, and open the PR after the last batch.
 2. **Branch.** `git fetch origin` and branch from `origin/main` as `claude/fast-build-<date>`
    (or the session's assigned branch).
 3. **Workflow.** Run the saved workflow `fast-build-tests` with

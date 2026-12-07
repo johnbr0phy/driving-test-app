@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ihsile: {
+    answer:
+      "The ILE is the International Licensing Examination for Hearing Healthcare Professionals, the written exam of the International Hearing Society that most US states and several Canadian provinces use to license hearing aid specialists. It has 105 multiple-choice questions, 80 scored and 25 unscored pilot items, and a 2-hour limit. IHS recommends a passing score on a raw-score scale and does not publish it as a percentage; each licensing agency decides who passes.",
+    rows: [
+      { label: "Questions", value: "105 multiple choice (80 scored, 25 unscored pilot items)" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "Recommended by IHS (modified Angoff), not published as a percentage; the licensing agency decides" },
+      { label: "Domains", value: "Assessment 21%, Interpreting results 22%, Selecting devices 18%, Fitting 20%, Continuing care 19%" },
+      { label: "Delivery", value: "Test centre with a proctor" },
+      { label: "Results", value: "Pass or fail with domain-level feedback, by email in most jurisdictions" },
+    ],
+    basedOn: "the IHS Competency Model (effective January 1, 2024) and the ILE Study Guide (January 2026), checked December 2026",
+    source: { name: "International Hearing Society: International Licensing Examination (ILE)", url: "https://www.ihsinfo.org/licensing-education/become-a-hearing-aid-specialist/licensing-exams-preparation/international-licensing-examination-for-hearing-healthcare-professionals-ile/" },
+  },
   sgbcp: {
     answer:
       "BCP (Basic Insurance Concepts and Principles) is the Singapore College of Insurance module common to its Personal and Commercial General Insurance Certifications, which MAS requires of people who sell, advise on or handle claims for general insurance. It has 40 multiple-choice questions, a 70% pass mark and 45 minutes, and it is a closed-book computer screen exam in English.",

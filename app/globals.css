@@ -9273,6 +9273,20 @@
     --brand-gradient-to: 353 40% 96%;
   }
 
+  /* IHS ILE hearing aid specialist theme (US): deep audiogram violet */
+  [data-theme="ihsile"] {
+    --brand: 271 100% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 271 40% 96%;
+    --brand-hover: 271 100% 10%;
+    --brand-dark: 271 100% 8%;
+    --brand-darker: 271 95% 5%;
+    --brand-muted: 271 30% 68%;
+    --brand-border: 271 30% 80%;
+    --brand-border-light: 271 25% 90%;
+    --brand-gradient-to: 261 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9319,6 +9333,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ihsile"] {
+    --brand: 271 100% 50%;
+    --brand-hover: 271 100% 42%;
+    --brand-light: 271 40% 13%;
+    --brand-gradient-to: 261 40% 11%;
+    --brand-border-light: 271 25% 24%;
+    --brand-border: 271 30% 34%;
+    --brand-muted: 271 30% 45%;
+    --brand-dark: 271 100% 66%;
+    --brand-darker: 271 95% 78%;
   }
 
   .dark [data-theme="sgbcp"] {

@@ -240,6 +240,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ileAssessment: "Patient Assessment",
+    ileInterpret: "Interpreting Results & Candidacy",
+    ileSelect: "Selecting Hearing Devices",
+    ileFit: "Fitting, Verification & Validation",
+    ileCare: "Continuing Care",
     sgbcpMarket: "Insurance & Reinsurance Market",
     sgbcpRegulation: "Regulation & Industry Frameworks",
     sgbcpRisk: "Risks & Insurance",

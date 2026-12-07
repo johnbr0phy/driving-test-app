@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ihsile: { description: "Practice for the IHS ILE hearing aid specialist exam: assessment, audiograms, device selection, fitting and continuing care, in the outline's proportions." },
   sgbcp: { description: "Practice the Singapore BCP general insurance exam: insurance principles, contract law, claims and reinsurance, 70% to pass." },
   nabnha: { description: "200 original practice questions for the NAB Nursing Home Administrators (NHA) exam, weighted like its three domains." },
   nbefuneral: { description: "Original practice questions for the National Board Exam for funeral service, weighted like the Arts and Sciences outlines." },

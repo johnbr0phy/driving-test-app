@@ -223,85 +223,6 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
     offers: examOffers("dmv"),
   };
 
-  // JSON-LD: HowTo. Targets "[州] DMV 笔试怎么通过" queries.
-  const howToJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: `如何通过${state.name} DMV驾照笔试`,
-    description: `第一次就通过${state.name} ${state.dmvName}笔试的分步指南。`,
-    totalTime: "PT2H",
-    estimatedCost: {
-      "@type": "MonetaryAmount",
-      currency: "USD",
-      value: "0",
-    },
-    supply: [
-      { "@type": "HowToSupply", name: `${landingInfo.handbookName}` },
-      { "@type": "HowToSupply", name: "Tigertest 模拟题" },
-    ],
-    step: [
-      {
-        "@type": "HowToStep",
-        position: 1,
-        name: "阅读官方驾驶手册",
-        text: `下载并阅读${landingInfo.handbookName}。${state.name}笔试的所有题目都出自这本手册。`,
-        url: landingInfo.handbookUrl,
-      },
-      {
-        "@type": "HowToStep",
-        position: 2,
-        name: "用学习模式练习",
-        text: `逐题完成Tigertest为${state.name}准备的200道模拟题。每答一题都会立即显示对错和解析。`,
-        url: `${siteUrl}/zh/${state.slug}-dmv-bishi-lianxi`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 3,
-        name: "限时完成整套模拟考试",
-        text: `用50道题的模拟考试来练习真实考试。${state.name} ${state.dmvName}笔试需要达到${state.passingScore}%（${state.writtenTestQuestions}道题中答对${rawPassing}道）才能通过。`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 4,
-        name: "复习所有答错的题目",
-        text: "重新阅读答错题目的解析。Tigertest会把答错的题目放进复习列表，更频繁地让你再练。",
-      },
-      {
-        "@type": "HowToStep",
-        position: 5,
-        name: `预约${state.name} ${state.dmvName}`,
-        text: `当你在练习中稳定达到${state.passingScore}%以上时，就可以预约${state.dmvName}现场考试了。请带好所需的身份证件、居住证明和申请费。`,
-      },
-    ],
-  };
-
-  const testimonials = [
-    {
-      quote: "我就是用这个复习的，今天考过了！谢谢 :)",
-      author: "Naive_Usual1910",
-    },
-    {
-      quote: "7分钟就考过了",
-      author: "vivacious-vi",
-    },
-    {
-      quote: "对备考帮助很大，今天考试通过了",
-      author: "Big-Burrito-8765",
-    },
-    {
-      quote: "只在考前一天练了练，就很有信心了",
-      author: "JayjayX12",
-    },
-    {
-      quote: "3分钟就考过了",
-      author: "Curdled_Cave",
-    },
-    {
-      quote: "帮助非常大",
-      author: "WorthEducational523",
-    },
-  ];
-
   return (
     <div className="flex-1 bg-white dark:bg-gray-900 relative">
       <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
@@ -317,10 +238,6 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
       />
 
       <div className="relative container mx-auto px-4 py-8 md:py-12 max-w-4xl">
@@ -533,7 +450,7 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>进度追踪</strong>：随时了解自己的通过几率如何提升
+                  <strong>进度追踪</strong>：随时了解哪些主题已经掌握，哪些还需要练习
                 </span>
               </li>
               <li className="flex items-start gap-3">
@@ -552,36 +469,16 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
             准备好通过{state.name} DMV笔试了吗？
           </h2>
           <p className="text-brand-light text-lg mb-6">
-            和众多用Tigertest一次通过的{state.name}驾驶者一起备考
+            200道练习题，其中40道针对{state.name}法规。免费开始，无需注册。
           </p>
           <Button asChild
               size="lg"
               className="h-auto max-w-full whitespace-normal text-center text-lg px-8 py-3 sm:h-11 sm:py-6 sm:whitespace-nowrap bg-white dark:bg-gray-900 text-brand-dark hover:bg-gray-100 dark:hover:bg-gray-800 font-bold rounded-xl"
             >
             <Link href={`/dmv/dashboard?state=${state.code}`}>
-              立即开始练习，完全免费
+              免费开始练习
             </Link>
           </Button>
-        </div>
-
-        {/* Testimonials */}
-        <div className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6 text-center">
-            用户评价
-          </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {testimonials.map((t, i) => (
-              <div
-                key={i}
-                className="bg-gray-50 dark:bg-gray-950 border border-gray-200 dark:border-gray-800 rounded-xl p-5"
-              >
-                <p className="text-gray-800 dark:text-gray-100 mb-3 italic">
-                  “{t.quote}”
-                </p>
-                <p className="text-gray-500 dark:text-gray-400 text-sm">{t.author}</p>
-              </div>
-            ))}
-          </div>
         </div>
 
         {/* FAQ Section */}

@@ -20,7 +20,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://doa.alaska.gov/dmv/dlmanual/dlman.pdf",
     handbookName: "Alaska Driver Manual",
     notableRules: [
-      "Alaska permite permisos de aprendizaje a los 14 años, una de las edades más jóvenes del país.",
       "Los titulares de permiso menores de 18 años deben mantener el permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
       "Los conductores nuevos menores de 18 años tienen restricción de horario y no pueden conducir entre la 1:00 AM y las 5:00 AM."
     ],
@@ -33,7 +32,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
-      "Las licencias de conducir de Arizona no vencen hasta los 65 años — uno de los períodos de validez más largos en EE.UU.",
+      "Las licencias de conducir de Arizona no vencen hasta los 65 años.",
       "La Licencia de Conducir Gradual de Arizona restringe a los pasajeros menores de 18 años y la conducción nocturna durante los primeros 6 meses.",
       "Arizona prohíbe el uso de teléfonos celulares de mano mientras se conduce para todos los conductores."
     ],
@@ -125,7 +124,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Florida Driver's Handbook",
     notableRules: [
       "Florida requiere completar un curso de Educación sobre Leyes de Tránsito y Abuso de Sustancias (TLSAE) antes de obtener un permiso de aprendizaje.",
-      "El examen escrito de Florida tiene 50 preguntas — uno de los más largos del país — y requiere un 80% para aprobar.",
       "Los conductores menores de 18 años no pueden conducir entre las 11:00 PM y las 6:00 AM (o de 1:00 AM a 5:00 AM con un permiso de trabajo válido)."
     ],
     neighboringSlugs: ["georgia", "alabama"],
@@ -138,7 +136,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "La Ley de Joshua de Georgia requiere que los conductores menores de 18 años completen 40 horas de conducción supervisada (6 horas de noche).",
-      "Georgia requiere una puntuación aprobatoria de solo el 75%, el umbral más bajo entre la mayoría de los estados.",
       "Los conductores menores de 18 años no pueden llevar más de 3 pasajeros menores de 21 años que no sean familiares durante los primeros 6 meses."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
@@ -163,7 +160,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://itd.idaho.gov/drive/manuals/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
-      "Idaho requiere una puntuación aprobatoria del 85%, uno de los umbrales más altos del país.",
       "Idaho permite permisos de aprendizaje a los 14 años y 6 meses con un curso de educación vial completado.",
       "Los titulares de permiso de instrucción supervisada deben completar la capacitación de conducción, incluyendo 50 horas de práctica de manejo (10 de noche)."
     ],
@@ -202,7 +198,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://iowadot.gov/mvd/driverslicense/manual",
     handbookName: "Iowa Driver's Manual",
     notableRules: [
-      "Iowa permite permisos de aprendizaje a los 14 años, una de las edades mínimas más jóvenes en EE.UU.",
       "El examen de conocimientos de Iowa tiene 35 preguntas, y debes responder 28 correctamente (80%) para aprobar.",
       "Los titulares de licencia intermedia menores de 18 años tienen restricción de conducir entre las 12:30 AM y las 5:00 AM."
     ],
@@ -215,7 +210,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ksrevenue.gov/dovmanuals.html",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
-      "Kansas permite permisos de aprendizaje a los 14 años, una de las edades más jóvenes del país.",
       "Los titulares de licencia restringida menores de 16 años no pueden conducir entre las 9:00 PM y las 5:00 AM.",
       "Kansas requiere que los titulares de permiso menores de 16 años mantengan su permiso por 12 meses antes de poder actualizarlo."
     ],
@@ -256,7 +250,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     notableRules: [
       "Maine requiere que los titulares de permiso menores de 18 años mantengan su permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
       "Los conductores nuevos menores de 21 años no pueden llevar pasajeros menores de 20 años (excepto familiares) durante los primeros 270 días.",
-      "Maine requiere 70 horas de conducción supervisada (10 horas de noche) — una de las más altas del país."
+      "Maine requiere 70 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
     onlineTestInfo: "No, el examen de conocimientos de Maine debe tomarse en persona en una oficina del BMV."
@@ -267,7 +261,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland requiere 22 respuestas correctas de 25 (88%), uno de los umbrales más altos del país.",
       "Los titulares de permiso deben tener al menos 15 años y 9 meses — un requisito de edad inusual.",
       "Maryland requiere 60 horas de conducción supervisada (10 de noche) antes de tomar el examen práctico de manejo."
     ],
@@ -280,7 +273,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
-      "Massachusetts requiere una puntuación aprobatoria de solo el 72%, la más baja del país.",
       "Los conductores menores de 18 años tienen una Licencia de Operador Junior (JOL) con restricciones de pasajeros y conducción nocturna.",
       "Los titulares de JOL no pueden conducir entre las 12:30 AM y las 5:00 AM y no pueden llevar pasajeros menores de 18 años (excepto hermanos) durante los primeros 6 meses."
     ],
@@ -294,7 +286,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
       "Michigan usa un sistema de licencias graduales de dos niveles (Nivel 1 y Nivel 2) para conductores menores de 18 años.",
-      "El examen de conocimientos de Michigan tiene 50 preguntas, uno de los más largos del país.",
       "Los titulares de Nivel 1 (permiso) deben registrar 50 horas de conducción supervisada (10 de noche) y mantener el permiso por al menos 180 días."
     ],
     neighboringSlugs: ["ohio", "indiana", "wisconsin"],
@@ -384,7 +375,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dmv.nh.gov/driver-licensing/drivers-manuals",
     handbookName: "New Hampshire Driver's Manual",
     notableRules: [
-      "New Hampshire es el único estado que no requiere que los conductores adultos usen cinturón de seguridad (aunque los conductores menores de 18 años sí deben usarlo).",
+      "New Hampshire no requiere que los conductores adultos usen cinturón de seguridad, pero los menores de 18 años sí deben usarlo.",
       "Los titulares de permiso deben mantener el permiso por al menos 40 días antes del examen práctico de manejo.",
       "Los conductores nuevos menores de 18 años tienen restricciones de pasajeros durante los primeros 6 meses de licencia."
     ],
@@ -397,7 +388,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
-      "New Jersey tiene el programa GDL más estricto: todos los conductores nuevos (incluyendo adultos) deben mostrar calcomanías rojas en sus placas.",
       "El examen escrito de New Jersey tiene 50 preguntas y requiere un 80% para aprobar.",
       "Los titulares de permiso GDL no pueden conducir entre las 11:01 PM y las 5:00 AM y solo pueden llevar 1 pasajero adicional."
     ],
@@ -423,8 +413,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
-      "El examen de conocimientos de New York tiene solo 20 preguntas (con 4 sobre señales de tránsito), requiriendo un 70% para aprobar — uno de los más cortos y con el umbral más bajo.",
-      "El examen del DMV está disponible en más de 14 idiomas, más que la mayoría de los otros estados.",
+      "El examen del DMV de New York está disponible en 14 idiomas o más.",
       "Los titulares de licencia junior (menores de 18 años) tienen restricciones geográficas y de horario que varían según la región."
     ],
     neighboringSlugs: ["new-jersey", "pennsylvania", "connecticut", "massachusetts", "vermont"],
@@ -436,7 +425,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbook.aspx",
     handbookName: "North Carolina Driver's Handbook",
     notableRules: [
-      "North Carolina requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses — uno de los períodos de tenencia más largos.",
+      "North Carolina requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses.",
       "Los titulares de licencia provisional limitada no pueden conducir entre las 9:00 PM y las 5:00 AM durante los primeros 6 meses.",
       "Todos los solicitantes de permiso menores de 18 años deben tener a un padre o tutor que firme la solicitud."
     ],
@@ -449,9 +438,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dot.nd.gov/divisions/driverslicense/manuals.htm",
     handbookName: "North Dakota Non-Commercial Drivers License Manual",
     notableRules: [
-      "North Dakota permite permisos de aprendizaje a los 14 años, una de las edades más jóvenes del país.",
-      "Los titulares de permiso menores de 16 años deben completar un curso de educación vial aprobado por el estado.",
-      "North Dakota es uno de los estados menos poblados, pero aún requiere el examen completo de conocimientos para todos los solicitantes de permiso."
+      "Los titulares de permiso menores de 16 años deben completar un curso de educación vial aprobado por el estado."
     ],
     neighboringSlugs: ["montana", "south-dakota", "minnesota"],
     onlineTestInfo: "No, el examen de conocimientos de North Dakota debe tomarse en persona en un sitio de licencias de conducir del DOT."
@@ -462,7 +449,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.bmv.ohio.gov/dl-manuals.aspx",
     handbookName: "Ohio's Digest of Motor Vehicle Laws",
     notableRules: [
-      "Ohio requiere una puntuación aprobatoria de solo el 75%, una de las más bajas del país.",
       "Los titulares de permiso temporal deben mantener el permiso por al menos 6 meses y registrar 50 horas de conducción supervisada (10 de noche).",
       "Ohio tiene un período de licencia provisional para conductores menores de 18 años con restricciones nocturnas y de pasajeros."
     ],
@@ -475,7 +461,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://oklahoma.gov/dps/obtain-a-driver-license-id-card/handbooks.html",
     handbookName: "Oklahoma Driver's Manual",
     notableRules: [
-      "El examen escrito de Oklahoma tiene 50 preguntas, uno de los más largos del país.",
       "Los titulares de permiso de aprendizaje deben tener al menos 15 años y 6 meses.",
       "Los titulares de licencia intermedia menores de 16 años y medio no pueden conducir entre las 10:00 PM y las 5:00 AM."
     ],
@@ -488,7 +473,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.oregon.gov/odot/dmv/pages/driverid/manual.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
-      "Oregon prohíbe el autoservicio de gasolina (los conductores no pueden bombear su propia gasolina en la mayoría de las áreas).",
       "Los titulares de permiso deben registrar 50 horas de conducción supervisada (10 de noche) y mantener el permiso por al menos 6 meses.",
       "Los titulares de licencia provisional menores de 18 años no pueden llevar pasajeros menores de 20 años durante los primeros 6 meses."
     ],
@@ -502,7 +486,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "El examen escrito de Pennsylvania tiene solo 18 preguntas, la menor cantidad de cualquier estado, y requiere un 83% (15 correctas) para aprobar.",
-      "Los titulares de permiso deben registrar 65 horas de conducción supervisada (10 de noche, 5 en mal clima) — uno de los requisitos más detallados.",
+      "Los titulares de permiso deben registrar 65 horas de conducción supervisada (10 de noche, 5 en mal clima).",
       "Los titulares de licencia junior no pueden conducir entre las 11:00 PM y las 5:00 AM."
     ],
     neighboringSlugs: ["new-york", "new-jersey", "delaware", "maryland", "ohio"],
@@ -540,8 +524,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dps.sd.gov/driver-licensing/south-dakota-driver-license-manual",
     handbookName: "South Dakota Driver License Manual",
     notableRules: [
-      "South Dakota permite permisos de instrucción a los 14 años, uno de los más jóvenes del país.",
-      "South Dakota tiene relativamente pocas restricciones GDL en comparación con otros estados.",
       "Los titulares de permiso deben aprobar tanto un examen escrito como uno de visión antes de recibir su permiso de instrucción."
     ],
     neighboringSlugs: ["north-dakota", "minnesota", "iowa", "nebraska", "wyoming", "montana"],
@@ -579,7 +561,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dld.utah.gov/driver-resources/driver-handbooks/",
     handbookName: "Utah Driver Handbook",
     notableRules: [
-      "Utah tiene la ley de DUI más estricta de EE.UU. con un límite de BAC de 0.05%, menor que el estándar nacional de 0.08%.",
+      "Utah fija su límite de DUI en un BAC de 0.05%, menor que el límite de 0.08% que usan la mayoría de los estados.",
       "El examen escrito de Utah tiene 50 preguntas y requiere un 80% para aprobar.",
       "Los titulares de permiso deben registrar 40 horas de conducción supervisada (10 de noche) antes del examen práctico de manejo."
     ],
@@ -592,7 +574,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.vermont.gov/licenses/drivers-license/manual",
     handbookName: "Vermont Driver's Manual",
     notableRules: [
-      "Vermont requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses — uno de los períodos de tenencia más largos.",
+      "Vermont requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses.",
       "Los conductores nuevos menores de 18 años no pueden llevar pasajeros menores de 20 años (excepto familiares) durante los primeros 6 meses.",
       "El examen práctico de manejo de Vermont incluye un componente de conducción invernal cuando las condiciones lo ameritan."
     ],
@@ -606,7 +588,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "Virginia requiere que los titulares de permiso mantengan el permiso por al menos 9 meses antes de tomar el examen práctico de manejo.",
-      "Virginia requiere 45 horas de conducción supervisada (15 de noche) — uno de los requisitos de horas nocturnas más altos.",
+      "Virginia requiere 45 horas de conducción supervisada (15 de noche).",
       "El permiso de aprendizaje de Virginia puede obtenerse a los 15 años y 6 meses, y el examen escrito debe aprobarse antes de que se emita el permiso."
     ],
     neighboringSlugs: ["maryland", "district-of-columbia", "west-virginia", "kentucky", "north-carolina"],
@@ -644,7 +626,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://wisconsindot.gov/Pages/dmv/teen-driver/yr-fsrt-lcns/study-guide.aspx",
     handbookName: "Wisconsin Motorists' Handbook",
     notableRules: [
-      "El examen escrito de Wisconsin tiene 50 preguntas, uno de los más largos del país.",
       "Los titulares de permiso deben mantener el permiso por al menos 6 meses y registrar 30 horas de conducción supervisada (10 de noche).",
       "Los titulares de licencia provisional menores de 18 años tienen toque de queda a la medianoche durante los primeros 9 meses."
     ],
@@ -658,7 +639,6 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
       "Wyoming permite permisos de aprendizaje a los 15 años con consentimiento de los padres.",
-      "Wyoming tiene restricciones GDL relativamente relajadas en comparación con muchos otros estados.",
       "Los titulares de permiso deben completar un curso de educación vial aprobado por el estado o práctica de conducción supervisada."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],

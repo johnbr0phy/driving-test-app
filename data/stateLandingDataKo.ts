@@ -25,8 +25,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
-      "뉴욕 필기시험은 20문제(그중 4문제는 도로 표지판)뿐이고 합격 기준은 70%로, 문제 수와 합격 기준 모두 전국에서 가장 낮은 편입니다.",
-      "뉴욕 DMV 시험은 14개 이상의 언어로 제공되어 대부분의 다른 주보다 선택지가 많습니다.",
+      "뉴욕 DMV 시험은 14개 이상의 언어로 제공됩니다.",
       "18세 미만 주니어 면허 소지자에게는 지역에 따라 운전 가능 지역과 시간대 제한이 적용됩니다."
     ],
     neighboringSlugs: ["new-jersey", "pennsylvania", "connecticut", "massachusetts", "vermont"],
@@ -39,7 +38,6 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
-      "뉴저지는 전국에서 가장 엄격한 단계별 면허(GDL) 제도를 운영하며, 성인을 포함한 모든 초보 운전자는 번호판에 빨간색 스티커를 부착해야 합니다.",
       "뉴저지 필기시험은 50문제이며 합격하려면 80%를 받아야 합니다.",
       "GDL 임시 면허 소지자는 오후 11시 1분부터 오전 5시까지 운전할 수 없고 승객도 1명까지만 태울 수 있습니다."
     ],
@@ -53,7 +51,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "버지니아는 도로주행 시험을 보기 전에 임시 면허를 최소 9개월간 보유하도록 요구합니다.",
-      "버지니아는 45시간의 보호자 동반 운전(야간 15시간)을 요구하며, 야간 운전 시간 요건이 전국에서 가장 많은 편입니다.",
+      "버지니아는 45시간의 보호자 동반 운전(야간 15시간)을 요구합니다.",
       "버지니아 임시 면허는 만 15세 6개월부터 취득할 수 있으며, 면허 발급 전에 필기시험에 합격해야 합니다."
     ],
     neighboringSlugs: ["maryland", "district-of-columbia", "west-virginia", "kentucky", "north-carolina"],
@@ -79,7 +77,6 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "조지아의 'Joshua's Law'에 따라 18세 미만 운전자는 40시간의 보호자 동반 운전(야간 6시간)을 이수해야 합니다.",
-      "조지아의 합격 기준은 75%로, 대부분의 주 가운데 가장 낮은 편입니다.",
       "18세 미만 운전자는 첫 6개월 동안 가족이 아닌 21세 미만 승객을 3명 넘게 태울 수 없습니다."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
@@ -104,7 +101,6 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "메릴랜드의 합격 기준은 85%로 전국에서 가장 높은 편에 속합니다.",
       "임시 면허 신청자는 만 15세 9개월 이상이어야 하며, 이는 다른 주에서 보기 드문 연령 기준입니다.",
       "메릴랜드는 도로주행 시험 전에 60시간의 보호자 동반 운전(야간 10시간)을 요구합니다."
     ],
@@ -131,7 +127,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "펜실베이니아 필기시험은 18문제로 전국에서 가장 적으며, 합격하려면 83%(15문제)를 맞혀야 합니다.",
-      "임시 면허 소지자는 65시간의 보호자 동반 운전(야간 10시간, 악천후 5시간)을 기록해야 하며, 전국에서 가장 세부적인 요건 중 하나입니다.",
+      "임시 면허 소지자는 65시간의 보호자 동반 운전(야간 10시간, 악천후 5시간)을 기록해야 합니다.",
       "주니어 면허 소지자는 오후 11시부터 오전 5시까지 운전할 수 없습니다."
     ],
     neighboringSlugs: ["new-york", "new-jersey", "delaware", "maryland", "ohio"],

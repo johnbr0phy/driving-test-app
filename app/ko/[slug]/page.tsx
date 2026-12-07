@@ -193,7 +193,7 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
   // date does not move on every deploy.
   const lastModifiedIso = DMV_LANGUAGE_PAGES_UPDATED_AT;
 
-  // JSON-LD: WebApplication / LearningResource — mirrors the English page so
+  // JSON-LD: WebApplication / LearningResource: mirrors the English page so
   // Korean results are equally citable in AI answers.
   const courseJsonLd = {
     "@context": "https://schema.org",
@@ -223,85 +223,6 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
     offers: examOffers("dmv"),
   };
 
-  // JSON-LD: HowTo — targets "[주] DMV 필기시험 합격 방법" queries.
-  const howToJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: `${state.name} DMV 운전면허 필기시험 합격하는 방법`,
-    description: `${state.name} ${state.dmvName}의 필기시험을 첫 응시에 합격하기 위한 단계별 안내입니다.`,
-    totalTime: "PT2H",
-    estimatedCost: {
-      "@type": "MonetaryAmount",
-      currency: "USD",
-      value: "0",
-    },
-    supply: [
-      { "@type": "HowToSupply", name: `${landingInfo.handbookName}` },
-      { "@type": "HowToSupply", name: "Tigertest 연습문제" },
-    ],
-    step: [
-      {
-        "@type": "HowToStep",
-        position: 1,
-        name: "공식 운전자 교본을 읽으세요",
-        text: `${landingInfo.handbookName}을 내려받아 읽어보세요. ${state.name} 필기시험의 모든 문제는 이 교본에서 나옵니다.`,
-        url: landingInfo.handbookUrl,
-      },
-      {
-        "@type": "HowToStep",
-        position: 2,
-        name: "학습 모드로 연습하세요",
-        text: `Tigertest의 ${state.name} 맞춤 연습문제 200개를 하나씩 풀어보세요. 답할 때마다 즉시 결과와 해설이 나옵니다.`,
-        url: `${siteUrl}/ko/${state.slug}-dmv-pilgi-siheom`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 3,
-        name: "전체 모의고사를 시간 내에 풀어보세요",
-        text: `50문제 모의고사로 실제 시험을 연습해 보세요. ${state.name} ${state.dmvName} 시험은 합격하려면 ${state.passingScore}%(${state.writtenTestQuestions}문제 중 ${rawPassing}문제)가 필요합니다.`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 4,
-        name: "틀린 문제를 모두 복습하세요",
-        text: "틀린 문제의 해설을 다시 읽어보세요. Tigertest는 틀린 문제를 복습 목록에 넣어 더 자주 다시 보여줍니다.",
-      },
-      {
-        "@type": "HowToStep",
-        position: 5,
-        name: `${state.name} ${state.dmvName} 방문을 예약하세요`,
-        text: `연습에서 꾸준히 ${state.passingScore}% 이상이 나오면 ${state.dmvName} 방문 시험을 예약하세요. 필요한 신분증과 거주지 증명 서류, 신청 수수료를 준비해 가세요.`,
-      },
-    ],
-  };
-
-  const testimonials = [
-    {
-      quote: "이걸로 공부했어요. 오늘 합격했습니다! 감사합니다 :)",
-      author: "Naive_Usual1910",
-    },
-    {
-      quote: "7분 만에 합격했어요",
-      author: "vivacious-vi",
-    },
-    {
-      quote: "준비하는 데 정말 도움이 됐고, 오늘 시험에 합격했어요",
-      author: "Big-Burrito-8765",
-    },
-    {
-      quote: "전날 공부한 것만으로도 자신감이 생겼어요",
-      author: "JayjayX12",
-    },
-    {
-      quote: "3분 만에 합격했어요",
-      author: "Curdled_Cave",
-    },
-    {
-      quote: "많은 도움이 됐어요",
-      author: "WorthEducational523",
-    },
-  ];
-
   return (
     <div className="flex-1 bg-white dark:bg-gray-900 relative">
       <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
@@ -317,10 +238,6 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
       />
 
       <div className="relative container mx-auto px-4 py-8 md:py-12 max-w-4xl">
@@ -515,35 +432,35 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>연습문제 200개</strong> — {state.name} 고유 법규를
+                  <strong>연습문제 200개</strong>: {state.name} 고유 법규를
                   포함해 {state.dmvName} 필기시험의 모든 주제를 다룹니다
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>50문제짜리 모의고사 4회</strong> — 실제{" "}
+                  <strong>50문제짜리 모의고사 4회</strong>: 실제{" "}
                   {state.dmvName} 시험과 똑같은 환경을 연습할 수 있습니다
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>학습 모드</strong> — 문제마다 즉시 결과와 자세한
+                  <strong>학습 모드</strong>: 문제마다 즉시 결과와 자세한
                   해설을 확인할 수 있습니다
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>진행 상황 추적</strong> — 공부하는 동안 합격 가능성이
-                  어떻게 올라가는지 확인할 수 있습니다
+                  <strong>진행 상황 추적</strong>: 어떤 주제를 익혔고 어떤 주제가
+                  남았는지 확인할 수 있습니다
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>모바일 최적화</strong> — 침대에서, 소파에서, 어디서든
+                  <strong>모바일 최적화</strong>: 침대에서, 소파에서, 어디서든
                   휴대폰으로 공부하세요
                 </span>
               </li>
@@ -557,36 +474,16 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
             {state.name} DMV 시험, 합격할 준비 되셨나요?
           </h2>
           <p className="text-brand-light text-lg mb-6">
-            Tigertest로 첫 응시에 합격한 수많은 {state.name} 운전자들과 함께하세요
+            연습문제 200개, 그중 40개는 {state.name} 법규 문제입니다. 계정 없이 무료로 시작하세요.
           </p>
           <Button asChild
               size="lg"
               className="h-auto max-w-full whitespace-normal text-center text-lg px-8 py-3 sm:h-11 sm:py-6 sm:whitespace-nowrap bg-white dark:bg-gray-900 text-brand-dark hover:bg-gray-100 dark:hover:bg-gray-800 font-bold rounded-xl"
             >
             <Link href={`/dmv/dashboard?state=${state.code}`}>
-              지금 연습 시작하기 — 무료입니다
+              무료로 연습 시작하기
             </Link>
           </Button>
-        </div>
-
-        {/* Testimonials */}
-        <div className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6 text-center">
-            사용자 후기
-          </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {testimonials.map((t, i) => (
-              <div
-                key={i}
-                className="bg-gray-50 dark:bg-gray-950 border border-gray-200 dark:border-gray-800 rounded-xl p-5"
-              >
-                <p className="text-gray-800 dark:text-gray-100 mb-3 italic">
-                  &quot;{t.quote}&quot;
-                </p>
-                <p className="text-gray-500 dark:text-gray-400 text-sm">{t.author}</p>
-              </div>
-            ))}
-          </div>
         </div>
 
         {/* FAQ Section */}

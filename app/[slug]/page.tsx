@@ -34,8 +34,17 @@ import { examRedirectSlugs, examRedirectTarget } from "@/lib/examAppRoute";
 const siteUrl = SITE_URL;
 
 // Original publish date for state DMV practice test pages. Bump only on a
-// major content refactor — schema requires a real, stable publishedAt.
+// major content refactor: schema requires a real, stable publishedAt.
 const STATE_PAGE_PUBLISHED_AT = "2026-03-13";
+
+/** Reader's words for the categories of the state-law questions (data/questions.json). */
+const STATE_TOPIC_LABELS: Record<string, string> = {
+  gdlLicensing: "permits and graduated licensing",
+  cellPhone: "phone and texting laws",
+  duiStateLaws: "DUI and alcohol laws",
+  speedLimits: "speed limits",
+  stateUnique: "rules particular to the state",
+};
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -154,6 +163,25 @@ export default async function StateDMVPracticeTestPage({
   const missed = await stateMostMissed(stateQuestions.map((q) => q.questionId), 6);
 
   const rawPassing = state.passCount;
+  // The real test, one fact per row. Every value is the state's own figure.
+  const examFacts = [
+    { label: "Who gives the test", value: `${state.name} ${state.dmvName}` },
+    { label: "Questions", value: `${state.writtenTestQuestions} multiple-choice questions` },
+    { label: "To pass", value: `${rawPassing} correct (${state.passingScore}%)` },
+    { label: "Minimum permit age", value: permitAgeText(state.minPermitAge, "en") },
+    { label: "If you fail", value: landingInfo.retakeInfo },
+    { label: "Online test", value: landingInfo.onlineTestInfo },
+    { label: "Official manual", value: landingInfo.handbookName },
+  ];
+  // What this state's own questions cover, from the bank itself.
+  const allStateQuestions = (dmvQuestions as Question[]).filter((q) => q.state === state.code);
+  const stateQuestionCount = allStateQuestions.length;
+  const topicCounts = new Map<string, number>();
+  for (const q of allStateQuestions) {
+    const label = STATE_TOPIC_LABELS[q.category] ?? "other state laws";
+    topicCounts.set(label, (topicCounts.get(label) ?? 0) + 1);
+  }
+  const stateTopics = [...topicCounts.entries()].map(([label, n]) => ({ label, n })).sort((x, y) => y.n - x.n);
 
   const neighboringStates = landingInfo.neighboringSlugs
     .map((s) => getStateBySlug(s))
@@ -232,58 +260,6 @@ export default async function StateDMVPracticeTestPage({
     offers: examOffers("dmv"),
   };
 
-  // JSON-LD: HowTo schema — targets "how to pass the [state] DMV test" queries.
-  const howToJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: `How to Pass the ${state.name} DMV Permit Test`,
-    description: `Step-by-step guide to passing the ${state.name} ${state.dmvName} written knowledge test on your first try.`,
-    totalTime: "PT2H",
-    estimatedCost: {
-      "@type": "MonetaryAmount",
-      currency: "USD",
-      value: "0",
-    },
-    supply: [
-      { "@type": "HowToSupply", name: `${landingInfo.handbookName}` },
-      { "@type": "HowToSupply", name: "Tigertest practice questions" },
-    ],
-    step: [
-      {
-        "@type": "HowToStep",
-        position: 1,
-        name: "Read the official driver's manual",
-        text: `Download and read the ${landingInfo.handbookName}. Every question on the ${state.name} permit test is drawn from this manual.`,
-        url: landingInfo.handbookUrl,
-      },
-      {
-        "@type": "HowToStep",
-        position: 2,
-        name: "Practice in training mode",
-        text: `Work through Tigertest's 200 ${state.name}-specific practice questions one at a time with instant feedback and explanations for every answer.`,
-        url: `${siteUrl}/${state.slug}-dmv-practice-test`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 3,
-        name: "Take a full timed practice test",
-        text: `Simulate the real exam with a 50-question practice test. The ${state.name} ${state.dmvName} test requires ${state.passingScore}% (${rawPassing} of ${state.writtenTestQuestions}) to pass.`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 4,
-        name: "Review every wrong answer",
-        text: "Re-read the explanation for any question you miss. Tigertest queues missed questions for spaced repetition so you study them more often.",
-      },
-      {
-        "@type": "HowToStep",
-        position: 5,
-        name: `Schedule your ${state.name} ${state.dmvName} appointment`,
-        text: `When you're consistently scoring above ${state.passingScore}% in practice, book your in-person ${state.dmvName} test. Bring required ID, proof of residency, and the application fee.`,
-      },
-    ],
-  };
-
   // JSON-LD: BreadcrumbList schema
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -305,39 +281,6 @@ export default async function StateDMVPracticeTestPage({
   };
 
   // Testimonials data (reusing existing social proof from homepage)
-  const testimonials = [
-    {
-      quote: "Used this to help me study. Passed today! Thank you :)",
-      author: "Naive_Usual1910",
-      source: "Reddit",
-    },
-    {
-      quote: "passed within seven minutes",
-      author: "vivacious-vi",
-      source: "Reddit",
-    },
-    {
-      quote: "it really helped me prepare, and I passed my exam today",
-      author: "Big-Burrito-8765",
-      source: "Reddit",
-    },
-    {
-      quote: "felt confident after just studying the previous day",
-      author: "JayjayX12",
-      source: "Reddit",
-    },
-    {
-      quote: "i passed in 3 minutes",
-      author: "Curdled_Cave",
-      source: "Reddit",
-    },
-    {
-      quote: "helped a lot",
-      author: "WorthEducational523",
-      source: "Reddit",
-    },
-  ];
-
   return (
     <div className="flex-1 bg-white dark:bg-gray-900 relative">
       <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
@@ -353,10 +296,6 @@ export default async function StateDMVPracticeTestPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
       />
 
       <div className="relative container mx-auto px-4 py-8 md:py-12 max-w-4xl">
@@ -457,7 +396,8 @@ export default async function StateDMVPracticeTestPage({
           </Card>
         </div>
 
-        {/* State-Specific Content Section */}
+        {/* The real test at a glance: one fact per row, each from the state's own figures
+            (data/states.ts, data/stateLandingData.ts), with the official manual as the source. */}
         <Card className="mb-12">
           <CardContent className="p-6 md:p-8">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
@@ -465,50 +405,33 @@ export default async function StateDMVPracticeTestPage({
               Know
             </h2>
 
+            <dl className="divide-y divide-gray-100 dark:divide-gray-800 mb-4">
+              {examFacts.map((fact) => (
+                <div key={fact.label} className="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
+                  <dt className="text-sm font-medium text-gray-500 dark:text-gray-400">{fact.label}</dt>
+                  <dd className="mt-1 sm:mt-0 sm:col-span-2 text-gray-800 dark:text-gray-100">{fact.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">
+              Source: the {landingInfo.handbookName} and the {state.name} {state.dmvName}. Rules change, so confirm them in the{" "}
+              <a
+                href={landingInfo.handbookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-brand-dark hover:text-brand-darker font-medium underline underline-offset-2"
+              >
+                official manual
+                <ExternalLink className="h-3 w-3" />
+              </a>{" "}
+              before your test.
+            </p>
+
             <div className="space-y-6">
+              {landingInfo.notableRules.length > 0 && (
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Test Format
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  The {state.name} {state.dmvName} written knowledge test
-                  consists of{" "}
-                  <strong>{state.writtenTestQuestions} multiple-choice questions</strong>{" "}
-                  covering traffic laws, road signs, safe driving practices,
-                  and {state.name}-specific regulations. You must score at
-                  least{" "}
-                  <strong>
-                    {state.passingScore}% ({rawPassing} correct answers)
-                  </strong>{" "}
-                  to pass.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Minimum Age &amp; Eligibility
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  You must be at least{" "}
-                  <strong>{permitAgeText(state.minPermitAge, "en")}</strong> to apply for
-                  a learner&apos;s permit in {state.name}. You will need to
-                  pass the written knowledge test and a vision screening before
-                  your permit is issued.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  If You Fail
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  {landingInfo.retakeInfo}
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  {state.name}-Specific Rules
+                  {state.name} Rules to Know
                 </h3>
                 <ul className="space-y-2">
                   {landingInfo.notableRules.map((rule, index) => (
@@ -519,16 +442,16 @@ export default async function StateDMVPracticeTestPage({
                   ))}
                 </ul>
               </div>
+              )}
 
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
                   Official Driver&apos;s Manual
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 mb-3">
-                  Study the{" "}
-                  <strong>{landingInfo.handbookName}</strong> to
-                  prepare for the written test. Tigertest&apos;s practice
-                  questions are based on the material in this manual.
+                  The {state.name} permit test is written from the{" "}
+                  <strong>{landingInfo.handbookName}</strong>, and so are
+                  Tigertest&apos;s {state.name} questions. Read it first.
                 </p>
                 <a
                   href={landingInfo.handbookUrl}
@@ -556,7 +479,7 @@ export default async function StateDMVPracticeTestPage({
           </CardContent>
         </Card>
 
-        {/* What's Included */}
+        {/* What the practice holds for this state: counts from the bank, topics from its own questions. */}
         <Card className="mb-12">
           <CardContent className="p-6 md:p-8">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
@@ -566,37 +489,40 @@ export default async function StateDMVPracticeTestPage({
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>200 practice questions</strong> covering all topics
-                  on the {state.dmvName} written test, including{" "}
-                  {state.name}-specific laws
+                  <strong>{DMV_FREE_COUNTS.questions} practice questions</strong>: {DMV_FREE_COUNTS.questions - stateQuestionCount} on
+                  the signs, signals and rules of the road every state tests, and{" "}
+                  {stateQuestionCount} on {state.name}&apos;s own laws
+                </span>
+              </li>
+              {stateTopics.length > 0 && (
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+                  <span className="text-gray-700 dark:text-gray-200">
+                    <strong>{state.name} law by topic</strong>: {stateTopics.map((t) => `${t.label} (${t.n})`).join(", ")}
+                  </span>
+                </li>
+              )}
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+                <span className="text-gray-700 dark:text-gray-200">
+                  <strong>{DMV_FREE_COUNTS.tests} practice tests</strong> of 50 questions
+                  each. The real {state.dmvName} test has {state.writtenTestQuestions}, so
+                  each practice test covers more ground than the real one
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>4 full practice tests</strong> with 50 questions
-                  each, simulating the real {state.dmvName} exam experience
+                  <strong>Training sets</strong> that explain every answer and
+                  bring back the questions you miss until you get them right
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Training mode</strong> with instant feedback and
-                  detailed explanations for every answer
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Progress tracking</strong> to see your pass
-                  probability increase as you study
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Mobile-friendly</strong> — study on your phone in
-                  bed, on the couch, or anywhere else
+                  <strong>Free to start</strong>: {DMV_FREE_COUNTS.freeQuestions} questions
+                  and {DMV_FREE_COUNTS.freeTests} practice tests with no account. Premium
+                  opens the rest with one payment
                 </span>
               </li>
             </ul>
@@ -606,40 +532,20 @@ export default async function StateDMVPracticeTestPage({
         {/* CTA Banner */}
         <div className="text-center bg-gradient-to-br from-brand to-brand-hover rounded-2xl p-8 md:p-12 mb-12">
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
-            Ready to Pass Your {state.name} DMV Test?
+            Ready to Practice for Your {state.name} Permit Test?
           </h2>
           <p className="text-brand-light text-lg mb-6">
-            Join thousands of {state.name} drivers who passed on their first
-            try with Tigertest
+            {DMV_FREE_COUNTS.questions} questions, {stateQuestionCount} of them on {state.name} law. Free to
+            start, no account needed.
           </p>
           <Button asChild
               size="lg"
               className="h-auto max-w-full whitespace-normal text-center text-lg px-8 py-3 sm:h-11 sm:py-6 sm:whitespace-nowrap bg-white dark:bg-gray-900 text-brand-dark hover:bg-gray-100 dark:hover:bg-gray-800 font-bold rounded-xl"
             >
             <Link href={`/dmv/dashboard?state=${state.code}`}>
-              Start Practicing Now — It&apos;s Free
+              Start Practicing Free
             </Link>
           </Button>
-        </div>
-
-        {/* Testimonials */}
-        <div className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6 text-center">
-            What Students Are Saying
-          </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {testimonials.map((t, i) => (
-              <div
-                key={i}
-                className="bg-gray-50 dark:bg-gray-950 border border-gray-200 dark:border-gray-800 rounded-xl p-5"
-              >
-                <p className="text-gray-800 dark:text-gray-100 mb-3 italic">
-                  &quot;{t.quote}&quot;
-                </p>
-                <p className="text-gray-500 dark:text-gray-400 text-sm">{t.author}</p>
-              </div>
-            ))}
-          </div>
         </div>
 
         <DmvSampleQuestions

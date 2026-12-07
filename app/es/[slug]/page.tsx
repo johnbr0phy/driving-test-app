@@ -58,7 +58,7 @@ export async function generateMetadata({
   }
 
   const title = `Examen de Práctica DMV de ${state.name} 2026 - Gratis | Tigertest`;
-  const description = `Aprueba tu examen de permiso de ${state.name} en el primer intento. ${state.writtenTestQuestions} preguntas de práctica gratuitas basadas en el manual de conducir de ${state.name}. Empieza a practicar ahora.`;
+  const description = `Practica para tu examen de permiso de ${state.name}. ${state.writtenTestQuestions} preguntas de práctica gratuitas basadas en el manual de conducir de ${state.name}. Empieza a practicar ahora.`;
   const canonicalUrl = `${siteUrl}/es/${state.slug}-examen-practica-dmv`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
 
@@ -194,7 +194,7 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
   // date does not move on every deploy.
   const lastModifiedIso = DMV_LANGUAGE_PAGES_UPDATED_AT;
 
-  // JSON-LD: WebApplication / LearningResource — mirrors the English page so
+  // JSON-LD: WebApplication / LearningResource: mirrors the English page so
   // Spanish results are equally citable in AI answers.
   const courseJsonLd = {
     "@context": "https://schema.org",
@@ -224,85 +224,6 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
     offers: examOffers("dmv"),
   };
 
-  // JSON-LD: HowTo — targets "cómo aprobar el examen del DMV de [estado]" queries.
-  const howToJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: `Cómo Aprobar el Examen de Permiso del DMV de ${state.name}`,
-    description: `Guía paso a paso para aprobar el examen escrito de conocimientos del ${state.dmvName} de ${state.name} en tu primer intento.`,
-    totalTime: "PT2H",
-    estimatedCost: {
-      "@type": "MonetaryAmount",
-      currency: "USD",
-      value: "0",
-    },
-    supply: [
-      { "@type": "HowToSupply", name: `${landingInfo.handbookName}` },
-      { "@type": "HowToSupply", name: "Preguntas de práctica de Tigertest" },
-    ],
-    step: [
-      {
-        "@type": "HowToStep",
-        position: 1,
-        name: "Lee el manual oficial del conductor",
-        text: `Descarga y lee el ${landingInfo.handbookName}. Cada pregunta del examen de permiso de ${state.name} proviene de este manual.`,
-        url: landingInfo.handbookUrl,
-      },
-      {
-        "@type": "HowToStep",
-        position: 2,
-        name: "Practica en el modo de entrenamiento",
-        text: `Repasa las 200 preguntas de práctica específicas de ${state.name} de Tigertest una por una, con retroalimentación instantánea y explicaciones para cada respuesta.`,
-        url: `${siteUrl}/es/${state.slug}-examen-practica-dmv`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 3,
-        name: "Toma un examen de práctica completo y cronometrado",
-        text: `Simula el examen real con un examen de práctica de 50 preguntas. El examen del ${state.dmvName} de ${state.name} requiere ${state.passingScore}% (${rawPassing} de ${state.writtenTestQuestions}) para aprobar.`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 4,
-        name: "Repasa cada respuesta incorrecta",
-        text: "Vuelve a leer la explicación de cualquier pregunta que falles. Tigertest pone en cola las preguntas falladas para repetición espaciada, para que las estudies con más frecuencia.",
-      },
-      {
-        "@type": "HowToStep",
-        position: 5,
-        name: `Agenda tu cita en el ${state.dmvName} de ${state.name}`,
-        text: `Cuando estés obteniendo constantemente más del ${state.passingScore}% en la práctica, reserva tu examen presencial del ${state.dmvName}. Lleva la identificación requerida, comprobante de domicilio y la tarifa de solicitud.`,
-      },
-    ],
-  };
-
-  const testimonials = [
-    {
-      quote: "Usé esto para estudiar. ¡Aprobé hoy! Gracias :)",
-      author: "Naive_Usual1910",
-    },
-    {
-      quote: "aprobé en siete minutos",
-      author: "vivacious-vi",
-    },
-    {
-      quote: "realmente me ayudó a prepararme, y aprobé mi examen hoy",
-      author: "Big-Burrito-8765",
-    },
-    {
-      quote: "me sentí seguro después de estudiar solo el día anterior",
-      author: "JayjayX12",
-    },
-    {
-      quote: "aprobé en 3 minutos",
-      author: "Curdled_Cave",
-    },
-    {
-      quote: "ayudó mucho",
-      author: "WorthEducational523",
-    },
-  ];
-
   return (
     <div className="flex-1 bg-white dark:bg-gray-900 relative">
       <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
@@ -318,10 +239,6 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
       />
 
       <div className="relative container mx-auto px-4 py-8 md:py-12 max-w-4xl">
@@ -535,14 +452,14 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Seguimiento de progreso</strong> para ver cómo aumenta
-                  tu probabilidad de aprobar mientras estudias
+                  <strong>Seguimiento de progreso</strong> para ver qué temas ya
+                  dominas y cuáles te faltan
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Compatible con móviles</strong> — estudia en tu
+                  <strong>Compatible con móviles</strong>: estudia en tu
                   teléfono en la cama, en el sofá o donde sea
                 </span>
               </li>
@@ -556,37 +473,17 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
             ¿Listo para Aprobar tu Examen del DMV de {state.name}?
           </h2>
           <p className="text-brand-light text-lg mb-6">
-            Únete a miles de conductores de {state.name} que aprobaron en su
-            primer intento con Tigertest
+            200 preguntas, 40 de ellas sobre las leyes de {state.name}. Empieza
+            gratis, sin cuenta.
           </p>
           <Button asChild
               size="lg"
               className="h-auto max-w-full whitespace-normal text-center text-lg px-8 py-3 sm:h-11 sm:py-6 sm:whitespace-nowrap bg-white dark:bg-gray-900 text-brand-dark hover:bg-gray-100 dark:hover:bg-gray-800 font-bold rounded-xl"
             >
             <Link href={`/dmv/dashboard?state=${state.code}`}>
-              Empezar a Practicar Ahora — Es Gratis
+              Empezar a Practicar Gratis
             </Link>
           </Button>
-        </div>
-
-        {/* Testimonials */}
-        <div className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6 text-center">
-            Lo Que Dicen los Estudiantes
-          </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {testimonials.map((t, i) => (
-              <div
-                key={i}
-                className="bg-gray-50 dark:bg-gray-950 border border-gray-200 dark:border-gray-800 rounded-xl p-5"
-              >
-                <p className="text-gray-800 dark:text-gray-100 mb-3 italic">
-                  &quot;{t.quote}&quot;
-                </p>
-                <p className="text-gray-500 dark:text-gray-400 text-sm">{t.author}</p>
-              </div>
-            ))}
-          </div>
         </div>
 
         {/* FAQ Section */}

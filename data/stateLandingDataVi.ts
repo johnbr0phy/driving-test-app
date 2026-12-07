@@ -13,7 +13,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
-      "Bằng lái xe của Arizona không hết hạn cho đến khi bạn 65 tuổi — một trong những thời hạn hiệu lực dài nhất ở Hoa Kỳ.",
+      "Bằng lái xe của Arizona không hết hạn cho đến khi bạn 65 tuổi.",
       "Hệ thống Giấy phép Lái xe Từng bước (Graduated Driver License) của Arizona hạn chế hành khách dưới 18 tuổi và việc lái xe ban đêm trong 6 tháng đầu.",
       "Arizona cấm sử dụng điện thoại di động cầm tay khi lái xe đối với tất cả các tài xế."
     ],
@@ -40,7 +40,6 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "Luật Joshua của Georgia yêu cầu tài xế dưới 18 tuổi hoàn thành 40 giờ lái xe có giám sát (6 giờ vào ban đêm).",
-      "Georgia chỉ yêu cầu điểm đậu là 75%, ngưỡng thấp nhất trong hầu hết các tiểu bang.",
       "Tài xế dưới 18 tuổi không được chở quá 3 hành khách dưới 21 tuổi không phải là người thân trong 6 tháng đầu."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
@@ -52,7 +51,6 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
-      "Massachusetts chỉ yêu cầu điểm đậu là 72%, thấp nhất cả nước.",
       "Tài xế dưới 18 tuổi có Bằng lái Junior (Junior Operator License, JOL) với các hạn chế về hành khách và lái xe ban đêm.",
       "Người có JOL không được lái xe trong khoảng thời gian từ 12:30 sáng đến 5:00 sáng và không được chở hành khách dưới 18 tuổi (trừ anh chị em ruột) trong 6 tháng đầu."
     ],
@@ -65,7 +63,6 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland yêu cầu trả lời đúng 22 trên 25 câu (88%), một trong những ngưỡng cao nhất cả nước.",
       "Người xin giấy phép tập lái phải ít nhất 15 tuổi 9 tháng — một yêu cầu về độ tuổi khác thường.",
       "Maryland yêu cầu 60 giờ lái xe có giám sát (10 giờ vào ban đêm) trước khi tham gia bài thi thực hành lái xe."
     ],
@@ -91,7 +88,6 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.oregon.gov/odot/dmv/pages/driverid/manual.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
-      "Oregon cấm tự bơm xăng (tài xế không được tự bơm xăng cho xe của mình ở hầu hết các khu vực).",
       "Người có giấy phép tập lái phải ghi nhận 50 giờ lái xe có giám sát (10 giờ vào ban đêm) và giữ giấy phép ít nhất 6 tháng.",
       "Người có bằng lái tạm thời dưới 18 tuổi không được chở hành khách dưới 20 tuổi trong 6 tháng đầu."
     ],
@@ -105,7 +101,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "Bài thi viết của Pennsylvania chỉ có 18 câu hỏi, ít nhất trong tất cả các tiểu bang, và yêu cầu 83% (15 câu đúng) để đậu.",
-      "Người có giấy phép tập lái phải ghi nhận 65 giờ lái xe có giám sát (10 giờ vào ban đêm, 5 giờ trong thời tiết xấu) — một trong những yêu cầu chi tiết nhất.",
+      "Người có giấy phép tập lái phải ghi nhận 65 giờ lái xe có giám sát (10 giờ vào ban đêm, 5 giờ trong thời tiết xấu).",
       "Người có bằng lái junior không được lái xe trong khoảng thời gian từ 11:00 tối đến 5:00 sáng."
     ],
     neighboringSlugs: ["new-york", "new-jersey", "delaware", "maryland", "ohio"],
@@ -118,7 +114,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "Virginia yêu cầu người có giấy phép tập lái giữ giấy phép ít nhất 9 tháng trước khi tham gia bài thi thực hành lái xe.",
-      "Virginia yêu cầu 45 giờ lái xe có giám sát (15 giờ vào ban đêm) — một trong những yêu cầu về giờ lái ban đêm cao nhất.",
+      "Virginia yêu cầu 45 giờ lái xe có giám sát (15 giờ vào ban đêm).",
       "Giấy phép tập lái của Virginia có thể được cấp khi 15 tuổi 6 tháng, và bài thi viết phải được vượt qua trước khi giấy phép được cấp."
     ],
     neighboringSlugs: ["maryland", "district-of-columbia", "west-virginia", "kentucky", "north-carolina"],

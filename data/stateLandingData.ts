@@ -43,7 +43,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://doa.alaska.gov/dmv/dlmanual/dlman.pdf",
     handbookName: "Alaska Driver Manual",
     notableRules: [
-      "Alaska allows learner's permits at age 14, one of the youngest ages in the country.",
       "Permit holders under 18 must hold the permit for at least 6 months before taking the road test.",
       "New drivers under 18 have a curfew restriction and cannot drive between 1:00 AM and 5:00 AM."
     ],
@@ -56,7 +55,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
-      "Arizona driver licenses do not expire until age 65 — one of the longest validity periods in the U.S.",
+      "Arizona driver licenses do not expire until age 65.",
       "Arizona's Graduated Driver License restricts passengers under 18 and nighttime driving for the first 6 months.",
       "Arizona prohibits handheld cell phone use while driving for all drivers."
     ],
@@ -163,7 +162,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Florida Driver's Handbook",
     notableRules: [
       "Florida requires completion of a Traffic Law and Substance Abuse Education (TLSAE) course before getting a learner's permit.",
-      "Florida's written test has 50 questions — one of the longest in the nation — and requires 80% to pass.",
       "Drivers under 18 cannot drive between 11:00 PM and 6:00 AM (or 1:00 AM to 5:00 AM with a valid work permit)."
     ],
     neighboringSlugs: ["georgia", "alabama"],
@@ -181,7 +179,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "Georgia's Joshua's Law requires drivers under 18 to complete 40 hours of supervised driving (6 hours at night).",
-      "Georgia requires a passing score of only 75%, the lowest threshold among most states.",
       "Drivers under 18 cannot carry more than 3 passengers under 21 who are not family members for the first 6 months."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
@@ -221,7 +218,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://itd.idaho.gov/drive/manuals/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
-      "Idaho requires a passing score of 85%, one of the highest thresholds in the country.",
       "Idaho allows learner's permits at 14 years and 6 months with a completed driver education course.",
       "Supervised instruction permit holders must complete driver training, including 50 hours of practice driving (10 at night)."
     ],
@@ -260,7 +256,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://iowadot.gov/mvd/driverslicense/manual",
     handbookName: "Iowa Driver's Manual",
     notableRules: [
-      "Iowa allows learner's permits at age 14, one of the youngest minimum ages in the U.S.",
       "Iowa's knowledge test has 35 questions, and you must answer 28 correctly (80%) to pass.",
       "Intermediate license holders under 18 are restricted from driving between 12:30 AM and 5:00 AM."
     ],
@@ -273,7 +268,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ksrevenue.gov/dovmanuals.html",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
-      "Kansas allows learner's permits at age 14, one of the youngest ages in the country.",
       "Restricted license holders under 16 cannot drive between 9:00 PM and 5:00 AM.",
       "Kansas requires permit holders under 16 to hold their permit for 12 months before upgrading."
     ],
@@ -314,7 +308,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Maine requires permit holders under 18 to hold their permit for at least 6 months before taking the road test.",
       "New drivers under 21 may not carry passengers under 20 (other than family) for the first 270 days.",
-      "Maine requires 70 hours of supervised driving (10 hours at night) — one of the highest in the nation."
+      "Maine requires 70 hours of supervised driving (10 hours at night)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
     onlineTestInfo: "No, the Maine knowledge test must be taken in person at a BMV office."
@@ -325,7 +319,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland requires 22 correct answers out of 25 (88%), one of the highest thresholds in the country.",
       "Permit holders must be at least 15 years and 9 months old — an unusual age requirement.",
       "Maryland requires 60 hours of supervised driving (10 at night) before taking the road test."
     ],
@@ -338,7 +331,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
-      "Massachusetts requires a passing score of only 72%, the lowest in the country.",
       "Drivers under 18 hold a Junior Operator License (JOL) with restrictions on passengers and nighttime driving.",
       "JOL holders cannot drive between 12:30 AM and 5:00 AM and cannot carry passengers under 18 (except siblings) for the first 6 months."
     ],
@@ -352,7 +344,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
       "Michigan uses a two-level graduated licensing system (Level 1 and Level 2) for drivers under 18.",
-      "Michigan's knowledge test has 50 questions, one of the longest in the nation.",
       "Level 1 (permit) holders must log 50 hours of supervised driving (10 at night) and hold the permit for at least 180 days."
     ],
     neighboringSlugs: ["ohio", "indiana", "wisconsin"],
@@ -442,7 +433,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dmv.nh.gov/driver-licensing/drivers-manuals",
     handbookName: "New Hampshire Driver's Manual",
     notableRules: [
-      "New Hampshire is the only state that does not require adult drivers to wear seat belts (though drivers under 18 must).",
+      "New Hampshire does not require adult drivers to wear seat belts, but drivers and passengers under 18 must.",
       "Permit holders must hold the permit for at least 40 days before the road test.",
       "New drivers under 18 have passenger restrictions for the first 6 months of licensure."
     ],
@@ -455,7 +446,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
-      "New Jersey has the strictest GDL program: all new drivers (including adults) must display red decals on their license plates.",
       "New Jersey's written test has 50 questions, requiring 80% to pass.",
       "GDL permit holders cannot drive between 11:01 PM and 5:00 AM and can only have 1 additional passenger."
     ],
@@ -481,8 +471,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
-      "New York's knowledge test has only 20 questions (with 4 on road signs), requiring 70% to pass — one of the shortest and lowest thresholds.",
-      "The DMV test is available in 14+ languages, more than most other states.",
+      "The New York DMV test is available in 14 or more languages.",
       "Junior license holders (under 18) have geographic and time-of-day restrictions that vary by region."
     ],
     neighboringSlugs: ["new-jersey", "pennsylvania", "connecticut", "massachusetts", "vermont"],
@@ -510,7 +499,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbook.aspx",
     handbookName: "North Carolina Driver's Handbook",
     notableRules: [
-      "North Carolina requires permit holders under 18 to hold the permit for at least 12 months — one of the longest holding periods.",
+      "North Carolina requires permit holders under 18 to hold the permit for at least 12 months.",
       "Limited provisional license holders cannot drive between 9:00 PM and 5:00 AM for the first 6 months.",
       "All permit applicants under 18 must have a parent or guardian sign the application."
     ],
@@ -523,9 +512,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dot.nd.gov/divisions/driverslicense/manuals.htm",
     handbookName: "North Dakota Non-Commercial Drivers License Manual",
     notableRules: [
-      "North Dakota allows learner's permits at age 14, one of the youngest ages in the country.",
-      "Permit holders under 16 must complete a state-approved driver education course.",
-      "North Dakota is one of the least populated states, but still requires full knowledge testing for all permit applicants."
+      "Permit holders under 16 must complete a state-approved driver education course."
     ],
     neighboringSlugs: ["montana", "south-dakota", "minnesota"],
     onlineTestInfo: "No, the North Dakota knowledge test must be taken in person at a DOT driver's license site."
@@ -536,7 +523,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.bmv.ohio.gov/dl-manuals.aspx",
     handbookName: "Ohio's Digest of Motor Vehicle Laws",
     notableRules: [
-      "Ohio requires a passing score of only 75%, one of the lowest in the nation.",
       "Temporary permit holders must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
       "Ohio has a probationary license period for drivers under 18 with nighttime and passenger restrictions."
     ],
@@ -549,7 +535,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://oklahoma.gov/dps/obtain-a-driver-license-id-card/handbooks.html",
     handbookName: "Oklahoma Driver's Manual",
     notableRules: [
-      "Oklahoma's written test has 50 questions, one of the longest in the country.",
       "Learner's permit holders must be at least 15 years and 6 months old.",
       "Intermediate license holders under 16 and a half cannot drive between 10:00 PM and 5:00 AM."
     ],
@@ -562,7 +547,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.oregon.gov/odot/dmv/pages/driverid/manual.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
-      "Oregon prohibits self-service gasoline (drivers cannot pump their own gas in most areas).",
       "Permit holders must log 50 hours of supervised driving (10 at night) and hold the permit for at least 6 months.",
       "Provisional license holders under 18 cannot carry passengers under 20 for the first 6 months."
     ],
@@ -576,7 +560,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "Pennsylvania's written test has only 18 questions, the fewest of any state, requiring 83% (15 correct) to pass.",
-      "Permit holders must log 65 hours of supervised driving (10 at night, 5 in bad weather) — one of the most detailed requirements.",
+      "Permit holders must log 65 hours of supervised driving (10 at night, 5 in bad weather).",
       "Junior license holders cannot drive between 11:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["new-york", "new-jersey", "delaware", "maryland", "ohio"],
@@ -614,8 +598,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dps.sd.gov/driver-licensing/south-dakota-driver-license-manual",
     handbookName: "South Dakota Driver License Manual",
     notableRules: [
-      "South Dakota allows instruction permits at age 14, one of the youngest in the nation.",
-      "South Dakota has relatively few GDL restrictions compared to other states.",
       "Permit holders must pass both a written and vision test before receiving their instruction permit."
     ],
     neighboringSlugs: ["north-dakota", "minnesota", "iowa", "nebraska", "wyoming", "montana"],
@@ -653,7 +635,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dld.utah.gov/driver-resources/driver-handbooks/",
     handbookName: "Utah Driver Handbook",
     notableRules: [
-      "Utah has the strictest DUI law in the U.S. with a BAC limit of 0.05%, lower than the national standard of 0.08%.",
+      "Utah sets its DUI limit at a BAC of 0.05%, lower than the 0.08% limit most states use.",
       "Utah's written test has 50 questions and requires 80% to pass.",
       "Permit holders must log 40 hours of supervised driving (10 at night) before the road test."
     ],
@@ -666,7 +648,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.vermont.gov/licenses/drivers-license/manual",
     handbookName: "Vermont Driver's Manual",
     notableRules: [
-      "Vermont requires permit holders under 18 to hold the permit for at least 12 months — one of the longest holding periods.",
+      "Vermont requires permit holders under 18 to hold the permit for at least 12 months.",
       "New drivers under 18 cannot carry passengers under 20 (other than family) during the first 6 months.",
       "Vermont's road test includes a winter driving component when conditions warrant."
     ],
@@ -680,7 +662,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "Virginia requires permit holders to hold the permit for at least 9 months before taking the road test.",
-      "Virginia requires 45 hours of supervised driving (15 at night) — one of the most night-hour requirements.",
+      "Virginia requires 45 hours of supervised driving (15 at night).",
       "Virginia's learner's permit can be obtained at 15 years and 6 months, and the written test must be passed before the permit is issued."
     ],
     neighboringSlugs: ["maryland", "district-of-columbia", "west-virginia", "kentucky", "north-carolina"],
@@ -718,7 +700,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://wisconsindot.gov/Pages/dmv/teen-driver/yr-fsrt-lcns/study-guide.aspx",
     handbookName: "Wisconsin Motorists' Handbook",
     notableRules: [
-      "Wisconsin's written test has 50 questions, one of the longest in the nation.",
       "Permit holders must hold the permit for at least 6 months and log 30 hours of supervised driving (10 at night).",
       "Probationary license holders under 18 have a midnight curfew for the first 9 months."
     ],
@@ -732,7 +713,6 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
       "Wyoming allows learner's permits at age 15 with parental consent.",
-      "Wyoming has relatively relaxed GDL restrictions compared to many other states.",
       "Permit holders must complete a state-approved driver education course or supervised driving practice."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],

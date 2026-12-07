@@ -85,3 +85,14 @@ test('state app pages load one state bank on demand, never a whole family', () =
     }
   }
 });
+
+test('a state bank module registers that state and the loader points at the states folder', () => {
+  // The loader's import() is resolved by the bundler, so load the module it names directly.
+  require('../lib/banks/states/pnc-va.ts');
+  const { getExamQuestions } = require('../lib/examData.ts');
+  const exam = EXAM_VARIANTS.find((e) => e.id === 'pnc-va');
+  const bank = getExamQuestions('pnc-va');
+  assert.equal(bank.length, exam.questionsPerTest);
+  assert.ok(bank.every((q) => q.questionId.startsWith(exam.questionIdPrefix)));
+  assert.match(readFileSync(join(root, 'lib/stateBankLoader.ts'), 'utf8'), /import\(`\.\/banks\/states\/\$\{variantId\}`\)/);
+});

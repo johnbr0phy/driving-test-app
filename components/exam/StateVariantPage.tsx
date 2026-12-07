@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ExamConfig } from "@/lib/exams";
-import { loadStateBank } from "@/lib/examBankLoader";
+import { loadStateBank } from "@/lib/stateBankLoader";
 import { useExamVariant } from "@/hooks/useExamVariant";
 import { SharedExamLoading } from "@/components/exam/useSharedExamRoute";
 import { ExamDashboard } from "@/components/exam/ExamDashboard";

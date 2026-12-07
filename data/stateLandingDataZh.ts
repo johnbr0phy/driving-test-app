@@ -27,8 +27,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
-      "纽约州的知识考试只有20道题（其中4道关于道路标志），70%即可通过，是题目最少、及格线最低的州之一。",
-      "纽约州DMV考试提供14种以上的语言，比大多数其他州都多。",
+      "纽约州DMV考试提供14种以上的语言。",
       "18岁以下的初级驾照持有人在驾驶地区和时段上有限制，具体规定因地区而异。"
     ],
     neighboringSlugs: ["new-jersey", "pennsylvania", "connecticut", "massachusetts", "vermont"],
@@ -41,7 +40,6 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
-      "新泽西州实行全美最严格的分级驾照（GDL）制度：所有新驾驶人（包括成年人）都必须在车牌上贴红色标贴。",
       "新泽西州笔试共50道题，需要达到80%才能通过。",
       "GDL临时驾照持有人不得在晚上11:01至早上5:00之间驾驶，并且只能搭载1名额外乘客。"
     ],
@@ -54,7 +52,6 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
-      "马萨诸塞州的及格分数只需72%，是全美最低的。",
       "18岁以下的驾驶人持有青少年驾照（JOL），在搭载乘客和夜间驾驶方面有限制。",
       "JOL持有人不得在凌晨12:30至早上5:00之间驾驶，并且在前6个月内不得搭载18岁以下的乘客（兄弟姐妹除外）。"
     ],
@@ -81,7 +78,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "宾夕法尼亚州笔试只有18道题，是全美各州中最少的，需要达到83%（答对15题）才能通过。",
-      "临时驾照持有人必须记录65小时有人监督的驾驶（其中10小时为夜间驾驶，5小时在恶劣天气下驾驶），这是全美最详细的要求之一。",
+      "临时驾照持有人必须记录65小时有人监督的驾驶（其中10小时为夜间驾驶，5小时在恶劣天气下驾驶）。",
       "初级驾照持有人不得在晚上11:00至早上5:00之间驾驶。"
     ],
     neighboringSlugs: ["new-york", "new-jersey", "delaware", "maryland", "ohio"],
@@ -93,7 +90,6 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "马里兰州的及格分数为85%，是全美最高的之一。",
       "临时驾照申请人必须年满15岁9个月，这是一个不常见的年龄要求。",
       "马里兰州要求在参加路考之前完成60小时有人监督的驾驶（其中10小时为夜间驾驶）。"
     ],
@@ -107,7 +103,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "弗吉尼亚州要求临时驾照持有人在参加路考前持证至少9个月。",
-      "弗吉尼亚州要求45小时有人监督的驾驶（其中15小时为夜间驾驶），是夜间驾驶时数要求最多的州之一。",
+      "弗吉尼亚州要求45小时有人监督的驾驶（其中15小时为夜间驾驶）。",
       "弗吉尼亚州的学习驾照最早可在15岁6个月时申请，并且必须先通过笔试才能领取。"
     ],
     neighboringSlugs: ["maryland", "district-of-columbia", "west-virginia", "kentucky", "north-carolina"],

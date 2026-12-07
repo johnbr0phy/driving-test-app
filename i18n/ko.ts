@@ -242,6 +242,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    flpProperty: "Types of Property Policies",
+    flpCasualty: "Types of Casualty Policies",
+    flpConcepts: "Insurance Terms & Concepts",
+    flpProvisions: "Policy Provisions & Contract Law",
+    flpCommonLaw: "Florida Law: All Lines",
+    flpPersonalLaw: "Florida Law: Personal Lines",
     sgcomgiProperty: "Property Insurance",
     sgcomgiInterruption: "Business Interruption",
     sgcomgiLiability: "Liability & Work Injury",

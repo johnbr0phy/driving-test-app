@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  flpersonal: {
+    answer:
+      "The Florida 20-44 exam is the state license exam for personal lines agents, who sell property and casualty insurance to individuals and families for noncommercial purposes. Pearson VUE gives it for the Florida Department of Financial Services. It has 100 scored questions plus 8 unscored pretest questions, a 2-hour time limit and a 70% passing score.",
+    rows: [
+      { label: "Questions", value: "100 scored, plus 8 unscored pretest" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Attempts", value: "Up to 5 in 12 months" },
+    ],
+    basedOn: "the Pearson VUE Florida Insurance Content Outlines effective January 1, 2027, and the Florida candidate handbook, checked December 2026",
+    source: { name: "Pearson VUE: Florida Insurance Content Outlines", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf" },
+  },
   sgcomgi: {
     answer:
       "ComGI (Commercial General Insurance) is the Singapore College of Insurance module that, together with BCP, makes up the Commercial General Insurance Certification, which MAS requires of people who sell, advise on or handle claims for commercial general insurance. It has 50 multiple-choice questions, a 70% pass mark and 1 hour 15 minutes, and it is a closed-book computer screen exam in English.",

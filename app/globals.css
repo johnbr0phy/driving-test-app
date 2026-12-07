@@ -9357,7 +9357,7 @@
     --brand-gradient-to: 347 40% 96%;
   }
 
-  /* Singapore ComGI theme: deep olive green, apart from the other Singapore insurance exams */
+  /* Singapore ComGI theme: soft red, apart from the other Singapore insurance exams */
   [data-theme="sgcomgi"] {
     --brand: 4 45% 52%;
     --brand-foreground: 0 0% 100%;
@@ -9369,6 +9369,20 @@
     --brand-border: 4 30% 80%;
     --brand-border-light: 4 25% 90%;
     --brand-gradient-to: 354 40% 96%;
+  }
+
+  /* Florida Personal Lines 20-44 theme: Gulf blue */
+  [data-theme="flpersonal"] {
+    --brand: 221 60% 54%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 221 40% 96%;
+    --brand-hover: 221 60% 50%;
+    --brand-dark: 221 60% 48%;
+    --brand-darker: 221 55% 45%;
+    --brand-muted: 221 30% 68%;
+    --brand-border: 221 30% 80%;
+    --brand-border-light: 221 25% 90%;
+    --brand-gradient-to: 211 40% 96%;
   }
 
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
@@ -9417,6 +9431,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="flpersonal"] {
+    --brand-light: 221 40% 13%;
+    --brand-gradient-to: 211 40% 11%;
+    --brand-border-light: 221 25% 24%;
+    --brand-border: 221 30% 34%;
+    --brand-muted: 221 30% 45%;
+    --brand-dark: 221 60% 69%;
+    --brand-darker: 221 55% 79%;
   }
 
   .dark [data-theme="sgcomgi"] {

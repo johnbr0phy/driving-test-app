@@ -20,12 +20,14 @@ flowchart TD
   FG -- pass --> W[Write questions from approved facts]
   W --> OO{Options-only gate}
   OO -- fail --> OF[Fix from the fact sheet] --> OO
-  OO -- pass --> BR{Blind review}
-  BR -- disagreements --> BF[Settle against sources] --> BR
-  BR -- pass --> I[Integrate: scaffold, checks, commit]
-  OO -- 3 rounds failed --> X[Defer: keep research]
-  FG -- 2 rounds failed --> X
-  BR -- under floor --> X
+  OO -- pass --> SC[Source check: key, stem, options, explanation] --> BR{Blind review}
+  BR -- disagreements --> BF[Settle against sources] --> RR{Re-read changed items}
+  RR -- not clean --> BF
+  RR -- clean --> I[Integrate: scaffold, checks, commit, eight at a time]
+  BR -- pass --> I
+  OO -- 3 rounds failed --> X[Defer: commit research]
+  FG -- segment short after 2 rounds --> X
+  BR -- under floor, or 3 fix rounds --> X
   I --> L[Learn: new rules]
   X --> L
 ```
@@ -42,8 +44,9 @@ every gate reach Integrate.
 | 3 | Fact gate | fresh reader (Fable) | nothing | no fact fails the level test |
 | 4 | Write | builder (Fable) | `q_<segment>.py`, the bank | `check_bank.py --require-facts` ALL PASS |
 | 5 | Options-only gate | reader, confirmer, scorer (Sonnet); fixer (Fable) | fixes only | `options_only.py score` PASS |
-| 6 | Blind review | blind reader (Fable); fixer (Fable) | fixes only | disagreements settled, agreement at or above the floor |
-| 7 | Integrate | one agent (Fable) | wiring, commits | `automerge-checks.sh` PASS, pushed |
+| 5b | Source check | two readers, half the bank each (Fable); fixer (Fable) | fixes only | every finding settled against the sources |
+| 6 | Blind review | blind reader (Fable); fixer (Fable) | fixes only | disagreements settled, the last re-read of changed items clean, agreement at or above the floor |
+| 7 | Integrate | one agent per eight exams (Fable) | wiring, commits, deferred research | `automerge-checks.sh` PASS, pushed after each group |
 | 8 | Learn | one agent (Fable) | `BUILDER.md`, this file | rules committed, run logged |
 
 ### 1. Duplicate check
@@ -75,9 +78,11 @@ when it is:
 4. One study's result.
 5. Unstable, or source-dependent with no source named.
 
-The builder replaces the cut facts. A second round reads only the facts the builder added; when
-the fix only removed facts, there is no second round. After two failed rounds, the exam is
-deferred.
+The builder drops the cut facts and adds one only where a category would fall under its count. A
+second round reads only the facts the builder added; when the fix only removed facts, there is no
+second round. In the last round the facts that still fail are dropped and the exam goes on (since
+Dec 7 2026). The exam is deferred only when `check_facts.py` then finds a category short, and the
+deferral names each failing fact and the test it failed.
 
 ### 4. Write
 The builder writes every question from an approved fact. Each source tag starts with its fact
@@ -100,6 +105,13 @@ has four parts:
 
 After three failed rounds, the exam is deferred.
 
+### 5b. Source check
+Two readers, half the bank each, read every question beside the fact sheet and `sources.md`. They
+check four things: the key states its fact exactly; the stem gives every condition the key
+depends on; no wrong option is also true; the explanation says nothing false, outdated or
+stronger than the source. For a fact that can change, they open the owner's page. The fixer
+settles each finding against the source, and changed items get an options-only re-read.
+
 ### 6. Blind review
 A blind reader answers the final bank from subject knowledge alone. The fixer then works through
 the results:
@@ -108,15 +120,26 @@ the results:
   ambiguous item single-answer. Keep a key the source confirms: a reader who does not know a
   specific rule is not a reason to change it.
 - **Rereads:** rewrite in plain words, same fact and key.
-- **Changed items:** run one more options-only read and one more blind read on those items only.
-  A confirmed giveaway or a new disagreement gets one more fix.
+- **Changed items:** a fresh options-only read and a fresh blind read on those items only. A
+  confirmed giveaway or a new disagreement gets another fix and another re-read. The exam passes
+  only when a re-read comes back clean; after three fix rounds it is deferred.
+- **A reader that wrote no complete answers file** is run once more. A score from a missing or
+  half-written file is not a review.
 
-If agreement is under the floor, the exam is deferred.
+If agreement on the first full read is under the floor, the exam is deferred.
 
 ### 7. Integrate
-One agent scaffolds each passed exam, records its review, and commits it alone. It rebuilds the
-generated files and runs `scripts/automerge-checks.sh`, then pushes. No landing screenshots: the
-try card replaces them.
+Exams are wired eight at a time. One agent scaffolds each passed exam in its group, records its
+review, and commits it alone. It rebuilds the generated files, runs
+`scripts/automerge-checks.sh` and pushes, then the next group starts, so a run that is stopped
+keeps every finished group. No landing screenshots: the try card replaces them. The scaffolder
+takes the nearest free theme colour when the spec's is taken. A build never edits
+`lib/testSearch.ts`. A last step commits `tools/next100/<id>/` for every deferred exam, with a
+`DEFERRED.md` saying why.
+
+The PR is opened by the coordinator only after the Learn step has returned, always against main.
+Nothing is pushed to a branch whose PR is already merged, and no build branch is stacked on
+another build branch.
 
 ### 8. Learn
 One agent reads every fault the gates caught. A fault that came up in two or more exams, or that
@@ -132,11 +155,12 @@ It adds one line to the run log at the end of this file.
 | Gate | Pass | Rounds before deferral | Where it is set |
 |---|---|---|---|
 | Fact sheet format | `check_facts.py` PASS | builder fixes | `check_facts.py` |
-| Fact level | no fact fails the level test | 2 | `GATE.factRounds` |
+| Fact level | no fact fails the level test; the last round drops what still fails | 2, then deferred only if a category is short | `GATE.factRounds` |
 | Bank checks | `check_bank.py --require-facts` ALL PASS | builder fixes | `check_bank.py` |
 | Options-only overall | at or under the live-bank ceiling (82%); aim for 75% or lower | 3 | `tools/options_only.py` |
 | Confirmed surface cues | at most 3% of items | (same rounds) | `tools/options_only.py` |
-| Blind agreement | at or above 0.90, every disagreement settled against sources | 1 fix, then re-read if items changed fact | `GATE.blindFloor` |
+| Source check | every finding settled against the sources | 1 fix, then an options-only re-read of changed items | the Source check step |
+| Blind agreement | at or above 0.90 on the first full read, every disagreement settled against sources | fix and re-read changed items until clean, at most 3 | `GATE.blindFloor`, `GATE.blindFixRounds` |
 | Site checks | `automerge-checks.sh` PASS | integration fixes | `scripts/automerge-checks.sh` |
 
 The reviewer models set the scale. The 82% ceiling was calibrated on Sonnet options-only
@@ -167,6 +191,17 @@ was deferred. Each row is a failure from that run and the step that now prevents
 | A retired exam reached research | az204 (retired by Microsoft on 2026-07-31) cost one research run | The duplicate step searches for a retirement notice first |
 | A bank passed every gate but missed most of the subject | fnp: no asthma, COPD, pneumonia or UTI question, 25 on knees and hips; the blueprint lists tasks, and sources that would not open were dropped | `topics.json` with questions per topic and a minimum share of cases, enforced by `check_facts.py` |
 | Re-checks re-read the whole bank | one changed fact would have cost two full 200-item reads | Post-fix re-checks read only the changed items |
+| Whole exams deferred over a few facts | nine deferrals on Dec 6 2026 over 1 to 4 replacement facts each | The last fact-gate round drops the facts and goes on; only a short category defers |
+| Deferred research was lost | aucapstone, nzewrb, ieelect2, cswip (#1170) | A step commits `tools/next100/<id>/` and a `DEFERRED.md` for every deferred exam |
+| Nobody read keys and explanations against the sources | 59 issues in the Dec 1 batch, one a wrong key (#1124); about 20 false or outdated lines in awssap (#1167) | Source check on every exam (step 5b) |
+| The last fix was never read | #1163 and #1164 shipped final edits unread and claimed re-checks | Fix and re-read loop until a read is clean (step 6) |
+| A reader wrote no answers | uksiaguard: 59 "disagreements" from a missing file (#1122) | The scorer checks the answers file is complete; one rerun |
+| Too easy for the exam's tier | awssap: Associate-level recall in a Professional exam (#1163, #1167) | Level test point 3 cuts facts from the tier below; `caseShareMin` for professional exams |
+| PR opened or merged before the run ended | #1146 merged with 26 commits still to come (#1148, #1149); #1147 targeted a merged branch (#1150) | The coordinator opens the PR after Learn, against main; never push to a merged branch |
+| Theme colour clashes fixed by hand | #1122, #1124, #1138, #1146, #1164 | The scaffolder takes the nearest free colour |
+| A build changed search ranking | #1132 edited `lib/testSearch.ts`, #1133 reverted it | Integration rule: only the exam's own aliases |
+| A test with no keyed answers was picked | postal474 | The duplicate step and the builder drop it |
+| Model names in commits and PR text | 76 commit trailers since Nov 29 | Integration and Learn prompts ban them; the coordinator writes the PR without them |
 
 ## Running it by hand
 
@@ -219,21 +254,24 @@ Check this against the first run's numbers and record them in the run log.
 - Two independent options-only readers per round, counting only items both get right. This
   would cut noise further than the confirm step alone. Try it if confirmed cues still vary a lot
   between rounds.
-- Fact gate round 2 should drop the facts that still fail and go on when no segment is short,
-  instead of deferring the exam. On Dec 6 2026 four exams (parapro, cda, ftcegk, sgbcp) were
-  deferred over 1 to 4 replacement facts each, with their research already done. Only a short
-  segment should defer. The deferral should also record each failing fact and the test it
-  fails (today it records only "fact sheet"), so the Learn step can write a specific rule.
-  Second time on Dec 6 2026: aucapstone, nzewrb, ieelect2 and cswip were deferred over 2 to 4
-  facts each, again with no record of which facts. Eight deferrals in two runs came from this
-  one step; it is the most costly open change.
+- A sample gate before the full sheet: the builder writes about 5 facts per category, a fresh
+  reader applies the level test, and only then does the builder write the rest. If most of a
+  category's sample fails, the builder changes source or the exam is deferred there. On Dec 6 2026
+  cosmoinstructor had 52 facts cut in round 1, six segments short, and was deferred in round 2
+  with two segments (ROM, COM) still short, after a full research run.
+- The workflow cannot see which model an agent really ran on. When the builder allowance runs
+  out the coordinator must stop starting builds and ask John, not fall back quietly (Dec 3 to 6
+  2026: four runs went on with another model).
+- `reviews.json` entries are written with `pr: null`; the coordinator fills the number in after
+  opening the PR. A script should do it.
+- The production build is checked by the GitHub Actions release build, not a Vercel preview
+  (previews are skipped since Nov 2026). Nothing checks it before merge.
 - Record the review models per exam in a local, uncommitted log. The repo bans model names in
   pushed files.
 
-- Clinical exams: add the source review used for the fnp rebuild (one reviewer per 50 questions
-  opens each cited source and asks whether a second option is defensible) as a workflow step.
-- Before the integrate step, a reader should read the whole bank and say what the exam covers
-  that the bank does not. No gate does that for exams without a `topics.json`.
+- Clinical exams: the source check (step 5b) reads against the fact sheet and opens a source only
+  for facts that change or look doubtful. The fnp rebuild used one reviewer per 50 questions who
+  opened every cited source; add that depth for clinical exams if the lighter check misses keys.
 
 ## Run log
 
@@ -244,3 +282,5 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-06 | parapro, cda, fnp, ftcegk, ukaat3, faaamp, sgbcp | 3 (fnp, ukaat3, faaamp) | parapro, cda, ftcegk, sgbcp (fact gate, 1 to 4 replacement facts still failing after 2 rounds) | Common-sense facts (plain arithmetic, names that give the meaning away, compliant answers); in questions, a second defensible answer (near-miss ranges, near-identical options). Options-only 49 to 63%, blind 0.99+. |
 | 2026-12-06 | fnp (rebuilt before merge) | 1 | none | The first bank passed the gates with large topic gaps and recall stems. Rebuilt from a topic plan in four parts of 50. Options-only 62%, blind 200/200; a clinical review opened the source of every key and found no wrong key and five items to tighten. |
 | 2026-12-06 | aucapstone, nzewrb, ieelect2, cswip, uk2391 | 1 (uk2391) | aucapstone, nzewrb, ieelect2, cswip (fact gate, 2 to 4 facts still failing after 2 rounds; failing facts not recorded) | Fact gate deferrals again. uk2391 cuts: common-sense compliant answers, document history, one incident or one article's data; in questions, no source named where guidance varies, stems needing a reread. Options-only 53%, blind 0.965. |
+| 2026-12-06 | cosmoinstructor, sgbcp, accama, carssteam (never pushed; rescued on Dec 7) | 2 (accama, carssteam) | cosmoinstructor (6 replacement facts, two segments short), sgbcp (1 replacement fact, no segment short) | Common-sense facts again (names and orders that give the answer away), then one source's rule stated as universal. Options-only 42% (accama) and 54% (carssteam). In questions, stems that needed a second read. |
+| 2026-12-07 | pipeline change, no build | | | Review of every build PR since Nov 30: fact gate drops instead of deferring, source check for every exam, fix and re-read loop, complete-answers check, grouped integration, deferred research committed, free theme colour, up to 64 exams a run. |

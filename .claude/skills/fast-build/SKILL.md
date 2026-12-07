@@ -24,7 +24,8 @@ What is different:
   quiet output, per category while writing.
 - Models follow `/build-tests` (John, 2026-11-27): builders, fixers, integration and the blind
   reviewer run on Fable; the options-only reviewer, scorer and confirm step on Sonnet. No agent
-  runs with its model unset. If the Fable allowance runs out, stop starting builds and tell John.
+  runs with its model unset. If the Fable allowance runs out, stop starting builds and tell John;
+  another builder model is used only when John says so, passed as `buildModel`.
 - Same review method: fresh reviewers, keyless files, same scoring and confirm step.
 - The scaffolder refuses a spec whose dashboard has fewer than eight steps (sets plus 4 tests).
 - `tools/fastbuild/scaffold.ts` writes all wiring from the spec (about 30 files: config,
@@ -35,16 +36,27 @@ What is different:
 
 1. **Picks.** Same as `/build-tests` step 1: ids from John, or the ranking where the key exists.
    Run `npx tsx scripts/check-duplicates.ts <ids>` first and drop every id it does not clear
-   (the workflow runs the same check again before any builder starts). At most 16.
+   (the workflow runs the same check again before any builder starts). At most 64 a run (16 until
+   Dec 7 2026); the runtime runs about ten agents at once and queues the rest.
 2. **Branch.** `git fetch origin` and branch from `origin/main` as `claude/fast-build-<date>`
    (or the session's assigned branch).
 3. **Workflow.** Run the saved workflow `fast-build-tests` with
-   `args: {ids: [...], branch: "<branch>", repo: "<checkout path>"}`. Per exam: research and
-   fact sheet, fact gate, write, options-only gate, blind review. Then one integration agent
-   wires only the exams that passed every gate (no screenshots: the try card replaces them),
-   and a Learn step turns new kinds of fault into rules. A deferred exam keeps its research.
-4. **PR.** As `/build-tests` step 4: one PR "N new tests: A, B, C" with the same table, the review
-   findings, what is not modelled, failed ids with reasons. New tests wait for John.
+   `args: {ids: [...], branch: "<branch>", repo: "<checkout path>", prebuilt: [...]}`. Per exam:
+   research and fact sheet, fact gate, write, options-only gate, source check, blind review with
+   a fix and re-read loop. Then integration agents wire only the exams that passed every gate,
+   eight at a time with a push after each group (no screenshots: the try card replaces them), a
+   step commits the research of every deferred exam, and a Learn step turns new kinds of fault
+   into rules. `prebuilt` lists exams that passed every gate in an earlier run and only need
+   wiring. The checkout must be a worktree under the home folder, never /tmp (a wiped /tmp
+   worktree lost a whole run on Oct 31 2026).
+4. **PR.** Only after the workflow has returned (Learn included): one PR against main, "N new
+   tests: A, B, C", with the same table as `/build-tests` step 4, the review findings, what is not
+   modelled, failed ids with reasons. Take the review numbers from the workflow's result, never
+   from memory, and claim no re-check the result does not show. No model names in the PR text.
+   Then write the PR number into the run's `tools/queue/reviews.json` entries. New tests wait for
+   John. Never push to a branch whose PR is merged, never open a second PR for the same branch,
+   and never stack a build branch on another build branch (Dec 4 to 6 2026: #1146 merged with 26
+   commits still to come, #1147 targeted a merged branch, #1163 merged mid-work).
 5. **Sheet and report.** As `/build-tests` steps 5 and 6.
 
 Without the Workflow tool, do the same by hand, in the same order and with the same models: for

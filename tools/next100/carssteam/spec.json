@@ -1,0 +1,260 @@
+{
+  "id": "carssteam",
+  "stateCode": "CASFP",
+  "idBase": "auto",
+  "slug": "/red-seal-steamfitter",
+  "landingPath": "/red-seal-steamfitter-pipefitter-practice-test",
+  "bankFile": "data/red-seal-steamfitter-questions.json",
+  "sourcesDir": "tools/next100/carssteam",
+  "name": "Red Seal Steamfitter/Pipefitter Practice Test",
+  "shortName": "Red Seal Steamfitter",
+  "examLabel": "Red Seal Steamfitter/Pipefitter exam",
+  "fullName": "Red Seal Steamfitter/Pipefitter interprovincial exam (307A in Ontario)",
+  "questionIdPrefix": "CASFP-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "blueprintComment": "Red Seal exam information for Steamfitter/Pipefitter (red-seal.ca, task numbering of the 2022 RSOS; checked 2026-12-06): 130 four-option questions, 70% to pass, four hours. Major Work Activities A 16, B 29, C 15, D 24, E 27, F 8, G 11. Scaled to 50 by largest remainder: A 6, B 11, C 6, D 9, E 11, F 3, G 4. Task E-21 (fire protection) is not common core and has no questions.",
+  "categories": [
+    {
+      "key": "carssteamCommon",
+      "label": "Safety, Tools & Job Planning",
+      "perTest": 6,
+      "segment": "COM"
+    },
+    {
+      "key": "carssteamPiping",
+      "label": "Fabrication, Piping & Valves",
+      "perTest": 11,
+      "segment": "FAB"
+    },
+    {
+      "key": "carssteamRigging",
+      "label": "Rigging & Lifting",
+      "perTest": 6,
+      "segment": "RIG"
+    },
+    {
+      "key": "carssteamSteam",
+      "label": "Steam & Condensate Systems",
+      "perTest": 9,
+      "segment": "STM"
+    },
+    {
+      "key": "carssteamProcess",
+      "label": "Heating, Cooling & Process Piping",
+      "perTest": 11,
+      "segment": "SYS"
+    },
+    {
+      "key": "carssteamRenewable",
+      "label": "Renewable Energy & Heat Recovery",
+      "perTest": 3,
+      "segment": "REN"
+    },
+    {
+      "key": "carssteamCommission",
+      "label": "Commissioning & Start-Up",
+      "perTest": 4,
+      "segment": "CMS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Safety, Tools & Commissioning",
+      "categories": [
+        "carssteamCommon",
+        "carssteamCommission"
+      ]
+    },
+    {
+      "name": "Fabrication, Piping & Valves",
+      "categories": [
+        "carssteamPiping"
+      ]
+    },
+    {
+      "name": "Rigging, Renewables & Heat Recovery",
+      "categories": [
+        "carssteamRigging",
+        "carssteamRenewable"
+      ]
+    },
+    {
+      "name": "Steam & Condensate Systems",
+      "categories": [
+        "carssteamSteam"
+      ]
+    },
+    {
+      "name": "Heating, Cooling & Process Piping",
+      "categories": [
+        "carssteamProcess"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Red Seal Steamfitter progress and track every question you miss",
+    "trainingSub": "Five sets that follow the Red Seal Occupational Standard for Steamfitter/Pipefitter, from safety, fabrication and rigging to steam, hydronic and process piping. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Red Seal exam's proportions, 70% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Safety, Tools & Commissioning.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Red Seal exam."
+    ],
+    "sourceLine": "Based on the Red Seal exam breakdown and Occupational Standard for Steamfitter/Pipefitter. Original questions; project specifications, codes and provincial rules vary."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 104,
+    "saturation": 80,
+    "lightness": 12,
+    "comment": "Red Seal Steamfitter/Pipefitter theme (Canada): deep boiler-room green"
+  },
+  "mascot": "caplumb",
+  "catalog": {
+    "blurb": "Practice for the Red Seal Steamfitter/Pipefitter exam (307A): pipe fabrication and offsets, valves and heat tracing, rigging and lifting, low and high pressure steam, condensate and traps, hydronic, process, medical gas and compressed air piping, heat recovery and commissioning, weighted like the real 130-question exam with its 70% pass mark.",
+    "org": "Red Seal interprovincial exam · Occupational Standard for Steamfitter/Pipefitter",
+    "group": "Canada trades and workplace certificates",
+    "aliases": "red seal steamfitter pipefitter 307a steam fitter pipe fitter steamfitter pipefitter exam steamfitter ip exam pipefitting journeyperson interprovincial certificate of qualification canada tuyauteur monteur de tuyaux a vapeur",
+    "searchCases": [
+      [
+        "steamfitter",
+        "CA"
+      ],
+      [
+        "red seal pipefitter",
+        "CA"
+      ],
+      [
+        "307a",
+        "CA"
+      ]
+    ],
+    "related": [
+      "caplumb",
+      "caweld",
+      "carsrefrig"
+    ]
+  },
+  "teacherLed": "a steamfitter/pipefitter apprenticeship program",
+  "facts": {
+    "answer": "The Red Seal Steamfitter/Pipefitter exam is the interprovincial exam for the trade in Canada (Steamfitter, trade code 307A, in Ontario). It has 130 multiple-choice questions with four options each, a pass mark of 70%, and four hours to write it.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "130 multiple choice, 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "4 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      }
+    ],
+    "basedOn": "the Red Seal exam information page for Steamfitter/Pipefitter and the Red Seal Exam Preparation Guide, checked December 2026",
+    "source": {
+      "name": "Red Seal: Steamfitter/Pipefitter exam information",
+      "url": "https://red-seal.ca/eng/trades/steamfitpipefit/exam-information.shtml"
+    }
+  },
+  "landing": {
+    "title": "Free Red Seal Steamfitter/Pipefitter Practice Test 2026 - 307A Prep",
+    "metaDescription": "Red Seal Steamfitter/Pipefitter practice: 200 original questions on fabrication, rigging, steam, hydronic and process piping, with explanations. Start free.",
+    "description": "Practice for the Red Seal Steamfitter/Pipefitter interprovincial exam (Steamfitter, 307A, in Ontario): 200 original questions across the seven Major Work Activities of the Red Seal Occupational Standard, from fabrication, offsets, valves and rigging to steam and condensate, hydronic, process, medical gas and compressed air piping, heat recovery and commissioning. Four 50-question tests in the real exam's proportions with the 70% pass mark and an explanation on every question.",
+    "keywords": "Red Seal steamfitter practice test, Red Seal pipefitter practice exam, 307A practice test, steamfitter pipefitter exam questions, steamfitter certificate of qualification, steamfitter IP exam 2026, pipefitter exam Canada",
+    "currency": "CAD",
+    "subtitle": "200 Steamfitter/Pipefitter questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Red Seal Steamfitter/Pipefitter practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like the Red Seal exam breakdown",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Safety, Tools & Commissioning to Heating, Cooling & Process Piping. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Red Seal exam breakdown, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Red Seal Exam Breakdown",
+    "blueprintIntro": "Red Seal publishes how many of the 130 questions come from each of the seven Major Work Activities in the Occupational Standard for Steamfitter/Pipefitter, and the practice tests here keep that split in 50 questions. Layout, fabrication and piping installation carries the most questions, followed by heating, cooling and process piping and then steam and condensate.",
+    "contentAreas": [
+      {
+        "name": "A. Common Occupational Skills",
+        "weight": "16 of 130"
+      },
+      {
+        "name": "B. Layout, Fabrication & Piping Installation",
+        "weight": "29 of 130"
+      },
+      {
+        "name": "C. Rigging, Hoisting, Lifting & Positioning",
+        "weight": "15 of 130"
+      },
+      {
+        "name": "D. Low & High Pressure Steam & Condensate",
+        "weight": "24 of 130"
+      },
+      {
+        "name": "E. Heating, Cooling & Process Piping",
+        "weight": "27 of 130"
+      },
+      {
+        "name": "F. Renewable Energy Systems",
+        "weight": "8 of 130"
+      },
+      {
+        "name": "G. Commissioning, Start-Up & Turnover",
+        "weight": "11 of 130"
+      }
+    ],
+    "studyHeading": "How to Pass the Red Seal Steamfitter Exam",
+    "studyTips": [
+      {
+        "title": "Make offset math automatic",
+        "body": "Practise simple and rolling offsets, fitting allowances and cut lengths until you can set them up without notes. Formulas are supplied if the exam needs them, but you still have to know which one fits the drawing in front of you."
+      },
+      {
+        "title": "Trace the steam and the condensate",
+        "body": "Steam and condensate is 24 of the 130 questions. Follow the steam from the boiler to the load and the condensate back again, and know what each trap type does, where it belongs and how it fails."
+      },
+      {
+        "title": "Know your sling angles",
+        "body": "Rigging is 15 questions. Learn how sling tension climbs as the angle from horizontal drops, how clips, shackles and eyebolts are fitted, and what takes a sling or a rope out of service."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Red Seal Steamfitter/Pipefitter Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the Red Seal Steamfitter/Pipefitter exam?",
+        "a": "You need 70 percent. The exam has 130 multiple-choice questions, each with four options and one correct answer, and the Red Seal Exam Preparation Guide gives four hours to write it. A calculator is provided if you need one, and you cannot bring your own."
+      },
+      {
+        "q": "What does the Red Seal Steamfitter/Pipefitter exam cover?",
+        "a": "Red Seal's breakdown spreads the 130 questions over seven Major Work Activities: layout, fabrication and piping installation 29, heating, cooling and process piping systems 27, low and high pressure steam and condensate systems 24, common occupational skills 16, rigging, hoisting, lifting and positioning 15, commissioning, start-up and turnover 11, and renewable energy systems 8. Fire protection is in the standard but has no questions because it is not common core. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "What kinds of questions are on the exam?",
+        "a": "All of them are multiple choice. Red Seal says 35 to 45% test knowledge and recall, 45 to 55% test procedures and how you apply them, and fewer than 10% are critical thinking questions."
+      },
+      {
+        "q": "Is 307A the same as the Red Seal exam?",
+        "a": "307A is the Ontario trade code for Steamfitter, Ontario's name for the trade, and the trade is compulsory there. Most other provinces and territories call it Steamfitter/Pipefitter or a close variant. The trade is part of the Interprovincial Red Seal Program. Eligibility, booking, fees and retake rules are set by each province or territory, so check with yours before you apply."
+      },
+      {
+        "q": "Are these the real Red Seal exam questions?",
+        "a": "No. Every question here is written by Tigertest from the published exam breakdown, the Red Seal Occupational Standard for Steamfitter/Pipefitter and public technical sources, so it covers the same tasks without copying the exam. Tigertest is not affiliated with the Red Seal Program. Codes and project specifications differ, so follow the ones that apply to your job."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your Red Seal?",
+    "ctaText": "Start for free. No account required. 200 questions across all seven Major Work Activities.",
+    "teachClass": "a steamfitter/pipefitter apprenticeship class",
+    "teachWhat": "work activities"
+  }
+}

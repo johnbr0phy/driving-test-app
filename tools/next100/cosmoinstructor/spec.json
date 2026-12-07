@@ -1,0 +1,281 @@
+{
+  "id": "cosmoinstructor",
+  "stateCode": "NICINST",
+  "idBase": "auto",
+  "slug": "/cosmetology-instructor",
+  "landingPath": "/cosmetology-instructor-practice-test",
+  "bankFile": "data/cosmetology-instructor-questions.json",
+  "sourcesDir": "tools/next100/cosmoinstructor",
+  "name": "Cosmetology Instructor Practice Test",
+  "shortName": "Cosmetology Instructor",
+  "examLabel": "NIC Instructor theory exam",
+  "fullName": "NIC National Instructor Theory Examination for cosmetology instructors",
+  "questionIdPrefix": "NICINST-",
+  "icon": "scissors",
+  "passPct": 75,
+  "blueprintComment": "NIC National Instructor Theory bulletin, effective December 1, 2024, revised January 1, 2026 (checked 2026-12-06): 85 items, 75 scored, 90 minutes. Instructional Planning 33%, Instructional Methods 33%, Theory and Practical Classroom 34%. Scaled to 50 by largest remainder: 17, 16, 17 (the tied half goes to the first domain). NIC gives no weights inside a domain, so the split into its lettered subtopics is Tigertest's: planning 6, 4, 3, 4; methods 5, 3, 3 (communication with time management), 5; classroom 5, 6, 6. NIC publishes no pass mark; each state sets it and 75 is used here.",
+  "categories": [
+    {
+      "key": "insPlan",
+      "label": "Lesson Plans & Outcomes",
+      "perTest": 6,
+      "segment": "PLN"
+    },
+    {
+      "key": "insLearners",
+      "label": "Learning Types & Needs",
+      "perTest": 4,
+      "segment": "LRN"
+    },
+    {
+      "key": "insMaterials",
+      "label": "Instructional Materials",
+      "perTest": 3,
+      "segment": "MAT"
+    },
+    {
+      "key": "insAssessPlan",
+      "label": "Choosing Assessments",
+      "perTest": 4,
+      "segment": "APP"
+    },
+    {
+      "key": "insMethods",
+      "label": "Teaching Methods",
+      "perTest": 5,
+      "segment": "MTH"
+    },
+    {
+      "key": "insObstacles",
+      "label": "Obstacles to Learning",
+      "perTest": 3,
+      "segment": "OBS"
+    },
+    {
+      "key": "insCommunicate",
+      "label": "Communication & Time Management",
+      "perTest": 3,
+      "segment": "COM"
+    },
+    {
+      "key": "insAssess",
+      "label": "Testing & Grading",
+      "perTest": 5,
+      "segment": "ASM"
+    },
+    {
+      "key": "insRoom",
+      "label": "Classroom Setup & Supplies",
+      "perTest": 5,
+      "segment": "ROM"
+    },
+    {
+      "key": "insProfessional",
+      "label": "Professional Responsibilities",
+      "perTest": 6,
+      "segment": "PRO"
+    },
+    {
+      "key": "insSafety",
+      "label": "Safety & Infection Control",
+      "perTest": 6,
+      "segment": "SAF"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Lesson Planning & Materials",
+      "categories": [
+        "insPlan",
+        "insMaterials"
+      ]
+    },
+    {
+      "name": "Learners, Obstacles & Communication",
+      "categories": [
+        "insLearners",
+        "insObstacles",
+        "insCommunicate"
+      ]
+    },
+    {
+      "name": "Teaching Methods & Classroom Setup",
+      "categories": [
+        "insMethods",
+        "insRoom"
+      ]
+    },
+    {
+      "name": "Assessment & Grading",
+      "categories": [
+        "insAssessPlan",
+        "insAssess"
+      ]
+    },
+    {
+      "name": "Professional Duties & Safety",
+      "categories": [
+        "insProfessional",
+        "insSafety"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your cosmetology instructor progress and track every question you miss",
+    "trainingSub": "Five sets that cover the three domains of the NIC Instructor theory outline, from lesson plans and teaching methods to testing, student records and classroom safety. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the NIC outline's proportions, 75% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Lesson Planning & Materials.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your instructor theory exam."
+    ],
+    "sourceLine": "Based on the NIC National Instructor Theory content outline and public instructor-training, OSHA, EPA and U.S. Department of Education documents. Original questions; state rules vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 319,
+    "saturation": 46,
+    "lightness": 10,
+    "comment": "NIC Cosmetology Instructor theme (US): near-black plum, the dark end of the cosmetology pink"
+  },
+  "mascot": "cosmetology",
+  "catalog": {
+    "blurb": "Practice for the NIC Instructor theory exam that many states use to license cosmetology instructors: lesson plans and objectives, learning types, teaching methods, questioning, testing and grading, classroom setup, student records and safety, weighted like the three domains of the NIC outline.",
+    "org": "NIC · National Instructor Theory Examination",
+    "group": "Workplace & job certifications",
+    "aliases": "cosmetology instructor nic instructor cosmetology teacher beauty school instructor beauty instructor cosmetology educator esthetics instructor nail instructor barber instructor state board instructor exam instructor theory exam nic instructor theory cosmetology instructor license milady professional educator",
+    "searchCases": [
+      [
+        "cosmetology instructor",
+        "US"
+      ],
+      [
+        "nic instructor",
+        "US"
+      ],
+      [
+        "beauty school instructor",
+        "US"
+      ],
+      [
+        "cosmetology teacher",
+        "US"
+      ]
+    ],
+    "related": [
+      "cosmetology",
+      "esthetician",
+      "nailtech",
+      "barber"
+    ]
+  },
+  "teacherLed": "a cosmetology instructor training program",
+  "facts": {
+    "answer": "The NIC National Instructor Theory Examination is the written exam many state boards use to license cosmetology instructors. NIC's national bulletin lists 85 multiple-choice questions, of which 75 count toward the score, and 90 minutes. Each state board sets its own pass mark.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "85 multiple choice, 75 scored"
+      },
+      {
+        "label": "Time",
+        "value": "90 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Set by each state (75% in Kansas)"
+      }
+    ],
+    "basedOn": "the NIC National Instructor Theory bulletin effective December 1, 2024, and Kansas regulation 69-1-4, checked December 2026",
+    "source": {
+      "name": "NIC National Instructor Theory Examination bulletin",
+      "url": "https://prov-testing.github.io/nic_cib/instructor_national_theory_english.html"
+    }
+  },
+  "landing": {
+    "title": "Free Cosmetology Instructor Practice Test 2026 - NIC Theory Exam Prep",
+    "metaDescription": "NIC Instructor theory practice: 200 original questions on lesson plans, teaching methods, testing, classroom setup, student records and safety. Start free.",
+    "description": "Practice for the NIC National Instructor Theory Examination, the written exam many states use to license cosmetology instructors: 200 original questions on lesson planning and objectives, learning types, instructional materials, teaching methods, communication, testing and grading, classroom setup, professional responsibilities, safety and infection control. Four 50-question tests in the NIC outline's proportions with an explanation on every question.",
+    "keywords": "cosmetology instructor practice test, NIC instructor theory exam, cosmetology instructor exam questions, beauty school instructor test, cosmetology teacher exam, instructor state board practice test, NIC instructor practice test 2026",
+    "currency": "USD",
+    "subtitle": "200 instructor theory questions weighted like the NIC content outline. Free to start, no account needed.",
+    "featureList": [
+      "200 NIC Instructor theory practice questions",
+      "4 practice tests of 50 questions with a 75% pass mark",
+      "Tests weighted like the NIC content outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Lesson Planning & Materials to Professional Duties & Safety. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the NIC Instructor theory outline, with a 75% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NIC Instructor Theory Outline",
+    "blueprintIntro": "NIC splits the Instructor theory exam almost evenly across three domains, and the practice tests here keep that split in 50 questions. The exam is about teaching: planning lessons, delivering them, testing students and running a safe classroom, not hair, skin or nail technique.",
+    "contentAreas": [
+      {
+        "name": "Instructional Planning",
+        "weight": "33%"
+      },
+      {
+        "name": "Instructional Methods",
+        "weight": "33%"
+      },
+      {
+        "name": "Theory and Practical Classroom",
+        "weight": "34%"
+      }
+    ],
+    "studyHeading": "How to Pass the Cosmetology Instructor Theory Exam",
+    "studyTips": [
+      {
+        "title": "Think like a teacher, not a stylist",
+        "body": "You already know the services. This exam asks how you would teach them, so for each topic ask what the objective is, which method fits it, and how you would know that students learned it."
+      },
+      {
+        "title": "Learn the parts of a lesson plan",
+        "body": "Know what belongs in the introduction, body and conclusion, and how to tell the condition from the criterion in an objective. Practice turning a vague goal into an outcome that you could watch and measure."
+      },
+      {
+        "title": "Know your tests and scores",
+        "body": "Choosing and grading assessments runs through two of the three domains. Be clear on validity and reliability, formative and summative tests, checklists and rubrics, and the strengths of each type of test question."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 85% or better on all four practice tests before you book, so you have room to spare whatever mark your state sets. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Cosmetology Instructor Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the NIC Instructor theory exam?",
+        "a": "NIC's national bulletin lists 85 multiple-choice questions and 90 minutes. Of the 85, 75 count toward your score. Some states use their own edition: New Jersey's teacher theory bulletin, effective December 1, 2026, lists 90 questions, 80 of them scored, and 120 minutes. Check the bulletin for your state before you book."
+      },
+      {
+        "q": "What score do I need to pass the cosmetology instructor exam?",
+        "a": "NIC's bulletin does not give a pass mark. Each state board sets its own. Kansas, for example, requires at least 75 percent on the written instructor exam. The practice tests here use 75%, so confirm the mark with your own board."
+      },
+      {
+        "q": "What does the Instructor theory exam cover?",
+        "a": "Three domains: Instructional Planning (33%), Instructional Methods (33%) and Theory and Practical Classroom (34%). Planning covers lesson plans, outcomes, learning types, materials and the choice of assessment. Methods covers lecture, demonstration, group learning, obstacles to learning, communication, time management and grading. The classroom domain covers setup and supplies, professional responsibilities, safety and infection control."
+      },
+      {
+        "q": "Is the theory exam the same as the instructor practical exam?",
+        "a": "No. NIC also has a practical exam and a written practical exam for instructors, which cover a lesson plan, a theory lecture and a demonstration. Which ones you take depends on your state. This practice test is for the theory exam only."
+      },
+      {
+        "q": "Can esthetics, nail and barber instructors use this practice test?",
+        "a": "The NIC Instructor theory outline is about teaching and does not test hair, skin or nail technique, so the content is useful for anyone preparing for that exam. States decide which exam each type of instructor takes, and some use a different one, so check with your board."
+      },
+      {
+        "q": "Are these the real NIC exam questions?",
+        "a": "No. NIC exam questions are confidential. Every question here is written by Tigertest from the published content outline and public instructor-training, safety and education documents. Tigertest is not affiliated with NIC or any state board."
+      }
+    ],
+    "ctaHeading": "Ready to Become an Instructor?",
+    "ctaText": "Start for free. No account required. 200 questions across all three domains of the NIC outline.",
+    "teachClass": "a cosmetology instructor training class",
+    "teachWhat": "teaching topics"
+  }
+}

@@ -14,6 +14,8 @@ Finds tools/**/<examId>/sources.md and fails when:
 Question and forum sites (Quizlet, Reddit, YouTube...) are listed as errors: they are never a
 source. It cannot judge whether a host is the official one; that is the writer's job.
 """
+from __future__ import annotations
+
 import argparse
 import datetime as dt
 import pathlib

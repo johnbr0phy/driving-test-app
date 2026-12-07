@@ -57,7 +57,8 @@ Act 2015 changes, which is the original wording Singapore keeps.
   writer acts for, signing unread proposals, intermediary duties (24.6.2 to 24.6.12); proximate cause
   (24.9.1 to 24.9.5); measure of loss, valued and unvalued policies, average (24.9.6 to 24.9.11);
   claims and fraud (24.10.1 to 24.10.9); indemnity, subrogation, contribution, assignment (24.11 to
-  24.13).
+  24.13). Read again 2026-12-06 after the fact gate for 24.9.10 (partial loss under a valued policy),
+  24.10.1 (notice clauses and conditions precedent), 24.10.2 (reckless statements) and 24.11.3 (gifts).
 
 ## S4. Contract and agency law (owner: Singapore Academy of Law, Singapore Law Watch)
 - Ch. 08 The Law of Contract (Lee Pey Woan, Pearlie Koh, Tham Chee Ho; updated as at 30 April 2015),
@@ -117,6 +118,18 @@ Act 2015 changes, which is the original wording Singapore keeps.
   4.2.2 reminder two weeks before, 4.3 instalments, 5 broker settlement by the 90th day, 6.1 policy
   documents within 30 days, 6.2 overdue premiums.
 
+- Recheck of 2026-12-06: GIARR 2025 and its Appendix D were read again in full text. GIARR also gave
+  6.3 (banks, finance companies and merchant banks need not register), 9.3(f), 10.2(d) and 10.3(c)
+  (which principal answers for misconduct), 11.1 (at most 3 principals), 12.5 (loss adjuster
+  interests), 13.5 (no principal for 30 days), 13.10(d) (Broker in a name), 13.12 (7 days to ask for
+  reconsideration). Appendix D also gave 3.1(e), 12.1 and 12.3.
+- GIA, GIARR 2025 Appendix C, Guidelines on Continuing Professional Development,
+  https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-C---CPD.pdf, fetched
+  2026-12-06: 2.3, first registration on or after 1 October.
+- GIA, GIARR 2025 Appendix F, ARB Premium Payment Rules,
+  https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-F---ARB-Premium-Payment-Rules-APPR.pdf,
+  fetched 2026-12-06: 3.1 bundled transactions, 5.4 collection by the agent, 5.5 unpaid premium.
+
 ## S7. Data protection and cyber hygiene (owners: PDPC, Cyber Security Agency, MAS)
 - PDPC, Data Protection Obligations under the PDPA (infographic, information correct as of May 2021),
   https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/Data-Protection-Obligations-under-the-PDPA.pdf,
@@ -131,6 +144,13 @@ Act 2015 changes, which is the original wording Singapore keeps.
 - CSA, Enable 2FA and use strong passphrases,
   https://www.csa.gov.sg/our-programmes/cybersecurity-outreach/cybersecurity-campaigns/the-unseen-enemy-campaign/enable-2fa-and-use-strong-passphrases/,
   fetched 2026-12-06: at least 12 characters, 2FA factors, no reuse, never share OTPs.
+- PDPC, Check numbers against the Do Not Call Registry,
+  https://www.pdpc.gov.sg/organisations/e-services/check-numbers-against-do-not-calldnc-registry,
+  fetched 2026-12-06: check results are valid for 21 days. Older PDPC leaflets and the old dnc.gov.sg
+  rules page still say 30 days, the period before the change of February 2021, and are not used for it.
+- PDPC, Do Not Call Registry for Organisations (2017 leaflet),
+  https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/DNC-Rules-for-Organisations-v3.pdf?la=en,
+  fetched 2026-12-06: read for the consent exception, which is not tested.
 - MAS, FAQ on the Notice on Cyber Hygiene, https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-cyber-hygiene/faq---notice-on-cyber-hygiene.pdf,
   fetched 2026-12-06: the notice applies to insurers and insurance agents (FSM-N04) and to registered
   insurance brokers; administrative accounts on a need-to-use basis. Institution-level IT controls are
@@ -142,7 +162,7 @@ depend on any one country's law.
 - HMRC General Insurance Manual (updated 6 October 2023), fetched 2026-12-06:
   GIM1010 (features of insurance) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1010;
   GIM1060 (indemnity) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1060;
-  GIM1100 (risk, peril, hazard, moral hazard, degree and magnitude) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1100;
+  GIM1100 (risk, peril, hazard, moral hazard, degree and magnitude, risk and uncertainty; read again 2026-12-06) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1100;
   GIM1120 (pooling and risk sharing) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1120;
   GIM8020 (facultative, treaty, proportional, non-proportional) https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim8020;
   GIM8030 (quota share, surplus, lines) https://gov.uk/hmrc-internal-manuals/general-insurance-manual/gim8030;
@@ -153,7 +173,9 @@ depend on any one country's law.
 - IAIS Glossary (January 2026), https://iais.org/uploads/2026/01/IAIS-Glossary.pdf, fetched
   2026-12-06: facultative reinsurance, reinsurer, retrocession.
 - NAIC Glossary of Insurance Terms, https://content.naic.org/glossary-insurance-terms, fetched
-  2026-12-06: actual cash value, adverse selection, endorsement, named perils and all risks, premium.
+  2026-12-06: adverse selection, endorsement, named perils and all risks, premium,
+  pure risk, self-insurance, moral hazard. Its US wording on actual cash value,
+  replacement cost and claims-made policies is not used.
 
 ## Could not be confirmed, left out
 - Co-insurance (several insurers sharing one risk under a lead insurer), named in chapter 8: no primary
@@ -164,8 +186,10 @@ depend on any one country's law.
 - The Singapore General Insurance Code of Practice claim service times: its text was not found.
 - Morale hazard: NAIC treats carelessness as morale hazard while HMRC folds it into moral hazard, so
   no question asks the difference.
-- Pure and speculative, fundamental and particular risk: only prep sites were found, so these terms
-  are not tested.
+- Speculative, fundamental and particular risk: only prep sites were found, so these terms are not
+  tested. Pure risk is, from the NAIC glossary.
+- Lies told to support a genuine claim: the Singapore Law Watch chapter (24.10.9) says Singapore law on
+  fraudulent claims is uncertain, so the UK Versloot rule is not tested.
 
 ## Left out on purpose
 - Fees, PPF caps and percentages for life policies, the 2011 coverage figures and any dollar limit.

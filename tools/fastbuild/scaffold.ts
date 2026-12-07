@@ -339,20 +339,49 @@ const whiteContrast = (c: HSL) => 1.05 / (lum(c) + 0.05);
 const fmt = ([h, s, l]: HSL) => `${+h.toFixed(1)} ${+s.toFixed(1)}% ${+l.toFixed(1)}%`;
 
 function themeBlock(): string {
-  const h = spec.theme.hue;
-  const s = spec.theme.saturation ?? 70;
-  const l = spec.theme.lightness ?? 30;
-  const brand: HSL = [h, s, l];
-  if (whiteContrast(brand) < 4.6) fail(`theme: white text on ${fmt(brand)} is ${whiteContrast(brand).toFixed(2)}:1, needs 4.5; lower lightness`);
+  let h = spec.theme.hue;
+  let s = spec.theme.saturation ?? 70;
+  let l = spec.theme.lightness ?? 30;
   // Hue clash rule (CLAUDE.md): within 8 degrees of another theme, differ by 15+ saturation or 8+ lightness.
   const css = read("app/globals.css").split("/* Dark mode.")[0];
+  const others: Array<[string, number, number, number]> = [];
   for (const m of css.matchAll(/\[data-theme="([^"]+)"\]\s*\{[^}]*?--brand:\s*([\d.]+)\s+([\d.]+)%\s+([\d.]+)%/g)) {
-    if (m[1] === id) continue;
-    const [oh, os, ol] = [+m[2], +m[3], +m[4]];
-    const dh = Math.min(Math.abs(oh - h), 360 - Math.abs(oh - h));
-    if (dh <= 8 && Math.abs(os - s) < 15 && Math.abs(ol - l) < 8)
-      fail(`theme: hue ${h} ${s}% ${l}% clashes with ${m[1]} (${oh} ${os}% ${ol}%); change saturation by 15+ or lightness by 8+`);
+    if (m[1] !== id) others.push([m[1], +m[2], +m[3], +m[4]]);
   }
+  const clash = (ch: number, cs: number, cl: number) =>
+    others.find(([, oh, os, ol]) => {
+      const dh = Math.min(Math.abs(oh - ch), 360 - Math.abs(oh - ch));
+      return dh <= 8 && Math.abs(os - cs) < 15 && Math.abs(ol - cl) < 8;
+    });
+  const ok = (ch: number, cs: number, cl: number) => whiteContrast([ch, cs, cl]) >= 4.6 && !clash(ch, cs, cl);
+  if (!ok(h, s, l)) {
+    // Dec 2026: with 650+ themes most runs hit a clash, and each was fixed by hand in the spec
+    // (#1122, #1124, #1138, #1146, #1164). Take the nearest free slot instead: the spec's hue
+    // first at other saturations and lightnesses, then neighbouring hues.
+    const wanted = `${h} ${s}% ${l}%`;
+    const hit = clash(h, s, l)?.[0] ?? "white-text contrast";
+    let found: HSL | null = null;
+    search: for (let dh = 0; dh <= 180; dh += 3) {
+      for (const sign of dh === 0 ? [1] : [1, -1]) {
+        const ch = (((h + sign * dh) % 360) + 360) % 360;
+        for (const cs of [s, 70, 55, 85, 40, 100, 25]) {
+          for (const cl of [l, 30, 22, 38, 26, 34, 18, 42, 14, 46]) {
+            if (ok(ch, cs, cl)) {
+              found = [ch, cs, cl];
+              break search;
+            }
+          }
+        }
+      }
+    }
+    if (!found) fail(`theme: no free slot near hue ${h} (clashes with ${hit})`);
+    else {
+      [h, s, l] = found;
+      spec.theme.hue = h;
+      console.log(`theme: ${wanted} was taken (${hit}); using ${fmt(found)}`);
+    }
+  }
+  const brand: HSL = [h, s, l];
   const c = (x: HSL) => fmt(x);
   return [
     `  /* ${spec.theme.comment} */`,

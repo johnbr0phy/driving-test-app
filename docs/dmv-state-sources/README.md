@@ -127,6 +127,26 @@ Every state was read again, official pages only. Notes per fact are in
   describe a test taken at home.
 - **37 dead manual links replaced**, each checked to load.
 
+## Third run: Dec 7 2026, rule lines and question counts
+
+Every `notableRules` line (129 across 51 states) was checked against an
+official page, the driver manual or the state's statute site, and the 20
+states with no confirmed question count were looked up again in their manuals.
+Notes per line are in `2026-12-07-rules-run-verdicts.md`.
+
+- **Rules:** 79 supported, 44 contradicted and replaced in every language that
+  has the state, 6 not found.
+- **Removed, no official source states them:** Arkansas (driver education and
+  logged hours), California (46 questions and 38 correct for under 18),
+  Vermont (winter part of the road test).
+- **Question counts:** no manual or agency page states one for any of the 20
+  states. Michigan's 80% pass mark and Mississippi's 80% were confirmed.
+- **Leads not acted on:** Mississippi's 2023 manual says 20 questions (the site
+  says 30; the December 2024 edition gives no count). Rhode Island's state
+  college says its driver education final is the knowledge test with a 70%
+  pass mark (the site says 20 of 25). California's permit page says the pass
+  mark is 80% and gives no count (the site says 38 of 46).
+
 ## Still open
 
 - **Question count not on any official page read** (the site keeps its earlier
@@ -139,7 +159,9 @@ Every state was read again, official pages only. Notes per fact are in
   readers). Their lines were left as they were.
 - **Manual links**: Ohio's replacement did not load and Arizona's could not be
   checked, so both keep the old link.
-- Most `notableRules` are still unchecked.
+- **Rule lines not checked:** Illinois, all three (site unreadable).
+- **Rule lines resting on statutes only**, because the agency site refused
+  readers: Arizona, Massachusetts, New Hampshire, Rhode Island, Washington.
 - Oklahoma: `dmvName` is "DPS" in `data/states.ts`; the test is run by Service
   Oklahoma (`testGivenBy` says so in the facts table, the FAQ still says DPS).
 - Permit ages with conditions (driver education enrollment in IN, KY, MT, NE,

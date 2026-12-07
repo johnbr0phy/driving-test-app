@@ -40,8 +40,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Alabama Driver Manual",
     notableRules: [
       "Alabama uses a Graduated Driver License (GDL) system for drivers under 18, with restrictions on nighttime driving and passengers.",
-      "New drivers under 18 cannot have more than 1 non-family passenger under 21 for the first 6 months.",
-      "All permit holders under 18 must complete a minimum of 30 hours of supervised driving practice, including 4 hours at night."
+      "Drivers who are 16, or 17 and licensed for less than 6 months, cannot have more than 1 passenger other than parents, legal guardians or family members.",
+      "Permit holders under 18 must complete a minimum of 50 hours of behind-the-wheel practice or an approved driver education course."
     ],
     neighboringSlugs: ["mississippi", "tennessee", "georgia", "florida"],
     onlineTestInfo: ""
@@ -52,7 +52,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.alaska.gov/media/t5ef5vi2/dlman.pdf",
     handbookName: "Alaska Driver Manual",
     notableRules: [
-      "Permit holders under 18 must hold the permit for at least 6 months before taking the road test.",
+      "Drivers aged 16 or 17 must hold a valid instruction permit for 6 months before the DMV can issue a provisional license.",
       "New drivers under 18 have a curfew restriction and cannot drive between 1:00 AM and 5:00 AM."
     ],
     neighboringSlugs: ["washington", "hawaii"],
@@ -79,8 +79,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
       "Arkansas allows learner's permits at age 14 with a parent or guardian's consent.",
-      "Permit holders under 18 must complete a driver education course and log supervised driving hours.",
-      "Intermediate license holders under 18 cannot drive between 11:00 PM and 4:00 AM except for work or emergencies."
+      "Intermediate license holders cannot drive between 11:00 PM and 4:00 AM unless with a licensed driver 21 or older, or driving to or from a school activity, church activity, job or an emergency."
     ],
     neighboringSlugs: ["missouri", "tennessee", "mississippi", "louisiana", "texas", "oklahoma"],
     onlineTestInfo: ""
@@ -92,8 +91,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "California Driver Handbook",
     notableRules: [
       "California requires 50 hours of supervised driving practice (10 hours at night) before taking the road test.",
-      "Provisional license holders under 18 cannot carry passengers under 20 for the first 12 months unless accompanied by a licensed driver 25 or older.",
-      "California's written test for applicants under 18 has 46 questions, and you need to answer 38 correctly (83%) to pass."
+      "Provisional license holders under 18 cannot carry passengers under 20 for the first 12 months unless accompanied by a licensed driver 25 or older."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona", "hawaii"],
     onlineTestInfo: "",
@@ -119,7 +117,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.colorado.gov/drivereducation",
     handbookName: "Colorado Driver Handbook",
     notableRules: [
-      "Colorado requires permit holders under 16 to hold their permit for 12 months before taking the road test.",
+      "Colorado requires permit holders under 18 to hold their permit for 12 full months before taking the driving test.",
       "Minor drivers have a nighttime curfew: no driving between midnight and 5:00 AM for the first year.",
       "Colorado requires all permit holders under 18 to complete 50 hours of supervised driving (10 hours at night)."
     ],
@@ -146,8 +144,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Delaware Driver Manual",
     notableRules: [
       "Delaware requires learner's permit holders to be at least 16 years old.",
-      "Permit holders must complete a minimum of 50 hours of supervised driving practice (10 at night) before testing.",
-      "New drivers under 18 cannot carry more than 1 passenger under 18 who is not a family member for the first 6 months."
+      "In the first six months of the Level One permit, the sponsor must certify that the holder has driven for 50 hours, 10 of them at night.",
+      "For the first 12 months, Level One permit holders can carry only the adult supervisor and one other passenger; immediate family is exempt only when the adult supervisor is in the car."
     ],
     neighboringSlugs: ["maryland", "pennsylvania", "new-jersey"],
     onlineTestInfo: ""
@@ -159,8 +157,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "DC Driver Knowledge Test Guide",
     notableRules: [
       "DC requires learner's permit holders to be at least 16 years old.",
-      "Permit holders must complete an approved driver education course before scheduling the road test.",
-      "Provisional license holders under 21 cannot drive between midnight and 6:00 AM."
+      "Permit holders under 21 must bring a 40-hour Certification of Eligibility for Provisional License form to the road skills test.",
+      "Provisional license holders may drive 6 AM to 10:59 PM Sunday to Thursday and 6 AM to 11:59 PM Friday and Saturday from September to June, and 6 AM to 11:59 PM every day in July and August."
     ],
     neighboringSlugs: ["maryland", "virginia"],
     onlineTestInfo: "Yes. DC DMV offers the knowledge test virtually and at a local Test Proctoring Center, as well as at its service centers."
@@ -171,7 +169,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.flhsmv.gov/driver-licenses-id-cards/handbooks-manuals/",
     handbookName: "Florida Driver's Handbook",
     notableRules: [
-      "Florida requires completion of a Traffic Law and Substance Abuse Education (TLSAE) course before getting a learner's permit.",
+      "Florida requires first-time drivers under 18 to complete a 6-hour Driver Education Traffic Safety (DETS) course before getting a learner's license.",
       "A 16-year-old license holder may drive only between 6 a.m. and 11 p.m., and a 17-year-old only between 5 a.m. and 1 a.m., unless driving to or from work or with a licensed driver 21 or older."
     ],
     neighboringSlugs: ["georgia", "alabama"],
@@ -190,7 +188,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "Georgia's Joshua's Law requires drivers under 18 to complete 40 hours of supervised driving (6 hours at night).",
-      "Drivers under 18 cannot carry more than 3 passengers under 21 who are not family members for the first 6 months."
+      "For the first 6 months, drivers under 18 may carry only immediate family members; for the second 6 months, only one passenger under 21 who is not family; after that, only three."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
     onlineTestInfo: "Knowledge exams are given on a walk-in basis at every DDS Customer Service Center.",
@@ -231,7 +229,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://itd.idaho.gov/guide/driving-handbooks/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
-      "Idaho allows learner's permits at 14 years and 6 months with a completed driver education course.",
+      "Idaho issues a driver training permit at 14 years and 6 months to attend a driver training program; supervised practice driving begins once the program is completed.",
       "Supervised instruction permit holders must complete driver training, including 50 hours of practice driving (10 at night)."
     ],
     neighboringSlugs: ["montana", "wyoming", "utah", "nevada", "oregon", "washington"],
@@ -258,7 +256,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Indiana Driver's Manual",
     notableRules: [
       "Indiana requires permit holders to log 50 hours of supervised driving (10 hours at night) before the road test.",
-      "Drivers under 18 with a probationary license cannot drive between 10:00 PM and 5:00 AM except for work or school.",
+      "For the first 180 days, probationary license holders cannot drive between 10 p.m. and 5 a.m.; after that, under-18 drivers cannot drive after 11 p.m. Sunday to Thursday or 1 a.m. to 5 a.m. on weekends, except for work, school or religious events.",
       "Indiana allows learner's permits at age 15 with enrollment in a certified driver education course."
     ],
     neighboringSlugs: ["illinois", "michigan", "ohio", "kentucky"],
@@ -282,7 +280,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ksrevenue.gov/pdf/dlhb.pdf",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
-      "Restricted license holders under 16 cannot drive between 9:00 PM and 5:00 AM.",
+      "Restricted license holders who are 16 may drive anywhere only from 5 a.m. to 9 p.m.; 15-year-olds may drive only to or from work, school or religious activities, or with a licensed adult.",
       "Kansas requires permit holders under 16 to hold their permit for 12 months before upgrading."
     ],
     neighboringSlugs: ["nebraska", "missouri", "oklahoma", "colorado"],
@@ -310,7 +308,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Louisiana Driver's Guide",
     notableRules: [
       "Louisiana requires all first-time drivers under 18 to complete a state-approved driver education course.",
-      "Permit holders must hold the permit for at least 180 days before taking the road test.",
+      "Permit holders aged 15 must hold the permit for at least 180 days and until age 16 before applying for an intermediate license.",
       "Intermediate license holders under 17 cannot drive between 11:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["texas", "arkansas", "mississippi"],
@@ -323,7 +321,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
       "Maine requires permit holders under 18 to hold their permit for at least 6 months before taking the road test.",
-      "New drivers under 21 may not carry passengers under 20 (other than family) for the first 270 days.",
+      "New drivers under 18 may not carry passengers other than immediate family for the first 270 days unless a licensed driver aged 20 or older is beside them.",
       "Maine requires 70 hours of supervised driving (10 hours at night)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
@@ -347,7 +345,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
       "Drivers under 18 hold a Junior Operator License (JOL) with restrictions on passengers and nighttime driving.",
-      "JOL holders cannot drive between 12:30 AM and 5:00 AM and cannot carry passengers under 18 (except siblings) for the first 6 months."
+      "JOL holders cannot drive between 12:30 AM and 5:00 AM without a parent or guardian and cannot carry passengers under 18 (except immediate family) for the first 6 months."
     ],
     neighboringSlugs: ["connecticut", "rhode-island", "new-hampshire", "new-york", "vermont", "maine"],
     onlineTestInfo: "Yes. You can take the learner's permit exam online or at an RMV Service Center. The online exam needs a computer with a working camera, not a phone or tablet."
@@ -358,8 +356,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.michigan.gov/sos/resources/forms/what-every-driver-must-know",
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
-      "Michigan uses a two-level graduated licensing system (Level 1 and Level 2) for drivers under 18.",
-      "Level 1 (permit) holders must log 50 hours of supervised driving (10 at night) and hold the permit for at least 180 days."
+      "Michigan uses a three-level graduated licensing system (Level 1, Level 2 and Level 3) for drivers under 18.",
+      "Level 1 (permit) holders must log 50 hours of supervised driving (10 at night) and hold the Level 1 license for at least six months."
     ],
     neighboringSlugs: ["ohio", "indiana", "wisconsin"],
     onlineTestInfo: "Yes, if you are 18 or older: take the written test at Michigan.gov/SOSOnlineTesting with a webcam. The online option does not cover applicants under 18."
@@ -372,7 +370,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota prohibits all cell phone use (handheld and hands-free) for drivers under 18.",
       "Provisional license holders under 18 cannot drive between midnight and 5:00 AM for the first 6 months.",
-      "Minnesota requires permit holders to hold the permit for at least 6 months and complete 40 hours of supervised driving."
+      "Minnesota requires permit holders under 18 to hold the permit for at least 6 months and complete 50 hours of supervised driving (40 if a parent takes the parent class), 15 of them at night."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "Partly. Approved third-party proctors give the Class D knowledge test at their own sites, and DVS exam stations give it too. It is not taken at home."
@@ -384,7 +382,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Mississippi Driver's Manual",
     notableRules: [
       "Mississippi allows learner's permits at age 15 with parental consent.",
-      "Intermediate license holders under 16 cannot drive between 10:00 PM and 6:00 AM.",
+      "For the first 6 months, license holders under 18 may drive unsupervised only from 6:00 AM to 10:00 PM Sunday to Thursday and 6:00 AM to 11:30 PM Friday and Saturday.",
       "Mississippi requires permit holders to hold the permit for at least 12 months before testing for a full license."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
@@ -397,9 +395,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dor.mo.gov/driver-license/guide/",
     handbookName: "Missouri Driver Guide",
     notableRules: [
-      "Missouri requires permit holders to hold their permit for at least 182 days before taking the road test.",
+      "Missouri requires permit holders to hold their permit for at least 182 days before getting an intermediate license.",
       "Intermediate license holders under 18 cannot drive between 1:00 AM and 5:00 AM.",
-      "Missouri requires 40 hours of supervised driving (10 at night) before the road test."
+      "Missouri requires 40 hours of supervised driving (10 at night) before getting an intermediate license."
     ],
     neighboringSlugs: ["iowa", "illinois", "kentucky", "tennessee", "arkansas", "kansas"],
     onlineTestInfo: "The Missouri State Highway Patrol gives the written test at its examination stations in all 114 counties."
@@ -410,8 +408,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mvdmt.gov/wp-content/uploads/2026/05/25-0100M-Montana-Driver-Manual-English-05.26.pdf",
     handbookName: "Montana Driver Manual",
     notableRules: [
-      "Montana allows learner's permits at 14 years and 6 months with a completed driver education course.",
-      "Montana does not have a statewide handheld cell phone ban for adult drivers, though texting while driving is prohibited."
+      "Montana allows learner's permits at 14 years and 6 months for teens who are taking or have completed a state-approved traffic education course.",
+      "Montana does not have a statewide handheld cell phone ban or texting ban for drivers, though most Montana cities have passed their own laws."
     ],
     neighboringSlugs: ["north-dakota", "south-dakota", "wyoming", "idaho"],
     onlineTestInfo: ""
@@ -422,9 +420,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.nebraska.gov/dl/manuals",
     handbookName: "Nebraska Driver's Manual",
     notableRules: [
-      "Nebraska allows learner's permits (Provisional Operator's Permit) at age 14.",
-      "POP holders must be accompanied by a licensed driver who is at least 21 years old.",
-      "Nebraska requires drivers under 18 to complete driver education and log supervised driving hours."
+      "Nebraska issues a School Learner's Permit (LPE) at age 14, a Learner's Permit (LPD) at 15 and a Provisional Operator's Permit (POP) at 16.",
+      "Learner's Permit (LPD) holders must be accompanied by a licensed driver who is at least 21 years old; POP holders may drive unsupervised from 6 a.m. to midnight.",
+      "Before a Provisional Operator's Permit, Nebraska requires holding a permit for six months and either an approved driver safety course or 50 certified hours of supervised driving (10 at night)."
     ],
     neighboringSlugs: ["south-dakota", "iowa", "missouri", "kansas", "colorado", "wyoming"],
     onlineTestInfo: ""
@@ -448,7 +446,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "New Hampshire Driver's Manual",
     notableRules: [
       "New Hampshire does not require adult drivers to wear seat belts, but drivers and passengers under 18 must.",
-      "Permit holders must hold the permit for at least 40 days before the road test.",
+      "New Hampshire has no learner's permit: from age 15 1/2 a person may practice with a licensed parent, guardian or adult 25 or older, and applicants under 18 must certify 40 hours of supervised driving (10 at night).",
       "New drivers under 18 have passenger restrictions for the first 6 months of licensure."
     ],
     neighboringSlugs: ["maine", "vermont", "massachusetts"],
@@ -515,8 +513,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbooks.aspx",
     handbookName: "North Carolina Driver's Handbook",
     notableRules: [
-      "North Carolina requires permit holders under 18 to hold the permit for at least 12 months.",
-      "Limited provisional license holders cannot drive between 9:00 PM and 5:00 AM for the first 6 months.",
+      "North Carolina requires permit holders under 18 to hold the permit for at least 9 months.",
+      "Limited provisional license holders may drive unsupervised only from 5:00 AM to 9:00 PM, except to or from work, and must hold the license at least 6 months.",
       "All permit applicants under 18 must have a parent or guardian sign the application."
     ],
     neighboringSlugs: ["virginia", "tennessee", "georgia", "south-carolina"],
@@ -553,7 +551,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Oklahoma Driver's Manual",
     notableRules: [
       "You can get a learner permit at 15 if you are enrolled in an approved driver education course.",
-      "Intermediate license holders under 16 and a half cannot drive between 10:00 PM and 5:00 AM."
+      "Intermediate license holders can drive only between 5:00 AM and 10:00 PM, unless driving for school, church or work or with a licensed driver 21 or older."
     ],
     neighboringSlugs: ["kansas", "missouri", "arkansas", "texas", "new-mexico", "colorado"],
     onlineTestInfo: "Yes. Service Oklahoma offers the written test online and in person. You get two online attempts, and after that you test in person."
@@ -564,8 +562,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.oregon.gov/odot/DMV/pages/form/manuals.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
-      "Permit holders must log 50 hours of supervised driving (10 at night) and hold the permit for at least 6 months.",
-      "Provisional license holders under 18 cannot carry passengers under 20 for the first 6 months."
+      "Permit holders under 18 must log 100 hours of supervised driving, or 50 hours with an approved driver education course, and hold the permit for at least 6 months.",
+      "Provisional license holders under 18 cannot carry passengers under 20 who are not immediate family for the first 6 months."
     ],
     neighboringSlugs: ["washington", "idaho", "nevada", "california", "alaska"],
     onlineTestInfo: "Yes. Oregon DMV offers the knowledge test online on a desktop or laptop with a webcam. Testers under 18 need a proctor aged 21 or older."
@@ -602,8 +600,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "South Carolina Driver's Manual",
     notableRules: [
       "South Carolina requires permit holders to hold the permit for at least 180 days before taking the road test.",
-      "Conditional license holders under 17 cannot drive between midnight and 6:00 AM.",
-      "Drivers under 18 cannot carry more than 2 passengers under 21 who are not family members."
+      "Conditional license holders can drive alone only from 6:00 AM to 6:00 PM (8:00 PM during daylight saving time).",
+      "Conditional and special restricted license holders cannot carry more than 2 passengers under 21 without a licensed adult 21 or older, except family members or students going to and from school."
     ],
     neighboringSlugs: ["north-carolina", "georgia"],
     onlineTestInfo: "The South Carolina knowledge test is taken at an SCDMV branch. Arrive before 4 p.m."
@@ -639,8 +637,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Texas Driver Handbook",
     notableRules: [
       "Texas requires completion of the Impact Texas Drivers (iTD) course, a free online awareness course about distracted driving.",
-      "Texas requires 30 hours of classroom instruction and 44 hours of behind-the-wheel training for drivers under 25.",
-      "Provisional license holders under 18 cannot drive between midnight and 5:00 AM or carry more than 1 passenger under 21."
+      "Texas requires 24 hours of classroom instruction and 44 hours of in-car training for drivers under 18, and a six-hour adult course for first-time drivers 18 through 24.",
+      "Provisional license holders under 18 cannot drive between midnight and 5:00 AM or carry more than 1 passenger under 21 who is not a family member."
     ],
     neighboringSlugs: ["new-mexico", "oklahoma", "arkansas", "louisiana"],
     onlineTestInfo: "The knowledge exam is taken during the classroom portion of driver education or at a driver license office."
@@ -665,8 +663,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Vermont Driver's Manual",
     notableRules: [
       "Vermont requires permit holders under 18 to hold the permit for at least 12 months.",
-      "New drivers under 18 cannot carry passengers under 20 (other than family) during the first 6 months.",
-      "Vermont's road test includes a winter driving component when conditions warrant."
+      "Junior license holders must drive alone for the first 3 months and may carry only family members for the next 3 months, unless a qualifying licensed adult rides in the front seat."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "new-york", "maine"],
     onlineTestInfo: "Yes. The learner permit test is taken online only, at mydmv.vermont.gov. It is no longer given in DMV offices."
@@ -678,7 +675,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
-      "Virginia requires permit holders to hold the permit for at least 9 months before taking the road test.",
+      "Virginia requires permit holders under 18 to hold the permit for at least 9 months before they can receive a driver's license.",
       "Virginia requires 45 hours of supervised driving (15 at night).",
       "Virginia's learner's permit can be obtained at 15 years and 6 months, and the written test must be passed before the permit is issued."
     ],
@@ -705,8 +702,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "West Virginia Driver's Licensing Handbook",
     notableRules: [
       "West Virginia uses a Graduated Driver Licensing (GDL) program with Level 1 (instruction permit), Level 2 (intermediate), and Level 3 (full) licenses.",
-      "Level 1 permit holders must hold the permit until age 16 before upgrading.",
-      "Level 2 drivers under 18 cannot drive between 10:00 PM and 5:00 AM."
+      "Level 1 permit holders must be at least 16 and have held the permit for 6 months before upgrading to Level 2.",
+      "Level 2 drivers under 18 cannot drive unsupervised between 10:00 PM and 5:00 AM, except for work, school or religious activities or an emergency."
     ],
     neighboringSlugs: ["ohio", "pennsylvania", "maryland", "virginia", "kentucky"],
     onlineTestInfo: "Yes. West Virginia offers an online knowledge test you can take at home on a computer with a webcam. You then bring your completion certificate to a DMV office."
@@ -718,7 +715,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/handbook.aspx",
     handbookName: "Wisconsin Motorists' Handbook",
     notableRules: [
-      "Permit holders must hold the permit for at least 6 months and log 30 hours of supervised driving (10 at night).",
+      "Permit holders under 18 must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
       "Probationary license holders under 18 have a midnight curfew for the first 9 months."
     ],
     neighboringSlugs: ["michigan", "minnesota", "iowa", "illinois"],
@@ -731,7 +728,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
       "Wyoming allows learner's permits at age 15 with parental consent.",
-      "Permit holders must complete a state-approved driver education course or supervised driving practice."
+      "Permit holders need 50 hours of supervised driving, including 10 at night, for an intermediate permit at 16; full privileges before 17 also require an approved driver education course."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],
     onlineTestInfo: "The written exam is taken in person at a local driver exam office."

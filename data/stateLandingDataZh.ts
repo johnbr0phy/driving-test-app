@@ -15,8 +15,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookName: "California Driver Handbook",
     notableRules: [
       "加州要求在参加路考之前完成50小时有人监督的驾驶练习（其中10小时为夜间驾驶）。",
-      "18岁以下的临时驾照持有人在前12个月内不得搭载20岁以下的乘客，除非有25岁或以上的持照驾驶人陪同。",
-      "加州18岁以下申请人的笔试共46道题，您需要答对38题（83%）才能通过。"
+      "18岁以下的临时驾照持有人在前12个月内不得搭载20岁以下的乘客，除非有25岁或以上的持照驾驶人陪同。"
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
     onlineTestInfo: ""
@@ -54,7 +53,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
       "18岁以下的驾驶人持有青少年驾照（JOL），在搭载乘客和夜间驾驶方面有限制。",
-      "JOL持有人不得在凌晨12:30至早上5:00之间驾驶，并且在前6个月内不得搭载18岁以下的乘客（兄弟姐妹除外）。"
+      "JOL持有者在没有父母或监护人陪同时不得在凌晨12:30至5:00之间驾驶，并且在前6个月内不得搭载18岁以下的乘客（直系亲属除外）。"
     ],
     neighboringSlugs: ["connecticut", "rhode-island", "new-hampshire", "new-york", "vermont"],
     onlineTestInfo: "可以。您可以在线或在RMV服务中心参加学习许可考试。在线考试需要使用带摄像头的电脑，不能使用手机或平板电脑。"
@@ -102,7 +101,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
-      "弗吉尼亚州要求临时驾照持有人在参加路考前持证至少9个月。",
+      "弗吉尼亚州要求18岁以下的学习许可证持有者至少持有许可证9个月后才能获得驾照。",
       "弗吉尼亚州要求45小时有人监督的驾驶（其中15小时为夜间驾驶）。",
       "弗吉尼亚州的学习驾照最早可在15岁6个月时申请，并且必须先通过笔试才能领取。"
     ],

@@ -13,8 +13,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookName: "California Driver Handbook",
     notableRules: [
       "캘리포니아는 도로주행 시험 전에 50시간의 보호자 동반 운전 연습(야간 10시간 포함)을 요구합니다.",
-      "18세 미만 임시 면허 소지자는 첫 12개월 동안 25세 이상 정식 면허 소지자가 동승하지 않으면 20세 미만 승객을 태울 수 없습니다.",
-      "캘리포니아의 18세 미만 필기시험은 46문제이며, 합격하려면 38문제(83%)를 맞혀야 합니다."
+      "18세 미만 임시 면허 소지자는 첫 12개월 동안 25세 이상 정식 면허 소지자가 동승하지 않으면 20세 미만 승객을 태울 수 없습니다."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
     onlineTestInfo: ""
@@ -52,7 +51,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
-      "버지니아는 도로주행 시험을 보기 전에 임시 면허를 최소 9개월간 보유하도록 요구합니다.",
+      "버지니아는 18세 미만 연습 면허 소지자가 운전면허를 받기 전에 최소 9개월 동안 연습 면허를 보유하도록 요구합니다.",
       "버지니아는 45시간의 보호자 동반 운전(야간 15시간)을 요구합니다.",
       "버지니아 임시 면허는 만 15세 6개월부터 취득할 수 있으며, 면허 발급 전에 필기시험에 합격해야 합니다."
     ],
@@ -80,7 +79,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "조지아의 'Joshua's Law'에 따라 18세 미만 운전자는 40시간의 보호자 동반 운전(야간 6시간)을 이수해야 합니다.",
-      "18세 미만 운전자는 첫 6개월 동안 가족이 아닌 21세 미만 승객을 3명 넘게 태울 수 없습니다."
+      "첫 6개월 동안 18세 미만 운전자는 직계 가족만 태울 수 있고, 다음 6개월 동안은 가족이 아닌 21세 미만 승객을 한 명만 태울 수 있으며, 그 이후에는 세 명까지만 태울 수 있습니다."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
     onlineTestInfo: "지식 시험은 모든 DDS 고객 서비스 센터에서 예약 없이 방문하여 응시합니다."
@@ -116,8 +115,8 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookName: "Texas Driver Handbook",
     notableRules: [
       "텍사스는 주의 분산 운전에 관한 무료 온라인 교육인 Impact Texas Drivers(iTD) 과정 이수를 요구합니다.",
-      "텍사스는 25세 미만 운전자에게 30시간의 이론 교육과 44시간의 실습 운전 교육을 요구합니다.",
-      "18세 미만 임시 면허 소지자는 자정부터 오전 5시까지 운전할 수 없고 21세 미만 승객을 1명 넘게 태울 수 없습니다."
+      "텍사스는 18세 미만 운전자에게 24시간의 교실 수업과 44시간의 차량 실습을 요구하며, 18세에서 24세의 첫 운전자에게는 6시간의 성인 과정을 요구합니다.",
+      "18세 미만 임시 면허 소지자는 자정부터 오전 5시 사이에 운전할 수 없으며 가족이 아닌 21세 미만 승객을 1명 넘게 태울 수 없습니다."
     ],
     neighboringSlugs: ["new-mexico", "oklahoma", "arkansas", "louisiana"],
     onlineTestInfo: "지식 시험은 운전 교육 과정의 이론 수업 중에 보거나 운전면허 사무소에서 봅니다."

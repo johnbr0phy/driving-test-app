@@ -195,3 +195,14 @@ depend on any one country's law.
 - Fees, PPF caps and percentages for life policies, the 2011 coverage figures and any dollar limit.
 - Exam format (count, time, pass mark, attempts): facts, landing and FAQ copy only.
 - Clause and section numbers as answers.
+
+## Recheck of 2026-12-07
+- Every source above was fetched on 2026-12-06, so all were kept as read. No new document was read
+  on 2026-12-07 (the run's web search allowance was used up), so no fact was added from memory.
+- Added `topics.json` (24 topics inside the nine chapters) and `TOPICS` in `facts.py`.
+- Still open: co-insurance has no primary source, and the market, risk, principles and claims
+  chapters hold 60% to 70% of their pools in facts, under the 75% the builder card asks for.
+- Fact gate, 2026-12-07: F054, F067 and F068 were cut (each rested on HMRC GIM1100's own framing of
+  risk, which another standard text could dispute). That leaves 8 facts for Risks and Insurance, and
+  the pool of 16 needs 10. No replacement was added: the run's web search allowance was used up, so
+  no official source could be read, and no fact is written from memory.

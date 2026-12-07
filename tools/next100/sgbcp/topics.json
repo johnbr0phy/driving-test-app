@@ -1,0 +1,173 @@
+{
+ "_": "Topic plan for the Singapore BCP bank (2026-12-07). SCI lists nine chapters and no weights or sub-topics, so the topics inside each chapter are Tigertest's own, taken from what the primary sources in sources.md cover. group is the chapter number. Targets sum to each chapter's pool of questions. Co-insurance (chapter 8) has no topic because no primary source for it was read (sources.md). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "types of insurers and reinsurers",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "brokers, agents and who may sell",
+   "group": 1,
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "policy owners' protection and compulsory insurance",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "agent registration rules",
+   "group": 2,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "premium handling rules",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "risk, peril and hazard",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "pooling, selection and scope of cover",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "utmost good faith and disclosure",
+   "group": 4,
+   "target": 13,
+   "min": 11,
+   "max": 15
+  },
+  {
+   "name": "insurable interest",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "indemnity and proximate cause",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "subrogation",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 6
+  },
+  {
+   "name": "contribution",
+   "group": 4,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "forming a contract",
+   "group": 5,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "validity, terms and misrepresentation",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "agency",
+   "group": 5,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "policy documents and assignment",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "warranties",
+   "group": 6,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "premium payment warranties",
+   "group": 6,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "claim notice, proof and fraud",
+   "group": 7,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "measuring and settling a loss",
+   "group": 7,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "facultative, treaty and proportional reinsurance",
+   "group": 8,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "excess of loss, stop loss and retrocession",
+   "group": 8,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "agent conduct and complaints",
+   "group": 9,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "personal data protection and cyber hygiene",
+   "group": 9,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  }
+ ]
+}

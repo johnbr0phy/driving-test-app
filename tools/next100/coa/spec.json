@@ -1,0 +1,428 @@
+{
+  "id": "coa",
+  "stateCode": "COA",
+  "idBase": "auto",
+  "slug": "/coa",
+  "landingPath": "/coa-ophthalmic-assistant-practice-test",
+  "bankFile": "data/coa-ophthalmic-assistant-questions.json",
+  "sourcesDir": "tools/next100/coa",
+  "name": "COA Ophthalmic Assistant Practice Test",
+  "shortName": "COA Ophthalmic Assistant",
+  "examLabel": "COA exam",
+  "fullName": "IJCAHPO Certified Ophthalmic Assistant (COA) examination",
+  "questionIdPrefix": "COA-",
+  "icon": "microscope",
+  "passPct": 70,
+  "blueprintComment": "IJCAHPO COA Examination Content Areas, effective 8/1/2025 (documents.jcahpo.org, checked 2026-12-07): 200 scored multiple-choice questions in 3 hours. Weights in percent: History and Documentation 9, Visual Assessment 7, Visual Field Testing 6, Pupil Assessment 7, Tonometry 7, Keratometry 2, Lensometry 3, Biometry 3, Diagnostic Ultrasound 2, Supplemental Testing 3, Microbiology 2, Pharmacology 6, Surgical Assisting 3, Ophthalmic Patient Services and Education 8, Optics and Spectacles 2, Contact Lenses 2, Equipment Maintenance and Repair 2, Medical Ethics, Legal and Regulatory Issues 4, General Medical Knowledge 8, Refraction 5, Ophthalmic Imaging 5, Ocular Motility Testing 4. Scaled to 50 by largest remainder with a floor of 1 per area: 5, 4, 3, 4, 4, 1, 1, 1, 1, 1, 1, 3, 1, 4, 1, 1, 1, 2, 4, 3, 2, 2. IJCAHPO does not release the passing score (modified Angoff, not a straight percentage), so the 70% mark is a Tigertest practice mark.",
+  "categories": [
+    {
+      "key": "coaHistory",
+      "label": "History & Documentation",
+      "perTest": 5,
+      "segment": "HIS"
+    },
+    {
+      "key": "coaVisualAssessment",
+      "label": "Visual Assessment",
+      "perTest": 4,
+      "segment": "VAS"
+    },
+    {
+      "key": "coaVisualFields",
+      "label": "Visual Field Testing",
+      "perTest": 3,
+      "segment": "VFT"
+    },
+    {
+      "key": "coaPupils",
+      "label": "Pupil Assessment",
+      "perTest": 4,
+      "segment": "PUP"
+    },
+    {
+      "key": "coaTonometry",
+      "label": "Tonometry",
+      "perTest": 4,
+      "segment": "TON"
+    },
+    {
+      "key": "coaKeratometry",
+      "label": "Keratometry",
+      "perTest": 1,
+      "segment": "KER"
+    },
+    {
+      "key": "coaLensometry",
+      "label": "Lensometry",
+      "perTest": 1,
+      "segment": "LEN"
+    },
+    {
+      "key": "coaBiometry",
+      "label": "Biometry",
+      "perTest": 1,
+      "segment": "BIO"
+    },
+    {
+      "key": "coaUltrasound",
+      "label": "Diagnostic Ultrasound",
+      "perTest": 1,
+      "segment": "ULT"
+    },
+    {
+      "key": "coaSupplemental",
+      "label": "Supplemental Testing",
+      "perTest": 1,
+      "segment": "SUP"
+    },
+    {
+      "key": "coaMicrobiology",
+      "label": "Microbiology",
+      "perTest": 1,
+      "segment": "MIC"
+    },
+    {
+      "key": "coaPharmacology",
+      "label": "Pharmacology",
+      "perTest": 3,
+      "segment": "PHA"
+    },
+    {
+      "key": "coaSurgical",
+      "label": "Surgical Assisting",
+      "perTest": 1,
+      "segment": "SUR"
+    },
+    {
+      "key": "coaPatientServices",
+      "label": "Ophthalmic Patient Services & Education",
+      "perTest": 4,
+      "segment": "PSE"
+    },
+    {
+      "key": "coaOptics",
+      "label": "Optics & Spectacles",
+      "perTest": 1,
+      "segment": "OPT"
+    },
+    {
+      "key": "coaContactLenses",
+      "label": "Contact Lenses",
+      "perTest": 1,
+      "segment": "CLS"
+    },
+    {
+      "key": "coaEquipment",
+      "label": "Equipment Maintenance & Repair",
+      "perTest": 1,
+      "segment": "EQP"
+    },
+    {
+      "key": "coaEthics",
+      "label": "Medical Ethics, Legal & Regulatory Issues",
+      "perTest": 2,
+      "segment": "ETH"
+    },
+    {
+      "key": "coaGeneralMedical",
+      "label": "General Medical Knowledge",
+      "perTest": 4,
+      "segment": "GMK"
+    },
+    {
+      "key": "coaRefraction",
+      "label": "Refraction",
+      "perTest": 3,
+      "segment": "REF"
+    },
+    {
+      "key": "coaImaging",
+      "label": "Ophthalmic Imaging",
+      "perTest": 2,
+      "segment": "IMG"
+    },
+    {
+      "key": "coaMotility",
+      "label": "Ocular Motility Testing",
+      "perTest": 2,
+      "segment": "MOT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "History, Visual Acuity & Visual Fields",
+      "categories": [
+        "coaHistory",
+        "coaVisualAssessment",
+        "coaVisualFields"
+      ]
+    },
+    {
+      "name": "Pupils, Tonometry & Ocular Motility",
+      "categories": [
+        "coaPupils",
+        "coaTonometry",
+        "coaMotility"
+      ]
+    },
+    {
+      "name": "Refraction, Optics & Measurement",
+      "categories": [
+        "coaKeratometry",
+        "coaLensometry",
+        "coaBiometry",
+        "coaUltrasound",
+        "coaOptics",
+        "coaContactLenses",
+        "coaRefraction"
+      ]
+    },
+    {
+      "name": "Medical Knowledge, Pharmacology & Imaging",
+      "categories": [
+        "coaSupplemental",
+        "coaPharmacology",
+        "coaGeneralMedical",
+        "coaImaging"
+      ]
+    },
+    {
+      "name": "Patient Services, Safety & Ethics",
+      "categories": [
+        "coaMicrobiology",
+        "coaSurgical",
+        "coaPatientServices",
+        "coaEquipment",
+        "coaEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your COA progress and track every question you miss",
+    "trainingSub": "Five sets that follow the 22 content areas of the IJCAHPO COA exam, from history taking and visual acuity to tonometry, refraction and patient services. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the COA exam's proportions, 70% practice mark",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with History, Visual Acuity & Visual Fields.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your COA exam."
+    ],
+    "sourceLine": "Based on the IJCAHPO COA Examination Content Areas effective August 1, 2025. Original questions; follow your ophthalmologist's protocols and each instrument maker's instructions."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 279,
+    "saturation": 58,
+    "lightness": 17,
+    "comment": "COA Certified Ophthalmic Assistant theme (US): deep iris violet"
+  },
+  "catalog": {
+    "blurb": "Practice for the IJCAHPO Certified Ophthalmic Assistant (COA) exam: history taking, visual acuity, visual fields, pupils, tonometry, lensometry, refraction, pharmacology, patient services and ethics, weighted like the 22 content areas of the 200-question exam.",
+    "org": "IJCAHPO · Certified Ophthalmic Assistant (COA) Examination Content Areas",
+    "group": "Healthcare certification exams",
+    "aliases": "coa coa exam certified ophthalmic assistant ophthalmic assistant ophthalmic assistant exam jcahpo ijcahpo jcahpo coa ijcahpo coa ophthalmic technician ophthalmic tech eye tech certification ophthalmology assistant coa certification coa practice exam ophthalmic medical assistant ophthalmic medical technician allied ophthalmic personnel",
+    "searchCases": [
+      [
+        "coa exam",
+        "US"
+      ],
+      [
+        "ophthalmic assistant",
+        "US"
+      ],
+      [
+        "jcahpo",
+        "US"
+      ]
+    ],
+    "related": [
+      "ccma",
+      "phleb",
+      "lmrt"
+    ]
+  },
+  "teacherLed": "an ophthalmic assistant training program",
+  "facts": {
+    "answer": "The Certified Ophthalmic Assistant (COA) exam is the entry-level certification exam of IJCAHPO, the International Joint Commission on Allied Health Personnel in Ophthalmology. It has 200 scored multiple-choice questions and a 3-hour time limit, and is taken on computer at a Pearson VUE test centre. IJCAHPO does not publish the passing score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "200 scored multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "3 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "Set by IJCAHPO and not published"
+      },
+      {
+        "label": "Content areas",
+        "value": "22, weighted from 2% to 9%"
+      }
+    ],
+    "basedOn": "the IJCAHPO COA certification page, the COA Examination Content Areas effective August 1, 2025 and the IJCAHPO Criteria for Certification and Recertification, checked December 2026",
+    "source": {
+      "name": "IJCAHPO: Certified Ophthalmic Assistant (COA)",
+      "url": "https://www.jcahpo.org/certification/certifications/certified-ophthalmic-assistant/"
+    }
+  },
+  "landing": {
+    "title": "Free COA Ophthalmic Assistant Practice Test 2026 - IJCAHPO Exam Prep",
+    "metaDescription": "COA exam practice: 200 original questions on history taking, visual acuity, pupils, tonometry, refraction, pharmacology and patient services. Start free.",
+    "description": "Practice for the IJCAHPO Certified Ophthalmic Assistant (COA) exam: 200 original questions across the 22 content areas in force since August 1, 2025, from history and documentation, visual assessment, visual fields, pupils and tonometry to lensometry, refraction, pharmacology, imaging, patient services and ethics. Four 50-question tests in the real exam's proportions with an explanation on every question.",
+    "keywords": "COA practice test, certified ophthalmic assistant practice exam, IJCAHPO COA exam questions, JCAHPO COA practice test, ophthalmic assistant exam 2026, COA exam prep, ophthalmic assistant certification test",
+    "currency": "USD",
+    "subtitle": "200 Certified Ophthalmic Assistant questions in the proportions of the IJCAHPO exam. Free to start, no account needed.",
+    "featureList": [
+      "200 COA ophthalmic assistant practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the 22 IJCAHPO content areas",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from History, Visual Acuity & Visual Fields to Patient Services, Safety & Ethics. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the IJCAHPO content areas, with a 70% practice mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the IJCAHPO COA Content Areas",
+    "blueprintIntro": "IJCAHPO publishes the share of the COA exam that comes from each of its 22 content areas, and the practice tests here keep that split in 50 questions. History and documentation carries the most weight, followed by patient services and education and general medical knowledge, then visual assessment, pupil assessment and tonometry.",
+    "contentAreas": [
+      {
+        "name": "History & Documentation",
+        "weight": "9%"
+      },
+      {
+        "name": "Visual Assessment",
+        "weight": "7%"
+      },
+      {
+        "name": "Visual Field Testing",
+        "weight": "6%"
+      },
+      {
+        "name": "Pupil Assessment",
+        "weight": "7%"
+      },
+      {
+        "name": "Tonometry",
+        "weight": "7%"
+      },
+      {
+        "name": "Keratometry",
+        "weight": "2%"
+      },
+      {
+        "name": "Lensometry",
+        "weight": "3%"
+      },
+      {
+        "name": "Biometry",
+        "weight": "3%"
+      },
+      {
+        "name": "Diagnostic Ultrasound",
+        "weight": "2%"
+      },
+      {
+        "name": "Supplemental Testing",
+        "weight": "3%"
+      },
+      {
+        "name": "Microbiology",
+        "weight": "2%"
+      },
+      {
+        "name": "Pharmacology",
+        "weight": "6%"
+      },
+      {
+        "name": "Surgical Assisting",
+        "weight": "3%"
+      },
+      {
+        "name": "Ophthalmic Patient Services & Education",
+        "weight": "8%"
+      },
+      {
+        "name": "Optics & Spectacles",
+        "weight": "2%"
+      },
+      {
+        "name": "Contact Lenses",
+        "weight": "2%"
+      },
+      {
+        "name": "Equipment Maintenance & Repair",
+        "weight": "2%"
+      },
+      {
+        "name": "Medical Ethics, Legal & Regulatory Issues",
+        "weight": "4%"
+      },
+      {
+        "name": "General Medical Knowledge",
+        "weight": "8%"
+      },
+      {
+        "name": "Refraction",
+        "weight": "5%"
+      },
+      {
+        "name": "Ophthalmic Imaging",
+        "weight": "5%"
+      },
+      {
+        "name": "Ocular Motility Testing",
+        "weight": "4%"
+      }
+    ],
+    "studyHeading": "How to Prepare for the COA Exam",
+    "studyTips": [
+      {
+        "title": "Learn each test as a sequence",
+        "body": "Visual acuity, the swinging flashlight test, Goldmann tonometry and lensometry are all done in a fixed order. For each one, learn what comes first, what you watch for and how the result is written down, because questions often ask for the next step or the right way to record it."
+      },
+      {
+        "title": "Know what a result means, and what it does not",
+        "body": "An assistant gathers measurements and the ophthalmologist interprets them. Learn the signs that matter, such as acuity that improves with a pinhole or pupils that dilate when the light swings across, and learn where the assistant's role stops."
+      },
+      {
+        "title": "Practise the arithmetic",
+        "body": "Transposing between plus and minus cylinder, finding a spherical equivalent and converting a Goldmann dial reading are quick marks once they are automatic. Work a few of each until you no longer need to think about the steps."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "COA Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the COA exam?",
+        "a": "IJCAHPO lists 200 scored multiple-choice questions with a 3-hour time limit. Its certification criteria add that candidates also see 10 to 25 unscored sample questions. The exam is taken on computer at a Pearson VUE test centre, in English."
+      },
+      {
+        "q": "What is the passing score for the COA exam?",
+        "a": "IJCAHPO does not release it. The passing score is set by a committee using a modified Angoff procedure, and IJCAHPO says it is not a straight percentage and not graded on a curve. You get an unofficial pass or fail result at the test centre. The 70% mark on the practice tests here is a Tigertest practice mark, not the real cut score."
+      },
+      {
+        "q": "What does the COA exam cover?",
+        "a": "The content areas in force since August 1, 2025 are: history and documentation 9%, patient services and education 8%, general medical knowledge 8%, visual assessment 7%, pupil assessment 7%, tonometry 7%, visual field testing 6%, pharmacology 6%, refraction 5%, ophthalmic imaging 5%, ocular motility testing 4%, medical ethics, legal and regulatory issues 4%, lensometry 3%, biometry 3%, supplemental testing 3%, surgical assisting 3%, and 2% each for keratometry, diagnostic ultrasound, microbiology, optics and spectacles, contact lenses, and equipment maintenance and repair."
+      },
+      {
+        "q": "Who can take the COA exam?",
+        "a": "IJCAHPO lists three pathways: graduating from an accredited clinical ophthalmic assistant program; completing an accredited non-clinical program plus 500 hours of work under an ophthalmologist; or a high school diploma, an approved independent study course and 1,000 hours of work under an ophthalmologist within the past 12 months. Check the current requirements and fees with IJCAHPO before you apply."
+      },
+      {
+        "q": "Are these the real COA exam questions?",
+        "a": "No. IJCAHPO exam questions are confidential. Every question here is written by Tigertest from the published content areas and from public clinical sources such as CDC, FDA, the National Eye Institute and university ophthalmology teaching pages. Tigertest is not affiliated with IJCAHPO. In the clinic, follow your ophthalmologist's protocols and the instrument maker's instructions."
+      }
+    ],
+    "ctaHeading": "Ready for Your COA Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across all 22 content areas.",
+    "teachClass": "an ophthalmic assistant class",
+    "teachWhat": "clinical skills"
+  }
+}

@@ -1,0 +1,418 @@
+{
+ "_": "Topic plan for the NAB NHA line of service bank (2026-12-07). Topics are the knowledge statements of NAB's NHA Domains of Practice (effective with 03.01.2022 exams, in use through June 30, 2027), grouped under the nine practice-test categories (group 1 to 9 in spec order). NAB publishes weights for the three domains only, so the spread inside a domain is Tigertest's own. No caseShareMin: NAB describes an entry-level exam of knowledge, interpretation and problem-solving items, not a case-based paper. tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "assessment and care planning",
+   "group": 1,
+   "target": 6,
+   "min": 5,
+   "max": 7
+  },
+  {
+   "name": "clinical records",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "medical and nursing care",
+   "group": 1,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "medication management",
+   "group": 1,
+   "target": 6,
+   "min": 5,
+   "max": 7
+  },
+  {
+   "name": "nutrition and hydration",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "medical director",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "transition of care",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "emergency medical services",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "rehabilitation and restorative programs",
+   "group": 1,
+   "target": 2,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "maltreatment reporting and investigation",
+   "group": 2,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "recognition of maltreatment",
+   "group": 2,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "grievances",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "advocacy, ombudsman and councils",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "restraint use and reduction",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "resident safety",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "resident rights",
+   "group": 2,
+   "target": 6,
+   "min": 5,
+   "max": 7
+  },
+  {
+   "name": "decision-making and advance directives",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "social services",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "activities programs",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "foodservice and dining",
+   "group": 3,
+   "target": 7,
+   "min": 6,
+   "max": 8
+  },
+  {
+   "name": "food safety",
+   "group": 3,
+   "target": 7,
+   "min": 6,
+   "max": 8
+  },
+  {
+   "name": "trauma-informed and behavioral health care",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "person-centered care planning",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "psychosocial needs",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "dental services",
+   "group": 4,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "hospice and palliative care",
+   "group": 4,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "diagnostic services",
+   "group": 4,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "healthcare partners and clinical providers",
+   "group": 4,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "volunteers and transportation",
+   "group": 4,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "resident trust accounts",
+   "group": 5,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "Medicare and Medicaid reimbursement",
+   "group": 5,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "PDPM and the MDS",
+   "group": 5,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "financial reporting and charges",
+   "group": 5,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "OSHA rules",
+   "group": 6,
+   "target": 10,
+   "min": 9,
+   "max": 11
+  },
+  {
+   "name": "healthcare records and HIPAA",
+   "group": 6,
+   "target": 7,
+   "min": 6,
+   "max": 8
+  },
+  {
+   "name": "compliance programs",
+   "group": 6,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "mandatory reporting and investigations",
+   "group": 6,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "contracted services and liability",
+   "group": 6,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "staffing requirements and PBJ",
+   "group": 7,
+   "target": 6,
+   "min": 5,
+   "max": 7
+  },
+  {
+   "name": "staff certification and licensure",
+   "group": 7,
+   "target": 5,
+   "min": 4,
+   "max": 6
+  },
+  {
+   "name": "employee training and orientation",
+   "group": 7,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "performance evaluation",
+   "group": 7,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "employee record-keeping",
+   "group": 7,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "professional development and cultural competence",
+   "group": 7,
+   "target": 1,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "person-centered environment",
+   "group": 8,
+   "target": 2,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "building codes and resident rooms",
+   "group": 8,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "fire safety and emergency power",
+   "group": 8,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "safety and accessibility",
+   "group": 8,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "emergency preparedness",
+   "group": 8,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "infection control and sanitation",
+   "group": 8,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "facility management and maintenance",
+   "group": 8,
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "survey and inspection process",
+   "group": 9,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "deficiencies and remedies",
+   "group": 9,
+   "target": 8,
+   "min": 7,
+   "max": 9
+  },
+  {
+   "name": "plan of correction and dispute resolution",
+   "group": 9,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "QAPI",
+   "group": 9,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "facility assessment",
+   "group": 9,
+   "target": 2,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "bed-hold and discharge",
+   "group": 9,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "PASARR",
+   "group": 9,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "certification and governance",
+   "group": 9,
+   "target": 3,
+   "min": 2,
+   "max": 4
+  }
+ ]
+}

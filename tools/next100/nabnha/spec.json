@@ -1,0 +1,271 @@
+{
+  "id": "nabnha",
+  "stateCode": "NABNHA",
+  "idBase": "auto",
+  "slug": "/nab-nha",
+  "landingPath": "/nab-nha-practice-test",
+  "bankFile": "data/nab-nha-questions.json",
+  "sourcesDir": "tools/next100/nabnha",
+  "name": "NAB NHA Exam Practice Test",
+  "shortName": "NAB NHA",
+  "examLabel": "NAB NHA exam",
+  "fullName": "NAB Nursing Home Administrators Line of Service Exam (NHA)",
+  "questionIdPrefix": "NABNHA-",
+  "icon": "building",
+  "passPct": 70,
+  "blueprintComment": "NAB Exam Candidate Handbook (Pearson VUE #619900, PDF dated 2026-09-29; read 2026-12-07), examination specifications for the NHA line of service exam under the 2022 Domains of Practice (in use through June 30, 2027 exams): 60 scored and 15 unscored four-option items, 90 minutes seat time, scaled 50 to 150 with 113 to pass. Domain 1 Care, services and supports 45%, Domain 2 Operations 28%, Domain 3 Environment and quality 27%, Domain 4 Leadership and strategy 0%. Scaled to 50 by largest remainder (22.5, 14, 13.5; the tie goes to the largest domain): 23, 14, 13. NAB publishes no weights below the domain, so each domain is split across its subdomains by the number of NHA knowledge statements in the outline: Domain 1 as 1A Quality of Care 7, 1B Quality of Life 12 (shown as two categories of 6: rights, safety and advocacy; psychosocial, dining and activities), 1C Ancillary Services 4; Domain 2 as 2A Financial Management 3, 2B Risk Management 6, 2C Human Resources 5; Domain 3 as 3A Care Setting 5, 3B Regulatory Compliance 8. NAB reports a scaled score, not a percentage, so 70% is Tigertest's practice line. The nine stand-alone 2026 Domains of Practice take effect with July 1, 2027 exams.",
+  "categories": [
+    {
+      "key": "nhaCare",
+      "label": "Quality of Care",
+      "perTest": 7,
+      "segment": "CAR"
+    },
+    {
+      "key": "nhaRights",
+      "label": "Resident Rights, Safety & Advocacy",
+      "perTest": 6,
+      "segment": "RTS"
+    },
+    {
+      "key": "nhaLife",
+      "label": "Psychosocial Needs, Dining & Activities",
+      "perTest": 6,
+      "segment": "LIF"
+    },
+    {
+      "key": "nhaAncillary",
+      "label": "Ancillary Services",
+      "perTest": 4,
+      "segment": "ANC"
+    },
+    {
+      "key": "nhaFinance",
+      "label": "Financial Management",
+      "perTest": 3,
+      "segment": "FIN"
+    },
+    {
+      "key": "nhaRisk",
+      "label": "Risk Management",
+      "perTest": 6,
+      "segment": "RSK"
+    },
+    {
+      "key": "nhaHr",
+      "label": "Human Resources",
+      "perTest": 5,
+      "segment": "HRS"
+    },
+    {
+      "key": "nhaSetting",
+      "label": "Care Setting",
+      "perTest": 5,
+      "segment": "SET"
+    },
+    {
+      "key": "nhaRegulatory",
+      "label": "Regulatory Compliance",
+      "perTest": 8,
+      "segment": "REG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Quality of Care & Ancillary Services",
+      "categories": [
+        "nhaCare",
+        "nhaAncillary"
+      ]
+    },
+    {
+      "name": "Quality of Life & Resident Rights",
+      "categories": [
+        "nhaRights",
+        "nhaLife"
+      ]
+    },
+    {
+      "name": "Finance, Risk & Human Resources",
+      "categories": [
+        "nhaFinance",
+        "nhaRisk",
+        "nhaHr"
+      ]
+    },
+    {
+      "name": "Care Setting & Regulatory Compliance",
+      "categories": [
+        "nhaSetting",
+        "nhaRegulatory"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NAB NHA progress and track every question you miss",
+    "trainingSub": "Four sets that follow NAB's NHA Domains of Practice, from resident assessment and care planning to surveys, QAPI and PASARR. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the NHA exam's domain proportions, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Quality of Care & Ancillary Services.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your NHA exam with Pearson VUE."
+    ],
+    "sourceLine": "Based on NAB's NHA Domains of Practice and exam specifications, the federal nursing home requirements in 42 CFR Part 483 and the CMS State Operations Manual. Original questions; state rules vary and are not covered."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 165,
+    "saturation": 40,
+    "lightness": 12,
+    "comment": "NAB Nursing Home Administrator theme: deep spruce green"
+  },
+  "mascot": "cna",
+  "catalog": {
+    "blurb": "Practice for the NAB Nursing Home Administrators (NHA) line of service exam: resident assessment and care planning, resident rights and abuse reporting, dining and activities, resident trust funds and Medicare, OSHA and HIPAA, nurse aide and staffing rules, life safety, emergency preparedness, surveys, QAPI and PASARR, weighted like the real exam's three domains.",
+    "org": "National Association of Long Term Care Administrator Boards (NAB) · NHA Domains of Practice",
+    "group": "Healthcare certification exams",
+    "aliases": "nab nha nha exam nab exam nursing home administrator exam nursing home administrators line of service exam nha line of service los exam lnha licensed nursing home administrator long term care administrator exam ltc administrator nab national exam nab domains of practice administrator in training ait exam nursing home administrator license nab core and nha skilled nursing facility administrator snf administrator",
+    "searchCases": [
+      [
+        "nha exam",
+        "US"
+      ],
+      [
+        "nursing home administrator",
+        "US"
+      ],
+      [
+        "nab exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "cdm",
+      "cna"
+    ]
+  },
+  "shareCard": {
+    "description": "200 original practice questions for the NAB Nursing Home Administrators (NHA) exam, weighted like its three domains."
+  },
+  "teacherLed": "a nursing home administrator licensure or administrator-in-training program",
+  "facts": {
+    "answer": "The NAB Nursing Home Administrators Line of Service Exam (NHA) is the national exam, written by the National Association of Long Term Care Administrator Boards, that state boards use to license nursing home administrators. It has 75 multiple-choice questions with four options each, of which 60 are scored and 15 are unscored pretest items, and a seat time of 1 hour 30 minutes. Scores are reported on a scale of 50 to 150, and 113 is the passing score. Candidates must also pass NAB's separate CORE exam.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "75 multiple choice (60 scored, 15 pretest), 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour 30 minutes seat time, 1 hour 10 minutes to answer"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Scaled score of 113 on a 50 to 150 scale"
+      },
+      {
+        "label": "Domains",
+        "value": "Care, services and supports 45%, Operations 28%, Environment and quality 27%"
+      },
+      {
+        "label": "Delivery",
+        "value": "Pearson VUE, after the state board approves the application"
+      },
+      {
+        "label": "Attempts",
+        "value": "No more than 4 per exam cycle (July 1 to June 30); a state may allow fewer"
+      }
+    ],
+    "basedOn": "the NAB Exam Candidate Handbook, NAB's exam information page and the NHA Domains of Practice effective with 03.01.2022 exams, checked December 2026",
+    "source": {
+      "name": "NAB: Exam Information",
+      "url": "https://nabweb.org/exam-info"
+    }
+  },
+  "landing": {
+    "title": "Free NAB NHA Practice Test 2026 - Nursing Home Administrator Exam Prep",
+    "metaDescription": "NAB NHA practice: 200 original questions on resident care, rights, finance, risk, staffing, life safety, surveys and QAPI, weighted like the real exam. Start free.",
+    "description": "Practice for the NAB Nursing Home Administrators Line of Service Exam (NHA), the national exam state boards use to license nursing home administrators: 200 original questions across NAB's three NHA domains, from resident assessment, care planning and medication rules to resident rights, abuse reporting, resident trust funds, Medicare and PDPM, OSHA, HIPAA, nurse aide and staffing rules, emergency preparedness, surveys, enforcement, QAPI and PASARR. Four 50-question tests in the real exam's domain proportions with an explanation on every question.",
+    "keywords": "NAB NHA practice test, nursing home administrator exam practice questions, NHA exam prep, NAB exam practice test, NHA line of service exam, nursing home administrator license exam, LNHA exam questions 2026",
+    "currency": "USD",
+    "subtitle": "200 Nursing Home Administrator questions weighted like NAB's three NHA domains. Free to start, no account needed.",
+    "featureList": [
+      "200 NAB NHA practice questions",
+      "4 practice tests of 50 questions in the NHA domain proportions",
+      "Federal nursing home requirements, survey and enforcement rules",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Quality of Care & Ancillary Services to Care Setting & Regulatory Compliance. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the NHA exam's three domains, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on NAB's NHA Domains of Practice",
+    "blueprintIntro": "NAB's candidate handbook gives the share of the 60 scored NHA questions that comes from each domain, and the practice tests here keep that split in 50 questions. Care, services and supports is the largest domain; the Leadership and strategy domain is tested on the CORE exam, not on the NHA exam. These are the 2022 domains, in use through June 30, 2027 exams.",
+    "contentAreas": [
+      {
+        "name": "1. Care, Services, and Supports",
+        "weight": "45%"
+      },
+      {
+        "name": "2. Operations",
+        "weight": "28%"
+      },
+      {
+        "name": "3. Environment and Quality",
+        "weight": "27%"
+      }
+    ],
+    "studyHeading": "How to Pass the NAB NHA Exam",
+    "studyTips": [
+      {
+        "title": "Learn the federal time limits as a set",
+        "body": "Much of the NHA outline rests on the federal requirements for nursing homes, and they are full of deadlines that are easy to swap: 48 hours for a baseline care plan, 14 days for a comprehensive assessment, 7 more days for the care plan, 2 hours or 24 hours for an abuse report, 5 working days for the investigation result. Study them side by side so you can tell them apart."
+      },
+      {
+        "title": "Know who is responsible for what",
+        "body": "Many questions turn on a role: what the medical director, the director of nursing, the pharmacist, the infection preventionist, the governing body and the quality assessment and assurance committee each must do. For every rule you learn, name the person or body that carries it."
+      },
+      {
+        "title": "Follow a survey from entrance to plan of correction",
+        "body": "Regulatory compliance is the largest single area in Environment and quality. Trace the cycle: survey frequency, scope and severity, substandard quality of care, immediate jeopardy, the plan of correction, informal dispute resolution and the remedies that apply at 3 and 6 months."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest topic before you take the next one. The NHA exam is separate from the CORE exam, so plan time for both."
+      }
+    ],
+    "faqHeading": "NAB NHA Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the NAB NHA exam?",
+        "a": "The NHA line of service exam has 75 multiple-choice questions, each with four options and one correct answer. Sixty are scored and 15 are unscored pretest questions that are mixed in and not marked. NAB gives a seat time of 1 hour 30 minutes, of which 1 hour 10 minutes is for answering questions; the rest covers the welcome message, the non-disclosure agreement and post-exam questions."
+      },
+      {
+        "q": "What score do you need to pass the NHA exam?",
+        "a": "NAB reports results on a scale of 50 to 150 and sets 113 as the passing score for the CORE exam and every line of service exam. The scale adjusts for differences in difficulty between exam forms, so NAB does not publish a percentage. The 70% line on the practice tests here is Tigertest's own study target, not NAB's pass mark."
+      },
+      {
+        "q": "What does the NHA exam cover?",
+        "a": "NAB's exam specifications give three domains for the NHA exam: Care, services and supports 45%, Operations 28%, and Environment and quality 27%. They take in quality of care, quality of life, ancillary services, financial management, risk management, human resources, the care setting and regulatory compliance. Leadership and strategy carries no questions on the NHA exam. These are the 2022 Domains of Practice, which NAB uses through June 30, 2027 exams; nine stand-alone domains take effect with July 1, 2027 exams, and NAB says the content is reorganized, not replaced."
+      },
+      {
+        "q": "Do I also have to take the CORE exam?",
+        "a": "Yes. NAB's handbook says licensure candidates must pass both the CORE exam, which has 125 questions (100 scored) and covers knowledge common to all lines of service, and the line of service exam for their setting. A candidate who passes one and fails the other retakes only the failed exam unless the state says otherwise. This practice test covers the NHA line of service exam."
+      },
+      {
+        "q": "How many times can I take the NHA exam?",
+        "a": "NAB allows no more than four attempts at the NHA exam in an exam cycle, which runs from July 1 to June 30, for candidates testing on or after January 1, 2026. Each retake needs a new approved application, and a state board may allow fewer attempts than NAB does, so check with your licensing board."
+      },
+      {
+        "q": "Are these the real NAB exam questions?",
+        "a": "No. NAB exam questions are confidential. Every question here is written by Tigertest from NAB's published NHA Domains of Practice and from the sources NAB points candidates to, mainly the federal requirements for long term care facilities and the CMS State Operations Manual. Tigertest is not affiliated with NAB. State licensing rules and state nursing home rules differ and are not covered, so check your own state's requirements and any state exam."
+      }
+    ],
+    "ctaHeading": "Ready for the NHA Exam?",
+    "ctaText": "Start for free. No account required. 200 questions across NAB's three NHA domains.",
+    "teachClass": "an administrator-in-training class",
+    "teachWhat": "domains"
+  }
+}

@@ -283,9 +283,25 @@ Check this against the first run's numbers and record them in the run log.
   the budget was gone when the gate asked for replacement facts. Keep a reserve (about 20
   searches) for fact-gate rounds, or run the gate's fix step only from sources cached on disk
   and say so in the prompt.
-- `check_facts.py` should fail a sheet where any topic has fewer than two facts, and warn when
-  a category has under 75% of its pool, so a short sheet is caught before the gate (nabnha lost
-  its only fact for one topic; coa had four segments short after 39 cuts).
+- `check_facts.py` should fail a sheet where any topic has fewer than three facts, or where a
+  category with a pool of 12 or fewer has fewer facts than its pool, and warn when a category
+  has under 75% of its pool, so a short sheet is caught before the gate (nabnha lost its only
+  fact for one topic; coa had four segments short after 39 cuts; in the second Dec 7 2026 run
+  coa was one fact short in a pool of 8 and cpo lost all four facts of one topic).
+- A last fact-gate round that leaves one topic empty, or one category one or two facts short,
+  should not defer the whole exam (second Dec 7 2026 run: cpo had 33 facts where its category
+  needed 22, but the topic 'pumps, piping and meters' had none; coa needed one more ethics
+  fact). Two parts: (1) when the category count is met and a topic is empty, the workflow moves
+  that topic's questions to the category's other topics in `topics.json`, records it in the
+  exam's doc as not covered, and goes on; (2) when a category is at most two facts short, one
+  extra round asks the builder for that many facts in that category only, each a number, role
+  or case rule from a source already on disk, and the gate reads only those.
+- The picks step should check that the documents an exam rests on can be read without an
+  account (second Dec 7 2026 run: nicetfa1 rests on NFPA 72 and NFPA 70, which are behind a
+  login, so a full research start was spent to find that out). One fetch of the code or
+  standard the outline names; when it needs a login or a purchase the exam is listed as
+  "needs <document>" for John and not started. The same applies to other paid codes (ICC,
+  NFPA, API, ASME).
 
 - Clinical exams: the source check (step 5b) reads against the fact sheet and opens a source only
   for facts that change or look doubtful. The fnp rebuild used one reviewer per 50 questions who
@@ -303,3 +319,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-06 | cosmoinstructor, sgbcp, accama, carssteam (never pushed; rescued on Dec 7) | 2 (accama, carssteam) | cosmoinstructor (6 replacement facts, two segments short), sgbcp (1 replacement fact, no segment short) | Common-sense facts again (names and orders that give the answer away), then one source's rule stated as universal. Options-only 42% (accama) and 54% (carssteam). In questions, stems that needed a second read. |
 | 2026-12-07 | pipeline change, no build | | | Review of every build PR since Nov 30: fact gate drops instead of deferring, source check for every exam, fix and re-read loop, complete-answers check, grouped integration, deferred research committed, free theme colour, up to 64 exams a run. |
 | 2026-12-07 | coa, abo, ncle, nabnha, arrtmammo, nbefuneral, ihsile, cpo, isaarborist, nicetfa1, ncccorigger, hazwoper, hazmatops, flagger, eparrp, waterdist, iccb1, nascla, cwi, fdnyf01, flcam, series57, cble, nnasigning, huhorgasz, huvadasz, huhajo, nzdg, sgbcp, caific (nbrctmc dropped as retired) | 4 (abo, ncle, arrtmammo, nbefuneral) | coa, sgbcp (fact gate: categories short after cuts, no searches left for replacements), nabnha (fact gate: one topic left with no fact); 23 others never started research | The run's shared 200 web searches were used up by the first few exams, so 23 exams read no source and two could not replace cut facts. In the four built banks: common-sense and repeated facts, source-dependent figures with no source named, distractors that were real practices. Options-only 42 to 60%, blind 0.995 to 1. |
+| 2026-12-07 | coa, nabnha, sgbcp, ihsile, cpo, isaarborist, nicetfa1, ncccorigger, hazwoper (second run) | 6 (nabnha, sgbcp, ihsile, isaarborist, ncccorigger, hazwoper) | coa (fact gate: ethics segment one fact short, 4 of 5, after 32 cuts), cpo (fact gate: one topic left with no fact after 30 cuts, most of them design-chapter figures), nicetfa1 (blocked: NFPA 72 and NFPA 70 are behind a login) | Common-sense facts in every exam (compliant answers, names and titles that give the meaning away, lists of sensible items), then figures for makers, designers, installers or the employer in a worker's exam (cpo, ncccorigger, ihsile, hazwoper). The source check found keys that did not match the source exactly (wider than the statute, wrong curve, a reversed hand signal) and stems missing a condition. Options-only 50 to 64%, blind 0.975 to 1. |

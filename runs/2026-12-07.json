@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-07",
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "maxSearches": 2,
+  "summary": {
+    "asked": 11,
+    "answered": 11,
+    "mentioned": 0,
+    "cited": 0,
+    "inResults": 0,
+    "costUsd": 1.3993,
+    "topHosts": [
+      {
+        "host": "driving-tests.org",
+        "answers": 6
+      },
+      {
+        "host": "dmv.org",
+        "answers": 2
+      },
+      {
+        "host": "dmvprep.org",
+        "answers": 2
+      },
+      {
+        "host": "allhealthcarecareers.com",
+        "answers": 1
+      },
+      {
+        "host": "atitesting.com",
+        "answers": 1
+      },
+      {
+        "host": "cdlhelp.com",
+        "answers": 1
+      },
+      {
+        "host": "cdlquizace.com",
+        "answers": 1
+      },
+      {
+        "host": "cdlschoolsusa.com",
+        "answers": 1
+      },
+      {
+        "host": "dmv-test-pro.com",
+        "answers": 1
+      },
+      {
+        "host": "dmv-written-test.com",
+        "answers": 1
+      },
+      {
+        "host": "dmv.ca.gov",
+        "answers": 1
+      },
+      {
+        "host": "dmv.ny.gov",
+        "answers": 1
+      },
+      {
+        "host": "drivecar.org",
+        "answers": 1
+      },
+      {
+        "host": "easy-prep.org",
+        "answers": 1
+      },
+      {
+        "host": "mometrix.com",
+        "answers": 1
+      }
+    ],
+    "byFamily": {
+      "DMV": {
+        "asked": 6,
+        "mentioned": 0,
+        "cited": 0
+      },
+      "CDL": {
+        "asked": 2,
+        "mentioned": 0,
+        "cited": 0
+      },
+      "Healthcare": {
+        "asked": 3,
+        "mentioned": 0,
+        "cited": 0
+      }
+    },
+    "foundNotCited": []
+  },
+  "results": [
+    {
+      "id": "dmv-ca",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dmv.ca.gov",
+        "driving-tests.org",
+        "dmv-test-pro.com"
+      ],
+      "searches": 1,
+      "excerpt": "I'd start with the official California DMV practice tests. I didn't pull up the DMV's own page in my search, so check that it's current at dmv.ca.gov. If you want more questions after that, a few third-party sites offer free tests.\n\n**Third-party options**\n- **Driving-Tests.org** has a free permit practice test. The real test has 46 multiple-choice questions (36 if you're over 18). The site says the DMV lists the passing score as 80%. It lists instant feedback, unlimited attempts, and no registration required.\n- **DMV-Test-Pro.com** offers many free tests. The ones in my results are 30 questio",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 9
+      },
+      "costUsd": 0.12
+    },
+    {
+      "id": "dmv-tx",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "drivecar.org",
+        "txdps.texas.gov",
+        "dmv.org",
+        "driving-tests.org"
+      ],
+      "searches": 1,
+      "excerpt": "Here are some places to find free Texas permit practice questions:\n\n- **DriveCar.org (Texas page)**: Free Texas DMV permit practice tests built on the official driver manual. It offers a 30-question exam, with questions drawn from the Texas DPS driver handbook.\n- **Texas DPS (txdps.texas.gov)**: This is the official source. It publishes the Texas Driver Handbook (DL-7) as a free PDF, and the real test is based on it. Reading it is the best way to prepare.\n- **Your driver education provider**: If you're a teen, you must be in an approved driver ed course to get the permit. Many of these courses",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 3
+      },
+      "costUsd": 0.1162
+    },
+    {
+      "id": "dmv-fl",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "stateofflorida.com",
+        "dmvprep.org"
+      ],
+      "searches": 1,
+      "excerpt": "Here are some places to take a free Florida learner's permit practice test:\n\n- **StateOfFlorida.com**: It offers a free practice test for the Florida learner's permit exam. The quiz has 20 questions. It gives full answers and explanations when you finish.\n- **DMVPrep.org**: It offers a free Florida permit practice test. It covers Class E rules, safe driving and traffic signs.\n\nI only looked at the results of one search, so I haven't compared these sites with others.\n\nFor official material, the Florida Department of Highway Safety and Motor Vehicles (FLHSMV) publishes the Florida Driver's Handb",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 5
+      },
+      "costUsd": 0.1156
+    },
+    {
+      "id": "dmv-ny",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "driving-tests.org",
+        "dmv.ny.gov"
+      ],
+      "searches": 1,
+      "excerpt": "Here are some good free options for a New York permit practice test:\n\n1. **Driving-Tests.org**: It offers a free New York DMV permit practice test with answers and explanations for road signs and traffic rules, based on the 2026 NYS Driver's Manual. Its listed features include unlimited attempts, progress tracking, and no registration required.\n\n2. **SafeMotorist**: Its full practice test is free, with no sign-up or credit card needed. It has 50+ practice questions with instant feedback and a printable PDF study guide.\n\n3. **The official NY DMV (dmv.ny.gov)**: I didn't pull up its page in this",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 11
+      },
+      "costUsd": 0.1212
+    },
+    {
+      "id": "dmv-any",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dmv-written-test.com",
+        "dmv.org",
+        "driving-tests.org"
+      ],
+      "searches": 1,
+      "excerpt": "The search tool returned an error, so this answer comes from my general knowledge and has no citations. Check each site yourself.\n\n**Best places to practice**\n1. **Your state's official DMV site.** This is the most important one. The test questions come from your state's driver handbook, and many states post official sample tests or the handbook as a PDF. Search for \"[your state] DMV driver handbook.\"\n2. **DMV-Written-Test.com.** It's free and has practice tests organized by state.\n3. **DMV.org.** It has state-specific practice permit tests and guides to the licensing process. It's a private s",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 2,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 1,
+        "thinking": 1,
+        "text": 1
+      },
+      "costUsd": 0.0816
+    },
+    {
+      "id": "motorcycle",
+      "family": "DMV",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "dmvprep.org",
+        "permitpractice.us"
+      ],
+      "searches": 1,
+      "excerpt": "Here are some free options to try:\n\n1. **DMV Prep (dmvprep.org)**: It offers 289+ original practice questions for all 50 states. Its practice tests are free and need no account. It also has a free iPhone and Android app, and a 10-question diagnostic if you're short on time.\n\n2. **PermitPractice.us**: It has a free MSF-based test with 25 questions on controls, cornering, braking and road safety, with instant explanations.\n\n**Tips**\n- Your state's licensing agency sets the real test's length and pass mark. Check your state's motorcycle handbook for the exact numbers.\n- The MSF manual is the basi",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 11
+      },
+      "costUsd": 0.1208
+    },
+    {
+      "id": "cdl",
+      "family": "CDL",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "cdlhelp.com",
+        "cdlschoolsusa.com",
+        "driving-tests.org",
+        "cdlquizace.com"
+      ],
+      "searches": 1,
+      "excerpt": "There isn't one test that's clearly the best. These are the strongest free options I found:\n\n1. **CDL Help (cdlhelp.com)** – The 50 practice questions are free, with an explanation after each answer, and you don't need to sign up. This is a good pick if you want a quick start with no account.\n\n2. **CDL Schools USA (cdlschoolsusa.com)** – It offers free, state-specific practice tests based on your state's official CDL manual. Use this one if you want questions that match your state's test.\n\n3. **Driving-Tests.org** – It has free practice tests for General Knowledge, Air Brakes, HazMat, Tanker, ",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 4,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 3,
+        "text": 11
+      },
+      "costUsd": 0.1666
+    },
+    {
+      "id": "cdl-hazmat",
+      "family": "CDL",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "driving-tests.org"
+      ],
+      "searches": 1,
+      "excerpt": "Here are some free places to practice for the hazmat (H) endorsement test:\n\n1. **Driving-Tests.org** has a free CDL HazMat practice test with 30 practice questions and a study guide. It also explains the answers you miss, so you can learn the rule behind each one.\n2. **Your state's CDL manual, from the DMV or BMV website.** It's free, and the written test is drawn from it. Read the hazardous materials section closely. It covers placards, labels, loading and unloading, and shipping papers.\n3. **Other free practice sites.** CDL-Prep and Trucker Country sites usually offer a few free questions. T",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 3
+      },
+      "costUsd": 0.1174
+    },
+    {
+      "id": "teas",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "allhealthcarecareers.com",
+        "testprepreview.com",
+        "nursetogether.com",
+        "atitesting.com"
+      ],
+      "searches": 1,
+      "excerpt": "There's no single best option, but these are the free TEAS 7 practice tests that came up most in my search:\n\n- **All Healthcare Careers** (allhealthcarecareers.com/teas-practice-tests/): Offers full-length TEAS 7 mock exams. It also has subject quizzes for Reading, Math, English & Language Usage, and Science, with answer explanations and instant scoring.\n- **Test Prep Review** (testprepreview.com): Has a set of about 175 TEAS 7 practice questions.\n- **NurseTogether** (nursetogether.com/teas-practice-test/): Has a free 100-question TEAS 7 test.\n- **TEAS Academy**, **BoostPrep**, and **Open Exam",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 5,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 4,
+        "text": 1
+      },
+      "costUsd": 0.1974
+    },
+    {
+      "id": "hesi",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [
+        "mometrix.com",
+        "easy-prep.org"
+      ],
+      "searches": 1,
+      "excerpt": "Yes, there are several free options.\n\n- **Mometrix**: offers a free HESI A2 practice test with 310 questions covering math, reading, science, and more. The page lists a score report and detailed explanations. The URL is mometrix.com/academy/hesi-a2-practice-test/.\n- **Easy Prep** (easy-prep.org): its free questions cover all 8 test subjects. You pick a category and practice by section. It also offers flashcards and instant explanations.\n\nSome other tips, from general knowledge rather than the search results:\n- Free tests are good for finding your weak areas. Check the content against your scho",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 7
+      },
+      "costUsd": 0.1202
+    },
+    {
+      "id": "nclex-rn",
+      "family": "Healthcare",
+      "mentioned": false,
+      "cited": false,
+      "inResults": false,
+      "rank": 0,
+      "ourPaths": [],
+      "citedHosts": [],
+      "searches": 1,
+      "excerpt": "There isn't one best site. Which is best depends on whether you want a large free question bank or a sample of a paid one. These are the options I'd look at:\n\n**Large free banks**\n- **Nurseslabs** has a lot of free NCLEX-RN questions. Its free test banks are organized by topic, such as emergency nursing and triage with 255+ questions. It's a good place to drill specific content areas.\n\n**Free samples of premium banks (the closest to the real exam)**\n- **UWorld** is widely regarded as the most exam-like. Its free trial gives you 50 sample questions, and each one comes with a detailed rationale.",
+      "saidAboutUs": [],
+      "blockTypes": {
+        "server_tool_use": 3,
+        "web_search_tool_result": 1,
+        "code_execution_tool_result": 2,
+        "text": 5
+      },
+      "costUsd": 0.1223
+    }
+  ]
+}

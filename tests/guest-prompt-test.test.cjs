@@ -1,28 +1,36 @@
-// The sign-up step's message test (lib/guestPromptTest.ts): every browser's
-// order holds each active design once, and the comparison maths behave.
+// The in-training sign-up step: the message test ended with v06 as the one
+// design for everyone, and its results stay readable on /admin.
 require("tsx/cjs");
 const test = require("node:test");
 const assert = require("node:assert");
-const g = require("../lib/guestPromptTest.ts");
 const fs = require("node:fs");
+const path = require("node:path");
+const g = require("../lib/guestPromptTest.ts");
+const { GUEST_PROMPT_COPY } = require("../lib/guestPromptCopy.ts");
+const { LANGUAGES } = require("../i18n/index.ts");
+const read = (p) => fs.readFileSync(path.join(__dirname, "..", p), "utf8");
 
-test("a shuffled order holds each active design once, and no retired one", () => {
-  for (let seed = 1; seed < 50; seed++) {
-    let x = seed;
-    const rnd = () => ((x = (x * 9301 + 49297) % 233280) / 233280);
-    const order = g.shuffledVariants(rnd);
-    assert.strictEqual(order.length, g.ACTIVE_GUEST_PROMPT_VARIANTS.length);
-    assert.deepStrictEqual([...order].sort(), [...g.ACTIVE_GUEST_PROMPT_VARIANTS]);
-    for (const v of g.RETIRED_GUEST_PROMPT_VARIANTS) assert.ok(!order.includes(v), v);
+test("every interface language has the winning design's copy", () => {
+  for (const { code } of LANGUAGES) {
+    const c = GUEST_PROMPT_COPY[code];
+    assert.ok(c, code);
+    for (const key of ["title", "body", "listTitle", "saved", "later"]) {
+      assert.ok(c[key], `${code}.${key}`);
+      if (code !== "en") assert.notStrictEqual(c[key], GUEST_PROMPT_COPY.en[key], `${code}.${key}`);
+    }
   }
 });
 
-test("every design has a name and a component", () => {
-  const designs = fs.readFileSync(require.resolve("../components/guestPrompt/designs.tsx"), "utf8");
-  for (const v of g.GUEST_PROMPT_VARIANTS) {
-    assert.ok(g.GUEST_PROMPT_VARIANT_NAMES[v], v);
-    assert.match(designs, new RegExp(`${v}: V${v.slice(1)}`), v);
+test("the step shows one design and no longer rotates or counts the test", () => {
+  assert.strictEqual(g.GUEST_PROMPT_WINNER, "v06");
+  for (const f of ["components/GuestPromptStep.tsx", "hooks/useGuestPrompt.ts", "lib/funnel.ts"]) {
+    assert.doesNotMatch(read(f), /from "@\/lib\/guestPromptTest"/, f);
   }
+  assert.match(read("components/GuestPromptStep.tsx"), /GUEST_PROMPT_COPY\[language\]/);
+});
+
+test("every design of the ended test keeps its name for the admin table", () => {
+  for (const v of g.GUEST_PROMPT_VARIANTS) assert.ok(g.GUEST_PROMPT_VARIANT_NAMES[v], v);
 });
 
 test("two-proportion p-value", () => {
@@ -30,11 +38,4 @@ test("two-proportion p-value", () => {
   assert.ok(g.twoProportionP(10, 100, 10, 100) > 0.99);
   const p = g.twoProportionP(60, 500, 30, 500); // 12% vs 6%
   assert.ok(p > 0 && p < 0.01, String(p));
-});
-
-test("guards on the actions and designs the route accepts", () => {
-  assert.ok(g.isGuestPromptVariant("v07"));
-  assert.ok(!g.isGuestPromptVariant("v11"));
-  assert.ok(g.isGuestPromptAction("signup"));
-  assert.ok(!g.isGuestPromptAction("bought"));
 });

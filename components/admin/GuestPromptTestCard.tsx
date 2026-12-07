@@ -1,24 +1,21 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 import { CARD, ROW, STICKY_COL, TableScroll, useAdminFetch } from "@/components/admin/AdminTabParts";
-import { GUEST_PROMPT_DESIGNS } from "@/components/guestPrompt/designs";
 import {
-  ACTIVE_GUEST_PROMPT_VARIANTS,
   GUEST_PROMPT_TEST_ID,
   GUEST_PROMPT_VARIANTS,
   GUEST_PROMPT_VARIANT_NAMES,
-  RETIRED_GUEST_PROMPT_VARIANTS,
+  GUEST_PROMPT_WINNER,
   twoProportionP,
   type GuestPromptCounts,
   type GuestPromptVariant,
 } from "@/lib/guestPromptTest";
 
-// Which design of the in-training sign-up step gets the most accounts made
-// (lib/guestPromptTest.ts). The measure is sign-ups per showing; taps are the
-// early signal while sign-ups are still few. "First showing only" is the clean
-// split between browsers; "every showing" has more data but the same people
-// see several designs.
+// The final counts of the ended sign-up message test (lib/guestPromptTest.ts).
+// The measure is sign-ups per showing. "First showing only" is the clean split
+// between browsers; "every showing" has more data but the same people saw
+// several designs.
 
 type Payload = {
   test: string | null;
@@ -52,17 +49,14 @@ export function GuestPromptTestCard() {
 
   if (loading) return <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the sign-up step test...</div>;
   if (error || !data) return null;
-  const active = rows.filter((r) => !RETIRED_GUEST_PROMPT_VARIANTS.includes(r.v));
-  const retired = rows.filter((r) => RETIRED_GUEST_PROMPT_VARIANTS.includes(r.v));
-  const shown = active.reduce((n, r) => n + r.shown, 0);
 
   return (
     <div className={`${CARD} mb-3 sm:mb-4`}>
       <h2 className={H2}>Which sign-up message works best?</h2>
       <p className={SUB}>
-        After two right answers in a row, signed-out English readers get a sign-up step in place of the next question, a different one of the active designs each time,
-        in an order shuffled per browser. A sign-up counts for a design when the account is made within an hour of tapping its button.
-        {data.since && ` Counting since ${data.since.slice(0, 10)}.`}
+        Ended 2026-12-06. Winner: {GUEST_PROMPT_WINNER}, now shown to everyone in every language. Signed-out English readers saw a different design each time, in an
+        order shuffled per browser. A sign-up counted for a design when the account was made within an hour of tapping its button.
+        {data.since && ` Counted from ${data.since.slice(0, 10)}.`} Six designs were dropped in November, so they have fewer showings.
       </p>
       <div className="mt-3 inline-flex rounded-lg border border-gray-200 dark:border-gray-800 p-0.5 text-xs">
         {(["all", "first"] as const).map((s) => (
@@ -76,22 +70,7 @@ export function GuestPromptTestCard() {
           </button>
         ))}
       </div>
-      {shown === 0 ? (
-        <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">No showings yet.</p>
-      ) : (
-        <DesignTable rows={active} />
-      )}
-      <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
-        The active designs split the traffic, so give it at least a few hundred showings each before calling a winner, and with several comparisons expect one
-        to look &quot;significant&quot; by chance about two times in five: a winner should beat the control at p under 0.005, or hold its lead for another two weeks.
-      </p>
-      {retired.length > 0 && (
-        <details className="mt-3">
-          <summary className="cursor-pointer text-sm font-semibold text-gray-900 dark:text-gray-50">Retired designs ({retired.length}), counts frozen</summary>
-          <DesignTable rows={retired} />
-        </details>
-      )}
-      <DesignPreviews />
+      <DesignTable rows={rows} />
     </div>
   );
 }
@@ -119,6 +98,7 @@ function DesignTable({ rows }: { rows: Row[] }) {
               <td className={`py-2 pr-2 ${STICKY_COL} max-w-[14rem]`}>
                 <span className="font-mono text-xs text-gray-500 dark:text-gray-400 mr-1">{r.v}</span>
                 {GUEST_PROMPT_VARIANT_NAMES[r.v]}
+                {r.v === GUEST_PROMPT_WINNER && <span className="ml-1 font-semibold text-green-700 dark:text-green-300">Winner</span>}
               </td>
               <td className={TD}>{r.shown}</td>
               <td className={TD}>{r.taps} <span className="text-gray-500 dark:text-gray-400">({fmtPct(r.taps, r.shown)})</span></td>
@@ -131,27 +111,5 @@ function DesignTable({ rows }: { rows: Row[] }) {
         </tbody>
       </table>
     </TableScroll>
-  );
-}
-
-/** The designs still running, inert, so the table's names have a picture. */
-function DesignPreviews() {
-  const heading = useRef<HTMLHeadingElement>(null);
-  const noop = () => {};
-  return (
-    <details className="mt-3">
-      <summary className="cursor-pointer text-sm font-semibold text-gray-900 dark:text-gray-50">See the {ACTIVE_GUEST_PROMPT_VARIANTS.length} designs still running</summary>
-      <div className="mt-3 grid gap-4 sm:grid-cols-2">
-        {ACTIVE_GUEST_PROMPT_VARIANTS.map((v) => {
-          const Design = GUEST_PROMPT_DESIGNS[v];
-          return (
-            <div key={v} className="pointer-events-none">
-              <p className="mb-1 text-xs font-mono text-gray-500 dark:text-gray-400">{v}</p>
-              <Design n={14} headingRef={heading} isNative={false} busy={false} onGoogle={noop} signupHref="/signup" onEmail={noop} onLater={noop} />
-            </div>
-          );
-        })}
-      </div>
-    </details>
   );
 }

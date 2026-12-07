@@ -3,8 +3,8 @@ import { getAdminDb } from '@/lib/firebase-admin';
 import { requireAdmin } from '@/lib/server/adminAuth';
 import { cachedAdminPayload, cachedJson, wantsRefresh } from '@/lib/server/adminCache';
 
-// The sign-up step's message test card on the /admin Conversion tab
-// (lib/guestPromptTest.ts): the raw counts per design from analytics/guestPromptTest.
+// The ended sign-up message test's card on the /admin A/B tests tab
+// (lib/guestPromptTest.ts): the final counts per design from analytics/guestPromptTest.
 export async function GET(request: NextRequest) {
   const denied = await requireAdmin(request);
   if (denied) return denied;

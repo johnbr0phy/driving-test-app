@@ -34,11 +34,19 @@ read on the date given.
 
 What changed in the data:
 
-- `onlineTestInfo`: 29 states now carry the official rule, 21 carry a neutral
-  line ("Ask the <agency>... not yet confirmed"), Texas was kept.
-- `retakeInfo`: 22 states carry the official rule, 29 the neutral line.
+- `onlineTestInfo`: 29 states now carry the official rule, 21 are neutral
+  (`""`), Texas was kept.
+- `retakeInfo`: 22 states carry the official rule, 29 are neutral (`""`).
 - A line is **verified** when an official page states it, **neutral** when no
-  official page read on the day states it. A neutral line never asserts a rule.
+  official page read on the day states it. A neutral line is an empty string:
+  the pages in every language leave its facts row and FAQ entry out, and
+  `llms-full.txt` prints "Not confirmed". Never fill one with a guess or with
+  "ask the agency" copy.
+- `retakeWaitTime` (the short form in `llms-full.txt`) follows `retakeInfo`:
+  empty when that is neutral or the page gives no waiting period.
+- `testGivenBy` names who gives the test where it is not the licensing agency
+  (KY, MO, OK, LA). `passRule` states Virginia's two-part pass rule, in every
+  language, because "34 of 40" alone misstates it.
 - `notableRules`: rewritten for CT, FL, NY and OH from the sources; duplicate
   or comparative rules removed for MD, MT, NV and PA. The other rules were
   supported wherever a manual was read (CA, AZ, CO, DE, CT, IL, AR, AL, AK,
@@ -74,7 +82,7 @@ What changed in the data:
 | MO | verified | verified | [Missouri State Highway Patrol: driver examination FAQ](https://apps.mshp.dps.mo.gov/MSHPWeb/PatrolDivisions/DVSD/DE/faqs.html) |
 | MT | neutral | neutral | none read |
 | NE | neutral | neutral | none read |
-| NV | verified | verified | [Nevada DMV: driver license testing](https://dmv.nv.gov/dltesting.htm) |
+| NV | verified | verified | [Nevada DMV: teen driving written knowledge test](https://dmv.nv.gov/wtestteens.htm) |
 | NH | verified | verified | [New Hampshire DMV: testing requirements](https://dmv.nh.gov/drivers-licensenon-driver-ids/driver-licensing-testing-requirements) |
 | NJ | verified | neutral | [New Jersey MVC: knowledge test](https://www.nj.gov/mvc/license/knowledgetest.htm) |
 | NM | neutral | neutral | none read |
@@ -122,7 +130,8 @@ What changed in the data:
    wait and fee, online testing, and each `notableRules` line.
 3. Record a row per fact in a new `<date>-verdicts.md` here. Fix what a source
    contradicts. Turn a neutral line into the official rule when a page states
-   it. Turn a line back to neutral when its source page is gone.
+   it. Turn a line back to neutral (`""`) when its source page is gone.
+   Keep `retakeWaitTime` in step with `retakeInfo`.
 4. Update `data/dmvStateSources.json` (pages and date) and the table above.
 5. Fix the same line in every language file (`Es`, `Vi`, `Zh`, `Ko`): the rule
    arrays match the English file by position.

@@ -9,7 +9,7 @@ import { StateLandingInfo } from "./stateLandingData";
 export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   AZ: {
     retakeWaitTime: "Ngày làm việc kế tiếp",
-    retakeInfo: "Hãy hỏi MVD của Arizona về thời gian chờ và lệ phí thi lại. Tigertest chưa xác nhận các thông tin này với nguồn chính thức.",
+    retakeInfo: "",
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
@@ -31,7 +31,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
       "Bài thi viết của California cho người dưới 18 tuổi có 46 câu hỏi, và bạn cần trả lời đúng 38 câu (83%) để đậu."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
-    onlineTestInfo: "Hãy hỏi DMV của California. Quy định về thi trực tuyến thay đổi thường xuyên, và Tigertest chưa xác nhận quy định hiện hành của California với nguồn chính thức."
+    onlineTestInfo: ""
   },
   GA: {
     retakeWaitTime: "1 ngày",
@@ -43,11 +43,11 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
       "Tài xế dưới 18 tuổi không được chở quá 3 hành khách dưới 21 tuổi không phải là người thân trong 6 tháng đầu."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: "Hãy hỏi DDS của Georgia. Quy định về thi trực tuyến thay đổi thường xuyên, và Tigertest chưa xác nhận quy định hiện hành của Georgia với nguồn chính thức."
+    onlineTestInfo: ""
   },
   MA: {
     retakeWaitTime: "1 ngày",
-    retakeInfo: "Hãy hỏi RMV của Massachusetts về thời gian chờ và lệ phí thi lại. Tigertest chưa xác nhận các thông tin này với nguồn chính thức.",
+    retakeInfo: "",
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
@@ -70,7 +70,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   },
   MN: {
     retakeWaitTime: "1 ngày",
-    retakeInfo: "Hãy hỏi DVS của Minnesota về thời gian chờ và lệ phí thi lại. Tigertest chưa xác nhận các thông tin này với nguồn chính thức.",
+    retakeInfo: "",
     handbookUrl: "https://dps.mn.gov/divisions/dvs/forms-documents/Pages/drivers-manual.aspx",
     handbookName: "Minnesota Driver's Manual",
     notableRules: [
@@ -106,6 +106,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Không. Bài thi kiến thức của Pennsylvania được tổ chức tại các Trung tâm Cấp bằng Lái xe của PennDOT."
   },
   VA: {
+    passRule: "Bài thi có hai phần: bạn phải trả lời đúng cả 10 câu hỏi về biển báo, sau đó đúng 24 trong 30 câu hỏi kiến thức chung.",
     retakeWaitTime: "15 ngày",
     retakeInfo: "Nếu dưới 18 tuổi, bạn phải chờ đủ 15 ngày để thi lại. Nếu từ 18 tuổi trở lên, bạn có thể thi một lần mỗi ngày. Sau ba lần rớt, bạn phải hoàn thành phần lý thuyết của một khóa đào tạo lái xe.",
     handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",

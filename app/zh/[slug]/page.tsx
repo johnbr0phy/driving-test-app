@@ -131,11 +131,11 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
   const faqItems = [
     {
       question: `${state.name}驾照笔试有多少道题？`,
-      answer: `${state.name} ${state.dmvName}的笔试共有${state.writtenTestQuestions}道题。至少答对${rawPassing}道题（${state.passingScore}%）才能通过。Tigertest提供200道模拟题，帮助你充分准备。`,
+      answer: `${state.name} ${state.dmvName}的笔试共有${state.writtenTestQuestions}道题。至少答对${rawPassing}道题（${state.passingScore}%）才能通过。Tigertest提供200道模拟题，帮助你充分准备。${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `${state.name} DMV笔试要考多少分才能通过？`,
-      answer: `${state.name} ${state.dmvName}笔试需要达到${state.passingScore}%或以上才能通过，也就是${state.writtenTestQuestions}道题中至少答对${rawPassing}道。`,
+      answer: `${state.name} ${state.dmvName}笔试需要达到${state.passingScore}%或以上才能通过，也就是${state.writtenTestQuestions}道题中至少答对${rawPassing}道。${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `${state.name}的笔试可以在网上考吗？`,
@@ -149,7 +149,8 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
       question: `${state.name}笔试没通过怎么办？`,
       answer: landingInfo.retakeInfo,
     },
-  ];
+  // A line no official page confirmed is left empty in the data and not asked here.
+  ].filter((item) => item.answer);
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -364,12 +365,14 @@ export default async function ChineseStateDMVPage({ params }: PageProps) {
                 </p>
               </div>
 
+              {landingInfo.retakeInfo && (
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
                   没通过怎么办
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
               </div>
+              )}
 
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">

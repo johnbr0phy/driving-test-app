@@ -132,11 +132,11 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
   const faqItems = [
     {
       question: `¿Cuántas preguntas tiene el examen de permiso de ${state.name}?`,
-      answer: `El examen escrito de conocimientos del ${state.dmvName} de ${state.name} tiene ${state.writtenTestQuestions} preguntas. Necesitas responder correctamente al menos ${rawPassing} (${state.passingScore}%) para aprobar. Tigertest ofrece 200 preguntas de práctica para prepararte a fondo.`,
+      answer: `El examen escrito de conocimientos del ${state.dmvName} de ${state.name} tiene ${state.writtenTestQuestions} preguntas. Necesitas responder correctamente al menos ${rawPassing} (${state.passingScore}%) para aprobar. Tigertest ofrece 200 preguntas de práctica para prepararte a fondo.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `¿Qué calificación necesito para aprobar el examen del DMV de ${state.name}?`,
-      answer: `Necesitas una calificación de ${state.passingScore}% o más para aprobar el examen escrito del ${state.dmvName} de ${state.name}. Eso significa responder correctamente al menos ${rawPassing} de ${state.writtenTestQuestions} preguntas.`,
+      answer: `Necesitas una calificación de ${state.passingScore}% o más para aprobar el examen escrito del ${state.dmvName} de ${state.name}. Eso significa responder correctamente al menos ${rawPassing} de ${state.writtenTestQuestions} preguntas.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `¿Puedo tomar el examen de permiso de ${state.name} en línea?`,
@@ -150,7 +150,8 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
       question: `¿Qué pasa si repruebo el examen de permiso de ${state.name}?`,
       answer: landingInfo.retakeInfo,
     },
-  ];
+  // A line no official page confirmed is left empty in the data and not asked here.
+  ].filter((item) => item.answer);
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -373,12 +374,14 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
                 </p>
               </div>
 
+              {landingInfo.retakeInfo && (
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
                   Si Repruebas
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
               </div>
+              )}
 
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">

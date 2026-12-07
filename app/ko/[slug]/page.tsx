@@ -131,11 +131,11 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
   const faqItems = [
     {
       question: `${state.name} 운전면허 필기시험은 몇 문제인가요?`,
-      answer: `${state.name} ${state.dmvName}의 필기시험은 ${state.writtenTestQuestions}문제입니다. 합격하려면 최소 ${rawPassing}문제(${state.passingScore}%)를 맞혀야 합니다. Tigertest는 충분히 대비할 수 있도록 200개의 연습문제를 제공합니다.`,
+      answer: `${state.name} ${state.dmvName}의 필기시험은 ${state.writtenTestQuestions}문제입니다. 합격하려면 최소 ${rawPassing}문제(${state.passingScore}%)를 맞혀야 합니다. Tigertest는 충분히 대비할 수 있도록 200개의 연습문제를 제공합니다.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `${state.name} DMV 시험은 몇 점을 받아야 합격인가요?`,
-      answer: `${state.name} ${state.dmvName} 필기시험에 합격하려면 ${state.passingScore}% 이상을 받아야 합니다. 즉 ${state.writtenTestQuestions}문제 중 최소 ${rawPassing}문제를 맞혀야 합니다.`,
+      answer: `${state.name} ${state.dmvName} 필기시험에 합격하려면 ${state.passingScore}% 이상을 받아야 합니다. 즉 ${state.writtenTestQuestions}문제 중 최소 ${rawPassing}문제를 맞혀야 합니다.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `${state.name} 필기시험을 온라인으로 볼 수 있나요?`,
@@ -149,7 +149,8 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
       question: `${state.name} 필기시험에 불합격하면 어떻게 되나요?`,
       answer: landingInfo.retakeInfo,
     },
-  ];
+  // A line no official page confirmed is left empty in the data and not asked here.
+  ].filter((item) => item.answer);
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -366,12 +367,14 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
                 </p>
               </div>
 
+              {landingInfo.retakeInfo && (
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
                   불합격했을 때
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
               </div>
+              )}
 
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">

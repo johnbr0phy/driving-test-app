@@ -9,8 +9,8 @@
  *
  *   npx tsx scripts/build-state-bank-modules.ts [--check]
  *
- * Run it after adding a state version (tools/statebuild/add_state.py does).
- * --check fails when a file is missing or stale; tests/state-bank-modules.test.cjs runs it.
+ * Run it after adding a state version.
+ * --check fails when a file is missing or stale; tests/state-variant-specs.test.cjs runs it.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

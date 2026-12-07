@@ -19,11 +19,11 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
       "加州18岁以下申请人的笔试共46道题，您需要答对38题（83%）才能通过。"
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
-    onlineTestInfo: "请咨询California DMV。在线考试的规定经常变化，Tigertest尚未通过官方来源确认California的现行规定。"
+    onlineTestInfo: ""
   },
   NY: {
     retakeWaitTime: "1天",
-    retakeInfo: "请向New York DMV咨询重考的等待时间和费用。Tigertest尚未通过官方来源确认这些信息。",
+    retakeInfo: "",
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
@@ -36,7 +36,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
   },
   NJ: {
     retakeWaitTime: "14天",
-    retakeInfo: "请向New Jersey MVC咨询重考的等待时间和费用。Tigertest尚未通过官方来源确认这些信息。",
+    retakeInfo: "",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -48,7 +48,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
   },
   MA: {
     retakeWaitTime: "1天",
-    retakeInfo: "请向Massachusetts RMV咨询重考的等待时间和费用。Tigertest尚未通过官方来源确认这些信息。",
+    retakeInfo: "",
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
@@ -95,6 +95,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     onlineTestInfo: "不可以。马里兰州的知识考试须在MVA办公室参加。"
   },
   VA: {
+    passRule: "考试分两部分：10道交通标志题必须全部答对，30道常识题中至少答对24道。",
     retakeWaitTime: "15天",
     retakeInfo: "如果您未满18岁，须等满15天才能重考。如果您年满18岁，每天可以考一次。三次未通过后，您须完成驾驶培训课程的课堂部分。",
     handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",

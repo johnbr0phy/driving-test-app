@@ -36227,7 +36227,7 @@ export const EXAMS: ExamConfig[] = [uk2391, faaamp, ukaat3, fnp, ai200, ffii, ac
 
 /**
  * State versions built from data (lib/stateVariantSpecs.json) instead of a
- * hand-written config: one row per state, written by tools/statebuild/add_state.py.
+ * hand-written config: one row per state (docs/claude/v1-engine.md, "State variants").
  * The older state versions above are hand-written and stay as they are; every
  * new state of real estate, life & health and P&C goes through a row here.
  * tests/state-variant-specs.test.cjs pins the template to the hand-written ones.
@@ -36236,7 +36236,7 @@ export interface StateVariantSpec {
   /** Two-letter state code, e.g. "AZ". */
   code: string;
   name: string;
-  /** Free 50-wide store ID block (bands are listed in tools/statebuild/README.md). */
+  /** Free 50-wide store ID block (tests/state-variant-specs.test.cjs refuses a block already in use). */
   idBase: number;
   examLabel: string;
   fullName: string;

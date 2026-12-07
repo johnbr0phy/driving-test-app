@@ -3,7 +3,7 @@ import { StateLandingInfo } from "./stateLandingData";
 export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   AL: {
     retakeWaitTime: "Siguiente día hábil",
-    retakeInfo: "Consulta con el ALEA de Alabama el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.alea.gov/dps/driver-license/driver-manual",
     handbookName: "Alabama Driver Manual",
     notableRules: [
@@ -12,7 +12,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Todos los titulares de permiso menores de 18 años deben completar un mínimo de 30 horas de práctica de conducción supervisada, incluyendo 4 horas de noche."
     ],
     neighboringSlugs: ["mississippi", "tennessee", "georgia", "florida"],
-    onlineTestInfo: "Consulta con el ALEA de Alabama. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Alabama con una fuente oficial."
+    onlineTestInfo: ""
   },
   AK: {
     retakeWaitTime: "1 día",
@@ -28,7 +28,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   AZ: {
     retakeWaitTime: "Siguiente día hábil",
-    retakeInfo: "Consulta con el MVD de Arizona el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
@@ -41,7 +41,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   AR: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DFA de Arkansas el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.dfa.arkansas.gov/driver-services/driver-license/study-materials/",
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
@@ -50,7 +50,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de licencia intermedia menores de 18 años no pueden conducir entre las 11:00 PM y las 4:00 AM excepto por trabajo o emergencias."
     ],
     neighboringSlugs: ["missouri", "tennessee", "mississippi", "louisiana", "texas", "oklahoma"],
-    onlineTestInfo: "Consulta con el DFA de Arkansas. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Arkansas con una fuente oficial."
+    onlineTestInfo: ""
   },
   CA: {
     retakeWaitTime: "7 días",
@@ -63,7 +63,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "El examen escrito de California para menores de 18 años tiene 46 preguntas, y necesitas responder 38 correctamente (83%) para aprobar."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
-    onlineTestInfo: "Consulta con el DMV de California. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de California con una fuente oficial."
+    onlineTestInfo: ""
   },
   CO: {
     retakeWaitTime: "1 día",
@@ -76,7 +76,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Colorado requiere que todos los titulares de permiso menores de 18 años completen 50 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["wyoming", "nebraska", "kansas", "new-mexico", "utah"],
-    onlineTestInfo: "Consulta con el DMV de Colorado. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Colorado con una fuente oficial."
+    onlineTestInfo: ""
   },
   CT: {
     retakeWaitTime: "1 día",
@@ -89,11 +89,11 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de permiso de 16 y 17 años esperan 120 días (con formación en una escuela de manejo o secundaria) o 180 días (los demás) antes del examen práctico."
     ],
     neighboringSlugs: ["new-york", "massachusetts", "rhode-island"],
-    onlineTestInfo: "Consulta con el DMV de Connecticut. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Connecticut con una fuente oficial."
+    onlineTestInfo: ""
   },
   DE: {
     retakeWaitTime: "7 días",
-    retakeInfo: "Consulta con el DMV de Delaware el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.dmv.de.gov/driver-services/licenses/delaware-driver-manual",
     handbookName: "Delaware Driver Manual",
     notableRules: [
@@ -102,7 +102,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los conductores nuevos menores de 18 años no pueden llevar más de 1 pasajero menor de 18 años que no sea familiar durante los primeros 6 meses."
     ],
     neighboringSlugs: ["maryland", "pennsylvania", "new-jersey"],
-    onlineTestInfo: "Consulta con el DMV de Delaware. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Delaware con una fuente oficial."
+    onlineTestInfo: ""
   },
   DC: {
     retakeWaitTime: "3 días",
@@ -119,7 +119,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   FL: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el FLHSMV de Florida el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.flhsmv.gov/driver-licenses-id-cards/handbooks-manuals/",
     handbookName: "Florida Driver's Handbook",
     notableRules: [
@@ -139,7 +139,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los conductores menores de 18 años no pueden llevar más de 3 pasajeros menores de 21 años que no sean familiares durante los primeros 6 meses."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: "Consulta con el DDS de Georgia. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Georgia con una fuente oficial."
+    onlineTestInfo: ""
   },
   HI: {
     retakeWaitTime: "7 días",
@@ -156,7 +156,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   ID: {
     retakeWaitTime: "3 días",
-    retakeInfo: "Consulta con el ITD de Idaho el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://itd.idaho.gov/drive/manuals/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
@@ -168,7 +168,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   IL: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el SOS de Illinois el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
     handbookName: "Illinois Rules of the Road",
     notableRules: [
@@ -177,7 +177,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Todos los conductores de Illinois deben pasar un examen de visión en cada renovación de licencia."
     ],
     neighboringSlugs: ["indiana", "wisconsin", "iowa", "missouri", "kentucky"],
-    onlineTestInfo: "Consulta con el SOS de Illinois. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Illinois con una fuente oficial."
+    onlineTestInfo: ""
   },
   IN: {
     retakeWaitTime: "1 día",
@@ -194,7 +194,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   IA: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DOT de Iowa el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://iowadot.gov/mvd/driverslicense/manual",
     handbookName: "Iowa Driver's Manual",
     notableRules: [
@@ -206,7 +206,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   KS: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DMV de Kansas el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.ksrevenue.gov/dovmanuals.html",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
@@ -218,7 +218,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   KY: {
     retakeWaitTime: "7 días",
-    retakeInfo: "Consulta con el DMV de Kentucky el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://drive.ky.gov/driver-licensing/Pages/Driver-Manual.aspx",
     handbookName: "Kentucky Driver Manual",
     notableRules: [
@@ -231,7 +231,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   LA: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el OMV de Louisiana el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.expresslane.org/Pages/Driver-Guide.aspx",
     handbookName: "Louisiana Driver's Guide",
     notableRules: [
@@ -244,7 +244,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   ME: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el BMV de Maine el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.maine.gov/sos/bmv/licenses/motorist-handbook.html",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
@@ -253,7 +253,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Maine requiere 70 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
-    onlineTestInfo: "Consulta con el BMV de Maine. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Maine con una fuente oficial."
+    onlineTestInfo: ""
   },
   MD: {
     retakeWaitTime: "7 días",
@@ -268,7 +268,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MA: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el RMV de Massachusetts el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
@@ -280,7 +280,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MI: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el SOS de Michigan el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.michigan.gov/sos/resources/read-the-drivers-manual",
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
@@ -292,7 +292,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MN: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DVS de Minnesota el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://dps.mn.gov/divisions/dvs/forms-documents/Pages/drivers-manual.aspx",
     handbookName: "Minnesota Driver's Manual",
     notableRules: [
@@ -305,7 +305,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MS: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DPS de Mississippi el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.dps.ms.gov/driver-services/new-licenses",
     handbookName: "Mississippi Driver's Manual",
     notableRules: [
@@ -314,7 +314,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Mississippi requiere que los titulares de permiso mantengan el permiso por al menos 12 meses antes de tomar el examen para la licencia completa."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
-    onlineTestInfo: "Consulta con el DPS de Mississippi. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Mississippi con una fuente oficial."
+    onlineTestInfo: ""
   },
   MO: {
     retakeWaitTime: "1 día",
@@ -331,7 +331,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MT: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el MVD de Montana el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://dojmt.gov/driving/driver-licensing/",
     handbookName: "Montana Driver Manual",
     notableRules: [
@@ -339,11 +339,11 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Montana no tiene una prohibición estatal de teléfonos celulares de mano para conductores adultos, aunque enviar mensajes de texto mientras se conduce está prohibido."
     ],
     neighboringSlugs: ["north-dakota", "south-dakota", "wyoming", "idaho"],
-    onlineTestInfo: "Consulta con el MVD de Montana. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Montana con una fuente oficial."
+    onlineTestInfo: ""
   },
   NE: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DMV de Nebraska el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://dmv.nebraska.gov/dl/drivers-manuals",
     handbookName: "Nebraska Driver's Manual",
     notableRules: [
@@ -352,11 +352,11 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Nebraska requiere que los conductores menores de 18 años completen la educación vial y registren horas de conducción supervisada."
     ],
     neighboringSlugs: ["south-dakota", "iowa", "missouri", "kansas", "colorado", "wyoming"],
-    onlineTestInfo: "Consulta con el DMV de Nebraska. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Nebraska con una fuente oficial."
+    onlineTestInfo: ""
   },
   NV: {
     retakeWaitTime: "7 días",
-    retakeInfo: "El DMV de Nevada cobra $10 por cada repetición del examen. Su página de exámenes no indica un período de espera.",
+    retakeInfo: "Si repruebas, puedes volver a tomar el examen escrito de Nevada al día siguiente. El DMV de Nevada cobra $10 por cada repetición del examen.",
     handbookUrl: "https://dmvnv.com/dlstudyguide.htm",
     handbookName: "Nevada Driver's Handbook",
     notableRules: [
@@ -381,7 +381,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   NJ: {
     retakeWaitTime: "14 días",
-    retakeInfo: "Consulta con el MVC de New Jersey el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -393,7 +393,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   NM: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el MVD de New Mexico el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.mvd.newmexico.gov/drivers/driver-manuals/",
     handbookName: "New Mexico Driver Manual",
     notableRules: [
@@ -402,11 +402,11 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de licencia provisional no pueden conducir entre la medianoche y las 5:00 AM y están limitados a 1 pasajero menor de 21 años."
     ],
     neighboringSlugs: ["arizona", "utah", "colorado", "oklahoma", "texas"],
-    onlineTestInfo: "Consulta con el MVD de New Mexico. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de New Mexico con una fuente oficial."
+    onlineTestInfo: ""
   },
   NY: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DMV de New York el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
@@ -427,18 +427,18 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Todos los solicitantes de permiso menores de 18 años deben tener a un padre o tutor que firme la solicitud."
     ],
     neighboringSlugs: ["virginia", "tennessee", "georgia", "south-carolina"],
-    onlineTestInfo: "Consulta con el DMV de North Carolina. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de North Carolina con una fuente oficial."
+    onlineTestInfo: ""
   },
   ND: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DOT de North Dakota el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.dot.nd.gov/divisions/driverslicense/manuals.htm",
     handbookName: "North Dakota Non-Commercial Drivers License Manual",
     notableRules: [
       "Los titulares de permiso menores de 16 años deben completar un curso de educación vial aprobado por el estado."
     ],
     neighboringSlugs: ["montana", "south-dakota", "minnesota"],
-    onlineTestInfo: "Consulta con el DOT de North Dakota. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de North Dakota con una fuente oficial."
+    onlineTestInfo: ""
   },
   OH: {
     retakeWaitTime: "1 día",
@@ -490,7 +490,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   RI: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DMV de Rhode Island el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/licenses-permits/drivers-manual",
     handbookName: "Rhode Island Driver's Manual",
     notableRules: [
@@ -499,11 +499,11 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de licencia provisional limitada menores de 18 años no pueden conducir entre la 1:00 AM y las 5:00 AM."
     ],
     neighboringSlugs: ["connecticut", "massachusetts"],
-    onlineTestInfo: "Consulta con el DMV de Rhode Island. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Rhode Island con una fuente oficial."
+    onlineTestInfo: ""
   },
   SC: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DMV de South Carolina el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.scdmvonline.com/Driver-Services/Drivers-License/Drivers-License-Manual",
     handbookName: "South Carolina Driver's Manual",
     notableRules: [
@@ -516,14 +516,14 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   SD: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DPS de South Dakota el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://dps.sd.gov/driver-licensing/south-dakota-driver-license-manual",
     handbookName: "South Dakota Driver License Manual",
     notableRules: [
       "Los titulares de permiso deben aprobar tanto un examen escrito como uno de visión antes de recibir su permiso de instrucción."
     ],
     neighboringSlugs: ["north-dakota", "minnesota", "iowa", "nebraska", "wyoming", "montana"],
-    onlineTestInfo: "Consulta con el DPS de South Dakota. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de South Dakota con una fuente oficial."
+    onlineTestInfo: ""
   },
   TN: {
     retakeWaitTime: "7 días",
@@ -540,7 +540,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   TX: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DPS de Texas el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.dps.texas.gov/section/driver-license/texas-driver-handbook",
     handbookName: "Texas Driver Handbook",
     notableRules: [
@@ -562,11 +562,11 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de permiso deben registrar 40 horas de conducción supervisada (10 de noche) antes del examen práctico de manejo."
     ],
     neighboringSlugs: ["idaho", "wyoming", "colorado", "new-mexico", "arizona", "nevada"],
-    onlineTestInfo: "Consulta con el DLD de Utah. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Utah con una fuente oficial."
+    onlineTestInfo: ""
   },
   VT: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DMV de Vermont el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://dmv.vermont.gov/licenses/drivers-license/manual",
     handbookName: "Vermont Driver's Manual",
     notableRules: [
@@ -575,9 +575,10 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "El examen práctico de manejo de Vermont incluye un componente de conducción invernal cuando las condiciones lo ameritan."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "new-york"],
-    onlineTestInfo: "Consulta con el DMV de Vermont. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Vermont con una fuente oficial."
+    onlineTestInfo: ""
   },
   VA: {
+    passRule: "El examen tiene dos partes: debes responder correctamente las 10 preguntas sobre señales de tránsito y luego 24 de las 30 preguntas de conocimientos generales.",
     retakeWaitTime: "15 días",
     retakeInfo: "Si eres menor de 18 años, debes esperar 15 días completos para repetir el examen. Si tienes 18 años o más, puedes examinarte una vez al día. Tras tres reprobaciones, debes completar la parte teórica de un curso de formación de conductores.",
     handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
@@ -605,7 +606,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   WV: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el DMV de West Virginia el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://transportation.wv.gov/DMV/Drivers-Licensing/Pages/Drivers-Licensing.aspx",
     handbookName: "West Virginia Driver's Licensing Handbook",
     notableRules: [
@@ -614,7 +615,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los conductores de Nivel 2 menores de 18 años no pueden conducir entre las 10:00 PM y las 5:00 AM."
     ],
     neighboringSlugs: ["ohio", "pennsylvania", "maryland", "virginia", "kentucky"],
-    onlineTestInfo: "Consulta con el DMV de West Virginia. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de West Virginia con una fuente oficial."
+    onlineTestInfo: ""
   },
   WI: {
     retakeWaitTime: "1 día",
@@ -630,7 +631,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   WY: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Consulta con el WYDOT de Wyoming el tiempo de espera y la tarifa para repetir el examen. Tigertest aún no los ha confirmado con una fuente oficial.",
+    retakeInfo: "",
     handbookUrl: "https://www.dot.state.wy.us/home/driver_license_records/manuals.html",
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
@@ -638,7 +639,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de permiso deben completar un curso de educación vial aprobado por el estado o práctica de conducción supervisada."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],
-    onlineTestInfo: "Consulta con el WYDOT de Wyoming. Las reglas sobre exámenes en línea cambian con frecuencia, y Tigertest aún no ha confirmado la regla actual de Wyoming con una fuente oficial."
+    onlineTestInfo: ""
   }
 };
 

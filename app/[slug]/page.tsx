@@ -166,15 +166,15 @@ export default async function StateDMVPracticeTestPage({
   const rawPassing = state.passCount;
   // The real test, one fact per row. Every value is the state's own figure.
   const examFacts = [
-    { label: "Who gives the test", value: `${state.name} ${state.dmvName}` },
+    { label: "Who gives the test", value: landingInfo.testGivenBy ?? `${state.name} ${state.dmvName}` },
     { label: "Questions", value: `${state.writtenTestQuestions} multiple-choice questions` },
-    { label: "To pass", value: `${rawPassing} correct (${state.passingScore}%)` },
+    { label: "To pass", value: landingInfo.passRule ?? `${rawPassing} correct (${state.passingScore}%)` },
     { label: "Minimum permit age", value: permitAgeText(state.minPermitAge, "en") },
     { label: "If you fail", value: landingInfo.retakeInfo },
     { label: "Online test", value: landingInfo.onlineTestInfo },
     { label: "Official manual", value: landingInfo.handbookName },
-  ];
-  // Official pages this state's retake and online-test lines were read from (docs/dmv-state-sources).
+  ].filter((fact) => fact.value); // a rule no official page confirmed is left out
+  // Official pages read for this state in the last source check (docs/dmv-state-sources).
   const sourceCheck = (DMV_STATE_SOURCES as Record<string, { checked: string; sources: { title: string; url: string }[] }>)[state.code];
   // What this state's own questions cover, from the bank itself.
   const allStateQuestions = (dmvQuestions as Question[]).filter((q) => q.state === state.code);
@@ -194,11 +194,11 @@ export default async function StateDMVPracticeTestPage({
   const faqItems = [
     {
       question: `How many questions are on the ${state.name} permit test?`,
-      answer: `The ${state.name} ${state.dmvName} written knowledge test has ${state.writtenTestQuestions} questions. You need to answer at least ${rawPassing} correctly (${state.passingScore}%) to pass. Tigertest provides 200 practice questions to thoroughly prepare you.`,
+      answer: `The ${state.name} ${state.dmvName} written knowledge test has ${state.writtenTestQuestions} questions. You need to answer at least ${rawPassing} correctly (${state.passingScore}%) to pass. Tigertest provides 200 practice questions to thoroughly prepare you.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `What score do I need to pass the ${state.name} DMV test?`,
-      answer: `You need a score of ${state.passingScore}% or higher to pass the ${state.name} ${state.dmvName} written test. That means getting at least ${rawPassing} out of ${state.writtenTestQuestions} questions correct.`,
+      answer: `You need a score of ${state.passingScore}% or higher to pass the ${state.name} ${state.dmvName} written test. That means getting at least ${rawPassing} out of ${state.writtenTestQuestions} questions correct.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `Can I take the ${state.name} permit test online?`,
@@ -213,7 +213,8 @@ export default async function StateDMVPracticeTestPage({
       answer: landingInfo.retakeInfo,
     },
     ...(landingInfo.seo?.faq ?? []),
-  ];
+  // A line no official page confirmed is left empty in the data and not asked here.
+  ].filter((item) => item.answer);
 
   // JSON-LD: FAQ schema
   const faqJsonLd = {
@@ -283,7 +284,6 @@ export default async function StateDMVPracticeTestPage({
     ],
   };
 
-  // Testimonials data (reusing existing social proof from homepage)
   return (
     <div className="flex-1 bg-white dark:bg-gray-900 relative">
       <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
@@ -337,7 +337,7 @@ export default async function StateDMVPracticeTestPage({
             {landingInfo.seo?.h1 ?? `Free ${state.name} Permit Practice Test 2026`}
           </h1>
           <p className="text-lg md:text-xl text-gray-700 dark:text-gray-200 mb-8 max-w-2xl mx-auto">
-            {DMV_FREE_COUNTS.questions} practice questions from the official {landingInfo.handbookName},{" "}
+            {DMV_FREE_COUNTS.questions} practice questions written from the official {landingInfo.handbookName},{" "}
             {stateQuestionCount} of them on {state.name} law. Free to start, no account needed.
           </p>
           <Button asChild
@@ -412,7 +412,7 @@ export default async function StateDMVPracticeTestPage({
               ))}
             </dl>
             <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">
-              Source: the {landingInfo.handbookName} and the {state.name} {state.dmvName}. Rules change, so confirm them in the{" "}
+              Rules change, so confirm them in the{" "}
               <a
                 href={landingInfo.handbookUrl}
                 target="_blank"
@@ -426,8 +426,8 @@ export default async function StateDMVPracticeTestPage({
             </p>
             {sourceCheck && (
               <p className="text-sm text-gray-500 dark:text-gray-400 -mt-4 mb-8">
-                Retake and online-test rules checked on{" "}
-                {new Date(`${sourceCheck.checked}T12:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })} against:{" "}
+                Official pages last read on{" "}
+                {new Date(`${sourceCheck.checked}T12:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}:{" "}
                 {sourceCheck.sources.map((source, index) => (
                   <span key={source.url}>
                     {index > 0 && ", "}
@@ -519,8 +519,8 @@ export default async function StateDMVPracticeTestPage({
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
                   <strong>{DMV_FREE_COUNTS.tests} practice tests</strong> of 50 questions
-                  each. The real {state.dmvName} test has {state.writtenTestQuestions}, so
-                  each practice test covers more ground than the real one
+                  each. The real {state.dmvName} test has {state.writtenTestQuestions}
+                  {state.writtenTestQuestions < 50 ? ", so each practice test covers more ground than the real one" : ""}
                 </span>
               </li>
               <li className="flex items-start gap-3">

@@ -139,11 +139,11 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
     },
     {
       question: `Bài thi lấy giấy phép tập lái ở ${state.name} có bao nhiêu câu hỏi?`,
-      answer: `Bài thi viết của ${state.dmvName} ở ${state.name} có ${state.writtenTestQuestions} câu hỏi. Bạn cần trả lời đúng ít nhất ${rawPassing} câu (${state.passingScore}%) để đậu. Tigertest có 200 câu hỏi luyện thi giúp bạn chuẩn bị kỹ càng.`,
+      answer: `Bài thi viết của ${state.dmvName} ở ${state.name} có ${state.writtenTestQuestions} câu hỏi. Bạn cần trả lời đúng ít nhất ${rawPassing} câu (${state.passingScore}%) để đậu. Tigertest có 200 câu hỏi luyện thi giúp bạn chuẩn bị kỹ càng.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `Tôi cần bao nhiêu điểm để đậu bài thi DMV ở ${state.name}?`,
-      answer: `Bạn cần đạt ${state.passingScore}% trở lên để đậu bài thi viết của ${state.dmvName} ở ${state.name}. Nghĩa là trả lời đúng ít nhất ${rawPassing} trong ${state.writtenTestQuestions} câu hỏi.`,
+      answer: `Bạn cần đạt ${state.passingScore}% trở lên để đậu bài thi viết của ${state.dmvName} ở ${state.name}. Nghĩa là trả lời đúng ít nhất ${rawPassing} trong ${state.writtenTestQuestions} câu hỏi.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `Tôi có thể thi bài thi viết ở ${state.name} trực tuyến (online) không?`,
@@ -157,7 +157,8 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
       question: `Nếu tôi rớt bài thi ở ${state.name} thì sao?`,
       answer: landingInfo.retakeInfo,
     },
-  ];
+  // A line no official page confirmed is left empty in the data and not asked here.
+  ].filter((item) => item.answer);
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -395,12 +396,14 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
                 </p>
               </div>
 
+              {landingInfo.retakeInfo && (
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
                   Nếu Bạn Rớt
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
               </div>
+              )}
 
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">

@@ -17,11 +17,11 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
       "캘리포니아의 18세 미만 필기시험은 46문제이며, 합격하려면 38문제(83%)를 맞혀야 합니다."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
-    onlineTestInfo: "California DMV에 문의하세요. 온라인 시험 규정은 자주 바뀌며, Tigertest는 아직 공식 출처로 California의 현행 규정을 확인하지 못했습니다."
+    onlineTestInfo: ""
   },
   NY: {
     retakeWaitTime: "1일",
-    retakeInfo: "재응시 대기 기간과 수수료는 New York DMV에 문의하세요. Tigertest는 아직 공식 출처로 이를 확인하지 못했습니다.",
+    retakeInfo: "",
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
@@ -34,7 +34,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
   },
   NJ: {
     retakeWaitTime: "14일",
-    retakeInfo: "재응시 대기 기간과 수수료는 New Jersey MVC에 문의하세요. Tigertest는 아직 공식 출처로 이를 확인하지 못했습니다.",
+    retakeInfo: "",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -45,6 +45,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     onlineTestInfo: "뉴저지 지식 시험은 예약 후 MVC 운전 시험 센터에서 봅니다."
   },
   VA: {
+    passRule: "시험은 두 부분으로 나뉩니다. 도로 표지판 10문제를 모두 맞혀야 하고, 일반 지식 30문제 중 24문제를 맞혀야 합니다.",
     retakeWaitTime: "15일",
     retakeInfo: "18세 미만이면 재응시까지 만 15일을 기다려야 합니다. 18세 이상이면 하루에 한 번 응시할 수 있습니다. 세 번 불합격하면 운전 교육 과정의 이론 수업을 이수해야 합니다.",
     handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
@@ -80,11 +81,11 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
       "18세 미만 운전자는 첫 6개월 동안 가족이 아닌 21세 미만 승객을 3명 넘게 태울 수 없습니다."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: "Georgia DDS에 문의하세요. 온라인 시험 규정은 자주 바뀌며, Tigertest는 아직 공식 출처로 Georgia의 현행 규정을 확인하지 못했습니다."
+    onlineTestInfo: ""
   },
   IL: {
     retakeWaitTime: "1일",
-    retakeInfo: "재응시 대기 기간과 수수료는 Illinois SOS에 문의하세요. Tigertest는 아직 공식 출처로 이를 확인하지 못했습니다.",
+    retakeInfo: "",
     handbookUrl: "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
     handbookName: "Illinois Rules of the Road",
     notableRules: [
@@ -93,7 +94,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
       "일리노이의 모든 운전자는 면허를 갱신할 때마다 시력 검사를 통과해야 합니다."
     ],
     neighboringSlugs: ["indiana", "wisconsin", "iowa", "missouri", "kentucky"],
-    onlineTestInfo: "Illinois SOS에 문의하세요. 온라인 시험 규정은 자주 바뀌며, Tigertest는 아직 공식 출처로 Illinois의 현행 규정을 확인하지 못했습니다."
+    onlineTestInfo: ""
   },
   MD: {
     retakeWaitTime: "7일",
@@ -108,7 +109,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
   },
   TX: {
     retakeWaitTime: "1일",
-    retakeInfo: "재응시 대기 기간과 수수료는 Texas DPS에 문의하세요. Tigertest는 아직 공식 출처로 이를 확인하지 못했습니다.",
+    retakeInfo: "",
     handbookUrl: "https://www.dps.texas.gov/section/driver-license/texas-driver-handbook",
     handbookName: "Texas Driver Handbook",
     notableRules: [

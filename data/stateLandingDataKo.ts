@@ -20,9 +20,10 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   NY: {
+    passRule: "20문제 중 최소 14문제를 맞혀야 하며, 도로 표지판 4문제 중 최소 2문제를 맞혀야 합니다.",
     retakeWaitTime: "1일",
     retakeInfo: "",
-    handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
+    handbookUrl: "https://dmv.ny.gov/new-york-state-drivers-manual-practice-tests",
     handbookName: "New York State Driver's Manual",
     notableRules: [
       "뉴욕 DMV는 클래스 D 허가 시험을 20개 언어로 제공합니다.",
@@ -34,7 +35,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
   },
   NJ: {
     retakeWaitTime: "14일",
-    retakeInfo: "",
+    retakeInfo: "불합격하면 7일 후에 다시 응시할 수 있습니다.",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -48,7 +49,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     passRule: "시험은 두 부분으로 나뉩니다. 도로 표지판 10문제를 모두 맞혀야 하고, 일반 지식 30문제 중 24문제를 맞혀야 합니다.",
     retakeWaitTime: "15일",
     retakeInfo: "18세 미만이면 재응시까지 만 15일을 기다려야 합니다. 18세 이상이면 하루에 한 번 응시할 수 있습니다. 세 번 불합격하면 운전 교육 과정의 이론 수업을 이수해야 합니다.",
-    handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
+    handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "버지니아는 도로주행 시험을 보기 전에 임시 면허를 최소 9개월간 보유하도록 요구합니다.",
@@ -61,7 +62,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
   WA: {
     retakeWaitTime: "1일",
     retakeInfo: "불합격하면 재응시 전에 대기 기간이 있을 수 있습니다. 시험 장소에 문의하세요.",
-    handbookUrl: "https://www.dol.wa.gov/driver-licenses-permits-ids/drivers-guide",
+    handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "워싱턴은 18세 미만 초보 운전자 전원에게 중간 단계 면허(IDL)를 요구하며, 승객과 야간 운전에 제한이 적용됩니다.",
@@ -72,6 +73,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     onlineTestInfo: "워싱턴 지식 시험은 운전 교육 및 시험 장소에서 예약하세요."
   },
   GA: {
+    passRule: "시험은 도로 표지판과 도로 규칙 두 과목으로 나뉘며 과목당 20문제입니다. 각 과목에서 20문제 중 15문제를 맞혀야 합니다.",
     retakeWaitTime: "1일",
     retakeInfo: "재응시하려면 최소 하루를 기다려야 하며, 두 번째 이후 불합격 시에는 최소 7일을 기다려야 합니다. 응시할 때마다 수수료를 냅니다.",
     handbookUrl: "https://dds.georgia.gov/drivers-manual",
@@ -81,7 +83,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
       "18세 미만 운전자는 첫 6개월 동안 가족이 아닌 21세 미만 승객을 3명 넘게 태울 수 없습니다."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: ""
+    onlineTestInfo: "지식 시험은 모든 DDS 고객 서비스 센터에서 예약 없이 방문하여 응시합니다."
   },
   IL: {
     retakeWaitTime: "1일",
@@ -99,7 +101,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
   MD: {
     retakeWaitTime: "7일",
     retakeInfo: "메릴랜드 지식 시험에 불합격하면 다음 날 재응시할 수 있습니다.",
-    handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
+    handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
       "메릴랜드는 도로주행 시험 전에 60시간의 보호자 동반 운전(야간 10시간)을 요구합니다."
@@ -109,8 +111,8 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
   },
   TX: {
     retakeWaitTime: "1일",
-    retakeInfo: "",
-    handbookUrl: "https://www.dps.texas.gov/section/driver-license/texas-driver-handbook",
+    retakeInfo: "첫 응시에서 합격하지 못하면 신청서는 90일 동안 유지됩니다. 90일이 지나거나 세 번 불합격하면 새로 신청하고 수수료를 다시 내야 합니다.",
+    handbookUrl: "https://www.dps.texas.gov/internetforms/getForm.ashx?id=DL-7.pdf",
     handbookName: "Texas Driver Handbook",
     notableRules: [
       "텍사스는 주의 분산 운전에 관한 무료 온라인 교육인 Impact Texas Drivers(iTD) 과정 이수를 요구합니다.",
@@ -118,12 +120,12 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
       "18세 미만 임시 면허 소지자는 자정부터 오전 5시까지 운전할 수 없고 21세 미만 승객을 1명 넘게 태울 수 없습니다."
     ],
     neighboringSlugs: ["new-mexico", "oklahoma", "arkansas", "louisiana"],
-    onlineTestInfo: "네. 텍사스에서는 25세 미만 최초 신청자에 한해 승인된 운전 교육 과정 제공업체를 통해 온라인으로 필기시험을 볼 수 있습니다."
+    onlineTestInfo: "지식 시험은 운전 교육 과정의 이론 수업 중에 보거나 운전면허 사무소에서 봅니다."
   },
   PA: {
     retakeWaitTime: "1일",
     retakeInfo: "펜실베이니아 지식 시험에 불합격하면 다음 영업일에 재응시할 수 있습니다.",
-    handbookUrl: "https://www.dot.state.pa.us/Public/DVSPubsForms/BDL/BDL%20Manuals/Manuals/PA%20Drivers%20Manual%20By%20Chapter/English/PUB%2095.pdf",
+    handbookUrl: "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual",
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "임시 면허 소지자는 65시간의 보호자 동반 운전(야간 10시간, 악천후 5시간)을 기록해야 합니다.",

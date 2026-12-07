@@ -32,7 +32,9 @@ test('a line that is empty in English is empty in every language', () => {
         assert.equal(!info[key], !stateLandingData[code][key], `${lang} ${code} ${key}`);
       }
     }
-    assert.ok(!stateLandingData.VA.passRule || data.VA?.passRule || !data.VA, `${lang}: Virginia pass rule`);
+    for (const [code, info] of Object.entries(data)) {
+      assert.equal(!!info.passRule, !!stateLandingData[code].passRule, `${lang} ${code} passRule`);
+    }
   }
 });
 

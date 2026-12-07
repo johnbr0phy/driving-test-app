@@ -36,7 +36,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   AL: {
     retakeWaitTime: "",
     retakeInfo: "",
-    handbookUrl: "https://www.alea.gov/dps/driver-license/driver-manual",
+    handbookUrl: "https://www.alea.gov/dps/driver-license/driver-license-manuals",
     handbookName: "Alabama Driver Manual",
     notableRules: [
       "Alabama uses a Graduated Driver License (GDL) system for drivers under 18, with restrictions on nighttime driving and passengers.",
@@ -60,7 +60,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   AZ: {
     retakeWaitTime: "",
-    retakeInfo: "",
+    retakeInfo: "Teens get three attempts to pass the test within 12 months.",
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
@@ -72,9 +72,10 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Yes. Arizona offers Permit Test @ Home through AZMVDNow.gov. You can also test at an MVD office or an authorized third party."
   },
   AR: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.dfa.arkansas.gov/driver-services/driver-license/study-materials/",
+    testGivenBy: "Arkansas State Police",
+    retakeWaitTime: "5 days",
+    retakeInfo: "If you fail the knowledge test, you must wait five calendar days before you retake it.",
+    handbookUrl: "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf",
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
       "Arkansas allows learner's permits at age 14 with a parent or guardian's consent.",
@@ -115,7 +116,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   CO: {
     retakeWaitTime: "Next business day",
     retakeInfo: "You must wait until the next business day to retake the Colorado written test.",
-    handbookUrl: "https://dmv.colorado.gov/driver-guide",
+    handbookUrl: "https://dmv.colorado.gov/drivereducation",
     handbookName: "Colorado Driver Handbook",
     notableRules: [
       "Colorado requires permit holders under 16 to hold their permit for 12 months before taking the road test.",
@@ -123,12 +124,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Colorado requires all permit holders under 18 to complete 50 hours of supervised driving (10 hours at night)."
     ],
     neighboringSlugs: ["wyoming", "nebraska", "kansas", "new-mexico", "utah"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Yes. Colorado offers the @Home Driving Knowledge Test. Test-takers younger than 19 need an adult older than 19 as a proxy. You can also test at a DMV office or a third-party school."
   },
   CT: {
     retakeWaitTime: "7 days",
     retakeInfo: "If you fail the Connecticut knowledge test, you must wait seven days before you retake it.",
-    handbookUrl: "https://portal.ct.gov/dmv/licenses/license-manuals",
+    handbookUrl: "https://portal.ct.gov/dmv/licenses-permits-ids/ct-drivers-manuals",
     handbookName: "Connecticut Driver's Manual",
     notableRules: [
       "Connecticut requires 16- and 17-year-old permit holders to complete at least 40 hours of behind-the-wheel training.",
@@ -136,12 +137,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Permit holders aged 16 and 17 wait 120 days (with commercial or school driver training) or 180 days (all others) before the road test."
     ],
     neighboringSlugs: ["new-york", "massachusetts", "rhode-island"],
-    onlineTestInfo: ""
+    onlineTestInfo: "No. All testing must be done in person at a DMV office, by appointment."
   },
   DE: {
     retakeWaitTime: "",
     retakeInfo: "",
-    handbookUrl: "https://www.dmv.de.gov/driver-services/licenses/delaware-driver-manual",
+    handbookUrl: "https://dmv.de.gov/forms/driver_serv_forms/pdfs/dr_frm_manual.pdf",
     handbookName: "Delaware Driver Manual",
     notableRules: [
       "Delaware requires learner's permit holders to be at least 16 years old.",
@@ -154,7 +155,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   DC: {
     retakeWaitTime: "3 days",
     retakeInfo: "You can take the test again after three full calendar days. After six failures in 12 months, you must wait 12 months for the next test.",
-    handbookUrl: "https://dmv.dc.gov/page/driver-knowledge-test",
+    handbookUrl: "https://dmv.dc.gov/publication/dc-dmv-automobile-driver-manual",
     handbookName: "DC Driver Knowledge Test Guide",
     notableRules: [
       "DC requires learner's permit holders to be at least 16 years old.",
@@ -166,7 +167,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   FL: {
     retakeWaitTime: "",
-    retakeInfo: "",
+    retakeInfo: "The retest fee for the Class E Knowledge Exam is $10. FLHSMV does not list a waiting period.",
     handbookUrl: "https://www.flhsmv.gov/driver-licenses-id-cards/handbooks-manuals/",
     handbookName: "Florida Driver's Handbook",
     notableRules: [
@@ -182,6 +183,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Yes, if you are under 18. Approved third-party administrators give the Class E Knowledge Exam online, with a Parent Proctoring Form. Everyone else takes it at a service center."
   },
   GA: {
+    passRule: "The exam has two tests, Road Signs and Road Rules, with 20 questions each. You must answer 15 of 20 correctly on each one.",
     retakeWaitTime: "1 day",
     retakeInfo: "You must wait at least one day to retest, and at least 7 days after a second or later failure. You pay the fee each time.",
     handbookUrl: "https://dds.georgia.gov/drivers-manual",
@@ -191,7 +193,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Drivers under 18 cannot carry more than 3 passengers under 21 who are not family members for the first 6 months."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: "",
+    onlineTestInfo: "Knowledge exams are given on a walk-in basis at every DDS Customer Service Center.",
     seo: {
       title: "Georgia Permit Practice Test 2026 - Free DDS Practice Test (GA) | Tigertest",
       description: "Free Georgia DDS practice test for the Georgia permit test: 40 questions on the DDS knowledge exam and 30 right to pass. 200 questions from the Georgia DDS Driver's Manual.",
@@ -209,9 +211,10 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     },
   },
   HI: {
+    testGivenBy: "County driver licensing offices",
     retakeWaitTime: "7 days",
     retakeInfo: "If you fail the Hawaii written test, you must wait seven days before you retake it.",
-    handbookUrl: "https://hidot.hawaii.gov/highways/home/driver-licensing/hawaii-drivers-manual/",
+    handbookUrl: "https://hidot.hawaii.gov/highways/library/motor-vehicle-safety-office/",
     handbookName: "Hawaii Driver's Manual",
     notableRules: [
       "Hawaii requires permit holders to hold their permit for at least 180 days before taking the road test.",
@@ -222,9 +225,10 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Yes. Hawaii residents can take the Class 3 written test online at knowtodrive.com/hawaii on a desktop or laptop with a webcam. Applicants under 18 need an adult over 21 present."
   },
   ID: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://itd.idaho.gov/drive/manuals/",
+    testGivenBy: "County sheriff's driver's license offices",
+    retakeWaitTime: "3 days",
+    retakeInfo: "If you fail a knowledge test, you must wait three days to retest and pay the knowledge test fee again.",
+    handbookUrl: "https://itd.idaho.gov/guide/driving-handbooks/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
       "Idaho allows learner's permits at 14 years and 6 months with a completed driver education course.",
@@ -247,6 +251,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   IN: {
+    passRule: "You need 80% or higher on each of the two parts of the exam, traffic signs and traffic maneuvers.",
     retakeWaitTime: "Next business day",
     retakeInfo: "If you fail an Indiana knowledge exam, you must wait until the next business day to take another.",
     handbookUrl: "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
@@ -260,21 +265,21 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "No. The Indiana knowledge exam is computer-based and is taken at a BMV branch. Arrive at least 30 minutes before the branch closes."
   },
   IA: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://iowadot.gov/mvd/driverslicense/manual",
+    retakeWaitTime: "None",
+    retakeInfo: "If you fail, you may repeat the test at the examiner's discretion. Iowa sets no fixed waiting period.",
+    handbookUrl: "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests/drivers-manual",
     handbookName: "Iowa Driver's Manual",
     notableRules: [
-      "Iowa's knowledge test has 35 questions, and you must answer 28 correctly (80%) to pass.",
+      "Iowa's permit test has 25 questions, and you must answer 80 percent correctly to pass.",
       "Intermediate license holders under 18 are restricted from driving between 12:30 AM and 5:00 AM."
     ],
     neighboringSlugs: ["minnesota", "wisconsin", "illinois", "missouri", "nebraska", "south-dakota"],
     onlineTestInfo: "Iowa DOT lists an online permit test called Skip the Trip. See its page for who can use it."
   },
   KS: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.ksrevenue.gov/dovmanuals.html",
+    retakeWaitTime: "Next working day",
+    retakeInfo: "You can retake the written test the next working day after paying a re-exam fee. You get four chances, and after a fourth failure you must wait at least six months.",
+    handbookUrl: "https://www.ksrevenue.gov/pdf/dlhb.pdf",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
       "Restricted license holders under 16 cannot drive between 9:00 PM and 5:00 AM.",
@@ -285,9 +290,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   KY: {
     testGivenBy: "Kentucky State Police",
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://drive.ky.gov/driver-licensing/Pages/Driver-Manual.aspx",
+    retakeWaitTime: "Next available day",
+    retakeInfo: "If you fail the written test, you may return the next available day to retake it.",
+    handbookUrl: "https://www.kentuckystatepolice.ky.gov/driver-testing",
     handbookName: "Kentucky Driver Manual",
     notableRules: [
       "Kentucky requires permit holders to hold their permit for at least 180 days before taking the road test.",
@@ -299,9 +304,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   LA: {
     testGivenBy: "Your driver education provider",
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.expresslane.org/Pages/Driver-Guide.aspx",
+    retakeWaitTime: "None",
+    retakeInfo: "If you fail the knowledge exam, you may retake it once on the same day if time allows.",
+    handbookUrl: "https://expresslane.la.gov/omv/resources/driver-manuals/",
     handbookName: "Louisiana Driver's Guide",
     notableRules: [
       "Louisiana requires all first-time drivers under 18 to complete a state-approved driver education course.",
@@ -314,7 +319,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   ME: {
     retakeWaitTime: "",
     retakeInfo: "",
-    handbookUrl: "https://www.maine.gov/sos/bmv/licenses/motorist-handbook.html",
+    handbookUrl: "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
       "Maine requires permit holders under 18 to hold their permit for at least 6 months before taking the road test.",
@@ -322,12 +327,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Maine requires 70 hours of supervised driving (10 hours at night)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Written exams are offered on a scheduled basis at Motor Vehicle branch offices."
   },
   MD: {
     retakeWaitTime: "1 day",
     retakeInfo: "If you fail the Maryland knowledge test, you may retake it the next day.",
-    handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
+    handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
       "Maryland requires 60 hours of supervised driving (10 at night) before taking the road test."
@@ -348,9 +353,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Yes. You can take the learner's permit exam online or at an RMV Service Center. The online exam needs a computer with a working camera, not a phone or tablet."
   },
   MI: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.michigan.gov/sos/resources/read-the-drivers-manual",
+    retakeWaitTime: "1 day",
+    retakeInfo: "If you fail at an office, you must reschedule and take the test again on a different day.",
+    handbookUrl: "https://www.michigan.gov/sos/resources/forms/what-every-driver-must-know",
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
       "Michigan uses a two-level graduated licensing system (Level 1 and Level 2) for drivers under 18.",
@@ -360,9 +365,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Yes, if you are 18 or older: take the written test at Michigan.gov/SOSOnlineTesting with a webcam. The online option does not cover applicants under 18."
   },
   MN: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://dps.mn.gov/divisions/dvs/forms-documents/Pages/drivers-manual.aspx",
+    retakeWaitTime: "1 day",
+    retakeInfo: "You may take one written test per day. After two consecutive failures, a $10 fee is charged for the third and each later test.",
+    handbookUrl: "https://dps.mn.gov/divisions/dvs/license-and-id/class-d-regular-dl/class-d-dl-forms-documents-and-manuals",
     handbookName: "Minnesota Driver's Manual",
     notableRules: [
       "Minnesota prohibits all cell phone use (handheld and hands-free) for drivers under 18.",
@@ -370,12 +375,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Minnesota requires permit holders to hold the permit for at least 6 months and complete 40 hours of supervised driving."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
-    onlineTestInfo: "Yes. Minnesota lets approved third-party proctors give the Class D knowledge test online. You can also test at a DVS exam station."
+    onlineTestInfo: "Partly. Approved third-party proctors give the Class D knowledge test at their own sites, and DVS exam stations give it too. It is not taken at home."
   },
   MS: {
     retakeWaitTime: "",
     retakeInfo: "",
-    handbookUrl: "https://www.dps.ms.gov/driver-services/new-licenses",
+    handbookUrl: "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver's%20Manual.pdf",
     handbookName: "Mississippi Driver's Manual",
     notableRules: [
       "Mississippi allows learner's permits at age 15 with parental consent.",
@@ -383,13 +388,13 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Mississippi requires permit holders to hold the permit for at least 12 months before testing for a full license."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
-    onlineTestInfo: ""
+    onlineTestInfo: "No. All knowledge exams must be taken in person."
   },
   MO: {
     testGivenBy: "Missouri State Highway Patrol",
     retakeWaitTime: "None",
     retakeInfo: "You may take a Missouri written test up to two times per day until you pass.",
-    handbookUrl: "https://dor.mo.gov/driver-license/manuals/",
+    handbookUrl: "https://dor.mo.gov/driver-license/guide/",
     handbookName: "Missouri Driver Guide",
     notableRules: [
       "Missouri requires permit holders to hold their permit for at least 182 days before taking the road test.",
@@ -401,8 +406,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   MT: {
     retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://dojmt.gov/driving/driver-licensing/",
+    retakeInfo: "Your licensing receipt is valid for one year and allows three attempts to pass the required examinations.",
+    handbookUrl: "https://mvdmt.gov/wp-content/uploads/2026/05/25-0100M-Montana-Driver-Manual-English-05.26.pdf",
     handbookName: "Montana Driver Manual",
     notableRules: [
       "Montana allows learner's permits at 14 years and 6 months with a completed driver education course.",
@@ -412,9 +417,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   NE: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://dmv.nebraska.gov/dl/drivers-manuals",
+    retakeWaitTime: "1 day",
+    retakeInfo: "You cannot retest the same day, and you must wait one day between tests. After a sixth failure you must take an approved driver training course or wait 90 days.",
+    handbookUrl: "https://dmv.nebraska.gov/dl/manuals",
     handbookName: "Nebraska Driver's Manual",
     notableRules: [
       "Nebraska allows learner's permits (Provisional Operator's Permit) at age 14.",
@@ -427,7 +432,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   NV: {
     retakeWaitTime: "1 day",
     retakeInfo: "If you fail, you can retake the Nevada written test the next day. The Nevada DMV charges $10 for each retest.",
-    handbookUrl: "https://dmvnv.com/dlstudyguide.htm",
+    handbookUrl: "https://dmv.nv.gov/dlhandbook.htm",
     handbookName: "Nevada Driver's Handbook",
     notableRules: [
       "Permit holders must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
@@ -450,8 +455,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "No. New Hampshire gives its knowledge tests on a touch screen system at the DMV, by appointment only."
   },
   NJ: {
-    retakeWaitTime: "",
-    retakeInfo: "",
+    retakeWaitTime: "7 days",
+    retakeInfo: "If you fail, you can retest in 7 days.",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -462,9 +467,10 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "The New Jersey knowledge test is taken by appointment at an MVC driver testing center."
   },
   NM: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.mvd.newmexico.gov/drivers/driver-manuals/",
+    passRule: "A score of 70% or better.",
+    retakeWaitTime: "None",
+    retakeInfo: "You may retake the test as soon as you want, even the same day, but not more than twice in one week. After three failures you must wait six months.",
+    handbookUrl: "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/download-manuals/",
     handbookName: "New Mexico Driver Manual",
     notableRules: [
       "New Mexico allows learner's permits at age 15 with parent consent.",
@@ -475,9 +481,10 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   NY: {
+    passRule: "At least 14 of the 20 questions, including at least 2 of the 4 road sign questions.",
     retakeWaitTime: "",
     retakeInfo: "",
-    handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
+    handbookUrl: "https://dmv.ny.gov/new-york-state-drivers-manual-practice-tests",
     handbookName: "New York State Driver's Manual",
     notableRules: [
       "The New York DMV offers the Class D permit test in 20 languages.",
@@ -505,7 +512,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   NC: {
     retakeWaitTime: "7 days",
     retakeInfo: "If you fail the North Carolina knowledge test, you may retake it in seven calendar days.",
-    handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbook.aspx",
+    handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbooks.aspx",
     handbookName: "North Carolina Driver's Handbook",
     notableRules: [
       "North Carolina requires permit holders under 18 to hold the permit for at least 12 months.",
@@ -513,18 +520,18 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "All permit applicants under 18 must have a parent or guardian sign the application."
     ],
     neighboringSlugs: ["virginia", "tennessee", "georgia", "south-carolina"],
-    onlineTestInfo: ""
+    onlineTestInfo: "The knowledge test is taken in person at a driver license office."
   },
   ND: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.dot.nd.gov/divisions/driverslicense/manuals.htm",
+    retakeWaitTime: "1 day",
+    retakeInfo: "At a Driver License Site you get one attempt per day, at $5 per attempt.",
+    handbookUrl: "https://www.dot.nd.gov/driver/noncommercial-driver-license-manual",
     handbookName: "North Dakota Non-Commercial Drivers License Manual",
     notableRules: [
       "Permit holders under 16 must complete a state-approved driver education course."
     ],
     neighboringSlugs: ["montana", "south-dakota", "minnesota"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Yes. You can take the knowledge test online at nd.knowtodrive.com or in person at a North Dakota Driver License Site."
   },
   OH: {
     retakeWaitTime: "1 day",
@@ -542,10 +549,10 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     testGivenBy: "Service Oklahoma",
     retakeWaitTime: "",
     retakeInfo: "You get two online attempts, and after that you test in person. Each failed attempt adds a $4 fee.",
-    handbookUrl: "https://oklahoma.gov/dps/obtain-a-driver-license-id-card/handbooks.html",
+    handbookUrl: "https://oklahoma.gov/content/dam/service-oklahoma/Documents/OklahomaDriverManual.pdf",
     handbookName: "Oklahoma Driver's Manual",
     notableRules: [
-      "Learner's permit holders must be at least 15 years and 6 months old.",
+      "You can get a learner permit at 15 if you are enrolled in an approved driver education course.",
       "Intermediate license holders under 16 and a half cannot drive between 10:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["kansas", "missouri", "arkansas", "texas", "new-mexico", "colorado"],
@@ -554,7 +561,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   OR: {
     retakeWaitTime: "",
     retakeInfo: "You can take an online knowledge test twice in any 24-hour period. After four online attempts you test at a DMV office.",
-    handbookUrl: "https://www.oregon.gov/odot/dmv/pages/driverid/manual.aspx",
+    handbookUrl: "https://www.oregon.gov/odot/DMV/pages/form/manuals.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
       "Permit holders must log 50 hours of supervised driving (10 at night) and hold the permit for at least 6 months.",
@@ -566,7 +573,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   PA: {
     retakeWaitTime: "Next business day",
     retakeInfo: "If you fail the Pennsylvania knowledge test, you can retake it the following business day.",
-    handbookUrl: "https://www.dot.state.pa.us/Public/DVSPubsForms/BDL/BDL%20Manuals/Manuals/PA%20Drivers%20Manual%20By%20Chapter/English/PUB%2095.pdf",
+    handbookUrl: "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual",
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "Permit holders must log 65 hours of supervised driving (10 at night, 5 in bad weather).",
@@ -591,7 +598,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   SC: {
     retakeWaitTime: "",
     retakeInfo: "",
-    handbookUrl: "https://www.scdmvonline.com/Driver-Services/Drivers-License/Drivers-License-Manual",
+    handbookUrl: "https://dmv.sc.gov/sites/scdmv/files/2026-12/Class%20D%20Driver's%20Manual.pdf",
     handbookName: "South Carolina Driver's Manual",
     notableRules: [
       "South Carolina requires permit holders to hold the permit for at least 180 days before taking the road test.",
@@ -602,9 +609,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "The South Carolina knowledge test is taken at an SCDMV branch. Arrive before 4 p.m."
   },
   SD: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://dps.sd.gov/driver-licensing/south-dakota-driver-license-manual",
+    retakeWaitTime: "Next working day",
+    retakeInfo: "If you fail, you may not retest before the next working day. You are allowed three attempts on one fee.",
+    handbookUrl: "https://www.sd.gov/sys_attachment.do?sys_id=d5f0bacd87934350e0410f28cebb35bf",
     handbookName: "South Dakota Driver License Manual",
     notableRules: [
       "Permit holders must pass both a written and vision test before receiving their instruction permit."
@@ -615,7 +622,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   TN: {
     retakeWaitTime: "1 day",
     retakeInfo: "After a failed online test you must wait 24 hours. You may take the online test two times at most.",
-    handbookUrl: "https://www.tn.gov/safety/driver-services/classd/dlmanual.html",
+    handbookUrl: "https://www.tn.gov/content/dam/tn/safety/documents/DL_Manual.pdf",
     handbookName: "Tennessee Comprehensive Driver License Manual",
     notableRules: [
       "Tennessee requires permit holders to hold the permit for at least 180 days before taking the road test.",
@@ -627,8 +634,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   TX: {
     retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.dps.texas.gov/section/driver-license/texas-driver-handbook",
+    retakeInfo: "If you do not pass on your first attempt, your application is held for 90 days. After 90 days or three failed exams, you need a new application and fee.",
+    handbookUrl: "https://www.dps.texas.gov/internetforms/getForm.ashx?id=DL-7.pdf",
     handbookName: "Texas Driver Handbook",
     notableRules: [
       "Texas requires completion of the Impact Texas Drivers (iTD) course, a free online awareness course about distracted driving.",
@@ -636,12 +643,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Provisional license holders under 18 cannot drive between midnight and 5:00 AM or carry more than 1 passenger under 21."
     ],
     neighboringSlugs: ["new-mexico", "oklahoma", "arkansas", "louisiana"],
-    onlineTestInfo: "Yes, Texas allows the knowledge test to be taken online through approved driver education course providers for first-time applicants under 25."
+    onlineTestInfo: "The knowledge exam is taken during the classroom portion of driver education or at a driver license office."
   },
   UT: {
     retakeWaitTime: "None",
     retakeInfo: "You can take the Utah written test twice in one day. After three failures you pay a second fee.",
-    handbookUrl: "https://dld.utah.gov/driver-resources/driver-handbooks/",
+    handbookUrl: "https://dld.utah.gov/wp-content/uploads/Driver-Handbook-2026.pdf",
     handbookName: "Utah Driver Handbook",
     notableRules: [
       "Utah sets its DUI limit at a BAC of 0.05%, lower than the 0.08% limit most states use.",
@@ -649,12 +656,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Permit holders must log 40 hours of supervised driving (10 at night) before the road test."
     ],
     neighboringSlugs: ["idaho", "wyoming", "colorado", "new-mexico", "arizona", "nevada"],
-    onlineTestInfo: ""
+    onlineTestInfo: "The written knowledge test is taken at a Driver License Division office."
   },
   VT: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://dmv.vermont.gov/licenses/drivers-license/manual",
+    retakeWaitTime: "1 day",
+    retakeInfo: "If you fail a knowledge test, you must wait at least one day before retaking it.",
+    handbookUrl: "https://dmv.vermont.gov/sites/dmv/files/documents/VN-007-Drivers_Manual.pdf",
     handbookName: "Vermont Driver's Manual",
     notableRules: [
       "Vermont requires permit holders under 18 to hold the permit for at least 12 months.",
@@ -662,13 +669,13 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Vermont's road test includes a winter driving component when conditions warrant."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "new-york", "maine"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Yes. The learner permit test is taken online only, at mydmv.vermont.gov. It is no longer given in DMV offices."
   },
   VA: {
     passRule: "The exam has two parts: you must answer all 10 road sign questions correctly, then 24 of the 30 general knowledge questions.",
     retakeWaitTime: "15 days (under 18)",
     retakeInfo: "If you are under 18, you must wait a full 15 days to retake the exam. If you are 18 or older, you can test once per day. After three failures you must complete the classroom part of a driver training course.",
-    handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
+    handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "Virginia requires permit holders to hold the permit for at least 9 months before taking the road test.",
@@ -681,7 +688,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   WA: {
     retakeWaitTime: "",
     retakeInfo: "If you do not pass, there may be a waiting period before you can retest. Ask your testing location.",
-    handbookUrl: "https://www.dol.wa.gov/driver-licenses-permits-ids/drivers-guide",
+    handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington requires an intermediate license (IDL) for all new drivers under 18, with passenger and nighttime restrictions.",
@@ -692,9 +699,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Schedule the Washington knowledge test at a driver training and testing location."
   },
   WV: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://transportation.wv.gov/DMV/Drivers-Licensing/Pages/Drivers-Licensing.aspx",
+    retakeWaitTime: "7 days",
+    retakeInfo: "If you fail, you must wait seven days before you retake the test.",
+    handbookUrl: "https://dmv.wv.gov/driver-services/drivers/drivers-licensing-handbooks",
     handbookName: "West Virginia Driver's Licensing Handbook",
     notableRules: [
       "West Virginia uses a Graduated Driver Licensing (GDL) program with Level 1 (instruction permit), Level 2 (intermediate), and Level 3 (full) licenses.",
@@ -702,12 +709,13 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Level 2 drivers under 18 cannot drive between 10:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["ohio", "pennsylvania", "maryland", "virginia", "kentucky"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Yes. West Virginia offers an online knowledge test you can take at home on a computer with a webcam. You then bring your completion certificate to a DMV office."
   },
   WI: {
+    passRule: "40 of the 50 knowledge questions (80%). A separate 15-question highway signs test is also required, with 12 correct.",
     retakeWaitTime: "1 day",
     retakeInfo: "You may retake the test no sooner than the next day, up to five times in one year. Online, you get two attempts.",
-    handbookUrl: "https://wisconsindot.gov/Pages/dmv/teen-driver/yr-fsrt-lcns/study-guide.aspx",
+    handbookUrl: "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/handbook.aspx",
     handbookName: "Wisconsin Motorists' Handbook",
     notableRules: [
       "Permit holders must hold the permit for at least 6 months and log 30 hours of supervised driving (10 at night).",
@@ -717,16 +725,16 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Yes, for ages 15 to 17. A parent or guardian must monitor the online test. Everyone else tests at a DMV service center."
   },
   WY: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://www.dot.state.wy.us/home/driver_license_records/manuals.html",
+    retakeWaitTime: "None",
+    retakeInfo: "If you fail the written test, you may take the same written test only twice in one day.",
+    handbookUrl: "https://www.dot.state.wy.us/home/driver_license_records/formsapplications/driver-manuals.html",
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
       "Wyoming allows learner's permits at age 15 with parental consent.",
       "Permit holders must complete a state-approved driver education course or supervised driving practice."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],
-    onlineTestInfo: ""
+    onlineTestInfo: "The written exam is taken in person at a local driver exam office."
   }
 };
 

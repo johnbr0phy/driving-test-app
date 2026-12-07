@@ -4,7 +4,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   AL: {
     retakeWaitTime: "Siguiente día hábil",
     retakeInfo: "",
-    handbookUrl: "https://www.alea.gov/dps/driver-license/driver-manual",
+    handbookUrl: "https://www.alea.gov/dps/driver-license/driver-license-manuals",
     handbookName: "Alabama Driver Manual",
     notableRules: [
       "Alabama usa un sistema de Licencia de Conducir Gradual (GDL) para conductores menores de 18 años, con restricciones de conducción nocturna y de pasajeros.",
@@ -28,7 +28,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   AZ: {
     retakeWaitTime: "Siguiente día hábil",
-    retakeInfo: "",
+    retakeInfo: "Los adolescentes tienen tres intentos para aprobar el examen en un plazo de 12 meses.",
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
@@ -40,9 +40,10 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Sí. Arizona ofrece Permit Test @ Home a través de AZMVDNow.gov. También puedes tomar el examen en una oficina del MVD o con un tercero autorizado."
   },
   AR: {
+    testGivenBy: "Policía Estatal de Arkansas",
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.dfa.arkansas.gov/driver-services/driver-license/study-materials/",
+    retakeInfo: "Si repruebas el examen de conocimientos, debes esperar cinco días calendario antes de repetirlo.",
+    handbookUrl: "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf",
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
       "Arkansas permite permisos de aprendizaje a los 14 años con el consentimiento de un padre o tutor.",
@@ -68,7 +69,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   CO: {
     retakeWaitTime: "1 día",
     retakeInfo: "Debes esperar hasta el siguiente día hábil para repetir el examen escrito de Colorado.",
-    handbookUrl: "https://dmv.colorado.gov/driver-guide",
+    handbookUrl: "https://dmv.colorado.gov/drivereducation",
     handbookName: "Colorado Driver Handbook",
     notableRules: [
       "Colorado requiere que los titulares de permiso menores de 16 años mantengan su permiso por 12 meses antes de tomar el examen práctico de manejo.",
@@ -76,12 +77,12 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Colorado requiere que todos los titulares de permiso menores de 18 años completen 50 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["wyoming", "nebraska", "kansas", "new-mexico", "utah"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Sí. Colorado ofrece el examen de conocimientos @Home. Los menores de 19 años necesitan a un adulto mayor de 19 como representante. También puedes presentarlo en una oficina del DMV o en una escuela autorizada."
   },
   CT: {
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas el examen de conocimientos de Connecticut, debes esperar siete días antes de repetirlo.",
-    handbookUrl: "https://portal.ct.gov/dmv/licenses/license-manuals",
+    handbookUrl: "https://portal.ct.gov/dmv/licenses-permits-ids/ct-drivers-manuals",
     handbookName: "Connecticut Driver's Manual",
     notableRules: [
       "Connecticut requiere que los titulares de permiso de 16 y 17 años completen al menos 40 horas de práctica al volante.",
@@ -89,12 +90,12 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de permiso de 16 y 17 años esperan 120 días (con formación en una escuela de manejo o secundaria) o 180 días (los demás) antes del examen práctico."
     ],
     neighboringSlugs: ["new-york", "massachusetts", "rhode-island"],
-    onlineTestInfo: ""
+    onlineTestInfo: "No. Todos los exámenes deben presentarse en persona en una oficina del DMV, con cita."
   },
   DE: {
     retakeWaitTime: "7 días",
     retakeInfo: "",
-    handbookUrl: "https://www.dmv.de.gov/driver-services/licenses/delaware-driver-manual",
+    handbookUrl: "https://dmv.de.gov/forms/driver_serv_forms/pdfs/dr_frm_manual.pdf",
     handbookName: "Delaware Driver Manual",
     notableRules: [
       "Delaware requiere que los titulares de permiso de aprendizaje tengan al menos 16 años.",
@@ -107,7 +108,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   DC: {
     retakeWaitTime: "3 días",
     retakeInfo: "Puedes repetir el examen después de tres días calendario completos. Tras seis reprobaciones en 12 meses, debes esperar 12 meses para el siguiente examen.",
-    handbookUrl: "https://dmv.dc.gov/page/driver-knowledge-test",
+    handbookUrl: "https://dmv.dc.gov/publication/dc-dmv-automobile-driver-manual",
     handbookName: "DC Driver Knowledge Test Guide",
     notableRules: [
       "DC requiere que los titulares de permiso de aprendizaje tengan al menos 16 años.",
@@ -119,7 +120,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   FL: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
+    retakeInfo: "La tarifa para repetir el examen de conocimientos Clase E es de $10. El FLHSMV no indica un período de espera.",
     handbookUrl: "https://www.flhsmv.gov/driver-licenses-id-cards/handbooks-manuals/",
     handbookName: "Florida Driver's Handbook",
     notableRules: [
@@ -130,6 +131,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Sí, si eres menor de 18 años. Los administradores externos aprobados ofrecen el examen de conocimientos Clase E en línea, con un formulario de supervisión de los padres. Los demás lo toman en un centro de servicio."
   },
   GA: {
+    passRule: "El examen tiene dos pruebas, Señales de Tránsito y Reglas de Tránsito, de 20 preguntas cada una. Debes responder correctamente 15 de 20 en cada una.",
     retakeWaitTime: "1 día",
     retakeInfo: "Debes esperar al menos un día para repetir el examen, y al menos 7 días después de una segunda reprobación o posterior. Pagas la tarifa cada vez.",
     handbookUrl: "https://dds.georgia.gov/drivers-manual",
@@ -139,12 +141,13 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los conductores menores de 18 años no pueden llevar más de 3 pasajeros menores de 21 años que no sean familiares durante los primeros 6 meses."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Los exámenes de conocimientos se ofrecen sin cita en todos los Centros de Servicio al Cliente del DDS."
   },
   HI: {
+    testGivenBy: "Oficinas de licencias de conducir del condado",
     retakeWaitTime: "7 días",
     retakeInfo: "Si repruebas el examen escrito de Hawaii, debes esperar siete días antes de repetirlo.",
-    handbookUrl: "https://hidot.hawaii.gov/highways/home/driver-licensing/hawaii-drivers-manual/",
+    handbookUrl: "https://hidot.hawaii.gov/highways/library/motor-vehicle-safety-office/",
     handbookName: "Hawaii Driver's Manual",
     notableRules: [
       "Hawaii requiere que los titulares de permiso mantengan su permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
@@ -155,9 +158,10 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Sí. Los residentes de Hawaii pueden tomar el examen escrito de Clase 3 en línea en knowtodrive.com/hawaii, con una computadora de escritorio o portátil con cámara web. Los solicitantes menores de 18 años necesitan la presencia de un adulto mayor de 21."
   },
   ID: {
+    testGivenBy: "Oficinas de licencias de conducir del sheriff del condado",
     retakeWaitTime: "3 días",
-    retakeInfo: "",
-    handbookUrl: "https://itd.idaho.gov/drive/manuals/",
+    retakeInfo: "Si repruebas un examen de conocimientos, debes esperar tres días para repetirlo y pagar de nuevo la tarifa del examen.",
+    handbookUrl: "https://itd.idaho.gov/guide/driving-handbooks/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
       "Idaho permite permisos de aprendizaje a los 14 años y 6 meses con un curso de educación vial completado.",
@@ -180,6 +184,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   IN: {
+    passRule: "Necesitas 80% o más en cada una de las dos partes del examen: señales de tránsito y maniobras de tránsito.",
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas un examen de conocimientos de Indiana, debes esperar hasta el siguiente día hábil para tomar otro.",
     handbookUrl: "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
@@ -194,11 +199,11 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   IA: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://iowadot.gov/mvd/driverslicense/manual",
+    retakeInfo: "Si repruebas, puedes repetir el examen a criterio del examinador. Iowa no fija un período de espera.",
+    handbookUrl: "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests/drivers-manual",
     handbookName: "Iowa Driver's Manual",
     notableRules: [
-      "El examen de conocimientos de Iowa tiene 35 preguntas, y debes responder 28 correctamente (80%) para aprobar.",
+      "El examen de permiso de Iowa tiene 25 preguntas, y debes responder correctamente el 80 por ciento para aprobar.",
       "Los titulares de licencia intermedia menores de 18 años tienen restricción de conducir entre las 12:30 AM y las 5:00 AM."
     ],
     neighboringSlugs: ["minnesota", "wisconsin", "illinois", "missouri", "nebraska", "south-dakota"],
@@ -206,8 +211,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   KS: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.ksrevenue.gov/dovmanuals.html",
+    retakeInfo: "Puedes repetir el examen escrito el siguiente día hábil después de pagar una tarifa de reexamen. Tienes cuatro oportunidades y, tras reprobar por cuarta vez, debes esperar al menos seis meses.",
+    handbookUrl: "https://www.ksrevenue.gov/pdf/dlhb.pdf",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
       "Los titulares de licencia restringida menores de 16 años no pueden conducir entre las 9:00 PM y las 5:00 AM.",
@@ -219,8 +224,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   KY: {
     testGivenBy: "Policía Estatal de Kentucky",
     retakeWaitTime: "7 días",
-    retakeInfo: "",
-    handbookUrl: "https://drive.ky.gov/driver-licensing/Pages/Driver-Manual.aspx",
+    retakeInfo: "Si repruebas el examen escrito, puedes volver el siguiente día disponible para repetirlo.",
+    handbookUrl: "https://www.kentuckystatepolice.ky.gov/driver-testing",
     handbookName: "Kentucky Driver Manual",
     notableRules: [
       "Kentucky requiere que los titulares de permiso mantengan su permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
@@ -233,8 +238,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   LA: {
     testGivenBy: "Tu proveedor de educación vial",
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.expresslane.org/Pages/Driver-Guide.aspx",
+    retakeInfo: "Si repruebas el examen de conocimientos, puedes repetirlo una vez el mismo día si el tiempo lo permite.",
+    handbookUrl: "https://expresslane.la.gov/omv/resources/driver-manuals/",
     handbookName: "Louisiana Driver's Guide",
     notableRules: [
       "Louisiana requiere que todos los conductores primerizos menores de 18 años completen un curso de educación vial aprobado por el estado.",
@@ -247,7 +252,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   ME: {
     retakeWaitTime: "1 día",
     retakeInfo: "",
-    handbookUrl: "https://www.maine.gov/sos/bmv/licenses/motorist-handbook.html",
+    handbookUrl: "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
       "Maine requiere que los titulares de permiso menores de 18 años mantengan su permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
@@ -255,12 +260,12 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Maine requiere 70 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Los exámenes escritos se ofrecen con cita programada en las sucursales de Motor Vehicle."
   },
   MD: {
     retakeWaitTime: "7 días",
     retakeInfo: "Si repruebas el examen de conocimientos de Maryland, puedes repetirlo al día siguiente.",
-    handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
+    handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
       "Maryland requiere 60 horas de conducción supervisada (10 de noche) antes de tomar el examen práctico de manejo."
@@ -282,8 +287,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MI: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.michigan.gov/sos/resources/read-the-drivers-manual",
+    retakeInfo: "Si repruebas en una oficina, debes reprogramar el examen y presentarlo otro día.",
+    handbookUrl: "https://www.michigan.gov/sos/resources/forms/what-every-driver-must-know",
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
       "Michigan usa un sistema de licencias graduales de dos niveles (Nivel 1 y Nivel 2) para conductores menores de 18 años.",
@@ -294,8 +299,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MN: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://dps.mn.gov/divisions/dvs/forms-documents/Pages/drivers-manual.aspx",
+    retakeInfo: "Puedes presentar un examen escrito por día. Tras dos reprobaciones consecutivas, se cobra una tarifa de $10 por el tercer examen y cada uno de los siguientes.",
+    handbookUrl: "https://dps.mn.gov/divisions/dvs/license-and-id/class-d-regular-dl/class-d-dl-forms-documents-and-manuals",
     handbookName: "Minnesota Driver's Manual",
     notableRules: [
       "Minnesota prohíbe todo uso de teléfono celular (de mano y manos libres) para conductores menores de 18 años.",
@@ -303,12 +308,12 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Minnesota requiere que los titulares de permiso mantengan el permiso por al menos 6 meses y completen 40 horas de conducción supervisada."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
-    onlineTestInfo: "Sí. Minnesota permite que supervisores externos aprobados administren el examen de conocimientos Clase D en línea. También puedes tomarlo en una estación de exámenes del DVS."
+    onlineTestInfo: "En parte. Supervisores externos aprobados administran el examen de conocimientos Clase D en sus propias sedes, y las estaciones de examen del DVS también. No se presenta en casa."
   },
   MS: {
     retakeWaitTime: "1 día",
     retakeInfo: "",
-    handbookUrl: "https://www.dps.ms.gov/driver-services/new-licenses",
+    handbookUrl: "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver's%20Manual.pdf",
     handbookName: "Mississippi Driver's Manual",
     notableRules: [
       "Mississippi permite permisos de aprendizaje a los 15 años con consentimiento de los padres.",
@@ -316,13 +321,13 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Mississippi requiere que los titulares de permiso mantengan el permiso por al menos 12 meses antes de tomar el examen para la licencia completa."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
-    onlineTestInfo: ""
+    onlineTestInfo: "No. Todos los exámenes de conocimientos deben presentarse en persona."
   },
   MO: {
     testGivenBy: "Patrulla de Carreteras del Estado de Missouri",
     retakeWaitTime: "1 día",
     retakeInfo: "Puedes tomar un examen escrito de Missouri hasta dos veces al día hasta que lo apruebes.",
-    handbookUrl: "https://dor.mo.gov/driver-license/manuals/",
+    handbookUrl: "https://dor.mo.gov/driver-license/guide/",
     handbookName: "Missouri Driver Guide",
     notableRules: [
       "Missouri requiere que los titulares de permiso mantengan su permiso por al menos 182 días antes de tomar el examen práctico de manejo.",
@@ -334,8 +339,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   MT: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://dojmt.gov/driving/driver-licensing/",
+    retakeInfo: "Tu recibo de licencia es válido por un año y permite tres intentos para aprobar los exámenes requeridos.",
+    handbookUrl: "https://mvdmt.gov/wp-content/uploads/2026/05/25-0100M-Montana-Driver-Manual-English-05.26.pdf",
     handbookName: "Montana Driver Manual",
     notableRules: [
       "Montana permite permisos de aprendizaje a los 14 años y 6 meses con un curso de educación vial completado.",
@@ -346,8 +351,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   NE: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://dmv.nebraska.gov/dl/drivers-manuals",
+    retakeInfo: "No puedes repetir el examen el mismo día y debes esperar un día entre exámenes. Tras reprobar por sexta vez, debes tomar un curso de manejo aprobado o esperar 90 días.",
+    handbookUrl: "https://dmv.nebraska.gov/dl/manuals",
     handbookName: "Nebraska Driver's Manual",
     notableRules: [
       "Nebraska permite permisos de aprendizaje (Provisional Operator's Permit) a los 14 años.",
@@ -360,7 +365,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   NV: {
     retakeWaitTime: "7 días",
     retakeInfo: "Si repruebas, puedes volver a tomar el examen escrito de Nevada al día siguiente. El DMV de Nevada cobra $10 por cada repetición del examen.",
-    handbookUrl: "https://dmvnv.com/dlstudyguide.htm",
+    handbookUrl: "https://dmv.nv.gov/dlhandbook.htm",
     handbookName: "Nevada Driver's Handbook",
     notableRules: [
       "Los titulares de permiso deben mantener el permiso por al menos 6 meses y registrar 50 horas de conducción supervisada (10 de noche).",
@@ -384,7 +389,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   NJ: {
     retakeWaitTime: "14 días",
-    retakeInfo: "",
+    retakeInfo: "Si repruebas, puedes repetir el examen en 7 días.",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -395,9 +400,10 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "El examen de conocimientos de New Jersey se toma con cita en un centro de exámenes de conducir de la MVC."
   },
   NM: {
+    passRule: "Una calificación de 70% o más.",
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.mvd.newmexico.gov/drivers/driver-manuals/",
+    retakeInfo: "Puedes repetir el examen cuando quieras, incluso el mismo día, pero no más de dos veces en una semana. Tras tres reprobaciones debes esperar seis meses.",
+    handbookUrl: "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/download-manuals/",
     handbookName: "New Mexico Driver Manual",
     notableRules: [
       "New Mexico permite permisos de aprendizaje a los 15 años con consentimiento de los padres.",
@@ -408,9 +414,10 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   NY: {
+    passRule: "Al menos 14 de las 20 preguntas, incluidas al menos 2 de las 4 preguntas sobre señales de tránsito.",
     retakeWaitTime: "1 día",
     retakeInfo: "",
-    handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
+    handbookUrl: "https://dmv.ny.gov/new-york-state-drivers-manual-practice-tests",
     handbookName: "New York State Driver's Manual",
     notableRules: [
       "El DMV de New York ofrece el examen del permiso Clase D en 20 idiomas.",
@@ -422,7 +429,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   NC: {
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas el examen de conocimientos de North Carolina, puedes repetirlo a los siete días calendario.",
-    handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbook.aspx",
+    handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbooks.aspx",
     handbookName: "North Carolina Driver's Handbook",
     notableRules: [
       "North Carolina requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses.",
@@ -430,18 +437,18 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Todos los solicitantes de permiso menores de 18 años deben tener a un padre o tutor que firme la solicitud."
     ],
     neighboringSlugs: ["virginia", "tennessee", "georgia", "south-carolina"],
-    onlineTestInfo: ""
+    onlineTestInfo: "El examen de conocimientos se presenta en persona en una oficina de licencias de conducir."
   },
   ND: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.dot.nd.gov/divisions/driverslicense/manuals.htm",
+    retakeInfo: "En una oficina de licencias tienes un intento por día, a $5 por intento.",
+    handbookUrl: "https://www.dot.nd.gov/driver/noncommercial-driver-license-manual",
     handbookName: "North Dakota Non-Commercial Drivers License Manual",
     notableRules: [
       "Los titulares de permiso menores de 16 años deben completar un curso de educación vial aprobado por el estado."
     ],
     neighboringSlugs: ["montana", "south-dakota", "minnesota"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Sí. Puedes tomar el examen de conocimientos en línea en nd.knowtodrive.com o en persona en una oficina de licencias de North Dakota."
   },
   OH: {
     retakeWaitTime: "1 día",
@@ -459,10 +466,10 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     testGivenBy: "Service Oklahoma",
     retakeWaitTime: "1 día",
     retakeInfo: "Tienes dos intentos en línea y después debes examinarte en persona. Cada intento reprobado añade una tarifa de $4.",
-    handbookUrl: "https://oklahoma.gov/dps/obtain-a-driver-license-id-card/handbooks.html",
+    handbookUrl: "https://oklahoma.gov/content/dam/service-oklahoma/Documents/OklahomaDriverManual.pdf",
     handbookName: "Oklahoma Driver's Manual",
     notableRules: [
-      "Los titulares de permiso de aprendizaje deben tener al menos 15 años y 6 meses.",
+      "Puedes obtener un permiso de aprendiz a los 15 años si estás inscrito en un curso de educación vial aprobado.",
       "Los titulares de licencia intermedia menores de 16 años y medio no pueden conducir entre las 10:00 PM y las 5:00 AM."
     ],
     neighboringSlugs: ["kansas", "missouri", "arkansas", "texas", "new-mexico", "colorado"],
@@ -471,7 +478,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   OR: {
     retakeWaitTime: "1 día",
     retakeInfo: "Puedes tomar un examen de conocimientos en línea dos veces en cualquier período de 24 horas. Después de cuatro intentos en línea, te examinas en una oficina del DMV.",
-    handbookUrl: "https://www.oregon.gov/odot/dmv/pages/driverid/manual.aspx",
+    handbookUrl: "https://www.oregon.gov/odot/DMV/pages/form/manuals.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
       "Los titulares de permiso deben registrar 50 horas de conducción supervisada (10 de noche) y mantener el permiso por al menos 6 meses.",
@@ -483,7 +490,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   PA: {
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas el examen de conocimientos de Pennsylvania, puedes repetirlo el siguiente día hábil.",
-    handbookUrl: "https://www.dot.state.pa.us/Public/DVSPubsForms/BDL/BDL%20Manuals/Manuals/PA%20Drivers%20Manual%20By%20Chapter/English/PUB%2095.pdf",
+    handbookUrl: "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual",
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "Los titulares de permiso deben registrar 65 horas de conducción supervisada (10 de noche, 5 en mal clima).",
@@ -508,7 +515,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   SC: {
     retakeWaitTime: "1 día",
     retakeInfo: "",
-    handbookUrl: "https://www.scdmvonline.com/Driver-Services/Drivers-License/Drivers-License-Manual",
+    handbookUrl: "https://dmv.sc.gov/sites/scdmv/files/2026-12/Class%20D%20Driver's%20Manual.pdf",
     handbookName: "South Carolina Driver's Manual",
     notableRules: [
       "South Carolina requiere que los titulares de permiso mantengan el permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
@@ -520,8 +527,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   SD: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://dps.sd.gov/driver-licensing/south-dakota-driver-license-manual",
+    retakeInfo: "Si repruebas, no puedes repetir el examen antes del siguiente día hábil. Se permiten tres intentos con una sola tarifa.",
+    handbookUrl: "https://www.sd.gov/sys_attachment.do?sys_id=d5f0bacd87934350e0410f28cebb35bf",
     handbookName: "South Dakota Driver License Manual",
     notableRules: [
       "Los titulares de permiso deben aprobar tanto un examen escrito como uno de visión antes de recibir su permiso de instrucción."
@@ -532,7 +539,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   TN: {
     retakeWaitTime: "7 días",
     retakeInfo: "Tras reprobar el examen en línea, debes esperar 24 horas. Puedes tomar el examen en línea dos veces como máximo.",
-    handbookUrl: "https://www.tn.gov/safety/driver-services/classd/dlmanual.html",
+    handbookUrl: "https://www.tn.gov/content/dam/tn/safety/documents/DL_Manual.pdf",
     handbookName: "Tennessee Comprehensive Driver License Manual",
     notableRules: [
       "Tennessee requiere que los titulares de permiso mantengan el permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
@@ -544,8 +551,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   TX: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.dps.texas.gov/section/driver-license/texas-driver-handbook",
+    retakeInfo: "Si no apruebas en tu primer intento, tu solicitud se conserva durante 90 días. Después de 90 días o de tres exámenes reprobados, necesitas una nueva solicitud y pagar de nuevo.",
+    handbookUrl: "https://www.dps.texas.gov/internetforms/getForm.ashx?id=DL-7.pdf",
     handbookName: "Texas Driver Handbook",
     notableRules: [
       "Texas requiere completar el curso Impact Texas Drivers (iTD), un curso gratuito en línea de concientización sobre la conducción distraída.",
@@ -553,12 +560,12 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de licencia provisional menores de 18 años no pueden conducir entre la medianoche y las 5:00 AM ni llevar más de 1 pasajero menor de 21 años."
     ],
     neighboringSlugs: ["new-mexico", "oklahoma", "arkansas", "louisiana"],
-    onlineTestInfo: "Sí, Texas permite que el examen de conocimientos se tome en línea a través de proveedores aprobados de cursos de educación vial para solicitantes primerizos menores de 25 años."
+    onlineTestInfo: "El examen de conocimientos se presenta durante la parte teórica del curso de educación vial o en una oficina de licencias de conducir."
   },
   UT: {
     retakeWaitTime: "1 día",
     retakeInfo: "Puedes tomar el examen escrito de Utah dos veces en un día. Después de tres reprobaciones pagas una segunda tarifa.",
-    handbookUrl: "https://dld.utah.gov/driver-resources/driver-handbooks/",
+    handbookUrl: "https://dld.utah.gov/wp-content/uploads/Driver-Handbook-2026.pdf",
     handbookName: "Utah Driver Handbook",
     notableRules: [
       "Utah fija su límite de DUI en un BAC de 0.05%, menor que el límite de 0.08% que usan la mayoría de los estados.",
@@ -566,12 +573,12 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los titulares de permiso deben registrar 40 horas de conducción supervisada (10 de noche) antes del examen práctico de manejo."
     ],
     neighboringSlugs: ["idaho", "wyoming", "colorado", "new-mexico", "arizona", "nevada"],
-    onlineTestInfo: ""
+    onlineTestInfo: "El examen escrito de conocimientos se presenta en una oficina de la Driver License Division."
   },
   VT: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://dmv.vermont.gov/licenses/drivers-license/manual",
+    retakeInfo: "Si repruebas un examen de conocimientos, debes esperar al menos un día antes de repetirlo.",
+    handbookUrl: "https://dmv.vermont.gov/sites/dmv/files/documents/VN-007-Drivers_Manual.pdf",
     handbookName: "Vermont Driver's Manual",
     notableRules: [
       "Vermont requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses.",
@@ -579,13 +586,13 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "El examen práctico de manejo de Vermont incluye un componente de conducción invernal cuando las condiciones lo ameritan."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "new-york"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Sí. El examen del permiso de aprendiz se toma solo en línea, en mydmv.vermont.gov. Ya no se ofrece en las oficinas del DMV."
   },
   VA: {
     passRule: "El examen tiene dos partes: debes responder correctamente las 10 preguntas sobre señales de tránsito y luego 24 de las 30 preguntas de conocimientos generales.",
     retakeWaitTime: "15 días",
     retakeInfo: "Si eres menor de 18 años, debes esperar 15 días completos para repetir el examen. Si tienes 18 años o más, puedes examinarte una vez al día. Tras tres reprobaciones, debes completar la parte teórica de un curso de formación de conductores.",
-    handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
+    handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "Virginia requiere que los titulares de permiso mantengan el permiso por al menos 9 meses antes de tomar el examen práctico de manejo.",
@@ -598,7 +605,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   WA: {
     retakeWaitTime: "1 día",
     retakeInfo: "Si no apruebas, puede haber un período de espera antes de repetir el examen. Pregunta en tu centro de exámenes.",
-    handbookUrl: "https://www.dol.wa.gov/driver-licenses-permits-ids/drivers-guide",
+    handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington requiere una licencia intermedia (IDL) para todos los conductores nuevos menores de 18 años, con restricciones de pasajeros y conducción nocturna.",
@@ -610,8 +617,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   WV: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://transportation.wv.gov/DMV/Drivers-Licensing/Pages/Drivers-Licensing.aspx",
+    retakeInfo: "Si repruebas, debes esperar siete días antes de repetir el examen.",
+    handbookUrl: "https://dmv.wv.gov/driver-services/drivers/drivers-licensing-handbooks",
     handbookName: "West Virginia Driver's Licensing Handbook",
     notableRules: [
       "West Virginia usa un programa de Licencia de Conducir Gradual (GDL) con licencias de Nivel 1 (permiso de instrucción), Nivel 2 (intermedia) y Nivel 3 (completa).",
@@ -619,12 +626,13 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Los conductores de Nivel 2 menores de 18 años no pueden conducir entre las 10:00 PM y las 5:00 AM."
     ],
     neighboringSlugs: ["ohio", "pennsylvania", "maryland", "virginia", "kentucky"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Sí. West Virginia ofrece un examen de conocimientos en línea que puedes tomar en casa en una computadora con cámara web. Después llevas tu certificado de finalización a una oficina del DMV."
   },
   WI: {
+    passRule: "40 de las 50 preguntas de conocimientos (80%). También se exige una prueba aparte de 15 preguntas sobre señales viales, con 12 correctas.",
     retakeWaitTime: "1 día",
     retakeInfo: "Puedes repetir el examen no antes del día siguiente, hasta cinco veces en un año. En línea, tienes dos intentos.",
-    handbookUrl: "https://wisconsindot.gov/Pages/dmv/teen-driver/yr-fsrt-lcns/study-guide.aspx",
+    handbookUrl: "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/handbook.aspx",
     handbookName: "Wisconsin Motorists' Handbook",
     notableRules: [
       "Los titulares de permiso deben mantener el permiso por al menos 6 meses y registrar 30 horas de conducción supervisada (10 de noche).",
@@ -635,15 +643,15 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   WY: {
     retakeWaitTime: "1 día",
-    retakeInfo: "",
-    handbookUrl: "https://www.dot.state.wy.us/home/driver_license_records/manuals.html",
+    retakeInfo: "Si repruebas el examen escrito, solo puedes presentar el mismo examen escrito dos veces en un día.",
+    handbookUrl: "https://www.dot.state.wy.us/home/driver_license_records/formsapplications/driver-manuals.html",
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
       "Wyoming permite permisos de aprendizaje a los 15 años con consentimiento de los padres.",
       "Los titulares de permiso deben completar un curso de educación vial aprobado por el estado o práctica de conducción supervisada."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],
-    onlineTestInfo: ""
+    onlineTestInfo: "El examen escrito se presenta en persona en una oficina local de exámenes de manejo."
   }
 };
 

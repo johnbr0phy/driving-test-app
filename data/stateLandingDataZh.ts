@@ -22,9 +22,10 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   NY: {
+    passRule: "20道题中至少答对14道，其中4道交通标志题至少答对2道。",
     retakeWaitTime: "1天",
     retakeInfo: "",
-    handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
+    handbookUrl: "https://dmv.ny.gov/new-york-state-drivers-manual-practice-tests",
     handbookName: "New York State Driver's Manual",
     notableRules: [
       "纽约州DMV提供20种语言的D类许可考试。",
@@ -36,7 +37,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
   },
   NJ: {
     retakeWaitTime: "14天",
-    retakeInfo: "",
+    retakeInfo: "如果未通过，7天后可以重考。",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -61,7 +62,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
   WA: {
     retakeWaitTime: "1天",
     retakeInfo: "如果未通过，重考前可能有等待期。请咨询您的考试点。",
-    handbookUrl: "https://www.dol.wa.gov/driver-licenses-permits-ids/drivers-guide",
+    handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "华盛顿州要求所有18岁以下的新驾驶人持有中级驾照（IDL），并对搭载乘客和夜间驾驶有限制。",
@@ -74,7 +75,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
   PA: {
     retakeWaitTime: "1天",
     retakeInfo: "如果未通过宾夕法尼亚州的知识考试，您可以在下一个工作日重考。",
-    handbookUrl: "https://www.dot.state.pa.us/Public/DVSPubsForms/BDL/BDL%20Manuals/Manuals/PA%20Drivers%20Manual%20By%20Chapter/English/PUB%2095.pdf",
+    handbookUrl: "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual",
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "临时驾照持有人必须记录65小时有人监督的驾驶（其中10小时为夜间驾驶，5小时在恶劣天气下驾驶）。",
@@ -86,7 +87,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
   MD: {
     retakeWaitTime: "7天",
     retakeInfo: "如果未通过马里兰州的知识考试，您可以在第二天重考。",
-    handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
+    handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
       "马里兰州要求在参加路考之前完成60小时有人监督的驾驶（其中10小时为夜间驾驶）。"
@@ -98,7 +99,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     passRule: "考试分两部分：10道交通标志题必须全部答对，30道常识题中至少答对24道。",
     retakeWaitTime: "15天",
     retakeInfo: "如果您未满18岁，须等满15天才能重考。如果您年满18岁，每天可以考一次。三次未通过后，您须完成驾驶培训课程的课堂部分。",
-    handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
+    handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "弗吉尼亚州要求临时驾照持有人在参加路考前持证至少9个月。",

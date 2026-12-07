@@ -9343,6 +9343,20 @@
     --brand-gradient-to: 294 40% 96%;
   }
 
+  /* NYC Food Protection Certificate theme: apple red */
+  [data-theme="nycfood"] {
+    --brand: 357 68% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 357 40% 96%;
+    --brand-hover: 357 68% 48%;
+    --brand-dark: 357 68% 46%;
+    --brand-darker: 357 63% 43%;
+    --brand-muted: 357 30% 68%;
+    --brand-border: 357 30% 80%;
+    --brand-border-light: 357 25% 90%;
+    --brand-gradient-to: 347 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9389,6 +9403,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nycfood"] {
+    --brand-light: 357 40% 13%;
+    --brand-gradient-to: 347 40% 11%;
+    --brand-border-light: 357 25% 24%;
+    --brand-border: 357 30% 34%;
+    --brand-muted: 357 30% 45%;
+    --brand-dark: 357 68% 67%;
+    --brand-darker: 357 63% 78%;
   }
 
   .dark [data-theme="fdnys12"] {

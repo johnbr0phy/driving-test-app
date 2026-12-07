@@ -242,6 +242,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nyfHazards: "Foodborne Hazards & Illness",
+    nyfHygiene: "Personal Hygiene",
+    nyfReceiving: "Receiving & Storage",
+    nyfTemperature: "Time & Temperature",
+    nyfCleaning: "Cleaning & Sanitizing",
+    nyfFacilities: "HACCP, Pests & Inspections",
     fdnys12Duties: "Duties, Records & Out-of-Service Systems",
     fdnys12Systems: "System Types & Sprinkler Heads",
     fdnys12Water: "Valves, Water Supplies & Pumps",

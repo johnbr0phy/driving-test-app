@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nycfood: {
+    answer:
+      "The New York City Food Protection Certificate is the Health Department's qualification for people who supervise food service establishments in the city. The final exam has 50 multiple-choice questions, lasts one hour and needs 70% or more to pass. It is taken in person after the 15-lesson Food Protection Course.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice" },
+      { label: "Time", value: "1 hour" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Before the exam", value: "15-lesson Food Protection Course, online or in class" },
+      { label: "Expiry", value: "The certificate does not expire" },
+    ],
+    basedOn: "the NYC Health Department's Food Protection Course pages, training manual and study guide, and NYC Health Code Article 81, checked December 2026",
+    source: { name: "NYC Health: Food Protection Course details", url: "https://a816-healthpsi.nyc.gov/prjfpc/F2964_CourseDetail.aspx" },
+  },
   fdnys12: {
     answer:
       "The FDNY S-12 is the New York City Certificate of Fitness for inspecting, testing and maintaining sprinkler systems citywide. The computer exam has 75 multiple-choice questions with four options each, allows about 135 minutes and needs at least 70% to pass.",

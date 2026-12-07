@@ -1,0 +1,260 @@
+{
+  "id": "nycfood",
+  "stateCode": "NYCFOOD",
+  "idBase": "auto",
+  "slug": "/nyc-food-protection",
+  "landingPath": "/nyc-food-protection-practice-test",
+  "bankFile": "data/nycfood-questions.json",
+  "sourcesDir": "tools/next100/nycfood",
+  "name": "NYC Food Protection Certificate Practice Test",
+  "shortName": "NYC Food Protection",
+  "examLabel": "NYC Food Protection Certificate exam",
+  "fullName": "New York City Food Protection Certificate final exam (NYC Health Department Food Protection Course)",
+  "questionIdPrefix": "NYCF-",
+  "icon": "chef",
+  "passPct": 70,
+  "blueprintComment": "NYC Health Department course details page (checked 2026-12-07): 50 multiple-choice questions, one hour, 70% to pass. No topic weights are published. The 50 questions are spread over the Food Protection Training Manual's chapters and the five review days of the course study guide (Tigertest's own split): hazards 7, hygiene 5, receiving and storage 7, time and temperature 14, cleaning and sanitizing 8, HACCP, pests, facilities and inspections 9. Current Health Code Article 81 is followed where the 2014 manual is out of date.",
+  "categories": [
+    {
+      "key": "nyfHazards",
+      "label": "Foodborne Hazards & Illness",
+      "perTest": 7,
+      "segment": "HAZ"
+    },
+    {
+      "key": "nyfHygiene",
+      "label": "Personal Hygiene",
+      "perTest": 5,
+      "segment": "HYG"
+    },
+    {
+      "key": "nyfReceiving",
+      "label": "Receiving & Storage",
+      "perTest": 7,
+      "segment": "REC"
+    },
+    {
+      "key": "nyfTemperature",
+      "label": "Time & Temperature",
+      "perTest": 14,
+      "segment": "TMP"
+    },
+    {
+      "key": "nyfCleaning",
+      "label": "Cleaning & Sanitizing",
+      "perTest": 8,
+      "segment": "CLN"
+    },
+    {
+      "key": "nyfFacilities",
+      "label": "HACCP, Pests & Inspections",
+      "perTest": 9,
+      "segment": "FAC"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Hazards & Personal Hygiene",
+      "categories": [
+        "nyfHazards",
+        "nyfHygiene"
+      ]
+    },
+    {
+      "name": "Receiving, Storage & Sanitizing",
+      "categories": [
+        "nyfReceiving",
+        "nyfCleaning"
+      ]
+    },
+    {
+      "name": "Time & Temperature",
+      "categories": [
+        "nyfTemperature"
+      ]
+    },
+    {
+      "name": "HACCP, Pests & Inspections",
+      "categories": [
+        "nyfFacilities"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NYC Food Protection progress and track every question you miss",
+    "trainingSub": "Four sets that follow the NYC Health Department's food protection course, from hazards and hygiene to HACCP, pests and inspections. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions like the real exam, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Hazards & Personal Hygiene.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Go and take your Food Protection exam."
+    ],
+    "sourceLine": "Based on the NYC Health Department's Food Protection Course and NYC Health Code Article 81. Original questions; not affiliated with the City of New York."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 357,
+    "saturation": 68,
+    "lightness": 52,
+    "comment": "NYC Food Protection Certificate theme: apple red"
+  },
+  "mascot": "foodmgr",
+  "catalog": {
+    "blurb": "Practice for the New York City Food Protection Certificate exam: NYC cooking, cooling and holding temperatures, foodborne illness, hygiene, shellfish tags, sanitizing, HACCP, pest control and letter grades, with 50 questions a test and the real 70% pass mark.",
+    "org": "NYC Department of Health and Mental Hygiene · Food Protection Course",
+    "group": "Workplace & job certifications",
+    "aliases": "nyc food protection certificate new york city food protection course food handlers license nyc food handler nyc food handler certificate health department food safety certificate restaurant supervisor fpc exam health academy article 81 dohmh",
+    "searchCases": [
+      [
+        "nyc food protection",
+        "US"
+      ],
+      [
+        "food protection certificate",
+        "US"
+      ],
+      [
+        "nyc food handler",
+        "US"
+      ]
+    ],
+    "related": [
+      "foodmgr",
+      "foodhandler",
+      "alcohol"
+    ]
+  },
+  "teacherLed": "a New York City food protection course",
+  "facts": {
+    "answer": "The New York City Food Protection Certificate is the Health Department's qualification for people who supervise food service establishments in the city. The final exam has 50 multiple-choice questions, lasts one hour and needs 70% or more to pass. It is taken in person after the 15-lesson Food Protection Course.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Before the exam",
+        "value": "15-lesson Food Protection Course, online or in class"
+      },
+      {
+        "label": "Expiry",
+        "value": "The certificate does not expire"
+      }
+    ],
+    "basedOn": "the NYC Health Department's Food Protection Course pages, training manual and study guide, and NYC Health Code Article 81, checked December 2026",
+    "source": {
+      "name": "NYC Health: Food Protection Course details",
+      "url": "https://a816-healthpsi.nyc.gov/prjfpc/F2964_CourseDetail.aspx"
+    }
+  },
+  "landing": {
+    "title": "Free NYC Food Protection Certificate Practice Test 2026 - 200 Questions",
+    "metaDescription": "NYC Food Protection Certificate practice: 200 original questions on NYC temperatures, hygiene, sanitizing, HACCP, pests and letter grades. 70% to pass. Start free.",
+    "description": "Practice for the New York City Food Protection Certificate final exam: 200 original questions on foodborne hazards, personal hygiene, receiving and storage, time and temperature, cleaning and sanitizing, HACCP, pest control and inspections. Four 50-question tests with the real 70% pass mark, New York City's own temperature rules and an explanation on every question.",
+    "keywords": "NYC food protection certificate practice test, NYC food protection course final exam, NYC food handlers license test, food protection certificate questions, NYC Health Department food safety exam, NYC food protection test 2026, Article 81 cooking temperatures",
+    "currency": "USD",
+    "subtitle": "200 NYC food protection questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 NYC Food Protection Certificate practice questions",
+      "4 practice tests of 50 questions, the length of the real exam",
+      "New York City temperatures and rules, not just the national ones",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Hazards & Personal Hygiene to HACCP, Pests & Inspections. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests, the same length as the real exam, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the NYC Food Protection Course",
+    "blueprintIntro": "The Health Department does not publish how many questions come from each topic. These tests spread 50 questions over the chapters of its Food Protection Training Manual and the five days of its study guide, with the most on time and temperature. Where the older manual and today's Health Code differ, the questions follow the Health Code.",
+    "contentAreas": [
+      {
+        "name": "Foodborne hazards, illness and allergens",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Personal hygiene and glove use",
+        "weight": "5 of 50 here"
+      },
+      {
+        "name": "Receiving and storing food",
+        "weight": "7 of 50 here"
+      },
+      {
+        "name": "Cooking, cooling, reheating, holding and thermometers",
+        "weight": "14 of 50 here"
+      },
+      {
+        "name": "Cleaning and sanitizing",
+        "weight": "8 of 50 here"
+      },
+      {
+        "name": "HACCP, pest control, facilities and inspections",
+        "weight": "9 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the NYC Food Protection Exam",
+    "studyTips": [
+      {
+        "title": "Learn New York City's own numbers",
+        "body": "The city's rules differ from the national food code. In NYC hot food is held at 140°F, ground meat is cooked to 158°F, pork to 150°F and smoked fish is kept at 38°F. If you studied for another food safety certificate, relearn these first."
+      },
+      {
+        "title": "Put cooling and reheating on one timeline",
+        "body": "Food goes from 140°F to 70°F in 2 hours, then to 41°F in 4 more, and back up to 165°F within 2 hours if it returns to hot holding. Practice working out what time each limit falls."
+      },
+      {
+        "title": "Match each illness to its food",
+        "body": "Link each germ or toxin to the food and the mistake behind it: rice left out and Bacillus cereus, slow-cooled stew and Clostridium perfringens, tuna that was not kept cold and scombroid poisoning."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before your exam date, so you have room above the 70% line. After each test, drill the questions you missed."
+      }
+    ],
+    "faqHeading": "NYC Food Protection Certificate Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the NYC Food Protection exam?",
+        "a": "The final exam has 50 multiple-choice questions and lasts one hour. You need 70% or more correct to qualify for the certificate, which is 35 of the 50 questions."
+      },
+      {
+        "q": "Who needs a NYC Food Protection Certificate?",
+        "a": "The NYC Health Code requires people who manage or supervise a food service establishment to hold one, and a certificate holder must be on the premises supervising food preparation during all hours of operation. The course is open to the public, so you can take it before you have a job."
+      },
+      {
+        "q": "Do I have to take the course before the exam?",
+        "a": "For the Health Department's online route, yes. The course has 15 lessons with a quiz after each, and you register for the in-person final exam once you have completed them all. There is also a 15-hour classroom course with the exam on the last day. Tigertest is extra practice and does not replace the course or issue the certificate."
+      },
+      {
+        "q": "What happens if I fail the exam?",
+        "a": "The Health Department sets no limit on the number of times you can take the course, but its FAQ says you must repeat the whole course and pay for the exam each time. That makes it worth practicing until you are well above 70% before your date."
+      },
+      {
+        "q": "Does the NYC Food Protection Certificate expire?",
+        "a": "No. The Health Department says the certificate never expires and there is no need to repeat the course, although it can require someone to retake it in special circumstances."
+      },
+      {
+        "q": "What language is the exam in?",
+        "a": "The online course is offered in English, Spanish and Chinese, and the Health Department says the study guide and exam are available in English and 36 other languages. The practice questions here are in English."
+      },
+      {
+        "q": "Are these the real exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Health Department's training manual and the current NYC Health Code. They cover the same material without copying the exam or the manual's quizzes. Tigertest is not affiliated with the City of New York."
+      }
+    ],
+    "ctaHeading": "Ready for Your Food Protection Exam?",
+    "ctaText": "Start for free. No account required. 200 questions on New York City's own food safety rules.",
+    "teachClass": "a food protection class",
+    "teachWhat": "food safety topics"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": "ncle",
+  "stateCode": "NCLE",
+  "idBase": "auto",
+  "slug": "/ncle",
+  "landingPath": "/ncle-practice-test",
+  "bankFile": "data/ncle-questions.json",
+  "sourcesDir": "tools/next100/ncle",
+  "name": "NCLE Practice Test",
+  "shortName": "NCLE Basic",
+  "examLabel": "NCLE Basic exam",
+  "fullName": "NCLE Basic Contact Lens Registry Examination (CLRE)",
+  "questionIdPrefix": "NCLE-",
+  "icon": "microscope",
+  "passPct": 70,
+  "blueprintComment": "ABO-NCLE Basic Exam Handbook, February 2025, CLRE Basic Test Specifications (100 questions; practice analysis 2019; checked 2026-12-07): I Ocular Anatomy, Physiology and Pathology 12, II Refractive Errors 5, III Instrumentation 12, IV Prefitting 15, V Diagnostic Fitting 11, VI Dispensing 20, VII Follow-Up 20, VIII Regulatory and Administrative 5. Scaled to 50 by largest remainder: 6, 2, 6, 8, 6, 10, 10, 2 (four domains tie at a half question; the two extra questions go to the larger domains, IV and V). ABO-NCLE publishes no pass percentage (Modified Angoff, criterion-referenced), so 70% is Tigertest's practice line.",
+  "categories": [
+    {
+      "key": "ncleAnatomy",
+      "label": "Ocular Anatomy, Physiology & Pathology",
+      "perTest": 6,
+      "segment": "ANA"
+    },
+    {
+      "key": "ncleRefractive",
+      "label": "Refractive Errors & Optics",
+      "perTest": 2,
+      "segment": "REF"
+    },
+    {
+      "key": "ncleInstruments",
+      "label": "Instrumentation",
+      "perTest": 6,
+      "segment": "INS"
+    },
+    {
+      "key": "nclePrefitting",
+      "label": "Prefitting",
+      "perTest": 8,
+      "segment": "PRE"
+    },
+    {
+      "key": "ncleDiagnostic",
+      "label": "Diagnostic Fitting",
+      "perTest": 6,
+      "segment": "DIA"
+    },
+    {
+      "key": "ncleDispensing",
+      "label": "Dispensing",
+      "perTest": 10,
+      "segment": "DSP"
+    },
+    {
+      "key": "ncleFollowUp",
+      "label": "Follow-Up",
+      "perTest": 10,
+      "segment": "FOL"
+    },
+    {
+      "key": "ncleRegulatory",
+      "label": "Regulatory & Administrative",
+      "perTest": 2,
+      "segment": "REG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "The Eye, Optics & Instruments",
+      "categories": [
+        "ncleAnatomy",
+        "ncleRefractive",
+        "ncleInstruments"
+      ]
+    },
+    {
+      "name": "Prefitting & Diagnostic Fitting",
+      "categories": [
+        "nclePrefitting",
+        "ncleDiagnostic"
+      ]
+    },
+    {
+      "name": "Dispensing",
+      "categories": [
+        "ncleDispensing"
+      ]
+    },
+    {
+      "name": "Follow-Up & Regulations",
+      "categories": [
+        "ncleFollowUp",
+        "ncleRegulatory"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your NCLE progress and track every question you miss",
+    "trainingSub": "Four sets that follow the eight domains of the Contact Lens Registry Examination, from corneal anatomy and instruments to dispensing, follow-up and the Contact Lens Rule. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the CLRE outline's proportions, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with The Eye, Optics & Instruments.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test below the 70% line.",
+      "All done. Book your NCLE Basic exam."
+    ],
+    "sourceLine": "Based on the CLRE Basic Test Specifications in the ABO-NCLE Basic Exam Handbook (February 2025). Original questions; state licensing rules and manufacturers' fitting guides vary."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 189,
+    "saturation": 72,
+    "lightness": 21,
+    "comment": "NCLE Basic contact lens exam theme (US): deep tear-film teal"
+  },
+  "mascot": "phleb",
+  "catalog": {
+    "blurb": "Practice for the NCLE Basic certification exam, the Contact Lens Registry Examination: corneal anatomy and pathology, optics, keratometry and the slit lamp, prefitting, diagnostic fitting, dispensing and lens care, follow-up findings and the Contact Lens Rule, weighted like the real exam's eight domains.",
+    "org": "ABO-NCLE · National Contact Lens Examiners",
+    "group": "Healthcare certification exams",
+    "aliases": "ncle exam ncle basic ncle certification contact lens registry examination clre contact lens technician certification contact lens fitter exam abo ncle national contact lens examiners nclec contact lens practice test optician contact lens license exam",
+    "searchCases": [
+      [
+        "ncle exam",
+        "US"
+      ],
+      [
+        "contact lens registry",
+        "US"
+      ],
+      [
+        "clre",
+        "US"
+      ]
+    ],
+    "related": [
+      "lmrt",
+      "phleb"
+    ]
+  },
+  "shareCard": {
+    "description": "NCLE Basic practice: original questions on the cornea, fitting, lens care and follow-up, weighted like the Contact Lens Registry Examination. Free to start."
+  },
+  "teacherLed": "an opticianry or contact lens technician program",
+  "facts": {
+    "answer": "The NCLE Basic exam is the Contact Lens Registry Examination (CLRE), the national certification exam for contact lens technicians from the American Board of Opticianry and National Contact Lens Examiners (ABO-NCLE). It has 125 multiple-choice questions, some of them unscored pretest items, and lasts 2 hours. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish a pass percentage.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "125 multiple choice (some unscored pretest items)"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "Set by ABO-NCLE (Modified Angoff); no percentage published"
+      },
+      {
+        "label": "Delivery",
+        "value": "Prometric test center or ProProctor remote proctoring"
+      },
+      {
+        "label": "Retakes",
+        "value": "After 14 days; 90-day wait after a third unsuccessful attempt"
+      }
+    ],
+    "basedOn": "the ABO-NCLE Basic Exam Handbook (February 2025), checked December 2026",
+    "source": {
+      "name": "ABO-NCLE Basic Exam Handbook",
+      "url": "https://www.abo-ncle.org/common/Uploaded%20files/Documents/Exam%20Handbooks%20Feb%2025/ABO-NCLE%20Basic%20Exam%20Handbook%20February%202025.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free NCLE Practice Test 2026 - Contact Lens Registry Exam Prep",
+    "metaDescription": "NCLE Basic practice: 200 original questions on the cornea, optics, instruments, fitting, lens care and follow-up, weighted like the CLRE. Start free.",
+    "description": "Practice for the NCLE Basic certification exam, the Contact Lens Registry Examination (CLRE) from ABO-NCLE: 200 original questions across the eight domains of the test specifications, from ocular anatomy, refractive errors and instrumentation to prefitting, diagnostic fitting, dispensing, follow-up and regulations. Four 50-question tests in the outline's proportions with an explanation on every question.",
+    "keywords": "NCLE practice test, NCLE exam questions, NCLE Basic exam, Contact Lens Registry Examination, CLRE practice test, contact lens technician certification, ABO-NCLE exam prep, NCLE study questions 2026",
+    "currency": "USD",
+    "subtitle": "200 original contact lens questions across all eight CLRE domains, in four 50-question practice tests. Free to start, no account needed.",
+    "featureList": [
+      "200 original NCLE Basic practice questions",
+      "4 practice tests of 50 questions in the CLRE domain weights",
+      "4 training sets by topic with a queue for every question you miss",
+      "Worked tear lens, vertex and LARS questions",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from The Eye, Optics & Instruments to Follow-Up & Regulations. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the CLRE test specifications: 10 each on dispensing and follow-up, 8 on prefitting, 6 each on anatomy, instrumentation and diagnostic fitting, and 2 each on refractive errors and regulations.",
+    "blueprintHeading": "Built on the CLRE Test Specifications",
+    "blueprintIntro": "ABO-NCLE publishes how the 100 questions of the test specifications are split over eight domains, and the practice tests here keep that split in 50 questions. Dispensing and follow-up carry the most weight, 20 questions each, so lens care, wearing schedules and the findings you see at a recheck matter as much as anatomy and optics.",
+    "contentAreas": [
+      {
+        "name": "I. Ocular Anatomy, Physiology, and Pathology",
+        "weight": "12%"
+      },
+      {
+        "name": "II. Refractive Errors",
+        "weight": "5%"
+      },
+      {
+        "name": "III. Instrumentation for Measurement and Observation",
+        "weight": "12%"
+      },
+      {
+        "name": "IV. Prefitting",
+        "weight": "15%"
+      },
+      {
+        "name": "V. Diagnostic Fitting",
+        "weight": "11%"
+      },
+      {
+        "name": "VI. Dispensing",
+        "weight": "20%"
+      },
+      {
+        "name": "VII. Follow-Up",
+        "weight": "20%"
+      },
+      {
+        "name": "VIII. Regulatory and Administrative",
+        "weight": "5%"
+      }
+    ],
+    "studyHeading": "How to Pass the NCLE Basic Exam",
+    "studyTips": [
+      {
+        "title": "Start with dispensing and follow-up",
+        "body": "These two domains are 40% of the test specifications. Know each care system and what it does not do, the wearing schedules, and how to tell a steep lens from a flat one, CLARE from a peripheral ulcer, and 3 and 9 o'clock staining from a SEAL."
+      },
+      {
+        "title": "Drill the optics until it is automatic",
+        "body": "Steep add minus, flat add plus. Left add, right subtract. Minus needs less power at the cornea and plus needs more once the prescription reaches 4.00 D. Work each rule with numbers until you no longer need the mnemonic."
+      },
+      {
+        "title": "Read fluorescein patterns in words",
+        "body": "Central pooling means apical clearance and a steep fit. A dark center means bearing and a flat fit. Bubbles mean too much clearance. Practise naming the pattern and the next change to the lens."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest domain before you take the next one."
+      }
+    ],
+    "faqHeading": "NCLE Basic Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the NCLE Basic exam?",
+        "a": "The ABO-NCLE Basic Exam Handbook lists 125 multiple-choice questions for the Contact Lens Registry Examination, a portion of which are unscored pretest items, and 2 hours to finish. The test specifications describe 100 questions spread over eight domains."
+      },
+      {
+        "q": "What is the passing score for the NCLE exam?",
+        "a": "ABO-NCLE does not publish a pass percentage. The exam is criterion-referenced: a panel of subject matter experts sets the minimum passing score with the Modified Angoff method, and you are not graded against other candidates. The 70% line on the practice tests here is Tigertest's own target, not the official pass mark."
+      },
+      {
+        "q": "What does the NCLE Basic exam cover?",
+        "a": "Eight domains: ocular anatomy, physiology and pathology (12 questions of the 100 in the test specifications), refractive errors (5), instrumentation for measurement and observation (12), prefitting (15), diagnostic fitting (11), dispensing (20), follow-up (20), and regulatory and administrative (5). The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Who can take the NCLE Basic exam and where?",
+        "a": "The handbook asks for a high school diploma, GED or equivalent, and says a state licensing board's own requirements take priority where they differ. The exam is given by computer at Prometric test centers or by ProProctor remote proctoring, in four testing windows a year."
+      },
+      {
+        "q": "Can I retake the NCLE exam if I fail?",
+        "a": "Yes. The handbook says you may retake the exam after waiting 14 days from your test date. You have three attempts to retake it, and after a third unsuccessful attempt you must wait 90 days."
+      },
+      {
+        "q": "Are these the real NCLE exam questions?",
+        "a": "No. ABO-NCLE exam questions are confidential. Every question here is written by Tigertest from the published test specifications and from primary references such as the GP Lens Institute guides, the BCLA CLEAR reports, FDA and CDC lens care guidance and the FTC Contact Lens Rule. Tigertest is not affiliated with ABO-NCLE."
+      }
+    ],
+    "ctaHeading": "Ready to Earn Your NCLE Certification?",
+    "ctaText": "Start for free. No account required. 200 questions across all eight CLRE domains.",
+    "teachClass": "a contact lens technician class",
+    "teachWhat": "exam domains"
+  }
+}

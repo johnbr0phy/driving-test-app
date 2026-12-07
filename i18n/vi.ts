@@ -240,6 +240,14 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ncleAnatomy: "Ocular Anatomy, Physiology & Pathology",
+    ncleRefractive: "Refractive Errors & Optics",
+    ncleInstruments: "Instrumentation",
+    nclePrefitting: "Prefitting",
+    ncleDiagnostic: "Diagnostic Fitting",
+    ncleDispensing: "Dispensing",
+    ncleFollowUp: "Follow-Up",
+    ncleRegulatory: "Regulatory & Administrative",
     aboOptics: "Ophthalmic Optics",
     aboAnatomy: "Ocular Anatomy, Pathology & Refraction",
     aboProducts: "Ophthalmic Products",

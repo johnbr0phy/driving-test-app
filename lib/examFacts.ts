@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ncle: {
+    answer:
+      "The NCLE Basic exam is the Contact Lens Registry Examination (CLRE), the national certification exam for contact lens technicians from the American Board of Opticianry and National Contact Lens Examiners (ABO-NCLE). It has 125 multiple-choice questions, some of them unscored pretest items, and lasts 2 hours. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish a pass percentage.",
+    rows: [
+      { label: "Questions", value: "125 multiple choice (some unscored pretest items)" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "Set by ABO-NCLE (Modified Angoff); no percentage published" },
+      { label: "Delivery", value: "Prometric test center or ProProctor remote proctoring" },
+      { label: "Retakes", value: "After 14 days; 90-day wait after a third unsuccessful attempt" },
+    ],
+    basedOn: "the ABO-NCLE Basic Exam Handbook (February 2025), checked December 2026",
+    source: { name: "ABO-NCLE Basic Exam Handbook", url: "https://www.abo-ncle.org/common/Uploaded%20files/Documents/Exam%20Handbooks%20Feb%2025/ABO-NCLE%20Basic%20Exam%20Handbook%20February%202025.pdf" },
+  },
   abo: {
     answer:
       "The ABO Basic exam is the National Opticianry Competency Examination (NOCE), the American Board of Opticianry's certification exam for dispensing opticians in the United States. It has 125 multiple-choice questions, some of them unscored pretest items, and a 2-hour limit. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish it as a percentage.",

@@ -243,11 +243,9 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
           ) : guestPrompt.showing ? (
             <GuestPromptStep
               signupHref={`/signup?redirect=${encodeURIComponent(routes.drillQuestions(drill.key))}`}
-              answered={examAnswered}
               where="drill"
               dataTheme={exam.id}
               onSkip={() => { guestPrompt.skip(); load(); }}
-              test={guestPrompt.test}
             />
           ) : sharePrompt.showing ? (
             <SharePromptStep onShared={sharePrompt.shared} onSkip={() => { sharePrompt.skip(); load(); }} />

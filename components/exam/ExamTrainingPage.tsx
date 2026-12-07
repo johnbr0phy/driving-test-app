@@ -411,10 +411,8 @@ function ExamTrainingContent({ exam: source }: { exam: ExamConfig }) {
         {accessLocked ? null : guestPrompt.showing ? (
           <GuestPromptStep
             signupHref={`/signup?redirect=${encodeURIComponent(`${pathname}${searchParams.size ? `?${searchParams.toString()}` : ""}`)}`}
-            answered={examAnswered}
             where="training"
             onSkip={handleSkipPrompt}
-            test={guestPrompt.test}
           />
         ) : sharePrompt.showing ? (
           <SharePromptStep onShared={sharePrompt.shared} onSkip={handleSkipShare} />

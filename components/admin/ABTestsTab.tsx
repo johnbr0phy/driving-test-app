@@ -58,7 +58,12 @@ export function ABTestsTab() {
           <div className="mt-2"><PaywallTestCard t={opp.data.paywallTest} /></div>
         </details>
       ) : null}
-      <GuestPromptTestCard />
+      <details className="mb-3 sm:mb-4">
+        <summary className="cursor-pointer text-sm font-semibold text-gray-600 dark:text-gray-300">
+          Sign-up message test (ended)
+        </summary>
+        <div className="mt-2"><GuestPromptTestCard /></div>
+      </details>
       {conv.loading ? (
         <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-500`}>Loading the top prepper email test...</div>
       ) : t && (t.sent > 0 || t.holdout > 0) ? (

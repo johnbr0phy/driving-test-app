@@ -165,5 +165,5 @@ export const HOME_SEASON_DAYS = 30;
 export function homeSeasonTiger(region: Region | null, today: string): { src: string; href: string; occasion: string } | null {
   const next = upcomingOccasion(region, today, HOME_SEASON_DAYS);
   if (!next) return null;
-  return { src: giftTigerSrc(next.occasion.id), href: `/gift?occasion=${next.occasion.id}`, occasion: next.occasion.id };
+  return { src: giftTigerSrc(next.occasion.id), href: `/gift?occasion=${next.occasion.id}&from=home`, occasion: next.occasion.id };
 }

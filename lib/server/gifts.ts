@@ -13,6 +13,7 @@ import {
   giftReceiptEmail, giftReceiptSubject, giftRecipientEmail, giftRecipientSubject,
   giftRefundedEmail, giftRefundedSubject, type GiftEmailContent,
 } from '@/lib/email-templates';
+import type { GiftSource } from '@/lib/giftSource';
 
 export const GIFTS = 'gifts';
 
@@ -22,6 +23,8 @@ export interface GiftRecord extends GiftRequest {
   code: string;
   /** The buyer's IANA time zone, for the date in their receipt. */
   timeZone: string | null;
+  /** Where the buyer came to /gift from (lib/giftSource.ts); missing on gifts before Dec 7 2026. */
+  source?: GiftSource;
   /** Signed in when buying (optional). */
   buyerUid: string | null;
   buyerEmail: string | null;
@@ -252,7 +255,7 @@ export async function refundGift(uid: string, code: string): Promise<'refunded' 
 }
 
 /** A new, unpaid gift from the /gift form. */
-export async function createGiftDraft(req: GiftRequest, opts: { timeZone: string | null; buyerUid: string | null }): Promise<{ giftId: string }> {
+export async function createGiftDraft(req: GiftRequest, opts: { timeZone: string | null; buyerUid: string | null; source?: GiftSource }): Promise<{ giftId: string }> {
   const giftId = newGiftId();
   const record: GiftRecord = {
     ...req,
@@ -260,6 +263,7 @@ export async function createGiftDraft(req: GiftRequest, opts: { timeZone: string
     code: newGiftCode(),
     timeZone: opts.timeZone,
     buyerUid: opts.buyerUid,
+    source: opts.source ?? 'other',
     buyerEmail: null,
     stripeSessionId: null,
     paymentIntentId: null,

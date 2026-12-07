@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  accama: {
+    answer:
+      "ACCA Management Accounting (MA) is a two-hour computer-based exam at the Applied Knowledge level of the ACCA Qualification, and the same paper is called FMA in Foundations in Accountancy. Section A has 35 objective test questions worth two marks each, Section B has three multi-task questions worth ten marks each, and the pass mark is 50%.",
+    rows: [
+      { label: "Section A", value: "35 objective test questions, 2 marks each" },
+      { label: "Section B", value: "3 multi-task questions, 10 marks each" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50%" },
+    ],
+    basedOn: "ACCA's MA/FMA syllabus and study guide for September 2026 to June 2027, checked December 2026",
+    source: { name: "ACCA: Management Accounting (MA/FMA) syllabus and study guide", url: "https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/ma_fma_s26_j27_syllabus_and_study_guide.pdf" },
+  },
   uk2391: {
     answer:
       "The City & Guilds 2391-52 Level 3 Award in Initial and Periodic Inspection and Testing of Electrical Installations is assessed by a practical assignment and an online multiple-choice test, 2391-052. The online test has 60 questions in 120 minutes, is open book and invigilated, and its pass mark is set at approximately 75%.",

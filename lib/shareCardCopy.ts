@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  accama: { description: "200 original ACCA Management Accounting questions on costing, budgets, variances and performance measurement." },
   faaamp: { description: "Practice for the FAA Aviation Mechanic Powerplant knowledge test with original questions across all 13 Powerplant subject areas." },
   ukaat3: { description: "Practice for the AAT Level 3 Diploma in Accounting: final accounts, costing, VAT, payroll and ethics, weighted like the four units." },
   fnp: { description: "Practice for the FNP certification exam: assessment, diagnosis, prescribing and follow-up across the lifespan, in the blueprint's proportions." },

@@ -12,6 +12,8 @@ import { useSearchParams } from "next/navigation";
 import { auth } from "@/lib/firebase";
 import { usePremiumPrice } from "@/hooks/usePremiumPrice";
 import { giftTigerSrc } from "@/lib/giftOccasions";
+import { isInternalBrowser } from "@/lib/internal";
+import { giftSourceFromParams, isGiftSource, type GiftSource } from "@/lib/giftSource";
 import { GIFT_PITCH, GIFT_UNLOCKS, GIFT_MAX_DAYS_AHEAD, GIFT_MESSAGE_MAX, GIFT_NAME_MAX, isGiftEmail, localSendAt } from "@/lib/gift";
 
 const field = "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2.5 text-base text-gray-900 dark:text-gray-50 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400";
@@ -64,6 +66,24 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
     if (params.get("canceled")) setError("Checkout was canceled. Nothing was charged.");
   }, [params]);
 
+  // Where this visit came from (lib/giftSource.ts), counted once per tab for
+  // /admin and sent with the checkout. Kept in sessionStorage so a canceled
+  // checkout, which comes back to a bare /gift, keeps its source.
+  const [source, setSource] = useState<GiftSource>("other");
+  useEffect(() => {
+    if (params.get("sent")) return;
+    let s = giftSourceFromParams(params);
+    try {
+      const kept = sessionStorage.getItem(GIFT_SOURCE_KEY);
+      if (s === "other" && isGiftSource(kept)) s = kept;
+      else sessionStorage.setItem(GIFT_SOURCE_KEY, s);
+    } catch {
+      // Storage blocked: use the URL's source.
+    }
+    setSource(s);
+    void recordGiftVisit(s);
+  }, [params]);
+
   if (params.get("sent")) {
     return (
       <div className="text-center">
@@ -100,6 +120,7 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
           occasion: occasion || null, recipientEmail, recipientName, fromName, message,
           sendNow: when === "now", sendAt,
           timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+          source,
         }),
       });
       const data = await res.json().catch(() => ({}));
@@ -211,4 +232,33 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
       </form>
     </>
   );
+}
+
+const GIFT_SOURCE_KEY = "tigertest-gift-source";
+
+/** One /gift visit per tab and source (app/api/analytics/gift-visit). */
+async function recordGiftVisit(source: GiftSource) {
+  try {
+    await auth.authStateReady();
+  } catch {
+    // Carry on with whatever auth knows.
+  }
+  if (isInternalBrowser(auth.currentUser?.email)) return;
+  const key = `tigertest-gift-visit-${source}`;
+  try {
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+  } catch {
+    // Storage blocked: count it anyway.
+  }
+  try {
+    await fetch("/api/analytics/gift-visit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ source }),
+      keepalive: true,
+    });
+  } catch {
+    // Analytics must never surface errors to the user.
+  }
 }

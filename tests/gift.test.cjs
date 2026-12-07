@@ -165,7 +165,7 @@ test("the December gift season is worded as the holidays, never Christmas", () =
 test("the homepage tiger links to /gift only in a market's gift season", () => {
   const at = (r, d) => occ.homeSeasonTiger(r, d);
   assert.strictEqual(at("US", "2026-11-24"), null);
-  assert.deepStrictEqual(at("US", "2026-11-25"), { src: "/tigers/gift/christmas.webp", href: "/gift?occasion=christmas", occasion: "christmas" });
+  assert.deepStrictEqual(at("US", "2026-11-25"), { src: "/tigers/gift/christmas.webp", href: "/gift?occasion=christmas&from=home", occasion: "christmas" });
   assert.strictEqual(at("UK", "2026-12-25").occasion, "christmas");
   assert.strictEqual(at("US", "2026-12-26"), null);
   assert.strictEqual(at("ES", "2026-12-26").occasion, "reyes");

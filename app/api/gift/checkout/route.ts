@@ -12,6 +12,7 @@ import { allowGuestCheckout } from '@/lib/server/guestCheckout';
 import { requestIp } from '@/lib/server/answerRateLimit';
 import { SITE_URL } from '@/lib/siteUrl';
 import { parseGiftRequest } from '@/lib/gift';
+import { isGiftSource } from '@/lib/giftSource';
 import { createGiftDraft, GIFTS, validTimeZone } from '@/lib/server/gifts';
 
 export async function POST(request: NextRequest) {
@@ -45,7 +46,7 @@ export async function POST(request: NextRequest) {
   }
 
   try {
-    const { giftId } = await createGiftDraft(parsed.gift, { timeZone: validTimeZone(body.timeZone), buyerUid });
+    const { giftId } = await createGiftDraft(parsed.gift, { timeZone: validTimeZone(body.timeZone), buyerUid, source: isGiftSource(body.source) ? body.source : 'other' });
     const country = visitorCountry(request);
     const price = premiumPriceFor(country);
     const productId = await getPremiumProductId();

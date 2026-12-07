@@ -14,8 +14,10 @@ const TH = "text-right font-medium pb-2 pl-4 whitespace-nowrap";
 const THL = "text-left font-medium pb-2 pl-4 whitespace-nowrap";
 const TD = "py-2 pl-4 text-right tabular-nums whitespace-nowrap";
 const TDL = "py-2 pl-4 whitespace-nowrap";
+const NOTE = "text-[11px] text-gray-500 dark:text-gray-400";
 
 const fmtInt = (n: number) => n.toLocaleString("en-US");
+const fmtRate = (sold: number, visits: number) => (visits > 0 ? `${((sold / visits) * 100).toFixed(1)}%` : "");
 const fmtUsd = (cents: number) => `$${(cents / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 const fmtPaid = (amount: number, currency: string) => formatPrice(priceFromStripe(currency, amount));
 const fmtDay = (iso: string | null) =>
@@ -32,7 +34,7 @@ export function GiftsCard() {
   const { data, error, loading } = useAdminFetch<GiftAdminPayload>("/api/admin/gifts");
   const rows = useTopN(data?.recent ?? []);
   if (loading) return <div className={`${CARD} mt-4 text-sm text-gray-500`}>Loading gift sales...</div>;
-  if (error || !data || !data.stages) return null;
+  if (error || !data || !data.stages || !data.bySource) return null;
   return (
     <div className={`${CARD} mt-4`}>
       <h2 className={H2}>Gift sales</h2>
@@ -40,10 +42,8 @@ export function GiftsCard() {
         Premium bought as a gift at /gift. Revenue is net of refunds, in US dollars, and is already in the revenue tiles above. Internal accounts are
         left out{data.internal > 0 ? ` (${data.internal} gifts)` : ""}.
       </p>
-      {data.sold === 0 ? (
-        <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
-          No gifts sold yet{data.abandoned > 0 ? ` (${fmtInt(data.abandoned)} checkouts opened but not paid)` : ""}.
-        </p>
+      {data.sold === 0 && data.abandoned === 0 && !data.visitsSince ? (
+        <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">No gift visits or sales yet.</p>
       ) : (
         <>
           <p className="mt-3 text-sm text-gray-900 dark:text-gray-50">
@@ -60,6 +60,41 @@ export function GiftsCard() {
               </div>
             ))}
           </div>
+
+          <h3 className="mt-5 text-sm font-semibold text-gray-900 dark:text-gray-50">Where buyers come from</h3>
+          <p className={`mt-1 ${NOTE}`}>
+            Visits to /gift, once per browser tab, by the link that brought them
+            {data.visitsSince ? ` (counted since ${fmtDay(`${data.visitsSince}T12:00:00`)})` : " (none counted yet)"}. Checkouts and sales are
+            gifts started and paid from that visit. Sale rate is sales per visit.
+          </p>
+          <TableScroll className="mt-2">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="text-xs text-gray-500 dark:text-gray-400">
+                  <th className={`text-left font-medium pb-2 ${STICKY_COL}`}>Source</th>
+                  <th className={TH}>Visits 30d</th>
+                  <th className={TH}>Visits</th>
+                  <th className={TH}>Checkouts</th>
+                  <th className={TH}>Sold</th>
+                  <th className={TH}>Sale rate</th>
+                  <th className={TH}>Revenue</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
+                {data.bySource.map((r) => (
+                  <tr key={r.source} className={`${ROW} text-gray-900 dark:text-gray-50`}>
+                    <td className={`py-2 pr-2 whitespace-nowrap ${STICKY_COL}`}>{r.label}</td>
+                    <td className={TD}>{r.source === "unknown" ? "" : fmtInt(r.visits30d)}</td>
+                    <td className={TD}>{r.source === "unknown" ? "" : fmtInt(r.visits)}</td>
+                    <td className={TD}>{fmtInt(r.checkouts)}</td>
+                    <td className={TD}>{fmtInt(r.sold)}</td>
+                    <td className={TD}>{r.source === "unknown" ? "" : fmtRate(r.sold, r.visits)}</td>
+                    <td className={TD}>{fmtUsd(r.revenueCents)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </TableScroll>
 
           <h3 className="mt-5 text-sm font-semibold text-gray-900 dark:text-gray-50">By occasion</h3>
           <TableScroll className="mt-2">
@@ -98,6 +133,7 @@ export function GiftsCard() {
                   <th className={TH}>Paid</th>
                   <th className={TH}>USD net</th>
                   <th className={THL}>Country</th>
+                  <th className={THL}>Source</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
@@ -111,6 +147,7 @@ export function GiftsCard() {
                     <td className={TD}>{fmtPaid(g.amount, g.currency)}</td>
                     <td className={TD}>{fmtUsd(g.netUsdCents)}</td>
                     <td className={TDL}>{g.country ?? ""}</td>
+                    <td className={TDL}>{g.source}</td>
                   </tr>
                 ))}
               </tbody>

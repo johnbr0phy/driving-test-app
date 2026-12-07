@@ -283,7 +283,8 @@ Check this against the first run's numbers and record them in the run log.
   200 web searches of a run are shared by every agent, and the first few research agents used
   them all. The later builders could not search, and they may fetch only URLs their own search
   returned. Three parts: (1) the workflow starts research in waves and gives each exam a fixed
-  number of searches (6 to 8), which `BUILDER.md` section 1 now asks of the builder; (2) the
+  number of searches (now 10, set by `SEARCH` in the workflow; `BUILDER.md` section 1 says how
+  to spend them); (2) the
   picks step records the owner's outline and handbook URLs per exam, and builders may fetch
   those and any link on the owner's own site without a search; (3) when a search is refused
   for budget, the workflow stops starting new research and reports the exams as "not started",
@@ -313,6 +314,19 @@ Check this against the first run's numbers and record them in the run log.
   "needs <document>" for John and not started. The same applies to other paid codes (ICC,
   NFPA, API, ASME).
 
+- Source list before research, for exams with several papers and for saved drafts (Dec 7
+  2026, hutruck). Its 10 searches went on the syllabus, the road and fire law, brakes and cargo,
+  so half of the vehicle mechanics paper had no source. The draft listed maker documents for it, but a builder may fetch
+  only URLs its own search returned, and the searches did not bring them up. Two parts: (1) the
+  picks step lists one readable source per paper or large topic, and an exam with a gap is listed
+  as "needs <document>" and not started; (2) John decides whether builders may fetch the URLs
+  recorded in a saved draft's `sources.md` or `DEFERRED.md` without a new search. Until then,
+  hutruck needs its mechanics source found before it is picked again.
+
+- The Learn step sees at most 40 faults per exam, fact cuts first, so an exam with 40 or more cuts
+  shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
+  given). Pass a count of cuts per level test with a few examples, and every question fault.
+
 - Clinical exams: the source check (step 5b) reads against the fact sheet and opens a source only
   for facts that change or look doubtful. The fnp rebuild used one reviewer per 50 questions who
   opened every cited source; add that depth for clinical exams if the lighter check misses keys.
@@ -332,3 +346,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-07 | coa, nabnha, sgbcp, ihsile, cpo, isaarborist, nicetfa1, ncccorigger, hazwoper (second run) | 6 (nabnha, sgbcp, ihsile, isaarborist, ncccorigger, hazwoper) | coa (fact gate: ethics segment one fact short, 4 of 5, after 32 cuts), cpo (fact gate: one topic left with no fact after 30 cuts, most of them design-chapter figures), nicetfa1 (blocked: NFPA 72 and NFPA 70 are behind a login) | Common-sense facts in every exam (compliant answers, names and titles that give the meaning away, lists of sensible items), then figures for makers, designers, installers or the employer in a worker's exam (cpo, ncccorigger, ihsile, hazwoper). The source check found keys that did not match the source exactly (wider than the statute, wrong curve, a reversed hand signal) and stems missing a condition. Options-only 50 to 64%, blind 0.975 to 1. |
 | 2026-12-07 | 31 picks in one run, then two batches of 9 | 10 (abo, ncle, arrtmammo, nbefuneral, nabnha, sgbcp, ihsile, isaarborist, ncccorigger, hazwoper), plus accama and carssteam wired | nbrctmc retired; nicetfa1, iccb1, cwi blocked (NFPA, ICC and AWS code texts cannot be read); coa and cpo one fact short; 23 picks read no source in the first run (200 shared web searches used up); the third batch saved nothing (9 GB of swap filled the disk) | Limits of the machine, not of the questions: search cap and swap. Now 6 exams a chunk, each chunk deployed and its checkout deleted before the next, per-agent search caps, research saved as it is read, one fact top-up before a deferral. Blind 0.975 to 1.0 on first read, options-only 42 to 64%. |
 | 2026-12-07 | fdnys12, nycfood (saved research, finished on the Dec 8 branch) | 2 | none | Fact gate cut 32 facts (fdnys12) and 40 (nycfood). Most were common sense: obvious bans, the cautious step, facts that state their own reason. Then the exam's own manual stated as a universal rule where another code or agency may differ, and in fdnys12 installer and design figures. In fdnys12 questions, keys that stood out by kind, role or detail. Options-only 34% (fdnys12) and 52% (nycfood), blind 0.975 and 0.99 on first read, 3 and 2 fix rounds; source check 4 and 10 findings. |
+| 2026-12-07 | sgcomgi, flpersonal, hutruck, sgsecurity (Dec 8 branch, second batch) | 3 (sgcomgi, flpersonal, sgsecurity) | hutruck (blocked in research: no source opened for engine, fuel, electrics, clutch or gearbox, about half of one of its three papers; all 10 searches used) | Common-sense facts again: the fact gate cut 18 (sgcomgi), 19 (flpersonal) and at least 40 (sgsecurity), mostly fair or compliant answers and names that give the meaning away, then one insurer's product figures (sgcomgi) and figures for the employer, designer or insurer. In the insurance questions, stems that did not rule out an exclusion, exception or optional extension, and dense stems. Options-only 56%, 51% and 54%; blind 0.96, 0.99 and 0.94 on first read, 1, 2 and 3 fix rounds; source check 21, 4 and 1 findings. |

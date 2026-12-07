@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  nbefuneral: { description: "Original practice questions for the National Board Exam for funeral service, weighted like the Arts and Sciences outlines." },
   ncle: { description: "NCLE Basic practice: original questions on the cornea, fitting, lens care and follow-up, weighted like the Contact Lens Registry Examination. Free to start." },
   abo: { description: "Practice for the ABO Basic optician exam (NOCE): optics, lenses and frames, instruments, dispensing and regulations, in the outline's proportions." },
   accama: { description: "200 original ACCA Management Accounting questions on costing, budgets, variances and performance measurement." },

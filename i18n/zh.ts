@@ -242,6 +242,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nbeDirecting: "Funeral Arranging & Directing",
+    nbeMerchandising: "Marketing & Merchandising",
+    nbeCounseling: "Funeral Service Counseling",
+    nbeLegal: "Legal & Regulatory Compliance",
+    nbeDisposition: "Cemetery, Crematory & Other Dispositions",
+    nbeEmbalming: "Embalming",
+    nbeRestorative: "Restorative Art",
+    nbePreparation: "Other Preparation of the Deceased",
+    nbeSciences: "Funeral Service Sciences",
     arrtmammoCare: "Patient Care",
     arrtmammoEquip: "Equipment, Digital Imaging & Technique",
     arrtmammoQuality: "Quality Assurance & Quality Control",

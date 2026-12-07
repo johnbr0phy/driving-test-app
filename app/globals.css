@@ -9231,6 +9231,20 @@
     --brand-gradient-to: 309 40% 96%;
   }
 
+  /* National Board Exam funeral service theme (US): near-black mourning violet, low saturation */
+  [data-theme="nbefuneral"] {
+    --brand: 272 10% 12%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 272 40% 96%;
+    --brand-hover: 272 10% 8%;
+    --brand-dark: 272 10% 6%;
+    --brand-darker: 272 5% 4%;
+    --brand-muted: 272 30% 68%;
+    --brand-border: 272 30% 80%;
+    --brand-border-light: 272 25% 90%;
+    --brand-gradient-to: 262 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9277,6 +9291,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nbefuneral"] {
+    --brand: 272 10% 48.8%;
+    --brand-hover: 272 10% 40.8%;
+    --brand-light: 272 40% 13%;
+    --brand-gradient-to: 262 40% 11%;
+    --brand-border-light: 272 25% 24%;
+    --brand-border: 272 30% 34%;
+    --brand-muted: 272 30% 45%;
+    --brand-dark: 272 10% 65%;
+    --brand-darker: 272 5% 78%;
   }
 
   .dark [data-theme="arrtmammo"] {

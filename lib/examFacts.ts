@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nbefuneral: {
+    answer:
+      "The National Board Examination (NBE) is the licensing exam for funeral directors and embalmers written by The International Conference of Funeral Service Examining Boards. It has two sections taken separately, Arts and Sciences. Each has 170 multiple-choice questions, of which 150 are scored, with 170 minutes allowed and a scaled pass score of 75.",
+    rows: [
+      { label: "Sections", value: "NBE Arts and NBE Sciences, taken separately" },
+      { label: "Questions", value: "170 multiple choice per section (150 scored, 20 unscored pretest)" },
+      { label: "Time", value: "170 minutes per section" },
+      { label: "Pass mark", value: "Scaled score of 75 on each section" },
+      { label: "Retake", value: "30-day wait before retaking a failed section" },
+    ],
+    basedOn: "The Conference's 2026 NBE Candidate Handbook, checked December 2026",
+    source: { name: "The Conference: 2026 NBE Candidate Handbook", url: "https://theconferenceonline.org/wp-content/uploads/2026/02/2026-NBE-Candidate-Handbook.pdf" },
+  },
   arrtmammo: {
     answer:
       "The ARRT Mammography exam is the postprimary certification and registration exam for mammographers from the American Registry of Radiologic Technologists. It has 115 scored questions plus unscored pilot questions, 150 minutes of test time, and a scaled score of 75 to pass.",

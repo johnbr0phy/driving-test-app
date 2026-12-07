@@ -185,6 +185,48 @@ Index page https://morancore.utah.edu/ophthalmic-technician-curriculum/ , all PD
   https://cehjournal.org/articles/876/files/68f1ff422435a.pdf
   Keratometry before drops or tonometry, contact lenses out for 2 weeks or more, three readings averaged, repeat over 1.5 D between eyes, fixation on the probe light, axial lengths under 22 mm or over 25 mm.
 
+## Third run (2026-12-07): ethics, legal and regulatory sources
+
+The second run was deferred with the ethics category one fact short (4 of 5) after F262 was cut. F262 is not replaced. Facts F263 to F271 were added from the documents below, all read in full on 2026-12-07. Owner check first: IJCAHPO's COA certification page was fetched again on 2026-12-07; it shows the exam on offer (200 questions, 180 minutes, Pearson VUE) with no notice of retirement or replacement.
+
+- IJCAHPO, "Certification Standards of Ethics" (approved April 2018, published May 2018, the version IJCAHPO still serves), PDF, fetched 2026-12-07:
+  https://documents.jcahpo.org/documents/Ethics_standards.pdf
+  Read page by page. Rules of Ethics used: performing a procedure without competence unless assisted or personally supervised by a competent person (F268); delegating or accepting a delegation that could reasonably endanger a patient, with no injury needed (F269); a controlled substance law violation counts even without a charge or conviction (F270); convictions, no contest pleas, withheld or deferred findings and pre-trial diversion (F271).
+- IJCAHPO, "Allied Ophthalmic Personnel Scope of Practice" (approved April 2018, published May 2018), PDF, fetched 2026-12-07:
+  https://documents.jcahpo.org/documents/Scope_of_practice.pdf
+  Read page by page; confirms F139, F141, F142 and F146. No new fact taken.
+- OSHA, 29 CFR 1910.1030, "Bloodborne pathogens" (the regulation text on osha.gov), fetched 2026-12-07:
+  https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030
+  Recapping only by mechanical device or one-handed technique (F263); no eating, drinking, lip balm or contact lens handling in exposure areas (F264); fluorescent orange or orange-red biohazard labels, red bags or containers in their place (F266); hepatitis B vaccine at no cost within 10 working days of initial assignment (F267).
+- OSHA Fact Sheet, "Bloodborne Pathogen Exposure Incidents" (January 2011), PDF, fetched 2026-12-07:
+  https://www.osha.gov/sites/default/files/publications/BBFACT04.pdf
+  Baseline blood sample kept at least 90 days when the worker withholds consent for HIV testing (F265). The 90 days matches the regulation still in force.
+- OSHA, "Bloodborne Pathogens: General Guidance", fetched 2026-12-07:
+  https://www.osha.gov/bloodborne-pathogens/general
+  Sharps practices; agrees with the regulation. No separate fact.
+
+Not confirmed in the third run: HIPAA. The HHS pages (minimum necessary, incidental disclosures, Privacy Rule summary) returned HTTP 403 again, so the bank still has no HIPAA fact. Left out: source-patient testing after an exposure (consent rules vary by state), record and training retention periods and plan reviews (the employer's duties, not the assistant's), and the scope document's line on microbiology specimens, which reads two ways.
+
+## After the third fact gate (2026-12-07)
+
+The gate cut twelve facts: F023, F043, F092, F097, F110, F111, F114, F139, F199, F203, F265 and F267. Ten are dropped without a replacement because their categories still meet the count. Patient Services fell to 8 facts against a need of 10 (F111 and F114, the MedlinePlus first-aid facts), so two case rules were added from a source already listed:
+
+- Moran CORE (University of Utah), Fang and Edwards, "Ocular Injuries and Emergencies", Allied Ophthalmic Training Program, PDF, fetched again and read slide by slide on 2026-12-07:
+  https://morancore.utah.edu/wp-content/uploads/2021/01/OCULAR_Injuries__Emegencies-sm.pdf
+  Eyelid laceration slide (F272): a small, superficial laceration may be sutured or glued; a large or deep one that violates the septum, or one involving the lid margin, the canalicular system or the levator muscle, is referred to oculoplastics for the operating room. Orbital fractures slide (F273): motility must be checked, looking for catching, nausea and bradycardia; surgical exploration if there is entrapment.
+  Not taken from the same slides: leaving a penetrating object in place (lay first aid), the retrobulbar haemorrhage and orbital cellulitis treatment (the physician's), and the injury statistics.
+
+MedlinePlus "Eye emergencies" and the OSHA laser eTool door-sign line no longer carry any fact. The OSHA fact sheet on exposure incidents (F265) no longer carries one either.
+
+## After the fourth fact gate (2026-12-07)
+
+Patient Services was left with 9 facts against a need of 10 (F272 was cut). Three facts were added, one needed and two spare, from a source already listed:
+
+- Moran CORE (University of Utah), Fang and Edwards, "Ocular Injuries and Emergencies", Allied Ophthalmic Training Program, PDF, fetched again and read slide by slide on 2026-12-07:
+  https://morancore.utah.edu/wp-content/uploads/2021/01/OCULAR_Injuries__Emegencies-sm.pdf
+  Acute angle-closure glaucoma slide (F274): lower the pressure with topical and systemic medicine, then laser (YAG) peripheral iridotomy. Retrobulbar hemorrhage slide (F275): pain, decreased vision and severe swelling impairing eyelid opening after trauma, a retrobulbar block or orbital surgery; the exam covers tightness of the lids, resistance to retropulsion, pressure and RAPD. Retinal detachment slide (F276): urgent surgical repair, especially if the detachment threatens the fovea ("mac-on").
+  Not taken from the same slides: safety glasses at all times for a person with one sound eye (the safe answer is the fact), the tetanus booster and intravenous antibiotics for an open globe, the canthotomy and the cellulitis admission (the physician's), the surgical findings other than entrapment in an orbital fracture (too close to F273), and the injury statistics.
+
 ## What could not be confirmed
 
 - The passing score. IJCAHPO does not release it and says it is not a straight percentage. The 70% in `spec.json` is a Tigertest practice mark, and the landing page says so.

@@ -153,7 +153,7 @@ export default function NcccoriggerLandingPage() {
           </h1>
           <ExamLandingHero
             dashboardHref="/nccco-rigger/dashboard"
-            shortName="NCCCO Rigger & Signalperson"
+            shortName="CCO Rigger & Signalperson"
             subtitle="200 Rigger Level I and Signalperson questions built on CCO's two written exam outlines. Free to start, no account needed."
             shots={{ mobile: "/landing/ncccorigger-mobile.png", desktop: "/landing/ncccorigger-desktop.png" }}
           />

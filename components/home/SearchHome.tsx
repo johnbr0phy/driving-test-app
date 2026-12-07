@@ -14,6 +14,7 @@ import { Region, TestRegion, regionInfo, regionOfTest } from "@/lib/region";
 import { normalizeQuery, searchAllTests, SearchHit, SearchResult } from "@/lib/testSearch";
 import { TEST_CATALOG } from "@/lib/testCatalog";
 import { homeSeasonTiger } from "@/lib/giftOccasions";
+import { SeasonTiger } from "@/components/home/SeasonTiger";
 import { asNotifyEmail } from "@/lib/test-requests";
 import { searchCopy, type SearchCopy } from "./searchCopy";
 
@@ -176,8 +177,8 @@ export function SearchHome({
         <div className={`flex items-center justify-center ${showResults ? "gap-2 pt-3 pb-4" : "gap-3 pt-10 pb-3 sm:pt-[12vh] sm:pb-4"}`}>
           {/* In a gift season the tiger is that occasion's gift tiger and opens /gift (homeSeasonTiger). */}
           {season ? (
-            <Link href={season.href} aria-label="Give Tigertest Premium as a gift" className="shrink-0 rounded-full transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-              <Image src={season.src} alt="" width={96} height={96} priority className={showResults ? "w-8 h-8" : "w-16 h-16 sm:w-24 sm:h-24"} />
+            <Link href={season.href} aria-label="Give Tigertest Premium as a gift" className="gift-link shrink-0 rounded-full transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+              <SeasonTiger src={season.src} occasion={season.occasion} small={showResults} />
             </Link>
           ) : (
             <Image src="/tiger.png" alt="" width={96} height={96} priority className={showResults ? "w-8 h-8" : "w-16 h-16 sm:w-24 sm:h-24"} />

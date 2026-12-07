@@ -240,6 +240,19 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sgsecLaw: "Licence, Conduct & Employment",
+    sgsecGuard: "Guarding, Access & Visitor Data",
+    sgsecEquip: "Equipment, Patrols & Safety",
+    sgsecIncident: "Incidents & Hazardous Substances",
+    sgsecFire: "Fire & Evacuation",
+    sgsecFirstAid: "First Aid",
+    sgsecTerror: "Terrorist Threats",
+    flpProperty: "Types of Property Policies",
+    flpCasualty: "Types of Casualty Policies",
+    flpConcepts: "Insurance Terms & Concepts",
+    flpProvisions: "Policy Provisions & Contract Law",
+    flpCommonLaw: "Florida Law: All Lines",
+    flpPersonalLaw: "Florida Law: Personal Lines",
     nyfHazards: "Foodborne Hazards & Illness",
     nyfHygiene: "Personal Hygiene",
     nyfReceiving: "Receiving & Storage",

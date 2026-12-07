@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sgsecurity: {
+    answer:
+      "In Singapore, anyone paid to patrol or guard property, keep it under surveillance, act as a bodyguard or bouncer, screen people at an entrance or regulate traffic needs a security officer's licence from the Singapore Police Force. Since 1 January 2024, a new officer must also pass the WSQ Basic Licensing Units before being deployed: Provide Guard and Patrol Services with Operate Basic Security Equipment, Handle Security Incidents and Services, and Recognise Terrorist Threats. Approved training providers run the assessments, and no question count or pass mark is published.",
+    rows: [
+      { label: "Units", value: "Guard and patrol, basic security equipment, incident response, terrorist threats" },
+      { label: "Assessed by", value: "Approved WSQ training providers" },
+      { label: "Questions and pass mark", value: "Not published; 70% here is Tigertest's target" },
+      { label: "Licence", value: "Valid for 5 years" },
+      { label: "Renewal", value: "Refresher e-quiz must be passed first" },
+    ],
+    basedOn: "the Singapore Police Force's security officer licence pages, its FAQ on enhanced training requirements and its refresher training package, checked December 2026",
+    source: { name: "Singapore Police Force: Security Progressive Wage Model Requirements", url: "https://www.police.gov.sg/E-Services/Apply-for-Security-Officer-Licence/Security-Progressive-Wage-Model-Requirements" },
+  },
   flpersonal: {
     answer:
       "The Florida 20-44 exam is the state license exam for personal lines agents, who sell property and casualty insurance to individuals and families for noncommercial purposes. Pearson VUE gives it for the Florida Department of Financial Services. It has 100 scored questions plus 8 unscored pretest questions, a 2-hour time limit and a 70% passing score.",

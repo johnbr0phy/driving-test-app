@@ -69,6 +69,8 @@ export interface TeachAdminPayload {
     internalClassesHidden: number;
   };
   funnel: TeachFunnelStep[];
+  /** Browsers that pressed "I'm a student" or "Not a teacher?" on /teach/new (counted since Dec 7 2026). */
+  saidStudent: { total: number; last30: number };
   /** The "Teachers can use it free" row at the top of exam dashboards: browsers shown it, then copied or tapped its /teach link. */
   nudge: {
     since: string;
@@ -258,7 +260,7 @@ export async function buildTeachAdmin(db: Firestore, internalUids: Set<string>):
     funnel: [
       tracked("landing_view", "Saw the /teach page", "browsers shown the teacher landing"),
       tracked("new_open", "Clicked Create a class", "clicked Create on /teach, or opened /teach/new"),
-      tracked("new_form", "Reached the class form", "saw the form (signed in only, before Nov 14 2026)"),
+      tracked("new_form", "Reached the class form", "saw the form (signed in only, before Nov 14 2026; after the teacher question since Dec 7 2026)"),
       tracked("new_submit", "Filled it in and pressed Create", "signed in or not, since Nov 14 2026"),
       { key: "class_created", label: "Made a class", detail: "classes created", total: classes.length, last30: classes30, tracked: false },
       tracked("join_view", "Opened a class link", "browsers that opened a /c/ link, once per class"),
@@ -266,6 +268,7 @@ export async function buildTeachAdmin(db: Firestore, internalUids: Set<string>):
       { key: "practiced", label: "Answered a question", detail: "students with at least one answer", total: practicedAll, last30: practiced30, tracked: false },
       { key: "tested", label: "Finished a practice test", detail: "students with a full test", total: testedAll, last30: tested30, tracked: false },
     ],
+    saidStudent: { total: steps.gate_student?.total ?? 0, last30: sumSince(steps.gate_student, since30Day) },
     nudge: {
       since: NUDGE_TRACKING_SINCE,
       shown: steps.nudge_shown?.total ?? 0,

@@ -12,7 +12,9 @@ import { visitSource } from "@/lib/funnel";
 //   landing_view  the /teach landing was shown, with its source and referrer host
 //   new_open      a "Create a free class" click on /teach, or /teach/new opened, signed in or not
 //   new_form      the class form was shown (signed-in accounts only before Nov 14 2026,
-//                 when signed-out teachers were sent to /login first)
+//                 when signed-out teachers were sent to /login first; since Dec 7 2026
+//                 a browser not known to teach sees it only after "I'm a teacher")
+//   gate_student  "I'm a student" or "Not a teacher?" was pressed on /teach/new
 //   new_submit    Create class was pressed with the form filled, signed in or not
 //   join_view     a class link (/c/<code>) was opened and the class was found;
 //                 once per browser per class, also counted on the class doc
@@ -24,7 +26,7 @@ import { visitSource } from "@/lib/funnel";
 //
 // Internal browsers (lib/internal) send nothing.
 
-export type TeachStep = "landing_view" | "new_open" | "new_form" | "new_submit";
+export type TeachStep = "landing_view" | "new_open" | "new_form" | "gate_student" | "new_submit";
 
 const FLAG_PREFIX = "tigertest-teach:";
 

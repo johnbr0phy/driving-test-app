@@ -93,7 +93,6 @@ export interface TeachCopy {
   // New class (/teach/new) and the edit form
   back: string;
   newClassTitle: string;
-  test: string;
   testsMatch: (n: number) => string;
   changeTestAria: (name: string) => string;
   change: string;
@@ -126,6 +125,33 @@ export interface TeachCopy {
   createClass: string;
   freeSaveNote: string;
   studentsSeeNote: string;
+  // The "are you a teacher?" screen before the form, and the student's way out
+  gateTitle: string;
+  gateBody: string;
+  gateTeacher: string;
+  gateTeacherSub: string;
+  gateStudent: string;
+  gateStudentSub: string;
+  studentTitle: string;
+  studentBody: string;
+  classCodeLabel: string;
+  joinClass: string;
+  errClassCode: (length: number) => string;
+  practiceAlone: string;
+  notTeacher: string;
+  // The form's sections and its summary
+  newClassSub: string;
+  aboutYou: string;
+  classN: (n: number) => string;
+  whichTest: string;
+  classNameHint: string;
+  whoTeaches: string;
+  teachMe: string;
+  teachOther: string;
+  addClassN: (n: number) => string;
+  summaryTitle: string;
+  classNPick: (n: number) => string;
+  summaryNote: string;
   editNote: string;
   saving: string;
   save: string;
@@ -229,14 +255,12 @@ export interface TeachCopy {
   testBest: (n: number, best: number, attempts: number) => string;
 
   // Several classes at once (/teach/new)
-  addAnotherTest: string;
   multiHint: string;
   removeTestAria: (testName: string) => string;
   classNameFor: (testName: string) => string;
   createClasses: (n: number) => string;
   errNameEach: string;
   maxTests: (n: number) => string;
-  taughtBySomeoneElse: string;
   classTeacher: string;
   classTeacherEmail: string;
   classTeacherEmailHint: string;
@@ -398,7 +422,6 @@ export const teachEn: TeachCopy = {
 
   back: "Back",
   newClassTitle: "New class",
-  test: "Test",
   testsMatch: (n) => (n === 1 ? "1 test matches" : `${n} tests match`),
   changeTestAria: (name) => `Change test (${name})`,
   change: "Change",
@@ -431,6 +454,31 @@ export const teachEn: TeachCopy = {
   createClass: "Create class",
   freeSaveNote: "Free. You'll save it to an account in one tap at the end.",
   studentsSeeNote: "Students see the class name, your name and the school when they join.",
+  gateTitle: "First, are you a teacher?",
+  gateBody: "Classes are set up by teachers and instructors. Students don't create a class. They join one with the link or code from their teacher.",
+  gateTeacher: "I'm a teacher or instructor",
+  gateTeacherSub: "Set up classes and see how your students are doing.",
+  gateStudent: "I'm a student",
+  gateStudentSub: "Join your teacher's class, or practice on your own.",
+  studentTitle: "You don't need to create a class",
+  studentBody: "Type the class code your teacher gave you, or paste the class link.",
+  classCodeLabel: "Class code or link",
+  joinClass: "Join class",
+  errClassCode: (length) => `That doesn't look like a class code. A code is ${length} letters and numbers. Ask your teacher for the class link.`,
+  practiceAlone: "No code? Practice on your own",
+  notTeacher: "Not a teacher? Join a class instead",
+  newClassSub: "Say who you are and which test each class is studying for. You get a link for every class to share with your students.",
+  aboutYou: "About you",
+  classN: (n) => `Class ${n}`,
+  whichTest: "Which test are they studying for?",
+  classNameHint: "Add a term or section if it helps, like Tuesday evenings.",
+  whoTeaches: "Who teaches this class?",
+  teachMe: "I do",
+  teachOther: "Another teacher",
+  addClassN: (n) => `Add class ${n}`,
+  summaryTitle: "What you're creating",
+  classNPick: (n) => `Class ${n}: pick a test`,
+  summaryNote: "Each class gets its own link. Students open it and type their name. They never see this page.",
   editNote: "Students see these when they join. The class link and everyone's progress stay the same.",
   saving: "Saving…",
   save: "Save",
@@ -530,14 +578,12 @@ export const teachEn: TeachCopy = {
   practiceTests: "Practice tests",
   testBest: (n, best, attempts) => `Test ${n} · best ${best}%${attempts > 1 ? ` · ${attempts} tries` : ""}`,
 
-  addAnotherTest: "Add another test",
   multiHint: "Teach more than one course? Add each test and we'll make a class for each one, all at once.",
   removeTestAria: (testName) => `Remove ${testName}`,
   classNameFor: (testName) => `Class name for ${testName}`,
   createClasses: (n) => (n === 1 ? "Create class" : `Create ${n} classes`),
   errNameEach: "Give each class a name",
   maxTests: (n) => `Up to ${n} tests at a time.`,
-  taughtBySomeoneElse: "Taught by someone else?",
   classTeacher: "Teacher, as students know them",
   classTeacherEmail: "Their email",
   classTeacherEmailHint: "We'll invite them as a co-teacher so they can see this class's page.",
@@ -586,6 +632,8 @@ export const teachEn: TeachCopy = {
 export const teachEnGB: TeachCopy = {
   ...teachEn,
   locale: "en-GB",
+  gateStudentSub: "Join your teacher's class, or practise on your own.",
+  practiceAlone: "No code? Practise on your own",
   heroSub: "Post one link. Students practise on their phones with just a name. You see who practised, their scores, and exactly what your class keeps getting wrong.",
   demoCaption: "Students practise on their phone. Every answer shows up on your class page.",
   freeAmount: "£0",

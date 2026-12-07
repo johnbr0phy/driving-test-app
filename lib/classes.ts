@@ -43,6 +43,14 @@ export function normalizeClassCode(code: string): string {
   return code.trim().toUpperCase();
 }
 
+/** The class code in what a student typed or pasted: a bare code, or a /c/<code> link. */
+export function classCodeFromInput(raw: string): string | null {
+  const text = raw.trim();
+  const fromLink = text.match(/\/c\/([A-Za-z0-9]+)/)?.[1];
+  const code = normalizeClassCode(fromLink ?? text.replace(/[\s-]/g, ""));
+  return isClassCode(code) ? code : null;
+}
+
 export function isMemberId(id: unknown): id is string {
   return typeof id === "string" && /^[a-f0-9-]{32,40}$/.test(id);
 }

@@ -117,6 +117,10 @@ function Funnel({ data }: { data: TeachAdminPayload }) {
         * Counted by the browser since {fmtDay(data.trackingSince)}, once per browser, internal browsers excluded. The other steps come from the classes themselves, so they
         cover every class ever made. Rates compare each step with the one above it.
       </p>
+      <p className="text-[11px] text-gray-500 dark:text-gray-400 mt-1">
+        Said they were a student on the new class page (asked since Dec 7 2026): {fmtInt(data.saidStudent?.[range] ?? 0)}. Since then &quot;Reached the class form&quot; counts only
+        browsers that said they teach.
+      </p>
     </Card>
   );
 }

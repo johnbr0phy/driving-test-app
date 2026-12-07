@@ -28,6 +28,8 @@ export interface GiftOccasion {
   yearly?: { month: number; day: number };
   /** Moving dates, YYYY-MM-DD. */
   dates?: string[];
+  /** Days before the day that its campaign opens, when not CAMPAIGN_OPENS_DAYS. */
+  opensDays?: number;
 }
 
 const ALL: Region[] = [
@@ -42,8 +44,10 @@ export const GIFT_OCCASIONS: GiftOccasion[] = [
     // Worded as "the holidays", not Christmas, in every market (John, Dec 6
     // 2026): not everyone who gives a December gift celebrates Christmas.
     // The id, dates, tiger and campaign key stay "christmas".
+    // Opens Dec 8, not Dec 11 (John, Dec 7 2026): it is by far the largest
+    // audience, and the extra days let the daily cap reach everyone by Dec 21.
     id: "christmas", name: "The holidays", forLabel: "for the holidays", greeting: "Happy holidays",
-    markets: ALL.filter((r) => !NOT_CHRISTMAS.includes(r)), yearly: { month: 12, day: 25 },
+    markets: ALL.filter((r) => !NOT_CHRISTMAS.includes(r)), yearly: { month: 12, day: 25 }, opensDays: 17,
   },
   {
     // Spain gives the main presents on Three Kings' Day.
@@ -105,7 +109,7 @@ export function upcomingOccasion(region: Region | null, today: string, withinDay
   return best;
 }
 
-/** The campaign emails a market from this many days before the day... */
+/** The campaign emails a market from this many days before the day (an occasion's `opensDays` wins)... */
 export const CAMPAIGN_OPENS_DAYS = 14;
 /** ...until this many days before, so a gift can still be set up for the day. */
 export const CAMPAIGN_CLOSES_DAYS = 4;
@@ -118,7 +122,7 @@ export function openCampaigns(today: string): { occasion: GiftOccasion; date: st
     const date = nextOccasionDate(o, today);
     if (!date) continue;
     const left = daysBetween(today, date);
-    if (left <= CAMPAIGN_OPENS_DAYS && left >= CAMPAIGN_CLOSES_DAYS) out.push({ occasion: o, date });
+    if (left <= (o.opensDays ?? CAMPAIGN_OPENS_DAYS) && left >= CAMPAIGN_CLOSES_DAYS) out.push({ occasion: o, date });
   }
   return out;
 }

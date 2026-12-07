@@ -109,12 +109,15 @@ test("the /gift preset is the market's next season within 45 days", () => {
   assert.strictEqual(occ.upcomingOccasion(null, "2026-12-05"), null);
 });
 
-test("a campaign is open from 14 to 4 days before its day", () => {
+test("a campaign is open from 14 to 4 days before its day, the December holidays from 17", () => {
   const ids = (d) => occ.openCampaigns(d).map((c) => c.occasion.id).sort();
-  assert.deepStrictEqual(ids("2026-12-10"), []);
-  assert.deepStrictEqual(ids("2026-12-11"), ["christmas"]);
+  assert.deepStrictEqual(ids("2026-12-07"), []);
+  assert.deepStrictEqual(ids("2026-12-08"), ["christmas"]);
   assert.deepStrictEqual(ids("2026-12-21"), ["christmas"]);
+  assert.deepStrictEqual(ids("2026-12-22"), []);
   assert.deepStrictEqual(ids("2026-12-23"), ["reyes"]);
+  assert.deepStrictEqual(ids("2027-01-22"), []);
+  assert.deepStrictEqual(ids("2027-01-23"), ["lunar-new-year"]);
   assert.deepStrictEqual(ids("2027-02-24"), ["eid", "hari-raya"]);
   assert.strictEqual(occ.giftCampaignKey("christmas", "2026-12-25"), "giftOccasion_christmas_2026");
 });
@@ -132,6 +135,14 @@ test("the season campaign is a gated, counted campaign cron", () => {
   assert.match(route, /GIFT_CAMPAIGN === "send"/);
   assert.match(route, /isChildPath/);
   assert.match(read("lib/email-quota.ts"), /CAMPAIGN_CRON_COUNT = 11/);
+  // Its own cap per run, and it stops before the function limit.
+  assert.match(route, /GIFT_CRON_MAX_BATCH \?\? 500/);
+  assert.match(route, /maxBatch: budget/);
+  assert.match(route, /deadlineAt/);
+  assert.doesNotMatch(route, /\bMAX_BATCH,/);
+  const batch = read("lib/cron-email.ts");
+  assert.match(batch, /opts\.maxBatch! : MAX_BATCH/);
+  assert.match(batch, /stoppedForTime/);
 });
 
 test("every occasion has its tiger on the site and in email", () => {

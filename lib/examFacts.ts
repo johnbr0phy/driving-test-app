@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  fdnys12: {
+    answer:
+      "The FDNY S-12 is the New York City Certificate of Fitness for inspecting, testing and maintaining sprinkler systems citywide. The computer exam has 75 multiple-choice questions with four options each, allows about 135 minutes and needs at least 70% to pass.",
+    rows: [
+      { label: "Exam owner", value: "New York City Fire Department (FDNY)" },
+      { label: "Questions", value: "75 multiple choice, 4 options each" },
+      { label: "Time", value: "About 135 minutes" },
+      { label: "Pass mark", value: "At least 70%" },
+      { label: "Exam content", value: "Chapters 1 to 16 of the S-12/S-15 study material" },
+      { label: "Renewal", value: "Every three years" },
+    ],
+    basedOn: "the FDNY S-12/S-15 notice of examination and study material (March 2024 cover), the 2022 NYC Fire Code and the FDNY rules of July 2026, checked December 2026",
+    source: { name: "FDNY S-12/S-15 Notice of Exam and Study Material", url: "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf" },
+  },
   hazwoper: {
     answer:
       "HAZWOPER is OSHA's Hazardous Waste Operations and Emergency Response standard, 29 CFR 1910.120. General site workers at a hazardous waste cleanup need 40 hours of off-site instruction and at least three days of supervised field experience before they work on site, then 8 hours of refresher training every year. OSHA sets no exam, question count or pass mark for the course; any final exam is set by the training provider.",

@@ -1,0 +1,234 @@
+{
+  "id": "fdnys12",
+  "stateCode": "FDNYS12",
+  "idBase": "auto",
+  "slug": "/fdny-s12",
+  "landingPath": "/fdny-s12-practice-test",
+  "bankFile": "data/fdnys12-questions.json",
+  "sourcesDir": "tools/next100/fdnys12",
+  "name": "FDNY S-12 Practice Test",
+  "shortName": "FDNY S-12",
+  "examLabel": "FDNY S-12 exam",
+  "fullName": "FDNY S-12 Certificate of Fitness: Supervision of Sprinkler Systems (Citywide)",
+  "questionIdPrefix": "S12-",
+  "icon": "siren",
+  "passPct": 70,
+  "blueprintComment": "FDNY S-12/S-15 study material (cover March 2024, checked 2026-12-07): 75 four-option questions, about 135 minutes, 70% to pass, chapters 1 to 16. FDNY publishes no topic weights, so the 10/12/14/14 split over 50 is Tigertest's own, by how much of the guide each area fills.",
+  "categories": [
+    {
+      "key": "fdnys12Duties",
+      "label": "Duties, Records & Out-of-Service Systems",
+      "perTest": 10,
+      "segment": "RES"
+    },
+    {
+      "key": "fdnys12Systems",
+      "label": "System Types & Sprinkler Heads",
+      "perTest": 12,
+      "segment": "SYS"
+    },
+    {
+      "key": "fdnys12Water",
+      "label": "Valves, Water Supplies & Pumps",
+      "perTest": 14,
+      "segment": "WAT"
+    },
+    {
+      "key": "fdnys12Testing",
+      "label": "Inspection, Testing & Maintenance",
+      "perTest": 14,
+      "segment": "ITM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Duties & Out-of-Service Systems",
+      "categories": [
+        "fdnys12Duties"
+      ]
+    },
+    {
+      "name": "System Types & Sprinkler Heads",
+      "categories": [
+        "fdnys12Systems"
+      ]
+    },
+    {
+      "name": "Valves, Water Supplies & Pumps",
+      "categories": [
+        "fdnys12Water"
+      ]
+    },
+    {
+      "name": "Inspection, Testing & Maintenance",
+      "categories": [
+        "fdnys12Testing"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your FDNY S-12 progress and track every question you miss",
+    "trainingSub": "Four sets that follow FDNY's S-12 study material, from records and out-of-service systems to inspection and test intervals. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions each, 70% to pass like the real exam",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Duties & Out-of-Service Systems.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your S-12 exam."
+    ],
+    "sourceLine": "Based on FDNY's S-12 study material, the 2022 New York City Fire Code and the FDNY rules. Original questions; not affiliated with FDNY."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 205,
+    "saturation": 60,
+    "lightness": 34,
+    "comment": "FDNY S-12 theme: dark plum"
+  },
+  "mascot": "ffi",
+  "catalog": {
+    "blurb": "Practice for the FDNY S-12 Certificate of Fitness for citywide sprinkler systems: out-of-service tags and fire watch, wet, dry, preaction and deluge systems, sprinkler heads, control valves, tanks, fire pumps, and inspection and test intervals, with the real 70% pass mark.",
+    "org": "New York City Fire Department (FDNY) · Certificate of Fitness",
+    "group": "Emergency services",
+    "aliases": "fdny s12 s-12 s 12 certificate of fitness cof sprinkler certificate of fitness citywide sprinkler systems supervision of sprinkler systems fire sprinkler inspection nyc sprinkler test new york city fire department sprinkler exam",
+    "searchCases": [
+      [
+        "fdny s12",
+        "US"
+      ],
+      [
+        "sprinkler certificate of fitness",
+        "US"
+      ]
+    ],
+    "related": [
+      "fdnyf03",
+      "ffi"
+    ]
+  },
+  "facts": {
+    "answer": "The FDNY S-12 is the New York City Certificate of Fitness for inspecting, testing and maintaining sprinkler systems citywide. The computer exam has 75 multiple-choice questions with four options each, allows about 135 minutes and needs at least 70% to pass.",
+    "rows": [
+      {
+        "label": "Exam owner",
+        "value": "New York City Fire Department (FDNY)"
+      },
+      {
+        "label": "Questions",
+        "value": "75 multiple choice, 4 options each"
+      },
+      {
+        "label": "Time",
+        "value": "About 135 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "At least 70%"
+      },
+      {
+        "label": "Exam content",
+        "value": "Chapters 1 to 16 of the S-12/S-15 study material"
+      },
+      {
+        "label": "Renewal",
+        "value": "Every three years"
+      }
+    ],
+    "basedOn": "the FDNY S-12/S-15 notice of examination and study material (March 2024 cover), the 2022 NYC Fire Code and the FDNY rules of July 2026, checked December 2026",
+    "source": {
+      "name": "FDNY S-12/S-15 Notice of Exam and Study Material",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-s12-s15-noe-study-materials.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free FDNY S-12 Practice Test 2026 - Sprinkler Certificate of Fitness",
+    "metaDescription": "FDNY S-12 practice: 200 original questions on sprinkler systems, valves, tanks, fire pumps, out-of-service tags and test intervals. 70% pass mark. Start free.",
+    "description": "Practice for the FDNY S-12 Certificate of Fitness, Supervision of Sprinkler Systems (Citywide): 200 original questions on records and out-of-service systems, wet, dry, preaction and deluge systems, sprinkler heads, control valves, fire department connections, tanks, fire pumps, and inspection, testing and maintenance. Four 50-question tests with the real 70% pass mark and an explanation on every question.",
+    "keywords": "FDNY S-12 practice test, S12 certificate of fitness practice exam, FDNY sprinkler test questions, S-12 citywide sprinkler systems exam, NYC sprinkler certificate of fitness, FDNY S12 exam 2026",
+    "currency": "USD",
+    "subtitle": "200 FDNY S-12 sprinkler questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 FDNY S-12 practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Covers chapters 1 to 16 of the FDNY study material",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Duties & Out-of-Service Systems to Inspection, Testing & Maintenance. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix all four topics, with the same 70% pass mark as the FDNY exam and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the FDNY S-12 Study Material",
+    "blueprintIntro": "FDNY says the S-12 exam comes from chapters 1 to 16 of its S-12/S-15 study material but does not publish how many questions each topic gets. The split below is Tigertest's own, based on how much of the guide each topic fills.",
+    "contentAreas": [
+      {
+        "name": "Duties, Records & Out-of-Service Systems",
+        "weight": "10 of 50 in practice"
+      },
+      {
+        "name": "System Types & Sprinkler Heads",
+        "weight": "12 of 50 in practice"
+      },
+      {
+        "name": "Valves, Water Supplies & Pumps",
+        "weight": "14 of 50 in practice"
+      },
+      {
+        "name": "Inspection, Testing & Maintenance",
+        "weight": "14 of 50 in practice"
+      }
+    ],
+    "studyHeading": "How to Pass the FDNY S-12 Exam",
+    "studyTips": [
+      {
+        "title": "Learn the intervals as pairs",
+        "body": "Many inspection intervals depend on one detail. A sealed control valve is checked weekly, a locked or supervised one monthly. Study each interval next to its partner so the detail in the question tells you which one applies."
+      },
+      {
+        "title": "Know who may do what",
+        "body": "The S-12 alone allows visual inspections. Operating engineers, Master Plumbers and Master Fire Suppression Piping Contractors with an S-12 can each do more. Learn where each one's authority stops."
+      },
+      {
+        "title": "Learn the out-of-service rules cold",
+        "body": "Know when FDNY must be told, how long staff can stand in for fire guards, and what the tags and discs mean. The limits in hours, floors and square feet are easy to mix up."
+      },
+      {
+        "title": "Practice finding answers in the tables",
+        "body": "FDNY gives you the temperature rating chart and the inspection reference guides at the exam. Download the free booklet and get used to those tables, so you spend your time on the questions they do not answer."
+      }
+    ],
+    "faqHeading": "FDNY S-12 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the FDNY S-12 exam?",
+        "a": "The S-12 exam has 75 multiple-choice questions with four options each, taken on a touch screen computer. FDNY allows about 135 minutes. The practice tests here are shorter, with 50 questions each, and they are not timed."
+      },
+      {
+        "q": "What score do I need to pass the S-12?",
+        "a": "You need at least 70%. FDNY says there is no penalty for guessing, so answer every question. Every practice test here uses the same 70% pass mark."
+      },
+      {
+        "q": "What is the difference between the S-12 and the S-15?",
+        "a": "The S-12 is for facilities without foam-water sprinkler systems, and its exam covers chapters 1 to 16 of the FDNY study material. The S-15 adds foam-water systems, has 100 questions and covers the whole booklet. S-12 holders can upgrade to the S-15 by passing the 25-question T-15 exam. This practice test covers the S-12 only."
+      },
+      {
+        "q": "Can I use the study booklet during the exam?",
+        "a": "No. FDNY does not allow the booklet in the exam. It does give you reference material: the sprinkler temperature rating and color chart, and the guides to inspection, testing and maintenance."
+      },
+      {
+        "q": "What happens if I fail the S-12 exam?",
+        "a": "FDNY gives you a failure report. To take the exam again you submit a new application and pay again. Check the current fee and booking steps with FDNY before you apply."
+      },
+      {
+        "q": "How long does the S-12 Certificate of Fitness last?",
+        "a": "It must be renewed every three years. FDNY says a certificate more than one year past its expiration date cannot be renewed and you have to take a new exam."
+      },
+      {
+        "q": "Are these the real FDNY exam questions?",
+        "a": "No. Every question here is written by Tigertest from FDNY's public study material, the 2022 New York City Fire Code and the FDNY rules. Tigertest is not affiliated with FDNY. Always check the FDNY website for the latest booklet before your exam."
+      }
+    ],
+    "ctaHeading": "Ready for Your S-12 Exam?",
+    "ctaText": "Start for free. No account required. 200 questions on New York City sprinkler systems."
+  }
+}

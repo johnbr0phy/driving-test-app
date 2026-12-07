@@ -9329,6 +9329,20 @@
     --brand-gradient-to: 69 40% 96%;
   }
 
+  /* FDNY S-12 theme: dark plum */
+  [data-theme="fdnys12"] {
+    --brand: 304 25% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 304 40% 96%;
+    --brand-hover: 304 25% 10%;
+    --brand-dark: 304 25% 8%;
+    --brand-darker: 304 20% 5%;
+    --brand-muted: 304 30% 68%;
+    --brand-border: 304 30% 80%;
+    --brand-border-light: 304 25% 90%;
+    --brand-gradient-to: 294 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9375,6 +9389,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="fdnys12"] {
+    --brand: 304 25% 49.6%;
+    --brand-hover: 304 25% 41.6%;
+    --brand-light: 304 40% 13%;
+    --brand-gradient-to: 294 40% 11%;
+    --brand-border-light: 304 25% 24%;
+    --brand-border: 304 30% 34%;
+    --brand-muted: 304 30% 45%;
+    --brand-dark: 304 25% 65%;
+    --brand-darker: 304 20% 78%;
   }
 
   .dark [data-theme="hazwoper"] {

@@ -242,6 +242,10 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    fdnys12Duties: "Duties, Records & Out-of-Service Systems",
+    fdnys12Systems: "System Types & Sprinkler Heads",
+    fdnys12Water: "Valves, Water Supplies & Pumps",
+    fdnys12Testing: "Inspection, Testing & Maintenance",
     hzwRegs: "Scope, Site Program & Training",
     hzwHazard: "Hazard Recognition, Exposure Limits & Labels",
     hzwSite: "Site Characterization & Site Control",

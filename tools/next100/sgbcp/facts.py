@@ -2,7 +2,6 @@
 # Every fact traces to a source in sources.md (section S1 to S8). Questions are written only from these.
 FACTS = [
     # MKT: the insurance and reinsurance market
-    ("F001", "MKT", "rule", "A direct general insurer may write all insurance business except life policies.", "S5 MAS types of insurance entities"),
     ("F003", "MKT", "definition", "A captive insurer writes business made up mainly of the risks of its related corporations.", "S5 MAS types of insurance entities"),
     ("F004", "MKT", "condition", "An authorised reinsurer reinsures risks of persons in Singapore without having a physical presence in Singapore.", "S5 MAS types of insurance entities"),
     ("F005", "MKT", "role", "Under the Lloyd's Asia Scheme, Lloyd's members write Singapore business through locally incorporated service companies.", "S5 MAS types of insurance entities"),
@@ -47,7 +46,10 @@ FACTS = [
     ("F062", "RSK", "condition", "Moral hazard arises when a policyholder increases the risk because they expect the insurer to pay.", "S8 HMRC GIM1100; NAIC glossary"),
     ("F063", "RSK", "definition", "A pure risk can end only in loss or no loss, with no possibility of gain.", "S8 NAIC glossary"),
     ("F064", "RSK", "condition", "Self-insurance, keeping a risk instead of transferring it, is often used for losses that are frequent but small.", "S8 NAIC glossary"),
-    ("F066", "RSK", "rule", "In a pure mutual pool, members pay a further contribution when losses turn out higher than expected.", "S8 HMRC GIM1120"),
+    # Added 2026-12-07 after the fact gate cut F054, F067 and F068: each names its Singapore source in the fact.
+    ("F302", "RSK", "sequence", "MoneySense: where a policy has both, the insured pays the deductible first, and the co-insurance percentage applies to the cost after the deductible.", "S5 MoneySense health insurance terms, deductible and co-insurance"),
+    ("F304", "RSK", "rule", "GIA: most Singapore motor insurers price by a risk factor rating system, on factors other than the vehicle's value or purchase price.", "S6 GIA How is my premium priced"),
+    ("F305", "RSK", "condition", "GIA: a claim still pending against a motorist may raise the premium, and a refund may be requested if the motorist is found not liable.", "S6 GIA How is my premium priced"),
 
     # PRN: principles of insurance
     ("F070", "PRN", "rule", "If either party breaks the duty of utmost good faith, the other party may avoid the contract.", "S2 MIA s 17"),
@@ -58,7 +60,7 @@ FACTS = [
     ("F077", "PRN", "rule", "For material non-disclosure the insurer may avoid the policy from inception, and premiums are generally returned unless there was fraud.", "S3 SLW 24.4.1"),
     ("F078", "PRN", "rule", "To avoid a policy, the non-disclosure must be material to a prudent insurer and must have induced this insurer to contract.", "S3 SLW 24.4.5"),
     ("F080", "PRN", "rule", "If an insurer breaks its own duty of utmost good faith, the insured may avoid the contract but cannot claim damages for the breach.", "S3 SLW 24.4.11"),
-    ("F081", "PRN", "definition", "A person has insurable interest if they benefit from the property's safety or are prejudiced by its loss or damage.", "S2 MIA s 5(2)"),
+    ("F081", "PRN", "definition", "A person has insurable interest if they stand in a legal or equitable relation to the property and so benefit from its safety or are prejudiced by its loss or damage.", "S2 MIA s 5(2)"),
     ("F082", "PRN", "rule", "In property insurance the insured must have the insurable interest at the time of the loss.", "S2 MIA s 6(1); S3 SLW 24.2.8"),
     ("F083", "PRN", "rule", "In life insurance, insurable interest is tested when the policy is applied for.", "S3 SLW 24.2.5"),
     ("F085", "PRN", "rule", "A contract with no insurable interest and no expectation of acquiring one is a wager and is void.", "S2 MIA s 4"),
@@ -69,7 +71,6 @@ FACTS = [
     ("F093", "PRN", "rule", "After paying a claim, the insurer takes over the insured's rights against third parties only up to the amount it paid.", "S2 MIA s 79(2)"),
     ("F096", "PRN", "rule", "An insurer that has paid more than its share may recover the excess from the other insurers.", "S2 MIA s 80(2)"),
     ("F097", "PRN", "condition", "Contribution arises only where two or more policies cover the same risk for the same insured.", "S3 SLW 24.12.1"),
-    ("F098", "PRN", "rule", "Under an average clause, an under-insured person bears a proportionate share of a partial loss.", "S3 SLW 24.9.9; S2 MIA s 81"),
     ("F101", "PRN", "rule", "An insurer using subrogation sues the third party in the insured's name, unless the right of action was assigned to it.", "S3 SLW 24.11.5"),
     ("F102", "PRN", "condition", "The insurer's subrogation rights generally arise only after the insured has been fully indemnified.", "S3 SLW 24.11.6"),
     ("F104", "PRN", "rule", "When two property policies cover the same loss, each insurer contributes in proportion to its sum insured.", "S3 SLW 24.12.3, 24.12.4"),
@@ -94,7 +95,7 @@ FACTS = [
     ("F128", "LAW", "rule", "An agent impliedly warrants their authority to third parties and is liable for breach even when acting in good faith.", "S4 SLW 15.9.1"),
     ("F129", "LAW", "condition", "The death or mental incapacity of the principal generally ends the agency.", "S4 SLW 15.10.1"),
     ("F130", "LAW", "role", "A person the applicant asks to fill in the proposal form acts as the applicant's agent, not the insurer's.", "S3 SLW 24.6.7"),
-    ("F132", "LAW", "role", "In a claim for negligent misrepresentation, the person who made the statement must prove reasonable grounds for believing it true.", "S4 SLW 8.10.6"),
+    ("F132", "LAW", "role", "In a claim for negligent misrepresentation under the Misrepresentation Act, the person who made the statement must prove reasonable grounds for believing it true.", "S4 SLW 8.10.6"),
     ("F133", "LAW", "condition", "A statement of opinion or belief in a proposal is only required to be honestly held.", "S3 SLW 24.4.9"),
 
     # DOC: insurance documents
@@ -109,7 +110,7 @@ FACTS = [
     ("F148", "DOC", "rule", "A delimiting clause only suspends cover while the non-compliance lasts.", "S3 SLW 24.5.8"),
     ("F149", "DOC", "definition", "An endorsement amends a policy, and its wording overrides the general policy wording.", "S8 NAIC glossary"),
     ("F150", "DOC", "rule", "Under the Payment Before Cover Warranty a personal lines policy is not in force unless premium is paid by inception.", "S6 Premium Payment Framework 4.1"),
-    ("F151", "DOC", "number", "Under the Premium Payment Warranty, commercial premium must be paid within 60 days of inception or cover ends automatically.", "S6 Premium Payment Framework 4.2"),
+    ("F151", "DOC", "number", "Under the Premium Payment Warranty, commercial premium must be paid within 60 days of inception, where the period of insurance is 60 days or more, or cover ends automatically.", "S6 Premium Payment Framework 4.2"),
     ("F153", "DOC", "rule", "A card payment counts as paid for the warranty when the issuing bank approves the transaction.", "S6 Premium Payment Framework 4.1.1(1)(b)"),
     ("F154", "DOC", "number", "A reminder must go to a commercial policyholder at least 2 weeks before the Premium Payment Warranty period ends.", "S6 Premium Payment Framework 4.2.2"),
     ("F155", "DOC", "rule", "If a later premium instalment is missed, commercial cover ends right after that instalment's due date.", "S6 Premium Payment Framework 4.3.1(3)"),
@@ -134,7 +135,7 @@ FACTS = [
 
     # REI: reinsurance
     ("F190", "REI", "definition", "Facultative reinsurance covers a single risk; the cedant need not offer it and the reinsurer need not accept.", "S8 IAIS Glossary; HMRC GIM8020"),
-    ("F191", "REI", "definition", "A treaty runs for a period and obliges the cedant to cede and the reinsurer to accept the risks it specifies.", "S8 HMRC GIM8020"),
+    ("F191", "REI", "definition", "A treaty runs for a period and obliges the cedant to cede and the reinsurer to accept the risks the treaty specifies.", "S8 HMRC GIM8020"),
     ("F193", "REI", "rule", "Under quota share the reinsurer takes a fixed percentage of every risk and the same percentage of premium.", "S8 HMRC GIM8030"),
     ("F195", "REI", "rule", "Under surplus reinsurance the insurer keeps a retention of one line and cedes the excess up to a set number of lines.", "S8 HMRC GIM8030"),
     ("F196", "REI", "rule", "Under a surplus treaty, the reinsurer's maximum share of one risk is the retention multiplied by the number of lines.", "S8 HMRC GIM8030, GIM8050"),
@@ -163,7 +164,6 @@ FACTS = [
 
 # Topic of every fact (topics.json).
 TOPICS = {
-    "F001": "types of insurers and reinsurers",
     "F003": "types of insurers and reinsurers",
     "F004": "types of insurers and reinsurers",
     "F005": "types of insurers and reinsurers",
@@ -204,7 +204,6 @@ TOPICS = {
     "F062": "risk, peril and hazard",
     "F063": "risk, peril and hazard",
     "F064": "pooling, selection and scope of cover",
-    "F066": "pooling, selection and scope of cover",
     "F070": "utmost good faith and disclosure",
     "F071": "utmost good faith and disclosure",
     "F072": "utmost good faith and disclosure",
@@ -224,7 +223,6 @@ TOPICS = {
     "F093": "subrogation",
     "F096": "contribution",
     "F097": "contribution",
-    "F098": "indemnity and proximate cause",
     "F101": "subrogation",
     "F102": "subrogation",
     "F104": "contribution",
@@ -304,4 +302,7 @@ TOPICS = {
     "F229": "agent conduct and complaints",
     "F230": "agent conduct and complaints",
     "F231": "agent conduct and complaints",
+    "F302": "pooling, selection and scope of cover",
+    "F304": "risk, peril and hazard",
+    "F305": "risk, peril and hazard",
 }

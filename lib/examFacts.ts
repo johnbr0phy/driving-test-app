@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  sgbcp: {
+    answer:
+      "BCP (Basic Insurance Concepts and Principles) is the Singapore College of Insurance module common to its Personal and Commercial General Insurance Certifications, which MAS requires of people who sell, advise on or handle claims for general insurance. It has 40 multiple-choice questions, a 70% pass mark and 45 minutes, and it is a closed-book computer screen exam in English.",
+    rows: [
+      { label: "Questions", value: "40 multiple choice" },
+      { label: "Time", value: "45 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Format", value: "Closed-book computer screen exam, English" },
+      { label: "Run by", value: "Singapore College of Insurance (SCI)" },
+      { label: "Resits", value: "No limit on the number of attempts" },
+    ],
+    basedOn: "SCI's Certification in General Insurance exam details page and its study text notice, checked December 2026",
+    source: { name: "SCI: Certification in General Insurance (BCP, PGI, ComGI)", url: "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM" },
+  },
   nabnha: {
     answer:
       "The NAB Nursing Home Administrators Line of Service Exam (NHA) is the national exam, written by the National Association of Long Term Care Administrator Boards, that state boards use to license nursing home administrators. It has 75 multiple-choice questions with four options each, of which 60 are scored and 15 are unscored pretest items, and a seat time of 1 hour 30 minutes. Scores are reported on a scale of 50 to 150, and 113 is the passing score. Candidates must also pass NAB's separate CORE exam.",

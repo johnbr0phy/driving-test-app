@@ -240,6 +240,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    sgbcpMarket: "Insurance & Reinsurance Market",
+    sgbcpRegulation: "Regulation & Industry Frameworks",
+    sgbcpRisk: "Risks & Insurance",
+    sgbcpPrinciples: "Principles of Insurance",
+    sgbcpLaw: "Law of Contract & Agency",
+    sgbcpDocuments: "Insurance Documents",
+    sgbcpClaims: "Claims",
+    sgbcpReinsurance: "Reinsurance",
+    sgbcpEthics: "Ethics, Data Protection & Cyber Hygiene",
     nabnhaCare: "Quality of Care",
     nabnhaRights: "Resident Rights, Safety & Advocacy",
     nabnhaLife: "Psychosocial Needs, Dining & Activities",

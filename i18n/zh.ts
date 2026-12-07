@@ -242,6 +242,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    uk2391Requirements: "Requirements, Certificates & Reports",
+    uk2391Safety: "Safety & Safe Isolation",
+    uk2391Inspection: "Inspection & Classification Codes",
+    uk2391Instruments: "Test Instruments & Test Sequence",
+    uk2391DeadTests: "Continuity, Insulation Resistance & Polarity",
+    uk2391LoopFault: "Loop Impedance, Fault Current & Earth Electrodes",
+    uk2391RcdFunctional: "RCD & Functional Testing",
     faaampRecip: "Reciprocating Engines",
     faaampTurbine: "Turbine Engines",
     faaampInspection: "Engine Inspection",

@@ -224,6 +224,9 @@ Check this against the first run's numbers and record them in the run log.
   deferred over 1 to 4 replacement facts each, with their research already done. Only a short
   segment should defer. The deferral should also record each failing fact and the test it
   fails (today it records only "fact sheet"), so the Learn step can write a specific rule.
+  Second time on Dec 6 2026: aucapstone, nzewrb, ieelect2 and cswip were deferred over 2 to 4
+  facts each, again with no record of which facts. Eight deferrals in two runs came from this
+  one step; it is the most costly open change.
 - Record the review models per exam in a local, uncommitted log. The repo bans model names in
   pushed files.
 
@@ -240,3 +243,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-04 | ai200 (first run of the new flow; az204 dropped as retired) | 1 | none | Fact gate cut 16 of 227 facts (mostly common sense). Options-only passed in round 1 at 66% with 6 confirmed cues; blind 199/200; one fix pass. About 1.3M tokens in total (research 360k, write 230k, reviews and fixes about 600k, the retired az204 research 120k). Builders ran on Opus while Fable was at its limit; readers on Sonnet. |
 | 2026-12-06 | parapro, cda, fnp, ftcegk, ukaat3, faaamp, sgbcp | 3 (fnp, ukaat3, faaamp) | parapro, cda, ftcegk, sgbcp (fact gate, 1 to 4 replacement facts still failing after 2 rounds) | Common-sense facts (plain arithmetic, names that give the meaning away, compliant answers); in questions, a second defensible answer (near-miss ranges, near-identical options). Options-only 49 to 63%, blind 0.99+. |
 | 2026-12-06 | fnp (rebuilt before merge) | 1 | none | The first bank passed the gates with large topic gaps and recall stems. Rebuilt from a topic plan in four parts of 50. Options-only 62%, blind 200/200; a clinical review opened the source of every key and found no wrong key and five items to tighten. |
+| 2026-12-06 | aucapstone, nzewrb, ieelect2, cswip, uk2391 | 1 (uk2391) | aucapstone, nzewrb, ieelect2, cswip (fact gate, 2 to 4 facts still failing after 2 rounds; failing facts not recorded) | Fact gate deferrals again. uk2391 cuts: common-sense compliant answers, document history, one incident or one article's data; in questions, no source named where guidance varies, stems needing a reread. Options-only 53%, blind 0.965. |

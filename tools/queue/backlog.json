@@ -5461,6 +5461,99 @@
         "fnp-bc"
       ],
       "notes": "Model on the AANP Certification Board FNP-C blueprint (its candidate handbook: domains, item count, pass score). The ANCC FNP-BC uses a different format: name it as not modelled. Career exam, so the usual Premium lock."
+    },
+    {
+      "id": "aucapstone",
+      "name": "Australia electrician Capstone / licensed electrician assessment (theory)",
+      "owner": "State electrical regulators and RTOs (UEE30820 Capstone, AS/NZS 3000)",
+      "region": "AU",
+      "engine": "v1",
+      "siblings": [
+        "caelec",
+        "uk18ed",
+        "jelec"
+      ],
+      "sells": 1.0,
+      "search": [
+        "capstone electrician",
+        "electrician capstone",
+        "lea electrician"
+      ],
+      "note": "Written theory part of the Capstone (UEE30820 Certificate III in Electrotechnology) and licensed electrician assessment: AS/NZS 3000 Wiring Rules, AS/NZS 3008, 3017, 3760, testing and safety. Original questions only; the practical is not modelled. Stop if the assessment scope cannot be read from official sources."
+    },
+    {
+      "id": "nzewrb",
+      "name": "New Zealand EWRB electrician registration exam",
+      "owner": "Electrical Workers Registration Board (EWRB)",
+      "region": "NZ",
+      "engine": "v1",
+      "siblings": [
+        "caelec",
+        "uk18ed",
+        "nzsitesafe"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ewrb exam",
+        "ewrb electrician",
+        "nz electrician exam"
+      ],
+      "note": "EWRB electrician registration exams (Regulations and Electrical Safety, plus theory) on the Electricity (Safety) Regulations 2010 and AS/NZS 3000. Stop if the EWRB exam prescription cannot be read."
+    },
+    {
+      "id": "ieelect2",
+      "name": "Ireland craft apprenticeship Phase 2 theory (electrical)",
+      "owner": "SOLAS",
+      "region": "IE",
+      "engine": "v1",
+      "siblings": [
+        "ieplumbt2",
+        "iesafepass"
+      ],
+      "sells": 1.0,
+      "search": [
+        "electrical phase 2",
+        "electrician phase 2",
+        "electrical apprentice phase 2"
+      ],
+      "note": "SOLAS Electrical apprenticeship Phase 2 theory, mirroring ieplumbt2. I.S. 10101 National Rules for Electrical Installations. Stop if the SOLAS curriculum cannot be read."
+    },
+    {
+      "id": "uk2391",
+      "name": "UK City & Guilds 2391 Inspection and Testing (theory)",
+      "owner": "City & Guilds",
+      "region": "UK",
+      "engine": "v1",
+      "siblings": [
+        "uk18ed",
+        "ukplumb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "2391",
+        "inspection and testing",
+        "2391-52"
+      ],
+      "note": "Written multiple-choice and theory content of C&G 2391-50/51/52 on BS 7671 Part 6 and GN3: initial verification, periodic inspection, test sequence, EICR coding. Practical assessment not modelled. Stop if the C&G qualification handbook cannot be read.",
+      "notDuplicate": "The driving theory test (ukcar) shares only the word 'theory'; 2391 is the electrical inspection and testing qualification, and uk18ed covers BS 7671 design rules, not Part 6 inspection and testing."
+    },
+    {
+      "id": "cswip",
+      "name": "CSWIP 3.1 Welding Inspector (theory)",
+      "owner": "TWI Certification Ltd",
+      "region": "UK",
+      "engine": "v1",
+      "siblings": [
+        "caweld",
+        "nccco"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cswip",
+        "cswip 3.1",
+        "welding inspector"
+      ],
+      "note": "General theory multiple-choice paper of CSWIP 3.1 Welding Inspector (document CSWIP-WI-6-92): welding processes, defects, NDT, destructive testing, symbols (ISO 2553), metallurgy, inspector duties. Practical plate/pipe and macro assessments not modelled. Must not clash with the US cwi backlog row: search alias 'welding inspector' must not hide cwi later. Stop if the CSWIP document cannot be read."
     }
   ]
 }

@@ -15,6 +15,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { states, getStateBySlug, permitAgeText } from "@/data/states";
+import DMV_STATE_SOURCES from "@/data/dmvStateSources.json";
 import { STATE_PAGES_UPDATED_AT } from "@/lib/seoDates";
 import { stateLandingData, getStateLandingInfo } from "@/data/stateLandingData";
 import { isViState } from "@/data/viStates";
@@ -173,6 +174,8 @@ export default async function StateDMVPracticeTestPage({
     { label: "Online test", value: landingInfo.onlineTestInfo },
     { label: "Official manual", value: landingInfo.handbookName },
   ];
+  // Official pages this state's retake and online-test lines were read from (docs/dmv-state-sources).
+  const sourceCheck = (DMV_STATE_SOURCES as Record<string, { checked: string; sources: { title: string; url: string }[] }>)[state.code];
   // What this state's own questions cover, from the bank itself.
   const allStateQuestions = (dmvQuestions as Question[]).filter((q) => q.state === state.code);
   const stateQuestionCount = allStateQuestions.length;
@@ -421,6 +424,21 @@ export default async function StateDMVPracticeTestPage({
               </a>{" "}
               before your test.
             </p>
+            {sourceCheck && (
+              <p className="text-sm text-gray-500 dark:text-gray-400 -mt-4 mb-8">
+                Retake and online-test rules checked on{" "}
+                {new Date(`${sourceCheck.checked}T12:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })} against:{" "}
+                {sourceCheck.sources.map((source, index) => (
+                  <span key={source.url}>
+                    {index > 0 && ", "}
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-brand-dark">
+                      {source.title}
+                    </a>
+                  </span>
+                ))}
+                .
+              </p>
+            )}
 
             <div className="space-y-6">
               {landingInfo.notableRules.length > 0 && (

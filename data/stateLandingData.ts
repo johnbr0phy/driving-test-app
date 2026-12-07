@@ -26,7 +26,7 @@ export interface StateLandingInfo {
 export const stateLandingData: Record<string, StateLandingInfo> = {
   AL: {
     retakeWaitTime: "Next business day",
-    retakeInfo: "If you fail the Alabama written test, you can retake it the next business day. There is no limit on the number of attempts, but you must pay the testing fee each time.",
+    retakeInfo: "Ask the Alabama ALEA about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.alea.gov/dps/driver-license/driver-manual",
     handbookName: "Alabama Driver Manual",
     notableRules: [
@@ -35,11 +35,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "All permit holders under 18 must complete a minimum of 30 hours of supervised driving practice, including 4 hours at night."
     ],
     neighboringSlugs: ["mississippi", "tennessee", "georgia", "florida"],
-    onlineTestInfo: "No, the Alabama written knowledge test must be taken in person at an ALEA driver license office. You cannot take the permit test online."
+    onlineTestInfo: "Ask the Alabama ALEA. Online testing rules change often, and Tigertest has not yet confirmed Alabama's current rule with an official source."
   },
   AK: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Alaska written test, you can retake it the following day. You will need to pay the testing fee again for each attempt.",
+    retakeInfo: "You can retake the Alaska written test the following day.",
     handbookUrl: "https://dmv.alaska.gov/media/t5ef5vi2/dlman.pdf",
     handbookName: "Alaska Driver Manual",
     notableRules: [
@@ -47,11 +47,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "New drivers under 18 have a curfew restriction and cannot drive between 1:00 AM and 5:00 AM."
     ],
     neighboringSlugs: ["washington", "hawaii"],
-    onlineTestInfo: "No, Alaska does not offer the written knowledge test online. You must visit a DMV office in person to take the test."
+    onlineTestInfo: "Yes. Alaska offers the written test online at ak.knowtodrive.com. You can also take it at a DMV office."
   },
   AZ: {
     retakeWaitTime: "Next business day",
-    retakeInfo: "If you fail the Arizona written test, you can return the next business day to retake it. After 3 failures, you may need to wait 30 days before trying again.",
+    retakeInfo: "Ask the Arizona MVD about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
@@ -60,11 +60,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Arizona prohibits handheld cell phone use while driving for all drivers."
     ],
     neighboringSlugs: ["california", "nevada", "utah", "new-mexico", "colorado"],
-    onlineTestInfo: "No, the Arizona MVD written test must be taken in person at an MVD office or authorized third-party testing location."
+    onlineTestInfo: "Yes. Arizona offers Permit Test @ Home through AZMVDNow.gov. You can also test at an MVD office or an authorized third party."
   },
   AR: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Arkansas written test, you can retake it the next day. You must pay the testing fee each time you take the test.",
+    retakeInfo: "Ask the Arkansas DFA about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.dfa.arkansas.gov/driver-services/driver-license/study-materials/",
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
@@ -73,11 +73,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Intermediate license holders under 18 cannot drive between 11:00 PM and 4:00 AM except for work or emergencies."
     ],
     neighboringSlugs: ["missouri", "tennessee", "mississippi", "louisiana", "texas", "oklahoma"],
-    onlineTestInfo: "No, the Arkansas written knowledge test must be taken in person at a DFA Revenue Office."
+    onlineTestInfo: "Ask the Arkansas DFA. Online testing rules change often, and Tigertest has not yet confirmed Arkansas's current rule with an official source."
   },
   CA: {
     retakeWaitTime: "7 days",
-    retakeInfo: "If you fail the California written test, you must wait 7 days before your second attempt and another 7 days before your third. After 3 failures, you must reapply and pay the application fee again.",
+    retakeInfo: "Minors must wait 7 days to retake a failed knowledge test, not counting the day of the failure. You get three attempts before you must reapply.",
     handbookUrl: "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/",
     handbookName: "California Driver Handbook",
     notableRules: [
@@ -86,7 +86,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "California's written test for applicants under 18 has 46 questions, and you need to answer 38 correctly (83%) to pass."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona", "hawaii"],
-    onlineTestInfo: "No, the California DMV written test must be taken in person at a DMV office. You can make an appointment online to reduce wait times.",
+    onlineTestInfo: "Ask the California DMV. Online testing rules change often, and Tigertest has not yet confirmed California's current rule with an official source.",
     seo: {
       title: "California DMV Practice Test 2026 - Free CA Permit Test | Tigertest",
       description: "Free California DMV practice test for the CA permit test. The real test has 46 questions and you need 38 right. 200 practice questions from the California Driver Handbook.",
@@ -105,7 +105,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   CO: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Colorado written test, you can retake it the next business day. There is no limit to the number of attempts.",
+    retakeInfo: "You must wait until the next business day to retake the Colorado written test.",
     handbookUrl: "https://dmv.colorado.gov/driver-guide",
     handbookName: "Colorado Driver Handbook",
     notableRules: [
@@ -114,24 +114,24 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Colorado requires all permit holders under 18 to complete 50 hours of supervised driving (10 hours at night)."
     ],
     neighboringSlugs: ["wyoming", "nebraska", "kansas", "new-mexico", "utah"],
-    onlineTestInfo: "No, the Colorado written knowledge test must be taken in person at a DMV office or driver license office."
+    onlineTestInfo: "Ask the Colorado DMV. Online testing rules change often, and Tigertest has not yet confirmed Colorado's current rule with an official source."
   },
   CT: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Connecticut written test, you can retake it as early as the next business day at any DMV branch office.",
+    retakeInfo: "If you fail the Connecticut knowledge test, you must wait seven days before you retake it.",
     handbookUrl: "https://portal.ct.gov/dmv/licenses/license-manuals",
     handbookName: "Connecticut Driver's Manual",
     notableRules: [
-      "Connecticut requires learner's permit holders under 18 to complete a minimum of 40 hours of supervised driving (8 hours at night).",
-      "New drivers under 18 may not carry passengers (other than parents or a driving instructor) for the first 6 months.",
-      "Connecticut requires all permit holders to wait at least 120 days before scheduling a road test."
+      "Connecticut requires 16- and 17-year-old permit holders to complete at least 40 hours of behind-the-wheel training.",
+      "For the first 6 months, 16- and 17-year-old drivers may carry only a parent or guardian, a driving instructor, or one person aged 20 or older who has held a license for four or more years.",
+      "Permit holders aged 16 and 17 wait 120 days (with commercial or school driver training) or 180 days (all others) before the road test."
     ],
     neighboringSlugs: ["new-york", "massachusetts", "rhode-island"],
-    onlineTestInfo: "No, the Connecticut DMV written test must be taken in person at a DMV office."
+    onlineTestInfo: "Ask the Connecticut DMV. Online testing rules change often, and Tigertest has not yet confirmed Connecticut's current rule with an official source."
   },
   DE: {
     retakeWaitTime: "7 days",
-    retakeInfo: "If you fail the Delaware written test, you must wait 7 days before retaking it. You will need to pay the test fee again.",
+    retakeInfo: "Ask the Delaware DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.dmv.de.gov/driver-services/licenses/delaware-driver-manual",
     handbookName: "Delaware Driver Manual",
     notableRules: [
@@ -140,11 +140,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "New drivers under 18 cannot carry more than 1 passenger under 18 who is not a family member for the first 6 months."
     ],
     neighboringSlugs: ["maryland", "pennsylvania", "new-jersey"],
-    onlineTestInfo: "No, the Delaware DMV written test must be taken in person at a DMV office."
+    onlineTestInfo: "Ask the Delaware DMV. Online testing rules change often, and Tigertest has not yet confirmed Delaware's current rule with an official source."
   },
   DC: {
     retakeWaitTime: "3 days",
-    retakeInfo: "If you fail the DC written test, you must wait at least 3 days before retaking it. After 6 failed attempts, you may be required to complete a driver education course.",
+    retakeInfo: "You can take the test again after three full calendar days. After six failures in 12 months, you must wait 12 months for the next test.",
     handbookUrl: "https://dmv.dc.gov/page/driver-knowledge-test",
     handbookName: "DC Driver Knowledge Test Guide",
     notableRules: [
@@ -153,11 +153,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Provisional license holders under 21 cannot drive between midnight and 6:00 AM."
     ],
     neighboringSlugs: ["maryland", "virginia"],
-    onlineTestInfo: "No, the DC DMV knowledge test must be taken in person at a DC DMV service center."
+    onlineTestInfo: "Yes. DC DMV offers the knowledge test virtually and at a local Test Proctoring Center, as well as at its service centers."
   },
   FL: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Florida written test, you can retake it the next business day. You must pay the test fee each time.",
+    retakeInfo: "Ask the Florida FLHSMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.flhsmv.gov/driver-licenses-id-cards/handbooks-manuals/",
     handbookName: "Florida Driver's Handbook",
     notableRules: [
@@ -170,11 +170,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       description: "Free Florida permit practice test: 50-question practice tests like the FLHSMV Class E knowledge exam, which has 50 questions and needs 40 right to pass. 200 questions from the Florida Driver's Handbook.",
       h1: "Free Florida Permit Practice Test 2026: FLHSMV 50-Question Test Prep",
     },
-    onlineTestInfo: "No, the Florida Class E knowledge exam must be taken in person at a FLHSMV office or authorized testing center. The TLSAE course can be completed online."
+    onlineTestInfo: "Yes, if you are under 18. Approved third-party administrators give the Class E Knowledge Exam online, with a Parent Proctoring Form. Everyone else takes it at a service center."
   },
   GA: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Georgia written test, you can retake it the following business day. There is a fee for each retake attempt.",
+    retakeInfo: "You must wait at least one day to retest, and at least 7 days after a second or later failure. You pay the fee each time.",
     handbookUrl: "https://dds.georgia.gov/drivers-manual",
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
@@ -182,7 +182,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Drivers under 18 cannot carry more than 3 passengers under 21 who are not family members for the first 6 months."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: "No, the Georgia DDS knowledge test must be taken in person at a DDS customer service center.",
+    onlineTestInfo: "Ask the Georgia DDS. Online testing rules change often, and Tigertest has not yet confirmed Georgia's current rule with an official source.",
     seo: {
       title: "Georgia Permit Practice Test 2026 - Free DDS Practice Test (GA) | Tigertest",
       description: "Free Georgia DDS practice test for the Georgia permit test: 40 questions on the DDS knowledge exam and 30 right to pass. 200 questions from the Georgia DDS Driver's Manual.",
@@ -201,7 +201,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   HI: {
     retakeWaitTime: "7 days",
-    retakeInfo: "If you fail the Hawaii written test, you must wait 7 days before taking it again. You must pay the test fee for each attempt.",
+    retakeInfo: "If you fail the Hawaii written test, you must wait seven days before you retake it.",
     handbookUrl: "https://hidot.hawaii.gov/highways/home/driver-licensing/hawaii-drivers-manual/",
     handbookName: "Hawaii Driver's Manual",
     notableRules: [
@@ -210,11 +210,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Hawaii allows learner's permits starting at age 15 years and 6 months."
     ],
     neighboringSlugs: ["california", "alaska"],
-    onlineTestInfo: "No, the Hawaii written knowledge test must be taken in person at a county driver licensing office."
+    onlineTestInfo: "Yes. Hawaii residents can take the Class 3 written test online at knowtodrive.com/hawaii on a desktop or laptop with a webcam. Applicants under 18 need an adult over 21 present."
   },
   ID: {
     retakeWaitTime: "3 days",
-    retakeInfo: "If you fail the Idaho written test, you must wait 3 business days before retaking. You must pay the test fee each time.",
+    retakeInfo: "Ask the Idaho ITD about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://itd.idaho.gov/drive/manuals/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
@@ -222,11 +222,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Supervised instruction permit holders must complete driver training, including 50 hours of practice driving (10 at night)."
     ],
     neighboringSlugs: ["montana", "wyoming", "utah", "nevada", "oregon", "washington"],
-    onlineTestInfo: "No, the Idaho knowledge test must be taken in person at an Idaho Transportation Department office."
+    onlineTestInfo: "The Idaho knowledge test is given at a county driver's license office."
   },
   IL: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Illinois written test, you can retake it the next business day at any Secretary of State facility.",
+    retakeInfo: "Ask the Illinois SOS about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf",
     handbookName: "Illinois Rules of the Road",
     notableRules: [
@@ -235,11 +235,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "All Illinois drivers must pass a vision screening at each license renewal."
     ],
     neighboringSlugs: ["indiana", "wisconsin", "iowa", "missouri", "kentucky"],
-    onlineTestInfo: "No, the Illinois written test must be taken in person at a Secretary of State driver services facility."
+    onlineTestInfo: "Ask the Illinois SOS. Online testing rules change often, and Tigertest has not yet confirmed Illinois's current rule with an official source."
   },
   IN: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Indiana written test, you can retake it the following business day. Each attempt requires payment of the test fee.",
+    retakeInfo: "If you fail an Indiana knowledge exam, you must wait until the next business day to take another.",
     handbookUrl: "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
     handbookName: "Indiana Driver's Manual",
     notableRules: [
@@ -248,11 +248,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Indiana allows learner's permits at age 15 with enrollment in a certified driver education course."
     ],
     neighboringSlugs: ["illinois", "michigan", "ohio", "kentucky"],
-    onlineTestInfo: "Indiana offers the written knowledge test at BMV branches. Some approved driver education courses include online components, but the official knowledge exam is taken in person."
+    onlineTestInfo: "No. The Indiana knowledge exam is computer-based and is taken at a BMV branch. Arrive at least 30 minutes before the branch closes."
   },
   IA: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Iowa written test, you can retake it the following business day. There is no additional fee for retakes within the permit application period.",
+    retakeInfo: "Ask the Iowa DOT about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://iowadot.gov/mvd/driverslicense/manual",
     handbookName: "Iowa Driver's Manual",
     notableRules: [
@@ -260,11 +260,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Intermediate license holders under 18 are restricted from driving between 12:30 AM and 5:00 AM."
     ],
     neighboringSlugs: ["minnesota", "wisconsin", "illinois", "missouri", "nebraska", "south-dakota"],
-    onlineTestInfo: "Iowa does offer an online option for the knowledge test through some approved driver education providers. Check with your local DOT office for availability."
+    onlineTestInfo: "Iowa DOT lists an online permit test called Skip the Trip. See its page for who can use it."
   },
   KS: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Kansas written test, you can retake it the following business day at any driver's license office.",
+    retakeInfo: "Ask the Kansas DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.ksrevenue.gov/dovmanuals.html",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
@@ -272,11 +272,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Kansas requires permit holders under 16 to hold their permit for 12 months before upgrading."
     ],
     neighboringSlugs: ["nebraska", "missouri", "oklahoma", "colorado"],
-    onlineTestInfo: "No, the Kansas knowledge test must be taken in person at a Kansas driver's license office."
+    onlineTestInfo: "Yes. Kansas offers a web-based written test at ks.knowtodrive.com. The in-office test is still available."
   },
   KY: {
     retakeWaitTime: "7 days",
-    retakeInfo: "If you fail the Kentucky written test, you must wait 7 days before you can retake it. You must pay the test fee for each attempt.",
+    retakeInfo: "Ask the Kentucky DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://drive.ky.gov/driver-licensing/Pages/Driver-Manual.aspx",
     handbookName: "Kentucky Driver Manual",
     notableRules: [
@@ -285,11 +285,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Kentucky requires 60 hours of supervised driving practice (10 hours at night) before the road test."
     ],
     neighboringSlugs: ["indiana", "ohio", "west-virginia", "virginia", "tennessee"],
-    onlineTestInfo: "No, the Kentucky written knowledge test must be taken in person at a circuit clerk's office."
+    onlineTestInfo: "The Kentucky State Police give the written test by appointment at their regional driver testing offices."
   },
   LA: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Louisiana written test, you can retake it the following business day at any OMV office.",
+    retakeInfo: "Ask the Louisiana OMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.expresslane.org/Pages/Driver-Guide.aspx",
     handbookName: "Louisiana Driver's Guide",
     notableRules: [
@@ -298,11 +298,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Intermediate license holders under 17 cannot drive between 11:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["texas", "arkansas", "mississippi"],
-    onlineTestInfo: "No, the Louisiana knowledge test must be taken in person at an Office of Motor Vehicles (OMV) location."
+    onlineTestInfo: "Your driver education provider gives the knowledge test. The OMV tests students whose school does not offer it."
   },
   ME: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Maine written test, you can retake it the following business day. The test fee applies each time.",
+    retakeInfo: "Ask the Maine BMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.maine.gov/sos/bmv/licenses/motorist-handbook.html",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
@@ -311,23 +311,22 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Maine requires 70 hours of supervised driving (10 hours at night)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
-    onlineTestInfo: "No, the Maine knowledge test must be taken in person at a BMV office."
+    onlineTestInfo: "Ask the Maine BMV. Online testing rules change often, and Tigertest has not yet confirmed Maine's current rule with an official source."
   },
   MD: {
     retakeWaitTime: "7 days",
-    retakeInfo: "If you fail the Maryland written test, you must wait 7 days before retaking it. After multiple failures, an additional wait period may apply.",
+    retakeInfo: "If you fail the Maryland knowledge test, you may retake it the next day.",
     handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Permit holders must be at least 15 years and 9 months old — an unusual age requirement.",
       "Maryland requires 60 hours of supervised driving (10 at night) before taking the road test."
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
-    onlineTestInfo: "No, the Maryland knowledge test must be taken in person at an MVA office. The test is available in multiple languages."
+    onlineTestInfo: "No. The Maryland knowledge test is taken at an MVA office."
   },
   MA: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Massachusetts written test, you can retake it the next business day at any RMV location.",
+    retakeInfo: "Ask the Massachusetts RMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.mass.gov/lists/drivers-manuals",
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
@@ -335,11 +334,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "JOL holders cannot drive between 12:30 AM and 5:00 AM and cannot carry passengers under 18 (except siblings) for the first 6 months."
     ],
     neighboringSlugs: ["connecticut", "rhode-island", "new-hampshire", "new-york", "vermont", "maine"],
-    onlineTestInfo: "No, the Massachusetts RMV knowledge test must be taken in person at an RMV service center."
+    onlineTestInfo: "Yes. You can take the learner's permit exam online or at an RMV Service Center. The online exam needs a computer with a working camera, not a phone or tablet."
   },
   MI: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Michigan written test, you can retake it the following business day at any Secretary of State branch office.",
+    retakeInfo: "Ask the Michigan SOS about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.michigan.gov/sos/resources/read-the-drivers-manual",
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
@@ -347,11 +346,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Level 1 (permit) holders must log 50 hours of supervised driving (10 at night) and hold the permit for at least 180 days."
     ],
     neighboringSlugs: ["ohio", "indiana", "wisconsin"],
-    onlineTestInfo: "No, the Michigan knowledge test must be taken in person at a Secretary of State branch office."
+    onlineTestInfo: "Yes, if you are 18 or older: take the written test at Michigan.gov/SOSOnlineTesting with a webcam. The online option does not cover applicants under 18."
   },
   MN: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Minnesota written test, you can retake it the following business day at any DVS exam station.",
+    retakeInfo: "Ask the Minnesota DVS about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://dps.mn.gov/divisions/dvs/forms-documents/Pages/drivers-manual.aspx",
     handbookName: "Minnesota Driver's Manual",
     notableRules: [
@@ -360,11 +359,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Minnesota requires permit holders to hold the permit for at least 6 months and complete 40 hours of supervised driving."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
-    onlineTestInfo: "Minnesota offers a Class D knowledge test online through an approved pilot program at some exam stations. Check DVS for current availability."
+    onlineTestInfo: "Yes. Minnesota lets approved third-party proctors give the Class D knowledge test online. You can also test at a DVS exam station."
   },
   MS: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Mississippi written test, you can retake it the following business day.",
+    retakeInfo: "Ask the Mississippi DPS about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.dps.ms.gov/driver-services/new-licenses",
     handbookName: "Mississippi Driver's Manual",
     notableRules: [
@@ -373,11 +372,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Mississippi requires permit holders to hold the permit for at least 12 months before testing for a full license."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
-    onlineTestInfo: "No, the Mississippi knowledge test must be taken in person at a DPS driver license office."
+    onlineTestInfo: "Ask the Mississippi DPS. Online testing rules change often, and Tigertest has not yet confirmed Mississippi's current rule with an official source."
   },
   MO: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Missouri written test, you can retake it the next business day at any license office.",
+    retakeInfo: "You may take a Missouri written test up to two times per day until you pass.",
     handbookUrl: "https://dor.mo.gov/driver-license/manuals/",
     handbookName: "Missouri Driver Guide",
     notableRules: [
@@ -386,24 +385,23 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Missouri requires 40 hours of supervised driving (10 at night) before the road test."
     ],
     neighboringSlugs: ["iowa", "illinois", "kentucky", "tennessee", "arkansas", "kansas"],
-    onlineTestInfo: "No, the Missouri knowledge test must be taken in person at a license office."
+    onlineTestInfo: "The Missouri State Highway Patrol gives the written test at its examination stations in all 114 counties."
   },
   MT: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Montana written test, you can retake it the following business day.",
+    retakeInfo: "Ask the Montana MVD about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://dojmt.gov/driving/driver-licensing/",
     handbookName: "Montana Driver Manual",
     notableRules: [
-      "Montana requires 27 correct answers out of 33 (82%), slightly above the national average.",
       "Montana allows learner's permits at 14 years and 6 months with a completed driver education course.",
       "Montana does not have a statewide handheld cell phone ban for adult drivers, though texting while driving is prohibited."
     ],
     neighboringSlugs: ["north-dakota", "south-dakota", "wyoming", "idaho"],
-    onlineTestInfo: "No, the Montana knowledge test must be taken in person at a Montana Motor Vehicle Division office."
+    onlineTestInfo: "Ask the Montana MVD. Online testing rules change often, and Tigertest has not yet confirmed Montana's current rule with an official source."
   },
   NE: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Nebraska written test, you can retake it the next business day. A fee applies for each attempt.",
+    retakeInfo: "Ask the Nebraska DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://dmv.nebraska.gov/dl/drivers-manuals",
     handbookName: "Nebraska Driver's Manual",
     notableRules: [
@@ -412,24 +410,23 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Nebraska requires drivers under 18 to complete driver education and log supervised driving hours."
     ],
     neighboringSlugs: ["south-dakota", "iowa", "missouri", "kansas", "colorado", "wyoming"],
-    onlineTestInfo: "No, the Nebraska knowledge test must be taken in person at a DMV office."
+    onlineTestInfo: "Ask the Nebraska DMV. Online testing rules change often, and Tigertest has not yet confirmed Nebraska's current rule with an official source."
   },
   NV: {
     retakeWaitTime: "7 days",
-    retakeInfo: "If you fail the Nevada written test, you must wait 7 days before retaking it. After 3 failures, you may need to wait 6 months.",
+    retakeInfo: "The Nevada DMV charges $10 for each retest. Its testing page does not list a waiting period.",
     handbookUrl: "https://dmvnv.com/dlstudyguide.htm",
     handbookName: "Nevada Driver's Handbook",
     notableRules: [
-      "Nevada's written test has 50 questions and requires an 80% passing score.",
       "Permit holders must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
       "Nevada prohibits all handheld cell phone use while driving, including at red lights."
     ],
     neighboringSlugs: ["california", "oregon", "idaho", "utah", "arizona"],
-    onlineTestInfo: "No, the Nevada DMV knowledge test must be taken in person at a DMV office."
+    onlineTestInfo: "Yes. The knowledge test is available online at KnowToDrive Nevada, on a computer with a camera. You can also test at a DMV office."
   },
   NH: {
     retakeWaitTime: "10 days",
-    retakeInfo: "If you fail the New Hampshire written test, you must wait 10 days before retaking it.",
+    retakeInfo: "After a failed New Hampshire exam you must wait ten calendar days before you retest.",
     handbookUrl: "https://www.dmv.nh.gov/driver-licensing/drivers-manuals",
     handbookName: "New Hampshire Driver's Manual",
     notableRules: [
@@ -438,11 +435,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "New drivers under 18 have passenger restrictions for the first 6 months of licensure."
     ],
     neighboringSlugs: ["maine", "vermont", "massachusetts"],
-    onlineTestInfo: "No, the New Hampshire DMV knowledge test must be taken in person at a DMV office."
+    onlineTestInfo: "No. New Hampshire gives its knowledge tests on a touch screen system at the DMV, by appointment only."
   },
   NJ: {
     retakeWaitTime: "14 days",
-    retakeInfo: "If you fail the New Jersey written test, you must wait at least 14 days before retaking it — the longest wait in the country.",
+    retakeInfo: "Ask the New Jersey MVC about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
     handbookName: "New Jersey Driver Manual",
     notableRules: [
@@ -450,11 +447,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "GDL permit holders cannot drive between 11:01 PM and 5:00 AM and can only have 1 additional passenger."
     ],
     neighboringSlugs: ["new-york", "pennsylvania", "delaware"],
-    onlineTestInfo: "No, the New Jersey MVC knowledge test must be taken in person at an MVC agency."
+    onlineTestInfo: "The New Jersey knowledge test is taken by appointment at an MVC driver testing center."
   },
   NM: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the New Mexico written test, you can retake it the following business day.",
+    retakeInfo: "Ask the New Mexico MVD about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.mvd.newmexico.gov/drivers/driver-manuals/",
     handbookName: "New Mexico Driver Manual",
     notableRules: [
@@ -463,20 +460,20 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Provisional license holders cannot drive between midnight and 5:00 AM and are limited to 1 passenger under 21."
     ],
     neighboringSlugs: ["arizona", "utah", "colorado", "oklahoma", "texas"],
-    onlineTestInfo: "No, the New Mexico MVD knowledge test must be taken in person at an MVD field office."
+    onlineTestInfo: "Ask the New Mexico MVD. Online testing rules change often, and Tigertest has not yet confirmed New Mexico's current rule with an official source."
   },
   NY: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the New York written test, you can retake it the following business day at any DMV office. Some offices may allow a same-day retake if time permits.",
+    retakeInfo: "Ask the New York DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://dmv.ny.gov/driver-license/drivers-manual",
     handbookName: "New York State Driver's Manual",
     notableRules: [
-      "The New York DMV test is available in 14 or more languages.",
+      "The New York DMV offers the Class D permit test in 20 languages.",
       "Junior license holders (under 18) have geographic and time-of-day restrictions that vary by region."
     ],
     neighboringSlugs: ["new-jersey", "pennsylvania", "connecticut", "massachusetts", "vermont"],
-    onlineTestInfo: "No, the New York DMV knowledge test must be taken in person at a DMV office.",
-    examManualChapters: "According to the New York State DMV, the material on the written knowledge test is drawn from Chapters 4 through 11 of the New York State Driver's Manual — covering traffic signs, signals and lane markings, intersections and turns, safe driving and passing techniques, defensive driving, sharing the road, the effects of alcohol and other drugs, parking rules, and handling emergencies. Tigertest's 200 New York practice questions are built from this same material, so anything you miss can be cross-checked directly against the official manual.",
+    onlineTestInfo: "Yes, if you are under 18: the DMV gives you the option to take the permit test online. Applicants 18 and older test at a DMV office.",
+    examManualChapters: "According to the New York State DMV, the material on the written knowledge test is drawn from Chapters 4 through 11 of the New York State Driver's Manual, covering traffic signs, signals and lane markings, intersections and turns, safe driving and passing techniques, defensive driving, sharing the road, the effects of alcohol and other drugs, parking rules, and handling emergencies. Tigertest's 200 New York practice questions are built from this same material, so anything you miss can be cross-checked directly against the official manual.",
     seo: {
       title: "NY Permit Practice Test 2026 - Free New York DMV Test | Tigertest",
       description: "Free NY permit practice test for the New York DMV written test: 20 questions, 4 of them on road signs, and 14 right to pass. 200 questions from the New York State Driver's Manual.",
@@ -495,7 +492,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   NC: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the North Carolina written test, you can retake it the following business day at any DMV office.",
+    retakeInfo: "If you fail the North Carolina knowledge test, you may retake it in seven calendar days.",
     handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbook.aspx",
     handbookName: "North Carolina Driver's Handbook",
     notableRules: [
@@ -504,34 +501,34 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "All permit applicants under 18 must have a parent or guardian sign the application."
     ],
     neighboringSlugs: ["virginia", "tennessee", "georgia", "south-carolina"],
-    onlineTestInfo: "No, the North Carolina DMV knowledge test must be taken in person at a DMV office."
+    onlineTestInfo: "Ask the North Carolina DMV. Online testing rules change often, and Tigertest has not yet confirmed North Carolina's current rule with an official source."
   },
   ND: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the North Dakota written test, you can retake it the next business day.",
+    retakeInfo: "Ask the North Dakota DOT about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.dot.nd.gov/divisions/driverslicense/manuals.htm",
     handbookName: "North Dakota Non-Commercial Drivers License Manual",
     notableRules: [
       "Permit holders under 16 must complete a state-approved driver education course."
     ],
     neighboringSlugs: ["montana", "south-dakota", "minnesota"],
-    onlineTestInfo: "No, the North Dakota knowledge test must be taken in person at a DOT driver's license site."
+    onlineTestInfo: "Ask the North Dakota DOT. Online testing rules change often, and Tigertest has not yet confirmed North Dakota's current rule with an official source."
   },
   OH: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Ohio written test, you can retake it the next business day at any BMV deputy registrar location.",
+    retakeInfo: "If you fail the Ohio knowledge test, you must wait at least 24 hours before you retest.",
     handbookUrl: "https://www.bmv.ohio.gov/dl-manuals.aspx",
     handbookName: "Ohio's Digest of Motor Vehicle Laws",
     notableRules: [
       "Temporary permit holders must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
-      "Ohio has a probationary license period for drivers under 18 with nighttime and passenger restrictions."
+      "Probationary license holders may not drive between midnight and 6 a.m. or carry more than one non-family passenger, unless a parent or guardian is with them."
     ],
     neighboringSlugs: ["michigan", "indiana", "kentucky", "west-virginia", "pennsylvania"],
-    onlineTestInfo: "No, the Ohio BMV knowledge test must be taken in person at a deputy registrar location."
+    onlineTestInfo: "Yes. You can take the knowledge test through Ohio BMV Online Services. Applicants aged 15 and a half to 18 need a supervising adult present, and some applicants must test in person."
   },
   OK: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Oklahoma written test, you can retake it the following business day at a DPS testing location.",
+    retakeInfo: "You get two online attempts, and after that you test in person. Each failed attempt adds a $4 fee.",
     handbookUrl: "https://oklahoma.gov/dps/obtain-a-driver-license-id-card/handbooks.html",
     handbookName: "Oklahoma Driver's Manual",
     notableRules: [
@@ -539,11 +536,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Intermediate license holders under 16 and a half cannot drive between 10:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["kansas", "missouri", "arkansas", "texas", "new-mexico", "colorado"],
-    onlineTestInfo: "No, the Oklahoma DPS knowledge test must be taken in person at a DPS driver license examination site."
+    onlineTestInfo: "Yes. Service Oklahoma offers the written test online and in person. You get two online attempts, and after that you test in person."
   },
   OR: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Oregon written test, you can retake it the next business day. After 3 failures, you may need to wait longer.",
+    retakeInfo: "You can take an online knowledge test twice in any 24-hour period. After four online attempts you test at a DMV office.",
     handbookUrl: "https://www.oregon.gov/odot/dmv/pages/driverid/manual.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
@@ -551,24 +548,23 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Provisional license holders under 18 cannot carry passengers under 20 for the first 6 months."
     ],
     neighboringSlugs: ["washington", "idaho", "nevada", "california", "alaska"],
-    onlineTestInfo: "No, the Oregon DMV knowledge test must be taken in person at a DMV office."
+    onlineTestInfo: "Yes. Oregon DMV offers the knowledge test online on a desktop or laptop with a webcam. Testers under 18 need a proctor aged 21 or older."
   },
   PA: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Pennsylvania written test, you can retake it the next business day at any PennDOT driver license center.",
+    retakeInfo: "If you fail the Pennsylvania knowledge test, you can retake it the following business day.",
     handbookUrl: "https://www.dot.state.pa.us/Public/DVSPubsForms/BDL/BDL%20Manuals/Manuals/PA%20Drivers%20Manual%20By%20Chapter/English/PUB%2095.pdf",
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
-      "Pennsylvania's written test has only 18 questions, the fewest of any state, requiring 83% (15 correct) to pass.",
       "Permit holders must log 65 hours of supervised driving (10 at night, 5 in bad weather).",
       "Junior license holders cannot drive between 11:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["new-york", "new-jersey", "delaware", "maryland", "ohio"],
-    onlineTestInfo: "No, the Pennsylvania PennDOT knowledge test must be taken in person at a driver license center."
+    onlineTestInfo: "No. The Pennsylvania knowledge test is given at PennDOT Driver License Centers."
   },
   RI: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Rhode Island written test, you can retake it the following business day.",
+    retakeInfo: "Ask the Rhode Island DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/licenses-permits/drivers-manual",
     handbookName: "Rhode Island Driver's Manual",
     notableRules: [
@@ -577,11 +573,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Limited provisional license holders under 18 cannot drive between 1:00 AM and 5:00 AM."
     ],
     neighboringSlugs: ["connecticut", "massachusetts"],
-    onlineTestInfo: "No, the Rhode Island DMV knowledge test must be taken in person at a DMV office."
+    onlineTestInfo: "Ask the Rhode Island DMV. Online testing rules change often, and Tigertest has not yet confirmed Rhode Island's current rule with an official source."
   },
   SC: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the South Carolina written test, you can retake it the following business day at any DMV branch.",
+    retakeInfo: "Ask the South Carolina DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.scdmvonline.com/Driver-Services/Drivers-License/Drivers-License-Manual",
     handbookName: "South Carolina Driver's Manual",
     notableRules: [
@@ -590,22 +586,22 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Drivers under 18 cannot carry more than 2 passengers under 21 who are not family members."
     ],
     neighboringSlugs: ["north-carolina", "georgia"],
-    onlineTestInfo: "No, the South Carolina DMV knowledge test must be taken in person at a DMV branch office."
+    onlineTestInfo: "The South Carolina knowledge test is taken at an SCDMV branch. Arrive before 4 p.m."
   },
   SD: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the South Dakota written test, you can retake it the following business day.",
+    retakeInfo: "Ask the South Dakota DPS about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://dps.sd.gov/driver-licensing/south-dakota-driver-license-manual",
     handbookName: "South Dakota Driver License Manual",
     notableRules: [
       "Permit holders must pass both a written and vision test before receiving their instruction permit."
     ],
     neighboringSlugs: ["north-dakota", "minnesota", "iowa", "nebraska", "wyoming", "montana"],
-    onlineTestInfo: "No, the South Dakota knowledge test must be taken in person at a DPS driver license station."
+    onlineTestInfo: "Ask the South Dakota DPS. Online testing rules change often, and Tigertest has not yet confirmed South Dakota's current rule with an official source."
   },
   TN: {
     retakeWaitTime: "7 days",
-    retakeInfo: "If you fail the Tennessee written test, you must wait 7 days before retaking it. You must pay the test fee again.",
+    retakeInfo: "After a failed online test you must wait 24 hours. You may take the online test two times at most.",
     handbookUrl: "https://www.tn.gov/safety/driver-services/classd/dlmanual.html",
     handbookName: "Tennessee Comprehensive Driver License Manual",
     notableRules: [
@@ -614,11 +610,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Tennessee requires 50 hours of supervised driving (10 at night) for permit holders under 18."
     ],
     neighboringSlugs: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas"],
-    onlineTestInfo: "No, the Tennessee knowledge test must be taken in person at a DDS driver license center."
+    onlineTestInfo: "Yes, for ages 15 to 17. A parent or legal guardian proctors the online test at home. Everyone else tests at a Driver Services Center."
   },
   TX: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Texas written test, you can retake it the next business day. You must pay the test fee again for each attempt.",
+    retakeInfo: "Ask the Texas DPS about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.dps.texas.gov/section/driver-license/texas-driver-handbook",
     handbookName: "Texas Driver Handbook",
     notableRules: [
@@ -631,7 +627,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   UT: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Utah written test, you can retake it the following business day at any DLD office.",
+    retakeInfo: "You can take the Utah written test twice in one day. After three failures you pay a second fee.",
     handbookUrl: "https://dld.utah.gov/driver-resources/driver-handbooks/",
     handbookName: "Utah Driver Handbook",
     notableRules: [
@@ -640,11 +636,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Permit holders must log 40 hours of supervised driving (10 at night) before the road test."
     ],
     neighboringSlugs: ["idaho", "wyoming", "colorado", "new-mexico", "arizona", "nevada"],
-    onlineTestInfo: "No, the Utah DLD knowledge test must be taken in person at a Driver License Division office."
+    onlineTestInfo: "Ask the Utah DLD. Online testing rules change often, and Tigertest has not yet confirmed Utah's current rule with an official source."
   },
   VT: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Vermont written test, you can retake it the next business day at any DMV office.",
+    retakeInfo: "Ask the Vermont DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://dmv.vermont.gov/licenses/drivers-license/manual",
     handbookName: "Vermont Driver's Manual",
     notableRules: [
@@ -653,11 +649,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Vermont's road test includes a winter driving component when conditions warrant."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "new-york", "maine"],
-    onlineTestInfo: "No, the Vermont DMV knowledge test must be taken in person at a DMV office."
+    onlineTestInfo: "Ask the Vermont DMV. Online testing rules change often, and Tigertest has not yet confirmed Vermont's current rule with an official source."
   },
   VA: {
     retakeWaitTime: "15 days",
-    retakeInfo: "If you fail the Virginia written test, you must wait 15 days before retaking it — one of the longest wait times in the country.",
+    retakeInfo: "If you are under 18, you must wait a full 15 days to retake the exam. If you are 18 or older, you can test once per day. After three failures you must complete the classroom part of a driver training course.",
     handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
@@ -666,11 +662,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Virginia's learner's permit can be obtained at 15 years and 6 months, and the written test must be passed before the permit is issued."
     ],
     neighboringSlugs: ["maryland", "district-of-columbia", "west-virginia", "kentucky", "north-carolina"],
-    onlineTestInfo: "No, the Virginia DMV knowledge test must be taken in person at a DMV customer service center."
+    onlineTestInfo: "The Virginia knowledge exam is taken on a computer at a DMV customer service center or in a classroom at a participating high school."
   },
   WA: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Washington written test, you can retake it the following business day at any DOL office.",
+    retakeInfo: "If you do not pass, there may be a waiting period before you can retest. Ask your testing location.",
     handbookUrl: "https://www.dol.wa.gov/driver-licenses-permits-ids/drivers-guide",
     handbookName: "Washington Driver Guide",
     notableRules: [
@@ -679,11 +675,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Washington requires a minimum of 50 hours of supervised driving practice (10 at night)."
     ],
     neighboringSlugs: ["oregon", "idaho", "alaska", "hawaii"],
-    onlineTestInfo: "No, the Washington DOL knowledge test must be taken in person at a DOL office or approved testing location."
+    onlineTestInfo: "Schedule the Washington knowledge test at a driver training and testing location."
   },
   WV: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the West Virginia written test, you can retake it the next business day at any DMV regional office.",
+    retakeInfo: "Ask the West Virginia DMV about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://transportation.wv.gov/DMV/Drivers-Licensing/Pages/Drivers-Licensing.aspx",
     handbookName: "West Virginia Driver's Licensing Handbook",
     notableRules: [
@@ -692,11 +688,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Level 2 drivers under 18 cannot drive between 10:00 PM and 5:00 AM."
     ],
     neighboringSlugs: ["ohio", "pennsylvania", "maryland", "virginia", "kentucky"],
-    onlineTestInfo: "No, the West Virginia knowledge test must be taken in person at a DMV regional office."
+    onlineTestInfo: "Ask the West Virginia DMV. Online testing rules change often, and Tigertest has not yet confirmed West Virginia's current rule with an official source."
   },
   WI: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Wisconsin written test, you can retake it the following business day at any DMV service center.",
+    retakeInfo: "You may retake the test no sooner than the next day, up to five times in one year. Online, you get two attempts.",
     handbookUrl: "https://wisconsindot.gov/Pages/dmv/teen-driver/yr-fsrt-lcns/study-guide.aspx",
     handbookName: "Wisconsin Motorists' Handbook",
     notableRules: [
@@ -704,11 +700,11 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Probationary license holders under 18 have a midnight curfew for the first 9 months."
     ],
     neighboringSlugs: ["michigan", "minnesota", "iowa", "illinois"],
-    onlineTestInfo: "No, the Wisconsin DMV knowledge test must be taken in person at a DMV service center."
+    onlineTestInfo: "Yes, for ages 15 to 17. A parent or guardian must monitor the online test. Everyone else tests at a DMV service center."
   },
   WY: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Wyoming written test, you can retake it the following business day.",
+    retakeInfo: "Ask the Wyoming WYDOT about the waiting time and fee for a retake. Tigertest has not yet confirmed them with an official source.",
     handbookUrl: "https://www.dot.state.wy.us/home/driver_license_records/manuals.html",
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
@@ -716,7 +712,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       "Permit holders must complete a state-approved driver education course or supervised driving practice."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],
-    onlineTestInfo: "No, the Wyoming knowledge test must be taken in person at a WYDOT driver license office."
+    onlineTestInfo: "Ask the Wyoming WYDOT. Online testing rules change often, and Tigertest has not yet confirmed Wyoming's current rule with an official source."
   }
 };
 

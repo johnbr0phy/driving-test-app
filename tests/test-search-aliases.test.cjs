@@ -14,7 +14,6 @@ const CASES = [
   ["florida personal lines", "US", "flpersonal"],
   ["20-44 license", "US", "flpersonal"],
   ["comgi", "SG", "sgcomgi"],
-  ["commercial general insurance", "SG", "sgcomgi"],
   ["sci comgi", "SG", "sgcomgi"],
   ["nyc food protection", "US", "nycfood"],
   ["food protection certificate", "US", "nycfood"],

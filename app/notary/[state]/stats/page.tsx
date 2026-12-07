@@ -1,9 +1,7 @@
 "use client";
 
-import "@/lib/banks/notaryStates";
-import { ExamStatsPage } from "@/components/exam/ExamStatsPage";
-import { useExamVariant } from "@/hooks/useExamVariant";
+import { StateVariantPage } from "@/components/exam/StateVariantPage";
 
 export default function NotaryStateStatsPage() {
-  return <ExamStatsPage exam={useExamVariant("notary")} />;
+  return <StateVariantPage family="notary" kind="stats" />;
 }

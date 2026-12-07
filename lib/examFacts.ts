@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ncccorigger: {
+    answer:
+      "CCO (the National Commission for the Certification of Crane Operators, NCCCO) certifies Rigger Level I and Signalperson as two separate credentials. Each has its own written exam of 60 multiple-choice questions in 60 minutes, with no calculator permitted, plus a practical exam. Candidates must be at least 18, and each certification is valid for five years.",
+    rows: [
+      { label: "Rigger Level I written", value: "60 multiple choice, 60 minutes, no calculator" },
+      { label: "Signalperson written", value: "60 multiple choice, 60 minutes, no calculator" },
+      { label: "Rigger Level I domains", value: "Scope 15%, Technical knowledge 13%, Inspection 30%, Execution 42% (approximate)" },
+      { label: "Signalperson domains", value: "Hand signals 31%, Voice 17%, Crane operations 24%, Situational awareness 15%, Standards 13% (approximate)" },
+      { label: "Practical exams", value: "Rigger Level I: four tasks in 60 minutes. Signalperson: 30 scenarios, no time limit" },
+      { label: "Time frame", value: "12 months from the first exam passed to pass the other one" },
+      { label: "Valid for", value: "5 years; Rigger recertifies by written exam, Signalperson by practical exam" },
+    ],
+    basedOn: "CCO's Rigger and Signalperson candidate handbooks (rev 01/25) and certification pages on ccocert.org, checked December 2026",
+    source: { name: "CCO: Candidate Handbooks, Applications and Forms", url: "https://ccocert.org/en/handbooks-forms/" },
+  },
   isaarborist: {
     answer:
       "The ISA Certified Arborist exam is the International Society of Arboriculture's credential exam for tree care professionals. It has 200 multiple-choice questions with four options each, of which 20 are unscored pretest questions, a time limit of 3.5 hours, and a passing score of 76 percent.",

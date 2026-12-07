@@ -1,0 +1,170 @@
+{
+  "id": "ncccorigger",
+  "stateCode": "NCCCORIG",
+  "idBase": "auto",
+  "slug": "/nccco-rigger",
+  "landingPath": "/nccco-rigger-signalperson-practice-test",
+  "bankFile": "data/nccco-rigger-signalperson-questions.json",
+  "sourcesDir": "tools/next100/ncccorigger",
+  "name": "NCCCO Rigger Level I and Signalperson Practice Test",
+  "shortName": "NCCCO Rigger & Signalperson",
+  "examLabel": "CCO Rigger Level I and Signalperson written exams",
+  "fullName": "NCCCO (CCO) Rigger Level I and Signalperson written certification exams",
+  "questionIdPrefix": "NCRIG-",
+  "icon": "hardhat",
+  "passPct": 70,
+  "blueprintComment": "CCO candidate handbooks, Rigger (RIG CH REV 01/25) and Signalperson (SGP CH REV 01/25), both listed on ccocert.org as published 15 January 2025 and read 2026-12-07. These are two separate written exams of 60 multiple-choice questions in 60 minutes each, calculator not permitted. Each exam gets 25 of the 50 practice questions. Rigger Level I: Scope of the Rigging Activity about 15%, Technical Knowledge 13%, Inspection 30%, Execution of Rigging Activity 42%. Signalperson: Hand Signals about 31%, Voice Communication 17%, Basic Knowledge of Crane Operations 24%, Situational Awareness 15%, Safety Standards and Regulations 13%. Raw shares of 50: 3.75, 3.25, 7.5, 10.5, 7.75, 4.25, 6, 3.75, 3.25; by largest remainder (the Inspection and Execution tie goes to Execution, the heavier domain): 4, 3, 7, 11, 8, 4, 6, 4, 3. CCO publishes no percentage pass mark in the handbooks; 70% is a practice line, not CCO's passing score.",
+  "categories": [
+    {"key": "ncrigScope", "label": "Scope of the Rigging Activity", "perTest": 4, "segment": "SCP"},
+    {"key": "ncrigTechnical", "label": "Rigging Technical Knowledge", "perTest": 3, "segment": "TEC"},
+    {"key": "ncrigInspection", "label": "Rigging Inspection", "perTest": 7, "segment": "INS"},
+    {"key": "ncrigExecution", "label": "Execution of Rigging Activity", "perTest": 11, "segment": "EXE"},
+    {"key": "ncrigHandSignals", "label": "Hand Signals", "perTest": 8, "segment": "HND"},
+    {"key": "ncrigVoice", "label": "Voice Communication", "perTest": 4, "segment": "VOC"},
+    {"key": "ncrigCraneOps", "label": "Basic Crane Operations", "perTest": 6, "segment": "CRN"},
+    {"key": "ncrigSite", "label": "Situational Awareness", "perTest": 4, "segment": "SIT"},
+    {"key": "ncrigStandards", "label": "Safety Standards & Regulations", "perTest": 3, "segment": "STD"}
+  ],
+  "trainingSets": [
+    {"name": "Rigging Scope & Inspection", "categories": ["ncrigScope", "ncrigInspection"]},
+    {"name": "Rigging Standards & Execution", "categories": ["ncrigTechnical", "ncrigExecution"]},
+    {"name": "Hand & Voice Signals", "categories": ["ncrigHandSignals", "ncrigVoice"]},
+    {"name": "Crane Operations, Site & Regulations", "categories": ["ncrigCraneOps", "ncrigSite", "ncrigStandards"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your NCCCO Rigger and Signalperson progress and track every question you miss",
+    "trainingSub": "Four sets that follow CCO's Rigger Level I and Signalperson written exam outlines, from sling inspection and hitches to hand signals, voice signals and power line rules. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions, half Rigger Level I and half Signalperson, 70% practice line",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Rigging Scope & Inspection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Schedule your CCO written exams."
+    ],
+    "sourceLine": "Based on CCO's Rigger and Signalperson candidate handbooks, the CCO Rigger Reference Manual, OSHA 1910.184, 1926.251 and 1926 Subpart CC, and OSHA's sling guidance. Original questions; not affiliated with CCO, and manufacturer instructions and your site's lift plan come first."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 34,
+    "saturation": 70,
+    "lightness": 30,
+    "comment": "NCCCO Rigger and Signalperson theme: rigging-sling amber brown"
+  },
+  "mascot": "osha",
+  "catalog": {
+    "blurb": "Practice for the CCO (NCCCO) Rigger Level I and Signalperson written exams: sling inspection and removal criteria, hitches and sling angles, hooks, wire rope clips and below-the-hook devices, the OSHA standard hand signals, voice signals, crane basics, fall zones, power line clearances and personnel platforms, split evenly between the two exams and weighted like each outline.",
+    "org": "CCO (National Commission for the Certification of Crane Operators) · Rigger Level I and Signalperson written exam outlines",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "nccco rigger cco rigger rigger level 1 rigger level i rigger 1 certified rigger nccco signalperson cco signalperson signal person crane signalperson qualified rigger qualified signal person rigging test rigging certification rigger and signalman crane hand signals test sling inspection osha 1926.1428 signal person test rigger signalperson practice test",
+    "searchCases": [
+      ["nccco rigger", "US"],
+      ["rigger level 1", "US"],
+      ["signalperson", "US"],
+      ["rigging", "US"]
+    ],
+    "related": ["nccco", "forklift", "osha"]
+  },
+  "shareCard": {
+    "description": "200 original practice questions for the CCO Rigger Level I and Signalperson written exams, weighted like each exam's outline."
+  },
+  "teacherLed": "a rigger and signalperson training program",
+  "facts": {
+    "answer": "CCO (the National Commission for the Certification of Crane Operators, NCCCO) certifies Rigger Level I and Signalperson as two separate credentials. Each has its own written exam of 60 multiple-choice questions in 60 minutes, with no calculator permitted, plus a practical exam. Candidates must be at least 18, and each certification is valid for five years.",
+    "rows": [
+      {"label": "Rigger Level I written", "value": "60 multiple choice, 60 minutes, no calculator"},
+      {"label": "Signalperson written", "value": "60 multiple choice, 60 minutes, no calculator"},
+      {"label": "Rigger Level I domains", "value": "Scope 15%, Technical knowledge 13%, Inspection 30%, Execution 42% (approximate)"},
+      {"label": "Signalperson domains", "value": "Hand signals 31%, Voice 17%, Crane operations 24%, Situational awareness 15%, Standards 13% (approximate)"},
+      {"label": "Practical exams", "value": "Rigger Level I: four tasks in 60 minutes. Signalperson: 30 scenarios, no time limit"},
+      {"label": "Time frame", "value": "12 months from the first exam passed to pass the other one"},
+      {"label": "Valid for", "value": "5 years; Rigger recertifies by written exam, Signalperson by practical exam"}
+    ],
+    "basedOn": "CCO's Rigger and Signalperson candidate handbooks (rev 01/25) and certification pages on ccocert.org, checked December 2026",
+    "source": {
+      "name": "CCO: Candidate Handbooks, Applications and Forms",
+      "url": "https://ccocert.org/en/handbooks-forms/"
+    }
+  },
+  "landing": {
+    "title": "Free NCCCO Rigger Level I and Signalperson Practice Test 2026 - CCO Written Exam Prep",
+    "metaDescription": "NCCCO Rigger Level I and Signalperson practice: 200 original questions on sling inspection, hitches, hand signals, voice signals and OSHA crane rules. Start free.",
+    "description": "Practice for the CCO (NCCCO) Rigger Level I and Signalperson written exams: 200 original questions on sling inspection and removal criteria, hitches, sling angles, hooks and rigging hardware, the OSHA standard hand signals, voice signals, crane basics, fall zones, power line clearances and personnel platforms. Four 50-question tests, half rigging and half signaling, each half in its exam's domain proportions, with an explanation on every question.",
+    "keywords": "NCCCO rigger practice test, rigger level 1 practice test, CCO rigger level I exam questions, NCCCO signalperson practice test, signal person test questions, crane hand signals practice test, rigging certification practice, qualified rigger test 2026",
+    "currency": "USD",
+    "subtitle": "200 Rigger Level I and Signalperson questions built on CCO's two written exam outlines. Free to start, no account needed.",
+    "featureList": [
+      "200 NCCCO Rigger Level I and Signalperson practice questions",
+      "4 practice tests of 50 questions, half rigging and half signaling",
+      "Each half weighted like its CCO written exam outline",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Rigging Scope & Inspection to Crane Operations, Site & Regulations. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests, 25 questions in the Rigger Level I domain proportions and 25 in the Signalperson proportions, with a 70% practice line and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on CCO's Two Written Exam Outlines",
+    "blueprintIntro": "CCO publishes an outline for each written exam in its candidate handbooks. Rigger Level I has four domains and Signalperson has five, and each exam is 60 questions in 60 minutes. The practice tests here give each exam half of the 50 questions and keep its domain proportions inside that half.",
+    "contentAreas": [
+      {"name": "Rigger Level I: Scope of the Rigging Activity", "weight": "about 15% of the Rigger exam"},
+      {"name": "Rigger Level I: Technical Knowledge", "weight": "about 13% of the Rigger exam"},
+      {"name": "Rigger Level I: Inspection", "weight": "about 30% of the Rigger exam"},
+      {"name": "Rigger Level I: Execution of Rigging Activity", "weight": "about 42% of the Rigger exam"},
+      {"name": "Signalperson: Hand Signals", "weight": "about 31% of the Signalperson exam"},
+      {"name": "Signalperson: Voice Communication", "weight": "about 17% of the Signalperson exam"},
+      {"name": "Signalperson: Basic Knowledge of Crane Operations", "weight": "about 24% of the Signalperson exam"},
+      {"name": "Signalperson: Situational Awareness", "weight": "about 15% of the Signalperson exam"},
+      {"name": "Signalperson: Safety Standards and Regulations", "weight": "about 13% of the Signalperson exam"}
+    ],
+    "studyHeading": "How to Prepare for the Rigger Level I and Signalperson Exams",
+    "studyTips": [
+      {
+        "title": "Learn the removal criteria as numbers",
+        "body": "Inspection is close to a third of the Rigger Level I exam. Know which figure belongs to which sling: broken wires per rope lay for wire rope, wear and stretch for chain, cuts and worn stitching for web slings, wire diameter loss for metal mesh. OSHA and ASME sometimes give different figures for hooks, so learn which standard each one comes from."
+      },
+      {
+        "title": "Know what an angle does to a sling",
+        "body": "Execution is the largest rigging domain. Practise how the rating changes with the hitch, the horizontal angle of the legs and the angle of choke, and when a table rating no longer applies and a qualified person has to decide."
+      },
+      {
+        "title": "Drill the hand signals until they are automatic",
+        "body": "Hand signals are the largest Signalperson domain and the heart of the practical exam. Learn each standard signal by its arm, thumb and finger position, the difference between stop and emergency stop, and the three parts of a voice signal in order."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you sit the written exams. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "NCCCO Rigger Level I and Signalperson Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the CCO Rigger Level I and Signalperson written exams?",
+        "a": "Each is its own exam. CCO's candidate handbooks give the Rigger Level I written exam 60 multiple-choice questions in 60 minutes and the Signalperson written exam 60 questions in 60 minutes. A calculator is not permitted on either one. Each certification also needs a practical exam."
+      },
+      {
+        "q": "What does the Rigger Level I written exam cover?",
+        "a": "CCO's outline has four domains: scope of the rigging activity (about 15%), technical knowledge of the ASME and OSHA rigging standards (about 13%), inspection (about 30%) and execution of the rigging activity (about 42%), which covers slings, rigging hardware, below-the-hook lifting devices, tag lines, knots and what to do after the load is moved."
+      },
+      {
+        "q": "What does the Signalperson written exam cover?",
+        "a": "CCO's outline has five domains: hand signals (about 31%), voice communication (about 17%), basic knowledge of crane operations (about 24%), situational awareness (about 15%) and safety standards and regulations (about 13%), which includes power line hazards, personnel platforms and multiple-crane lifts."
+      },
+      {
+        "q": "Do I need both a written and a practical exam?",
+        "a": "Yes. CCO requires a written and a practical exam for each certification, and gives you 12 months from the first exam you pass to pass the other. The Rigger Level I practical has four tasks in 60 minutes: pre-use rigging inspection, rigging hitches, rigging connections and basic knots. The Signalperson practical has 30 hand and voice signal scenarios with no time limit. Tigertest covers the written knowledge only."
+      },
+      {
+        "q": "How long do the certifications last?",
+        "a": "Both are valid for five years. To recertify, riggers pass the written exam again and signalpersons pass the practical exam again, in the 12 months before the certification expires. CCO gives no grace period after expiry. Check ccocert.org for current policies and fees."
+      },
+      {
+        "q": "Are these the real CCO exam questions?",
+        "a": "No. CCO's exam questions are confidential. Every question here is written by Tigertest from the published exam outlines, the CCO Rigger Reference Manual and the OSHA standards the handbooks name, so it covers the same knowledge without copying the exam. Tigertest is not affiliated with CCO, and the 70% line on the practice tests is a study target, not CCO's passing score."
+      }
+    ],
+    "ctaHeading": "Ready for Your Rigger and Signalperson Exams?",
+    "ctaText": "Start for free. No account required. 200 questions across both CCO written exam outlines.",
+    "teachClass": "a rigger and signalperson class",
+    "teachWhat": "lifts"
+  }
+}

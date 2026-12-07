@@ -240,6 +240,15 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ncrigScope: "Scope of the Rigging Activity",
+    ncrigTechnical: "Rigging Technical Knowledge",
+    ncrigInspection: "Rigging Inspection",
+    ncrigExecution: "Execution of Rigging Activity",
+    ncrigHandSignals: "Hand Signals",
+    ncrigVoice: "Voice Communication",
+    ncrigCraneOps: "Basic Crane Operations",
+    ncrigSite: "Situational Awareness",
+    ncrigStandards: "Safety Standards & Regulations",
     isaarboristBiology: "Tree Biology",
     isaarboristIdentification: "Tree Identification & Selection",
     isaarboristSoil: "Soil Management",

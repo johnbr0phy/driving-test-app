@@ -9301,6 +9301,20 @@
     --brand-gradient-to: 115 40% 96%;
   }
 
+  /* NCCCO Rigger and Signalperson theme: rigging-sling amber brown */
+  [data-theme="ncccorigger"] {
+    --brand: 43 25% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 43 40% 96%;
+    --brand-hover: 43 25% 10%;
+    --brand-dark: 43 25% 8%;
+    --brand-darker: 43 20% 5%;
+    --brand-muted: 43 30% 68%;
+    --brand-border: 43 30% 80%;
+    --brand-border-light: 43 25% 90%;
+    --brand-gradient-to: 33 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9347,6 +9361,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="ncccorigger"] {
+    --brand: 43 25% 41%;
+    --brand-hover: 43 25% 33%;
+    --brand-light: 43 40% 13%;
+    --brand-gradient-to: 33 40% 11%;
+    --brand-border-light: 43 25% 24%;
+    --brand-border: 43 30% 34%;
+    --brand-muted: 43 30% 45%;
+    --brand-dark: 43 25% 65%;
+    --brand-darker: 43 20% 78%;
   }
 
   .dark [data-theme="isaarborist"] {

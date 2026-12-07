@@ -1,0 +1,52 @@
+{
+ "_": "Topic plan for the NCCCO Rigger Level I and Signalperson bank (2026-12-07). Groups 1 to 4 are the four domains of CCO's Rigger Level I written outline and groups 5 to 9 the five domains of its Signalperson written outline (candidate handbooks rev 01/25), in outline order. The topics inside each domain come from the outline's own knowledge items and the texts the handbooks name. Targets sum to each domain's pool. tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {"name": "load weight", "group": 1, "target": 4, "min": 2, "max": 6},
+  {"name": "attachment points and load control", "group": 1, "target": 3, "min": 2, "max": 5},
+  {"name": "unsafe rigging practices", "group": 1, "target": 5, "min": 3, "max": 7},
+  {"name": "electrical hazards", "group": 1, "target": 4, "min": 2, "max": 6},
+
+  {"name": "sling identification and proof tests", "group": 2, "target": 4, "min": 2, "max": 6},
+  {"name": "hook and lifting device rules", "group": 2, "target": 4, "min": 2, "max": 6},
+  {"name": "rigging for hoisting personnel", "group": 2, "target": 4, "min": 2, "max": 6},
+
+  {"name": "inspection timing and who inspects", "group": 3, "target": 5, "min": 3, "max": 7},
+  {"name": "wire rope sling removal criteria", "group": 3, "target": 5, "min": 3, "max": 7},
+  {"name": "chain sling inspection and removal", "group": 3, "target": 5, "min": 3, "max": 7},
+  {"name": "synthetic and fiber sling removal criteria", "group": 3, "target": 5, "min": 3, "max": 7},
+  {"name": "metal mesh sling removal criteria", "group": 3, "target": 4, "min": 2, "max": 6},
+  {"name": "hook and lifting device inspection", "group": 3, "target": 4, "min": 2, "max": 6},
+
+  {"name": "hitches and angle of choke", "group": 4, "target": 6, "min": 4, "max": 8},
+  {"name": "sling angles and leg loading", "group": 4, "target": 6, "min": 4, "max": 8},
+  {"name": "wire rope sling use", "group": 4, "target": 6, "min": 4, "max": 8},
+  {"name": "chain and metal mesh sling use", "group": 4, "target": 4, "min": 2, "max": 6},
+  {"name": "synthetic and fiber sling use", "group": 4, "target": 6, "min": 4, "max": 8},
+  {"name": "hooks, clips and rigging blocks", "group": 4, "target": 6, "min": 4, "max": 8},
+  {"name": "below-the-hook lifting devices", "group": 4, "target": 4, "min": 2, "max": 6},
+  {"name": "knots, tag lines and post-lift work", "group": 4, "target": 6, "min": 4, "max": 8},
+
+  {"name": "hoist and boom signals", "group": 5, "target": 9, "min": 7, "max": 11},
+  {"name": "swing, travel and telescope signals", "group": 5, "target": 9, "min": 7, "max": 11},
+  {"name": "stop, slow and hold signals", "group": 5, "target": 6, "min": 4, "max": 8},
+  {"name": "hand signal practice", "group": 5, "target": 8, "min": 6, "max": 10},
+
+  {"name": "voice signal elements and agreement", "group": 6, "target": 6, "min": 4, "max": 8},
+  {"name": "radios and other signal devices", "group": 6, "target": 6, "min": 4, "max": 8},
+  {"name": "lost or unclear communication", "group": 6, "target": 4, "min": 2, "max": 6},
+
+  {"name": "crane terms", "group": 7, "target": 6, "min": 4, "max": 8},
+  {"name": "two-blocking, side loading and line pull", "group": 7, "target": 6, "min": 4, "max": 8},
+  {"name": "rated capacity and load weight", "group": 7, "target": 5, "min": 3, "max": 7},
+  {"name": "fall zone and keeping clear", "group": 7, "target": 7, "min": 5, "max": 9},
+
+  {"name": "when a signal person is needed", "group": 8, "target": 4, "min": 2, "max": 6},
+  {"name": "who may signal and stop signals", "group": 8, "target": 4, "min": 2, "max": 6},
+  {"name": "swing radius and work area control", "group": 8, "target": 4, "min": 2, "max": 6},
+  {"name": "weather, authority to stop and multiple cranes", "group": 8, "target": 4, "min": 2, "max": 6},
+
+  {"name": "signal person qualification", "group": 9, "target": 4, "min": 2, "max": 6},
+  {"name": "power line clearances", "group": 9, "target": 4, "min": 2, "max": 6},
+  {"name": "personnel platforms", "group": 9, "target": 4, "min": 2, "max": 6}
+ ]
+}

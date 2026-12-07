@@ -196,8 +196,9 @@ function stateTable(): string {
     const info = getStateLandingInfo(s.code);
     const toPass = s.passCount;
     const text = info?.onlineTestInfo ?? "";
-    const online = text.startsWith("Yes") ? "Yes" : text.startsWith("No") || /taken in person/.test(text) ? "No" : "Some providers";
-    return `| [${s.name}](${siteUrl}/${s.slug}-dmv-practice-test) | ${s.writtenTestQuestions} | ${s.passingScore}% (${toPass}) | ${s.minPermitAge} | ${info?.retakeWaitTime ?? ""} | ${online} | ${info?.handbookName ?? ""} |`;
+    // "" is a rule no official page has confirmed yet (docs/dmv-state-sources).
+    const online = !text ? "Not confirmed" : text.startsWith("Yes") ? "Yes" : text.startsWith("No") ? "No" : "See the state page";
+    return `| [${s.name}](${siteUrl}/${s.slug}-dmv-practice-test) | ${s.writtenTestQuestions} | ${s.passingScore}% (${toPass}) | ${s.minPermitAge} | ${info?.retakeWaitTime || "Not confirmed"} | ${online} | ${info?.handbookName ?? ""} |`;
   });
   return [
     "| State | Questions | Pass mark | Min. permit age | Retake wait | Online test | Official manual |",

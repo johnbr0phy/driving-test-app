@@ -1,9 +1,7 @@
 "use client";
 
-import "@/lib/banks/lifeHealthStates";
-import { ExamDashboard } from "@/components/exam/ExamDashboard";
-import { useExamVariant } from "@/hooks/useExamVariant";
+import { StateVariantPage } from "@/components/exam/StateVariantPage";
 
 export default function InsuranceStateDashboardPage() {
-  return <ExamDashboard exam={useExamVariant("insurance")} />;
+  return <StateVariantPage family="insurance" kind="dashboard" />;
 }

@@ -1,9 +1,7 @@
 "use client";
 
-import "@/lib/banks/propertyCasualtyStates";
-import { ExamDashboard } from "@/components/exam/ExamDashboard";
-import { useExamVariant } from "@/hooks/useExamVariant";
+import { StateVariantPage } from "@/components/exam/StateVariantPage";
 
 export default function PncStateDashboardPage() {
-  return <ExamDashboard exam={useExamVariant("pnc")} />;
+  return <StateVariantPage family="pnc" kind="dashboard" />;
 }

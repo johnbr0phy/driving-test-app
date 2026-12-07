@@ -1,9 +1,7 @@
 "use client";
 
-import "@/lib/banks/realEstateStates";
-import { ExamDashboard } from "@/components/exam/ExamDashboard";
-import { useExamVariant } from "@/hooks/useExamVariant";
+import { StateVariantPage } from "@/components/exam/StateVariantPage";
 
 export default function RealestateStateDashboardPage() {
-  return <ExamDashboard exam={useExamVariant("realestate")} />;
+  return <StateVariantPage family="realestate" kind="dashboard" />;
 }

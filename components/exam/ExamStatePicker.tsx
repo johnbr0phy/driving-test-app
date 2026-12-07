@@ -1,17 +1,20 @@
 "use client";
 
-// State choice for exam families with state variants (real estate in 15
-// states, life & health and P&C insurance in 13, notary in CA and NY, whose
-// versions are all state law with no national items; see EXAM_VARIANTS; every
-// other state uses the family's national bank). Same "I'm taking the exam in
-// [State]" sentence as DMV onboarding, but the dropdown lists only states with
-// a variant plus "Other state", so it never implies coverage we don't have.
+// State choice for exam families with state variants (real estate, life &
+// health and P&C insurance, and notary, whose versions are all state law with
+// no national items; see EXAM_VARIANTS; a state without a version uses the
+// family's national bank). It works the way the DMV picker does: the same "I'm
+// taking the exam in [State]" sentence and the same list of every state, and
+// a visitor's IP state is set as if they had chosen it. A state that has its
+// own version is marked in the list and the hero line says plainly when a
+// state gets national topics only, so the list never implies coverage we
+// don't have. The real state code is stored even without a version: the
+// family dashboard forwards to the state version once it is built, and
+// `state_selected` (covered: false) shows which states people ask for.
 // Per exam family and never destructive: each state variant keeps its own
 // progress, and the choice (examStates[familyId]) never touches the DMV state.
 // Until a state is chosen the dashboard shows a prompt card; after that the
-// state is one line in the hero with a Change control. Like the DMV (Nov
-// 2026), a visitor whose IP state has a variant gets it set as if they had
-// chosen it; the prompt shows only when there is no such guess.
+// state is one line in the hero with a Change control.
 
 import { useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
@@ -21,17 +24,23 @@ import { useHydration } from "@/hooks/useHydration";
 import { useAuth } from "@/contexts/AuthContext";
 import { useSuggestedState } from "@/components/dashboard/DmvStatePicker";
 import { ExamConfig, examFamilyId, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
+import { states } from "@/data/states";
 
-/** Stored for any state without its own variant; it stays on the national bank. */
+/** Stored for anyone outside the listed states (and by pickers before Dec 2026); it stays on the national bank. */
 const OTHER_STATE = "OTHER";
 const OTHER_LABEL = "Other state";
 
-/** The dropdown: states with a variant (A to Z), then "Other state". */
-function stateOptions(familyId: string) {
-  const variants = getExamVariants(familyId)
-    .map((v) => ({ code: v.jurisdiction!.code, name: v.jurisdiction!.name }))
-    .sort((a, b) => a.name.localeCompare(b.name));
-  return [...variants, { code: OTHER_STATE, name: OTHER_LABEL }];
+type StateOption = { code: string; name: string; covered: boolean };
+
+/** The dropdown: every state A to Z, as on the DMV picker, then "Other state". */
+export function stateOptions(familyId: string): StateOption[] {
+  const all = states.map((s) => ({ code: s.code, name: s.name, covered: !!getExamVariant(familyId, s.code) }));
+  return [...all, { code: OTHER_STATE, name: OTHER_LABEL, covered: false }];
+}
+
+/** "Texas · state version" while only some states have one; the bare name once all do. */
+function optionLabel(option: StateOption, allCovered: boolean): string {
+  return option.covered && !allCovered ? `${option.name} \u00b7 state version` : option.name;
 }
 
 function useExamStateChoice(exam: ExamConfig) {
@@ -41,10 +50,13 @@ function useExamStateChoice(exam: ExamConfig) {
   const chosen = useStore((state) => state.examStates[familyId]);
   const setExamState = useStore((state) => state.setExamState);
   // On a variant page the page itself is the state; elsewhere the saved choice.
-  // A state saved before the dropdown narrowed (e.g. "AZ") reads as Other.
+  // A code that is not in the list reads as Other.
   const saved = exam.jurisdiction?.code ?? chosen;
-  const code = saved && !getExamVariant(familyId, saved) ? OTHER_STATE : saved;
-  const choose = (next: string) => {
+  const code = saved && !states.some((s) => s.code === saved) ? OTHER_STATE : saved;
+  const choose = (next: string, via: "picker" | "geo" = "picker") => {
+    if (next !== chosen) {
+      window.gtag?.("event", "state_selected", { state: next, via, exam: familyId, covered: !!getExamVariant(familyId, next) });
+    }
     setExamState(familyId, next);
     const target = getExamVariant(familyId, next) ?? family;
     if (target && target.id !== exam.id) router.push(`${target.slug}/dashboard`);
@@ -61,15 +73,17 @@ function StateSelect({ familyId, value, onChange, className, placeholder, label 
   /** Fixed trigger text (e.g. "Change") instead of the selected state's name. */
   label?: string;
 }) {
+  const options = stateOptions(familyId);
+  const allCovered = options.every((s) => s.covered || s.code === OTHER_STATE);
   return (
     <Select onValueChange={onChange} value={value}>
       <SelectTrigger aria-label={label ? `${label} exam state` : "Exam state"} className={className}>
         {label ?? <SelectValue placeholder={placeholder} />}
       </SelectTrigger>
       <SelectContent>
-        {stateOptions(familyId).map((s) => (
+        {options.map((s) => (
           <SelectItem key={s.code} value={s.code}>
-            {s.name}
+            {optionLabel(s, allCovered)}
           </SelectItem>
         ))}
       </SelectContent>
@@ -88,16 +102,21 @@ export function ExamStatePrompt({ exam }: { exam: ExamConfig }) {
   // Firestore, so wait for it before guessing.
   const needsState = hydrated && variants.length > 0 && !exam.variantOf && !chosen && (!user || firestoreLoaded);
   const geo = useSuggestedState(needsState);
-  const geoVariant = geo.state && getExamVariant(familyId, geo.state) ? geo.state : null;
+  // Like the DMV: the visitor's IP state is set as if they had chosen it,
+  // whether or not it has a state version yet. The hero line says which.
+  const geoState = geo.state;
   const applied = useRef(false);
   useEffect(() => {
-    if (!needsState || !geoVariant || applied.current) return;
+    if (!needsState || !geoState || applied.current) return;
     applied.current = true;
-    choose(geoVariant);
-    window.gtag?.("event", "state_selected", { state: geoVariant, via: "geo", exam: familyId });
-  }, [needsState, geoVariant, choose, familyId]);
-  if (!needsState || !geo.done || geoVariant) return null;
-  const names = new Intl.ListFormat("en", { type: "conjunction" }).format(variants.map((v) => v.jurisdiction!.name));
+    choose(geoState, "geo");
+  }, [needsState, geoState, choose]);
+  if (!needsState || !geo.done || geoState) return null;
+  // A short family names its states; a long one counts them.
+  const names =
+    variants.length <= 6
+      ? new Intl.ListFormat("en", { type: "conjunction" }).format(variants.map((v) => v.jurisdiction!.name).sort())
+      : `${variants.length} states`;
 
   return (
     <div className="rounded-xl bg-white dark:bg-gray-900 border border-brand-border-light p-4 mb-4">
@@ -106,13 +125,13 @@ export function ExamStatePrompt({ exam }: { exam: ExamConfig }) {
         <StateSelect
           familyId={familyId}
           value={undefined}
-          onChange={choose}
+          onChange={(next) => choose(next)}
           placeholder="choose a state"
           className="w-auto inline-flex text-lg font-semibold text-brand-dark border-none shadow-none focus:ring-0 focus:ring-offset-0 px-1 underline decoration-brand-border decoration-2 underline-offset-4 hover:decoration-brand h-auto"
         />
       </div>
       <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-        {names} have state-specific practice. Other states get the national topics.
+        {names} have state-specific practice so far. Other states get the national topics.
       </p>
     </div>
   );
@@ -139,7 +158,7 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
       <StateSelect
         familyId={familyId}
         value={code}
-        onChange={choose}
+        onChange={(next) => choose(next)}
         placeholder="Change"
         label="Change"
         className="w-auto h-auto px-0 py-1 -my-1 border-none shadow-none focus:ring-0 focus:ring-offset-0 text-brand-dark font-medium text-xs gap-1 flex-shrink-0"

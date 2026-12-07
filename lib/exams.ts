@@ -17,6 +17,7 @@
  */
 
 import TRAINING_PARTS from "./trainingParts.json";
+import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
 import type { Language } from "@/i18n";
 import foodhandlerEs from "./examTranslations/foodhandler.es.json";
 import foodhandlerVi from "./examTranslations/foodhandler.vi.json";
@@ -36224,8 +36225,156 @@ export const EXAMS: ExamConfig[] = [uk2391, faaamp, ukaat3, fnp, ai200, ffii, ac
   nyctlc, fllifeonly, cslblaw, mtlptv, flhealth, sgm8, nocarb,schoolbus, txlifeonly, ccht, txpersonal, faaama, hklesfi8, hklesfi7, ukif1, ukr01, carstruck, nscacpt, dispatcher, corrections, esccse, deeinb, frcivique, epa609, realestatebroker, frvtc, cdm, zafirearm, appraiser, nccco, cdl, cdlx, moto, civics, part107, ham, hamgeneral, hamextra, grol, epa608, waterop, wastewaterop, r410a, backflow, pesticide, natecore, hvacjourney, plumberjourney, jelec, masterelec, contractorlaw, ase, aseg1, nhie, cna, ptcb, excpt, phleb, ccma, cma, rma, cen, cet, cct, crat, cnor, danb, danbrhs, danbice, nbdhe, foodmgr, realestate, insurance, notary, sie, series6, series24, series7, series63, series65, series66, nmls, cpafar, cpareg, cpaaud, accafa, aatl2, cemap, ukcemap2, cfal1, frm1, foodhandler, boating, pcoc, hunter, bowhunter, trapper, atvsafety, cpr, ffi, osha, osha30, forklift, alcohol, security, police, lifeguard, pnc, txadjuster, fladjuster, llqp, cosmetology, barber, vtne, nasm, acecpt, rbt, cpc, coc, cca, ccs, rhit, rhia, ccaf, sfadmin, phr, shrmcp, aphr, cisa, fortigate, cssgb, cssyb, aswb, titleagent, fpc, aswbbach, aswbclin, ncmhce, eppp, nce, arrt, arrtct, arrtmri, lmrt, nptepta, nptept, rdexam, ccrn, ukcar, ukmoto, uklgv, ukpcv, ukadi, iedtt, iedttcv, iesafepass, iespsv, ieqfa, iepsa, ieplumbt2, cpb, cbcs, hha, crc, caon, caqc, cabc, caab, camb, cask, cans, aunsw, auvic, auqld, auwa, ausa, uksia, uk18ed, ukgas, ukbregs, ukrbi, ukplumb, ukg3, ukwater, cscs, ukseru, ukfood, ukfood3, ukaplh, ukfaw, ukcare, capal, caelec, capsw, casfa, cawhmis, caguard, caauto, caplumb, cacarp, caweld, auwhite, aursa, aurcg, aufss, aufirstaid, ausecurity, auforklift, auwah, nzroad, nzmoto, nzheavy, nzfirearms, nzboat, nzlcq, nzsfe, nzfirstaid, nzforklift, phlto, zak53, zak53c3, zak53moto, zare5, zasaps, zapsira, sgbtt, sgftt, sgrtt, sgres, sgm5, sgm9, sgm9a, sgvl, aerta, samuroor, aesira, ngfrsc, kentsa, kenck, mykpp, mypce, hkdrive, hkiiqe1, hklesfi1, pkdrive, ppsc, punjabpolice, pakarmy, pkpaf, pknle, pkpnmc, esdgt, ptimt, ptmoto, ptcam, pttvde, ptvigil, bedriving, bemoto, bevracht, dkteori, dkmoto, dktruck, setrafik, semoto, fitheory, fimoto, fitruck, fihygiene, fihunt, grdriving, grmoto, rodrpciv, rocpi, rotaxi, roadmed, rorezid, hukresz, hukreszmoto, hugki, huelsoseg, hubizt, mttheory, mtmoto, mtcpc, mttaxi, mtguard, detheorie, demotorrad, deaevo, de34a, deheilpr, dejagd, betoelating, befsmavz, sejakt, dkjagt, escapcond, espolicia, esguardia, esvigilante, phlet, phnle, phmedtech, phpharm, phmidwife, phpsychom, phnat, phnapolcom, afpsat, phcle, phinsurance, phrebroker, texesppr, praxisplt, praxis5001, aafcs, ngpolice, cdcfib, ngarmy, ngcustoms, trcnpqe, uklitu, cacit, aucit, grcitizen, grinsure, grsecurity, semedb, dkindfoed, dkmedborger, itpatente, itnautica, frcode, frmoto, frcaces, plteoria, plcpc, plaplik, pllek, plbron, nltheorie, nlbrom, nlmoto, nlvca, nlwft, gulfrn, aedhapharm, gulfmd, inrto, mblex, aufirearmsqld, bcba, bcaba, hspacer, hspachl, rpt, ascppbt, crfsc, ukdrone, uksqe1, nzdrone, cadc, nzham, auham, aufirearmsnsw, ascpmlt, ascpmls, ascpht, cbspd, cmaa, aufirearmsvic, ncma, mace, hspacis, aufirearmswa, aufatas, aufasa, cpatcp, pance, cpcta, cehrs, cpabar, cpaisc, ea1, cfp, sgsnb, oacp, acls, pals, cagas3, htl, cst, crcst, iehcap, ukdsc1, hknurse, bcrealestate, aerera, nzrealestate, cacore, chtheory, qabaabat, nzsecurity, ncpt, smartserve, proserve, cahunteron, inbde, cabcguard, caabguard, caairbrake, nailtech, esthetician, carscook, carshair, carsrefrig, cadronebasic, cadroneadv, cahambasic, ea2, ea3, afsp, ctec, cafsc, servingitright, ukhs2];
 
 
+/**
+ * State versions built from data (lib/stateVariantSpecs.json) instead of a
+ * hand-written config: one row per state (docs/claude/v1-engine.md, "State variants").
+ * The older state versions above are hand-written and stay as they are; every
+ * new state of real estate, life & health and P&C goes through a row here.
+ * tests/state-variant-specs.test.cjs pins the template to the hand-written ones.
+ */
+export interface StateVariantSpec {
+  /** Two-letter state code, e.g. "AZ". */
+  code: string;
+  name: string;
+  /** Free 50-wide store ID block (tests/state-variant-specs.test.cjs refuses a block already in use). */
+  idBase: number;
+  examLabel: string;
+  fullName: string;
+  /** Items on the full-length form: `general` national picks plus the state-law items. */
+  total: number;
+  general: number;
+  passPct: number;
+  /** Category counts of the built bank (tools/build_state_variant.py prints them). */
+  blueprint: Record<string, number>;
+  /** Test vendor for "Go schedule your <vendor> exam", e.g. "PSI". */
+  vendor: string;
+  sourceLine: string;
+  /** Hero line about the pass mark when it is not "<passPct>% passes." */
+  passLine?: string;
+  /** What the four sets cover, after "for <State>, "; default "<general word> topics and <State> law". */
+  trainingCovers?: string;
+  /** Set names by set number, where a state's outline names an area differently. */
+  setNames?: Record<string, string>;
+  /** Part names by set number, for a set over 60 questions (it shows as parts). */
+  partNames?: Record<string, string[]>;
+}
+
+interface StateFamilyTemplate {
+  family: ExamConfig;
+  idPrefix: string;
+  stateCodePrefix: string;
+  questionPrefix: string;
+  slugBase: string;
+  /** "<State> <title> Practice Test" */
+  title: string;
+  /** "<ST> <short>" */
+  short: string;
+  /** "to save your <State> <progress> progress" */
+  progress: string;
+  /** "General" or "National": what the shared questions are called. */
+  generalWord: string;
+  sets: { name: string; categories: string[] }[];
+}
+
+const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
+  realestate: {
+    family: realestate, idPrefix: "realestate", stateCodePrefix: "REALESTATE", questionPrefix: "RE", slugBase: "/real-estate",
+    title: "Real Estate", short: "Real Estate", progress: "real estate", generalWord: "National",
+    sets: [
+      { name: "Property, Ownership & Title", categories: ["rePropertyCharacteristics", "reOwnershipTitle"] },
+      { name: "Contracts & Agency", categories: ["reContractsAgency"] },
+      { name: "Practice & Disclosures", categories: ["rePractice", "reDisclosures"] },
+      { name: "Valuation, Financing & Math", categories: ["reValuation", "reFinancing", "reMath"] },
+    ],
+  },
+  insurance: {
+    family: insurance, idPrefix: "insurance", stateCodePrefix: "LIFEHEALTH", questionPrefix: "LH", slugBase: "/life-health-insurance",
+    title: "Life & Health Insurance", short: "L&H Insurance", progress: "life & health", generalWord: "General",
+    sets: [
+      { name: "Insurance Basics & Regulation", categories: ["insuranceRegulation", "generalInsurance"] },
+      { name: "Life Insurance Policies & Provisions", categories: ["lifeBasics", "lifePolicyTypes", "lifeProvisions"] },
+      { name: "Annuities, Taxation & Health Basics", categories: ["annuitiesRetirement", "healthBasics"] },
+      { name: "Health Policy Provisions & Types", categories: ["healthProvisions", "healthPolicyTypes"] },
+    ],
+  },
+  pnc: {
+    family: pnc, idPrefix: "pnc", stateCodePrefix: "PNC", questionPrefix: "PC", slugBase: "/property-casualty-insurance",
+    title: "Property & Casualty Insurance", short: "P&C Insurance", progress: "property & casualty", generalWord: "General",
+    sets: [
+      { name: "Basics, Underwriting & Policy Provisions", categories: ["pcGeneral", "pcPolicy"] },
+      { name: "Dwelling & Homeowners", categories: ["pcHomeowners"] },
+      { name: "Personal Auto", categories: ["pcAuto"] },
+      { name: "Commercial Lines & Other Coverages", categories: ["pcCommercial", "pcLiability", "pcOther"] },
+    ],
+  },
+};
+
+/** The ExamConfig of one state version, from its spec row. */
+export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec): ExamConfig {
+  const t = STATE_FAMILY_TEMPLATES[familyId];
+  if (!t) throw new Error(`No state template for family ${familyId}`);
+  const lower = spec.code.toLowerCase();
+  const general = t.generalWord.toLowerCase();
+  const stateItems = spec.total - spec.general;
+  const blueprintTotal = Object.values(spec.blueprint).reduce((a, b) => a + b, 0);
+  if (blueprintTotal !== spec.total) throw new Error(`${familyId}-${lower}: blueprint sums to ${blueprintTotal}, total is ${spec.total}`);
+  return {
+    id: `${t.idPrefix}-${lower}` as ExamId,
+    variantOf: t.family.id,
+    statePracticeCount: 3,
+    jurisdiction: { code: spec.code, name: spec.name },
+    stateCode: `${t.stateCodePrefix}_${spec.code}`,
+    idBase: spec.idBase,
+    slug: `${t.slugBase}/${lower}`,
+    landingPath: t.family.landingPath,
+    name: `${spec.name} ${t.title} Practice Test`,
+    shortName: `${spec.code} ${t.short}`,
+    examLabel: spec.examLabel,
+    fullName: spec.fullName,
+    questionIdPrefix: `${t.questionPrefix}${spec.code}-`,
+    icon: t.family.icon,
+    testCount: 1,
+    questionsPerTest: spec.total,
+    passPct: spec.passPct,
+    blueprint: spec.blueprint,
+    trainingSets: t.sets.map((set, i) => {
+      const size = set.categories.reduce((n, c) => n + (spec.blueprint[c] ?? 0), 0);
+      const partNames = spec.partNames?.[String(i + 1)];
+      return {
+        setNumber: i + 1,
+        id: spec.idBase + i + 1,
+        name: spec.setNames?.[String(i + 1)] ?? set.name,
+        categories: set.categories,
+        size,
+        weightLabel: `${Math.round((size / spec.total) * 100)}% of the practice exam`,
+        ...(partNames ? { partNames } : {}),
+      };
+    }),
+    categoryLabels: t.family.categoryLabels,
+    copy: {
+      guestPrompt: `to save your ${spec.name} ${t.progress} progress and track every question you miss`,
+      trainingHeading: "Train by content area",
+      trainingSub: `Four sets with ${spec.total} source-checked questions for ${spec.name}, ${spec.trainingCovers ?? `${general} topics and ${spec.name} law`}. Missed questions come back until you master them.`,
+      testsHeading: `Full-length practice exam · ${spec.total} questions, ${spec.general} ${general} and ${stateItems} ${spec.name}`,
+      heroSubs: [
+        `${t.generalWord} topics plus ${spec.name} rules.`,
+        "Master each set, then take the full exam.",
+        "Keep going. Take the full test to see where you stand.",
+        `Review your mistakes, then retake the test. ${spec.passLine ?? `${spec.passPct}% passes.`}`,
+        `All done. Go schedule your ${spec.vendor} exam.`,
+      ],
+      sourceLine: spec.sourceLine,
+      analyticsKey: t.family.copy.analyticsKey,
+    },
+  };
+}
+
+const SPEC_VARIANTS: ExamConfig[] = Object.entries(STATE_VARIANT_SPECS as unknown as Record<string, StateVariantSpec[]>).flatMap(
+  ([familyId, rows]) => (Array.isArray(rows) ? rows.map((row) => stateVariantFromSpec(familyId, row)) : [])
+);
+
 /** State variants (see realestateCA). Not in EXAMS: one catalog entry per family. */
-export const EXAM_VARIANTS: ExamConfig[] = [realestateCA, realestateNJ, realestateTX, realestateFL, realestateNY, insuranceTX, insuranceFL, insuranceCA, pncTX, pncFL, pncCA, realestatePA, realestateIL, realestateOH, realestateGA, realestateNC, realestateMI, realestateVA, realestateWA, realestateAZ, realestateTN, realestateLA, realestateCO, realestateMD, realestateMA, realestateMO, insuranceNY, insurancePA, insuranceIL, insuranceOH, insuranceGA, insuranceNC, insuranceMI, insuranceNJ, insuranceVA, insuranceWA, pncNY, pncPA, pncIL, pncOH, pncGA, pncNC, pncMI, pncNJ, pncVA, pncWA, notaryCA, notaryNY];
+export const EXAM_VARIANTS: ExamConfig[] = [realestateCA, realestateNJ, realestateTX, realestateFL, realestateNY, insuranceTX, insuranceFL, insuranceCA, pncTX, pncFL, pncCA, realestatePA, realestateIL, realestateOH, realestateGA, realestateNC, realestateMI, realestateVA, realestateWA, realestateAZ, realestateTN, realestateLA, realestateCO, realestateMD, realestateMA, realestateMO, insuranceNY, insurancePA, insuranceIL, insuranceOH, insuranceGA, insuranceNC, insuranceMI, insuranceNJ, insuranceVA, insuranceWA, pncNY, pncPA, pncIL, pncOH, pncGA, pncNC, pncMI, pncNJ, pncVA, pncWA, notaryCA, notaryNY, ...SPEC_VARIANTS];
 /** Every exam the store and app routes resolve, variants first. */
 export const ALL_EXAMS: ExamConfig[] = [...EXAM_VARIANTS, ...EXAMS];
 

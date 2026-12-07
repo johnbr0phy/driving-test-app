@@ -1,8 +1,7 @@
 "use client";
 
-import { ExamDrillPage } from "@/components/exam/ExamDrillPage";
-import { useExamVariant } from "@/hooks/useExamVariant";
+import { StateVariantPage } from "@/components/exam/StateVariantPage";
 
 export default function RealestateStateDrillPage() {
-  return <ExamDrillPage exam={useExamVariant("realestate")} />;
+  return <StateVariantPage family="realestate" kind="drill" />;
 }

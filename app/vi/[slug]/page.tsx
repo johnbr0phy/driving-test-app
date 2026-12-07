@@ -139,11 +139,11 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
     },
     {
       question: `Bài thi lấy giấy phép tập lái ở ${state.name} có bao nhiêu câu hỏi?`,
-      answer: `Bài thi viết của ${state.dmvName} ở ${state.name} có ${state.writtenTestQuestions} câu hỏi. Bạn cần trả lời đúng ít nhất ${rawPassing} câu (${state.passingScore}%) để đậu. Tigertest có 200 câu hỏi luyện thi giúp bạn chuẩn bị kỹ càng.`,
+      answer: `Bài thi viết của ${state.dmvName} ở ${state.name} có ${state.writtenTestQuestions} câu hỏi. Bạn cần trả lời đúng ít nhất ${rawPassing} câu (${state.passingScore}%) để đậu. Tigertest có 200 câu hỏi luyện thi giúp bạn chuẩn bị kỹ càng.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `Tôi cần bao nhiêu điểm để đậu bài thi DMV ở ${state.name}?`,
-      answer: `Bạn cần đạt ${state.passingScore}% trở lên để đậu bài thi viết của ${state.dmvName} ở ${state.name}. Nghĩa là trả lời đúng ít nhất ${rawPassing} trong ${state.writtenTestQuestions} câu hỏi.`,
+      answer: `Bạn cần đạt ${state.passingScore}% trở lên để đậu bài thi viết của ${state.dmvName} ở ${state.name}. Nghĩa là trả lời đúng ít nhất ${rawPassing} trong ${state.writtenTestQuestions} câu hỏi.${landingInfo.passRule ? ` ${landingInfo.passRule}` : ""}`,
     },
     {
       question: `Tôi có thể thi bài thi viết ở ${state.name} trực tuyến (online) không?`,
@@ -157,7 +157,8 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
       question: `Nếu tôi rớt bài thi ở ${state.name} thì sao?`,
       answer: landingInfo.retakeInfo,
     },
-  ];
+  // A line no official page confirmed is left empty in the data and not asked here.
+  ].filter((item) => item.answer);
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -201,7 +202,7 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
   // date does not move on every deploy.
   const lastModifiedIso = DMV_LANGUAGE_PAGES_UPDATED_AT;
 
-  // JSON-LD: WebApplication / LearningResource — mirrors the English page so
+  // JSON-LD: WebApplication / LearningResource: mirrors the English page so
   // Vietnamese results are equally citable in AI answers.
   const courseJsonLd = {
     "@context": "https://schema.org",
@@ -231,85 +232,6 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
     offers: examOffers("dmv"),
   };
 
-  // JSON-LD: HowTo — targets "cách đậu bài thi DMV [tiểu bang]" queries.
-  const howToJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: `Cách Đậu Bài Thi Viết DMV ${state.name}`,
-    description: `Hướng dẫn từng bước để đậu bài thi viết của ${state.dmvName} ${state.name} ngay lần thi đầu tiên.`,
-    totalTime: "PT2H",
-    estimatedCost: {
-      "@type": "MonetaryAmount",
-      currency: "USD",
-      value: "0",
-    },
-    supply: [
-      { "@type": "HowToSupply", name: `${landingInfo.handbookName}` },
-      { "@type": "HowToSupply", name: "Câu hỏi luyện thi Tigertest" },
-    ],
-    step: [
-      {
-        "@type": "HowToStep",
-        position: 1,
-        name: "Đọc cẩm nang lái xe chính thức",
-        text: `Tải và đọc ${landingInfo.handbookName}. Mọi câu hỏi trong bài thi ở ${state.name} đều lấy từ cẩm nang này.`,
-        url: landingInfo.handbookUrl,
-      },
-      {
-        "@type": "HowToStep",
-        position: 2,
-        name: "Luyện tập ở chế độ ôn luyện",
-        text: `Ôn 200 câu hỏi luyện thi dành riêng cho ${state.name} của Tigertest từng câu một, với phản hồi ngay lập tức và giải thích cho từng đáp án.`,
-        url: `${siteUrl}/vi/${state.slug}-thi-thu-dmv`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 3,
-        name: "Làm bài thi thử đầy đủ có tính giờ",
-        text: `Mô phỏng bài thi thật với bài thi thử 50 câu. Bài thi của ${state.dmvName} ${state.name} yêu cầu ${state.passingScore}% (${rawPassing} trong ${state.writtenTestQuestions} câu) để đậu.`,
-      },
-      {
-        "@type": "HowToStep",
-        position: 4,
-        name: "Xem lại từng câu trả lời sai",
-        text: "Đọc lại phần giải thích của những câu bạn làm sai. Tigertest tự động đưa các câu sai vào hàng chờ ôn tập ngắt quãng để bạn gặp lại chúng thường xuyên hơn.",
-      },
-      {
-        "@type": "HowToStep",
-        position: 5,
-        name: `Đặt hẹn với ${state.dmvName} ${state.name}`,
-        text: `Khi bạn thường xuyên đạt trên ${state.passingScore}% lúc luyện tập, hãy đặt hẹn thi tại ${state.dmvName}. Nhớ mang giấy tờ tùy thân, bằng chứng địa chỉ cư trú và lệ phí nộp đơn.`,
-      },
-    ],
-  };
-
-  const testimonials = [
-    {
-      quote: "Tôi dùng trang này để ôn. Hôm nay đậu rồi! Cảm ơn :)",
-      author: "Naive_Usual1910",
-    },
-    {
-      quote: "đậu trong bảy phút",
-      author: "vivacious-vi",
-    },
-    {
-      quote: "thật sự giúp tôi chuẩn bị tốt, và hôm nay tôi đã đậu",
-      author: "Big-Burrito-8765",
-    },
-    {
-      quote: "chỉ ôn một ngày trước khi thi mà vẫn thấy tự tin",
-      author: "JayjayX12",
-    },
-    {
-      quote: "đậu trong 3 phút",
-      author: "Curdled_Cave",
-    },
-    {
-      quote: "giúp ích rất nhiều",
-      author: "WorthEducational523",
-    },
-  ];
-
   return (
     <div className="flex-1 bg-white dark:bg-gray-900 relative">
       <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
@@ -325,10 +247,6 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
       />
 
       <div className="relative container mx-auto px-4 py-8 md:py-12 max-w-4xl">
@@ -391,7 +309,7 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
                   {state.dmvName} của {state.name} cho phép làm bài thi viết
                   (knowledge test) <strong>bằng tiếng Việt</strong>. Bạn có thể
                   ôn luyện bằng tiếng Việt với Tigertest rồi thi thật bằng
-                  tiếng Việt — không cần lo về rào cản ngôn ngữ.
+                  tiếng Việt, không cần lo về rào cản ngôn ngữ.
                 </p>
               </div>
             </div>
@@ -478,12 +396,14 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
                 </p>
               </div>
 
+              {landingInfo.retakeInfo && (
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
                   Nếu Bạn Rớt
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
               </div>
+              )}
 
               <div>
                 <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
@@ -555,14 +475,14 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Theo dõi tiến độ</strong> để thấy khả năng đậu của bạn
-                  tăng dần trong lúc ôn
+                  <strong>Theo dõi tiến độ</strong> để biết chủ đề nào bạn đã nắm
+                  vững và chủ đề nào còn thiếu
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
                 <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Dùng tốt trên điện thoại</strong> — học trên giường,
+                  <strong>Dùng tốt trên điện thoại</strong>: học trên giường,
                   trên ghế sofa hay bất cứ đâu
                 </span>
               </li>
@@ -576,37 +496,17 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
             Sẵn Sàng Đậu Bài Thi DMV {state.name}?
           </h2>
           <p className="text-brand-light text-lg mb-6">
-            Hãy cùng hàng ngàn người lái xe ở {state.name} đã đậu ngay lần đầu
-            với Tigertest
+            200 câu hỏi, trong đó 40 câu về luật của {state.name}. Bắt đầu miễn
+            phí, không cần tài khoản.
           </p>
           <Button asChild
               size="lg"
               className="h-auto max-w-full whitespace-normal text-center text-lg px-8 py-3 sm:h-11 sm:py-6 sm:whitespace-nowrap bg-white dark:bg-gray-900 text-brand-dark hover:bg-gray-100 dark:hover:bg-gray-800 font-bold rounded-xl"
             >
             <Link href={`/dmv/dashboard?state=${state.code}`}>
-              Bắt Đầu Luyện Thi Ngay — Miễn Phí
+              Bắt Đầu Luyện Thi Miễn Phí
             </Link>
           </Button>
-        </div>
-
-        {/* Testimonials */}
-        <div className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6 text-center">
-            Học Viên Nói Gì
-          </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {testimonials.map((t, i) => (
-              <div
-                key={i}
-                className="bg-gray-50 dark:bg-gray-950 border border-gray-200 dark:border-gray-800 rounded-xl p-5"
-              >
-                <p className="text-gray-800 dark:text-gray-100 mb-3 italic">
-                  &quot;{t.quote}&quot;
-                </p>
-                <p className="text-gray-500 dark:text-gray-400 text-sm">{t.author}</p>
-              </div>
-            ))}
-          </div>
         </div>
 
         {/* FAQ Section */}

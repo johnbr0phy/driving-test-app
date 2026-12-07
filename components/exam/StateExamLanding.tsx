@@ -87,7 +87,49 @@ function pageCopy(variant: ExamConfig) {
       a: `Tigertest has ${stateVariants(family).length} state versions of this exam. For any other state, use the national practice, which covers the general portion that is the same wherever you test.`,
     },
   ];
-  return { family, terms, state, title, description, faqs, stateOnly, bankSize };
+  // Questions about the real exam come first, answered from the state's own
+  // official facts (lib/stateExamFacts.json), so each state's FAQ says something
+  // only that state's page can. The product questions above follow them.
+  const official = officialFaqs(variant, state, terms.exam);
+  return { family, terms, state, title, description, faqs: [...official, ...faqs], stateOnly, bankSize };
+}
+
+/** First fact row whose label is one of `labels` (labels differ a little between states' sources files). */
+function factValue(rows: { label: string; value: string }[], labels: string[]): string | undefined {
+  for (const label of labels) {
+    const row = rows.find((r) => r.label.toLowerCase() === label.toLowerCase());
+    if (row) return row.value;
+  }
+  return undefined;
+}
+
+const sentence = (value: string) => (/[.!?]"?$/.test(value) ? value : `${value}.`);
+
+/** FAQ entries on the real exam, one per official fact the state's sources file records. */
+function officialFaqs(variant: ExamConfig, state: string, exam: string): { q: string; a: string }[] {
+  const facts = stateExamFacts(variant.id);
+  if (!facts) return [];
+  const checked = facts.accessed ? ` Checked against the official source on ${facts.accessed}.` : "";
+  const answer = (value: string | undefined) => (value ? `${sentence(value)}${checked}` : undefined);
+  const vendor = factValue(facts.rows, ["Vendor", "Exam vendor", "Administered by"]);
+  const regulator = factValue(facts.rows, ["Regulator"]);
+  const count = factValue(facts.rows, ["Exam", "Items and time", "Format", "Format (salesperson)", "Exam structure", "Scored items", "Questions", "Split", "Length", "Sections"]);
+  // Where the sources file records the two portions instead of one total.
+  const national = factValue(facts.rows, ["National portion", "National section", "General (national) portion"]);
+  const local = factValue(facts.rows, ["State portion", "State section", `${state} portion`, `${state} state portion`]);
+  const portions = national && local ? `National portion: ${sentence(national)} State portion: ${sentence(local)}` : undefined;
+  const entries: [string, string | undefined][] = [
+    [
+      `Who gives the ${state} ${exam}?`,
+      vendor || regulator
+        ? `${[vendor && `Test vendor: ${sentence(vendor)}`, regulator && `Regulator: ${sentence(regulator)}`].filter(Boolean).join(" ")}${checked}`
+        : undefined,
+    ],
+    [`How many questions are on the real ${state} ${exam}?`, answer(count ?? portions)],
+    [`What is the pass mark on the real ${state} ${exam}?`, answer(factValue(facts.rows, ["Pass mark", "Pass score", "Passing score", "Pass", "Scoring"]))],
+    [`Can I retake the ${state} ${exam} if I fail?`, answer(factValue(facts.rows, ["Retakes", "Retake", "Retaking"]))],
+  ];
+  return entries.flatMap(([q, a]) => (a ? [{ q, a }] : []));
 }
 
 export function stateLandingMetadata(variant: ExamConfig): Metadata {

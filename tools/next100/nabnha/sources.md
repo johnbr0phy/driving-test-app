@@ -131,9 +131,11 @@ would each be a different paper with different weights.
 - **CMS Five-Star Quality Rating technical users' guide.** The September 2026 PDF returned 404, so
   no fact rests on it. Statement 3B6 (CMS Quality Measures) has no fact of its own for that reason;
   it is covered only where the regulation itself touches it (QAPI data, PBJ, MDS transmission).
-- **Life Safety Code (NFPA 101) text and SOM Appendix I.** Not read. Fire safety facts come only
-  from 42 CFR 483.90 (sprinkler outage, emergency power). No fire drill frequency, door, corridor
-  width or generator test interval is in the sheet.
+- **Life Safety Code (NFPA 101) and NFPA 99 and 110 text, and SOM Appendix I.** Not read (NFPA
+  text is not free to fetch). Fire safety and maintenance figures come from 42 CFR 483.90 and from
+  CMS's own survey form CMS-2786R (see "Second run" below), which states what surveyors check
+  under the 2012 Life Safety Code. Those facts name the CMS form in the sentence. No door,
+  corridor width or construction-type figure is in the sheet.
 - **MDS 3.0 RAI User's Manual.** Not read (large manual). Assessment timing facts come from 42 CFR
   483.20 and the CMS PDPM papers only; no ARD window or item-set detail is in the sheet.
 - **paragraph numbers.** Tags give the section and, where it was seen in the text, the paragraph.
@@ -185,3 +187,88 @@ in the text of a source already listed above:
 No web search was available for this pass, so nothing outside the documents already fetched was
 used. Transportation has no fact of its own: the regulation's only transport rules (help arranging
 transport to dental and other appointments) were cut as common sense.
+
+## Second run (2026-12-07): the deferral and one-fact topics
+
+The earlier run was deferred because the topic "facility management and maintenance" had no fact.
+This run read one new official source and re-read sections of 42 CFR Part 483, then added 43 facts
+(F214 to F256): six for facility management and maintenance, and a second fact (or more) for every
+topic that had only one, so a single cut cannot empty a topic. F213 (bed inspection) stays out.
+
+- **NAB retirement check.** The NAB Domains of Practice page (above) still gives the 2022 NHA
+  outline as in use through June 30, 2027 exams, with the reorganized nine-domain outline from
+  July 1, 2027. The exam is not retired or replaced within three months.
+- **Form CMS-2786R, Fire Safety Survey Report, 2012 Life Safety Code, Health Care** (CMS, form
+  revision 07/2018, 50 pages). https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms2786r.pdf
+  (linked from https://www.cms.gov/medicare/cms-forms/cms-forms/cms-forms-items/cms009335, which
+  lists the revision date as 2018-07-01) fetched 2026-12-07 and read as text. Gave, by K-tag: K291
+  emergency lighting of at least 1 and a half hours; K346 fire alarm out of service more than 4
+  hours in 24; K531 monthly firefighter's service operation with a written record; K712 fire
+  drills at least quarterly on each shift and the coded announcement between 9:00 PM and 6:00 AM;
+  K741 smoking rules (patients classified as not responsible, ashtrays, metal containers with
+  self-closing covers); K754 the 32 gallon receptacle limit; K781 portable space heaters and the
+  212 degrees F limit; K914 receptacle testing at intervals of no more than 12 months; K918
+  generator service within 10 seconds, weekly inspection, 30 minutes under load 12 times a year
+  at 20 to 40 day intervals, and 4 continuous hours once every 36 months. The form is older than
+  five years; it is the form CMS's page lists as current on the fetch date, and 42 CFR 483.90
+  still adopts the 2012 Life Safety Code and NFPA 99.
+- **42 CFR 483.90, Physical environment** (current text, Cornell LII copy of the eCFR).
+  https://www.law.cornell.edu/cfr/text/42/483.90 fetched 2026-12-07. Gave: positive latching
+  hardware and the roller latch ban (a)(1)(ii); ceiling suspended curtains for facilities
+  initially certified after March 31, 1992 (e)(1)(v); variations in room size and occupancy
+  permitted by CMS, or the survey agency for a nursing facility (e)(3); handrails on each side of
+  corridors (i)(3). Also read and left out as common sense: equipment in safe operating
+  condition (d)(2), water supply procedures (i)(1), ventilation (i)(2), pest control (i)(4).
+- **42 CFR 483.10, Resident rights** (same copy). https://www.law.cornell.edu/cfr/text/42/483.10
+  fetched 2026-12-07. Gave: court-appointed representative (b)(7); room sharing with a spouse
+  (e)(4) and written notice of a room or roommate change (e)(6); advance directive information
+  (g)(12)(iii) to (v); grievance official and written grievance decisions (j)(4).
+- **42 CFR 483.20, 483.21, 483.24, 483.30, 483.40, 483.50, 483.65, 483.70, 483.71 and 483.95**
+  (same copy, each at https://www.law.cornell.edu/cfr/text/42/483.NN, reached from the Subpart B
+  contents page https://www.law.cornell.edu/cfr/text/42/part-483/subpart-B) fetched 2026-12-07.
+  Gave: referral for level II resident review at a significant change 483.20(e)(2); comprehensive
+  plan in place of the baseline plan, the not-practicable explanation and the PASARR rationale
+  483.21(a)(2), (b)(1)(iii), (b)(2)(ii); no pattern of decreased social interaction 483.40(b)(2);
+  laboratory and radiology rules 483.50; written physician order for specialized rehabilitative
+  services 483.65; medical director 483.70(g); transfer agreement terms 483.70(i); facility
+  assessment content, involvement and uses 483.71; training program coverage 483.95.
+- **Left out on this pass.** The civil money penalty amounts for a false assessment certification
+  (483.20(j), indexed each year). Physician services 24 hours a day for emergencies (483.30(d)),
+  help with transport to diagnostic services (483.50) and the pest control, ventilation and water
+  rules, all read and judged common sense.
+- **Could not be confirmed.** 42 CFR 483.71(b) and (c) (who takes part in the facility assessment
+  and what it is used for) were added by the May 10, 2024 rule (89 FR 40999), the same rule as
+  the minimum staffing standards left out above. They are in the current text read on 2026-12-07,
+  so facts F254 to F256 use them (F253 was cut by the fact gate on 2026-12-07); if the fact gate treats them as pending reform, the facility
+  assessment topic still holds F197.
+
+## Source check fixes, 2026-12-07
+
+- **42 CFR 488.436, Civil money penalties: Waiver of hearing, reduction of penalty amount**
+  (current text, Cornell LII copy of the eCFR; history 59 FR 56243, 62 FR 44221, 76 FR 15127 and
+  88 FR 53347, Aug. 7, 2023). https://www.law.cornell.edu/cfr/text/42/488.436 re-read 2026-12-07.
+  Paragraph (a) is now a constructive waiver: the facility is considered to have waived its
+  hearing when CMS has received no hearing request 60 days after the notice imposing the penalty.
+  Paragraph (b)(1) keeps the 35 percent reduction for that waiver, unless the penalty was also
+  cut by 50 percent under 488.438. The written waiver is gone. F186 and NABNHA-REG-010 (stem and
+  explanation) now say this; the key, 35 percent, did not change.
+- **45 CFR 164.524, access, and the HHS OCR Privacy Rule final rule published Nov. 19, 2026**
+  (FR doc. 2026-23429). The final rule itself could not be opened on 2026-12-07 (the hhs.gov page
+  https://www.hhs.gov/hipaa/for-professionals/privacy/2026-privacy-final-rule/index.html returned
+  403). Two law firm summaries were read on 2026-12-07:
+  https://www.dwt.com/blogs/privacy--security-law-blog/2026/11/hhs-finalizes-hipaa-rule-on-access-and-npp-changes
+  and https://www.faegredrinker.com/zh/insights/publications/2026/11/hhs-office-of-civil-rights-revises-the-hipaa-privacy-rule
+  Both say the 30 days to act on an access request becomes "as soon as practicable, but no later
+  than 15 calendar days", with one extension of up to 30 days. They disagree on the dates
+  (effective January 18 or 19, 2027; compliance July 17 or 19, 2027). Because the 30-day figure
+  goes out of date within months and the new text was not read on the owner's page,
+  NABNHA-RSK-012 no longer tests F120. It now tests the six-year reach of an accounting of
+  disclosures (F126, 45 CFR 164.528(a)(1)), and F120 is used by no question. The sentence about
+  the 30-day access period was cut from the explanation of NABNHA-RSK-017.
+- **Not confirmed on the owner's page.** That the Nov. 2026 rule leaves 164.526 (amendment, F125),
+  164.528 (accounting, F126), 164.404 to 164.408 (breach, F121 to F123) and 164.530(j) (retention,
+  F124) unchanged. The Faegre Drinker summary lists the sections amended (160.103, 164.501,
+  164.502, 164.506, 164.512, 164.514, 164.520, 164.524, new 164.525, 164.532) and none of those
+  five is on it; the six-year period it says is removed is the one for notice acknowledgments in
+  164.520, not 164.530(j). When the Federal Register text can be read, confirm this and, if
+  wanted, write a new access fact dated to the 2026 amendment.

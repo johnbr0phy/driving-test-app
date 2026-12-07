@@ -16,55 +16,55 @@
   "blueprintComment": "NAB Exam Candidate Handbook (Pearson VUE #619900, PDF dated 2026-09-29; read 2026-12-07), examination specifications for the NHA line of service exam under the 2022 Domains of Practice (in use through June 30, 2027 exams): 60 scored and 15 unscored four-option items, 90 minutes seat time, scaled 50 to 150 with 113 to pass. Domain 1 Care, services and supports 45%, Domain 2 Operations 28%, Domain 3 Environment and quality 27%, Domain 4 Leadership and strategy 0%. Scaled to 50 by largest remainder (22.5, 14, 13.5; the tie goes to the largest domain): 23, 14, 13. NAB publishes no weights below the domain, so each domain is split across its subdomains by the number of NHA knowledge statements in the outline: Domain 1 as 1A Quality of Care 7, 1B Quality of Life 12 (shown as two categories of 6: rights, safety and advocacy; psychosocial, dining and activities), 1C Ancillary Services 4; Domain 2 as 2A Financial Management 3, 2B Risk Management 6, 2C Human Resources 5; Domain 3 as 3A Care Setting 5, 3B Regulatory Compliance 8. NAB reports a scaled score, not a percentage, so 70% is Tigertest's practice line. The nine stand-alone 2026 Domains of Practice take effect with July 1, 2027 exams.",
   "categories": [
     {
-      "key": "nhaCare",
+      "key": "nabnhaCare",
       "label": "Quality of Care",
       "perTest": 7,
       "segment": "CAR"
     },
     {
-      "key": "nhaRights",
+      "key": "nabnhaRights",
       "label": "Resident Rights, Safety & Advocacy",
       "perTest": 6,
       "segment": "RTS"
     },
     {
-      "key": "nhaLife",
+      "key": "nabnhaLife",
       "label": "Psychosocial Needs, Dining & Activities",
       "perTest": 6,
       "segment": "LIF"
     },
     {
-      "key": "nhaAncillary",
+      "key": "nabnhaAncillary",
       "label": "Ancillary Services",
       "perTest": 4,
       "segment": "ANC"
     },
     {
-      "key": "nhaFinance",
+      "key": "nabnhaFinance",
       "label": "Financial Management",
       "perTest": 3,
       "segment": "FIN"
     },
     {
-      "key": "nhaRisk",
+      "key": "nabnhaRisk",
       "label": "Risk Management",
       "perTest": 6,
       "segment": "RSK"
     },
     {
-      "key": "nhaHr",
+      "key": "nabnhaHr",
       "label": "Human Resources",
       "perTest": 5,
       "segment": "HRS"
     },
     {
-      "key": "nhaSetting",
+      "key": "nabnhaSetting",
       "label": "Care Setting",
       "perTest": 5,
       "segment": "SET"
     },
     {
-      "key": "nhaRegulatory",
+      "key": "nabnhaRegulatory",
       "label": "Regulatory Compliance",
       "perTest": 8,
       "segment": "REG"
@@ -74,30 +74,30 @@
     {
       "name": "Quality of Care & Ancillary Services",
       "categories": [
-        "nhaCare",
-        "nhaAncillary"
+        "nabnhaCare",
+        "nabnhaAncillary"
       ]
     },
     {
       "name": "Quality of Life & Resident Rights",
       "categories": [
-        "nhaRights",
-        "nhaLife"
+        "nabnhaRights",
+        "nabnhaLife"
       ]
     },
     {
       "name": "Finance, Risk & Human Resources",
       "categories": [
-        "nhaFinance",
-        "nhaRisk",
-        "nhaHr"
+        "nabnhaFinance",
+        "nabnhaRisk",
+        "nabnhaHr"
       ]
     },
     {
       "name": "Care Setting & Regulatory Compliance",
       "categories": [
-        "nhaSetting",
-        "nhaRegulatory"
+        "nabnhaSetting",
+        "nabnhaRegulatory"
       ]
     }
   ],

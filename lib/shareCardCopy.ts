@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  nabnha: { description: "200 original practice questions for the NAB Nursing Home Administrators (NHA) exam, weighted like its three domains." },
   nbefuneral: { description: "Original practice questions for the National Board Exam for funeral service, weighted like the Arts and Sciences outlines." },
   ncle: { description: "NCLE Basic practice: original questions on the cornea, fitting, lens care and follow-up, weighted like the Contact Lens Registry Examination. Free to start." },
   abo: { description: "Practice for the ABO Basic optician exam (NOCE): optics, lenses and frames, instruments, dispensing and regulations, in the outline's proportions." },

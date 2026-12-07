@@ -242,6 +242,15 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nabnhaCare: "Quality of Care",
+    nabnhaRights: "Resident Rights, Safety & Advocacy",
+    nabnhaLife: "Psychosocial Needs, Dining & Activities",
+    nabnhaAncillary: "Ancillary Services",
+    nabnhaFinance: "Financial Management",
+    nabnhaRisk: "Risk Management",
+    nabnhaHr: "Human Resources",
+    nabnhaSetting: "Care Setting",
+    nabnhaRegulatory: "Regulatory Compliance",
     nbeDirecting: "Funeral Arranging & Directing",
     nbeMerchandising: "Marketing & Merchandising",
     nbeCounseling: "Funeral Service Counseling",

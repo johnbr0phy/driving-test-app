@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nabnha: {
+    answer:
+      "The NAB Nursing Home Administrators Line of Service Exam (NHA) is the national exam, written by the National Association of Long Term Care Administrator Boards, that state boards use to license nursing home administrators. It has 75 multiple-choice questions with four options each, of which 60 are scored and 15 are unscored pretest items, and a seat time of 1 hour 30 minutes. Scores are reported on a scale of 50 to 150, and 113 is the passing score. Candidates must also pass NAB's separate CORE exam.",
+    rows: [
+      { label: "Questions", value: "75 multiple choice (60 scored, 15 pretest), 4 options each" },
+      { label: "Time", value: "1 hour 30 minutes seat time, 1 hour 10 minutes to answer" },
+      { label: "Pass mark", value: "Scaled score of 113 on a 50 to 150 scale" },
+      { label: "Domains", value: "Care, services and supports 45%, Operations 28%, Environment and quality 27%" },
+      { label: "Delivery", value: "Pearson VUE, after the state board approves the application" },
+      { label: "Attempts", value: "No more than 4 per exam cycle (July 1 to June 30); a state may allow fewer" },
+    ],
+    basedOn: "the NAB Exam Candidate Handbook, NAB's exam information page and the NHA Domains of Practice effective with 03.01.2022 exams, checked December 2026",
+    source: { name: "NAB: Exam Information", url: "https://nabweb.org/exam-info" },
+  },
   nbefuneral: {
     answer:
       "The National Board Examination (NBE) is the licensing exam for funeral directors and embalmers written by The International Conference of Funeral Service Examining Boards. It has two sections taken separately, Arts and Sciences. Each has 170 multiple-choice questions, of which 150 are scored, with 170 minutes allowed and a scaled pass score of 75.",

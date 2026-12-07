@@ -2,7 +2,7 @@
 
 You build ONE exam's research, fact sheet, bank and spec. Scripts do the wiring; you write no app
 code. The order is fixed: research, then the fact sheet, then (after the fact gate) the questions.
-Questions are written only from approved facts (why: `tools/fastbuild/WORKFLOW.md`).
+Questions are written only from approved facts.
 
 ## You write ONLY these files
 - `tools/next100/<id>/sources.md`
@@ -17,9 +17,8 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
 - Fetch the exam owner's own documents: current outline or blueprint with weights and revision
   date, candidate handbook (questions, time, pass mark), the law, standard or manual it points to.
   Check the owner's news page for a newer outline.
-- **Searches are shared by the whole run** (Dec 7 2026: 23 exams were
-  blocked). Use at most 6 per exam, for the owner's outline, handbook and law; reach the rest by
-  links from those pages.
+- **Searches are shared by the whole run** (Dec 7 2026: 23 exams blocked). At most 6 per exam,
+  for the owner's outline, handbook and law; reach the rest by links from those pages.
 - Every fact in a question traces to a primary source you read. Prep sites, forums and AI answers
   never confirm a fact. Never use official sample, past or commercial questions, even reworded.
 - Skip what changes often or is disputed (fees, fines, indexed amounts, office-holders, pending
@@ -31,11 +30,10 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
   `failed: <why>`.** A bank from guides is worse than no bank.
 - **A test with no right answers is not built** (Dec 6 2026, postal474): a personality,
   situational-judgement or work-style assessment, or a practical-only test. Return
-  `failed: no keyed answers`. A site that blocks automated reading is `failed: blocked: needs
-  <document>`, never a bank from memory (acsmcpt, ascpmla, nzclass4; nicetfa1, codes behind a login).
-- **Same exam under another name.** Before writing anything, check whether the owner's exam for
-  this licence or category is the same paper as an exam Tigertest already has (the same question
-  list, as Italy's patente A and B share one list). If it is, stop and return
+  `failed: no keyed answers`. A site that blocks automated reading or needs a login is
+  `failed: blocked: needs <document>`, never a bank from memory (acsmcpt, nicetfa1).
+- **Same exam under another name.** First check whether the owner's exam is the same paper as one
+  Tigertest already has (Italy's patente A and B share one question list). If it is, return
   `failed: duplicate: <existing id>`. The duplicate script only matches names and searches.
 - **Copies of official documents** (a handbook hosted by a training provider) count only when
   they are the owner's document word for word; record the owner, issue and date beside the URL.
@@ -52,67 +50,67 @@ FACTS = [
 Fields: id, the category's segment, type (number, sequence, role, rule, condition, sign,
 definition), the fact as one plain sentence, and its source tag. Each fact carries at most two
 questions, so `check_facts.py` needs 60% as many facts per category as its pool. Write 75%, so cuts
-need no replacements (Dec 6 2026: three exams fell short). A category
-with a pool of 12 or fewer gets as many facts as its pool (Dec 7 2026, coa: deferred one fact
-short in a pool of 8). Definitions are
-at most 30%: test what people do, not what words mean. Mix the types.
+need no replacements. A category with a pool of 12 or fewer gets as many facts as its pool
+(Dec 7 2026, coa: deferred one short). Definitions are at most 30%: test what people do, not
+what words mean. Mix the types.
 
 **The level test.** Every fact must pass all five, or it is not on the sheet:
 1. **A trained candidate knows it and an untrained adult would get it wrong.** If the sensible,
    safe or compliant answer is the fact ("they must be trained", "as soon as possible", "follow
    workplace policy", "call for help"), it tests nothing. Look for the number, the distance, the
-   time, the order of steps, who does what, which rule fits which case. Shapes cut most
-   (Dec 6 2026, seven exams): arithmetic where
+   time, the order of steps, who does what, which rule fits which case. Shapes cut most: arithmetic where
    the fact gives every number (test the rate, not 5% of 800); a meaning the name gives away
    ("annual" inspection, double block and bleed, test-retest, batch cost); the only sensible
    order (order, goods, invoice); a fact that states its own reason; the compliant or fair
    answer (report to HMRC, disclose the charge). Keep a named term only when its everyday
    meaning would mislead. Lay first aid, school biology and patient-leaflet facts fail too,
    as do a duty the role's title gives away, a list whose every item is a sensible inclusion,
-   and visible damage that takes gear out of service (Dec 7 2026: coa, abo, ncle, nabnha,
-   hazwoper, ncccorigger, ihsile, cpo).
+   visible damage that takes gear out of service, a ban on something
+   plainly unfit (newspaper as a food liner), and the cautious step itself (discard it, change
+   it): test the limit that triggers it (Dec 6 to 7 2026, 17 exams; last fdnys12, nycfood).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an appendix letter, an accreditation date or a document's history.
 3. **It is at the candidate's level, neither above nor below.** A course for workers tests what
    the worker does, not figures for planners, designers or approvers (notice periods,
-   traffic-volume thresholds, approval lead times, equipment specs), nor for makers, installers or the employer (proof
-   tests, build dimensions from a design chapter, labelling, records and notices; Dec 7 2026:
-   cpo, ncccorigger, ihsile, hazwoper, nabnha). A professional or expert
+   traffic-volume thresholds, approval lead times, equipment specs), nor for makers, installers or
+   the employer (proof tests, design dimensions, spacing and siting distances, labelling, records
+   and notices; Dec 7 2026: cpo, ncccorigger, ihsile, fdnys12, nycfood). A professional or expert
    exam tests choices between workable designs under two or more constraints, not recall from
    the tier below (Dec 6 2026, awssap).
    For such an exam set `caseShareMin` to 0.6 or more in `topics.json`. At every level, no fact
-   twice: no worked example of a formula on the sheet, no fact that restates part of another
-   (Dec 7 2026: abo, ncle, arrtmammo, coa, nabnha).
+   twice: no worked example of a formula on the sheet, no fact that restates part of another,
+   its mirror case, or what follows once its limit is passed (Dec 7 2026: abo, fdnys12, nycfood).
 4. **It is the field's settled rule, not one study's result** (one incident story,
-   one article's data table or example figure; Dec 6 to 7 2026: uk2391, ihsile, coa), and no claimed share or percentage, even from a review
-   ("up to 80% of wear", "about half of patients"; Dec 6 2026, fnp, faaamp).
+   one article's data table or example figure; Dec 6 to 7 2026: uk2391, ihsile, coa), and no
+   claimed share or percentage, even from a review ("up to 80% of wear", "about half of
+   patients"; fnp, faaamp).
 5. **It is stable and single-valued.** Facts that change (cloud limits, product defaults) are
    checked against the current official page and dated. Facts that vary by maker, state or
    source are left out or carry the source in the fact ("NHTSA: up to 5 minutes"); the tag field
-   alone does not count. When two official sources disagree, leave it out. Never a universal rule
-   (Dec 6 2026, six exams): a maker's limit, one
-   manual's label, classification or rule of thumb, one contract's specification, or another
-   country's glossary term or authority (Dec 7 2026: a UK body in ncle, HMRC in sgbcp). A
-   threshold, cut-off, age band or time range that standard texts give differently fails unless
-   the fact names its source (Dec 7 2026: coa, abo, ncle, nbefuneral). A figure from an edition
-   over five years old is checked against the owner's current page (coa, nbefuneral). Ask
-   whether a candidate taught from another standard text could dispute it.
+   alone does not count. When two official sources disagree, leave it out, unless one is the
+   manual the exam is set from: then fact and stem name that manual ("S-12 guide: ..."), also
+   where a national code or agency may differ (NFPA 25, USDA; Dec 7 2026: fdnys12, nycfood).
+   Never a universal rule: a maker's limit, one manual's label,
+   classification or rule of thumb, one contract's specification, or another country's
+   glossary term or authority (a UK body in ncle, HMRC in sgbcp). A threshold, cut-off, age band or time range that standard texts give differently fails unless
+   the fact names its source (coa, abo, ncle, nbefuneral). A figure from an edition
+   over five years old is checked against the owner's current page (coa, nbefuneral). Could a
+   candidate taught from another standard text dispute it?
 
 Then read the sheet once with each fact's subject covered: any fact you could guess goes. Run
 `python3 -I tools/fastbuild/check_facts.py tools/next100/<id>` until it passes, and stop.
 The fact gate (a fresh reader) then returns the facts to cut. Write questions only after it passes.
 
-**Topic plan, for every exam** (Dec 6 2026, fnp: every gate passed on a bank with no asthma or UTI
-question). Write `topics.json`
-before researching (`tools/next100/fnp/topics.json` is the model): the topics the outline and
-the job cover, with questions per topic, and `TOPICS` in `facts.py`. When the outline lists tasks
+**Topic plan, for every exam** (Dec 6 2026, fnp: a bank with no asthma question passed every gate).
+Write `topics.json` before researching (model: `tools/next100/fnp/topics.json`): the topics the
+outline and the job cover, with questions per topic, and `TOPICS` in `facts.py`. When the outline lists tasks
 or domains, not subject matter, take the topics from the handbook or standard text it names.
 Every topic gets three or more facts, two of them rules the candidate applies at work, so cuts
-cannot empty it (Dec 7 2026: nabnha; cpo, deferred when a design-figure topic lost all four). A common topic whose first source will not open
+cannot empty it (Dec 7 2026: nabnha; cpo, deferred). A common topic whose first source will not open
 gets another official source, never a silent drop; if none opens, return failed.
 
-**Soft subjects** (Dec 6 to 7 2026: cosmoinstructor, 52 facts cut; coa, deferred twice). Teaching, communication, history taking, patient instructions, hygiene, safety
-duties and room or stock management are mostly common sense or one manual's model. Draft
+**Soft subjects** (Dec 6 to 7 2026: cosmoinstructor, coa, nycfood). Teaching, communication,
+history taking, patient instructions, hygiene, safety duties and room or stock management are mostly common sense or one manual's model. Draft
 these categories first, from the text the exam owner names. Use settled distinctions people mix up
 (reliability or validity) and case rules. If one cannot reach its count, return failed early; never
 fill it from a neighbouring trade.
@@ -120,8 +118,7 @@ fill it from a neighbouring trade.
 **Replacing cut facts**: drop a cut fact rather than replace it while the category still meets the 60% count. A
 replacement is a number, role or case rule from a source already read, never a new definition or
 theory, checked against all five tests. Since Dec 7 2026 the gate's last round drops what still
-fails and goes on; only a category under its count or a
-topic with no fact defers the exam.
+fails and goes on; only a category under its count or a topic with no fact defers the exam.
 
 ## 3. Spec
 Categories from the official outline, per-test counts scaled to 50 (largest remainder), pool 4x.

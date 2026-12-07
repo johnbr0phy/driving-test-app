@@ -21,6 +21,12 @@ These documents set the blueprint, the format and the limits of the assistant's 
 - IJCAHPO, "Core Criteria Handbook", 2019, second edition, PDF, fetched 2026-12-07:
   https://documents.jcahpo.org/documents/Certification/IJCAHPO_Core_Criteria.pdf
   Pearson VUE delivery, unofficial pass or fail at the centre, retest rules, 36-month certification. Its scope of practice and standards of ethics are the source of the ethics facts (tag "IJCAHPO Core Criteria Handbook scope and ethics"): work under an ophthalmologist's supervision, no diagnosis, treatment or prescribing, no injections or invasive procedures, drops and ointments as ordered, report errors at once, confidentiality, competence.
+- IJCAHPO, "Allied Ophthalmic Personnel Scope of Practice" (approved April 2018, published May 2018, the version IJCAHPO still serves), PDF, fetched 2026-12-07:
+  https://documents.jcahpo.org/documents/Scope_of_practice.pdf
+  Read 2026-12-07 after the second fact gate for F262: the scope lets an assistant perform tasks "in accordance with laws and regulations that permit the physician to delegate"; no diagnosis, treatment or prescribing; no injections.
+- IJCAHPO, "Certification Standards of Ethics" (approved April 2018, published May 2018), PDF, fetched 2026-12-07:
+  https://documents.jcahpo.org/documents/Ethics_standards.pdf
+  Read 2026-12-07 for F262: Rule 5a makes departure from federal, state or local rules on ophthalmic scope of practice unprofessional conduct.
 - IJCAHPO, "Criteria for Certification and Recertification", thirty-second edition, PDF, fetched 2026-12-07:
   https://documents.jcahpo.org/documents/certification/criteria_for_certification.pdf
   200 scored questions in 3 hours plus 10 to 25 unscored sample questions; passing score set by a committee with a modified Angoff procedure, not released, not a straight percentage and not a curve; delivered in English.
@@ -122,6 +128,63 @@ Facts are written in our own words from these pages. The tag on each fact in `fa
 - University of Utah, Trobe, "Eye Movement Examination" (Fingertips, NOVEL), fetched 2026-12-07.
   Nystagmus named by its fast phase. Read on the same NOVEL Fingertips site as the pages above.
 
+## Second run (2026-12-07): sources added after the deferral
+
+The first run was deferred with four categories short of facts (History, Microbiology, Patient Services, Equipment). These sources were found and read in the second run; facts F190 onward rest on them. Owner check first: IJCAHPO's COA certification page is live, the COA is offered, and the content areas effective 8/1/2025 are the current outline. The PDFs below were fetched and their text extracted locally.
+
+### History and documentation
+- Moran CORE (University of Utah), Tolman, Fang and Modersitzki, "History Taking", Allied Ophthalmic Training Program, November 2020, PDF, fetched 2026-12-07:
+  https://morancore.utah.edu/wp-content/uploads/2021/03/History_Taking_52301.pdf
+  Chief complaint with the eye named (OD, OS, OU), the parts of the HPI with a worked example, pertinent negatives, question sets for blurred vision, loss of vision, headache, red eye and a diabetic follow-up, ocular history (lasers and injections count as procedures), medications and allergies, social history and smoking.
+- Takusewanya, "How to take a complete eye history", Community Eye Health Journal 2019;32(107), fetched 2026-12-07:
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC7041835
+  Order of the history, past eye history (other eye, old trauma), medication history and adherence, birth and immunisation history for children.
+- DailyMed (National Library of Medicine), tamsulosin hydrochloride capsule label, fetched 2026-12-07:
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb120098-b007-4a33-80b8-b7279c7668ee
+  Alpha-1 blocker for an enlarged prostate; intraoperative floppy iris syndrome in cataract and glaucoma surgery, also after the drug was stopped; no proven benefit from stopping.
+- DailyMed (National Library of Medicine), Plaquenil (hydroxychloroquine sulfate) tablet label, revised 10/2024, fetched 2026-12-07:
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34496b43-05a2-45fb-a769-52b12e099341
+  Baseline eye exam within the first year, central 10 degree field (24 degrees for patients of Asian descent) and SD-OCT, risk factors (5 mg/kg actual body weight a day or more, more than five years, renal impairment, tamoxifen, macular disease).
+
+### Microbiology and surgical assisting
+- CDC, "Clinical Safety: Hand Hygiene for Healthcare Workers" (last reviewed 2026-12-04), fetched 2026-12-07:
+  https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html
+  At least 60% alcohol, when soap and water is used, 15 seconds with soap and about 20 seconds with sanitizer, gloves and hand hygiene, surgical hand antisepsis (2 to 6 minutes, jewellery off, nails cleaned first).
+
+### Equipment maintenance
+- Cordero, "How to look after and care for a slit lamp", Community Eye Health Journal 2010;23(73):37, fetched 2026-12-07:
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC2975120/
+  Bulb handling, low illumination between patients, not moving the lamp with a hot bulb, silica gel under the dust cover, oil applied on a tissue. Procedure only; it has no figures that date.
+
+### Patient services, general medical knowledge and ultrasound
+- Moran CORE (University of Utah), "Ocular Injuries and Emergencies", Allied Ophthalmic Training Program, PDF, fetched 2026-12-07:
+  https://morancore.utah.edu/wp-content/uploads/2021/01/OCULAR_Injuries__Emegencies-sm.pdf
+  Open globe (nothing by mouth, object left in place), hyphema (upright, shield, sickle cell history, pressure and corneal staining), orbital fracture (no nose blowing), chemical burn (irrigation, then pH), orbital cellulitis signs, acute angle closure symptoms, retinal detachment symptoms.
+- Moran CORE (University of Utah), Modersitzki and others, "Purpose of Dilation / B-Scan", Allied Ophthalmic Training Program, May 2020, PDF, fetched 2026-12-07:
+  https://morancore.utah.edu/wp-content/uploads/2020/06/Purpose-of-Dilation-and-B-Scan.pdf
+  How phenylephrine and the anticholinergic drops dilate, cycloplegic refraction in children, retinopathy of prematurity, when a B-scan is used, how it is done through the lids, its contraindications.
+
+### Moran CORE Ophthalmic Technician Curriculum (University of Utah, 2025 handouts)
+Index page https://morancore.utah.edu/ophthalmic-technician-curriculum/ , all PDFs fetched 2026-12-07 (tag "Moran technician curriculum 2025"):
+- "Visual Acuity": https://morancore.utah.edu/wp-content/uploads/2025/09/Visual-Acuity.pdf
+  Minus notation, light perception with projection, near card distance, single-letter testing in amblyopia, cc and sc, pinhole and monocular diplopia, add too strong.
+- "Goldmann Tonometry": https://morancore.utah.edu/wp-content/uploads/2025/11/Goldmann-Tonometry.pdf
+  Astigmatism over 3 D and the red mark, breath holding, repeated applanation, soft lenses and fluorescein.
+- "Lensometry": https://morancore.utah.edu/wp-content/uploads/2025/11/Lensometry.pdf
+  Eyepiece focusing, prism base direction, bifocal add, trifocal segment, progressive lens engravings, high plus lenses, three-digit axis.
+- "Angle Assessment": https://morancore.utah.edu/wp-content/uploads/2025/11/AngleAssessment.pdf
+  Penlight shadow test and the Van Herick slit lamp estimate before dilation.
+- "Ishihara Color Vision Testing": https://morancore.utah.edu/wp-content/uploads/2025/11/Color-Vision.pdf
+- "Stereo Acuity Testing": https://morancore.utah.edu/wp-content/uploads/2025/11/Stereo.pdf
+- "Pupil Assessment": https://morancore.utah.edu/wp-content/uploads/2025/11/PupilSection.pdf
+- "Administering Eye Drops and Ointments": https://morancore.utah.edu/wp-content/uploads/2025/11/Administering-Drops.pdf
+  Read; no fact taken, because its figures (discard dates, order of drops) are that clinic's policy.
+
+### Keratometry and biometry
+- Adewola and Blaikie, biometry practical guide, Community Eye Health Journal 2025;38(127):4-6, PDF, fetched 2026-12-07:
+  https://cehjournal.org/articles/876/files/68f1ff422435a.pdf
+  Keratometry before drops or tonometry, contact lenses out for 2 weeks or more, three readings averaged, repeat over 1.5 D between eyes, fixation on the probe light, axial lengths under 22 mm or over 25 mm.
+
 ## What could not be confirmed
 
 - The passing score. IJCAHPO does not release it and says it is not a straight percentage. The 70% in `spec.json` is a Tigertest practice mark, and the landing page says so.
@@ -133,7 +196,9 @@ Facts are written in our own words from these pages. The tag on each fact in `fa
 - HIPAA: the HHS pages returned an error, so no fact rests on HIPAA; the ethics facts come from the IJCAHPO handbook.
 - Blocked or unreadable: StatPearls (NCBI Bookshelf and statpearls.com), AAO EyeNet, HHS HIPAA pages.
 
-- After the fact gate (2026-12-07) four categories are short of facts and no further source could be read, because the run's web search allowance was used up: History and Documentation has 7 facts and needs 12, Microbiology 2 of 3, Patient Services 9 of 10, Equipment 2 of 3. The next run needs official sources for medication and symptom history, hand hygiene or another infection-control rule, one patient-services rule and one equipment-care rule.
+- After the first fact gate (2026-12-07) four categories were short of facts. The second run filled them from the sources under "Second run" above: History and Documentation 23 facts (needs 12), Microbiology 6 (3), Patient Services 14 (10), Equipment 7 (3).
+- Second run: the B-scan, colour plate and stereo gaps noted above are now covered by the Moran modules. Still no source read for fundus photography, posterior segment OCT, pachymetry, glare testing, the potential acuity meter, vital signs, CPR or HIPAA, so the bank has no facts on them.
+- Facts that carry a figure which standard texts give differently name their source in the fact itself (CDC, the drug label, the CEHJ guide, the Moran curriculum).
 
 ## What was left out
 
@@ -142,3 +207,4 @@ Facts are written in our own words from these pages. The tag on each fact in `fa
 - Skills IJCAHPO lists only for COT or COMT: retinoscopy, manual keratometry technique, advanced motility measurement.
 - Values that the sources read give differently: how long tropicamide and atropine last, the finger-counting distance, which disinfectant a clinic uses for tonometer tips (the one disinfection fact names CDC), and the reliability cut-offs for automated perimetry.
 - Maker-specific settings and menus for any instrument.
+- Second run: one clinic's policies in the Moran handouts (discard dates for opened drops, the order of drops, monthly tonometer calibration, the 20/30 pinhole cut-off), the injury statistics in the Moran emergencies module, and the IOL formula and audit figures in the 2025 biometry guide, which are for surgeons.

@@ -1,5 +1,5 @@
 # Deferred 2026-12-07
 
-Reason: the fact gate failed in round 1. check_facts still reports HIS with 7 facts (needs 12), MIC with 2 (needs 3), PSE with 9 (needs 10) and EQP with 2 (needs 3). The run's web search budget was used up, so no new official source could be read, and facts are never written from memory. All 39 cut facts were removed. The cached source texts (CMS 1997 guidelines, Iowa Optics Review) gave only 3 sound HIS facts and 1 GMK fact. Many cut facts were common sense, source-dependent without a named source, or billing-level figures an assistant does not use.
+Reason: the fact gate failed in round 2. The ETH segment has 4 facts and needs at least 5 for a pool of 8. Fact F262 still fails: an untrained adult would say a certificate cannot permit a task that state law forbids, and the sentence gives its own reason. It also partly restates F139 (assistants carry out delegated tasks under an ophthalmologist), which test 3 bars.
 
-Next run, first: with search available, find official sources for the history (HIS), microscopy and instruments (MIC), pupil and special exams (PSE) and equipment (EQP) segments, record them dated in sources.md, and write enough facts that name their source and are not common sense. Then re-run check_facts.
+Next run, first: replace or rewrite F262 with an ETH fact that is not common sense and does not restate F139, then add at least one more ETH fact so the segment has 5 or more. Re-run the fact gate before writing any questions.

@@ -4,16 +4,16 @@
   {
    "name": "chief complaint and history of present illness",
    "group": 1,
-   "target": 7,
-   "min": 5,
+   "target": 6,
+   "min": 4,
    "max": 8
   },
   {
    "name": "review of systems and past, family and social history",
    "group": 1,
-   "target": 8,
-   "min": 6,
-   "max": 10
+   "target": 4,
+   "min": 2,
+   "max": 6
   },
   {
    "name": "ocular history and record entries",
@@ -123,9 +123,9 @@
   {
    "name": "tear and supplemental tests",
    "group": 1,
-   "target": 4,
+   "target": 3,
    "min": 2,
-   "max": 6
+   "max": 4
   },
   {
    "name": "infection control",
@@ -151,9 +151,9 @@
   {
    "name": "sterilization and laser safety",
    "group": 1,
-   "target": 4,
+   "target": 3,
    "min": 2,
-   "max": 6
+   "max": 4
   },
   {
    "name": "eye emergencies and first aid",
@@ -200,22 +200,22 @@
   {
    "name": "eye anatomy and the light path",
    "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "cranial nerves and pupil pathways",
+   "group": 1,
    "target": 5,
    "min": 3,
    "max": 7
   },
   {
-   "name": "cranial nerves and pupil pathways",
-   "group": 1,
-   "target": 6,
-   "min": 4,
-   "max": 8
-  },
-  {
    "name": "refractive errors and amblyopia",
    "group": 1,
-   "target": 5,
-   "min": 3,
+   "target": 4,
+   "min": 2,
    "max": 6
   },
   {
@@ -255,6 +255,34 @@
   },
   {
    "name": "extraocular muscles and gaze",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "medication and allergy history",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "surgical hand antisepsis",
+   "group": 1,
+   "target": 1,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "colour vision testing",
+   "group": 1,
+   "target": 1,
+   "min": 1,
+   "max": 2
+  },
+  {
+   "name": "eye disease and injury",
    "group": 1,
    "target": 3,
    "min": 1,

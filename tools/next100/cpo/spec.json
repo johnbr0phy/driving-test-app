@@ -1,0 +1,256 @@
+{
+  "id": "cpo",
+  "stateCode": "CPO",
+  "idBase": "auto",
+  "slug": "/cpo-pool-operator",
+  "landingPath": "/cpo-pool-operator-practice-test",
+  "bankFile": "data/cpo-pool-operator-questions.json",
+  "sourcesDir": "tools/next100/cpo",
+  "name": "CPO Pool Operator Practice Test",
+  "shortName": "CPO Pool Operator",
+  "examLabel": "CPO exam",
+  "fullName": "PHTA Certified Pool & Spa Operator (CPO) certification exam",
+  "questionIdPrefix": "CPO-",
+  "icon": "lifebuoy",
+  "passPct": 75,
+  "blueprintComment": "PHTA Certified Pool & Spa Operator (CPO) page and course listing (phta.org, read 2026-12-07): a 16-hour course (two classroom days, or the online part plus one class day) that ends in the CPO exam; certification lasts 5 years. PHTA publishes eight learning objectives and a 'what you'll learn' list but no exam blueprint or weights, and the pages read do not state the pass mark. The six categories and their weights are Tigertest's own spread over PHTA's objectives and the essential operator-course topics in the CDC Model Aquatic Health Code, 5th edition (6.1.2: water disinfection, water chemistry, mechanical systems, health and safety, operations): Disinfection 10, Water Balance & Testing 9, Circulation & Filtration 9, Contamination Response & Illness 7, Facility Safety 9, Operations, Records & Spas 6 of 50. 75% is Tigertest's study line: it is the pass mark PHTA's Certification Policy Handbook (updated 2024-03-07) gives for its other certification exams (CMS, CST, CSP, CHTT, CBP).",
+  "categories": [
+    {
+      "key": "cpoDisinfection",
+      "label": "Disinfection",
+      "perTest": 10,
+      "segment": "DIS"
+    },
+    {
+      "key": "cpoBalance",
+      "label": "Water Balance & Testing",
+      "perTest": 9,
+      "segment": "BAL"
+    },
+    {
+      "key": "cpoCirculation",
+      "label": "Circulation & Filtration",
+      "perTest": 9,
+      "segment": "CIR"
+    },
+    {
+      "key": "cpoContamination",
+      "label": "Contamination Response & Illness",
+      "perTest": 7,
+      "segment": "RWI"
+    },
+    {
+      "key": "cpoSafety",
+      "label": "Facility Safety",
+      "perTest": 9,
+      "segment": "SAF"
+    },
+    {
+      "key": "cpoOperations",
+      "label": "Operations, Records & Spas",
+      "perTest": 6,
+      "segment": "OPS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Disinfection",
+      "categories": [
+        "cpoDisinfection"
+      ]
+    },
+    {
+      "name": "Water Balance & Testing",
+      "categories": [
+        "cpoBalance"
+      ]
+    },
+    {
+      "name": "Circulation & Filtration",
+      "categories": [
+        "cpoCirculation"
+      ]
+    },
+    {
+      "name": "Facility Safety",
+      "categories": [
+        "cpoSafety"
+      ]
+    },
+    {
+      "name": "Contamination, Operations & Spas",
+      "categories": [
+        "cpoContamination",
+        "cpoOperations"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CPO progress and track every question you miss",
+    "trainingSub": "Five sets that follow what a pool operator course covers: disinfection, water balance and testing, circulation and filtration, facility safety, then contamination response, records and spas. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across all six topics, 75% study line",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Disinfection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your CPO class."
+    ],
+    "sourceLine": "Based on PHTA's CPO learning objectives, the CDC Model Aquatic Health Code (5th edition), CDC fecal incident guidance and CPSC's Virginia Graeme Baker Act guidance. Original questions; your state or local pool code may set different figures."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 192,
+    "saturation": 90,
+    "lightness": 20,
+    "comment": "CPO pool operator theme (US): deep pool-water blue"
+  },
+  "mascot": "lifeguard",
+  "catalog": {
+    "blurb": "Practice for the PHTA Certified Pool & Spa Operator (CPO) exam: chlorine, bromine and cyanuric acid, pH and water balance, test kits, turnover and filters, fecal incident response, drain entrapment and the Virginia Graeme Baker Act, chemical safety, records and spas, with figures from the CDC Model Aquatic Health Code.",
+    "org": "Pool & Hot Tub Alliance (PHTA) · Certified Pool & Spa Operator",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "cpo certification certified pool operator certified pool and spa operator pool operator certification cpo exam cpo test cpo class phta cpo nspf cpo pool operator license pool operator course pool spa operator handbook aquatic facility operator commercial pool operator pool tech certification",
+    "searchCases": [
+      [
+        "cpo certification",
+        "US"
+      ],
+      [
+        "certified pool operator",
+        "US"
+      ],
+      [
+        "pool operator",
+        "US"
+      ]
+    ],
+    "related": [
+      "lifeguard",
+      "waterop",
+      "foodmgr"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice questions for the PHTA Certified Pool & Spa Operator exam: disinfection, water balance, filtration, contamination response and pool safety."
+  },
+  "teacherLed": "a pool operator certification course",
+  "facts": {
+    "answer": "The Certified Pool & Spa Operator (CPO) certification is run by the Pool & Hot Tub Alliance (PHTA). You take a 16-hour course, either two classroom days or an online part plus one class day, and then pass the CPO exam. No industry experience is required, and the certification is valid for 5 years.",
+    "rows": [
+      {
+        "label": "Course",
+        "value": "16 hours: two classroom days, or online plus one class day"
+      },
+      {
+        "label": "Experience needed",
+        "value": "None; complete the course and pass the exam"
+      },
+      {
+        "label": "Valid for",
+        "value": "5 years"
+      }
+    ],
+    "basedOn": "PHTA's Certified Pool & Spa Operator page, course listing and Certification Policy Handbook, checked December 2026",
+    "source": {
+      "name": "PHTA: Certified Pool & Spa Operator (CPO)",
+      "url": "https://www.phta.org/education-certification/certification/phta-certified-pool-service-professional-pathway/certified-pool-spa-operator-cpo/"
+    }
+  },
+  "landing": {
+    "title": "Free CPO Practice Test 2026 - Certified Pool Operator Exam Prep",
+    "metaDescription": "CPO practice test: 200 original questions on chlorine, water balance, filtration, fecal incident response and pool safety. Start free, no account needed.",
+    "description": "Practice for the PHTA Certified Pool & Spa Operator (CPO) exam: 200 original questions on disinfection, cyanuric acid, pH and water balance, test kits, turnover and filters, contamination response, drain entrapment, chemical safety, records and spas. Four 50-question tests and five training sets, with an explanation on every question and figures taken from the CDC Model Aquatic Health Code.",
+    "keywords": "CPO practice test, certified pool operator practice test, CPO exam questions, pool operator certification test, CPO certification 2026, PHTA CPO exam prep, pool and spa operator practice questions",
+    "currency": "USD",
+    "subtitle": "200 pool operator questions on water chemistry, filtration and safety. Free to start, no account needed.",
+    "featureList": [
+      "200 CPO pool operator practice questions",
+      "4 practice tests of 50 questions",
+      "5 training sets by topic",
+      "Figures from the CDC Model Aquatic Health Code, named in each answer",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Disinfection to Contamination, Operations & Spas. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix all six topics, with a 75% study line and an explanation of the right answer on every question.",
+    "blueprintHeading": "What the CPO Course Covers",
+    "blueprintIntro": "PHTA lists what a CPO student learns but does not publish how many exam questions come from each topic. The split below is Tigertest's own, built on PHTA's learning objectives and on the topics the CDC Model Aquatic Health Code requires every pool operator course to teach. Each practice test keeps this split in 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Disinfection",
+        "weight": "10 of 50"
+      },
+      {
+        "name": "Water Balance & Testing",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Circulation & Filtration",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Contamination Response & Illness",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Facility Safety",
+        "weight": "9 of 50"
+      },
+      {
+        "name": "Operations, Records & Spas",
+        "weight": "6 of 50"
+      }
+    ],
+    "studyHeading": "How to Prepare for the CPO Exam",
+    "studyTips": [
+      {
+        "title": "Learn the numbers with their source",
+        "body": "Minimum chlorine, pH range, cyanuric acid limits and turnover times differ between state codes. The questions here name the Model Aquatic Health Code or CDC when a figure comes from them. Learn those, then check what your own state or county requires."
+      },
+      {
+        "title": "Know which incident gets which response",
+        "body": "Formed stool, diarrhea, vomit and blood each have their own procedure. Be clear on which one needs 2 ppm for 25 minutes and which needs hyperchlorination for many hours, and what cyanuric acid changes."
+      },
+      {
+        "title": "Practice the calculations",
+        "body": "Pool volume, turnover time, filter area and chemical dose come up in every operator course. Know that a cubic foot holds 7.48 gallons and that turnover is volume divided by flow rate, and work a few by hand."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and retrain your weakest set before you sit the next one."
+      }
+    ],
+    "faqHeading": "CPO Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is CPO certification?",
+        "a": "CPO stands for Certified Pool & Spa Operator, a certification run by the Pool & Hot Tub Alliance (PHTA). It shows that you have completed PHTA's operator course and passed its exam. Many state and local health codes require a certified operator for public pools and spas, so check what your own jurisdiction accepts."
+      },
+      {
+        "q": "How do I get CPO certified?",
+        "a": "PHTA requires no industry experience. You complete the 16-hour CPO course with a certified instructor, either as two classroom days or as an online part followed by one class day, and pass the CPO exam at the end. PHTA's site has a class finder."
+      },
+      {
+        "q": "How long does CPO certification last?",
+        "a": "PHTA says the CPO certification is valid for 5 years. PHTA's other certifications run for 3 years, so the CPO is the exception. You recertify through PHTA before it runs out."
+      },
+      {
+        "q": "What does the CPO course cover?",
+        "a": "PHTA lists preventing drowning, recreational water illness, suction entrapment, electrocution and chemical hazards, regulatory guidelines, disinfection and water balance, troubleshooting, chemical testing and record keeping, chemical feed, and automation. The course is taught from PHTA's Pool & Spa Operator Handbook and local codes."
+      },
+      {
+        "q": "Are these the real CPO exam questions?",
+        "a": "No. Every question here is written by Tigertest from public sources: PHTA's learning objectives, the CDC Model Aquatic Health Code, CDC's fecal incident guidance and CPSC's Virginia Graeme Baker Act guidance. Tigertest is not affiliated with PHTA. Your state code and the PHTA handbook may give different figures for some limits, so the questions name their source."
+      },
+      {
+        "q": "Why do some answers say MAHC?",
+        "a": "MAHC is the Model Aquatic Health Code, CDC's free model code for public pools and spas. States and counties write their own pool rules, so limits such as minimum chlorine or maximum cyanuric acid differ from place to place. Where a figure comes from the MAHC, the question says so."
+      }
+    ],
+    "ctaHeading": "Ready for Your CPO Class?",
+    "ctaText": "Start for free. No account required. 200 questions across all six topics.",
+    "teachClass": "a pool operator class",
+    "teachWhat": "course topics"
+  }
+}

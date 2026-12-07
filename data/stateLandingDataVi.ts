@@ -9,7 +9,7 @@ import { StateLandingInfo } from "./stateLandingData";
 export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   AZ: {
     retakeWaitTime: "Ngày làm việc kế tiếp",
-    retakeInfo: "",
+    retakeInfo: "Thanh thiếu niên có ba lần thi để đậu trong vòng 12 tháng.",
     handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
@@ -34,6 +34,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   GA: {
+    passRule: "Bài thi gồm hai phần, Biển báo và Luật giao thông, mỗi phần 20 câu. Bạn phải trả lời đúng 15 trong 20 câu ở mỗi phần.",
     retakeWaitTime: "1 ngày",
     retakeInfo: "Bạn phải chờ ít nhất một ngày để thi lại, và ít nhất 7 ngày sau lần rớt thứ hai trở đi. Bạn trả lệ phí mỗi lần thi.",
     handbookUrl: "https://dds.georgia.gov/drivers-manual",
@@ -43,7 +44,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
       "Tài xế dưới 18 tuổi không được chở quá 3 hành khách dưới 21 tuổi không phải là người thân trong 6 tháng đầu."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
-    onlineTestInfo: ""
+    onlineTestInfo: "Bài thi kiến thức được tổ chức không cần hẹn trước tại mọi Trung tâm Dịch vụ Khách hàng của DDS."
   },
   MA: {
     retakeWaitTime: "1 ngày",
@@ -60,7 +61,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   MD: {
     retakeWaitTime: "7 ngày",
     retakeInfo: "Nếu rớt bài thi kiến thức của Maryland, bạn có thể thi lại vào ngày hôm sau.",
-    handbookUrl: "https://mva.maryland.gov/pages/driver-manuals.aspx",
+    handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
       "Maryland yêu cầu 60 giờ lái xe có giám sát (10 giờ vào ban đêm) trước khi tham gia bài thi thực hành lái xe."
@@ -70,8 +71,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   },
   MN: {
     retakeWaitTime: "1 ngày",
-    retakeInfo: "",
-    handbookUrl: "https://dps.mn.gov/divisions/dvs/forms-documents/Pages/drivers-manual.aspx",
+    retakeInfo: "Bạn được thi viết một lần mỗi ngày. Sau hai lần rớt liên tiếp, lần thi thứ ba và mỗi lần sau đó phải trả lệ phí $10.",
+    handbookUrl: "https://dps.mn.gov/divisions/dvs/license-and-id/class-d-regular-dl/class-d-dl-forms-documents-and-manuals",
     handbookName: "Minnesota Driver's Manual",
     notableRules: [
       "Minnesota cấm mọi hình thức sử dụng điện thoại di động (cầm tay và rảnh tay) đối với tài xế dưới 18 tuổi.",
@@ -79,12 +80,12 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
       "Minnesota yêu cầu người có giấy phép tập lái giữ giấy phép ít nhất 6 tháng và hoàn thành 40 giờ lái xe có giám sát."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
-    onlineTestInfo: "Có. Minnesota cho phép các đơn vị giám sát bên thứ ba được phê duyệt tổ chức bài thi kiến thức Hạng D trực tuyến. Bạn cũng có thể thi tại trạm thi của DVS."
+    onlineTestInfo: "Một phần. Các đơn vị giám thị bên thứ ba được phê duyệt tổ chức bài thi kiến thức hạng D tại địa điểm của họ, và các trạm thi của DVS cũng vậy. Bài thi không làm tại nhà."
   },
   OR: {
     retakeWaitTime: "1 ngày",
     retakeInfo: "Bạn có thể thi kiến thức trực tuyến hai lần trong bất kỳ khoảng thời gian 24 giờ nào. Sau bốn lần thi trực tuyến, bạn phải thi tại văn phòng DMV.",
-    handbookUrl: "https://www.oregon.gov/odot/dmv/pages/driverid/manual.aspx",
+    handbookUrl: "https://www.oregon.gov/odot/DMV/pages/form/manuals.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
       "Người có giấy phép tập lái phải ghi nhận 50 giờ lái xe có giám sát (10 giờ vào ban đêm) và giữ giấy phép ít nhất 6 tháng.",
@@ -96,7 +97,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   PA: {
     retakeWaitTime: "1 ngày",
     retakeInfo: "Nếu rớt bài thi kiến thức của Pennsylvania, bạn có thể thi lại vào ngày làm việc tiếp theo.",
-    handbookUrl: "https://www.dot.state.pa.us/Public/DVSPubsForms/BDL/BDL%20Manuals/Manuals/PA%20Drivers%20Manual%20By%20Chapter/English/PUB%2095.pdf",
+    handbookUrl: "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual",
     handbookName: "Pennsylvania Driver's Manual",
     notableRules: [
       "Người có giấy phép tập lái phải ghi nhận 65 giờ lái xe có giám sát (10 giờ vào ban đêm, 5 giờ trong thời tiết xấu).",
@@ -109,7 +110,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     passRule: "Bài thi có hai phần: bạn phải trả lời đúng cả 10 câu hỏi về biển báo, sau đó đúng 24 trong 30 câu hỏi kiến thức chung.",
     retakeWaitTime: "15 ngày",
     retakeInfo: "Nếu dưới 18 tuổi, bạn phải chờ đủ 15 ngày để thi lại. Nếu từ 18 tuổi trở lên, bạn có thể thi một lần mỗi ngày. Sau ba lần rớt, bạn phải hoàn thành phần lý thuyết của một khóa đào tạo lái xe.",
-    handbookUrl: "https://www.dmv.virginia.gov/drivers/manuals.asp",
+    handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
       "Virginia yêu cầu người có giấy phép tập lái giữ giấy phép ít nhất 9 tháng trước khi tham gia bài thi thực hành lái xe.",
@@ -122,7 +123,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   WA: {
     retakeWaitTime: "1 ngày",
     retakeInfo: "Nếu không đậu, có thể có thời gian chờ trước khi bạn được thi lại. Hãy hỏi địa điểm thi của bạn.",
-    handbookUrl: "https://www.dol.wa.gov/driver-licenses-permits-ids/drivers-guide",
+    handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington yêu cầu bằng lái trung cấp (Intermediate Driver License, IDL) cho tất cả tài xế mới dưới 18 tuổi, với các hạn chế về hành khách và lái xe ban đêm.",

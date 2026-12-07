@@ -22,6 +22,7 @@ import { VI_STATE_CODES } from "@/data/viStates";
 import { isZhState } from "@/data/zhStates";
 import { isKoState } from "@/data/koStates";
 import { SITE_URL } from "@/lib/siteUrl";
+import { DmvStateLandingFacts, dmvStateDescription, dmvStateHeroText } from "@/components/dmv/DmvStateLandingFacts";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
@@ -59,7 +60,7 @@ export async function generateMetadata({
   }
 
   const title = `Thi Thử DMV ${state.name} 2026 - Miễn Phí | Tigertest`;
-  const description = `Đậu bài thi viết lấy bằng lái xe ở ${state.name} ngay lần đầu. ${state.writtenTestQuestions} câu hỏi trong bài thi thật; luyện với 200 câu hỏi tiếng Việt miễn phí dựa trên cẩm nang lái xe của ${state.name}. Bắt đầu luyện thi ngay.`;
+  const description = dmvStateDescription("vi", state);
   const canonicalUrl = `${siteUrl}/vi/${state.slug}-thi-thu-dmv`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
   const esUrl = `${siteUrl}/es/${state.slug}-examen-practica-dmv`;
@@ -282,9 +283,7 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
             Thi Thử DMV {state.name} Miễn Phí 2026
           </h1>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
-            Đậu bài thi viết của {state.dmvName} {state.name} ngay lần thi đầu
-            tiên. Luyện với 200 câu hỏi tiếng Việt dành riêng cho {state.name},
-            dựa trên cẩm nang lái xe chính thức.
+            {dmvStateHeroText("vi", state, landingInfo)}
           </p>
           <Button asChild
               size="lg"
@@ -359,136 +358,8 @@ export default async function VietnameseStateDMVPage({ params }: PageProps) {
           </Card>
         </div>
 
-        {/* State-Specific Content Section */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              Bài Thi Viết Của {state.dmvName} {state.name}: Những Điều Cần Biết
-            </h2>
-
-            <div className="space-y-6">
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Hình Thức Bài Thi
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  Bài thi viết của {state.dmvName} {state.name} gồm{" "}
-                  <strong>
-                    {state.writtenTestQuestions} câu hỏi trắc nghiệm
-                  </strong>{" "}
-                  về luật giao thông, biển báo, cách lái xe an toàn và các quy
-                  định riêng của {state.name}. Bạn phải đạt ít nhất{" "}
-                  <strong>
-                    {state.passingScore}% ({rawPassing} câu đúng)
-                  </strong>{" "}
-                  để đậu.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Tuổi Tối Thiểu Và Điều Kiện
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  Bạn phải từ <strong>{permitAgeText(state.minPermitAge, "vi")}</strong> trở lên để
-                  xin giấy phép tập lái ở {state.name}. Bạn cần đậu bài thi
-                  viết và bài kiểm tra thị lực trước khi được cấp giấy phép.
-                </p>
-              </div>
-
-              {landingInfo.retakeInfo && (
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Nếu Bạn Rớt
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
-              </div>
-              )}
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Quy Định Riêng Của {state.name}
-                </h3>
-                <ul className="space-y-2">
-                  {landingInfo.notableRules.map((rule, index) => (
-                    <li key={index} className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                      <span className="text-gray-600 dark:text-gray-300">{rule}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  Cẩm Nang Lái Xe Chính Thức
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 mb-3">
-                  Học <strong>{landingInfo.handbookName}</strong> để chuẩn bị
-                  cho bài thi viết. Các câu hỏi luyện thi của Tigertest đều dựa
-                  trên nội dung cẩm nang này.
-                </p>
-                <a
-                  href={landingInfo.handbookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-brand-dark hover:text-brand-darker font-medium"
-                >
-                  <BookOpen className="h-4 w-4" />
-                  Tải {landingInfo.handbookName}
-                  <ExternalLink className="h-3 w-3" />
-                </a>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-
-        {/* What's Included */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              Bài Thi Thử {state.name} Của Chúng Tôi Có Gì
-            </h2>
-            <ul className="space-y-4">
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>200 câu hỏi luyện thi</strong> bao quát mọi chủ đề
-                  trong bài thi viết của {state.dmvName}, kể cả luật riêng của{" "}
-                  {state.name}
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>4 bài thi thử đầy đủ</strong>, mỗi bài 50 câu, mô
-                  phỏng trải nghiệm thi thật tại {state.dmvName}
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Chế độ ôn luyện</strong> với phản hồi ngay lập tức và
-                  giải thích chi tiết cho từng đáp án
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Theo dõi tiến độ</strong> để biết chủ đề nào bạn đã nắm
-                  vững và chủ đề nào còn thiếu
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>Dùng tốt trên điện thoại</strong>: học trên giường,
-                  trên ghế sofa hay bất cứ đâu
-                </span>
-              </li>
-            </ul>
-          </CardContent>
-        </Card>
+        {/* The real test at a glance and what the practice holds for this state (shared by es, vi, ko, zh). */}
+        <DmvStateLandingFacts lang="vi" state={state} landingInfo={landingInfo} />
 
         {/* CTA Banner */}
         <div className="text-center bg-gradient-to-br from-brand to-brand-hover rounded-2xl p-8 md:p-12 mb-12">

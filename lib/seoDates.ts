@@ -2,8 +2,8 @@
 // when it changes on every request, so these are bumped by hand (ISO date)
 // whenever the content of that page family actually changes.
 export const STATE_PAGES_PUBLISHED_AT = "2026-03-13";
-export const STATE_PAGES_UPDATED_AT = "2026-12-07"; // facts table with the official manual as source, the state's own question topics and counts in place of generic feature bullets; the "thousands passed first try" line, pass-probability wording, repeated testimonials, comparative state claims and HowTo schema removed; before that the other 48 states lead with "<State> Permit Practice Test" (title and H1), the phrase Search Console shows people use, and the description gives the real test size instead of calling it the number of practice questions; before that CA, NY and GA titles, H1s and FAQs in the words people search ("ca permit test", "ny permit practice test", "dds practice test"); before that exact pass counts (CA 38/46, MD 22/25, MT 27/33, IN 28/34) and permit ages that read naturally; before that zh hreflang added to the state pages and the by-state index
-export const DMV_LANGUAGE_PAGES_UPDATED_AT = "2026-11-01"; // exact pass counts and permit ages in each language
+export const STATE_PAGES_UPDATED_AT = "2026-12-07"; // second source check of all 51 states: Iowa 25 questions, West Virginia 19 of 25, New Mexico 70%, permit age 15 in Kentucky, Wisconsin and Oklahoma, two-part pass rules for Georgia, Indiana, New York and Wisconsin, 31 retake and online lines from official pages, 37 manual links replaced; before that facts table with the official manual as source, the state's own question topics and counts in place of generic feature bullets; the "thousands passed first try" line, pass-probability wording, repeated testimonials, comparative state claims and HowTo schema removed; before that the other 48 states lead with "<State> Permit Practice Test" (title and H1), the phrase Search Console shows people use, and the description gives the real test size instead of calling it the number of practice questions; before that CA, NY and GA titles, H1s and FAQs in the words people search ("ca permit test", "ny permit practice test", "dds practice test"); before that exact pass counts (CA 38/46, MD 22/25, MT 27/33, IN 28/34) and permit ages that read naturally; before that zh hreflang added to the state pages and the by-state index
+export const DMV_LANGUAGE_PAGES_UPDATED_AT = "2026-12-07"; // facts table, the state's own question counts and topics, and a hero with real numbers in place of "pass first time" and "200 state-specific questions"; before that exact pass counts and permit ages in each language
 // Added NCCCO Mobile Crane Core on 2026-11-17.
 // Added Google Cloud Generative AI Leader, November 29, 2026.
 // Added KCSA, November 29, 2026.
@@ -12,7 +12,7 @@ export const HUB_PAGES_UPDATED_AT = "2026-12-06"; // 2391 Inspection and Testing
 export const QUIZZES_PAGES_UPDATED_AT = "2026-10-22"; // /quizzes library and /create
 
 // State landings of real estate and insurance (lib/stateLandings.ts).
-export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-07"; // FAQ leads with the real exam (vendor, questions, pass mark, retakes) from each state's official facts; before that added short state practice tests
+export const STATE_EXAM_LANDINGS_UPDATED_AT = "2026-12-07"; // California and New Jersey real estate now carry official exam facts and the FAQ reads more of each state's fact rows; FAQ leads with the real exam (vendor, questions, pass mark, retakes) from each state's official facts; before that added short state practice tests
 // Topic and most-missed question pages (lib/topicPages.ts).
 export const TOPIC_PAGES_UPDATED_AT = "2026-11-14"; // CCRN (Adult) added; v2 exams (ASVAB subtests and AFQT, TEAS, HESI, GED, SAT, ACT, NCLEX, EMT) added; CDL endorsement titles; first published 2026-11-10
 

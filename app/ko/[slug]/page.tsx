@@ -21,6 +21,7 @@ import { KO_STATE_CODES } from "@/data/koStates";
 import { isZhState } from "@/data/zhStates";
 import { isViState } from "@/data/viStates";
 import { SITE_URL } from "@/lib/siteUrl";
+import { DmvStateLandingFacts, dmvStateDescription, dmvStateHeroText } from "@/components/dmv/DmvStateLandingFacts";
 import { examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
@@ -58,7 +59,7 @@ export async function generateMetadata({
   }
 
   const title = `${state.name} DMV 필기시험 연습문제 2026 - 무료 | Tigertest`;
-  const description = `${state.name} 운전면허 필기시험을 한 번에 합격하세요. 실제 시험은 ${state.writtenTestQuestions}문제이며, ${state.name} 운전자 교본을 바탕으로 만든 무료 연습문제 200개로 대비할 수 있습니다. 지금 바로 연습을 시작하세요.`;
+  const description = dmvStateDescription("ko", state);
   const canonicalUrl = `${siteUrl}/ko/${state.slug}-dmv-pilgi-siheom`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
   const esUrl = `${siteUrl}/es/${state.slug}-examen-practica-dmv`;
@@ -274,9 +275,7 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
             {state.name} DMV 필기시험 무료 연습문제 2026
           </h1>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
-            {state.name} {state.dmvName} 필기시험을 한 번에 합격하세요. 공식
-            운전자 교본을 바탕으로 만든 {state.name} 맞춤 연습문제 200개로
-            대비할 수 있습니다.
+            {dmvStateHeroText("ko", state, landingInfo)}
           </p>
           <Button asChild
               size="lg"
@@ -331,145 +330,8 @@ export default async function KoreanStateDMVPage({ params }: PageProps) {
           </Card>
         </div>
 
-        {/* State-Specific Content Section */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              {state.name} {state.dmvName} 필기시험, 꼭 알아야 할 것들
-            </h2>
-
-            <div className="space-y-6">
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  시험 형식
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  {state.name} {state.dmvName}의 필기시험은{" "}
-                  <strong>{state.writtenTestQuestions}개의 객관식 문제</strong>로
-                  구성되며, 교통법규와 도로 표지판, 안전 운전 요령, {state.name}{" "}
-                  고유의 규정을 다룹니다. 합격하려면{" "}
-                  <strong>
-                    {state.passingScore}%({rawPassing}문제 정답)
-                  </strong>{" "}
-                  이상을 받아야 합니다.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  최소 연령 및 응시 자격
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">
-                  {state.name}에서 임시 면허를 신청하려면 만{" "}
-                  <strong>{permitAgeText(state.minPermitAge, "ko")}</strong> 이상이어야 합니다.
-                  면허가 발급되기 전에 필기시험과 시력 검사를 모두 통과해야
-                  합니다.
-                </p>
-              </div>
-
-              {landingInfo.retakeInfo && (
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  불합격했을 때
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300">{landingInfo.retakeInfo}</p>
-              </div>
-              )}
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  {state.name} 고유 규정
-                </h3>
-                <ul className="space-y-2">
-                  {landingInfo.notableRules.map((rule, index) => (
-                    <li key={index} className="flex items-start gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                      <span className="text-gray-600 dark:text-gray-300">{rule}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {landingInfo.examManualChapters && (
-                <div>
-                  <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                    시험에 나오는 교본 범위
-                  </h3>
-                  <p className="text-gray-600 dark:text-gray-300">
-                    {landingInfo.examManualChapters}
-                  </p>
-                </div>
-              )}
-
-              <div>
-                <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">
-                  공식 운전자 교본
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 mb-3">
-                  필기시험을 준비하려면{" "}
-                  <strong>{landingInfo.handbookName}</strong>을 공부하세요.
-                  Tigertest의 연습문제도 이 교본의 내용을 바탕으로 만들었습니다.
-                </p>
-                <a
-                  href={landingInfo.handbookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-brand-dark hover:text-brand-darker font-medium"
-                >
-                  <BookOpen className="h-4 w-4" />
-                  {landingInfo.handbookName} 내려받기
-                  <ExternalLink className="h-3 w-3" />
-                </a>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-
-        {/* What's Included */}
-        <Card className="mb-12">
-          <CardContent className="p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-              {state.name} 연습문제에 포함된 내용
-            </h2>
-            <ul className="space-y-4">
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>연습문제 200개</strong>: {state.name} 고유 법규를
-                  포함해 {state.dmvName} 필기시험의 모든 주제를 다룹니다
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>50문제짜리 모의고사 4회</strong>: 실제{" "}
-                  {state.dmvName} 시험과 똑같은 환경을 연습할 수 있습니다
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>학습 모드</strong>: 문제마다 즉시 결과와 자세한
-                  해설을 확인할 수 있습니다
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>진행 상황 추적</strong>: 어떤 주제를 익혔고 어떤 주제가
-                  남았는지 확인할 수 있습니다
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <CheckCircle2 className="h-6 w-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700 dark:text-gray-200">
-                  <strong>모바일 최적화</strong>: 침대에서, 소파에서, 어디서든
-                  휴대폰으로 공부하세요
-                </span>
-              </li>
-            </ul>
-          </CardContent>
-        </Card>
+        {/* The real test at a glance and what the practice holds for this state (shared by es, vi, ko, zh). */}
+        <DmvStateLandingFacts lang="ko" state={state} landingInfo={landingInfo} />
 
         {/* CTA Banner */}
         <div className="text-center bg-gradient-to-br from-brand to-brand-hover rounded-2xl p-8 md:p-12 mb-12">

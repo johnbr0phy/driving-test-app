@@ -32,7 +32,9 @@ test('a line that is empty in English is empty in every language', () => {
         assert.equal(!info[key], !stateLandingData[code][key], `${lang} ${code} ${key}`);
       }
     }
-    assert.ok(!stateLandingData.VA.passRule || data.VA?.passRule || !data.VA, `${lang}: Virginia pass rule`);
+    for (const [code, info] of Object.entries(data)) {
+      assert.equal(!!info.passRule, !!stateLandingData[code].passRule, `${lang} ${code} passRule`);
+    }
   }
 });
 
@@ -48,5 +50,26 @@ test('every state page drops an empty FAQ answer, and llms-full.txt says "Not co
     assert.match(full, /Not confirmed/);
   } else {
     assert.match(readFileSync(join(root, 'lib/llmsTxt.ts'), 'utf8'), /"Not confirmed"/);
+  }
+});
+
+test('translated state pages show the shared facts block and make no pass-first-time or all-state-specific claim', () => {
+  for (const dir of ['es', 'vi', 'ko', 'zh']) {
+    const text = readFileSync(join(root, 'app', dir, '[slug]', 'page.tsx'), 'utf8');
+    assert.match(text, new RegExp(`<DmvStateLandingFacts lang="${dir}"`), dir);
+    assert.match(text, new RegExp(`dmvStateHeroText\\("${dir}"`), dir);
+    assert.ok(!/primer intento|ngay lần|lần thi đầu|한 번에|一次通过|HowTo/.test(text), `${dir}: pass-first-time wording or HowTo schema`);
+  }
+  const { dmvStateQuestionStats } = require('../components/dmv/DmvStateLandingFacts.tsx');
+  const { states } = require('../data/states.ts');
+  for (const s of states) {
+    const stats = dmvStateQuestionStats(s.code);
+    assert.ok(stats.count >= 40, `${s.code}: ${stats.count} state questions`);
+    assert.equal(stats.topics.reduce((n, t) => n + t.n, 0), stats.count, s.code);
+  }
+  for (const [lang, data] of Object.entries(translated)) {
+    for (const [code, info] of Object.entries(data)) {
+      assert.equal(!!info.testGivenBy, !!stateLandingData[code].testGivenBy, `${lang} ${code} testGivenBy`);
+    }
   }
 });

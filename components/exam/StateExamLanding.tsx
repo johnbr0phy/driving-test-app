@@ -103,6 +103,12 @@ function factValue(rows: { label: string; value: string }[], labels: string[]): 
   return undefined;
 }
 
+/** Two rows that together answer one question, as "<label>: <value>." each; undefined unless both exist. */
+function factPair(rows: { label: string; value: string }[], labels: [string, string]): string | undefined {
+  const found = labels.map((label) => rows.find((r) => r.label.toLowerCase() === label.toLowerCase()));
+  return found.every(Boolean) ? found.map((r) => sentence(`${r!.label}: ${r!.value}`)).join(" ") : undefined;
+}
+
 const sentence = (value: string) => (/[.!?]"?$/.test(value) ? value : `${value}.`);
 
 /** FAQ entries on the real exam, one per official fact the state's sources file records. */
@@ -111,9 +117,13 @@ function officialFaqs(variant: ExamConfig, state: string, exam: string): { q: st
   if (!facts) return [];
   const checked = facts.accessed ? ` Checked against the official source on ${facts.accessed}.` : "";
   const answer = (value: string | undefined) => (value ? `${sentence(value)}${checked}` : undefined);
-  const vendor = factValue(facts.rows, ["Vendor", "Exam vendor", "Administered by"]);
+  const vendor = factValue(facts.rows, ["Vendor", "Exam vendor", "Administered by", "Who gives the exam", "Exam provider", "Exam owner", "Vendor and handbook"]);
   const regulator = factValue(facts.rows, ["Regulator"]);
-  const count = factValue(facts.rows, ["Exam", "Items and time", "Format", "Format (salesperson)", "Exam structure", "Scored items", "Questions", "Split", "Length", "Sections"]);
+  const count =
+    factValue(facts.rows, ["Exam", "Items and time", "Format", "Format (salesperson)", "Exam structure", "Scored items", "Questions", "Split", "Length", "Sections", "Salesperson exam", "Number of questions", "National item count, time, pass mark", "Scored questions", "Exams offered", "Exams", "Exams and times"]) ??
+    // A state that licenses each line with its own exam records one row per exam.
+    factPair(facts.rows, ["Life Producer exam", "Accident & Health Producer exam"]) ??
+    factPair(facts.rows, ["Property Producer exam", "Casualty Producer exam"]);
   // Where the sources file records the two portions instead of one total.
   const national = factValue(facts.rows, ["National portion", "National section", "General (national) portion"]);
   const local = factValue(facts.rows, ["State portion", "State section", `${state} portion`, `${state} state portion`]);
@@ -126,8 +136,8 @@ function officialFaqs(variant: ExamConfig, state: string, exam: string): { q: st
         : undefined,
     ],
     [`How many questions are on the real ${state} ${exam}?`, answer(count ?? portions)],
-    [`What is the pass mark on the real ${state} ${exam}?`, answer(factValue(facts.rows, ["Pass mark", "Pass score", "Passing score", "Pass", "Scoring"]))],
-    [`Can I retake the ${state} ${exam} if I fail?`, answer(factValue(facts.rows, ["Retakes", "Retake", "Retaking"]))],
+    [`What is the pass mark on the real ${state} ${exam}?`, answer(factValue(facts.rows, ["Pass mark", "Pass score", "Passing score", "Pass", "National item count, time, pass mark", "Scoring", "Results"]))],
+    [`Can I retake the ${state} ${exam} if I fail?`, answer(factValue(facts.rows, ["Retakes", "Retake", "Retaking", "Pass and retakes", "Score validity / attempts", "Parts scored separately"]))],
   ];
   return entries.flatMap(([q, a]) => (a ? [{ q, a }] : []));
 }

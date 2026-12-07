@@ -27,8 +27,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookName: "California Driver Handbook",
     notableRules: [
       "California yêu cầu 50 giờ lái xe có giám sát (10 giờ vào ban đêm) trước khi tham gia bài thi thực hành lái xe.",
-      "Người có bằng lái tạm thời dưới 18 tuổi không được chở hành khách dưới 20 tuổi trong 12 tháng đầu, trừ khi có tài xế từ 25 tuổi trở lên đi cùng.",
-      "Bài thi viết của California cho người dưới 18 tuổi có 46 câu hỏi, và bạn cần trả lời đúng 38 câu (83%) để đậu."
+      "Người có bằng lái tạm thời dưới 18 tuổi không được chở hành khách dưới 20 tuổi trong 12 tháng đầu, trừ khi có tài xế từ 25 tuổi trở lên đi cùng."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
     onlineTestInfo: ""
@@ -41,7 +40,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "Luật Joshua của Georgia yêu cầu tài xế dưới 18 tuổi hoàn thành 40 giờ lái xe có giám sát (6 giờ vào ban đêm).",
-      "Tài xế dưới 18 tuổi không được chở quá 3 hành khách dưới 21 tuổi không phải là người thân trong 6 tháng đầu."
+      "Trong 6 tháng đầu, người lái xe dưới 18 tuổi chỉ được chở người thân trực hệ; trong 6 tháng tiếp theo, chỉ được chở một hành khách dưới 21 tuổi không phải người thân; sau đó, chỉ được chở ba người."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
     onlineTestInfo: "Bài thi kiến thức được tổ chức không cần hẹn trước tại mọi Trung tâm Dịch vụ Khách hàng của DDS."
@@ -53,7 +52,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
       "Tài xế dưới 18 tuổi có Bằng lái Junior (Junior Operator License, JOL) với các hạn chế về hành khách và lái xe ban đêm.",
-      "Người có JOL không được lái xe trong khoảng thời gian từ 12:30 sáng đến 5:00 sáng và không được chở hành khách dưới 18 tuổi (trừ anh chị em ruột) trong 6 tháng đầu."
+      "Người có JOL không được lái xe từ 12:30 sáng đến 5:00 sáng nếu không có cha mẹ hoặc người giám hộ và không được chở hành khách dưới 18 tuổi (trừ người thân trực hệ) trong 6 tháng đầu."
     ],
     neighboringSlugs: ["connecticut", "rhode-island", "new-hampshire", "new-york", "vermont"],
     onlineTestInfo: "Có. Bạn có thể thi lấy giấy phép tập lái trực tuyến hoặc tại Trung tâm Dịch vụ RMV. Bài thi trực tuyến cần máy tính có camera, không dùng điện thoại hay máy tính bảng."
@@ -77,7 +76,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota cấm mọi hình thức sử dụng điện thoại di động (cầm tay và rảnh tay) đối với tài xế dưới 18 tuổi.",
       "Người có bằng lái tạm thời dưới 18 tuổi không được lái xe trong khoảng thời gian từ nửa đêm đến 5:00 sáng trong 6 tháng đầu.",
-      "Minnesota yêu cầu người có giấy phép tập lái giữ giấy phép ít nhất 6 tháng và hoàn thành 40 giờ lái xe có giám sát."
+      "Minnesota yêu cầu người có giấy phép tập lái dưới 18 tuổi giữ giấy phép ít nhất 6 tháng và hoàn thành 50 giờ lái xe có giám sát (40 giờ nếu cha mẹ tham gia lớp dành cho phụ huynh), trong đó 15 giờ vào ban đêm."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "Một phần. Các đơn vị giám thị bên thứ ba được phê duyệt tổ chức bài thi kiến thức hạng D tại địa điểm của họ, và các trạm thi của DVS cũng vậy. Bài thi không làm tại nhà."
@@ -88,8 +87,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.oregon.gov/odot/DMV/pages/form/manuals.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
-      "Người có giấy phép tập lái phải ghi nhận 50 giờ lái xe có giám sát (10 giờ vào ban đêm) và giữ giấy phép ít nhất 6 tháng.",
-      "Người có bằng lái tạm thời dưới 18 tuổi không được chở hành khách dưới 20 tuổi trong 6 tháng đầu."
+      "Người có giấy phép tập lái dưới 18 tuổi phải ghi nhận 100 giờ lái xe có giám sát, hoặc 50 giờ nếu học khóa đào tạo lái xe được phê duyệt, và giữ giấy phép ít nhất 6 tháng.",
+      "Người có bằng lái tạm thời dưới 18 tuổi không được chở hành khách dưới 20 tuổi không phải người thân trực hệ trong 6 tháng đầu."
     ],
     neighboringSlugs: ["washington", "idaho", "nevada", "california"],
     onlineTestInfo: "Có. DMV Oregon cung cấp bài thi kiến thức trực tuyến trên máy tính để bàn hoặc máy tính xách tay có webcam. Người thi dưới 18 tuổi cần một người giám sát từ 21 tuổi trở lên."
@@ -113,7 +112,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
-      "Virginia yêu cầu người có giấy phép tập lái giữ giấy phép ít nhất 9 tháng trước khi tham gia bài thi thực hành lái xe.",
+      "Virginia yêu cầu người có giấy phép tập lái dưới 18 tuổi giữ giấy phép ít nhất 9 tháng trước khi được cấp bằng lái xe.",
       "Virginia yêu cầu 45 giờ lái xe có giám sát (15 giờ vào ban đêm).",
       "Giấy phép tập lái của Virginia có thể được cấp khi 15 tuổi 6 tháng, và bài thi viết phải được vượt qua trước khi giấy phép được cấp."
     ],

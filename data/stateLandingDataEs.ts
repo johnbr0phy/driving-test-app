@@ -8,8 +8,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Alabama Driver Manual",
     notableRules: [
       "Alabama usa un sistema de Licencia de Conducir Gradual (GDL) para conductores menores de 18 años, con restricciones de conducción nocturna y de pasajeros.",
-      "Los conductores nuevos menores de 18 años no pueden llevar más de 1 pasajero no familiar menor de 21 años durante los primeros 6 meses.",
-      "Todos los titulares de permiso menores de 18 años deben completar un mínimo de 30 horas de práctica de conducción supervisada, incluyendo 4 horas de noche."
+      "Los conductores de 16 años, o de 17 con menos de 6 meses de licencia, no pueden llevar más de 1 pasajero que no sea padre, tutor legal o familiar.",
+      "Los titulares de permiso menores de 18 años deben completar un mínimo de 50 horas de práctica al volante o un curso aprobado de educación vial."
     ],
     neighboringSlugs: ["mississippi", "tennessee", "georgia", "florida"],
     onlineTestInfo: ""
@@ -20,7 +20,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.alaska.gov/media/t5ef5vi2/dlman.pdf",
     handbookName: "Alaska Driver Manual",
     notableRules: [
-      "Los titulares de permiso menores de 18 años deben mantener el permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
+      "Los conductores de 16 o 17 años deben tener un permiso de instrucción válido durante 6 meses antes de que el DMV pueda emitir una licencia provisional.",
       "Los conductores nuevos menores de 18 años tienen restricción de horario y no pueden conducir entre la 1:00 AM y las 5:00 AM."
     ],
     neighboringSlugs: ["washington", "hawaii"],
@@ -47,8 +47,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
       "Arkansas permite permisos de aprendizaje a los 14 años con el consentimiento de un padre o tutor.",
-      "Los titulares de permiso menores de 18 años deben completar un curso de educación vial y registrar horas de conducción supervisada.",
-      "Los titulares de licencia intermedia menores de 18 años no pueden conducir entre las 11:00 PM y las 4:00 AM excepto por trabajo o emergencias."
+      "Los titulares de licencia intermedia no pueden conducir entre las 11:00 PM y las 4:00 AM, salvo con un conductor con licencia de 21 años o más, o para ir o volver de una actividad escolar, una actividad de la iglesia, el trabajo o una emergencia."
     ],
     neighboringSlugs: ["missouri", "tennessee", "mississippi", "louisiana", "texas", "oklahoma"],
     onlineTestInfo: ""
@@ -60,8 +59,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "California Driver Handbook",
     notableRules: [
       "California requiere 50 horas de práctica de conducción supervisada (10 horas de noche) antes de tomar el examen práctico de manejo.",
-      "Los titulares de licencia provisional menores de 18 años no pueden llevar pasajeros menores de 20 años durante los primeros 12 meses, a menos que estén acompañados por un conductor con licencia de 25 años o más.",
-      "El examen escrito de California para menores de 18 años tiene 46 preguntas, y necesitas responder 38 correctamente (83%) para aprobar."
+      "Los titulares de licencia provisional menores de 18 años no pueden llevar pasajeros menores de 20 años durante los primeros 12 meses, a menos que estén acompañados por un conductor con licencia de 25 años o más."
     ],
     neighboringSlugs: ["oregon", "nevada", "arizona"],
     onlineTestInfo: ""
@@ -72,7 +70,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.colorado.gov/drivereducation",
     handbookName: "Colorado Driver Handbook",
     notableRules: [
-      "Colorado requiere que los titulares de permiso menores de 16 años mantengan su permiso por 12 meses antes de tomar el examen práctico de manejo.",
+      "Colorado requiere que los titulares de permiso menores de 18 años mantengan su permiso durante 12 meses completos antes de tomar el examen de manejo.",
       "Los conductores menores tienen toque de queda nocturno: no pueden conducir entre la medianoche y las 5:00 AM durante el primer año.",
       "Colorado requiere que todos los titulares de permiso menores de 18 años completen 50 horas de conducción supervisada (10 horas de noche)."
     ],
@@ -99,8 +97,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Delaware Driver Manual",
     notableRules: [
       "Delaware requiere que los titulares de permiso de aprendizaje tengan al menos 16 años.",
-      "Los titulares de permiso deben completar un mínimo de 50 horas de práctica de conducción supervisada (10 de noche) antes del examen.",
-      "Los conductores nuevos menores de 18 años no pueden llevar más de 1 pasajero menor de 18 años que no sea familiar durante los primeros 6 meses."
+      "En los primeros seis meses del permiso de Nivel Uno, el patrocinador debe certificar que el titular ha conducido 50 horas, 10 de ellas de noche.",
+      "Durante los primeros 12 meses, los titulares del permiso de Nivel Uno solo pueden llevar al supervisor adulto y a un pasajero más; la familia inmediata está exenta solo cuando el supervisor adulto va en el auto."
     ],
     neighboringSlugs: ["maryland", "pennsylvania", "new-jersey"],
     onlineTestInfo: ""
@@ -112,8 +110,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "DC Driver Knowledge Test Guide",
     notableRules: [
       "DC requiere que los titulares de permiso de aprendizaje tengan al menos 16 años.",
-      "Los titulares de permiso deben completar un curso de educación vial aprobado antes de programar el examen práctico de manejo.",
-      "Los titulares de licencia provisional menores de 21 años no pueden conducir entre la medianoche y las 6:00 AM."
+      "Los titulares de permiso menores de 21 años deben llevar al examen de manejo el formulario de certificación de 40 horas (Certification of Eligibility for Provisional License).",
+      "Los titulares de licencia provisional pueden conducir de 6 AM a 10:59 PM de domingo a jueves y de 6 AM a 11:59 PM viernes y sábado de septiembre a junio, y de 6 AM a 11:59 PM todos los días en julio y agosto."
     ],
     neighboringSlugs: ["maryland", "virginia"],
     onlineTestInfo: "Sí. El DC DMV ofrece el examen de conocimientos de forma virtual y en un centro local de supervisión de exámenes, además de en sus centros de servicio."
@@ -124,7 +122,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.flhsmv.gov/driver-licenses-id-cards/handbooks-manuals/",
     handbookName: "Florida Driver's Handbook",
     notableRules: [
-      "Florida requiere completar un curso de Educación sobre Leyes de Tránsito y Abuso de Sustancias (TLSAE) antes de obtener un permiso de aprendizaje.",
+      "Florida requiere que los conductores primerizos menores de 18 años completen un curso de 6 horas de Driver Education Traffic Safety (DETS) antes de obtener la licencia de aprendiz.",
       "Un conductor con licencia de 16 años solo puede conducir entre las 6 a.m. y las 11 p.m., y uno de 17 años solo entre las 5 a.m. y la 1 a.m., salvo que vaya o vuelva del trabajo o lo acompañe un conductor con licencia de 21 años o más."
     ],
     neighboringSlugs: ["georgia", "alabama"],
@@ -138,7 +136,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Georgia DDS Driver's Manual",
     notableRules: [
       "La Ley de Joshua de Georgia requiere que los conductores menores de 18 años completen 40 horas de conducción supervisada (6 horas de noche).",
-      "Los conductores menores de 18 años no pueden llevar más de 3 pasajeros menores de 21 años que no sean familiares durante los primeros 6 meses."
+      "Durante los primeros 6 meses, los conductores menores de 18 años solo pueden llevar a familiares inmediatos; durante los segundos 6 meses, solo un pasajero menor de 21 años que no sea familiar; después, solo tres."
     ],
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
     onlineTestInfo: "Los exámenes de conocimientos se ofrecen sin cita en todos los Centros de Servicio al Cliente del DDS."
@@ -164,7 +162,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://itd.idaho.gov/guide/driving-handbooks/",
     handbookName: "Idaho Driver's Manual",
     notableRules: [
-      "Idaho permite permisos de aprendizaje a los 14 años y 6 meses con un curso de educación vial completado.",
+      "Idaho emite un permiso de entrenamiento de conductor a los 14 años y 6 meses para asistir a un programa de formación; la práctica supervisada comienza al completar el programa.",
       "Los titulares de permiso de instrucción supervisada deben completar la capacitación de conducción, incluyendo 50 horas de práctica de manejo (10 de noche)."
     ],
     neighboringSlugs: ["montana", "wyoming", "utah", "nevada", "oregon", "washington"],
@@ -191,7 +189,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Indiana Driver's Manual",
     notableRules: [
       "Indiana requiere que los titulares de permiso registren 50 horas de conducción supervisada (10 horas de noche) antes del examen práctico de manejo.",
-      "Los conductores menores de 18 años con licencia provisional no pueden conducir entre las 10:00 PM y las 5:00 AM excepto por trabajo o escuela.",
+      "Durante los primeros 180 días, los titulares de licencia probatoria no pueden conducir entre las 10 p.m. y las 5 a.m.; después, los menores de 18 años no pueden conducir después de las 11 p.m. de domingo a jueves ni de 1 a.m. a 5 a.m. los fines de semana, salvo para el trabajo, la escuela o eventos religiosos.",
       "Indiana permite permisos de aprendizaje a los 15 años con inscripción en un curso certificado de educación vial."
     ],
     neighboringSlugs: ["illinois", "michigan", "ohio", "kentucky"],
@@ -215,7 +213,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ksrevenue.gov/pdf/dlhb.pdf",
     handbookName: "Kansas Driving Handbook",
     notableRules: [
-      "Los titulares de licencia restringida menores de 16 años no pueden conducir entre las 9:00 PM y las 5:00 AM.",
+      "Los titulares de licencia restringida de 16 años pueden conducir a cualquier lugar solo de 5 a.m. a 9 p.m.; los de 15 años solo pueden conducir para ir o volver del trabajo, la escuela o actividades religiosas, o con un adulto con licencia.",
       "Kansas requiere que los titulares de permiso menores de 16 años mantengan su permiso por 12 meses antes de poder actualizarlo."
     ],
     neighboringSlugs: ["nebraska", "missouri", "oklahoma", "colorado"],
@@ -243,7 +241,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Louisiana Driver's Guide",
     notableRules: [
       "Louisiana requiere que todos los conductores primerizos menores de 18 años completen un curso de educación vial aprobado por el estado.",
-      "Los titulares de permiso deben mantener el permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
+      "Los titulares de permiso de 15 años deben mantener el permiso por al menos 180 días y hasta cumplir 16 antes de solicitar una licencia intermedia.",
       "Los titulares de licencia intermedia menores de 17 años no pueden conducir entre las 11:00 PM y las 5:00 AM."
     ],
     neighboringSlugs: ["texas", "arkansas", "mississippi"],
@@ -256,7 +254,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
       "Maine requiere que los titulares de permiso menores de 18 años mantengan su permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
-      "Los conductores nuevos menores de 21 años no pueden llevar pasajeros menores de 20 años (excepto familiares) durante los primeros 270 días.",
+      "Los conductores nuevos menores de 18 años no pueden llevar pasajeros que no sean familia inmediata durante los primeros 270 días, salvo que un conductor con licencia de 20 años o más vaya a su lado.",
       "Maine requiere 70 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
@@ -280,7 +278,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Massachusetts Driver's Manual",
     notableRules: [
       "Los conductores menores de 18 años tienen una Licencia de Operador Junior (JOL) con restricciones de pasajeros y conducción nocturna.",
-      "Los titulares de JOL no pueden conducir entre las 12:30 AM y las 5:00 AM y no pueden llevar pasajeros menores de 18 años (excepto hermanos) durante los primeros 6 meses."
+      "Los titulares de JOL no pueden conducir entre las 12:30 AM y las 5:00 AM sin un padre o tutor y no pueden llevar pasajeros menores de 18 años (excepto familia inmediata) durante los primeros 6 meses."
     ],
     neighboringSlugs: ["connecticut", "rhode-island", "new-hampshire", "new-york", "vermont"],
     onlineTestInfo: "Sí. Puedes tomar el examen del permiso de aprendizaje en línea o en un centro de servicio del RMV. El examen en línea requiere una computadora con cámara, no un teléfono ni una tableta."
@@ -291,8 +289,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.michigan.gov/sos/resources/forms/what-every-driver-must-know",
     handbookName: "What Every Driver Must Know (Michigan)",
     notableRules: [
-      "Michigan usa un sistema de licencias graduales de dos niveles (Nivel 1 y Nivel 2) para conductores menores de 18 años.",
-      "Los titulares de Nivel 1 (permiso) deben registrar 50 horas de conducción supervisada (10 de noche) y mantener el permiso por al menos 180 días."
+      "Michigan usa un sistema de licencia graduada de tres niveles (Nivel 1, Nivel 2 y Nivel 3) para conductores menores de 18 años.",
+      "Los titulares de Nivel 1 (permiso) deben registrar 50 horas de conducción supervisada (10 de noche) y mantener la licencia de Nivel 1 por al menos seis meses."
     ],
     neighboringSlugs: ["ohio", "indiana", "wisconsin"],
     onlineTestInfo: "Sí, si tienes 18 años o más: toma el examen escrito en Michigan.gov/SOSOnlineTesting con una cámara web. La opción en línea no incluye a los solicitantes menores de 18 años."
@@ -305,7 +303,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota prohíbe todo uso de teléfono celular (de mano y manos libres) para conductores menores de 18 años.",
       "Los titulares de licencia provisional menores de 18 años no pueden conducir entre la medianoche y las 5:00 AM durante los primeros 6 meses.",
-      "Minnesota requiere que los titulares de permiso mantengan el permiso por al menos 6 meses y completen 40 horas de conducción supervisada."
+      "Minnesota requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 6 meses y completen 50 horas de conducción supervisada (40 si un padre toma la clase para padres), 15 de ellas de noche."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "En parte. Supervisores externos aprobados administran el examen de conocimientos Clase D en sus propias sedes, y las estaciones de examen del DVS también. No se presenta en casa."
@@ -317,7 +315,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Mississippi Driver's Manual",
     notableRules: [
       "Mississippi permite permisos de aprendizaje a los 15 años con consentimiento de los padres.",
-      "Los titulares de licencia intermedia menores de 16 años no pueden conducir entre las 10:00 PM y las 6:00 AM.",
+      "Durante los primeros 6 meses, los titulares de licencia menores de 18 años pueden conducir sin supervisión solo de 6:00 AM a 10:00 PM de domingo a jueves y de 6:00 AM a 11:30 PM viernes y sábado.",
       "Mississippi requiere que los titulares de permiso mantengan el permiso por al menos 12 meses antes de tomar el examen para la licencia completa."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
@@ -330,9 +328,9 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dor.mo.gov/driver-license/guide/",
     handbookName: "Missouri Driver Guide",
     notableRules: [
-      "Missouri requiere que los titulares de permiso mantengan su permiso por al menos 182 días antes de tomar el examen práctico de manejo.",
+      "Missouri requiere que los titulares de permiso mantengan su permiso por al menos 182 días antes de obtener una licencia intermedia.",
       "Los titulares de licencia intermedia menores de 18 años no pueden conducir entre la 1:00 AM y las 5:00 AM.",
-      "Missouri requiere 40 horas de conducción supervisada (10 de noche) antes del examen práctico de manejo."
+      "Missouri requiere 40 horas de conducción supervisada (10 de noche) antes de obtener una licencia intermedia."
     ],
     neighboringSlugs: ["iowa", "illinois", "kentucky", "tennessee", "arkansas", "kansas"],
     onlineTestInfo: "La Patrulla de Carreteras del Estado de Missouri administra el examen escrito en sus estaciones de examen en los 114 condados."
@@ -343,8 +341,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mvdmt.gov/wp-content/uploads/2026/05/25-0100M-Montana-Driver-Manual-English-05.26.pdf",
     handbookName: "Montana Driver Manual",
     notableRules: [
-      "Montana permite permisos de aprendizaje a los 14 años y 6 meses con un curso de educación vial completado.",
-      "Montana no tiene una prohibición estatal de teléfonos celulares de mano para conductores adultos, aunque enviar mensajes de texto mientras se conduce está prohibido."
+      "Montana permite permisos de aprendizaje a los 14 años y 6 meses para adolescentes que están tomando o han completado un curso de educación vial aprobado por el estado.",
+      "Montana no tiene una prohibición estatal de teléfonos celulares de mano ni de enviar mensajes de texto para los conductores, aunque la mayoría de las ciudades de Montana han aprobado sus propias leyes."
     ],
     neighboringSlugs: ["north-dakota", "south-dakota", "wyoming", "idaho"],
     onlineTestInfo: ""
@@ -355,9 +353,9 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://dmv.nebraska.gov/dl/manuals",
     handbookName: "Nebraska Driver's Manual",
     notableRules: [
-      "Nebraska permite permisos de aprendizaje (Provisional Operator's Permit) a los 14 años.",
-      "Los titulares de POP deben estar acompañados por un conductor con licencia que tenga al menos 21 años.",
-      "Nebraska requiere que los conductores menores de 18 años completen la educación vial y registren horas de conducción supervisada."
+      "Nebraska emite un School Learner's Permit (LPE) a los 14 años, un Learner's Permit (LPD) a los 15 y un Provisional Operator's Permit (POP) a los 16.",
+      "Los titulares de Learner's Permit (LPD) deben estar acompañados por un conductor con licencia de al menos 21 años; los titulares de POP pueden conducir sin supervisión de 6 a.m. a medianoche.",
+      "Antes de un Provisional Operator's Permit, Nebraska requiere tener un permiso durante seis meses y un curso aprobado de seguridad vial o 50 horas certificadas de conducción supervisada (10 de noche)."
     ],
     neighboringSlugs: ["south-dakota", "iowa", "missouri", "kansas", "colorado", "wyoming"],
     onlineTestInfo: ""
@@ -381,7 +379,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "New Hampshire Driver's Manual",
     notableRules: [
       "New Hampshire no requiere que los conductores adultos usen cinturón de seguridad, pero los menores de 18 años sí deben usarlo.",
-      "Los titulares de permiso deben mantener el permiso por al menos 40 días antes del examen práctico de manejo.",
+      "New Hampshire no tiene permiso de aprendizaje: desde los 15 años y medio una persona puede practicar con un padre, tutor o adulto con licencia de 25 años o más, y los solicitantes menores de 18 años deben certificar 40 horas de conducción supervisada (10 de noche).",
       "Los conductores nuevos menores de 18 años tienen restricciones de pasajeros durante los primeros 6 meses de licencia."
     ],
     neighboringSlugs: ["maine", "vermont", "massachusetts"],
@@ -432,8 +430,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbooks.aspx",
     handbookName: "North Carolina Driver's Handbook",
     notableRules: [
-      "North Carolina requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses.",
-      "Los titulares de licencia provisional limitada no pueden conducir entre las 9:00 PM y las 5:00 AM durante los primeros 6 meses.",
+      "North Carolina requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 9 meses.",
+      "Los titulares de licencia provisional limitada pueden conducir sin supervisión solo de 5:00 AM a 9:00 PM, salvo para ir o volver del trabajo, y deben mantener la licencia al menos 6 meses.",
       "Todos los solicitantes de permiso menores de 18 años deben tener a un padre o tutor que firme la solicitud."
     ],
     neighboringSlugs: ["virginia", "tennessee", "georgia", "south-carolina"],
@@ -470,7 +468,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Oklahoma Driver's Manual",
     notableRules: [
       "Puedes obtener un permiso de aprendiz a los 15 años si estás inscrito en un curso de educación vial aprobado.",
-      "Los titulares de licencia intermedia menores de 16 años y medio no pueden conducir entre las 10:00 PM y las 5:00 AM."
+      "Los titulares de licencia intermedia solo pueden conducir entre las 5:00 AM y las 10:00 PM, salvo para la escuela, la iglesia o el trabajo, o con un conductor con licencia de 21 años o más."
     ],
     neighboringSlugs: ["kansas", "missouri", "arkansas", "texas", "new-mexico", "colorado"],
     onlineTestInfo: "Sí. Service Oklahoma ofrece el examen escrito en línea y en persona. Tienes dos intentos en línea y después debes examinarte en persona."
@@ -481,8 +479,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.oregon.gov/odot/DMV/pages/form/manuals.aspx",
     handbookName: "Oregon Driver Manual",
     notableRules: [
-      "Los titulares de permiso deben registrar 50 horas de conducción supervisada (10 de noche) y mantener el permiso por al menos 6 meses.",
-      "Los titulares de licencia provisional menores de 18 años no pueden llevar pasajeros menores de 20 años durante los primeros 6 meses."
+      "Los titulares de permiso menores de 18 años deben registrar 100 horas de conducción supervisada, o 50 horas con un curso aprobado de educación vial, y mantener el permiso por al menos 6 meses.",
+      "Los titulares de licencia provisional menores de 18 años no pueden llevar pasajeros menores de 20 años que no sean familia inmediata durante los primeros 6 meses."
     ],
     neighboringSlugs: ["washington", "idaho", "nevada", "california"],
     onlineTestInfo: "Sí. El DMV de Oregon ofrece el examen de conocimientos en línea, con una computadora de escritorio o portátil con cámara web. Los menores de 18 años necesitan un supervisor de 21 años o más."
@@ -519,8 +517,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "South Carolina Driver's Manual",
     notableRules: [
       "South Carolina requiere que los titulares de permiso mantengan el permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
-      "Los titulares de licencia condicional menores de 17 años no pueden conducir entre la medianoche y las 6:00 AM.",
-      "Los conductores menores de 18 años no pueden llevar más de 2 pasajeros menores de 21 años que no sean familiares."
+      "Los titulares de licencia condicional pueden conducir solos solo de 6:00 AM a 6:00 PM (8:00 PM durante el horario de verano).",
+      "Los titulares de licencia condicional y de licencia especial restringida no pueden llevar más de 2 pasajeros menores de 21 años sin un adulto con licencia de 21 años o más, excepto familiares o estudiantes que van y vuelven de la escuela."
     ],
     neighboringSlugs: ["north-carolina", "georgia"],
     onlineTestInfo: "El examen de conocimientos de South Carolina se toma en una sucursal del SCDMV. Llega antes de las 4 p.m."
@@ -556,8 +554,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Texas Driver Handbook",
     notableRules: [
       "Texas requiere completar el curso Impact Texas Drivers (iTD), un curso gratuito en línea de concientización sobre la conducción distraída.",
-      "Texas requiere 30 horas de instrucción en aula y 44 horas de entrenamiento al volante para conductores menores de 25 años.",
-      "Los titulares de licencia provisional menores de 18 años no pueden conducir entre la medianoche y las 5:00 AM ni llevar más de 1 pasajero menor de 21 años."
+      "Texas requiere 24 horas de instrucción en aula y 44 horas de práctica en el auto para conductores menores de 18 años, y un curso para adultos de seis horas para conductores primerizos de 18 a 24 años.",
+      "Los titulares de licencia provisional menores de 18 años no pueden conducir entre la medianoche y las 5:00 AM ni llevar más de 1 pasajero menor de 21 años que no sea familiar."
     ],
     neighboringSlugs: ["new-mexico", "oklahoma", "arkansas", "louisiana"],
     onlineTestInfo: "El examen de conocimientos se presenta durante la parte teórica del curso de educación vial o en una oficina de licencias de conducir."
@@ -582,8 +580,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Vermont Driver's Manual",
     notableRules: [
       "Vermont requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 12 meses.",
-      "Los conductores nuevos menores de 18 años no pueden llevar pasajeros menores de 20 años (excepto familiares) durante los primeros 6 meses.",
-      "El examen práctico de manejo de Vermont incluye un componente de conducción invernal cuando las condiciones lo ameritan."
+      "Los titulares de licencia junior deben conducir solos durante los primeros 3 meses y solo pueden llevar familiares durante los 3 meses siguientes, salvo que un adulto con licencia que cumpla los requisitos vaya en el asiento delantero."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "new-york"],
     onlineTestInfo: "Sí. El examen del permiso de aprendiz se toma solo en línea, en mydmv.vermont.gov. Ya no se ofrece en las oficinas del DMV."
@@ -595,7 +592,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.dmv.virginia.gov/licenses-ids/exams/manual",
     handbookName: "Virginia Driver's Manual",
     notableRules: [
-      "Virginia requiere que los titulares de permiso mantengan el permiso por al menos 9 meses antes de tomar el examen práctico de manejo.",
+      "Virginia requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 9 meses antes de poder recibir una licencia de conducir.",
       "Virginia requiere 45 horas de conducción supervisada (15 de noche).",
       "El permiso de aprendizaje de Virginia puede obtenerse a los 15 años y 6 meses, y el examen escrito debe aprobarse antes de que se emita el permiso."
     ],
@@ -622,8 +619,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "West Virginia Driver's Licensing Handbook",
     notableRules: [
       "West Virginia usa un programa de Licencia de Conducir Gradual (GDL) con licencias de Nivel 1 (permiso de instrucción), Nivel 2 (intermedia) y Nivel 3 (completa).",
-      "Los titulares de permiso de Nivel 1 deben mantener el permiso hasta los 16 años antes de poder actualizarlo.",
-      "Los conductores de Nivel 2 menores de 18 años no pueden conducir entre las 10:00 PM y las 5:00 AM."
+      "Los titulares de permiso de Nivel 1 deben tener al menos 16 años y haber mantenido el permiso durante 6 meses antes de pasar al Nivel 2.",
+      "Los conductores de Nivel 2 menores de 18 años no pueden conducir sin supervisión entre las 10:00 PM y las 5:00 AM, salvo para el trabajo, la escuela, actividades religiosas o una emergencia."
     ],
     neighboringSlugs: ["ohio", "pennsylvania", "maryland", "virginia", "kentucky"],
     onlineTestInfo: "Sí. West Virginia ofrece un examen de conocimientos en línea que puedes tomar en casa en una computadora con cámara web. Después llevas tu certificado de finalización a una oficina del DMV."
@@ -635,7 +632,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/handbook.aspx",
     handbookName: "Wisconsin Motorists' Handbook",
     notableRules: [
-      "Los titulares de permiso deben mantener el permiso por al menos 6 meses y registrar 30 horas de conducción supervisada (10 de noche).",
+      "Los titulares de permiso menores de 18 años deben mantener el permiso por al menos 6 meses y registrar 50 horas de conducción supervisada (10 de noche).",
       "Los titulares de licencia provisional menores de 18 años tienen toque de queda a la medianoche durante los primeros 9 meses."
     ],
     neighboringSlugs: ["michigan", "minnesota", "iowa", "illinois"],
@@ -648,7 +645,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Wyoming Rules of the Road",
     notableRules: [
       "Wyoming permite permisos de aprendizaje a los 15 años con consentimiento de los padres.",
-      "Los titulares de permiso deben completar un curso de educación vial aprobado por el estado o práctica de conducción supervisada."
+      "Los titulares de permiso necesitan 50 horas de conducción supervisada, incluidas 10 de noche, para un permiso intermedio a los 16 años; los privilegios completos antes de los 17 también requieren un curso aprobado de educación vial."
     ],
     neighboringSlugs: ["montana", "south-dakota", "nebraska", "colorado", "utah", "idaho"],
     onlineTestInfo: "El examen escrito se presenta en persona en una oficina local de exámenes de manejo."

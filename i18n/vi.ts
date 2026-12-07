@@ -240,6 +240,16 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    isaarboristBiology: "Tree Biology",
+    isaarboristIdentification: "Tree Identification & Selection",
+    isaarboristSoil: "Soil Management",
+    isaarboristInstallation: "Installation & Establishment",
+    isaarboristPruning: "Pruning",
+    isaarboristDiagnosis: "Diagnosis & Treatment",
+    isaarboristConstruction: "Trees & Construction",
+    isaarboristRisk: "Tree Risk",
+    isaarboristSafety: "Safe Work Practices",
+    isaarboristUrbanForestry: "Urban Forestry",
     ileAssessment: "Patient Assessment",
     ileInterpret: "Interpreting Results & Candidacy",
     ileSelect: "Selecting Hearing Devices",

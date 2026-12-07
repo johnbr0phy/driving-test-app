@@ -1,0 +1,290 @@
+{
+  "id": "isaarborist",
+  "stateCode": "ISAARB",
+  "idBase": "auto",
+  "slug": "/isa-certified-arborist",
+  "landingPath": "/isa-certified-arborist-practice-test",
+  "bankFile": "data/isa-certified-arborist-questions.json",
+  "sourcesDir": "tools/next100/isaarborist",
+  "name": "ISA Certified Arborist Practice Test",
+  "shortName": "ISA Certified Arborist",
+  "examLabel": "ISA Certified Arborist exam",
+  "fullName": "ISA Certified Arborist examination (International Society of Arboriculture)",
+  "questionIdPrefix": "ISAARB-",
+  "icon": "hardhat",
+  "passPct": 76,
+  "blueprintComment": "ISA Certified Arborist Examination Outline (Job Task Analysis 2022) and Program Guide revised August 2025, read 2026-12-07: 200 four-option questions (20 unscored pretest items), 3.5 hours, 76% to pass. Domain weights in percent: Tree Biology 11, Tree Identification and Selection 9, Soil Management 7, Installation and Establishment 9, Pruning 14, Diagnosis and Treatment 9, Trees and Construction 9, Tree Risk 11, Safe Work Practices 15, Urban Forestry 6. Scaled to 50: exact shares 5.5, 4.5, 3.5, 4.5, 7, 4.5, 4.5, 5.5, 7.5, 3; floors sum to 46 and the seven halves tie, so the four spare questions go to the larger weights (Safe Work Practices, Tree Biology, Tree Risk) and the last one to Diagnosis and Treatment: BIO 6, IDS 4, SOI 3, INS 4, PRU 7, DIA 5, CON 4, RSK 6, SAF 8, URB 3.",
+  "categories": [
+    {
+      "key": "isaarboristBiology",
+      "label": "Tree Biology",
+      "perTest": 6,
+      "segment": "BIO"
+    },
+    {
+      "key": "isaarboristIdentification",
+      "label": "Tree Identification & Selection",
+      "perTest": 4,
+      "segment": "IDS"
+    },
+    {
+      "key": "isaarboristSoil",
+      "label": "Soil Management",
+      "perTest": 3,
+      "segment": "SOI"
+    },
+    {
+      "key": "isaarboristInstallation",
+      "label": "Installation & Establishment",
+      "perTest": 4,
+      "segment": "INS"
+    },
+    {
+      "key": "isaarboristPruning",
+      "label": "Pruning",
+      "perTest": 7,
+      "segment": "PRU"
+    },
+    {
+      "key": "isaarboristDiagnosis",
+      "label": "Diagnosis & Treatment",
+      "perTest": 5,
+      "segment": "DIA"
+    },
+    {
+      "key": "isaarboristConstruction",
+      "label": "Trees & Construction",
+      "perTest": 4,
+      "segment": "CON"
+    },
+    {
+      "key": "isaarboristRisk",
+      "label": "Tree Risk",
+      "perTest": 6,
+      "segment": "RSK"
+    },
+    {
+      "key": "isaarboristSafety",
+      "label": "Safe Work Practices",
+      "perTest": 8,
+      "segment": "SAF"
+    },
+    {
+      "key": "isaarboristUrbanForestry",
+      "label": "Urban Forestry",
+      "perTest": 3,
+      "segment": "URB"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Tree Biology & Identification",
+      "categories": [
+        "isaarboristBiology",
+        "isaarboristIdentification"
+      ]
+    },
+    {
+      "name": "Soil, Planting & Pruning",
+      "categories": [
+        "isaarboristSoil",
+        "isaarboristInstallation",
+        "isaarboristPruning"
+      ]
+    },
+    {
+      "name": "Diagnosis, Construction & Tree Risk",
+      "categories": [
+        "isaarboristDiagnosis",
+        "isaarboristConstruction",
+        "isaarboristRisk"
+      ]
+    },
+    {
+      "name": "Safe Work Practices & Urban Forestry",
+      "categories": [
+        "isaarboristSafety",
+        "isaarboristUrbanForestry"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your ISA Certified Arborist progress and track every question you miss",
+    "trainingSub": "Four sets that follow the ten domains of the ISA exam outline, from tree biology and soil to pruning, tree risk and safe work practices. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the ISA exam's proportions, 76% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Tree Biology & Identification.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your ISA Certified Arborist exam."
+    ],
+    "sourceLine": "Based on the ISA Certified Arborist exam outline and program guide. Original questions; follow current ANSI Z133 and A300 standards, your employer's procedures and local rules on the job."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 125,
+    "saturation": 70,
+    "lightness": 10,
+    "comment": "ISA Certified Arborist theme: deep canopy green"
+  },
+  "catalog": {
+    "blurb": "Practice for the ISA Certified Arborist exam: tree biology, identification and selection, soil, planting, pruning, diagnosis, trees and construction, tree risk, safe work practices and urban forestry, weighted like the real 200-question exam with its 76% pass mark.",
+    "org": "International Society of Arboriculture (ISA) · Certified Arborist examination",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "isa certified arborist arborist exam arborist certification arborist test international society of arboriculture tree worker tree care tree climber tree surgeon tree trimmer arboriculture exam certified arborist study guide urban forestry tree risk pruning exam",
+    "searchCases": [
+      [
+        "arborist",
+        "US"
+      ],
+      [
+        "isa certified arborist",
+        "US"
+      ],
+      [
+        "tree worker",
+        "US"
+      ]
+    ],
+    "related": [
+      "pesticide",
+      "epa608"
+    ]
+  },
+  "teacherLed": "an arboriculture or urban forestry program",
+  "facts": {
+    "answer": "The ISA Certified Arborist exam is the International Society of Arboriculture's credential exam for tree care professionals. It has 200 multiple-choice questions with four options each, of which 20 are unscored pretest questions, a time limit of 3.5 hours, and a passing score of 76 percent.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "200 multiple choice, 4 options each (180 scored, 20 unscored pretest)"
+      },
+      {
+        "label": "Time",
+        "value": "3.5 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "76%"
+      },
+      {
+        "label": "Delivery",
+        "value": "Computer-based at Pearson VUE, or paper-based through ISA partners"
+      }
+    ],
+    "basedOn": "the ISA Certified Arborist Program Guide (revised August 2025) and Examination Outline (Job Task Analysis 2022), checked December 2026",
+    "source": {
+      "name": "ISA Certified Arborist Program Guide",
+      "url": "https://www.isa-arbor.com/portals/0/assets/pdf/certification-applications/cert-application-certified-arborist.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free ISA Certified Arborist Practice Test 2026 - Arborist Exam Prep",
+    "metaDescription": "ISA Certified Arborist practice: 200 original questions on tree biology, pruning, tree risk, soil, diagnosis and safe work practices. Start free.",
+    "description": "Practice for the ISA Certified Arborist exam: 200 original questions across the ten domains of the ISA exam outline, from tree biology, identification and soil management to planting, pruning, diagnosis, trees and construction, tree risk, safe work practices and urban forestry. Four 50-question tests in the real exam's proportions with the 76% pass mark and an explanation on every question.",
+    "keywords": "ISA Certified Arborist practice test, arborist exam questions, certified arborist practice exam, ISA arborist exam 2026, arborist certification test, tree worker exam prep, arboriculture practice questions",
+    "currency": "USD",
+    "subtitle": "200 ISA Certified Arborist questions with the real 76% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 ISA Certified Arborist practice questions",
+      "4 practice tests of 50 questions with the 76% pass mark",
+      "Tests weighted like the ISA exam outline by domain",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Tree Biology & Identification to Safe Work Practices & Urban Forestry. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the ISA exam outline, with the same 76% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the ISA Exam Outline",
+    "blueprintIntro": "ISA publishes the share of the exam that comes from each of ten domains, based on its 2022 job task analysis, and the practice tests here keep that split in 50 questions. Safe work practices and pruning carry the most weight, with tree biology and tree risk close behind.",
+    "contentAreas": [
+      {
+        "name": "Tree Biology",
+        "weight": "11%"
+      },
+      {
+        "name": "Tree Identification and Selection",
+        "weight": "9%"
+      },
+      {
+        "name": "Soil Management",
+        "weight": "7%"
+      },
+      {
+        "name": "Installation and Establishment",
+        "weight": "9%"
+      },
+      {
+        "name": "Pruning",
+        "weight": "14%"
+      },
+      {
+        "name": "Diagnosis and Treatment",
+        "weight": "9%"
+      },
+      {
+        "name": "Trees and Construction",
+        "weight": "9%"
+      },
+      {
+        "name": "Tree Risk",
+        "weight": "11%"
+      },
+      {
+        "name": "Safe Work Practices",
+        "weight": "15%"
+      },
+      {
+        "name": "Urban Forestry",
+        "weight": "6%"
+      }
+    ],
+    "studyHeading": "How to Pass the ISA Certified Arborist Exam",
+    "studyTips": [
+      {
+        "title": "Start with how a tree works",
+        "body": "Pruning, planting, diagnosis and risk questions all lean on tree biology. Know what the cambium, xylem and phloem do, how a tree walls off decay, and where the absorbing roots are, and many later answers follow from that."
+      },
+      {
+        "title": "Learn the cut, not just the term",
+        "body": "Pruning is one of the two heaviest domains. Be able to place a cut at the branch collar, pick a lateral big enough for a reduction cut, say when to prune and how much, and explain why topping, flush cuts and lion tailing harm a tree."
+      },
+      {
+        "title": "Treat safety as its own subject",
+        "body": "Safe work practices is the largest domain. Go through personal protective equipment, electrical hazards, chain saws and chippers, climbing ropes, felling cuts and the job briefing one at a time, and learn the reason behind each rule."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 85% or better on all four practice tests before you book, so you have room above the 76% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "ISA Certified Arborist Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the ISA Certified Arborist exam and what is the passing score?",
+        "a": "The exam has 200 multiple-choice questions, each with four options and one correct answer, and you have 3.5 hours. Twenty of the 200 are unscored pretest questions that are not marked as such. ISA's program guide gives the passing score as 76 percent and notes that it can change when a new job task analysis is adopted."
+      },
+      {
+        "q": "What does the ISA Certified Arborist exam cover?",
+        "a": "The ISA exam outline lists ten domains with these weights: Safe Work Practices 15%, Pruning 14%, Tree Biology 11%, Tree Risk 11%, Tree Identification and Selection 9%, Installation and Establishment 9%, Diagnosis and Treatment 9%, Trees and Construction 9%, Soil Management 7% and Urban Forestry 6%. The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Who can take the ISA Certified Arborist exam?",
+        "a": "ISA asks for three years of full-time practical experience in arboriculture, or a mix of education and experience: for example a two-year degree with arboriculture courses plus two years of experience, or a four-year degree with arboriculture courses plus one year. The program guide sets out each route and what counts, so read it before you apply."
+      },
+      {
+        "q": "How is the exam taken, and what happens if I do not pass?",
+        "a": "You can sit the exam on a computer at a Pearson VUE test center or on paper at an event run by an ISA chapter or partner. Computer-based candidates see a result at the end of the exam. If you do not pass, the program guide lets you retake the exam once 30 days have passed since your last attempt. The credential lasts three years and is renewed with 30 continuing education units or by retaking the exam."
+      },
+      {
+        "q": "Are these the real ISA exam questions?",
+        "a": "No. ISA exam questions are confidential. Every question here is written by Tigertest from the published exam outline and from public ISA, extension, Forest Service and OSHA material, so it covers the same subjects without copying the exam. Tigertest is not affiliated with the International Society of Arboriculture. On the job, follow the current ANSI Z133 and A300 standards and your employer's procedures."
+      }
+    ],
+    "ctaHeading": "Ready to Become an ISA Certified Arborist?",
+    "ctaText": "Start for free. No account required. 200 questions across all ten domains of the exam outline.",
+    "teachClass": "an arboriculture class",
+    "teachWhat": "domains"
+  }
+}

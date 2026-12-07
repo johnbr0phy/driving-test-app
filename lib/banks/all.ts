@@ -508,3 +508,4 @@ import "./nbefuneral";
 import "./nabnha";
 import "./sgbcp";
 import "./ihsile";
+import "./isaarborist";

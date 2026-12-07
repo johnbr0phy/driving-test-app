@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  isaarborist: {
+    answer:
+      "The ISA Certified Arborist exam is the International Society of Arboriculture's credential exam for tree care professionals. It has 200 multiple-choice questions with four options each, of which 20 are unscored pretest questions, a time limit of 3.5 hours, and a passing score of 76 percent.",
+    rows: [
+      { label: "Questions", value: "200 multiple choice, 4 options each (180 scored, 20 unscored pretest)" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Pass mark", value: "76%" },
+      { label: "Delivery", value: "Computer-based at Pearson VUE, or paper-based through ISA partners" },
+    ],
+    basedOn: "the ISA Certified Arborist Program Guide (revised August 2025) and Examination Outline (Job Task Analysis 2022), checked December 2026",
+    source: { name: "ISA Certified Arborist Program Guide", url: "https://www.isa-arbor.com/portals/0/assets/pdf/certification-applications/cert-application-certified-arborist.pdf" },
+  },
   ihsile: {
     answer:
       "The ILE is the International Licensing Examination for Hearing Healthcare Professionals, the written exam of the International Hearing Society that most US states and several Canadian provinces use to license hearing aid specialists. It has 105 multiple-choice questions, 80 scored and 25 unscored pilot items, and a 2-hour limit. IHS recommends a passing score on a raw-score scale and does not publish it as a percentage; each licensing agency decides who passes.",

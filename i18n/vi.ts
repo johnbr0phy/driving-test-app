@@ -240,6 +240,13 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    arrtmammoCare: "Patient Care",
+    arrtmammoEquip: "Equipment, Digital Imaging & Technique",
+    arrtmammoQuality: "Quality Assurance & Quality Control",
+    arrtmammoAnatomy: "Anatomy & Localization",
+    arrtmammoPath: "Pathology & BI-RADS",
+    arrtmammoPosition: "Positioning & Views",
+    arrtmammoProc: "Imaging Exams & Interventional Procedures",
     ncleAnatomy: "Ocular Anatomy, Physiology & Pathology",
     ncleRefractive: "Refractive Errors & Optics",
     ncleInstruments: "Instrumentation",

@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  arrtmammo: {
+    answer:
+      "The ARRT Mammography exam is the postprimary certification and registration exam for mammographers from the American Registry of Radiologic Technologists. It has 115 scored questions plus unscored pilot questions, 150 minutes of test time, and a scaled score of 75 to pass.",
+    rows: [
+      { label: "Questions", value: "115 scored, plus unscored pilot questions" },
+      { label: "Time", value: "150 minutes of test time" },
+      { label: "Pass mark", value: "Scaled score of 75 (scores run 1 to 99)" },
+      { label: "Attempts", value: "3 within a 3-year period" },
+    ],
+    basedOn: "the ARRT Mammography Examination Content Specifications (implementation date September 1, 2025) and the ARRT 2026 Postprimary Eligibility Pathway Handbook, checked December 2026",
+    source: { name: "ARRT: Mammography Examination Content Specifications", url: "https://www.arrt.org/arrt-reference-documents/by-document-type/examination-content-specifications/" },
+  },
   ncle: {
     answer:
       "The NCLE Basic exam is the Contact Lens Registry Examination (CLRE), the national certification exam for contact lens technicians from the American Board of Opticianry and National Contact Lens Examiners (ABO-NCLE). It has 125 multiple-choice questions, some of them unscored pretest items, and lasts 2 hours. ABO-NCLE sets the passing score with the Modified Angoff method and does not publish a pass percentage.",

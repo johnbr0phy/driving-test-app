@@ -1,0 +1,229 @@
+{
+ "_": "Topic plan for the ARRT Mammography bank (2026-12-07). Topics follow the content outline of the ARRT Mammography Examination Content Specifications (implementation date September 1, 2025). group is the training set: 1 Patient Care, 2 Image Production, 3 Anatomy and Pathology, 4 Positioning and Views, 5 Exams and Interventional Procedures. The real exam is mostly direct knowledge items, so no caseShareMin is set. tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "patient preparation and communication",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "screening guidelines",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "results and density notification",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "risk factors",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "signs and symptoms",
+   "group": 1,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "treatment and receptor status",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "x-ray tube, beam and filtration",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "compression, grids and magnification",
+   "group": 2,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "detectors, tomosynthesis and technique display",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "labeling and image evaluation",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "MQSA personnel requirements",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "MQSA reports, records and audit",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "QA roles, accreditation and inspection",
+   "group": 2,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "technologist QC tests",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "medical physicist tests and dose",
+   "group": 2,
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "localization terminology",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "breast anatomy",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "lymphatics and blood supply",
+   "group": 3,
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "masses, asymmetries and distortion",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "calcifications",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "assessment categories and density",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "benign and high-risk lesions",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "malignant disease",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "CC and MLO standard views",
+   "group": 4,
+   "target": 16,
+   "min": 13,
+   "max": 19
+  },
+  {
+   "name": "additional and problem-solving views",
+   "group": 4,
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "implants",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "patient variance",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "screening and diagnostic exams",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "biopsy preparation and indications",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "biopsy technique and specimen imaging",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "localization and post-procedure care",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "breast ultrasound and MRI",
+   "group": 5,
+   "target": 3,
+   "min": 2,
+   "max": 5
+  }
+ ]
+}

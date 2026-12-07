@@ -452,6 +452,12 @@ export interface BatchOptions {
   gapMs?: number;
   successTimestampPaths?: (user: UserDoc) => string[];
   retryPolicy?: (user: UserDoc) => EmailRetryPolicy;
+  /** This run's cap, when the campaign has its own instead of MAX_BATCH. */
+  maxBatch?: number;
+  /** How many sends run at once (default 1). Each person is still sent to once. */
+  concurrency?: number;
+  /** Stop starting new sends at this time (ms), so a large run ends before the function limit. */
+  deadlineAt?: number;
 }
 
 export interface BatchResult {
@@ -462,51 +468,69 @@ export interface BatchResult {
   eligible: number;
   attempted: number;
   stoppedForQuota: boolean;
+  /** The run reached `deadlineAt` with people still to send to. */
+  stoppedForTime: boolean;
 }
 
 /**
- * Send up to MAX_BATCH emails, stopping immediately if the daily budget runs
- * out so the remaining users stay eligible for tomorrow's run.
+ * Send up to MAX_BATCH emails (or the campaign's own `maxBatch`), stopping
+ * immediately if the daily budget runs out, or at `deadlineAt`, so the
+ * remaining users stay eligible for tomorrow's run.
  */
 export async function processBatch(opts: BatchOptions): Promise<BatchResult> {
-  const batch = opts.users.slice(0, MAX_BATCH);
+  const cap = Number.isSafeInteger(opts.maxBatch) && opts.maxBatch! >= 0 ? opts.maxBatch! : MAX_BATCH;
+  const batch = opts.users.slice(0, cap);
   let sent = 0;
   let failed = 0;
   let skipped = 0;
   let attempted = 0;
   let stoppedForQuota = false;
+  let stoppedForTime = false;
+  let next = 0;
 
-  for (const user of batch) {
-    attempted++;
-    try {
-      const template =
-        typeof opts.template === "function" ? opts.template(user) : opts.template;
-      const html = buildHtml(template, user.uid, opts.extras?.(user) ?? {});
-      const subject =
-        typeof opts.subject === "function" ? opts.subject(user) : opts.subject;
-      const outcome = await sendCronEmail(user.uid, user.email, subject, html, opts.emailKey, opts.record?.(user) ?? {}, opts.sender, { gapMs: opts.gapMs, successTimestampPaths: opts.successTimestampPaths?.(user), retryPolicy: opts.retryPolicy?.(user), eligible: opts.eligible ? (data) => opts.eligible!(data, user) : undefined });
-      if (outcome === "sent") sent++;
-      else skipped++;
-    } catch (err) {
-      if (err instanceof QuotaExhaustedError) {
-        attempted--;
-        stoppedForQuota = true;
-        console.warn(
-          `[${opts.label}] daily email budget exhausted — stopping after ${sent} sent`
-        );
+  const worker = async () => {
+    while (!stoppedForQuota && !stoppedForTime && next < batch.length) {
+      if (opts.deadlineAt && Date.now() >= opts.deadlineAt) {
+        stoppedForTime = true;
         break;
       }
-      failed++;
-      console.error(`[${opts.label}] Failed for ${user.uid}:`, err);
+      const user = batch[next++];
+      attempted++;
+      try {
+        const template =
+          typeof opts.template === "function" ? opts.template(user) : opts.template;
+        const html = buildHtml(template, user.uid, opts.extras?.(user) ?? {});
+        const subject =
+          typeof opts.subject === "function" ? opts.subject(user) : opts.subject;
+        const outcome = await sendCronEmail(user.uid, user.email, subject, html, opts.emailKey, opts.record?.(user) ?? {}, opts.sender, { gapMs: opts.gapMs, successTimestampPaths: opts.successTimestampPaths?.(user), retryPolicy: opts.retryPolicy?.(user), eligible: opts.eligible ? (data) => opts.eligible!(data, user) : undefined });
+        if (outcome === "sent") sent++;
+        else skipped++;
+      } catch (err) {
+        if (err instanceof QuotaExhaustedError) {
+          attempted--;
+          if (!stoppedForQuota) {
+            console.warn(
+              `[${opts.label}] daily email budget exhausted — stopping after ${sent} sent`
+            );
+          }
+          stoppedForQuota = true;
+          break;
+        }
+        failed++;
+        console.error(`[${opts.label}] Failed for ${user.uid}:`, err);
+      }
     }
-  }
+  };
+  const lanes = Math.max(1, Math.min(8, Math.floor(opts.concurrency ?? 1)));
+  await Promise.all(Array.from({ length: lanes }, worker));
 
   console.log(
     `[${opts.label}] sent=${sent} failed=${failed} skipped=${skipped} eligible=${opts.users.length}` +
-      (stoppedForQuota ? " stoppedForQuota=true" : "")
+      (stoppedForQuota ? " stoppedForQuota=true" : "") +
+      (stoppedForTime ? " stoppedForTime=true" : "")
   );
 
-  return { sent, failed, skipped, eligible: opts.users.length, attempted, stoppedForQuota };
+  return { sent, failed, skipped, eligible: opts.users.length, attempted, stoppedForQuota, stoppedForTime };
 }
 
 // ── Cron auth ─────────────────────────────────────────────────────────────────

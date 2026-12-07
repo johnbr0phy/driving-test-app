@@ -84,5 +84,736 @@
       "S-12 PDF pp26,42"
     ],
     "sourceFact": "The shape of the deflector determines the spray pattern of water discharged from the sprinkler."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B01",
+    "question": "Which extinguishing arrangement is expressly excluded from the S-12 definition of a sprinkler system?",
+    "key": "Water-mist system",
+    "distractors": [
+      "Dry-pipe system",
+      "Antifreeze system",
+      "Deluge system"
+    ],
+    "explanation": "The FDNY definition expressly excludes water-mist extinguishing systems. Wet, dry, antifreeze and deluge arrangements remain sprinkler systems.",
+    "sourcePages": [
+      "S-12 PDF p24, Sprinkler System definition"
+    ],
+    "sourceFact": "Guide p24 defines a sprinkler system as a water extinguishing system other than a mist extinguishing system."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B02",
+    "question": "Why can a wet-pipe sprinkler discharge promptly when its heat-sensitive closure is released?",
+    "key": "Piping already contains water",
+    "distractors": [
+      "Release starts a tank-fill pump",
+      "All heads open simultaneously",
+      "Compressed air opens a dry valve"
+    ],
+    "explanation": "A wet-pipe system has water in its distribution piping before a sprinkler opens. It does not first need to exhaust the gas held in a dry-pipe system.",
+    "sourcePages": [
+      "S-12 PDF pp25-26"
+    ],
+    "sourceFact": "Wet-pipe system piping contains water and is connected to a supply, allowing immediate discharge from an opened sprinkler."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B04",
+    "question": "Why must occupied buildings protect water-filled sprinkler piping against exposure to freezing conditions?",
+    "key": "Ice can interrupt water delivery",
+    "distractors": [
+      "Cold air raises sprinkler ratings",
+      "Ice increases nozzle discharge",
+      "Cold air opens the alarm valve"
+    ],
+    "explanation": "The guide identifies frozen water lines as a cause of sprinkler failure. Preventing freezing preserves the path through which water must reach an open sprinkler.",
+    "sourcePages": [
+      "S-12 PDF p26"
+    ],
+    "sourceFact": "Guide lists frozen water lines among system failure causes and requires water-filled piping to be protected from freezing; no numeric threshold used."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B05",
+    "question": "What is the discharge sequence when a sprinkler opens on an antifreeze-filled branch?",
+    "key": "Antifreeze solution, then water",
+    "distractors": [
+      "Water, then antifreeze solution",
+      "Compressed air, then plain water",
+      "Water and nitrogen together"
+    ],
+    "explanation": "The solution initially occupying the piping leaves first, followed by water from the connected supply. This operating sequence does not establish permission to mix or install a particular antifreeze solution.",
+    "sourcePages": [
+      "S-12 PDF pp20,27"
+    ],
+    "sourceFact": "Antifreeze system definition states that antifreeze solution is discharged followed by water immediately upon sprinkler operation."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B06",
+    "question": "Which component prevents a dry sprinkler's extension from filling before the heat-sensitive element operates?",
+    "key": "Seal at the nipple inlet",
+    "distractors": [
+      "Check valve in the supply main",
+      "Cover plate below the ceiling",
+      "Pressure switch on the riser"
+    ],
+    "explanation": "A dry sprinkler has an inlet seal that excludes water from its extension nipple until operation. This is a feature of the sprinkler assembly, distinct from a dry-pipe system valve.",
+    "sourcePages": [
+      "S-12 PDF p21, Dry Sprinkler definition"
+    ],
+    "sourceFact": "Dry sprinkler is secured in an extension nipple with an inlet seal preventing entry of water until operation."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B07",
+    "question": "Which protection is required where sprinkler piping connects to a potable water supply?",
+    "key": "Backflow protection",
+    "distractors": [
+      "High-water alarm",
+      "Air-pressure regulator",
+      "Supplemental gravity tank"
+    ],
+    "explanation": "NYC Fire Code requires protection against backflow at a potable-water connection, in accordance with construction codes and DEP requirements. An alarm or extra supply does not prevent reverse flow into drinking water.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter9 PDF p2, FC901.4.6"
+    ],
+    "sourceFact": "FC901.4.6 requires fire protection systems connected to potable water to be protected against backflow under construction codes and DEP requirements."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B09",
+    "question": "Which arrangement serves unheated space with water held behind a valve by pressurized gas?",
+    "key": "Automatic dry-pipe system",
+    "distractors": [
+      "Automatic wet-pipe system",
+      "Wet-pipe antifreeze loop",
+      "Nonautomatic dry system"
+    ],
+    "explanation": "The guide describes automatic dry-pipe protection for areas that cannot be heated adequately. Pressurized air or nitrogen keeps water out of the distribution piping until the dry valve trips.",
+    "sourcePages": [
+      "S-12 PDF p28"
+    ],
+    "sourceFact": "Automatic dry-pipe systems are used where protected areas cannot be heated to prevent freezing; their piping contains air or nitrogen under pressure."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B10",
+    "question": "What does an automatic pneumatic pressure-maintenance device regulate in a dry-pipe sprinkler system?",
+    "key": "Air or nitrogen in the piping",
+    "distractors": [
+      "Supply-riser water pressure",
+      "Gravity-tank water level",
+      "Flow from operating heads"
+    ],
+    "explanation": "The device controls the compressed-air or nitrogen supply to maintain specified pneumatic limits. Its settings depend on the applicable system and manufacturer instructions.",
+    "sourcePages": [
+      "S-12 PDF pp24,28"
+    ],
+    "sourceFact": "Automatic pressure-maintenance device maintains pneumatic piping pressure within specified limits by controlling plant air, a compressor or nitrogen supply."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B11",
+    "question": "A dry valve trips without a sprinkler opening. Which supply condition could explain this?",
+    "key": "Sudden water-pressure surge",
+    "distractors": [
+      "Normal supply pressure",
+      "Higher system air pressure",
+      "Restricted outlet airflow"
+    ],
+    "explanation": "The guide identifies water hammer and unusually high supply pressure as possible causes of accidental dry-valve tripping. Required operating pressures must follow the valve manufacturer.",
+    "sourcePages": [
+      "S-12 PDF p29"
+    ],
+    "sourceFact": "Higher than normal water pressure or water hammer may cause accidental dry-valve trip; manufacturer instructions govern maintained pressure."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B12",
+    "question": "What causes the initial water-delivery delay after a sprinkler opens on a dry-pipe system?",
+    "key": "Time needed to release piping air",
+    "distractors": [
+      "Time needed to refill the tank",
+      "Time needed to notify dispatch",
+      "Time needed to open every head"
+    ],
+    "explanation": "Air must escape before the dry valve opens and water moves through the piping. A wet-pipe system already contains water, so it lacks this particular delay.",
+    "sourcePages": [
+      "S-12 PDF p29"
+    ],
+    "sourceFact": "Guide attributes dry-system delay between sprinkler opening and water discharge to the time required for air to leave the piping."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B13",
+    "question": "What operating purpose do accelerators and exhausters serve when fitted to a dry-pipe system?",
+    "key": "Shorten the valve-opening delay",
+    "distractors": [
+      "Increase branch-pipe water pressure",
+      "Maintain the storage tank level",
+      "Shorten the thermal-element response"
+    ],
+    "explanation": "Quick-opening devices help overcome the delay associated with releasing air from dry piping. They assist operation rather than replacing the sprinkler heat-sensitive elements.",
+    "sourcePages": [
+      "S-12 PDF pp29-30"
+    ],
+    "sourceFact": "Guide quick-opening-device section describes accelerators and exhausters as reducing time required for dry-valve opening."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B14",
+    "question": "Before detector activation, what limits leakage from a broken sprinkler in a detector-controlled preaction arrangement?",
+    "key": "Water held at the preaction valve",
+    "distractors": [
+      "Water diverted through the main drain",
+      "Automatic resealing of the broken head",
+      "Pump shutdown by the tamper switch"
+    ],
+    "explanation": "The preaction valve prevents water from entering the piping until the detection system operates it. An accidentally damaged sprinkler therefore need not immediately release supply water in this arrangement.",
+    "sourcePages": [
+      "S-12 PDF p30"
+    ],
+    "sourceFact": "Guide preaction description has normally water-free piping and a valve preventing water entry until fire detection opens it."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B15",
+    "question": "Which heat detector responds to rapid temperature increase rather than only a fixed threshold?",
+    "key": "Rate-of-rise detector",
+    "distractors": [
+      "Fixed-temperature sensor",
+      "Waterflow switch",
+      "Low-temperature alarm"
+    ],
+    "explanation": "A rate-of-rise device responds to a specified increase over a period of time. A fixed-temperature device instead waits for its set temperature.",
+    "sourcePages": [
+      "S-12 PDF p30"
+    ],
+    "sourceFact": "Preaction heat-responsive devices include fixed-temperature detectors and devices operating when room temperature increases a set amount in a given time."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B16",
+    "question": "Besides automatic detection, which means can deliberately operate the preaction valve described in the guide?",
+    "key": "Manual operating mechanism",
+    "distractors": [
+      "Alarm-silence control",
+      "Main-drain pressure gauge",
+      "Valve-position warning light"
+    ],
+    "explanation": "The guide explicitly provides for manual operation of a preaction valve. Silencing an alarm changes notification, not the valve release mechanism.",
+    "sourcePages": [
+      "S-12 PDF p30"
+    ],
+    "sourceFact": "Guide states that the preaction valve can also be operated manually."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B17",
+    "question": "How does a combined dry-pipe and preaction system operate if its heat-detection system fails?",
+    "key": "As a standard dry-pipe system",
+    "distractors": [
+      "As a water-filled wet-pipe system",
+      "As an open-head deluge system",
+      "As a manual dry-pipe system"
+    ],
+    "explanation": "The combined arrangement retains standard dry-pipe operation if heat detection fails. This fallback belongs to the combined system described in the guide, not every preaction design.",
+    "sourcePages": [
+      "S-12 PDF pp30-31"
+    ],
+    "sourceFact": "Combined dry-pipe/preaction description states that failure of heat detection leaves the system operating as a standard dry-pipe system."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B19",
+    "question": "Which fire characteristic particularly favors deluge protection over sprinklers that open individually as heated?",
+    "key": "Rapid spread through the hazard",
+    "distractors": [
+      "Rapid smoke buildup from smoldering",
+      "Prolonged heating at one small source",
+      "Localized flames beside a single head"
+    ],
+    "explanation": "Deluge protection is suited to hazards where fire can spread rapidly through an area. The guide gives hazardous occupancies as examples because widespread discharge can slow that spread.",
+    "sourcePages": [
+      "S-12 PDF p31, 7.4"
+    ],
+    "sourceFact": "Guide says deluge systems are needed where fire may spread rapidly and are suitable for hazardous occupancies."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B20",
+    "question": "How can water be supplied to normally empty piping in a nonautomatic dry sprinkler system?",
+    "key": "Fire department pumping at the FDC",
+    "distractors": [
+      "Automatic opening of a dry valve",
+      "Detector release of a deluge valve",
+      "Discharge from water-filled branches"
+    ],
+    "explanation": "The guide describes fire department pumping through the connection as one supply method. Some nonautomatic systems instead receive water through manual operation of a supply valve.",
+    "sourcePages": [
+      "S-12 PDF p31, 7.5"
+    ],
+    "sourceFact": "Nonautomatic dry piping is supplied when needed by pumping through the FDC; some systems also use manual water-control-valve operation."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B21",
+    "question": "How do window sprinklers provide their intended protection against an adjacent building fire?",
+    "key": "Curtain of water along the facade",
+    "distractors": [
+      "Fine fog across the roof space",
+      "Directed jet into the adjoining room",
+      "Cooling spray inside the window frame"
+    ],
+    "explanation": "Exposure sprinklers use open heads to form a water curtain on the building exterior. Their purpose differs from sprinklers directed at a fire within an occupied room.",
+    "sourcePages": [
+      "S-12 PDF p31"
+    ],
+    "sourceFact": "Guide describes exterior exposure or window sprinklers as open heads forming an external water curtain on building walls."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B22",
+    "question": "Which discharge arrangement identifies the perforated type among nonautomatic sprinkler systems?",
+    "key": "Holes spaced along one pipe",
+    "distractors": [
+      "Bulb heads on individual drops",
+      "Recessed nozzles behind cover plates",
+      "Upright heads on branch lines"
+    ],
+    "explanation": "The guide describes a perforated system as a single pipe drilled at intervals. Water exits those holes rather than separate automatic sprinkler closures.",
+    "sourcePages": [
+      "S-12 PDF p31"
+    ],
+    "sourceFact": "Perforated-pipe system definition is a single line of piping drilled at intervals for water discharge."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B23",
+    "question": "Which posted document helps the holder trace sprinkler piping and controls serving a garbage compactor?",
+    "key": "System layout drawing",
+    "distractors": [
+      "Head temperature rating chart",
+      "Pump performance curve",
+      "Annual flow-test certificate"
+    ],
+    "explanation": "The system sketch shows the compactor sprinkler arrangement and is accompanied by valve-location information. It helps the holder locate controls and other system components.",
+    "sourcePages": [
+      "S-12 PDF p32"
+    ],
+    "sourceFact": "Guide calls for a sketch of the entire compactor sprinkler system and control-valve location information in the compactor room."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B24",
+    "question": "What condition is a seal on a compactor sprinkler indicating valve intended to reveal?",
+    "key": "Unauthorized valve movement",
+    "distractors": [
+      "Low incoming water pressure",
+      "Sprinkler thermal-element release",
+      "Abnormally high piping temperature"
+    ],
+    "explanation": "A valve seal provides evidence of unauthorized operation. It does not measure water pressure or act as a temperature or sprinkler-operation sensor.",
+    "sourcePages": [
+      "S-12 PDF p32; p67, Control Valves"
+    ],
+    "sourceFact": "Compactor indicating valves are described as sealed open; p67 defines a seal as an easily removable device indicating unauthorized operation."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B25",
+    "question": "A trash fire develops in a building's disposal system. Which location must the holder avoid entering?",
+    "key": "Compactor chute",
+    "distractors": [
+      "Compactor room",
+      "Valve room",
+      "Entrance lobby"
+    ],
+    "explanation": "The guide says the holder must not enter the compactor chute to fight a fire. The chute is distinct from the compactor room, where the guide discusses limited use of a hose on small fires.",
+    "sourcePages": [
+      "S-12 PDF p32"
+    ],
+    "sourceFact": "Guide expressly prohibits the Certificate of Fitness holder from attempting to enter the compactor chute to put out a fire."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B27",
+    "question": "Which marking helps identify the performance characteristics of a sprinkler when checking its model?",
+    "key": "Sprinkler identification number",
+    "distractors": [
+      "Sprinkler inspection-card signature",
+      "Control-valve identification tag",
+      "Hydraulic placard demand figure"
+    ],
+    "explanation": "The SIN identifies sprinkler performance characteristics. A system placard describes hydraulic demand for the installation rather than identifying an individual sprinkler model.",
+    "sourcePages": [
+      "S-12 PDF pp24,38"
+    ],
+    "sourceFact": "SIN definition says the marking identifies performance characteristics; guide identifies its use on sprinkler heads."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B28",
+    "question": "With temperature and response matched, which replacement preserves an upright sprinkler's discharge characteristics?",
+    "key": "Upright, matching orifice",
+    "distractors": [
+      "Pendent, matching orifice",
+      "Upright, smaller orifice",
+      "Sidewall, larger orifice"
+    ],
+    "explanation": "The replacement must preserve the required orientation and orifice size as well as temperature and response. A pendent head or a different outlet size is not made equivalent simply by matching its thermal characteristics.",
+    "sourcePages": [
+      "S-12 PDF pp38,62"
+    ],
+    "sourceFact": "Replacement sprinkler characteristics include same RTI, temperature rating, discharge pattern and orifice size; work authorization is not inferred."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B29",
+    "question": "Which source should confirm whether an installed sprinkler model is subject to a recall?",
+    "key": "CPSC safety notice",
+    "distractors": [
+      "Original building permit",
+      "Latest visual inspection card",
+      "Riser hydraulic calculation sheet"
+    ],
+    "explanation": "The FDNY guide directs readers to CPSC recall information. Identification must be matched to the authoritative notice rather than inferred from an old caption or appearance alone.",
+    "sourcePages": [
+      "S-12 PDF p38"
+    ],
+    "sourceFact": "Guide identifies CPSC as the source listing recalled sprinkler heads; no particular model or manufacturing range is asserted."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B30",
+    "question": "Why must the factory coating remain intact on sprinklers installed in a chemically aggressive atmosphere?",
+    "key": "It shields vulnerable operating parts",
+    "distractors": [
+      "It raises the rated operating temperature",
+      "It increases the listed discharge area",
+      "It changes the required mounting direction"
+    ],
+    "explanation": "Corrosive atmospheres can weaken sprinkler parts, obstruct openings or delay operation. An intact protective coating helps shield the sprinkler from that environment.",
+    "sourcePages": [
+      "S-12 PDF p39"
+    ],
+    "sourceFact": "Guide says corrosive vapors can impair sprinklers and protective coatings must not be damaged during handling or replacement."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B31",
+    "question": "In a correctly installed pendent sprinkler, where is the deflector relative to the frame?",
+    "key": "Below the frame",
+    "distractors": [
+      "Above the frame",
+      "Beside the frame",
+      "Within the frame"
+    ],
+    "explanation": "A pendent sprinkler sends water downward against a deflector below its frame. The orientation is part of its design, not an interchangeable mounting choice.",
+    "sourcePages": [
+      "S-12 PDF p39"
+    ],
+    "sourceFact": "Guide describes pendent installation with deflector below frame and water directed downward against it."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B32",
+    "question": "How does water initially travel toward the deflector in a correctly installed upright sprinkler?",
+    "key": "Upward against the deflector",
+    "distractors": [
+      "Downward against the deflector",
+      "Sideways against the wall",
+      "Back toward the inlet connection"
+    ],
+    "explanation": "An upright sprinkler directs its initial water stream upward against the deflector. The deflector then distributes the water over the protected area.",
+    "sourcePages": [
+      "S-12 PDF pp25,40"
+    ],
+    "sourceFact": "Upright sprinkler definition and description specify water directed upward against the deflector."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B33",
+    "question": "Where does a sidewall sprinkler direct most of its water in relation to the nearby wall?",
+    "key": "Away from the adjacent wall",
+    "distractors": [
+      "Toward the adjacent wall",
+      "Upward against the ceiling",
+      "Equally toward both sides"
+    ],
+    "explanation": "The guide defines a sidewall sprinkler by a deflector that directs most water away from the adjacent wall. Its listed installation conditions still govern its use.",
+    "sourcePages": [
+      "S-12 PDF p24; pp40-41"
+    ],
+    "sourceFact": "Sidewall definition describes special deflectors discharging most water away from the nearby wall."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B34",
+    "question": "In a concealed sprinkler assembly, which event must precede opening of the sprinkler seal?",
+    "key": "Cover detachment",
+    "distractors": [
+      "Loss of supply pressure",
+      "Actuation of a smoke detector",
+      "FDC pressurization"
+    ],
+    "explanation": "The heat-sensitive plate detaches so the concealed sprinkler can operate without the cover obstructing it. The guide does not justify one universal temperature difference for all cover assemblies.",
+    "sourcePages": [
+      "S-12 PDF p41"
+    ],
+    "sourceFact": "Concealed sprinkler description says heat-sensitive cover detaches, allowing the sprinkler to operate; no numerical temperature difference used."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B35",
+    "question": "Which replacement is appropriate for a concealed sprinkler cover damaged during room decoration?",
+    "key": "Manufacturer's approved cover",
+    "distractors": [
+      "Any cover matching the ceiling color",
+      "Original cover repainted on site",
+      "Plate selected only by diameter"
+    ],
+    "explanation": "The guide requires a manufacturer-approved cover and prohibits field painting. Similar appearance or size does not establish that a substitute will release correctly.",
+    "sourcePages": [
+      "S-12 PDF p41"
+    ],
+    "sourceFact": "Guide says concealed sprinkler cover plates must not be painted and must be replaced with the manufacturer-approved plate."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B37",
+    "question": "What property separates standard-response and quick-response classifications when comparing otherwise suitable sprinkler heads?",
+    "key": "Thermal sensitivity",
+    "distractors": [
+      "Discharge direction",
+      "Thread connection size",
+      "Corrosion-resistant finish"
+    ],
+    "explanation": "Response classification describes sensitivity to heating, expressed through response time index. It is not simply an orifice, mounting or finish classification.",
+    "sourcePages": [
+      "S-12 PDF pp24,43"
+    ],
+    "sourceFact": "RTI definition measures thermal sensitivity; standard/quick response classifications use RTI. No universal bulb-diameter distinction asserted."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B38",
+    "question": "What distinguishes an ESFR sprinkler listing from an ordinary quick-response classification by itself?",
+    "key": "Suppression of specified high-challenge fires",
+    "distractors": [
+      "Coverage beyond standard sprinkler spacing",
+      "Resistance to corrosive atmospheres",
+      "Survival enhancement in dwelling rooms"
+    ],
+    "explanation": "ESFR identifies a fast-response sprinkler listed to suppress specified high-challenge hazards. A quick-response classification alone does not establish that suppression capability.",
+    "sourcePages": [
+      "S-12 PDF p21, ESFR definition"
+    ],
+    "sourceFact": "ESFR is a fast-response sprinkler listed for fire suppression capability for specific high-challenge fire hazards; p43 generalization is not used."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B39",
+    "question": "Which obstacle to effective water delivery do large-drop sprinkler heads particularly address?",
+    "key": "Strong upward fire plumes",
+    "distractors": [
+      "Shielding by solid rack shelves",
+      "Obstruction of underground supply piping",
+      "Cooling by upper-level sprinklers"
+    ],
+    "explanation": "Large drops are intended to penetrate the strong updrafts of high-challenge fires. The larger droplets address fire-plume behavior rather than refill or pressure-maintenance problems.",
+    "sourcePages": [
+      "S-12 PDF p43, 10.1.4"
+    ],
+    "sourceFact": "Guide says large-drop sprinkler heads discharge large water drops to break through strong updrafts in high-challenge fires."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B40",
+    "question": "What are integral shields on intermediate-level rack heads designed to keep off their operating elements?",
+    "key": "Discharge from higher sprinklers",
+    "distractors": [
+      "Heat rising from lower storage",
+      "Pressure surges in the supply pipe",
+      "Air escaping from auxiliary drains"
+    ],
+    "explanation": "The shields protect the heat-sensitive operating elements against water discharged from sprinklers above. They are not intended to shield those elements from the fire they must detect.",
+    "sourcePages": [
+      "S-12 PDF p23, Intermediate Level Sprinkler definition"
+    ],
+    "sourceFact": "Intermediate-level/rack storage sprinklers have integral shields protecting operating elements from discharge from higher sprinklers."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B41",
+    "question": "What is the specific life-safety purpose stated in the guide for a residential sprinkler?",
+    "key": "Improving survival in the fire-origin room",
+    "distractors": [
+      "Protecting adjoining buildings from exposure",
+      "Preventing ignition inside storage racks",
+      "Maintaining visibility throughout stairwells"
+    ],
+    "explanation": "The guide defines residential sprinklers as tested to enhance survivability in the room where the fire starts. This purpose does not by itself establish every occupancy installation requirement.",
+    "sourcePages": [
+      "S-12 PDF p24, Residential Sprinkler definition"
+    ],
+    "sourceFact": "Residential sprinkler definition states specifically tested to enhance survivability in the room of fire origin and listed for dwelling units."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B42",
+    "question": "Why may sprinklers near drying ovens need higher temperature ratings than sprinklers in ordinary offices?",
+    "key": "Avoiding release from normal operating heat",
+    "distractors": [
+      "Compensating for higher supply water pressure",
+      "Increasing spray reach around nearby machinery",
+      "Allowing additional time for smoke detection"
+    ],
+    "explanation": "Normal heat from ovens or drying processes can be high enough to operate an unsuitable sprinkler. The temperature rating must suit that environment without importing a universal numeric threshold.",
+    "sourcePages": [
+      "S-12 PDF p44, prose below rating chart"
+    ],
+    "sourceFact": "Guide says normally hot locations require higher-temperature heads to prevent discharge at the wrong time; no chart values reproduced."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B43",
+    "question": "When can jockey-pump control valves qualify for the NYC exception from electrical supervision?",
+    "key": "When sealed or locked open",
+    "distractors": [
+      "When sealed or locked closed",
+      "When accessible from the pump room",
+      "When supplied by a separate tank"
+    ],
+    "explanation": "FC903.4 excepts jockey-pump control valves that are sealed or locked in the open position. This exception concerns electrical supervision, not permission to omit inspection or maintenance.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter9 PDF p14, FC903.4 exception4"
+    ],
+    "sourceFact": "FC903.4 exception4 identifies jockey-pump control valves sealed or locked in the open position."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B44",
+    "question": "Which feature distinguishes a concealed sprinkler from an otherwise similar recessed sprinkler installation?",
+    "key": "Heat-sensitive cover plate",
+    "distractors": [
+      "Sprinkler identification marking",
+      "Integral glass-bulb element",
+      "Threaded inlet connection"
+    ],
+    "explanation": "The guide defines a concealed sprinkler as a recessed sprinkler with a cover plate. Recessing the body above the ceiling alone does not make it concealed.",
+    "sourcePages": [
+      "S-12 PDF p20, Concealed Sprinkler; p24, Recessed Sprinkler"
+    ],
+    "sourceFact": "Concealed is a recessed sprinkler with a cover plate; recessed means all or part of body apart from shank thread is above ceiling."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B45",
+    "question": "A sprinkler has hard deposits around its operating element. Which maintenance approach is appropriate?",
+    "key": "Replacement of the head",
+    "distractors": [
+      "Noncontact vacuuming",
+      "Low-pressure air cleaning",
+      "Soft-bristle brushing"
+    ],
+    "explanation": "Hard deposits may prevent operation, and attempts to remove them can damage the sprinkler. The guide permits noncontact compressed air or vacuum removal only for light dust.",
+    "sourcePages": [
+      "S-12 PDF pp44-45"
+    ],
+    "sourceFact": "Guide requires replacement for hard loading; light dust may be removed by compressed air or vacuum without equipment touching the sprinkler."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B46",
+    "question": "When must protective shipping caps and straps be removed from installed glass-bulb sprinklers?",
+    "key": "Before the system enters service",
+    "distractors": [
+      "After the first scheduled flow test",
+      "When a detector first activates",
+      "During the next annual head inspection"
+    ],
+    "explanation": "Protective caps and straps are shipping safeguards, not operating components. The guide warns that leaving them on can prevent sprinkler operation.",
+    "sourcePages": [
+      "S-12 PDF pp45,62"
+    ],
+    "sourceFact": "Guide p45 says remove caps/straps at installation; p62 says remove before putting system in service because sprinkler will fail to operate with them."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B47",
+    "question": "What is the minimum spare-head supply for an R-2 building's NYC-compliant NFPA 13R sprinkler system?",
+    "key": "Three sprinklers",
+    "distractors": [
+      "Six sprinklers",
+      "Twelve sprinklers",
+      "Twenty-four sprinklers"
+    ],
+    "explanation": "FC903.5.2 permits a three-spare minimum for the specified NFPA 13R system. The general minimum is six, and spares must represent the installed sprinklers.",
+    "sourcePages": [
+      "NYC Fire Code 2022 chapter9 PDF p16, FC903.5.2(3)"
+    ],
+    "sourceFact": "FC903.5.2(3) requires six representative spare heads except at least three for systems installed under NFPA13R as modified by FC Appendix B."
+  },
+  {
+    "category": "s12Systems",
+    "segment": "SYS",
+    "objectiveId": "B48",
+    "question": "What tools belong in the spare-head cabinet for installing the different replacement models?",
+    "key": "Type-specific sprinkler wrenches",
+    "distractors": [
+      "Smooth-jaw adjustable wrenches",
+      "Padded general-purpose pliers",
+      "Pipe wrenches sized to the branch"
+    ],
+    "explanation": "The guide requires proper sprinkler wrenches with the spare heads. General gripping tools can be unsuitable for the sprinkler and are not substitutes for the specified wrench.",
+    "sourcePages": [
+      "S-12 PDF p45, 10.4"
+    ],
+    "sourceFact": "Guide says spares must represent installed types with proper wrenches provided in the spare-head cabinet."
   }
 ]

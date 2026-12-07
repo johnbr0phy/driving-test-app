@@ -334,13 +334,8 @@ export default async function StateDMVPracticeTestPage({
             {landingInfo.seo?.h1 ?? `Free ${state.name} Permit Practice Test 2026`}
           </h1>
           <p className="text-lg md:text-xl text-gray-700 dark:text-gray-200 mb-8 max-w-2xl mx-auto">
-            The {state.name} {state.dmvName} permit test has{" "}
-            <strong>{state.writtenTestQuestions} multiple-choice questions</strong>{" "}
-            and requires a <strong>{state.passingScore}% score</strong> ({rawPassing}{" "}
-            correct) to pass. Applicants must be at least{" "}
-            <strong>{permitAgeText(state.minPermitAge, "en")}</strong>. Tigertest has 200 practice
-            questions written from the official {landingInfo.handbookName}: {DMV_FREE_COUNTS.freeQuestions} questions
-            and {DMV_FREE_COUNTS.freeTests} practice tests are free, with no account needed.
+            {DMV_FREE_COUNTS.questions} practice questions from the official {landingInfo.handbookName},{" "}
+            {stateQuestionCount} of them on {state.name} law. Free to start, no account needed.
           </p>
           <Button asChild
               size="lg"

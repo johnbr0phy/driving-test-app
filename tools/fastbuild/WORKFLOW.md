@@ -265,6 +265,10 @@ Check this against the first run's numbers and record them in the run log.
   reading and a file over the fetch limit both count as "cannot be read".
 - A free-disk check inside the workflow: stop starting agents on the first ENOSPC and report
   unsaved exams as "not started". Today the coordinator checks before each chunk.
+- Before each chunk the coordinator also checks the plan's builder allowance: on Dec 7 2026 a
+  chunk of six started with none left and stopped in research. Do not open the new pages with a
+  local dev server on the Mac: one server took it to 10 GB of swap and 2 GB of free disk the same
+  night. Check them on the live site after the release.
 - The workflow cannot see which model an agent really ran on. When the builder allowance runs
   out the coordinator must stop starting builds and ask John, not fall back quietly (Dec 3 to 6
   2026: four runs went on with another model).

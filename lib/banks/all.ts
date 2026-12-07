@@ -510,3 +510,4 @@ import "./sgbcp";
 import "./ihsile";
 import "./isaarborist";
 import "./ncccorigger";
+import "./hazwoper";

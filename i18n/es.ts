@@ -240,6 +240,16 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    hzwRegs: "Scope, Site Program & Training",
+    hzwHazard: "Hazard Recognition, Exposure Limits & Labels",
+    hzwSite: "Site Characterization & Site Control",
+    hzwMonitor: "Air Monitoring & Confined Spaces",
+    hzwDrums: "Drums & Containers",
+    hzwPpe: "Levels of Protection & PPE",
+    hzwResp: "Respirators",
+    hzwDecon: "Decontamination & Sanitation",
+    hzwMedical: "Medical Surveillance & Heat Stress",
+    hzwEmergency: "Emergency Response",
     ncrigScope: "Scope of the Rigging Activity",
     ncrigTechnical: "Rigging Technical Knowledge",
     ncrigInspection: "Rigging Inspection",

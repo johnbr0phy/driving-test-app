@@ -44,6 +44,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  hazwoper: {
+    answer:
+      "HAZWOPER is OSHA's Hazardous Waste Operations and Emergency Response standard, 29 CFR 1910.120. General site workers at a hazardous waste cleanup need 40 hours of off-site instruction and at least three days of supervised field experience before they work on site, then 8 hours of refresher training every year. OSHA sets no exam, question count or pass mark for the course; any final exam is set by the training provider.",
+    rows: [
+      { label: "Required by", value: "OSHA 29 CFR 1910.120 (1926.65 in construction)" },
+      { label: "Initial training", value: "40 hours off site plus 3 days of supervised field experience" },
+      { label: "Refresher", value: "8 hours every year" },
+      { label: "Exam and pass mark", value: "Set by the training provider, not by OSHA" },
+    ],
+    basedOn: "the text of OSHA's HAZWOPER standard, 29 CFR 1910.120, checked December 2026",
+    source: { name: "OSHA: 29 CFR 1910.120 Hazardous waste operations and emergency response", url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.120" },
+  },
   ncccorigger: {
     answer:
       "CCO (the National Commission for the Certification of Crane Operators, NCCCO) certifies Rigger Level I and Signalperson as two separate credentials. Each has its own written exam of 60 multiple-choice questions in 60 minutes, with no calculator permitted, plus a practical exam. Candidates must be at least 18, and each certification is valid for five years.",

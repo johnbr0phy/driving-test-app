@@ -4405,7 +4405,8 @@
       "sells": 1.0,
       "search": [
         "security officer singapore"
-      ]
+      ],
+      "notDuplicate": "Singapore's security officer licensing units follow PLRD rules and Singapore law; ausecurity is the Australian security licence course."
     },
     {
       "id": "hkiiqe2",
@@ -6229,6 +6230,99 @@
       ],
       "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell).",
       "notDuplicate": "Singapore's Food Safety Course Level 1 follows the SFA rules and the WSQ assessment for Singapore food handlers; ukfood, ukfood3 and foodhandler follow UK and US law."
+    },
+    {
+      "id": "fdnys12",
+      "name": "FDNY S-12 Citywide Sprinkler Systems Certificate of Fitness",
+      "owner": "FDNY",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "fdnyf03",
+        "security"
+      ],
+      "sells": 1.0,
+      "search": [
+        "s12",
+        "s-12",
+        "fdny s12",
+        "sprinkler certificate of fitness"
+      ],
+      "note": "Draft bank of 200 from November 2026, unmerged; rebuilt through the fast build from 2026-12-08. "
+    },
+    {
+      "id": "sgcomgi",
+      "name": "Singapore Commercial General Insurance (ComGI)",
+      "owner": "SCI",
+      "region": "SG",
+      "engine": "v1",
+      "siblings": [
+        "sgpgi",
+        "sgm5"
+      ],
+      "sells": 1.0,
+      "search": [
+        "comgi",
+        "commercial general insurance"
+      ],
+      "note": "Draft bank of 200 from November 2026, unmerged; rebuilt through the fast build from 2026-12-08. ",
+      "notDuplicate": "SCI's ComGI is its own module on commercial property, liability, marine and engineering cover; sgbcp covers basic insurance principles, sgpgi personal lines, and pnc is the US licence exam."
+    },
+    {
+      "id": "flpersonal",
+      "name": "Florida Personal Lines Agent (20-44)",
+      "owner": "Florida Department of Financial Services / Pearson VUE",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "pnc",
+        "txpersonal"
+      ],
+      "sells": 1.0,
+      "search": [
+        "florida 20-44",
+        "florida personal lines",
+        "20-44 license"
+      ],
+      "note": "Draft bank of 200 from November 2026, unmerged; rebuilt through the fast build from 2026-12-08. Build to the Pearson VUE outline effective January 1, 2027, not the 2026 one. The outline changes on that date; the exam is not retired.",
+      "notDuplicate": "Florida's 20-44 licence has its own Pearson VUE exam limited to personal lines; pnc covers the general lines licence, and ukaplh is the UK alcohol personal licence."
+    },
+    {
+      "id": "nycfood",
+      "name": "NYC Food Protection Certificate",
+      "owner": "NYC Department of Health and Mental Hygiene",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "foodmgr",
+        "foodhandler"
+      ],
+      "sells": 1.0,
+      "search": [
+        "nyc food protection",
+        "food protection certificate",
+        "nyc food handler"
+      ],
+      "note": "Draft bank of 200 from November 2026, unmerged; rebuilt through the fast build from 2026-12-08. "
+    },
+    {
+      "id": "hutruck",
+      "name": "Hungary Category C lorry theory (C kategória)",
+      "owner": "KAV",
+      "region": "HU",
+      "engine": "v1",
+      "siblings": [
+        "hukresz",
+        "hugki"
+      ],
+      "sells": 1.0,
+      "search": [
+        "c kategória",
+        "teherautó kresz",
+        "c kategóriás teszt"
+      ],
+      "note": "Draft bank of 200 from November 2026, unmerged; rebuilt through the fast build from 2026-12-08. Native Hungarian (language hu).",
+      "notDuplicate": "Category C lorry theory has its own KAV papers; hukreszmoto is the motorcycle category and hugki is the professional driver CPC taken as well as the licence."
     }
   ]
 }

@@ -30,6 +30,10 @@ const SURFACE_MODEL = A.surfaceModel || 'sonnet' // options-only reader, confirm
 // Exams that passed every gate in an earlier run but were never wired (their tools/next100/<id>/
 // and bank are in the checkout): they skip straight to Integrate.
 const PREBUILT = A.prebuilt || []
+// Unfinished banks from earlier runs (Dec 8 2026): a folder holding <id>/ with the old sources.md,
+// question rows and review notes. They save research and writing; they skip no gate.
+const DRAFTS = A.drafts || ''
+const DRAFT_IDS = A.draftIds || []
 if ((!IDS.length && !PREBUILT.length) || !BRANCH) throw new Error('args: {ids: ["bcba", ...], branch: "claude/...", prebuilt?: [...]}')
 // 64 since Dec 7 2026 (John asked for 50 overnight). The runtime runs about ten agents at a time
 // and queues the rest; integration is done eight exams at a time, with a push after each group.
@@ -212,7 +216,7 @@ const results = await pipeline(BUILD_IDS, async (id) => {
   const r = await agent(`${COMMON} ${ONLY(id)} ${FETCH} ${CAP(SEARCH.research)}
 Save as you go: write sources.md as soon as the first source is read and add to it after each one, so a stopped run keeps the research (Dec 7 2026: five exams had read their sources and saved nothing when the disk filled).
 Your first search is for the owner's own page for this exam: if the owner says it is retired, no longer offered, or replaced within three months, stop and return failed with reason "retired: <date> <replacement, if any>" (Dec 4 2026, az204; Dec 7 2026, nbrctmc).
-Build the research and fact sheet for the practice exam with id "${id}". Its entry (name, owner, region, siblings, notes) is in tools/queue/backlog.json.
+${DRAFT_IDS.includes(id) ? `An unfinished draft of this exam is in ${DRAFTS}/${id}/ (read only): its sources.md, question rows, spec and review notes. Read the sources and review notes first. Re-open each official source you rely on, check it is current, and record it with today's date; a draft's word for a fact is not a source. Take facts from the draft's questions where a source confirms them and they pass the level test, drop the rest, and fix what its review notes say went wrong.\n` : ''}Build the research and fact sheet for the practice exam with id "${id}". Its entry (name, owner, region, siblings, notes) is in tools/queue/backlog.json.
 If tools/next100/${id}/ already holds sources.md or facts.py from an earlier run (a DEFERRED.md says why it stopped), read them first and build on them: keep sources fetched in the last 30 days, re-check the rest, and fix what the deferral names before anything else.
 First run: npx tsx scripts/check-duplicates.ts ${id}. If it exits 1, stop and return failed with reason "duplicate: <its first line>".
 Follow tools/fastbuild/BUILDER.md sections 1 to 3 exactly: sources.md, facts.py, spec.json. Write NO question files yet. Read tools/fastbuild/SPEC.md and tools/fastbuild/example.spec.json for the spec, and one nearby exam's docs/exams/<id>.md for tone. Do not read tools/next100/BRIEF.md or the exam-bank skill.
@@ -273,7 +277,7 @@ Remove these facts from tools/next100/${id}/facts.py and add nothing (also from 
   // Questions from approved facts only.
   const w = await agent(`${COMMON} ${ONLY(id)}
 Write the questions for exam "${id}": tools/fastbuild/BUILDER.md sections 4 and 5. The fact sheet tools/next100/${id}/facts.py is approved: every key is one of its facts and every source tag starts with that fact id. Do not add facts. Before handing off, read each category's options with the stems covered and rewrite any item whose key you can pick from form alone.
-Lessons from earlier runs (Dec 2026): prefix every category key with the exam id; a US display name must not start with "New"; keep options that open with The/A/An under 25% of the bank; never add a search alias that opens your exam for another exam's name (check with tests/test-search-aliases.test.cjs); the stem states every condition the key depends on (the Act, the jurisdiction, the version, the deciding detail of the case); an explanation claims no more than the fact and its source say.
+${DRAFT_IDS.includes(id) ? `The old draft's questions are in ${DRAFTS}/${id}/ (read only). Reuse one only when its key is an approved fact and it meets every rule in section 4, usually after rewriting its wrong options; write the rest new. If its review notes say the options gave the key away, do not carry those option sets over.\n` : ''}Lessons from earlier runs (Dec 2026): prefix every category key with the exam id; a US display name must not start with "New"; keep options that open with The/A/An under 25% of the bank; never add a search alias that opens your exam for another exam's name (check with tests/test-search-aliases.test.cjs); the stem states every condition the key depends on (the Act, the jurisdiction, the version, the deciding detail of the case); an explanation claims no more than the fact and its source say.
 Finish when python3 -I tools/fastbuild/check_bank.py tools/next100/${id} --require-facts prints ALL PASS. Return ok with the bank file path in notes, or failed with the reason.`,
     { label: `write:${id}`, phase: 'Write', schema: STEP, model: BUILD_MODEL })
   if (!w || w.status !== 'ok') return fail(w?.reason || 'writer died')

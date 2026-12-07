@@ -269,6 +269,24 @@ Check this against the first run's numbers and record them in the run log.
 - Record the review models per exam in a local, uncommitted log. The repo bans model names in
   pushed files.
 
+- A search budget per exam (Dec 7 2026: 23 of 30 exams were blocked with nothing read). The
+  200 web searches of a run are shared by every agent, and the first few research agents used
+  them all. The later builders could not search, and they may fetch only URLs their own search
+  returned. Three parts: (1) the workflow starts research in waves and gives each exam a fixed
+  number of searches (6 to 8), which `BUILDER.md` section 1 now asks of the builder; (2) the
+  picks step records the owner's outline and handbook URLs per exam, and builders may fetch
+  those and any link on the owner's own site without a search; (3) when a search is refused
+  for budget, the workflow stops starting new research and reports the exams as "not started",
+  not failed, so the next run picks them up first. The 23 exams blocked this way need no rebuild
+  work: none wrote a file.
+- Fact-gate replacements need a search too. coa and sgbcp were deferred on Dec 7 2026 because
+  the budget was gone when the gate asked for replacement facts. Keep a reserve (about 20
+  searches) for fact-gate rounds, or run the gate's fix step only from sources cached on disk
+  and say so in the prompt.
+- `check_facts.py` should fail a sheet where any topic has fewer than two facts, and warn when
+  a category has under 75% of its pool, so a short sheet is caught before the gate (nabnha lost
+  its only fact for one topic; coa had four segments short after 39 cuts).
+
 - Clinical exams: the source check (step 5b) reads against the fact sheet and opens a source only
   for facts that change or look doubtful. The fnp rebuild used one reviewer per 50 questions who
   opened every cited source; add that depth for clinical exams if the lighter check misses keys.
@@ -284,3 +302,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-06 | aucapstone, nzewrb, ieelect2, cswip, uk2391 | 1 (uk2391) | aucapstone, nzewrb, ieelect2, cswip (fact gate, 2 to 4 facts still failing after 2 rounds; failing facts not recorded) | Fact gate deferrals again. uk2391 cuts: common-sense compliant answers, document history, one incident or one article's data; in questions, no source named where guidance varies, stems needing a reread. Options-only 53%, blind 0.965. |
 | 2026-12-06 | cosmoinstructor, sgbcp, accama, carssteam (never pushed; rescued on Dec 7) | 2 (accama, carssteam) | cosmoinstructor (6 replacement facts, two segments short), sgbcp (1 replacement fact, no segment short) | Common-sense facts again (names and orders that give the answer away), then one source's rule stated as universal. Options-only 42% (accama) and 54% (carssteam). In questions, stems that needed a second read. |
 | 2026-12-07 | pipeline change, no build | | | Review of every build PR since Nov 30: fact gate drops instead of deferring, source check for every exam, fix and re-read loop, complete-answers check, grouped integration, deferred research committed, free theme colour, up to 64 exams a run. |
+| 2026-12-07 | coa, abo, ncle, nabnha, arrtmammo, nbefuneral, ihsile, cpo, isaarborist, nicetfa1, ncccorigger, hazwoper, hazmatops, flagger, eparrp, waterdist, iccb1, nascla, cwi, fdnyf01, flcam, series57, cble, nnasigning, huhorgasz, huvadasz, huhajo, nzdg, sgbcp, caific (nbrctmc dropped as retired) | 4 (abo, ncle, arrtmammo, nbefuneral) | coa, sgbcp (fact gate: categories short after cuts, no searches left for replacements), nabnha (fact gate: one topic left with no fact); 23 others never started research | The run's shared 200 web searches were used up by the first few exams, so 23 exams read no source and two could not replace cut facts. In the four built banks: common-sense and repeated facts, source-dependent figures with no source named, distractors that were real practices. Options-only 42 to 60%, blind 0.995 to 1. |

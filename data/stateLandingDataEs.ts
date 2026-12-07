@@ -17,7 +17,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   AK: {
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas el examen escrito de Alaska, puedes repetirlo al día siguiente. Deberás pagar la tarifa del examen nuevamente por cada intento.",
-    handbookUrl: "https://doa.alaska.gov/dmv/dlmanual/dlman.pdf",
+    handbookUrl: "https://dmv.alaska.gov/media/t5ef5vi2/dlman.pdf",
     handbookName: "Alaska Driver Manual",
     notableRules: [
       "Los titulares de permiso menores de 18 años deben mantener el permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
@@ -124,7 +124,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookName: "Florida Driver's Handbook",
     notableRules: [
       "Florida requiere completar un curso de Educación sobre Leyes de Tránsito y Abuso de Sustancias (TLSAE) antes de obtener un permiso de aprendizaje.",
-      "Los conductores menores de 18 años no pueden conducir entre las 11:00 PM y las 6:00 AM (o de 1:00 AM a 5:00 AM con un permiso de trabajo válido)."
+      "Un conductor con licencia de 16 años solo puede conducir entre las 6 a.m. y las 11 p.m., y uno de 17 años solo entre las 5 a.m. y la 1 a.m., salvo que vaya o vuelva del trabajo o lo acompañe un conductor con licencia de 21 años o más."
     ],
     neighboringSlugs: ["georgia", "alabama"],
     onlineTestInfo: "No, el examen de conocimientos Clase E de Florida debe tomarse en persona en una oficina del FLHSMV o en un centro de exámenes autorizado. El curso TLSAE puede completarse en línea."

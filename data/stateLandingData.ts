@@ -40,7 +40,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   AK: {
     retakeWaitTime: "1 day",
     retakeInfo: "If you fail the Alaska written test, you can retake it the following day. You will need to pay the testing fee again for each attempt.",
-    handbookUrl: "https://doa.alaska.gov/dmv/dlmanual/dlman.pdf",
+    handbookUrl: "https://dmv.alaska.gov/media/t5ef5vi2/dlman.pdf",
     handbookName: "Alaska Driver Manual",
     notableRules: [
       "Permit holders under 18 must hold the permit for at least 6 months before taking the road test.",
@@ -162,7 +162,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Florida Driver's Handbook",
     notableRules: [
       "Florida requires completion of a Traffic Law and Substance Abuse Education (TLSAE) course before getting a learner's permit.",
-      "Drivers under 18 cannot drive between 11:00 PM and 6:00 AM (or 1:00 AM to 5:00 AM with a valid work permit)."
+      "A 16-year-old license holder may drive only between 6 a.m. and 11 p.m., and a 17-year-old only between 5 a.m. and 1 a.m., unless driving to or from work or with a licensed driver 21 or older."
     ],
     neighboringSlugs: ["georgia", "alabama"],
     seo: {

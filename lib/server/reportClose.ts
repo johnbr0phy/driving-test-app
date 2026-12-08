@@ -10,16 +10,18 @@ import type { Firestore } from "firebase-admin/firestore";
 // - fixed: the question was changed. Reply "you were right, we fixed it".
 // - right: the audit checked the question against its sources and the key
 //   stands. Reply with the answer and its explanation.
-// - null: closed without a reply (the question left the bank, or the audit
-//   could not settle a doubt and kept the question as it is).
+// - kept: the audit could not settle a doubt and kept the question as it is.
+// - removed: the question left the bank.
+// Every one gets a reply when the student left an email (lib/reportOutcome.ts).
 
-export type ReplyOutcome = "fixed" | "right";
+import type { ReplyOutcome } from "@/lib/reportOutcome";
+export type { ReplyOutcome };
 
 export async function closeQuestionReports(
   db: Firestore,
   questionId: string,
   status: "fixed" | "dismissed",
-  reply: ReplyOutcome | null,
+  reply: ReplyOutcome,
   reason: string,
 ): Promise<number> {
   const snap = await db.collection("questionReports").where("questionId", "==", questionId).get();
@@ -28,7 +30,7 @@ export async function closeQuestionReports(
   const closedAt = new Date().toISOString();
   const batch = db.batch();
   for (const d of open) {
-    batch.update(d.ref, { status, closedAt, closedReason: reason.slice(0, 300), ...(reply ? { replyOutcome: reply } : {}) });
+    batch.update(d.ref, { status, closedAt, closedReason: reason.slice(0, 300), replyOutcome: reply });
   }
   await batch.commit();
   return open.length;

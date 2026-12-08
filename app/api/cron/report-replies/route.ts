@@ -3,11 +3,10 @@
  * (vercel.json), after the morning question audit has judged the day's reports.
  *
  * The audit closes each report itself (lib/server/reportClose.ts) and records
- * the reply: "fixed" (the question was changed) or "right" (checked against
- * the sources, the answer stands). This sends it, once per report, to the
- * account email or the email a guest left (emailReporter in
- * lib/server/reportReply.ts, in the language they reported in). Reports closed
- * with no reply, or with no email, get nothing. Transactional: they asked us,
+ * the reply (lib/reportOutcome.ts): fixed, right, kept or removed. Every
+ * closed report gets one, once, at the account email or the email a guest
+ * left (emailReporter in lib/server/reportReply.ts, in the language they
+ * reported in). Only a report with no email gets nothing. Transactional: they asked us,
  * so it is not a campaign and does not count in CAMPAIGN_CRON_COUNT.
  * `?dry=1` lists what it would send.
  */
@@ -15,6 +14,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAdminDb } from "@/lib/firebase-admin";
 import { verifyCronSecret } from "@/lib/cron-email";
 import { emailReporter } from "@/lib/server/reportReply";
+import { replyOutcomeOf } from "@/lib/reportOutcome";
 
 export const maxDuration = 120;
 
@@ -30,18 +30,16 @@ export async function GET(req: NextRequest) {
   const snap = await db.collection("questionReports").where("closedAt", ">=", since).get();
   const due = snap.docs.filter((d) => {
     const r = d.data();
-    return (r.replyOutcome === "fixed" || r.replyOutcome === "right") && r.email && !r.emailedAt && !r.replySkipped;
+    return replyOutcomeOf(r) && r.email && !r.emailedAt;
   });
   if (dry) {
-    return NextResponse.json({ dry: true, due: due.length, sample: due.slice(0, 20).map((d) => ({ id: d.id, examId: d.data().examId, questionId: d.data().questionId, outcome: d.data().replyOutcome })) });
+    return NextResponse.json({ dry: true, due: due.length, sample: due.slice(0, 20).map((d) => ({ id: d.id, examId: d.data().examId, questionId: d.data().questionId, outcome: replyOutcomeOf(d.data()) })) });
   }
 
   const counts: Record<string, number> = {};
   for (const d of due.slice(0, MAX_SENDS)) {
-    const res = await emailReporter(d, d.data().replyOutcome);
+    const res = await emailReporter(d, replyOutcomeOf(d.data())!);
     counts[res] = (counts[res] ?? 0) + 1;
-    // The question is gone from every bank: nothing to quote, so no reply.
-    if (res === "no_question") await d.ref.update({ replySkipped: "no_question" });
   }
   console.log(`[report-replies] ${due.length} due`, counts);
   return NextResponse.json({ due: due.length, ...counts });

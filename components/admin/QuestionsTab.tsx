@@ -1,7 +1,8 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { CARD, ShowAllButton, TabError, TabHeader, TabLoading, fmtUpdated, useAdminFetch, useTopN } from "@/components/admin/AdminTabParts";
-import type { QuestionHealthPayload } from "@/lib/server/questionHealth";
+import type { ClosedReport, QuestionHealthPayload } from "@/lib/server/questionHealth";
 import { REPORT_REASONS } from "@/lib/questionQuality";
 
 // Question quality, read only. Nothing here waits for a person (John, Nov 19
@@ -19,11 +20,28 @@ const FINDING_OUTCOME: Record<string, { label: string; style: string }> = {
   kept: { label: "Checked, kept", style: "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300" },
   gave_up: { label: "Kept, unconfirmed", style: "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300" },
 };
-const REPORT_OUTCOME: Record<string, string> = {
-  fixed: "Fixed",
-  right: "Answer stands",
-  closed: "Closed",
+// Per report: was the student right, and what we did about it.
+const REPORT_OUTCOME: Record<ClosedReport["outcome"], { verdict: string; did: string; style: string }> = {
+  fixed: { verdict: "Student was right", did: "Fixed the question for everyone.", style: "bg-green-100 text-green-800 dark:bg-green-950 dark:text-green-300" },
+  right: { verdict: "Student was wrong", did: "Kept the answer: it matches the official source.", style: "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300" },
+  kept: { verdict: "Not confirmed", did: "Kept as is: no official source showed a problem.", style: "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300" },
+  removed: { verdict: "Question gone", did: "Nothing: the question was already rewritten or retired.", style: "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300" },
 };
+
+function replyText(r: ClosedReport): { text: string; style: string } {
+  if (r.reply === "sent") return { text: `Emailed ${r.replyAt ? fmtUpdated(r.replyAt) : ""}${r.lang !== "en" ? ` (${r.lang})` : ""}`, style: "text-green-700 dark:text-green-400" };
+  if (r.reply === "queued") return { text: "Email goes out at the next daily reply run (14:20 UTC)", style: "text-gray-700 dark:text-gray-200" };
+  return { text: "Can't email: guest left no address", style: "text-gray-500 dark:text-gray-400" };
+}
+
+function Row({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <div className="grid grid-cols-[6.5rem_1fr] gap-x-2">
+      <dt className="text-gray-500 dark:text-gray-400">{label}</dt>
+      <dd className="text-gray-800 dark:text-gray-100 min-w-0 break-words">{children}</dd>
+    </div>
+  );
+}
 
 function Tile({ label, value }: { label: string; value: number | string }) {
   return (
@@ -101,14 +119,31 @@ function QuestionsView({ data, reload, refreshing, updating }: { data: QuestionH
           <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">None.</p>
         ) : (
           <ul className="mt-3 divide-y divide-gray-100 dark:divide-gray-800">
-            {reports.shown.map((r) => (
-              <li key={`${r.examId}|${r.questionId}|${r.at}`} className="py-2 text-sm flex flex-wrap gap-x-2">
-                <span className="font-medium text-gray-900 dark:text-gray-50">{REPORT_OUTCOME[r.outcome] ?? r.outcome}</span>
-                <span className="text-gray-500 dark:text-gray-400">
-                  {r.examId} · {r.questionId} · {REASON_LABEL[r.reason] ?? r.reason} · {fmtUpdated(r.at)} · {r.emailed ? "student emailed" : "no email sent"}
-                </span>
-              </li>
-            ))}
+            {reports.shown.map((r) => {
+              const o = REPORT_OUTCOME[r.outcome] ?? REPORT_OUTCOME.kept;
+              const reply = replyText(r);
+              return (
+                <li key={`${r.examId}|${r.questionId}|${r.at}`} className="py-3 text-sm">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                    <span className={`inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold ${o.style}`}>{o.verdict}</span>
+                    <span className="text-gray-500 dark:text-gray-400">
+                      {r.examId} · {r.questionId} · {fmtUpdated(r.at)}
+                    </span>
+                  </div>
+                  <dl className="mt-2 space-y-1">
+                    <Row label="Student said">
+                      {REASON_LABEL[r.reason] ?? r.reason}
+                      {r.note && <span className="block italic text-gray-600 dark:text-gray-300">&ldquo;{r.note}&rdquo;</span>}
+                    </Row>
+                    <Row label="We checked">{r.checked || "No note recorded."}</Row>
+                    <Row label="We did">{o.did}</Row>
+                    <Row label="Reply">
+                      <span className={reply.style}>{reply.text}</span>
+                    </Row>
+                  </dl>
+                </li>
+              );
+            })}
           </ul>
         )}
         <ShowAllButton hidden={reports.hidden} all={reports.all} onToggle={reports.toggle} />

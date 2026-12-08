@@ -9,7 +9,6 @@
     "NOBAT-NAV-004": "no/isolated-danger-mark",
     "NOBAT-NAV-006": "no/safe-water-mark",
     "NOBAT-NAV-008": "no/new-wreck-mark",
-    "NOBAT-NAV-009": "no/cairn",
     "NOBAT-NAV-014": "no/chart-depth-figures",
     "NOBAT-NAV-019": "no/chart-light-fl2-15s",
     "NOBAT-NAV-020": "no/chart-light-fl-10s-21m-15M",
@@ -224,35 +223,13 @@
     },
     "no/cone-topmark-silhouette": {
       "alt": "The black silhouette of an upright spar with a single cone, point up, above it.",
-      "official": "Starboard hand spar with topmark: guideline figure 1 and 2.2.2, shown as a silhouette with a shorter spar so the cone can be read",
+      "official": "Starboard hand spar with topmark: guideline figure 1 and 2.2.2, shown as a black silhouette in the measured proportions",
       "source": "https://kystverket.no/contentassets/56500e71a194444f9190fa23bcb7777b/retningslinjer-for-utforming-tekniske-krav-til-ogplassering-av-navigasjonsinnretninger.pdf"
     },
     "no/perch-with-pointer": {
-      "alt": "A thin black pole on a rock, with a short black arm at the top pointing to the left.",
+      "alt": "Thin upright black pole standing in water, with a short arm at the top pointing left.",
       "official": "Iron perch with pointer: overview \"Faste merker\"; guideline 11.2.1. The official picture's pointer is to the right, ours is to the left",
       "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg"
-    },
-    "no/cairn": {
-      "alt": "A dark stone structure that narrows towards the top, with a white band round the middle.",
-      "official": "Cairn: overview \"Faste merker\". The official picture has a pointer on top, left out because the question is about a cairn without one",
-      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg",
-      "bands": {
-        "direction": "top to bottom",
-        "percent": [
-          [
-            "dark grey",
-            41
-          ],
-          [
-            "white",
-            24
-          ],
-          [
-            "dark grey",
-            35
-          ]
-        ]
-      }
     },
     "no/sailboat-with-cone": {
       "alt": "A sailing boat with its sail up and a black cone, point down, hanging forward of the mast.",

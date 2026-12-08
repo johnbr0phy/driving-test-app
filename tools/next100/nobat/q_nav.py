@@ -24,7 +24,7 @@ Q = [
 ("Du ser denne bøyen. Hva merker den?",
  "Et nytt vrak", ["En badeplass", "Et militært skytefelt", "En kabel i sjøen"],
  "En bøye med blå og gule loddrette striper merker et nytt vrak. Badeplasser og kabler merkes med gule spesialmerker.", "F121 Kystverket merker 7.2.1; F165; F166"),
-("Du kommer til denne varden, som ikke har viser. Hvordan finner du ut hvilken side du skal passere på?",
+("Du kommer til en varde uten viser. Hvordan finner du ut hvilken side du skal passere på?",
  "Ved å se i sjøkartet", ["Ved å se på fargen på varden", "Ved å holde varden om babord", "Ved å velge siden mot åpent hav"],
  "En varde uten viser forteller ikke hvilken side du skal passere på, så siden må finnes i sjøkartet.", "F122 RS sjømerker"),
 ("Hvilken vannstand er dybdene i sjøkartet målt fra i det meste av Norge?",

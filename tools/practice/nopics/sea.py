@@ -162,17 +162,11 @@ PICTURES = {
     "special-mark": buoy([(YELLOW, 100)], YELLOW, top=34, hidden=30, topmark=poly([(100, 50), (86.5, 64.5), (113.5, 64.5)], YELLOW) + x_cross(46)),
     "safe-water-mark": tile(striped(WHITE, RED, WHITE, f'<circle cx="100" cy="33" r="9.500" fill="{RED}"{OUTLINE}/>')),
     "new-wreck-mark": tile(striped(YELLOW, BLUE, YELLOW, PLUS)),
+    # Proportions of the stake, its cone and the pointer are measured on Kystverket's pictures.
     "cone-topmark-silhouette": tile(
-        waterline(178, 86, 114) + poly([(100, 18), (117, 48), (83, 48)], BLACK) + f'<rect x="86" y="56" width="28" height="126" rx="2" fill="{BLACK}"/>'),
+        waterline(172, 92, 108) + poly([(100, 18), (111.5, 37), (88.5, 37)], BLACK) + f'<rect x="91.500" y="42" width="17" height="134" rx="2" fill="{BLACK}"/>'),
     "perch-with-pointer": tile(
-        waterline(178, 66, 154) + f'<path d="M64 184 Q72 164 92 160 Q112 152 128 163 Q148 168 156 184 Z" fill="#8B9298"/>'
-        f'<path d="M110 162 V30 H48" stroke="{BLACK}" stroke-width="10" fill="none"/>'),
-    "cairn": tile(
-        poly([(55.5, 36), (144.5, 36), (151, 89), (49, 89)], "#33373B") + poly([(49, 89), (151, 89), (155.5, 121), (44.5, 121)], WHITE, ' stroke="#33373B" stroke-width="2"')
-        + poly([(44.5, 121), (155.5, 121), (164, 166), (36, 166)], "#33373B")
-        + '<path d="M55 54 H145 M53 72 H147 M43 137 H157 M40 152 H160 M84 36 V54 M112 36 V54 M74 54 V72 M100 54 V72 M126 54 V72 M86 72 V89 M114 72 V89 '
-        'M76 121 V137 M104 121 V137 M130 121 V137 M66 137 V152 M92 137 V152 M120 137 V152 M78 152 V166 M108 152 V166 M136 152 V166" stroke="#868E95" stroke-width="2"/>'
-        '<path d="M82 89 V121 M116 89 V121 M48 105 H152" stroke="#C3C9CE" stroke-width="2"/>'),
+        waterline(172, 103, 111) + f'<path d="M107 176 V30 H77" stroke="{BLACK}" stroke-width="8" fill="none"/>'),
     # Day signals
     "sailboat-with-cone": tile(
         waterline(172, 30, 176) + f'<path d="M84 18 V146" stroke="{BLACK}" stroke-width="5"/><path d="M84 20 L170 146" stroke="{BLACK}" stroke-width="2"/>'

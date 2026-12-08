@@ -81,6 +81,10 @@
       "schedule": "25 * * * *"
     },
     {
+      "path": "/api/cron/teacher-hello",
+      "schedule": "45 * * * *"
+    },
+    {
       "path": "/api/cron/top-prepper",
       "schedule": "20 16 * * *"
     },

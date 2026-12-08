@@ -651,11 +651,11 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
   // In Danish (REGIONS[].lang), machine-written, pending native review.
   NO: {
     title: "Gratis øvingsprøver til norske prøver | Tigertest",
-    description: "Øv til norske prøver: teoriprøven for bil og motorsykkel, båtførerprøven, jegerprøven, statsborgerprøven og samfunnskunnskapsprøven. Egne spørsmål med forklaring. Start gratis uten konto.",
-    lead: "Øv til teoriprøven for bil og motorsykkel, båtførerprøven, jegerprøven og statsborgerprøven. Egne spørsmål på bokmål, og alle svar har en forklaring. Start gratis.",
+    description: "Øv til norske prøver: teoriprøven for bil og motorsykkel, båtførerprøven, jegerprøven, drosjeprøven, statsborgerprøven og samfunnskunnskapsprøven. Egne spørsmål med forklaring. Start gratis uten konto.",
+    lead: "Øv til teoriprøven for bil og motorsykkel, båtførerprøven, jegerprøven, teoriprøven for drosje og statsborgerprøven. Egne spørsmål på bokmål, og alle svar har en forklaring. Start gratis.",
     cta: { label: "Teoriprøve klasse B", href: "/no/teoriprove-klasse-b" },
     testsTitle: "Øvingsprøver i Norge",
-    testsSub: "Teoriprøven for personbil klasse B på bokmål eller engelsk. På bokmål finner du også teoriprøven for motorsykkel A1, A2 og A, båtførerprøven, jegerprøven, statsborgerprøven og samfunnskunnskapsprøven.",
+    testsSub: "Teoriprøven for personbil klasse B på bokmål eller engelsk. På bokmål finner du også teoriprøven for motorsykkel A1, A2 og A, båtførerprøven, jegerprøven, teoriprøven for drosjesjåfører, statsborgerprøven og samfunnskunnskapsprøven.",
   },
   DK: {
     title: "Gratis teoriprøve og øvelsesprøver på dansk | Tigertest",

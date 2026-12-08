@@ -124,6 +124,8 @@ const LIGHT_FIELDS = [
   "emailsSent",
   "lastEmailSent",
   "language",
+  "region",
+  "firstSignupExamId",
 ];
 
 /** What a prefilter sees: the small fields only. */
@@ -135,6 +137,12 @@ export interface LightUser {
   lastEmailSent: Date | null;
   lastUpdated: Date | null;
   language: string | null;
+  /** Last save, v2 sync or signup. The full record can only make it later. */
+  lastActiveAt: Date;
+  /** The country they picked, as stored. */
+  region: unknown;
+  /** Same value as UserDoc.examId. */
+  examId: string;
 }
 
 /** Prefilter for a once-only campaign with the usual frequency cap. */
@@ -175,7 +183,13 @@ export async function getEligibleUsers(
    * recently, language...). Only accounts that pass it have their full record
    * downloaded, so it must never reject someone the route would keep.
    */
-  prefilter?: (u: LightUser) => boolean
+  prefilter?: (u: LightUser) => boolean,
+  /**
+   * For a large audience: gets everyone who passed the prefilter and returns
+   * the ones to download, usually today's batch. Downloading thousands of
+   * full records takes longer than a cron is allowed to run.
+   */
+  choose?: (users: LightUser[]) => LightUser[]
 ): Promise<UserDoc[]> {
   const db = getAdminDb();
 
@@ -194,7 +208,7 @@ export async function getEligibleUsers(
   // history included). First only the small fields, then the full record for
   // the accounts that can still qualify.
   const lightSnap = await query.select(...LIGHT_FIELDS).get();
-  const candidates: FirebaseFirestore.DocumentReference[] = [];
+  const light: LightUser[] = [];
   for (const doc of lightSnap.docs) {
     const authRecord = authMap.get(doc.id);
     if (!authRecord) continue;
@@ -214,20 +228,23 @@ export async function getEligibleUsers(
     // to rule an account out. With no lastUpdated at all, keep it and let
     // the full record (its completedTests) decide.
     if (!includeInactive && lastUpdated && Date.now() - lightActiveAt.getTime() > 14 * DAY_MS) continue;
-    if (
-      prefilter &&
-      !prefilter({
-        uid: doc.id,
-        email: authRecord.email,
-        creationTime: authRecord.creationTime,
-        emailsSent: Array.isArray(d.emailsSent) ? d.emailsSent : [],
-        lastEmailSent: toDate(d.lastEmailSent),
-        lastUpdated,
-        language: typeof d.language === "string" ? d.language : null,
-      })
-    ) continue;
-    candidates.push(doc.ref);
+    const u: LightUser = {
+      uid: doc.id,
+      email: authRecord.email,
+      creationTime: authRecord.creationTime,
+      emailsSent: Array.isArray(d.emailsSent) ? d.emailsSent : [],
+      lastEmailSent: toDate(d.lastEmailSent),
+      lastUpdated,
+      language: typeof d.language === "string" ? d.language : null,
+      lastActiveAt: lightActiveAt,
+      region: d.region,
+      examId: resolveUserExamId(d),
+    };
+    if (prefilter && !prefilter(u)) continue;
+    light.push(u);
   }
+  const refs = new Map(lightSnap.docs.map((doc) => [doc.id, doc.ref]));
+  const candidates = (choose ? choose(light) : light).map((u) => refs.get(u.uid)!);
 
   const fullDocs: FirebaseFirestore.DocumentSnapshot[] = [];
   for (let i = 0; i < candidates.length; i += 200) {

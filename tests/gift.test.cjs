@@ -139,6 +139,8 @@ test("the season campaign is a gated, counted campaign cron", () => {
   assert.match(route, /GIFT_CRON_MAX_BATCH \?\? 500/);
   assert.match(route, /maxBatch: budget/);
   assert.match(route, /deadlineAt/);
+  // Full records only for today's batch: loading everyone times out.
+  assert.match(route, /slice\(0, GIFT_MAX_BATCH\)/);
   assert.doesNotMatch(route, /\bMAX_BATCH,/);
   const batch = read("lib/cron-email.ts");
   assert.match(batch, /opts\.maxBatch! : MAX_BATCH/);

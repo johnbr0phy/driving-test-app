@@ -24,6 +24,10 @@
  * still spends the shared daily campaign budget. Sends go three at a time and
  * stop starting at 240s; whoever is left gets it on a later day.
  *
+ * The audience is chosen from the small fields, and full records (answer
+ * history included) are downloaded only for today's batch. Downloading all of
+ * them used up the whole 300s on Dec 8 2026 and nobody was emailed.
+ *
  * On a day with no open window it returns at once without reading accounts.
  * PAUSED unless GIFT_CAMPAIGN=send; `?dry=1` counts who would get it per
  * occasion. `?today=YYYY-MM-DD` (dry only) previews another day.
@@ -33,13 +37,14 @@ import { NextRequest, NextResponse } from "next/server";
 import { makeSnapshotRetryPolicy } from "@/lib/server/emailRetryPolicy";
 import {
   buildAuthMap, getEligibleUsers, processBatch, verifyCronSecret, emailedRecently,
-  DAY_MS, JOHN_SENDER, type UserDoc,
+  DAY_MS, JOHN_SENDER, notSentAndNotRecent, type LightUser,
 } from "@/lib/cron-email";
 import { giftSeasonEmail, giftSeasonSubject } from "@/lib/email-templates";
 import { giftCampaignKey, occasionWording, openCampaigns } from "@/lib/giftOccasions";
 import { giftDateLabel } from "@/lib/gift";
 import { isRegion, regionOfTest, type Region } from "@/lib/region";
 import { isChildPath } from "@/lib/privacyRegion";
+import { voiceFor } from "@/lib/email-voice";
 
 export const maxDuration = 300;
 
@@ -53,9 +58,9 @@ const GIFT_MAX_BATCH = Number.isSafeInteger(configuredBatch) && configuredBatch 
 const SEND_WINDOW_MS = 240_000;
 
 /** Which market a person is in, for the gift calendar. */
-function marketOf(u: Pick<UserDoc, "raw" | "examId">): Region | null {
-  if (isRegion(u.raw?.region)) return u.raw.region;
-  const fromExam = regionOfTest(u.examId);
+function marketOf(region: unknown, examId: string): Region | null {
+  if (isRegion(region)) return region;
+  const fromExam = regionOfTest(examId);
   return isRegion(fromExam) ? fromExam : null;
 }
 
@@ -73,7 +78,35 @@ export async function GET(req: NextRequest) {
     const deadlineAt = now + SEND_WINDOW_MS;
     const keys = open.map(({ occasion, date }) => giftCampaignKey(occasion.id, date));
     const authMap = await buildAuthMap();
-    const users = await getEligibleUsers(authMap, INCLUDE_LEGACY, true, (u) => !keys.every((k) => u.emailsSent.includes(k)));
+    // Once per exam, not once per person.
+    const exams = new Map<string, { child: boolean; region: Region | null }>();
+    const examInfo = (id: string) => {
+      let info = exams.get(id);
+      if (!info) {
+        info = { child: isChildPath(voiceFor(id).dashboardPath), region: marketOf(null, id) };
+        exams.set(id, info);
+      }
+      return info;
+    };
+    const wants = (u: LightUser, i: number) => {
+      const market = isRegion(u.region) ? u.region : examInfo(u.examId).region;
+      return !!market && open[i].occasion.markets.includes(market) && !u.emailsSent.includes(keys[i]);
+    };
+    const eligible = open.map(() => 0);
+    const users = await getEligibleUsers(
+      authMap, INCLUDE_LEGACY, true,
+      (u) =>
+        open.some((_, i) => wants(u, i) && notSentAndNotRecent(keys[i])(u)) &&
+        u.creationTime.getTime() <= now - MIN_ACCOUNT_AGE_MS &&
+        (!u.lastUpdated || u.lastActiveAt.getTime() >= now - MAX_STALE_MS) &&
+        !examInfo(u.examId).child,
+      (all) => {
+        for (const u of all) open.forEach((_, i) => { if (wants(u, i)) eligible[i]++; });
+        if (dry) return []; // counting needs no full records
+        return all.sort((a, b) => b.lastActiveAt.getTime() - a.lastActiveAt.getTime()).slice(0, GIFT_MAX_BATCH);
+      },
+    );
+    console.log(`[gift-occasions] ${today}: eligible=${eligible.join(",")} loaded=${users.length} after ${Math.round((Date.now() - now) / 1000)}s`);
     const base = users.filter((u) =>
       !emailedRecently(u) &&
       u.creationTime.getTime() <= now - MIN_ACCOUNT_AGE_MS &&
@@ -82,19 +115,19 @@ export async function GET(req: NextRequest) {
 
     const summary: Record<string, unknown>[] = [];
     let budget = GIFT_MAX_BATCH;
-    for (const { occasion, date } of open) {
+    for (const [i, { occasion, date }] of open.entries()) {
+      if (dry) {
+        summary.push({ occasion: occasion.id, date, eligible: eligible[i] });
+        continue;
+      }
       const key = giftCampaignKey(occasion.id, date);
       const audience = base
         .filter((u) => !u.emailsSent.includes(key))
         .filter((u) => {
-          const m = marketOf(u);
+          const m = marketOf(u.raw?.region, u.examId);
           return !!m && occasion.markets.includes(m);
         })
         .sort((a, b) => b.lastActiveAt.getTime() - a.lastActiveAt.getTime());
-      if (dry) {
-        summary.push({ occasion: occasion.id, date, eligible: audience.length });
-        continue;
-      }
       if (budget <= 0) break;
       const dateLabel = giftDateLabel(`${date}T12:00:00Z`, "UTC");
       const result = await processBatch({
@@ -110,7 +143,7 @@ export async function GET(req: NextRequest) {
         sender: JOHN_SENDER,
       });
       budget -= result.attempted;
-      summary.push({ occasion: occasion.id, date, ...result });
+      summary.push({ occasion: occasion.id, date, ...result, eligible: eligible[i] });
       if (result.stoppedForQuota || result.stoppedForTime) break;
     }
     console.log(`[gift-occasions] ${dry ? "dry " : ""}${today}: ${JSON.stringify(summary)}`);

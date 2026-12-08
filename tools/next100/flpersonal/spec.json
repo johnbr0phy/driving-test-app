@@ -1,0 +1,255 @@
+{
+  "id": "flpersonal",
+  "stateCode": "FLPERSONAL",
+  "idBase": "auto",
+  "slug": "/florida-personal-lines",
+  "landingPath": "/florida-personal-lines-practice-test",
+  "bankFile": "data/flpersonal-questions.json",
+  "sourcesDir": "tools/next100/flpersonal",
+  "name": "Florida Personal Lines 20-44 Practice Test",
+  "shortName": "FL 20-44 Personal Lines",
+  "examLabel": "Florida 20-44 exam",
+  "fullName": "Florida Personal Lines Agent license exam (20-44)",
+  "questionIdPrefix": "FLPER-",
+  "icon": "umbrella",
+  "passPct": 70,
+  "blueprintComment": "Pearson VUE Florida Insurance Content Outlines (#121003, 11/2026), Personal Lines outline effective January 1, 2027: 100 scored questions plus 8 pretest, 2 hours, 70% to pass. Weights: property policies 10%, casualty policies 13%, terms and concepts 28%, provisions and contract law 24%, Florida law common to all lines 15%, Florida personal lines law 10%. Scaled to 50: 5, 6.5, 14, 12, 7.5, 5; casualty takes the one spare question, giving 5, 7, 14, 12, 7, 5.",
+  "categories": [
+    {
+      "key": "flpProperty",
+      "label": "Types of Property Policies",
+      "perTest": 5,
+      "segment": "PRO"
+    },
+    {
+      "key": "flpCasualty",
+      "label": "Types of Casualty Policies",
+      "perTest": 7,
+      "segment": "CAS"
+    },
+    {
+      "key": "flpConcepts",
+      "label": "Insurance Terms & Concepts",
+      "perTest": 14,
+      "segment": "CON"
+    },
+    {
+      "key": "flpProvisions",
+      "label": "Policy Provisions & Contract Law",
+      "perTest": 12,
+      "segment": "PRV"
+    },
+    {
+      "key": "flpCommonLaw",
+      "label": "Florida Law: All Lines",
+      "perTest": 7,
+      "segment": "COM"
+    },
+    {
+      "key": "flpPersonalLaw",
+      "label": "Florida Law: Personal Lines",
+      "perTest": 5,
+      "segment": "LAW"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Property & Casualty Policies",
+      "categories": [
+        "flpProperty",
+        "flpCasualty"
+      ]
+    },
+    {
+      "name": "Insurance Terms & Concepts",
+      "categories": [
+        "flpConcepts"
+      ]
+    },
+    {
+      "name": "Policy Provisions & Contract Law",
+      "categories": [
+        "flpProvisions"
+      ]
+    },
+    {
+      "name": "Florida Insurance Law",
+      "categories": [
+        "flpCommonLaw",
+        "flpPersonalLaw"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Florida 20-44 progress and track every question you miss",
+    "trainingSub": "Four sets that follow the Florida Personal Lines outline, from homeowners and auto policies to Florida insurance law. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the Florida 20-44 exam's proportions, 70% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Property & Casualty Policies.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Florida 20-44 exam."
+    ],
+    "sourceLine": "Based on the Florida Personal Lines content outline effective January 1, 2027, and the 2026 Florida Statutes. Original questions; not legal advice."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 188,
+    "saturation": 60,
+    "lightness": 26,
+    "comment": "Florida Personal Lines 20-44 theme: Gulf blue"
+  },
+  "mascot": "pnc",
+  "catalog": {
+    "blurb": "Practice for the Florida 20-44 Personal Lines Agent exam: homeowners, dwelling, flood and personal auto policies, insurance terms, policy provisions, and Florida rules on PIP, hurricane deductibles, claims and agent conduct, weighted like the real 100-question exam with its 70% pass mark.",
+    "org": "Florida Department of Financial Services · Pearson VUE",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "florida 20-44 20 44 2044 personal lines agent license personal lines insurance florida personal lines exam florida home and auto insurance license homeowners auto insurance agent fl dfs pearson vue property casualty personal lines",
+    "searchCases": [
+      [
+        "florida 20-44",
+        "US"
+      ],
+      [
+        "florida personal lines",
+        "US"
+      ],
+      [
+        "20-44 license",
+        "US"
+      ]
+    ],
+    "related": [
+      "pnc",
+      "txpersonal",
+      "fladjuster"
+    ]
+  },
+  "shareCard": {
+    "description": "Homeowners, flood, personal auto and Florida insurance law for the 20-44 Personal Lines Agent exam."
+  },
+  "teacherLed": "a Florida 20-44 pre-licensing program",
+  "facts": {
+    "answer": "The Florida 20-44 exam is the state license exam for personal lines agents, who sell property and casualty insurance to individuals and families for noncommercial purposes. Pearson VUE gives it for the Florida Department of Financial Services. It has 100 scored questions plus 8 unscored pretest questions, a 2-hour time limit and a 70% passing score.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100 scored, plus 8 unscored pretest"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "70%"
+      },
+      {
+        "label": "Attempts",
+        "value": "Up to 5 in 12 months"
+      }
+    ],
+    "basedOn": "the Pearson VUE Florida Insurance Content Outlines effective January 1, 2027, and the Florida candidate handbook, checked December 2026",
+    "source": {
+      "name": "Pearson VUE: Florida Insurance Content Outlines",
+      "url": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Florida 20-44 Personal Lines Practice Test 2026 - Insurance License Prep",
+    "metaDescription": "Florida 20-44 personal lines practice: 200 original questions on homeowners, flood, auto, PIP, policy provisions and Florida insurance law. Start free.",
+    "description": "Practice for the Florida 20-44 Personal Lines Agent license exam: 200 original questions on the content outline effective January 1, 2027, from homeowners, dwelling, flood and personal auto policies to insurance terms, policy provisions, contract law and Florida statutes. Four 50-question tests in the real exam's proportions with the 70% pass mark and an explanation on every question.",
+    "keywords": "Florida 20-44 practice test, Florida personal lines practice exam, 20-44 license exam questions, Florida personal lines agent exam, 20-44 insurance license 2027, Florida home and auto insurance license test, Pearson VUE Florida personal lines",
+    "currency": "USD",
+    "subtitle": "200 Florida personal lines questions with the real 70% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Florida 20-44 personal lines practice questions",
+      "4 practice tests of 50 questions with the 70% pass mark",
+      "Tests weighted like the outline effective January 1, 2027",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Property & Casualty Policies to Florida Insurance Law. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Florida Personal Lines outline, with the same 70% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the 2027 Florida Personal Lines Outline",
+    "blueprintIntro": "The Florida outline splits the 100 scored questions over six sections, and the practice tests here keep that split in 50 questions. Insurance terms and policy provisions make up just over half of the exam, and Florida law is another quarter.",
+    "contentAreas": [
+      {
+        "name": "Types of property policies",
+        "weight": "10%"
+      },
+      {
+        "name": "Types of casualty policies",
+        "weight": "13%"
+      },
+      {
+        "name": "Property and casualty terms and related concepts",
+        "weight": "28%"
+      },
+      {
+        "name": "Policy provisions and contract law",
+        "weight": "24%"
+      },
+      {
+        "name": "Florida law common to all lines",
+        "weight": "15%"
+      },
+      {
+        "name": "Florida law for personal lines",
+        "weight": "10%"
+      }
+    ],
+    "studyHeading": "How to Pass the Florida 20-44 Exam",
+    "studyTips": [
+      {
+        "title": "Compare the forms side by side",
+        "body": "Put HO-2, HO-3, HO-4, HO-5, HO-6 and HO-8 next to DP-1, DP-2 and DP-3. For each one, know whether the building and the belongings are insured on named or open perils, and what is left out."
+      },
+      {
+        "title": "Make terms and provisions your base",
+        "body": "These two sections are 52% of the outline. Practice working out actual cash value, insurance to value and shared losses between policies, and know who must do what after a loss."
+      },
+      {
+        "title": "Learn Florida's deadlines in groups",
+        "body": "Florida rules are full of day counts. Study them together: notice of cancellation and nonrenewal, claim reporting, claim payment, and what an agent must report to the department."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% line. After each test, drill the questions you missed."
+      }
+    ],
+    "faqHeading": "Florida 20-44 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Florida 20-44 exam?",
+        "a": "The content outline lists 100 scored questions plus 8 pretest questions, with a 2-hour time limit. The pretest questions are mixed in and not marked, and your answers to them do not affect your score."
+      },
+      {
+        "q": "What score do I need to pass the Florida personal lines exam?",
+        "a": "The Florida candidate handbook sets the passing score at 70% for all of the state's insurance license exams. A passing score is valid for one year, so finish your license application within that time."
+      },
+      {
+        "q": "What is the difference between the 20-44 and 2-20 licenses?",
+        "a": "A 20-44 personal lines agent sells property and casualty insurance to individuals and families for noncommercial purposes, such as homeowners and personal auto. The 2-20 general lines license also covers commercial insurance and has its own, longer exam. The Department of Financial Services does not let you hold both at once."
+      },
+      {
+        "q": "Does the Florida 20-44 outline change in 2027?",
+        "a": "Pearson VUE has published a set of outlines for exams taken on or after January 1, 2027. For Personal Lines, the topics and weights match the 2026 outline, and the practice tests here follow the 2027 version."
+      },
+      {
+        "q": "How many times can I take the Florida 20-44 exam?",
+        "a": "The candidate handbook allows up to five attempts at the same exam in a 12-month period. You must reapply and pay again for each new attempt, so check the current rules with Pearson VUE before you book."
+      },
+      {
+        "q": "Are these the real Florida exam questions?",
+        "a": "No. The state's exam questions are confidential. Every question here is written by Tigertest from the published outline, standard policy forms and Florida law. Tigertest is not affiliated with the Florida Department of Financial Services or Pearson VUE."
+      }
+    ],
+    "ctaHeading": "Ready for Your Florida 20-44 License?",
+    "ctaText": "Start for free. No account required. 200 questions across all six sections of the outline.",
+    "teachClass": "a Florida 20-44 pre-licensing class",
+    "teachWhat": "outline sections"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "id": "sgsecurity",
+  "stateCode": "SGSECURITY",
+  "idBase": "auto",
+  "slug": "/singapore-security-officer",
+  "landingPath": "/singapore-security-officer-practice-test",
+  "bankFile": "data/singapore-security-officer-questions.json",
+  "sourcesDir": "tools/next100/sgsecurity",
+  "name": "Singapore Security Officer Practice Test",
+  "shortName": "SG Security Officer",
+  "examLabel": "security officer licensing units",
+  "fullName": "Singapore security officer licence: WSQ Basic Licensing Units (PLRD)",
+  "questionIdPrefix": "SGSEC-",
+  "icon": "badge",
+  "passPct": 70,
+  "blueprintComment": "The WSQ Basic Licensing Units a new security officer must pass before deployment since 1 January 2024 (PLRD FAQ, February 2026): Guard and Patrol with Access Control Management, Incident Response, Threat Observation. Content from PLRD's refresher training package, its own summary of the units, and the official documents it points to (checked 2026-12-07). No weights, question count or pass mark are published: the split of 50 is Tigertest's and 70% is Tigertest's target.",
+  "categories": [
+    {
+      "key": "sgsecLaw",
+      "label": "Licence, Conduct & Employment",
+      "perTest": 8,
+      "segment": "LAW"
+    },
+    {
+      "key": "sgsecGuard",
+      "label": "Guarding, Access & Visitor Data",
+      "perTest": 8,
+      "segment": "GRD"
+    },
+    {
+      "key": "sgsecEquip",
+      "label": "Equipment, Patrols & Safety",
+      "perTest": 7,
+      "segment": "EQP"
+    },
+    {
+      "key": "sgsecIncident",
+      "label": "Incidents & Hazardous Substances",
+      "perTest": 7,
+      "segment": "INC"
+    },
+    {
+      "key": "sgsecFire",
+      "label": "Fire & Evacuation",
+      "perTest": 7,
+      "segment": "FIR"
+    },
+    {
+      "key": "sgsecFirstAid",
+      "label": "First Aid",
+      "perTest": 4,
+      "segment": "AID"
+    },
+    {
+      "key": "sgsecTerror",
+      "label": "Terrorist Threats",
+      "perTest": 9,
+      "segment": "TER"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Licence, Equipment & Patrols",
+      "categories": [
+        "sgsecLaw",
+        "sgsecEquip"
+      ]
+    },
+    {
+      "name": "Guarding & Incident Response",
+      "categories": [
+        "sgsecGuard",
+        "sgsecIncident"
+      ]
+    },
+    {
+      "name": "Fire & First Aid",
+      "categories": [
+        "sgsecFire",
+        "sgsecFirstAid"
+      ]
+    },
+    {
+      "name": "Terrorist Threats",
+      "categories": [
+        "sgsecTerror"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your security officer progress and track every question you miss",
+    "trainingSub": "Four sets on the Basic Licensing Units: licence rules, equipment and patrols; guarding and incidents; fire and first aid; terrorist threats. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across every topic, 70% target",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Licence, Equipment & Patrols.",
+      "Master each set, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. You have covered every topic for your course assessment."
+    ],
+    "sourceLine": "Based on PLRD's refresher training package and licensing conditions, and on guidance from SCDF, SGSecure, the PDPC and MOM. Original questions; the 70% target is Tigertest's. Not affiliated with the Singapore Police Force or any training provider."
+  },
+  "region": "SG",
+  "nonDriving": true,
+  "theme": {
+    "hue": 330,
+    "saturation": 20,
+    "lightness": 32,
+    "comment": "Singapore security officer theme (PLRD licence): muted mulberry"
+  },
+  "mascot": "security",
+  "catalog": {
+    "blurb": "Practice for the Singapore security officer licensing units: licence and conduct rules, keys, visitors and the PDPA, equipment and patrols, incident response, fire, first aid and recognising terrorist threats, in four 50-question tests with every answer explained.",
+    "org": "PLRD (Singapore Police Force) · WSQ Basic Licensing Units",
+    "group": "Singapore licensing exams",
+    "aliases": "singapore security officer security officer singapore plrd security guard singapore basic licensing units blu wsq security course provide guard and patrol services pgps handle security incidents and services hsis recognise terrorist threats rtt operate basic security equipment obse access control management security refresher e-quiz psia private security industry act",
+    "searchCases": [
+      [
+        "security officer singapore",
+        "SG"
+      ],
+      [
+        "plrd security licence",
+        "SG"
+      ],
+      [
+        "recognise terrorist threats",
+        "SG"
+      ]
+    ]
+  },
+  "teacherLed": "a WSQ security officer course",
+  "facts": {
+    "answer": "In Singapore, anyone paid to patrol or guard property, keep it under surveillance, act as a bodyguard or bouncer, screen people at an entrance or regulate traffic needs a security officer's licence from the Singapore Police Force. Since 1 January 2024, a new officer must also pass the WSQ Basic Licensing Units before being deployed: Provide Guard and Patrol Services with Operate Basic Security Equipment, Handle Security Incidents and Services, and Recognise Terrorist Threats. Approved training providers run the assessments, and no question count or pass mark is published.",
+    "rows": [
+      {
+        "label": "Units",
+        "value": "Guard and patrol, basic security equipment, incident response, terrorist threats"
+      },
+      {
+        "label": "Assessed by",
+        "value": "Approved WSQ training providers"
+      },
+      {
+        "label": "Questions and pass mark",
+        "value": "Not published; 70% here is Tigertest's target"
+      },
+      {
+        "label": "Licence",
+        "value": "Valid for 5 years"
+      },
+      {
+        "label": "Renewal",
+        "value": "Refresher e-quiz must be passed first"
+      }
+    ],
+    "basedOn": "the Singapore Police Force's security officer licence pages, its FAQ on enhanced training requirements and its refresher training package, checked December 2026",
+    "source": {
+      "name": "Singapore Police Force: Security Progressive Wage Model Requirements",
+      "url": "https://www.police.gov.sg/E-Services/Apply-for-Security-Officer-Licence/Security-Progressive-Wage-Model-Requirements"
+    }
+  },
+  "landing": {
+    "title": "Free Singapore Security Officer Practice Test 2026 - WSQ Licensing Units",
+    "metaDescription": "Singapore security officer practice: 200 original questions on licence rules, guarding, incidents, fire, first aid and terrorist threats. Start free.",
+    "description": "Practice for the WSQ Basic Licensing Units that new security officers in Singapore must pass before deployment: 200 original questions on licence and conduct rules, keys, visitors and personal data, equipment and patrols, incident response, fire and evacuation, first aid and recognising terrorist threats. Four 50-question tests with a 70% target and an explanation on every question.",
+    "keywords": "security officer singapore practice test, PLRD security licence test, WSQ security course questions, basic licensing units, recognise terrorist threats, handle security incidents and services, provide guard and patrol services, operate basic security equipment, security officer refresher e-quiz",
+    "currency": "SGD",
+    "subtitle": "200 questions on the security officer licensing units, with every answer explained. Free to start, no account needed.",
+    "featureList": [
+      "200 Singapore security officer practice questions",
+      "4 practice tests of 50 questions with a 70% target",
+      "Questions on all the Basic Licensing Units for new officers",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Licence, Equipment & Patrols to Terrorist Threats. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests that mix every topic, with a 70% target set by Tigertest and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Basic Licensing Units",
+    "blueprintIntro": "The Singapore Police Force names the units a new officer must pass and publishes a summary of what they teach. It gives no weights, so the split below is Tigertest's: the questions per topic in each 50-question practice test.",
+    "contentAreas": [
+      {
+        "name": "Licence, conduct and employment rules",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Guarding, access control and visitor data",
+        "weight": "8 of 50"
+      },
+      {
+        "name": "Equipment, patrols and workplace safety",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Incidents and hazardous substances",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "Fire and evacuation",
+        "weight": "7 of 50"
+      },
+      {
+        "name": "First aid",
+        "weight": "4 of 50"
+      },
+      {
+        "name": "Terrorist threats",
+        "weight": "9 of 50"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Security Officer Units",
+    "studyTips": [
+      {
+        "title": "Learn the order of steps",
+        "body": "Many situations turn on what comes first: the call point or the Control Room, the staff pass or the key list, the police or the supervisor. Learn each procedure as a numbered list and say it aloud."
+      },
+      {
+        "title": "Know the numbers",
+        "body": "Cordon distance, cooling time for a burn, clear width in a corridor, the emergency SMS line. Small numbers are easy to mix up, so drill them until each one comes at once."
+      },
+      {
+        "title": "Keep report and act apart",
+        "body": "For each incident, know what you do yourself, what you ask the Control Room to do, and what belongs to the police, SCDF or the maintenance team."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each practice test, drill the questions you missed and go back to your weakest set before the next one."
+      }
+    ],
+    "faqHeading": "Singapore Security Officer Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What must I pass to work as a security officer in Singapore?",
+        "a": "You need a security officer's licence and the WSQ Basic Licensing Units for the Security Officer grade: Provide Guard and Patrol Services, Operate Basic Security Equipment, Handle Security Incidents and Services, and Recognise Terrorist Threats. Officers licensed since 1 January 2024 must pass them before being deployed."
+      },
+      {
+        "q": "How many questions are in the assessment and what is the pass mark?",
+        "a": "Neither is published. Approved training providers run the assessment for each unit and issue a Statement of Attainment when you pass. The 50-question tests and the 70% target here are Tigertest's own, so ask your training provider how you will be assessed."
+      },
+      {
+        "q": "I was licensed before 2024. Do I need the security equipment unit?",
+        "a": "Yes. The Singapore Police Force says officers licensed before 1 January 2024 must pass Access Control Management (Operate Basic Security Equipment) by 31 December 2026 to stay deployable from 1 January 2027. If you already passed the older guard and patrol unit, the standalone course is enough."
+      },
+      {
+        "q": "Is this useful for the refresher e-quiz?",
+        "a": "Yes. You must pass the refresher e-quiz before you renew your licence, and its official training package is the main source for the topics here. Read that package too: it is free on the Singapore Police Force website. The questions here are our own, not quiz questions."
+      },
+      {
+        "q": "Are these the real assessment questions?",
+        "a": "No. Every question is written by Tigertest from published guidance by the Singapore Police Force, SCDF, SGSecure, the PDPC, MOM and the security industry. Tigertest is not affiliated with any of them or with a training provider. Practical assessment, such as role play, is not covered here."
+      },
+      {
+        "q": "How long does the licence last?",
+        "a": "A new or renewed security officer's licence is issued for 5 years. A renewal notice comes three months before it expires, with a link to the refresher e-quiz."
+      }
+    ],
+    "ctaHeading": "Ready for Your Security Officer Units?",
+    "ctaText": "Start for free. No account required. 200 questions across every topic in the units.",
+    "teachClass": "a WSQ security officer class",
+    "teachWhat": "topics"
+  }
+}

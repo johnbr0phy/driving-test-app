@@ -9357,6 +9357,34 @@
     --brand-gradient-to: 347 40% 96%;
   }
 
+  /* Florida Personal Lines 20-44 theme: Gulf blue */
+  [data-theme="flpersonal"] {
+    --brand: 221 60% 54%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 221 40% 96%;
+    --brand-hover: 221 60% 50%;
+    --brand-dark: 221 60% 48%;
+    --brand-darker: 221 55% 45%;
+    --brand-muted: 221 30% 68%;
+    --brand-border: 221 30% 80%;
+    --brand-border-light: 221 25% 90%;
+    --brand-gradient-to: 211 40% 96%;
+  }
+
+  /* Singapore security officer theme (PLRD licence): muted mulberry */
+  [data-theme="sgsecurity"] {
+    --brand: 330 20% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 330 40% 96%;
+    --brand-hover: 330 20% 44%;
+    --brand-dark: 330 20% 42%;
+    --brand-darker: 330 15% 39%;
+    --brand-muted: 330 30% 68%;
+    --brand-border: 330 30% 80%;
+    --brand-border-light: 330 25% 90%;
+    --brand-gradient-to: 320 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9403,6 +9431,28 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="sgsecurity"] {
+    --brand: 330 20% 50%;
+    --brand-hover: 330 20% 44%;
+    --brand-light: 330 40% 13%;
+    --brand-gradient-to: 320 40% 11%;
+    --brand-border-light: 330 25% 24%;
+    --brand-border: 330 30% 34%;
+    --brand-muted: 330 30% 45%;
+    --brand-dark: 330 20% 65%;
+    --brand-darker: 330 15% 78%;
+  }
+
+  .dark [data-theme="flpersonal"] {
+    --brand-light: 221 40% 13%;
+    --brand-gradient-to: 211 40% 11%;
+    --brand-border-light: 221 25% 24%;
+    --brand-border: 221 30% 34%;
+    --brand-muted: 221 30% 45%;
+    --brand-dark: 221 60% 69%;
+    --brand-darker: 221 55% 79%;
   }
 
   .dark [data-theme="nycfood"] {

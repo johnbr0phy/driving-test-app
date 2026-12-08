@@ -33,3 +33,18 @@ test('prefilter skips accounts before their full record is fetched',async()=>{
  assert.equal((await getEligibleUsers(auth,false,false,notSentAndNotRecent('x'))).length,0);
  assert.equal((await getEligibleUsers(auth,false,false,notSentAndNotRecent('y'))).length,1);
 });
+test('choose decides from the small fields whose full record is fetched',async()=>{
+ docs=[row({emailConsent:true,lastUpdated:new Date().toISOString(),region:'US',firstSignupExamId:'ccma'})];
+ let seen;
+ assert.equal((await getEligibleUsers(auth,false,true,undefined,all=>{seen=all;return [];})).length,0);
+ assert.equal(seen.length,1);
+ assert.equal(seen[0].region,'US');
+ assert.equal(seen[0].examId,'ccma');
+ const users=await getEligibleUsers(auth,false,true,undefined,all=>all.slice(0,1));
+ assert.equal(users.length,1);
+ assert.equal(users[0].examId,seen[0].examId);
+ // Opted-out people never reach choose.
+ docs=[row({emailConsent:true,unsubscribed:true,lastUpdated:new Date().toISOString()})];
+ await getEligibleUsers(auth,false,true,undefined,all=>{seen=all;return all;});
+ assert.equal(seen.length,0);
+});

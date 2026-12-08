@@ -68,15 +68,16 @@ what words mean. Mix the types.
    cautious step itself (discard it, change it): test the limit that triggers it. In licence and
    civics exams, so do the considerate or humane act, an obvious ban and what any resident knows
    (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 8 2026,
-   24 exams; last nobat, nomc, nosamfunn, nojeger).
+   25 exams; last nojeger, nodrosje).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an appendix letter, an accreditation date or a document's history.
 3. **It is at the candidate's level, neither above nor below.** A course for workers tests what
    the worker does, not figures for planners, designers or approvers (notice periods,
    traffic-volume thresholds, approval lead times, equipment specs), nor for makers, installers,
    the employer or the insurer (proof tests, design dimensions, spacing and siting distances,
-   labelling, records, notices, form filing), nor rules for a class the licence does not cover
-   (Dec 7 to 8 2026, 10 exams; last nobat, nosamfunn, nojeger).
+   labelling, records, notices, form filing), nor deadlines and limits that bind an authority,
+   doctor or court, nor rules for a class the licence does not cover
+   (Dec 7 to 8 2026, 11 exams; last nojeger, nodrosje).
    A professional or expert exam tests choices between workable designs under two or more
    constraints, not recall from the tier below (awssap); set its `caseShareMin` to 0.6 or more in
    `topics.json`. At every level, no fact twice: no worked example of a formula on the sheet, no fact that restates part of another,
@@ -157,7 +158,7 @@ then three wrong options of the same shape and length.
   For any key from a law, regulation or policy, reread the whole clause and the rules that override
   it. Fact and stem name the case (line of business, ordinary season, transport or storage) and rule
   out each exception, local variation or extension that would change the key or make a wrong option
-  right (Dec 7 to 8 2026, 5 exams; last nobat, nosamfunn, nojeger).
+  right, in one short clause (Dec 7 to 8 2026, 6 exams; last nojeger, nodrosje).
 - **The key says what the source says**, no wider and no narrower (Dec 7 2026,
   6 exams; last sgcomgi, flpersonal): keep the source's conditions, check each direction word (left or right,
   raise or lower) against the page, and never call one of two allowed methods the rule.
@@ -207,8 +208,8 @@ then three wrong options of the same shape and length.
 - **Never point at options by position** ("the last one", "Choice B"): the app shuffles them.
 - **Never ask about the test itself** (question count, pass mark, time, booking, retakes).
 - Explanations 1 to 3 sentences, cite standards by name, not paragraph number, unless checked.
-  An explanation claims no more than the fact and its source say: no "always", "never", "every"
-  or extra figure the source does not give.
+  An explanation claims no more than its source says: no "always", "never", "every" or extra
+  figure, and a main rule with a legal exception is called the main rule (nodrosje).
 
 ## 5. Check as you go
 After writing each category, reread only its option lists, stems covered. Any item where you

@@ -94,14 +94,106 @@ different outline.
   Gave the angle of choke ratings, the 30 degree horizontal angle limit, the eye width rules,
   wire rope clip practice, round sling removal criteria and periodic inspection intervals.
 
+## Practical sources (quality pass, read 2026-12-08)
+
+Added for the practical core of both outlines, facts F224 and up. Review questions printed in the
+training manuals were not used, in any wording.
+
+- DOE, Hoisting and Rigging Fundamentals for Riggers and Operators, TR244C Rev. 5, December 2002.
+  https://www.energy.gov/sites/prod/files/2014/01/f6/HoistingRigging_Fundamentals.pdf fetched
+  2026-12-08 (89 pages, text extracted; pages 2 to 80 of the manual read). Slings, shackles,
+  eyebolts, hoists, tag lines, test lift, shock loading, hand signal practice, relay signaler.
+  Old, so used only for rules that a newer source repeats or that the fact attributes to DOE, or
+  for settled practice. Its eyebolt angle limit, 25 mph wind figure, 12 foot spreader rule and web
+  sling temperature limit were not used.
+- Brookhaven National Laboratory, Basic Rigging Workbook (no issue date; inspection color table
+  runs 2017 to 2022). https://training.bnl.gov/demo/BasicRiggingWorkbook.pdf fetched 2026-12-08 (45
+  pages, read in full). Shackle side loading and 120 degree rule, eyebolts, swivel hoist rings,
+  turnbuckles, removal criteria, knots.
+- SLAC National Accelerator Laboratory, ESH Manual ch. 41, Requirements for Below-the-Hook Lifting
+  Devices, Slings, and Rigging Hardware and Accessories, 18 March 2025.
+  https://www-group.slac.stanford.edu/esh/eshmanual/references/hoistingReqBTH.pdf fetched
+  2026-12-08 (11 pages, read in full). Markings and pre-use inspection of slings and hardware.
+- SLAC, ESH Manual ch. 41, Lift Requirements, 24 June 2025.
+  https://www-group.slac.stanford.edu/esh/eshmanual/references/hoistingReqLift.pdf fetched
+  2026-12-08 (6 pages, read in full). Hook over the center of gravity, test lift, load lines.
+- NAVFAC P-307, June 2003 edition, Navy Crane Center (archived federal copy).
+  https://webharvest.gov/peth04/20041015005523/http:/safetycenter.navy.mil/instructions/osh/navfacP307.pdf
+  fetched 2026-12-08 (328 pages; parts of section 10 and 14.8 to 14.13 read). Shackle, eyebolt and
+  hoist ring use, test lift, handover between riggers, lifts out of water, other load lines. The
+  January 2025 edition could not be opened, so it is used only where it agrees with another source
+  or states settled practice. Its 5 percent wear limits and jam nut rule differ from the newer
+  sources and were not used.
+- OSHA Susan Harwood grant SH-05018-SH8, Advanced Rigging Principles student workbook (2018).
+  https://www.osha.gov/sites/default/files/2021-04/Advanced%20Rigging%20Principles%20-%20Student%20Handbook.pdf
+  fetched 2026-12-08 (204 pages; pages 40 to 48 read). ASME B30.26 markings and removal criteria
+  for shackles and blocks.
+- OSHA 29 CFR 1926.1408, 1926.1417, 1926.1419, 1926.1420 and 1926.1428, fetched 2026-12-08:
+  https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1408
+  https://www.osha.gov/index%2Ephp/laws-regs/regulations/standardnumber/1926/1926.1417
+  https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1419
+  https://www.osha.gov/index%2Ephp/laws-regs/regulations/standardnumber/1926/1926.1420
+  https://www.osha.gov/index%2Ephp/laws-regs/regulations/standardnumber/1926/1926.1428
+  Power line contact training, swing speed, wind, lost transmission, channels.
+- OSHA Guidance on Safe Sling Use, alloy chain, synthetic web and synthetic round pages (URLs
+  above), fetched again 2026-12-08. Tag contents, removal criteria, personnel cautions.
+- OSHA and Crane, Hoist and Monorail Alliance, Safety Sheet No. 13, Lever Hoists (2015).
+  https://og.mhi.org/downloads/industrygroups/osha/Safety-Sheet-13-Final.pdf fetched 2026-12-08.
+- US Navy, Equipment Operator Basic, crane operations chapter (copy on tpub.com), fetched
+  2026-12-08: https://tpub.com/eqopbas/139.htm https://tpub.com/eqopbas/149.htm
+  https://tpub.com/eqopbas/154.htm https://tpub.com/eqopbas/155.htm
+  Radius, boom deflection, quadrants, the signalman's checks.
+- US Navy Steelworker manual, spreader bars (copy on tpub.com).
+  https://tpub.com/steelworker2/67.htm fetched 2026-12-08.
+- US Navy training manual 14251, clove hitch (copy on tpub.com).
+  https://constructionmanuals.tpub.com/14251/css/Clove-Hitch-126.htm fetched 2026-12-08.
+- US Army TM 5-3810-307-10, 22 ton all-terrain crane, page 2-7 (copy on tpub.com).
+  https://constructioncranes.tpub.com/TM-5-3810-307-10/0776290032.htm fetched 2026-12-08. Vertical
+  hoist line, side loading, swing-out, freely suspended loads.
+
+Read 2026-12-08, but no fact or question rests on them now (the fact gate cut what they gave):
+
+- OSHA, Cranes and Derricks in Construction final rule, 75 FR 47906, 9 August 2010, preamble to
+  1926.1417 to 1926.1421. https://www.osha.gov/laws-regs%2Ffederalregister%2F2010-08-09 fetched
+  2026-12-08. Side loading from a swinging load, voice signals, common language.
+- OSHA Green Job Hazards, Wind Energy: Crane, Derrick and Hoist Safety.
+  https://osha.gov/green-jobs/wind-energy/crane-hoist fetched 2026-12-08. Wind, radius and charts.
+- OSHA Shipyard eTool, use of gear.
+  https://www.osha.gov/etools/shipyard/general-requirements/materials-handling/gear fetched
+  2026-12-08. Idle sling legs (1915.116(h)).
+- OSHA 3100, Crane or Derrick Suspended Personnel Platforms (2002 revised).
+  https://govinfo.gov/content/pkg/GOVPUB-L35-PURL-LPS72521/pdf/GOVPUB-L35-PURL-LPS72521.pdf fetched
+  2026-12-08. No lifts on another load line. Written before Subpart CC, so nothing else was used.
+- NIOSH 2026-110, Overhead Power Line Safety, August 2026.
+  https://www.cdc.gov/niosh/media/pdfs/2026/08/2026-110.pdf fetched 2026-12-08. Wind and line sway.
+- J.C. Renfroe and Sons, clamp operator's manual OM 711 (2001).
+  https://www.aceindustries.com/content/JCRenfroe_NMRSC_ClampManual.pdf fetched 2026-12-08. A
+  maker's manual, used only for two general plate clamp rules: stay inside the marked thickness
+  range and lift one plate at a time with a vertical clamp. No free public source gave them.
+
+Changes to the bank on 2026-12-08: weak and repeated questions were replaced from the approved
+facts, and questions that asked what a guide or booklet says now ask the settled rule directly.
+NCRIG-EXE-016 still names the CCO booklet, because other D/d efficiency charts may not give full
+strength at 25 to 1.
+
+Opened or tried and not used: Hanford manual ch. 2-26, July 2026 (points to ASME B30.26, gives only
+temperature limits); Case Western Reserve crane program, March 2025; OSHA radio fact sheet for
+marine terminals, 2007; Washington WAC 296-155-53406 (state rule). Refused or too large to read: Navy
+Crane Center student guides and P-307 January 2025 (403), full Hanford manual 2025, PNNL-18129 (404),
+Marine Corps crane operations handout (403), Texas TDI crane booklet, Reclamation section 3.04
+(offline).
+
 ## Could not be confirmed
 
 - CCO's passing score. Neither handbook nor the testing overview page states one. The spec uses a
   70% practice line and the copy says it is not CCO's passing score.
 - ASME B30.9 (Slings) and ASME B30.26 (Rigging Hardware) are sold by ASME and were not read.
-  Sling facts rest on OSHA 1910.184, 1926.251 and OSHA's B30.9-based sling guidance. Hardware
-  facts are limited to what OSHA 1926.251, ASME B30.10, the CCO booklet and the CCO handbook
-  give; nothing on shackles, eyebolts, turnbuckles or swivel hoist rings is stated from memory.
+  Sling facts rest on OSHA 1910.184, 1926.251 and OSHA's B30.9-based sling guidance. Since
+  2026-12-08 hardware facts (shackles, eyebolts, turnbuckles, swivel hoist rings) rest on the DOE
+  laboratory, Navy and OSHA grant documents listed above; none is stated from memory.
+- No free source found for: radio batteries and interference, holding a hand signal for as long as
+  the motion is wanted, distance countdown practice in voice signals, beam and girder clamps, and
+  working rules for dollies, skates, trolleys and A-frames.
 - ASME B30.3 (tower crane signals) was not read. Tower travel and trolley travel come from the
   Appendix A page in the CCO manual.
 - OSHA 1926.1420, 1422 and 1428 were read through OSHA 3433 and the OSHA fact sheet, not the
@@ -121,8 +213,8 @@ different outline.
 - Rigger Level II content: load weight and center of gravity calculations, load angle factor
   arithmetic, sling tension formulas, friction and incline calculations, level lifts and load
   rotation.
-- Hardware rules found only in ASME B30.26 (shackle side loading, eyebolt angle limits, swivel
-  hoist ring torque, turnbuckle use).
+- Hardware figures the free sources give differently: eyebolt angle limits and angle reduction
+  percentages, jam nuts on turnbuckles, 5 or 10 percent wear limits for eyebolts and hoist rings.
 - Table lookups from the CCO booklet's capacity tables, which the real exam supplies.
 - State or city rules (for example New York City rigger licensing).
 - The practical exams themselves; the knot and scoring notes are used only as rigging knowledge.

@@ -164,7 +164,7 @@ FACTS = [
     ("F168", "CMS", "condition", "A drop in test pressure on an air test is corrected for temperature before it is called a leak.", "UFGS 22 15 26 air pressure test"),
     ("F170", "CMS", "rule", "Flange bolts are retightened with a torque wrench during commissioning to make up for relaxation caused by heat.", "NMS 23 08 02 start-up"),
     ("F171", "CMS", "sequence", "The level in a conventional expansion tank is checked cold with the pumps off, then with them on, and again at design temperature.", "NMS 23 08 02 start-up"),
-    ("F173", "CMS", "sequence", "A closed hydronic loop is drained quickly after its cleaning solution has circulated, then refilled with water and inhibitor.", "NMS 23 08 02 cleaning"),
+    ("F173", "CMS", "sequence", "A closed hydronic loop is drained quickly after its cleaning solution has circulated, and its final fill for service is water and inhibitor.", "NMS 23 08 02 cleaning"),
     ("F174", "CMS", "condition", "Balancing valves that are not factory-set are fully open at hydronic start-up, before balancing begins.", "NMS 23 08 02 start-up"),
     ("F185", "CMS", "number", "Under ASME B31.9, hydronic building piping is hydrostatically tested to at least 1.5 times its design pressure for at least 10 minutes.", "NIH pipe testing 2019"),
     ("F186", "CMS", "sequence", "Non-destructive examination of pipe welds is done before the pressure test, not after it.", "NIH pipe testing 2019"),

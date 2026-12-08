@@ -1,5 +1,5 @@
 {
- "_": "Topic plan for the NBE funeral service bank (2026-12-07). The Conference publishes only domain names and item counts in its candidate handbook; the task-level outline is in the paid study guides. This plan is Tigertest's own spread of each domain, taken from the domain names, the ABFSE curriculum outline list and the primary sources in sources.md. group is the category's place in the outline (1 to 5 Arts, 6 to 9 Sciences). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "_": "Topic plan for the NBE funeral service bank (2026-12-07). The Conference publishes only domain names and item counts in its candidate handbook; the task-level outline is in the paid study guides. This plan is Tigertest's own spread of each domain, taken from the domain names, the ABFSE curriculum outline list and the primary sources in sources.md. group is the category's place in the outline (1 to 5 Arts, 6 to 9 Sciences). tools/fastbuild/check_facts.py --used enforces min and max questions per topic. Revised 2026-12-08 (quality pass): targets moved from side-page rules to the practical core; they describe the bank after 38 of the 39 listed questions were replaced. The fact gate then left no facts for identification and refrigeration or complicated grief, so both topics were removed, and their slots went to setting features and to tasks and normal reactions.",
  "topics": [
   {
    "name": "price lists in the arrangement conference",
@@ -13,9 +13,9 @@
    "name": "death certificate and permits",
    "group": 1,
    "segment": "FAD",
-   "target": 12,
-   "min": 11,
-   "max": 13
+   "target": 10,
+   "min": 9,
+   "max": 11
   },
   {
    "name": "veterans benefits and military honors",
@@ -42,6 +42,14 @@
    "max": 5
   },
   {
+   "name": "religious and fraternal services",
+   "group": 1,
+   "segment": "FAD",
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
    "name": "casket and container price lists",
    "group": 2,
    "segment": "MKT",
@@ -53,49 +61,57 @@
    "name": "pricing methods under the Funeral Rule",
    "group": 2,
    "segment": "MKT",
-   "target": 6,
-   "min": 5,
-   "max": 7
-  },
-  {
-   "name": "grief terms and models",
-   "group": 3,
-   "segment": "COU",
-   "target": 5,
-   "min": 4,
-   "max": 6
-  },
-  {
-   "name": "complicated grief",
-   "group": 3,
-   "segment": "COU",
    "target": 3,
    "min": 2,
    "max": 4
   },
   {
+   "name": "caskets and outer burial containers",
+   "group": 2,
+   "segment": "MKT",
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "grief terms and models",
+   "group": 3,
+   "segment": "COU",
+   "target": 6,
+   "min": 5,
+   "max": 7
+  },
+  {
    "name": "children and death",
+   "group": 3,
+   "segment": "COU",
+   "target": 2,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "tasks and normal reactions",
    "group": 3,
    "segment": "COU",
    "target": 4,
    "min": 3,
-   "max": 5
+   "max": 6
   },
   {
    "name": "who and what the Funeral Rule covers",
    "group": 4,
    "segment": "LEG",
-   "target": 5,
-   "min": 4,
-   "max": 6
+   "target": 4,
+   "min": 3,
+   "max": 5
   },
   {
    "name": "required disclosures and fees",
    "group": 4,
    "segment": "LEG",
-   "target": 8,
-   "min": 7,
-   "max": 9
+   "target": 7,
+   "min": 6,
+   "max": 8
   },
   {
    "name": "embalming and container misrepresentations",
@@ -109,33 +125,65 @@
    "name": "OSHA employer duties",
    "group": 4,
    "segment": "LEG",
-   "target": 5,
-   "min": 4,
-   "max": 6
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "rights in the body and liability",
+   "group": 4,
+   "segment": "LEG",
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "preneed contracts and funding",
+   "group": 4,
+   "segment": "LEG",
+   "target": 2,
+   "min": 1,
+   "max": 4
   },
   {
    "name": "burial at sea",
    "group": 5,
    "segment": "CEM",
-   "target": 7,
-   "min": 6,
-   "max": 8
+   "target": 4,
+   "min": 3,
+   "max": 5
   },
   {
    "name": "cremation and alkaline hydrolysis",
    "group": 5,
    "segment": "CEM",
-   "target": 7,
-   "min": 6,
-   "max": 8
+   "target": 5,
+   "min": 4,
+   "max": 6
   },
   {
    "name": "disposition of infectious cases",
    "group": 5,
    "segment": "CEM",
-   "target": 2,
-   "min": 1,
-   "max": 3
+   "target": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "name": "crematory practice",
+   "group": 5,
+   "segment": "CEM",
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "cemeteries and newer dispositions",
+   "group": 5,
+   "segment": "CEM",
+   "target": 3,
+   "min": 2,
+   "max": 5
   },
   {
    "name": "arteries used for injection",
@@ -157,17 +205,17 @@
    "name": "embalming chemicals",
    "group": 6,
    "segment": "EMB",
-   "target": 9,
-   "min": 8,
-   "max": 10
+   "target": 8,
+   "min": 7,
+   "max": 9
   },
   {
    "name": "formaldehyde exposure rules",
    "group": 6,
    "segment": "EMB",
-   "target": 7,
-   "min": 6,
-   "max": 8
+   "target": 4,
+   "min": 3,
+   "max": 5
   },
   {
    "name": "postmortem changes",
@@ -181,9 +229,33 @@
    "name": "embalming infectious cases",
    "group": 6,
    "segment": "EMB",
-   "target": 5,
-   "min": 4,
-   "max": 6
+   "target": 3,
+   "min": 2,
+   "max": 4
+  },
+  {
+   "name": "injection and drainage technique",
+   "group": 6,
+   "segment": "EMB",
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "case analysis and special conditions",
+   "group": 6,
+   "segment": "EMB",
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "cavity treatment",
+   "group": 6,
+   "segment": "EMB",
+   "target": 2,
+   "min": 1,
+   "max": 4
   },
   {
    "name": "bones of the face and skull",
@@ -213,48 +285,80 @@
    "name": "color",
    "group": 7,
    "segment": "RES",
-   "target": 5,
-   "min": 4,
-   "max": 6
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "restorative techniques",
+   "group": 7,
+   "segment": "RES",
+   "target": 1,
+   "min": 1,
+   "max": 3
   },
   {
    "name": "bloodborne pathogen precautions",
    "group": 8,
    "segment": "PRP",
-   "target": 12,
-   "min": 11,
-   "max": 13
+   "target": 10,
+   "min": 9,
+   "max": 11
   },
   {
    "name": "handling infectious remains",
    "group": 8,
    "segment": "PRP",
-   "target": 8,
-   "min": 7,
-   "max": 9
+   "target": 3,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "setting features and closing incisions",
+   "group": 8,
+   "segment": "PRP",
+   "target": 6,
+   "min": 4,
+   "max": 7
+  },
+  {
+   "name": "bathing, dressing and casketing",
+   "group": 8,
+   "segment": "PRP",
+   "target": 1,
+   "min": 1,
+   "max": 2
   },
   {
    "name": "controlling microbes",
    "group": 9,
    "segment": "SCI",
-   "target": 6,
-   "min": 5,
-   "max": 7
+   "target": 4,
+   "min": 3,
+   "max": 5
   },
   {
    "name": "chemical disinfectants",
    "group": 9,
    "segment": "SCI",
-   "target": 5,
-   "min": 4,
-   "max": 6
+   "target": 4,
+   "min": 3,
+   "max": 5
   },
   {
    "name": "skin, color changes and circulation",
    "group": 9,
    "segment": "SCI",
-   "target": 5,
-   "min": 4,
+   "target": 4,
+   "min": 3,
+   "max": 5
+  },
+  {
+   "name": "pathogens and disease in the body",
+   "group": 9,
+   "segment": "SCI",
+   "target": 4,
+   "min": 3,
    "max": 6
   }
  ]

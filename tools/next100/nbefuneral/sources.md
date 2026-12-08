@@ -178,6 +178,9 @@ Sciences:
 
 ## 5. What was left out, and why
 
+(Written 2026-12-07. The quality pass of 2026-12-08 found free sources for part of this list: see
+section 6, which takes precedence where the two differ.)
+
 - **Embalming technique from the standard textbooks** (injection pressure and rate of flow,
   index and dilution of fluids, drainage methods, cavity treatment and trocar guides, case
   analysis, treatments for edema, jaundice, purge and tissue gas, incision and suture types).
@@ -200,3 +203,133 @@ Sciences:
   review's figures).
 - Other faiths' funeral rites: no single official source was read for Jewish, Muslim, Orthodox
   or Protestant practice, so only the Catholic rites (USCCB) are included.
+
+## 6. Added in the quality pass of 2026-12-08 (facts F215 to F294)
+
+The fact gate cut 25 of these facts the same day (common sense, one body's specification or a
+disputed figure), among them linear guides, cavity fluid amounts, cooler temperatures, cosmetics
+under wax and guaranteed preneed contracts. Ids missing from `facts.py` were cut or lost their
+question. 38 questions were replaced from the facts that stayed.
+
+All fetched 2026-12-08. PDFs were read from their extracted text; web pages through a page reader.
+
+Embalming, restorative art and preparation:
+- **Army Regulation 638-2, Army Mortuary Affairs Program, 23 June 2015** (Headquarters, Department
+  of the Army; copy on the Fort Sill site). https://home.army.mil/sill/8717/7886/5483/AR638-2.pdf
+  Appendix B (treatment, autopsied cases, dressing, casketing, shipping, casket specification),
+  appendix F (crematory procedure, adapted by the Army from CANA), appendix H (Armed Forces Public
+  Health Guidelines), chapter 15 (flag on the casket) and the embalming glossary. Contract figures
+  (gallons per pound, solution percentages, cavity fluid amounts) were not used.
+- **SUNY Canton, FSAD 121 Analytical Embalming Lab Manual, effective January 2025** (college
+  teaching manual). https://canton.edu/media/pdf/FSAD121-Lab-Manual.pdf Instruments, order of
+  steps, injection sites and paired veins, artery against vein, sutures, feature setting, gravity
+  pressure.
+- **LifeSource and The Dodge Company, Best Practice: Preparation of Human Remains Following Tissue
+  Procurement, 2019.**
+  https://www.life-source.org/wp-content/uploads/2020/01/Best-Practices-for-Tissue-Procurement.pdf
+  Six vessels of a multipoint injection, restricted cervical injection, eye enucleation.
+- **John A. Chew, Embalming Technologies part 19, Basic Chemistry of Embalming, 25 June 2014**
+  (funeral service educator's column, Nomis Publications).
+  https://www.nomispublications.com/blogdetail.aspx?id=148 Edema, dehydration, emaciation,
+  discolorations, jaundice, pre-injection.
+- **Nunnamaker and Dhonau, Anatomy and Embalming, 1913** (Cincinnati College of Embalming; public
+  domain, Project Gutenberg 49054).
+  https://gutenberg.org/cache/epub/49054/pg49054-images.html Read from character 200,000 to the
+  end. Used only for anatomy and signs that have not changed: trocar
+  entry point, stomach against lung purge, order of rigor mortis. Its fluids and treatments are
+  obsolete and were not used.
+- **Prof. Joseph Finocchiaro, FSE2120 Restorative Arts, chapter 7, Wax, 2012** (course slides).
+  https://www.slideshare.net/greengenius/fse2120-restorative-arts-ch-7 Wax types,
+  softening and firming wax. The account that posted them may not be the author's. Weakest
+  source in this section; no second free source for wax could be opened.
+
+Cremation and cemeteries:
+- **CANA, Alkaline Hydrolysis page.** https://www.cremationassociation.org/alkalinehydrolysis.html
+  Lists water cremation among the process's common names.
+- **Virginia Administrative Code 18VAC65-20-436, cremation standards.**
+  https://law.lis.virginia.gov/admincode/title18/agency65/chapter20/section436
+- **Maryland COMAR 10.29.16 to 10.29.20, crematory regulations** (Board of Morticians copy).
+  https://health.maryland.gov/bom/Documents/crematoryregs.pdf
+- **California Cemetery and Funeral Bureau, Crematories Code Reference Sheet, January 2013.**
+  https://www.cfb.ca.gov/about_us/meetings/20151116_crematory_ref.pdf
+- **California Cemetery and Funeral Bureau, Consumer Guide to Funeral and Cemetery Purchases.**
+  https://www.cfb.ca.gov/consumer/consumer_guide.pdf Vault against liner, natural burial, natural
+  organic reduction, alkaline hydrolysis, glossary.
+- **FTC, Funeral Terms and Contact Information.**
+  https://consumer.ftc.gov/articles/funeral-terms-contact-information
+- **Funeral Consumers Alliance, cemetery guide, 2023.**
+  https://funerals.org/wp-content/uploads/2023/11/2023-6-9-cemetery.pdf Right of interment, green
+  burial plots, vault against liner.
+- **Maryland Office of Cemetery Oversight, Tips for Consumers.**
+  https://labor.maryland.gov/license/cem/cemtips.shtml Perpetual care.
+  State rules that differ (waiting periods, temperatures, records) are not stated as national
+  rules; a fact that rests on them names the state.
+
+Merchandise:
+- **Dignity Memorial, How to Choose a Casket.**
+  https://www.dignitymemorial.com/memorial-services/planning-a-funeral/how-to-choose-a-casket
+  and **Funeral Basics, casket guide.** https://www.funeralbasics.org/?p=2383 Gauge, copper and
+  bronze by weight, casket types, rental caskets. Trade sources; gauge and full couch are also in
+  the AR 638-2 glossary.
+- **NFDA, Remembering A Life, burial page.**
+  https://rememberingalife.com/pages/burial-inurnment-entombment Cross-check of casket materials
+  and gauges.
+
+Law and preneed:
+- **Dead Bodies as Quasi-Persons, Vanderbilt Law Review, 2024.**
+  https://wp0.vanderbilt.edu/lawreview/wp-content/uploads/sites/278/2024/05/Dead-Bodies-as-Quasi-Persons.pdf
+  Quasi-property, right of sepulcher, embalmers' liability, with the cases cited.
+- **Cornell LII Wex, quasi property rights of a human body.**
+  https://www.law.cornell.edu/wex/quasi_property_rights_of_a_human_body
+- **Alabama Department of Insurance, Preneed Purchasing Guide, 2023.**
+  https://fsb.alabama.gov/wp-content/uploads/2023/08/PreneedPurchasingGuide.pdf ; **Alabama Board of
+  Funeral Service, preneed FAQ.** https://fsb.alabama.gov/preneed-faqs-consumers/ ; **Virginia Board
+  of Funeral Directors and Embalmers, preneed FAQ.**
+  https://www.dhp.virginia.gov/Boards/Funeral/ApplicantResources/FrequentlyAskedQuestions/PreneedQuestionsandAnswersforConsumers/
+  Guaranteed and nonguaranteed, revocable and irrevocable, funding by insurance. Fees, refund
+  percentages and time limits are one state's and were not used.
+
+Directing:
+- **Army ATP 1-05.02, Religious Support to Funerals and Memorial Events, November 2018** (Virginia
+  Defense Force copy).
+  https://vdf.virginia.gov/pdf/Chaplaincy/VDF-CH007%20Religious%20Support%20to%20Funerals%20and%20Memorial%20Events%20.pdf
+- **Lumen Learning (SUNY), Lifespan Development, Religious Practices After Death** (open textbook).
+  https://courses.lumenlearning.com/suny-lifespandevelopment/chapter/religious-practices-after-death/
+- **NFDA, Shipping Remains.** https://nfda.org/resources/shipping-remains
+- **IATA, transportation of human remains by air.**
+  https://www.iata.org/en/publications/newsletters/iata-knowledge-hub/what-you-need-to-know-about-the-transportation-of-human-remains-by-air/
+
+Counseling:
+- **University of Wisconsin-Madison Osher Center, grief reactions, duration and tasks of mourning**
+  (from a Veterans Health Administration original). https://kb.wisc.edu/osher/150659
+- **OUR HOUSE Grief Support Center, Worden's Four Tasks of Mourning.**
+  https://www.ourhouse-grief.org/wp-content/uploads/2017/05/Four-Tasks-of-Mourning.pdf
+
+Sciences:
+- **OpenStax, Microbiology**: 4.4 https://openstax.org/books/microbiology/pages/4-4-gram-positive-bacteria ;
+  9.2 https://openstax.org/books/microbiology/pages/9-2-oxygen-requirements-for-microbial-growth ;
+  22.2 https://openstax.org/books/microbiology/pages/22-2-bacterial-infections-of-the-respiratory-tract ;
+  24.4 https://openstax.org/books/microbiology/pages/24-4-viral-infections-of-the-gastrointestinal-tract ;
+  25.2 https://openstax.org/books/microbiology/pages/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems .
+
+Still without a free source that could be opened:
+- Fluid index and dilution arithmetic, primary and secondary dilution, rate of flow against
+  pressure as definitions, alternate and concurrent drainage, tissue gas treatment, frozen and
+  decomposed bodies, renal failure, algor mortis rates.
+- Head shapes and profiles, facial markings, ear, nose and mouth modelling, hair restoration,
+  complementary colors for discolorations and colored lighting.
+- Markup, margin and pricing methods, selection room layout, inventory and marketing.
+- Counseling skills (active listening, directive and client-centered styles), delayed, masked,
+  exaggerated, chronic and disenfranchised grief, when to refer, and aftercare.
+- The first call, removal etiquette, procession order, pallbearers; Orthodox Christian, Buddhist,
+  Masonic and humanist rites; Social Security and VA allowances; whole-body donation.
+- Testate and intestate estates, ethics and confidentiality, the ADA and OSHA hazard communication.
+- Heart, kidney and cancer pathology, ammonia and formaldehyde demand, pH and osmosis, body
+  cavities and abdominal regions (OpenStax covers the anatomy, but no search was left to find the
+  pages).
+
+Not opened (HTTP 403 or empty): the CCBC copies of the ABFSE outlines, DAFPAM 34-163, CCR 638-1,
+JP 4-06, FM 4-20.64, ATP 4-46, the Marine Corps ministry handbooks, the Tennessee, Kansas and South
+Carolina preneed pages, the Dodge article on long-term embalming and the Wikiversity page (opened,
+but an unfinished draft, so not used). Exam-prep sites and flashcards in the search results were
+not opened.

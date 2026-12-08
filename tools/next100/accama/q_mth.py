@@ -21,7 +21,7 @@ Q = [
 ("Joint costs are $60,000. Output is 3,000 kg of X selling at $10 a kg and 2,000 kg of Y selling at $30 a kg. What is X's share by sales value?",
  "$20,000", ["$15,000", "$30,000", "$36,000"],
  "Sales values are $30,000 for X and $60,000 for Y, so X takes one third of $60,000. Sharing by weight would give X $36,000.", T("F108")),
-("Joint costs are shared by sales value at split-off. Which figure is then the same for every joint product?",
+("Joint products are all sold at split-off, and joint costs are shared by sales value at that point. Which figure is the same for every product?",
  "Gross margin percentage", ["Cost per kilogram", "Gross profit per kilogram", "Total share of joint costs"],
  "Each product's cost is the same proportion of its sales value, so the margins match. Sharing by weight gives every product the same cost per kilogram.", T("F109")),
 ("A joint product sells for $25 a kg after further processing at $7 a kg. Its share of joint cost is $9 a kg. What is the net realisable value of 400 kg at split-off?",
@@ -48,11 +48,11 @@ Q = [
 ("Which cost driver would activity-based costing use for machine set-up costs?",
  "Number of production runs", ["Number of labour hours", "Number of units made", "Number of hours machines run"],
  "Each run needs a set-up, so the number of runs causes the cost. Labour or machine hours are the traditional absorption bases.", T("F118")),
-("Customers will pay $80 for a new product, and the company requires a profit of 25% of the price. Its estimated cost is $66. What is the target cost?",
- "$60.00", ["$64.00", "$66.00", "$82.50"],
- "Target cost is the price less the required profit: $80 - $20 = $60. The estimated cost must therefore be cut by $6.", T("F119")),
+("How does target costing arrive at the cost a product should have?",
+ "Market price less required profit", ["Estimated cost plus required profit", "Last year's cost plus inflation", "Variable cost plus fixed overhead"],
+ "Target costing starts from the price customers will pay and deducts the required profit. Traditional cost-plus pricing starts from cost and adds a profit.", T("F119")),
 ("Which cost does life-cycle costing include in product cost, although conventional costing normally leaves it out?",
  "Development before launch", ["Depreciation of factory plant", "Wages of assembly workers", "Components bought from suppliers"],
  "Life-cycle costing adds design, development and end-of-life costs. The other three are production costs that conventional costing already includes.", T("F120")),
 ]
-CHECKS = [((9400 - 400) / 900, 10), (round(9400 / 900, 2), 10.44), (50 * 2, 100), ((1900 - 1850) * 6, 300), (500 * 8 / 100 - 30, 10), (60000 * 30000 / 90000, 20000), (400 * (25 - 7), 7200), (13 - 8 - 4, 1), ((50000 - 2000) * 3 / 4, 36000), (12000 - 5000, 7000), (2400 / 12000, 0.2), (80 - 20, 60)]
+CHECKS = [((9400 - 400) / 900, 10), (round(9400 / 900, 2), 10.44), (50 * 2, 100), ((1900 - 1850) * 6, 300), (500 * 8 / 100 - 30, 10), (60000 * 30000 / 90000, 20000), (400 * (25 - 7), 7200), (13 - 8 - 4, 1), ((50000 - 2000) * 3 / 4, 36000), (12000 - 5000, 7000), (2400 / 12000, 0.2)]

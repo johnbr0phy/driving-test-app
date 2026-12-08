@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these the real KPP01 questions?",
-    a: "No. Every question is original, written by Tigertest from Malaysian road law and JPJ guidance, so it tests the same rules without copying the official bank or any app. Signs are described in words, so study the sign pictures in your KPP handbook too. It is free revision, not an official JPJ test, and it does not book or replace your theory test.",
+    a: "No. Every question is original, written by Tigertest from Malaysian road law and JPJ guidance, so it tests the same rules without copying the official bank or any app. Most sign questions show a picture of the Malaysian sign. It is free revision, not an official JPJ test, and it does not book or replace your theory test.",
   },
 ];
 
@@ -226,7 +226,7 @@ export default function MalaysiaKpp01LandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Learn the signs by shape, colour and word</h3>
               <p>
-                Signs are the biggest single topic. Yellow diamonds warn, red circles forbid and blue circles instruct; green guide signs are for tolled expressways and blue ones for other roads. Learn the Malay words too: BERHENTI, BERI LALUAN, IKUT KIRI, JALAN SEHALA, AWAS, KURANGKAN LAJU and HABIS.
+                Signs are the biggest single topic. Yellow diamonds warn, red circles forbid and blue circles instruct; green guide signs are for tolled expressways and blue ones for other roads. Learn the Malay words too: BERHENTI, BERI LALUAN, IKUT KIRI, JALAN SEHALA, AWAS, KURANGKAN LAJU and TAMAT.
               </p>
             </div>
             <div>

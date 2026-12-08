@@ -70,3 +70,12 @@ app item was copied. Signs are described in words (no images). Checked 2026-10-3
 - No "give way to the right" rule anywhere; roundabouts are "give way to traffic already on it".
 - No "sunset to sunrise" headlight rule; headlights are asked as "poor visibility" and "at night".
 - No fines, fees or demerit point values.
+
+## Pictures (2026-12-08)
+
+- Signs compared one by one with the colour sheets of JKR Arahan Teknik (Jalan) 2A/85 (Pindaan 2019), and markings with
+  Arahan Teknik (Jalan) 2D/85, both read through web.archive.org. They are marked for internal use, so nothing was copied
+  from them. Sign and figure numbers are in `tools/practice/signpics/pics.py`.
+- SGN-013: the plate that ends a limit reads TAMAT (RP 9a ii), not HABIS.
+- SGN-026: the no overtaking sign (RP 15) has two black cars crossed by a red bar, not a red car beside a black one.
+- SGN-014: WD 15 is "children crossing", so the key now says that. SGN-031 uses 8 t and SGN-032 uses 3.5 m, as in their pictures.

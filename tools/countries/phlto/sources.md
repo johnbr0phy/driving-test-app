@@ -89,3 +89,11 @@ own pages were not read directly.
 ## Deliberately avoided
 - Money figures (fines, fees), expressway speed limits, number coding and other local ordinances,
   right turn on red, the LTO license restriction code letters, the RA 11235 plate rules.
+
+## Pictures (2026-12-08)
+
+- Compared one by one with the LTO booklet Road Traffic Signs and Pavement Markings (source named there: DPWH 2012 manual),
+  https://www.phcnnet.com/template/phcnnet/road-traffic-signs-pavement-markings.pdf , and the LTO course Signs, Signals and
+  Markings (lto.gov.ph, RO102_CDE, read through web.archive.org).
+- SGN-032: the bicycle sign is a yellow disc and means a bike lane is ahead, not a blue mandatory sign.
+- SGN-015: the advance warning shows a railway crossing symbol, not a locomotive. SGN-038 uses 5 t, as in its picture.

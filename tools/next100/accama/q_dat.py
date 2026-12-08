@@ -41,7 +41,7 @@ Q = [
  "An expected value is a long-run average. This contract can only make $100,000 or lose $20,000, so $40,000 will never actually occur.", T("F035")),
 ("A normal distribution has a mean of 70. What are its median and mode?",
  "Median 70 and mode 70", ["Median 70 and mode below 70", "Median above 70 and mode 70", "Median and mode both above 70"],
- "A normal distribution is symmetrical, so the mean, median and mode are equal. They differ only in a skewed distribution.", T("F036")),
+ "A normal distribution is symmetrical, so the mean, median and mode are equal. In a skewed distribution they usually differ.", T("F036")),
 ("Delivery times are normally distributed with a mean of 30 minutes and a standard deviation of 4. About what share take between 26 and 34 minutes?",
  "68%", ["95%", "50%", "34%"],
  "26 and 34 are one standard deviation each side of the mean, which covers about 68% of values. About 95% lie within two, from 22 to 38 minutes.", T("F037")),

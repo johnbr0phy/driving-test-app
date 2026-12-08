@@ -52,7 +52,7 @@ Q = [
  "Both ignore later cash flows", ["Both ignore the time value of money", "Both use profit instead of cash", "Both ignore the size of the outlay"],
  "Neither method counts cash flows after the payback point. Discounted payback does allow for the time value of money.", T("F152")),
 ("An $8,000 outlay brings in $4,000 at the end of each of four years. Discount factors are 0.909, 0.826, 0.751 and 0.683. When does discounted payback occur?",
- "During year 3", ["At the end of year 2", "During year 4", "Not within four years"],
- "Discounted inflows total $6,940 after two years and $9,944 after three, so $8,000 is reached in year 3. Simple payback is two years.", T("F153")),
+ "At the end of year 3", ["At the end of year 2", "At the end of year 4", "Not within four years"],
+ "Discounted inflows total $6,940 after two years and $9,944 after three, so the $8,000 is recovered when the year 3 cash arrives. Simple payback is two years.", T("F153")),
 ]
 CHECKS = [(round(5000 * 1.06 ** 3), 5955), (round((1.02 ** 4 - 1) * 100, 2), 8.24), (round(4000 / 0.08), 50000), (round(6000 * 3.791 - 20000), 2746), (round(1000 + 2487), 3487), (95000 - 70000 - 8000, 17000), (10 + 6000 / 10000 * 5, 13), (round(4000 * (0.909 + 0.826)), 6940), (round(4000 * (0.909 + 0.826 + 0.751)), 9944)]

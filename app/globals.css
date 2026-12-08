@@ -9427,6 +9427,20 @@
     --brand-gradient-to: 221 40% 96%;
   }
 
+  /* Norwegian hunting exam (jegerprøven) theme: pine green */
+  [data-theme="nojeger"] {
+    --brand: 238 55% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 238 40% 96%;
+    --brand-hover: 238 55% 52%;
+    --brand-dark: 238 55% 50%;
+    --brand-darker: 238 50% 47%;
+    --brand-muted: 238 30% 68%;
+    --brand-border: 238 30% 80%;
+    --brand-border-light: 238 25% 90%;
+    --brand-gradient-to: 228 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9473,6 +9487,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nojeger"] {
+    --brand-light: 238 40% 13%;
+    --brand-gradient-to: 228 40% 11%;
+    --brand-border-light: 238 25% 24%;
+    --brand-border: 238 30% 34%;
+    --brand-muted: 238 30% 45%;
+    --brand-dark: 238 55% 71%;
+    --brand-darker: 238 50% 81%;
   }
 
   .dark [data-theme="nosamfunn"] {

@@ -10,7 +10,7 @@ FACTS = [
     ("F006", "HOL", "number", "Jegerprøvekurset anbefaler høyst 20 meters skuddhold når rådyr jaktes med hagle.", "S1 slide Skyteavstander"),
     ("F007", "HOL", "number", "Jegerprøvekurset anbefaler høyst 30 meters skuddhold når småvilt jaktes med hagle.", "S1 slide Skyteavstander"),
     ("F008", "HOL", "condition", "Over vann, over sletter og i nedoverbakke tror jegeren lett at avstanden er kortere enn den er.", "UPLAN samling 3 moment 3"),
-    ("F010", "HOL", "number", "Med pinnemetoden ganges avstanden mellom de to siktepunktene ved målet med 10 for å finne avstanden til målet.", "UPLAN samling 3 moment 3"),
+    ("F010", "HOL", "number", "Pinnemetoden: jegeren sikter over en pinne på strak arm med ett øye om gangen; når armen er ti ganger så lang som øyeavstanden, er avstanden til målet ti ganger avstanden mellom de to siktepunktene.", "UPLAN samling 3 moment 3"),
     # skuddplassering
     ("F013", "HOL", "condition", "Et lungeskudd like bak bogen gir vanligvis lengre flukt enn et skudd midt på bogen.", "SKOGKURS 2020 kap 5"),
     ("F014", "HOL", "condition", "Står hjorteviltet litt på skrå, kan et skudd like bak bogen gå inn i lungen og ut gjennom vomma.", "SKOGKURS 2020 kap 5"),
@@ -21,8 +21,8 @@ FACTS = [
     ("F020", "HOL", "rule", "Ved fluktskyting holder skytteren blikket på målet og ikke på løpet eller kornet.", "UPLAN samling 4 tips om fluktskyting"),
     ("F021", "HOL", "rule", "Når hagla legges an, løftes skjeftet til kinnet; hodet bøyes ikke ned til skjeftet.", "UPLAN samling 4 pkt 4.1"),
     ("F022", "HOL", "rule", "Når rifla støttes mot et anlegg, skal jegeren alltid ha hånden mellom våpenet og anlegget.", "UPLAN samling 4 pkt 4.2"),
-    ("F023", "HOL", "condition", "På vanlige jakthold med rifle er virkningen av hellende terreng så liten at jegeren ikke trenger å korrigere siktepunktet.", "UPLAN samling 4 pkt 4.2"),
-    ("F024", "HOL", "condition", "En rifle som er skutt inn på 100 meter, har kulebanen over siktelinja like før 100 meter og under den på lengre hold.", "SNL jaktvåpen, Innskyting"),
+    ("F023", "HOL", "condition", "Undervisningsplanen for jegerprøven: hellende terreng har så liten praktisk betydning på jakt med rifle at jegeren ikke trenger å korrigere siktepunktet.", "UPLAN samling 4 pkt 4.2"),
+    ("F024", "HOL", "condition", "Er en rifle skutt inn på 100 meter, krysser kula siktelinja på vei ned ved 100 meter; like før er den over linja, og på lengre hold er den under.", "SNL jaktvåpen, Innskyting"),
     ("F025", "HOL", "sequence", "Et nymontert kikkertsikte skytes først inn på 25 meter og deretter på 100 meter.", "SNL jaktvåpen, Innskyting"),
     # kart og orientering
     ("F027", "HOL", "number", "På topografiske kart i målestokk 1:50 000 er høydeforskjellen mellom to høydekurver 20 meter.", "SNL ekvidistanse"),
@@ -35,9 +35,9 @@ FACTS = [
     ("F033", "VAP", "condition", "Salongrifle i kaliber .22 LR er tillatt på viltarter opp til en hares størrelse, men ikke på hare.", "UTØV § 15"),
     ("F034", "VAP", "rule", "På jakt etter elg, hjort, dåhjort, villrein og muflon er bare rifle tillatt.", "UTØV § 15"),
     ("F035", "VAP", "rule", "I den særskilte bukkejakta på rådyr er bare rifle tillatt.", "UTØV § 15"),
-    ("F036", "VAP", "condition", "Et kombivåpen kan brukes i bukkejakta når råbukken skytes med rifleløpet.", "VEIL kommentar til § 15"),
-    ("F037", "VAP", "rule", "Rådyr, gaupe og jerv er storviltarter som lovlig kan felles med hagle.", "VEIL kommentar til § 15"),
-    ("F038", "VAP", "condition", "En pumpehagle må ha magasinsperre for å være lovlig på jakt, og sperren skal ikke kunne fjernes med et enkelt håndgrep.", "VEIL kommentar til § 15"),
+    ("F036", "VAP", "condition", "Et kombivåpen kan brukes i bukkejakta når råbukken skytes med rifleløpet.", "UTØV § 15; VEIL kommentar til § 15"),
+    ("F037", "VAP", "rule", "Rådyr, gaupe og jerv er storviltarter som lovlig kan felles med hagle.", "UTØV § 15; VEIL kommentar til § 15"),
+    ("F038", "VAP", "condition", "En pumpehagle må ha magasinsperre for å være lovlig på jakt, og sperren skal ikke kunne fjernes med et enkelt håndgrep.", "UTØV § 15; S2 slide Våpenlovgivningen; VEIL kommentar til § 15"),
     # rifleammunisjon
     ("F039", "VAP", "number", "Minste tillatte kaliber på jakt etter elg, hjort og villrein er 6,5 mm.", "UTØV § 16"),
     ("F040", "VAP", "number", "Kuler med mantel og blykjerne skal veie minst 9 gram på jakt etter elg, hjort og villrein.", "UTØV § 16"),
@@ -48,9 +48,9 @@ FACTS = [
     ("F045", "VAP", "condition", "Når hastigheten på et prosjektil dobles, blir anslagsenergien fire ganger så stor.", "S2 slide Haglpatroner"),
     # hagle og haglammunisjon
     ("F046", "VAP", "rule", "Jaktes villsvin med hagle, er bare slugs (fyllingskule) tillatt.", "UTØV § 17"),
-    ("F047", "VAP", "number", "Forbudet mot å skyte med og bære blyhagl på jakt gjelder i våtmark og nærmere enn 100 meter fra våtmark.", "VEIL kommentar til § 17"),
-    ("F048", "VAP", "condition", "Myr og mark som bare midlertidig står under vann, regnes som våtmark i forbudet mot blyhagl.", "VEIL kommentar til § 17"),
-    ("F049", "VAP", "condition", "Slugs av bly regnes ikke som blyhagl og omfattes ikke av blyhaglforbudet i våtmark.", "VEIL kommentar til § 17"),
+    ("F047", "VAP", "number", "Forbudet mot å skyte med og bære blyhagl på jakt gjelder i våtmark og nærmere enn 100 meter fra våtmark.", "UTØV § 17; REACH post 63 nr. 11"),
+    ("F048", "VAP", "condition", "Myr og mark som bare midlertidig står under vann, regnes som våtmark i forbudet mot blyhagl.", "UTØV § 17; REACH post 63 nr. 13"),
+    ("F049", "VAP", "condition", "Slugs av bly regnes ikke som blyhagl og omfattes ikke av blyhaglforbudet i våtmark.", "REACH post 63 nr. 13; VEIL kommentar til § 17"),
     ("F050", "VAP", "definition", "Trangboring er en innsnevring ved munningen av haglløpet som gir en tettere haglsverm ved målet.", "SNL trangboring; jaktvåpen, Boring"),
     ("F051", "VAP", "condition", "En hagle i kaliber 12 har grovere løp enn en hagle i kaliber 20.", "SNL jaktvåpen, Kaliber"),
     ("F052", "VAP", "condition", "Hagl nummer 2 er grovere enn hagl nummer 6.", "SNL jaktvåpen, Hagl"),
@@ -64,7 +64,7 @@ FACTS = [
     ("F060", "VAP", "number", "Den som vil oppbevare våpen fast i en annen bolig enn den folkeregistrerte, skal melde det til politiet minst tre uker før.", "VÅPENFORSKRIFTA § 6-2"),
     ("F062", "VAP", "condition", "Under transport kan våpen i bil forlates uten tilsyn når våpen og ammunisjon er pakket og skjult og bilen er låst, eller når en vital del er fjernet.", "VÅPENFORSKRIFTA § 6-7"),
     ("F063", "VAP", "number", "En registrert jeger kan få tillatelse til inntil åtte komplette jaktvåpen uten å dokumentere særskilt behov.", "Våpenlova § 11"),
-    ("F064", "VAP", "condition", "Politiet kan la en 16-åring ha hagle eller rifle til jakt, men ingen under 18 år kan få tillatelse til å kjøpe våpen.", "Våpenlova § 15"),
+    ("F064", "VAP", "condition", "Politiet kan gi den som har fylt 16 år, fritak fra 18-årsgrensen for hagle og rifle når verge samtykker og våpenet kan oppbevares av en person som oppfyller kravene, men ingen under 18 år kan få tillatelse til å kjøpe våpen.", "Våpenlova § 15"),
     ("F065", "VAP", "rule", "Den som låner ut et jaktvåpen, skal gi låntakeren en skriftlig erklæring der tidsrommet for lånet og hva våpenet skal brukes til, står.", "Våpenlova § 18; VÅPENFORSKRIFTA § 6-9"),
     # hjortevilt
     ("F066", "ART", "sign", "Elgen mangler det lyse speilet bak som hjort, rådyr og rein har.", "SNL elg, Beskrivelse"),
@@ -165,7 +165,7 @@ FACTS = [
     ("F157", "JAK", "rule", "Drivende hund er tillatt på jakt etter elg, hjort, rådyr, hare, rødrev og gaupe.", "UTØV § 22"),
     ("F158", "JAK", "number", "En drivende hund som brukes på elg, hjort eller rådyr, kan ha høyst 41 cm mankehøyde.", "UTØV § 22"),
     ("F159", "JAK", "number", "På rådyrjakt er drivende hund tillatt fra 25. september.", "UTØV § 22"),
-    ("F160", "JAK", "number", "Under jakt kan høyst to løse hunder forfølge det samme dyret samtidig.", "UTØV § 22a"),
+    ("F160", "JAK", "number", "Under jakt kan høyst to løse hunder forfølge det samme dyret samtidig, unntatt fuglehunder på fuglejakt.", "UTØV § 22a"),
     ("F161", "JAK", "number", "Den ordinære båndtvangen varer fra 1. april til og med 20. august.", "Hundeloven § 6"),
     ("F162", "JAK", "condition", "Losen fra en drivende hund viser hvor viltet har gått, ikke hvor viltet er akkurat nå.", "S7 slide Drivende hund"),
     ("F163", "JAK", "definition", "En løshund på elgjakt får elgen til å stanse og markerer den med los.", "SNL jakthund, Løshund; S7 slide Stillende hund"),
@@ -199,19 +199,19 @@ FACTS = [
     ("F190", "ETT", "role", "Den som finner et hardt skadet storvilt utenfor jakttida, skal melde det til kommunen, som sørger for avliving.", "UTØV § 29"),
     # skuddplass og skuddtegn
     ("F191", "ETT", "number", "Jegerprøvekurset lærer at skytteren skal holde seg i ro i 5 til 10 minutter etter skuddet før han går til skuddplassen.", "S8 slide Oppførsel ved påskyting"),
-    ("F192", "ETT", "number", "Jegerprøvekurset lærer at ettersøket skal vente minst én time når skuddet trolig ikke traff bein.", "S8 slide Planlegging og gjennomføring"),
+    ("F192", "ETT", "number", "Jegerprøvekurset, samling 8: ettersøket skal vente minst én time når skuddet trolig ikke traff bein.", "S8 slide Planlegging og gjennomføring"),
     ("F193", "ETT", "sign", "Blod med små luftbobler på skuddplassen tyder på lungetreff.", "SKOGKURS 2020 kap 10"),
     ("F194", "ETT", "sign", "Et hjortevilt som krummer ryggen i skuddet, er trolig truffet i buken.", "SKOGKURS 2020 kap 13; HVILT Med vomsmak i kjeften"),
     # slakting og kjøttbehandling
     ("F199", "FEL", "number", "Jegerprøvekurset lærer at hjorteviltslakt ikke skal kjøles under 10 °C de første 10 timene.", "S9 slide Optimal temperatursenking"),
     ("F200", "FEL", "number", "Jegerprøvekurset lærer at hjorteviltslakt skal henge i 4 til 8 °C etter de første 10 timene.", "S9 slide Optimal temperatursenking"),
-    ("F201", "FEL", "number", "Jegerprøvekurset bruker 40 døgngrader som samlet mørningstid for hjorteviltslakt.", "S9 slide Optimal temperatursenking"),
+    ("F201", "FEL", "number", "Jegerprøvekurset bruker 40 døgngrader som samlet mørningstid for hjorteviltslakt; døgngrader er temperaturen ganget med antall døgn.", "S9 slide Optimal temperatursenking"),
     ("F202", "FEL", "condition", "Kjøles slaktet for raskt ned før dødsstivheten, får det kuldeforkorting og blir seigt.", "HVILT Slaktebehandling, Kuldeforkorting"),
     ("F203", "FEL", "condition", "Et hjortevilt som er felt med hjerte- eller lungeskudd, trenger ikke å stikkes for å tømmes for blod.", "S9 slide Er stikking nødvendig"),
     ("F204", "FEL", "rule", "Vomsøl på slaktet skal ikke skylles av med vann i felt, fordi vannet sprer bakteriene.", "HVILT Slaktebehandling, Unngå vomskudd"),
     ("F205", "FEL", "condition", "Innvollene skal tas ut umiddelbart på ender, gjess og sjøfugl.", "S9 slide Behandling av fuglevilt"),
     ("F206", "FEL", "rule", "Nyrene bør bli sittende i dyret under vommingen fordi de beskytter indrefileten.", "HVILT Slaktebehandling, Bare vomming i skogen"),
-    ("F208", "FEL", "condition", "Kjøtt av villsvin og bjørn skal alltid kontrolleres av Mattilsynet før salg fordi det kan ha trikiner.", "VEIL kapittel 8, kjøttomsetning"),
+    ("F208", "FEL", "condition", "Kjøtt av villsvin og bjørn som selges eller gis bort, skal kontrolleres av Mattilsynet på et viltbehandlingsanlegg fordi det kan ha trikiner, unntatt ved tilfeldig omsetning direkte til sluttforbruker, der villsvinkjøtt likevel må ha negativ trikinprøve.", "MATTILSYNET Krav når viltkjøtt skal seljast, Bjørne- og villsvinkjøtt"),
 ]
 
 TOPICS = {

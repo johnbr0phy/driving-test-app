@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nojeger: {
+    answer:
+      "New hunters in Norway must pass jegerprøven before they can hunt. It has two parts: a mandatory 30-hour course in nine sessions and an electronic exam. The exam has 50 questions with one right answer each, lasts 50 minutes and needs at least 40 right. It is held by the municipality and taken in the app Jegerprøveeksamen on the candidate's own phone or tablet. Candidates can take it from the calendar year they turn 14. Landbruksdirektoratet (the Norwegian Agriculture Agency) is responsible for the scheme, and its current study plan applies from 1 July 2026, the day a new wildlife act (viltressursloven) replaced the act of 1981.",
+    rows: [
+      { label: "Run by", value: "Landbruksdirektoratet; the municipality holds the exam" },
+      { label: "Course first", value: "30 hours in nine mandatory sessions" },
+      { label: "Questions", value: "50, one right answer each" },
+      { label: "Time", value: "50 minutes" },
+      { label: "Pass mark", value: "40 of 50" },
+      { label: "Minimum age", value: "From the year you turn 14" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 40 to pass" },
+    ],
+    basedOn: "Landbruksdirektoratet's page on the hunter course and exam, the study plan of 1 July 2026 and the exam instruction in the official guidance to the hunting regulation, checked December 2026",
+    source: { name: "Landbruksdirektoratet: Jegerprøve, kurs og eksamen (in Norwegian)", url: "https://www.landbruksdirektoratet.no/nb/jakt-og-fangst/jegerproven/jegerprove-kurs-og-eksamen" },
+  },
   nosamfunn: {
     answer:
       "Norway has two tests on knowledge of Norwegian society, both run by HK-dir and based on the same syllabus. Statsborgerprøven is for people applying for Norwegian citizenship: 36 questions with three options, of which 32 count, 24 correct to pass, at most 60 minutes, in Norwegian at level A2. Samfunnskunnskapsprøven is used for permanent residence and in the introduction programme: 38 tasks, of which 34 count, 26 correct to pass, at most 60 minutes, in a choice of 23 languages, with Norwegian wording above A2. A pass in samfunnskunnskapsprøven counts for citizenship only when it was taken in Norwegian. Citizenship applicants also need an oral Norwegian test; UDI sets out the requirements and exemptions.",

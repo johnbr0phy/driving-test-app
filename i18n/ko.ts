@@ -242,6 +242,13 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nojgForsvarlig: "Safe Hunting & Shooting",
+    nojgVapen: "Firearms, Ammunition & Firearms Law",
+    nojgArter: "Game Species & Seasons",
+    nojgLover: "Hunting Law",
+    nojgJaktformer: "Hunting Methods, Dogs & Trapping",
+    nojgEttersok: "Tracking Wounded Game",
+    nojgFeltVilt: "Handling Harvested Game",
     nosamfunnSkole: "School & Education",
     nosamfunnArbeid: "Working Life & Tax",
     nosamfunnFamilie: "Family Life & Personal Freedom",

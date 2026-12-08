@@ -88,8 +88,11 @@ test("every state variant is discoverable by its state and the start of its exam
 test("a half-typed state name never adds that state's versions above exact matches", () => {
   const keys = (q, region) => searchAllTests(q, region).hits.map((h) => h.key);
   const nor = keys("nor", "NO");
-  // Norway's own four exams come first, in any order, before every state and school.
-  assert.deepEqual(nor.slice(0, 4).sort(), ["nobat", "nocarb", "nomc", "nosamfunn"], nor.join(", "));
+  // Norway's own exams come first, in any order, before every state and school.
+  const norRegions = searchAllTests("nor", "NO").hits.map((h) => h.region);
+  const norwegian = norRegions.filter((r) => r === "NO").length;
+  for (const id of ["nobat", "nocarb", "nojeger", "nomc", "nosamfunn"]) assert.ok(nor.includes(id), nor.join(", "));
+  assert.ok(norRegions.slice(0, norwegian).every((r) => r === "NO"), nor.join(", "));
   assert.ok(!nor.some((k) => /-nc$|-nd$/.test(k)), nor.join(", "));
   for (const region of ["NZ", "UK"]) {
     const found = searchAllTests("new", region).hits;

@@ -518,3 +518,4 @@ import "./sgsecurity";
 import "./nobat";
 import "./nomc";
 import "./nosamfunn";
+import "./nojeger";

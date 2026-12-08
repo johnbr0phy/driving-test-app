@@ -55,17 +55,14 @@ beforeEach(() => {
 
 test('the email is John\'s wording, word for word', () => {
   const html = hello.teacherHelloEmail({ name: 'Doug Jones', examName: 'CompTIA Tech+', school: 'Blue Ridge Community College' });
-  const text = html.replace(/<br>/g, '\n').replace(/<\/p>\n/g, '\n\n').replace(/<[^>]+>/g, '').replace(/&#39;/g, "'");
-  assert.equal(text, `Hi Doug,
-
-I'm John, and I built Tigertest. I saw you set up a CompTIA Tech+ class for Blue Ridge Community College. Thank you for giving it a try!
-
-Just a quick courtesy hello. If you'd like a hand getting set up, I'm happy to help. That could be getting the class link out to your students, walking through what the class page shows you, or adding more practice on a topic your students find hard.
-
-I'd also love to hear how it goes, and if anything feels confusing or missing.
-
-Thanks,
-John`);
+  const paragraphs = [
+    'Hi Doug,',
+    "I'm John, and I built Tigertest. I saw you set up a CompTIA Tech+ class for Blue Ridge Community College. Thank you for giving it a try!",
+    "Just a quick courtesy hello. If you'd like a hand getting set up, I'm happy to help. That could be getting the class link out to your students, walking through what the class page shows you, or adding more practice on a topic your students find hard.",
+    "I'd also love to hear how it goes, and if anything feels confusing or missing.",
+  ];
+  assert.equal(html, `<div dir="ltr">${paragraphs.map((t) => `<p style="margin: 0 0 16px;">${t.replaceAll("'", '&#39;')}</p>`).join('\n')}
+<p style="margin: 0;">Thanks,<br>John</p></div>`);
 });
 
 test('names, schools and articles read naturally', () => {

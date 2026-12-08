@@ -149,7 +149,7 @@ T = {
     "NOB-SKI-006": (
         "What does the yellow line along the middle of this two-lane road tell you?",
         "The direction of traffic in the lane may change", "Visibility is too short for normal overtaking", "Crossing the centre line is banned", "The line may be crossed only when turning off",
-        "Long dashes with short gaps form a warning line (varsellinje). A yellow one warns of short visibility ahead. A barrier line (sperrelinje) bans crossing, while a double yellow warning line can mark lanes where the direction of traffic changes.",
+        "Long dashes with short gaps form a warning line (varsellinje). A yellow one warns that visibility ahead is too short for normal overtaking. A barrier line (sperrelinje) bans crossing, while a double yellow warning line can mark lanes where the direction of traffic changes.",
     ),
     "NOB-SKI-007": (
         "The lane on the right is an acceleration lane. Which type of road marking separates it from the ordinary traffic lane?",

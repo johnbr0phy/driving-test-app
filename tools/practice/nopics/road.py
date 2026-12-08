@@ -94,7 +94,7 @@ def motorcycle():
 
 def bus(colour, ground):
     """Side view of a bus heading left, 150 x 56."""
-    windows = poly([(12, 8), (27, 8), (27, 23), (7, 23)], ground) + "".join(rect(x, 8, w, 15, ground, 1.5) for x, w in ((31, 25), (60, 25), (89, 25), (118, 25)))
+    windows = poly([(12, 6), (34.5, 6), (34.5, 22), (7, 22)], ground) + "".join(rect(x, 6, w, 16, ground) for x, w in ((38, 34.5), (76, 33.5), (113, 32)))
     return (f'<path fill="{colour}" d="M11 0 H146 Q150 0 150 4 V44 H2 Q0 44 0 41 L1 29 L7 4 Q8 0 11 0 Z"/>' + windows
             + "".join(f'<circle cx="{x}" cy="43" r="11.500" fill="{colour}" stroke="{ground}" stroke-width="3.500"/>' for x in (31, 111)))
 
@@ -122,14 +122,15 @@ def walker(colour):
 
 
 def home_zone():
-    runner = (f'<circle cx="18" cy="5" r="5.500" fill="{WHITE}"/>'
-              + line("M21 13 L27 25", WHITE, 10, ' stroke-linecap="round"')
-              + line("M19 14 L9 22 M23 14 L36 12 L40 18 M25 27 L16 33 L9 43 M28 27 L38 36 L48 34", WHITE, 4.5, ' stroke-linecap="round" stroke-linejoin="round"')
-              + f'<circle cx="-3" cy="40" r="6" fill="{WHITE}"/>')
+    """Positions measured on the picture of sign 540."""
+    child = (f'<circle cx="103.500" cy="131" r="5" fill="{WHITE}"/><circle cx="93" cy="159.500" r="6" fill="{WHITE}"/>'
+             + line("M109 141 L113 150", WHITE, 10, ' stroke-linecap="round"')
+             + line("M106 139 L100.500 144 L99.500 150 M112 139 L119 140.500 L122.500 146 M114 152 L118.500 159 L128.500 158.500 M112 152 L109.500 160 L105 166.500",
+                    WHITE, 4.5, ' stroke-linecap="round" stroke-linejoin="round"'))
     house = f'<path fill="{WHITE}" fill-rule="evenodd" d="M15 0 L31 18 H27 V42 H18 V31 H12 V42 H3 V18 H-1 Z M11 17 V23 H19 V17 Z"/>'
-    return (panel(150, 200, "", WHITE, BLACK) + text(100, 43, 34, "Sone") + rect(40, 58, 120, 128, BLUE, 7)
-            + put(72, 66, .3, front_car(WHITE, BLUE)) + put(121, 66, 1, house)
-            + put(49, 103, 1.2, walker(WHITE)) + put(101, 124, 1.05, runner))
+    return (panel(150, 200, "", WHITE, BLACK) + text(100, 47, 38, "Sone") + rect(44.5, 68.5, 111.5, 114, BLUE, 5)
+            + put(76.5, 77, .24, front_car(WHITE, BLUE)) + put(121.5, 75.5, .92, house)
+            + put(53, 105.5, 1.04, walker(WHITE)) + put(5.3, 0, 1, child))
 
 
 def stripes(x, w):
@@ -143,7 +144,7 @@ def stripes(x, w):
 # ---------- road markings, seen from above, travel up the picture ----------
 
 ROAD, GRASS, PAINT, LINE_YELLOW = "#45484D", "#86A868", "#FFFFFF", "#FFCB1F"
-LANE, WARNING, DIVIDER = (15, 45), (45, 15), (19, 15)
+LANE, WARNING, DIVIDER = (15, 45), (45, 15), (22, 19)
 
 
 def dashed(x, colour, pattern, width=10, top=0, bottom=200, first=None):
@@ -176,16 +177,17 @@ def same_way(marks):
 
 
 def give_way_line():
-    side = ('<path d="M0 200 V0 H200 V200 Z" fill="' + GRASS + '"/>' + rect(0, 0, 200, 72, ROAD)
-            + f'<path d="M6 72 Q34 74 34 104 V200 H166 V104 Q166 74 194 72 Z" fill="{ROAD}"/>')
-    edge = line("M0 66 H4 Q42 68 42 106 V200 M200 66 H196 Q158 68 158 106 V200", PAINT, 4)
-    teeth = "".join(poly([(x, 80), (x + 12.5, 80), (x + 6.25, 106)], PAINT) for x in (100, 114, 128, 142))
-    return clip_round(side + edge + teeth + dashed(98, LINE_YELLOW, WARNING, 8, 114, 200, 114))
+    """Close view of the right lane, 128 wide. From marking 1022: pitch 24%, base 11% and length 16% of the lane,
+    with the row just before the kerb starts to curve."""
+    road = f'<path d="M0 0 H206 V38.500 A72 72 0 0 0 174.500 98 V200 H0 Z" fill="{ROAD}"/>'
+    teeth = "".join(poly([(x - 7.2, 113), (x + 7.2, 113), (x, 133.5)], PAINT) for x in (54, 84.7, 115.3, 146))
+    return clip_round(rect(0, 0, 200, 200, GRASS) + road + line("M206 29 A80 80 0 0 0 166.500 98 V200", PAINT, 5)
+                      + teeth + dashed(31.5, LINE_YELLOW, WARNING, 8, 139, 200, 139))
 
 
 def acceleration_lane():
     return clip_round(rect(0, 0, 200, 200, GRASS) + f'<path d="M0 0 H112 L188 74 V200 H0 Z" fill="{ROAD}"/>'
-                      + line("M102 -2 L178 76 V200", PAINT, 4) + dashed(98, PAINT, DIVIDER, 15, 10, 200, 10)
+                      + line("M102 -2 L178 76 V200", PAINT, 4) + dashed(98, PAINT, DIVIDER, 9.5, 14, 200, 14)
                       + solid(14, LINE_YELLOW, 6))
 
 
@@ -311,7 +313,7 @@ PICTURES = {
     "signal-green-give-way": signal_over_sign(),
     "lane-red-cross": lane_signal(line("M44 44 L88 88 M112 112 L156 156 M156 44 L112 88 M88 112 L44 156", ON["r"], 25)),
     "lane-yellow-arrow": lane_signal(poly([(44, 38), (68, 62), (68, 132), (138, 132), (162, 156), (44, 156)], ON["y"]) + line("M154 46 L92 108", ON["y"], 25)),
-    "red-flashing": rect(1, 46, 198, 108, BLACK, 14) + lamp(52, 100, 27, "r", True) + rays(52, 100, 35, 44, ON["r"]) + lamp(148, 100, 27, "r", False),
+    "red-flashing": rect(1, 56, 198, 88, BLACK, 9) + lamp(44.5, 100, 24, "r", True) + rays(44.5, 100, 31, 37, ON["r"]) + lamp(155.5, 100, 24, "r", False),
     "crossing-white-flashing": f'<path d="M22 34 H178 L100 160 Z" fill="{BLACK}" stroke="{BLACK}" stroke-width="40" stroke-linejoin="round"/>'
     + lamp(56, 50, 25, "r", False) + lamp(144, 50, 25, "r", False) + lamp(100, 116, 25, "w", True) + rays(100, 116, 32, 38, ON["w"]),
 }

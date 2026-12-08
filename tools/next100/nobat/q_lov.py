@@ -63,7 +63,7 @@ Q = [
 ("Du ror i mørket i en robåt uten lanterner. Hva skal du ha klart til å vise i tide?",
  "En hvit lykt", ["En rød lykt", "Et gult blinklys", "En grønn lykt"],
  "En robåt uten lanterner skal ha en hvit lykt klar til å vises i tide til å hindre sammenstøt.", "F076 SVR regel 25 d"),
-("En seilbåt med seilene oppe viser denne signalfiguren midt på dagen. Hva betyr den?",
+("En seilbåt med seil oppe viser denne signalfiguren midt på dagen. Hva betyr den?",
  "Båten går også for motor", ["Båten har mistet roret", "Båten ligger for anker", "Båten driver og fisker"],
  "En kjegle med spissen ned på en seilbåt viser om dagen at den også går for motor.", "F077 SVR regel 25 e"),
 ("Hvor lenge varer et langt støt i fløyten etter sjøveisreglene?",

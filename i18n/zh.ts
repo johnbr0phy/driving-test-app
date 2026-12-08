@@ -242,6 +242,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nodrosjeTrafikk: "Traffic Safety & Road Use",
+    nodrosjeKjoretoy: "Driver & Vehicle Duties",
+    nodrosjeSikring: "Securing Passengers & Loads",
+    nodrosjeForstehjelp: "First Aid & Crash Response",
+    nodrosjeService: "Service, Communication & Passenger Safety",
     nojgForsvarlig: "Safe Hunting & Shooting",
     nojgVapen: "Firearms, Ammunition & Firearms Law",
     nojgArter: "Game Species & Seasons",

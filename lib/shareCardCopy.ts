@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  nodrosje: { title: "Norway Taxi Driver Theory Test", description: "Practise traffic rules, passenger safety, first aid, fares and service in Norwegian for the taxi driver theory test." },
   nojeger: { title: "Norwegian Hunting Exam", description: "Practise safe hunting, firearms, game species, hunting law and tracking in Norwegian for jegerprøven." },
   nosamfunn: { title: "Norway Citizenship and Civics Test", description: "Practise Norwegian history, democracy, working life, family and health in Norwegian for statsborgerprøven and samfunnskunnskapsprøven." },
   nomc: { title: "Norway Motorcycle Theory Test", description: "Practise countersteering, braking, lane position, licence rules and giving way in Norwegian for the A1, A2 and A theory test." },

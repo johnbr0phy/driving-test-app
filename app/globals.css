@@ -9441,6 +9441,20 @@
     --brand-gradient-to: 228 40% 96%;
   }
 
+  /* Norway taxi driver theory test theme: raspberry (nearest free colour) */
+  [data-theme="nodrosje"] {
+    --brand: 341 85% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 341 40% 96%;
+    --brand-hover: 341 85% 44%;
+    --brand-dark: 341 85% 42%;
+    --brand-darker: 341 80% 39%;
+    --brand-muted: 341 30% 68%;
+    --brand-border: 341 30% 80%;
+    --brand-border-light: 341 25% 90%;
+    --brand-gradient-to: 331 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9487,6 +9501,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nodrosje"] {
+    --brand: 341 85% 48.6%;
+    --brand-hover: 341 85% 44%;
+    --brand-light: 341 40% 13%;
+    --brand-gradient-to: 331 40% 11%;
+    --brand-border-light: 341 25% 24%;
+    --brand-border: 341 30% 34%;
+    --brand-muted: 341 30% 45%;
+    --brand-dark: 341 85% 65%;
+    --brand-darker: 341 80% 78%;
   }
 
   .dark [data-theme="nojeger"] {

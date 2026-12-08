@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nodrosje: {
+    answer:
+      "The teoriprøve for drosje is the theory test that taxi drivers in Norway pass before they apply to the police for a kjøreseddel, the taxi driver permit. Statens vegvesen, the Norwegian Public Roads Administration, sets it. The test has 35 questions and lasts 60 minutes, and 85% of the answers must be right. It is taken on a computer in Norwegian, and interpreters are not allowed. The exam for taxi operators (løyveeksamen) is a separate test.",
+    rows: [
+      { label: "Set by", value: "Statens vegvesen" },
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "85%" },
+      { label: "Language", value: "Norwegian, no interpreter" },
+      { label: "You need", value: "A category B licence and a booked appointment" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 43 to pass" },
+    ],
+    basedOn: "Statens vegvesen's page on the taxi theory test and its topic list of June 2020, checked December 2026",
+    source: { name: "Statens vegvesen: teoriprøven for drosje (in Norwegian)", url: "https://www.vegvesen.no/forerkort/yrkessjafor/drosjesjafor/teoriproven-for-drosje/" },
+  },
   nojeger: {
     answer:
       "New hunters in Norway must pass jegerprøven before they can hunt. It has two parts: a mandatory 30-hour course in nine sessions and an electronic exam. The exam has 50 questions with one right answer each, lasts 50 minutes and needs at least 40 right. It is held by the municipality and taken in the app Jegerprøveeksamen on the candidate's own phone or tablet. Candidates can take it from the calendar year they turn 14. Landbruksdirektoratet (the Norwegian Agriculture Agency) is responsible for the scheme, and its current study plan applies from 1 July 2026, the day a new wildlife act (viltressursloven) replaced the act of 1981.",

@@ -44,6 +44,80 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nodrosje: {
+    answer:
+      "The teoriprøve for drosje is the theory test that taxi drivers in Norway pass before they apply to the police for a kjøreseddel, the taxi driver permit. Statens vegvesen, the Norwegian Public Roads Administration, sets it. The test has 35 questions and lasts 60 minutes, and 85% of the answers must be right. It is taken on a computer in Norwegian, and interpreters are not allowed. The exam for taxi operators (løyveeksamen) is a separate test.",
+    rows: [
+      { label: "Set by", value: "Statens vegvesen" },
+      { label: "Questions", value: "35" },
+      { label: "Time", value: "60 minutes" },
+      { label: "Pass mark", value: "85%" },
+      { label: "Language", value: "Norwegian, no interpreter" },
+      { label: "You need", value: "A category B licence and a booked appointment" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 43 to pass" },
+    ],
+    basedOn: "Statens vegvesen's page on the taxi theory test and its topic list of June 2020, checked December 2026",
+    source: { name: "Statens vegvesen: teoriprøven for drosje (in Norwegian)", url: "https://www.vegvesen.no/forerkort/yrkessjafor/drosjesjafor/teoriproven-for-drosje/" },
+  },
+  nojeger: {
+    answer:
+      "New hunters in Norway must pass jegerprøven before they can hunt. It has two parts: a mandatory 30-hour course in nine sessions and an electronic exam. The exam has 50 questions with one right answer each, lasts 50 minutes and needs at least 40 right. It is held by the municipality and taken in the app Jegerprøveeksamen on the candidate's own phone or tablet. Candidates can take it from the calendar year they turn 14. Landbruksdirektoratet (the Norwegian Agriculture Agency) is responsible for the scheme, and its current study plan applies from 1 July 2026, the day a new wildlife act (viltressursloven) replaced the act of 1981.",
+    rows: [
+      { label: "Run by", value: "Landbruksdirektoratet; the municipality holds the exam" },
+      { label: "Course first", value: "30 hours in nine mandatory sessions" },
+      { label: "Questions", value: "50, one right answer each" },
+      { label: "Time", value: "50 minutes" },
+      { label: "Pass mark", value: "40 of 50" },
+      { label: "Minimum age", value: "From the year you turn 14" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 40 to pass" },
+    ],
+    basedOn: "Landbruksdirektoratet's page on the hunter course and exam, the study plan of 1 July 2026 and the exam instruction in the official guidance to the hunting regulation, checked December 2026",
+    source: { name: "Landbruksdirektoratet: Jegerprøve, kurs og eksamen (in Norwegian)", url: "https://www.landbruksdirektoratet.no/nb/jakt-og-fangst/jegerproven/jegerprove-kurs-og-eksamen" },
+  },
+  nosamfunn: {
+    answer:
+      "Norway has two tests on knowledge of Norwegian society, both run by HK-dir and based on the same syllabus. Statsborgerprøven is for people applying for Norwegian citizenship: 36 questions with three options, of which 32 count, 24 correct to pass, at most 60 minutes, in Norwegian at level A2. Samfunnskunnskapsprøven is used for permanent residence and in the introduction programme: 38 tasks, of which 34 count, 26 correct to pass, at most 60 minutes, in a choice of 23 languages, with Norwegian wording above A2. A pass in samfunnskunnskapsprøven counts for citizenship only when it was taken in Norwegian. Citizenship applicants also need an oral Norwegian test; UDI sets out the requirements and exemptions.",
+    rows: [
+      { label: "Run by", value: "HK-dir, the Norwegian Directorate for Higher Education and Skills" },
+      { label: "Statsborgerprøven", value: "36 questions, 32 scored, 24 correct to pass" },
+      { label: "Samfunnskunnskapsprøven", value: "38 tasks, 34 scored, 26 correct to pass" },
+      { label: "Time", value: "At most 60 minutes for either test" },
+      { label: "Syllabus", value: "The same for both: samfunnskunnskap.no" },
+      { label: "Language", value: "Citizenship: Norwegian. Samfunnskunnskapsprøven: 23 languages" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 38 to pass" },
+    ],
+    basedOn: "HK-dir's pages on both tests, UDI's citizenship test requirements and the syllabus at samfunnskunnskap.no, checked December 2026",
+    source: { name: "HK-dir: About statsborgerprøven (in Norwegian)", url: "https://prove.hkdir.no/statsborgerprove/les-om-proven-statsborgerprove" },
+  },
+  nomc: {
+    answer:
+      "Statens vegvesen runs Norway's motorcycle theory test. Categories A1, A2 and A each have 40 questions in 90 minutes, and you need 34 correct to pass. The test can be taken in Norwegian (Bokmål or Nynorsk) or English. After a fail you wait two weeks before a new attempt.",
+    rows: [
+      { label: "Questions", value: "40" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Pass mark", value: "34 correct of 40 (85%)" },
+      { label: "Languages", value: "Norwegian (Bokmål, Nynorsk) and English" },
+      { label: "After a fail", value: "Two weeks before a new test" },
+      { label: "Tigertest practice", value: "Four 50-question practice tests in Bokmål, 43 to pass. Start for free." },
+    ],
+    basedOn: "Statens vegvesen's theory test page and its topic list for A1, A2 and A (August 2020), checked December 2026",
+    source: { name: "Statens vegvesen: Gjennomføring av teoriprøven", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/" },
+  },
+  nobat: {
+    answer:
+      "The båtførerprøven is the theory exam for Norway's boating licence (båtførerbevis). It is set by Sjøfartsdirektoratet, the Norwegian Maritime Authority, and taken on a computer at a test centre approved by Norsk Test. There are 50 questions and one hour to answer them. You need at least 80% correct, with at most 2 wrong in the part on especially important topics. Anyone born in 1980 or later needs the licence to drive a leisure boat over 8 metres or with more than 25 hp.",
+    rows: [
+      { label: "Set by", value: "Sjøfartsdirektoratet; run by Norsk Test" },
+      { label: "Questions", value: "50" },
+      { label: "Time", value: "1 hour" },
+      { label: "Pass mark", value: "80%, with at most 2 wrong in the especially important topics" },
+      { label: "Minimum age", value: "14 for the exam, 16 for the licence" },
+      { label: "Retake", value: "After 14 days at the earliest" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 40 to pass" },
+    ],
+    basedOn: "Sjøfartsdirektoratet's information page, exam guidelines (March 2022) and syllabus, checked December 2026",
+    source: { name: "Sjøfartsdirektoratet: båtførerbevis and båtførerprøven (in Norwegian)", url: "https://www.sdir.no/fritidsbat/sertifikater/batforerbevis/batforerbevis/" },
+  },
   sgsecurity: {
     answer:
       "In Singapore, anyone paid to patrol or guard property, keep it under surveillance, act as a bodyguard or bouncer, screen people at an entrance or regulate traffic needs a security officer's licence from the Singapore Police Force. Since 1 January 2024, a new officer must also pass the WSQ Basic Licensing Units before being deployed: Provide Guard and Patrol Services with Operate Basic Security Equipment, Handle Security Incidents and Services, and Recognise Terrorist Threats. Approved training providers run the assessments, and no question count or pass mark is published.",
@@ -1094,7 +1168,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Questions", value: "45" },
       { label: "Time", value: "90 minutes" },
       { label: "Pass mark", value: "38 correct of 45" },
-      { label: "Tigertest practice", value: "Four 50-question practice tests in Bokmål. Start for free." },
+      { label: "Tigertest practice", value: "Four 50-question practice tests in Norwegian (Bokmål) and English. Start for free." },
     ],
     basedOn: "Statens vegvesen's current Category B topic list and Norwegian traffic rules, checked November 2026.",
     source: { name: "Statens vegvesen: Theory test", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/" },

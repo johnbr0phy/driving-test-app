@@ -9385,6 +9385,76 @@
     --brand-gradient-to: 320 40% 96%;
   }
 
+  /* Norway boating licence (båtførerprøven) theme: deep fjord blue */
+  [data-theme="nobat"] {
+    --brand: 229 45% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 229 40% 96%;
+    --brand-hover: 229 45% 52%;
+    --brand-dark: 229 45% 50%;
+    --brand-darker: 229 40% 47%;
+    --brand-muted: 229 30% 68%;
+    --brand-border: 229 30% 80%;
+    --brand-border-light: 229 25% 90%;
+    --brand-gradient-to: 219 40% 96%;
+  }
+
+  /* Norway motorcycle theory theme */
+  [data-theme="nomc"] {
+    --brand: 4 45% 52%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 4 40% 96%;
+    --brand-hover: 4 45% 48%;
+    --brand-dark: 4 45% 46%;
+    --brand-darker: 4 40% 43%;
+    --brand-muted: 4 30% 68%;
+    --brand-border: 4 30% 80%;
+    --brand-border-light: 4 25% 90%;
+    --brand-gradient-to: 354 40% 96%;
+  }
+
+  /* Norway citizenship and civics test theme, flag blue */
+  [data-theme="nosamfunn"] {
+    --brand: 231 95% 50%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 231 40% 96%;
+    --brand-hover: 231 95% 46%;
+    --brand-dark: 231 95% 44%;
+    --brand-darker: 231 90% 41%;
+    --brand-muted: 231 30% 68%;
+    --brand-border: 231 30% 80%;
+    --brand-border-light: 231 25% 90%;
+    --brand-gradient-to: 221 40% 96%;
+  }
+
+  /* Norwegian hunting exam (jegerprøven) theme: pine green */
+  [data-theme="nojeger"] {
+    --brand: 238 55% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 238 40% 96%;
+    --brand-hover: 238 55% 52%;
+    --brand-dark: 238 55% 50%;
+    --brand-darker: 238 50% 47%;
+    --brand-muted: 238 30% 68%;
+    --brand-border: 238 30% 80%;
+    --brand-border-light: 238 25% 90%;
+    --brand-gradient-to: 228 40% 96%;
+  }
+
+  /* Norway taxi driver theory test theme: raspberry (nearest free colour) */
+  [data-theme="nodrosje"] {
+    --brand: 341 85% 48%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 341 40% 96%;
+    --brand-hover: 341 85% 44%;
+    --brand-dark: 341 85% 42%;
+    --brand-darker: 341 80% 39%;
+    --brand-muted: 341 30% 68%;
+    --brand-border: 341 30% 80%;
+    --brand-border-light: 341 25% 90%;
+    --brand-gradient-to: 331 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9431,6 +9501,58 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nodrosje"] {
+    --brand: 341 85% 48.6%;
+    --brand-hover: 341 85% 44%;
+    --brand-light: 341 40% 13%;
+    --brand-gradient-to: 331 40% 11%;
+    --brand-border-light: 341 25% 24%;
+    --brand-border: 341 30% 34%;
+    --brand-muted: 341 30% 45%;
+    --brand-dark: 341 85% 65%;
+    --brand-darker: 341 80% 78%;
+  }
+
+  .dark [data-theme="nojeger"] {
+    --brand-light: 238 40% 13%;
+    --brand-gradient-to: 228 40% 11%;
+    --brand-border-light: 238 25% 24%;
+    --brand-border: 238 30% 34%;
+    --brand-muted: 238 30% 45%;
+    --brand-dark: 238 55% 71%;
+    --brand-darker: 238 50% 81%;
+  }
+
+  .dark [data-theme="nosamfunn"] {
+    --brand-light: 231 40% 13%;
+    --brand-gradient-to: 221 40% 11%;
+    --brand-border-light: 231 25% 24%;
+    --brand-border: 231 30% 34%;
+    --brand-muted: 231 30% 45%;
+    --brand-dark: 231 95% 68%;
+    --brand-darker: 231 90% 78%;
+  }
+
+  .dark [data-theme="nomc"] {
+    --brand-light: 4 40% 13%;
+    --brand-gradient-to: 354 40% 11%;
+    --brand-border-light: 4 25% 24%;
+    --brand-border: 4 30% 34%;
+    --brand-muted: 4 30% 45%;
+    --brand-dark: 4 45% 67%;
+    --brand-darker: 4 40% 78%;
+  }
+
+  .dark [data-theme="nobat"] {
+    --brand-light: 229 40% 13%;
+    --brand-gradient-to: 219 40% 11%;
+    --brand-border-light: 229 25% 24%;
+    --brand-border: 229 30% 34%;
+    --brand-muted: 229 30% 45%;
+    --brand-dark: 229 45% 71%;
+    --brand-darker: 229 40% 81%;
   }
 
   .dark [data-theme="sgsecurity"] {

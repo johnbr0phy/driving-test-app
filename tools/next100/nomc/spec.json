@@ -1,0 +1,323 @@
+{
+  "id": "nomc",
+  "stateCode": "NOMC",
+  "idBase": "auto",
+  "slug": "/teoriprove-motorsykkel",
+  "landingPath": "/no/teoriprove-motorsykkel",
+  "bankFile": "data/nomc-questions.json",
+  "sourcesDir": "tools/next100/nomc",
+  "name": "Teoriprøve motorsykkel",
+  "shortName": "MC-teori",
+  "examLabel": "Teoriprøven for motorsykkel",
+  "fullName": "Teoriprøven for førerkort klasse A1, A2 og A (motorsykkel)",
+  "questionIdPrefix": "NOMC-",
+  "icon": "bike",
+  "passPct": 85,
+  "language": "nb",
+  "locale": "nb-NO",
+  "english": {
+    "name": "Norway Motorcycle Theory Practice Test (A1, A2, A)",
+    "shortName": "Norway motorcycle theory",
+    "fullName": "Norway motorcycle theory test for categories A1, A2 and A, in Norwegian (Bokmål)"
+  },
+  "blueprintComment": "Real test (Statens vegvesen, Gjennomføring av teoriprøven, checked 2026-12-08): 40 questions, 90 minutes, 34 correct (85%) for A1, A2 and A. The topic list for A1, A2 and A (August 2020) gives seven groups and no weights, so the 12/4/9/8/6/6/5 split of 50 is Tigertest's own, leaning to riding technique and motorcycle rules. 85% of 50 is 43 correct.",
+  "categories": [
+    {
+      "key": "nomcSpeed",
+      "label": "Fart og plassering",
+      "english": "Speed & Position",
+      "perTest": 12,
+      "segment": "FAR"
+    },
+    {
+      "key": "nomcRoadUsers",
+      "label": "Fører og andre trafikanter",
+      "english": "Rider & Other Road Users",
+      "perTest": 4,
+      "segment": "FOR"
+    },
+    {
+      "key": "nomcDuties",
+      "label": "Fører og eiers ansvar",
+      "english": "Rider & Owner Duties",
+      "perTest": 9,
+      "segment": "ANS"
+    },
+    {
+      "key": "nomcVehicle",
+      "label": "Motorsykkelen",
+      "english": "The Motorcycle",
+      "perTest": 8,
+      "segment": "KJO"
+    },
+    {
+      "key": "nomcRules",
+      "label": "Lover og regler",
+      "english": "Laws & Rules",
+      "perTest": 6,
+      "segment": "LOV"
+    },
+    {
+      "key": "nomcSigns",
+      "label": "Skilt og oppmerking",
+      "english": "Signs & Markings",
+      "perTest": 6,
+      "segment": "SKI"
+    },
+    {
+      "key": "nomcPriority",
+      "label": "Vikeplikt",
+      "english": "Giving Way",
+      "perTest": 5,
+      "segment": "VIK"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Fart og plassering",
+      "categories": [
+        "nomcSpeed"
+      ]
+    },
+    {
+      "name": "Motorsykkelen og samspill",
+      "categories": [
+        "nomcVehicle",
+        "nomcRoadUsers"
+      ]
+    },
+    {
+      "name": "Førerkort, ansvar og skilt",
+      "categories": [
+        "nomcDuties",
+        "nomcSigns"
+      ]
+    },
+    {
+      "name": "Trafikkregler og vikeplikt",
+      "categories": [
+        "nomcRules",
+        "nomcPriority"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "for å lagre framgangen din i MC-teorien og se hvilke spørsmål du har svart feil på",
+    "trainingHeading": "Øv etter tema",
+    "trainingSub": "Fire øvingssett etter Statens vegvesens temaliste for motorsykkel. Du får en forklaring etter hvert svar, og spørsmål du svarer feil på, kommer tilbake.",
+    "testsHeading": "Øvingsprøver · 50 spørsmål, 43 riktige for å bestå",
+    "heroSubs": [
+      "Fire øvingssett og fire øvingsprøver. Begynn med Fart og plassering.",
+      "Øv på temaene først, og ta deretter en øvingsprøve.",
+      "Godt i gang. En øvingsprøve viser hvilke temaer du bør øve mer på.",
+      "Gå gjennom feilene dine, og ta prøvene du ikke har bestått, på nytt.",
+      "Alt er fullført. Teoriprøven bestiller du hos Statens vegvesen."
+    ],
+    "sourceLine": "Egne spørsmål på bokmål, basert på Statens vegvesens temaliste og læreplan for motorsykkel og norske trafikkregler, kontrollert desember 2026.",
+    "weightLabel": "{n} av {total} spørsmål i hver øvingsprøve"
+  },
+  "region": "NO",
+  "nonDriving": false,
+  "theme": {
+    "hue": 60,
+    "saturation": 70,
+    "lightness": 24,
+    "comment": "Norway motorcycle theory theme"
+  },
+  "mascot": "moto",
+  "catalog": {
+    "blurb": "Four 50-question practice tests in Norwegian (Bokmål) for the motorcycle theory test, categories A1, A2 and A: countersteering and braking, lane position in bends, licence and learner rules, tyres and chain checks, signs, traffic rules and giving way.",
+    "org": "Statens vegvesen · teoriprøve klasse A1, A2 og A, in Norwegian",
+    "group": "European driving theory tests",
+    "aliases": "teoriprøve motorsykkel teoriprove motorsykkel teoriprøven motorsykkel mc teori mc-teori mc teoriprøve mc prøve norge mc førerkort mc forerkort mc lappen norge klasse a teoriprøve klasse a1 teoriprøve klasse a2 teoriprøve lett motorsykkel teori tung motorsykkel teori norway motorcycle theory norwegian motorcycle theory test norway motorbike licence test statens vegvesen motorsykkel",
+    "searchCases": [
+      [
+        "teoriprøve motorsykkel",
+        "NO"
+      ],
+      [
+        "mc teori",
+        "NO"
+      ],
+      [
+        "klasse a teoriprøve",
+        "NO"
+      ],
+      [
+        "norway motorcycle theory",
+        "US"
+      ]
+    ],
+    "related": [
+      "nocarb",
+      "semoto",
+      "dkmoto",
+      "fimoto"
+    ]
+  },
+  "shareCard": {
+    "title": "Norway Motorcycle Theory Test",
+    "description": "Practise countersteering, braking, lane position, licence rules and giving way in Norwegian for the A1, A2 and A theory test."
+  },
+  "teacherLed": "a motorcycle course at a Norwegian driving school (trafikkskole)",
+  "facts": {
+    "answer": "Statens vegvesen runs Norway's motorcycle theory test. Categories A1, A2 and A each have 40 questions in 90 minutes, and you need 34 correct to pass. The test can be taken in Norwegian (Bokmål or Nynorsk) or English. After a fail you wait two weeks before a new attempt.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "40"
+      },
+      {
+        "label": "Time",
+        "value": "90 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "34 correct of 40 (85%)"
+      },
+      {
+        "label": "Languages",
+        "value": "Norwegian (Bokmål, Nynorsk) and English"
+      },
+      {
+        "label": "After a fail",
+        "value": "Two weeks before a new test"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Four 50-question practice tests in Bokmål, 43 to pass. Start for free."
+      }
+    ],
+    "basedOn": "Statens vegvesen's theory test page and its topic list for A1, A2 and A (August 2020), checked December 2026",
+    "source": {
+      "name": "Statens vegvesen: Gjennomføring av teoriprøven",
+      "url": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/"
+    }
+  },
+  "landing": {
+    "metaTitle": "Gratis teoriprøve for motorsykkel 2026 - Øv til A1, A2 og A",
+    "metaDescription": "Øv til teoriprøven for motorsykkel (A1, A2 og A) med 200 egne spørsmål på bokmål om svingteknikk, bremsing, førerkort, skilt og vikeplikt. Start gratis.",
+    "keywords": "teoriprøve motorsykkel, mc teori, klasse A teoriprøve, teoriprøve A1, teoriprøve A2, førerkort motorsykkel, lett motorsykkel teori, øvingsprøve mc",
+    "breadcrumb": {
+      "home": "Forside",
+      "allTests": "Alle prøver",
+      "current": "Teoriprøve motorsykkel"
+    },
+    "h1": "Teoriprøve motorsykkel 2026: øv til A1, A2 og A",
+    "subtitle": "200 øvingsspørsmål på bokmål om kjøreteknikk, regler og motorsykkelen. Start gratis, uten konto.",
+    "facts": {
+      "h2": "Teoriprøven for motorsykkel kort forklart",
+      "answer": "Statens vegvesen holder teoriprøven for motorsykkel. I klassene A1, A2 og A får du 40 spørsmål og 90 minutter, og du må ha minst 34 riktige svar for å bestå. Prøven finnes på bokmål, nynorsk og engelsk. Stryker du, må du vente to uker før du kan ta en ny prøve.",
+      "tigertest": "Tigertest har 200 egne spørsmål på bokmål, fordelt på fire øvingssett og fire øvingsprøver med 50 spørsmål hver. Du får en forklaring til hvert spørsmål. Det er gratis å starte, og resten av settene og prøvene følger med Tigertest Premium.",
+      "rows": [
+        {
+          "label": "Prøveansvarlig",
+          "value": "Statens vegvesen"
+        },
+        {
+          "label": "Spørsmål",
+          "value": "40"
+        },
+        {
+          "label": "Tid",
+          "value": "90 minutter"
+        },
+        {
+          "label": "Krav for å bestå",
+          "value": "34 av 40 riktige"
+        },
+        {
+          "label": "Språk",
+          "value": "Bokmål, nynorsk og engelsk"
+        },
+        {
+          "label": "Tigertests øvingsprøver",
+          "value": "Fire prøver med 50 spørsmål. Bestått med 43 riktige."
+        }
+      ],
+      "footnote": "Prøveformatet ble kontrollert i desember 2026. Tigertest er ikke tilknyttet Statens vegvesen. Sjekk gjeldende regler hos",
+      "source": {
+        "name": "Statens vegvesen",
+        "url": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/"
+      }
+    },
+    "howItWorks": {
+      "h2": "Slik øver du",
+      "cards": [
+        {
+          "h3": "Øv etter tema",
+          "p": "Fire øvingssett følger temalisten for motorsykkel, fra fart og plassering til vikeplikt. Du får forklaringen med en gang, og spørsmål du svarer feil på, kommer tilbake til du kan dem."
+        },
+        {
+          "h3": "Ta en øvingsprøve",
+          "p": "Hver av de fire øvingsprøvene har 50 spørsmål fra alle de sju hovedtemaene. Grensen er 43 riktige, samme nivå som kravet på den ordentlige prøven."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Temaer i øvingsprøvene",
+      "p": "Statens vegvesen har en egen temaliste for A1, A2 og A, men oppgir ikke hvor mange spørsmål hvert tema får. Fordelingen nedenfor er Tigertests egen.",
+      "items": [
+        "Fart og plassering (12 av 50 spørsmål)",
+        "Fører og andre trafikanter (4 av 50)",
+        "Fører og eiers ansvar (9 av 50)",
+        "Motorsykkelen (8 av 50)",
+        "Lover og regler (6 av 50)",
+        "Skilt og oppmerking (6 av 50)",
+        "Vikeplikt (5 av 50)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Slik forbereder du deg til MC-teorien",
+      "steps": [
+        {
+          "h3": "1. Forstå kjøreteknikken",
+          "p": "Lær hva som skjer med motorsykkelen når du gir styrekommando, gasser eller bremser i en sving. Da blir det lettere å velge riktig svar enn om du pugger enkeltregler."
+        },
+        {
+          "h3": "2. Lær reglene som er egne for motorsykkel",
+          "p": "Kollektivfelt, tåkelys, hjelm, refleksvest, piggdekk og tilhenger har regler som skiller seg fra dem du kanskje kan fra bil."
+        },
+        {
+          "h3": "3. Hold førerkortklassene fra hverandre",
+          "p": "Sammenlign slagvolum, effekt og aldersgrense for A1, A2 og A, og lær hva som gjelder for elev og ledsager under øvelseskjøring."
+        },
+        {
+          "h3": "4. Øv på feilene dine",
+          "p": "Ta en øvingsprøve, se hvilke temaer som trekker ned, og gå tilbake til de settene før du prøver igjen."
+        }
+      ]
+    },
+    "faqTitle": "Spørsmål om teoriprøven for motorsykkel",
+    "faqs": [
+      {
+        "q": "Hvor mange feil kan jeg ha på teoriprøven for motorsykkel?",
+        "a": "Du kan ha seks feil. Prøven har 40 spørsmål i klassene A1, A2 og A, og du må ha minst 34 riktige. Tigertests øvingsprøver har 50 spørsmål og bruker 43 riktige som grense."
+      },
+      {
+        "q": "Er teoriprøven den samme for A1, A2 og A?",
+        "a": "Statens vegvesen oppgir samme format for de tre klassene: 40 spørsmål, 90 minutter og 34 riktige. De har også en felles temaliste. Øvingsspørsmålene her passer derfor for alle tre klassene."
+      },
+      {
+        "q": "Når kan jeg ta teoriprøven?",
+        "a": "Du kan ta teoriprøven tidligst seks måneder før du fyller alderskravet for klassen. Aldersgrensen er 16 år for A1, 18 år for A2 og 24 år for A, eller 20 år for A hvis du har minst to års kjøreerfaring med A2."
+      },
+      {
+        "q": "Hva skjer hvis jeg stryker?",
+        "a": "Du må vente to uker før du kan ta en ny teoriprøve i klasse A1, A2 eller A."
+      },
+      {
+        "q": "Bruker dere spørsmål fra den offisielle prøven?",
+        "a": "Nei. Alle spørsmålene er skrevet for Tigertest ut fra temalisten, læreplanen for motorsykkel, trafikkreglene og andre offentlige kilder. Skilt og oppmerking er beskrevet med ord, så se også på de virkelige skiltene før prøven."
+      },
+      {
+        "q": "Koster det noe å øve her?",
+        "a": "Du kan starte gratis uten konto. Resten av øvingssettene og øvingsprøvene følger med Tigertest Premium, som er en engangsbetaling uten abonnement."
+      }
+    ],
+    "finalCta": {
+      "h2": "Øv til teoriprøven for motorsykkel",
+      "p": "Start gratis, uten konto. Begynn med Fart og plassering eller ta den første øvingsprøven."
+    }
+  }
+}

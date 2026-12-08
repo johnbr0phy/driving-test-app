@@ -95,6 +95,11 @@ import rorezidRo from "@/lib/landings/rorezid.ro.json";
 import sehpSv from "@/lib/landings/sehp.sv.json";
 import defischDe from "@/lib/landings/defisch.de.json";
 import desbfDe from "@/lib/landings/desbf.de.json";
+import nobatNb from "@/lib/landings/nobat.nb.json";
+import nomcNb from "@/lib/landings/nomc.nb.json";
+import nosamfunnNb from "@/lib/landings/nosamfunn.nb.json";
+import nojegerNb from "@/lib/landings/nojeger.nb.json";
+import nodrosjeNb from "@/lib/landings/nodrosje.nb.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nocarb.nb": nocarbNb as TranslatedLandingContent,
@@ -162,6 +167,11 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "sehp.sv": sehpSv as TranslatedLandingContent,
   "defisch.de": defischDe as TranslatedLandingContent,
   "desbf.de": desbfDe as TranslatedLandingContent,
+  "nobat.nb": nobatNb as TranslatedLandingContent,
+  "nomc.nb": nomcNb as TranslatedLandingContent,
+  "nosamfunn.nb": nosamfunnNb as TranslatedLandingContent,
+  "nojeger.nb": nojegerNb as TranslatedLandingContent,
+  "nodrosje.nb": nodrosjeNb as TranslatedLandingContent,
 };
 
 /** The landing content of `examId` in `lang`, if one is registered. */

@@ -1,0 +1,304 @@
+{
+  "id": "nobat",
+  "stateCode": "NOBAT",
+  "idBase": "auto",
+  "slug": "/batforerproven",
+  "landingPath": "/no/batforerproven-test",
+  "bankFile": "data/norway-boating-licence-questions.json",
+  "sourcesDir": "tools/next100/nobat",
+  "name": "Båtførerprøven",
+  "shortName": "Båtførerprøven",
+  "examLabel": "Båtførerprøven",
+  "fullName": "Båtførerprøven: teoriprøven for båtførerbevis",
+  "questionIdPrefix": "NOBAT-",
+  "icon": "sailboat",
+  "passPct": 80,
+  "language": "nb",
+  "locale": "nb-NO",
+  "english": {
+    "name": "Norway Boating Licence Exam (Båtførerprøven)",
+    "shortName": "Norway boating licence",
+    "fullName": "Norway boating licence exam (båtførerprøven), in Norwegian"
+  },
+  "blueprintComment": "Sjøfartsdirektoratet's Pensum til båtførerprøven (2014, adjusted 18 May 2017), Retningslinjer for båtførerprøven (March 2022) and its information page, checked 2026-12-08: 50 questions, one hour, at least 80% correct and at most 2 wrong in the part on especially important topics. Four parts with about the same number of questions each, no exact counts published. Split here 12, 13, 12 and 13, with the extra questions on laws and rules and on the especially important topics. Four-option items; the separate limit of 2 errors in part four is not modelled.",
+  "categories": [
+    {
+      "key": "nobatSjomannskap",
+      "label": "Sjømannskap",
+      "english": "Seamanship",
+      "perTest": 12,
+      "segment": "SJO"
+    },
+    {
+      "key": "nobatLover",
+      "label": "Lover og regler",
+      "english": "Laws & Rules",
+      "perTest": 13,
+      "segment": "LOV"
+    },
+    {
+      "key": "nobatNavigasjon",
+      "label": "Navigasjon og kartlesing",
+      "english": "Navigation & Chart Reading",
+      "perTest": 12,
+      "segment": "NAV"
+    },
+    {
+      "key": "nobatViktig",
+      "label": "Spesielt viktige emner",
+      "english": "Especially Important Topics",
+      "perTest": 13,
+      "segment": "VIK"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Sjømannskap",
+      "categories": [
+        "nobatSjomannskap"
+      ]
+    },
+    {
+      "name": "Lover og regler",
+      "categories": [
+        "nobatLover"
+      ]
+    },
+    {
+      "name": "Navigasjon og kartlesing",
+      "categories": [
+        "nobatNavigasjon"
+      ]
+    },
+    {
+      "name": "Spesielt viktige emner",
+      "categories": [
+        "nobatViktig"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "for å lagre fremgangen din til båtførerprøven og holde oversikt over spørsmålene du svarer feil på",
+    "trainingHeading": "Øvingssett",
+    "trainingSub": "Fire sett, ett for hver del av pensumet til båtførerprøven. Du får svar med en gang, og spørsmål du bommer på, kommer tilbake til du kan dem.",
+    "testsHeading": "Øvingsprøver · 50 spørsmål, 40 riktige for å bestå",
+    "heroSubs": [
+      "Fire øvingssett og fire øvingsprøver. Start med Sjømannskap.",
+      "Lær deg ett tema om gangen, og test deg selv etterpå.",
+      "Fortsett slik. Temaene du kan, møter du igjen i øvingsprøvene.",
+      "Se på feilene dine, og ta prøvene du ikke har bestått, en gang til.",
+      "Alt er gjort. Nå kan du avtale tid hos et testsenter."
+    ],
+    "sourceLine": "Egne spørsmål etter Sjøfartsdirektoratets pensum, sjøveisreglene, småbåtloven og Kartverkets kartsymboler, sjekket i desember 2026. Ikke hentet fra den offisielle prøven.",
+    "weightLabel": "{n} av {total} spørsmål per øvingsprøve"
+  },
+  "region": "NO",
+  "nonDriving": true,
+  "theme": {
+    "hue": 196,
+    "saturation": 80,
+    "lightness": 24,
+    "comment": "Norway boating licence (båtførerprøven) theme: deep fjord blue"
+  },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Four 50-question practice tests in Norwegian for the båtførerprøven, the theory exam for Norway's boating licence: buoys and cardinal marks in IALA region A, chart symbols and lights, giving way, lanterns and sound signals, boating law, navigation and seamanship, with the real 80% pass mark.",
+    "org": "Sjøfartsdirektoratet (Norwegian Maritime Authority) · båtførerprøven, in Norwegian",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "båtførerprøven batforerproven båtførerprøve båtførerbevis batforerbevis båtlappen batlappen båtsertifikat båtførerprøven test båtførerprøven spørsmål øve til båtførerprøven sjøveisreglene sjømerker norsk båtførerbevis norway boat licence norway boating licence norwegian boating license norwegian boat driver licence boat exam norway",
+    "searchCases": [
+      [
+        "båtførerprøven",
+        "NO"
+      ],
+      [
+        "båtlappen",
+        "NO"
+      ],
+      [
+        "norway boat licence",
+        "US"
+      ]
+    ],
+    "related": [
+      "nocarb",
+      "boating",
+      "nzboat",
+      "itnautica"
+    ]
+  },
+  "shareCard": {
+    "title": "Norway Boating Licence Exam",
+    "description": "Practise sea marks, giving way, lanterns, charts and boating law in Norwegian for the båtførerprøven."
+  },
+  "teacherLed": "a båtførerprøven (boating licence) course",
+  "facts": {
+    "answer": "The båtførerprøven is the theory exam for Norway's boating licence (båtførerbevis). It is set by Sjøfartsdirektoratet, the Norwegian Maritime Authority, and taken on a computer at a test centre approved by Norsk Test. There are 50 questions and one hour to answer them. You need at least 80% correct, with at most 2 wrong in the part on especially important topics. Anyone born in 1980 or later needs the licence to drive a leisure boat over 8 metres or with more than 25 hp.",
+    "rows": [
+      {
+        "label": "Set by",
+        "value": "Sjøfartsdirektoratet; run by Norsk Test"
+      },
+      {
+        "label": "Questions",
+        "value": "50"
+      },
+      {
+        "label": "Time",
+        "value": "1 hour"
+      },
+      {
+        "label": "Pass mark",
+        "value": "80%, with at most 2 wrong in the especially important topics"
+      },
+      {
+        "label": "Minimum age",
+        "value": "14 for the exam, 16 for the licence"
+      },
+      {
+        "label": "Retake",
+        "value": "After 14 days at the earliest"
+      },
+      {
+        "label": "Tigertest practice tests",
+        "value": "4 x 50 questions in Norwegian, 40 to pass"
+      }
+    ],
+    "basedOn": "Sjøfartsdirektoratet's information page, exam guidelines (March 2022) and syllabus, checked December 2026",
+    "source": {
+      "name": "Sjøfartsdirektoratet: båtførerbevis and båtførerprøven (in Norwegian)",
+      "url": "https://www.sdir.no/fritidsbat/sertifikater/batforerbevis/batforerbevis/"
+    }
+  },
+  "landing": {
+    "metaTitle": "Båtførerprøven test 2026 - Øv gratis",
+    "metaDescription": "Øv til båtførerprøven med 200 egne spørsmål på bokmål om sjømerker, vikeplikt, lanterner, sjøkart og båtregler. Forklaring til hvert svar. Start gratis.",
+    "keywords": "båtførerprøven, båtførerprøven test, båtførerbevis, båtlappen, øve til båtførerprøven, båtførerprøven spørsmål, sjøveisreglene, sjømerker, kardinalmerker, båtførerprøven gratis",
+    "breadcrumb": {
+      "home": "Forside",
+      "allTests": "Alle prøver",
+      "current": "Båtførerprøven test"
+    },
+    "h1": "Båtførerprøven test 2026",
+    "subtitle": "200 øvingsspørsmål på bokmål med forklaringer og fire øvingsprøver med 50 spørsmål. Start gratis, uten konto.",
+    "facts": {
+      "h2": "Båtførerprøven kort forklart",
+      "answer": "Båtførerprøven er teoriprøven du må bestå for å få båtførerbevis. Sjøfartsdirektoratet har ansvaret for innholdet, og prøven tas på datamaskin hos et testsenter som er godkjent av Norsk Test. Du får 50 spørsmål og én time. Minst 80 prosent av svarene må være riktige, og du kan ha høyst to feil i delen om spesielt viktige emner. Er du født i 1980 eller senere, må du ha båtførerbevis for å føre fritidsbåt som er over 8 meter eller har mer enn 25 hk.",
+      "tigertest": "Tigertest har 200 egne spørsmål på bokmål fra alle de fire delene av pensumet. De to første øvingssettene og de to første øvingsprøvene er gratis. Resten av settene og prøvene hører til Premium.",
+      "rows": [
+        {
+          "label": "Ansvarlig",
+          "value": "Sjøfartsdirektoratet, gjennomføres av Norsk Test"
+        },
+        {
+          "label": "Spørsmål",
+          "value": "50"
+        },
+        {
+          "label": "Tid",
+          "value": "Én time"
+        },
+        {
+          "label": "Krav for å bestå",
+          "value": "Minst 80 % riktig og høyst 2 feil i spesielt viktige emner"
+        },
+        {
+          "label": "Aldersgrense",
+          "value": "14 år for prøven, 16 år for beviset"
+        },
+        {
+          "label": "Ny prøve",
+          "value": "Tidligst etter 14 dager"
+        },
+        {
+          "label": "Tigertests øvingsprøver",
+          "value": "4 prøver med 50 spørsmål, 40 riktige for å bestå"
+        }
+      ],
+      "footnote": "Prøveformatet ble kontrollert i desember 2026. Tigertest er ikke tilknyttet Sjøfartsdirektoratet eller Norsk Test. Sjekk gjeldende regler hos",
+      "source": {
+        "name": "Sjøfartsdirektoratet: informasjon om båtførerbevis og båtførerprøven",
+        "url": "https://www.sdir.no/fritidsbat/sertifikater/batforerbevis/batforerbevis/"
+      }
+    },
+    "howItWorks": {
+      "h2": "Slik øver du",
+      "cards": [
+        {
+          "h3": "Øv etter tema",
+          "p": "Fire øvingssett følger de fire delene av pensumet. Du ser forklaringen etter hvert svar, og spørsmål du svarer feil på, kommer tilbake til du kan dem."
+        },
+        {
+          "h3": "Ta en øvingsprøve",
+          "p": "Hver av de fire øvingsprøvene har 50 spørsmål fra hele pensumet. Du består med 40 riktige, altså 80 prosent."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "De fire delene av pensumet",
+      "p": "Sjøfartsdirektoratet oppgir at delene har omtrent like mange spørsmål. Tallene under viser fordelingen i Tigertests øvingsprøver.",
+      "items": [
+        "Sjømannskap: utstyr, brann, radio, fortøyning, førstehjelp og vær (12 av 50)",
+        "Lover og regler: sjøveisreglene, lydsignaler, nødsignaler og småbåtloven (13 av 50)",
+        "Navigasjon og kartlesing: sjøkart, kompass, lykter, tidevann og distanse (12 av 50)",
+        "Spesielt viktige emner: sjømerker, vikeplikt, lanterner, promille og nødsamband (13 av 50)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Slik forbereder du deg til båtførerprøven",
+      "steps": [
+        {
+          "h3": "1. Bruk mest tid på de spesielt viktige emnene",
+          "p": "I denne delen av prøven kan du ha høyst to feil. Lær deg sjømerkene, vikeplikten og lanternene så godt at du svarer uten å tenke deg lenge om."
+        },
+        {
+          "h3": "2. Lær kardinalmerkene med en huskeregel",
+          "p": "Kjeglene på toppen peker mot den svarte delen av merket. Lysene følger klokka: tre blink i øst, seks i sør og ni i vest."
+        },
+        {
+          "h3": "3. Øv med et ordentlig sjøkart",
+          "p": "På prøven får du utdelt utsnitt av fire sjøkart. Øv på å måle distanse, sette ut kurs og finne posisjoner på papir, for kartoppgavene er ikke med her."
+        },
+        {
+          "h3": "4. Gå gjennom feilene dine",
+          "p": "Tigertest husker hvilke spørsmål du svarer feil på. Øv på dem til de sitter, og ta en ny øvingsprøve etterpå."
+        }
+      ]
+    },
+    "faqTitle": "Vanlige spørsmål om båtførerprøven",
+    "faqs": [
+      {
+        "q": "Hvor mange feil kan jeg ha på båtførerprøven?",
+        "a": "Du må ha minst 80 prosent riktig, så du kan ha høyst 10 feil av 50. I delen om spesielt viktige emner kan du ha høyst to feil. Du kan derfor stryke med tre feil hvis alle er i den delen."
+      },
+      {
+        "q": "Hvor lang tid har jeg på prøven?",
+        "a": "Prøven varer i én klokketime. Trenger du særlig tilrettelegging, kan du få 20 minutter ekstra, men du må si fra når du melder deg opp."
+      },
+      {
+        "q": "Hvem må ha båtførerbevis?",
+        "a": "Du må ha båtførerbevis hvis du er født 1. januar 1980 eller senere og skal føre en fritidsbåt som er over 8 meter eller har motor på mer enn 25 hk. Beviset gjelder for fritidsbåter inntil 15 meter. Kan båten gå 50 knop eller mer, trenger du høyhastighetsbevis i tillegg."
+      },
+      {
+        "q": "Må jeg ta kurs før båtførerprøven?",
+        "a": "Nei. Det eneste kravet er at du består prøven. Du kan lese på egen hånd og avtale tid med et godkjent testsenter."
+      },
+      {
+        "q": "Hvilke hjelpemidler kan jeg bruke på prøven?",
+        "a": "Du får utdelt utsnitt av fire sjøkart. Du kan bruke kalkulator med slettet minne, linjal eller parallellforskyver, passer, blyant eller penn og kladdeark. Mobiltelefon er ikke tillatt, heller ikke som kalkulator."
+      },
+      {
+        "q": "Er dette de ekte spørsmålene fra båtførerprøven?",
+        "a": "Nei. Alle spørsmålene er skrevet av Tigertest etter Sjøfartsdirektoratets pensum, sjøveisreglene og andre offentlige kilder. Kartoppgaver og spørsmål med bilder er ikke med, og den egne grensen på to feil i spesielt viktige emner brukes ikke i øvingsprøvene."
+      },
+      {
+        "q": "Er øvingsprøven hos Tigertest gratis?",
+        "a": "Du kan starte gratis og uten konto. De to første øvingssettene og de to første øvingsprøvene er gratis. De to siste settene og de to siste prøvene hører til Tigertest Premium, som er et engangskjøp uten abonnement."
+      }
+    ],
+    "finalCta": {
+      "h2": "Start øvingen til båtførerprøven",
+      "p": "Start gratis, uten konto. 200 spørsmål på bokmål fra alle de fire delene av pensumet."
+    }
+  }
+}

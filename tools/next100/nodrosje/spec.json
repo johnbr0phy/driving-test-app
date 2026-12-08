@@ -1,0 +1,318 @@
+{
+  "id": "nodrosje",
+  "stateCode": "NODROSJE",
+  "idBase": "auto",
+  "slug": "/teoriprove-drosje",
+  "landingPath": "/no/teoriprove-drosje",
+  "bankFile": "data/norway-taxi-driver-questions.json",
+  "sourcesDir": "tools/next100/nodrosje",
+  "name": "Teoriprøven for drosje",
+  "shortName": "Drosjeprøven",
+  "examLabel": "Teoriprøven for drosje",
+  "fullName": "Teoriprøven for drosjesjåfører hos Statens vegvesen",
+  "questionIdPrefix": "NODRO-",
+  "icon": "car",
+  "passPct": 85,
+  "language": "nb",
+  "locale": "nb-NO",
+  "english": {
+    "name": "Norway Taxi Driver Theory Test (Drosje)",
+    "shortName": "Norway taxi driver",
+    "fullName": "Norway taxi driver theory test (teoriprøven for drosje), in Norwegian"
+  },
+  "blueprintComment": "Statens vegvesen's Temaliste til teoriprøve - Drosje (June 2020) and its page on the taxi theory test, checked 2026-12-08: 35 questions, 60 minutes, 85% correct. The list has four parts and no weights. Split here 11 traffic safety, 18 vehicle and securing (9 on driver and vehicle duties, 9 on securing passengers and loads), 9 first aid and crash response, 12 service, communication and passenger safety. Four-option items; the real test also has statements to mark right or wrong, and its clock is not modelled. The taxi operator's exam (løyveeksamen) is a different paper and is not covered.",
+  "categories": [
+    {
+      "key": "nodrosjeTrafikk",
+      "label": "Trafikksikkerhet og framkommelighet",
+      "english": "Traffic Safety & Road Use",
+      "perTest": 11,
+      "segment": "TRA"
+    },
+    {
+      "key": "nodrosjeKjoretoy",
+      "label": "Føreren og kjøretøyet",
+      "english": "Driver & Vehicle Duties",
+      "perTest": 9,
+      "segment": "KJO"
+    },
+    {
+      "key": "nodrosjeSikring",
+      "label": "Sikring av passasjerer og last",
+      "english": "Securing Passengers & Loads",
+      "perTest": 9,
+      "segment": "SIK"
+    },
+    {
+      "key": "nodrosjeForstehjelp",
+      "label": "Førstehjelp og krisehåndtering",
+      "english": "First Aid & Crash Response",
+      "perTest": 9,
+      "segment": "FHJ"
+    },
+    {
+      "key": "nodrosjeService",
+      "label": "Service, kommunikasjon og passasjersikkerhet",
+      "english": "Service, Communication & Passenger Safety",
+      "perTest": 12,
+      "segment": "SER"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Trafikksikkerhet og framkommelighet",
+      "categories": [
+        "nodrosjeTrafikk"
+      ]
+    },
+    {
+      "name": "Føreren og kjøretøyet",
+      "categories": [
+        "nodrosjeKjoretoy"
+      ]
+    },
+    {
+      "name": "Sikring av passasjerer og last",
+      "categories": [
+        "nodrosjeSikring"
+      ]
+    },
+    {
+      "name": "Førstehjelp og krisehåndtering",
+      "categories": [
+        "nodrosjeForstehjelp"
+      ]
+    },
+    {
+      "name": "Service, kommunikasjon og passasjersikkerhet",
+      "categories": [
+        "nodrosjeService"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "for å lagre fremgangen din til drosjeprøven og holde oversikt over spørsmålene du svarer feil på",
+    "trainingHeading": "Øvingssett",
+    "trainingSub": "Fem sett etter Statens vegvesens temaliste for drosje. Du får svar med en gang, og spørsmål du bommer på, kommer tilbake til du kan dem.",
+    "testsHeading": "Øvingsprøver · 50 spørsmål, 43 riktige for å bestå",
+    "heroSubs": [
+      "Fem øvingssett og fire øvingsprøver. Start med Trafikksikkerhet og framkommelighet.",
+      "Lær deg ett tema om gangen, og test deg selv etterpå.",
+      "Fortsett slik. Temaene du kan, møter du igjen i øvingsprøvene.",
+      "Se på feilene dine, og ta prøvene du ikke har bestått, en gang til.",
+      "Alt er gjort. Nå kan du bestille time til teoriprøven."
+    ],
+    "sourceLine": "Egne spørsmål etter Statens vegvesens temaliste for drosje, trafikkreglene, yrkestransportloven og andre offentlige kilder, sjekket i desember 2026. Ikke hentet fra den offisielle prøven.",
+    "weightLabel": "{n} av {total} spørsmål per øvingsprøve"
+  },
+  "region": "NO",
+  "nonDriving": false,
+  "theme": {
+    "hue": 46,
+    "saturation": 85,
+    "lightness": 26,
+    "comment": "Norway taxi driver theory test theme: raspberry (nearest free colour)"
+  },
+  "mascot": "driving",
+  "catalog": {
+    "blurb": "Four 50-question practice tests in Norwegian (Bokmål) for the taxi driver theory test: stopping and giving way, the kjøreseddel and alcohol rules, securing children, wheelchairs and loads, first aid, fares and receipts, privacy and customer service, with the real 85% pass mark.",
+    "org": "Statens vegvesen · teoriprøve for drosje, in Norwegian",
+    "group": "European driving theory tests",
+    "aliases": "teoriprøve drosje teoriprove drosje teoriprøven for drosje drosjesjåfør teoriprøve drosjesjafor teoriprove drosjeprøven drosjeprove drosjesjåføreksamen drosjeeksamen kjøreseddel drosje kjoreseddel taxi teoriprøve taxi teoriprove taxisjåfør prøve taxieksamen norge drosje spørsmål norway taxi test norwegian taxi driver test norway taxi driver licence oslo taxi exam",
+    "searchCases": [
+      [
+        "drosjesjåfør teoriprøve",
+        "NO"
+      ],
+      [
+        "kjøreseddel drosje",
+        "NO"
+      ],
+      [
+        "norway taxi test",
+        "US"
+      ]
+    ],
+    "related": [
+      "nocarb",
+      "nomc",
+      "mttaxi",
+      "rotaxi"
+    ]
+  },
+  "shareCard": {
+    "title": "Norway Taxi Driver Theory Test",
+    "description": "Practise traffic rules, passenger safety, first aid, fares and service in Norwegian for the taxi driver theory test."
+  },
+  "teacherLed": "a taxi driver (drosjesjåfør) course",
+  "facts": {
+    "answer": "The teoriprøve for drosje is the theory test that taxi drivers in Norway pass before they apply to the police for a kjøreseddel, the taxi driver permit. Statens vegvesen, the Norwegian Public Roads Administration, sets it. The test has 35 questions and lasts 60 minutes, and 85% of the answers must be right. It is taken on a computer in Norwegian, and interpreters are not allowed. The exam for taxi operators (løyveeksamen) is a separate test.",
+    "rows": [
+      {
+        "label": "Set by",
+        "value": "Statens vegvesen"
+      },
+      {
+        "label": "Questions",
+        "value": "35"
+      },
+      {
+        "label": "Time",
+        "value": "60 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "85%"
+      },
+      {
+        "label": "Language",
+        "value": "Norwegian, no interpreter"
+      },
+      {
+        "label": "You need",
+        "value": "A category B licence and a booked appointment"
+      },
+      {
+        "label": "Tigertest practice tests",
+        "value": "4 x 50 questions in Norwegian, 43 to pass"
+      }
+    ],
+    "basedOn": "Statens vegvesen's page on the taxi theory test and its topic list of June 2020, checked December 2026",
+    "source": {
+      "name": "Statens vegvesen: teoriprøven for drosje (in Norwegian)",
+      "url": "https://www.vegvesen.no/forerkort/yrkessjafor/drosjesjafor/teoriproven-for-drosje/"
+    }
+  },
+  "landing": {
+    "metaTitle": "Teoriprøve drosje 2026 - Øv gratis til taxiprøven",
+    "metaDescription": "Øv til teoriprøven for drosje med 200 egne spørsmål på bokmål om trafikk, sikring, førstehjelp, pris og service. Forklaring til hvert svar. Start gratis.",
+    "keywords": "teoriprøve drosje, drosjesjåfør teoriprøve, taxi teoriprøve, drosjeprøven, kjøreseddel drosje, drosjesjåføreksamen, temaliste drosje, øve til drosjeprøven, løyveeksamen drosje",
+    "breadcrumb": {
+      "home": "Forside",
+      "allTests": "Alle prøver",
+      "current": "Teoriprøve drosje"
+    },
+    "h1": "Teoriprøve for drosje 2026",
+    "subtitle": "200 øvingsspørsmål på bokmål med forklaringer og fire øvingsprøver med 50 spørsmål. Start gratis, uten konto.",
+    "facts": {
+      "h2": "Teoriprøven for drosje kort forklart",
+      "answer": "Teoriprøven for drosje er prøven du må bestå før du kan søke politiet om kjøreseddel som drosjesjåfør. Statens vegvesen har ansvaret for prøven, og du tar den på datamaskin. Du får 35 spørsmål og 60 minutter, og minst 85 prosent av svarene må være riktige. Prøven er på norsk, og det er ikke lov å bruke tolk. Den som skal drive drosje med eget løyve, må ta en annen prøve, løyveeksamen.",
+      "tigertest": "Tigertest har 200 egne spørsmål på bokmål etter temalisten for drosje. De tre første øvingssettene og den første øvingsprøven er gratis. De to siste settene og de tre andre prøvene hører til Premium.",
+      "rows": [
+        {
+          "label": "Ansvarlig",
+          "value": "Statens vegvesen"
+        },
+        {
+          "label": "Spørsmål",
+          "value": "35"
+        },
+        {
+          "label": "Tid",
+          "value": "60 minutter"
+        },
+        {
+          "label": "Krav for å bestå",
+          "value": "Minst 85 % riktige svar"
+        },
+        {
+          "label": "Språk",
+          "value": "Norsk, uten tolk"
+        },
+        {
+          "label": "Du må ha",
+          "value": "Førerkort klasse B og timebestilling"
+        },
+        {
+          "label": "Tigertests øvingsprøver",
+          "value": "4 prøver med 50 spørsmål, 43 riktige for å bestå"
+        }
+      ],
+      "footnote": "Prøveformatet ble kontrollert i desember 2026. Tigertest er ikke tilknyttet Statens vegvesen. Sjekk gjeldende regler hos",
+      "source": {
+        "name": "Statens vegvesen: teoriprøven for drosje",
+        "url": "https://www.vegvesen.no/forerkort/yrkessjafor/drosjesjafor/teoriproven-for-drosje/"
+      }
+    },
+    "howItWorks": {
+      "h2": "Slik øver du",
+      "cards": [
+        {
+          "h3": "Øv etter tema",
+          "p": "Fem øvingssett følger temalisten for drosje. Du ser forklaringen etter hvert svar, og spørsmål du svarer feil på, kommer tilbake til du kan dem."
+        },
+        {
+          "h3": "Ta en øvingsprøve",
+          "p": "Hver av de fire øvingsprøvene har 50 spørsmål fra hele temalisten. Du består med 43 riktige, som svarer til kravet på 85 prosent."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Temaene på drosjeprøven",
+      "p": "Statens vegvesens temaliste har fire deler, men oppgir ikke hvor mange spørsmål hver del har. Her er delen om kjøretøy og sikring delt i to. Tallene viser fordelingen i Tigertests øvingsprøver.",
+      "items": [
+        "Trafikksikkerhet og framkommelighet: fart, mørke, forbikjøring, vikeplikt og stans (11 av 50)",
+        "Føreren og kjøretøyet: kjøreseddel, pliktmessig avhold, vognkort, forsikring og dekk (9 av 50)",
+        "Sikring av passasjerer og last: belter, barn, rullestol, bagasje og sykkelstativ (9 av 50)",
+        "Førstehjelp og krisehåndtering: plikter ved uhell, skademelding, blødning og hjerte- og lungeredning (9 av 50)",
+        "Service, kommunikasjon og passasjersikkerhet: pris, taksameter, personvern, hittegods og TT-kjøring (12 av 50)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Slik forbereder du deg til drosjeprøven",
+      "steps": [
+        {
+          "h3": "1. Begynn med temalisten",
+          "p": "Statens vegvesen krever ikke kurs eller en bestemt lærebok. Temalisten viser hva du kan få spørsmål om, så bruk den som sjekkliste."
+        },
+        {
+          "h3": "2. Lær det som er nytt for en drosjesjåfør",
+          "p": "Du har førerkort fra før, men reglene om avhold før jobb, pristilbud, kvittering og kamera i bilen er nye for de fleste."
+        },
+        {
+          "h3": "3. Øv på tallene",
+          "p": "Lær grensene for barnesikring, mønsterdybde, avstand ved stans og takten i hjerte- og lungeredning. Slike tall er lette å blande sammen."
+        },
+        {
+          "h3": "4. Gå gjennom feilene dine",
+          "p": "Tigertest husker hvilke spørsmål du svarer feil på. Øv på dem til de sitter, og ta en ny øvingsprøve etterpå."
+        }
+      ]
+    },
+    "faqTitle": "Vanlige spørsmål om teoriprøven for drosje",
+    "faqs": [
+      {
+        "q": "Hvor mange feil kan jeg ha på teoriprøven for drosje?",
+        "a": "Du må ha minst 85 prosent riktige svar. Prøven har 35 spørsmål, så du trenger 30 riktige og kan ha høyst 5 feil."
+      },
+      {
+        "q": "Hvor lang tid har jeg på prøven?",
+        "a": "Du har 60 minutter. Prøven tas på datamaskin, og du får resultatet med en gang."
+      },
+      {
+        "q": "Kan jeg ta drosjeprøven på engelsk?",
+        "a": "Nei. Prøven er på norsk, og du kan ikke bruke tolk. Har du lese- eller skrivevansker, kan du søke om en tilrettelagt prøve."
+      },
+      {
+        "q": "Hva er forskjellen på teoriprøven for drosje og løyveeksamen?",
+        "a": "Teoriprøven for drosje er for deg som skal kjøre drosje og trenger kjøreseddel. Løyveeksamen er for deg som skal drive drosjevirksomhet med eget løyve, og har en egen temaliste. Øvingen her gjelder bare sjåførprøven."
+      },
+      {
+        "q": "Hva trenger jeg for å få kjøreseddel?",
+        "a": "For å kjøre drosje må du være fylt 20 år, ha hatt førerkort klasse B uten avbrudd i minst to år, oppfylle kravene til helse og vandel og ha bestått teoriprøven. Du søker hos politiet, som kan gi deg svar om unntak og dokumentasjon."
+      },
+      {
+        "q": "Er dette de ekte spørsmålene fra drosjeprøven?",
+        "a": "Nei. Alle spørsmålene er skrevet av Tigertest etter Statens vegvesens temaliste, lover og andre offentlige kilder. Den ekte prøven har også påstander du skal markere som riktige eller gale, mens øvingen her bruker fire svaralternativer."
+      },
+      {
+        "q": "Er øvingen hos Tigertest gratis?",
+        "a": "Du kan starte gratis og uten konto. De tre første øvingssettene og den første øvingsprøven er gratis. De to siste settene og de tre andre prøvene hører til Tigertest Premium, som er et engangskjøp uten abonnement."
+      }
+    ],
+    "finalCta": {
+      "h2": "Start øvingen til drosjeprøven",
+      "p": "Start gratis, uten konto. 200 spørsmål på bokmål fra hele temalisten for drosje."
+    }
+  }
+}

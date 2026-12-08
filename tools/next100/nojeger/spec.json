@@ -1,0 +1,336 @@
+{
+  "id": "nojeger",
+  "stateCode": "NOJEGER",
+  "idBase": "auto",
+  "slug": "/jegerproven",
+  "landingPath": "/no/jegerproven-test",
+  "bankFile": "data/no-jegerproven-questions.json",
+  "sourcesDir": "tools/next100/nojeger",
+  "name": "Jegerprøven",
+  "shortName": "Jegerprøven",
+  "examLabel": "Jegerprøveeksamen",
+  "fullName": "Jegerprøveeksamen for nye jegere i Norge",
+  "questionIdPrefix": "NOJEG-",
+  "icon": "target",
+  "passPct": 80,
+  "language": "nb",
+  "locale": "nb-NO",
+  "english": {
+    "name": "Norwegian Hunting Exam (Jegerprøven)",
+    "shortName": "Norwegian hunting exam",
+    "fullName": "Norwegian hunting exam (jegerprøven), the electronic test after the mandatory course, in Norwegian"
+  },
+  "blueprintComment": "Real exam: 50 questions in 50 minutes, at least 40 right, taken in the app Jegerprøveeksamen at the municipality after the mandatory 30-hour course in nine sessions (Landbruksdirektoratet, study plan LDIR 136 version 1 July 2026; exam instruction in veileder M-520; checked 2026-12-08). No official split by topic is published. Per test 8 safe hunting and shooting (sessions 1, 3 and 4), 9 firearms (2), 12 species and seasons (5), 10 law (6), 5 methods and trapping (7), 4 tracking (8), 2 handling game (9): Tigertest's own spread. Law: viltressursloven and the regulations as in force from 1 July 2026.",
+  "categories": [
+    {
+      "key": "nojgForsvarlig",
+      "label": "Forsvarlig jakt og skyting",
+      "english": "Safe Hunting & Shooting",
+      "perTest": 8,
+      "segment": "HOL"
+    },
+    {
+      "key": "nojgVapen",
+      "label": "Våpen, ammunisjon og våpenlov",
+      "english": "Firearms, Ammunition & Firearms Law",
+      "perTest": 9,
+      "segment": "VAP"
+    },
+    {
+      "key": "nojgArter",
+      "label": "Artskunnskap og jakttider",
+      "english": "Game Species & Seasons",
+      "perTest": 12,
+      "segment": "ART"
+    },
+    {
+      "key": "nojgLover",
+      "label": "Lover og forskrifter",
+      "english": "Hunting Law",
+      "perTest": 10,
+      "segment": "LOV"
+    },
+    {
+      "key": "nojgJaktformer",
+      "label": "Jaktformer, hund og fangst",
+      "english": "Hunting Methods, Dogs & Trapping",
+      "perTest": 5,
+      "segment": "JAK"
+    },
+    {
+      "key": "nojgEttersok",
+      "label": "Ettersøk av skadet vilt",
+      "english": "Tracking Wounded Game",
+      "perTest": 4,
+      "segment": "ETT"
+    },
+    {
+      "key": "nojgFeltVilt",
+      "label": "Håndtering av felt vilt",
+      "english": "Handling Harvested Game",
+      "perTest": 2,
+      "segment": "FEL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Forsvarlig jakt og felt vilt",
+      "categories": [
+        "nojgForsvarlig",
+        "nojgFeltVilt"
+      ]
+    },
+    {
+      "name": "Våpen og ammunisjon",
+      "categories": [
+        "nojgVapen"
+      ]
+    },
+    {
+      "name": "Artskunnskap og jakttider",
+      "categories": [
+        "nojgArter"
+      ]
+    },
+    {
+      "name": "Lover og forskrifter",
+      "categories": [
+        "nojgLover"
+      ]
+    },
+    {
+      "name": "Jaktformer, fangst og ettersøk",
+      "categories": [
+        "nojgJaktformer",
+        "nojgEttersok"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "for å lagre fremgangen din til jegerprøven og holde oversikt over spørsmålene du svarer feil på",
+    "trainingHeading": "Øvingssett",
+    "trainingSub": "Fem øvingssett følger temaene i studieplanen for jegerprøvekurset. Du får svar med en gang, og spørsmål du bommer på, kommer igjen til du kan dem.",
+    "testsHeading": "Øvingsprøver · 50 spørsmål, 40 riktige for å bestå",
+    "heroSubs": [
+      "Fem øvingssett og fire øvingsprøver. Start med Forsvarlig jakt og felt vilt.",
+      "Lær ett tema om gangen, og test deg selv etterpå.",
+      "Fortsett. Ta en øvingsprøve og se hvilke temaer du må øve mer på.",
+      "Gå gjennom feilene, og ta prøvene du ikke har bestått, på nytt.",
+      "Du har fullført alle settene og prøvene."
+    ],
+    "sourceLine": "Egne spørsmål etter studieplanen for jegerprøvekurset, viltressursloven og forskriftene som gjelder fra 1. juli 2026. Ikke hentet fra den offisielle eksamenen.",
+    "weightLabel": "{n} av {total} spørsmål i hver øvingsprøve"
+  },
+  "region": "NO",
+  "nonDriving": true,
+  "theme": {
+    "hue": 152,
+    "saturation": 55,
+    "lightness": 24,
+    "comment": "Norwegian hunting exam (jegerprøven) theme: pine green"
+  },
+  "mascot": "hunter",
+  "catalog": {
+    "blurb": "Four 50-question practice tests in Norwegian for the hunting exam in Norway (jegerprøven): safe hunting and shooting, firearms and ammunition, game species and seasons, hunting law, hunting methods, dogs and trapping, tracking wounded game and handling harvested game, with the real pass mark of 40 out of 50. Written from the study plan and the wildlife act in force from 1 July 2026.",
+    "org": "Landbruksdirektoratet · jegerprøveeksamen, in Norwegian",
+    "group": "Outdoor & recreation licenses",
+    "aliases": "jegerprøven jegerproven jegerprøve jegerprove jegerprøveeksamen jegerproveeksamen jegerprøve test jegerprøven test jegerprøven spørsmål jegerprøven øvingsprøve jaktprøve jaktprove jaktprøven jegerkurs jegerprøvekurs jegerregisteret jakt norge jeger eksamen viltressursloven norway hunting exam norwegian hunting test norwegian hunting licence hunting license norway hunter exam norway",
+    "searchCases": [
+      [
+        "jegerprøven",
+        "NO"
+      ],
+      [
+        "jegerprøveeksamen",
+        "NO"
+      ],
+      [
+        "jaktprøve",
+        "NO"
+      ],
+      [
+        "norway hunting exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "sejakt",
+      "dkjagt",
+      "fihunt",
+      "dejagd"
+    ]
+  },
+  "shareCard": {
+    "title": "Norwegian Hunting Exam",
+    "description": "Practise safe hunting, firearms, game species, hunting law and tracking in Norwegian for jegerprøven."
+  },
+  "teacherLed": "a jegerprøvekurs (mandatory hunter course)",
+  "facts": {
+    "answer": "New hunters in Norway must pass jegerprøven before they can hunt. It has two parts: a mandatory 30-hour course in nine sessions and an electronic exam. The exam has 50 questions with one right answer each, lasts 50 minutes and needs at least 40 right. It is held by the municipality and taken in the app Jegerprøveeksamen on the candidate's own phone or tablet. Candidates can take it from the calendar year they turn 14. Landbruksdirektoratet (the Norwegian Agriculture Agency) is responsible for the scheme, and its current study plan applies from 1 July 2026, the day a new wildlife act (viltressursloven) replaced the act of 1981.",
+    "rows": [
+      {
+        "label": "Run by",
+        "value": "Landbruksdirektoratet; the municipality holds the exam"
+      },
+      {
+        "label": "Course first",
+        "value": "30 hours in nine mandatory sessions"
+      },
+      {
+        "label": "Questions",
+        "value": "50, one right answer each"
+      },
+      {
+        "label": "Time",
+        "value": "50 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "40 of 50"
+      },
+      {
+        "label": "Minimum age",
+        "value": "From the year you turn 14"
+      },
+      {
+        "label": "Tigertest practice tests",
+        "value": "4 x 50 questions in Norwegian, 40 to pass"
+      }
+    ],
+    "basedOn": "Landbruksdirektoratet's page on the hunter course and exam, the study plan of 1 July 2026 and the exam instruction in the official guidance to the hunting regulation, checked December 2026",
+    "source": {
+      "name": "Landbruksdirektoratet: Jegerprøve, kurs og eksamen (in Norwegian)",
+      "url": "https://www.landbruksdirektoratet.no/nb/jakt-og-fangst/jegerproven/jegerprove-kurs-og-eksamen"
+    }
+  },
+  "landing": {
+    "metaTitle": "Jegerprøven test 2026 - Øv gratis til eksamen",
+    "metaDescription": "Øv til jegerprøven med 200 egne spørsmål på bokmål om våpen, arter, jakttider, lover, ettersøk og forsvarlig jakt. Oppdatert etter viltressursloven. Start gratis.",
+    "keywords": "jegerprøven, jegerprøven test, jegerprøveeksamen, jegerprøven spørsmål, jegerprøve øvingsprøve, jaktprøve, jegerprøvekurs, artskunnskap jegerprøven, viltressursloven, øve til jegerprøven",
+    "breadcrumb": {
+      "home": "Forside",
+      "allTests": "Alle prøver",
+      "current": "Jegerprøven"
+    },
+    "h1": "Jegerprøven test 2026",
+    "subtitle": "200 øvingsspørsmål til jegerprøveeksamen, med forklaring til hvert svar. Start gratis, uten konto.",
+    "facts": {
+      "h2": "Jegerprøven kort forklart",
+      "answer": "Nye jegere må bestå jegerprøven før de kan jakte i Norge. Først går du et obligatorisk kurs på 30 timer, fordelt på ni samlinger. Deretter tar du en elektronisk eksamen hos kommunen i appen Jegerprøveeksamen. Eksamen har 50 spørsmål med ett riktig svar på hvert, varer i 50 minutter og krever minst 40 riktige. Du kan ta den fra det kalenderåret du fyller 14 år. Landbruksdirektoratet har ansvaret for ordningen.",
+      "tigertest": "Tigertest har 200 egne øvingsspørsmål på bokmål, skrevet etter studieplanen og reglene som gjelder fra 1. juli 2026. De tre første øvingssettene og den første øvingsprøven er gratis. De to siste settene og de tre andre prøvene hører til Premium. Øvingen erstatter ikke det obligatoriske kurset.",
+      "rows": [
+        {
+          "label": "Ansvarlig",
+          "value": "Landbruksdirektoratet. Kommunen holder eksamen"
+        },
+        {
+          "label": "Kurs",
+          "value": "30 timer i ni obligatoriske samlinger"
+        },
+        {
+          "label": "Spørsmål",
+          "value": "50, med ett riktig svar på hvert"
+        },
+        {
+          "label": "Tid",
+          "value": "50 minutter"
+        },
+        {
+          "label": "Krav for å bestå",
+          "value": "Minst 40 av 50 riktige"
+        },
+        {
+          "label": "Alder",
+          "value": "Fra det kalenderåret du fyller 14 år"
+        }
+      ],
+      "footnote": "Etter Landbruksdirektoratets studieplan av 1. juli 2026 og instruksen for jegerprøven, kontrollert i desember 2026. Tigertest er ikke tilknyttet Landbruksdirektoratet eller noen kursarrangør. Sjekk gjeldende regler hos",
+      "source": {
+        "name": "Landbruksdirektoratet",
+        "url": "https://www.landbruksdirektoratet.no/nb/jakt-og-fangst/jegerproven/jegerprove-kurs-og-eksamen"
+      }
+    },
+    "howItWorks": {
+      "h2": "Slik øver du",
+      "cards": [
+        {
+          "h3": "Øv på ett tema om gangen",
+          "p": "Fem øvingssett dekker forsvarlig jakt og felt vilt, våpen og ammunisjon, artskunnskap og jakttider, lover og forskrifter, og jaktformer, fangst og ettersøk. Spørsmål du svarer feil på, kommer igjen til du kan dem."
+        },
+        {
+          "h3": "Ta en øvingsprøve",
+          "p": "Hver av de fire øvingsprøvene har 50 spørsmål fra alle temaene. Du består med 40 riktige, som på den virkelige eksamenen."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Temaene i øvingsprøvene",
+      "p": "Studieplanen har ni samlinger, men sier ikke hvor mange eksamensspørsmål som kommer fra hver. Fordelingen nedenfor er Tigertests egen.",
+      "items": [
+        "Forsvarlig jakt og skyting (8 av 50 spørsmål)",
+        "Våpen, ammunisjon og våpenlov (9 av 50 spørsmål)",
+        "Artskunnskap og jakttider (12 av 50 spørsmål)",
+        "Lover og forskrifter (10 av 50 spørsmål)",
+        "Jaktformer, hund og fangst (5 av 50 spørsmål)",
+        "Ettersøk av skadet vilt (4 av 50 spørsmål)",
+        "Håndtering av felt vilt (2 av 50 spørsmål)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Slik forbereder du deg til jegerprøven",
+      "steps": [
+        {
+          "h3": "1. Bruk det nye regelverket",
+          "p": "Viltressursloven erstattet viltloven 1. juli 2026, og flere forskrifter ble endret samtidig. Eldre bøker og nettsider kan ha utdaterte regler om blant annet ettersøk, lys og hund."
+        },
+        {
+          "h3": "2. Lær tallene for våpen og ammunisjon",
+          "p": "Kaliber, kulevekt, anslagsenergi og antall skudd i magasinet varierer med viltarten. Sett tallene for elg og rådyr opp ved siden av hverandre."
+        },
+        {
+          "h3": "3. Sammenlign arter som ligner",
+          "p": "Øv på lirype og fjellrype, orrhøne og røy, siland og laksand, og grågås og kortnebbgås. Her blir kjennetegnene beskrevet med ord, så se også på bilder."
+        },
+        {
+          "h3": "4. Gå tilbake til feilene",
+          "p": "Resultatet viser hvilke temaer du bommer på. Øv på dem før du tar neste prøve, og ta med spørsmål du er usikker på til kurset."
+        }
+      ]
+    },
+    "faqTitle": "Spørsmål om jegerprøven",
+    "faqs": [
+      {
+        "q": "Hvor mange riktige må jeg ha på jegerprøven?",
+        "a": "Du må ha minst 40 av 50 riktige. Eksamen varer i 50 minutter, og hvert spørsmål har ett riktig svar."
+      },
+      {
+        "q": "Må jeg gå på kurs før jegerprøveeksamen?",
+        "a": "Ja. Kurset er på 30 timer, fordelt på ni obligatoriske samlinger. Du må møte på samling 1 til 4. I særskilte tilfeller kan du ha fravær på inntil to av de andre samlingene hvis du dokumenterer bestått test fra e-læringen."
+      },
+      {
+        "q": "Hvor gammel må jeg være for å ta jegerprøven?",
+        "a": "Du kan ta jegerprøven fra og med det kalenderåret du fyller 14 år. For å jakte småvilt på egen hånd må du ha fylt 16 år, og for storvilt må du ha fylt 18 år."
+      },
+      {
+        "q": "Hva skjer hvis jeg ikke består?",
+        "a": "Du kan prøve igjen tidligst etter én uke. Eksamensgebyret gjelder for ett forsøk, så du må betale på nytt."
+      },
+      {
+        "q": "Er spørsmålene oppdatert etter viltressursloven?",
+        "a": "Ja. Spørsmålene bygger på viltressursloven, forskriften om utøvelse av jakt, felling og fangst og studieplanen slik de gjelder fra 1. juli 2026."
+      },
+      {
+        "q": "Er dette de virkelige eksamensspørsmålene?",
+        "a": "Nei. Alle spørsmålene er skrevet for Tigertest etter studieplanen, lovverket og andre åpne kilder. I appen Jegerprøveeksamen får du i tillegg tilgang til en offisiell eksempelprøve når du er registrert."
+      },
+      {
+        "q": "Koster det noe å øve på Tigertest?",
+        "a": "Du kan starte gratis uten konto. De tre første øvingssettene og den første øvingsprøven er gratis. Resten følger med Tigertest Premium, som er en engangsbetaling."
+      }
+    ],
+    "finalCta": {
+      "h2": "Øv til jegerprøven",
+      "p": "Start gratis, uten konto. 200 spørsmål på bokmål fra alle temaene i studieplanen."
+    }
+  }
+}

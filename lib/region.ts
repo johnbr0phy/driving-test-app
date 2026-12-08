@@ -129,6 +129,11 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  nodrosje: "NO",
+  nojeger: "NO",
+  nosamfunn: "NO",
+  nomc: "NO",
+  nobat: "NO",
   sgsecurity: "SG",
   flpersonal: "US",
   nycfood: "US",
@@ -275,6 +280,9 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "nojeger",
+  "nosamfunn",
+  "nobat",
   "sgsecurity",
   "flpersonal",
   "nycfood",
@@ -642,12 +650,12 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
   },
   // In Danish (REGIONS[].lang), machine-written, pending native review.
   NO: {
-    title: "Teoriprøve klasse B | Tigertest",
-    description: "Øv på teoriprøven for personbil med 200 egne spørsmål på bokmål. Start gratis uten konto.",
-    lead: "Øv på vikeplikt, skilt og norske trafikkregler med spørsmål på bokmål. Alle svar har en forklaring.",
+    title: "Gratis øvingsprøver til norske prøver | Tigertest",
+    description: "Øv til norske prøver: teoriprøven for bil og motorsykkel, båtførerprøven, jegerprøven, drosjeprøven, statsborgerprøven og samfunnskunnskapsprøven. Egne spørsmål med forklaring. Start gratis uten konto.",
+    lead: "Øv til teoriprøven for bil og motorsykkel, båtførerprøven, jegerprøven, teoriprøven for drosje og statsborgerprøven. Egne spørsmål på bokmål, og alle svar har en forklaring. Start gratis.",
     cta: { label: "Teoriprøve klasse B", href: "/no/teoriprove-klasse-b" },
     testsTitle: "Øvingsprøver i Norge",
-    testsSub: "Fire øvingsprøver og fire temabaserte øvingssett for førerkort klasse B.",
+    testsSub: "Teoriprøven for personbil klasse B på bokmål eller engelsk. På bokmål finner du også teoriprøven for motorsykkel A1, A2 og A, båtførerprøven, jegerprøven, teoriprøven for drosjesjåfører, statsborgerprøven og samfunnskunnskapsprøven.",
   },
   DK: {
     title: "Gratis teoriprøve og øvelsesprøver på dansk | Tigertest",

@@ -1,0 +1,328 @@
+{
+  "id": "nosamfunn",
+  "stateCode": "NOSAMF",
+  "idBase": "auto",
+  "slug": "/statsborgerproven",
+  "landingPath": "/no/statsborgerproven-samfunnskunnskapsproven",
+  "bankFile": "data/no-samfunnskunnskap-questions.json",
+  "sourcesDir": "tools/next100/nosamfunn",
+  "name": "Statsborgerprøven og samfunnskunnskapsprøven",
+  "shortName": "Statsborgerprøven",
+  "examLabel": "Statsborgerprøven og samfunnskunnskapsprøven",
+  "fullName": "Statsborgerprøven og samfunnskunnskapsprøven: kunnskap om det norske samfunnet",
+  "questionIdPrefix": "NOSAM-",
+  "icon": "flag",
+  "passPct": 75,
+  "language": "nb",
+  "locale": "nb-NO",
+  "english": {
+    "name": "Norway Citizenship and Civics Test (Statsborgerprøven)",
+    "shortName": "Norway citizenship test",
+    "fullName": "Norwegian citizenship test and social studies test (statsborgerprøven and samfunnskunnskapsprøven), in Norwegian"
+  },
+  "blueprintComment": "HK-dir pages checked 2026-12-08: statsborgerprøven has 36 three-option tasks, 32 scored, 24 to pass (75%), 60 minutes, Norwegian at A2; samfunnskunnskapsprøven has 38 tasks, 34 scored, 26 to pass, 60 minutes, 23 languages. Both use the same pensum, samfunnskunnskap.no: three modules, no published weights. The 5/7/6/5/9/9/9 split of 50 is Tigertest's own, by how much testable fact each chapter holds. Pass mark follows statsborgerprøven.",
+  "categories": [
+    {
+      "key": "nosamfunnSkole",
+      "label": "Skole og utdanning",
+      "english": "School & Education",
+      "perTest": 5,
+      "segment": "UTD"
+    },
+    {
+      "key": "nosamfunnArbeid",
+      "label": "Arbeidsliv og skatt",
+      "english": "Working Life & Tax",
+      "perTest": 7,
+      "segment": "ARB"
+    },
+    {
+      "key": "nosamfunnFamilie",
+      "label": "Familieliv og retten til et fritt liv",
+      "english": "Family Life & Personal Freedom",
+      "perTest": 6,
+      "segment": "FAM"
+    },
+    {
+      "key": "nosamfunnHelse",
+      "label": "Helse, økonomi og bolig",
+      "english": "Health, Money & Housing",
+      "perTest": 5,
+      "segment": "HEL"
+    },
+    {
+      "key": "nosamfunnNorge",
+      "label": "Dette er Norge, natur og tradisjoner",
+      "english": "Norway Today, Nature & Traditions",
+      "perTest": 9,
+      "segment": "NOR"
+    },
+    {
+      "key": "nosamfunnHistorie",
+      "label": "Norges historie",
+      "english": "Norwegian History",
+      "perTest": 9,
+      "segment": "HIS"
+    },
+    {
+      "key": "nosamfunnDemokrati",
+      "label": "Demokrati og menneskerettigheter",
+      "english": "Democracy & Human Rights",
+      "perTest": 9,
+      "segment": "DEM"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Utdanning og arbeidsliv",
+      "categories": [
+        "nosamfunnSkole",
+        "nosamfunnArbeid"
+      ]
+    },
+    {
+      "name": "Familie, helse og hverdagsliv",
+      "categories": [
+        "nosamfunnFamilie",
+        "nosamfunnHelse"
+      ]
+    },
+    {
+      "name": "Dette er Norge",
+      "categories": [
+        "nosamfunnNorge"
+      ]
+    },
+    {
+      "name": "Norges historie",
+      "categories": [
+        "nosamfunnHistorie"
+      ]
+    },
+    {
+      "name": "Demokrati og menneskerettigheter",
+      "categories": [
+        "nosamfunnDemokrati"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "for å lagre framgangen din til statsborgerprøven og samfunnskunnskapsprøven og holde oversikt over spørsmål du har svart feil på",
+    "trainingHeading": "Øvingssett",
+    "trainingSub": "Hvert øvingssett dekker en del av pensum om det norske samfunnet. Du får svar med en gang, og spørsmål du svarer feil på, kommer tilbake til du kan dem.",
+    "testsHeading": "Øvingsprøver · 50 spørsmål, 38 riktige for å bestå",
+    "heroSubs": [
+      "Fem øvingssett og fire øvingsprøver. Begynn med Utdanning og arbeidsliv.",
+      "Øv på settene først, og ta så en øvingsprøve.",
+      "Du er godt i gang. Ta en øvingsprøve og se hvilket tema du bør øve mer på.",
+      "Gå gjennom feilene dine, og test deg en gang til.",
+      "Du har fullført alle settene og øvingsprøvene."
+    ],
+    "sourceLine": "Egne spørsmål skrevet etter pensum på samfunnskunnskap.no, Grunnloven og andre offentlige kilder, kontrollert i desember 2026. Ikke hentet fra de offisielle prøvene.",
+    "weightLabel": "{n} av {total} spørsmål i hver øvingsprøve"
+  },
+  "region": "NO",
+  "nonDriving": true,
+  "theme": {
+    "hue": 215,
+    "saturation": 75,
+    "lightness": 30,
+    "comment": "Norway citizenship and civics test theme, flag blue"
+  },
+  "mascot": "aplang",
+  "catalog": {
+    "blurb": "Four 50-question practice tests in Norwegian (Bokmål) for Norway's citizenship test (statsborgerprøven) and social studies test (samfunnskunnskapsprøven): school and education, working life, family, health and money, Norway today, history, and democracy and human rights.",
+    "org": "HK-dir · statsborgerprøven and samfunnskunnskapsprøven, in Norwegian",
+    "group": "Citizenship tests",
+    "aliases": "statsborgerprøven statsborgerproven statsborgerprøve statsborgerprove statsborgarprøva samfunnskunnskapsprøven samfunnskunnskapsproven samfunnskunnskapsprøve samfunnskunnskap prøve norsk statsborgerskap prøve norsk statsborgerskap test norwegian citizenship test norway citizenship test norway civics test norwegian social studies test permanent oppholdstillatelse prøve hk-dir hkdir",
+    "searchCases": [
+      [
+        "statsborgerprøven",
+        "NO"
+      ],
+      [
+        "samfunnskunnskapsprøven",
+        "NO"
+      ],
+      [
+        "norwegian citizenship test",
+        "US"
+      ]
+    ],
+    "related": [
+      "semedb",
+      "dkindfoed",
+      "dkmedborger",
+      "nocarb"
+    ]
+  },
+  "shareCard": {
+    "title": "Norway Citizenship and Civics Test",
+    "description": "Practise Norwegian history, democracy, working life, family and health in Norwegian for statsborgerprøven and samfunnskunnskapsprøven."
+  },
+  "teacherLed": "a samfunnskunnskap course for adult immigrants",
+  "facts": {
+    "answer": "Norway has two tests on knowledge of Norwegian society, both run by HK-dir and based on the same syllabus. Statsborgerprøven is for people applying for Norwegian citizenship: 36 questions with three options, of which 32 count, 24 correct to pass, at most 60 minutes, in Norwegian at level A2. Samfunnskunnskapsprøven is used for permanent residence and in the introduction programme: 38 tasks, of which 34 count, 26 correct to pass, at most 60 minutes, in a choice of 23 languages, with Norwegian wording above A2. A pass in samfunnskunnskapsprøven counts for citizenship only when it was taken in Norwegian. Citizenship applicants also need an oral Norwegian test; UDI sets out the requirements and exemptions.",
+    "rows": [
+      {
+        "label": "Run by",
+        "value": "HK-dir, the Norwegian Directorate for Higher Education and Skills"
+      },
+      {
+        "label": "Statsborgerprøven",
+        "value": "36 questions, 32 scored, 24 correct to pass"
+      },
+      {
+        "label": "Samfunnskunnskapsprøven",
+        "value": "38 tasks, 34 scored, 26 correct to pass"
+      },
+      {
+        "label": "Time",
+        "value": "At most 60 minutes for either test"
+      },
+      {
+        "label": "Syllabus",
+        "value": "The same for both: samfunnskunnskap.no"
+      },
+      {
+        "label": "Language",
+        "value": "Citizenship: Norwegian. Samfunnskunnskapsprøven: 23 languages"
+      },
+      {
+        "label": "Tigertest practice tests",
+        "value": "4 x 50 questions in Norwegian, 38 to pass"
+      }
+    ],
+    "basedOn": "HK-dir's pages on both tests, UDI's citizenship test requirements and the syllabus at samfunnskunnskap.no, checked December 2026",
+    "source": {
+      "name": "HK-dir: About statsborgerprøven (in Norwegian)",
+      "url": "https://prove.hkdir.no/statsborgerprove/les-om-proven-statsborgerprove"
+    }
+  },
+  "landing": {
+    "metaTitle": "Statsborgerprøven 2026 - Gratis øvingsprøve | Tigertest",
+    "metaDescription": "Øv til statsborgerprøven og samfunnskunnskapsprøven med 200 egne spørsmål på bokmål om historie, demokrati, arbeidsliv, familie og helse. Start gratis uten konto.",
+    "keywords": "statsborgerprøven, samfunnskunnskapsprøven, statsborgerprøve øving, norsk statsborgerskap prøve, samfunnskunnskap prøve, øvingsprøve statsborgerskap, samfunnskunnskap spørsmål, permanent oppholdstillatelse prøve",
+    "breadcrumb": {
+      "home": "Forside",
+      "allTests": "Alle prøver",
+      "current": "Statsborgerprøven"
+    },
+    "h1": "Øv til statsborgerprøven og samfunnskunnskapsprøven 2026",
+    "subtitle": "200 spørsmål på bokmål om det norske samfunnet, med forklaring til hvert svar. Start gratis, uten konto.",
+    "facts": {
+      "h2": "De to prøvene kort forklart",
+      "answer": "Statsborgerprøven er for deg som skal søke om norsk statsborgerskap. Den har 36 oppgaver med tre svaralternativer. 32 av oppgavene gir poeng, og du må ha 24 riktige svar for å bestå. Samfunnskunnskapsprøven brukes blant annet når du skal søke om permanent oppholdstillatelse. Den har 38 oppgaver, der 34 gir poeng, og du må ha minst 26 riktige svar. Begge prøvene varer i høyst 60 minutter og har samme pensum, men statsborgerprøven har enklere norsk, på nivå A2. Samfunnskunnskapsprøven kan tas på 23 språk, men den gjelder for statsborgerskap bare når du har tatt den på norsk.",
+      "tigertest": "Tigertest har 200 egne spørsmål på bokmål som dekker pensum for begge prøvene. Øvingsprøvene har 50 spørsmål og fire svaralternativer. De tre første øvingssettene og den første øvingsprøven er gratis. Resten følger med Tigertest Premium.",
+      "rows": [
+        {
+          "label": "Prøveansvarlig",
+          "value": "HK-dir"
+        },
+        {
+          "label": "Statsborgerprøven",
+          "value": "36 oppgaver, 32 gir poeng, 24 riktige for å bestå"
+        },
+        {
+          "label": "Samfunnskunnskapsprøven",
+          "value": "38 oppgaver, 34 gir poeng, 26 riktige for å bestå"
+        },
+        {
+          "label": "Tid",
+          "value": "Høyst 60 minutter på begge prøvene"
+        },
+        {
+          "label": "Pensum",
+          "value": "Samfunnskunnskap.no, det samme for begge"
+        },
+        {
+          "label": "Tigertests øvingsprøver",
+          "value": "Fire prøver med 50 spørsmål. Bestått med 38 riktige."
+        }
+      ],
+      "footnote": "Formatet ble kontrollert i desember 2026. Tigertest er ikke knyttet til HK-dir eller UDI. Sjekk gjeldende regler hos",
+      "source": {
+        "name": "HK-dir: Les om statsborgerprøven",
+        "url": "https://prove.hkdir.no/statsborgerprove/les-om-proven-statsborgerprove"
+      }
+    },
+    "howItWorks": {
+      "h2": "Slik øver du",
+      "cards": [
+        {
+          "h3": "Øv etter tema",
+          "p": "Fem øvingssett følger pensum: utdanning og arbeidsliv, familie og helse, Norge i dag, historie og demokrati. Du får forklaring etter hvert svar, og spørsmål du svarer feil på, kommer tilbake."
+        },
+        {
+          "h3": "Ta en øvingsprøve",
+          "p": "Hver av de fire øvingsprøvene har 50 spørsmål fra alle temaene. Du består med 38 riktige, omtrent samme andel som på statsborgerprøven."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "Temaer i øvingsprøvene",
+      "p": "Pensum har tre hoveddeler: utdanning, kompetanse og arbeidsliv; familie, helse og hverdagsliv; Norge før og nå. HK-dir oppgir ikke hvor mange oppgaver hver del får. Fordelingen nedenfor er Tigertests egen.",
+      "items": [
+        "Skole og utdanning (5 av 50 spørsmål)",
+        "Arbeidsliv og skatt (7 av 50 spørsmål)",
+        "Familieliv og retten til et fritt liv (6 av 50 spørsmål)",
+        "Helse, økonomi og bolig (5 av 50 spørsmål)",
+        "Dette er Norge, natur og tradisjoner (9 av 50 spørsmål)",
+        "Norges historie (9 av 50 spørsmål)",
+        "Demokrati og menneskerettigheter (9 av 50 spørsmål)"
+      ]
+    },
+    "howToPass": {
+      "h2": "Slik forbereder du deg",
+      "steps": [
+        {
+          "h3": "1. Finn ut hvilken prøve du trenger",
+          "p": "Kravene er forskjellige for statsborgerskap og permanent oppholdstillatelse. UDI har oversikt over kravene og unntakene."
+        },
+        {
+          "h3": "2. Les pensum",
+          "p": "Tekstene på samfunnskunnskap.no er grunnlaget for begge prøvene. Les et tema der, og øv på det samme temaet her."
+        },
+        {
+          "h3": "3. Lær hvem som bestemmer hva",
+          "p": "Det er lett å blande sammen Stortinget, regjeringen, fylkeskommunen og kommunen. Øv på hvilke oppgaver hver av dem har."
+        },
+        {
+          "h3": "4. Øv på feilene dine",
+          "p": "Se hvilket tema du fikk flest feil i på øvingsprøven, og gå tilbake til øvingssettet før du tar en ny prøve."
+        }
+      ]
+    },
+    "faqTitle": "Spørsmål om statsborgerprøven og samfunnskunnskapsprøven",
+    "faqs": [
+      {
+        "q": "Hva er forskjellen på statsborgerprøven og samfunnskunnskapsprøven?",
+        "a": "Pensum er det samme. Statsborgerprøven er på norsk på nivå A2 og er for deg som skal søke om statsborgerskap. Samfunnskunnskapsprøven har vanskeligere norsk, men kan tas på 23 språk, og brukes blant annet ved søknad om permanent oppholdstillatelse."
+      },
+      {
+        "q": "Hvor mange riktige svar må jeg ha?",
+        "a": "På statsborgerprøven må du ha 24 riktige av de 32 oppgavene som gir poeng. På samfunnskunnskapsprøven må du ha minst 26 riktige av 34. Begge prøvene har i tillegg fire oppgaver som bare prøves ut og ikke teller."
+      },
+      {
+        "q": "Kan jeg bruke samfunnskunnskapsprøven når jeg søker om statsborgerskap?",
+        "a": "Ja, hvis du har bestått den på norsk. Har du bestått den på et annet språk, må du også ta statsborgerprøven. Du må i tillegg oppfylle kravet til muntlig norsk. Se UDIs sider for kravene som gjelder deg."
+      },
+      {
+        "q": "Hvor lenge varer prøvene?",
+        "a": "Du har høyst 60 minutter på hver av prøvene. Ingen hjelpemidler er tillatt på statsborgerprøven, heller ikke ordbok eller mobiltelefon."
+      },
+      {
+        "q": "Er spørsmålene hentet fra de offisielle prøvene?",
+        "a": "Nei. Alle spørsmålene er skrevet for Tigertest etter pensum og andre offentlige kilder. De offisielle prøvene har tre svaralternativer, mens spørsmålene her har fire. Samfunnskunnskapsprøven har også noen bildeoppgaver som vi ikke har med."
+      },
+      {
+        "q": "Koster det noe å øve på Tigertest?",
+        "a": "Du kan starte gratis uten konto. De tre første øvingssettene og den første øvingsprøven er gratis. De to siste settene og øvingsprøve 2, 3 og 4 følger med Tigertest Premium, som er en engangsbetaling."
+      }
+    ],
+    "finalCta": {
+      "h2": "Begynn å øve i dag",
+      "p": "Start gratis med Utdanning og arbeidsliv, eller ta den første øvingsprøven."
+    }
+  }
+}

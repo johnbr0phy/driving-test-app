@@ -30,6 +30,7 @@ import epa608Es from "./examTranslations/epa608.es.json";
 import esdgtEs from "./examTranslations/esdgt.es.json";
 import ptimtPt from "./examTranslations/ptimt.pt.json";
 import detheorieEn from "./examTranslations/detheorie.en.json";
+import nocarbEn from "./examTranslations/nocarb.en.json";
 import setrafikSv from "./examTranslations/setrafik.sv.json";
 import dkteoriDa from "./examTranslations/dkteori.da.json";
 import fitheoryFi from "./examTranslations/fitheory.fi.json";
@@ -41,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -17835,6 +17836,358 @@ const sgsecurity: ExamConfig = {
 // IDs: tests 66001-66004, sets 66001-66004 (fast build 2026-12-07).
 // Dashboard: 4 sets + 4 tests = 8 steps.
 
+const nobat: ExamConfig = {
+  id: "nobat",
+  stateCode: "NOBAT",
+  idBase: 66100,
+  slug: "/batforerproven",
+  landingPath: "/no/batforerproven-test",
+  name: "Båtførerprøven",
+  shortName: "Båtførerprøven",
+  examLabel: "Båtførerprøven",
+  fullName: "Båtførerprøven: teoriprøven for båtførerbevis",
+  questionIdPrefix: "NOBAT-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  language: "nb",
+  locale: "nb-NO",
+  english: {
+    name: "Norway Boating Licence Exam (Båtførerprøven)",
+    shortName: "Norway boating licence",
+    fullName: "Norway boating licence exam (båtførerprøven), in Norwegian",
+  },
+  review: { nb: "model" },
+  // Sjøfartsdirektoratet's Pensum til båtførerprøven (2014, adjusted 18 May 2017), Retningslinjer
+  // for båtførerprøven (March 2022) and its information page, checked 2026-12-08: 50 questions, one
+  // hour, at least 80% correct and at most 2 wrong in the part on especially important topics. Four
+  // parts with about the same number of questions each, no exact counts published. Split here 12,
+  // 13, 12 and 13, with the extra questions on laws and rules and on the especially important
+  // topics. Four-option items; the separate limit of 2 errors in part four is not modelled.
+  blueprint: {
+    nobatSjomannskap: 12,
+    nobatLover: 13,
+    nobatNavigasjon: 12,
+    nobatViktig: 13,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66101, name: "Sjømannskap", categories: ["nobatSjomannskap"], size: 48, weightLabel: "12 av 50 spørsmål per øvingsprøve" },
+    { setNumber: 2, id: 66102, name: "Lover og regler", categories: ["nobatLover"], size: 52, weightLabel: "13 av 50 spørsmål per øvingsprøve" },
+    { setNumber: 3, id: 66103, name: "Navigasjon og kartlesing", categories: ["nobatNavigasjon"], size: 48, weightLabel: "12 av 50 spørsmål per øvingsprøve" },
+    { setNumber: 4, id: 66104, name: "Spesielt viktige emner", categories: ["nobatViktig"], size: 52, weightLabel: "13 av 50 spørsmål per øvingsprøve" },
+  ],
+  categoryLabels: {
+    nobatSjomannskap: "Sjømannskap",
+    nobatLover: "Lover og regler",
+    nobatNavigasjon: "Navigasjon og kartlesing",
+    nobatViktig: "Spesielt viktige emner",
+  },
+  copy: {
+    guestPrompt: "for å lagre fremgangen din til båtførerprøven og holde oversikt over spørsmålene du svarer feil på",
+    trainingHeading: "Øvingssett",
+    trainingSub: "Fire sett, ett for hver del av pensumet til båtførerprøven. Du får svar med en gang, og spørsmål du bommer på, kommer tilbake til du kan dem.",
+    testsHeading: "Øvingsprøver · 50 spørsmål, 40 riktige for å bestå",
+    heroSubs: [
+      "Fire øvingssett og fire øvingsprøver. Start med Sjømannskap.",
+      "Lær deg ett tema om gangen, og test deg selv etterpå.",
+      "Fortsett slik. Temaene du kan, møter du igjen i øvingsprøvene.",
+      "Se på feilene dine, og ta prøvene du ikke har bestått, en gang til.",
+      "Alt er gjort. Nå kan du avtale tid hos et testsenter.",
+    ],
+    sourceLine: "Egne spørsmål etter Sjøfartsdirektoratets pensum, sjøveisreglene, småbåtloven og Kartverkets kartsymboler, sjekket i desember 2026. Ikke hentet fra den offisielle prøven.",
+    analyticsKey: "nobat",
+  },
+};
+// IDs: tests 66101-66104, sets 66101-66104 (fast build 2026-12-08).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nomc: ExamConfig = {
+  id: "nomc",
+  stateCode: "NOMC",
+  idBase: 66200,
+  slug: "/teoriprove-motorsykkel",
+  landingPath: "/no/teoriprove-motorsykkel",
+  name: "Teoriprøve motorsykkel",
+  shortName: "MC-teori",
+  examLabel: "Teoriprøven for motorsykkel",
+  fullName: "Teoriprøven for førerkort klasse A1, A2 og A (motorsykkel)",
+  questionIdPrefix: "NOMC-",
+  icon: "bike",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 85,
+  language: "nb",
+  locale: "nb-NO",
+  english: {
+    name: "Norway Motorcycle Theory Practice Test (A1, A2, A)",
+    shortName: "Norway motorcycle theory",
+    fullName: "Norway motorcycle theory test for categories A1, A2 and A, in Norwegian (Bokmål)",
+  },
+  review: { nb: "model" },
+  // Real test (Statens vegvesen, Gjennomføring av teoriprøven, checked 2026-12-08): 40 questions, 90
+  // minutes, 34 correct (85%) for A1, A2 and A. The topic list for A1, A2 and A (August 2020) gives
+  // seven groups and no weights, so the 12/4/9/8/6/6/5 split of 50 is Tigertest's own, leaning to
+  // riding technique and motorcycle rules. 85% of 50 is 43 correct.
+  blueprint: {
+    nomcSpeed: 12,
+    nomcRoadUsers: 4,
+    nomcDuties: 9,
+    nomcVehicle: 8,
+    nomcRules: 6,
+    nomcSigns: 6,
+    nomcPriority: 5,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66201, name: "Fart og plassering", categories: ["nomcSpeed"], size: 48, weightLabel: "12 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 2, id: 66202, name: "Motorsykkelen og samspill", categories: ["nomcVehicle", "nomcRoadUsers"], size: 48, weightLabel: "12 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 3, id: 66203, name: "Førerkort, ansvar og skilt", categories: ["nomcDuties", "nomcSigns"], size: 60, weightLabel: "15 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 4, id: 66204, name: "Trafikkregler og vikeplikt", categories: ["nomcRules", "nomcPriority"], size: 44, weightLabel: "11 av 50 spørsmål i hver øvingsprøve" },
+  ],
+  categoryLabels: {
+    nomcSpeed: "Fart og plassering",
+    nomcRoadUsers: "Fører og andre trafikanter",
+    nomcDuties: "Fører og eiers ansvar",
+    nomcVehicle: "Motorsykkelen",
+    nomcRules: "Lover og regler",
+    nomcSigns: "Skilt og oppmerking",
+    nomcPriority: "Vikeplikt",
+  },
+  copy: {
+    guestPrompt: "for å lagre framgangen din i MC-teorien og se hvilke spørsmål du har svart feil på",
+    trainingHeading: "Øv etter tema",
+    trainingSub: "Fire øvingssett etter Statens vegvesens temaliste for motorsykkel. Du får en forklaring etter hvert svar, og spørsmål du svarer feil på, kommer tilbake.",
+    testsHeading: "Øvingsprøver · 50 spørsmål, 43 riktige for å bestå",
+    heroSubs: [
+      "Fire øvingssett og fire øvingsprøver. Begynn med Fart og plassering.",
+      "Øv på temaene først, og ta deretter en øvingsprøve.",
+      "Godt i gang. En øvingsprøve viser hvilke temaer du bør øve mer på.",
+      "Gå gjennom feilene dine, og ta prøvene du ikke har bestått, på nytt.",
+      "Alt er fullført. Teoriprøven bestiller du hos Statens vegvesen.",
+    ],
+    sourceLine: "Egne spørsmål på bokmål, basert på Statens vegvesens temaliste og læreplan for motorsykkel og norske trafikkregler, kontrollert desember 2026.",
+    analyticsKey: "nomc",
+  },
+};
+// IDs: tests 66201-66204, sets 66201-66204 (fast build 2026-12-08).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const nosamfunn: ExamConfig = {
+  id: "nosamfunn",
+  stateCode: "NOSAMF",
+  idBase: 66300,
+  slug: "/statsborgerproven",
+  landingPath: "/no/statsborgerproven-samfunnskunnskapsproven",
+  name: "Statsborgerprøven og samfunnskunnskapsprøven",
+  shortName: "Statsborgerprøven",
+  examLabel: "Statsborgerprøven og samfunnskunnskapsprøven",
+  fullName: "Statsborgerprøven og samfunnskunnskapsprøven: kunnskap om det norske samfunnet",
+  questionIdPrefix: "NOSAM-",
+  icon: "flag",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  language: "nb",
+  locale: "nb-NO",
+  english: {
+    name: "Norway Citizenship and Civics Test (Statsborgerprøven)",
+    shortName: "Norway citizenship test",
+    fullName: "Norwegian citizenship test and social studies test (statsborgerprøven and samfunnskunnskapsprøven), in Norwegian",
+  },
+  review: { nb: "model" },
+  // HK-dir pages checked 2026-12-08: statsborgerprøven has 36 three-option tasks, 32 scored, 24 to
+  // pass (75%), 60 minutes, Norwegian at A2; samfunnskunnskapsprøven has 38 tasks, 34 scored, 26 to
+  // pass, 60 minutes, 23 languages. Both use the same pensum, samfunnskunnskap.no: three modules, no
+  // published weights. The 5/7/6/5/9/9/9 split of 50 is Tigertest's own, by how much testable fact
+  // each chapter holds. Pass mark follows statsborgerprøven.
+  blueprint: {
+    nosamfunnSkole: 5,
+    nosamfunnArbeid: 7,
+    nosamfunnFamilie: 6,
+    nosamfunnHelse: 5,
+    nosamfunnNorge: 9,
+    nosamfunnHistorie: 9,
+    nosamfunnDemokrati: 9,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66301, name: "Utdanning og arbeidsliv", categories: ["nosamfunnSkole", "nosamfunnArbeid"], size: 48, weightLabel: "12 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 2, id: 66302, name: "Familie, helse og hverdagsliv", categories: ["nosamfunnFamilie", "nosamfunnHelse"], size: 44, weightLabel: "11 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 3, id: 66303, name: "Dette er Norge", categories: ["nosamfunnNorge"], size: 36, weightLabel: "9 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 4, id: 66304, name: "Norges historie", categories: ["nosamfunnHistorie"], size: 36, weightLabel: "9 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 5, id: 66305, name: "Demokrati og menneskerettigheter", categories: ["nosamfunnDemokrati"], size: 36, weightLabel: "9 av 50 spørsmål i hver øvingsprøve" },
+  ],
+  categoryLabels: {
+    nosamfunnSkole: "Skole og utdanning",
+    nosamfunnArbeid: "Arbeidsliv og skatt",
+    nosamfunnFamilie: "Familieliv og retten til et fritt liv",
+    nosamfunnHelse: "Helse, økonomi og bolig",
+    nosamfunnNorge: "Dette er Norge, natur og tradisjoner",
+    nosamfunnHistorie: "Norges historie",
+    nosamfunnDemokrati: "Demokrati og menneskerettigheter",
+  },
+  copy: {
+    guestPrompt: "for å lagre framgangen din til statsborgerprøven og samfunnskunnskapsprøven og holde oversikt over spørsmål du har svart feil på",
+    trainingHeading: "Øvingssett",
+    trainingSub: "Hvert øvingssett dekker en del av pensum om det norske samfunnet. Du får svar med en gang, og spørsmål du svarer feil på, kommer tilbake til du kan dem.",
+    testsHeading: "Øvingsprøver · 50 spørsmål, 38 riktige for å bestå",
+    heroSubs: [
+      "Fem øvingssett og fire øvingsprøver. Begynn med Utdanning og arbeidsliv.",
+      "Øv på settene først, og ta så en øvingsprøve.",
+      "Du er godt i gang. Ta en øvingsprøve og se hvilket tema du bør øve mer på.",
+      "Gå gjennom feilene dine, og test deg en gang til.",
+      "Du har fullført alle settene og øvingsprøvene.",
+    ],
+    sourceLine: "Egne spørsmål skrevet etter pensum på samfunnskunnskap.no, Grunnloven og andre offentlige kilder, kontrollert i desember 2026. Ikke hentet fra de offisielle prøvene.",
+    analyticsKey: "nosamfunn",
+  },
+};
+// IDs: tests 66301-66304, sets 66301-66305 (fast build 2026-12-08).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const nojeger: ExamConfig = {
+  id: "nojeger",
+  stateCode: "NOJEGER",
+  idBase: 66400,
+  slug: "/jegerproven",
+  landingPath: "/no/jegerproven-test",
+  name: "Jegerprøven",
+  shortName: "Jegerprøven",
+  examLabel: "Jegerprøveeksamen",
+  fullName: "Jegerprøveeksamen for nye jegere i Norge",
+  questionIdPrefix: "NOJEG-",
+  icon: "target",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 80,
+  language: "nb",
+  locale: "nb-NO",
+  english: {
+    name: "Norwegian Hunting Exam (Jegerprøven)",
+    shortName: "Norwegian hunting exam",
+    fullName: "Norwegian hunting exam (jegerprøven), the electronic test after the mandatory course, in Norwegian",
+  },
+  review: { nb: "model" },
+  // Real exam: 50 questions in 50 minutes, at least 40 right, taken in the app Jegerprøveeksamen at
+  // the municipality after the mandatory 30-hour course in nine sessions (Landbruksdirektoratet,
+  // study plan LDIR 136 version 1 July 2026; exam instruction in veileder M-520; checked
+  // 2026-12-08). No official split by topic is published. Per test 8 safe hunting and shooting
+  // (sessions 1, 3 and 4), 9 firearms (2), 12 species and seasons (5), 10 law (6), 5 methods and
+  // trapping (7), 4 tracking (8), 2 handling game (9): Tigertest's own spread. Law: viltressursloven
+  // and the regulations as in force from 1 July 2026.
+  blueprint: {
+    nojgForsvarlig: 8,
+    nojgVapen: 9,
+    nojgArter: 12,
+    nojgLover: 10,
+    nojgJaktformer: 5,
+    nojgEttersok: 4,
+    nojgFeltVilt: 2,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66401, name: "Forsvarlig jakt og felt vilt", categories: ["nojgForsvarlig", "nojgFeltVilt"], size: 40, weightLabel: "10 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 2, id: 66402, name: "Våpen og ammunisjon", categories: ["nojgVapen"], size: 36, weightLabel: "9 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 3, id: 66403, name: "Artskunnskap og jakttider", categories: ["nojgArter"], size: 48, weightLabel: "12 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 4, id: 66404, name: "Lover og forskrifter", categories: ["nojgLover"], size: 40, weightLabel: "10 av 50 spørsmål i hver øvingsprøve" },
+    { setNumber: 5, id: 66405, name: "Jaktformer, fangst og ettersøk", categories: ["nojgJaktformer", "nojgEttersok"], size: 36, weightLabel: "9 av 50 spørsmål i hver øvingsprøve" },
+  ],
+  categoryLabels: {
+    nojgForsvarlig: "Forsvarlig jakt og skyting",
+    nojgVapen: "Våpen, ammunisjon og våpenlov",
+    nojgArter: "Artskunnskap og jakttider",
+    nojgLover: "Lover og forskrifter",
+    nojgJaktformer: "Jaktformer, hund og fangst",
+    nojgEttersok: "Ettersøk av skadet vilt",
+    nojgFeltVilt: "Håndtering av felt vilt",
+  },
+  copy: {
+    guestPrompt: "for å lagre fremgangen din til jegerprøven og holde oversikt over spørsmålene du svarer feil på",
+    trainingHeading: "Øvingssett",
+    trainingSub: "Fem øvingssett følger temaene i studieplanen for jegerprøvekurset. Du får svar med en gang, og spørsmål du bommer på, kommer igjen til du kan dem.",
+    testsHeading: "Øvingsprøver · 50 spørsmål, 40 riktige for å bestå",
+    heroSubs: [
+      "Fem øvingssett og fire øvingsprøver. Start med Forsvarlig jakt og felt vilt.",
+      "Lær ett tema om gangen, og test deg selv etterpå.",
+      "Fortsett. Ta en øvingsprøve og se hvilke temaer du må øve mer på.",
+      "Gå gjennom feilene, og ta prøvene du ikke har bestått, på nytt.",
+      "Du har fullført alle settene og prøvene.",
+    ],
+    sourceLine: "Egne spørsmål etter studieplanen for jegerprøvekurset, viltressursloven og forskriftene som gjelder fra 1. juli 2026. Ikke hentet fra den offisielle eksamenen.",
+    analyticsKey: "nojeger",
+  },
+};
+// IDs: tests 66401-66404, sets 66401-66405 (fast build 2026-12-08).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const nodrosje: ExamConfig = {
+  id: "nodrosje",
+  stateCode: "NODROSJE",
+  idBase: 66500,
+  slug: "/teoriprove-drosje",
+  landingPath: "/no/teoriprove-drosje",
+  name: "Teoriprøven for drosje",
+  shortName: "Drosjeprøven",
+  examLabel: "Teoriprøven for drosje",
+  fullName: "Teoriprøven for drosjesjåfører hos Statens vegvesen",
+  questionIdPrefix: "NODRO-",
+  icon: "car",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 85,
+  language: "nb",
+  locale: "nb-NO",
+  english: {
+    name: "Norway Taxi Driver Theory Test (Drosje)",
+    shortName: "Norway taxi driver",
+    fullName: "Norway taxi driver theory test (teoriprøven for drosje), in Norwegian",
+  },
+  review: { nb: "model" },
+  // Statens vegvesen's Temaliste til teoriprøve - Drosje (June 2020) and its page on the taxi theory
+  // test, checked 2026-12-08: 35 questions, 60 minutes, 85% correct. The list has four parts and no
+  // weights. Split here 11 traffic safety, 18 vehicle and securing (9 on driver and vehicle duties,
+  // 9 on securing passengers and loads), 9 first aid and crash response, 12 service, communication
+  // and passenger safety. Four-option items; the real test also has statements to mark right or
+  // wrong, and its clock is not modelled. The taxi operator's exam (løyveeksamen) is a different
+  // paper and is not covered.
+  blueprint: {
+    nodrosjeTrafikk: 11,
+    nodrosjeKjoretoy: 9,
+    nodrosjeSikring: 9,
+    nodrosjeForstehjelp: 9,
+    nodrosjeService: 12,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66501, name: "Trafikksikkerhet og framkommelighet", categories: ["nodrosjeTrafikk"], size: 44, weightLabel: "11 av 50 spørsmål per øvingsprøve" },
+    { setNumber: 2, id: 66502, name: "Føreren og kjøretøyet", categories: ["nodrosjeKjoretoy"], size: 36, weightLabel: "9 av 50 spørsmål per øvingsprøve" },
+    { setNumber: 3, id: 66503, name: "Sikring av passasjerer og last", categories: ["nodrosjeSikring"], size: 36, weightLabel: "9 av 50 spørsmål per øvingsprøve" },
+    { setNumber: 4, id: 66504, name: "Førstehjelp og krisehåndtering", categories: ["nodrosjeForstehjelp"], size: 36, weightLabel: "9 av 50 spørsmål per øvingsprøve" },
+    { setNumber: 5, id: 66505, name: "Service, kommunikasjon og passasjersikkerhet", categories: ["nodrosjeService"], size: 48, weightLabel: "12 av 50 spørsmål per øvingsprøve" },
+  ],
+  categoryLabels: {
+    nodrosjeTrafikk: "Trafikksikkerhet og framkommelighet",
+    nodrosjeKjoretoy: "Føreren og kjøretøyet",
+    nodrosjeSikring: "Sikring av passasjerer og last",
+    nodrosjeForstehjelp: "Førstehjelp og krisehåndtering",
+    nodrosjeService: "Service, kommunikasjon og passasjersikkerhet",
+  },
+  copy: {
+    guestPrompt: "for å lagre fremgangen din til drosjeprøven og holde oversikt over spørsmålene du svarer feil på",
+    trainingHeading: "Øvingssett",
+    trainingSub: "Fem sett etter Statens vegvesens temaliste for drosje. Du får svar med en gang, og spørsmål du bommer på, kommer tilbake til du kan dem.",
+    testsHeading: "Øvingsprøver · 50 spørsmål, 43 riktige for å bestå",
+    heroSubs: [
+      "Fem øvingssett og fire øvingsprøver. Start med Trafikksikkerhet og framkommelighet.",
+      "Lær deg ett tema om gangen, og test deg selv etterpå.",
+      "Fortsett slik. Temaene du kan, møter du igjen i øvingsprøvene.",
+      "Se på feilene dine, og ta prøvene du ikke har bestått, en gang til.",
+      "Alt er gjort. Nå kan du bestille time til teoriprøven.",
+    ],
+    sourceLine: "Egne spørsmål etter Statens vegvesens temaliste for drosje, trafikkreglene, yrkestransportloven og andre offentlige kilder, sjekket i desember 2026. Ikke hentet fra den offisielle prøven.",
+    analyticsKey: "nodrosje",
+  },
+};
+// IDs: tests 66501-66504, sets 66501-66505 (fast build 2026-12-08).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -23899,9 +24252,12 @@ const nocarb: ExamConfig = {
   english: {
     name: "Norway Category B Driving Theory Practice Test",
     shortName: "Norway car theory",
-    fullName: "Norway Category B car driving theory test (Bokmål)",
+    fullName: "Norway Category B car driving theory test, in Norwegian and English",
   },
-  review: { nb: "model" },
+  translations: {
+    en: examTranslation(nocarbEn),
+  },
+  review: { nb: "model", en: "machine" },
   questionIdPrefix: "NOB-",
   icon: "car",
   testCount: 4,
@@ -37287,7 +37643,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

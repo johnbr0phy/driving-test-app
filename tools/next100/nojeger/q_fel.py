@@ -1,0 +1,11 @@
+Q = [
+    ("Hvilken temperatur skal et hjorteviltslakt ikke kjøles under de første 10 timene, ifølge jegerprøvekurset?", "10 °C", ["2 °C", "4 °C", "18 °C"], "Kurset lærer at slaktet ikke skal kjøles under 10 °C de første 10 timene. Lavere temperatur kommer først etterpå.", "F199 S9 slide Optimal temperatursenking"),
+    ("Et hjorteviltslakt har hengt i 10 timer. Hvilken temperatur skal det henge i videre, ifølge jegerprøvekurset?", "4 til 8 °C", ["0 til 2 °C", "10 til 12 °C", "14 til 18 °C"], "Etter de første 10 timene skal slaktet henge i 4 til 8 °C, ifølge kurset.", "F200 S9 slide Optimal temperatursenking"),
+    ("Et hjorteviltslakt mørner i jevnt 5 °C. Hvor mange døgn blir det etter jegerprøvekursets tall for døgngrader?", "8 døgn", ["4 døgn", "6 døgn", "12 døgn"], "Kurset bruker 40 døgngrader som samlet mørningstid. 40 delt på 5 gir 8 døgn.", "F201 S9 slide Optimal temperatursenking"),
+    ("Hvilket treff gjør at et hjortevilt ikke trenger å stikkes for å tømmes for blod?", "Lungeskudd", ["Hodeskudd", "Ryggskudd", "Vomskudd"], "Et hjortevilt som er felt med hjerte- eller lungeskudd, trenger ikke å stikkes.", "F203 S9 slide Er stikking nødvendig"),
+    ("Det er kommet vomsøl på slaktet ute i felt. Hvorfor skal det ikke skylles av med vann?", "Vannet sprer bakterier", ["Vannet gjør kjøttet seigt", "Vannet stanser mørningen", "Vannet kjøler slaktet for raskt"], "Vomsøl skal ikke skylles av i felt, fordi vannet sprer bakteriene.", "F204 HVILT Slaktebehandling, Unngå vomskudd"),
+    ("På hvilken fugl skal innvollene tas ut umiddelbart etter felling, ifølge jegerprøvekurset?", "Grågås", ["Rype", "Orrfugl", "Storfugl"], "Kurset lærer at innvollene skal tas ut umiddelbart på ender, gjess og sjøfugl.", "F205 S9 slide Behandling av fuglevilt"),
+    ("Hvorfor bør nyrene bli sittende i hjorteviltet under vommingen?", "De beskytter indrefileten", ["De holder vomma på plass", "De hindrer at blæra sprekker", "De holder slaktet varmt"], "Nyrene bør bli sittende fordi de beskytter indrefileten.", "F206 HVILT Slaktebehandling, Bare vomming i skogen"),
+    ("Hvilket kjøtt skal alltid kontrolleres av Mattilsynet før salg fordi det kan ha trikiner?", "Villsvin", ["Elg", "Rådyr", "Villrein"], "Kjøtt av villsvin og bjørn skal alltid kontrolleres før salg fordi det kan ha trikiner.", "F208 VEIL kapittel 8, kjøttomsetning"),
+]
+CHECKS = [(40 / 5, 8)]

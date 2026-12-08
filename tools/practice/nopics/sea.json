@@ -1,0 +1,363 @@
+{
+  "questions": {
+    "NOBAT-LOV-016": "no/lights-three-white-green-red",
+    "NOBAT-LOV-017": "no/lights-yellow-over-white",
+    "NOBAT-LOV-019": "no/lights-red-over-green",
+    "NOBAT-LOV-022": "no/sailboat-with-cone",
+    "NOBAT-LOV-032": "no/flag-above-ball",
+    "NOBAT-NAV-003": "no/isolated-danger-mark-no-light",
+    "NOBAT-NAV-004": "no/isolated-danger-mark",
+    "NOBAT-NAV-006": "no/safe-water-mark",
+    "NOBAT-NAV-008": "no/new-wreck-mark",
+    "NOBAT-NAV-009": "no/cairn",
+    "NOBAT-NAV-014": "no/chart-depth-figures",
+    "NOBAT-NAV-019": "no/chart-light-fl2-15s",
+    "NOBAT-NAV-020": "no/chart-light-fl-10s-21m-15M",
+    "NOBAT-NAV-021": "no/chart-light-iso-6s-30m-12M",
+    "NOBAT-NAV-026": "no/chart-leading-line",
+    "NOBAT-VIK-001": "no/port-mark",
+    "NOBAT-VIK-003": "no/cone-topmark-silhouette",
+    "NOBAT-VIK-004": "no/perch-with-pointer",
+    "NOBAT-VIK-005": "no/special-mark",
+    "NOBAT-VIK-006": "no/special-mark",
+    "NOBAT-VIK-009": "no/east-mark",
+    "NOBAT-VIK-010": "no/west-mark",
+    "NOBAT-VIK-012": "no/east-mark",
+    "NOBAT-VIK-013": "no/strip-six-short-one-long",
+    "NOBAT-VIK-014": "no/strip-nine-short",
+    "NOBAT-VIK-015": "no/north-mark",
+    "NOBAT-VIK-016": "no/chart-rock-plus-dots",
+    "NOBAT-VIK-017": "no/chart-rock-plus",
+    "NOBAT-VIK-019": "no/chart-overhead-cable",
+    "NOBAT-VIK-020": "no/strip-equal-light-dark",
+    "NOBAT-VIK-022": "no/chart-light-oc-wrg-6s",
+    "NOBAT-VIK-034": "no/lights-white-over-green",
+    "NOBAT-VIK-035": "no/lights-white-green-red",
+    "NOBAT-VIK-036": "no/light-white",
+    "NOBAT-VIK-040": "no/flag-white-blue-swallowtail",
+    "NOBAT-VIK-041": "no/flag-white-blue-swallowtail"
+  },
+  "pictures": {
+    "no/port-mark": {
+      "alt": "A solid red buoy with a tapered tower on a wide base and red light rays at the top.",
+      "official": "Port hand lateral mark: overview \"Lateralmerker, Babord\"; guideline 2.2.1",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg"
+    },
+    "no/north-mark": {
+      "alt": "A buoy with a black tower on a wide yellow base.",
+      "official": "North cardinal mark: overview \"Kardinalmerker\"; guideline 3.2.1 (black over yellow). Drawn without light rays because the question asks about the light",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg",
+      "bands": {
+        "direction": "top to foot of the tower, without the base",
+        "percent": [
+          [
+            "black",
+            97
+          ],
+          [
+            "yellow",
+            3
+          ]
+        ]
+      }
+    },
+    "no/east-mark": {
+      "alt": "A buoy with a tower that is black at the top, yellow below and black at the foot, on a wide black base. Yellow light rays at the top.",
+      "official": "East cardinal mark: overview \"Kardinalmerker\"; guideline 3.2.2 (black with one broad yellow band)",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg",
+      "bands": {
+        "direction": "top to foot of the tower, without the base",
+        "percent": [
+          [
+            "black",
+            49
+          ],
+          [
+            "yellow",
+            45
+          ],
+          [
+            "black",
+            6
+          ]
+        ]
+      }
+    },
+    "no/west-mark": {
+      "alt": "A buoy with a tower that is yellow at the top, black below and yellow at the foot, on a wide yellow base. Yellow light rays at the top.",
+      "official": "West cardinal mark: overview \"Kardinalmerker\"; guideline 3.2.4 (yellow with one broad black band)",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg",
+      "bands": {
+        "direction": "top to foot of the tower, without the base",
+        "percent": [
+          [
+            "yellow",
+            48
+          ],
+          [
+            "black",
+            49
+          ],
+          [
+            "yellow",
+            3
+          ]
+        ]
+      }
+    },
+    "no/isolated-danger-mark": {
+      "alt": "A buoy with black and red horizontal bands on a wide black base. Yellow light rays at the top.",
+      "official": "Isolated danger mark: overview \"Frittliggende grunner\"; guideline 4.2.1",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg",
+      "bands": {
+        "direction": "top to foot of the tower, without the base",
+        "percent": [
+          [
+            "black",
+            23
+          ],
+          [
+            "red",
+            24
+          ],
+          [
+            "black",
+            26
+          ],
+          [
+            "red",
+            27
+          ]
+        ]
+      }
+    },
+    "no/isolated-danger-mark-no-light": {
+      "alt": "A buoy with black and red horizontal bands on a wide black base.",
+      "official": "Isolated danger mark: overview \"Frittliggende grunner\"; guideline 4.2.1. Drawn without light rays because the question asks about the light",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg",
+      "bands": {
+        "direction": "top to foot of the tower, without the base",
+        "percent": [
+          [
+            "black",
+            23
+          ],
+          [
+            "red",
+            24
+          ],
+          [
+            "black",
+            26
+          ],
+          [
+            "red",
+            27
+          ]
+        ]
+      }
+    },
+    "no/special-mark": {
+      "alt": "A solid yellow buoy with a yellow X-shaped cross on top.",
+      "official": "Special mark: overview \"Spesialmerker\"; guideline 6.2.1",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg"
+    },
+    "no/safe-water-mark": {
+      "alt": "A buoy with red and white vertical stripes and one red ball on top.",
+      "official": "Safe water mark: guideline figure 4 and 5.2.1",
+      "source": "https://kystverket.no/contentassets/56500e71a194444f9190fa23bcb7777b/retningslinjer-for-utforming-tekniske-krav-til-ogplassering-av-navigasjonsinnretninger.pdf",
+      "bands": {
+        "direction": "left to right, half way up the tower",
+        "percent": [
+          [
+            "white",
+            8
+          ],
+          [
+            "red",
+            26
+          ],
+          [
+            "white",
+            32
+          ],
+          [
+            "red",
+            26
+          ],
+          [
+            "white",
+            8
+          ]
+        ]
+      }
+    },
+    "no/new-wreck-mark": {
+      "alt": "A buoy with blue and yellow vertical stripes and an upright yellow cross on top.",
+      "official": "Emergency wreck marking buoy: guideline figure 6 and 7.2.1",
+      "source": "https://kystverket.no/contentassets/56500e71a194444f9190fa23bcb7777b/retningslinjer-for-utforming-tekniske-krav-til-ogplassering-av-navigasjonsinnretninger.pdf",
+      "bands": {
+        "direction": "left to right, half way up the tower",
+        "percent": [
+          [
+            "yellow",
+            8
+          ],
+          [
+            "blue",
+            26
+          ],
+          [
+            "yellow",
+            32
+          ],
+          [
+            "blue",
+            26
+          ],
+          [
+            "yellow",
+            8
+          ]
+        ]
+      }
+    },
+    "no/cone-topmark-silhouette": {
+      "alt": "The black silhouette of an upright spar with a single cone, point up, above it.",
+      "official": "Starboard hand spar with topmark: guideline figure 1 and 2.2.2, shown as a silhouette with a shorter spar so the cone can be read",
+      "source": "https://kystverket.no/contentassets/56500e71a194444f9190fa23bcb7777b/retningslinjer-for-utforming-tekniske-krav-til-ogplassering-av-navigasjonsinnretninger.pdf"
+    },
+    "no/perch-with-pointer": {
+      "alt": "A thin black pole on a rock, with a short black arm at the top pointing to the left.",
+      "official": "Iron perch with pointer: overview \"Faste merker\"; guideline 11.2.1. The official picture's pointer is to the right, ours is to the left",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg"
+    },
+    "no/cairn": {
+      "alt": "A dark stone structure that narrows towards the top, with a white band round the middle.",
+      "official": "Cairn: overview \"Faste merker\". The official picture has a pointer on top, left out because the question is about a cairn without one",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg",
+      "bands": {
+        "direction": "top to bottom",
+        "percent": [
+          [
+            "dark grey",
+            41
+          ],
+          [
+            "white",
+            24
+          ],
+          [
+            "dark grey",
+            35
+          ]
+        ]
+      }
+    },
+    "no/sailboat-with-cone": {
+      "alt": "A sailing boat with its sail up and a black cone, point down, hanging forward of the mast.",
+      "official": "Day shape: Sjøveisreglene rule 25 (e), and Annex I for the cone's size (height equal to its diameter)",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/flag-above-ball": {
+      "alt": "A plain orange square flag with a black ball directly below it.",
+      "official": "Distress signal: Sjøveisreglene Annex IV 1 (g). The rule gives the shapes, not the colour of the flag",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/flag-white-blue-swallowtail": {
+      "alt": "A flag that is white next to the pole and blue on the outer part, with a V-shaped notch cut in the outer edge.",
+      "official": "International code flag A: the Norwegian Maritime Authority's picture of the diver flag; Sjøveisreglene rules 27 (e) and 42",
+      "source": "https://www.sdir.no/en/lessons-learned/laring-av-hendelse--dykkerflaggets-betydning/"
+    },
+    "no/lights-red-over-green": {
+      "alt": "Two lights in the dark, red directly above green.",
+      "official": "Optional masthead lights: Sjøveisreglene rule 25 (c)",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/lights-three-white-green-red": {
+      "alt": "Lights in the dark: three white lights in a vertical line, and below them a green light on the left and a red light on the right.",
+      "official": "Towing vessel seen from ahead: Sjøveisreglene rules 24 (a) i and ii and 21 (b)",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/lights-yellow-over-white": {
+      "alt": "Two lights in the dark, yellow directly above white.",
+      "official": "Towing light over sternlight: Sjøveisreglene rule 24 (a) iii and iv",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/lights-white-over-green": {
+      "alt": "Two lights in the dark, white above green.",
+      "official": "Power-driven vessel with masthead light and starboard sidelight: Sjøveisreglene rules 21 (a), (b) and 23 (a)",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/lights-white-green-red": {
+      "alt": "Three lights in the dark: a white light above, a green light on the left and a red light on the right.",
+      "official": "Power-driven vessel with masthead light and both sidelights: Sjøveisreglene rules 21 (a), (b) and 23 (a)",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/light-white": {
+      "alt": "A single white light in the dark.",
+      "official": "Sternlight: Sjøveisreglene rule 21 (c)",
+      "source": "https://lovdata.no/dokument/SF/forskrift/1975-12-01-5"
+    },
+    "no/strip-six-short-one-long": {
+      "alt": "A black strip with six narrow white blocks, then one wide white block, then black.",
+      "official": "Q(6) + LFl: overview strip \"Q(6) W + LFl W\"; guideline figure 2 and 3.2.3. White because the light is white",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg"
+    },
+    "no/strip-nine-short": {
+      "alt": "A black strip with nine narrow white blocks, then black.",
+      "official": "Q(9): overview strip \"Q(9) W\"; guideline figure 2 and 3.2.4. White because the light is white",
+      "source": "https://www.kystverket.no/contentassets/db0d7ffcd9f344428131acdacac225ff/sjomerker.jpg"
+    },
+    "no/strip-equal-light-dark": {
+      "alt": "A strip with white and black blocks of equal width, one after the other.",
+      "official": "Isophase light: INT 1 P 10.3",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-rock-plus": {
+      "alt": "Part of a chart: a black plus sign on light blue water beside a blue line.",
+      "official": "Underwater rock of unknown depth: INT 1 K 13, Norwegian column",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-rock-plus-dots": {
+      "alt": "Part of a chart: a black plus sign with a dot in each of its four corners, on light blue water beside a blue line.",
+      "official": "Rock awash: INT 1 K 12, Norwegian column",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-depth-figures": {
+      "alt": "Part of a chart with the figures 27, 18 and 16 in slanted type, the figure 12 in upright type and a blue line.",
+      "official": "Upright and italic depth figures: INT 1 introduction, I b and K 14.1, Norwegian column",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-overhead-cable": {
+      "alt": "Part of a chart: a dashed magenta line from land to land across a strip of water, with the figure 24 in magenta.",
+      "official": "Overhead power cable with clearance: INT 1 D 26.1, Norwegian column, and the note under D 26.2",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-leading-line": {
+      "alt": "Part of a chart: two ring symbols with four points, each marked B, and a line from them that is dashed at first and then solid, marked 270,5°.",
+      "official": "Leading line: INT 1 M 1, Norwegian column",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-light-fl2-15s": {
+      "alt": "Chart symbol: a star with a magenta flare and the text Fl(2) 15s.",
+      "official": "Light symbol and description: INT 1 P 1.3 and P 16, Norwegian column",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-light-fl-10s-21m-15M": {
+      "alt": "Chart symbol: a star with a magenta flare and the text Fl 10s 21m 15M.",
+      "official": "Light symbol and description: INT 1 P 1.3, P 13, P 14 and P 16, Norwegian column",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-light-iso-6s-30m-12M": {
+      "alt": "Chart symbol: a star with a magenta flare and the text Iso 6s 30m 12M.",
+      "official": "Light symbol and description: INT 1 P 1.3, P 13, P 14 and P 16, Norwegian column",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    },
+    "no/chart-light-oc-wrg-6s": {
+      "alt": "Chart symbol: a star with a magenta flare and the text Oc WRG 6s.",
+      "official": "Sector light without charted sectors: INT 1 P 16, Norwegian column, and P 40.3",
+      "source": "https://www.kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/symboler-og-forkortelser-i-norske-sjokart.pdf"
+    }
+  }
+}

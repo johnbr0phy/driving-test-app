@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nosamfunn: {
+    answer:
+      "Norway has two tests on knowledge of Norwegian society, both run by HK-dir and based on the same syllabus. Statsborgerprøven is for people applying for Norwegian citizenship: 36 questions with three options, of which 32 count, 24 correct to pass, at most 60 minutes, in Norwegian at level A2. Samfunnskunnskapsprøven is used for permanent residence and in the introduction programme: 38 tasks, of which 34 count, 26 correct to pass, at most 60 minutes, in a choice of 23 languages, with Norwegian wording above A2. A pass in samfunnskunnskapsprøven counts for citizenship only when it was taken in Norwegian. Citizenship applicants also need an oral Norwegian test; UDI sets out the requirements and exemptions.",
+    rows: [
+      { label: "Run by", value: "HK-dir, the Norwegian Directorate for Higher Education and Skills" },
+      { label: "Statsborgerprøven", value: "36 questions, 32 scored, 24 correct to pass" },
+      { label: "Samfunnskunnskapsprøven", value: "38 tasks, 34 scored, 26 correct to pass" },
+      { label: "Time", value: "At most 60 minutes for either test" },
+      { label: "Syllabus", value: "The same for both: samfunnskunnskap.no" },
+      { label: "Language", value: "Citizenship: Norwegian. Samfunnskunnskapsprøven: 23 languages" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 38 to pass" },
+    ],
+    basedOn: "HK-dir's pages on both tests, UDI's citizenship test requirements and the syllabus at samfunnskunnskap.no, checked December 2026",
+    source: { name: "HK-dir: About statsborgerprøven (in Norwegian)", url: "https://prove.hkdir.no/statsborgerprove/les-om-proven-statsborgerprove" },
+  },
   nomc: {
     answer:
       "Statens vegvesen runs Norway's motorcycle theory test. Categories A1, A2 and A each have 40 questions in 90 minutes, and you need 34 correct to pass. The test can be taken in Norwegian (Bokmål or Nynorsk) or English. After a fail you wait two weeks before a new attempt.",

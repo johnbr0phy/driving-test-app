@@ -9413,6 +9413,20 @@
     --brand-gradient-to: 354 40% 96%;
   }
 
+  /* Norway citizenship and civics test theme, flag blue */
+  [data-theme="nosamfunn"] {
+    --brand: 231 95% 50%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 231 40% 96%;
+    --brand-hover: 231 95% 46%;
+    --brand-dark: 231 95% 44%;
+    --brand-darker: 231 90% 41%;
+    --brand-muted: 231 30% 68%;
+    --brand-border: 231 30% 80%;
+    --brand-border-light: 231 25% 90%;
+    --brand-gradient-to: 221 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9459,6 +9473,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="nosamfunn"] {
+    --brand-light: 231 40% 13%;
+    --brand-gradient-to: 221 40% 11%;
+    --brand-border-light: 231 25% 24%;
+    --brand-border: 231 30% 34%;
+    --brand-muted: 231 30% 45%;
+    --brand-dark: 231 95% 68%;
+    --brand-darker: 231 90% 78%;
   }
 
   .dark [data-theme="nomc"] {

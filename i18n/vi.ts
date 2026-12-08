@@ -240,6 +240,13 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nosamfunnSkole: "School & Education",
+    nosamfunnArbeid: "Working Life & Tax",
+    nosamfunnFamilie: "Family Life & Personal Freedom",
+    nosamfunnHelse: "Health, Money & Housing",
+    nosamfunnNorge: "Norway Today, Nature & Traditions",
+    nosamfunnHistorie: "Norwegian History",
+    nosamfunnDemokrati: "Democracy & Human Rights",
     nomcSpeed: "Speed & Position",
     nomcRoadUsers: "Rider & Other Road Users",
     nomcDuties: "Rider & Owner Duties",

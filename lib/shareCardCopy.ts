@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  nosamfunn: { title: "Norway Citizenship and Civics Test", description: "Practise Norwegian history, democracy, working life, family and health in Norwegian for statsborgerprøven and samfunnskunnskapsprøven." },
   nomc: { title: "Norway Motorcycle Theory Test", description: "Practise countersteering, braking, lane position, licence rules and giving way in Norwegian for the A1, A2 and A theory test." },
   nobat: { title: "Norway Boating Licence Exam", description: "Practise sea marks, giving way, lanterns, charts and boating law in Norwegian for the båtførerprøven." },
   flpersonal: { description: "Homeowners, flood, personal auto and Florida insurance law for the 20-44 Personal Lines Agent exam." },

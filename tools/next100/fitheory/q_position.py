@@ -1,6 +1,6 @@
 CAT = "fiPosition"; SEG = "POS"
 Q = [
-('You drive past a taajama (built-up area) sign into a village. No speed limit sign follows. What is your limit now?',
+("You drive past this sign into a village. No speed limit sign follows. What is your limit now?",
  '50 km/h', ['40 km/h', '60 km/h', '30 km/h'],
  'The Road Traffic Act sets 50 km/h inside a built-up area and 80 km/h outside one, unless a sign shows a different limit.'),
 ("What is the general speed limit outside built-up areas when no sign shows a limit?",
@@ -36,7 +36,7 @@ Q = [
 ("May you drive through the crossover between the two carriageways of a motorway?",
  "No, it is forbidden", ["Yes, to turn back", "Yes, at night", "Only with hazard lights"],
  "Driving on the cross connections between the carriageways of a motorway or semi-motorway is forbidden."),
-("You drive through a tunnel marked by a tunnel sign. Which is allowed?",
+("You drive into a place marked by this sign. Which is allowed there?",
  "Stopping in an emergency", ["Turning back if lost", "Reversing to an exit", "Parking for a short rest"],
  "In a signed tunnel do not reverse or turn back. Stop or park only in an emergency, using the spaces provided, with headlights on."),
 ("Your car stops for a long time in a signed tunnel because of a queue that is not moving. What should you do?",

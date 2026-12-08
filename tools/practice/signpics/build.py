@@ -1,8 +1,9 @@
-"""Build the Hungary, Belgium, Malaysia, Philippines and extra US pictures into public/signs/.
+"""Build the Hungary, Belgium, Malaysia, Philippines, Finland, Denmark and extra US pictures into public/signs/.
 
 Usage, from the repo root: python3 -I tools/practice/signpics/build.py
 
-Sign faces are the official designs, from public domain (or CC0) files on Wikimedia Commons kept in art/.
+Sign faces are the official designs, from public domain (or CC0) files on Wikimedia Commons kept in art/,
+and for Finland the road agency's own files (CC BY 4.0, see art/README.md).
 Signs with a plate are two of those files stacked. Road markings and lights are original drawings that
 follow the pictures in the regulation. pics.py lists every picture with its official number.
 """
@@ -33,10 +34,14 @@ def size(text):
     return [0, 0, w, h]
 
 
+# The Finnish files are all squares with a margin, so plates are cut to their own size.
+VIEW = {"Finland_H24": [13, 171, 399, 83], "Finland_H19.2": [12, 128, 401, 169], "Finland_A33": [13, 37, 399, 351], "Finland_E2": [12, 12, 401, 401]}
+
+
 def art(name, x, y, w, h, tag="a"):
     """One art file fitted into the box, centred, as a nested svg with its own ids."""
     text = open(os.path.join(HERE, "art", name + ".svg"), encoding="utf-8").read()
-    vb = size(text)
+    vb = VIEW.get(name) or size(text)
     head = re.search(r"<svg\b[^>]*>", text, re.S)
     body = text[head.end():text.rindex("</svg>")]
     body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
@@ -55,7 +60,7 @@ def art(name, x, y, w, h, tag="a"):
         body = re.sub(rf'\s*\bid\s*=\s*"{re.escape(i)}"', f' id="{tag}{i}"' if used else "", body)
         body = re.sub(rf"#{re.escape(i)}(?=[\"')])", f"#{tag}{i}", body) if used else body
     if name.startswith("Belgian"):  # the files use pure screen colours; these are read off the pictures of the code
-        for a, b in (("rgb(255,0,0)", "#D40021"), ('"red"', '"#D40021"'), ("rgb(0,0,255)", "#0061A6"), ("rgb(255,129,0)", "#F7CB00")):
+        for a, b in (("rgb(255,0,0)", "#D40021"), ('"red"', '"#D40021"'), ("rgb(0,0,255)", "#0061A6"), ("rgb(255,129,0)", "#F7CB00"), ("rgb(0,255,0)", "#009036")):
             body = body.replace(a, b)
     if name.startswith("Malaysia"):
         body = re.sub(r"#c8141e|#c0111e", "#E30613", body, flags=re.I).replace("#fad20a", "#FFE600")
@@ -296,6 +301,32 @@ def be_f45b():
     return board + rect(98.5, 24, 3, 34, white) + rect(91, 68, 18, 100, white) + rect(80, 57, 40, 13, "#E2001A") + bike + walker
 
 
+def be_d1_down_left():
+    """Sign D1 with the arrow aimed down to the left: the sign with the arrow to the left, turned an eighth."""
+    return f'<g transform="rotate(-45 100 100)">{one("Belgian_traffic_sign_D1b_links")}</g>'
+
+
+def be_f17():
+    """Sign F17, measured on its picture: two thin broken lines, a thick one, and BUS from top to bottom."""
+    white = "#FFFFFF"
+    return ('<g transform="translate(2 23) scale(.543) translate(-320 -8)">' + rect(320, 8, 361, 283, "#0061A6", 24)
+            + '<rect x="329" y="17" width="343" height="265" rx="17" fill="none" stroke="#FFFFFF" stroke-width="6"/>'
+            + "".join(rect(x, y, 7, 41, white) for x in (414, 497) for y in (35, 129, 224))
+            + "".join(rect(576, y, 14, h, white) for y, h in ((35, 32), (83, 33), (133, 33), (182, 33), (232, 34)))
+            + "".join(words(627, y, 82, 45, c, white) for y, c in ((94, "B"), (180, "U"), (265, "S"))) + "</g>")
+
+
+def be_f111():
+    """Sign F111. The art file says Fietsstraat; the picture of the code says Zone cyclable."""
+    art_file = one("Belgian_traffic_sign_F111")
+    parts = re.split(r'(?=<g class="com\.sun\.star\.drawing\.PolyPolygonShape">)', art_file)
+    letters = [x for x in parts if (m := re.search(r'class="BoundingBox"[^>]* y="(\d+)"', x)) and 46500 < int(m[1]) < 47200]
+    assert len(letters) == 13, len(letters)
+    for x in letters:
+        art_file = art_file.replace(x, "", 1)
+    return art_file + words(100, 29, 21, 45, "Zone", "#FFFFFF") + words(100, 53, 21, 77, "cyclable", "#FFFFFF")
+
+
 def hu_oncoming_first():
     """Figure 13, measured. The art file of this sign is damaged, so its arrows are drawn on the empty ring of figure 40."""
     down = [(68, 54), (82, 54), (82, 121), (93.5, 109), (93.5, 127), (75, 147), (56.5, 127), (56.5, 109), (68, 121)]
@@ -358,7 +389,7 @@ def hu_dead_end_bicycle():
 
 # ---------- Malaysia (traffic on the left) and the Philippines ----------
 
-NARROW = {".": 278, "I": 278, " ": 278, "J": 556, "L": 611, "T": 611, "M": 833, "B": 722, "E": 667, "P": 667, "S": 667, "V": 667, "Y": 667, "G": 778, "O": 778, "m": 889, "k": 556, "/": 278, "j": 278}
+NARROW = {"Z": 611, "o": 611, "n": 611, "y": 556, "g": 611, "b": 611, ".": 278, "I": 278, " ": 278, "J": 556, "L": 611, "T": 611, "M": 833, "B": 722, "E": 667, "P": 667, "S": 667, "V": 667, "Y": 667, "G": 778, "O": 778, "m": 889, "k": 556, "/": 278, "j": 278}
 
 
 def words(x, y, size, width, value, colour="#111111", weight=700):
@@ -546,6 +577,101 @@ def ph_letter(letter):
     shape = {"H": "M38 34 H74 V82 H126 V34 H162 V166 H126 V116 H74 V166 H38 Z",
              "P": "M44 34 H112 Q160 34 160 78 Q160 122 112 122 H80 V166 H44 Z M80 62 V94 H108 Q124 94 124 78 Q124 62 108 62 Z"}[letter]
     return rect(8, 8, 184, 184, "#0B4DA2", 5) + f'<path fill="#FFFFFF" fill-rule="evenodd" d="{shape}"/>'
+
+
+# ---------- Denmark (decree 425 of 13 April 2023) ----------
+
+DK_BLUE, DK_RED = "#0072BC", "#E52E3A"
+
+
+def dk_recommended():
+    """E 39."""
+    return rect(6, 6, 188, 188, "#B9C0C6", 8) + rect(9, 9, 182, 182, "#FFFFFF", 7) + rect(13, 13, 174, 174, DK_BLUE, 5) + words(100, 138, 108, 128, "60", "#FFFFFF")
+
+
+def dk_calm_area():
+    """E 53."""
+    return rect(24, 4, 152, 192, "#111111", 8) + rect(29, 9, 142, 182, "#FFFFFF", 5) + rect(42, 20, 116, 122, DK_BLUE, 2) + words(100, 110, 84, 96, "30", "#FFFFFF") + words(100, 178, 32, 82, "Zone")
+
+
+def dk_town(ends=False):
+    """E 55 and E 56, measured: place name over houses and a church. The red bar lies behind both."""
+    houses = ('<path d="M152 410 V355 L207 310 L262 360 V375 H285 V315 L317 215 L349 315 V410 Z M372 410 V325 L388 312 H492 L507 325 V395 H520 V380 L567 338 L610 378 V410 Z '
+              'M632 410 V300 L688 260 L744 300 V410 Z" fill="#111111" transform="translate(2 51) scale(.2258) translate(-17 -17)"/>')
+    bar = f'<path d="M-4 152 L204 50" stroke="{DK_RED}" stroke-width="15"/>' if ends else ""
+    return (rect(2, 51, 196, 98, "#111111", 8) + rect(6.5, 55.5, 187, 89, "#FFFFFF", 5) + '<clipPath id="e"><rect x="6.500" y="55.500" width="187" height="89" rx="5"/></clipPath>'
+            + f'<g clip-path="url(#e)">{bar}</g>' + words(100, 87.5, 36, 138, "Lyngby") + houses)
+
+
+def dk_warning_line():
+    """Q 42: the dashes are twice as long as the gaps."""
+    return road(dashes(100, PAINT, 40, 20, 7, first=10), None)
+
+
+def dk_edge_line():
+    """Q 46, measured: the lane, the line, and the narrow strip beside it on the right."""
+    return clip(rect(50, 0, 100, 200, ROAD) + solid(133, PAINT, 6))
+
+
+def dk_lane_change():
+    """R 15: an arrow that bends from this lane into the next one, here to the right."""
+    arrow = '<path d="M74 186 Q72 112 104 74 L92 62 L138 30 L126 86 L115 78 Q88 116 88 186 Z" fill="#FFFFFF"/>'
+    return clip(rect(0, 0, 200, 200, ROAD) + solid(20, PAINT, 6) + dashes(160, PAINT, 24, 40, 6, first=12) + arrow)
+
+
+def dk_gap_symbols():
+    """V 60, measured: narrow arrow heads that point the way you drive."""
+    mark = lambda y: f'<path d="M0 0 L80 335 H50 L0 130 L-50 335 H-80 Z" fill="{PAINT}" transform="translate(100 {y}) scale(.25)"/>'
+    return clip(rect(0, 0, 200, 200, ROAD) + solid(34, PAINT, 6) + dashes(166, PAINT, 24, 40, 6, first=12) + mark(10) + mark(108))
+
+
+def dk_teeth():
+    """S 11: triangles across the right half of the side road, points towards the driver."""
+    return junction(rect(93, 104, 4, 96, PAINT) + rect(101, 104, 4, 96, PAINT) + "".join(poly([(x, 102), (x + 13, 102), (x + 6.5, 120)], PAINT) for x in (109, 126, 143, 160)))
+
+
+def dk_triangle_symbol():
+    """V 11."""
+    return clip(rect(0, 0, 200, 200, ROAD) + solid(24, PAINT, 6) + solid(176, PAINT, 6) + '<path fill="#FFFFFF" fill-rule="evenodd" d="M62 26 H138 L100 178 Z M80 54 H120 L100 134 Z"/>')
+
+
+def dk_red_green_arrow():
+    """X 12: red light with a green arrow in a box beside the lowest light."""
+    out = rect(44, 1, 64, 198, "#8D9196", 5) + rect(108, 132, 64, 67, "#8D9196", 5)
+    for y, c in ((34, LIGHT["r"][0]), (100, "#111111"), (166, "#111111")):
+        out += f'<circle cx="76" cy="{y}" r="27" fill="{c}"/>'
+    return out + f'<circle cx="140" cy="166" r="27" fill="#111111"/><path d="M118 161 H140 V144 L163 166 L140 188 V171 H118 Z" fill="{LIGHT["g"][0]}"/>'
+
+
+def dk_bus_lane():
+    """V 42 in a lane behind a solid line."""
+    return clip(rect(0, 0, 200, 200, ROAD) + solid(30, PAINT, 9) + solid(184, PAINT, 5)
+                + f'<g transform="translate(107 152) scale(.86 2.5)"><text font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="62" text-anchor="middle" fill="{PAINT}">BUS</text></g>')
+
+
+def dk_cycle_lane():
+    """V 21 in a lane behind a solid line."""
+    bike = ('<g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"><circle cx="82" cy="122" r="22"/><circle cx="140" cy="122" r="22"/>'
+            '<path d="M82 122 L96 84 H128 L108 122 H82 M96 84 L108 122 M140 122 L124 70 H136 M90 72 H104 M97 72 L99 88"/></g>')
+    return clip(rect(0, 0, 200, 200, ROAD) + solid(30, PAINT, 9) + rect(186, 0, 14, 200, "#9A9DA1") + f'<g transform="translate(222 0) scale(-1 1)">{bike}</g>')  # faces left in the official picture
+
+
+def dk_kerb(broken):
+    """T 61 and T 62: a yellow line on the edge of the road, beside the kerb on your side."""
+    line = dashes(168, YELLOW, 16, 20, 8, first=8) if broken else solid(168, YELLOW, 8)
+    return clip(rect(0, 0, 200, 200, ROAD) + rect(172, 0, 28, 200, "#D4D6D8") + line + dashes(64, PAINT, 24, 40, 6, first=14))
+
+
+def dk_red_flashes():
+    """Z 72,1: two red lights, both drawn lit as in the order."""
+    rays = "".join(f'<path d="{d}" stroke="#E5342B" stroke-width="6" stroke-linecap="round"/>' for x in (0, 100) for d in (f"M{50 + x} 46 V30", f"M{26 + x} 48 L{16 + x} 34", f"M{74 + x} 48 L{84 + x} 34"))
+    return "".join(rect(4 + x, 56, 92, 92, "#111111", 4) + f'<circle cx="{50 + x}" cy="102" r="36" fill="{LIGHT["r"][0]}"/>' for x in (0, 100)) + rays
+
+
+def dk_bus_signal():
+    """X 19: S, a level bar and an upright bar."""
+    out = rect(64, 1, 72, 198, "#8D9196", 5) + "".join(f'<circle cx="100" cy="{y}" r="28" fill="#111111"/>' for y in (36, 100, 164))
+    return out + '<text x="100" y="53" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="48" text-anchor="middle" fill="#FFFFFF">S</text>' + rect(80, 96, 40, 8, "#FFFFFF") + rect(96, 144, 8, 40, "#FFFFFF")
 
 
 if __name__ == "__main__":

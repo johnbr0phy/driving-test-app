@@ -92,27 +92,27 @@ T = {
         "Frakørselstavlen ved 1.500 m viser frakørslens nummer og navn og som regel den næste frakørsel og afstanden til den.",
     ),
     "DKTEO-MWY-019": (
-        "En vognbane er mærket BUS og afgrænset af en ubrudt kantlinje. Hvem må bruge den?",
+        "En vognbane er afmærket sådan. Hvem må bruge den?",
         "Alle biler i myldretiden", "Alle køretøjer, når den er tom", "Kun busser i rutekørsel", "Lastbiler og varebiler",
         "Ordet BUS i en vognbane, der er afgrænset af en ubrudt kantlinje eller en dobbelt ubrudt linje, betyder, at kun busser i rutekørsel må bruge den, medmindre andre symboler tillader andre.",
     ),
     "DKTEO-MWY-020": (
-        "En vognbane har et cykelsymbol og en ubrudt kantlinje. Hvad er den?",
+        "Denne bane ligger ved siden af din bag en ubrudt kantlinje. Hvad er den?",
         "En parkeringsbane", "En busbane", "En overhalingsbane", "En cykelsti",
         "Et cykelsymbol i en vognbane, der er afgrænset af en ubrudt kantlinje, afmærker den som cykelsti for cyklister og små knallerter.",
     ),
     "DKTEO-MWY-021": (
-        "En ubrudt gul linje er malet langs kantstenen på en gade i København. Hvad af dette er tilladt der?",
+        "En gade i København har denne linje langs kantstenen. Hvad af dette er tilladt der?",
         "Kun tvungen standsning i trafikken", "Parkering i op til en time", "Kort af- og pålæsning af varer", "Hurtigt at sætte en passager af her",
         "En ubrudt gul linje på kantstenen betyder standsning forbudt, undtagen når trafikken tvinger dig til at standse. En afbrudt gul linje betyder parkering forbudt.",
     ),
     "DKTEO-MWY-022": (
-        "Du standser i 2 minutter ved en afbrudt gul linje på kantstenen for at sætte en ven af. Er det tilladt i Danmark?",
+        "Du standser i 2 minutter ved denne linje på kantstenen for at sætte en ven af. Er det tilladt i Danmark?",
         "Nej, al standsning er forbudt her", "Ja, kort standsning er tilladt", "Kun med havariblink tændt", "Kun for taxier og busser",
         "En afbrudt gul linje på kantstenen eller i vejkanten betyder parkering forbudt, så en standsning under 3 minutter eller for at lade personer stige ind eller ud er tilladt. En ubrudt gul linje forbyder al standsning.",
     ),
     "DKTEO-MWY-023": (
-        "Ved vejen står en rund tavle: blå indeni, rød kant og en enkelt rød skråstreg. Hvad betyder den?",
+        "Du vil stille din bil ved denne tavle. Hvad betyder den?",
         "Standsning forbudt", "Indkørsel forbudt", "Parkering forbudt", "Ophør af forbud",
         "En enkelt rød skråstreg betyder parkering forbudt i den side af vejen; et rødt kryds betyder standsning forbudt.",
     ),
@@ -187,12 +187,12 @@ T = {
         "Ved møde på smalle, helt mørke veje skal du sænke farten til højst 40 km/h, så du kan standse for noget, der er skjult uden for nærlysets rækkevidde.",
     ),
     "DKTEO-MWY-038": (
-        "I en tunnel lyser et rødt kryds over din vognbane. Hvad skal du gøre?",
+        "I en tunnel lyser dette signal over din vognbane. Hvad skal du gøre?",
         "Sænke farten til 50 km/h", "Forlade vognbanen straks", "Standse i vognbanen og vente", "Blive i vognbanen og køre videre",
         "Et rødt kryds betyder, at vognbanen straks skal forlades. En gul blinkende pil betyder, at du snart skal flytte til den viste vognbane; en grøn pil betyder, at vognbanen er åben.",
     ),
     "DKTEO-MWY-039": (
-        "I en tunnel viser der sig et rødt kryds over alle vognbaner. Hvad betyder det?",
+        "I en tunnel viser dette signal sig over alle vognbaner. Hvad betyder det?",
         "Brug en hvilken som helst vognbane", "Speed op for at komme ud", "Kør ikke videre", "Kør videre med forsigtighed",
         "Et rødt kryds over alle vognbaner betyder, at du ikke må køre videre: stands, og følg anvisningerne.",
     ),
@@ -207,7 +207,7 @@ T = {
         "Brug tunnelens nødtelefon frem for en mobiltelefon, når du tilkalder hjælp. I mange tunneler tænder et rødt kryds automatisk over højre vognbane, når alarmskabet åbnes.",
     ),
     "DKTEO-MWY-042": (
-        "Et rødt lys blinker før en stoplinje (rødt blinksignal). Hvad skal du gøre?",
+        "Disse røde lys blinker før en stoplinje. Hvad skal du gøre?",
         "Køre videre med ekstra forsigtighed", "Standse før linjen", "Sænke farten til 30 km/h", "Dytte og køre",
         "Et rødt blinksignal betyder, at du skal standse før stoplinjen eller i sikker afstand før signalet, for eksempel ved en jernbaneoverkørsel eller en tunnel.",
     ),
@@ -222,7 +222,7 @@ T = {
         "Undertavlen viser, at den krydsende vej har en letbane med tog i begge retninger. Hold tilbage, og se til begge sider.",
     ),
     "DKTEO-MWY-045": (
-        "Et signal viser en hvid streg i stedet for farvede lys. Hvem gælder det for?",
+        "Dette signal viser hvide symboler i stedet for farvede lys. Hvem gælder det for?",
         "Busser, letbane og visse biler", "Alle biler og varebiler", "Kun fodgængere", "Cyklister og førere af små knallerter",
         "Det hvide signal for busser og letbane gælder for busser i rutekørsel, letbanetog og nulemissionsbiler. Andre førere følger de almindelige signaler.",
     ),

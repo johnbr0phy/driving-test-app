@@ -18,7 +18,7 @@ T = {
         "Kielto- ja rajoitusmerkit ovat pyöreitä, ja niissä on punainen reunus. Suomessa useimmissa on keltainen pohja, myös nopeusrajoitusmerkeissä.",
     ),
     "FITHE-SGN-003": (
-        "Oulussa kadun päässä on pyöreä sininen merkki, jossa on oikealle kaartuva valkoinen nuoli. Mihin suuntaan saat ajaa?",
+        "Oulussa kadun päässä on tämä merkki. Mihin suuntaan saat ajaa?",
         "Vain vasemmalle",
         "Suoraan tai oikealle",
         "Vain oikealle",
@@ -34,7 +34,7 @@ T = {
         "Varoitus-, etuajo-oikeus- ja kieltomerkkien alla olevissa lisäkilvissä on keltainen pohja, punainen reunus ja yleensä musta teksti tai tunnus.",
     ),
     "FITHE-SGN-005": (
-        "Keltaisessa kolmiossa on hirvi. Milloin hirven kohtaamisen vaara on suurin?",
+        "Ohitat tämän merkin. Milloin eläimen kohtaamisen vaara on suurin?",
         "Hämärässä ja pimeällä",
         "Keskipäivällä keskikesällä",
         "Vain sydäntalvella",
@@ -42,7 +42,7 @@ T = {
         "Hirvi- ja peuravaroitusmerkit osoittavat tieosuudet, joilla hirvieläimet ylittävät tietä usein. Vaara on suurin illan ja aamun hämärässä ja pimeällä, erityisesti syksyllä.",
     ),
     "FITHE-SGN-006": (
-        "Varoitusmerkissä on poro. Mitä sinun pitää odottaa?",
+        "Lapissa näet tämän merkin. Mitä sinun pitää odottaa?",
         "Porotilan liittymää",
         "Poroja tiellä",
         "Eläintarhaa edessä",
@@ -50,7 +50,7 @@ T = {
         "Porot liikkuvat vapaasti pohjoisen poronhoitoalueella ja voivat seisoa tiellä. Hidasta ja ole valmis pysähtymään.",
     ),
     "FITHE-SGN-007": (
-        "Merkissä on keltainen, valkoreunainen neliö kärjellään ja sen poikki vino palkki. Mitä se tarkoittaa?",
+        "Tiesi on ollut etuajo-oikeutettu tähän merkkiin asti. Mitä merkki tarkoittaa?",
         "Etuajo-oikeutettu tie alkaa",
         "Väistämisvelvollisuus edessä",
         "Etuajo-oikeutettu tie päättyy",
@@ -58,7 +58,7 @@ T = {
         "Keltainen neliö osoittaa etuajo-oikeutetun tien, ja sama merkki poikkipalkilla osoittaa sen päättymisen, minkä jälkeen noudatetaan taas tavallisia sääntöjä.",
     ),
     "FITHE-SGN-008": (
-        "Risteyksessä sinun puolellasi on kärki alaspäin osoittava, punareunainen kolmio. Mitä sinun on tehtävä?",
+        "Risteyksessä sinun puolellasi on tämä merkki. Mitä sinun on tehtävä?",
         "Pysähdyttävä joka tapauksessa",
         "Mentävä ensin, koska sinulla on etuajo-oikeus",
         "Väistettävä vain oikealta tulevia",
@@ -66,7 +66,7 @@ T = {
         "Tämä on väistämisvelvollisuutta osoittava merkki eli kärkikolmio. Sinun on annettava risteävän tien liikenteen mennä ensin ja tarvittaessa pysähdyttävä.",
     ),
     "FITHE-SGN-009": (
-        "Risteyksessä on punainen kahdeksankulmio, jossa lukee STOP, mutta risteävä tie näyttää tyhjältä. Mitä sinun on tehtävä?",
+        "Risteyksessä on tämä merkki, mutta risteävä tie näyttää tyhjältä. Mitä sinun on tehtävä?",
         "Pysähdyttävä ensin kokonaan",
         "Hidastettava ja jatkettava rullaten",
         "Pysähdyttävä vain, jos liikennettä tulee",
@@ -82,7 +82,7 @@ T = {
         "Väistämisvelvollisuus kohdattaessa -merkki on pyöreä, punareunainen ja siinä on kaksi vastakkaista nuolta. Vastaan tulevat kuljettajat näkevät sinisen neliön, joka antaa heille etuajo-oikeuden.",
     ),
     "FITHE-SGN-011": (
-        "Ennen kapeaa siltaa näet sinisen neliön muotoisen merkin, jossa oma valkoinen nuolesi on punaista suurempi. Vastaan tuleva auto on vielä kaukana. Mitä teet?",
+        "Ennen kapeaa siltaa näet tämän merkin. Vastaan tuleva auto on vielä kaukana. Mitä teet?",
         "Odotat, että se ajaa yli",
         "Väläytät sille pysähtymisen merkiksi",
         "Ajat yli, koska sinulla on etuajo-oikeus",
@@ -90,7 +90,7 @@ T = {
         "Tämä merkki antaa sinulle etuajo-oikeuden vastaantulijoihin nähden kapealla tieosuudella. Vastaantulijoilla on vastakkainen merkki, ja heidän on odotettava.",
     ),
     "FITHE-SGN-012": (
-        "Keltaisessa varoituskolmiossa on vain musta huutomerkki, ja sen alla on lisäkilpi. Mistä se varoittaa?",
+        "Tämän varoitusmerkin alla on lisäkilpi. Mistä merkki varoittaa?",
         "Kaikkien rajoitusten päättymisestä",
         "Vain poliisin tarkastuspisteestä",
         "Yksisuuntaisesta kadusta edessä",
@@ -98,7 +98,7 @@ T = {
         "Huutomerkki tarkoittaa muuta vaaraa, jolle ei ole omaa merkkiä. Alla oleva keltainen, punareunainen lisäkilpi kertoo yleensä, mikä se on, esimerkiksi lossiranta tai routavaurio.",
     ),
     "FITHE-SGN-013": (
-        "Pyöreässä, punareunaisessa merkissä on luku 60. Mitä se tarkoittaa?",
+        "Ohitat tämän pyöreän merkin. Mitä se tarkoittaa?",
         "Suurin sallittu nopeus 60 km/h",
         "Vähimmäisnopeus 60 km/h",
         "Suositeltu nopeus 60 km/h",
@@ -106,7 +106,7 @@ T = {
         "Kieltomerkin ympyrässä oleva luku on nopeusrajoitus. Se on voimassa seuraavaan risteykseen tai merkkiin, joka päättää tai muuttaa sen.",
     ),
     "FITHE-SGN-014": (
-        "Suorakaiteen muotoisessa merkissä on ympyrässä nopeusrajoitus ja sana alue. Mitä se tarkoittaa?",
+        "Ajat asuinalueelle ja ohitat tämän neliön muotoisen merkin. Mitä se tarkoittaa?",
         "Vain seuraavaa katua",
         "Rajoitus koskee koko aluetta",
         "Vain koulujen aukioloaikoina",
@@ -114,7 +114,7 @@ T = {
         "Nopeusrajoitusalue-merkki asettaa rajoituksen alueen kaikille teille, kunnes merkki osoittaa alueen päättyvän.",
     ),
     "FITHE-SGN-015": (
-        "Kaupungin laidalla olevassa merkissä on rakennusten siluetti. Mitä se osoittaa?",
+        "Kaupungin laidalla ohitat tämän merkin. Mitä se osoittaa?",
         "Asuinalueen sisäänajoa",
         "Keskustan pysäköintialuetta",
         "Taajaman alkamista",
@@ -122,7 +122,7 @@ T = {
         "Tämä merkki osoittaa taajaman alkamisen. Jollei merkillä osoiteta muuta, nopeusrajoitus taajamassa on 50 km/h.",
     ),
     "FITHE-SGN-016": (
-        "Sinisessä merkissä on talo, leikkivä lapsi ja auto. Mitä se osoittaa?",
+        "Mitä tämä sininen merkki osoittaa?",
         "Leikkipaikan pysäköintialuetta",
         "Koulualuetta",
         "Lomakylää",
@@ -130,7 +130,7 @@ T = {
         "Pihakadulla jalankulkijat saavat käyttää koko katua, ja kuljettajat antavat heille esteettömän kulun ja ajavat enintään 20 km/h.",
     ),
     "FITHE-SGN-017": (
-        "Sinisessä merkissä on pelkästään kävelijöitä. Mitä saat tehdä siellä autolla?",
+        "Tämä merkki on kadun alussa. Mitä saat tehdä siellä autolla?",
         "Ajaa kiinteistölle, jolle ei muuta reittiä",
         "Ajaa sen läpi kävelyvauhtia milloin vain",
         "Pysäköidä sinne enintään tunniksi",
@@ -138,7 +138,7 @@ T = {
         "Kävelykadulla moottoriajoneuvolla saa ajaa vain kiinteistölle, jolle ei ole muuta pääsyä, tai huoltoajoa varten, jos merkki sen sallii, enintään 20 km/h.",
     ),
     "FITHE-SGN-018": (
-        "Espoossa koulun lähellä tien vieressä on sininen neliön muotoinen merkki, jossa on valkoinen kolmio ja kävelijä. Miten sinun pitää lähestyä?",
+        "Espoossa koulun lähellä tien vieressä on tämä merkki. Miten sinun pitää lähestyä?",
         "Samalla nopeudella kuin ennenkin",
         "Valmiina pysähtymään kävelijöille",
         "Äänimerkkiä käyttäen",
@@ -146,7 +146,7 @@ T = {
         "Tämä merkki osoittaa suojatien. Lähesty sellaisella nopeudella, että voit pysähtyä suojatiellä olevan tai sille astumassa olevan vuoksi.",
     ),
     "FITHE-SGN-019": (
-        "Pysähdyt pysäköintikieltomerkin kohdalle, punaisen ympyrän, jossa on yksi vino viiva. Mitä saat tehdä siinä?",
+        "Pysähdyt tämän merkin kohdalle. Mitä saat tehdä siinä?",
         "Jättää auton kymmeneksi minuutiksi",
         "Pysäköidä, jos käytät varoitusvilkkuja",
         "Antaa matkustajan nousta pois",
@@ -154,7 +154,7 @@ T = {
         "Yksi vino viiva tarkoittaa pysäköintikieltoa, kaksi ristikkäistä viivaa pysähtymiskieltoa. Lyhyet pysähdykset matkustajien ottamiseksi tai jättämiseksi ovat sallittuja pysäköintikieltomerkin kohdalla.",
     ),
     "FITHE-SGN-020": (
-        "Pyöreässä, punareunaisessa merkissä on kaksi punaista viivaa X:n muotoisesti ristissä. Mitä se tarkoittaa?",
+        "Mitä tämä merkki, jossa on kaksi ristikkäistä viivaa, tarkoittaa?",
         "Pysäköinti kielletty",
         "Risteys edessä",
         "Tie suljettu",
@@ -162,7 +162,7 @@ T = {
         "Ristikkäiset viivat kieltävät pysäköinnin lisäksi myös pysähtymisen, paitsi kun liikenne tai hätätilanne pakottaa pysähtymään.",
     ),
     "FITHE-SGN-021": (
-        "Kadun alussa edessäsi on punainen ympyrä, jossa on valkoinen vaakapalkki. Mitä se tarkoittaa?",
+        "Kadun alussa edessäsi on tämä merkki. Mitä se tarkoittaa?",
         "Kielletty ajosuunta",
         "Yksisuuntainen katu tähän suuntaan",
         "Tie suljettu edempänä",
@@ -170,15 +170,15 @@ T = {
         "Tämä on kielletty ajosuunta -merkki, joka on yleensä yksisuuntaisen kadun ulosajopäässä. Älä aja sisään.",
     ),
     "FITHE-SGN-022": (
-        "Ostoskadulla olevan sinisen P-merkin alla on lisäkilpi, jossa on pysäköintikiekon kuva ja 2 h. Mitä se tarkoittaa?",
-        "Pysäköinti maksaa 2 euroa tunnilta",
-        "Enintään 2 h pysäköintikiekolla",
-        "Pysähtyminen vain 2 minuutiksi",
-        "Pysäköinti vasta kello 14 alkaen",
+        "Ostoskadulla näet tämän merkin ja lisäkilven. Mitä ne tarkoittavat?",
+        "Pysäköinti maksaa 30 euroa tunnilta",
+        "Enintään 30 min pysäköintikiekolla",
+        "Odota 30 min ennen pysäköintiä",
+        "Pysäköinti vain puolelta tunnilta",
         "P-merkki osoittaa pysäköintipaikan. Lisäkilpi, jossa on pysäköintikiekon tunnus ja aika, rajoittaa pysäköinnin keston, ja pysäköintikiekko on asetettava.",
     ),
     "FITHE-SGN-023": (
-        "Keltaisessa kolmiossa on auto, jonka renkaat jättävät kiemurtelevat jäljet. Mikä on vaara?",
+        "Näet tämän merkin mutkassa. Mikä on vaara?",
         "Autopesula",
         "Rallireitti",
         "Liukas ajorata",
@@ -186,7 +186,7 @@ T = {
         "Merkki varoittaa, että tienpinta voi olla liukas. Hidasta, vältä äkillisiä jarrutuksia ja ohjausliikkeitä ja kasvata turvaväliä.",
     ),
     "FITHE-SGN-024": (
-        "Ohitat sunnuntaina tietyöstä varoittavan merkin ja alemman nopeusrajoituksen, mutta kukaan ei ole töissä. Mikä on voimassa?",
+        "Ohitat sunnuntaina tämän merkin ja alemman nopeusrajoituksen, mutta kukaan ei ole töissä. Mikä on voimassa?",
         "Saat jättää ne tänään huomiotta",
         "Vain kuorma-autojen on hidastettava",
         "Vanha rajoitus on voimassa",
@@ -194,7 +194,7 @@ T = {
         "Työmaan tilapäiset merkit ja rajoitukset ovat sitovia niin kauan kuin ne ovat paikallaan, vaikka kukaan ei olisi töissä: tie voi olla epätasainen, kaventunut tai siinä voi olla irtosoraa. Noudata niitä ja mahdollisia keltaisia tiemerkintöjä.",
     ),
     "FITHE-SGN-025": (
-        "Maantiellä näet keltaisen kolmion, jossa on höyryveturi. Mitä on edessä?",
+        "Maantiellä näet tämän merkin. Mitä on edessä?",
         "Rautatien tasoristeys ilman puomeja",
         "Rautatien tasoristeys, jossa on puomit",
         "Rautatieasema edessä",
@@ -202,7 +202,7 @@ T = {
         "Veturi osoittaa tasoristeyksen ilman puomeja. Puomillisesta tasoristeyksestä varoitetaan merkillä, jossa on aidan kuva.",
     ),
     "FITHE-SGN-026": (
-        "Varoitusmerkissä on raitiovaunu. Mitä sinun pitää odottaa?",
+        "Helsingissä näet tämän merkin. Mitä sinun pitää odottaa?",
         "Raitiovaunuvarikon liittymää",
         "Raitiovaunuja tien yli tai tiellä",
         "Pelkkää raitiovaunupysäkkiä ilman kiskoja",
@@ -210,7 +210,7 @@ T = {
         "Merkki varoittaa raitiotiestä, joka ylittää tien tai kulkee sitä pitkin. Muista, että raitiovaunulla on yleensä etuajo-oikeus.",
     ),
     "FITHE-SGN-027": (
-        "Olet ohittamassa erotetulla ajoradalla, kun ohitat keltaisen kolmion, jossa on yksi nuoli ylös ja yksi alas. Mitä sinun pitää tehdä?",
+        "Olet ohittamassa erotetulla ajoradalla, kun ohitat tämän merkin. Mitä sinun pitää tehdä?",
         "Pysyä vasemmalla kaistalla",
         "Kiihdyttää ja jatkaa",
         "Palata ajoissa oikealle",
@@ -218,7 +218,7 @@ T = {
         "Merkki tarkoittaa kaksisuuntaista liikennettä: erotettu ajorata päättyy, ja vastaantuleva liikenne käyttää pian toista kaistaa. Vie ohitus loppuun tai keskeytä se ja palaa hyvissä ajoin oikealle.",
     ),
     "FITHE-SGN-028": (
-        "Varoituskolmiossa on pyöräilijä. Mitä sinun pitää tehdä?",
+        "Kaupungista lähtiessäsi ohitat tämän merkin. Mitä sinun pitää tehdä?",
         "Käyttää itse pyöräkaistaa",
         "Pysyä kaikkien pyöräilijöiden vasemmalla puolella",
         "Antaa äänimerkki",
@@ -226,7 +226,7 @@ T = {
         "Merkki varoittaa, että pyörätie ylittää tien tai liittyy siihen tai että tiellä on paljon pyöräilijöitä. Hidasta ja tarkkaile heitä.",
     ),
     "FITHE-SGN-029": (
-        "Keltainen kolmio varoittaa edessä olevasta liikenneympyrästä. Mitä sen tulokohdassa yleensä on?",
+        "Tämä merkki varoittaa edessä olevasta paikasta. Mitä sen tulokohdassa yleensä on?",
         "Kärkikolmio",
         "Pakollinen pysäyttäminen (STOP)",
         "Liikennevalot",
@@ -242,7 +242,7 @@ T = {
         "Muuttuvissa liikennemerkeissä tunnus voi olla vaalea mustalla pohjalla. Niillä on sama vaikutus kuin kiinteillä merkeillä.",
     ),
     "FITHE-SGN-031": (
-        "Merkki osoittaa pyöräkadun. Miten sinun pitää ajaa siellä?",
+        "Tämä merkki on kadun alussa. Miten sinun pitää ajaa siellä?",
         "Kuten millä tahansa muulla kadulla",
         "Autoilla vain yöllä",
         "Pyöräilyn vauhdissa, pyöräilijät ensin",
@@ -258,15 +258,15 @@ T = {
         "Vilkkuvat punaiset valot tasoristeyksessä tarkoittavat, että juna on tulossa. Pysähdy turvalliselle etäisyydelle äläkä ylitä ennen kuin ne sammuvat.",
     ),
     "FITHE-MRK-001": (
-        "Näet suomalaisen tien keskellä yhtenäisen keltaisen viivan. Mitä sen väri kertoo?",
-        "Se erottaa vastakkaiset ajosuunnat",
-        "Se osoittaa pyöräkaistan",
-        "Se osoittaa bussikaistan",
-        "Se osoittaa pysäköintialueen",
-        "Suomessa vastakkaisten ajosuuntien väliset viivat ovat keltaisia. Valkoiset viivat erottavat samaan suuntaan kulkevia kaistoja ja osoittavat reunoja.",
+        "Tietyön jäljiltä ajoradalla näkyy sekä keltaisia että valkoisia viivoja. Kumpia noudatat?",
+        "Keltaisia viivoja",
+        "Valkoisia viivoja",
+        "Lähempänä olevia",
+        "En kumpiakaan",
+        "Pysyvät viivat ovat Suomessa valkoisia. Tien suuntaiset keltaiset viivat ovat tilapäisiä, ja kun molempia on näkyvissä, noudatetaan keltaisia.",
     ),
     "FITHE-MRK-002": (
-        "Mitä tien keskellä oleva yhtenäinen viiva tarkoittaa?",
+        "Mitä tämä tien keskellä oleva viiva tarkoittaa?",
         "Ohita erityisen varovasti",
         "Älä ylitä äläkä aja sen päällä",
         "Bussikaista edessä",
@@ -282,7 +282,7 @@ T = {
         "Varoitusviivassa on pidemmät viivat ja lyhyemmät välit kuin tavallisessa keskiviivassa. Se kertoo, että edessä on sulkuviiva tai vaarallinen tieosuus.",
     ),
     "FITHE-MRK-004": (
-        "Sinun puolellasi on yhtenäinen viiva ja sen toisella puolella katkoviiva. Saatko ylittää?",
+        "Ajat oikealla puolella, ja tien keskikohta on merkitty näin. Saatko ylittää viivat?",
         "Kyllä, kummalta puolelta tahansa",
         "Kyllä, ohittaaksesi nopeasti",
         "Vain päivänvalossa",
@@ -298,7 +298,7 @@ T = {
         "STOP-merkin kohdalla on pysähdyttävä joka kerta pysäytysviivalle ja ylitettävä vasta, kun olet varmistanut, ettei junaa ole tulossa.",
     ),
     "FITHE-MRK-006": (
-        "Kaistasi poikki oleva valkoisten kolmioiden rivi osoittaa väistämisviivan. Jos sinun on pysähdyttävä, mihin pysähdyt?",
+        "Tämä kolmioiden rivi osoittaa väistämisviivan. Jos sinun on pysähdyttävä, mihin pysähdyt?",
         "Kolmioiden päälle",
         "Juuri ennen kolmioita",
         "Kolmioiden jälkeen",
@@ -314,7 +314,7 @@ T = {
         "Kun olet nuolin merkityllä kaistalla, sinun on noudatettava nuolia. Valitse oikea kaista hyvissä ajoin; jos valitsit väärin, aja nuolen mukaan ja etsi uusi reitti.",
     ),
     "FITHE-MRK-008": (
-        "Sekä punainen että keltainen valo palavat yhtä aikaa. Mitä tapahtuu seuraavaksi?",
+        "Liikennevalo näyttää tältä. Mitä tapahtuu seuraavaksi?",
         "Pian syttyy punainen",
         "Valot ovat epäkunnossa",
         "Vain raitiovaunut saavat mennä",

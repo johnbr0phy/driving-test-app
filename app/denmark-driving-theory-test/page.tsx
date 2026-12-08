@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "Are these the real test questions?",
-    a: "No. Every question is original, written by Tigertest from Færdselsstyrelsen's category B teaching plan, so it tests the same rules without copying any official question. The real test shows a picture with each question and can have more than one correct answer; Tigertest uses text questions with one answer and describes signs in words, so look at the real signs too. It is free practice, not affiliated with Færdselsstyrelsen, and it does not book or replace your test.",
+    a: "No. Every question is original, written by Tigertest from Færdselsstyrelsen's category B teaching plan, so it tests the same rules without copying any official question. The real test shows a picture with each question and can have more than one correct answer; Tigertest's questions have one answer, and most sign and road marking questions show a picture, while traffic situations are described in words. It is free practice, not affiliated with Færdselsstyrelsen, and it does not book or replace your test.",
   },
 ];
 
@@ -175,7 +175,7 @@ export default function DenmarkDrivingTheoryLandingPage() {
                 Weighted Like the Digital Teoriprøve
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Færdselsstyrelsen draws the questions at random from the category B teaching plan and publishes how the digital test is weighted: about 72% on manoeuvres on the road, 8% on the car and its equipment, and the rest on road user behaviour, road conditions, basic rules and special risks. Tigertest&apos;s mock tests follow the same split, in km/h and metres, for right-hand traffic. The real test shows a picture with every question and some have more than one correct answer; here each question is text with one answer, and signs are described in words.
+                Færdselsstyrelsen draws the questions at random from the category B teaching plan and publishes how the digital test is weighted: about 72% on manoeuvres on the road, 8% on the car and its equipment, and the rest on road user behaviour, road conditions, basic rules and special risks. Tigertest&apos;s mock tests follow the same split, in km/h and metres, for right-hand traffic. The real test shows a picture with every question and some have more than one correct answer; here each question has one answer, most sign and road marking questions show a picture, and traffic situations are described in words.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

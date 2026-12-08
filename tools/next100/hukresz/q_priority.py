@@ -60,7 +60,7 @@ Q = [
 ("You are entering a roundabout. Must you indicate?",
  "No, but indicate when leaving", ["Yes, always indicate left first", "Yes, always indicate to the right", "No, and not when leaving either"],
  "The KRESZ does not require a signal when turning onto a roundabout, but you must indicate in good time when you leave it."),
-("At the entrance to a roundabout there is a Give way sign. You must give way to:",
+("At the entrance to a roundabout you see this sign. You must give way to:",
  "Vehicles already on the roundabout", ["Vehicles entering from your right side", "Only buses and lorries", "No one, if you are faster"],
  "Hungarian roundabouts usually carry a Give way sign at every entry, so traffic already going round has priority over traffic entering. Without one, the general priority rules would apply."),
 ("A tram line crosses a roundabout. When a tram crosses, vehicles on the roundabout must:",

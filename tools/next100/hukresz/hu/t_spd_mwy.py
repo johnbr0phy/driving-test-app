@@ -2,7 +2,7 @@
 # id: (question, optionA, optionB, optionC, optionD, explanation). Option order and key as in English.
 T = {
     "HUKRZ-SPD-001": (
-        "Elhalad a lakott terület kezdetét jelző tábla mellett. Ha más tábla nincs, mekkora a megengedett legnagyobb sebesség személygépkocsival?",
+        "Elhalad e tábla mellett. Ha más tábla nincs, mekkora a megengedett legnagyobb sebesség személygépkocsival?",
         "50 km/h", "40 km/h", "60 km/h", "70 km/h",
         "A KRESZ szerint személygépkocsival, motorkerékpárral és 3500 kg-ot meg nem haladó járművel lakott területen 50 km/h a legnagyobb sebesség.",
     ),
@@ -187,7 +187,7 @@ T = {
         "Meg kell állni, amíg a sorompó mozog, vagy nincs teljesen nyitott helyzetben, még akkor is, ha a vonat elhaladt.",
     ),
     "HUKRZ-MWY-012": (
-        "Egy vasúti átjáró előtt három, majd két, majd egy piros csíkos oszlop mellett halad el. Mit mutatnak?",
+        "Egy vasúti átjáró előtt ezeket az oszlopokat látja. Mit mutatnak?",
         "Hány vágány van", "A sebességkorlátozást tízesekben", "Hány vonat várható", "Milyen közel van az átjáró",
         "Az előjelző oszlopok a veszélyt jelző tábla és az átjáró közötti távolságot három egyenlő részre osztják. Nem minden átjáró előtt helyezik el őket.",
     ),

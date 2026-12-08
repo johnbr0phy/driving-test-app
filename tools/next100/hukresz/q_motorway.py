@@ -33,7 +33,7 @@ Q = [
 ("The train has gone and the barrier arms are lifting, but they are not upright yet. You:",
  "Wait until they are fully open", ["Drive under them carefully now", "Sound your horn and drive across", "Go if the lights are off"],
  "You must stop while a barrier is moving or not in its fully open position, even if the train has passed."),
-("Before a level crossing you pass posts with three, then two, then one red stripe. They show:",
+("Before a level crossing you pass these posts. They show:",
  "How close the crossing is", ["How many tracks there are", "The speed limit in tens", "How many trains are due"],
  "The countdown markers split the distance between the warning sign and the crossing into three equal parts. They are not placed before every crossing."),
 ("Your car stalls on a level crossing and you cannot move it at once. You must:",

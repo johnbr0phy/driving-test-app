@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "Are these the real KRESZ exam questions?",
-    a: "No. Every question is original, written by Tigertest in English from the Hungarian Highway Code (the KRESZ, decree 1/1975) as in force in November 2026, so it tests the same rules without copying the official question bank. Signs are described in words, so look at pictures of the Hungarian signs too. Tigertest scores every question equally and sets 87% as the target, close to the real 65 of 75 points. It is free practice, not affiliated with the KAV or any Hungarian authority, and it does not book or replace your exam.",
+    a: "No. Every question is original, written by Tigertest in English from the Hungarian Highway Code (the KRESZ, decree 1/1975) as in force in November 2026, so it tests the same rules without copying the official question bank. Most sign questions show a picture of the Hungarian sign. Tigertest scores every question equally and sets 87% as the target, close to the real 65 of 75 points. It is free practice, not affiliated with the KAV or any Hungarian authority, and it does not book or replace your exam.",
   },
 ];
 
@@ -176,7 +176,7 @@ export default function HungaryKreszLandingPage() {
                 Built on the Hungarian Highway Code (KRESZ)
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Every rule comes from the KRESZ, the Hungarian Highway Code (decree 1/1975) as in force in November 2026, with Hungary&apos;s own details: the right-hand rule and trams from the left, zero alcohol, speed and overtaking bans that end at the next junction, the flashing white light at level crossings and daytime lights outside built-up areas. Signs and junction situations are described in words, so practise with pictures of the Hungarian signs as well. A new KRESZ has been drafted but was not in force when these questions were written.
+                Every rule comes from the KRESZ, the Hungarian Highway Code (decree 1/1975) as in force in November 2026, with Hungary&apos;s own details: the right-hand rule and trams from the left, zero alcohol, speed and overtaking bans that end at the next junction, the flashing white light at level crossings and daytime lights outside built-up areas. Most sign questions show a picture of the Hungarian sign, and junction situations are described in words. A new KRESZ has been drafted but was not in force when these questions were written.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

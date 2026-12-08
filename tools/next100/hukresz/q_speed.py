@@ -1,6 +1,6 @@
 CAT = "huSpeed"; SEG = "SPD"
 Q = [
-("You pass the sign that starts a built-up area. With no other sign, your car's limit is:",
+("You pass this sign. With no other sign, your car's limit is:",
  "50 km/h", ["40 km/h", "60 km/h", "70 km/h"],
  "The KRESZ limit for cars, motorcycles and vehicles up to 3,500 kg is 50 km/h in built-up areas."),
 ("Unless signs say otherwise, the limit for a car outside built-up areas, on roads other than motorways and expressways, is:",

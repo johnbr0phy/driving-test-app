@@ -11,7 +11,7 @@ const root = path.join(__dirname, '..');
 const banks = ['nocarb-questions', 'nocarb-questions_en', 'nomc-questions', 'norway-boating-licence-questions']
   .map((f) => JSON.parse(fs.readFileSync(path.join(root, 'data', `${f}.json`), 'utf8')));
 const questions = new Map(banks.flat().map((q) => [q.questionId, q]));
-const mapped = Object.entries(SIGN_BY_QUESTION_ID).filter(([, pic]) => pic.startsWith('no/'));
+const mapped = Object.entries(SIGN_BY_QUESTION_ID).filter(([id, pic]) => id.startsWith('NO') && pic.startsWith('no/'));
 
 test('every Norway picture has a question, a file and alt text', () => {
   assert.ok(mapped.length > 80, String(mapped.length));

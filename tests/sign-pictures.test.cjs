@@ -1,4 +1,4 @@
-// Hungary and Belgium stems say "this sign", so every mapped question needs its picture, its alt text
+// Hungary, Belgium, Malaysia and Philippines stems say "this sign", so every mapped question needs its picture, its alt text
 // and a real question behind it in every language, and no stem may point at a missing picture.
 require('tsx/cjs');
 const test = require('node:test');
@@ -12,6 +12,8 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data', `${f}.jso
 const groups = {
   'HUKRZ-': ['hungary-kresz-questions', 'hungary-kresz-questions_hu'].map(read),
   'BEDRV-': ['belgium-driving-questions', 'belgium-driving-questions_nl', 'belgium-driving-questions_fr'].map(read),
+  'MYKPP-': [read('malaysia-kpp-questions')],
+  'PHLTO-': [read('philippines-lto-questions')],
   'U-': [read('questions')],
 };
 
@@ -31,8 +33,8 @@ test('every picture has a question, a file and alt text', () => {
 });
 
 test('a stem that points at a picture has one', () => {
-  const points = /\bthis (\w+ )?(sign|cross|marking|arrow|triangle|line|signal|plate)\b|\bthese (signs|posts|two lines)\b|like this\b|\b(dit|deze) (\w+ )?(\w*bord|borden|kruis|markering|streep|twee strepen|signaal)\b|\b(ce|cette|ces) (signal|signaux|croix|marquage|ligne|deux lignes)\b|(^|\s)(ez a|ezt a|ehhez a|e|e kék) (\p{L}+ )?(tábl|háromszög)/iu;
-  const missing = [...groups['HUKRZ-'], ...groups['BEDRV-']].flat()
+  const points = /\bthis (\w+ )?(sign|cross|marking|arrow|triangle|line|signal|plate|light|traffic light|box)\b|\bthese (signs|posts|two lines)\b|like this\b|\b(dit|deze) (\w+ )?(\w*bord|borden|kruis|markering|streep|twee strepen|signaal)\b|\b(ce|cette|ces) (signal|signaux|croix|marquage|ligne|deux lignes)\b|(^|\s)(ez a|ezt a|ehhez a|e|e kék) (\p{L}+ )?(tábl|háromszög)/iu;
+  const missing = ['HUKRZ-', 'BEDRV-', 'MYKPP-', 'PHLTO-'].flatMap((p) => groups[p]).flat()
     .filter((q) => points.test(q.question) && !SIGN_BY_QUESTION_ID[q.questionId]).map((q) => `${q.questionId}: ${q.question}`);
   assert.deepEqual(missing, []);
 });

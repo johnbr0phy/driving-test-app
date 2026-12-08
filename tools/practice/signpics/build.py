@@ -1,4 +1,4 @@
-"""Build the Hungary, Belgium and extra US pictures into public/signs/.
+"""Build the Hungary, Belgium, Malaysia, Philippines and extra US pictures into public/signs/.
 
 Usage, from the repo root: python3 -I tools/practice/signpics/build.py
 
@@ -45,6 +45,7 @@ def art(name, x, y, w, h, tag="a"):
     body = re.sub(r"<foreignObject\b.*?</foreignObject>", "", body, flags=re.S)  # Adobe Illustrator private data
     body = re.sub(r"<i:(\w+)\b[^>]*?(/>|>.*?</i:\1>)", "", body, flags=re.S)
     body = re.sub(r'\s(?:i|x|a|graph):[\w-]+\s*=\s*"[^"]*"', "", body)
+    body = re.sub(r'\s(?:xmlns:\w+|requiredExtensions)\s*=\s*"http://ns\.adobe\.com[^"]*"', "", body)
     body = re.sub(r"<(/?)switch\b[^>]*>", r"<\1g>", body)
     body = re.sub(r"<(inkscape|sodipodi):([\w-]+)\b[^>]*?(/>|>.*?</\1:\2>)", "", body, flags=re.S)
     body = re.sub(r"<title\b.*?</title>|<desc\b.*?</desc>", "", body, flags=re.S)
@@ -56,6 +57,10 @@ def art(name, x, y, w, h, tag="a"):
     if name.startswith("Belgian"):  # the files use pure screen colours; these are read off the pictures of the code
         for a, b in (("rgb(255,0,0)", "#D40021"), ('"red"', '"#D40021"'), ("rgb(0,0,255)", "#0061A6"), ("rgb(255,129,0)", "#F7CB00")):
             body = body.replace(a, b)
+    if name.startswith("Malaysia"):
+        body = re.sub(r"#c8141e|#c0111e", "#E30613", body, flags=re.I).replace("#fad20a", "#FFE600")
+    if name.startswith("Philippines"):
+        body = re.sub(r"#c3192[67]", "#E30613", body, flags=re.I).replace("#cdff00", "#FFEF1A" if name.endswith("R6-10") else "#E6F72B")
     if name.startswith("Hungary"):  # nearer to the pictures of the decree
         body = re.sub(r"#da271d|#d9261c|#da251d", "#E30613", re.sub(r"#291770|#00008b|#000080|#0000ff|#00007f|darkblue|navy", "#0F6EB4", body, flags=re.I), flags=re.I)
     keep = " ".join(m for m in re.findall(r'(?:xmlns:xlink|style|fill|fill-rule|stroke|stroke-width|stroke-miterlimit)\s*=\s*"[^"]*"', head[0]))
@@ -217,7 +222,7 @@ def head(lit, flashing=False):
     out = rect(64, 1, 72, 198, "#111111", 12)
     for y, c in ((36, "r"), (100, "y"), (164, "g")):
         out += f'<circle cx="100" cy="{y}" r="28" fill="{LIGHT[c][0 if c in lit else 1]}" stroke="#D9DCE0" stroke-width="2.8"/>'
-        out += rays(100, y, 46, 62, "#E0A800") if flashing and c in lit else ""
+        out += rays(100, y, 46, 62, "#E5342B" if c == "r" else "#E0A800") if flashing and c in lit else ""
     return out
 
 
@@ -349,6 +354,198 @@ def hu_dead_end_bicycle():
     blue = "#0F6EB4"
     return (rect(2, 2, 196, 196, "#FFFFFF", 4) + rect(6, 6, 188, 188, blue, 2) + rect(91, 110, 18, 84, "#FFFFFF") + rect(97, 6, 6, 16, "#FFFFFF") + rect(97, 64, 6, 24, "#FFFFFF")
             + rect(63, 83, 74, 28, "#FFFFFF") + rect(65, 85, 70, 24, "#E30613") + bike)
+
+
+# ---------- Malaysia (traffic on the left) and the Philippines ----------
+
+NARROW = {".": 278, "I": 278, " ": 278, "J": 556, "L": 611, "T": 611, "M": 833, "B": 722, "E": 667, "P": 667, "S": 667, "V": 667, "Y": 667, "G": 778, "O": 778, "m": 889, "k": 556, "/": 278, "j": 278}
+
+
+def words(x, y, size, width, value, colour="#111111", weight=700):
+    """Narrow sign lettering: Arial Bold squeezed to the width, so it fits whatever font the phone has."""
+    natural = sum(NARROW.get(c, 722 if c.isupper() else 556) for c in value) * size / 1000
+    return (f'<text transform="translate({x:g} {y:g}) scale({width / natural:.3f} 1)" font-family="Arial, Helvetica, sans-serif" font-weight="{weight}" text-anchor="middle" '
+            f'font-size="{size:g}" fill="{colour}">{value}</text>')
+
+
+def white_double():
+    return road(solid(93, PAINT, 7) + solid(107, PAINT, 7))
+
+
+def my_ring(inner, slash=False):
+    """Round sign of 2A/85: the red ring and the red bar are each a tenth of the width. The public art has a ring of a sixth."""
+    bar = '<path d="M38 38 L162 162" stroke="#E30613" stroke-width="19"/>' if slash else ""
+    return f'<circle cx="100" cy="100" r="98" fill="#E30613"/><circle cx="100" cy="100" r="78.5" fill="#FFFFFF"/>{inner}{bar}'
+
+
+def measured(cx, cy, half, shape, size=98):
+    """A shape in the pixels of an enlarged official cell, moved so that the sign's centre is at 100, 100."""
+    k = size / half
+    return f'<g transform="translate(100 100) scale({k:.4f}) translate({-cx} {-cy})" fill="#111111">{shape}</g>'
+
+
+def my_no_right_turn():
+    return my_ring(measured(280, 376, 191, '<path d="M224 483 L248 461 L271 483 V368 H372 L395 345 L372 321 H262 Q224 321 224 358 Z"/>'), True)
+
+
+def my_no_u_turn():
+    return my_ring(measured(835, 362, 191, '<path d="M774 467 L797 446 L820 467 V340 A15.5 15.5 0 0 1 851 340 V445 L873 467 L896 445 V340 A61 61 0 0 0 774 340 Z"/>'), True)
+
+
+def my_no_horn():
+    return my_ring(measured(1398, 347, 191, '<path d="M1267 313 Q1258 347 1267 382 L1360 373 V321 Z M1436 330 L1484 337 V357 L1436 364 Z"/><circle cx="1398" cy="347" r="47"/><circle cx="1507" cy="347" r="27"/>'), True)
+
+
+def my_no_overtaking():
+    car = '<path fill-rule="evenodd" d="M0 36 V20 L8 14 L14 2 Q15 0 18 0 H47 Q50 0 51 2 L57 14 L65 20 V36 H60 V44 H50 V36 H15 V44 H5 V36 Z M17 4 H48 L52 13 H13 Z"/>'
+    face = my_ring(measured(1966, 293, 153, f'<g transform="translate(1875 271)">{car}</g><g transform="translate(1992 271)">{car}</g>'), True)
+    return my_plate(face, ("DILARANG", 92), ("MEMOTONG", 108))
+
+
+def my_limit(number):
+    return my_ring(words(100, 135, 100, 84, number, weight=400))
+
+
+def my_weight():
+    return my_ring(words(87, 137, 100, 42, "8", weight=400) + words(120, 100.5, 50, 23, "T", weight=400))
+
+
+def my_height():
+    tri = '<path d="M813 938 H878 L846 999 Z M813 1252 H878 L846 1190 Z"/>'
+    return my_ring(measured(846, 1095, 191, tri) + words(89, 136, 100, 42, "3", weight=400) + words(126, 136, 50, 30, ".5", weight=400) + words(152, 136, 44, 21, "m", weight=400))
+
+
+def my_bend_right():
+    return my_diamond(measured(1958, 1090, 212, '<path d="M1915 1220 L1937 1200 L1960 1220 V1105 A52 52 0 0 1 2012 1053 H2049 L2072 1030 L2049 1008 H2012 A97 97 0 0 0 1915 1105 Z"/>'))
+
+
+def my_limit_ends():
+    """RP 9a (ii): the limit with the plate TAMAT."""
+    return (f'<svg x="28" y="0" width="144" height="144" viewBox="0 0 200 200">{my_limit("60")}</svg>' + rect(34, 149, 132, 48, "#111111", 8) + rect(39, 154, 122, 38, "#FFFFFF", 4) + words(100, 184, 30, 84, "TAMAT"))
+
+
+DIAMOND = "#FFE600"
+
+
+def my_diamond(inner):
+    """Warning diamond with rounded corners, as in 2A/85."""
+    box = lambda side, rx, fill: f'<rect x="{100 - side / 2:g}" y="{100 - side / 2:g}" width="{side:g}" height="{side:g}" rx="{rx}" fill="{fill}" transform="rotate(45 100 100)"/>'
+    return (box(143, 13, DIAMOND) + box(137, 11, "#111111") + box(124, 7, DIAMOND)
+            + '<clipPath id="d"><rect x="39" y="39" width="122" height="122" rx="6" transform="rotate(45 100 100)"/></clipPath>' + f'<g clip-path="url(#d)">{inner}</g>')
+
+
+def my_warning(name, extra="", drop=""):
+    """The symbol of an art file in that frame. drop removes parts that differ from the standard."""
+    inner = one(name)
+    return my_diamond((re.sub(drop, "", inner, flags=re.S) if drop else inner) + extra)
+
+
+def dash_line(y, half, gap):
+    """The broken crossing lines beside the figures of WD 14 and WD 15."""
+    return "".join(rect(100 + s * x - (w if s < 0 else 0), y, w, 4, "#111111") for s in (1, -1) for x, w in ((gap, 13), (gap + 18, 13)) if x + w <= half)
+
+
+def my_walker():
+    """WD 14: the same walking figure as the Philippine sign W6-1, between broken crossing lines."""
+    text = open(os.path.join(HERE, "art", "Philippines_road_sign_W6-1.svg"), encoding="utf-8").read()
+    figure = "".join(m for m in re.findall(r"<path\b[^>]*/>", text, re.S) if 'id="path3069"' in m or 'id="path3071"' in m)
+    return my_diamond(f'<g transform="translate(195 -8) scale(-.325 .325)"><g transform="matrix(1.25,0,0,-1.25,680.85465,599.64899)">{figure}</g></g>' + dash_line(112, 66, 30) + dash_line(154, 20, 4))
+
+
+def my_cow():
+    """WD 30a faces right, the art file left."""
+    return my_diamond(f'<g transform="translate(200 0) scale(-1 1)">{one("Malaysia_road_sign_WD30")}</g>')
+
+
+def my_rocks():
+    rocks = "".join(poly(q, "#111111") for q in ([(106, 80), (115, 77), (121, 84), (116, 92), (108, 90)], [(113, 104), (124, 102), (128, 110), (120, 117), (112, 113)], [(122, 126), (131, 123), (137, 131), (130, 139), (121, 136)]))
+    return my_warning("Malaysia_road_sign_WD29a", rocks, r"<circle\b[^>]*/>")
+
+
+def my_lights():
+    """WD 22: an arrow up above the three lights."""
+    lights = "".join(f'<circle cx="100" cy="{y}" r="9" fill="{c}"/>' for y, c in ((96, "#E30613"), (120, "#FFC91A"), (144, "#1FA35B")))
+    return my_diamond(poly([(100, 30), (119, 55), (107, 55), (107, 78), (93, 78), (93, 55), (81, 55)], "#111111") + rect(86, 82, 28, 76, "#111111", 2) + lights)
+
+
+def my_slope():
+    return my_diamond(poly([(44, 92), (156, 110), (44, 110)], "#111111") + words(118, 90, 22, 34, "10%"))
+
+
+def my_awas():
+    red = "#E30613"
+    return rect(4, 48, 192, 104, red, 10) + '<rect x="10" y="54" width="180" height="92" rx="6" fill="none" stroke="#FFFFFF" stroke-width="4"/>' + words(100, 124, 66, 138, "AWAS", "#FFFFFF")
+
+
+def my_keep_left():
+    return f'<circle cx="100" cy="100" r="98" fill="#0B4DA2"/><g transform="translate(100 100) rotate(225)">' + poly([(0, -72), (33, -30), (12, -30), (12, 68), (-12, 68), (-12, -30), (-33, -30)], "#FFFFFF") + "</g>"
+
+
+def my_chevron():
+    return rect(20, 8, 160, 184, "#111111", 12) + rect(29, 17, 142, 166, DIAMOND, 6) + poly([(32, 20), (92, 20), (166, 100), (92, 180), (32, 180), (102, 100)], "#111111")
+
+
+def my_plate(name, *lines):
+    """A sign face (drawn, or the give-way triangle when empty) with its white word plate, as in the colour sheets of 2A/85."""
+    high = 20 + 25 * len(lines)
+    top = 198 - high
+    size = 21 if len(lines) > 1 else 26
+    face = f'<svg x="{100 - (top - 4) / 2:g}" y="0" width="{top - 4}" height="{top - 4}" viewBox="0 0 200 200">{name}</svg>' if name else (f'<polygon points="32,12 168,12 100,{top - 16}" fill="#E30613" stroke="#E30613" stroke-width="16" stroke-linejoin="round"/>' + poly([(54, 22), (146, 22), (100, 92)], "#FFFFFF"))
+    return (face + rect(26, top, 148, high, "#111111", 8) + rect(31, top + 5, 138, high - 10, "#FFFFFF", 4)
+            + "".join(words(100, top + 30 + 24 * i, size, w, t) for i, (t, w) in enumerate(lines)))
+
+
+def my_slow_down():
+    """WD 45a."""
+    yellow = "#FFE600"
+    return (rect(14, 14, 172, 172, "#111111", 12) + rect(21, 21, 158, 158, yellow, 7) + rect(21, 122, 158, 6, "#111111")
+            + words(100, 64, 36, 138, "KURANGKAN") + words(100, 106, 36, 62, "LAJU") + words(100, 165, 34, 104, "40 km/j"))
+
+
+def my_side_road(marks):
+    """The side road of figure 12 of 2D/85: two lanes towards the main road on the left half, the right half for traffic leaving it."""
+    return clip(rect(0, 0, 200, 200, GRASS) + rect(0, 0, 200, 58, ROAD) + f'<path d="M0 58 Q36 58 36 92 V200 H164 V92 Q164 58 200 58 Z" fill="{ROAD}"/>'
+                + marks)
+
+
+def my_stop_line():
+    return my_side_road(rect(36, 88, 67, 9, PAINT) + rect(98, 88, 5, 112, PAINT) + dashes(68, PAINT, 22, 18, 5, 112, 200, 0))
+
+
+def my_give_way_line():
+    tri = '<path d="M46 98 H60 L53 136 Z" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>'
+    return my_side_road("".join(rect(x, 76, 9, 8, PAINT) for x in (34, 52, 70, 88)) + rect(98, 76, 5, 124, PAINT) + dashes(74, PAINT, 22, 18, 5, 100, 200, 0) + tri)
+
+
+def my_arrow_left():
+    """Figure 19 of 2D/85, the arrow for a left turn."""
+    pts = lambda *q: " ".join(f"{(x - 1053) * .92 + 36:.1f} {(y - 1132) * .92 + 34:.1f}" for x, y in q)
+    d = (f"M{pts((1053, 1170))} L{pts((1112, 1132))} L{pts((1107, 1174))} Q{pts((1182, 1192), (1193, 1272))} L{pts((1170, 1272))} Q{pts((1160, 1216), (1102, 1202))} L{pts((1100, 1231))} Z")
+    return clip(rect(0, 0, 200, 200, ROAD) + solid(16, PAINT) + solid(184, PAINT) + f'<path d="{d}" fill="{PAINT}"/>')
+
+
+def crossroads(marks):
+    corner = "".join(f'<g transform="translate({x} {y}) scale({sx} {sy})"><path d="M0 0 H46 V28 Q46 46 28 46 H0 Z" fill="{GRASS}"/></g>' for x, y, sx, sy in ((0, 0, 1, 1), (200, 0, -1, 1), (0, 200, 1, -1), (200, 200, -1, -1)))
+    return clip(rect(0, 0, 200, 200, ROAD) + corner + marks)
+
+
+def my_yellow_box():
+    """Figure 24 of 2D/85: criss-cross yellow lines, and the stop lines of traffic that drives on the left."""
+    grid = "".join(f'<path d="M{k} 46 l108 108 M{k} 154 l108 -108" stroke="{YELLOW}" stroke-width="3.2"/>' for k in range(-82, 170, 21))
+    stops = rect(48, 176, 50, 6, PAINT) + rect(102, 18, 50, 6, PAINT) + rect(18, 48, 6, 50, PAINT) + rect(176, 102, 6, 50, PAINT)
+    return crossroads(f'<clipPath id="b"><rect x="48" y="48" width="104" height="104"/></clipPath><g clip-path="url(#b)">{grid}</g><rect x="50" y="50" width="100" height="100" fill="none" stroke="{YELLOW}" stroke-width="5"/>' + stops)
+
+
+def ph_yellow_box():
+    """LTO: a yellow box with yellow diagonal lines that form an X."""
+    return crossroads(f'<path d="M50 50 H150 V150 H50 Z M50 50 L150 150 M150 50 L50 150" fill="none" stroke="{YELLOW}" stroke-width="6"/>')
+
+
+def ph_letter(letter):
+    """Service sign: thick white letter on blue."""
+    shape = {"H": "M38 34 H74 V82 H126 V34 H162 V166 H126 V116 H74 V166 H38 Z",
+             "P": "M44 34 H112 Q160 34 160 78 Q160 122 112 122 H80 V166 H44 Z M80 62 V94 H108 Q124 94 124 78 Q124 62 108 62 Z"}[letter]
+    return rect(8, 8, 184, 184, "#0B4DA2", 5) + f'<path fill="#FFFFFF" fill-rule="evenodd" d="{shape}"/>'
 
 
 if __name__ == "__main__":

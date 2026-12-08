@@ -54,7 +54,7 @@ Q = [
 ("Du sleper en båt i nød i mørket med en fritidsbåt uten slepelanterner. Hva skal du gjøre?",
  "Lyse på slepet eller vise det på annen måte", ["Slukke sidelanternene så lenge slepet varer", "Holde slepet kortere enn båtens egen lengde", "Vente med å slepe til et slepefartøy kommer"],
  "En fritidsbåt som sleper en båt i nød, trenger ikke føre slepelanterner, men skal vise slepeforbindelsen, for eksempel ved å lyse på slepet.", "F073 SVR regel 24 i"),
-("Du ser disse to rundtlysende lanternene i en mastetopp. Hva slags fartøy er det?",
+("Rett forut i mørket ser du disse lanternene. De to øverste er rundtlysende. Hva slags fartøy er det?",
  "Et seilfartøy underveis", ["Et losfartøy i tjeneste", "Et fartøy på grunn", "Et fiskefartøy med trål"],
  "Rød over grønn rundtlysende lanterne i mastetoppen viser et seilfartøy underveis.", "F074 SVR regel 25 c"),
 ("Et seilfartøy kan samle sidelanterner og akterlanterne i én lanterne i mastetoppen. Under hvilken lengde gjelder det?",

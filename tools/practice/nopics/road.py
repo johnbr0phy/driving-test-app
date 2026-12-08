@@ -186,14 +186,9 @@ def give_way_line():
     return clip_round(rect(0, 0, 200, 200, GRASS) + road + edges + middle + teeth)
 
 
-def acceleration_lane():
-    """Slip road from the lower right that runs beside a two-lane carriageway and ends in a taper (N302:2025, figure 7.6.5-1)."""
-    ramp = f'<path d="M100 0 V4 L155 60 V102 Q157 146 210 174 V216 H168 Q112 184 110 142 H100 Z" fill="{ROAD}"/>'
-    return clip_round(rect(0, 0, 200, 200, GRASS) + rect(12, 0, 100, 200, ROAD) + ramp
-                      + solid(20, LINE_YELLOW, 5) + dashed(62, PAINT, LANE, 6)
-                      + line("M105 -2 V10 L148 56 V104 Q150 152 208 182", PAINT, 4)
-                      + line("M105 147 V200", PAINT, 4) + line("M110 147 Q114 184 164 212", LINE_YELLOW, 4)
-                      + dashed(105, PAINT, DIVIDER, 7, 36, 142, 36))
+def only_line(marks):
+    """Two lanes and nothing painted but the line the question is about, like the official pictures of the line."""
+    return clip_round(rect(0, 0, 200, 200, GRASS) + rect(18, 0, 164, 200, ROAD) + marks)
 
 
 def slanted_arrow():
@@ -304,9 +299,9 @@ PICTURES = {
     "yellow-solid-line": two_way(solid(100, LINE_YELLOW)),
     "yellow-solid-and-broken": two_way(solid(93, LINE_YELLOW) + dashed(107, LINE_YELLOW, LANE)),
     "yellow-double-broken": two_way(dashed(93, LINE_YELLOW, WARNING) + dashed(107, LINE_YELLOW, WARNING)),
-    "white-lane-line": same_way(dashed(100, PAINT, LANE)),
-    "white-warning-line": same_way(dashed(100, PAINT, WARNING)),
-    "acceleration-lane": acceleration_lane(),
+    "white-lane-line": only_line(dashed(100, PAINT, LANE)),
+    "white-warning-line": only_line(dashed(100, PAINT, WARNING)),
+    "acceleration-lane": only_line(dashed(100, PAINT, (22, 19), 9.5, first=9)),
     "triangle-line": give_way_line(),
     "slanted-arrow": same_way(dashed(100, PAINT, LANE) + slanted_arrow()),
     "right-arrow-lane": same_way(solid(100, PAINT) + right_arrow()),

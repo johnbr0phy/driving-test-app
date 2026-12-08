@@ -131,7 +131,7 @@ def strip(flashes):
 def light_symbol(x, y, r=17):
     """Light star with its centre dot and magenta flare, in the proportions of INT 1 P 1.3, Norwegian column."""
     star = [(x + k * math.sin(i * math.pi / 5), y - k * math.cos(i * math.pi / 5)) for i in range(10) for k in (r if i % 2 == 0 else r * 0.44,)]
-    tx, ty = x + 0.3 * r, y - 0.3 * r                       # point of the flare, just beside the dot
+    tx, ty = x + 0.1 * r, y - 0.1 * r                       # point of the flare, touching the dot
     cx, cy, rr = x + 2.35 * r, y - 2.9 * r, 0.95 * r        # its round end
     vx, vy = 0.775, 0.63                                    # across the flare
     mx, my, w = (tx + cx) / 2, (ty + cy) / 2, 0.98 * rr
@@ -185,17 +185,21 @@ PICTURES = {
         waterline(172, 103, 111) + f'<path d="M107 176 V30 H77" stroke="{BLACK}" stroke-width="8" fill="none"/>'),
     # Day signals
     "sailboat-with-cone": tile(
-        waterline(172, 30, 176) + f'<path d="M84 18 V146" stroke="{BLACK}" stroke-width="5"/><path d="M84 20 L170 146" stroke="{BLACK}" stroke-width="2"/>'
-        + poly([(79, 24), (79, 134), (24, 134)], WHITE, OUTLINE) + f'<path d="M22 146 H178 Q168 170 146 176 H48 Q32 170 22 146 Z" fill="#4A7FA8"{OUTLINE}/>'
-        + poly([(110, 80), (150, 80), (130, 120)], BLACK)),
+        waterline(168, 48, 158)
+        + f'<path d="M103 14 L184 141" stroke="{LINE}" stroke-width="1.800"/>'
+        + f'<path d="M100 20 Q62 62 36 128 L100 126 Z" fill="#FBE3B5"{OUTLINE}/><path d="M76.500 49 L90 54 M60.500 75 L79 81 M47 102 L70 107" stroke="{LINE}" stroke-width="1.800" stroke-linecap="round"/>'
+        + f'<path d="M72 148 L80 138 H124 L138 147 Z" fill="{WHITE}"{OUTLINE}/><path d="M85 143 H96 M102 143 H113" stroke="{LINE}" stroke-width="3.500" stroke-linecap="round"/>'
+        + f'<path d="M103 12 V146" stroke="{LINE}" stroke-width="4.500" stroke-linecap="round"/><path d="M103 130 L33 133" stroke="{LINE}" stroke-width="4" stroke-linecap="round"/>'
+        + f'<path d="M24 146 Q104 156 188 140 Q172 166 146 174 H58 Q34 168 24 146 Z" fill="#23477A"{OUTLINE}/><path d="M29 153 Q104 162 180 148" stroke="{WHITE}" stroke-width="2.500" fill="none"/>'
+        + poly([(121, 56), (151, 56), (136, 86)], BLACK)),
     "flag-above-ball": tile(
-        f'<path d="M66 12 V190" stroke="#6B7480" stroke-width="5" stroke-linecap="round"/><rect x="66" y="22" width="92" height="92" fill="#F08A24"{OUTLINE}/>'
-        f'<circle cx="66" cy="150" r="28" fill="{BLACK}"/>'),
+        f'<path d="M50 12 V190" stroke="#6B7480" stroke-width="5" stroke-linecap="round"/><rect x="52" y="20" width="96" height="92" fill="#F08A24"{OUTLINE}/>'
+        f'<circle cx="84" cy="150" r="31" fill="{BLACK}"/>'),
     "flag-white-blue-swallowtail": tile(
         f'<path d="M22 18 V188" stroke="#6B7480" stroke-width="6" stroke-linecap="round"/><path d="M25 30 H182 L130 97 L182 164 H25 Z" fill="#23479B"/>'
         f'<rect x="25" y="30" width="52" height="134" fill="{WHITE}"/><path d="M25 30 H182 L130 97 L182 164 H25 Z" fill="none"{OUTLINE}/>'),
     # Lights at night
-    "lights-red-over-green": night([(100, 74, L_RED), (100, 126, L_GREEN)]),
+    "lights-red-over-green": night([(100, 40, L_RED), (100, 82, L_GREEN), (60, 154, L_GREEN), (140, 154, L_RED)]),
     "lights-three-white-green-red": night([(100, 30, WHITE), (100, 68, WHITE), (100, 106, WHITE), (62, 160, L_GREEN), (138, 160, L_RED)]),
     "lights-yellow-over-white": night([(100, 74, L_YELLOW), (100, 126, WHITE)]),
     "lights-white-over-green": night([(100, 62, WHITE), (100, 138, L_GREEN)]),
@@ -215,9 +219,8 @@ PICTURES = {
         f'<path d="M48 0 Q62 46 58 92 T52 200" fill="none" stroke="{CONTOUR}" stroke-width="3" stroke-dasharray="112 34 80"/>'
         f'<path d="M146 0 Q150 40 138 84 T136 200" fill="none" stroke="{CONTOUR}" stroke-width="3" stroke-dasharray="76 34 120"/>'
         + contour_value(56, 129, "10") + contour_value(136.5, 93, "20")
-        + "".join(text(x, y, 32, s, weight="normal", style=style) for x, y, s, style in (
-            (26, 66, "7", "italic"), (98, 44, "17", "italic"), (97, 112, "12", "normal"), (94, 180, "16", "italic"),
-            (174, 58, "24", "italic"), (170, 158, "28", "italic")))),
+        + "".join(text(x, y, 38, s, weight="normal", style=style) for x, y, s, style in (
+            (97, 76, "12", "normal"), (95, 162, "16", "italic")))),
     "chart-overhead-cable": (
         f'<rect width="200" height="200" rx="10" fill="{LAND}"/><path d="M52 0 Q64 60 56 110 T58 200 H142 Q150 140 144 90 T146 0 Z" fill="{SEA}"/>'
         f'<path d="M52 0 Q64 60 56 110 T58 200 M142 200 Q150 140 144 90 T146 0" fill="none" stroke="{BLACK}" stroke-width="3"/>'

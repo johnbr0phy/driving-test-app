@@ -1,8 +1,7 @@
 # Fast builder card: one v1 exam
 
-You build ONE exam's research, fact sheet, bank and spec. Scripts do the wiring; you write no app
-code. The order is fixed: research, then the fact sheet, then (after the fact gate) the questions.
-Questions are written only from approved facts.
+You build ONE exam's research, fact sheet, bank and spec; scripts do the wiring. The order is fixed:
+research, the fact sheet, then (after the fact gate) questions, only from approved facts.
 
 ## You write ONLY these files
 - `tools/next100/<id>/sources.md`
@@ -19,8 +18,8 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
   Check the owner's news page for a newer outline.
 - **Searches are shared by the whole run**: keep to your prompt's cap and follow links from pages
   you open. After the outline, find one source for every paper and large topic, the hardest to
-  find first, before a second for any (Dec 7 2026, hutruck: deferred with no
-  source for half of one paper).
+  find first (service and communication before the law), before a second for any (Dec 7 to 8
+  2026, hutruck, nodrosje: deferred, part of the outline had no source).
 - Every fact in a question traces to a primary source you read. Prep sites, forums and AI answers
   never confirm a fact. Never use official sample, past or commercial questions, even reworded.
 - Skip what changes often or is disputed (fees, fines, indexed amounts, office-holders, pending
@@ -34,9 +33,8 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
   situational-judgement or work-style assessment, or a practical-only test. Return
   `failed: no keyed answers`. A site that blocks automated reading or needs a login is
   `failed: blocked: needs <document>`, never a bank from memory (acsmcpt, nicetfa1).
-- **Same exam under another name.** First check whether the owner's exam is the same paper as one
-  Tigertest already has. If it is, return
-  `failed: duplicate: <existing id>`.
+- **Same exam under another name.** If the owner's exam is the same paper as one Tigertest already
+  has, return `failed: duplicate: <existing id>`.
 - **Copies of official documents** (a handbook hosted by a training provider) count only when
   they are the owner's document word for word; record the owner, issue and date beside the URL.
 - **One jurisdiction at a time.** A national course with state rules tests the national content.
@@ -66,17 +64,19 @@ what words mean. Mix the types.
    order (order, goods, invoice); a fact that states its own reason; the compliant or fair
    answer (report to HMRC, disclose the charge, deduct salvage from a claim).
    Keep a named term only when its everyday meaning would mislead. Lay first aid, public safety
-   advice, school biology and patient-leaflet facts fail too, as do a duty the role's
-   title gives away, a list whose every item is a sensible inclusion, visible damage that takes gear out of service, a ban on something plainly unfit, and the
-   cautious step itself (discard it, change it): test the limit that triggers it (Dec 6 to 7
-   2026, 20 exams; last sgcomgi, flpersonal, sgsecurity).
+   advice, school biology and patient leaflets fail too, as do a duty the title gives away, a list whose every item is a sensible inclusion, visible damage that takes gear out of service, a ban on something plainly unfit, and the
+   cautious step itself (discard it, change it): test the limit that triggers it. In licence and
+   civics exams, so do the considerate or humane act, an obvious ban and what any resident knows
+   (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 8 2026,
+   24 exams; last nobat, nomc, nosamfunn, nojeger).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
    unit number, a course code, an appendix letter, an accreditation date or a document's history.
 3. **It is at the candidate's level, neither above nor below.** A course for workers tests what
    the worker does, not figures for planners, designers or approvers (notice periods,
    traffic-volume thresholds, approval lead times, equipment specs), nor for makers, installers,
    the employer or the insurer (proof tests, design dimensions, spacing and siting distances,
-   labelling, records, notices, form filing; Dec 7 2026, 7 exams; last flpersonal, sgsecurity).
+   labelling, records, notices, form filing), nor rules for a class the licence does not cover
+   (Dec 7 to 8 2026, 10 exams; last nobat, nosamfunn, nojeger).
    A professional or expert exam tests choices between workable designs under two or more
    constraints, not recall from the tier below (awssap); set its `caseShareMin` to 0.6 or more in
    `topics.json`. At every level, no fact twice: no worked example of a formula on the sheet, no fact that restates part of another,
@@ -91,11 +91,11 @@ what words mean. Mix the types.
    alone does not count. When two official sources disagree, leave it out, unless one is the
    manual the exam is set from: then fact and stem name that manual ("S-12 guide: ..."), also
    where a national code or agency may differ (NFPA 25, USDA).
-   Never a universal rule: a maker's limit, one insurer's policy figure or class label (Dec 7 2026,
-   sgcomgi: naming the insurer in the stem does not make it exam content; 107 items, bank held), one manual's label, classification or rule of thumb, one contract's specification, or
+   Never a universal rule: a maker's limit, one insurer's policy figure or class label (sgcomgi:
+   naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), one contract's specification, or
    another country's glossary term or authority. A threshold, cut-off, age band or time range that
-   standard texts give differently fails unless the fact names its source (6 exams; last
-   flpersonal, sgsecurity). A figure from an edition over five years old is checked against the
+   standard texts give differently (cold shock, night vision, a historical period) fails unless the
+   fact names its source (8 exams; last nobat, nosamfunn). A figure from an edition over five years old is checked against the
    owner's current page. Could a candidate taught from another standard text dispute it?
 
 Then read the sheet once with each fact's subject covered: any fact you could guess goes. Run
@@ -135,8 +135,7 @@ Q = [
 CHECKS = [(24 / 6, 4)]  # optional: recompute every calculated key
 ```
 The fifth field is the source tag: the fact id first, then the sources.md section, document and
-paragraph the key rests on. Every key is one approved fact; a question with no fact behind it
-does not go in. The wrong options come from the same sheet where possible: the neighbouring
+paragraph the key rests on. Every key is one approved fact. The wrong options come from the same sheet where possible: the neighbouring
 number, the step before or after, the rule for the other case, the other role's duty.
 Never answer from memory.
 The builder puts the key in slot i % 4, so letters balance themselves. Write the key FIRST, short,
@@ -155,9 +154,10 @@ then three wrong options of the same shape and length.
 - **The stem states every condition the key depends on** (Nov to Dec 2026 audit): the Act or
   standard, the jurisdiction, the version, the deciding detail of the case. A key that is right
   "usually" is a second defensible answer.
-  In insurance and law, reread the whole clause: the stem names the line of business and rules out
-  each exclusion, exception or optional extension that would change the key or make a wrong option
-  right (Dec 7 2026: sgcomgi, flpersonal).
+  For any key from a law, regulation or policy, reread the whole clause and the rules that override
+  it. Fact and stem name the case (line of business, ordinary season, transport or storage) and rule
+  out each exception, local variation or extension that would change the key or make a wrong option
+  right (Dec 7 to 8 2026, 5 exams; last nobat, nosamfunn, nojeger).
 - **The key says what the source says**, no wider and no narrower (Dec 7 2026,
   6 exams; last sgcomgi, flpersonal): keep the source's conditions, check each direction word (left or right,
   raise or lower) against the page, and never call one of two allowed methods the rule.
@@ -181,7 +181,9 @@ then three wrong options of the same shape and length.
 - **Exactly one defensible answer** (Dec 6 2026, 3 exams): a numeric distractor never
   overlaps the key's range or sits within rounding of it; no two options a source could both
   support; no distractor that is a real practice,
-  technique or cause another text teaches (3 exams). For "first step"
+  technique or cause another text teaches (3 exams). A distractor from the same law or sheet is
+  checked against the stem: not another item on the same list, nor true under a neighbouring
+  section or after a later change (Dec 8 2026: nobat, nosamfunn, nojeger). For "first step"
   items and wherever figures or guidance differ by source or version, name the source in the
   stem (ncle, nbefuneral).
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
@@ -196,14 +198,13 @@ then three wrong options of the same shape and length.
     against flat extremes ("never", "always", "without any explanation");
   - the key is the odd one out by kind (the one person among organizations, the one routine
     item among big decisions, the one narrow source among broad ones).
-  Make at least two wrong options as reasonable-sounding as the key: a wrong rule, the right move with the wrong condition, a hedge with the wrong scope.
+  Make at least two wrong options sound as reasonable: a wrong rule, the right move with the wrong condition or scope.
 - **Fixes use the approved sheet**: a replaced item takes another approved fact, never one made up
   at fix time.
-- **Stem and options ask for the same kind of thing**: a stem asking for a job gets jobs as
-  options, not objects; "per session" stems do not get "a day" options.
+- **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"
+  stems do not get "a day" options.
 - **Every question its own options**: no option set shared between questions.
-- **Never point at options by position** ("the second", "the last one", "Choice B"): the app
-  shuffles them. Name the option by what it says.
+- **Never point at options by position** ("the last one", "Choice B"): the app shuffles them.
 - **Never ask about the test itself** (question count, pass mark, time, booking, retakes).
 - Explanations 1 to 3 sentences, cite standards by name, not paragraph number, unless checked.
   An explanation claims no more than the fact and its source say: no "always", "never", "every"
@@ -216,8 +217,7 @@ Then run:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
 ```
-WARN lines are bank-wide statistics, noisy on one category: fix them if cheap. When all
-categories are written:
+WARN lines are noisy on one category: fix them if cheap. When all categories are written:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts
 ```
@@ -237,12 +237,10 @@ The bank is written in the exam's language from the start, never translated from
 - **Questions**: stems, options and explanations all in the exam's language, in the wording the
   real exam and its law use (the statutory term, not a calque from English). Address the reader
   the way the real paper does (German "Sie"), with correct spelling: umlauts, ß, accents and the
-  language's own quotation and decimal style ("6,5 mm", "1.000 J"). The q files are UTF-8; type
-  the characters, never escape or strip them.
-- **Every rule in sections 2 and 4 still holds** in that language: key first and short, no "all of the
-  above" in any language ("Alle Antworten sind richtig", "toutes les réponses"), no option that
-  points at another by letter or position, no answer patterns, plain words a learner there reads
-  at once. The validator scales length limits per language (German options may run about 30%
+  language's own quotation and decimal style ("6,5 mm", "1.000 J"). Type the
+  characters (UTF-8), never escape or strip them.
+- **Every rule in sections 2 and 4 still holds** in that language, including no "all of the above"
+  ("Alle Antworten sind richtig", "toutes les réponses"). The validator scales length limits per language (German options may run about 30%
   longer than the English range).
 - **Applied stems** count as a number, a case sentence before the question, or a negative or
   first-step item in that language ("nicht", "zuerst").

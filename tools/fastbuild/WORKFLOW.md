@@ -325,6 +325,21 @@ Check this against the first run's numbers and record them in the run log.
   as "needs <document>" and not started; (2) John decides whether builders may fetch the URLs
   recorded in a saved draft's `sources.md` or `DEFERRED.md` without a new search. Until then,
   hutruck needs its mechanics source found before it is picked again.
+  Dec 8 2026, nodrosje was deferred the same way: one of its four official parts (service,
+  communication, passenger safety) had no source after 10 searches. The pages that looked right
+  were links on pages it had already read, but its prompt (`FETCH` in the workflow) allows only
+  URLs a search returned, while `BUILDER.md` section 1 says to follow links from opened pages. John
+  decides whether links found on a page already read may be fetched; then both texts say the same.
+  `tools/next100/nodrosje/DEFERRED.md` lists the sources to find first.
+
+- A blind read that survives a reader that stops early (Dec 8 2026, nojeger: the reader wrote no
+  complete answers file, twice, so a finished bank that had passed the options-only gate and the
+  source check was deferred). Three parts: (1) split the questions file into four parts of 50, one
+  reader each, every part with its own answers file, saved after every 10 items; (2) a script, not
+  the reader, lists the missing items, and the second run answers only those, then the files are
+  joined and scored; (3) if it still fails, report the exam as "review not run" with the bank kept,
+  so the next run starts at the blind review, not at research. The same split suits the
+  options-only reader. nojeger needs only its blind review and wiring.
 
 - The Learn step sees at most 40 faults per exam, fact cuts first, so an exam with 40 or more cuts
   shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
@@ -351,3 +366,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-07 | fdnys12, nycfood (saved research, finished on the Dec 8 branch) | 2 | none | Fact gate cut 32 facts (fdnys12) and 40 (nycfood). Most were common sense: obvious bans, the cautious step, facts that state their own reason. Then the exam's own manual stated as a universal rule where another code or agency may differ, and in fdnys12 installer and design figures. In fdnys12 questions, keys that stood out by kind, role or detail. Options-only 34% (fdnys12) and 52% (nycfood), blind 0.975 and 0.99 on first read, 3 and 2 fix rounds; source check 4 and 10 findings. |
 | 2026-12-07 | sgcomgi, flpersonal, hutruck, sgsecurity (Dec 8 branch, second batch) | 3 (sgcomgi, flpersonal, sgsecurity) | hutruck (blocked in research: no source opened for engine, fuel, electrics, clutch or gearbox, about half of one of its three papers; all 10 searches used) | Common-sense facts again: the fact gate cut 18 (sgcomgi), 19 (flpersonal) and at least 40 (sgsecurity), mostly fair or compliant answers and names that give the meaning away, then one insurer's product figures (sgcomgi) and figures for the employer, designer or insurer. In the insurance questions, stems that did not rule out an exclusion, exception or optional extension, and dense stems. Options-only 56%, 51% and 54%; blind 0.96, 0.99 and 0.94 on first read, 1, 2 and 3 fix rounds; source check 21, 4 and 1 findings. |
 | 2026-12-08 | sgcomgi pulled before the PR | flpersonal and sgsecurity shipped | sgcomgi | Found by reading the changed stems: more than half the bank asked about one insurer's wording. No gate looks at how much of a bank rests on one private document. |
+| 2026-12-08 | nobat, nomc, nosamfunn, nojeger, nodrosje (Norway) | 3 (nobat, nomc, nosamfunn) | nojeger (blind review: the reader wrote no complete answers file, twice; the bank was not judged), nodrosje (research: no source for parts of the service, communication and passenger safety section; all 10 searches used) | Common-sense facts again: the fact gate cut 32 (nobat), 35 (nomc), 26 (nosamfunn) and 23 (nojeger), mostly safe, fair or compliant answers and names that give the meaning away, then one manual's technique or figure with no source named, and maker or installer figures (nobat). In questions, a wrong option also true under a neighbouring rule and stems or facts missing an exception (nobat, nosamfunn, nojeger); in nomc, keys that stood out by form. Options-only 56%, 34% and 64%; blind 0.99, 0.985 and 0.995 on first read, 2, 2 and 1 fix rounds; source check 1, 7 and 4 findings. |

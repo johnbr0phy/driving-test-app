@@ -77,7 +77,7 @@ T = {
         "Hors agglomération, le stationnement est interdit sur la chaussée d'une route signalée comme route prioritaire (losange jaune).",
     ),
     "BEDRV-PRK-010": (
-        "Le signal E1 est un disque bleu bordé de rouge avec une seule barre rouge en diagonale. Il signifie :",
+        "Vous voulez laisser votre voiture près de ce signal. Il signifie :",
         "Arrêt et stationnement interdits",
         "Stationnement interdit",
         "Fin de zone de stationnement",
@@ -85,7 +85,7 @@ T = {
         "Le signal E1 interdit le stationnement. Avec deux barres croisées au lieu d'une (E3), l'arrêt est aussi interdit.",
     ),
     "BEDRV-PRK-011": (
-        "Le signal E1 (disque bleu, bord rouge et une barre rouge) interdit le stationnement. Qu'ajoute le signal E3, avec une croix rouge ?",
+        "Un signal avec une seule barre rouge interdit le stationnement. Qu'ajoute ce signal, avec une croix rouge ?",
         "Une limite de durée",
         "Une interdiction aux camions seulement",
         "L'interdiction de s'arrêter aussi",
@@ -253,7 +253,7 @@ T = {
         "Un conducteur qui change de direction doit céder le passage aux piétons qui traversent la rue où il s'engage.",
     ),
     "BEDRV-VUL-016": (
-        "Quel usager peut emprunter un chemin marqué par un signal bleu avec un piéton et un vélo ?",
+        "Quel usager peut emprunter un chemin marqué par ce signal ?",
         "Les voitures à l'allure du pas",
         "Les camionnettes de livraison",
         "Les motos et les cyclomoteurs",

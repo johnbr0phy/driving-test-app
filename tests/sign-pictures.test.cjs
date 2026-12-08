@@ -1,0 +1,38 @@
+// Hungary and Belgium stems say "this sign", so every mapped question needs its picture, its alt text
+// and a real question behind it in every language, and no stem may point at a missing picture.
+require('tsx/cjs');
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { SIGN_BY_QUESTION_ID, SIGN_DESCRIPTIONS } = require('../lib/signImages.ts');
+
+const root = path.join(__dirname, '..');
+const read = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data', `${f}.json`), 'utf8'));
+const groups = {
+  'HUKRZ-': ['hungary-kresz-questions', 'hungary-kresz-questions_hu'].map(read),
+  'BEDRV-': ['belgium-driving-questions', 'belgium-driving-questions_nl', 'belgium-driving-questions_fr'].map(read),
+  'U-': [read('questions')],
+};
+
+test('every picture has a question, a file and alt text', () => {
+  for (const [prefix, banks] of Object.entries(groups)) {
+    const mapped = Object.entries(SIGN_BY_QUESTION_ID).filter(([id]) => id.startsWith(prefix));
+    assert.ok(mapped.length > 40, `${prefix} ${mapped.length}`);
+    for (const [id, pic] of mapped) {
+      for (const bank of banks) assert.ok(bank.some((q) => q.questionId === id), id);
+      const file = path.join(root, 'public', 'signs', `${pic}.svg`);
+      assert.ok(fs.existsSync(file), pic);
+      assert.ok(SIGN_DESCRIPTIONS[pic], pic);
+      const svg = fs.readFileSync(file, 'utf8');
+      assert.ok(!/<script|<image|https?:\/\/(?!www\.w3\.org|creativecommons|purl|sodipodi|www\.inkscape)/.test(svg), `${pic} loads something`);
+    }
+  }
+});
+
+test('a stem that points at a picture has one', () => {
+  const points = /\bthis (\w+ )?(sign|cross|marking|arrow|triangle|line|signal|plate)\b|\bthese (signs|posts|two lines)\b|like this\b|\b(dit|deze) (\w+ )?(\w*bord|borden|kruis|markering|streep|twee strepen|signaal)\b|\b(ce|cette|ces) (signal|signaux|croix|marquage|ligne|deux lignes)\b|(^|\s)(ez a|ezt a|ehhez a|e|e kék) (\p{L}+ )?(tábl|háromszög)/iu;
+  const missing = [...groups['HUKRZ-'], ...groups['BEDRV-']].flat()
+    .filter((q) => points.test(q.question) && !SIGN_BY_QUESTION_ID[q.questionId]).map((q) => `${q.questionId}: ${q.question}`);
+  assert.deepEqual(missing, []);
+});

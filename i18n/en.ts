@@ -240,6 +240,13 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nomcSpeed: "Speed & Position",
+    nomcRoadUsers: "Rider & Other Road Users",
+    nomcDuties: "Rider & Owner Duties",
+    nomcVehicle: "The Motorcycle",
+    nomcRules: "Laws & Rules",
+    nomcSigns: "Signs & Markings",
+    nomcPriority: "Giving Way",
     nobatSjomannskap: "Seamanship",
     nobatLover: "Laws & Rules",
     nobatNavigasjon: "Navigation & Chart Reading",

@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nomc: {
+    answer:
+      "Statens vegvesen runs Norway's motorcycle theory test. Categories A1, A2 and A each have 40 questions in 90 minutes, and you need 34 correct to pass. The test can be taken in Norwegian (Bokmål or Nynorsk) or English. After a fail you wait two weeks before a new attempt.",
+    rows: [
+      { label: "Questions", value: "40" },
+      { label: "Time", value: "90 minutes" },
+      { label: "Pass mark", value: "34 correct of 40 (85%)" },
+      { label: "Languages", value: "Norwegian (Bokmål, Nynorsk) and English" },
+      { label: "After a fail", value: "Two weeks before a new test" },
+      { label: "Tigertest practice", value: "Four 50-question practice tests in Bokmål, 43 to pass. Start for free." },
+    ],
+    basedOn: "Statens vegvesen's theory test page and its topic list for A1, A2 and A (August 2020), checked December 2026",
+    source: { name: "Statens vegvesen: Gjennomføring av teoriprøven", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/" },
+  },
   nobat: {
     answer:
       "The båtførerprøven is the theory exam for Norway's boating licence (båtførerbevis). It is set by Sjøfartsdirektoratet, the Norwegian Maritime Authority, and taken on a computer at a test centre approved by Norsk Test. There are 50 questions and one hour to answer them. You need at least 80% correct, with at most 2 wrong in the part on especially important topics. Anyone born in 1980 or later needs the licence to drive a leisure boat over 8 metres or with more than 25 hp.",

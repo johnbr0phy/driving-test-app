@@ -1094,7 +1094,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Questions", value: "45" },
       { label: "Time", value: "90 minutes" },
       { label: "Pass mark", value: "38 correct of 45" },
-      { label: "Tigertest practice", value: "Four 50-question practice tests in Bokmål. Start for free." },
+      { label: "Tigertest practice", value: "Four 50-question practice tests in Norwegian (Bokmål) and English. Start for free." },
     ],
     basedOn: "Statens vegvesen's current Category B topic list and Norwegian traffic rules, checked November 2026.",
     source: { name: "Statens vegvesen: Theory test", url: "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/" },

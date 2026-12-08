@@ -30,6 +30,7 @@ import epa608Es from "./examTranslations/epa608.es.json";
 import esdgtEs from "./examTranslations/esdgt.es.json";
 import ptimtPt from "./examTranslations/ptimt.pt.json";
 import detheorieEn from "./examTranslations/detheorie.en.json";
+import nocarbEn from "./examTranslations/nocarb.en.json";
 import setrafikSv from "./examTranslations/setrafik.sv.json";
 import dkteoriDa from "./examTranslations/dkteori.da.json";
 import fitheoryFi from "./examTranslations/fitheory.fi.json";
@@ -23899,9 +23900,12 @@ const nocarb: ExamConfig = {
   english: {
     name: "Norway Category B Driving Theory Practice Test",
     shortName: "Norway car theory",
-    fullName: "Norway Category B car driving theory test (Bokmål)",
+    fullName: "Norway Category B car driving theory test, in Norwegian and English",
   },
-  review: { nb: "model" },
+  translations: {
+    en: examTranslation(nocarbEn),
+  },
+  review: { nb: "model", en: "machine" },
   questionIdPrefix: "NOB-",
   icon: "car",
   testCount: 4,

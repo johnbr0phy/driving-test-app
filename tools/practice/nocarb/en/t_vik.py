@@ -22,12 +22,12 @@ T = {
         "The special rule applies where the speed limit is 60 km/h or lower. Drivers must still be considerate and careful on a road with a higher limit.",
     ),
     "NOB-VIK-005": (
-        "You have a give way sign. A cyclist and a moped rider are on the crossing carriageway, coming from opposite sides. Who do you give way to?",
+        "You have this sign. A cyclist and a moped rider are on the crossing carriageway, coming from opposite sides. Who do you give way to?",
         "Only the one approaching from the left", "Both the cyclist and the moped rider", "Only the one coming along the road from the right", "The one who reaches the middle of the junction first",
         "The give way sign applies to vehicles from both directions. Here the cyclist is following the carriageway. Riding out from a separate cycle path would be a different situation.",
     ),
     "NOB-VIK-006": (
-        "There is a stop sign and a stop line. You stop behind the car in front. Where do you stop when it is your turn?",
+        "You come to this sign and a stop line. You stop behind the car in front. Where do you stop when it is your turn?",
         "Along the edge of the crossing road", "At the place where you stopped behind the car", "Just before the marked stop line", "At the sign post itself, further back",
         "At a stop sign with a stop line, every driver must come to a full stop right before the line. You use the edge of the road as your guide when there is no stop line.",
     ),
@@ -42,7 +42,7 @@ T = {
         "When you change lanes, you must give way to traffic both in the lane you are moving into and in any lanes you have to cross.",
     ),
     "NOB-VIK-009": (
-        "Before a narrow bridge you see a blue square sign with a white arrow pointing up and a red arrow pointing down. What applies?",
+        "You see this sign before a narrow bridge. What applies?",
         "Whoever has passed the sign first goes first", "Oncoming drivers wait if they would obstruct you", "You must wait if oncoming traffic is obstructed", "Whoever is nearest to the bridge goes first",
         "Sign 214 shows that oncoming drivers must give way. Sign 212 stands on the opposite side and bans driving in if that would obstruct oncoming traffic.",
     ),
@@ -107,9 +107,9 @@ T = {
         "The driver with the obstruction on their side gives way to oncoming traffic. The distance to the lorry or to a passing place does not change which side the obstruction is on.",
     ),
     "NOB-VIK-022": (
-        "A sign announces a priority junction. Which junctions does the duty to give way announced by the sign apply to?",
+        "Which junctions does the duty to give way announced by this sign apply to?",
         "The one junction it announces", "The junctions up to the next town or village", "All junctions until the speed limit changes", "All junctions until the priority road ends",
-        "Sign 210 applies to one particular junction. The yellow diamond sign for a priority road, by contrast, gives priority that continues until it is ended.",
+        "Sign 210 announces a priority junction and applies to one particular junction. The yellow diamond sign for a priority road, by contrast, gives priority that continues until it is ended.",
     ),
     "NOB-VIK-023": (
         "You are driving on an ordinary road. Who must normally give way to you when crossing from the right?",
@@ -172,7 +172,7 @@ T = {
         "A military convoy has at least four vehicles, with a blue flag or light at the front and a green one at the back. Other road users must let the convoy pass without obstructing or disturbing it.",
     ),
     "NOB-VIK-035": (
-        "The traffic light is working and shows green. A fixed sign at the same junction tells you to give way. Which instruction takes priority?",
+        "The traffic light in the picture is working, and the sign is for the same junction. Which instruction takes priority?",
         "The local lane markings", "The light signal", "The general priority-to-the-right rule", "The instruction on the give way sign",
         "An instruction given by traffic lights takes priority over a duty to give way that comes from a public traffic sign.",
     ),

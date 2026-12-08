@@ -77,9 +77,9 @@ T = {
         "When turning right, you must drive as close to the right edge of the carriageway as possible.",
     ),
     "NOB-FAR-016": (
-        "Which vehicle may normally use the public transport lane even if the main sign does not name it?",
+        "Which vehicle may normally use a lane with this main sign even if the sign does not name it?",
         "A four-wheeled petrol-driven moped", "A two-wheeled motorcycle without a sidecar", "A petrol car with three passengers", "A motorcycle that has a sidecar fitted",
-        "The special permission covers, among others, two-wheeled motorcycles without a sidecar. The rules for carpool lanes and any supplementary signs must be considered separately.",
+        "The sign shows a public transport lane. The special permission covers, among others, two-wheeled motorcycles without a sidecar. The rules for carpool lanes and any supplementary signs must be considered separately.",
     ),
     "NOB-FAR-017": (
         "You catch up with a car in the dark. When does the ban on using full beam apply?",
@@ -132,7 +132,7 @@ T = {
         "The exception applies to lanes that oncoming traffic may not use. A broken line does not in itself make a blind hilltop suitable for overtaking.",
     ),
     "NOB-FAR-027": (
-        "A red light is flashing outside a tunnel with its barrier raised. What does this mean for driving in?",
+        "This signal is flashing outside a tunnel with its barrier raised. What does this mean for driving in?",
         "The tunnel is reserved for heavy vehicles", "The tunnel is open at reduced speed", "The tunnel is closed", "The tunnel is open when the barrier is up",
         "A flashing red light outside the tunnel shows that it is closed. A raised barrier does not give you permission to drive in.",
     ),

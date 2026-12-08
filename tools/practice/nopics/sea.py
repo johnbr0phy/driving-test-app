@@ -8,6 +8,7 @@ Kystverket's overview "Sjømerker" and its guideline for navigation marks, Kartv
 symbols (INT 1), Sjøveisreglene on Lovdata and Sjøfartsdirektoratet's picture of the diver flag.
 Band heights are measured on the official pictures, never equal thirds.
 """
+import math
 import os
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "public", "signs", "no")
@@ -127,16 +128,24 @@ def strip(flashes):
 
 # ---------- chart ----------
 
-STAR = '<path d="M0 -13 L3.200 -4.400 L12.400 -4 L5.200 1.700 L7.600 10.500 L0 5.500 L-7.600 10.500 L-5.200 1.700 L-12.400 -4 L-3.200 -4.400 Z" '
+def light_symbol(x, y, r=17):
+    """Light star with its centre dot and magenta flare, in the proportions of INT 1 P 1.3, Norwegian column."""
+    star = [(x + k * math.sin(i * math.pi / 5), y - k * math.cos(i * math.pi / 5)) for i in range(10) for k in (r if i % 2 == 0 else r * 0.44,)]
+    tx, ty = x + 0.3 * r, y - 0.3 * r                       # point of the flare, just beside the dot
+    cx, cy, rr = x + 2.35 * r, y - 2.9 * r, 0.95 * r        # its round end
+    vx, vy = 0.775, 0.63                                    # across the flare
+    mx, my, w = (tx + cx) / 2, (ty + cy) / 2, 0.98 * rr
+    flare = (f'<path d="M{n(tx)} {n(ty)} Q{n(mx - w * vx)} {n(my - w * vy)} {n(cx - rr * vx)} {n(cy - rr * vy)} A{n(rr)} {n(rr)} 0 0 1 {n(cx + rr * vx)} {n(cy + rr * vy)} '
+             f'Q{n(mx + w * vx)} {n(my + w * vy)} {n(tx)} {n(ty)} Z" fill="{MAGENTA}"/>')
+    return (poly(star, WHITE, f' stroke="{BLACK}" stroke-width="3" stroke-linejoin="miter"') + flare
+            + f'<circle cx="{n(x)}" cy="{n(y)}" r="3" fill="{BLACK}"/>')
 
 
 def chart_light(*lines):
     """Star with its flare and the printed light description under it."""
-    y = 62 if len(lines) > 1 else 78
-    flare = f'<path d="M6 -7 L31 -45 A11 11 0 0 1 48 -32 Z" fill="{MAGENTA}"/>'
-    out = f'<g transform="translate(82 {y})">{flare}{STAR}fill="{WHITE}" stroke="{BLACK}" stroke-width="3" stroke-linejoin="round"/></g>'
+    out = light_symbol(82, 70 if len(lines) > 1 else 84)
     for i, s in enumerate(lines):
-        out += text(100, y + 58 + i * 48, 42, s)
+        out += text(100, (128 if len(lines) > 1 else 144) + i * 47, 42, s)
     return tile(out, SEA)
 
 
@@ -150,6 +159,13 @@ CHART_WATER = (f'<rect width="200" height="200" rx="10" fill="{WHITE}"/>'
                f'<path d="M10 0 H158 Q176 50 164 100 T150 200 H10 Q0 200 0 190 V10 Q0 0 10 0 Z" fill="{SEA}"/>'
                f'<path d="M158 0 Q176 50 164 100 T150 200" fill="none" stroke="{CONTOUR}" stroke-width="3"/>')
 ROCK = '<path d="M82 58 V142 M40 100 H124" stroke="#1C1C1C" stroke-width="11"/>'
+
+
+
+def contour_value(x, y, s):
+    """Depth of a contour, printed along the line in a gap."""
+    return f'<g transform="translate({x} {y}) rotate(-90)">{text(0, 8, 23, s, CONTOUR, "normal")}</g>'
+
 
 PICTURES = {
     # Sea marks by day
@@ -189,12 +205,19 @@ PICTURES = {
     "strip-nine-short": strip([(3 + i * 14.5, 7) for i in range(9)]),
     "strip-equal-light-dark": strip([(0, 30), (60, 30), (120, 30)]),
     # Chart symbols
-    "chart-rock-plus": CHART_WATER + ROCK,
+    # K 13: outside the 5 m contour the plus stands in a closed contour of its own.
+    "chart-rock-plus": CHART_WATER + f'<ellipse cx="82" cy="100" rx="62" ry="49" fill="none" stroke="{CONTOUR}" stroke-width="4"/>'
+    + f'<path d="M82 78 V122 M60 100 H104" stroke="{BLACK}" stroke-width="8"/>',
     "chart-rock-plus-dots": CHART_WATER + ROCK + "".join(f'<circle cx="{x}" cy="{y}" r="8" fill="{BLACK}"/>' for x in (47, 117) for y in (65, 135)),
-    "chart-depth-figures": tile(
-        f'<path d="M0 62 Q50 84 96 56 T200 40" fill="none" stroke="{CONTOUR}" stroke-width="3"/>'
-        + text(56, 46, 42, "27", weight="normal", style="italic") + text(150, 106, 42, "18", weight="normal", style="italic")
-        + text(64, 136, 42, "12", weight="normal") + text(138, 180, 42, "16", weight="normal", style="italic"), WHITE),
+    # After K 14.1: tint inside the 10 m contour, the shoal's upright 12 between the 10 m and 20 m contours.
+    "chart-depth-figures": (
+        f'<rect width="200" height="200" rx="10" fill="{WHITE}"/><path d="M10 0 H48 Q62 46 58 92 T52 200 H10 Q0 200 0 190 V10 Q0 0 10 0 Z" fill="{SEA}"/>'
+        f'<path d="M48 0 Q62 46 58 92 T52 200" fill="none" stroke="{CONTOUR}" stroke-width="3" stroke-dasharray="112 34 80"/>'
+        f'<path d="M146 0 Q150 40 138 84 T136 200" fill="none" stroke="{CONTOUR}" stroke-width="3" stroke-dasharray="76 34 120"/>'
+        + contour_value(56, 129, "10") + contour_value(136.5, 93, "20")
+        + "".join(text(x, y, 32, s, weight="normal", style=style) for x, y, s, style in (
+            (26, 66, "7", "italic"), (98, 44, "17", "italic"), (97, 112, "12", "normal"), (94, 180, "16", "italic"),
+            (174, 58, "24", "italic"), (170, 158, "28", "italic")))),
     "chart-overhead-cable": (
         f'<rect width="200" height="200" rx="10" fill="{LAND}"/><path d="M52 0 Q64 60 56 110 T58 200 H142 Q150 140 144 90 T146 0 Z" fill="{SEA}"/>'
         f'<path d="M52 0 Q64 60 56 110 T58 200 M142 200 Q150 140 144 90 T146 0" fill="none" stroke="{BLACK}" stroke-width="3"/>'
@@ -203,7 +226,7 @@ PICTURES = {
         f'<rect width="200" height="200" rx="10" fill="{SEA}"/><path d="M10 0 H70 Q96 50 78 100 T72 200 H10 Q0 200 0 190 V10 Q0 0 10 0 Z" fill="{LAND}"/>'
         f'<path d="M70 0 Q96 50 78 100 T72 200" fill="none" stroke="{BLACK}" stroke-width="2.500"/>'
         f'<path d="M22 110 H112" stroke="{BLACK}" stroke-width="4" stroke-dasharray="10 6"/><path d="M116 110 H200" stroke="{BLACK}" stroke-width="4"/>'
-        + beacon(20, 110) + beacon(60, 110) + text(20, 86, 22, "B") + text(60, 86, 22, "B") + text(146, 94, 25, "270,5°", weight="normal")),
+        + beacon(20, 110) + beacon(60, 110) + text(20, 86, 22, "B") + text(60, 86, 22, "B") + text(195, 95, 22, "Ldg 270,5°", weight="normal", anchor="end")),
     "chart-light-fl2-15s": chart_light("Fl(2) 15s"),
     "chart-light-fl-10s-21m-15M": chart_light("Fl 10s", "21m 15M"),
     "chart-light-iso-6s-30m-12M": chart_light("Iso 6s", "30m 12M"),

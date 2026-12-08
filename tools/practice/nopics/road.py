@@ -144,7 +144,7 @@ def stripes(x, w):
 # ---------- road markings, seen from above, travel up the picture ----------
 
 ROAD, GRASS, PAINT, LINE_YELLOW = "#45484D", "#86A868", "#FFFFFF", "#FFCB1F"
-LANE, WARNING, DIVIDER = (15, 45), (45, 15), (22, 19)
+LANE, WARNING, DIVIDER = (15, 45), (45, 15), (16, 14)
 
 
 def dashed(x, colour, pattern, width=10, top=0, bottom=200, first=None):
@@ -172,31 +172,36 @@ def two_way(marks):
 
 
 def same_way(marks):
-    """Two lanes in one carriageway. The road goes on past the left side of the picture."""
-    return clip_round(rect(0, 0, 200, 200, GRASS) + rect(0, 0, 182, 200, ROAD) + solid(172, PAINT, 4) + marks)
+    """One-way carriageway with two lanes. The left edge line is yellow there (N302:2025, 5.2 and table 3.1-1)."""
+    return clip_round(rect(0, 0, 200, 200, GRASS) + rect(18, 0, 164, 200, ROAD) + solid(28, LINE_YELLOW, 5) + solid(172, PAINT, 4) + marks)
 
 
 def give_way_line():
-    """Close view of the right lane, 128 wide. From marking 1022: pitch 24%, base 11% and length 16% of the lane,
-    with the row just before the kerb starts to curve."""
-    road = f'<path d="M0 0 H206 V38.500 A72 72 0 0 0 174.500 98 V200 H0 Z" fill="{ROAD}"/>'
-    teeth = "".join(poly([(x - 7.2, 113), (x + 7.2, 113), (x, 133.5)], PAINT) for x in (54, 84.7, 115.3, 146))
-    return clip_round(rect(0, 0, 200, 200, GRASS) + road + line("M206 29 A80 80 0 0 0 166.500 98 V200", PAINT, 5)
-                      + teeth + dashed(31.5, LINE_YELLOW, WARNING, 8, 139, 200, 139))
+    """T-junction. From marking 1022: four triangles on the right lane, pitch 24%, base 11 to 12% and length 16% of the lane,
+    just before the kerb starts to curve."""
+    road = rect(0, 6, 200, 95, ROAD) + f'<path d="M-14 101 A23 23 0 0 1 9 124 V200 H191 V124 A23 23 0 0 1 214 101 Z" fill="{ROAD}"/>'
+    edges = line("M0 13 H200 M-14 96 A28 28 0 0 1 14 124 V200 M214 96 A28 28 0 0 0 186 124 V200", PAINT, 4)
+    middle = line("M-8 54.500 H200", LINE_YELLOW, 5, ' stroke-dasharray="39 13"') + rect(97, 126, 6, 74, LINE_YELLOW)
+    teeth = "".join(poly([(x - 4.9, 126), (x + 4.9, 126), (x, 139)], PAINT) for x in (114.2, 133.7, 153.2, 172.7))
+    return clip_round(rect(0, 0, 200, 200, GRASS) + road + edges + middle + teeth)
 
 
 def acceleration_lane():
-    return clip_round(rect(0, 0, 200, 200, GRASS) + f'<path d="M0 0 H112 L188 74 V200 H0 Z" fill="{ROAD}"/>'
-                      + line("M102 -2 L178 76 V200", PAINT, 4) + dashed(98, PAINT, DIVIDER, 9.5, 14, 200, 14)
-                      + solid(14, LINE_YELLOW, 6))
+    """Slip road from the lower right that runs beside a two-lane carriageway and ends in a taper (N302:2025, figure 7.6.5-1)."""
+    ramp = f'<path d="M100 0 V4 L155 60 V102 Q157 146 210 174 V216 H168 Q112 184 110 142 H100 Z" fill="{ROAD}"/>'
+    return clip_round(rect(0, 0, 200, 200, GRASS) + rect(12, 0, 100, 200, ROAD) + ramp
+                      + solid(20, LINE_YELLOW, 5) + dashed(62, PAINT, LANE, 6)
+                      + line("M105 -2 V10 L148 56 V104 Q150 152 208 182", PAINT, 4)
+                      + line("M105 147 V200", PAINT, 4) + line("M110 147 Q114 184 164 212", LINE_YELLOW, 4)
+                      + dashed(105, PAINT, DIVIDER, 7, 36, 142, 36))
 
 
 def slanted_arrow():
-    return put(47, 104, .86, '<g transform="rotate(38)">' + poly([(0, -64), (23, -14), (8, -18), (8, 56), (-8, 56), (-8, -18), (-23, -14)], PAINT) + "</g>")
+    return put(62, 104, .8, '<g transform="rotate(27)">' + poly([(0, -64), (23, -14), (8, -18), (8, 56), (-8, 56), (-8, -18), (-23, -14)], PAINT) + "</g>")
 
 
 def right_arrow():
-    return (f'<path d="M122 178 V92 Q122 78 134 78 H137 V58 L163 86 L137 114 V94 H134 V178 Z" fill="{PAINT}"/>')
+    return (f'<path d="M117 178 V92 Q117 78 129 78 H132 V58 L158 86 L132 114 V94 H129 V178 Z" fill="{PAINT}"/>')
 
 
 def zebra():
@@ -297,14 +302,14 @@ PICTURES = {
     "yellow-lane-line": two_way(dashed(100, LINE_YELLOW, LANE)),
     "yellow-warning-line": two_way(dashed(100, LINE_YELLOW, WARNING)),
     "yellow-solid-line": two_way(solid(100, LINE_YELLOW)),
-    "yellow-solid-and-broken": two_way(solid(91, LINE_YELLOW) + dashed(109, LINE_YELLOW, LANE)),
-    "yellow-double-broken": two_way(dashed(91, LINE_YELLOW, WARNING) + dashed(109, LINE_YELLOW, WARNING)),
-    "white-lane-line": same_way(dashed(92, PAINT, LANE)),
-    "white-warning-line": same_way(dashed(92, PAINT, WARNING)),
+    "yellow-solid-and-broken": two_way(solid(93, LINE_YELLOW) + dashed(107, LINE_YELLOW, LANE)),
+    "yellow-double-broken": two_way(dashed(93, LINE_YELLOW, WARNING) + dashed(107, LINE_YELLOW, WARNING)),
+    "white-lane-line": same_way(dashed(100, PAINT, LANE)),
+    "white-warning-line": same_way(dashed(100, PAINT, WARNING)),
     "acceleration-lane": acceleration_lane(),
     "triangle-line": give_way_line(),
-    "slanted-arrow": same_way(dashed(96, PAINT, LANE) + slanted_arrow()),
-    "right-arrow-lane": same_way(solid(86, PAINT) + right_arrow()),
+    "slanted-arrow": same_way(dashed(100, PAINT, LANE) + slanted_arrow()),
+    "right-arrow-lane": same_way(solid(100, PAINT) + right_arrow()),
     "zebra": zebra(),
     # signals
     "signal-red-yellow": head(100, "ry"),

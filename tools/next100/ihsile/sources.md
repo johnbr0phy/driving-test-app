@@ -1,6 +1,6 @@
 # IHS ILE (ihsile): sources
 
-Every question in this bank is original. Nothing is copied from the ILE, from the sample questions in the ILE Study Guide, from the IHS ILE Test Prep product or from any commercial prep. The sources below were read for facts only. All were fetched on 2026-12-07.
+Every question in this bank is original. Nothing is copied from the ILE, from the sample questions in the ILE Study Guide, from the IHS ILE Test Prep product or from any commercial prep. The sources below were read for facts only. All were fetched on 2026-12-07, except the quality pass section (2026-12-08).
 
 ## What the exam is
 
@@ -58,9 +58,65 @@ Tests: 50 questions. Weights 21, 22, 18, 20, 19 scale to 10.5, 11, 9, 10, 9.5; b
 
 Re-read by the source check on 2026-12-07; the bank was corrected to match the same day.
 
-- ASHA, Guidelines for Manual Pure-Tone Threshold Audiometry, 2005 (https://www.asha.org/policy/gl2005-00014/): the guideline gives two familiarization methods, a continuous 1000 Hz tone raised gradually from fully attenuated, or 1000 Hz at 30 dB HL, then 50 dB HL and 10 dB steps. F013, F014 and ILE-ASM-022 now say "one of two methods".
+- ASHA, Guidelines for Manual Pure-Tone Threshold Audiometry, 2005 (https://www.asha.org/policy/gl2005-00014/): the guideline gives two familiarization methods, a continuous 1000 Hz tone raised gradually from fully attenuated, or 1000 Hz at 30 dB HL, then 50 dB HL and 10 dB steps. F013, F014 and ILE-ASM-022 now say "one of two methods". Since 2026-12-08 the stem of ILE-ASM-022 names the fixed-level method, because the guideline does not call either method the usual one.
 - Mueller 2001 (PMC4168927), Cautions: a probe tube that fills all or most of a vent does not show true gain, with the largest error in the low frequencies; no frequency figure is given. "Below 1000 Hz" was removed from F139 and ILE-FIT-016.
 - Jorgensen & Novak 2022 (PMC9325086): the curve run after all adjustments and kept in the chart is a test box frequency/gain (or output) curve, not a real-ear curve; AAA 2006 s.3.2 rec 1 is the same test box check. F172 and ILE-CON-015 were corrected. The paper also says that after an ANSI run the aid is returned to its previous settings or first-fit, so "first-fit" was removed as a wrong option from ILE-CON-011.
+
+## Added in the quality pass, 2026-12-08
+
+Read for the facts from F180 on. All fetched 2026-12-08. PDF files were read as full text; web pages marked (page) were read through a page reader.
+
+Open textbook: Open Access Guide to Audiology and Hearing Aids for Otolaryngologists, University of Cape Town, editors Fagan, Laurent and Swanepoel, CC BY-NC 3.0 (index https://health.uct.ac.za/node/150424 ; tag "UCT Guide"):
+- Fitting hearing aids: technical aspects, July 2024. https://vula.uct.ac.za/access/content/group/27b5cb1b-1b65-4280-9437-a9898ddd4c40/Fitting%20hearing%20aids%20%20-%20Technical%20aspects.pdf (fetched 2026-12-08). Earmold materials, styles, canal length, vents, domes, horn, aid styles with advantages and limits, microphones, T and MT settings.
+- Fitting hearing aids: clinical and practical aspects, July 2024. https://vula.uct.ac.za/access/content/group/27b5cb1b-1b65-4280-9437-a9898ddd4c40/Fitting%20hearing%20aids%20%20-%20Clinical%20and%20practical%20aspects.pdf (fetched 2026-12-08). Dynamic range, one aid or two, half-gain rule, aided sound-field testing.
+- Pure tone audiometry. https://vula.uct.ac.za/access/content/group/27b5cb1b-1b65-4280-9437-a9898ddd4c40/Theory%20and%20practice%20of%20pure%20tone%20audiometry%20_PTA_.pdf (fetched 2026-12-08). Interaural attenuation by transducer, masking for bone conduction, occlusion effect, collapsed canals, age-related loss.
+- Speech audiometry. https://health.uct.ac.za/media/219738 (fetched 2026-12-08). When to mask word recognition, scores by site of lesion, rollover.
+- Pneumatic otoscopy and otoscopy. https://health.uct.ac.za/media/219752 (fetched 2026-12-08). Landmarks, cone of light, colour and position of the eardrum, otitis externa, depth of the speculum.
+- Diagnostic evaluation of tympanic membranes, March 2024. https://vula.uct.ac.za/access/content/group/27b5cb1b-1b65-4280-9437-a9898ddd4c40/Diagnostic%20evaluation%20of%20tympanic%20membranes.pdf (fetched 2026-12-08). Fluid and perforation with tympanometry.
+- Classification of hearing loss. https://health.uct.ac.za/media/219717 (fetched 2026-12-08). Conductive, sensorineural and mixed audiograms, configurations.
+- Otoacoustic emissions. https://vula.uct.ac.za/access/content/group/27b5cb1b-1b65-4280-9437-a9898ddd4c40/Otoacoustic%20emissions%20_OAEs_.pdf (fetched 2026-12-08). Hair cells and the order of frequencies along the cochlea.
+- TB, HIV and aminoglycoside related hearing loss. https://health.uct.ac.za/media/219822 (fetched 2026-12-08). Ototoxic loss starts in the high frequencies.
+
+Professional bodies and government:
+- British Society of Audiology, Recommended Procedure: Taking an Aural Impression, August 2024. https://www.thebsa.org.uk/wp-content/uploads/2024/08/OD104-33-Taking-an-Aural-Impression.pdf (fetched 2026-12-08). Otoblock size and depth, open-jaw impressions, removal, mastoid cavities, no trimming. Only rules that do not depend on UK practice are used.
+- British Society of Audiology, Recommended Procedure: Pure-tone air and bone conduction threshold audiometry with and without masking, August 2018 (still the edition on its site). https://www.thebsa.org.uk/wp-content/uploads/2024/01/Recommended-Procedure-Pure-Tone-Audiometry-2018.pdf (fetched 2026-12-08). Plateau, cross-masking, occlusion effect, insert earphones, collapsed canals. Its masking limits are left out where ASHA's differ.
+- British Society of Audiology, Ear Examination, February 2022. https://www.thebsa.org.uk/guidance-documents/ear-examination/ (page, fetched 2026-12-08). Sensitive bony canal.
+- British Society of Audiology, Determination of Uncomfortable Loudness Levels, November 2022. https://www.thebsa.org.uk/guidance-documents/determination-of-uncomfortable-loudness-levels-2/ (page, fetched 2026-12-08). What the patient is told.
+- American Academy of Audiology, Infection Control in Audiological Practice, 2003. https://www.audiology.org/wp-content/uploads/2021/05/Infection-Control-in-Audiological-Practice.pdf (fetched 2026-12-08). Curettes, specula and probe tips, gloves and impression material. Older than five years: its chemicals, soaking times and waste rules are not used.
+- FDA, Hearing Aid Benefits and Limitations. https://www.fda.gov/medical-devices/hearing-aids/hearing-aid-benefits-and-limitations (page, fetched 2026-12-08). Conditions to see a doctor about.
+
+Clinical workbook and reviews (open access, PubMed Central):
+- Workbook on hearing aid verification, guest editor Zitelli, Seminars in Hearing, 2024. Chapter 2, My Hearing Aid Isn't Working Like It Used to. https://pmc.ncbi.nlm.nih.gov/articles/PMC11161216/ ; Chapter 3, Setting the Hearing Aid Response and Verifying Signal Processing. https://pmc.ncbi.nlm.nih.gov/articles/PMC11161217/ ; Chapter 4, Real-Ear Probe Microphone Measures. https://pmc.ncbi.nlm.nih.gov/articles/PMC11161218/ (pages, fetched 2026-12-08). Weak and noisy aids, battery drain, ANSI measures, frequency lowering, speech maps, open fittings.
+- Updated Guidelines for Best Practice in the Audiological Management of Adults with Severe and Profound Hearing Loss, 2026 (follows Turton 2020). https://pmc.ncbi.nlm.nih.gov/articles/PMC13709693 (page, fetched 2026-12-08). Custom molds before domes. It still fits with frequency lowering off first.
+- Winkler A et al., Open Versus Closed Hearing-Aid Fittings, Trends in Hearing, 2016. https://pmc.ncbi.nlm.nih.gov/articles/PMC4765810 (page, fetched 2026-12-08). Vents, occlusion, domes, directional benefit.
+- Jorgensen & Novak 2022 (listed above), read again at https://pmc.ncbi.nlm.nih.gov/articles/PMC9325086/ (page, fetched 2026-12-08). Maximum output, weak aid with an unchanged curve.
+
+Trade and professional teaching articles, used only for settled points on earmolds and adjustment:
+- Taylor B, Teter D, Earmolds: Practical Considerations, Hearing Review, 2009. https://hearingreview.com/practice-building/practice-management/earmolds-practical-considerations-to-improve-performance-in-hearing-aids (page, fetched 2026-12-08). Otoblock depth, horns, dampers.
+- Pirzanski C, Earmolds and Hearing Aid Shells: A Tutorial, Hearing Review, 2006. Part 2, impressions. https://www.hearingreview.com/hearing-products/accessories/earmolds/earmolds-and-hearing-aid-shells-a-tutorial-part-2-impression-taking-techniques-that-result-in-fewer-remakes ; Part 4, styles, materials and acoustics. https://hearingreview.com/hearing-loss/earmolds-and-hearing-aid-shells-a-tutorial-part-4-bte-styles-materials-and-acoustic-modifications (pages, fetched 2026-12-08).
+- Kuk F, Keenan D, How Do Vents Affect Hearing Aid Performance?, Hearing Review, 2006. https://www.hearingreview.com/2006/02/fitting-tips-how-do-vents-affect-hearing-aid-performance/ (page, fetched 2026-12-08).
+- Groth J, How Do I Adjust Hearing Aids for Own Voice Complaints?, 2014. http://www.audiologyonline.com/ask-the-experts/do-i-adjust-hearing-aids-12894 (page, fetched 2026-12-08). Occlusion or gain.
+- Research QuickTakes Volume 2, AudiologyOnline. https://www.audiologyonline.com/articles/research-quicktakes-volume-2-identification-28676 (page, fetched 2026-12-08). Soft sounds too loud, loud sounds and maximum output.
+- Schum D, Annoyance and Hearing Aids. https://www.audiologyonline.com/articles/annoyance-and-hearing-aids-1266-1266 (page, fetched 2026-12-08). Low-frequency gain and directional mode in babble.
+- Taylor B, Self-Report Assessment of Hearing Aid Outcome, 2007. https://www.audiologyonline.com/articles/self-report-assessmenthearing-aid-931 (page, fetched 2026-12-08). COSI, APHAB, HHIE.
+- University of Oslo, Client Oriented Scale of Improvement sheet, 2021. https://uv.uio.no/isp/english/about/oslo-spesialpedagogikk-og-laeringslab/lending-and-technical-services/lab-tester/hearing/cosi-engelsk-versjon.pdf (fetched 2026-12-08). The two phases of the COSI.
+- Cole B, Common tests from ANSI S3.22-2003, Audioscan, 2006. https://docs.audioscan.com/library/misc/ANSI-S3_22-Tests-Summary.pdf (fetched 2026-12-08). OSPL90 and the high-frequency average, both the same in the 2024 workbook.
+
+Troubleshooting sheets from schools and hospitals:
+- Scottish Sensory Centre, University of Edinburgh, Audiology Refresher fault chart, 2002. https://www.ssc.education.ed.ac.uk/courses/deaf/audts.html (page, fetched 2026-12-08).
+- Missouri School for the Deaf, Hearing Aid Help. https://msd.dese.mo.gov/outreach-resources-center/hearing-aids-fm-systems/hearing-aid-help (page, fetched 2026-12-08). Finger test for internal feedback.
+- Kansas, Hearing Aid Listening Check, 2017. https://nbss.ks.gov/wp-content/uploads/2023/11/5-HEARING-AID-LISTENING-CHECK.pdf (fetched 2026-12-08).
+- Children's Wisconsin, Hearing Aid Problem Solving (1719). https://childrenswi.org/publications/teaching-sheet/audiology/1719-hearing-aid-problem-solving (page, fetched 2026-12-08).
+
+Re-read on 2026-12-08 while the questions were rewritten:
+- Turton 2020 (https://pmc.ncbi.nlm.nih.gov/articles/PMC7744249, page, fetched 2026-12-08), maximum output section: compression limiting is used instead of peak clipping to avoid distortion. Added to F091.
+- ASHA, Infection Prevention and Control for Audiology Equipment (listed above, fetched 2026-12-08), notes: the alcohol-free products are made for rubber, plastic, silicone and acrylic parts. Added to F008.
+- ASHA Practice Portal, Aural Rehabilitation for Adults (listed above, fetched 2026-12-08), Sensory Aids: hearing aids and other devices are the sensory part of rehabilitation. Added to F156.
+- Facts cut by the fact gate and facts no longer used by a question were removed from facts.py; ids were not reused.
+
+Still without a usable free source: exostoses; the noise notch (4000 Hz dip with recovery at 8000 Hz); middle ear transformer figures, on which sources disagree; a settled presentation level for word recognition and how to measure the most comfortable level; what to do when a patient declines referral (state rules differ); orientation steps such as a wearing schedule, battery swallowing and where to hold a telephone; alerting and television devices; captioned telephones; sharp or tinny sound, where only one study's comment was found.
+
+Not used: the day count for recent drainage or hearing loss (FDA's page says six months, the old 801.420 text 90 days); vent diameters and dB limits by loss, which each source gives differently. StatPearls, Thieme, Johns Hopkins and UCSF pages could not be opened.
 
 ## Could not be confirmed
 
@@ -70,7 +126,7 @@ Re-read by the source check on 2026-12-07; the bank was corrected to match the s
 
 ## Left out
 
-- Otoscopic landmarks and named abnormalities of the eardrum, impression materials and otoblock depth: no open authoritative source was read for them. Otoscopy (objective 1.2) and earmolds and impressions (objective 3.2) are therefore lighter in topics.json than their official weights, and the rest of Domains 1 and 3 carries the difference.
-- Interaural attenuation values in dB for pure tones, tympanometry norms, ANSI S3.22 test frequencies and tolerances: not given in the sources read.
+- Until 2026-12-08, otoscopic landmarks, impressions and earmold acoustics were left out for want of open sources. The quality pass section above now covers them, and topics.json was changed to match.
+- Minimum interaural attenuation in dB for insert earphones, tympanometry norms and ANSI S3.22 tolerances: sources differ or the figures are for equipment makers.
 - Fees, eligibility and any state or provincial rule: these vary by licensing agency. Fees belong in lib/examCosts.json only.
 - Study percentages and claimed benefit figures.

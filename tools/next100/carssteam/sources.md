@@ -80,7 +80,9 @@ All fetched 2026-12-06 through a page reader that returns extracts, not the full
 - **NMS 23 08 02**, Cleaning and start-up of mechanical piping systems, National Master Specification
   text as issued by the City of Winnipeg,
   https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2012/45-2012/45-2012_Specification_230802.pdf
-  (fetched 2026-12-06)
+  (fetched 2026-12-06; re-read 2026-12-08: clause 3.2.7.5 refills a closed loop with water and inhibitors and
+  tests the concentration, while 3.2.7.8 has a clean water rinse before its treated final fill, so F173 and
+  CASFP-CMS-011 now name the final fill for service)
 - **PWGSC 23 05 29 and 23 21 14**, hangers and hydronic specialties, federal project specification
   R.080324.001,
   https://canadabuys.canada.ca/documents/pub/att/2016/06/30/916c8c8991b83fca12b3bfb4419f4f14/fp802-160095_specifications.pdf

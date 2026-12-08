@@ -445,7 +445,7 @@
     "optionD": "Median 70 and mode 70",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A normal distribution is symmetrical, so the mean, median and mode are equal. They differ only in a skewed distribution."
+    "explanation": "A normal distribution is symmetrical, so the mean, median and mode are equal. In a skewed distribution they usually differ."
   },
   {
     "type": "ACCAMA",
@@ -1362,7 +1362,7 @@
     "state": "ALL",
     "questionId": "ACCAMA-MTH-006",
     "category": "accamaMethods",
-    "question": "Joint costs are shared by sales value at split-off. Which figure is then the same for every joint product?",
+    "question": "Joint products are all sold at split-off, and joint costs are shared by sales value at that point. Which figure is the same for every product?",
     "optionA": "Cost per kilogram",
     "optionB": "Gross margin percentage",
     "optionC": "Gross profit per kilogram",
@@ -1488,14 +1488,14 @@
     "state": "ALL",
     "questionId": "ACCAMA-MTH-015",
     "category": "accamaMethods",
-    "question": "Customers will pay $80 for a new product, and the company requires a profit of 25% of the price. Its estimated cost is $66. What is the target cost?",
-    "optionA": "$64.00",
-    "optionB": "$66.00",
-    "optionC": "$60.00",
-    "optionD": "$82.50",
+    "question": "How does target costing arrive at the cost a product should have?",
+    "optionA": "Estimated cost plus required profit",
+    "optionB": "Last year's cost plus inflation",
+    "optionC": "Market price less required profit",
+    "optionD": "Variable cost plus fixed overhead",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Target cost is the price less the required profit: $80 - $20 = $60. The estimated cost must therefore be cut by $6."
+    "explanation": "Target costing starts from the price customers will pay and deducts the required profit. Traditional cost-plus pricing starts from cost and adds a profit."
   },
   {
     "type": "ACCAMA",
@@ -2008,12 +2008,12 @@
     "category": "accamaInvestment",
     "question": "An $8,000 outlay brings in $4,000 at the end of each of four years. Discount factors are 0.909, 0.826, 0.751 and 0.683. When does discounted payback occur?",
     "optionA": "At the end of year 2",
-    "optionB": "During year 4",
+    "optionB": "At the end of year 4",
     "optionC": "Not within four years",
-    "optionD": "During year 3",
+    "optionD": "At the end of year 3",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Discounted inflows total $6,940 after two years and $9,944 after three, so $8,000 is reached in year 3. Simple payback is two years."
+    "explanation": "Discounted inflows total $6,940 after two years and $9,944 after three, so the $8,000 is recovered when the year 3 cash arrives. Simple payback is two years."
   },
   {
     "type": "ACCAMA",

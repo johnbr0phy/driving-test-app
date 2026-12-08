@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  nobat: { title: "Norway Boating Licence Exam", description: "Practise sea marks, giving way, lanterns, charts and boating law in Norwegian for the båtførerprøven." },
   flpersonal: { description: "Homeowners, flood, personal auto and Florida insurance law for the 20-44 Personal Lines Agent exam." },
   ncccorigger: { description: "200 original practice questions for the CCO Rigger Level I and Signalperson written exams, weighted like each exam's outline." },
   ihsile: { description: "Practice for the IHS ILE hearing aid specialist exam: assessment, audiograms, device selection, fitting and continuing care, in the outline's proportions." },

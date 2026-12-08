@@ -240,6 +240,10 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nobatSjomannskap: "Seamanship",
+    nobatLover: "Laws & Rules",
+    nobatNavigasjon: "Navigation & Chart Reading",
+    nobatViktig: "Especially Important Topics",
     sgsecLaw: "Licence, Conduct & Employment",
     sgsecGuard: "Guarding, Access & Visitor Data",
     sgsecEquip: "Equipment, Patrols & Safety",

@@ -44,6 +44,21 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nobat: {
+    answer:
+      "The båtførerprøven is the theory exam for Norway's boating licence (båtførerbevis). It is set by Sjøfartsdirektoratet, the Norwegian Maritime Authority, and taken on a computer at a test centre approved by Norsk Test. There are 50 questions and one hour to answer them. You need at least 80% correct, with at most 2 wrong in the part on especially important topics. Anyone born in 1980 or later needs the licence to drive a leisure boat over 8 metres or with more than 25 hp.",
+    rows: [
+      { label: "Set by", value: "Sjøfartsdirektoratet; run by Norsk Test" },
+      { label: "Questions", value: "50" },
+      { label: "Time", value: "1 hour" },
+      { label: "Pass mark", value: "80%, with at most 2 wrong in the especially important topics" },
+      { label: "Minimum age", value: "14 for the exam, 16 for the licence" },
+      { label: "Retake", value: "After 14 days at the earliest" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Norwegian, 40 to pass" },
+    ],
+    basedOn: "Sjøfartsdirektoratet's information page, exam guidelines (March 2022) and syllabus, checked December 2026",
+    source: { name: "Sjøfartsdirektoratet: båtførerbevis and båtførerprøven (in Norwegian)", url: "https://www.sdir.no/fritidsbat/sertifikater/batforerbevis/batforerbevis/" },
+  },
   sgsecurity: {
     answer:
       "In Singapore, anyone paid to patrol or guard property, keep it under surveillance, act as a bodyguard or bouncer, screen people at an entrance or regulate traffic needs a security officer's licence from the Singapore Police Force. Since 1 January 2024, a new officer must also pass the WSQ Basic Licensing Units before being deployed: Provide Guard and Patrol Services with Operate Basic Security Equipment, Handle Security Incidents and Services, and Recognise Terrorist Threats. Approved training providers run the assessments, and no question count or pass mark is published.",

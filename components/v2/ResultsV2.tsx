@@ -182,7 +182,7 @@ export function ResultsV2({ exam, testNumber }: { exam: ExamV2Config; testNumber
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-bold">{t.review}</h2>
           <div className="flex flex-wrap items-center gap-3 text-sm">
-            <select aria-label={t.filterBySection} value={sectionFilter} onChange={(e) => setSectionFilter(e.target.value)} className="v2-tap rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 pl-3 pr-8 text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
+            <select aria-label={t.filterBySection} value={sectionFilter} onChange={(e) => setSectionFilter(e.target.value)} className="v2-tap rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand">
               <option value="all">{t.allSections}</option>
               {exam.sections.map((s) => <option key={s.key} value={s.key}>{s.name}</option>)}
             </select>

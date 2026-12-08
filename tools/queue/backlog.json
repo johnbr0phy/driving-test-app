@@ -6323,6 +6323,103 @@
       ],
       "note": "Draft bank of 200 from November 2026, unmerged; rebuilt through the fast build from 2026-12-08. Native Hungarian (language hu).",
       "notDuplicate": "Category C lorry theory has its own KAV papers; hukreszmoto is the motorcycle category and hugki is the professional driver CPC taken as well as the licence."
+    },
+    {
+      "id": "nobat",
+      "name": "Norway boating licence exam (båtførerprøven)",
+      "owner": "Sjøfartsdirektoratet",
+      "region": "NO",
+      "engine": "v1",
+      "siblings": [
+        "nocarb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "båtførerprøven",
+        "båtførerbevis",
+        "båtlappen",
+        "norway boat licence"
+      ],
+      "note": "Native Bokmål (language nb, locale nb-NO), country Norway (region NO, homepage /no, like nocarb). Start from Sjøfartsdirektoratet's 'Retningslinjer for båtførerprøven' (sdir.no) and Sjøveisreglene on Lovdata. Confirm questions, time and pass mark from the owner: course sellers disagree on the time.",
+      "notDuplicate": "Norway's own pleasure-craft exam under Norwegian rules and IALA A buoyage; other countries' boating tests are separate official exams."
+    },
+    {
+      "id": "nomc",
+      "name": "Norway motorcycle theory test (klasse A1, A2 and A)",
+      "owner": "Statens vegvesen",
+      "region": "NO",
+      "engine": "v1",
+      "siblings": [
+        "nocarb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "teoriprøve motorsykkel",
+        "mc teori",
+        "klasse a teoriprøve",
+        "norway motorcycle theory"
+      ],
+      "note": "Native Bokmål (language nb, locale nb-NO), country Norway (region NO, homepage /no, like nocarb). Statens vegvesen's table: 40 questions, 90 minutes, 34 correct for A1, A2 and A. Use the owner's motorcycle temaliste. Do not reuse nocarb questions.",
+      "notDuplicate": "A1, A2 and A have their own Statens vegvesen theory test (40 questions, 34 to pass); nocarb is the separate class B car test."
+    },
+    {
+      "id": "nosamfunn",
+      "name": "Norway citizenship and civics test (statsborgerprøven and samfunnskunnskapsprøven)",
+      "owner": "HK-dir",
+      "region": "NO",
+      "engine": "v1",
+      "siblings": [
+        "nocarb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "statsborgerprøven",
+        "samfunnskunnskapsprøven",
+        "norsk statsborgerskap prøve",
+        "norwegian citizenship test"
+      ],
+      "note": "Native Bokmål (language nb, locale nb-NO), country Norway (region NO, homepage /no, like nocarb). The two tests share a syllabus but differ in difficulty and in who needs which; say so plainly and state each format only from the owner. The government gives 32 scored questions, 24 to pass, for statsborgerprøven. Avoid office-holders and current affairs.",
+      "notDuplicate": "Norway's own civics tests on Norwegian society; other citizenship tests on the site belong to other countries."
+    },
+    {
+      "id": "nodrosje",
+      "name": "Norway taxi driver theory test (drosjesjåførkompetanse)",
+      "owner": "Statens vegvesen",
+      "region": "NO",
+      "engine": "v1",
+      "siblings": [
+        "nocarb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "drosjesjåfør teoriprøve",
+        "kjøreseddel drosje",
+        "taxi teoriprøve",
+        "løyveeksamen drosje",
+        "norway taxi test"
+      ],
+      "note": "Native Bokmål (language nb, locale nb-NO), country Norway (region NO, homepage /no, like nocarb). The driver's theory test, with the owner's temaliste; 85% to pass. The taxi operator's exam (løyveeksamen for drosje, 35 questions, 30 to pass) is a different paper: explain the difference on the landing, do not mix its business content into the bank unless the driver temaliste covers it.",
+      "notDuplicate": "A professional taxi driver test with its own Statens vegvesen topic list; nocarb is the class B licence test the candidate already holds."
+    },
+    {
+      "id": "nojeger",
+      "name": "Norway hunting exam (jegerprøven)",
+      "owner": "Landbruksdirektoratet",
+      "region": "NO",
+      "engine": "v1",
+      "siblings": [
+        "dejagd",
+        "nocarb"
+      ],
+      "sells": 1.0,
+      "search": [
+        "jegerprøven",
+        "jegerprøveeksamen",
+        "jaktprøve",
+        "norway hunting exam"
+      ],
+      "note": "Native Bokmål (language nb, locale nb-NO), country Norway (region NO, homepage /no, like nocarb). Scheme now run by Landbruksdirektoratet, with a study plan in force from 1 July 2026: use that version. A nine-session course is mandatory before the exam: say so. Primary law: viltloven, forskrift om utøvelse av jakt, felling og fangst, våpenloven.",
+      "notDuplicate": "Norway's own hunter exam under Norwegian game law; dejagd and other hunting exams are other countries' papers."
     }
   ]
 }

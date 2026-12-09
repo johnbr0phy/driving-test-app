@@ -261,8 +261,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Los exámenes escritos se ofrecen con cita programada en las sucursales de Motor Vehicle. El examen de conocimientos digital se da en inglés, español, francés, francés canadiense, portugués, árabe, somalí, suajili y lingala en 13 sucursales, y desde el 1 de febrero de 2026 el BMV ofrece un intérprete gratuito para otros idiomas."
   },
   MD: {
-    retakeWaitTime: "7 días",
-    retakeInfo: "Si repruebas el examen de conocimientos de Maryland, puedes repetirlo al día siguiente.",
+    retakeWaitTime: "1 día",
+    retakeInfo: "Si repruebas el examen de conocimientos de Maryland por primera vez, puedes repetirlo el siguiente día hábil si hay una cita disponible. Después de dos o más reprobaciones, debes esperar al menos siete días calendario.",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [

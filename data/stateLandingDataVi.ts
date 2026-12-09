@@ -58,8 +58,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Có. Bạn có thể thi lấy giấy phép tập lái trực tuyến hoặc tại Trung tâm Dịch vụ RMV. Bài thi trực tuyến cần máy tính có camera, không dùng điện thoại hay máy tính bảng."
   },
   MD: {
-    retakeWaitTime: "7 ngày",
-    retakeInfo: "Nếu rớt bài thi kiến thức của Maryland, bạn có thể thi lại vào ngày hôm sau.",
+    retakeWaitTime: "1 ngày",
+    retakeInfo: "Nếu rớt bài thi kiến thức của Maryland lần đầu, bạn có thể thi lại vào ngày làm việc tiếp theo nếu còn lịch hẹn. Sau hai lần rớt trở lên, bạn phải chờ ít nhất bảy ngày theo lịch.",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [

@@ -329,7 +329,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   MD: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Maryland knowledge test, you may retake it the next day.",
+    retakeInfo: "If you fail the Maryland knowledge test the first time, you may retest the next business day if an appointment is available. After two or more failures, you must wait at least seven calendar days.",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [

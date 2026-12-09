@@ -85,8 +85,8 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     onlineTestInfo: "不可以。宾夕法尼亚州的知识考试在PennDOT驾照中心进行。"
   },
   MD: {
-    retakeWaitTime: "7天",
-    retakeInfo: "如果未通过马里兰州的知识考试，您可以在第二天重考。",
+    retakeWaitTime: "1天",
+    retakeInfo: "如果您首次未通过马里兰州的知识考试，在有可预约名额的情况下，可以在下一个工作日重考。未通过两次或以上后，须等待至少七个日历日才能重考。",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [

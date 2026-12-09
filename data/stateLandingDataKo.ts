@@ -99,8 +99,8 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   MD: {
-    retakeWaitTime: "7일",
-    retakeInfo: "메릴랜드 지식 시험에 불합격하면 다음 날 재응시할 수 있습니다.",
+    retakeWaitTime: "1일",
+    retakeInfo: "메릴랜드 지식 시험에 처음 불합격하면 예약이 가능한 경우 다음 영업일에 재응시할 수 있습니다. 두 번 이상 불합격하면 최소 7일(달력 기준)을 기다려야 합니다.",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [

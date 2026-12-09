@@ -3,12 +3,13 @@
  * docs/claude/question-quality.md "Exam change scan"). Calls no API: the
  * scanning is done by Claude Code agents on the subscription.
  *
- *   npx tsx scripts/exam-changes.ts next --dir <dir> [--max 50] [--only id,id] [--season 2027]
+ *   npx tsx scripts/exam-changes.ts next --dir <dir> [--max 50] [--only id,id] [--unclear] [--season 2027]
  *     Picks up to --max exams not yet in audits/exam-changes/<season>.json
  *     (the DMV's 51 states first, each its own "dmv-<code>" scan, then the
  *     exams whose bank or landing changed longest ago) and writes one brief per exam, <dir>/<id>.md: what Tigertest states
  *     about it (facts, fees), the start of its sources.md, its official URLs and
  *     their text fetched now (PDFs through pdftotext when it is installed).
+ *     With --unclear it picks the exams whose scan came back unclear instead.
  *     Prints the picked ids as a JSON list on the last line.
  *
  *   npx tsx scripts/exam-changes.ts record --dir <dir> [--season 2027]
@@ -162,7 +163,11 @@ async function main() {
     const max = parseInt(flag("max") ?? "50", 10);
     const changed = (id: string) => (id.startsWith("dmv-") ? "" : (LANDING_DATES as Record<string, string>)[id] ?? "");
     const ordered = (only ?? ALL).filter((id) => id in names).sort((a, b) => changed(a).localeCompare(changed(b)) || a.localeCompare(b));
-    const picks = unscanned(ordered, readDb(), max);
+    // --unclear: scan again the exams that came back unclear (official sites blocked or down).
+    const db = readDb();
+    const picks = rest.includes("--unclear")
+      ? ordered.filter((id) => db.exams[id]?.verdict === "unclear").slice(0, max)
+      : unscanned(ordered, db, max);
     mkdirSync(join(dir, "results"), { recursive: true });
     for (const exam of picks) writeFileSync(join(dir, `${exam}.md`), await brief(exam));
     console.error(`[exam-changes] season ${season}: ${picks.length} briefs in ${dir}`);

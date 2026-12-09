@@ -51,6 +51,7 @@ How to look, for each exam:
 1. Read its brief. The official pages there were fetched today but may be cut or unreadable.
 2. WebFetch the official pages that matter (the brief's URLs, the exam owner's news, updates or "changes for ${SEASON}" page).
 3. WebSearch at most SEARCHES times for this exam, e.g. "<exam name> ${SEASON} changes", "<exam name> new exam outline ${SEASON}", "<exam name> fee ${SEASON}". Web searches are shared by the whole run: never go over.
+   If an official site blocks you (403, an empty or JavaScript-only page), you may use one more search: a search result on the official domain itself (its snippet) counts as reading that page; say so in the summary and give such a change confidence "medium". Try the owner's other official pages (news, FAQ, handbook, a government gazette or legislation site) before giving up.
 4. Only official sources count as the source of a change: the exam owner's, the government's or the regulator's own pages, or the primary law. News, prep sites and forums may point you to the official page but are never the source. A change you saw only unofficially goes in the summary, not in changes.
 5. confidence "high" when an official page states it as decided; "medium" when official but not final (draft, consultation, "planned", "expected").
 

@@ -32,7 +32,9 @@ the database this builds. How it fits with the rest: `docs/claude/question-quali
    - `npx tsx scripts/exam-changes.ts record --dir "$dir"`. It reports any result file it could not
      use; those exams stay unscanned and come round in a later chunk.
    - Commit `audits/exam-changes/` ("Exam change scan <season>: N exams") and push.
-4. **Report** after each chunk, in a few lines: scanned so far, how many with changes, the
+4. **Unclear ones.** When every exam is scanned, run chunks with `next --unclear` (official sites
+   that were blocked or down) once more; record overwrites their entries.
+5. **Report** after each chunk, in a few lines: scanned so far, how many with changes, the
    high-confidence confirmed ones this chunk (exam, date, change), and how many are left. Then start
    the next chunk unless John said how many to do or says stop.
 

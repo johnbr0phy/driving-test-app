@@ -64,6 +64,7 @@ test("the report lists every change by date", () => {
 
 test("pages are read as plain text", () => {
   assert.equal(pageText("<html><script>x()</script><p>Fee &amp; rules</p><p>From 2027</p></html>"), "Fee & rules\nFrom 2027");
+  assert.equal(pageText("<p>Driver&#039;s &#x2014; Handbook &times;</p>"), "Driver's \u2014 Handbook ×");
 });
 
 test("the scan runs on the subscription and edits nothing but its results", () => {

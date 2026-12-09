@@ -131,6 +131,9 @@ export function pageText(html: string): string {
     .replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"')
     .replace(/&#39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&times;/g, "×")
     .replace(/[ \t]+/g, " ")
     .replace(/ *\n\s*/g, "\n")
     .trim();

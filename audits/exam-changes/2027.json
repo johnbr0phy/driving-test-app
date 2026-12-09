@@ -21,6 +21,15 @@
     "https://www.aat.org.uk/about-aat/qualification-development"
    ]
   },
+  "abo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ABO-NCLE Basic exam page, which links the February 2025 handbook and announces no new outline, format, fee or policy for 2027. One search found no official 2027 notice.",
+   "changes": [],
+   "checked": [
+    "https://www.abo-ncle.org/ABONCLE/ABONCLE/Exams/ABO-NCLE-Exams/ABO-NCLE-Basic-Exam.aspx"
+   ]
+  },
   "accafa": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -48,6 +57,27 @@
    "checked": [
     "https://accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f3/session-cbe-introduction/financial-accounting-fa-essentials-on-one-page.html",
     "https://www.accaglobal.com/content/dam/accarelaunch/ila/exam-artefacts/applied-knowledge/k1-financial-accounting/K1%20Jul27-%20Aug28%20Syllabus%20and%20Study%20Guide.pdf"
+   ]
+  },
+  "accama": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The MA/FMA study guide for Sept 2026 to June 2027 shows no change, but ACCA's future-qualification pages say Knowledge level exams (K2 Management Accounting, replacing MA/FMA) become on-demand from July 2027. Read the timeline page; the K2 detail came from an official-domain search snippet.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "sunset",
+     "what": "ACCA replaces the Applied Knowledge / FIA papers with a redesigned Knowledge level (K1 Financial Accounting, K2 Management Accounting, K3 Business Law) taken on demand from July 2027, with a new exam platform and question types.",
+     "affects": "MA/FMA name, the 2-hour fixed-session format, Section A/B structure, 50% pass mark and the syllabus may be replaced by K2; check the guidance pack.",
+     "source": "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification/timeline.html",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f2/syllabus-study-guide.html",
+    "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification/timeline.html",
+    "https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification.html"
    ]
   },
   "accuplacer": {
@@ -474,6 +504,15 @@
     "https://www.arrt.org/news"
    ]
   },
+  "arrtmammo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The ARRT content specifications index lists only the 2025 Mammography document (effective Sept 1, 2025) and no 2027 version; one search found 2027 specs for other disciplines and the fee rise took effect Jan 2026.",
+   "changes": [],
+   "checked": [
+    "https://www.arrt.org/arrt-reference-documents/by-document-type/examination-content-specifications/"
+   ]
+  },
   "arrtmri": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -881,6 +920,16 @@
     "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
     "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
     "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-revisions.html"
+   ]
+  },
+  "awssap": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the AWS certification page and a search on the official AWS domains: SAP-C03 (since 2026-11-17), 75 questions, 180 minutes, 300 USD and 14-day retake all match Tigertest; nothing is announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
+    "https://aws.amazon.com/certification/faqs/"
    ]
   },
   "awssoa": {
@@ -1495,6 +1544,15 @@
    "checked": [
     "https://red-seal.ca/eng/trades/refrig-ac-mech/exam-information.shtml",
     "https://skilledtradesbc.ca/media/2918/download"
+   ]
+  },
+  "carssteam": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Red Seal exam information page describes the current 130-question exam on the 2022 standard and announces nothing for 2027; one search found no new standard.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/steamfitpipefit/exam-information.shtml"
    ]
   },
   "carstruck": {
@@ -3829,6 +3887,36 @@
     "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf"
    ]
   },
+  "faaamp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "FAA pages returned 403 to fetch, so I used one search whose official faa.gov results (November and October 2026 Airman Testing Community Advisories) state AMP test changes are slated for 2027 and the PSI knowledge-test platform moves in early 2027; FAA-S-ACS-1 itself shows no 2027 revision.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "FAA says modifications to the Powerplant (AMP) knowledge test, following the AMG (April 20, 2026) and AMA (July 20, 2026) changes, are expected to be implemented in 2027.",
+     "affects": "AMP test content and blueprint weighting; the 100-question, 2-hour, 70% description and subject-area percentages may need rechecking once published",
+     "source": "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "notice",
+     "what": "FAA's testing vendor PSI moves the knowledge test system, with a launch date of January 26, 2027 (first quarter 2027 in the October edition); existing appointments carry over.",
+     "affects": "how and where candidates book and sit the test; no question content",
+     "source": "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.faa.gov/training_testing/testing/acs",
+    "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+    "https://www.faa.gov/training_testing/testing/ATCA_October_2026.pdf"
+   ]
+  },
   "faacax": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -3895,6 +3983,15 @@
     "https://ht.nyc-business.nyc.gov/nycbusiness/description/cof-f03",
     "https://www.nyc.gov/site/fdny/codes/fire-code/fire-code.page",
     "https://www.nyc.gov/site/fdny/codes/fire-department-rules/fire-dept-rules.page"
+   ]
+  },
+  "fdnys12": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The FDNY S-12 page announces no 2027 change to format, fee or study material, and one search found nothing official for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nyc.gov/site/fdny/business/all-certifications/cof-s12.page"
    ]
   },
   "ffi": {
@@ -4044,6 +4141,15 @@
     "https://www.myfloridacfo.com/division/agents/licensing/agents-and-adjusters/exams"
    ]
   },
+  "flpersonal": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Pearson VUE's Florida Insurance Content Outlines (#121003, 11/2026): the Personal Lines (20-44) outline for exams on/after January 1, 2027 is the same as the 2026 one (100 scored + 8 pretest, 2 hours); only the effective date changes, which Tigertest already states.",
+   "changes": [],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf"
+   ]
+  },
   "fmgadmin": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -4052,6 +4158,16 @@
    "checked": [
     "https://training.fortinet.com/local/staticpage/view.php?page=fortimanager_administrator_exam",
     "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams"
+   ]
+  },
+  "fnp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NPCB FNP exam page and searched the official domain: format (150 questions), domains and 3 attempts per year match Tigertest; no 2027 blueprint, fee or policy change announced.",
+   "changes": [],
+   "checked": [
+    "https://aanpcert.org/certify/fnp-exam/",
+    "https://www.aanpcert.org/certify/fnp-exam/"
    ]
   },
   "foodhandler": {
@@ -4524,6 +4640,16 @@
     "https://ncvec.org"
    ]
   },
+  "hazwoper": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read OSHA's 1910.120 page and HAZWOPER standards page: no amendment, withdrawal or 2027 effective date announced (last amendment 2019). Only pending items seen are the 2024 emergency response proposal with minimal HAZWOPER cross-reference edits and a 2026 paperwork notice, neither with a 2027 date.",
+   "changes": [],
+   "checked": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.120",
+    "https://www.osha.gov/hazardous-waste/standards"
+   ]
+  },
   "hesi": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -4959,6 +5085,15 @@
     "https://www.nationaltransport.ie/taxi/driver-licensing/applying-for-an-spsv-driver-licence/the-spsv-driver-entry-test/"
    ]
   },
+  "ihsile": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the IHS ILE page: 105 questions, 120 minutes, 2022-edition reference course, competency model dated January 2026; no new outline, fee, format or 2027 date is announced and the exam is not retired.",
+   "changes": [],
+   "checked": [
+    "https://www.ihsinfo.org/licensing-education/become-a-hearing-aid-specialist/licensing-exams-preparation/international-licensing-examination-for-hearing-healthcare-professionals-ile/"
+   ]
+  },
   "iimcat": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -5149,6 +5284,16 @@
    "summary": "The OIC exam and licensing pages returned 404 and the candidate bulletin could not be read; a search of official domains only showed older rulemaking (prelicensing education removed in 2023-24), nothing for 2027.",
    "changes": [],
    "checked": []
+  },
+  "isaarborist": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The ISA Certified Arborist Program Guide (revised August 2025) still shows 200 questions, 3.5 hours, 76% and the 2022 job task analysis outline; a snippet-level search on isa-arbor.com found no 2027 announcement (the PDF text itself was unreadable by fetch, and the guide only says content and passing score may change with a new JTA).",
+   "changes": [],
+   "checked": [
+    "https://www.isa-arbor.com/Portals/0/Assets/PDF/Certification-Applications/Cert-Exam-Outline-CA.pdf",
+    "https://www.isa-arbor.com/portals/0/assets/pdf/certification-applications/cert-application-certified-arborist.pdf"
+   ]
   },
   "isc2cc": {
    "scannedAt": "2026-12-09",
@@ -5777,6 +5922,35 @@
     "https://aiiasia.org/programmes/pre-contract-examination-for-insurance-agents-pceia/"
    ]
   },
+  "nabnha": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NAB's Domains of Practice page says the 2026 Professional Practice Analysis produced nine stand-alone domains, reflected in exams published July 1, 2027, with enhanced score reporting from the same date; the 2022 domains stay in effect through June 30, 2027. NAB says the content expected of administrators does not change; item counts, passing score and time are not stated as changed.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "outline",
+     "what": "NAB replaces the 2022 NHA domains (Care, Services and Supports; Operations; Environment and Quality) with nine stand-alone Domains of Practice from the 2026 Professional Practice Analysis, reflected in exams starting July 1, 2027.",
+     "affects": "Domain names and weights in the facts box and blueprint (Care 45%, Operations 28%, Environment and Quality 27%) and topic groupings; the underlying knowledge is stated to be unchanged.",
+     "source": "https://nabweb.org/nab-domains-of-practice",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "notice",
+     "what": "Enhanced score reporting begins with examinations starting July 1, 2027.",
+     "affects": "Description of how results are reported (scaled score 50-150); no change to the pass mark is stated.",
+     "source": "https://nabweb.org/nab-domains-of-practice",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://nabweb.org/nab-domains-of-practice",
+    "https://nabweb.org/exam-info"
+   ]
+  },
   "nailtech": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5867,6 +6041,16 @@
     "https://jcnde.ada.org/-/media/project/ada-organization/ada/jcnde/files/nbdhe_candidate_guide.pdf"
    ]
   },
+  "nbefuneral": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Conference FAQ and candidates pages (fee $285 per section, Pearson computer delivery, same item counts); neither announces any 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://theconferenceonline.org/faq/",
+    "https://theconferenceonline.org/candidates/"
+   ]
+  },
   "nccco": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5877,6 +6061,15 @@
     "https://ccocert.org/en/news-and-events/",
     "https://ccocert.org/en/certifications/mobile-crane-operator/",
     "https://ccocert.org/wp-content/uploads/2026/06/mobile-crane-operator-candidate-handbook_111424-en.pdf"
+   ]
+  },
+  "ncccorigger": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "CCO handbooks index lists both Rigger and Signalperson handbooks still at January 15, 2025 with no announced 2027 changes; nccco.org was not needed.",
+   "changes": [],
+   "checked": [
+    "https://ccocert.org/en/handbooks-forms/"
    ]
   },
   "nccptcpt": {
@@ -5916,6 +6109,26 @@
    "checked": [
     "https://www.nbcc.org/exams/nce",
     "https://www.cce-global.org/Assets/exams/NCE_exam_spec_2027.pdf"
+   ]
+  },
+  "ncle": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ABO-NCLE homepage gave nothing; one search on the official domain (snippet of its FAQ, counted as read) says the exam fee rises on 2026-10-01 and that content and passing standards are not changing; a revised Basic handbook is to be posted, undated.",
+   "changes": [
+    {
+     "date": "2026-10-01",
+     "kind": "fee",
+     "what": "ABO and NCLE certification exam fee becomes $275 (practical $125, basic plus practical combined $300).",
+     "affects": "Any exam fee figure stated for the NCLE Basic exam.",
+     "source": "https://www.abo-ncle.org/ABONCLE/ABONCLE/NEW/FAQ.aspx",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.abo-ncle.org/",
+    "https://www.abo-ncle.org/ABONCLE/ABONCLE/NEW/FAQ.aspx"
    ]
   },
   "nclex": {
@@ -6208,6 +6421,15 @@
     "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/pubs/testingHbk/education/mlo_testing/mlo_test_guide/mlo_testing_hbk_intro.html"
    ]
   },
+  "nobat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Sjofartsdirektoratet licence page: 50 questions, one hour, 80% unchanged; no 2027 change announced (only an undated wish to add the licence to the digital certificate system).",
+   "changes": [],
+   "checked": [
+    "https://www.sdir.no/fritidsbat/sertifikater/batforerbevis/batforerbevis/"
+   ]
+  },
   "nocarb": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -6226,6 +6448,47 @@
     "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/",
     "https://www.vegvesen.no/globalassets/forerkort/ta-forerkort/temaliste-til-teoriprove-klasse-b-bokmal.pdf?v=49e1e7",
     "https://www.vegvesen.no/en/driving-licences/driving-licence-holders/changes-to-driving-licence-rules-in-norway/when-and-why-changing-driving-licence-rules-in-norway/"
+   ]
+  },
+  "nodrosje": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Statens vegvesen taxi theory test page and ran one site-restricted search: 35 questions, 60 minutes, 85% unchanged; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.vegvesen.no/forerkort/yrkessjafor/drosjesjafor/teoriproven-for-drosje/",
+    "https://www.vegvesen.no/en/driving-licences/driver-training/theory-test/taking-the-theory-test/"
+   ]
+  },
+  "nojeger": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Landbruksdirektoratet course and exam page (updated 1 Oct 2026): format unchanged, exam fee 390 kr, study plan of 1 July 2026 already reflected; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.landbruksdirektoratet.no/nb/jakt-og-fangst/jegerproven/jegerprove-kurs-og-eksamen"
+   ]
+  },
+  "nomc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Statens vegvesen theory test page: A1/A2/A 40 questions, 90 minutes, 34 correct unchanged; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/"
+   ]
+  },
+  "nosamfunn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read HK-dir's pages on both tests, UDI's citizenship test page and UDI's permanent-residence change notice. They state the same format (36/32/24 and 38/34/26, 60 minutes) as Tigertest; HK-dir only says it is preparing a move to a new test system, with no date or change to content, format, fee or pass mark. UDI's civics-test requirement for permanent residence took effect 1 Sept 2025, more than 12 months ago.",
+   "changes": [],
+   "checked": [
+    "https://prove.hkdir.no/statsborgerprove",
+    "https://prove.hkdir.no/statsborgerprove/les-om-proven-statsborgerprove",
+    "https://prove.hkdir.no/samfunnskunnskapsprove/les-om-proven-samfunnskunnskap",
+    "https://www.udi.no/ord-og-begreper/prove-i-samfunnskunnskap-statsborgerprove-for-a-fa-norsk-statsborgerskap/",
+    "https://www.udi.no/viktige-meldinger/endringer-i-kravene-om-norsk-og-samfunnskunnskap-permanent-oppholdstillatelse/"
    ]
   },
   "notary": {
@@ -6357,6 +6620,16 @@
    "checked": [
     "https://gunsafety.ny.gov/frequently-asked-questions-new-concealed-carry-law",
     "https://gunsafety.ny.gov/firearm-safety-training-standards"
+   ]
+  },
+  "nycfood": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "NYC course detail and online course pages show 50 questions, 1 hour, 70%, $24 exam fee, in-person exam; no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://a816-healthpsi.nyc.gov/prjfpc/F2964_CourseDetail.aspx",
+    "https://www.nyc.gov/site/doh/business/health-academy/food-protection-online-free.page"
    ]
   },
   "nyctlc": {
@@ -7981,6 +8254,16 @@
    "changes": [],
    "checked": []
   },
+  "rydayskip": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the RYA Day Skipper Theory course page and the RYA books change log; neither announces any 2026/2027 change. The Digital First syllabus update (Shorebased Notes 3rd edition, 2024) is already in force and already reflected in the electronic-charts topic.",
+   "changes": [],
+   "checked": [
+    "https://www.rya.org.uk/course-finder/day-skipper-theory-course/",
+    "https://www.rya.org.uk/shop/publishing-information/books-change-log/"
+   ]
+  },
   "safe": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -8423,6 +8706,15 @@
     "https://help.salesforce.com/s/articleView?id=005298965&language=en_US&type=1"
    ]
   },
+  "sgbcp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "SCI exam details page still shows 40 questions, 45 minutes, 70%; the BCP 8th edition took effect 3 August 2026 (already in the brief); the notice PDF was unreadable but no 2027 change appears.",
+   "changes": [],
+   "checked": [
+    "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM"
+   ]
+  },
   "sgbtt": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -8560,6 +8852,25 @@
    "checked": [
     "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Online-Learning-Portal",
     "https://www.police.gov.sg/Media-Hub/News/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license"
+   ]
+  },
+  "sgsecurity": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the SPF PWM requirements page: the one-off extension for existing officers to complete the OBSE and PRSF modules ends 31 Dec 2026, mandatory for continued deployment from 1 Jan 2027. No change to licence validity, fees or BLU units announced.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Existing Security Officers must have completed the OBSE module (Senior Security Officers the PRSF module) for continued deployment; the one-off extension from 31 Dec 2025 ends.",
+     "affects": "Training and deployment notes only; the practice test covers the basic licensing units, not these modules.",
+     "source": "https://www.police.gov.sg/E-Services/Apply-for-Security-Officer-Licence/Security-Progressive-Wage-Model-Requirements",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.police.gov.sg/E-Services/Apply-for-Security-Officer-Licence/Security-Progressive-Wage-Model-Requirements"
    ]
   },
   "sgsnb": {
@@ -8975,6 +9286,34 @@
     "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/electrical-installation/2382-requirements-for-electrical-installations"
    ]
   },
+  "uk2391": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the City & Guilds 2391 page (handbooks v2.3/v2.4 April 2026, last registration 31 Aug 2028): nothing dated for 2027; BS 7671 A4 alignment of assessment tasks is only promised 'in due course', and Tigertest already follows A4.",
+   "changes": [],
+   "checked": [
+    "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/electrical-installation/2391-initial-and-periodic-electrical-inspection-and-testing"
+   ]
+  },
+  "ukaat3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "AAT spec v5.13 (23 Sep 2026) introduces a Finance Act 2026 version of Tax Processes for Businesses assessed from 25 January 2027; format and 70% pass mark otherwise unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-25",
+     "kind": "law",
+     "what": "Tax Processes for Businesses assessments from 25 January 2027 are based on Finance Act 2026 (FA26) instead of Finance Act 2025.",
+     "affects": "Tax Processes for Businesses: VAT and payroll rates, thresholds and allowances; Tigertest tax facts must follow FA26",
+     "source": "https://aat.org.uk/files/AAT-Level-3-Diploma-in-Accounting-qualification-specification.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://aat.org.uk/files/AAT-Level-3-Diploma-in-Accounting-qualification-specification.pdf"
+   ]
+  },
   "ukadi": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -9114,6 +9453,16 @@
    "changes": [],
    "checked": [
     "https://dmq.org.uk/qualifications/deer-stalking-qualification-1/"
+   ]
+  },
+  "ukefaw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the HSE first aid FAQs and L74 text (third edition, amended 2024); no 2027 change to EFAW is announced. The first-aid-training page returned 404 today.",
+   "changes": [],
+   "checked": [
+    "https://www.hse.gov.uk/firstaid/faqs.htm",
+    "https://www.hse.gov.uk/pubns/priced/l74.pdf"
    ]
   },
   "ukfaw": {
@@ -9280,6 +9629,13 @@
    "checked": [
     "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/6035-plumbing-craft"
    ]
+  },
+  "ukpts": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "Network Rail Training course page returned 503 and no official Network Rail page could be read today; only a provider-hosted copy of RT3170 Issue 11 and unofficial search results were seen, with no sign of a new issue or 2027 change.",
+   "changes": [],
+   "checked": []
   },
   "ukr01": {
    "scannedAt": "2026-12-09",
@@ -9516,6 +9872,15 @@
     "https://uptet.upessc.org/otr/info/"
    ]
   },
+  "uscgoupv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read eCFR 46 CFR 11.910 (current to 2026-12-07, last amended 2026-10-26) and search results on the Coast Guard credential rules; nothing changes the OUPV exam or requirements for 2027. The Jan 17 2027 course-completion deadline applies to training providers only; navcen.uscg.gov and federalregister.gov were blocked.",
+   "changes": [],
+   "checked": [
+    "https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11/subpart-I/section-11.910"
+   ]
+  },
   "vicsel": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -9607,6 +9972,16 @@
    "changes": [],
    "checked": [
     "https://wonderlic.com/science/cognitive-ability/"
+   ]
+  },
+  "wset3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the WSET Level 3 Award in Wines page and the specification PDF (Issue 2, 2022); no new issue, format or fee change for 2027 is announced. A June 2025 'WSET updates Level 3 Award' headline seen unofficially likely concerns Spirits.",
+   "changes": [],
+   "checked": [
+    "https://www.wsetglobal.com/qualifications/wset-level-3-award-in-wines/",
+    "https://www.wsetglobal.com/media/ugpjmqol/wset-l3wines-specification.pdf"
    ]
   },
   "zafirearm": {

@@ -5,8 +5,8 @@
  *
  *   npx tsx scripts/exam-changes.ts next --dir <dir> [--max 50] [--only id,id] [--season 2027]
  *     Picks up to --max exams not yet in audits/exam-changes/<season>.json
- *     (the DMV first, then the exams whose bank or landing changed longest
- *     ago) and writes one brief per exam, <dir>/<id>.md: what Tigertest states
+ *     (the DMV's 51 states first, each its own "dmv-<code>" scan, then the
+ *     exams whose bank or landing changed longest ago) and writes one brief per exam, <dir>/<id>.md: what Tigertest states
  *     about it (facts, fees), the start of its sources.md, its official URLs and
  *     their text fetched now (PDFs through pdftotext when it is installed).
  *     Prints the picked ids as a JSON list on the last line.
@@ -27,6 +27,9 @@ import { EXAMS_V2 } from "@/lib/v2/registry";
 import { EXAM_FACTS, examCostRows } from "@/lib/examFacts";
 import LANDING_DATES from "@/lib/landingDates.json";
 import SOURCES from "@/lib/examSources.json";
+import { states } from "@/data/states";
+import { stateLandingData } from "@/data/stateLandingData";
+import DMV_STATE_SOURCES from "@/data/dmvStateSources.json";
 import { changeReport, pageText, readScan, seasonOf, unscanned, type ChangeDb } from "@/lib/examChanges";
 
 const PAGE_CHARS = 6000;
@@ -41,10 +44,14 @@ const season = parseInt(flag("season") ?? String(seasonOf()), 10);
 const DB_DIR = join("audits", "exam-changes");
 const DB_PATH = join(DB_DIR, `${season}.json`);
 
-const names: Record<string, string> = { dmv: "US DMV written permit test (knowledge test), all 50 states and DC" };
+// The DMV covers 51 jurisdictions with their own laws and handbooks, so each state is its own
+// scan, "dmv-<code>" (dmv-ca), instead of one "dmv" entry.
+const dmvId = (code: string) => `dmv-${code.toLowerCase()}`;
+const names: Record<string, string> = {};
+for (const st of states) names[dmvId(st.code)] = `DMV written permit test: ${st.name}`;
 for (const e of ALL_EXAMS) names[e.id] = e.jurisdiction ? `${e.name} (${e.jurisdiction.name})` : e.name;
 for (const e of EXAMS_V2) names[e.id] = e.english?.fullName ?? e.name;
-const ALL = ["dmv", ...Object.keys(LANDING_DATES).filter((id) => id !== "dmv" && id in names)];
+const ALL = [...states.map((st) => dmvId(st.code)), ...Object.keys(LANDING_DATES).filter((id) => id !== "dmv" && id in names)];
 
 const readDb = (): ChangeDb => (existsSync(DB_PATH) ? JSON.parse(readFileSync(DB_PATH, "utf-8")) : { season, updated: today, exams: {} });
 
@@ -107,7 +114,26 @@ async function fetchPage(url: string): Promise<string> {
   }
 }
 
+async function stateBrief(exam: string): Promise<string> {
+  const st = states.find((x) => dmvId(x.code) === exam)!;
+  const info = stateLandingData[st.code];
+  const urls = [
+    ...new Set([info?.handbookUrl, ...((DMV_STATE_SOURCES as Record<string, { sources: { url: string }[] }>)[st.code]?.sources ?? []).map((x) => x.url)].filter(Boolean) as string[]),
+  ].slice(0, 3);
+  const pages: string[] = [];
+  for (const url of urls) pages.push(`### ${url}\n${await fetchPage(url)}`);
+  return (
+    [
+      `# ${names[exam]} (id ${exam}, state ${st.code})`,
+      `## What Tigertest states about ${st.name}'s written permit test\n- Given by: ${info?.testGivenBy ?? st.dmvName}\n- Questions: ${st.writtenTestQuestions}, pass with ${st.passCount}${info?.passRule ? ` (${info.passRule})` : ""}\n- Minimum permit age: ${st.minPermitAge}${info?.retakeInfo ? `\n- Retakes: ${info.retakeInfo}` : ""}${info?.onlineTestInfo ? `\n- Online test: ${info.onlineTestInfo}` : ""}\n- Handbook: ${info?.handbookName ?? "?"} (${info?.handbookUrl ?? "?"})${info?.notableRules?.length ? `\n- Rules stated on the page:\n${info.notableRules.map((r) => `  - ${r}`).join("\n")}` : ""}`,
+      "The practice bank has universal US driving questions plus at least 40 questions on this state's own laws, from its handbook.",
+      `## Official pages on file, fetched ${today}\n${pages.join("\n\n")}`,
+    ].join("\n\n") + "\n"
+  );
+}
+
 async function brief(exam: string): Promise<string> {
+  if (exam.startsWith("dmv-")) return stateBrief(exam);
   const facts = EXAM_FACTS[exam];
   const costs = examCostRows(exam);
   const urls = ((SOURCES as Record<string, string[]>)[exam] ?? []).slice(0, 3);
@@ -134,7 +160,7 @@ async function main() {
     if (!dir) throw new Error("next needs --dir");
     const only = flag("only")?.split(",").filter(Boolean);
     const max = parseInt(flag("max") ?? "50", 10);
-    const changed = (id: string) => (id === "dmv" ? "" : (LANDING_DATES as Record<string, string>)[id] ?? "");
+    const changed = (id: string) => (id.startsWith("dmv-") ? "" : (LANDING_DATES as Record<string, string>)[id] ?? "");
     const ordered = (only ?? ALL).filter((id) => id in names).sort((a, b) => changed(a).localeCompare(changed(b)) || a.localeCompare(b));
     const picks = unscanned(ordered, readDb(), max);
     mkdirSync(join(dir, "results"), { recursive: true });

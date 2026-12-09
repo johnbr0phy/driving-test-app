@@ -22,7 +22,7 @@ the database this builds. How it fits with the rest: `docs/claude/question-quali
    `claude/exam-changes-<season>`. Run `npm ci` if `node_modules` is missing.
 2. **Status.** `npx tsx scripts/exam-changes.ts status` and tell John how many are left.
 3. **One chunk.** Default 50 exams; never more than 60 (web searches are capped at 200 a turn for
-   the whole run, and each exam gets 2, the DMV 12).
+   the whole run, and each exam gets 2, each DMV state 3). The DMV is scanned per state (`dmv-ca` and so on, 51 scans, first in the order), so run the states as one chunk of 51.
    - `dir=<scratchpad>/exam-changes` (rm -rf it first), then
      `npx tsx scripts/exam-changes.ts next --dir "$dir" --max 50` (or `--only id,id`). The last line
      is the JSON list of ids.

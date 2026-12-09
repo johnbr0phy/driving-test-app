@@ -3,7 +3,7 @@ export const meta = {
   description: 'Scan each exam on the web for changes coming next season (outline, law, format, fee, retirement) and write one checked result per exam',
   whenToUse: 'The /scan-changes skill runs this on a chunk of exams whose briefs scripts/exam-changes.ts next wrote. Args {dir, ids, season, today, perAgent, model}.',
   phases: [
-    { title: 'Scan', detail: 'one agent per group of exams: official pages and a couple of searches each, a result file per exam' },
+    { title: 'Scan', detail: 'one agent per group of exams (DMV states apart): official pages and 2 to 3 searches each, a result file per exam' },
     { title: 'Confirm', detail: 'a second reader opens the source of every change found and marks it confirmed or not' },
   ],
 }
@@ -18,12 +18,12 @@ const MODEL = A.model || 'sonnet'
 if (!DIR || !IDS.length || !SEASON || !TODAY) throw new Error('args: {dir, ids, season, today}')
 if (IDS.length > 60) throw new Error('at most 60 exams a run: web searches are capped at 200 a turn for the whole run')
 
-// The DMV covers 51 jurisdictions, so it gets its own agent and more searches.
-const BIG = { dmv: 12 }
+// DMV states ("dmv-ca") are grouped apart from other exams: their prompt and search budget differ.
+const isState = (x) => x.startsWith('dmv-')
 const groups = []
-for (const id of IDS.filter((x) => BIG[x])) groups.push([id])
-const rest = IDS.filter((x) => !BIG[x])
-for (let i = 0; i < rest.length; i += PER) groups.push(rest.slice(i, i + PER))
+for (const list of [IDS.filter(isState), IDS.filter((x) => !isState(x))]) {
+  for (let i = 0; i < list.length; i += PER) groups.push(list.slice(i, i + PER))
+}
 log(`${IDS.length} exams in ${groups.length} groups`)
 
 const RESULT = `{"verdict": "change" | "none" | "unclear",
@@ -79,9 +79,9 @@ const CONFIRM = {
 const results = await pipeline(
   groups,
   (group, _item, i) => {
-    const searches = BIG[group[0]] || 2
-    const dmv = group[0] === 'dmv'
-      ? `\nThe DMV brief covers the written permit test in all 50 states and DC. Look for state traffic laws and driver handbook changes taking effect in ${SEASON} that a permit test would ask about (new offenses, phone and distraction rules, move-over, speed, school bus, BAC, new handbook editions), and any state changing its knowledge test format. One change per state law, with the state's name first in "what" and the state's own legislature or DMV page as the source.`
+    const searches = isState(group[0]) ? 3 : 2
+    const dmv = isState(group[0])
+      ? `\nThese are US states' written permit (knowledge) tests. For each state look for: traffic laws taking effect in ${SEASON} (or since early ${SEASON - 1}) that a permit test asks about (phone and distraction rules, move-over, speed limits, school buses, right of way, impaired driving and BAC, seat belts and child seats, new offenses and points); teen permit and graduated licensing changes (ages, holding periods, supervised hours, driver education, passenger and night limits); a new edition of the state's driver handbook; and changes to the knowledge test itself (number of questions, pass mark, languages, online testing). Use the state legislature's or the DMV's own pages as sources; search e.g. "<state> new traffic laws ${SEASON}", "<state> DMV new laws January 1 ${SEASON}". Name the state first in "what".`
       : ''
     return agent(`${SCAN_RULES.replace('SEARCHES', String(searches))}${dmv}
 

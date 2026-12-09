@@ -87,6 +87,18 @@
     "https://www.act.org/content/act/en/products-and-services/the-act.html"
    ]
   },
+  "adjuster": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Pearson VUE outlines on file (Indiana effective Nov 26, 2025; Georgia effective Oct 22, 2024, rev 09/2026; NC effective Mar 2, 2026) and the Pearson VUE Indiana insurance page; none announces a 2027 change. A search found no official 2027 outline. Not a gap: the outlines already in the bank are current.",
+   "changes": [],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121501.pdf",
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121102.pdf",
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/123415.pdf",
+    "https://www.pearsonvue.com/us/en/in/insurance.html"
+   ]
+  },
   "aedhapharm": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -1483,6 +1495,16 @@
     "https://www.criteriacorp.com/candidates/ccat-prep"
    ]
   },
+  "ccht": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NNCC CCHT page (150 questions, 3 hours, standard score 95, fee $225) and the 2021 test specifications; both match Tigertest and announce nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nncc-exam.org/certification/ccht",
+    "https://www.nncc-exam.org/sites/default/files/cchtSpecifications_2021_08272021.pdf"
+   ]
+  },
   "ccma": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -2102,6 +2124,16 @@
     "https://www.aapc.com/certifications/crc/taking-the-crc-exam"
    ]
   },
+  "crcst": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the HSPA CRCST page (150 questions, 3 hours, $140, 400 hours, outline updated November 2023) and the certification program updates page; only CHL eligibility changes are announced, nothing for CRCST in 2027. One search on myhspa.org found no new CRCST outline.",
+   "changes": [],
+   "checked": [
+    "https://myhspa.org/certification/certification-overview/certified-registered-central-service-technician-crcst/",
+    "https://myhspa.org/certification/certificationprogramupdates/"
+   ]
+  },
   "crfsc": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -2160,6 +2192,17 @@
     "https://www.citb.co.uk/courses-tests/health-safety-and-environment-hse-test/operatives-test",
     "https://www.citb.co.uk/courses-and-qualifications/hse-test-and-cards/about-hse-test/",
     "https://www.cscs.uk.com/frequently-asked-questions/test/"
+   ]
+  },
+  "cslblaw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read CSLB study guide 13E-LAW (03-2026), the industry bulletins list (latest 24 Aug 2026) and the 2026 new laws bulletin; no new outline, exam format or fee change announced for 2027 (the workers' comp exemption process deadline of 2027 is a board duty, not a candidate change).",
+   "changes": [],
+   "checked": [
+    "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf",
+    "https://www.cslb.ca.gov/Media_Room/Industry_Bulletins/",
+    "https://www.cslb.ca.gov/Resources/IndustryBulletins/2026/New%20Laws.FINAL.pdf"
    ]
   },
   "cssgb": {
@@ -3518,6 +3561,37 @@
     "https://info.nhanow.com/hubfs/Test%20Plans/2023%20ExCPT%20Test%20Plan.pdf"
    ]
   },
+  "faaama": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "FAA pages blocked direct fetch (403); one search on faa.gov returned snippets of FAA advisories, used as official reading (medium). They say AMA test changes were activated 2026-07-20, further modifications to AMG/AMA/AMP tests are anticipated in 2027, and PSI launches a new knowledge test platform 2027-01-26.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "FAA says modifications to the AMG, AMA and AMP knowledge tests based on exam assessments are anticipated to be implemented in 2027 (the FAA says question content is not changed and questions stay aligned to ACS codes).",
+     "affects": "Possible changes to AMA test composition; Tigertest's 100 questions, 2 hours and 70% statement should be rechecked against the testing matrix.",
+     "source": "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "notice",
+     "what": "The FAA's testing vendor PSI launches a modernized airman knowledge test platform; scheduling and testing unavailable January 23 to 25, 2027.",
+     "affects": "Test delivery and booking notes only; no change to questions or pass mark.",
+     "source": "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.faa.gov/training_testing/testing/acs/Aviation_Mechanic_Certification_Standards.pdf",
+    "https://www.faa.gov/training_testing/testing/testing_matrix",
+    "https://www.faa.gov/training_testing/testing/September_2026_Special_Edition.pdf",
+    "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf"
+   ]
+  },
   "faacax": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -3562,6 +3636,18 @@
    ],
    "checked": [
     "https://www.faa.gov/training_testing/testing/acs"
+   ]
+  },
+  "fdnyf03": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the FDNY F-03 study booklet (rev. January 2026), the NYC Business F-03 page, the Fire Code page (2022 code, no newer edition) and the FDNY Rules page (no proposed rules; only a July 2026 ambulance fee rule). Nothing announced for 2027. A web search found no official change.",
+   "changes": [],
+   "checked": [
+    "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-f03-noe-study-materials.pdf",
+    "https://ht.nyc-business.nyc.gov/nycbusiness/description/cof-f03",
+    "https://www.nyc.gov/site/fdny/codes/fire-code/fire-code.page",
+    "https://www.nyc.gov/site/fdny/codes/fire-department-rules/fire-dept-rules.page"
    ]
   },
   "ffi": {
@@ -3660,6 +3746,56 @@
    "checked": [
     "https://www.pearsonvue.com/us/en/fl/insurance.html",
     "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf"
+   ]
+  },
+  "flhealth": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Pearson VUE publication 121003 (11/2026) contains a separate outline effective January 1, 2027; I diffed the 2026 and 2027 Florida Agent's Health Insurance (2-40) outlines and the topics, 19/18/7/6/9/23/18 domain weights, 85 scored plus 10 pretest questions and 2-hour limit are identical. DFS notes exams are test-center only (OnVUE closed to new reservations); no 2027 fee or pass-mark change found.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "A new edition of the Florida Florida Agent's Health Insurance (2-40) content outline takes effect for exams taken on or after January 1, 2027; its topics, weights and format match the 2026 edition.",
+     "affects": "Which outline edition the practice bank cites (2026 to 2027); no topic, weight, question-count or time change, so questions stay valid.",
+     "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf",
+    "https://www.myfloridacfo.com/division/agents/licensing/agents-and-adjusters/exams"
+   ]
+  },
+  "fllifeonly": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Pearson VUE publication 121003 (11/2026) contains a separate outline effective January 1, 2027; I diffed the 2026 and 2027 Florida Agent's Life (2-14) outlines and the topics, 17.5/17.5/14/9/24/18 domain weights, 85 scored plus 10 pretest questions and 2-hour limit are identical. DFS notes exams are test-center only (OnVUE closed to new reservations); no 2027 fee or pass-mark change found.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "A new edition of the Florida Florida Agent's Life (2-14) content outline takes effect for exams taken on or after January 1, 2027; its topics, weights and format match the 2026 edition.",
+     "affects": "Which outline edition the practice bank cites (2026 to 2027); no topic, weight, question-count or time change, so questions stay valid.",
+     "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf",
+    "https://www.myfloridacfo.com/division/agents/licensing/agents-and-adjusters/exams"
+   ]
+  },
+  "fmgadmin": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Fortinet exam page (FortiManager 7.6 Administrator, 30-40 questions, 70 min, English/Japanese) and the NSE exam release notices; both match what Tigertest states and list no 2027 entries.",
+   "changes": [],
+   "checked": [
+    "https://training.fortinet.com/local/staticpage/view.php?page=fortimanager_administrator_exam",
+    "https://helpdesk.training.fortinet.com/support/solutions/articles/73000659982-nse-exam-release-notices-new-and-discontinued-exams"
    ]
   },
   "foodhandler": {
@@ -3874,6 +4010,16 @@
     "https://services.google.com/fh/files/misc/professional_cloud_architect_exam_guide_english.pdf"
    ]
   },
+  "gcppde": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the certification page (2 h, 40-50 questions, $200, English and Japanese, renewal $100) and the standard exam guide; nothing announced for 2027. The guide revision of December 2025 is the one the bank already models (one search showed it only via a Google-hosted file name).",
+   "changes": [],
+   "checked": [
+    "https://cloud.google.com/learn/certification/data-engineer",
+    "https://services.google.com/fh/files/misc/professional_data_engineer_exam_guide_english.pdf"
+   ]
+  },
   "gcsecs": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -4022,6 +4168,15 @@
     "https://www.yme.gov.gr/metafores/adeies-odigisis/theoritiki-exetasi-ypopsifion-odigon-meso-i-y-mstheyo"
    ]
   },
+  "grol": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the FCC types-licenses page (readable in the brief); fcc.gov/node/182085 and the program page returned 403. One search found no FCC notice changing Element 1 or 3 pools or pass marks for 2027 (the 2027 date seen belongs to the amateur General pool).",
+   "changes": [],
+   "checked": [
+    "https://www.fcc.gov/types-licenses"
+   ]
+  },
   "grsecurity": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -4030,6 +4185,16 @@
    "checked": [
     "https://www.eoppep.gr/",
     "https://www.eoppep.gr/exetaseis-pistopoiisi/prosopiko-idiotikis-asfaleias/"
+   ]
+  },
+  "gulfmd": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCFHS 2026 SMLE blueprint (already what Tigertest states) and the SCFHS news page; nothing announced for 2027 for the SMLE (the 2026-10-26 notice covers only Saudi Board exams). One search returned nothing relevant.",
+   "changes": [],
+   "checked": [
+    "https://scfhs.org.sa/sites/default/files/2026-05/Saudi%20Medical%20Licensure%20Examination%20%28SMLE%29%20Blueprint_2026_0.pdf",
+    "https://scfhs.org.sa/en/node/1431"
    ]
   },
   "gulfrn": {
@@ -4149,6 +4314,46 @@
    "changes": [],
    "checked": [
     "https://www.hksi.org/en/qualification/practising-qualifications/licensing-examination-for-securities-and-futures-intermediaries/overview/"
+   ]
+  },
+  "hklesfi7": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the HKSI LE overview (format 60/90 or 40/60, fees HKD1,620 unchanged, no 2027 syllabus entry for this paper) and the study guide notice: the Paper 7 (Financial Markets) study guide moves to version 3.7, with exam questions based on it from 9 December 2026. The change log inside the guide itself was not readable.",
+   "changes": [
+    {
+     "date": "2026-12-09",
+     "kind": "outline",
+     "what": "LE Paper 7 (Financial Markets) study guide updated to version 3.7; exam questions are based on it from 9 December 2026 (previous version 3.6).",
+     "affects": "Topic content and facts tested may shift versus the syllabus effective 1 March 2026 that the bank is built on; the brief still cites the March 2026 syllabus and older guide.",
+     "source": "https://www.hksi.org/en/latest-news/the-study-guide-for-le-paper-2-3-4-7-and-8-are-updated-for-examinations-from-9-december-2026-onwards/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.hksi.org/en/qualification/examinations/licensing-examination-for-securities-and-futures-intermediaries/overview/",
+    "https://www.hksi.org/en/latest-news/the-study-guide-for-le-paper-2-3-4-7-and-8-are-updated-for-examinations-from-9-december-2026-onwards/"
+   ]
+  },
+  "hklesfi8": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the HKSI LE overview (format 60/90 or 40/60, fees HKD1,620 unchanged, no 2027 syllabus entry for this paper) and the study guide notice: the Paper 8 (Securities) study guide moves to version 3.7, with exam questions based on it from 9 December 2026. The change log inside the guide itself was not readable.",
+   "changes": [
+    {
+     "date": "2026-12-09",
+     "kind": "outline",
+     "what": "LE Paper 8 (Securities) study guide updated to version 3.7; exam questions are based on it from 9 December 2026 (previous version 3.6).",
+     "affects": "Topic content and facts tested may shift versus the syllabus effective 1 March 2026 that the bank is built on; the brief still cites the March 2026 syllabus and older guide.",
+     "source": "https://www.hksi.org/en/latest-news/the-study-guide-for-le-paper-2-3-4-7-and-8-are-updated-for-examinations-from-9-december-2026-onwards/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.hksi.org/en/qualification/examinations/licensing-examination-for-securities-and-futures-intermediaries/overview/",
+    "https://www.hksi.org/en/latest-news/the-study-guide-for-le-paper-2-3-4-7-and-8-are-updated-for-examinations-from-9-december-2026-onwards/"
    ]
   },
   "hknurse": {
@@ -4384,6 +4589,15 @@
    "changes": [],
    "checked": [
     "https://www.theorytest.ie/general-information/faqs/"
+   ]
+  },
+  "iegarda": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The publicjobs Garda Trainee page covers only the 2026 competition (Stage 1 closed 21 July 2026); no 2027 competition, format or eligibility change is announced. A search found no 2027 competition either.",
+   "changes": [],
+   "checked": [
+    "https://publicjobs.ie/en/garda-trainee"
    ]
   },
   "iehcap": {
@@ -4943,6 +5157,28 @@
    "changes": [],
    "checked": []
   },
+  "kcna": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CNCF KCNA page (60 MCQ, $250 with one free retake, weights 44/28/16/12), the Linux Foundation important-instructions page (60 questions, 90 minutes) and the cncf/curriculum repo; none announces a 2027 change. One web search returned nothing relevant.",
+   "changes": [],
+   "checked": [
+    "https://www.cncf.io/training/certification/kcna/",
+    "https://docs.linuxfoundation.org/tc-docs/certification/important-instructions-mc",
+    "https://github.com/cncf/curriculum"
+   ]
+  },
+  "kcsa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Linux Foundation KCSA page (90 minutes, $250, domains 14/22/22/16/16/10), the important-instructions page and the cncf/curriculum repo; no 2027 change announced. The same page is a source for the KCNA search, which found nothing.",
+   "changes": [],
+   "checked": [
+    "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
+    "https://docs.linuxfoundation.org/tc-docs/certification/important-instructions-mc",
+    "https://github.com/cncf/curriculum"
+   ]
+  },
   "kenck": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5058,6 +5294,27 @@
     "https://www.nwea.org/news/"
    ]
   },
+  "masterelec": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ICC bulletin (Oct 12, 2026) keeps the National Master Electrician exam at 100 questions, 5 h, $120, 2023 NEC, 75% only; the 70/75 suite split from Dec 1, 2026 does not change it. The PSI Texas bulletin (updated 12/1/2026) moves state exams to the 2026 NEC from Sept 1, 2026.",
+   "changes": [
+    {
+     "date": "2026-09-01",
+     "kind": "law",
+     "what": "Texas (PSI) Master Electrician exams are referenced to the 2026 NEC instead of the 2023 NEC from September 1, 2026.",
+     "affects": "Code edition and NEC article rules tested on state exams; the bank is written to the 2023 NEC, and the Texas exam has separate NEC Knowledge and Calculations portions (70% each).",
+     "source": "https://test-takers.psiexams.com/api/content/bulletin/5879",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.iccsafe.org/wp-content/uploads/2024-National_Contractor_Bulletin.pdf",
+    "https://www.iccsafe.org/credentialing/contractor-trades/",
+    "https://test-takers.psiexams.com/api/content/bulletin/5879"
+   ]
+  },
   "mblex": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5136,6 +5393,16 @@
    "changes": [],
    "checked": [
     "https://legislation.mt/getpdf/6022ba10bc827214c09ac2bb"
+   ]
+  },
+  "mtlptv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Transport Malta pages returned 403; the legislation.mt consolidation page (point in time 29/07/2026) shows nothing pending, and one site-restricted search snippet on transport.gov.mt showed only the 29 July 2026 regime already stated by Tigertest and no 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://legislation.mt/eli/sl/65.33/eng",
+    "https://www.transport.gov.mt/Land/Professional-Transport-Services/Becoming-a-Passenger-Transport-Operator/Light-Passenger-Transport-Services/Changes-Effective-from-29-July-2026-7961"
    ]
   },
   "mtmoto": {
@@ -5278,6 +5545,16 @@
     "https://ccocert.org/wp-content/uploads/2026/06/mobile-crane-operator-candidate-handbook_111424-en.pdf"
    ]
   },
+  "nccptcpt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NCCPT FAQ (140 items, 125 scored, 2 hours) and the exam outline; no 2027 outline or format change announced in official pages or an official-domain search.",
+   "changes": [],
+   "checked": [
+    "https://nccpt.issaonline.com/pages/faq",
+    "https://cdn.shopify.com/s/files/1/0948/2662/7368/files/NCCPT-CPT_Exam_Content_Outline.pdf?v=1762376228"
+   ]
+  },
   "nce": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -5356,6 +5633,35 @@
     "https://www.ncctinc.com/forms-and-documents",
     "https://www.ncctinc.com/Documents/MA%20Detailed%20Test%20Plan.pdf",
     "https://www.ncctinc.com/Documents/CandidateHandbook.pdf"
+   ]
+  },
+  "ncmhce": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The NBCC NCMHCE Examination Specifications effective July 1, 2027 (read as PDF) confirm the new format and add a new six-domain blueprint from a 2024-2025 work analysis and ICD-11-CM as a reference; Tigertest states the format but its content split is the old outline.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "format",
+     "what": "NCMHCE moves to 10 case studies of 9-15 four-option questions each, 130-150 questions in all (30-50 field-test), 225 minutes, scaled scores 100-500 with 360 to pass.",
+     "affects": "Case count, question count, time, pass mark and score reporting on the practice test.",
+     "source": "https://www.cce-global.org/Assets/exams/NCMHCE_exam_spec_2027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "outline",
+     "what": "New blueprint of six domains: Professional Development and Counselor Self-Awareness 15%, Intake and Assessment 18%, Treatment Planning and Continuity of Care 15%, Provision of Counseling Interventions 20%, Indirect Client Care 12%, Legal and Ethical Compliance 20%; ICD-11-CM appears alongside DSM-5-TR.",
+     "affects": "Topic weights (current 30/25/15/15/15 split), new Indirect Client Care topics, diagnosis coding references.",
+     "source": "https://www.cce-global.org/Assets/exams/NCMHCE_exam_spec_2027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nbcc.org/assets/exam/ncmhce_content_outline.pdf",
+    "https://www.cce-global.org/Assets/exams/NCMHCE_exam_spec_2027.pdf"
    ]
   },
   "ncpt": {
@@ -5558,6 +5864,26 @@
     "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/pubs/testingHbk/education/mlo_testing/mlo_test_guide/mlo_testing_hbk_intro.html"
    ]
   },
+  "nocarb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Statens vegvesen test format (45 questions, 90 min, 38 to pass) and the August 2020 topic list are unchanged; the agency announces EU driving licence directive changes starting 26 November 2027 (alternatively-fuelled vehicles), with theory tests to be updated later.",
+   "changes": [
+    {
+     "date": "2027-11-26",
+     "kind": "law",
+     "what": "EU Driving Licence Directive rules for alternatively-fuelled vehicles take effect in Norway; driver training and theory tests are to be updated as part of the changes, content not yet published.",
+     "affects": "Possible new questions on vehicle categories and licence entitlements; no confirmed change to the class B topic list, format or pass mark yet.",
+     "source": "https://www.vegvesen.no/en/driving-licences/driving-licence-holders/changes-to-driving-licence-rules-in-norway/when-and-why-changing-driving-licence-rules-in-norway/",
+     "confidence": "medium"
+    }
+   ],
+   "checked": [
+    "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/gjennomforing-av-teoriproven/",
+    "https://www.vegvesen.no/globalassets/forerkort/ta-forerkort/temaliste-til-teoriprove-klasse-b-bokmal.pdf?v=49e1e7",
+    "https://www.vegvesen.no/en/driving-licences/driving-licence-holders/changes-to-driving-licence-rules-in-norway/when-and-why-changing-driving-licence-rules-in-norway/"
+   ]
+  },
   "nptept": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5578,6 +5904,16 @@
     "https://www.fsbpt.org/Free-Resources/NPTE-Development"
    ]
   },
+  "nscacpt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "nsca.com returned 403 to WebFetch, so one search on the nsca.com domain was used (snippets of the exam description and the July 2026 handbook count as read, so medium confidence). They show the same 155 questions, fees of $300 member and $435 non-member, and eligibility as Tigertest states, and announce no 2027 change to the exam.",
+   "changes": [],
+   "checked": [
+    "https://www.nsca.com/certification/nsca-cpt/nsca-cpt-exam-description/",
+    "https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf"
+   ]
+  },
   "nswsel": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -5596,6 +5932,16 @@
    "checked": [
     "https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-a-selective-high-school/get-ready-for-the-selective-high-school-placement-test",
     "https://education.nsw.gov.au/news/latest-news/applications-to-open-for-2027-selective-school-entry.html"
+   ]
+  },
+  "nyctlc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the TLC driver education page (80 questions, 70%, PSI, up to 2 hours); it lists no 2027 change. The NYC Rules portal shows the driver license and education amendments still as proposed with no adoption or effective date, so nothing is dated.",
+   "changes": [],
+   "checked": [
+    "https://www.nyc.gov/site/tlc/drivers/driver-education.page",
+    "https://rules.cityofnewyork.us/rule/driver-license-and-education-amendments/"
    ]
   },
   "nzboat": {
@@ -5645,6 +5991,27 @@
     "https://www.firearmssafety.govt.nz/individual-licence/courses-and-education/firearms-safety-course-options",
     "https://www.firearmssafety.govt.nz/",
     "https://www.justice.govt.nz/about/news-and-media/news/regulations-made-to-support-new-arms-act/"
+   ]
+  },
+  "nzfirstaid": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NZQA skill standard PDF was unreadable (compressed), so a search on the NZQA domain was used. It shows unit standards 6401 and 6402 expire with last assessment on 31 December 2027, replaced by 41052 and 41053, which is exactly what Tigertest already states. Nothing new for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nzqa.govt.nz/nqfdocs/skills/pdf/41053.pdf",
+    "https://www.nzqa.govt.nz/nqfdocs/units/pdf/6401.pdf",
+    "https://www.nzqa.govt.nz/nqfdocs/units/pdf/6402.pdf"
+   ]
+  },
+  "nzforklift": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NZQA skill standard PDF was unreadable (compressed), so a search on the NZQA domain was used. It confirms unit standard 10851 has its last assessment date on 31 December 2027 and that 40735 (registered 24 July 2025, review 31 December 2030) replaces it, as Tigertest already states. No new 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://www.nzqa.govt.nz/nqfdocs/skills/pdf/40735.pdf",
+    "https://www.nzqa.govt.nz/nqfdocs/units/pdf/10851.pdf"
    ]
   },
   "nzham": {
@@ -6469,6 +6836,16 @@
     "https://www.peoplecert.org/en/news-and-announcements"
    ]
   },
+  "projectplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The CompTIA Project+ page still shows PK0-005 with a maximum of 90 questions, 90 minutes, a 710 pass mark and English, Japanese and Thai. A CompTIA search found no PK0-006, no Project+ draft objectives and no retirement notice.",
+   "changes": [],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/project/",
+    "https://www.comptia.org/en-em/resources/comptia-exam-objectives-under-development/"
+   ]
+  },
   "proserve": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -6583,6 +6960,16 @@
    "changes": [],
    "checked": [
     "https://qababoard.com/pages/?p=8977"
+   ]
+  },
+  "qudurat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ETEC GAT Test-Taker's Guide (dated 2026-08-03), which matches what Tigertest states; the Qiyas product page returned only a shell, and no 2027 change is announced in the guide.",
+   "changes": [],
+   "checked": [
+    "https://media.etec.gov.sa/media/fw4be5em/gat-general-aptitude-test-gattest-taker-s-guide-en.pdf",
+    "https://etec.gov.sa/en/centers/qiyas"
    ]
   },
   "r410a": {
@@ -7124,6 +7511,26 @@
    "changes": [],
    "checked": []
   },
+  "safe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Scaled Agile study guide (October 20, 2026) matches Tigertest: 45 questions, 90 minutes, 80% and the same domain weights. It lists $50 and $495 retakes and says details may change. A search on the Scaled Agile domain found no 2027 exam update.",
+   "changes": [],
+   "checked": [
+    "https://support.scaledagile.com/en/articles/13835858-exam-study-guide-ai-empowered-sa-safe-agilist-exam-for-leading-safe",
+    "https://support.scaledagile.com/en/articles/9791343-general-exam-retake-faqs"
+   ]
+  },
+  "samuroor": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the driving school regulation in the Umm Al-Qura gazette and the Traffic Law text; neither announces a 2027 change, and question count and pass mark remain unpublished.",
+   "changes": [],
+   "checked": [
+    "https://www.uqn.gov.sa/details?p=18426",
+    "https://www.kku.edu.sa/sites/default/files/2023-11/traffic_system.pdf"
+   ]
+  },
   "sat": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -7171,6 +7578,16 @@
    "changes": [],
    "checked": [
     "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900"
+   ]
+  },
+  "schoolbus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read eCFR 49 CFR 383.123 (current to 2026-12-07, no S-endorsement knowledge changes) and searched FMCSA/Federal Register; the only recent item is a late-2026 renewal of the NSTA skills-test (engine compartment pre-trip) exemption, which does not touch the knowledge test the practice bank covers.",
+   "changes": [],
+   "checked": [
+    "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-383/subpart-G/section-383.123",
+    "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
    ]
   },
   "secplus": {
@@ -7284,6 +7701,44 @@
     "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
    ]
   },
+  "series24": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read FINRA's series24 page: the only 2027 item is shorter retake waiting periods from January 19, 2027; outline, format and fee ($235) unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-19",
+     "kind": "notice",
+     "what": "Retake waiting periods drop from 30 to 15 days after the first and second failed attempts, and from 180 to 60 days after the third.",
+     "affects": "Retake policy facts and FAQ; Tigertest already mentions the January 19, 2027 change next to the old periods.",
+     "source": "https://www.finra.org/registration-exams-ce/qualification-exams/series24",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.finra.org/registration-exams-ce/qualification-exams/series24"
+   ]
+  },
+  "series6": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read FINRA's series6 page: the only 2027 item is shorter retake waiting periods from January 19, 2027; outline, format and fee ($100) unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-19",
+     "kind": "notice",
+     "what": "Retake waiting periods drop from 30 to 15 days after the first and second failed attempts, and from 180 to 60 days after the third.",
+     "affects": "Retake policy facts and FAQ; Tigertest already mentions the January 19, 2027 change next to the old periods.",
+     "source": "https://www.finra.org/registration-exams-ce/qualification-exams/series6",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.finra.org/registration-exams-ce/qualification-exams/series6"
+   ]
+  },
   "series63": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -7381,12 +7836,41 @@
     "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
    ]
   },
+  "serverplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CompTIA's blog announces a Server+ revision with beta Nov 12, 2026 to Feb 4, 2027 and general availability expected summer 2027; the certification page itself was read but does not mention SK0-006.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "outline",
+     "what": "A new Server+ exam (beta code SK1-006, objectives titled SK0-006) is expected to launch in summer 2027, the first revision in five years, replacing SK0-005 in time.",
+     "affects": "Exam code, domains and weights, and objectives topics in the SK0-005 based bank; retirement date of SK0-005 not yet published.",
+     "source": "https://www.comptia.org/en-us/blog/help-shape-the-next-comptia-server-certification/",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/server/",
+    "https://www.comptia.org/en-us/blog/help-shape-the-next-comptia-server-certification/"
+   ]
+  },
   "servicenowcsa": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
    "summary": "The official blueprint page is JavaScript-only and unreadable; one domain-limited search returned only the official January 2026 blueprint snippet (six domains, 60 questions, 90 minutes) and nothing announced for 2027.",
    "changes": [],
    "checked": []
+  },
+  "servingitright": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the official Serving It Right FAQs (35 questions, 80% pass, $40 plus tax with 3 attempts, 5-year certificate) and one search on the official domain; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.responsibleservicebc.gov.bc.ca/serving-it-right-faqs"
+   ]
   },
   "setrafik": {
    "scannedAt": "2026-12-09",
@@ -7477,6 +7961,45 @@
    "checked": [
     "https://www.scicollege.org.sg/Exam/ExamDetails/RES5",
     "https://www.mas.gov.sg/regulation/notices/notice-faa-n26"
+   ]
+  },
+  "sgm8": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCI M8 exam page (50 MCQ, 1 hour, 70%) and the regulatory study-text notice (RES5, M9, CM-LIP, CM-LIC, BCP, HI only); nothing announced for M8 in 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.scicollege.org.sg/Exam/ExamDetails/M8",
+    "https://www.scicollege.org.sg/docs/IMP_REGULATORY.pdf"
+   ]
+  },
+  "sgm9": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read SCI's M9 exam page: 17 chapters, 100 questions, 2 hours, 70%, no 2027 change announced; the study text 7th Edition took effect September 22, 2026, which the brief already states.",
+   "changes": [],
+   "checked": [
+    "https://www.scicollege.org.sg/Exam/ExamDetails/M9"
+   ]
+  },
+  "sgm9a": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCI M9A page (50 MCQ, 1 hour, 70%, eBook updates only) and the MAS FAA-N26 page (last amended 1 April 2024); neither announces a 2027 change. SCI's 3 July 2026 Important Notice content could not be read.",
+   "changes": [],
+   "checked": [
+    "https://www.scicollege.org.sg/Exam/ExamDetails/M9A",
+    "https://www.mas.gov.sg/regulation/notices/notice-faa-n26"
+   ]
+  },
+  "sgpgi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCI CGINM/PGI page (50 MCQ, 75 minutes, 70%) and the regulatory study-text notice; no PGI change announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.scicollege.org.sg/Exam/ExamDetails/CGINM",
+    "https://www.scicollege.org.sg/docs/IMP_REGULATORY.pdf"
    ]
   },
   "sgres": {
@@ -7745,6 +8268,15 @@
     "https://help.atitesting.com/what-is-the-cost-of-the-teas-exam/"
    ]
   },
+  "techplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "CompTIA Tech+ page shows V6 FC0-U71 (launched July 2024, 70 questions max, 60 min, 650/900) with no retirement date or 2027 successor; one search on the comptia.org domain found nothing either.",
+   "changes": [],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/tech/"
+   ]
+  },
   "texesppr": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -7814,6 +8346,16 @@
     "https://www.ets.org/toefl/test-takers/ibt/about.html"
    ]
   },
+  "toeicread": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the IIBC Test Format and Content page and the ETS Listening & Reading page: both still show 100 Reading questions in 75 minutes (Parts 5 to 7 as stated) and announce no 2027 change. A search found only a TOEIC 4-Skills reform (August 2026), which is a different test, and no official L&R change.",
+   "changes": [],
+   "checked": [
+    "https://www.iibc-global.org/english/toeic/test/lr/about/format.html",
+    "https://www.ets.org/toeic/about/listening-reading.html"
+   ]
+  },
   "trapper": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -7839,6 +8381,30 @@
    "changes": [],
    "checked": [
     "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124401.pdf"
+   ]
+  },
+  "txlifeonly": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Pearson VUE Texas content outlines (effective 1 September 2026, already what the brief states), Pearson VUE Texas insurance page and TDI agent pages and notices; none announces a 2027 change to the Life exam outline, format, fees or policies (the candidate handbook PDF text was unreadable, and one search found nothing new).",
+   "changes": [],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124401.pdf",
+    "https://www.pearsonvue.com/us/en/tx/insurance.html",
+    "https://www.tdi.texas.gov/agent/life-agent-apply.html",
+    "https://www.tdi.texas.gov/agent/notices.html"
+   ]
+  },
+  "txpersonal": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Pearson VUE Texas content outlines (effective 1 September 2026, already what the brief states), Pearson VUE Texas insurance page and TDI agent pages and notices; none announces a 2027 change to the Personal Lines exam outline, format, fees or policies (the candidate handbook PDF text was unreadable, and one search found nothing new).",
+   "changes": [],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124401.pdf",
+    "https://www.pearsonvue.com/us/en/tx/insurance.html",
+    "https://www.tdi.texas.gov/agent/life-agent-apply.html",
+    "https://www.tdi.texas.gov/agent/notices.html"
    ]
   },
   "ugcnet": {
@@ -7910,6 +8476,26 @@
     "https://www.legislation.gov.uk/uksi/2026/335/regulation/1/made",
     "https://www.legislation.gov.uk/uksi/2026/335/regulation/5/made",
     "https://www.gov.uk/government/consultations/the-future-homes-and-buildings-standards-2023-consultation"
+   ]
+  },
+  "ukcabseru": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read TfL's taxi SERU notice (36 questions, 60%, 36 pounds, retest 16 pounds) and the taxi and PHV driver policy; the SERU format is unchanged, but the policy sets a new signage duty from 4 January 2027.",
+   "changes": [
+    {
+     "date": "2027-01-04",
+     "kind": "law",
+     "what": "From 4 January 2027 all London taxis must display TfL signage (complaints information and safety information) and drivers must ensure it is displayed; failure breaches article 28B of the London Cab Order 1934 and a first offence normally gets a written warning.",
+     "affects": "Licensing and regulatory topic questions on driver duties, vehicle display requirements and enforcement action.",
+     "source": "https://content.tfl.gov.uk/taxi-and-private-hire-driver-policy.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://content.tfl.gov.uk/tph-notice-06-25-taxi-driver-seru.pdf",
+    "https://content.tfl.gov.uk/taxi-and-private-hire-driver-policy.pdf"
    ]
   },
   "ukcar": {
@@ -7991,6 +8577,15 @@
     "https://www.gov.uk/government/publications/safer-food-better-business-sfbb/safer-food-better-business-sfbb"
    ]
   },
+  "ukfood3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Highfield specification PDF was unreadable by fetch; an official-domain search showed the Highfield Level 3 Catering product page unchanged (603/4942/6, 20 GLH, MCQ) with no 2027 change announced. Treated as no announced change.",
+   "changes": [],
+   "checked": [
+    "https://www.highfieldqualifications.com/products/qualifications/food-safety/level-3-catering"
+   ]
+  },
   "ukg3": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -8009,6 +8604,36 @@
    "checked": [
     "https://www.igem.org.uk/technical/standard-setting-body/assessment.html",
     "https://www.igem.org.uk/technical/standard-setting-body/assessment-criteria-documents.html"
+   ]
+  },
+  "ukhs2": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "RSPH qualification page still describes a 40-minute multiple-choice exam with no withdrawal, new specification or 2027 date; an rsph.org.uk search found no replacement. Spec PDF not readable.",
+   "changes": [],
+   "checked": [
+    "https://www.rsph.org.uk/qualification/level-2-award-in-health-and-safety-in-the-workplace.html"
+   ]
+  },
+  "ukif1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CII IF1 unit page, the 2027 syllabus and the 2027 exam guide. A new 2027 syllabus (published October 2026) applies from 1 January 2027; its 14 learning outcomes and question allocations match the 2026 syllabus, and format (100 MCQs, 2 hours, 70%) is unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "The 2027 IF1 syllabus (published October 2026) is examined from 1 January to 31 December 2027, replacing the 2026 syllabus; learning outcomes and question allocations are unchanged, with only wording tweaks, and a 2027 study text edition and exam guide apply.",
+     "affects": "The syllabus period Tigertest states (1 January to 31 December 2026) and the 'based on' edition; topic content and weights stay the same. Legislative changes are examined only 3 months after taking effect.",
+     "source": "https://media.umbraco.io/ciigroup-dxp/5xxl5x44/if1_insurance_legal_and_regulatory_examination_syllabus.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cii.co.uk/learning/qualifications/certificate-in-insurance-qualification/unit-insurance-legal-and-regulatory-if1/",
+    "https://media.umbraco.io/ciigroup-dxp/5xxl5x44/if1_insurance_legal_and_regulatory_examination_syllabus.pdf",
+    "https://media.umbraco.io/ciigroup-dxp/ueal03np/if1_examination_guide_for_exams_from_1_january_2027_to_31_december_2027.pdf"
    ]
   },
   "uklgv": {
@@ -8096,6 +8721,15 @@
    ],
    "checked": [
     "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/6035-plumbing-craft"
+   ]
+  },
+  "ukr01": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CII R01 unit page: the 2026-27 syllabus (100 questions, 2 hours, 65%) runs to 31 August 2027 and matches Tigertest; a 2027-28 edition is only mentioned with no published content, and no 2027 format, fee or notice change is announced.",
+   "changes": [],
+   "checked": [
+    "https://www.cii.co.uk/learning/qualifications/unit-financial-services-regulation-ethics-r01/"
    ]
   },
   "ukrbi": {
@@ -8224,6 +8858,15 @@
     "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/3345-water-regulations-unvented-hot-water-systems"
    ]
   },
+  "ukwolvph": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the council's page (updated 3 November 2026): 28 MCQ, 75%, eight key questions, 50 pound course fee per attempt; it announces no 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://www.wolverhampton.gov.uk/licences/taxi-licences/taxi-knowledge-and-practical-test"
+   ]
+  },
   "uppolice": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -8316,6 +8959,16 @@
     "https://www.waecnigeria.org/news",
     "https://www.waecnigeria.org/index.php/node/9?page=0",
     "https://waecnigeria.org/node/102"
+   ]
+  },
+  "wastewaterop": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "WPI site and Need-to-Know page name the 2025 criteria as current (2019 as historical) and mention no 2027 edition, fee or passing score change; only an unrelated IiC27 event appears.",
+   "changes": [],
+   "checked": [
+    "https://www.gowpi.org/",
+    "https://www.gowpi.org/need-to-know-criteria/"
    ]
   },
   "waterop": {

@@ -4614,6 +4614,676 @@
     "https://www.nap.edu.au/naplan/results-and-reports"
    ]
   },
+  "naplex": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NABP's NAPLEX program page and content-outline blog post (outline effective May 1, 2025, already stated); official outline PDF was 403. A site-restricted search showed no NAPLEX 2027 change (only an MPJE outline effective March 1, 2027, a different exam).",
+   "changes": [],
+   "checked": [
+    "https://nabp.pharmacy/programs/naplex/",
+    "https://nabp.pharmacy/news/blog/the-naplex-content-outline-a-forward-focused-format-change/",
+    "https://nabp.pharmacy/programs/examinations/naplex/"
+   ]
+  },
+  "nasm": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NASM's exam information page and support pages (120 questions, 2 hours, scaled 70, CPT7); blueprint PDF unreadable. A site-restricted search found no CPT8 or 2027 exam change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.nasm.org/certified-personal-trainer/exam-information",
+    "https://support.nasm.org/how-many-questions-are-on-the-cpt-exam-and-how-long-do-i-have-to-complete-it",
+    "https://www.nasm.org/certified-personal-trainer-exam-info"
+   ]
+  },
+  "natecore": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NATE's KATE page and NATE News page; no Core exam outline, format or policy change for 2027 announced (2026 pricing unchanged, nothing stated for 2027).",
+   "changes": [],
+   "checked": [
+    "https://natex.org/technician/take-an-exam/kate",
+    "https://natex.org/about-us/nate-news"
+   ]
+  },
+  "nbdhe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the JCNDE NBDHE page and candidate guide (brief); the updated test specifications are scheduled for November 2026, which Tigertest already states. One search showed JCNDE materials saying a new performance standard and 3PL scoring come with that implementation (official-domain snippet only); no 2027 format, fee or eligibility change found.",
+   "changes": [
+    {
+     "date": "2026-11-01",
+     "kind": "format",
+     "what": "JCNDE pairs the November 2026 NBDHE test specification update with a new performance standard and 3PL scoring.",
+     "affects": "Pass mark and scoring statements (scale 49 to 99, 75 minimum) should be re-checked against the new standard; blueprint counts already reflect the update.",
+     "source": "https://jcnde.ada.org/-/media/project/ada-organization/ada/jcnde/files/unofficial_report_major_actions_april2025.pdf",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://jcnde.ada.org/nbdhe",
+    "https://jcnde.ada.org/-/media/project/ada-organization/ada/jcnde/files/nbdhe_candidate_guide.pdf"
+   ]
+  },
+  "nccco": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read CCO's handbooks page, news page and Mobile Crane Operator page; handbook is still revision 01/25 (95 questions, 90 min) and no 2027 change to the Core exam was announced. The program page lists Core weights 20/26/28/26 and a $140 fee, matching the older 01/24 handbook rather than the 01/25 handbook Tigertest uses, but no effective date or change is stated; the new Evaluator of Crane Operator program (Jan 15, 2027) is a different credential.",
+   "changes": [],
+   "checked": [
+    "https://ccocert.org/en/handbooks-forms/",
+    "https://ccocert.org/en/news-and-events/",
+    "https://ccocert.org/en/certifications/mobile-crane-operator/",
+    "https://ccocert.org/wp-content/uploads/2026/06/mobile-crane-operator-candidate-handbook_111424-en.pdf"
+   ]
+  },
+  "nce": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the NBCC NCE page and the official NCE Examination Specifications effective July 1, 2027. The 2027 version replaces the 6-domain, 200-question outline with new domains, 170 questions and a new score scale.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "outline",
+     "what": "New NCE blueprint from a 2024-2025 work analysis (101 tasks): Professional Development & Counselor Self-Awareness 15%, Intake & Assessment 18%, Treatment Planning & Continuity of Care 15%, Provision of Counseling Interventions 20%, Indirect Client Care 12%, Legal & Ethical Compliance 20%.",
+     "affects": "Domain names and weights on the practice test; bank is built on the 2023 outline (Areas of Clinical Focus 29%, Counseling Skills 30%, etc.)",
+     "source": "https://www.cce-global.org/Assets/exams/NCE_exam_spec_2027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "format",
+     "what": "NCE becomes 170 multiple-choice questions with three options each (30 field-test, 140 scored), 3 h 45 min, optional 15-minute break halfway with review allowed only within each half; scores scaled 100-500 with 360 to pass; Spanish translated forms available.",
+     "affects": "Question count, option count, time, break rule, pass mark and score scale",
+     "source": "https://www.cce-global.org/Assets/exams/NCE_exam_spec_2027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nbcc.org/exams/nce",
+    "https://www.cce-global.org/Assets/exams/NCE_exam_spec_2027.pdf"
+   ]
+  },
+  "nclex": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read nclex.com fees page and test plans page: registration fee rises to $350 on Feb 1, 2027 (already stated by Tigertest); 2026 test plans run April 1, 2026 to March 31, 2029 with no 2027 plan. A search snippet from ncsbn.org also mentions a separate REx-PN test plan effective Jan 2027, which is not the NCLEX.",
+   "changes": [
+    {
+     "date": "2027-02-01",
+     "kind": "fee",
+     "what": "NCLEX registration fee rises from $200 to $350 in the US and Australia (CAD 570 in Canada); registrations completed before Feb 1, 2027 pay the current fee.",
+     "affects": "Exam fee statement and fee-dependent copy",
+     "source": "https://www.nclex.com/fees-payment.page",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nclex.com/fees-payment.page",
+    "https://www.nclex.com/test-plans.page"
+   ]
+  },
+  "nclexpn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read nclex.com fees page and test plans page: registration fee rises to $350 on Feb 1, 2027 (already stated by Tigertest); 2026 test plans run April 1, 2026 to March 31, 2029 with no 2027 plan. A search snippet from ncsbn.org also mentions a separate REx-PN test plan effective Jan 2027, which is not the NCLEX.",
+   "changes": [
+    {
+     "date": "2027-02-01",
+     "kind": "fee",
+     "what": "NCLEX registration fee rises from $200 to $350 in the US and Australia (CAD 570 in Canada); registrations completed before Feb 1, 2027 pay the current fee.",
+     "affects": "Exam fee statement and fee-dependent copy",
+     "source": "https://www.nclex.com/fees-payment.page",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nclex.com/fees-payment.page",
+    "https://www.nclex.com/test-plans.page"
+   ]
+  },
+  "ncma": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NCCT forms page, the NCMA detailed test plan (effective Jan 2024) and the Candidate Handbook (revised Jan 2026; exam fee $119, remote testing fee $44); none announces a 2027 change and a site search found no new plan.",
+   "changes": [],
+   "checked": [
+    "https://www.ncctinc.com/forms-and-documents",
+    "https://www.ncctinc.com/Documents/MA%20Detailed%20Test%20Plan.pdf",
+    "https://www.ncctinc.com/Documents/CandidateHandbook.pdf"
+   ]
+  },
+  "ncpt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NCCT forms page, the NCPT detailed test plan (effective Jan 2025) and the Candidate Handbook (revised Jan 2026); none announces a 2027 change and a site search found no new plan.",
+   "changes": [],
+   "checked": [
+    "https://www.ncctinc.com/forms-and-documents",
+    "https://www.ncctinc.com/Documents/NCPT_2025.pdf",
+    "https://www.ncctinc.com/Documents/CandidateHandbook.pdf"
+   ]
+  },
+  "nda": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "UPSC site returned 403; one search surfaced the official UPSC page for NDA & NA (I) 2027 (Notice 03/2027, exam 11 April 2027, apply by 22 Dec 2026); no scheme, marks or fee change was visible.",
+   "changes": [
+    {
+     "date": "2027-04-11",
+     "kind": "notice",
+     "what": "UPSC NDA and NA Examination (I), 2027 is held on 11 April 2027 under Examination Notice No. 03/2027 (issued 2 December 2026, applications close 22 December 2026).",
+     "affects": "The brief's 'Based on' line cites Notice 10/2026 (exam 13 September 2026); the sitting dates and notice reference should point to the 2027 notice. Paper structure was not seen to change.",
+     "source": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/"
+   ]
+  },
+  "neet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "neet.nta.nic.in returned 403 and the NTA CBT tender PDF was unreadable; searches (including one limited to official domains) found no official NEET (UG) 2027 notice. Unofficial reports say NEET (UG) moves to computer-based test from 2027 after the 2026 paper leak, but this was not confirmed on an official page I could read.",
+   "changes": [],
+   "checked": [
+    "https://neet.nta.nic.in/"
+   ]
+  },
+  "netplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "CompTIA's Network+ page still shows only N10-009 (launched 20 June 2024, retirement 'usually three years after launch, estimated 2027'); one search found no N10-010 announcement and no firm retirement date, which matches what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/network/"
+   ]
+  },
+  "ngarmy": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The Nigerian Army portal could not be reached (host not resolvable in this session) and no official page appeared in search; only news reports mention 92RRI (screening Nov-Dec 2026) and Short Service Combatant Commission Course 50/2027, with no official statement of changes to the selection tests.",
+   "changes": [],
+   "checked": []
+  },
+  "ngcustoms": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "customs.gov.ng returned 403 and the only official page on file is the September 2025 press release; searches showed only news saying Customs will recruit annually and a 2026 exercise was expected to open late in 2026, with no official 2027 change to the CBT, eligibility or fees found.",
+   "changes": [],
+   "checked": [
+    "https://cms.customs.gov.ng/wp-content/uploads/2026/06/PRESS-RELEASE-RECRUITMENT-CBT-pdf.pdf"
+   ]
+  },
+  "ngfrsc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The brief's FRSC CBT page returned 404 and the FRSC site shows no 2027 notice; one search on the official domain surfaced only fee/FAQ pages with no 2027 change. No official 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://nigeriadriverslicence.frsc.gov.ng/faq"
+   ]
+  },
+  "ngpolice": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "PSC home page and news list show only the Dec 2025 to Apr 2026 constable recruitment items; nothing announced for 2027 or on exam format.",
+   "changes": [],
+   "checked": [
+    "https://www.psc.gov.ng/",
+    "https://www.psc.gov.ng/news"
+   ]
+  },
+  "nhie": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The EBPHI FAQ page returned 403 to fetch; one search on the official domain showed the $225 fee, 30-day retake and 200-question format unchanged, with no 2027 announcement (snippet only).",
+   "changes": [],
+   "checked": [
+    "https://nationalhomeinspectorexam.org/frequently-asked-questions-2/"
+   ]
+  },
+  "nmls": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The NMLS SAFE MLO test handbook page states the exam fee rises from $110 to $120 on March 1, 2027; test specifications (120 items, 190 minutes, 75%) are unchanged and no outline change is announced.",
+   "changes": [
+    {
+     "date": "2027-03-01",
+     "kind": "fee",
+     "what": "The NMLS SAFE MLO National Test fee increases from $110 to $120.",
+     "affects": "Exam fee stated on the practice test page and fee facts",
+     "source": "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/pubs/testingHbk/education/mlo_testing/mlo_test_guide/mlo_testing_hbk_intro.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/pubs/testingHbk/education/mlo_testing/mlo_test_guide/mlo_testing_hbk_intro.html"
+   ]
+  },
+  "nptepta": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "FSBPT NPTE Content and NPTE Development pages show the January 2024 PTA outline still in effect and the 180-item, 4-section format unchanged; no 2027 changes announced.",
+   "changes": [],
+   "checked": [
+    "https://www.fsbpt.org/Free-Resources/NPTE-Development/NPTE-Content",
+    "https://www.fsbpt.org/Free-Resources/NPTE-Development"
+   ]
+  },
+  "nswsel": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the department's test page (format unchanged: 17/35/40 questions, same timings) and its 2027-entry news page, which announces equal numbers of selective places for girls and boys from the 2027 intake and testing in local public school settings from 2026.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "From the 2027 intake, selective high schools offer an equal number of places to girls and boys, while entry stays based on placement test performance.",
+     "affects": "The statement that places are offered in order of merit with no pass mark; no change to test content or format.",
+     "source": "https://education.nsw.gov.au/news/latest-news/applications-to-open-for-2027-selective-school-entry.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-a-selective-high-school/get-ready-for-the-selective-high-school-placement-test",
+    "https://education.nsw.gov.au/news/latest-news/applications-to-open-for-2027-selective-school-entry.html"
+   ]
+  },
+  "nzdrone": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "CAA HTML pages returned empty to WebFetch, so one search on the official domain was used (snippets of CAA media release, Part 101 Amendment 1, CATI 101-1, AC101-1 Rev 2); all describe the 22 December 2025 reforms already in the brief and show nothing new for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.aviation.govt.nz/about-us/media-releases/show/updated-civil-aviation-rules-advanced-aviation/",
+    "https://www.aviation.govt.nz/assets/rules/advisory-circulars/AC101-1a-Remotely-Piloted-Aircraft-Systems.pdf"
+   ]
+  },
+  "nzensf": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Nursing Council enrolled nurse page and a search of its documents show only the 2025 scope and standards (already in the brief) and March, July and November sittings; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nursingcouncil.org.nz/Public/NCNZ/nursing-section/Enrolled_nurse.aspx"
+   ]
+  },
+  "nzfirearms": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The regulator's course page says Community Firearms Safety Courses launch in 2027 with the same content and standards; the Arms Act 2026 mostly took effect 23 September 2026, with remaining provisions by 23 February 2028. No official page read announced a change to the theory test or Firearms Safety Code.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Community Firearms Safety Courses run by approved volunteer trainers launch in 2027 (same content and standards, free), alongside the existing course.",
+     "affects": "How candidates take the course; the 30-question theory test and pass expectations are stated as unchanged.",
+     "source": "https://www.firearmssafety.govt.nz/individual-licence/courses-and-education/firearms-safety-course-options",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.firearmssafety.govt.nz/individual-licence/courses-and-education/firearms-safety-course-options",
+    "https://www.firearmssafety.govt.nz/",
+    "https://www.justice.govt.nz/about/news-and-media/news/regulations-made-to-support-new-arms-act/"
+   ]
+  },
+  "nzham": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "RSM's certificate page and NZART's exam procedure page show the current 60-question, 40-to-pass format; a search on RSM and NZART found only the 2025 GURL notice and 2025 question bank, with nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.rsm.govt.nz/licensing/how-do-i/get-a-certificate-callsign",
+    "https://nzart.org.nz/learn/exam-procedure/"
+   ]
+  },
+  "nzheavy": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NZTA pages were mostly unreadable; official-domain search snippets show the Class 2 rule change for low and zero-emission buses (from 6 Aug 2026) and driver licensing rule amendments from 25 Jan 2027 affecting course providers. No change to the Class 2 theory test format or fee found.",
+   "changes": [
+    {
+     "date": "2026-08-06",
+     "kind": "law",
+     "what": "Class 2 now covers low and zero-emission public transport rigid buses up to 22,000 kg GLW with more than two axles (heavy vehicle productivity reform phases 1 and 2).",
+     "affects": "Vehicles-covered fact (rigid over 6,000 kg up to 18,000 kg GLW) on the landing and in questions about Class 2 weight limits.",
+     "source": "https://www.nzta.govt.nz/business/heavy-vehicle-productivity-rule-reform",
+     "confidence": "medium",
+     "confirmed": false
+    },
+    {
+     "date": "2027-01-25",
+     "kind": "notice",
+     "what": "Land Transport Driver Licensing Amendment Rule 2026 takes effect; approved driver course providers (mostly heavy vehicle) have until 25 Jan 2028 to reapply under new criteria.",
+     "affects": "Only course-provider approval; no direct effect on theory test content.",
+     "source": "https://www.transport.govt.nz/assets/Uploads/Cabinet/Land-Transport-Driver-Licensing-Amendment-Rule-2026-and-Land-Transport-Regulatory-Fees-Amendment-Regulations-2026.pdf",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nzta.govt.nz/driver-licences/getting-a-licence/",
+    "https://www.nzta.govt.nz/roadcode/heavy-vehicle-road-code/overview/heavy-vehicles-road-code-updates/",
+    "https://www.transport.govt.nz/assets/Uploads/Other/Graduated-Driver-Licence-System-fact-sheet.pdf"
+   ]
+  },
+  "nziqn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Nursing Council IQN page and fees page; no 2027 change announced, format and $240 exam fee unchanged. Handbook v1.5 (Oct 2026) already matches the brief, with review due Sept 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nursingcouncil.org.nz/IQN/IQN/Competence-assessment-process.aspx",
+    "https://www.nursingcouncil.org.nz/Public/Fees/NCNZ/Registration-section/Fees.aspx"
+   ]
+  },
+  "nzmoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NZTA's GDL changes page (read via search snippet, body unreadable) lists class 6 motorcycle licences, fees and learner test changes from 25 Jan 2027; specifics for motorcycles could not be read. Eyesight check moves to learner application only for class 1 and 6.",
+   "changes": [
+    {
+     "date": "2027-01-25",
+     "kind": "notice",
+     "what": "Graduated licensing changes take effect, including class 6 motorcycle changes, fees and learner test changes; eyesight proof is required only at the learner application, not restricted or full.",
+     "affects": "Learner licence requirements, eyesight check statement, possibly test format and fees; motorcycle-specific details unconfirmed.",
+     "source": "https://www.nzta.govt.nz/driver-licences/getting-a-licence/proposed-changes-to-graduated-driver-licensing",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://drive.govt.nz/learner-licence/doing-the-learner-licence-test",
+    "https://www.nzta.govt.nz/driver-licences/getting-a-licence/proposed-changes-to-graduated-driver-licensing",
+    "https://www.transport.govt.nz/assets/Uploads/Other/Graduated-Driver-Licence-System-fact-sheet.pdf"
+   ]
+  },
+  "nzroad": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Ministry of Transport fact sheet confirms most graduated licensing changes start 25 Jan 2027 (longer under-25 learner period, no full licence test, eyesight only at learner stage); drive.govt.nz learner test page shows no change to 35 questions, 32 to pass, 30 minutes.",
+   "changes": [
+    {
+     "date": "2027-01-25",
+     "kind": "law",
+     "what": "Under-25 learner period rises from 6 to 12 months (6 with logged hours or approved course); restricted period 12 months under 25 and 6 months for 25+; demerits add 6 months; full licence practical test removed with hazard perception moving to the restricted test.",
+     "affects": "Licence stage, duration and test-path questions and facts on licence progression.",
+     "source": "https://www.transport.govt.nz/assets/Uploads/Other/Graduated-Driver-Licence-System-fact-sheet.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-25",
+     "kind": "notice",
+     "what": "Eyesight check required only at learner application and at renewal, no longer at restricted and full applications.",
+     "affects": "Eyesight and application requirement facts.",
+     "source": "https://www.transport.govt.nz/assets/Uploads/Other/Graduated-Driver-Licence-System-fact-sheet.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://drive.govt.nz/learner-licence/doing-the-learner-licence-test",
+    "https://www.nzta.govt.nz/driver-licences/getting-a-licence/proposed-changes-to-graduated-driver-licensing",
+    "https://www.transport.govt.nz/assets/Uploads/Other/Graduated-Driver-Licence-System-fact-sheet.pdf"
+   ]
+  },
+  "nzsfe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Nursing Council Register as a nurse and fees pages; they announce no 2027 change to the state final exam.",
+   "changes": [],
+   "checked": [
+    "https://www.nursingcouncil.org.nz/Public/NCNZ/nursing-section/Register_as_a_nurse.aspx",
+    "https://www.nursingcouncil.org.nz/Public/Fees/NCNZ/Registration-section/Fees.aspx"
+   ]
+  },
+  "ocnsw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NSW Department of Education OC test page (last modified 2026-11-06) and the OC overview page; format is unchanged (Reading 14 q/40 min, Maths 35 q/40 min, Thinking Skills 30 q/30 min) and no 2027 change is announced.",
+   "changes": [],
+   "checked": [
+    "https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-an-opportunity-class/get-ready-for-the-opportunity-class-placement-test",
+    "https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-an-opportunity-class"
+   ]
+  },
+  "osslt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "EQAO OSSLT page lists 2026-27 windows (Nov 3-30 2026, Mar 30-Apr 19 2027) with format unchanged (37 questions, 35 SR + 2 OR, 300 pass on 200-400); the framework is marked revised 09.10.26 but the revisions are not described and the PDF was not read.",
+   "changes": [],
+   "checked": [
+    "https://www.eqao.com/the-assessments/osslt/",
+    "https://www.eqao.com/framework-osslt/"
+   ]
+  },
+  "osssc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "OSSSC homepage shows only Nov-Dec 2026 stage notices for CRE-2025 (practical skill test notice 2 Dec 2026); no new scheme, syllabus or 2027 advertisement announced. The scanned advertisement PDF could not be text-read this run.",
+   "changes": [],
+   "checked": [
+    "https://www.osssc.gov.in/Public/OSSSC/Default.aspx"
+   ]
+  },
+  "pakarmy": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "joinpakarmy.gov.pk returned HTTP 503 and one allowed search on the official domains returned only the homepage snippet with no 2027 notice; nothing official could be read.",
+   "changes": [],
+   "checked": []
+  },
+  "pance": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "NCCPA blueprint page still says the blueprint is effective January 2025 with no newer one named; a search on nccpa.net showed PANCE administrations at Pearson VUE from 2 Jan to 18 Dec 2027 and no fee or format change (fee page returned 403).",
+   "changes": [],
+   "checked": [
+    "https://www.nccpa.net/become-certified/pance-blueprint/",
+    "https://www.nccpa.net/key-dates/"
+   ]
+  },
+  "paramedic": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NREMT AEMT and Paramedic exam page (July 2024 test plan, $175 fee, single adaptive exam) and searched nremt.org; nothing is announced for 2027 and Tigertest's description still matches.",
+   "changes": [],
+   "checked": [
+    "https://www.nremt.org/Pages/Examinations/AEMT-and-Paramedic-Certification-Examinations"
+   ]
+  },
+  "part107": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "faa.gov pages returned 403, so this rests on an faa.gov search snippet (medium confidence): an FAA advisory says the UAG test blueprint in the ACS (FAA-S-ACS-10B) became obsolete on 2025-09-29 and an Applicant Information Bulletin replaces it. No 2027 change found.",
+   "changes": [
+    {
+     "date": "2025-09-29",
+     "kind": "outline",
+     "what": "FAA says the UAG knowledge test blueprint in Remote Pilot ACS FAA-S-ACS-10B is obsolete from September 29, 2025, and points to a UAG Applicant Information Bulletin with the updated test blueprint until the ACS is revised.",
+     "affects": "Topic coverage and weights for regulations, airspace, weather, loading and operations; the 'Based on the ACS' source line.",
+     "source": "https://www.faa.gov/training_testing/testing/community_advisory_August_2025.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": []
+  },
+  "pcoc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Transport Canada's PCOC page shows no change, but its Forward Regulatory Plan lists amendments to the Competency of Operators of Pleasure Craft Regulations (open book testing, power to suspend or revoke cards) with Canada Gazette Part I pre-publication in Spring 2027; final date not given.",
+   "changes": [
+    {
+     "date": "2027-04-01",
+     "kind": "format",
+     "what": "Proposed amendments to the Competency of Operators of Pleasure Craft Regulations would allow open book testing and let the Minister suspend or revoke PCOCs; pre-publication in Canada Gazette Part I is planned for Spring 2027 (proposal only, not in force).",
+     "affects": "Test delivery and rules (open book), and the 'card valid for life' statement.",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/forward-regulatory-plan",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://tc.canada.ca/en/marine-transportation/marine-safety/proof-competency-recreational-boaters",
+    "https://tc.canada.ca/en/corporate-services/acts-regulations/forward-regulatory-plan"
+   ]
+  },
+  "pentestplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CompTIA's PenTest+ page still lists PT0-003 (launched 2024-12-17, 90 questions, 165 min, 750) and states retirement is usually three years after launch (estimated 2027); no PT0-004 announced.",
+   "changes": [
+    {
+     "date": "2027-12-17",
+     "kind": "sunset",
+     "what": "CompTIA says PenTest+ PT0-003 usually retires three years after launch (estimated 2027), implying a successor exam; no PT0-004 or exact date is announced.",
+     "affects": "Exam code, objectives and domain weights, and the 'PT0-003' wording.",
+     "source": "https://www.comptia.org/en-us/certifications/pentest/",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/pentest/"
+   ]
+  },
+  "pesticide": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read EPA's certification standards page (last updated 2026-03-06) and searched epa.gov, federalregister.gov and regulations.gov; no 2027 deadline or revision to 40 CFR 171 found, and the page matches Tigertest's description.",
+   "changes": [],
+   "checked": [
+    "https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators"
+   ]
+  },
+  "phcle": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the PRC home page and issuances list and searched; no 2027 schedule, outline, fee or format change is published for the criminologist exam. PRC only shows a proposed fee schedule revision with no effective date.",
+   "changes": [],
+   "checked": [
+    "https://www.prc.gov.ph/",
+    "https://www.prc.gov.ph/issuances"
+   ]
+  },
+  "phcse": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CSC pages answered 403; a search result on csc.gov.ph (snippets) shows the 2027 CSE-PPT calendar: 14 March and 8 August 2027, while Tigertest states 2026 dates. Item counts, time and passing rate for 2027 could not be read.",
+   "changes": [
+    {
+     "date": "2027-03-14",
+     "kind": "notice",
+     "what": "CSC Examination Announcement No. 05 and No. 06, s. 2026 set the 2027 CSE-PPT sittings for 14 March 2027 and 8 August 2027 (applications opened 2 November 2026).",
+     "affects": "Sitting dates stated as 8 March and 9 August 2026 on the landing and facts",
+     "source": "https://www.csc.gov.ph/examination-advisories/examination-announcement-no-06-s-2026-career-service-examination-pen-and-paper-test-for-professional-and-sub-professional-levels-14-march-2027",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.csc.gov.ph/examination-advisories/examination-announcement-no-05-s-2026-calendar-of-civil-service-examinations-pen-and-paper-test-for-cy-2027",
+    "https://www.csc.gov.ph/examination-advisories/examination-announcement-no-06-s-2026-career-service-examination-pen-and-paper-test-for-professional-and-sub-professional-levels-14-march-2027"
+   ]
+  },
+  "phinsurance": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "insurance.gov.ph returned 403 and ic.gov.ph did not resolve; only search snippets (CL 2025-13 on-site ACE, May 2025) were seen, nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://lawphil.net/statutes/repacts/ra2013/ra_10607_2013.html"
+   ]
+  },
+  "phleb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NHA Candidate Handbook (updated 11/19/2026; retake rule of 30 days and 1 year after three failures matches) and CPT page (2 hours); search shows the new CPT test plan took effect January 2026 and no 2027 plan is announced.",
+   "changes": [],
+   "checked": [
+    "https://www.nhanow.com/docs/default-source/test-plans/candidate_handbook.pdf",
+    "https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-(cpt)"
+   ]
+  },
+  "phlet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the PRC home page and issuances list and searched; no 2027 LEPT schedule, table of specifications or fee change is published (only a September 2026 testing-center resolution and an undated proposed fee revision).",
+   "changes": [],
+   "checked": [
+    "https://www.prc.gov.ph/",
+    "https://www.prc.gov.ph/issuances"
+   ]
+  },
+  "phlto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "LTO site (lto.gov.ph) and the judiciary elibrary copy of the 2008 memo returned HTTP 403; lawphil statutes (RA 4136, RA 10930) read but show no 2027 change. One search found no official 2027 announcement.",
+   "changes": [],
+   "checked": [
+    "https://lawphil.net/statutes/repacts/ra1964/ra_4136_1964.html"
+   ]
+  },
+  "phmedtech": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "prc.gov.ph pages returned 403, so I used a search result on the official PRC domain (snippet of Resolution 2270 s. 2026, 2027 schedule) as the reading; it gives new 2027 sittings. No 2027 table of specifications or pass-mark change found (Res. 13 s. 2023 still current).",
+   "changes": [
+    {
+     "date": "2027-03-10",
+     "kind": "notice",
+     "what": "PRC's 2027 schedule (Resolution No. 2270, s. 2026) sets the MTLE for March 10-11, 2027 and August 7-8, 2027.",
+     "affects": "The 'Sittings: March and August in 2026' line should state the 2027 dates.",
+     "source": "https://www.prc.gov.ph/2027-schedule-examination",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.prc.gov.ph/2027-schedule-examination",
+    "https://www.prc.gov.ph/sites/default/files/2026-2270%20Schedule%20of%20Licensure%20Examinations%20for%20the%20Year%202027.pdf"
+   ]
+  },
+  "phmidwife": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "prc.gov.ph pages returned 403; a search result on the PRC domain (snippet) shows only the 2027 midwife sittings (April 22-23 and November 6-7, 2027), which fit Tigertest's 'usually twice a year; check PRC'. No outline, format or pass-mark change found.",
+   "changes": [],
+   "checked": [
+    "https://www.prc.gov.ph/2027-schedule-examination",
+    "https://www.prc.gov.ph/sites/default/files/2026-2270%20Schedule%20of%20Licensure%20Examinations%20for%20the%20Year%202027.pdf"
+   ]
+  },
+  "phnapolcom": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "napolcom.gov.ph and the regional page returned a Cloudflare/verification wall; a search on the NAPOLCOM domain showed no 2027 announcement, only past cycles (Oct 2025, Apr 2026).",
+   "changes": [],
+   "checked": []
+  },
+  "phnat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NAT is school-run; Filamer's official NAT page lists only registration steps and no 2027 change; CPU/WVSU pages are SY 2026-2027 advisories already reflected. No national change exists.",
+   "changes": [],
+   "checked": [
+    "https://filamer.edu.ph/tag/nat/"
+   ]
+  },
   "sehp": {
    "scannedAt": "2026-12-09",
    "verdict": "none",

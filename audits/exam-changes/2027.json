@@ -6521,6 +6521,630 @@
    "summary": "The official blueprint page is JavaScript-only and unreadable; one domain-limited search returned only the official January 2026 blueprint snippet (six domains, 60 questions, 90 minutes) and nothing announced for 2027.",
    "changes": [],
    "checked": []
+  },
+  "setrafik": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Trafikverket's Kunskapsprov B page (updated 25 Nov 2026) and its price page (updated 30 Nov 2026): 70 questions, 52 of 65, 50 minutes and theory fee 420 SEK are unchanged and no 2027 change is announced. The one-year pass validity from 19 Aug 2026 is already stated by Tigertest.",
+   "changes": [],
+   "checked": [
+    "https://www.trafikverket.se/korkort/korkortsprov/personbil-och-latt-lastbil/kunskapsprov-b/",
+    "https://www.trafikverket.se/bokningsvillkor",
+    "https://www.trafikverket.se/korkort/boka-betala-och-avboka-prov/priser/"
+   ]
+  },
+  "sfadmin": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Salesforce help article and admin blog were unreadable (JS and 403); a search snippet of the official admin blog shows the refresh took effect 15 Dec 2025 (Agentforce 8%), which Tigertest already states. No official 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://trailhead.salesforce.com/credentials/platformadministrator",
+    "https://admin.salesforce.com/blog/2026/what-the-salesforce-certified-platform-administrator-exam-update-means-for-admins"
+   ]
+  },
+  "sfappbuilder": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Exam guide unreadable by fetch; the official help.salesforce.com search snippet shows the guide still aligned to Summer '26, 73% pass, with the sections Tigertest states. No Winter '27 guide or 2027 change found (medium reliance on snippet).",
+   "changes": [],
+   "checked": [
+    "https://trailhead.salesforce.com/credentials/platformappbuilder",
+    "https://help.salesforce.com/s/articleView?id=005298964&language=en_US&type=1"
+   ]
+  },
+  "sfpd1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Credential page unreadable; official guide snippet shows 60 questions, 105 minutes, 68%, and no retirement or 2027 revision announced. The guide snippet says Summer '25 alignment, matching what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://trailhead.salesforce.com/credentials/platformdeveloperi",
+    "https://help.salesforce.com/s/articleView?id=005298965&language=en_US&type=1"
+   ]
+  },
+  "sgbtt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Traffic Police news page announces theory test fee rises; the Provisional Driving Licence page and handbook show no content or format change for 2027.",
+   "changes": [
+    {
+     "date": "2027-03-13",
+     "kind": "fee",
+     "what": "Basic Driving Theory Test fee rises from $7.20 (since 13 March 2026, was $6.50) to $8.00 for tests booked on or after 13 March 2027.",
+     "affects": "Any theory test fee quoted on the landing or facts.",
+     "source": "https://www.police.gov.sg/media-hub/news/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Provisional-Driving-Licence",
+    "https://www.police.gov.sg/media-hub/news/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license"
+   ]
+  },
+  "sgftt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Online Learning Portal and the Traffic Police fee announcement; no new handbook or format change for 2027, but the theory test fee rises on 13 March 2027.",
+   "changes": [
+    {
+     "date": "2027-03-13",
+     "kind": "fee",
+     "what": "The Final theory test fee rises from $7.20 to $8.00 (from $6.50 before 13 March 2026).",
+     "affects": "Any stated test fee; the practical test fee also rises to $45.00 on the same date.",
+     "source": "https://www.police.gov.sg/Media-Hub/News/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Online-Learning-Portal",
+    "https://www.police.gov.sg/Media-Hub/News/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license"
+   ]
+  },
+  "sgm5": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCI RES5 page and MAS Notice FAA-N26 page (last revised 1 April 2024); a search on mas.gov.sg and scicollege.org.sg showed no 2027 change. SCI's July 2026 regulatory exams notice was not readable.",
+   "changes": [],
+   "checked": [
+    "https://www.scicollege.org.sg/Exam/ExamDetails/RES5",
+    "https://www.mas.gov.sg/regulation/notices/notice-faa-n26"
+   ]
+  },
+  "sgres": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CEA's page (updated 12 Nov 2026) confirms the revised RES syllabus applies to exams from 1 January 2027; Tigertest already describes it.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "Revised RES Examination Syllabus 2027 (version 1.0) applies to all RES exams from 1 January 2027; format and duration unchanged.",
+     "affects": "Topics and blueprint for Papers 1 and 2; 2027 exam dates are 13-14 Mar, 17-18 Jul and 30-31 Oct.",
+     "source": "https://www.cea.gov.sg/real-estate-professionals/for-aspiring-real-estate-salespersons/real-estate-salesperson-examination/prepare-for-the-real-estate-salesperson-examination/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cea.gov.sg/real-estate-professionals/for-aspiring-real-estate-salespersons/real-estate-salesperson-examination/prepare-for-the-real-estate-salesperson-examination/",
+    "https://isomer-user-content.by.gov.sg/71/25d2fc43-4e98-400d-85bd-8ffde09d2cec/RES%20examination%20Syllabus%202027.pdf"
+   ]
+  },
+  "sgrtt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Online Learning Portal and the Traffic Police fee announcement; no new handbook or format change for 2027, but the theory test fee rises on 13 March 2027.",
+   "changes": [
+    {
+     "date": "2027-03-13",
+     "kind": "fee",
+     "what": "The Riding theory test fee rises from $7.20 to $8.00 (from $6.50 before 13 March 2026).",
+     "affects": "Any stated test fee; the practical test fee also rises to $45.00 on the same date.",
+     "source": "https://www.police.gov.sg/Media-Hub/News/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Online-Learning-Portal",
+    "https://www.police.gov.sg/Media-Hub/News/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license"
+   ]
+  },
+  "sgsnb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SNB licensure examinations page (updated 20 April 2026) and the April 2026 test plan; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/snb-licensure-examinations/",
+    "https://file.go.gov.sg/snb-rn-le-test-plan-and-sample-qns.pdf"
+   ]
+  },
+  "shsat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NYC Public Schools SHSAT page and the 2027 Admissions guide; they describe the fall 2026 computer-adaptive test (50 ELA + 50 Math, 180 min), which Tigertest already states, and announce nothing for fall 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.schools.nyc.gov/learning/testing/specialized-high-school-admissions-test/",
+    "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/nyc-guide-to-the-shsat-for-2027-admissions3fd494198373477d9445875f399cd8ab.pdf"
+   ]
+  },
+  "sie": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "FINRA's SIE page and Regulatory Notice 26-18 confirm retake waits drop to 15 and 60 days on 2027-01-19; format, fee ($100) and the October 2025 outline are unchanged and no new outline is announced.",
+   "changes": [
+    {
+     "date": "2027-01-19",
+     "kind": "notice",
+     "what": "FINRA qualification exam retake waiting periods fall from 30 to 15 days after the first and second failed attempts and from 180 to 60 days after the third and later attempts.",
+     "affects": "Retake-policy facts and fees/notice copy for the SIE (Tigertest already states the new 15 and 60 days from January 19, 2027).",
+     "source": "https://www.finra.org/rules-guidance/notices/26-18",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+    "https://www.finra.org/rules-guidance/notices/26-18"
+   ]
+  },
+  "smartserve": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Smart Serve Full Course page (33 questions, 80%, two attempts, no 2027 changes) and an AGCO search result on its training page (snippet) showing five-year certificates and no announced 2027 change; the AGCO training URL I tried returned 404.",
+   "changes": [],
+   "checked": [
+    "https://smartserve.ca/full-course",
+    "https://www.agco.ca/en/alcohol/responsible-liquor-sale-service-and-delivery-training"
+   ]
+  },
+  "ssat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read E3n's Middle Level SSAT page (format unchanged: 3h10, 25+40+60+25 scored questions) and a search result on admission.org/ssat.org pricing pages; no 2027 or 2027-28 format, outline or fee change is announced.",
+   "changes": [],
+   "checked": [
+    "https://www.admission.org/help/whats-on-the-middle-level-ssat"
+   ]
+  },
+  "ssccgl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ssc.gov.in is a JavaScript-only page, so I used one search on the official domain (snippets from the exam calendar, CGL scheme and 2026 notices count as reading them, confidence limited); they show the unchanged Tier 1 pattern (4x25 questions, 0.50 negative marking) and no announced 2027 scheme change.",
+   "changes": [],
+   "checked": [
+    "https://ssc.gov.in/",
+    "https://ssc.gov.in/for-candidates/examination-calendar",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/Static/CGL.pdf"
+   ]
+  },
+  "sscchsl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
+   "changes": [],
+   "checked": [
+    "https://ssc.gov.in"
+   ]
+  },
+  "ssccpo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
+   "changes": [],
+   "checked": [
+    "https://ssc.gov.in"
+   ]
+  },
+  "sscgd": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
+   "changes": [],
+   "checked": [
+    "https://ssc.gov.in"
+   ]
+  },
+  "sscmts": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
+   "changes": [],
+   "checked": [
+    "https://ssc.gov.in"
+   ]
+  },
+  "sscp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ISC2 SSCP exam outline page: outline effective 1 October 2025, CAT 100-125 items, 2 hours, 700/1000, no 2027 effective date or format change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline"
+   ]
+  },
+  "staaralg1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read TEA's STAAR page and HB 8 overview (plus a search snippet on the tea.texas.gov HB 8 letters). HB 8 repeals STAAR from 2027-28 and replaces it with the Student Success Tool; Algebra I stays STAAR through 2026-27.",
+   "changes": [
+    {
+     "date": "2027-09-01",
+     "kind": "sunset",
+     "what": "HB 8 replaces STAAR with the Student Success Tool (beginning/middle-of-year optional, end-of-year required, end-of-year test static) beginning in the 2027-28 school year; 2026-27 is the last STAAR year.",
+     "affects": "The Coming change line and the test as a whole: STAAR Algebra I is retired after 2026-27; new SST Algebra I blueprint and assessed curriculum are posted.",
+     "source": "https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment",
+    "https://tea.texas.gov/student-assessment/staar",
+    "https://tea.texas.gov/taa-letters/house-bill-8-update-and-resources"
+   ]
+  },
+  "staarbio": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read TEA's STAAR page and HB 8 overview (plus a search snippet on the tea.texas.gov HB 8 letters). HB 8 repeals STAAR from 2027-28 and replaces it with the Student Success Tool; Biology stays STAAR through 2026-27.",
+   "changes": [
+    {
+     "date": "2027-09-01",
+     "kind": "sunset",
+     "what": "HB 8 replaces STAAR with the Student Success Tool (beginning/middle-of-year optional, end-of-year required, end-of-year test static) beginning in the 2027-28 school year; 2026-27 is the last STAAR year.",
+     "affects": "The whole test: STAAR Biology (blueprint, 3550/4000/4570 scale) is replaced by an SST Biology end-of-year test from 2027-28; brief has no coming-change line.",
+     "source": "https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment",
+    "https://tea.texas.gov/student-assessment/staar",
+    "https://tea.texas.gov/taa-letters/house-bill-8-update-and-resources"
+   ]
+  },
+  "staareng1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read TEA's STAAR page and HB 8 overview (plus a search snippet on the tea.texas.gov HB 8 letters). HB 8 repeals STAAR from 2027-28 and replaces it with the Student Success Tool; English I stays STAAR through 2026-27.",
+   "changes": [
+    {
+     "date": "2027-09-01",
+     "kind": "sunset",
+     "what": "HB 8 replaces STAAR with the Student Success Tool (beginning/middle-of-year optional, end-of-year required, end-of-year test static) beginning in the 2027-28 school year; 2026-27 is the last STAAR year.",
+     "affects": "The Coming change line: SST starts 2027-28 (TEA lists fall 2027 BOY/MOY); English I December and June administrations become one combined assessment.",
+     "source": "https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment",
+    "https://tea.texas.gov/student-assessment/staar",
+    "https://tea.texas.gov/taa-letters/house-bill-8-update-and-resources"
+   ]
+  },
+  "tabe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "TABE home page shows TABE 13&14 as current with no 2027 notice; one search on the official domains found only older What's New material, nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://tabetest.com",
+    "https://tabetest.com/tabe-1314-whats-new/"
+   ]
+  },
+  "teas": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ATI TEAS page and fee help page show TEAS 7 and a $120 fee with no announced change; a domain search found no TEAS 2027 version or fee notice.",
+   "changes": [],
+   "checked": [
+    "https://www.atitesting.com/teas",
+    "https://help.atitesting.com/what-is-the-cost-of-the-teas-exam/"
+   ]
+  },
+  "texesppr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the NES test page (no changes, fee $116) and TEA's T-TEP page and orientation PDF (via an official-domain search snippet); TEA lists T-TEP launching September 2027 pending SBEC action, with the PPR sunset August 31, 2027, which conflicts with the brief's 2029.",
+   "changes": [
+    {
+     "date": "2027-09-01",
+     "kind": "sunset",
+     "what": "TEA plans the performance-based T-TEP to launch in September 2027 as the required pedagogy assessment replacing the PPR (160), pending SBEC action; TEA orientation materials list the PPR sunset as August 31, 2027.",
+     "affects": "Tigertest copy says TEA lists 2029 for the replacement; the PPR availability date and the T-TEP note need updating.",
+     "source": "https://tea.texas.gov/educators/certification/educator-testing/texas-test-educator-proficiency",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.tx.nesinc.com/TestView.aspx?f=HTML_FRAG/TX160_TestPage.html",
+    "https://tea.texas.gov/educators/certification/educator-testing/texas-test-educator-proficiency",
+    "https://tea.texas.gov/educators/certification/educator-testing/t-tep.pdf"
+   ]
+  },
+  "tgsi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the TSLPRB home page and its 29 Nov 2026 press note: the SI preliminary written test was held on 29 November 2026 (1,45,342 of 1,60,712 attended), so the brief's 'next test' line is stale; nothing found for 2027.",
+   "changes": [
+    {
+     "date": "2026-11-29",
+     "kind": "notice",
+     "what": "The SI Preliminary Written Test was conducted on 29 November 2026 (10am to 1pm, 335 centres), with Aadhaar facial authentication used for the first time; preliminary key to follow, then PMT/PET.",
+     "affects": "Tigertest's 'Next test: SI test tentatively 29 November 2026' line and the checked-date wording; candidate ID verification now includes Aadhaar facial authentication.",
+     "source": "https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2029-11-2026.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.tgprb.in",
+    "https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2029-11-2026.pdf"
+   ]
+  },
+  "timestables": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The GOV.UK MTC framework page says assessment arrangements for 2026 to 2027 remain unchanged and that future arrangements are under review after the Curriculum and Assessment Review; no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/government/publications/multiplication-tables-check-assessment-framework"
+   ]
+  },
+  "titleagent": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Alabama DOI outline page (still the 2023 outline) and searched for Ohio, Pennsylvania and Alabama outlines; found no 2027 outline or format change (PA PSI booklet is effective 1/22/2026, already reflected).",
+   "changes": [],
+   "checked": [
+    "https://aldoi.gov/Licensing/ExamOutlines.aspx"
+   ]
+  },
+  "toeflread": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ETS Reading page and TOEFL iBT about page; neither announces any 2027 change to Reading, scoring or fees (the 0-120 total runs two years from January 2026, ending 2028).",
+   "changes": [],
+   "checked": [
+    "https://www.ets.org/toefl/test-takers/ibt/about/content/reading.html",
+    "https://www.ets.org/toefl/test-takers/ibt/about.html"
+   ]
+  },
+  "trapper": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read AFWA furbearer management page: only the 2005 and 2022 manuals are listed and no 2027 update is announced.",
+   "changes": [],
+   "checked": [
+    "https://www.fishwildlife.org/afwa-inspires/furbearer-management"
+   ]
+  },
+  "trcnpqe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read TRCN PQE curriculum page: 60 questions, 60 minutes, May and November diets, five 20% areas, matching the brief; nothing about 2027.",
+   "changes": [],
+   "checked": [
+    "https://trcn.gov.ng/pqe-curriculum"
+   ]
+  },
+  "txadjuster": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Pearson VUE Texas content outlines PDF (effective 1 Sept 2026, already reflected in the brief); no later change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124401.pdf"
+   ]
+  },
+  "ugcnet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ugcnet.nta.nic.in returned 403; used one search whose official-domain snippets (ugcnet.nta.nic.in, nta.ac.in) show only the Dec 2026 cycle (14-18 and 21 Dec 2026) and no 2027 pattern change; the brief's Oct 2026 bulletin confirms the pattern unchanged.",
+   "changes": [],
+   "checked": [
+    "https://ugcnet.nta.nic.in/",
+    "https://nta.ac.in/"
+   ]
+  },
+  "uk18ed": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the City & Guilds 2382 page (updated 9 Nov 2026): 2382-26 required from 16 April 2026, last registration 31 Dec 2029, fee 69 GBP; 2382-22 closes 2026. Nothing new for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/electrical-installation/2382-requirements-for-electrical-installations"
+   ]
+  },
+  "ukadi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read GOV.UK ADI part 1 and become-a-driving-instructor pages: 81 GBP fee and 100-question format unchanged, nothing announced for 2027; one search found only 2025 source-list updates.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/adi-part-1-test",
+    "https://www.gov.uk/become-a-driving-instructor",
+    "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency"
+   ]
+  },
+  "ukaplh": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read GOV.UK personal licence page (no fees or 2027 changes) and searched legislation; nothing announced for 2027 on the Licensing Act 2003 personal licence or the Level 2 APLH.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/personal-licence-to-sell-alcohol"
+   ]
+  },
+  "ukbregs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Confirmed on legislation.gov.uk that the Building Regulations etc. (Amendment) (England) Regulations 2026 (SI 2026/335, amending Part L and adding L3) come into force 24 March 2027, with HRB work provisions from 24 September 2027 and transitional protection for work started before 24 March 2028 where notices were given earlier. The brief's 24 March 2027 date for the Future Homes Standard is consistent; the gov.uk collection page lists no new Part L/F editions yet.",
+   "changes": [
+    {
+     "date": "2027-03-24",
+     "kind": "law",
+     "what": "The Building Regulations etc. (Amendment) (England) Regulations 2026 (SI 2026/335) come into force, amending Schedule 1 Part L (new L1 wording, new L3) and adding regulation 40C, with transitional protection for building work notified before that date and started before 24 March 2028.",
+     "affects": "Part L (conservation of fuel and power) and Part F facts; Future Homes Standard 'coming' line; transitional rules",
+     "source": "https://www.legislation.gov.uk/uksi/2026/335/regulation/1/made",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-09-24",
+     "kind": "law",
+     "what": "Regulations 3, 4, 6, 7, 8 and 9 of SI 2026/335 apply to higher-risk building (HRB) work and work to existing HRBs only from 24 September 2027.",
+     "affects": "Part L application to HRB work and the related transitional rules",
+     "source": "https://www.legislation.gov.uk/uksi/2026/335/regulation/1/made",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gov.uk/government/collections/approved-documents",
+    "https://www.legislation.gov.uk/uksi/2010/2214/schedule/1",
+    "https://www.legislation.gov.uk/uksi/2026/335/regulation/1/made",
+    "https://www.legislation.gov.uk/uksi/2026/335/regulation/5/made",
+    "https://www.gov.uk/government/consultations/the-future-homes-and-buildings-standards-2023-consultation"
+   ]
+  },
+  "ukcar": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read GOV.UK theory test, multiple-choice and pass-mark pages: 50 questions, 57 minutes, 43/50, 44/75, 23 GBP all match and nothing for 2027 is announced. Press reports mention CPR and defibrillator questions added in early 2026, but no official page was read, so not listed.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/theory-test",
+    "https://www.gov.uk/theory-test/multiple-choice-questions",
+    "https://www.gov.uk/theory-test/pass-mark-and-result",
+    "https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency"
+   ]
+  },
+  "ukcare": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Skills for Care Care Certificate page: still 16 standards updated March 2025, FAQs published October 2025, no revision announced for 2027; one search found nothing further.",
+   "changes": [],
+   "checked": [
+    "https://www.skillsforcare.org.uk/Developing-your-workforce/Care-Certificate/Care-Certificate.aspx"
+   ]
+  },
+  "ukcemap2": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read LIBF/Walbrook CeMAP improvements page (new MRT1/MRT2 structure in force since Sept 2025, UKFR sittings ended July 2026) and the spec search results; nothing announced for 2027 and the bank already states the new structure. The spec PDF itself was unreadable here.",
+   "changes": [],
+   "checked": [
+    "https://walbrook.ac.uk/libf/professional-qualifications/your-professional-studies/improvements-cemap-from-30-september-2025",
+    "https://www.walbrook.ac.uk/hubfs/files/documents/pe/cemap-qualification-specification-march-2026.pdf"
+   ]
+  },
+  "ukdsc1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the DMQ DSC1 page (50 questions/40 to pass, hygiene 40/32, footer 2026); no 2027 change announced. One search found no official 2027 notice.",
+   "changes": [],
+   "checked": [
+    "https://dmq.org.uk/qualifications/deer-stalking-qualification-1/"
+   ]
+  },
+  "ukfaw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read HSE first aid index (updated Jan 2026) and the RCUK 2025 BLS guideline page; L74 remains third edition amended 2024 and no 2027 change or implementation date was found. HSE what's new page returned 404.",
+   "changes": [],
+   "checked": [
+    "https://www.hse.gov.uk/firstaid/",
+    "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+   ]
+  },
+  "ukfood": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SFBB page (published 5 June 2025, no new version announced); search showed only the FSA Future of Food Regulation reform with a consultation planned later in 2027, which does not change Level 2 training or the exam.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/government/publications/safer-food-better-business-sfbb/safer-food-better-business-sfbb"
+   ]
+  },
+  "ukg3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read BPEC's unvented page (certificates 5 years, no format change) and the gov.uk Approved Document G page (latest update Oct 2024 with 2024 amendments); no 2027 edition or G3 change announced.",
+   "changes": [],
+   "checked": [
+    "https://bpec.org.uk/qualification/domestic-hot-water-storage-systems/",
+    "https://www.gov.uk/government/publications/sanitation-hot-water-safety-and-water-efficiency-approved-document-g"
+   ]
+  },
+  "ukgas": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read IGEM Standard Setting Body, assessment and criteria-documents pages: CCN1 listed, no 2027 issue, date or format change announced; one search found nothing official.",
+   "changes": [],
+   "checked": [
+    "https://www.igem.org.uk/technical/standard-setting-body/assessment.html",
+    "https://www.igem.org.uk/technical/standard-setting-body/assessment-criteria-documents.html"
+   ]
+  },
+  "uklgv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "GOV.UK Driver CPC part 1 and fees pages still show 100 questions, 1h55, pass 85, HPT 19 clips pass 67, fees 26 and 11 GBP; no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-1-theory-test",
+    "https://www.gov.uk/become-lorry-bus-driver/fees"
+   ]
+  },
+  "uklitu": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "GOV.UK page shows the 24 question, 45 minute, 3 day booking format and 50 GBP fee unchanged, but BRP/BRC ID is accepted only for tests before 31 Dec 2026. A search snippet says a Home Office answer (13 July 2026) confirms a test review with the contract ending in 2027 and no date; unofficial, so not listed.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "A biometric residence permit or card can be used as ID to book only if the test is before 31 December 2026 (or within 24 months of card expiry, whichever is first).",
+     "affects": "Booking and ID guidance on the landing and exam facts; no question content.",
+     "source": "https://www.gov.uk/life-in-the-uk-test/book-your-test",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gov.uk/life-in-the-uk-test",
+    "https://www.gov.uk/life-in-the-uk-test/book-your-test"
+   ]
+  },
+  "ukmoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "GOV.UK multiple-choice page confirms 50 questions in 57 minutes with 3 silent-video questions from 5 Nov 2026, which Tigertest already states; no further 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/motorcycle-theory-test",
+    "https://www.gov.uk/motorcycle-theory-test/multiple-choice-questions"
+   ]
+  },
+  "uknmc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "NMC CBT page shows 15 numeracy in 30 min, 100 clinical in 2h30, fees 83/50/70 GBP, no 2027 changes; one search found only older NMC pages.",
+   "changes": [],
+   "checked": [
+    "https://www.nmc.org.uk/registration/joining-the-register/toc/toc-2021/cbt/"
+   ]
   }
  }
 }

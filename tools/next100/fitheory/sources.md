@@ -160,3 +160,12 @@ recognition items are written as situations in words (no images). Checked 2026-1
   the test; sign codes (A20.1 etc.); motorway summer and winter speeds (set by signs); trailer
   speeds (annex not checked); warning triangle distances (not in the Act); the design of the
   minor driver sign (Traficom had not published it on the reform page).
+
+## Pictures (2026-12-08)
+
+- Sign pictures are the official files of Väylä, the Finnish Transport Infrastructure Agency (https://vayla.fi/vaylista/liikennemerkit,
+  CC BY 4.0, credited on the landing), and markings were compared with its slides on road markings. Numbers are in
+  `tools/practice/signpics/pics.py`.
+- MRK-001: centre lines have been white since the 2020 Road Traffic Act (transition ended June 2023), so the question now asks
+  which lines to follow when road works add yellow ones.
+- SGN-022 uses 30 minutes, as on the plate in its picture.

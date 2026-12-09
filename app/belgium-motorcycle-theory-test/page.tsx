@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these the real exam questions?",
-    a: "No. Every question is original, written by Tigertest from the Belgian Highway Code (the Royal Decree of 1 December 1975), the licence categories and safe riding practice, so it tests the same knowledge without copying any official question. The real exam shows photos; here signs and situations are described in words. Tigertest is free practice, not affiliated with GOCA, any exam centre or the Flemish, Walloon or Brussels authorities, and it does not book or replace your exam.",
+    a: "No. Every question is original, written by Tigertest from the Belgian Highway Code (the Royal Decree of 1 December 1975), the licence categories and safe riding practice, so it tests the same knowledge without copying any official question. The real exam shows photos; here most sign questions show a picture of the Belgian sign, and traffic situations are described in words. Tigertest is free practice, not affiliated with GOCA, any exam centre or the Flemish, Walloon or Brussels authorities, and it does not book or replace your exam.",
   },
 ];
 
@@ -176,7 +176,7 @@ export default function BelgiumMotorcycleTheoryLandingPage() {
                 Built for Riders, on the Belgian Highway Code
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The questions follow the federal Highway Code rules that apply to motorcyclists: where you may ride in your lane, filtering between queues at up to 50 km/h and 20 km/h faster than the traffic, staggered group riding and road captains, dipped beam day and night, gloves, jacket, trousers and boots, and the rules on children as passengers. The rest covers braking, cornering and the road hazards that matter most on two wheels. Where the regions differ, as they do on speed limits and learner rules, the question names the region. No region publishes a topic split, so these weights are Tigertest&apos;s own. Signs and situations are described in words.
+                The questions follow the federal Highway Code rules that apply to motorcyclists: where you may ride in your lane, filtering between queues at up to 50 km/h and 20 km/h faster than the traffic, staggered group riding and road captains, dipped beam day and night, gloves, jacket, trousers and boots, and the rules on children as passengers. The rest covers braking, cornering and the road hazards that matter most on two wheels. Where the regions differ, as they do on speed limits and learner rules, the question names the region. No region publishes a topic split, so these weights are Tigertest&apos;s own. Most sign questions show the Belgian sign, and traffic situations are described in words.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

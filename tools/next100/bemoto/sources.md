@@ -142,3 +142,8 @@ and the exam brochures above. No figures are asserted beyond the Code's.
   A2->A exemptions after 2 years. All match the bank, landing and examFacts.
 - Stems rewritten so no scenario repeats another bank (bedriving and the EU, UK, NZ and other
   motorcycle banks); one licence item turned into a power-to-weight check (35 kW / 150 kg = 0.23).
+
+## Pictures (2026-12-08)
+
+- Every sign was compared with its picture in the Highway Code (Royal Decree of 1 December 1975, wegcode.be). Numbers are in
+  `tools/practice/signpics/pics.py`. F111 says Zone cyclable, as in the code.

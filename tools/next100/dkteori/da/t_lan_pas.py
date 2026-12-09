@@ -12,12 +12,12 @@ T = {
         "Reaktionslængden vokser i takt med farten, så dobbelt fart giver dobbelt reaktionslængde. Bremselængden vokser hurtigere, med farten i anden potens.",
     ),
     "DKTEO-LAN-003": (
-        "Du passerer tavlen for tættere bebygget område. Hvad er den generelle hastighedsgrænse?",
+        "Du passerer denne tavle. Hvad er den generelle hastighedsgrænse herfra?",
         "40 km/h", "60 km/h", "50 km/h", "70 km/h",
         "Tavlen for tættere bebygget område indfører den generelle grænse på 50 km/h, medmindre andre tavler viser en anden grænse.",
     ),
     "DKTEO-LAN-004": (
-        "Du kører ud af Næstved ad en almindelig landevej med to vognbaner. Du passerer tavlen for ophør af tættere bebygget område og ser ingen hastighedstavle. Hvor hurtigt må du køre?",
+        "Du kører ud af en by ad en almindelig landevej med to vognbaner. Du passerer denne tavle og ser ingen hastighedstavle. Hvor hurtigt må du køre?",
         "70 km/h", "90 km/h", "110 km/h", "80 km/h",
         "Uden for tættere bebygget område er den generelle grænse 80 km/h. Tavler kan tillade en højere hastighed på egnede veje, så hold øje med dem.",
     ),
@@ -27,12 +27,12 @@ T = {
         "Med et registreret påhængskøretøj er grænsen 80 km/h. Kun et godkendt tempo 100-vogntog må køre 100 km/h, og kun på motorvej.",
     ),
     "DKTEO-LAN-006": (
-        "På en vej ved Køge passerer du en rund blå tavle med tallet 40 i hvidt. Hvad fortæller den dig?",
-        "Kør ikke over 40 km/h", "Kør ikke under 40 km/h", "40 km/h er kun en anbefaling", "En fartkontrol måler 40",
+        "På en vej ved Køge passerer du denne tavle. Hvad fortæller den dig?",
+        "Kør ikke over 50 km/h", "Kør ikke under 50 km/h", "50 km/h er kun en anbefaling", "En fartkontrol måler 50",
         "En rund blå tavle med et tal angiver påbudt mindstehastighed: du må ikke køre langsommere end vist. En højeste hastighed vises på en rund tavle med rød kant.",
     ),
     "DKTEO-LAN-007": (
-        "En firkantet tavle viser en anbefalet hastighed. Hvad fortæller den dig?",
+        "Denne firkantede tavle står før et sving. Hvad fortæller den dig?",
         "Det er den lovlige maksimumhastighed", "Det er en mindstehastighed", "Højere fart er uegnet her", "Den gælder kun lastbiler",
         "Tavlen for anbefalet hastighed betyder, at vejen ikke er egnet til en højere hastighed end vist, for eksempel i et sving. Det er et råd, ikke en lovlig grænse.",
     ),
@@ -42,7 +42,7 @@ T = {
         "På motorvej skal du altid give tegn, før du skifter vognbane eller flytter dig mærkbart til siden. På andre veje giver du tegn, når det kan vejlede andre.",
     ),
     "DKTEO-LAN-009": (
-        "To vognbaner bliver til én, og tavlen for sammenfletning står ved vejen. Hvordan skal trafikken flette?",
+        "To vognbaner bliver til én, og denne tavle står ved vejen. Hvordan skal trafikken flette?",
         "Med gensidig hensyntagen", "Venstre vognbane kører altid først", "Højre vognbane kører altid først", "Den hurtigste kører først",
         "Ved sammenfletning tilpasser førerne farten og bruger et passende hul, og førerne i den anden vognbane hjælper ved at tilpasse farten og give plads.",
     ),
@@ -62,7 +62,7 @@ T = {
         "Før du vender eller bakker, skal du sikre dig, at det kan ske uden fare eller ulempe for andre.",
     ),
     "DKTEO-LAN-013": (
-        "En spærrelinje løber midt på vejen. Må du køre over den for at vende?",
+        "Denne linje løber midt på vejen. Må du køre over den for at vende?",
         "Nej, aldrig", "Ja, hvis vejen er fri", "Ja, ved lav fart", "Ja, hvis du giver tegn",
         "En spærrelinje må ikke overskrides, heller ikke for at vende eller for at køre ind på eller ud fra en ejendom.",
     ),
@@ -82,27 +82,27 @@ T = {
         "Et krybespor er til køretøjer, der kører langsommere end den øvrige trafik. Når du forlader det, gælder reglen om vognbaneskift normalt.",
     ),
     "DKTEO-LAN-017": (
-        "Hvad fortæller en varslingslinje med lange streger og korte mellemrum dig?",
+        "Hvad fortæller denne linje med lange streger og korte mellemrum dig?",
         "Pas på, hvis du kører over den", "Du må aldrig køre hen over den", "Den afmærker en cykelbane", "Den afmærker et busstoppested",
         "En varslingslinje betyder, at du skal være særlig forsigtig, hvis du kører over den, ofte fordi en spærrelinje eller dårlig oversigt er forude.",
     ),
     "DKTEO-LAN-018": (
-        "Hvad afmærker en ubrudt kantlinje?",
+        "Hvad afmærker den ubrudte linje i højre side af denne vej?",
         "Ophør af en hastighedsgrænse", "Kanten af kørebanen for biler", "Starten på en parkeringszone", "En linje, du skal køre midt over",
         "En ubrudt kantlinje afgrænser den del af kørebanen, der bruges af biler, motorcykler og store knallerter. En afbrudt kantlinje må overskrides.",
     ),
     "DKTEO-LAN-019": (
-        "Pile malet på vejen peger fra din vognbane over i den næste (pile for vognbaneskift). Hvad betyder de?",
+        "Denne pil er malet i din vognbane. Hvad betyder den?",
         "Din vognbane er til overhaling", "Speed op og overhal nu", "Skift snart vognbane", "Vejen deler sig i to",
         "Pile for vognbaneskift betyder, at din vognbane ophører eller er spærret, og at du så hurtigt som muligt skal skifte til den vognbane, pilene peger mod.",
     ),
     "DKTEO-LAN-020": (
-        "Du ser en tavle for område med fartdæmpning. Hvad skal du forvente?",
+        "Du kører ind i et boligområde og ser denne tavle. Hvad skal du forvente?",
         "En motorvej begynder snart", "En højere hastighedsgrænse", "Parkering for turistbusser", "Bump og indsnævringer",
         "Tavlen viser et område med fartdæmpning som bump og indsnævringer, udformet så du kun kan køre behageligt ved lav fart.",
     ),
     "DKTEO-LAN-021": (
-        "En trekant med rød kant viser en bil, der skrider ud, med en undertavle om årsagen, for eksempel is. Hvad er faren?",
+        "Du ser denne tavle med en undertavle om årsagen, for eksempel is. Hvad er faren?",
         "Glat vejbane", "En vej for rallybiler", "Kun løst grus", "En bilvask forude",
         "Tavlen for glat vej advarer om, at kørebanen kan være usædvanligt glat. Undertavlen giver årsagen, for eksempel is eller mudder.",
     ),
@@ -117,7 +117,7 @@ T = {
         "Vis bremselys i god tid, før du standser eller sænker farten uventet, så førerne tæt bag dig bliver advaret.",
     ),
     "DKTEO-LAN-024": (
-        "En advarselstavle viser, at vejen bliver smallere (indsnævret vej). Hvad skal du forvente?",
+        "På en større vej ser du denne tavle. Hvad skal du forvente?",
         "En bredere vej forude", "En vej med dobbeltrettet færdsel ophører", "En vognbane kun for busser", "Vognbaner, der snart fletter",
         "Tavlen for indsnævret vej advarer om, at vejen bliver smallere, så du kan forvente at skulle skifte vognbane eller flette.",
     ),
@@ -152,7 +152,7 @@ T = {
         "På en vej med tre vognbaner må du ikke køre i venstre vognbane, for eksempel for at overhale, medmindre færdslen på vejen er ensrettet.",
     ),
     "DKTEO-PAS-007": (
-        "Før en smal strækning passerer du den runde tavle 'Hold tilbage for modkørende'. Hvem kører først?",
+        "Før en smal strækning passerer du denne tavle. Hvem kører først?",
         "Dig, da du er der først", "Den hurtigste", "De modkørende", "Det største køretøj",
         "Tavlen betyder, at du skal holde tilbage for modkørende ved den smalle strækning. Den tilsvarende tavle 'Modkørende skal holde tilbage' fortæller de modkørende, at de skal holde tilbage for dig.",
     ),
@@ -162,7 +162,7 @@ T = {
         "En spærrelinje må ikke overskrides ved møde, medmindre særlige forhold gør det nødvendigt, for eksempel vejarbejde eller et ulovligt parkeret køretøj.",
     ),
     "DKTEO-PAS-009": (
-        "Der løber to parallelle linjer midt på vejen, en ubrudt og en afbrudt. Hvilken gælder for dig?",
+        "Disse to linjer løber midt på vejen. Hvilken gælder for dig?",
         "Linjen nærmest dig", "Altid den ubrudte", "Altid den afbrudte", "Ingen af dem gælder",
         "Ved dobbelte linjer følger du den linje, der er nærmest din bil. Er den linje afbrudt, må du køre over begge.",
     ),
@@ -177,7 +177,7 @@ T = {
         "På glat eller fedtet vej, eller bag et køretøj, der spærrer for udsynet, er 2 sekunder ikke altid nok. Øg afstanden.",
     ),
     "DKTEO-PAS-012": (
-        "Der er malet pilformede sikkerhedssymboler i din vognbane. Hvad viser de?",
+        "Disse symboler er malet i din vognbane på motorvejen. Hvad viser de?",
         "Hvor du må overhale", "En vognbane kun for lastbiler", "En fartkontrol forude", "En sikker afstand at holde",
         "Sikkerhedssymbolerne viser den anbefalede afstand: du er langt nok tilbage, når du kan se to symboler mellem dig og køretøjet foran.",
     ),
@@ -227,7 +227,7 @@ T = {
         "Overhaling ved en fodgængerovergang er kun tilladt, hvis du har fuld oversigt over hele overgangen.",
     ),
     "DKTEO-PAS-022": (
-        "En rund tavle viser en rød bil ved siden af en sort bil (overhaling forbudt). Hvad må du stadig overhale?",
+        "Du passerer denne tavle på en landevej. Hvad må du stadig overhale?",
         "En langsom landbrugstraktor", "En tohjulet cykel", "En bil med påhængskøretøj", "En langsomtkørende lastbil",
         "Tavlen for overhaling forbudt forbyder overhaling af andre køretøjer end tohjulede cykler og tohjulede små knallerter. En undertavle kan begrænse forbuddet til bestemte køretøjer.",
     ),
@@ -242,17 +242,17 @@ T = {
         "Når du passerer en venstresvingende i højre side, må du køre over en ubrudt kantlinje, medmindre arealet til højre for den er afmærket som en særlig vognbane, for eksempel med et cykelsymbol.",
     ),
     "DKTEO-PAS-025": (
-        "En rød advarselstrekant viser en sort pil op og en sort pil ned side om side (modkørende færdsel). Hvad skal du forvente?",
+        "Du ser denne tavle for enden af en ensrettet strækning. Hvad skal du forvente?",
         "Dobbeltrettet færdsel forude", "En ensrettet gade forude", "En vej med midterrabat forude", "En vognbane kun for busser",
         "Tavlen advarer om, at du vil møde modkørende færdsel, for eksempel efter en strækning med ensrettet kørsel eller med midterrabat.",
     ),
     "DKTEO-PAS-026": (
-        "En rund tavle viser en bredde i meter med pile (vognbredde). Hvad betyder den?",
+        "Hvad betyder denne runde tavle med et tal i meter?",
         "Vejen er så bred", "Forbud for bredere køretøjer", "Hold den afstand til andre", "Parkeringsbåsene er så brede",
         "Tavlen for vognbredde forbyder køretøjer, der er bredere end det viste mål, last medregnet.",
     ),
     "DKTEO-PAS-027": (
-        "En advarselstavle viser en række biler (kø). Hvad advarer den om?",
+        "På en motorvej ser du denne tavle. Hvad advarer den om?",
         "En parkeringsplads forude", "En bilforhandler", "Risiko for kø", "En ensrettet vej",
         "Køtavlen advarer om særlig risiko for kø forude. Hold øje med trafikken langt fremme, og hold længere afstand.",
     ),

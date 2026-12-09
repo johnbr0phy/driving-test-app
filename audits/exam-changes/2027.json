@@ -581,6 +581,636 @@
    "changes": [],
    "checked": []
   },
+  "aws": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CLF-C02 certification page and exam guide plus revisions: fee 100 USD, 65 questions, 90 min, 700 pass all unchanged; the only 2027 item is retirement of the Italian and German exam languages after 2026-12-31.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "The Cloud Practitioner exam in Italian and German will be retired after December 31, 2026.",
+     "affects": "Languages the exam is offered in (only if the practice test lists exam languages); no content, fee or pass mark change.",
+     "source": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+    "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+    "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/clf-02-revisions.html"
+   ]
+  },
+  "awssaa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the SAA-C03 certification page, exam guide and revisions (v1.1, Oct 29 2026): format, fee 150 USD and 720 pass unchanged, no successor exam announced; only the Italian exam language retires after 2026-12-31.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "The Solutions Architect Associate exam in Italian will be retired after December 31, 2026.",
+     "affects": "Languages the exam is offered in; no content, fee or pass mark change.",
+     "source": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+    "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-revisions.html"
+   ]
+  },
+  "az900": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the AZ-900 study guide (updated 2026-11-30, skills measured as of July 20, 2026) and the certification page (45 minutes, retake after 24 hours, price by country); no 2027 change, new version or retirement is announced.",
+   "changes": [],
+   "checked": [
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+    "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"
+   ]
+  },
+  "backflow": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read ASSE's backflow instructor guide and personnel certification page: no 2027 change, new 5110 edition or fee change announced (initial exam $160, recertification $110, 100-question written exam, 70 to pass). Note: the page states the written exam has 100 questions, while Tigertest says ASSE does not publish the count; this is not a 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://asse-plumbing.org/personnel-certification/backflow-prevention/guidelines-and-forms/asse-backflow-instructor-guide",
+    "https://asse-plumbing.org/personnel-certification/backflow-prevention"
+   ]
+  },
+  "barber": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NIC national barber theory bulletin (effective June 1, 2025, revised Sept 1, 2025) and the NIC site; no national 2027 change found. A New Jersey board bulletin effective 2026-12-01 (on a Prometric-hosted file, not counted as a source) adds a 5-item state law domain, a state-specific variant only.",
+   "changes": [],
+   "checked": [
+    "https://prov-testing.github.io/nic_cib/barber_national_theory_english.html",
+    "https://www.nictesting.org/"
+   ]
+  },
+  "bcaba": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read BACB upcoming-changes page and the 2027 BCaBA Requirements PDF: no new exam outline, format or fee for 2027 (6th ed. outline stays), but eligibility pathways and fieldwork rules change on 2027-01-01. The PDF was read via the official URL.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "From January 1, 2027 BCaBA applicants use two eligibility pathways (ABAI-accredited bachelor's degree, or any bachelor's plus behavior-analytic coursework); fieldwork is 1,300 hours (800 concentrated, down from 1,000) with new 2027 verification forms; recertification every 2 years with 20 CEUs (4 ethics, 3 supervision).",
+     "affects": "Eligibility and application information only; no change to exam content, 175 questions, 4 hours or the 8-attempt rule. Tigertest copy does not state eligibility, so nothing needs to change unless added.",
+     "source": "https://www.bacb.com/bcaba-2027-requirements",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.bacb.com/upcoming-changes/",
+    "https://www.bacb.com/bcaba-2027-requirements",
+    "https://www.bacb.com/test-content-outlines-for-bacb-certifications/",
+    "https://www.bacb.com/wp-content/bcaba-outline-6thEd/"
+   ]
+  },
+  "bcba": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read BACB upcoming-changes page and the 2027 BCBA Requirements PDF: no new BCBA test content outline, exam format or fee for 2027, but eligibility and fieldwork rules change on 2027-01-01 (pathways 3 and 4 discontinued).",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "From January 1, 2027 BCBA applicants qualify through two pathways only (accredited/recognized master's program, or master's plus behavior-analytic coursework); pathways 3 and 4 are discontinued; fieldwork is 2,000 hours (1,500 concentrated) with 2027 forms; 32 CEUs per 2-year cycle (4 ethics, 4 supervision). Pathway 2 is to be removed in 2032.",
+     "affects": "Eligibility and maintenance information only; exam content (6th ed. outline), 185 questions, 4 hours and retake rules are unchanged. Tigertest copy does not state eligibility.",
+     "source": "https://www.bacb.com/wp-content/uploads/2025/03/2027-BCBA-Requirements_260127-a.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.bacb.com/upcoming-changes/",
+    "https://www.bacb.com/wp-content/uploads/2025/03/2027-BCBA-Requirements_260127-a.pdf",
+    "https://www.bacb.com/test-content-outlines-for-bacb-certifications/"
+   ]
+  },
+  "bcrealestate": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "UBC Sauder page still shows 100 questions, 3 hours, 70% with no 2027 notice; bcfsa.ca returned 403, so one extra search on the bcfsa.ca domain was used (snippet counts as read, confidence medium): BCFSA says education rules change April 1, 2027 for other licence classes.",
+   "changes": [
+    {
+     "date": "2027-04-01",
+     "kind": "notice",
+     "what": "BCFSA's Becoming Licensed page says that from April 1, 2027 applied practice courses are added to the course requirements for strata management service representative, associate broker and managing broker licences, under a regulatory statement replacing RESA 24-003 (replacement text not read).",
+     "affects": "Not the trading services representative exam itself (format, 100 questions, 70%, content unchanged); only the licensing-path wording on the landing if it mentions other licence classes.",
+     "source": "https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/education-and-licensing/becoming-licensed",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.sauder.ubc.ca/programs/real-estate/licensing-registration-courses/bc-licensing-courses/real-estate-trading-services-licensing",
+    "https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/education-and-licensing/becoming-licensed"
+   ]
+  },
+  "bedriving": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Vlaanderen.be page confirms the Flemish rule from 2027-01-01 and no format, pass mark or fee change (50 questions, 41/50, EUR 19). The federal mobilit.belgium.be page was blocked, so one search snippet on official domains (mobilit.belgium.be title 'Code van de openbare weg (01/06/2027)' and a vlaanderen.be headline 'inwerkingtreding nieuwe wegcode uitgesteld naar 1 juni 2027') gives the new road code date, confidence medium.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "From 1 January 2027, anyone who wants to take the Flemish practical exam must first pass the theory exam at a Flemish exam centre, with no transition.",
+     "affects": "Eligibility notice for Brussels and Walloon candidates; Tigertest's format, pass mark and retake facts are unchanged.",
+     "source": "https://www.vlaanderen.be/rijbewijs-b/theorie-examen-voor-rijbewijs-b",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-06-01",
+     "kind": "law",
+     "what": "The new Belgian road code (Wegcode) with adjusted rules and new signs takes effect 1 June 2027 (postponed from 1 September 2026); exam question banks are expected to follow.",
+     "affects": "Highway Code topics and signs in questions (for example the warning triangle rule); the Royal Decree of 1 December 1975 that Tigertest cites is replaced.",
+     "source": "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.vlaanderen.be/rijbewijs-b/theorie-examen-voor-rijbewijs-b",
+    "https://www.vlaanderen.be/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+    "https://mobilit.belgium.be/nl/weg/rijden/code-van-de-openbare-weg"
+   ]
+  },
+  "befsmavz": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the FSMA exam-provider page and the Febelfin Academy IDD page; one search on fsma.be found no 2027 notice. Structure (four modules, since 2021) is unchanged.",
+   "changes": [],
+   "checked": [
+    "https://www.fsma.be/nl/tussenpersonen-kredietgevers/waar-kan-ik-een-examen-afleggen-over-de-vereiste-kennis-voor-een",
+    "https://www.febelfin-academy.be/en/faq/insurances/what-are-knowledge-requirements-context-european-insurance-distribution-directive"
+   ]
+  },
+  "bemoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Brussels and Flanders A1/A2/A pages (50 questions, 41 to pass, 3-year validity, ages all unchanged). Vlaanderen.be's theory exam page (rijbewijs B) announces that from 1 Jan 2027 the practical exam in Flanders requires a theory pass from a Flemish centre; the A pages do not state this, so scope for A is unconfirmed.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Anyone taking the practical driving exam in Flanders must have passed the theory exam at a Flemish exam centre (no transitional measures); the official page describes it for rijbewijs B, so whether it covers motorcycle categories is unconfirmed.",
+     "affects": "Where the theory exam must be taken before a Flanders practical exam; the 'Brussels or Wallonia centre' option on the landing.",
+     "source": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://be.brussels/nl/transport-mobiliteit/rijbewijs-en-kentekenbewijs/rijbewijs-behalen/rijopleiding-en-rijexamen-voor-rijbewijs-a1a2a",
+    "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-a1-a2-of-a-voor-motoren-vanaf-50-cc/rijbewijs-a1-a2-of-a-behalen-stap-voor-stap",
+    "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-a1-a2-of-a-voor-motoren-vanaf-50-cc/praktijkexamen-voor-rijbewijs-a1-a2-of-a",
+    "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+   ]
+  },
+  "betoelating": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Flemish government's admission exam pages: 2027 dates (medicine 2 July, dentistry 3 July), KIW 40 and GC 15+25 structure and two-part format are unchanged; a 2027 leerstofoverzicht and formularium are posted but nothing is flagged as new. A 21 Nov 2026 news item says a single combined admission exam for medicine, dentistry and veterinary medicine starts in 2028 (outside 2027, details not read).",
+   "changes": [],
+   "checked": [
+    "https://www.vlaanderen.be/onderwijs-en-vorming/toelatingsexamens/examenonderdelen",
+    "https://www.vlaanderen.be/toelatingsexamens"
+   ]
+  },
+  "bevracht": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read Vlaanderen.be's C/D page (50 questions with 41 to pass; code 95 100 questions with 80 to pass; case studies and oral test unchanged; no 2027 format or fee change). The Flemish rule from 1 Jan 2027 that the practical exam in Flanders needs a theory pass from a Flemish centre is stated on the rijbewijs B page and a search snippet; coverage of category C is not confirmed.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Anyone taking the practical driving exam in Flanders must have passed the theory exam at a Flemish exam centre (no transitional measures); the official page describes it for rijbewijs B, so whether it covers C/C1 is unconfirmed.",
+     "affects": "Where the theory exam must be taken before a Flanders practical exam; exam centre advice on the landing.",
+     "source": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.vlaanderen.be/rijbewijs-c-en-d-stap-voor-stap",
+    "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/rijbewijzen-en-rijopleiding/rijbewijs-b-voor-auto/theorie-examen-voor-rijbewijs-b"
+   ]
+  },
+  "biharpolice": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CSBC home page and syllabus page: no 2027 advertisement, no exam-pattern change announced; newer 2026 advertisements (01/2026 Special Branch, 02/2026 Operator) exist but notices show titles only, so their pattern is unknown. A search on csbc.bihar.gov.in gave no pattern details.",
+   "changes": [],
+   "checked": [
+    "https://csbc.bihar.gov.in",
+    "https://csbc.bihar.gov.in/Syllabus.htm"
+   ]
+  },
+  "boating": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NASBLA's home and course approval pages: current standards are ANSI/NASBLA 100-2022 (Core) and 103-2022 (Plus Power) effective 2022, with no 2027 edition or deadline stated. A search snippet on nasbla.org mentions draft revised standards under review with no date; state exam rules vary and none were checked.",
+   "changes": [],
+   "checked": [
+    "https://www.nasbla.org",
+    "https://www.nasbla.org/education/nasbla-course-approval"
+   ]
+  },
+  "bowhunter": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NBEF home page and the IHEA-USA bowhunter standards (2023 digital edition) in the brief; no 2027 change to the standards, course or tests is announced.",
+   "changes": [],
+   "checked": [
+    "https://nbef.org/",
+    "https://nbef.org/wp-content/uploads/2023/06/IHEAUSA_HunterEduStd_Bow_Digital23.pdf"
+   ]
+  },
+  "caab": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Alberta.ca knowledge test page still says 30 questions, 25 to pass, 25 languages; the licensing changes page lists only 2024 and 2025 items. The Spring 2026 Driver's Guide (updated June 2026) is the edition the bank uses.",
+   "changes": [],
+   "checked": [
+    "https://www.alberta.ca/drivers-knowledge-test",
+    "https://www.alberta.ca/changes-to-driver-licensing-system",
+    "https://open.alberta.ca/publications/drivers-guide"
+   ]
+  },
+  "caabguard": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Alberta security service worker licence page still shows the 80% provincial exam, approved training and CLB 5; one search found nothing on 2027 changes to the course or exam.",
+   "changes": [],
+   "checked": [
+    "https://www.alberta.ca/security-service-worker-licence"
+   ]
+  },
+  "caairbrake": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Official Air Brake Handbook page (in the brief, updated 2026-02-24) shows only the Sept 2023 renewal module note; live fetch was 403 but the brief copy was read. No 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://www.ontario.ca/document/official-air-brake-handbook"
+   ]
+  },
+  "caauto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Red Seal exam information page still shows 125 multiple-choice questions on the 2023 RSOS breakdown that Tigertest uses; the one search (official domains) found no 2027 change, only that 2023-RSOS exams began in January 2026, which the brief already reflects.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/autoservtech/exam-information.shtml"
+   ]
+  },
+  "cabc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read ICBC GLP changes page, online knowledge test newsroom page and brief pages; the only dated change (Oct 19, 2026 Driving Record Assessment replacing the second road test) does not touch the knowledge test, and no 2027 knowledge test, fee or handbook change was found (one search, no official 2027 announcement).",
+   "changes": [],
+   "checked": [
+    "https://icbc.com/driver-licensing/new-drivers/graduated-licensing-program-changes",
+    "https://icbc.com/about-icbc/newsroom/2026-06-08-online-knowledge-tests",
+    "https://icbc.com/driver-licensing/new-drivers/Get-your-L"
+   ]
+  },
+  "cabcguard": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read JIBC BST program page (first 100k chars): 75 questions, 90 minutes, 70%, fees and certificate policy (no certificates since Dec 15, 2025) already match the brief; no 2027 change announced. Page was long and truncated, so later content was not read.",
+   "changes": [],
+   "checked": [
+    "https://www.jibc.ca/program/basic-security-training"
+   ]
+  },
+  "cacarp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Red Seal exam weightings page still shows the 100-question exam on the 2022 standard; a search found no announced new Carpenter standard for 2027.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/carpenters/exam-weightings.shtml"
+   ]
+  },
+  "cacit": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "IRCC study page (modified 2026-03-31) still states 20 questions, 45 minutes, 15 of 20, 3 chances, Discover Canada guide; a search found only unofficial claims of a new guide, not confirmed on any official page, and nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/study",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html"
+   ]
+  },
+  "cacore": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "BCWF CORE page still shows 90 questions, 68 points, practical 23 of 30; no 2027 dates or changes listed (only small admin fee notes). No search used.",
+   "changes": [],
+   "checked": [
+    "https://www.bcwf.bc.ca/core/"
+   ]
+  },
+  "cadc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the IC&RC credentials and prep pages and searched the IC&RC site; the ADC guide is still the November 2022 edition with no new launch, outline or fee announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://internationalcredentialing.org/icrc-credentials/credentials/",
+    "https://internationalcredentialing.org/prep-and-study-materials/",
+    "https://internationalcredentialing.org/wp-content/uploads/2025/07/ADC-Candidate-Guide-2022.pdf"
+   ]
+  },
+  "cadronebasic": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Transport Canada Small Basic Exam page (modified 2025-11-04) shows 35 questions, 90 minutes, 65%, age 14, 24-hour retake wait and no announced 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing/take-drone-pilot-online-exam/small-basic"
+   ]
+  },
+  "caelec": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Red Seal exam information and trade pages still say exams on the new standard are under development with no launch date; a site-restricted search found no date or 2027 announcement.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/constelectric/exam-information.shtml",
+    "https://www.red-seal.ca/eng/trades/const-elect.shtml"
+   ]
+  },
+  "caguard": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Ontario testing page and syllabus (read via the brief; direct fetch of ontario.ca returned 403) show 60 questions, 75 minutes, 62%; the ministry says it is modernizing the PSISA and developing new training curricula for future implementation, with no date, and a site-restricted search snippet gave none.",
+   "changes": [],
+   "checked": [
+    "https://www.ontario.ca/page/security-guard-and-private-investigator-testing",
+    "https://www.ontario.ca/page/security-guard-study-guide",
+    "https://www.ontario.ca/document/training-syllabus-security-guards"
+   ]
+  },
+  "cahambasic": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ISED RIC-3 Issue 5 (March 2022) is still current and announces nothing for 2027; the exam bank update of July 15, 2025 is already reflected in what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/radiocom-information-circulars-ric/ric-3-information-amateur-radio-service"
+   ]
+  },
+  "cahunteron": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read ontario.ca hunter education page (brief) and the ERO regulatory notice; no change to the course or exam, but digital tags start Jan 1 2027 and some hunting authorizations are removed. Online accreditation from Dec 10 2026 is already stated by Tigertest.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "Ontario hunting and licensing changes take effect, including the option of digital tags (mobile app only) and removal of the fox hunt club licence, WMU 65 moose partner permit and WMU 93C deer authorization.",
+     "affects": "Hunting laws and regulations questions on tags and licences; any item mentioning paper tags only or those removed permits.",
+     "source": "https://ero.ontario.ca/node/13286",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.ontario.ca/page/hunter-education",
+    "https://ero.ontario.ca/node/13286"
+   ]
+  },
+  "camb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read MPI's Class 5 testing page (fee $12, 30 minutes, 7-day GDL retake) and the October 2026 handbook; neither announces a 2027 change, and a search found none.",
+   "changes": [],
+   "checked": [
+    "https://www.mpi.mb.ca/testing-for-your-class-5-licence/",
+    "https://www.mpi.mb.ca/en/PDFs/completehandbook.pdf"
+   ]
+  },
+  "cans": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Nova Scotia Class 7 knowledge test page (two 20-question parts, 16 of 20 each, 30 minutes, $15.03) and the 2026 handbook edition; no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.novascotia.ca/take-driver-knowledge-test-learners-licence-class-7",
+    "https://novascotia.ca/sns/rmv/safe/handbook.asp"
+   ]
+  },
+  "caon": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Official MTO Driver's Handbook (updated through 2026) and a search of Ontario G1 changes; ontario.ca G licence page and DriveTest were blocked (403), nothing announced for 2027 found.",
+   "changes": [],
+   "checked": [
+    "https://www.ontario.ca/document/official-mto-drivers-handbook"
+   ]
+  },
+  "capal": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "RCMP course page returned HTTP 500; a Canada Gazette order sets June 3 2027 for firearms licence protection-order provisions of Bill C-21. No change to the course, test or pass mark found.",
+   "changes": [
+    {
+     "date": "2027-06-03",
+     "kind": "law",
+     "what": "Order fixes June 3, 2027 for sections of S.C. 2023, c. 32 under which a person subject to a protection order cannot hold a firearms licence; CFOs must be notified within 24 hours and can refuse or revoke licences.",
+     "affects": "Licence eligibility, refusal and revocation questions; Bill C-21 related facts.",
+     "source": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/si-tr76-eng.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/si-tr76-eng.html"
+   ]
+  },
+  "caplumb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Red Seal plumber exam information and overview pages; neither announces a new standard, exam change or fee for 2027. No search used.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/plumbers/exam-information.shtml",
+    "https://red-seal.ca/eng/trades/plumbers/overview.shtml"
+   ]
+  },
+  "capm": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "pmi.org returned 403 to fetch. One search on pmi.org showed the CAPM page and outline PDFs still with the 2023 outline (4 domains 36/17/20/27, 150 questions, 180 minutes) and no announced 2027 revision, but the snippets are not a full read.",
+   "changes": [],
+   "checked": []
+  },
+  "capsw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ontario.ca returned 403 to fetch; one search on ontario.ca showed O. Reg. 213/25 (snippet only) with a long-term care PSW qualification deadline in late 2027 and a required ministry review of the PSW standard. No new program standard date announced.",
+   "changes": [
+    {
+     "date": "2027-12-01",
+     "kind": "law",
+     "what": "O. Reg. 213/25 sets Dec 1 2027 as the date long-term care homes must comply with the PSW requirement for certain staff hired before Jan 1 2026, who must meet the requirements by Jan 1 2028 or stop being employed as PSWs.",
+     "affects": "Long-term care employment and qualification facts for PSWs; not the core program standard questions.",
+     "source": "https://www.ontario.ca/laws/regulation/r25213",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": []
+  },
+  "caqc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "saaq.gouv.qc.ca blocks automated fetches (bot check). One search on SAAQ domains returned snippets matching the current description (three-part multiple choice, 10-month learner licence, 28-day retake) with nothing about 2027; no page could be read in full.",
+   "changes": [],
+   "checked": []
+  },
+  "carscook": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Red Seal cook exam information and overview pages; nothing announced for 2027 (no new standard, transition date or exam change). No search used.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/cooks/exam-information.shtml",
+    "https://red-seal.ca/eng/trades/cooks/overview.shtml"
+   ]
+  },
+  "carshair": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Red Seal Hairstylist exam page still shows 120 questions on the 2019 standard; no 2027 change published. An Alberta government newsletter says a standard revision starts in 2027 with new exams planned for spring 2028, which is outside 2027.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/hairstylists/exam-information.shtml",
+    "https://tradesecrets.alberta.ca/SOURCES/PDFs/publications/Hairstylist_Newsletter_2026.pdf"
+   ]
+  },
+  "casfa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "No official page announced a CSA Z1210 revision for 2027; SCC pages gave 403. A WorkSafeBC regulation snippet (read via search on the official domain) shows the BC transitional recognition of pre-Nov 2024 Level 1/2/3 certificates is repealed on 2027-11-01. Ontario's WSIB program renamed first aid levels from 2026-06-22, found only via unofficial pages.",
+   "changes": [
+    {
+     "date": "2027-11-01",
+     "kind": "notice",
+     "what": "BC OHS Regulation provision treating pre-Nov 2024 Level 1, 2 and 3 first aid certificates as Basic, Intermediate and Advanced is repealed on November 1, 2027.",
+     "affects": "Certificate validity and level names (Intermediate = Standard First Aid with CPR C) in BC workplace rules.",
+     "source": "https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-03-rights-and-responsibilities",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.worksafenb.ca/policy-and-legal/legal/interpretations/first-aid-csa-standards-option-to-comply-to-newer-editions",
+    "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-03/html/reg1-eng.html",
+    "https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-03-rights-and-responsibilities"
+   ]
+  },
+  "cask": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "SGI handbook page and 2026-27 handbook PDF show no announced 2027 change to the Class 7 tests, rules or handbook edition; official search found nothing either.",
+   "changes": [],
+   "checked": [
+    "https://sgi.sk.ca/handbook",
+    "https://sgi.sk.ca/documents/37148/138037/drivers_handbook.pdf"
+   ]
+  },
+  "caweld": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Red Seal Welder exam page and weightings still show 125 questions on the 2023 standard, already in place since Feb 2026; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://red-seal.ca/eng/trades/weld/exam-information.shtml",
+    "https://www.red-seal.ca/eng/trades/weld/exam-weightings.shtml"
+   ]
+  },
+  "cawhmis": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Health Canada's HPR amendments page says compliance promotion runs until 2027-11-19, after which enforcement becomes risk-based; transition itself ended Dec 14, 2025 as stated.",
+   "changes": [
+    {
+     "date": "2027-11-19",
+     "kind": "law",
+     "what": "Health Canada ends its compliance-promotion focus on HPR amendments (aligned with the US mixtures deadline) and moves to risk-based compliance and enforcement.",
+     "affects": "WHMIS regulatory timeline facts (Latest change, transition notes).",
+     "source": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/occupational-health-safety/workplace-hazardous-materials-information-system/amendments-hazardous-products-regulations.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/occupational-health-safety/workplace-hazardous-materials-information-system/amendments-hazardous-products-regulations.html"
+   ]
+  },
+  "cbcs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NHA's CBCS page and its Product & Cert Portal Updates page: no 2027 test plan, format, fee or eligibility change. Changes in 2026 (no scratch paper and an embedded calculator at PSI from 2026-06-01, provisional certification 18 months from 2026-10-01) do not contradict what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://www.nhanow.com/certifications/billing-coding",
+    "https://knowledge.nhanow.com/product-changes"
+   ]
+  },
+  "cbest": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CTC/Pearson CBEST test page and searched CTC pages: nothing announced for 2027; the CTC's 2026 proposed Title 5 amendments only align regulations with SB 153 (2024) and no effective date was found. Format and passing score unchanged.",
+   "changes": [],
+   "checked": [
+    "https://www.ctcexams.nesinc.com/TestView.aspx?f=HTML_FRAG/CA_CBEST_TestPage.html"
+   ]
+  },
+  "cbspd": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read CBSPD's technician page: next window is Feb 1-6, 2027, fee $135, 150 questions, outline still based on the 2020 job analysis; no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.cbspd.net/tech/"
+   ]
+  },
+  "cca": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read AHIMA's CCA page: still the 2024 content outline, 105 questions in 2 hours, 2026 code book list effective 2026-05-01; no 2027 outline or format change found (one search on ahima.org found nothing newer).",
+   "changes": [],
+   "checked": [
+    "https://ahima.org/certification/cca/"
+   ]
+  },
+  "ccaf": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Anthropic Skilljar page was on file in the brief (WebFetch gave 403) along with the Claude certifications article (Jul 2026) and Partner Network news; none announce a 2027 change to the Architect Foundations exam. The page now links an official exam guide PDF, which Tigertest could not read before.",
+   "changes": [],
+   "checked": [
+    "https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request",
+    "https://claude.com/resources/articles/four-role-based-claude-certifications",
+    "https://www.anthropic.com/news/claude-partner-network"
+   ]
+  },
   "dmv-ak": {
    "scannedAt": "2026-12-09",
    "verdict": "none",

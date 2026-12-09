@@ -253,7 +253,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
-      "Maine requiere que los titulares de permiso menores de 18 años mantengan su permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
+      "Maine requiere que los titulares de permiso menores de 21 años mantengan su permiso por al menos 6 meses antes de poder solicitar la licencia.",
       "Los conductores nuevos menores de 18 años no pueden llevar pasajeros que no sean familia inmediata durante los primeros 270 días, salvo que un conductor con licencia de 20 años o más vaya a su lado.",
       "Maine requiere 70 horas de conducción supervisada (10 horas de noche)."
     ],

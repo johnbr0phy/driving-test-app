@@ -17,3 +17,9 @@ course, exam or commercial question bank was copied.
   option 3-501.15(A)(7) and regulatory-approved alternative 3-501.15(C); Subpart 2-501 Employee Illness
   Policy; no change to cooking, hot or cold holding temperatures.
 - FDA Food Code 2026 page, https://www.fda.gov/food/fda-food-code/food-code-2026 (checked 2026-12-09).
+- FDA, Employees FIRST, https://www.fda.gov/food/food-defense-training-education/employees-first
+  (checked 2026-12-09): FDA's front-line food defense tool is Employees FIRST (Follow, Inspect,
+  Recognize, Secure, Tell); FDA's food defense training page,
+  https://www.fda.gov/food/food-defense/food-defense-training-education (checked 2026-12-09), no longer
+  lists ALERT. FH-CON-037 rewritten from ALERT to the letter T of Employees FIRST in every language
+  (en, es, ko, vi); same id and category.

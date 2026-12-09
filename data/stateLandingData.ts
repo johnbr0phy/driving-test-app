@@ -320,7 +320,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
-      "Maine requires permit holders under 18 to hold their permit for at least 6 months before taking the road test.",
+      "Maine requires permit holders under 21 to hold their permit for at least 6 months before they can apply for a license.",
       "New drivers under 18 may not carry passengers other than immediate family for the first 270 days unless a licensed driver aged 20 or older is beside them.",
       "Maine requires 70 hours of supervised driving (10 hours at night)."
     ],

@@ -20,8 +20,11 @@ export class AiLedger {
     await this.db.runTransaction(async (tx) => {
       const data = (await tx.get(ref)).data() ?? {};
       if (w.expiresAt - Date.now() < deadlineMs || remainingUsd(w, data, this.job) < usd) throw new AiUnavailable('Provider budget exhausted');
-      tx.set(ref, { totalUsd: (data.totalUsd ?? 0) + usd, jobs: { ...(data.jobs ?? {}), [this.job]: (data.jobs?.[this.job] ?? 0) + usd }, updatedAt: new Date().toISOString() }, { merge: true });
-      tx.set(receipt, { job: this.job, reservedUsd: usd, at: new Date().toISOString() });
+      // days: the same spend by UTC day, for the admin Costs tab (lib/costs.ts).
+      const at = new Date().toISOString(), day = at.slice(0, 10);
+      tx.set(ref, { totalUsd: (data.totalUsd ?? 0) + usd, jobs: { ...(data.jobs ?? {}), [this.job]: (data.jobs?.[this.job] ?? 0) + usd },
+        days: { [day]: (data.days?.[day] ?? 0) + usd }, updatedAt: at }, { merge: true });
+      tx.set(receipt, { job: this.job, reservedUsd: usd, at });
     });
     return async (actualUsd) => {
       if (!Number.isFinite(actualUsd) || actualUsd < 0 || actualUsd > usd) throw new Error('Invalid API usage settlement; reservation retained');
@@ -30,7 +33,11 @@ export class AiLedger {
         if (r.data()?.settled) return;
         const data = snap.data()!;
         const refund = usd - actualUsd;
-        tx.set(ref, { totalUsd: data.totalUsd - refund, jobs: { ...data.jobs, [this.job]: data.jobs[this.job] - refund }, updatedAt: new Date().toISOString() }, { merge: true });
+        // The refund comes off the day the reservation was charged to.
+        const day = String(r.data()?.at ?? '').slice(0, 10);
+        tx.set(ref, { totalUsd: data.totalUsd - refund, jobs: { ...data.jobs, [this.job]: data.jobs[this.job] - refund },
+          ...(day && data.days?.[day] !== undefined ? { days: { [day]: data.days[day] - refund } } : {}),
+          updatedAt: new Date().toISOString() }, { merge: true });
         tx.set(receipt, { actualUsd, settled: true }, { merge: true });
       });
     };

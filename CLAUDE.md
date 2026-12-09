@@ -146,4 +146,5 @@ EMAIL_POSTAL_ADDRESS            # Postal address in marketing email footers (CAN
 MCP_OAUTH_ISSUER_URL            # Public site URL: MCP JWT issuer and base of tool links
 RESEND_WEBHOOK_SECRET           # Signing secret of the Resend webhook (/api/webhooks/resend)
 GITHUB_TOKEN                    # Optional: lifts GitHub rate limits for the Monday owner digest
+VERCEL_BILLING_TOKEN            # Optional: Vercel team token for the /admin Costs tab (Vercel charges show "not set up" without it)
 ```

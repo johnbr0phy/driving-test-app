@@ -46,6 +46,10 @@ const NewTestsTab = dynamic(() => import("@/components/admin/NewTestsTab").then(
   ssr: false,
   loading: () => <TabLoading />,
 });
+const CostsTab = dynamic(() => import("@/components/admin/CostsTab").then((m) => m.CostsTab), {
+  ssr: false,
+  loading: () => <TabLoading />,
+});
 const UsersTab = dynamic(() => import("@/components/admin/UsersTab").then((m) => m.UsersTab), {
   ssr: false,
   loading: () => <TabLoading />,
@@ -60,6 +64,7 @@ const TABS = [
   { id: "teachers", label: "Teachers" },
   { id: "searches", label: "Searches" },
   { id: "questions", label: "Questions" },
+  { id: "costs", label: "Costs" },
   { id: "users", label: "Users" },
 ] as const;
 type TabId = (typeof TABS)[number]["id"];
@@ -168,6 +173,7 @@ function AdminTabs() {
             {t.id === "teachers" && <TeachersTab />}
             {t.id === "searches" && <SearchesView />}
             {t.id === "questions" && <QuestionsTab />}
+            {t.id === "costs" && <CostsTab />}
             {t.id === "users" && <UsersTab />}
           </div>
         ))}

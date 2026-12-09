@@ -57,6 +57,25 @@
    "changes": [],
    "checked": []
   },
+  "acecpt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ACE Personal Trainer certification page, which lists the same 150 questions, 3 hours and 500 passing score; a search found only a Group Fitness outline change (Nov 2026) and no 2027 CPT change.",
+   "changes": [],
+   "checked": [
+    "https://www.acefitness.org/get-certified/personal-trainer/"
+   ]
+  },
+  "acls": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Official AHA orientation PDF was unreadable and cpr.heart.org returned 403; read AHA change-notice snippets via search instead. The 2025 course materials became mandatory in the US on March 1, 2026 (already stated by Tigertest); the 1 Feb 2027 date applies only to international training centers moving off 2020 materials, so nothing new for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.heart.org/-/media/4700782A8F784D86BC7B41D5A2016E2F.pdf",
+    "https://cpr.heart.org/en/resources/faqs/course-updates"
+   ]
+  },
   "act": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -68,6 +87,13 @@
     "https://www.act.org/content/act/en/products-and-services/the-act.html"
    ]
   },
+  "aerera": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The DLD broker registration and news pages returned 404 and the practice guide was not re-read; a search snippet on dubailand.gov.ae shows an annual renewal test (75% pass rate) but no dated change for 2027.",
+   "changes": [],
+   "checked": []
+  },
   "aerta": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -75,6 +101,15 @@
    "changes": [],
    "checked": [
     "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=510"
+   ]
+  },
+  "aesira": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Resolution No. (1) of 2026 on the Dubai legislation portal: it took effect on publication in 2026, licence lasts two years, no 2027 dates, transition deadlines or fee amounts; matches what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Resolution%20No.%20(1)%20of%202026%20Regulating%20the%20Security%20Industry.html"
    ]
   },
   "afoqt": {
@@ -207,6 +242,15 @@
     "https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics/exam"
    ]
   },
+  "aphr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the HRCI aPHR page (65+25 questions, 1h45, five areas with the stated weights, no experience needed) and searched; no 2027 outline, format or eligibility change is announced. The brief's content outline (effective 2021) is unchanged. The HRCI page lists a $300 exam fee plus $100 application fee; Tigertest deliberately does not state fees.",
+   "changes": [],
+   "checked": [
+    "https://www.hrci.org/our-programs/our-certifications/aphr"
+   ]
+  },
   "aphug": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -330,6 +374,26 @@
    ],
    "checked": [
     "https://www.arrt.org/news/article/2026/05/01/updated-radiography-documents-2026"
+   ]
+  },
+  "arrtct": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ARRT credential page and news show the CT 2026 specifications (effective Sept 1, 2026), which Tigertest already describes; no further CT change for 2027 was found.",
+   "changes": [],
+   "checked": [
+    "https://www.arrt.org/earn-arrt-credentials/credential-options/computed-tomography",
+    "https://www.arrt.org/news"
+   ]
+  },
+  "arrtmri": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ARRT news and credential pages show no MRI specification, fee or pass-mark change in 2027; the 2025 specifications remain in force and the brief's planned February 2028 revision is outside 2027. Fee pages list $225 primary application, no announced change.",
+   "changes": [],
+   "checked": [
+    "https://www.arrt.org/news",
+    "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/mri"
    ]
   },
   "ascpht": {
@@ -602,6 +666,16 @@
     "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/clf-02-revisions.html"
    ]
   },
+  "awsaif": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AWS exam guide (version 1.2, October 29, 2026, already described by Tigertest) and its revisions page announce nothing for 2027. The certification page mentions Italian and German exam retirement after Oct 15, 2026, a language-delivery change that took effect in 2026 and is not stated in the brief.",
+   "changes": [],
+   "checked": [
+    "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+    "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-revisions.html"
+   ]
+  },
   "awssaa": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -621,6 +695,26 @@
     "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
     "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
     "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-revisions.html"
+   ]
+  },
+  "az104": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Microsoft Learn AZ-104 study guide and certification page. The study guide now lists skills measured as of April 17, 2026 (minor wording changes only; same five domains and weights), while Tigertest states the October 26, 2023 list is still current. Nothing found for 2027.",
+   "changes": [
+    {
+     "date": "2026-04-17",
+     "kind": "outline",
+     "what": "The AZ-104 skills measured were updated as of April 17, 2026, with minor changes in Azure Files/Blob, virtual machines (e.g. encryption at host), containers, virtual networks and Azure Monitor; domain weights are unchanged.",
+     "affects": "Outline date and wording in the exam facts (October 26, 2023 is now outdated); VM encryption topic, container sizing and scaling, monitoring topics",
+     "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
    ]
   },
   "az900": {
@@ -935,6 +1029,15 @@
     "https://internationalcredentialing.org/wp-content/uploads/2025/07/ADC-Candidate-Guide-2022.pdf"
    ]
   },
+  "cadroneadv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Transport Canada Advanced Exam page (50 questions, 60 minutes, 80%, age 16, 24-hour retake wait, last modified 2025-04-01); it announces nothing for 2027 and matches what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://tc.canada.ca/en/aviation/drone-safety/drone-pilot-licensing/take-drone-pilot-online-exam/small-advanced"
+   ]
+  },
   "cadronebasic": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -952,6 +1055,16 @@
    "checked": [
     "https://red-seal.ca/eng/trades/constelectric/exam-information.shtml",
     "https://www.red-seal.ca/eng/trades/const-elect.shtml"
+   ]
+  },
+  "cafsc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the California DOJ FSC FAQ ($25 fee, 30 questions, 75% pass, two attempts with the same instructor) and the 2025 study guide (Penal Code 25145 effective Jan 1, 2026, which Tigertest's bank already covers); no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://oag.ca.gov/firearms/fscfaqs",
+    "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf"
    ]
   },
   "caguard": {
@@ -1209,6 +1322,15 @@
     "https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request",
     "https://claude.com/resources/articles/four-role-based-claude-certifications",
     "https://www.anthropic.com/news/claude-partner-network"
+   ]
+  },
+  "ccat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Criteria Corp's CCAT candidate prep page (50 questions, 15 minutes, three ability areas, no calculator); it announces no change for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.criteriacorp.com/candidates/ccat-prep"
    ]
   },
   "ccma": {
@@ -1796,6 +1918,16 @@
     "https://www.asq.org/cert/resource/pdf/certification/cssgb-cert-insert.pdf"
    ]
   },
+  "cssyb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ASQ CSSYB certification page and the Body of Knowledge brochure: 90 questions (80 scored), 2h18m, 2022 BoK, English only; no BoK revision or format change announced for 2027 (2027 testing windows only).",
+   "changes": [],
+   "checked": [
+    "https://www.asq.org/cert/six-sigma-yellow-belt",
+    "https://www.asq.org/cert/resource/pdf/certification/cssyb-cert-insert.pdf"
+   ]
+  },
   "cst": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1914,6 +2046,15 @@
     "https://www.bibb.de/dokumente/pdf/HA135.pdf"
    ]
   },
+  "deeinb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the BAMF final-test page and the EinbTestV basis; no 2027 change to catalogue, format or pass mark is announced.",
+   "changes": [],
+   "checked": [
+    "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html"
+   ]
+  },
   "deheilpr": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1922,6 +2063,15 @@
    "checked": [
     "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/h/heilpraktikeranwaerter-leitlinie",
     "https://www.landkreis-erding.de/media/23374/merkblatt-heilpraktiker-stand-juli-2023.pdf"
+   ]
+  },
+  "dejagd": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Bavarian JFPO; format (100 questions, 100 minutes, max 25 wrong) matches Tigertest, and the only amendment (26 March 2026) is already in the brief; nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.gesetze-bayern.de/Content/Document/BayJFPO/true"
    ]
   },
   "delhipolice": {
@@ -2932,6 +3082,46 @@
     "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
    ]
   },
+  "eppp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ASPPB pages confirm the integrated EPPP from Q4 2027 with a new six-area outline and format; the brief only states the timing, not the new outline.",
+   "changes": [
+    {
+     "date": "2027-10-01",
+     "kind": "outline",
+     "what": "The integrated EPPP replaces Part 1 and Part 2 for new candidates, with six content areas: Scientific Orientation to Practice 15%, Assessment 20%, Intervention 20%, Consultation and Supervision 10%, Interpersonal Relationships 15%, Ethical and Professional Practice 20%.",
+     "affects": "Part 1 eight-area blueprint and weights no longer apply to new candidates; topics and weights of the practice test",
+     "source": "https://asppb.net/future-eppp-content-areas-2027/",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-10-01",
+     "kind": "format",
+     "what": "Integrated EPPP is computer-based at Pearson centers in a single day, scored pass/fail on a total score, with audio/video items, extended multiple-choice and scenario-based sets; launch exact date not yet published (Q4 2027).",
+     "affects": "Scaled 200-800 score, 225-item and 4h15 format, kinds of question",
+     "source": "https://asppb.net/news/eppp-eligibility-updates-professional-practice-cost/",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2028-04-01",
+     "kind": "sunset",
+     "what": "Current Part 1 and Part 2 can be retaken only through 31 March 2028; from 1 April 2028 the integrated EPPP is the only exam.",
+     "affects": "Retake note and whether Part 1 remains available",
+     "source": "https://asppb.net/exams/asppb-examination-for-professional-psychology-eppp/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://asppb.net/exams/asppb-examination-for-professional-psychology-eppp/",
+    "https://asppb.net/future-eppp-content-areas-2027/",
+    "https://asppb.net/news/eppp-eligibility-updates-professional-practice-cost/",
+    "https://asppb.net/news/eppp-updated-timeline/"
+   ]
+  },
   "eqao9": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -3252,6 +3442,15 @@
     "https://payroll.org/certification/fundamental-payroll-certification-(fpc)/fpc-exam-outline"
    ]
   },
+  "frcaces": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the INRS categories page (updated 30/07/2026); no 2027 change to R489 or its theory test is announced. A search only surfaced unofficial mention of a May 2026 R489 second edition with unchanged test content.",
+   "changes": [],
+   "checked": [
+    "https://www.inrs.fr/accueil/demarche/caces-certificat-aptitude-conduite-securite/categories-caces.html"
+   ]
+  },
   "frcivique": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -3268,6 +3467,15 @@
    "changes": [],
    "checked": [
     "https://www.service-public.gouv.fr/particuliers/vosdroits/F33694"
+   ]
+  },
+  "frmoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Service-public ETM page (40 questions, 35 to pass, valid 5 years); no 2027 change announced. Unofficial sites mention an arrete of 16 April 2026 with the ETM format unchanged, and a speculative move of oral questions into the ETM, neither confirmed officially.",
+   "changes": [],
+   "checked": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F31083"
    ]
   },
   "frvtc": {
@@ -3856,6 +4064,15 @@
     "https://www.apprenticeship.ie/apprentices/plumbing"
    ]
   },
+  "iepsa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "QQI QSearch shows 4N20604 Active with no review, deactivation or replacement date; the Irish Statute Book page for S.I. 204/2024 was blocked (403) and a search found no 2027 PSA or QQI change for the guarding licence (the 2024 enforcement guard licence is separate).",
+   "changes": [],
+   "checked": [
+    "https://qsearch.qqi.ie/WebPart/AwardDetails?awardCode=4N20604"
+   ]
+  },
   "ieqfa": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -3863,6 +4080,16 @@
    "changes": [],
    "checked": [
     "https://www.lia.ie/courses/certificate-in-professional-financial-advice"
+   ]
+  },
+  "iesafepass": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SOLAS Safe Pass page and constructioncourses.ie information page; neither announces anything for 2027. The renewal test (50 questions, 45 minutes, 45 correct) and four-year card still match the brief.",
+   "changes": [],
+   "checked": [
+    "https://www.solas.ie/construction-lp/safe-pass",
+    "https://www.constructioncourses.ie/Home/InformationSafePass"
    ]
   },
   "iespsv": {
@@ -4538,6 +4765,15 @@
     "https://legislation.mt/eli/sl/65.18/eng"
    ]
   },
+  "mtguard": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The police licence page and Jobsplus course sheet returned 403; the legislation.mt text of Cap. 389 (last amended 2020) was read and one search on the official domains showed no 2027 amendment or course change. Only an unofficial MaltaToday note mentions a proposed four-category licence reform with no date.",
+   "changes": [],
+   "checked": [
+    "https://legislation.mt/getpdf/6022ba10bc827214c09ac2bb"
+   ]
+  },
   "mtmoto": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -4899,6 +5135,15 @@
     "https://education.nsw.gov.au/news/latest-news/applications-to-open-for-2027-selective-school-entry.html"
    ]
   },
+  "nzboat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Coastguard Boating Education Day Skipper page (2027 course dates, $350 online and $550 classroom, internal certificate); it announces no change to outline, assessment or eligibility for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.boatingeducation.org.nz/courses/1/day-skipper/"
+   ]
+  },
   "nzdrone": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -4989,6 +5234,16 @@
     "https://www.nursingcouncil.org.nz/Public/Fees/NCNZ/Registration-section/Fees.aspx"
    ]
   },
+  "nzlcq": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NZQA unit standards 4646 v11 and 16705 v7 (both registered 2 March 2023); the only forward date is a planned review on 31 December 2027, which announces no change. The ServiceIQ provider page also announces nothing.",
+   "changes": [],
+   "checked": [
+    "https://www.nzqa.govt.nz/nqfdocs/units/pdf/4646.pdf",
+    "https://www.nzqa.govt.nz/nqfdocs/units/pdf/16705.pdf"
+   ]
+  },
   "nzmoto": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -5008,6 +5263,26 @@
     "https://drive.govt.nz/learner-licence/doing-the-learner-licence-test",
     "https://www.nzta.govt.nz/driver-licences/getting-a-licence/proposed-changes-to-graduated-driver-licensing",
     "https://www.transport.govt.nz/assets/Uploads/Other/Graduated-Driver-Licence-System-fact-sheet.pdf"
+   ]
+  },
+  "nzrealestate": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NZQA's May 2025 review summary shows the Real Estate (Salesperson) Level 4 qualification (ref 3111) moves from version 2 to version 3, with the last date of assessment on version 2 being 31 May 2027. Wording changes only to graduate profile outcomes (now covering residential, business broking, rural and commercial/industrial); no topics are listed.",
+   "changes": [
+    {
+     "date": "2027-05-31",
+     "kind": "outline",
+     "what": "NZ Certificate in Real Estate (Salesperson) Level 4 (ref 3111) moves to version 3; version 2 can be assessed only until 31 May 2027, and the graduate profile now names residential, business broking, rural and commercial and industrial real estate.",
+     "affects": "The qualification version and sector scope Tigertest describes; no change to the licence criteria, and no topics, credits (50) or pass mark changed.",
+     "source": "https://www.nzqa.govt.nz/nqfdocs/summaries/2025/may25/revsummay25-12.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nzqa.govt.nz/nqfdocs/summaries/2025/may25/revsummay25-12.html",
+    "https://www.rea.govt.nz/real-estate-professionals/apply-for-your-licence/required-criteria-and-qualifications-to-work-in-real-estate/"
    ]
   },
   "nzroad": {
@@ -5040,6 +5315,27 @@
     "https://www.transport.govt.nz/assets/Uploads/Other/Graduated-Driver-Licence-System-fact-sheet.pdf"
    ]
   },
+  "nzsecurity": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the PSPLA training page (updated May 2025, no 2027 changes) and the NZQA record for unit standard 27364, which is expiring with a last date for assessment of 31 December 2027; the other two unit standards were not read individually.",
+   "changes": [
+    {
+     "date": "2027-12-31",
+     "kind": "sunset",
+     "what": "NZQA unit standard 27364 (replaced by skill standard 40146) reaches its last date for assessment on 31 December 2027, so the older unit standards stop being assessable.",
+     "affects": "The 'or unit standards 27364, 27360 and 27361' alternative in the training description; only the skill standards 40146, 40145 and 40147 will remain after that date.",
+     "source": "https://www.nzqa.govt.nz/nqfdocs/units/doc/27364.doc",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.justice.govt.nz/tribunals/licences-certificates/pspla/training-and-skills/",
+    "https://www.nzqa.govt.nz/nqfdocs/units/doc/27364.doc",
+    "https://www.nzqa.govt.nz/nqfdocs/summaries/2026/aug26/revsumaug26-06.html"
+   ]
+  },
   "nzsfe": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5048,6 +5344,15 @@
    "checked": [
     "https://www.nursingcouncil.org.nz/Public/NCNZ/nursing-section/Register_as_a_nurse.aspx",
     "https://www.nursingcouncil.org.nz/Public/Fees/NCNZ/Registration-section/Fees.aspx"
+   ]
+  },
+  "oacp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the OACP Constable Selection System page; it shows the same format (74 questions, 35 minutes, $250, 1 year validity) and announces nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://oacp.ca/en/careers-in-policing/constable-selection-system.aspx"
    ]
   },
   "ocnsw": {
@@ -6663,6 +6968,15 @@
     "https://file.go.gov.sg/snb-rn-le-test-plan-and-sample-qns.pdf"
    ]
   },
+  "sgvl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the LTA OneMotoring vocational licence application page (updated 22 Nov 2026); eligibility, 3-paper test, course lengths and validity match Tigertest and no 2027 change is announced; the digital HMER medical change took effect Feb 2026.",
+   "changes": [],
+   "checked": [
+    "https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/vocational_licence/vocational_licence_application.html"
+   ]
+  },
   "shsat": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -7144,6 +7458,317 @@
    "changes": [],
    "checked": [
     "https://www.nmc.org.uk/registration/joining-the-register/toc/toc-2021/cbt/"
+   ]
+  },
+  "ukpcv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the GOV.UK Driver CPC part 1 page and the driving test cost page: 100 questions, 1h55, pass 85, HPT 19 clips pass 67, fees 26 and 11 pounds all match Tigertest; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-1-theory-test",
+    "https://www.gov.uk/driving-test-cost"
+   ]
+  },
+  "ukplumb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "City & Guilds 6035 page shows the Level 3 6035-03 closing to registrations 31 Dec 2026 (replaced by 6036-03) and the Level 2 6035-02 last registration 31 Dec 2027; no test-format change found.",
+   "changes": [
+    {
+     "date": "2026-12-31",
+     "kind": "sunset",
+     "what": "City & Guilds 6035-03 Level 3 Diploma in Plumbing Studies closes to new registrations, replaced by 6036-03 Level 3 Technical Occupational Entry in Plumbing and Heating.",
+     "affects": "Any Level 3 6035 framing on the practice test; the replacement qualification's units and test format are not yet described.",
+     "source": "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/6035-plumbing-craft",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-12-31",
+     "kind": "sunset",
+     "what": "Last registration date for the 6035-02 Level 2 Diploma in Plumbing Studies (last certification 31 Dec 2030).",
+     "affects": "The 6035-02 unit multiple-choice tests that the Tigertest description is based on will eventually be withdrawn; no 2027 content change.",
+     "source": "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/6035-plumbing-craft",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/6035-plumbing-craft"
+   ]
+  },
+  "ukrbi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the GOV.UK registered building inspector guidance (last updated Sept 2025) and the codes and standards change history (latest 22 May 2026); nothing scheduled for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/guidance/registered-building-inspectors",
+    "https://www.gov.uk/government/publications/registered-building-inspectors-professional-codes-and-standards"
+   ]
+  },
+  "ukseru": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "TfL's SERU page returned 403; used a search result on tfl.gov.uk (driver policy V6 snippet), which states PHV signage is required from 4 Jan 2027. No new handbook version or SERU format change found.",
+   "changes": [
+    {
+     "date": "2027-01-04",
+     "kind": "notice",
+     "what": "From 4 January 2027 all London PHVs must display TfL signage unless exempt (TfL driver policy V6).",
+     "affects": "Possible questions on licensing requirements for PHVs and vehicle display; handbook v1.0 and SERU format unchanged.",
+     "source": "https://content.tfl.gov.uk/taxi-and-private-hire-driver-policy.pdf",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://content.tfl.gov.uk/taxi-and-private-hire-driver-policy.pdf"
+   ]
+  },
+  "uksia": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "SIA review and consultation pages say new licence-linked qualifications launch in 2027 (spring per Nov 2025 plan, later in 2027 per Aug 2026 notice) with final specs due winter 2026; door supervisors may need an in-date first aid qualification as a licence condition.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "New SIA licence-linked qualifications with new core content, stronger physical intervention and searching, updated counter-terror and spiking content, and tighter exam invigilation launch in 2027 (exact date not set; final specs due winter 2026).",
+     "affects": "Unit content and topics, question counts, time and pass marks of the four door supervisor unit exams may change; the 2021 specifications now used would be replaced.",
+     "source": "https://www.gov.uk/government/news/sia-launches-major-review-of-security-licence-qualifications",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Proposed: an in-date first aid qualification becomes a licence condition for door supervisors, a new security-specific first aid qualification, and a new independent English language test.",
+     "affects": "The pre-course first aid requirement and entry requirements stated for the door supervisor course.",
+     "source": "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gov.uk/government/news/sia-launches-major-review-of-security-licence-qualifications",
+    "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
+    "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training"
+   ]
+  },
+  "ukwater": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the City & Guilds 3345 page: 3345-20 last certification 31 Dec 2026, replacement 3345-21 has last registration 31 Aug 2027 and last certification 31 Aug 2028. BPEC page was blocked by a bot check; no format or fee change found.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "sunset",
+     "what": "City & Guilds 3345-20 (Water Regulations) reaches its last certification date of 31 Dec 2026, so learners are on 3345-21.",
+     "affects": "Which City & Guilds 3345 code the practice test refers to; the format facts (50 questions, 105 minutes) are from the handbook and not stated as changing.",
+     "source": "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/3345-water-regulations-unvented-hot-water-systems",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-08-31",
+     "kind": "sunset",
+     "what": "City & Guilds 3345-21 has a last registration date of 31 Aug 2027 (last certification 31 Aug 2028); no successor is named on the page.",
+     "affects": "The City & Guilds route in the exam facts; the qualification may be retired or replaced.",
+     "source": "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/3345-water-regulations-unvented-hot-water-systems",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cityandguilds.com/qualifications-and-apprenticeships/building-services-industry/plumbing/3345-water-regulations-unvented-hot-water-systems"
+   ]
+  },
+  "uppolice": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the UPPRPB home page: only normalized marks, driver skill test and SI 2026 notices; no constable 2027 advertisement or pattern change published. One search found only unofficial talk of a future notice.",
+   "changes": [],
+   "checked": [
+    "https://uppbpb.gov.in"
+   ]
+  },
+  "upscse": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "upsc.gov.in blocked direct fetch (403); official search snippets show the 2027 programme with Prelims on 23 May 2027 and notification 13 Jan 2027, which the brief already states; no pattern, fee or syllabus change announced yet.",
+   "changes": [],
+   "checked": [
+    "https://www.upsc.gov.in/examination-calendar/",
+    "https://www.upsc.gov.in/sites/default/files/Calendar-Year-2027-Engl-200526.pdf"
+   ]
+  },
+  "uptet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "upessc.up.gov.in returned 503; an official-domain search snippet (apply.upessc.org, upessc.up.gov.in) shows a new UPTET under Advt 10/2026 on 26 and 27 February 2027 with applications 24 Nov to 23 Dec 2026, so the brief's latest test (July 2026) is outdated. Pattern for the new cycle not read.",
+   "changes": [
+    {
+     "date": "2027-02-26",
+     "kind": "notice",
+     "what": "A new UPTET (Advt No. 10/2026) for Paper I and Paper II is held on 26 and 27 February 2027, with One Time Registration mandatory and applications 24 Nov to 23 Dec 2026.",
+     "affects": "The 'latest test' fact (2 to 4 July 2026) and the OMR/ result dates; the new cycle's pattern should be rechecked when the detailed notice is read.",
+     "source": "https://apply.upessc.org/",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://apply.upessc.org/",
+    "https://www.upessc.up.gov.in/",
+    "https://uptet.upessc.org/otr/info/"
+   ]
+  },
+  "vicsel": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read vic.gov.au and ACER prepare and apply pages: they cover the 2027 entry round (exam 20 June 2026, fee $175) and announce nothing yet for the June 2027 exam or any format change.",
+   "changes": [],
+   "checked": [
+    "https://www.vic.gov.au/selective-entry-high-schools",
+    "https://selectiveentry.acer.org/vic/prepare",
+    "https://selectiveentry.acer.org/vic/apply"
+   ]
+  },
+  "vidyagyan": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the VidyaGyan admissions page; it announces no 2027-28 exam pattern, subjects or dates (they sit in the application portal, not readable). Nothing for 2027 found.",
+   "changes": [],
+   "checked": [
+    "https://vidyagyan.in/admissions"
+   ]
+  },
+  "vtne": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the AAVSB VTNE overview and search snippets of the November 2026 handbook; fee ($375), 170 items and 3 hours still match, and no 2027 outline or fee change is announced (fees are reviewed annually). Only a minor notice that scores are no longer emailed but shown in the MyAAVSB portal.",
+   "changes": [],
+   "checked": [
+    "https://www.aavsb.org/vtne-overview/",
+    "https://www.aavsb.org/wp-content/uploads/2026/11/VTNE-Candidate-Info-Handbook-November-2026.pdf"
+   ]
+  },
+  "wassceeng": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read WAEC Nigeria's home, news and FAQ pages: they confirm English and Mathematics as the only core subjects for 2026 and 2027 entries (already stated) and announce no English syllabus change. News sites report a hybrid/CBT format for 2027, but no official WAEC page stating it was found (unofficial only).",
+   "changes": [],
+   "checked": [
+    "https://www.waecnigeria.org",
+    "https://www.waecnigeria.org/news",
+    "https://www.waecnigeria.org/index.php/node/9?page=0",
+    "https://waecnigeria.org/node/102"
+   ]
+  },
+  "wasscemath": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read WAEC Nigeria's home, news and FAQ pages and a waecgh.org search snippet: no Mathematics syllabus or format change for 2027 is announced officially; core subjects for 2026-2027 are unchanged. A hybrid/CBT 2027 format is reported only by news sites.",
+   "changes": [],
+   "checked": [
+    "https://www.waecnigeria.org",
+    "https://www.waecnigeria.org/news",
+    "https://www.waecnigeria.org/index.php/node/9?page=0",
+    "https://waecnigeria.org/node/102"
+   ]
+  },
+  "waterop": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "gowpi.org was blocked (verification page); via a search snippet on Missouri DNR's official page, Missouri moves to WPI standardized computer-based exams on 1 Jan 2027. No new WPI Need-to-Know edition for 2027 was found; the 2025 criteria remain current.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Missouri DNR switches its drinking water operator certification exams to WPI standardized computer-based exams, with a crosswalk to the Need-to-Know criteria.",
+     "affects": "State-specific note only: Missouri candidates will sit the WPI Need-to-Know based exam that the practice test already follows; pass mark and class names stay set by the state.",
+     "source": "https://dnr.mo.gov/water/business-industry-other-entities/professional-certifications-training/drinking-wastewater-operator/exams",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gowpi.org",
+    "https://dnr.mo.gov/water/business-industry-other-entities/professional-certifications-training/drinking-wastewater-operator/exams"
+   ]
+  },
+  "wonderlic": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Wonderlic's cognitive ability page: still 50 questions in 12 minutes, no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://wonderlic.com/science/cognitive-ability/"
+   ]
+  },
+  "zafirearm": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "SAQA 117705 has no replacement; last enrolment 2028-06-30 and last achievement 2031-06-30, so nothing changes in 2027.",
+   "changes": [],
+   "checked": [
+    "https://allqs.saqa.org.za/showUnitStandard.php?id=117705"
+   ]
+  },
+  "zak53": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "gov.za learner's licence page shows ages, 24-month validity and test areas as Tigertest states; no 2027 change found. A search only surfaced unofficial reports of draft validity rules (licence card), which do not alter the learner's licence.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.za/services/driving-licence/apply-learners-licence"
+   ]
+  },
+  "zak53c3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "gov.za learner's licence page shows ages, 24-month validity and test areas as Tigertest states; no 2027 change found. A search only surfaced unofficial reports of draft validity rules (licence card), which do not alter the learner's licence.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.za/services/driving-licence/apply-learners-licence"
+   ]
+  },
+  "zak53moto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "gov.za learner's licence page shows ages, 24-month validity and test areas as Tigertest states; no 2027 change found. A search only surfaced unofficial reports of draft validity rules (licence card), which do not alter the learner's licence.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.za/services/driving-licence/apply-learners-licence"
+   ]
+  },
+  "zapsira": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the gov.za Act page and searched for the Amendment Act 18 of 2014 commencement; found no official 2027 date or announced change (the amendment's commencement date is not stated on the page).",
+   "changes": [],
+   "checked": [
+    "https://www.gov.za/documents/private-security-industry-regulation-act"
+   ]
+  },
+  "zare5": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The FSCA exam page returned 404 and the Moonstone preparation guide PDF could not be text-extracted; one search found no announced RE5 change for 2027, but no official page was readable.",
+   "changes": [],
+   "checked": [
+    "https://www.moonstone.co.za/wp-content/uploads/library/Regulatory%20Exam%20Library/RE%20Preparation%20Guidelines/RE1%20and%20RE5%20Preparation%20Guideline.pdf"
+   ]
+  },
+  "zasaps": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The SAPS police trainee page lists no current posts and mentions no 2027 changes; a search found only an unofficial/parliamentary hint of a second intake in February 2027, with no advert or rule changes.",
+   "changes": [],
+   "checked": [
+    "https://www.saps.gov.za/careers/ptrainees.php"
    ]
   }
  }

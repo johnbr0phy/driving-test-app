@@ -3937,6 +3937,146 @@
     "https://oci.georgia.gov/press-releases/2026-06-29/hearing-july-29-2026"
    ]
   },
+  "insurance-il": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Illinois DOI Pearson VUE exam FAQ (two exams, $92 each, content outlines unchanged); ilga.gov was blocked (403), and search snippets on ilga.gov conflict on a Jan 1 2027 vs 2037 repeal date for Article XXXI, so no change is claimed.",
+   "changes": [],
+   "checked": [
+    "https://idoi.illinois.gov/producers/licensescertificationsfaqs/faqs-producer-licensing-exam-changes-pearsonvuetesting.html"
+   ]
+  },
+  "insurance-mi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "michigan.gov/difs pages returned 403 and the PSI bulletin was an unreadable PDF; official-domain search snippets showed only the 6/10/2025 end of remote proctoring and a $10 application fee, with nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.michigan.gov/difs/industry/licensing-ins/agnt-ins/general-info/how-to-become-licensed-as-a-resident-producer"
+   ]
+  },
+  "insurance-nc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NCDOI/Pearson VUE candidate guide ($45 per exam attempt) and the Oct 2025 agent services memo (pre-licensing education repealed effective Oct 1 2025, already past); no official page announces any 2027 change to the life or health exams.",
+   "changes": [],
+   "checked": [
+    "https://www.ncdoi.gov/documents/company-licensing/nc-insurance-licensing-examination-candidate-guide/open",
+    "https://www.ncdoi.gov/north-carolina-ple-repeal-announcement/open"
+   ]
+  },
+  "insurance-nj": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NJ DOBI producer FAQ and licensing page (PSI exams, $47 per exam, 20 hours prelicensing per line); neither announces any change for 2027, and the search found no official 2027 notice.",
+   "changes": [],
+   "checked": [
+    "https://www.nj.gov/dobi/insliced/prodfaqs.htm",
+    "https://www.nj.gov/dobi/inslic.htm"
+   ]
+  },
+  "insurance-ny": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NY DFS agents and brokers home and FAQ pages (PSI administers the exams, DFS-approved pre-licensing course required); neither announces any exam, fee or outline change for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.dfs.ny.gov/apps_and_licensing/agents_and_brokers/home",
+    "https://www.dfs.ny.gov/apps_and_licensing/agents_and_brokers/faqs"
+   ]
+  },
+  "insurance-oh": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Official ODI exam pages could not be fetched (404s); one search on official domains returned an ODI agent-locator snippet about a 2027 Agent Portal move, counted as read with medium confidence. No exam outline, format or fee change found.",
+   "changes": [
+    {
+     "date": "2027-01-20",
+     "kind": "notice",
+     "what": "After January 20, 2027, printing a license or viewing a CE transcript is only available through the Ohio Agent Portal.",
+     "affects": "Licensing-process notes only; no exam questions, topics, fees or pass mark.",
+     "source": "https://gateway.insurance.ohio.gov/UI/ODI.Agent.Public.UI/AgentSearch.mvc/DisplaySearch",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://gateway.insurance.ohio.gov/UI/ODI.Agent.Public.UI/AgentSearch.mvc/DisplaySearch"
+   ]
+  },
+  "insurance-pa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the PA Insurance Department initial producer licensing page (PSI scheduling, photo ID, $55 resident / $110 non-resident fees); it announces nothing for 2027. A search of official domains found no exam changes either.",
+   "changes": [],
+   "checked": [
+    "https://www.pa.gov/agencies/insurance/licensing/licensees/initial-insurance-producer-licensing-process"
+   ]
+  },
+  "insurance-tx": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Pearson VUE Texas Insurance Licensing Candidate Handbook (TDI exams): new content outlines took effect September 1, 2026; the Life, Accident & Health exam is 150 minutes, $49 (English or Spanish).",
+   "changes": [
+    {
+     "date": "2026-09-01",
+     "kind": "outline",
+     "what": "Texas insurance exam content outlines (Life General Knowledge, Texas life/health sections and others) were reissued, effective September 1, 2026.",
+     "affects": "Topic coverage and weighting of Texas Life, Accident & Health questions; exam is 150 minutes at $49.",
+     "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124400.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124400.pdf"
+   ]
+  },
+  "insurance-va": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCC Bureau of Insurance licensing bulletin (effective Dec 13, 2024: Life, Annuities & Health exam 150 minutes, $35); it announces nothing for 2027. SB208 (2026, 16 CE hours) could not be read (JavaScript page) and its status is unknown; CE is not exam content.",
+   "changes": [],
+   "checked": [
+    "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/licensing--registration/apply-for-an-individual-virginia-insurance-license/insva-cib-final.pdf"
+   ]
+  },
+  "insurance-wa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The OIC exam and licensing pages returned 404 and the candidate bulletin could not be read; a search of official domains only showed older rulemaking (prelicensing education removed in 2023-24), nothing for 2027.",
+   "changes": [],
+   "checked": []
+  },
+  "isc2cc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CC outline and certification pages (outline effective 2026-09-01, already what Tigertest states) and one search on isc2.org; no CC change announced for 2027 (the 2027 outline update found is for CISSP only).",
+   "changes": [],
+   "checked": [
+    "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+    "https://www.isc2.org/certifications/cc"
+   ]
+  },
+  "isee": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the E3n ISEE Quick Facts Guide 2026-2027 (PDF text); it matches what Tigertest states and announces nothing for 2027. The admission.org page was a 404.",
+   "changes": [],
+   "checked": [
+    "https://cdn.erblearn.org/www/20260801_E3n_ISEE_QuickFacts_DIGITAL.pdf"
+   ]
+  },
+  "istqb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CTFL v4.0 certificate page and the ISTQB news page; CTFL stays at v4.0.1 with 40 questions, 26 to pass, 60 minutes, and no 2027 change or retirement is announced (news items concern specialist certifications).",
+   "changes": [],
+   "checked": [
+    "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/",
+    "https://istqb.org/news/"
+   ]
+  },
   "ita2": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -3973,12 +4113,506 @@
     "https://cils.unistrasi.it/1/79/74/Livello__CILS_DUE-B2.htm"
    ]
   },
+  "itil": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "PeopleCert's FAQ states the current plan to sunset all ITIL 4 modules on 31 December 2027, with ITIL (Version 5) running in parallel; the ITIL 4 Foundation page itself shows no retirement notice and the same 40 questions, 60 minutes, 65 percent format.",
+   "changes": [
+    {
+     "date": "2027-12-31",
+     "kind": "sunset",
+     "what": "PeopleCert plans to sunset all ITIL 4 modules, including ITIL 4 Foundation, on 31 December 2027 in favour of ITIL (Version 5).",
+     "affects": "Newer-version and retirement statement on the landing and facts; the ITIL 4 Foundation content itself is unchanged until then.",
+     "source": "https://peoplecert.org/help-and-support/faq-itil",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://peoplecert.org/help-and-support/faq-itil",
+    "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565"
+   ]
+  },
+  "itpatente": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Portale dell'Automobilista home page (no exam or quiz change, nothing mentioning 2027) and one search; no official announcement of a new patente B theory format for 2027 found.",
+   "changes": [],
+   "checked": [
+    "https://www.ilportaledellautomobilista.it/"
+   ]
+  },
+  "jambbio": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read JAMB's home page and the official 2027 UTME sales notice PDF (dates, fees N7,200/N8,700, process); the IBASS syllabus pages are script-rendered and unreadable, so no syllabus change could be confirmed. Found 2027 cycle dates and registration rules; no Biology syllabus or format change announced.",
+   "changes": [
+    {
+     "date": "2027-03-15",
+     "kind": "notice",
+     "what": "JAMB's official 2027 UTME sales notice sets the 2027 UTME for 15 to 25 March 2027 (registration 7 Dec 2026 to 17 Jan 2027, optional mock 20 Feb 2027), with a new home pre-registration app, candidates must be 16 by 30 Sep 2027, and only pencils allowed in the hall.",
+     "affects": "Dates and cycle wording on the Biology page (the 2027/28 cycle replaces 2026 wording); no change to the 40-question, 2-hour, 400-point format is stated.",
+     "source": "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.jamb.gov.ng/",
+    "https://www.jamb.gov.ng/NewsDetail?id=14",
+    "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf"
+   ]
+  },
+  "jambchem": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read JAMB's home page and the official 2027 UTME sales notice PDF (dates, fees N7,200/N8,700, process); the IBASS syllabus pages are script-rendered and unreadable, so no syllabus change could be confirmed. Found 2027 cycle dates and registration rules; no Chemistry syllabus or format change announced.",
+   "changes": [
+    {
+     "date": "2027-03-15",
+     "kind": "notice",
+     "what": "JAMB's official 2027 UTME sales notice sets the 2027 UTME for 15 to 25 March 2027 (registration 7 Dec 2026 to 17 Jan 2027, optional mock 20 Feb 2027), with a new home pre-registration app, candidates must be 16 by 30 Sep 2027, and only pencils allowed in the hall.",
+     "affects": "Dates and cycle wording on the Chemistry page (the 2027/28 cycle replaces 2026 wording); no change to the 40-question, 2-hour, 400-point format is stated.",
+     "source": "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.jamb.gov.ng/",
+    "https://www.jamb.gov.ng/NewsDetail?id=14",
+    "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf"
+   ]
+  },
+  "jambeng": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read JAMB's home page and the official 2027 UTME sales notice PDF (dates, fees N7,200/N8,700, process); the IBASS syllabus pages are script-rendered and unreadable, so no syllabus change could be confirmed. Found the 2027 reading text 'Wounds to Wings' and the 2027 cycle dates and rules.",
+   "changes": [
+    {
+     "date": "2027-03-15",
+     "kind": "outline",
+     "what": "The 2027 UTME notice states every candidate, whatever the programme, is also tested on the general reading text 'Wounds to Wings' by Adekoya Samuel Ebunoluwa.",
+     "affects": "Use of English prescribed reading text (about 10 questions per guides); bank must not rely on the previous cycle's text.",
+     "source": "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-03-15",
+     "kind": "notice",
+     "what": "JAMB's official 2027 UTME sales notice sets the 2027 UTME for 15 to 25 March 2027 (registration 7 Dec 2026 to 17 Jan 2027, optional mock 20 Feb 2027), with a new home pre-registration app, candidates must be 16 by 30 Sep 2027, and only pencils allowed in the hall.",
+     "affects": "Dates and cycle wording on the Use of English page (the 2027/28 cycle replaces 2026 wording); no change to the 40-question, 2-hour, 400-point format is stated.",
+     "source": "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.jamb.gov.ng/",
+    "https://www.jamb.gov.ng/NewsDetail?id=14",
+    "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf"
+   ]
+  },
+  "jamblit": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read JAMB's home page and the official 2027 UTME sales notice PDF (dates, fees N7,200/N8,700, process); the IBASS syllabus pages are script-rendered and unreadable, so no syllabus change could be confirmed. Found 2027 cycle dates and registration rules; the Literature syllabus PDF could not be read, so no prescribed-text change could be confirmed.",
+   "changes": [
+    {
+     "date": "2027-03-15",
+     "kind": "notice",
+     "what": "JAMB's official 2027 UTME sales notice sets the 2027 UTME for 15 to 25 March 2027 (registration 7 Dec 2026 to 17 Jan 2027, optional mock 20 Feb 2027), with a new home pre-registration app, candidates must be 16 by 30 Sep 2027, and only pencils allowed in the hall.",
+     "affects": "Dates and cycle wording on the Literature in English page (the 2027/28 cycle replaces 2026 wording); no change to the 40-question, 2-hour, 400-point format is stated.",
+     "source": "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.jamb.gov.ng/",
+    "https://www.jamb.gov.ng/NewsDetail?id=14",
+    "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf"
+   ]
+  },
+  "jambmath": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read JAMB's home page and the official 2027 UTME sales notice PDF (dates, fees N7,200/N8,700, process); the IBASS syllabus pages are script-rendered and unreadable, so no syllabus change could be confirmed. Found 2027 cycle dates and registration rules; no Mathematics syllabus or format change announced.",
+   "changes": [
+    {
+     "date": "2027-03-15",
+     "kind": "notice",
+     "what": "JAMB's official 2027 UTME sales notice sets the 2027 UTME for 15 to 25 March 2027 (registration 7 Dec 2026 to 17 Jan 2027, optional mock 20 Feb 2027), with a new home pre-registration app, candidates must be 16 by 30 Sep 2027, and only pencils allowed in the hall.",
+     "affects": "Dates and cycle wording on the Mathematics page (the 2027/28 cycle replaces 2026 wording); no change to the 40-question, 2-hour, 400-point format is stated.",
+     "source": "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.jamb.gov.ng/",
+    "https://www.jamb.gov.ng/NewsDetail?id=14",
+    "https://www.jamb.gov.ng/uploads/news/4e9e0d7e-3c1c-48ad-8c50-36264d9670b0.pdf"
+   ]
+  },
+  "jambphys": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "JAMB's news page gives the 2027 UTME schedule and new age and underage-candidate rules; no 2027 change to the Physics syllabus, question counts or format was announced, and the 2027 minimum scores await a policy meeting planned for June or July 2027.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Only candidates who will be 16 by 30 September 2027 are generally eligible; underage candidates need at least 80% in each of UTME, PUTME, SSCE and the exceptional candidates' assessment for a waiver, and their results are released only for checking performance.",
+     "affects": "Eligibility note; not a Physics topic.",
+     "source": "https://www.jamb.gov.ng/news",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-03-15",
+     "kind": "notice",
+     "what": "The 2027 UTME runs 15 to 25 March 2027 with registration from 7 December 2026 to 17 January 2027 and a mock exam on 20 February 2027; the 2027 policy meeting that sets minimum admission scores is planned for June or July 2027.",
+     "affects": "Landing statement of the 2026 minimum scores (150 and 100) will not be confirmed for 2027 admissions until the policy meeting; exam dates.",
+     "source": "https://www.jamb.gov.ng/news",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.jamb.gov.ng",
+    "https://www.jamb.gov.ng/news"
+   ]
+  },
+  "jeemain": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The jeemain.nta.nic.in pages returned 403; a search result on the NTA domain showed the 2027 Information Bulletin, Syllabus 2027 and exam calendar (Session 1 20 to 24 and 28 January, Session 2 2 to 7 April 2027, marked tentative), matching what Tigertest states. No change to pattern, marking or fee was found.",
+   "changes": [],
+   "checked": [
+    "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf",
+    "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/"
+   ]
+  },
+  "jelec": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NFPA's enforcement map (3 August 2026) shows the 2026 NEC in effect in six states and seven more states on the 2023 NEC revising to adopt the 2026 edition. No official ICC bulletin change was read.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "More states are moving their journeyman licensing exams from the 2023 NEC to the 2026 NEC, so the code edition tested starts to differ by state during 2027.",
+     "affects": "Code edition statement (2023 NEC) and any 2023-specific facts such as GFCI, SPD and emergency disconnect rules.",
+     "source": "https://www.nfpa.org/education-and-research/electrical/nec-enforcement-maps",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.nfpa.org/education-and-research/electrical/nec-enforcement-maps",
+    "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70"
+   ]
+  },
+  "jkssbja": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "jkssb.nic.in fetch returned 503; a search snippet on the official domain showed Advt. 12 of 2026 (2 December 2026) saying the syllabus will be notified separately, and Advt. 07 of 2026 with one-fourth negative marking, consistent with Tigertest. No 2027 change to the Junior Assistant paper was found (confidence medium, snippets only).",
+   "changes": [],
+   "checked": [
+    "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+    "https://www.jkssb.nic.in/Pdf/Advt_07OF2026_08072026.pdf",
+    "https://jkssb.nic.in/Pdf/Syllabus_JrAsstt_Steno_23122025.pdf"
+   ]
+  },
+  "jncia": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Juniper exam page (now networking-training.hpe.com) still lists JN0-106 with 65 questions, 90 minutes and Junos 21.2, with no announced retirement or update for 2027; one search on Juniper's domain found nothing new.",
+   "changes": [],
+   "checked": [
+    "https://networking-training.hpe.com/juniper/user_activity_info.aspx?id=14354",
+    "https://www.juniper.net/us/en/training/certification/tracks/junos/jncia-junos.html"
+   ]
+  },
+  "jnvst": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NVS admission portal (only the 2027 admit-card notice and 2027 prospectus link; no 2028 or pattern-change notice); navodaya.gov.in returned 503.",
+   "changes": [],
+   "checked": [
+    "https://cbseitms.rcil.gov.in/nvs/"
+   ]
+  },
   "kcet": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
    "summary": "KEA sites (cetonline.karnataka.gov.in, kea.kar.nic.in) returned HTTP 503, so no official page could be read. Only unofficial news says the UGCET 2027 syllabus PDFs are out with little change and the 2027 bulletin is expected around January 2027.",
    "changes": [],
    "checked": []
+  },
+  "kenck": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NCK examination page and the 2026-27 schedule PDF (unreadable text) show nothing new beyond the schedule already stated; the page still carries the older four-paper, three-hour description that the brief already notes.",
+   "changes": [],
+   "checked": [
+    "https://nckenya.com/examination/"
+   ]
+  },
+  "kentsa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "NTSA site is JavaScript-only and no official page could be read; one search showed only unofficial news of planned automated testing (NTSA road safety plan 2023-2027), no dated change.",
+   "changes": [],
+   "checked": []
+  },
+  "ks2": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "GOV.UK KS2 page states assessment arrangements for 2026 to 2027 remain unchanged; 2027 test materials and scaled score tables are scheduled for publication, no format change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/government/collections/national-curriculum-assessments-practice-materials"
+   ]
+  },
+  "lifeguard": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "redcross.org blocked fetch (403); a search snippet on the official domain shows the written exam is still 50 questions at 80 percent and no 2027 lifeguarding change; only the Swimming and Water Safety program revision is due early 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation/lifeguard-test"
+   ]
+  },
+  "linuxplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CompTIA Linux+ page: XK0-006 stays current, retirement only estimated 2028, no 2027 change announced; one search found only an unofficial 2026 fee rise, and Tigertest states no fee.",
+   "changes": [],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/linux/"
+   ]
+  },
+  "llqp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CISRO LLQP page, the BC Council exam page and the FCNB exam administration notice (May 2024, no 2027 date); no 2027 curriculum, format or fee change found. FSRA (403) snippet says Ontario will 'soon' require in-person exams, with no date, so it is not listed. BC's Restricted Insurance Agent Licence regulation (Jan 1 2027) is not the LLQP exam.",
+   "changes": [],
+   "checked": [
+    "https://www.cisro-ocra.com/en/llqp/",
+    "https://www.insurancecouncilofbc.com/llqp/exam-information-and-registration/about-the-exam/in-person-exams/",
+    "https://fcnb.ca/en/news-alerts/insurance-notice-llqp-examination-administration-policy"
+   ]
+  },
+  "lmrt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ARRT content specifications page lists no new Limited Scope specs for 2027; ARRT's April 2026 news says the revised specs have a scheduled implementation date of January 1, 2028 (draft), so nothing takes effect in 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.arrt.org/Content-Specifications",
+    "https://www.arrt.org/news/article/2026/04/29/proposed-changes-limited-scope-documents-2026"
+   ]
+  },
+  "lsat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read LSAC's August 2027 format page and the test-format page: from August 2027 the unscored questions move inside three timed sections (RC 52 min/40 questions, two LR 45 min/32 questions each, two 10-minute breaks); the multiple-choice LSAT also moved to in-center testing from August 2026, which the brief does not state.",
+   "changes": [
+    {
+     "date": "2026-08-01",
+     "kind": "notice",
+     "what": "Starting with the August 2026 LSAT the multiple-choice portion moves toward in-center testing for almost all test takers, with limited exceptions such as certain disability-related accommodations.",
+     "affects": "Delivery statement: the test is no longer generally taken remotely.",
+     "source": "https://www.lsac.org/lsat/taking-lsat/test-format",
+     "confidence": "high",
+     "confirmed": false
+    },
+    {
+     "date": "2027-08-01",
+     "kind": "format",
+     "what": "Starting with the August 2027 LSAT, the fourth unscored variable section is removed and unscored questions are embedded in three sections: Reading Comprehension 52 minutes with 40 questions (27 scored), then two Logical Reasoning sections of 45 minutes with 32 questions each (25 scored each), with two 10-minute breaks; scored counts (27 RC, 50 LR) are unchanged and total test time is 10 minutes lo",
+     "affects": "Format description: section count, 35-minute timing, intermission after section two, the unscored variable section; practice test timing and section structure. Practice tests in the new format arrive in LawHub February 2027; the four-section format runs through June 2027.",
+     "source": "https://www.lsac.org/lsat-will-look-little-different-starting-august-2027",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.lsac.org/lsat-will-look-little-different-starting-august-2027",
+    "https://www.lsac.org/lsat/taking-lsat/test-format",
+    "https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing"
+   ]
+  },
+  "mace": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Credentia WA content outline, the Colorado MACE overview and the NCSBN NNAAP/MACE page: all describe the current 60-question, 2-hour exam with no 2027 outline, format or fee change; one search found only unofficial prep material.",
+   "changes": [],
+   "checked": [
+    "https://kb.wamace.credentia.com/en/article/national-medication-aide-certification-examination-mace-content-outline",
+    "https://co-mace.credentia.com/en/article/the-medication-aide-certification-examination-overview",
+    "https://www.ncsbn.org/exams/nnaap-and-mace.page"
+   ]
+  },
+  "mapgrowth": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NWEA MAP Growth page and News page; neither announces any 2027 or 2026-27 change to norms, content, format or items.",
+   "changes": [],
+   "checked": [
+    "https://www.nwea.org/map-growth/",
+    "https://www.nwea.org/news/"
+   ]
+  },
+  "mblex": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the FSMTB MBLEx page and FAQ (fee $265, 100 questions in 110 minutes, English and Spanish); no 2027 change to outline, fee, format or eligibility is announced.",
+   "changes": [],
+   "checked": [
+    "https://fsmtb.org/mblex/",
+    "https://fsmtb.org/mblex-faqs/"
+   ]
+  },
+  "mcat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the AAMC What's on the MCAT page and the MCAT Essentials for Testing Year 2027 PDF; the $360 registration fee and structure match the prior year and no outline or format change is announced.",
+   "changes": [],
+   "checked": [
+    "https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam",
+    "https://students-residents.aamc.org/media/11711/download"
+   ]
+  },
+  "mhtcet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CET Cell home page, the 16 Nov 2026 press release (Marathi) and the MHT-CET 2027 syllabus and marking scheme PDF (27 Nov 2026). Paper pattern, marks and negative marking are unchanged; 2027 dates are announced as tentative and the syllabus years roll forward.",
+   "changes": [
+    {
+     "date": "2027-04-16",
+     "kind": "notice",
+     "what": "MHT-CET 2027 PCM group is planned in two attempts: first 16 to 26 April 2027 (compulsory), second 10 to 15 May 2027 (optional); the higher percentile counts for admission. Dates are tentative.",
+     "affects": "Landing and exam facts text that says the PCM group could sit twice in April and May 2026; session dates and the best-percentile rule.",
+     "source": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
+     "confidence": "medium"
+    },
+    {
+     "date": "2027-04-16",
+     "kind": "outline",
+     "what": "MHT-CET 2027 syllabus: whole Std XII 2026-27 SCERT syllabus plus the listed Std XI 2025-26 chapters (same chapter lists as 2026); pattern, 20/80 Std XI/XII weighting, 90 minutes per paper and no negative marking unchanged.",
+     "affects": "Syllabus year references in the bank sources and facts; topic lists appear unchanged.",
+     "source": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
+     "confidence": "high"
+    }
+   ],
+   "checked": [
+    "https://cetcell.mahacet.org",
+    "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
+    "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf"
+   ]
+  },
+  "moto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The msf-usa.org page returned empty and no official MSF or state page announcing a new Motorcycle Operator Manual edition or a 2027 change could be read; only a search (unofficial snippets) suggested the 18th edition is still current.",
+   "changes": [],
+   "checked": []
+  },
+  "mppolice": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "esb.mp.gov.in (home and rule books) returned HTTP 503, so no official page could be read. A search showed only unofficial reports of a new MPESB constable notification in September 2026 (7,500 posts, CBT from 19 Nov 2026); the pattern and any 2027 change could not be confirmed.",
+   "changes": [],
+   "checked": []
+  },
+  "mtcpc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read legislation.mt consolidated text (no amendments listed, nothing dated 2027). transport.gov.mt answered 403; a search snippet on the official domain says the new EU Driving Licence Directive is not yet published and gives no dates, so no 2027 change found. (S.L. 65.18 covers the CPC.)",
+   "changes": [],
+   "checked": [
+    "https://legislation.mt/eli/sl/65.18/eng"
+   ]
+  },
+  "mtmoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read legislation.mt consolidated text (no amendments listed, nothing dated 2027). transport.gov.mt answered 403; a search snippet on the official domain says the new EU Driving Licence Directive is not yet published and gives no dates, so no 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://legislation.mt/eli/sl/65.18/eng"
+   ]
+  },
+  "mttaxi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read legislation.mt page for the Taxi Services Regulations S.L. 499.59: version dated 01/09/2021, no amendments listed, nothing for 2027. transport.gov.mt answered 403, so the 35-question format page was not read.",
+   "changes": [],
+   "checked": [
+    "https://legislation.mt/eli/sl/499.59/eng",
+    "https://legislation.mt/eli/sl/65.18/eng"
+   ]
+  },
+  "mttheory": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read legislation.mt consolidated text (no amendments listed, nothing dated 2027). transport.gov.mt answered 403; a search snippet on the official domain says the new EU Driving Licence Directive is not yet published and gives no dates, so no 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://legislation.mt/eli/sl/65.18/eng"
+   ]
+  },
+  "mykpp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "JPJ home page (no exam news) and search found no official 2027 change; the Aug 2025 combined module is already stated. Only unofficial pages (news, prep sites) were seen.",
+   "changes": [],
+   "checked": [
+    "https://www.jpj.gov.my/",
+    "https://www.malaysia.gov.my/my/categories/pengangkutan/lesen-memandu/memohon-lesen-memandu"
+   ]
+  },
+  "mypce": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Aii PCEIA page still shows 100/50 questions, 2h/1.5h, 50% pass, three languages, matching Tigertest; no new syllabus or structure for 2027 is announced (it links an Exam Calendar 2027 not readable here). One search found nothing official.",
+   "changes": [],
+   "checked": [
+    "https://aiiasia.org/programmes/pre-contract-examination-for-insurance-agents-pceia/"
+   ]
+  },
+  "nailtech": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NIC CIB effective 2025-09-01 revised 2026-03-01 is the latest; no 2027 bulletin found in the official page or one search.",
+   "changes": [],
+   "checked": [
+    "https://prov-testing.github.io/nic_cib/nail_technology_national_theory_english.html"
+   ]
+  },
+  "naplan": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ACARA What's in the tests and Results pages announce no 2027 change to tests, durations or proficiency standards; search shows 2027 window 10-22 March (NSW, QCAA), consistent with 'March'.",
+   "changes": [],
+   "checked": [
+    "https://www.nap.edu.au/naplan/whats-in-the-tests",
+    "https://www.nap.edu.au/naplan/results-and-reports"
+   ]
+  },
+  "naplan7": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ACARA What's in the tests and Results pages announce no 2027 change to tests, durations or proficiency standards; search shows 2027 window 10-22 March (NSW, QCAA), consistent with 'March'.",
+   "changes": [],
+   "checked": [
+    "https://www.nap.edu.au/naplan/whats-in-the-tests",
+    "https://www.nap.edu.au/naplan/results-and-reports"
+   ]
   },
   "sehp": {
    "scannedAt": "2026-12-09",

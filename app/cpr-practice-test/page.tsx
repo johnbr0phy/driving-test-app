@@ -18,7 +18,7 @@ const title = "Free CPR Practice Test 2026 - AED & First Aid";
 const metaDescription =
   "Free CPR practice tests: 200 questions on adult, child and infant CPR, AED use, choking and first aid under current guidelines. Every answer explained.";
 const description =
-  "Free CPR practice tests with 200 questions on adult, child and infant CPR, AED use, choking, anaphylaxis and first aid, based on the 2020 resuscitation guidelines. Compression rates, depths and ratios, naloxone, tourniquets, stroke and heart attack signs, with an explanation on every answer.";
+  "Free CPR practice tests with 200 questions on adult, child and infant CPR, AED use, choking, anaphylaxis and first aid, based on the 2025 resuscitation guidelines. Compression rates, depths and ratios, naloxone, tourniquets, stroke and heart attack signs, with an explanation on every answer.";
 
 export const metadata: Metadata = {
   title,
@@ -104,7 +104,7 @@ const jsonLd = {
           name: "Is this practice test for healthcare BLS or for lay rescuer CPR?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Both. The bank follows the 2020 resuscitation guidelines that every provider's course is built on. Lay rescuer items cover hands-only CPR, AED steps, choking and first aid; healthcare-level items cover pulse checks, two-rescuer ratios, advanced airway ventilation rates and team roles. The training sets let you focus on whichever you need.",
+            text: "Both. The bank follows the 2025 resuscitation guidelines that every provider's course is built on. Lay rescuer items cover hands-only CPR, AED steps, choking and first aid; healthcare-level items cover pulse checks, two-rescuer ratios, advanced airway ventilation rates and team roles. The training sets let you focus on whichever you need.",
           },
         },
         classFaqJsonLd("cpr"),
@@ -184,7 +184,7 @@ export default function CprLandingPage() {
           <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
             <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-                Built on the 2020 Resuscitation Guidelines
+                Built on the 2025 Resuscitation Guidelines
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
                 Every provider&apos;s CPR, AED and first aid course is built on the same guidelines, so the written exams test the same numbers and steps: compression rate and depth, ratios for one and two rescuers, AED pad placement, choking relief by age, and the first aid basics. The practice tests here weight adult CPR and first aid most heavily because that is where exams spend their questions.
@@ -297,7 +297,7 @@ export default function CprLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is this practice test for healthcare BLS or for lay rescuer CPR?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Both. The bank follows the 2020 resuscitation guidelines that every provider&apos;s course is built on. Lay rescuer items cover hands-only CPR, AED steps, choking and first aid; healthcare-level items cover pulse checks, two-rescuer ratios, advanced airway ventilation rates and team roles. The training sets let you focus on whichever you need.
+              Both. The bank follows the 2025 resuscitation guidelines that every provider&apos;s course is built on. Lay rescuer items cover hands-only CPR, AED steps, choking and first aid; healthcare-level items cover pulse checks, two-rescuer ratios, advanced airway ventilation rates and team roles. The training sets let you focus on whichever you need.
             </p>
           </div>
           <ExamClassFaq examId="cpr" />

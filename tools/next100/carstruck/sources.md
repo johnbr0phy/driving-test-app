@@ -119,3 +119,10 @@ provider is named. Checked 2026-11-23.
   three example questions on the exam information page: highest stem ratio 0.63, no shared option
   set. Sibling check repeated against caauto, ase, aseg1 (open PR worktree), caairbrake and the CDL
   banks: no shared fact and answer left.
+
+## Checked 2026-12-09
+
+- SkilledTradesBC, Official Program Standards Notice OPSN 2025 023 (issued December 3, 2025),
+  https://skilledtradesbc.ca/media/2839/download (checked 2026-12-09): Truck and Transport Mechanic
+  interprovincial exams aligned to the 2022 Red Seal Occupational Standard from January 1, 2026. No change:
+  the bank, facts and blueprint already follow the 2022 standard and the 135-question breakdown.

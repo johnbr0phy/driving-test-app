@@ -12,8 +12,9 @@ All pages fetched 2026-11-30.
   fetched 2026-11-30. Three hours, 100 multiple-choice questions: General Insurance and Industry
   Knowledge 25, Personal Lines Habitational 25, Travel Health 5, Personal Lines Automobile 25,
   Commercial Lines 20; 15 piloted questions that do not count; "A passing grade requires at least
-  75%"; exam providers are the Insurance Institute of Ontario and the Insurance Brokers
-  Association of Ontario; two attempts per provider, then an 8-month wait; results from the
+  75%"; exam providers (re-read 2026-12-09) are the Insurance Institute of Canada and the
+  Insurance Brokers Association of Ontario; two attempts within three months per provider, then a
+  3-month wait after the second failed attempt (was two attempts, then an 8-month wait); results from the
   provider two weeks after the exam; self-study list (OAP 1, By-Laws 1 to 3, RIB Act, Regulations).
 - Entry Level Broker Competency Profile and Level 1 Examination Blueprint (effective January 1, 2025):
   https://www.ribo.com/wp-content/uploads/2025/01/484-018_RIBO_Entry-Broker_Exam-Comp_FNL.pdf
@@ -119,3 +120,10 @@ fact changed.
 - Eleven items had their options rewritten so the key no longer stands out by tone, length or an
   echo of the stem (REG-005, REG-014, ADM-016, HFO-003, HFO-016, HTE-010, HTE-014, HSP-006,
   CLI-014, TRV-002, TRV-010). Same facts, same sources.
+
+## Update, 2026-12-09
+- https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/
+  fetched 2026-12-09: retakes are now two attempts within three months per exam provider, then a
+  3-month wait after the second failed attempt (was an 8-month wait); the providers listed are the
+  Insurance Institute of Canada and the Insurance Brokers Association of Ontario. Facts and doc
+  updated; no question states either rule, so the bank is unchanged.

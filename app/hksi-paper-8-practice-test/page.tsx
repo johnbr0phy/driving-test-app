@@ -79,7 +79,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Which study guide applies to Paper 8?",
-          acceptedAnswer: { "@type": "Answer", text: "Version 3.6 applies to sittings through 8 December 2026. HKSI begins examining version 3.7 on 9 December 2026." },
+          acceptedAnswer: { "@type": "Answer", text: "From 9 December 2026, HKSI bases Paper 8 questions on study guide version 3.7, published October 2026. Earlier sittings used version 3.6. The Paper 8 syllabus effective 1 March 2026 still applies." },
         },
         {
           "@type": "Question",
@@ -271,7 +271,7 @@ export default function Hklesfi8LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which study guide applies to Paper 8?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Version 3.6 applies to sittings through 8 December 2026. HKSI begins examining version 3.7 on 9 December 2026.
+              From 9 December 2026, HKSI bases Paper 8 questions on study guide version 3.7, published October 2026. Earlier sittings used version 3.6. The Paper 8 syllabus effective 1 March 2026 still applies.
             </p>
           </div>
           <div>

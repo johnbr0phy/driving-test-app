@@ -1,0 +1,146 @@
+{
+ "season": 2027,
+ "updated": "2026-12-09",
+ "exams": {
+  "aafcs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the official AAFCS HNFS testing page: it states the current four-standard outline, four-option MCQ format and scaled 240 of 300 pass score, with no 2027 change, retirement or new version announced.",
+   "changes": [],
+   "checked": [
+    "https://www.aafcs.org/credentialing/cert-testing/testing-hnfs"
+   ]
+  },
+  "aatl2": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read AAT's Level 2 Certificate page and qualification development page: no 2027 change to the Q2022 Level 2 qualification is announced (the only AAT qualification change is the new Level 4 diploma from 1 September 2026).",
+   "changes": [],
+   "checked": [
+    "https://www.aat.org.uk/qualifications-and-courses/accounting/level-2-certificate-accounting",
+    "https://www.aat.org.uk/about-aat/qualification-development"
+   ]
+  },
+  "accafa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ACCA's final K1 Financial Accounting syllabus (July 2027 to August 2028, marked FINAL March 2026) replaces FA under the redesigned ACCA Qualification, adding payroll/computerised systems, receivables and payables reconciliations and partnership accounting; exam format stays 2 hours, 35 two-mark OTs plus two 15-mark MTQs, 50% pass mark. The FA essentials page itself shows no 2027 change.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "sunset",
+     "what": "The FA exam is succeeded by K1 Financial Accounting from July 2027 in ACCA's redesigned qualification.",
+     "affects": "Exam name and the statement that no syllabus change applies for 2026-27; candidates sit K1 from July 2027.",
+     "source": "https://www.accaglobal.com/content/dam/accarelaunch/ila/exam-artefacts/applied-knowledge/k1-financial-accounting/K1%20Jul27-%20Aug28%20Syllabus%20and%20Study%20Guide.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "outline",
+     "what": "K1 syllabus adds computerised accounting environment, receivables and payables reconciliations and partnership accounting (partners' capital and current accounts, admission of new partners) to the FA content.",
+     "affects": "New topics: partnerships, receivables/payables reconciliations, computerised systems; MTQ on consolidation can include section I tasks.",
+     "source": "https://www.accaglobal.com/content/dam/accarelaunch/ila/exam-artefacts/applied-knowledge/k1-financial-accounting/K1%20Jul27-%20Aug28%20Syllabus%20and%20Study%20Guide.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f3/session-cbe-introduction/financial-accounting-fa-essentials-on-one-page.html",
+    "https://www.accaglobal.com/content/dam/accarelaunch/ila/exam-artefacts/applied-knowledge/k1-financial-accounting/K1%20Jul27-%20Aug28%20Syllabus%20and%20Study%20Guide.pdf"
+   ]
+  },
+  "dmv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Searched for 2027 state traffic-law and licensing changes and read official pages for three: Virginia (driver ed for ages 18-20), Kansas (phone ban in school and construction zones, fines from July 2027) and New Hampshire (higher hand-held device fines). No state announced a knowledge-test format change; Colorado teen driver ed, Massachusetts speed cameras and others were seen only in news, so they are not listed, and coverage of the 50 states is partial.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "Virginia: first-time license applicants aged 18 through 20 must hold a learner's permit at least 90 days and complete a state-approved driver education program (HB 1224).",
+     "affects": "Virginia permit and licensing eligibility facts, permit holding period and driver education questions.",
+     "source": "https://www.dmv.virginia.gov/licenses-ids/learners/revised-learners-permit-holding-period-and-driver-education-requirements-faqs",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "New Hampshire: SB 649 (Chapter 114, signed May 28, 2026) raises fines for hand-held device use while driving, with higher penalties when a crash results.",
+     "affects": "New Hampshire distracted driving and hand-held device penalty questions and fine amounts.",
+     "source": "https://www.gc.nh.gov/bill_Status/billinfo.aspx?id=1276",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "law",
+     "what": "Kansas: the ban on using a hand-held mobile phone in active school zones and road construction zones (SB 366, approved April 3, 2026) is enforced by warnings only until July 1, 2027; the fine is $60 after that.",
+     "affects": "Kansas distracted driving, school zone and work zone questions, phone use and fine facts.",
+     "source": "https://kssos.org/publications/sessionlaws/2026/Chapter-37-SB-366.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.dmv.virginia.gov/licenses-ids/learners/revised-learners-permit-holding-period-and-driver-education-requirements-faqs",
+    "https://kssos.org/publications/sessionlaws/2026/Chapter-37-SB-366.html",
+    "https://www.kslegislature.gov/li/b2025_26/measures/sb366/",
+    "https://www.gc.nh.gov/bill_Status/billinfo.aspx?id=1276"
+   ]
+  },
+  "ita2": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The Gazzetta Ufficiale PDF of D.M. 7 dicembre 2021 could not be read as text and no Interior Ministry page announcing a 2027 change was reached; nothing found either way.",
+   "changes": [],
+   "checked": [
+    "https://www.gazzettaufficiale.it/eli/gu/2022/02/12/36/sg/pdf"
+   ]
+  },
+  "itceli": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CVCL CELI generici page (last updated 2025-03-27); it announces nothing for 2027. Calendar, fee and regulation pages were not checked.",
+   "changes": [],
+   "checked": [
+    "https://cvcl.unistrapg.it/pagine/esami-celi-generici"
+   ]
+  },
+  "itcils": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Centro CILS B1 Cittadinanza page; fee still 100 euro, no capitalization, nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://cils.unistrasi.it/1/89/382/Prove_Liv._B1_c.htm"
+   ]
+  },
+  "itcilsb2": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Centro CILS DUE-B2 level page; it announces no changes for 2027.",
+   "changes": [],
+   "checked": [
+    "https://cils.unistrasi.it/1/79/74/Livello__CILS_DUE-B2.htm"
+   ]
+  },
+  "kcet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "KEA sites (cetonline.karnataka.gov.in, kea.kar.nic.in) returned HTTP 503, so no official page could be read. Only unofficial news says the UGCET 2027 syllabus PDFs are out with little change and the 2027 bulletin is expected around January 2027.",
+   "changes": [],
+   "checked": []
+  },
+  "sehp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the UHR/studera.nu intro page (updated 2026-01-07) and searched for 2027 changes; no official announcement of changes to format, scoring or validity found.",
+   "changes": [],
+   "checked": [
+    "https://www.studera.nu/hogskoleprov/om/intro/"
+   ]
+  }
+ }
+}

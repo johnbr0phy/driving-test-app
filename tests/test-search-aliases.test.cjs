@@ -844,6 +844,9 @@ const CASES = [
   ["part107", "US", "part107"],
   ["part-107 test", "US", "part107"],
   ["california real estate", "US", "realestate"],
+  ["california real estate 2026", "US", "realestate"],
+  ["california dre", "US", "realestate"],
+  ["dre exam", "US", "realestate"],
   ["toefl", "IN", "toeflread"],
   ["toefl ibt reading", "US", "toeflread"],
   ["toefl mock test", "KR", "toeflread"],
@@ -1011,4 +1014,12 @@ for (const [q, region, id] of CASES) {
 test("plain npte opens nptept over a popular nptepta", () => {
   const res = searchAllTests("npte", "US", { nptepta: 5000 });
   assert.equal(res.hits[0]?.test.id, "nptept");
+});
+
+// DRE is California's Department of Real Estate: it opens the California version.
+test("california dre opens the California real estate version", () => {
+  for (const q of ["california dre", "ca dre", "dre exam"]) {
+    assert.equal(searchAllTests(q, "US").hits[0]?.key, "realestate-ca", q);
+  }
+  assert.equal(searchAllTests("arizona dre", "US").hits[0]?.key, "realestate-az");
 });

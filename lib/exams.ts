@@ -542,8 +542,10 @@ const part107: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // FAA UAG test: Regulations 15-25%, Airspace 15-25%, Weather 11-16%,
-  // Loading & Performance 7-11%, Operations 35-45%.
+  // FAA UAG test, per the UAG Applicant Information Bulletin effective September 29,
+  // 2025 (it made the ACS blueprint obsolete): Regulations 48%, Airspace 20%, Weather 5%,
+  // Loading & Performance 2%, Operations 25%. This blueprint is the older ACS spread: each
+  // pool holds exactly four tests' worth, so matching the bulletin needs more regulations items.
   blueprint: {
     regulations: 10,
     airspace: 10,
@@ -568,7 +570,7 @@ const part107: ExamConfig = {
     guestPrompt: "to save your Part 107 progress and track every question you miss",
     trainingHeading: "Train by ACS area",
     trainingSub: "Five sets following the FAA Airman Certification Standards. Instant feedback, and missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions weighted like the UAG exam, 70% to pass",
+    testsHeading: "Practice tests · 50 questions across all five UAG areas, 70% to pass",
     heroSubs: [
       "Four training sets, four practice tests. Start with Regulations.",
       "Master each topic, then test yourself.",
@@ -576,7 +578,7 @@ const part107: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Get your FTN and book the test.",
     ],
-    sourceLine: "Weighted to the FAA Remote Pilot ACS. The real test adds sectional chart figures, so study a chart legend too.",
+    sourceLine: "Topics from the FAA Remote Pilot ACS. The FAA's UAG bulletin weights regulations at 48% of the real test, so give that set extra time. The real test shows sectional chart images, so study a chart legend too.",
     analyticsKey: "part107",
   },
 };
@@ -6436,7 +6438,9 @@ const fortigate: ExamConfig = {
   // = 24%), firewall policies and authentication 20-25% (policy 5, NAT 4, auth 3 = 24%), content
   // inspection 25-30% (SSL 4, profiles 10 = 28%), routing 10-15% (7 = 14%), VPNs 10-15% (IPsec 5 =
   // 10%). The old FCP_FGT_AD-7.6 description also listed SSL VPN; the NSE 4 outline lists IPsec only.
-  // NSE 4 - FortiOS 8.0 Administrator is "coming soon". 70% is Tigertest's readiness line.
+  // NSE 4 - FortiOS 8.0 Administrator is available (checked 2026-12-09: 50-60 questions, 100
+  // minutes, English only, deployment 25-35%); 7.6 stays available until February 28, 2027, so
+  // the bank stays on 7.6 until then. 70% is Tigertest's readiness line.
   blueprint: {
     fgtSystem: 5,
     fgtHaLog: 5,
@@ -18254,7 +18258,7 @@ const htl: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Book your ASCP exam window.",
     ],
-    sourceLine: "Weighted to the ASCP BOC HT/HTL content guideline (rev. Sept 2025).",
+    sourceLine: "Weighted to the ASCP BOC HT/HTL content guideline (rev. June 2026).",
     analyticsKey: "htl",
   },
 };

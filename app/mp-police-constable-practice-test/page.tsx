@@ -30,8 +30,8 @@ const faqs = [
     a: "No. Guides for the latest recruitment agree that there is no negative marking: a wrong answer costs nothing, so answer every question, guessing after ruling out what you can. Tigertest scores percent correct, which on a 100-mark paper is your mark out of 100.",
   },
   {
-    q: "When was the latest MP Police Constable exam?",
-    a: "MPESB took applications for 7,500 constable posts from 15 September 2025, and the online written exam began on 30 October 2025. News reports say the first-phase result came out on 25 January 2026 and the physical tests ran from 23 February to 13 March 2026. Check esb.mp.gov.in for the next recruitment and its rule book.",
+    q: "When was the 2025 MP Police Constable exam?",
+    a: "MPESB took applications for 7,500 constable posts from 15 September 2025, and the online written exam began on 30 October 2025. News reports say the first-phase result came out on 25 January 2026 and the physical tests ran from 23 February to 13 March 2026. Check esb.mp.gov.in for the current recruitment and its rule book.",
   },
   {
     q: "Is there a General Hindi section in the MP Police Constable exam?",

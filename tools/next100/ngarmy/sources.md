@@ -100,3 +100,10 @@ numbers were rewritten (several twice, as the other builders were writing at the
   ngpolice, trcnpqe, ngfrsc, the JAMB banks, phcse, phlet, the PH LTO bank and every India v2 bank
   (nda, agniveer, agniveervayu included). 30 items rewritten for shared facts, word pairs, idioms,
   number series or numbers.
+
+## Update 2026-12-09
+- Nigerian Army recruitment portal, https://recruit.army.mil.ng/, read 2026-12-09: 92nd Regular
+  Recruit Intake shortlisted candidates screened in their states of origin from 17 November to
+  1 December 2026, with no pre-selection computer-based test; no application currently open.
+  examFacts, the landing FAQ and docs now name 92RRI alongside the 90th and 91st. The portal
+  says nothing about SSC 50/2027, so that was not added.

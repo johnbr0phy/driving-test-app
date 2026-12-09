@@ -12,8 +12,9 @@ import { percentScale, overallPercent } from "../scales";
 // full marks for the one right bubble, zero for a blank, and 20% of the
 // question's marks deducted otherwise; to qualify 30% for OCs (with EWS), 25%
 // for BCs, 20% for SCs / STs / Ex-Servicemen; questions in English-Telugu and
-// English-Urdu, the English version final. The board's press note of 17
-// September 2026 puts the SI PWT tentatively on 29 November 2026. Qualifiers
+// English-Urdu, the English version final. The SI PWT was held on 29 November
+// 2026 (press note of that day; Aadhaar facial authentication used for the
+// first time). Qualifiers
 // go on to PMT / PET and a Final Written Examination of four papers (not
 // modelled).
 // Modelled at half length and the real pace: 100 questions in 90 minutes,

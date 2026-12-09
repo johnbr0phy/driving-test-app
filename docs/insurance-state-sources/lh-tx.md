@@ -109,3 +109,5 @@ Health uniform provisions in the national bank (notice 20 days, forms 15, proof 
 - Ethics CE hours: TIC 4004.054 says 3 hours of ethics per renewal period, but 28 TAC 19.1003(a)(1)(B) says at least 2 hours of ethics or consumer protection. Conflicting current texts, so no item.
 - Individual life free look: no Texas statute or rule setting a general life free-look period was found in official text (only exam-prep sites say 10 days). National LH-PROV-011, which says it varies by state, was not selected; no Texas item written.
 - Guaranty association dollar limits: dollar limits are off-limits as the asked fact.
+
+Change check, 2026-12-09: the Texas Insurance Licensing Candidate Handbook #124400 (https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124400.pdf, read 2026-12-09) still lists InsTX-LAH05 at 150 minutes, and the bank, blueprint and facts already follow the content outlines #124401 effective September 1, 2026. Nothing changed.

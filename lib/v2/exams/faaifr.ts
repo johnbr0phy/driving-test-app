@@ -5,8 +5,9 @@ import { percentScale, overallPercent } from "../scales";
 // Instrument Rating - Airplane ACS (FAA-S-ACS-8C, November 2023): 60
 // multiple-choice questions with three options (A, B, C), 2.0 hours allotted
 // (effective 7/31/23 per the FAA ACS knowledge test table), 70 percent to
-// pass, minimum age 15. The real test uses the FAA instrument testing
-// supplement (en route charts, approach plates); this bank has no
+// pass, minimum age 15. The real test uses en route charts and approach
+// plates, from the FAA instrument testing supplement or, since October 26,
+// 2026 per the FAA's November 2026 ATCA, embedded in the question; this bank has no
 // figure-dependent items, so chart values, weather strings and approach data
 // are given in words or numbers in the stem. Weighting per test, an estimate
 // from the ACS since the FAA publishes no per-area counts: regulations and

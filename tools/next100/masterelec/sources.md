@@ -89,3 +89,11 @@ summaries; 410.16(C) via IAEI Article 410 and ECM). Six findings fixed in the so
   available way; key reworded.
 Repeat scan against jelec, caelec, uk18ed, nhie and contractorlaw: shared templates only, no repeated
 fact with the same numbers and answer.
+
+## Checked 2026-12-09
+
+- PSI, Texas Department of Licensing and Regulation Electrician Candidate Information Bulletin (updated
+  12/1/2026), https://test-takers.psiexams.com/api/content/bulletin/5879 (checked 2026-12-09): "Effective
+  September 1, 2026, the examinations will be referenced to the 2026 NEC"; Master Electrician exam in two
+  portions, NEC Knowledge and Calculations. No change: the landing, facts and docs already say Texas moved
+  to the 2026 NEC on September 1, 2026, and the ICC national exam the bank models is still on the 2023 NEC.

@@ -18,28 +18,28 @@
     "state": "ALL",
     "questionId": "CPR-BAS-002",
     "category": "cprBasics",
-    "question": "In the 2020 adult out-of-hospital Chain of Survival, what is the first link?",
+    "question": "In the 2025 guidelines' Chain of Survival, what is the first link?",
     "optionA": "Early high-quality CPR by bystanders",
     "optionB": "Rapid defibrillation with an AED",
     "optionC": "Advanced care by EMS providers",
     "optionD": "Recognition and calling for help",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Nothing else in the chain happens until someone recognizes the arrest and calls for help, so activation of emergency response is the first link. CPR and defibrillation are the second and third links."
+    "explanation": "Nothing else in the chain happens until someone recognizes the arrest and activates the emergency response, so Recognition and Emergency Activation is the first link. High-quality CPR and defibrillation are the second and third links."
   },
   {
     "type": "CPR",
     "state": "ALL",
     "questionId": "CPR-BAS-003",
     "category": "cprBasics",
-    "question": "Which link was added to the Chain of Survival in the 2020 guidelines?",
-    "optionA": "Recovery after discharge",
-    "optionB": "Prevention in high-risk patients",
-    "optionC": "Transport to a cardiac center",
-    "optionD": "Public access defibrillation",
+    "question": "What did the 2025 resuscitation guidelines change about the Chain of Survival?",
+    "optionA": "Adults and children now share one chain",
+    "optionB": "Defibrillation now comes before recognition",
+    "optionC": "Recovery was dropped as the last link",
+    "optionD": "Adults and children now have separate chains",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The 2020 guidelines added a sixth link, Recovery, to address treatment, surveillance and rehabilitation after the hospital stay. Prevention appears in the pediatric chain, not as the new adult link."
+    "explanation": "The 2025 guidelines use a single Chain of Survival for adults and children, in or out of hospital, with six links from Recognition and Emergency Activation to Recovery and Survivorship. Recognition still comes first, Recovery is still the last link, and separate adult and pediatric chains were the earlier approach. Newborns keep their own neonatal chain."
   },
   {
     "type": "CPR",
@@ -1705,7 +1705,7 @@
     "optionD": "Start CPR if the coughing slows",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A forceful cough moves air and is more effective than anything you can do, so do not interfere with a mild obstruction. Thrusts or back slaps could lodge the object more deeply. CPR is only for a choking person who becomes unresponsive; if coughing weakens in a responsive person, abdominal thrusts are next."
+    "explanation": "A forceful cough moves air and is more effective than anything you can do, so do not interfere with a mild obstruction. Thrusts or back slaps could lodge the object more deeply. CPR is only for a choking person who becomes unresponsive; if coughing weakens in a responsive person, give cycles of 5 back blows and 5 abdominal thrusts."
   },
   {
     "type": "CPR",
@@ -1839,13 +1839,13 @@
     "questionId": "CPR-CHK-012",
     "category": "cprChoking",
     "question": "A responsive 5-year-old is choking and cannot cough, speak or breathe. What should you do?",
-    "optionA": "Give 5 back slaps on your forearm",
+    "optionA": "Hold the child face down on your forearm",
     "optionB": "Give chest compressions while the child stands",
-    "optionC": "Kneel behind and give abdominal thrusts",
+    "optionC": "Alternate back blows and thrusts",
     "optionD": "Tell the child to swallow hard",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A responsive choking child is treated like an adult: kneel behind the child and give cycles of 5 back blows and 5 abdominal thrusts until the object comes out or the child becomes unresponsive. Holding the victim face down on your forearm is the infant technique, used only for babies small enough to hold that way."
+    "explanation": "A responsive choking child is treated like an adult: kneel beside or behind the child and give cycles of 5 back blows and 5 abdominal thrusts until the object comes out or the child becomes unresponsive. Holding the victim face down on your forearm is the infant technique, used only for babies small enough to hold that way."
   },
   {
     "type": "CPR",
@@ -2007,7 +2007,7 @@
     "questionId": "CPR-CHK-024",
     "category": "cprChoking",
     "question": "A diner was coughing forcefully on a piece of steak, then suddenly went silent, grabbed his throat and turned red. What has happened and what should you do?",
-    "optionA": "Severe obstruction; give thrusts",
+    "optionA": "Severe choking; blows and thrusts",
     "optionB": "It cleared; sit him down with water",
     "optionC": "A heart attack; give aspirin",
     "optionD": "An asthma attack; help with an inhaler",

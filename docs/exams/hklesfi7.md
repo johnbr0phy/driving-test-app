@@ -2,7 +2,7 @@
 
 Paper 7, Financial Markets, is part of the HKSI Licensing Examination for Securities and Futures Intermediaries. It is a computer-based exam with 60 multiple-choice questions in 90 minutes. The pass mark is 70%. The exam questions are in English and Traditional Chinese.
 
-Four 50-question single-answer tests in English use a practice target of 35/50. The seven topic counts are a Tigertest allocation for the March 2026 syllabus. The full-length timed sitting and Chinese questions are outside this bank. HKSI study guide 3.6 applies at build time, and guide 3.7 takes effect on 9 December 2026.
+Four 50-question single-answer tests in English use a practice target of 35/50. The seven topic counts are a Tigertest allocation for the March 2026 syllabus. The full-length timed sitting and Chinese questions are outside this bank. The bank was built while HKSI study guide 3.6 applied; from 9 December 2026 questions are based on guide 3.7 (paid guide, not read). The public syllabus is unchanged (still the 1 March 2026 edition, checked 2026-12-09), so the bank was not changed.
 
 | Category | Per test | Bank |
 | --- | ---: | ---: |

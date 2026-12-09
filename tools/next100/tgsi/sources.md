@@ -131,3 +131,12 @@ All pages fetched 2026-11-13.
 - The Constitution PDF did not download; articles were not re-read line by line.
 - Events of 2011-2014 not in the documents above (the Million March, Sakala Janula Samme, the July 2013 decision,
   the dates the Bill passed each House) were left out rather than written from secondary sources.
+
+## Update 2026-12-09
+- TSLPRB press note Rc No. 225/Rect./Rect-1/2026 dated 29 November 2026, read 2026-12-09:
+  https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2029-11-2026.pdf
+  The SI Preliminary Written Test was held on 29 November 2026, 10 am to 1 pm, at 335 centres;
+  Aadhaar facial authentication of candidates was used for the first time, besides biometric
+  attendance; the preliminary key will follow on www.tgprb.in. The "tentatively 29 November"
+  wording in examFacts, the landing FAQ, the v2 config comment and docs was updated; no question
+  changed.

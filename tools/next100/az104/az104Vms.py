@@ -1,5 +1,5 @@
 """AZ-104 Deploy and manage Azure compute resources, part 2: virtual machines
-(create, Azure Disk Encryption, move, sizes, disks, availability zones and
+(create, encryption at host, move, sizes, disks, availability zones and
 sets, Virtual Machine Scale Sets)."""
 from helpers import single, multi, numeric, order, matrix, yn
 
@@ -26,9 +26,9 @@ ITEMS = [
            ["Azure Resource Mover", "A resource group move", "Azure Advisor", "Azure Storage Explorer"],
            "Azure Resource Mover moves resources such as VMs across regions, with their dependencies. A resource group or subscription move keeps the region."),
     single(1, "Disk encryption", 3,
-           "Azure Disk Encryption is being set up on a VM. Where must the key vault that holds its keys be?",
-           ["The VM's region and subscription", "Any region, as long as it's one tenant", "A paired region, for resilience", "A separate subscription"],
-           "Azure Disk Encryption needs the key vault in the same region and subscription as the VM. It uses BitLocker on Windows and DM-Crypt on Linux."),
+           "Encryption at host is turned on for a VM that is already running. What must happen before its data is encrypted on the host?",
+           ["Deallocate the VM, then start it again", "Restart Windows from inside the guest", "Install a guest encryption extension", "Move the VM to a new resource group"],
+           "An existing VM must be deallocated and reallocated to be encrypted at host. The host does the encryption, so no guest extension is involved and the VM's CPU is not used."),
     # ---------------- Test 2 ----------------
     single(2, "Availability zones", 2,
            "An app's VMs must stay up if a whole datacenter in the region fails. What should be used?",

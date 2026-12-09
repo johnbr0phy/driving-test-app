@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "What is on the private pilot knowledge test?",
-    a: "The questions come from the knowledge elements of the Private Pilot Airplane Airman Certification Standards (FAA-S-ACS-6C): regulations, airspace, weather theory and weather reports, aerodynamics and aircraft systems, performance and weight and balance, navigation with sectional charts, and human factors and aeronautical decision-making. Many questions refer to a figure supplement of chart excerpts and performance tables.",
+    a: "The questions come from the knowledge elements of the Private Pilot Airplane Airman Certification Standards (FAA-S-ACS-6C): regulations, airspace, weather theory and weather reports, aerodynamics and aircraft systems, performance and weight and balance, navigation with sectional charts, and human factors and aeronautical decision-making. Many questions use chart excerpts and performance tables, from the testing supplement or as images the FAA now embeds in the question itself.",
   },
   {
     q: "How long is the private pilot written test result good for?",
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "Is this the same as the real FAA private pilot test?",
-    a: "It is built like it: 60 three-choice questions in 2 hours across the same knowledge areas, scored against the 70 percent pass mark. The questions are original and written from FAA handbooks and regulations, not copied from the FAA test. The real test uses a figure supplement; here any chart symbol or performance figure you need is described in the question.",
+    a: "It is built like it: 60 three-choice questions in 2 hours across the same knowledge areas, scored against the 70 percent pass mark. The questions are original and written from FAA handbooks and regulations, not copied from the FAA test. The real test shows figures from a testing supplement or as images embedded in the question; here any chart symbol or performance figure you need is described in the question.",
   },
   {
     q: "Is the Tigertest private pilot practice test free?",
@@ -243,7 +243,7 @@ export default function PrivatePilotLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Practice reading weather and charts</h3>
               <p>
-                Decode METARs, TAFs and winds aloft groups by hand, and know sectional chart symbols for airspace, airports and obstacles. On the real test you read them from a figure supplement, so practice with a current sectional chart beside you.
+                Decode METARs, TAFs and winds aloft groups by hand, and know sectional chart symbols for airspace, airports and obstacles. On the real test you read them from a figure, in the testing supplement or embedded in the question, so practice with a current sectional chart beside you.
               </p>
             </div>
             <div>

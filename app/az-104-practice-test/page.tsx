@@ -18,7 +18,7 @@ const title = "Free Microsoft AZ-104 Practice Test 2026";
 const metaDescription =
   "Free AZ-104 practice tests: 210 original questions on Entra ID, RBAC, Azure Policy, storage, VMs, App Service, networking, Azure Monitor and Backup, all explained.";
 const description =
-  "Free Microsoft AZ-104 (Azure Administrator) practice tests with 210 original questions weighted to the skills measured as of October 26, 2023: Microsoft Entra users and groups, Azure roles, Azure Policy, locks, tags and costs, storage access, redundancy and blob tiers, ARM templates and Bicep, virtual machines and scale sets, containers and App Service, virtual networks, NSGs, Bastion, DNS and load balancers, Azure Monitor, Azure Backup and Site Recovery.";
+  "Free Microsoft AZ-104 (Azure Administrator) practice tests with 210 original questions weighted to the skills measured as of April 17, 2026: Microsoft Entra users and groups, Azure roles, Azure Policy, locks, tags and costs, storage access, redundancy and blob tiers, ARM templates and Bicep, virtual machines and scale sets, containers and App Service, virtual networks, NSGs, Bastion, DNS and load balancers, Azure Monitor, Azure Backup and Site Recovery.";
 
 const faqs = [
   {
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "What is on the AZ-104 exam?",
-    a: "Five skill areas, in the skills measured as of October 26, 2023, which is still the current list: Manage Azure identities and governance 20 to 25 percent, Implement and manage storage 15 to 20 percent, Deploy and manage Azure compute resources 20 to 25 percent, Implement and manage virtual networking 15 to 20 percent, and Monitor and maintain Azure resources 10 to 15 percent.",
+    a: "Five skill areas, in the skills measured as of April 17, 2026, the current list: Manage Azure identities and governance 20 to 25 percent, Implement and manage storage 15 to 20 percent, Deploy and manage Azure compute resources 20 to 25 percent, Implement and manage virtual networking 15 to 20 percent, and Monitor and maintain Azure resources 10 to 15 percent.",
   },
   {
     q: "Is AZ-104 harder than AZ-900?",
@@ -180,7 +180,7 @@ export default function Az104LandingPage() {
                 Built on the AZ-104 Skills Measured
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Microsoft publishes the skills measured and their weights in the AZ-104 study guide. Every practice test follows the version as of October 26, 2023, with current product names and facts: Microsoft Entra ID, the retirement of Basic public IPs and Basic Load Balancer, VNet flow logs and encryption at host.
+                Microsoft publishes the skills measured and their weights in the AZ-104 study guide. Every practice test follows the version as of April 17, 2026, with current product names and facts: Microsoft Entra ID, the retirement of Basic public IPs and Basic Load Balancer, VNet flow logs and encryption at host.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

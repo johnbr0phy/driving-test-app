@@ -146,3 +146,8 @@ Reviewed 2026-10-18 against the live law.lis.virginia.gov text (Code and 18VAC13
 Correct letters across the 120: A 30, B 31, C 34, D 25.
 
 The build tool prints the split as 80 national, 40 state.
+
+## Change check, 2026-12-09
+- Virginia Regulatory Town Hall, Real Estate Board chapter 18VAC135-20, https://townhall.virginia.gov/L/ViewChapter.cfm?chapterId=1204, read 2026-12-09: the General Review took effect April 1, 2026 (already reflected above; post-license education stays 30 hours in the first year under Code 54.1-2105.01, CE 16 hours under 54.1-2105.03, both re-read on law.lis.virginia.gov the same day) and the HB1117 amendment took effect November 1, 2026.
+- Virginia Register 43:3 (September 21, 2026), https://register.dls.virginia.gov/vol43/iss03/v43i03.pdf, read 2026-12-09: 18VAC135-20-65 now needs one year (was three) of licensure in another state for universal license recognition; the applicant still passes the Virginia Real Estate Exam. No item tests the year count, and the Reciprocity row still holds.
+- DPOR Real Estate Board page, https://www.dpor.virginia.gov/Boards/Real-Estate, read 2026-12-09: a $7.25-a-year Technology Fee applies to certain fees from July 1, 2026 to June 30, 2030 (Tigertest states no Virginia fee), and the Residential Property Disclosure Statement was revised for July 1, 2026. The revised statement (https://www.dpor.virginia.gov/Consumers/Residential_Property_Disclosures/) keeps the buyer-beware "makes no representations" form, with resource protection areas at 55.1-703(B)(5) and sex offenders at (B)(6), so REVA-VADSC-001, -003, -004, -006 and -007 are unchanged.

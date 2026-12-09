@@ -44,3 +44,13 @@ coaching-institute question banks. No item is shared with the SSC CGL, RRB NTPC 
   long-standing IBPS practice).
 - Cutoff figures: none are stated anywhere in the bank or landing; copy says only that cutoffs are set per section,
   overall and per category each year.
+
+## Update 2026-12-09
+- IBPS, Detailed Notification CRP PO/MT-XVI (30.06.2026), read 2026-12-09:
+  https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf
+  Prelims (August 2026): English Language 30 questions, 30 marks; Quantitative Aptitude 35
+  questions, 30 marks; Reasoning Ability 35 questions, 40 marks; 100 questions, 100 marks, 20
+  minutes each, 60 in all. Penalty: one fourth (0.25) of the marks assigned to a question for each
+  wrong answer, none for a blank. So marks are no longer 1 per question (the 35/35 split above is
+  the XV-era summary). examFacts, the landing, the v2 config (composite now weights sections
+  30/30/40) and docs updated; no question changed.

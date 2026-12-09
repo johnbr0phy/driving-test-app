@@ -75,7 +75,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     testGivenBy: "Arkansas State Police",
     retakeWaitTime: "5 days",
     retakeInfo: "If you fail the knowledge test, you must wait five calendar days before you retake it.",
-    handbookUrl: "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf",
+    handbookUrl: "https://media.ark.org/dps/Arkansas-DL-Study-Guide-English_11122026.pdf",
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
       "Arkansas allows learner's permits at age 14 with a parent or guardian's consent.",
@@ -320,16 +320,16 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
-      "Maine requires permit holders under 18 to hold their permit for at least 6 months before taking the road test.",
+      "Maine requires permit holders under 21 to hold their permit for at least 6 months before they can apply for a license.",
       "New drivers under 18 may not carry passengers other than immediate family for the first 270 days unless a licensed driver aged 20 or older is beside them.",
       "Maine requires 70 hours of supervised driving (10 hours at night)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
-    onlineTestInfo: "Written exams are offered on a scheduled basis at Motor Vehicle branch offices."
+    onlineTestInfo: "Written exams are offered on a scheduled basis at Motor Vehicle branch offices. The digital knowledge test is given in English, Spanish, French, Canadian French, Portuguese, Arabic, Somali, Swahili and Lingala at 13 branches, and since February 1, 2026 the BMV provides a free interpreter for other languages."
   },
   MD: {
     retakeWaitTime: "1 day",
-    retakeInfo: "If you fail the Maryland knowledge test, you may retake it the next day.",
+    retakeInfo: "If you fail the Maryland knowledge test the first time, you may retest the next business day if an appointment is available. After two or more failures, you must wait at least seven calendar days.",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
@@ -690,7 +690,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Washington requires an intermediate license (IDL) for all new drivers under 18, with passenger and nighttime restrictions.",
       "Permit holders must hold the permit for at least 6 months and complete approved driver training.",
-      "Washington requires a minimum of 50 hours of supervised driving practice (10 at night)."
+      "Washington requires a minimum of 50 hours of supervised driving practice (10 at night).",
+      "Since November 1, 2026, first-time Washington license applicants under 25 must pass a free online work zone and first responder safety course to get their license."
     ],
     neighboringSlugs: ["oregon", "idaho", "alaska", "hawaii"],
     onlineTestInfo: "Schedule the Washington knowledge test at a driver training and testing location."

@@ -3,8 +3,8 @@ import { percentScale, overallPercent } from "../scales";
 
 // Microsoft Exam AZ-104: Microsoft Azure Administrator, for the Microsoft
 // Certified: Azure Administrator Associate certification. Built to the skills
-// measured as of October 26, 2023 (still the current list on the Microsoft
-// Learn study guide in November 2026): Manage Azure identities and governance
+// measured as of April 17, 2026 (the current list on the Microsoft Learn
+// study guide in December 2026; same weights as the October 26, 2023 list): Manage Azure identities and governance
 // 20-25%, Implement and manage storage 15-20%, Deploy and manage Azure compute
 // resources 20-25%, Implement and manage virtual networking 15-20%, Monitor and
 // maintain Azure resources 10-15%. Microsoft gives 100 minutes, most of its
@@ -93,7 +93,7 @@ export const AZ104: ExamV2Config = {
       "Hit your goal on both practice tests.",
       "Goal hit on both practice tests.",
     ],
-    sourceLine: "Weighted to the AZ-104 skills measured as of October 26, 2023. Labs and case studies are not modelled. Not affiliated with Microsoft.",
+    sourceLine: "Weighted to the AZ-104 skills measured as of April 17, 2026. Labs and case studies are not modelled. Not affiliated with Microsoft.",
     scoreNote: "Percent correct. Microsoft reports a scaled score from 1 to 1,000 with 700 to pass, which is not a fixed percent; aim for 80 percent here.",
   },
 };

@@ -30,8 +30,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
 
 EXAM, PREFIX, SECTION = "az104", "AZ104", "az104"
-# Per-test counts (50 items, skills measured as of October 26, 2023, still current in
-# November 2026: identities and governance 20-25%, storage 15-20%, compute 20-25%,
+# Per-test counts (50 items, skills measured as of April 17, 2026, the current list in
+# December 2026; weights unchanged from the October 26, 2023 list: identities and governance 20-25%, storage 15-20%, compute 20-25%,
 # virtual networking 15-20%, monitor and maintain 10-15%).
 PLAN = {
     "az104Identity": 7, "az104Governance": 5,                              # identities and governance 12 (24%)

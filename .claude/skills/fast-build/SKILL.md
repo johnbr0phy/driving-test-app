@@ -52,7 +52,7 @@ What is different:
    eight at a time with a push after each group (no screenshots: the try card replaces them), a
    step commits the research of every deferred exam, and a Learn step turns new kinds of fault
    into rules. `prebuilt` lists exams that passed every gate in an earlier run and only need
-   wiring. The checkout must be a worktree under the home folder, never /tmp (a wiped /tmp
+   wiring. The checkout must be a worktree under `~/tt-work/` (kept out of Spotlight), never /tmp (a wiped /tmp
    worktree lost a whole run on Oct 31 2026).
 4. **PR.** Only after the workflow has returned (Learn included): one PR per chunk against main, "N new
    tests: A, B, C", with the same table as `/build-tests` step 4, the review findings, what is not

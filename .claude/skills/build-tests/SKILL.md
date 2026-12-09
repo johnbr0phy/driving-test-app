@@ -77,7 +77,7 @@ For each pick, follow the `exam-bank` skill in full (`.claude/skills/exam-bank/S
 routes, landing, facts, catalog entry, theme, search aliases, `docs/exams/<id>.md` notes file.
 
 - Run picks as parallel subagents where the session allows it, at most 4 at a time, each in its
-  own worktree or on its own files. Shared files (`lib/exams.ts`, `lib/testCatalog.ts`,
+  own worktree under `~/tt-work/` or on its own files. Shared files (`lib/exams.ts`, `lib/testCatalog.ts`,
   `app/globals.css`, `types/index.ts`, `i18n/*`, the generated JSON files) are merged
   by you afterwards, one test at a time, and the generated files are regenerated once at the end.
 - **Models (John, 2026-11-27: a 50-test run on the session's own model used most of a week's

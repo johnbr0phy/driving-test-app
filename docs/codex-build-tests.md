@@ -17,8 +17,9 @@ The ids come from `tools/queue/backlog.json`. No ids given: stop and ask for the
 
    ```bash
    cd ~/driving-test-app && git fetch origin
-   git worktree add ~/tt-codex-<date> -b codex/build-tests-<date> origin/main
-   cd ~/tt-codex-<date> && npm ci
+   mkdir -p ~/tt-work
+   git worktree add ~/tt-work/codex-<date> -b codex/build-tests-<date> origin/main
+   cd ~/tt-work/codex-<date> && npm ci
    ```
 
    Commit after each test is complete, so a stopped run loses nothing.

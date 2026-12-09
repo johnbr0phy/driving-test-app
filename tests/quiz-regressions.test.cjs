@@ -34,7 +34,8 @@ test('shared class progress preserves prior misses on an all-correct batch',asyn
 test('merged admin changes retain auth, shared cache, new signups chart and quiz metrics',()=>{
  const route=readFileSync('app/api/admin/metrics/route.ts','utf8');assert.match(route,/await requireAdmin\(request\)/);assert.match(route,/cachedAdminPayload\(/);
  const ui=readFileSync('components/admin/GrowthTab.tsx','utf8');assert.match(ui,/<PeriodBarsCard title="New signups"/);assert.match(readFileSync('components/admin/PeriodBars.tsx','utf8'),/function PeriodBarsCard/);
- // The quiz counters moved off the Growth tab (Nov 2026): the Quizzes tab reads them.
- assert.match(readFileSync('lib/server/quizAdmin.ts','utf8'),/analytics\/quizzes/);
+ // The Quizzes admin tab was removed (Dec 2026, little use); the site still keeps its counters in analytics/quizzes.
+ assert.match(readFileSync('lib/server/quizzes.ts','utf8'),/analytics\/quizzes/);
+ assert.doesNotMatch(readFileSync('app/admin/page.tsx','utf8'),/id: "quizzes"/);
  const cron=readFileSync('app/api/cron/quizzes-launch/route.ts','utf8');assert.match(cron,/process.env.QUIZZES_CAMPAIGN === "send"/);
 });

@@ -10,7 +10,6 @@ import { OpportunitiesView } from "@/components/admin/OpportunitiesView";
 import type { OpportunitiesPayload } from "@/lib/server/opportunities";
 import type { DailyBrief } from "@/lib/server/dailyBrief";
 import type { TeachAdminPayload } from "@/lib/server/teachAdmin";
-import type { QuizAdminPayload } from "@/lib/server/quizAdmin";
 
 // The one admin page. Each tab loads its own API the first time it is opened
 // and stays mounted after, so switching back is instant. The tab is in the
@@ -28,10 +27,6 @@ const ConversionTab = dynamic(() => import("@/components/admin/ConversionTab").t
   loading: () => <TabLoading />,
 });
 const TeachAdminView = dynamic(() => import("@/components/admin/TeachAdminView").then((m) => m.TeachAdminView), {
-  ssr: false,
-  loading: () => <TabLoading />,
-});
-const QuizAdminView = dynamic(() => import("@/components/admin/QuizAdminView").then((m) => m.QuizAdminView), {
   ssr: false,
   loading: () => <TabLoading />,
 });
@@ -63,7 +58,6 @@ const TABS = [
   { id: "conversion", label: "Conversion" },
   { id: "ab", label: "A/B tests" },
   { id: "teachers", label: "Teachers" },
-  { id: "quizzes", label: "Quizzes" },
   { id: "searches", label: "Searches" },
   { id: "questions", label: "Questions" },
   { id: "users", label: "Users" },
@@ -121,14 +115,6 @@ function TeachersTab() {
   return <TeachAdminView data={data} onRefresh={() => reload(true)} refreshing={refreshing} updating={updating} />;
 }
 
-// Make a quiz, from /api/admin/quizzes (lib/server/quizAdmin).
-function QuizzesTab() {
-  const { data, error, loading, refreshing, updating, reload } = useAdminFetch<QuizAdminPayload>("/api/admin/quizzes");
-  if (loading) return <TabLoading />;
-  if (error || !data) return <TabError message={error || "Failed to load"} />;
-  return <QuizAdminView data={data} onRefresh={() => reload(true)} refreshing={refreshing} updating={updating} />;
-}
-
 function AdminTabs() {
   const router = useRouter();
   const pathname = usePathname();
@@ -180,7 +166,6 @@ function AdminTabs() {
             {t.id === "conversion" && <ConversionTab />}
             {t.id === "ab" && <ABTestsTab />}
             {t.id === "teachers" && <TeachersTab />}
-            {t.id === "quizzes" && <QuizzesTab />}
             {t.id === "searches" && <SearchesView />}
             {t.id === "questions" && <QuestionsTab />}
             {t.id === "users" && <UsersTab />}

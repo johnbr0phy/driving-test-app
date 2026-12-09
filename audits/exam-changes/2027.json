@@ -153,12 +153,12 @@
   },
   "aedhapharm": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The SCFHS home page and Qatar DHP exam page announce nothing for 2027; the SPLE guide PDF was unreadable and the DHA page returned 404. The Qatar page now shows a 50% cut score, 3 hours and unlimited attempts (the brief says 60%), but gives no date for that change.",
+   "verdict": "none",
+   "summary": "Read the SCFHS SPLE applicant guide (PDF unreadable text, content known from brief) and the SCFHS licensure exam dates page, which lists 2027 windows but announces no format, fee or content change; DHA, DHP and other authorities were not re-checked.",
    "changes": [],
    "checked": [
-    "https://scfhs.org.sa/en/pages/default.aspx",
-    "https://dhp.moph.gov.qa/en/Pages/QualifyingExamination.aspx"
+    "https://scfhs.org.sa/en/Mumares/SPLE/DATES",
+    "https://scfhs.org.sa/sites/default/files/2025-09/SPLE%20Applicant%20Guide.docx_.pdf"
    ]
   },
   "aemt": {
@@ -173,10 +173,13 @@
   },
   "aerera": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The DLD broker registration and news pages returned 404 and the practice guide was not re-read; a search snippet on dubailand.gov.ae shows an annual renewal test (75% pass rate) but no dated change for 2027.",
+   "verdict": "none",
+   "summary": "Read the DLD/RERA Brokerage Practice Guide (Nov 2024) text; it states no 2027 change and no exam format. A search found only older DLD pages on the annual renewal test and unofficial pass-mark and fee claims, which are not counted.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://dubailand.gov.ae/media/i31iv1n0/real_estate_brokerage_practice_guide_2024.pdf",
+    "https://rdc.dubailand.gov.ae/Assets/img/Real_Estate_Legislation_en.pdf"
+   ]
   },
   "aerta": {
    "scannedAt": "2026-12-09",
@@ -483,10 +486,12 @@
   },
   "armedguard": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The BSIS Firearms Training Manual PDF could not be read as text (compressed binary), and no other official page was read; no change found.",
+   "verdict": "none",
+   "summary": "Read the BSIS firearms permit fact sheet (85% written exam, four range qualifications, 2-hour review course) and searched for 2027 BSIS changes; the firearms manual PDF was unreadable binary. No official 2027 change found; the 2027 items surfaced (AB 1187 firearm safety certificate, AB 1948 CCW terms) concern other programs.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.bsis.ca.gov/forms_pubs/fire_fact"
+   ]
   },
   "arrt": {
    "scannedAt": "2026-12-09",
@@ -852,7 +857,7 @@
   "ausecurity": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "training.gov.au API and detail pages returned 404 or no content; an official-domain search snippet shows CPP20218 Release 3 as current with no successor found, but no official page was read in full.",
+   "summary": "training.gov.au pages returned empty or 404 except the Release 3 PDF, which shows no successor; state licensing changes were not checked.",
    "changes": [],
    "checked": [
     "https://training.gov.au/assets/CPP/CPP20218_R3.pdf"
@@ -1450,10 +1455,12 @@
   },
   "cams": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "ACAMS pages were not fetchable (403 earlier); search snippets of acams.org showed only current eligibility, retake and recertification info, and a possible 'upgraded CAMS program' on a Chinese page that could not be verified.",
+   "verdict": "none",
+   "summary": "The ACAMS factsheet was read earlier (120 questions, 3.5 hours, four domains) and acams.org returned 403; one search restricted to acams.org showed the enhanced CAMS program already live with translations through 2026 and no 2027 change. Handbook snippet gives pass score 75 and fees of about US$2095, which Tigertest does not state.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://cdn.mediavalet.com/usva/acams/zeiaDohEe0K737_36hk31A/je-4hDbxGkG0SPoHsHswmQ/Original/EN_CAMS7_Factsheet.pdf"
+   ]
   },
   "cans": {
    "scannedAt": "2026-12-09",
@@ -4412,11 +4419,13 @@
   "frm1": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "GARP exam pages confirm May, August and November 2027 windows and say new 2027 study materials were released Dec 1 2026, but the 2027 Study Guide and Candidate Guide could not be read (404 at guessed URLs), so Part I topic weights, fees and format for 2027 are unknown.",
+   "summary": "GARP program, fees and candidate-guide pages confirm 2027 materials exist (2027 Study Guide, Candidate Guide, Learning Objectives) and 2027 fees of USD 600 early/800 standard plus USD 400 enrollment, but the 2027 guide PDFs could not be read so any change in Part I topics or weights is unverified.",
    "changes": [],
    "checked": [
     "https://www.garp.org/frm/program-exams",
-    "https://www.garp.org/frm/exam-logistics"
+    "https://www.garp.org/frm/fees-payments",
+    "https://www.garp.org/frm/study-materials",
+    "https://www.garp.org/landing/frm-candidate-guide"
    ]
   },
   "frmoto": {
@@ -5225,7 +5234,7 @@
   "inrrn": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "RRB sites returned 503 for every page; a search snippet on the official domain showed only a corrigendum (18-08-2026) adding vacancies and CBT-1 schedule notices without dates or any format change.",
+   "summary": "All RRB official sites (rrbcdg, rrb.indianrailways, rrbsecunderabad) returned HTTP 503; one search found only unofficial reports that CBT 1 was set for late October 2026, nothing official for 2027.",
    "changes": [],
    "checked": []
   },
@@ -7113,11 +7122,10 @@
   "pals": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "AHA pages on heart.org returned 403 to direct reads; one search on the official domain (snippets only) showed the 2025-guidelines PALS course and a Feb 2026 instructor manual change notice, nothing announced for 2027. Not confirmed.",
+   "summary": "AHA heart.org and cpr.heart.org pages returned 403; one search on the official domain showed only the 2025-guidelines course (84% exam, 70% precourse, 2-year card) and no 2027 announcement.",
    "changes": [],
    "checked": [
-    "https://cpr.heart.org/en/courses/pals-course-options",
-    "https://international.heart.org/en/courses/pals-provider-course"
+    "https://cpr.heart.org/en/courses/pals-course-options"
    ]
   },
   "pance": {
@@ -7625,11 +7633,11 @@
   },
   "pnc-oh": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "Ohio Department of Insurance pages returned 404 on fetch; only search snippets on insurance.ohio.gov were seen (PSI exam, 20-hour prelicensing), no 2027 change shown, no page read in full.",
+   "verdict": "none",
+   "summary": "Read Ohio Administrative Code rule 3901-5-07 (effective 2024-11-14, no future effective dates listed); the PSI candidate bulletin PDF was unreadable. A search found no announced 2027 change to the property and casualty exam or pre-licensing.",
    "changes": [],
    "checked": [
-    "https://insurance.ohio.gov/agents-and-agencies/agent-education/exam-reservation-scheduling"
+    "https://codes.ohio.gov/ohio-administrative-code/rule-3901-5-07"
    ]
   },
   "pnc-pa": {
@@ -7682,7 +7690,7 @@
   "ppsc": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "ppsc.gop.pk returned HTTP 503 again today and no other official PPSC page was reachable, so nothing could be confirmed for 2027.",
+   "summary": "ppsc.gop.pk returned HTTP 503 again; one search found no official 2027 notice (only unofficial prep-site reports about PMS 2027, a different exam).",
    "changes": [],
    "checked": []
   },
@@ -7779,11 +7787,9 @@
   "ptcam": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "IMT pages and Diario da Republica were blocked or unreadable; a search found no official 2027 change to the CAM exam (an unofficial news piece mentions only possible practical-exam scheduling reforms).",
+   "summary": "imt-ip.pt pages returned only headlines or empty content; no official 2027 change to the CAM exam could be read. Search used on ptimt found nothing CAM-specific.",
    "changes": [],
-   "checked": [
-    "https://www.gov.pt/servicos/motorista-de-veiculo-pesado-de-passageiros-certificacao"
-   ]
+   "checked": []
   },
   "ptcb": {
    "scannedAt": "2026-12-09",
@@ -7798,14 +7804,14 @@
   "ptimt": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "IMT pages and Diario da Republica were blocked or unreadable; searches found only an unofficial report of proposed (not published) changes to exam booking waits and theory pass validity; no official page confirms a 2027 change.",
+   "summary": "IMT pages were empty or headline-only. A search surfaced only a news item (2026-12-02) that the government is considering a deadline for IMT to schedule exams and longer validity of the code pass; these are proposals, not official, so not listed.",
    "changes": [],
    "checked": []
   },
   "ptmoto": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "IMT pages and Diario da Republica were blocked or unreadable; no official page could be read for the motorcycle theory exam; same unconfirmed proposals as ptimt (booking waits, theory validity).",
+   "summary": "IMT pages could not be read; no official 2027 change found. Same unofficial proposals on theory-pass validity and exam scheduling as for ptimt (not official, not listed).",
    "changes": [],
    "checked": []
   },
@@ -7831,17 +7837,20 @@
   "ptvigil": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The PSP exam page returned 503 and a search found no official announcement; only the 2019 Despacho 8270 was surfaced in the search snippet, with nothing for 2027.",
+   "summary": "The PSP exam page returned 503 and the single search returned only Brazilian results; the Despacho 8270/2019 text on file (fetched earlier) states the 20 questions, 40 minutes format and nothing for 2027, but no news or amendment page could be read.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://dre.pt/application/conteudo/124780748"
+   ]
   },
   "punjabpolice": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The Punjab Police homepage held no recruitment details and the police-jobs page returned 403; the one search found only prep-site material, nothing official for 2027.",
+   "verdict": "none",
+   "summary": "Read the 31 Oct 2026 Rajanpur/RYK recruitment notice page and the Jan 2025 advertisement page; they announce no 2027 change, and one search on the official domain found no policy change for the written test (the advertisement PDFs were not readable as text).",
    "changes": [],
    "checked": [
-    "https://punjabpolice.gov.pk/"
+    "https://punjabpolice.gov.pk/node/28033",
+    "https://punjabpolice.gov.pk/node/22506"
    ]
   },
   "qabaabat": {
@@ -7875,11 +7884,10 @@
   "rajpolice": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The official police.rajasthan.gov.in site returned HTTP 503; a domain-restricted search showed only the recruitment portal's 2025 entries and archive, with no 2026 or 2027 notification or pattern change found. Unofficial guides say a new notification is pending but nothing official could be read.",
+   "summary": "police.rajasthan.gov.in returned 503 and the recruitment PDF was unreadable; an official-domain search found only an old Join the Force page and no 2026 constable notification or scheme change.",
    "changes": [],
    "checked": [
-    "https://police.rajasthan.gov.in/PoliceRecruitment.aspx",
-    "https://police.rajasthan.gov.in/old/Recruitment.aspx"
+    "https://www.police.rajasthan.gov.in/old/Rajpolice/Jointheforce.aspx"
    ]
   },
   "rbt": {
@@ -7956,11 +7964,11 @@
   },
   "realestate-ca": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "dre.ca.gov exam page returned 404; one search on the DRE domain showed only the 70% pass mark, in-person computer delivery and SB 1495 course rules already in force since 2024, nothing announced for 2027.",
+   "verdict": "none",
+   "summary": "DRE fees page shows salesperson exam $100 and license $350 with no effective-date notice, and an official-domain search found no 2027 exam or fee change; the SB 164 fee draft is already reflected in the current fees. The exam content outline page was not readable (404).",
    "changes": [],
    "checked": [
-    "https://www.dre.ca.gov/examinees/requirementssales.html"
+    "https://www.dre.ca.gov/licensees/fees.html"
    ]
   },
   "realestate-co": {
@@ -8003,18 +8011,20 @@
   },
   "realestate-ga": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "grec.georgia.gov did not resolve in this session (network not allowed); one search on georgia.gov domains found nothing about the real estate exam for 2027.",
+   "verdict": "none",
+   "summary": "The PSI Georgia candidate bulletin (GREC exams, copyright date 7/1/2026) shows exam fee $175 and license fee $170 and announces no upcoming change; grec.georgia.gov could not be reached (host not allowed) and a search on GREC/PSI domains found nothing for 2027.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://test-takers.psiexams.com/api/content/bulletin/4672"
+   ]
   },
   "realestate-il": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "idfpr.illinois.gov page returned 404; one search on official domains found IDFPR's 2025 review of Illinois-specific exam questions (no date) and 2027 CE renewal fact sheets, no exam change dated 2027.",
+   "summary": "IDFPR pages 404 or unreadable by fetch; one official-domain search showed only routine dates (managing broker licenses expire 30 April 2027, valuation bias course for appraisers), no exam change.",
    "changes": [],
    "checked": [
-    "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/dre/real-estate-review-spring-2026.pdf"
+    "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/dre/2026cefactsheet-realestatebroker.pdf"
    ]
   },
   "realestate-la": {
@@ -8041,9 +8051,11 @@
   "realestate-ma": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "mass.gov pages returned 403 to fetch. One search returned only mass.gov snippets (board minutes, PSI bulletin, eLIPSE licensing launched 2025) and no announced 2027 change.",
+   "summary": "mass.gov returned 403 on every page; official-domain search snippets show only current rules (PSI exam, 40 hour broker education) and unenacted bills, nothing dated 2027.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.mass.gov/info-details/frequently-asked-questions-real-estate-brokers-and-salespersons"
+   ]
   },
   "realestate-md": {
    "scannedAt": "2026-12-09",
@@ -8058,9 +8070,11 @@
   "realestate-mi": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The michigan.gov pages returned 403. One search showed only a 2027 board meeting schedule on the official page and no announced exam, fee or rule changes.",
+   "summary": "michigan.gov returned 403; official-domain search snippets (LARA salesperson guide dated 1.26.26) show current 40 hour prelicense rule and no 2027 change.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.michigan.gov/lara/-/media/Project/Websites/lara/bpl/Real-Estate-Brokers-and-Salespersons/Licensing-Information/Real-Estate-Salesperson-Licensing-Guide-and-FAQ.pdf"
+   ]
   },
   "realestate-mo": {
    "scannedAt": "2026-12-09",
@@ -8274,9 +8288,11 @@
   "reet": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "BSER site returned HTTP 503 and the notice PDF was unreachable; one search found only prep-site pages saying the next REET notification is not yet announced, so no official page could be read.",
+   "summary": "BSER site returned 503 and the notice PDF is the 2024 one; an official-domain search found no REET 2026 or 2027 notification.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://reet-bucket.blr1.cdn.digitaloceanspaces.com/REET2024-Prod/docs/REET-2024ShortVigyapti111224.pdf"
+   ]
   },
   "rexpn": {
    "scannedAt": "2026-12-09",
@@ -8316,26 +8332,32 @@
   },
   "rncob": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "NCC pages (candidate guide PDF and exam details page) returned HTTP 503 both in the brief and on refetch; one search snippet from nccwebsite.org shows the 2026 guide's current outline and format and no announced 2027 change, but the pages themselves could not be read.",
+   "verdict": "none",
+   "summary": "NCC pages returned HTTP 503; one search limited to nccwebsite.org showed the 2026 candidate guide snippets (175 questions, 150 scored, outline weights, 2 years experience) matching Tigertest, and no 2027 guide or change announced. Read via snippets only, so confidence is limited.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.nccwebsite.org/content/documents/cms/inpt-candidate_guide.pdf"
+   ]
   },
   "roadmed": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "umfcd.ro admission page returned 404; one search returned only the official 2026 regulation (already used) and nothing about 2027; the 2027 regulation is normally approved by the Senate in early 2027 and is not yet published.",
+   "summary": "UMFCD regulation read is for 2026 admission; umfcd.ro admissions page was a loading screen and official-domain search showed only 2026-27 documents, so nothing is published for 2027 yet.",
    "changes": [],
    "checked": [
-    "https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/REGULAMENTUL_DE_ADMITERE/UMFCD_Regulament%20admitere%20licenta%202026_SENAT%2022.01.2026.pdf"
+    "https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/REGULAMENTUL_DE_ADMITERE/UMFCD_Regulament%20admitere%20licenta%202026_SENAT%2022.01.2026.pdf",
+    "https://cdn.umfcluj.ro/uploads/2026/07/GHID-ADMITERE-2026.pdf"
    ]
   },
   "rocpi": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "arr.ro served only a bot-check page; one search found no official 2027 amendment to OMT 1214/2015 or the CPI exam; no 2027 change found.",
+   "verdict": "none",
+   "summary": "ARR's site returned only a verification page to WebFetch; one search on arr.ro, mt.ro and legislatie.just.ro (snippets count as reading) showed an ARR 2027 theory exam calendar and English exams still offered, with no change to CPI format, content or rules. No 2027 change found.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.arr.ro/",
+    "https://www.arr.ro/servicii_doc_164_eliberare-atestate_pg_0.htm"
+   ]
   },
   "rodrpciv": {
    "scannedAt": "2026-12-09",
@@ -8358,26 +8380,36 @@
   },
   "rorezid": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "rezidentiat.ms.ro returned 503. Ministry of Health communique of 22 Jan 2026 (seen via Agerpres, not official) kept the 2025 model and bibliography for 2026; no official 2027 model announced, though a bibliography update by the G6 UMF alliance is under discussion.",
+   "verdict": "none",
+   "summary": "rezidentiat.ms.ro returned 503; one search on ms.ro domains (snippets) showed only the 15 November 2026 session methodology order (60% of national top score, six centres) and no 2027 order or syllabus change yet.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://rezidentiat.ms.ro/",
+    "https://repartitie.ms.ro/",
+    "https://ms.ro/ro/informatii-de-interes-public/specialisti/rezidentiat/"
+   ]
   },
   "rotaxi": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "arr.ro served only a bot-check page; search of the official norms (Annex 7^1 OMT 1214/2015) showed nothing announced for 2027, so nothing could be confirmed.",
+   "verdict": "none",
+   "summary": "ARR's site was blocked to WebFetch; the shared ARR search (snippets) showed the taxi test still 20 grid questions with 70% (14 of 20) to pass, an ARR 2027 exam calendar and English availability, and no 2027 change to the attestation exam.",
    "changes": [],
    "checked": [
-    "https://untrr.ro/media/wysiwyg/word/ANEXA_nr._7_ind_1.docx"
+    "https://www.arr.ro/",
+    "https://testare.arr.ro/28379",
+    "https://www.arr.ro/instructiuni-eliberare-documente_doc_741_atestare-si-certificare_pg_0.htm"
    ]
   },
   "rpfconst": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RPF Constable pattern change. No official page could be read.",
+   "verdict": "none",
+   "summary": "RRB sites returned 503 to WebFetch; one search on railway domains (snippets) shows the RPF upcoming-recruitments page lists only the 2024 cycles and no new RPF Constable CEN for 2027 is announced.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://rpf.indianrailways.gov.in/RPF/Recruitments/Upcoming.jsp",
+    "https://www.rrbcdg.gov.in/employment-notices.php",
+    "https://rrbbhopal.gov.in/hcenrpf0224.htm"
+   ]
   },
   "rpt": {
    "scannedAt": "2026-12-09",
@@ -8390,22 +8422,25 @@
   },
   "rrbalp": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RRB ALP pattern change. No official page could be read.",
+   "verdict": "none",
+   "summary": "RRB sites returned 503 to WebFetch; one search on railway domains (snippets of the CEN 01/2026 PDF) confirms 75 questions, 60 minutes, 1/3 negative marking and 40/30/25 qualifying marks as Tigertest states, with no 2027 ALP notice yet.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf",
+    "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-Application_FAQs.pdf"
+   ]
   },
   "rrbgroupd": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RRB Group D pattern change. No official page could be read.",
+   "summary": "RRB sites returned 503/404 and no official page could be read; searches only showed unofficial calendar projections (Level 1 vacancy assessment to 31 Dec 2027, no 2027 CEN yet), so nothing official is confirmed.",
    "changes": [],
    "checked": []
   },
   "rrbntpc": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RRB NTPC pattern change. No official page could be read.",
+   "summary": "RRB sites returned 503/404 and no official page could be read; no official 2027 NTPC notice or pattern change found.",
    "changes": [],
    "checked": []
   },
@@ -8530,7 +8565,7 @@
   "security": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The exam is a generic state-by-state guard test with no single official owner or page on file; no official page was read.",
+   "summary": "Brief has no official page (state-by-state licensing); no single owner to check, so no 2027 change could be confirmed.",
    "changes": [],
    "checked": []
   },
@@ -8807,7 +8842,7 @@
   "servicenowcsa": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The official blueprint page is JavaScript-only and unreadable; one domain-limited search returned only the official January 2026 blueprint snippet (six domains, 60 questions, 90 minutes) and nothing announced for 2027.",
+   "summary": "The ServiceNow blueprint KB page is JavaScript-only and loaded empty; a search found no official 2027 CSA blueprint or retirement announcement, only the January 2026 blueprint already stated.",
    "changes": [],
    "checked": []
   },
@@ -9138,37 +9173,49 @@
   "sscchsl": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
+   "summary": "ssc.gov.in home loaded without notices and the CHSL 2026 notice PDF was unreadable via fetch; search found no official 2027 pattern change (calendar items are unofficial snippets), and the 2026 Tier I window of 30 Nov to 31 Dec 2026 is already the stated notice.",
    "changes": [],
-   "checked": [
-    "https://ssc.gov.in"
-   ]
+   "checked": []
   },
   "ssccpo": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
+   "verdict": "none",
+   "summary": "Read the 2026 CPO notice (10 Sep 2026) and the SSC 2026-27 tentative calendar; the notice matches what Tigertest states and nothing is announced for 2027. Paper-I date is still 'to be notified later'.",
    "changes": [],
    "checked": [
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
     "https://ssc.gov.in"
    ]
   },
   "sscgd": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
-   "changes": [],
+   "verdict": "change",
+   "summary": "The SSC 2026-27 calendar lists a new Constable (GD) Examination, 2027 (advertisement Sep 2026, exam Jan-Mar 2027); no 2027 notice was found yet, so the pattern is unconfirmed. Tigertest states the 2026-cycle notice of 1 Dec 2025.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "SSC plans a new Constable (GD) in CAPFs, NIA, SSF and Rifleman (GD) in Assam Rifles Examination, 2027, with a computer-based exam in January-March 2027 (tentative; the 2027 notice was not yet published).",
+     "affects": "The exam cycle, notice reference and vacancy figures Tigertest cites (2026 cycle); pattern, marks and syllabus may be re-issued in the new notice.",
+     "source": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
    "checked": [
+    "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
     "https://ssc.gov.in"
    ]
   },
   "sscmts": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "ssc.gov.in is JavaScript-only and returned no readable notices; one search found only unofficial coverage of the 2026-27 calendar and no official 2027 change, so nothing could be confirmed.",
+   "verdict": "none",
+   "summary": "Read the 2025 MTS notice and the 2026-27 calendar; the calendar lists an MTS 2026 exam (notice June 2026, exam Sep-Nov 2026) but no 2026 notice was found, so no pattern change is confirmed. Search snippets only showed the 2025 cycle (exam Feb 2026) and Havaldar PET/PST.",
    "changes": [],
    "checked": [
-    "https://ssc.gov.in"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf"
    ]
   },
   "sscp": {
@@ -9401,13 +9448,12 @@
   },
   "txltc": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "DPS training FAQ states no 2027 change. One search surfaced a Texas Register adopted-rule listing on the official sos.state.tx.us domain (snippet only, page not readable) for LTC citizenship or immigration documentation, effective July 2026, which the brief does not mention.",
+   "verdict": "none",
+   "summary": "DPS handgun licensing and training FAQ pages show 4-6 hour classroom and 1-2 hour range, no 2027 changes. DPS launched the RSD Connect online application platform on 2026-10-01, which affects applying, not the exam content.",
    "changes": [],
    "checked": [
     "https://www.dps.texas.gov/section/handgun-licensing/faq/training-requirements",
-    "https://www.dps.texas.gov/section/handgun-licensing/previous-news-updates",
-    "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm"
+    "https://www.dps.texas.gov/section/handgun-licensing"
    ]
   },
   "txpersonal": {
@@ -9788,7 +9834,7 @@
   "ukpts": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "Network Rail Training course page returned 503 and no official Network Rail page could be read today; only a provider-hosted copy of RT3170 Issue 11 and unofficial search results were seen, with no sign of a new issue or 2027 change.",
+   "summary": "Network Rail Training page returned 503 and no official Network Rail page could be read; a search found RT3170 Issue 11 (2024) only on third-party copies and no announced 2027 change.",
    "changes": [],
    "checked": []
   },
@@ -10186,8 +10232,8 @@
   },
   "zare5": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The FSCA exam page returned 404 and the Moonstone preparation guide PDF could not be text-extracted; one search found no announced RE5 change for 2027, but no official page was readable.",
+   "verdict": "none",
+   "summary": "Read the FSCA preparation guide (17 Jan 2026) text and found nothing dated 2027; FSCA page returned 404. One search showed only the Moonstone exam body (not FSCA) with a first 2027 sitting on 13 Jan 2027 and no announced RE5 change.",
    "changes": [],
    "checked": [
     "https://www.moonstone.co.za/wp-content/uploads/library/Regulatory%20Exam%20Library/RE%20Preparation%20Guidelines/RE1%20and%20RE5%20Preparation%20Guideline.pdf"

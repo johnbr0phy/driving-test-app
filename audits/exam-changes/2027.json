@@ -87,6 +87,26 @@
     "https://www.act.org/content/act/en/products-and-services/the-act.html"
    ]
   },
+  "aedhapharm": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The SCFHS home page and Qatar DHP exam page announce nothing for 2027; the SPLE guide PDF was unreadable and the DHA page returned 404. The Qatar page now shows a 50% cut score, 3 hours and unlimited attempts (the brief says 60%), but gives no date for that change.",
+   "changes": [],
+   "checked": [
+    "https://scfhs.org.sa/en/pages/default.aspx",
+    "https://dhp.moph.gov.qa/en/Pages/QualifyingExamination.aspx"
+   ]
+  },
+  "aemt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NREMT AEMT exam page and candidate handbook (version 2026.3) and a site-restricted search; the $159 fee, 135 questions, 3 hours and 6 attempts are unchanged and nothing is announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nremt.org/Pages/Examinations/AEMT-and-Paramedic-Certification-Examinations",
+    "https://www.nremt.org/Handbooks/AEMT/About-The-Examination"
+   ]
+  },
   "aerera": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -442,6 +462,17 @@
     "https://ase.com/dates-fees-test-times"
    ]
   },
+  "aseg1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ASE G1 test page and ASE news page and ran one site-restricted search; the G1 format (55 scored plus 10 unscored, 90 minutes) is unchanged and no 2027 change to content, format or fees is announced.",
+   "changes": [],
+   "checked": [
+    "https://ase.com/tests/g1/",
+    "https://www.ase.com/news",
+    "https://ase.com/tests/register-now/"
+   ]
+  },
   "asvab": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -487,6 +518,16 @@
     "https://www.aswb.org/2026-blueprints/"
    ]
   },
+  "atvsafety": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Minnesota DNR ATV safety page (the brief's source) and ran one search; no 2027 change to Minnesota's course, ages or certificate rules is announced. Pennsylvania's page redirected unread. A Wisconsin ATV/UTV law change took effect June 2026 but the brief does not cover Wisconsin.",
+   "changes": [],
+   "checked": [
+    "https://www.dnr.state.mn.us/safety/vehicle/atv/index.html",
+    "https://www.dnr.state.mn.us/Regulations/OHV"
+   ]
+  },
   "aucit": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -495,6 +536,27 @@
    "checked": [
     "https://immi.homeaffairs.gov.au/citizenship/test-and-interview/learn-about-citizenship-interview-and-test/learn-about-citizenship-test",
     "https://immi.homeaffairs.gov.au/citizenship-subsite/files/our-common-bond-testable.pdf"
+   ]
+  },
+  "aufasa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "SAPOL pages returned 403, so used one search restricted to official SA domains (snippets of police.sa.gov.au and legislation.sa.gov.au); they show the Firearms Act 2015 current version dated 19.2.2026 and no announced 2027 change to training, licensing or fees.",
+   "changes": [],
+   "checked": [
+    "https://www.legislation.sa.gov.au/__legislation/lz/c/a/firearms%20act%202015/current/2015.46.auth.pdf",
+    "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/firearms-regulations-2017/current/2017.70.auth.pdf",
+    "https://www.police.sa.gov.au/services-and-events/firearms-and-weapons/apply-for-a-firearms-licence2"
+   ]
+  },
+  "aufatas": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Tasmania Police Firearms Services enrolment and reform-updates pages: a Firearms Amendment (Miscellaneous) Bill 2026 was out for consultation (3 July to 7 August 2026) with no passage, commencement date or stated change to the safety course or licence rules, so nothing dated for 2027 is official.",
+   "changes": [],
+   "checked": [
+    "https://fas.police.tas.gov.au/firearms-safety-training-course-enrolment/",
+    "https://fas.police.tas.gov.au/category/firearms-reform-updates/"
    ]
   },
   "aufirearmsnsw": {
@@ -572,6 +634,26 @@
     "https://www.foodstandards.gov.au/business/food-safety/food-safety-supervisor"
    ]
   },
+  "auham": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ACMA qualifications page was 503 and the spectrum outlook PDF 503; an ACMA-domain search snippet of the Nov 2026 spectrum outlook says ACMA plans to consult in Q1 2027 on minor changes to the amateur class licence and examination rules and to start syllabus work; the Foundation syllabus is still the June 2024 file.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "ACMA plans a Q1 2027 consultation on minor changes to the amateur radio class licence and examination rules, with revised qualification framework and assessor guidelines, and has started work on amateur exam syllabi.",
+     "affects": "Possible later changes to Foundation licence conditions facts, exam rules and syllabus; nothing decided yet.",
+     "source": "https://www.acma.gov.au/sites/default/files/2026-11/Five-year%20spectrum%20outlook%202026-31.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.acma.gov.au/amateur-radio-resources",
+    "https://www.acma.gov.au/sites/default/files/2024-06/ACMA%20recognition%20certificate%20(Foundation)%20Syllabus%20and%20examination%20information.pdf"
+   ]
+  },
   "aunsw": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -613,6 +695,15 @@
    "changes": [],
    "checked": [
     "https://www.sa.gov.au/topics/driving-and-transport/licences/learners-permit/apply/myls-course-and-theory-test"
+   ]
+  },
+  "ausecurity": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "training.gov.au API and detail pages returned 404 or no content; an official-domain search snippet shows CPP20218 Release 3 as current with no successor found, but no official page was read in full.",
+   "changes": [],
+   "checked": [
+    "https://training.gov.au/assets/CPP/CPP20218_R3.pdf"
    ]
   },
   "auvic": {
@@ -674,6 +765,15 @@
    "checked": [
     "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
     "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-revisions.html"
+   ]
+  },
+  "awsdva": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the DVA-C03 exam guide: DVA-C03 opened Oct 27, 2026 and DVA-C02 ended Nov 30, 2026, matching what Tigertest states (65 questions, 720 pass, domain weights); nothing further announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html"
    ]
   },
   "awssaa": {
@@ -1067,6 +1167,16 @@
     "https://oag.ca.gov/system/files/media/fsc-study-guide.pdf"
    ]
   },
+  "cagas3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read TSSA's G2-enrolment notice and fee-schedule search results; TSSA announces nothing for 2027 on the G3 exam, code or fees (fees rose 2.4% May 1, 2026; a Jan 1, 2026 rule needs 450 G3 work hours before G2 enrolment for challenge holders, which the brief does not contradict). The TSSA home and fees pages could not be fully read.",
+   "changes": [],
+   "checked": [
+    "https://www.tssa.org/new-requirement-fuels-g2-enrolment-proof-g3-work-experience-challenge-certificate-holders",
+    "https://www.tssa.org/important-information-fee-changes-effective-may-1-2026"
+   ]
+  },
   "caguard": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1214,6 +1324,46 @@
    "checked": [
     "https://red-seal.ca/eng/trades/hairstylists/exam-information.shtml",
     "https://tradesecrets.alberta.ca/SOURCES/PDFs/publications/Hairstylist_Newsletter_2026.pdf"
+   ]
+  },
+  "carsrefrig": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "red-seal.ca exam page still shows 125 questions and no version, but SkilledTradesBC's official notice says interprovincial exams aligned to the 2024 RSOS started June 22, 2026, so the brief's 'under development' wording is stale (BC notice, read as PDF; the national Red Seal page says nothing on a switch date).",
+   "changes": [
+    {
+     "date": "2026-06-22",
+     "kind": "outline",
+     "what": "Refrigeration and Air Conditioning Mechanic interprovincial exams are aligned to the 2024 Red Seal Occupational Standard (confirmed by SkilledTradesBC for BC candidates; other provinces follow their own switch dates).",
+     "affects": "The 'new exams under development' statement and which standard/task numbering and blueprint counts apply; check the 125-question breakdown against the 2024-standard exam.",
+     "source": "https://skilledtradesbc.ca/media/2918/download",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://red-seal.ca/eng/trades/refrig-ac-mech/exam-information.shtml",
+    "https://skilledtradesbc.ca/media/2918/download"
+   ]
+  },
+  "carstruck": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "red-seal.ca exam page shows 135 questions in blocks A to K with no version; SkilledTradesBC's official notice says interprovincial exams aligned to the 2022 RSOS began January 1, 2026, which may differ from the blueprint Tigertest states if it follows an older standard.",
+   "changes": [
+    {
+     "date": "2026-01-01",
+     "kind": "outline",
+     "what": "Truck and Transport Mechanic interprovincial exams are aligned to the 2022 Red Seal Occupational Standard (confirmed by SkilledTradesBC for BC candidates).",
+     "affects": "Blueprint blocks and task counts (blocks A to K, 135 questions) and topics such as hybrid and EV; verify the bank follows the 2022 standard.",
+     "source": "https://skilledtradesbc.ca/media/2839/download",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://red-seal.ca/eng/trades/trucktranspmech/exam-information.shtml",
+    "https://skilledtradesbc.ca/media/2839/download"
    ]
   },
   "casfa": {
@@ -1412,6 +1562,15 @@
     "https://www.ahima.org/media/ecklaulp/css-exam-content-outline-1-1.pdf"
    ]
   },
+  "ccst": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Cisco 100-150 exam page (50 minutes, US$125, no retirement or new version) and searched; Cisco's 2027 news concerns CCNA 200-301 v2.0 (Feb 3, 2027), not CCST Networking.",
+   "changes": [],
+   "checked": [
+    "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-networking.html"
+   ]
+  },
   "cct": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1523,6 +1682,26 @@
     "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam"
    ]
   },
+  "cfp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CFP Board's exam format page and January 2026 competency standards update show no 2027 change to the exam itself (170 questions, 2021 topics); the update does change experience eligibility and CE rules in Q4 2027.",
+   "changes": [
+    {
+     "date": "2027-10-01",
+     "kind": "notice",
+     "what": "Standard Pathway experience must cover at least three of the seven financial planning process steps, and up to 500 hours of qualified pro bono work count toward the 6,000-hour requirement (effective Q4 2027, revised from earlier 2027 quarters).",
+     "affects": "Only the certification eligibility description; no exam question, topic or pass mark.",
+     "source": "https://www.cfp.net/news/2026/01/cfp-board-announces-updates-to-the-competency-standards",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cfp.net/get-certified/certification-process/exam-requirement/about-the-cfp-exam/exam-format",
+    "https://www.cfp.net/news/2026/01/cfp-board-announces-updates-to-the-competency-standards"
+   ]
+  },
   "chtheory": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1539,6 +1718,15 @@
    "changes": [],
    "checked": [
     "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+   ]
+  },
+  "cism": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ISACA CISM content outline page: it describes the current 150-question exam with 18/20/33/29 weights (in force since Nov 3 2026) and announces nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
    ]
   },
   "cissp": {
@@ -1568,6 +1756,25 @@
    "changes": [],
    "checked": [
     "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
+   ]
+  },
+  "cloudplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CompTIA's Cloud+ page and a search snippet on comptia.org say CV0-004 retirement is estimated for 2027 (usually three years after launch); no CV0-005 launch date or fee is published.",
+   "changes": [
+    {
+     "date": "2027-09-01",
+     "kind": "sunset",
+     "what": "CompTIA estimates CV0-004 will retire in 2027, about three years after its Sept 24 2024 launch, to be replaced by a new version (CV0-005); no official date is given.",
+     "affects": "Exam code CV0-004, domain list and weights; a CV0-005 outline would replace them.",
+     "source": "https://www.comptia.org/en-us/certifications/cloud/",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/cloud/"
    ]
   },
   "cma": {
@@ -1617,6 +1824,25 @@
     "https://www.mass.gov/news/new-certified-nurse-aide-cna-curriculum-framework"
    ]
   },
+  "cnor": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The CCI CNOR page and handbook fetches returned 503; a search result on cc-institute.org (CNOR/CFPN Job Analysis FAQ snippet) says new CNOR exams based on the 2024 job analysis launch in 2027, with six competency areas instead of seven and scored items still 185 (used as the official page, medium).",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "CCI will launch a new CNOR exam in 2027 based on its 2024 job task analysis, consolidating seven competency areas into six; candidates retesting after implementation take the new version.",
+     "affects": "Domain list and weights (current 8 subject areas with 25/16/15/11/10/9/8/6), topic coverage of the bank.",
+     "source": "https://www.cc-institute.org/credentials/cnor-cfpn-job-analysis/cnor-cfpn-job-analysis-faqs/",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.cc-institute.org/credentials/cnor-cfpn-job-analysis/cnor-cfpn-job-analysis-faqs/"
+   ]
+  },
   "cobit": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -1664,6 +1890,15 @@
    "checked": [
     "https://test-takers.psiexams.com/api/content/bulletin/972",
     "https://store.nascla.org/"
+   ]
+  },
+  "corrections": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NYC DCAS Notice of Examination 6303 (amended April 29 2026): computer-based test, 70% to pass, application fee $68, test from Aug 2026; nothing announced for 2027. There is no national exam.",
+   "changes": [],
+   "checked": [
+    "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20266303000.pdf"
    ]
   },
   "cosmetology": {
@@ -1849,6 +2084,15 @@
     "https://cpr.heart.org/en/resources/faqs/course-updates"
    ]
   },
+  "crat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CCI CRAT credential page: content matrix as of July 1 2023, 130 questions, 650 pass, $175 fee, unchanged; no 2027 change published.",
+   "changes": [],
+   "checked": [
+    "https://cci-online.org/credentials/certified-rhythm-analysis-technician/"
+   ]
+  },
   "crc": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1885,6 +2129,16 @@
    "checked": [
     "https://rcmp.ca/en/corporate-information/publications-and-manuals/2025-commissioner-firearms-report",
     "https://rcmp.ca/sites/default/files/doc/5592e.pdf"
+   ]
+  },
+  "crisc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read ISACA's CRISC exam content outline page and certification page; neither announces any exam change for 2027 (only a membership/CPE banner). The current outline in force since Nov 2025 still matches what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline",
+    "https://www.isaca.org/credentialing/crisc"
    ]
   },
   "cscs": {
@@ -2008,6 +2262,26 @@
     "https://www.danb.org/exams/exam/cda-exam"
    ]
   },
+  "danbice": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read DANB's ICE exam page and forms and policies page, plus one site-restricted search; no 2027 outline, format, fee or policy change is announced (2026 fee shown as $270). The ICE page itself returned little detail, so coverage is thin.",
+   "changes": [],
+   "checked": [
+    "https://www.danb.org/exams/exam/ice",
+    "https://www.danb.org/exams/forms-and-policies"
+   ]
+  },
+  "danbrhs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read DANB's RHS exam page, forms and policies page and a site-restricted search snippet; no 2027 change announced. An old DANB news post mentions RHS content under review, but no dated change exists.",
+   "changes": [],
+   "checked": [
+    "https://www.danb.org/exams/exam/rhs",
+    "https://www.danb.org/exams/forms-and-policies"
+   ]
+  },
   "dat": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -2015,6 +2289,15 @@
    "changes": [],
    "checked": [
     "https://www.ada.org/en/education-careers/dental-admission-test"
+   ]
+  },
+  "dataplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read CompTIA's Data+ page: DA0-002 (launched Oct 14, 2025) is current, with retirement estimated for 2028 and no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/data/"
    ]
   },
   "de34a": {
@@ -2976,6 +3259,15 @@
     "https://www.dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html"
    ]
   },
+  "dp900": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Microsoft's DP-900 study guide (updated 2026-11-30): skills measured as of July 21, 2026 with only minor changes, matching what Tigertest states; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900"
+   ]
+  },
   "ea1": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -3050,6 +3342,15 @@
    ],
    "checked": [
     "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test"
+   ]
+  },
+  "emr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NREMT EMR/EMT examinations page (version 2026.3): fee $88, format, test plan and 2023 BLS practice analysis unchanged and nothing announced for 2027; the news page returned 404.",
+   "changes": [],
+   "checked": [
+    "https://nremt.org/Pages/Examinations/EMR-and-EMT-Certification-Examinations"
    ]
   },
   "emt": {
@@ -3141,6 +3442,25 @@
     "https://www.boe.es/eli/es/rd/2026/06/17/487"
    ]
   },
+  "esccse": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The Instituto Cervantes CCSE page says a 2027 preparation manual applies to all tests from January 2027, replacing the 2026 manual the bank is based on; no 2027 fee, format or pass mark change is stated, and 2027 sittings are listed (Jan to Nov, no August or December).",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "A new Manual de preparacion de la prueba CCSE 2027 holds the contents and questions used in all tests from January 2027, replacing the 2026 manual.",
+     "affects": "Topic coverage and facts of the bank, which was written from the Manual 2026; the 2027 manual's differences (changed facts, offices, laws) should be checked against the questions.",
+     "source": "https://cervantes.org/es/examenes/ccse",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://cervantes.org/es/examenes/ccse"
+   ]
+  },
   "esdgt": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -3196,6 +3516,24 @@
    "checked": [
     "https://www.nhanow.com/certification/nha-certifications/certified-pharmacy-technician-(cpht)",
     "https://info.nhanow.com/hubfs/Test%20Plans/2023%20ExCPT%20Test%20Plan.pdf"
+   ]
+  },
+  "faacax": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "FAA ACS page returned 403; a search result on faa.gov (snippet) shows FAA-S-ACS-7B still current with no newer edition or 2027 date, and the testing matrix (rev 9/25/26) shows no change. Nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.faa.gov/training_testing/testing/acs/commercial_airplane_acs_7.pdf"
+   ]
+  },
+  "faaifr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "FAA ACS page returned 403; a search result on faa.gov (snippet) shows FAA-S-ACS-8C still current and the testing matrix (rev 9/25/26) lists IRA at 60 questions, 2.0 hours, passing 70, so nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.faa.gov/training_testing/testing/acs/instrument_rating_airplane_acs_8.pdf"
    ]
   },
   "faapvt": {
@@ -3467,6 +3805,16 @@
    "changes": [],
    "checked": [
     "https://www.service-public.gouv.fr/particuliers/vosdroits/F33694"
+   ]
+  },
+  "frm1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "GARP exam pages confirm May, August and November 2027 windows and say new 2027 study materials were released Dec 1 2026, but the 2027 Study Guide and Candidate Guide could not be read (404 at guessed URLs), so Part I topic weights, fees and format for 2027 are unknown.",
+   "changes": [],
+   "checked": [
+    "https://www.garp.org/frm/program-exams",
+    "https://www.garp.org/frm/exam-logistics"
    ]
   },
   "frmoto": {
@@ -4120,6 +4468,13 @@
     "https://jcnde.ada.org/-/media/project/ada-organization/ada/jcnde/files/inbde_candidate_guide.pdf"
    ]
   },
+  "inrrn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "RRB sites returned 503 for every page; a search snippet on the official domain showed only a corrigendum (18-08-2026) adding vacancies and CBT-1 schedule notices without dates or any format change.",
+   "changes": [],
+   "checked": []
+  },
   "inrto": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -4358,6 +4713,15 @@
    "checked": [
     "https://peoplecert.org/help-and-support/faq-itil",
     "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565"
+   ]
+  },
+  "itnautica": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the MIT nautical licence normativa page: newest items are 2026 decrees on D1 licence and ufficiale di navigazione, nothing on the category A 12-mile quiz, programme or format for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.mit.gov.it/temi/patenti-mezzi-abilitazioni/patenti-nautiche/normativa"
    ]
   },
   "itpatente": {
@@ -5086,6 +5450,95 @@
     "https://nationalhomeinspectorexam.org/frequently-asked-questions-2/"
    ]
   },
+  "nlbrom": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CBR exam page (50 questions, pass mark, 30/45 minutes unchanged, no format change announced) and the CBR 2027 tariff news: the theory exam fee rises on 1 January 2027.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "fee",
+     "what": "CBR raises the theory exam fee (A, B and AM) from EUR 50.50 to EUR 52.20.",
+     "affects": "Exam fee figure in copy and lib/examCosts.json",
+     "source": "https://www.cbr.nl/nl/over-het-cbr/over/laatste-nieuws/nieuws/tarieven-cbr-stijgen-volgend-jaar-gemiddeld-29-procent",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cbr.nl/nl/rijbewijs-halen/bromfiets/theorie-examen-bromfiets/hoe-gaat-het-theorie-examen-bromfiets",
+    "https://www.cbr.nl/nl/over-het-cbr/over/laatste-nieuws/nieuws/tarieven-cbr-stijgen-volgend-jaar-gemiddeld-29-procent"
+   ]
+  },
+  "nlmoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CBR exam page (50 questions, pass mark, 30/45 minutes unchanged, no format change announced) and the CBR 2027 tariff news: the theory exam fee rises on 1 January 2027.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "fee",
+     "what": "CBR raises the theory exam fee (A, B and AM) from EUR 50.50 to EUR 52.20.",
+     "affects": "Exam fee figure in copy and lib/examCosts.json",
+     "source": "https://www.cbr.nl/nl/over-het-cbr/over/laatste-nieuws/nieuws/tarieven-cbr-stijgen-volgend-jaar-gemiddeld-29-procent",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cbr.nl/nl/rijbewijs-halen/motor/theorie-examen-motor/hoe-gaat-het-theorie-examen-motor",
+    "https://www.cbr.nl/nl/over-het-cbr/over/laatste-nieuws/nieuws/tarieven-cbr-stijgen-volgend-jaar-gemiddeld-29-procent"
+   ]
+  },
+  "nltheorie": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CBR exam page (50 questions, pass mark, 30/45 minutes unchanged, no format change announced) and the CBR 2027 tariff news: the theory exam fee rises on 1 January 2027.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "fee",
+     "what": "CBR raises the theory exam fee (A, B and AM) from EUR 50.50 to EUR 52.20.",
+     "affects": "Exam fee figure in copy and lib/examCosts.json",
+     "source": "https://www.cbr.nl/nl/over-het-cbr/over/laatste-nieuws/nieuws/tarieven-cbr-stijgen-volgend-jaar-gemiddeld-29-procent",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cbr.nl/nl/rijbewijs-halen/auto/theorie-examen-auto/hoe-gaat-het-theorie-examen-auto",
+    "https://www.cbr.nl/nl/over-het-cbr/over/laatste-nieuws/nieuws/tarieven-cbr-stijgen-volgend-jaar-gemiddeld-29-procent"
+   ]
+  },
+  "nlvca": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "SSVV's exams page lists the current format (40 questions, 60 minutes, about 100 euro per exam) and notes a B-VCA modular ETT 3.1 from 1 Sept 2026 and annual small ETT updates, but announces no change for 2027; a search found no 2027 VCA exam change either.",
+   "changes": [],
+   "checked": [
+    "https://ssvv.nl/examens/"
+   ]
+  },
+  "nlwft": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CDFD's advice for exams from 1 April 2027 (consultation, final list due January 2027) adds Basis developments to the law-of-1-January content; the CDFD HTML pages were blocked, so the PDF was read via the domain's search result and a direct download. No format, pass mark or fee change found.",
+   "changes": [
+    {
+     "date": "2027-04-01",
+     "kind": "outline",
+     "what": "CDFD advises new or changed Basis developments from 1 April 2027: Wet meer zekerheid flexwerkers and rechtsvermoeden arbeidsovereenkomst op basis van uurtarief, foreign savings and deposit guarantee changes, iDEAL replaced by Wero, EDI-wallet, AI and automated advice rules (toetsterm 1f.40 new or changed), the EU distance financial services contracts directive (in force 19 June 2026) and debt assi",
+     "affects": "Basis knowledge questions on income and labour market, savings and deposit guarantee, payments, consumer credit, digital/AI advice, distance contracts and debt help; the bank follows the law of 1 January 2026 until then.",
+     "source": "https://cdfd.nl/wp-content/uploads/2026/10/Bijlage-1-Advies-over-geselecteerde-ontwikkelingen-PE-en-Bijzondere-examens-vanaf-1-april-2027.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://cdfd.nl/wp-content/uploads/2026/10/Bijlage-1-Advies-over-geselecteerde-ontwikkelingen-PE-en-Bijzondere-examens-vanaf-1-april-2027.pdf",
+    "https://cdfd.nl/initieel-examen-basis/"
+   ]
+  },
   "nmls": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -5103,6 +5556,16 @@
    ],
    "checked": [
     "https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/pubs/testingHbk/education/mlo_testing/mlo_test_guide/mlo_testing_hbk_intro.html"
+   ]
+  },
+  "nptept": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "FSBPT's NPTE content page and candidate handbook version 2026.12 still show 225 questions, 5 hours, a $485 exam fee and the January 2024 outline; the 2026.12 handbook announces nothing for 2027. A search on fsbpt.org only recalled a 2024 newsletter saying the fee is flat to end of 2027 and will be re-evaluated in 2027 (not a decided change).",
+   "changes": [],
+   "checked": [
+    "https://www.fsbpt.org/Free-Resources/NPTE-Development/NPTE-Content",
+    "https://www.fsbpt.org/Portals/0/documents/free-resources/NPTE_Candidate_Handbook.pdf"
    ]
   },
   "nptepta": {
@@ -5365,6 +5828,24 @@
     "https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-an-opportunity-class"
    ]
   },
+  "osha": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The OSHA Outreach Training Program page and a search on osha.gov show no change for 2027; the latest change is the Oct 2024 end of the trainer 90-day grace period. The 2024 procedures carry an OMB expiry of 5/31/2027 only (paperwork date, not a program change).",
+   "changes": [],
+   "checked": [
+    "https://www.osha.gov/training/outreach"
+   ]
+  },
+  "osha30": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The OSHA Outreach Training Program page (shared with OSHA 10) and a search on osha.gov show no change for 2027; the latest change is the Oct 2024 end of the trainer 90-day grace period. The 2024 procedures carry an OMB expiry of 5/31/2027 only (paperwork date, not a program change).",
+   "changes": [],
+   "checked": [
+    "https://www.osha.gov/training/outreach"
+   ]
+  },
   "osslt": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5390,6 +5871,16 @@
    "summary": "joinpakarmy.gov.pk returned HTTP 503 and one allowed search on the official domains returned only the homepage snippet with no 2027 notice; nothing official could be read.",
    "changes": [],
    "checked": []
+  },
+  "pals": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "AHA pages on heart.org returned 403 to direct reads; one search on the official domain (snippets only) showed the 2025-guidelines PALS course and a Feb 2026 instructor manual change notice, nothing announced for 2027. Not confirmed.",
+   "changes": [],
+   "checked": [
+    "https://cpr.heart.org/en/courses/pals-course-options",
+    "https://international.heart.org/en/courses/pals-provider-course"
+   ]
   },
   "pance": {
    "scannedAt": "2026-12-09",
@@ -5711,6 +6202,56 @@
    ],
    "checked": [
     "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900"
+   ]
+  },
+  "plaplik": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Ministry's 2027 communique (6-9 April 2027) concerns the professional advocate and legal adviser exams, not the entrance exam; no 2027 entrance exam date, statute list or format change is announced yet.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.pl/web/sprawiedliwosc/komunikat---planowany-termin-egzaminow-adwokackiego-i-radcowskiego-w-2027-roku",
+    "https://www.gov.pl/web/sprawiedliwosc/egzamin-wstepny-na-aplikacje-adwokacka-i-radcowska"
+   ]
+  },
+  "plbron": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Sejm ELI shows the 2023 exam regulation in force with no amendment or replacement; nothing announced for 2027. The police BIP page was not readable.",
+   "changes": [],
+   "checked": [
+    "https://api.sejm.gov.pl/eli/acts/DU/2023/1475",
+    "https://api.sejm.gov.pl/eli/acts/DU/2023/1475/text.html"
+   ]
+  },
+  "plcpc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Regulation Dz.U. 2026 poz. 1355 is in force from 3 Nov 2026 and matches what Tigertest states (30 questions, 45 minutes, 16 and 5 to pass); no further 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://api.sejm.gov.pl/eli/acts/DU/2026/1355",
+    "https://api.sejm.gov.pl/eli/acts/DU/2026/1355/text.pdf"
+   ]
+  },
+  "pllek": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "CEM page shows the format unchanged (200 questions, 4 hours, 56%) and the next session on 20 Feb 2027; no outline or format change announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.cem.edu.pl/english_info_lek.php"
+   ]
+  },
+  "plteoria": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the regulation and the ministry's reform page: the 32-question/74/68/25-minute format is unchanged; the reform (smaller public question bank, no manoeuvring area) is only a proposal with no official date, and the brief already says it is not in force. Press reports of a 1 Jan 2027 start were unofficial only.",
+   "changes": [],
+   "checked": [
+    "https://api.sejm.gov.pl/eli/acts/DU/2023/2659/text.html",
+    "https://www.gov.pl/web/infrastruktura/reformujemy-system-egzaminowania-kierowcow",
+    "https://www.gov.pl/web/infrastruktura/egzamin-na-prawo-jazdy"
    ]
   },
   "pmiacp": {
@@ -6801,6 +7342,26 @@
     "https://www.nasaa.org/exams/study-guides/series-65-exam-content-outline/"
    ]
   },
+  "series66": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NASAA says Series 66 questions affected by May 2026 model rule amendments on investment adviser advertising will be updated in early 2027 (exact date not announced). FINRA's page confirms the 60-day third-failure retake from Jan 4, 2027, which Tigertest already states; fee ($177) and format unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "NASAA will update exam questions affected by the May 2026 model rule amendments on investment adviser advertising (Rule 102(a)(4)-1, USA 2002 502(b), Rule 203(a)-2, Rule 411(c)-1), implemented in early 2027 with the exact date to be announced.",
+     "affects": "Adviser advertising, testimonials and related recordkeeping questions in the laws, regulations and ethics section; the bank currently avoids these topics.",
+     "source": "https://www.nasaa.org/exams/study-guides/series-66-exam-content-outline/",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nasaa.org/exams/study-guides/series-66-exam-content-outline/",
+    "https://www.finra.org/registration-exams-ce/qualification-exams/series66"
+   ]
+  },
   "series7": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -6977,6 +7538,16 @@
     "https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/vocational_licence/vocational_licence_application.html"
    ]
   },
+  "shrmcp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read SHRM's exam options and fees page and the CP page; they cover only the 2026 cycle (second window ends Feb 15, 2027) with unchanged format, and announce no 2027 BASK, handbook, fee or format change. One search found no 2027 handbook either.",
+   "changes": [],
+   "checked": [
+    "https://www.shrm.org/credentials/certification/exam-options-fees",
+    "https://www.shrm.org/credentials/certification/shrm-cp"
+   ]
+  },
   "shsat": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -7015,6 +7586,15 @@
    "checked": [
     "https://smartserve.ca/full-course",
     "https://www.agco.ca/en/alcohol/responsible-liquor-sale-service-and-delivery-training"
+   ]
+  },
+  "snowpro": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Snowflake's COF-C03 exam page (still $175, same format, no notice of retirement, new version or 2027 dates); one search on snowflake.com domains found no 2027 announcement. The study guide PDF is behind a form and was not read.",
+   "changes": [],
+   "checked": [
+    "https://learn.snowflake.com/en/certifications/snowpro-core-c03/"
    ]
   },
   "ssat": {
@@ -7363,6 +7943,26 @@
     "https://www.walbrook.ac.uk/hubfs/files/documents/pe/cemap-qualification-specification-march-2026.pdf"
    ]
   },
+  "ukdrone": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CAA Drone Code pages state that the transitional allowance to fly EU C-class marked drones as UK classes (C0 to C4 in A1, A2, A3) ends on 31 December 2027. Flyer ID test page announces no 2027 change to format, fee or rules; no Operator ID fee change found.",
+   "changes": [
+    {
+     "date": "2027-12-31",
+     "kind": "law",
+     "what": "The transitional period ends on 31 December 2027: C class marked drones can no longer be flown as their UK class equivalent, and the extra C1, C2, C3 and C4 allowances in A1, A2 and A3 end.",
+     "affects": "Class mark and drone category questions (C versus UK marks, which drones can fly in A1, A2, A3).",
+     "source": "https://www.caa.co.uk/drones/open-category/drone-code/getting-what-you-need-to-fly-legally/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.caa.co.uk/drones/getting-started-with-drones-and-model-aircraft/prepare-for-the-flyer-id-theory-test/",
+    "https://www.caa.co.uk/drones/open-category/drone-code/getting-what-you-need-to-fly-legally/"
+   ]
+  },
   "ukdsc1": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -7555,6 +8155,45 @@
     "https://www.gov.uk/government/news/sia-launches-major-review-of-security-licence-qualifications",
     "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
     "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training"
+   ]
+  },
+  "uksqe1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the SRA SQE update pages, the SQE1 change notice and the open consultation. FLK papers drop to 170 questions from January 2027, new mitigating circumstances policy from January 2027, a small fee rise is proposed for assessments booked after September 2027, and split sittings and unlimited resits are proposed for 2028.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Each FLK1 and FLK2 assessment is cut from 180 to 170 questions (340 across four sessions), with 2 hours 33 minutes per session kept.",
+     "affects": "Question count and time per question stated for SQE1; blueprint unchanged.",
+     "source": "https://sqe.sra.org.uk/news-item/2026/09/10/important-changes-to-sqe1-for-january-2027-onwards",
+     "confidence": "high",
+     "confirmed": false
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Updated SQE Mitigating Circumstances and Fit to Sit policies apply to assessments from January 2027.",
+     "affects": "Candidate notices on reporting illness or personal circumstances; no question content.",
+     "source": "https://www.sra.org.uk/news/sqe-update/sqe-update-november-2026/",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-09-01",
+     "kind": "fee",
+     "what": "FLK1 and FLK2 fees are proposed to rise by 1.47 pounds each (SQE2 by 1.49) for assessments booked after September 2027.",
+     "affects": "Any SQE1 fee figure shown.",
+     "source": "https://www.sra.org.uk/sqe-consultation",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://sqe.sra.org.uk/news-item/2026/09/10/important-changes-to-sqe1-for-january-2027-onwards",
+    "https://www.sra.org.uk/news/sqe-update/sqe-update-november-2026/",
+    "https://www.sra.org.uk/sqe-consultation"
    ]
   },
   "ukwater": {

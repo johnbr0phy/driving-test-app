@@ -1894,6 +1894,164 @@
     "https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-bewachungsgewerbe-5137130"
    ]
   },
+  "deaevo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "AEVO and BIBB Rahmenplan pages show no 2027 change (gesetze-im-internet 503 for PDF, TOC page shows no pending amendment). One search found, via a snippet on the official IHK Koeln page (page itself 403), that the exam moved to fully digital delivery and gained a new gap-text dropdown task type in February 2026; no nationwide fee or format change for 2027 found.",
+   "changes": [
+    {
+     "date": "2026-02-01",
+     "kind": "format",
+     "what": "IHK Koeln reports the AEVO exam now runs fully digitally and from February 2026 includes a new task type (Lückentext with dropdown selection) besides multiple choice.",
+     "affects": "Question types: Tigertest describes only multiple-choice tasks (some IHKs on tablet); a gap-text dropdown kind and fully digital delivery are not modelled.",
+     "source": "https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/ausbildungseignungspruefung-aevo--4992822",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gesetze-im-internet.de/ausbeignv_2009/",
+    "https://www.bibb.de/dokumente/pdf/HA135.pdf"
+   ]
+  },
+  "deheilpr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The BMG guidelines page (Stand 15 Dec 2025) states the 7 Dec 2017 guidelines are in force with no revision announced; the Landratsamt Muenchen Merkblatt (Stand July 2025, 60 MC questions, 120 min, 45 to pass) still matches Tigertest. A search found nothing about 2027 changes.",
+   "changes": [],
+   "checked": [
+    "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/h/heilpraktikeranwaerter-leitlinie",
+    "https://www.landkreis-erding.de/media/23374/merkblatt-heilpraktiker-stand-juli-2023.pdf"
+   ]
+  },
+  "delhipolice": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "ssc.gov.in is JavaScript-only (empty header only) so no official page could be read; one search found only prep/news sites (SSC CPO 2026 SI pattern revised, unrelated to the Constable exam; Constable 2026 notification not yet confirmed), which are not official sources.",
+   "changes": [],
+   "checked": [
+    "https://ssc.gov.in/"
+   ]
+  },
+  "demotorrad": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Same federal reform page as for the car theory test: catalogue to be reduced and scoring simplified, no effective date given (BMV pages 503); the page speaks of the driving licence reform generally and does not say whether motorcycle classes are covered, hence medium. Nothing else for 2027 found at TÜV|DEKRA arge tp 21 or FeV Anlage 7.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Reform 'Bezahlbarer Führerschein': the theory question catalogue is to be reduced and the error-point scoring simplified; start date not published on the page read (year 2027 only), and the page does not state if classes A, A1, A2 are covered.",
+     "affects": "Scoring and pass mark (2 to 5 error points, 110 points, max 10, two 5-point errors) and question mix of the motorcycle theory test if the shared catalogue and Anlage 7 rules apply.",
+     "source": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/kabinett-startet-reform-fahrschulausbildung-2431088",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/kabinett-startet-reform-fahrschulausbildung-2431088",
+    "https://fahrerlaubnis.tuev-dekra.de/en/"
+   ]
+  },
+  "detheorie": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The federal government's reform page (Bundestag passed part 1 on 5 Nov 2026, Bundesrat approved 20 Nov) says the theory question catalogue will be reduced and the scoring simplified; it gives no effective date (BMV pages returned 503; unofficial press names a 1 July 2027 target, so the date used is only a placeholder for 2027). The TÜV|DEKRA arge tp 21 page announces nothing else for 2027.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Reform 'Bezahlbarer Führerschein': the theory question catalogue is to be reduced and the complex error-point scoring simplified, with emphasis on traffic-safety questions; exact start date not published on the page read (year 2027 only).",
+     "affects": "Pass mark and scoring (2 to 5 error points, 110 points, max 10, two 5-point errors), catalogue size and question mix of the Klasse B theory test; Tigertest already says a reform is planned for 2027.",
+     "source": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/kabinett-startet-reform-fahrschulausbildung-2431088",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/kabinett-startet-reform-fahrschulausbildung-2431088",
+    "https://fahrerlaubnis.tuev-dekra.de/en/"
+   ]
+  },
+  "dispatcher": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read APCO's standards list and PST 8th edition page; the brief already states the 8th edition and ANS 3.103.3-2025. The only 2027 item is the PST 7th edition phase-out, which does not change what the practice test says.",
+   "changes": [
+    {
+     "date": "2027-10-01",
+     "kind": "notice",
+     "what": "APCO PST 7th edition is phased out: agency instructors may teach only the 8th edition from 1 October 2027, 7th edition Affidavits of Training are accepted only through 30 September 2027, and 7th edition holders must complete the update course by 26 September 2028.",
+     "affects": "Only the course-edition and certification notes; the brief already names PST1 8th edition so no question content changes.",
+     "source": "https://www.apcointl.org/training/courses/pst8/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.apcointl.org/standards/standards-to-download/",
+    "https://www.apcointl.org/training/courses/pst8/"
+   ]
+  },
+  "dkindfoed": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read danskogproever.dk (official test portal) pages: the 2027 test is 26 May 2027 (registration by 21 April) and the 2027 fee is not yet set; no format, pass mark or content change announced. One search found only an unofficial claim of a learning-material update in August 2026.",
+   "changes": [],
+   "checked": [
+    "https://danskogproever.dk/",
+    "https://danskogproever.dk/borger/indfoedsretsproeve-statsborgerskab/",
+    "https://danskogproever.dk/tilmeldingsfrister-og-proevedatoer/",
+    "https://siri.dk/nyheder/"
+   ]
+  },
+  "dkjagt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The official 2026 instruks PDF could not be read (unreadable encoded content) and a search found no official page announcing 2027 changes; nothing official was read about 2027.",
+   "changes": [],
+   "checked": [
+    "https://sgavmst.dk/media/ttndlsbs/instruks-for-jagtproeven-2026.pdf"
+   ]
+  },
+  "dkmedborger": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The official test portal danskogproever.dk lists the 2027 test on 26 May 2027 and says the 2027 fee is not yet set; it announces no format, pass mark or content change for 2027.",
+   "changes": [],
+   "checked": [
+    "https://danskogproever.dk/tilmeldingsfrister-og-proevedatoer/",
+    "https://danskogproever.dk/"
+   ]
+  },
+  "dkmoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Faerdselsstyrelsen's digital theory test page: no 2027 changes to format, languages or pass rule, only an expected further digitalisation of test sites. A search showed no official announcement of a 2027 motorcycle theory change.",
+   "changes": [],
+   "checked": [
+    "https://www.fstyr.dk/erhverv/koereskoler-og-koerelaerere/digitale-teoriproever"
+   ]
+  },
+  "dkteori": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Faerdselsstyrelsen driving licence guide and digital theory test page; they announce no 2027 change to format, errors, time, languages or validity (the 24-lesson rule and 25-question extension date from 2026).",
+   "changes": [],
+   "checked": [
+    "https://www.fstyr.dk/privat/koerekort/dit-foerste-koerekort/tag-koerekort-saadan-goer-du",
+    "https://www.fstyr.dk/erhverv/koereskoler-og-koerelaerere/digitale-teoriproever"
+   ]
+  },
+  "dktruck": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Faerdselsstyrelsen's digital theory test page (and the teaching plan 1.0 2026 in the brief); no 2027 change to category C/CE theory test, languages or key is announced.",
+   "changes": [],
+   "checked": [
+    "https://www.fstyr.dk/erhverv/koereskoler-og-koerelaerere/digitale-teoriproever"
+   ]
+  },
   "dmv-ak": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -2666,6 +2824,556 @@
     "https://www.dot.state.wy.us/home/driver_license_records/formsapplications/driver-manuals.html",
     "https://www.dot.state.wy.us/home/driver_license_records/driver-license/testing.html",
     "https://www.dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html"
+   ]
+  },
+  "ea1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the IRS enrolled agent FAQ (updated Oct 26 2026); it shows the current window ends Feb 28 2027 with no testing in March and April, and the exam is generally offered from May 1, but no 2027-28 outline, tax year, fee or format is published yet. The PSI bulletin PDF was unreadable via fetch; one search found nothing official on the next window.",
+   "changes": [
+    {
+     "date": "2027-03-01",
+     "kind": "notice",
+     "what": "The July 2026 to Feb 28 2027 testing window closes; no testing in March and April while the exam is updated, and the next window is generally offered from May 1 with updated tax law (year tested not yet published).",
+     "affects": "The stated tax year 2025 / law as amended through Dec 31 2025 on Part 1 will stop applying to exams taken from the next window; the bank's 2025 figures and law-date statements will need updating once the new bulletin is out.",
+     "source": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions"
+   ]
+  },
+  "ea2": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the IRS enrolled agent FAQ (updated Oct 26 2026); it shows the current window ends Feb 28 2027 with no testing in March and April, and the exam is generally offered from May 1, but no 2027-28 outline, tax year, fee or format is published yet. The PSI bulletin PDF was unreadable via fetch; one search found nothing official on the next window.",
+   "changes": [
+    {
+     "date": "2027-03-01",
+     "kind": "notice",
+     "what": "The July 2026 to Feb 28 2027 testing window closes; no testing in March and April while the exam is updated, and the next window is generally offered from May 1 with updated tax law (year tested not yet published).",
+     "affects": "The stated tax year 2025 / law as amended through Dec 31 2025 on Part 2 will stop applying to exams taken from the next window; the bank's 2025 figures and law-date statements will need updating once the new bulletin is out.",
+     "source": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions"
+   ]
+  },
+  "ea3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the IRS enrolled agent FAQ (updated Oct 26 2026); it shows the current window ends Feb 28 2027 with no testing in March and April, and the exam is generally offered from May 1, but no 2027-28 outline, tax year, fee or format is published yet. The PSI bulletin PDF was unreadable via fetch; one search found nothing official on the next window.",
+   "changes": [
+    {
+     "date": "2027-03-01",
+     "kind": "notice",
+     "what": "The July 2026 to Feb 28 2027 testing window closes; no testing in March and April while the exam is updated, and the next window is generally offered from May 1 with updated tax law (year tested not yet published).",
+     "affects": "The stated tax year 2025 / law as amended through Dec 31 2025 on Part 3 will stop applying to exams taken from the next window; the bank's 2025 figures and law-date statements will need updating once the new bulletin is out.",
+     "source": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions"
+   ]
+  },
+  "elevenplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Kent.gov.uk pages returned 403, so I used one search on the official domain (snippets from news.kent.gov.uk count as reading it). It says Kent County Council has appointed Quest Assessments to replace GL Assessment from the 2027 Kent Test, with no major content changes planned.",
+   "changes": [
+    {
+     "date": "2027-09-01",
+     "kind": "notice",
+     "what": "The Kent Test provider changes from GL Assessment to Quest Assessments for tests from 2027 (entry September 2028); KCC says no significant changes are planned, though question design and presentation may differ.",
+     "affects": "Source and format notes (GL-based, standardised score range 69 to 141) and mentions of GL familiarisation papers may no longer describe the Kent Test; question style may differ.",
+     "source": "https://news.kent.gov.uk/articles/new-provider-appointed-for-kent-test-as-current-contract-comes-to-an-end",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test"
+   ]
+  },
+  "emt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NREMT cognitive exam, certification process (fee $104, version 2026.3) and news pages; no 2027 test plan, fee or retake change announced. One search only confirmed the April 2025 test plan update, which Tigertest already states.",
+   "changes": [],
+   "checked": [
+    "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+    "https://www.nremt.org/Handbooks/EMT/Certification-Process",
+    "https://www.nremt.org/News"
+   ]
+  },
+  "epa608": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read EPA Section 608 certification page (updated 2026-11-16) and the refrigerant management regulatory updates page; nothing for 2027 on the exam or certification. A search turned up only a vague EPA FY2027 budget line about updating 608/609 program materials, with no dates or details.",
+   "changes": [],
+   "checked": [
+    "https://www.epa.gov/section608/section-608-technician-certification",
+    "https://www.epa.gov/section608/regulatory-updates-section-608-refrigerant-management-regulations"
+   ]
+  },
+  "epa609": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the EPA Section 609 program page (updated 2026-11-02); no change announced for 2027. A search found only a vague EPA FY2027 budget line about updating 608/609 materials, and no MACS format or pass mark change.",
+   "changes": [],
+   "checked": [
+    "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+   ]
+  },
+  "eqao9": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the EQAO Grade 9 math page: same format (54 questions, two sessions) and 2027 windows of Jan 12 to Feb 5 and Jun 8 to Jun 30. The framework is marked revised 09.10.26 but the PDF was unreadable and no change is described; the 20% weighting from 2026-2027 is already stated by Tigertest.",
+   "changes": [],
+   "checked": [
+    "https://eqao.com/the-assessments/grade-9-math"
+   ]
+  },
+  "escapcond": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the BOE consolidated RD 284/2021 and RD 487/2026 (in force 18 Sep 2026, already reflected in the brief; changes cover virtual classroom, exemptions, course admin, no exam format change). No 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2021-6624",
+    "https://www.boe.es/eli/es/rd/2026/06/17/487"
+   ]
+  },
+  "esdgt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the DGT exam requirements page (updated 09/07/2026); it announces no 2027 change. One search found only unofficial reports of risk-perception videos with no 2027 date.",
+   "changes": [],
+   "checked": [
+    "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/obtener-un-nuevo-permiso-de-conducir/requisitos-preparacion-y-presentacion-a-examen/"
+   ]
+  },
+  "esguardia": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the 2026 BOE call (BOE-A-2026-9982); a search showed no 2027 Cabos y Guardias call or syllabus change published yet (only unofficial forecasts).",
+   "changes": [],
+   "checked": [
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9982"
+   ]
+  },
+  "espolicia": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the 2026 Escala Basica call (BOE-A-2026-15055); the Interior page and search show no 2027 change to format or syllabus, and no 2027 call yet.",
+   "changes": [],
+   "checked": [
+    "https://www.boe.es/boe/dias/2026/07/10/pdfs/BOE-A-2026-15055.pdf"
+   ]
+  },
+  "esthetician": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NIC esthetics theory CIB (effective 1 Sep 2025, revised 1 Mar 2026, matches the brief) and the NIC exam types page; a search found no 2027 outline or fee change for the national exam.",
+   "changes": [],
+   "checked": [
+    "https://prov-testing.github.io/nic_cib/esthetics_national_theory_english.html",
+    "https://nictesting.org/nic-exam-types/"
+   ]
+  },
+  "esvigilante": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the 2026 BOE bases and searched the Interior ministry pages; no 2027 vigilante or escolta convocatoria, programme or format change is published yet (only a 2027 shooting-instructor call by the Guardia Civil, which is a different test). The Interior pages returned 403, so this rests on search snippets from the official domain.",
+   "changes": [],
+   "checked": [
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-813",
+    "https://www.interior.gob.es/opencms/en/servicios-al-ciudadano/empleo-publico/procesos-selectivos/vigilantes-de-seguridad-y-escoltas-privados/Convocatoria-2_2026-de-vigilantes-de-seguridad-y-escoltas-privados/"
+   ]
+  },
+  "excpt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NHA CPhT certification page, the 2023 ExCPT test plan and searched NHA pages; nothing announced for 2027 for ExCPT (the 2027 NHA test plan change is for the CPCT/A exam, a different credential).",
+   "changes": [],
+   "checked": [
+    "https://www.nhanow.com/certification/nha-certifications/certified-pharmacy-technician-(cpht)",
+    "https://info.nhanow.com/hubfs/Test%20Plans/2023%20ExCPT%20Test%20Plan.pdf"
+   ]
+  },
+  "faapvt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The FAA site blocked fetches (403); a search result snippet on faa.gov (November 2026 advisory) says the PAR test gets embedded images from Oct 26, 2026 and PSI moves to a new test platform on Jan 26, 2027, with FAA content and standards unchanged. No change to question count, time or pass mark was found.",
+   "changes": [
+    {
+     "date": "2026-10-26",
+     "kind": "format",
+     "what": "Private Pilot Airplane (PAR) knowledge test questions now carry embedded images instead of relying only on a separate figure supplement.",
+     "affects": "Kinds of question: figure-based questions (charts, performance tables) now appear with the image inside the question; the 'figure supplement' wording on the exam facts.",
+     "source": "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "notice",
+     "what": "The FAA testing vendor PSI launches a new knowledge test platform on 26 January 2027 (testing unavailable 23 to 25 January; existing appointments carry over); FAA exam content and standards unchanged.",
+     "affects": "Delivery and scheduling notice only; no topic or pass mark change.",
+     "source": "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.faa.gov/training_testing/testing/acs"
+   ]
+  },
+  "ffi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The NFPA 1010 page fetched had no edition or schedule content, and a search found nothing on NFPA 1010 revision timing or any 2027 change; firefighter certification is set by each state agency, none of which was checked.",
+   "changes": [],
+   "checked": [
+    "https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010"
+   ]
+  },
+  "fihunt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Riistakeskus hunter exam page and the 2026 instruction PDF; they announce no 2027 change (format, 60 questions, 8 wrong allowed, four languages, 20 euro fee unchanged). A parliament document on hunting law could not be fetched (host not allowed) and was not confirmed to touch the exam.",
+   "changes": [],
+   "checked": [
+    "https://riista.fi/tietoa-metsastyksesta/haluatko-metsastajaksi/metsastajatutkinto/",
+    "https://riista.fi/wp-content/uploads/2026/02/OHJE_metsastajatutkinto_2026.pdf"
+   ]
+  },
+  "fihygiene": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Ruokavirasto's hygiene passport page lists only past news (2024 passport name change, 2025 model questions); nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.ruokavirasto.fi/en/foodstuffs/hygiene-passport/"
+   ]
+  },
+  "fimoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Traficom's driving examination page and news on the Driving Licence Act reform announce that oral-test requirements and interpreter exemptions end 31 Dec 2026; the page mentions no change to question counts, time, fees, age or validity.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Under the Driving Licence Act reform (in force 29 May 2026), existing oral theory test requirements and interpreter exemptions end on 31 December 2026; from 1 January 2027 candidates take the normal theory test, and no new interpreter exemptions or remote interpreting are allowed.",
+     "affects": "The stated 60-minute oral test and interpreter arrangements no longer apply from 2027; the standard 30-minute test (and its 3-part format and pass marks) is unchanged.",
+     "source": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination",
+    "https://traficom.fi/en/news/driving-licence-act-brings-changes-all-driving-licence-applicants"
+   ]
+  },
+  "fitheory": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Traficom's driving examination page and news on the Driving Licence Act reform announce that oral-test requirements and interpreter exemptions end 31 Dec 2026; the page mentions no change to question counts, time, fees, age or validity.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Under the Driving Licence Act reform (in force 29 May 2026), existing oral theory test requirements and interpreter exemptions end on 31 December 2026; from 1 January 2027 candidates take the normal theory test, and no new interpreter exemptions or remote interpreting are allowed.",
+     "affects": "The stated 60-minute oral test and interpreter arrangements no longer apply from 2027; the standard 30-minute test (and its 3-part format and pass marks) is unchanged.",
+     "source": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination",
+    "https://traficom.fi/en/news/driving-licence-act-brings-changes-all-driving-licence-applicants"
+   ]
+  },
+  "fitruck": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Traficom's driving examination page and news on the Driving Licence Act reform announce that oral-test requirements and interpreter exemptions end 31 Dec 2026; the page mentions no change to question counts, time, fees, age or validity.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Under the Driving Licence Act reform (in force 29 May 2026), existing oral theory test requirements and interpreter exemptions end on 31 December 2026; from 1 January 2027 candidates take the normal theory test, and no new interpreter exemptions or remote interpreting are allowed.",
+     "affects": "The stated 60-minute oral test and interpreter arrangements no longer apply from 2027; the standard 30-minute test (and its 3-part format and pass marks) is unchanged.",
+     "source": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination",
+    "https://traficom.fi/en/news/driving-licence-act-brings-changes-all-driving-licence-applicants"
+   ]
+  },
+  "fladjuster": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Florida outlines PDF (121003, 11/2026) now has a 2027 edition effective 1 Jan 2027; its All Lines Adjuster section (100 scored plus 10 pretest, 2 hours, same domain percentages and topics) is identical to the 2026 edition.",
+   "changes": [],
+   "checked": [
+    "https://www.pearsonvue.com/us/en/fl/insurance.html",
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf"
+   ]
+  },
+  "foodhandler": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the FDA Food Code page and the FDA release notice: the 2026 Food Code was issued Sept 17, 2026, so material based on the 2022 Code is out of date. No change to card rules is announced by FDA (those are state and county).",
+   "changes": [
+    {
+     "date": "2026-09-17",
+     "kind": "outline",
+     "what": "FDA issued the 2026 Food Code, with written employee illness policies, allergen cross-contact clarifications, a double-gloving exception, an alternative retail cooling method and sanitizer temperature updates.",
+     "affects": "Food Code based topics: employee health, allergens and cross-contact, glove use, cooling, sanitizing",
+     "source": "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-2026-food-code",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+    "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-2026-food-code"
+   ]
+  },
+  "foodmgr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the FDA Food Code page and release notice, the ServSafe Manager page and the National Restaurant Association article on the 9th edition. Found the 2026 Food Code and the new ServSafe Manager 9th Edition content; no 2027 exam format or fee change was published.",
+   "changes": [
+    {
+     "date": "2026-04-01",
+     "kind": "outline",
+     "what": "ServSafe Manager 9th Edition adds a chapter on food safety management systems, active managerial control and food safety culture, uses the term hand antiseptics, and covers the Employees FIRST tool and inspections.",
+     "affects": "Topics on active managerial control, food safety culture, intentional contamination, sanitizing vs disinfecting, plan review",
+     "source": "https://restaurant.org/education-and-resources/resource-library/inside-the-new-servsafe-manager/",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2026-09-17",
+     "kind": "outline",
+     "what": "FDA issued the 2026 Food Code (written employee illness policies, allergen cross-contact, double-gloving exception, alternative cooling method, sanitizer temperatures).",
+     "affects": "Food Code based topics: employee illness, allergens, gloves, cooling, sanitizing",
+     "source": "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-2026-food-code",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+    "https://www.fda.gov/food/hfp-constituent-updates/fda-releases-2026-food-code",
+    "https://www.servsafe.com/ServSafe-Manager",
+    "https://restaurant.org/education-and-resources/resource-library/inside-the-new-servsafe-manager/"
+   ]
+  },
+  "forklift": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the OSHA powered industrial trucks page: it restates 1910.178 training and evaluation and the under-18 rule (29 CFR 570) with no pending change announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.osha.gov/powered-industrial-trucks"
+   ]
+  },
+  "fortigate": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read Fortinet's FortiOS Administrator exam page: the 7.6 exam is available only until Feb 28, 2027 and the FortiOS 8.0 Administrator exam is now available with a new outline.",
+   "changes": [
+    {
+     "date": "2026-12-09",
+     "kind": "outline",
+     "what": "NSE 4 FortiOS 8.0 Administrator exam is Available: 100 minutes, 50-60 questions, English only, FortiOS 8.0.0, deployment 25-35%, adds FortiAI and GenAI on the CLI, DLP for GenAI chatbots, FortiSASE ZTNA, TLS 1.3 VPN negotiation and quantum-safe IPsec.",
+     "affects": "Questions count, languages, topic weights, new 8.0 topics",
+     "source": "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-02-28",
+     "kind": "sunset",
+     "what": "The NSE 4 FortiOS 7.6 Administrator exam is available until February 28, 2027 and is then retired.",
+     "affects": "Whole test: the exam this bank targets (FortiOS 7.6) is replaced by the FortiOS 8.0 exam",
+     "source": "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam",
+    "https://www.fortinet.com/nse-training-update"
+   ]
+  },
+  "fortinse": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Fortinet's NSE program update page and the NSE 1 page: the July 15, 2026 change is already what Tigertest states, and nothing is announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.fortinet.com/nse-training-update",
+    "https://training.fortinet.com/local/staticpage/view.php?page=nse_1"
+   ]
+  },
+  "fpc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the PayrollOrg FPC outline page (only the Sept 5 2026 KSA update, already reflected) and a search snippet on payroll.org giving the law-year rollover; no fee or handbook change for 2027 announced.",
+   "changes": [
+    {
+     "date": "2027-09-04",
+     "kind": "law",
+     "what": "FPC exams from September 4, 2027 test federal law in effect January 1, 2027 instead of January 1, 2026.",
+     "affects": "Federal law facts (tax rates, wage bases, limits) and the 'Law tested' statement.",
+     "source": "https://payroll.org/certification/fundamental-payroll-certification-(fpc)/fpc-exam-outline",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://payroll.org/certification/fundamental-payroll-certification-(fpc)/fpc-exam-outline"
+   ]
+  },
+  "frcivique": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Ministry of the Interior formation civique general information page: format (40 QCM, 45 min, 32/40) is unchanged and no 2027 change is announced; search found no new arrete.",
+   "changes": [],
+   "checked": [
+    "https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/"
+   ]
+  },
+  "frcode": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read service-public F33694: 40 questions, 35 to pass, 30 EUR fee, age 15/16, 5-year validity, no 2027 change mentioned; a search only showed unofficial notes on 2026 anti-fraud rules and an EU licence reform not before 2029.",
+   "changes": [],
+   "checked": [
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F33694"
+   ]
+  },
+  "frvtc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CMA Ile-de-France page (updated 24 Nov 2026) announces higher exam fees from 1 Jan 2027 and no syllabus or format change; Legifrance decree page returned 403, so the experience-route removal (already in force since Aug 2026) was not re-read.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "fee",
+     "what": "CMA Ile-de-France raises the full taxi/VTC/VMDTR exam fee from 241 EUR to 246 EUR (professional mobility 168 to 171, admission only 118 to 120).",
+     "affects": "Any exam fee stated for the VTC exam (regional CMA fee, Ile-de-France).",
+     "source": "https://www.cma-idf.fr/outils/examen-t3p-taxi-vtc-vmdtr",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cma-idf.fr/outils/examen-t3p-taxi-vtc-vmdtr"
+   ]
+  },
+  "fsmaths": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the DfE Functional Skills maths subject content page (last updated Nov 2024, no 2027 change); a search found no announced 2027 change to content or assessment.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/government/publications/functional-skills-subject-content-mathematics"
+   ]
+  },
+  "gcdl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the official certification page and exam guide: fee 99 USD, 90 minutes, 50-60 questions, guide launched Aug 12 2026 all match Tigertest; nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://cloud.google.com/learn/certification/cloud-digital-leader",
+    "https://services.google.com/fh/files/misc/cloud_digital_leader_exam_guide_english.pdf"
+   ]
+  },
+  "gcppca": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the official certification page and exam guide: 200 USD, 2 hours, 50-60 questions, 2 case studies, English/Japanese all match; nothing announced for 2027. A separate renewal exam (25 questions, 1 hour, 100 USD) exists but Tigertest does not model it.",
+   "changes": [],
+   "checked": [
+    "https://cloud.google.com/learn/certification/cloud-architect",
+    "https://services.google.com/fh/files/misc/professional_cloud_architect_exam_guide_english.pdf"
+   ]
+  },
+  "gcsecs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "DfE subject content (updated Mar 2025) and AQA 8525 pages show June 2027 as the first exams of the current spec with the same paper times (2 h, 1 h 45); the government plans to replace the computing GCSE later but gives no 2027 date.",
+   "changes": [],
+   "checked": [
+    "https://www.gov.uk/government/publications/gcse-computer-science/gcse-subject-content-for-computer-science",
+    "https://www.aqa.org.uk/subjects/computer-science/gcse/computer-science-8525/key-dates",
+    "https://www.aqa.org.uk/subjects/computer-science/gcse/computer-science-8525",
+    "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed"
+   ]
+  },
+  "gcsehigher": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "DfE content (2013) unchanged; AQA states question-paper changes for accessibility from summer 2027. The reformed GCSE (first teaching Sept 2029, first exams 2031, proposed) and the govt plan to cut exam time about 10% have no 2027 date.",
+   "changes": [
+    {
+     "date": "2027-06-01",
+     "kind": "format",
+     "what": "AQA will introduce changes to its GCSE maths question papers designed to make assessments more accessible, from summer 2027; details not published on the page.",
+     "affects": "Question wording and layout style on practice papers; no change to content, marks, timing or grade structure stated.",
+     "source": "https://www.aqa.org.uk/assessment-reform-hub/maths-assessment-reform",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives",
+    "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300",
+    "https://www.aqa.org.uk/assessment-reform-hub/maths-assessment-reform",
+    "https://www.aqa.org.uk/assessment-reform-hub/maths-assessment-reform/maths-consultation",
+    "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed"
+   ]
+  },
+  "gcsemaths": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "DfE content (2013) unchanged; AQA states question-paper changes for accessibility from summer 2027. The reformed GCSE (first teaching Sept 2029, first exams 2031, proposed) and the govt plan to cut exam time about 10% have no 2027 date.",
+   "changes": [
+    {
+     "date": "2027-06-01",
+     "kind": "format",
+     "what": "AQA will introduce changes to its GCSE maths question papers designed to make assessments more accessible, from summer 2027; details not published on the page.",
+     "affects": "Question wording and layout style on practice papers; no change to content, marks, timing or grade structure stated.",
+     "source": "https://www.aqa.org.uk/assessment-reform-hub/maths-assessment-reform",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives",
+    "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300",
+    "https://www.aqa.org.uk/assessment-reform-hub/maths-assessment-reform",
+    "https://www.aqa.org.uk/assessment-reform-hub/maths-assessment-reform/maths-consultation",
+    "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed"
    ]
   },
   "ita2": {

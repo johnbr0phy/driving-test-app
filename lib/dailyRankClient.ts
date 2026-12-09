@@ -8,7 +8,7 @@
 // queued; a right one bumps today's count at once, so the header chip moves
 // with every answer. "Top X%" is worked out here from the percentile cutoffs
 // the server last sent; the "N more" line comes from the server after each
-// flush (a few seconds later). The day is Tiger Time's: it resets at
+// flush (up to a minute later). The day is Tiger Time's: it resets at
 // midnight Eastern time for everyone, wherever they are.
 
 import { useSyncExternalStore } from "react";
@@ -18,7 +18,11 @@ import { isTestBrowser, isInternalBrowser } from "@/lib/internal";
 import { tigerDay, topPercentFromCutoffs, type RankNext, type RankStatus } from "@/lib/dailyRank";
 
 const KEY = "tigertest-daily-rank";
-const FLUSH_MS = 4_000;
+// Queued answers are sent about once a minute, and when the page is hidden
+// or left. Every send is a billed CDN request (Vercel Flat Rate CDN, 10M a
+// month): at 4 seconds this was most of a request per answer (Dec 2026).
+// Results cards and sign-out flush first, so they never wait for the timer.
+const FLUSH_MS = 60_000;
 /** Status older than this is fetched again when a rank surface mounts. */
 const STALE_MS = 5 * 60_000;
 /** Questions remembered locally per day, matching the server's cap. */

@@ -150,9 +150,12 @@ function notePaywallDay(state: "guest" | "signedIn"): { newBrowserToday?: true; 
 // Feeds the persistent analytics/questions aggregate (total + per-day counts,
 // plus the same split per exam) behind the admin "Questions Answered" chart
 // and "Questions by exam" table. Counts are batched locally and flushed after
-// a short delay (or when the tab is hidden) so answering a question never
+// about a minute (or when the tab is hidden) so answering a question never
 // costs a network round-trip of its own.
 
+// About once a minute, plus when the tab is hidden: each send is a billed CDN
+// request (Dec 2026, see lib/dailyRankClient.ts).
+const ANSWER_FLUSH_MS = 60_000;
 const pendingByExam: Record<string, number> = {};
 let answerFlushTimer: ReturnType<typeof setTimeout> | null = null;
 
@@ -184,7 +187,7 @@ export function trackQuestionsAnswered(count = 1, examKey: ExamAnalyticsKey | st
   trackEnrollment(examKey);
   pendingByExam[examKey] = (pendingByExam[examKey] || 0) + count;
   if (!answerFlushTimer) {
-    answerFlushTimer = setTimeout(() => void flushAnsweredQuestions(), 10_000);
+    answerFlushTimer = setTimeout(() => void flushAnsweredQuestions(), ANSWER_FLUSH_MS);
   }
 }
 

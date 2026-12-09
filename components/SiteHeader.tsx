@@ -192,7 +192,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
     }
     if (show) {
       signIn = (
-        <Link href={href} className={`${pill} ml-1 bg-gray-900 text-white hover:bg-gray-700 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-200`}>
+        <Link href={href} prefetch={false} className={`${pill} ml-1 bg-gray-900 text-white hover:bg-gray-700 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-200`}>
           {label}
         </Link>
       );

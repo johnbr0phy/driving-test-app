@@ -1211,6 +1211,689 @@
     "https://www.anthropic.com/news/claude-partner-network"
    ]
   },
+  "ccma": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NHA CCMA exam page 404ed and the candidate handbook PDF was unreadable, but NHA's product-changes page (knowledge.nhanow.com) lists no CCMA test plan or format change for 2027. Its only CCMA item is a provisional certification extension from 12 to 18 months from Oct 1 2026, not an exam change.",
+   "changes": [],
+   "checked": [
+    "https://knowledge.nhanow.com/product-changes",
+    "https://www.nhanow.com/docs/default-source/test-plans/candidate_handbook.pdf"
+   ]
+  },
+  "ccna": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Cisco's blog confirms CCNA 200-301 v1.1 testing ends Feb 2 2027 and v2.0 (five domains) goes live Feb 3 2027; the Cisco exam page still lists the $300 fee and shows no other change.",
+   "changes": [
+    {
+     "date": "2027-02-03",
+     "kind": "outline",
+     "what": "CCNA 200-301 exam topics v2.0 replace v1.1, with a refreshed blueprint (more security, AI, troubleshooting and hands-on evaluation); v1.1 testing ends Feb 2 2027.",
+     "affects": "Domain names and weights (v1.1 six domains to v2.0 five domains), topics such as OSPFv3, AI and agentic AI in operations, and removal of v1.1-only topics like QoS, NTP, Terraform, GLBP; the practice bank follows v1.1.",
+     "source": "https://blogs.cisco.com/learning/stay-on-track-get-certified-before-the-ccna-refresh",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+    "https://blogs.cisco.com/learning/stay-on-track-get-certified-before-the-ccna-refresh"
+   ]
+  },
+  "ccnpencor": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Cisco's ENCOR exam page shows no retirement, new version or format change (fee listed $400); a search found no v1.3 or 2027 revision, and v1.2 has been in force since Mar 19 2026, which matches what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://www.cisco.com/site/us/en/learn/training-certifications/exams/encor.html"
+   ]
+  },
+  "ccrn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "AACN's notice (Nov 20 2026) and FAQ say all CCRN testing is suspended after a potential exam content exposure, with resumption possibly near the end of Q1 2027, and live remote proctoring suspended indefinitely so testing returns at test centers only. Adult test plan is unchanged.",
+   "changes": [
+    {
+     "date": "2026-11-20",
+     "kind": "notice",
+     "what": "AACN has suspended all exam administration, including CCRN Adult, until further notice; resumption may come toward the end of Q1 2027 (an estimate), with a 150-day testing window extension for windows expiring Nov 1 2026 to Mar 31 2027.",
+     "affects": "Where and when candidates can sit the exam; landing and brief statements about availability and testing windows.",
+     "source": "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2026-11-20",
+     "kind": "format",
+     "what": "Live remote proctoring is suspended indefinitely; when testing resumes it will be offered only at test centers (PSI).",
+     "affects": "The 'PSI testing centers or live remote proctoring' delivery statement.",
+     "source": "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.aacn.org/certification/get-certified/ccrn-adult",
+    "https://www.aacn.org/newsroom/2026-aacn-certification-testing-temporarily-suspended",
+    "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026"
+   ]
+  },
+  "ccs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AHIMA's CCS page shows 107 questions, 4 hours, and 2026 code books required for exams on or after May 1 2026, with no 2027 outline, format, fee or code book announcement; the outline PDF was unreadable and one search found nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://ahima.org/certification/ccs/",
+    "https://www.ahima.org/media/ecklaulp/css-exam-content-outline-1-1.pdf"
+   ]
+  },
+  "cct": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read CCI's CCT page (fee $175, 130 questions, 2 hours, Dec 2022 handbook, JTA every 5 years) and found no 2027 change; one search found no official CCI announcement of a new outline.",
+   "changes": [],
+   "checked": [
+    "https://cci-online.org/credentials/certified-cardiographic-technician/"
+   ]
+  },
+  "cdcfib": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "cdcfib.gov.ng shows only a maintenance page, so no official page could be read. A search found only news reports that the 2024/2025 exercise is in its final stage (portal Oct 28 to Nov 14, 2026) and that the Ministry of Interior disowned a fake notice of postponement past the 2027 elections; nothing official on a 2027 CBT change.",
+   "changes": [],
+   "checked": [
+    "https://cdcfib.gov.ng"
+   ]
+  },
+  "cdl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "FMCSA pages returned 403 and the Federal Register PDF was unreadable. A search snippet on official domains shows a 2026 non-domiciled CDL final rule and English-only testing pushed by DOT, but no readable official page giving a 2027 date or knowledge-test change.",
+   "changes": [],
+   "checked": []
+  },
+  "cdlx": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "FMCSA pages returned 403 and the Federal Register PDF was unreadable, so no official page on endorsement tests could be read; no 2027 change found.",
+   "changes": [],
+   "checked": []
+  },
+  "cdm": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read CBDM news and exam FAQ pages: 160 items, 140 scored, 180 minutes, PSI, no new outline or format change announced for 2027; only a June 2026 CE audit extension fee, which is not an exam change.",
+   "changes": [],
+   "checked": [
+    "https://www.cbdmonline.org/about-cbdm/cbdm-news",
+    "https://www.cbdmonline.org/exam-prep/credentialing-exam-faq"
+   ]
+  },
+  "ceh": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CEH certification page and EC-Council's CEH announcement-update page. A Blueprint v6 exam launches 1 Feb 2027 and the v5 exam retires 2 Nov 2027. The page itself showed a 'Security Validation Failed' notice, and the announcements page did not repeat the dates.",
+   "changes": [
+    {
+     "date": "2027-02-01",
+     "kind": "outline",
+     "what": "EC-Council releases a new CEH exam based on Blueprint v6 (updated job task analysis); Blueprint v5 exam is retired 2 November 2027 (last day 1 November 2027), after which all exams use the new version.",
+     "affects": "Domain weights and topics in the CEH blueprint (v5.0 nine domains) and the stated blueprint version; Blueprint v6 text expected on or before 1 Feb 2027.",
+     "source": "https://cert.eccouncil.org/ceh-announcement-update.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://cert.eccouncil.org/certified-ethical-hacker.html",
+    "https://cert.eccouncil.org/ceh-announcement-update.html",
+    "https://cert.eccouncil.org/announcements.html"
+   ]
+  },
+  "cehrs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NHA CEHRS page and candidate handbook page; no 2027 change announced (latest exam update noted is 2020).",
+   "changes": [],
+   "checked": [
+    "https://www.nhanow.com/certifications/electronic-health-records-specialist",
+    "https://knowledge.nhanow.com/nha-candidate-handbook"
+   ]
+  },
+  "cemap": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Walbrook FSRE page and CeMAP improvements page; latest dates are 2025 to July 2026, nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.walbrook.ac.uk/libf/professional-qualifications/financial-and-mortgage-advice/financial-services-regulation-and-ethics-fsre/",
+    "https://www.walbrook.ac.uk/libf/professional-qualifications/your-professional-studies/improvements-cemap-from-30-september-2025"
+   ]
+  },
+  "cen": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the BCEN CEN page; fees (285 member, 380 non-member) match what Tigertest states and no 2027 change is announced.",
+   "changes": [],
+   "checked": [
+    "https://bcen.org/cen/"
+   ]
+  },
+  "cet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NHA EKG technician page (2 hours, test plan linked) and candidate handbook page; no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.nhanow.com/certifications/ekg-technician",
+    "https://knowledge.nhanow.com/nha-candidate-handbook"
+   ]
+  },
+  "cfal1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "CFA Institute's Level I page shows the 2026 vs 2027 topic weights, which match what Tigertest already states; no format, fee or other change for 2027 found.",
+   "changes": [],
+   "checked": [
+    "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam"
+   ]
+  },
+  "chtheory": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Aargau basic theory test page: 50 questions, 15 error points, 45 minutes, matches the brief; no 2027 change or fee stated.",
+   "changes": [],
+   "checked": [
+    "https://www.ag.ch/de/verwaltung/dvi/strassenverkehr/fuehrerpruefung/theoriepruefung/basis-theoriepruefung"
+   ]
+  },
+  "cisa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ISACA's CISA content outline page shows the current 150-question, five-domain outline and announces no new outline or exam change for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+   ]
+  },
+  "cissp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ISC2's outline page announces a new CISSP exam outline effective April 15, 2027; an ISC2 insights article (read via search snippet) gives revised domain weights.",
+   "changes": [
+    {
+     "date": "2027-04-15",
+     "kind": "outline",
+     "what": "The CISSP exam moves to a new outline with revised domain weights (Security Governance and Risk Management 13.6%, Asset Security 12%, Architecture and Engineering 12.8%, Network Security 12.8%, IAM 13.6%, Assessment and Testing 11.2%, Security Operations 12.8%, Software Development Security 11.2%) and added content such as AI-related topics.",
+     "affects": "Domain weights and names, the stated April 15, 2024 outline, and topics such as AI security and memory-safe languages.",
+     "source": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+    "https://www.isc2.org/Insights/2026/11/cissp-exam-outline-update"
+   ]
+  },
+  "civics": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "USCIS study page confirms the 2025 test (128 questions, 20 asked, 12 to pass, N-400 filed on or after Oct 20, 2025) as Tigertest states; no 2027 change listed.",
+   "changes": [],
+   "checked": [
+    "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
+   ]
+  },
+  "cma": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the AAMA certification page: it announces a revised CMA (AAMA) content outline, based on the 2025 Occupational Analysis, for exams on or after July 2027. Format, 405 passing score and eligibility are unchanged; no fee amount is published there.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "outline",
+     "what": "The Certifying Board published an updated CMA (AAMA) content outline, based on the 2025 Occupational Analysis, to be used for exams taken on or after July 2027; the previous outline applies before that.",
+     "affects": "Domain weights and topic list (Clinical 106, General 38, Administrative 36 and the A to H categories) may change; Tigertest's bank is built on the Rev 1/26 outline.",
+     "source": "https://www.aama-ntl.org/certification",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.aama-ntl.org/certification"
+   ]
+  },
+  "cmaa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NHA CMAA page and a search limited to nhanow.com show the 2021 test plan still as the current plan, with no 2027 CMAA test plan, format, fee or eligibility change announced; the test plan PDF itself was unreadable.",
+   "changes": [],
+   "checked": [
+    "https://www.nhanow.com/certifications/medical-administrative-assistant"
+   ]
+  },
+  "cna": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NCSBN pages did not load (404 on the NNAAP page); a search snippet shows the 2024 NNAAP content outline (70 items, 10 pretest) still current and no national 2027 change. A Massachusetts official page says its revised state nurse aide exam is expected in early 2027 (read via search snippet).",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "Massachusetts says its new CNA curriculum framework aligns with planned revisions to the state nurse aide credentialing exam, with revised exams expected in early 2027.",
+     "affects": "State-specific content only; the national NNAAP outline and 70-question format are not shown changing.",
+     "source": "https://www.mass.gov/news/new-certified-nurse-aide-cna-curriculum-framework",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.mass.gov/news/new-certified-nurse-aide-cna-curriculum-framework"
+   ]
+  },
+  "cobit": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The ISACA COBIT Foundation page confirms COBIT 2019 Foundation is replaced by COBIT 7 Foundation on 19 November 2026 and the old exam can be bought until 30 June 2027; format (75 questions, 2 hours, 65%) and a US$175 fee are listed.",
+   "changes": [
+    {
+     "date": "2027-06-30",
+     "kind": "sunset",
+     "what": "Last day to buy the COBIT 2019 Foundation exam or exam prep; it is replaced by the COBIT 7 Foundation certificate (effective 19 November 2026).",
+     "affects": "The whole practice test: it models COBIT 2019 domains and weights, while COBIT 7 has different domain weights and content.",
+     "source": "https://www.isaca.org/credentialing/cobit/cobit-foundation",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.isaca.org/credentialing/cobit/cobit-foundation"
+   ]
+  },
+  "coc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AAPC's Taking the COC exam and COC certification pages describe the current format (100 questions, 4 hours, 70%, $425 fee) and mention no 2027 outline, format or fee change.",
+   "changes": [],
+   "checked": [
+    "https://www.aapc.com/certifications/coc/taking-the-coc-exam",
+    "https://www.aapc.com/certifications/coc"
+   ]
+  },
+  "cogat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Riverside Insights CogAT page and overview; one search on riversideinsights.com found no Form 9, format or fee change announced for 2027 (2024-25 post-pandemic norms already released).",
+   "changes": [],
+   "checked": [
+    "https://riversideinsights.com/cogat",
+    "https://riversideinsights.com/hubfs/CogAT/CogAT%20Overview%20Brochure.pdf"
+   ]
+  },
+  "contractorlaw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The Georgia PSI bulletin was unreadable and nascla.org was blocked; a search limited to nascla.org and psiexams.com snippets showed only a Oct 2026 cover refresh of the same NASCLA Guide edition and state-specific edition deadlines (e.g. South Carolina commercial, July 2027) outside Tigertest's stated states.",
+   "changes": [],
+   "checked": [
+    "https://test-takers.psiexams.com/api/content/bulletin/972",
+    "https://store.nascla.org/"
+   ]
+  },
+  "cosmetology": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NIC's homepage and exam resources pages and searched nictesting.org: the 2022 cosmetology outline is still current and no 2027 outline, format or fee change is announced (only a minor March 2026 note on blood exposure procedures).",
+   "changes": [],
+   "checked": [
+    "https://nictesting.org/",
+    "https://nictesting.org/exam-resources/"
+   ]
+  },
+  "cpaaud": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "AICPA's Summary of Changes to the Blueprints effective 1 Jan 2027 (approved 16 Sep 2026) revises several AUD Area III representative tasks; format, timing and weights unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "2027 Blueprints reword AUD Area III tasks: reliability of data (examples now include technology and AI-generated analyses), sufficient appropriate evidence (AI-generated sources), sampling (methods separated from planned procedures) and investments in securities (audit considerations of fair value).",
+     "affects": "Blueprint year stated as 2026; AUD questions on data reliability, evidence sources, sampling and fair value of securities audit considerations.",
+     "source": "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf"
+   ]
+  },
+  "cpabar": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "AICPA's 2027 Blueprint summary changes one BAR Area III task; Tigertest already mentions the 2027 rewording but still states the 2026 blueprint.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "2027 Blueprints revise the BAR Area III task on general and proprietary long-term liabilities to include other post-employment benefit plans whether or not administered through a trust fund; no change to scope, format or weights.",
+     "affects": "Blueprint year; BAR questions on governmental long-term liabilities and OPEB.",
+     "source": "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf"
+   ]
+  },
+  "cpafar": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the AICPA summary of 2027 blueprint revisions and the 2027 blueprint; FAR gets one minor reference addition, format (4 hours, 50 MCQ, 7 TBS) unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "Blueprint adds the NCGA Statements and Interpretations to the State and Local Government references in the FAR section introduction; AICPA says scope is not significantly changed.",
+     "affects": "Minor: state and local government reference list only; no topic, weighting or format change.",
+     "source": "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf"
+   ]
+  },
+  "cpaisc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the AICPA 2027 summary of revisions and 2027 blueprint; ISC narrows blockchain coverage, format unchanged (4 hours, 82 MCQ, 6 TBS).",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "ISC removes the COSO 'Blockchain and Internal Control' reference and one representative task, and narrows another, so fewer blockchain concepts are eligible for testing.",
+     "affects": "Blockchain and COSO-blockchain risk questions in Area I (enterprise and accounting information systems).",
+     "source": "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf"
+   ]
+  },
+  "cpareg": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the AICPA 2027 summary of revisions and 2027 blueprint; REG clarifies digital assets in capital gains, format unchanged (4 hours, 72 MCQ, 8 TBS).",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "REG Area IV representative task now explicitly covers capital gains on sales of investments including digital assets and virtual currencies, classified as long- or short-term; AICPA says scope is not significantly changed.",
+     "affects": "Individual taxation questions on capital gains and gross income from digital assets or virtual currency.",
+     "source": "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf"
+   ]
+  },
+  "cpatcp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AICPA's 2027 summary of revisions states no revisions to TCP; 2027 blueprint keeps 4 hours, 68 MCQ, 7 TBS. The H.R. 1 testing notice makes its provisions eligible from July 1, 2026, already in effect.",
+   "changes": [],
+   "checked": [
+    "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf",
+    "https://assets.ctfassets.net/rb9cdnjh59cm/7E8iJ3Bqw2n90Ckm3RJokr/be209fa92afc4b6abaed980c3186757f/Testing_of_H.R._1_on_the_CPA_Exam.pdf"
+   ]
+  },
+  "cpb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AAPC's CPB exam page (135 MCQ, 4 hours, 70%, domains, remote proctoring) and certification page announce no 2027 change; one search on aapc.com found no 2027 CPB notice.",
+   "changes": [],
+   "checked": [
+    "https://www.aapc.com/certifications/cpb/taking-the-cpb-exam",
+    "https://www.aapc.com/certifications/cpb"
+   ]
+  },
+  "cpc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read AAPC's Taking the CPC Exam page (100 questions, 4 hours, 70%, $425/$499, open code books); it announces nothing for 2027 and matches what Tigertest states. No search used.",
+   "changes": [],
+   "checked": [
+    "https://www.aapc.com/certifications/cpc/taking-the-cpc-exam"
+   ]
+  },
+  "cpcta": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NHA's media center page confirms the new CPCT/A exam on the 2025 test plan launches January 13, 2027 with minimal topic impact; the certification page itself still shows the 2018 plan. Tigertest already states this change.",
+   "changes": [
+    {
+     "date": "2027-01-13",
+     "kind": "outline",
+     "what": "New CPCT/A exam based on the 2025 job analysis test plan launches; candidates who fail in the 30 days before launch must retest on the new exam.",
+     "affects": "Domain weights (Patient Care 43, Compliance 19, Infection Control 16, Phlebotomy 12, EKG 10) and retake rule; already stated on the landing.",
+     "source": "https://info.nhanow.com/mediacenter/coming-soon-new-cpcta-certification-exam-study-materials",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://info.nhanow.com/mediacenter/coming-soon-new-cpcta-certification-exam-study-materials",
+    "https://www.nhanow.com/certifications/patient-care-technician"
+   ]
+  },
+  "cpr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "AHA's own pages (read via official-domain search snippets, cpr.heart.org blocked with 403) show the 2025 AHA Guidelines launched Oct 22, 2025 and new BLS/Heartsaver materials became mandatory March 1, 2026, while Tigertest cites only generic guidelines.",
+   "changes": [
+    {
+     "date": "2026-03-01",
+     "kind": "outline",
+     "what": "AHA requires the 2025 Guidelines-based BLS and Heartsaver course materials and exams in all US courses; Heartsaver adds repetitive stress injuries, mental health crisis recognition and a naloxone demonstration.",
+     "affects": "CPR/AED/first aid content and exam topics; questions based on 2020 guidelines may be outdated.",
+     "source": "https://cpr.heart.org/en/resources/faqs/course-updates",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://cpr.heart.org/en/resources/faqs/course-updates"
+   ]
+  },
+  "crc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read AAPC's Taking the CRC Exam page (100 questions, 4 hours, 70%, same domain counts, $425/$499); no 2027 change announced and it matches Tigertest's statement.",
+   "changes": [],
+   "checked": [
+    "https://www.aapc.com/certifications/crc/taking-the-crc-exam"
+   ]
+  },
+  "crfsc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "rcmp.ca pages returned HTTP 500; used one search whose official-domain snippets (RCMP Commissioner's report, form 5592e) show a new CFSC/CRFSC curriculum rolling out from 2026 and licence fee increases on March 31, 2027.",
+   "changes": [
+    {
+     "date": "2026-04-01",
+     "kind": "outline",
+     "what": "National rollout of new CFSC and CRFSC course materials with more focus on intimate partner violence, suicide, red flag and yellow flag laws and safe storage.",
+     "affects": "Course topics and written test content; storage and legal-responsibility questions.",
+     "source": "https://rcmp.ca/en/corporate-information/publications-and-manuals/2025-commissioner-firearms-report",
+     "confidence": "medium",
+     "confirmed": false
+    },
+    {
+     "date": "2027-03-31",
+     "kind": "fee",
+     "what": "PAL fees rise (restricted or prohibited $96.47, non-restricted $72.35).",
+     "affects": "Licence fee only; Tigertest states no licence fee.",
+     "source": "https://rcmp.ca/sites/default/files/doc/5592e.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://rcmp.ca/en/corporate-information/publications-and-manuals/2025-commissioner-firearms-report",
+    "https://rcmp.ca/sites/default/files/doc/5592e.pdf"
+   ]
+  },
+  "cscs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read CITB operatives test and about-HS&E pages (50 questions, 45 min, 90%, 23.50 pounds unchanged, no 2027 test change announced) and the CSCS FAQ, which announces a card price rise for 1 Feb 2027; the test fee is unaffected.",
+   "changes": [
+    {
+     "date": "2027-02-01",
+     "kind": "notice",
+     "what": "CSCS card price (applications, renewals, replacements) rises from 36 to 42 pounds for applications paid on or after 1 February 2027; apprentice cards stay free; the CITB HS&E test fee is not changed.",
+     "affects": "Only any mention of the cost of the CSCS card itself; the test fee of 23.50 pounds, format and pass mark stay as stated.",
+     "source": "https://www.cscs.uk.com/frequently-asked-questions/test/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.citb.co.uk/courses-tests/health-safety-and-environment-hse-test/operatives-test",
+    "https://www.citb.co.uk/courses-and-qualifications/hse-test-and-cards/about-hse-test/",
+    "https://www.cscs.uk.com/frequently-asked-questions/test/"
+   ]
+  },
+  "cssgb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ASQ CSSGB page (2027 exam windows listed, exam fee 483 dollars, 2022 BoK, 110 questions, lifetime certification) and one search on asq.org; no new Body of Knowledge, format or fee change announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.asq.org/cert/six-sigma-green-belt",
+    "https://www.asq.org/cert/resource/pdf/certification/cssgb-cert-insert.pdf"
+   ]
+  },
+  "cst": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NBSTSA home and CST exam prep pages and one search on nbstsa.org: current outline is the 2024 CST ECO (175 questions, 150 scored); no new outline, format or fee announced for 2027, only a CE-entry and database maintenance notice.",
+   "changes": [],
+   "checked": [
+    "https://www.nbstsa.org",
+    "https://www.nbstsa.org/cst-prepare-for-exam",
+    "https://www.nbstsa.org/uploads/2024_CST_ECO.pdf"
+   ]
+  },
+  "ctec": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the CTEC new-preparer page and the July 2026 provider newsletter (PDF text): from 1 Jan 2027 QE final exams must be preceded by a penalty-of-perjury statement (CP13A) and provider reporting rules change (CP19); course hours, 70% pass, bond and renewal are unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Policy CP13A revision: all qualifying education final exams must be preceded by a penalty-of-perjury statement that the student completed the course without outside help; CP19 provider reporting requirements also change the same date.",
+     "affects": "Exam-taking rules for the 60-hour QE final exam; no change to the 60-hour course, question counts, 70% pass mark, topics or fees.",
+     "source": "https://ctec.org/wp-content/uploads/2026/08/Provider-July-2026-Newsletter.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://ctec.org/taxpreparers/new-application/",
+    "https://ctec.org/wp-content/uploads/2026/08/Provider-July-2026-Newsletter.pdf"
+   ]
+  },
+  "ctet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the CTET home, bulletin and Dec 2026 press release pages and one search on ctet.nic.in; the 22nd edition runs 12-13 Dec 2026 and no pattern, fee or syllabus change for 2027 is announced (the Dec 2026 bulletin PDFs could not be read, so the exam mode is unconfirmed).",
+   "changes": [],
+   "checked": [
+    "https://ctet.nic.in/",
+    "https://ctet.nic.in/document-category/ctet-december-information-bulletin/",
+    "https://ctet.nic.in/press-release-dos-and-donts-for-candidates-for-ctet-dec-2026/"
+   ]
+  },
+  "cuet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read cuet.nta.nic.in: it shows only the 2026 bulletin and syllabus, nothing for 2027. Media reports of a shorter pattern or fewer subjects for CUET UG 2027 are unofficial proposals, so not listed.",
+   "changes": [],
+   "checked": [
+    "https://cuet.nta.nic.in"
+   ]
+  },
+  "cysa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CompTIA's CySA+ page confirms the English CS0-003 retires December 22, 2026 (already stated by Tigertest) and adds that CS0-003 translations retire March 23, 2027. No fee information on the page.",
+   "changes": [
+    {
+     "date": "2027-03-23",
+     "kind": "sunset",
+     "what": "The translated (non-English) CS0-003 CySA+ exams retire on March 23, 2027, leaving CS0-004 only.",
+     "affects": "The exam code note (CS0-003 until Dec 22, 2026) omits the March 2027 retirement of translations; no question content affected.",
+     "source": "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/cybersecurity-analyst/"
+   ]
+  },
+  "danb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read danb.org home and the CDA exam page: nothing announced for 2027. The CDA page says 245 questions in 195 minutes across the three exams, which matches the 95+75+75 split Tigertest states; outline PDFs were not readable.",
+   "changes": [],
+   "checked": [
+    "https://www.danb.org",
+    "https://www.danb.org/exams/exam/cda-exam"
+   ]
+  },
+  "dat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ADA DAT page: no 2027 change to format, sections, fee or retake rules. The only 2027 item is that 50% partial fee waivers are offered again from January 1, 2027, which is not an exam change. Organic Chemistry specification change (April 2026) is already stated by Tigertest.",
+   "changes": [],
+   "checked": [
+    "https://www.ada.org/en/education-careers/dental-admission-test"
+   ]
+  },
+  "de34a": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the IHK Hannover 34a page (dated 23.11.2026): format of 82 tasks, 120 minutes, 120 points, oral part about 15 minutes, first attempt 188 EUR, all unchanged; it announces nothing for 2027 except that Q2 2027 exam dates open on 4 January 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/pruefungen-und-unterrichtungen/sach-und-fachkundepruefungen-unterrichtungen/sachkundepruefung-bewachungsgewerbe-5137130"
+   ]
+  },
   "dmv-ak": {
    "scannedAt": "2026-12-09",
    "verdict": "none",

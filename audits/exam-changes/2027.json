@@ -287,12 +287,23 @@
   },
   "dmv-ks": {
    "scannedAt": "2026-12-09",
-   "verdict": "none",
-   "summary": "Read the Kansas Division of Vehicles licensing page and the handbook (AAMVA model, revised Feb 2022); neither announces any 2027 change to laws, the test or permit rules, and a search found no official 2027 item.",
-   "changes": [],
+   "verdict": "change",
+   "summary": "Read the Kansas Division of Vehicles licensing page and the handbook (AAMVA model, revised Feb 2022); neither announces any 2027 change to laws, the test or permit rules, and a search found no official 2027 item. Added from the trial scan of Dec 9: SB 366 (2026 Session Laws ch. 37), confirmed on the Kansas Secretary of State's page.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "law",
+     "what": "Kansas: the ban on using a hand-held mobile phone in active school zones and road construction zones (SB 366, approved April 3, 2026) is enforced by warnings until July 1, 2027, then fines.",
+     "affects": "Kansas state-specific questions on phone use, school zones and work zones",
+     "source": "https://kssos.org/publications/sessionlaws/2026/Chapter-37-SB-366.html",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
    "checked": [
     "https://www.ksrevenue.gov/dovgdl.html",
-    "https://www.ksrevenue.gov/pdf/dlhb.pdf"
+    "https://www.ksrevenue.gov/pdf/dlhb.pdf",
+    "https://kssos.org/publications/sessionlaws/2026/Chapter-37-SB-366.html"
    ]
   },
   "dmv-ky": {

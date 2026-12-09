@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "What is on the instrument rating knowledge test?",
-    a: "The questions come from the knowledge elements of the Instrument Rating Airplane Airman Certification Standards (FAA-S-ACS-8C): IFR regulations and currency, weather and weather products, flight instruments and aircraft systems, navigation systems and en route charts, ATC clearances, departures, holding and lost communications, instrument approaches, and human factors and risk management. Many questions refer to a testing supplement of en route charts and approach plates.",
+    a: "The questions come from the knowledge elements of the Instrument Rating Airplane Airman Certification Standards (FAA-S-ACS-8C): IFR regulations and currency, weather and weather products, flight instruments and aircraft systems, navigation systems and en route charts, ATC clearances, departures, holding and lost communications, instrument approaches, and human factors and risk management. Many questions use en route charts and approach plates, from the testing supplement or, since October 26, 2026, as images the FAA embeds in the question itself.",
   },
   {
     q: "How long is the instrument written test result good for?",
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "Is this the same as the real FAA instrument rating test?",
-    a: "It is built like it: 60 three-choice questions in 2 hours across the same knowledge areas, scored against the 70 percent pass mark. The questions are original and written from FAA handbooks and regulations, not copied from the FAA test or its sample questions. The real test uses a testing supplement; here any chart value, approach minimum or weather report you need is written into the question.",
+    a: "It is built like it: 60 three-choice questions in 2 hours across the same knowledge areas, scored against the 70 percent pass mark. The questions are original and written from FAA handbooks and regulations, not copied from the FAA test or its sample questions. The real test shows charts from a testing supplement or as images embedded in the question; here any chart value, approach minimum or weather report you need is written into the question.",
   },
   {
     q: "Is the Tigertest instrument rating practice test free?",
@@ -243,7 +243,7 @@ export default function InstrumentRatingLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Read approach plates and en route charts</h3>
               <p>
-                Much of the real test is read from a supplement of en route charts and approach plates: MEAs and MOCAs, changeover points, minimums, visual descent points and missed approach instructions. Practice with real charts beside you so the symbols are familiar.
+                Much of the real test is read from en route charts and approach plates, in the testing supplement or embedded in the question: MEAs and MOCAs, changeover points, minimums, visual descent points and missed approach instructions. Practice with real charts beside you so the symbols are familiar.
               </p>
             </div>
             <div>

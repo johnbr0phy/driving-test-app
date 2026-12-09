@@ -5627,7 +5627,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   faaifr: {
     answer:
-      "The FAA Instrument Rating Airplane (IRA) knowledge test has 60 multiple-choice questions with three answer choices each, a 2-hour time limit and a passing score of 70 percent. You must be at least 15 and have an instructor or home-study endorsement to take it at an FAA testing center. Questions come from the Instrument Rating Airplane ACS (FAA-S-ACS-8C) and many use a testing supplement of en route charts and approach plates. A pass is valid for 24 calendar months.",
+      "The FAA Instrument Rating Airplane (IRA) knowledge test has 60 multiple-choice questions with three answer choices each, a 2-hour time limit and a passing score of 70 percent. You must be at least 15 and have an instructor or home-study endorsement to take it at an FAA testing center. Questions come from the Instrument Rating Airplane ACS (FAA-S-ACS-8C) and many use en route charts and approach plates, from the FAA's testing supplement or, since October 26, 2026, as images embedded in the question itself. A pass is valid for 24 calendar months.",
     rows: [
       { label: "Questions", value: "60, three choices each" },
       { label: "Time", value: "2 hours" },

@@ -90,3 +90,11 @@ constant-airspeed climb (FAA-H-8083-15B), FB rules (no temperature at 3,000 feet
 IRA sample items was repeated (difflib, word overlap, shared options): only topic-word overlaps
 remain; sample item 58 asks the Category A speed limit, while our item asks which category a VREF of
 95 knots falls in.
+
+## 2026-12-09
+- FAA, Airman Testing Communication Advisory, November 2026 Special Edition,
+  https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf (checked 2026-12-09):
+  as of October 26, 2026 the Instrument Rating Airplane (IRA) test began featuring image-based questions
+  not in the testing supplement (images from current Sectional, Instrument Approach and Low Altitude
+  Enroute Charts); no date set to remove supplements from test centers, which stay available until then.
+  examFacts, landing FAQ and tips, the config comment and docs/exams/faaifr.md now say so. Bank unchanged.

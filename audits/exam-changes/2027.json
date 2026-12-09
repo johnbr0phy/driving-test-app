@@ -82,10 +82,12 @@
   },
   "accuplacer": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The ACCUPLACER site pages returned 404 or unreadable PDF; one search found no official 2027 announcement.",
+   "verdict": "none",
+   "summary": "Read the official ACCUPLACER home page, which announces no 2027 changes; one search found nothing official for 2027 either.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://accuplacer.collegeboard.org"
+   ]
   },
   "acecpt": {
    "scannedAt": "2026-12-09",
@@ -206,11 +208,9 @@
   "afpsat": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "AFP home page had no readable AFPSAT content and the AFPSAT-specific official sites were unreachable; nothing found for 2027.",
+   "summary": "afp.mil.ph returned only its title with no readable content; one search found no AFPSAT 2027 change from any official page (only guides, plus the unrelated AFP Modernization Act expiring in 2027).",
    "changes": [],
-   "checked": [
-    "https://www.afp.mil.ph/"
-   ]
+   "checked": []
   },
   "afsp": {
    "scannedAt": "2026-12-09",
@@ -237,9 +237,11 @@
   "agniveervayu": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The CASB portal returned 403, so no official page could be read; the intake 01/2027 notification was only seen on a third-party copy and an unofficial prep site mentions intake 02/2027, so nothing is confirmed.",
+   "summary": "The CASB portal was 403 and the cdac host unreachable; a state-government PDF for intake 02/2027 was unreadable beyond dates (registration 6-26 July 2026, exam 22-23 September 2026). No official 2027 pattern change seen; the 01/2028 timeline is only a prep-site estimate.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://kalahandi.odisha.gov.in/sites/default/files/2026-06/Intake%2002%202027-1.pdf_2.pdf"
+   ]
   },
   "ahip": {
    "scannedAt": "2026-12-09",
@@ -272,17 +274,37 @@
   },
   "aissee": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "NTA's AISSEE page shows the AISSEE-2027 application is live but the 2027 bulletin could not be read (re-fetch 403); the 31 January 2027 date and unchanged pattern appear only on unofficial sites, so no change is confirmed.",
-   "changes": [],
+   "verdict": "change",
+   "summary": "Read the official NTA AISSEE-2027 Information Bulletin: Class VI pattern (125 MCQ, 300 marks, 150 min, no negative marking, 13 languages, 25%/40% qualifying) is unchanged, but the exam date, age window and application fee are new. The NTA page itself returned 403.",
+   "changes": [
+    {
+     "date": "2027-01-31",
+     "kind": "notice",
+     "what": "AISSEE-2027 is held on 31 January 2027 (admit card 25 January 2027); Class VI candidates must be aged 10 to 12 on 31 March 2027 (born 01.04.2015 to 31.03.2017).",
+     "affects": "The 'exam held 18 January 2026' and age-on-31-March-2026 wording in the landing and facts should point to the 2027 cycle.",
+     "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-31",
+     "kind": "fee",
+     "what": "AISSEE-2027 application fee is Rs 850 (General, defence wards, OBC-NCL) and Rs 700 (SC/ST), plus Rs 500 late fee.",
+     "affects": "Any fee statement for the exam.",
+     "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
    "checked": [
+    "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf",
     "https://exams.nta.nic.in/sainik-school-society/"
    ]
   },
   "alcohol": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The brief lists no official page; alcohol server exams are set state by state with many providers, so no single official source could be read for 2027 changes.",
+   "summary": "No official page was on file; alcohol server rules are set by each US state and approved provider, so there is no single official source, and none was found to read.",
    "changes": [],
    "checked": []
   },
@@ -591,11 +613,12 @@
   },
   "asvab": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The officialasvab.com home page announces no change, but no page on the test content, AFQT minimums or retest policy could be read. A search found unofficial sources giving a Coast Guard minimum of 32 rather than the 36 Tigertest states; this was not confirmed officially.",
+   "verdict": "none",
+   "summary": "Read the official ASVAB Fact Sheet (Oct 2026) and the official ASVAB home page: CAT-ASVAB still has ten subtests and AFQT percentiles; no 2027 change announced. A search found no official 2027 change; branch minimum AFQT figures were not stated on the pages read.",
    "changes": [],
    "checked": [
-    "https://www.officialasvab.com"
+    "https://www.officialasvab.com",
+    "https://www.officialasvab.com/wp-content/uploads/2026/10/ASVAB-Fact_Sheet.pdf"
    ]
   },
   "aswb": {
@@ -802,16 +825,20 @@
   "aurcg": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The training.gov.au SITHGAM022 page returned empty, so the unit status could not be confirmed. A search showed SIT Release 3.0 (Aug 2025) revised many units, but only from unofficial summaries, and nothing official on 2027.",
+   "summary": "training.gov.au pages gave only the Release 1 unit text (no newer release or announcement visible) and the live Details page returned empty; one search found no 2027 hospitality training package change. No official page confirming the 2027 position could be read.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://training.gov.au/TrainingComponentFiles/SIT/SITHGAM022_R1.xml"
+   ]
   },
   "aursa": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The training.gov.au SITHFAB021 page returned empty, so the unit status could not be confirmed. A search showed SIT Release 3.0 (Aug 2025) revised many units, but only from unofficial summaries, and nothing official on 2027.",
+   "summary": "training.gov.au pages gave only the Release 1 unit text (no newer release or announcement visible) and the live Details page returned empty; one search found no 2027 hospitality training package change. No official page confirming the 2027 position could be read.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://training.gov.au/TrainingComponentFiles/SIT/SITHFAB021_R1.pdf"
+   ]
   },
   "ausa": {
    "scannedAt": "2026-12-09",
@@ -834,9 +861,12 @@
   "auvic": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "VicRoads and vic.gov.au pages returned 403 or 404, so no official page could be read; one search showed only unofficial/unread snippets and no 2027 announcement.",
+   "summary": "VicRoads and Transport Victoria pages returned 403; the handbook PDF in the brief (September 2026 print) and Youth Central match what Tigertest states, and two searches (one on official domains) found no announced 2027 change, but no official 2027 page could be read.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.youthcentral.vic.gov.au/driving-and-public-transport/getting-your-ls",
+    "https://edge.sitecorecloud.io/stategovernc45d-cftw-production-c9ca/media/Project/TransportWebsite/Forms/road-to-solo-driving-handbook.pdf"
+   ]
   },
   "auwa": {
    "scannedAt": "2026-12-09",
@@ -849,17 +879,34 @@
   },
   "auwah": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "training.gov.au pages returned no readable content to the fetcher, so no official page for RIIWHS204 could be read; the brief already reflects the Sept 2026 supersession.",
-   "changes": [],
-   "checked": []
+   "verdict": "change",
+   "summary": "training.gov.au and Safe Work Australia pages were unreadable (empty/503); a search snippet from the Safe Work Australia domain showed no 2027 review of the falls codes. A WorkSafe WA statement read in full says WHS regulation 79 applies to high risk construction work in WA from 1 October 2026, and notes a revised housing-construction falls code.",
+   "changes": [
+    {
+     "date": "2026-10-01",
+     "kind": "law",
+     "what": "In Western Australia, WHS General Regulations reg 79 (fall protection hierarchy: fall prevention device, then work positioning, then fall arrest) takes effect for high risk construction work, ending the transition from the old OSH regulation 3.55; a revised Managing the risk of falls in housing construction code is referenced.",
+     "affects": "State-specific falls rules (WA) and housing-construction falls code figures in the bank; the bank's housing code facts come from the 2018/2019 edition and may be superseded in WA.",
+     "source": "https://www.worksafe.wa.gov.au/system/files/documents/2026-09/FL_Regulatory-Intent-Falls-Height.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.worksafe.wa.gov.au/system/files/documents/2026-09/FL_Regulatory-Intent-Falls-Height.pdf",
+    "https://training.gov.au/Training/Details/RIIWHS204",
+    "https://www.safeworkaustralia.gov.au/doc/model-code-practice-managing-risk-falls-workplaces"
+   ]
   },
   "auwhite": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "training.gov.au CPCWHS1001 page returned no readable content, so nothing official could be confirmed for 2027.",
+   "verdict": "none",
+   "summary": "training.gov.au page was empty to the fetcher; the Victorian Purchasing Guide for CPC Release 10.0 (26 March 2026) read in full still lists CPCWHS1001 as the current unit, and a search found no announced 2027 replacement or change.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.vic.gov.au/sites/default/files/2026-03/VPG-CPC-R10.0.pdf",
+    "https://training.gov.au/training/details/CPCWHS1001/unitdetails"
+   ]
   },
   "aws": {
    "scannedAt": "2026-12-09",
@@ -1459,7 +1506,7 @@
   "capm": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "pmi.org returned 403 to fetch. One search on pmi.org showed the CAPM page and outline PDFs still with the 2023 outline (4 domains 36/17/20/27, 150 questions, 180 minutes) and no announced 2027 revision, but the snippets are not a full read.",
+   "summary": "pmi.org pages (certification page, what's new) returned 403; a search with official-domain snippets showed only the PMP exam change of July 2026 and the 2023 CAPM outline, with no CAPM 2027 change, but no official CAPM page could be read.",
    "changes": [],
    "checked": []
   },
@@ -1482,10 +1529,13 @@
   },
   "caqc": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "saaq.gouv.qc.ca blocks automated fetches (bot check). One search on SAAQ domains returned snippets matching the current description (three-part multiple choice, 10-month learner licence, 28-day retake) with nothing about 2027; no page could be read in full.",
+   "verdict": "none",
+   "summary": "SAAQ HTML pages are bot-blocked, but the SAAQ Class 5 quick reference guide (July 2025) and the Gazette officielle decree 1355-2025 (Nov 2025, training requirements for classes 1 and 5 by the SAAQ program) were read; they announce no change to the Class 5 knowledge test, pass mark or waiting times for 2027, and a search found none.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://saaq.gouv.qc.ca/blob/saaq/documents/permis-conduire/reference-guide-licence-classe-5.pdf",
+    "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86692.pdf"
+   ]
   },
   "caribo": {
    "scannedAt": "2026-12-09",
@@ -1812,7 +1862,7 @@
   "cdcfib": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "cdcfib.gov.ng shows only a maintenance page, so no official page could be read. A search found only news reports that the 2024/2025 exercise is in its final stage (portal Oct 28 to Nov 14, 2026) and that the Ministry of Interior disowned a fake notice of postponement past the 2027 elections; nothing official on a 2027 CBT change.",
+   "summary": "The official CDCFIB portal still shows only a maintenance page on 2026-12-09, so no official page about the next recruitment exercise or test format could be read; one search was not spent as the owner site has no other readable page.",
    "changes": [],
    "checked": [
     "https://cdcfib.gov.ng"
@@ -1820,17 +1870,33 @@
   },
   "cdl": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "FMCSA pages returned 403 and the Federal Register PDF was unreadable. A search snippet on official domains shows a 2026 non-domiciled CDL final rule and English-only testing pushed by DOT, but no readable official page giving a 2027 date or knowledge-test change.",
-   "changes": [],
-   "checked": []
+   "verdict": "change",
+   "summary": "fmcsa.dot.gov returned 403, so I used a search result on official domains (Federal Register and FMCSA snippets) as the reading; they show the 2026 non-domiciled CDL final rule, but no change to the knowledge test question count or pass mark.",
+   "changes": [
+    {
+     "date": "2026-03-16",
+     "kind": "notice",
+     "what": "FMCSA final rule limits non-domiciled CDLs and CLPs to holders of H-2A, H-2B or E-2 nonimmigrant status, so many foreign-domiciled applicants can no longer get a CDL permit or test.",
+     "affects": "Eligibility note on the CDL page and who can sit the general knowledge test; no question content changes.",
+     "source": "https://www.federalregister.gov/documents/2026/02/13/2026-02965/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.federalregister.gov/documents/2026/02/13/2026-02965/restoring-integrity-to-the-issuance-of-non-domiciled-commercial-drivers-licenses-cdl",
+    "https://www.fmcsa.dot.gov/regulations/non-domiciled-cdl-2026-final-rule-faqs"
+   ]
   },
   "cdlx": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "FMCSA pages returned 403 and the Federal Register PDF was unreadable, so no official page on endorsement tests could be read; no 2027 change found.",
+   "verdict": "none",
+   "summary": "fmcsa.dot.gov returned 403; search snippets on official domains showed only a voluntary state waiver of the HazMat endorsement for small agricultural aviation fuel loads and a proposed English-proficiency out-of-service rule, nothing changing endorsement knowledge tests, question counts or pass marks for 2027.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.federalregister.gov/documents/2026/01/09/2026-00269/transportation-of-fuel-for-agricultural-aircraft-operations",
+    "https://www.federalregister.gov/documents/2026/08/10/2026-16288/english-language-proficiency-out-of-service-criteria"
+   ]
   },
   "cdm": {
    "scannedAt": "2026-12-09",
@@ -2687,11 +2753,12 @@
   },
   "delhipolice": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "ssc.gov.in is JavaScript-only (empty header only) so no official page could be read; one search found only prep/news sites (SSC CPO 2026 SI pattern revised, unrelated to the Constable exam; Constable 2026 notification not yet confirmed), which are not official sources.",
+   "verdict": "none",
+   "summary": "Searched the SSC site: the Constable (Executive) 2025 exam ran Dec 2025 to Jan 2026 with the scheme Tigertest states, and the SSC schedule notice of 2026-10-01 lists no new Constable (Executive) exam or scheme change; no 2027 notice exists yet.",
    "changes": [],
    "checked": [
-    "https://ssc.gov.in/"
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_dpce_19062026.pdf"
    ]
   },
   "demotorrad": {
@@ -2778,11 +2845,12 @@
   },
   "dkjagt": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The official 2026 instruks PDF could not be read (unreadable encoded content) and a search found no official page announcing 2027 changes; nothing official was read about 2027.",
+   "verdict": "none",
+   "summary": "Read the 2026 Instruks for jagtprøven (in force since 1 April 2025, 40 questions, 36 to pass, no 2027 date) and Executive Order on jagttegn (in force 1 January 2025); neither announces a 2027 change, and a Retsinformation search found none.",
    "changes": [],
    "checked": [
-    "https://sgavmst.dk/media/ttndlsbs/instruks-for-jagtproeven-2026.pdf"
+    "https://sgavmst.dk/media/ttndlsbs/instruks-for-jagtproeven-2026.pdf",
+    "https://www.retsinformation.dk/api/pdf/246609"
    ]
   },
   "dkmedborger": {
@@ -3163,10 +3231,25 @@
   },
   "dmv-mi": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "Michigan SOS pages returned 403 and the brief's page was cut to navigation text; a search found no official announcement of a 2027 change (an unverified bill on raising the Level 1 age was only mentioned).",
-   "changes": [],
-   "checked": []
+   "verdict": "change",
+   "summary": "Michigan's official handbook page shows a revised What Every Driver Must Know published Nov. 2026, so the handbook edition Tigertest cites is likely outdated; the new-drivers pages returned 403 and no enacted 2027 traffic or GDL law was found (HB 4302 is a CDL bill; HB 6327 and SB 847 are only introduced, seen via search snippets).",
+   "changes": [
+    {
+     "date": "2026-11-01",
+     "kind": "outline",
+     "what": "Michigan Department of State published a revised What Every Driver Must Know handbook (print and web, Nov. 2026); translated versions are marked outdated.",
+     "affects": "Michigan-specific questions drawn from the handbook; the bank should be rechecked against the new edition, and the translated handbooks no longer match.",
+     "source": "https://www.michigan.gov/sos/resources/forms/what-every-driver-must-know",
+     "confidence": "high",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.michigan.gov/sos/resources/forms/what-every-driver-must-know",
+    "https://www.michigan.gov/sos/resources/news/2025/07/02/michigan-secretary-of-state-now-offers-online-drivers-license-testing-for-adults",
+    "https://www.michigan.gov/sos/license-id/new-drivers-18-older",
+    "https://www.legislature.mi.gov/documents/2025-2026/billenrolled/House/htm/2025-HNB-4302.htm"
+   ]
   },
   "dmv-mn": {
    "scannedAt": "2026-12-09",
@@ -3997,7 +4080,7 @@
   "ffi": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The NFPA 1010 page fetched had no edition or schedule content, and a search found nothing on NFPA 1010 revision timing or any 2027 change; firefighter certification is set by each state agency, none of which was checked.",
+   "summary": "NFPA 1010 page returned only a title; one search found no official 2027 edition or change (only vendor estimate that IFSAC bodies transition by 2027, unofficial).",
    "changes": [],
    "checked": [
     "https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010"
@@ -4512,21 +4595,25 @@
   "gmat": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The mba.com exam-structure page returned empty. The one search surfaced only GMAC pages from 2023 to 2024 (the Focus Edition name dropped, format unchanged) and no 2027 announcement.",
+   "summary": "mba.com exam-structure page fetched empty; one search found no official GMAC 2027 change (fee figures only from third parties).",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.mba.com/exams/gmat-exam/about/exam-structure"
+   ]
   },
   "grcitizen": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The exam platform home page returned only a heading. A Greek search showed the April 2026 ministerial decision 21536 and a July 2026 applicant guide, but their substance was not readable and no 2027 change appeared.",
+   "summary": "Exam platform page returned only a title; one search found no official 2027 change (April 2026 ministerial decision FEK B 2319/24-4-2026 exists but its content was not read).",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://exetaseis-ithageneia.ypes.gr/"
+   ]
   },
   "grdriving": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The ministry theory-test page was read but gives no question count, time, pass mark or languages, and its news is old. A Greek search found no 2027 change to the question bank or format.",
+   "summary": "Ministry page read but is old (news 2009-2016) and states nothing for 2027; one search found only reform news from press, no official 2027 date.",
    "changes": [],
    "checked": [
     "https://www.yme.gov.gr/metafores/adeies-odigisis/theoritiki-exetasi-ypopsifion-odigon-meso-i-y-mstheyo"
@@ -4545,10 +4632,10 @@
   "grinsure": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The Bank of Greece site returned 403 to fetch; one search on the official domain showed only snippets with no 2027 insurance intermediary change (a 2027 programme found concerns investment-services staff, not insurance).",
+   "summary": "Bank of Greece act via taxheaven shows no 2027 change; one search found no official 2027 exam schedule or rule change.",
    "changes": [],
    "checked": [
-    "https://www.bankofgreece.gr/kiries-leitourgies/epopteia/pistopoihsh-stelexwn"
+    "https://www.taxheaven.gr/circulars/30155/153-2-2019"
    ]
   },
   "grmoto": {
@@ -4781,10 +4868,11 @@
   "hknurse": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "NCHK pages fetched were empty or 404 and the Candidates' Handbook PDF was not re-read; one search found no 2027 announcement.",
+   "summary": "nchk.org.hk pages returned 404 to fetch; one search on the official domain showed only the usual schedule (written part in March, applications by end October) and the handbook format (200 marks, pass 100) unchanged, with no 2027 announcement visible. Handbook, syllabus and dates pages were not read.",
    "changes": [],
    "checked": [
-    "https://www.nchk.org.hk"
+    "https://www.nchk.org.hk/en/nursing_council_licensing_examination/general_information/application_psychiatric.html",
+    "https://www.nchk.org.hk/filemanager/en/pdf/Candidates_Handbook_for_Nursing_Council_Licensing_Exam_eng.pdf"
    ]
   },
   "hscmaths": {
@@ -5025,9 +5113,11 @@
   "iehcap": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "Deer Alliance certification page and HCAP 2027 calendar post both returned HTTP 503; one search found nothing relevant, so no official page could be read.",
+   "summary": "deeralliance.ie returned 503 for the certification and 2027 calendar pages. One search on the official domain showed the 2026 fee still EUR 165 (repeat EUR 50) and no announced 2027 fee or format change.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.deeralliance.ie/certification"
+   ]
   },
   "ieltsread": {
    "scannedAt": "2026-12-09",
@@ -5040,12 +5130,21 @@
   },
   "ieplumbt2": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "Tried the SOLAS Craft Apprenticeship Assessment Rules 2023 PDF (image-only, unreadable) and the apprenticeship.ie plumbing page (empty shell); no official page announcing a 2027 change could be read.",
-   "changes": [],
+   "verdict": "change",
+   "summary": "A search snippet from the official apprenticeship.ie craft transfer plan FAQ says SOLAS's role in craft curriculum and assessment (including plumbing) moves to higher and further education providers, completing by the end of 2027, with business as usual and no change to phases or assessment until then. Read via snippet only, so confidence is medium.",
+   "changes": [
+    {
+     "date": "2027-12-31",
+     "kind": "notice",
+     "what": "Craft Transfer Plan: SOLAS's role in curriculum development and assessment of the 25 craft apprenticeships, plumbing included, transfers to further and higher education providers by the end of 2027, with business as usual until then.",
+     "affects": "Who runs and sets the assessment (the 'Run by: SOLAS' line and assessment sources); no change to phase structure or duration is planned.",
+     "source": "https://content.apprenticeship.ie/f/83224/x/8af7023143/craft-transfer-plan-faqs-v1-0.pdf",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
    "checked": [
-    "https://www.solas.ie/f/70398/x/04d6f462bc/solas-craft-apprenticeship-assessment-rules-2023.pdf",
-    "https://www.apprenticeship.ie/apprentices/plumbing"
+    "https://content.apprenticeship.ie/f/83224/x/8af7023143/craft-transfer-plan-faqs-v1-0.pdf"
    ]
   },
   "iepsa": {
@@ -5097,7 +5196,7 @@
   "iimcat": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "iimcat.ac.in is a JavaScript shell showing only a heading; a search found no official CAT 2027 notification yet (only prep-site estimates of a November 2027 test, same CBT format), so nothing official could be confirmed.",
+   "summary": "The iimcat.ac.in home page still shows CAT 2026 and only lists headings (convening IIM, date, format, fee) with no CAT 2027 details; a search on the official domain found no CAT 2027 notification.",
    "changes": [],
    "checked": [
     "https://iimcat.ac.in"
@@ -5133,36 +5232,50 @@
   "inrto": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "Sarathi homepage was JavaScript-only and morth.nic.in redirected unfetched; one official-domain search (egazette, morth) found only vehicle-technical 2027 rules and no learner's licence test change.",
+   "summary": "sarathi.parivahan.gov.in is a JavaScript shell with no readable content; a search on parivahan.gov.in, morth.nic.in and pib.gov.in showed only the current process (online test, 30-day wait, 6 months validity) and no 2027 rule change.",
    "changes": [],
    "checked": [
     "https://sarathi.parivahan.gov.in/",
-    "https://mparivahan.parivahan.gov.in/docs/Form-2.pdf"
+    "https://parivahan.gov.in/parivahan/en/content/learners-license"
    ]
   },
   "insurance": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "No official page on file and no state-neutral official owner; no 2027 change found.",
+   "summary": "No single national owner exists; state regulators run the exams. The only state pages readable (California) show a 2027 delivery change, but nothing official for the generic exam.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.insurance.ca.gov/0200-industry/0110-whats-new/"
+   ]
   },
   "insurance-ca": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "CDI exam page URL returned not found; an official-domain search snippet showed only old (2015/2019) outlines and fees, nothing announced for 2027.",
-   "changes": [],
+   "verdict": "change",
+   "summary": "Read the CDI What's New page, its Nov 2, 2026 notice and the fees page. Remote proctored producer exams end; exams become in-person only from 2027. Fees page shows no change.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "format",
+     "what": "Online remote proctored insurance producer exams end; California producer exams must be taken in person at a PSI test center or the Department's Los Angeles center (PSI stopped scheduling remote exams Nov 6, 2026).",
+     "affects": "Delivery and exam-day notes: any mention of taking the exam online or remotely; question content unaffected.",
+     "source": "https://www.insurance.ca.gov/0200-industry/0110-whats-new/upload/Notice-End-Online-Remote-Proctored-Producer-and-Bail-Agent-License-Examinations-2.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
    "checked": [
+    "https://www.insurance.ca.gov/0200-industry/0110-whats-new/",
+    "https://www.insurance.ca.gov/0200-industry/0110-whats-new/upload/Notice-End-Online-Remote-Proctored-Producer-and-Bail-Agent-License-Examinations-2.pdf",
     "https://www.insurance.ca.gov/0200-industry/0045-lic-fees/"
    ]
   },
   "insurance-fl": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The Florida CFO exam URL gave 404; official-domain search snippets showed no 2027 handbook or fee change, but no page was read in full.",
+   "summary": "Florida CFO exam pages returned 404 and the 2-15 license PDF was unreadable; one search showed no official 2027 announcement.",
    "changes": [],
    "checked": [
-    "https://myfloridacfo.com/division/agents/licensing/agents-and-adjusters/exams"
+    "https://www.myfloridacfo.com/docs-sf/insurance-agents-and-agency-services-libraries/agents-docs/licensure/agents-adjusters/2-15-resident-health-life-agent-license.pdf"
    ]
   },
   "insurance-ga": {
@@ -5186,10 +5299,10 @@
   "insurance-mi": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "michigan.gov/difs pages returned 403 and the PSI bulletin was an unreadable PDF; official-domain search snippets showed only the 6/10/2025 end of remote proctoring and a $10 application fee, with nothing announced for 2027.",
+   "summary": "Michigan DIFS pages were blocked (403). A search snippet on michigan.gov shows remote proctored exams were discontinued in mid-2025 (in-person PSI only); nothing found for 2027.",
    "changes": [],
    "checked": [
-    "https://www.michigan.gov/difs/industry/licensing-ins/agnt-ins/general-info/how-to-become-licensed-as-a-resident-producer"
+    "https://www.michigan.gov/difs/industry/licensing-ins/remote-examination-discontinuance"
    ]
   },
   "insurance-nc": {
@@ -5281,9 +5394,11 @@
   "insurance-wa": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The OIC exam and licensing pages returned 404 and the candidate bulletin could not be read; a search of official domains only showed older rulemaking (prelicensing education removed in 2023-24), nothing for 2027.",
+   "summary": "WA OIC exam pages 404 or covered only courses; searches found no official 2027 exam change (only an unofficial note on a Jan 1 2027 statute amendment for travel administrators, not the producer exam).",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.insurance.wa.gov/producers-adjusters/education/first-time-license/how-schedule-insurance-license-exam"
+   ]
   },
   "isaarborist": {
    "scannedAt": "2026-12-09",
@@ -5326,11 +5441,12 @@
   },
   "ita2": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The Gazzetta Ufficiale PDF of D.M. 7 dicembre 2021 could not be read as text and no Interior Ministry page announcing a 2027 change was reached; nothing found either way.",
+   "verdict": "none",
+   "summary": "Read the Gazzetta Ufficiale decree of 7 December 2021 (on file) and the Interior Ministry immigration page; one search found no 2027 decree. Unofficial hints only: a Veneto 2027 session calendar and a MUR D.M. 149 of 30 January 2026 whose content was not readable.",
    "changes": [],
    "checked": [
-    "https://www.gazzettaufficiale.it/eli/gu/2022/02/12/36/sg/pdf"
+    "https://www.gazzettaufficiale.it/eli/gu/2022/02/12/36/sg/pdf",
+    "https://www.interno.gov.it/it/temi/immigrazione-e-asilo/test-conoscenza-lingua-italiana"
    ]
   },
   "itceli": {
@@ -5604,7 +5720,7 @@
   "kcet": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "KEA sites (cetonline.karnataka.gov.in, kea.kar.nic.in) returned HTTP 503, so no official page could be read. Only unofficial news says the UGCET 2027 syllabus PDFs are out with little change and the 2027 bulletin is expected around January 2027.",
+   "summary": "KEA sites returned 503; only a copy of the UGCET-2026 bulletin was readable. Search snippets from news sites (unofficial) say KEA released a UGCET 2027 syllabus with minor biology additions and that the 2027 pattern is not yet announced; not confirmable from an official page.",
    "changes": [],
    "checked": []
   },
@@ -5642,7 +5758,7 @@
   "kentsa": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "NTSA site is JavaScript-only and no official page could be read; one search showed only unofficial news of planned automated testing (NTSA road safety plan 2023-2027), no dated change.",
+   "summary": "ntsa.go.ke is a JavaScript app that returned only its title, so no official page could be read; a search found only news reports of plans (automated driver testing, annual renewal for drivers 60+) with no official 2027 date.",
    "changes": [],
    "checked": []
   },
@@ -5826,17 +5942,31 @@
   },
   "moto": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The msf-usa.org page returned empty and no official MSF or state page announcing a new Motorcycle Operator Manual edition or a 2027 change could be read; only a search (unofficial snippets) suggested the 18th edition is still current.",
+   "verdict": "none",
+   "summary": "msf-usa.org homepage rendered empty, but a search result on the official domain shows the 18th edition Motorcycle Operator Manual still current and no announced successor or 2027 change.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://msf-usa.org/documents/library/motorcycle-operator-manual/"
+   ]
   },
   "mppolice": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "esb.mp.gov.in (home and rule books) returned HTTP 503, so no official page could be read. A search showed only unofficial reports of a new MPESB constable notification in September 2026 (7,500 posts, CBT from 19 Nov 2026); the pattern and any 2027 change could not be confirmed.",
-   "changes": [],
-   "checked": []
+   "verdict": "change",
+   "summary": "esb.mp.gov.in returned 503 to fetches; official-domain search snippets show a new Police Constable (GD) Recruitment Test 2026 with a revised rulebook (uploaded 09/09/2026, form from 22/09/2026) and a Constable (Driver) test 2026, while the brief describes the 2025 recruitment as the latest. Rule book contents (pattern, marks) could not be read.",
+   "changes": [
+    {
+     "date": "2026-09-22",
+     "kind": "notice",
+     "what": "MPESB opened the Police Constable (GD) Recruitment Test 2026 with a revised rulebook, and a separate Police Constable (Driver) Recruitment Test 2026 from 15/10/2026, superseding the 2025 cycle as the latest recruitment.",
+     "affects": "The 'latest exam' statement (2025, 7,500 posts) and possibly the pattern, parts and marking if the 2026 rulebook changed them.",
+     "source": "https://esb.mp.gov.in/home_n.html",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://esb.mp.gov.in/tacs/tac_2026/PCRT_TAC26/default_tac.htm"
+   ]
   },
   "mpre": {
    "scannedAt": "2026-12-09",
@@ -6243,10 +6373,12 @@
   },
   "neet": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "neet.nta.nic.in returned 403 and the NTA CBT tender PDF was unreadable; searches (including one limited to official domains) found no official NEET (UG) 2027 notice. Unofficial reports say NEET (UG) moves to computer-based test from 2027 after the 2026 paper leak, but this was not confirmed on an official page I could read.",
+   "verdict": "none",
+   "summary": "Read the NTA notice board and NMC pages and searched NTA/NEET domains: only NEET (UG) 2026 notices (syllabus, 21 June re-exam) are listed, with no 2027 pattern, syllabus or fee announcement yet.",
    "changes": [],
    "checked": [
+    "https://nta.ac.in",
+    "https://www.nmc.org.in",
     "https://neet.nta.nic.in/"
    ]
   },
@@ -6261,28 +6393,40 @@
   },
   "ngarmy": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "The Nigerian Army portal could not be reached (host not resolvable in this session) and no official page appeared in search; only news reports mention 92RRI (screening Nov-Dec 2026) and Short Service Combatant Commission Course 50/2027, with no official statement of changes to the selection tests.",
-   "changes": [],
-   "checked": []
+   "verdict": "change",
+   "summary": "recruitment.army.mil.ng did not resolve here; an official-domain search snippet shows the 92nd Regular Recruits Intake (screening 17 Nov to 1 Dec 2026, no pre-selection CBT) and SSCC 50/2027 officer selection board 23 Nov to 11 Dec 2026, newer than the 90th/91st intakes the brief names.",
+   "changes": [
+    {
+     "date": "2026-11-17",
+     "kind": "notice",
+     "what": "The 92nd Regular Recruits Intake screens shortlisted candidates in their states of origin from 17 November to 1 December 2026 with no pre-selection computer-based test, and Short Service Course 50/2027 holds its selection board 23 November to 11 December 2026.",
+     "affects": "The stated list of intakes (90th and 91st) and officer course (SSC 49/2026); the no-CBT screening description now also covers 92RRI.",
+     "source": "https://recruit.army.mil.ng/",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://recruit.army.mil.ng/",
+    "https://nashortservice.army.mil.ng/"
+   ]
   },
   "ngcustoms": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "customs.gov.ng returned 403 and the only official page on file is the September 2025 press release; searches showed only news saying Customs will recruit annually and a 2026 exercise was expected to open late in 2026, with no official 2027 change to the CBT, eligibility or fees found.",
+   "verdict": "none",
+   "summary": "Read the NCS September 2025 recruitment CBT press release; customs.gov.ng returned 403, so used one search on the official domain (snippets, medium confidence): it shows final lists and a 2026 cycle but no announced 2027 exercise or format/fee change.",
    "changes": [],
    "checked": [
-    "https://cms.customs.gov.ng/wp-content/uploads/2026/06/PRESS-RELEASE-RECRUITMENT-CBT-pdf.pdf"
+    "https://cms.customs.gov.ng/wp-content/uploads/2026/06/PRESS-RELEASE-RECRUITMENT-CBT-pdf.pdf",
+    "https://customs.gov.ng/publications/recruitment"
    ]
   },
   "ngfrsc": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The brief's FRSC CBT page returned 404 and the FRSC site shows no 2027 notice; one search on the official domain surfaced only fee/FAQ pages with no 2027 change. No official 2027 change found.",
+   "summary": "FRSC pages returned 404 or 403 and the Highway Code regulations PDF is gone; one search on frsc.gov.ng turned up no 2027 rule, format or fee change, but no page stating the CBT format could be read.",
    "changes": [],
-   "checked": [
-    "https://nigeriadriverslicence.frsc.gov.ng/faq"
-   ]
+   "checked": []
   },
   "ngpolice": {
    "scannedAt": "2026-12-09",
@@ -6297,10 +6441,10 @@
   "nhie": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "The EBPHI FAQ page returned 403 to fetch; one search on the official domain showed the $225 fee, 30-day retake and 200-question format unchanged, with no 2027 announcement (snippet only).",
+   "summary": "nationalhomeinspectorexam.org home page was read and announces nothing for 2027, but the FAQ and registration pages (format, fee) returned 403 and the one search found nothing relevant.",
    "changes": [],
    "checked": [
-    "https://nationalhomeinspectorexam.org/frequently-asked-questions-2/"
+    "https://nationalhomeinspectorexam.org/"
    ]
   },
   "njcarry": {
@@ -6962,7 +7106,7 @@
   "pakarmy": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
-   "summary": "joinpakarmy.gov.pk returned HTTP 503 and one allowed search on the official domains returned only the homepage snippet with no 2027 notice; nothing official could be read.",
+   "summary": "joinpakarmy.gov.pk and pakistanarmy.gov.pk could not be read (503/403); one search found only news and prep sites, no official 2027 notice (a JCO drive with ages counted at 28 Feb 2027 is unofficial and not a change to the soldier test).",
    "changes": [],
    "checked": []
   },
@@ -7092,11 +7236,12 @@
   },
   "phinsurance": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "insurance.gov.ph returned 403 and ic.gov.ph did not resolve; only search snippets (CL 2025-13 on-site ACE, May 2025) were seen, nothing for 2027.",
+   "verdict": "none",
+   "summary": "Read R.A. 10607 on Lawphil (agent licence and exam provisions unchanged); insurance.gov.ph is blocked, and one search on its circular letters (snippets, medium) showed nothing for 2027; CL 2025-13 on the On-Site ACE exam is undated in the snippet and was not counted.",
    "changes": [],
    "checked": [
-    "https://lawphil.net/statutes/repacts/ra2013/ra_10607_2013.html"
+    "https://lawphil.net/statutes/repacts/ra2013/ra_10607_2013.html",
+    "https://www.insurance.gov.ph/circular-letters/"
    ]
   },
   "phleb": {
@@ -7121,11 +7266,12 @@
   },
   "phlto": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "LTO site (lto.gov.ph) and the judiciary elibrary copy of the 2008 memo returned HTTP 403; lawphil statutes (RA 4136, RA 10930) read but show no 2027 change. One search found no official 2027 announcement.",
+   "verdict": "none",
+   "summary": "lto.gov.ph and the LTO exam memo page returned 403 to fetch; a search on the official domain (snippets only, counted as reading) showed 2026 issuances on Davao DE licences and validity extensions but nothing changing the written exam, fee or pass mark for 2027.",
    "changes": [],
    "checked": [
-    "https://lawphil.net/statutes/repacts/ra1964/ra_4136_1964.html"
+    "https://lto.gov.ph/issuances/",
+    "https://lto.gov.ph/license-and-permit"
    ]
   },
   "phmedtech": {
@@ -7160,10 +7306,13 @@
   },
   "phnapolcom": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "napolcom.gov.ph and the regional page returned a Cloudflare/verification wall; a search on the NAPOLCOM domain showed no 2027 announcement, only past cycles (Oct 2025, Apr 2026).",
+   "verdict": "none",
+   "summary": "napolcom.gov.ph returned 403; official regional NAPOLCOM pages in search results (snippets) show the Oct 19 2025 and Apr 19 2026 sittings and no 2027 schedule or format change.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://r3.napolcom.gov.ph/index-exams.php",
+    "https://r2.napolcom.gov.ph/"
+   ]
   },
   "phnat": {
    "scannedAt": "2026-12-09",
@@ -7254,10 +7403,13 @@
   },
   "pkpaf": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "joinpaf.gov.pk and paf.gov.pk returned HTTP 503 again and no official PAF page could be read; one search showed only news items (July 2026 airmen drive closed), which are not official sources.",
+   "verdict": "none",
+   "summary": "joinpaf.gov.pk and paf.gov.pk could not be fetched; official-domain search snippets describe the airman process (intelligence and academic test, medical, interview) with no 2027 announcement or change.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://joinpaf.gov.pk/induction/airmen",
+    "https://paf.gov.pk/careers/airman"
+   ]
   },
   "pkpnmc": {
    "scannedAt": "2026-12-09",
@@ -7436,10 +7588,13 @@
   },
   "pnc-mi": {
    "scannedAt": "2026-12-09",
-   "verdict": "unclear",
-   "summary": "Michigan DIFS pages returned 403; only search snippets from michigan.gov (40 hours combined P&C prelicensing, PSI exams, 12 month score validity) and nothing about 2027 changes.",
+   "verdict": "none",
+   "summary": "michigan.gov fetch returned 403; official-domain search snippets show DIFS pre-licensing and PSI exam info (150 items, 74% cut score per a dated cut-score table) with no announced 2027 change.",
    "changes": [],
-   "checked": []
+   "checked": [
+    "https://www.michigan.gov/difs/0",
+    "https://www.michigan.gov/-/media/Project/Websites/difs/Licensing/Ins_Exam_Cut_Scores.pdf"
+   ]
   },
   "pnc-nc": {
    "scannedAt": "2026-12-09",

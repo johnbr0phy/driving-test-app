@@ -11,7 +11,9 @@ import { STRONG_ACCURACY, STRONG_MIN_ANSWERS } from "@/lib/questionQuality";
 // Test browsers, internal browsers and anyone who declined analytics never
 // send (isTestBrowser), and quizzes are not exams, so they never send either.
 
-const FLUSH_MS = 10_000;
+// About once a minute, plus when the page is hidden: each send is a billed
+// CDN request (Dec 2026, see lib/dailyRankClient.ts).
+const FLUSH_MS = 60_000;
 const SKILL_KEY = "tigertest-pick-skill";
 const queue = new Map<string, { q: string; p: number; ok: boolean; s: boolean }[]>();
 let timer: ReturnType<typeof setTimeout> | null = null;

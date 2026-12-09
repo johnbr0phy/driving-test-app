@@ -127,7 +127,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     notableRules: [
       "Washington yêu cầu bằng lái trung cấp (Intermediate Driver License, IDL) cho tất cả tài xế mới dưới 18 tuổi, với các hạn chế về hành khách và lái xe ban đêm.",
       "Người có giấy phép tập lái phải giữ giấy phép ít nhất 6 tháng và hoàn thành khóa đào tạo lái xe được phê duyệt.",
-      "Washington yêu cầu tối thiểu 50 giờ lái xe có giám sát (10 giờ vào ban đêm)."
+      "Washington yêu cầu tối thiểu 50 giờ lái xe có giám sát (10 giờ vào ban đêm).",
+      "Từ ngày 1 tháng 11 năm 2026, người dưới 25 tuổi xin bằng lái Washington lần đầu phải đậu một khóa học trực tuyến miễn phí về an toàn tại khu vực thi công và khi gặp lực lượng ứng cứu khẩn cấp thì mới được cấp bằng."
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "Hãy đặt lịch thi kiến thức của Washington tại một địa điểm đào tạo và sát hạch lái xe."

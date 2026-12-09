@@ -1,13 +1,14 @@
-import { ExamV2Config } from "../types";
-import { percentScale, overallPercent } from "../scales";
+import { ExamV2Config, SectionResult } from "../types";
+import { percentScale } from "../scales";
 
 // IBPS PO Preliminary Examination (Institute of Banking Personnel Selection,
 // Probationary Officers / Management Trainees, CRP PO/MT). Pattern per the
-// IBPS CRP PO/MT notification (unchanged for the 2025 cycle, prelims held
-// August 2025): one online objective paper of 100 questions in 60 minutes with
-// sectional timing, English Language 30 questions (20 min), Quantitative
-// Aptitude 35 (20 min) and Reasoning Ability 35 (20 min), 1 mark each, a
-// quarter of a mark deducted per wrong answer, and sectional plus overall
+// IBPS CRP PO/MT-XVI notification (30.06.2026, prelims August 2026): one
+// online objective paper of 100 questions and 100 marks in 60 minutes with
+// sectional timing, English Language 30 questions for 30 marks (20 min),
+// Quantitative Aptitude 35 for 30 marks (20 min) and Reasoning Ability 35 for
+// 40 marks (20 min), a quarter of the question's marks deducted per wrong
+// answer, and sectional plus overall
 // cutoffs set each year. Prelims is qualifying for the Mains. Here each section
 // is its own timed module in the paper's order, so a candidate cannot go back
 // to a closed section, and moves freely inside the open one, as on the real
@@ -15,10 +16,19 @@ import { percentScale, overallPercent } from "../scales";
 // Reasoning puzzles and seating arrangements are text stimuli shared by five
 // questions; Quant data interpretation uses pipe tables. Drills: three per
 // section (per test 13/10/7 English, 15/10/10 Quant, 8/15/12 Reasoning), so the
-// dashboard is 11 steps. The score is out of 100 with no negative marking; the
-// quarter-mark penalty is explained in scoreNote and on the landing, not applied.
+// dashboard is 11 steps. The score is marks out of 100, each section weighted by
+// its real marks (`prelimsMarks`), with no negative marking; the penalty is
+// explained in scoreNote and on the landing, not applied.
 // Sources: tools/ibpspo/sources.md.
 const minutes = (n: number) => n * 60;
+
+/** Marks per section in the CRP PO/MT-XVI Prelims: English 30, Quant 30, Reasoning 40, 100 in all. */
+const SECTION_MARKS: Record<string, number> = { eng: 30, quant: 30, reason: 40 };
+
+/** Marks out of 100: each section's share of correct answers times its marks. */
+function prelimsMarks(sections: SectionResult[]): number {
+  return Math.round(sections.reduce((a, s) => a + (s.total ? (s.raw / s.total) * (SECTION_MARKS[s.section] ?? 0) : 0), 0));
+}
 
 export const IBPSPO: ExamV2Config = {
   id: "ibpspo",
@@ -38,7 +48,7 @@ export const IBPSPO: ExamV2Config = {
       shortName: "English",
       modules: [{ module: 1, questionCount: 30, timeLimit: minutes(20) }],
       directions:
-        "30 questions in 20 minutes: a reading comprehension passage, a para jumble, a cloze test, fillers, error spotting and sentence improvement. You can move between questions and flag them inside this section, but once the section closes you cannot come back to it. The real exam takes a quarter mark off for each wrong answer; this mock test does not.",
+        "30 questions in 20 minutes: a reading comprehension passage, a para jumble, a cloze test, fillers, error spotting and sentence improvement. You can move between questions and flag them inside this section, but once the section closes you cannot come back to it. Each question is worth one mark. The real exam takes a quarter of a question's marks off for each wrong answer; this mock test does not.",
       scale: percentScale(30),
       domains: ["engReading", "engCloze", "engGrammar"],
     },
@@ -89,7 +99,7 @@ export const IBPSPO: ExamV2Config = {
     { key: "puzzles", name: "Puzzles and Seating", section: "reason", domains: ["rsPuzzle"], blurb: "Linear and circular seating, floors, boxes, schedules and ranking puzzles, five questions each." },
     { key: "verbal", name: "Coding, Relations and Directions", section: "reason", domains: ["rsVerbal"], blurb: "Coding-decoding, blood relations, direction sense, order and ranking, and the alphabet." },
   ],
-  composite: { name: "Score out of 100", min: 0, max: 100, combine: overallPercent },
+  composite: { name: "Marks out of 100", min: 0, max: 100, combine: prelimsMarks },
   defaultGoal: 70,
   goalChoices: [55, 60, 70, 80, 90],
   goalNotes: {
@@ -109,6 +119,6 @@ export const IBPSPO: ExamV2Config = {
       "Goal hit. You are ready for the Prelims.",
     ],
     sourceLine: "Original practice questions on the IBPS PO Preliminary Examination pattern (English, Quantitative Aptitude and Reasoning Ability). Not affiliated with or endorsed by IBPS.",
-    scoreNote: "Score out of 100, one mark per correct answer, with no negative marking. The real Prelims deducts a quarter mark for each wrong answer and sets a cutoff for each section and for the total every year, so skip questions you would only be guessing at and keep every section above its cutoff.",
+    scoreNote: "Marks out of 100, weighted like the real Prelims: English 30 questions for 30 marks, Quantitative Aptitude 35 for 30 marks and Reasoning Ability 35 for 40 marks, with no negative marking. The real Prelims deducts a quarter of the question's marks for each wrong answer and sets a cutoff for each section and for the total every year, so skip questions you would only be guessing at and keep every section above its cutoff.",
   },
 };

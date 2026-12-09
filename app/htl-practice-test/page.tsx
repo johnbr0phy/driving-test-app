@@ -16,9 +16,9 @@ const siteUrl = SITE_URL;
 
 const title = "Free HTL Practice Test 2026 - ASCP Histotechnologist";
 const metaDescription =
-  "Free ASCP HTL and HT practice tests: 214 questions on the 2025 content guideline, covering fixation, processing, microtomy, staining and lab operations.";
+  "Free ASCP HTL and HT practice tests: 214 questions on the 2026 content guideline, covering fixation, processing, microtomy, staining and lab operations.";
 const description =
-  "Free ASCP HTL and HT practice tests with 214 questions weighted to the official 2025 content guideline. Fixation, processing, embedding, microtomy, staining, and lab operations with instant feedback.";
+  "Free ASCP HTL and HT practice tests with 214 questions weighted to the official 2026 content guideline. Fixation, processing, embedding, microtomy, staining, and lab operations with instant feedback.";
 
 export const metadata: Metadata = {
   title,
@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     q: "What topics does the HTL exam cover?",
-    a: "Staining (30 to 40 percent), Fixation (15 to 25 percent), Embedding and Microtomy (15 to 25 percent), Processing (10 to 20 percent), and Laboratory Operations (10 to 15 percent), per the ASCP BOC content guideline revised September 2025.",
+    a: "Staining (30 to 40 percent), Fixation (15 to 25 percent), Embedding and Microtomy (15 to 25 percent), Processing (10 to 20 percent), and Laboratory Operations (10 to 15 percent), per the ASCP BOC content guideline revised June 24, 2026.",
   },
   {
     q: "Does this work for the HT exam too?",
@@ -175,7 +175,7 @@ export default function HTLLandingPage() {
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
                 The ASCP Board of Certification publishes the exact weighting of the HT and HTL
-                exams (guideline revised September 2025). Every practice test here follows it.
+                exams (guideline revised June 24, 2026). Every practice test here follows it.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

@@ -13,6 +13,13 @@ No item needs a figure: chart symbols, METAR/TAF strings and performance numbers
 - Three answer choices per question (A, B, C), as on all FAA airman knowledge tests.
 - Knowledge test result valid 24 calendar months (14 CFR 61.39).
 
+- FAA Airman Testing Community Advisory, November 2026 Special Edition
+  https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf
+  fetched 2026-12-09. Graphics Conversion Project: the FAA is embedding images directly in test
+  questions; Private Pilot is listed among the exams that feature questions with embedded images.
+  No date is set for removing the testing supplements, which candidates can still use until then.
+  Facts and landing now say figures come from the supplement or are embedded in the question.
+
 ## Content sources
 - Private Pilot for Airplane Category ACS, FAA-S-ACS-6C (effective May 31, 2024): knowledge areas and elements.
 - Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023): aerodynamics, systems, instruments,

@@ -46,11 +46,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the FortiGate Administrator exam?",
-    a: "It is Fortinet's certification exam for people who set up and run FortiGate next-generation firewalls. The current version is called Fortinet NSE 4 - FortiOS 7.6 Administrator and is written for FortiOS 7.6.0. It replaced the FCP - FortiGate 7.6 Administrator exam (FCP_FGT_AD-7.6), the core exam toward the Fortinet Certified Professional in Network Security, and you take it through Pearson VUE.",
+    a: "It is Fortinet's certification exam for people who set up and run FortiGate next-generation firewalls. This practice follows Fortinet NSE 4 - FortiOS 7.6 Administrator, written for FortiOS 7.6.0, which Fortinet offers until February 28, 2027 alongside the newer NSE 4 - FortiOS 8.0 Administrator. The 7.6 exam replaced the FCP - FortiGate 7.6 Administrator exam (FCP_FGT_AD-7.6), the core exam toward the Fortinet Certified Professional in Network Security, and you take it through Pearson VUE.",
   },
   {
     q: "How many questions are on the NSE 4 FortiOS 7.6 Administrator exam?",
-    a: "Fortinet's exam page gives 50 to 55 questions in 100 minutes, in English or Japanese. The older FCP_FGT_AD-7.6 description gave 50 questions in 90 minutes. The result is pass or fail and Fortinet does not publish a passing score, so the 70% line on each 50-question practice test here is Tigertest's readiness target, not Fortinet's cut score.",
+    a: "Fortinet's exam page gives 50 to 55 questions in 100 minutes for FortiOS 7.6, in English or Japanese, and 50 to 60 questions in 100 minutes, in English only, for FortiOS 8.0. The older FCP_FGT_AD-7.6 description gave 50 questions in 90 minutes. The result is pass or fail and Fortinet does not publish a passing score, so the 70% line on each 50-question practice test here is Tigertest's readiness target, not Fortinet's cut score.",
   },
   {
     q: "What topics does the exam cover and how are they weighted?",
@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "Is SSL VPN on the FortiOS 7.6 exam?",
-    a: "The older FCP - FortiGate 7.6 Administrator description listed SSL VPN, but the current NSE 4 - FortiOS 7.6 Administrator outline lists only IPsec VPN, and FortiOS 7.6.3 removed SSL VPN tunnel mode. This bank covers IPsec only. Fortinet has also announced an NSE 4 - FortiOS 8.0 Administrator exam as coming soon, so check the exam page before you book.",
+    a: "The older FCP - FortiGate 7.6 Administrator description listed SSL VPN, but the current NSE 4 - FortiOS 7.6 Administrator outline lists only IPsec VPN, and FortiOS 7.6.3 removed SSL VPN tunnel mode. This bank covers IPsec only. The NSE 4 - FortiOS 8.0 Administrator exam is now available and gives deployment and system configuration 25 to 35%; it adds topics this bank does not cover, such as FortiAI and GenAI on the CLI, DLP for GenAI chatbots, TLS 1.3 VPN negotiation and quantum-safe IPsec. The 7.6 exam is available until February 28, 2027, so check which version you book.",
   },
   {
     q: "Are these real Fortinet exam questions?",
@@ -155,7 +155,7 @@ export default function FortigateLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests at the Real Pace</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four tests of 50 questions in the real exam&apos;s topic weights. The real exam is 50 to 55 questions in 100 minutes, so give each test about 90 minutes. No question appears in more than one test, and every answer is explained. Aim for 70% or better.
+                Four tests of 50 questions in the real exam&apos;s topic weights. The FortiOS 7.6 exam is 50 to 55 questions in 100 minutes, so give each test about 90 minutes. No question appears in more than one test, and every answer is explained. Aim for 70% or better.
               </p>
             </div>
           </div>

@@ -5,7 +5,8 @@ import { percentScale, overallPercent } from "../scales";
 // Pilot Airplane ACS (FAA-S-ACS-6C, effective May 31, 2024): 60 multiple-choice
 // questions with three options (A, B, C), 2.0 hours allotted (cut from 2.5
 // hours on April 24, 2023), 70 percent to pass, minimum age 15. The real test
-// uses a figure supplement (sectional excerpts, performance charts); this bank
+// uses figures (sectional excerpts, performance charts), from the testing supplement or, per the
+// FAA's November 2026 ATCA, embedded in the question; this bank
 // has no figure-dependent items, so chart readings and performance data are
 // given in words or numbers in the stem. Weighting by ACS knowledge area per
 // test: regulations 9, airspace and airport operations 8, weather theory 7,

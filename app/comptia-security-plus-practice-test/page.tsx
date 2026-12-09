@@ -73,7 +73,7 @@ const jsonLd = {
           name: "How many questions are on the Security+ exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Up to 90 questions in 90 minutes, mixing multiple choice, multiple response and performance-based items. The passing score is 750 on a scale of 100 to 900. SY0-701 is the current version through at least 2026.",
+            text: "Up to 90 questions in 90 minutes, mixing multiple choice, multiple response and performance-based items. The passing score is 750 on a scale of 100 to 900. That is the same on SY0-701 (V7) and on SY0-801 (V8), which launched on November 17, 2026.",
           },
         },
         {
@@ -97,7 +97,7 @@ const jsonLd = {
           name: "Which version is this for?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "SY0-701, which launched in November 2023 and replaced SY0-601 in July 2024. Domain names and weights match the SY0-701 objectives.",
+            text: "SY0-701 (V7). Domain names and weights match the SY0-701 objectives. CompTIA launched SY0-801 (V8) on November 17, 2026 and recommends it; the English SY0-701 exam stays on offer until June 11, 2027 and translated versions until August 13, 2027. V8 reweights the five domains and adds AI-related risks, which this bank does not cover.",
           },
         },
         {
@@ -274,7 +274,7 @@ export default function SecplusLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the Security+ exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Up to 90 questions in 90 minutes, mixing multiple choice, multiple response and performance-based items. The passing score is 750 on a scale of 100 to 900. SY0-701 is the current version through at least 2026.
+              Up to 90 questions in 90 minutes, mixing multiple choice, multiple response and performance-based items. The passing score is 750 on a scale of 100 to 900. That is the same on SY0-701 (V7) and on SY0-801 (V8), which launched on November 17, 2026.
             </p>
           </div>
           <div>
@@ -292,7 +292,7 @@ export default function SecplusLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which version is this for?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              SY0-701, which launched in November 2023 and replaced SY0-601 in July 2024. Domain names and weights match the SY0-701 objectives.
+              SY0-701 (V7). Domain names and weights match the SY0-701 objectives. CompTIA launched SY0-801 (V8) on November 17, 2026 and recommends it; the English SY0-701 exam stays on offer until June 11, 2027 and translated versions until August 13, 2027. V8 reweights the five domains and adds AI-related risks, which this bank does not cover.
             </p>
           </div>
           <div>

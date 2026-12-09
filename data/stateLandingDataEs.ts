@@ -43,7 +43,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     testGivenBy: "Policía Estatal de Arkansas",
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas el examen de conocimientos, debes esperar cinco días calendario antes de repetirlo.",
-    handbookUrl: "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf",
+    handbookUrl: "https://media.ark.org/dps/Arkansas-DL-Study-Guide-English_11122026.pdf",
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
       "Arkansas permite permisos de aprendizaje a los 14 años con el consentimiento de un padre o tutor.",
@@ -258,7 +258,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
       "Maine requiere 70 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
-    onlineTestInfo: "Los exámenes escritos se ofrecen con cita programada en las sucursales de Motor Vehicle."
+    onlineTestInfo: "Los exámenes escritos se ofrecen con cita programada en las sucursales de Motor Vehicle. El examen de conocimientos digital se da en inglés, español, francés, francés canadiense, portugués, árabe, somalí, suajili y lingala en 13 sucursales, y desde el 1 de febrero de 2026 el BMV ofrece un intérprete gratuito para otros idiomas."
   },
   MD: {
     retakeWaitTime: "7 días",
@@ -607,7 +607,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     notableRules: [
       "Washington requiere una licencia intermedia (IDL) para todos los conductores nuevos menores de 18 años, con restricciones de pasajeros y conducción nocturna.",
       "Los titulares de permiso deben mantener el permiso por al menos 6 meses y completar un entrenamiento de conducción aprobado.",
-      "Washington requiere un mínimo de 50 horas de práctica de conducción supervisada (10 de noche)."
+      "Washington requiere un mínimo de 50 horas de práctica de conducción supervisada (10 de noche).",
+      "Desde el 1 de noviembre de 2026, quienes solicitan su primera licencia de Washington antes de cumplir 25 años deben aprobar un curso gratuito en línea sobre seguridad en zonas de obras y ante personal de emergencia para obtener la licencia."
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "Programa el examen de conocimientos de Washington en un centro de capacitación y exámenes de conducir."

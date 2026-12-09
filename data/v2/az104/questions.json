@@ -968,16 +968,16 @@
     "skill": "Disk encryption",
     "difficulty": 3,
     "format": "single",
-    "stem": "Azure Disk Encryption is being set up on a VM. Where must the key vault that holds its keys be?",
-    "explanation": "Azure Disk Encryption needs the key vault in the same region and subscription as the VM. It uses BitLocker on Windows and DM-Crypt on Linux.",
+    "stem": "Encryption at host is turned on for a VM that is already running. What must happen before its data is encrypted on the host?",
+    "explanation": "An existing VM must be deallocated and reallocated to be encrypted at host. The host does the encryption, so no guest extension is involved and the VM's CPU is not used.",
     "options": [
-      "A separate subscription",
-      "The VM's region and subscription",
-      "Any region, as long as it's one tenant",
-      "A paired region, for resilience"
+      "Deallocate the VM, then start it again",
+      "Move the VM to a new resource group",
+      "Install a guest encryption extension",
+      "Restart Windows from inside the guest"
     ],
     "correct": [
-      1
+      0
     ]
   },
   {

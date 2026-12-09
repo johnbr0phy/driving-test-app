@@ -71,7 +71,7 @@ const jsonLd = {
           name: "What is the Class 2 theory test?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It is the computer theory test you pass to get a Class 2 learner licence in New Zealand, the first step to driving a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg. You need a full Class 1 licence first. The questions come from the Official New Zealand Road Code for heavy vehicle drivers.",
+            text: "It is the computer theory test you pass to get a Class 2 learner licence in New Zealand, the first step to driving a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. The questions come from the Official New Zealand Road Code for heavy vehicle drivers.",
           },
         },
         {
@@ -273,7 +273,7 @@ export default function NzClass2LicenceLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the Class 2 theory test?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It is the computer theory test you pass to get a Class 2 learner licence in New Zealand, the first step to driving a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg. You need a full Class 1 licence first. The questions come from the Official New Zealand Road Code for heavy vehicle drivers.
+              It is the computer theory test you pass to get a Class 2 learner licence in New Zealand, the first step to driving a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. The questions come from the Official New Zealand Road Code for heavy vehicle drivers.
             </p>
           </div>
           <div>

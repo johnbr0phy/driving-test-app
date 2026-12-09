@@ -7867,13 +7867,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   mppolice: {
     answer:
-      "The MP Police Constable written exam is the Police Constable Recruitment Test of the Madhya Pradesh Employees Selection Board (MPESB). Guides report 100 objective questions worth 1 mark each, 100 marks in all, in 2 hours, with no negative marking, in three parts: General Knowledge and Reasoning 40, Intellectual and Mental Ability 30, and Science and Simple Arithmetic 30. The latest recruitment, for 7,500 posts, held its online written exam from 30 October 2025; candidates shortlisted on written marks go on to the physical tests.",
+      "The MP Police Constable written exam is the Police Constable Recruitment Test of the Madhya Pradesh Employees Selection Board (MPESB). Guides report 100 objective questions worth 1 mark each, 100 marks in all, in 2 hours, with no negative marking, in three parts: General Knowledge and Reasoning 40, Intellectual and Mental Ability 30, and Science and Simple Arithmetic 30. The 2025 recruitment, for 7,500 posts, held its online written exam from 30 October 2025; candidates shortlisted on written marks go on to the physical tests. Check MPESB for the current recruitment and its rule book.",
     rows: [
       { label: "Questions", value: "100 objective (1 mark each, 100 marks)" },
       { label: "Time", value: "2 hours" },
       { label: "Parts", value: "GK and Reasoning 40, Intellectual and Mental Ability 30, Science and Simple Arithmetic 30" },
       { label: "Negative marking", value: "None (per guides)" },
-      { label: "Latest exam", value: "From 30 October 2025, online (7,500 posts)" },
+      { label: "2025 recruitment", value: "Online exam from 30 October 2025 (7,500 posts); check MPESB for the current one" },
       { label: "Next stages", value: "Physical tests, document verification and medical" },
       { label: "Given by", value: "Madhya Pradesh Employees Selection Board (MPESB)" },
     ],
@@ -8553,11 +8553,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   nzheavy: {
     answer:
-      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg. You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the pass mark reported for the heavy learner test; check the official count and pass mark with NZTA.",
+      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the pass mark reported for the heavy learner test; check the official count and pass mark with NZTA.",
     rows: [
       { label: "Licence", value: "Class 2 learner licence (medium rigid vehicles)" },
       { label: "You need first", value: "A full Class 1 (car) licence" },
-      { label: "Vehicles covered", value: "Rigid over 6,000 kg up to 18,000 kg GLW; combinations up to 12,000 kg" },
+      { label: "Vehicles covered", value: "Rigid over 6,000 kg up to 18,000 kg GLW; combinations up to 12,000 kg (different limits for some low and zero-emission vehicles)" },
       { label: "Practice target", value: "33 of 35 (reported; check with NZTA)" },
       { label: "Work time", value: "5.5 h then 30 min break; 13 h a work day; 70 h then 24 h off" },
       { label: "Run by", value: "NZTA Waka Kotahi" },

@@ -76,6 +76,26 @@
     "https://cpr.heart.org/en/resources/faqs/course-updates"
    ]
   },
+  "acsmcpt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ACSM site pages returned 403, so a search snippet on the official acsm.org domain was used. It shows ACSM adds a first aid training requirement for all certifications starting in 2027; no new CPT outline or format change was announced.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "ACSM adds a first aid training requirement to the eligibility rules for all ACSM certifications, including CPT, alongside current adult CPR/AED, starting in 2027.",
+     "affects": "Eligibility and prerequisites text on the landing, FAQ and examFacts (currently only CPR/AED).",
+     "source": "https://acsm.org/wp-content/uploads/ACSM-Candidate-Handbook.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://acsm.org/wp-content/uploads/ACSM-Candidate-Handbook.pdf",
+    "https://acsm.org/certification/get-certified/personal-trainer/"
+   ]
+  },
   "act": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -190,6 +210,25 @@
    "summary": "The CASB portal returned 403, so no official page could be read; the intake 01/2027 notification was only seen on a third-party copy and an unofficial prep site mentions intake 02/2027, so nothing is confirmed.",
    "changes": [],
    "checked": []
+  },
+  "ahip": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The CMS CY2027 agent and broker training guidelines are what the bank already uses, and the AHIP site says the course is prepared for plan year 2027 with no format change stated; one search found only carrier-acceptance news from third parties, nothing official on a changed exam.",
+   "changes": [],
+   "checked": [
+    "https://www.cms.gov/files/document/cy2027-agent-broker-training-testing-guidelines-pdf.pdf",
+    "https://www.ahipmedicaretraining.com/"
+   ]
+  },
+  "ai200": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the AI-200 study guide (page updated 2026-11-30): same four domains and weights, 700 passing score, no retirement or 2027 skills-measured date. A search found no AI-200 update.",
+   "changes": [],
+   "checked": [
+    "https://learn.microsoft.com/credentials/certifications/resources/study-guides/ai-200"
+   ]
   },
   "ai901": {
    "scannedAt": "2026-12-09",
@@ -380,6 +419,23 @@
     "https://apcentral.collegeboard.org/courses/ap-history-exam-updates"
    ]
   },
+  "ardmsspi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Inteleos SPI exam page (about 110 questions, 2 hours, 555 pass, $275 fee) and ran one search; the outline PDF was unreadable. No SPI change for 2027 found; new outlines were announced only for AB (May 2027) and BR, not SPI.",
+   "changes": [],
+   "checked": [
+    "https://www.inteleos.org/exam/sonography-principles-and-instrumentation/",
+    "https://www.inteleos.org/wp-content/uploads/2026/06/Exam-Fee-Schedule.pdf"
+   ]
+  },
+  "armedguard": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The BSIS Firearms Training Manual PDF could not be read as text (compressed binary), and no other official page was read; no change found.",
+   "changes": [],
+   "checked": []
+  },
   "arrt": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -426,6 +482,15 @@
    "checked": [
     "https://www.arrt.org/news",
     "https://www.arrt.org/pages/earn-arrt-credentials/credential-options/mri"
+   ]
+  },
+  "asa101": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ASA 101 certification page; it announces no 2027 change to standards, exam or fees. A search of ASA domains found nothing for 2027 (only an earlier Sailing Made Easy second edition release).",
+   "changes": [],
+   "checked": [
+    "https://americansailing.com/certifications/asa-101-keelboat-sailing-1/"
    ]
   },
   "ascpht": {
@@ -538,6 +603,15 @@
    "checked": [
     "https://www.dnr.state.mn.us/safety/vehicle/atv/index.html",
     "https://www.dnr.state.mn.us/Regulations/OHV"
+   ]
+  },
+  "auasbestos": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "WorkSafe ACT page returned 403; read it via one search on its own domain (snippet). It lists 11084NAT as current 19/08/2022 to 18/08/2027 with no announced renewal, replacement or other 2027 change (accreditation end date only, not a decided sunset).",
+   "changes": [],
+   "checked": [
+    "https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/dangerous-goods-and-hazardous-substances/asbestos/asbestos-awareness-training"
    ]
   },
   "aucit": {
@@ -809,6 +883,15 @@
     "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/saa-03-revisions.html"
    ]
   },
+  "awssoa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SOA-C03 revisions page: versions 1.0, 1.1 (2026-06-01) and 1.2 (2026-10-29) only; nothing announced for 2027, and the brief already cites guide 1.2.",
+   "changes": [],
+   "checked": [
+    "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/soa-03-revisions.html"
+   ]
+  },
   "az104": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -1024,6 +1107,15 @@
     "https://csbc.bihar.gov.in/Syllabus.htm"
    ]
   },
+  "bloodborne": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "OSHA's 1910.1030 page shows the last amendment as May 14, 2019 and announces no revision or 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030"
+   ]
+  },
   "boating": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1111,6 +1203,17 @@
     "https://red-seal.ca/eng/trades/carpenters/exam-weightings.shtml"
    ]
   },
+  "caccw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Penal Code 26165 and the DOJ CCW instructor page show no change to course length, topics or exam for 2027. A county page (not official source) says AB 1948 lets CCW licenses run up to three years from 1 Jan 2027; leginfo returned 403 and the DOJ page did not mention it, so it is not listed.",
+   "changes": [],
+   "checked": [
+    "https://california.public.law/codes/penal_code_section_26165",
+    "https://oag.ca.gov/firearms/ccwcert",
+    "https://oag.ca.gov/firearms/regs/ccwl"
+   ]
+  },
   "cacit": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1128,6 +1231,16 @@
    "changes": [],
    "checked": [
     "https://www.bcwf.bc.ca/core/"
+   ]
+  },
+  "cacsc1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "CSI exam-credits and CSC pages show 100 questions, 2 hours, 60%, 3 attempts unchanged and no 2027 dates; unofficially, CIRO's grandfathering cut-off of 2027-01-01 concerns legacy-course approval only. FAQ page 404.",
+   "changes": [],
+   "checked": [
+    "https://www.csi.ca/en/learning/courses/csc/exam-credits",
+    "https://www.csi.ca/en/learning/courses/csc"
    ]
   },
   "cadc": {
@@ -1239,6 +1352,13 @@
     "https://www.mpi.mb.ca/en/PDFs/completehandbook.pdf"
    ]
   },
+  "cams": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "ACAMS pages were not fetchable (403 earlier); search snippets of acams.org showed only current eligibility, retake and recertification info, and a possible 'upgraded CAMS program' on a Chinese page that could not be verified.",
+   "changes": [],
+   "checked": []
+  },
   "cans": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1317,6 +1437,25 @@
    "summary": "saaq.gouv.qc.ca blocks automated fetches (bot check). One search on SAAQ domains returned snippets matching the current description (three-part multiple choice, 10-month learner licence, 28-day retake) with nothing about 2027; no page could be read in full.",
    "changes": [],
    "checked": []
+  },
+  "caribo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "RIBO's Level 1 page shows no 2027 change, but its retake rule (two attempts within three months per provider, then a three-month wait) and provider name (Insurance Institute of Canada) differ from what Tigertest states (8-month wait, Insurance Institute of Ontario). Fees page not read.",
+   "changes": [
+    {
+     "date": "2026-12-09",
+     "kind": "notice",
+     "what": "RIBO now states candidates may write twice within three months per provider, then wait three months (not 8 months), and names the Insurance Institute of Canada as a provider.",
+     "affects": "Retakes line and exam providers line in the spec facts, landing and FAQ.",
+     "source": "https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/"
+   ]
   },
   "carscook": {
    "scannedAt": "2026-12-09",
@@ -1584,6 +1723,16 @@
     "https://www.ahima.org/media/ecklaulp/css-exam-content-outline-1-1.pdf"
    ]
   },
+  "ccsp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ISC2 outline page and June 2026 news confirm the outline effective 2026-08-01 (3 hours, 100-150 items, 700/1000) and mention no 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+    "https://www.isc2.org/insights/2026/06/isc2-ccsp-exam-outline-revised"
+   ]
+  },
   "ccst": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -1704,6 +1853,15 @@
     "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam"
    ]
   },
+  "cfe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "ACFE's blueprint page says the new three-section exam launched June 2, 2026 (already what Tigertest states) and announces nothing for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.acfe.com/cfe-credential/about-the-cfe-exam/exam-blueprint"
+   ]
+  },
   "cfp": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -1731,6 +1889,26 @@
    "changes": [],
    "checked": [
     "https://www.ag.ch/de/verwaltung/dvi/strassenverkehr/fuehrerpruefung/theoriepruefung/basis-theoriepruefung"
+   ]
+  },
+  "cia1": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The IIA CIA page announces a price change from 4 January 2027 (amounts not shown; current Part 1 member $310, non-member $445 per search snippet on the official domain). No format or syllabus change for 2027 found; the page mentions a move to the 2025 syllabus for translated exams.",
+   "changes": [
+    {
+     "date": "2027-01-04",
+     "kind": "fee",
+     "what": "CIA exam pricing changes starting 4 January 2027; new amounts not published on the page read.",
+     "affects": "Any exam fee stated for CIA Part 1.",
+     "source": "https://www.theiia.org/en/certifications/cia/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.theiia.org/en/certifications/cia/",
+    "https://www.theiia.org/en/certifications/cia/exam-prep-resources/exam-syllabus/"
    ]
   },
   "cisa": {
@@ -1825,6 +2003,17 @@
    "changes": [],
    "checked": [
     "https://www.nhanow.com/certifications/medical-administrative-assistant"
+   ]
+  },
+  "cmsrn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the MSNCB CMSRN certification page, fees page and AMSN exam update page; the 2023 blueprint, 150 questions, standard score 95 and fees ($394 initial) are unchanged and nothing is announced for 2027. A search found only a CAVRN (different exam) outline change for January 2027 and an unverified third-party claim about recertification grace period.",
+   "changes": [],
+   "checked": [
+    "https://www.msncb.org/CMSRN/Certification",
+    "https://amsn.org/Certification/CMSRN-Update",
+    "https://msncb.org/CMSRN/Exam-Processes-Scheduling-and-Fees"
    ]
   },
   "cna": {
@@ -1931,6 +2120,16 @@
    "checked": [
     "https://nictesting.org/",
     "https://nictesting.org/exam-resources/"
+   ]
+  },
+  "cota": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NBCOT's exam outline and Foundations pages and searched once; the 2022 COTA content outline (in use since January 2024) remains current and no 2027 outline, format, fee or policy change is announced.",
+   "changes": [],
+   "checked": [
+    "https://www.nbcot.org/exam-info/exam-outline",
+    "https://www.nbcot.org/exam-info/foundations"
    ]
   },
   "cpaaud": {
@@ -2085,6 +2284,25 @@
    "checked": [
     "https://info.nhanow.com/mediacenter/coming-soon-new-cpcta-certification-exam-study-materials",
     "https://www.nhanow.com/certifications/patient-care-technician"
+   ]
+  },
+  "cpp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the PayrollOrg CPP page: outline, format and fee unchanged, but exams from September 4, 2027 test federal law in effect January 1, 2027.",
+   "changes": [
+    {
+     "date": "2027-09-04",
+     "kind": "law",
+     "what": "CPP exams from September 4, 2027 to September 1, 2028 are based on federal law in effect as of January 1, 2027 (previous window used January 1, 2026).",
+     "affects": "Law-year statements and any 2026 figures (wage bases, rates, limits) in the bank and exam facts; the Sept 5, 2026 to Sept 3, 2027 window wording.",
+     "source": "https://payroll.org/certification/certified-payroll-professional-(cpp)",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://payroll.org/certification/certified-payroll-professional-(cpp)"
    ]
   },
   "cpr": {
@@ -2381,6 +2599,15 @@
     "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html"
    ]
   },
+  "defisch": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The LfL Bavaria Fischerprüfung page shows the online format and pass criteria unchanged and mentions nothing for 2027; the Ausbildungsplan valid from 1 Oct 2026 is already the bank's source. One search found no 2027 fee or catalogue change.",
+   "changes": [],
+   "checked": [
+    "https://www.lfl.bayern.de/ifi/fischerpruefung/index.php"
+   ]
+  },
   "deheilpr": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -2427,6 +2654,16 @@
    "checked": [
     "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/kabinett-startet-reform-fahrschulausbildung-2431088",
     "https://fahrerlaubnis.tuev-dekra.de/en/"
+   ]
+  },
+  "desbf": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ELWIS Sportbootfuehrerschein page (Stand 03.12.2025) and Bewertungsschluessel (Stand 31.10.2022); no 2027 change announced and question catalogues still dated 01.08.2023.",
+   "changes": [],
+   "checked": [
+    "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Sportbootfuehrerscheine-node",
+    "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node"
    ]
   },
   "detheorie": {
@@ -3601,6 +3838,16 @@
     "https://www.faa.gov/training_testing/testing/acs/commercial_airplane_acs_7.pdf"
    ]
   },
+  "faafoi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "faa.gov pages returned 403; one search on faa.gov showed FAA-S-ACS-25 (Nov 2023) still current, FOI table unchanged (50 questions, 1.5 h, 70), and a Nov 2026 advisory says the PSI contract does not change question content. Nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.faa.gov/training_testing/testing/acs/cfi_airplane_acs_25.pdf",
+    "https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf"
+   ]
+  },
   "faaifr": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -3657,6 +3904,15 @@
    "changes": [],
    "checked": [
     "https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010"
+   ]
+  },
+  "ffii": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Pennsylvania OSFC certifications page; a search returned only pa.gov OSFC documents: all use NFPA 1010 (2024); no 2027 change announced (only a March 1, 2026 Acadis portal requirement, already past). Handbook PDF URL returned 404.",
+   "changes": [],
+   "checked": [
+    "https://www.pa.gov/agencies/osfc/pa-firefighters/certifications.html"
    ]
   },
   "fihunt": {
@@ -3897,6 +4153,17 @@
     "https://training.fortinet.com/local/staticpage/view.php?page=nse_1"
    ]
   },
+  "foundreading": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the MTEL 190 test information guide (100 MC plus 2 open response, 4 hours, passing score 240) and two Massachusetts DESE news pages; no 2027 framework or format change for Foundations of Reading is announced (the March 2027 operational date applies to other MTEL fields, not this one). A secondary source says NES states renamed code 190 to 890 in September 2025 with identical content.",
+   "changes": [],
+   "checked": [
+    "https://www.mtel.nesinc.com/Content/StudyGuide/MA_SG_OBJ_190.htm",
+    "https://www.doe.mass.edu/news/news.aspx?id=27570",
+    "https://www.doe.mass.edu/news/news.aspx?id=26277"
+   ]
+  },
   "fpc": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -4117,6 +4384,15 @@
     "https://www.ged.com/about_test/"
    ]
   },
+  "genaileader": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Google certification page (50-60 questions, 90 min, $99, English/Japanese/Spanish, four domains) and found one search snippet; the exam guide PDF was unreadable. No dated 2027 change announced; only a general note that exams are updated for Next '26 product changes.",
+   "changes": [],
+   "checked": [
+    "https://cloud.google.com/learn/certification/generative-ai-leader"
+   ]
+  },
   "gmat": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -4298,6 +4574,16 @@
     "https://www.td.gov.hk/en/public_services/licences_and_permits/driving_test/wt/sowt/index.html"
    ]
   },
+  "hkeaqe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the EAA exam arrangements page (EAQE 30+20, 3 h, $900; SQE 40+10, 2.5 h, $650; 60% in both parts) and a search snippet on the official domain; the Sept 2026 handbook shows the same. No 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.eaa.org.hk/en-us/Examination/Exam",
+    "https://www.eaa.org.hk/Portals/0/Sections/Exam/Handbook/PBE_HB_202609_eng.pdf"
+   ]
+  },
   "hkiiqe1": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -4305,6 +4591,16 @@
    "changes": [],
    "checked": [
     "https://www.peak.edu.hk/exam/en/iiqe"
+   ]
+  },
+  "hkiiqe3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the PEAK study notes page (Paper III still lists the 2022 Edition) and the IIQE handbook effective Sept 2026; neither announces a 2027 outline, format, fee or notice change. One search found nothing.",
+   "changes": [],
+   "checked": [
+    "https://www.peak.edu.hk/exam/en/studynotes",
+    "https://www.peak.edu.hk/exam/en/doc/IIQE_handbook_English_202609.pdf"
    ]
   },
   "hklesfi1": {
@@ -4670,6 +4966,16 @@
    "changes": [],
    "checked": [
     "https://iimcat.ac.in"
+   ]
+  },
+  "ilccl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ISP CCL FAQ (via its redirect to ispfsb.com): 16-hour training, 30-round live fire, 3-hour renewal, $150 resident fee, 5-year term all match Tigertest, and no 2027 change is announced. A search found only unpassed bills (HB3139 lifetime license, HB1131 and HB3692 fees), not official announcements of change.",
+   "changes": [],
+   "checked": [
+    "https://www.ispfsb.com/Public/Faq.aspx",
+    "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=3497&ChapterID=39"
    ]
   },
   "inbde": {
@@ -5284,6 +5590,16 @@
     "https://www.ncsbn.org/exams/nnaap-and-mace.page"
    ]
   },
+  "maltc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The mass.gov instructor page and curriculum notice returned 403; the official hearing notice (sec.state.ma.us) shows 515 CMR 3.00 amendments adding live fire had a hearing on July 7, 2026 with no effective date or 2027 date stated, which matches what Tigertest already says (proposed, live fire once in force). No dated 2027 change found.",
+   "changes": [],
+   "checked": [
+    "https://www.sec.state.ma.us/divisions/pubs-regs/hearings/pdf/6-19-26-NPH-515-CMR-3.00.pdf",
+    "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131P"
+   ]
+  },
   "mapgrowth": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5377,6 +5693,15 @@
    "changes": [],
    "checked": []
   },
+  "mpre": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NCBE's Preparing for the MPRE page (60 questions, 2 hours, Pearson test centers); a search showed NCBE's 2027 dates and registration pages keep the fee at $185 and announce no format or outline change. The PDF poster could not be read as text.",
+   "changes": [],
+   "checked": [
+    "https://www.ncbex.org/exams/mpre/preparing-mpre"
+   ]
+  },
   "mtcpc": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5459,6 +5784,15 @@
    "changes": [],
    "checked": [
     "https://prov-testing.github.io/nic_cib/nail_technology_national_theory_english.html"
+   ]
+  },
+  "nalacp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NALA's CP exam page: specifications are the 2024 version, format 120 questions (100 scored) in 3 hours unchanged, no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://nala.org/about-the-cp-exam/"
    ]
   },
   "naplan": {
@@ -5756,6 +6090,16 @@
     "https://nationalhomeinspectorexam.org/frequently-asked-questions-2/"
    ]
   },
+  "njcarry": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NJSP concealed carry page and Facts and FAQs: CCARE (50 rounds, 40 hits), classroom use of force and two-year permit term are unchanged and no 2026/2027 change is scheduled; only pending sensitive-places litigation (N.J.S.A. 2C:58-4.6) is noted, with no date.",
+   "changes": [],
+   "checked": [
+    "https://njsp.njoag.gov/concealed-carry-permit/",
+    "https://njsp.njoag.gov/concealed-carry-facts-faqs"
+   ]
+  },
   "nlbrom": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -5884,6 +6228,68 @@
     "https://www.vegvesen.no/en/driving-licences/driving-licence-holders/changes-to-driving-licence-rules-in-norway/when-and-why-changing-driving-licence-rules-in-norway/"
    ]
   },
+  "notary": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "No single owner exists, so I read two state official sources: California's Secretary of State 2027 Sample Workbook (maximum fees rise Jan 1, 2027) and Virginia's Secretary of the Commonwealth notary newsletter (new mandatory course and written exam from July 1, 2027). Other states' bills (Oklahoma, Illinois, Texas) were seen only unofficially and are not listed.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "fee",
+     "what": "California maximum notary fees rise: $20 per acknowledged signature and per jurat (previously $15).",
+     "affects": "State fee examples on notary fees; the generic note that fees vary by state.",
+     "source": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "law",
+     "what": "Virginia requires a mandatory notary education course and a written examination for initial commissions and recommissions, with training completed within 6 months before applying.",
+     "affects": "The list of states with a notary exam (Virginia becomes one) and the claim that only about a dozen states require an exam.",
+     "source": "https://www.commonwealth.virginia.gov/media/governorvirginiagov/secretary-of-the-commonwealth/pdf/notary/Notary-News-Letter-July-1-Changes-2026.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf",
+    "https://www.commonwealth.virginia.gov/media/governorvirginiagov/secretary-of-the-commonwealth/pdf/notary/Notary-News-Letter-July-1-Changes-2026.pdf"
+   ]
+  },
+  "notary-ca": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The Secretary of State's 2027 Sample Workbook states the maximum notary fees rise effective January 1, 2027 (acknowledgment and jurat $20, up from $15); the SOS pages show the 2026 Handbook as current with no exam format change or content switch date announced. The AB 1977 seal change was seen only unofficially (leginfo blocked), so it is not listed.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "fee",
+     "what": "Maximum fees a California notary may charge rise effective January 1, 2027 under Government Code 8211: $20 per signature acknowledged, $20 for a jurat, $20 for certifying a copy of a power of attorney, $35 for a deposition (plus $12 oath and $12 certificate).",
+     "affects": "Questions and facts on maximum notary fees (acknowledgment, jurat, certified power of attorney copy, deposition) and journal fee entries; old figure was $15 for acknowledgment and jurat.",
+     "source": "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://sos.ca.gov/notary/faqs/",
+    "https://sos.ca.gov/notary/handbook/",
+    "https://www.sos.ca.gov/notary",
+    "https://www.sos.ca.gov/notary/customer-alerts",
+    "https://notary.cdn.sos.ca.gov/forms/notary-education-sample-workbook-2027.pdf"
+   ]
+  },
+  "notary-ny": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NY Department of State Become a Notary Public page (exam $15, application $60, July-December 2026 schedule); no 2027 change announced. A search of dos.ny.gov and nysenate.gov found none either.",
+   "changes": [],
+   "checked": [
+    "https://dos.ny.gov/notary-public",
+    "https://dos.ny.gov/become-notary-public"
+   ]
+  },
   "nptept": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5914,6 +6320,15 @@
     "https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf"
    ]
   },
+  "nscacscs": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NSCA certification handbook effective July 1 2026 (the CSCS page gave 403); it announces no 2027 change, the CSCS outline is unchanged and the only future item is a CASCE degree requirement from 2030. One search found no 2027 revision.",
+   "changes": [],
+   "checked": [
+    "https://www.nsca.com/globalassets/certification/certification-pdfs/nsca-certification-handbook.pdf"
+   ]
+  },
   "nswsel": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -5932,6 +6347,16 @@
    "checked": [
     "https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-a-selective-high-school/get-ready-for-the-selective-high-school-placement-test",
     "https://education.nsw.gov.au/news/latest-news/applications-to-open-for-2027-selective-school-entry.html"
+   ]
+  },
+  "nyccw": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the gunsafety.ny.gov FAQ and the August 2022 minimum standards; neither announces a 2027 change. Only pending bills (instructor recertification, seated live fire) turned up, not enacted law.",
+   "changes": [],
+   "checked": [
+    "https://gunsafety.ny.gov/frequently-asked-questions-new-concealed-carry-law",
+    "https://gunsafety.ny.gov/firearm-safety-training-standards"
    ]
   },
   "nyctlc": {
@@ -6176,6 +6601,26 @@
     "https://www.nursingcouncil.org.nz/Public/Fees/NCNZ/Registration-section/Fees.aspx"
    ]
   },
+  "nzsitesafe": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read Site Safe's course page (two-year card, classroom/online/VR, Simplified Chinese online option, no 2027 course change) and its HSWA changes guide; WorkSafe's search snippet states the amended Health and Safety at Work Act takes effect 1 April 2027, but the Site Safe page says the bill was still in Parliament, so confidence is medium.",
+   "changes": [
+    {
+     "date": "2027-04-01",
+     "kind": "law",
+     "what": "The Health and Safety at Work Amendment Act refocuses duties on critical risks (Schedule 1A lists construction critical risks such as work at height, mobile plant, excavation, scaffolding) and adds ACOP-based compliance and officer due diligence changes.",
+     "affects": "Legal responsibilities and critical-risk topics (work at height, mobile plant, hazard controls) in the Foundation Passport bank; wording about PCBU and worker duties.",
+     "source": "https://www.worksafe.govt.nz/about-us/news-and-media/changes-to-the-health-and-safety-law/",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.sitesafe.org.nz/training/course/passport-building-construction/",
+    "https://www.sitesafe.org.nz/help-and-advice/guides-resources/practical-safety-advice/changes-to-the-health-and-safety-at-work-act/"
+   ]
+  },
   "oacp": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -6230,6 +6675,15 @@
    "changes": [],
    "checked": [
     "https://www.osssc.gov.in/Public/OSSSC/Default.aspx"
+   ]
+  },
+  "otr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NBCOT Foundations page; 2022 outline still current, practice analysis every five years, nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nbcot.org/exam-info/foundations"
    ]
   },
   "pakarmy": {
@@ -6619,6 +7073,15 @@
     "https://api.sejm.gov.pl/eli/acts/DU/2023/2659/text.html",
     "https://www.gov.pl/web/infrastruktura/reformujemy-system-egzaminowania-kierowcow",
     "https://www.gov.pl/web/infrastruktura/egzamin-na-prawo-jazdy"
+   ]
+  },
+  "plumberjourney": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read ICC 2021 National Contractor/Trades bulletin (published Oct 12 2026); the Dec 1 2026 70%/75% split is already stated by Tigertest; a separate 2024-edition bulletin exists but no 2027 change dated. One search found nothing on the exam.",
+   "changes": [],
+   "checked": [
+    "https://www.iccsafe.org/wp-content/uploads/2021-National_Contractor_Bulletin.pdf"
    ]
   },
   "pmiacp": {
@@ -7423,6 +7886,13 @@
     "https://americanmedtech.org/medical-assistant/rma-exam"
    ]
   },
+  "rncob": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "NCC pages (candidate guide PDF and exam details page) returned HTTP 503 both in the brief and on refetch; one search snippet from nccwebsite.org shows the 2026 guide's current outline and format and no announced 2027 change, but the pages themselves could not be read.",
+   "changes": [],
+   "checked": []
+  },
   "roadmed": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",
@@ -7720,6 +8190,26 @@
     "https://www.finra.org/registration-exams-ce/qualification-exams/series24"
    ]
   },
+  "series3": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NFA study outlines page states retake waiting periods for the five proficiency exams are reduced effective January 19, 2027 (Notice to Members I-26-21); FINRA's Series 3 page confirms 30 to 15 days after the first two failures and 180 to 60 days after the third, with no fee, format or outline change.",
+   "changes": [
+    {
+     "date": "2027-01-19",
+     "kind": "notice",
+     "what": "Retake waiting periods for the NFA proficiency exams including Series 3 are shortened (30 to 15 days after the first and second failed attempts, 180 to 60 days after the third).",
+     "affects": "Retake policy statements on the landing and FAQ; no question content, fee or pass mark.",
+     "source": "https://www.nfa.futures.org/registration-membership/study-outlines/index.html",
+     "confidence": "high",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.nfa.futures.org/registration-membership/study-outlines/index.html",
+    "https://www.finra.org/registration-exams-ce/qualification-exams/series3"
+   ]
+  },
   "series6": {
    "scannedAt": "2026-12-09",
    "verdict": "change",
@@ -7834,6 +8324,26 @@
    ],
    "checked": [
     "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
+   ]
+  },
+  "series79": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "FINRA's Series 79 page states retake waiting periods for FINRA qualification exams are reduced effective January 19, 2027; the content outline (Oct 2025), format, cost and passing score show no 2027 change.",
+   "changes": [
+    {
+     "date": "2027-01-19",
+     "kind": "notice",
+     "what": "Waiting periods for retaking FINRA qualification exams including Series 79 are reduced (FINRA's page for the same change lists 30 to 15 days after the first two failures and 180 to 60 days after the third).",
+     "affects": "Retake policy wording on the landing and FAQ; no question content, fee or passing score.",
+     "source": "https://www.finra.org/registration-exams-ce/qualification-exams/series79",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.finra.org/registration-exams-ce/qualification-exams/series79",
+    "https://www.finra.org/sites/default/files/2025-10/Series_79_Content_Outline.pdf"
    ]
   },
   "serverplus": {
@@ -7951,6 +8461,16 @@
    "checked": [
     "https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Online-Learning-Portal",
     "https://www.police.gov.sg/Media-Hub/News/2026/03/20260313_revised_test_fees_and_mandatory_road_assessment_for_class_3c_3ca_license"
+   ]
+  },
+  "sghi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCI HI exam details page (50 MCQ, 75 min, 70%, no resit limit, eBook only) and the regulatory notice (unreadable PDF); the HI 9th Edition took effect 22 Oct 2026 and is already in the bank's sources. One search found no 2027 fee or edition announcement.",
+   "changes": [],
+   "checked": [
+    "https://www.scicollege.org.sg/Exam/ExamDetails/HI",
+    "https://www.scicollege.org.sg/docs/IMP_REGULATORY.pdf"
    ]
   },
   "sgm5": {
@@ -8118,6 +8638,15 @@
    "changes": [],
    "checked": [
     "https://learn.snowflake.com/en/certifications/snowpro-core-c03/"
+   ]
+  },
+  "sphr": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read HRCI SPHR page; outline in effect since 2024, no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.hrci.org/our-programs/our-certifications/sphr"
    ]
   },
   "ssat": {
@@ -8374,6 +8903,15 @@
     "https://trcn.gov.ng/pqe-curriculum"
    ]
   },
+  "tsc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read NCCT forms page; 2024 TS-C detailed test plan still current, no newer plan listed.",
+   "changes": [],
+   "checked": [
+    "https://www.ncctinc.com/forms-and-documents"
+   ]
+  },
   "txadjuster": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -8393,6 +8931,17 @@
     "https://www.pearsonvue.com/us/en/tx/insurance.html",
     "https://www.tdi.texas.gov/agent/life-agent-apply.html",
     "https://www.tdi.texas.gov/agent/notices.html"
+   ]
+  },
+  "txltc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "DPS training FAQ states no 2027 change. One search surfaced a Texas Register adopted-rule listing on the official sos.state.tx.us domain (snippet only, page not readable) for LTC citizenship or immigration documentation, effective July 2026, which the brief does not mention.",
+   "changes": [],
+   "checked": [
+    "https://www.dps.texas.gov/section/handgun-licensing/faq/training-requirements",
+    "https://www.dps.texas.gov/section/handgun-licensing/previous-news-updates",
+    "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm"
    ]
   },
   "txpersonal": {
@@ -8527,6 +9076,15 @@
    "checked": [
     "https://walbrook.ac.uk/libf/professional-qualifications/your-professional-studies/improvements-cemap-from-30-september-2025",
     "https://www.walbrook.ac.uk/hubfs/files/documents/pe/cemap-qualification-specification-march-2026.pdf"
+   ]
+  },
+  "ukcitbmap": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read CITB Managers and Professionals page; last update June 2023, no 2027 change announced.",
+   "changes": [],
+   "checked": [
+    "https://www.citb.co.uk/courses-tests/health-safety-and-environment-hse-test/managers-and-professionals-test"
    ]
   },
   "ukdrone": {
@@ -8789,6 +9347,57 @@
     "https://www.gov.uk/government/news/sia-launches-major-review-of-security-licence-qualifications",
     "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
     "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training"
+   ]
+  },
+  "uksiacctv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the SIA specifications page, the consultation page and the SIA news release. The SIA consulted (closed 23 Oct 2026) on new CCTV specifications; final specs are due winter 2026 and new qualifications launch later in 2027, with no exact date or exam format change published.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "New public space surveillance (CCTV) knowledge and skills specifications replace the 2021 ones, with new qualifications launching later in 2027 (draft renames sessions to video surveillance and adds ICO, National Security Act 2023 and threat communication content).",
+     "affects": "CCTV topics and legislation questions; common unit content (recording incidents, Martyn's Law, drug use, social media, drones, counter-terrorism); spiking awareness added to CCTV courses.",
+     "source": "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training",
+    "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
+    "https://www.gov.uk/government/consultations/proposed-changes-to-sia-licence-linked-qualifications"
+   ]
+  },
+  "uksiaguard": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the SIA specifications page, the consultation page and the news release. Consultation closed 23 Oct 2026; final specs due winter 2026 and new guarding qualifications launch later in 2027. Exam format changes were not stated.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "New security guarding, common unit and conflict management specifications replace the 2021 ones, with new qualifications launching later in 2027 (more real-life conflict scenarios, spiking awareness, Martyn's Law, recording incidents, drug use, wheelchair searching, social media, drones, refreshed counter-terrorism content).",
+     "affects": "Common unit, security guarding and conflict management topics and legal facts in the bank.",
+     "source": "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "The SIA asked whether holding a valid in-date first aid qualification should become a licence condition for security guards; this is a consultation question, not decided.",
+     "affects": "The 'before the course' first aid prerequisite statement.",
+     "source": "https://www.gov.uk/government/consultations/proposed-changes-to-sia-licence-linked-qualifications",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.gov.uk/guidance/read-the-specifications-for-sia-licence-linked-training",
+    "https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications",
+    "https://www.gov.uk/government/consultations/proposed-changes-to-sia-licence-linked-qualifications"
    ]
   },
   "uksqe1": {

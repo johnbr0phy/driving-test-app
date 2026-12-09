@@ -5830,6 +5830,558 @@
     "https://azre.gov/sites/default/files/2025-12/Prelicense%20Salesperson%20Exam%20Curriculum%20122025_0.pdf"
    ]
   },
+  "realestate-ca": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "dre.ca.gov exam page returned 404; one search on the DRE domain showed only the 70% pass mark, in-person computer delivery and SB 1495 course rules already in force since 2024, nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.dre.ca.gov/examinees/requirementssales.html"
+   ]
+  },
+  "realestate-co": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "dre.colorado.gov returned 403 to fetch; one search showed official-domain snippets: 62 contract forms (40 substantive) become mandatory Jan 1 2027, and a rule redline on exam completion timing; read via snippet only.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "The Colorado Real Estate Commission approved updates to 62 contract forms, 40 with substantive changes, with mandatory use from January 1, 2027.",
+     "affects": "Questions on Colorado contracts and forms, contract terms and broker use of approved forms.",
+     "source": "https://dre.colorado.gov/division-notifications/real-estate-broker-advisory-new-2027-forms-released-for-educational-purposes",
+     "confidence": "medium",
+     "confirmed": false
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "A draft rule redline says that beginning in 2027 applicants must show they passed the relevant exam portion within the year before applying (final wording not confirmed).",
+     "affects": "Licensing timeline facts, exam validity period.",
+     "source": "https://dre.colorado.gov/sites/dre/files/documents/4%20CCR%20725-1%20Redlines_filing%201.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://dre.colorado.gov/division-notifications/real-estate-broker-advisory-new-2027-forms-released-for-educational-purposes",
+    "https://dre.colorado.gov/sites/dre/files/documents/4%20CCR%20725-1%20Redlines_filing%201.pdf"
+   ]
+  },
+  "realestate-fl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the FREC home page and a search on official domains; no 2027 exam, rule or fee change announced. Noted Florida-Illinois mutual recognition ended Dec 31 2025 (mutual recognition applicants only).",
+   "changes": [],
+   "checked": [
+    "https://www2.myfloridalicense.com/real-estate-commission/"
+   ]
+  },
+  "realestate-ga": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "grec.georgia.gov did not resolve in this session (network not allowed); one search on georgia.gov domains found nothing about the real estate exam for 2027.",
+   "changes": [],
+   "checked": []
+  },
+  "realestate-il": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "idfpr.illinois.gov page returned 404; one search on official domains found IDFPR's 2025 review of Illinois-specific exam questions (no date) and 2027 CE renewal fact sheets, no exam change dated 2027.",
+   "changes": [],
+   "checked": [
+    "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/dre/real-estate-review-spring-2026.pdf"
+   ]
+  },
+  "realestate-la": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the LREC blog and the post on the new vacant residential property disclosure, which becomes mandatory on 2027-01-01 under Act 708 of 2026. Searched once and found no exam, fee or education changes for 2027.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "The Commission adopted a new mandatory Vacant Residential Property Disclosure form (Act 708 of 2026), required from January 1, 2027, to be given to buyers no later than when they make an offer on residential-use land.",
+     "affects": "Seller disclosure and mandatory forms questions: the new vacant land disclosure and its timing and covered property.",
+     "source": "https://lrec.gov/blog/the-louisiana-real-estate-commission-adopts-mandatory-vacant-residential-property-disclosure",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://lrec.gov/blog",
+    "https://lrec.gov/blog/the-louisiana-real-estate-commission-adopts-mandatory-vacant-residential-property-disclosure",
+    "https://lrec.gov/blog/new-wholesaling-residential-real-property-mandatory-cancellation-notice-now-available"
+   ]
+  },
+  "realestate-ma": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "mass.gov pages returned 403 to fetch. One search returned only mass.gov snippets (board minutes, PSI bulletin, eLIPSE licensing launched 2025) and no announced 2027 change.",
+   "changes": [],
+   "checked": []
+  },
+  "realestate-md": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Maryland Real Estate Commission page and the Division page. They show no proposed regulations and no 2027 exam, fee or education change (the latest CE rules took effect 2024-10-01).",
+   "changes": [],
+   "checked": [
+    "https://www.dllr.state.md.us/license/occprof/recomm.shtml",
+    "https://www.dllr.state.md.us/license/mrec/"
+   ]
+  },
+  "realestate-mi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The michigan.gov pages returned 403. One search showed only a 2027 board meeting schedule on the official page and no announced exam, fee or rule changes.",
+   "changes": [],
+   "checked": []
+  },
+  "realestate-mo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Missouri Real Estate Commission page. It lists only the 2028 renewal CORE Agency course and late fee notes, with no 2027 exam, fee or law change.",
+   "changes": [],
+   "checked": [
+    "https://pr.mo.gov/realestate.asp"
+   ]
+  },
+  "realestate-nc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "ncrec.gov pages returned empty to fetch; a search on the official domain showed a Commission notice of proposed rule changes (public hearing Feb 17 2027, eff. July 1 2027, text not readable) and a fee schedule effective April 1 2026 (snippet only).",
+   "changes": [
+    {
+     "date": "2026-04-01",
+     "kind": "fee",
+     "what": "Broker license original application fee $105 and renewal fee $50 effective April 1 2026 (seen in official-domain search snippet).",
+     "affects": "License fee facts on the practice test.",
+     "source": "https://bulletins.ncrec.gov/license-renewal-fee/",
+     "confidence": "medium",
+     "confirmed": false
+    },
+    {
+     "date": "2027-07-01",
+     "kind": "law",
+     "what": "NC Real Estate Commission proposes new and revised rules, public hearing Feb 17 2027, planned effective July 1 2027 (content not readable).",
+     "affects": "Possibly NCREC rules tested (licensing, brokerage, trust accounts); unknown which.",
+     "source": "https://www.ncrec.gov/Pdfs/Rules/NoticeToInterestedPersons.pdf",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.ncrec.gov/Pdfs/Rules/NoticeToInterestedPersons.pdf",
+    "https://bulletins.ncrec.gov/rule-changes/",
+    "https://www.ncrec.gov/Licensing/Licensingfaq"
+   ]
+  },
+  "realestate-nj": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the NJ Register adoption of Real Estate Commission rules (N.J.A.C. 11:5), effective Jan 20 2026: salesperson prelicensure now includes a one-hour fair housing module and CE needs one fair housing credit; nothing found for 2027 itself.",
+   "changes": [
+    {
+     "date": "2026-01-20",
+     "kind": "outline",
+     "what": "Adopted N.J.A.C. 11:5 rules add one hour of fair housing and housing discrimination to salesperson prelicensure course content and a fair housing CE credit among core CE topics.",
+     "affects": "Fair housing and NJ Law Against Discrimination questions; prelicensure/CE hour facts.",
+     "source": "https://nj.gov/dobi/proposed/aa260120njac11_5.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://nj.gov/dobi/proposed/aa260120njac11_5.pdf",
+    "https://www.nj.gov/dobi/division_rec/"
+   ]
+  },
+  "realestate-ny": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the NY DOS real estate page and CE update page and a search on dos.ny.gov; no 2027 exam, fee or prelicensing change announced (license law dated March 2026).",
+   "changes": [],
+   "checked": [
+    "https://dos.ny.gov/real-estate",
+    "https://dos.ny.gov/real-estate-ce-update"
+   ]
+  },
+  "realestate-oh": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read ORC 4735.07 (HB 238 effective April 9 2025) and searched official domains; no 2027 salesperson exam or prelicensing change found. Unofficially seen (not confirmed on an official page I read): HB 315 Fair Housing Disclosure Form from April 9 2026.",
+   "changes": [],
+   "checked": [
+    "https://codes.ohio.gov/ohio-revised-code/section-4735.07"
+   ]
+  },
+  "realestate-pa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the PA Real Estate Commission page and Announcements; no 2027 change. Announcements show Spanish exams since Nov 2025 ($49), CE consumer-protection hours for the 2026-2028 cycle, and an end to reciprocity based on an NY license (date not stated).",
+   "changes": [],
+   "checked": [
+    "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/real-estate-commission",
+    "https://www.pa.gov/agencies/dos/department-and-offices/bpoa/boards-commissions/real-estate-commission/announcements"
+   ]
+  },
+  "realestate-tn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "TREC pages returned 403; used the General Assembly bill page and fiscal memo plus a search snippet from tn.gov. Public Chapter 1039 (2026) changed broker post-license education timing and reinstatement; no exam outline or fee change for 2027 found.",
+   "changes": [
+    {
+     "date": "2026-07-01",
+     "kind": "law",
+     "what": "Public Chapter 1039 (HB2530/SB2224) gives an original broker four years instead of three to complete 120 hours of classroom instruction, and lets licenses expired more than one year but less than two be reactivated with a penalty and 30 hours of CE.",
+     "affects": "Broker licensing and post-license education facts; not the exam outline.",
+     "source": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2224&GA=114",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2224&GA=114",
+    "https://capitol.tn.gov/Bills/114/Fiscal/FM2511.pdf",
+    "https://www.tn.gov/commerce/regboards/trec/license/psi.html"
+   ]
+  },
+  "realestate-tx": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read TREC's home, news and rules pages: a proposed fee increase (earliest adoption 2027-02-12, effective March 2027 if adopted) and a proposed rule on qualifying-course completion records from April 1, 2027. No exam outline or format change found.",
+   "changes": [
+    {
+     "date": "2027-03-01",
+     "kind": "fee",
+     "what": "TREC proposes raising license fees (22 TAC 535.101): broker and sales agent initial application +$25 each, broker renewal $72 to $132, sales agent renewal $66 to $116, fitness determination $50 to $70, education provider and course approval fees +20%; effective March 2027 if adopted.",
+     "affects": "Any license application and renewal fee figures stated in the Texas practice test.",
+     "source": "https://www.trec.texas.gov/rules-and-laws",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-04-01",
+     "kind": "notice",
+     "what": "Proposed 535.65: providers must put the student's license or application number on completion records for all qualifying courses completed on or after April 1, 2027.",
+     "affects": "Pre-licensing education completion paperwork; not exam content.",
+     "source": "https://www.trec.texas.gov/rules-and-laws",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.trec.texas.gov/",
+    "https://www.trec.texas.gov/news-articles",
+    "https://www.trec.texas.gov/rules-and-laws",
+    "https://www.trec.texas.gov/node/142"
+   ]
+  },
+  "realestate-va": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the DPOR Real Estate Board page and the Virginia Town Hall chapter: July 2026 technology fee and new disclosure forms, April 2026 general regulation review, November 2026 universal license recognition rule. Nothing dated 2027 is listed.",
+   "changes": [
+    {
+     "date": "2026-04-01",
+     "kind": "notice",
+     "what": "The general review of Real Estate Board licensing regulations took effect April 1, 2026 (including 30 hours of post-license education for new salespersons in their first year, per the regulation text).",
+     "affects": "Licensing and post-license education facts.",
+     "source": "https://townhall.virginia.gov/L/ViewChapter.cfm?chapterId=1204",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "fee",
+     "what": "A separate Technology Fee of $7.25 per year applies to certain DPOR fees from July 1, 2026 through June 30, 2030.",
+     "affects": "Any licensing or renewal fee figures stated for Virginia.",
+     "source": "https://www.dpor.virginia.gov/Boards/Real-Estate",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "law",
+     "what": "The Board created new forms and revised the Residential Property Disclosure Statement to reflect law changes effective July 1, 2026.",
+     "affects": "Seller disclosure and property disclosure questions.",
+     "source": "https://www.dpor.virginia.gov/Boards/Real-Estate",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2026-11-01",
+     "kind": "notice",
+     "what": "HB1117 amendment on universal license recognition takes effect November 1, 2026.",
+     "affects": "Out-of-state licensee eligibility and reciprocity facts.",
+     "source": "https://townhall.virginia.gov/L/ViewChapter.cfm?chapterId=1204",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.dpor.virginia.gov/Boards/Real-Estate",
+    "https://townhall.virginia.gov/L/ViewChapter.cfm?chapterId=1204",
+    "https://law.lis.virginia.gov/admincodefull/title18/agency135/chapter20/"
+   ]
+  },
+  "realestate-wa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read WA DOL exam and rulemaking pages and a search snippet on the DOL site; no 2027 change to the broker exam, fees or rules was announced. The 2026-27 CORE curriculum already covers through December 2027.",
+   "changes": [],
+   "checked": [
+    "https://dol.wa.gov/professional-licenses/real-estate-brokers/exam-real-estate-brokers",
+    "https://dol.wa.gov/about/rulemaking/current-activity?combine=&field_rm_category_target_id=171&field_rm_status_target_id=All"
+   ]
+  },
+  "realestatebroker": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Checked Pearson VUE's Texas program page, the national broker outline PDF (unreadable as text) and a search on the Pearson domain: the national broker outline is still the March 2025 one, with no new national outline or format change announced for 2027 (only state portions such as Utah and Wisconsin change on 2027-01-01).",
+   "changes": [],
+   "checked": [
+    "https://www.pearsonvue.com/us/en/tx/realestate.html",
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/094401.pdf",
+    "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/093301.pdf"
+   ]
+  },
+  "reet": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "BSER site returned HTTP 503 and the notice PDF was unreachable; one search found only prep-site pages saying the next REET notification is not yet announced, so no official page could be read.",
+   "changes": [],
+   "checked": []
+  },
+  "rexpn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "NCSBN REx-PN test plan listing page shows the test plan as Effective 2022 (Revised) and announces no 2027 change; the January 2026 SATA partial credit is already stated by Tigertest.",
+   "changes": [],
+   "checked": [
+    "https://www.ncsbn.org/publications/2022-rexpn-test-plan"
+   ]
+  },
+  "rhia": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AHIMA RHIA page still shows the 10/01/2023 outline, 150 questions and 3h30; a search found no announced 2027 outline.",
+   "changes": [],
+   "checked": [
+    "https://www.ahima.org/certification/rhia/"
+   ]
+  },
+  "rhit": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AHIMA RHIT page shows the current outline and format with no 2027 change; a search found no newer outline announced.",
+   "changes": [],
+   "checked": [
+    "https://www.ahima.org/certification/rhit/"
+   ]
+  },
+  "rma": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "AMT RMA exam page lists the content outline dated 26 Aug 2026 and announces nothing for 2027; the outline PDF returned 404 on fetch so its text was not re-read.",
+   "changes": [],
+   "checked": [
+    "https://americanmedtech.org/medical-assistant/rma-exam"
+   ]
+  },
+  "roadmed": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "umfcd.ro admission page returned 404; one search returned only the official 2026 regulation (already used) and nothing about 2027; the 2027 regulation is normally approved by the Senate in early 2027 and is not yet published.",
+   "changes": [],
+   "checked": [
+    "https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/REGULAMENTUL_DE_ADMITERE/UMFCD_Regulament%20admitere%20licenta%202026_SENAT%2022.01.2026.pdf"
+   ]
+  },
+  "rocpi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "arr.ro served only a bot-check page; one search found no official 2027 amendment to OMT 1214/2015 or the CPI exam; no 2027 change found.",
+   "changes": [],
+   "checked": []
+  },
+  "rodrpciv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "dgpci.mai.gov.ro was empty; a search on official legal domains showed MAI Order 69/2026 (7 May 2026, Monitorul Oficial about 13 May 2026) amending Order 268/2010 per Law 240/2025 to exempt B1 holders (licence at 16-17, 1 year experience) from the category B theory test; read as a search snippet only, the page itself returned 502. Test format (26 questions, 30 min, 22 correct) not shown changed.",
+   "changes": [
+    {
+     "date": "2026-05-13",
+     "kind": "notice",
+     "what": "MAI Order 69/2026 amends Order 268/2010 so category B candidates who held a B1 licence from age 16-17 with at least one year of experience are exempt from the theory test, and changes art. 12(1) on when the practical test can be taken.",
+     "affects": "Eligibility and the 'Based on Order 268/2010 as amended to 2014' wording; the test format itself (26 questions, 30 min, 22 to pass) is not shown changed.",
+     "source": "https://legislatie.just.ro/Public/DetaliiDocument/310458",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://legislatie.just.ro/Public/DetaliiDocument/124490"
+   ]
+  },
+  "rorezid": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "rezidentiat.ms.ro returned 503. Ministry of Health communique of 22 Jan 2026 (seen via Agerpres, not official) kept the 2025 model and bibliography for 2026; no official 2027 model announced, though a bibliography update by the G6 UMF alliance is under discussion.",
+   "changes": [],
+   "checked": []
+  },
+  "rotaxi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "arr.ro served only a bot-check page; search of the official norms (Annex 7^1 OMT 1214/2015) showed nothing announced for 2027, so nothing could be confirmed.",
+   "changes": [],
+   "checked": [
+    "https://untrr.ro/media/wysiwyg/word/ANEXA_nr._7_ind_1.docx"
+   ]
+  },
+  "rpfconst": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RPF Constable pattern change. No official page could be read.",
+   "changes": [],
+   "checked": []
+  },
+  "rpt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read AMT's RPT exam page (content outline dated 26 Aug 2026, no 2027 changes stated); the outline PDF and handbook URLs returned 404, and an AMT-domain search snippet showed no 2027 handbook or fee change.",
+   "changes": [],
+   "checked": [
+    "https://americanmedtech.org/phlebotomy-technician/rpt-exam"
+   ]
+  },
+  "rrbalp": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RRB ALP pattern change. No official page could be read.",
+   "changes": [],
+   "checked": []
+  },
+  "rrbgroupd": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RRB Group D pattern change. No official page could be read.",
+   "changes": [],
+   "checked": []
+  },
+  "rrbntpc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "RRB and RPF sites (rrbcdg, rrbsecunderabad, indianrailways, rpf.indianrailways) returned HTTP 503 or did not resolve; one site-restricted search showed only older notices and no 2027 calendar or RRB NTPC pattern change. No official page could be read.",
+   "changes": [],
+   "checked": []
+  },
+  "sat": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SAT suite page and College Board's 2026-27 changes page; they list only Bluebook/Windows 11, resizable calculator, waitlist and accommodation tweaks, no format, outline or fee change for 2027. Fee search snippet on collegeboard.org showed $68 (unchanged).",
+   "changes": [],
+   "checked": [
+    "https://satsuite.collegeboard.org/sat",
+    "https://satsuite.collegeboard.org/sat/testing-staff/changes"
+   ]
+  },
+  "sbiclerk": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "sbi.bank.in careers pages returned 404 to fetch; a search snippet on the official domain shows the 2026-27 advertisement CRPD/CR/2026-27/17 pattern (100 Q, 30/35/35) and no 2027 notification yet. Nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+    "https://sbi.bank.in/web/careers/junior-associate"
+   ]
+  },
+  "sbipo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "sbi.bank.in fetch gave 404; official-domain search snippets show the 2026-27 advertisement CRPD/PO/2026-27/09 and no 2027 advertisement yet (next usually April or September). The careers page snippet lists a 30/35/35 Prelims split versus 40/30/30 in the detailed advertisement, but that is not a 2027 change.",
+   "changes": [],
+   "checked": [
+    "https://sbi.bank.in/web/careers/probationary-officers",
+    "https://sbi.bank.in/csfile/18062026_1_Detailed_Adv.2026.pdf"
+   ]
+  },
+  "sc200": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Microsoft Learn study guide (updated 2026-11-30) and certification page: skills measured as of October 21, 2026 match what Tigertest states, 100 minutes, 700 to pass, no retirement or upcoming update notice.",
+   "changes": [],
+   "checked": [
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
+    "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/"
+   ]
+  },
+  "sc900": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Microsoft Learn study guide (updated 2026-11-30): skills measured as of October 21, 2026 match Tigertest, only minor change-log entries, no retirement or newer outline announced.",
+   "changes": [],
+   "checked": [
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900"
+   ]
+  },
+  "secplus": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CompTIA's Security+ pages show V8 (SY0-801) launched 17 Nov 2026 and V7 (SY0-701) retires in 2027; Tigertest still describes SY0-701. The V8 details came from a search snippet on comptia.org.",
+   "changes": [
+    {
+     "date": "2026-11-17",
+     "kind": "outline",
+     "what": "Security+ V8 (SY0-801) launched with five domains weighted 16/24/19/27/14 and added AI-related risk topics; format stays up to 90 questions, 90 minutes, 750 on 100-900.",
+     "affects": "Exam code, objectives version, domain weights and topics (AI risk, Security Program Management and Oversight domain).",
+     "source": "https://www.comptia.org/en-us/certifications/security/v8/",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-06-11",
+     "kind": "sunset",
+     "what": "The English Security+ V7 (SY0-701) exam retires on June 11, 2027; translated V7 exams retire August 13, 2027.",
+     "affects": "Exam code and outline stated as SY0-701; practice content tied to V7 objectives.",
+     "source": "https://www.comptia.org/en-us/certifications/security/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/security/",
+    "https://www.comptia.org/en-us/certifications/security/v8/"
+   ]
+  },
+  "security": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The exam is a generic state-by-state guard test with no single official owner or page on file; no official page was read.",
+   "changes": [],
+   "checked": []
+  },
+  "securityx": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "CompTIA's SecurityX page lists CAS-005 as current (launched 17 Dec 2024) and only estimates retirement in 2027 (usually three years after launch); no successor, fee or format change announced.",
+   "changes": [
+    {
+     "date": "2027-12-17",
+     "kind": "sunset",
+     "what": "CompTIA estimates CAS-005 retires in 2027, usually three years after launch; no date confirmed.",
+     "affects": "Exam code CAS-005 and objectives version if a successor is announced.",
+     "source": "https://www.comptia.org/en-us/certifications/securityx/",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.comptia.org/en-us/certifications/securityx/"
+   ]
+  },
   "sehp": {
    "scannedAt": "2026-12-09",
    "verdict": "none",
@@ -5838,6 +6390,137 @@
    "checked": [
     "https://www.studera.nu/hogskoleprov/om/intro/"
    ]
+  },
+  "sejakt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Naturvardsverket's theory test page (reviewed 26 Oct 2026) still describes 70 questions in 60 minutes and announces no 2027 change; questions are updated continuously as law changes.",
+   "changes": [],
+   "checked": [
+    "https://www.naturvardsverket.se/amnesomraden/jakt-och-vilt/for-jagare/teoriprov-jagarexamen/"
+   ]
+  },
+  "semedb": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "UHR's page says the next civics test is planned for April-May 2027 with question count, time and fee not yet announced, and a Swedish-language test later.",
+   "changes": [
+    {
+     "date": "2027-04-01",
+     "kind": "format",
+     "what": "Next citizenship civics test planned for April-May 2027; number of questions and test time for it not yet announced, so the August 2026 format may change.",
+     "affects": "Question count, time, scored questions and pass mark stated for the mock tests.",
+     "source": "https://www.uhr.se/medborgarskapsprovet/om-medborgarskapsprovet/",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-04-01",
+     "kind": "fee",
+     "what": "Registration fee information is still to come for the next test.",
+     "affects": "Any fee statement.",
+     "source": "https://www.uhr.se/medborgarskapsprovet/om-medborgarskapsprovet/",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.uhr.se/medborgarskapsprovet/om-medborgarskapsprovet/"
+   ]
+  },
+  "semoto": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Trafikverket's motorcycle page (updated 2026-08-27) still states 70 questions, 50 minutes, 52 of 65 to pass, Swedish audio and one-year validity of a passed A test, with nothing announced for 2027; one search found only car-test validity changes and EU directive work, nothing motorcycle-theory specific.",
+   "changes": [],
+   "checked": [
+    "https://www.trafikverket.se/korkort/korkortsprov/motorcykel/",
+    "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/"
+   ]
+  },
+  "series63": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NASAA's exam FAQ and Series 63 outline page announce early-2027 question updates for investment adviser advertising model rule amendments, end of remote testing on 2027-01-04, and the shorter third-failure retake wait (already stated by Tigertest); fee still $147.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "NASAA will update exam questions in early 2027 (exact date to follow) for model rule amendments adopted May 2026 on investment adviser advertising: Rules 102(a)(4)-1, USA 2002 502(b), 203(a)-2 and 411(c)-1.",
+     "affects": "Questions on unethical business practices, prohibited conduct and recordkeeping rules that cite the old model rule text.",
+     "source": "https://www.nasaa.org/exams/study-guides/series-63-exam-content-outline/",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-04",
+     "kind": "notice",
+     "what": "NASAA will stop offering remote testing for NASAA exams (Series 63, 65, 66) from January 4, 2027; candidates can request in-center accommodations through FINRA.",
+     "affects": "Delivery and eligibility facts on the landing page and FAQ (any mention of testing at home or online).",
+     "source": "https://www.nasaa.org/exams/exam-faqs/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nasaa.org/exams/exam-faqs/",
+    "https://www.nasaa.org/exams/study-guides/series-63-exam-content-outline/"
+   ]
+  },
+  "series65": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "NASAA's exam FAQ and Series 65 outline page announce early-2027 question updates for investment adviser advertising model rule amendments and the end of remote testing on 2027-01-04; the retake change is already stated by Tigertest; fee still $187.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "NASAA will update exam questions in early 2027 (exact date to follow) for model rule amendments adopted May 2026 on investment adviser advertising: Rules 102(a)(4)-1, USA 2002 502(b), 203(a)-2 and 411(c)-1.",
+     "affects": "Laws, regulations and ethics questions on adviser advertising, prohibited conduct and recordkeeping that cite the old model rule text.",
+     "source": "https://www.nasaa.org/exams/study-guides/series-65-exam-content-outline/",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-04",
+     "kind": "notice",
+     "what": "NASAA will stop offering remote testing for NASAA exams (Series 63, 65, 66) from January 4, 2027; candidates can request in-center accommodations through FINRA.",
+     "affects": "Delivery and eligibility facts on the landing page and FAQ (any mention of testing at home or online).",
+     "source": "https://www.nasaa.org/exams/exam-faqs/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.nasaa.org/exams/exam-faqs/",
+    "https://www.nasaa.org/exams/study-guides/series-65-exam-content-outline/"
+   ]
+  },
+  "series7": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "FINRA's Series 7 page announces shorter retake waits from 2027-01-19 (15 days after first and second failures, 60 after a third); Tigertest already states this. Fee $395, format and the 2025-10 outline show no further 2027 change.",
+   "changes": [
+    {
+     "date": "2027-01-19",
+     "kind": "notice",
+     "what": "FINRA qualification exam retake waits drop to 15 days after the first and second failures and 60 days after a third.",
+     "affects": "Retake facts in the landing page, FAQ and examFacts (already updated to this).",
+     "source": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
+   ]
+  },
+  "servicenowcsa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "The official blueprint page is JavaScript-only and unreadable; one domain-limited search returned only the official January 2026 blueprint snippet (six domains, 60 questions, 90 minutes) and nothing announced for 2027.",
+   "changes": [],
+   "checked": []
   }
  }
 }

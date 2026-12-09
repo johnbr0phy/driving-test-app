@@ -50,6 +50,769 @@
     "https://www.accaglobal.com/content/dam/accarelaunch/ila/exam-artefacts/applied-knowledge/k1-financial-accounting/K1%20Jul27-%20Aug28%20Syllabus%20and%20Study%20Guide.pdf"
    ]
   },
+  "dmv-ak": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the DMV's Driver Manual (rev. 10/2025), which matches the 20-question test and rules Tigertest states; the DMV site did not load and a search found no Alaska traffic law, GDL or test change announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://dmv.alaska.gov/media/t5ef5vi2/dlman.pdf"
+   ]
+  },
+  "dmv-al": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read ALEA's driver manual page (manual dated 12-5-24) and the 2026 enactments found by search; the 2026 laws (CDL English/work authorization, mobile driver license) take effect Oct 2026 or concern commercial drivers, and SB341 only creates a one-work-zone photo speed pilot; no 2027 permit-test, GDL or handbook change found.",
+   "changes": [],
+   "checked": [
+    "https://www.alea.gov/dps/driver-license/driver-license-manuals",
+    "https://governor.alabama.gov/newsroom/2026/03/governor-ivey-signs-highway-safety-bill-continues-crackdown-on-illegal-trucking-operators/",
+    "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB341-enr.pdf"
+   ]
+  },
+  "dmv-ar": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The Arkansas State Police driver examination page lists an English Driver License Study Guide dated 11/12/2026; the PDF itself returned 403 so its content changes could not be compared, and no 2027 permit-test, fee or GDL change was found (the only 2027 item is CDL skill-score banking, not relevant).",
+   "changes": [
+    {
+     "date": "2026-11-12",
+     "kind": "outline",
+     "what": "Arkansas: the English Driver License Study Guide (the handbook the written test is drawn from) was reissued with a date of 11/12/2026.",
+     "affects": "State-specific questions and facts drawn from the Arkansas Driver License Study Guide; check the new edition for changed rules, numbers and work zone content.",
+     "source": "https://dps.arkansas.gov/law-enforcement/arkansas-state-police/services-programs/driver-examination/",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://dps.arkansas.gov/law-enforcement/arkansas-state-police/services-programs/driver-examination/",
+    "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F27CARpt52.pdf"
+   ]
+  },
+  "dmv-az": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Arizona HB 2109 (signed 2026) raised repeat distracted-driving fines to $400 and adds a $150 penalty for a motorcycle crash; ADOT announces a motorcycle license requirement for registration renewal from 2027-01-01. ADOT permit-test and manual pages returned 403, so test format could not be checked.",
+   "changes": [
+    {
+     "date": "2026-09-12",
+     "kind": "law",
+     "what": "Arizona: HB 2109 (Chapter 81) raises the civil penalty for a second or later portable-device violation while driving from $150-$250 to $400 and adds a $150 penalty when the violation causes a crash with a motorcycle; the summary does not state the effective date (Arizona's general 2026 date is Sept 12, 2026).",
+     "affects": "Fine amounts in handheld phone and distraction questions and the cell-phone rule fact on the Arizona page.",
+     "source": "https://www.azleg.gov/legtext/57leg/2R/summary/H.HB2109_060526_SIGNED.DOCX.htm",
+     "confidence": "medium",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "Arizona: a motorcycle owner must hold a motorcycle license or endorsement to renew the motorcycle's registration (ADOT announcement, seen via its blog title and search snippet; page itself not readable).",
+     "affects": "Minor: motorcycle licensing and registration facts; not part of the car permit test core.",
+     "source": "https://azdot.gov/adot-blog/new-arizona-law-may-impact-motorcyclists-2027",
+     "confidence": "medium",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.azleg.gov/legtext/57leg/2R/summary/H.HB2109_060526_SIGNED.DOCX.htm"
+   ]
+  },
+  "dmv-ca": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The DMV's new-laws release lists AB 390 (move-over extended to any stationary vehicle, effective 2026-01-01, within the last 12 months); no knowledge-test format, fee or GDL change for 2027 was found, and the school-zone 20 mph law (AB 382) starts 2031.",
+   "changes": [
+    {
+     "date": "2026-01-01",
+     "kind": "law",
+     "what": "California: AB 390 extends the slow down, move over requirement to any stationary vehicle, including highway maintenance vehicles and vehicles with flashing hazard lights.",
+     "affects": "Move-over / stopped vehicle and emergency vehicle questions in the California bank and handbook-based facts.",
+     "source": "https://www.dmv.ca.gov/portal/news-and-media/dmv-highlights-new-laws-in-2026",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.dmv.ca.gov/portal/news-and-media/dmv-highlights-new-laws-in-2026",
+    "https://www.dmv.ca.gov/portal/handbook/driver-handbook/the-testing-process/",
+    "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/"
+   ]
+  },
+  "dmv-co": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Colorado DMV press release and HB24-1021 page: from 2027 every permit applicant under 21 needs driver education first. Permit-hold (12 months), 50-hour log and test format are unchanged.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "Colorado HB24-1021: applicants for an instruction permit on or after Jan 1 2027 must first complete a 30-hour driver education course (ages 15-17, the 4-hour option for 15.5-16 year olds is removed) or, for ages 18-20, a 30-hour course or 4-hour driver awareness program; motorcycle permit applicants under 21 need a State Patrol-approved safety course.",
+     "affects": "Permit eligibility and driver-education facts on the Colorado page and any questions about getting a permit; permit holders before Jan 1 2027 are exempt.",
+     "source": "https://dmv.colorado.gov/hb24-1021-motor-vehicle-minor-driver-education",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://dmv.colorado.gov/press-release/new-2027-colorado-driving-laws-targeting-teen-safety",
+    "https://dmv.colorado.gov/hb24-1021-motor-vehicle-minor-driver-education",
+    "https://dmv.colorado.gov/sites/dmv/files/documents/DR_2337_Jan2025.pdf"
+   ]
+  },
+  "dmv-ct": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Checked the CT DMV manuals page, DMV news and CTDOT release. Left-lane (Pass Left, Drive Right) enforcement began Oct 1 2026; no 2027 permit or test change found, and the driver's manual is still shown as revised 3/2023. Other Oct 2026 distracted-driving and school-bus changes were seen only in news, not read officially.",
+   "changes": [
+    {
+     "date": "2026-10-01",
+     "kind": "law",
+     "what": "Connecticut: the left lane on multi-lane limited access highways may be used only to pass, prepare for a left exit or avoid an obstruction (Public Act 25-65); enforcement with an $88 fine starts Oct 1 2026.",
+     "affects": "Keep-right / passing-lane questions and the fine fact for Connecticut.",
+     "source": "https://portal.ct.gov/dot/ctdot-press-releases/2026/ctdot-launches-pass-left-drive-right-safety-campaign",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://portal.ct.gov/dmv/licenses-permits-ids/ct-drivers-manuals",
+    "https://portal.ct.gov/dmv/resources/dmv-news",
+    "https://portal.ct.gov/dot/ctdot-press-releases/2026/ctdot-launches-pass-left-drive-right-safety-campaign"
+   ]
+  },
+  "dmv-dc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the DC DMV knowledge test page, handbook page and Dec 2025 release: knowledge test offered in 24 languages since Dec 15 2025 and virtually; retake rules match Tigertest. No 2027 law, format or fee change found.",
+   "changes": [],
+   "checked": [
+    "https://dmv.dc.gov/service/knowledge-tests",
+    "https://dmv.dc.gov/publication/dc-dmv-automobile-driver-manual",
+    "https://dmv.dc.gov/release/dc-dmv-makes-knowledge-testing-available-nine-additional-languages-enhances-payment-options"
+   ]
+  },
+  "dmv-de": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the July 2026 Delaware Driver Manual (already the current edition) and the DMV teen driving page; found no law, format or fee change announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://dmv.de.gov/forms/driver_serv_forms/pdfs/dr_frm_manual.pdf",
+    "https://dmv.de.gov/DriverServices/teen/index.shtml?dc=laws"
+   ]
+  },
+  "dmv-fl": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "FLHSMV made all driver license knowledge and skills exams English-only from Feb 6 2026 (within the last 12 months). Handbook page shows no announced 2027 change; July 2026 laws were seen only in news.",
+   "changes": [
+    {
+     "date": "2026-02-06",
+     "kind": "format",
+     "what": "Florida: all driver license knowledge and skills exams, including the Class E exam, are given only in English; translators and translated printed exams are no longer allowed.",
+     "affects": "Languages and delivery of the test (online parent-proctored and service center); any copy implying other-language testing.",
+     "source": "https://content.govdelivery.com/accounts/FLHSMV/bulletins/4044207",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://content.govdelivery.com/accounts/FLHSMV/bulletins/4044207",
+    "https://www.flhsmv.gov/driver-licenses-id-cards/handbooks-manuals/"
+   ]
+  },
+  "dmv-ga": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the DDS manual page, the July 2026 DDS school bus release and the DDS hearing notice for knowledge-test rule 375-3-1-.07; none announces a 2027 change. Unofficially, news points to HB 1161 (window tint, July 2027) and HB 651 (school-zone cameras), and DDS proposed an amendment to its Knowledge Tests rule in 2026 whose content could not be read.",
+   "changes": [],
+   "checked": [
+    "https://dds.georgia.gov/drivers-manual",
+    "https://dds.georgia.gov/node/39526",
+    "https://dds.georgia.gov/press-releases/2026-03-11/notice-public-hearing"
+   ]
+  },
+  "dmv-hi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the HDOT motor vehicle safety page and the governor's enacted-laws release; found no enacted 2027 change to permits or traffic rules. Renewal-test bills (SB2665, HB2020) appear only as unconfirmed drafts.",
+   "changes": [],
+   "checked": [
+    "https://hidot.hawaii.gov/highways/library/motor-vehicle-safety-office/",
+    "https://governor.hawaii.gov/newsroom/2055/"
+   ]
+  },
+  "dmv-ia": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Iowa DOT driver's manual page, manuals page and DMV FAQ; the test is still 25 questions at 80 percent and no 2027 change is announced. Unofficially, news reports rural two-lane speed limits rising to 60 mph on July 1, 2026 and hands-free citations from Jan 1, 2026.",
+   "changes": [],
+   "checked": [
+    "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests/drivers-manual",
+    "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests",
+    "https://iowadot.gov/dmv-services/frequently-asked-questions-dmv"
+   ]
+  },
+  "dmv-id": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the ITD driving handbooks page and the new handbook PDF (generated Nov 2026, text unreadable); no official 2027 change found. News mentions a July 1, 2026 proof-of-identity rule that I could not confirm on an official page.",
+   "changes": [],
+   "checked": [
+    "https://itd.idaho.gov/guide/driving-handbooks/",
+    "https://itd.idaho.gov/wp-content/uploads/2026/04/driver_manual.pdf"
+   ]
+  },
+  "dmv-il": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the 2026 Illinois Rules of the Road (July 2026) and found nothing announced for 2027 on permits or the test. Unofficially, news lists e-bike rules (Jan 1, 2027) and 4/8-year license options (July 2027), which I could not confirm on official pages.",
+   "changes": [],
+   "checked": [
+    "https://www.ilsos.gov/publications/pdf_publications/dsd_a112.pdf"
+   ]
+  },
+  "dmv-in": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the BMV knowledge exam, license overview and license pages: no 2027 change announced, and the exam format (two parts, 80% each) is unchanged. News reports a 2026 law (HEA 1200) allowing a license on the 16th birthday; the BMV page now says 16 with driver education, 16 years 270 days without, which does not contradict what Tigertest states.",
+   "changes": [],
+   "checked": [
+    "https://www.in.gov/bmv/licenses-permits-ids/learners-permits-and-drivers-licenses-overview/learners-permit/knowledge-exam/",
+    "https://www.in.gov/bmv/licenses-permits-ids/learners-permits-and-drivers-licenses-overview/",
+    "https://www.in.gov/bmv/licenses-permits-ids/learners-permits-and-drivers-licenses-overview/drivers-license/",
+    "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf"
+   ]
+  },
+  "dmv-ks": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Kansas Division of Vehicles licensing page and the handbook (AAMVA model, revised Feb 2022); neither announces any 2027 change to laws, the test or permit rules, and a search found no official 2027 item.",
+   "changes": [],
+   "checked": [
+    "https://www.ksrevenue.gov/dovgdl.html",
+    "https://www.ksrevenue.gov/pdf/dlhb.pdf"
+   ]
+  },
+  "dmv-ky": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the KSP driver testing page and the July 2026 Kentucky Driver Manual (permit at 15, 180-day hold, 60 practice hours with 10 at night, midnight to 6 a.m. permit curfew); all match what Tigertest states. The only 2027-dated item found, SB 299 (high-school permit testing pilot from Sept 2027), did not pass.",
+   "changes": [],
+   "checked": [
+    "https://www.kentuckystatepolice.ky.gov/driver-testing",
+    "https://wp.kentuckystatepolice.ky.gov/wp-content/uploads/2026/07/Kentucky-Driver-Manual_Updated_7-23-26.pdf",
+    "https://apps.legislature.ky.gov/record/26rs/SB299.html"
+   ]
+  },
+  "dmv-la": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the OMV permits page (40-question knowledge test at 80%, given by the driver education provider, 180-day hold, TIP) and the driver manuals page; they match what Tigertest states and announce no 2027 change. A search surfaced only CDL and license-renewal bills, not the permit test.",
+   "changes": [],
+   "checked": [
+    "https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/permits/",
+    "https://expresslane.la.gov/omv/resources/driver-manuals/",
+    "https://legis.la.gov/legis/ViewDocument.aspx?d=1476659"
+   ]
+  },
+  "dmv-ma": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the RMV learner's permit page and exam overview (25 questions, 18 to pass, online option with camera) and the manuals list; they match what Tigertest states. Only a new license card design from Dec 4, 2026 is announced, which does not touch the test, and a search found no 2027 junior operator or permit change.",
+   "changes": [],
+   "checked": [
+    "https://www.mass.gov/how-to/apply-for-a-passenger-class-d-learners-permit",
+    "https://www.mass.gov/doc/learners-permit-exam-overview/download",
+    "https://www.mass.gov/lists/drivers-manuals"
+   ]
+  },
+  "dmv-md": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the MVA manuals page and the MVA Oct 1 2026 legislative bulletin. Motorcycle safety questions were added to the Class C knowledge test from Oct 1 2026 and a new manual edition is dated Oct 20 2026; no 2027 traffic-law changes found (only an excise tax change on Jan 1 2027, not tested).",
+   "changes": [
+    {
+     "date": "2026-10-01",
+     "kind": "format",
+     "what": "Maryland: motorcycle safety awareness questions were added to the non-commercial Class C knowledge test (SB 68, Ch. 539).",
+     "affects": "Knowledge test content: practice bank may need motorcycle-awareness questions; the 25-question count stated may be affected.",
+     "source": "https://mva.maryland.gov/your-mva-guide/businesses/bulletins-businesses/legislative-update-effective-october-1-2026",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2026-10-20",
+     "kind": "outline",
+     "what": "Maryland: the Maryland Driver's Manual (DL-002) English edition is listed with an October 20, 2026 date, a newer edition than before.",
+     "affects": "Handbook-based state-specific questions should be checked against the new manual.",
+     "source": "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
+    "https://mva.maryland.gov/your-mva-guide/businesses/bulletins-businesses/legislative-update-effective-october-1-2026"
+   ]
+  },
+  "dmv-me": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Maine BMV license exam page from the brief (live site returned 403 on re-fetch). Since Feb 1 2026 the BMV offers free interpreters and a digital knowledge test in several languages; 30 questions / 24 to pass is unchanged. No 2027 traffic-law changes found officially.",
+   "changes": [
+    {
+     "date": "2026-02-01",
+     "kind": "notice",
+     "what": "Maine: from Feb 1 2026 the BMV provides free professional interpreter services for the written permit exam, and the digital knowledge test is offered in Arabic, Canadian French, English, French, Lingala, Portuguese, Somali, Spanish and Swahili at 13 branches.",
+     "affects": "Languages and delivery of the knowledge test; the practice page's delivery/language statement.",
+     "source": "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/drivers-license-exam",
+     "confidence": "high",
+     "confirmed": false
+    }
+   ],
+   "checked": [
+    "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/drivers-license-exam",
+    "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide"
+   ]
+  },
+  "dmv-mi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "unclear",
+   "summary": "Michigan SOS pages returned 403 and the brief's page was cut to navigation text; a search found no official announcement of a 2027 change (an unverified bill on raising the Level 1 age was only mentioned).",
+   "changes": [],
+   "checked": []
+  },
+  "dmv-mn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the DVS 2025 legislative bulletin (Laws of Minnesota 2025, 1st Special Session, Ch. 8). Work zone safety becomes a permanent knowledge exam subject on Jan 1 2027 and goes into driver's ed (Jul 1 2026) and the next manual; late-cancel and no-show exam fees rose Aug 1 2025.",
+   "changes": [
+    {
+     "date": "2025-08-01",
+     "kind": "fee",
+     "what": "Minnesota: exam appointment late-cancellation ($20, 24-72 hours before) and no-show ($40) fees increased.",
+     "affects": "Fee facts about exam appointments, if stated.",
+     "source": "https://assets.dps.mn.gov/files/dvs/dvs-legislative-bulletin-2025.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2026-07-01",
+     "kind": "outline",
+     "what": "Minnesota: work zone safety content is required in driver's education curriculum and in the next edition of the driver's manual.",
+     "affects": "Handbook-based work zone facts in the state-specific questions.",
+     "source": "https://assets.dps.mn.gov/files/dvs/dvs-legislative-bulletin-2025.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "outline",
+     "what": "Minnesota: work zone safety is added as a permanent subject on the Class D knowledge exam (Minn. Stat. 171.13 subd. 1).",
+     "affects": "Topics and questions on work zone rules; state-specific bank should cover work zone safety.",
+     "source": "https://assets.dps.mn.gov/files/dvs/dvs-legislative-bulletin-2025.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://assets.dps.mn.gov/files/dvs/dvs-legislative-bulletin-2025.pdf",
+    "https://dps.mn.gov/divisions/dvs/license-and-id/class-d-regular-dl/class-d-dl-forms-documents-and-manuals"
+   ]
+  },
+  "dmv-mo": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Missouri DOR 2026 legislative changes and the Highway Patrol testing-system page. Two driver-relevant laws took effect Aug 28 2026 (school bus penalties, ignition interlock for high-BAC first offenders); nothing officially announced for 2027. The 20-language written test dates from Nov 2024 (too old to count).",
+   "changes": [
+    {
+     "date": "2026-08-28",
+     "kind": "law",
+     "what": "Missouri: failing to stop for a school bus loading or unloading now carries 5 license points, fines of $500 to $2,000 and suspension up to 180 days, by violations in five years (SB 1421).",
+     "affects": "School bus penalty facts in state-specific questions.",
+     "source": "https://dor.mo.gov/documents/2026-MVDL-Legislative-Changes.pdf",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2026-08-28",
+     "kind": "law",
+     "what": "Missouri: first-time DUI offenders with BAC .15 or higher, or whose offense caused injury or property damage, must install an ignition interlock device (HB 1740).",
+     "affects": "Impaired driving and interlock questions.",
+     "source": "https://dor.mo.gov/documents/2026-MVDL-Legislative-Changes.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://dor.mo.gov/documents/2026-MVDL-Legislative-Changes.pdf",
+    "https://apps.mshp.dps.mo.gov/MSHPWeb/PatrolDivisions/DVSD/DE/DOR_FUSION.html",
+    "https://dor.mo.gov/driver-license/guide/"
+   ]
+  },
+  "dmv-ms": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The official DPS Driver's Manual (revised Dec 2024) states that from July 1, 2027 proof of Driver's Education completion is required for a regular license, and the permit-holding rules change; the manual PDF could not be machine-read in full and the DPS notice page returned 403, so details come from the manual's extracted text plus unofficial news.",
+   "changes": [
+    {
+     "date": "2027-07-01",
+     "kind": "law",
+     "what": "Mississippi: beginning July 1, 2027, applicants for a regular driver's license must provide documentation showing completion of Driver's Education (and a signed parental statement), replacing the current simple 12-month permit holding plus affidavit route.",
+     "affects": "Mississippi permit-to-license steps and teen licensing facts (12-month permit hold, supervised driving, driver education requirement) on the practice test and state page.",
+     "source": "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver's%20Manual.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver's%20Manual.pdf"
+   ]
+  },
+  "dmv-mt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The official Montana driver manual and MVD pages on file announce nothing for 2027; mvdmt.gov pages returned 403. A texting-ban bill (SB 42) was introduced for the 2027 session on 2026-11-30 but has not passed (seen only via search, not an official page).",
+   "changes": [],
+   "checked": [
+    "https://mvdmt.gov/wp-content/uploads/2026/05/25-0100M-Montana-Driver-Manual-English-05.26.pdf"
+   ]
+  },
+  "dmv-nc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The NCDMV handbook, driver license tests and new drivers pages announce no 2027 changes to the knowledge test, permit or graduated licensing rules.",
+   "changes": [],
+   "checked": [
+    "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/handbooks.aspx",
+    "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/driver-license-tests.aspx",
+    "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Pages/default.aspx"
+   ]
+  },
+  "dmv-nd": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "NDDOT pages show the 2025-2027 manual current, $5 knowledge test per attempt and 14 test languages, with no announced 2027 changes; the 2025-2027 manual's Spanish edition is still pending.",
+   "changes": [],
+   "checked": [
+    "https://www.dot.nd.gov/driver/noncommercial-driver-license-manual",
+    "https://www.dot.nd.gov/driver/how-apply-learners-permit"
+   ]
+  },
+  "dmv-ne": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Nebraska DMV pages show a 'NEW citizenship requirements' notice for non-commercial applicants (proof of citizenship once, lawful status attestation, USCIS verification) with no stated effective date, so not counted; no 2027 permit or test changes found.",
+   "changes": [],
+   "checked": [
+    "https://dmv.nebraska.gov/dl/manuals",
+    "https://dmv.nebraska.gov/dl/document-verification-requirements",
+    "https://dmv.nebraska.gov/sites/default/files/doc/dls/DLE%20ENTIRE%2011Sep2026.pdf"
+   ]
+  },
+  "dmv-nh": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The DMV pages returned 403. The NH RSA text on gc.nh.gov shows three traffic-law changes effective 2027-01-01: higher hand-held device penalties, a longer breath-test refusal suspension, and tougher school bus passing penalties. I found no handbook or knowledge test change.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "New Hampshire raises hand-held device fines under RSA 265:79-c: $250 first offense ($500 if it causes a crash), $500 second ($750 with a crash), and $750 plus a license suspension of up to 30 days for a third or later offense ($1,000 and 60 days with a crash).",
+     "affects": "Phone and distraction penalty questions and fine amounts.",
+     "source": "https://gc.nh.gov/rsa/html/XXI/265/265-mrg.htm",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "New Hampshire increases the license suspension for refusing a breath test (RSA 265-A:14) from 180 days to 9 months for a first refusal and from 2 years to 3 years for repeat refusals.",
+     "affects": "Impaired driving and implied consent penalty questions.",
+     "source": "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-mrg.htm",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "New Hampshire toughens penalties for passing a stopped school bus (RSA 265:54): a first offense becomes a class B misdemeanor with a $300 fine, a second offense a class A misdemeanor with a fine of at least $750 and a revocation of at least 30 days, and a third offense an indefinite revocation of at least 1 year plus 15 days in jail. Bus camera footage may be used as evidence.",
+     "affects": "School bus questions and penalties.",
+     "source": "https://gc.nh.gov/rsa/html/XXI/265/265-54.htm",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://gc.nh.gov/rsa/html/XXI/265/265-mrg.htm",
+    "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-mrg.htm",
+    "https://gc.nh.gov/rsa/html/XXI/265/265-54.htm"
+   ]
+  },
+  "dmv-nj": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "I read the MVC knowledge test and first license pages, the law advisories page and the 2026 driver manual (revised 4/2026). They announce no 2027 change to the test, permit or GDL rules, or traffic laws. The search showed only pending bills, so nothing is enacted for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.nj.gov/mvc/pdf/license/drivermanual.pdf",
+    "https://www.nj.gov/mvc/license/knowledgetest.htm",
+    "https://www.nj.gov/mvc/license/firstlic.htm",
+    "https://www.nj.gov/mvc/about/lawadv.htm"
+   ]
+  },
+  "dmv-nm": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "I read the MVD manuals page, learner's permit page and non-commercial license chapter. They announce no 2027 change to the test, permit rules or traffic laws. Only interim-committee drafts for the 2027 session exist (a yield-to-transit-bus rule), and none is enacted.",
+   "changes": [],
+   "checked": [
+    "https://www.mvd.newmexico.gov/resources/mvd-procedures-manuals/download-manuals/",
+    "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/",
+    "https://www.mvd.newmexico.gov/chapter-2-non-commercial-license/"
+   ]
+  },
+  "dmv-nv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "I read the DMV handbook page, both written test pages ($25 fee, $10 retest, online or touch-screen) and the traffic laws page, plus NRS 484B.157. They announce no 2027 change. Nevada's legislature meets in 2027, so any new laws would come after that session. The DMV traffic page notes child seat rules no longer depend on weight (age and height now), but no effective date is shown and the brief states no child seat rule.",
+   "changes": [],
+   "checked": [
+    "https://dmv.nv.gov/dlhandbook.htm",
+    "https://dmv.nv.gov/wtestteens.htm",
+    "https://dmv.nv.gov/wtestadult.htm",
+    "https://dmv.nv.gov/dltrafficlaws.htm",
+    "https://www.leg.state.nv.us/nrs/nrs-484B.html"
+   ]
+  },
+  "dmv-ny": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "I read the DMV manual page, the permit test page, the 2026 regulatory agenda and the points and penalties page. They announce no 2027 change to the test, handbook or permit rules. A county clerk notice (not official) reports a point system change effective 2026-02-16, with a 10-point, 24-month suspension threshold and 8 points for passing a stopped school bus. I could not confirm it on a DMV page, and the brief states no point rule.",
+   "changes": [],
+   "checked": [
+    "https://dmv.ny.gov/new-york-state-drivers-manual-practice-tests",
+    "https://dmv.ny.gov/driver-license/prepare-and-take-your-permit-test",
+    "https://dmv.ny.gov/about-dmv/dmv-regulatory-agenda",
+    "https://dmv.ny.gov/driver-license-points-and-penalties"
+   ]
+  },
+  "dmv-oh": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the BMV graduated licensing page (40 questions, 75 percent, 6-month hold, 50 hours with 10 at night, midnight-6 a.m. limit), all matching Tigertest. HB 492 (driver and passenger must give identity at stops) and HB 533 (vehicular homicide vehicle list) took effect Oct 2026, nothing found for 2027.",
+   "changes": [],
+   "checked": [
+    "https://www.bmv.ohio.gov/dl-gdl.aspx",
+    "https://ohiohouse.gov/news/republican/governor-dewine-signs-house-bill-533-into-law-147078"
+   ]
+  },
+  "dmv-ok": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read Service Oklahoma written test and learner permit pages: 20 questions, age 15 with driver education, 5am-10pm limit, two online attempts and $4 fee all match. No 2027 change found; 2025-26 bills (e.g. SB 598 180-day hold) had no confirmed enactment.",
+   "changes": [],
+   "checked": [
+    "https://oklahoma.gov/service/popular-services/written-test.html",
+    "https://oklahoma.gov/service/all-pages/learner-permit.html"
+   ]
+  },
+  "dmv-or": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Oregon DMV online knowledge test and manuals pages and searched for 2027 laws; the ODOT 2026 legislative summary PDF was unreadable. Nothing official announced for 2027 affecting the permit test.",
+   "changes": [],
+   "checked": [
+    "https://www.oregon.gov/odot/dmv/pages/online_services/online_knowledge_testing.aspx",
+    "https://www.oregon.gov/odot/DMV/pages/form/manuals.aspx"
+   ]
+  },
+  "dmv-pa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the PennDOT manual and testing pages; nothing announced for 2027. A press release (unreadable here) points to hand-held phone fines (Paul Miller's Law) starting June 2026, which could be checked against the manual, but no official text was read.",
+   "changes": [],
+   "checked": [
+    "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual",
+    "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/testing"
+   ]
+  },
+  "dmv-ri": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "The DMV manual page was a 404 and the RI law page was read from the brief; search found only current permit rules (6 months hold, 50 hours with 10 at night under 18), nothing announced for 2027.",
+   "changes": [],
+   "checked": [
+    "https://webserver.rilegislature.gov/Statutes/TITLE31/31-10/31-10-6.htm",
+    "https://dmv.ri.gov/licenses-permits-ids/permits-tests/new-license-permits"
+   ]
+  },
+  "dmv-sc": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the SCDMV Class D Driver's Manual (Dec 2026 edition) and the SCDMV news page; no 2027 change to the permit test, graduated licensing or traffic laws is announced. Only non-test items (electronic titles by March 2027) were seen, and only in news.",
+   "changes": [],
+   "checked": [
+    "https://dmv.sc.gov/sites/scdmv/files/2026-12/Class%20D%20Driver's%20Manual.pdf",
+    "https://dmv.sc.gov/news"
+   ]
+  },
+  "dmv-sd": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the current SD Driver License Manual; the DPS web pages did not load (redirect to a shell page). No official announcement of 2027 changes to the instruction permit test or permit rules was found; only CDL medical changes (July 2026) surfaced, unofficially.",
+   "changes": [],
+   "checked": [
+    "https://www.sd.gov/sys_attachment.do?sys_id=d5f0bacd87934350e0410f28cebb35bf"
+   ]
+  },
+  "dmv-tn": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Tennessee Public Chapter 954 (HB1708/SB1889, signed May 7, 2026) has a January 1, 2027 effective date and changes licensing for applicants who take the written test in a language other than English. Final conference text was not readable, so details are medium confidence.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "law",
+     "what": "Tennessee Public Chapter 954 (HB1708) governs written driver license tests taken in a language other than English; licenses issued after such a test are reportedly valid 36 months and the holder must later pass the test in English.",
+     "affects": "Languages the knowledge test is offered in and the license validity rules for non-English test takers; practice test language notes.",
+     "source": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1708&GA=114",
+     "confidence": "medium",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.tn.gov/content/dam/tn/safety/documents/DL_Manual.pdf",
+    "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1708&GA=114"
+   ]
+  },
+  "dmv-tx": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Jan 2026 Texas Driver Handbook and DPS news; the only test change found is English-only CDL/commercial permit exams from June 1, 2026, which does not cover the Class C permit test. No 2027 change for the non-commercial knowledge exam was found officially.",
+   "changes": [],
+   "checked": [
+    "https://www.dps.texas.gov/internetforms/getForm.ashx?id=DL-7.pdf",
+    "https://www.dps.texas.gov/news/dps-announces-changes-cdl-knowledge-testing"
+   ]
+  },
+  "dmv-ut": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "The 2026 Utah Driver Handbook lists new 2026 laws; HB 128 removed the roundabout turn-signal requirement on May 6, 2026, which the practice bank may still teach. The knowledge test page announces no 2027 change (50 questions, closed book); HB 287 (non-English test, 7/1/27) could not be confirmed as enacted.",
+   "changes": [
+    {
+     "date": "2026-05-06",
+     "kind": "law",
+     "what": "Utah HB 128 removes the requirement to signal intention to turn when navigating a roundabout.",
+     "affects": "Roundabout and turn-signal questions in the Utah-specific bank.",
+     "source": "https://dld.utah.gov/wp-content/uploads/Driver-Handbook-2026.pdf",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://dld.utah.gov/wp-content/uploads/Driver-Handbook-2026.pdf",
+    "https://dld.utah.gov/written-knowledge-test/",
+    "https://le.utah.gov/~2026/bills/static/HB0287.html"
+   ]
+  },
+  "dmv-va": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Read the Virginia DMV knowledge exam page and DMV news; the exam format is unchanged, but DMV announced new licensing requirements for first-time applicants aged 18-20 from 2027-01-01.",
+   "changes": [
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Virginia: first-time license applicants aged 18-20 must hold a learner's permit at least 90 days and complete an approved driver education course (time already held on a permit before 2027-01-01 counts).",
+     "affects": "Virginia permit holding period and driver education facts; Tigertest only states the 9-month hold and 45 hours for under 18s.",
+     "source": "https://www.dmv.virginia.gov/news/new-drivers-license-requirements-young-adults-take-effect-january-1-2027",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://www.dmv.virginia.gov/licenses-ids/exams/know-exam",
+    "https://www.dmv.virginia.gov/news",
+    "https://www.dmv.virginia.gov/news/new-drivers-license-requirements-young-adults-take-effect-january-1-2027"
+   ]
+  },
+  "dmv-vt": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the Vermont Driver's Manual (2025 edition) from the brief; no 2027 change found. The DMV home page could not be fetched (403), so news was not checked.",
+   "changes": [],
+   "checked": [
+    "https://dmv.vermont.gov/sites/dmv/files/documents/VN-007-Drivers_Manual.pdf"
+   ]
+  },
+  "dmv-wa": {
+   "scannedAt": "2026-12-09",
+   "verdict": "change",
+   "summary": "Washington DOL pages show a driver education requirement for first-time 18-year-old applicants from 2027-01-01 and a work zone and first responder course for first-time applicants under 25 since 2026-11-01.",
+   "changes": [
+    {
+     "date": "2026-11-01",
+     "kind": "notice",
+     "what": "Washington: first-time license applicants aged 16 to 24 must pass a free online work zone and first responder safety course before getting a license.",
+     "affects": "Washington licensing steps, work zone and first responder safety topics.",
+     "source": "https://dol.wa.gov/wzfr",
+     "confidence": "high",
+     "confirmed": true
+    },
+    {
+     "date": "2027-01-01",
+     "kind": "notice",
+     "what": "Washington: first-time license applicants who are 18 must complete driver education to get a license (phased in by age group in later years).",
+     "affects": "Washington driver training and permit requirements; Tigertest says driver training applies to under-18 permit holders.",
+     "source": "https://dol.wa.gov/node/405",
+     "confidence": "high",
+     "confirmed": true
+    }
+   ],
+   "checked": [
+    "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
+    "https://dol.wa.gov/node/405",
+    "https://dol.wa.gov/wzfr"
+   ]
+  },
+  "dmv-wi": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the WisDOT handbook, knowledge test and newsroom pages; nothing announced for 2027. 2025 Wisconsin Act 54 (signed 2025-12-09) extends Move Over to disabled vehicles with hazards on, but WisDOT gives no effective date, so it is noted here only.",
+   "changes": [],
+   "checked": [
+    "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/handbook.aspx",
+    "https://wisconsindot.gov/Pages/dmv/teen-driver/teen-hw-aply/knowledge.aspx",
+    "https://wisconsindot.gov/Pages/about-wisdot/newsroom/default.aspx",
+    "https://wisconsindot.gov/Pages/about-wisdot/newsroom/news-rel/120925-move-over-bill.aspx"
+   ]
+  },
+  "dmv-wv": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read the WV DMV home page, handbook page and the legislature's SB 482 history; no 2027 change announced (SB 482 on older-driver renewal was only introduced).",
+   "changes": [],
+   "checked": [
+    "https://dmv.wv.gov/",
+    "https://dmv.wv.gov/driver-services/drivers/drivers-licensing-handbooks",
+    "https://bills.wvlegislature.gov/bill/history/2026/rs/SB482"
+   ]
+  },
+  "dmv-wy": {
+   "scannedAt": "2026-12-09",
+   "verdict": "none",
+   "summary": "Read WYDOT's driver manuals, testing and learner permit pages: no new manual edition (Class C manual is still 2021), no change to the written test or permit rules announced for 2027. The 2025 traffic law summary PDF could not be read as text, and the search found no 2027 permit-related laws.",
+   "changes": [],
+   "checked": [
+    "https://www.dot.state.wy.us/home/driver_license_records/formsapplications/driver-manuals.html",
+    "https://www.dot.state.wy.us/home/driver_license_records/driver-license/testing.html",
+    "https://www.dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html"
+   ]
+  },
   "ita2": {
    "scannedAt": "2026-12-09",
    "verdict": "unclear",

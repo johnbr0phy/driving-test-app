@@ -2,6 +2,7 @@ import type { Firestore } from "firebase-admin/firestore";
 import type { DigestPr, HandledWeek, JobHeartbeat, JobProblem, WatchdogState } from "@/lib/ownerWatch";
 import FRESHNESS from "@/lib/examFreshness.json";
 import REVIEWS from "@/lib/examReviews.json";
+import { inYearEnd } from "@/lib/yearReview";
 
 // Firestore and GitHub reads for the watchdog and the weekly owner digest
 // (lib/ownerWatch.ts has the rules).
@@ -16,7 +17,7 @@ const iso = (v: unknown): string | null => (typeof v === "string" && v ? v : nul
  * for a broken job.
  */
 export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> {
-  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, gifts, teacherHello] = await Promise.all([
+  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, gifts, teacherHello, yearReview] = await Promise.all([
     db.doc("globalStats/studyTimes").get(),
     db.doc("globalStats/questionFlags").get(),
     db.collection("sourceWatch").orderBy("checkedAt", "desc").limit(1).get(),
@@ -27,6 +28,7 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
     db.doc("globalStats/tigerTime").get(),
     db.doc("globalStats/giftDelivery").get(),
     db.doc("globalStats/teacherHello").get(),
+    db.doc("globalStats/yearReview").get(),
   ]);
   const jobs: JobHeartbeat[] = [
     {
@@ -96,6 +98,17 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
       hint: "Check the Search Console report workflow in GitHub Actions (the service account must stay a user on the property).",
     },
   ];
+  // November to January only, from a week into November (scripts/year-review.ts, Mon, Wed, Fri).
+  const now = new Date();
+  if (inYearEnd(now) && !(now.getUTCMonth() === 10 && now.getUTCDate() < 8)) {
+    jobs.push({
+      id: "year-review",
+      title: "Year-end review (each exam screened for next year's changes)",
+      lastAt: iso(yearReview.data()?.updatedAt),
+      maxAgeHours: 5 * 24,
+      hint: "Check the Year-end review workflow in GitHub Actions.",
+    });
+  }
   // Weekdays only, and only where the key that writes it is set.
   if (process.env.ANTHROPIC_API_KEY || process.env.OPENAI_API_KEY) {
     jobs.push({

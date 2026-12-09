@@ -3,7 +3,8 @@
  * used to wait for a person on the /admin Questions tab, handed to Claude Code.
  *
  *   1. Dated changes to real exams (lib/examFreshness.json) that are due or
- *      take effect within 7 days and are not done.
+ *      take effect within 7 days and are not done, "review" events last
+ *      (scripts/year-review.ts files them each November to January).
  *   2. Yearly reviews: exams whose bank last changed (lib/landingDates.json)
  *      and that were last reviewed (lib/examReviews.json) over reviewAfterDays ago.
  *
@@ -72,7 +73,8 @@ async function main() {
 
     const changes: UpkeepTask[] = (FRESHNESS.events as FreshEvent[])
       .filter((e) => !e.done && (e.recheck ?? e.date) <= ahead)
-      .sort((a, b) => (a.recheck ?? a.date).localeCompare(b.recheck ?? b.date))
+      // Dated changes before "review" events (the year-end review files many), each by date.
+      .sort((a, b) => Number(a.kind === "review") - Number(b.kind === "review") || (a.recheck ?? a.date).localeCompare(b.recheck ?? b.date))
       .map((e) => ({ key: `change:${e.exam}:${e.date}`, type: "change", exam: e.exam, event: e }));
     const due: UpkeepTask[] = Object.entries(LANDING_DATES as Record<string, string>)
       .map(([exam, changed]) => ({ exam, last: reviews[exam] && reviews[exam] > changed ? reviews[exam] : changed }))

@@ -16,7 +16,7 @@ export const MONTHLY_LIMIT_USD = 200;
 export const STOP_AT_USD = 165;
 
 /**
- * Each job's share of a month. Sums to 153, under STOP_AT_USD. Each share covers its runs at their per-run caps,
+ * Each job's share of a month (outside November to January, see YEAR_END_BUDGETS_USD). Sums to 153, under STOP_AT_USD. Each share covers its runs at their per-run caps,
  * so no job runs out part way through a month. Steps that change
  * what customers see (bank fixes, source updates, exam upkeep, new tests) keep
  * their model and per-run caps; the savings come from schedules, the admin-only
@@ -37,6 +37,31 @@ export const JOB_BUDGETS_USD: Readonly<Record<string, number>> = {
   // AI answer check (lib/aiAnswers.ts): 25 questions on Mondays, about $1.70 a run.
   'ai-answers': 9,
 };
+
+/**
+ * Months of the year-end review (scripts/year-review.ts, lib/yearReview.ts): November to January, when exam
+ * bodies publish next year's outlines, laws and fees. In those months the shares below replace
+ * JOB_BUDGETS_USD: money moves from the random audit sweep, source triage (the review reads the same pages),
+ * new test builds and the AI answer check to the review and to the upkeep that makes the changes it finds.
+ * The rest of the year 'year-review' has no share, so its workflow does nothing.
+ */
+export const YEAR_END_MONTHS: readonly number[] = [11, 12, 1];
+export const YEAR_END_BUDGETS_USD: Readonly<Record<string, number>> = {
+  ...JOB_BUDGETS_USD,
+  'source-triage': 30,
+  'question-audit': 45,
+  'search-gaps': 6,
+  'ai-answers': 3,
+  // Up to three runs a week in season, each fix $8 and verify $3 at most.
+  'exam-upkeep': 40,
+  // Sonnet screen with one web search, about $0.10 an exam: the whole catalog in one season.
+  'year-review': 35,
+};
+
+/** The shares that apply in a month ("YYYY-MM"). */
+export function jobBudgetsUsd(month: string = monthKey()): Readonly<Record<string, number>> {
+  return YEAR_END_MONTHS.includes(Number(month.slice(5, 7))) ? YEAR_END_BUDGETS_USD : JOB_BUDGETS_USD;
+}
 
 /** A run with less than this to spend would stop before doing anything useful, so it does not start. */
 export const MIN_RUN_USD = 1;
@@ -105,8 +130,8 @@ export function usageCostUsd(u: UsageLike | null | undefined, prices: typeof PRI
  * Most a run of `job` may spend now: the smallest of its per-run cap, what is
  * left of the job's month, and what is left before STOP_AT_USD. 0 means skip.
  */
-export function allowanceUsd(spend: MonthSpend, job: string, perRunCapUsd: number): number {
-  const jobLeft = (JOB_BUDGETS_USD[job] ?? 0) - (spend.jobs[job] ?? 0);
+export function allowanceUsd(spend: MonthSpend, job: string, perRunCapUsd: number, month: string = monthKey()): number {
+  const jobLeft = (jobBudgetsUsd(month)[job] ?? 0) - (spend.jobs[job] ?? 0);
   const totalLeft = STOP_AT_USD - spend.totalUsd;
   const left = Math.min(perRunCapUsd, jobLeft, totalLeft);
   return left >= MIN_RUN_USD ? Math.floor(left * 100) / 100 : 0;

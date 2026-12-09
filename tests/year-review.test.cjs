@@ -12,9 +12,9 @@ const {
   eventsFrom,
   volatileFirst,
   pageText,
+  screenInstructions,
   YEAR_REVIEW_MAX_ATTEMPTS,
 } = require("../lib/yearReview.ts");
-const { JOB_BUDGETS_USD, YEAR_END_BUDGETS_USD, STOP_AT_USD, jobBudgetsUsd, allowanceUsd } = require("../lib/apiBudget.ts");
 
 test("the season runs November to January and looks at the coming year", () => {
   assert.equal(inYearEnd(new Date("2026-11-02T06:00:00Z")), true);
@@ -25,15 +25,16 @@ test("the season runs November to January and looks at the coming year", () => {
   assert.equal(seasonOf(new Date("2027-01-15T00:00:00Z")), 2027);
 });
 
-test("year-end shares fit under the stop line, and the review has no share the rest of the year", () => {
-  const sum = Object.values(YEAR_END_BUDGETS_USD).reduce((a, b) => a + b, 0);
-  assert.ok(sum <= STOP_AT_USD, `year-end shares sum to ${sum}`);
-  assert.ok(YEAR_END_BUDGETS_USD["year-review"] > 0);
-  assert.equal(JOB_BUDGETS_USD["year-review"], undefined);
-  assert.equal(jobBudgetsUsd("2026-12"), YEAR_END_BUDGETS_USD);
-  assert.equal(jobBudgetsUsd("2027-03"), JOB_BUDGETS_USD);
-  assert.equal(allowanceUsd({ totalUsd: 0, jobs: {} }, "year-review", 5, "2027-06"), 0);
-  assert.equal(allowanceUsd({ totalUsd: 0, jobs: {} }, "year-review", 5, "2027-01"), 5);
+test("it runs on the subscription, not API credits, and Claude Code edits nothing but results", () => {
+  const wf = readFileSync(".github/workflows/year-review.yml", "utf-8");
+  assert.match(wf, /claude_code_oauth_token: \$\{\{ secrets\.CLAUDE_CODE_OAUTH_TOKEN \}\}/);
+  assert.doesNotMatch(wf, /ANTHROPIC_API_KEY:|OPENAI_API_KEY:|api-budget\.ts/);
+  assert.match(wf, /--disallowedTools "[^"]*Edit,Bash"/);
+  const script = readFileSync("scripts/year-review.ts", "utf-8");
+  assert.doesNotMatch(script, /AiSession|api\.anthropic\.com/);
+  const text = screenInstructions("2026-12-09", 2027, "/tmp/x");
+  assert.match(text, /Only official sources count/);
+  assert.match(text, /Edit no other file/);
 });
 
 test("each exam is screened once a season, and gives up after repeated failures", () => {
@@ -84,6 +85,9 @@ test("changes become events once, flagged questions ride along or become one rev
   assert.equal(review[0].kind, "review");
   assert.equal(review[0].date, "2026-12-09");
   assert.equal(review[0].source, "https://fallback");
+  // A flagged question's own official source is used when the exam has none on file.
+  const withSource = { ...onlyQuestions, questions: [{ id: "Q-2", why: "x", source: "https://gov/rule" }] };
+  assert.equal(eventsFrom("x", 2027, withSource, [], "2026-12-09", bank, undefined)[0].source, "https://gov/rule");
   // No official source to point at: nothing filed.
   assert.equal(eventsFrom("x", 2027, onlyQuestions, [], "2026-12-09", bank, undefined).length, 0);
   assert.equal(eventsFrom("x", 2027, { verdict: "no_change", summary: "", changes: [], questions: [] }, [], "2026-12-09", bank, "https://f").length, 0);

@@ -1,4 +1,4 @@
-import { jobBudgetsUsd, STOP_AT_USD, UNTRACKED_USD, monthKey } from '@/lib/apiBudget';
+import { JOB_BUDGETS_USD, STOP_AT_USD, UNTRACKED_USD, monthKey } from '@/lib/apiBudget';
 
 export type Provider = 'claude' | 'openai';
 export interface CreditGrant { id: string; startsAt: string; expiresAt: string; usd: number }
@@ -18,9 +18,9 @@ export function budgetWindow(provider: Provider, grant: CreditGrant | null, now 
   return { path: `openaiSpend/${grant.id}`, limit: grant.usd, untracked: 0, expiresAt: end };
 }
 
-export function remainingUsd(window: BudgetWindow, data: { totalUsd?: number; jobs?: Record<string, number> }, job: string, now = new Date()): number {
+export function remainingUsd(window: BudgetWindow, data: { totalUsd?: number; jobs?: Record<string, number> }, job: string): number {
   return Math.max(0, Math.min(window.limit - window.untracked - (data.totalUsd ?? 0),
-    (jobBudgetsUsd(monthKey(now))[job] ?? 0) - (data.jobs?.[job] ?? 0)));
+    (JOB_BUDGETS_USD[job] ?? 0) - (data.jobs?.[job] ?? 0)));
 }
 
 export class AiUnavailable extends Error {}

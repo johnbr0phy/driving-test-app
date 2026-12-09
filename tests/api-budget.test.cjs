@@ -5,7 +5,6 @@ const test = require("node:test");
 const assert = require("node:assert");
 const {
   JOB_BUDGETS_USD,
-  jobBudgetsUsd,
   MONTHLY_LIMIT_USD,
   STOP_AT_USD,
   allowanceUsd,
@@ -26,8 +25,7 @@ test("a run gets its per-run cap when the month has room", () => {
 });
 
 test("a run never gets more than what is left of its job's share", () => {
-  // This month's shares: November to January use YEAR_END_BUDGETS_USD.
-  const share = jobBudgetsUsd()["source-triage"];
+  const share = JOB_BUDGETS_USD["source-triage"];
   assert.strictEqual(allowanceUsd(spend(10, { "source-triage": share - 2 }), "source-triage", 8), 2);
 });
 
@@ -37,7 +35,7 @@ test("a run never takes the month past the stop line", () => {
 
 test("too little left, a spent share, a spent month or an unknown job means skip", () => {
   assert.strictEqual(allowanceUsd(spend(STOP_AT_USD - 0.5), "search-gaps", 8), 0);
-  assert.strictEqual(allowanceUsd(spend(10, { "exam-upkeep": jobBudgetsUsd()["exam-upkeep"] }), "exam-upkeep", 8), 0);
+  assert.strictEqual(allowanceUsd(spend(10, { "exam-upkeep": JOB_BUDGETS_USD["exam-upkeep"] }), "exam-upkeep", 8), 0);
   assert.strictEqual(allowanceUsd(spend(STOP_AT_USD + 4), "daily-brief", 3), 0);
   assert.strictEqual(allowanceUsd(spend(0), "not-a-job", 8), 0);
 });

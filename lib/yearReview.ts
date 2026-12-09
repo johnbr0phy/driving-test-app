@@ -1,7 +1,8 @@
 /**
  * Year-end review (scripts/year-review.ts, .github/workflows/year-review.yml,
  * docs/claude/question-quality.md "Year-end review"). Every November to January
- * each exam is screened once: a model reads its official pages, its facts and
+ * each exam is screened once by Claude Code on the Claude subscription (no API
+ * credits): it reads the exam's official pages, its facts and
  * the questions that state dates, money and limits, and says whether next
  * year's exam changes anything Tigertest asks or states. A change becomes a
  * dated event in lib/examFreshness.json, which the exam upkeep makes from the
@@ -9,10 +10,9 @@
  *
  * Pure rules only, pinned by tests/year-review.test.cjs.
  */
-import { YEAR_END_MONTHS } from "@/lib/apiBudget";
 
-export const YEAR_REVIEW_JOB = "year-review";
-export const YEAR_REVIEW_MODEL = "claude-sonnet-5-5";
+/** November to January, when exam bodies publish next year's outlines, laws and fees. */
+export const YEAR_END_MONTHS: readonly number[] = [11, 12, 1];
 /** A screen that failed this many times is recorded as failed and not tried again this season. */
 export const YEAR_REVIEW_MAX_ATTEMPTS = 2;
 
@@ -71,7 +71,7 @@ export interface ScreenResult {
   summary: string;
   changes: ScreenChange[];
   /** Questions that may state an old rule, figure or date, by bank id. */
-  questions: { id: string; why: string }[];
+  questions: { id: string; why: string; source?: string }[];
 }
 
 export interface SeasonEntry {
@@ -126,7 +126,7 @@ export function parseScreen(reply: string): ScreenResult | null {
     }))
     .filter((c) => isDate(c.date) && EVENT_KINDS.has(c.kind) && c.what && c.action && isHttps(c.source));
   const questions = (Array.isArray(v.questions) ? v.questions : [])
-    .map((q: Record<string, unknown>) => ({ id: text(q?.id, 60), why: text(q?.why, 200) }))
+    .map((q: Record<string, unknown>) => ({ id: text(q?.id, 60), why: text(q?.why, 200), ...(isHttps(q?.source) ? { source: q.source as string } : {}) }))
     .filter((q) => q.id);
   const verdict = v.verdict === "change" && !changes.length && !questions.length ? "unsure" : (v.verdict as ScreenResult["verdict"]);
   return { verdict, summary: text(v.summary, 600), changes, questions };
@@ -165,7 +165,7 @@ export function eventsFrom(
       source: c.source,
     });
   }
-  const review = questions.length && !out.length ? (result.changes[0]?.source ?? fallbackSource) : undefined;
+  const review = questions.length && !out.length ? (result.changes[0]?.source ?? questions.find((q) => q.source)?.source ?? fallbackSource) : undefined;
   if (review && isHttps(review) && !has(today, "review")) {
     out.push({
       exam,
@@ -194,4 +194,49 @@ export function pageText(html: string): string {
     .replace(/[ \t]+/g, " ")
     .replace(/ *\n\s*/g, "\n")
     .trim();
+}
+
+/** What Claude Code is told to do for each exam in a batch (written to INSTRUCTIONS.md by --pick). */
+export function screenInstructions(today: string, season: number, dir: string): string {
+  return `# Year-end review ${season}: screening instructions
+
+You keep a practice test site in step with the real exams. Today is ${today}. For each exam in
+${dir}/tasks.json, check whether the real exam changes in ${season} (or changed in the past year)
+in a way that makes something the site asks or states out of date.
+
+For each exam id, in order:
+1. Read ${dir}/<id>.md: what the site states (facts, fees), the bank's sources, the official
+   pages fetched for you (they may be cut or unreadable), and the questions that state dates,
+   money, limits or ages.
+2. Check the official sources. WebFetch an official page when the fetched text is cut, failed or
+   says nothing about ${season}; at most one WebSearch per exam, for "<exam> ${season} changes" or
+   similar, to find the official page. Spend no more than a few minutes on one exam.
+3. Write ${dir}/results/<id>.json, one JSON object and nothing else:
+   {"verdict": "no_change" | "change" | "unsure",
+    "summary": "one or two sentences: what you checked and what you found",
+    "changes": [{"date": "YYYY-MM-DD it takes effect (the 1st when only a month is given)",
+                 "kind": "outline" | "law" | "format" | "notice" | "sunset",
+                 "what": "the change, one sentence",
+                 "action": "what the practice test must change, one sentence",
+                 "source": "https URL of the official page that says it"}],
+    "questions": [{"id": "question id from the list", "why": "what it states that is or will be out of date",
+                   "source": "https URL of the official page that shows it"}]}
+
+Only official sources count: the exam owner's, the government's or the regulator's own pages, or
+the primary law or standard. Prep sites, news and forums are never enough; a change with no
+official source goes in the summary only.
+
+Kinds: outline = syllabus, content outline, blueprint, handbook or standard edition; law =
+statute, regulation, rule or a figure set in law; format = number of questions, time, pass mark,
+delivery; notice = fee or policy; sunset = the exam is retired or replaced.
+
+"change" needs at least one change or question. Include a change already in effect if the facts
+or questions still state the old rule. Use "no_change" when the official pages match what the
+site states and announce nothing for ${season}; "unsure" only when no official page could be read.
+Do not report wording you would merely write differently, or questions that are right as written.
+
+Edit no other file: no question, bank, fact or page. The exam upkeep makes each change later from
+the official source, with a second reviewer. If you run short of turns, stop after a finished
+result file; exams without one are screened on the next run.
+`;
 }

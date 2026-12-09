@@ -295,7 +295,7 @@ function correctDrivingTypos(terms: string[]): string | null {
 // Families sold by state. Each test's state versions live outside the catalog
 // (EXAM_VARIANTS), so a search has to name them to reach them.
 const STATE_FAMILIES: { id: string; pattern: RegExp }[] = [
-  { id: "realestate", pattern: /\breal ?est\w*|\brealtor\b/ },
+  { id: "realestate", pattern: /\breal ?est\w*|\brealtor\b|\bdre\b/ },
   { id: "insurance", pattern: /\binsurance\b|\blife (and |& )?health\b/ },
   { id: "pnc", pattern: /\bproperty\b.*\bcasualty\b|\bp ?& ?c\b|\bcasualty\b|\binsurance\b/ },
   { id: "notary", pattern: /\bnotar\w*/ },
@@ -324,6 +324,8 @@ function familyState(q: string, family: RegExp): { code: string; name: string } 
     .find((s) => new RegExp(`\\b${s.name.toLowerCase()}\\b`).test(q));
   if (named) return { code: named.code, name: named.name };
   const rest = words(q.replace(family, " ")).filter((t) => !GENERIC.has(t) && !/^(life|health|insurance|property|casualty|and|p|c|public)$/.test(t));
+  // "dre exam": California's Department of Real Estate, the body most people mean.
+  if (rest.length === 0 && /\bdre\b/.test(q)) return { code: "CA", name: "California" };
   if (rest.length !== 1) return null;
   // "nys notary public exam": New York State's own short name.
   const code = rest[0] === "nys" ? "ny" : rest[0];

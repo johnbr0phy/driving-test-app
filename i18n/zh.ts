@@ -242,6 +242,13 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cbleEntry: "Entry, Entry Summary & Bonds",
+    cbleSpecial: "Foreign Trade Zones, Warehouses & Drawback",
+    cbleMarking: "Marking, IPR, Quota & Partner Agencies",
+    cbleClass: "Classification",
+    cbleValue: "Valuation, Trade Agreements & AD/CVD",
+    cbleBroker: "Broker Licensing & Compliance",
+    cblePost: "Liquidation, Protests & Prior Disclosure",
     nodrosjeTrafikk: "Traffic Safety & Road Use",
     nodrosjeKjoretoy: "Driver & Vehicle Duties",
     nodrosjeSikring: "Securing Passengers & Loads",

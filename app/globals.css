@@ -9455,6 +9455,20 @@
     --brand-gradient-to: 331 40% 96%;
   }
 
+  /* Customs Broker License Exam theme (US): customs navy */
+  [data-theme="cble"] {
+    --brand: 247 55% 56%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 247 40% 96%;
+    --brand-hover: 247 55% 52%;
+    --brand-dark: 247 55% 50%;
+    --brand-darker: 247 50% 47%;
+    --brand-muted: 247 30% 68%;
+    --brand-border: 247 30% 80%;
+    --brand-border-light: 247 25% 90%;
+    --brand-gradient-to: 237 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9501,6 +9515,16 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cble"] {
+    --brand-light: 247 40% 13%;
+    --brand-gradient-to: 237 40% 11%;
+    --brand-border-light: 247 25% 24%;
+    --brand-border: 247 30% 34%;
+    --brand-muted: 247 30% 45%;
+    --brand-dark: 247 55% 71%;
+    --brand-darker: 247 50% 81%;
   }
 
   .dark [data-theme="nodrosje"] {

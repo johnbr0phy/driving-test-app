@@ -44,6 +44,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cble: {
+    answer:
+      "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in April and October, and candidates may bring approved paper references such as the HTSUS and Title 19 of the Code of Federal Regulations.",
+    rows: [
+      { label: "Questions", value: "80 multiple choice" },
+      { label: "Time", value: "4.5 hours" },
+      { label: "Pass mark", value: "75%" },
+      { label: "When", value: "Twice a year, fourth Wednesday of April and October" },
+      { label: "References", value: "Approved paper references only (HTSUS, 19 CFR and CBP documents)" },
+    ],
+    basedOn: "CBP's License Examination Notice of Examination page and 19 CFR 111.11 and 111.13, checked December 2026",
+    source: { name: "CBP: Customs Broker License Exam notice of examination", url: "https://www.cbp.gov/trade/programs-administration/customs-brokers/license-examination-notice-examination" },
+  },
   nodrosje: {
     answer:
       "The teoriprøve for drosje is the theory test that taxi drivers in Norway pass before they apply to the police for a kjøreseddel, the taxi driver permit. Statens vegvesen, the Norwegian Public Roads Administration, sets it. The test has 35 questions and lasts 60 minutes, and 85% of the answers must be right. It is taken on a computer in Norwegian, and interpreters are not allowed. The exam for taxi operators (løyveeksamen) is a separate test.",

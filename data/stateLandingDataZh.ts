@@ -66,7 +66,8 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     notableRules: [
       "华盛顿州要求所有18岁以下的新驾驶人持有中级驾照（IDL），并对搭载乘客和夜间驾驶有限制。",
       "临时驾照持有人必须持证至少6个月，并完成经批准的驾驶培训。",
-      "华盛顿州要求至少50小时有人监督的驾驶练习（其中10小时为夜间驾驶）。"
+      "华盛顿州要求至少50小时有人监督的驾驶练习（其中10小时为夜间驾驶）。",
+      "自2026年11月1日起，25岁以下首次申请华盛顿州驾照的人必须通过一门免费的施工区和应急救援人员安全网上课程，才能取得驾照。"
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "请在驾驶培训和考试点预约华盛顿州的知识考试。"
@@ -84,8 +85,8 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     onlineTestInfo: "不可以。宾夕法尼亚州的知识考试在PennDOT驾照中心进行。"
   },
   MD: {
-    retakeWaitTime: "7天",
-    retakeInfo: "如果未通过马里兰州的知识考试，您可以在第二天重考。",
+    retakeWaitTime: "1天",
+    retakeInfo: "如果您首次未通过马里兰州的知识考试，在有可预约名额的情况下，可以在下一个工作日重考。未通过两次或以上后，须等待至少七个日历日才能重考。",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [

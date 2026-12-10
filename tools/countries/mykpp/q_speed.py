@@ -6,7 +6,7 @@ Q = [
 ("Unless signs show otherwise, what is the speed limit for cars on federal roads?",
  "90 km/h", ["110 km/h", "70 km/h", "100 km/h"],
  "Federal roads default to 90 km/h. Lower limits are signed in towns and on dangerous stretches."),
-("A sign on an expressway shows 80 km/h on a hilly stretch. You must:",
+("You pass this sign on a hilly stretch of expressway. You must:",
  "Keep to 80 km/h or less", ["Keep to 110 km/h there", "Drive at exactly 80 km/h", "Ignore it in daylight"],
  "A posted limit replaces the default. Some expressway stretches are reduced to 80 or 90 km/h."),
 ("A speed limit tells you:",

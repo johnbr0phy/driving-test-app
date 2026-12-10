@@ -9,7 +9,7 @@ import { PaywallModal } from "@/components/PaywallModal";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
 import { GuestSaveCard, v1GuestCounts } from "@/components/GuestSaveCard";
 import { Card, CardContent } from "@/components/ui/card";
-import { ChevronRight, CheckCircle, Lock } from "lucide-react";
+import { BarChart3, ChevronRight, CheckCircle, Lock, Users } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useStore } from "@/store/useStore";
@@ -27,6 +27,9 @@ import { trackPaywallDismissed, trackPaywallHit, trackStateSelected, trackViewIt
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { ClassMissRecovery } from "@/components/exam/ClassMissRecovery";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
+import { useCommunityAvailable } from "@/hooks/useCommunityStats";
+import { examUi } from "@/lib/examUi";
+import { DMV_ROUTES } from "@/lib/examRoutes";
 
 function DashboardContent() {
   useTrackDashboardView();
@@ -37,6 +40,8 @@ function DashboardContent() {
   const { t, language } = useTranslation();
   const dmvLanguages = useDmvTestLanguage();
   const isGuest = useStore((state) => state.isGuest);
+  // Common Mistakes card, once the DMV has enough answers (lib/communityStats.ts).
+  const communityOn = useCommunityAvailable("dmv");
   const selectedState = useStore((state) => state.selectedState);
   const firestoreLoaded = useStore((state) => state.firestoreLoaded);
   const getTestSession = useStore((state) => state.getTestSession);
@@ -671,6 +676,38 @@ function DashboardContent() {
           })}
           </div>
         </div>
+
+        {/* Stats entry: same cards as every v1 and v2 dashboard. /stats is signed-in only. */}
+        {hydrated && user && !isGuest && (
+          <div className="mb-6">
+            <Link href={DMV_ROUTES.stats} className="block">
+              <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex items-center gap-3 hover:shadow-md transition-shadow">
+                <div className="w-8 h-8 rounded-full bg-brand-light flex items-center justify-center flex-shrink-0">
+                  <BarChart3 className="h-4 w-4 text-brand-dark" />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <h3 className="font-semibold text-sm text-gray-900 dark:text-gray-50">{examUi(language).yourStats}</h3>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{examUi(language).yourStatsSub}</p>
+                </div>
+                <ChevronRight className="h-5 w-5 text-gray-300 flex-shrink-0" />
+              </div>
+            </Link>
+            {communityOn && (
+              <Link href={`${DMV_ROUTES.stats}?tab=community`} className="block mt-1.5">
+                <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 flex items-center gap-3 hover:shadow-md transition-shadow">
+                  <div className="w-8 h-8 rounded-full bg-brand-light flex items-center justify-center flex-shrink-0">
+                    <Users className="h-4 w-4 text-brand-dark" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <h3 className="font-semibold text-sm text-gray-900 dark:text-gray-50">{t("stats.commonMistakes")}</h3>
+                    <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{t("dashboard.urgencyTitle")}</p>
+                  </div>
+                  <ChevronRight className="h-5 w-5 text-gray-300 flex-shrink-0" />
+                </div>
+              </Link>
+            )}
+          </div>
+        )}
 
         <SuperAmazingCard dashboardKey="dmv" allComplete={allComplete} totalSteps={totalSteps} />
 

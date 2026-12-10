@@ -100,6 +100,7 @@ import nomcNb from "@/lib/landings/nomc.nb.json";
 import nosamfunnNb from "@/lib/landings/nosamfunn.nb.json";
 import nojegerNb from "@/lib/landings/nojeger.nb.json";
 import nodrosjeNb from "@/lib/landings/nodrosje.nb.json";
+import huhorgaszHu from "@/lib/landings/huhorgasz.hu.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nocarb.nb": nocarbNb as TranslatedLandingContent,
@@ -172,6 +173,7 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nosamfunn.nb": nosamfunnNb as TranslatedLandingContent,
   "nojeger.nb": nojegerNb as TranslatedLandingContent,
   "nodrosje.nb": nodrosjeNb as TranslatedLandingContent,
+  "huhorgasz.hu": huhorgaszHu as TranslatedLandingContent,
 };
 
 /** The landing content of `examId` in `lang`, if one is registered. */

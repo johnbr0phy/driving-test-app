@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "Are these the real exam questions?",
-    a: "No. Every question is original, written by Tigertest from the Belgian Highway Code (the Royal Decree of 1 December 1975) and the alcohol rules of the road traffic law, so it tests the same knowledge without copying any official question. Signs are described in words, so look at pictures of the signs too. Tigertest is free practice, not affiliated with GOCA, any exam centre or the Flemish, Walloon or Brussels authorities, and it does not book or replace your exam.",
+    a: "No. Every question is original, written by Tigertest from the Belgian Highway Code (the Royal Decree of 1 December 1975) and the alcohol rules of the road traffic law, so it tests the same knowledge without copying any official question. Most sign questions show a picture of the Belgian sign. Tigertest is free practice, not affiliated with GOCA, any exam centre or the Flemish, Walloon or Brussels authorities, and it does not book or replace your exam.",
   },
 ];
 
@@ -177,7 +177,7 @@ export default function BelgiumDrivingTheoryLandingPage() {
                 Built on the Belgian Highway Code
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Every question comes from the federal Highway Code that the exams in Flanders, Wallonia and Brussels all test: priority to the right, trams first, the zip merge, the emergency corridor, the 30, 20 and walking-pace zones, and the parking distances. Where the regions differ, as they do on speed limits, the question names the region. No region publishes a topic split, so these weights are Tigertest&apos;s own, with priority and signs heaviest. Signs are described in words, and the risk perception videos are not modelled.
+                Every question comes from the federal Highway Code that the exams in Flanders, Wallonia and Brussels all test: priority to the right, trams first, the zip merge, the emergency corridor, the 30, 20 and walking-pace zones, and the parking distances. Where the regions differ, as they do on speed limits, the question names the region. No region publishes a topic split, so these weights are Tigertest&apos;s own, with priority and signs heaviest. Most sign questions show a picture of the sign, and the risk perception videos are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

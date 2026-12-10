@@ -37,7 +37,7 @@ T = {
         "Een bestuurder die van een aardeweg of een pad een weg met een rijbaan oprijdt, moet voorrang verlenen aan al het verkeer op die weg, ook aan verkeer van links.",
     ),
     "BEDRV-PRI-005": (
-        "In een zijstraat in Luik staat bord B1 (een driehoek met de punt naar beneden) voor de hoofdweg. De hoofdweg is vrij. Moet u stoppen?",
+        "In een zijstraat in Luik staat dit bord voor de hoofdweg. De hoofdweg is vrij. Moet u stoppen?",
         "Nee, alleen stoppen als het nodig is",
         "Ja, altijd volledig stoppen",
         "Ja, drie seconden lang",
@@ -45,7 +45,7 @@ T = {
         "Bord B1 betekent: verleen voorrang aan het verkeer op de weg die u oprijdt. U stopt alleen als het nodig is; altijd volledig stoppen is de regel bij STOP (B5).",
     ),
     "BEDRV-PRI-006": (
-        "Op een kruispunt staat u voor bord B5, de rode achthoek met STOP. Wat moet u doen?",
+        "Op een kruispunt staat u voor dit bord. Wat moet u doen?",
         "Vertragen en voorrang verlenen",
         "Stoppen en dan voorrang verlenen",
         "Alleen stoppen als er verkeer komt",
@@ -53,7 +53,7 @@ T = {
         "Bord B5 betekent dat u volledig moet stoppen, aan de stopstreep als die er is, en dan voorrang moet verlenen aan het verkeer op de weg die u oprijdt.",
     ),
     "BEDRV-PRI-007": (
-        "U ziet bord B9, een geel vierkant op zijn punt met een witte rand. Het zegt u:",
+        "U ziet dit bord naast uw weg. Het zegt u:",
         "Voorrang van rechts geldt",
         "Verderop voorrang verlenen",
         "U rijdt op een voorrangsweg",
@@ -69,7 +69,7 @@ T = {
         "Bord B11 beëindigt de voorrangsweg. Vanaf daar geldt weer voorrang van rechts, tenzij andere borden iets anders bepalen.",
     ),
     "BEDRV-PRI-009": (
-        "Een driehoek met rode rand en een dikke zwarte verticale balk, gekruist door een dunne balk, betekent:",
+        "Voor een kruispunt ziet u dit bord. Het betekent:",
         "Voorrang op het volgende kruispunt",
         "Kruispunt met voorrang van rechts",
         "Voorrang verlenen op het volgende kruispunt",
@@ -77,7 +77,7 @@ T = {
         "Bord B15 geeft u alleen voorrang op het volgende kruispunt. Bord B17, met een zwart kruis, waarschuwt dat daar voorrang van rechts geldt.",
     ),
     "BEDRV-PRI-010": (
-        "Een driehoek met rode rand en een zwart kruis (X) betekent:",
+        "U nadert een kruising en ziet dit bord. Het betekent:",
         "Overweg verderop",
         "Voorrang van rechts geldt",
         "U hebt voorrang op dit kruispunt",
@@ -85,7 +85,7 @@ T = {
         "Bord B17 waarschuwt voor een kruispunt waar voorrang van rechts geldt. Vertraag en kijk goed naar de weg aan uw rechterkant.",
     ),
     "BEDRV-PRI-011": (
-        "Aan een smalle brug staat u voor bord B19, en een tegenligger is nog 200 m ver. Mag u de brug oprijden?",
+        "Aan een smalle brug staat u voor dit bord, en een tegenligger is nog 200 m ver. Mag u de brug oprijden?",
         "Nee, wachten tot hij voorbij is",
         "Alleen na met de lichten te knipperen",
         "Ja, als u er eerst af kunt zijn",
@@ -93,7 +93,7 @@ T = {
         "Bord B19 betekent dat u tegenliggers eerst moet laten doorrijden. U mag gaan als de tegenligger door u niet moet vertragen of stoppen.",
     ),
     "BEDRV-PRI-012": (
-        "U staat voor bord B21 aan een smalle doorgang. Welk bord zien de tegenliggers aan de andere kant?",
+        "U staat voor dit bord aan een smalle doorgang. Welk bord zien de tegenliggers aan de andere kant?",
         "B21, hetzelfde als u",
         "Een STOP-bord",
         "Een bord verboden richting",
@@ -101,7 +101,7 @@ T = {
         "Bord B21 geeft u voorrang op tegenliggers. Zij staan voor bord B19 en moeten voorrang verlenen.",
     ),
     "BEDRV-PRI-013": (
-        "U nadert een rotonde met het rotondebord en borden voorrang verlenen. Wie mag eerst?",
+        "U nadert een rotonde met deze borden. Wie mag eerst?",
         "Het verkeer op de rotonde",
         "Het verkeer van rechts",
         "U, omdat u de rotonde oprijdt",
@@ -189,7 +189,7 @@ T = {
         "Een knipperend oranje licht betekent: rijd door met extra voorzichtigheid, maar het verandert de voorrangsregels niet. Volg de voorrangsborden, of voorrang van rechts als er geen zijn.",
     ),
     "BEDRV-PRI-024": (
-        "U rijdt op een weg met borden B9. Een bestelwagen wacht in een zijstraat aan uw rechterkant. Wie mag eerst?",
+        "U rijdt op een weg met dit bord. Een bestelwagen wacht in een zijstraat aan uw rechterkant. Wie mag eerst?",
         "De wagen aan uw rechterkant",
         "Wie afslaat",
         "Wie het traagst rijdt",
@@ -229,7 +229,7 @@ T = {
         "Voorrang van rechts geldt niet voor een bestuurder die op een rotonde rijdt, dus de wagen die wil oprijden wacht op u.",
     ),
     "BEDRV-SGN-001": (
-        "Aan het uiteinde van een eenrichtingsstraat staat bord C1 (een rode schijf met een witte balk) naar u gericht. Wie mag daar inrijden?",
+        "Aan het uiteinde van een eenrichtingsstraat staat dit bord naar u gericht. Wie mag daar inrijden?",
         "Niemand, tenzij een onderbord het toelaat",
         "Alleen wagens, nooit vrachtwagens of bussen",
         "Alleen bewoners met een vergunning",
@@ -237,7 +237,7 @@ T = {
         "Bord C1 verbiedt alle bestuurders in deze richting in te rijden. Een onderbord kan sommige weggebruikers uitzonderen, zoals fietsers. Een witte cirkel met rode rand (C3) sluit de weg voor alle verkeer in beide richtingen.",
     ),
     "BEDRV-SGN-002": (
-        "Aan het begin van een straat ziet u bord C3: een witte schijf met een rode rand en zonder symbool. Het betekent:",
+        "Aan het begin van een straat ziet u dit bord. Het betekent:",
         "Alleen in deze richting verboden",
         "Verboden voor alle verkeer",
         "Overal parkeerverbod",
@@ -245,23 +245,23 @@ T = {
         "Bord C3 sluit de weg voor alle bestuurders in beide richtingen. Onderborden kunnen uitzonderingen vermelden, zoals plaatselijk verkeer.",
     ),
     "BEDRV-SGN-003": (
-        "U rijdt voorbij bord C43 met 70. Verderop staat een witte schijf met 70 die door grijze lijnen is doorstreept. Wat zegt dat tweede bord?",
-        "De limiet daalt naar 50",
-        "70 geldt nog voor vrachtwagens",
-        "De beperking tot 70 is voorbij",
+        "U rijdt voorbij een snelheidsbord met 50. Verderop ziet u dit bord. Wat zegt het u?",
+        "De limiet daalt naar 30",
+        "50 geldt nog voor vrachtwagens",
+        "De beperking tot 50 is voorbij",
         "Hier beginnen snelheidscontroles",
         "Bord C45 beëindigt de snelheidsbeperking van C43. Vanaf daar geldt weer de algemene limiet voor die weg.",
     ),
     "BEDRV-SGN-004": (
-        "Een rond wit bord met 70 in het grijs, doorkruist door zwarte lijnen, betekent:",
-        "70 km/u op een nat wegdek",
-        "Minimumsnelheid 70 km/u",
-        "Hier begint een zone 70 km/u",
-        "Einde van de beperking tot 70 km/u",
+        "Wat betekent dit ronde bord met een grijze 50?",
+        "50 km/u op een nat wegdek",
+        "Minimumsnelheid 50 km/u",
+        "Hier begint een zone 50 km/u",
+        "Einde van de beperking tot 50 km/u",
         "Bord C45 beëindigt de snelheidsbeperking van C43. De algemene limiet voor dat soort weg geldt opnieuw.",
     ),
     "BEDRV-SGN-005": (
-        "Een rond wit bord met schuine zwarte lijnen en zonder symbool betekent:",
+        "Dit ronde bord zonder symbool betekent:",
         "Einde van alle verboden",
         "Volledig stilstaanverbod",
         "Doodlopende weg",
@@ -269,7 +269,7 @@ T = {
         "Bord C46 beëindigt alle plaatselijke verbodsbepalingen voor rijdende voertuigen, zoals snelheidsbeperkingen en inhaalverboden.",
     ),
     "BEDRV-SGN-006": (
-        "Op een weg met twee rijstroken rijdt u achter een trage tractor voorbij bord C35 (een rode wagen naast een zwarte). Mag u de tractor inhalen?",
+        "Op een weg met twee rijstroken rijdt u achter een trage tractor voorbij dit bord. Mag u de tractor inhalen?",
         "Ja, het is een traag voertuig",
         "Nee, niet voor het verbod eindigt",
         "Ja, als de streep onderbroken is",
@@ -277,7 +277,7 @@ T = {
         "Bord C35 verbiedt elk voertuig met meer dan twee wielen links in te halen, tot het volgende kruispunt of het eindbord C37. Een tractor heeft vier wielen; een fiets of motorfiets mag u nog wel inhalen.",
     ),
     "BEDRV-SGN-007": (
-        "Welk voertuig mag u onder het inhaalverbod met twee wagens nog wel inhalen?",
+        "Welk voertuig mag u na dit bord nog wel inhalen?",
         "Een bestelwagen",
         "Een tractor",
         "Een motorfiets",
@@ -285,7 +285,7 @@ T = {
         "Bord C35 verbiedt het inhalen van voertuigen met meer dan twee wielen en van door dieren getrokken voertuigen. Tweewielers zoals fietsen, bromfietsen en motorfietsen mag u nog voorzichtig inhalen.",
     ),
     "BEDRV-SGN-008": (
-        "Bord C33 toont een U-vormige pijl met een rode streep erdoor. Tot het volgende kruispunt betekent het:",
+        "Tot het volgende kruispunt betekent dit bord:",
         "Verbod om links af te slaan",
         "Rotonde verderop",
         "Doodlopende weg verderop",
@@ -293,7 +293,7 @@ T = {
         "Bord C33 verbiedt te keren vanaf het bord tot en met het volgende kruispunt.",
     ),
     "BEDRV-SGN-009": (
-        "Bord C31a (een pijl naar links met een rode balk, in een rode rand) staat voor een kruispunt. Waar geldt het verbod?",
+        "Dit bord staat voor een kruispunt. Waar geldt het verbod?",
         "Op het volgende kruispunt",
         "Over de volgende kilometer",
         "Tot de volgende gemeente",
@@ -301,15 +301,15 @@ T = {
         "Bord C31a verbiedt af te slaan in de richting van de pijl op het kruispunt waarvoor het staat. Een gebod om af te slaan zou een blauwe cirkel zijn.",
     ),
     "BEDRV-SGN-010": (
-        "Een rond bord met rode rand toont alleen het getal 3,5 t, zonder getekend voertuig. Het betekent:",
+        "Dit bord, zonder getekend voertuig, betekent:",
         "Voorbij hier alleen vrachtwagens",
         "Verboden boven die massa",
-        "Minimummassa 3,5 ton",
-        "Maximale aslast 3,5 t",
+        "Minimummassa 5,5 ton",
+        "Maximale aslast 5,5 t",
         "Bord C21 verbiedt de toegang aan voertuigen waarvan de massa in beladen toestand hoger is dan het getal op het bord. Bord C23, met een getekende vrachtwagen, verbiedt in plaats daarvan voertuigen voor goederenvervoer (boven een massa op een onderbord).",
     ),
     "BEDRV-SGN-011": (
-        "Een rond bord met rode rand toont een hoogte tussen twee driehoekjes. Het betekent:",
+        "Voor een viaduct ziet u dit bord. Het betekent:",
         "Lage brug over 3,5 km",
         "Minimaal toegelaten hoogte",
         "Verboden boven die hoogte",
@@ -325,7 +325,7 @@ T = {
         "Bord D1 verplicht u de pijl te volgen. Een doorstreepte pijl in een rode rand verbiedt af te slaan, en een driehoek waarschuwt voor een bocht.",
     ),
     "BEDRV-SGN-013": (
-        "Bord D5 (drie witte pijlen op een blauwe schijf) kondigt een rotonde aan. In welke richting rijdt u er rond?",
+        "Dit bord kondigt een rotonde aan. In welke richting rijdt u er rond?",
         "Tegen de wijzers van de klok in",
         "Met de wijzers van de klok mee",
         "In beide richtingen",
@@ -333,7 +333,7 @@ T = {
         "In België rijdt men rechts, dus het verkeer draait tegen de wijzers van de klok in. Samen met de borden voorrang verlenen aan de ingang zegt D5 u het verkeer op de rotonde eerst te laten gaan.",
     ),
     "BEDRV-SGN-014": (
-        "Naast de rijbaan toont bord D7 een witte fiets op een blauwe schijf. Het betekent:",
+        "Dit bord staat naast de rijbaan. Het betekent:",
         "Overstekende fietsers",
         "Verplicht fietspad",
         "Verboden voor fietsen",
@@ -341,7 +341,7 @@ T = {
         "Bord D7 duidt een fietspad aan dat fietsers moeten volgen. Een waarschuwing voor overstekende fietsers is de driehoek A25.",
     ),
     "BEDRV-SGN-015": (
-        "Een rond blauw bord toont een voetganger boven een fiets. Het betekent:",
+        "Aan het begin van een pad ziet u dit blauwe bord. Het betekent:",
         "Begin van een voetgangerszone",
         "Oversteekplaats voor wandelaars",
         "Pad voor voetgangers en fietsers",
@@ -349,7 +349,7 @@ T = {
         "De borden D9 en D10 duiden een deel van de weg aan dat voorbehouden is aan voetgangers en fietsers (D9 laat ook bromfietsen klasse A toe). In Wallonië is de snelheid er beperkt tot 30 km/u.",
     ),
     "BEDRV-SGN-016": (
-        "Een witte rechthoek met een gemeentenaam in het zwart betekent:",
+        "U rijdt voorbij dit bord met een gemeentenaam. Het betekent:",
         "Toeristisch infopunt",
         "Richting naar een gemeente",
         "Zone 30 in het centrum",
@@ -357,7 +357,7 @@ T = {
         "Bord F1 duidt het begin van een bebouwde kom (agglomeratie) aan, waar de snelheidslimiet voor de bebouwde kom geldt. Dezelfde naam met een rode balk (F3) duidt het einde aan.",
     ),
     "BEDRV-SGN-017": (
-        "Het bord met de gemeentenaam, doorkruist door een rode schuine balk, betekent:",
+        "U verlaat een dorp en rijdt voorbij dit bord. Het betekent:",
         "Einde van de bebouwde kom",
         "Gemeente afgesloten voor verkeer",
         "Einde van het centrum",
@@ -365,7 +365,7 @@ T = {
         "Bord F3 beëindigt de bebouwde kom. Dan geldt de limiet voor wegen buiten de bebouwde kom in dat gewest.",
     ),
     "BEDRV-SGN-018": (
-        "Een bord met 30 en het woord ZONE betekent:",
+        "U slaat een straat in en ziet dit bord. Het betekent:",
         "30 m wegenwerken verderop",
         "Begin van een zone 30 km/u",
         "Parkeren voor 30 minuten",
@@ -373,7 +373,7 @@ T = {
         "Bord F4a begint een zone waar in elke straat 30 km/u geldt, tot het bord einde zone F4b.",
     ),
     "BEDRV-SGN-019": (
-        "U rijdt een straat in met bord F12a (huizen, een spelend kind en een wagen). Waar mag u er parkeren?",
+        "U rijdt een straat in met dit bord. Waar mag u er parkeren?",
         "Overal aan de rechterkant",
         "Overal naast het trottoir",
         "Alleen op vakken met een P",
@@ -381,7 +381,7 @@ T = {
         "Bord F12a begint een woonerf of erf (20 km/u, voetgangers op de hele breedte, spelen toegelaten). Parkeren is er verboden, behalve op vakken met een P of waar een bord het toelaat. Het erf eindigt bij bord F12b.",
     ),
     "BEDRV-SGN-020": (
-        "Bord F45b toont het symbool doodlopende weg met een kleine voetganger en fiets aan het afgesloten eind. Wie kan erdoor?",
+        "Dit bord staat aan het begin van een straat. Wie kan erdoor?",
         "Alleen plaatselijke bewoners",
         "Alleen bussen en taxi's",
         "Helemaal niemand",
@@ -389,7 +389,7 @@ T = {
         "Bord F45 duidt een weg aan die voor voertuigen doodloopt. De versie F45b voegt toe dat voetgangers en fietsers aan het einde nog door kunnen.",
     ),
     "BEDRV-SGN-021": (
-        "U rijdt een straat in waar aan het begin het blauwe rechthoekige bord F19 met een witte pijl omhoog staat. Wat mag u daar doen?",
+        "U rijdt een straat in met dit bord aan het begin. Wat mag u daar doen?",
         "Aan beide kanten parkeren",
         "Alleen rechts parkeren",
         "In beide richtingen rijden",
@@ -397,7 +397,7 @@ T = {
         "Het blauwe rechthoekige bord F19 duidt een eenrichtingsweg aan. Op een rijbaan met eenrichtingsverkeer mag u aan beide kanten stilstaan of parkeren; keren zou betekenen dat u tegen de rijrichting in rijdt.",
     ),
     "BEDRV-SGN-022": (
-        "Bord F5 duidt het begin van een autosnelweg aan. Wat is de minimumsnelheid op een Belgische autosnelweg bij normaal verkeer?",
+        "U rijdt voorbij dit bord. Wat is daar de minimumsnelheid bij normaal verkeer?",
         "60 km/u",
         "70 km/u",
         "80 km/u",
@@ -405,7 +405,7 @@ T = {
         "Op Belgische autosnelwegen geldt een minimumsnelheid van 70 km/u, dus bromfietsen, fietsers en trage voertuigen mogen er niet op. Het maximum is 120 km/u, tenzij borden iets anders aangeven.",
     ),
     "BEDRV-SGN-023": (
-        "Een blauw bord met alleen een witte wagen betekent:",
+        "U rijdt een weg op met dit bord. Het betekent:",
         "Parking verderop",
         "Rijstrook voor carpoolers",
         "Autoweg",
@@ -413,7 +413,7 @@ T = {
         "Bord F9 duidt een autoweg aan. Zoals op autosnelwegen zijn keren, achteruitrijden en stilstaan buiten de parkeerplaatsen er verboden.",
     ),
     "BEDRV-SGN-024": (
-        "Bord C19 (een wandelende figuur in een cirkel met rode rand) staat aan de ingang van een tunnel. Wie verbiedt het?",
+        "Dit bord staat aan de ingang van een tunnel. Wie verbiedt het?",
         "Fietsers",
         "Leerling-bestuurders",
         "Ruiters",

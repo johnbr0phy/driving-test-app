@@ -23,11 +23,11 @@ const description =
 const faqs = [
   {
     q: "What is the IBPS PO Prelims exam pattern?",
-    a: "The IBPS PO Preliminary Examination is one online objective paper of 100 questions in 60 minutes: English Language 30 questions, Quantitative Aptitude 35 and Reasoning Ability 35, each worth one mark. Each section has its own 20-minute timer, so you work on one section at a time in a fixed order.",
+    a: "The IBPS PO Preliminary Examination is one online objective paper of 100 questions in 60 minutes: English Language 30 questions for 30 marks, Quantitative Aptitude 35 questions for 30 marks and Reasoning Ability 35 questions for 40 marks, 100 marks in all. Each section has its own 20-minute timer, so you work on one section at a time in a fixed order.",
   },
   {
     q: "Is there negative marking in IBPS PO Prelims?",
-    a: "Yes. For every wrong answer, a quarter of the marks for that question is deducted. An unanswered question loses nothing. With five options per question, a blind guess gains nothing on average (+1 mark one time in five, -0.25 the other four). Ruling out even one wrong option makes the guess worth about +1/16 of a mark on average, and ruling out two about +1/6. Tigertest mock tests do not deduct marks, so count your wrong answers yourself and subtract a quarter of a mark for each.",
+    a: "Yes. For every wrong answer, a quarter of the marks for that question is deducted. An unanswered question loses nothing. With five options per question, a blind guess gains nothing on average (the full marks one time in five, minus a quarter of them the other four). Ruling out even one wrong option makes the guess worth about 1/16 of the question's marks on average, and ruling out two about 1/6. Tigertest mock tests do not deduct marks, so count your wrong answers yourself and subtract a quarter of each question's marks.",
   },
   {
     q: "Can I switch between sections in IBPS PO Prelims?",
@@ -103,9 +103,9 @@ const jsonLd = {
 };
 
 const sections = [
-  { name: "English Language", detail: "30 questions, 20 min" },
-  { name: "Quantitative Aptitude", detail: "35 questions, 20 min" },
-  { name: "Reasoning Ability", detail: "35 questions, 20 min" },
+  { name: "English Language", detail: "30 questions, 30 marks, 20 min" },
+  { name: "Quantitative Aptitude", detail: "35 questions, 30 marks, 20 min" },
+  { name: "Reasoning Ability", detail: "35 questions, 40 marks, 20 min" },
 ];
 
 export default function IbpsPoLandingPage() {
@@ -174,7 +174,7 @@ export default function IbpsPoLandingPage() {
                 Built on the IBPS PO Prelims Pattern
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Every mock test has the same three sections, question counts and sectional timing as the real Preliminary Examination, with five options on every question. The real exam deducts a quarter mark for each wrong answer; Tigertest shows your raw score so you can see where guessing would have cost you.
+                Every mock test has the same three sections, question counts, marks and sectional timing as the real Preliminary Examination, with five options on every question. The real exam deducts a quarter of the question&apos;s marks for each wrong answer; Tigertest shows your marks without that penalty so you can see where guessing would have cost you.
               </p>
               <div className="space-y-3">
                 {sections.map((s) => (
@@ -238,7 +238,7 @@ export default function IbpsPoLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Respect the negative marking</h3>
               <p>
-                Each wrong answer costs a quarter mark, so a blind guess among five options gains nothing on average, while ruling out even one option tips the odds slightly in your favour. Skip what you cannot narrow down at all. Track your accuracy in the mock tests: if many of your attempts in a section are wrong, slow down there, because careless errors cost you both the mark and the penalty.
+                Each wrong answer costs a quarter of the question&apos;s marks, so a blind guess among five options gains nothing on average, while ruling out even one option tips the odds slightly in your favour. Skip what you cannot narrow down at all. Track your accuracy in the mock tests: if many of your attempts in a section are wrong, slow down there, because careless errors cost you both the mark and the penalty.
               </p>
             </div>
             <div>

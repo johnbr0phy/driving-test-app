@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these the real LTO exam questions?",
-    a: "No. Every question is original, written by Tigertest from RA 4136, the road safety laws (seat belts, helmets, child car seats, distracted driving and drunk driving) and the DPWH road signs manual, so it tests the same rules without copying LTO's questions or any reviewer. Signs are described in words, so study the pictures in your TDC materials too. It is free practice, not an official LTO test.",
+    a: "No. Every question is original, written by Tigertest from RA 4136, the road safety laws (seat belts, helmets, child car seats, distracted driving and drunk driving) and the DPWH road signs manual, so it tests the same rules without copying LTO's questions or any reviewer. Most sign questions show a picture of the Philippine sign. It is free practice, not an official LTO test.",
   },
 ];
 

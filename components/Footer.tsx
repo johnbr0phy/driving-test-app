@@ -165,16 +165,16 @@ export function Footer() {
             <CountrySwitcher />
             {showLanguageToggle && <LanguageSwitcher />}
             <ThemeToggle className="h-7 w-7" />
-            <Link href="/gift?from=footer" className={link}>
+            <Link href="/gift?from=footer" prefetch={false} className={link}>
               {t("footer.sendAGift")}
             </Link>
-            <Link href="/teach" className={link}>
+            <Link href="/teach" prefetch={false} className={link}>
               {t("footer.forTeachers")}
             </Link>
-            <Link href="/about" className={link}>
+            <Link href="/about" prefetch={false} className={link}>
               {t("footer.about")}
             </Link>
-            <Link href="/privacy" className={link}>
+            <Link href="/privacy" prefetch={false} className={link}>
               {t("footer.privacyPolicy")}
             </Link>
           </div>

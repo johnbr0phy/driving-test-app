@@ -1,0 +1,267 @@
+{
+  "id": "cble",
+  "stateCode": "CBLE",
+  "idBase": "auto",
+  "slug": "/customs-broker",
+  "landingPath": "/customs-broker-license-exam-practice-test",
+  "bankFile": "data/customs-broker-questions.json",
+  "sourcesDir": "tools/next100/cble",
+  "name": "Customs Broker License Exam Practice Test",
+  "shortName": "Customs Broker (CBLE)",
+  "examLabel": "Customs Broker License Exam",
+  "fullName": "US Customs and Border Protection Customs Broker License Examination (CBLE)",
+  "questionIdPrefix": "CBLE-",
+  "icon": "stamp",
+  "passPct": 75,
+  "blueprintComment": "CBP License Examination Notice of Examination page (checked 2026-12-10): 80 multiple-choice questions, 4.5 hours, 75 percent to pass, open to approved paper references (HTSUS 2026 Basic, 19 CFR 2025 edition, CBP Form 7501 instructions, RTME directive, ACE BRPD). CBP lists content areas but publishes no weights: Entry/Entry Summary (with FTZs, warehouses, bonds, IPR, marking, drawback, PGAs), Classification, Valuation and Duty Assessment (with AD/CVD and trade agreements), Broker Compliance, Quota, practical exercises and other broker duties. Tigertest's split of 50: entry and bonds 9, FTZs, warehouses and drawback 7, marking, IPR, quota and PGAs 6, classification 8, valuation, trade agreements and AD/CVD 8, broker compliance 8, liquidation, protests and prior disclosure 4.",
+  "categories": [
+    {
+      "key": "cbleEntry",
+      "label": "Entry, Entry Summary & Bonds",
+      "perTest": 9,
+      "segment": "ENT"
+    },
+    {
+      "key": "cbleSpecial",
+      "label": "Foreign Trade Zones, Warehouses & Drawback",
+      "perTest": 7,
+      "segment": "SPE"
+    },
+    {
+      "key": "cbleMarking",
+      "label": "Marking, IPR, Quota & Partner Agencies",
+      "perTest": 6,
+      "segment": "MRK"
+    },
+    {
+      "key": "cbleClass",
+      "label": "Classification",
+      "perTest": 8,
+      "segment": "CLS"
+    },
+    {
+      "key": "cbleValue",
+      "label": "Valuation, Trade Agreements & AD/CVD",
+      "perTest": 8,
+      "segment": "VAL"
+    },
+    {
+      "key": "cbleBroker",
+      "label": "Broker Licensing & Compliance",
+      "perTest": 8,
+      "segment": "BRK"
+    },
+    {
+      "key": "cblePost",
+      "label": "Liquidation, Protests & Prior Disclosure",
+      "perTest": 4,
+      "segment": "PST"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Entry, Bonds & Liquidation",
+      "categories": [
+        "cbleEntry",
+        "cblePost"
+      ]
+    },
+    {
+      "name": "Zones, Warehouses, Drawback & Marking",
+      "categories": [
+        "cbleSpecial",
+        "cbleMarking"
+      ]
+    },
+    {
+      "name": "Classification",
+      "categories": [
+        "cbleClass"
+      ]
+    },
+    {
+      "name": "Valuation & Trade Agreements",
+      "categories": [
+        "cbleValue"
+      ]
+    },
+    {
+      "name": "Broker Licensing & Compliance",
+      "categories": [
+        "cbleBroker"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your customs broker exam progress and track every question you miss",
+    "trainingSub": "Five sets that follow the content areas CBP lists for the Customs Broker License Exam, from entry and bonds to classification, valuation and broker compliance. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the CBLE content areas, 75% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Entry, Bonds & Liquidation.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Register for the next CBLE."
+    ],
+    "sourceLine": "Based on CBP's CBLE notice, Title 19 of the Code of Federal Regulations and CBP's tariff classification guidance. Original questions, not past exam questions."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 236,
+    "saturation": 80,
+    "lightness": 18,
+    "comment": "Customs Broker License Exam theme (US): customs navy"
+  },
+  "mascot": "cpareg",
+  "catalog": {
+    "blurb": "Practice for the CBP Customs Broker License Exam (CBLE): entry and entry summary, bonds, foreign trade zones, bonded warehouses, drawback, country of origin marking, classification under the GRIs, valuation, trade agreements, AD/CVD and broker compliance under 19 CFR Part 111, with the real 75% pass mark.",
+    "org": "US Customs and Border Protection · Customs Broker License Examination",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "cble customs broker license exam customs broker exam licensed customs broker customs brokerage exam cbp broker exam customhouse broker 19 cfr part 111 import broker trade compliance exam harmonized tariff schedule classification exam",
+    "searchCases": [
+      [
+        "customs broker",
+        "US"
+      ],
+      [
+        "cble",
+        "US"
+      ],
+      [
+        "customs broker exam",
+        "US"
+      ]
+    ],
+    "related": [
+      "ea1",
+      "pnc"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the CBP Customs Broker License Exam: entry, classification, valuation, drawback, FTZs and broker compliance, with the real 75% pass mark."
+  },
+  "facts": {
+    "answer": "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in April and October, and candidates may bring approved paper references such as the HTSUS and Title 19 of the Code of Federal Regulations.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "80 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "4.5 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      },
+      {
+        "label": "When",
+        "value": "Twice a year, fourth Wednesday of April and October"
+      },
+      {
+        "label": "References",
+        "value": "Approved paper references only (HTSUS, 19 CFR and CBP documents)"
+      }
+    ],
+    "basedOn": "CBP's License Examination Notice of Examination page and 19 CFR 111.11 and 111.13, checked December 2026",
+    "source": {
+      "name": "CBP: Customs Broker License Exam notice of examination",
+      "url": "https://www.cbp.gov/trade/programs-administration/customs-brokers/license-examination-notice-examination"
+    }
+  },
+  "landing": {
+    "title": "Free Customs Broker License Exam Practice Test 2026 - CBLE Prep",
+    "metaDescription": "Customs broker exam practice: 200 original CBLE questions on entry, classification, valuation, drawback, FTZs, marking and broker compliance. Start free.",
+    "description": "Practice for the CBP Customs Broker License Exam (CBLE): 200 original questions across the content areas CBP lists, from entry, entry summary and bonds to foreign trade zones, bonded warehouses, drawback, country of origin marking, quota and intellectual property, classification under the General Rules of Interpretation, valuation under 19 CFR Part 152, trade agreements, antidumping and countervailing duties, and broker compliance under 19 CFR Part 111. Four 50-question tests with the 75% pass mark and an explanation on every question.",
+    "keywords": "customs broker license exam practice test, CBLE practice exam, customs broker exam questions, CBLE prep 2026, customs broker exam study guide, 19 CFR practice questions, HTSUS classification practice",
+    "currency": "USD",
+    "subtitle": "200 customs broker exam questions with the real 75% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Customs Broker License Exam practice questions",
+      "4 practice tests of 50 questions with the 75% pass mark",
+      "Every content area CBP lists for the CBLE",
+      "5 training sets by topic",
+      "Instant feedback with explanations tied to 19 CFR"
+    ],
+    "howTrain": "Five training sets by topic, from Entry, Bonds & Liquidation to Broker Licensing & Compliance. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests spread across the CBLE content areas, with the same 75% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the CBLE Content Areas",
+    "blueprintIntro": "CBP lists the subjects the Customs Broker License Exam covers but does not publish how many questions come from each. The practice tests here spread 50 questions over those areas, with the most on entry, classification, valuation and broker compliance.",
+    "contentAreas": [
+      {
+        "name": "Entry and entry summary (bonds, FTZs, warehouses, drawback, marking, IPR, partner agencies)",
+        "weight": "Not published"
+      },
+      {
+        "name": "Classification",
+        "weight": "Not published"
+      },
+      {
+        "name": "Valuation, appraisement and duty assessment (AD/CVD, EAPA, trade agreements)",
+        "weight": "Not published"
+      },
+      {
+        "name": "Broker compliance (power of attorney, recordkeeping, penalties, continuing education)",
+        "weight": "Not published"
+      },
+      {
+        "name": "Quota",
+        "weight": "Not published"
+      },
+      {
+        "name": "Practical exercises and other broker duties",
+        "weight": "Not published"
+      }
+    ],
+    "studyHeading": "How to Pass the Customs Broker License Exam",
+    "studyTips": [
+      {
+        "title": "Learn where things are in 19 CFR",
+        "body": "The exam is open book, but 80 questions in 4.5 hours leaves little time to search. Know which part covers what: Part 111 for brokers, 141 to 143 for entry, 146 for zones, 152 for valuation, 159 for liquidation, 174 for protests and 190 for drawback."
+      },
+      {
+        "title": "Apply the GRIs in order",
+        "body": "Classify at the 4-digit heading first using the terms of the headings and the section and chapter notes, then GRI 2 and 3 only when GRI 1 cannot decide. Compare subheadings only at the same level, as GRI 6 requires."
+      },
+      {
+        "title": "Know the deadlines cold",
+        "body": "Many questions turn on a time limit: 15 calendar days to make entry, 10 working days for the entry summary, 1 year to liquidate, 180 days to protest, 5 years to file drawback, 10 days to report an address change. Practise until you know them without looking."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 85% or better on all four practice tests before exam day, so you have room above the 75% line. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Customs Broker License Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the Customs Broker License Exam?",
+        "a": "You need 75 percent. The exam has 80 multiple-choice questions and you have 4.5 hours. A passing score supports a license application for 3 years after the exam, and the other requirements for an individual license include US citizenship and being at least 21."
+      },
+      {
+        "q": "When is the CBLE held?",
+        "a": "CBP gives the exam twice a year, on the fourth Wednesday of April and October unless a Federal Register notice moves the date. Registration opens a few months before each sitting and can close early when seats fill. Check CBP's notice of examination page for the next date."
+      },
+      {
+        "q": "Can I bring books into the customs broker exam?",
+        "a": "Yes, approved paper references only. For each exam CBP names the editions to bring, such as the Harmonized Tariff Schedule Basic Edition, Title 19 of the Code of Federal Regulations, the CBP Form 7501 instructions and other CBP documents, and it sets limits on how much you may bring. Electronic references are not allowed."
+      },
+      {
+        "q": "What does the customs broker exam cover?",
+        "a": "CBP lists entry and entry summary (including bonds, foreign trade zones, bonded warehouses, intellectual property, marking and drawback), classification, valuation and duty assessment (including antidumping and countervailing duties and trade agreements), broker compliance, quota, practical exercises and other subjects relevant to a broker's duties. CBP does not publish a weight for each area."
+      },
+      {
+        "q": "Are these the real CBLE questions?",
+        "a": "No. Every question here is written by Tigertest from Title 19 of the Code of Federal Regulations and CBP's own guidance, so it covers the same rules without copying any past exam. Tigertest is not affiliated with US Customs and Border Protection."
+      },
+      {
+        "q": "Can I appeal a failing CBLE score?",
+        "a": "Yes. Under 19 CFR 111.13 you may appeal within 60 calendar days of the result notice, and if that appeal is denied you may ask for a further review within 60 calendar days of the decision."
+      }
+    ],
+    "ctaHeading": "Ready to Become a Licensed Customs Broker?",
+    "ctaText": "Start for free. No account required. 200 questions across every CBLE content area."
+  }
+}

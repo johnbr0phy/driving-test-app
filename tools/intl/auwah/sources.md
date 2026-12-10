@@ -27,3 +27,14 @@
   SWMS for high risk construction work over 2 m and stopping non-compliant work, general construction induction.
 - Not used: any RTO's assessment, learner guide or commercial question bank. Victoria runs its own OHS laws, and
   WHS details vary by state and territory, so items say "varies" rather than assert one jurisdiction.
+
+## Checked 2026-12-09
+
+- WorkSafe WA, Statement of regulatory intent: Regulatory approach to falls from heights in high risk
+  construction work (valid 1 October 2026 to 31 March 2027),
+  https://www.worksafe.wa.gov.au/system/files/documents/2026-09/FL_Regulatory-Intent-Falls-Height.pdf
+  (checked 2026-12-09): WHS General Regulations reg 79 has effect in high risk construction work in WA from
+  1 October 2026, ending the transitional OSH reg 3.55; reg 79(3) order is fall prevention device, then
+  work positioning system, then fall arrest system; WA's revised Managing the risk of falls in housing
+  construction code is referenced. No change: the bank already teaches the model reg 78 to 80 hierarchy,
+  cites the model (Safe Work Australia) housing code, and says rules vary by state.

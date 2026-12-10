@@ -182,15 +182,12 @@ export function GiftForm({ occasions, initialOccasion, initialDay, headlineFor }
         </div>
         <div>
           <label htmlFor="gift-occasion" className={label}>Occasion <span className="font-normal text-gray-500">(optional)</span></label>
-          <div className="relative">
-            <select id="gift-occasion" className={`${field} appearance-none pr-10`} value={occasion} onChange={(e) => pickOccasion(e.target.value)}>
-              <option value="">No particular occasion</option>
-              {occasions.map((o) => (
-                <option key={o.id} value={o.id}>{o.name}</option>
-              ))}
-            </select>
-            <ChevronDown aria-hidden className="pointer-events-none absolute right-3 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-500 dark:text-gray-400" />
-          </div>
+          <select id="gift-occasion" className={field} value={occasion} onChange={(e) => pickOccasion(e.target.value)}>
+            <option value="">No particular occasion</option>
+            {occasions.map((o) => (
+              <option key={o.id} value={o.id}>{o.name}</option>
+            ))}
+          </select>
         </div>
         <div>
           <label htmlFor="gift-note" className={label}>A note <span className="font-normal text-gray-500">(optional)</span></label>

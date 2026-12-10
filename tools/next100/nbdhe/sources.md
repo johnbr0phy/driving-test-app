@@ -77,3 +77,12 @@ Checked 2026-11-03.
   signs), ontario-psw (adult respiratory rate), cca (Notice of Privacy Practices), vtne (mg per mL
   of a lidocaine solution) and aswb-masters (formative evaluation); sharpened two stems whose
   wording gave the key away (Aggregatibacter, minocycline microspheres) and two awkward stems.
+
+## Update 2026-12-09
+- JCNDE, Unofficial Report of Major Actions, April 2025, read 2026-12-09:
+  https://jcnde.ada.org/-/media/project/ada-organization/ada/jcnde/files/unofficial_report_major_actions_april2025.pdf
+  New NBDHE performance standard and 3PL scoring from Q4 2026 with the updated specifications.
+- JCNDE, NBDHE 2026 Candidate Guide (updated 9/17/2026), re-read 2026-12-09: scale scores still
+  run 49 to 99 with 75 the minimum passing score; when standards are updated the scale is adjusted
+  so that 75 stays the minimum passing score. Tigertest's scoring statements are already correct;
+  nothing changed.

@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: "How does Tigertest's practice compare with the real test?",
-    a: "Tigertest's four mock tests have 50 multiple choice questions each, and the 86% target (43 of 50) matches the share needed on the real picture part. The picture and risk recognition questions on the real test show photos and video clips; Tigertest describes the same traffic situations in words, so it trains the rules behind them but not reading the pictures. Pass all four mock tests comfortably before you book.",
+    a: "Tigertest's four mock tests have 50 multiple choice questions each, and the 86% target (43 of 50) matches the share needed on the real picture part. The picture and risk recognition questions on the real test show photos and video clips; Tigertest shows pictures of signs and road markings but describes the traffic situations in words, so it trains the rules behind them but not reading the photos. Pass all four mock tests comfortably before you book.",
   },
   {
     q: "What changed for young drivers in 2026?",
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "Are these the real test questions?",
-    a: "No. Every question is original, written by Tigertest from the Finnish Road Traffic Act (Tieliikennelaki) and Traficom's rules for the theory test, so it tests the same knowledge without copying any official question. Signs and traffic situations are described in words. It is free practice, not affiliated with Traficom, Ajovarma or A-Katsastus, and it does not book or replace your test.",
+    a: "No. Every question is original, written by Tigertest from the Finnish Road Traffic Act (Tieliikennelaki) and Traficom's rules for the theory test, so it tests the same knowledge without copying any official question. Most sign questions show the Finnish sign, and traffic situations are described in words. It is free practice, not affiliated with Traficom, Ajovarma or A-Katsastus, and it does not book or replace your test.",
   },
 ];
 
@@ -176,7 +176,7 @@ export default function FinlandDrivingTheoryLandingPage() {
                 Built on the Finnish Road Traffic Act
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Traficom lists the topics of the theory test: traffic rules, the driver, the road, other road users, safety equipment and the vehicle, plus picture questions on driving straight, turning, giving way, overtaking, changing lanes, stopping and parking. Tigertest follows those areas with the rules of the current Road Traffic Act: the right-hand rule, who must always give way, the 5-metre and 30-metre parking rules, winter tyres from November to March when conditions require, and the 2026 rules for 17-year-olds. The real test&apos;s photos and risk recognition videos are not modelled; situations are described in words.
+                Traficom lists the topics of the theory test: traffic rules, the driver, the road, other road users, safety equipment and the vehicle, plus picture questions on driving straight, turning, giving way, overtaking, changing lanes, stopping and parking. Tigertest follows those areas with the rules of the current Road Traffic Act: the right-hand rule, who must always give way, the 5-metre and 30-metre parking rules, winter tyres from November to March when conditions require, and the 2026 rules for 17-year-olds. The real test&apos;s photos and risk recognition videos are not modelled; situations are described in words, and most sign questions show the sign. The sign pictures are the official files of the Finnish Transport Infrastructure Agency (Väylä), used under CC BY 4.0.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

@@ -37,3 +37,15 @@ ASCP, so nothing was built from it.
 Download the current MLA content guideline in a browser from the ASCP BOC MLA credential page and
 put the PDF (or its blob-host URL with the GUID file name) in this folder, then rerun the build
 from tools/next100/ascppbt as the template.
+
+## Rerun 2026-12-10: still blocked
+
+- check-duplicates: CLEAR.
+- www.ascp.org still returns HTTP 403 to curl and WebFetch for the MLA credential page, the
+  mla_content_guideline.pdf (sfvrsn=12), the MLA reading list, and even the MLT guideline under
+  /boc/docs/, so the whole ascp.org host is closed to automated reading.
+- Four searches (one restricted to ascpcontentwebsite.blob.core.windows.net) returned the blob
+  copies of the MLS, MB, DLM, CT/SCT, HT/HTL, SCYM, PBT, QIA and QIHC guidelines, but no MLA file.
+  The blob container does not allow listing (404 on restype=container&comp=list).
+- Nothing was built. Still needs the MLA content guideline PDF (or its blob URL) placed in this
+  folder by hand.

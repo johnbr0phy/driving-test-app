@@ -44,6 +44,44 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cpo: {
+    answer:
+      "The Certified Pool & Spa Operator (CPO) certification is run by the Pool & Hot Tub Alliance (PHTA). You take a 16-hour course, either two classroom days or an online part plus one class day, and then pass the CPO exam. No industry experience is required, and the certification is valid for 5 years.",
+    rows: [
+      { label: "Course", value: "16 hours: two classroom days, or online plus one class day" },
+      { label: "Experience needed", value: "None; complete the course and pass the exam" },
+      { label: "Valid for", value: "5 years" },
+    ],
+    basedOn: "PHTA's Certified Pool & Spa Operator page, course listing and Certification Policy Handbook, checked December 2026",
+    source: { name: "PHTA: Certified Pool & Spa Operator (CPO)", url: "https://www.phta.org/education-certification/certification/phta-certified-pool-service-professional-pathway/certified-pool-spa-operator-cpo/" },
+  },
+  huhorgasz: {
+    answer:
+      "Anyone in Hungary who wants a youth or adult state angling licence (állami horgászjegy) must pass the state angling exam (állami horgászvizsga). It is compulsory from age 15 and can be taken from age 10; children under 15 can get a free licence without it. The exam is free, taken electronically in MOHOSZ's HORINFO system on dates set by the county angling associations, after online registration. It covers fishing law and the national angling rules and includes identifying fish from pictures.",
+    rows: [
+      { label: "Run by", value: "MOHOSZ and its county associations, in the HORINFO system" },
+      { label: "Compulsory", value: "From age 15, for the youth or adult licence" },
+      { label: "Earliest age", value: "10 (under 14 with a guardian's written consent)" },
+      { label: "Format", value: "Electronic multiple choice, including fish identification from pictures" },
+      { label: "Cost", value: "Free when taken electronically" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Hungarian" },
+    ],
+    basedOn: "MOHOSZ's HORINFO help pages on the state angling exam, the MOHOSZ study text (2023 edition) and the 133/2013 VM decree as in force from 2025, checked December 2026",
+    source: { name: "HORINFO: Állami horgászvizsga (in Hungarian)", url: "https://support.horinfo.hu/698261-%C3%81llami-horg%C3%A1szvizsga" },
+  },
+  cble: {
+    answer:
+      "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in April and October, and candidates may bring approved paper references such as the HTSUS and Title 19 of the Code of Federal Regulations.",
+    rows: [
+      { label: "Questions", value: "80 multiple choice" },
+      { label: "Time", value: "4.5 hours" },
+      { label: "Pass mark", value: "75%" },
+      { label: "When", value: "Twice a year, fourth Wednesday of April and October" },
+      { label: "References", value: "Approved paper references only (HTSUS, 19 CFR and CBP documents)" },
+    ],
+    basedOn: "CBP's License Examination Notice of Examination page and 19 CFR 111.11 and 111.13, checked December 2026",
+    source: { name: "CBP: Customs Broker License Exam notice of examination", url: "https://www.cbp.gov/trade/programs-administration/customs-brokers/license-examination-notice-examination" },
+  },
   nodrosje: {
     answer:
       "The teoriprøve for drosje is the theory test that taxi drivers in Norway pass before they apply to the police for a kjøreseddel, the taxi driver permit. Statens vegvesen, the Norwegian Public Roads Administration, sets it. The test has 35 questions and lasts 60 minutes, and 85% of the answers must be right. It is taken on a computer in Norwegian, and interpreters are not allowed. The exam for taxi operators (løyveeksamen) is a separate test.",
@@ -1011,11 +1049,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "3 hours" },
       { label: "Pass mark", value: "At least 75%" },
       { label: "Content", value: "General 25, Automobile 25, Habitational 25, Commercial 20, Travel 5" },
-      { label: "Exam providers", value: "Insurance Brokers Association of Ontario; Insurance Institute of Ontario" },
-      { label: "Retakes", value: "Two attempts per provider, then an 8-month wait" },
+      { label: "Exam providers", value: "Insurance Institute of Canada; Insurance Brokers Association of Ontario" },
+      { label: "Retakes", value: "Two attempts within three months per provider, then a 3-month wait after the second failed attempt" },
       { label: "Access", value: "Free to start; Premium adds the other two training sets and two practice tests" },
     ],
-    basedOn: "RIBO's Level 1 Entry-Level Broker Exam page and its Level 1 Competency Profile and Blueprint (effective January 1, 2025), checked November 30, 2026",
+    basedOn: "RIBO's Level 1 Entry-Level Broker Exam page and its Level 1 Competency Profile and Blueprint (effective January 1, 2025), checked December 9, 2026",
     source: { name: "RIBO: Level 1 Entry-Level Broker Exam", url: "https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/level-1-entry-level-broker-exam/" },
   },
   kcsa: {
@@ -1281,7 +1319,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   carsrefrig: {
     answer:
-      "The Red Seal Refrigeration and Air Conditioning Mechanic exam is the interprovincial certificate of qualification exam for the trade in Canada (trade code 313A in Ontario). It has 125 multiple-choice questions with four options each, a pass mark of 70%, and four hours to write it. Red Seal's exam breakdown spreads the questions over six Major Work Activities, led by maintenance and service (31 questions), installation (26) and commissioning (22). Red Seal says new exams on the 2024 standard are under development, so check with your apprenticeship authority which version you will write.",
+      "The Red Seal Refrigeration and Air Conditioning Mechanic exam is the interprovincial certificate of qualification exam for the trade in Canada (trade code 313A in Ontario). It has 125 multiple-choice questions with four options each, a pass mark of 70%, and four hours to write it. Red Seal's exam breakdown spreads the questions over six Major Work Activities, led by maintenance and service (31 questions), installation (26) and commissioning (22). Red Seal's trade page says new exams on the 2024 standard are under development, and British Columbia has given exams aligned to the 2024 standard since June 22, 2026, so check with your apprenticeship authority which version you will write.",
     rows: [
       { label: "Questions", value: "125 multiple choice, 4 options each" },
       { label: "Time", value: "4 hours" },
@@ -2479,7 +2517,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   az104: {
     answer:
-      "Exam AZ-104: Microsoft Azure Administrator is the exam for the Microsoft Certified: Azure Administrator Associate certification. Microsoft gives 100 minutes and a passing score of 700 on a scale of 1 to 1,000; it does not publish a fixed question count, and says most of its certification exams have 40 to 60 questions, with types that can include case studies and, on some role-based exams, labs. The skills measured as of October 26, 2023, still the current list in November 2026, are Manage Azure identities and governance 20-25%, Implement and manage storage 15-20%, Deploy and manage Azure compute resources 20-25%, Implement and manage virtual networking 15-20% and Monitor and maintain Azure resources 10-15%. The exam is proctored through Pearson VUE in 10 languages, and the certification is renewed every 12 months with a free online assessment.",
+      "Exam AZ-104: Microsoft Azure Administrator is the exam for the Microsoft Certified: Azure Administrator Associate certification. Microsoft gives 100 minutes and a passing score of 700 on a scale of 1 to 1,000; it does not publish a fixed question count, and says most of its certification exams have 40 to 60 questions, with types that can include case studies and, on some role-based exams, labs. The skills measured as of April 17, 2026, the current list in December 2026, are Manage Azure identities and governance 20-25%, Implement and manage storage 15-20%, Deploy and manage Azure compute resources 20-25%, Implement and manage virtual networking 15-20% and Monitor and maintain Azure resources 10-15%. The exam is proctored through Pearson VUE in 10 languages, and the certification is renewed every 12 months with a free online assessment.",
     rows: [
       { label: "Time", value: "100 minutes" },
       { label: "Questions", value: "Not published (Microsoft: most exams have 40 to 60)" },
@@ -2490,7 +2528,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Renewal", value: "Every 12 months, free online assessment on Microsoft Learn" },
       { label: "Run by", value: "Microsoft" },
     ],
-    basedOn: "Microsoft Learn's AZ-104 study guide (skills measured as of October 26, 2023), the Azure Administrator Associate certification page and Microsoft's exam duration page, checked November 2026",
+    basedOn: "Microsoft Learn's AZ-104 study guide (skills measured as of April 17, 2026), the Azure Administrator Associate certification page and Microsoft's exam duration page, checked December 2026",
     source: { name: "Microsoft Learn: AZ-104 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104" },
   },
   sc200: {
@@ -3168,15 +3206,16 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   part107: {
     answer:
-      "The FAA Part 107 knowledge test (Unmanned Aircraft General) has 60 multiple-choice questions in 2 hours, and 70% (42 correct) passes. It is taken at a PSI testing center after you get an FAA Tracking Number from IACRA. It covers regulations, airspace, weather, loading and performance, and operations.",
+      "The FAA Part 107 knowledge test (Unmanned Aircraft General) has 60 scored multiple-choice questions, plus 5 unscored validation questions, in 2 hours, and 70% (42 correct) passes. It is taken at a PSI testing center after you get an FAA Tracking Number from IACRA. Since September 29, 2025 the FAA's UAG Applicant Information Bulletin sets the weights: regulations 48%, operations 25%, airspace classification and operating requirements 20%, weather 5%, and loading and performance 2%.",
     rows: [
-      { label: "Questions", value: "60" },
+      { label: "Questions", value: "60 scored, plus 5 unscored" },
       { label: "Time", value: "2 hours" },
       { label: "Passing score", value: "70% (42 correct)" },
+      { label: "Largest area", value: "Regulations, 48%" },
       { label: "Where", value: "PSI testing center" },
       { label: "Given by", value: "FAA" },
     ],
-    basedOn: "the FAA Remote Pilot Airman Certification Standards",
+    basedOn: "the FAA Remote Pilot Airman Certification Standards and the UAG Applicant Information Bulletin (effective September 29, 2025), checked December 2026",
     source: { name: "FAA", url: "https://www.faa.gov/uas/commercial_operators" },
   },
   hamgeneral: {
@@ -3564,16 +3603,16 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   secplus: {
     answer:
-      "CompTIA Security+ (SY0-701) has up to 90 questions in 90 minutes, mixing multiple choice and performance-based items. The passing score is 750 on a 100 to 900 scale. There is no prerequisite, though CompTIA recommends Network+ and two years of security-focused IT experience.",
+      "CompTIA Security+ has up to 90 questions in 90 minutes, mixing multiple choice and performance-based items. The passing score is 750 on a 100 to 900 scale. Two versions are offered: SY0-801 (V8), launched November 17, 2026 and recommended by CompTIA, and SY0-701 (V7), whose English exam retires June 11, 2027 and translated exams August 13, 2027. There is no prerequisite, though CompTIA recommends Network+ and two years of security-focused IT experience.",
     rows: [
       { label: "Questions", value: "Up to 90" },
       { label: "Time", value: "90 minutes" },
       { label: "Passing score", value: "750 on a 100 to 900 scale" },
-      { label: "Exam code", value: "SY0-701" },
+      { label: "Exam code", value: "SY0-801 (V8), or SY0-701 (V7) until June 11, 2027 in English" },
       { label: "Given by", value: "CompTIA, at Pearson VUE or online" },
     ],
-    basedOn: "the CompTIA SY0-701 objectives",
-    source: { name: "CompTIA", url: "https://www.comptia.org/certifications/security" },
+    basedOn: "the CompTIA SY0-701 objectives; the SY0-801 launch and SY0-701 retirement dates checked December 2026",
+    source: { name: "CompTIA", url: "https://www.comptia.org/en-us/certifications/security/" },
   },
   boating: {
     answer:
@@ -3957,7 +3996,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Passing score", value: "400 on a 100 to 999 scale" },
       { label: "Given by", value: "ASCP Board of Certification" },
     ],
-    basedOn: "the ASCP BOC content guideline (rev. September 2025)",
+    basedOn: "the ASCP BOC HT/HTL content guideline (revised June 24, 2026), checked December 2026",
     source: { name: "ASCP BOC", url: "https://www.ascp.org/content/board-of-certification" },
   },
   cst: {
@@ -5612,7 +5651,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   faapvt: {
     answer:
-      "The FAA Private Pilot Airplane (PAR) knowledge test has 60 multiple-choice questions with three answer choices each, a 2-hour time limit and a passing score of 70 percent. You must be at least 15 and have an instructor or home-study endorsement to take it at an FAA testing center. Questions come from the Private Pilot Airplane ACS and many use a figure supplement of charts and performance tables. A pass is valid for 24 calendar months.",
+      "The FAA Private Pilot Airplane (PAR) knowledge test has 60 multiple-choice questions with three answer choices each, a 2-hour time limit and a passing score of 70 percent. You must be at least 15 and have an instructor or home-study endorsement to take it at an FAA testing center. Questions come from the Private Pilot Airplane ACS and many use charts and performance tables, shown in the FAA's testing supplement or, more and more, as images embedded in the question itself. A pass is valid for 24 calendar months.",
     rows: [
       { label: "Questions", value: "60, three choices each" },
       { label: "Time", value: "2 hours" },
@@ -5626,7 +5665,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   faaifr: {
     answer:
-      "The FAA Instrument Rating Airplane (IRA) knowledge test has 60 multiple-choice questions with three answer choices each, a 2-hour time limit and a passing score of 70 percent. You must be at least 15 and have an instructor or home-study endorsement to take it at an FAA testing center. Questions come from the Instrument Rating Airplane ACS (FAA-S-ACS-8C) and many use a testing supplement of en route charts and approach plates. A pass is valid for 24 calendar months.",
+      "The FAA Instrument Rating Airplane (IRA) knowledge test has 60 multiple-choice questions with three answer choices each, a 2-hour time limit and a passing score of 70 percent. You must be at least 15 and have an instructor or home-study endorsement to take it at an FAA testing center. Questions come from the Instrument Rating Airplane ACS (FAA-S-ACS-8C) and many use en route charts and approach plates, from the FAA's testing supplement or, since October 26, 2026, as images embedded in the question itself. A pass is valid for 24 calendar months.",
     rows: [
       { label: "Questions", value: "60, three choices each" },
       { label: "Time", value: "2 hours" },
@@ -6332,17 +6371,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ibpspo: {
     answer:
-      "The IBPS PO Preliminary Examination is one online objective paper of 100 questions in 60 minutes, with each section timed separately: English Language 30 questions in 20 minutes, Quantitative Aptitude 35 in 20 minutes and Reasoning Ability 35 in 20 minutes. Each question carries one mark and a quarter of a mark is deducted for every wrong answer. IBPS sets sectional and overall cutoffs for each category every year; Prelims is qualifying for the Mains and its marks do not count in the final merit list.",
+      "The IBPS PO Preliminary Examination is one online objective paper of 100 questions in 60 minutes, with each section timed separately: English Language 30 questions in 20 minutes, Quantitative Aptitude 35 in 20 minutes and Reasoning Ability 35 in 20 minutes. The paper is worth 100 marks, but not one mark per question: under the CRP PO/MT-XVI notification English carries 30 marks, Quantitative Aptitude 30 and Reasoning Ability 40, and a quarter of a question's marks is deducted for every wrong answer. IBPS sets sectional and overall cutoffs for each category every year; Prelims is qualifying for the Mains and its marks do not count in the final merit list.",
     rows: [
       { label: "Questions", value: "100, five options each" },
       { label: "Time", value: "60 minutes, 20 per section" },
       { label: "Sections", value: "English 30, Quantitative Aptitude 35, Reasoning Ability 35" },
-      { label: "Marks", value: "1 per question, 100 in all" },
-      { label: "Negative marking", value: "1/4 mark per wrong answer" },
+      { label: "Marks", value: "100: English 30, Quantitative Aptitude 30, Reasoning Ability 40" },
+      { label: "Negative marking", value: "1/4 of the question's marks per wrong answer" },
       { label: "Result", value: "Sectional and overall cutoffs by category, then the Mains" },
       { label: "Given by", value: "Institute of Banking Personnel Selection (IBPS), online" },
     ],
-    basedOn: "the IBPS CRP PO/MT notification and Preliminary Examination pattern",
+    basedOn: "the IBPS CRP PO/MT-XVI detailed notification (30 June 2026), checked December 2026",
     source: { name: "IBPS", url: "https://www.ibps.in" },
   },
   rrbgroupd: {
@@ -7555,7 +7594,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   deaevo: {
     answer:
-      "The German trainer aptitude exam (Ausbildereignungsprüfung) under the Ausbilder-Eignungsverordnung (AEVO) proves that someone may train apprentices in Germany's dual system. It has a written and a practical part, and each must be graded at least 'ausreichend' (sufficient). The written part covers case-based tasks from all four fields of action (check requirements and plan training, prepare training and hire apprentices, carry out training, complete training) and is meant to last three hours. At the chambers of commerce (IHKs) it is about 80 programmed multiple-choice tasks built around several case situations; each task states how many answers are correct and scores only if all of them are marked, and 50 of 100 points pass. Many IHKs now run it on a tablet or notebook. In the practical part the candidate presents a training situation (at most 15 minutes) or carries it out, followed by a technical discussion, at most 30 minutes in all. A failed exam can be repeated twice. The exam is in German and is taken at the competent chamber, usually the IHK or the Handwerkskammer; a master craftsman's exam already includes it.",
+      "The German trainer aptitude exam (Ausbildereignungsprüfung) under the Ausbilder-Eignungsverordnung (AEVO) proves that someone may train apprentices in Germany's dual system. It has a written and a practical part, and each must be graded at least 'ausreichend' (sufficient). The written part covers case-based tasks from all four fields of action (check requirements and plan training, prepare training and hire apprentices, carry out training, complete training) and is meant to last three hours. At the chambers of commerce (IHKs) it is about 80 programmed multiple-choice tasks built around several case situations; each task states how many answers are correct and scores only if all of them are marked, and 50 of 100 points pass. Many IHKs now run it on a tablet or notebook; IHK Köln runs it fully digitally and since February 2026 also uses a new task type, a gap text with dropdown choices (Lückentext-Dropdown). In the practical part the candidate presents a training situation (at most 15 minutes) or carries it out, followed by a technical discussion, at most 30 minutes in all. A failed exam can be repeated twice. The exam is in German and is taken at the competent chamber, usually the IHK or the Handwerkskammer; a master craftsman's exam already includes it.",
     rows: [
       { label: "Run by", value: "Competent chamber, usually IHK or Handwerkskammer" },
       { label: "Parts", value: "Written and practical, each at least 'ausreichend'" },
@@ -7566,7 +7605,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Retakes", value: "Two" },
       { label: "Tigertest mock tests", value: "4 x 50 questions in German, 35 to pass" },
     ],
-    basedOn: "Ausbilder-Eignungsverordnung § 4, the BIBB Rahmenplan of July 2023 and the exam guidance of several IHKs (Darmstadt, Bonn/Rhein-Sieg, Gießen-Friedberg), checked November 2026",
+    basedOn: "Ausbilder-Eignungsverordnung § 4, the BIBB Rahmenplan of July 2023 and the exam guidance of several IHKs (Darmstadt, Bonn/Rhein-Sieg, Gießen-Friedberg), checked November 2026, and IHK Köln on the digital exam and the Lückentext-Dropdown tasks, checked December 2026",
     source: { name: "Ausbilder-Eignungsverordnung (AEVO), gesetze-im-internet.de", url: "https://www.gesetze-im-internet.de/ausbeignv_2009/" },
   },
   de34a: {
@@ -7866,13 +7905,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   mppolice: {
     answer:
-      "The MP Police Constable written exam is the Police Constable Recruitment Test of the Madhya Pradesh Employees Selection Board (MPESB). Guides report 100 objective questions worth 1 mark each, 100 marks in all, in 2 hours, with no negative marking, in three parts: General Knowledge and Reasoning 40, Intellectual and Mental Ability 30, and Science and Simple Arithmetic 30. The latest recruitment, for 7,500 posts, held its online written exam from 30 October 2025; candidates shortlisted on written marks go on to the physical tests.",
+      "The MP Police Constable written exam is the Police Constable Recruitment Test of the Madhya Pradesh Employees Selection Board (MPESB). Guides report 100 objective questions worth 1 mark each, 100 marks in all, in 2 hours, with no negative marking, in three parts: General Knowledge and Reasoning 40, Intellectual and Mental Ability 30, and Science and Simple Arithmetic 30. The 2025 recruitment, for 7,500 posts, held its online written exam from 30 October 2025; candidates shortlisted on written marks go on to the physical tests. Check MPESB for the current recruitment and its rule book.",
     rows: [
       { label: "Questions", value: "100 objective (1 mark each, 100 marks)" },
       { label: "Time", value: "2 hours" },
       { label: "Parts", value: "GK and Reasoning 40, Intellectual and Mental Ability 30, Science and Simple Arithmetic 30" },
       { label: "Negative marking", value: "None (per guides)" },
-      { label: "Latest exam", value: "From 30 October 2025, online (7,500 posts)" },
+      { label: "2025 recruitment", value: "Online exam from 30 October 2025 (7,500 posts); check MPESB for the current one" },
       { label: "Next stages", value: "Physical tests, document verification and medical" },
       { label: "Given by", value: "Madhya Pradesh Employees Selection Board (MPESB)" },
     ],
@@ -7897,7 +7936,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   tgsi: {
     answer:
-      "The Telangana Police Sub-Inspector Preliminary Written Test is set by the Telangana State Level Police Recruitment Board (TSLPRB, www.tgprb.in). Its 2026 notification (29 July 2026, 275 SI and equivalent posts) sets one 3-hour paper of 200 objective questions for 200 marks: Arithmetic and Test of Reasoning / Mental Ability 100 and General Studies 100, including the Telangana Movement and State Formation. A wrong answer, or more than one bubble marked, costs 20% of the question's marks, and a blank scores zero. To qualify you need 30% (OC and EWS), 25% (BC) or 20% (SC, ST and Ex-Servicemen). Questions are set in English-Telugu and English-Urdu, with the English version final. The board has tentatively scheduled the SI test for 29 November 2026; qualifiers go on to the physical tests and a Final Written Examination of four papers.",
+      "The Telangana Police Sub-Inspector Preliminary Written Test is set by the Telangana State Level Police Recruitment Board (TSLPRB, www.tgprb.in). Its 2026 notification (29 July 2026, 275 SI and equivalent posts) sets one 3-hour paper of 200 objective questions for 200 marks: Arithmetic and Test of Reasoning / Mental Ability 100 and General Studies 100, including the Telangana Movement and State Formation. A wrong answer, or more than one bubble marked, costs 20% of the question's marks, and a blank scores zero. To qualify you need 30% (OC and EWS), 25% (BC) or 20% (SC, ST and Ex-Servicemen). Questions are set in English-Telugu and English-Urdu, with the English version final. The 2026 SI test was held on 29 November 2026 at 335 centres, with Aadhaar facial authentication of candidates used for the first time; the preliminary key follows on www.tgprb.in, and qualifiers go on to the physical tests and a Final Written Examination of four papers.",
     rows: [
       { label: "Questions", value: "200 objective (1 mark each, 200 marks)" },
       { label: "Time", value: "3 hours, one paper on an OMR sheet" },
@@ -7905,11 +7944,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Negative marking", value: "20% of a question's marks for each wrong answer" },
       { label: "Qualifying marks", value: "30% OC and EWS, 25% BC, 20% SC, ST and Ex-Servicemen" },
       { label: "Languages", value: "English-Telugu and English-Urdu (English version final)" },
-      { label: "Next test", value: "SI test tentatively 29 November 2026 (2026 recruitment)" },
+      { label: "Last test", value: "SI test held 29 November 2026 (2026 recruitment); preliminary key next" },
       { label: "Next stages", value: "PMT and PET, then a Final Written Examination of four papers" },
       { label: "Given by", value: "Telangana State Level Police Recruitment Board (TSLPRB)" },
     ],
-    basedOn: "the TSLPRB notification Rc. No. 225/Rect./Rect.1/2026 of 29 July 2026 and its press note of 17 September 2026, checked November 2026",
+    basedOn: "the TSLPRB notification Rc. No. 225/Rect./Rect.1/2026 of 29 July 2026 and its press notes of 17 September 2026 and 29 November 2026, checked December 2026",
     source: { name: "Telangana State Level Police Recruitment Board", url: "https://www.tgprb.in" },
   },
   apush: {
@@ -8552,11 +8591,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   nzheavy: {
     answer:
-      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg. You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the pass mark reported for the heavy learner test; check the official count and pass mark with NZTA.",
+      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the pass mark reported for the heavy learner test; check the official count and pass mark with NZTA.",
     rows: [
       { label: "Licence", value: "Class 2 learner licence (medium rigid vehicles)" },
       { label: "You need first", value: "A full Class 1 (car) licence" },
-      { label: "Vehicles covered", value: "Rigid over 6,000 kg up to 18,000 kg GLW; combinations up to 12,000 kg" },
+      { label: "Vehicles covered", value: "Rigid over 6,000 kg up to 18,000 kg GLW; combinations up to 12,000 kg (different limits for some low and zero-emission vehicles)" },
       { label: "Practice target", value: "33 of 35 (reported; check with NZTA)" },
       { label: "Work time", value: "5.5 h then 30 min break; 13 h a work day; 70 h then 24 h off" },
       { label: "Run by", value: "NZTA Waka Kotahi" },
@@ -9109,11 +9148,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ngarmy: {
     answer:
-      "The Nigerian Army recruits soldiers through its Regular Recruits Intake (RRI) and officers through Short Service (SSC) and Direct Short Service (DSSC) courses, applied for free on its recruitment portal. It does not publish a syllabus, question count or pass mark for its written tests. For the 90th and 91st Regular Recruits Intakes (2025 and 2026), the Army said there would be no pre-selection computer-based test: shortlisted applicants were screened in their state of origin on documents, physical fitness and medical fitness (the 89th intake, in 2025, had announced one). Officer applicants go before a selection board; for Short Service Course 49/2026 it was reported to include document checks, physical, medical and academic tests and an oral interview. Candidates and guides describe written aptitude papers in English language, mathematics and general knowledge. For 91RRI, applicants needed at least four passes including English Language in no more than two sittings and had to apply through their state of origin.",
+      "The Nigerian Army recruits soldiers through its Regular Recruits Intake (RRI) and officers through Short Service (SSC) and Direct Short Service (DSSC) courses, applied for free on its recruitment portal. It does not publish a syllabus, question count or pass mark for its written tests. For the 90th, 91st and 92nd Regular Recruits Intakes (2025 and 2026), the Army said there would be no pre-selection computer-based test: shortlisted applicants were screened in their state of origin on documents, physical fitness and medical fitness (the 89th intake, in 2025, had announced one). 92RRI screening ran from 17 November to 1 December 2026. Officer applicants go before a selection board; for Short Service Course 49/2026 it was reported to include document checks, physical, medical and academic tests and an oral interview. Candidates and guides describe written aptitude papers in English language, mathematics and general knowledge. For 91RRI, applicants needed at least four passes including English Language in no more than two sittings and had to apply through their state of origin.",
     rows: [
       { label: "Run by", value: "Nigerian Army (recruitment portal)" },
       { label: "Routes", value: "Regular Recruits Intake, SSC and DSSC officer courses" },
-      { label: "Pre-selection CBT", value: "None in the 90th and 91st intakes (the 89th had one)" },
+      { label: "Pre-selection CBT", value: "None in the 90th, 91st and 92nd intakes (the 89th had one)" },
       { label: "Recruit screening", value: "State of origin: documents, physical fitness, medical" },
       { label: "Officer selection board", value: "Documents, physical, medical, academic tests, interview (SSC 49/2026, per reports)" },
       { label: "Written test content", value: "Not published; guides say English, mathematics, general knowledge" },
@@ -9121,7 +9160,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Recruit entry (91RRI)", value: "4 passes incl. English, 2 sittings max; NIN and BVN" },
       { label: "Tigertest mock tests", value: "4 x 50 questions, 70% target" },
     ],
-    basedOn: "the Army's 91RRI (2026), SSC 49/2026 and DSSC 29/2026 notices as reprinted in Nigerian news and job listings, checked November 2026; the portal itself could not be loaded",
+    basedOn: "the Army's 91RRI (2026), SSC 49/2026 and DSSC 29/2026 notices as reprinted in Nigerian news and job listings, checked November 2026, and the 92RRI screening notice on the Army recruitment portal, checked December 2026",
     source: { name: "Nigerian Army recruitment portal", url: "https://recruitment.army.mil.ng" },
   },
   ngcustoms: {
@@ -9779,17 +9818,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   fortigate: {
     answer:
-      "The Fortinet NSE 4 - FortiOS 7.6 Administrator exam is Fortinet's certification exam for people who configure and run FortiGate firewalls on FortiOS 7.6. It replaced the FCP - FortiGate 7.6 Administrator exam (FCP_FGT_AD-7.6), the core exam toward the Fortinet Certified Professional in Network Security. Fortinet's exam page gives 50 to 55 questions in 100 minutes, pass or fail, in English or Japanese, taken through Pearson VUE. Its topics are deployment and system configuration (20 to 25%), firewall policies and authentication (20 to 25%), content inspection (25 to 30%), routing including SD-WAN (10 to 15%) and IPsec VPNs (10 to 15%).",
+      "The Fortinet NSE 4 - FortiOS 7.6 Administrator exam is Fortinet's certification exam for people who configure and run FortiGate firewalls on FortiOS 7.6. It replaced the FCP - FortiGate 7.6 Administrator exam (FCP_FGT_AD-7.6), the core exam toward the Fortinet Certified Professional in Network Security. Fortinet's exam page gives 50 to 55 questions in 100 minutes, pass or fail, in English or Japanese, taken through Pearson VUE. Its topics are deployment and system configuration (20 to 25%), firewall policies and authentication (20 to 25%), content inspection (25 to 30%), routing including SD-WAN (10 to 15%) and IPsec VPNs (10 to 15%). The 7.6 exam is available until February 28, 2027; the newer NSE 4 - FortiOS 8.0 Administrator exam, on FortiOS 8.0.0, is also available, with 50 to 60 questions in 100 minutes, in English only, and deployment and system configuration at 25 to 35%.",
     rows: [
       { label: "Questions", value: "50 to 55" },
       { label: "Time", value: "100 minutes" },
       { label: "Passing score", value: "Pass or fail, cut score not published" },
       { label: "Languages", value: "English and Japanese" },
-      { label: "Product version", value: "FortiOS 7.6.0" },
+      { label: "Product version", value: "FortiOS 7.6.0 (until February 28, 2027) or FortiOS 8.0.0" },
       { label: "Largest area", value: "Content inspection, 25 to 30%" },
       { label: "Delivered by", value: "Pearson VUE" },
     ],
-    basedOn: "Fortinet Training Institute FortiOS Administrator Exam page and the FCP - FortiGate 7.6 Administrator exam description (June 2025), checked November 2026",
+    basedOn: "Fortinet Training Institute FortiOS Administrator Exam page and the FCP - FortiGate 7.6 Administrator exam description (June 2025), checked December 2026",
     source: { name: "Fortinet Training Institute: FortiOS Administrator Exam", url: "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam" },
   },
   cfp: {
@@ -9883,18 +9922,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ccrn: {
     answer:
-      "CCRN (Adult) is the acute and critical care nursing certification of AACN Certification Corporation, for RNs and APRNs who care for acutely or critically ill adults. The exam has 150 multiple-choice questions in 3 hours; 125 are scored and 25 are unscored pretest items. It is taken by computer at a PSI testing center or by live remote proctoring. The passing point is a raw number of correct answers set by a modified Angoff study, not a percentage. Under the Adult test plan for exams taken on and after November 12, 2025, 80% is Clinical Judgment (Cardiovascular 13%, Respiratory 12%, Endocrine, Hematology/Immunology, GI, Renal/GU and Integumentary 21%, Musculoskeletal, Neurological and Behavioral/Psychosocial 18%, Multisystem 16%) and 20% is Professional Caring and Ethical Practice. Certification lasts 3 years.",
+      "CCRN (Adult) is the acute and critical care nursing certification of AACN Certification Corporation, for RNs and APRNs who care for acutely or critically ill adults. The exam has 150 multiple-choice questions in 3 hours; 125 are scored and 25 are unscored pretest items. It is taken by computer at a PSI testing center; AACN suspended live remote proctoring indefinitely in November 2026. AACN has also paused all exam administration while it investigates, and expects testing may start to resume toward the end of the first quarter of 2027, at PSI testing centers only. The passing point is a raw number of correct answers set by a modified Angoff study, not a percentage. Under the Adult test plan for exams taken on and after November 12, 2025, 80% is Clinical Judgment (Cardiovascular 13%, Respiratory 12%, Endocrine, Hematology/Immunology, GI, Renal/GU and Integumentary 21%, Musculoskeletal, Neurological and Behavioral/Psychosocial 18%, Multisystem 16%) and 20% is Professional Caring and Ethical Practice. Certification lasts 3 years.",
     rows: [
       { label: "Questions", value: "150 multiple choice (125 scored, 25 unscored)" },
       { label: "Time", value: "3 hours" },
       { label: "Pass mark", value: "A raw cut score set by modified Angoff, not a percentage" },
       { label: "Content", value: "Clinical Judgment 80% (CV 13, respiratory 12, endocrine/heme/GI/renal/skin 21, neuro/MSK/behavioral 18, multisystem 16), Professional Caring and Ethical Practice 20%" },
       { label: "Eligibility", value: "U.S. RN or APRN license; 1,750 direct care hours in 2 years or 2,000 in 5 years" },
-      { label: "Where", value: "PSI testing centers or live remote proctoring" },
+      { label: "Where", value: "PSI testing centers only (live remote proctoring suspended indefinitely)" },
+      { label: "Availability", value: "All testing paused since November 2026; AACN expects resumption may begin toward the end of Q1 2027" },
       { label: "Retakes", value: "Up to 4 attempts in a rolling 12 months" },
       { label: "Run by", value: "AACN Certification Corporation" },
     ],
-    basedOn: "The AACN CCRN Exam Handbook (Direct Care pathway, July 2026) with the Adult test plan for exams on and after November 12, 2025, and the AACN Certification Exam Policy Handbook (September 2026), checked November 2026",
+    basedOn: "The AACN CCRN Exam Handbook (Direct Care pathway, July 2026) with the Adult test plan for exams on and after November 12, 2025, and the AACN Certification Exam Policy Handbook (September 2026), checked November 2026; the AACN certification exam administration FAQ (November 19, 2026), checked December 9, 2026",
     source: { name: "AACN: CCRN (Adult) certification", url: "https://www.aacn.org/certification/get-certified/ccrn-adult" },
   },
   praxis5001: {
@@ -10048,7 +10088,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Tigertest format", value: "Four 50-question practice tests in English" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],
-    basedOn: "HKSI licensing examination overview and Paper 7 syllabus effective 1 March 2026, checked November 2026",
+    basedOn: "HKSI licensing examination overview and Paper 7 syllabus effective 1 March 2026 (study guide 3.7 from 9 December 2026), checked December 9, 2026",
     source: { name: "HKSI Institute LE overview", url: "https://www.hksi.org/en/qualification/examinations/licensing-examination-for-securities-and-futures-intermediaries/overview/" },
   },
   hklesfi8: {
@@ -10061,7 +10101,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Tigertest format", value: "Four 50-question tests in English" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],
-    basedOn: "HKSI Licensing Examination overview and Paper 8 syllabus effective 1 March 2026, checked November 2026",
+    basedOn: "HKSI Licensing Examination overview and Paper 8 syllabus effective 1 March 2026 (study guide 3.7 from 9 December 2026), checked December 9, 2026",
     source: { name: "HKSI Institute LE overview", url: "https://www.hksi.org/en/qualification/examinations/licensing-examination-for-securities-and-futures-intermediaries/overview/" },
   },
   txpersonal: {

@@ -134,3 +134,6 @@ State items by outline area: I REG 5; II CPA 5; III ADV 5; IV AGY 6; V DSC 6; VI
 | reFinancing | 7 | 9 | 16 |
 | reMath | 7 | 0 | 7 |
 | Total | 80 | 60 | 140 |
+
+## Curriculum check, 2026-12-09
+- ADRE, Exam Curriculum - Real Estate Salesperson, https://azre.gov/resources/exam-curriculum-real-estate-salesperson, read 2026-12-09: "This exam curriculum will be tested on as of the effective date 01/01/2026" (Prelicense Salesperson Exam Curriculum 122025.pdf). The bank's Arizona items already follow the state outline effective January 1, 2026, so nothing changed.

@@ -16,6 +16,8 @@ export async function recordSpend(db: Firestore, job: string, usd: number, month
     {
       totalUsd: FieldValue.increment(usd),
       jobs: { [job]: FieldValue.increment(usd) },
+      // The same spend by UTC day, for the admin Costs tab (lib/costs.ts).
+      days: { [new Date().toISOString().slice(0, 10)]: FieldValue.increment(usd) },
       updatedAt: new Date().toISOString(),
     },
     { merge: true },

@@ -102,3 +102,10 @@ Musteraufgaben"), Testhelden or any other commercial learning app. Checked 2026-
 - Re-read against gesetze-im-internet.de: BBiG §§ 2, 5 (Abs. 2 Nr. 1 gestreckte Prüfung, Nr. 7
   überbetrieblich), 11, 12, 14, 16 (electronic Zeugnis with consent), 18, 22 Abs. 3 (electronic
   form excluded), 28 Abs. 2, 37, 40, 43, 45, 76 Abs. 3; AEVO § 4. All as cited in the bank.
+
+## Update 2026-12-09
+- IHK Köln, Ausbildungseignungsprüfung (AEVO), read 2026-12-09:
+  https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/ausbildungseignungspruefung-aevo--4992822
+  After the switch to a fully digital exam, tasks of a new type (Lückentext-Dropdown) are used
+  from February 2026; a demo with two such tasks is on the DIHK-Bildungs-GmbH site. Added to
+  examFacts, the landing and docs as not modelled; no question changed.

@@ -43,7 +43,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     testGivenBy: "Policía Estatal de Arkansas",
     retakeWaitTime: "1 día",
     retakeInfo: "Si repruebas el examen de conocimientos, debes esperar cinco días calendario antes de repetirlo.",
-    handbookUrl: "https://dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English.pdf",
+    handbookUrl: "https://media.ark.org/dps/Arkansas-DL-Study-Guide-English_11122026.pdf",
     handbookName: "Arkansas Driver License Study Guide",
     notableRules: [
       "Arkansas permite permisos de aprendizaje a los 14 años con el consentimiento de un padre o tutor.",
@@ -253,16 +253,16 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://www.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/driver-license-manual-and-Maine-motorist-handbook-and-study-guide",
     handbookName: "Maine Motorist Handbook and Study Guide",
     notableRules: [
-      "Maine requiere que los titulares de permiso menores de 18 años mantengan su permiso por al menos 6 meses antes de tomar el examen práctico de manejo.",
+      "Maine requiere que los titulares de permiso menores de 21 años mantengan su permiso por al menos 6 meses antes de poder solicitar la licencia.",
       "Los conductores nuevos menores de 18 años no pueden llevar pasajeros que no sean familia inmediata durante los primeros 270 días, salvo que un conductor con licencia de 20 años o más vaya a su lado.",
       "Maine requiere 70 horas de conducción supervisada (10 horas de noche)."
     ],
     neighboringSlugs: ["new-hampshire", "massachusetts", "vermont"],
-    onlineTestInfo: "Los exámenes escritos se ofrecen con cita programada en las sucursales de Motor Vehicle."
+    onlineTestInfo: "Los exámenes escritos se ofrecen con cita programada en las sucursales de Motor Vehicle. El examen de conocimientos digital se da en inglés, español, francés, francés canadiense, portugués, árabe, somalí, suajili y lingala en 13 sucursales, y desde el 1 de febrero de 2026 el BMV ofrece un intérprete gratuito para otros idiomas."
   },
   MD: {
-    retakeWaitTime: "7 días",
-    retakeInfo: "Si repruebas el examen de conocimientos de Maryland, puedes repetirlo al día siguiente.",
+    retakeWaitTime: "1 día",
+    retakeInfo: "Si repruebas el examen de conocimientos de Maryland por primera vez, puedes repetirlo el siguiente día hábil si hay una cita disponible. Después de dos o más reprobaciones, debes esperar al menos siete días calendario.",
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
@@ -607,7 +607,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     notableRules: [
       "Washington requiere una licencia intermedia (IDL) para todos los conductores nuevos menores de 18 años, con restricciones de pasajeros y conducción nocturna.",
       "Los titulares de permiso deben mantener el permiso por al menos 6 meses y completar un entrenamiento de conducción aprobado.",
-      "Washington requiere un mínimo de 50 horas de práctica de conducción supervisada (10 de noche)."
+      "Washington requiere un mínimo de 50 horas de práctica de conducción supervisada (10 de noche).",
+      "Desde el 1 de noviembre de 2026, quienes solicitan su primera licencia de Washington antes de cumplir 25 años deben aprobar un curso gratuito en línea sobre seguridad en zonas de obras y ante personal de emergencia para obtener la licencia."
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "Programa el examen de conocimientos de Washington en un centro de capacitación y exámenes de conducir."

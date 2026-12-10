@@ -181,7 +181,7 @@ T = {
         "Volgens de Wegcode voor Vlaanderen en Brussel staan gevaarsborden ongeveer 150 m voor het gevaar. Is de afstand anders, dan staat ze op een onderbord.",
     ),
     "BEDRV-DNG-003": (
-        "Bij Bastenaken rijdt u voorbij een gevarendriehoek met een weg die naar links buigt. Wat ligt er voor u?",
+        "Bij Bastenaken rijdt u voorbij dit bord. Wat ligt er voor u?",
         "Verplicht links afslaan",
         "Verbod om links af te slaan",
         "Gevaarlijke bocht naar links",
@@ -189,7 +189,7 @@ T = {
         "Bord A1a waarschuwt voor een gevaarlijke bocht naar links. Een verbod of een gebod zou een rode of blauwe cirkel zijn.",
     ),
     "BEDRV-DNG-004": (
-        "Bord A1d toont een weg die eerst naar rechts en dan naar links buigt. Wat kondigt het aan?",
+        "Wat kondigt dit gevaarsbord aan?",
         "Dubbele bocht, de eerste naar links",
         "Bochtige weg over 5 km",
         "Rijstrookverschuiving naar rechts",
@@ -197,7 +197,7 @@ T = {
         "Bord A1d toont twee of meer bochten, waarvan de eerste naar rechts. Het symbool is getekend zoals u de weg zult tegenkomen.",
     ),
     "BEDRV-DNG-005": (
-        "Een gevarendriehoek toont een helling naar beneden met een percentage. Het betekent:",
+        "Op een heuvelachtige weg ziet u dit bord. Het betekent:",
         "Gevaarlijke daling",
         "Steile helling omhoog",
         "Kaai of oever",
@@ -205,7 +205,7 @@ T = {
         "Bord A3 waarschuwt voor een steile daling. Schakel tijdig terug, zodat de motor uw snelheid helpt beperken en de remmen niet oververhit raken.",
     ),
     "BEDRV-DNG-006": (
-        "Een gevarendriehoek toont een wagen die aan het einde van een kaai naar het water rijdt. Het betekent:",
+        "Bij een haven ziet u dit bord. Het betekent:",
         "Veerpont verderop",
         "Kaai of oever verderop",
         "Overstroomde weg verderop",
@@ -213,7 +213,7 @@ T = {
         "Bord A11 waarschuwt dat de weg uitkomt op een kaai of oever. Een beweegbare brug heeft een eigen bord, A9.",
     ),
     "BEDRV-DNG-007": (
-        "Een gevarendriehoek toont een brugdek dat opengaat. Het betekent:",
+        "Langs een kanaal ziet u dit bord. Het betekent:",
         "Brug met een gewichtsbeperking",
         "Lage brug verderop",
         "Beweegbare brug",
@@ -221,7 +221,7 @@ T = {
         "Bord A9 waarschuwt voor een beweegbare brug. Let op lichten of slagbomen die de weg afsluiten als de brug voor schepen opengaat.",
     ),
     "BEDRV-DNG-008": (
-        "Een gevarendriehoek toont een of twee bulten op het wegdek. Het betekent:",
+        "In een dorpsstraat ziet u dit bord. Het betekent:",
         "Oneffen wegdek verderop",
         "Steenslag",
         "Wegenwerken verderop",
@@ -229,7 +229,7 @@ T = {
         "Bord A14 waarschuwt voor verhoogde inrichtingen (verkeersdrempels of plateaus), waarover u ten hoogste 30 km/u mag rijden. Bord A13 gaat over een uitholling of bult in de weg zelf.",
     ),
     "BEDRV-DNG-009": (
-        "Wat is de maximumsnelheid op een verhoogd plateau dat met het bord voor verkeersdrempels is aangekondigd?",
+        "Wat is de maximumsnelheid op een verhoogd plateau dat met dit bord is aangekondigd?",
         "30 km/u",
         "20 km/u",
         "40 km/u",
@@ -237,7 +237,7 @@ T = {
         "Over verhoogde inrichtingen die met bord A14 zijn aangekondigd, mag u ten hoogste 30 km/u rijden. Inhalen is er ook verboden.",
     ),
     "BEDRV-DNG-010": (
-        "Op een natte landweg ziet u bord A15, een wagen met golvende slipsporen. Het waarschuwt voor:",
+        "Op een natte landweg ziet u dit bord. Het waarschuwt voor:",
         "Wegenwerken verderop",
         "Glibberige rijbaan",
         "Inhaalverbod",
@@ -245,7 +245,7 @@ T = {
         "Bord A15 waarschuwt voor een glibberig wegdek. Een onderbord met een sneeuwvlok kan aangeven dat ijzel of sneeuw de oorzaak is.",
     ),
     "BEDRV-DNG-011": (
-        "Na asfalteringswerken toont bord A17 steentjes die door een band worden opgeworpen. Het waarschuwt voor:",
+        "Na asfalteringswerken ziet u dit bord. Het waarschuwt voor:",
         "Vallende stenen",
         "Onverharde weg verderop",
         "Steenslag",
@@ -253,7 +253,7 @@ T = {
         "Bord A17 waarschuwt voor los grind dat door banden wordt opgeworpen. Rij trager en laat meer afstand. Vallende stenen is bord A19, met stenen die van een helling vallen.",
     ),
     "BEDRV-DNG-012": (
-        "Bord A21 toont een wandelende figuur op een gestreepte oversteekplaats. Het waarschuwt voor:",
+        "In een stad ziet u dit bord. Het waarschuwt voor:",
         "Begin van een voetgangerszone",
         "Verboden voor voetgangers",
         "Voetpad alleen aan de linkerkant",
@@ -261,7 +261,7 @@ T = {
         "Bord A21 kondigt een oversteekplaats voor voetgangers aan. Het blauwe vierkante bord F49 duidt de oversteekplaats zelf aan.",
     ),
     "BEDRV-DNG-013": (
-        "Bij een park in Namen staat bord A23 met twee lopende kinderen voor een bocht. Wat moet u daarna verwachten?",
+        "Bij een park in Namen staat dit bord voor een bocht. Wat moet u daarna verwachten?",
         "Kinderen die de weg op kunnen lopen",
         "Een eindhalte van een schoolbus",
         "Een weg die voor wagens is afgesloten",
@@ -269,7 +269,7 @@ T = {
         "Bord A23 duidt een plaats aan waar veel kinderen komen, zoals bij een school of een park. Rij trager en wees klaar om te stoppen.",
     ),
     "BEDRV-DNG-014": (
-        "Bord A25, een gevarendriehoek met een fietser, staat voor een kruispunt in Leuven. Het waarschuwt dat:",
+        "Dit bord staat voor een kruispunt in Leuven. Het waarschuwt dat:",
         "Er een verplicht fietspad is",
         "Fietsers hier oversteken of invoegen",
         "Er voorbij dit punt alleen fietsers mogen",
@@ -277,7 +277,7 @@ T = {
         "Bord A25 waarschuwt voor een oversteekplaats voor fietsers en bromfietsers, of een plaats waar ze een fietspad verlaten. Een verplicht fietspad is de blauwe cirkel D7.",
     ),
     "BEDRV-DNG-015": (
-        "U rijdt door de bossen van de Ardennen en ziet een gevarendriehoek met een springend hert. Het waarschuwt voor:",
+        "U rijdt door de bossen van de Ardennen en ziet dit bord. Het waarschuwt voor:",
         "Jachtgebied, verboden toegang",
         "Natuurreservaat verderop",
         "Overstekend groot wild",
@@ -285,7 +285,7 @@ T = {
         "Bord A27 waarschuwt dat herten of everzwijnen kunnen oversteken. Overstekend vee is een ander bord, A29, met een koe.",
     ),
     "BEDRV-DNG-016": (
-        "Voor een hoge brug toont bord A37 een windzak die opzij waait. Het waarschuwt voor:",
+        "Voor een hoge brug ziet u dit bord. Het waarschuwt voor:",
         "Luchthaven verderop",
         "Laagvliegende vliegtuigen",
         "Brug die bij storm sluit",
@@ -293,7 +293,7 @@ T = {
         "Bord A37 waarschuwt voor sterke zijwind, vaak op bruggen en open wegen. Houd het stuur stevig vast. Laagvliegende vliegtuigen is bord A35.",
     ),
     "BEDRV-DNG-017": (
-        "U verlaat een stuk eenrichtingsweg en komt bord A39 met twee tegengestelde pijlen tegen. Het waarschuwt voor:",
+        "U verlaat een stuk eenrichtingsweg en komt dit bord tegen. Het waarschuwt voor:",
         "Verkeer in beide richtingen verderop",
         "Eenrichtingsweg verderop",
         "Keerverbod verderop",
@@ -301,7 +301,7 @@ T = {
         "Bord A39 zegt dat na een stuk eenrichtingsverkeer het verkeer weer uit beide richtingen komt.",
     ),
     "BEDRV-DNG-018": (
-        "Bij Mechelen waarschuwt bord A41 voor een spoorlijn verderop. Het symbool is een hek met een poort. Wat vindt u aan de overweg?",
+        "Bij Mechelen waarschuwt dit bord voor een spoorlijn verderop. Wat vindt u aan de overweg?",
         "Helemaal geen slagbomen",
         "Slagbomen over de weg",
         "Een slagboom van een parking",
@@ -309,7 +309,7 @@ T = {
         "Bord A41 kondigt een overweg met slagbomen aan. Een overweg zonder slagbomen is bord A43, met een stoomlocomotief.",
     ),
     "BEDRV-DNG-019": (
-        "Aan een overweg zonder slagbomen ziet u één wit kruis met rode rand (een andreaskruis). Het betekent:",
+        "Aan een overweg zonder slagbomen ziet u dit kruis. Het betekent:",
         "Twee of meer sporen",
         "Tramsporen in de rijbaan",
         "Eén enkel spoor",
@@ -317,7 +317,7 @@ T = {
         "Bord A45 (één kruis) duidt een overweg met één spoor aan; bord A47 (een dubbel kruis) twee of meer sporen. Op een overweg met meer sporen kan een trein een andere trein verbergen.",
     ),
     "BEDRV-DNG-020": (
-        "Een gevarendriehoek toont een rij wagens achter elkaar. Het betekent:",
+        "Op de Brusselse ring ziet u dit bord. Het betekent:",
         "Parking verderop",
         "Konvooi van trage voertuigen",
         "Rijstrook alleen voor wagens",

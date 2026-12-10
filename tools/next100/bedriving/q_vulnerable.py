@@ -45,7 +45,7 @@ Q = [
 ("You turn right while a pedestrian crosses the road you are turning into. Who has priority?",
  "The pedestrian", ["You, if you signalled", "You, if you were first", "Whoever is faster"],
  "A driver who changes direction must give way to pedestrians crossing the road being entered."),
-("Which road user may use a path marked by a blue sign with a pedestrian and a bicycle?",
+("Which road user may use a path marked by this sign?",
  "Pedestrians and cyclists", ["Cars at walking pace", "Delivery vans", "Motorcycles and mopeds"],
  "Signs D9 and D10 reserve that part of the road for pedestrians and cyclists (D9 also admits class A mopeds). Cars and motorcycles may not use it."),
 ]

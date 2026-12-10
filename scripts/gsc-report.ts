@@ -15,6 +15,9 @@
  *     rate for that position. Rewrite the title and description.
  *   - Competing pages: queries where two or more of our pages each get a real
  *     share of impressions. Pick one page for the query and link the other to it.
+ *   - Question queries: searches phrased as questions (how, what, can, is...),
+ *     each marked Add FAQ, Title fix or No page, from where we rank and the
+ *     ranking page's FAQ JSON-LD (lib/gscQuestions.ts).
  *   - Falling pages: clicks down 30% or more on the previous 28 days.
  *   - Indexing: landings Google has not indexed, with its reason (URL
  *     Inspection API, 2,000 a day per property, so landings only).
@@ -30,6 +33,7 @@
 import { createSign } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { EXPECTED_CTR, QUESTION_ACTION_HINT, QUESTION_QUERY, faqMatch, faqQuestionsFromHtml, questionAction, type QuestionAction } from "@/lib/gscQuestions";
 
 const args = process.argv.slice(2);
 const arg = (name: string) => {
@@ -113,9 +117,6 @@ async function query(site: string, start: string, end: string, dimensions: strin
     if (!r.rows || r.rows.length < 25000) return rows;
   }
 }
-
-/** Typical click rate by position (rounded from public studies); a page under half of it has a weak title. */
-const EXPECTED_CTR = [0.28, 0.15, 0.1, 0.07, 0.05];
 
 const short = (u: string) => u.replace(/^https:\/\/www\.tigertest\.io/, "") || "/";
 /** Like short(), but keeps a non-www or http host visible: Google showing those means a duplicate got indexed. */
@@ -291,6 +292,45 @@ async function main() {
       pages: rivals.sort((a, b) => b.impressions - a.impressions).map((p) => ({ page: shortHost(p.page), impressions: p.impressions, position: p.position })),
     }));
 
+  // Question queries: what people ask that we show up for. The ranking page's
+  // FAQ JSON-LD says whether it already answers the question.
+  const questionRows = queries
+    .filter((q) => QUESTION_QUERY.test(q.query) && q.impressions >= 20)
+    .sort((a, b) => b.impressions - a.impressions)
+    .slice(0, 60);
+  const faqCache = new Map<string, string[]>();
+  {
+    const urls = [...new Set(questionRows.map((q) => top(q).page))].filter((u) => u === SITE || u.startsWith(`${SITE}/`));
+    let i = 0;
+    await Promise.all(
+      Array.from({ length: 4 }, async () => {
+        while (i < urls.length) {
+          const u = urls[i++];
+          try {
+            const res = await fetch(u, { signal: AbortSignal.timeout(30_000) });
+            faqCache.set(u, res.ok ? faqQuestionsFromHtml(await res.text()) : []);
+          } catch {
+            faqCache.set(u, []);
+          }
+        }
+      })
+    );
+  }
+  const questions = questionRows.map((q) => {
+    const page = top(q).page;
+    const answeredBy = faqMatch(q.query, faqCache.get(page) ?? []);
+    return {
+      query: q.query,
+      page: shortHost(page),
+      impressions: q.impressions,
+      clicks: q.clicks,
+      ctr: q.ctr,
+      position: q.position,
+      answeredBy,
+      action: questionAction({ position: q.position, ctr: q.ctr, answeredBy }),
+    };
+  });
+
   const prevClicks = new Map(prevPages.map((r) => [r.keys[0], r.clicks]));
   const falling = pages
     .map((r) => ({ page: short(r.keys[0]), clicks: r.clicks, before: prevClicks.get(r.keys[0]) ?? 0 }))
@@ -359,6 +399,7 @@ async function main() {
     page2,
     lowCtr,
     competing,
+    questions,
     falling,
     sitemaps,
     indexing: { inspected, notIndexed },
@@ -382,6 +423,13 @@ async function main() {
   L.push("", "## Our pages competing for one query", "", "Pick the page that should rank, point the other at it with a link, and keep the other's title off the query.", "");
   L.push("| Query | Impressions | Pages (impressions, position) |", "| --- | --- | --- |");
   for (const r of competing) L.push(`| ${r.query} | ${r.impressions} | ${r.pages.map((p) => `${p.page} (${p.impressions}, ${pos(p.position)})`).join("; ")} |`);
+  const ORDER: QuestionAction[] = ["Add FAQ", "Title fix", "No page", "Answered"];
+  const open = questions.filter((q) => q.action !== "Answered");
+  L.push("", "## Question queries", "", `Searches phrased as questions with 20+ impressions: ${open.length} to act on, ${questions.length - open.length} already answered in the page's FAQ.`, "");
+  for (const a of ORDER) if (a !== "Answered" && open.some((q) => q.action === a)) L.push(`- **${a}**: ${QUESTION_ACTION_HINT[a]}`);
+  L.push("", "| Query | Action | Page | Impressions | Click rate | Position |", "| --- | --- | --- | --- | --- | --- |");
+  for (const r of [...open].sort((a, b) => ORDER.indexOf(a.action) - ORDER.indexOf(b.action) || b.impressions - a.impressions))
+    L.push(`| ${r.query} | ${r.action} | ${r.page} | ${r.impressions} | ${pct(r.ctr)} | ${pos(r.position)} |`);
   L.push("", "## Falling pages (clicks down 30%+)", "", "| Page | Clicks | Before |", "| --- | --- | --- |");
   for (const r of falling) L.push(`| ${r.page} | ${r.clicks} | ${r.before} |`);
   L.push("", "## Sitemaps", "", "| Sitemap | Errors | Warnings | Last read |", "| --- | --- | --- | --- |");
@@ -420,7 +468,7 @@ async function main() {
         at: new Date().toISOString(),
         site,
         totals: report.totals,
-        counts: { page2: page2.length, lowCtr: lowCtr.length, competing: competing.length, falling: falling.length, notIndexed: notIndexed.length, inspected },
+        counts: { page2: page2.length, lowCtr: lowCtr.length, competing: competing.length, questions: open.length, falling: falling.length, notIndexed: notIndexed.length, inspected },
       });
   } catch (e) {
     console.error(`[gsc-report] heartbeat not written: ${String(e).slice(0, 200)}`);

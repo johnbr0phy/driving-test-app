@@ -77,7 +77,7 @@ T = {
         "Buiten de bebouwde kom is parkeren verboden op de rijbaan van een weg met het bord voorrangsweg (gele ruit).",
     ),
     "BEDRV-PRK-010": (
-        "Bord E1 is een blauwe schijf met een rode rand en één rode schuine streep. Het betekent:",
+        "U wilt uw wagen bij dit bord achterlaten. Het betekent:",
         "Verbod om stil te staan en te parkeren",
         "Parkeerverbod",
         "Einde van de parkeerzone",
@@ -85,7 +85,7 @@ T = {
         "Bord E1 verbiedt parkeren. Met twee gekruiste balken in plaats van één (E3) is ook stilstaan verboden.",
     ),
     "BEDRV-PRK-011": (
-        "Bord E1 (een blauwe schijf, rode rand en één rode balk) verbiedt parkeren. Wat voegt bord E3, met een rood kruis, toe?",
+        "Een bord met één rode balk verbiedt parkeren. Wat voegt dit bord, met een rood kruis, toe?",
         "Een tijdsbeperking",
         "Een verbod alleen voor vrachtwagens",
         "Ook een stilstaanverbod",
@@ -253,7 +253,7 @@ T = {
         "Een bestuurder die van richting verandert, moet voorrang verlenen aan voetgangers die de weg oversteken die hij inrijdt.",
     ),
     "BEDRV-VUL-016": (
-        "Welke weggebruiker mag een pad gebruiken dat is aangeduid met een blauw bord met een voetganger en een fiets?",
+        "Welke weggebruiker mag een pad gebruiken dat met dit bord is aangeduid?",
         "Wagens, stapvoets",
         "Bestelwagens",
         "Motorfietsen en bromfietsen",

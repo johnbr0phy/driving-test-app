@@ -5,7 +5,7 @@ One tuple per questionId: (question, A, B, C, D, explanation), options in the En
 
 T = {
     "BEDRV-MRK-001": (
-        "Une ligne blanche continue sépare votre bande de celle de la circulation venant en sens inverse. Que vous indique-t-elle ?",
+        "Cette ligne sépare votre bande de celle de la circulation venant en sens inverse. Que vous indique-t-elle ?",
         "Vous ne pouvez pas la franchir",
         "La franchir seulement pour dépasser",
         "La franchir pour tourner à gauche",
@@ -13,7 +13,7 @@ T = {
         "Aucun conducteur ne peut franchir une ligne continue, et quand elle sépare les deux sens de circulation, il est interdit de rouler à sa gauche.",
     ),
     "BEDRV-MRK-002": (
-        "Quand pouvez-vous franchir une ligne blanche discontinue au milieu de la chaussée ?",
+        "Quand pouvez-vous franchir une ligne médiane comme celle-ci ?",
         "Jamais",
         "Pour dépasser ou tourner",
         "Seulement en agglomération",
@@ -29,7 +29,7 @@ T = {
         "Quand les traits deviennent plus courts et plus rapprochés, une ligne continue va commencer. Terminez maintenant tout dépassement.",
     ),
     "BEDRV-MRK-004": (
-        "Une ligne continue et une ligne discontinue sont tracées côte à côte. Laquelle devez-vous respecter ?",
+        "Ces deux lignes sont tracées côte à côte. Laquelle devez-vous respecter ?",
         "Toujours la ligne continue",
         "Toujours la ligne discontinue",
         "Aucune des deux",
@@ -37,7 +37,7 @@ T = {
         "Avec des lignes doubles, chaque conducteur ne tient compte que de la ligne de son côté. Un conducteur qui l'a franchie pour dépasser peut la refranchir pour reprendre sa place.",
     ),
     "BEDRV-MRK-005": (
-        "Que signifie une ligne de triangles blancs en travers de votre bande ?",
+        "Que signifie ce marquage en travers de votre bande ?",
         "Céder le passage si besoin",
         "S'arrêter ici chaque fois",
         "Ralentisseurs à venir",
@@ -45,7 +45,7 @@ T = {
         "Une ligne de triangles indique où vous vous arrêtez, si nécessaire, pour céder le passage en vertu du signal B1. La ligne d'arrêt continue accompagne un signal STOP ou des feux.",
     ),
     "BEDRV-MRK-006": (
-        "Le bord du trottoir à côté de vous est marqué d'une ligne jaune discontinue. Que signifie-t-elle ?",
+        "Le bord du trottoir à côté de vous est marqué ainsi. Que signifie ce marquage ?",
         "Arrêt interdit en tout temps",
         "Stationnement interdit",
         "Station de taxis",
@@ -53,7 +53,7 @@ T = {
         "Le stationnement est interdit sur la chaussée le long d'une ligne jaune discontinue. S'arrêter brièvement pour laisser monter ou descendre quelqu'un reste permis.",
     ),
     "BEDRV-MRK-007": (
-        "Des chevrons blancs peints sur la chaussée séparent votre bande d'une bretelle. Pouvez-vous les franchir pour rejoindre la bretelle au dernier moment ?",
+        "Ce marquage sépare votre bande d'une bretelle. Pouvez-vous le franchir pour rejoindre la bretelle au dernier moment ?",
         "Oui, si vous mettez le clignotant",
         "Oui, si la circulation est dense",
         "Non, il est interdit d'y rouler",
@@ -69,7 +69,7 @@ T = {
         "Les marquages orange temporaires d'un chantier remplacent les lignes blanches au même endroit et ont la même signification.",
     ),
     "BEDRV-MRK-009": (
-        "Vous allez passer sur deux lignes discontinues de carrés blancs qui traversent la chaussée. À qui devez-vous faire attention ?",
+        "Vous allez passer sur ce marquage. À qui devez-vous faire attention ?",
         "Aux cyclistes et cyclomotoristes",
         "Aux piétons seulement",
         "Aux trams et aux bus",
@@ -101,7 +101,7 @@ T = {
         "Une flèche verte allumée avec un feu rouge ou jaune-orange vous permet de passer seulement dans le sens de la flèche, et vous devez céder le passage aux autres usagers et aux piétons.",
     ),
     "BEDRV-MRK-013": (
-        "Une croix rouge s'allume au-dessus de votre bande sur l'autoroute. Que signifie-t-elle ?",
+        "Ce signal s'allume au-dessus de votre bande sur l'autoroute. Que signifie-t-il ?",
         "Bande fermée, quittez-la",
         "Accident sur la bande voisine",
         "Fin de la limitation de vitesse",
@@ -213,7 +213,7 @@ T = {
         "Dans la zone marquée par le signal ZONE 30, la limite de 30 km/h s'applique dans toutes les rues jusqu'au signal de fin de zone.",
     ),
     "BEDRV-SPD-011": (
-        "Quelle est la limite de vitesse dans une zone résidentielle ou de rencontre ?",
+        "Quelle est la limite de vitesse dans une zone marquée par ce signal ?",
         "30 km/h",
         "10 km/h",
         "20 km/h",
@@ -261,7 +261,7 @@ T = {
         "Quelle que soit la limite, vous devez adapter votre vitesse au temps, à la visibilité, à la circulation et à la route, et toujours pouvoir vous arrêter devant un obstacle prévisible.",
     ),
     "BEDRV-SPD-017": (
-        "Un signal de limitation à 50 est placé sur une route. Jusqu'où s'applique-t-il ?",
+        "Vous passez ce signal de limitation de vitesse. Jusqu'où s'applique-t-il ?",
         "Prochain carrefour ou signal de limite",
         "Sur 1 km seulement",
         "Jusqu'à la fin de la journée",

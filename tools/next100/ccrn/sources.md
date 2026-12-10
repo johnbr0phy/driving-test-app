@@ -90,11 +90,21 @@ items, and no prep-site or commercial question material were used, not even rewo
 
 150 multiple-choice items, 125 scored and 25 unscored, 3 hours; 80% clinical judgment, 20%
 professional caring and ethical practice; the passing point is a raw number set by modified
-Angoff, not a percentage, so Tigertest's 70% is a readiness target only; PSI test centers or live
-remote proctoring; up to 4 attempts in 12 months; certification lasts 3 years.
+Angoff, not a percentage, so Tigertest's 70% is a readiness target only; PSI test centers only
+(live remote proctoring suspended indefinitely, November 2026; see the 2026-12-09 entry); up to 4 attempts in 12 months; certification lasts 3 years.
 
 ## Left out on purpose
 
 Fees and discounts; exact numbers of correct answers to pass (AACN publishes none); trade drug
 names (AACN is moving to generic names only); resuscitation drug doses and stroke BP thresholds
 (sources above not loadable); pediatric and neonatal content (separate CCRN exams).
+
+## Update 2026-12-09
+
+- AACN, Certification Exam Administration FAQ (Nov 19, 2026),
+  https://www.aacn.org/newsroom/certification-exam-administration-faq-2026, read 2026-12-09:
+  all exam administration, CCRN Adult included, is paused while AACN investigates; testing may
+  begin to resume toward the end of Q1 2027; live remote proctoring is suspended indefinitely and
+  testing resumes at PSI testing centers only; automatic 150-day extension for testing windows
+  expiring Nov 1, 2026 to Mar 31, 2027. Landing FAQ, examFacts and docs updated; no question
+  content changed.

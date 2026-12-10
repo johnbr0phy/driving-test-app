@@ -114,3 +114,14 @@ regional variants (speed limits).
   https://www.brusselstimes.com/2348359/belgium-to-introduce-a-near-zero-alcohol-tolerance-for-new-drivers-in-2027);
   not in force as of November 2026, so the bank asks only the 0.5 g/l general and 0.2 g/l
   professional limits and says so in LIC-009.
+
+## Pictures (2026-12-08)
+
+- Sign and marking pictures compared one by one with the pictures in the Royal Decree of 1 December 1975 at
+  https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu . Sign numbers are in `tools/practice/signpics/pics.py`.
+- SGN-003, SGN-004 and SGN-005: signs C45 and C46 have one thick black bar, not several lines. SGN-003 and SGN-004 now use 50,
+  and SGN-010 uses 5.5 t, to match their pictures.
+- A new code starts on 1 June 2027 (press reports of the postponing decree, not checked in the official text).
+- MRK-012: the green arrow is the fourth light of the head, as in the photo and diagram at article 3.3.2 of the guide
+  Geïllustreerd reglement voor de wegbeheerder (OCW-CRR), https://www.brrc.be/sites/default/files/documents/2026-04/geillustr.-regl.-wegbeheerder_2017.pdf
+- MRK-003 has no picture: the official one shows the solid line, which is the answer.

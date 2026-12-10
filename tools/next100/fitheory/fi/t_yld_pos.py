@@ -74,7 +74,7 @@ T = {
         "Kiertoliittymästä poistuvan kuljettajan on väistettävä jalankulkijoita, pyöräilijöitä ja mopoilijoita, jotka ylittävät tietä, jolle hän on menossa.",
     ),
     "FITHE-YLD-010": (
-        "Kiertoliittymään tullessasi tien varressa on väistämisvelvollisuutta osoittava merkki (kärkikolmio). Kenellä on etuajo-oikeus?",
+        "Kiertoliittymään tullessasi tien varressa on tämä merkki. Kenellä on etuajo-oikeus?",
         "Sinulla, koska tulet oikealta",
         "Kiertoliittymässä jo ajavilla",
         "Sillä, joka ehtii ensin",
@@ -82,7 +82,7 @@ T = {
         "Suomessa kiertoliittymiin tulo on yleensä merkitty kärkikolmiolla, joten väistät kiertoliittymässä jo ajavia. Liikennemerkit ohittavat oikeanpuoleisen säännön.",
     ),
     "FITHE-YLD-011": (
-        "Tiesi varressa on keltainen, valkoreunainen neliö kärjellään. Mitä se kertoo?",
+        "Tiesi varressa on tämä merkki. Mitä se kertoo?",
         "Risteys etuajo-oikeutetun tien kanssa",
         "Väistä oikealta tulevia",
         "Tielläsi on etuajo-oikeus",
@@ -226,7 +226,7 @@ T = {
         "Viittaus ei vapauta suojatietä sinulle. Varmista, ettei suojatiellä ole ketään eikä kukaan ole astumassa sille, myös muilla kaistoilla.",
     ),
     "FITHE-POS-001": (
-        "Ohitat taajamamerkin ja ajat kylään. Nopeusrajoitusmerkkiä ei tule. Mikä on nopeusrajoituksesi nyt?",
+        "Ohitat tämän merkin ja ajat kylään. Nopeusrajoitusmerkkiä ei tule. Mikä on nopeusrajoituksesi nyt?",
         "50 km/h",
         "40 km/h",
         "60 km/h",
@@ -322,7 +322,7 @@ T = {
         "Moottoritien tai moottoriliikennetien ajoratojen välisillä yhdysteillä ajaminen on kielletty.",
     ),
     "FITHE-POS-013": (
-        "Ajat tunnelimerkillä merkittyyn tunneliin. Mikä on sallittua?",
+        "Ajat paikkaan, joka on merkitty tällä merkillä. Mikä on siellä sallittua?",
         "Pysähtyminen hätätilanteessa",
         "Takaisin kääntyminen, jos eksyt",
         "Peruuttaminen uloskäynnille",

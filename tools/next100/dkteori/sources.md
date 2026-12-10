@@ -104,3 +104,9 @@ test item was copied. Færdselsstyrelsen publishes no question bank.
 - Speed limits (50, 80, 130, trailer 80 / tempo 100, motortrafikvej 80 up to 100), the right-hand
   rule, vigelinje (hajtænder) = ubetinget vigepligt (plan 7.12 point 19), and the parking and
   stopping distances were all checked against the v1.1 plan text.
+
+## Pictures (2026-12-08)
+
+- Every picture was compared with the one in Bekendtgørelse om vejafmærkning, nr. 425 of 13 April 2023 (retsinformation.dk).
+  Numbers are in `tools/practice/signpics/pics.py`.
+- LAN-006 uses 50 km/h, as on sign D 55 in its picture.

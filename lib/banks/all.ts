@@ -520,3 +520,6 @@ import "./nomc";
 import "./nosamfunn";
 import "./nojeger";
 import "./nodrosje";
+import "./cble";
+import "./huhorgasz";
+import "./cpo";

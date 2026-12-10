@@ -17,7 +17,7 @@ const title = "Free Part 107 Practice Test 2026 - FAA Drone Exam";
 const metaDescription =
   "Free FAA Part 107 practice tests: 200 questions on the Remote Pilot ACS, covering regulations, airspace, weather, loading and operations, with explanations.";
 const description =
-  "Free FAA Part 107 practice tests with 200 questions weighted to the Remote Pilot ACS: regulations, airspace and charts, weather, loading and performance, operations. Instant feedback and explanations citing the rule.";
+  "Free FAA Part 107 practice tests with 200 questions on the Remote Pilot ACS: regulations, airspace and charts, weather, loading and performance, operations. Instant feedback and explanations citing the rule.";
 
 export const metadata: Metadata = {
   title,
@@ -51,11 +51,11 @@ const faqs = [
   },
   {
     q: "What topics does the Part 107 test cover?",
-    a: "Regulations (15 to 25 percent), Airspace and Requirements (15 to 25 percent), Weather (11 to 16 percent), Loading and Performance (7 to 11 percent), and Operations (35 to 45 percent), per the FAA Remote Pilot ACS.",
+    a: "Regulations (48 percent), Operations (25 percent), Airspace Classification and Operating Requirements (20 percent), Weather (5 percent), and Loading and Performance (2 percent), per the FAA's UAG Applicant Information Bulletin, which replaced the blueprint in the Remote Pilot ACS on September 29, 2025. The topics themselves did not change.",
   },
   {
     q: "Does the Part 107 test use sectional charts?",
-    a: "Yes. Several questions refer to sectional chart excerpts and figures in the FAA testing supplement. This bank cannot show figures, so its airspace questions test what the symbols, numbers and boundaries mean. Pair it with a sectional chart legend before test day.",
+    a: "Yes. Several questions use sectional chart excerpts, and since October 26, 2026 the FAA has been embedding current sectional chart images in UAG questions themselves; the testing supplement is still available at the test center. This bank cannot show figures, so its airspace questions test what the symbols, numbers and boundaries mean. Pair it with a sectional chart legend before test day.",
   },
   {
     q: "Is the Tigertest Part 107 practice test free?",
@@ -76,7 +76,7 @@ const jsonLd = {
       offers: examOffers("part107"),
       featureList: [
         "200 Part 107 practice questions",
-        "4 practice tests weighted to the FAA ACS",
+        "4 practice tests across all five UAG areas",
         "4 training sets by topic",
         "Explanations that cite the regulation",
         "Auto-save progress",
@@ -95,11 +95,11 @@ const jsonLd = {
 };
 
 const contentAreas = [
-  { name: "Operations", weight: "35 to 45%" },
-  { name: "Regulations", weight: "15 to 25%" },
-  { name: "Airspace & Charts", weight: "15 to 25%" },
-  { name: "Weather", weight: "11 to 16%" },
-  { name: "Loading & Performance", weight: "7 to 11%" },
+  { name: "Regulations", weight: "48%" },
+  { name: "Operations", weight: "25%" },
+  { name: "Airspace & Charts", weight: "20%" },
+  { name: "Weather", weight: "5%" },
+  { name: "Loading & Performance", weight: "2%" },
 ];
 
 export default function Part107LandingPage() {
@@ -120,7 +120,7 @@ export default function Part107LandingPage() {
           <ExamLandingHero
             dashboardHref="/part-107/dashboard"
             shortName="Part 107"
-            subtitle="200 questions weighted to the FAA Remote Pilot ACS. Free to start, no account needed."
+            subtitle="200 questions on the FAA Remote Pilot (UAG) knowledge test topics. Free to start, no account needed."
             shots={{ mobile: "/landing/part107-mobile.png", desktop: "/landing/part107-desktop.png" }}
           />
         </div>
@@ -153,8 +153,7 @@ export default function Part107LandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four 50-question tests weighted like the UAG exam, with the real 70 percent pass line.
-                Operations is more than a third of every test, just like the real thing.
+                Four 50-question tests across all five knowledge areas, with the real 70 percent pass line.
               </p>
             </div>
           </div>
@@ -170,8 +169,10 @@ export default function Part107LandingPage() {
                 Built on the FAA Remote Pilot ACS
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The FAA publishes the five knowledge areas of the UAG test and the share each carries.
-                Every practice test here follows that weighting.
+                The FAA publishes the five knowledge areas of the UAG test and, since September 29, 2025,
+                the share each carries in its UAG Applicant Information Bulletin. Each practice test here
+                has 10 regulations, 10 airspace, 7 weather, 5 loading and 18 operations questions, so
+                regulations, nearly half the real test, deserves extra time in its training set.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -231,7 +232,7 @@ export default function Part107LandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Learn to read a sectional chart</h3>
               <p>
-                The real test shows chart excerpts from the FAA testing supplement. This bank cannot
+                The real test shows sectional chart excerpts, from the testing supplement or embedded in the question. This bank cannot
                 show figures, so it tests what the symbols and numbers mean. Spend an evening with a
                 chart legend and the airspace questions here will feel easy.
               </p>

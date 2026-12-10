@@ -37,7 +37,7 @@ T = {
         "Un conducteur qui débouche d'un chemin de terre ou d'un sentier sur une route pourvue d'une chaussée doit céder le passage à tous les usagers de cette route, même ceux qui viennent de gauche.",
     ),
     "BEDRV-PRI-005": (
-        "Dans une rue latérale à Liège, le signal B1 (un triangle pointe en bas) est placé avant la route principale. La route principale est libre. Devez-vous vous arrêter ?",
+        "Dans une rue latérale à Liège, ce signal est placé avant la route principale. La route principale est libre. Devez-vous vous arrêter ?",
         "Non, seulement si c'est nécessaire",
         "Oui, toujours un arrêt complet",
         "Oui, pendant trois secondes",
@@ -45,7 +45,7 @@ T = {
         "Le signal B1 signifie céder le passage aux usagers de la route où vous vous engagez. Vous ne vous arrêtez que si c'est nécessaire ; l'arrêt complet obligatoire est la règle au STOP (B5).",
     ),
     "BEDRV-PRI-006": (
-        "À un carrefour, vous êtes face au signal B5, l'octogone rouge marqué STOP. Que devez-vous faire ?",
+        "À un carrefour, vous êtes face à ce signal. Que devez-vous faire ?",
         "Ralentir et céder le passage",
         "Vous arrêter, puis céder le passage",
         "Vous arrêter seulement si quelqu'un arrive",
@@ -53,7 +53,7 @@ T = {
         "Le signal B5 vous oblige à vous arrêter complètement, à la ligne d'arrêt s'il y en a une, puis à céder le passage aux usagers de la route où vous vous engagez.",
     ),
     "BEDRV-PRI-007": (
-        "Vous voyez le signal B9, un carré jaune posé sur sa pointe, bordé de blanc. Il vous indique :",
+        "Vous voyez ce signal le long de votre route. Il vous indique :",
         "Que la priorité de droite s'applique",
         "Un cédez-le-passage plus loin",
         "Que votre route est prioritaire",
@@ -69,7 +69,7 @@ T = {
         "Le signal B11 met fin à la route prioritaire. À partir de là, la priorité de droite s'applique de nouveau, sauf si d'autres signaux en décident autrement.",
     ),
     "BEDRV-PRI-009": (
-        "Un triangle bordé de rouge avec une épaisse barre noire verticale croisée par une barre fine signifie :",
+        "Avant un carrefour, vous voyez ce signal. Il signifie :",
         "Priorité au prochain carrefour",
         "Carrefour avec priorité de droite",
         "Céder le passage au prochain carrefour",
@@ -77,7 +77,7 @@ T = {
         "Le signal B15 vous donne la priorité au prochain carrefour seulement. Le signal B17, avec un X noir, annonce que la priorité de droite s'y applique.",
     ),
     "BEDRV-PRI-010": (
-        "Un triangle bordé de rouge avec un X noir signifie :",
+        "À l'approche d'un croisement, vous voyez ce signal. Il signifie :",
         "Passage à niveau à venir",
         "La priorité de droite s'applique",
         "Vous avez la priorité à ce carrefour",
@@ -85,7 +85,7 @@ T = {
         "Le signal B17 annonce un carrefour où la priorité de droite s'applique. Ralentissez et regardez la route à votre droite.",
     ),
     "BEDRV-PRI-011": (
-        "Devant un pont étroit, vous êtes face au signal B19, et une voiture en sens inverse est encore à 200 m. Pouvez-vous vous engager sur le pont ?",
+        "Devant un pont étroit, vous êtes face à ce signal, et une voiture en sens inverse est encore à 200 m. Pouvez-vous vous engager sur le pont ?",
         "Non, attendez qu'elle soit passée",
         "Seulement après un appel de phares",
         "Oui, si vous pouvez le franchir avant",
@@ -93,7 +93,7 @@ T = {
         "Le signal B19 vous oblige à laisser passer d'abord les conducteurs venant en sens inverse. Vous pouvez y aller si la voiture d'en face ne devra ni ralentir ni s'arrêter à cause de vous.",
     ),
     "BEDRV-PRI-012": (
-        "Vous êtes face au signal B21 à un passage étroit. Quel signal voient les conducteurs venant en sens inverse à l'autre bout ?",
+        "Vous êtes face à ce signal à un passage étroit. Quel signal voient les conducteurs venant en sens inverse à l'autre bout ?",
         "B21, le même que le vôtre",
         "Un signal STOP",
         "Un signal d'accès interdit",
@@ -101,7 +101,7 @@ T = {
         "Le signal B21 vous donne la priorité sur les conducteurs venant en sens inverse. Ils sont face au signal B19 et doivent céder le passage.",
     ),
     "BEDRV-PRI-013": (
-        "Vous approchez d'un rond-point signalé par le signal de carrefour giratoire et des signaux cédez-le-passage. Qui passe en premier ?",
+        "Vous approchez d'un rond-point signalé par ces signaux. Qui passe en premier ?",
         "Les usagers sur le rond-point",
         "Les usagers venant de votre droite",
         "Vous, car c'est vous qui entrez",
@@ -189,7 +189,7 @@ T = {
         "Un feu jaune-orange clignotant signifie que vous pouvez passer avec une prudence accrue, mais il ne change pas les règles de priorité. Suivez les signaux de priorité, ou la priorité de droite s'il n'y en a pas.",
     ),
     "BEDRV-PRI-024": (
-        "Vous roulez sur une route avec des signaux B9. Une camionnette attend dans une rue latérale à votre droite. Qui passe en premier ?",
+        "Vous roulez sur une route avec ce signal. Une camionnette attend dans une rue latérale à votre droite. Qui passe en premier ?",
         "Le véhicule à votre droite",
         "Celui qui tourne",
         "Le plus lent",
@@ -229,7 +229,7 @@ T = {
         "La priorité de droite ne s'applique pas à un conducteur qui circule sur un rond-point : la voiture qui entre vous attend.",
     ),
     "BEDRV-SGN-001": (
-        "À la sortie d'une rue à sens unique, le signal C1 (un disque rouge avec une barre blanche) est face à vous. Qui peut s'y engager ?",
+        "À la sortie d'une rue à sens unique, ce signal est face à vous. Qui peut s'y engager ?",
         "Personne, sauf si un panneau le permet",
         "Seulement les voitures, jamais les camions ou bus",
         "Seulement les riverains avec une autorisation",
@@ -237,7 +237,7 @@ T = {
         "Le signal C1 interdit l'accès dans ce sens à tous les conducteurs. Un panneau additionnel peut exempter certains usagers, comme les cyclistes. Un cercle blanc bordé de rouge (C3) ferme la route à toute circulation dans les deux sens.",
     ),
     "BEDRV-SGN-002": (
-        "À l'entrée d'une rue, vous voyez le signal C3 : un disque blanc bordé de rouge, sans symbole. Il signifie :",
+        "À l'entrée d'une rue, vous voyez ce signal. Il signifie :",
         "Accès interdit dans ce sens seulement",
         "Circulation interdite à tous",
         "Stationnement interdit partout",
@@ -245,23 +245,23 @@ T = {
         "Le signal C3 ferme la route à tous les conducteurs dans les deux sens. Des panneaux additionnels peuvent prévoir des exceptions, comme la desserte locale.",
     ),
     "BEDRV-SGN-003": (
-        "Vous passez un signal C43 indiquant 70. Plus loin apparaît un disque blanc avec 70 barré de traits gris. Que vous indique ce second signal ?",
-        "La limite passe à 50",
-        "Le 70 vaut encore pour les camions",
-        "La limite de 70 a pris fin",
+        "Vous passez un signal de limitation à 50. Plus loin, vous voyez ce signal. Que vous indique-t-il ?",
+        "La limite passe à 30",
+        "Le 50 vaut encore pour les camions",
+        "La limite de 50 a pris fin",
         "Des contrôles de vitesse commencent",
         "Le signal C45 met fin à la limitation de vitesse imposée par le C43. À partir de là, la limite générale de cette route s'applique de nouveau.",
     ),
     "BEDRV-SGN-004": (
-        "Un signal rond blanc indiquant 70 en gris, barré de traits noirs, signifie :",
-        "70 km/h par temps de pluie",
-        "Vitesse minimale de 70 km/h",
-        "Début d'une zone 70 km/h",
-        "Fin de la limite de 70 km/h",
+        "Que signifie ce signal rond avec un 50 en gris ?",
+        "50 km/h par temps de pluie",
+        "Vitesse minimale de 50 km/h",
+        "Début d'une zone 50 km/h",
+        "Fin de la limite de 50 km/h",
         "Le signal C45 met fin à la limitation de vitesse imposée par le C43. La limite générale pour ce type de route s'applique de nouveau.",
     ),
     "BEDRV-SGN-005": (
-        "Un signal rond blanc avec des traits noirs en diagonale et sans symbole signifie :",
+        "Ce signal rond sans symbole signifie :",
         "Fin des interdictions locales",
         "Arrêt interdit sur toute la route",
         "Voie sans issue",
@@ -269,7 +269,7 @@ T = {
         "Le signal C46 met fin à toutes les interdictions locales imposées aux véhicules en mouvement, comme les limitations de vitesse et les interdictions de dépasser.",
     ),
     "BEDRV-SGN-006": (
-        "Sur une route à deux bandes, vous suivez un tracteur lent et passez le signal C35 (une voiture rouge à côté d'une voiture noire). Pouvez-vous dépasser le tracteur ?",
+        "Sur une route à deux bandes, vous suivez un tracteur lent et passez ce signal. Pouvez-vous dépasser le tracteur ?",
         "Oui, c'est un véhicule lent",
         "Non, pas avant la fin de l'interdiction",
         "Oui, si la ligne est discontinue",
@@ -277,7 +277,7 @@ T = {
         "Le signal C35 interdit de dépasser par la gauche tout véhicule de plus de deux roues, jusqu'au prochain carrefour ou au signal de fin C37. Un tracteur a quatre roues ; un vélo ou une moto pourraient encore être dépassés.",
     ),
     "BEDRV-SGN-007": (
-        "Sous le signal d'interdiction de dépasser avec deux voitures, quel véhicule pouvez-vous encore dépasser ?",
+        "Après ce signal, quel véhicule pouvez-vous encore dépasser ?",
         "Une camionnette",
         "Un tracteur",
         "Une moto",
@@ -285,7 +285,7 @@ T = {
         "Le signal C35 interdit de dépasser les véhicules de plus de deux roues et les véhicules attelés. Les deux-roues comme les vélos, les cyclomoteurs et les motos peuvent encore être dépassés avec prudence.",
     ),
     "BEDRV-SGN-008": (
-        "Le signal C33 montre une flèche en U barrée d'un trait rouge. Jusqu'au prochain carrefour, il signifie :",
+        "Jusqu'au prochain carrefour, ce signal signifie :",
         "Interdiction de tourner à gauche",
         "Rond-point à venir",
         "Voie sans issue",
@@ -293,7 +293,7 @@ T = {
         "Le signal C33 interdit de faire demi-tour depuis le signal jusqu'au prochain carrefour inclus.",
     ),
     "BEDRV-SGN-009": (
-        "Le signal C31a (une flèche à gauche barrée de rouge, dans un cercle rouge) est placé avant un carrefour. Où l'interdiction s'applique-t-elle ?",
+        "Ce signal est placé avant un carrefour. Où l'interdiction s'applique-t-elle ?",
         "Au prochain carrefour",
         "Sur le kilomètre suivant",
         "Jusqu'à la prochaine localité",
@@ -301,15 +301,15 @@ T = {
         "Le signal C31a interdit de tourner dans le sens de la flèche au carrefour devant lequel il est placé. Une obligation de tourner serait un cercle bleu.",
     ),
     "BEDRV-SGN-010": (
-        "Un signal rond bordé de rouge montre seulement l'inscription 3,5 t, sans dessin de véhicule. Il signifie :",
+        "Ce signal, sans dessin de véhicule, signifie :",
         "Camions uniquement au-delà",
         "Interdit au-delà de cette masse",
-        "Masse minimale de 3,5 tonnes",
-        "Charge maximale par essieu de 3,5 t",
+        "Masse minimale de 5,5 tonnes",
+        "Charge maximale par essieu de 5,5 t",
         "Le signal C21 interdit les véhicules dont la masse en charge dépasse le chiffre indiqué. Le signal C23, avec un camion dessiné, interdit plutôt les véhicules de marchandises (au-delà d'une masse indiquée sur un panneau additionnel).",
     ),
     "BEDRV-SGN-011": (
-        "Un signal rond bordé de rouge montre une hauteur entre deux triangles. Il signifie :",
+        "Avant un viaduc, vous voyez ce signal. Il signifie :",
         "Pont bas à 3,5 km",
         "Hauteur minimale autorisée",
         "Interdit au-delà de cette hauteur",
@@ -325,7 +325,7 @@ T = {
         "Le signal D1 vous oblige à suivre la flèche. Une flèche barrée dans un cercle rouge interdit de tourner, et un triangle annonce un virage.",
     ),
     "BEDRV-SGN-013": (
-        "Le signal D5 (trois flèches blanches sur un disque bleu) annonce un rond-point. Dans quel sens en faites-vous le tour ?",
+        "Ce signal annonce un rond-point. Dans quel sens en faites-vous le tour ?",
         "Dans le sens inverse des aiguilles d'une montre",
         "Dans le sens des aiguilles d'une montre",
         "Dans un sens ou dans l'autre",
@@ -333,7 +333,7 @@ T = {
         "En Belgique, on roule à droite : la circulation tourne donc dans le sens inverse des aiguilles d'une montre. Avec des cédez-le-passage à l'entrée, le D5 vous indique de laisser passer d'abord les usagers sur l'anneau.",
     ),
     "BEDRV-SGN-014": (
-        "Le long de la chaussée, le signal D7 montre un vélo blanc sur un disque bleu. Il signifie :",
+        "Ce signal est placé le long de la chaussée. Il signifie :",
         "Passage de cyclistes",
         "Piste cyclable obligatoire",
         "Vélos interdits",
@@ -341,7 +341,7 @@ T = {
         "Le signal D7 marque une piste cyclable que les cyclistes doivent emprunter. L'annonce de cyclistes qui traversent est le triangle A25.",
     ),
     "BEDRV-SGN-015": (
-        "Un signal rond bleu montre un piéton au-dessus d'un vélo. Il signifie :",
+        "Au début d'un chemin, vous voyez ce signal bleu. Il signifie :",
         "Début d'une zone piétonne",
         "Passage pour promeneurs",
         "Chemin pour piétons et cyclistes",
@@ -349,7 +349,7 @@ T = {
         "Les signaux D9 et D10 marquent une partie de la voie publique réservée aux piétons et aux cyclistes (le D9 admet aussi les cyclomoteurs classe A). En Wallonie, la vitesse y est limitée à 30 km/h.",
     ),
     "BEDRV-SGN-016": (
-        "Un rectangle blanc avec le nom d'une localité en noir signifie :",
+        "Vous passez ce signal avec le nom d'une localité. Il signifie :",
         "Point d'information touristique",
         "Direction d'une localité",
         "Centre-ville en zone 30",
@@ -357,7 +357,7 @@ T = {
         "Le signal F1 marque le début d'une agglomération, où la limite de vitesse en agglomération s'applique. Le même nom barré de rouge (F3) en marque la fin.",
     ),
     "BEDRV-SGN-017": (
-        "Le panneau du nom de la localité barré d'une barre rouge en diagonale signifie :",
+        "En quittant un village, vous passez ce signal. Il signifie :",
         "Fin de l'agglomération",
         "Localité fermée à la circulation",
         "Fin du centre-ville",
@@ -365,7 +365,7 @@ T = {
         "Le signal F3 met fin à l'agglomération. La limite des routes hors agglomération de cette région s'applique alors.",
     ),
     "BEDRV-SGN-018": (
-        "Un signal portant 30 et le mot ZONE signifie :",
+        "Vous tournez dans une rue et voyez ce signal. Il signifie :",
         "Travaux sur 30 m",
         "Début d'une zone 30 km/h",
         "Stationnement de 30 minutes",
@@ -373,7 +373,7 @@ T = {
         "Le signal F4a commence une zone où 30 km/h s'applique dans toutes les rues, jusqu'au signal de fin de zone F4b.",
     ),
     "BEDRV-SGN-019": (
-        "Vous entrez dans une rue signalée par le F12a (des maisons, un enfant qui joue et une voiture). Où pouvez-vous y stationner ?",
+        "Vous entrez dans une rue signalée par ce panneau. Où pouvez-vous y stationner ?",
         "Partout à droite",
         "Partout hors du trottoir",
         "Seulement aux emplacements marqués P",
@@ -381,7 +381,7 @@ T = {
         "Le signal F12a commence une zone résidentielle ou de rencontre (20 km/h, piétons sur toute la largeur, jeux permis). Le stationnement y est interdit sauf aux emplacements marqués d'un P ou là où un signal le permet. La zone se termine au signal F12b.",
     ),
     "BEDRV-SGN-020": (
-        "Le signal F45b montre le symbole de voie sans issue avec un petit piéton et un vélo au bout fermé. Qui peut passer ?",
+        "Ce signal est placé au début d'une rue. Qui peut passer ?",
         "Seulement les riverains",
         "Seulement les bus et les taxis",
         "Personne",
@@ -389,7 +389,7 @@ T = {
         "Le signal F45 marque une voie sans issue pour les véhicules. La version F45b précise que les piétons et les cyclistes peuvent encore passer au bout.",
     ),
     "BEDRV-SGN-021": (
-        "Vous entrez dans une rue dont l'entrée porte le signal rectangulaire bleu F19 avec une flèche blanche vers le haut. Que pouvez-vous y faire ?",
+        "Vous entrez dans une rue dont l'entrée porte ce signal. Que pouvez-vous y faire ?",
         "Stationner des deux côtés",
         "Stationner à droite seulement",
         "Circuler dans les deux sens",
@@ -397,7 +397,7 @@ T = {
         "Le signal rectangulaire bleu F19 marque une voie publique à sens unique. Sur une chaussée à sens unique, vous pouvez vous arrêter ou stationner d'un côté ou de l'autre ; un demi-tour vous ferait rouler en sens interdit.",
     ),
     "BEDRV-SGN-022": (
-        "Le signal F5 marque le début d'une autoroute. Quelle est la vitesse minimale sur une autoroute belge en circulation normale ?",
+        "Vous passez ce signal. Quelle y est la vitesse minimale en circulation normale ?",
         "60 km/h",
         "70 km/h",
         "80 km/h",
@@ -405,7 +405,7 @@ T = {
         "Les autoroutes belges ont une vitesse minimale de 70 km/h : les cyclomoteurs, les cyclistes et les véhicules lents ne peuvent donc pas les emprunter. Le maximum est de 120 km/h, sauf signalisation contraire.",
     ),
     "BEDRV-SGN-023": (
-        "Un signal bleu qui montre seulement une voiture blanche signifie :",
+        "Vous vous engagez sur une route portant ce signal. Il signifie :",
         "Parking à venir",
         "Bande pour le covoiturage",
         "Route pour automobiles",
@@ -413,7 +413,7 @@ T = {
         "Le signal F9 marque une route pour automobiles. Comme sur les autoroutes, il y est interdit de faire demi-tour, de faire marche arrière et de s'arrêter en dehors des aires de stationnement.",
     ),
     "BEDRV-SGN-024": (
-        "Le signal C19 (un piéton dans un cercle bordé de rouge) est placé à l'entrée d'un tunnel routier. Qui interdit-il ?",
+        "Ce signal est placé à l'entrée d'un tunnel routier. Qui interdit-il ?",
         "Les cyclistes",
         "Les candidats au permis",
         "Les cavaliers",

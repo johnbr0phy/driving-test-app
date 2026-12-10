@@ -17,7 +17,7 @@ Keep this file short (under about 40 KB). Add a rule here only if it applies acr
 | `premium.md` | Premium gating (v1 locks, v2 Premium list, mocks), local prices, guest checkout, Common Mistakes |
 | `classes-quizzes-mcp.md` | Instructor classes, quizzes, the MCP server and its study tools |
 | `admin.md` | `/admin` tabs, caching, funnel, conversion, enrollments, internal-account and bot filtering |
-| `question-quality.md` | CI bank checks, reports, pick statistics, flags, freshness, source watch, Claude audit, search gaps, build tests, exam upkeep, watchdog, owner digest |
+| `question-quality.md` | CI bank checks, reports, pick statistics, flags, freshness, source watch, Claude audit, search gaps, build tests, exam upkeep, exam change scan (`/scan-changes`), watchdog, owner digest |
 | `seo.md` | Landings, topic/state/most-missed/teacher pages, JSON-LD, sitemaps, IndexNow, GEO, try-one-now, the weekly SEO/GEO audit (`npm run seo:audit`) |
 | `ui.md` | Site header, focus bar, footer, logo, themes, Stageshow demos, interface vs test language, dark mode |
 | `privacy.md` | Consent, GA and Vercel Analytics rules, children's tests, account deletion |
@@ -101,6 +101,7 @@ One shape for every exam: `/<exam>/dashboard`, `/<exam>/practice/<n>`, `/<exam>/
 
 **Git and PRs**
 - Self-merging bots (source triage, question audit, exam upkeep, alias-only search gaps) merge only after their checks pass; new tests always wait for John.
+- Extra worktrees, build checkouts and scratch folders go under `~/tt-work/<name>` (create it if missing), never straight in the home folder and never in /tmp. John keeps `~/tt-work` out of Spotlight so build churn does not burn CPU. Small throwaway review files may still use `/tmp/fastbuild`.
 - Do not include any model identifier in commits, PRs, code comments or pushed files.
 - **This repo is public.** Never commit or push business data, on any branch: revenue, conversion, signups, user counts, analytics exports, admin reports, Firestore dumps, or anything with emails, uids or IPs. Never suggest GitHub (or a gist) as the way to move such files between sessions; have John paste or attach them in chat instead.
 
@@ -145,4 +146,5 @@ EMAIL_POSTAL_ADDRESS            # Postal address in marketing email footers (CAN
 MCP_OAUTH_ISSUER_URL            # Public site URL: MCP JWT issuer and base of tool links
 RESEND_WEBHOOK_SECRET           # Signing secret of the Resend webhook (/api/webhooks/resend)
 GITHUB_TOKEN                    # Optional: lifts GitHub rate limits for the Monday owner digest
+VERCEL_BILLING_TOKEN            # Optional: Vercel team token for the /admin Costs tab (Vercel charges show "not set up" without it)
 ```

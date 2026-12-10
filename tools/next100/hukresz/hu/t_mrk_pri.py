@@ -2,17 +2,17 @@
 # id: (question, optionA, optionB, optionC, optionD, explanation). Option order and key as in English.
 T = {
     "HUKRZ-MRK-001": (
-        "Az út közepén húzódó szaggatott fehér vonal (terelővonal) azt jelenti, hogy:",
+        "Ez az út közepén húzódó vonal azt jelenti, hogy:",
         "Átlépheti, de nem haladhat rajta", "Gépkocsival soha nem lépheti át", "Előzéshez végighaladhat rajta", "Legalább 1 m-re kell maradnia tőle",
         "A szaggatott vonal az ellentétes irányú forgalmat vagy a forgalmi sávokat választja el, és a szabályok szerint átléphető, de nem szabad rajta tartósan haladni.",
     ),
     "HUKRZ-MRK-002": (
-        "Az út közepén húzódó folyamatos fehér vonal (záróvonal) azt jelenti, hogy:",
+        "Ha ilyen vonal húzódik az út közepén, az azt jelenti, hogy:",
         "Előzéshez átlépheti", "Nem lépheti át, és nem érintheti", "Nappal átlépheti", "Érintheti, de nem lépheti át",
         "A záróvonalat sem átlépni, sem érinteni nem szabad. Általában ott festik fel, ahol az előzés veszélyes lenne.",
     ),
     "HUKRZ-MRK-003": (
-        "Az út közepén az Ön oldalán szaggatott, a másik oldalon folyamatos vonal húzódik. Átlépheti:",
+        "Az út közepe így van felfestve. Átlépheti:",
         "Csak ha Ön a folyamatos vonal felőli oldalon van", "Bármelyik oldalról, óvatosan", "Csak a szaggatott vonal felőli oldalról", "Soha, egyik irányban sem",
         "Ahol szaggatott vonal közvetlenül folyamatos vonal mellett húzódik, a folyamatos vonal a szaggatott vonal felőli oldalról előzés vagy bekanyarodás céljából átléphető, ha a szabályok megengedik.",
     ),
@@ -27,12 +27,12 @@ T = {
         "A menetirány-kijelölő nyilak azt mutatják, milyen irányba szabad az adott sávból haladni. Ha rossz sávban van, kövesse a sáv nyilát, és keressen más útvonalat.",
     ),
     "HUKRZ-MRK-006": (
-        "Az Ön sávjában rövid, ívelt nyíl van felfestve, amely ferdén a szomszédos sáv felé mutat. Mire utasít?",
+        "Az Ön sávjában ez a nyíl van felfestve. Mire utasít?",
         "Előzze meg az Ön előtt haladó autót", "Hagyja el ezt a sávot a jelzett irányba", "Kanyarodjon le a legközelebbi kereszteződésnél", "Használja előttünk a leállósávot",
         "A terelőnyíl azt jelenti, hogy a sáv megszűnik vagy el kell hagyni: a sávváltás szabályai szerint húzódjon át a jelzett irányba.",
     ),
     "HUKRZ-MRK-007": (
-        "A szaggatott megállás helyét jelző vonal előtt az úttestre festett fehér háromszög arra figyelmeztet, hogy:",
+        "Ez az úttestre festett háromszög arra figyelmeztet, hogy:",
         "Fekvőrendőr következik", "Gyalogos-átkelőhely következik", "Előttünk elsőbbségadás kötelező", "Itt szabad várakozni",
         "A vonal előtti festett háromszög megismétli a táblából adódó elsőbbségadási kötelezettséget. Ha elsőbbséget kell adnia, a vonalnál álljon meg.",
     ),
@@ -52,7 +52,7 @@ T = {
         "A sárga fény a jelzés váltását jelzi: a megállás helyét jelző vonalnál álljon meg. Csak ha már túl közel van ahhoz, hogy biztonságosan megálljon, hagyja el gyorsan a kereszteződést.",
     ),
     "HUKRZ-MRK-011": (
-        "A piros és a sárga fény együtt világít. Jelentése:",
+        "A jelzőlámpa ezt mutatja. Jelentése:",
         "Induljon, ha az út szabad", "Haladjon lassan, fokozott óvatossággal", "Még ne induljon el; zöld következik", "A lámpa meghibásodott",
         "A piros és a sárga együtt még tiltja az indulást. Csak arra figyelmeztet, hogy hamarosan zöld lesz.",
     ),
@@ -212,7 +212,7 @@ T = {
         "A KRESZ nem írja elő az irányjelzést a körforgalomba való behajtáskor, de a kihajtást időben jelezni kell.",
     ),
     "HUKRZ-PRI-021": (
-        "A körforgalom bejáratánál „Elsőbbségadás kötelező” tábla áll. Kinek kell elsőbbséget adnia?",
+        "A körforgalom bejáratánál ez a tábla áll. Kinek kell elsőbbséget adnia?",
         "A körforgalomban már haladó járműveknek", "A jobb oldaláról behajtó járműveknek", "Csak az autóbuszoknak és tehergépkocsiknak", "Senkinek, ha Ön gyorsabb",
         "A magyar körforgalmak bejáratainál általában „Elsőbbségadás kötelező” tábla áll, így a körben haladóknak van elsőbbségük a behajtókkal szemben. Tábla nélkül az általános elsőbbségi szabályok érvényesülnének.",
     ),

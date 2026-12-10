@@ -7,6 +7,21 @@ question or leaked material was used or reworded.
 
 ## Exam outline (skills measured)
 
+- Study guide for Exam AZ-104 (recheck)
+  https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104
+  fetched 2026-12-09 (page updated 2026-11-30). Now "Skills measured as of April 17, 2026";
+  the change log marks minor changes to Configure Azure Files and Azure Blob Storage (adds
+  "Configure soft delete for blobs and containers"), Create and configure virtual machines
+  ("Configure encryption at host for Azure virtual machines" in place of Azure Disk
+  Encryption), Provision and manage containers, Configure and manage virtual networks and
+  Monitor resources in Azure; the five domain weights are unchanged. AZ104-T1-047 (Azure Disk
+  Encryption key vault location) was replaced by an encryption at host item.
+- Server-side encryption of Azure managed disks (encryption at host section)
+  https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption
+  fetched 2026-12-09 (updated 2026-11-20). Encryption at host encrypts temp disks and disk
+  caches on the VM host, does not use the VM's CPU; existing VMs must be deallocated and
+  reallocated to be encrypted; cannot be enabled on VMs that ever had Azure Disk Encryption.
+
 - Study guide for Exam AZ-104: Microsoft Azure Administrator
   https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104
   fetched 2026-11-22 (page updated 2026-11-05). "Skills measured as of October 26, 2023" is

@@ -5,6 +5,14 @@ FortiOS 7.6 behavior. No exam dump, Fortinet course quiz or commercial practice 
 Checked 2026-11-07.
 
 ## Official (watch first)
+- Fortinet Training Institute, "FortiOS Administrator Exam" (recheck),
+  https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam
+  (fetched 2026-12-09): "Fortinet NSE 4 - FortiOS 8.0 Administrator" is now Available (100
+  minutes, 50-60 questions, English, FortiOS 8.0.0, pass/fail through Pearson; deployment and
+  system configuration 25-35%, the other four weights as 7.6; new sub-topics include FortiAI and
+  GenAI on CLI integration, DLP for GenAI chatbots, FortiData labels, OCR on DLP, ZTNA identity
+  and tagging, TLS 1.3 VPN key negotiation and quantum safe for IPsec). The 7.6 exam reads
+  "Available until February 28, 2027", so the bank stays on 7.6; facts and landing name both.
 - Fortinet Training Institute, "FortiOS Administrator Exam",
   https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam
   (fetched 2026-11-07): "Fortinet NSE 4 - FortiOS 7.6 Administrator", status Available, 100

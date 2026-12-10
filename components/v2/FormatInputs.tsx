@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useLayoutEffect, useRef } from "react";
-import { Check, X } from "lucide-react";
+import { Check, ChevronDown, X } from "lucide-react";
 import { AnswerValue, QuestionV2 } from "@/lib/v2/types";
 import { bowtieStarts } from "@/lib/v2/grading";
 import { RichText, Slot } from "./RichText";
@@ -249,27 +249,37 @@ export function slotRenderer({ question, answer, onAnswer, reveal, disabled }: I
       const ok = cur[b] === key[b];
       const cls = reveal ? (ok ? "border-green-500 bg-green-50 dark:bg-green-950" : "border-red-400 dark:border-red-600 bg-red-50 dark:bg-red-950") : cur[b] >= 0 ? "border-brand bg-brand-light" : "border-gray-400 dark:border-gray-600 bg-white dark:bg-gray-900";
       return (
-        <span className="inline-block align-baseline">
-          <select
-            aria-label={t.blank(slot.n)}
-            disabled={disabled || reveal}
-            value={cur[b]}
-            onChange={(e) => {
-              const next = [...cur];
-              next[b] = Number(e.target.value);
-              onAnswer(next);
-            }}
-            className={`mx-0.5 max-w-[16rem] rounded-lg border-2 px-2 py-1 text-[15px] font-semibold text-gray-900 dark:text-gray-50 md:text-base ${cls}`}
-          >
-            <option value={-1} disabled>
-              {t.selectPlaceholder}
-            </option>
-            {choices.map((c, i) => (
-              <option key={i} value={i}>
+        <span className="align-baseline">
+          {/* A native select cannot wrap, so it lies unseen over a box that does. Every
+              choice is laid out in the box, so it fits the longest and never resizes. */}
+          <span className={`relative mx-0.5 inline-grid max-w-full rounded-lg border-2 py-1 pl-3 pr-9 text-left align-baseline text-[15px] font-semibold leading-snug text-gray-900 dark:text-gray-50 md:text-base has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-blue-700 dark:has-[:focus-visible]:outline-blue-300 ${cls}`}>
+            {[t.selectPlaceholder, ...choices].map((c, i) => (
+              <span key={i} aria-hidden="true" className={`col-start-1 row-start-1 min-w-0 self-center break-words ${i === cur[b] + 1 ? "" : "invisible"}`}>
                 {c}
-              </option>
+              </span>
             ))}
-          </select>
+            <ChevronDown aria-hidden="true" className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-500 dark:text-gray-400" />
+            <select
+              aria-label={t.blank(slot.n)}
+              disabled={disabled || reveal}
+              value={cur[b]}
+              onChange={(e) => {
+                const next = [...cur];
+                next[b] = Number(e.target.value);
+                onAnswer(next);
+              }}
+              className="absolute inset-0 h-full w-full cursor-pointer bg-white text-base text-gray-900 opacity-0 disabled:cursor-default dark:bg-gray-900 dark:text-gray-50"
+            >
+              <option value={-1} disabled>
+                {t.selectPlaceholder}
+              </option>
+              {choices.map((c, i) => (
+                <option key={i} value={i}>
+                  {c}
+                </option>
+              ))}
+            </select>
+          </span>
           {reveal && !ok && <span className="ml-1 text-sm font-semibold text-green-700 dark:text-green-300">({choices[key[b]]})</span>}
         </span>
       );

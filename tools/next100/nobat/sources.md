@@ -53,5 +53,5 @@ PDFs (1, 2, 7, 8, 13, 16, 18, 20) were read as extracted text. Web pages and Lov
 - The number of characters in the hull code: sources write it as CIN, HIN or WIN, so no fact uses it.
 - Cooling time for burns: official advice differs, so no fact.
 - Lights and shapes for fishing, anchored and grounded vessels, and the signals in rules 34 c to e and 35 b to h: outside the rules the syllabus lists.
-- Chart exercises on the four exam charts (Tjøme, Flåvær, Nærøysundet, Tjeldsundet) and picture questions are not modelled. Calculations of speed, distance, depth and variation are.
+- Chart exercises on the four exam charts (Tjøme, Flåvær, Nærøysundet, Tjeldsundet) are not modelled. Calculations of speed, distance, depth and variation are.
 - Computed from a source, not quoted: adding easterly variation to a magnetic course (from the definition in INT 1), metres per second from knots and distance in six minutes (from 1 nautical mile = 1852 m).

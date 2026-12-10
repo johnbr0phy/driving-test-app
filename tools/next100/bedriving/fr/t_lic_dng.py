@@ -182,7 +182,7 @@ T = {
         "La règle du Code de la route pour la Flandre et Bruxelles place les signaux de danger à environ 150 m avant le danger. Si la distance est différente, un panneau additionnel sous le signal l'indique.",
     ),
     "BEDRV-DNG-003": (
-        "Près de Bastogne, vous passez un triangle de danger montrant une route qui tourne à gauche. Qu'est-ce qui vous attend ?",
+        "Près de Bastogne, vous passez ce signal. Qu'est-ce qui vous attend ?",
         "Obligation de tourner à gauche",
         "Interdiction de tourner à gauche",
         "Virage dangereux à gauche",
@@ -190,7 +190,7 @@ T = {
         "Le signal A1a annonce un virage dangereux à gauche. Une interdiction ou une obligation serait un cercle rouge ou bleu.",
     ),
     "BEDRV-DNG-004": (
-        "Le signal A1d montre une route qui tourne à droite puis à gauche. Qu'annonce-t-il ?",
+        "Qu'annonce ce signal de danger ?",
         "Double virage, le premier à gauche",
         "Route sinueuse sur 5 km",
         "Déport de la bande vers la droite",
@@ -198,7 +198,7 @@ T = {
         "Le signal A1d annonce deux virages ou plus, le premier vers la droite. Le symbole est dessiné comme vous allez rencontrer la route.",
     ),
     "BEDRV-DNG-005": (
-        "Un triangle de danger montre une pente descendante avec un pourcentage. Il signifie :",
+        "Sur une route vallonnée, vous voyez ce signal. Il signifie :",
         "Descente dangereuse",
         "Forte montée à venir",
         "Quai ou berge",
@@ -206,7 +206,7 @@ T = {
         "Le signal A3 annonce une forte descente. Rétrogradez à temps pour que le moteur retienne la voiture et que les freins ne surchauffent pas.",
     ),
     "BEDRV-DNG-006": (
-        "Un triangle de danger montre une voiture qui tombe à l'eau au bout d'un quai. Il signifie :",
+        "Près d'un port, vous voyez ce signal. Il signifie :",
         "Bac à venir",
         "Débouché sur un quai ou une berge",
         "Route inondée à venir",
@@ -214,7 +214,7 @@ T = {
         "Le signal A11 annonce que la route débouche sur un quai ou une berge. Un pont mobile a son propre signal, A9.",
     ),
     "BEDRV-DNG-007": (
-        "Un triangle de danger montre un tablier de pont qui s'ouvre. Il signifie :",
+        "Le long d'un canal, vous voyez ce signal. Il signifie :",
         "Pont avec limite de masse",
         "Pont bas à venir",
         "Pont mobile",
@@ -222,7 +222,7 @@ T = {
         "Le signal A9 annonce un pont mobile. Faites attention aux feux ou aux barrières qui ferment la route quand le pont s'ouvre pour les bateaux.",
     ),
     "BEDRV-DNG-008": (
-        "Un triangle de danger montre une ou deux bosses sur la chaussée. Il signifie :",
+        "Dans une rue de village, vous voyez ce signal. Il signifie :",
         "Chaussée déformée",
         "Projection de gravillons",
         "Travaux à venir",
@@ -230,7 +230,7 @@ T = {
         "Le signal A14 annonce des dispositifs surélevés (ralentisseurs ou plateaux), que vous devez franchir à 30 km/h au maximum. Le signal A13 concerne un creux ou une bosse de la chaussée elle-même.",
     ),
     "BEDRV-DNG-009": (
-        "Sur un plateau annoncé par le signal des dispositifs surélevés, quelle est la vitesse maximale ?",
+        "Sur un plateau annoncé par ce signal, quelle est la vitesse maximale ?",
         "30 km/h",
         "20 km/h",
         "40 km/h",
@@ -238,7 +238,7 @@ T = {
         "Les dispositifs surélevés annoncés par le signal A14 doivent être franchis à 30 km/h au maximum. Il est aussi interdit d'y dépasser.",
     ),
     "BEDRV-DNG-010": (
-        "Sur une route de campagne mouillée, vous voyez le signal A15, une voiture qui laisse des traces en zigzag. Il annonce :",
+        "Sur une route de campagne mouillée, vous voyez ce signal. Il annonce :",
         "Des travaux à venir",
         "Une chaussée glissante",
         "Une interdiction de dépasser",
@@ -246,7 +246,7 @@ T = {
         "Le signal A15 annonce une chaussée glissante. Un panneau additionnel avec un flocon peut préciser que la cause est le verglas ou la neige.",
     ),
     "BEDRV-DNG-011": (
-        "Après des travaux de revêtement, le signal A17 montre de petites pierres projetées par un pneu. Il annonce :",
+        "Après des travaux de revêtement, vous voyez ce signal. Il annonce :",
         "Une chute de pierres",
         "Une route non revêtue",
         "Une projection de gravillons",
@@ -254,7 +254,7 @@ T = {
         "Le signal A17 annonce des gravillons projetés par les pneus. Ralentissez et augmentez la distance. La chute de pierres est le signal A19, avec des pierres qui tombent d'un talus.",
     ),
     "BEDRV-DNG-012": (
-        "Le signal A21 montre un piéton qui marche sur des bandes. Il annonce :",
+        "En ville, vous voyez ce signal. Il annonce :",
         "Le début d'une zone piétonne",
         "Une interdiction aux piétons",
         "Un trottoir à gauche seulement",
@@ -262,7 +262,7 @@ T = {
         "Le signal A21 annonce un passage pour piétons. Le signal carré bleu F49 marque le passage lui-même.",
     ),
     "BEDRV-DNG-013": (
-        "Près d'un parc à Namur, le signal A23 avec deux enfants qui courent est placé avant un virage. À quoi devez-vous vous attendre ensuite ?",
+        "Près d'un parc à Namur, ce signal est placé avant un virage. À quoi devez-vous vous attendre ensuite ?",
         "Des enfants qui peuvent surgir",
         "Un terminus de bus scolaire",
         "Une route fermée aux voitures",
@@ -270,7 +270,7 @@ T = {
         "Le signal A23 signale un endroit très fréquenté par des enfants, par exemple près d'une école ou d'un parc. Ralentissez et soyez prêt à vous arrêter.",
     ),
     "BEDRV-DNG-014": (
-        "Le signal A25, un triangle de danger avec un cycliste, est placé avant un carrefour à Louvain. Il annonce :",
+        "Ce signal est placé avant un carrefour à Louvain. Il annonce :",
         "Une piste cyclable obligatoire",
         "Des cyclistes qui traversent",
         "Un accès réservé aux cyclistes",
@@ -278,7 +278,7 @@ T = {
         "Le signal A25 annonce un passage pour cyclistes et cyclomotoristes, ou un endroit où ils quittent une piste cyclable. Une piste cyclable obligatoire est le cercle bleu D7.",
     ),
     "BEDRV-DNG-015": (
-        "En traversant une forêt des Ardennes, vous voyez un triangle de danger avec un cerf qui bondit. Il annonce :",
+        "En traversant une forêt des Ardennes, vous voyez ce signal. Il annonce :",
         "Zone de chasse, accès interdit",
         "Une réserve naturelle à venir",
         "Le passage possible de gros gibier",
@@ -286,7 +286,7 @@ T = {
         "Le signal A27 annonce que des cerfs ou des sangliers peuvent traverser. Le passage de bétail est un autre signal, A29, avec une vache.",
     ),
     "BEDRV-DNG-016": (
-        "Avant un haut pont, le signal A37 montre une manche à air qui souffle de côté. Il annonce :",
+        "Avant un haut pont, vous voyez ce signal. Il annonce :",
         "Un aéroport à venir",
         "Des avions volant à basse altitude",
         "Un pont fermé par tempête",
@@ -294,7 +294,7 @@ T = {
         "Le signal A37 annonce un fort vent latéral, souvent sur les ponts et les routes dégagées. Tenez fermement le volant. Les avions volant à basse altitude sont le signal A35.",
     ),
     "BEDRV-DNG-017": (
-        "En quittant un tronçon à sens unique, vous rencontrez le signal A39 avec deux flèches opposées. Il annonce :",
+        "En quittant un tronçon à sens unique, vous rencontrez ce signal. Il annonce :",
         "Une circulation dans les deux sens",
         "Une route à sens unique",
         "Une interdiction de faire demi-tour",
@@ -302,7 +302,7 @@ T = {
         "Le signal A39 vous indique qu'après un tronçon à sens unique, la circulation se fait de nouveau dans les deux sens.",
     ),
     "BEDRV-DNG-018": (
-        "Près de Malines, le signal A41 annonce une voie ferrée. Son symbole est une clôture avec une barrière. Que trouverez-vous au passage à niveau ?",
+        "Près de Malines, ce signal annonce une voie ferrée. Que trouverez-vous au passage à niveau ?",
         "Aucune barrière",
         "Des barrières sur la route",
         "Une barrière de parking privé",
@@ -310,7 +310,7 @@ T = {
         "Le signal A41 annonce un passage à niveau muni de barrières. Un passage à niveau sans barrières est le signal A43, avec une locomotive à vapeur.",
     ),
     "BEDRV-DNG-019": (
-        "À un passage à niveau sans barrières, vous voyez une seule croix blanche bordée de rouge (croix de Saint-André). Elle signifie :",
+        "À un passage à niveau sans barrières, vous voyez cette croix. Elle signifie :",
         "Deux voies ferrées ou plus",
         "Des rails de tram sur la chaussée",
         "Une seule voie ferrée",
@@ -318,7 +318,7 @@ T = {
         "Le signal A45 (une croix) marque un passage à une seule voie ; le signal A47 (une double croix) marque deux voies ou plus. Sur un passage à plusieurs voies, un train peut en cacher un autre.",
     ),
     "BEDRV-DNG-020": (
-        "Un triangle de danger montre une rangée de voitures, l'une derrière l'autre. Il signifie :",
+        "Sur le ring de Bruxelles, vous voyez ce signal. Il signifie :",
         "Un parking à venir",
         "Un convoi de véhicules lents",
         "Une bande réservée aux voitures",

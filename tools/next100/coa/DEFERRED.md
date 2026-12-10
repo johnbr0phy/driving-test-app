@@ -1,5 +1,5 @@
-# Deferred 2026-12-07
+# Deferred 2026-12-10
 
-Reason: the fact gate failed in round 2. The ETH segment has 4 facts and needs at least 5 for a pool of 8. Fact F262 still fails: an untrained adult would say a certificate cannot permit a task that state law forbids, and the sentence gives its own reason. It also partly restates F139 (assistants carry out delegated tasks under an ophthalmologist), which test 3 bars.
+Not built in this run. The fact gate was still short after a top-up: segment HIS has 11 facts and needs at least 12 for a pool of 20. Facts F280, F281 and F283 failed review: F280 gives its own reason away, F281 is a list where every item is a sensible inclusion and partly repeats F003, and F283 rests on a single training module rather than a standard text.
 
-Next run, first: replace or rewrite F262 with an ETH fact that is not common sense and does not restate F139, then add at least one more ETH fact so the segment has 5 or more. Re-run the fact gate before writing any questions.
+Next run, first: add at least two well-sourced facts to segment HIS (history taking), confirmed in a standard ophthalmic assistant text, and replace F280, F281 and F283. Then re-run the fact gate before writing any questions.

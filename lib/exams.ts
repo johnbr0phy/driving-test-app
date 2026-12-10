@@ -42,7 +42,7 @@ import nltheorieNl from "./examTranslations/nltheorie.nl.json";
 import bedrivingFr from "./examTranslations/bedriving.fr.json";
 import plcpcPl from "./examTranslations/plcpc.pl.json";
 
-export type ExamId = "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
+export type ExamId = "cpo" | "huhorgasz" | "cble" | "nodrosje" | "nojeger" | "nosamfunn" | "nomc" | "nobat" | "sgsecurity" | "flpersonal" | "nycfood" | "fdnys12" | "hazwoper" | "ncccorigger" | "isaarborist" | "ihsile" | "sgbcp" | "nabnha" | "nbefuneral" | "arrtmammo" | "ncle" | "abo" | "carssteam" | "accama" | "uk2391" | "faaamp" | "ukaat3" | "fnp" | "ai200" | "ffii" | "acsmcpt" | "auasbestos" | "ukefaw" | "ukpts" | "ccsp" | "awssoa" | "nalacp" | "faafoi" | "cpp" | "cacsc1" | "cams" | "desbf" | "rydayskip" | "asa101" | "wset3" | "uscgoupv" | "defisch" | "nyccw" | "maltc" | "njcarry" | "ilccl" | "caccw" | "txltc" | "ahip" | "hkeaqe" | "hkiiqe3" | "sghi" | "series3" | "series79" | "nscacscs" | "rncob" | "ardmsspi" | "nzsitesafe" | "bloodborne" | "uksiacctv" | "uksiaguard" | "armedguard" | "otr" | "cota" | "ukcitbmap" | "tsc" | "cmsrn" | "sphr" | "cfe" | "cia1" | "caribo" | "plumberjourney" | "adjuster" | "foundreading" | "mpre" | "kcsa" | "genaileader" | "kcna" | "fdnyf03" | "nyctlc" | "fllifeonly" | "cslblaw" | "sgpgi" | "ukwolvph" | "mtlptv" | "flhealth" | "sgm8" | "nocarb" | "schoolbus" | "txlifeonly" | "ccht" | "txpersonal" | "faaama" | "hklesfi8" | "hklesfi7" | "ukif1" | "ukr01" | "samuroor" | "carstruck" | "gulfmd" | "aseg1" | "aufatas" | "nscacpt" | "aufasa" | "series24" | "esccse" | "masterelec" | "cnor" | "danbice" | "nzforklift" | "wastewaterop" | "danbrhs" | "nzfirstaid" | "atvsafety" | "frm1" | "sgm9" | "sgm9a" | "auham" | "ausecurity" | "aedhapharm" | "crat" | "corrections" | "cagas3" | "cadroneadv" | "cfp" | "ncmhce" | "series6" | "grol" | "cssyb" | "eppp" | "itnautica" | "uksqe1" | "deeinb" | "ukdrone" | "oacp" | "rhia" | "coc" | "lmrt" | "cct" | "proserve" | "waterop" | "ukcemap2" | "dispatcher" | "ctec" | "hha" | "cbcs" | "fpc" | "titleagent" | "aswbbach" | "crc" | "cpb" | "ieplumbt2" | "trapper" | "backflow" | "pesticide" | "bowhunter" | "frcivique" | "epa609" | "realestatebroker" | "frvtc" | "cdm" | "zafirearm" | "appraiser" | "nccco" | "nzboat" | "ea1" | "cpabar" | "cpaisc" | "cehrs" | "cpcta" | "pance" | "cpatcp" | "aufirearmswa" | "hspacis" | "mace" | "ncma" | "aufirearmsvic" | "cmaa" | "cbspd" | "ascpmlt" | "aufirearmsnsw" | "nzham" | "cadc" | "nzdrone" | "crfsc" | "ascppbt" | "rpt" | "hspachl" | "hspacer" | "bcaba" | "bcba" | "aufirearmsqld" | "mblex" | "ccaf" | "ukgas" | "ukbregs" | "ukrbi" | "ukplumb" | "ukg3" | "ukwater" | "phnat" | "realestate-ca" | "realestate-nj" | "realestate-tx" | "realestate-fl" | "realestate-ny" | "insurance-tx" | "insurance-fl" | "insurance-ca" | "notary-ca" | "notary-ny" | "pnc-tx" | "pnc-fl" | "pnc-ca" | "realestate-pa" | "realestate-il" | "realestate-oh" | "realestate-ga" | "realestate-nc" | "realestate-mi" | "realestate-va" | "realestate-wa" | "realestate-az" | "realestate-tn" | "realestate-la" | "realestate-co" | "realestate-md" | "realestate-ma" | "realestate-mo" | "insurance-ny" | "insurance-pa" | "insurance-il" | "insurance-oh" | "insurance-ga" | "insurance-nc" | "insurance-mi" | "insurance-nj" | "insurance-va" | "insurance-wa" | "pnc-ny" | "pnc-pa" | "pnc-il" | "pnc-oh" | "pnc-ga" | "pnc-nc" | "pnc-mi" | "pnc-nj" | "pnc-va" | "pnc-wa" | "cdl" | "cdlx" | "moto" | "civics" | "part107" | "ham" | "hamgeneral" | "hamextra" | "epa608" | "cna" | "ptcb" | "phleb" | "ccma" | "cet" | "danb" | "foodmgr" | "realestate" | "insurance" | "notary" | "foodhandler" | "boating" | "hunter" | "cpr" | "osha" | "osha30" | "forklift" | "alcohol" | "security" | "lifeguard" | "pnc" | "cosmetology" | "vtne" | "ukcar" | "ukmoto" | "uklgv" | "ukpcv" | "ukadi" | "caon" | "caqc" | "cabc" | "caab" | "camb" | "aunsw" | "auvic" | "auqld" | "auwa" | "ausa" | "uksia" | "uk18ed" | "cscs" | "ukfood" | "ukfood3" | "ukaplh" | "ukfaw" | "ukcare" | "capal" | "caelec" | "capsw" | "casfa" | "cawhmis" | "caguard" | "caauto" | "caplumb" | "cacarp" | "caweld" | "auwhite" | "aursa" | "aurcg" | "aufss" | "aufirstaid" | "auforklift" | "auwah" | "uklitu" | "cacit" | "aucit" | "gulfrn" | "inrto" | "nasm" | "rbt" | "cpc" | "cca" | "rhit" | "cpafar" | "cpareg" | "nmls" | "series65" | "series63" | "series66" | "acecpt" | "aswb" | "arrt" | "arrtct" | "arrtmri" | "nce" | "texesppr" | "praxisplt" | "cma" | "rma" | "nhie" | "txadjuster" | "sfadmin" | "cfal1" | "cpaaud" | "accafa" | "aatl2" | "nbdhe" | "nptepta" | "nptept" | "aswbclin" | "phr" | "shrmcp" | "aphr" | "cisa" | "cssgb" | "ccs" | "rdexam" | "ccrn" | "praxis5001" | "fladjuster" | "llqp" | "cemap" | "sgftt" | "sgres" | "hkiiqe1" | "hklesfi1" | "nzfirearms" | "nzlcq" | "aesira" | "mypce" | "kenck" | "iedttcv" | "jelec" | "barber" | "ffi" | "police" | "sie" | "series7" | "pcoc" | "cask" | "cans" | "ukseru" | "nzroad" | "iedtt" | "phlto" | "zak53" | "sgbtt" | "aerta" | "ngfrsc" | "kentsa" | "mykpp" | "hkdrive" | "pkdrive" | "esdgt" | "ptimt" | "ptmoto" | "ptcam" | "pttvde" | "ptvigil" | "bedriving" | "bemoto" | "bevracht" | "betoelating" | "befsmavz" | "dkteori" | "dkmoto" | "dktruck" | "dkindfoed" | "dkmedborger" | "dkjagt" | "setrafik" | "semoto" | "sejakt" | "semedb" | "fitheory" | "fimoto" | "fitruck" | "fihygiene" | "fihunt" | "grdriving" | "grmoto" | "grcitizen" | "grinsure" | "grsecurity" | "rodrpciv" | "rocpi" | "rotaxi" | "roadmed" | "rorezid" | "hukresz" | "hukreszmoto" | "hugki" | "huelsoseg" | "hubizt" | "mttheory" | "mtmoto" | "mtcpc" | "mttaxi" | "mtguard" | "detheorie" | "demotorrad" | "deaevo" | "de34a" | "deheilpr" | "dejagd" | "escapcond" | "espolicia" | "esguardia" | "esvigilante" | "phlet" | "phnle" | "phmedtech" | "phpharm" | "phmidwife" | "phpsychom" | "phnapolcom" | "afpsat" | "phcle" | "phinsurance" | "phrebroker" | "ngpolice" | "cdcfib" | "ngarmy" | "ngcustoms" | "trcnpqe" | "acls" | "pals" | "htl" | "cst" | "crcst" | "zak53c3" | "ppsc" | "punjabpolice" | "pakarmy" | "pkpaf" | "pknle" | "pkpnmc" | "zak53moto" | "zare5" | "zasaps" | "zapsira" | "iesafepass" | "iespsv" | "ieqfa" | "iepsa" | "nzmoto" | "nzheavy" | "nzsfe" | "sgrtt" | "sgm5" | "sgvl" | "fortigate" | "itpatente" | "frcode" | "frmoto" | "frcaces" | "plteoria" | "plcpc" | "plaplik" | "pllek" | "plbron" | "nltheorie" | "nlbrom" | "nlmoto" | "nlvca" | "nlwft" | "aafcs" | "cen" | "ase" | "sgsnb" | "iehcap" | "ukdsc1" | "hknurse" | "bcrealestate" | "aerera" | "nzrealestate" | "cacore" | "chtheory" | "qabaabat" | "nzsecurity" | "ncpt" | "smartserve" | "cahunteron" | "inbde" | "cabcguard" | "caabguard" | "caairbrake" | "carshair" | "carscook" | "cadronebasic" | "cahambasic" | "ea3" | "ea2" | "nailtech" | "afsp" | "esthetician" | "ascpht" | "ascpmls" | "r410a" | "natecore" | "hvacjourney" | "contractorlaw" | "excpt" | "cafsc" | "servingitright" | "ukhs2" | "carsrefrig";
 
 export interface ExamTrainingSetDef {
   /** 1-based set number used in URLs (/<exam>/practice/N). */
@@ -542,8 +542,10 @@ const part107: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // FAA UAG test: Regulations 15-25%, Airspace 15-25%, Weather 11-16%,
-  // Loading & Performance 7-11%, Operations 35-45%.
+  // FAA UAG test, per the UAG Applicant Information Bulletin effective September 29,
+  // 2025 (it made the ACS blueprint obsolete): Regulations 48%, Airspace 20%, Weather 5%,
+  // Loading & Performance 2%, Operations 25%. This blueprint is the older ACS spread: each
+  // pool holds exactly four tests' worth, so matching the bulletin needs more regulations items.
   blueprint: {
     regulations: 10,
     airspace: 10,
@@ -568,7 +570,7 @@ const part107: ExamConfig = {
     guestPrompt: "to save your Part 107 progress and track every question you miss",
     trainingHeading: "Train by ACS area",
     trainingSub: "Five sets following the FAA Airman Certification Standards. Instant feedback, and missed questions come back until you master them.",
-    testsHeading: "Practice tests · 50 questions weighted like the UAG exam, 70% to pass",
+    testsHeading: "Practice tests · 50 questions across all five UAG areas, 70% to pass",
     heroSubs: [
       "Four training sets, four practice tests. Start with Regulations.",
       "Master each topic, then test yourself.",
@@ -576,7 +578,7 @@ const part107: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Get your FTN and book the test.",
     ],
-    sourceLine: "Weighted to the FAA Remote Pilot ACS. The real test adds sectional chart figures, so study a chart legend too.",
+    sourceLine: "Topics from the FAA Remote Pilot ACS. The FAA's UAG bulletin weights regulations at 48% of the real test, so give that set extra time. The real test shows sectional chart images, so study a chart legend too.",
     analyticsKey: "part107",
   },
 };
@@ -6436,7 +6438,9 @@ const fortigate: ExamConfig = {
   // = 24%), firewall policies and authentication 20-25% (policy 5, NAT 4, auth 3 = 24%), content
   // inspection 25-30% (SSL 4, profiles 10 = 28%), routing 10-15% (7 = 14%), VPNs 10-15% (IPsec 5 =
   // 10%). The old FCP_FGT_AD-7.6 description also listed SSL VPN; the NSE 4 outline lists IPsec only.
-  // NSE 4 - FortiOS 8.0 Administrator is "coming soon". 70% is Tigertest's readiness line.
+  // NSE 4 - FortiOS 8.0 Administrator is available (checked 2026-12-09: 50-60 questions, 100
+  // minutes, English only, deployment 25-35%); 7.6 stays available until February 28, 2027, so
+  // the bank stays on 7.6 until then. 70% is Tigertest's readiness line.
   blueprint: {
     fgtSystem: 5,
     fgtHaLog: 5,
@@ -18188,6 +18192,216 @@ const nodrosje: ExamConfig = {
 // IDs: tests 66501-66504, sets 66501-66505 (fast build 2026-12-08).
 // Dashboard: 5 sets + 4 tests = 9 steps.
 
+const cble: ExamConfig = {
+  id: "cble",
+  stateCode: "CBLE",
+  idBase: 66600,
+  slug: "/customs-broker",
+  landingPath: "/customs-broker-license-exam-practice-test",
+  name: "Customs Broker License Exam Practice Test",
+  shortName: "Customs Broker (CBLE)",
+  examLabel: "Customs Broker License Exam",
+  fullName: "US Customs and Border Protection Customs Broker License Examination (CBLE)",
+  questionIdPrefix: "CBLE-",
+  icon: "stamp",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // CBP License Examination Notice of Examination page (checked 2026-12-10): 80 multiple-choice
+  // questions, 4.5 hours, 75 percent to pass, open to approved paper references (HTSUS 2026 Basic,
+  // 19 CFR 2025 edition, CBP Form 7501 instructions, RTME directive, ACE BRPD). CBP lists content
+  // areas but publishes no weights: Entry/Entry Summary (with FTZs, warehouses, bonds, IPR, marking,
+  // drawback, PGAs), Classification, Valuation and Duty Assessment (with AD/CVD and trade
+  // agreements), Broker Compliance, Quota, practical exercises and other broker duties. Tigertest's
+  // split of 50: entry and bonds 9, FTZs, warehouses and drawback 7, marking, IPR, quota and PGAs 6,
+  // classification 8, valuation, trade agreements and AD/CVD 8, broker compliance 8, liquidation,
+  // protests and prior disclosure 4.
+  blueprint: {
+    cbleEntry: 9,
+    cbleSpecial: 7,
+    cbleMarking: 6,
+    cbleClass: 8,
+    cbleValue: 8,
+    cbleBroker: 8,
+    cblePost: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66601, name: "Entry, Bonds & Liquidation", categories: ["cbleEntry", "cblePost"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 2, id: 66602, name: "Zones, Warehouses, Drawback & Marking", categories: ["cbleSpecial", "cbleMarking"], size: 52, weightLabel: "13 of 50 test questions" },
+    { setNumber: 3, id: 66603, name: "Classification", categories: ["cbleClass"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 66604, name: "Valuation & Trade Agreements", categories: ["cbleValue"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 5, id: 66605, name: "Broker Licensing & Compliance", categories: ["cbleBroker"], size: 32, weightLabel: "8 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cbleEntry: "Entry, Entry Summary & Bonds",
+    cbleSpecial: "Foreign Trade Zones, Warehouses & Drawback",
+    cbleMarking: "Marking, IPR, Quota & Partner Agencies",
+    cbleClass: "Classification",
+    cbleValue: "Valuation, Trade Agreements & AD/CVD",
+    cbleBroker: "Broker Licensing & Compliance",
+    cblePost: "Liquidation, Protests & Prior Disclosure",
+  },
+  copy: {
+    guestPrompt: "to save your customs broker exam progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow the content areas CBP lists for the Customs Broker License Exam, from entry and bonds to classification, valuation and broker compliance. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across the CBLE content areas, 75% to pass",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Entry, Bonds & Liquidation.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Register for the next CBLE.",
+    ],
+    sourceLine: "Based on CBP's CBLE notice, Title 19 of the Code of Federal Regulations and CBP's tariff classification guidance. Original questions, not past exam questions.",
+    analyticsKey: "cble",
+  },
+};
+// IDs: tests 66601-66604, sets 66601-66605 (fast build 2026-12-10).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
+const huhorgasz: ExamConfig = {
+  id: "huhorgasz",
+  stateCode: "HUHORGASZ",
+  idBase: 66700,
+  slug: "/horgaszvizsga",
+  landingPath: "/hu/horgaszvizsga-teszt",
+  name: "Állami horgászvizsga teszt",
+  shortName: "Horgászvizsga",
+  examLabel: "Állami horgászvizsga",
+  fullName: "Állami horgászvizsga a horgászjegyhez",
+  questionIdPrefix: "HUHORG-",
+  icon: "sailboat",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 67,
+  language: "hu",
+  locale: "hu-HU",
+  english: {
+    name: "Hungary State Angling Exam (Állami horgászvizsga)",
+    shortName: "Hungarian angling exam",
+    fullName: "Hungarian state angling exam (állami horgászvizsga) for the state fishing licence, in Hungarian",
+  },
+  review: { hu: "model" },
+  // Real exam: the electronic state angling exam taken in MOHOSZ's HORINFO system before a board of
+  // at least three (133/2013 VM rendelet 20. §), compulsory from age 15 for the youth or adult state
+  // angling licence (HORINFO help page, April 2026). The detailed exam rules (A horgászvizsgáztatás
+  // részletes szabályzata, 2020) were not reachable; search listings give 45 one-point questions, 35
+  // text and 10 fish pictures, with 30 right needed (two thirds), so passPct 67 is used and should
+  // be rechecked. No official split by topic is published. Per test 7 licences and catch log, 10
+  // closed seasons, sizes and limits, 8 angling rules and banned methods, 14 fish identification
+  // (the picture part plus species status), 7 handling and methods, 4 wardens and sanctions:
+  // Tigertest's own spread over the chapters of the MOHOSZ study text (2023) and the Országos
+  // Horgászrend 2026. Rules as in the VM rendelet text in force from 2025-01-01.
+  blueprint: {
+    hhJogszabaly: 7,
+    hhTilalom: 10,
+    hhHorgaszrend: 8,
+    hhHalfajok: 14,
+    hhBanasmod: 7,
+    hhHalorzes: 4,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66701, name: "Okmányok, halőrök és szankciók", categories: ["hhJogszabaly", "hhHalorzes"], size: 44, weightLabel: "11 kérdés a(z) 50 kérdéses próbavizsgákból" },
+    { setNumber: 2, id: 66702, name: "Horgászrend, bánásmód és módszerek", categories: ["hhHorgaszrend", "hhBanasmod"], size: 60, weightLabel: "15 kérdés a(z) 50 kérdéses próbavizsgákból" },
+    { setNumber: 3, id: 66703, name: "Halfajok felismerése", categories: ["hhHalfajok"], size: 56, weightLabel: "14 kérdés a(z) 50 kérdéses próbavizsgákból" },
+    { setNumber: 4, id: 66704, name: "Tilalmi idők, méretek és mennyiségek", categories: ["hhTilalom"], size: 40, weightLabel: "10 kérdés a(z) 50 kérdéses próbavizsgákból" },
+  ],
+  categoryLabels: {
+    hhJogszabaly: "Halfogásra jogosító okmányok és fogási napló",
+    hhTilalom: "Tilalmi idők, méretek és mennyiségek",
+    hhHorgaszrend: "A horgászat rendje és tiltott módok",
+    hhHalfajok: "Halfajok felismerése",
+    hhBanasmod: "Kíméletes bánásmód és horgászmódszerek",
+    hhHalorzes: "Halőrzés, ellenőrzés és szankciók",
+  },
+  copy: {
+    guestPrompt: "hogy elmentsd a horgászvizsga-felkészülésed, és lásd, melyik kérdést rontottad el",
+    trainingHeading: "Gyakorló témakörök",
+    trainingSub: "Négy témakör követi a MOHOSZ horgászvizsga-jegyzetét: okmányok és halőrzés, horgászrend és bánásmód, halfajok, tilalmi idők és méretek. Azonnal látod a helyes választ, a rontott kérdések pedig visszatérnek, amíg meg nem tanulod őket.",
+    testsHeading: "Próbavizsgák · 50 kérdés",
+    heroSubs: [
+      "Négy témakör, négy próbavizsga. Kezdd az Okmányok, halőrök és szankciók témakörrel.",
+      "Tanulj egyszerre egy témát, aztán teszteld magad.",
+      "Folytasd. Egy próbavizsga megmutatja, melyik témát kell még gyakorolnod.",
+      "Nézd át a hibáidat, és ismételd meg a próbavizsgát, amelyik még nem sikerült.",
+      "Minden témakört és próbavizsgát teljesítettél.",
+    ],
+    sourceLine: "Saját kérdések a MOHOSZ állami horgászvizsga-jegyzete, a 133/2013. VM rendelet és az Országos Horgászrend 2026 alapján. Nem a hivatalos vizsgakérdések.",
+    analyticsKey: "huhorgasz",
+  },
+};
+// IDs: tests 66701-66704, sets 66701-66704 (fast build 2026-12-10).
+// Dashboard: 4 sets + 4 tests = 8 steps.
+
+const cpo: ExamConfig = {
+  id: "cpo",
+  stateCode: "CPO",
+  idBase: 66800,
+  slug: "/cpo-pool-operator",
+  landingPath: "/cpo-pool-operator-practice-test",
+  name: "CPO Pool Operator Practice Test",
+  shortName: "CPO Pool Operator",
+  examLabel: "CPO exam",
+  fullName: "PHTA Certified Pool & Spa Operator (CPO) certification exam",
+  questionIdPrefix: "CPO-",
+  icon: "lifebuoy",
+  testCount: 4,
+  questionsPerTest: 50,
+  passPct: 75,
+  // PHTA Certified Pool & Spa Operator (CPO) page and course listing (phta.org, read 2026-12-07): a
+  // 16-hour course (two classroom days, or the online part plus one class day) that ends in the CPO
+  // exam; certification lasts 5 years. PHTA publishes eight learning objectives and a 'what you'll
+  // learn' list but no exam blueprint or weights, and the pages read do not state the pass mark. The
+  // six categories and their weights are Tigertest's own spread over PHTA's objectives and the
+  // essential operator-course topics in the CDC Model Aquatic Health Code, 5th edition (6.1.2: water
+  // disinfection, water chemistry, mechanical systems, health and safety, operations): Disinfection
+  // 10, Water Balance & Testing 9, Circulation & Filtration 9, Contamination Response & Illness 7,
+  // Facility Safety 9, Operations, Records & Spas 6 of 50. 75% is Tigertest's study line: it is the
+  // pass mark PHTA's Certification Policy Handbook (updated 2024-03-07) gives for its other
+  // certification exams (CMS, CST, CSP, CHTT, CBP).
+  blueprint: {
+    cpoDisinfection: 10,
+    cpoBalance: 9,
+    cpoCirculation: 9,
+    cpoContamination: 7,
+    cpoSafety: 9,
+    cpoOperations: 6,
+  },
+  trainingSets: [
+    { setNumber: 1, id: 66801, name: "Disinfection", categories: ["cpoDisinfection"], size: 40, weightLabel: "10 of 50 test questions" },
+    { setNumber: 2, id: 66802, name: "Water Balance & Testing", categories: ["cpoBalance"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 3, id: 66803, name: "Circulation & Filtration", categories: ["cpoCirculation"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 4, id: 66804, name: "Facility Safety", categories: ["cpoSafety"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 5, id: 66805, name: "Contamination, Operations & Spas", categories: ["cpoContamination", "cpoOperations"], size: 52, weightLabel: "13 of 50 test questions" },
+  ],
+  categoryLabels: {
+    cpoDisinfection: "Disinfection",
+    cpoBalance: "Water Balance & Testing",
+    cpoCirculation: "Circulation & Filtration",
+    cpoContamination: "Contamination Response & Illness",
+    cpoSafety: "Facility Safety",
+    cpoOperations: "Operations, Records & Spas",
+  },
+  copy: {
+    guestPrompt: "to save your CPO progress and track every question you miss",
+    trainingHeading: "Train by topic",
+    trainingSub: "Five sets that follow what a pool operator course covers: disinfection, water balance and testing, circulation and filtration, facility safety, then contamination response, records and spas. Missed questions come back until you master them.",
+    testsHeading: "Practice tests · 50 questions across all six topics, 75% study line",
+    heroSubs: [
+      "Five training sets, four practice tests. Start with Disinfection.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Good luck in your CPO class.",
+    ],
+    sourceLine: "Based on PHTA's CPO learning objectives, the CDC Model Aquatic Health Code (5th edition), CDC fecal incident guidance and CPSC's Virginia Graeme Baker Act guidance. Original questions; your state or local pool code may set different figures.",
+    analyticsKey: "cpo",
+  },
+};
+// IDs: tests 66801-66804, sets 66801-66805 (fast build 2026-12-10).
+// Dashboard: 5 sets + 4 tests = 9 steps.
+
 const htl: ExamConfig = {
   id: "htl",
   stateCode: "HTL",
@@ -18254,7 +18468,7 @@ const htl: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Book your ASCP exam window.",
     ],
-    sourceLine: "Weighted to the ASCP BOC HT/HTL content guideline (rev. Sept 2025).",
+    sourceLine: "Weighted to the ASCP BOC HT/HTL content guideline (rev. June 2026).",
     analyticsKey: "htl",
   },
 };
@@ -37643,7 +37857,7 @@ const excpt: ExamConfig = {
 };
 // IDs: tests 41301-41304, sets 41301-41305 (block 41300 assigned for this run).
 // Dashboard: 5 sets + 4 tests = 9 steps; the 25% lock takes the last two steps.
-export const EXAMS: ExamConfig[] = [nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
+export const EXAMS: ExamConfig[] = [cpo, huhorgasz, cble, nodrosje, nojeger, nosamfunn, nomc, nobat, sgsecurity, flpersonal, nycfood, fdnys12, hazwoper, ncccorigger, isaarborist, ihsile, sgbcp, nabnha, nbefuneral, arrtmammo, ncle, abo, carssteam, accama, uk2391, faaamp, ukaat3, fnp, ai200, ffii, acsmcpt, auasbestos, ukefaw, ukpts, ccsp, awssoa, nalacp, faafoi, cpp, cacsc1, cams, desbf, rydayskip, asa101, wset3, uscgoupv, defisch, nyccw, maltc, njcarry, ilccl, caccw, txltc, ahip, hkeaqe, hkiiqe3, sghi, series3, series79, nscacscs, rncob, ardmsspi, nzsitesafe, bloodborne, uksiacctv, uksiaguard, armedguard, otr, cota, ukcitbmap, tsc, cmsrn, sphr, cfe, cia1, foundreading, mpre, 
   adjuster,
   caribo,
   kcsa,

@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "How many questions are on the CCRN exam?",
-    a: "The CCRN exam is a 3-hour test of 150 multiple-choice questions. Of those, 125 are scored and 25 are unscored questions used to gather data on items for future exams. It is taken by computer at a PSI testing center or by live remote proctoring, and results show on screen when you finish.",
+    a: "The CCRN exam is a 3-hour test of 150 multiple-choice questions. Of those, 125 are scored and 25 are unscored questions used to gather data on items for future exams. It is taken by computer at a PSI testing center, and results show on screen when you finish. In November 2026 AACN suspended live remote proctoring indefinitely and paused all exam administration while it investigates; it expects testing may start to resume toward the end of the first quarter of 2027, at PSI testing centers only, and is extending testing windows that expire from November 1, 2026 through March 31, 2027 by 150 days.",
   },
   {
     q: "What score do you need to pass the CCRN?",

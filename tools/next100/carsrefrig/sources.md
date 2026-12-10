@@ -111,3 +111,11 @@ paraphrased, and no training provider is named. Checked 2026-11-23.
   resistance sum, now identifying the common terminal), CARAC-TRD-009 (POE is hygroscopic, now what
   to do with an opened container) and CARAC-SRV-004 (TXV bulb losing its charge, now a loose bulb
   sensing room air).
+
+## Checked 2026-12-09
+
+- SkilledTradesBC, Official Program Standards Notice OPSN 2026 009 (issued May 28, 2026),
+  https://skilledtradesbc.ca/media/2918/download (checked 2026-12-09): Refrigeration and Air Conditioning
+  Mechanic interprovincial exams aligned to the 2024 Red Seal Occupational Standard for candidates writing
+  on or after June 22, 2026 in BC. The red-seal.ca trade page (checked the same day) still says new exams are
+  under development. Facts, landing FAQ and docs now say both; the bank already uses the 2024 task numbering.

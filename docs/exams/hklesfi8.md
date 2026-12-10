@@ -2,7 +2,7 @@
 
 Securities is Paper 8 of the HKSI Licensing Examination for Securities and Futures Intermediaries. The computer-based exam contains 40 multiple-choice questions, allows 60 minutes and has a pass mark of 70%. HKSI provides the questions in English and Traditional Chinese.
 
-The four v1 tests are longer than the real paper. Each has 50 single-answer questions in English and a target of 35/50. The six topic counts are a Tigertest allocation across the March 2026 syllabus. The one-hour sitting and Chinese text are not modelled. HKSI study guide version 3.6 applies at build time and version 3.7 takes effect on 9 December 2026.
+The four v1 tests are longer than the real paper. Each has 50 single-answer questions in English and a target of 35/50. The six topic counts are a Tigertest allocation across the March 2026 syllabus. The one-hour sitting and Chinese text are not modelled. The bank was built while HKSI study guide version 3.6 applied; from 9 December 2026 questions are based on version 3.7 (paid guide, not read). The public syllabus is unchanged (still the 1 March 2026 edition, checked 2026-12-09), so the bank was not changed.
 
 | Category | Per test | Bank |
 | --- | ---: | ---: |

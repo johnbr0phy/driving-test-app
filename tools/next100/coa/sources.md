@@ -250,3 +250,34 @@ Patient Services was left with 9 facts against a need of 10 (F272 was cut). Thre
 - Values that the sources read give differently: how long tropicamide and atropine last, the finger-counting distance, which disinfectant a clinic uses for tonometer tips (the one disinfection fact names CDC), and the reliability cut-offs for automated perimetry.
 - Maker-specific settings and menus for any instrument.
 - Second run: one clinic's policies in the Moran handouts (discard dates for opened drops, the order of drops, monthly tonometer calibration, the 20/30 pinhole cut-off), the injury statistics in the Moran emergencies module, and the IOL formula and audit figures in the 2025 biometry guide, which are for surgeons.
+
+## Re-check 2026-12-10
+
+- Rebuild after the 2026-12-10 deferral, now that John asked for the build. All sources above were fetched 2026-12-07, within 30 days, so they are kept as read.
+- Search on 2026-12-10 for the owner's COA page and Pearson VUE's IJCAHPO exam page showed the COA still offered, with no retirement or replacement notice.
+
+## After the 2026-12-10 fact gate
+
+The gate cut nineteen facts: F014, F025, F029, F056, F067, F069, F130, F138, F182, F189, F192, F197, F202, F206, F236, F244, F260, F261 and F266. They are dropped. History and Documentation fell to 10 facts against a need of 12, and Contact Lenses to 2 against 3, so three number rules were added, one per missing fact:
+
+- Centers for Medicare and Medicaid Services, "Evaluation and Management Services" guide, ICN 006764, August 2017 (CMS notes on its first page that its August 2017 review found no changes necessary), PDF, read 2026-12-10 from the copy hosted by UT Tyler (the CMS and HHS copies refused the fetch):
+  https://uttyler.edu/academics/colleges-schools/health-science-center/files/eval-mgmt-serv-guide-ICN006764.pdf
+  It restates the 1995 and 1997 documentation guidelines listed above. Brief HPI one to three elements; extended HPI four or more, or under the 1997 guidelines the status of at least three chronic or inactive conditions (F277). Extended ROS: the problem's system plus two to nine others; complete ROS: at least ten organ systems, with a note that all other systems are negative allowed for those not documented one by one (F278). These are the 1997 guideline figures, unchanged since 1997.
+- FDA, "Types of Contact Lenses" (content current as of 01/16/2018, the page FDA still serves), fetched again 2026-12-10:
+  https://www.fda.gov/medical-devices/contact-lenses/types-contact-lenses
+  Extended wear lenses: overnight or continuous wear from one to six nights up to 30 days, with at least one night without lenses after each scheduled removal (F279).
+
+The topic "eye anatomy and the light path" lost both its facts (F182 sat under extraocular muscles; F189 was its fact), so F158 (green light focused in front of red, the basis of the duochrome test) moves to it from "refractive errors and amblyopia", which keeps F156 and F157. No new fact for it.
+
+## After the second 2026-12-10 fact gate
+
+History and Documentation stood at 10 facts against a need of 12, so four facts were added (two needed, two spare), from sources already listed above, both read again on 2026-12-10:
+
+- Moran CORE (University of Utah), Tolman, Fang and Modersitzki, "History Taking", Allied Ophthalmic Training Program, November 2020, PDF, fetched again and its text extracted on 2026-12-10:
+  https://morancore.utah.edu/wp-content/uploads/2021/03/History_Taking_52301.pdf
+  Loss of vision: whether it came back, how long it was gone (seconds, minutes), where in the field of each eye (F281). Social history: stimulants may cause retinal vascular occlusive disease (F282); snorting or smoking drugs may contaminate the nasolacrimal duct, leading to epithelial defects or ulcers (F283).
+- Takusewanya, "How to take a complete eye history", Community Eye Health Journal 2019;32(107), read again 2026-12-10:
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC7041835
+  Past eye trauma may explain a cataract or retinal detachment (F280).
+
+Not re-added: facts on the same pages that an earlier gate cut (F192 diabetic follow-up, F199 children's birth history, F202 smoking and macular degeneration, F203 red eye questions).

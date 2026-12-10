@@ -90,7 +90,7 @@ const jsonLd = {
           name: "Which standard is the exam based on?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Red Seal published a new Occupational Standard for the trade in 2024 and says new exams based on it are under development, while current exams were built on the previous standard. The exam breakdown on red-seal.ca already uses the new task numbering, and the two standards cover the same core work. Check with your apprenticeship authority which version you will write.",
+            text: "Red Seal published a new Occupational Standard for the trade in 2024. Its trade page says new exams based on it are under development, but SkilledTradesBC has given British Columbia candidates exams aligned to the 2024 standard since June 22, 2026. The exam breakdown on red-seal.ca already uses the new task numbering, and the two standards cover the same core work. Check with your apprenticeship authority which version you will write.",
           },
         },
         {
@@ -289,7 +289,7 @@ export default function RedSealRefrigerationLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which standard is the exam based on?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Red Seal published a new Occupational Standard for the trade in 2024 and says new exams based on it are under development, while current exams were built on the previous standard. The exam breakdown on red-seal.ca already uses the new task numbering, and the two standards cover the same core work. Check with your apprenticeship authority which version you will write.
+              Red Seal published a new Occupational Standard for the trade in 2024. Its trade page says new exams based on it are under development, but SkilledTradesBC has given British Columbia candidates exams aligned to the 2024 standard since June 22, 2026. The exam breakdown on red-seal.ca already uses the new task numbering, and the two standards cover the same core work. Check with your apprenticeship authority which version you will write.
             </p>
           </div>
           <div>

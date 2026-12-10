@@ -5,7 +5,7 @@ One tuple per questionId: (question, A, B, C, D, explanation), options in the En
 
 T = {
     "BEDRV-MRK-001": (
-        "Een doorlopende witte streep scheidt uw rijstrook van die van de tegenliggers. Wat zegt ze u?",
+        "Deze streep scheidt uw rijstrook van die van de tegenliggers. Wat zegt ze u?",
         "U mag ze niet overschrijden",
         "Alleen overschrijden om in te halen",
         "Overschrijden om links af te slaan",
@@ -13,7 +13,7 @@ T = {
         "Geen enkele bestuurder mag een doorlopende streep overschrijden, en als ze de twee rijrichtingen scheidt, mag u niet links ervan rijden.",
     ),
     "BEDRV-MRK-002": (
-        "Wanneer mag u een onderbroken witte middenstreep overschrijden?",
+        "Wanneer mag u een middenstreep zoals deze overschrijden?",
         "Nooit",
         "Om in te halen of af te slaan",
         "Alleen binnen de bebouwde kom",
@@ -29,7 +29,7 @@ T = {
         "Als de streepjes korter worden en dichter bij elkaar staan, begint er zo een doorlopende streep. Rond een inhaalbeweging nu af.",
     ),
     "BEDRV-MRK-004": (
-        "Een doorlopende en een onderbroken streep lopen naast elkaar. Welke volgt u?",
+        "Deze twee strepen lopen naast elkaar. Welke volgt u?",
         "Altijd de doorlopende",
         "Altijd de onderbroken",
         "Geen van beide",
@@ -37,7 +37,7 @@ T = {
         "Bij dubbele strepen volgt elke bestuurder alleen de streep aan zijn kant. Een bestuurder die ze overschreed om in te halen, mag terugkeren naar zijn plaats.",
     ),
     "BEDRV-MRK-005": (
-        "Wat betekent een rij witte driehoeken (haaientanden) over uw rijstrook?",
+        "Wat betekent deze markering over uw rijstrook?",
         "Hier zo nodig voorrang verlenen",
         "Hier altijd stoppen",
         "Verkeersdrempels verderop",
@@ -45,7 +45,7 @@ T = {
         "Een lijn van driehoeken duidt aan waar u zo nodig stopt om voorrang te verlenen bij bord B1. De doorlopende stopstreep hoort bij een STOP-bord of verkeerslichten.",
     ),
     "BEDRV-MRK-006": (
-        "De rand van het trottoir naast u is gemarkeerd met een gele onderbroken streep. Wat betekent dat?",
+        "De rand van het trottoir naast u is zo gemarkeerd. Wat betekent dat?",
         "Altijd stilstaanverbod",
         "Parkeerverbod langs de streep",
         "Taxistandplaats",
@@ -53,7 +53,7 @@ T = {
         "Op de rijbaan langs een gele onderbroken streep is parkeren verboden. Even stilstaan om iemand te laten in- of uitstappen mag wel.",
     ),
     "BEDRV-MRK-007": (
-        "Witte schuine strepen op de weg (een verdrijvingsvlak) scheiden uw rijstrook van een afrit. Mag u erover rijden om nog laat de afrit te nemen?",
+        "Deze markering scheidt uw rijstrook van een afrit. Mag u erover rijden om nog laat de afrit te nemen?",
         "Ja, als u aangeeft",
         "Ja, in druk verkeer",
         "Nee, het vlak is verboden terrein",
@@ -69,7 +69,7 @@ T = {
         "Tijdelijke oranje markeringen bij werken vervangen de witte strepen op dezelfde plaats en hebben dezelfde betekenis.",
     ),
     "BEDRV-MRK-009": (
-        "U staat op het punt over twee onderbroken lijnen van witte vierkantjes te rijden die de weg kruisen. Op wie moet u letten?",
+        "U staat op het punt over deze markering te rijden. Op wie moet u letten?",
         "Fietsers en bromfietsers",
         "Alleen overstekende voetgangers",
         "Trams en bussen",
@@ -101,7 +101,7 @@ T = {
         "Een groene pijl samen met een rood of oranje licht laat u alleen in de richting van de pijl rijden, en u moet voorrang verlenen aan het andere verkeer en aan voetgangers.",
     ),
     "BEDRV-MRK-013": (
-        "Boven uw rijstrook op de autosnelweg gaat een rood kruis branden. Wat betekent dat?",
+        "Dit signaal gaat boven uw rijstrook op de autosnelweg branden. Wat betekent dat?",
         "Rijstrook dicht, verlaat ze",
         "Ongeval op de volgende rijstrook",
         "Snelheidslimiet opgeheven",
@@ -213,7 +213,7 @@ T = {
         "Binnen de zone die met het bord ZONE 30 is aangeduid, geldt in elke straat 30 km/u, tot het bord einde zone.",
     ),
     "BEDRV-SPD-011": (
-        "Wat is de snelheidslimiet in een woonerf of erf?",
+        "Wat is de snelheidslimiet in een zone met dit bord?",
         "30 km/u",
         "10 km/u",
         "20 km/u",
@@ -261,7 +261,7 @@ T = {
         "Wat de limiet ook is, u moet uw snelheid aanpassen aan het weer, de zichtbaarheid, het verkeer en de weg, en altijd kunnen stoppen voor een hindernis die u kunt voorzien.",
     ),
     "BEDRV-SPD-017": (
-        "Op een weg staat een snelheidsbord van 50. Tot waar geldt het?",
+        "U rijdt voorbij dit snelheidsbord. Tot waar geldt het?",
         "Volgend kruispunt of snelheidsbord",
         "Alleen de volgende 1 km",
         "Tot het einde van de dag",

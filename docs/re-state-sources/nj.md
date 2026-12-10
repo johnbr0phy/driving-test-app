@@ -21,3 +21,6 @@ records the official facts about the real exam that the state landing shows.
 - "Retaking a failed examination": "You cannot make a new examination appointment on the same day you have taken
   an examination... A candidate who fails an exam on a Wednesday can call the next day, Thursday, and can retest
   as soon as Friday, depending upon space availability."
+
+## Rule check, 2026-12-09
+- N.J.A.C. 11:5 adoption, 58 N.J.R. 804(b), effective January 20, 2026: https://nj.gov/dobi/proposed/aa260120njac11_5.pdf, read 2026-12-09. Adds one hour of fair housing and housing discrimination (federal and New Jersey law) to the salesperson and broker prelicensure courses and makes at least one of the six core CE credits fair housing. Tigertest states no New Jersey course or CE hours, and the bank's fair housing items still match, so nothing changed.

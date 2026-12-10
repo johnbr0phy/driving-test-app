@@ -112,3 +112,11 @@ Rules used, by section:
 ## Left out on purpose
 Fines, fees, penalty point (pontrendszer) figures, the novice period rules, the practical exam,
 category B general facts beyond the 3,500 kg EU definition, and anything in the draft new KRESZ.
+
+## Pictures (2026-12-08)
+
+- Sign, plate and marking pictures compared one by one with the numbered figures in the decree
+  (1/1975 (II. 5.) KPM-BM) at https://net.jogtar.hu/jogszabaly?docid=97500001.kpm . Figure numbers are in
+  `tools/practice/signpics/pics.py`.
+- REG-011: figure 59 has one thick black bar, so the old wording "thin black diagonal lines" was wrong.
+- REG-018: figure 31 shows 70 m, so the question now uses 70 m. REG-026 uses 50 km/h to match its picture.

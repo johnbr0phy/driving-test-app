@@ -242,6 +242,12 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cpoDisinfection: "Disinfection",
+    cpoBalance: "Water Balance & Testing",
+    cpoCirculation: "Circulation & Filtration",
+    cpoContamination: "Contamination Response & Illness",
+    cpoSafety: "Facility Safety",
+    cpoOperations: "Operations, Records & Spas",
     hhJogszabaly: "Licences, Documents & Catch Log",
     hhTilalom: "Closed Seasons, Size & Catch Limits",
     hhHorgaszrend: "Angling Rules & Banned Methods",

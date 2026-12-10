@@ -39,6 +39,17 @@ names that agency.
   https://fhwaapps.fhwa.dot.gov/nhit/LearnersFirst/files/NHI-Learners-First-ISDHB_03012021.pdf
   Outcomes, Bloom (revised), Knowles, Honey and Mumford, Maslow, room layouts (Table 1), virtual
   rooms, scaffolding, feedback, lesson planning steps, methods, rubrics, test questions, visual aids.
+  Read again 2026-12-10 in the ROSA P copy of the same handbook (FHWA-NHI-21-001):
+  https://rosap.ntl.bts.gov/view/dot/57290/dot_57290_DS1.pdf (fetched 2026-12-10). Learning outcomes
+  (what participants do, not the instructor), Bloom levels, case studies (problem-solving and
+  descriptive), concept maps, mind maps, T-charts and attribute matrices, lectures, role playing,
+  skimming and scanning, worked examples, recall and application questions, peer feedback, Table 1
+  (U-shape), challenging personalities.
+  Read again 2026-12-10 (same ROSA P copy, fetched 2026-12-10): Table 1 (partner groups, U-shape),
+  breakout rooms, difficulties with course content and challenging personalities, peer feedback steps,
+  recall and application questions, directing questions to a group or a person, assessing learning,
+  assessment checklists, brainstorming, case studies, hands-on practice activities, lectures,
+  think-pair-share.
 - BLM Lesson Planning: Bureau of Land Management National Training Center, Instruction Seminar,
   lesson 4: https://www.ntc.blm.gov/krc/system/files/legacy/uploads/20130/PN%20-%20LESSON_04_LessonPlanning_Dec14.pdf
 - BLM Objectives: lesson 3, Objectives and Assessments:
@@ -59,7 +70,7 @@ names that agency.
   Indiana's adopted edition: https://www.in.gov/dhs/files/PI_Curriculum_2002_National_Guidelines_R01-01-2005.doc
   Glossary (formative, summative, global learner) and the affective evaluation instructions.
 - Yale Poorvu seating guide: https://poorvucenter.yale.edu/ClassroomSeatingArrangements
-- Peyton four-step: description of the method in a peer-reviewed paper,
+- Peyton four-step (no longer used; its facts were cut 2026-12-10 as one method outside the NIC texts): description of the method in a peer-reviewed paper,
   https://pmc.ncbi.nlm.nih.gov/articles/PMC5094089/ (the steps only, none of the study's results).
 - UW-La Crosse objective tests handout: University of Wisconsin-La Crosse, Writing Better Objective Tests:
   https://www.uwlax.edu/globalassets/offices-services/catl/teaching-guides/writing-exams/writing-better-objective-tests-handout.pdf
@@ -102,7 +113,11 @@ names that agency.
   https://www.montana.edu/policy/classroom_copying/
 - U.S. Copyright Office Circular 21, Reproduction of Copyrighted Works by Educators and Librarians:
   https://www.copyright.gov/circs/circ21.pdf (fetched 2026-12-06). The same guidelines in full: single
-  copies, brevity, cumulative effect and prohibitions.
+  copies, brevity, cumulative effect and prohibitions. Read again 2026-12-10 (fetched 2026-12-10):
+  prose excerpt and poem limits, and the off-air recording guidelines (10 school days, 45 days).
+  The PDF's text would not extract, so the guidelines were read in the full text of the same circular
+  on Project Gutenberg, https://gutenberg.org/cache/epub/4318/pg4318-images.html (fetched 2026-12-10):
+  brevity (poem, prose), cumulative effect (same author) and off-air recording points 2, 3 and 6.
 - ED Student Privacy FAQ, parent access to an eligible student's records:
   https://studentprivacy.ed.gov/faq/must-postsecondary-institutions-provide-parent-access-eligible-students-education-records
   (fetched 2026-12-06)
@@ -113,6 +128,9 @@ names that agency.
   https://www.ada.gov/resources/service-animals-2010-requirements/ (fetched 2026-12-06)
 - OSHA eTool, extinguisher use:
   https://osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/use
+- OSHA eTool, extinguisher basics (classes of fire and extinguisher types):
+  https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers/about
+  (fetched 2026-12-10)
 - OSHA Fire Safety fact sheet FS-3527 (08/2020): https://osha.gov/OshDoc/data_General_Facts/FireSafetyN.pdf
 - OSHA QuickFacts 3410, labeling and transfer of chemicals:
   https://www.osha.gov/sites/default/files/publications/OSHAquickfacts-lab-safety-labeling-chemical-transfer.pdf

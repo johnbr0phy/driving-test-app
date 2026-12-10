@@ -15,13 +15,14 @@ import {
 //   Stripe fees  balance transaction fees (USD balance only).
 // One failing source never blocks the others: it shows as an error line.
 
-const VERCEL_TEAM_SLUG = 'johnbr0phys-projects';
+// Team ID, not slug: a slug can be renamed.
+const VERCEL_TEAM_ID = 'team_DSXvMf3fZPQOgWPLFDxqHNxR';
 
 async function vercelCosts(from: string, to: string) {
   const token = process.env.VERCEL_BILLING_TOKEN;
   if (!token) return { status: { state: 'off', note: 'Add VERCEL_BILLING_TOKEN to show Vercel charges.' } as SourceStatus };
   const url = new URL('https://api.vercel.com/v1/billing/charges');
-  url.searchParams.set('slug', VERCEL_TEAM_SLUG);
+  url.searchParams.set('teamId', VERCEL_TEAM_ID);
   url.searchParams.set('from', `${from}T00:00:00.000Z`);
   url.searchParams.set('to', `${to}T00:00:00.000Z`);
   const res = await fetch(url, {
@@ -30,7 +31,16 @@ async function vercelCosts(from: string, to: string) {
     cache: 'no-store',
   });
   if (!res.ok) {
-    return { status: { state: 'error', note: `Vercel answered ${res.status}${res.status === 401 || res.status === 403 ? ': check the token' : ''}.` } as SourceStatus };
+    // Vercel answers 404 (not 403) when the token cannot see the team.
+    let detail = '';
+    try {
+      const body = await res.json();
+      if (typeof body?.error?.message === 'string') detail = ` (${body.error.message.slice(0, 160)})`;
+    } catch { /* not JSON */ }
+    const hint = res.status === 404
+      ? ': the token cannot see the team. Make a token scoped to the johnbr0phy\'s projects team'
+      : res.status === 401 || res.status === 403 ? ': check the token' : '';
+    return { status: { state: 'error', note: `Vercel answered ${res.status}${hint}${detail}.` } as SourceStatus };
   }
   const sums = sumVercelCharges(await res.text());
   return {

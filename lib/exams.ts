@@ -18319,7 +18319,7 @@ const huhorgasz: ExamConfig = {
     guestPrompt: "hogy elmentsd a horgászvizsga-felkészülésed, és lásd, melyik kérdést rontottad el",
     trainingHeading: "Gyakorló témakörök",
     trainingSub: "Négy témakör követi a MOHOSZ horgászvizsga-jegyzetét: okmányok és halőrzés, horgászrend és bánásmód, halfajok, tilalmi idők és méretek. Azonnal látod a helyes választ, a rontott kérdések pedig visszatérnek, amíg meg nem tanulod őket.",
-    testsHeading: "Próbavizsgák · 50 kérdés, kétharmad kell a sikerhez",
+    testsHeading: "Próbavizsgák · 50 kérdés",
     heroSubs: [
       "Négy témakör, négy próbavizsga. Kezdd az Okmányok, halőrök és szankciók témakörrel.",
       "Tanulj egyszerre egy témát, aztán teszteld magad.",

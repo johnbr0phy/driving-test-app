@@ -545,10 +545,50 @@ export const SIGN_BY_QUESTION_ID: Record<string, string> = {
   "BEMOTO-SGN-024": "be/d10",
   "BEMOTO-SPD-004": "be/f1a",
   // End of sign pictures
+  // Hungary state angling exam (huhorgasz): each fish beside the question that describes it.
+  // Public-domain art, sources in tools/practice/fishpics/sources.json. HAL-055 (vaskos csabak) has no free picture.
+  "HUHORG-HAL-001": "hu/fish/ponty.webp",
+  "HUHORG-HAL-002": "hu/fish/compo.webp",
+  "HUHORG-HAL-003": "hu/fish/marna.webp",
+  "HUHORG-HAL-004": "hu/fish/harcsa.webp",
+  "HUHORG-HAL-005": "hu/fish/menyhal.webp",
+  "HUHORG-HAL-007": "hu/fish/voroszarnyu-keszeg.webp",
+  "HUHORG-HAL-009": "hu/fish/deverkeszeg.webp",
+  "HUHORG-HAL-011": "hu/fish/bagolykeszeg.webp",
+  "HUHORG-HAL-012": "hu/fish/szilvaorru-keszeg.webp",
+  "HUHORG-HAL-013": "hu/fish/paduc.webp",
+  "HUHORG-HAL-014": "hu/fish/garda.webp",
+  "HUHORG-HAL-016": "hu/fish/balin.webp",
+  "HUHORG-HAL-019": "hu/fish/kosullo.webp",
+  "HUHORG-HAL-020": "hu/fish/suger.webp",
+  "HUHORG-HAL-021": "hu/fish/csuka.webp",
+  "HUHORG-HAL-024": "hu/fish/angolna.webp",
+  "HUHORG-HAL-026": "hu/fish/jaszkeszeg.webp",
+  "HUHORG-HAL-031": "hu/fish/naphal.webp",
+  "HUHORG-HAL-032": "hu/fish/razbora.webp",
+  "HUHORG-HAL-034": "hu/fish/amur.webp",
+  "HUHORG-HAL-046": "hu/fish/kullo.webp",
+  "HUHORG-HAL-050": "hu/fish/kolonte.webp",
+  "HUHORG-HAL-052": "hu/fish/selymes-durbincs.webp",
+  "HUHORG-HAL-053": "hu/fish/szivarvanyos-okle.webp",
+  "HUHORG-HAL-054": "hu/fish/kurta-baing.webp",
+  "HUHORG-HAL-056": "hu/fish/buco.webp",
 };
 
 export function getSignIdForQuestion(questionId: string): string | null {
   return SIGN_BY_QUESTION_ID[questionId] ?? null;
+}
+
+// Path of a picture under /public/signs. Ids without an extension are SVG signs;
+// raster pictures (fish illustrations) carry their extension in the id.
+export function signImagePath(signId: string): string {
+  return /\.(png|jpe?g|webp)$/.test(signId) ? `/signs/${signId}` : `/signs/${signId}.svg`;
+}
+
+// Fish pictures are long and thin, so they get a wide frame on a white ground
+// instead of the square sign tile, and their alt text is in Hungarian.
+export function isFishPicture(signId: string): boolean {
+  return signId.startsWith("hu/fish/");
 }
 
 // Describe only visible shapes, symbols and printed words. Do not supply the

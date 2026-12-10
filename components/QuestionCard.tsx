@@ -53,7 +53,7 @@ export function QuestionCard({
   return (
     <Card className="w-full">
       <CardHeader>
-        <div className="flex items-start gap-4">
+        <div className="flex flex-wrap md:flex-nowrap items-start gap-4">
           <CardTitle role="heading" aria-level={2} id={headingId} ref={heading} tabIndex={-1} className="text-xl flex-1">{question.question}</CardTitle>
           <QuestionImage questionId={question.questionId} />
         </div>

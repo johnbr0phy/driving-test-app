@@ -15,6 +15,7 @@ const TD = "py-2 px-2 text-right tabular-nums whitespace-nowrap";
 
 const COLORS: Record<CostSource, string> = {
   vercel: "#1f2937",
+  firebase: "#e11d48",
   claude: "#d97706",
   openai: "#0d9488",
   stripe: "#6366f1",
@@ -83,8 +84,8 @@ function CostsView({ data, onRefresh, refreshing, updating }: {
       <div className={`${CARD} mb-3 sm:mb-4`}>
         <h2 className={H2}>Cost a day</h2>
         <p className={SUB}>
-          Vercel&apos;s figures lag by a few hours, and its plan charges land on the day they are billed. Stripe fees are on sales. Fixed bills
-          (Firebase, Resend, the domain) are not included yet.
+          Vercel&apos;s figures lag by a few hours, and its plan charges land on the day they are billed. Firebase is Google Cloud
+          usage after credits. Stripe fees are on sales. Fixed bills (Resend, the domain) are not included yet.
         </p>
         <div className="mt-3 h-64">
           <ResponsiveContainer width="100%" height="100%">

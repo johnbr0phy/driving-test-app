@@ -1,15 +1,19 @@
+import { getApps } from 'firebase-admin/app';
 import type { Firestore } from 'firebase-admin/firestore';
 import { getStripe } from '@/lib/stripe';
 import { monthKey } from '@/lib/apiBudget';
 import {
-  API_DAILY_SINCE, COST_SOURCES, addDailyUsd, costDays, lastDays, sumVercelCharges,
+  API_DAILY_SINCE, COST_SOURCES, addDailyUsd, costDays, lastDays, sumBillingExport, sumVercelCharges,
   type CostSource, type CostsPayload, type SourceStatus,
 } from '@/lib/costs';
 
 // Data for the /admin Costs tab (docs/claude/admin.md, "Costs"): what running
-// the site costs a day, from four places.
+// the site costs a day, from five places.
 //   Vercel       GET /v1/billing/charges with VERCEL_BILLING_TOKEN (a team token
 //                John made; the tab says "off" without it).
+//   Firebase     the Cloud Billing export to BigQuery in the Firebase project,
+//                read with the site's service account ("off" until the
+//                export is turned on in the Google Cloud console).
 //   Claude API   apiSpend/{YYYY-MM}.days (lib/server/apiBudget.ts, aiBudget.ts).
 //   OpenAI API   openaiSpend/{grant}.days (lib/server/aiBudget.ts).
 //   Stripe fees  balance transaction fees (USD balance only).
@@ -46,6 +50,76 @@ async function vercelCosts(from: string, to: string) {
   return {
     status: { state: 'ok', ...(sums.skipped ? { note: `${sums.skipped} rows skipped (not USD or unreadable).` } : {}) } as SourceStatus,
     ...sums,
+  };
+}
+
+const BQ = 'https://bigquery.googleapis.com/bigquery/v2/projects';
+
+async function googleToken(): Promise<{ token: string; projectId: string }> {
+  const app = getApps()[0];
+  const credential = app?.options.credential;
+  const projectId = app?.options.projectId;
+  if (!credential || !projectId) throw new Error('Firebase Admin has no service account.');
+  return { token: (await credential.getAccessToken()).access_token, projectId };
+}
+
+async function bq<T>(token: string, url: string, init?: RequestInit): Promise<T> {
+  const res = await fetch(url, {
+    ...init,
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    signal: AbortSignal.timeout(30_000),
+    cache: 'no-store',
+  });
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(`BigQuery answered ${res.status}: ${String(body?.error?.message ?? '').slice(0, 160)}`);
+  return body as T;
+}
+
+/** The standard billing export table (gcp_billing_export_v1_*) in any dataset of the project. */
+async function findBillingTable(token: string, projectId: string): Promise<string | null> {
+  const ds = await bq<{ datasets?: { datasetReference: { datasetId: string } }[] }>(token, `${BQ}/${projectId}/datasets`);
+  for (const d of ds.datasets ?? []) {
+    const id = d.datasetReference.datasetId;
+    const t = await bq<{ tables?: { tableReference: { tableId: string } }[] }>(token, `${BQ}/${projectId}/datasets/${id}/tables?maxResults=1000`);
+    const table = t.tables?.map((x) => x.tableReference.tableId).find((n) => n.startsWith('gcp_billing_export_v1_'));
+    if (table) return `${projectId}.${id}.${table}`;
+  }
+  return null;
+}
+
+async function firebaseCosts(from: string) {
+  const { token, projectId } = await googleToken();
+  const table = await findBillingTable(token, projectId);
+  if (!table) {
+    return { status: { state: 'off', note: 'Turn on the Cloud Billing export to BigQuery (standard usage cost, into a dataset in the Firebase project).' } as SourceStatus };
+  }
+  // Cost after credits (credits are negative), by the UTC day the usage happened.
+  const query = `SELECT FORMAT_DATE('%F', DATE(usage_start_time)) AS day, currency,
+      SUM(cost) + SUM(IFNULL((SELECT SUM(c.amount) FROM UNNEST(credits) c), 0)) AS usd
+    FROM \`${table}\`
+    WHERE DATE(usage_start_time) >= @from AND project.id = @project
+    GROUP BY day, currency`;
+  const out = await bq<{ jobComplete?: boolean; rows?: { f: { v: unknown }[] }[] }>(token, `${BQ}/${projectId}/queries`, {
+    method: 'POST',
+    body: JSON.stringify({
+      query,
+      useLegacySql: false,
+      timeoutMs: 25_000,
+      parameterMode: 'NAMED',
+      queryParameters: [
+        { name: 'from', parameterType: { type: 'DATE' }, parameterValue: { value: from } },
+        { name: 'project', parameterType: { type: 'STRING' }, parameterValue: { value: projectId } },
+      ],
+    }),
+  });
+  if (!out.jobComplete) throw new Error('The billing query did not finish in time.');
+  const sums = sumBillingExport((out.rows ?? []).map((r) => ({ day: r.f[0]?.v, currency: r.f[1]?.v, usd: r.f[2]?.v })));
+  return {
+    status: {
+      state: 'ok',
+      note: `Google adds usage to the export several times a day, so the last day or two fill in late.${sums.skipped ? ` ${sums.skipped} rows skipped (not USD).` : ''}`,
+    } as SourceStatus,
+    byDay: sums.byDay,
   };
 }
 
@@ -98,14 +172,16 @@ export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<
   const tomorrow = new Date(Date.parse(`${days[days.length - 1]}T00:00:00.000Z`) + 86_400_000).toISOString().slice(0, 10);
   const months = [...new Set(days.map((d) => d.slice(0, 7)))];
 
-  const [v, s, a] = await Promise.allSettled([vercelCosts(from, tomorrow), stripeFees(from), apiCosts(db, months)]);
+  const [v, f, s, a] = await Promise.allSettled([vercelCosts(from, tomorrow), firebaseCosts(from), stripeFees(from), apiCosts(db, months)]);
   const vercel = settled(v, 'vercel');
+  const firebase = settled(f, 'firebase');
   const stripe = settled(s, 'stripe');
   const api = a.status === 'fulfilled' ? a.value : null;
   if (!api) console.error('[admin/costs] api ledger:', (a as PromiseRejectedResult).reason);
 
   const bySource: Record<CostSource, Record<string, number>> = {
     vercel: ('byDay' in vercel && vercel.byDay) || {},
+    firebase: ('byDay' in firebase && firebase.byDay) || {},
     claude: api?.claude ?? {},
     openai: api?.openai ?? {},
     stripe: ('byDay' in stripe && stripe.byDay) || {},
@@ -125,7 +201,7 @@ export async function buildCostsAdmin(db: Firestore, now = new Date()): Promise<
 
   return {
     days: rows,
-    sources: { vercel: vercel.status, claude: apiStatus, openai: apiStatus, stripe: stripe.status },
+    sources: { vercel: vercel.status, firebase: firebase.status, claude: apiStatus, openai: apiStatus, stripe: stripe.status },
     vercelServices: Object.entries(('byService' in vercel && vercel.byService) || {})
       .map(([name, cents]) => ({ name, cents }))
       .filter((r) => r.cents !== 0)

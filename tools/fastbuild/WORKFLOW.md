@@ -315,7 +315,16 @@ Check this against the first run's numbers and record them in the run log.
   login, so a full research start was spent to find that out). One fetch of the code or
   standard the outline names; when it needs a login or a purchase the exam is listed as
   "needs <document>" for John and not started. The same applies to other paid codes (ICC,
-  NFPA, API, ASME).
+  NFPA, API, ASME). It also applies to a site that blocks automated reading: on Dec 10 2026
+  ascpmla was picked again and spent four searches to find ascp.org still returning 403. An exam
+  whose `FAILED.md` says `blocked` is not picked again until the named document is in its folder.
+
+- Stop re-picking exams the fact gate defers twice on the same soft category (Dec 10 2026).
+  coa (deferred Dec 7 twice and Dec 10, history taking one fact short) and cosmoinstructor
+  (Dec 6 and Dec 10, five teaching segments short) failed again because their top-up facts were
+  cut for the same reasons as the first draft: common sense, or one manual's rule of thumb (BLM,
+  NHI, Idaho POST). John decides, per exam: drop it, or build it with the short categories' pools
+  cut to what their approved facts carry (the outline weights then no longer match).
 
 - Source list before research, for exams with several papers and for saved drafts (Dec 7
   2026, hutruck). Its 10 searches went on the syllabus, the road and fire law, brakes and cargo,
@@ -388,3 +397,4 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-08 | nojeger (Norway, finished by hand) | 1 | none | Only the blind read was missing. A reader that saved its answers every 20 items finished all 200 (0.975). The fixes also checked the bank against the hunting law in force from 1 July 2026. Two reworded stems failed the re-read and were replaced from approved facts: shortening a stem had dropped the condition its key needed. |
 | 2026-12-08 | quality pass on live tests (`quality-pass-tests.js`): ihsile, nbefuneral, ncccorigger for closeness to the real exam; accama, carssteam for the source check they missed | 5 | none | Accurate questions from side documents, which no gate judged. An audit of all 200 in each listed 46, 39 and 31 to replace and 75, 18 and 47 to reword. The source check found 4 and 2 faults in the other two, one of them a wrong key (accama payback timing). Open: rigger voice questions 005 and 006 overlap; funeral restorative art and embalming chemistry stay thin without the paid texts. |
 | 2026-12-10 | fltlsae, flcam, cble, huhorgasz, huvadasz (nbrctmc dropped as retired again) | 2 (cble, huhorgasz) | fltlsae, huvadasz (fact gate: one segment 19 of 22 after a top-up whose five facts all failed, most of them cut facts written again), flcam (blind review: FLCAM-BUD-009 still disagreed after 3 fix rounds) | Common-sense facts again (the compliant answer, an obvious ban, the cautious or humane step, a name that gives the meaning away), then the exam's own admin (admission, certificates, appeals, practical pass rules), worked examples of facts on the sheet, one manual's rule of thumb, and duties of another role (hunt organiser, warden, regulator, adjuster). In questions, stems missing a condition, keys or explanations stronger than the source, and an older version of a rule giving a second answer (cble, flcam). Options-only 52% (cble) and 26% (huhorgasz); blind 0.96 and 0.925 on first read, 2 and 1 fix rounds; source check 3 findings each. |
+| 2026-12-10 | ascpmla, cosmoinstructor, coa, cpo | 1 (cpo) | ascpmla (blocked: ascp.org returns 403, MLA guideline not on the blob host), cosmoinstructor (fact gate: five segments short after a top-up, 19 top-ups cut), coa (fact gate: history taking one fact short after a top-up) | Common-sense facts and one manual's rule of thumb or preferred technique, named or not (cosmoinstructor: BLM, NHI, Idaho POST), then duties of the employer, school, owner or prescriber, and facts that restate or mirror another. The top-ups repeated the first round's faults. In cpo questions, giveaway shapes: a lone unconditional or safe-sounding key, the most specific option as key, a key combining two options. Options-only 32%, blind 0.945 on first read, 3 fix rounds; source check 4 findings. |

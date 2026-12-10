@@ -16,10 +16,9 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
 - Fetch the exam owner's own documents: current outline or blueprint with weights and revision
   date, candidate handbook (questions, time, pass mark), the law, standard or manual it points to.
   Check the owner's news page for a newer outline.
-- **Searches are shared by the whole run**: keep to your prompt's cap and follow links from pages
-  you open. After the outline, find one source for every paper and large topic, the hardest to
-  find first (service and communication before the law), before a second for any (Dec 7 to 8
-  2026, hutruck, nodrosje: deferred, part of the outline had no source).
+- **Searches are shared**: keep to your cap; follow links from pages you open. After the outline,
+  find one source for every paper and large topic, hardest first, before a second for any
+  (hutruck, nodrosje: deferred, part of the outline had no source).
 - Every fact in a question traces to a primary source you read. Prep sites, forums and AI answers
   never confirm a fact. Never use official sample, past or commercial questions, even reworded.
 - Skip what changes often or is disputed (fees, fines, indexed amounts, office-holders, pending
@@ -35,8 +34,8 @@ Never edit shared files or run git, npm install, next build or the scaffolder.
   `failed: blocked: needs <document>`, never a bank from memory (acsmcpt, nicetfa1).
 - **Same exam under another name.** If the owner's exam is the same paper as one Tigertest already
   has, return `failed: duplicate: <existing id>`.
-- **Copies of official documents** (a handbook hosted by a training provider) count only when
-  they are the owner's document word for word; record the owner, issue and date beside the URL.
+- **Copies of official documents** (on a training provider's site) count only when word for word
+  the owner's; record owner, issue and date beside the URL.
 - **One jurisdiction at a time.** A national course with state rules tests the national content.
   A state figure goes in only with the state named in the stem, and only when that state's
   course teaches it.
@@ -58,7 +57,7 @@ what words mean. Mix the types.
 1. **A trained candidate knows it and an untrained adult would get it wrong.** If the sensible,
    safe or compliant answer is the fact ("they must be trained", "as soon as possible", "follow
    workplace policy", "call for help"), it tests nothing. Look for the number, the distance, the
-   time, the order of steps, who does what, which rule fits which case. Shapes cut most: arithmetic where
+   time, the order of steps, who does what, which rule fits which case. Cut most: arithmetic where
    the fact gives every number (test the rate, not 5% of 800); a meaning the name gives away
    ("annual" inspection, double block and bleed, test-retest, batch cost); the only sensible
    order (order, goods, invoice); a fact that states its own reason; the compliant or fair
@@ -78,10 +77,10 @@ what words mean. Mix the types.
    the worker does, not figures for planners, designers or approvers (notice periods,
    traffic-volume thresholds, approval lead times, equipment specs), nor for makers, installers,
    the employer or the insurer (proof tests, design dimensions, spacing and siting distances,
-   labelling, records, notices, form filing), nor deadlines and limits that bind an authority,
-   warden, doctor or court, nor another role's duty (hunt organiser, reserve analyst, adjuster),
-   nor rules for a class the licence does not cover (Dec 7 to 10 2026, 14 exams; last flcam,
-   huhorgasz, huvadasz).
+   labelling, records, notices, form filing, staffing thresholds), nor deadlines, limits and
+   choices that bind an authority, warden, school, registrar, prescriber, doctor or court, nor another
+   role's duty (hunt organiser, reserve analyst, adjuster), nor rules for a class the licence does
+   not cover (Dec 7 to 10 2026, 17 exams; last flcam, huhorgasz, huvadasz, coa, cpo, cosmoinstructor).
    A professional or expert exam tests choices between workable designs under two or more
    constraints, not recall from the tier below (awssap); set its `caseShareMin` to 0.6 or more in
    `topics.json`. At every level, no fact twice: no worked example of a formula on the sheet, no fact that restates part of another,
@@ -97,11 +96,11 @@ what words mean. Mix the types.
    manual the exam is set from: then fact and stem name that manual ("S-12 guide: ..."), also
    where a national code or agency may differ (NFPA 25, USDA).
    Never a universal rule: a maker's limit, one insurer's policy figure or class label (sgcomgi:
-   naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), one contract's specification, or
+   naming the insurer in the stem does not make it exam content), one manual's label, classification, rule of thumb or preferred technique (a knot, a riding or braking style: nobat, nomc), even with the manual named unless the exam is set from it (Dec 10 2026, cosmoinstructor: BLM, NHI, Idaho POST; coa), one contract's specification, or
    another country's glossary term or authority. A threshold, cut-off, age band or time range that
    standard texts give differently (cold shock, night vision, a historical period) fails unless the
-   fact names its source (8 exams; last nobat, nosamfunn). A figure from an edition over five years old is checked against the
-   owner's current page. Could a candidate taught from another standard text dispute it?
+   fact names its source (8 exams; last nobat, nosamfunn). A rule or figure from an edition over five years old is checked against
+   the current page (coa: 1997 E/M history counts, replaced 2021). Could a candidate taught from another standard text dispute it?
 
 Then read the sheet once with each fact's subject covered: any fact you could guess goes. Run
 `python3 -I tools/fastbuild/check_facts.py tools/next100/<id>` until it passes, and stop.
@@ -123,8 +122,9 @@ fill it from a neighbouring trade.
 
 **Replacing cut facts**: drop a cut fact rather than replace it while the category still meets the 60% count. A
 replacement is a number, role or case rule from a source already read, never a new definition or
-theory, checked against all five tests, and never a cut fact brought back reworded, split or merged
-(Dec 10 2026, fltlsae, huvadasz: deferred on such top-ups). The gate's last round drops what still fails;
+theory, checked against all five tests and against every reason the gate gave in round one, and
+never a cut fact brought back reworded, split or merged (Dec 10 2026: fltlsae, huvadasz, coa and
+cosmoinstructor all deferred on such top-ups). The gate's last round drops what still fails;
 only a category under its count or an empty topic defers the exam.
 
 ## 3. Spec
@@ -150,9 +150,8 @@ then three wrong options of the same shape and length.
 - **Plain words**: a learner gets every stem and option on the first read. Ask directly ("What
   does loss measure?"), never by category label ("Which landscape component is that algorithm?",
   "What distinguishes X?"). Options name a thing or action, not a nominalised category.
-  Keep exam terms, cut filler. Fix a cue or echo by changing distractors, never by making wording more abstract.
-  `.claude/skills/exam-bank/references/plain-language.md` has examples. Write whole sentences,
-  no dropped articles or verbs.
+  Keep exam terms, cut filler. Fix a cue or echo by changing distractors, never by abstracting.
+  Examples: `.claude/skills/exam-bank/references/plain-language.md`. Whole sentences.
 - **One reading per stem** (Dec 6 to 7 2026: accama, carssteam, sgcomgi, flpersonal): the stem
   names what it asks about, never "the two" things only the options name or an unclear "it". Give
   each quantity its own clause. Cut any qualifier that needs a second read. A case that needs more
@@ -210,8 +209,8 @@ then three wrong options of the same shape and length.
   stems do not get "a day" options.
 - **No option set shared between questions.**
 - **Never point at options by position** ("the last one", "Choice B"): the app shuffles them.
-- **Never ask about the test itself** (question count, pass mark, time, booking, retakes).
-- Explanations 1 to 3 sentences, cite standards by name, not paragraph number, unless checked.
+- **Never ask about the test itself** (count, pass mark, time, booking, retakes).
+- Explanations 1 to 3 sentences; cite standards by name, not paragraph unless checked.
   An explanation claims no more than its source says: no "always", "never", "every" or extra
   figure, and a main rule with a legal exception is called the main rule (nodrosje).
 
@@ -222,7 +221,7 @@ Then run:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --category <key>
 ```
-WARN lines are noisy on one category: fix them if cheap. When all categories are written:
+WARN lines are noisy on one category: fix if cheap. When all categories are written:
 ```bash
 python3 -I tools/fastbuild/check_bank.py tools/next100/<id> --require-facts
 ```

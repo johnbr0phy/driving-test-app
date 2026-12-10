@@ -44,6 +44,17 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cpo: {
+    answer:
+      "The Certified Pool & Spa Operator (CPO) certification is run by the Pool & Hot Tub Alliance (PHTA). You take a 16-hour course, either two classroom days or an online part plus one class day, and then pass the CPO exam. No industry experience is required, and the certification is valid for 5 years.",
+    rows: [
+      { label: "Course", value: "16 hours: two classroom days, or online plus one class day" },
+      { label: "Experience needed", value: "None; complete the course and pass the exam" },
+      { label: "Valid for", value: "5 years" },
+    ],
+    basedOn: "PHTA's Certified Pool & Spa Operator page, course listing and Certification Policy Handbook, checked December 2026",
+    source: { name: "PHTA: Certified Pool & Spa Operator (CPO)", url: "https://www.phta.org/education-certification/certification/phta-certified-pool-service-professional-pathway/certified-pool-spa-operator-cpo/" },
+  },
   huhorgasz: {
     answer:
       "Anyone in Hungary who wants a youth or adult state angling licence (állami horgászjegy) must pass the state angling exam (állami horgászvizsga). It is compulsory from age 15 and can be taken from age 10; children under 15 can get a free licence without it. The exam is free, taken electronically in MOHOSZ's HORINFO system on dates set by the county angling associations, after online registration. It covers fishing law and the national angling rules and includes identifying fish from pictures.",

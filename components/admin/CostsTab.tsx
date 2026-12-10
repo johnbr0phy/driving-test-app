@@ -43,12 +43,15 @@ function CostsView({ data, onRefresh, refreshing, updating }: {
   const rows = data.days;
   const last7 = rows.slice(-7);
   const last30 = rows.slice(-30);
-  const monthTotal = COST_SOURCES.reduce((n, s) => n + data.monthToDate[s], 0);
+  const monthTotal = COST_SOURCES.reduce((n, s) => n + (data.monthToDate?.[s] ?? 0), 0);
   const newestFirst = [...rows].reverse();
   const dayRows = useTopN(newestFirst);
-  const serviceRows = useTopN(data.vercelServices);
+  const services = data.vercelServices ?? [];
+  const serviceRows = useTopN(services);
+  // A source the payload lacks (an older cached copy) reads as not set up, never a crash.
+  const status = (s: CostSource) => data.sources?.[s] ?? { state: "off" as const, note: "No data yet. Press Refresh." };
   const chart = rows.map((r) => ({ ...r, label: fmtDay(r.day) }));
-  const notes = COST_SOURCES.filter((s) => data.sources[s].state !== "ok" || data.sources[s].note)
+  const notes = COST_SOURCES.filter((s) => status(s).state !== "ok" || status(s).note)
     .filter((s, i, all) => s !== "openai" || !all.includes("claude"));
 
   return (
@@ -71,10 +74,10 @@ function CostsView({ data, onRefresh, refreshing, updating }: {
         <div className={`${CARD} mb-3 sm:mb-4`}>
           <ul className="space-y-1 text-sm">
             {notes.map((s) => (
-              <li key={s} className={data.sources[s].state === "error" ? "text-red-600 dark:text-red-400" : "text-gray-600 dark:text-gray-300"}>
+              <li key={s} className={status(s).state === "error" ? "text-red-600 dark:text-red-400" : "text-gray-600 dark:text-gray-300"}>
                 <span className="font-medium">{s === "claude" ? "Claude and OpenAI API" : COST_SOURCE_LABELS[s]}:</span>{" "}
-                {data.sources[s].state === "off" ? "not set up. " : data.sources[s].state === "error" ? "could not load. " : ""}
-                {data.sources[s].note}
+                {status(s).state === "off" ? "not set up. " : status(s).state === "error" ? "could not load. " : ""}
+                {status(s).note}
               </li>
             ))}
           </ul>
@@ -119,7 +122,7 @@ function CostsView({ data, onRefresh, refreshing, updating }: {
                 <tr key={r.day} className={`${ROW} text-gray-900 dark:text-gray-50`}>
                   <td className={`py-2 pr-2 whitespace-nowrap ${STICKY_COL}`}>{fmtDay(r.day)}</td>
                   <td className={`${TD} font-semibold`}>{fmtUsd(r.total)}</td>
-                  {COST_SOURCES.map((s) => <td key={s} className={TD}>{fmtUsd(r[s])}</td>)}
+                  {COST_SOURCES.map((s) => <td key={s} className={TD}>{fmtUsd(r[s] ?? 0)}</td>)}
                 </tr>
               ))}
             </tbody>
@@ -128,7 +131,7 @@ function CostsView({ data, onRefresh, refreshing, updating }: {
         <ShowAllButton hidden={dayRows.hidden} all={dayRows.all} onToggle={dayRows.toggle} noun="more days" />
       </div>
 
-      {data.vercelServices.length > 0 && (
+      {services.length > 0 && (
         <div className={CARD}>
           <h2 className={H2}>Vercel by service, last {rows.length} days</h2>
           <ul className="mt-3 space-y-1 text-sm">

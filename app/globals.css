@@ -9469,6 +9469,20 @@
     --brand-gradient-to: 237 40% 96%;
   }
 
+  /* Hungarian state angling exam (állami horgászvizsga) theme: dark reed green */
+  [data-theme="huhorgasz"] {
+    --brand: 152 10% 22%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 152 40% 96%;
+    --brand-hover: 152 10% 18%;
+    --brand-dark: 152 10% 16%;
+    --brand-darker: 152 5% 13%;
+    --brand-muted: 152 30% 68%;
+    --brand-border: 152 30% 80%;
+    --brand-border-light: 152 25% 90%;
+    --brand-gradient-to: 142 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -9515,6 +9529,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="huhorgasz"] {
+    --brand: 152 10% 43.5%;
+    --brand-hover: 152 10% 35.5%;
+    --brand-light: 152 40% 13%;
+    --brand-gradient-to: 142 40% 11%;
+    --brand-border-light: 152 25% 24%;
+    --brand-border: 152 30% 34%;
+    --brand-muted: 152 30% 45%;
+    --brand-dark: 152 10% 65%;
+    --brand-darker: 152 5% 78%;
   }
 
   .dark [data-theme="cble"] {

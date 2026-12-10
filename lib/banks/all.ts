@@ -521,3 +521,4 @@ import "./nosamfunn";
 import "./nojeger";
 import "./nodrosje";
 import "./cble";
+import "./huhorgasz";

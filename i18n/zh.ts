@@ -242,6 +242,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    hhJogszabaly: "Licences, Documents & Catch Log",
+    hhTilalom: "Closed Seasons, Size & Catch Limits",
+    hhHorgaszrend: "Angling Rules & Banned Methods",
+    hhHalfajok: "Fish Identification",
+    hhBanasmod: "Humane Handling & Angling Methods",
+    hhHalorzes: "Fish Wardens, Inspections & Sanctions",
     cbleEntry: "Entry, Entry Summary & Bonds",
     cbleSpecial: "Foreign Trade Zones, Warehouses & Drawback",
     cbleMarking: "Marking, IPR, Quota & Partner Agencies",

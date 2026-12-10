@@ -44,6 +44,20 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  huhorgasz: {
+    answer:
+      "Anyone in Hungary who wants a youth or adult state angling licence (állami horgászjegy) must pass the state angling exam (állami horgászvizsga). It is compulsory from age 15 and can be taken from age 10; children under 15 can get a free licence without it. The exam is free, taken electronically in MOHOSZ's HORINFO system on dates set by the county angling associations, after online registration. It covers fishing law and the national angling rules and includes identifying fish from pictures.",
+    rows: [
+      { label: "Run by", value: "MOHOSZ and its county associations, in the HORINFO system" },
+      { label: "Compulsory", value: "From age 15, for the youth or adult licence" },
+      { label: "Earliest age", value: "10 (under 14 with a guardian's written consent)" },
+      { label: "Format", value: "Electronic multiple choice, including fish identification from pictures" },
+      { label: "Cost", value: "Free when taken electronically" },
+      { label: "Tigertest practice tests", value: "4 x 50 questions in Hungarian" },
+    ],
+    basedOn: "MOHOSZ's HORINFO help pages on the state angling exam, the MOHOSZ study text (2023 edition) and the 133/2013 VM decree as in force from 2025, checked December 2026",
+    source: { name: "HORINFO: Állami horgászvizsga (in Hungarian)", url: "https://support.horinfo.hu/698261-%C3%81llami-horg%C3%A1szvizsga" },
+  },
   cble: {
     answer:
       "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in April and October, and candidates may bring approved paper references such as the HTSUS and Title 19 of the Code of Federal Regulations.",

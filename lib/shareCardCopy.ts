@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  huhorgasz: { title: "Hungarian Angling Exam", description: "Practise closed seasons, minimum sizes, catch limits, angling rules and fish identification in Hungarian for the állami horgászvizsga." },
   cble: { description: "Practice for the CBP Customs Broker License Exam: entry, classification, valuation, drawback, FTZs and broker compliance, with the real 75% pass mark." },
   nodrosje: { title: "Norway Taxi Driver Theory Test", description: "Practise traffic rules, passenger safety, first aid, fares and service in Norwegian for the taxi driver theory test." },
   nojeger: { title: "Norwegian Hunting Exam", description: "Practise safe hunting, firearms, game species, hunting law and tracking in Norwegian for jegerprøven." },

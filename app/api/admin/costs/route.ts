@@ -14,7 +14,8 @@ export async function GET(request: NextRequest) {
   if (denied) return denied;
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: 'costs',
+      // Bump the version when CostsPayload changes shape, so an old cached copy is never served.
+      key: 'costs-v2',
       ttlMs: 3_600_000,
       staleMs: 7 * 24 * 3_600_000,
       refresh: wantsRefresh(request),

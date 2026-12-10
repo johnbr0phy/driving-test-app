@@ -31,14 +31,15 @@ async function vercelCosts(from: string, to: string) {
     cache: 'no-store',
   });
   if (!res.ok) {
-    // Vercel answers 404 (not 403) when the token cannot see the team.
+    // Vercel answers 404 for token problems too (seen: "Plan not found." from a
+    // token not tied to the team's billing), so show its own message.
     let detail = '';
     try {
       const body = await res.json();
       if (typeof body?.error?.message === 'string') detail = ` (${body.error.message.slice(0, 160)})`;
     } catch { /* not JSON */ }
     const hint = res.status === 404
-      ? ': the token cannot see the team. Make a token scoped to the johnbr0phy\'s projects team'
+      ? ': check that VERCEL_BILLING_TOKEN is a token scoped to the johnbr0phy\'s projects team'
       : res.status === 401 || res.status === 403 ? ': check the token' : '';
     return { status: { state: 'error', note: `Vercel answered ${res.status}${hint}${detail}.` } as SourceStatus };
   }

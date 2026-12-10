@@ -64,27 +64,31 @@ what words mean. Mix the types.
    order (order, goods, invoice); a fact that states its own reason; the compliant or fair
    answer (report to HMRC, disclose the charge, deduct salvage from a claim).
    Keep a named term only when its everyday meaning would mislead. Lay first aid, public safety
-   advice, school biology and patient leaflets fail too, as do a duty the title gives away, a list whose every item is a sensible inclusion, visible damage that takes gear out of service, a ban on something plainly unfit, and the
-   cautious step itself (discard it, change it): test the limit that triggers it. In licence and
+   advice, school biology and patient leaflets fail too, as do a duty the title gives away, a list
+   whose every item is sensible, visible damage that takes gear out of service, a ban on something
+   plainly unfit, and the cautious step itself (discard it, change it): test the limit that triggers it. In licence and
    civics exams, so do the considerate or humane act, an obvious ban and what any resident knows
-   (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 8 2026,
-   25 exams; last nojeger, nodrosje).
+   (parliament passes laws); test who yields, the distance, the exception (Dec 6 to 10 2026,
+   28 exams; last fltlsae, huhorgasz, huvadasz).
 2. **The candidate uses it on the job or in the real exam.** Not a regulation, clause, part or
-   unit number, a course code, an appendix letter, an accreditation date or a document's history.
+   unit number, a course code, an appendix letter, an accreditation date or a document's history,
+   nor the exam's own admin: admission forms, certificates, appeals, the practical part's pass
+   rule (Dec 10 2026, cble, huhorgasz, huvadasz).
 3. **It is at the candidate's level, neither above nor below.** A course for workers tests what
    the worker does, not figures for planners, designers or approvers (notice periods,
    traffic-volume thresholds, approval lead times, equipment specs), nor for makers, installers,
    the employer or the insurer (proof tests, design dimensions, spacing and siting distances,
    labelling, records, notices, form filing), nor deadlines and limits that bind an authority,
-   doctor or court, nor rules for a class the licence does not cover
-   (Dec 7 to 8 2026, 11 exams; last nojeger, nodrosje).
+   warden, doctor or court, nor another role's duty (hunt organiser, reserve analyst, adjuster),
+   nor rules for a class the licence does not cover (Dec 7 to 10 2026, 14 exams; last flcam,
+   huhorgasz, huvadasz).
    A professional or expert exam tests choices between workable designs under two or more
    constraints, not recall from the tier below (awssap); set its `caseShareMin` to 0.6 or more in
    `topics.json`. At every level, no fact twice: no worked example of a formula on the sheet, no fact that restates part of another,
    its mirror case, or what follows once its limit is passed.
 4. **It is the field's settled rule, not one study's result** (one incident story,
    one article's data table or example figure), and no
-   claimed share or percentage, even from a review ("up to 80% of wear", "about half of
+   ranking ('most often found', fltlsae) or claimed share or percentage, even from a review ("up to 80% of wear", "about half of
    patients").
 5. **It is stable and single-valued.** Facts that change (cloud limits, product defaults) are
    checked against the current official page and dated. Facts that vary by maker, state or
@@ -119,7 +123,8 @@ fill it from a neighbouring trade.
 
 **Replacing cut facts**: drop a cut fact rather than replace it while the category still meets the 60% count. A
 replacement is a number, role or case rule from a source already read, never a new definition or
-theory, checked against all five tests. The gate's last round drops what still fails;
+theory, checked against all five tests, and never a cut fact brought back reworded, split or merged
+(Dec 10 2026, fltlsae, huvadasz: deferred on such top-ups). The gate's last round drops what still fails;
 only a category under its count or an empty topic defers the exam.
 
 ## 3. Spec
@@ -153,15 +158,15 @@ then three wrong options of the same shape and length.
   each quantity its own clause. Cut any qualifier that needs a second read. A case that needs more
   than two condition sentences gets simpler facts, not a longer stem.
 - **The stem states every condition the key depends on** (Nov to Dec 2026 audit): the Act or
-  standard, the jurisdiction, the version, the deciding detail of the case. A key that is right
+  standard, the jurisdiction, the version in force, the deciding detail of the case. A key that is right
   "usually" is a second defensible answer.
   For any key from a law, regulation or policy, reread the whole clause and the rules that override
   it. Fact and stem name the case (line of business, ordinary season, transport or storage) and rule
   out each exception, local variation or extension that would change the key or make a wrong option
-  right, in one short clause (Dec 7 to 8 2026, 6 exams; last nojeger, nodrosje).
-- **The key says what the source says**, no wider and no narrower (Dec 7 2026,
-  6 exams; last sgcomgi, flpersonal): keep the source's conditions, check each direction word (left or right,
-  raise or lower) against the page, and never call one of two allowed methods the rule.
+  right, in one short clause (Dec 7 to 10 2026, 9 exams; last flcam, cble, huhorgasz).
+- **Fact and key say what the source says**, no wider, narrower or stronger ('reduced ability',
+  not 'loses the ability') (Dec 7 to 10 2026, 9 exams; last fltlsae, flcam, huhorgasz): keep its
+  conditions, check each direction word against the page, never call one of two methods the rule.
 - **Stems** 12 to 18 words median, no made-up scenario around a plain fact, no stacked qualifiers.
   When the real exam is built on cases (clinical exams), 60% or more are short cases whose details
   decide the answer, median 16 to 20 words; set `caseShareMin` in `topics.json`.
@@ -173,10 +178,9 @@ then three wrong options of the same shape and length.
   qualifier on a distractor.
 - **Applied stems**: at least 15% of stems are a short case, a calculation, or a NOT/EXCEPT/first-step
   item.
-- **No repeats**: each concept at most twice in the bank, never the same key text more than 3 times,
-  and no near-duplicate stems. Two questions on one fact ask different things: neither is the
+- **No repeats**: each concept at most twice, a key text at most 3 times, no near-duplicate stems. Two questions on one fact ask different things: neither is the
   other reversed or states the other's answer (Dec 7 2026, hazwoper).
-- **Scope**: only test what sources.md says is in scope; do not drift into a neighbouring syllabus.
+- **Scope**: only what sources.md puts in scope, never a neighbouring syllabus.
 - **Key never echoes the stem**: if a stem word appears in the key, reword, or use it in wrong
   options too.
 - **Exactly one defensible answer** (Dec 6 2026, 3 exams): a numeric distractor never
@@ -184,7 +188,7 @@ then three wrong options of the same shape and length.
   support; no distractor that is a real practice,
   technique or cause another text teaches (3 exams). A distractor from the same law or sheet is
   checked against the stem: not another item on the same list, nor true under a neighbouring
-  section or after a later change (Dec 8 2026: nobat, nosamfunn, nojeger). For "first step"
+  section or an older or newer version (Dec 8 to 10 2026: nobat, nojeger, flcam, cble). For "first step"
   items and wherever figures or guidance differ by source or version, name the source in the
   stem (ncle, nbefuneral).
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
@@ -204,7 +208,7 @@ then three wrong options of the same shape and length.
   at fix time.
 - **Stem and options match in kind**: a stem asking for a job gets jobs, not objects; "per session"
   stems do not get "a day" options.
-- **Every question its own options**: no option set shared between questions.
+- **No option set shared between questions.**
 - **Never point at options by position** ("the last one", "Choice B"): the app shuffles them.
 - **Never ask about the test itself** (question count, pass mark, time, booking, retakes).
 - Explanations 1 to 3 sentences, cite standards by name, not paragraph number, unless checked.
@@ -238,20 +242,15 @@ The bank is written in the exam's language from the start, never translated from
 - **Questions**: stems, options and explanations all in the exam's language, in the wording the
   real exam and its law use (the statutory term, not a calque from English). Address the reader
   the way the real paper does (German "Sie"), with correct spelling: umlauts, ß, accents and the
-  language's own quotation and decimal style ("6,5 mm", "1.000 J"). Type the
-  characters (UTF-8), never escape or strip them.
+  language's own quotation and decimal style ("6,5 mm", "1.000 J"), typed as UTF-8.
 - **Every rule in sections 2 and 4 still holds** in that language, including no "all of the above"
-  ("Alle Antworten sind richtig", "toutes les réponses"). The validator scales length limits per language (German options may run about 30%
-  longer than the English range).
+  ("Alle Antworten sind richtig", "toutes les réponses"). Length limits scale per language.
 - **Applied stems** count as a number, a case sentence before the question, or a negative or
   first-step item in that language ("nicht", "zuerst").
-- **Spec**: `language`, `locale` and `english` (English name, short name and full name ending
-  "..., in German"); `name`, labels, set names, all of `copy` and all of `landing` in the exam's
-  language; each category also gets `english`. `catalog`, `facts`, `shareCard` and
-  `blueprintComment` stay English. Fields: `tools/fastbuild/SPEC.md`, "Native-language exams";
-  copy the shape of `tools/fastbuild/example.native.spec.json`.
-- The landing follows section 3 in that language; the brand is written "Tigertest".
-  `check_bank.py` checks the bank in the spec's `language`; section 5 is unchanged.
+- **Spec**: fields in `tools/fastbuild/SPEC.md`, "Native-language exams"; copy the shape of
+  `tools/fastbuild/example.native.spec.json`. `catalog`, `facts`, `shareCard` and
+  `blueprintComment` stay English; the rest is in the exam's language, with `english` names.
+- The landing follows section 3; the brand is "Tigertest". Section 5 is unchanged.
 
 ## Return
 Two stops, because the fact gate sits between them:

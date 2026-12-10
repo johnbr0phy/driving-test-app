@@ -300,7 +300,7 @@ async function main() {
     .slice(0, 60);
   const faqCache = new Map<string, string[]>();
   {
-    const urls = [...new Set(questionRows.map((q) => top(q).page))].filter((u) => u.startsWith(SITE));
+    const urls = [...new Set(questionRows.map((q) => top(q).page))].filter((u) => u === SITE || u.startsWith(`${SITE}/`));
     let i = 0;
     await Promise.all(
       Array.from({ length: 4 }, async () => {

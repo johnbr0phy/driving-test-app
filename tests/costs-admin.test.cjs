@@ -23,11 +23,30 @@ test('Vercel charge rows sum by billing day and by service, in cents', () => {
   assert.equal(out.skipped, 2);
 });
 
+test('Google billing export rows sum by day, in cents, USD only', () => {
+  const out = C.sumBillingExport([
+    { day: '2026-12-08', currency: 'USD', usd: '1.004' },
+    { day: '2026-12-08', currency: 'USD', usd: -0.5 },
+    { day: '2026-12-09', currency: 'USD', usd: 0.25 },
+    { day: '2026-12-09', currency: 'EUR', usd: 9 },
+    { day: 'bad', currency: 'USD', usd: 1 },
+  ]);
+  assert.deepEqual(out.byDay, { '2026-12-08': 50, '2026-12-09': 25 });
+  assert.equal(out.skipped, 2);
+});
+
+test('Firebase costs come from the billing export with the service account, never a key in the code', () => {
+  const server = read('lib/server/costsAdmin.ts');
+  assert.match(server, /gcp_billing_export_v1_/);
+  assert.match(server, /credential\.getAccessToken\(\)/);
+  assert.match(server, /project\.id = @project/);
+});
+
 test('days fill every source, with totals', () => {
   const days = C.lastDays(3, new Date('2026-12-09T15:00:00Z'));
   assert.deepEqual(days, ['2026-12-07', '2026-12-08', '2026-12-09']);
   const claude = C.addDailyUsd({}, { '2026-12-08': 1.256, '2026-12-09': 0.1 });
-  const rows = C.costDays(days, { vercel: { '2026-12-07': 300 }, claude, openai: {}, stripe: { '2026-12-09': 59 } });
+  const rows = C.costDays(days, { vercel: { '2026-12-07': 300 }, firebase: {}, claude, openai: {}, stripe: { '2026-12-09': 59 } });
   assert.deepEqual(rows.map((r) => r.total), [300, 126, 69]);
   assert.equal(C.sumRows(rows, 'stripe'), 59);
 });

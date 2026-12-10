@@ -2,11 +2,12 @@
 // Pure functions only, so tests load this without Firebase, Stripe or Vercel.
 // Every amount is US cents, like the revenue figures elsewhere in /admin.
 
-export const COST_SOURCES = ["vercel", "claude", "openai", "stripe"] as const;
+export const COST_SOURCES = ["vercel", "firebase", "claude", "openai", "stripe"] as const;
 export type CostSource = (typeof COST_SOURCES)[number];
 
 export const COST_SOURCE_LABELS: Record<CostSource, string> = {
   vercel: "Vercel",
+  firebase: "Firebase",
   claude: "Claude API",
   openai: "OpenAI API",
   stripe: "Stripe fees",
@@ -84,6 +85,28 @@ export function sumVercelCharges(jsonl: string): { byDay: Record<string, number>
   }
   const cents = (m: Record<string, number>) => Object.fromEntries(Object.entries(m).map(([k, v]) => [k, toCents(v)]));
   return { byDay: cents(dayUsd), byService: cents(serviceUsd), skipped };
+}
+
+export type BillingExportRow = { day?: unknown; currency?: unknown; usd?: unknown };
+
+/**
+ * Sums Google Cloud billing export rows (day, currency, cost after credits in
+ * that currency) into cents by day. Rows in another currency are skipped and
+ * counted, like Vercel's.
+ */
+export function sumBillingExport(rows: BillingExportRow[]): { byDay: Record<string, number>; skipped: number } {
+  const usdByDay: Record<string, number> = {};
+  let skipped = 0;
+  for (const row of rows) {
+    const day = String(row.day ?? "");
+    const usd = Number(row.usd);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || !Number.isFinite(usd) || String(row.currency ?? "USD") !== "USD") {
+      skipped++;
+      continue;
+    }
+    usdByDay[day] = (usdByDay[day] ?? 0) + usd;
+  }
+  return { byDay: Object.fromEntries(Object.entries(usdByDay).map(([d, v]) => [d, toCents(v)])), skipped };
 }
 
 /** Adds a ledger's `days` map (US dollars by UTC day) into cents by day. */
